@@ -241912,7 +241912,7 @@
     "topicId": "geo_cartografia",
     "subject": "Geografia",
     "chapter": "Linguagem Cartográfica",
-    "prompt": "Analise o recorte de uma carta topográfica.\n\n[Carta topográfica com curvas de nível e cinco segmentos de reta em vermelho, com as extremidades numeradas: 1-2, 3-4, 5-6, 7-8 e 9-10. O segmento 1-2 atravessa curvas de nível muito próximas umas das outras.]\n\n(www.twdb.texas.gov. Adaptado.)\n\nConsiderando os cinco segmentos de reta destacados em vermelho, o terreno",
+    "prompt": "Analise o recorte de uma carta topográfica.\n\n[Carta topográfica com cinco segmentos em vermelho. O segmento 1–2 atravessa cerca de oito curvas; o 3–4 atravessa seis; e o 5–6 atravessa quatro. O 7–8 acompanha a borda de uma curva. O 9–10 passa entre curvas sem cruzá-las.]\n\n(www.twdb.texas.gov. Adaptado.)\n\nConsiderando os cinco segmentos de reta destacados em vermelho, o terreno",
     "options": [
       {
         "id": "a",
@@ -242134,7 +242134,7 @@
     "topicId": "bio_ecologia",
     "subject": "Biologia",
     "chapter": "Introdução à Ecologia",
-    "prompt": "[Teia alimentar marinha: do fitoplâncton partem setas para pequenos crustáceos e para um molusco bivalve; destes, as setas seguem para peixes pequenos, depois para peixes maiores (entre eles um atum e um tubarão) e, no topo, para uma foca.]\n\n(www.noaa.gov. Adaptado.)\n\nNessa teia alimentar marinha, o número máximo de níveis tróficos em uma cadeia alimentar equivale a",
+    "prompt": "[Teia alimentar marinha. Do fitoplâncton, as setas apontam para o crustáceo na parte inferior esquerda, o peixe central e o organismo na parte inferior direita. Do crustáceo, apontam para o peixe pequeno à esquerda e o peixe central. Do peixe pequeno à esquerda, apontam para o peixe grande acima dele e o peixe superior direito. Do peixe central, apontam para o peixe grande à esquerda, o peixe superior direito, o tubarão e a foca. Do organismo inferior direito, uma seta aponta para o peixe superior direito. Do peixe superior direito e do tubarão, partem setas para a foca.]\n\n(www.noaa.gov. Adaptado.)\n\nNessa teia alimentar marinha, o número máximo de níveis tróficos em uma cadeia alimentar equivale a",
     "options": [
       {
         "id": "a",
@@ -242747,7 +242747,7 @@
     "topicId": "qui_modelos_atomicos",
     "subject": "Química",
     "chapter": "Organização da Tabela Periódica dos Elementos",
-    "prompt": "Desde 1950, a tecnologia nuclear tem sido empregada em pesquisas voltadas à produção de baterias de uso portátil para geração de energia elétrica. Uma dessas baterias emprega o processo de decaimento radioativo do radioisótopo estrôncio-90, ⁹⁰Sr.\n\nO nome do grupo da Classificação Periódica ao qual o estrôncio-90 pertence e a quantidade de nêutrons desse radioisótopo são:\n\n[A prova traz a Classificação Periódica: o estrôncio tem número atômico 38 e está no grupo 2.]",
+    "prompt": "Desde 1950, a tecnologia nuclear tem sido empregada em pesquisas voltadas à produção de baterias de uso portátil para geração de energia elétrica. Uma dessas baterias emprega o processo de decaimento radioativo do radioisótopo estrôncio-90, ⁹⁰Sr.\n\nO nome do grupo da Classificação Periódica ao qual o estrôncio-90 pertence e a quantidade de nêutrons desse radioisótopo são:\n\n[A Classificação Periódica fornecida com o caderno está na página 27.]",
     "options": [
       {
         "id": "a",
@@ -242776,6 +242776,10 @@
       {
         "page": 18,
         "url": "/question-media/oficiais/famerp-2026-v1/p18.webp"
+      },
+      {
+        "page": 27,
+        "url": "/question-media/oficiais/famerp-2026-v1/p27.webp"
       }
     ],
     "statementComplete": true,
@@ -242793,7 +242797,12 @@
       "version": "V1",
       "questionNumber": 52
     },
-    "explanation": "Gabarito oficial: A · FAMERP 2026 · V1 · questão 52.\n\nConceito e pré-requisitos\nFamílias da tabela periódica e composição do núcleo: N = A − Z; pré-requisitos: ler Z na tabela.\n\nResolução por etapas\n1. Identificar dados: Sr está no grupo 2: metais alcalinoterrosos (Be, Mg, Ca, Sr, Ba, Ra).\n2. Escolher a estratégia: Número atômico Z = 38; número de massa A = 90.\n3. Aplicar o conceito: Nêutrons = A − Z = 90 − 38.\n4. Justificar: N = 52.\n5. Conferir: Alternativa A.\n\nPadrão de cobrança e pegadinha\n38 é o número de prótons e 90 o de massa: nenhum dos dois é o número de nêutrons.\n\nRevisão ativa — responda sem consultar\n1. Que elementos formam o grupo 2?\n2. Como se calcula o número de nêutrons?\n\nTransferência — Exercício autoral: quantos nêutrons tem o césio-137 (Z = 55)?\nCritérios de resposta:\n• Calcular 137 − 55.\n• Obter 82."
+    "explanation": "Gabarito oficial: A · FAMERP 2026 · V1 · questão 52.\n\nConceito e pré-requisitos\nFamílias da tabela periódica e composição do núcleo: N = A − Z; pré-requisitos: ler Z na tabela.\n\nResolução por etapas\n1. Identificar dados: Sr está no grupo 2: metais alcalinoterrosos (Be, Mg, Ca, Sr, Ba, Ra).\n2. Escolher a estratégia: Número atômico Z = 38; número de massa A = 90.\n3. Aplicar o conceito: Nêutrons = A − Z = 90 − 38.\n4. Justificar: N = 52.\n5. Conferir: Alternativa A.\n\nPadrão de cobrança e pegadinha\n38 é o número de prótons e 90 o de massa: nenhum dos dois é o número de nêutrons.\n\nRevisão ativa — responda sem consultar\n1. Que elementos formam o grupo 2?\n2. Como se calcula o número de nêutrons?\n\nTransferência — Exercício autoral: quantos nêutrons tem o césio-137 (Z = 55)?\nCritérios de resposta:\n• Calcular 137 − 55.\n• Obter 82.",
+    "figures": [
+      {
+        "url": "/question-media/oficiais/famerp-2026-v1/p27.webp"
+      }
+    ]
   },
   {
     "id": "famerp_2026_v1_q53",
@@ -242853,7 +242862,7 @@
     "topicId": "qui_estequiometria",
     "subject": "Química",
     "chapter": "Massa Atômica, Mol e Massa Molar",
-    "prompt": "Isoflavonas são substâncias químicas produzidas por vegetais e classificadas como compostos bioativos, pois seu consumo resulta em interações no organismo com benefícios à saúde. Uma dessas substâncias, a formononetina, apresenta a seguinte fórmula estrutural:\n\n[Fórmula estrutural da formononetina (C16H12O4): três anéis de seis membros — dois anéis benzênicos e, entre eles, um anel com um átomo de oxigênio no ciclo e um grupo C=O; um dos anéis benzênicos tem uma hidroxila (–OH) e o outro, um grupo metoxila (–OCH3).]\n\nA fórmula mínima da formononetina é:",
+    "prompt": "Isoflavonas são substâncias químicas produzidas por vegetais e classificadas como compostos bioativos, pois seu consumo resulta em interações no organismo com benefícios à saúde. Uma dessas substâncias, a formononetina, apresenta a seguinte fórmula estrutural:\n\n[Fórmula estrutural da formononetina em traços. À esquerda, um hexágono tem três lados em traço duplo, um vértice ligado a HO e dois vértices consecutivos compartilhados com o hexágono central. No hexágono central, o vértice superior é O, o lado direito tem traço duplo e do vértice inferior sai uma ligação dupla a O. O vértice inferior direito se liga a um hexágono à direita, que tem três lados em traço duplo e um vértice ligado a OCH₃.]\n\nA fórmula mínima da formononetina é:",
     "options": [
       {
         "id": "a",
@@ -242915,7 +242924,7 @@
     "topicId": "qui_organica_fundamentos",
     "subject": "Química",
     "chapter": "Reconhecimento de Funções Orgânicas e Algumas de suas Propriedades",
-    "prompt": "Isoflavonas são substâncias químicas produzidas por vegetais e classificadas como compostos bioativos, pois seu consumo resulta em interações no organismo com benefícios à saúde. Uma dessas substâncias, a formononetina, apresenta a seguinte fórmula estrutural:\n\n[Fórmula estrutural da formononetina (C16H12O4): três anéis de seis membros — dois anéis benzênicos e, entre eles, um anel com um átomo de oxigênio no ciclo e um grupo C=O; um dos anéis benzênicos tem uma hidroxila (–OH) e o outro, um grupo metoxila (–OCH3).]\n\nConsiderando a estrutura da molécula da formononetina, a quantidade de anéis benzênicos e os nomes das funções orgânicas às quais pertencem os grupos funcionais oxigenados dessa molécula são:",
+    "prompt": "Isoflavonas são substâncias químicas produzidas por vegetais e classificadas como compostos bioativos, pois seu consumo resulta em interações no organismo com benefícios à saúde. Uma dessas substâncias, a formononetina, apresenta a seguinte fórmula estrutural:\n\n[Fórmula estrutural da formononetina em traços. À esquerda, um hexágono tem três lados em traço duplo, um vértice ligado a HO e dois vértices consecutivos compartilhados com o hexágono central. No hexágono central, o vértice superior é O, o lado direito tem traço duplo e do vértice inferior sai uma ligação dupla a O. O vértice inferior direito se liga a um hexágono à direita, que tem três lados em traço duplo e um vértice ligado a OCH₃.]\n\nConsiderando a estrutura da molécula da formononetina, a quantidade de anéis benzênicos e os nomes das funções orgânicas às quais pertencem os grupos funcionais oxigenados dessa molécula são:",
     "options": [
       {
         "id": "a",

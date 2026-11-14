@@ -126,6 +126,11 @@
       "page": 26,
       "url": "/question-media/oficiais/famerp-2026-v1/p26.webp",
       "sha256": "bf05d094e91a1966413ddf0632ebb2aaae4d65602d1cade387950ee938cb95cb"
+    },
+    {
+      "page": 27,
+      "url": "/question-media/oficiais/famerp-2026-v1/p27.webp",
+      "sha256": "4abae94e410a023fad2a51c956359adb0249ebb68a269c4ec1bb195f4cedb0be"
     }
   ],
   "idPrefix": "famerp_2026_v1",
