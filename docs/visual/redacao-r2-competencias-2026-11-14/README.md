@@ -16,4 +16,6 @@ A cena de Belém, o dossiê por tipo de evidência e as capturas de celular, iPa
 
 O teste dirigido da oficina percorreu C1 a C5. A fila e o catálogo validaram 613 IDs e 41 resumos pendentes. A validação da prancha na rota completa em Chromium segue pendente. O servidor local excedeu os limites de carregamento sob concorrência das suítes e do build. Repetir a abertura a 390 px nos dois temas antes de encerrar o alerta de rolagem horizontal.
 
+A revisão independente montou o componente real com a moldura e o CSS do Visual em Chromium. A largura medida coincidiu com a janela em 360, 390, 1.024 e 1.440 px. O teclado percorreu C1 a C5 com foco visível. O seletor mediu 44 px. No tema escuro, o par de cor dos trechos Antes e Depois atingiu contraste de 12,23:1. A montagem usou um mapa de teste e verificou a prancha fora da rota completa.
+
 Restam 14 capítulos de R2 e 27 de R3. O próximo capítulo de R2 deve partir da fila e preservar o contrato de leitura e recuperação.
