@@ -9,7 +9,7 @@ import { readOfficialAnswerKey, type OfficialBatchSource } from './officialAnswe
 import { appendReviewedQuestions } from './officialExamImport';
 
 const batches = [
-  ['unicamp-2025-qz',71], ['fuvest-2026-v1',49], ['unesp-2025-v1',89],
+  ['unicamp-2025-qz',71], ['fuvest-2026-v1',49], ['unesp-2025-v1',90],
   ['famerp-2025-v1',12], ['unifesp-2025-v1',25], ['enem-2022-d2-cd5',12],
 ] as const;
 const hash = (bytes: Uint8Array | string) => createHash('sha256').update(bytes).digest('hex');
@@ -58,7 +58,7 @@ test('preserva os registros anteriores fora da correção conferida de G6PD, sem
   assert.equal(bank.filter(q => q.id === 'q_real_fuvest_2022_bio').length, 1);
   assert.equal(hash(JSON.stringify(preserved.map(({ statementComplete: _complete, ...q }) => q))), '7dca5c26bac9342c1b33fb72ad47c375d67ad813e96ebb84cb457e010fc75d1e');
   // Questões autorais (crivo_*) têm teste próprio; aqui só conta o que veio de prova.
-  assert.equal(bank.filter(q=>!q.id.startsWith('crivo_')).length,4643);
+  assert.equal(bank.filter(q=>!q.id.startsWith('crivo_')).length,4644);
   const additions = batches.flatMap(([slug])=>{
     const {source,items,answers}=load(slug);
     return buildReviewedOfficialQuestions(items,answers,source,mockTopics);
@@ -127,7 +127,7 @@ test('gráficos, estruturas e contextos visuais decisivos permanecem disponívei
   const published: Question[] = JSON.parse(readFileSync('public/questions.json', 'utf8'));
   for (const id of ['unicamp_2025_q01', 'unicamp_2025_q08', 'unicamp_2025_q12',
     'fuvest_2026_q23', 'fuvest_2026_q24', 'fuvest_2026_q34', 'fuvest_2026_q67', 'fuvest_2026_q84', 'fuvest_2026_q85',
-    'unesp_2025_v1_q78', 'famerp_2025_v1_q55', 'unifesp_2025_v1_q10',
+    'unesp_2025_v1_q78', 'unesp_2025_v1_q81', 'famerp_2025_v1_q55', 'unifesp_2025_v1_q10',
     'unifesp_2025_v1_q16', 'unifesp_2025_v1_q19', 'unifesp_2025_v1_q23', 'unifesp_2025_v1_q25']) {
     const question = published.find(q => q.id === id)!;
     assert.ok(question.figures?.length, `Figura ausente: ${id}`);

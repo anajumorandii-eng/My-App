@@ -4253,6 +4253,59 @@
     "statementComplete": true
   },
   {
+    "number": 81,
+    "topicId": "fis_ondas_fundamentos",
+    "subject": "Física",
+    "chapter": "Equação Fundamental da Ondulatória",
+    "title": "Propagação dos pulsos em uma corda",
+    "concept": "A velocidade de propagação se relaciona com a frequência e o comprimento de onda por v = λf. Use a distância da frente do pulso ao pino para calcular o tempo restante.",
+    "steps": [
+      "A figura mostra 0,6 m entre dois pontos consecutivos com a mesma fase. Essa medida é um comprimento de onda.",
+      "A frequência é 3 Hz. Em um segundo, a perturbação avança três comprimentos de onda.",
+      "Calcule a velocidade: v = 0,6 m × 3 Hz = 1,8 m/s.",
+      "A frente da onda está a 1,8 m do pino na configuração desenhada.",
+      "O primeiro pulso chega após Δt = 1,8 m ÷ 1,8 m/s = 1,0 s. Alternativa E."
+    ],
+    "trap": "A figura contém dois pulsos, mas a seta de 0,6 m marca um só comprimento de onda. O tempo começa no instante mostrado, portanto se mede do início do trecho reto até o pino.",
+    "retrieval": [
+      "Como reconhecer um comprimento de onda em um desenho em perspectiva?",
+      "De qual ponto da corda se mede a distância que a onda ainda percorre?"
+    ],
+    "transfer": "Em outra configuração, a frente fica a 3,6 m do pino. Se a velocidade se mantiver igual, em quanto tempo a perturbação chega?",
+    "criteria": [
+      "Usar o trecho de 3,6 m e a velocidade de 1,8 m/s.",
+      "Concluir que o tempo é de 2,0 s."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "1,5 s."
+      },
+      {
+        "id": "b",
+        "text": "2,5 s."
+      },
+      {
+        "id": "c",
+        "text": "2,0 s."
+      },
+      {
+        "id": "d",
+        "text": "3,0 s."
+      },
+      {
+        "id": "e",
+        "text": "1,0 s."
+      }
+    ],
+    "pages": [
+      28
+    ],
+    "statement": "Um garoto está brincando com uma corda apoiada no solo horizontal e presa em um pino vertical. O garoto produz dois pulsos transversais completos na corda, fazendo-a oscilar sobre o solo com frequência de 3 Hz, conforme a figura.\n\n[Na figura, a corda se estende do garoto à esquerda até o pino à direita. A cota de 0,6 m liga duas marcas consecutivas na mesma posição do perfil ondulado. A cota de 1,8 m vai da frente da onda, onde começa o trecho reto da corda, até o pino.]\n\nSe o atrito entre a corda e o solo puder ser desconsiderado, a partir da configuração mostrada na figura, a onda formada atingirá o pino vertical depois de",
+    "statementComplete": true
+  },
+  {
     "number": 82,
     "topicId": "fis_circuitos",
     "subject": "Física",
