@@ -15,6 +15,7 @@ export type WritingSceneId = 'prompt' | 'genre' | 'source' | 'repertoire' | 'the
 
 export interface WritingInstrumentState {
   label: string;
+  before?: string;
   example: string;
   diagnosis: string;
   action: string;
@@ -61,15 +62,45 @@ export const WRITING_INSTRUMENTS: Record<WritingInstrumentId, WritingInstrumentC
     ],
   },
   evaluation: {
-    id: 'evaluation', name: 'Painel das cinco competências', question: 'Qual dimensão do texto cada competência do ENEM mede?',
-    controlLabel: 'Competência', controlDescription: 'percorra C1 a C5 e seus critérios de 0 a 200', relation: 'C1 + C2 + C3 + C4 + C5 = até 1000 pontos',
-    insight: 'A nota resulta do equilíbrio entre as cinco competências: cada uma vale até 200 pontos e nenhuma é substituída pelo brilho isolado de outra.',
+    id: 'evaluation', name: 'Painel das cinco competências', question: 'Como uma reescrita muda o que a correção do ENEM observa?',
+    controlLabel: 'Competência', controlDescription: 'Compare a reescrita em cada critério', relation: 'C1 + C2 + C3 + C4 + C5 = até 1000 pontos',
+    insight: 'Cada competência vale até 200 pontos. A correção considera a redação completa.',
     states: [
-      { label: 'C1 · norma-padrão', example: 'Construções e convenções da escrita formal.', diagnosis: 'mede domínio da modalidade escrita formal', action: 'revisar desvios recorrentes sem apagar a clareza' },
-      { label: 'C2 · proposta e repertório', example: 'Tema compreendido no gênero dissertativo-argumentativo.', diagnosis: 'mede compreensão da proposta e aplicação produtiva de repertório', action: 'ligar conhecimento de outras áreas ao argumento' },
-      { label: 'C3 · argumentação', example: 'Informações selecionadas e organizadas em defesa da tese.', diagnosis: 'mede o projeto e a consistência dos argumentos', action: 'articular evidência, análise e ponto de vista' },
-      { label: 'C4 · coesão', example: 'Relações entre frases e parágrafos ficam explícitas.', diagnosis: 'mede mecanismos linguísticos de encadeamento', action: 'variar conectivos conforme a relação lógica' },
-      { label: 'C5 · intervenção', example: 'Agente, ação, meio, finalidade e detalhamento.', diagnosis: 'mede proposta de intervenção completa e ligada ao problema', action: 'detalhar ao menos um elemento e respeitar direitos humanos' },
+      {
+        label: 'C1 · escrita formal',
+        before: 'As atividades escolares em casa depende de uma conexão estável.',
+        example: 'As atividades escolares em casa dependem de uma conexão estável.',
+        diagnosis: 'O verbo passa a concordar com o sujeito plural “as atividades escolares”.',
+        action: 'Localize o núcleo do sujeito e confira a flexão do verbo.',
+      },
+      {
+        label: 'C2 · tema e repertório',
+        before: 'A tecnologia é importante na sociedade atual.',
+        example: 'O direito à educação também envolve condições para estudar em casa, como o acesso à internet para consultar materiais e entregar tarefas.',
+        diagnosis: 'O princípio do direito à educação ganha função no argumento e ajuda a delimitar o tema.',
+        action: 'Confira se o repertório explica algo sobre o recorte e se o texto atende ao gênero pedido.',
+      },
+      {
+        label: 'C3 · argumentação',
+        before: 'A conexão é instável e os estudantes participam menos.',
+        example: 'Quando a conexão cai, estudantes deixam de consultar os materiais e de concluir tarefas on-line. A interrupção das atividades limita sua participação escolar.',
+        diagnosis: 'O argumento explica como a conexão instável limita a participação. A relação sustenta o ponto de vista.',
+        action: 'Mostre o que acontece entre a causa apresentada e a consequência defendida.',
+      },
+      {
+        label: 'C4 · coesão',
+        before: 'A conexão cai durante as aulas. Além disso, estudantes perdem parte das explicações.',
+        example: 'A conexão cai durante as aulas. Por isso, estudantes perdem parte das explicações.',
+        diagnosis: '“Por isso” explicita uma consequência entre as frases. “Além disso” indicava adição.',
+        action: 'Escolha o conectivo depois de identificar a relação entre as ideias.',
+      },
+      {
+        label: 'C5 · intervenção',
+        before: 'É preciso melhorar a internet.',
+        example: 'A secretaria de educação deve ampliar o acesso à internet emprestando roteadores móveis a estudantes sem conexão em casa, identificados pelo cadastro escolar, para que consigam entregar as tarefas.',
+        diagnosis: 'A proposta indica quem age, o que faz, como e para quê, e detalha a escolha dos estudantes atendidos.',
+        action: 'Confira se a ação enfrenta o problema discutido e respeita os direitos humanos.',
+      },
     ],
   },
   'idea-map': {

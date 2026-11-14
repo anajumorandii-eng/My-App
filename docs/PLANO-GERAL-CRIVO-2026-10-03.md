@@ -1,5 +1,7 @@
 # Crivo: fila completa e execução em lotes maiores
 
+**Atualização de 14/11/2026 na branch R2.** A primeira entrega de R2 aprofunda Competências e Habilidades e registra o tratamento do achado específico da COP30 (A1). A fila operacional atualizada tem 41 itens: 14 de R2 e 27 de R3, todos com aprofundamento pendente. Os totais históricos abaixo permanecem vinculados ao estado de referência. [Entrega e fontes](visual/redacao-r2-competencias-2026-11-14/README.md).
+
 Estado de referência: main `683a573204f92adc247d1493caaa08ad9de9b799`, em 05/10/2026 UTC. As PRs #252, #254, #255, #256, #257, #258, #259, #260 e #261 já foram incorporadas, assim como #242–#245 e #247–#251. Não repetir esses reparos. A PR #246 (guia de troca de conta) e os rascunhos #234/#222 são trabalhos separados; não integrar automaticamente.
 
 A execução anterior ficou fragmentada em lotes pequenos para o tamanho da fila. A nova unidade de entrega será uma família de problemas, com arquivos sob responsabilidade explícita e validação conjunta. A auditoria existente foi reconciliada por ID com as correções documentadas; não foram repetidas as 613 aberturas de tela.

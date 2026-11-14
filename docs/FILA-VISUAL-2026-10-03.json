@@ -5,9 +5,9 @@
   "method": "Reconciliação por ID com a auditoria histórica e o delta de main; Entregas A, B, C e D validadas em build local para 25, 29, 24 e 21 IDs. Os achados restantes exigem revalidação; nenhuma nova certificação integral dos 613 capítulos. Entrega E: 26 capítulos LG1/Gramática e seus textos revalidados, com evidências de produção. Entrega F: oito fundamentos de LG3/Literatura, 40 seções e suas operações autorais revalidadas em build local; integrada na PR #262. Entrega G: oito capítulos LG3 do século XIX, 40 seções e operações autorais revalidadas em build local; integrada na PR #263. Entrega H: Machado e Modernismo até a geração de 30, oito capítulos LG3 revalidados em build local; integrada na PR #264. Entrega I: Graciliano, Cabral, Clarice, Rosa, Poesia Concreta e 1960-1980, sete capítulos LG3 revalidados em build local; integrada na PR #266. Entrega J: os seis capítulos LG3 finais (contemporâneos, lusófonos, artes, teatro e canção) revalidados em build local; integrada na PR #267; LG3 sem pendências. Entrega K: os sete capítulos de Sociologia do H3, com texto e operação autoral, revalidados em build local. Entrega L: os dezenove capítulos de Filosofia (oito do H3 e onze do H2), com oficina de argumento ancorada no texto rev 2, revalidados em build local. Entrega N: os doze capítulos de Sociologia do H2, com texto rev 2 e oficina autoral, revalidados em build local; Humanas sem pendências. Entrega O: os dezesseis capítulos R1 de Redação (repertório e análise de tema), com texto rev 2 e oficina própria, revalidados em build local.",
   "editorialApproval": "Não promovida; manter e achado tratado não certificam capítulo completo.",
   "counts": {
-    "achado_tratado": 255,
+    "achado_tratado": 257,
     "preservar_mecanismo": 315,
-    "fila_a_revalidar": 43
+    "fila_a_revalidar": 41
   },
   "subjects": {
     "Física": {
@@ -49,14 +49,14 @@
     "Atualidades": {
       "total": 1,
       "preservar_mecanismo": 0,
-      "achado_tratado": 0,
-      "fila_a_revalidar": 1
+      "achado_tratado": 1,
+      "fila_a_revalidar": 0
     },
     "Redação": {
       "total": 58,
       "preservar_mecanismo": 0,
-      "achado_tratado": 16,
-      "fila_a_revalidar": 42
+      "achado_tratado": 17,
+      "fila_a_revalidar": 41
     },
     "Filosofia": {
       "total": 35,
@@ -96,8 +96,7 @@
     }
   },
   "batchCounts": {
-    "A1": 1,
-    "R2": 15,
+    "R2": 14,
     "R3": 27
   },
   "chapters": [
@@ -5846,8 +5845,8 @@
       "subject": "Atualidades",
       "artifact": "cop30-belem",
       "auditVerdict": "redesenhar",
-      "status": "fila_a_revalidar",
-      "batch": "A1",
+      "status": "achado_tratado",
+      "batch": null,
       "sourceFiles": [
         "src/views/visual-instruments/CurrentAffairsDossier.tsx"
       ],
@@ -5856,7 +5855,12 @@
           "code": "REPRESENTACAO_ESPECIFICA",
           "description": "O dossiê separa registro/contexto/avaliação, distinção útil à leitura da COP30. A imagem central contém somente três folhas com linhas, sem Belém, atores, decisões, limites ou vínculos entre eles. Inserir evidências datadas e relações do caso; não basta renomear folhas genéricas."
         }
-      ]
+      ],
+      "resolution": {
+        "delivery": "a1-cop30-revalidacao",
+        "evidence": "docs/visual/redacao-r2-competencias-2026-11-14/README.md",
+        "description": "Cena e dossiê existentes relacionam Belém, pacote, financiamento, limite documental e atores. Peças, lentes e classificação conferidas com os testes e com as fontes da UNFCCC."
+      }
     },
     {
       "id": "summary-redacao-a-dissertacao-no-vestibular-mitos-e-verdades",
@@ -5884,8 +5888,8 @@
       "subject": "Redação",
       "artifact": "avaliacao-dissertacao",
       "auditVerdict": "ajustar",
-      "status": "fila_a_revalidar",
-      "batch": "R2",
+      "status": "achado_tratado",
+      "batch": null,
       "sourceFiles": [
         "src/lib/writingInstrumentLab.ts",
         "src/views/visual-boards/BoardShell.tsx",
@@ -5901,7 +5905,12 @@
           "code": "OVERFLOW_MOBILE",
           "description": "Harness detecta rolagem horizontal da página em 390 px nos dois temas. Validação dirigida confirma scrollWidth 392 px para viewport de 390 px, prancha/jornada com borda direita em 392,22 px. É extravasamento pequeno mas real; os cartões seguintes em carrosséis locais fora do viewport não são todos bugs. Corrigir a contenção do layout sem atribuir isso ao rodapé recortado na captura."
         }
-      ]
+      ],
+      "resolution": {
+        "delivery": "redacao-r2-competencias",
+        "evidence": "docs/visual/redacao-r2-competencias-2026-11-14/README.md",
+        "description": "Resumo rev 2 e cinco comparações de trechos autorais com efeito e ação ligados à matriz do ENEM. A verificação da contenção a 390 px na rota completa segue pendente."
+      }
     },
     {
       "id": "summary-redacao-organizando-as-ideias-brainstorm-e-mind-maps",
@@ -11040,10 +11049,10 @@
   "editorial": {
     "source": "src/data/deepSummaryContent.json",
     "total": 612,
-    "revision2": 489,
-    "pending": 42,
+    "revision2": 490,
+    "pending": 41,
     "counts": {
-      "Redação": 42
+      "Redação": 41
     },
     "chapters": [
       {
@@ -11135,12 +11144,6 @@
         "topic": "Lendo a Coletânea: a Compreensão e o Texto Autoral II",
         "id": "summary-redacao-lendo-a-coletanea-a-compreensao-e-o-texto-autoral-ii",
         "batch": "R3"
-      },
-      {
-        "subject": "Redação",
-        "topic": "O que se Avalia na Dissertação: Competências e Habilidades",
-        "id": "summary-redacao-o-que-se-avalia-na-dissertacao-competencias-e-habilidades",
-        "batch": "R2"
       },
       {
         "subject": "Redação",

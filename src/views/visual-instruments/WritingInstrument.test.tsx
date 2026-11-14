@@ -1,5 +1,5 @@
 import React from 'react';
-import { fireEvent, render, screen } from '@testing-library/react';
+import { fireEvent, render, screen, within } from '@testing-library/react';
 import { describe, expect, it, vi } from 'vitest';
 import { interactiveSummaries } from '../../data/interactiveSummaries';
 import type { WritingInstrumentId } from '../../lib/writingInstrumentLab';
@@ -66,6 +66,28 @@ describe('instrumentos fundamentais de redação', () => {
     fireEvent.change(screen.getByRole('slider'), { target: { value: '2' } });
     expect(screen.getAllByText('repertório produtivo').length).toBeGreaterThan(0);
     expect(screen.getByText('explicar como a referência sustenta a tese')).toBeInTheDocument();
+  });
+
+  it('compara trechos distintos e explica o efeito da mudança em cada competência do ENEM', () => {
+    const Component = writingInstrument('evaluation');
+    render(<Component {...props('summary-redacao-o-que-se-avalia-na-dissertacao-competencias-e-habilidades')} />);
+    const slider = screen.getByRole('slider', { name: /Competência/ });
+    const comparison = within(screen.getByLabelText('Comparação do trecho'));
+    const cases = [
+      [/em casa depende de/, /em casa dependem de/, /concordar com o sujeito plural/],
+      [/A tecnologia é importante/, /direito à educação.*consultar materiais/, /princípio do direito à educação ganha função/],
+      [/a conexão é instável e os estudantes participam menos/i, /A interrupção das atividades limita/, /conexão instável limita a participação/],
+      [/Além disso/, /Por isso/, /explicita uma consequência/],
+      [/É preciso melhorar a internet/, /emprestando roteadores móveis.*cadastro escolar/, /detalha a escolha dos estudantes/],
+    ];
+
+    for (const [index, [before, after, effect]] of cases.entries()) {
+      fireEvent.change(slider, { target: { value: String(index) } });
+      expect(slider).toHaveAttribute('aria-valuetext', expect.stringMatching(`^C${index + 1} ·`));
+      expect(comparison.getByText(before)).toBeVisible();
+      expect(comparison.getByText(after)).toBeVisible();
+      expect(screen.getAllByText(effect).some((element) => element.parentElement?.textContent?.startsWith('Efeito no critério'))).toBe(true);
+    }
   });
 
   it('faz o diagnóstico mudar quando a tese se afasta do recorte', () => {

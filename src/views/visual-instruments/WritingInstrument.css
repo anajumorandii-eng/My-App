@@ -1,0 +1,17 @@
+.writing-evaluation {
+  min-width: 0;
+}
+
+.writing-evaluation .vs-plane-control input[type="range"] {
+  min-height: 44px;
+  margin-inline: 0;
+}
+
+.writing-evaluation .writing-evaluation-revisions {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.writing-evaluation-revisions dd {
+  font-size: .9375rem;
+  line-height: 1.5;
+}

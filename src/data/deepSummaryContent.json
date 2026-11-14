@@ -30486,55 +30486,57 @@
     "topic": "O que se Avalia na Dissertação: Competências e Habilidades",
     "sections": [
       {
-        "title": "As cinco competências do Enem",
-        "content": "A primeira avalia o domínio da norma-padrão; a segunda, a compreensão da proposta e a aplicação de conhecimentos de várias áreas dentro do gênero dissertativo-argumentativo; a terceira, a seleção e organização de argumentos em defesa de um ponto de vista; a quarta, os mecanismos de coesão; e a quinta, a proposta de intervenção."
+        "title": "As cinco competências do ENEM",
+        "content": "Na matriz do ENEM, C1 verifica o domínio da escrita formal. C2 avalia a compreensão do tema e a aplicação de conhecimentos na estrutura dissertativo-argumentativa. C3 observa como o texto organiza informações e argumentos para defender um ponto de vista. C4 examina os recursos linguísticos que ligam as ideias. C5 avalia a intervenção para o problema discutido, com respeito aos direitos humanos. Cada competência recebe de 0 a 200 pontos por avaliador, em seis níveis, de 40 em 40. Os cinco resultados podem somar até 1.000 pontos por avaliador. Fonte da matriz: Cartilha do Participante do ENEM 2026, Inep."
       },
       {
-        "title": "Como as notas se compõem",
-        "content": "Cada competência vale de 0 a 200, totalizando 1000. Os níveis são definidos por descritores, e a diferença entre 120 e 160 numa competência costuma estar em detalhes concretos: articulação explícita entre argumento e tese, variedade de conectivos, ou detalhamento da proposta de intervenção."
+        "title": "Um recorte, cinco perguntas de revisão",
+        "content": "Considere uma proposta fictícia sobre os obstáculos ao acesso à internet para estudar em casa. Na C1, corrigir “As atividades depende” para “As atividades dependem” ajusta a concordância. Na C2, falar da conexão necessária para estudar em casa delimita o recorte que a menção genérica à tecnologia deixa em aberto. Na C3, explicar como a instabilidade interrompe atividades e dificulta a participação escolar desenvolve a causa defendida na tese. Na C4, “Por isso” explicita a consequência entre duas ideias já presentes. Na C5, indicar quem pode ajudar, como e para quê transforma o desejo de melhorar a internet em uma intervenção discutível."
       },
       {
-        "title": "O que separa as notas altas",
-        "content": "Textos de nota máxima não são os mais bonitos, e sim os mais consistentes: tese clara, dois argumentos desenvolvidos com repertório pertinente e explicado, progressão sem repetição, coesão variada e proposta completa. A regularidade entre as competências importa mais que o brilho num único trecho."
+        "title": "Separe argumentação de coesão",
+        "content": "Compare “A conexão é instável. A participação nas atividades diminui.” com “A conexão cai antes do envio de tarefas. Por isso, estudantes que dependem das atividades on-line ficam sem conseguir entregá-las.” O exemplo acrescenta o mecanismo que liga instabilidade e participação, uma questão de C3, e explicita o vínculo de consequência por meio de um conector, uma questão de C4. Se a explicação causal já estiver no parágrafo, mudar o conector atua principalmente no encadeamento. Para localizar a lacuna, leia as frases sem o conectivo e observe se a segunda decorre da primeira."
       },
       {
-        "title": "Pegadinhas frequentes",
-        "content": "Concentrar esforço apenas na gramática, ignorando argumentação e coesão, limita a nota. Outro deslize é apresentar repertório sem explicar sua relação com o argumento, o que não conta como aplicação de conhecimento. E deixar a proposta de intervenção genérica, sem agente, ação, meio, finalidade e detalhamento."
+        "title": "Teste a intervenção contra a causa",
+        "content": "“É preciso melhorar a internet” declara uma intenção. Uma alternativa seria a secretaria de educação emprestar roteadores móveis com conexão aos estudantes sem acesso doméstico, selecionados pelo cadastro escolar, para que possam enviar tarefas de casa. A secretaria é o agente. Ampliar o acesso à internet é a ação. O empréstimo de roteadores com conexão é o meio. Viabilizar o envio das tarefas é a finalidade. A seleção pelo cadastro detalha o público e a execução. A proposta responde à falta de acesso e depende de cobertura móvel, condição que pode ser discutida para avaliar sua viabilidade."
       },
       {
-        "title": "Pratique e confira",
-        "content": "Quais são os cinco elementos de uma proposta de intervenção completa no Enem? Responda antes de conferir: agente, ação, meio ou modo, finalidade e detalhamento de um desses elementos. Agora explique por que citar um autor sem explicar não garante pontos: a competência avalia a aplicação do conhecimento ao argumento, e não a menção isolada."
+        "title": "Recupere o critério antes de reescrever",
+        "content": "Imagine que um parágrafo diga: “A internet cai durante o envio das tarefas. Além disso, alguns trabalhos ficam sem entrega.” Substitua o conectivo por um que indique consequência e explique sua escolha. Depois, proponha uma ação ligada à barreira de acesso, nomeando agente, ação, meio, finalidade e um detalhamento. Você pode conferir “Por isso” como marca explícita da consequência. Reveja o texto completo para avaliar consistência entre tese, desenvolvimento e intervenção. A oficina mostra efeitos de mudanças pontuais. A nota exige a leitura integral nos critérios da banca."
       }
     ],
     "recall": {
-      "prompt": "Quais são os elementos da proposta de intervenção? Por que citar um autor sem explicar não pontua?",
+      "prompt": "No trecho sobre a conexão que cai durante o envio de tarefas, o que diferencia uma revisão de C3 de uma de C4? Proponha uma intervenção ligada à barreira discutida.",
       "elements": [
         [
-          "agente, acao, meio, finalidade e detalhamento",
+          "C3 desenvolve a relação entre causa, consequência e tese",
+          [
+            "causa",
+            "consequencia",
+            "tese"
+          ]
+        ],
+        [
+          "C4 torna explícita a consequência por meio do encadeamento",
+          [
+            "consequencia",
+            "conectivo"
+          ]
+        ],
+        [
+          "a intervenção identifica quem age, como age e com qual finalidade",
           [
             "agente",
             "acao",
-            "finalidade"
-          ]
-        ],
-        [
-          "o detalhamento e obrigatorio em um dos elementos",
-          [
-            "detalhamento",
-            "um",
-            "elemento"
-          ]
-        ],
-        [
-          "o repertorio precisa ser aplicado ao argumento",
-          [
-            "aplicar",
-            "relacao",
-            "argumento"
+            "meio",
+            "finalidade",
+            "detalhamento"
           ]
         ]
       ]
-    }
+    },
+    "rev": 2
   },
   {
     "subject": "Redação",

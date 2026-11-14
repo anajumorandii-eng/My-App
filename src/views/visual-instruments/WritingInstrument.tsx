@@ -6,6 +6,7 @@ import BoardShell from '../visual-boards/BoardShell';
 import { boardPair } from '../visual-boards/pair';
 import type { BoardProps } from '../visual-boards/types';
 import { WRITING_MECHANISM_IDS, WritingMechanismScene } from './WritingMechanismScenes';
+import './WritingInstrument.css';
 
 const ink = { fontWeight: 800, fill: 'var(--vs-ink)' } as const;
 const accent = { fontWeight: 800, fill: 'var(--vs-burgundy)' } as const;
@@ -69,9 +70,17 @@ function WritingScene({ id, selected }: { id: WritingInstrumentId; selected: num
     <text x="160" y="229" textAnchor="middle" style={accent}>{state.label}</text><text x="160" y="264" textAnchor="middle" style={ink}>fator → consequência → posição</text><DomainIcon id={id} />
   </>;
   if (id === 'evaluation') return <>
-    <text x="24" y="42" style={{ ...accent, fontSize: 16 }}>folha de correção</text><path d="M24 57H296" stroke="var(--vs-ink-muted)" strokeWidth="2" strokeDasharray="4 4"/>
-    {[['C1','norma'], ['C2','tema'], ['C3','tese'], ['C4','coesão'], ['C5','ação']].map(([code, cue], item) => <g key={code}><motion.rect x={18 + item * 59} y="90" width="48" height="120" rx="10" fill="var(--vs-paper)" initial={false} animate={{ stroke: item === selected ? 'var(--vs-burgundy)' : 'var(--vs-ink-muted)', strokeWidth: item === selected ? 5 : 2, y: item === selected ? 82 : 90 }} transition={transition} /><text x={42 + item * 59} y="137" textAnchor="middle" style={item === selected ? accent : ink}>{code}</text><text x={42 + item * 59} y="161" textAnchor="middle" style={{ fill: 'var(--vs-ink-muted)', fontSize: 10, fontWeight: 700 }}>{cue}</text><circle cx={42 + item * 59} cy="185" r={item === selected ? 8 : 5} fill={item === selected ? 'var(--vs-burgundy)' : 'var(--vs-ink-muted)'}/></g>)}
-    <text x="160" y="252" textAnchor="middle" style={accent}>{state.label}</text>
+    <text x="20" y="30" style={{ ...accent, fontSize: 16 }}>Redação do ENEM</text>
+    <text x="20" y="53" style={{ ...ink, fontSize: 13 }}>Até 200 por competência</text>
+    {['norma', 'tema', 'tese', 'coesão', 'ação'].map((cue, index) => (
+      <g key={cue}>
+        <rect x={18 + index * 59} y="68" width="48" height="52" rx="8" fill="var(--vs-paper)" stroke="var(--vs-line)" />
+        <text x={42 + index * 59} y="89" textAnchor="middle" style={ink}>C{index + 1}</text>
+        <text x={42 + index * 59} y="107" textAnchor="middle" style={{ ...ink, fontSize: 11 }}>{cue}</text>
+      </g>
+    ))}
+    <motion.path d="M18 129H66" stroke="var(--vs-burgundy)" strokeWidth="4" strokeLinecap="round" initial={false}
+      animate={{ x: selected * 59 }} transition={transition} />
   </>;
   if (id === 'idea-map') return <>
     <rect x="21" y="24" width="278" height="244" rx="13" fill="var(--vs-paper)" stroke="var(--vs-ink-muted)" strokeWidth="2"/><path d="M38 45H282" stroke="var(--vs-ink-muted)" strokeWidth="2" strokeDasharray="3 5"/>
@@ -99,11 +108,37 @@ export function writingInstrument(id: WritingInstrumentId) {
   return function WritingBoard(props: BoardProps) {
     const [selected, setSelected] = useState(0);
     const state = writingInstrumentState(id, selected);
+    const isEvaluation = id === 'evaluation';
     const pair = boardPair(props);
     const first = props.map.nodes[1] ?? props.map.nodes[0];
     const second = props.map.nodes[2] ?? props.map.nodes.at(-1);
     return <BoardShell kicker="Ateliê de argumentação" title={config.name} subtitle={config.question} condition={{ label: config.controlLabel, value: state.label }} ariaLabel={`Instrumento de redação: ${props.map.title}`} emphasis={pair.emphasis}
-      scene={<div className="vs-instrument"><svg className="vs-plane" viewBox="0 0 320 300" role="img" aria-label={`${config.name}; ${state.label}: ${state.diagnosis}`}><WritingScene id={id} selected={selected} /></svg><p className="vs-instrument-dica">mude a decisão e observe o efeito no projeto do texto</p><div className="vs-plane-controls"><div className="vs-plane-control"><label htmlFor={`writing-${id}`}><strong>{config.controlLabel}</strong><span>{config.controlDescription}</span><b>{state.label}</b></label><input id={`writing-${id}`} type="range" min="0" max={config.states.length - 1} step="1" value={selected} aria-valuetext={state.label} onChange={(event) => setSelected(Number(event.target.value))} /></div></div><dl className="vs-plane-readouts"><div data-pivot="true"><dt>Diagnóstico</dt><dd>{state.diagnosis}</dd></div><div><dt>Próxima ação</dt><dd>{state.action}</dd></div></dl></div>}
+      scene={
+        <div className={isEvaluation ? 'vs-instrument writing-evaluation' : 'vs-instrument'}>
+          <svg className="vs-plane" viewBox={isEvaluation ? '0 0 320 144' : '0 0 320 300'} role="img"
+            aria-label={isEvaluation ? `Redação do ENEM, até 200 pontos por competência. Em foco: ${state.label}` : `${config.name}; ${state.label}: ${state.diagnosis}`}>
+            <WritingScene id={id} selected={selected} />
+          </svg>
+          <p className="vs-instrument-dica">{isEvaluation ? 'Tema do exemplo: acesso à internet para estudar em casa' : 'mude a decisão e observe o efeito no projeto do texto'}</p>
+          <div className="vs-plane-controls">
+            <div className="vs-plane-control">
+              <label htmlFor={`writing-${id}`}><strong>{config.controlLabel}</strong><span>{config.controlDescription}</span><b>{state.label}</b></label>
+              <input id={`writing-${id}`} type="range" min="0" max={config.states.length - 1} step="1" value={selected}
+                aria-valuetext={state.label} onChange={(event) => setSelected(Number(event.target.value))} />
+            </div>
+          </div>
+          {state.before && (
+            <dl className="vs-plane-readouts writing-evaluation-revisions" aria-label="Comparação do trecho">
+              <div><dt>Antes</dt><dd>{state.before}</dd></div>
+              <div data-pivot="true"><dt>Depois</dt><dd>{state.example}</dd></div>
+            </dl>
+          )}
+          <dl className="vs-plane-readouts">
+            <div data-pivot="true"><dt>{isEvaluation ? 'Efeito no critério' : 'Diagnóstico'}</dt><dd>{state.diagnosis}</dd></div>
+            <div><dt>Próxima ação</dt><dd>{state.action}</dd></div>
+          </dl>
+        </div>
+      }
       left={{ label: STAGE_LABEL[first?.stage ?? 'conceito'], headline: first?.label ?? props.map.title, detail: first?.excerpt ?? '', formula: config.relation }} right={{ label: STAGE_LABEL[second?.stage ?? 'aplicacao'], headline: second?.label ?? props.map.title, detail: second?.excerpt ?? '', formula: state.example }} leftState={pair.leftState} rightState={pair.rightState} leftSelected={pair.leftSelected} rightSelected={pair.rightSelected} onSelectLeft={pair.selectLeft} onSelectRight={pair.selectRight} equation={{ label: 'Projeto em foco', general: config.relation, condition: state.label, reduced: state.diagnosis }} closing={config.insight} />;
   };
 }
