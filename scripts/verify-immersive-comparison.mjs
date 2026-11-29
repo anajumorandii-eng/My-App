@@ -6,9 +6,12 @@ import path from 'node:path';
 import { chromium, expect } from '@playwright/test';
 
 const base = process.env.CRIVO_URL ?? 'http://127.0.0.1:3049';
-const waveBatch = process.env.CRIVO_WAVE_BATCH === '1';
-const membranePilot = !waveBatch && process.env.CRIVO_MEMBRANE_PILOT === '1';
-const defaultOutput = waveBatch ? 'docs/visual/lote-imersivo-ondas-1'
+const currentAffairsBatch = process.env.CRIVO_CURRENT_AFFAIRS_BATCH === '1';
+const waveBatch = !currentAffairsBatch && process.env.CRIVO_WAVE_BATCH === '1';
+const chapterBatch = waveBatch || currentAffairsBatch;
+const membranePilot = !chapterBatch && process.env.CRIVO_MEMBRANE_PILOT === '1';
+const defaultOutput = currentAffairsBatch ? 'docs/visual/lote-imersivo-atualidades-1'
+  : waveBatch ? 'docs/visual/lote-imersivo-ondas-1'
   : membranePilot ? 'docs/visual/piloto-transporte-membrana' : 'docs/visual/comparativo-imersivas-2026-11-29/depois';
 const output = process.env.CRIVO_COMPARISON_OUTPUT ?? defaultOutput;
 const smoke = process.env.CRIVO_SMOKE === '1';
@@ -22,7 +25,17 @@ const waveScenes = [
   ['tubo', 'ondas-estacionarias-em-tubos', 'Uma ponta fechada', '100 Hz', 'Um ventre'],
   ['doppler', 'efeito-doppler-descricao-e-estudo-quantitativo', 'Afastando', '447,4 Hz', 'Menor'],
 ].map(([name, slug, alternate, result, wrong]) => ({ name, id: `summary-fisica-${slug}`, alternate, result, wrong, wrongStep: 0 }));
-const scenes = waveBatch ? waveScenes : membranePilot ? [
+const currentAffairsScenes = [
+  ['chuva', 'atu-desastres-socioclimaticos', 'Pavimento', 'Várzea', 'Solo permeável', 1],
+  ['enso', 'atu-enso', 'La Niña', 'La Niña', 'Só o extremo oeste', 1],
+  ['subsidencia', 'atu-desastres-antropicos', 'Ruptura no vale', '→', 'Uma onda percorre o vale', 1],
+  ['foz', 'atu-foz-amazonas', 'Resposta ambiental', 'Costa', 'Começar a venda de petróleo', 1],
+  ['opep', 'atu-petroleo-opep', 'Oferta menor', '↑', 'Para baixo', 1],
+  ['cop', 'atu-cop30-belem', 'Anúncio ilustrativo', 'Ação', 'Um anúncio paralelo', 1],
+  ['territorio', 'atu-povos-tradicionais', 'Caminho bloqueado', 'Rio', 'A posição das casas', 0],
+  ['trabalho', 'atu-trabalho-america-latina', 'Proteção', 'Acesso', 'Apenas a quantidade de horas', 1],
+].map(([name, id, alternate, result, wrong, motionStep]) => ({ name, id, alternate, result, wrong, wrongStep: 0, motionStep }));
+const scenes = currentAffairsBatch ? currentAffairsScenes : waveBatch ? waveScenes : membranePilot ? [
   { name: 'membrana', id: 'summary-biologia-membranas-celulares', alternate: 'Sem ATP', result: '0', wrongStep: 2, wrong: 'A difusão de O₂' },
 ] : [
   { name: 'pcr', id: 'summary-biologia-biotecnologia', alternate: 'Sem primers', result: '00', wrongStep: 0, wrong: 'Quebra cada fita em pedaços' },
@@ -31,7 +44,7 @@ const scenes = waveBatch ? waveScenes : membranePilot ? [
 ];
 const profiles = smoke ? [[360, 800], [1024, 900]] : [[360, 800], [390, 844], [834, 1112], [1024, 900], [1440, 1000]];
 const modes = smoke ? [['light', 'reduce']] : [['light', 'no-preference'], ['dark', 'no-preference'], ['light', 'reduce']];
-const cases = waveBatch ? smoke
+const cases = chapterBatch ? smoke
   ? [[360, 800, 'light', 'reduce']]
   : [[360, 800, 'light', 'reduce'], [390, 844, 'dark', 'no-preference'], [390, 844, 'light', 'no-preference'],
     [834, 1112, 'light', 'no-preference'], [1440, 1000, 'dark', 'no-preference'], [1440, 1000, 'light', 'no-preference']]
@@ -189,8 +202,9 @@ try {
         await steps.nth(0).click(); await settleScene(page);
       }
       const pause = scene.locator('.cr-motion').first();
-      if ((waveBatch && width === 390 && theme === 'dark') || (membranePilot && reducedMotion !== 'reduce')) {
+      if ((chapterBatch && width === 390 && theme === 'dark') || (membranePilot && reducedMotion !== 'reduce')) {
         if (membranePilot) await steps.nth(3).click();
+        else if (sceneSpec.motionStep) await steps.nth(sceneSpec.motionStep).click();
         const animatedCanvas = scene.locator('canvas');
         await settleScene(page);
         const initialFrame = await animatedCanvas.evaluate(el => el.toDataURL());
@@ -209,27 +223,27 @@ try {
         if (sceneSpec.name === 'lenz' && measured.canvasText.length < 2) row.issues.push(`etapa ${index + 1}: polos não medidos`);
         row.phases.push({ phase: index + 1, reading: await scene.locator('.cr-temp-number').innerText(), ...measured });
         row.issues.push(...measured.collisions.map(item => `etapa ${index + 1}: ${item.pair}`));
-        if (waveBatch && !measured.canvasSized) row.issues.push(`etapa ${index + 1}: canvas e caixa da cena têm tamanhos diferentes`);
+        if (chapterBatch && !measured.canvasSized) row.issues.push(`etapa ${index + 1}: canvas e caixa da cena têm tamanhos diferentes`);
         if (measured.overflow) row.issues.push(`etapa ${index + 1}: estouro ${measured.overflow}px`);
-        const captureWave = waveBatch && index === 1 && ((width === 390 && theme === 'light') || (width === 1440 && theme === 'dark'));
+        const captureBatch = chapterBatch && index === 1 && ((width === 390 && theme === 'light') || (width === 1440 && theme === 'dark'));
         const captureMembrane = membranePilot && width === 390 && theme === 'light' && reducedMotion !== 'reduce' && [1, 2].includes(index);
-        const captureOriginal = !waveBatch && (((smoke || ([390, 1440].includes(width) && reducedMotion !== 'reduce')) && [0, 3, 4].includes(index)) || (width === 1024 && index === 3 && reducedMotion === 'reduce'));
-        if (captureWave || captureMembrane || captureOriginal || measured.collisions.length) {
+        const captureOriginal = !chapterBatch && (((smoke || ([390, 1440].includes(width) && reducedMotion !== 'reduce')) && [0, 3, 4].includes(index)) || (width === 1024 && index === 3 && reducedMotion === 'reduce'));
+        if (captureBatch || captureMembrane || captureOriginal || measured.collisions.length) {
           const file = `${sceneSpec.name}-${width}-${theme}-etapa-${index + 1}.png`;
           await scene.screenshot({ path: path.join(output, file), style: captureStyle, animations: 'disabled' });
         }
       }
       const alternateCase = scene.getByRole('button', { name: sceneSpec.alternate, exact: true });
-      const comparisonFrame = waveBatch || membranePilot ? await scene.locator('canvas').evaluate(el => el.toDataURL()) : '';
+      const comparisonFrame = chapterBatch || membranePilot ? await scene.locator('canvas').evaluate(el => el.toDataURL()) : '';
       await alternateCase.click();
       await expect(scene.locator('.cr-temp-number')).toHaveText(sceneSpec.result);
-      if (waveBatch || membranePilot) {
+      if (chapterBatch || membranePilot) {
         await expect(alternateCase).toHaveAttribute('aria-pressed', 'true');
         await settleScene(page);
         const alternateFrame = await scene.locator('canvas').evaluate(el => el.toDataURL());
         if (comparisonFrame === alternateFrame) row.issues.push('o cenário alternativo não altera o desenho');
         row.comparison = await layout(page);
-        if (waveBatch && !row.comparison.canvasSized) row.issues.push('comparação: canvas e caixa da cena têm tamanhos diferentes');
+        if (chapterBatch && !row.comparison.canvasSized) row.issues.push('comparação: canvas e caixa da cena têm tamanhos diferentes');
         row.issues.push(...row.comparison.collisions.map(item => `comparação: ${item.pair}`));
         if (width === 390 && theme === 'dark') {
           const file = membranePilot ? 'membrana-390-dark-sem-atp.png' : `${sceneSpec.name}-390-dark-comparacao.png`;
