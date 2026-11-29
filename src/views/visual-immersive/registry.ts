@@ -1,18 +1,16 @@
-import { lazy, type ComponentType, type LazyExoticComponent } from 'react';
+import { createElement, lazy, type ComponentType, type LazyExoticComponent } from 'react';
+import type { WaveKey } from './waveChapters';
 
 export interface ImmersiveSceneProps { onPractice?: () => void }
 
-/**
- * Capítulos cuja cena 3D é uma experiência imersiva própria.
- *
- * É protótipo de direção: um capítulo só, para a Ana Júlia ver a referência
- * dela dentro do aplicativo antes de decidir se as outras cenas seguem o mesmo
- * caminho. A cena cobre a PCR, que é parte do capítulo de Biotecnologia, não o
- * capítulo inteiro — o esquema plano continua a um toque, com o restante.
- *
- * Carregamento sob demanda: a cena desenha em canvas e não deve pesar na
- * abertura dos outros 633 capítulos.
- */
+function waveScene(kind: WaveKey) {
+  return lazy(async () => {
+    const { default: WaveImmersion } = await import('./WaveImmersion');
+    return { default: function ChapterWaveScene() { return createElement(WaveImmersion, { kind }); } };
+  });
+}
+
+/** Cenas autorais em canvas, carregadas sob demanda pelo ID exato do capítulo. */
 export const IMMERSIVE_SCENES: Record<string, LazyExoticComponent<ComponentType<ImmersiveSceneProps>>> = {
   'summary-biologia-biotecnologia': lazy(() => import('./PcrImmersion')),
   // Segunda cena, para testar a linguagem fora da Biologia. Aqui a cena é o
@@ -22,6 +20,14 @@ export const IMMERSIVE_SCENES: Record<string, LazyExoticComponent<ComponentType<
   // repulsão entre nuvens, pares livres e comparação de polaridade.
   'summary-quimica-geometria-molecular': lazy(() => import('./MoleculeImmersion')),
   'summary-biologia-membranas-celulares': lazy(() => import('./MembraneImmersion')),
+  'summary-fisica-ondulatoria-som-e-suas-propriedades': waveScene('som'),
+  'summary-fisica-reflexao-eco-reverberacao-e-refracao-de-ondas': waveScene('eco'),
+  'summary-fisica-fenomenos-ondulatorios-analise-de-refracao-e-reflexao-em-cordas': waveScene('pulsos'),
+  'summary-fisica-fenomenos-ondulatorios-difracao-polarizacao-e-ressonancia': waveScene('difracao'),
+  'summary-fisica-interferencia-de-ondas-analise-quantitativa-aplicacoes-e-batimento': waveScene('interferencia'),
+  'summary-fisica-ondas-estacionarias-em-cordas': waveScene('corda'),
+  'summary-fisica-ondas-estacionarias-em-tubos': waveScene('tubo'),
+  'summary-fisica-efeito-doppler-descricao-e-estudo-quantitativo': waveScene('doppler'),
 };
 
 export const immersiveSceneFor = (chapterId: string) => IMMERSIVE_SCENES[chapterId] ?? null;

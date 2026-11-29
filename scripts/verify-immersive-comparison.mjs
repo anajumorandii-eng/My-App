@@ -6,10 +6,23 @@ import path from 'node:path';
 import { chromium, expect } from '@playwright/test';
 
 const base = process.env.CRIVO_URL ?? 'http://127.0.0.1:3049';
-const membranePilot = process.env.CRIVO_MEMBRANE_PILOT === '1';
-const output = process.env.CRIVO_COMPARISON_OUTPUT ?? (membranePilot ? 'docs/visual/piloto-transporte-membrana' : 'docs/visual/comparativo-imersivas-2026-11-29/depois');
+const waveBatch = process.env.CRIVO_WAVE_BATCH === '1';
+const membranePilot = !waveBatch && process.env.CRIVO_MEMBRANE_PILOT === '1';
+const defaultOutput = waveBatch ? 'docs/visual/lote-imersivo-ondas-1'
+  : membranePilot ? 'docs/visual/piloto-transporte-membrana' : 'docs/visual/comparativo-imersivas-2026-11-29/depois';
+const output = process.env.CRIVO_COMPARISON_OUTPUT ?? defaultOutput;
 const smoke = process.env.CRIVO_SMOKE === '1';
-const scenes = membranePilot ? [
+const waveScenes = [
+  ['som', 'ondulatoria-som-e-suas-propriedades', '680 Hz', '0,50 m', 'Dobra'],
+  ['eco', 'reflexao-eco-reverberacao-e-refracao-de-ondas', 'Parede a 8,5 m', '0,05 s', '0,10 s'],
+  ['pulsos', 'fenomenos-ondulatorios-analise-de-refracao-e-reflexao-em-cordas', 'Ponta livre', '↑', 'Para cima'],
+  ['difracao', 'fenomenos-ondulatorios-difracao-polarizacao-e-ressonancia', 'Abertura de λ', 'λ', 'Espalha menos'],
+  ['interferencia', 'interferencia-de-ondas-analise-quantitativa-aplicacoes-e-batimento', 'Em oposição', '0 cm', '4 cm'],
+  ['corda', 'ondas-estacionarias-em-cordas', 'Terceiro harmônico', '12 Hz', 'Continua ventre'],
+  ['tubo', 'ondas-estacionarias-em-tubos', 'Uma ponta fechada', '100 Hz', 'Um ventre'],
+  ['doppler', 'efeito-doppler-descricao-e-estudo-quantitativo', 'Afastando', '447,4 Hz', 'Menor'],
+].map(([name, slug, alternate, result, wrong]) => ({ name, id: `summary-fisica-${slug}`, alternate, result, wrong, wrongStep: 0 }));
+const scenes = waveBatch ? waveScenes : membranePilot ? [
   { name: 'membrana', id: 'summary-biologia-membranas-celulares', alternate: 'Sem ATP', result: '0', wrongStep: 2, wrong: 'A difusão de O₂' },
 ] : [
   { name: 'pcr', id: 'summary-biologia-biotecnologia', alternate: 'Sem primers', result: '00', wrongStep: 0, wrong: 'Quebra cada fita em pedaços' },
@@ -18,6 +31,11 @@ const scenes = membranePilot ? [
 ];
 const profiles = smoke ? [[360, 800], [1024, 900]] : [[360, 800], [390, 844], [834, 1112], [1024, 900], [1440, 1000]];
 const modes = smoke ? [['light', 'reduce']] : [['light', 'no-preference'], ['dark', 'no-preference'], ['light', 'reduce']];
+const cases = waveBatch ? smoke
+  ? [[360, 800, 'light', 'reduce']]
+  : [[360, 800, 'light', 'reduce'], [390, 844, 'dark', 'no-preference'], [390, 844, 'light', 'no-preference'],
+    [834, 1112, 'light', 'no-preference'], [1440, 1000, 'dark', 'no-preference'], [1440, 1000, 'light', 'no-preference']]
+  : profiles.flatMap(([width, height]) => modes.map(([theme, motion]) => [width, height, theme, motion]));
 await fs.mkdir(output, { recursive: true });
 // O servidor carrega os módulos antes de abrir a porta; uma corrida de partida
 // não deve ser registrada como falha das seis cenas/larguras seguintes.
@@ -81,7 +99,7 @@ function recordCanvasText() {
 if (process.env.CRIVO_CAPTURE_ONLY === '1') {
   const groups = new Map();
   for (const file of await fs.readdir(output)) {
-    const match = /^(pcr|lenz|molecula|membrana)-(\d+)-(light|dark)-etapa-(\d)\.png$/.exec(file);
+    const match = /^([a-z]+)-(\d+)-(light|dark)-etapa-(\d+)\.png$/.exec(file);
     if (!match) continue;
     const [, name, width, theme, phase] = match;
     const key = `${name}-${width}-${theme}`;
@@ -133,12 +151,14 @@ async function layout(page) {
       const height = Math.min(label.bottom, box.y + box.height) - Math.max(label.y, box.y);
       if (width > 2 && height > 2) collisions.push({ pair: `etiqueta × canvas ${box.name}`, width, height });
     }
-    return { overflow: Math.max(0, document.documentElement.scrollWidth - innerWidth), collisions, boxes, canvasText, theme: scene.dataset.tema };
+    const ratio = Math.min(devicePixelRatio || 1, 1.6);
+    const canvasSized = Math.abs(canvas.width / ratio - origin.width) < 2 && Math.abs(canvas.height / ratio - origin.height) < 2;
+    return { overflow: Math.max(0, document.documentElement.scrollWidth - innerWidth), collisions, boxes, canvasText, canvasSized, theme: scene.dataset.tema };
   });
 }
 
 try {
-  for (const sceneSpec of scenes) for (const [width, height] of profiles) for (const [theme, reducedMotion] of modes) {
+  for (const sceneSpec of scenes) for (const [width, height, theme, reducedMotion] of cases) {
     const row = { scene: sceneSpec.name, width, height, theme, reducedMotion, phases: [], errors: [], network: [], issues: [] };
     const context = await browser.newContext({ viewport: { width, height }, locale: 'pt-BR', timezoneId: 'America/Sao_Paulo', hasTouch: width < 1024, reducedMotion });
     await context.addInitScript(recordCanvasText);
@@ -169,48 +189,58 @@ try {
         await steps.nth(0).click(); await settleScene(page);
       }
       const pause = scene.locator('.cr-motion').first();
-      if (membranePilot && reducedMotion !== 'reduce') {
-        await steps.nth(3).click();
+      if ((waveBatch && width === 390 && theme === 'dark') || (membranePilot && reducedMotion !== 'reduce')) {
+        if (membranePilot) await steps.nth(3).click();
+        const animatedCanvas = scene.locator('canvas');
         await settleScene(page);
-        const canvas = scene.locator('canvas');
-        const firstFrame = await canvas.evaluate(el => el.toDataURL());
+        const initialFrame = await animatedCanvas.evaluate(el => el.toDataURL());
         await page.waitForTimeout(180);
-        row.animatedTransport = firstFrame !== await canvas.evaluate(el => el.toDataURL());
-        if (!row.animatedTransport) row.issues.push('o ciclo da bomba não altera o desenho');
+        row.activeMotion = initialFrame !== await animatedCanvas.evaluate(el => el.toDataURL());
+        if (!row.activeMotion) row.issues.push('a animação não altera o desenho');
+        if (membranePilot) row.animatedTransport = row.activeMotion;
       }
       if (reducedMotion === 'reduce') await expect(pause).toBeDisabled();
       else await pause.click();
-      for (let index = 0; index < 5; index++) {
+      const stepCount = await steps.count();
+      for (let index = 0; index < stepCount; index++) {
         await steps.nth(index).click();
         await settleScene(page);
         const measured = await layout(page);
         if (sceneSpec.name === 'lenz' && measured.canvasText.length < 2) row.issues.push(`etapa ${index + 1}: polos não medidos`);
         row.phases.push({ phase: index + 1, reading: await scene.locator('.cr-temp-number').innerText(), ...measured });
         row.issues.push(...measured.collisions.map(item => `etapa ${index + 1}: ${item.pair}`));
+        if (waveBatch && !measured.canvasSized) row.issues.push(`etapa ${index + 1}: canvas e caixa da cena têm tamanhos diferentes`);
         if (measured.overflow) row.issues.push(`etapa ${index + 1}: estouro ${measured.overflow}px`);
-        const pilotRoutes = membranePilot && width === 390 && theme === 'light' && reducedMotion === 'no-preference' && [1, 2].includes(index);
-        if (pilotRoutes || ((smoke || ([390, 1440].includes(width) && reducedMotion !== 'reduce')) && [0, 3, 4].includes(index)) || measured.collisions.length || (width === 1024 && index === 3 && reducedMotion === 'reduce')) {
+        const captureWave = waveBatch && index === 1 && ((width === 390 && theme === 'light') || (width === 1440 && theme === 'dark'));
+        const captureMembrane = membranePilot && width === 390 && theme === 'light' && reducedMotion !== 'reduce' && [1, 2].includes(index);
+        const captureOriginal = !waveBatch && (((smoke || ([390, 1440].includes(width) && reducedMotion !== 'reduce')) && [0, 3, 4].includes(index)) || (width === 1024 && index === 3 && reducedMotion === 'reduce'));
+        if (captureWave || captureMembrane || captureOriginal || measured.collisions.length) {
           const file = `${sceneSpec.name}-${width}-${theme}-etapa-${index + 1}.png`;
-          await scene.screenshot({ path: path.join(output, file), style: captureStyle });
+          await scene.screenshot({ path: path.join(output, file), style: captureStyle, animations: 'disabled' });
         }
       }
-      const comparisonFrame = membranePilot ? await scene.locator('canvas').evaluate(el => el.toDataURL()) : null;
-      const alternate = scene.getByRole('button', { name: sceneSpec.alternate, exact: true });
-      await alternate.click();
+      const alternateCase = scene.getByRole('button', { name: sceneSpec.alternate, exact: true });
+      const comparisonFrame = waveBatch || membranePilot ? await scene.locator('canvas').evaluate(el => el.toDataURL()) : '';
+      await alternateCase.click();
       await expect(scene.locator('.cr-temp-number')).toHaveText(sceneSpec.result);
-      if (membranePilot) {
-        await expect(alternate).toHaveAttribute('aria-pressed', 'true');
+      if (waveBatch || membranePilot) {
+        await expect(alternateCase).toHaveAttribute('aria-pressed', 'true');
         await settleScene(page);
-        row.alternate = await layout(page);
-        row.issues.push(...row.alternate.collisions.map(item => `sem ATP: ${item.pair}`));
         const alternateFrame = await scene.locator('canvas').evaluate(el => el.toDataURL());
-        if (comparisonFrame === alternateFrame) row.issues.push('retirar ATP não altera o desenho');
+        if (comparisonFrame === alternateFrame) row.issues.push('o cenário alternativo não altera o desenho');
+        row.comparison = await layout(page);
+        if (waveBatch && !row.comparison.canvasSized) row.issues.push('comparação: canvas e caixa da cena têm tamanhos diferentes');
+        row.issues.push(...row.comparison.collisions.map(item => `comparação: ${item.pair}`));
         if (width === 390 && theme === 'dark') {
-          await scene.screenshot({ path: path.join(output, 'membrana-390-dark-sem-atp.png'), style: captureStyle });
+          const file = membranePilot ? 'membrana-390-dark-sem-atp.png' : `${sceneSpec.name}-390-dark-comparacao.png`;
+          await scene.screenshot({ path: path.join(output, file), style: captureStyle, animations: 'disabled' });
         }
-        await scene.getByRole('button', { name: 'Com ATP', exact: true }).click();
-        await expect(scene.locator('.cr-temp-number')).toHaveText('3 : 2');
-        await alternate.click();
+        if (membranePilot) {
+          row.alternate = row.comparison;
+          await scene.getByRole('button', { name: 'Com ATP', exact: true }).click();
+          await expect(scene.locator('.cr-temp-number')).toHaveText('3 : 2');
+          await alternateCase.click();
+        }
       }
       await scene.locator('.cr-label').click();
       await expect(scene.locator('.cr-detail')).toBeVisible();

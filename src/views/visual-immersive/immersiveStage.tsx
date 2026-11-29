@@ -345,7 +345,7 @@ export function ImmersiveShell(props: {
             <button type="button" className="cr-next" onClick={() => state.goTo((state.phase + 1) % phases.length)}><span>{data.action}</span><span aria-hidden="true">→</span></button>
           </div>
         </div>
-        <nav className="cr-rail" aria-label="Etapas da experiência">
+        <nav className="cr-rail" aria-label="Etapas da experiência" style={{ gridTemplateColumns: `repeat(${phases.length}, minmax(0, 1fr))` }}>
           {phases.map((item, index) => <button key={item.rail} type="button" className="cr-step" aria-current={index === state.phase ? 'step' : undefined} onClick={() => state.goTo(index)}>
             <span>{String(index + 1).padStart(2, '0')}</span>{item.rail}
           </button>)}
