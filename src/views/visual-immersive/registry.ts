@@ -21,6 +21,7 @@ export const IMMERSIVE_SCENES: Record<string, LazyExoticComponent<ComponentType<
   // A geometria molecular segue a referência da PCR em Canvas 2D, com
   // repulsão entre nuvens, pares livres e comparação de polaridade.
   'summary-quimica-geometria-molecular': lazy(() => import('./MoleculeImmersion')),
+  'summary-biologia-membranas-celulares': lazy(() => import('./MembraneImmersion')),
 };
 
 export const immersiveSceneFor = (chapterId: string) => IMMERSIVE_SCENES[chapterId] ?? null;
