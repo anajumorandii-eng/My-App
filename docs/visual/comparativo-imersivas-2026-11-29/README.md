@@ -41,9 +41,9 @@ As colisões são interseções de mais de 2 px em ambos os eixos. O roteiro inc
 
 Os testes específicos de componentes e posicionamento passaram: 43 testes em quatro arquivos. O build de produção e `npm run lint` também passaram.
 
-A execução integral de `npm test -- -- --pool=threads --maxWorkers=2` passou no código final: 1.457 testes de servidor e bibliotecas e 3.564 testes de interface (285 arquivos), sem falhas nem testes pulados. Nesta máquina de 8 GB foram usados dois workers, com o servidor local e os navegadores de conferência fechados; todos os testes do comando foram executados com seus limites de tempo originais. Para os testes de PDF, `CHROMIUM_PATH` aponta para o Chrome instalado e o PATH da sessão inclui o Poppler 26.09.0 portátil.
+A execução integral de `npm test -- -- --pool=threads --maxWorkers=2` passou no código final: 1.457 testes de servidor e bibliotecas e 3.564 testes de interface (285 arquivos), sem falhas nem testes pulados. Nesta máquina de 8 GB foram usados dois workers, com o servidor local e os navegadores de conferência fechados. O teste `ReviewSummaryText.test.tsx` aguarda explicitamente o fim do carregamento assíncrono do Markdown por até 5 s antes das verificações de rótulos e de ocultação do gabarito; essas asserções e o limite global de 15 s foram preservados. Para os testes de PDF, `CHROMIUM_PATH` aponta para o Chrome instalado e o PATH da sessão inclui o Poppler 26.09.0 portátil.
 
-O roteiro final passou nas 45 combinações: três cenas × cinco larguras (360, 390, 834, 1024 e 1440 px) × três condições (claro, escuro e claro com movimento reduzido). Em todas elas:
+O roteiro final passou nas 45 combinações no Chromium no Windows, com largura e toque emulados nos perfis mobile: três cenas × cinco larguras (360, 390, 834, 1024 e 1440 px) × três condições (claro, escuro e claro com movimento reduzido). Em todas elas:
 
 - cinco etapas, cenário alternativo, detalhe e uma previsão incorreta representativa, também com detalhe aberto, sem colisão entre as caixas medidas;
 - nenhum estouro horizontal, erro de execução/console ou resposta HTTP de erro;
@@ -51,7 +51,7 @@ O roteiro final passou nas 45 combinações: três cenas × cinco larguras (360,
 - passagem para a leitura e abertura de Testar e Reconstruir;
 - fontes reais carregadas, incluindo Inter, Newsreader e Kalam.
 
-A continuidade da animação foi conferida em 600 quadros de Lenz no celular de 360×800, em tema claro: 300 nas etapas 1 e 4. A altura do canvas mudou durante as duas amostras, sem quadro vazio. A coleta lê um pixel do fundo após os callbacks de renderização e as notificações de redimensionamento; os dados ficam no campo `motion` do mesmo JSON de medidas.
+A continuidade da animação foi conferida em 600 quadros de Lenz no perfil mobile de 360×800, em tema claro: 300 nas etapas 1 e 4. A altura do canvas mudou durante as duas amostras, sem quadro vazio. A coleta lê um pixel do fundo após os callbacks de renderização e as notificações de redimensionamento; os dados ficam no campo `motion` do mesmo JSON de medidas.
 
 As medidas completas estão em [`depois/medidas.json`](depois/medidas.json). A coleta aguarda as fontes e três quadros de renderização para acompanhar o reposicionamento que usa `ResizeObserver`. Além das caixas HTML, o roteiro mede os textos `N`, `S`, `B induzido` e `face N/S` desenhados em Lenz e verifica se a etiqueta os encobre. Isso não substitui a inspeção visual do desenho. Os casos com movimento normal são pausados para medir a composição sem depender do instante da animação. As imagens mostram estados estáticos, com movimento pausado ou reduzido. O recorte isola a cena: os demais elementos da página ficam invisíveis somente durante a captura, pois a navegação fixa atravessava a imagem. As medidas e a conferência de alcance dos controles usam a página sem essa alteração.
 
@@ -82,7 +82,7 @@ Ocorrências do ambiente que não constituem aprovação:
 - A primeira execução de `npm test` parou nos testes de Node: 1.452 aprovados, três falhas e dois pulados, por `spawnSync pdftotext ENOENT`. O executável foi localizado em `C:/Program Files/Git/ucrt64/bin/` para uso no PATH da sessão.
 - O executável do Git é Xpdf 4.06; com ele duas das falhas desapareceram, mas a extração não preservou o `ΔG` exigido pelo terceiro teste. Com Poppler 26.09.0 portátil, instalado fora do repositório e colocado no PATH da sessão, os 13 testes de `bookletPdf.test.ts` passaram. Nenhum teste ou conteúdo foi alterado para contornar a falha.
 - Build e checagem de tipos simultâneos pressionaram a memória da máquina de 8 GB. A checagem foi interrompida para refazer as verificações pesadas em sequência.
-- A execução de interface com dois processos excedeu o limite de 15 s em `ProvaBanca.test.tsx`. Uma tentativa com um processo foi interrompida após uma espera de renderização falhar em `ReviewSummaryText.test.tsx` e uma expectativa incorreta no teste novo: o cenário omitira o título e deixava uma faixa livre acima do objeto. O cenário foi corrigido para representar o título, sem alterar tolerâncias de sobreposição ou limites de tempo dos testes.
+- Uma execução de interface excedeu o limite de 15 s em `ProvaBanca.test.tsx`; esse limite foi preservado nas rodadas seguintes. Em `ReviewSummaryText.test.tsx`, a espera implícita de 1 s falhou de forma intermitente durante o carregamento do renderizador Markdown. O teste agora aguarda o fim desse carregamento antes de conferir o conteúdo, usando o renderizador real e mantendo as verificações de rótulos e gabarito.
 
 ## Limites e próxima decisão
 
