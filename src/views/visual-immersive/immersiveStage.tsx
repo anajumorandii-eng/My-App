@@ -1,5 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { useLiveReducedMotion } from '../../hooks/useLiveReducedMotion';
+import { positionImmersiveLabel, type OverlayBox } from './immersiveLayout';
 import './PcrImmersion.css';
 
 /**
@@ -158,7 +159,7 @@ export function useImmersiveCanvas(options: {
     if (!shellEl || !canvasEl || !ctx) return;
     const inicio = live.current.camera ?? { rotation: .18, tilt: .12 };
     const limite = inicio.tiltLimit ?? .4;
-    let width = 960, height = 720, frameId = 0, previousTime = 0, visible = true, naTela = true;
+    let width = 960, height = 720, frameId = 0, previousTime = 0, visible = true, naTela = true, needsResize = false;
     let elapsed = 0, rotation = inicio.rotation, rotationTarget = inicio.rotation, tilt = inicio.tilt, tiltTarget = inicio.tilt, zoom = 1;
     let dragging = false, lastX = 0, lastY = 0;
     let lastPhase = live.current.state.phase, lastVariant = live.current.variant, lastPaused = false, lastZoomed = false, lastTurn = live.current.state.turn.current;
@@ -169,11 +170,14 @@ export function useImmersiveCanvas(options: {
       canvasEl.width = Math.round(width * ratio); canvasEl.height = Math.round(height * ratio);
       ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
     };
-    const observer = new ResizeObserver(resize); observer.observe(shellEl); resize();
+    // Mudar o bitmap depois de desenhar o apaga antes da pintura da página.
+    // O próximo quadro redimensiona e desenha junto, sem um clarão no intervalo.
+    const observer = new ResizeObserver(() => { needsResize = true; }); observer.observe(shellEl); resize();
 
     const frame = (timestamp: number) => {
       frameId = requestAnimationFrame(frame);
       if (!visible) return;
+      if (needsResize) { resize(); needsResize = false; }
       const { state: now, variant, autoSpin = 0, draw } = live.current;
       const delta = previousTime ? Math.min((timestamp - previousTime) / 1000, .05) : .016; previousTime = timestamp;
       const changed = now.phase !== lastPhase || variant !== lastVariant; lastPhase = now.phase; lastVariant = variant;
@@ -262,13 +266,14 @@ export function makeSphereSprites() {
  * Os limites são os medidos na PCR: a largura reservada inclui a folga das duas
  * ferramentas à direita, senão a etiqueta para debaixo do botão de aproximar.
  */
-export function placeHotspot(frame: ImmersiveFrame, anchor: { x: number; y: number }, hotspot: HTMLButtonElement | null, limits?: { minY?: number; minX?: number }) {
+export function placeHotspot(frame: ImmersiveFrame, anchor: { x: number; y: number }, hotspot: HTMLButtonElement | null, limits?: { minY?: number; minX?: number; canvasObstacles?: readonly OverlayBox[]; reserveBelow?: boolean }) {
   const { ctx, width, mobile, pal } = frame;
   const labelWidth = mobile ? 236 : 250;
   const x = Math.max(limits?.minX ?? 0, Math.min(width - labelWidth - 14, Math.max(mobile ? 18 : width * .47, anchor.x + 24)));
   const y = Math.max(limits?.minY ?? (mobile ? 236 : 240), Math.min(mobile ? 292 : 400, anchor.y - 20));
-  if (hotspot) { hotspot.style.left = x + 'px'; hotspot.style.top = y + 'px'; }
-  ctx.strokeStyle = pal.guia; ctx.lineWidth = .7; ctx.beginPath(); ctx.moveTo(anchor.x, anchor.y); ctx.lineTo(x, y); ctx.stroke();
+  const shell = hotspot?.closest<HTMLDivElement>('.cr-shell');
+  const placed = shell ? positionImmersiveLabel(shell, hotspot, { x, y }, limits?.canvasObstacles, limits?.reserveBelow) : { x, y };
+  ctx.strokeStyle = pal.guia; ctx.lineWidth = .7; ctx.beginPath(); ctx.moveTo(anchor.x, anchor.y); ctx.lineTo(placed.x, placed.y); ctx.stroke();
   ctx.fillStyle = pal.ponto; ctx.beginPath(); ctx.arc(anchor.x, anchor.y, 2.4, 0, Math.PI * 2); ctx.fill();
 }
 

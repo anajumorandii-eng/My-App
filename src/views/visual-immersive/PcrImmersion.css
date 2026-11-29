@@ -215,12 +215,12 @@
 .crivo-immersion[data-tema=caderno] .cr-step[aria-current=step] span{color:var(--lime)}
 .crivo-immersion .cr-step[aria-current=step]{font-weight:650}
 @media(min-width:641px){
-.crivo-immersion .cr-shell{min-height:820px}
+.crivo-immersion .cr-shell{min-height:calc(820px + var(--cr-annotation-space,0px))}
 .crivo-immersion .cr-temp{top:300px}
 .crivo-immersion .cr-watermark{top:250px}
 }
 @media(max-width:640px){
-.crivo-immersion .cr-shell{min-height:724px}
+.crivo-immersion .cr-shell{min-height:calc(724px + var(--cr-annotation-space,0px))}
 .crivo-immersion h2{font-size:28px}
 .crivo-immersion .cr-temp{top:150px}
 .crivo-immersion .cr-tools{top:150px}
@@ -252,13 +252,13 @@
    abaixo dos controles: não desloca a molécula nem aumenta o bloco de leitura. */
 @media(max-width:1023px){
   .crivo-immersion{--cr-navigation-space:calc(88px + env(safe-area-inset-bottom,0px));scroll-margin-top:72px}
-  .crivo-immersion .cr-shell{min-height:calc(820px + var(--cr-navigation-space))}
+  .crivo-immersion .cr-shell{min-height:calc(820px + var(--cr-navigation-space) + var(--cr-annotation-space,0px))}
   .crivo-immersion .cr-bottom{padding-bottom:calc(22px + var(--cr-navigation-space))}
   .crivo-immersion button{scroll-margin-block:80px calc(16px + var(--cr-navigation-space))}
   .vs-chapter-scene--focus .crivo-immersion{--cr-navigation-space:0px}
 }
 @media(max-width:640px){
-  .crivo-immersion .cr-shell{min-height:calc(724px + var(--cr-navigation-space))}
+  .crivo-immersion .cr-shell{min-height:calc(724px + var(--cr-navigation-space) + var(--cr-annotation-space,0px))}
   .crivo-immersion .cr-bottom{padding-bottom:calc(12px + var(--cr-navigation-space))}
 }
 .crivo-immersion .cr-motion:disabled{cursor:default}
@@ -268,4 +268,20 @@
    descia até a leitura da esquerda. A leitura desce; vale para as duas cenas. */
 @media(min-width:1024px){
 .crivo-immersion .cr-temp{top:296px}
+}
+
+/* Em 1024 px a cena tem 744 px: medir o título pela janela fazia
+   "A informação se multiplica" ocupar quatro linhas e invadir a leitura. */
+.crivo-immersion{container-type:inline-size}
+@media(min-width:641px){
+  .crivo-immersion h2{font-size:clamp(45px,8.4cqi,79px);width:max-content;max-width:min(420px,calc(100cqi - 140px))}
+}
+/* O retorno e o detalhe entram acima do texto. A casca reserva essa altura
+   adicional para a leitura numérica não ficar atrás da explicação. */
+.crivo-immersion .cr-shell:has(.cr-feedback,.cr-detail){min-height:calc(920px + var(--cr-annotation-space,0px))}
+@media(max-width:1023px){
+  .crivo-immersion .cr-shell:has(.cr-feedback,.cr-detail){min-height:calc(920px + var(--cr-navigation-space) + var(--cr-annotation-space,0px))}
+}
+@media(max-width:640px){
+  .crivo-immersion .cr-shell:has(.cr-feedback,.cr-detail){min-height:calc(824px + var(--cr-navigation-space) + var(--cr-annotation-space,0px))}
 }

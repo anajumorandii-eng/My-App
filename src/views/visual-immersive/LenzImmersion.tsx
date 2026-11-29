@@ -4,6 +4,7 @@ import {
   type ImmersiveFrame, type ImmersivePhase, type TemaDaCena,
 } from './immersiveStage';
 import { COIL_X, HALF, facingPole, flux, inducedCurrent, inducedFieldDirection, magnetAt, motionFor, stillMagnet } from './lenzPhysics';
+import type { OverlayBox } from './immersiveLayout';
 
 /**
  * Cena imersiva da lei de Lenz: um ímã, uma espira e o que a espira faz quando
@@ -81,6 +82,12 @@ export default function LenzImmersion({ temaInicial }: { temaInicial?: TemaDaCen
       const scale = base * (800 / (800 + z));
       return { x: cx + rx * scale, y: cy - ry * scale, z, scale };
     };
+    // A etiqueta HTML também precisa respeitar o objeto e as legendas do canvas.
+    const canvasObstacles: OverlayBox[] = [];
+    const protect = (points: { x: number; y: number }[], padding: number) => {
+      const x = Math.min(...points.map(p => p.x)) - padding, y = Math.min(...points.map(p => p.y)) - padding;
+      canvasObstacles.push({ x, y, width: Math.max(...points.map(p => p.x)) - x + padding, height: Math.max(...points.map(p => p.y)) - y + padding });
+    };
 
     // Linhas de campo: laços que saem à frente do polo norte e voltam ao sul.
     // As que alcançam a espira por dentro dela são desenhadas mais fortes — é
@@ -146,6 +153,8 @@ export default function LenzImmersion({ temaInicial }: { temaInicial?: TemaDaCen
       }
     };
     box(xm - HALF, xm, cor.sul); box(xm, xm + HALF, cor.norte);
+    protect([xm - HALF, xm + HALF].flatMap(x => [-half, half].flatMap(y => [-half, half].map(z => project({ x, y, z })))), 6);
+    protect([0, TURNS - 1].flatMap(turn => Array.from({ length: 33 }, (_, s) => project(ringPoint(turn, s / 32 * 2 * Math.PI)))), 8);
 
     // A corrente: cargas andando pelo fio no sentido que a lei de Lenz manda.
     // Com a cena parada elas não andam, então o sentido fica nas setas abaixo.
@@ -189,7 +198,11 @@ export default function LenzImmersion({ temaInicial }: { temaInicial?: TemaDaCen
       ctx.strokeStyle = pal.acento; ctx.lineWidth = 3; ctx.beginPath(); ctx.moveTo(tail.x, tail.y); ctx.lineTo(fieldTip.x, fieldTip.y); ctx.stroke();
       arrowHead(ctx, tail, fieldTip, 11, pal.acento);
       // Contorno na cor do fundo: a legenda passa por cima dos fios da espira.
-      const write = (text: string, rawX: number, y: number) => { const halfText = ctx.measureText(text).width / 2 + 8, x = Math.max(halfText, Math.min(width - halfText, rawX)); ctx.lineJoin = 'round'; ctx.lineWidth = 5; ctx.strokeStyle = pal.fundo; ctx.strokeText(text, x, y); ctx.fillStyle = pal.texto; ctx.fillText(text, x, y); };
+      const write = (text: string, rawX: number, y: number) => {
+        const halfText = ctx.measureText(text).width / 2 + 8, x = Math.max(halfText, Math.min(width - halfText, rawX));
+        ctx.lineJoin = 'round'; ctx.lineWidth = 5; ctx.strokeStyle = pal.fundo; ctx.strokeText(text, x, y); ctx.fillStyle = pal.texto; ctx.fillText(text, x, y);
+        canvasObstacles.push({ x: x - halfText, y: y - 12, width: halfText * 2, height: 24 });
+      };
       ctx.font = '600 14px Inter, Arial, sans-serif';
       write('B induzido', fieldTip.x, fieldTip.y + (fieldDirection < 0 ? -18 : 24));
       const pole = facingPole(current), face = project({ x: COIL_X - 8, y: -RING - 16, z: 0 });
@@ -204,7 +217,7 @@ export default function LenzImmersion({ temaInicial }: { temaInicial?: TemaDaCen
       : phase === 1 ? project({ x: xm + HALF, y: half, z: 0 })
       : project(ringPoint(TURNS - 1, 0));
     void fieldTip;
-    placeHotspot(frame, anchor, hotspot.current, { minY: mobile ? 224 : 196, minX: mobile ? 122 : undefined });
+    placeHotspot(frame, anchor, hotspot.current, { minY: mobile ? 224 : 196, minX: mobile ? 122 : undefined, canvasObstacles, reserveBelow: mobile });
   };
 
   const { shell, canvas } = useImmersiveCanvas({ state, variant: moving ? 'vaivem' : 'parado', camera: { rotation: .62, tilt: .2, tiltLimit: .5 }, draw });

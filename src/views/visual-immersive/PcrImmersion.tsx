@@ -1,6 +1,7 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { useLiveReducedMotion } from '../../hooks/useLiveReducedMotion';
 import { advanceSynthesis, newBaseOpacity } from './pcrAnimation';
+import { positionImmersiveLabel } from './immersiveLayout';
 import './PcrImmersion.css';
 
 /**
@@ -259,8 +260,8 @@ export default function PcrImmersion({ onPractice, temaInicial }: { onPractice?:
       const anchor = project(target), mobile = width < 641, labelWidth = mobile ? 236 : 250;
       const labelX = Math.min(width - labelWidth - 14, Math.max(mobile ? 18 : width * .47, anchor.x + 24));
       const labelY = Math.max(mobile ? 236 : 240, Math.min(mobile ? 292 : 400, anchor.y - 20));
-      if (hotspot.current) { hotspot.current.style.left = labelX + 'px'; hotspot.current.style.top = labelY + 'px'; }
-      ctx.strokeStyle = pal.guia; ctx.lineWidth = .7; ctx.beginPath(); ctx.moveTo(anchor.x, anchor.y); ctx.lineTo(labelX, labelY); ctx.stroke();
+      const labelPosition = positionImmersiveLabel(shellEl, hotspot.current, { x: labelX, y: labelY });
+      ctx.strokeStyle = pal.guia; ctx.lineWidth = .7; ctx.beginPath(); ctx.moveTo(anchor.x, anchor.y); ctx.lineTo(labelPosition.x, labelPosition.y); ctx.stroke();
       ctx.fillStyle = pal.ponto; ctx.beginPath(); ctx.arc(anchor.x, anchor.y, 2.4, 0, Math.PI * 2); ctx.fill();
     };
 

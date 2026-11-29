@@ -1,0 +1,55 @@
+interface Point { x: number; y: number }
+export interface OverlayBox extends Point { width: number; height: number }
+
+/** Procura o lugar livre mais próximo da âncora, mantendo a etiqueta dentro da cena. */
+export function fitImmersiveLabel(preferred: Point, size: { width: number; height: number }, bounds: OverlayBox, obstacles: readonly OverlayBox[]): Point {
+  const gap = 8;
+  const clampX = (x: number) => Math.max(bounds.x, Math.min(bounds.x + bounds.width - size.width, x));
+  const clampY = (y: number) => Math.max(bounds.y, Math.min(bounds.y + bounds.height - size.height, y));
+  const xs = [preferred.x, bounds.x, bounds.x + bounds.width - size.width, ...obstacles.flatMap(box => [box.x - size.width - gap, box.x + box.width + gap])].map(clampX);
+  const ys = [preferred.y, bounds.y, bounds.y + bounds.height - size.height, ...obstacles.flatMap(box => [box.y - size.height - gap, box.y + box.height + gap])].map(clampY);
+  let best = { x: clampX(preferred.x), y: clampY(preferred.y) }, bestOverlap = Infinity, bestDistance = Infinity;
+  for (const x of xs) for (const y of ys) {
+    const overlap = obstacles.reduce((area, box) => area
+      + Math.max(0, Math.min(x + size.width, box.x + box.width + gap) - Math.max(x, box.x - gap))
+      * Math.max(0, Math.min(y + size.height, box.y + box.height + gap) - Math.max(y, box.y - gap)), 0);
+    const distance = (x - preferred.x) ** 2 + (y - preferred.y) ** 2;
+    if (overlap < bestOverlap || (overlap === bestOverlap && distance < bestDistance)) {
+      best = { x, y }; bestOverlap = overlap; bestDistance = distance;
+    }
+  }
+  return best;
+}
+
+/**
+ * Os limites fixos da PCR deixavam a etiqueta sobre a legenda; em Lenz, o
+ * mínimo de 122 px ainda a empurrava para os botões no celular de 360 px.
+ * Mede o texto e os controles reais, inclusive quando uma previsão os altera.
+ */
+/** Desconta a reserva anterior para não aumentar a casca indefinidamente. */
+export function annotationSpace(copyTop: number, currentSpace: number, labelHeight: number, obstacles: readonly OverlayBox[]): number {
+  const drawingBottom = Math.max(0, ...obstacles.map(box => box.y + box.height));
+  return Math.ceil(Math.max(0, drawingBottom + labelHeight + 24 - (copyTop - currentSpace)));
+}
+
+export function positionImmersiveLabel(shell: HTMLDivElement, label: HTMLButtonElement | null, preferred: Point, canvasObstacles: readonly OverlayBox[] = [], reserveBelow = false): Point {
+  if (!label) return preferred;
+  let origin = shell.getBoundingClientRect();
+  const size = label.getBoundingClientRect(), copy = shell.querySelector('.cr-copy');
+  const currentSpace = Number.parseFloat(shell.style.getPropertyValue('--cr-annotation-space')) || 0;
+  const space = reserveBelow && copy ? annotationSpace(copy.getBoundingClientRect().top - origin.top, currentSpace, size.height, canvasObstacles) : 0;
+  if (space !== currentSpace) {
+    shell.style.setProperty('--cr-annotation-space', `${space}px`);
+    origin = shell.getBoundingClientRect();
+  }
+  const obstacles = [...shell.querySelectorAll<HTMLElement>('.cr-intro, .cr-indicator, .cr-view-note, .cr-temp, .cr-tools, .cr-readout, .cr-rail, .cr-foot')]
+    .filter(el => el.getClientRects().length && getComputedStyle(el).display !== 'none')
+    .map(el => { const r = el.getBoundingClientRect(); return { x: r.x - origin.x, y: r.y - origin.y, width: r.width, height: r.height }; });
+  obstacles.push(...canvasObstacles);
+  const point = fitImmersiveLabel({ x: preferred.x - 10, y: preferred.y - size.height / 2 }, size,
+    { x: 14, y: 14, width: origin.width - 28, height: origin.height - 28 }, obstacles);
+  // O CSS da etiqueta usa translate(-10px,-50%); a procura trabalha com a caixa visível.
+  const placed = { x: point.x + 10, y: point.y + size.height / 2 };
+  label.style.left = `${placed.x}px`; label.style.top = `${placed.y}px`;
+  return placed;
+}
