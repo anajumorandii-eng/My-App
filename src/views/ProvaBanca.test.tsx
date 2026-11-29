@@ -15,6 +15,10 @@ vi.mock('../context/AuthContext', () => ({ useAuth: authHook }));
 vi.mock('../hooks/useUserMastery', () => ({ useUserMastery: masteryHook }));
 vi.mock('../hooks/useQuestions', () => ({ useQuestions: questionsHook }));
 vi.mock('../lib/userData', () => ({ addUserAttempt: addUserAttemptMock, addUserErrorLog: addUserErrorLogMock }));
+// Os testes da banca conferem a navegação e o conteúdo. A formatação tem testes próprios.
+vi.mock('../components/AiText', () => ({
+  AiText: ({ text }: { text: string }) => <div>{text}</div>,
+}));
 
 // Prova sintética de 40 questões, o mínimo para virar simulado.
 const question = (n: number, year = 2025): Question => ({
@@ -166,12 +170,16 @@ it('abre o tema discursivo na Leitura Crivo com as seções e sem entregar a res
   Object.defineProperty(HTMLDialogElement.prototype, 'showModal', { configurable: true, value: function (this: HTMLDialogElement) { this.setAttribute('open', ''); } });
   Object.defineProperty(HTMLDialogElement.prototype, 'close', { configurable: true, value: function (this: HTMLDialogElement) { this.removeAttribute('open'); } });
   renderAt('/provas/famerp/teoria?parte=discursivas&materia=Qu%C3%ADmica');
-  const card = screen.getByText('Pilhas, baterias, eletrólise e corrosão').closest('details')!;
+  const theme = screen.getByText('Pilhas, baterias, eletrólise e corrosão');
+  const card = theme.closest('details')!;
+  fireEvent.click(theme);
+  expect(card).toHaveAttribute('open');
   fireEvent.click(within(card).getByRole('button', { name: 'Leitura Crivo' }));
-  // Busca por seletor: a varredura de papéis do Testing Library quebra no CSS do KaTeX no jsdom.
-  const reader = await waitFor(() => { const d = document.querySelector('dialog[open]'); if (!d) throw new Error('leitura fechada'); return d as HTMLElement; }, { timeout: 8000 });
+  const reader = await screen.findByRole('dialog', { name: /Pilhas, baterias, eletrólise e corrosão/ }, { timeout: 8000 });
   expect(reader.querySelector('nav[aria-label="Seções da leitura"]')).toHaveTextContent('O mecanismo');
-  for (const answer of reader.querySelectorAll('[data-review-answer-key]')) expect(answer).not.toHaveAttribute('open');
+  const answers = reader.querySelectorAll('[data-review-answer-key]');
+  expect(answers.length).toBeGreaterThan(0);
+  for (const answer of answers) expect(answer).not.toHaveAttribute('open');
   expect(reader.textContent).not.toMatch(/Treinar com as discursivas reais/);
 });
 
