@@ -1,6 +1,7 @@
 import { createElement, lazy, type ComponentType, type LazyExoticComponent } from 'react';
 import type { WaveKey } from './waveChapters';
 import type { CurrentAffairsSceneId } from './currentAffairsChapters';
+import type { CellSceneId } from './cellChapters';
 
 export interface ImmersiveSceneProps { onPractice?: () => void }
 
@@ -28,6 +29,25 @@ const currentAffairsScenes = {
   'atu-povos-tradicionais': currentAffairsScene('atu-povos-tradicionais'),
   'atu-trabalho-america-latina': currentAffairsScene('atu-trabalho-america-latina'),
 } satisfies Record<CurrentAffairsSceneId, ReturnType<typeof currentAffairsScene>>;
+function cellScene(id: CellSceneId) {
+  return lazy(async () => {
+    const { default: CellImmersion } = await import('./CellImmersion');
+    return { default: function ChapterCellScene() { return createElement(CellImmersion, { id }); } };
+  });
+}
+
+const cellScenes = {
+  'summary-biologia-origem-da-vida-e-as-primeiras-celulas': cellScene('summary-biologia-origem-da-vida-e-as-primeiras-celulas'),
+  'summary-biologia-composicao-quimica-celular-compostos-inorganicos': cellScene('summary-biologia-composicao-quimica-celular-compostos-inorganicos'),
+  'summary-biologia-composicao-quimica-celular-carboidratos-e-lipidios': cellScene('summary-biologia-composicao-quimica-celular-carboidratos-e-lipidios'),
+  'summary-biologia-composicao-quimica-celular-proteinas-e-sua-funcao-estrutural': cellScene('summary-biologia-composicao-quimica-celular-proteinas-e-sua-funcao-estrutural'),
+  'summary-biologia-citoplasma-estrutura-e-componentes-i': cellScene('summary-biologia-citoplasma-estrutura-e-componentes-i'),
+  'summary-biologia-citoplasma-estrutura-e-componentes-ii': cellScene('summary-biologia-citoplasma-estrutura-e-componentes-ii'),
+  'summary-biologia-nucleo-celular': cellScene('summary-biologia-nucleo-celular'),
+  'summary-biologia-proteinas-enzimas': cellScene('summary-biologia-proteinas-enzimas'),
+  'summary-biologia-bioenergetica-fermentacao-e-respiracao': cellScene('summary-biologia-bioenergetica-fermentacao-e-respiracao'),
+  'summary-biologia-bioenergetica-fotossintese-e-quimiossintese': cellScene('summary-biologia-bioenergetica-fotossintese-e-quimiossintese'),
+} satisfies Record<CellSceneId, ReturnType<typeof cellScene>>;
 /** Cenas autorais em canvas, carregadas sob demanda pelo ID exato do capítulo. */
 export const IMMERSIVE_SCENES: Record<string, LazyExoticComponent<ComponentType<ImmersiveSceneProps>>> = {
   'summary-biologia-biotecnologia': lazy(() => import('./PcrImmersion')),
@@ -47,6 +67,7 @@ export const IMMERSIVE_SCENES: Record<string, LazyExoticComponent<ComponentType<
   'summary-fisica-ondas-estacionarias-em-tubos': waveScene('tubo'),
   'summary-fisica-efeito-doppler-descricao-e-estudo-quantitativo': waveScene('doppler'),
   ...currentAffairsScenes,
+  ...cellScenes,
 };
 
 export const immersiveSceneFor = (chapterId: string) => IMMERSIVE_SCENES[chapterId] ?? null;

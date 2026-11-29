@@ -6,11 +6,13 @@ import path from 'node:path';
 import { chromium, expect } from '@playwright/test';
 
 const base = process.env.CRIVO_URL ?? 'http://127.0.0.1:3049';
-const currentAffairsBatch = process.env.CRIVO_CURRENT_AFFAIRS_BATCH === '1';
-const waveBatch = !currentAffairsBatch && process.env.CRIVO_WAVE_BATCH === '1';
-const chapterBatch = waveBatch || currentAffairsBatch;
+const cellBatch = process.env.CRIVO_CELL_BATCH === '1';
+const currentAffairsBatch = !cellBatch && process.env.CRIVO_CURRENT_AFFAIRS_BATCH === '1';
+const waveBatch = !cellBatch && !currentAffairsBatch && process.env.CRIVO_WAVE_BATCH === '1';
+const chapterBatch = waveBatch || currentAffairsBatch || cellBatch;
 const membranePilot = !chapterBatch && process.env.CRIVO_MEMBRANE_PILOT === '1';
-const defaultOutput = currentAffairsBatch ? 'docs/visual/lote-imersivo-atualidades-1'
+const defaultOutput = cellBatch ? 'docs/visual/lote-imersivo-biologia-1'
+  : currentAffairsBatch ? 'docs/visual/lote-imersivo-atualidades-1'
   : waveBatch ? 'docs/visual/lote-imersivo-ondas-1'
   : membranePilot ? 'docs/visual/piloto-transporte-membrana' : 'docs/visual/comparativo-imersivas-2026-11-29/depois';
 const output = process.env.CRIVO_COMPARISON_OUTPUT ?? defaultOutput;
@@ -35,7 +37,19 @@ const currentAffairsScenes = [
   ['territorio', 'atu-povos-tradicionais', 'Caminho bloqueado', 'Rio', 'A posição das casas', 0],
   ['trabalho', 'atu-trabalho-america-latina', 'Proteção', 'Acesso', 'Apenas a quantidade de horas', 1],
 ].map(([name, id, alternate, result, wrong, motionStep]) => ({ name, id, alternate, result, wrong, wrongStep: 0, motionStep }));
-const scenes = currentAffairsBatch ? currentAffairsScenes : waveBatch ? waveScenes : membranePilot ? [
+const cellScenes = [
+  ['origem', 'origem-da-vida-e-as-primeiras-celulas', 'Vesícula', 'Dupla', 'Na gota deste modelo'],
+  ['agua', 'composicao-quimica-celular-compostos-inorganicos', 'Ânion', 'H', 'O lado do oxigênio'],
+  ['reservas', 'composicao-quimica-celular-carboidratos-e-lipidios', 'Gotícula lipídica', '3', 'Gotícula de gordura'],
+  ['proteinas', 'composicao-quimica-celular-proteinas-e-sua-funcao-estrutural', 'Hélice tripla', '3', 'Primário'],
+  ['secrecao', 'citoplasma-estrutura-e-componentes-i', 'Citosol', 'Citosol', 'Interior do núcleo'],
+  ['organelas', 'citoplasma-estrutura-e-componentes-ii', 'Peroxissomo', 'H₂O₂', 'Peroxissomo'],
+  ['nucleo', 'nucleo-celular', 'Mais aberto', 'Aberto', 'Mais compacta'],
+  ['enzimas', 'proteinas-enzimas', 'Com enzima', '↓ Eₐ', 'Só no nível dos produtos'],
+  ['fermentacao', 'bioenergetica-fermentacao-e-respiracao', 'Respiração aeróbia', 'CO₂', 'Oxidar todo o carbono a CO₂'],
+  ['fixacao', 'bioenergetica-fotossintese-e-quimiossintese', 'Quimiossíntese', 'Reação', 'O uso de carbono inorgânico'],
+].map(([name, slug, alternate, result, wrong]) => ({ name, id: `summary-biologia-${slug}`, alternate, result, wrong, wrongStep: 0, motionStep: 1 }));
+const scenes = cellBatch ? cellScenes : currentAffairsBatch ? currentAffairsScenes : waveBatch ? waveScenes : membranePilot ? [
   { name: 'membrana', id: 'summary-biologia-membranas-celulares', alternate: 'Sem ATP', result: '0', wrongStep: 2, wrong: 'A difusão de O₂' },
 ] : [
   { name: 'pcr', id: 'summary-biologia-biotecnologia', alternate: 'Sem primers', result: '00', wrongStep: 0, wrong: 'Quebra cada fita em pedaços' },
