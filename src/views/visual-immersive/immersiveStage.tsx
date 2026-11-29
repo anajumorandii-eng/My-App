@@ -1,5 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { useLiveReducedMotion } from '../../hooks/useLiveReducedMotion';
+import { positionImmersiveLabel, type OverlayBox } from './immersiveLayout';
 import './PcrImmersion.css';
 
 /**
@@ -262,13 +263,14 @@ export function makeSphereSprites() {
  * Os limites são os medidos na PCR: a largura reservada inclui a folga das duas
  * ferramentas à direita, senão a etiqueta para debaixo do botão de aproximar.
  */
-export function placeHotspot(frame: ImmersiveFrame, anchor: { x: number; y: number }, hotspot: HTMLButtonElement | null, limits?: { minY?: number; minX?: number }) {
+export function placeHotspot(frame: ImmersiveFrame, anchor: { x: number; y: number }, hotspot: HTMLButtonElement | null, limits?: { minY?: number; minX?: number; canvasObstacles?: readonly OverlayBox[]; reserveBelow?: boolean }) {
   const { ctx, width, mobile, pal } = frame;
   const labelWidth = mobile ? 236 : 250;
   const x = Math.max(limits?.minX ?? 0, Math.min(width - labelWidth - 14, Math.max(mobile ? 18 : width * .47, anchor.x + 24)));
   const y = Math.max(limits?.minY ?? (mobile ? 236 : 240), Math.min(mobile ? 292 : 400, anchor.y - 20));
-  if (hotspot) { hotspot.style.left = x + 'px'; hotspot.style.top = y + 'px'; }
-  ctx.strokeStyle = pal.guia; ctx.lineWidth = .7; ctx.beginPath(); ctx.moveTo(anchor.x, anchor.y); ctx.lineTo(x, y); ctx.stroke();
+  const shell = hotspot?.closest<HTMLDivElement>('.cr-shell');
+  const placed = shell ? positionImmersiveLabel(shell, hotspot, { x, y }, limits?.canvasObstacles, limits?.reserveBelow) : { x, y };
+  ctx.strokeStyle = pal.guia; ctx.lineWidth = .7; ctx.beginPath(); ctx.moveTo(anchor.x, anchor.y); ctx.lineTo(placed.x, placed.y); ctx.stroke();
   ctx.fillStyle = pal.ponto; ctx.beginPath(); ctx.arc(anchor.x, anchor.y, 2.4, 0, Math.PI * 2); ctx.fill();
 }
 
