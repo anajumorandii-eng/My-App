@@ -1,28 +1,9 @@
-import type { ImmersivePhase } from './immersiveStage';
+import { diagramChapter, type DiagramChapter } from './comparisonChapter';
 
 export type WaveKey = 'som' | 'eco' | 'pulsos' | 'difracao' | 'interferencia' | 'corda' | 'tubo' | 'doppler';
 
-type WavePhase = ImmersivePhase & { model: number; diagram: string };
-type Comparison = Pick<WavePhase, 'model' | 'number' | 'unit' | 'text' | 'detail' | 'diagram'> & { label: string; option: string };
-export interface WaveChapter {
-  eyebrow: string;
-  phases: WavePhase[];
-  comparison: Comparison;
-  initialOption: string;
-}
-
-type PhaseInput = Pick<WavePhase, 'title' | 'rail' | 'text' | 'detail' | 'number' | 'unit' | 'model' | 'diagram' | 'predict'> & { label: string };
-function chapter(eyebrow: string, phases: PhaseInput[], initialOption: string, comparison: Comparison): WaveChapter {
-  return {
-    eyebrow, initialOption, comparison,
-    phases: phases.map((item, index) => ({
-      ...item, kicker: `${String(index + 1).padStart(2, '0')} / ${item.rail}`,
-      action: index === phases.length - 1 ? 'Rever a cena' : index === phases.length - 2 ? 'Comparar os casos' : 'Avançar',
-    })),
-  };
-}
-
-export const WAVE_CHAPTERS: Record<WaveKey, WaveChapter> = {
+const chapter = diagramChapter<number>;
+export const WAVE_CHAPTERS: Record<WaveKey, DiagramChapter<number>> = {
   som: chapter('Som e suas propriedades', [
     { title: ['O ar', 'oscila.'], rail: 'Propagação', number: '340', unit: 'm/s · neste exemplo', model: 1, label: 'Compressão',
       diagram: 'Uma membrana vibra no início de um tubo. Regiões com maior e menor densidade de partículas se propagam pelo ar.',
