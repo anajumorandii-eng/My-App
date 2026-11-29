@@ -32,6 +32,7 @@ As colisões são interseções de mais de 2 px em ambos os eixos. O roteiro inc
 
 - A etiqueta considera sua caixa visível e os obstáculos reais da cena, incluindo o indicador e a dica de gesto. O lugar livre mais próximo da posição preferida substitui os limites fixos que invadiam as legendas e os botões. O fio de chamada acompanha a nova posição, inclusive depois de girar a cena pelo teclado.
 - Em Lenz, a revisão da primeira correção encontrou a etiqueta sobre os polos do ímã, apesar de as caixas HTML estarem separadas. O posicionamento agora considera também o ímã, a espira e as legendas projetadas do canvas. No celular, a casca cresce pela folga medida quando falta espaço entre o objeto e a leitura; a reserva é recalculada ao mudar de etapa ou abrir uma explicação.
+- O redimensionamento do canvas comum ocorre no início do quadro, antes do desenho. O `ResizeObserver` agenda essa atualização: mudar o bitmap depois do desenho o apagava por um quadro quando a altura variava durante a animação de Lenz.
 - O tamanho e a largura do título passam a considerar o contêiner da cena. Na largura intermediária, usar apenas `7vw` e 46% da cena para o texto fazia o título da PCR ocupar quatro linhas.
 - A casca reserva espaço adicional quando a previsão ou o detalhe acrescentam texto. Isso impede a explicação de subir sobre a leitura numérica.
 - Geometrias, valores físicos, textos científicos, catálogo, revisões dos capítulos e chaves de progresso não foram modificados.
@@ -44,11 +45,13 @@ A execução integral de `npm test -- -- --pool=threads --maxWorkers=2` passou n
 
 O roteiro final passou nas 45 combinações: três cenas × cinco larguras (360, 390, 834, 1024 e 1440 px) × três condições (claro, escuro e claro com movimento reduzido). Em todas elas:
 
-- cinco etapas, cenário alternativo, detalhe, previsão incorreta e previsão com detalhe aberto sem colisão entre as caixas medidas;
+- cinco etapas, cenário alternativo, detalhe e uma previsão incorreta representativa, também com detalhe aberto, sem colisão entre as caixas medidas;
 - nenhum estouro horizontal, erro de execução/console ou resposta HTTP de erro;
 - pausa ou movimento reduzido conservando o quadro, giro pelo teclado alterando o desenho, foco visível e controles alcançáveis;
 - passagem para a leitura e abertura de Testar e Reconstruir;
 - fontes reais carregadas, incluindo Inter, Newsreader e Kalam.
+
+A continuidade da animação foi conferida em 600 quadros de Lenz no celular de 360×800, em tema claro: 300 nas etapas 1 e 4. A altura do canvas mudou durante as duas amostras, sem quadro vazio. A coleta lê um pixel do fundo após os callbacks de renderização e as notificações de redimensionamento; os dados ficam no campo `motion` do mesmo JSON de medidas.
 
 As medidas completas estão em [`depois/medidas.json`](depois/medidas.json). A coleta aguarda as fontes e três quadros de renderização para acompanhar o reposicionamento que usa `ResizeObserver`. Além das caixas HTML, o roteiro mede os textos `N`, `S`, `B induzido` e `face N/S` desenhados em Lenz e verifica se a etiqueta os encobre. Isso não substitui a inspeção visual do desenho. Os casos com movimento normal são pausados para medir a composição sem depender do instante da animação. As imagens mostram estados estáticos, com movimento pausado ou reduzido. O recorte isola a cena: os demais elementos da página ficam invisíveis somente durante a captura, pois a navegação fixa atravessava a imagem. As medidas e a conferência de alcance dos controles usam a página sem essa alteração.
 

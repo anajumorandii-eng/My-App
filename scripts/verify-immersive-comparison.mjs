@@ -38,6 +38,22 @@ async function settleScene(page) {
   });
 }
 
+async function movingFrames(scene) {
+  return scene.evaluate(async el => {
+    const canvas = el.querySelector('canvas'), ctx = canvas.getContext('2d'), heights = new Set();
+    let emptyFrames = 0;
+    for (let frame = 0; frame < 300; frame++) {
+      await new Promise(requestAnimationFrame);
+      // O timer observa também o ResizeObserver que roda após os callbacks de RAF.
+      await new Promise(resolve => setTimeout(resolve, 0));
+      heights.add(canvas.height);
+      const pixel = ctx.getImageData(1, 1, 1, 1).data;
+      if (pixel[0] + pixel[1] + pixel[2] === 0) emptyFrames++;
+    }
+    return { frames: 300, emptyFrames, heights: [...heights] };
+  });
+}
+
 // Instrumentação apenas da conferência: mede os polos e legendas que não têm DOM.
 function recordCanvasText() {
   window.__crivoCanvasText = new Map();
@@ -135,10 +151,22 @@ try {
       const scene = page.locator('.crivo-immersion');
       await scene.waitFor({ timeout: 60000 });
       await page.evaluate(() => document.fonts.ready);
+      const steps = scene.locator('.cr-step');
+      if (sceneSpec.name === 'lenz' && width === 360 && theme === 'light' && reducedMotion === 'no-preference') {
+        row.motion = [];
+        for (const index of [0, 3]) {
+          await steps.nth(index).click(); await settleScene(page);
+          const sampled = await movingFrames(scene);
+          row.motion.push({ phase: index + 1, ...sampled });
+          if (sampled.emptyFrames) row.issues.push(`animação etapa ${index + 1}: ${sampled.emptyFrames} quadros vazios`);
+        }
+        row.animationResizeObserved = row.motion.some(sampled => sampled.heights.length > 1);
+        if (!row.animationResizeObserved) row.issues.push('amostra animada não exercitou mudança de altura');
+        await steps.nth(0).click(); await settleScene(page);
+      }
       const pause = scene.locator('.cr-motion').first();
       if (reducedMotion === 'reduce') await expect(pause).toBeDisabled();
       else await pause.click();
-      const steps = scene.locator('.cr-step');
       for (let index = 0; index < 5; index++) {
         await steps.nth(index).click();
         await settleScene(page);
