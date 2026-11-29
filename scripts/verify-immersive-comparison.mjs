@@ -6,9 +6,12 @@ import path from 'node:path';
 import { chromium, expect } from '@playwright/test';
 
 const base = process.env.CRIVO_URL ?? 'http://127.0.0.1:3049';
-const output = process.env.CRIVO_COMPARISON_OUTPUT ?? 'docs/visual/comparativo-imersivas-2026-11-29/depois';
+const membranePilot = process.env.CRIVO_MEMBRANE_PILOT === '1';
+const output = process.env.CRIVO_COMPARISON_OUTPUT ?? (membranePilot ? 'docs/visual/piloto-transporte-membrana' : 'docs/visual/comparativo-imersivas-2026-11-29/depois');
 const smoke = process.env.CRIVO_SMOKE === '1';
-const scenes = [
+const scenes = membranePilot ? [
+  { name: 'membrana', id: 'summary-biologia-membranas-celulares', alternate: 'Sem ATP', result: '0', wrongStep: 2, wrong: 'A difusão de O₂' },
+] : [
   { name: 'pcr', id: 'summary-biologia-biotecnologia', alternate: 'Sem primers', result: '00', wrongStep: 0, wrong: 'Quebra cada fita em pedaços' },
   { name: 'lenz', id: 'summary-fisica-inducao-eletromagnetica-lei-de-lenz', alternate: 'Ímã parado', result: 'i = 0', wrongStep: 3, wrong: 'Máxima, porque o fluxo é máximo' },
   { name: 'molecula', id: 'summary-quimica-geometria-molecular', alternate: 'CO₂, linear', result: 'μ = 0', wrongStep: 2, wrong: 'Abre' },
@@ -78,7 +81,7 @@ function recordCanvasText() {
 if (process.env.CRIVO_CAPTURE_ONLY === '1') {
   const groups = new Map();
   for (const file of await fs.readdir(output)) {
-    const match = /^(pcr|lenz|molecula)-(\d+)-(light|dark)-etapa-(\d)\.png$/.exec(file);
+    const match = /^(pcr|lenz|molecula|membrana)-(\d+)-(light|dark)-etapa-(\d)\.png$/.exec(file);
     if (!match) continue;
     const [, name, width, theme, phase] = match;
     const key = `${name}-${width}-${theme}`;
@@ -88,6 +91,7 @@ if (process.env.CRIVO_CAPTURE_ONLY === '1') {
   try {
     for (const group of groups.values()) {
       const sceneSpec = scenes.find(scene => scene.name === group.name);
+      if (!sceneSpec) continue;
       const context = await browser.newContext({ viewport: { width: group.width, height: group.width < 641 ? 844 : 1000 }, locale: 'pt-BR', reducedMotion: 'reduce' });
       await context.addInitScript(theme => { localStorage.setItem('juju_onboarding', 'true'); localStorage.setItem('crivo_theme', theme); }, group.theme);
       const page = await context.newPage();
@@ -165,6 +169,15 @@ try {
         await steps.nth(0).click(); await settleScene(page);
       }
       const pause = scene.locator('.cr-motion').first();
+      if (membranePilot && reducedMotion !== 'reduce') {
+        await steps.nth(3).click();
+        await settleScene(page);
+        const canvas = scene.locator('canvas');
+        const firstFrame = await canvas.evaluate(el => el.toDataURL());
+        await page.waitForTimeout(180);
+        row.animatedTransport = firstFrame !== await canvas.evaluate(el => el.toDataURL());
+        if (!row.animatedTransport) row.issues.push('o ciclo da bomba não altera o desenho');
+      }
       if (reducedMotion === 'reduce') await expect(pause).toBeDisabled();
       else await pause.click();
       for (let index = 0; index < 5; index++) {
@@ -175,13 +188,30 @@ try {
         row.phases.push({ phase: index + 1, reading: await scene.locator('.cr-temp-number').innerText(), ...measured });
         row.issues.push(...measured.collisions.map(item => `etapa ${index + 1}: ${item.pair}`));
         if (measured.overflow) row.issues.push(`etapa ${index + 1}: estouro ${measured.overflow}px`);
-        if (((smoke || ([390, 1440].includes(width) && reducedMotion !== 'reduce')) && [0, 3, 4].includes(index)) || measured.collisions.length || (width === 1024 && index === 3 && reducedMotion === 'reduce')) {
+        const pilotRoutes = membranePilot && width === 390 && theme === 'light' && reducedMotion === 'no-preference' && [1, 2].includes(index);
+        if (pilotRoutes || ((smoke || ([390, 1440].includes(width) && reducedMotion !== 'reduce')) && [0, 3, 4].includes(index)) || measured.collisions.length || (width === 1024 && index === 3 && reducedMotion === 'reduce')) {
           const file = `${sceneSpec.name}-${width}-${theme}-etapa-${index + 1}.png`;
           await scene.screenshot({ path: path.join(output, file), style: captureStyle });
         }
       }
-      await scene.getByRole('button', { name: sceneSpec.alternate, exact: true }).click();
+      const comparisonFrame = membranePilot ? await scene.locator('canvas').evaluate(el => el.toDataURL()) : null;
+      const alternate = scene.getByRole('button', { name: sceneSpec.alternate, exact: true });
+      await alternate.click();
       await expect(scene.locator('.cr-temp-number')).toHaveText(sceneSpec.result);
+      if (membranePilot) {
+        await expect(alternate).toHaveAttribute('aria-pressed', 'true');
+        await settleScene(page);
+        row.alternate = await layout(page);
+        row.issues.push(...row.alternate.collisions.map(item => `sem ATP: ${item.pair}`));
+        const alternateFrame = await scene.locator('canvas').evaluate(el => el.toDataURL());
+        if (comparisonFrame === alternateFrame) row.issues.push('retirar ATP não altera o desenho');
+        if (width === 390 && theme === 'dark') {
+          await scene.screenshot({ path: path.join(output, 'membrana-390-dark-sem-atp.png'), style: captureStyle });
+        }
+        await scene.getByRole('button', { name: 'Com ATP', exact: true }).click();
+        await expect(scene.locator('.cr-temp-number')).toHaveText('3 : 2');
+        await alternate.click();
+      }
       await scene.locator('.cr-label').click();
       await expect(scene.locator('.cr-detail')).toBeVisible();
       await settleScene(page);
@@ -228,6 +258,20 @@ try {
       row.frozenFrame = before === await canvas.evaluate(el => el.toDataURL());
       if (!row.frozenFrame) row.issues.push('pausa ou movimento reduzido altera o quadro');
       row.fonts = await page.evaluate(() => [...document.fonts].filter(font => font.status === 'loaded').map(font => font.family));
+      if (membranePilot) {
+        const views = page.getByRole('group', { name: 'Vista do capítulo' });
+        await views.getByRole('button', { name: 'Esquema', exact: true }).click();
+        await expect(scene).toHaveCount(0);
+        const cases = page.getByRole('group', { name: 'Transporte pela membrana' });
+        await expect(cases).toBeVisible();
+        await cases.getByRole('button', { name: 'Osmose', exact: true }).click();
+        await expect(cases.getByRole('button', { name: 'Osmose', exact: true })).toHaveAttribute('aria-pressed', 'true');
+        const closeInspector = page.getByRole('button', { name: 'Fechar inspetor', exact: true });
+        if (await closeInspector.isVisible()) await closeInspector.click();
+        await views.getByRole('button', { name: 'Cena 3D', exact: true }).click();
+        await expect(scene).toBeVisible();
+        row.osmosisInScheme = true;
+      }
       await page.getByRole('button', { name: 'Continuar na leitura', exact: true }).click();
       await expect(page.locator('#visual-chapter-reading')).toBeFocused();
       row.readingHandoff = true;
