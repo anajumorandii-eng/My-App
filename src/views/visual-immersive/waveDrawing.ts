@@ -1,5 +1,5 @@
 import { dopplerGeometry } from '../../lib/wavesLab';
-import { positionImmersiveLabel } from './immersiveLayout';
+import { connectProjectedLabel, measureProjectedDiagram } from './immersiveLayout';
 import { paintBackdrop, type ImmersiveFrame } from './immersiveStage';
 import type { WaveKey } from './waveChapters';
 
@@ -259,33 +259,10 @@ const models: Record<WaveKey, Model> = { som: sound, eco: echo, pulsos: ropePuls
 
 export function paintWave(frame: ImmersiveFrame, key: WaveKey, value: number, shell: HTMLDivElement | null, hotspot: HTMLButtonElement | null) {
   if (!shell) return;
-  const { ctx, width, pal } = frame;
   paintBackdrop(frame, []);
-  const narrow = matchMedia('(max-width: 640px)').matches;
-  const box = shell.getBoundingClientRect();
-  const edge = (selector: string, property: 'bottom' | 'right') => {
-    const node = shell.querySelector(selector)?.getBoundingClientRect();
-    return node ? node[property] - (property === 'right' ? box.left : box.top) : 0;
-  };
-  const left = narrow ? 14 : Math.max(width * .29, edge('.cr-temp','right') + 22);
-  const right = width - (narrow ? 14 : 26);
-  const top = Math.ceil((narrow ? Math.max(edge('.cr-intro','bottom'),edge('.cr-temp','bottom'),edge('.cr-tools','bottom')) : edge('.cr-intro','bottom')) + 17);
-  const height = narrow ? 150 : 218;
-  const centerX = (left + right) / 2;
-  const scale = Math.min((right - left) / 520, height / 256) * (.88 + (frame.zoom - 1)*.4);
-  const s = surface(frame, centerX, top + height / 2, scale);
+  const diagram = measureProjectedDiagram(shell, frame.width, 150, 218);
+  const scale = Math.min(diagram.width / 520, diagram.height / 256) * (.88 + (frame.zoom - 1)*.4);
+  const s = surface(frame, diagram.x + diagram.width / 2, diagram.y + diagram.height / 2, scale);
   const anchor = s.project(models[key](s, value, frame.still ? 0 : frame.elapsed));
-  const position = positionImmersiveLabel(shell, hotspot, { x: centerX - 70, y: top + height + 31 }, [
-    { x: left - 4, y: top - 7, width: right - left + 8, height: height + 14 },
-  ], true);
-  ctx.strokeStyle = pal.guia;
-  ctx.lineWidth = 1;
-  ctx.beginPath();
-  ctx.moveTo(anchor.x, anchor.y);
-  ctx.lineTo(position.x, position.y);
-  ctx.stroke();
-  ctx.fillStyle = pal.ponto;
-  ctx.beginPath();
-  ctx.arc(anchor.x, anchor.y, 3, 0, 2*Math.PI);
-  ctx.fill();
+  connectProjectedLabel(frame.ctx, frame.pal, shell, hotspot, diagram, anchor, 31);
 }
