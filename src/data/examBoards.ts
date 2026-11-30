@@ -36,7 +36,7 @@ export const examBoards: ExamBoardEntry[] = [
   { slug: 'unicamp', name: 'Unicamp', questionBoard: 'UNICAMP', calendarBoard: 'Unicamp', discursiveBoard: 'Unicamp / Comvest', profileBoard: 'Unicamp', protocolBoard: 'Unicamp / Comvest', courses: ['medicina'] },
   { slug: 'unesp', name: 'Unesp', questionBoard: 'UNESP', calendarBoard: 'UNESP', discursiveBoard: 'Unesp / Vunesp', profileBoard: 'UNESP', protocolBoard: 'Unesp / Vunesp', courses: ['medicina', 'direito'] },
   { slug: 'enem', name: 'ENEM', questionBoard: 'ENEM', calendarBoard: 'ENEM', profileBoard: 'ENEM', courses: ['medicina', 'direito'] },
-  { slug: 'ufms', name: 'UFMS', calendarBoard: 'UFMS', profileBoard: 'UFMS', courses: ['medicina', 'direito'] },
+  { slug: 'ufms', name: 'UFMS', questionBoard: 'UFMS', calendarBoard: 'UFMS', profileBoard: 'UFMS', courses: ['medicina', 'direito'] },
   { slug: 'santa-casa', name: 'Santa Casa', calendarBoard: 'Santa Casa', courses: ['medicina'] },
   { slug: 'einstein', name: 'Einstein', calendarBoard: 'Einstein', courses: ['medicina'] },
   { slug: 'sirio-libanes', name: 'Sírio-Libanês', calendarBoard: 'Sírio-Libanês', courses: ['medicina'] },

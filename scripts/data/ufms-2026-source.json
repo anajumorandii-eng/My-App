@@ -1,0 +1,152 @@
+{
+ "board": "UFMS",
+ "year": 2026,
+ "phase": "Prova única · objetivas",
+ "version": "Inglês",
+ "examUrl": "https://ingresso.ufms.br/files/2026/08/Vestibular_PSV_UFMS_2026.pdf",
+ "answerKeyUrl": "https://ingresso.ufms.br/files/2025/12/edital_prograd_518.pdf",
+ "excludedNumbers": [
+  16
+ ],
+ "idPrefix": "ufms_2026",
+ "sourceFile": "UFMS_2026_caderno_presencial.pdf",
+ "totalQuestions": 60,
+ "firstNumber": 1,
+ "optionIds": "abcde",
+ "selectedNumbers": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30
+ ],
+ "answerKeyFormat": "ufms",
+ "keyMarker": "Edital N° 518/2025",
+ "examSha256": "bc1aa092fe6fef878956c6c24dc16d3149d299a207c5191d8efc746aadf372b4",
+ "answerKeySha256": "2fdee038e7be95b8cb11d0cd1abb4c569d9fa5e4bb12f25aa9e80408c7b210d1",
+ "answerKeyTextSha256": "2c9bf4f1b4cef546ea8519c24de4bb7a078add65360c37cb2b4658decc59cdf4",
+ "answerKeyTextFile": "gabaritos/UFMS/UFMS-2026_gabarito_definitivo_presencial.txt",
+ "itemsFile": "scripts/data/ufms-2026-expansao.json",
+ "notes": "Caderno presencial de 07/12/2025 e gabarito definitivo (Edital 518/2025, Anexo I). Questão 16 anulada. As questões 01 a 05 de Espanhol ficam fora: o currículo do app não tem Espanhol.",
+ "media": [
+  {
+   "page": 4,
+   "url": "/question-media/oficiais/ufms-2026/p04.webp",
+   "sha256": "8c1db1e2850a8974a2c13097254b614443d8a780f8a9cc9878b9ab908b9d63f5"
+  },
+  {
+   "page": 5,
+   "url": "/question-media/oficiais/ufms-2026/p05.webp",
+   "sha256": "fc3f11e31acd573da4c6bc1f42cabbc8f0173d7b9179b2fa3c096356bdaeabf1"
+  },
+  {
+   "page": 6,
+   "url": "/question-media/oficiais/ufms-2026/p06.webp",
+   "sha256": "d952f2f84514af99b5f052079ff0cf6f152b8a1d2b6c01f7b8829ea44eea91a6"
+  },
+  {
+   "page": 7,
+   "url": "/question-media/oficiais/ufms-2026/p07.webp",
+   "sha256": "1cd8418afcccb2288cd42714c0d0f383e1ca1f79fe7a64c41a9c3037964f88db"
+  },
+  {
+   "page": 8,
+   "url": "/question-media/oficiais/ufms-2026/p08.webp",
+   "sha256": "7e69a23029c596e9af075514dcb6b7ee45c8747a33382926013f430f2e8e7c52"
+  },
+  {
+   "page": 9,
+   "url": "/question-media/oficiais/ufms-2026/p09.webp",
+   "sha256": "1db98668d98b8d3f3700fe64687431c16f53841229b31669586e9501233750ac"
+  },
+  {
+   "page": 10,
+   "url": "/question-media/oficiais/ufms-2026/p10.webp",
+   "sha256": "2e1e2c3a3ea2a58cc1a810fb29c6bb6b92aad76b0fb066074f7fea558a7e1c32"
+  },
+  {
+   "page": 11,
+   "url": "/question-media/oficiais/ufms-2026/p11.webp",
+   "sha256": "6912c7f7d9aa270899d69e8931eb0652ea0f22ea19bee64c7c717f953fbf23a8"
+  },
+  {
+   "page": 12,
+   "url": "/question-media/oficiais/ufms-2026/p12.webp",
+   "sha256": "3058f9c6ae447990df543b0443926187624b7e0e266aea27a981e63a182788e4"
+  },
+  {
+   "page": 13,
+   "url": "/question-media/oficiais/ufms-2026/p13.webp",
+   "sha256": "ab78bc23a5a589ea24d3b3662bf8e9817e5bbb2abb6a00a71e414980b84ec258"
+  },
+  {
+   "page": 14,
+   "url": "/question-media/oficiais/ufms-2026/p14.webp",
+   "sha256": "5d79a4fc46edc968d6bd4f76e810870ab4ec9c98aa5cf613c87fb16765dc8dfe"
+  },
+  {
+   "page": 15,
+   "url": "/question-media/oficiais/ufms-2026/p15.webp",
+   "sha256": "dd8aa79295a51b2287e36612de39708d32e9d086d26bf6964befe5657ee76dc6"
+  },
+  {
+   "page": 16,
+   "url": "/question-media/oficiais/ufms-2026/p16.webp",
+   "sha256": "683c0531ef50a277b3376ebd3c6ab5ac59631a53b2b99264fcc2314daa5126f5"
+  },
+  {
+   "page": 17,
+   "url": "/question-media/oficiais/ufms-2026/p17.webp",
+   "sha256": "ad2a5d6c0ec2ee1fccc9238ad9ee296a8956ac95626ec374a7396ef17465fa36"
+  },
+  {
+   "page": 18,
+   "url": "/question-media/oficiais/ufms-2026/p18.webp",
+   "sha256": "3a94434a6020598aac7c452c828c05472c1f8a76e9e906c32b9cc9e9dc3a0ef7"
+  },
+  {
+   "page": 19,
+   "url": "/question-media/oficiais/ufms-2026/p19.webp",
+   "sha256": "b886a73566692bdcac88904935273ceae89bd06ad492da50a0199d289b86d8e1"
+  },
+  {
+   "page": 20,
+   "url": "/question-media/oficiais/ufms-2026/p20.webp",
+   "sha256": "6fcb00f8b58abd7b65fe1aa840dd109347631bad89cb60ecbf0c8c409e078d10"
+  },
+  {
+   "page": 21,
+   "url": "/question-media/oficiais/ufms-2026/p21.webp",
+   "sha256": "e43bd55b6434c7858ac0532b2c83369ebb26f98dad7a204bfa2de80661f131d6"
+  },
+  {
+   "page": 22,
+   "url": "/question-media/oficiais/ufms-2026/p22.webp",
+   "sha256": "ad12f33a04e0e998b302fe38b595c053a1b989c7f7521e168c31edb978af79e3"
+  }
+ ]
+}
