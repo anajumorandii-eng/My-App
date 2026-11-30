@@ -56,7 +56,20 @@ outro artefato que vá para o repositório. Isso vale só para a conversa.
 **Trabalhe em branches e abra PR automaticamente.** A instrução posterior da
 Ana Júlia, reafirmada em 03/10/2026, autoriza publicar alterações em outra
 branch e abrir PR sem pedir confirmação novamente. Ela substitui a decisão
-de trabalhar somente na `main` de 14/09/2026. Não faça merge automático.
+de trabalhar somente na `main` de 14/09/2026.
+
+**Merge automático é permitido** (Ana Júlia, 30/11/2026), e substitui a
+proibição anterior. Antes de fazer o merge de uma PR, todas estas condições
+precisam valer:
+- a implementação está completa, e a PR não é rascunho;
+- `npm run lint` está limpo e `npm test` está verde no commit final;
+- o CI da PR não está vermelho;
+- não há conflito com a `main`.
+
+Se faltar qualquer uma delas, a PR fica aberta e o bloqueio é registrado.
+PR em rascunho, aberta como checkpoint de trabalho incompleto, nunca recebe
+merge.
+
 Antes de editar, atualize e audite `origin/main` e confira PRs abertas para
 não repetir nem sobrescrever trabalho recente. Preserve alterações locais.
 
@@ -74,7 +87,7 @@ git switch -c fix/nome-da-correcao
 trabalho. Concluir as verificações obrigatórias, enviar a branch e abrir ou
 atualizar PR em rascunho quando a implementação estiver incompleta. Não
 encerrar como salvo apenas localmente; registrar qualquer bloqueio real de
-envio e o ponto exato de retomada. Nunca fazer merge automático.
+envio e o ponto exato de retomada. Checkpoint em rascunho não recebe merge.
 
 ## Comandos
 

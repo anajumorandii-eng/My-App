@@ -84,6 +84,6 @@ Os quatro achados específicos da auditoria foram tratados na Entrega A (#254), 
 - Testes dirigidos por frente; revisão conjunta antes de uma única sequência de TypeScript, build, navegador e suíte geral por entrega estabilizada. Repetir somente o necessário após mudança/falha real. Antes de cada push, cumprir os checks obrigatórios do repositório.
 - Navegador percorre todos os IDs alterados, reutilizando contexto/cache por tema/largura e retomando verificações interrompidas. Testar inicial/extremos e estados decisivos, geometria/leituras, colisões, teclado e redução de movimento. Não abrir novamente os 613 capítulos a cada lote.
 - Conferir capturas representativas de cada mecanismo e exceção, além das medições dos demais estados. Não usar aprovação de uma amostra como aprovação dos outros capítulos.
-- Enquanto o CI de uma PR executa, avançar a preparação/implementação de uma frente independente em worktree separado. Nenhum merge automático; atualizar a base se a responsável integrar outra PR.
+- Enquanto o CI de uma PR executa, avançar a preparação/implementação de uma frente independente em worktree separado. Merge automático permitido desde 30/11/2026 nas condições do `CLAUDE.md` (PR pronta, lint e testes verdes, CI sem falha, sem conflito); atualizar a base quando outra PR for integrada.
 
 Roteiro técnico da execução: [plano de implementação](superpowers/plans/2026-10-03-lotes-ampliados.md). A execução está autorizada pela instrução de prosseguir; não requer nova escolha de método a cada lote.
