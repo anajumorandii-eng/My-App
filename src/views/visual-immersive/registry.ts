@@ -3,6 +3,7 @@ import type { WaveKey } from './waveChapters';
 import type { CurrentAffairsSceneId } from './currentAffairsChapters';
 import type { CellSceneId } from './cellChapters';
 import type { MotionSceneId } from './motionChapters';
+import type { ARITHMETIC_CHAPTERS, ArithmeticKey } from './arithmeticChapters';
 
 export interface ImmersiveSceneProps { onPractice?: () => void }
 
@@ -67,6 +68,27 @@ const motionScenes = {
   'summary-fisica-aceleracao-vetorial': motionScene('summary-fisica-aceleracao-vetorial'),
 } satisfies Record<MotionSceneId, ReturnType<typeof motionScene>>;
 
+function arithmeticScene(kind: ArithmeticKey) {
+  return lazy(async () => {
+    const { default: ArithmeticImmersion } = await import('./ArithmeticImmersion');
+    return { default: function ChapterArithmeticScene() { return createElement(ArithmeticImmersion, { kind }); } };
+  });
+}
+
+const arithmeticScenes = {
+  'summary-matematica-o-sistema-de-numeracao-decimal': arithmeticScene('decimal'),
+  'summary-matematica-introducao-a-teoria-dos-numeros-inteiros': arithmeticScene('inteiros'),
+  'summary-matematica-razao-e-proporcao': arithmeticScene('razao'),
+  'summary-matematica-porcentagem': arithmeticScene('porcentagem'),
+  'summary-matematica-potencias-e-radicais': arithmeticScene('potencias'),
+  'summary-matematica-introducao-as-sequencias': arithmeticScene('primeirosTermos'),
+  'summary-matematica-sequencias': arithmeticScene('recorrencia'),
+  'summary-matematica-progressao-aritmetica': arithmeticScene('pa'),
+  'summary-matematica-progressao-geometrica': arithmeticScene('pg'),
+  'summary-matematica-tabelas-e-matrizes': arithmeticScene('matrizes'),
+  'summary-matematica-sistemas-de-equacoes': arithmeticScene('sistemas'),
+} satisfies Record<keyof typeof ARITHMETIC_CHAPTERS, ReturnType<typeof arithmeticScene>>;
+
 /** Cenas autorais em canvas, carregadas sob demanda pelo ID exato do capítulo. */
 export const IMMERSIVE_SCENES: Record<string, LazyExoticComponent<ComponentType<ImmersiveSceneProps>>> = {
   'summary-biologia-biotecnologia': lazy(() => import('./PcrImmersion')),
@@ -88,6 +110,7 @@ export const IMMERSIVE_SCENES: Record<string, LazyExoticComponent<ComponentType<
   ...currentAffairsScenes,
   ...cellScenes,
   ...motionScenes,
+  ...arithmeticScenes,
 };
 
 export const immersiveSceneFor = (chapterId: string) => IMMERSIVE_SCENES[chapterId] ?? null;

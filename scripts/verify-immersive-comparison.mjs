@@ -6,13 +6,16 @@ import path from 'node:path';
 import { chromium, expect } from '@playwright/test';
 
 const base = process.env.CRIVO_URL ?? 'http://127.0.0.1:3049';
-const motionBatch = process.env.CRIVO_MOTION_BATCH === '1';
-const cellBatch = !motionBatch && process.env.CRIVO_CELL_BATCH === '1';
-const currentAffairsBatch = !motionBatch && !cellBatch && process.env.CRIVO_CURRENT_AFFAIRS_BATCH === '1';
-const waveBatch = !motionBatch && !cellBatch && !currentAffairsBatch && process.env.CRIVO_WAVE_BATCH === '1';
-const chapterBatch = waveBatch || currentAffairsBatch || cellBatch || motionBatch;
+const arithmeticBatch = process.env.CRIVO_ARITHMETIC_BATCH === '1';
+const motionBatch = !arithmeticBatch && process.env.CRIVO_MOTION_BATCH === '1';
+const cellBatch = !arithmeticBatch && !motionBatch && process.env.CRIVO_CELL_BATCH === '1';
+const currentAffairsBatch = !arithmeticBatch && !motionBatch && !cellBatch && process.env.CRIVO_CURRENT_AFFAIRS_BATCH === '1';
+const waveBatch = !arithmeticBatch && !motionBatch && !cellBatch && !currentAffairsBatch && process.env.CRIVO_WAVE_BATCH === '1';
+const measureDiagramLabels = motionBatch || arithmeticBatch;
+const chapterBatch = waveBatch || currentAffairsBatch || cellBatch || measureDiagramLabels;
 const membranePilot = !chapterBatch && process.env.CRIVO_MEMBRANE_PILOT === '1';
-const defaultOutput = motionBatch ? 'docs/visual/lote-imersivo-cinematica-1'
+const defaultOutput = arithmeticBatch ? 'docs/visual/lote-imersivo-matematica-1'
+  : motionBatch ? 'docs/visual/lote-imersivo-cinematica-1'
   : cellBatch ? 'docs/visual/lote-imersivo-biologia-1'
   : currentAffairsBatch ? 'docs/visual/lote-imersivo-atualidades-1'
   : waveBatch ? 'docs/visual/lote-imersivo-ondas-1'
@@ -61,7 +64,20 @@ const motionScenes = [
   ['travessia', 'composicao-de-movimentos', 'Sem correnteza', '0 m', 'Mais de 3 s'],
   ['aceleracao', 'aceleracao-vetorial', 'Reta ganhando rapidez', 'aₜ', 'Na direção tangente'],
 ].map(([name, slug, alternate, result, wrong]) => ({ name, id: 'summary-fisica-' + slug, alternate, result, wrong, wrongStep: 0, motionStep: 1 }));
-const scenes = motionBatch ? motionScenes : cellBatch ? cellScenes : currentAffairsBatch ? currentAffairsScenes : waveBatch ? waveScenes : membranePilot ? [
+const arithmeticScenes = [
+  ['decimal', 'o-sistema-de-numeracao-decimal', '240', '240', 'Duas dezenas'],
+  ['inteiros', 'introducao-a-teoria-dos-numeros-inteiros', '25 peças', '1', '0'],
+  ['razao', 'razao-e-proporcao', 'Só acrescente base', '1:5', '1 de pigmento e 5 de base'],
+  ['porcentagem', 'porcentagem', 'Retirar 20 unidades', '100', '100'],
+  ['potencias', 'potencias-e-radicais', 'Área 36', '√36 = 6', 'Por 2'],
+  ['inicio', 'introducao-as-sequencias', 'Regra por trechos', '12', '12'],
+  ['recorrencia', 'sequencias', 'Fórmula direta', '11', '5'],
+  ['pa', 'progressao-aritmetica', 'Razão +1', '7', '13'],
+  ['pg', 'progressao-geometrica', 'Fator 3', '27', '15'],
+  ['matrizes', 'tabelas-e-matrizes', 'A₂₂ = 1', '3', 'A coluna inteira'],
+  ['sistemas', 'sistemas-de-equacoes', 'Retas paralelas', '0', 'Em qualquer ponto de uma reta'],
+].map(([name, slug, alternate, result, wrong]) => ({ name, id: 'summary-matematica-' + slug, alternate, result, wrong, wrongStep: 0, motionStep: 1 }));
+const scenes = arithmeticBatch ? arithmeticScenes : motionBatch ? motionScenes : cellBatch ? cellScenes : currentAffairsBatch ? currentAffairsScenes : waveBatch ? waveScenes : membranePilot ? [
   { name: 'membrana', id: 'summary-biologia-membranas-celulares', alternate: 'Sem ATP', result: '0', wrongStep: 2, wrong: 'A difusão de O₂' },
 ] : [
   { name: 'pcr', id: 'summary-biologia-biotecnologia', alternate: 'Sem primers', result: '00', wrongStep: 0, wrong: 'Quebra cada fita em pedaços' },
@@ -96,6 +112,24 @@ async function settleScene(page) {
     await document.fonts.ready;
     for (let frame = 0; frame < 3; frame++) await new Promise(requestAnimationFrame);
   });
+}
+
+async function captureScene(page, scene, file) {
+  const options = { path: path.join(output, file), style: captureStyle, animations: 'disabled' };
+  if (!arithmeticBatch) return scene.screenshot(options);
+  const viewport = page.viewportSize();
+  const bounds = await scene.boundingBox();
+  if (!viewport || !bounds) throw new Error('Cena sem área para captura');
+  const height = Math.max(viewport.height, Math.ceil(bounds.height) + 96);
+  try {
+    await page.setViewportSize({ width: viewport.width, height });
+    await scene.evaluate(el => el.scrollIntoView({ block: 'center' }));
+    await settleScene(page);
+    await scene.screenshot(options);
+  } finally {
+    await page.setViewportSize(viewport);
+    await settleScene(page);
+  }
 }
 
 async function movingFrames(scene) {
@@ -210,7 +244,7 @@ try {
   for (const sceneSpec of scenes) for (const [width, height, theme, reducedMotion] of cases) {
     const row = { scene: sceneSpec.name, width, height, theme, reducedMotion, phases: [], errors: [], network: [], issues: [] };
     const context = await browser.newContext({ viewport: { width, height }, locale: 'pt-BR', timezoneId: 'America/Sao_Paulo', hasTouch: width < 1024, reducedMotion });
-    await context.addInitScript(recordCanvasText, motionBatch);
+    await context.addInitScript(recordCanvasText, measureDiagramLabels);
     await context.addInitScript(theme => {
       localStorage.setItem('juju_onboarding', 'true');
       localStorage.setItem('crivo_theme', theme);
@@ -256,7 +290,7 @@ try {
         await steps.nth(index).click();
         await settleScene(page);
         const measured = await layout(page);
-        if (motionBatch && !measured.canvasText.length) row.issues.push('etapa ' + (index + 1) + ': legendas do desenho não medidas');
+        if (measureDiagramLabels && !measured.canvasText.length) row.issues.push('etapa ' + (index + 1) + ': legendas do desenho não medidas');
         if (sceneSpec.name === 'lenz' && measured.canvasText.length < 2) row.issues.push(`etapa ${index + 1}: polos não medidos`);
         row.phases.push({ phase: index + 1, reading: await scene.locator('.cr-temp-number').innerText(), ...measured });
         row.issues.push(...measured.collisions.map(item => `etapa ${index + 1}: ${item.pair}`));
@@ -267,7 +301,7 @@ try {
         const captureOriginal = !chapterBatch && (((smoke || ([390, 1440].includes(width) && reducedMotion !== 'reduce')) && [0, 3, 4].includes(index)) || (width === 1024 && index === 3 && reducedMotion === 'reduce'));
         if (captureBatch || captureMembrane || captureOriginal || measured.collisions.length) {
           const file = `${sceneSpec.name}-${width}-${theme}-etapa-${index + 1}.png`;
-          await scene.screenshot({ path: path.join(output, file), style: captureStyle, animations: 'disabled' });
+          await captureScene(page, scene, file);
         }
       }
       const alternateCase = scene.getByRole('button', { name: sceneSpec.alternate, exact: true });
@@ -284,7 +318,7 @@ try {
         row.issues.push(...row.comparison.collisions.map(item => `comparação: ${item.pair}`));
         if (width === 390 && theme === 'dark') {
           const file = membranePilot ? 'membrana-390-dark-sem-atp.png' : `${sceneSpec.name}-390-dark-comparacao.png`;
-          await scene.screenshot({ path: path.join(output, file), style: captureStyle, animations: 'disabled' });
+          await captureScene(page, scene, file);
         }
         if (membranePilot) {
           row.alternate = row.comparison;
