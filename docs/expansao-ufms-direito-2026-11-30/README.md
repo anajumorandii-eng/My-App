@@ -33,12 +33,17 @@ UFMS, transcritas e conferidas uma a uma.
 
 ## Próximas entregas
 
-1. **Banco de questões UFMS.** Transcrever as provas oficiais 2018–2026
-   (cadernos públicos em ingresso.ufms.br/vestibular; cerca de 540 objetivas),
-   com o gabarito definitivo de cada ano. Questão sem gabarito oficial
-   localizado não entra. Figuras recortadas da prova oficial passam por
-   `scripts/conferir-marca-dagua.py` mesmo sem marca esperada.
-   Com isso a UFMS ganha `questionBoard`, Simulado e Prioridades.
+1. **Banco de questões UFMS.** Em andamento. A prova de 2026 entrou inteira
+   (59 questões: Inglês 01–05, Português e Literatura 06–15, Matemática
+   17–30, Natureza 31–45 e Humanas 46–60) pelo sistema de lotes oficiais
+   (`scripts/data/ufms-2026-source.json`, formato `ufms` em
+   `officialAnswerKeys.ts`). A 16 foi anulada no gabarito definitivo e as
+   cinco de Espanhol ficam fora porque o currículo não tem a matéria. Faltam
+   as provas de 2018 a 2025, nos cadernos públicos de ingresso.ufms.br, cada
+   uma com o gabarito definitivo do ano. Para reimportar ou estender:
+   `npx tsx scripts/importar-expansao-oficial.ts scripts/data/ufms-<ano>-source.json <prova.pdf> <gabarito.pdf> [--write]`.
+   Com dois anos ou mais no banco, a aba Prioridades passa a ter o que
+   comparar.
 2. **Estratégia da UFMS** (`examPlaybooks`): tese, plano do dia e como cada
    área cobra, escritos a partir das questões transcritas, como na Famerp.
    Precisa dizer o que muda entre Medicina e Direito, porque os pesos mudam.
