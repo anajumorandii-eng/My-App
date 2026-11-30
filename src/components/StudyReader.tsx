@@ -20,7 +20,7 @@ export default function StudyReader({ title, content, sections, onClose }: { tit
   const displayTitle = context.work ? (specific && specific !== context.work ? `${context.work} · ${specific}` : context.work) : specific || context.topic || title;
   const kind = /^manual/i.test(context.purpose || title) ? 'Manual' : /^revis/i.test(context.purpose || title) ? 'Revisão' : /^aprofund/i.test(context.purpose || title) ? 'Aprofundamento' : /^resumo/i.test(context.purpose || title) ? 'Resumo' : 'Guia de estudo';
   const isLiterature = /literatura/i.test(context.subject || title);
-  const identity = readingIdentity(context.subject || (isLiterature ? 'Literatura' : undefined), context.topic);
+  const identity = readingIdentity(context.subject || (isLiterature ? 'Literatura' : undefined));
   // A capa preparada para o material vence; depois, a arte aprovada de
   // Literatura e o caderno neutro para a leitura sem matéria; as demais
   // matérias recebem a vinheta própria, desenhada em SVG.

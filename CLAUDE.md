@@ -484,9 +484,11 @@ verbos, e `ReadingVignette.tsx` desenha a vinheta em SVG.
 
 - **A matéria vem de `data-print-subject`**, com nomes variados ("Língua
   Portuguesa", "Gramática", "Língua Inglesa", "Entendimento de Texto").
-  `readingSubjectKey` reconhece os apelidos; o ateliê de Redação grava
-  "Língua Portuguesa" com tópico "Redação", e isso vira Redação. Material novo
-  com nome de matéria inédito cai na capa neutra: acrescente o apelido.
+  `readingSubjectKey` reconhece os apelidos. Não deduza a matéria do tópico:
+  o ateliê de Redação gravava "Língua Portuguesa" com o tema da estudante no
+  tópico, e a redação com tema preenchido abria como Gramática; o ateliê
+  agora grava "Redação". Material novo com nome de matéria inédito cai na
+  capa neutra: acrescente o apelido.
 - **O destaque substitui `--wine`** pela especificidade de `[data-subject]`,
   inclusive no tema noturno e na impressão. A cor não vem de
   `SUBJECT_REGISTRY`, desenhada para fundo escuro de cena; o teste confere

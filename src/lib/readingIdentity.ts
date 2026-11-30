@@ -86,8 +86,11 @@ export const READING_IDENTITIES: Record<ReadingSubjectKey, ReadingIdentity> = {
 };
 
 /** Os materiais chamam a mesma matéria por nomes diferentes: o banco grava
- *  "Língua Portuguesa", os resumos "Gramática", a Redação às vezes vem como
- *  "Língua Portuguesa" com tópico "Redação". */
+ *  "Língua Portuguesa", os resumos "Gramática", a Língua Inglesa às vezes
+ *  "Inglês". O ateliê de Redação gravava "Língua Portuguesa" com o tema da
+ *  estudante no tópico; uma regra que olhava o tópico só reconhecia a redação
+ *  antes de o tema ser digitado. A correção foi no ateliê, que agora grava
+ *  "Redação". */
 const ALIASES: Record<string, ReadingSubjectKey> = {
   matematica: 'matematica', fisica: 'fisica', quimica: 'quimica', biologia: 'biologia',
   historia: 'historia', geografia: 'geografia', filosofia: 'filosofia', sociologia: 'sociologia',
@@ -100,15 +103,11 @@ const ALIASES: Record<string, ReadingSubjectKey> = {
 
 const normalize = (value: string) => value.trim().normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 
-export function readingSubjectKey(subject?: string, topic?: string): ReadingSubjectKey | undefined {
-  const key = ALIASES[normalize(subject ?? '')];
-  // O ateliê de Redação grava a matéria como "Língua Portuguesa" e o tema
-  // como tópico; sem isto, a redação abriria com a identidade de gramática.
-  if (key === 'portugues' && /^reda[cç][aã]o/i.test(topic?.trim() ?? '')) return 'redacao';
-  return key;
+export function readingSubjectKey(subject?: string): ReadingSubjectKey | undefined {
+  return ALIASES[normalize(subject ?? '')];
 }
 
-export function readingIdentity(subject?: string, topic?: string): ReadingIdentity {
-  const key = readingSubjectKey(subject, topic);
+export function readingIdentity(subject?: string): ReadingIdentity {
+  const key = readingSubjectKey(subject);
   return key ? READING_IDENTITIES[key] : GENERAL_READING;
 }
