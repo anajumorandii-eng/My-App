@@ -2,6 +2,7 @@ import { podcastTargetBoards } from '../../src/lib/podcastConfig';
 import { reviewSummaryPrompt } from './reviewSummaryPrompt';
 import { STUDY_MATERIAL_QUALITY } from './studyMaterialQuality';
 import { AiTask } from './types';
+import { adaptPromptToCourse, payloadCourse } from './course';
 
 type Payload = Record<string, unknown>;
 
@@ -101,6 +102,10 @@ const text = (payload: Payload, field: string) => payload[field] as string;
 const number = (payload: Payload, field: string) => payload[field] as number;
 
 export function buildAiPrompt(task: AiTask, payload: Payload): string {
+  return adaptPromptToCourse(buildBasePrompt(task, payload), payloadCourse(payload));
+}
+
+function buildBasePrompt(task: AiTask, payload: Payload): string {
   switch (task) {
     case 'socratic':
       return [
