@@ -18,17 +18,17 @@ A Entrega A foi integrada em #254: [evidências dos 25 capítulos](visual-integr
 | Geografia | 63 | 1 | 0 | 0 |
 | Filosofia | 35 | 35 | 0 | 0 |
 | Sociologia | 27 | 27 | 0 | 0 |
-| Redação | 58 | 16 | 42 | 42 |
+| Redação | 58 | 31 | 27 | 27 |
 | Gramática | 26 | 26 | 0 | 0 |
 | Língua Inglesa | 17 | 17 | 0 | 0 |
 | Literatura | 37 | 37 | 0 | 0 |
 | Entendimento de Texto | 12 | 12 | 0 | 0 |
 | Atualidades | 1 | 0 | 1 | — |
-| **Total** | **613** | **255** | **43** | **42** |
+| **Total** | **613** | **270** | **28** | **27** |
 
-Os outros **315 capítulos tinham recomendação de preservar o mecanismo central**. Nenhuma destas categorias significa aprovação editorial integral: “tratado” refere-se ao achado registrado, e a fila contém recomendações que precisam ser reproduzidas antes da correção. Não são 43 bugs recém-reproduzidos. Um capítulo pode ter texto aprofundado e ainda precisar de representação visual, como os 42 de Redação ainda na fila.
+Os outros **315 capítulos tinham recomendação de preservar o mecanismo central**. Nenhuma destas categorias significa aprovação editorial integral: “tratado” refere-se ao achado registrado, e a fila contém recomendações que precisam ser reproduzidas antes da correção. Não são 28 bugs recém-reproduzidos. Um capítulo pode ter texto aprofundado e ainda precisar de representação visual, como os 42 de Redação ainda na fila.
 
-Os 42 resumos pendentes estão nos 612 registros de `deepSummaryContent.json`; COP30 é o capítulo adicional do catálogo. Eles foram vinculados aos IDs e aos mesmos lotes visuais para executar conteúdo e representação juntos. Há 568 registros com `rev: 2` e dois com `rev: 3`; não precisam ser reescritos indiscriminadamente. As revisões 3 corrigem dois defeitos concretos de Kant/Rawls, com releitura isolada. O inventário formal de qualidade continua separado: 532 sem revisão formal, 81 em validação, nenhuma aprovação registrada.
+Os 27 resumos pendentes (R3) estão nos 612 registros de `deepSummaryContent.json`; COP30 é o capítulo adicional do catálogo. Eles foram vinculados aos IDs e aos mesmos lotes visuais para executar conteúdo e representação juntos. Em 30/11/2026, há 504 registros com `rev: 2`, 78 com `rev: 3` e três com `rev: 4`; não precisam ser reescritos indiscriminadamente. As revisões 3 corrigem dois defeitos concretos de Kant/Rawls, com releitura isolada. O inventário formal de qualidade continua separado: 532 sem revisão formal, 81 em validação, nenhuma aprovação registrada.
 
 Fontes consultáveis: [fila completa JSON](FILA-VISUAL-2026-10-03.json), [planilha dos 43 pendentes](FILA-VISUAL-2026-10-03.csv), [auditoria histórica](REVISAO-VISUAL-INTEGRAL-2026-10-02.md). A fila guarda ID, matéria, lote, arquivos, achados e evidência de resolução; o JSON também vincula os 114 resumos pendentes. Verificar integridade com `node scripts/validar-fila-visual.mjs`.
 
@@ -48,7 +48,7 @@ Fontes consultáveis: [fila completa JSON](FILA-VISUAL-2026-10-03.json), [planil
 | H2 | 23 | Onze de Filosofia na Entrega L (#269) e doze de Sociologia na Entrega N; nenhum restante na proposta. Causalidade, camadas e tipologias: relações concretas, retorno materialista quando pertinente e classificações com critérios. |
 | H3 | 15 | Sete de Sociologia na Entrega K (#268) e oito de Filosofia na Entrega L (#269); nenhum restante na proposta. Escalas/critérios/eixos e casos próprios: meio-termo, diálogo/aporia, dialética, genealogia, mito/logos e Solidariedade. |
 | R1 — tratado na Entrega O | 16 | Oito pares de repertório/análise: referência, tese e consequência específicas; aprofundamento junto à cena. |
-| R2 | 15 | Projeto/gênero/introdução/conclusão, competências e modelos de texto; incluir contenção móvel de Competências. |
+| R2 — tratado na Entrega P | 15 | Projeto/gênero/introdução/conclusão, competências e modelos de texto; contenção móvel de Competências medida em 0 px. [Evidências](visual-integral-2026-11-30/entrega-p/README.md). |
 | R3 | 27 | Coletânea, argumento, dados, coesão, intervenção, direitos e revisão; mostrar operações em texto próprio e detalhamento da intervenção. |
 | A1 | 1 | COP30: atores, contexto de Belém, decisões e limites com fontes datadas. Pode integrar uma entrega maior de Humanas. |
 | **Total original** | **259** | F1/M1/HG1/LG2/H1/F2/F3/LG1 entregues: 125; fila restante: 134. |
@@ -71,7 +71,7 @@ Os quatro achados específicos da auditoria foram tratados na Entrega A (#254), 
 ## Trabalho geral fora da contagem de capítulos
 
 - **Contraste/acessibilidade:** as 44 combinações distintas de rota/regra/alvo foram reproduzidas e tratadas na PR #261, integrada; [auditoria de 05/10](AUDITORIA-GERAL-2026-10-05.md). Não repetir como reparos inéditos: 168 aberturas sem violações automáticas e 180 pares de ação/tema/fundo/estado acima de 4,5:1. Resultados axe incompletos e estados autenticados permanecem fora dessa certificação. Os 15 nomes de botão e nove nomes de select foram tratados no quinto lote; revalidar regressão, sem contabilizá-los como 24 novos reparos.
-- **Layout:** Independência e os rótulos históricos foram tratados; Competências permanece no lote R2. Personalizar, busca, Administração e navegação do iPad já têm reparos integrados; não repetir como pendências novas.
+- **Layout:** Independência e os rótulos históricos foram tratados; Competências foi medida sem transbordo na Entrega P (R2). Personalizar, busca, Administração e navegação do iPad já têm reparos integrados; não repetir como pendências novas.
 - **Texto:** executar os 70 aprofundamentos em conjunto com suas cenas, mantendo exemplos originais e a revisão de seções/recall. Histórico de tentativas permanece; a revisão editorial muda apenas os IDs de seções dos capítulos efetivamente reescritos conforme o mecanismo já existente.
 - **Fluxos com dados reais:** conferir sincronização/isolamento por conta, diagnóstico, Testar/Reconstruir, Caderno de Erros e telas com catálogo remoto em cenários autorizados. Falta de login na auditoria não prova bug de produção. Não enviar formulários, gerar custo externo ou limpar dados para “validar” uma tela sem uma ação explicitamente autorizada.
 - **Desempenho e compatibilidade:** medir abertura de capítulos/busca e interação no iPad/Safari real; reduzir custos de chunks carregados quando a medição justificar. O carregamento inicial já foi melhorado; o aviso de chunks grandes continua. Não declarar compatibilidade Safari a partir de Chromium.

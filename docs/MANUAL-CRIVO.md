@@ -427,6 +427,21 @@ o estado de cada um e a **legenda dos estados**.
 No celular, a prancha se divide em duas faces, **Essencial** e **Relações**,
 para evitar rolagem excessiva.
 
+**Oficina de redação.** Nos capítulos de repertório, análise de tema,
+estrutura, introdução e conclusão, o *Esquema* abre uma oficina com três
+botões de etapa, cada um ligado a uma seção do resumo. Em cada etapa você
+muda algo no texto e vê o efeito:
+
+- troca a **versão** de um trecho (fuga, tangência ou adequação; carta,
+  artigo ou dissertação; três finais de conclusão);
+- corrige um **defeito** e vê a nota da competência subir, sem compensar as
+  outras;
+- aplica o **critério de corte** ao brainstorm, ou **retira uma parte** do
+  parágrafo para ver o que falta.
+
+Os exemplos são autorais, escritos para o exercício: não são redações reais
+nem gabaritos oficiais.
+
 Uma resposta que corresponde a **outra** relação do mesmo mapa conta como
 *parcial*, não como erro: o conteúdo estava certo, o vínculo é que saiu
 trocado.

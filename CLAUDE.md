@@ -15,20 +15,26 @@ renomeadas.
 
 ## Estado atual e precedência — auditoria de 05/10/2026
 
-Base confirmada com `origin/main`: `4c6227f6998157275b7d7fd5db0b64a988e4dac5`.
-A Entrega E/Gramática foi integrada na PR #260; isolamento de Resumos e contraste na PR #261. A Entrega F (oito fundamentos de Literatura) foi integrada na PR #262. A Entrega G (século XIX) foi integrada na PR #263. A Entrega H (Machado e Modernismo até 30) foi integrada na PR #264. A Entrega I (45-1980) foi integrada na PR #266. A Entrega J (Literatura final) foi integrada na PR #267. A Entrega K (Sociologia do H3) foi integrada na PR #268. As Entregas L (19 de Filosofia) e N (12 de Sociologia do H2), que encerram Humanas, foram integradas juntas na PR #269. A Entrega O propõe os 16 capítulos R1 de Redação, com evidências em `docs/visual-integral-2026-10-06/entrega-o/README.md`. A fonte operacional é
+Base confirmada com `origin/main`: `cc8a7fe` (30/11/2026).
+A Entrega E/Gramática foi integrada na PR #260; isolamento de Resumos e contraste na PR #261. A Entrega F (oito fundamentos de Literatura) foi integrada na PR #262. A Entrega G (século XIX) foi integrada na PR #263. A Entrega H (Machado e Modernismo até 30) foi integrada na PR #264. A Entrega I (45-1980) foi integrada na PR #266. A Entrega J (Literatura final) foi integrada na PR #267. A Entrega K (Sociologia do H3) foi integrada na PR #268. As Entregas L (19 de Filosofia) e N (12 de Sociologia do H2), que encerram Humanas, foram integradas juntas na PR #269. A Entrega O tratou os 16 capítulos R1 de Redação (`docs/visual-integral-2026-10-06/entrega-o/README.md`). A Entrega P propõe os 15 capítulos R2, com evidências em `docs/visual-integral-2026-11-30/entrega-p/README.md`. A fonte operacional é
 `docs/PLANO-GERAL-CRIVO-2026-10-03.md` + `docs/FILA-VISUAL-2026-10-03.json`;
 as filas históricas da continuidade não são tarefas novas.
 
-- 613 capítulos com representação: 8 experimentos, 43 pranchas, 375 instrumentos
-  e 187 cenas; zero lacunas. Isso mede presença, não aprovação editorial.
-- 612 resumos profundos: 568 em revisão 2, dois em revisão 3 e 42 em revisão 1
-  (todos de Redação, R2 e R3).
-- Fila: 255 achados tratados, 43 pendentes, 315 mecanismos preservados.
-- Inventário formal: 532 não revisados, 81 em validação, zero aprovações
-  registradas. Não promover aprovação por contagem ou teste automático.
-- Humanas (H1, H2, H3) sem pendências na proposta. R1 tratado na proposta O. Próxima
-  entrega editorial/visual: R2/R3 (Redação, 42) e A1. Defeitos confirmados de persistência/acessibilidade podem
+- 613 capítulos de resumo com representação: 7 experimentos, 43 pranchas,
+  376 instrumentos e 187 cenas. O catálogo do Visual tem 634 entradas: as 21
+  a mais são capítulos de Atualidades (`atu-*`) sem artefato próprio, que
+  recebem o aviso como lacuna honesta. Isso mede presença, não aprovação
+  editorial.
+- 612 resumos profundos: 504 em revisão 2, 78 em revisão 3, três em revisão 4
+  e 27 em revisão 1 (todos de Redação, lote R3).
+- Fila: 270 achados tratados, 28 pendentes (R3 com 27 e A1 com 1), 315
+  mecanismos preservados.
+- Inventário formal (634 linhas): 553 não revisados, 81 em validação, zero
+  aprovações registradas. Não promover aprovação por contagem ou teste
+  automático.
+- Humanas (H1, H2, H3) sem pendências na proposta. R1 tratado na Entrega O e R2
+  na proposta P. Próxima entrega editorial/visual: R3 (Redação, 27), com A1
+  integrada. Defeitos confirmados de persistência/acessibilidade podem
   receber prioridade, conforme o plano geral.
 - A personalização visual vigente abrange **todas as matérias**. O escopo antigo
   limitado a Ciências foi substituído; seus números abaixo são históricos.
@@ -197,8 +203,9 @@ revisão no id das seções (`-editorial-v${rev}-`). **É isso que impede o
 progresso de leitura dos 612 capítulos de zerar** a cada mudança de texto: só o
 capítulo que mudou volta a pedir leitura. Ao reescrever, sempre suba o `rev`.
 
-Estado na proposta O: 570 de 612 com aprofundamento (568 em revisão 2 e dois
-em revisão 3). Resta Redação (42, R2 e R3), depois dos 16 de R1; Literatura (37), Filosofia (35) e Sociologia (27) foram tratadas. Executar
+Estado na proposta P: 585 de 612 com aprofundamento (504 em revisão 2, 78 em
+revisão 3 e três em revisão 4). Resta Redação R3 (27), depois dos 16 de R1 e
+dos 15 de R2; Literatura (37), Filosofia (35) e Sociologia (27) foram tratadas. Executar
 junto à fila visual por ID; LG3 continua; fundamentos (F, #262), século XIX
 (G, #263) Machado/Modernismo até 30 (H, #264), 45-1980 (I, #266) e os finais (J, #267) já foram tratados. Reconciliar a integração de K antes de repetir os capítulos. Não repetir Gramática.
 
@@ -309,6 +316,31 @@ defeito de "Inversão de Funções" abrindo "Função logarítmica".
 cartão o texto do nó 0 enquanto o `boardPair` coloria ali o nó 1.
 `pairContract.test.tsx` renderiza todo instrumento registrado e falha se isso
 voltar.
+
+### Oficina de redação
+
+`src/views/visual-instruments/WritingOperations.tsx` atende R1 e R2 (31
+capítulos). Cada estado cita literalmente uma seção do resumo
+(`WritingOperations.test.tsx` confere a âncora), e a cena mostra o efeito de
+uma decisão sobre um trecho: versões do mesmo trecho, notas por competência,
+corte do mapa de ideias, proporção da introdução, marcas da redação-modelo.
+Cena que só nomeia fatores ("quem lê / voz / função / efeito") foi o achado
+que tirou esses capítulos de `writingInstrumentLab.ts`; o R3 ainda está lá.
+
+- **A cena é remontada a cada estado** (`key={state}`). Dois estados seguidos
+  com versões reaproveitavam o índice escolhido, e o índice 2 num estado de
+  duas versões quebrava a tela.
+- **Botão interno não pode ter o nome de um estado.** O teste e a leitura por
+  leitor de tela procuram o estado pelo nome; "Tese" como versão e como
+  estado era ambíguo.
+- **Projeto de Texto saiu do experimento exato `argument`.** O experimento
+  vence o instrumento no resolvedor, e a lista de parágrafos escondia a
+  oficina. Ao trocar a representação, regenere a matriz (`npm run
+  visual:matrix`), o inventário (`UPDATE_VISUAL_QUALITY=1 npx vitest run
+  src/views/visualQuality.test.ts`) e `challenge-links.json`; subir o `rev`
+  muda os IDs de seção, e os testes desses arquivos falham até isso.
+- Para capturar, a tela abre na **Cena 3D**; a oficina fica no botão
+  **Esquema**.
 
 ### Anotação manuscrita
 
