@@ -677,12 +677,11 @@ da letra e cor da página no botão **Aa** (Marfim, Sálvia ou Noturno) e
 **Imprimir / salvar PDF**. Suas escolhas ficam guardadas no aparelho.
 
 A capa muda conforme a matéria: cada uma tem sua cor de destaque, uma
-vinheta própria (o compasso e a parábola em Matemática, a lente em Física, o
-frasco em Química, a folha em Biologia…), uma frase de abertura e três
+ilustração editorial em gravura e aquarela, uma frase de abertura e três
 palavras que resumem o que aquela leitura pede. Em Física, por exemplo,
 *Observar · Modelar · Prever*; em Redação, *Recorte · Argumento · Proposta*.
-Quando o material já tem uma capa ilustrada preparada, ela aparece no lugar da
-vinheta. O manual e outros materiais sem matéria mantêm a capa neutra do
+Quando o material já tem uma capa ilustrada preparada, ela tem prioridade.
+O manual e outros materiais sem matéria mantêm a capa neutra do
 caderno.
 
 ---

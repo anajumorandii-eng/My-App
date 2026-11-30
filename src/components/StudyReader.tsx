@@ -5,13 +5,23 @@ import type { ReadingSection } from '../lib/studyReading';
 import { readPrintCoverContext, preparedCoverIllustration } from '../lib/printCoverContext';
 import { readingPreferences, saveReadingPreferences, type ReadingTheme } from '../lib/readingPreferences';
 import { readingIdentity, type ReadingSubjectKey } from '../lib/readingIdentity';
-import { ReadingVignette } from './ReadingVignette';
 import './studyReader.css';
 
-const editorialCovers: Partial<Record<ReadingSubjectKey, string>> = {
+const editorialCovers: Record<ReadingSubjectKey, string> = {
   matematica: '/reading/editorial/matematica.webp',
-  historia: '/reading/editorial/historia.webp',
+  fisica: '/reading/editorial/fisica.webp',
+  quimica: '/reading/editorial/quimica.webp',
   biologia: '/reading/editorial/biologia.webp',
+  historia: '/reading/editorial/historia.webp',
+  geografia: '/reading/editorial/geografia.webp',
+  filosofia: '/reading/editorial/filosofia.webp',
+  sociologia: '/reading/editorial/sociologia.webp',
+  literatura: '/reading/literature.png',
+  redacao: '/reading/editorial/redacao.webp',
+  portugues: '/reading/editorial/portugues.webp',
+  leitura: '/reading/editorial/leitura.webp',
+  ingles: '/reading/editorial/ingles.webp',
+  atualidades: '/reading/editorial/atualidades.webp',
 };
 
 export default function StudyReader({ title, content, sections, onClose }: { title: string; content: HTMLElement; sections: ReadingSection[]; onClose: () => void }) {
@@ -30,7 +40,7 @@ export default function StudyReader({ title, content, sections, onClose }: { tit
   const prepared = preparedCoverIllustration(contextRoot);
   const editorial = identity.key === 'geral' ? undefined : editorialCovers[identity.key];
   const usesEditorialCover = !prepared && Boolean(editorial);
-  const art = prepared || editorial || (identity.key === 'literatura' ? '/reading/literature.png' : identity.key === 'geral' ? '/reading/notebook.png' : undefined);
+  const art = prepared || editorial || '/reading/notebook.png';
   const close = () => { dialog.current?.close(); onClose(); };
   useEffect(() => {
     article.current?.replaceChildren(content);
@@ -86,7 +96,7 @@ export default function StudyReader({ title, content, sections, onClose }: { tit
         <header className={`study-reader-hero${usesEditorialCover ? ' study-reader-hero-editorial' : ''}`} id={headingId} tabIndex={-1}>
           <div className="study-reader-meta"><span>{kind}</span>{context.subject && <small>{context.subject}</small>}{context.board && <small>{context.board}</small>}</div>
           <h1>{displayTitle}</h1><p className="study-reader-deck">{isLiterature && /contempor[aâ]nea/i.test(displayTitle) ? 'Vozes, memória e formas de narrar.' : context.purpose && context.purpose.toLocaleLowerCase('pt-BR') !== kind.toLocaleLowerCase('pt-BR') ? context.purpose : identity.deck}</p>
-          {art || identity.key === 'geral' || identity.key === 'literatura' ? <img className="study-reader-hero-art" src={art} alt="" aria-hidden="true" decoding="async" /> : <ReadingVignette className="study-reader-hero-art" subject={identity.key} />}
+          <img className="study-reader-hero-art" src={art} alt="" aria-hidden="true" decoding="async" />
           <div className="study-reader-hero-bottom"><span><BookOpen aria-hidden="true" />Caderno de leitura · Crivo</span><em>{identity.verbs.join(' · ')}</em></div>
         </header>
         <div ref={article} className="study-reader-content" />

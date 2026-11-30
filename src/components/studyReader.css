@@ -106,12 +106,8 @@
 .study-reader[data-subject]{--wine:var(--subject-accent)}
 .study-reader[data-subject][data-theme=night]{--wine:var(--subject-accent-night)}
 @media print{.study-reader[data-subject][data-theme]{--wine:var(--subject-accent)}}
-.study-reader svg.study-reader-hero-art{overflow:visible}
-/* A arte da capa fica em posição absoluta: com título de uma ou duas linhas,
-   a linha dos verbos subia e passava por baixo dela — nas vinhetas novas e
-   já nas artes de Literatura e do caderno (fundo da arte em 404 px, verbos em
-   334 px a 1366). A capa agora tem altura mínima para conter a caixa da arte
-   (45 + 227 px), e a linha dos verbos vai para o fim dela. */
+/* As capas neutra e preparada usam arte absoluta. A altura mínima reserva
+   espaço para ela antes do rodapé, inclusive quando o título é curto. */
 .study-reader-hero{display:flex;flex-direction:column;min-height:330px}
 .study-reader-deck{margin-bottom:54px}
 .study-reader-hero-bottom{margin-top:auto}

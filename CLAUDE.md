@@ -480,7 +480,8 @@ Até 30/11/2026, toda leitura tinha a mesma capa: vinheta de caderno, "Seu
 caderno de leitura.", "Recordar · Conectar · Aplicar" e destaque vinho; só
 Literatura trocava a imagem. Agora `src/lib/readingIdentity.ts` (módulo puro,
 em `node:test`) dá a cada matéria destaque, frase, nota do índice e três
-verbos, e `ReadingVignette.tsx` desenha a vinheta em SVG.
+verbos. A PR #500 introduziu as vinhetas desenhadas em SVG. A capa editorial
+amplia a arte e usa uma composição com espaço próprio para o texto.
 
 - **A matéria vem de `data-print-subject`**, com nomes variados ("Língua
   Portuguesa", "Gramática", "Língua Inglesa", "Entendimento de Texto").
@@ -493,13 +494,13 @@ verbos, e `ReadingVignette.tsx` desenha a vinheta em SVG.
   inclusive no tema noturno e na impressão. A cor não vem de
   `SUBJECT_REGISTRY`, desenhada para fundo escuro de cena; o teste confere
   4,5:1 contra Marfim, Sálvia e Noturno.
-- **Ordem da arte:** capa preparada para o material, depois
-  `literature.png` (aprovada) para Literatura e `notebook.png` para a leitura
-  sem matéria; as outras matérias recebem a vinheta. A vinheta é decoração:
-  sem texto, número ou fórmula.
-- **A capa tem altura mínima** (330 px no computador): a arte é absoluta, e
-  com título curto a linha dos verbos passava por baixo dela, também nas
-  artes antigas.
+- **Ordem da arte:** capa preparada para o material, arte editorial da matéria
+  (a arte aprovada `literature.png` em Literatura) e `notebook.png` na leitura
+  sem matéria. As artes editoriais são decorativas e as novas imagens ficam
+  em `public/reading/editorial/`.
+- **Composição:** texto e arte editorial ficam em colunas próprias no desktop.
+  Em telas menores, a ilustração fica abaixo do texto. A capa neutra e a
+  preparada mantêm o encaixe original.
 
 ## Cronograma na aba Revisões
 

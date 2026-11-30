@@ -122,7 +122,7 @@ it('a leitura usa o título do recorte e retira somente cabeçalhos bibliográfi
  expect(content.querySelectorAll('h2')).toHaveLength(3);
 });
 
-it('cada matéria abre com destaque, frase, verbos e vinheta próprios', async () => {
+it('mantém destaque, frase, verbos e nota do índice com a nova capa', async () => {
   // Antes, toda leitura abria com o mesmo caderno, "Seu caderno de leitura." e
   // "Recordar · Conectar · Aplicar"; só Literatura trocava a imagem.
   const content = document.createElement('article');
@@ -136,8 +136,6 @@ it('cada matéria abre com destaque, frase, verbos e vinheta próprios', async (
   expect(dialog).toHaveTextContent('Do que se vê ao que reage.');
   expect(dialog).toHaveTextContent('Identificar · Equacionar · Proporcionar');
   expect(dialog).toHaveTextContent('Conservar a massa.');
-  expect(dialog.querySelector('[data-reading-vignette="quimica"]')).toHaveAttribute('aria-hidden', 'true');
-  expect(dialog.querySelector('img.study-reader-hero-art')).toBeNull();
 });
 
 it('Literatura e a leitura sem matéria mantêm as artes aprovadas', async () => {
@@ -149,6 +147,7 @@ it('Literatura e a leitura sem matéria mantêm as artes aprovadas', async () =>
     fireEvent.click(screen.getByRole('button', { name: 'Leitura Crivo' }));
     const dialog = await screen.findByRole('dialog');
     expect(dialog.querySelector('img.study-reader-hero-art')).toHaveAttribute('src', image);
+    expect(Boolean(dialog.querySelector('.study-reader-hero-editorial'))).toBe(Boolean(subject));
     expect(dialog).toHaveTextContent(verbs);
     view.unmount();
   }
@@ -156,8 +155,18 @@ it('Literatura e a leitura sem matéria mantêm as artes aprovadas', async () =>
 
 it.each([
   ['Matemática', 'matematica'],
-  ['História', 'historia'],
+  ['Física', 'fisica'],
+  ['Química', 'quimica'],
   ['Biologia', 'biologia'],
+  ['História', 'historia'],
+  ['Geografia', 'geografia'],
+  ['Filosofia', 'filosofia'],
+  ['Sociologia', 'sociologia'],
+  ['Redação', 'redacao'],
+  ['Gramática', 'portugues'],
+  ['Entendimento de Texto', 'leitura'],
+  ['Língua Inglesa', 'ingles'],
+  ['Atualidades', 'atualidades'],
 ])('abre a capa editorial para %s', async (subject, key) => {
   const content = document.createElement('article');
   content.dataset.printSubject = subject;
@@ -183,6 +192,5 @@ it('a capa preparada para o material continua vencendo a capa da matéria', asyn
   const dialog = await screen.findByRole('dialog');
   expect(dialog.querySelector('img.study-reader-hero-art')).toHaveAttribute('src', art);
   expect(dialog.querySelector('.study-reader-hero-editorial')).toBeNull();
-  expect(dialog.querySelector('[data-reading-vignette]')).toBeNull();
   expect(dialog).toHaveTextContent('Contexto · Processo · Permanência');
 });
