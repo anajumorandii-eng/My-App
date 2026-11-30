@@ -15,8 +15,8 @@ renomeadas.
 
 ## Estado atual e precedência — auditoria de 05/10/2026
 
-Base confirmada com `origin/main`: `cc8a7fe` (30/11/2026).
-A Entrega E/Gramática foi integrada na PR #260; isolamento de Resumos e contraste na PR #261. A Entrega F (oito fundamentos de Literatura) foi integrada na PR #262. A Entrega G (século XIX) foi integrada na PR #263. A Entrega H (Machado e Modernismo até 30) foi integrada na PR #264. A Entrega I (45-1980) foi integrada na PR #266. A Entrega J (Literatura final) foi integrada na PR #267. A Entrega K (Sociologia do H3) foi integrada na PR #268. As Entregas L (19 de Filosofia) e N (12 de Sociologia do H2), que encerram Humanas, foram integradas juntas na PR #269. A Entrega O tratou os 16 capítulos R1 de Redação (`docs/visual-integral-2026-10-06/entrega-o/README.md`). A Entrega P propõe os 15 capítulos R2, com evidências em `docs/visual-integral-2026-11-30/entrega-p/README.md`. A fonte operacional é
+Base confirmada com `origin/main`: `baa56d9` (30/11/2026).
+A Entrega E/Gramática foi integrada na PR #260; isolamento de Resumos e contraste na PR #261. A Entrega F (oito fundamentos de Literatura) foi integrada na PR #262. A Entrega G (século XIX) foi integrada na PR #263. A Entrega H (Machado e Modernismo até 30) foi integrada na PR #264. A Entrega I (45-1980) foi integrada na PR #266. A Entrega J (Literatura final) foi integrada na PR #267. A Entrega K (Sociologia do H3) foi integrada na PR #268. As Entregas L (19 de Filosofia) e N (12 de Sociologia do H2), que encerram Humanas, foram integradas juntas na PR #269. A Entrega O tratou os 16 capítulos R1 de Redação (`docs/visual-integral-2026-10-06/entrega-o/README.md`). A Entrega P (15 capítulos R2) foi integrada na PR #499, com evidências em `docs/visual-integral-2026-11-30/entrega-p/README.md`. A fonte operacional é
 `docs/PLANO-GERAL-CRIVO-2026-10-03.md` + `docs/FILA-VISUAL-2026-10-03.json`;
 as filas históricas da continuidade não são tarefas novas.
 
@@ -33,7 +33,7 @@ as filas históricas da continuidade não são tarefas novas.
   aprovações registradas. Não promover aprovação por contagem ou teste
   automático.
 - Humanas (H1, H2, H3) sem pendências na proposta. R1 tratado na Entrega O e R2
-  na proposta P. Próxima entrega editorial/visual: R3 (Redação, 27), com A1
+  na Entrega P (#499). Próxima entrega editorial/visual: R3 (Redação, 27), com A1
   integrada. Defeitos confirmados de persistência/acessibilidade podem
   receber prioridade, conforme o plano geral.
 - A personalização visual vigente abrange **todas as matérias**. O escopo antigo
@@ -203,7 +203,7 @@ revisão no id das seções (`-editorial-v${rev}-`). **É isso que impede o
 progresso de leitura dos 612 capítulos de zerar** a cada mudança de texto: só o
 capítulo que mudou volta a pedir leitura. Ao reescrever, sempre suba o `rev`.
 
-Estado na proposta P: 585 de 612 com aprofundamento (504 em revisão 2, 78 em
+Estado após a Entrega P (#499): 585 de 612 com aprofundamento (504 em revisão 2, 78 em
 revisão 3 e três em revisão 4). Resta Redação R3 (27), depois dos 16 de R1 e
 dos 15 de R2; Literatura (37), Filosofia (35) e Sociologia (27) foram tratadas. Executar
 junto à fila visual por ID; LG3 continua; fundamentos (F, #262), século XIX
@@ -472,6 +472,32 @@ Decorrências que devem ser preservadas:
   corrija o dado**: o mesmo texto é gravado em `matchedElements` a cada
   tentativa, e renomeá-lo orfanaria a evidência já registrada. A tela corrige só
   a inicial, na exibição.
+
+## Leitura Crivo por matéria
+
+`src/components/StudyReader.tsx` abre qualquer material em página inteira.
+Até 30/11/2026, toda leitura tinha a mesma capa: vinheta de caderno, "Seu
+caderno de leitura.", "Recordar · Conectar · Aplicar" e destaque vinho; só
+Literatura trocava a imagem. Agora `src/lib/readingIdentity.ts` (módulo puro,
+em `node:test`) dá a cada matéria destaque, frase, nota do índice e três
+verbos, e `ReadingVignette.tsx` desenha a vinheta em SVG.
+
+- **A matéria vem de `data-print-subject`**, com nomes variados ("Língua
+  Portuguesa", "Gramática", "Língua Inglesa", "Entendimento de Texto").
+  `readingSubjectKey` reconhece os apelidos; o ateliê de Redação grava
+  "Língua Portuguesa" com tópico "Redação", e isso vira Redação. Material novo
+  com nome de matéria inédito cai na capa neutra: acrescente o apelido.
+- **O destaque substitui `--wine`** pela especificidade de `[data-subject]`,
+  inclusive no tema noturno e na impressão. A cor não vem de
+  `SUBJECT_REGISTRY`, desenhada para fundo escuro de cena; o teste confere
+  4,5:1 contra Marfim, Sálvia e Noturno.
+- **Ordem da arte:** capa preparada para o material, depois
+  `literature.png` (aprovada) para Literatura e `notebook.png` para a leitura
+  sem matéria; as outras matérias recebem a vinheta. A vinheta é decoração:
+  sem texto, número ou fórmula.
+- **A capa tem altura mínima** (330 px no computador): a arte é absoluta, e
+  com título curto a linha dos verbos passava por baixo dela, também nas
+  artes antigas.
 
 ## Cronograma na aba Revisões
 

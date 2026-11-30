@@ -3,6 +3,7 @@ import { cleanup, fireEvent, render, screen, within } from '@testing-library/rea
 import { StudyReaderButton } from './StudyReaderButton';
 import { prepareStudyReading, summaryReadingContent } from '../lib/studyReading';
 import type { InteractiveSummary } from '../types/summary';
+import { coverContextKey, readPrintCoverContext } from '../lib/printCoverContext';
 
 const descriptors = [
   [HTMLDialogElement.prototype, 'showModal'], [HTMLDialogElement.prototype, 'close'], [Element.prototype, 'scrollIntoView'],
@@ -115,4 +116,51 @@ it('a leitura usa o título do recorte e retira somente cabeçalhos bibliográfi
  expect(dialog).not.toHaveTextContent('CRIVO — Literatura Contemporânea: revisão estratégica');
  expect(dialog).toHaveTextContent('Salvo em uma edição anterior');
  expect(content.querySelectorAll('h2')).toHaveLength(3);
+});
+
+it('cada matéria abre com destaque, frase, verbos e vinheta próprios', async () => {
+  // Antes, toda leitura abria com o mesmo caderno, "Seu caderno de leitura." e
+  // "Recordar · Conectar · Aplicar"; só Literatura trocava a imagem.
+  const content = document.createElement('article');
+  Object.assign(content.dataset, { printSubject: 'Química', printTopic: 'Termoquímica' });
+  content.innerHTML = '<h2>Entalpia</h2><p>Texto.</p>';
+  render(<StudyReaderButton title="Química" getContent={() => content} />);
+  fireEvent.click(screen.getByRole('button', { name: 'Leitura Crivo' }));
+  const dialog = await screen.findByRole('dialog');
+  expect(dialog).toHaveAttribute('data-subject', 'quimica');
+  expect(dialog.style.getPropertyValue('--subject-accent')).toBe('#1D6352');
+  expect(dialog).toHaveTextContent('Do que se vê ao que reage.');
+  expect(dialog).toHaveTextContent('Identificar · Equacionar · Proporcionar');
+  expect(dialog).toHaveTextContent('Conservar a massa.');
+  expect(dialog.querySelector('[data-reading-vignette="quimica"]')).toHaveAttribute('aria-hidden', 'true');
+  expect(dialog.querySelector('img.study-reader-hero-art')).toBeNull();
+});
+
+it('Literatura e a leitura sem matéria mantêm as artes aprovadas', async () => {
+  for (const [subject, image, verbs] of [['Literatura', '/reading/literature.png', 'Contexto · Forma · Sentido'], ['', '/reading/notebook.png', 'Recordar · Conectar · Aplicar']]) {
+    const content = document.createElement('article');
+    if (subject) content.dataset.printSubject = subject;
+    content.innerHTML = '<h2>Seção</h2><p>Texto.</p>';
+    const view = render(<StudyReaderButton title="Manual do CRIVO" getContent={() => content} />);
+    fireEvent.click(screen.getByRole('button', { name: 'Leitura Crivo' }));
+    const dialog = await screen.findByRole('dialog');
+    expect(dialog.querySelector('img.study-reader-hero-art')).toHaveAttribute('src', image);
+    expect(dialog).toHaveTextContent(verbs);
+    view.unmount();
+  }
+});
+
+it('a capa preparada para o material continua vencendo a vinheta da matéria', async () => {
+  const content = document.createElement('article');
+  Object.assign(content.dataset, { printSubject: 'Física', printTopic: 'Óptica' });
+  const art = 'data:image/png;base64,iVBORw0KGgo=';
+  content.dataset.printGeneratedArt = art;
+  content.dataset.printGeneratedContext = coverContextKey(readPrintCoverContext(content));
+  content.innerHTML = '<h2>Lentes</h2><p>Texto.</p>';
+  render(<StudyReaderButton title="Física" getContent={() => content} />);
+  fireEvent.click(screen.getByRole('button', { name: 'Leitura Crivo' }));
+  const dialog = await screen.findByRole('dialog');
+  expect(dialog.querySelector('img.study-reader-hero-art')).toHaveAttribute('src', art);
+  expect(dialog.querySelector('[data-reading-vignette]')).toBeNull();
+  expect(dialog).toHaveTextContent('Observar · Modelar · Prever');
 });

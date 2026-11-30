@@ -4,6 +4,8 @@ import { ArrowLeft, BookOpen, PanelLeft, Printer, Minus, Plus } from 'lucide-rea
 import type { ReadingSection } from '../lib/studyReading';
 import { readPrintCoverContext, preparedCoverIllustration } from '../lib/printCoverContext';
 import { readingPreferences, saveReadingPreferences, type ReadingTheme } from '../lib/readingPreferences';
+import { readingIdentity } from '../lib/readingIdentity';
+import { ReadingVignette } from './ReadingVignette';
 import './studyReader.css';
 
 export default function StudyReader({ title, content, sections, onClose }: { title: string; content: HTMLElement; sections: ReadingSection[]; onClose: () => void }) {
@@ -18,7 +20,12 @@ export default function StudyReader({ title, content, sections, onClose }: { tit
   const displayTitle = context.work ? (specific && specific !== context.work ? `${context.work} · ${specific}` : context.work) : specific || context.topic || title;
   const kind = /^manual/i.test(context.purpose || title) ? 'Manual' : /^revis/i.test(context.purpose || title) ? 'Revisão' : /^aprofund/i.test(context.purpose || title) ? 'Aprofundamento' : /^resumo/i.test(context.purpose || title) ? 'Resumo' : 'Guia de estudo';
   const isLiterature = /literatura/i.test(context.subject || title);
-  const art = preparedCoverIllustration(contextRoot) || (isLiterature ? '/reading/literature.png' : '/reading/notebook.png');
+  const identity = readingIdentity(context.subject || (isLiterature ? 'Literatura' : undefined), context.topic);
+  // A capa preparada para o material vence; depois, a arte aprovada de
+  // Literatura e o caderno neutro para a leitura sem matéria; as demais
+  // matérias recebem a vinheta própria, desenhada em SVG.
+  const prepared = preparedCoverIllustration(contextRoot);
+  const art = prepared || (identity.key === 'literatura' ? '/reading/literature.png' : identity.key === 'geral' ? '/reading/notebook.png' : undefined);
   const close = () => { dialog.current?.close(); onClose(); };
   useEffect(() => {
     article.current?.replaceChildren(content);
@@ -46,7 +53,7 @@ export default function StudyReader({ title, content, sections, onClose }: { tit
     const element = dialog.current!;
     setProgress(element.scrollHeight > element.clientHeight ? element.scrollTop / (element.scrollHeight - element.clientHeight) * 100 : 0);
   };
-  return createPortal(<dialog ref={dialog} className="study-reader study-reader-dialog" data-theme={preferences.theme} style={{ '--reading-size': `${preferences.fontSize}px` } as CSSProperties} aria-label={title} onScroll={updateProgress} onCancel={event => {
+  return createPortal(<dialog ref={dialog} className="study-reader study-reader-dialog" data-theme={preferences.theme} data-subject={identity.key} style={{ '--reading-size': `${preferences.fontSize}px`, '--subject-accent': identity.accent, '--subject-accent-night': identity.accentNight } as CSSProperties} aria-label={title} onScroll={updateProgress} onCancel={event => {
     event.preventDefault();
     if (appearanceOpen) { setAppearanceOpen(false); appearanceButton.current?.focus(); } else close();
   }}>
@@ -68,14 +75,14 @@ export default function StudyReader({ title, content, sections, onClose }: { tit
       <aside className="study-reader-index" id={indexId} hidden={!preferences.showIndex}>
         <div className="study-reader-index-heading"><span className="study-reader-eyebrow">Neste caderno</span><BookOpen aria-hidden="true" /></div>
         <nav aria-label="Seções da leitura"><a className={!active ? 'is-active' : ''} href={`#${headingId}`} onClick={event => { event.preventDefault(); visit(headingId); setActive(''); }}><span aria-hidden="true">01</span>Visão geral</a>{sections.map((section,index) => <a className={active === section.id ? 'is-active' : ''} key={section.id} href={`#${section.id}`} onClick={event => { event.preventDefault(); visit(section.id); }}><span aria-hidden="true">{String(index+2).padStart(2,'0')}</span>{section.label}</a>)}</nav>
-        <p className="study-reader-index-note">Ler com atenção.<br />Conectar com intenção.</p>
+        <p className="study-reader-index-note">{identity.note[0]}<br />{identity.note[1]}</p>
       </aside>
       <main className="study-reader-main">
         <header className="study-reader-hero" id={headingId} tabIndex={-1}>
           <div className="study-reader-meta"><span>{kind}</span>{context.subject && <small>{context.subject}</small>}{context.board && <small>{context.board}</small>}</div>
-          <h1>{displayTitle}</h1><p className="study-reader-deck">{isLiterature && /contempor[aâ]nea/i.test(displayTitle) ? 'Vozes, memória e formas de narrar.' : context.purpose && context.purpose.toLocaleLowerCase('pt-BR') !== kind.toLocaleLowerCase('pt-BR') ? context.purpose : 'Seu caderno de leitura.'}</p>
-          <img className="study-reader-hero-art" src={art} alt="" aria-hidden="true" decoding="async" />
-          <div className="study-reader-hero-bottom"><span><BookOpen aria-hidden="true" />Caderno de leitura · Crivo</span><em>Recordar · Conectar · Aplicar</em></div>
+          <h1>{displayTitle}</h1><p className="study-reader-deck">{isLiterature && /contempor[aâ]nea/i.test(displayTitle) ? 'Vozes, memória e formas de narrar.' : context.purpose && context.purpose.toLocaleLowerCase('pt-BR') !== kind.toLocaleLowerCase('pt-BR') ? context.purpose : identity.deck}</p>
+          {art || identity.key === 'geral' || identity.key === 'literatura' ? <img className="study-reader-hero-art" src={art} alt="" aria-hidden="true" decoding="async" /> : <ReadingVignette className="study-reader-hero-art" subject={identity.key} />}
+          <div className="study-reader-hero-bottom"><span><BookOpen aria-hidden="true" />Caderno de leitura · Crivo</span><em>{identity.verbs.join(' · ')}</em></div>
         </header>
         <div ref={article} className="study-reader-content" />
         <footer><span>CRIVO</span><span>Leitura de consulta · respostas e progresso ficam no material.</span></footer>
