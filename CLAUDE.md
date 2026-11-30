@@ -1,7 +1,10 @@
 # Crivo
 
-App de estudo para vestibulares de Medicina (Fuvest, Unicamp, Unesp, Famerp,
-Unifesp, ENEM). React 19 + TypeScript + Vite no cliente, Express no servidor,
+App de estudo para vestibulares de Medicina e de Direito (Fuvest, Unicamp,
+Unesp, Famerp, Unifesp, UFMS, ENEM). O curso-alvo sai do Perfil e é lido por
+`src/lib/courses.ts`; o plano da expansão está em
+`docs/expansao-ufms-direito-2026-11-30/README.md`.
+React 19 + TypeScript + Vite no cliente, Express no servidor,
 Firestore para os dados da estudante.
 
 A estudante é a Ana Júlia. **O assistente de IA do app se chama CRIVO** — nunca
@@ -141,7 +144,7 @@ retrato é 834×1112, em paisagem 1366×900.
 
 ## Banco de questões
 
-`public/questions.json` guarda 7.150 questões e é mesclado por id com o
+`public/questions.json` guarda 7.209 questões e é mesclado por id com o
 Firestore em `src/hooks/useQuestions.ts`. Questões vindas de apostila carregam
 `originalPages: {url, page}[]`, apontando para recortes WebP em
 `public/question-media/apostilas/<colecao>/<id>-p<N>.webp`.

@@ -8,6 +8,7 @@ import { BrowserRouter, Routes, Route, Link, useLocation, Navigate } from 'react
 import NucleoInstrumentalProductionLayout from './components/NucleoInstrumentalProductionLayout';
 import { LegacyPrototypeRedirect } from './components/LegacyPrototypeRedirect';
 import { AuthProvider } from './context/AuthContext';
+import { AiCourseSync } from './components/AiCourseSync';
 import { ErrorBoundary } from './components/ErrorBoundary';
 import { Skeleton } from './components/ui/Skeleton';
 
@@ -89,6 +90,7 @@ export default function App() {
   return (
     <ErrorBoundary>
       <AuthProvider>
+        <AiCourseSync />
         <BrowserRouter>
           <RouteShell>
             <Routes>

@@ -3,7 +3,9 @@ import { Link } from 'react-router-dom';
 import { CalendarClock, ChevronRight } from 'lucide-react';
 import { useQuestions } from '../hooks/useQuestions';
 import { Panel } from '../components/ui/Panel';
-import { examBoards } from '../data/examBoards';
+import { boardOffersCourse, examBoards } from '../data/examBoards';
+import { useUserProfile } from '../hooks/useUserProfile';
+import { courseFromText, courseInfo } from '../lib/courses';
 import { examsForBoard, daysUntil } from '../data/examCalendar';
 import { discursiveQuestions } from '../data/discursiveQuestions';
 import { playbookFor } from '../data/examPlaybooks';
@@ -28,6 +30,8 @@ export function formatExamDate(iso: string): string {
 
 export default function Provas() {
   const { questions } = useQuestions(true);
+  const { profile } = useUserProfile();
+  const course = courseFromText(profile.targetCourse);
 
   const cards = useMemo(() => examBoards.map((board) => {
     const upcoming = board.calendarBoard ? examsForBoard(board.calendarBoard) : [];
@@ -42,14 +46,13 @@ export default function Provas() {
       || (a.next ? 0 : 1) - (b.next ? 0 : 1)
       || (a.next && b.next ? a.next.date.localeCompare(b.next.date) : 0)), [questions]);
 
-  return (
-    <div className="ni-main space-y-5">
-      <div className="ni-title">
-        <h1 className="text-2xl font-semibold">Provas e bancas</h1>
-        <p className="text-sm">Cada banca cobra de um jeito. Aqui ficam o formato da prova, a estratégia para o dia, como cada matéria é cobrada, o que mais se repete e as provas reais para simulado.</p>
-      </div>
-      <div className="grid gap-4 md:grid-cols-2">
-        {cards.map(({ board, next, editions, discursive, playbook }) => {
+  // Banca que não oferece o curso do perfil não some: fica recolhida, porque
+  // o banco de questões dela continua servindo de treino.
+  const mine = cards.filter(({ board }) => boardOffersCourse(board, course));
+  const others = cards.filter(({ board }) => !boardOffersCourse(board, course));
+  const renderGrid = (list: typeof cards) => (
+    <div className="grid gap-4 md:grid-cols-2">
+        {list.map(({ board, next, editions, discursive, playbook }) => {
           const days = next ? daysUntil(next.date) : null;
           return (
             <Link key={board.slug} to={`/provas/${board.slug}`} className="block" aria-label={`Abrir ${board.name}`}>
@@ -74,6 +77,22 @@ export default function Provas() {
           );
         })}
       </div>
+  );
+
+  return (
+    <div className="ni-main space-y-5">
+      <div className="ni-title">
+        <h1 className="text-2xl font-semibold">Provas e bancas</h1>
+        <p className="text-sm">Cada banca cobra de um jeito. Aqui ficam o formato da prova, a estratégia para o dia, como cada matéria é cobrada, o que mais se repete e as provas reais para simulado. Mostrando as bancas de {courseInfo(course).label}; o curso muda no Perfil.</p>
+      </div>
+      {renderGrid(mine)}
+      {others.length > 0 && (
+        <details className="space-y-3">
+          <summary className="cursor-pointer text-sm font-semibold">Bancas sem {courseInfo(course).label} ({others.length})</summary>
+          <p className="text-sm">Estas instituições não oferecem {courseInfo(course).label} por estas provas. As questões delas continuam disponíveis para treino.</p>
+          {renderGrid(others)}
+        </details>
+      )}
     </div>
   );
 }

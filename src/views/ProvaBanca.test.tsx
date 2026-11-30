@@ -8,12 +8,14 @@ import ProvaBanca from './ProvaBanca';
 const authHook = vi.hoisted(() => vi.fn());
 const masteryHook = vi.hoisted(() => vi.fn());
 const questionsHook = vi.hoisted(() => vi.fn());
+const profileHook = vi.hoisted(() => vi.fn());
 const addUserAttemptMock = vi.hoisted(() => vi.fn().mockResolvedValue(undefined));
 const addUserErrorLogMock = vi.hoisted(() => vi.fn().mockResolvedValue(undefined));
 
 vi.mock('../context/AuthContext', () => ({ useAuth: authHook }));
 vi.mock('../hooks/useUserMastery', () => ({ useUserMastery: masteryHook }));
 vi.mock('../hooks/useQuestions', () => ({ useQuestions: questionsHook }));
+vi.mock('../hooks/useUserProfile', () => ({ useUserProfile: profileHook }));
 vi.mock('../lib/userData', () => ({ addUserAttempt: addUserAttemptMock, addUserErrorLog: addUserErrorLogMock }));
 // Os testes da banca conferem a navegação e o conteúdo. A formatação tem testes próprios.
 vi.mock('../components/AiText', () => ({
@@ -35,6 +37,7 @@ beforeEach(() => {
   localStorage.clear();
   authHook.mockReturnValue({ user: { uid: 'aj' } });
   masteryHook.mockReturnValue({ updateMastery });
+  profileHook.mockReturnValue({ profile: { targetCourse: 'Medicina' } });
   questionsHook.mockReturnValue({ questions: [...exam(2025), ...exam(2024), ...exam(2023)], loading: false });
   vi.spyOn(window, 'confirm').mockReturnValue(true);
 });
@@ -205,4 +208,28 @@ it('mostra os tipos de cobrança do capítulo com as questões reais citadas', a
   expect(within(card).getByText('Como a Famerp cobra, tipo por tipo')).toBeInTheDocument();
   expect(within(card).getAllByText('Lucro sobre o custo').length).toBeGreaterThan(0);
   expect(within(card).getByText('2023 q71')).toBeInTheDocument();
+});
+
+it('com Direito no perfil, bancas só de Medicina ficam recolhidas e a UFMS segue em destaque', () => {
+  profileHook.mockReturnValue({ profile: { targetCourse: 'Direito' } });
+  renderAt('/provas');
+  const others = screen.getByText(/Bancas sem Direito/).closest('details')!;
+  expect(within(others).getByRole('link', { name: 'Abrir Famerp' })).toBeTruthy();
+  expect(within(others).getByRole('link', { name: 'Abrir Unicamp' })).toBeTruthy();
+  expect(within(others).queryByRole('link', { name: 'Abrir UFMS' })).toBeNull();
+  expect(within(others).queryByRole('link', { name: 'Abrir Fuvest' })).toBeNull();
+  expect(screen.getByRole('link', { name: 'Abrir UFMS' })).toBeTruthy();
+});
+
+it('a UFMS abre na conta do curso do perfil e deixa comparar com o outro', () => {
+  profileHook.mockReturnValue({ profile: { targetCourse: 'Direito' } });
+  renderAt('/provas/ufms');
+  expect(screen.getByRole('heading', { name: 'Como sai a sua nota em Direito' })).toBeTruthy();
+  const natureza = screen.getByLabelText('Ciências da Natureza');
+  fireEvent.change(natureza, { target: { value: '800' } });
+  // Direito: 8·500 + 1·800 = 4800, sobre 9.
+  expect(screen.getByText('533,3')).toBeTruthy();
+  fireEvent.click(screen.getByRole('button', { name: 'Medicina' }));
+  // Medicina: 7·500 + 3·800 = 5900, sobre 10.
+  expect(screen.getByText('590,0')).toBeTruthy();
 });

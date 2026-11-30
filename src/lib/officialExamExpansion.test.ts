@@ -4,7 +4,7 @@ import { readFileSync } from 'node:fs';
 import test from 'node:test';
 import { mockTopics } from '../data/mockData';
 import type { Question } from '../types';
-import { buildReviewedExamQuestions, readComvestQXAnswerKey, type OfficialExamSource, type ReviewedExamItem } from './officialExamExpansion';
+import { buildReviewedExamQuestions, readComvestQXAnswerKey, readUfmsAnswerKey, type OfficialExamSource, type ReviewedExamItem } from './officialExamExpansion';
 
 const keyText = readFileSync('gabaritos/UNICAMP/UNICAMP-2026_Provas_Q_e_X.txt', 'utf8');
 const answers = readComvestQXAnswerKey(keyText);
@@ -71,4 +71,18 @@ test('importação recusa anulada, contexto sem mídia, alternativa vazia e curr
   assert.throws(() => buildReviewedExamQuestions(replace({ pages: [99] }), answers, source, mockTopics), /não preservada/);
   assert.throws(() => buildReviewedExamQuestions(replace({ options: [{ id: 'a', text: '' }, ...items[0].options.slice(1)] }), answers, source, mockTopics), /incompletas/);
   assert.throws(() => buildReviewedExamQuestions(replace({ chapter: 'Capítulo inexistente' }), answers, source, mockTopics), /currículo/);
+});
+
+test('gabarito da UFMS 2026: língua escolhida nas posições 1 a 5 e anulada marcada', () => {
+  const text = readFileSync('gabaritos/UFMS/UFMS-2026_gabarito_definitivo_presencial.txt', 'utf8');
+  const english = readUfmsAnswerKey(text, 'Inglês');
+  const spanish = readUfmsAnswerKey(text, 'Espanhol');
+  assert.equal(english.size, 60);
+  assert.deepEqual([1, 2, 3, 4, 5].map(n => english.get(n)).join(''), 'ebadc');
+  assert.deepEqual([1, 2, 3, 4, 5].map(n => spanish.get(n)).join(''), 'ebbce');
+  assert.equal(english.get(16), '*');
+  assert.equal(english.get(6), 'b');
+  assert.equal(english.get(60), 'a');
+  assert.throws(() => readUfmsAnswerKey(text.replace(/ANULADA/, 'X'), 'Inglês'), /Marca desconhecida/);
+  assert.throws(() => readUfmsAnswerKey(text.replace(/\n.*GABARITO\s+B\s+C\s+E\s+B\s+A.*$/m, ''), 'Inglês'), /incompleto/);
 });

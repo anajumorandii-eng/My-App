@@ -3,6 +3,7 @@ import { STUDY_SOURCE_CHAR_LIMIT } from '../../src/lib/studySources';
 import { DEFAULT_PODCAST_SETTINGS, podcastTargetBoards, PODCAST_FORMATS, PODCAST_LEVELS, PODCAST_PACES, PODCAST_TONES, PODCAST_HOST_STYLES } from '../../src/lib/podcastConfig';
 import { AiValidationError } from './errors';
 import { AiTask } from './types';
+import { isCourseId } from '../../src/lib/courses';
 
 type Payload = Record<string, unknown>;
 
@@ -116,7 +117,17 @@ function serializableValue(payload: Payload, field: string): unknown {
   return value;
 }
 
+// O curso vale para toda tarefa, então é lido fora do switch, que reconstrói
+// o payload campo a campo e descartaria qualquer campo que não listasse.
+// Valor desconhecido é ignorado em vez de recusado: a IA continua servindo
+// a pergunta, no curso padrão.
 export function validateAiPayload(task: AiTask, body: unknown): Payload {
+  const payload = validateTaskPayload(task, body);
+  const course = (body && typeof body === 'object') ? (body as Payload).course : undefined;
+  return isCourseId(course) ? { ...payload, course } : payload;
+}
+
+function validateTaskPayload(task: AiTask, body: unknown): Payload {
   const payload = asObject(body);
 
   switch (task) {

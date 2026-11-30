@@ -14,6 +14,7 @@ import { secondPhaseProtocols } from '../data/resolutionStrategies';
 import { boardPriorities, countdownPlan, examEditions, type BoardPriorities } from '../lib/boardPrep';
 import { theoryFor, theoryKey, type BoardTheory } from '../data/examTheory';
 import { BoardTheoryView } from '../components/provas/BoardTheoryView';
+import { UfmsScorePanel } from '../components/provas/UfmsScorePanel';
 import { CHIP, LINK, daysLabel, formatExamDate } from './Provas';
 
 type TabId = 'visao' | 'estrategia' | 'materias' | 'teoria' | 'prioridades' | 'simulado' | 'segunda-fase';
@@ -174,6 +175,8 @@ function VisaoGeral({ board, data, go, tabs }: { board: ExamBoardEntry; data: Bo
         )}
       </div>
 
+      {board.slug === 'ufms' && <UfmsScorePanel />}
+
       {data.profile && !data.playbook && (
         <Panel className="p-5 space-y-2">
           <h2 className="text-lg font-semibold">Como treinar para esta banca</h2>
@@ -192,6 +195,14 @@ function VisaoGeral({ board, data, go, tabs }: { board: ExamBoardEntry; data: Bo
           {data.discursive.length > 0 && <li><button type="button" className={LINK} onClick={() => go('segunda-fase')}>{data.discursive.length} discursivas reais com correção</button></li>}
           {board.questionBoard && <li><Link className={LINK} to={`/questoes?board=${board.questionBoard}`}>Todas as questões da banca no banco</Link></li>}
         </ul>
+        {/* Banca recém-cadastrada ainda não tem nada no Crivo; o painel vazio
+            parecia tela quebrada. */}
+        {!board.questionBoard && !data.playbook && data.discursive.length === 0 && (
+          <p className="text-sm">
+            As provas desta banca ainda não estão no banco de questões.
+            {board.slug === 'ufms' && <> Enquanto isso, os cadernos oficiais de 2018 a 2026 estão em <a className={LINK} href="https://ingresso.ufms.br/vestibular/" target="_blank" rel="noreferrer">ingresso.ufms.br</a>.</>}
+          </p>
+        )}
       </Panel>
     </div>
   );
