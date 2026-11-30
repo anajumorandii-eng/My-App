@@ -1,6 +1,6 @@
 import { useRef, useState } from 'react';
 import type { DiagramChapter } from './comparisonChapter';
-import { ImmersiveShell, useImmersiveCanvas, useImmersiveState, type ImmersiveFrame } from './immersiveStage';
+import { ImmersiveShell, useImmersiveCanvas, useImmersiveState, type ImmersiveFrame, type MateriaDaCena } from './immersiveStage';
 
 type DiagramPainter<Model> = (
   frame: ImmersiveFrame,
@@ -13,12 +13,14 @@ interface Props<Model> {
   chapter: DiagramChapter<Model>;
   draw: DiagramPainter<Model>;
   indicator: string;
+  /** Define a tinta da cena; o `indicator` é texto livre e não serve para isso. */
+  materia: MateriaDaCena;
   object: string;
   footNote: string;
 }
 
-export default function ComparisonImmersion<Model extends string | number>({ chapter, draw, indicator, object, footNote }: Props<Model>) {
-  const state = useImmersiveState(chapter.phases);
+export default function ComparisonImmersion<Model extends string | number>({ chapter, draw, indicator, materia, object, footNote }: Props<Model>) {
+  const state = useImmersiveState(chapter.phases, undefined, materia);
   const [alternate, setAlternate] = useState(false);
   const hotspot = useRef<HTMLButtonElement>(null);
   const comparing = state.phase === chapter.phases.length - 1;

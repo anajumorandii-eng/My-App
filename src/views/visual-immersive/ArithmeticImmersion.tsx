@@ -7,6 +7,7 @@ export default function ArithmeticImmersion({ kind }: { kind: ArithmeticKey }) {
     chapter={ARITHMETIC_SCENES[kind]}
     draw={(frame, model, shell, hotspot) => paintArithmetic(frame, kind, model, shell, hotspot)}
     indicator="Matemática"
+    materia="matematica"
     object="modelo"
     footNote="Representação esquemática"
   />;

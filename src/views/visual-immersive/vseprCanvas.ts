@@ -94,7 +94,7 @@ export function makeVseprPainter() {
       const r = size * p.perspective;
       atoms.push({ z: p.z, draw: () => {
         ctx.globalAlpha = alpha;
-        ctx.drawImage(sphere(color, tema), p.x - r * 1.14, p.y - r * 1.14, r * 2.28, r * 2.28);
+        ctx.drawImage(sphere(color, tema, frame.pal), p.x - r * 1.14, p.y - r * 1.14, r * 2.28, r * 2.28);
       } });
       symbols.push(() => {
         ctx.globalAlpha = alpha;

@@ -7,6 +7,7 @@ export default function CellImmersion({ id }: { id: CellSceneId }) {
     chapter={CELL_SCENES[id]}
     draw={(frame, model, shell, hotspot) => paintCellScene(frame, id, model, shell, hotspot)}
     indicator="Biologia"
+    materia="biologia"
     object="modelo"
     footNote="Representação esquemática"
   />;

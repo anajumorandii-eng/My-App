@@ -1,6 +1,7 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { useLiveReducedMotion } from '../../hooks/useLiveReducedMotion';
 import { positionImmersiveLabel, type OverlayBox } from './immersiveLayout';
+import { TINTAS, tintaDaCena, variaveisDaCasca, type MateriaDaCena, type TemaDaCena, type Tinta } from './immersivePalette';
 import './PcrImmersion.css';
 
 /**
@@ -38,20 +39,14 @@ export interface ImmersivePhase {
   predict?: { question: string; options: [string, string]; right: 0 | 1; why: string };
 }
 
-export type TemaDaCena = 'caderno' | 'noite';
+export type { MateriaDaCena, TemaDaCena } from './immersivePalette';
 
-/** Cores que não dependem do assunto da cena: fundo, poeira, sombra das esferas, fios. */
-export const TINTA_BASE = {
-  noite: {
-    fundo: '#071b19', brilho: ['#285442', '#163b31', '#071b19'], luz: '#d1eaae13', anel: '#d0ebbb12', poeira: '#d4ecc9', poeiraGrande: '#ddf7c8',
-    esfera: ['#f6ffe8', '#284d42', '#071f1c'], reflexo: '#f6ffea', fio: '#eeffe833', texto: '#d8eddf', guia: '#d6ebcf66', ponto: '#ecffda', acento: '#d4f68c',
-  },
-  caderno: {
-    fundo: '#f6f0e3', brilho: ['#fffaf0', '#f3ebdb', '#ebe1cd'], luz: '#ffffff40', anel: '#2a211814', poeira: '#8a7d68', poeiraGrande: '#c9b99a',
-    esfera: ['#ffffff', '#3a3026', '#1f1812'], reflexo: '#ffffff', fio: '#ffffff55', texto: '#3a3026', guia: '#2a211866', ponto: '#86233a', acento: '#86233a',
-  },
-} as const;
-export type TintaBase = typeof TINTA_BASE[TemaDaCena];
+/**
+ * A tinta da Biologia, que era a única antes de cada matéria ter a sua. Fica
+ * exportada com o nome antigo porque a PCR e os testes ainda a leem direto.
+ */
+export const TINTA_BASE = { noite: TINTAS.biologia.noite.canvas, caderno: TINTAS.biologia.caderno.canvas } as const;
+export type TintaBase = Tinta;
 
 export const seed = (i: number) => { const value = Math.sin(i * 127.1 + 311.7) * 43758.5453; return value - Math.floor(value); };
 const rgba = (hex: string, alpha: number) => { const n = parseInt(hex.slice(1), 16); return `rgba(${n >> 16 & 255},${n >> 8 & 255},${n & 255},${alpha})`; };
@@ -72,7 +67,7 @@ function useAppEscuro(): boolean {
  * Estado que a casca mostra e o laço lê: etapa, previsão, detalhe, aproximação,
  * pausa, movimento reduzido e tinta. As regras são as que a PCR fixou.
  */
-export function useImmersiveState(phases: readonly ImmersivePhase[], temaInicial?: TemaDaCena) {
+export function useImmersiveState(phases: readonly ImmersivePhase[], temaInicial?: TemaDaCena, materia: MateriaDaCena = 'biologia') {
   const [phase, setPhase] = useState(0);
   const [zoomed, setZoomed] = useState(false);
   const [detail, setDetail] = useState(false);
@@ -96,7 +91,7 @@ export function useImmersiveState(phases: readonly ImmersivePhase[], temaInicial
     setPrevisao({ acertou: escolha === pergunta.right, porque: pergunta.why });
   };
   return {
-    phase, goTo, prever, previsao, detail, setDetail, zoomed, setZoomed, paused, setPaused, reduced, tema,
+    phase, goTo, prever, previsao, detail, setDetail, zoomed, setZoomed, paused, setPaused, reduced, tema, materia,
     alternarTinta: () => setEscolhida(tema === 'noite' ? 'caderno' : 'noite'),
     turn,
   };
@@ -193,7 +188,7 @@ export function useImmersiveCanvas(options: {
       rotation += (rotationTarget - rotation) * cameraEase;
       tilt += (tiltTarget - tilt) * cameraEase;
       zoom += ((now.zoomed ? 1.25 : 1) - zoom) * (now.reduced || (still && zoomChanged) ? 1 : ease);
-      draw({ ctx, width, height, mobile: width < 641, delta, elapsed, rotation, tilt, zoom, ease, still, changed, pal: TINTA_BASE[now.tema], tema: now.tema, dragging });
+      draw({ ctx, width, height, mobile: width < 641, delta, elapsed, rotation, tilt, zoom, ease, still, changed, pal: tintaDaCena(now.materia, now.tema).canvas, tema: now.tema, dragging });
     };
     frameId = requestAnimationFrame(frame);
 
@@ -231,6 +226,7 @@ export function paintBackdrop(frame: ImmersiveFrame, particles: readonly { x: nu
   ctx.fillStyle = glow; ctx.fillRect(0, 0, width, height);
   const light = ctx.createLinearGradient(width * .7, 0, width * .2, height * .7); light.addColorStop(0, pal.luz); light.addColorStop(.6, pal.fundo + '00');
   ctx.fillStyle = light; ctx.fillRect(0, 0, width, height);
+  paintMotif(frame);
   for (let i = 0; i < particles.length; i++) {
     const p = particles[i]; const x = (p.x * .5 + .5) * width + Math.sin(elapsed * p.speed * .15 + i) * 12;
     const y = (((p.y * .5 + .5) * height - elapsed * p.speed * 3) % height + height) % height;
@@ -240,15 +236,70 @@ export function paintBackdrop(frame: ImmersiveFrame, particles: readonly { x: nu
   }
   ctx.globalAlpha = 1;
 }
-export const makeParticles = (count = 95) => Array.from({ length: count }, (_, i) => ({ x: seed(i) * 2 - 1, y: seed(i + 95) * 2 - 1, z: seed(i + 190), size: 1 + seed(i + 285) * 3.5, speed: .18 + seed(i + 380) * .4 }));
+/**
+ * Textura da matéria, parada e quase transparente. Parada porque o movimento
+ * da cena é do fenômeno; um fundo que anda competiria com ele, e com movimento
+ * reduzido teria de ser desligado à parte. A opacidade é a menor em que a
+ * textura ainda aparece na captura a 390 px; acima disso ela disputa leitura
+ * com as linhas finas do desenho (setas tracejadas, guias de rótulo).
+ */
+function paintMotif(frame: ImmersiveFrame) {
+  const { ctx, width, height, pal, tema } = frame;
+  if (pal.motivo === 'nenhum') return;
+  ctx.save();
+  ctx.strokeStyle = pal.motivoCor; ctx.fillStyle = pal.motivoCor; ctx.lineWidth = 1;
+  ctx.globalAlpha = tema === 'noite' ? .055 : .07;
+  const cx = width * .66, cy = height * .4;
+  if (pal.motivo === 'grade') {
+    const passo = 28;
+    ctx.beginPath();
+    for (let x = (cx % passo); x < width; x += passo) { ctx.moveTo(x, 0); ctx.lineTo(x, height); }
+    for (let y = (cy % passo); y < height; y += passo) { ctx.moveTo(0, y); ctx.lineTo(width, y); }
+    ctx.stroke();
+    // Uma linha mais forte a cada cinco, como no papel milimetrado.
+    ctx.globalAlpha *= 1.8; ctx.beginPath();
+    for (let x = (cx % (passo * 5)); x < width; x += passo * 5) { ctx.moveTo(x, 0); ctx.lineTo(x, height); }
+    for (let y = (cy % (passo * 5)); y < height; y += passo * 5) { ctx.moveTo(0, y); ctx.lineTo(width, y); }
+    ctx.stroke();
+  } else if (pal.motivo === 'campo') {
+    for (let r = 46; r < Math.max(width, height) * 1.1; r += 46) {
+      ctx.beginPath(); ctx.ellipse(cx, cy, r, r * .62, 0, 0, Math.PI * 2); ctx.stroke();
+    }
+  } else if (pal.motivo === 'rede') {
+    // Um único caminho: as arestas compartilhadas não somam opacidade.
+    const lado = 26, h = lado * Math.sqrt(3) / 2;
+    const x0 = cx % (lado * 3) - lado * 3, y0 = cy % (h * 2) - h * 2;
+    ctx.beginPath();
+    for (let col = 0, x = x0; x < width + lado; col++, x += lado * 1.5) {
+      for (let y = y0 + (col % 2) * h; y < height + h; y += h * 2) {
+        for (let v = 0; v <= 6; v++) {
+          const a = v * Math.PI / 3, px = x + lado * Math.cos(a), py = y + lado * Math.sin(a);
+          if (v === 0) ctx.moveTo(px, py); else ctx.lineTo(px, py);
+        }
+      }
+    }
+    ctx.stroke();
+  } else if (pal.motivo === 'carta') {
+    const raio = Math.max(width, height) * .62;
+    for (let k = -4; k <= 4; k++) {
+      ctx.beginPath(); ctx.ellipse(cx, cy, Math.abs(k) / 4 * raio || .5, raio, 0, 0, Math.PI * 2); ctx.stroke();
+    }
+    for (let k = -4; k <= 4; k++) {
+      const y = cy + k / 4 * raio * .92;
+      ctx.beginPath(); ctx.moveTo(cx - raio * 1.4, y); ctx.lineTo(cx + raio * 1.4, y); ctx.stroke();
+    }
+  }
+  ctx.restore();
+}
+
+export const makeParticles =(count = 95) => Array.from({ length: count }, (_, i) => ({ x: seed(i) * 2 - 1, y: seed(i + 95) * 2 - 1, z: seed(i + 190), size: 1 + seed(i + 285) * 3.5, speed: .18 + seed(i + 380) * .4 }));
 
 /** Esferas com volume, geradas uma vez por cor e por tinta e desenhadas com `drawImage`. */
 export function makeSphereSprites() {
   const sprites = new Map<string, HTMLCanvasElement>();
-  return (color: string, tema: TemaDaCena) => {
-    const key = tema + color, cached = sprites.get(key);
+  return (color: string, tema: TemaDaCena, pal: Tinta = TINTA_BASE[tema]) => {
+    const key = tema + pal.fundo + color, cached = sprites.get(key);
     if (cached) return cached;
-    const pal = TINTA_BASE[tema];
     const sprite = document.createElement('canvas'); sprite.width = 80; sprite.height = 80;
     const c = sprite.getContext('2d')!;
     const g = c.createRadialGradient(28, 23, 1, 39, 39, 35);
@@ -307,7 +358,7 @@ export function ImmersiveShell(props: {
   const label = props.label ?? data.label;
   const reading = props.reading ?? { number: data.number, unit: data.unit };
   const { paused, reduced, tema, zoomed, previsao } = state;
-  return <section className="crivo-immersion" data-tema={tema} aria-label={props.sectionLabel}>
+  return <section className="crivo-immersion" data-tema={tema} data-materia={state.materia} style={variaveisDaCasca(state.materia, tema) as React.CSSProperties} aria-label={props.sectionLabel}>
     <div className="cr-shell" ref={refs.shell}>
       <canvas ref={refs.canvas} className="cr-canvas" role="img" aria-label={props.canvasLabel} />
       <div className="cr-indicator"><span className="cr-dot" /><span>{props.indicator}</span></div>
