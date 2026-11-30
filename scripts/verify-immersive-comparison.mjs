@@ -1,4 +1,4 @@
-// Compara a mesma jornada nas três cenas; as capturas não aprovam o conteúdo editorial.
+// Confere a jornada nas cenas imersivas de cada lote.
 // CRIVO_URL=http://127.0.0.1:3049 CHROMIUM_PATH=<chrome> node scripts/verify-immersive-comparison.mjs
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
@@ -6,12 +6,14 @@ import path from 'node:path';
 import { chromium, expect } from '@playwright/test';
 
 const base = process.env.CRIVO_URL ?? 'http://127.0.0.1:3049';
-const cellBatch = process.env.CRIVO_CELL_BATCH === '1';
-const currentAffairsBatch = !cellBatch && process.env.CRIVO_CURRENT_AFFAIRS_BATCH === '1';
-const waveBatch = !cellBatch && !currentAffairsBatch && process.env.CRIVO_WAVE_BATCH === '1';
-const chapterBatch = waveBatch || currentAffairsBatch || cellBatch;
+const motionBatch = process.env.CRIVO_MOTION_BATCH === '1';
+const cellBatch = !motionBatch && process.env.CRIVO_CELL_BATCH === '1';
+const currentAffairsBatch = !motionBatch && !cellBatch && process.env.CRIVO_CURRENT_AFFAIRS_BATCH === '1';
+const waveBatch = !motionBatch && !cellBatch && !currentAffairsBatch && process.env.CRIVO_WAVE_BATCH === '1';
+const chapterBatch = waveBatch || currentAffairsBatch || cellBatch || motionBatch;
 const membranePilot = !chapterBatch && process.env.CRIVO_MEMBRANE_PILOT === '1';
-const defaultOutput = cellBatch ? 'docs/visual/lote-imersivo-biologia-1'
+const defaultOutput = motionBatch ? 'docs/visual/lote-imersivo-cinematica-1'
+  : cellBatch ? 'docs/visual/lote-imersivo-biologia-1'
   : currentAffairsBatch ? 'docs/visual/lote-imersivo-atualidades-1'
   : waveBatch ? 'docs/visual/lote-imersivo-ondas-1'
   : membranePilot ? 'docs/visual/piloto-transporte-membrana' : 'docs/visual/comparativo-imersivas-2026-11-29/depois';
@@ -49,7 +51,17 @@ const cellScenes = [
   ['fermentacao', 'bioenergetica-fermentacao-e-respiracao', 'Respiração aeróbia', 'CO₂', 'Oxidar todo o carbono a CO₂'],
   ['fixacao', 'bioenergetica-fotossintese-e-quimiossintese', 'Quimiossíntese', 'Reação', 'O uso de carbono inorgânico'],
 ].map(([name, slug, alternate, result, wrong]) => ({ name, id: `summary-biologia-${slug}`, alternate, result, wrong, wrongStep: 0, motionStep: 1 }));
-const scenes = cellBatch ? cellScenes : currentAffairsBatch ? currentAffairsScenes : waveBatch ? waveScenes : membranePilot ? [
+const motionScenes = [
+  ['posicao', 'cinematica-escalar-conceitos-fundamentais', 'Caminho direto', '6 m', 'A posição final'],
+  ['uniforme', 'movimento-uniforme', 'Para a esquerda', '−2 m/s', '6 m'],
+  ['frenagem', 'movimento-uniformemente-variado', '−1 m/s²', '18 m', '2 s'],
+  ['polias', 'o-movimento-circular', 'Raio de 20 cm', '15', 'Dobra'],
+  ['vetores', 'grandezas-fisicas-e-operacoes-com-vetores', '4 para oeste', '5 u', '7 unidades'],
+  ['velocidade', 'velocidade-vetorial', 'Velocidade em B', 'v(B)', 'O segmento de A a B'],
+  ['travessia', 'composicao-de-movimentos', 'Sem correnteza', '0 m', 'Mais de 3 s'],
+  ['aceleracao', 'aceleracao-vetorial', 'Reta ganhando rapidez', 'aₜ', 'Na direção tangente'],
+].map(([name, slug, alternate, result, wrong]) => ({ name, id: 'summary-fisica-' + slug, alternate, result, wrong, wrongStep: 0, motionStep: 1 }));
+const scenes = motionBatch ? motionScenes : cellBatch ? cellScenes : currentAffairsBatch ? currentAffairsScenes : waveBatch ? waveScenes : membranePilot ? [
   { name: 'membrana', id: 'summary-biologia-membranas-celulares', alternate: 'Sem ATP', result: '0', wrongStep: 2, wrong: 'A difusão de O₂' },
 ] : [
   { name: 'pcr', id: 'summary-biologia-biotecnologia', alternate: 'Sem primers', result: '00', wrongStep: 0, wrong: 'Quebra cada fita em pedaços' },
@@ -103,7 +115,8 @@ async function movingFrames(scene) {
 }
 
 // Instrumentação apenas da conferência: mede os polos e legendas que não têm DOM.
-function recordCanvasText() {
+function recordCanvasText(measureAllLabels) {
+  window.__crivoMeasureAllCanvasText = measureAllLabels;
   window.__crivoCanvasText = new Map();
   const originalFill = CanvasRenderingContext2D.prototype.fillRect;
   CanvasRenderingContext2D.prototype.fillRect = function (x, y, width, height) {
@@ -112,7 +125,7 @@ function recordCanvasText() {
   };
   const originalText = CanvasRenderingContext2D.prototype.fillText;
   CanvasRenderingContext2D.prototype.fillText = function (text, x, y, ...rest) {
-    if (/^(N|S|B induzido|face [NS])$/.test(text)) {
+    if (measureAllLabels || /^(N|S|B induzido|face [NS])$/.test(text)) {
       const m = this.measureText(text), entries = window.__crivoCanvasText.get(this.canvas) ?? [];
       entries.push({ name: text, x: x - m.actualBoundingBoxLeft, y: y - m.actualBoundingBoxAscent, width: m.actualBoundingBoxLeft + m.actualBoundingBoxRight, height: m.actualBoundingBoxAscent + m.actualBoundingBoxDescent });
       window.__crivoCanvasText.set(this.canvas, entries);
@@ -179,6 +192,15 @@ async function layout(page) {
       if (width > 2 && height > 2) collisions.push({ pair: `etiqueta × canvas ${box.name}`, width, height });
     }
     const ratio = Math.min(devicePixelRatio || 1, 1.6);
+    if (window.__crivoMeasureAllCanvasText) {
+      for (const [index, first] of canvasText.entries()) {
+        for (const second of canvasText.slice(index + 1)) {
+          const width = Math.min(first.x + first.width, second.x + second.width) - Math.max(first.x, second.x);
+          const height = Math.min(first.y + first.height, second.y + second.height) - Math.max(first.y, second.y);
+          if (width > 2 && height > 2) collisions.push({ pair: first.name + ' × ' + second.name, width, height });
+        }
+      }
+    }
     const canvasSized = Math.abs(canvas.width / ratio - origin.width) < 2 && Math.abs(canvas.height / ratio - origin.height) < 2;
     return { overflow: Math.max(0, document.documentElement.scrollWidth - innerWidth), collisions, boxes, canvasText, canvasSized, theme: scene.dataset.tema };
   });
@@ -188,7 +210,7 @@ try {
   for (const sceneSpec of scenes) for (const [width, height, theme, reducedMotion] of cases) {
     const row = { scene: sceneSpec.name, width, height, theme, reducedMotion, phases: [], errors: [], network: [], issues: [] };
     const context = await browser.newContext({ viewport: { width, height }, locale: 'pt-BR', timezoneId: 'America/Sao_Paulo', hasTouch: width < 1024, reducedMotion });
-    await context.addInitScript(recordCanvasText);
+    await context.addInitScript(recordCanvasText, motionBatch);
     await context.addInitScript(theme => {
       localStorage.setItem('juju_onboarding', 'true');
       localStorage.setItem('crivo_theme', theme);
@@ -234,6 +256,7 @@ try {
         await steps.nth(index).click();
         await settleScene(page);
         const measured = await layout(page);
+        if (motionBatch && !measured.canvasText.length) row.issues.push('etapa ' + (index + 1) + ': legendas do desenho não medidas');
         if (sceneSpec.name === 'lenz' && measured.canvasText.length < 2) row.issues.push(`etapa ${index + 1}: polos não medidos`);
         row.phases.push({ phase: index + 1, reading: await scene.locator('.cr-temp-number').innerText(), ...measured });
         row.issues.push(...measured.collisions.map(item => `etapa ${index + 1}: ${item.pair}`));
