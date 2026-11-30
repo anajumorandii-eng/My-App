@@ -71,19 +71,19 @@ export function summaryReadingContent(summary: InteractiveSummary) {
   const stages = { intuicao: 'Intuição', conceito: 'Conceito', aplicacao: 'Aplicação', exercicio: 'Exercício', estrategia: 'Estratégia de prova' };
   const evidence = { fato: 'Fato confirmado', contexto: 'Contexto estrutural', interpretacao: 'Interpretação sustentada', hipotese: 'Hipótese / cenário' };
   for (const section of summary.sections) {
-    add('h2', section.title);
+    add('h2', section.title).dataset.readerStage = section.stage;
     add('p', stages[section.stage] + (section.evidenceKind ? ` · ${evidence[section.evidenceKind]}` : ''));
     add('p', section.content).style.whiteSpace = 'pre-line';
     if (section.callout) add('blockquote', section.callout);
   }
-  if (summary.boards.length) { add('h2', 'Orientações por banca'); for (const board of summary.boards) { add('h3', board.board); if (board.guidance) add('p', board.guidance); } }
+  if (summary.boards.length) { add('h2', 'Orientações por banca').dataset.readerAnnex = ''; for (const board of summary.boards) { add('h3', board.board); if (board.guidance) add('p', board.guidance); } }
   if (summary.retrieval.length) {
-    add('h2', 'Recuperação ativa'); add('p', 'Tente responder sem consulta. Volte ao resumo para registrar sua resposta e conferir a correção.');
+    add('h2', 'Recuperação ativa').dataset.readerAnnex = ''; add('p', 'Tente responder sem consulta. Volte ao resumo para registrar sua resposta e conferir a correção.');
     const list = add('ol', '');
     for (const question of summary.retrieval) add('li', question.prompt, list);
   }
   if (summary.sources.length) {
-    add('h2', 'Fontes'); const list = add('ul', '');
+    add('h2', 'Fontes').dataset.readerAnnex = ''; const list = add('ul', '');
     for (const source of summary.sources) { const item = add('li', source.label, list); if (source.url && /^https?:\/\//i.test(source.url)) { const link = add('a', ' Consultar fonte', item) as HTMLAnchorElement; link.href = source.url; link.target = '_blank'; link.rel = 'noreferrer'; } }
   }
   return root;

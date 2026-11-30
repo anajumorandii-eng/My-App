@@ -1,4 +1,4 @@
-import { afterEach, beforeEach, expect, it, vi } from 'vitest';
+import { afterEach, beforeAll, beforeEach, expect, it, vi } from 'vitest';
 import { cleanup, fireEvent, render, screen, within } from '@testing-library/react';
 import { StudyReaderButton } from './StudyReaderButton';
 import { prepareStudyReading, summaryReadingContent } from '../lib/studyReading';
@@ -8,6 +8,10 @@ import { coverContextKey, readPrintCoverContext } from '../lib/printCoverContext
 const descriptors = [
   [HTMLDialogElement.prototype, 'showModal'], [HTMLDialogElement.prototype, 'close'], [Element.prototype, 'scrollIntoView'],
 ].map(([object, name]) => ({ object: object as object, name: name as string, descriptor: Object.getOwnPropertyDescriptor(object, name as string) }));
+beforeAll(async () => {
+  // O limite das consultas mede a abertura do diálogo, não a transformação do módulo pelo Vitest.
+  await import('./StudyReader');
+});
 beforeEach(() => {
   localStorage.setItem('crivo_reading_appearance_v1', JSON.stringify({theme:'paper',fontSize:20,showIndex:true}));
   Object.defineProperty(HTMLDialogElement.prototype, 'showModal', { configurable: true, value: vi.fn(function (this: HTMLDialogElement) { this.setAttribute('open', ''); }) });
@@ -118,7 +122,7 @@ it('a leitura usa o título do recorte e retira somente cabeçalhos bibliográfi
  expect(content.querySelectorAll('h2')).toHaveLength(3);
 });
 
-it('cada matéria abre com destaque, frase, verbos e vinheta próprios', async () => {
+it('mantém destaque, frase, verbos e nota do índice com a nova capa', async () => {
   // Antes, toda leitura abria com o mesmo caderno, "Seu caderno de leitura." e
   // "Recordar · Conectar · Aplicar"; só Literatura trocava a imagem.
   const content = document.createElement('article');
@@ -132,8 +136,6 @@ it('cada matéria abre com destaque, frase, verbos e vinheta próprios', async (
   expect(dialog).toHaveTextContent('Do que se vê ao que reage.');
   expect(dialog).toHaveTextContent('Identificar · Equacionar · Proporcionar');
   expect(dialog).toHaveTextContent('Conservar a massa.');
-  expect(dialog.querySelector('[data-reading-vignette="quimica"]')).toHaveAttribute('aria-hidden', 'true');
-  expect(dialog.querySelector('img.study-reader-hero-art')).toBeNull();
 });
 
 it('Literatura e a leitura sem matéria mantêm as artes aprovadas', async () => {
@@ -145,22 +147,75 @@ it('Literatura e a leitura sem matéria mantêm as artes aprovadas', async () =>
     fireEvent.click(screen.getByRole('button', { name: 'Leitura Crivo' }));
     const dialog = await screen.findByRole('dialog');
     expect(dialog.querySelector('img.study-reader-hero-art')).toHaveAttribute('src', image);
+    expect(Boolean(dialog.querySelector('.study-reader-hero-editorial'))).toBe(Boolean(subject));
     expect(dialog).toHaveTextContent(verbs);
     view.unmount();
   }
 });
 
-it('a capa preparada para o material continua vencendo a vinheta da matéria', async () => {
+it.each([
+  ['Matemática', 'matematica'],
+  ['Física', 'fisica'],
+  ['Química', 'quimica'],
+  ['Biologia', 'biologia'],
+  ['História', 'historia'],
+  ['Geografia', 'geografia'],
+  ['Filosofia', 'filosofia'],
+  ['Sociologia', 'sociologia'],
+  ['Redação', 'redacao'],
+  ['Gramática', 'portugues'],
+  ['Entendimento de Texto', 'leitura'],
+  ['Língua Inglesa', 'ingles'],
+  ['Atualidades', 'atualidades'],
+])('abre a capa editorial para %s', async (subject, key) => {
   const content = document.createElement('article');
-  Object.assign(content.dataset, { printSubject: 'Física', printTopic: 'Óptica' });
+  content.dataset.printSubject = subject;
+  content.innerHTML = '<h2>Seção do material</h2>';
+  render(<StudyReaderButton title="Resumo" getContent={() => content} />);
+  fireEvent.click(screen.getByRole('button', { name: 'Leitura Crivo' }));
+  const dialog = await screen.findByRole('dialog');
+  const cover = dialog.querySelector('.study-reader-hero-editorial');
+  expect(cover?.querySelector('img')).toHaveAttribute('src', `/reading/editorial/${key}.webp`);
+  expect(cover?.querySelector('img')).toHaveAttribute('alt', '');
+  expect(within(dialog).getByRole('heading', { name: 'Seção do material' })).toBeVisible();
+});
+
+it('a capa preparada para o material continua vencendo a capa da matéria', async () => {
+  const content = document.createElement('article');
+  Object.assign(content.dataset, { printSubject: 'História', printTopic: 'Revolução Industrial' });
   const art = 'data:image/png;base64,iVBORw0KGgo=';
   content.dataset.printGeneratedArt = art;
   content.dataset.printGeneratedContext = coverContextKey(readPrintCoverContext(content));
-  content.innerHTML = '<h2>Lentes</h2><p>Texto.</p>';
-  render(<StudyReaderButton title="Física" getContent={() => content} />);
+  content.innerHTML = '<h2>Fábricas</h2><p>Texto.</p>';
+  render(<StudyReaderButton title="História" getContent={() => content} />);
   fireEvent.click(screen.getByRole('button', { name: 'Leitura Crivo' }));
   const dialog = await screen.findByRole('dialog');
   expect(dialog.querySelector('img.study-reader-hero-art')).toHaveAttribute('src', art);
-  expect(dialog.querySelector('[data-reading-vignette]')).toBeNull();
-  expect(dialog).toHaveTextContent('Observar · Modelar · Prever');
+  expect(dialog.querySelector('.study-reader-hero-editorial')).toBeNull();
+  expect(dialog).toHaveTextContent('Contexto · Processo · Permanência');
+});
+
+it('distribui as orientações pelo capítulo e lembra a escolha sem mudar o material', async () => {
+  const content = document.createElement('article');
+  content.dataset.printSubject = 'História';
+  content.innerHTML = '<p>Introdução original</p><h2 data-reader-stage="conceito">Contexto</h2><p>Primeira seção.</p><h2 data-reader-stage="aplicacao">Análise</h2><p>Segunda seção.</p><h2 data-reader-annex>Fontes</h2>';
+  const original = content.outerHTML;
+  render(<StudyReaderButton title="Capítulo de História" getContent={() => content} />);
+  const open = screen.getByRole('button', { name: 'Leitura Crivo' });
+  fireEvent.click(open);
+  const dialog = await screen.findByRole('dialog');
+  const toggle = within(dialog).getByRole('button', { name: 'Leitura guiada' });
+  const prompts = [...dialog.querySelectorAll('.study-reader-prompt')];
+  expect(prompts.map(prompt => prompt.querySelector('strong')?.textContent))
+    .toEqual(['Situe o processo', 'Pese a evidência', 'Explique mudança e permanência']);
+  expect(prompts[0]?.nextElementSibling?.textContent).toBe('Introdução original');
+  expect(prompts[1]?.previousElementSibling?.textContent).toBe('Análise');
+  expect(prompts[2]?.nextElementSibling?.textContent).toBe('Fontes');
+  fireEvent.click(toggle);
+  expect(toggle).toHaveAttribute('aria-pressed', 'false');
+  expect(dialog.querySelector('main')).toHaveAttribute('data-guided', 'false');
+  fireEvent.click(within(dialog).getByRole('button', { name: 'CRIVO · voltar ao material' }));
+  fireEvent.click(open);
+  expect(within(await screen.findByRole('dialog')).getByRole('button', { name: 'Leitura guiada' })).toHaveAttribute('aria-pressed', 'false');
+  expect(content.outerHTML).toBe(original);
 });
