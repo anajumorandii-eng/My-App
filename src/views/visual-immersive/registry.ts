@@ -2,6 +2,7 @@ import { createElement, lazy, type ComponentType, type LazyExoticComponent } fro
 import type { WaveKey } from './waveChapters';
 import type { CurrentAffairsSceneId } from './currentAffairsChapters';
 import type { CellSceneId } from './cellChapters';
+import type { MotionSceneId } from './motionChapters';
 
 export interface ImmersiveSceneProps { onPractice?: () => void }
 
@@ -48,6 +49,24 @@ const cellScenes = {
   'summary-biologia-bioenergetica-fermentacao-e-respiracao': cellScene('summary-biologia-bioenergetica-fermentacao-e-respiracao'),
   'summary-biologia-bioenergetica-fotossintese-e-quimiossintese': cellScene('summary-biologia-bioenergetica-fotossintese-e-quimiossintese'),
 } satisfies Record<CellSceneId, ReturnType<typeof cellScene>>;
+function motionScene(id: MotionSceneId) {
+  return lazy(async () => {
+    const { default: MotionImmersion } = await import('./MotionImmersion');
+    return { default: function ChapterMotionScene() { return createElement(MotionImmersion, { id }); } };
+  });
+}
+
+const motionScenes = {
+  'summary-fisica-cinematica-escalar-conceitos-fundamentais': motionScene('summary-fisica-cinematica-escalar-conceitos-fundamentais'),
+  'summary-fisica-movimento-uniforme': motionScene('summary-fisica-movimento-uniforme'),
+  'summary-fisica-movimento-uniformemente-variado': motionScene('summary-fisica-movimento-uniformemente-variado'),
+  'summary-fisica-o-movimento-circular': motionScene('summary-fisica-o-movimento-circular'),
+  'summary-fisica-grandezas-fisicas-e-operacoes-com-vetores': motionScene('summary-fisica-grandezas-fisicas-e-operacoes-com-vetores'),
+  'summary-fisica-velocidade-vetorial': motionScene('summary-fisica-velocidade-vetorial'),
+  'summary-fisica-composicao-de-movimentos': motionScene('summary-fisica-composicao-de-movimentos'),
+  'summary-fisica-aceleracao-vetorial': motionScene('summary-fisica-aceleracao-vetorial'),
+} satisfies Record<MotionSceneId, ReturnType<typeof motionScene>>;
+
 /** Cenas autorais em canvas, carregadas sob demanda pelo ID exato do capítulo. */
 export const IMMERSIVE_SCENES: Record<string, LazyExoticComponent<ComponentType<ImmersiveSceneProps>>> = {
   'summary-biologia-biotecnologia': lazy(() => import('./PcrImmersion')),
@@ -68,6 +87,7 @@ export const IMMERSIVE_SCENES: Record<string, LazyExoticComponent<ComponentType<
   'summary-fisica-efeito-doppler-descricao-e-estudo-quantitativo': waveScene('doppler'),
   ...currentAffairsScenes,
   ...cellScenes,
+  ...motionScenes,
 };
 
 export const immersiveSceneFor = (chapterId: string) => IMMERSIVE_SCENES[chapterId] ?? null;
