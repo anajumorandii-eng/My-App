@@ -194,3 +194,28 @@ it('a capa preparada para o material continua vencendo a capa da matéria', asyn
   expect(dialog.querySelector('.study-reader-hero-editorial')).toBeNull();
   expect(dialog).toHaveTextContent('Contexto · Processo · Permanência');
 });
+
+it('distribui as orientações pelo capítulo e lembra a escolha sem mudar o material', async () => {
+  const content = document.createElement('article');
+  content.dataset.printSubject = 'História';
+  content.innerHTML = '<p>Introdução original</p><h2 data-reader-stage="conceito">Contexto</h2><p>Primeira seção.</p><h2 data-reader-stage="aplicacao">Análise</h2><p>Segunda seção.</p><h2 data-reader-annex>Fontes</h2>';
+  const original = content.outerHTML;
+  render(<StudyReaderButton title="Capítulo de História" getContent={() => content} />);
+  const open = screen.getByRole('button', { name: 'Leitura Crivo' });
+  fireEvent.click(open);
+  const dialog = await screen.findByRole('dialog');
+  const toggle = within(dialog).getByRole('button', { name: 'Leitura guiada' });
+  const prompts = [...dialog.querySelectorAll('.study-reader-prompt')];
+  expect(prompts.map(prompt => prompt.querySelector('strong')?.textContent))
+    .toEqual(['Situe o processo', 'Pese a evidência', 'Explique mudança e permanência']);
+  expect(prompts[0]?.nextElementSibling?.textContent).toBe('Introdução original');
+  expect(prompts[1]?.previousElementSibling?.textContent).toBe('Análise');
+  expect(prompts[2]?.nextElementSibling?.textContent).toBe('Fontes');
+  fireEvent.click(toggle);
+  expect(toggle).toHaveAttribute('aria-pressed', 'false');
+  expect(dialog.querySelector('main')).toHaveAttribute('data-guided', 'false');
+  fireEvent.click(within(dialog).getByRole('button', { name: 'CRIVO · voltar ao material' }));
+  fireEvent.click(open);
+  expect(within(await screen.findByRole('dialog')).getByRole('button', { name: 'Leitura guiada' })).toHaveAttribute('aria-pressed', 'false');
+  expect(content.outerHTML).toBe(original);
+});

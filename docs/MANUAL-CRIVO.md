@@ -684,6 +684,10 @@ Quando o material já tem uma capa ilustrada preparada, ela tem prioridade.
 O manual e outros materiais sem matéria mantêm a capa neutra do
 caderno.
 
+**Leitura guiada** traz perguntas próprias da matéria na abertura, durante o
+capítulo e na retomada final. Você pode desativá-las logo abaixo da capa. O
+leitor lembra essa escolha no aparelho, e as perguntas ficam fora do PDF.
+
 ---
 
 ## 10. Um roteiro de uso para o dia a dia

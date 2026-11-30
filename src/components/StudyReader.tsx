@@ -4,6 +4,7 @@ import { ArrowLeft, BookOpen, PanelLeft, Printer, Minus, Plus } from 'lucide-rea
 import type { ReadingSection } from '../lib/studyReading';
 import { readPrintCoverContext, preparedCoverIllustration } from '../lib/printCoverContext';
 import { readingPreferences, saveReadingPreferences, type ReadingTheme } from '../lib/readingPreferences';
+import { addReadingGuidance } from '../lib/readingGuidance';
 import { readingIdentity, type ReadingSubjectKey } from '../lib/readingIdentity';
 import './studyReader.css';
 
@@ -37,17 +38,19 @@ export default function StudyReader({ title, content, sections, onClose }: { tit
   const kind = /^manual/i.test(context.purpose || title) ? 'Manual' : /^revis/i.test(context.purpose || title) ? 'Revisão' : /^aprofund/i.test(context.purpose || title) ? 'Aprofundamento' : /^resumo/i.test(context.purpose || title) ? 'Resumo' : 'Guia de estudo';
   const isLiterature = /literatura/i.test(context.subject || title);
   const identity = readingIdentity(context.subject || (isLiterature ? 'Literatura' : undefined));
+  const subject = identity.key;
   const prepared = preparedCoverIllustration(contextRoot);
   const editorial = identity.key === 'geral' ? undefined : editorialCovers[identity.key];
   const usesEditorialCover = !prepared && Boolean(editorial);
   const art = prepared || editorial || '/reading/notebook.png';
   const close = () => { dialog.current?.close(); onClose(); };
   useEffect(() => {
+    const removeGuidance = subject === 'geral' ? undefined : addReadingGuidance(content, subject);
     article.current?.replaceChildren(content);
     const element = dialog.current!, previous = document.body.style.overflow;
     element.showModal(); document.body.style.overflow = 'hidden';
-    return () => { element.close(); document.body.style.overflow = previous; };
-  }, [content]);
+    return () => { removeGuidance?.(); element.close(); document.body.style.overflow = previous; };
+  }, [content, subject]);
   useEffect(() => saveReadingPreferences(preferences), [preferences]);
   useEffect(() => {
     if (!appearanceOpen) return;
@@ -92,13 +95,18 @@ export default function StudyReader({ title, content, sections, onClose }: { tit
         <nav aria-label="Seções da leitura"><a className={!active ? 'is-active' : ''} href={`#${headingId}`} onClick={event => { event.preventDefault(); visit(headingId); setActive(''); }}><span aria-hidden="true">01</span>Visão geral</a>{sections.map((section,index) => <a className={active === section.id ? 'is-active' : ''} key={section.id} href={`#${section.id}`} onClick={event => { event.preventDefault(); visit(section.id); }}><span aria-hidden="true">{String(index+2).padStart(2,'0')}</span>{section.label}</a>)}</nav>
         <p className="study-reader-index-note">{identity.note[0]}<br />{identity.note[1]}</p>
       </aside>
-      <main className="study-reader-main">
+      <main className="study-reader-main" data-guided={preferences.showGuidance}>
         <header className={`study-reader-hero${usesEditorialCover ? ' study-reader-hero-editorial' : ''}`} id={headingId} tabIndex={-1}>
           <div className="study-reader-meta"><span>{kind}</span>{context.subject && <small>{context.subject}</small>}{context.board && <small>{context.board}</small>}</div>
           <h1>{displayTitle}</h1><p className="study-reader-deck">{isLiterature && /contempor[aâ]nea/i.test(displayTitle) ? 'Vozes, memória e formas de narrar.' : context.purpose && context.purpose.toLocaleLowerCase('pt-BR') !== kind.toLocaleLowerCase('pt-BR') ? context.purpose : identity.deck}</p>
           <img className="study-reader-hero-art" src={art} alt="" aria-hidden="true" decoding="async" />
           <div className="study-reader-hero-bottom"><span><BookOpen aria-hidden="true" />Caderno de leitura · Crivo</span><em>{identity.verbs.join(' · ')}</em></div>
         </header>
+        {subject !== 'geral' && <div className="study-reader-guidance-controls">
+          <button type="button" aria-pressed={preferences.showGuidance} onClick={() => setPreferences(value => ({ ...value, showGuidance: !value.showGuidance }))}>
+            Leitura guiada <span aria-hidden="true">{preferences.showGuidance ? 'Ligada' : 'Desligada'}</span>
+          </button>
+        </div>}
         <div ref={article} className="study-reader-content" />
         <footer><span>CRIVO</span><span>Leitura de consulta · respostas e progresso ficam no material.</span></footer>
       </main>
