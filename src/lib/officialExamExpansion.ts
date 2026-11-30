@@ -69,30 +69,36 @@ export function readComvestQXAnswerKey(text: string): Map<number, string> {
 
 /**
  * Gabarito definitivo da prova presencial da UFMS (anexo do edital da
- * Prograd). As questões 01 a 05 existem duas vezes, uma em Espanhol e outra
- * em Inglês, na ordem em que o cabeçalho as declara; a língua escolhida é a
- * que ocupa as posições 1 a 5 do mapa. "ANULADA" vira "*", como na Comvest.
+ * Prograd). As questões 01 a 05 existem duas vezes, uma em cada língua
+ * estrangeira, na ordem em que o cabeçalho as declara: de 2019 a 2026 o
+ * Espanhol vem primeiro, mas em 2018 o Inglês ("Língua Inglesa") abre a
+ * tabela, e por isso a ordem é lida do texto e não presumida. A língua
+ * escolhida ocupa as posições 1 a 5 do mapa. Anulada aparece como
+ * "ANULADA" (2025-2026) ou "*" (2018-2024); as duas viram "*". Até 2021 as
+ * linhas da tabela vêm recuadas.
  */
 export function readUfmsAnswerKey(text: string, language: 'Inglês' | 'Espanhol'): Map<number, string> {
-  const header = text.match(/(Espanhol|Inglês)\s+(Espanhol|Inglês)/);
-  if (!header || header[1] === header[2]) throw new Error('Gabarito UFMS sem as duas línguas estrangeiras no cabeçalho.');
+  const spanish = text.search(/espanhol/i);
+  const english = text.search(/ingl[eê]s|inglesa/i);
+  if (spanish < 0 || english < 0) throw new Error('Gabarito UFMS sem as duas línguas estrangeiras no cabeçalho.');
   const numbers: number[] = [];
   const letters: string[] = [];
   for (const line of text.split('\n')) {
-    const question = line.match(/^QUESTÃO\s+(.+)$/);
+    const question = line.match(/^\s*QUESTÃO\s+(.+)$/);
     if (question) numbers.push(...question[1].trim().split(/\s+/).map(Number));
-    const key = line.match(/^GABARITO\s+(.+)$/);
+    const key = line.match(/^\s*GABARITO\s+(.+)$/);
     if (key) {
       for (const token of key[1].trim().split(/\s+/)) {
-        if (token === 'ANULADA') letters.push('*');
+        if (token === 'ANULADA' || token === '*') letters.push('*');
         else if (/^[A-E]$/.test(token)) letters.push(token.toLowerCase());
         else throw new Error(`Marca desconhecida no gabarito UFMS: ${token}.`);
       }
     }
   }
   if (numbers.length !== 65 || letters.length !== 65) throw new Error('Gabarito UFMS incompleto: esperadas 65 posições (60 questões, com 01 a 05 nas duas línguas).');
-  const first = header[1] === language ? 0 : 5;
-  if (numbers.slice(first, first + 5).join() !== '1,2,3,4,5') throw new Error('Língua estrangeira fora da posição esperada.');
+  const spanishFirst = spanish < english;
+  const first = (language === 'Espanhol') === spanishFirst ? 0 : 5;
+  if (numbers.slice(0, 10).join() !== '1,2,3,4,5,1,2,3,4,5') throw new Error('Língua estrangeira fora da posição esperada.');
   const answers = new Map<number, string>();
   for (let i = 0; i < 5; i += 1) answers.set(i + 1, letters[first + i]);
   for (let i = 10; i < 65; i += 1) {

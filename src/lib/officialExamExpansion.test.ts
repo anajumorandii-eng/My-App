@@ -86,3 +86,17 @@ test('gabarito da UFMS 2026: língua escolhida nas posições 1 a 5 e anulada ma
   assert.throws(() => readUfmsAnswerKey(text.replace(/ANULADA/, 'X'), 'Inglês'), /Marca desconhecida/);
   assert.throws(() => readUfmsAnswerKey(text.replace(/\n.*GABARITO\s+B\s+C\s+E\s+B\s+A.*$/m, ''), 'Inglês'), /incompleto/);
 });
+
+test('gabaritos UFMS 2018-2025: ordem das línguas lida do cabeçalho e anulada em "*"', () => {
+  const read = (year: number) => readFileSync(`gabaritos/UFMS/UFMS-${year}_gabarito_definitivo_presencial.txt`, 'utf8');
+  // Em 2018 o Inglês abre a tabela; nos outros anos, o Espanhol.
+  assert.deepEqual([1, 2, 3, 4, 5].map(n => readUfmsAnswerKey(read(2018), 'Inglês').get(n)).join(''), 'eacdb');
+  assert.deepEqual([1, 2, 3, 4, 5].map(n => readUfmsAnswerKey(read(2018), 'Espanhol').get(n)).join(''), 'dc*db');
+  assert.deepEqual([1, 2, 3, 4, 5].map(n => readUfmsAnswerKey(read(2020), 'Inglês').get(n)).join(''), 'cdaeb');
+  const annulled: Record<number, number[]> = { 2018: [23, 27, 28, 42], 2019: [8, 20, 22, 40], 2020: [21, 33, 35, 46, 57], 2021: [26], 2022: [15, 22, 58], 2023: [13, 40, 57, 59], 2024: [24, 32, 41, 53, 57], 2025: [20] };
+  for (const [year, numbers] of Object.entries(annulled)) {
+    const key = readUfmsAnswerKey(read(Number(year)), 'Inglês');
+    assert.equal(key.size, 60, year);
+    assert.deepEqual([...key].filter(([, a]) => a === '*').map(([n]) => n), numbers, year);
+  }
+});
