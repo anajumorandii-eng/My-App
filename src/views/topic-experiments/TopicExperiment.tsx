@@ -248,25 +248,6 @@ function Literary() {
 }
 
 
-const argumentSteps=[
-  ['Tese','A mobilidade urbana deve priorizar o transporte coletivo.','Define uma posição discutível e orienta o restante do texto.'],
-  ['Argumento','Faixas exclusivas reduzem a interferência do trânsito de automóveis na circulação dos ônibus.','Apresenta um mecanismo pertinente à posição defendida.'],
-  ['Análise','Ao dar maior previsibilidade às viagens, essa prioridade pode tornar o transporte coletivo mais atraente.','Explica a relevância do argumento; não se limita a repetir a tese.'],
-  ['Retomada','Por isso, priorizar o transporte coletivo exige medidas que melhorem a experiência cotidiana de quem o utiliza.','Retoma a posição incorporando o que foi desenvolvido.'],
-];
-function Argument() {
-  const [step,setStep]=useState(0);const transition=useInkMotion();
-  return <Studio title="Uma ideia prepara a próxima" note="Acompanhe um projeto de parágrafo: cada movimento acrescenta uma função à argumentação.">
-    <ol className="ts-argument">{argumentSteps.map(([name,text],i)=><li key={name}>
-      <button type="button" aria-pressed={step===i} onClick={()=>setStep(i)}>{String(i+1).padStart(2,'0')} · {name}</button>
-      <motion.p animate={{opacity:step===i?1:.55}} transition={transition}>{text}</motion.p>
-    </li>)}</ol>
-    <p className="ts-observation" role="status"><strong>{argumentSteps[step][0]}:</strong> {argumentSteps[step][2]}</p>
-    <small>Exemplo didático original. Uma estrutura possível, não uma fórmula obrigatória para toda redação.</small>
-  </Studio>;
-}
-
-
 /**
  * `stage` é a mesma ponte que o palco entrega às cenas de topic-scenes. Só o
  * globo de coordenadas a lê por enquanto; os outros experimentos a ignoram e
@@ -275,6 +256,6 @@ function Argument() {
 export function TopicExperiment({summaryId, stage}:{summaryId:string; stage?: SceneStageBridge | null}) {
   const kind=topicExperiments[summaryId];
   if (kind === 'coordinates') return <Coordinates stage={stage} />;
-  const Component=kind&&({coordinates:Coordinates,powers:Powers,ecology:Ecology,myth:Myth,solidarity:Solidarity,cohesion:Cohesion,variation:Variation,sources:Sources,inference:Inference,literary:Literary,argument:Argument}[kind]);
+  const Component=kind&&({coordinates:Coordinates,powers:Powers,ecology:Ecology,myth:Myth,solidarity:Solidarity,cohesion:Cohesion,variation:Variation,sources:Sources,inference:Inference,literary:Literary}[kind]);
   return Component?<Component/>:null;
 }

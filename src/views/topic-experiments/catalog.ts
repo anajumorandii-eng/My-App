@@ -1,5 +1,5 @@
 /** Exact chapter IDs: a shared subject or an incidental word never selects a scene. */
-export const topicExperiments: Record<string, 'coordinates' | 'powers' | 'ecology' | 'myth' | 'solidarity' | 'cohesion' | 'variation' | 'sources' | 'inference' | 'literary' | 'argument'> = {
+export const topicExperiments: Record<string, 'coordinates' | 'powers' | 'ecology' | 'myth' | 'solidarity' | 'cohesion' | 'variation' | 'sources' | 'inference' | 'literary'> = {
   'summary-geografia-coordenadas-geograficas': 'coordinates',
   'summary-matematica-potencias-e-radicais': 'powers',
   'bio-ecologia-introducao': 'ecology',
@@ -8,5 +8,4 @@ export const topicExperiments: Record<string, 'coordinates' | 'powers' | 'ecolog
   'summary-gramatica-variacao-linguistica': 'variation',
   'summary-historia-introducao-a-historia-e-primeiras-civilizacoes': 'sources',
   'summary-literatura-texto-literario-x-texto-nao-literario': 'literary',
-  'summary-redacao-projeto-de-texto-em-favor-da-progressao-textual': 'argument',
 };

@@ -5,9 +5,9 @@
   "method": "Reconciliação por ID com a auditoria histórica e o delta de main; Entregas A, B, C e D validadas em build local para 25, 29, 24 e 21 IDs. Os achados restantes exigem revalidação; nenhuma nova certificação integral dos 613 capítulos. Entrega E: 26 capítulos LG1/Gramática e seus textos revalidados, com evidências de produção. Entrega F: oito fundamentos de LG3/Literatura, 40 seções e suas operações autorais revalidadas em build local; integrada na PR #262. Entrega G: oito capítulos LG3 do século XIX, 40 seções e operações autorais revalidadas em build local; integrada na PR #263. Entrega H: Machado e Modernismo até a geração de 30, oito capítulos LG3 revalidados em build local; integrada na PR #264. Entrega I: Graciliano, Cabral, Clarice, Rosa, Poesia Concreta e 1960-1980, sete capítulos LG3 revalidados em build local; integrada na PR #266. Entrega J: os seis capítulos LG3 finais (contemporâneos, lusófonos, artes, teatro e canção) revalidados em build local; integrada na PR #267; LG3 sem pendências. Entrega K: os sete capítulos de Sociologia do H3, com texto e operação autoral, revalidados em build local. Entrega L: os dezenove capítulos de Filosofia (oito do H3 e onze do H2), com oficina de argumento ancorada no texto rev 2, revalidados em build local. Entrega N: os doze capítulos de Sociologia do H2, com texto rev 2 e oficina autoral, revalidados em build local; Humanas sem pendências. Entrega O: os dezesseis capítulos R1 de Redação (repertório e análise de tema), com texto rev 2 e oficina própria, revalidados em build local.",
   "editorialApproval": "Não promovida; manter e achado tratado não certificam capítulo completo.",
   "counts": {
-    "achado_tratado": 255,
+    "achado_tratado": 270,
     "preservar_mecanismo": 315,
-    "fila_a_revalidar": 43
+    "fila_a_revalidar": 28
   },
   "subjects": {
     "Física": {
@@ -55,8 +55,8 @@
     "Redação": {
       "total": 58,
       "preservar_mecanismo": 0,
-      "achado_tratado": 16,
-      "fila_a_revalidar": 42
+      "achado_tratado": 31,
+      "fila_a_revalidar": 27
     },
     "Filosofia": {
       "total": 35,
@@ -97,7 +97,6 @@
   },
   "batchCounts": {
     "A1": 1,
-    "R2": 15,
     "R3": 27
   },
   "chapters": [
@@ -5864,19 +5863,24 @@
       "subject": "Redação",
       "artifact": "dissertacao-mitos",
       "auditVerdict": "redesenhar",
-      "status": "fila_a_revalidar",
-      "batch": "R2",
+      "status": "achado_tratado",
+      "batch": null,
       "sourceFiles": [
-        "src/lib/writingInstrumentLab.ts",
-        "src/views/visual-instruments/WritingInstrument.tsx",
-        "src/views/visual-instruments/WritingMechanismScenes.tsx"
+        "src/views/visual-instruments/WritingOperations.tsx",
+        "src/views/visual-instruments/LiteratureFoundations.tsx",
+        "src/data/deepSummaryContent.json"
       ],
       "findings": [
         {
           "code": "DECISAO_TEXTUAL",
           "description": "O conteúdo pede comparação de exigências reais de ENEM/Fuvest/Unicamp; os três cartões MITO 1/MITO 2/BANCAS não tornam visível qual regra muda. O desenho deve mostrar o efeito da decisão sobre um exemplo textual concreto."
         }
-      ]
+      ],
+      "resolution": {
+        "delivery": "entrega-p",
+        "evidence": "docs/visual-integral-2026-11-30/entrega-p/README.md",
+        "description": "Redação R2: texto rev 2 com trechos autorais, e oficina com o efeito de cada decisão sobre o texto (versões do mesmo trecho, notas por competência, corte do mapa, proporção da introdução, marcas da redação-modelo). Conferência Chromium em 120 configurações de largura e tema. Aprovação editorial formal não promovida."
+      }
     },
     {
       "id": "summary-redacao-o-que-se-avalia-na-dissertacao-competencias-e-habilidades",
@@ -5884,13 +5888,12 @@
       "subject": "Redação",
       "artifact": "avaliacao-dissertacao",
       "auditVerdict": "ajustar",
-      "status": "fila_a_revalidar",
-      "batch": "R2",
+      "status": "achado_tratado",
+      "batch": null,
       "sourceFiles": [
-        "src/lib/writingInstrumentLab.ts",
-        "src/views/visual-boards/BoardShell.tsx",
-        "src/views/visual-instruments/WritingInstrument.tsx",
-        "src/views/visual-instruments/WritingMechanismScenes.tsx"
+        "src/views/visual-instruments/WritingOperations.tsx",
+        "src/views/visual-instruments/LiteratureFoundations.tsx",
+        "src/data/deepSummaryContent.json"
       ],
       "findings": [
         {
@@ -5901,7 +5904,12 @@
           "code": "OVERFLOW_MOBILE",
           "description": "Harness detecta rolagem horizontal da página em 390 px nos dois temas. Validação dirigida confirma scrollWidth 392 px para viewport de 390 px, prancha/jornada com borda direita em 392,22 px. É extravasamento pequeno mas real; os cartões seguintes em carrosséis locais fora do viewport não são todos bugs. Corrigir a contenção do layout sem atribuir isso ao rodapé recortado na captura."
         }
-      ]
+      ],
+      "resolution": {
+        "delivery": "entrega-p",
+        "evidence": "docs/visual-integral-2026-11-30/entrega-p/README.md",
+        "description": "Redação R2: texto rev 2 com trechos autorais, e oficina com o efeito de cada decisão sobre o texto (versões do mesmo trecho, notas por competência, corte do mapa, proporção da introdução, marcas da redação-modelo). Conferência Chromium em 120 configurações de largura e tema. Aprovação editorial formal não promovida."
+      }
     },
     {
       "id": "summary-redacao-organizando-as-ideias-brainstorm-e-mind-maps",
@@ -5909,37 +5917,49 @@
       "subject": "Redação",
       "artifact": "organizacao-ideias",
       "auditVerdict": "ajustar",
-      "status": "fila_a_revalidar",
-      "batch": "R2",
+      "status": "achado_tratado",
+      "batch": null,
       "sourceFiles": [
-        "src/lib/writingInstrumentLab.ts",
-        "src/views/visual-instruments/WritingInstrument.tsx",
-        "src/views/visual-instruments/WritingMechanismScenes.tsx"
+        "src/views/visual-instruments/WritingOperations.tsx",
+        "src/views/visual-instruments/LiteratureFoundations.tsx",
+        "src/data/deepSummaryContent.json"
       ],
       "findings": [
         {
           "code": "DECISAO_TEXTUAL",
           "description": "O conteúdo pede eliminação das ideias irrelevantes e ordenação dos argumentos; na imagem os quatro ramos causa/recorte/efeito/ação permanecem juntos. O desenho deve mostrar o efeito da decisão sobre um exemplo textual concreto."
         }
-      ]
+      ],
+      "resolution": {
+        "delivery": "entrega-p",
+        "evidence": "docs/visual-integral-2026-11-30/entrega-p/README.md",
+        "description": "Redação R2: texto rev 2 com trechos autorais, e oficina com o efeito de cada decisão sobre o texto (versões do mesmo trecho, notas por competência, corte do mapa, proporção da introdução, marcas da redação-modelo). Conferência Chromium em 120 configurações de largura e tema. Aprovação editorial formal não promovida."
+      }
     },
     {
       "id": "summary-redacao-projeto-de-texto-em-favor-da-progressao-textual",
       "title": "Projeto de Texto em Favor da Progressão Textual",
       "subject": "Redação",
-      "artifact": "argument",
+      "artifact": "projeto-texto",
       "auditVerdict": "ajustar",
-      "status": "fila_a_revalidar",
-      "batch": "R2",
+      "status": "achado_tratado",
+      "batch": null,
       "sourceFiles": [
-        "src/views/topic-experiments/TopicExperiment.tsx"
+        "src/views/visual-instruments/WritingOperations.tsx",
+        "src/views/visual-instruments/LiteratureFoundations.tsx",
+        "src/data/deepSummaryContent.json"
       ],
       "findings": [
         {
           "code": "REPRESENTACAO_ESPECIFICA",
           "description": "O exemplo de mobilidade encadeia tese, argumento, análise e retomada com funções diferentes, pertinente à progressão. A experiência ainda é uma lista de parágrafos cujo controle muda destaque; mostrar visualmente relações de causalidade e diferença entre repetição e avanço."
         }
-      ]
+      ],
+      "resolution": {
+        "delivery": "entrega-p",
+        "evidence": "docs/visual-integral-2026-11-30/entrega-p/README.md",
+        "description": "Redação R2: texto rev 2 com trechos autorais, e oficina com o efeito de cada decisão sobre o texto (versões do mesmo trecho, notas por competência, corte do mapa, proporção da introdução, marcas da redação-modelo). Conferência Chromium em 120 configurações de largura e tema. Aprovação editorial formal não promovida."
+      }
     },
     {
       "id": "summary-redacao-repertorio-o-diferencial-de-redacoes-de-sucesso",
@@ -5947,19 +5967,24 @@
       "subject": "Redação",
       "artifact": "repertorio",
       "auditVerdict": "ajustar",
-      "status": "fila_a_revalidar",
-      "batch": "R2",
+      "status": "achado_tratado",
+      "batch": null,
       "sourceFiles": [
-        "src/lib/writingInstrumentLab.ts",
-        "src/views/visual-instruments/WritingInstrument.tsx",
-        "src/views/visual-instruments/WritingMechanismScenes.tsx"
+        "src/views/visual-instruments/WritingOperations.tsx",
+        "src/views/visual-instruments/LiteratureFoundations.tsx",
+        "src/data/deepSummaryContent.json"
       ],
       "findings": [
         {
           "code": "DECISAO_TEXTUAL",
           "description": "A ponte referência→tese é pertinente ao repertório produtivo, mas as duas caixas não trazem referência concreta nem o argumento antes/depois. Mostrar transformação textual verificável conforme O que conta como repertório; Repertório produtivo x decorativo; Como construir."
         }
-      ]
+      ],
+      "resolution": {
+        "delivery": "entrega-p",
+        "evidence": "docs/visual-integral-2026-11-30/entrega-p/README.md",
+        "description": "Redação R2: texto rev 2 com trechos autorais, e oficina com o efeito de cada decisão sobre o texto (versões do mesmo trecho, notas por competência, corte do mapa, proporção da introdução, marcas da redação-modelo). Conferência Chromium em 120 configurações de largura e tema. Aprovação editorial formal não promovida."
+      }
     },
     {
       "id": "summary-redacao-qual-sera-o-tema-deste-ano-grandes-eixos-tematicos",
@@ -5967,19 +5992,24 @@
       "subject": "Redação",
       "artifact": "eixos-tematicos",
       "auditVerdict": "redesenhar",
-      "status": "fila_a_revalidar",
-      "batch": "R2",
+      "status": "achado_tratado",
+      "batch": null,
       "sourceFiles": [
-        "src/lib/writingInstrumentLab.ts",
-        "src/views/visual-instruments/WritingInstrument.tsx",
-        "src/views/visual-instruments/WritingMechanismScenes.tsx"
+        "src/views/visual-instruments/WritingOperations.tsx",
+        "src/views/visual-instruments/LiteratureFoundations.tsx",
+        "src/data/deepSummaryContent.json"
       ],
       "findings": [
         {
           "code": "DECISAO_TEXTUAL",
           "description": "O conteúdo pede passagem concreta de um eixo (por exemplo educação) para recorte e tensão discutível; círculos sociedade/problema/recorte não mostram a transformação textual. O desenho deve mostrar o efeito da decisão sobre um exemplo textual concreto."
         }
-      ]
+      ],
+      "resolution": {
+        "delivery": "entrega-p",
+        "evidence": "docs/visual-integral-2026-11-30/entrega-p/README.md",
+        "description": "Redação R2: texto rev 2 com trechos autorais, e oficina com o efeito de cada decisão sobre o texto (versões do mesmo trecho, notas por competência, corte do mapa, proporção da introdução, marcas da redação-modelo). Conferência Chromium em 120 configurações de largura e tema. Aprovação editorial formal não promovida."
+      }
     },
     {
       "id": "summary-redacao-diferentes-graus-de-adequacao-a-proposta",
@@ -5987,19 +6017,24 @@
       "subject": "Redação",
       "artifact": "adequacao-proposta",
       "auditVerdict": "redesenhar",
-      "status": "fila_a_revalidar",
-      "batch": "R2",
+      "status": "achado_tratado",
+      "batch": null,
       "sourceFiles": [
-        "src/lib/writingInstrumentLab.ts",
-        "src/views/visual-instruments/WritingInstrument.tsx",
-        "src/views/visual-instruments/WritingMechanismScenes.tsx"
+        "src/views/visual-instruments/WritingOperations.tsx",
+        "src/views/visual-instruments/LiteratureFoundations.tsx",
+        "src/data/deepSummaryContent.json"
       ],
       "findings": [
         {
           "code": "DECISAO_TEXTUAL",
           "description": "O conteúdo pede comparar frases de fuga, tangenciamento e resposta ao núcleo da proposta; círculos EIXO/RECORTE/RESPOSTA exibem escala mas não demonstram o atendimento ao comando. O desenho deve mostrar o efeito da decisão sobre um exemplo textual concreto."
         }
-      ]
+      ],
+      "resolution": {
+        "delivery": "entrega-p",
+        "evidence": "docs/visual-integral-2026-11-30/entrega-p/README.md",
+        "description": "Redação R2: texto rev 2 com trechos autorais, e oficina com o efeito de cada decisão sobre o texto (versões do mesmo trecho, notas por competência, corte do mapa, proporção da introdução, marcas da redação-modelo). Conferência Chromium em 120 configurações de largura e tema. Aprovação editorial formal não promovida."
+      }
     },
     {
       "id": "summary-redacao-tangenciamento-e-fuga-a-fronteira-do-tema",
@@ -6007,19 +6042,24 @@
       "subject": "Redação",
       "artifact": "fronteira-tema",
       "auditVerdict": "redesenhar",
-      "status": "fila_a_revalidar",
-      "batch": "R2",
+      "status": "achado_tratado",
+      "batch": null,
       "sourceFiles": [
-        "src/lib/writingInstrumentLab.ts",
-        "src/views/visual-instruments/WritingInstrument.tsx",
-        "src/views/visual-instruments/WritingMechanismScenes.tsx"
+        "src/views/visual-instruments/WritingOperations.tsx",
+        "src/views/visual-instruments/LiteratureFoundations.tsx",
+        "src/data/deepSummaryContent.json"
       ],
       "findings": [
         {
           "code": "DECISAO_TEXTUAL",
           "description": "O conteúdo pede fronteira entre texto relacionado ao eixo e texto que responde ao tema; círculos concêntricos não mostram onde uma tese perde o núcleo pedido. O desenho deve mostrar o efeito da decisão sobre um exemplo textual concreto."
         }
-      ]
+      ],
+      "resolution": {
+        "delivery": "entrega-p",
+        "evidence": "docs/visual-integral-2026-11-30/entrega-p/README.md",
+        "description": "Redação R2: texto rev 2 com trechos autorais, e oficina com o efeito de cada decisão sobre o texto (versões do mesmo trecho, notas por competência, corte do mapa, proporção da introdução, marcas da redação-modelo). Conferência Chromium em 120 configurações de largura e tema. Aprovação editorial formal não promovida."
+      }
     },
     {
       "id": "summary-redacao-generos-e-sua-relacao-com-a-estrutura-do-texto",
@@ -6027,19 +6067,24 @@
       "subject": "Redação",
       "artifact": "genero-estrutura",
       "auditVerdict": "redesenhar",
-      "status": "fila_a_revalidar",
-      "batch": "R2",
+      "status": "achado_tratado",
+      "batch": null,
       "sourceFiles": [
-        "src/lib/writingInstrumentLab.ts",
-        "src/views/visual-instruments/WritingInstrument.tsx",
-        "src/views/visual-instruments/WritingMechanismScenes.tsx"
+        "src/views/visual-instruments/WritingOperations.tsx",
+        "src/views/visual-instruments/LiteratureFoundations.tsx",
+        "src/data/deepSummaryContent.json"
       ],
       "findings": [
         {
           "code": "DECISAO_TEXTUAL",
           "description": "O conteúdo pede mudança de estrutura e voz entre carta, artigo e dissertação; quem lê/voz/função/efeito apenas nomeia os fatores. O desenho deve mostrar o efeito da decisão sobre um exemplo textual concreto."
         }
-      ]
+      ],
+      "resolution": {
+        "delivery": "entrega-p",
+        "evidence": "docs/visual-integral-2026-11-30/entrega-p/README.md",
+        "description": "Redação R2: texto rev 2 com trechos autorais, e oficina com o efeito de cada decisão sobre o texto (versões do mesmo trecho, notas por competência, corte do mapa, proporção da introdução, marcas da redação-modelo). Conferência Chromium em 120 configurações de largura e tema. Aprovação editorial formal não promovida."
+      }
     },
     {
       "id": "summary-redacao-estrutura-classica-do-texto-dissertativo",
@@ -6047,19 +6092,24 @@
       "subject": "Redação",
       "artifact": "estrutura-dissertativa",
       "auditVerdict": "redesenhar",
-      "status": "fila_a_revalidar",
-      "batch": "R2",
+      "status": "achado_tratado",
+      "batch": null,
       "sourceFiles": [
-        "src/lib/writingInstrumentLab.ts",
-        "src/views/visual-instruments/WritingInstrument.tsx",
-        "src/views/visual-instruments/WritingMechanismScenes.tsx"
+        "src/views/visual-instruments/WritingOperations.tsx",
+        "src/views/visual-instruments/LiteratureFoundations.tsx",
+        "src/data/deepSummaryContent.json"
       ],
       "findings": [
         {
           "code": "DECISAO_TEXTUAL",
           "description": "O conteúdo pede introdução → desenvolvimento → conclusão com funções e ligação à tese; a cena usa quem lê/voz/função/efeito, esquema de gênero sem os três blocos da dissertação. O desenho deve mostrar o efeito da decisão sobre um exemplo textual concreto."
         }
-      ]
+      ],
+      "resolution": {
+        "delivery": "entrega-p",
+        "evidence": "docs/visual-integral-2026-11-30/entrega-p/README.md",
+        "description": "Redação R2: texto rev 2 com trechos autorais, e oficina com o efeito de cada decisão sobre o texto (versões do mesmo trecho, notas por competência, corte do mapa, proporção da introdução, marcas da redação-modelo). Conferência Chromium em 120 configurações de largura e tema. Aprovação editorial formal não promovida."
+      }
     },
     {
       "id": "summary-redacao-lendo-a-coletanea-a-apreensao-de-sentidos-i",
@@ -6547,19 +6597,24 @@
       "subject": "Redação",
       "artifact": "intro-tese",
       "auditVerdict": "redesenhar",
-      "status": "fila_a_revalidar",
-      "batch": "R2",
+      "status": "achado_tratado",
+      "batch": null,
       "sourceFiles": [
-        "src/lib/writingInstrumentLab.ts",
-        "src/views/visual-instruments/WritingInstrument.tsx",
-        "src/views/visual-instruments/WritingMechanismScenes.tsx"
+        "src/views/visual-instruments/WritingOperations.tsx",
+        "src/views/visual-instruments/LiteratureFoundations.tsx",
+        "src/data/deepSummaryContent.json"
       ],
       "findings": [
         {
           "code": "DECISAO_TEXTUAL",
           "description": "O conteúdo pede tese delimitada e anúncio dos argumentos no parágrafo; quem lê/voz/função/efeito não representa tese nem recorte. O desenho deve mostrar o efeito da decisão sobre um exemplo textual concreto."
         }
-      ]
+      ],
+      "resolution": {
+        "delivery": "entrega-p",
+        "evidence": "docs/visual-integral-2026-11-30/entrega-p/README.md",
+        "description": "Redação R2: texto rev 2 com trechos autorais, e oficina com o efeito de cada decisão sobre o texto (versões do mesmo trecho, notas por competência, corte do mapa, proporção da introdução, marcas da redação-modelo). Conferência Chromium em 120 configurações de largura e tema. Aprovação editorial formal não promovida."
+      }
     },
     {
       "id": "summary-redacao-paragrafo-de-introducao-como-contextualizar",
@@ -6567,19 +6622,24 @@
       "subject": "Redação",
       "artifact": "intro-contexto",
       "auditVerdict": "redesenhar",
-      "status": "fila_a_revalidar",
-      "batch": "R2",
+      "status": "achado_tratado",
+      "batch": null,
       "sourceFiles": [
-        "src/lib/writingInstrumentLab.ts",
-        "src/views/visual-instruments/WritingInstrument.tsx",
-        "src/views/visual-instruments/WritingMechanismScenes.tsx"
+        "src/views/visual-instruments/WritingOperations.tsx",
+        "src/views/visual-instruments/LiteratureFoundations.tsx",
+        "src/data/deepSummaryContent.json"
       ],
       "findings": [
         {
           "code": "DECISAO_TEXTUAL",
           "description": "O conteúdo pede abertura pertinente ligada ao tema em contraste com contextualização ornamental; quem lê/voz/função/efeito não mostra essa ligação. O desenho deve mostrar o efeito da decisão sobre um exemplo textual concreto."
         }
-      ]
+      ],
+      "resolution": {
+        "delivery": "entrega-p",
+        "evidence": "docs/visual-integral-2026-11-30/entrega-p/README.md",
+        "description": "Redação R2: texto rev 2 com trechos autorais, e oficina com o efeito de cada decisão sobre o texto (versões do mesmo trecho, notas por competência, corte do mapa, proporção da introdução, marcas da redação-modelo). Conferência Chromium em 120 configurações de largura e tema. Aprovação editorial formal não promovida."
+      }
     },
     {
       "id": "summary-redacao-argumentacao-auditorio-particular-e-universal",
@@ -6827,19 +6887,24 @@
       "subject": "Redação",
       "artifact": "conclusao-sintese",
       "auditVerdict": "redesenhar",
-      "status": "fila_a_revalidar",
-      "batch": "R2",
+      "status": "achado_tratado",
+      "batch": null,
       "sourceFiles": [
-        "src/lib/writingInstrumentLab.ts",
-        "src/views/visual-instruments/WritingInstrument.tsx",
-        "src/views/visual-instruments/WritingMechanismScenes.tsx"
+        "src/views/visual-instruments/WritingOperations.tsx",
+        "src/views/visual-instruments/LiteratureFoundations.tsx",
+        "src/data/deepSummaryContent.json"
       ],
       "findings": [
         {
           "code": "DECISAO_TEXTUAL",
           "description": "O conteúdo pede síntese das razões e retomada transformada da tese; quem lê/voz/função/efeito não mostra os argumentos convergindo no fechamento. O desenho deve mostrar o efeito da decisão sobre um exemplo textual concreto."
         }
-      ]
+      ],
+      "resolution": {
+        "delivery": "entrega-p",
+        "evidence": "docs/visual-integral-2026-11-30/entrega-p/README.md",
+        "description": "Redação R2: texto rev 2 com trechos autorais, e oficina com o efeito de cada decisão sobre o texto (versões do mesmo trecho, notas por competência, corte do mapa, proporção da introdução, marcas da redação-modelo). Conferência Chromium em 120 configurações de largura e tema. Aprovação editorial formal não promovida."
+      }
     },
     {
       "id": "summary-redacao-conclusao-sumarizacao-focalizacao-e-expressividade",
@@ -6847,19 +6912,24 @@
       "subject": "Redação",
       "artifact": "conclusao-foco",
       "auditVerdict": "redesenhar",
-      "status": "fila_a_revalidar",
-      "batch": "R2",
+      "status": "achado_tratado",
+      "batch": null,
       "sourceFiles": [
-        "src/lib/writingInstrumentLab.ts",
-        "src/views/visual-instruments/WritingInstrument.tsx",
-        "src/views/visual-instruments/WritingMechanismScenes.tsx"
+        "src/views/visual-instruments/WritingOperations.tsx",
+        "src/views/visual-instruments/LiteratureFoundations.tsx",
+        "src/data/deepSummaryContent.json"
       ],
       "findings": [
         {
           "code": "DECISAO_TEXTUAL",
           "description": "O conteúdo pede comparar os efeitos de sumarizar, focalizar e expressar em três finais; quem lê/voz/função/efeito não representa as estratégias de conclusão. O desenho deve mostrar o efeito da decisão sobre um exemplo textual concreto."
         }
-      ]
+      ],
+      "resolution": {
+        "delivery": "entrega-p",
+        "evidence": "docs/visual-integral-2026-11-30/entrega-p/README.md",
+        "description": "Redação R2: texto rev 2 com trechos autorais, e oficina com o efeito de cada decisão sobre o texto (versões do mesmo trecho, notas por competência, corte do mapa, proporção da introdução, marcas da redação-modelo). Conferência Chromium em 120 configurações de largura e tema. Aprovação editorial formal não promovida."
+      }
     },
     {
       "id": "summary-redacao-proposta-de-intervencao-atores-sociais-e-cidadania",
@@ -7067,19 +7137,24 @@
       "subject": "Redação",
       "artifact": "nota-mil",
       "auditVerdict": "redesenhar",
-      "status": "fila_a_revalidar",
-      "batch": "R2",
+      "status": "achado_tratado",
+      "batch": null,
       "sourceFiles": [
-        "src/lib/writingInstrumentLab.ts",
-        "src/views/visual-instruments/WritingInstrument.tsx",
-        "src/views/visual-instruments/WritingMechanismScenes.tsx"
+        "src/views/visual-instruments/WritingOperations.tsx",
+        "src/views/visual-instruments/LiteratureFoundations.tsx",
+        "src/data/deepSummaryContent.json"
       ],
       "findings": [
         {
           "code": "DECISAO_TEXTUAL",
           "description": "O conteúdo pede marcas de tese, progressão, repertório e intervenção em redação exemplar; quem lê/voz/função/efeito não apresenta redação ou anotação das qualidades. O desenho deve mostrar o efeito da decisão sobre um exemplo textual concreto."
         }
-      ]
+      ],
+      "resolution": {
+        "delivery": "entrega-p",
+        "evidence": "docs/visual-integral-2026-11-30/entrega-p/README.md",
+        "description": "Redação R2: texto rev 2 com trechos autorais, e oficina com o efeito de cada decisão sobre o texto (versões do mesmo trecho, notas por competência, corte do mapa, proporção da introdução, marcas da redação-modelo). Conferência Chromium em 120 configurações de largura e tema. Aprovação editorial formal não promovida."
+      }
     },
     {
       "id": "summary-redacao-redacoes-na-midia-como-aprimorar",
@@ -11040,18 +11115,12 @@
   "editorial": {
     "source": "src/data/deepSummaryContent.json",
     "total": 612,
-    "revision2": 489,
-    "pending": 42,
+    "revision2": 504,
+    "pending": 27,
     "counts": {
-      "Redação": 42
+      "Redação": 27
     },
     "chapters": [
-      {
-        "subject": "Redação",
-        "topic": "A Dissertação no Vestibular: Mitos e Verdades",
-        "id": "summary-redacao-a-dissertacao-no-vestibular-mitos-e-verdades",
-        "batch": "R2"
-      },
       {
         "subject": "Redação",
         "topic": "Argumentação Quase-Lógica e Efeito de Verdade",
@@ -11084,36 +11153,6 @@
       },
       {
         "subject": "Redação",
-        "topic": "Conclusão por Síntese ou Retomada da Tese",
-        "id": "summary-redacao-conclusao-por-sintese-ou-retomada-da-tese",
-        "batch": "R2"
-      },
-      {
-        "subject": "Redação",
-        "topic": "Conclusão: Sumarização, Focalização e Expressividade",
-        "id": "summary-redacao-conclusao-sumarizacao-focalizacao-e-expressividade",
-        "batch": "R2"
-      },
-      {
-        "subject": "Redação",
-        "topic": "Diferentes Graus de Adequação à Proposta",
-        "id": "summary-redacao-diferentes-graus-de-adequacao-a-proposta",
-        "batch": "R2"
-      },
-      {
-        "subject": "Redação",
-        "topic": "Estrutura Clássica do Texto Dissertativo",
-        "id": "summary-redacao-estrutura-classica-do-texto-dissertativo",
-        "batch": "R2"
-      },
-      {
-        "subject": "Redação",
-        "topic": "Gêneros e sua Relação com a Estrutura do Texto",
-        "id": "summary-redacao-generos-e-sua-relacao-com-a-estrutura-do-texto",
-        "batch": "R2"
-      },
-      {
-        "subject": "Redação",
         "topic": "Lendo a Coletânea: a Apreensão de Sentidos I",
         "id": "summary-redacao-lendo-a-coletanea-a-apreensao-de-sentidos-i",
         "batch": "R3"
@@ -11138,18 +11177,6 @@
       },
       {
         "subject": "Redação",
-        "topic": "O que se Avalia na Dissertação: Competências e Habilidades",
-        "id": "summary-redacao-o-que-se-avalia-na-dissertacao-competencias-e-habilidades",
-        "batch": "R2"
-      },
-      {
-        "subject": "Redação",
-        "topic": "Organizando as Ideias: Brainstorm e Mind Maps",
-        "id": "summary-redacao-organizando-as-ideias-brainstorm-e-mind-maps",
-        "batch": "R2"
-      },
-      {
-        "subject": "Redação",
         "topic": "Os Direitos Humanos de 1ª Geração: Direitos Individuais",
         "id": "summary-redacao-os-direitos-humanos-de-1-geracao-direitos-individuais",
         "batch": "R3"
@@ -11159,24 +11186,6 @@
         "topic": "Os Direitos Humanos de 2ª e 3ª Geração: Direitos Sociais, Coletivos e Difusos",
         "id": "summary-redacao-os-direitos-humanos-de-2-e-3-geracao-direitos-sociais-coletivos-e-difusos",
         "batch": "R3"
-      },
-      {
-        "subject": "Redação",
-        "topic": "Parágrafo de Introdução: Delimitando a Opinião",
-        "id": "summary-redacao-paragrafo-de-introducao-delimitando-a-opiniao",
-        "batch": "R2"
-      },
-      {
-        "subject": "Redação",
-        "topic": "Parágrafo de Introdução: como Contextualizar",
-        "id": "summary-redacao-paragrafo-de-introducao-como-contextualizar",
-        "batch": "R2"
-      },
-      {
-        "subject": "Redação",
-        "topic": "Projeto de Texto em Favor da Progressão Textual",
-        "id": "summary-redacao-projeto-de-texto-em-favor-da-progressao-textual",
-        "batch": "R2"
       },
       {
         "subject": "Redação",
@@ -11201,12 +11210,6 @@
         "topic": "Proposta de Intervenção: Viabilização e Inovação",
         "id": "summary-redacao-proposta-de-intervencao-viabilizacao-e-inovacao",
         "batch": "R3"
-      },
-      {
-        "subject": "Redação",
-        "topic": "Qual Será o Tema deste Ano: Grandes Eixos Temáticos",
-        "id": "summary-redacao-qual-sera-o-tema-deste-ano-grandes-eixos-tematicos",
-        "batch": "R2"
       },
       {
         "subject": "Redação",
@@ -11264,12 +11267,6 @@
       },
       {
         "subject": "Redação",
-        "topic": "Redações Nota 1000: Trunfos a Inspirar",
-        "id": "summary-redacao-redacoes-nota-1000-trunfos-a-inspirar",
-        "batch": "R2"
-      },
-      {
-        "subject": "Redação",
         "topic": "Redações na Mídia: como Aprimorar",
         "id": "summary-redacao-redacoes-na-midia-como-aprimorar",
         "batch": "R3"
@@ -11282,21 +11279,9 @@
       },
       {
         "subject": "Redação",
-        "topic": "Repertório: o Diferencial de Redações de Sucesso",
-        "id": "summary-redacao-repertorio-o-diferencial-de-redacoes-de-sucesso",
-        "batch": "R2"
-      },
-      {
-        "subject": "Redação",
         "topic": "Ressalvando o Ponto de Vista Contrário",
         "id": "summary-redacao-ressalvando-o-ponto-de-vista-contrario",
         "batch": "R3"
-      },
-      {
-        "subject": "Redação",
-        "topic": "Tangenciamento e Fuga: a Fronteira do Tema",
-        "id": "summary-redacao-tangenciamento-e-fuga-a-fronteira-do-tema",
-        "batch": "R2"
       }
     ],
     "revision3": 78,
