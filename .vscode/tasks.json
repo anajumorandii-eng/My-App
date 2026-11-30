@@ -1,0 +1,47 @@
+{
+  // Terminal > Executar tarefa (ou Cmd/Ctrl+Shift+P > "Tasks: Run Task").
+  // São os mesmos comandos do CLAUDE.md; nada aqui substitui `npm run lint` e
+  // `npm test`, que continuam obrigatórios antes de todo push.
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Crivo: subir o app (localhost:3000)",
+      "type": "npm",
+      "script": "dev",
+      "isBackground": true,
+      "problemMatcher": {
+        "owner": "crivo-dev",
+        "pattern": { "regexp": "^__nunca__$" },
+        "background": { "activesBegin": true, "beginsPattern": "tsx server.ts", "endsPattern": "Server running on" }
+      },
+      "presentation": { "panel": "dedicated", "reveal": "always" }
+    },
+    {
+      "label": "Crivo: lint (tsc)",
+      "type": "npm",
+      "script": "lint",
+      "problemMatcher": "$tsc",
+      "group": "build"
+    },
+    {
+      "label": "Crivo: todos os testes",
+      "type": "npm",
+      "script": "test",
+      "problemMatcher": [],
+      "group": { "kind": "test", "isDefault": true }
+    },
+    {
+      "label": "Crivo: testes das cenas imersivas",
+      "type": "shell",
+      "command": "npx vitest run src/views/visual-immersive",
+      "problemMatcher": [],
+      "group": "test"
+    },
+    {
+      "label": "Crivo: lint e testes (antes do push)",
+      "dependsOrder": "sequence",
+      "dependsOn": ["Crivo: lint (tsc)", "Crivo: todos os testes"],
+      "problemMatcher": []
+    }
+  ]
+}

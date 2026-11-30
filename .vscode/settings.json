@@ -1,4 +1,35 @@
 {
   "npm.packageManager": "npm",
-  "files.eol": "\n"
+  "files.eol": "\n",
+
+  // O lint do projeto é `tsc --noEmit` com o TypeScript de node_modules. O VS Code
+  // traz outra versão embutida; sem isto, o editor e o `npm run lint` podiam
+  // discordar sobre o mesmo erro.
+  "typescript.tsdk": "node_modules/typescript/lib",
+  "typescript.enablePromptUseWorkspaceTsdk": true,
+
+  "editor.tabSize": 2,
+  "editor.insertSpaces": true,
+  "files.trimTrailingWhitespace": true,
+  "files.insertFinalNewline": true,
+
+  // docs/ passa de 1 GB em capturas e medidas, e public/question-media tem 195 MB
+  // de recortes. Sem a exclusão, a busca varre tudo isso a cada pesquisa. Os
+  // arquivos continuam visíveis no explorador.
+  "search.exclude": {
+    "**/node_modules": true,
+    "dist": true,
+    "docs/**/*.png": true,
+    "docs/**/*.webp": true,
+    "docs/**/medidas.json": true,
+    "public/question-media": true,
+    "public/questions.json": true,
+    "materiais-extraidos": true,
+    "provas-extraidas": true
+  },
+  "files.watcherExclude": {
+    "**/node_modules/**": true,
+    "dist/**": true,
+    "public/question-media/**": true
+  }
 }
