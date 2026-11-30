@@ -31,4 +31,28 @@ Química e o coral de Atualidades ficaram a 11° de matiz, e o teste recusou.
 - [Tema claro](grid-light.webp): os mesmos capítulos.
 
 As capturas foram feitas em Chromium a 1280 px, com movimento reduzido e sem
-erros de console. A conferência no Safari de um iPad físico continua pendente.
+erros de console.
+
+## Conferência nas medidas do iPad
+
+Cada uma das 49 cenas do registro abriu em 834 × 1112 (retrato) e 1366 × 900
+(paisagem), nos temas claro e escuro, com toque e agente de usuário do Safari.
+Foram 196 aberturas. O roteiro mediu cinco pontos: erro de console, rolagem
+horizontal, texto cortado ou vazando da cena, e o botão de avançar coberto
+pela barra inferior fixa. Nenhuma abertura falhou.
+
+A inspeção visual achou um defeito. No retrato, a rede hexagonal de Química
+competia com a molécula, porque tem cerca de três vezes mais traço por área que
+o quadriculado da Matemática. A opacidade da rede caiu para 55% da dos outros
+motivos. Veja [como ficou nos dois temas](ipad-quimica-depois.webp).
+
+Nas folhas de contato, a barra superior fixa aparece sobre o topo de algumas
+cenas em paisagem. Isso vem da rolagem do roteiro, e não da tela, que não rola
+sozinha até a cena. Com o foco do teclado, o botão de girar vai para o meio da
+tela nas duas orientações.
+
+- [Retrato, escuro](ipad-folha-retrato-dark-2.webp), [paisagem, claro](ipad-folha-paisagem-light-1.webp) e [paisagem, escuro](ipad-folha-paisagem-dark-4.webp).
+
+O motor do Safari não foi testado, porque o ambiente só tem o Chromium. Para
+fechar a conferência, falta abrir as cenas num iPad de verdade. O ponto mais
+sensível é `color-mix`, que a casca usa e que exige o iPadOS 16.2 ou posterior.
