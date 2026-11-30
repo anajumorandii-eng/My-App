@@ -277,7 +277,7 @@ export const WRITING_OPERATIONS = {
       { label: 'Detalhe', section: 'O que separa as notas altas', anchor: 'esse direito existe só no papel', observation: 'A frase de ligação transforma menção em aplicação.', conclusion: 'Procure onde falta explicação, não enfeite.' },
     ],
     scenes: [
-      { kind: 'check', text: '“Segundo Bauman… a evasão aumenta”', items: [['C1 norma', true, 'nenhum desvio'], ['C2 repertório', true, 'autor citado'], ['C3 argumento', false, 'causa sem explicação'], ['C4 coesão', false, 'um único conectivo']] },
+      { kind: 'check', text: '“Segundo Bauman… a evasão aumenta”', items: [['C1 norma', true, 'nenhum desvio'], ['C2 repertório', false, 'citado, sem aplicação'], ['C3 argumento', false, 'causa sem explicação'], ['C4 coesão', false, 'um único conectivo']] },
       { kind: 'score', base: [200, 160, 200, 160, 200], defects: [['2º argumento repete o 1º', 2, 80], ['proposta sem meio nem fim', 4, 120]] },
       { kind: 'versions', context: 'Constituição × abandono escolar', options: [['Versão A', 'garante a educação, mas jovens abandonam', 'lado a lado: menção'], ['Versão B', 'trabalho à tarde: direito só no papel', 'mecanismo explicado: aplicação']] },
     ],

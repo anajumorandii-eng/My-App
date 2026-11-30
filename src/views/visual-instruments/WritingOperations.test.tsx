@@ -93,6 +93,15 @@ describe('Redação R1 e R2: oficina com o caso do próprio capítulo', () => {
     expect(visualCandidates(project)[0].kind).toBe('instrument');
   });
 
+  it('autor citado sem aplicação não conta como repertório cumprido', () => {
+    // A revisão automática da PR apontou que a cena marcava a competência 2
+    // como cumprida só pela citação, contra a pegadinha do próprio capítulo.
+    const view = render(<WritingOperation id="competency-score"/>);
+    const drawing = view.container.querySelector('svg')!.textContent!;
+    expect(drawing).toContain('citado, sem aplicação');
+    expect(drawing).toContain('1 de 4 cumpridos');
+  });
+
   it('corrigir um defeito devolve os pontos só da competência dele', () => {
     render(<WritingOperation id="competency-score"/>);
     fireEvent.click(screen.getByRole('button', { name: 'Soma' }));
