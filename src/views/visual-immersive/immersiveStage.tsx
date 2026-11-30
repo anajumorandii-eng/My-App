@@ -248,7 +248,10 @@ function paintMotif(frame: ImmersiveFrame) {
   if (pal.motivo === 'nenhum') return;
   ctx.save();
   ctx.strokeStyle = pal.motivoCor; ctx.fillStyle = pal.motivoCor; ctx.lineWidth = 1;
-  ctx.globalAlpha = tema === 'noite' ? .055 : .07;
+  // A rede tem três vezes mais traço por área que a grade; com a mesma
+  // opacidade, no iPad em retrato ela competia com a molécula.
+  const densidade = pal.motivo === 'rede' ? .55 : 1;
+  ctx.globalAlpha = (tema === 'noite' ? .055 : .07) * densidade;
   const cx = width * .66, cy = height * .4;
   if (pal.motivo === 'grade') {
     const passo = 28;
