@@ -53,7 +53,7 @@ const CO2_COMPARADO = {
 };
 
 export default function MoleculeImmersion({ temaInicial, onPractice }: { temaInicial?: TemaDaCena; onPractice?: () => void }) {
-  const state = useImmersiveState(VSEPR_PHASES, temaInicial);
+  const state = useImmersiveState(VSEPR_PHASES, temaInicial, 'quimica');
   const [comparado, setComparado] = useState<'H2O' | 'CO2'>('H2O');
   const hotspot = useRef<HTMLButtonElement>(null);
   const painter = useRef<ReturnType<typeof makeVseprPainter> | null>(null);

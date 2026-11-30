@@ -35,7 +35,7 @@ const PARADO = {
 };
 
 const TINTA: Record<TemaDaCena, { norte: string; sul: string; cobre: string; campo: string; campoForte: string }> = {
-  noite: { norte: '#e58f7c', sul: '#83c6ce', cobre: '#e2ac72', campo: '#cfe6c333', campoForte: '#d9f0cc99' },
+  noite: { norte: '#e58f7c', sul: '#83c6ce', cobre: '#e2ac72', campo: '#cfdcf033', campoForte: '#d9e4f799' },
   caderno: { norte: '#b23f3a', sul: '#2f6f93', cobre: '#a8672a', campo: '#3a302633', campoForte: '#3a302699' },
 };
 
@@ -47,7 +47,7 @@ const MID_X = -52;
 // `onPractice` faz parte do contrato do registro, mas a página não o passa mais
 // (a saída da cena é a faixa "Próximo passo"); esta cena não o usa.
 export default function LenzImmersion({ temaInicial }: { temaInicial?: TemaDaCena; onPractice?: () => void }) {
-  const state = useImmersiveState(LENZ_PHASES, temaInicial);
+  const state = useImmersiveState(LENZ_PHASES, temaInicial, 'fisica');
   const [moving, setMoving] = useState(true);
   const hotspot = useRef<HTMLButtonElement>(null);
   const scenario = useRef({ moving }); scenario.current.moving = moving;
@@ -168,7 +168,7 @@ export default function LenzImmersion({ temaInicial }: { temaInicial?: TemaDaCen
         const angle = d / 6 * 2 * Math.PI + turn * .5 + direction * frame.elapsed * (1.1 + strength * 2.2);
         const p = project(ringPoint(turn, ((angle % (2 * Math.PI)) + 2 * Math.PI) % (2 * Math.PI)));
         const size = 4.4 * p.scale * 2.3;
-        items.push({ z: p.z - 1, paint: () => { ctx.globalAlpha = visivel; ctx.drawImage(kit.sprite(pal.acento, tema), p.x - size / 2, p.y - size / 2, size, size); } });
+        items.push({ z: p.z - 1, paint: () => { ctx.globalAlpha = visivel; ctx.drawImage(kit.sprite(pal.acento, tema, pal), p.x - size / 2, p.y - size / 2, size, size); } });
       }
     }
 
@@ -179,7 +179,7 @@ export default function LenzImmersion({ temaInicial }: { temaInicial?: TemaDaCen
     // Polos do ímã, sempre legíveis por cima da barra.
     ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
     const north = project({ x: xm + HALF / 2, y: 0, z: 0 }), south = project({ x: xm - HALF / 2, y: 0, z: 0 });
-    ctx.globalAlpha = alpha; ctx.fillStyle = tema === 'noite' ? '#0b1f1c' : '#fffaf0'; ctx.font = `700 ${Math.round(14 * north.scale + 2)}px Inter, Arial, sans-serif`;
+    ctx.globalAlpha = alpha; ctx.fillStyle = tema === 'noite' ? pal.fundo : '#fffaf0'; ctx.font = `700 ${Math.round(14 * north.scale + 2)}px Inter, Arial, sans-serif`;
     ctx.fillText('N', north.x, north.y); ctx.fillText('S', south.x, south.y);
     ctx.globalAlpha = 1;
 

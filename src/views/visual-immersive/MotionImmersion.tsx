@@ -7,6 +7,7 @@ export default function MotionImmersion({ id }: { id: MotionSceneId }) {
     chapter={MOTION_SCENES[id]}
     draw={(frame, model, shell, hotspot) => paintMotion(frame, id, model, shell, hotspot)}
     indicator="Física · Cinemática"
+    materia="fisica"
     object="modelo"
     footNote="Desenho esquemático · tempo desacelerado"
   />;

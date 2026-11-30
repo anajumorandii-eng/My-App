@@ -61,7 +61,7 @@ const PALETA = {
   caderno: {
     fundo: '#f6f0e3', brilho: ['#fffaf0', '#f3ebdb', '#ebe1cd'], luz: '#ffffff40', anel: '#2a211814', poeira: '#8a7d68', poeiraGrande: '#c9b99a',
     atomo: { green: '#3f8a73', cyan: '#2f6f93', gold: '#b9791c', violet: '#7d52a8', white: '#a39a88' },
-    esfera: ['#ffffff', '#3a3026', '#1f1812'], reflexo: '#ffffff', ponte: '#7d7361', fio: '#ffffff55', texto: '#3a3026', guia: '#2a211866', ponto: '#86233a',
+    esfera: ['#ffffff', '#3a3026', '#1f1812'], reflexo: '#ffffff', ponte: '#7d7361', fio: '#ffffff55', texto: '#3a3026', guia: '#2a211866', ponto: '#2c6847',
     calor: (h: number) => `rgba(${Math.round(250 - h * 8)},${Math.round(228 - h * 52)},${Math.round(196 - h * 78)},.95)`,
   },
 } as const;

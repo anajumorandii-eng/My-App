@@ -7,6 +7,7 @@ export default function CurrentAffairsImmersion({ id }: { id: CurrentAffairsScen
     chapter={CURRENT_AFFAIRS_SCENES[id]}
     draw={(frame, model, shell, hotspot) => paintCurrentAffairs(frame, id, model, shell, hotspot)}
     indicator="Atualidades"
+    materia="atualidades"
     object="cena"
     footNote="Representação esquemática"
   />;
