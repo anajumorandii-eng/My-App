@@ -30,7 +30,10 @@ pode chegar a um commit, nem como texto nem como pixel.
 de PR, comentário de código ou qualquer outro artefato que vá para o repositório.
 
 **Trabalhe em branches e abra PR.** Publicar em outra branch e abrir PR não exige
-nova confirmação. Nunca faça merge automático. Antes de editar, atualize e audite
+nova confirmação. Merge automático é permitido (Ana Júlia, 30/11/2026), desde que
+a PR não seja rascunho, `npm run lint` e `npm test` estejam verdes, o CI não
+esteja vermelho e não haja conflito; checkpoint em rascunho nunca recebe merge.
+Antes de editar, atualize e audite
 `origin/main` e confira PRs abertas para não repetir nem sobrescrever trabalho
 recente. Preserve alterações locais.
 
