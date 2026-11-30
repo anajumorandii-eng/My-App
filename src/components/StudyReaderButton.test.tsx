@@ -1,4 +1,4 @@
-import { afterEach, beforeEach, expect, it, vi } from 'vitest';
+import { afterEach, beforeAll, beforeEach, expect, it, vi } from 'vitest';
 import { cleanup, fireEvent, render, screen, within } from '@testing-library/react';
 import { StudyReaderButton } from './StudyReaderButton';
 import { prepareStudyReading, summaryReadingContent } from '../lib/studyReading';
@@ -8,6 +8,10 @@ import { coverContextKey, readPrintCoverContext } from '../lib/printCoverContext
 const descriptors = [
   [HTMLDialogElement.prototype, 'showModal'], [HTMLDialogElement.prototype, 'close'], [Element.prototype, 'scrollIntoView'],
 ].map(([object, name]) => ({ object: object as object, name: name as string, descriptor: Object.getOwnPropertyDescriptor(object, name as string) }));
+beforeAll(async () => {
+  // O limite das consultas mede a abertura do diálogo, não a transformação do módulo pelo Vitest.
+  await import('./StudyReader');
+});
 beforeEach(() => {
   localStorage.setItem('crivo_reading_appearance_v1', JSON.stringify({theme:'paper',fontSize:20,showIndex:true}));
   Object.defineProperty(HTMLDialogElement.prototype, 'showModal', { configurable: true, value: vi.fn(function (this: HTMLDialogElement) { this.setAttribute('open', ''); }) });
@@ -150,17 +154,35 @@ it('Literatura e a leitura sem matéria mantêm as artes aprovadas', async () =>
   }
 });
 
-it('a capa preparada para o material continua vencendo a vinheta da matéria', async () => {
+it.each([
+  ['Matemática', 'matematica'],
+  ['História', 'historia'],
+  ['Biologia', 'biologia'],
+])('abre a capa editorial para %s', async (subject, key) => {
   const content = document.createElement('article');
-  Object.assign(content.dataset, { printSubject: 'Física', printTopic: 'Óptica' });
+  content.dataset.printSubject = subject;
+  content.innerHTML = '<h2>Seção do material</h2>';
+  render(<StudyReaderButton title="Resumo" getContent={() => content} />);
+  fireEvent.click(screen.getByRole('button', { name: 'Leitura Crivo' }));
+  const dialog = await screen.findByRole('dialog');
+  const cover = dialog.querySelector('.study-reader-hero-editorial');
+  expect(cover?.querySelector('img')).toHaveAttribute('src', `/reading/editorial/${key}.webp`);
+  expect(cover?.querySelector('img')).toHaveAttribute('alt', '');
+  expect(within(dialog).getByRole('heading', { name: 'Seção do material' })).toBeVisible();
+});
+
+it('a capa preparada para o material continua vencendo a capa da matéria', async () => {
+  const content = document.createElement('article');
+  Object.assign(content.dataset, { printSubject: 'História', printTopic: 'Revolução Industrial' });
   const art = 'data:image/png;base64,iVBORw0KGgo=';
   content.dataset.printGeneratedArt = art;
   content.dataset.printGeneratedContext = coverContextKey(readPrintCoverContext(content));
-  content.innerHTML = '<h2>Lentes</h2><p>Texto.</p>';
-  render(<StudyReaderButton title="Física" getContent={() => content} />);
+  content.innerHTML = '<h2>Fábricas</h2><p>Texto.</p>';
+  render(<StudyReaderButton title="História" getContent={() => content} />);
   fireEvent.click(screen.getByRole('button', { name: 'Leitura Crivo' }));
   const dialog = await screen.findByRole('dialog');
   expect(dialog.querySelector('img.study-reader-hero-art')).toHaveAttribute('src', art);
+  expect(dialog.querySelector('.study-reader-hero-editorial')).toBeNull();
   expect(dialog.querySelector('[data-reading-vignette]')).toBeNull();
-  expect(dialog).toHaveTextContent('Observar · Modelar · Prever');
+  expect(dialog).toHaveTextContent('Contexto · Processo · Permanência');
 });

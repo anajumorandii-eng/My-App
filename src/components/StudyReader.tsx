@@ -4,9 +4,15 @@ import { ArrowLeft, BookOpen, PanelLeft, Printer, Minus, Plus } from 'lucide-rea
 import type { ReadingSection } from '../lib/studyReading';
 import { readPrintCoverContext, preparedCoverIllustration } from '../lib/printCoverContext';
 import { readingPreferences, saveReadingPreferences, type ReadingTheme } from '../lib/readingPreferences';
-import { readingIdentity } from '../lib/readingIdentity';
+import { readingIdentity, type ReadingSubjectKey } from '../lib/readingIdentity';
 import { ReadingVignette } from './ReadingVignette';
 import './studyReader.css';
+
+const editorialCovers: Partial<Record<ReadingSubjectKey, string>> = {
+  matematica: '/reading/editorial/matematica.webp',
+  historia: '/reading/editorial/historia.webp',
+  biologia: '/reading/editorial/biologia.webp',
+};
 
 export default function StudyReader({ title, content, sections, onClose }: { title: string; content: HTMLElement; sections: ReadingSection[]; onClose: () => void }) {
   const dialog = useRef<HTMLDialogElement>(null), article = useRef<HTMLDivElement>(null);
@@ -21,11 +27,10 @@ export default function StudyReader({ title, content, sections, onClose }: { tit
   const kind = /^manual/i.test(context.purpose || title) ? 'Manual' : /^revis/i.test(context.purpose || title) ? 'Revisão' : /^aprofund/i.test(context.purpose || title) ? 'Aprofundamento' : /^resumo/i.test(context.purpose || title) ? 'Resumo' : 'Guia de estudo';
   const isLiterature = /literatura/i.test(context.subject || title);
   const identity = readingIdentity(context.subject || (isLiterature ? 'Literatura' : undefined));
-  // A capa preparada para o material vence; depois, a arte aprovada de
-  // Literatura e o caderno neutro para a leitura sem matéria; as demais
-  // matérias recebem a vinheta própria, desenhada em SVG.
   const prepared = preparedCoverIllustration(contextRoot);
-  const art = prepared || (identity.key === 'literatura' ? '/reading/literature.png' : identity.key === 'geral' ? '/reading/notebook.png' : undefined);
+  const editorial = identity.key === 'geral' ? undefined : editorialCovers[identity.key];
+  const usesEditorialCover = !prepared && Boolean(editorial);
+  const art = prepared || editorial || (identity.key === 'literatura' ? '/reading/literature.png' : identity.key === 'geral' ? '/reading/notebook.png' : undefined);
   const close = () => { dialog.current?.close(); onClose(); };
   useEffect(() => {
     article.current?.replaceChildren(content);
@@ -78,7 +83,7 @@ export default function StudyReader({ title, content, sections, onClose }: { tit
         <p className="study-reader-index-note">{identity.note[0]}<br />{identity.note[1]}</p>
       </aside>
       <main className="study-reader-main">
-        <header className="study-reader-hero" id={headingId} tabIndex={-1}>
+        <header className={`study-reader-hero${usesEditorialCover ? ' study-reader-hero-editorial' : ''}`} id={headingId} tabIndex={-1}>
           <div className="study-reader-meta"><span>{kind}</span>{context.subject && <small>{context.subject}</small>}{context.board && <small>{context.board}</small>}</div>
           <h1>{displayTitle}</h1><p className="study-reader-deck">{isLiterature && /contempor[aâ]nea/i.test(displayTitle) ? 'Vozes, memória e formas de narrar.' : context.purpose && context.purpose.toLocaleLowerCase('pt-BR') !== kind.toLocaleLowerCase('pt-BR') ? context.purpose : identity.deck}</p>
           {art || identity.key === 'geral' || identity.key === 'literatura' ? <img className="study-reader-hero-art" src={art} alt="" aria-hidden="true" decoding="async" /> : <ReadingVignette className="study-reader-hero-art" subject={identity.key} />}
