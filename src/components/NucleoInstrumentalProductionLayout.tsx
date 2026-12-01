@@ -1,6 +1,6 @@
 import React, { Suspense, lazy, useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { AnimatePresence, motion, useReducedMotion } from 'motion/react';
-import { Menu, Moon, Sun, X } from 'lucide-react';
+import { Menu, Moon, Sun, UserRound, X } from 'lucide-react';
 import { NavLink, Outlet, useLocation, useNavigate } from 'react-router-dom';
 import { CaptureNotice } from '../features/ai-evaluation/CaptureNotice';
 import { BottomNav } from './BottomNav';
@@ -14,6 +14,7 @@ import { ErrorBoundary } from './ErrorBoundary';
 import { Skeleton } from './ui/Skeleton';
 import { AmbienteProvider, useAmbienteApp } from '../design-system/ambiente/AmbienteProvider';
 import { BotaoBuscar } from './BotaoBuscar';
+import { useAuth } from '../context/AuthContext';
 
 // A busca usa o texto completo dos 613 capítulos. Baixá-lo para um botão
 // fechado atrasava toda abertura do app, mesmo sem consultar um resumo.
@@ -93,6 +94,12 @@ const TELAS_DA_BUSCA = [
 ].filter((tela, indice, todas) => Boolean(tela.destino) && todas.findIndex((outra) => outra.rotulo === tela.rotulo) === indice);
 
 function LayoutComAmbiente() {
+  const { user } = useAuth();
+  const profileName = user?.displayName?.trim();
+  const profileInitials = profileName
+    ?.split(/\s+/, 2)
+    .map((word) => Array.from(word)[0])
+    .join('') || Array.from(user?.email?.trim() ?? '')[0];
   const { isDark, toggleTheme } = useTheme();
   const ambienteApp = useAmbienteApp();
   const [buscaAberta, setBuscaAberta] = useState(false);
@@ -226,7 +233,9 @@ function LayoutComAmbiente() {
           </nav>
           {acoesDoTopo(false)}
           <button className="ni-theme-toggle" onClick={toggleTheme} aria-label={isDark ? 'Mudar para modo claro' : 'Mudar para modo escuro'}>{isDark ? <Sun aria-hidden="true" /> : <Moon aria-hidden="true" />}<span>{isDark ? 'claro' : 'escuro'}</span></button>
-          <NavLink to="/perfil" className="ni-avatar" aria-label="AJ · Abrir perfil">AJ</NavLink>
+          <NavLink to="/perfil" className="ni-avatar" aria-label={profileName ? `Abrir perfil de ${profileName}` : 'Abrir perfil'}>
+            {profileInitials ? profileInitials.toLocaleUpperCase('pt-BR') : <UserRound size={16} aria-hidden="true" />}
+          </NavLink>
         </header>
         <main id="crivo-conteudo" tabIndex={-1} className="ni-production-main">
           <AnimatePresence mode="wait" initial={false}>
