@@ -1,11 +1,18 @@
 import { describe, it } from 'node:test';
 import assert from 'node:assert/strict';
 import { fuvest2026Discursive, FUVEST_2026_DIREITO_IDS } from '../data/discursiveFuvest2026.ts';
+import { fuvest2025Discursive, FUVEST_2025_DIREITO_IDS } from '../data/discursiveFuvest2025.ts';
 import { discursiveQuestions } from '../data/discursiveQuestions.ts';
 import { fuvestExpectedChecks } from '../data/fuvestExpectedChecks.ts';
 import { discursiveMaxScore } from './discursiveScale.ts';
 
-describe('discursivas Fuvest 2026 — caderno de Direito', () => {
+const cadernos = [
+  [2026, FUVEST_2026_DIREITO_IDS, fuvest2026Discursive],
+  [2025, FUVEST_2025_DIREITO_IDS, fuvest2025Discursive],
+] as const;
+
+for (const [ano, FUVEST_2026_DIREITO_IDS, fuvest2026Discursive] of cadernos)
+describe(`discursivas Fuvest ${ano} — caderno de Direito`, () => {
   const byId = new Map(discursiveQuestions.map((q) => [q.id, q]));
   const caderno = FUVEST_2026_DIREITO_IDS.map((id) => byId.get(id));
 
@@ -22,7 +29,6 @@ describe('discursivas Fuvest 2026 — caderno de Direito', () => {
   });
 
   it('cada item tem resposta-modelo e a lista do corretor, um bloco por item', () => {
-    assert.deepEqual(Object.keys(fuvestExpectedChecks).sort(), [...FUVEST_2026_DIREITO_IDS].sort());
     for (const q of caderno) {
       if (!q) continue;
       assert.equal(q.modelAnswer.length, q.subItems?.length, q.id);
@@ -33,11 +39,16 @@ describe('discursivas Fuvest 2026 — caderno de Direito', () => {
   });
 
   it('não reproduz imagem de terceiros: figura nenhuma, e o enunciado descreve as que a prova traz', () => {
-    for (const q of fuvest2026Discursive) assert.equal(q.figures, undefined, q.id);
-    for (const id of ['disc_fuvest_2026_p06', 'disc_fuvest_2026_p08', 'disc_fuvest_2026_p10', 'disc_fuvest_2026_g01', 'disc_fuvest_2026_g02', 'disc_fuvest_2026_g04']) {
-      assert.match(byId.get(id)!.prompt, /\[/, id);
+    for (const q of fuvest2026Discursive) {
+      assert.equal(q.figures, undefined, q.id);
+      // A nota diz quando houve imagem fora do caderno; o enunciado precisa descrevê-la.
+      if (/não foi reproduzid|não foram reproduzid/.test(q.note ?? '')) assert.match(q.prompt, /\[/, q.id);
     }
   });
+});
+
+it('a lista do corretor da Fuvest cobre exatamente os cadernos transcritos', () => {
+  assert.deepEqual(Object.keys(fuvestExpectedChecks).sort(), cadernos.flatMap(([, ids]) => [...ids]).sort());
 });
 
 it('escala da nota por banca: Famerp 4, Fuvest 5, e nenhuma inventada para as outras', () => {

@@ -74,7 +74,9 @@ UFMS, transcritas e conferidas uma a uma.
    - Estratégia (`examPlaybooks`, banca Fuvest): regras do Guia de Provas
      2027, plano dos dois dias, foco por curso, o que cai em Português, G, H
      e M de 2023 a 2026 e os critérios da redação.
-   - Faltam: discursivas de 2025, 2024 e 2023 e a teoria (`examTheory`).
+   - 2025: as 22 discursivas (`discursiveFuvest2025.ts`); o guia da banca
+     diz quanto vale cada item em várias delas, registrado no `note`.
+   - Faltam: discursivas de 2024 e 2023 e a teoria (`examTheory`).
 7. **Direito nas outras bancas**: carreira de Direito da Fuvest (recorte da 2ª
    fase), Unesp Franca e pesos do ENEM/SISU. Revisar textos de tela que ainda
    dizem "Medicina" quando o perfil é Direito, a começar pelo recorte

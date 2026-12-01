@@ -10,6 +10,110 @@
 // não publica a divisão interna.
 
 export const fuvestExpectedChecks: Record<string, string[][]> = {
+  // 2025 — 1º dia, Português
+  disc_fuvest_2025_p01: [
+    ['Transcreve versos que mostram o contraste (Arcádia/primavera ao lado de impostos; campos ao lado da terra revirada).', 'Justifica: o lugar ameno é desmentido pela opressão e pela mineração.'],
+    ['"E as ideias" como refrão que quebra a enumeração.', 'Indica as ideias ilustradas e o prenúncio da Inconfidência e da repressão.'],
+  ],
+  disc_fuvest_2025_p02: [
+    ['Passagem do trabalho escravizado ao assalariado.', 'A usina como modernização da propriedade.'],
+    ['Paralelismo em sentidos opostos: a propriedade progride, Sinhá decai.', 'Sinhá vira a Choca, mendiga (a borboleta que vira lagarta).'],
+  ],
+  disc_fuvest_2025_p03: [
+    ['Não é abolicionista.', 'Curiosidade mórbida e indiferença ("outros negócios") diante do condenado.'],
+    ['A foto: Machado, negro, no palanque da elite que celebra a Abolição.', 'O romance: a mesma sociedade trata a violência contra negros com desdém e conveniência.'],
+  ],
+  disc_fuvest_2025_p04: [
+    ['Dois traços expressionistas em Os ratos (angústia de Naziazeno, distorção da percepção, opressão social, animalização, delírio dos ratos).', 'Justificativa ligada ao romance.'],
+    ['Não se aproxima do padrão regionalista e realista de 1930.', 'É urbano, psicológico e onírico.'],
+  ],
+  disc_fuvest_2025_p05: [
+    ['Dois contos nomeados (o conto-título, "Dina", "As mãos dos pretos").', 'A perspectiva do colonizado sobre a violência e o racismo coloniais.'],
+    ['Um traço da imagem (preto e branco, corpos fragmentados, mãos, negativo, deslocamento) ligado à obra.'],
+  ],
+  disc_fuvest_2025_p06: [
+    ['Norma idealizada, distante do uso real.', 'Língua dinâmica e plural, variedade brasileira legítima.'],
+    ['Predicado antes do sujeito, destacando o julgamento a contestar.', 'Serve ao argumento: expõe a tese para refutá-la.'],
+  ],
+  disc_fuvest_2025_p07: [
+    ['Ironia: a IA que deu o diploma ocupa a vaga (o robô).', 'Crítica ao diploma sem formação e à substituição do trabalho humano.'],
+    ['Conectivo concessivo na oração das notas boas, com subjuntivo ("Embora suas notas sejam boas...").'],
+  ],
+  disc_fuvest_2025_p08: [
+    ['Personificação (a bola beija, morre).', 'Metáfora (beijar = tocar de leve; morrer = parar; bochecha = lateral).'],
+    ['Troca do sufixo -nte por -ância.', '-ância indica estado ou qualidade.'],
+  ],
+  disc_fuvest_2025_p09: [
+    ['História de amor entre coco e canudo, personificados.', 'Imagem e texto separam os dois e indicam o descarte de cada um.'],
+    ['Os dois sentidos de "destino" (fatalidade e encaminhamento do resíduo).', 'O humor de tratar o descarte como tragédia romântica.'],
+  ],
+  disc_fuvest_2025_p10: [
+    ['Necro- = morte; necropolítica = política da morte.', 'Combate pressupõe vencedor e vencido, aniquilar o outro.'],
+    ['Pérolas: as informações valiosas.', 'Porcos: os negacionistas, que não as reconhecem.'],
+  ],
+  // 2025 — 2º dia, Geografia
+  disc_fuvest_2025_g01: [
+    ['Escarpa da Serra do Mar.'],
+    ['Um produto (açúcar ou ouro) e o destino europeu.', 'Romper o isolamento do planalto e ligar São Paulo ao porto.'],
+    ['Um fator natural (declividade, chuvas, rios, mata).', 'Mão de obra escravizada.'],
+  ],
+  disc_fuvest_2025_g02: [
+    ['Um atrativo econômico (turismo, ligação litorânea, energia e portos).'],
+    ['Especulação imobiliária sobre territórios tradicionais.', 'Quilombolas, caiçaras ou indígenas afetados.'],
+    ['Ditadura militar e o projeto de integração nacional.', 'Obras de infraestrutura com crédito externo ("milagre").'],
+  ],
+  disc_fuvest_2025_g03: [
+    ['Um minério (ouro, diamante, estanho, coltan, cobalto).'],
+    ['Duas razões (exploração ilegal e contrabando, milícias, ausência do Estado, trabalho inseguro e infantil).'],
+    ['Duas razões explicadas (dependência de preços de commodities, renda concentrada, conflitos e corrupção, herança colonial).'],
+  ],
+  disc_fuvest_2025_g04: [
+    ['Comprador e investidor fora das sanções.', 'Comércio em moeda local, contornando o dólar.'],
+    ['Crescimento: as sanções afastaram o Ocidente e a China ocupou o espaço.', 'Queda: o fim das sanções (acordo de 2015) reabriu outros parceiros.'],
+    ['Dois interesses (Ormuz, corredor da Rota da Seda, influência no Oriente Médio, contrapeso aos EUA).'],
+  ],
+  // 2025 — 2º dia, História
+  disc_fuvest_2025_h01: [
+    ['O controle das mulheres sobre a reprodução visto como ameaça após a queda populacional.'],
+    ['Peste Negra.', 'Catástrofe demográfica.'],
+    ['Igreja Católica / Inquisição (Santo Ofício).', 'Acusava, julgava e condenava as tidas como bruxas.'],
+  ],
+  disc_fuvest_2025_h02: [
+    ['Ocupação holandesa do Nordeste, na comitiva de Maurício de Nassau.'],
+    ['Dois elementos europeus (tecido no corpo, plantação ordenada, bananeira, objetos).'],
+    ['Dois elementos de "selvageria" (canibalismo, nudez, paisagem sem ação europeia).'],
+  ],
+  disc_fuvest_2025_h03: [
+    ['O regime militar e seus agentes (censores, repressão).'],
+    ['Duas reivindicações, com o verso (fim da censura, das prisões, da tortura; democracia).'],
+    ['"Pesadelo": viver sob o autoritarismo.', '"Cicatrizes": as marcas da repressão.'],
+  ],
+  disc_fuvest_2025_h04: [
+    ['Racismo científico / eugenia: brancura como limpeza e civilização.'],
+    ['"Metamorfose imperial": a promessa de civilizar o colonizado.', '"Híbrido racial passivo": a transformação incompleta e subordinada, hierarquia racista.'],
+    ['Britânicos contra bôeres, com a causa (abolição, terras, ouro e diamantes, Guerras dos Bôeres).'],
+  ],
+  // 2025 — 2º dia, Matemática
+  disc_fuvest_2025_m01: [
+    ['2C + L + N = 86; 3C + 3L + 3N = 174; 3C + 2L + 2N = 142.'],
+    ['L + N = 32.'],
+    ['Preço do caderno em cada promoção em função de K = L + N.', 'Promoções I e III (C = 30, K = 26).'],
+  ],
+  disc_fuvest_2025_m02: [
+    ['600/24.000 = 0,025.'],
+    ['500/600 ≈ 0,833.'],
+    ['500/800 dividido por 100/23.200.', 'RR = 145.'],
+  ],
+  disc_fuvest_2025_m03: [
+    ['S = 46 + 40n.'],
+    ['D = 10, sem depender de n.'],
+    ['Retângulo k, k + 1, k + n, k + n + 1.', 'D = n.'],
+  ],
+  disc_fuvest_2025_m04: [
+    ['38 parcelas.'],
+    ['V = P·[1 − (1 + j)⁻ⁿ]/j.', 'V ≈ R$ 19.294,05.'],
+    ['(1,01)⁻ⁿ = 0,62.', 'n = log(1/0,62)/log 1,01 ≈ 48,04.'],
+  ],
   // 2026 — 1º dia, Português
   disc_fuvest_2026_p01: [
     ['Dois elementos do cosmos de Sagan que viram metáfora no poema (planetas/esferas; nuvens/caligens/cisnes).', 'Explica o sentido de cada um no poema.', 'Liga a contemplação do cosmos à fuga do "sofrer recôndito".'],

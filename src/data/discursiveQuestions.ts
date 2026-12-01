@@ -15,6 +15,7 @@ import { famerp2024Discursive } from './discursiveFamerp2024';
 import { famerp2023Discursive } from './discursiveFamerp2023';
 import { famerp2022Discursive } from './discursiveFamerp2022';
 import { fuvest2026Discursive } from './discursiveFuvest2026';
+import { fuvest2025Discursive } from './discursiveFuvest2025';
 
 export const boardExamStructure: Record<string, string> = {
   Fuvest: '2ª fase em 2 dias, até 4h cada. Dia 1: 10 questões de Português + Redação. Dia 2: 12 questões das disciplinas da carreira — Medicina faz Biologia, Física e Química (4 de cada); Direito faz Geografia, História e Matemática (4 de cada). Cada questão vale de 0 a 5.',
@@ -1025,4 +1026,5 @@ export const discursiveQuestions: DiscursiveQuestion[] = [
   ...famerp2023Discursive,
   ...famerp2022Discursive,
   ...fuvest2026Discursive,
+  ...fuvest2025Discursive,
 ];
