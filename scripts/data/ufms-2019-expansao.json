@@ -1,0 +1,2924 @@
+[
+ {
+  "number": 1,
+  "topicId": "ing_01",
+  "subject": "Inglês",
+  "chapter": "Text Comprehension: Taxonomy and Terminology",
+  "title": "Tradução de um resumo acadêmico",
+  "concept": "Tradução fiel: 'it is expected to' = espera-se (voz passiva impessoal); 'statehood' = estatalidade (qualidade de Estado); 'to a greater or lesser extent' = em maior ou menor medida; 'worldviews' = visões de mundo.",
+  "steps": [
+   "'It is expected to contribute' = Espera-se contribuir.",
+   "'statehood' = estatalidade, não 'o Estado' nem 'a estatal'.",
+   "'is permeable, to a greater or lesser extent, the demands' = é permeável, em maior ou menor medida, às demandas.",
+   "'worldviews' = visões de mundo (C e D apagam 'visões'; E inventa 'amplamente espalhadas').",
+   "A acerta tudo: alternativa A. (B concorda 'são' com 'implementação'; C troca permeável por impermeável.)"
+  ],
+  "trap": "Traduzir 'it is expected' ao pé da letra ('É esperado para contribuir'). Em português, a construção natural é 'Espera-se contribuir'.",
+  "retrieval": [
+   "Como se traduz 'to a greater or lesser extent'?",
+   "Que erro de concordância aparece em B?"
+  ],
+  "transfer": "Exercício autoral: traduza 'It is expected to reduce costs to a greater or lesser extent'.",
+  "criteria": [
+   "Espera-se reduzir custos em maior ou menor medida.",
+   "Usa a passiva impessoal 'espera-se'."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "Espera-se contribuir com a discussão em torno da estatalidade, apontando casos concretos em que a implementação local da política de AS é permeável, em maior ou menor medida, às demandas dos povos indígenas por adequação às suas organizações sociais e visões de mundo."
+   },
+   {
+    "id": "b",
+    "text": "Espera-se que contribua para a discussão sobre o Estado, apontando casos concretos em que a implementação local da política de AS são permeáveis, em maior ou menor extensão, às demandas das pessoas indígenas, por meio da adaptação às suas organizações sociais e visões de mundo."
+   },
+   {
+    "id": "c",
+    "text": "É esperado para contribuição para a discussão sobre o Estado, apontando casos concretos em que a implementação local da política é impermeável, em maior ou menor extensão, às demandas das pessoas indígenas, por meio da adaptação às suas organizações sociais e do mundo."
+   },
+   {
+    "id": "d",
+    "text": "É esperado para contribuir para a discussão do Estado, apontando concretos casos onde a implementação local da política é permeável, a um maior ou menor grau, às demandas das pessoas indígenas por adaptação às suas organizações sociais e do mundo."
+   },
+   {
+    "id": "e",
+    "text": "Esperamos contribuir com a discussão da estatal, apontando concretos casos onde a implementação local da política é permeável, a um maior ou menor grau, às demandas das pessoas indígenas por adaptação às suas organizações sociais e visões amplamente espalhadas pelo mundo."
+   }
+  ],
+  "pages": [
+   3,
+   4
+  ],
+  "statement": "Read Text I to answer question 01.\n\nThe article analyzes the relationship of Indigenous Peoples with the public policy of Social Assistance (AS) in Brazil. Based on data collected during field work carried out in 2014, will analyze the case of the Indigenous Reserve of Dourados, Mato Grosso do Sul. In the first part, I characterize the unequal relationship between society and national state with Indigenous Peoples to, then approach the Welfare State politics as an opportunity to face the violation of rights resulting from the colonial siege. Then we will see if Dourados to illustrate the dilemmas and possibilities of autonomy and indigenous role faced with this public policy. It is expected to contribute to the discussion of statehood pointing concrete cases where the local implementation of AS policy is permeable to a greater or lesser extent, the demands of Indigenous Peoples by adaptation to their social organizations and worldviews.\nKeywords: ethnic autonomy; indigenous peoples; public policy; Social Assistance.\n(BORGES, Júlio César. Horiz. antropol. Disponível em: scielo.br. Acesso em: 10 nov. 2018)\n\n01. According to Text I, translate the sentences correctly: \"It is expected to contribute to the discussion of statehood pointing concrete cases where the local implementation of AS policy is permeable to a greater or lesser extent, the demands of Indigenous Peoples by adaptation to their social organizations and worldviews\".",
+  "statementComplete": true
+ },
+ {
+  "number": 2,
+  "topicId": "ing_01",
+  "subject": "Inglês",
+  "chapter": "Text Comprehension: Songs and Poems",
+  "title": "Datas e verbos no simple past",
+  "concept": "Simple past narra fatos concluídos em momento definido (In 1995, In 1996...). Regulares levam -ed (painted, portrayed); irregulares têm forma própria (built, did).",
+  "steps": [
+   "Verbos: painted, built, painted, portrayed, did.",
+   "Painted e portrayed: regulares com -ed; built (build) e did (do): irregulares.",
+   "Cada frase traz uma data: fatos concluídos no passado.",
+   "Não há have + particípio, would ou be + particípio.",
+   "Alternativa C."
+  ],
+  "trap": "Confundir com o present perfect usado no início do texto ('He has painted professionally since...'). O trecho pedido tem datas, e com datas usa-se o simple past.",
+  "retrieval": [
+   "Qual o passado de build?",
+   "Por que 'In 1995' exige simple past?"
+  ],
+  "transfer": "Exercício autoral: complete com o tempo certo: 'In 2010, she ___ (move) to Campo Grande'.",
+  "criteria": [
+   "moved.",
+   "Simple past por causa da data."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "Presente Simples."
+   },
+   {
+    "id": "b",
+    "text": "Presente Perfeito."
+   },
+   {
+    "id": "c",
+    "text": "Passado Simples."
+   },
+   {
+    "id": "d",
+    "text": "Condicional Simples."
+   },
+   {
+    "id": "e",
+    "text": "Voz Passiva."
+   }
+  ],
+  "pages": [
+   4
+  ],
+  "statement": "Read Text II to answer questions 02 and 03.\n\nCleir Avila Ferreira Júnior was born in Campo Grande, Mato Grosso do Sul State, Brazil. He is a self-taught artist. He has painted professionally since he was 18 years old. He has begun his artistic works with a hyperrealist influence, where he portrayed some regional and ecological themes, especially the Pantanal nature, presented in almost all his art.\nIn 1994, he started his mural work on the sides of some Campo Grande's buildings, as example: the great \"Onça Pintada\" (50m high and 220m2) took him and his team a month of execution, and the \"Tuiuiús\" (40m high and 300m2) was his second mural.\nIn 1995, he painted the \"Blue Macaw\" (45m high and 430m2).\nIn 1996, he built the \"Macaws' Monument\" in front of the international airport in Campo Grande, MS.\nIn 1998, he painted a mural of 700m2 in Corumbá, MS, where he portrayed the red macaw in one of its walls and in the other two a big gold fish. Therefore, he did uncountable art around Mato Grosso do Sul State, mainly into the touristic cities.\n(FERREIRA JÚNIOR, Cleir Avila. Disponível em: artenossaterra.xpg.com.br. Acesso em: 10 nov. 2018)\n\n02. Based on part of the Text II, answer the question: In which verb tense are the following sentences?\n\"In 1995, he painted the 'Blue Macaw' (45m high and 430m2). In 1996, he built the 'Macaws Monument' in front of the international airport in Campo Grande, MS. In 1998, he painted a mural of 700m2 in Corumbá, MS, where he portrayed the red macaw in one of its walls and in the other two a big gold fish. Therefore, he did uncountable art around Mato Grosso do Sul State, mainly into the touristic cities\".",
+  "statementComplete": true
+ },
+ {
+  "number": 3,
+  "topicId": "ing_01",
+  "subject": "Inglês",
+  "chapter": "Text Comprehension: Songs and Poems",
+  "title": "Biografia: narrativa não ficcional",
+  "concept": "Biografia é a narrativa da vida de alguém escrita por outra pessoa, em terceira pessoa; é gênero não ficcional. Autobiografia e memórias são escritas pelo próprio sujeito, em primeira pessoa.",
+  "steps": [
+   "O Texto II fala de Cleir em terceira pessoa ('He was born...').",
+   "Logo, não é autobiografia, memórias nem diário (que seriam em primeira pessoa).",
+   "Relata fatos reais da vida do artista: narrativa não ficcional.",
+   "O próprio enunciado descreve a biografia como relato de fatos de uma vida.",
+   "Alternativa E."
+  ],
+  "trap": "Marcar autobiografia (D) porque a fonte traz o nome do próprio artista. O texto está em terceira pessoa, marca de biografia.",
+  "retrieval": [
+   "Em que pessoa o texto foi escrito?",
+   "Qual a diferença entre biografia e autobiografia?"
+  ],
+  "transfer": "Exercício autoral: reescreva 'He was born in Campo Grande' como se fosse autobiografia.",
+  "criteria": [
+   "I was born in Campo Grande.",
+   "Passa para a primeira pessoa."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "Diário pessoal."
+   },
+   {
+    "id": "b",
+    "text": "Diário de aventuras."
+   },
+   {
+    "id": "c",
+    "text": "Memórias."
+   },
+   {
+    "id": "d",
+    "text": "Autobiografia."
+   },
+   {
+    "id": "e",
+    "text": "É um gênero de narrativa não ficcional."
+   }
+  ],
+  "pages": [
+   5
+  ],
+  "statement": "Read Text II to answer questions 02 and 03.\n\nCleir Avila Ferreira Júnior was born in Campo Grande, Mato Grosso do Sul State, Brazil. He is a self-taught artist. He has painted professionally since he was 18 years old. He has begun his artistic works with a hyperrealist influence, where he portrayed some regional and ecological themes, especially the Pantanal nature, presented in almost all his art.\nIn 1994, he started his mural work on the sides of some Campo Grande's buildings, as example: the great \"Onça Pintada\" (50m high and 220m2) took him and his team a month of execution, and the \"Tuiuiús\" (40m high and 300m2) was his second mural.\nIn 1995, he painted the \"Blue Macaw\" (45m high and 430m2).\nIn 1996, he built the \"Macaws' Monument\" in front of the international airport in Campo Grande, MS.\nIn 1998, he painted a mural of 700m2 in Corumbá, MS, where he portrayed the red macaw in one of its walls and in the other two a big gold fish. Therefore, he did uncountable art around Mato Grosso do Sul State, mainly into the touristic cities.\n(FERREIRA JÚNIOR, Cleir Avila. Disponível em: artenossaterra.xpg.com.br. Acesso em: 10 nov. 2018)\n\n03. The genre of text that tells the story of someone's life is called biography (bio is life, and graphy is written). It is a mixture between journalism, literature and history, in which the history of a person's life is reported and recorded, emphasizing the main facts.\nSo, considering Text II, what kind of genre was it written on?",
+  "statementComplete": true
+ },
+ {
+  "number": 4,
+  "topicId": "ing_01",
+  "subject": "Inglês",
+  "chapter": "Text Comprehension: Digital Technology",
+  "title": "Reunião acadêmica na próxima semana",
+  "concept": "Compreensão de tirinha: 'meet next week to discuss' indica reunião; 'Prof.' e 'T.A. duties' (monitoria) situam o contexto acadêmico.",
+  "steps": [
+   "O professor pergunta 'can we meet next week to discuss?'.",
+   "O aluno menciona 'T.A. duties' (tarefas de assistente de ensino): ambiente universitário.",
+   "Estão marcando uma reunião acadêmica para a semana seguinte.",
+   "Não é negócio, consulta médica, viagem nem confraternização.",
+   "Alternativa A."
+  ],
+  "trap": "Ler 'Wednesday 10am' como horário de consulta (C). É o horário da reunião proposta pelo professor.",
+  "retrieval": [
+   "O que significa T.A.?",
+   "Que palavra indica o contexto acadêmico?"
+  ],
+  "transfer": "Exercício autoral: escreva em inglês uma resposta propondo reunião na sexta às 14h.",
+  "criteria": [
+   "Ex.: 'Can we meet on Friday at 2pm?'",
+   "Usa on para dia e at para hora."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "os personagens da tirinha estão marcando uma reunião na próxima semana para discutir assuntos acadêmicos."
+   },
+   {
+    "id": "b",
+    "text": "os personagens da tirinha estão marcando um encontro durante a semana para discutir assuntos de negócios."
+   },
+   {
+    "id": "c",
+    "text": "o personagem principal está marcando uma consulta médica na quarta-feira às 10 horas da manhã."
+   },
+   {
+    "id": "d",
+    "text": "os personagens da tirinha estão marcando uma viagem de negócios na próxima semana."
+   },
+   {
+    "id": "e",
+    "text": "os personagens estão marcando uma confraternização para o próximo final de semana às 10 horas da manhã."
+   }
+  ],
+  "pages": [
+   5
+  ],
+  "statement": "Read the comic to answer questions 04 and 05.\n\n[Tirinha PhD Comics (Jorge Cham, 2018), na página 5 da prova original, em quatro quadros:\n1. Mensagem do Prof. Smith: \"Hi, can we meet next week to discuss?\"\n2. O estudante responde: \"Yes, of course! I'm free all week except Wednesday 8:30-11:30am (T.A. duties).\"\n3. O estudante espera, olhando a tela.\n4. Mensagem do Prof. Smith: \"Great, see you Wednesday 10am.\" O estudante leva a mão ao rosto.]\n\n04. According to the comic, it is correct to affirm that:",
+  "statementComplete": true
+ },
+ {
+  "number": 5,
+  "topicId": "ing_01",
+  "subject": "Inglês",
+  "chapter": "Text Comprehension: Digital Technology",
+  "title": "A ironia da quarta às 10h",
+  "concept": "Ironia situacional: o resultado contraria exatamente o esperado. O aluno disse estar livre a semana toda, exceto quarta das 8h30 às 11h30; o professor marca quarta às 10h.",
+  "steps": [
+   "O aluno informa a única restrição: quarta, 8h30–11h30.",
+   "O professor marca quarta às 10h, dentro desse intervalo.",
+   "É o único horário em que o aluno não pode — daí o gesto de mão no rosto.",
+   "A, B, C e D não descrevem esse choque.",
+   "Alternativa E."
+  ],
+  "trap": "Marcar B ('não se incomoda com os horários'), que é efeito, não a ironia. A ironia é ter escolhido justamente o horário vetado.",
+  "retrieval": [
+   "Qual era o único horário indisponível?",
+   "Por que 10am cai nele?"
+  ],
+  "transfer": "Exercício autoral: explique outra situação de ironia situacional do cotidiano.",
+  "criteria": [
+   "Ex.: o bombeiro cuja casa pega fogo.",
+   "Resultado contrário ao esperado."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "no segundo quadrinho, o personagem principal não passa todas as informações solicitadas pelo Prof. Smith no primeiro quadrinho."
+   },
+   {
+    "id": "b",
+    "text": "Prof. Smith não se incomoda com os horários disponíveis do personagem principal."
+   },
+   {
+    "id": "c",
+    "text": "o personagem principal fica ansioso com a resposta do Prof. Smith, que acaba cancelando a reunião."
+   },
+   {
+    "id": "d",
+    "text": "Prof. Smith tem que se adequar aos horários disponíveis do personagem principal."
+   },
+   {
+    "id": "e",
+    "text": "Prof. Smith marca a reunião no único horário em que o personagem principal não pode comparecer."
+   }
+  ],
+  "pages": [
+   5
+  ],
+  "statement": "Read the comic to answer questions 04 and 05.\n\n[Tirinha PhD Comics (Jorge Cham, 2018), na página 5 da prova original, em quatro quadros:\n1. Mensagem do Prof. Smith: \"Hi, can we meet next week to discuss?\"\n2. O estudante responde: \"Yes, of course! I'm free all week except Wednesday 8:30-11:30am (T.A. duties).\"\n3. O estudante espera, olhando a tela.\n4. Mensagem do Prof. Smith: \"Great, see you Wednesday 10am.\" O estudante leva a mão ao rosto.]\n\n05. The irony of the comic lies in the fact that:",
+  "statementComplete": true
+ },
+ {
+  "number": 6,
+  "topicId": "por_texto",
+  "subject": "Português",
+  "chapter": "Os Dois Níveis da Leitura",
+  "title": "Argumento de autoridade no texto informativo",
+  "concept": "Citar especialista (argumento de autoridade) dá credibilidade à informação. O título com 'nosso' marca subjetividade e identificação maior que 'símbolo do Estado'.",
+  "steps": [
+   "O texto apresenta o professor da UFMS e antropólogo e transcreve sua fala: estratégia de credibilidade. Alternativa D.",
+   "A: 'nosso símbolo' é mais subjetivo (inclui o leitor) que 'símbolo do Estado'.",
+   "B: o texto atribui a domesticação aos guaranis especificamente, não a 'grupos indígenas diversos'.",
+   "C: os 70% de mão de obra guarani acrescentam informação nova.",
+   "E: o professor amplia o alcance (juventude, gastronomia, identidade), não o restringe."
+  ],
+  "trap": "Marcar B por parecer valorizar os indígenas. O próprio professor insiste: 'Não qualquer índio. Foram os guaranis'.",
+  "retrieval": [
+   "Que efeito tem o pronome 'nosso' no título?",
+   "Por que citar o antropólogo?"
+  ],
+  "transfer": "Exercício autoral: escreva uma frase de notícia usando argumento de autoridade.",
+  "criteria": [
+   "Ex.: 'Segundo a pesquisadora X, da universidade Y, ...'.",
+   "Atribui a informação a um especialista."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "entre a expressão empregada no título (nosso símbolo) e a que se encontra em suas linhas iniciais (símbolo do estado), não se verifica nenhuma diferença no que se refere ao grau de subjetividade."
+   },
+   {
+    "id": "b",
+    "text": "de acordo com suas informações, não fosse a contribuição de grupos indígenas diversos, o tereré não teria alcançado a importância que possui para Mato Grosso do Sul."
+   },
+   {
+    "id": "c",
+    "text": "os índices numéricos expostos no segundo parágrafo não apresentam nenhuma informação adicional em relação aos dados expostos no trecho anterior."
+   },
+   {
+    "id": "d",
+    "text": "a referência a um professor na área de estudos antropológicos constitui-se como uma estratégia para conferir maior credibilidade às informações apresentadas."
+   },
+   {
+    "id": "e",
+    "text": "na transcrição da fala do professor, nota-se o seu esforço para caracterizar o tereré como um símbolo de alcance restrito no âmbito do estado sul-mato-grossense."
+   }
+  ],
+  "pages": [
+   6
+  ],
+  "statement": "06. Leia atentamente o texto informativo a seguir.\nNosso símbolo\nO nome já deixa evidente a origem indígena da bebida consumida diariamente por sul-mato-grossenses de todos os cantos. O tereré só se tornou símbolo do Estado porque os índios guaranis aprenderam a domesticar a erva-mate.\nDepois da Guerra do Paraguai, Tomás Laranjeira consegue a concessão de aproximadamente 8 milhões de hectares da região sul-fronteira para explorar a planta. Posteriormente, funda a Companhia Mate Laranjeira, que exporta grande volume para Argentina e para o Uruguai. O professor da UFMS Antônio Hilário Urquiza destaca que 70% da mão de obra utilizada nos ervais era guarani, que já tinham prática na lida.\n\"Os guaranis que domesticaram a erva-mate, que criaram o tereré, o chimarrão. Não qualquer índio. Foram os guaranis que estão aqui no nosso Estado. E hoje [o tereré] é um símbolo da juventude, da gastronomia, um símbolo identitário do nosso Estado. E é indígena\", reforça o professor e antropólogo. [...]\n(Correio do Estado. Caderno especial \"MS 41 anos\", 11 out. 2018)\nA respeito dos sentidos construídos por esse texto, cujo objetivo maior é o de informar os leitores a respeito do tereré como elemento identitário de Mato Grosso do Sul, é possível afirmar que:",
+  "statementComplete": true
+ },
+ {
+  "number": 7,
+  "topicId": "por_texto",
+  "subject": "Português",
+  "chapter": "Figuras de Linguagem",
+  "title": "'Quando tudo está perdido' e a desesperança",
+  "concept": "Repetição (anáfora/refrão) reforça um sentido: em 'A Via Láctea', 'Quando tudo está perdido' retorna seis vezes e marca o estado de desesperança do sujeito, que recusa o consolo ('Mas não me diga isso').",
+  "steps": [
+   "O verso 'Quando tudo está perdido' aparece seis vezes.",
+   "O sujeito está doente, triste, sozinho, e recusa o otimismo alheio.",
+   "A repetição reforça a desesperança: alternativa C.",
+   "A: a relação nos versos iniciais é temporal/condicional ('quando'), não causal.",
+   "B chama de metáfora uma comparação ('parecerá uma lágrima'); D e E dizem que as imagens ou o diálogo atenuam a melancolia, o que o texto não sustenta."
+  ],
+  "trap": "Ver metáfora em 'cada estrela parecerá uma lágrima' (B). O verbo 'parecer' explicita a comparação.",
+  "retrieval": [
+   "Quantas vezes o verso se repete?",
+   "Por que 'parecerá' indica comparação?"
+  ],
+  "transfer": "Exercício autoral: transforme 'cada estrela parecerá uma lágrima' em metáfora.",
+  "criteria": [
+   "Ex.: 'cada estrela é uma lágrima'.",
+   "Retira o termo comparativo."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "Nos versos iniciais, predomina uma relação de valor causal na articulação entre os seus enunciados, revelando a importância dos elementos mencionados para o sujeito da letra."
+   },
+   {
+    "id": "b",
+    "text": "Nela, recorre-se à metáfora para explicitar o estado melancólico do sujeito, conforme se evidencia na associação construída entre os vocábulos \"lágrima\" e \"estrela\"."
+   },
+   {
+    "id": "c",
+    "text": "O enunciado \"Quando tudo está perdido\", repetido por seis vezes ao longo da letra da canção, remete ao estado de desesperança em que o sujeito se encontra."
+   },
+   {
+    "id": "d",
+    "text": "As figuras \"anjo triste\" e \"sorriso sem graça\" destoam de outras que se verificam no texto, em razão de conferirem traços que alimentam a crença do sujeito na reversão do estado vivido."
+   },
+   {
+    "id": "e",
+    "text": "A construção da letra da canção como um diálogo contribui para atenuar a sensação de melancolia a que o sujeito se vê exposto."
+   }
+  ],
+  "pages": [
+   6,
+   7
+  ],
+  "statement": "07. Analise os elementos empregados na construção da letra da canção e assinale a alternativa correta.\nA Via Láctea\nQuando tudo está perdido\nSempre existe um caminho\nQuando tudo está perdido\nSempre existe uma luz\nMas não me diga isso\nHoje a tristeza não é passageira\nHoje fiquei com febre a tarde inteira\nE quando chegar a noite\nCada estrela parecerá uma lágrima\nQueria ser como os outros\nE rir das desgraças da vida\nOu fingir estar sempre bem\nVer a leveza das coisas com humor\nMas não me diga isso\nÉ só hoje e isso passa\nSó me deixe aqui quieto isso passa\nAmanhã é um outro dia, não é?\nEu nem sei porque me sinto assim\nVem de repente um anjo triste perto de mim\nE essa febre que não passa\nE meu sorriso sem graça\nNão me dê atenção\nMas obrigado por pensar em mim\nQuando tudo está perdido\nSempre existe uma luz\nQuando tudo está perdido\nSempre existe um caminho\nQuando tudo está perdido\nEu me sinto tão sozinho\nQuando tudo está perdido\nNão quero mais ser quem eu sou\nMas não me diga isso\nNão me dê atenção\nE obrigado por pensar em mim\n(LEGIÃO URBANA. A tempestade ou O livro dos dias. EMI, 1996)",
+  "statementComplete": true
+ },
+ {
+  "number": 9,
+  "topicId": "por_lit_modernismo",
+  "subject": "Português",
+  "chapter": "Modernismo no Brasil: Primeira Geração",
+  "title": "Poema de Finados: campo semântico e unidade",
+  "concept": "Coesão lexical: palavras do mesmo campo de sentido do título (mortos, cemitério, sepulturas, rosas, oração, morto) amarram o poema. Bandeira usa versos regulares (octossílabos) e linguagem simples.",
+  "steps": [
+   "Título: Finados. Vocabulário: dia dos mortos, cemitério, sepulturas, sepultura, rosas, oração, morto.",
+   "Esse campo semântico dá unidade ao texto: alternativa C.",
+   "A: os versos são regulares (octossílabos), não irregulares.",
+   "B e E: há imperativos dirigidos a um 'tu', mas a linguagem não é informal e aparecem também 3ª pessoa ('O filho tem mais precisão').",
+   "D: a última estrofe desloca o foco do pai para o próprio sujeito ('estou morto ali')."
+  ],
+  "trap": "Achar que o poema fala só do pai (D). A virada final mostra que quem precisa da oração é o filho, 'morto' em vida.",
+  "retrieval": [
+   "Que palavras se ligam ao título?",
+   "Para quem o sujeito pede a oração?"
+  ],
+  "transfer": "Exercício autoral: escreva três palavras do campo semântico de 'chuva' que dariam unidade a um poema.",
+  "criteria": [
+   "Ex.: nuvem, goteira, trovão.",
+   "Palavras ligadas ao mesmo tema."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "a organização métrica irregular dos versos que o compõem encontra ressonância no estado de espírito que o sujeito lírico vivencia."
+   },
+   {
+    "id": "b",
+    "text": "ao se apresentar como uma espécie de diálogo com seu leitor, o texto opta pelo registro em uma linguagem cuja característica predominante é a de sua informalidade."
+   },
+   {
+    "id": "c",
+    "text": "a presença de vocábulos que se vinculam ao campo de sentidos evocado pelo título contribui para o efeito de unidade do texto."
+   },
+   {
+    "id": "d",
+    "text": "a expectativa construída a respeito da memória do pai, após sua morte, permanece ao longo das três estrofes do poema."
+   },
+   {
+    "id": "e",
+    "text": "a estrutura de diálogo na qual o texto se apresenta restringe suas escolhas verbais à primeira e à segunda pessoas."
+   }
+  ],
+  "pages": [
+   7,
+   8
+  ],
+  "statement": "09. A poesia de Manuel Bandeira, marcada pela simplicidade no modo de dizer, alcança grau considerável de lirismo e de subjetividade ao tratar de cenas do cotidiano, como pode ser notado no exemplo que segue:\nPoema de Finados\nAmanhã que é dia dos mortos\nVai ao cemitério. Vai\nE procura entre as sepulturas\nA sepultura de meu pai.\nLeva três rosas bem bonitas.\nAjoelha e reza uma oração.\nNão pelo pai, mas pelo filho:\nO filho tem mais precisão.\nO que resta de mim na vida\nÉ a amargura do que sofri.\nPois nada quero, nada espero.\nE em verdade estou morto ali.\n(BANDEIRA, Manuel. Estrela da Vida Inteira. Rio de Janeiro: Nova Fronteira, 1993. p. 144-5)\nAo observar a relação entre o conteúdo do Poema de Finados e seus aspectos formais, pode-se afirmar que:",
+  "statementComplete": true
+ },
+ {
+  "number": 10,
+  "topicId": "por_lit_romantismo_realismo",
+  "subject": "Português",
+  "chapter": "Machado de Assis",
+  "title": "Metalinguagem no fim de Quincas Borba",
+  "concept": "Metalinguagem: o texto fala de si mesmo. No último capítulo, o narrador discute o título do livro ('se ele... é que dá título ao livro') e convida o leitor a refletir — recurso moderno de Machado.",
+  "steps": [
+   "O narrador pergunta se o título se refere ao cão ou ao filósofo homônimo.",
+   "Discutir o próprio livro dentro do livro é metalinguagem.",
+   "O narrador interpela o leitor ('é provável que me perguntes'), convidando-o a pensar: alternativa B.",
+   "C e E leem ternura ou ensinamento moral, contra a ironia do trecho ('Se só tens riso, ri-te. É a mesma coisa').",
+   "A e D vão além do que o trecho mostra (o enredo não fica em aberto; o contraste riso/lágrima é ironia sobre a indiferença do Cruzeiro)."
+  ],
+  "trap": "Ler o final como lição moral (E). O Cruzeiro indiferente aos risos e lágrimas é ironia, não ensinamento.",
+  "retrieval": [
+   "O que é metalinguagem?",
+   "Que pergunta sobre o título o narrador levanta?"
+  ],
+  "transfer": "Exercício autoral: aponte outro recurso de Machado que dialoga com o leitor e explique.",
+  "criteria": [
+   "Ex.: capítulos dirigidos ao 'leitor' em Memórias póstumas.",
+   "O narrador comenta a própria narração."
+  ],
+  "difficulty": "hard",
+  "options": [
+   {
+    "id": "a",
+    "text": "a projeção de um leitor hipotético no corpo do texto confere traços de indeterminação à narrativa, atualizando uma questão central do enredo, como se este continuasse em aberto."
+   },
+   {
+    "id": "b",
+    "text": "o exercício de reflexão em torno da metalinguagem, convida o leitor a refletir sobre esse ponto."
+   },
+   {
+    "id": "c",
+    "text": "ao tratar, inicialmente, da morte do cão, criatura querida dos personagens, em seus últimos momentos, de um modo repleto de ternura, o narrador chama atenção para a necessidade de humanização de alguns aspectos da vida em sociedade."
+   },
+   {
+    "id": "d",
+    "text": "a identificação de reações contrárias por parte do leitor (chorar/rir), decorrentes de um mesmo acontecimento, aponta para a criação de uma imagem complexa do ser humano em meio às relações sociais."
+   },
+   {
+    "id": "e",
+    "text": "a parte final do capítulo visa a funcionar como uma espécie de ensinamento moral, desdobrado de toda a história que o precedeu, a ser apreendido pelo leitor, em função do valor universal que acompanha esse desfecho."
+   }
+  ],
+  "pages": [
+   8
+  ],
+  "statement": "10. \"Quincas Borba\", considerada uma das grandes obras da fase áurea do escritor Machado de Assis, põe em cena a história de Rubião, um modesto professor de Barbacena, cidade no interior de Minas Gerais, que, ao receber uma herança inesperada do amigo Quincas Borba, resolve mudar para o Rio de Janeiro – na época, centro da vida política e econômica brasileira. Ali, encontra dificuldades para adaptar-se ao modo de ser dos que convivem com o poder, tornando-se uma vítima de aproveitadores que se fazem passar por amigos, caso, sobretudo, do casal Cristiano e Sofia Palha.\nO capítulo transcrito a seguir é o último do livro. Nele se encontra uma espécie de síntese da narrativa, ao se elencarem personagens centrais da trama a partir da notícia da morte do cão Quincas Borba, cujo nome é o mesmo de seu primeiro dono, que foi herdado por Rubião.\n\"Queria dizer aqui o fim do Quincas Borba, que adoeceu também, ganiu infinitamente, fugiu desvairado em busca do dono, e amanheceu morto na rua, três dias depois. Mas, vendo a morte do cão narrada em capítulo especial, é provável que me perguntes se ele, se o seu defunto homônimo é que dá título ao livro, e por que antes um que outro, - questão prenhe de questões, que nos levariam longe... Eia! chora os dois recentes mortos, se tens lágrimas. Se só tens riso, ri-te. É a mesma coisa. O Cruzeiro, que a linda Sofia não quis fitar, como lhe pedia Rubião, está assaz alto para não discernir os risos e as lágrimas dos homens.\"\n(MACHADO DE ASSIS. Quincas Borba. São Paulo: Penguin Classics Companhia das Letras, 2012. p. 344)\nApesar de Machado de Assis construir parte significativa de sua obra ainda em fins do século XIX, é possível já verificar, em seus textos, o emprego de recursos próprios da literatura moderna. A esse propósito, sobre o trecho em questão, pode-se afirmar que:",
+  "statementComplete": true
+ },
+ {
+  "number": 11,
+  "topicId": "por_lit_contemporanea",
+  "subject": "Português",
+  "chapter": "Clarice Lispector",
+  "title": "A hora da estrela: o tom romântico do encontro",
+  "concept": "Em A hora da estrela, o narrador Rodrigo S. M. alterna secura e lirismo. No encontro com Olímpico, a abertura ('Maio, mês das borboletas noivas flutuando em brancos véus') dá ao parágrafo um clima romântico, ainda que atravessado de ironia.",
+  "steps": [
+   "A frase inicial associa maio a noivas, véus brancos, borboletas: imagem suave e romântica.",
+   "Esse tom prepara o primeiro encontro de Macabéa com Olímpico: alternativa B.",
+   "A: o trecho fala em 'prenúncio' do encontro, não da fatalidade da história.",
+   "C: o pássaro 'esvoaçante e preso' sugere agitação e aprisionamento, não simplicidade.",
+   "D: 'bichos da mesma espécie' aproxima os dois pela origem, sem julgamento preconceituoso; E: 'goiaba-com-queijo' indica desejo simples, não futilidade."
+  ],
+  "trap": "Ler 'bichos que se farejam' como preconceito do narrador (D). A imagem destaca o reconhecimento mútuo de dois nordestinos deslocados.",
+  "retrieval": [
+   "Que imagens criam o tom da primeira frase?",
+   "Quem é Olímpico de Jesus?"
+  ],
+  "transfer": "Exercício autoral: explique o que 'goiaba-com-queijo' revela sobre o desejo de Macabéa.",
+  "criteria": [
+   "Um prazer simples, popular, doce.",
+   "Olímpico vira algo desejado e acessível para ela."
+  ],
+  "difficulty": "hard",
+  "options": [
+   {
+    "id": "a",
+    "text": "ao se referir à exclamação de Macabéa como um possível \"prenúncio do que ia acontecer\", o narrador realça o traço de fatalidade que paira sobre as ações e a vida da personagem no desenrolar da história."
+   },
+   {
+    "id": "b",
+    "text": "a suavidade que se depreende da frase inicial acaba por conferir a todo o parágrafo um sentido romântico, criando o ambiente necessário para o primeiro encontro entre Macabéa e Olímpico."
+   },
+   {
+    "id": "c",
+    "text": "a comparação que associa o bater do coração a um pássaro, ao mesmo tempo, livre e preso aponta diretamente para a simplicidade do sentimento amoroso, o que marca as ações de Macabéa ao longo da narrativa."
+   },
+   {
+    "id": "d",
+    "text": "a imagem \"bichos da mesma espécie que se farejam\", remetendo à condição nordestina de Macabéa e Olímpico, revela um preconceito do narrador em torno da origem desses personagens."
+   },
+   {
+    "id": "e",
+    "text": "ao atribuir a Macabéa um olhar sobre Olímpico como \"sua goiaba-com-queijo\", o narrador indica uma de suas características marcantes ao longo da história, a de mulher apegada às coisas fúteis da vida."
+   }
+  ],
+  "pages": [
+   9
+  ],
+  "statement": "11. Em A hora da estrela, de Clarice Lispector, acompanhamos a história de Macabéa, jovem nordestina que vive, no Rio de Janeiro, uma existência solitária e anônima, marcada por privações de todo o tipo. Nessa obra, a escrita clariceana alterna momentos em que se expressa de um modo direto, próprio para remeter à dureza da vida de sua personagem central, como outros em que emprega diversos recursos afeitos à linguagem poética, como no relato do encontro de Macabéa com Olímpico de Jesus.\n\"Maio, mês das borboletas noivas flutuando em brancos véus. Sua exclamação talvez tivesse sido um prenúncio do que ia acontecer no final da tarde desse mesmo dia: no meio da chuva abundante encontrou (explosão) a primeira espécie de namorado de sua vida, o coração batendo como se ela tivesse englutido um passarinho esvoaçante e preso. O rapaz e ela se olharam por entre a chuva e se reconheceram como dois nordestinos, bichos da mesma espécie que se farejam. Ele a olhara enxugando o rosto molhado com as mãos. E a moça, bastou-lhe vê-lo para torná-lo imediatamente sua goiaba-com-queijo.\"\n(LISPECTOR, Clarice. A hora da estrela. Rio de Janeiro: Francisco Alves, 1995. p. 59)\nA respeito do trecho acima, é correto afirmar que:",
+  "statementComplete": true
+ },
+ {
+  "number": 12,
+  "topicId": "por_texto",
+  "subject": "Português",
+  "chapter": "Fatores de Textualidade",
+  "title": "Referentes de 'que', 'o' e 'seu'",
+  "concept": "Coesão referencial: identificar o antecedente de cada pronome pelo sentido. Os três 'que' retomam 'horizonte de compreensão'; 'o' (não o inventa) e 'seu' (seu mistério) retomam 'outro'.",
+  "steps": [
+   "'um horizonte de compreensão que tem em vista..., que não o inventa..., que permanece aberto...': os três 'que' retomam 'horizonte de compreensão'.",
+   "'não o inventa': quem não é inventado é o outro.",
+   "'aberto ao seu mistério': o mistério do outro.",
+   "E descreve isso: alternativa E.",
+   "A: 'ele' retoma 'outro'; B: 'sua persistência' é a do ódio; C e D erram os antecedentes."
+  ],
+  "trap": "Ligar cada 'que' ao substantivo mais próximo (D). O sentido mostra que é o horizonte (o amor) que tem em vista, não inventa e permanece aberto.",
+  "retrieval": [
+   "O que o amor 'não inventa'?",
+   "De quem é a 'persistência' no fim do texto?"
+  ],
+  "transfer": "Exercício autoral: em 'O livro que comprei e que li tem capa azul', a que se referem os dois 'que'?",
+  "criteria": [
+   "Ambos retomam 'o livro'.",
+   "Orações adjetivas coordenadas."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "Em \"Se o amor é aberto ao outro, o ódio é fechado a ele\", o pronome \"ele\" retoma \"amor\"."
+   },
+   {
+    "id": "b",
+    "text": "O pronome \"sua\", em \"sua persistência\", refere-se ao leitor."
+   },
+   {
+    "id": "c",
+    "text": "No primeiro período do texto, o pronome \"o\" e o pronome \"seu\" referem-se a \"amor\"."
+   },
+   {
+    "id": "d",
+    "text": "O pronome relativo que introduz as três últimas orações do primeiro período (\"que\", nas três) retoma, respectivamente, \"horizonte de compreensão\", \"outro\" e \"projeção\"."
+   },
+   {
+    "id": "e",
+    "text": "Nas três últimas orações do primeiro período, o pronome relativo \"que\" retoma \"horizonte de compreensão\". Assim, o pronome \"o\" e o pronome \"seu\" referem-se a \"outro\"."
+   }
+  ],
+  "pages": [
+   9
+  ],
+  "statement": "As questões 12 e 13 referem-se ao seguinte fragmento de texto:\n\nEm termos muito simples, podemos dizer que o amor é um horizonte de compreensão que tem em vista a real dimensão do outro, que não o inventa em uma projeção, que permanece aberto ao seu mistério. Se o amor é aberto ao outro, o ódio é fechado a ele. Tendemos a não querer ver o ódio que nos fecha porque ele nos diminui. \"Não querer ver\" é uma armadilha, pois todos somos afetados pelo ódio e contribuímos com a nossa parte para a sua persistência.\n(TIBURI, Marcia. Odiar, verbo intransitivo. Revista Cult, n. 20, ano 18, p. 59, set. 2015. Fragmento)\n\n12. Assinale a alternativa correta sobre as relações de coesão estabelecidas no texto.",
+  "statementComplete": true
+ },
+ {
+  "number": 13,
+  "topicId": "por_sintaxe",
+  "subject": "Português",
+  "chapter": "Orações Adjetivas",
+  "title": "Três adjetivas restritivas em adição",
+  "concept": "Orações adjetivas restritivas especificam o antecedente e, em geral, não vêm entre vírgulas; aqui as vírgulas separam as três restritivas entre si, coordenadas por adição (equivalem a 'que tem..., que não..., e que permanece...').",
+  "steps": [
+   "As três 'que...' qualificam 'horizonte de compreensão' e restringem de que horizonte se fala.",
+   "São adjetivas restritivas; as vírgulas apenas as separam umas das outras, como itens de uma enumeração.",
+   "Entre elas há relação de adição: alternativa B.",
+   "A: não são complementos de 'dizer' (substantivas); C: a vírgula aqui não as torna explicativas.",
+   "D e E: 'porque ele nos diminui' explica por que 'tendemos a não querer ver', e 'pois...' justifica a afirmação anterior; as duas não são simétricas como dizem."
+  ],
+  "trap": "Achar que toda vírgula antes de 'que' indica explicativa (C). Na enumeração, a vírgula separa orações restritivas coordenadas.",
+  "retrieval": [
+   "O que diferencia adjetiva restritiva de explicativa?",
+   "Que função têm as vírgulas entre as três orações?"
+  ],
+  "transfer": "Exercício autoral: classifique a oração em 'Os alunos, que estudaram, passaram' e em 'Os alunos que estudaram passaram'.",
+  "criteria": [
+   "Com vírgulas: explicativa (todos estudaram).",
+   "Sem vírgulas: restritiva (só os que estudaram)."
+  ],
+  "difficulty": "hard",
+  "options": [
+   {
+    "id": "a",
+    "text": "as três últimas orações do primeiro período são subordinadas à oração principal (\"Em termos muito simples, podemos dizer\"), funcionando como complementos do verbo \"dizer\"."
+   },
+   {
+    "id": "b",
+    "text": "as três últimas orações do primeiro período são de valor restritivo e, entre elas, há relação de adição."
+   },
+   {
+    "id": "c",
+    "text": "das três últimas orações do primeiro período, a primeira é de valor restritivo; as demais são explicativas, conforme se pode confirmar pela presença da vírgula que as antecede."
+   },
+   {
+    "id": "d",
+    "text": "a oração \"Se o amor é aberto ao outro\" indica a condição para o fato expresso em \"o ódio é fechado a ele\", enquanto em \"porque ele nos diminui\" temos a causa de \"que nos fecha\"."
+   },
+   {
+    "id": "e",
+    "text": "as orações \"porque ele nos diminui\" e \"pois todos somos afetados pelo ódio\" indicam a causa dos processos expressos nas orações a que se vinculam nos respectivos períodos."
+   }
+  ],
+  "pages": [
+   10
+  ],
+  "statement": "As questões 12 e 13 referem-se ao seguinte fragmento de texto:\n\nEm termos muito simples, podemos dizer que o amor é um horizonte de compreensão que tem em vista a real dimensão do outro, que não o inventa em uma projeção, que permanece aberto ao seu mistério. Se o amor é aberto ao outro, o ódio é fechado a ele. Tendemos a não querer ver o ódio que nos fecha porque ele nos diminui. \"Não querer ver\" é uma armadilha, pois todos somos afetados pelo ódio e contribuímos com a nossa parte para a sua persistência.\n(TIBURI, Marcia. Odiar, verbo intransitivo. Revista Cult, n. 20, ano 18, p. 59, set. 2015. Fragmento)\n\n13. A alternativa correta com relação à estrutura sintática e de significação dos enunciados é:",
+  "statementComplete": true
+ },
+ {
+  "number": 14,
+  "topicId": "por_lit_contemporanea",
+  "subject": "Português",
+  "chapter": "Poesia Brasileira Contemporânea",
+  "title": "Índia Velha: memória e aculturação",
+  "concept": "Em 'Índia Velha', Emmanuel Marinho (poeta sul-mato-grossense) contrapõe a memória de uma vida indígena plena (fonte limpa, festa, dança, aldeia) ao presente de aculturação dolorosa na cidade (vestido encardido, sapato no asfalto, bares).",
+  "steps": [
+   "O passado aparece positivo: fonte limpa, festa para chover, colares, amores, aldeia.",
+   "O presente é doloroso: vestido encardido, asfalto, 'andas tonta nos bares'.",
+   "A chegada dos brancos marca a passagem entre os dois tempos.",
+   "A sintetiza esse jogo, com traços da realidade local: alternativa A.",
+   "B limita aos Guarani-Kaiowá e à luta por terras; C diz que a índia 'escolheu' a cidade; D e E afastam o poema da questão indígena."
+  ],
+  "trap": "Ler a ida para a cidade como escolha (C). O poema a apresenta como consequência da chegada dos brancos.",
+  "retrieval": [
+   "Que imagens marcam o passado da índia?",
+   "Que imagens marcam o presente?"
+  ],
+  "transfer": "Exercício autoral: explique o jogo entre 'contas' (perder as contas) e 'contas de teus colares'.",
+  "criteria": [
+   "Perder as contas: não saber quantos brancos chegaram.",
+   "Contas dos colares: perda dos objetos e da cultura."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "No poema, evocam-se momentos distintos da história dos povos indígenas brasileiros, num jogo entre uma memória positiva de pertencimento a uma cultura e um presente de dolorosa aculturação à sociedade não indígena, além de aspectos e representações da realidade local."
+   },
+   {
+    "id": "b",
+    "text": "A maioria dos versos reitera uma representação de caráter essencialmente local: a imagem do índio guarani-kaiowá que veio para a cidade grande em busca de uma nova identidade e sua luta por terras na região sul de Mato Grosso do Sul."
+   },
+   {
+    "id": "c",
+    "text": "Na reiteração de \"se lembra\", ora como afirmação, ora como exclamação, ora ainda como pergunta, o poeta insiste no processo de desidentificação sofrido pelo indígena sul-mato-grossense, que escolheu trocar a aldeia pela cidade."
+   },
+   {
+    "id": "d",
+    "text": "Ao trazer para o poema as imagens do vestido encardido, do sapato sujo e de asfalto e areia, o poeta afasta-se da questão indígena brasileira e cria uma tensão entre o cosmopolita e o universal."
+   },
+   {
+    "id": "e",
+    "text": "Atravessado por um pensamento de natureza universal, o poema metaforiza a chegada dos portugueses, materializada na repetição do nome \"branco\"/\"brancos\", pondo em destaque o significativo papel deste na miscigenação do povo brasileiro."
+   }
+  ],
+  "pages": [
+   10,
+   11
+  ],
+  "statement": "Leia o poema a seguir para responder às questões 14 e 15:\n\nÍndia Velha\n\níndia velha\nse lembra do cheiro verde\nna fonte limpa\nonde se matava a sede\nágua boa de beber\níndia velha\nse lembra\ndo teu tempo de criança\ntinha festa e tinha dança\npra chover.\níndia velha\nse lembra\ndo primeiro\ndo segundo\ndo terceiro branco\nque chegou\nse lembra?\nse lembra\nQuando tu andavas nua\nolha a cor de teu vestido\nencardido\nquando andas pela rua.\nse lembra!\nse lembra de teus colares\nteus amores a lua cheia\nlençóis de flores na aldeia\nse lembra?\níndia velha\nse lembra\ndos pés pisando no mato\nolha a cor de teu sapato\npisando asfalto e areia.\níndia velha\nse lembra\ntantos brancos que\nchegaram\ntantos\nque até perdestes as contas\ne as contas de teus colares\nhoje andas tonta nos bares\ne é tão grande a dor que\nsentes\ne que o amor de tua gente\nfoi junto ao rio\nfoi junto ao rio\npor onde os brancos chegaram\nse lembra?\nse lembra?\n\n(MARINHO, Emmanuel. Cantos de terra. Campo Grande: Letra Livre, 2016. Primeira edição em 1981)\n\n14. Considerando as relações entre o texto e o processo histórico-social sobre o qual se pronuncia, assinale a alternativa correta.",
+  "statementComplete": true
+ },
+ {
+  "number": 15,
+  "topicId": "por_texto",
+  "subject": "Português",
+  "chapter": "Figuras de Linguagem",
+  "title": "Antíteses: brancos e índios",
+  "concept": "Antítese aproxima ideias opostas. Em 'Índia Velha', o poema contrapõe o mundo indígena e o mundo trazido pelos brancos: nua × vestido encardido, mato × asfalto, aldeia × bares, fonte limpa × rua.",
+  "steps": [
+   "O poema opõe pares: andavas nua / vestido encardido; pés no mato / sapato no asfalto; aldeia / bares.",
+   "Essas oposições expressam o confronto entre a cultura indígena e a dos brancos.",
+   "Alternativa B.",
+   "A: não há sinestesia relevante; C: o poema mantém 'tu' (2ª pessoa), sem diálogo entre locutores diferentes.",
+   "D: a falta de pontuação não sugere rapidez; E: 'foi junto ao rio' fala do amor que se perdeu, não de insistência para lembrar."
+  ],
+  "trap": "Achar que a repetição de 'se lembra' é a figura pedida. As alternativas associam recurso a efeito, e só as antíteses se ligam ao confronto que o poema constrói.",
+  "retrieval": [
+   "Cite um par de oposições do poema.",
+   "O que é antítese?"
+  ],
+  "transfer": "Exercício autoral: crie dois versos com antítese sobre cidade e campo.",
+  "criteria": [
+   "Ex.: 'no campo, silêncio; na cidade, buzina'.",
+   "Aproxima termos opostos."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "Sinestesia: antiguidade e simplicidade da cultura indígena."
+   },
+   {
+    "id": "b",
+    "text": "Antíteses: confrontos entre brancos e índios."
+   },
+   {
+    "id": "c",
+    "text": "Alternância no uso de pessoas gramaticais: simulação de diálogo entre locutores com hábitos linguísticos diferentes."
+   },
+   {
+    "id": "d",
+    "text": "Falta de sinais de pontuação entre a maioria dos versos: rapidez da ocorrência dos fatos narrados."
+   },
+   {
+    "id": "e",
+    "text": "Repetição do verso \"foi junto ao rio\" ao final do poema: insistência do interlocutor para fazer que a índia recupere a memória de fatos e cenas que vivenciou."
+   }
+  ],
+  "pages": [
+   11
+  ],
+  "statement": "Leia o poema a seguir para responder às questões 14 e 15:\n\nÍndia Velha\n\níndia velha\nse lembra do cheiro verde\nna fonte limpa\nonde se matava a sede\nágua boa de beber\níndia velha\nse lembra\ndo teu tempo de criança\ntinha festa e tinha dança\npra chover.\níndia velha\nse lembra\ndo primeiro\ndo segundo\ndo terceiro branco\nque chegou\nse lembra?\nse lembra\nQuando tu andavas nua\nolha a cor de teu vestido\nencardido\nquando andas pela rua.\nse lembra!\nse lembra de teus colares\nteus amores a lua cheia\nlençóis de flores na aldeia\nse lembra?\níndia velha\nse lembra\ndos pés pisando no mato\nolha a cor de teu sapato\npisando asfalto e areia.\níndia velha\nse lembra\ntantos brancos que\nchegaram\ntantos\nque até perdestes as contas\ne as contas de teus colares\nhoje andas tonta nos bares\ne é tão grande a dor que\nsentes\ne que o amor de tua gente\nfoi junto ao rio\nfoi junto ao rio\npor onde os brancos chegaram\nse lembra?\nse lembra?\n\n(MARINHO, Emmanuel. Cantos de terra. Campo Grande: Letra Livre, 2016. Primeira edição em 1981)\n\n15. Assinale a alternativa correta que aponta correspondência pertinente entre o recurso expressivo usado pelo poeta e o efeito produzido.",
+  "statementComplete": true
+ },
+ {
+  "number": 16,
+  "topicId": "mat_combinatoria",
+  "subject": "Matemática",
+  "chapter": "O Problema da Fila",
+  "title": "Senhas com bloco fixo e algarismo repetido",
+  "concept": "Permutação com elementos repetidos: n!/(k!). Um bloco que não se separa conta como um único elemento.",
+  "steps": [
+   "A palavra 'pet' fica junta e na mesma ordem: conta como um bloco.",
+   "Elementos a ordenar: [pet], 2, 0, 0, 9 — 5 elementos, com o 0 repetido duas vezes.",
+   "Permutações: 5!/2! = 120/2 = 60.",
+   "Trocar os dois zeros de lugar não gera senha nova; por isso se divide por 2!.",
+   "Alternativa E."
+  ],
+  "trap": "Esquecer a repetição do zero e responder 5! = 120 (D), ou tratar os 7 caracteres como livres (7! = 5.040, A).",
+  "retrieval": [
+   "Por que 'pet' conta como um só elemento?",
+   "Por que se divide por 2!?"
+  ],
+  "transfer": "Exercício autoral: quantos anagramas tem ARARA?",
+  "criteria": [
+   "5!/(3!·2!).",
+   "10 anagramas."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "5.040."
+   },
+   {
+    "id": "b",
+    "text": "72."
+   },
+   {
+    "id": "c",
+    "text": "720."
+   },
+   {
+    "id": "d",
+    "text": "120."
+   },
+   {
+    "id": "e",
+    "text": "60."
+   }
+  ],
+  "pages": [
+   11
+  ],
+  "statement": "16. O Sr. Asdrúbal se preocupa muito com a segurança na internet, por isso troca mensalmente a senha de seu correio eletrônico. Para não esquecer a senha, ele utiliza o ano de nascimento de seu gato e a palavra pet para formar sua senha, totalizando 7 caracteres. No momento de alterar a senha, ele apenas inverte a ordem da palavra e dos números. Sabendo que o gato nasceu no ano de 2009 e que as letras da palavra pet são mantidas juntas e nessa mesma ordem, quantas senhas distintas o Sr. Asdrúbal consegue formar?\nP E T 2 0 0 9",
+  "statementComplete": true
+ },
+ {
+  "number": 17,
+  "topicId": "mat_sequencias_matrizes",
+  "subject": "Matemática",
+  "chapter": "Sistemas de Equações",
+  "title": "Preço dos pedaços por sistema linear",
+  "concept": "Sistema 3×3: combinar equações para eliminar incógnitas. A compra de um pedaço de cada dá a soma b + p + t direto.",
+  "steps": [
+   "Bia: 3b + 2p + 2t = 29; Nina: b + p + t = 13; Duda: 2b + 4p + 2t = 35.",
+   "Bia − 2·Nina: b = 29 − 26 = 3.",
+   "Duda − 2·Nina: 2p = 35 − 26 = 9, logo p = 4,5.",
+   "t = 13 − 3 − 4,5 = 5,5.",
+   "Alternativa B."
+  ],
+  "trap": "Testar alternativas só na compra da Nina. A (5 + 5 + 2 = 12) falha, mas outras somam 13 e só B satisfaz as três compras.",
+  "retrieval": [
+   "Que combinação isola o preço do bolo?",
+   "Como conferir a resposta na compra da Duda?"
+  ],
+  "transfer": "Exercício autoral: confira B na compra da Bia.",
+  "criteria": [
+   "3·3 + 2·4,5 + 2·5,5.",
+   "9 + 9 + 11 = 29."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "R$ 5,00; R$ 5,00; R$ 2,00."
+   },
+   {
+    "id": "b",
+    "text": "R$ 3,00; R$ 4,50; R$ 5,50."
+   },
+   {
+    "id": "c",
+    "text": "R$ 2,00; R$ 5,00; R$ 6,50."
+   },
+   {
+    "id": "d",
+    "text": "R$ 3,00; R$ 5,00; R$ 5,00."
+   },
+   {
+    "id": "e",
+    "text": "R$ 1,00; R$ 6,00; R$ 2,00."
+   }
+  ],
+  "pages": [
+   11
+  ],
+  "statement": "17. Para atrair clientes no fim de semana, uma padaria da cidade reduziu o preço das sobremesas. Bia, Nina e Duda decidiram aproveitar a promoção, mas quando chegaram só havia um bolo, um pudim e uma torta, todos vendidos por pedaços de mesmo peso. Bia comprou 3 pedaços de bolo, 2 pedaços de pudim e 2 pedaços de torta; no total a compra saiu por R$ 29,00. Nina comprou 1 pedaço de cada uma das sobremesas, e o valor da compra foi R$ 13,00. Duda comprou 2 pedaços de bolo, 4 pedaços de pudim e 2 pedaços de torta. Sua compra totalizou R$ 35,00. Qual o valor do pedaço do bolo, do pudim e da torta, respectivamente?",
+  "statementComplete": true
+ },
+ {
+  "number": 18,
+  "topicId": "mat_sequencias_matrizes",
+  "subject": "Matemática",
+  "chapter": "Multiplicação de Matrizes",
+  "title": "Vitaminas na produção diária: M × P",
+  "concept": "M (vitaminas × suplementos, em mg/cápsula) vezes P (cápsulas de cada suplemento) dá mg de cada vitamina. Depois converte-se mg em g (÷ 1.000).",
+  "steps": [
+   "Vitamina B: 1·200 + 1·500 + 2·300 = 1.300 mg.",
+   "Vitamina D: 3·200 + 3·500 + 1·300 = 2.400 mg.",
+   "Vitamina E: 4·200 + 5·500 + 6·300 = 5.100 mg.",
+   "Em gramas: 1,3; 2,4; 5,1.",
+   "Alternativa A."
+  ],
+  "trap": "Esquecer a conversão e procurar 1.300, 2.400, 5.100 nas alternativas (D traz 13, 24, 51, uma divisão por 100). A pergunta pede gramas.",
+  "retrieval": [
+   "Por que o produto é M × P e não P × M?",
+   "Quantos mg há em 1 g?"
+  ],
+  "transfer": "Exercício autoral: se a produção de Z dobrar, quanto passa a ser usado de vitamina E?",
+  "criteria": [
+   "800 + 2.500 + 3.600 = 6.900 mg.",
+   "6,9 g."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "[1,3; 2,4; 5,1]"
+   },
+   {
+    "id": "b",
+    "text": "[16; 45; 27]"
+   },
+   {
+    "id": "c",
+    "text": "[29; 32; 27]"
+   },
+   {
+    "id": "d",
+    "text": "[13; 24; 51]"
+   },
+   {
+    "id": "e",
+    "text": "[2,9; 3,2; 2,7]"
+   }
+  ],
+  "pages": [
+   12
+  ],
+  "statement": "18. Uma indústria farmacêutica produz 3 tipos de suplementos alimentares: X, Y e Z. Os suplementos são compostos de Vitamina B, Vitamina D e Vitamina E em miligramas por cápsula, com concentrações diferentes. A matriz M representa a quantidade de vitaminas em miligrama por cápsula de cada suplemento; a matriz P, a produção diária de cápsulas dos suplementos:\nP = [200 (X); 500 (Y); 300 (Z)]\nM (linhas: Vitamina B, D, E; colunas: X, Y, Z) = [1 1 2; 3 3 1; 4 5 6]\nQual matriz a seguir representa a quantidade, em gramas, de vitamina B, vitamina D e vitamina E utilizada na produção diária de cápsulas dos suplementos X, Y e Z pela indústria farmacêutica?\n[As alternativas são matrizes-coluna; aqui, escritas entre colchetes.]",
+  "statementComplete": true
+ },
+ {
+  "number": 19,
+  "topicId": "mat_geometria_plana",
+  "subject": "Matemática",
+  "chapter": "Área do Círculo e de suas Partes",
+  "title": "Área escura do piso com arcos",
+  "concept": "Áreas com arcos: some e subtraia setores e semicírculos. A interseção de dois círculos (lente) tem área 2r²·arccos(d/2r) − (d/2)√(4r² − d²).",
+  "steps": [
+   "Na peça (lado 2): quarto de círculo de centro C e raio 2 (área π) e dois semicírculos de raio 1, centros E e F (π/2 cada), que se cruzam numa lente de área π/2 − 1 (centros a √2 de distância).",
+   "A união dos semicírculos mede π − (π/2 − 1) = π/2 + 1. Branco = (quarto de círculo − união) + lente = π − (π/2 + 1) + (π/2 − 1) = π − 2.",
+   "Escuro em cada peça: 4 − (π − 2) = 6 − π.",
+   "A Figura 2 usa quatro peças: 4(6 − π) = 24 − 4π cm².",
+   "Alternativa E. (A é a área de uma só peça.)"
+  ],
+  "trap": "Parar em uma peça (6 − π, alternativa A). A Figura 2 reúne quatro.",
+  "retrieval": [
+   "Qual a área da lente entre os dois semicírculos?",
+   "Quantas peças formam a Figura 2?"
+  ],
+  "transfer": "Exercício autoral: num quadrado de lado 2, qual a área fora de um quarto de círculo de raio 2 centrado num vértice?",
+  "criteria": [
+   "4 − π.",
+   "≈ 0,86."
+  ],
+  "difficulty": "hard",
+  "options": [
+   {
+    "id": "a",
+    "text": "6 − π cm²."
+   },
+   {
+    "id": "b",
+    "text": "20 − 2π cm²."
+   },
+   {
+    "id": "c",
+    "text": "4π − 8 cm²."
+   },
+   {
+    "id": "d",
+    "text": "π − 2 cm²."
+   },
+   {
+    "id": "e",
+    "text": "24 − 4π cm²."
+   }
+  ],
+  "pages": [
+   12
+  ],
+  "statement": "19. Para o projeto de reforma de uma casa, foi planejada a troca do piso da cozinha. Foi escolhido um modelo de piso representado pela Figura 1. No momento de assentar o piso, unindo quatro peças e invertendo a posição de três delas, obtém-se a Figura 2.\n[Figuras na página 12 da prova original. Figura 1: quadrado ABCD (A e D em cima, B e C embaixo), E ponto médio de BC e F ponto médio de DC; o fundo é escuro; há um arco de centro C de B a D, um arco de centro E e outro de centro F, formando uma lua branca e uma pétala branca. Figura 2: quatro peças formam um quadrado com um desenho de flor.]\nOs lados da Figura 1 medem 2 cm cada. A estampa do piso é formada por arcos de circunferência, com centros nos pontos E, C e F, de tal forma que BE = EC e DF = FC. Quanto mede a área escura da Figura 2?",
+  "statementComplete": true
+ },
+ {
+  "number": 21,
+  "topicId": "mat_geometria_espacial",
+  "subject": "Matemática",
+  "chapter": "Sólidos de Revolução",
+  "title": "Volume do bombom em tronco de cone",
+  "concept": "Volume do tronco de cone: V = (πh/3)(R₁² + R₁R₂ + R₂²).",
+  "steps": [
+   "R₁ = 2, R₂ = 3, h = 4.",
+   "R₁² + R₁R₂ + R₂² = 4 + 6 + 9 = 19.",
+   "V = (4π/3) · 19 = 76π/3 cm³.",
+   "Conferência: fica entre os cilindros de raio 2 (16π) e raio 3 (36π).",
+   "Alternativa C."
+  ],
+  "trap": "Esquecer o termo R₁R₂ e somar só os quadrados (52π/3, alternativa B).",
+  "retrieval": [
+   "Qual a fórmula do tronco de cone?",
+   "Por que o resultado fica entre 16π e 36π?"
+  ],
+  "transfer": "Exercício autoral: ache o volume de um tronco de cone com raios 1 e 2 e altura 3.",
+  "criteria": [
+   "(3π/3)(1 + 2 + 4).",
+   "7π."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "100π/3 cm³."
+   },
+   {
+    "id": "b",
+    "text": "52π/3 cm³."
+   },
+   {
+    "id": "c",
+    "text": "76π/3 cm³."
+   },
+   {
+    "id": "d",
+    "text": "65π/3 cm³."
+   },
+   {
+    "id": "e",
+    "text": "95π/3 cm³."
+   }
+  ],
+  "pages": [
+   13
+  ],
+  "statement": "21. Em uma padaria são produzidos bombons em formato de tronco de cone, conforme a figura a seguir:\n[Figura na página 13 da prova original: tronco de cone com raio menor R1 em cima, raio maior R2 embaixo e altura H.]\nConsiderando R1 = 2 cm, R2 = 3 cm e H = 4 cm, qual o volume de cada bombom?",
+  "statementComplete": true
+ },
+ {
+  "number": 23,
+  "topicId": "mat_log_exponenciais",
+  "subject": "Matemática",
+  "chapter": "Introdução aos Logaritmos",
+  "title": "Crescimento que desacelera: modelo logarítmico",
+  "concept": "Modelos de crescimento: afim (taxa constante), exponencial (acelera), logarítmico (cresce cada vez mais devagar). Projeções de população com envelhecimento e crescimento até se estabilizar são de crescimento desacelerado.",
+  "steps": [
+   "O gráfico dá a população projetada: 2.748.023 (2018), 3.027.261 (2028), 3.234.690 (2038), 3.373.384 (2048), 3.437.056 (2058) e 3.440.594 (2060).",
+   "Acréscimos a cada década: +279.238, +207.429, +138.694, +63.672 — sempre positivos, mas cada vez menores.",
+   "Crescer sempre com ritmo decrescente é o comportamento de uma função logarítmica (curva côncava que sobe cada vez mais devagar).",
+   "Afim exigiria acréscimos iguais; constante não cresce; quadrática teria um máximo e depois cairia; trigonométrica oscilaria.",
+   "Alternativa D."
+  ],
+  "trap": "Marcar afim (A) olhando só o crescimento total de 25,2%. Os acréscimos por década encolhem de 279 mil para 64 mil; uma função afim teria acréscimos iguais.",
+  "retrieval": [
+   "Quanto a população cresce entre 2018 e 2028, e entre 2048 e 2058?",
+   "O que diferencia crescimento afim de logarítmico?"
+  ],
+  "transfer": "Exercício autoral: dê um exemplo de situação de aprendizado que siga um modelo logarítmico.",
+  "criteria": [
+   "Ex.: ganho de velocidade ao digitar, rápido no início e lento depois.",
+   "Crescimento com ritmo decrescente."
+  ],
+  "difficulty": "hard",
+  "options": [
+   {
+    "id": "a",
+    "text": "afim."
+   },
+   {
+    "id": "b",
+    "text": "constante."
+   },
+   {
+    "id": "c",
+    "text": "quadrática."
+   },
+   {
+    "id": "d",
+    "text": "logarítmica."
+   },
+   {
+    "id": "e",
+    "text": "trigonométrica."
+   }
+  ],
+  "pages": [
+   14
+  ],
+  "statement": "23. Leia atentamente o texto a seguir.\nIBGE prevê crescimento de 25,20% no número de habitantes no estado\nA população de Mato Grosso do Sul não deve diminuir pelo menos até 2065, segundo projeção divulgada nesta quarta-feira (25) pelo IBGE (Instituto Brasileiro de Geografia e Estatística). O estudo prevê crescimento de 25,20% no número de habitantes no estado, que deve chegar a 3.440.594 em 2060.\n[Gráfico \"Projeção da população de MS — população total\", na página 14 da prova original, em colunas: 2018: 2.748.023; 2028: 3.027.261; 2038: 3.234.690; 2048: 3.373.384; 2058: 3.437.056; 2060: 3.440.594, com uma linha de tendência que sobe cada vez menos.]\n(Disponível em: campograndenews.com.br. Acesso em 10 nov. 2018)\nO crescimento previsto no texto é descrito pela função:",
+  "statementComplete": true
+ },
+ {
+  "number": 24,
+  "topicId": "mat_dados_probabilidade",
+  "subject": "Matemática",
+  "chapter": "Estatística Descritiva",
+  "title": "Moda, média e mediana das notas",
+  "concept": "Moda: valor mais frequente. Média: soma ÷ quantidade. Mediana: valor central do rol (com 15 valores, o 8º).",
+  "steps": [
+   "Notas (15): Física 7,8; 7,3; 9,1. Química 8,9; 7,1; 8,1. Biologia 7,1; 6,7; 6,9. Matemática 6,5; 7,8; 8,1. Geometria 8,6; 7,9; 7,8.",
+   "Rol: 6,5; 6,7; 6,9; 7,1; 7,1; 7,3; 7,8; 7,8; 7,8; 7,9; 8,1; 8,1; 8,6; 8,9; 9,1.",
+   "Moda: 7,8 (três vezes). Mediana: 8º valor = 7,8.",
+   "Média: 115,7 ÷ 15 ≈ 7,7.",
+   "Moda 7,8; média 7,7; mediana 7,8: alternativa B."
+  ],
+  "trap": "Calcular a média só com as notas finais de cada série ou só de uma matéria. A pergunta inclui as três séries das cinco disciplinas.",
+  "retrieval": [
+   "Quantos valores entram no cálculo?",
+   "Qual a posição da mediana com 15 dados?"
+  ],
+  "transfer": "Exercício autoral: ache moda, média e mediana de 5, 7, 7, 8, 9, 10.",
+  "criteria": [
+   "Moda 7; média 7,67.",
+   "Mediana (7 + 8)/2 = 7,5."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "7,7; 7,8; 7,8."
+   },
+   {
+    "id": "b",
+    "text": "7,8; 7,7; 7,8."
+   },
+   {
+    "id": "c",
+    "text": "7,8; 7,8; 7,7."
+   },
+   {
+    "id": "d",
+    "text": "7,8; 7,8; 7,8."
+   },
+   {
+    "id": "e",
+    "text": "7,9; 7,8; 7,7."
+   }
+  ],
+  "pages": [
+   14
+  ],
+  "statement": "24. A seguir encontra-se o histórico escolar do Ensino Médio do aluno Frederico Américo, que pretende ingressar no curso de Medicina Veterinária da UFMS.\nNotas (1ª, 2ª e 3ª séries):\nLíngua Portuguesa: 6,6; 6,3; 6,2\nLiteratura: 6,6; 7,3; 6,3\nLíngua Estrangeira Moderna (Inglês): 6,0; 6,0; 6,0\nMatemática: 6,5; 7,8; 8,1\nBiologia: 7,1; 6,7; 6,9\nQuímica: 8,9; 7,1; 8,1\nFísica: 7,8; 7,3; 9,1\nHistória: 6,8; 7,1; 6,6\nGeografia: 7,2; 6,0; 6,9\nEducação Física: 9,0; 9,5; 9,6\nEducação Artística: 7,8; --; --\nGeometria: 8,6; 7,9; 7,8\nEnsino Religioso: 8,5; --; --\n[O histórico na prova também traz as horas-aula de cada disciplina.]\nAo observar as notas obtidas em Física, Química, Biologia, Matemática e Geometria, a moda, média e mediana são, respectivamente:",
+  "statementComplete": true
+ },
+ {
+  "number": 25,
+  "topicId": "mat_geometria_analitica",
+  "subject": "Matemática",
+  "chapter": "Posições Relativas entre Duas Retas",
+  "title": "Ruas paralelas e concorrentes no mapa",
+  "concept": "No plano, retas paralelas não se cruzam (mesma direção); concorrentes se cruzam num ponto.",
+  "steps": [
+   "No mapa, a R. Bertioga e a R. Nove de Julho seguem na mesma direção (horizontais, quase leste-oeste) sem se cruzar: paralelas.",
+   "A R. Tupã corre na vertical e cruza a R. Nove de Julho: concorrentes.",
+   "E traz exatamente esses dois pares.",
+   "Nos outros pares, a classificação não bate com o traçado do mapa (pares chamados de paralelos se cruzam, ou vice-versa).",
+   "Alternativa E."
+  ],
+  "trap": "Ler o nome das ruas sem olhar o traçado. Ruas que mudam um pouco de direção ainda podem ser paralelas no trecho do mapa.",
+  "retrieval": [
+   "O que define retas paralelas?",
+   "Que rua do mapa é vertical?"
+  ],
+  "transfer": "Exercício autoral: as retas y = 2x + 1 e y = 2x − 3 são paralelas ou concorrentes?",
+  "criteria": [
+   "Mesmo coeficiente angular (2).",
+   "Paralelas distintas."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "R. Tupã e R. Anhanguera, R. Gabinete e R. Arica."
+   },
+   {
+    "id": "b",
+    "text": "R. Bertioga e R. das Guianas, R. Tupã e R. Caiçara."
+   },
+   {
+    "id": "c",
+    "text": "R. Tupã e R. Nove de Julho, R. Bertioga e R. Pasteur."
+   },
+   {
+    "id": "d",
+    "text": "R. Bertioga e R. Pasteur, R. Bertioga e R. das Guianas."
+   },
+   {
+    "id": "e",
+    "text": "R. Bertioga e R. Nove de Julho, R. Tupã e R. Nove de Julho."
+   }
+  ],
+  "pages": [
+   15
+  ],
+  "statement": "25. A figura a seguir mostra parte do mapa da cidade de Campo Grande – MS, no qual se leem os nomes de algumas ruas e avenidas.\n[Mapa na página 15 da prova original: as ruas Nove de Julho, Bertioga, Anhanguera, das Guianas e Pasteur correm na horizontal; a R. Tupã corre na vertical, cruzando a Nove de Julho e a Anhanguera.]\nFazendo uma análise das vias como segmentos de retas, são paralelas e concorrentes, respectivamente:",
+  "statementComplete": true
+ },
+ {
+  "number": 26,
+  "topicId": "mat_teoria_numeros",
+  "subject": "Matemática",
+  "chapter": "O Sistema de Numeração Decimal",
+  "title": "Ordem do algarismo 5 no quociente",
+  "concept": "Divisão e valor posicional: ordens da direita para a esquerda — unidade, dezena, centena, unidade de milhar, dezena de milhar, centena de milhar.",
+  "steps": [
+   "7.882.476 ÷ 28 = 281.517 (28 × 281.517 = 7.882.476).",
+   "O símbolo @ corresponde ao algarismo 5.",
+   "Em 281.517: 7 unidade, 1 dezena, 5 centena, 1 unidade de milhar, 8 dezena de milhar, 2 centena de milhar.",
+   "O 5 está na ordem das centenas.",
+   "Alternativa C."
+  ],
+  "trap": "Contar a posição da esquerda para a direita (o 5 é o 4º algarismo) e confundir com unidade de milhar. As ordens se contam a partir da unidade, à direita.",
+  "retrieval": [
+   "Qual o quociente da divisão?",
+   "Que algarismo é o @?"
+  ],
+  "transfer": "Exercício autoral: qual a ordem do algarismo 4 em 3.405.218?",
+  "criteria": [
+   "Contando da direita: 8 un, 1 dez, 2 cent, 5 un milhar, 0 dez milhar, 4 cent milhar.",
+   "Centena de milhar."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "unidade."
+   },
+   {
+    "id": "b",
+    "text": "dezena."
+   },
+   {
+    "id": "c",
+    "text": "centena."
+   },
+   {
+    "id": "d",
+    "text": "unidade de milhar."
+   },
+   {
+    "id": "e",
+    "text": "dezena de milhar."
+   }
+  ],
+  "pages": [
+   15
+  ],
+  "statement": "26. Observe o quadro com a relação de códigos criados por Ana Beatriz:\n[Quadro na página 15 da prova original: cada algarismo de 0 a 9 tem um símbolo; o símbolo @ corresponde ao algarismo 5.]\nApós dividir o número 7.882.476 pelo número 28, Ana Beatriz escreveu o resultado obtido com os códigos criados por ela. A opção que corresponde à ordem do algarismo escrito na posição do símbolo @ no resultado dessa divisão é a:",
+  "statementComplete": true
+ },
+ {
+  "number": 27,
+  "topicId": "mat_aritmetica_proporcionalidade",
+  "subject": "Matemática",
+  "chapter": "Porcentagem",
+  "title": "Porcentagem de quadradinhos cinza",
+  "concept": "Em malha de quadrados iguais, a fração de área é a razão entre o número de quadrados pintados e o total.",
+  "steps": [
+   "A malha tem 15 colunas por 11 linhas: 165 quadradinhos.",
+   "Contando linha a linha os cinza: 3, 3, 6, 2, 3, 8, 4, 5, 4, 7, 1 = 46.",
+   "46 ÷ 165 ≈ 0,279.",
+   "Cerca de 28%.",
+   "Alternativa A."
+  ],
+  "trap": "Calcular com as medidas em metros (20 m²) e esquecer que a contagem já dá a proporção. As dimensões 4 m × 5 m não mudam a razão.",
+  "retrieval": [
+   "Quantos quadradinhos tem a malha?",
+   "Quantos são cinza?"
+  ],
+  "transfer": "Exercício autoral: numa malha 8 × 10, 18 quadrados estão pintados. Que porcentagem é isso?",
+  "criteria": [
+   "18/80.",
+   "22,5%."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "28%."
+   },
+   {
+    "id": "b",
+    "text": "36%."
+   },
+   {
+    "id": "c",
+    "text": "41%."
+   },
+   {
+    "id": "d",
+    "text": "56%."
+   },
+   {
+    "id": "e",
+    "text": "60%."
+   }
+  ],
+  "pages": [
+   16
+  ],
+  "statement": "27. Observe a figura a seguir:\n[Figura na página 16 da prova original: retângulo de 4 m × 5 m dividido em malha de 11 linhas por 15 colunas, com 46 quadradinhos pintados de cinza formando desenhos.]\nA área da região colorida de cinza, em relação ao retângulo 4 m × 5 m, corresponde a aproximadamente:",
+  "statementComplete": true
+ },
+ {
+  "number": 28,
+  "topicId": "mat_geometria_plana",
+  "subject": "Matemática",
+  "chapter": "Área do Círculo e de suas Partes",
+  "title": "Barra comprimida com perímetro constante",
+  "concept": "Mesmo perímetro, outra forma: o círculo vira um 'estádio' (retângulo com semicírculos nas pontas). Iguale os perímetros para achar o trecho reto e calcule a nova área.",
+  "steps": [
+   "Círculo original: raio r, perímetro 2πr, área πr².",
+   "Nova face: dois semicírculos de raio r/2 (juntos, um círculo de perímetro πr) e dois trechos retos de comprimento L.",
+   "Perímetro: πr + 2L = 2πr ⇒ L = πr/2.",
+   "Área: retângulo L × r (altura = diâmetro dos semicírculos = r) + círculo de raio r/2 = πr²/2 + πr²/4 = 3πr²/4.",
+   "Razão: (3πr²/4) ÷ πr² = 3/4. Alternativa B."
+  ],
+  "trap": "Supor que a área se mantém por o perímetro se manter. Entre todas as figuras de mesmo perímetro, o círculo tem a maior área; ao achatar, a área diminui.",
+  "retrieval": [
+   "Quanto mede cada trecho reto?",
+   "Qual a altura do retângulo central?"
+  ],
+  "transfer": "Exercício autoral: um barbante de 40 cm forma um quadrado e depois um círculo. Qual figura tem maior área?",
+  "criteria": [
+   "Quadrado: 100 cm²; círculo: 400/π ≈ 127 cm².",
+   "O círculo."
+  ],
+  "difficulty": "hard",
+  "options": [
+   {
+    "id": "a",
+    "text": "5/4."
+   },
+   {
+    "id": "b",
+    "text": "3/4."
+   },
+   {
+    "id": "c",
+    "text": "4/3."
+   },
+   {
+    "id": "d",
+    "text": "2/3."
+   },
+   {
+    "id": "e",
+    "text": "3/2."
+   }
+  ],
+  "pages": [
+   16
+  ],
+  "statement": "28. Uma nova liga metálica maleável foi desenvolvida pela indústria da construção civil, a fim de obter novos designs. Uma das maneiras de produzir esses novos modelos, a partir de uma barra circular, é colocá-la em uma prensa e comprimi-la, conforme o esquema a seguir:\n[Esquema na página 16 da prova original: a barra de seção circular é posta na prensa e sai com seção achatada, com lados retos e pontas arredondadas.]\nSuponha que a parte superior e inferior da prensa sejam perfeitamente paralelas e que as partes curvas da nova barra obtida sejam semicircunferências com a metade do diâmetro da face circular original. Suponha, ainda, que o perímetro permanece inalterado em relação ao círculo original da barra.\nA razão da área da face comprimida pela área da face circular da barra original é igual a:",
+  "statementComplete": true
+ },
+ {
+  "number": 29,
+  "topicId": "mat_equacoes",
+  "subject": "Matemática",
+  "chapter": "Técnicas Algébricas",
+  "title": "Sistema não linear por fatoração",
+  "concept": "Fatorar cada equação transforma o sistema em casos simples: x(y² − x) = 0 e (y + 2)(y² − x) = 0.",
+  "steps": [
+   "1ª: y²x − x² = x(y² − x) = 0 ⇒ x = 0 ou x = y².",
+   "2ª: y³ + 2y² − xy − 2x = y²(y + 2) − x(y + 2) = (y + 2)(y² − x) = 0.",
+   "Soluções: todos os pares com x = y² (infinitos) e o par (0, −2).",
+   "Com x = −4: não dá x = y² (y² ≥ 0) nem x = 0. Logo, não existe solução da forma (−4, y).",
+   "Alternativa E. (B falha: (1, −1) e (0, −2) não têm a forma (x, √x).)"
+  ],
+  "trap": "Achar que todas as soluções são (x, √x) (B). x = y² admite y negativo, como (4, −2).",
+  "retrieval": [
+   "Como fatorar a segunda equação?",
+   "Por que x não pode ser −4?"
+  ],
+  "transfer": "Exercício autoral: resolva x(y − 1) = 0 e y(y − 1) = 0.",
+  "criteria": [
+   "y = 1 com x qualquer; ou x = 0 e y = 0.",
+   "Infinitas soluções mais o par (0, 0)."
+  ],
+  "difficulty": "hard",
+  "options": [
+   {
+    "id": "a",
+    "text": "existem finitos pares (x, y) de números reais que são soluções do sistema."
+   },
+   {
+    "id": "b",
+    "text": "todas as soluções do sistema são da forma (x, √x), para algum x real."
+   },
+   {
+    "id": "c",
+    "text": "esse sistema é indeterminado, pois não existe solução."
+   },
+   {
+    "id": "d",
+    "text": "esse é um sistema impossível, pois só existe solução no conjunto complexo."
+   },
+   {
+    "id": "e",
+    "text": "existe nenhuma solução do sistema da forma (−4, y), com y real."
+   }
+  ],
+  "pages": [
+   17
+  ],
+  "statement": "29. Considere o seguinte sistema:\ny²x − x² = 0\ny³ + 2y² − xy − 2x = 0\nSobre a solução desse sistema, é correto afirmar que:",
+  "statementComplete": true
+ },
+ {
+  "number": 30,
+  "topicId": "mat_complexos_polinomios",
+  "subject": "Matemática",
+  "chapter": "Equações Polinomiais",
+  "title": "Anular o termo de grau 3",
+  "concept": "Para a equação ser do 2º grau, o coeficiente de x³ deve ser zero e o de x², diferente de zero. Fatoração por agrupamento resolve a cúbica em a.",
+  "steps": [
+   "Coeficiente de x³: a³ + 2a² − a − 2.",
+   "Agrupando: a²(a + 2) − (a + 2) = (a + 2)(a² − 1) = (a + 2)(a − 1)(a + 1).",
+   "Zera para a = −2, a = 1 e a = −1.",
+   "O coeficiente de x² é 1, nunca nulo: os três valores servem.",
+   "Soma: −2 + 1 − 1 = −2. Alternativa A."
+  ],
+  "trap": "Achar só a = −2 por tentativa e parar. A cúbica tem três raízes, e a pergunta pede a soma de todas.",
+  "retrieval": [
+   "Qual o coeficiente de x³?",
+   "Que fatoração resolve a³ + 2a² − a − 2?"
+  ],
+  "transfer": "Exercício autoral: para que valores de m a equação (m² − 4)x² + 3x − 1 = 0 é do 1º grau?",
+  "criteria": [
+   "m² − 4 = 0.",
+   "m = 2 ou m = −2."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "−2."
+   },
+   {
+    "id": "b",
+    "text": "−1."
+   },
+   {
+    "id": "c",
+    "text": "0."
+   },
+   {
+    "id": "d",
+    "text": "1."
+   },
+   {
+    "id": "e",
+    "text": "2."
+   }
+  ],
+  "pages": [
+   17
+  ],
+  "statement": "30. Observe a equação polinomial a seguir:\na³x³ + 2a²x³ − ax³ − 2x³ + x² − 1 = 0\nA soma dos valores do coeficiente a que torna essa expressão em uma equação polinomial do segundo grau é igual a:",
+  "statementComplete": true
+ },
+ {
+  "number": 31,
+  "topicId": "bio_ecologia",
+  "subject": "Biologia",
+  "chapter": "Introdução à Ecologia",
+  "title": "Caça à onça-pintada: relação desarmônica",
+  "concept": "Relações ecológicas: intraespecíficas (mesma espécie) ou interespecíficas (espécies diferentes); harmônicas (ninguém é prejudicado) ou desarmônicas (alguém é prejudicado). Predação: um mata o outro.",
+  "steps": [
+   "Ser humano e onça são espécies diferentes: interespecífica.",
+   "A caça mata a onça e reduz suas populações: a onça é prejudicada, relação desarmônica.",
+   "Matar o animal caracteriza predação (no sentido ecológico amplo usado pela questão).",
+   "Não há comensalismo nem parasitismo (o parasita não mata o hospedeiro de imediato).",
+   "Alternativa C."
+  ],
+  "trap": "Chamar a relação de intraespecífica (A, B) porque o ser humano também é animal. Intra- é dentro da mesma espécie.",
+  "retrieval": [
+   "O que torna uma relação desarmônica?",
+   "Por que não é parasitismo?"
+  ],
+  "transfer": "Exercício autoral: classifique a relação entre carrapato e boi.",
+  "criteria": [
+   "Interespecífica e desarmônica.",
+   "Parasitismo (ectoparasita)."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "harmônica, intraespecífica e de predação."
+   },
+   {
+    "id": "b",
+    "text": "desarmônica, intraespecífica e de comensalismo."
+   },
+   {
+    "id": "c",
+    "text": "desarmônica, interespecífica e de predação."
+   },
+   {
+    "id": "d",
+    "text": "harmônica, interespecífica e de parasitismo."
+   },
+   {
+    "id": "e",
+    "text": "desarmônica, interespecífica e de parasitismo."
+   }
+  ],
+  "pages": [
+   17
+  ],
+  "statement": "31. A onça-pintada (Panthera onca) é o maior felino do continente americano e um animal de corpo robusto, dotado de grande força muscular, sendo a potência de sua mordida considerada a maior dentre os felinos de todo o mundo. Outra característica marcante dessa espécie é que ela não mia como a maioria dos felinos. Assim como o leão, o tigre e o leopardo, ela emite uma série de roncos muito fortes, que são chamados de esturro, e podem ser ouvidos por quilômetros. Originalmente a distribuição desse animal se dava desde o sudoeste dos Estados Unidos até o norte da Argentina. Agora, onças estão oficialmente extintas nos Estados Unidos (alguns indivíduos ocasionalmente cruzam a partir do México), mas ainda podem ser encontradas na América Latina, inclusive no Brasil. De maneira geral, porém, suas populações vêm diminuindo onde entram em confronto com atividades humanas, sendo a caça uma das principais ameaças. No Brasil ela já praticamente desapareceu da maior parte das regiões Nordeste, Sudeste e Sul. A relação do homem com esse animal é:",
+  "statementComplete": true
+ },
+ {
+  "number": 32,
+  "topicId": "bio_genetica",
+  "subject": "Biologia",
+  "chapter": "Segunda Lei de Mendel e Interação Gênica",
+  "title": "Epistasia dominante: 3/4 brancos",
+  "concept": "Epistasia dominante: o alelo B (branco) mascara o gene A/a. Todo indivíduo com pelo menos um B é branco, independentemente de A.",
+  "steps": [
+   "Cruzamento: BbAa × BbAa.",
+   "Para o gene epistático: Bb × Bb dá 3/4 B_ (branco) e 1/4 bb.",
+   "Todos os B_ são brancos, seja qual for o genótipo para A.",
+   "P(branco) = 3/4 (12 de 16 na proporção 12:3:1).",
+   "Alternativa B."
+  ],
+  "trap": "Usar a proporção 9:3:3:1 e contar só BBAA-like (9/16). Na epistasia dominante, B_A_ e B_aa são ambos brancos (12/16).",
+  "retrieval": [
+   "Que proporção fenotípica a epistasia dominante produz?",
+   "Qual a cor de bbaa?"
+  ],
+  "transfer": "Exercício autoral: no mesmo sistema, qual a probabilidade de descendente vermelho?",
+  "criteria": [
+   "Vermelho = bbaa.",
+   "1/4 × 1/4 = 1/16."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "1/4."
+   },
+   {
+    "id": "b",
+    "text": "3/4."
+   },
+   {
+    "id": "c",
+    "text": "2/7."
+   },
+   {
+    "id": "d",
+    "text": "4/5."
+   },
+   {
+    "id": "e",
+    "text": "1/2."
+   }
+  ],
+  "pages": [
+   17
+  ],
+  "statement": "32. Em um determinado organismo, o gene para manifestação da cor branca (B) é epistático em relação ao gene que manifesta a cor azul com o alelo dominante (A) e a cor vermelha com o alelo recessivo (a). Do cruzamento entre dois organismos com genótipos heterozigotos para os dois genes, qual a probabilidade de surgirem descendentes brancos?",
+  "statementComplete": true
+ },
+ {
+  "number": 33,
+  "topicId": "bio_estrutura_fisio_celular",
+  "subject": "Biologia",
+  "chapter": "Membranas Celulares",
+  "title": "Modelo do mosaico fluido",
+  "concept": "Modelo do mosaico fluido (Singer e Nicolson, 1972): bicamada lipídica fluida com proteínas que se deslocam lateralmente. A membrana tem permeabilidade seletiva, não produz proteínas e tem especializações que variam com o tipo de célula.",
+  "steps": [
+   "A descreve o mosaico fluido: proteínas móveis numa bicamada lipídica fluida. Correta.",
+   "B e C atribuem à membrana produção de proteínas (é função dos ribossomos).",
+   "D fala em 'impermeabilidade seletiva'; o termo correto é permeabilidade seletiva.",
+   "E diz que as especializações não variam com a diferenciação celular, mas variam.",
+   "Alternativa A."
+  ],
+  "trap": "Aceitar D por descrever bem o reconhecimento celular. O erro está em 'impermeabilidade': a membrana deixa passar algumas substâncias, de forma seletiva.",
+  "retrieval": [
+   "Quem propôs o modelo do mosaico fluido?",
+   "Que organela produz proteínas?"
+  ],
+  "transfer": "Exercício autoral: explique por que o colesterol é importante na membrana animal.",
+  "criteria": [
+   "Regula a fluidez da bicamada.",
+   "Evita que fique rígida no frio ou fluida demais no calor."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "O modelo teórico atualmente aceito para a estrutura da membrana é o do mosaico fluido, no qual a membrana apresenta um mosaico de moléculas proteicas que se movimentam em uma dupla camada fluída de lipídeos."
+   },
+   {
+    "id": "b",
+    "text": "A membrana plasmática é responsável por dar forma à célula, participa do transporte de substâncias e, além disso, participa da produção de proteínas nas células."
+   },
+   {
+    "id": "c",
+    "text": "O modelo teórico atualmente aceito para a estrutura da membrana é o do mosaico fluido, no qual a membrana participa ativamente da síntese proteica, sendo sua principal função a secreção celular e o deslocamento dessas substâncias para o exterior da célula, que se movimentam em uma dupla camada fluída de lipídeos."
+   },
+   {
+    "id": "d",
+    "text": "A membrana plasmática tem a função de regular as trocas de substâncias entre a célula e o meio, o que é feito por meio de uma propriedade chamada impermeabilidade seletiva. Além disso, a membrana plasmática intervém nos mecanismos de reconhecimento celular, por meio de receptores específicos."
+   },
+   {
+    "id": "e",
+    "text": "A membrana plasmática é dotada de diversas especializações que costumam não variar de acordo com as diferenciações celulares. Entre essas especializações temos as microvilosidades, as invaginações de base, os desmossomos, as cutículas, as ceras e os cimentos intercelulares."
+   }
+  ],
+  "pages": [
+   18
+  ],
+  "statement": "33. Todas as células procariotas e eucariotas apresentam na superfície um envoltório, a membrana citoplasmática. Além de separar o interior da célula (meio intracelular) do ambiente externo (meio extracelular), a membrana regula a entrada e a saída de substâncias, permitindo que a célula mantenha uma composição química definida, diferente do meio extracelular.\n[Ilustração da membrana plasmática na página 18 da prova original.]\nSobre a membrana plasmática, assinale a alternativa correta.",
+  "statementComplete": true
+ },
+ {
+  "number": 34,
+  "topicId": "bio_codigo_genetico_sintese",
+  "subject": "Biologia",
+  "chapter": "Ácidos Nucleicos",
+  "title": "Transcrição forma o RNAm",
+  "concept": "Dogma central: DNA → (transcrição, no núcleo) → RNAm → (tradução, nos ribossomos) → proteína. A enzima da transcrição é a RNA polimerase.",
+  "steps": [
+   "O RNAm é formado a partir do DNA, no núcleo.",
+   "Esse processo se chama transcrição.",
+   "Tradução é a síntese da proteína a partir do RNAm.",
+   "RNA polimerase é a enzima, não o processo.",
+   "Alternativa C."
+  ],
+  "trap": "Marcar RNA polimerase (D). Ela catalisa a transcrição, mas a pergunta pede o nome do processo.",
+  "retrieval": [
+   "Onde ocorre a transcrição em eucariotos?",
+   "O que é tradução?"
+  ],
+  "transfer": "Exercício autoral: transcreva a sequência de DNA 3'-TACGGA-5' para RNAm.",
+  "criteria": [
+   "5'-AUGCCU-3'.",
+   "Troca T por U no pareamento com A."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "Tradução."
+   },
+   {
+    "id": "b",
+    "text": "Síntese."
+   },
+   {
+    "id": "c",
+    "text": "Transcrição."
+   },
+   {
+    "id": "d",
+    "text": "RNA polimerase."
+   },
+   {
+    "id": "e",
+    "text": "Transferência."
+   }
+  ],
+  "pages": [
+   18
+  ],
+  "statement": "34. O núcleo de células eucarióticas possui ácido desoxirribonucleico (DNA) e ácido ribonucleico (RNA). Na síntese de proteínas, que ocorre no citoplasma, é necessária a participação, entre outros, do RNA mensageiro (RNAm), formado no núcleo da célula a partir do DNA. Assinale a alternativa que denomina o processo de formação do RNAm.",
+  "statementComplete": true
+ },
+ {
+  "number": 35,
+  "topicId": "bio_fisio_animal",
+  "subject": "Biologia",
+  "chapter": "Embriologia Animal",
+  "title": "Mórula e segmentação",
+  "concept": "Após a fecundação, o zigoto sofre segmentação (clivagem): mitoses rápidas que aumentam o número de células (blastômeros) sem aumentar o volume total. A mórula é a esfera maciça resultante.",
+  "steps": [
+   "Mórula = estágio de segmentação, com divisões celulares sucessivas.",
+   "O número de células aumenta; cada célula fica menor.",
+   "A migração dos blastômeros para a periferia forma a blástula (blastocisto), etapa seguinte.",
+   "Invaginação ocorre na gastrulação.",
+   "Alternativa A."
+  ],
+  "trap": "Marcar B, que descreve a formação da blástula, etapa posterior à mórula.",
+  "retrieval": [
+   "O que acontece com o tamanho das células na segmentação?",
+   "Que etapa vem depois da mórula?"
+  ],
+  "transfer": "Exercício autoral: ordene as etapas: gástrula, zigoto, blástula, mórula.",
+  "criteria": [
+   "Zigoto → mórula → blástula → gástrula.",
+   "Segmentação antes da gastrulação."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "Segmentação através de divisões celulares."
+   },
+   {
+    "id": "b",
+    "text": "Migração dos blastômeros para a periferia celular."
+   },
+   {
+    "id": "c",
+    "text": "Aumento do tamanho das células."
+   },
+   {
+    "id": "d",
+    "text": "Diminuição do número de células."
+   },
+   {
+    "id": "e",
+    "text": "Invaginação celular."
+   }
+  ],
+  "pages": [
+   19
+  ],
+  "statement": "35. Em humanos, depois da fecundação do óvulo pelo espermatozoide, forma-se o zigoto (ou ovo), contendo dois pró-núcleos que, durante a cariogamia, fundem-se. Na sequência do desenvolvimento embrionário, ocorre a formação da mórula. Assinale a alternativa que caracteriza a mórula.",
+  "statementComplete": true
+ },
+ {
+  "number": 36,
+  "topicId": "fis_cinematica_vetorial",
+  "subject": "Física",
+  "chapter": "Grandezas Físicas e Operações com Vetores",
+  "title": "Componentes do deslocamento do avião",
+  "concept": "Decompor vetores: componente vertical = d·sen θ, horizontal = d·cos θ. Deslocamentos horizontais perpendiculares (oeste e norte) somam-se por Pitágoras.",
+  "steps": [
+   "Subida de 2 km a 20°: vertical 2 × 0,34 = 0,68 km; horizontal (oeste) 2 × 0,94 = 1,88 km.",
+   "Depois, 15 km para o norte, também na horizontal.",
+   "Horizontal resultante: √(1,88² + 15²) = √(3,53 + 225) ≈ 15,12 km.",
+   "Vertical resultante: 0,68 km.",
+   "Alternativa B."
+  ],
+  "trap": "Somar 1,88 + 15 em linha reta (16,88) ou subtrair. Oeste e norte são perpendiculares: usa-se Pitágoras.",
+  "retrieval": [
+   "Qual a componente vertical da subida?",
+   "Por que se usa Pitágoras na horizontal?"
+  ],
+  "transfer": "Exercício autoral: um barco anda 6 km para leste e 8 km para o norte. Qual o deslocamento resultante?",
+  "criteria": [
+   "√(36 + 64).",
+   "10 km."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "0,68 km e 14,32 km."
+   },
+   {
+    "id": "b",
+    "text": "0,68 km e 15,12 km."
+   },
+   {
+    "id": "c",
+    "text": "1,8 km e 14,32 km."
+   },
+   {
+    "id": "d",
+    "text": "1,8 km e 16,64 km."
+   },
+   {
+    "id": "e",
+    "text": "1,8 km e 19,25 km."
+   }
+  ],
+  "pages": [
+   19
+  ],
+  "statement": "36. Em outubro de 2018, na Indonésia, ocorreu um terrível acidente aéreo com um Boeing 737 Max 8 da empresa Lion Air, matando mais de 180 pessoas. O avião decolou do aeroporto com um ângulo de 20° na direção Leste-Oeste, por uma distância de 2 km, e em seguida se deslocou para o norte, por uma distância de 15 km, antes de perder o contato com a torre de comando. (Dados: sen 20° = 0,34 e cos 20° = 0,94).\nNessa situação, a alternativa que dá, respectivamente, os módulos dos vetores deslocamento resultante nas direções vertical e horizontal é:",
+  "statementComplete": true
+ },
+ {
+  "number": 37,
+  "topicId": "fis_eletrostatica",
+  "subject": "Física",
+  "chapter": "Dinâmica das Cargas Elétricas",
+  "title": "Carga de partícula acelerada em campo uniforme",
+  "concept": "Em campo uniforme, F = qE é constante: MUV com d = at²/2. Com a, F = ma e q = F/E.",
+  "steps": [
+   "d = 4 cm = 0,04 m; t = 4 × 10⁻⁶ s; a = 2d/t² = 0,08/(16 × 10⁻¹²) = 5 × 10⁹ m/s².",
+   "F = ma = 2,5 × 10⁻²¹ × 5 × 10⁹ = 1,25 × 10⁻¹¹ N.",
+   "q = F/E = 1,25 × 10⁻¹¹ ÷ 10⁵ = 1,25 × 10⁻¹⁶ C.",
+   "O peso é desprezível frente à força elétrica.",
+   "Alternativa A."
+  ],
+  "trap": "Esquecer o fator 2 de d = at²/2 e achar metade da aceleração (e da carga).",
+  "retrieval": [
+   "Por que o movimento é uniformemente variado?",
+   "Como se obtém a carga a partir da força?"
+  ],
+  "transfer": "Exercício autoral: um elétron (9 × 10⁻³¹ kg, 1,6 × 10⁻¹⁹ C) num campo de 10³ N/C. Qual sua aceleração?",
+  "criteria": [
+   "a = qE/m = 1,6 × 10⁻¹⁶/9 × 10⁻³¹.",
+   "≈ 1,8 × 10¹⁴ m/s²."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "1,25 · 10⁻¹⁶ C."
+   },
+   {
+    "id": "b",
+    "text": "1,75 · 10⁻¹⁶ C."
+   },
+   {
+    "id": "c",
+    "text": "2,25 · 10⁻¹⁵ C."
+   },
+   {
+    "id": "d",
+    "text": "1,45 · 10⁻¹⁵ C."
+   },
+   {
+    "id": "e",
+    "text": "1,15 · 10⁻¹⁵ C."
+   }
+  ],
+  "pages": [
+   19
+  ],
+  "statement": "37. Uma partícula de massa 2,5 · 10⁻²¹ kg move-se 4 cm, a partir do repouso, entre duas placas metálicas carregadas que geram um campo elétrico uniforme de módulo igual a 1 · 10⁵ N/C. Considerando que para percorrer essa distância a partícula gasta um tempo de 4 · 10⁻⁶ s, a opção que dá corretamente o valor da carga elétrica é:",
+  "statementComplete": true
+ },
+ {
+  "number": 38,
+  "topicId": "fis_cinematica",
+  "subject": "Física",
+  "chapter": "Cinemática Escalar. Conceitos Fundamentais",
+  "title": "Pace médio e velocidade da segunda volta",
+  "concept": "Pace é tempo por distância (min/km). Média de prova = tempo total ÷ distância total; não se faz média simples dos paces.",
+  "steps": [
+   "Prova: 2 × 3,5 = 7 km; pace médio de 5 min/km ⇒ 35 min no total.",
+   "Primeira volta: 3,5 km × 6 min/km = 21 min.",
+   "Segunda volta: 35 − 21 = 14 min para 3,5 km.",
+   "v = 3,5 km ÷ (14/60) h = 15 km/h.",
+   "Alternativa D."
+  ],
+  "trap": "Tirar a média simples das velocidades: a 1ª volta sai a 10 km/h e a meta é 12 km/h, o que sugeriria 14 km/h na 2ª. Errado: a volta mais rápida dura menos tempo e pesa menos na média; o certo é partir do tempo total.",
+  "retrieval": [
+   "Quanto tempo leva a prova inteira?",
+   "Como converter pace em km/h?"
+  ],
+  "transfer": "Exercício autoral: qual a velocidade em km/h de um pace de 4 min/km?",
+  "criteria": [
+   "1 km em 4 min = 15 km em 60 min.",
+   "15 km/h."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "4,0 km/h."
+   },
+   {
+    "id": "b",
+    "text": "12 km/h."
+   },
+   {
+    "id": "c",
+    "text": "14,4 km/h."
+   },
+   {
+    "id": "d",
+    "text": "15 km/h."
+   },
+   {
+    "id": "e",
+    "text": "18 km/h."
+   }
+  ],
+  "pages": [
+   19
+  ],
+  "statement": "38. No dia 4 de novembro de 2018, foi realizada a 8ª volta UFMS. O percurso tem largada e chegada em frente ao prédio da Reitoria da universidade, com circuitos de uma ou duas voltas, sendo cada volta de 3,5 km.\nUm atleta que correrá as duas voltas terminará a primeira volta com um pace médio de 6,0 min/km. Como ele pretende completar a prova com um pace médio de 5,0 min/km, a segunda volta deve ser completada com uma velocidade média de:",
+  "statementComplete": true
+ },
+ {
+  "number": 39,
+  "topicId": "fis_gravitacao_circular",
+  "subject": "Física",
+  "chapter": "Dinâmica do Movimento Circular",
+  "title": "Raio do circuito pelo trabalho e pela força centrípeta",
+  "concept": "A força tangencial realiza trabalho (W = Ft·d) que vira energia cinética. A força centrípeta é Fcp = mv²/R. Combinando, acha-se R.",
+  "steps": [
+   "Em 20 m, Ft = 150 N: W = 150 × 20 = 3.000 J = mv²/2, logo mv² = 6.000.",
+   "Nesse ponto, Fcp = 200 N = mv²/R ⇒ R = 6.000 ÷ 200 = 30 m.",
+   "Uma volta: 2πR = 2 × 3 × 30 = 180 m.",
+   "Dez voltas: 1.800 m.",
+   "Alternativa E."
+  ],
+  "trap": "Responder 180 m (B), que é uma volta só. A pergunta pede dez voltas.",
+  "retrieval": [
+   "Que energia o trabalho da força tangencial gera?",
+   "Como a força centrípeta dá o raio?"
+  ],
+  "transfer": "Exercício autoral: um corpo de 2 kg a 6 m/s faz curva de raio 3 m. Qual a força centrípeta?",
+  "criteria": [
+   "F = 2 × 36/3.",
+   "24 N."
+  ],
+  "difficulty": "hard",
+  "options": [
+   {
+    "id": "a",
+    "text": "160 m."
+   },
+   {
+    "id": "b",
+    "text": "180 m."
+   },
+   {
+    "id": "c",
+    "text": "300 m."
+   },
+   {
+    "id": "d",
+    "text": "1.600 m."
+   },
+   {
+    "id": "e",
+    "text": "1.800 m."
+   }
+  ],
+  "pages": [
+   20
+  ],
+  "statement": "39. Um atleta associado à Federação Sul-Mato-Grossense de Ciclismo, em sua preparação para o Desafio 6 horas de MTB, faz seus treinos em um circuito circular. Seu treinador plota um gráfico da força centrípeta em função da distância percorrida (Fcp × d) e outro da força tangencial em função da distância percorrida (Ft × d). Considere π = 3,0.\n[Gráficos na página 20 da prova original: Ft constante igual a 150 N de d = 0 a d = 20 m; Fcp crescendo linearmente de 0 a 200 N entre d = 0 e d = 20 m.]\nApós a análise dos gráficos e considerando o sistema conservativo, a distância percorrida no circuito em 10 voltas é de:",
+  "statementComplete": true
+ },
+ {
+  "number": 41,
+  "topicId": "qui_organica_reacoes",
+  "subject": "Química",
+  "chapter": "Ácidos Graxos e Esterificação",
+  "title": "Água dura e sabão",
+  "concept": "Sabão é sal de sódio ou potássio de ácido graxo. Em água dura, Ca²⁺ e Mg²⁺ trocam com o Na⁺ e formam sais de cálcio e magnésio pouco solúveis, que precipitam e reduzem a ação de limpeza.",
+  "steps": [
+   "Água dura tem muitos íons Ca²⁺ e Mg²⁺.",
+   "Eles reagem com o ânion do ácido graxo (o 'sal orgânico' do sabão).",
+   "Formam compostos pouco solúveis (a 'nata' que gruda em pias e roupas).",
+   "Assim, sobra menos sabão disponível para emulsionar a gordura: alternativa D.",
+   "Na⁺ e K⁺ formam o próprio sabão (A); cloretos, hidróxidos ou acidez não explicam a dureza."
+  ],
+  "trap": "Achar que a dureza vem de cloretos (C). Ela é definida pelos cátions Ca²⁺ e Mg²⁺.",
+  "retrieval": [
+   "Que íons definem a água dura?",
+   "O que é um sabão quimicamente?"
+  ],
+  "transfer": "Exercício autoral: por que detergentes sintéticos funcionam melhor em água dura?",
+  "criteria": [
+   "Seus sais de cálcio e magnésio são solúveis.",
+   "Não precipitam como os do sabão."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "os íons de sódio e de potássio reagem com o sal orgânico, formando compostos solúveis."
+   },
+   {
+    "id": "b",
+    "text": "a alcalinidade da água pela presença de hidróxidos solúveis inibe a atuação do sabão."
+   },
+   {
+    "id": "c",
+    "text": "os cloretos presentes na água reagem com a parte hidrofílica do sabão e formam sais pouco solúveis."
+   },
+   {
+    "id": "d",
+    "text": "os cátions de cálcio e de magnésio reagem com o sal orgânico, formando compostos pouco solúveis."
+   },
+   {
+    "id": "e",
+    "text": "a acidez da água, determinada pela alta concentração de cloretos e sulfatos, inibe a interação da parte hidrofóbica do sabão com a gordura."
+   }
+  ],
+  "pages": [
+   20
+  ],
+  "statement": "41. A dureza da água normalmente é uma característica regional e, conforme o mapa geológico do território brasileiro, as regiões que apresentam solos com essa característica são Nordeste, Centro-Oeste e Sudeste. A água dura interfere na ação de limpeza dos sabões, pois:",
+  "statementComplete": true
+ },
+ {
+  "number": 42,
+  "topicId": "qui_organica_fundamentos",
+  "subject": "Química",
+  "chapter": "Reconhecimento de Funções Orgânicas e Algumas de suas Propriedades",
+  "title": "Cafeína: amina e amida, caráter básico",
+  "concept": "Amida: nitrogênio ligado a carbonila (N–C=O). Amina: nitrogênio ligado só a carbonos. Compostos nitrogenados como a cafeína (alcaloide) têm caráter básico.",
+  "steps": [
+   "Os N ligados a C=O no anel de seis membros formam grupos amida.",
+   "Os N do anel de cinco membros (um deles ligado a CH₃) são aminas (sem carbonila adjacente).",
+   "Não há aldeído (CHO), cetona isolada (C=O entre carbonos) nem ácido carboxílico.",
+   "Alcaloides são básicos (alcalinos) pelo par de elétrons do nitrogênio.",
+   "Amina e amida, alcalinas: alternativa B."
+  ],
+  "trap": "Chamar de cetona a C=O da cafeína (C, D). A carbonila está ligada a nitrogênio: isso é amida.",
+  "retrieval": [
+   "O que distingue amida de cetona?",
+   "Por que alcaloides são básicos?"
+  ],
+  "transfer": "Exercício autoral: identifique a função em CH₃–CO–NH₂.",
+  "criteria": [
+   "Amida (etanamida).",
+   "Carbonila ligada a NH₂."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "aldeído e amida, básicas."
+   },
+   {
+    "id": "b",
+    "text": "amina e amida, alcalinas."
+   },
+   {
+    "id": "c",
+    "text": "amina e cetona, alcalinas."
+   },
+   {
+    "id": "d",
+    "text": "cetona e amida, anfóteras."
+   },
+   {
+    "id": "e",
+    "text": "ácido carboxílico e amina, básicas."
+   }
+  ],
+  "pages": [
+   21
+  ],
+  "statement": "42. A erva mate (Ilex paraguariensis), originária da América do Sul, é utilizada como bebida tônica e estimulante. O produto obtido através do beneficiamento das folhas da erva mate pode ser utilizado para o preparo de chimarrão e tereré, entre outras bebidas de consumo habitual e cultural em regiões da Argentina, Paraguai e Brasil. O grande interesse na erva mate deve-se aos compostos químicos presentes, em função de suas propriedades antioxidante, estimulante e diurética.\n(Disponível em: repositorio.utfpr.edu.br. Acesso em: 01 nov. 2018. Adaptado)\nAs propriedades estimulantes da erva mate estão relacionadas aos seus teores de metilxantinas, sendo uma das principais a cafeína, estrutura apresentada a seguir:\n[Fórmula estrutural da cafeína na página 21 da prova original: dois anéis fundidos (seis e cinco membros) com quatro nitrogênios, duas carbonilas ligadas a nitrogênio e três grupos CH₃ ligados a nitrogênios.]\nAo analisar a fórmula estrutural da cafeína, é correto afirmar que ela possui as funções orgânicas e propriedades:",
+  "statementComplete": true
+ },
+ {
+  "number": 44,
+  "topicId": "bio_ecologia",
+  "subject": "Biologia",
+  "chapter": "Ciclo Hidrológico e Poluição da Água",
+  "title": "Por que tratar o esgoto doméstico",
+  "concept": "Esgoto doméstico é 99,9% água e 0,1% sólidos (70% orgânicos, 30% inorgânicos, incluindo metais). Lançado sem tratamento, a matéria orgânica consome oxigênio e há patógenos e contaminantes.",
+  "steps": [
+   "D: tratar o esgoto evita contaminar solos e mananciais e protege a vida. Correta.",
+   "A: o diagrama lista metais entre os inorgânicos.",
+   "B: a matéria orgânica estimula microrganismos decompositores que consomem oxigênio da água.",
+   "C: o tratamento reduz, não aumenta, os patógenos.",
+   "E: o tratamento reduz, não aumenta, as despesas com doenças. Alternativa D."
+  ],
+  "trap": "Ler o diagrama com pressa e aceitar A. Metais aparecem explicitamente entre os sólidos inorgânicos.",
+  "retrieval": [
+   "Que porcentagem do esgoto é sólido?",
+   "Por que a matéria orgânica reduz o oxigênio da água?"
+  ],
+  "transfer": "Exercício autoral: explique o que é eutrofização e como o esgoto a provoca.",
+  "criteria": [
+   "Excesso de nutrientes faz algas proliferarem.",
+   "A decomposição consome oxigênio e mata peixes."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "Dentre os sólidos inorgânicos, há inexistência de metais nesse tipo de resíduo."
+   },
+   {
+    "id": "b",
+    "text": "A matéria orgânica pouco influencia na vida dos microrganismos presentes em um curso de água."
+   },
+   {
+    "id": "c",
+    "text": "O esgoto tratado tem importância na saúde humana, pois aumenta o número de organismos patogênicos."
+   },
+   {
+    "id": "d",
+    "text": "Tratar o esgoto doméstico evita a degradação ambiental, através da contaminação dos solos e mananciais, protegendo a vida vegetal e animal."
+   },
+   {
+    "id": "e",
+    "text": "O tratamento do esgoto tem importância econômica, reduzindo o custo do tratamento de água e aumentando despesas com o tratamento de doenças."
+   }
+  ],
+  "pages": [
+   22
+  ],
+  "statement": "44. O Rio Paraguai, um dos grandes sistemas aquíferos da América do Sul e fonte fundamental de água para o consumo e a irrigação, recebe a cada hora milhões de litros de esgotos urbanos sem tratamento no Brasil, na Argentina e no Paraguai, além de uma quantidade cada vez maior de produtos químicos usados em agricultura. O esgoto urbano é composto predominantemente pelo esgoto doméstico, cuja composição geral percentual é demonstrada na figura a seguir.\n(Disponível em: terra.com.br. Acesso em: 06 nov. 2018. Adaptado)\n[Diagrama na página 22 da prova original (Melo e Marques, 2000): águas residuárias = 99,99% água e 0,01% sólidos; sólidos = 70% orgânicos (proteínas, carboidratos, lipídeos) e 30% inorgânicos (areia, sais, metais).]\nComo recurso para a diminuição da poluição do rio Paraguai, o que é correto afirmar sobre a composição ou tratamento do esgoto doméstico?",
+  "statementComplete": true
+ },
+ {
+  "number": 45,
+  "topicId": "qui_organica_fundamentos",
+  "subject": "Química",
+  "chapter": "Combustíveis Fósseis",
+  "title": "Polimerização e hidrogenação: alceno e alcano",
+  "concept": "Fórmulas gerais: alcano CnH2n+2, alceno CnH2n, alcino CnH2n−2. Hidrogenação adiciona H₂ à dupla, transformando alceno em alcano.",
+  "steps": [
+   "Etapa 1: 4 C₂H₄ → C₈H₁₆. C₈H₁₆ segue CnH2n: alceno (produto I).",
+   "Etapa 2: C₈H₁₆ + H₂ → C₈H₁₈ (com Ni): hidrogenação.",
+   "C₈H₁₈ segue CnH2n+2: alcano (produto II).",
+   "Ordem: alceno e alcano.",
+   "Alternativa B."
+  ],
+  "trap": "Inverter a ordem (A). O produto I tem menos hidrogênios (C₈H₁₆), o II tem dois a mais (C₈H₁₈).",
+  "retrieval": [
+   "Qual a fórmula geral dos alcenos?",
+   "O que faz a hidrogenação catalítica?"
+  ],
+  "transfer": "Exercício autoral: classifique C₅H₈ e C₅H₁₂.",
+  "criteria": [
+   "C₅H₈: CnH2n−2 (alcino ou dieno).",
+   "C₅H₁₂: alcano."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "alcano e alceno."
+   },
+   {
+    "id": "b",
+    "text": "alceno e alcano."
+   },
+   {
+    "id": "c",
+    "text": "alcano e alcino."
+   },
+   {
+    "id": "d",
+    "text": "alceno e alcino."
+   },
+   {
+    "id": "e",
+    "text": "alcino e alcano."
+   }
+  ],
+  "pages": [
+   22
+  ],
+  "statement": "45. O craqueamento é um processo químico que converte substâncias de determinada fração de menor interesse comercial em outras de uma fração mais rentável, baseando-se na quebra de moléculas longas de hidrocarbonetos com elevada massa molar. A polimerização também é utilizada com obtenção de moléculas de combustíveis. Nesse processo, ocorre a combinação de moléculas menores, formando moléculas maiores. Em duas etapas de um processo de polimerização, temos a formação do produto I e produto II, como demonstrado a seguir.\n(Fonseca, M. R. Química: ensino médio. São Paulo: Ática, 2016. Adaptado)\nEtapa 1: 4 C₂H₄(g) → 1 C₈H₁₆(ℓ) (Produto I)\nEtapa 2: 1 C₈H₁₆(ℓ) + 1 H₂(g) → 1 C₈H₁₈(ℓ), com aquecimento e Ni em pó (Produto II)\nOs produtos I e II, são respectivamente:",
+  "statementComplete": true
+ },
+ {
+  "number": 46,
+  "topicId": "geo_cartografia",
+  "subject": "Geografia",
+  "chapter": "Cartografia Digital",
+  "title": "Google Earth Pro como geotecnologia",
+  "concept": "Geotecnologias: GNSS (posicionamento), sensoriamento remoto (imagens sem contato, em faixas do espectro) e SIG (sistema que integra dados, programas, métodos e pessoas para análise espacial).",
+  "steps": [
+   "C: o Google Earth Pro permite consultar imagens de satélite, medir distâncias e áreas e trocar dados com SIGs. Correta.",
+   "A: GPS, GLONASS e GNSS são sistemas de posicionamento, não softwares que fazem mapas sozinhos (e o GNSS é o conjunto que inclui os outros).",
+   "B: uma foto comum de celular não é sensoriamento remoto no sentido técnico (falta o registro georreferenciado de refletância por faixas).",
+   "D: SIG é mais que um programa: envolve dados, métodos e pessoas.",
+   "E: geotecnologias ainda dependem de pessoas (peopleware). Alternativa C."
+  ],
+  "trap": "Achar que SIG é só um software (D). A definição inclui banco de dados, métodos e quem opera.",
+  "retrieval": [
+   "O que é sensoriamento remoto?",
+   "Que componentes formam um SIG?"
+  ],
+  "transfer": "Exercício autoral: dê um uso do sensoriamento remoto no monitoramento do Pantanal.",
+  "criteria": [
+   "Ex.: detectar focos de queimada ou áreas alagadas por imagens de satélite.",
+   "Explica que a coleta é feita à distância."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "Os sistemas GPS, GLONAS e GNSS são utilizados em softwares que elaboram mapas digitais de forma automatizada."
+   },
+   {
+    "id": "b",
+    "text": "O Sensoriamento Remoto é uma aquisição de dados geoespaciais, informações de refletância, dentro de faixas do espectro eletromagnético, sem o contato físico com o alvo, assim, considera-se uma foto do smartphone uma das rotinas de Sensoriamento Remoto."
+   },
+   {
+    "id": "c",
+    "text": "O software Google Earth Pro é uma ferramenta que possibilita a consulta geoespacial de imagens de satélite de alta resolução espacial, o cálculo de distâncias e áreas utilizando ferramentas de dimensões e a manipulação e exportação de dados de SIGs."
+   },
+   {
+    "id": "d",
+    "text": "O Sistema de Informações Geográficas é apenas um programa de computador utilizado para a confecção de mapas digitais, utilizando ferramentas automatizadas."
+   },
+   {
+    "id": "e",
+    "text": "As Geotecnologias atualmente não necessitam dos chamados peopleware (pessoas que operam computadores) e usa a Inteligência Artificial para a confecção de mapas."
+   }
+  ],
+  "pages": [
+   23
+  ],
+  "statement": "46. As geotecnologias são um conjunto de tecnologias destinadas à coleta e ao tratamento de informações espaciais (ROSA, 2005). Almeida (2009) complementa que as geotecnologias envolvem a utilização de um conjunto de recursos computacionais e metodológicos para o cumprimento de suas funções, entre esses, os Sistemas de Informações Geográficas (SIGs) e o Sensoriamento Remoto.\nCom base nos conceitos apresentados, indique a alternativa que representa corretamente as modernas tecnologias aplicadas à cartografia.",
+  "statementComplete": true
+ },
+ {
+  "number": 47,
+  "topicId": "geo_cartografia",
+  "subject": "Geografia",
+  "chapter": "Coordenadas Geográficas",
+  "title": "Monte Caburaí: extremo norte do Brasil",
+  "concept": "Pontos extremos do Brasil: norte — nascente do rio Ailã, no Monte Caburaí (RR); sul — Arroio Chuí (RS); leste — Ponta do Seixas (PB); oeste — nascente do rio Moa, na Serra de Contamana (AC).",
+  "steps": [
+   "'Setentrional' = mais ao norte.",
+   "O Oiapoque (AP) foi por muito tempo citado como extremo norte, mas o Monte Caburaí (RR) fica mais ao norte.",
+   "Ali está a nascente do rio Ailã: alternativa B.",
+   "A (rio Moa, Serra de Contamana) é o extremo oeste.",
+   "C, D e E são pontos de outras serras, não os extremos."
+  ],
+  "trap": "Marcar o rio Moa (A), que é ponto extremo — mas do oeste, não do norte.",
+  "retrieval": [
+   "O que significa setentrional?",
+   "Qual é o ponto extremo oeste do Brasil?"
+  ],
+  "transfer": "Exercício autoral: cite o ponto extremo leste do Brasil e o estado onde fica.",
+  "criteria": [
+   "Ponta do Seixas.",
+   "Paraíba."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "Nascentes do Rio Moa, na Serra de Contamana."
+   },
+   {
+    "id": "b",
+    "text": "Nascente do Rio Ailã, no Monte Caburaí."
+   },
+   {
+    "id": "c",
+    "text": "Nascentes do Rio Araguari, na Serra do Tumucumaque."
+   },
+   {
+    "id": "d",
+    "text": "Nascentes do Rio Içana, na Serra do Tunuí."
+   },
+   {
+    "id": "e",
+    "text": "Nascentes do Rio Curuá, na Serra do Cachimbo."
+   }
+  ],
+  "pages": [
+   23
+  ],
+  "statement": "47. Leia atentamente os versos a seguir.\n\"Arrumei as minhas malas,\nE de viagem sai,\nPra conhecer o Brasil,\nDo Iapoque ao Chuí,\nE pra falar a verdade,\nEu tenho muita saudade,\nDe tudo que conheci [...]\"\n(Canção \"Do Oiapoque Ao Chuí\", Teodoro e Sampaio).\nNa canção, a expressão do \"Iapoque ao Chuí\" refere-se a dois extremos do Brasil. No entanto, por meio de novos estudos, descobriu-se que o ponto geográfico mais setentrional do País não está localizado no município de Oiapoque. Assinale a alternativa correta correspondente ao ponto extremo setentrional do Brasil.",
+  "statementComplete": true
+ },
+ {
+  "number": 48,
+  "topicId": "geo_cartografia",
+  "subject": "Geografia",
+  "chapter": "Linguagem Cartográfica",
+  "title": "Escala: 2 cm para 2 km",
+  "concept": "Escala numérica = distância no mapa ÷ distância real, nas mesmas unidades. 1 km = 100.000 cm.",
+  "steps": [
+   "2 km = 200.000 cm.",
+   "Escala: 2 ÷ 200.000 = 1 ÷ 100.000.",
+   "Cada centímetro do mapa vale 1 km.",
+   "Escala 1:100.000.",
+   "Alternativa E."
+  ],
+  "trap": "Converter 2 km em 200.000 cm e esquecer de dividir pelos 2 cm do mapa (1:200.000, A).",
+  "retrieval": [
+   "Quantos cm há em 2 km?",
+   "Por que se divide pela medida no mapa?"
+  ],
+  "transfer": "Exercício autoral: num mapa 1:50.000, quanto valem 4 cm na realidade?",
+  "criteria": [
+   "4 × 50.000 = 200.000 cm.",
+   "2 km."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "1:200.000."
+   },
+   {
+    "id": "b",
+    "text": "1:150.000."
+   },
+   {
+    "id": "c",
+    "text": "1:40.000."
+   },
+   {
+    "id": "d",
+    "text": "1:50.000."
+   },
+   {
+    "id": "e",
+    "text": "1:100.000."
+   }
+  ],
+  "pages": [
+   23
+  ],
+  "statement": "48. Um casal de turistas chilenos resolveu conhecer, em suas férias de final de ano, as belezas cênicas do município de Bonito, Estado de Mato Grosso do Sul. Em um mapa da cidade, observaram que a distância da Gruta do Lago Azul até o Abismo Anhumas era de 2 km. No mapa, a medida estava em 2 cm, o que nos permite afirmar que a escala cartográfica era de:",
+  "statementComplete": true
+ },
+ {
+  "number": 49,
+  "topicId": "geo_economica_brasil",
+  "subject": "Geografia",
+  "chapter": "Matriz Energética",
+  "title": "Energia geotérmica",
+  "concept": "Fontes renováveis: eólica (vento, por aerogeradores), solar (painéis fotovoltaicos), geotérmica (calor interno da Terra, em áreas vulcânicas), maremotriz (marés), biomassa (etanol de cana/milho; biodiesel de óleos). Nuclear não é renovável e tem riscos.",
+  "steps": [
+   "C: geotérmica usa o calor interno da Terra, viável em áreas geologicamente ativas. Correta.",
+   "A: painéis fotovoltaicos captam energia solar; a eólica usa aerogeradores.",
+   "B: óleos vegetais (soja, mamona, girassol) produzem biodiesel; etanol vem da fermentação de açúcares (cana, milho).",
+   "D: a energia nuclear tem riscos de acidentes e de resíduos radioativos.",
+   "E: energia das marés é maremotriz; 'energia azul' refere-se à osmótica (mistura de água doce e salgada). Alternativa C."
+  ],
+  "trap": "Aceitar B porque o milho também gera etanol. A lista inclui oleaginosas (mamona, girassol, amendoim), que produzem biodiesel, não etanol.",
+  "retrieval": [
+   "De onde vem a energia geotérmica?",
+   "Qual a diferença entre etanol e biodiesel?"
+  ],
+  "transfer": "Exercício autoral: por que a geotérmica é pouco usada no Brasil?",
+  "criteria": [
+   "O Brasil tem pouca atividade vulcânica.",
+   "O calor interno fica profundo demais para exploração barata."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "A energia eólica é captada por meio de painéis fotovoltaicos, capazes de transformar essa energia acumulada em energia elétrica."
+   },
+   {
+    "id": "b",
+    "text": "O etanol é um biocombustível produzido através de óleos vegetais de soja, milho, mamona, girassol e amendoim, entre outros."
+   },
+   {
+    "id": "c",
+    "text": "A energia geotérmica é uma das alternativas limpas obtida a partir do calor proveniente do interior da Terra, podendo ser instalada em áreas geologicamente ativas."
+   },
+   {
+    "id": "d",
+    "text": "A energia nuclear é uma energia limpa altamente segura. Ao contrário do que a maioria dos pesquisadores defende, os riscos de contaminação são inexistentes."
+   },
+   {
+    "id": "e",
+    "text": "A energia azul é o modo de geração de eletricidade através da utilização da energia contida no movimento de massas de água, devido às marés."
+   }
+  ],
+  "pages": [
+   24
+  ],
+  "statement": "49. \"A liberação de dióxido de carbono (CO₂) e de outros gases de efeito estufa (GEEs), devido à atividade humana, tem aumentado as temperaturas de ar de superfície média global, rompendo os padrões climáticos e contribuindo para a acidificação do oceano. Logo, o crescimento contínuo das emissões de GEE poderiam alterar as temperaturas médias globais, aumentando para 4°C ou mais até o ano 2100 e para 1,5 a 2 vezes mais em muitos continentes e locais mais ao norte do mundo. Acredita-se que a tendência para a energia limpa é irreversível\".\n(OBAMA, Barack. The irreversible momentum of clean energy. Science, v. 355, n. 6321, p. 126-129, 2017. Adaptado)\nNesse artigo, Barack Obama relata as razões pelas quais a adoção de energia limpa é uma tendência altamente relevante e necessária para a sustentabilidade mundial. Sendo assim, assinale a alternativa correta a respeito das fontes de energias renováveis.",
+  "statementComplete": true
+ },
+ {
+  "number": 50,
+  "topicId": "geo_fisica_brasil",
+  "subject": "Geografia",
+  "chapter": "Climatologia do Brasil",
+  "title": "Climas no mapa de Köppen do Brasil",
+  "concept": "No Brasil: clima equatorial na Amazônia, tropical no Brasil central (verão chuvoso, inverno seco), semiárido no sertão nordestino e subtropical no Sul (abaixo do Trópico de Capricórnio).",
+  "steps": [
+   "O ponto 1 fica no centro-oeste (Mato Grosso, perto de 15° S): clima tropical.",
+   "O ponto 2 fica no Rio Grande do Sul, abaixo do Trópico de Capricórnio: clima subtropical.",
+   "(1) tropical; (2) subtropical.",
+   "Equatorial está mais ao norte, na Amazônia.",
+   "Alternativa A."
+  ],
+  "trap": "Ver o tom azul-escuro do Centro-Oeste e marcar equatorial (D). O ponto 1 está fora da faixa equatorial, no Mato Grosso.",
+  "retrieval": [
+   "Onde fica o ponto 2?",
+   "Que linha separa o Brasil tropical do subtropical?"
+  ],
+  "transfer": "Exercício autoral: caracterize o clima subtropical quanto à temperatura e às chuvas.",
+  "criteria": [
+   "Invernos frios e verões quentes, grande amplitude anual.",
+   "Chuvas bem distribuídas ao longo do ano."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "(1) clima tropical; (2) clima subtropical."
+   },
+   {
+    "id": "b",
+    "text": "(1) clima equatorial; (2) clima tropical."
+   },
+   {
+    "id": "c",
+    "text": "(1) clima tropical; (2) clima equatorial."
+   },
+   {
+    "id": "d",
+    "text": "(1) clima equatorial; (2) clima subtropical."
+   },
+   {
+    "id": "e",
+    "text": "(1) clima subtropical; (2) clima tropical."
+   }
+  ],
+  "pages": [
+   24,
+   25
+  ],
+  "statement": "50. O clima é o nome que se dá às condições atmosféricas que costumam ocorrer num determinado lugar. Para conhecer o clima de uma região, é necessário estudar as variações do tempo atmosférico da área durante vários anos seguidos, normalmente 30 anos. O Brasil apresenta a seguinte diversidade de climas:\n[Mapa na página 24 da prova original (ALVARES et al., Köppen's climate classification map for Brazil, 2013): o ponto 1 fica no Mato Grosso, perto de 15° S; o ponto 2 fica no Rio Grande do Sul, abaixo do Trópico de Capricórnio.]\nAssinale a alternativa correspondente aos itens 1 e 2 posicionados no mapa.",
+  "statementComplete": true
+ },
+ {
+  "number": 51,
+  "topicId": "his_brasil_colonia",
+  "subject": "História",
+  "chapter": "A História e o Brasil",
+  "title": "Quem começa a história do Brasil",
+  "concept": "A história do Brasil não começa em 1500 nem em 1808/1822: inclui as populações que viviam aqui há milênios, os portugueses, os africanos escravizados e os povos indígenas como protagonistas.",
+  "steps": [
+   "Pedro: parte do 'descobrimento', mas considera o que veio antes — aceitável.",
+   "Luzia: a região era habitada havia milênios (vestígios pré-históricos) — correto.",
+   "Isabel e Marçal: africanos e indígenas são protagonistas da formação do país — correto.",
+   "João: reduz a história 'oficial' a 1808/1822, apagando séculos anteriores — incorreto.",
+   "Pedro, Luzia, Isabel e Marçal: alternativa C."
+  ],
+  "trap": "Achar que a história não pode ser reinterpretada (E). Os fatos passaram, mas as perguntas e as fontes que o historiador usa mudam.",
+  "retrieval": [
+   "Por que a fala de João é problemática?",
+   "Que fontes mostram a ocupação pré-cabralina?"
+  ],
+  "transfer": "Exercício autoral: cite um sítio arqueológico que mostre ocupação humana antiga no Brasil.",
+  "criteria": [
+   "Ex.: Lapa do Santo/Lagoa Santa (MG) ou Serra da Capivara (PI).",
+   "Explica que há milhares de anos de ocupação."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "todas as falas dos jovens estudantes."
+   },
+   {
+    "id": "b",
+    "text": "as falas de Pedro e João, apenas."
+   },
+   {
+    "id": "c",
+    "text": "as falas de Pedro, Luzia, Isabel e Marçal."
+   },
+   {
+    "id": "d",
+    "text": "as falas de João, Isabel e Marçal."
+   },
+   {
+    "id": "e",
+    "text": "nenhum deles pode afirmar como deve ser escrita, ou contada, a história do Brasil, visto que a história já aconteceu e nada mais poderá modificá-la."
+   }
+  ],
+  "pages": [
+   25
+  ],
+  "statement": "51. Ao iniciar uma discussão sobre o surgimento do Brasil, como o conhecemos atualmente, e sobre sua história, alguns alunos que cursavam a última série do Ensino Médio apresentaram as seguintes colocações:\n- Pedro entendia que a história oficial do Brasil deveria ser contada a partir do descobrimento do território do atual País, mas que os acontecimentos anteriores à chegada dos portugueses também deveriam ser levados em consideração, para entender como e por que tudo aquilo havia acontecido.\n- Luzia afirmava que a história do Brasil não deveria ser vista apenas a partir da chegada dos portugueses, pois a região onde hoje existe o Brasil já fora habitada, havia muitos séculos, por homens pré-históricos cujos fósseis foram encontrados e são vestígios da antiguidade dessa história.\n- João concordava parcialmente com as afirmações dos colegas, porém compreendia que a história oficial do Brasil deveria ser tratada a partir da chegada da família real e da separação da antiga colônia com Portugal, fato que foi decisivo para que o Brasil se tornasse o país que é atualmente.\n- Isabel acrescentou que concordava com parte das colocações dos colegas, porém lembrou que não poderia ser contada a história do Brasil sem lembrar que a conquista dessa região deu-se com a exploração da mão de obra africana, escravizada e trazida para a então colônia portuguesa e que deixou um importante legado cultural para o Brasil.\n- Marçal foi o último dos jovens a se pronunciar e ratificou a fala de Isabel, acrescentando que os povos nativos, os índios, foram protagonistas dessa história, assim como os africanos, e que não há como falar de Brasil sem lembrar da herança indígena para a formação do País.\nA partir da análise das intervenções dos estudantes, estão corretas:",
+  "statementComplete": true
+ },
+ {
+  "number": 52,
+  "topicId": "his_brasil_colonia",
+  "subject": "História",
+  "chapter": "A Mineração no Brasil Colonial",
+  "title": "Igrejas barrocas mineiras como patrimônio colonial",
+  "concept": "O barroco mineiro (igrejas de Ouro Preto, Mariana, São João del-Rei, com obras de Aleijadinho e Mestre Ataíde) foi financiado pela riqueza do ouro no século XVIII: patrimônio do período colonial.",
+  "steps": [
+   "A pergunta pede patrimônio cultural do período colonial.",
+   "As igrejas mineiras foram construídas no ciclo do ouro (século XVIII): alternativa D.",
+   "A (Semana de 1922) e C (samba do século XX) são da República.",
+   "B: Brasília é dos anos 1950-60.",
+   "E é patrimônio natural, não ligado ao período colonial."
+  ],
+  "trap": "Marcar o samba (C) porque fala do cotidiano de escravizados. O patrimônio em si é do século XX, não do período colonial.",
+  "retrieval": [
+   "Que atividade econômica financiou as igrejas mineiras?",
+   "Quem foi Aleijadinho?"
+  ],
+  "transfer": "Exercício autoral: cite outro patrimônio do período colonial brasileiro fora de Minas.",
+  "criteria": [
+   "Ex.: Pelourinho, em Salvador, ou centro histórico de Olinda.",
+   "Relaciona ao período colonial."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "As obras de artes apresentadas na Semana de Arte Moderna, da década de 1920, mas que tinham como motivação a identidade brasileira."
+   },
+   {
+    "id": "b",
+    "text": "O complexo arquitetônico de Brasília, construído para representar a doma do interior do País e homenagear os primeiros colonizadores."
+   },
+   {
+    "id": "c",
+    "text": "As canções de samba do início do século XX, patrimônio imaterial brasileiro que retoma o cotidiano de escravos e representa parte da história de formação da sociedade brasileira."
+   },
+   {
+    "id": "d",
+    "text": "O complexo arquitetônico de igrejas em Minas Gerais, construídas durante o período da mineração e representativas desse ciclo econômico na história do Brasil."
+   },
+   {
+    "id": "e",
+    "text": "A floresta amazônica, patrimônio natural brasileiro que confirma o compromisso do Brasil em preservar a biodiversidade desse ecossistema tão importante para as futuras gerações."
+   }
+  ],
+  "pages": [
+   25
+  ],
+  "statement": "52. Compreendido como elemento constituinte da identidade de um povo, de caracterização de determinadas populações, além de atuar como registro da história e do costume de determinados grupos sociais, o patrimônio cultural enumera uma série de questões que devem ser consideradas para a preservação da história e da memória local. Analise as alternativas a seguir e assinale aquela que representa corretamente um patrimônio cultural brasileiro referente ao período colonial de nossa história.",
+  "statementComplete": true
+ },
+ {
+  "number": 53,
+  "topicId": "his_brasil_colonia",
+  "subject": "História",
+  "chapter": "A Mineração no Brasil Colonial",
+  "title": "Sudeste, mineração, período colonial, escravidão",
+  "concept": "Ciclos econômicos coloniais: açúcar no Nordeste (séculos XVI-XVII), mineração em Minas Gerais (Sudeste) no século XVIII; ambos com mão de obra africana escravizada.",
+  "steps": [
+   "A mineração do ouro teve auge no século XVIII, em Minas Gerais (Sudeste).",
+   "Período colonial; mão de obra escravizada: alternativa E.",
+   "A põe mineração no Nordeste com trabalho assalariado no Império.",
+   "B põe açúcar no Sul; C, algodão no Norte com trabalho indígena no Império.",
+   "D põe a mineração do Centro-Oeste na República com trabalho assalariado."
+  ],
+  "trap": "Pensar no Centro-Oeste (D), que também teve ouro (Cuiabá, Goiás). Mas o auge foi colonial e escravista, não republicano.",
+  "retrieval": [
+   "Em que século foi o auge da mineração?",
+   "Que região foi o centro do açúcar colonial?"
+  ],
+  "transfer": "Exercício autoral: explique por que a mineração deslocou a capital para o Rio de Janeiro em 1763.",
+  "criteria": [
+   "O Rio era o porto de saída do ouro.",
+   "Ficava mais perto das minas e permitia maior controle fiscal."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "Região Nordeste; mineração; período imperial; trabalho assalariado."
+   },
+   {
+    "id": "b",
+    "text": "Região Sul; lavoura açucareira; período colonial; trabalho escravo."
+   },
+   {
+    "id": "c",
+    "text": "Região Norte; produção de algodão; período imperial; trabalho indígena."
+   },
+   {
+    "id": "d",
+    "text": "Região Centro-Oeste; mineração; período republicano; trabalho assalariado."
+   },
+   {
+    "id": "e",
+    "text": "Região Sudeste; mineração; período colonial; trabalho escravo."
+   }
+  ],
+  "pages": [
+   26
+  ],
+  "statement": "53. Quando pensamos na diversidade de paisagens, associada à extensão territorial e às formas como foram povoadas as diversas regiões do Brasil, retomamos a ideia de que o País assume dimensões continentais. Além da vastidão do território, é importante lembrar que o Brasil também possui uma história riquíssima e que cada região foi marcada por uma atividade econômica ao longo do período de ocupação pós-1500. Assim, assinale a alternativa que associa corretamente: a região do país, a atividade econômica que historicamente foi praticada na região, o período em que obteve maior êxito e qual foi a matriz da mão de obra utilizada.",
+  "statementComplete": true
+ },
+ {
+  "number": 54,
+  "topicId": "his_moderna_iluminismo",
+  "subject": "História",
+  "chapter": "América no Século XIX",
+  "title": "San Martín e a independência do Peru",
+  "concept": "San Martín, argentino, libertou Argentina (1816), Chile (1818) e proclamou a independência do Peru (1821). Bolívar atuou no norte (Venezuela, Colômbia, Equador, Bolívia). O Paraguai se separou em 1811; o Brasil em 1822.",
+  "steps": [
+   "B: San Martín liderou a independência do Peru em 1821 e foi decisivo para Argentina e Chile. Correta.",
+   "A: em 1808 o Brasil virou sede do império, mas a independência é de 1822.",
+   "C: o Paraguai se tornou independente em 1811; os López vieram depois.",
+   "D: Bolívar não negociou a independência argentina.",
+   "E: a Venezuela declarou independência em 1811; Carabobo (1821) foi batalha, não negociação. Alternativa B."
+  ],
+  "trap": "Trocar Bolívar por San Martín (D). San Martín atuou no sul; Bolívar, no norte da América do Sul.",
+  "retrieval": [
+   "Que países San Martín libertou?",
+   "Quando o Paraguai se tornou independente?"
+  ],
+  "transfer": "Exercício autoral: explique o encontro de Guayaquil (1822) entre Bolívar e San Martín.",
+  "criteria": [
+   "Encontro dos dois libertadores.",
+   "San Martín se retirou e Bolívar concluiu a independência peruana."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "O Brasil se tornou independente de Portugal assim que a família real portuguesa aportou no território americano, em 1808, com a mudança da capital para o Rio de Janeiro, quando o Brasil se tornou sede do império português."
+   },
+   {
+    "id": "b",
+    "text": "A independência do Peru ocorreu em 1821 liderada pelo general argentino José de San Martín, que também foi decisivo no processo de independência de Argentina e Chile."
+   },
+   {
+    "id": "c",
+    "text": "O Paraguai se tornou independente da Espanha somente com a chegada da família Lopez ao poder, quando o Marechal Solano Lopez decretou guerra contra a Espanha e os demais países que não reconheciam sua independência."
+   },
+   {
+    "id": "d",
+    "text": "A Argentina se tornou independente após uma longa negociação diplomática entre o revolucionário criollo Simón Bolivar e a corte espanhola, quando em 1813 a então província conquistou sua autonomia."
+   },
+   {
+    "id": "e",
+    "text": "A independência da Venezuela ocorre somente em 1821, após intensas negociações entre a elite criolla e o governo espanhol, por intermédio do líder político Simón Bolivar."
+   }
+  ],
+  "pages": [
+   26
+  ],
+  "statement": "54. Sobre o processo de conquista da independência das antigas colônias portuguesa e espanhola na América, assinale a alternativa correta.",
+  "statementComplete": true
+ },
+ {
+  "number": 55,
+  "topicId": "fil_moderna_racionalismo_empirismo",
+  "subject": "Filosofia",
+  "chapter": "Descartes e o Método: a Dúvida Hiperbólica",
+  "title": "Penso, logo existo: Descartes",
+  "concept": "Descartes (século XVII) usou a dúvida metódica, até o 'gênio maligno', para buscar uma certeza indubitável: 'Penso, logo existo' (Discurso do método), reformulado como 'Eu sou, eu existo' nas Meditações.",
+  "steps": [
+   "O texto cita o 'gênio maligno', o Discurso do método e as Meditações.",
+   "A primeira certeza é a própria existência de quem pensa.",
+   "Esse é o cogito de René Descartes, fundador do racionalismo moderno.",
+   "Maquiavel é pensador político; Tomás de Aquino, escolástico; Voltaire, iluminista; Kant, crítico posterior.",
+   "Alternativa C."
+  ],
+  "trap": "Marcar Kant (E) por ser racionalista em sentido amplo. As obras citadas (Discurso do método, Meditações) são de Descartes.",
+  "retrieval": [
+   "O que é o argumento do gênio maligno?",
+   "Por que o cogito resiste à dúvida?"
+  ],
+  "transfer": "Exercício autoral: explique por que, para Descartes, os sentidos não são fonte segura de conhecimento.",
+  "criteria": [
+   "Os sentidos às vezes enganam (ilusões, sonhos).",
+   "O que pode enganar uma vez não merece confiança total."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "Nicolau Maquiavel."
+   },
+   {
+    "id": "b",
+    "text": "São Tomás de Aquino."
+   },
+   {
+    "id": "c",
+    "text": "René Descartes."
+   },
+   {
+    "id": "d",
+    "text": "Voltaire."
+   },
+   {
+    "id": "e",
+    "text": "Immanuel Kant."
+   }
+  ],
+  "pages": [
+   26
+  ],
+  "statement": "55. Leia atentamente o texto a seguir:\n\"Neste ponto, o filósofo compreendeu que havia uma crença da qual ele não podia duvidar: a crença na própria existência. Cada um de nós pensa ou diz: 'Sou, existo' – e, enquanto pensamos ou dizemos isso, não podemos estar errados. Quando o filósofo tentou aplicar o teste do gênio maligno a sua crença, percebeu que o gênio só podia levá-lo a acreditar que ele existe se ele, o próprio filósofo, de fato existir – como ele poderia duvidar da própria existência, se é preciso existir para ter dúvida?\nO axioma 'Eu sou, eu existo' constitui a primeira certeza desse filósofo. Em sua obra anterior, Discurso sobre o método, ele a apresentou como 'Penso, logo existo', mas abandonou a frase ao escrever suas Meditações, pois o uso de 'logo' leva a afirmação a ser lida como premissa e conclusão. O filósofo queria que o leitor – o 'eu' que medita – percebesse que, assim que considero o fato de que existo, sei que isso é verdadeiro. Tal verdade é instantaneamente apreendida. A percepção de que existo é uma intuição direta, não a conclusão de um argumento.\" (O livro da Filosofia. São Paulo: Globo, 2011. p. 120. Adaptado)\nO texto desse enunciado exprime uma vertente do pensamento racionalista de um importante filósofo ocidental. Assinale a alternativa correta que apresenta o filósofo racionalista autor das reflexões apresentadas.",
+  "statementComplete": true
+ },
+ {
+  "number": 56,
+  "topicId": "his_moderna_iluminismo",
+  "subject": "História",
+  "chapter": "Revolução Industrial",
+  "title": "Pioneirismo inglês: máquinas, carvão e ferro",
+  "concept": "A Inglaterra foi pioneira por reunir capital acumulado (comércio e colônias), mão de obra liberada pelos cercamentos, mercados, e recursos como carvão e ferro, que alimentaram as máquinas a vapor e permitiram passar da manufatura à maquinofatura.",
+  "steps": [
+   "D: a mecanização fez o sistema fabril superar a manufatura, com carvão e ferro abundantes. Correta.",
+   "A: no século XVIII a Inglaterra já perdia as Treze Colônias (1776); a explicação também ignora fatores internos.",
+   "B: os cercamentos liberaram mão de obra, mas os trabalhadores não influenciaram 'a divisão dos lucros e dos meios de produção'.",
+   "C idealiza condições de trabalho insalubres e jornadas longas.",
+   "E diz que as máquinas substituíram a divisão do trabalho; elas a aprofundaram. Alternativa D."
+  ],
+  "trap": "Aceitar B por citar os cercamentos, que são causa real. O erro está no fim: operários não dividiam lucros nem meios de produção.",
+  "retrieval": [
+   "Por que carvão e ferro foram decisivos?",
+   "O que foram os cercamentos?"
+  ],
+  "transfer": "Exercício autoral: diferencie manufatura de maquinofatura.",
+  "criteria": [
+   "Manufatura: trabalho manual dividido em etapas.",
+   "Maquinofatura: produção por máquinas, com o operário as operando."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "A Inglaterra, importante metrópole do século XVIII, possuía colônias na América do Norte, África e Ásia que favoreceram a exploração de matérias-primas e mão de obra, impulsionando o desenvolvimento de seu setor industrial."
+   },
+   {
+    "id": "b",
+    "text": "A Inglaterra contava com um grande contingente de trabalhadores disponíveis, visto que a lei de cercamentos de terras desapropriou inúmeros camponeses, que passaram a atuar nas fábricas como trabalhadores e influenciaram decisivamente na divisão dos lucros e dos meios de produção, fatores que tornaram a Inglaterra uma grande potência industrial."
+   },
+   {
+    "id": "c",
+    "text": "Caracterizada pela exploração do trabalho assalariado, a revolução industrial oferecia benefícios e estímulos para a população mais pobre (como ambiente salubre, jornadas de trabalho justas e salários que estimulavam a competitividade entre os trabalhadores fabris), e a burguesia industrial retroalimentava o sistema com o consumo interno, fortalecendo-o primeiro na Inglaterra para mais tarde estender suas redes de comércio com os demais países da Europa."
+   },
+   {
+    "id": "d",
+    "text": "A mecanização do sistema de produção foi um fator determinante para que o sistema fabril de produção superasse o sistema de manufaturas, aliado ao fato de que a Inglaterra contava com grandes reservas de carvão mineral e ferro para alimentar e produzir novas máquinas para a produção."
+   },
+   {
+    "id": "e",
+    "text": "A organização da produção manufatureira inglesa foi fundamental para o desenvolvimento da revolução industrial, visto que essa produção de manufaturas passou a contar com máquinas e motores que substituíram a divisão do trabalho e colaboraram para o acúmulo de lucro pelo detentor dos meios de produção."
+   }
+  ],
+  "pages": [
+   27
+  ],
+  "statement": "56. Um dos eventos que mais influenciaram a história da humanidade nos últimos séculos foi a revolução industrial. Esse acontecimento impulsionou a economia, a exploração do trabalho, o domínio de algumas nações sobre vastas regiões do mundo e acentuou a divisão entre os países dominantes e os que eram dominados. Assim, a revolução industrial movimentou não apenas a economia, mas também a sociedade, a produção artística e cultural e a política de toda uma época. Assinale a alternativa que caracteriza corretamente os primeiros momentos da revolução industrial e que tornaram a Inglaterra pioneira no desenvolvimento de indústrias durante o século XVIII.",
+  "statementComplete": true
+ },
+ {
+  "number": 57,
+  "topicId": "his_guerra_fria_contemporaneo",
+  "subject": "História",
+  "chapter": "Guerra Fria",
+  "title": "EUA e Inglaterra como matrizes culturais do pós-guerra",
+  "concept": "Depois de 1945, a cultura de massa (música, cinema, comportamento) irradiou sobretudo dos EUA e da Inglaterra, num processo de globalização cultural que influenciou o mundo ocidental durante a Guerra Fria.",
+  "steps": [
+   "O texto mostra o rock, a cultura jovem e a contracultura nascendo nos EUA e na Inglaterra.",
+   "Essas transformações se espalharam pelo Ocidente após a Segunda Guerra.",
+   "C atribui as mudanças à globalização com EUA e Inglaterra como matrizes culturais: alternativa C.",
+   "A e D dizem que EUA e Inglaterra guiaram a libertação de países que eles mesmos colonizaram ou dominavam.",
+   "B põe EUA e URSS em lados opostos na Segunda Guerra (foram aliados); E diz que a contracultura dirigiu políticas públicas dos países dominantes."
+  ],
+  "trap": "Ler B como correta por falar de Guerra Fria. Na Segunda Guerra Mundial, EUA e URSS estiveram do mesmo lado, contra o Eixo.",
+  "retrieval": [
+   "Quem eram os Aliados na Segunda Guerra?",
+   "Que exemplos o texto dá da influência cultural anglo-americana?"
+  ],
+  "transfer": "Exercício autoral: dê um exemplo de influência cultural dos EUA no Brasil nos anos 1950-60.",
+  "criteria": [
+   "Ex.: rock, jeans, cinema de Hollywood.",
+   "Relaciona à difusão cultural do pós-guerra."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "o século 20 foi marcado pela luta pela liberdade, principalmente em países colonizados pelos Estados Unidos e pela Inglaterra, que buscavam nas raízes africanas e asiáticas um elemento libertador dos enlaces criados com a exploração colonial de séculos anteriores."
+   },
+   {
+    "id": "b",
+    "text": "a Segunda Guerra Mundial, que colocou em lados opostos os Estados Unidos e a antiga União Soviética, fez com que o mundo se dividisse e, durante a Guerra Fria, os valores da liberdade capitalista estadunidense se destacassem no mundo ocidental, especialmente nos chamados países de terceiro mundo."
+   },
+   {
+    "id": "c",
+    "text": "os resultados das transformações culturais e sociais do século 20 nos países ocidentais devem ser creditados à globalização que, após a Segunda Guerra Mundial e durante a Guerra Fria, tiveram como matrizes culturais os Estado Unidos e a Inglaterra, influenciando os países menos desenvolvidos economicamente, difundindo seus valores éticos, científicos, sociais e econômicos."
+   },
+   {
+    "id": "d",
+    "text": "os Estados Unidos e a Inglaterra foram, decisivamente, os pilares que direcionaram a luta dos países de terceiro mundo em busca de sua autonomia, pois, associado ao desenvolvimento econômico, esses países marginais no sistema capitalista tiveram condições de desenvolver sua identidade, fundamentando sua luta em suas raízes étnicas e culturais."
+   },
+   {
+    "id": "e",
+    "text": "os movimentos sociais denominados como contracultura tiveram grande aceitação em países como Estados Unidos e Inglaterra, pois contestavam os sistemas econômico e político vigentes, apresentando alternativas junto aos países menos desenvolvidos e direcionando as políticas públicas dos países dominantes durante a chamada Guerra Fria."
+   }
+  ],
+  "pages": [
+   27,
+   28
+  ],
+  "statement": "57. \"Uma tendência da música do século 20 foi a crescente influência de estilos afro-americanos. Do ragtime do início do século ao jazz dos afro-americanos urbanos, passando pelo blues dos negros pobres das áreas rurais do Sul, os estilos foram assimilados pelos artistas brancos. Nos anos 50, músicos negros e brancos se misturaram no rock and roll, quando Elvis Presley destruiu a ideia de que os cantores deveriam cantar em posição estática; e Little Richard tocava para plateias não segregadas.\nNa Grã-Bretanha, a cultura teen se tornou muito influente nos \"Swinging Sixties\", quando bandas como The Beatles, The Rolling Stones e The Who irromperam no mercado americano e se tornaram mundialmente famosas. A música pop, então, começou a se subdividir em uma série de gêneros, entre eles o punk rock e o hip-hop.\nAlém de ter ensejado o crescimento da chamada cultura jovem, a década de 1960 foi um período de rápidas mudanças sociais. Uma nova onda de feminismo foi complementada com a introdução da pílula anticoncepcional, que proporcionou às mulheres mais liberdade que nunca. Ao mesmo tempo, os jovens do mundo ocidental exploravam modos de vida alternativos, no que foi chamado de contracultura. Os hippies encamparam drogas psicoativas e artes \"étnicas\", sobretudo na joalheria e no vestuário, de países africanos e asiáticos. E, pela primeira vez, o ateísmo e o secularismo passaram a ser lugar-comum no Ocidente. No entanto, apesar da tendência ao secularismo e ao realismo, os best-sellers literários do século 20 foram livros de fantasia: O Senhor dos Anéis, de J.R.R. Tolkien, e Harry Potter e a Pedra Filosofal, de J. K. Rowling.\"\n(CHALTON, Nicola; MACARDLE, Meredith. A história do século 20 para quem tem pressa. Rio de Janeiro: Valentina, 2017. p. 118-119)\nConsiderando o texto apresentado nesse enunciado e seus conhecimentos sobre o desenvolvimento sociocultural do mundo durante o século 20, é correto afirmar que:",
+  "statementComplete": true
+ },
+ {
+  "number": 58,
+  "topicId": "his_republica_liberal_atual",
+  "subject": "História",
+  "chapter": "O Brasil Atual",
+  "title": "A República de 1889 até hoje",
+  "concept": "A República brasileira teve governos militares, populistas, eleições dominadas por oligarquias, várias constituições, lutas pelo voto (feminino, analfabetos, Diretas Já) e impeachments (1992 e 2016).",
+  "steps": [
+   "A lista acontecimentos reais: governos militares, populistas, eleições entre proprietários de terras, constituições sob medida, luta pelo voto e impeachment. Correta.",
+   "B: não houve estagnação, e os militares não governaram ininterruptamente até 1989.",
+   "C: houve eleições indiretas e golpes (1930, 1937, 1964).",
+   "D e E: a Proclamação não convocou eleições diretas imediatas (Deodoro foi eleito indiretamente em 1891).",
+   "Alternativa A."
+  ],
+  "trap": "Achar que a República sempre teve eleição direta (C). Vargas em 1934 e os presidentes militares foram escolhidos indiretamente.",
+  "retrieval": [
+   "Cite dois impeachments da República.",
+   "Como Deodoro chegou à presidência constitucional?"
+  ],
+  "transfer": "Exercício autoral: explique o que foi o movimento Diretas Já.",
+  "criteria": [
+   "Campanha de 1983-84 por eleição direta para presidente.",
+   "A emenda foi derrotada; a eleição de 1985 foi indireta."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "marcado por conflitos internos, o período republicano pode ser lembrado por diversos acontecimentos como: governos militares, governos populistas, eleições entre detentores de terras, promulgação de constituições que serviram a determinados governos, luta pelo direito ao voto e impeachment, por exemplo."
+   },
+   {
+    "id": "b",
+    "text": "foi marcado por uma iminente estagnação econômica e política, resultado de um longo processo de construção da nacionalidade brasileira e da democracia, tendo como maior expoente a emancipação política dos militares que dirigiram o país ininterruptamente até 1989."
+   },
+   {
+    "id": "c",
+    "text": "foi marcado por um intenso exercício da democracia, sendo que em nenhuma oportunidade o processo de escolha do presidente da República foi contestado ou conduzido que não fosse por vias diretas e democráticas."
+   },
+   {
+    "id": "d",
+    "text": "a consolidação da República brasileira ocorreu após intensos conflitos nos quais os militares (grupo político-social que ascendeu com o final vitorioso do Brasil sobre o Paraguai na guerra entre 1864-1870) contestaram e depuseram o imperador Pedro II e convocaram eleições diretas para ocupar o cargo de presidente da República."
+   },
+   {
+    "id": "e",
+    "text": "a deposição do imperador Dom Pedro II ocorreu com o apoio dos latifundiários cafeeiros paulistas e mineiros, que após a queda do monarca convocaram eleições diretas e iniciaram o período chamado de \"política do café com leite\"."
+   }
+  ],
+  "pages": [
+   28
+  ],
+  "statement": "58. Sobre o período da República brasileira, que se inicia em 1889 e segue até o presente, é correto afirmar que:",
+  "statementComplete": true
+ },
+ {
+  "number": 59,
+  "topicId": "soc_estratificacao_desigualdade",
+  "subject": "Sociologia",
+  "chapter": "Desigualdade Racial no Brasil",
+  "title": "20 de novembro: resistência negra",
+  "concept": "O Dia da Consciência Negra (20 de novembro) lembra a morte de Zumbi dos Palmares (1695) e celebra a luta e a resistência dos africanos escravizados e de seus descendentes, historicamente marginalizados na construção da identidade nacional.",
+  "steps": [
+   "O texto denuncia escravidão, desqualificação cultural e políticas de embranquecimento.",
+   "A data marca a resistência negra (Zumbi) e o reconhecimento de um grupo posto à margem: alternativa B.",
+   "A fala em integração pacífica e gradual, contra o texto.",
+   "C inventa uma data de chegada de navios; D fala em integração harmoniosa.",
+   "E atribui ao apartheid sul-africano a exclusão no Brasil colonial (anacronismo)."
+  ],
+  "trap": "Escolher D, que soa conciliador. A data celebra resistência, não uma integração harmoniosa que o texto nega.",
+  "retrieval": [
+   "O que aconteceu em 20 de novembro de 1695?",
+   "O que foi a política de embranquecimento?"
+  ],
+  "transfer": "Exercício autoral: explique o que foi o Quilombo dos Palmares.",
+  "criteria": [
+   "Grande comunidade de escravizados fugidos na Serra da Barriga (AL), século XVII.",
+   "Resistiu por décadas até ser destruída em 1694-95."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "essa data nos permite compreender como foi pacífica e gradual a integração dos grupos de trabalhadores africanos que chegaram ao Brasil a partir de 1500 e que ajudaram a formar a sociedade brasileira."
+   },
+   {
+    "id": "b",
+    "text": "a data de 20 de novembro marca a luta e a resistência dos povos africanos escravizados que foram trazidos para o Brasil para servir como força de trabalho e que, indiscutivelmente, fazem parte de nossa história, mas que durante muitos anos ficaram, oficialmente, à margem do processo de construção da identidade brasileira."
+   },
+   {
+    "id": "c",
+    "text": "comemora-se a data de chegada dos primeiros comboios mercantis lusos à América, trazendo trabalhadores africanos escravizados, para sua inserção no sistema de exploração colonial português."
+   },
+   {
+    "id": "d",
+    "text": "o dia 20 de novembro ficou marcado como marco pela integração das culturas africana e portuguesa, originando a cultura brasileira. Esses elementos, inicialmente diferentes, foram essenciais para as trocas culturais e a fundação da sociedade brasileira."
+   },
+   {
+    "id": "e",
+    "text": "influenciada pela política do Apartheid sul-africano, a sociedade brasileira passou os séculos iniciais após seu surgimento excluindo e segregando as minorias étnicas. Após tentativas frustradas, o governo republicano passou a desenvolver projetos de integração dos afrodescendentes ao mercado de trabalho, sendo a data de 20 de novembro um marco comemorativo desse projeto de integração."
+   }
+  ],
+  "pages": [
+   28,
+   29
+  ],
+  "statement": "59. Leia atentamente o texto a seguir.\n\"Vamos refletir: no Brasil, africanos, indígenas e seus descendentes passaram três séculos e meio tendo sua força de trabalho escravizada e, apesar de serem os geradores de riquezas (financeiras e culturais), representavam uma ameaça à estabilidade política e econômica dos grupos abastados. Isso sem falar na desqualificação de suas compreensões de mundo (culturas, religiões e expressões artísticas). Esses mesmos indígenas, africanos e seus descendentes foram tratados, pelas pseudociências do século XIX, como a origem do mal e do fraco desenvolvimento do Brasil. Em contrapartida, o eurocentrismo e o ideal de embranquecimento da população fizeram com que o governo desenvolvesse políticas de imigração que incentivaram a vinda de grupos europeus. Num primeiro momento, italianos, alemães, portugueses, poloneses etc. receberam tratamento completamente diferente daquele recebido pelas pessoas que vieram por força da escravidão. E também pelos que já estavam aqui e foram dizimados em nome da 'civilização'\". (RODRIGUES, Rosiane. \"Nós\" do Brasil: estudos das relações étnico-raciais. São Paulo: Moderna, 2012. p. 96-97)\nAo associar o texto desse enunciado com a data de 20 de novembro, dia nacionalmente rememorado como o Dia da Consciência Negra, é correto afirmar que:",
+  "statementComplete": true
+ },
+ {
+  "number": 60,
+  "topicId": "soc_globalizacao",
+  "subject": "Sociologia",
+  "chapter": "A Sociedade da Informação",
+  "title": "Eleição de 2018 e redes sociais",
+  "concept": "Na eleição presidencial de 2018, as redes sociais e aplicativos de mensagem tiveram papel decisivo na difusão de propostas e na disputa contra a desinformação (fake news) — marca da sociedade da informação.",
+  "steps": [
+   "A novidade de 2018 foi o peso da internet e das redes sociais na campanha.",
+   "Elas difundiram ideias e foram palco do combate às fake news: alternativa C.",
+   "A (grandes comícios) e B (longos debates como forma decisiva) não foram a marca da eleição.",
+   "D inventa alianças entre grandes partidos de esquerda e direita.",
+   "E atribui a eleição à interferência de grupos internacionais, sem base no enunciado."
+  ],
+  "trap": "Marcar B, pois houve debates. O traço novo e transformador foi a campanha digital, não os debates.",
+  "retrieval": [
+   "Que papel as redes sociais tiveram em 2018?",
+   "O que são fake news?"
+  ],
+  "transfer": "Exercício autoral: proponha duas atitudes para checar uma notícia antes de compartilhá-la.",
+  "criteria": [
+   "Ex.: conferir a fonte e procurar a notícia em veículos confiáveis.",
+   "Verificar data e checar em agências de checagem."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "A retomada dos grandes comícios públicos com os candidatos e a mobilização de multidões para a divulgação das campanhas de governo, aos moldes de governos populistas."
+   },
+   {
+    "id": "b",
+    "text": "A transmissão de longos debates entre candidatos, via rádio e internet, como forma viável para o eleitor decidir seu voto, além de exercitar a democracia e apresentar as propostas dos candidatos concorrentes."
+   },
+   {
+    "id": "c",
+    "text": "A utilização da internet como plataforma de divulgação de ideias no formato mais inovador de mídias, sendo que as redes sociais tiveram importante e decisivo destaque na exposição de ideias e defesas contra as chamadas fake news."
+   },
+   {
+    "id": "d",
+    "text": "As associações entre os grandes partidos de esquerda e os grandes partidos de direita, que formaram blocos políticos nunca antes vistos e que dividiram o Brasil entre as ideias que se posicionaram antagonicamente."
+   },
+   {
+    "id": "e",
+    "text": "A interferência de grandes grupos econômicos internacionais que, com a polarização política, encontraram ambiente favorável à disseminação de ideias e conceitos de governança já testados em países em desenvolvimento, como Índia e África do Sul."
+   }
+  ],
+  "pages": [
+   29
+  ],
+  "statement": "60. O pleito eleitoral para a presidência do Brasil de 2018 foi marcado pela polarização entre partidos de direita e esquerda, fato que em raros momentos da história democrática brasileira foi verificado. Os acontecimentos dessa campanha política foram marcados por situações novas e que acarretam mudanças na sociedade do presente. Assinale a alternativa que caracterizou as últimas eleições presidenciais do Brasil e que demonstra uma transformação da sociedade.",
+  "statementComplete": true
+ }
+]
