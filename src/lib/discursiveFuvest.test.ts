@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import { fuvest2026Discursive, FUVEST_2026_DIREITO_IDS } from '../data/discursiveFuvest2026.ts';
 import { fuvest2025Discursive, FUVEST_2025_DIREITO_IDS } from '../data/discursiveFuvest2025.ts';
 import { fuvest2024Discursive, FUVEST_2024_DIREITO_IDS } from '../data/discursiveFuvest2024.ts';
+import { fuvest2023Discursive, FUVEST_2023_DIREITO_IDS } from '../data/discursiveFuvest2023.ts';
 import { discursiveQuestions } from '../data/discursiveQuestions.ts';
 import { fuvestExpectedChecks } from '../data/fuvestExpectedChecks.ts';
 import { discursiveMaxScore } from './discursiveScale.ts';
@@ -11,6 +12,7 @@ const cadernos = [
   [2026, FUVEST_2026_DIREITO_IDS, fuvest2026Discursive],
   [2025, FUVEST_2025_DIREITO_IDS, fuvest2025Discursive],
   [2024, FUVEST_2024_DIREITO_IDS, fuvest2024Discursive],
+  [2023, FUVEST_2023_DIREITO_IDS, fuvest2023Discursive],
 ] as const;
 
 for (const [ano, FUVEST_2026_DIREITO_IDS, fuvest2026Discursive] of cadernos)

@@ -10,6 +10,110 @@
 // não publica a divisão interna.
 
 export const fuvestExpectedChecks: Record<string, string[][]> = {
+  // 2023 — 1º dia, Português
+  disc_fuvest_2023_p01: [
+    ['Raízes profundas (formadas no passado) sustentam a árvore no futuro.', 'Texto e imagem convergem no apelo a preservar.'],
+    ['"Suas" se refere às raízes da árvore e às do leitor.', 'Preservar a natureza é preservar o ser humano.'],
+  ],
+  disc_fuvest_2023_p02: [
+    ['O artista designa o que é arte e precisa convencer os outros.', 'A ironia: o "gênio" depende de um trabalho contínuo, como um ofício.'],
+    ['"Não apenas... mas também".', 'Adição de dois requisitos (autoconfiança e convicção dos outros).'],
+  ],
+  disc_fuvest_2023_p03: [
+    ['Metáfora do depósito: o professor deposita o saber no aluno.', 'Crítica à educação transmissiva e autoritária.'],
+    ['Repetição (anáfora) que nega as práticas do educador bancário.', 'Ênfase na superação dessas práticas.'],
+  ],
+  disc_fuvest_2023_p04: [
+    ['Espera-se um gráfico; a charge mostra pessoas (rico no dinheiro, pobre no papelão).', 'A desigualdade apresentada como concreta, não como número.'],
+    ['"Frágil" no papelão passa a designar o homem pobre.', 'Contraste com o cuidado/proteção do texto 2.'],
+  ],
+  disc_fuvest_2023_p05: [
+    ['Dois versos transcritos que indicam possibilidade de mudança.'],
+    ['Duas antíteses identificadas (sadias × adoecem, feliz × dor, querer × sentir...).', 'Explicação: as oposições apontam para a transformação possível.'],
+  ],
+  disc_fuvest_2023_p06: [
+    ['"Jogo de dominó": encadeamento entre biografado, autor, instituição e nação.'],
+    ['Os dois são adjuntos adverbiais de tempo.', 'Vírgulas por estarem intercalados/deslocados.'],
+  ],
+  disc_fuvest_2023_p07: [
+    ['Clemência / bondade divina.', 'Justificativa com o texto (mais pecado, mais empenho em perdoar; um só gemido basta).'],
+    ['Premissas: a ovelha recuperada deu glória a Deus; o eu lírico é a ovelha desgarrada.', 'Conclusão: Deus deve perdoá-lo para não perder a glória.'],
+  ],
+  disc_fuvest_2023_p08: [
+    ['Ambição (ouro, derrama), injustiça (julgamento e execução exemplar), covardia (medo das testemunhas).'],
+    ['A voz projeta as consequências da violência sobre as gerações seguintes.', 'Recusa da barbárie, ponto de vista dos justos.'],
+  ],
+  disc_fuvest_2023_p09: [
+    ['Verbo e adjetivo de utilidade/trabalho (servia, útil), não de valor moral.'],
+    ['Frase sobre não enxergar ("Não estava vendo").', 'Final: diagnóstico de miopia e os óculos que revelam o mundo.'],
+  ],
+  disc_fuvest_2023_p10: [
+    ['Sim: Drummond resiste ao nacionalismo de Mário.', 'O título de Gonçalves Dias soaria irônico; "Alguma poesia" marca a reserva.'],
+    ['Gonçalves Dias: saudade romântica e idealização da pátria.', 'Drummond: ironia, a pátria lembrada vagamente, paródia.'],
+  ],
+  // 2023 — 2º dia, Geografia
+  disc_fuvest_2023_g01: [
+    ['Uma fonte (pneus, roupas sintéticas, embalagens, cosméticos, redes de pesca).'],
+    ['Ambientes aquáticos (rios, oceanos, praias, fundo marinho).', 'Explicação: descarte, transporte pela água e fragmentação sem decomposição.'],
+    ['Duas estratégias da população (reduzir, reutilizar/reciclar, trocar materiais, fibras naturais).'],
+  ],
+  disc_fuvest_2023_g02: [
+    ['Acesso regular a alimentos suficientes e de qualidade, sem comprometer outras necessidades.'],
+    ['Duas medidas explicadas (renda, agricultura familiar, merenda, cesta básica, emprego).'],
+    ['Alta até 2013 e queda depois, com dados.', 'Uma causa (crise e desemprego, corte de programas, inflação, pandemia).'],
+  ],
+  disc_fuvest_2023_g03: [
+    ['Monções.'],
+    ['Outra causa explicada (degelo do Himalaia, chuvas extremas pelo aquecimento, ocupação das várzeas).'],
+    ['Planície fluvial plana com meandros, área naturalmente inundável.'],
+  ],
+  disc_fuvest_2023_g04: [
+    ['Grandes Navegações / mercantilismo (século XVI).'],
+    ['Exagero das áreas nas altas latitudes.', 'Explicação: projeção cilíndrica conforme.'],
+    ['Outra projeção (Peters, Robinson, cônica, azimutal) com sua distorção.'],
+  ],
+  // 2023 — 2º dia, História
+  disc_fuvest_2023_h01: [
+    ['Uruguai como Província Cisplatina do Brasil.', 'Os 33 orientais iniciam a luta (Guerra da Cisplatina) pela independência.'],
+    ['Um elemento de pompa em Pedro Américo.', 'Um de despojamento em Blanes.'],
+    ['Pedro Américo: hierarquia, monarquia.', 'Blanes: horizontalidade, república.'],
+  ],
+  disc_fuvest_2023_h02: [
+    ['Um tema (exploração operária, luta de classes, consciência de classe).'],
+    ['Dois elementos (tomada de consciência, organização, sindicatos, socialismo, greves).'],
+    ['Duas razões (promessa de igualdade não cumprida, contradição liberal, precedente de revolta).'],
+  ],
+  disc_fuvest_2023_h03: [
+    ['O rei em plano superior, reverenciado.'],
+    ['Dois símbolos (coroa, cetro, trono, castelo).'],
+    ['Europeus em posição de deferência.', 'Relação de negociação/entendimento (aperto de mão).'],
+  ],
+  disc_fuvest_2023_h04: [
+    ['Um artista ou canção tropicalista.'],
+    ['Duas características (mistura pop e brasileiro, antropofagia, alegoria, guitarra, performance).'],
+    ['Diferença em relação à canção de protesto.', 'Diferença em relação à Jovem Guarda.'],
+  ],
+  // 2023 — 2º dia, Matemática
+  disc_fuvest_2023_m01: [
+    ['f_A(x) = 4x + 30.'],
+    ['Comparação nos dois trechos de B.', '15 < x < 45.'],
+    ['Equação nos dois casos.', 'B com 10 kg (A 190) ou B com 50 kg (A 150).'],
+  ],
+  disc_fuvest_2023_m02: [
+    ['a = 1, b = 0, c = 0.'],
+    ['Área = (4 + c)^(3/2)/2.', 'c = 12.'],
+    ['Raiz de f em [−1, 1] por f(−1) ≥ 0 ou f(1) ≥ 0.', 'b ≤ −5 ou b ≥ 5.'],
+  ],
+  disc_fuvest_2023_m03: [
+    ['4⁴ = 256.'],
+    ['Casos por número de pares trocados: 1 + 15 + 45 + 15.', '76.'],
+    ['265 sem ponto fixo de 720.', '455/720 = 91/144.'],
+  ],
+  disc_fuvest_2023_m04: [
+    ['P = (8, 0) por cos 60°.', 'Raio de C = 6.'],
+    ['rₙ + rₙ₊₁ = 2rₙ − 2rₙ₊₁.', 'Razão 1/3.'],
+    ['Soma das áreas em PG: 18π.', 'Área sombreada 18π.'],
+  ],
   // 2024 — 1º dia, Português
   disc_fuvest_2024_p01: [
     ['Incômodo e ironia com o anglicismo ("rooftop") no Museu da Língua Portuguesa.', 'Defesa do português como língua oficial e patrimônio.'],
@@ -81,7 +185,7 @@ export const fuvestExpectedChecks: Record<string, string[][]> = {
   disc_fuvest_2024_h02: [
     ['Atônito, passivo, sem participar.'],
     ['Proclamação feita por militares.', 'Povo como espectador, sem participação.'],
-    ['Um evento caracterizado (Canudos, Contestado, Revolta da Vacina, da Armada, da Chibata).'],
+    ['Um evento de 1889–1909 caracterizado (Canudos, Revolta da Vacina, Revolta da Armada).'],
   ],
   disc_fuvest_2024_h03: [
     ['Pompeia: catástrofe natural (vulcão).', 'Hiroshima: ação de guerra deliberada.'],
@@ -100,7 +204,7 @@ export const fuvestExpectedChecks: Record<string, string[][]> = {
     ['Cada lado do topo vale 35.', 'x = 5/4, y = 35/12, z = 7/4, w = 7/6.'],
   ],
   disc_fuvest_2024_m02: [
-    ['Aponta que as preferências somam 110% (impossível) ou normaliza os dados.', 'Probabilidade total coerente (≈ 0,209 normalizado).'],
+    ['Aponta, com justificativa, que as preferências somam 110% (questão impossível) — ou normaliza os dados e calcula (≈ 0,209).'],
     ['Condiciona aos pares de preferências distintas.', '≈ 0,629.'],
     ['Teorema de Bayes: 0,9·B dividido pela probabilidade de ser atendido.', '≈ 0,310.'],
   ],

@@ -79,7 +79,10 @@ UFMS, transcritas e conferidas uma a uma.
    - 2024: as 22 discursivas (`discursiveFuvest2024.ts`). M02 tem dado
      impossível na própria prova (preferências somam 110%); o enunciado diz
      isso e a resposta mostra as duas saídas que a banca aceitou.
-   - Faltam: discursivas de 2023 e a teoria (`examTheory`).
+   - 2023: as 22 discursivas (`discursiveFuvest2023.ts`). O caderno de
+     abordagens esperadas desse ano traz as respostas como imagem; foram
+     lidas por OCR e conferidas à vista.
+   - Falta: a teoria (`examTheory`).
 7. **Direito nas outras bancas**: carreira de Direito da Fuvest (recorte da 2ª
    fase), Unesp Franca e pesos do ENEM/SISU. Revisar textos de tela que ainda
    dizem "Medicina" quando o perfil é Direito, a começar pelo recorte
