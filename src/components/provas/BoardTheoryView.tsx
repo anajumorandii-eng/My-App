@@ -55,13 +55,13 @@ export function BoardTheoryView({ boardName, questionBoard, priorities, theory }
     <div className="space-y-4">
       <Panel className="p-5 space-y-2">
         <h2 className="text-lg font-semibold">Teoria no recorte da {boardName}</h2>
-        <p className="text-sm">Cada item traz como o assunto caiu nas provas reais, o mecanismo explicado, as fórmulas, onde se aplica, como atacar a questão, exemplos resolvidos e as armadilhas. Em Biologia, Química e Física há também uma discursiva com resposta-modelo e o que a correção confere. Os exemplos têm números próprios, para não entregar as questões do simulado.</p>
+        <p className="text-sm">Cada item traz como o assunto caiu nas provas reais, o mecanismo explicado, as fórmulas, onde se aplica, como atacar a questão, exemplos resolvidos e as armadilhas. Nas discursivas, cada tema traz também uma questão de treino com resposta-modelo e o que a correção confere. Os exemplos têm números próprios, para não entregar as questões do simulado.</p>
       </Panel>
 
       {[chapters.length > 0, hasDiscursive, essays.length > 0].filter(Boolean).length > 1 && (
         <div role="tablist" aria-label="Parte da prova" className="flex flex-wrap gap-2">
           {chapters.length > 0 && <Button role="tab" aria-selected={part === 'objetiva'} size="sm" variant={part === 'objetiva' ? 'primary' : 'secondary'} onClick={() => setPart('objetiva')}>Objetiva: o que mais cai ({chapters.length})</Button>}
-          {hasDiscursive && <Button role="tab" aria-selected={part === 'discursivas'} size="sm" variant={part === 'discursivas' ? 'primary' : 'secondary'} onClick={() => setPart('discursivas')}>Discursivas do 2º dia ({theory.discursive.length})</Button>}
+          {hasDiscursive && <Button role="tab" aria-selected={part === 'discursivas'} size="sm" variant={part === 'discursivas' ? 'primary' : 'secondary'} onClick={() => setPart('discursivas')}>Discursivas da 2ª fase ({theory.discursive.length})</Button>}
           {essays.length > 0 && <Button role="tab" aria-selected={part === 'redacao'} size="sm" variant={part === 'redacao' ? 'primary' : 'secondary'} onClick={() => setPart('redacao')}>Redação ({essays.length} temas reais)</Button>}
         </div>
       )}

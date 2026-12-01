@@ -82,7 +82,10 @@ UFMS, transcritas e conferidas uma a uma.
    - 2023: as 22 discursivas (`discursiveFuvest2023.ts`). O caderno de
      abordagens esperadas desse ano traz as respostas como imagem; foram
      lidas por OCR e conferidas à vista.
-   - Falta: a teoria (`examTheory`).
+   - Teoria (`examTheory/fuvest`): 11 temas das discursivas (Português,
+     Geografia, História, Matemática), com os tipos de cobrança citando as
+     88 questões. A objetiva da 1ª fase ainda não tem teoria por capítulo,
+     e as redações-modelo da Fuvest (gêneros variados) ficam para depois.
 7. **Direito nas outras bancas**: carreira de Direito da Fuvest (recorte da 2ª
    fase), Unesp Franca e pesos do ENEM/SISU. Revisar textos de tela que ainda
    dizem "Medicina" quando o perfil é Direito, a começar pelo recorte
