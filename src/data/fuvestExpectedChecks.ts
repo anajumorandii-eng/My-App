@@ -70,7 +70,7 @@ export const fuvestExpectedChecks: Record<string, string[][]> = {
   disc_fuvest_2026_g04: [
     ['Aumento da demanda por tecnologia digital (nuvem, criptomoedas, inteligência artificial).'],
     ['Dois impactos ambientais (emissões, consumo de água, mineração, lixo eletrônico, pressão por geração de energia).'],
-    ['Duas medidas explicadas (resfriamento eficiente, hardware e software eficientes, fontes renováveis, equipamentos duráveis e recicláveis).'],
+    ['Duas medidas que reduzem o consumo de energia (resfriamento eficiente, hardware e software eficientes, servidores ociosos desligados).', 'Cada uma explicada pelo efeito sobre a demanda, não sobre a fonte ou o lixo.'],
   ],
   // 2026 — 2º dia, História
   disc_fuvest_2026_h01: [

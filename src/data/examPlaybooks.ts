@@ -464,7 +464,192 @@ const ufms: ExamPlaybook = {
   ],
 };
 
-export const examPlaybooks: ExamPlaybook[] = [famerp, ufms];
+// Fuvest: escrita para a 2ª fase, a partir do Guia de Provas 2027 (regras,
+// critérios da redação, nota final), do Guia de Carreiras 2027 (Direito faz
+// G-H-M; Medicina, B-F-Q) e dos cadernos de 2023 a 2026. As contagens de
+// "como cobra" são do recorte de Direito: as 10 de Português e as quatro
+// primeiras de Geografia, História e Matemática de cada ano.
+const fuvest: ExamPlaybook = {
+  board: 'Fuvest',
+  thesis: 'A 2ª fase vale dois terços da nota final e é toda discursiva: 22 questões de 0 a 5 e uma redação. Quem chega a ela já passou do corte; a vaga se decide em escrever a resposta que a banca procura, item por item, nas disciplinas da carreira.',
+  structure: [
+    '1ª fase (01/11/2026): 80 objetivas de Conhecimentos Gerais, 1 ponto cada. Passa quem fica até 4 vezes o número de vagas da carreira e acerta pelo menos 24 (30%).',
+    '2ª fase, 1º dia (06/12/2026, até 4 h): 10 discursivas de Português — interpretação, gramática e literatura da lista obrigatória — valendo 50 pontos, e a redação, valendo outros 50.',
+    '2ª fase, 2º dia (07/12/2026, até 4 h): 12 discursivas das disciplinas da carreira, valendo 100 pontos. Direito: Geografia, História e Matemática, 4 de cada. Medicina: Biologia, Física e Química, 4 de cada.',
+    'Cada questão vale de 0 a 5; o total de cada dia é convertido para 100. Nota final = (F1 + D1 + D2) / 3, com as três notas na base 100: os dois dias da 2ª fase são dois terços da nota.',
+    'Elimina: nota zero na redação ou errar todas as questões de um dos dias. Questão com cálculo precisa da resolução na folha; só o resultado não basta.',
+  ],
+  examDays: [
+    {
+      label: '1º dia — 10 de Português e a redação, em até 4 horas',
+      plan: [
+        { title: 'Redação com tempo reservado', text: 'A redação vale tanto quanto as 10 questões juntas (50 pontos cada bloco). Reserve 1h30 para ela, contando escolha da proposta, planejamento e passagem a limpo, e não deixe que as questões comam esse tempo.' },
+        { title: 'Marque a proposta escolhida', text: 'A folha pede que você indique qual das propostas fez. Sem a marcação, a redação vale zero — e zero na redação elimina. Faça isso antes de escrever a primeira linha.' },
+        { title: 'Cerca de 12 minutos por questão', text: 'As 10 questões de Português têm dois itens curtos cada. Responda em 3 a 6 linhas por item, com o trecho do texto que sustenta a resposta.' },
+        { title: 'Literatura pelas obras da lista', text: 'Metade das questões costuma partir de uma obra da lista obrigatória, às vezes comparada com outro texto. Quem leu responde pelo enredo e pelos personagens; quem não leu, só pelo trecho, e perde o item que pede a obra inteira.' },
+        { title: 'Folha definitiva sem rasura', text: 'A folha da redação não é trocada se rasurar. Rascunho primeiro, passagem a limpo com caneta azul ou preta, e conferência das linhas antes de entregar.' },
+      ],
+    },
+    {
+      label: '2º dia — 12 discursivas da carreira, em até 4 horas',
+      plan: [
+        { title: '20 minutos por questão', text: 'São 12 questões de três itens em 240 minutos. Se uma passar de 25 minutos, escreva o que tem em cada item e siga: item em branco é ponto entregue, e a nota vai de 0 a 5.' },
+        { title: 'Comece pela disciplina mais segura', text: 'As quatro questões de cada disciplina vêm juntas. Começar pela que você domina dá ritmo e garante pontos antes de enfrentar a mais difícil.' },
+        { title: 'Leia o material antes dos itens', text: 'Quase toda questão traz texto, mapa, gráfico, imagem ou tabela. O item (a) costuma pedir leitura direta do material; (b) e (c) pedem o conhecimento que explica o que ele mostra.' },
+        { title: 'Conta inteira na folha', text: 'Em Matemática a resolução é obrigatória. Escreva a equação, a substituição e o resultado, e responda à pergunta com a unidade ou a frase final.' },
+        { title: 'Última volta nos verbos', text: 'Nos 15 minutos finais, confira se "cite dois", "explique" e "justifique" foram atendidos: dois exemplos quando pede dois, um porquê quando pede justificar.' },
+      ],
+    },
+  ],
+  courseFocus: [
+    {
+      course: 'direito',
+      title: 'Direito: Português, redação e G-H-M',
+      points: [
+        'O 2º dia de Direito tem Geografia, História e Matemática, 4 questões de cada (G01–G04, H01–H04, M01–M04). Biologia, Física e Química não aparecem na 2ª fase da carreira.',
+        'Matemática vale tanto quanto História ou Geografia: um terço do 2º dia. Probabilidade caiu nos quatro anos; porcentagem e juros, funções e geometria com trigonometria se revezam. Treine resolução escrita, não só o resultado.',
+        'Em Geografia e História a resposta é texto curto com conceito e exemplo. A banca pede "cite", "explique", "relacione": um exemplo concreto (lugar, data, lei, processo) separa a resposta completa da genérica.',
+        'O 1º dia pesa para todas as carreiras, mas em Direito leitura e argumentação são a própria profissão: as 10 de Português e a redação são metade da 2ª fase.',
+      ],
+    },
+    {
+      course: 'medicina',
+      title: 'Medicina: Português, redação e B-F-Q',
+      points: [
+        'O 2º dia de Medicina tem Biologia, Física e Química, 4 questões de cada. Os protocolos de resolução da Fuvest e as discursivas de Biologia, Física e Química do banco cobrem esse dia.',
+        'O 1º dia é o mesmo de Direito: 10 de Português, com literatura da lista, e a redação. Ele vale um terço da nota final, tanto quanto o dia das ciências.',
+        'Física e Química pedem a conta inteira na folha; Biologia, o mecanismo com o termo técnico.',
+      ],
+    },
+  ],
+  subjects: [
+    {
+      subject: 'Português',
+      howItCharges: [
+        'Literatura da lista obrigatória em cerca de metade das 10 questões, quase sempre com um trecho da obra comparado a outro texto, imagem ou crítica: em 2026, Nebulosas com Carl Sagan, Canção para ninar menino grande com As meninas, Memórias de Martha com Antonio Candido, Opúsculo humanitário com duas imagens de escola.',
+        'Texto multimodal todo ano — charge, tirinha, anúncio, fotografia —, com um item sobre a relação entre imagem e palavra e outro sobre o recurso de linguagem (metáfora, metonímia, hipérbole, ironia, ambiguidade).',
+        'Gramática a serviço do sentido: formação de palavras (neologismos, sufixos, "necropolítica", "fluviante"), reescrita mantendo o sentido ou a correlação verbal, valor de conectivos (adversativo, concessivo), função sintática.',
+        'A lista do ciclo 2027 tem 9 obras, todas de autoras: Opúsculo humanitário, Nebulosas, Memórias de Martha, Caminho de pedras, A paixão segundo G. H., Geografia (Sophia de Mello Breyner), Balada de amor ao vento, Canção para ninar menino grande e A visão das plantas.',
+      ],
+      method: [
+        { title: 'Comando antes do texto', text: 'Leia os dois itens antes do texto. Eles dizem o que procurar: um recurso, uma comparação, uma transformação gramatical.' },
+        { title: 'Resposta com prova', text: 'Toda afirmação sobre o texto vem com o trecho que a sustenta, entre aspas. A banca pede "justifique com fragmentos" com frequência, e mesmo quando não pede o trecho mostra que a leitura não é chute.' },
+        { title: 'Obra inteira, não só o trecho', text: 'Quando o item cita a obra ("na antologia", "no romance"), a resposta precisa de algo de fora do trecho: o destino do personagem, outro poema, o contexto. É o que diferencia quem leu.' },
+        { title: 'Gramática: nomeie e explique o efeito', text: 'Diga o nome do processo (derivação sufixal, inversão, concessão) e o efeito de sentido que ele produz ali. Só o nome vale metade.' },
+      ],
+      traps: [
+        { trap: 'Parafrasear o trecho em vez de interpretar.', fix: 'Repetir o texto com outras palavras não responde "explique". Diga o que o trecho significa e por quê.' },
+        { trap: 'Responder um item só quando ele pede dois elementos.', fix: '"Indique dois", "aponte uma semelhança e uma diferença": conte os elementos pedidos e entregue todos.' },
+        { trap: 'Tratar a obra da lista pelo resumo da internet.', fix: 'As questões comparam trechos e pedem detalhes do enredo. Releia as obras curtas e as cenas centrais das longas.' },
+        { trap: 'Reescrita que muda o sentido.', fix: 'Na transformação gramatical, confira tempo, modo e relação lógica da frase original antes de entregar.' },
+      ],
+      discursive: {
+        recurring: ['Obras da lista comparadas a outro texto', 'Charge, tirinha e anúncio', 'Formação de palavras e neologismos', 'Figuras de linguagem com efeito', 'Reescrita mantendo o sentido', 'Variação e registro da língua'],
+        checklist: ['Usei trecho do texto como prova?', 'Disse o efeito de sentido, não só o nome do recurso?', 'Entreguei todos os elementos pedidos?', 'Trouxe algo da obra inteira quando o item pede?'],
+      },
+    },
+    {
+      subject: 'Geografia',
+      howItCharges: [
+        'Ambiente e clima em três dos quatro anos: microplásticos e a enchente das monções no Paquistão (2023), Antropoceno (2024), elevação do mar em Tuvalu e manguezais (2026).',
+        'Geopolítica e recursos: BRICS (2024), minerais da República Democrática do Congo e o acordo China–Irã (2025), a energia consumida pelos centros de dados (2026).',
+        'Brasil pelo território e pela população: segurança alimentar (2023), comunidade tradicional e crescimento da população (2024), Calçada do Lorena na Serra do Mar e a rodovia Rio–Santos sobre terras quilombolas (2025), saneamento em São Paulo (2026).',
+        'Leitura de material: toda questão traz mapa, gráfico, imagem de satélite ou tabela, e um dos itens pede para ler o que ele mostra (projeção de Mercator em 2023, mapa de quilombos em 2025, estações de esgoto em 2026).',
+        'Os itens seguem a escada "conceitue ou identifique", "cite duas causas ou consequências", "explique uma medida": a última quase sempre pede uma ação de mitigação.',
+      ],
+      method: [
+        { title: 'Conceito em uma frase', text: 'Quando o item pede "conceitue", dê a definição técnica curta (segurança alimentar, BRICS, taxa geométrica de crescimento) antes de exemplificar.' },
+        { title: 'Leia o material com números', text: 'Cite o dado do gráfico ou o padrão do mapa na resposta ("três estações acima de 900 mil habitantes, todas na capital"). Mostra que a leitura foi feita.' },
+        { title: 'Causa, processo, consequência', text: 'Explicar é ligar o fato ao processo que o produz e ao efeito que ele tem. Uma palavra solta ("aquecimento global") não explica.' },
+        { title: 'Medida com agente', text: 'Ao propor mitigação, diga quem faz o quê: governo, população, acordo internacional. Medida sem agente fica genérica.' },
+      ],
+      traps: [
+        { trap: 'Responder "cite dois" com um exemplo e um sinônimo dele.', fix: 'Os dois precisam ser distintos: perda de moradia e salinização da água, não "inundação" e "alagamento".' },
+        { trap: 'Explicar fenômeno climático sem o mecanismo atmosférico.', fix: 'Diga o sistema (monção, ZCIT, massa de ar) e o que ele faz, não só "choveu muito".' },
+        { trap: 'Mercator como projeção "errada".', fix: 'Ela preserva ângulos (conforme), útil à navegação, e distorce áreas nas altas latitudes. A resposta pede a distorção, não um julgamento.' },
+      ],
+      discursive: {
+        recurring: ['Mudanças climáticas e eventos extremos', 'Geopolítica de energia e minérios', 'Leitura de mapa, gráfico e satélite', 'Território e povos tradicionais no Brasil', 'População e saneamento', 'Mitigação e políticas ambientais'],
+        checklist: ['Usei o dado do material?', 'Expliquei o processo, não só o nome?', 'Os dois exemplos são diferentes?', 'A medida diz quem faz?'],
+      },
+    },
+    {
+      subject: 'História',
+      howItCharges: [
+        'Fonte primária em toda questão — excerto, canção, pintura, propaganda, fotografia —, e o item (a) pede para identificar o que a fonte mostra: a tela de Blanes sobre Brasil e Uruguai e o reino do Congo retratado à europeia (2023), as pinturas de Eckhout (2025), a crônica de Machado sobre o censo (2026).',
+        'Brasil em todo ano: Tropicália (2023), proclamação da República e os "bestializados" (2024), Eckhout no Brasil holandês (2025), analfabetismo e voto no Império (2026).',
+        'Mundo contemporâneo e África: Hiroshima e o pan-africanismo (2024), propaganda racial na África do Sul (2025), Tiananmen (2026). África aparece em três dos quatro anos.',
+        'Medieval e moderna quase todo ano: operários e a Revolução Francesa (2023), as funções de um palácio (2024), mulheres perseguidas como hereges (2025), expansão marítima e universidades medievais (2026).',
+      ],
+      method: [
+        { title: 'Situe a fonte', text: 'Comece por quem produziu, quando e para quem. A data do documento é metade da interpretação.' },
+        { title: 'Conceito com nome próprio', text: 'Ao explicar, use o nome do processo e um exemplo datado: "voto censitário", "Lei Saraiva (1881)", "Longa Marcha".' },
+        { title: '"Relacione" pede ponte explícita', text: 'Diga como A leva a B ou como A expressa B. Pôr os dois na mesma frase não relaciona.' },
+        { title: 'Questione a afirmação do texto', text: 'Itens como "analise a afirmação" esperam relativização: o que ela mostra e o que ela esconde, com base no próprio excerto.' },
+      ],
+      traps: [
+        { trap: 'Anacronismo: julgar a fonte com conceitos de hoje.', fix: 'Explique a fonte no seu tempo e só então, se o item pedir, compare com o presente.' },
+        { trap: 'Resposta de manual que ignora a fonte.', fix: 'A banca quer o diálogo com o documento: cite o termo ou o detalhe da imagem que sustenta o que você diz.' },
+        { trap: 'Confundir voto censitário com exigência de alfabetização.', fix: 'O censo (renda) vem da Constituição de 1824; a alfabetização entra com a Lei Saraiva, em 1881, e fica na República até 1988.' },
+      ],
+      discursive: {
+        recurring: ['Fonte primária e iconografia', 'Brasil Colônia, Império e Primeira República', 'África e descolonização', 'Mundo contemporâneo', 'Cultura e música brasileira', 'Idade Média e Moderna pela mentalidade e pelo saber'],
+        checklist: ['Situei a fonte no tempo?', 'Usei conceito com nome e data?', 'Citei o detalhe do documento?', 'Fiz a ponte quando o item pede relacionar?'],
+      },
+    },
+    {
+      subject: 'Matemática',
+      howItCharges: [
+        'Probabilidade nos quatro anos, muitas vezes condicional: funções com ponto fixo (2023), preferência atendida por kit (2024), risco relativo de doença (2025), letras de ARARA (2026).',
+        'Funções e geometria analítica: tarifa afim e parábola (2023), reta e parábola, altura mínima de uma corda (2024). Sistemas lineares em 2025 e 2026; matemática financeira em 2025 (financiamento com juros) e 2026 (reajuste e desconto).',
+        'Geometria com trigonometria: circunferências encaixadas (2023), sonar de submarino (2026). Somas numa tabela (2025) e o móbile em equilíbrio (2024) pedem achar o padrão.',
+        'Os três itens formam escada: (a) aplica a definição num caso numérico, (b) generaliza, (c) pede um passo de raciocínio (o menor valor, a condição de existência, o caso geral).',
+        'A resolução é obrigatória: o Guia de Provas diz que, nas questões com cálculo, não basta a resposta final.',
+      ],
+      method: [
+        { title: 'Nomeie as variáveis', text: 'Escreva "seja x o número de frascos de 1 L" antes da primeira equação. O corretor precisa seguir o raciocínio.' },
+        { title: 'Faça o caso pequeno primeiro', text: 'Quando o item (c) generaliza, teste valores pequenos e veja o padrão; depois prove ou justifique.' },
+        { title: 'Probabilidade: casos e espaço', text: 'Diga o espaço amostral e os casos favoráveis, ou escreva o produto das probabilidades em ordem. Na condicional, divida pela probabilidade da condição.' },
+        { title: 'Feche respondendo à pergunta', text: 'Termine com a frase da resposta ("foram 45 frascos de 1 L e 5 de 2 L") e confira o resultado no enunciado.' },
+      ],
+      traps: [
+        { trap: 'Somar percentuais sucessivos.', fix: 'Aumento de 50% e desconto de 50% não se anulam: os fatores se multiplicam (1,5 × 0,5 = 0,75).' },
+        { trap: 'Probabilidade condicional calculada sobre o total.', fix: 'Dado que algo ocorreu, o espaço encolhe para os casos em que ocorreu.' },
+        { trap: '"Sistema impossível" respondido como "não sei".', fix: 'Mostrar que as equações se contradizem é a resposta; escreva a contradição.' },
+      ],
+      discursive: {
+        recurring: ['Probabilidade e contagem', 'Porcentagem e matemática financeira', 'Funções e geometria analítica', 'Trigonometria e geometria espacial', 'Sequências', 'Sistemas lineares'],
+        checklist: ['Defini as variáveis?', 'A conta está inteira na folha?', 'Respondi com frase e unidade?', 'Conferi o resultado no enunciado?'],
+      },
+    },
+  ],
+  discursive: {
+    scoring: 'Cada questão vale de 0 a 5, corrigida por dois avaliadores independentes a partir de uma grade de respostas esperadas, que a banca amplia na uniformização para aceitar toda resposta válida. Resposta parcial pontua; a Fuvest não divulga a nota por questão, só a da redação.',
+    protocol: [
+      { title: 'Grife o verbo de comando', text: 'Cite pede o nome; explique pede o processo; justifique pede o porquê; relacione pede a ponte entre duas coisas; compare pede semelhança e diferença.' },
+      { title: 'Use o material da questão', text: 'Toda questão traz texto, imagem, mapa ou gráfico. A resposta completa mostra que o material foi lido, com o trecho ou o dado.' },
+      { title: 'Item por item, com a letra', text: 'Escreva "a)", "b)" e "c)" separados. Quando o item pede dois elementos, numere os dois.' },
+      { title: 'Curta e técnica', text: 'Três a seis linhas por item, com o termo técnico e o exemplo. Texto longo e genérico não soma ponto.' },
+      { title: 'Nunca se identifique', text: 'As folhas vão para a correção sem nome, e o Guia de Provas pede que você nunca se identifique nas respostas.' },
+    ],
+    lostPoints: [
+      'Escrever sobre o tema em vez de responder ao comando.',
+      'Entregar um exemplo quando o item pede dois.',
+      'Resposta só com o resultado, sem a resolução, em questão com cálculo.',
+      'Ignorar o texto ou a imagem da questão e responder de memória.',
+      'Item em branco.',
+    ],
+  },
+  essay: [
+    'Duas propostas de gêneros diferentes (em 2026, dissertação sobre o perdão ou carta a uma personagem): escolha uma e marque na folha. Sem a marcação, a nota é zero, e zero na redação elimina.',
+    'Quatro critérios de 1 a 4 (Guia de Provas 2027): tema, coletânea e autoria, peso 3; tipo e gênero, peso 2; coesão, coerência e progressão, peso 3; norma padrão e vocabulário, peso 2.',
+    'Zera: não abordar o tema, não atender o tipo e gênero escolhidos, copiar a coletânea. Paráfrase superficial da coletânea fica no nível 2 do primeiro critério; o nível 4 pede apropriação dela com conhecimento próprio.',
+    'O gênero conta: a carta precisa de local e data, vocativo, despedida e assinatura no formato pedido ("Nome"). Dissertação em forma de carta perde o critério de peso 2.',
+    'Uma redação por semana com correção no ateliê, alternando dissertação e o gênero da segunda proposta, com 1h30 cronometrada.',
+  ],
+};
+
+export const examPlaybooks: ExamPlaybook[] = [famerp, ufms, fuvest];
 
 export function playbookFor(board: string): ExamPlaybook | undefined {
   return examPlaybooks.find((p) => p.board.toLowerCase() === board.toLowerCase());
