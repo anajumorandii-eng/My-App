@@ -38,8 +38,8 @@ UFMS, transcritas e conferidas uma a uma.
    17–30, Natureza 31–45 e Humanas 46–60) pelo sistema de lotes oficiais
    (`scripts/data/ufms-2026-source.json`, formato `ufms` em
    `officialAnswerKeys.ts`). A 16 foi anulada no gabarito definitivo e as
-   cinco de Espanhol ficam fora porque o currículo não tem a matéria. Faltam
-   as provas de 2018 a 2025, nos cadernos públicos de ingresso.ufms.br, cada
+   cinco de Espanhol ficam fora porque o currículo não tem a matéria. A de 2025 entrou com 59 questões (a 20 foi anulada). Faltam
+   as provas de 2018 a 2024, nos cadernos públicos de ingresso.ufms.br, cada
    uma com o gabarito definitivo do ano. Para reimportar ou estender:
    `npx tsx scripts/importar-expansao-oficial.ts scripts/data/ufms-<ano>-source.json <prova.pdf> <gabarito.pdf> [--write]`.
    Com dois anos ou mais no banco, a aba Prioridades passa a ter o que
