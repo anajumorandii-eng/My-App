@@ -2,10 +2,11 @@
   "schema_version": 1,
   "repository": "anajumorandii-eng/My-App",
   "branch": "main",
-  "source_commit": "5f77d1840b1f4f701203735201c20b0e66e87f26",
-  "generated_at_utc": "2026-12-01T18:33:17Z",
+  "source_commit": "4d3a33633c67614180437652c465970807f42ee1",
+  "generated_at_utc": "2026-12-01T19:20:33Z",
   "changed_files": [
-    "src/components/NucleoInstrumentalProductionLayout.tsx"
+    "src/views/Treino2aFase.tsx",
+    "src/views/Treino2aFase.workspace.test.tsx"
   ],
   "next_session": {
     "mode": "delta-only",
