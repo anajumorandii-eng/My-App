@@ -41,7 +41,8 @@ UFMS, transcritas e conferidas uma a uma.
    cinco de Espanhol ficam fora porque o currículo não tem a matéria. A de 2025 entrou com 59 questões (a 20 foi anulada) e a de 2024 com 55
    (24, 32, 41, 53 e 57 anuladas). A de 2023 entrou com 55: 13, 40, 57 e 59
    foram anuladas, e a 38 ficou fora porque a chave (27 °C) não sai dos
-   dados impressos por nenhuma leitura. Faltam as provas de 2018 a 2022, nos cadernos públicos de ingresso.ufms.br, cada
+   dados impressos por nenhuma leitura. A de 2022 entrou com 57 (15, 22 e 58 anuladas).
+   Faltam as provas de 2018 a 2021, nos cadernos públicos de ingresso.ufms.br, cada
    uma com o gabarito definitivo do ano. Para reimportar ou estender:
    `npx tsx scripts/importar-expansao-oficial.ts scripts/data/ufms-<ano>-source.json <prova.pdf> <gabarito.pdf> [--write]`.
    Com dois anos ou mais no banco, a aba Prioridades passa a ter o que
