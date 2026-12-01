@@ -510,7 +510,7 @@ it('aplica a banca UFMS e o subtópico encaminhados pela Teoria', () => {
   const address = `/questoes?board=UFMS&topic=qui_modelos_atomicos&chapter=${encodeURIComponent(chapter)}`;
   render(<MemoryRouter initialEntries={[address]}><Questoes /></MemoryRouter>);
 
-  expect(screen.getByRole('checkbox', { name: 'UFMS', exact: true })).toBeChecked();
+  expect(screen.getByRole('checkbox', { name: 'UFMS' })).toBeChecked();
   expect(screen.getByRole('combobox', { name: 'Subtópico' })).toHaveValue(chapter);
   expect(screen.getByRole('status')).toHaveTextContent('1 questão encontrada');
   expect(screen.getByText('Questão da UFMS no recorte.')).toBeInTheDocument();
