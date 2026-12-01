@@ -28,6 +28,7 @@ import {
   Compass,
   ChevronDown,
 } from 'lucide-react';
+import { Button } from '../components/ui/Button';
 import { Panel } from '../components/ui/Panel';
 import { PALETTES, PALETTE_INK } from '../prototypes/NucleoInstrumentalPrototype';
 import { SUBJECT_ICONS } from './Dashboard';
@@ -149,6 +150,8 @@ function DiscursiveTraining() {
 
   const [secondsLeft, setSecondsLeft] = useState((question?.suggestedMinutes ?? 15) * 60);
   const [isRunning, setIsRunning] = useState(false);
+  const questionCounter = useRef<HTMLSpanElement>(null);
+  const skippedQuestion = useRef(false);
 
   useEffect(() => {
     setRevealed(false);
@@ -161,6 +164,10 @@ function DiscursiveTraining() {
     setSavingRating(false);
     setIsRunning(false);
     setSecondsLeft((question?.suggestedMinutes ?? 15) * 60);
+    if (skippedQuestion.current) {
+      skippedQuestion.current = false;
+      questionCounter.current?.focus();
+    }
   }, [question?.id]);
 
   useEffect(() => {
@@ -175,6 +182,8 @@ function DiscursiveTraining() {
     setter(value);
     setIndex(0);
   };
+
+  const nextQuestion = () => setIndex((i) => i + 1);
 
   const protocol = question
     ? secondPhaseProtocols.find((p) => p.board === question.board && !p.scope.toLowerCase().includes('literatura'))
@@ -403,7 +412,15 @@ function DiscursiveTraining() {
                 <span className="text-[11px] font-mono text-[var(--dim)]">treinada {attemptCountForQuestion}x</span>
               )}
             </div>
-            <span className="text-xs font-mono text-[var(--dim)]">Questão {(index % pool.length) + 1} de {pool.length}</span>
+            <div className="flex items-center flex-wrap gap-2">
+              <span ref={questionCounter} tabIndex={-1} className="text-xs font-mono text-[var(--dim)]">Questão {(index % pool.length) + 1} de {pool.length}</span>
+              <Button type="button" variant="secondary" size="sm" disabled={pool.length < 2} onClick={() => {
+                skippedQuestion.current = true;
+                nextQuestion();
+              }}>
+                Pular questão
+              </Button>
+            </div>
           </div>
 
           {/* Question text */}
@@ -623,7 +640,7 @@ function DiscursiveTraining() {
               )}
 
               <button
-                onClick={() => setIndex((i) => i + 1)}
+                onClick={nextQuestion}
                 className="w-full py-2.5 bg-[var(--action-primary)] text-[var(--text-inverse)] rounded-xl font-semibold text-xs hover:bg-action-primary-hover transition-colors"
               >
                 Próxima questão
