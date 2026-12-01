@@ -75,6 +75,12 @@ it('a estratégia da Fuvest põe Direito primeiro para quem presta Direito e mos
   expect(screen.getByText(/Sem a marcação, a nota é zero/)).toBeInTheDocument();
 });
 
+it('a teoria da Fuvest abre nas discursivas do caderno de Direito, por matéria', () => {
+  renderAt('/provas/fuvest/teoria');
+  for (const s of ['Português', 'Geografia', 'História', 'Matemática']) expect(screen.getByRole('button', { name: s })).toBeInTheDocument();
+  expect(screen.getByText('Obra da lista em diálogo com outro texto')).toBeInTheDocument();
+});
+
 it('a página da Famerp traz estratégia, matérias, prioridades, simulado e discursivas', () => {
   renderAt('/provas/famerp');
   const tabs = screen.getAllByRole('tab').map((t) => t.textContent);

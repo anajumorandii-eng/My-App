@@ -20,7 +20,7 @@ export interface DiscursiveDrill {
   prompt: string;
   /** Resposta-modelo, item por item. */
   modelAnswer: string[];
-  /** O que uma correção de 0 a 4 pontos conferiria. */
+  /** O que a correção conferiria (Famerp: 0 a 4 pontos; Fuvest: 0 a 5). */
   scoring: string[];
 }
 
@@ -60,7 +60,8 @@ export interface ChapterTheory {
 /** Tema recorrente das discursivas, que não corresponde a um único capítulo da objetiva. */
 export interface DiscursiveTheme extends ChapterTheory {
   id: string;
-  subject: 'Biologia' | 'Química' | 'Física';
+  /** Famerp: as três de Natureza. Fuvest (caderno de Direito): Português, Geografia, História e Matemática. */
+  subject: 'Biologia' | 'Química' | 'Física' | 'Português' | 'Geografia' | 'História' | 'Matemática';
   title: string;
   /** Anos em que o tema apareceu nas discursivas do banco. */
   years: number[];
