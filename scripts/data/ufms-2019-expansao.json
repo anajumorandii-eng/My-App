@@ -1018,15 +1018,15 @@
   "title": "Crescimento que desacelera: modelo logarítmico",
   "concept": "Modelos de crescimento: afim (taxa constante), exponencial (acelera), logarítmico (cresce cada vez mais devagar). Projeções de população com envelhecimento e crescimento até se estabilizar são de crescimento desacelerado.",
   "steps": [
-   "A projeção diz que a população cresce, mas 'não deve diminuir pelo menos até 2065' — cresce cada vez menos e tende a se estabilizar.",
-   "A reportagem fala de população 'em crescimento e envelhecida': a taxa vai caindo.",
-   "Entre as opções, a função crescente com ritmo decrescente é a logarítmica.",
-   "Constante não cresce; trigonométrica oscila; quadrática teria um máximo e depois cairia ou aceleraria; afim cresce sempre no mesmo ritmo.",
+   "O gráfico dá a população projetada: 2.748.023 (2018), 3.027.261 (2028), 3.234.690 (2038), 3.373.384 (2048), 3.437.056 (2058) e 3.440.594 (2060).",
+   "Acréscimos a cada década: +279.238, +207.429, +138.694, +63.672 — sempre positivos, mas cada vez menores.",
+   "Crescer sempre com ritmo decrescente é o comportamento de uma função logarítmica (curva côncava que sobe cada vez mais devagar).",
+   "Afim exigiria acréscimos iguais; constante não cresce; quadrática teria um máximo e depois cairia; trigonométrica oscilaria.",
    "Alternativa D."
   ],
-  "trap": "Marcar afim (A) porque o texto dá uma porcentagem total. Um número só não define a forma; o que pesa é o crescimento que desacelera até estabilizar.",
+  "trap": "Marcar afim (A) olhando só o crescimento total de 25,2%. Os acréscimos por década encolhem de 279 mil para 64 mil; uma função afim teria acréscimos iguais.",
   "retrieval": [
-   "Como cresce uma função logarítmica?",
+   "Quanto a população cresce entre 2018 e 2028, e entre 2048 e 2058?",
    "O que diferencia crescimento afim de logarítmico?"
   ],
   "transfer": "Exercício autoral: dê um exemplo de situação de aprendizado que siga um modelo logarítmico.",
@@ -1060,7 +1060,7 @@
   "pages": [
    14
   ],
-  "statement": "23. Leia atentamente o texto a seguir.\nIBGE prevê crescimento de 25,20% no número de habitantes no estado\nA população de Mato Grosso do Sul não deve diminuir pelo menos até 2065, segundo projeção divulgada nesta quarta-feira (25) pelo IBGE (Instituto Brasileiro de Geografia e Estatística). O estudo prevê crescimento de 25,20% no número de habitantes no estado, que deve chegar a 3.440.594 em 2060.\n(Disponível em: campograndenews.com.br. Acesso em 10 nov. 2018)\nO crescimento previsto no texto é descrito pela função:",
+  "statement": "23. Leia atentamente o texto a seguir.\nIBGE prevê crescimento de 25,20% no número de habitantes no estado\nA população de Mato Grosso do Sul não deve diminuir pelo menos até 2065, segundo projeção divulgada nesta quarta-feira (25) pelo IBGE (Instituto Brasileiro de Geografia e Estatística). O estudo prevê crescimento de 25,20% no número de habitantes no estado, que deve chegar a 3.440.594 em 2060.\n[Gráfico \"Projeção da população de MS — população total\", na página 14 da prova original, em colunas: 2018: 2.748.023; 2028: 3.027.261; 2038: 3.234.690; 2048: 3.373.384; 2058: 3.437.056; 2060: 3.440.594, com uma linha de tendência que sobe cada vez menos.]\n(Disponível em: campograndenews.com.br. Acesso em 10 nov. 2018)\nO crescimento previsto no texto é descrito pela função:",
   "statementComplete": true
  },
  {
