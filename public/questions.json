@@ -279722,112 +279722,6 @@
     "explanation": "Gabarito oficial: B · UFMS 2025 · Inglês · questão 8.\n\nConceito e pré-requisitos\nConectivos de adição (além de, também, ainda) acrescentam elementos a uma enumeração. Pré-requisito: reconhecer a relação lógica entre as partes.\n\nResolução por etapas\n1. Identificar dados: Leia o período: mais de 250 línguas indígenas, de imigração, de sinais, crioulas e afro-brasileiras, além do português e de suas variedades.\n2. Escolher a estratégia: 'Além de' soma o português à lista de línguas faladas no Brasil.\n3. Aplicar o conceito: É, portanto, elemento de coesão aditiva, que amplia a lista: alternativa B.\n4. Justificar: Descarte A (não detalha nem explica), C (não contrasta), D (não conclui) e E (não há causa).\n5. Conferir: Alternativa B.\n\nPadrão de cobrança e pegadinha\n'Além' também pode indicar lugar ('além do rio'). No texto, seguido de 'do português', ele soma itens, e é esse uso que a questão cobra.\n\nRevisão ativa — responda sem consultar\n1. Cite dois outros conectivos aditivos.\n2. Por que 'além de' não indica contraste aqui?\n\nTransferência — Exercício autoral: reescreva 'Ela fala inglês e também espanhol' usando 'além de'.\nCritérios de resposta:\n• Além do inglês, ela fala espanhol (ou equivalente).\n• Mantém a relação de adição."
   },
   {
-    "id": "ufms_2025_q09",
-    "topicId": "por_texto",
-    "subject": "Português",
-    "chapter": "Leitura de Textos Cômicos",
-    "prompt": "Leia a tirinha a seguir, diálogo entre Armandinho e Fernanda, e responda às questões 09 e 10.\n[Tirinha de Alexandre Beck em dois quadros. Quadro 1 – Armandinho, ao lado de um sapo: \"Ela absorve carbono do ar, reduzindo o efeito estufa... e libera oxigênio!\". Fernanda: \"Protege o solo, a fauna, os rios... reduz o risco de alagamentos, secas e...\" Armandinho pergunta: \"Onde, Fê?\". Quadro 2 – Diante de uma árvore, Armandinho diz: \"Eu só vejo uma árvore!\"]\n(BECK, Alexandre. Acesso em: 17 out. 2024)\n\n09. Qual é a mensagem crítica transmitida pela tirinha?",
-    "options": [
-      {
-        "id": "a",
-        "text": "Uma única árvore não tem impacto ambiental significativo."
-      },
-      {
-        "id": "b",
-        "text": "As árvores servem para a estética e o desenvolvimento urbano."
-      },
-      {
-        "id": "c",
-        "text": "É necessário compreender o valor ecológico de uma árvore para além da aparência física."
-      },
-      {
-        "id": "d",
-        "text": "A fauna e a proteção do solo são mais importantes que uma plantação de árvores."
-      },
-      {
-        "id": "e",
-        "text": "A plantação de árvores é eficaz apenas em áreas rurais."
-      }
-    ],
-    "correctOptionId": "c",
-    "difficulty": "easy",
-    "originalPages": [
-      {
-        "page": 5,
-        "url": "/question-media/oficiais/ufms-2025/p05.webp"
-      }
-    ],
-    "statementComplete": true,
-    "sourceMaterial": {
-      "file": "UFMS_2025_caderno_presencial.pdf",
-      "page": 5,
-      "questionNumber": 9
-    },
-    "examSource": {
-      "board": "UFMS",
-      "year": 2025,
-      "sourceUrl": "https://ingresso.ufms.br/files/2025/05/Caderno-de-Prova-Vestibular-PSV-UFMS.pdf",
-      "answerKeyUrl": "https://ingresso.ufms.br/files/2025/01/edital_prograd_2025_8_1.pdf",
-      "phase": "Prova única · objetivas",
-      "version": "Inglês",
-      "questionNumber": 9
-    },
-    "explanation": "Gabarito oficial: C · UFMS 2025 · Inglês · questão 9.\n\nConceito e pré-requisitos\nLeitura de tira: o humor nasce do contraste entre o que Fernanda explica e o que Armandinho vê. Pré-requisito: identificar a quebra de expectativa no último quadro.\n\nResolução por etapas\n1. Identificar dados: Fernanda enumera serviços ecológicos da árvore: absorve carbono, libera oxigênio, protege solo, fauna e rios, reduz alagamentos e secas.\n2. Escolher a estratégia: Armandinho pergunta 'Onde, Fê?' e diz que só vê uma árvore.\n3. Aplicar o conceito: O humor contrapõe a aparência (uma árvore) ao valor ecológico invisível.\n4. Justificar: A crítica é a de que é preciso enxergar esse valor além da forma física: alternativa C.\n5. Conferir: Descarte A, B, D e E, que diminuem a árvore ou contrariam a fala de Fernanda.\n\nPadrão de cobrança e pegadinha\nLer a fala de Armandinho como a tese da tirinha (alternativa A). A tira usa a fala dele para mostrar o olhar superficial que ela critica.\n\nRevisão ativa — responda sem consultar\n1. Que serviços ecológicos Fernanda cita?\n2. Qual frase produz a quebra de expectativa?\n\nTransferência — Exercício autoral: escreva a fala final de uma tira que critique quem só vê 'um rio' num manancial.\nCritérios de resposta:\n• A fala mostra a visão superficial.\n• O contraste com os serviços ecológicos fica implícito ou explícito."
-  },
-  {
-    "id": "ufms_2025_q10",
-    "topicId": "por_texto",
-    "subject": "Português",
-    "chapter": "Leitura de Textos Cômicos",
-    "prompt": "Leia a tirinha a seguir, diálogo entre Armandinho e Fernanda, e responda às questões 09 e 10.\n[Tirinha de Alexandre Beck em dois quadros. Quadro 1 – Armandinho, ao lado de um sapo: \"Ela absorve carbono do ar, reduzindo o efeito estufa... e libera oxigênio!\". Fernanda: \"Protege o solo, a fauna, os rios... reduz o risco de alagamentos, secas e...\" Armandinho pergunta: \"Onde, Fê?\". Quadro 2 – Diante de uma árvore, Armandinho diz: \"Eu só vejo uma árvore!\"]\n(BECK, Alexandre. Acesso em: 17 out. 2024)\n\n10. No diálogo presente na tirinha, o efeito de humor se constrói a partir de uma estratégia discursiva que revela:",
-    "options": [
-      {
-        "id": "a",
-        "text": "uma crítica indireta à possível falta de conhecimento de Fernanda sobre as questões ambientais."
-      },
-      {
-        "id": "b",
-        "text": "uma ironia baseada na interpretação literal de Armandinho, que limita a compreensão do impacto ambiental descrito por Fernanda."
-      },
-      {
-        "id": "c",
-        "text": "um exagero nas qualidades atribuídas por Fernanda à árvore, tornando sua descrição inverossímil."
-      },
-      {
-        "id": "d",
-        "text": "um questionamento da importância de uma única árvore para o equilíbrio ecológico, conforme expresso por Armandinho."
-      },
-      {
-        "id": "e",
-        "text": "a minimização do valor ambiental da árvore como símbolo de sustentabilidade."
-      }
-    ],
-    "correctOptionId": "b",
-    "difficulty": "medium",
-    "originalPages": [
-      {
-        "page": 5,
-        "url": "/question-media/oficiais/ufms-2025/p05.webp"
-      }
-    ],
-    "statementComplete": true,
-    "sourceMaterial": {
-      "file": "UFMS_2025_caderno_presencial.pdf",
-      "page": 5,
-      "questionNumber": 10
-    },
-    "examSource": {
-      "board": "UFMS",
-      "year": 2025,
-      "sourceUrl": "https://ingresso.ufms.br/files/2025/05/Caderno-de-Prova-Vestibular-PSV-UFMS.pdf",
-      "answerKeyUrl": "https://ingresso.ufms.br/files/2025/01/edital_prograd_2025_8_1.pdf",
-      "phase": "Prova única · objetivas",
-      "version": "Inglês",
-      "questionNumber": 10
-    },
-    "explanation": "Gabarito oficial: B · UFMS 2025 · Inglês · questão 10.\n\nConceito e pré-requisitos\nEstratégias de humor: leitura literal de uma fala abstrata gera ironia. Pré-requisito: diferenciar sentido literal e sentido pretendido.\n\nResolução por etapas\n1. Identificar dados: Fernanda descreve funções que não se veem diretamente (absorver carbono, reduzir riscos).\n2. Escolher a estratégia: Armandinho procura essas coisas com os olhos ('Onde, Fê?') e só encontra o objeto concreto.\n3. Aplicar o conceito: Essa interpretação literal limita a compreensão do impacto ambiental e gera o humor: alternativa B.\n4. Justificar: Descarte A (quem não entende é Armandinho, não Fernanda), C (as qualidades citadas são reais, não exagero), D e E (a tira não questiona nem minimiza o valor da árvore).\n5. Conferir: Alternativa B.\n\nPadrão de cobrança e pegadinha\nConfundir quem 'não sabe': a ironia recai sobre a leitura literal de Armandinho, não sobre o conhecimento de Fernanda.\n\nRevisão ativa — responda sem consultar\n1. O que é interpretação literal?\n2. Por que a pergunta 'Onde?' é engraçada aqui?\n\nTransferência — Exercício autoral: crie um diálogo curto em que a leitura literal de 'quebrar o gelo' gere humor.\nCritérios de resposta:\n• Uma personagem usa a expressão figurada.\n• A outra a entende literalmente, criando o efeito cômico."
-  },
-  {
     "id": "ufms_2025_q11",
     "topicId": "por_norma_culta",
     "subject": "Português",
@@ -282443,5 +282337,111 @@
       "questionNumber": 60
     },
     "explanation": "Gabarito oficial: C · UFMS 2025 · Inglês · questão 60.\n\nConceito e pré-requisitos\nA colonização espanhola teve na mineração de prata (Potosí, Zacatecas) seu eixo, apoiada no trabalho compulsório indígena da mita e da encomienda. Pré-requisito: hierarquia social colonial (chapetones, criollos, mestiços, indígenas).\n\nResolução por etapas\n1. Identificar dados: A alternativa C liga mineração, concentração em vilas mineradoras e trabalho compulsório (mita e encomienda): gabarito oficial.\n2. Escolher a estratégia: A erra: o Pacto Colonial proibia o comércio direto da colônia com outras metrópoles, como a Inglaterra.\n3. Aplicar o conceito: B erra: a conquista de Astecas e Incas foi violenta, ainda que com alianças indígenas; não foi 'amistosa'.\n4. Justificar: D erra: criollos eram descendentes de espanhóis nascidos na América, não espanhóis.\n5. Conferir: E erra: os cabildos eram espaço dos criollos, mas os cargos não eram simplesmente hereditários. Alternativa C.\n\nPadrão de cobrança e pegadinha\nD define corretamente os chapetones e erra na definição de criollo. Criollo é quem nasceu na América, e é justamente isso que o exclui dos altos cargos.\n\nRevisão ativa — responda sem consultar\n1. Qual a diferença entre chapetón e criollo?\n2. O que era a mita?\n\nTransferência — Exercício autoral: explique por que os criollos lideraram as independências hispano-americanas.\nCritérios de resposta:\n• Tinham riqueza, mas eram excluídos dos altos cargos.\n• Queriam o poder político e o livre comércio."
+  },
+  {
+    "id": "ufms_2025_q09",
+    "topicId": "por_texto",
+    "subject": "Português",
+    "chapter": "Leitura de Textos Cômicos",
+    "prompt": "Leia a tirinha a seguir, diálogo entre Armandinho e Fernanda, e responda às questões 09 e 10.\n[Tirinha de Alexandre Beck. Primeira fileira, dois quadros – Fernanda, que aparece no segundo quadro, explica: \"Ela absorve carbono do ar, reduzindo o efeito estufa... e libera oxigênio! Protege o solo, a fauna, os rios... reduz o risco de alagamentos, secas e...\"; Armandinho, ao lado de um sapo, pergunta: \"Onde, Fê?\". Último quadro – os dois diante de uma árvore, e Armandinho diz: \"Eu só vejo uma árvore!\"]\n(BECK, Alexandre. Acesso em: 17 out. 2024)\n\n09. Qual é a mensagem crítica transmitida pela tirinha?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Uma única árvore não tem impacto ambiental significativo."
+      },
+      {
+        "id": "b",
+        "text": "As árvores servem para a estética e o desenvolvimento urbano."
+      },
+      {
+        "id": "c",
+        "text": "É necessário compreender o valor ecológico de uma árvore para além da aparência física."
+      },
+      {
+        "id": "d",
+        "text": "A fauna e a proteção do solo são mais importantes que uma plantação de árvores."
+      },
+      {
+        "id": "e",
+        "text": "A plantação de árvores é eficaz apenas em áreas rurais."
+      }
+    ],
+    "correctOptionId": "c",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 5,
+        "url": "/question-media/oficiais/ufms-2025/p05.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFMS_2025_caderno_presencial.pdf",
+      "page": 5,
+      "questionNumber": 9
+    },
+    "examSource": {
+      "board": "UFMS",
+      "year": 2025,
+      "sourceUrl": "https://ingresso.ufms.br/files/2025/05/Caderno-de-Prova-Vestibular-PSV-UFMS.pdf",
+      "answerKeyUrl": "https://ingresso.ufms.br/files/2025/01/edital_prograd_2025_8_1.pdf",
+      "phase": "Prova única · objetivas",
+      "version": "Inglês",
+      "questionNumber": 9
+    },
+    "explanation": "Gabarito oficial: C · UFMS 2025 · Inglês · questão 9.\n\nConceito e pré-requisitos\nLeitura de tira: o humor nasce do contraste entre o que Fernanda explica e o que Armandinho vê. Pré-requisito: identificar a quebra de expectativa no último quadro.\n\nResolução por etapas\n1. Identificar dados: Fernanda enumera serviços ecológicos da árvore: absorve carbono, libera oxigênio, protege solo, fauna e rios, reduz alagamentos e secas.\n2. Escolher a estratégia: Armandinho pergunta 'Onde, Fê?' e diz que só vê uma árvore.\n3. Aplicar o conceito: O humor contrapõe a aparência (uma árvore) ao valor ecológico invisível.\n4. Justificar: A crítica é a de que é preciso enxergar esse valor além da forma física: alternativa C.\n5. Conferir: Descarte A, B, D e E, que diminuem a árvore ou contrariam a fala de Fernanda.\n\nPadrão de cobrança e pegadinha\nLer a fala de Armandinho como a tese da tirinha (alternativa A). A tira usa a fala dele para mostrar o olhar superficial que ela critica.\n\nRevisão ativa — responda sem consultar\n1. Que serviços ecológicos Fernanda cita?\n2. Qual frase produz a quebra de expectativa?\n\nTransferência — Exercício autoral: escreva a fala final de uma tira que critique quem só vê 'um rio' num manancial.\nCritérios de resposta:\n• A fala mostra a visão superficial.\n• O contraste com os serviços ecológicos fica implícito ou explícito."
+  },
+  {
+    "id": "ufms_2025_q10",
+    "topicId": "por_texto",
+    "subject": "Português",
+    "chapter": "Leitura de Textos Cômicos",
+    "prompt": "Leia a tirinha a seguir, diálogo entre Armandinho e Fernanda, e responda às questões 09 e 10.\n[Tirinha de Alexandre Beck. Primeira fileira, dois quadros – Fernanda, que aparece no segundo quadro, explica: \"Ela absorve carbono do ar, reduzindo o efeito estufa... e libera oxigênio! Protege o solo, a fauna, os rios... reduz o risco de alagamentos, secas e...\"; Armandinho, ao lado de um sapo, pergunta: \"Onde, Fê?\". Último quadro – os dois diante de uma árvore, e Armandinho diz: \"Eu só vejo uma árvore!\"]\n(BECK, Alexandre. Acesso em: 17 out. 2024)\n\n10. No diálogo presente na tirinha, o efeito de humor se constrói a partir de uma estratégia discursiva que revela:",
+    "options": [
+      {
+        "id": "a",
+        "text": "uma crítica indireta à possível falta de conhecimento de Fernanda sobre as questões ambientais."
+      },
+      {
+        "id": "b",
+        "text": "uma ironia baseada na interpretação literal de Armandinho, que limita a compreensão do impacto ambiental descrito por Fernanda."
+      },
+      {
+        "id": "c",
+        "text": "um exagero nas qualidades atribuídas por Fernanda à árvore, tornando sua descrição inverossímil."
+      },
+      {
+        "id": "d",
+        "text": "um questionamento da importância de uma única árvore para o equilíbrio ecológico, conforme expresso por Armandinho."
+      },
+      {
+        "id": "e",
+        "text": "a minimização do valor ambiental da árvore como símbolo de sustentabilidade."
+      }
+    ],
+    "correctOptionId": "b",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 5,
+        "url": "/question-media/oficiais/ufms-2025/p05.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFMS_2025_caderno_presencial.pdf",
+      "page": 5,
+      "questionNumber": 10
+    },
+    "examSource": {
+      "board": "UFMS",
+      "year": 2025,
+      "sourceUrl": "https://ingresso.ufms.br/files/2025/05/Caderno-de-Prova-Vestibular-PSV-UFMS.pdf",
+      "answerKeyUrl": "https://ingresso.ufms.br/files/2025/01/edital_prograd_2025_8_1.pdf",
+      "phase": "Prova única · objetivas",
+      "version": "Inglês",
+      "questionNumber": 10
+    },
+    "explanation": "Gabarito oficial: B · UFMS 2025 · Inglês · questão 10.\n\nConceito e pré-requisitos\nEstratégias de humor: leitura literal de uma fala abstrata gera ironia. Pré-requisito: diferenciar sentido literal e sentido pretendido.\n\nResolução por etapas\n1. Identificar dados: Fernanda descreve funções que não se veem diretamente (absorver carbono, reduzir riscos).\n2. Escolher a estratégia: Armandinho procura essas coisas com os olhos ('Onde, Fê?') e só encontra o objeto concreto.\n3. Aplicar o conceito: Essa interpretação literal limita a compreensão do impacto ambiental e gera o humor: alternativa B.\n4. Justificar: Descarte A (quem não entende é Armandinho, não Fernanda), C (as qualidades citadas são reais, não exagero), D e E (a tira não questiona nem minimiza o valor da árvore).\n5. Conferir: Alternativa B.\n\nPadrão de cobrança e pegadinha\nConfundir quem 'não sabe': a ironia recai sobre a leitura literal de Armandinho, não sobre o conhecimento de Fernanda.\n\nRevisão ativa — responda sem consultar\n1. O que é interpretação literal?\n2. Por que a pergunta 'Onde?' é engraçada aqui?\n\nTransferência — Exercício autoral: crie um diálogo curto em que a leitura literal de 'quebrar o gelo' gere humor.\nCritérios de resposta:\n• Uma personagem usa a expressão figurada.\n• A outra a entende literalmente, criando o efeito cômico."
   }
 ]
