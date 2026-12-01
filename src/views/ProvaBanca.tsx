@@ -74,6 +74,7 @@ export default function ProvaBanca() {
   const { theory } = data;
   const hasTheory = theory && (
     theory.discursive.length > 0
+    || Boolean(theory.essays?.length)
     || (pending && Object.keys(theory.chapters).length > 0)
     || data.priorities?.chapters.some((c) => theory.chapters[theoryKey(c.topicId, c.chapter)])
   );
@@ -403,7 +404,10 @@ function SegundaFase({ board, data }: { board: ExamBoardEntry; data: BoardData }
         <Panel className="p-5 space-y-3">
           <h2 className="text-lg font-semibold flex items-center gap-2"><PenLine className="w-5 h-5" aria-hidden /> Redação</h2>
           <ul className="text-sm list-disc pl-5 space-y-1">{playbook.essay.map((e) => <li key={e}>{e}</li>)}</ul>
-          <Link className={LINK} to="/redacao">Abrir o ateliê de redação</Link>
+          <div className="flex flex-wrap gap-4">
+            {data.theory?.essays?.length ? <Link className={LINK} to={`/provas/${board.slug}/teoria?parte=redacao`}>Ver redações-modelo</Link> : null}
+            <Link className={LINK} to="/redacao">Abrir o ateliê de redação</Link>
+          </div>
         </Panel>
       )}
     </div>

@@ -13,13 +13,23 @@ const LINK = 'text-sm underline underline-offset-2 hover:text-[var(--action-prim
  * texto: a Vunesp zera redação muito semelhante a modelo.
  */
 export function EssayModelsView({ boardName, essays }: { boardName: string; essays: EssayModel[] }) {
+  const isUfms = boardName === 'UFMS';
   return (
     <div className="space-y-4">
       <Panel className="p-5 space-y-2">
         <h3 className="font-semibold">Redações-modelo nos temas reais da {boardName}</h3>
-        <p className="text-sm">Cada modelo foi escrito pelo CRIVO no padrão de nota máxima da grade da Vunesp (Tema, Estrutura, Língua e Coesão), em quatro parágrafos e cerca de 28 linhas. Ao lado de cada parágrafo está o que ele garante na correção.</p>
-        <p className="text-sm flex items-start gap-1.5"><AlertTriangle className="w-4 h-4 shrink-0 mt-0.5" aria-hidden /><span>Use os modelos para estudar decisões, não para decorar: o edital zera a redação idêntica ou muito semelhante a um modelo.</span></p>
-        <Link className={LINK} to="/redacao">Critérios do edital, o que zera e exercícios: aba Redação</Link>
+        {isUfms ? (
+          <>
+            <p className="text-sm">A UFMS pede um texto dissertativo-argumentativo de 15 a 30 linhas. A correção avalia adequação temática, organização e progressão, estrutura argumentativa, coesão e coerência e domínio da norma-padrão. Os comentários mostram como cada parágrafo atende à grade.</p>
+            <Link className={LINK} to="/provas/ufms/segunda-fase">Ver os critérios de redação da UFMS</Link>
+          </>
+        ) : (
+          <>
+            <p className="text-sm">Cada modelo foi escrito pelo CRIVO no padrão de nota máxima da grade da Vunesp (Tema, Estrutura, Língua e Coesão), em quatro parágrafos e cerca de 28 linhas. Ao lado de cada parágrafo está o que ele garante na correção.</p>
+            <p className="text-sm flex items-start gap-1.5"><AlertTriangle className="w-4 h-4 shrink-0 mt-0.5" aria-hidden /><span>Use os modelos para estudar decisões, não para decorar: o edital zera a redação idêntica ou muito semelhante a um modelo.</span></p>
+            <Link className={LINK} to="/redacao">Critérios do edital, o que zera e exercícios: aba Redação</Link>
+          </>
+        )}
       </Panel>
 
       {essays.map((e) => <EssayModelCard key={e.year} boardName={boardName} essay={e} />)}

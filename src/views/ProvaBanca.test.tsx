@@ -30,6 +30,10 @@ const question = (n: number, year = 2025): Question => ({
   examSource: { board: 'FAMERP', year, questionNumber: n, version: 'V1' },
 });
 const exam = (year: number) => Array.from({ length: 40 }, (_, i) => question(i + 1, year)).reverse();
+const ufmsQuestions = [2024, 2025, 2026].flatMap((year) => [
+  { ...question(1, year), id: `ufms_${year}_q01`, topicId: 'mat_geometria_espacial', subject: 'Matemática', chapter: 'Sólidos de Revolução', examSource: { board: 'UFMS', year, questionNumber: 1 } },
+  { ...question(2, year), id: `ufms_${year}_q02`, topicId: 'qui_modelos_atomicos', subject: 'Química', chapter: 'Evolução dos Modelos Atômicos', examSource: { board: 'UFMS', year, questionNumber: 2 } },
+]);
 
 const updateMastery = vi.fn();
 
@@ -93,11 +97,7 @@ it('a teoria objetiva da UFMS permanece selecionada durante a carga e abre o cap
   expect(screen.getByRole('tab', { name: 'Teoria do que mais cai', selected: true })).toBeInTheDocument();
   expect(screen.getByText('Carregando as provas…')).toBeInTheDocument();
 
-  const questions = [2024, 2025, 2026].flatMap((year) => [
-    { ...question(1, year), id: `ufms_${year}_q01`, topicId: 'mat_geometria_espacial', subject: 'Matemática', chapter: 'Sólidos de Revolução', examSource: { board: 'UFMS', year, questionNumber: 1 } },
-    { ...question(2, year), id: `ufms_${year}_q02`, topicId: 'qui_modelos_atomicos', subject: 'Química', chapter: 'Evolução dos Modelos Atômicos', examSource: { board: 'UFMS', year, questionNumber: 2 } },
-  ]);
-  questionsHook.mockReturnValue({ questions, loading: false });
+  questionsHook.mockReturnValue({ questions: ufmsQuestions, loading: false });
   rerender(page());
   expect(screen.getByRole('button', { name: 'Química', pressed: true })).toBeInTheDocument();
   expect(screen.getByText('Evolução dos Modelos Atômicos').closest('details')).toHaveAttribute('open');
@@ -212,6 +212,24 @@ it('a aba Redação abre os modelos dos temas reais, sem a fileira de matérias'
   const card = screen.getByText(/Racismo ambiental no Brasil/).closest('details')!;
   expect(within(card).getByText('Desenvolvimento 2')).toBeInTheDocument();
   expect(screen.getByText(/zera a redação idêntica ou muito semelhante/)).toBeInTheDocument();
+});
+
+it('usa a estrutura de redações-modelo da Famerp com os critérios da UFMS', () => {
+  questionsHook.mockReturnValue({ questions: ufmsQuestions, loading: false });
+  renderAt('/provas/ufms/teoria?parte=redacao');
+  expect(screen.getByRole('tab', { name: /Objetiva: o que mais cai/ })).toBeInTheDocument();
+  expect(screen.getByRole('tab', { name: 'Redação (5 temas reais)' })).toHaveAttribute('aria-selected', 'true');
+  expect(screen.getByText(/15 a 30 linhas/)).toBeInTheDocument();
+  expect(screen.getByText(/organização e progressão/)).toBeInTheDocument();
+  expect(screen.queryByText(/grade da Vunesp/)).not.toBeInTheDocument();
+  expect(screen.queryByRole('tab', { name: /Discursivas da 2ª fase/ })).not.toBeInTheDocument();
+  expect(screen.getByRole('link', { name: 'Ver os critérios de redação da UFMS' })).toHaveAttribute('href', '/provas/ufms/segunda-fase');
+  const theme = screen.getByText('Os impactos da conectividade na convivência social');
+  fireEvent.click(theme);
+  const card = theme.closest('details')!;
+  expect(card).toHaveAttribute('open');
+  expect(within(card).getByText('Desenvolvimento 2')).toBeInTheDocument();
+  expect(within(card).getByRole('button', { name: 'Leitura Crivo' })).toBeEnabled();
 });
 
 it('abre o tema discursivo na Leitura Crivo com as seções e sem entregar a resposta-modelo', async () => {
