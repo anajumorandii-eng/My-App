@@ -14,7 +14,14 @@ it('nota estimada: itens pesam igual e arredonda a meio ponto', () => {
 });
 
 it('escala de autoavaliação a partir da nota', () => {
-  assert.deepEqual([4, 3.5, 3, 2, 1.5, 0].map(ratingFromScore), ['forte', 'forte', 'mediano', 'mediano', 'fraco', 'fraco']);
+  assert.deepEqual([4, 3.5, 3, 2, 1.5, 0].map((s) => ratingFromScore(s)), ['forte', 'forte', 'mediano', 'mediano', 'fraco', 'fraco']);
+  // Fuvest, de 0 a 5: os mesmos cortes, como fração da nota máxima.
+  assert.deepEqual([5, 4.5, 4, 2.5, 2, 0].map((s) => ratingFromScore(s, 5)), ['forte', 'forte', 'mediano', 'mediano', 'fraco', 'fraco']);
+});
+
+it('na Fuvest a nota estimada vai até 5, não até 4', () => {
+  assert.equal(estimateScore(items([{ text: 'x', verdict: 'completo' }], [{ text: 'y', verdict: 'completo' }]), 5), 5);
+  assert.equal(estimateScore(items([{ text: 'x', verdict: 'completo' }], [{ text: 'y', verdict: 'faltou', where: 'time' }]), 5), 2.5);
 });
 
 it('exige dizer onde errou em todo critério que não saiu completo', () => {
@@ -46,6 +53,9 @@ it('lê a nota da correção por IA só nas formas válidas', async () => {
   assert.equal(parseAiScore('Nota estimada: 3/4'), '3 de 4');
   assert.equal(parseAiScore('**Nota estimada: 75%**'), '75%');
   assert.equal(parseAiScore('Nota estimada: 7 de 4'), null);
+  assert.equal(parseAiScore('**Nota estimada: 4,5 de 5**', 5), '4,5 de 5');
+  // Escala trocada é dado suspeito: "3 de 4" numa questão da Fuvest não vira nota.
+  assert.equal(parseAiScore('Nota estimada: 3 de 4', 5), null);
   assert.equal(parseAiScore('Nota estimada: 150%'), null);
   assert.equal(parseAiScore('sem nota'), null);
 });

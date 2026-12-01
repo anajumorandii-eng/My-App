@@ -56,13 +56,23 @@ const renderAt = (path: string) => render(
 it('lista as bancas com a de estratégia completa primeiro', () => {
   renderAt('/provas');
   const links = screen.getAllByRole('link', { name: /^Abrir / });
-  // UFMS e Famerp têm estratégia; entre as duas, vem antes a prova mais próxima.
-  expect(links.slice(0, 2).map((l) => l.getAttribute('aria-label') ?? l.textContent)).toEqual(
-    expect.arrayContaining([expect.stringContaining('UFMS'), expect.stringContaining('Famerp')]),
+  // Fuvest, UFMS e Famerp têm estratégia; entre elas, vem antes a prova mais próxima.
+  expect(links.slice(0, 3).map((l) => l.getAttribute('aria-label') ?? l.textContent)).toEqual(
+    expect.arrayContaining([expect.stringContaining('Fuvest'), expect.stringContaining('UFMS'), expect.stringContaining('Famerp')]),
   );
-  for (const link of links.slice(0, 2)) expect(within(link).getByText('Estratégia completa')).toBeInTheDocument();
+  for (const link of links.slice(0, 3)) expect(within(link).getByText('Estratégia completa')).toBeInTheDocument();
   const famerp = screen.getByRole('link', { name: 'Abrir Famerp' });
   expect(within(famerp).getByText('3 provas para simulado')).toBeInTheDocument();
+});
+
+it('a estratégia da Fuvest põe Direito primeiro para quem presta Direito e mostra a regra da redação', () => {
+  profileHook.mockReturnValue({ profile: { targetCourse: 'Direito' } });
+  renderAt('/provas/fuvest/estrategia');
+  const focus = screen.getAllByRole('heading', { name: /: Português, redação e / });
+  expect(focus[0]).toHaveTextContent('G-H-M');
+  expect(focus[1]).toHaveTextContent('B-F-Q');
+  fireEvent.click(screen.getByRole('tab', { name: 'Discursivas e redação' }));
+  expect(screen.getByText(/Sem a marcação, a nota é zero/)).toBeInTheDocument();
 });
 
 it('a página da Famerp traz estratégia, matérias, prioridades, simulado e discursivas', () => {

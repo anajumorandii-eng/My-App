@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import { CheckCircle2, ExternalLink, RotateCcw, Sparkles } from 'lucide-react';
 import type { ErrorLog } from '../types';
 import { discursiveQuestions } from '../data/discursiveQuestions';
-import { famerpExpectedChecks } from '../data/famerpExpectedChecks';
+import { expectedChecks } from '../data/expectedChecks';
 import { ERROR_TYPE_LABELS } from '../lib/errorLabels';
 import { AiText } from './AiText';
 
@@ -17,7 +17,7 @@ const BTN_PRIMARY = 'inline-flex items-center gap-1.5 min-h-9 px-3 py-1.5 rounde
 
 /** O item da discursiva a que o critério perdido pertence, pela lista do corretor. */
 function itemOf(questionId: string, breakPoint: string | undefined): number | null {
-  const checks = famerpExpectedChecks[questionId];
+  const checks = expectedChecks[questionId];
   if (!checks || !breakPoint) return null;
   const index = checks.findIndex((item) => item.includes(breakPoint));
   return index >= 0 ? index : null;

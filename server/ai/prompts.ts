@@ -1,4 +1,5 @@
 import { podcastTargetBoards } from '../../src/lib/podcastConfig';
+import { discursiveMaxScore } from '../../src/lib/discursiveScale';
 import { reviewSummaryPrompt } from './reviewSummaryPrompt';
 import { STUDY_MATERIAL_QUALITY } from './studyMaterialQuality';
 import { AiTask } from './types';
@@ -10,15 +11,18 @@ type Payload = Record<string, unknown>;
 // estruturas de resposta discursiva fixas e diferentes entre si — usado
 // tanto para instruir a estudante ao gerar uma questão quanto para orientar
 // a correção de uma resposta discursiva.
-// Escala da nota estimada na correção por IA. Só a Famerp tem a escala
-// conferida no edital (cada discursiva vale de 0 a 4); nas outras, a nota sai
+// Escala da nota estimada na correção por IA. Só Famerp (0 a 4, edital) e
+// Fuvest (0 a 5, Guia de Provas) têm escala conferida; nas outras a nota sai
 // em percentual dos pontos esperados, em vez de inventar uma escala da banca.
 // O formato da linha final é o que parseAiScore aceita: sem ele, uma
 // resposta como "Nota estimada: 2,5" seguia o pedido e sumia da tela.
 export function discursiveScoreScale(board: string | undefined): { rule: string; line: string } {
-  return (board ?? '').trim().toLowerCase().includes('famerp')
-    ? { rule: 'Na Famerp cada discursiva vale de 0 a 4 pontos (edital). Estime a nota nessa escala, em meios pontos, dividindo os 4 pontos igualmente entre os itens.', line: '**Nota estimada: X de 4**" (X com vírgula decimal, por exemplo 2,5 de 4)' }
-    : { rule: 'A escala oficial desta banca não está confirmada: estime a nota em percentual dos pontos esperados (0% a 100%, de 5 em 5).', line: '**Nota estimada: X%**" (por exemplo 75%)' };
+  const max = discursiveMaxScore(board);
+  if (max === null) {
+    return { rule: 'A escala oficial desta banca não está confirmada: estime a nota em percentual dos pontos esperados (0% a 100%, de 5 em 5).', line: '**Nota estimada: X%**" (por exemplo 75%)' };
+  }
+  const banca = max === 4 ? 'Na Famerp cada discursiva vale de 0 a 4 pontos (edital)' : 'Na Fuvest cada discursiva vale de 0 a 5 pontos (Guia de Provas)';
+  return { rule: `${banca}. Estime a nota nessa escala, em meios pontos, dividindo os ${max} pontos igualmente entre os itens.`, line: `**Nota estimada: X de ${max}**" (X com vírgula decimal, por exemplo 2,5 de ${max})` };
 }
 
 // Com a lista do corretor, a correção também marca cada critério, num bloco
