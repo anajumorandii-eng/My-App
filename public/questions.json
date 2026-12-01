@@ -282443,5 +282443,2956 @@
       "questionNumber": 10
     },
     "explanation": "Gabarito oficial: B · UFMS 2025 · Inglês · questão 10.\n\nConceito e pré-requisitos\nEstratégias de humor: leitura literal de uma fala abstrata gera ironia. Pré-requisito: diferenciar sentido literal e sentido pretendido.\n\nResolução por etapas\n1. Identificar dados: Fernanda descreve funções que não se veem diretamente (absorver carbono, reduzir riscos).\n2. Escolher a estratégia: Armandinho procura essas coisas com os olhos ('Onde, Fê?') e só encontra o objeto concreto.\n3. Aplicar o conceito: Essa interpretação literal limita a compreensão do impacto ambiental e gera o humor: alternativa B.\n4. Justificar: Descarte A (quem não entende é Armandinho, não Fernanda), C (as qualidades citadas são reais, não exagero), D e E (a tira não questiona nem minimiza o valor da árvore).\n5. Conferir: Alternativa B.\n\nPadrão de cobrança e pegadinha\nConfundir quem 'não sabe': a ironia recai sobre a leitura literal de Armandinho, não sobre o conhecimento de Fernanda.\n\nRevisão ativa — responda sem consultar\n1. O que é interpretação literal?\n2. Por que a pergunta 'Onde?' é engraçada aqui?\n\nTransferência — Exercício autoral: crie um diálogo curto em que a leitura literal de 'quebrar o gelo' gere humor.\nCritérios de resposta:\n• Uma personagem usa a expressão figurada.\n• A outra a entende literalmente, criando o efeito cômico."
+  },
+  {
+    "id": "ufms_2024_q01",
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Digital Technology",
+    "prompt": "01. Leia a definição de nomofobia e assinale a alternativa que traduza corretamente seus dois últimos exemplos.\n\"Nomophobia is a rising trend among high school and college students.\nNomophobia may be linked to social anxiety disorder\".",
+    "options": [
+      {
+        "id": "a",
+        "text": "\"Essa fobia é uma tendência entre estudantes do ensino médio e universitário. Nomofobia pode estar ligada ao transtorno de ansiedade\"."
+      },
+      {
+        "id": "b",
+        "text": "\"A nomofobia é uma tendência crescente entre estudantes do ensino médio e universitário. A nomofobia pode estar ligada ao transtorno de ansiedade social\"."
+      },
+      {
+        "id": "c",
+        "text": "\"A nomofobia é uma tendência crescente entre estudantes do ensino médio e de faculdades. Ela pode estar ligada ao transtorno de ansiedade\"."
+      },
+      {
+        "id": "d",
+        "text": "\"Tendência crescente entre estudantes do ensino médio e universitário. A nomofobia está ligada ao transtorno de ansiedade social\"."
+      },
+      {
+        "id": "e",
+        "text": "\"A nomofobia cresce entre estudantes brasileiros. Ela pode estar ligada ao transtorno de ansiedade social\"."
+      }
+    ],
+    "correctOptionId": "b",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 3,
+        "url": "/question-media/oficiais/ufms-2024/p03.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFMS_2024_caderno_presencial.pdf",
+      "page": 3,
+      "questionNumber": 1
+    },
+    "examSource": {
+      "board": "UFMS",
+      "year": 2024,
+      "sourceUrl": "https://ingresso.ufms.br/files/2023/12/PSV_UFMS_PB.pdf",
+      "answerKeyUrl": "https://ingresso.ufms.br/files/2023/12/edital_prograd_415.pdf",
+      "phase": "Prova única · objetivas",
+      "version": "Inglês",
+      "questionNumber": 1
+    },
+    "explanation": "Gabarito oficial: B · UFMS 2024 · Inglês · questão 1.\n\nConceito e pré-requisitos\nTradução fiel: manter adjetivos (rising = crescente) e termos técnicos (social anxiety disorder = transtorno de ansiedade social). Pré-requisito: ordem do adjetivo em inglês.\n\nResolução por etapas\n1. Identificar dados: Traduza os pontos críticos: rising trend = tendência crescente; high school and college students = estudantes do ensino médio e universitários; may be linked = pode estar ligada; social anxiety disorder = transtorno de ansiedade social.\n2. Escolher a estratégia: B traz todos corretamente.\n3. Aplicar o conceito: A omite 'crescente' e 'social'; C omite 'social'.\n4. Justificar: D troca 'pode estar' por 'está' (perde a modalização de may); E acrescenta 'brasileiros'.\n5. Conferir: Alternativa B.\n\nPadrão de cobrança e pegadinha\nMay indica possibilidade. Traduzi-lo como certeza ('está ligada', alternativa D) muda o grau de afirmação do texto.\n\nRevisão ativa — responda sem consultar\n1. Que valor tem o modal may?\n2. Qual palavra A e C deixam de traduzir?\n\nTransferência — Exercício autoral: traduza 'Screen time may be linked to poor sleep among teenagers'.\nCritérios de resposta:\n• O tempo de tela pode estar ligado ao sono ruim entre adolescentes.\n• Mantém a possibilidade (pode estar)."
+  },
+  {
+    "id": "ufms_2024_q02",
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Digital Technology",
+    "prompt": "02. Conforme a definição de nomofobia, assinale a alternativa que indica o tempo verbal predominante na seguinte frase:\n\"Many people suffering from nomofobia never switch off their mobile phones\".",
+    "options": [
+      {
+        "id": "a",
+        "text": "Voz passiva."
+      },
+      {
+        "id": "b",
+        "text": "Presente perfeito."
+      },
+      {
+        "id": "c",
+        "text": "Passado simples."
+      },
+      {
+        "id": "d",
+        "text": "Presente perfeito contínuo."
+      },
+      {
+        "id": "e",
+        "text": "Presente simples."
+      }
+    ],
+    "correctOptionId": "e",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 3,
+        "url": "/question-media/oficiais/ufms-2024/p03.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFMS_2024_caderno_presencial.pdf",
+      "page": 3,
+      "questionNumber": 2
+    },
+    "examSource": {
+      "board": "UFMS",
+      "year": 2024,
+      "sourceUrl": "https://ingresso.ufms.br/files/2023/12/PSV_UFMS_PB.pdf",
+      "answerKeyUrl": "https://ingresso.ufms.br/files/2023/12/edital_prograd_415.pdf",
+      "phase": "Prova única · objetivas",
+      "version": "Inglês",
+      "questionNumber": 2
+    },
+    "explanation": "Gabarito oficial: E · UFMS 2024 · Inglês · questão 2.\n\nConceito e pré-requisitos\nSimple present expressa hábito; advérbios como never reforçam a ideia de frequência. Pré-requisito: reconhecer a forma base do verbo (switch).\n\nResolução por etapas\n1. Identificar dados: Ache o verbo principal: switch off, na forma base, depois de never.\n2. Escolher a estratégia: Suffering é particípio presente que qualifica people (pessoas que sofrem), não forma tempo contínuo.\n3. Aplicar o conceito: Não há be + particípio (voz passiva), have + particípio (presente perfeito) nem forma de passado.\n4. Justificar: A frase descreve um hábito: simple present.\n5. Conferir: Alternativa E.\n\nPadrão de cobrança e pegadinha\nVer -ing em suffering e marcar um tempo contínuo. O -ing ali forma um adjetivo reduzido ('que sofrem'), não o verbo da oração.\n\nRevisão ativa — responda sem consultar\n1. Qual é o verbo principal da frase?\n2. Que função tem suffering?\n\nTransferência — Exercício autoral: passe para o simple past: 'Many people never switch off their phones'.\nCritérios de resposta:\n• Many people never switched off their phones.\n• Never continua antes do verbo."
+  },
+  {
+    "id": "ufms_2024_q03",
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Digital Technology",
+    "prompt": "03. Leia a seguinte frase: \"Having no bars or a discharged phone is leading to anxiety and panic attacks in an increasing number of people\". Assinale a alternativa correta que expressa o que as palavras destacadas representam, respectivamente.\n[Palavras sublinhadas na prova, nesta ordem: or, and, an, of.]",
+    "options": [
+      {
+        "id": "a",
+        "text": "Conjunção; conjunção; artigo definido; preposição."
+      },
+      {
+        "id": "b",
+        "text": "Preposição; conjunção; numeral; conjunção."
+      },
+      {
+        "id": "c",
+        "text": "Conjunção; conjunção; artigo indefinido; preposição."
+      },
+      {
+        "id": "d",
+        "text": "Substantivo; numeral; numeral; conjunção."
+      },
+      {
+        "id": "e",
+        "text": "Conjunção; numeral; artigo definido; preposição."
+      }
+    ],
+    "correctOptionId": "c",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 3,
+        "url": "/question-media/oficiais/ufms-2024/p03.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFMS_2024_caderno_presencial.pdf",
+      "page": 3,
+      "questionNumber": 3
+    },
+    "examSource": {
+      "board": "UFMS",
+      "year": 2024,
+      "sourceUrl": "https://ingresso.ufms.br/files/2023/12/PSV_UFMS_PB.pdf",
+      "answerKeyUrl": "https://ingresso.ufms.br/files/2023/12/edital_prograd_415.pdf",
+      "phase": "Prova única · objetivas",
+      "version": "Inglês",
+      "questionNumber": 3
+    },
+    "explanation": "Gabarito oficial: C · UFMS 2024 · Inglês · questão 3.\n\nConceito e pré-requisitos\nConjunções coordenativas (or, and), artigo indefinido (a/an) e preposição (of). Pré-requisito: função de cada palavra na frase.\n\nResolução por etapas\n1. Identificar dados: or liga 'having no bars' e 'a discharged phone': conjunção.\n2. Escolher a estratégia: and liga anxiety e panic attacks: conjunção.\n3. Aplicar o conceito: an acompanha increasing number: artigo indefinido (an diante de som vocálico).\n4. Justificar: of liga number a people: preposição.\n5. Conferir: Conjunção; conjunção; artigo indefinido; preposição: alternativa C.\n\nPadrão de cobrança e pegadinha\nConfundir an (indefinido) com the (definido), que é a diferença entre as alternativas A e C.\n\nRevisão ativa — responda sem consultar\n1. Quando se usa an em vez de a?\n2. Que classe de palavra é of?\n\nTransferência — Exercício autoral: classifique as palavras em 'a cup of tea or coffee'.\nCritérios de resposta:\n• a: artigo indefinido; of: preposição.\n• or: conjunção."
+  },
+  {
+    "id": "ufms_2024_q04",
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Discrimination Against Women",
+    "prompt": "Read the text and answer questions 04 and 05.\n\nLouder Than A Riot.\n\nHip-hop emerged from the voices of the unheard. But freedom doesn't ring the same for everyone. Inside all corners of the culture, Black women and queer folk have dealt with the same oppression the music was built to escape. Season 2 of Louder Than A Riot examines who hip-hop marginalizes, and how misogynoir — the specific racist misogyny against Black women — is embedded into the fabric of the culture that we love.\n\nFrom Rico Nasty facing harassment from toxic fans, to Saucy Santana's unapologetically femme aesthetics in a queerphobic industry, to the assault case that put Megan Thee Stallion's image on trial, each episode of Louder Than A Riot unpacks the unspoken rules of rap that discriminate against a select few and have held the entire culture back.\n\nHosted by NPR Music's Sidney Madden and Rodney Carmichael, Louder Than A Riot confronts power from every angle – from the power the genre wields over its artists, to the power plays that its rulebreakers take in order to get heard. In the midst of a so-called Renaissance for women in rap, these stories reveal a rot at the core of the culture that reflects how voices, bodies, and rights are still policed in America.\n\n(Source: npr.org/podcasts/510357/louder-than-a-riot. Acesso em: 30 out. 2023)\n\n04. What kind of relationship do Black women and queer folk have with the hip-hop industry?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Opressiva."
+      },
+      {
+        "id": "b",
+        "text": "Amigável."
+      },
+      {
+        "id": "c",
+        "text": "Mente aberta."
+      },
+      {
+        "id": "d",
+        "text": "Saudável."
+      },
+      {
+        "id": "e",
+        "text": "Exclusiva."
+      }
+    ],
+    "correctOptionId": "a",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 3,
+        "url": "/question-media/oficiais/ufms-2024/p03.webp"
+      },
+      {
+        "page": 4,
+        "url": "/question-media/oficiais/ufms-2024/p04.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFMS_2024_caderno_presencial.pdf",
+      "page": 3,
+      "questionNumber": 4
+    },
+    "examSource": {
+      "board": "UFMS",
+      "year": 2024,
+      "sourceUrl": "https://ingresso.ufms.br/files/2023/12/PSV_UFMS_PB.pdf",
+      "answerKeyUrl": "https://ingresso.ufms.br/files/2023/12/edital_prograd_415.pdf",
+      "phase": "Prova única · objetivas",
+      "version": "Inglês",
+      "questionNumber": 4
+    },
+    "explanation": "Gabarito oficial: A · UFMS 2024 · Inglês · questão 4.\n\nConceito e pré-requisitos\nInferência a partir de vocabulário avaliativo: oppression, marginalizes, misogynoir, harassment. Pré-requisito: localizar a frase-tese do primeiro parágrafo.\n\nResolução por etapas\n1. Identificar dados: Leia a tese: Black women and queer folk have dealt with the same oppression the music was built to escape.\n2. Escolher a estratégia: Os exemplos confirmam: assédio de fãs, indústria queerfóbica, julgamento de imagem num caso de agressão.\n3. Aplicar o conceito: A relação descrita é de opressão.\n4. Justificar: Amigável, mente aberta, saudável e exclusiva contradizem o texto.\n5. Conferir: Alternativa A.\n\nPadrão de cobrança e pegadinha\nO texto declara amor pela cultura ('the culture that we love'), o que pode sugerir relação positiva. A pergunta é sobre como a indústria trata mulheres negras e pessoas queer, e ali o texto fala em opressão.\n\nRevisão ativa — responda sem consultar\n1. O que significa misogynoir?\n2. Que frase do texto responde diretamente à pergunta?\n\nTransferência — Exercício autoral: explique em português o que o texto quer dizer com 'freedom doesn't ring the same for everyone'.\nCritérios de resposta:\n• A liberdade prometida pelo hip-hop não chega igualmente a todos.\n• Mulheres negras e pessoas queer seguem marginalizadas."
+  },
+  {
+    "id": "ufms_2024_q05",
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Discrimination Against Women",
+    "prompt": "Read the text and answer questions 04 and 05.\n\nLouder Than A Riot.\n\nHip-hop emerged from the voices of the unheard. But freedom doesn't ring the same for everyone. Inside all corners of the culture, Black women and queer folk have dealt with the same oppression the music was built to escape. Season 2 of Louder Than A Riot examines who hip-hop marginalizes, and how misogynoir — the specific racist misogyny against Black women — is embedded into the fabric of the culture that we love.\n\nFrom Rico Nasty facing harassment from toxic fans, to Saucy Santana's unapologetically femme aesthetics in a queerphobic industry, to the assault case that put Megan Thee Stallion's image on trial, each episode of Louder Than A Riot unpacks the unspoken rules of rap that discriminate against a select few and have held the entire culture back.\n\nHosted by NPR Music's Sidney Madden and Rodney Carmichael, Louder Than A Riot confronts power from every angle – from the power the genre wields over its artists, to the power plays that its rulebreakers take in order to get heard. In the midst of a so-called Renaissance for women in rap, these stories reveal a rot at the core of the culture that reflects how voices, bodies, and rights are still policed in America.\n\n(Source: npr.org/podcasts/510357/louder-than-a-riot. Acesso em: 30 out. 2023)\n\n05. What does the author mean by \"the unspoken rules\"?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Regras que foram criadas para garantir tratamento justo e reconhecimento aos rappers."
+      },
+      {
+        "id": "b",
+        "text": "Regras que foram discutidas e acordadas por todos na indústria da música."
+      },
+      {
+        "id": "c",
+        "text": "Regras que são explícitas para todos seguirem na indústria do hip-hop."
+      },
+      {
+        "id": "d",
+        "text": "Regras que não foram discutidas, mas são compreendidas por todos no setor."
+      },
+      {
+        "id": "e",
+        "text": "Regras que foram impostas por um pequeno grupo de executivos poderosos do setor."
+      }
+    ],
+    "correctOptionId": "d",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 4,
+        "url": "/question-media/oficiais/ufms-2024/p04.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFMS_2024_caderno_presencial.pdf",
+      "page": 4,
+      "questionNumber": 5
+    },
+    "examSource": {
+      "board": "UFMS",
+      "year": 2024,
+      "sourceUrl": "https://ingresso.ufms.br/files/2023/12/PSV_UFMS_PB.pdf",
+      "answerKeyUrl": "https://ingresso.ufms.br/files/2023/12/edital_prograd_415.pdf",
+      "phase": "Prova única · objetivas",
+      "version": "Inglês",
+      "questionNumber": 5
+    },
+    "explanation": "Gabarito oficial: D · UFMS 2024 · Inglês · questão 5.\n\nConceito e pré-requisitos\nVocabulário em contexto: unspoken = não dito, tácito. Unspoken rules são normas que todos conhecem sem que sejam declaradas. Pré-requisito: prefixo un- de negação.\n\nResolução por etapas\n1. Identificar dados: Decomponha: un (não) + spoken (dito) = não dito.\n2. Escolher a estratégia: Unspoken rules são regras tácitas, que não se discutem mas todos entendem.\n3. Aplicar o conceito: Essa é a alternativa D.\n4. Justificar: A e B dizem o oposto (regras justas ou discutidas e acordadas); C chama de explícitas.\n5. Conferir: E inventa um autor das regras (um grupo de executivos), que o texto não indica. Alternativa D.\n\nPadrão de cobrança e pegadinha\nE soa plausível porque o texto fala de poder. Mas unspoken descreve como a regra existe (sem ser dita), não quem a impôs.\n\nRevisão ativa — responda sem consultar\n1. Que sentido tem o prefixo un- em unspoken?\n2. Por que C contradiz o termo?\n\nTransferência — Exercício autoral: dê um exemplo de unspoken rule numa sala de aula.\nCritérios de resposta:\n• Uma norma que todos seguem sem que esteja escrita.\n• Ex.: não sentar no lugar que 'é' de alguém."
+  },
+  {
+    "id": "ufms_2024_q06",
+    "topicId": "por_norma_culta",
+    "subject": "Português",
+    "chapter": "O Léxico em Contexto: Variadas Possibilidades Semânticas",
+    "prompt": "As questões de 06 a 09 referem-se ao texto apresentado a seguir. Os parágrafos estão numerados para facilitar a identificação das palavras ou enunciados referidos na prova.\n\nEnquanto procrastino nas redes sociais, eu vejo sangue, suor e selfies\n\n[1] Acordo em um dia como outro qualquer. Bebo café, molho as plantas, escrevo piadas. Mas uma gota de suor escorrendo pela minha nuca me situa no tempo e no espaço. Moro em um país tropical assolado por uma onda de calor decorrente de mudanças climáticas.\n\n[2] Sento para escrever sobre isso, com o ar-condicionado ligado na máxima potência, porque também não sou de ferro. Procrastino nas redes sociais e vejo sangue, suor e selfies: corpos sem vida de crianças brutalmente vitimadas em Gaza e corpos sarados na praia do Leme.\n\n[3] Não é um dia como outro qualquer. Em meio a uma crise climática e uma crise humanitária, nossas máscaras estão caindo. O que inclusive me remete a uma regra básica de sobrevivência. Quando caem as máscaras de um avião despressurizado, a orientação é colocar a sua máscara primeiro, porque só assim você vai conseguir ajudar outras pessoas.\n\n[4] Se o mundo à nossa volta entra em crise, nosso instinto primário é o de autoproteção, e faz todo o sentido. Aqui não me refiro a padrões de comportamento culturais, estimulados por uma sociedade capitalista e individualista. São duas coisas diferentes, mas sinto que, cada vez mais, confundimos uma com a outra.\n\n[5] Tentando sobreviver, já não sabemos se somos o problema ou a solução. Oscilamos entre os papéis de vítima e vilão, impotentes para reagir a uma realidade brutal, coniventes com ela. A expressão \"não sou de ferro\" vira um escudo impenetrável. Nossa sensibilidade vira justificativa para a indiferença.\n\n[6] O fato de sermos tão contraditórios me lembra o que não podemos perder de vista, a nossa humanidade. É por isso que também me recuso a ser uma fiscal de selfie, ou de foto de biquíni. Lembro um relato da minha mãe, que foi à praia quando minha irmã recém-nascida estava internada em estado grave. Depois de dias ao lado da incubadora, sem comer e sem dormir, minha mãe foi convencida por uma enfermeira a dar um mergulho no mar.\n\n[7] Era um dia de semana, a praia estava vazia, e ela poderia até parecer uma dondoca despreocupada, justo quando enfrentava um dos momentos mais desafiadores da vida dela.\n\n[8] Cada um sobrevive como pode. Mas a melhor estratégia ainda me parece olhar para si, não olhar para o lado, e beber bastante água.\n\n(CANTUÁRIA, Manuela. Folha de S. Paulo, Opinião, 21 nov. 2023. Com adaptações)\n\n06. Assinale a alternativa que traz informação correta sobre relações coesivas ou de sentido estabelecidas no texto.",
+    "options": [
+      {
+        "id": "a",
+        "text": "O uso da palavra \"também\", em [2], não faz sentido no texto, pois é impossível identificar a que ou a quem se refere."
+      },
+      {
+        "id": "b",
+        "text": "Na primeira ocorrência da palavra \"máscaras\", em [3], o sentido é conotativo; na segunda, é denotativo."
+      },
+      {
+        "id": "c",
+        "text": "Assim como em [2], não é possível identificar a que ou a quem a palavra \"também\" se refere em [6]."
+      },
+      {
+        "id": "d",
+        "text": "As palavras \"já\" [5] e \"até\" [7] foram empregadas em seu sentido temporal."
+      },
+      {
+        "id": "e",
+        "text": "A oração \"como pode\", em [8], introduz, no período, ideia de comparação."
+      }
+    ],
+    "correctOptionId": "b",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 4,
+        "url": "/question-media/oficiais/ufms-2024/p04.webp"
+      },
+      {
+        "page": 5,
+        "url": "/question-media/oficiais/ufms-2024/p05.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFMS_2024_caderno_presencial.pdf",
+      "page": 4,
+      "questionNumber": 6
+    },
+    "examSource": {
+      "board": "UFMS",
+      "year": 2024,
+      "sourceUrl": "https://ingresso.ufms.br/files/2023/12/PSV_UFMS_PB.pdf",
+      "answerKeyUrl": "https://ingresso.ufms.br/files/2023/12/edital_prograd_415.pdf",
+      "phase": "Prova única · objetivas",
+      "version": "Inglês",
+      "questionNumber": 6
+    },
+    "explanation": "Gabarito oficial: B · UFMS 2024 · Inglês · questão 6.\n\nConceito e pré-requisitos\nDenotação é o sentido literal; conotação é o sentido figurado. A mesma palavra pode mudar de sentido dentro de um parágrafo. Pré-requisito: comparar as duas ocorrências no contexto.\n\nResolução por etapas\n1. Identificar dados: 1ª ocorrência: 'nossas máscaras estão caindo' – máscaras sociais, disfarces: conotativo.\n2. Escolher a estratégia: 2ª ocorrência: 'caem as máscaras de um avião despressurizado' – máscaras de oxigênio: denotativo. É a alternativa B.\n3. Aplicar o conceito: A e C erram: 'também' em [2] e [6] acrescenta algo dito antes (não ser de ferro; recusar ser fiscal de selfie) e é identificável.\n4. Justificar: D erra: 'já' em [5] ('já não sabemos') e 'até' em [7] ('poderia até parecer') não são temporais no sentido de marcar tempo; 'até' é inclusivo.\n5. Conferir: E erra: 'como pode' em [8] indica modo, não comparação. Alternativa B.\n\nPadrão de cobrança e pegadinha\nA crônica usa o avião como ponte entre os dois sentidos. Quem lê rápido toma as duas ocorrências como figuradas.\n\nRevisão ativa — responda sem consultar\n1. Qual a diferença entre denotação e conotação?\n2. Que sentido tem 'até' em 'poderia até parecer'?\n\nTransferência — Exercício autoral: escreva duas frases com 'ponte', uma denotativa e outra conotativa.\nCritérios de resposta:\n• Denotativa: estrutura física sobre rio ou vale.\n• Conotativa: ligação simbólica entre pessoas ou ideias."
+  },
+  {
+    "id": "ufms_2024_q07",
+    "topicId": "por_sintaxe",
+    "subject": "Português",
+    "chapter": "Orações Substantivas",
+    "prompt": "As questões de 06 a 09 referem-se ao texto apresentado a seguir. Os parágrafos estão numerados para facilitar a identificação das palavras ou enunciados referidos na prova.\n\nEnquanto procrastino nas redes sociais, eu vejo sangue, suor e selfies\n\n[1] Acordo em um dia como outro qualquer. Bebo café, molho as plantas, escrevo piadas. Mas uma gota de suor escorrendo pela minha nuca me situa no tempo e no espaço. Moro em um país tropical assolado por uma onda de calor decorrente de mudanças climáticas.\n\n[2] Sento para escrever sobre isso, com o ar-condicionado ligado na máxima potência, porque também não sou de ferro. Procrastino nas redes sociais e vejo sangue, suor e selfies: corpos sem vida de crianças brutalmente vitimadas em Gaza e corpos sarados na praia do Leme.\n\n[3] Não é um dia como outro qualquer. Em meio a uma crise climática e uma crise humanitária, nossas máscaras estão caindo. O que inclusive me remete a uma regra básica de sobrevivência. Quando caem as máscaras de um avião despressurizado, a orientação é colocar a sua máscara primeiro, porque só assim você vai conseguir ajudar outras pessoas.\n\n[4] Se o mundo à nossa volta entra em crise, nosso instinto primário é o de autoproteção, e faz todo o sentido. Aqui não me refiro a padrões de comportamento culturais, estimulados por uma sociedade capitalista e individualista. São duas coisas diferentes, mas sinto que, cada vez mais, confundimos uma com a outra.\n\n[5] Tentando sobreviver, já não sabemos se somos o problema ou a solução. Oscilamos entre os papéis de vítima e vilão, impotentes para reagir a uma realidade brutal, coniventes com ela. A expressão \"não sou de ferro\" vira um escudo impenetrável. Nossa sensibilidade vira justificativa para a indiferença.\n\n[6] O fato de sermos tão contraditórios me lembra o que não podemos perder de vista, a nossa humanidade. É por isso que também me recuso a ser uma fiscal de selfie, ou de foto de biquíni. Lembro um relato da minha mãe, que foi à praia quando minha irmã recém-nascida estava internada em estado grave. Depois de dias ao lado da incubadora, sem comer e sem dormir, minha mãe foi convencida por uma enfermeira a dar um mergulho no mar.\n\n[7] Era um dia de semana, a praia estava vazia, e ela poderia até parecer uma dondoca despreocupada, justo quando enfrentava um dos momentos mais desafiadores da vida dela.\n\n[8] Cada um sobrevive como pode. Mas a melhor estratégia ainda me parece olhar para si, não olhar para o lado, e beber bastante água.\n\n(CANTUÁRIA, Manuela. Folha de S. Paulo, Opinião, 21 nov. 2023. Com adaptações)\n\n07. Esta questão avalia seus conhecimentos sobre práticas de análise linguística e sintaxe. Qual das alternativas apresenta a explicação correta?",
+    "options": [
+      {
+        "id": "a",
+        "text": "No segundo período de [3], a forma \"estão\" (presente do indicativo) foi grafada incorretamente, já que a desinência verbal \"-ão\" é privativa de formas no futuro."
+      },
+      {
+        "id": "b",
+        "text": "A palavra \"papéis\" [5] não deveria estar graficamente acentuada, pois o acento nos ditongos abertos \"ei[s]\" e \"oi[s]\" foi abolido pelo último Acordo Ortográfico."
+      },
+      {
+        "id": "c",
+        "text": "Em \"à nossa volta\" [4], o sinal indicativo de crase foi usado indevidamente, pois nunca ocorre crase antes de pronomes possessivos."
+      },
+      {
+        "id": "d",
+        "text": "Em [5], a oração \"se somos o problema ou a solução\" classifica-se como subordinada substantiva objetiva direta."
+      },
+      {
+        "id": "e",
+        "text": "Em [7], o termo \"justo\" deveria estar no feminino singular, concordando com \"ela\" ou \"dondoca\"."
+      }
+    ],
+    "correctOptionId": "d",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 5,
+        "url": "/question-media/oficiais/ufms-2024/p05.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFMS_2024_caderno_presencial.pdf",
+      "page": 5,
+      "questionNumber": 7
+    },
+    "examSource": {
+      "board": "UFMS",
+      "year": 2024,
+      "sourceUrl": "https://ingresso.ufms.br/files/2023/12/PSV_UFMS_PB.pdf",
+      "answerKeyUrl": "https://ingresso.ufms.br/files/2023/12/edital_prograd_415.pdf",
+      "phase": "Prova única · objetivas",
+      "version": "Inglês",
+      "questionNumber": 7
+    },
+    "explanation": "Gabarito oficial: D · UFMS 2024 · Inglês · questão 7.\n\nConceito e pré-requisitos\nOração subordinada substantiva objetiva direta completa um verbo transitivo direto; 'se' é conjunção integrante em perguntas indiretas. Pré-requisito: substituir a oração por 'isso'.\n\nResolução por etapas\n1. Identificar dados: Período: 'já não sabemos se somos o problema ou a solução'.\n2. Escolher a estratégia: Saber é transitivo direto: sabemos isso. A oração 'se somos...' completa o verbo como objeto direto: alternativa D.\n3. Aplicar o conceito: A erra: '-ão' não é privativo do futuro (estão, são, dão).\n4. Justificar: B erra: o Acordo de 1990 aboliu o acento dos ditongos abertos só em paroxítonas (ideia); oxítonas como 'papéis' mantêm o acento.\n5. Conferir: C erra: antes de possessivo feminino a crase é facultativa. E erra: 'justo' é advérbio (= justamente), invariável. Alternativa D.\n\nPadrão de cobrança e pegadinha\nB parece regra nova do acordo ortográfico. O acordo derrubou o acento em paroxítonas (ideia, heroico), não em oxítonas como papéis e herói.\n\nRevisão ativa — responda sem consultar\n1. Como identificar uma oração objetiva direta?\n2. Que palavras perderam o acento com o Acordo de 1990?\n\nTransferência — Exercício autoral: classifique a oração destacada em 'Perguntei [se ela viria]' e em 'É importante [que ela venha]'.\nCritérios de resposta:\n• Primeira: objetiva direta.\n• Segunda: subjetiva."
+  },
+  {
+    "id": "ufms_2024_q08",
+    "topicId": "por_texto",
+    "subject": "Português",
+    "chapter": "Fatores de Textualidade",
+    "prompt": "As questões de 06 a 09 referem-se ao texto apresentado a seguir. Os parágrafos estão numerados para facilitar a identificação das palavras ou enunciados referidos na prova.\n\nEnquanto procrastino nas redes sociais, eu vejo sangue, suor e selfies\n\n[1] Acordo em um dia como outro qualquer. Bebo café, molho as plantas, escrevo piadas. Mas uma gota de suor escorrendo pela minha nuca me situa no tempo e no espaço. Moro em um país tropical assolado por uma onda de calor decorrente de mudanças climáticas.\n\n[2] Sento para escrever sobre isso, com o ar-condicionado ligado na máxima potência, porque também não sou de ferro. Procrastino nas redes sociais e vejo sangue, suor e selfies: corpos sem vida de crianças brutalmente vitimadas em Gaza e corpos sarados na praia do Leme.\n\n[3] Não é um dia como outro qualquer. Em meio a uma crise climática e uma crise humanitária, nossas máscaras estão caindo. O que inclusive me remete a uma regra básica de sobrevivência. Quando caem as máscaras de um avião despressurizado, a orientação é colocar a sua máscara primeiro, porque só assim você vai conseguir ajudar outras pessoas.\n\n[4] Se o mundo à nossa volta entra em crise, nosso instinto primário é o de autoproteção, e faz todo o sentido. Aqui não me refiro a padrões de comportamento culturais, estimulados por uma sociedade capitalista e individualista. São duas coisas diferentes, mas sinto que, cada vez mais, confundimos uma com a outra.\n\n[5] Tentando sobreviver, já não sabemos se somos o problema ou a solução. Oscilamos entre os papéis de vítima e vilão, impotentes para reagir a uma realidade brutal, coniventes com ela. A expressão \"não sou de ferro\" vira um escudo impenetrável. Nossa sensibilidade vira justificativa para a indiferença.\n\n[6] O fato de sermos tão contraditórios me lembra o que não podemos perder de vista, a nossa humanidade. É por isso que também me recuso a ser uma fiscal de selfie, ou de foto de biquíni. Lembro um relato da minha mãe, que foi à praia quando minha irmã recém-nascida estava internada em estado grave. Depois de dias ao lado da incubadora, sem comer e sem dormir, minha mãe foi convencida por uma enfermeira a dar um mergulho no mar.\n\n[7] Era um dia de semana, a praia estava vazia, e ela poderia até parecer uma dondoca despreocupada, justo quando enfrentava um dos momentos mais desafiadores da vida dela.\n\n[8] Cada um sobrevive como pode. Mas a melhor estratégia ainda me parece olhar para si, não olhar para o lado, e beber bastante água.\n\n(CANTUÁRIA, Manuela. Folha de S. Paulo, Opinião, 21 nov. 2023. Com adaptações)\n\n08. Sobre o uso de recursos linguísticos em processo de coesão (referência e/ou articulação de sequências) ou de progressão textual, é correto afirmar que:",
+    "options": [
+      {
+        "id": "a",
+        "text": "em [3], os pronomes \"sua\" e \"você\" referem-se direta e especificamente ao leitor, conforme se pode comprovar pelo uso de sequências injuntivas."
+      },
+      {
+        "id": "b",
+        "text": "as palavras \"vilão\" e \"coniventes\" [5] introduzem no texto informações que esclarecem o sentido de \"Quando caem as máscaras\" [3]."
+      },
+      {
+        "id": "c",
+        "text": "no último período de [3], o articulador \"porque\" estabelece relação de causalidade (efeito-causa) entre as orações."
+      },
+      {
+        "id": "d",
+        "text": "em [4], a expressão \"duas coisas diferentes\" refere-se à \"sociedade capitalista e individualista\"."
+      },
+      {
+        "id": "e",
+        "text": "no 1º período de [6], os pronomes \"o\" e \"que\" remetem/referem-se a \"a nossa humanidade\"."
+      }
+    ],
+    "correctOptionId": "e",
+    "difficulty": "hard",
+    "originalPages": [
+      {
+        "page": 5,
+        "url": "/question-media/oficiais/ufms-2024/p05.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFMS_2024_caderno_presencial.pdf",
+      "page": 5,
+      "questionNumber": 8
+    },
+    "examSource": {
+      "board": "UFMS",
+      "year": 2024,
+      "sourceUrl": "https://ingresso.ufms.br/files/2023/12/PSV_UFMS_PB.pdf",
+      "answerKeyUrl": "https://ingresso.ufms.br/files/2023/12/edital_prograd_415.pdf",
+      "phase": "Prova única · objetivas",
+      "version": "Inglês",
+      "questionNumber": 8
+    },
+    "explanation": "Gabarito oficial: E · UFMS 2024 · Inglês · questão 8.\n\nConceito e pré-requisitos\nCoesão referencial por catáfora: o termo aparece depois da palavra que o retoma. Pré-requisito: localizar o referente seguindo a frase até o fim.\n\nResolução por etapas\n1. Identificar dados: Releia [6]: 'me lembra o que não podemos perder de vista, a nossa humanidade'.\n2. Escolher a estratégia: 'O' e 'que' apontam para algo dito em seguida, depois da vírgula: a nossa humanidade (catáfora). É a alternativa E.\n3. Aplicar o conceito: A erra: 'sua' e 'você' em [3] têm valor genérico (qualquer pessoa no avião), não se dirigem especificamente ao leitor.\n4. Justificar: B erra: 'vilão' e 'coniventes' não explicam a queda das máscaras; D erra: as 'duas coisas diferentes' são o instinto de autoproteção e os padrões culturais individualistas.\n5. Conferir: C: o 'porque' de [3] justifica a orientação (é explicativo), em vez de ligar efeito e causa entre fatos. Alternativa E.\n\nPadrão de cobrança e pegadinha\nD usa um trecho vizinho como referente. 'Duas coisas diferentes' resume o que o parágrafo comparou: autoproteção e individualismo cultural.\n\nRevisão ativa — responda sem consultar\n1. O que é catáfora?\n2. Quais são as 'duas coisas diferentes' de [4]?\n\nTransferência — Exercício autoral: escreva uma frase com catáfora usando 'isto'.\nCritérios de resposta:\n• O pronome vem antes do referente.\n• Ex.: 'Só peço isto: que você chegue cedo.'"
+  },
+  {
+    "id": "ufms_2024_q09",
+    "topicId": "por_norma_culta",
+    "subject": "Português",
+    "chapter": "Verbo",
+    "prompt": "As questões de 06 a 09 referem-se ao texto apresentado a seguir. Os parágrafos estão numerados para facilitar a identificação das palavras ou enunciados referidos na prova.\n\nEnquanto procrastino nas redes sociais, eu vejo sangue, suor e selfies\n\n[1] Acordo em um dia como outro qualquer. Bebo café, molho as plantas, escrevo piadas. Mas uma gota de suor escorrendo pela minha nuca me situa no tempo e no espaço. Moro em um país tropical assolado por uma onda de calor decorrente de mudanças climáticas.\n\n[2] Sento para escrever sobre isso, com o ar-condicionado ligado na máxima potência, porque também não sou de ferro. Procrastino nas redes sociais e vejo sangue, suor e selfies: corpos sem vida de crianças brutalmente vitimadas em Gaza e corpos sarados na praia do Leme.\n\n[3] Não é um dia como outro qualquer. Em meio a uma crise climática e uma crise humanitária, nossas máscaras estão caindo. O que inclusive me remete a uma regra básica de sobrevivência. Quando caem as máscaras de um avião despressurizado, a orientação é colocar a sua máscara primeiro, porque só assim você vai conseguir ajudar outras pessoas.\n\n[4] Se o mundo à nossa volta entra em crise, nosso instinto primário é o de autoproteção, e faz todo o sentido. Aqui não me refiro a padrões de comportamento culturais, estimulados por uma sociedade capitalista e individualista. São duas coisas diferentes, mas sinto que, cada vez mais, confundimos uma com a outra.\n\n[5] Tentando sobreviver, já não sabemos se somos o problema ou a solução. Oscilamos entre os papéis de vítima e vilão, impotentes para reagir a uma realidade brutal, coniventes com ela. A expressão \"não sou de ferro\" vira um escudo impenetrável. Nossa sensibilidade vira justificativa para a indiferença.\n\n[6] O fato de sermos tão contraditórios me lembra o que não podemos perder de vista, a nossa humanidade. É por isso que também me recuso a ser uma fiscal de selfie, ou de foto de biquíni. Lembro um relato da minha mãe, que foi à praia quando minha irmã recém-nascida estava internada em estado grave. Depois de dias ao lado da incubadora, sem comer e sem dormir, minha mãe foi convencida por uma enfermeira a dar um mergulho no mar.\n\n[7] Era um dia de semana, a praia estava vazia, e ela poderia até parecer uma dondoca despreocupada, justo quando enfrentava um dos momentos mais desafiadores da vida dela.\n\n[8] Cada um sobrevive como pode. Mas a melhor estratégia ainda me parece olhar para si, não olhar para o lado, e beber bastante água.\n\n(CANTUÁRIA, Manuela. Folha de S. Paulo, Opinião, 21 nov. 2023. Com adaptações)\n\n09. Assinale a alternativa que traz informação correta sobre o emprego de tempos e de modos verbais no texto.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Em [1] e [2], todas as formas verbais no presente do indicativo expressam repetição, conotando fatos costumeiros ou habituais, o que se reforça com o uso do verbo \"procrastinar\"."
+      },
+      {
+        "id": "b",
+        "text": "Em \"poderia\" [7], o futuro do pretérito do indicativo foi empregado em seu sentido temporal, representando um fato posterior ao momento da escrita do texto e anterior a \"enfrentava\"."
+      },
+      {
+        "id": "c",
+        "text": "Em [7], nas formas \"era\", \"estava\", \"enfrentava\", o uso do pretérito imperfeito do indicativo aponta para um passado remoto, produzindo efeito de fantasia, de irrealidade."
+      },
+      {
+        "id": "d",
+        "text": "Em \"situa\" [1], \"sento\" [2], \"procrastino\" [2], o presente do indicativo expressa o sentido de 'agora', ou seja, de fatos simultâneos à escrita do texto."
+      },
+      {
+        "id": "e",
+        "text": "Em \"sabemos\" e \"oscilamos\" [5], o presente do indicativo foi usado como \"presente histórico\", presentificando fatos passados."
+      }
+    ],
+    "correctOptionId": "d",
+    "difficulty": "hard",
+    "originalPages": [
+      {
+        "page": 5,
+        "url": "/question-media/oficiais/ufms-2024/p05.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFMS_2024_caderno_presencial.pdf",
+      "page": 5,
+      "questionNumber": 9
+    },
+    "examSource": {
+      "board": "UFMS",
+      "year": 2024,
+      "sourceUrl": "https://ingresso.ufms.br/files/2023/12/PSV_UFMS_PB.pdf",
+      "answerKeyUrl": "https://ingresso.ufms.br/files/2023/12/edital_prograd_415.pdf",
+      "phase": "Prova única · objetivas",
+      "version": "Inglês",
+      "questionNumber": 9
+    },
+    "explanation": "Gabarito oficial: D · UFMS 2024 · Inglês · questão 9.\n\nConceito e pré-requisitos\nValores do presente (atual, habitual, histórico), do imperfeito e do futuro do pretérito. Pré-requisito: relacionar o tempo verbal ao momento da enunciação.\n\nResolução por etapas\n1. Identificar dados: Em [1] e [2], 'situa', 'sento' e 'procrastino' descrevem ações simultâneas ao momento em que a cronista escreve: presente atual. É a alternativa D.\n2. Escolher a estratégia: A erra: nem todos os presentes de [1] e [2] são habituais ('me situa', 'sento para escrever' são do momento).\n3. Aplicar o conceito: B erra: 'poderia' tem valor de hipótese (poderia parecer), não de tempo futuro em relação a 'enfrentava'.\n4. Justificar: C erra: o imperfeito em [7] narra um fato real da mãe, não fantasia.\n5. Conferir: E erra: 'sabemos' e 'oscilamos' falam do presente da cronista, não presentificam fatos passados. Alternativa D.\n\nPadrão de cobrança e pegadinha\n'Procrastinar' sugere hábito e puxa para A. No texto, porém, a cronista procrastina agora, enquanto escreve.\n\nRevisão ativa — responda sem consultar\n1. O que é presente histórico?\n2. Que valor tem 'poderia' em [7]?\n\nTransferência — Exercício autoral: classifique o presente em 'Em 1500, Cabral chega à Bahia' e em 'Leio o jornal todo dia'.\nCritérios de resposta:\n• Primeiro: presente histórico.\n• Segundo: presente habitual."
+  },
+  {
+    "id": "ufms_2024_q10",
+    "topicId": "por_lit_contemporanea",
+    "subject": "Português",
+    "chapter": "Poesia Brasileira Contemporânea",
+    "prompt": "Leia o poema a seguir para responder às questões 10 e 11.\n\nPeso na cabeça\n\nNa estação\nA mulher carrega uma sacola\nEquilibrada na cabeça\n(Se tivesse ido ao poço\nEstaria carregando uma bilha,\nUma lata d'água;\nSe tivesse ido ao campo\nEstaria carregando uma cesta\nCheia de cajus maduros;\nSe tivesse ido ao córrego\nEstaria carregando uma trouxa de roupa\nLavada na pedra)\n\nMulher\nCarrega o peso do mundo\nNa cabeça.\n\n(NAVEIRA, Raquel. Peso na cabeça. In: Fiandeira. Campo Grande, MS: Life Editora, 2023, p. 38)\n\n10. Assinale a alternativa que analisa corretamente o efeito do(s) recurso(s) expressivo(s) na produção de sentidos no poema.",
+    "options": [
+      {
+        "id": "a",
+        "text": "A repetição da palavra \"mulher\", no singular (2º e antepenúltimo versos), e o uso da hipérbole (dois últimos versos) produzem a representação de uma figura feminina universal e atemporal, caracterizada pelo poder de lutar."
+      },
+      {
+        "id": "b",
+        "text": "O uso da anáfora concorre, em associação com a variação dos espaços e objetos no final dos versos e o verbo de movimento, para a representação do caráter habitual e múltiplo das atividades femininas e do dinamismo da mulher."
+      },
+      {
+        "id": "c",
+        "text": "A expressão \"peso na cabeça\" foi empregada pela poeta em seu sentido denotativo, remetendo, assim, a práticas típicas de mulheres da zona rural e de séculos passados."
+      },
+      {
+        "id": "d",
+        "text": "Nas duas ocorrências da forma verbal \"carrega\" (2º e penúltimo versos), o presente expressa o \"agora\", imitando um flash ou instante fotográfico."
+      },
+      {
+        "id": "e",
+        "text": "O uso dos parênteses e de verbos no subjuntivo ou no futuro do pretérito conotam a limitação do espaço de circulação da mulher no passado."
+      }
+    ],
+    "correctOptionId": "b",
+    "difficulty": "hard",
+    "originalPages": [
+      {
+        "page": 5,
+        "url": "/question-media/oficiais/ufms-2024/p05.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFMS_2024_caderno_presencial.pdf",
+      "page": 5,
+      "questionNumber": 10
+    },
+    "examSource": {
+      "board": "UFMS",
+      "year": 2024,
+      "sourceUrl": "https://ingresso.ufms.br/files/2023/12/PSV_UFMS_PB.pdf",
+      "answerKeyUrl": "https://ingresso.ufms.br/files/2023/12/edital_prograd_415.pdf",
+      "phase": "Prova única · objetivas",
+      "version": "Inglês",
+      "questionNumber": 10
+    },
+    "explanation": "Gabarito oficial: B · UFMS 2024 · Inglês · questão 10.\n\nConceito e pré-requisitos\nAnáfora é a repetição no início de versos; combinada à variação dos complementos, multiplica cenas. Pré-requisito: identificar o que se repete e o que muda.\n\nResolução por etapas\n1. Identificar dados: Repetição: 'Se tivesse ido ao... / Estaria carregando...'.\n2. Escolher a estratégia: Variação: poço/bilha e lata d'água; campo/cesta de cajus; córrego/trouxa de roupa.\n3. Aplicar o conceito: O efeito é mostrar atividades múltiplas e habituais da mulher e seu movimento constante: alternativa B.\n4. Justificar: A erra ao ver hipérbole de 'poder de lutar' numa figura atemporal; C toma 'peso na cabeça' só no sentido literal, e o fim do poema o torna figurado ('o peso do mundo').\n5. Conferir: D e E erram: 'carrega' não é instantâneo fotográfico, e os parênteses com hipóteses ampliam os espaços, não os limitam. Alternativa B.\n\nPadrão de cobrança e pegadinha\nC ignora a virada final. 'Peso na cabeça' começa literal (a sacola) e termina figurado ('o peso do mundo').\n\nRevisão ativa — responda sem consultar\n1. Que estrutura se repete no poema?\n2. Como os dois últimos versos mudam o sentido do título?\n\nTransferência — Exercício autoral: escreva três versos com anáfora mostrando trabalhos diferentes de uma mesma pessoa.\nCritérios de resposta:\n• Repetição no início dos versos.\n• Variação de trabalho ou lugar em cada verso."
+  },
+  {
+    "id": "ufms_2024_q11",
+    "topicId": "por_lit_contemporanea",
+    "subject": "Português",
+    "chapter": "Artes Plásticas Brasileiras",
+    "prompt": "Leia o poema a seguir para responder às questões 10 e 11.\n\nPeso na cabeça\n\nNa estação\nA mulher carrega uma sacola\nEquilibrada na cabeça\n(Se tivesse ido ao poço\nEstaria carregando uma bilha,\nUma lata d'água;\nSe tivesse ido ao campo\nEstaria carregando uma cesta\nCheia de cajus maduros;\nSe tivesse ido ao córrego\nEstaria carregando uma trouxa de roupa\nLavada na pedra)\n\nMulher\nCarrega o peso do mundo\nNa cabeça.\n\n(NAVEIRA, Raquel. Peso na cabeça. In: Fiandeira. Campo Grande, MS: Life Editora, 2023, p. 38)\n\n11. Em \"momentos de metalinguagem\" (e de prosa) de Fiandeira, a autora escreve: \"[...] escritores são como prisioneiros numa cadeia, comunicando-se uns com os outros através de códigos e sinais sigilosos. É formidável a intertextualidade\" (NAVEIRA, 2023, p. 16). Ela também deixa explícito seu interesse pelo diálogo com produtores de outras artes. Nessa seara, e consideradas as imagens tecidas no poema, podemos identificar uma relação intertextual com obras clássicas de:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Candido Portinari."
+      },
+      {
+        "id": "b",
+        "text": "Claude Monet."
+      },
+      {
+        "id": "c",
+        "text": "Anita Malfatti."
+      },
+      {
+        "id": "d",
+        "text": "Aleijadinho."
+      },
+      {
+        "id": "e",
+        "text": "Van Gogh."
+      }
+    ],
+    "correctOptionId": "a",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 6,
+        "url": "/question-media/oficiais/ufms-2024/p06.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFMS_2024_caderno_presencial.pdf",
+      "page": 6,
+      "questionNumber": 11
+    },
+    "examSource": {
+      "board": "UFMS",
+      "year": 2024,
+      "sourceUrl": "https://ingresso.ufms.br/files/2023/12/PSV_UFMS_PB.pdf",
+      "answerKeyUrl": "https://ingresso.ufms.br/files/2023/12/edital_prograd_415.pdf",
+      "phase": "Prova única · objetivas",
+      "version": "Inglês",
+      "questionNumber": 11
+    },
+    "explanation": "Gabarito oficial: A · UFMS 2024 · Inglês · questão 11.\n\nConceito e pré-requisitos\nIntertextualidade entre poesia e pintura: imagens de mulheres do povo carregando peso na cabeça (latas d'água, trouxas de roupa) dialogam com a obra de Candido Portinari, pintor do trabalhador brasileiro. Pré-requisito: conhecer os temas dos pintores citados.\n\nResolução por etapas\n1. Identificar dados: Retome as imagens do poema: lata d'água, cesta de cajus, trouxa de roupa lavada na pedra, mulher do povo.\n2. Escolher a estratégia: Esse repertório (lavadeiras, retirantes, trabalho popular) é marca de Candido Portinari.\n3. Aplicar o conceito: O gabarito oficial é A.\n4. Justificar: Monet (impressionismo francês, paisagens) e Van Gogh não tematizam o trabalho popular brasileiro; Anita Malfatti é associada à vanguarda modernista; Aleijadinho é escultor do barroco mineiro.\n5. Conferir: Alternativa A.\n\nPadrão de cobrança e pegadinha\nVan Gogh também pintou camponeses, e isso atrai. O poema, porém, é brasileiro nas imagens (caju, bilha, lata d'água), e a autora declara diálogo com artistas próximos dessa realidade.\n\nRevisão ativa — responda sem consultar\n1. Que temas marcam a pintura de Portinari?\n2. Que imagens do poema sustentam o diálogo?\n\nTransferência — Exercício autoral: descreva em duas linhas uma cena que um poema e uma pintura de Portinari poderiam compartilhar.\nCritérios de resposta:\n• Cena de trabalho popular brasileiro.\n• Elemento concreto (lata d'água, roupa, enxada)."
+  },
+  {
+    "id": "ufms_2024_q12",
+    "topicId": "por_lit_romantismo_realismo",
+    "subject": "Português",
+    "chapter": "A Estética Romântica: Poesia",
+    "prompt": "12. Assinale a alternativa que traz informações corretas sobre I-Juca Pirama.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Movido por forte sentimento de honra e pelo respeito às tradições culturais dos povos indígenas, um pai da \"tribo\" tupi não só obriga o filho a aceitar ser morto por invadir o espaço de uma tribo inimiga como também lança sobre ele uma maldição, condenando-o a viver errante pelas florestas, como atestam os versos \"da tribo pujante/que agora anda errante\"."
+      },
+      {
+        "id": "b",
+        "text": "Em busca de alimento para si e para o pai (sobreviventes da \"tribo\" tupi, em extinção), um jovem guerreiro se perde na mata. Surpreendido por índios timbiras, ele luta bravamente e, como recompensa, ganha o direito de voltar e trazer seu pai para a nova tribo, onde vão desfrutar da hospitalidade timbira, validando o mito do bom selvagem."
+      },
+      {
+        "id": "c",
+        "text": "Numa ruptura com imagens elaboradas em períodos anteriores da literatura brasileira, o indígena ganha contornos de herói na representação que dele é construída quase ao final do poema: o guerreiro tupi torna-se realmente \"I-Juca-Pirama\" ('digno de ser morto') quando reage e luta, sozinho, contra os timbiras."
+      },
+      {
+        "id": "d",
+        "text": "Durante a prática do convívio com a natureza que o identifica, um jovem indígena da \"tribo\" tupi acaba entrando em terreno inimigo. Condenado a ser devorado por canibais timbiras, ele pede clemência, mas só consegue o perdão quando se oferece para ser escravo deles, recebendo o nome de I-Juca Pirama."
+      },
+      {
+        "id": "e",
+        "text": "Perdido nas matas, um guerreiro tupi invade o território timbira e, por força da tradição desses povos, é preso e condenado à morte, porém o chefe timbira, ao saber que ele cuida do pai, velho e cego, liberta-o, demonstrando grandeza de caráter, numa retomada do mito do bom selvagem."
+      }
+    ],
+    "correctOptionId": "c",
+    "difficulty": "hard",
+    "originalPages": [
+      {
+        "page": 6,
+        "url": "/question-media/oficiais/ufms-2024/p06.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFMS_2024_caderno_presencial.pdf",
+      "page": 6,
+      "questionNumber": 12
+    },
+    "examSource": {
+      "board": "UFMS",
+      "year": 2024,
+      "sourceUrl": "https://ingresso.ufms.br/files/2023/12/PSV_UFMS_PB.pdf",
+      "answerKeyUrl": "https://ingresso.ufms.br/files/2023/12/edital_prograd_415.pdf",
+      "phase": "Prova única · objetivas",
+      "version": "Inglês",
+      "questionNumber": 12
+    },
+    "explanation": "Gabarito oficial: C · UFMS 2024 · Inglês · questão 12.\n\nConceito e pré-requisitos\nEm I-Juca Pirama (Gonçalves Dias, 1851), o guerreiro tupi preso pelos timbiras pede para cuidar do pai cego, é libertado, mas o pai o amaldiçoa pela 'covardia'; ele então luta sozinho e se torna 'digno de ser morto'. Pré-requisito: indianismo romântico.\n\nResolução por etapas\n1. Identificar dados: Recorde o enredo: preso pelos timbiras, o tupi chora e pede liberdade para cuidar do pai cego e velho.\n2. Escolher a estratégia: Libertado, volta ao pai, que o amaldiçoa por ter chorado diante do inimigo.\n3. Aplicar o conceito: Para recuperar a honra, o filho luta sozinho contra os timbiras e, então, é reconhecido como herói: é o que diz a alternativa C, gabarito oficial.\n4. Justificar: A e D erram a sequência (a maldição vem depois e o filho não pede clemência para ser escravo); B e E erram o desfecho (não há 'direito de voltar' como recompensa nem libertação por bondade do chefe como fim da história).\n5. Conferir: Alternativa C.\n\nPadrão de cobrança e pegadinha\nE descreve corretamente um momento do poema (o chefe timbira o liberta por cuidar do pai), mas o apresenta como desfecho. O clímax é a luta solitária que restaura a honra.\n\nRevisão ativa — responda sem consultar\n1. O que significa 'I-Juca Pirama'?\n2. Por que o pai amaldiçoa o filho?\n\nTransferência — Exercício autoral: explique por que o tupi só se torna herói ao final, à luz do código de honra indígena idealizado pelo Romantismo.\nCritérios de resposta:\n• Chorar diante do inimigo era desonra.\n• A luta solitária prova coragem e o torna digno da morte ritual."
+  },
+  {
+    "id": "ufms_2024_q13",
+    "topicId": "por_lit_modernismo",
+    "subject": "Português",
+    "chapter": "Segunda Geração Modernista: Prosa",
+    "prompt": "Os três enunciados a seguir (em itálico) pertencem à obra Água funda e correspondem aos três parágrafos que encerram o terceiro capítulo, em que é narrado um fato do passado – \"[Sinhá] Vendeu tudo, aprontou as malas e foi embora.\" (p. 52) –, e vêm antes de um novo fato, \"presente\": \"O resto da história é de agora. A Companhia mandou um homem tomar conta disto tudo\" (p. 55), cujos desdobramentos são relatados no quarto capítulo.\n\nLeiamos os três enunciados referidos:\n\"A gente passa nesta vida, como canoa em água funda. Passa. A água bole um pouco. E depois não fica mais nada.\nE quando alguém mexe com varejão no lodo e turva a correnteza, isso também não tem importância.\nÁgua vem, água vai, tudo fica no mesmo outra vez.\"\n(GUIMARÃES, 2018, p. 53)\n\n13. Pela leitura global do romance e considerando seu contexto de produção, é correto interpretar que, além de sugerirem o caráter cíclico dos eventos históricos, os trechos mencionados deixam implícita uma alusão à:",
+    "options": [
+      {
+        "id": "a",
+        "text": "crise existencial da narradora em face de sua condição social e étnico-racial."
+      },
+      {
+        "id": "b",
+        "text": "persistência de relações de dominação, independente de mudanças históricas"
+      },
+      {
+        "id": "c",
+        "text": "capacidade de resignação do homem do campo, retomando o mito do bom selvagem."
+      },
+      {
+        "id": "d",
+        "text": "persistência das superstições no imaginário dos habitantes de regiões interioranas do Brasil."
+      },
+      {
+        "id": "e",
+        "text": "falta de reconhecimento, pelo público brasileiro, da qualidade das obras literárias de autoria feminina."
+      }
+    ],
+    "correctOptionId": "b",
+    "difficulty": "hard",
+    "originalPages": [
+      {
+        "page": 6,
+        "url": "/question-media/oficiais/ufms-2024/p06.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFMS_2024_caderno_presencial.pdf",
+      "page": 6,
+      "questionNumber": 13
+    },
+    "examSource": {
+      "board": "UFMS",
+      "year": 2024,
+      "sourceUrl": "https://ingresso.ufms.br/files/2023/12/PSV_UFMS_PB.pdf",
+      "answerKeyUrl": "https://ingresso.ufms.br/files/2023/12/edital_prograd_415.pdf",
+      "phase": "Prova única · objetivas",
+      "version": "Inglês",
+      "questionNumber": 13
+    },
+    "explanation": "Gabarito oficial: B · UFMS 2024 · Inglês · questão 13.\n\nConceito e pré-requisitos\nEm Água funda (Ruth Guimarães, 1946), a imagem da água que volta ao mesmo depois de turvada sugere ciclos e a permanência das relações de dominação, mesmo com troca de donos (da Sinhá à Companhia). Pré-requisito: o enredo em dois tempos.\n\nResolução por etapas\n1. Identificar dados: Localize os trechos: entre o fim da era da Sinhá (vendeu tudo) e a chegada da Companhia (o 'presente').\n2. Escolher a estratégia: A imagem: a canoa passa, a água se agita e volta ao mesmo; alguém turva a correnteza e 'tudo fica no mesmo outra vez'.\n3. Aplicar o conceito: Mudam os donos, persistem as relações de mando sobre os trabalhadores: alternativa B, gabarito oficial.\n4. Justificar: A atribui à narradora uma crise existencial; C retoma o mito do bom selvagem; D fala de superstições; E fala da recepção da obra. Nada disso é o que os trechos sugerem.\n5. Conferir: Alternativa B.\n\nPadrão de cobrança e pegadinha\nD é tema real de Água funda (há crenças e superstições na obra), e por isso atrai. Os trechos citados, porém, falam de mudança e permanência entre dois regimes de mando.\n\nRevisão ativa — responda sem consultar\n1. Que fato separa o 'passado' do 'presente' na narrativa?\n2. Que sentido tem 'tudo fica no mesmo outra vez'?\n\nTransferência — Exercício autoral: relacione a frase 'Água vem, água vai, tudo fica no mesmo' a uma situação histórica brasileira de troca de poder sem mudança social.\nCritérios de resposta:\n• Situação concreta (ex.: abolição sem reforma agrária).\n• Mostra mudança formal e permanência das desigualdades."
+  },
+  {
+    "id": "ufms_2024_q14",
+    "topicId": "por_lit_modernismo",
+    "subject": "Português",
+    "chapter": "Segunda Geração Modernista: Prosa",
+    "prompt": "14. Sobre Água funda, de Ruth Guimarães, é correto afirmar que:",
+    "options": [
+      {
+        "id": "a",
+        "text": "ao atribuir voz ao povo da roça e ficcionalizar a vida no campo e os tipos que ali circulam, o romance insere-se num regionalismo político-militante, dialogando com o projeto estético do modernismo."
+      },
+      {
+        "id": "b",
+        "text": "por meio de um narrador cético, a obra questiona a credulidade ingênua e medrosa do homem da roça, que assume o fantástico e o destino como explicações do real e, assim, submete-se ao poder e aos abusos dos usineiros."
+      },
+      {
+        "id": "c",
+        "text": "por meio de representações estereotipadas de pessoas e aspectos culturais regionais, o romance aborda, de forma humorística, os temas da morte e da loucura, desconstruindo as estéticas do realismo fantástico e do ultrarromantismo."
+      },
+      {
+        "id": "d",
+        "text": "retomando procedimentos característicos da cultura oral e investindo na verossimilhança, o narrador instaura, na obra, um ouvinte (narratário) – referido como \"moço\" – com quem finge dialogar, seja para responder a uma suposta pergunta, seja para contar história(s) que viu, ouviu ou vivenciou."
+      },
+      {
+        "id": "e",
+        "text": "a escolha de um narrador onisciente, externo e alheio à realidade descrita, com falas sempre expressas em português culto, reforça a coerência da autora diante da realidade representada na obra e concorre para garantir a verossimilhança dos relatos e o projeto estético do regionalismo modernista."
+      }
+    ],
+    "correctOptionId": "d",
+    "difficulty": "hard",
+    "originalPages": [
+      {
+        "page": 6,
+        "url": "/question-media/oficiais/ufms-2024/p06.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFMS_2024_caderno_presencial.pdf",
+      "page": 6,
+      "questionNumber": 14
+    },
+    "examSource": {
+      "board": "UFMS",
+      "year": 2024,
+      "sourceUrl": "https://ingresso.ufms.br/files/2023/12/PSV_UFMS_PB.pdf",
+      "answerKeyUrl": "https://ingresso.ufms.br/files/2023/12/edital_prograd_415.pdf",
+      "phase": "Prova única · objetivas",
+      "version": "Inglês",
+      "questionNumber": 14
+    },
+    "explanation": "Gabarito oficial: D · UFMS 2024 · Inglês · questão 14.\n\nConceito e pré-requisitos\nÁgua funda tem narrador que imita a contação oral: dirige-se a um ouvinte ('moço'), responde a perguntas supostas e conta o que viu e ouviu. Pré-requisito: diferenciar narrador onisciente externo de narrador-contador.\n\nResolução por etapas\n1. Identificar dados: Recorde a voz narrativa: alguém da região conta a história a um interlocutor chamado de 'moço'.\n2. Escolher a estratégia: Ela retoma procedimentos da cultura oral e investe na verossimilhança de quem viu e ouviu: alternativa D.\n3. Aplicar o conceito: E erra: o narrador não é onisciente externo nem fala em português culto; a fala é popular.\n4. Justificar: A e B atribuem à obra um regionalismo 'político-militante' e um narrador cético que despreza a crença popular, o que não corresponde ao tom da narrativa.\n5. Conferir: C erra: a obra não é humorística nem desconstrói o realismo fantástico. Alternativa D.\n\nPadrão de cobrança e pegadinha\nE descreve o narrador de muitos romances regionalistas de 1930. Água funda se destaca justamente por dar a voz a um contador do povo.\n\nRevisão ativa — responda sem consultar\n1. A quem o narrador de Água funda se dirige?\n2. Que efeito a oralidade produz na verossimilhança?\n\nTransferência — Exercício autoral: escreva duas frases de abertura de um conto no estilo de um contador que se dirige ao ouvinte.\nCritérios de resposta:\n• Vocativo ou pergunta ao ouvinte.\n• Marcas de oralidade ('pois é', 'vou contar')."
+  },
+  {
+    "id": "ufms_2024_q15",
+    "topicId": "por_lit_romantismo_realismo",
+    "subject": "Português",
+    "chapter": "A Estética Romântica: Prosa",
+    "prompt": "15. Assinale a alternativa que traz informações corretas sobre o romance Úrsula, de Maria Firmina dos Reis.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ao encaixar narrativas em que ex-escravos têm vez e voz para contar suas histórias de vida, a autora faz dessa técnica um instrumento de valorização do tempo psicológico, em prejuízo da cronologia do relato."
+      },
+      {
+        "id": "b",
+        "text": "O tema central do romance, conforme se subentende do/no título, é a valorização do lugar social destinado ao sujeito feminino na sociedade da época, antecipando, em pleno século XIX, o protagonismo da mulher."
+      },
+      {
+        "id": "c",
+        "text": "Governada pelo ideal nacionalista de uma literatura comprometida com a construção de uma identidade nacional, a obra prioriza descrições detalhadas e ufanistas da natureza brasileira, em detrimento do enredo e dos personagens."
+      },
+      {
+        "id": "d",
+        "text": "Em consonância com a estética romântica que florescia na literatura brasileira em meados do século XIX, a mulher e o negro, na condição de personagens que falam e (re)agem, rompem com o mandonismo patriarcal e escravista vigente no país."
+      },
+      {
+        "id": "e",
+        "text": "Nos relatos construídos pela voz de um personagem secundário (Susana) sobre suas vivências, (d)enunciam-se as opressões praticadas contra ela: como mulher e como negra, sujeita à escravidão e a outras situações de exploração, humilhação e privação."
+      }
+    ],
+    "correctOptionId": "e",
+    "difficulty": "hard",
+    "originalPages": [
+      {
+        "page": 7,
+        "url": "/question-media/oficiais/ufms-2024/p07.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFMS_2024_caderno_presencial.pdf",
+      "page": 7,
+      "questionNumber": 15
+    },
+    "examSource": {
+      "board": "UFMS",
+      "year": 2024,
+      "sourceUrl": "https://ingresso.ufms.br/files/2023/12/PSV_UFMS_PB.pdf",
+      "answerKeyUrl": "https://ingresso.ufms.br/files/2023/12/edital_prograd_415.pdf",
+      "phase": "Prova única · objetivas",
+      "version": "Inglês",
+      "questionNumber": 15
+    },
+    "explanation": "Gabarito oficial: E · UFMS 2024 · Inglês · questão 15.\n\nConceito e pré-requisitos\nEm Úrsula (Maria Firmina dos Reis, 1859), personagens escravizados ganham voz própria; o relato de Mãe Susana sobre sua captura na África denuncia a escravidão. Pré-requisito: leitura da obra.\n\nResolução por etapas\n1. Identificar dados: Recorde o capítulo de Susana: ela conta sua vida livre na África, a captura, a travessia no navio negreiro e a escravidão.\n2. Escolher a estratégia: O relato, na voz de uma personagem secundária, denuncia opressões de gênero, raça e condição: alternativa E.\n3. Aplicar o conceito: A erra: o relato encaixado não prejudica a cronologia em favor do tempo psicológico.\n4. Justificar: B erra: o título nomeia a protagonista, mas o tema central não é a valorização do lugar social da mulher; ela é vítima do patriarcado.\n5. Conferir: C e D erram: a obra não prioriza descrições ufanistas, e mulher e negro não 'rompem' com o mandonismo; são vencidos por ele. Alternativa E.\n\nPadrão de cobrança e pegadinha\nD soa progressista e próximo da intenção da autora. O enredo, porém, termina com a derrota da mulher e dos escravizados, e a denúncia está justamente nisso.\n\nRevisão ativa — responda sem consultar\n1. Quem narra a captura na África em Úrsula?\n2. Por que Úrsula é considerado romance abolicionista?\n\nTransferência — Exercício autoral: explique por que dar voz a uma personagem escravizada era um gesto incomum em 1859.\nCritérios de resposta:\n• A literatura da época representava o escravizado de fora.\n• Susana narra a própria experiência e denuncia o sistema."
+  },
+  {
+    "id": "ufms_2024_q16",
+    "topicId": "mat_aritmetica_proporcionalidade",
+    "subject": "Matemática",
+    "chapter": "Razão e Proporção",
+    "prompt": "Texto para as questões 16 e 17.\nMarcus é um jardineiro dedicado, possuindo todas as suas máquinas movidas a combustível misturado a óleo dois tempos. Em um momento de crise e sem muito dinheiro para comprar óleo dois tempos, resolveu vasculhar suas coisas para ver se encontrava algum restinho de óleo. Encontrou três tipos de óleo:\n• 100 ml de óleo que usa mistura na proporção (óleo/combustível) 1:25;\n• 100 ml de óleo que usa mistura na proporção (óleo/combustível) 1:40; e\n• 10 ml de óleo que usa mistura na proporção (óleo/combustível) 1:50.\nApós verificar a quantia de óleo encontrado, pegou um galão grande o suficiente para colocar todo o combustível e foi ao posto de combustível comprar a quantia necessária.\n\n16. A quantidade exata de combustível que Marcus deve comprar para misturar todo óleo dois tempos que encontrou é de:",
+    "options": [
+      {
+        "id": "a",
+        "text": "3 litros."
+      },
+      {
+        "id": "b",
+        "text": "3,5 litros."
+      },
+      {
+        "id": "c",
+        "text": "5 litros."
+      },
+      {
+        "id": "d",
+        "text": "5,5 litros."
+      },
+      {
+        "id": "e",
+        "text": "7 litros."
+      }
+    ],
+    "correctOptionId": "e",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 7,
+        "url": "/question-media/oficiais/ufms-2024/p07.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFMS_2024_caderno_presencial.pdf",
+      "page": 7,
+      "questionNumber": 16
+    },
+    "examSource": {
+      "board": "UFMS",
+      "year": 2024,
+      "sourceUrl": "https://ingresso.ufms.br/files/2023/12/PSV_UFMS_PB.pdf",
+      "answerKeyUrl": "https://ingresso.ufms.br/files/2023/12/edital_prograd_415.pdf",
+      "phase": "Prova única · objetivas",
+      "version": "Inglês",
+      "questionNumber": 16
+    },
+    "explanation": "Gabarito oficial: E · UFMS 2024 · Inglês · questão 16.\n\nConceito e pré-requisitos\nProporção óleo:combustível 1:k significa k partes de combustível para cada parte de óleo. Pré-requisito: converter mL em L.\n\nResolução por etapas\n1. Identificar dados: Óleo 1:25 → 100 · 25 = 2.500 mL de combustível.\n2. Escolher a estratégia: Óleo 1:40 → 100 · 40 = 4.000 mL.\n3. Aplicar o conceito: Óleo 1:50 → 10 · 50 = 500 mL.\n4. Justificar: Total: 2.500 + 4.000 + 500 = 7.000 mL = 7 L.\n5. Conferir: Alternativa E.\n\nPadrão de cobrança e pegadinha\nAplicar uma única proporção média aos 210 mL de óleo. Cada óleo tem sua própria proporção, e as contas são separadas.\n\nRevisão ativa — responda sem consultar\n1. O que significa a proporção 1:40?\n2. Quantos mL há em 7 L?\n\nTransferência — Exercício autoral: quanto combustível é preciso para 50 mL de óleo 1:25 e 30 mL de óleo 1:50?\nCritérios de resposta:\n• 1.250 mL + 1.500 mL.\n• 2.750 mL = 2,75 L."
+  },
+  {
+    "id": "ufms_2024_q17",
+    "topicId": "mat_aritmetica_proporcionalidade",
+    "subject": "Matemática",
+    "chapter": "Razão e Proporção",
+    "prompt": "Texto para as questões 16 e 17.\nMarcus é um jardineiro dedicado, possuindo todas as suas máquinas movidas a combustível misturado a óleo dois tempos. Em um momento de crise e sem muito dinheiro para comprar óleo dois tempos, resolveu vasculhar suas coisas para ver se encontrava algum restinho de óleo. Encontrou três tipos de óleo:\n• 100 ml de óleo que usa mistura na proporção (óleo/combustível) 1:25;\n• 100 ml de óleo que usa mistura na proporção (óleo/combustível) 1:40; e\n• 10 ml de óleo que usa mistura na proporção (óleo/combustível) 1:50.\nApós verificar a quantia de óleo encontrado, pegou um galão grande o suficiente para colocar todo o combustível e foi ao posto de combustível comprar a quantia necessária.\n\n17. Após efetuar a mistura dos óleos no combustível, Marcus ficou curioso em saber qual seria a proporção dessa mistura (óleo/combustível). Logo, fez seus cálculos e percebeu que essa mistura estava na proporção:",
+    "options": [
+      {
+        "id": "a",
+        "text": "1:10."
+      },
+      {
+        "id": "b",
+        "text": "2:30."
+      },
+      {
+        "id": "c",
+        "text": "3:100."
+      },
+      {
+        "id": "d",
+        "text": "4:700."
+      },
+      {
+        "id": "e",
+        "text": "5:721."
+      }
+    ],
+    "correctOptionId": "c",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 8,
+        "url": "/question-media/oficiais/ufms-2024/p08.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFMS_2024_caderno_presencial.pdf",
+      "page": 8,
+      "questionNumber": 17
+    },
+    "examSource": {
+      "board": "UFMS",
+      "year": 2024,
+      "sourceUrl": "https://ingresso.ufms.br/files/2023/12/PSV_UFMS_PB.pdf",
+      "answerKeyUrl": "https://ingresso.ufms.br/files/2023/12/edital_prograd_415.pdf",
+      "phase": "Prova única · objetivas",
+      "version": "Inglês",
+      "questionNumber": 17
+    },
+    "explanation": "Gabarito oficial: C · UFMS 2024 · Inglês · questão 17.\n\nConceito e pré-requisitos\nA proporção da mistura total é a razão entre o óleo total e o combustível total, simplificada. Pré-requisito: simplificar razões.\n\nResolução por etapas\n1. Identificar dados: Óleo total: 100 + 100 + 10 = 210 mL.\n2. Escolher a estratégia: Combustível total (questão anterior): 7.000 mL.\n3. Aplicar o conceito: Razão: 210 : 7.000.\n4. Justificar: Dividindo por 70: 3 : 100.\n5. Conferir: Alternativa C.\n\nPadrão de cobrança e pegadinha\nSomar as proporções (1:25 + 1:40 + 1:50) ou tirar a média delas. A proporção da mistura sai das quantidades totais.\n\nRevisão ativa — responda sem consultar\n1. Qual o óleo total?\n2. Por que não se pode tirar a média das proporções?\n\nTransferência — Exercício autoral: misturam-se 2 L de suco concentrado 1:4 (suco:água) com 1 L de concentrado 1:9. Qual a proporção final suco:água?\nCritérios de resposta:\n• Água: 8 L + 9 L = 17 L; suco: 3 L.\n• 3 : 17."
+  },
+  {
+    "id": "ufms_2024_q18",
+    "topicId": "mat_dados_probabilidade",
+    "subject": "Matemática",
+    "chapter": "Estatística Descritiva",
+    "prompt": "18. Um grupo de pessoas formado por adultos e crianças foi resgatado após se perderem em uma excursão no Pantanal no município de Corumbá em Mato Grosso do Sul. Logo após o resgate, foi feita uma triagem para verificação do estado de saúde dos resgatados. Alguns estavam visivelmente abaixo do peso, e muitos apresentavam sinais de desidratação. Após a triagem, identificou-se que a média de peso dos adultos era de 65 quilogramas e a média das crianças era de 41 quilogramas. Sabendo que 80% dos resgatados eram adultos, é correto afirmar que a média de peso do grupo resgatado era de:",
+    "options": [
+      {
+        "id": "a",
+        "text": "60,0 kg."
+      },
+      {
+        "id": "b",
+        "text": "60,2 kg."
+      },
+      {
+        "id": "c",
+        "text": "61,0 kg."
+      },
+      {
+        "id": "d",
+        "text": "61,2 kg."
+      },
+      {
+        "id": "e",
+        "text": "62,0 kg."
+      }
+    ],
+    "correctOptionId": "b",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 8,
+        "url": "/question-media/oficiais/ufms-2024/p08.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFMS_2024_caderno_presencial.pdf",
+      "page": 8,
+      "questionNumber": 18
+    },
+    "examSource": {
+      "board": "UFMS",
+      "year": 2024,
+      "sourceUrl": "https://ingresso.ufms.br/files/2023/12/PSV_UFMS_PB.pdf",
+      "answerKeyUrl": "https://ingresso.ufms.br/files/2023/12/edital_prograd_415.pdf",
+      "phase": "Prova única · objetivas",
+      "version": "Inglês",
+      "questionNumber": 18
+    },
+    "explanation": "Gabarito oficial: B · UFMS 2024 · Inglês · questão 18.\n\nConceito e pré-requisitos\nMédia ponderada: cada média de grupo pesa pela fração do grupo no total. Pré-requisito: porcentagem como peso.\n\nResolução por etapas\n1. Identificar dados: Pesos: adultos 80% (0,8), crianças 20% (0,2).\n2. Escolher a estratégia: Média: 0,8 · 65 + 0,2 · 41.\n3. Aplicar o conceito: 52 + 8,2 = 60,2 kg.\n4. Justificar: Confira: o resultado fica mais perto de 65, porque os adultos são maioria.\n5. Conferir: Alternativa B.\n\nPadrão de cobrança e pegadinha\nCalcular a média simples (65 + 41)/2 = 53, ignorando que há quatro adultos para cada criança.\n\nRevisão ativa — responda sem consultar\n1. O que é média ponderada?\n2. Por que o resultado fica mais perto de 65?\n\nTransferência — Exercício autoral: numa turma, 60% tiraram média 7 e 40% média 5. Qual a média da turma?\nCritérios de resposta:\n• 0,6 · 7 + 0,4 · 5.\n• 6,2."
+  },
+  {
+    "id": "ufms_2024_q19",
+    "topicId": "mat_aritmetica_proporcionalidade",
+    "subject": "Matemática",
+    "chapter": "Porcentagem",
+    "prompt": "Texto para a questão 19.\n\"Custeio Antecipado Safra Verão 2023/2024.\nO Crédito Custeio Antecipado CAIXA é feito para cobrir despesas da produção agrícola, tais como aquisição de insumos, sementes, fertilizantes e defensivos.\nO crédito Custeio Antecipado CAIXA permite que os produtores rurais façam o planejamento da próxima safra, ainda no primeiro semestre de 2023. A antecipação de recursos facilita a programação financeira e a negociação de descontos na compra de insumos.\nO crédito atende aos Produtores Rurais Pessoa Física e Jurídica e às Cooperativas de Produção Agropecuária que cultivem soja, milho, arroz, algodão, feijão, amendoim ou demais culturas da safra verão.\nAs taxas de juros são a partir de 4,5% ao ano para os produtores rurais do Programa Nacional de Fortalecimento da Agricultura Familiar (PRONAF).\"\n\n19. Dona Madalena fez uma análise de crédito junto ao banco e ficou sabendo que sua capacidade de pagamento permite pegar um custeio para sua área de apenas R$250.000,00, com carência de dois anos para iniciar o pagamento. Considerando as informações do texto acima, o valor que Dona Madalena irá pagar se quitar seu custeio exatamente ao final da carência será de: (considere regime de juros simples)",
+    "options": [
+      {
+        "id": "a",
+        "text": "R$ 262.500,00."
+      },
+      {
+        "id": "b",
+        "text": "R$ 265.000,00."
+      },
+      {
+        "id": "c",
+        "text": "R$ 268.200,00."
+      },
+      {
+        "id": "d",
+        "text": "R$ 270.000,00."
+      },
+      {
+        "id": "e",
+        "text": "R$ 272.500,00."
+      }
+    ],
+    "correctOptionId": "e",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 8,
+        "url": "/question-media/oficiais/ufms-2024/p08.webp"
+      },
+      {
+        "page": 9,
+        "url": "/question-media/oficiais/ufms-2024/p09.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFMS_2024_caderno_presencial.pdf",
+      "page": 8,
+      "questionNumber": 19
+    },
+    "examSource": {
+      "board": "UFMS",
+      "year": 2024,
+      "sourceUrl": "https://ingresso.ufms.br/files/2023/12/PSV_UFMS_PB.pdf",
+      "answerKeyUrl": "https://ingresso.ufms.br/files/2023/12/edital_prograd_415.pdf",
+      "phase": "Prova única · objetivas",
+      "version": "Inglês",
+      "questionNumber": 19
+    },
+    "explanation": "Gabarito oficial: E · UFMS 2024 · Inglês · questão 19.\n\nConceito e pré-requisitos\nJuros simples: J = C · i · t; montante M = C(1 + i·t). Pré-requisito: ler a taxa e o prazo no texto.\n\nResolução por etapas\n1. Identificar dados: Capital: R$ 250.000; taxa (PRONAF): 4,5% ao ano; prazo: 2 anos.\n2. Escolher a estratégia: Juros: 250.000 · 0,045 · 2 = 22.500.\n3. Aplicar o conceito: Montante: 250.000 + 22.500 = 272.500.\n4. Justificar: Pagamento ao final da carência: R$ 272.500,00.\n5. Conferir: Alternativa E.\n\nPadrão de cobrança e pegadinha\nCalcular só um ano (262.500, alternativa A) ou usar juros compostos quando o enunciado pede simples.\n\nRevisão ativa — responda sem consultar\n1. Qual a fórmula do montante a juros simples?\n2. Onde está a taxa no texto?\n\nTransferência — Exercício autoral: e se fossem 3 anos a 4,5% ao ano, juros simples?\nCritérios de resposta:\n• J = 250.000 · 0,045 · 3 = 33.750.\n• M = 283.750."
+  },
+  {
+    "id": "ufms_2024_q20",
+    "topicId": "mat_funcoes",
+    "subject": "Matemática",
+    "chapter": "Transformações em Gráficos de Funções",
+    "prompt": "20. A menor área compreendida entre as funções reais f(x) = |x − 2| e g(x) = x/3 + 2, em unidades de área, é igual a:",
+    "options": [
+      {
+        "id": "a",
+        "text": "6 ua."
+      },
+      {
+        "id": "b",
+        "text": "6,5 ua."
+      },
+      {
+        "id": "c",
+        "text": "8 ua."
+      },
+      {
+        "id": "d",
+        "text": "8,5 ua."
+      },
+      {
+        "id": "e",
+        "text": "9 ua."
+      }
+    ],
+    "correctOptionId": "c",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 9,
+        "url": "/question-media/oficiais/ufms-2024/p09.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFMS_2024_caderno_presencial.pdf",
+      "page": 9,
+      "questionNumber": 20
+    },
+    "examSource": {
+      "board": "UFMS",
+      "year": 2024,
+      "sourceUrl": "https://ingresso.ufms.br/files/2023/12/PSV_UFMS_PB.pdf",
+      "answerKeyUrl": "https://ingresso.ufms.br/files/2023/12/edital_prograd_415.pdf",
+      "phase": "Prova única · objetivas",
+      "version": "Inglês",
+      "questionNumber": 20
+    },
+    "explanation": "Gabarito oficial: C · UFMS 2024 · Inglês · questão 20.\n\nConceito e pré-requisitos\nÁrea entre curvas: área sob a de cima menos área sob a de baixo, entre as interseções. Pré-requisito: resolver |x − 2| = x/3 + 2 em cada ramo.\n\nResolução por etapas\n1. Identificar dados: Interseções: ramo x ≥ 2: x − 2 = x/3 + 2 → x = 6 (y = 4); ramo x < 2: 2 − x = x/3 + 2 → x = 0 (y = 2).\n2. Escolher a estratégia: Entre 0 e 6, a reta g fica acima do 'V' de f.\n3. Aplicar o conceito: Área sob g de 0 a 6: trapézio de bases 2 e 4 e altura 6 = 18.\n4. Justificar: Área sob f de 0 a 6: triângulos de 0 a 2 (área 2) e de 2 a 6 (área 8) = 10. Diferença: 18 − 10 = 8.\n5. Conferir: Alternativa C.\n\nPadrão de cobrança e pegadinha\nEsquecer o ramo esquerdo do módulo e achar só a interseção x = 6, ou calcular a área até o eixo x em vez de até o 'V'.\n\nRevisão ativa — responda sem consultar\n1. Como se resolve uma equação com módulo?\n2. Qual figura forma a região sob a reta?\n\nTransferência — Exercício autoral: calcule a área entre f(x) = |x| e g(x) = 2.\nCritérios de resposta:\n• Interseções em x = −2 e x = 2.\n• Retângulo 8 menos triângulos 4: área 4."
+  },
+  {
+    "id": "ufms_2024_q21",
+    "topicId": "mat_combinatoria",
+    "subject": "Matemática",
+    "chapter": "Técnicas de Contagem",
+    "prompt": "21. A quantidade de anagramas que se pode formar com as letras da palavra JABUTI que possuem as consoantes juntas é igual a:",
+    "options": [
+      {
+        "id": "a",
+        "text": "24."
+      },
+      {
+        "id": "b",
+        "text": "100."
+      },
+      {
+        "id": "c",
+        "text": "144."
+      },
+      {
+        "id": "d",
+        "text": "360."
+      },
+      {
+        "id": "e",
+        "text": "720."
+      }
+    ],
+    "correctOptionId": "c",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 9,
+        "url": "/question-media/oficiais/ufms-2024/p09.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFMS_2024_caderno_presencial.pdf",
+      "page": 9,
+      "questionNumber": 21
+    },
+    "examSource": {
+      "board": "UFMS",
+      "year": 2024,
+      "sourceUrl": "https://ingresso.ufms.br/files/2023/12/PSV_UFMS_PB.pdf",
+      "answerKeyUrl": "https://ingresso.ufms.br/files/2023/12/edital_prograd_415.pdf",
+      "phase": "Prova única · objetivas",
+      "version": "Inglês",
+      "questionNumber": 21
+    },
+    "explanation": "Gabarito oficial: C · UFMS 2024 · Inglês · questão 21.\n\nConceito e pré-requisitos\nElementos que devem ficar juntos formam um bloco: permuta-se o bloco com os demais e, depois, os elementos dentro do bloco. Pré-requisito: princípio multiplicativo.\n\nResolução por etapas\n1. Identificar dados: JABUTI: consoantes J, B, T; vogais A, U, I; seis letras distintas.\n2. Escolher a estratégia: Bloco das consoantes + 3 vogais = 4 elementos: 4! = 24 arranjos.\n3. Aplicar o conceito: Dentro do bloco, as consoantes permutam: 3! = 6.\n4. Justificar: Total: 24 · 6 = 144.\n5. Conferir: Alternativa C.\n\nPadrão de cobrança e pegadinha\nEsquecer de permutar as consoantes dentro do bloco e responder 24 (alternativa A).\n\nRevisão ativa — responda sem consultar\n1. Quantos elementos há depois de formar o bloco?\n2. Por que se multiplica por 3!?\n\nTransferência — Exercício autoral: quantos anagramas de LIVRO têm as vogais juntas?\nCritérios de resposta:\n• Bloco IO + L, V, R = 4 elementos: 4! = 24.\n• Dentro do bloco 2! = 2; total 48."
+  },
+  {
+    "id": "ufms_2024_q22",
+    "topicId": "mat_aritmetica_proporcionalidade",
+    "subject": "Matemática",
+    "chapter": "Porcentagem",
+    "prompt": "22. Com a chegada do mês de novembro, o comércio se aquece com as vendas do fim do mês, na Black Friday. Infelizmente alguns comerciantes fazem uma manobra para vender com um falso desconto: alguns dias antes da promoção, eles aumentam o valor da mercadoria para dar o desconto na promoção; algumas pessoas dizem que é você pagar a metade do dobro.\nUm desses comerciantes fez o aumento de sua mercadoria em relação ao preço médio em 40%. No dia da promoção, ele deu um desconto de 30% no preço anunciado. Assim, um cliente que comprar a mercadoria pagará:",
+    "options": [
+      {
+        "id": "a",
+        "text": "2% mais barato que o preço médio."
+      },
+      {
+        "id": "b",
+        "text": "10% mais barato que o preço médio."
+      },
+      {
+        "id": "c",
+        "text": "o mesmo preço médio."
+      },
+      {
+        "id": "d",
+        "text": "2% mais caro que o preço médio."
+      },
+      {
+        "id": "e",
+        "text": "10% mais caro que o preço médio."
+      }
+    ],
+    "correctOptionId": "a",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 9,
+        "url": "/question-media/oficiais/ufms-2024/p09.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFMS_2024_caderno_presencial.pdf",
+      "page": 9,
+      "questionNumber": 22
+    },
+    "examSource": {
+      "board": "UFMS",
+      "year": 2024,
+      "sourceUrl": "https://ingresso.ufms.br/files/2023/12/PSV_UFMS_PB.pdf",
+      "answerKeyUrl": "https://ingresso.ufms.br/files/2023/12/edital_prograd_415.pdf",
+      "phase": "Prova única · objetivas",
+      "version": "Inglês",
+      "questionNumber": 22
+    },
+    "explanation": "Gabarito oficial: A · UFMS 2024 · Inglês · questão 22.\n\nConceito e pré-requisitos\nVariações percentuais sucessivas se multiplicam: (1 + 0,40) · (1 − 0,30). Pré-requisito: fator multiplicativo.\n\nResolução por etapas\n1. Identificar dados: Aumento de 40%: fator 1,40.\n2. Escolher a estratégia: Desconto de 30%: fator 0,70.\n3. Aplicar o conceito: Resultado: 1,40 · 0,70 = 0,98.\n4. Justificar: O cliente paga 98% do preço médio: 2% mais barato.\n5. Conferir: Alternativa A.\n\nPadrão de cobrança e pegadinha\nSomar as porcentagens (40 − 30 = +10%) e marcar E. O desconto incide sobre o preço já aumentado.\n\nRevisão ativa — responda sem consultar\n1. Por que não se podem somar os percentuais?\n2. Qual o fator de um desconto de 30%?\n\nTransferência — Exercício autoral: um produto sobe 25% e depois cai 20%. Qual a variação final?\nCritérios de resposta:\n• 1,25 · 0,80 = 1.\n• Volta ao preço original (variação zero)."
+  },
+  {
+    "id": "ufms_2024_q23",
+    "topicId": "mat_dados_probabilidade",
+    "subject": "Matemática",
+    "chapter": "Operações com Probabilidades",
+    "prompt": "23. O problema de Monty Hall, também conhecido como o problema das três portas, consiste em:\no apresentador mostra três portas aos concorrentes. Atrás de uma delas, está um prêmio e, atrás das outras duas, não tem nada, elas estão vazias.\n1. Na 1ª etapa, o concorrente escolhe uma das três portas (que ainda não é aberta).\n2. Na 2ª etapa, o apresentador abre uma das outras duas portas que o concorrente não escolheu, revelando que o prêmio não se encontra nessa porta e revelando uma porta vazia.\n3. Na 3ª etapa, o apresentador pergunta ao concorrente se quer permanecer com a porta que escolheu no início do jogo ou se ele pretende mudar para a outra porta que ainda está fechada para então a abrir. Agora, com duas portas apenas para escolher — pois uma delas já se viu, na 2ª etapa, que não tinha o prêmio — e sabendo que o prêmio está atrás de uma das duas restantes, o concorrente tem que tomar a decisão de trocar ou não de porta.\nA chance de um concorrente ganhar o prêmio ao trocar após a 2ª etapa será de:",
+    "options": [
+      {
+        "id": "a",
+        "text": "1/6."
+      },
+      {
+        "id": "b",
+        "text": "1/3."
+      },
+      {
+        "id": "c",
+        "text": "1/2."
+      },
+      {
+        "id": "d",
+        "text": "2/3."
+      },
+      {
+        "id": "e",
+        "text": "5/6."
+      }
+    ],
+    "correctOptionId": "d",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 9,
+        "url": "/question-media/oficiais/ufms-2024/p09.webp"
+      },
+      {
+        "page": 10,
+        "url": "/question-media/oficiais/ufms-2024/p10.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFMS_2024_caderno_presencial.pdf",
+      "page": 9,
+      "questionNumber": 23
+    },
+    "examSource": {
+      "board": "UFMS",
+      "year": 2024,
+      "sourceUrl": "https://ingresso.ufms.br/files/2023/12/PSV_UFMS_PB.pdf",
+      "answerKeyUrl": "https://ingresso.ufms.br/files/2023/12/edital_prograd_415.pdf",
+      "phase": "Prova única · objetivas",
+      "version": "Inglês",
+      "questionNumber": 23
+    },
+    "explanation": "Gabarito oficial: D · UFMS 2024 · Inglês · questão 23.\n\nConceito e pré-requisitos\nA escolha inicial acerta com probabilidade 1/3; o apresentador, que sabe onde está o prêmio, sempre abre uma porta vazia, e a probabilidade restante (2/3) passa à outra porta fechada. Pré-requisito: probabilidade condicional.\n\nResolução por etapas\n1. Identificar dados: Na 1ª escolha, a chance de acertar é 1/3; de errar, 2/3.\n2. Escolher a estratégia: Se você errou (2/3), o prêmio está numa das outras duas portas, e o apresentador abre a outra vazia.\n3. Aplicar o conceito: Nesse caso, trocar leva ao prêmio com certeza.\n4. Justificar: Logo, trocar ganha sempre que a 1ª escolha estava errada: probabilidade 2/3.\n5. Conferir: Alternativa D.\n\nPadrão de cobrança e pegadinha\nAchar que, com duas portas fechadas, a chance é 1/2. As portas não são equivalentes: a abertura do apresentador não é aleatória.\n\nRevisão ativa — responda sem consultar\n1. Qual a chance de a primeira escolha estar certa?\n2. Por que a abertura do apresentador dá informação?\n\nTransferência — Exercício autoral: com 10 portas, o apresentador abre 8 vazias. Qual a chance de ganhar trocando?\nCritérios de resposta:\n• A primeira escolha acerta com 1/10.\n• Trocar ganha com 9/10."
+  },
+  {
+    "id": "ufms_2024_q25",
+    "topicId": "mat_geometria_espacial",
+    "subject": "Matemática",
+    "chapter": "Sólidos de Revolução",
+    "prompt": "25. A escultura a seguir é formada por metade de uma esfera, um cone equilátero e um cubo.\n[Figura: semiesfera com a face plana para cima; sobre o centro dessa face apoia-se o vértice de um cone invertido, de base voltada para cima; um cubo pequeno encosta na lateral do cone.]\nO ponto de apoio do cone na semiesfera é o centro da superfície plana; já o cubo tangencia o cone na metade de sua altura. Sabendo que a base do cone e a base da semiesfera têm a mesma medida de raio igual a 20 cm e considerando o valor de π = 3 e √3 ≈ 1,7, o valor do volume da escultura é:",
+    "options": [
+      {
+        "id": "a",
+        "text": "menor que 25.000 cm³."
+      },
+      {
+        "id": "b",
+        "text": "entre 25.000 cm³ e 30.000 cm³."
+      },
+      {
+        "id": "c",
+        "text": "entre 30.000 cm³ e 35.000 cm³."
+      },
+      {
+        "id": "d",
+        "text": "entre 35.000 cm³ e 40.000 cm³."
+      },
+      {
+        "id": "e",
+        "text": "maior que 40.000 cm³."
+      }
+    ],
+    "correctOptionId": "c",
+    "difficulty": "hard",
+    "originalPages": [
+      {
+        "page": 10,
+        "url": "/question-media/oficiais/ufms-2024/p10.webp"
+      },
+      {
+        "page": 11,
+        "url": "/question-media/oficiais/ufms-2024/p11.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFMS_2024_caderno_presencial.pdf",
+      "page": 10,
+      "questionNumber": 25
+    },
+    "examSource": {
+      "board": "UFMS",
+      "year": 2024,
+      "sourceUrl": "https://ingresso.ufms.br/files/2023/12/PSV_UFMS_PB.pdf",
+      "answerKeyUrl": "https://ingresso.ufms.br/files/2023/12/edital_prograd_415.pdf",
+      "phase": "Prova única · objetivas",
+      "version": "Inglês",
+      "questionNumber": 25
+    },
+    "explanation": "Gabarito oficial: C · UFMS 2024 · Inglês · questão 25.\n\nConceito e pré-requisitos\nSemiesfera: (2/3)πr³. Cone equilátero: geratriz = diâmetro da base, altura = r√3, V = (1/3)πr²h. Pré-requisito: estimar com π = 3 e √3 ≈ 1,7.\n\nResolução por etapas\n1. Identificar dados: Semiesfera (r = 20): (2/3) · 3 · 8.000 = 16.000 cm³.\n2. Escolher a estratégia: Cone equilátero (r = 20): h = 20√3 ≈ 34 cm; V = (1/3) · 3 · 400 · 34 = 13.600 cm³.\n3. Aplicar o conceito: Semiesfera + cone = 29.600 cm³, já perto de 30.000.\n4. Justificar: O cubo, preso ao cone na metade da altura, é bem menor que o cone na figura; seu volume põe o total acima de 30.000 e não chega a acrescentar mais de 5.400 cm³ (exigiria aresta acima de 17 cm).\n5. Conferir: O total fica entre 30.000 e 35.000 cm³: alternativa C.\n\nPadrão de cobrança e pegadinha\nUsar a geratriz como altura do cone (h = 40) ou a fórmula da esfera inteira. Num cone equilátero, a geratriz é o dobro do raio e a altura é r√3.\n\nRevisão ativa — responda sem consultar\n1. O que caracteriza um cone equilátero?\n2. Qual o volume da semiesfera?\n\nTransferência — Exercício autoral: com π = 3, ache o volume de um cone equilátero de raio 10 cm (√3 ≈ 1,7).\nCritérios de resposta:\n• h ≈ 17 cm.\n• V = (1/3) · 3 · 100 · 17 = 1.700 cm³."
+  },
+  {
+    "id": "ufms_2024_q26",
+    "topicId": "mat_aritmetica_proporcionalidade",
+    "subject": "Matemática",
+    "chapter": "Potências e Radicais",
+    "prompt": "26. Marcelo tem quatro filhas com idades iguais a x, y, z e w, todas nasceram no dia 11 de fevereiro, sendo que a mais nova nasceu em 2018. Sabe-se que as idades de suas filhas satisfazem a relação:\n6.425/456 = x + 1/(y + 1/(z + 1/w))\nA soma dos anos de nascimento das filhas mais nova e mais velha é:",
+    "options": [
+      {
+        "id": "a",
+        "text": "4.021."
+      },
+      {
+        "id": "b",
+        "text": "4.024."
+      },
+      {
+        "id": "c",
+        "text": "4.027."
+      },
+      {
+        "id": "d",
+        "text": "4.030."
+      },
+      {
+        "id": "e",
+        "text": "4.033."
+      }
+    ],
+    "correctOptionId": "c",
+    "difficulty": "hard",
+    "originalPages": [
+      {
+        "page": 11,
+        "url": "/question-media/oficiais/ufms-2024/p11.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFMS_2024_caderno_presencial.pdf",
+      "page": 11,
+      "questionNumber": 26
+    },
+    "examSource": {
+      "board": "UFMS",
+      "year": 2024,
+      "sourceUrl": "https://ingresso.ufms.br/files/2023/12/PSV_UFMS_PB.pdf",
+      "answerKeyUrl": "https://ingresso.ufms.br/files/2023/12/edital_prograd_415.pdf",
+      "phase": "Prova única · objetivas",
+      "version": "Inglês",
+      "questionNumber": 26
+    },
+    "explanation": "Gabarito oficial: C · UFMS 2024 · Inglês · questão 26.\n\nConceito e pré-requisitos\nFração contínua: a parte inteira de cada divisão é um termo; o resto, invertido, gera o próximo. Pré-requisito: algoritmo da divisão.\n\nResolução por etapas\n1. Identificar dados: 6.425 ÷ 456 = 14, resto 41: x = 14 e sobra 41/456.\n2. Escolher a estratégia: 456 ÷ 41 = 11, resto 5: y = 11. 41 ÷ 5 = 8, resto 1: z = 8 e w = 5.\n3. Aplicar o conceito: Idades: 14, 11, 8 e 5. A mais nova (5 anos) nasceu em 2018, então o ano de referência é 2023.\n4. Justificar: A mais velha (14 anos) nasceu em 2009.\n5. Conferir: Soma: 2018 + 2009 = 4.027, alternativa C.\n\nPadrão de cobrança e pegadinha\nParar no primeiro passo ou trocar quem é a mais nova. A menor idade (5) é a da filha de 2018, e é ela que fixa o ano.\n\nRevisão ativa — responda sem consultar\n1. Como se obtém cada termo de uma fração contínua?\n2. Por que o ano de referência é 2023?\n\nTransferência — Exercício autoral: escreva 43/30 como fração contínua.\nCritérios de resposta:\n• 43/30 = 1 + 13/30; 30/13 = 2 + 4/13; 13/4 = 3 + 1/4.\n• 1 + 1/(2 + 1/(3 + 1/4))."
+  },
+  {
+    "id": "ufms_2024_q27",
+    "topicId": "mat_log_exponenciais",
+    "subject": "Matemática",
+    "chapter": "Modelagem Exponencial de Problemas",
+    "prompt": "27. Um morador de Cassilândia, município de Mato Grosso do Sul que, é apaixonado pelo pequizeiro, árvore típica do Cerrado, plantou e cuidou durante anos de um pequizeiro em seu quintal até o dia em que ele veio a dar frutos. A função que fornece o crescimento do pequizeiro em função do tempo, em anos, é dada por H(t) = 2,5 · 2^(t−2).\nSe no 1° dia que a árvore veio a dar frutos o seu tamanho era de 10,0 m, então ela estava com:",
+    "options": [
+      {
+        "id": "a",
+        "text": "2 anos."
+      },
+      {
+        "id": "b",
+        "text": "3 anos."
+      },
+      {
+        "id": "c",
+        "text": "4 anos."
+      },
+      {
+        "id": "d",
+        "text": "5 anos."
+      },
+      {
+        "id": "e",
+        "text": "6 anos."
+      }
+    ],
+    "correctOptionId": "c",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 11,
+        "url": "/question-media/oficiais/ufms-2024/p11.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFMS_2024_caderno_presencial.pdf",
+      "page": 11,
+      "questionNumber": 27
+    },
+    "examSource": {
+      "board": "UFMS",
+      "year": 2024,
+      "sourceUrl": "https://ingresso.ufms.br/files/2023/12/PSV_UFMS_PB.pdf",
+      "answerKeyUrl": "https://ingresso.ufms.br/files/2023/12/edital_prograd_415.pdf",
+      "phase": "Prova única · objetivas",
+      "version": "Inglês",
+      "questionNumber": 27
+    },
+    "explanation": "Gabarito oficial: C · UFMS 2024 · Inglês · questão 27.\n\nConceito e pré-requisitos\nEquação exponencial: isolar a potência e igualar as bases. Pré-requisito: 4 = 2².\n\nResolução por etapas\n1. Identificar dados: H(t) = 10: 2,5 · 2^(t−2) = 10.\n2. Escolher a estratégia: 2^(t−2) = 4 = 2².\n3. Aplicar o conceito: t − 2 = 2, logo t = 4.\n4. Justificar: A árvore tinha 4 anos.\n5. Conferir: Alternativa C.\n\nPadrão de cobrança e pegadinha\nIgualar t − 2 = 4 (esquecendo de escrever 4 como potência de 2) e marcar E (6 anos).\n\nRevisão ativa — responda sem consultar\n1. Como se resolve 2^k = 4?\n2. Que valor de t corresponde a H = 2,5 m?\n\nTransferência — Exercício autoral: com o mesmo modelo, com que idade a árvore teria 20 m?\nCritérios de resposta:\n• 2^(t−2) = 8.\n• t = 5 anos."
+  },
+  {
+    "id": "ufms_2024_q28",
+    "topicId": "mat_geometria_analitica",
+    "subject": "Matemática",
+    "chapter": "Posições Relativas entre uma Reta e uma Circunferência",
+    "prompt": "28. Em um plano, foram desenhadas duas circunferências C₁ e C₂. A circunferência C₁ tangencia os eixos x e y e a circunferência C₂ no ponto P; já a circunferência C₂ tangencia o eixo x.\n[Figura: no 1º quadrante, C₁, maior, encostada nos dois eixos; à direita, C₂, menor, encostada no eixo x e em C₁ no ponto P.]\nSabendo que o centro da circunferência C₁ é (2;2), e que o tamanho da circunferência C₂ = C₁/2, as coordenadas do ponto P no plano cartesiano são:",
+    "options": [
+      {
+        "id": "a",
+        "text": "P((6 + 4√2)/3; 3/2)."
+      },
+      {
+        "id": "b",
+        "text": "P((6 + 4√2)/3; 4/3)."
+      },
+      {
+        "id": "c",
+        "text": "P((2 + 2√2)/3; 3/2)."
+      },
+      {
+        "id": "d",
+        "text": "P((2 + 2√2)/3; 4/3)."
+      },
+      {
+        "id": "e",
+        "text": "P(2√2; 4/3)."
+      }
+    ],
+    "correctOptionId": "b",
+    "difficulty": "hard",
+    "originalPages": [
+      {
+        "page": 11,
+        "url": "/question-media/oficiais/ufms-2024/p11.webp"
+      },
+      {
+        "page": 12,
+        "url": "/question-media/oficiais/ufms-2024/p12.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFMS_2024_caderno_presencial.pdf",
+      "page": 11,
+      "questionNumber": 28
+    },
+    "examSource": {
+      "board": "UFMS",
+      "year": 2024,
+      "sourceUrl": "https://ingresso.ufms.br/files/2023/12/PSV_UFMS_PB.pdf",
+      "answerKeyUrl": "https://ingresso.ufms.br/files/2023/12/edital_prograd_415.pdf",
+      "phase": "Prova única · objetivas",
+      "version": "Inglês",
+      "questionNumber": 28
+    },
+    "explanation": "Gabarito oficial: B · UFMS 2024 · Inglês · questão 28.\n\nConceito e pré-requisitos\nCircunferências tangentes externamente: a distância entre os centros é a soma dos raios, e o ponto de tangência está sobre o segmento que une os centros. Pré-requisito: tangência a eixos fixa o centro.\n\nResolução por etapas\n1. Identificar dados: C₁ tangencia os eixos com centro (2, 2): raio 2. C₂ tem metade do tamanho: raio 1; tangente ao eixo x, centro (a, 1).\n2. Escolher a estratégia: Tangência externa: distância entre centros = 3: (a − 2)² + 1² = 9 → a = 2 + 2√2.\n3. Aplicar o conceito: P fica no segmento entre os centros, a 2 unidades de (2, 2): direção (2√2, −1)/3.\n4. Justificar: P = (2 + 4√2/3; 2 − 2/3) = ((6 + 4√2)/3; 4/3).\n5. Conferir: Alternativa B.\n\nPadrão de cobrança e pegadinha\nPôr P no ponto médio entre os centros. Como os raios são diferentes (2 e 1), P divide o segmento na razão 2 : 1.\n\nRevisão ativa — responda sem consultar\n1. Onde fica o centro de uma circunferência tangente aos dois eixos?\n2. Por que P está a 2/3 do caminho a partir de C₁?\n\nTransferência — Exercício autoral: duas circunferências de raios 3 e 2 são tangentes externas com centros (0, 0) e (5, 0). Qual o ponto de tangência?\nCritérios de resposta:\n• Distância 5 = 3 + 2.\n• P = (3, 0)."
+  },
+  {
+    "id": "ufms_2024_q29",
+    "topicId": "mat_geometria_analitica",
+    "subject": "Matemática",
+    "chapter": "Posições Relativas entre Duas Retas",
+    "prompt": "29. As Avenidas Ceará (C) e Bahia (B) têm suas coordenadas dadas pelas retas:\nC: 3y − 2x + 15 = 0\nB: 4x − 6y − 5 = 0\nSobre essas avenidas, é correto afirmar que são:",
+    "options": [
+      {
+        "id": "a",
+        "text": "concorrentes e de coeficientes angulares iguais a 3/2 e 2/3."
+      },
+      {
+        "id": "b",
+        "text": "concorrentes e de coeficientes angulares iguais a 2/3."
+      },
+      {
+        "id": "c",
+        "text": "coincidentes e de coeficientes angulares iguais a 3/2."
+      },
+      {
+        "id": "d",
+        "text": "paralelas e de coeficientes angulares iguais a 3/2."
+      },
+      {
+        "id": "e",
+        "text": "paralelas e de coeficientes angulares iguais a 2/3."
+      }
+    ],
+    "correctOptionId": "e",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 12,
+        "url": "/question-media/oficiais/ufms-2024/p12.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFMS_2024_caderno_presencial.pdf",
+      "page": 12,
+      "questionNumber": 29
+    },
+    "examSource": {
+      "board": "UFMS",
+      "year": 2024,
+      "sourceUrl": "https://ingresso.ufms.br/files/2023/12/PSV_UFMS_PB.pdf",
+      "answerKeyUrl": "https://ingresso.ufms.br/files/2023/12/edital_prograd_415.pdf",
+      "phase": "Prova única · objetivas",
+      "version": "Inglês",
+      "questionNumber": 29
+    },
+    "explanation": "Gabarito oficial: E · UFMS 2024 · Inglês · questão 29.\n\nConceito e pré-requisitos\nReduzir à forma y = mx + n: mesmo m e n diferente indicam paralelas distintas. Pré-requisito: isolar y.\n\nResolução por etapas\n1. Identificar dados: C: 3y − 2x + 15 = 0 → y = (2/3)x − 5.\n2. Escolher a estratégia: B: 4x − 6y − 5 = 0 → y = (2/3)x − 5/6.\n3. Aplicar o conceito: Mesmo coeficiente angular (2/3) e coeficientes lineares diferentes (−5 e −5/6).\n4. Justificar: As retas são paralelas distintas.\n5. Conferir: Alternativa E.\n\nPadrão de cobrança e pegadinha\nTomar o coeficiente angular como a razão inversa (3/2), lendo o número que acompanha y como se fosse o de x.\n\nRevisão ativa — responda sem consultar\n1. Como identificar retas paralelas pela equação reduzida?\n2. O que as diferenciaria de coincidentes?\n\nTransferência — Exercício autoral: as retas 2x + y = 4 e 4x + 2y = 8 são paralelas ou coincidentes?\nCritérios de resposta:\n• Ambas são y = −2x + 4.\n• Coincidentes."
+  },
+  {
+    "id": "ufms_2024_q30",
+    "topicId": "mat_dados_probabilidade",
+    "subject": "Matemática",
+    "chapter": "Estatística Descritiva",
+    "prompt": "30. Observe a tabela a seguir:\n[Tabela de classificação do Brasileirão 2023 (5 primeiros): Botafogo – 59 pontos, 30 jogos, saldo de gols (SG) 25; Palmeiras – 59 pontos, 32 jogos, SG 26; Bragantino – 58 pontos, 31 jogos, SG 18; Grêmio – 56 pontos, 32 jogos, SG 7; Atlético-MG – 53 pontos, 32 jogos, SG 15.]\n(Disponível em: ge.globo.com. Acesso em: 29 out. 2023)\nCom relação à média aritmética do saldo de gols (SG) dos 5 primeiros colocados da tabela, é correto afirmar que:",
+    "options": [
+      {
+        "id": "a",
+        "text": "maior que o saldo de gols do Botafogo."
+      },
+      {
+        "id": "b",
+        "text": "superior em 4 unidades à do Atlético-MG."
+      },
+      {
+        "id": "c",
+        "text": "superior exatamente 11 unidades maior que a do Grêmio."
+      },
+      {
+        "id": "d",
+        "text": "menor que a do Palmeiras em exatos 8 unidades."
+      },
+      {
+        "id": "e",
+        "text": "um pouco maior que a do Bragantino."
+      }
+    ],
+    "correctOptionId": "e",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 12,
+        "url": "/question-media/oficiais/ufms-2024/p12.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFMS_2024_caderno_presencial.pdf",
+      "page": 12,
+      "questionNumber": 30
+    },
+    "examSource": {
+      "board": "UFMS",
+      "year": 2024,
+      "sourceUrl": "https://ingresso.ufms.br/files/2023/12/PSV_UFMS_PB.pdf",
+      "answerKeyUrl": "https://ingresso.ufms.br/files/2023/12/edital_prograd_415.pdf",
+      "phase": "Prova única · objetivas",
+      "version": "Inglês",
+      "questionNumber": 30
+    },
+    "explanation": "Gabarito oficial: E · UFMS 2024 · Inglês · questão 30.\n\nConceito e pré-requisitos\nMédia aritmética simples e comparação com cada valor. Pré-requisito: ler a coluna certa da tabela (SG).\n\nResolução por etapas\n1. Identificar dados: Saldos (SG): Botafogo 25, Palmeiras 26, Bragantino 18, Grêmio 7, Atlético-MG 15.\n2. Escolher a estratégia: Soma: 25 + 26 + 18 + 7 + 15 = 91.\n3. Aplicar o conceito: Média: 91/5 = 18,2.\n4. Justificar: Compare: 18,2 é um pouco maior que o saldo do Bragantino (18).\n5. Conferir: Alternativa E.\n\nPadrão de cobrança e pegadinha\nLer a coluna de pontos (Pts) ou de gols marcados (GM) em vez do saldo (SG).\n\nRevisão ativa — responda sem consultar\n1. Quanto é o saldo de gols do Grêmio?\n2. A média é maior ou menor que o saldo do Atlético-MG?\n\nTransferência — Exercício autoral: qual seria a média se o Grêmio tivesse saldo 17?\nCritérios de resposta:\n• Soma 101.\n• Média 20,2."
+  },
+  {
+    "id": "ufms_2024_q31",
+    "topicId": "bio_fisio_vegetal",
+    "subject": "Biologia",
+    "chapter": "Histologia e Morfologia Vegetal",
+    "prompt": "31. A anatomia vegetal é o campo da botânica que se dedica ao estudo interno das plantas, revelando a estrutura e a organização de seus tecidos, além de suas adaptações às diversas condições ambientais. Células presentes nos tecidos vasculares das plantas podem ser originadas através de meristemas primários ou secundários. As estruturas mais características do floema são:",
+    "options": [
+      {
+        "id": "a",
+        "text": "células companheiras e elementos de vaso."
+      },
+      {
+        "id": "b",
+        "text": "células albuminosas e traqueídes."
+      },
+      {
+        "id": "c",
+        "text": "células justapostas e elementos de vaso."
+      },
+      {
+        "id": "d",
+        "text": "células crivadas e elementos de tubo crivado."
+      },
+      {
+        "id": "e",
+        "text": "células companheiras e ostíolo."
+      }
+    ],
+    "correctOptionId": "d",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 13,
+        "url": "/question-media/oficiais/ufms-2024/p13.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFMS_2024_caderno_presencial.pdf",
+      "page": 13,
+      "questionNumber": 31
+    },
+    "examSource": {
+      "board": "UFMS",
+      "year": 2024,
+      "sourceUrl": "https://ingresso.ufms.br/files/2023/12/PSV_UFMS_PB.pdf",
+      "answerKeyUrl": "https://ingresso.ufms.br/files/2023/12/edital_prograd_415.pdf",
+      "phase": "Prova única · objetivas",
+      "version": "Inglês",
+      "questionNumber": 31
+    },
+    "explanation": "Gabarito oficial: D · UFMS 2024 · Inglês · questão 31.\n\nConceito e pré-requisitos\nFloema conduz seiva elaborada por células vivas: elementos de tubo crivado (angiospermas) e células crivadas (gimnospermas e pteridófitas), auxiliados por células companheiras ou albuminosas. Xilema conduz seiva bruta por elementos de vaso e traqueídes, células mortas. Pré-requisito: separar xilema de floema.\n\nResolução por etapas\n1. Identificar dados: Elementos de vaso e traqueídes são do xilema: descarte A, B e C.\n2. Escolher a estratégia: Ostíolo é a abertura do estômato, não célula do floema: descarte E.\n3. Aplicar o conceito: Células crivadas e elementos de tubo crivado são as células condutoras do floema.\n4. Justificar: Ambas têm placas ou áreas crivadas que permitem o fluxo da seiva elaborada.\n5. Conferir: Alternativa D.\n\nPadrão de cobrança e pegadinha\nA mistura uma célula do floema (companheira) com uma do xilema (elemento de vaso). Cada alternativa precisa estar inteira no mesmo tecido.\n\nRevisão ativa — responda sem consultar\n1. Que seiva o floema transporta?\n2. Por que as células do xilema são mortas na maturidade?\n\nTransferência — Exercício autoral: explique o que acontece com a planta quando se retira um anel completo da casca do caule (anel de Malpighi).\nCritérios de resposta:\n• O anel remove o floema, interrompendo a seiva elaborada para as raízes.\n• As raízes ficam sem nutrientes e a planta morre com o tempo."
+  },
+  {
+    "id": "ufms_2024_q33",
+    "topicId": "bio_genetica",
+    "subject": "Biologia",
+    "chapter": "Segunda Lei de Mendel",
+    "prompt": "33. Indivíduos de Cucumis sativus (pepino) de frutos lisos (gene dominante) e flores brancas (gene recessivo) foram cruzados com indivíduos também homozigotos de frutos rugosos (gene recessivo) e de flores amarelas (gene dominante). Se os heterozigotos forem fecundados posteriormente, qual será a proporção de indivíduos com sementes rugosas e flores brancas?",
+    "options": [
+      {
+        "id": "a",
+        "text": "1/6."
+      },
+      {
+        "id": "b",
+        "text": "4/8."
+      },
+      {
+        "id": "c",
+        "text": "1/16."
+      },
+      {
+        "id": "d",
+        "text": "1/8."
+      },
+      {
+        "id": "e",
+        "text": "2/16."
+      }
+    ],
+    "correctOptionId": "c",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 13,
+        "url": "/question-media/oficiais/ufms-2024/p13.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFMS_2024_caderno_presencial.pdf",
+      "page": 13,
+      "questionNumber": 33
+    },
+    "examSource": {
+      "board": "UFMS",
+      "year": 2024,
+      "sourceUrl": "https://ingresso.ufms.br/files/2023/12/PSV_UFMS_PB.pdf",
+      "answerKeyUrl": "https://ingresso.ufms.br/files/2023/12/edital_prograd_415.pdf",
+      "phase": "Prova única · objetivas",
+      "version": "Inglês",
+      "questionNumber": 33
+    },
+    "explanation": "Gabarito oficial: C · UFMS 2024 · Inglês · questão 33.\n\nConceito e pré-requisitos\nDi-hibridismo com segregação independente: na F2 de AaBb × AaBb, o duplo recessivo aparece com 1/16. Pré-requisito: montar o cruzamento parental.\n\nResolução por etapas\n1. Identificar dados: Genes: A (fruto liso) > a (rugoso); B (flor amarela) > b (branca).\n2. Escolher a estratégia: Parentais homozigotos: lisos e brancas (AAbb) × rugosos e amarelas (aaBB). F1: AaBb.\n3. Aplicar o conceito: F2 (AaBb × AaBb): rugoso = aa (1/4); branca = bb (1/4).\n4. Justificar: Rugoso e branca: 1/4 · 1/4 = 1/16.\n5. Conferir: Alternativa C.\n\nPadrão de cobrança e pegadinha\nInverter qual alelo é dominante em cada gene. No enunciado, liso domina rugoso, mas amarelo domina branco: o fenótipo pedido (rugoso, branco) é duplo recessivo.\n\nRevisão ativa — responda sem consultar\n1. Qual o genótipo da F1?\n2. Por que se multiplicam as probabilidades?\n\nTransferência — Exercício autoral: na mesma F2, qual a proporção de frutos lisos e flores amarelas?\nCritérios de resposta:\n• A_ = 3/4 e B_ = 3/4.\n• 9/16."
+  },
+  {
+    "id": "ufms_2024_q34",
+    "topicId": "bio_ecologia",
+    "subject": "Biologia",
+    "chapter": "Introdução à Ecologia",
+    "prompt": "34. \"Os pesquisadores do Laboratório de Sistemática e Biogeografia de Anfíbios e Répteis (Mapinguari), do Instituto de Biociências da UFMS, estão acostumados a analisar e descrever sapos, rãs e pererecas em diversas regiões do Brasil. A mais recente observação rendeu um registro inédito no mundo. Segundo estudante de Mestrado em Biologia Animal e autor principal da descoberta, Carlos Henrique Nogueira, é a primeira vez que a comunidade científica teve acesso a fotos e vídeos de uma rã com potencial polinizador, a Xenohyla truncata. Esse é o primeiro registro de uma espécie se alimentando de néctar\". (Fonte: ufms.br)\nEssa associação de potencial polinização entre a rã e plantas visitadas representa um tipo de interação:",
+    "options": [
+      {
+        "id": "a",
+        "text": "interespecífica e simbiótica."
+      },
+      {
+        "id": "b",
+        "text": "interespecífica e mutualística."
+      },
+      {
+        "id": "c",
+        "text": "intraespecífica e comensalista."
+      },
+      {
+        "id": "d",
+        "text": "interespecífica e predatória."
+      },
+      {
+        "id": "e",
+        "text": "intraespecífica e dispersora."
+      }
+    ],
+    "correctOptionId": "b",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 13,
+        "url": "/question-media/oficiais/ufms-2024/p13.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFMS_2024_caderno_presencial.pdf",
+      "page": 13,
+      "questionNumber": 34
+    },
+    "examSource": {
+      "board": "UFMS",
+      "year": 2024,
+      "sourceUrl": "https://ingresso.ufms.br/files/2023/12/PSV_UFMS_PB.pdf",
+      "answerKeyUrl": "https://ingresso.ufms.br/files/2023/12/edital_prograd_415.pdf",
+      "phase": "Prova única · objetivas",
+      "version": "Inglês",
+      "questionNumber": 34
+    },
+    "explanation": "Gabarito oficial: B · UFMS 2024 · Inglês · questão 34.\n\nConceito e pré-requisitos\nRelações ecológicas: interespecíficas (entre espécies diferentes) e intraespecíficas; mutualismo é benefício mútuo e obrigatório ou forte; comensalismo beneficia um sem afetar o outro. Pré-requisito: identificar quem ganha o quê.\n\nResolução por etapas\n1. Identificar dados: Rã e planta são espécies diferentes: relação interespecífica (descarte C e E).\n2. Escolher a estratégia: A rã se alimenta de néctar (ganha alimento).\n3. Aplicar o conceito: A planta tem o pólen transportado (ganha reprodução).\n4. Justificar: Benefício para os dois: mutualismo.\n5. Conferir: Alternativa B.\n\nPadrão de cobrança e pegadinha\nMarcar 'simbiótica' (A), termo amplo que pode incluir parasitismo. A alternativa B nomeia a relação de benefício mútuo de forma precisa.\n\nRevisão ativa — responda sem consultar\n1. O que a planta ganha com a visita da rã?\n2. Qual a diferença entre mutualismo e comensalismo?\n\nTransferência — Exercício autoral: classifique a relação entre abelhas e flores de maracujá.\nCritérios de resposta:\n• Interespecífica.\n• Mutualística: néctar para a abelha, polinização para a planta."
+  },
+  {
+    "id": "ufms_2024_q35",
+    "topicId": "bio_ecologia",
+    "subject": "Biologia",
+    "chapter": "Biomas Brasileiros",
+    "prompt": "35. \"Quem não viu imagens recentes de rios secos na Amazônia, deixando botos mortos e ribeirinhos com pouca água e pesca, vive em outro planeta. A preocupação com os efeitos de mudanças climáticas nessa região move especialistas em clima e ecologia, e pode ser ainda maior do que se estima\" (Fonte: Revista Pesquisa FAPESP). O desequilíbrio ambiental ocorre quando algum evento, natural ou consequente da ação humana, impacta negativamente o equilíbrio daquele ecossistema. Assinale a alternativa que indica corretamente algumas das causas dos desequilíbrios ambientais.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Poluição e plantio."
+      },
+      {
+        "id": "b",
+        "text": "Queimadas e desmatamento."
+      },
+      {
+        "id": "c",
+        "text": "Mineração e recuperação de áreas degradadas."
+      },
+      {
+        "id": "d",
+        "text": "Introdução de espécies exóticas e restauração."
+      },
+      {
+        "id": "e",
+        "text": "Pesca descontrolada e reabilitação de espécies."
+      }
+    ],
+    "correctOptionId": "b",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 13,
+        "url": "/question-media/oficiais/ufms-2024/p13.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFMS_2024_caderno_presencial.pdf",
+      "page": 13,
+      "questionNumber": 35
+    },
+    "examSource": {
+      "board": "UFMS",
+      "year": 2024,
+      "sourceUrl": "https://ingresso.ufms.br/files/2023/12/PSV_UFMS_PB.pdf",
+      "answerKeyUrl": "https://ingresso.ufms.br/files/2023/12/edital_prograd_415.pdf",
+      "phase": "Prova única · objetivas",
+      "version": "Inglês",
+      "questionNumber": 35
+    },
+    "explanation": "Gabarito oficial: B · UFMS 2024 · Inglês · questão 35.\n\nConceito e pré-requisitos\nDesequilíbrio ambiental: alteração que rompe o equilíbrio do ecossistema; queimadas e desmatamento são causas centrais na Amazônia e agravam secas. Pré-requisito: distinguir causa de desequilíbrio de medida de recuperação.\n\nResolução por etapas\n1. Identificar dados: Procure alternativa em que os dois itens sejam causas de desequilíbrio.\n2. Escolher a estratégia: Queimadas e desmatamento: ambos destroem habitat, liberam carbono e reduzem a umidade regional.\n3. Aplicar o conceito: Em C, D e E, o segundo termo é uma medida de correção (recuperação, restauração, reabilitação).\n4. Justificar: Em A, 'plantio' não é, por si, causa de desequilíbrio.\n5. Conferir: Alternativa B.\n\nPadrão de cobrança e pegadinha\nCada distrator acerta a primeira metade (mineração, espécies exóticas, pesca) e erra a segunda, que é uma solução. Leia os dois termos.\n\nRevisão ativa — responda sem consultar\n1. Por que o desmatamento agrava as secas na Amazônia?\n2. Que termo em C é uma solução, não uma causa?\n\nTransferência — Exercício autoral: dê uma causa natural e uma humana de desequilíbrio num rio do Pantanal.\nCritérios de resposta:\n• Natural: seca extrema ou cheia atípica.\n• Humana: assoreamento por desmatamento ou contaminação por agrotóxicos."
+  },
+  {
+    "id": "ufms_2024_q36",
+    "topicId": "fis_ondulatoria",
+    "subject": "Física",
+    "chapter": "Ondas Estacionárias em Cordas",
+    "prompt": "36. Uma corda de comprimento L = 2 m, composta por 2 semicordas, A e B, de mesmo comprimento, L/2, e densidades de massa linear, μ_A = 0,004 kg/m e μ_B = 0,001 kg/m presa em suas duas extremidades, é colocada para vibrar na frequência f. Nessa frequência, são formados 2 ventres na corda A e 1 ventre na corda B. A tensão aplicada à corda é de 0,4 N. Para essa configuração de modos de vibração da corda, temos que: os comprimentos de ondas das ondas formadas na corda A e B, λ_A e λ_B, respectivamente; as velocidades de propagação das ondas nas cordas A e B, V_A e V_B, respectivamente; e a frequência de oscilação das ondas nas cordas A e B, f_A e f_B, respectivamente, são:",
+    "options": [
+      {
+        "id": "a",
+        "text": "λ_A = 1 m, λ_B = 1 m; V_A = V_B = 10 m/s; f_A = 10 Hz, f_B = 20 Hz."
+      },
+      {
+        "id": "b",
+        "text": "λ_A = 0,5 m, λ_B = 1 m; V_A = 20 m/s, V_B = 10 m/s; f_A = 20 Hz, f_B = 10 Hz."
+      },
+      {
+        "id": "c",
+        "text": "λ_A = 1 m, λ_B = 2 m; V_A = 10 m/s, V_B = 20 m/s; f_A = f_B = 10 Hz."
+      },
+      {
+        "id": "d",
+        "text": "λ_A = 1 m, λ_B = 0,5 m; V_A = 10 m/s, V_B = 20 m/s; f_A = 5 Hz, f_B = 20 Hz."
+      },
+      {
+        "id": "e",
+        "text": "λ_A = λ_B = 2 m; V_A = V_B = 5 m/s; f_A = f_B = 2,5 Hz."
+      }
+    ],
+    "correctOptionId": "c",
+    "difficulty": "hard",
+    "originalPages": [
+      {
+        "page": 13,
+        "url": "/question-media/oficiais/ufms-2024/p13.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFMS_2024_caderno_presencial.pdf",
+      "page": 13,
+      "questionNumber": 36
+    },
+    "examSource": {
+      "board": "UFMS",
+      "year": 2024,
+      "sourceUrl": "https://ingresso.ufms.br/files/2023/12/PSV_UFMS_PB.pdf",
+      "answerKeyUrl": "https://ingresso.ufms.br/files/2023/12/edital_prograd_415.pdf",
+      "phase": "Prova única · objetivas",
+      "version": "Inglês",
+      "questionNumber": 36
+    },
+    "explanation": "Gabarito oficial: C · UFMS 2024 · Inglês · questão 36.\n\nConceito e pré-requisitos\nVelocidade na corda: v = √(T/μ); em onda estacionária, cada ventre ocupa meio comprimento de onda; a frequência é a mesma nos dois trechos (é imposta pela fonte). Pré-requisito: v = λf.\n\nResolução por etapas\n1. Identificar dados: Velocidades: v_A = √(0,4/0,004) = 10 m/s; v_B = √(0,4/0,001) = 20 m/s.\n2. Escolher a estratégia: Cada semicorda mede 1 m. Em A há 2 ventres: 2 · λ_A/2 = 1 → λ_A = 1 m.\n3. Aplicar o conceito: Em B há 1 ventre: λ_B/2 = 1 → λ_B = 2 m.\n4. Justificar: Frequências: f_A = 10/1 = 10 Hz; f_B = 20/2 = 10 Hz, iguais, como devem ser.\n5. Conferir: Alternativa C.\n\nPadrão de cobrança e pegadinha\nSupor λ igual nas duas metades ou frequências diferentes. Numa corda emendada, a frequência se mantém e o comprimento de onda muda com a velocidade.\n\nRevisão ativa — responda sem consultar\n1. Quanto comprimento de onda corresponde a um ventre?\n2. Por que a frequência é a mesma nas duas partes?\n\nTransferência — Exercício autoral: se a tração passasse a 1,6 N, qual seria a nova velocidade na corda A?\nCritérios de resposta:\n• v = √(1,6/0,004) = √400.\n• 20 m/s."
+  },
+  {
+    "id": "ufms_2024_q37",
+    "topicId": "fis_optica_instrumental",
+    "subject": "Física",
+    "chapter": "Estudo Analítico das Lentes Esféricas",
+    "prompt": "37. Um objeto está a uma distância p = 3 cm de uma lupa (lente convergente), que fornece uma imagem ampliada de A = 6 vezes. Determine a distância focal, f, da lupa e a posição p' da imagem formada relativamente à lupa.",
+    "options": [
+      {
+        "id": "a",
+        "text": "p' = −10 cm, f = 4,3 cm."
+      },
+      {
+        "id": "b",
+        "text": "p' = −06 cm, f = 6,0 cm."
+      },
+      {
+        "id": "c",
+        "text": "p' = −18 cm, f = 3,6 cm."
+      },
+      {
+        "id": "d",
+        "text": "p' = −10 cm, f = 5,3 cm."
+      },
+      {
+        "id": "e",
+        "text": "p' = −18 cm, f = 2,6 cm."
+      }
+    ],
+    "correctOptionId": "c",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 13,
+        "url": "/question-media/oficiais/ufms-2024/p13.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFMS_2024_caderno_presencial.pdf",
+      "page": 13,
+      "questionNumber": 37
+    },
+    "examSource": {
+      "board": "UFMS",
+      "year": 2024,
+      "sourceUrl": "https://ingresso.ufms.br/files/2023/12/PSV_UFMS_PB.pdf",
+      "answerKeyUrl": "https://ingresso.ufms.br/files/2023/12/edital_prograd_415.pdf",
+      "phase": "Prova única · objetivas",
+      "version": "Inglês",
+      "questionNumber": 37
+    },
+    "explanation": "Gabarito oficial: C · UFMS 2024 · Inglês · questão 37.\n\nConceito e pré-requisitos\nAumento linear A = −p'/p; equação de Gauss 1/f = 1/p + 1/p'. Imagem virtual tem p' negativo. Pré-requisito: lupa = objeto entre o foco e a lente.\n\nResolução por etapas\n1. Identificar dados: A = 6 = −p'/3 → p' = −18 cm (imagem virtual, do mesmo lado do objeto).\n2. Escolher a estratégia: Gauss: 1/f = 1/3 + 1/(−18) = 6/18 − 1/18 = 5/18.\n3. Aplicar o conceito: f = 18/5 = 3,6 cm.\n4. Justificar: Confira: o objeto (3 cm) está entre a lente e o foco (3,6 cm), como numa lupa.\n5. Conferir: Alternativa C.\n\nPadrão de cobrança e pegadinha\nUsar p' positivo e chegar a f = 2,6 cm (alternativa E). Na lupa, a imagem é virtual e p' entra com sinal negativo.\n\nRevisão ativa — responda sem consultar\n1. Qual o sinal de p' para imagem virtual?\n2. Onde o objeto precisa estar para a lente funcionar como lupa?\n\nTransferência — Exercício autoral: uma lupa de f = 5 cm tem objeto a 4 cm. Qual o aumento?\nCritérios de resposta:\n• 1/p' = 1/5 − 1/4 = −1/20, p' = −20 cm.\n• A = 20/4 = 5."
+  },
+  {
+    "id": "ufms_2024_q38",
+    "topicId": "fis_ondas_fundamentos",
+    "subject": "Física",
+    "chapter": "Equação Fundamental da Ondulatória",
+    "prompt": "38. Uma boia em alto-mar fica flutuando estática em relação à vertical, enquanto as ondas passam por ela. No instante T₀, a boia se encontra em uma crista e no instante T₁, pela segunda vez, em um vale.\n[Figura: onda com a boia numa crista em T₀ = 0 s e num vale em T₁ = 6 s; entre os dois pontos está indicada a distância 1,5 λ.]\nSabendo que em alto-mar as ondas estão se deslocando com velocidade de 15 m/s, o comprimento da onda é:",
+    "options": [
+      {
+        "id": "a",
+        "text": "9,0 m."
+      },
+      {
+        "id": "b",
+        "text": "10 m."
+      },
+      {
+        "id": "c",
+        "text": "30 m."
+      },
+      {
+        "id": "d",
+        "text": "60 m."
+      },
+      {
+        "id": "e",
+        "text": "90 m."
+      }
+    ],
+    "correctOptionId": "d",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 14,
+        "url": "/question-media/oficiais/ufms-2024/p14.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFMS_2024_caderno_presencial.pdf",
+      "page": 14,
+      "questionNumber": 38
+    },
+    "examSource": {
+      "board": "UFMS",
+      "year": 2024,
+      "sourceUrl": "https://ingresso.ufms.br/files/2023/12/PSV_UFMS_PB.pdf",
+      "answerKeyUrl": "https://ingresso.ufms.br/files/2023/12/edital_prograd_415.pdf",
+      "phase": "Prova única · objetivas",
+      "version": "Inglês",
+      "questionNumber": 38
+    },
+    "explanation": "Gabarito oficial: D · UFMS 2024 · Inglês · questão 38.\n\nConceito e pré-requisitos\nEntre uma crista e o segundo vale seguinte passa 1,5 período; λ = v · T. Pré-requisito: crista a vale = meio período.\n\nResolução por etapas\n1. Identificar dados: Da crista (T₀ = 0) ao primeiro vale: T/2; ao segundo vale: T/2 + T = 1,5 T.\n2. Escolher a estratégia: 1,5 T = 6 s → T = 4 s.\n3. Aplicar o conceito: λ = v · T = 15 · 4 = 60 m.\n4. Justificar: A figura confirma: entre as posições há 1,5 λ.\n5. Conferir: Alternativa D.\n\nPadrão de cobrança e pegadinha\nTomar 6 s como o período inteiro (λ = 90 m, alternativa E) ou como meio período (30 m, C).\n\nRevisão ativa — responda sem consultar\n1. Quanto tempo leva de uma crista ao vale seguinte?\n2. Como se relacionam v, λ e T?\n\nTransferência — Exercício autoral: se a boia fosse da crista à terceira crista em 10 s, com v = 12 m/s, qual seria λ?\nCritérios de resposta:\n• Duas oscilações completas: 2T = 10 s, T = 5 s.\n• λ = 60 m."
+  },
+  {
+    "id": "ufms_2024_q39",
+    "topicId": "fis_energia",
+    "subject": "Física",
+    "chapter": "Trabalho e Energia: o Teorema da Energia Potencial",
+    "prompt": "39. Em um treino de academia, um dos exercícios na ficha de Matheus é a cadeira extensora. Observe a imagem a seguir:\n[Imagem: pessoa sentada numa cadeira extensora, com os músculos da coxa e os ossos do joelho identificados, nas posições de início e final do movimento.]\nO aparelho tem algumas roldanas fixas por onde passam os fios rígido e inextensível. Entre a posição inicial e a posição final, são puxados 33 cm do fio. Ao executar o exercício, são erguidas 3 barras de 5,0 kg e 4 de 10 kg. Considerando a aceleração da gravidade de 10 m/s² e desprezíveis as massas e as resistências do fio e polias, é correto afirmar que as roldanas servem para:",
+    "options": [
+      {
+        "id": "a",
+        "text": "diminuir o esforço da força aplicada e modificar a direção de aplicação da força; a energia armazenada pelas barras entre o início e o fim da execução dos exercícios é 181,5 J."
+      },
+      {
+        "id": "b",
+        "text": "modificar a direção de aplicação da força; a energia armazenada pelas barras entre o início e o fim da execução dos exercícios é 181,5 J."
+      },
+      {
+        "id": "c",
+        "text": "modificar a direção de aplicação da força; a energia armazenada pelas barras entre o início e o fim da execução dos exercícios é 165 J."
+      },
+      {
+        "id": "d",
+        "text": "diminuir o esforço da força aplicada; a energia armazenada pelas barras entre o início e o fim da execução dos exercícios é 181,5 J."
+      },
+      {
+        "id": "e",
+        "text": "diminuir o esforço da força aplicada; a energia armazenada pelas barras entre o início e o fim da execução dos exercícios é 165 J."
+      }
+    ],
+    "correctOptionId": "b",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 14,
+        "url": "/question-media/oficiais/ufms-2024/p14.webp"
+      },
+      {
+        "page": 15,
+        "url": "/question-media/oficiais/ufms-2024/p15.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFMS_2024_caderno_presencial.pdf",
+      "page": 14,
+      "questionNumber": 39
+    },
+    "examSource": {
+      "board": "UFMS",
+      "year": 2024,
+      "sourceUrl": "https://ingresso.ufms.br/files/2023/12/PSV_UFMS_PB.pdf",
+      "answerKeyUrl": "https://ingresso.ufms.br/files/2023/12/edital_prograd_415.pdf",
+      "phase": "Prova única · objetivas",
+      "version": "Inglês",
+      "questionNumber": 39
+    },
+    "explanation": "Gabarito oficial: B · UFMS 2024 · Inglês · questão 39.\n\nConceito e pré-requisitos\nRoldana fixa só muda a direção da força (não reduz esforço); energia potencial gravitacional E = mgh. Pré-requisito: fio inextensível, as barras sobem o mesmo que o fio é puxado.\n\nResolução por etapas\n1. Identificar dados: Massa erguida: 3 · 5,0 + 4 · 10 = 55 kg.\n2. Escolher a estratégia: Deslocamento: 33 cm = 0,33 m.\n3. Aplicar o conceito: Energia armazenada: 55 · 10 · 0,33 = 181,5 J.\n4. Justificar: Roldanas fixas apenas mudam a direção da força; não a diminuem.\n5. Conferir: Alternativa B.\n\nPadrão de cobrança e pegadinha\nAtribuir às roldanas fixas redução de esforço (A, D, E). Isso só acontece com roldanas móveis.\n\nRevisão ativa — responda sem consultar\n1. Que tipo de roldana reduz a força necessária?\n2. Por que as barras sobem 33 cm?\n\nTransferência — Exercício autoral: com uma roldana móvel, que força ergueria 55 kg em equilíbrio (g = 10)?\nCritérios de resposta:\n• Peso 550 N.\n• Força de 275 N."
+  },
+  {
+    "id": "ufms_2024_q40",
+    "topicId": "fis_circuitos",
+    "subject": "Física",
+    "chapter": "Geradores",
+    "prompt": "40. Em um projeto de instalação de painéis solares em uma residência, foi proposto o modelo a seguir:\n[Esquema 'Painéis solares em série-paralelo': três colunas, cada uma com dois painéis (V = 12 V, I = 10 A cada) ligados em série; as três colunas ligadas em paralelo entre o terminal + e o terminal −; a saída indica Vu = ? e Iu = ?]\nOs valores de Vu e Iu não fornecidos no modelo e a potencial elétrica total do sistema são, respectivamente,",
+    "options": [
+      {
+        "id": "a",
+        "text": "12 V, 10 A e 120 W."
+      },
+      {
+        "id": "b",
+        "text": "12 V, 30 A e 240 W."
+      },
+      {
+        "id": "c",
+        "text": "24 V, 10 A e 240 W."
+      },
+      {
+        "id": "d",
+        "text": "24 V, 30 A e 720 W."
+      },
+      {
+        "id": "e",
+        "text": "72 V, 60 A e 720 W."
+      }
+    ],
+    "correctOptionId": "d",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 15,
+        "url": "/question-media/oficiais/ufms-2024/p15.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFMS_2024_caderno_presencial.pdf",
+      "page": 15,
+      "questionNumber": 40
+    },
+    "examSource": {
+      "board": "UFMS",
+      "year": 2024,
+      "sourceUrl": "https://ingresso.ufms.br/files/2023/12/PSV_UFMS_PB.pdf",
+      "answerKeyUrl": "https://ingresso.ufms.br/files/2023/12/edital_prograd_415.pdf",
+      "phase": "Prova única · objetivas",
+      "version": "Inglês",
+      "questionNumber": 40
+    },
+    "explanation": "Gabarito oficial: D · UFMS 2024 · Inglês · questão 40.\n\nConceito e pré-requisitos\nGeradores em série somam tensão; ramos em paralelo somam corrente; P = V · I. Pré-requisito: ler o esquema de ligação.\n\nResolução por etapas\n1. Identificar dados: Cada coluna tem 2 painéis em série: 12 + 12 = 24 V, 10 A.\n2. Escolher a estratégia: As 3 colunas estão em paralelo: corrente total 3 · 10 = 30 A, tensão 24 V.\n3. Aplicar o conceito: Potência: 24 · 30 = 720 W.\n4. Justificar: Confira: 6 painéis de 120 W cada = 720 W.\n5. Conferir: Alternativa D.\n\nPadrão de cobrança e pegadinha\nSomar todas as tensões (72 V) ou todas as correntes (60 A), como em E. Série soma tensão; paralelo soma corrente.\n\nRevisão ativa — responda sem consultar\n1. O que se soma em geradores em série?\n2. Qual a potência de um painel?\n\nTransferência — Exercício autoral: com 3 painéis em série por coluna e 2 colunas em paralelo, quais seriam V, I e P?\nCritérios de resposta:\n• 36 V e 20 A.\n• 720 W."
+  },
+  {
+    "id": "ufms_2024_q42",
+    "topicId": "qui_modelos_atomicos",
+    "subject": "Química",
+    "chapter": "Organização da Tabela Periódica dos Elementos",
+    "prompt": "42. O 6º período é um dos mais longo da tabela periódica. Nele estão localizados os elementos que tem número atômico de 57 a 71, os chamados lantanídeos. Esses elementos estão associados ao desenvolvimento de muitas tecnologias como painéis solares, telas de TV, celulares, lasers, entre outras. Considerando somente os elementos do 6º período, segundo a União Internacional de Química Pura e Aplicada (IUPAC), esses elementos também podem ser chamados de:",
+    "options": [
+      {
+        "id": "a",
+        "text": "calcogênios, pois são encontrados somente em terras com alta concentração de óxidos."
+      },
+      {
+        "id": "b",
+        "text": "elementos inertes ou gases nobres, daí sua importância para a tecnologia."
+      },
+      {
+        "id": "c",
+        "text": "elementos transurânicos, pois possuem baixo número atômico, o que ajuda no desenvolvimento de novos dispositivos."
+      },
+      {
+        "id": "d",
+        "text": "terras raras, sendo considerados terras raras leves lantânio, cério, praseodímio e neodímio."
+      },
+      {
+        "id": "e",
+        "text": "elementos de transição externa e representam os maiores números atômicos exibidos pela tabela periódica."
+      }
+    ],
+    "correctOptionId": "d",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 16,
+        "url": "/question-media/oficiais/ufms-2024/p16.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFMS_2024_caderno_presencial.pdf",
+      "page": 16,
+      "questionNumber": 42
+    },
+    "examSource": {
+      "board": "UFMS",
+      "year": 2024,
+      "sourceUrl": "https://ingresso.ufms.br/files/2023/12/PSV_UFMS_PB.pdf",
+      "answerKeyUrl": "https://ingresso.ufms.br/files/2023/12/edital_prograd_415.pdf",
+      "phase": "Prova única · objetivas",
+      "version": "Inglês",
+      "questionNumber": 42
+    },
+    "explanation": "Gabarito oficial: D · UFMS 2024 · Inglês · questão 42.\n\nConceito e pré-requisitos\nOs lantanídeos (Z = 57 a 71), com escândio e ítrio, formam as terras raras; os primeiros (La, Ce, Pr, Nd) são as terras raras leves. Pré-requisito: blocos f da tabela.\n\nResolução por etapas\n1. Identificar dados: Os lantanídeos são elementos de transição interna (bloco f).\n2. Escolher a estratégia: Pela IUPAC, com Sc e Y, recebem o nome de terras raras.\n3. Aplicar o conceito: Os mais leves (lantânio, cério, praseodímio, neodímio) são as terras raras leves: alternativa D.\n4. Justificar: Descarte A (calcogênios são do grupo 16), B (gases nobres são do grupo 18), C (transurânicos têm Z > 92) e E (não são de transição externa nem os de maior Z).\n5. Conferir: Alternativa D.\n\nPadrão de cobrança e pegadinha\n'Terras raras' sugere escassez, mas o nome vem da dificuldade histórica de separá-los dos óxidos (terras); vários são relativamente abundantes.\n\nRevisão ativa — responda sem consultar\n1. Que elementos formam as terras raras?\n2. O que são transurânicos?\n\nTransferência — Exercício autoral: por que o neodímio é estratégico para carros elétricos?\nCritérios de resposta:\n• É usado em ímãs permanentes muito fortes.\n• Esses ímãs estão em motores elétricos e turbinas."
+  },
+  {
+    "id": "ufms_2024_q43",
+    "topicId": "qui_modelos_atomicos",
+    "subject": "Química",
+    "chapter": "Evolução dos Modelos Atômicos",
+    "prompt": "43. O hidrogênio (₁H¹, abundância 99,98%) é o elemento mais simples da natureza, extremamente leve, que se move em alta velocidade e que é capaz de escapar da gravidade da Terra. É constituído por um único próton, o que lhe confere uma carga positiva no núcleo e um elétron em sua eletrosfera. Sabemos que existem também o hidrogênio pesado (₁H², abundância 0,0156%) e o trítio (₁H³, radioativo). Esse fenômeno em química é conhecido como:",
+    "options": [
+      {
+        "id": "a",
+        "text": "alotropia."
+      },
+      {
+        "id": "b",
+        "text": "mesomeria."
+      },
+      {
+        "id": "c",
+        "text": "isotopia."
+      },
+      {
+        "id": "d",
+        "text": "isobaria."
+      },
+      {
+        "id": "e",
+        "text": "isotonia."
+      }
+    ],
+    "correctOptionId": "c",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 16,
+        "url": "/question-media/oficiais/ufms-2024/p16.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFMS_2024_caderno_presencial.pdf",
+      "page": 16,
+      "questionNumber": 43
+    },
+    "examSource": {
+      "board": "UFMS",
+      "year": 2024,
+      "sourceUrl": "https://ingresso.ufms.br/files/2023/12/PSV_UFMS_PB.pdf",
+      "answerKeyUrl": "https://ingresso.ufms.br/files/2023/12/edital_prograd_415.pdf",
+      "phase": "Prova única · objetivas",
+      "version": "Inglês",
+      "questionNumber": 43
+    },
+    "explanation": "Gabarito oficial: C · UFMS 2024 · Inglês · questão 43.\n\nConceito e pré-requisitos\nIsótopos: mesmo número atômico (Z) e massas diferentes (nêutrons diferentes). Isóbaros: mesma massa; isótonos: mesmo número de nêutrons. Pré-requisito: Z e A.\n\nResolução por etapas\n1. Identificar dados: ¹H, ²H e ³H têm Z = 1 (um próton).\n2. Escolher a estratégia: Diferem no número de massa: 1, 2 e 3 (0, 1 e 2 nêutrons).\n3. Aplicar o conceito: Mesmo Z e massas diferentes: isotopia.\n4. Justificar: Alotropia é de substâncias simples (O₂ e O₃); mesomeria é ressonância.\n5. Conferir: Alternativa C.\n\nPadrão de cobrança e pegadinha\nConfundir isotopia com alotropia. Alotropia é diferença entre substâncias do mesmo elemento (diamante e grafite), não entre átomos.\n\nRevisão ativa — responda sem consultar\n1. O que diferencia isótopos?\n2. Dê um exemplo de alotropia.\n\nTransferência — Exercício autoral: ¹⁴C e ¹⁴N são isótopos, isóbaros ou isótonos?\nCritérios de resposta:\n• Mesmo número de massa (14).\n• Isóbaros."
+  },
+  {
+    "id": "ufms_2024_q44",
+    "topicId": "qui_organica_fundamentos",
+    "subject": "Química",
+    "chapter": "Reconhecimento de Funções Orgânicas e Algumas de suas Propriedades",
+    "prompt": "44. O cheiro e o sabor de muitas frutas ocorrem devido à presença de compostos orgânicos voláteis. Na manga, um dos constituintes é o composto I, enquanto na acerola há a presença do composto II. Assinale a alternativa correta.\n[Composto I (furaneol): anel de cinco membros com um oxigênio no anel, uma carbonila C=O, uma dupla ligação C=C com OH e dois grupos CH₃. Composto II (ácido ascórbico): anel de cinco membros com oxigênio no anel ligado a C=O (lactona), uma dupla C=C com dois grupos OH, e uma cadeia lateral CH(OH)–CH₂OH.]",
+    "options": [
+      {
+        "id": "a",
+        "text": "Os compostos I e II são ésteres, pois cheiro e sabor são características dos ésteres."
+      },
+      {
+        "id": "b",
+        "text": "No composto II, estão presentes as funções orgânicas álcool, enol e éster."
+      },
+      {
+        "id": "c",
+        "text": "Os compostos I e II apresentam em sua estrutura a função cetona."
+      },
+      {
+        "id": "d",
+        "text": "Os compostos I e II apresentam as mesmas funções orgânicas éter e álcool."
+      },
+      {
+        "id": "e",
+        "text": "No composto I, estão presentes as funções orgânicas éster e cetona."
+      }
+    ],
+    "correctOptionId": "b",
+    "difficulty": "hard",
+    "originalPages": [
+      {
+        "page": 17,
+        "url": "/question-media/oficiais/ufms-2024/p17.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFMS_2024_caderno_presencial.pdf",
+      "page": 17,
+      "questionNumber": 44
+    },
+    "examSource": {
+      "board": "UFMS",
+      "year": 2024,
+      "sourceUrl": "https://ingresso.ufms.br/files/2023/12/PSV_UFMS_PB.pdf",
+      "answerKeyUrl": "https://ingresso.ufms.br/files/2023/12/edital_prograd_415.pdf",
+      "phase": "Prova única · objetivas",
+      "version": "Inglês",
+      "questionNumber": 44
+    },
+    "explanation": "Gabarito oficial: B · UFMS 2024 · Inglês · questão 44.\n\nConceito e pré-requisitos\nReconhecer grupos: OH em carbono saturado = álcool; OH em C=C = enol; C=O entre carbonos = cetona; O–C=O em anel = éster cíclico (lactona); O entre carbonos = éter. Pré-requisito: ler fórmulas de linhas.\n\nResolução por etapas\n1. Identificar dados: Composto II (ácido ascórbico): CH(OH) e CH₂OH na cadeia lateral = álcool; C(OH)=C(OH) no anel = enol; O–C=O no anel = éster (lactona).\n2. Escolher a estratégia: A alternativa B descreve exatamente essas funções.\n3. Aplicar o conceito: Composto I (furaneol): C=O no anel = cetona; OH em C=C = enol; O no anel = éter. Não há éster nem álcool.\n4. Justificar: Descarte A e E (I não é éster), C (II não tem cetona) e D (I não tem álcool; II não tem éter simples).\n5. Conferir: Alternativa B.\n\nPadrão de cobrança e pegadinha\nVer OH e marcar 'álcool' sem olhar o carbono. OH preso a carbono de dupla ligação é enol.\n\nRevisão ativa — responda sem consultar\n1. Como diferenciar álcool de enol?\n2. O que é uma lactona?\n\nTransferência — Exercício autoral: identifique as funções na molécula HO–CH₂–CH₂–COOCH₃.\nCritérios de resposta:\n• Álcool (HO–CH₂).\n• Éster (–COOCH₃)."
+  },
+  {
+    "id": "ufms_2024_q45",
+    "topicId": "qui_estequiometria",
+    "subject": "Química",
+    "chapter": "Cálculos Estequiométricos",
+    "prompt": "45. Mato Grosso do Sul apresenta a segunda maior reserva de extração de calcário (rochas carbonatadas), sendo o município de Bela Vista o maior produtor do estado. A rocha carbonática mais comum é a calcita (CaCO₃), que ao ser beneficiada produz cal (CaO) e dióxido de carbono, conforme reação abaixo. (Dados: Constante de Avogadro = 6·10²³ mol⁻¹; Ca = 40 g/mol; C = 12 g/mol; O = 16 g/mol).\nCaCO₃ + calor ⇌ CaO + CO₂↑\nCom base na reação de calcinação, é correto afirmar que:",
+    "options": [
+      {
+        "id": "a",
+        "text": "a calcinação de 0,05 mol de calcita produz 3,0 g de cal e libera 2,0 g de CO₂."
+      },
+      {
+        "id": "b",
+        "text": "a calcinação de 1,5·10²² moléculas de calcita produz 0,025 mol de cal e libera 1 g de CO₂."
+      },
+      {
+        "id": "c",
+        "text": "a calcinação de 2 kg de calcita produz 1,12 kg de cal e libera 0,80 kg de CO₂."
+      },
+      {
+        "id": "d",
+        "text": "a calcinação de 60 g de calcita produz 28 g de cal e libera 3,0·10²³ moléculas de CO₂."
+      },
+      {
+        "id": "e",
+        "text": "a calcinação de 500 mg de calcita produz 280 mg de cal e libera 220 mg de CO₂."
+      }
+    ],
+    "correctOptionId": "e",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 17,
+        "url": "/question-media/oficiais/ufms-2024/p17.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFMS_2024_caderno_presencial.pdf",
+      "page": 17,
+      "questionNumber": 45
+    },
+    "examSource": {
+      "board": "UFMS",
+      "year": 2024,
+      "sourceUrl": "https://ingresso.ufms.br/files/2023/12/PSV_UFMS_PB.pdf",
+      "answerKeyUrl": "https://ingresso.ufms.br/files/2023/12/edital_prograd_415.pdf",
+      "phase": "Prova única · objetivas",
+      "version": "Inglês",
+      "questionNumber": 45
+    },
+    "explanation": "Gabarito oficial: E · UFMS 2024 · Inglês · questão 45.\n\nConceito e pré-requisitos\nCaCO₃ → CaO + CO₂: 100 g → 56 g + 44 g. A proporção em massa vale em qualquer unidade. Pré-requisito: massas molares.\n\nResolução por etapas\n1. Identificar dados: Massas molares: CaCO₃ = 100; CaO = 56; CO₂ = 44 g/mol.\n2. Escolher a estratégia: 500 mg de CaCO₃ = 5 mmol → CaO = 5 · 56 = 280 mg; CO₂ = 5 · 44 = 220 mg: alternativa E.\n3. Aplicar o conceito: A: 0,05 mol dá 2,8 g de CaO e 2,2 g de CO₂, não 3,0 e 2,0.\n4. Justificar: B: 1,5 · 10²² moléculas = 0,025 mol, que libera 1,1 g de CO₂, não 1 g. C: 2 kg liberam 0,88 kg de CO₂, não 0,80.\n5. Conferir: D: 60 g = 0,6 mol, que produz 33,6 g de CaO, não 28 g. Alternativa E.\n\nPadrão de cobrança e pegadinha\nOs distratores usam números próximos dos corretos (2,8 vs 3,0; 0,88 vs 0,80). É preciso fazer a conta, não estimar.\n\nRevisão ativa — responda sem consultar\n1. Qual a razão em massa CaO : CaCO₃?\n2. Quantas moléculas há em 0,6 mol?\n\nTransferência — Exercício autoral: quantos kg de CaO se obtêm de 1 tonelada de calcário puro?\nCritérios de resposta:\n• Razão 56/100.\n• 560 kg."
+  },
+  {
+    "id": "ufms_2024_q46",
+    "topicId": "geo_climatologia_socioambiental",
+    "subject": "Geografia",
+    "chapter": "Dinâmica Climática",
+    "prompt": "46. Assinale a alternativa que conceitue ilha de calor em um ambiente urbano.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ilha de calor urbana é definida pela diferença de temperatura entre a área central da cidade e o ambiente rural ou zonas periféricas com baixa densidade de construções."
+      },
+      {
+        "id": "b",
+        "text": "Ilha de calor urbana é um fenômeno que se caracteriza pela diminuição das temperaturas em cidades com elevado grau de urbanização."
+      },
+      {
+        "id": "c",
+        "text": "Ilha de calor urbana é um fenômeno que se caracteriza pela elevação das temperaturas em cidades com baixo grau de urbanização."
+      },
+      {
+        "id": "d",
+        "text": "Ilha de calor urbana é um fenômeno que se caracteriza pela elevação das temperaturas em cidades com grau de urbanização médio."
+      },
+      {
+        "id": "e",
+        "text": "Ilha de calor urbana é um fenômeno que se caracteriza somente pela diminuição das temperaturas em cidades com baixo grau de urbanização."
+      }
+    ],
+    "correctOptionId": "a",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 17,
+        "url": "/question-media/oficiais/ufms-2024/p17.webp"
+      },
+      {
+        "page": 18,
+        "url": "/question-media/oficiais/ufms-2024/p18.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFMS_2024_caderno_presencial.pdf",
+      "page": 17,
+      "questionNumber": 46
+    },
+    "examSource": {
+      "board": "UFMS",
+      "year": 2024,
+      "sourceUrl": "https://ingresso.ufms.br/files/2023/12/PSV_UFMS_PB.pdf",
+      "answerKeyUrl": "https://ingresso.ufms.br/files/2023/12/edital_prograd_415.pdf",
+      "phase": "Prova única · objetivas",
+      "version": "Inglês",
+      "questionNumber": 46
+    },
+    "explanation": "Gabarito oficial: A · UFMS 2024 · Inglês · questão 46.\n\nConceito e pré-requisitos\nIlha de calor: áreas urbanas centrais mais quentes que o entorno rural, por concreto e asfalto que absorvem calor, pouca vegetação, calor de veículos e indústrias. Pré-requisito: albedo e evapotranspiração.\n\nResolução por etapas\n1. Identificar dados: Ilha de calor é uma comparação: o centro urbano é mais quente que a periferia pouco construída ou o campo.\n2. Escolher a estratégia: A alternativa A traduz essa diferença de temperatura.\n3. Aplicar o conceito: B e E falam em diminuição da temperatura, o oposto.\n4. Justificar: C e D associam o fenômeno a baixo ou médio grau de urbanização; ele é maior onde a urbanização é intensa.\n5. Conferir: Alternativa A.\n\nPadrão de cobrança e pegadinha\nVer 'elevação de temperatura' em C e D e marcar sem conferir o grau de urbanização. O fenômeno cresce com a urbanização.\n\nRevisão ativa — responda sem consultar\n1. Que materiais urbanos retêm calor?\n2. Por que áreas verdes reduzem a ilha de calor?\n\nTransferência — Exercício autoral: proponha duas medidas para reduzir a ilha de calor num bairro central.\nCritérios de resposta:\n• Arborização ou parques.\n• Telhados claros ou verdes, pavimentos permeáveis."
+  },
+  {
+    "id": "ufms_2024_q47",
+    "topicId": "geo_fisica_brasil",
+    "subject": "Geografia",
+    "chapter": "Geologia e Geomorfologia",
+    "prompt": "47. Ao considerarmos a estrutura interna da Terra, qual é a principal fonte de calor que mantém a temperatura elevada em seu núcleo?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A radiação solar."
+      },
+      {
+        "id": "b",
+        "text": "A fricção das placas tectônicas."
+      },
+      {
+        "id": "c",
+        "text": "A decomposição de materiais orgânicos."
+      },
+      {
+        "id": "d",
+        "text": "A desintegração de elementos radioativos."
+      },
+      {
+        "id": "e",
+        "text": "A combustão de combustíveis fósseis."
+      }
+    ],
+    "correctOptionId": "d",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 18,
+        "url": "/question-media/oficiais/ufms-2024/p18.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFMS_2024_caderno_presencial.pdf",
+      "page": 18,
+      "questionNumber": 47
+    },
+    "examSource": {
+      "board": "UFMS",
+      "year": 2024,
+      "sourceUrl": "https://ingresso.ufms.br/files/2023/12/PSV_UFMS_PB.pdf",
+      "answerKeyUrl": "https://ingresso.ufms.br/files/2023/12/edital_prograd_415.pdf",
+      "phase": "Prova única · objetivas",
+      "version": "Inglês",
+      "questionNumber": 47
+    },
+    "explanation": "Gabarito oficial: D · UFMS 2024 · Inglês · questão 47.\n\nConceito e pré-requisitos\nO calor interno vem sobretudo do decaimento de elementos radioativos (urânio, tório, potássio) e do calor residual da formação do planeta. Pré-requisito: diferenciar fontes internas e externas de energia.\n\nResolução por etapas\n1. Identificar dados: A radiação solar aquece a superfície, não o núcleo (descarte A).\n2. Escolher a estratégia: A fricção de placas é efeito da dinâmica interna, não sua fonte principal (B).\n3. Aplicar o conceito: Decomposição orgânica e combustíveis fósseis são fenômenos de superfície (C e E).\n4. Justificar: A principal fonte é a desintegração de elementos radioativos.\n5. Conferir: Alternativa D.\n\nPadrão de cobrança e pegadinha\nPensar no Sol como fonte de todo calor. O Sol governa clima e superfície; o interior tem fonte própria.\n\nRevisão ativa — responda sem consultar\n1. Cite um elemento radioativo que aquece o interior da Terra.\n2. O que o calor interno movimenta?\n\nTransferência — Exercício autoral: relacione o calor interno da Terra à formação de vulcões.\nCritérios de resposta:\n• O calor gera correntes de convecção no manto.\n• Elas movem placas e produzem magma que chega à superfície."
+  },
+  {
+    "id": "ufms_2024_q48",
+    "topicId": "geo_climatologia_socioambiental",
+    "subject": "Geografia",
+    "chapter": "Clima Mundial",
+    "prompt": "48. \"Mais de uma centena de botos mortos: em meio à segunda maior seca na Amazônia em 13 anos, pesquisadores e ribeirinhos da região de Tefé, no interior do Amazonas, registraram a morte de pelo menos 110 botos de diferentes espécies ameaçadas de extinção; a contagem foi feita por pesquisadores do Instituto Mamirauá, vinculado ao Ministério da Ciência e Tecnologia e Informações (MCTI). Eles avaliam que a seca intensa na região pode ter desencadeado as mortes dos animais\". (Disponível em: bbc.com. Acesso em: 20 out. 2023. Adaptado)\nA seca na Amazônia, que tem ocasionado diversos problemas ambientais, ameaçando a biodiversidade desse ecossistema como mencionado na reportagem acima, conforme pesquisadores e estudos renomados, tem sido causada pelo fenômeno climático conhecido como El Niño. Acerca desse fenômeno, é correto afirmar que:",
+    "options": [
+      {
+        "id": "a",
+        "text": "é um aquecimento anormal das águas do oceano que começa a se formar no segundo semestre do ano, variando de seis meses a dois anos."
+      },
+      {
+        "id": "b",
+        "text": "trata-se de um aquecimento normal das águas do Oceano Atlântico Tropical, podendo variar de 1-2 graus Celsius acima da média."
+      },
+      {
+        "id": "c",
+        "text": "é caracterizado por temperaturas do oceano que geralmente são mais frias do que a média no Oceano Pacífico Tropical."
+      },
+      {
+        "id": "d",
+        "text": "por meio de chuvas abaixo da média, provoca seca nas regiões Sul e Sudeste do Brasil."
+      },
+      {
+        "id": "e",
+        "text": "os eventos de El Niño ocorrem num intervalo de 10 a 20 anos, com poucas variações."
+      }
+    ],
+    "correctOptionId": "a",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 18,
+        "url": "/question-media/oficiais/ufms-2024/p18.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFMS_2024_caderno_presencial.pdf",
+      "page": 18,
+      "questionNumber": 48
+    },
+    "examSource": {
+      "board": "UFMS",
+      "year": 2024,
+      "sourceUrl": "https://ingresso.ufms.br/files/2023/12/PSV_UFMS_PB.pdf",
+      "answerKeyUrl": "https://ingresso.ufms.br/files/2023/12/edital_prograd_415.pdf",
+      "phase": "Prova única · objetivas",
+      "version": "Inglês",
+      "questionNumber": 48
+    },
+    "explanation": "Gabarito oficial: A · UFMS 2024 · Inglês · questão 48.\n\nConceito e pré-requisitos\nEl Niño: aquecimento anômalo das águas do Pacífico Equatorial, que se forma em geral no segundo semestre e dura de meses a cerca de dois anos; no Brasil, tende a trazer seca ao Norte e ao Nordeste e chuva ao Sul. Pré-requisito: diferenciar El Niño de La Niña.\n\nResolução por etapas\n1. Identificar dados: El Niño é um aquecimento anormal das águas do oceano (Pacífico), com duração de cerca de seis meses a dois anos: alternativa A, gabarito oficial.\n2. Escolher a estratégia: B erra o oceano (Atlântico) e chama de 'normal'.\n3. Aplicar o conceito: C descreve resfriamento, que é a La Niña.\n4. Justificar: D inverte os efeitos: no Sul do Brasil o El Niño costuma trazer excesso de chuva.\n5. Conferir: E erra a recorrência: os episódios voltam a cada dois a sete anos, aproximadamente. Alternativa A.\n\nPadrão de cobrança e pegadinha\nConfundir El Niño (aquecimento) com La Niña (resfriamento), que é a alternativa C.\n\nRevisão ativa — responda sem consultar\n1. Em que oceano ocorre o El Niño?\n2. Que efeito o El Niño costuma ter no Sul do Brasil?\n\nTransferência — Exercício autoral: explique por que o El Niño agrava secas na Amazônia.\nCritérios de resposta:\n• Altera a circulação atmosférica e inibe chuvas no norte da América do Sul.\n• Menos chuva reduz o nível dos rios."
+  },
+  {
+    "id": "ufms_2024_q49",
+    "topicId": "geo_fisica_brasil",
+    "subject": "Geografia",
+    "chapter": "Pedologia",
+    "prompt": "49. Leia o trecho da canção abaixo e responda à questão proposta.\n\"Ainda hei de ver um dia\nA minha terra sem a praga da erosão\nAi! Quem me dera se eu pudesse\nSe Deus me desse uma atenção\nE ajustasse todo o povo\nNo mutirão para acabar com a erosão\nAinda hei de ver um dia\nDe novo o verde\nSe espalhar no meu sertão\nA erosão parece uma serpente\nRachando a terra, devorando o chão\nE a riqueza que era da gente\nVai toda embora com a erosão\nPor isso, agora estou aqui cantando\nChamando o povo pra esse mutirão\nVamos minha gente, salvar nossa terra\nDas rachaduras da erosão\".\n(Trecho da canção \"Erosão\", de Luiz Gonzaga)\nAnalisando o texto acima, é possível compreender que a erosão do solo afeta drasticamente o meio ambiente e toda comunidade em torno. Acerca desse passivo ambiental, assinale a alternativa correta.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Solos arenosos apresentam uma maior porcentagem de argila, uma característica importante que dificulta a ocorrência de processos erosivos aliados a uma boa cobertura vegetal."
+      },
+      {
+        "id": "b",
+        "text": "Os processos erosivos somente são ocasionados pelo tipo de solo, pois sabe-se que a remoção da vegetação nativa não ocasiona nenhum dano ambiental ao meio."
+      },
+      {
+        "id": "c",
+        "text": "Os processos erosivos ocorrem com facilidade em regiões com solos arenosos, pois quanto maior for a porcentagem de areia, maior a susceptibilidade a erosão."
+      },
+      {
+        "id": "d",
+        "text": "Os solos siltosos comumente apresentam problemas ambientais por processos erosivos, pois apresentam uma maior porcentagem de argila."
+      },
+      {
+        "id": "e",
+        "text": "Em regiões com solos argilosos, uma maior presença de argila confere ao solo uma maior susceptibilidade à erosão."
+      }
+    ],
+    "correctOptionId": "c",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 18,
+        "url": "/question-media/oficiais/ufms-2024/p18.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFMS_2024_caderno_presencial.pdf",
+      "page": 18,
+      "questionNumber": 49
+    },
+    "examSource": {
+      "board": "UFMS",
+      "year": 2024,
+      "sourceUrl": "https://ingresso.ufms.br/files/2023/12/PSV_UFMS_PB.pdf",
+      "answerKeyUrl": "https://ingresso.ufms.br/files/2023/12/edital_prograd_415.pdf",
+      "phase": "Prova única · objetivas",
+      "version": "Inglês",
+      "questionNumber": 49
+    },
+    "explanation": "Gabarito oficial: C · UFMS 2024 · Inglês · questão 49.\n\nConceito e pré-requisitos\nSolos arenosos têm partículas grandes e pouca coesão, infiltram rápido e se desagregam com facilidade; solos argilosos são mais coesos. Pré-requisito: textura do solo (areia, silte, argila).\n\nResolução por etapas\n1. Identificar dados: Quanto mais areia, menor a coesão e maior a suscetibilidade à erosão: alternativa C.\n2. Escolher a estratégia: A erra: solo arenoso tem pouca argila.\n3. Aplicar o conceito: B erra: a remoção da vegetação é uma das principais causas de erosão.\n4. Justificar: D e E erram: maior presença de argila aumenta a coesão e reduz a suscetibilidade à erosão.\n5. Conferir: Alternativa C.\n\nPadrão de cobrança e pegadinha\nAchar que argila 'escorrega' e erode mais. Ela é mais coesa; o problema típico dos solos argilosos é a compactação, não a erosão fácil.\n\nRevisão ativa — responda sem consultar\n1. Por que solo arenoso tem pouca coesão?\n2. Como a vegetação protege o solo?\n\nTransferência — Exercício autoral: explique o surgimento de voçorocas em áreas de arenito desmatadas.\nCritérios de resposta:\n• Solo arenoso sem cobertura vegetal.\n• Água concentrada abre sulcos que se aprofundam em voçorocas."
+  },
+  {
+    "id": "ufms_2024_q50",
+    "topicId": "geo_fisica_brasil",
+    "subject": "Geografia",
+    "chapter": "Hidrogeografia do Brasil",
+    "prompt": "50. Os aquíferos subterrâneos são vitais para a disponibilidade de água doce, tanto para uso humano quanto para a manutenção de ecossistemas saudáveis, sendo de extrema importância gerenciá-los de forma sustentável, a fim de garantir que as futuras gerações também possam se beneficiar desse recurso precioso. Analise e identifique corretamente os aquíferos brasileiros que estão enumerados na imagem abaixo.\n[Mapa do Brasil com três áreas: 1 – grande faixa no norte, na Amazônia (Pará e Amazonas); 2 – área hachurada no oeste de Mato Grosso e Rondônia; 3 – área escura no Centro-Sul, de Mato Grosso do Sul ao Rio Grande do Sul.]",
+    "options": [
+      {
+        "id": "a",
+        "text": "1-Alter do Chão/2-Guarani/3-Serra Geral."
+      },
+      {
+        "id": "b",
+        "text": "1-Solimões/2-Serra Geral/3-Pantanal."
+      },
+      {
+        "id": "c",
+        "text": "1-Alter do Chão/2-Parecis/3-Guarani."
+      },
+      {
+        "id": "d",
+        "text": "1-Solimões/2-Parecis/3-Aquidauana."
+      },
+      {
+        "id": "e",
+        "text": "1-Içá/2-Aquidauana/3-Guarani."
+      }
+    ],
+    "correctOptionId": "c",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 18,
+        "url": "/question-media/oficiais/ufms-2024/p18.webp"
+      },
+      {
+        "page": 19,
+        "url": "/question-media/oficiais/ufms-2024/p19.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFMS_2024_caderno_presencial.pdf",
+      "page": 18,
+      "questionNumber": 50
+    },
+    "examSource": {
+      "board": "UFMS",
+      "year": 2024,
+      "sourceUrl": "https://ingresso.ufms.br/files/2023/12/PSV_UFMS_PB.pdf",
+      "answerKeyUrl": "https://ingresso.ufms.br/files/2023/12/edital_prograd_415.pdf",
+      "phase": "Prova única · objetivas",
+      "version": "Inglês",
+      "questionNumber": 50
+    },
+    "explanation": "Gabarito oficial: C · UFMS 2024 · Inglês · questão 50.\n\nConceito e pré-requisitos\nGrandes aquíferos brasileiros: Alter do Chão (Amazônia, PA/AM), Parecis (MT/RO) e Guarani (Centro-Sul, MS, SP, PR e países vizinhos). Pré-requisito: localização no mapa.\n\nResolução por etapas\n1. Identificar dados: Área 1, na Amazônia: Aquífero Alter do Chão.\n2. Escolher a estratégia: Área 2, hachurada no oeste de Mato Grosso: Aquífero Parecis.\n3. Aplicar o conceito: Área 3, escura no Centro-Sul (bacia do Paraná): Aquífero Guarani.\n4. Justificar: Sequência: Alter do Chão, Parecis, Guarani.\n5. Conferir: Alternativa C.\n\nPadrão de cobrança e pegadinha\n'Serra Geral' e 'Aquidauana' também são unidades geológicas do Centro-Sul, e por isso B, D e E atraem. O mapa associa a área 3 ao Guarani e a área 2 ao Parecis.\n\nRevisão ativa — responda sem consultar\n1. Em que estados está o Aquífero Guarani no Brasil?\n2. Onde fica o Alter do Chão?\n\nTransferência — Exercício autoral: cite um risco à qualidade da água do Aquífero Guarani em MS.\nCritérios de resposta:\n• Contaminação por agrotóxicos nas áreas de recarga.\n• Recarga em solos arenosos permeáveis."
+  },
+  {
+    "id": "ufms_2024_q51",
+    "topicId": "his_idade_media",
+    "subject": "História",
+    "chapter": "Baixa Idade Média",
+    "prompt": "51. Ao longo dos anos, a história se dividiu em cinco períodos, um processo complexo para periodizar os acontecimentos com fatos demarcando e servindo de divisão de um período para o outro. O período que finaliza com a queda do Império Bizantino corresponde à qual idade?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Idade Média."
+      },
+      {
+        "id": "b",
+        "text": "Idade Antiga."
+      },
+      {
+        "id": "c",
+        "text": "Idade Moderna."
+      },
+      {
+        "id": "d",
+        "text": "Idade do Bronze."
+      },
+      {
+        "id": "e",
+        "text": "Idade Contemporânea."
+      }
+    ],
+    "correctOptionId": "a",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 19,
+        "url": "/question-media/oficiais/ufms-2024/p19.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFMS_2024_caderno_presencial.pdf",
+      "page": 19,
+      "questionNumber": 51
+    },
+    "examSource": {
+      "board": "UFMS",
+      "year": 2024,
+      "sourceUrl": "https://ingresso.ufms.br/files/2023/12/PSV_UFMS_PB.pdf",
+      "answerKeyUrl": "https://ingresso.ufms.br/files/2023/12/edital_prograd_415.pdf",
+      "phase": "Prova única · objetivas",
+      "version": "Inglês",
+      "questionNumber": 51
+    },
+    "explanation": "Gabarito oficial: A · UFMS 2024 · Inglês · questão 51.\n\nConceito e pré-requisitos\nPeriodização tradicional: Idade Média de 476 (queda de Roma do Ocidente) a 1453 (queda de Constantinopla, capital do Império Bizantino). Pré-requisito: marcos convencionais das idades.\n\nResolução por etapas\n1. Identificar dados: Constantinopla, capital bizantina, foi tomada pelos turcos otomanos em 1453.\n2. Escolher a estratégia: Esse evento é o marco tradicional do fim da Idade Média.\n3. Aplicar o conceito: Idade Antiga termina em 476; Moderna termina em 1789; Contemporânea segue até hoje.\n4. Justificar: Idade do Bronze é período pré-histórico.\n5. Conferir: Alternativa A.\n\nPadrão de cobrança e pegadinha\nPensar que a queda de um império inaugura algo e marcar Idade Moderna. O evento encerra a Idade Média e abre a Moderna.\n\nRevisão ativa — responda sem consultar\n1. Que evento marca o início da Idade Média?\n2. Quem conquistou Constantinopla em 1453?\n\nTransferência — Exercício autoral: explique uma limitação da periodização tradicional em quatro idades.\nCritérios de resposta:\n• É eurocêntrica.\n• Marcos europeus não descrevem a história de outros povos."
+  },
+  {
+    "id": "ufms_2024_q52",
+    "topicId": "soc_cultura_identidade",
+    "subject": "Sociologia",
+    "chapter": "Cultura e Etnocentrismo",
+    "prompt": "52. Quando se trata de cultura, ao longo do tempo as sociedades produziram material que compõe seu patrimônio cultural; esse patrimônio é dividido em categorias. Os elementos palpáveis e concretos estão associados a que tipo de cultura?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cultura mundial."
+      },
+      {
+        "id": "b",
+        "text": "Cultura histórica."
+      },
+      {
+        "id": "c",
+        "text": "Cultura material."
+      },
+      {
+        "id": "d",
+        "text": "Cultura imaterial."
+      },
+      {
+        "id": "e",
+        "text": "Cultura patrimonial."
+      }
+    ],
+    "correctOptionId": "c",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 19,
+        "url": "/question-media/oficiais/ufms-2024/p19.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFMS_2024_caderno_presencial.pdf",
+      "page": 19,
+      "questionNumber": 52
+    },
+    "examSource": {
+      "board": "UFMS",
+      "year": 2024,
+      "sourceUrl": "https://ingresso.ufms.br/files/2023/12/PSV_UFMS_PB.pdf",
+      "answerKeyUrl": "https://ingresso.ufms.br/files/2023/12/edital_prograd_415.pdf",
+      "phase": "Prova única · objetivas",
+      "version": "Inglês",
+      "questionNumber": 52
+    },
+    "explanation": "Gabarito oficial: C · UFMS 2024 · Inglês · questão 52.\n\nConceito e pré-requisitos\nPatrimônio cultural material: bens tangíveis (edificações, objetos, sítios); imaterial: práticas, saberes, festas, modos de fazer. Pré-requisito: distinguir tangível de intangível.\n\nResolução por etapas\n1. Identificar dados: Elementos palpáveis e concretos são bens materiais.\n2. Escolher a estratégia: Eles compõem a cultura material.\n3. Aplicar o conceito: Cultura imaterial reúne saberes, celebrações e expressões.\n4. Justificar: Mundial, histórica e patrimonial não são as categorias pedidas.\n5. Conferir: Alternativa C.\n\nPadrão de cobrança e pegadinha\nMarcar 'cultura patrimonial' porque o enunciado fala em patrimônio. A categoria definida pelo caráter palpável é a material.\n\nRevisão ativa — responda sem consultar\n1. Dê um exemplo de patrimônio imaterial.\n2. Que órgão federal registra o patrimônio cultural?\n\nTransferência — Exercício autoral: classifique o modo de fazer o sobá de Campo Grande e um prédio histórico da cidade.\nCritérios de resposta:\n• Modo de fazer: imaterial.\n• Prédio: material."
+  },
+  {
+    "id": "ufms_2024_q54",
+    "topicId": "his_brasil_imperio",
+    "subject": "História",
+    "chapter": "Brasil Império: o Período Regencial (1831-1840)",
+    "prompt": "54. Entre as inúmeras revoltas ocorridas na Bahia, uma se destaca em 1835, sendo seus principais responsáveis os conhecidos como negros de ganho, que, apesar de livres, sofriam muita discriminação racial, sendo também seguidores do islamismo. A qual revolta se refere a descrição?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Balaiada."
+      },
+      {
+        "id": "b",
+        "text": "Sabinada."
+      },
+      {
+        "id": "c",
+        "text": "Cabanagem."
+      },
+      {
+        "id": "d",
+        "text": "Revolta dos Malês."
+      },
+      {
+        "id": "e",
+        "text": "Revolução Farroupilha."
+      }
+    ],
+    "correctOptionId": "d",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 19,
+        "url": "/question-media/oficiais/ufms-2024/p19.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFMS_2024_caderno_presencial.pdf",
+      "page": 19,
+      "questionNumber": 54
+    },
+    "examSource": {
+      "board": "UFMS",
+      "year": 2024,
+      "sourceUrl": "https://ingresso.ufms.br/files/2023/12/PSV_UFMS_PB.pdf",
+      "answerKeyUrl": "https://ingresso.ufms.br/files/2023/12/edital_prograd_415.pdf",
+      "phase": "Prova única · objetivas",
+      "version": "Inglês",
+      "questionNumber": 54
+    },
+    "explanation": "Gabarito oficial: D · UFMS 2024 · Inglês · questão 54.\n\nConceito e pré-requisitos\nLevante de africanos muçulmanos em Salvador (1835), com destaque para escravizados de ganho e libertos. Pré-requisito: diferenciar as revoltas regenciais.\n\nResolução por etapas\n1. Identificar dados: Ano 1835, Bahia, negros de ganho e islamismo: Revolta dos Malês.\n2. Escolher a estratégia: Sabinada também é baiana, mas de 1837, liderada por setores médios.\n3. Aplicar o conceito: Balaiada (Maranhão), Cabanagem (Pará) e Farroupilha (Rio Grande do Sul) são de outras províncias.\n4. Justificar: Malê vem de imale, muçulmano em iorubá.\n5. Conferir: Alternativa D.\n\nPadrão de cobrança e pegadinha\nSabinada: mesma província, outra data e outro grupo social. A pista decisiva é o islamismo.\n\nRevisão ativa — responda sem consultar\n1. O que eram negros de ganho?\n2. Em que ano ocorreu a Sabinada?\n\nTransferência — Exercício autoral: aponte uma consequência da Revolta dos Malês para os africanos libertos em Salvador.\nCritérios de resposta:\n• Aumento da repressão e da vigilância.\n• Deportações e restrições a libertos africanos."
+  },
+  {
+    "id": "ufms_2024_q55",
+    "topicId": "his_brasil_colonia",
+    "subject": "História",
+    "chapter": "A Interiorização da Colonização",
+    "prompt": "55. O território correspondente ao atual Mato Grosso do Sul foi ocupado pelos portugueses após 1750, devido à assinatura de um tratado que determinava a posse da região por Portugal. A partir disso, várias expedições denominadas de bandeiras desbravaram o território do estado, buscando principalmente riquezas minerais. Qual o nome desse tratado?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Tratado de Madri."
+      },
+      {
+        "id": "b",
+        "text": "Tratado do Pantanal."
+      },
+      {
+        "id": "c",
+        "text": "Marcha para o Oeste."
+      },
+      {
+        "id": "d",
+        "text": "Tratado de Tordesilhas."
+      },
+      {
+        "id": "e",
+        "text": "Marcha de Livre Comércio."
+      }
+    ],
+    "correctOptionId": "a",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 19,
+        "url": "/question-media/oficiais/ufms-2024/p19.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFMS_2024_caderno_presencial.pdf",
+      "page": 19,
+      "questionNumber": 55
+    },
+    "examSource": {
+      "board": "UFMS",
+      "year": 2024,
+      "sourceUrl": "https://ingresso.ufms.br/files/2023/12/PSV_UFMS_PB.pdf",
+      "answerKeyUrl": "https://ingresso.ufms.br/files/2023/12/edital_prograd_415.pdf",
+      "phase": "Prova única · objetivas",
+      "version": "Inglês",
+      "questionNumber": 55
+    },
+    "explanation": "Gabarito oficial: A · UFMS 2024 · Inglês · questão 55.\n\nConceito e pré-requisitos\nO Tratado de Madri (1750) reconheceu a Portugal as terras ocupadas a oeste de Tordesilhas, pelo princípio do uti possidetis. Pré-requisito: Tordesilhas (1494) e expansão bandeirante.\n\nResolução por etapas\n1. Identificar dados: O tratado de 1750 que deu a Portugal a posse do oeste é o de Madri.\n2. Escolher a estratégia: Ele usou o uti possidetis: quem ocupa, possui.\n3. Aplicar o conceito: Tordesilhas (1494) é anterior e fixava a linha que Madri superou.\n4. Justificar: 'Tratado do Pantanal', 'Marcha para o Oeste' (Vargas, século XX) e 'Marcha de Livre Comércio' não são tratados coloniais.\n5. Conferir: Alternativa A.\n\nPadrão de cobrança e pegadinha\nAssociar 'bandeiras' a Tordesilhas. As bandeiras ultrapassaram a linha de Tordesilhas, e Madri legalizou essa ocupação.\n\nRevisão ativa — responda sem consultar\n1. O que significa uti possidetis?\n2. Qual tratado o de Madri substituiu?\n\nTransferência — Exercício autoral: explique por que Alexandre de Gusmão é associado ao Tratado de Madri.\nCritérios de resposta:\n• Diplomata luso-brasileiro que defendeu a posse pela ocupação.\n• Formulou a base do uti possidetis no tratado."
+  },
+  {
+    "id": "ufms_2024_q56",
+    "topicId": "his_moderna_iluminismo",
+    "subject": "História",
+    "chapter": "Vida Urbana e Renascimento Cultural",
+    "prompt": "56. Leia o texto abaixo sobre a incorporação a certas universidades de preceitos humanistas nos séculos XIV e XV:\n\"(...) nas universidades italianas, onde a escolástica não tinha as mesmas tradições que em Paris ou em Oxford, onde a tradição das literaturas antigas tinha sido mais preservada e despertou antes com a renovação romana, onde o refluxo da ciência bizantina diante da ameaça turca garantia o ressurgimento do helenismo, [o humanismo ganhou força]. Em Bolonha, Pietro Muglio ensina retórica de 1371 a 1382 (...). O grego é ensinado lá desde 1424 (...). O ensino das humanidades (studia humanitatis) nunca mais foi interrompido em Bolonha.\"\n(LE GOFF, Jacques. Os Intelectuais na Idade Média. Rio de Janeiro: José Olympio, 2003. p. 185-186. Adaptado)\nA partir do trecho e de seus conhecimentos sobre o tema, é correto afirmar que:",
+    "options": [
+      {
+        "id": "a",
+        "text": "as obras e a literatura da Antiguidade foram essenciais para a formação do humanismo, uma vez que contrapuseram a teoria escolástica aos novos ideais helenísticos vindos de Bizâncio."
+      },
+      {
+        "id": "b",
+        "text": "em instituições onde a escolástica era menos forte, como a Universidade de Bolonha, foi possível o desenvolvimento do humanismo, também, por uma maior aceitação das obras greco-romanas antigas e pelo estudo de temas como retórica e língua grega."
+      },
+      {
+        "id": "c",
+        "text": "a escolástica foi um dos pilares do humanismo e do Renascimento cultural, visto que relativizava a autoridade divina (sem, no entanto, eliminar o pensamento religioso cristão), e foi acolhida pelas universidades medievais na França e na Inglaterra."
+      },
+      {
+        "id": "d",
+        "text": "desde a invasão dos turcos otomanos a Constantinopla, o ideal humanístico, até então desconhecido na Europa, foi levado e encampado pelas universidades italianas."
+      },
+      {
+        "id": "e",
+        "text": "a Península Itálica foi a primeira a formar os ideais humanistas que levariam ao Renascimento, devido a seus intensos contatos comerciais com o Oriente, o que modificou a sociedade, bem como suas universidades; a de Bolonha adotou os estudos de literatura greco-romana como parte de sua formação humanística."
+      }
+    ],
+    "correctOptionId": "b",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 19,
+        "url": "/question-media/oficiais/ufms-2024/p19.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFMS_2024_caderno_presencial.pdf",
+      "page": 19,
+      "questionNumber": 56
+    },
+    "examSource": {
+      "board": "UFMS",
+      "year": 2024,
+      "sourceUrl": "https://ingresso.ufms.br/files/2023/12/PSV_UFMS_PB.pdf",
+      "answerKeyUrl": "https://ingresso.ufms.br/files/2023/12/edital_prograd_415.pdf",
+      "phase": "Prova única · objetivas",
+      "version": "Inglês",
+      "questionNumber": 56
+    },
+    "explanation": "Gabarito oficial: B · UFMS 2024 · Inglês · questão 56.\n\nConceito e pré-requisitos\nO humanismo cresceu onde a escolástica era mais fraca e a tradição clássica mais viva; Le Goff cita Bolonha, com ensino de retórica e grego desde o fim do século XIV. Pré-requisito: diferenciar escolástica de humanismo.\n\nResolução por etapas\n1. Identificar dados: O texto diz: nas universidades italianas a escolástica não tinha a força de Paris e Oxford.\n2. Escolher a estratégia: Em Bolonha, ensinava-se retórica (1371-1382) e grego (desde 1424); o studia humanitatis nunca foi interrompido.\n3. Aplicar o conceito: A alternativa B traduz exatamente isso.\n4. Justificar: A inverte a relação (as obras clássicas não vieram 'contra' a escolástica como ideias bizantinas novas); C erra ao fazer da escolástica pilar do humanismo; D diz que o humanismo era desconhecido antes de 1453, mas o texto mostra o contrário.\n5. Conferir: E extrapola o texto com causas comerciais não mencionadas. Alternativa B.\n\nPadrão de cobrança e pegadinha\nD usa a queda de Constantinopla, fato que de fato trouxe sábios gregos à Itália. Mas o texto mostra o humanismo em Bolonha décadas antes de 1453.\n\nRevisão ativa — responda sem consultar\n1. O que era o studia humanitatis?\n2. Em que universidades a escolástica era mais forte?\n\nTransferência — Exercício autoral: diferencie em duas linhas o método escolástico do humanista.\nCritérios de resposta:\n• Escolástica: conciliação de fé e razão a partir de autoridades, com lógica aristotélica.\n• Humanismo: estudo direto dos textos clássicos, retórica e valorização do ser humano."
+  },
+  {
+    "id": "ufms_2024_q58",
+    "topicId": "his_moderna_iluminismo",
+    "subject": "História",
+    "chapter": "América no Século XIX",
+    "prompt": "58. Observe o mapa abaixo e preste atenção na área ao norte da América do Sul e ao sul da América Central, em tom mais escuro:\n[Mapa da América do Sul com a área do Vice-Reino de Nova Granada em tom escuro, no extremo norte do continente e no istmo da América Central.]\nFormado no século XVIII por determinação da Coroa Espanhola, o Vice-Reino da Nova Granada, por meio das lutas organizadas por líderes como Simón Bolívar, Antônio Nariño e José de Sucre, tornou-se independente no século seguinte. A região do antigo Vice-Reino é conformada, principalmente, pelos atuais territórios nacionais do(a):",
+    "options": [
+      {
+        "id": "a",
+        "text": "Colômbia, Equador, Peru e Panamá."
+      },
+      {
+        "id": "b",
+        "text": "Panamá, Venezuela, Colômbia e Bolívia."
+      },
+      {
+        "id": "c",
+        "text": "Equador, Venezuela, Bolívia e Peru."
+      },
+      {
+        "id": "d",
+        "text": "Bolívia, Equador, Peru e Colômbia."
+      },
+      {
+        "id": "e",
+        "text": "Venezuela, Colômbia, Panamá e Equador."
+      }
+    ],
+    "correctOptionId": "e",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 20,
+        "url": "/question-media/oficiais/ufms-2024/p20.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFMS_2024_caderno_presencial.pdf",
+      "page": 20,
+      "questionNumber": 58
+    },
+    "examSource": {
+      "board": "UFMS",
+      "year": 2024,
+      "sourceUrl": "https://ingresso.ufms.br/files/2023/12/PSV_UFMS_PB.pdf",
+      "answerKeyUrl": "https://ingresso.ufms.br/files/2023/12/edital_prograd_415.pdf",
+      "phase": "Prova única · objetivas",
+      "version": "Inglês",
+      "questionNumber": 58
+    },
+    "explanation": "Gabarito oficial: E · UFMS 2024 · Inglês · questão 58.\n\nConceito e pré-requisitos\nO Vice-Reino de Nova Granada (criado no século XVIII) abrangia, grosso modo, os atuais Colômbia, Venezuela, Equador e Panamá; após as independências lideradas por Bolívar, formou a Grã-Colômbia. Pré-requisito: vice-reinos hispano-americanos.\n\nResolução por etapas\n1. Identificar dados: Observe o mapa: a área escura ocupa o norte da América do Sul e o istmo do Panamá.\n2. Escolher a estratégia: Correspondem a Venezuela, Colômbia, Panamá e Equador.\n3. Aplicar o conceito: Peru e Bolívia pertenciam ao Vice-Reino do Peru e ao do Rio da Prata (Alto Peru), não a Nova Granada.\n4. Justificar: Logo, descarte as alternativas com Peru ou Bolívia (A, B, C, D).\n5. Conferir: Alternativa E.\n\nPadrão de cobrança e pegadinha\nBolívar também participou da independência do Peru e da Bolívia, e isso puxa para B, C ou D. A pergunta é sobre o território do vice-reino, não sobre onde Bolívar lutou.\n\nRevisão ativa — responda sem consultar\n1. O que foi a Grã-Colômbia?\n2. A que vice-reino pertencia o Alto Peru?\n\nTransferência — Exercício autoral: explique por que a Grã-Colômbia se fragmentou em poucos anos.\nCritérios de resposta:\n• Rivalidades entre elites regionais.\n• Distâncias e interesses econômicos diferentes."
+  },
+  {
+    "id": "ufms_2024_q59",
+    "topicId": "his_brasil_imperio",
+    "subject": "História",
+    "chapter": "Brasil Império: o Período Regencial (1831-1840)",
+    "prompt": "59. Durante o Período Regencial, a concepção de nação esteve sob risco, devido a focos de lutas populares que, em maior ou menor grau, ameaçavam a integridade territorial do Império. Dentre estes conflitos, houve um que ocorreu na Província do Grão-Pará entre 1835 e 1840. De caráter heterogêneo, reuniu classes sociais diferentes, que nem sempre tinham os mesmos objetivos. Observe a seguir a lista de suas principais reivindicações:\n1. diminuição da miséria na qual viviam os pobres livres (de maioria negra e indígena) e o fim da escravidão;\n2. expulsão de certos grupos de elite que ainda resistiam à independência, em sua maioria portugueses;\n3. desejo de emancipação política da província em relação ao governo regencial;\n4. maior participação da Província do Grão-Pará na política nacional.\nA essa revolta se dá o nome de:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Balaiada."
+      },
+      {
+        "id": "b",
+        "text": "Sabinada."
+      },
+      {
+        "id": "c",
+        "text": "Cabanagem."
+      },
+      {
+        "id": "d",
+        "text": "Revolta dos Malês."
+      },
+      {
+        "id": "e",
+        "text": "Rusgas."
+      }
+    ],
+    "correctOptionId": "c",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 20,
+        "url": "/question-media/oficiais/ufms-2024/p20.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFMS_2024_caderno_presencial.pdf",
+      "page": 20,
+      "questionNumber": 59
+    },
+    "examSource": {
+      "board": "UFMS",
+      "year": 2024,
+      "sourceUrl": "https://ingresso.ufms.br/files/2023/12/PSV_UFMS_PB.pdf",
+      "answerKeyUrl": "https://ingresso.ufms.br/files/2023/12/edital_prograd_415.pdf",
+      "phase": "Prova única · objetivas",
+      "version": "Inglês",
+      "questionNumber": 59
+    },
+    "explanation": "Gabarito oficial: C · UFMS 2024 · Inglês · questão 59.\n\nConceito e pré-requisitos\nCabanagem (1835-1840): revolta popular no Grão-Pará, com indígenas, negros e mestiços pobres (cabanos), contra a miséria e as elites. Pré-requisito: localizar as revoltas regenciais.\n\nResolução por etapas\n1. Identificar dados: Província do Grão-Pará, 1835-1840: Cabanagem.\n2. Escolher a estratégia: Participação de pobres livres, negros e indígenas, além de setores da elite com objetivos diferentes.\n3. Aplicar o conceito: Reivindicações: menos miséria, expulsão de elites portuguesas, autonomia provincial.\n4. Justificar: Balaiada é do Maranhão; Sabinada e Malês, da Bahia; Rusgas, de Mato Grosso.\n5. Conferir: Alternativa C.\n\nPadrão de cobrança e pegadinha\nRusgas (Mato Grosso, 1834) também teve hostilidade a portugueses, mas não ocorreu no Grão-Pará nem durou até 1840.\n\nRevisão ativa — responda sem consultar\n1. Por que os revoltosos eram chamados de cabanos?\n2. Que revolta regencial ocorreu em Mato Grosso?\n\nTransferência — Exercício autoral: cite uma diferença entre a Cabanagem e a Farroupilha quanto aos grupos sociais.\nCritérios de resposta:\n• Cabanagem: forte participação popular (indígenas, negros, mestiços pobres).\n• Farroupilha: liderada por estancieiros da elite gaúcha."
+  },
+  {
+    "id": "ufms_2024_q60",
+    "topicId": "his_republica_liberal_atual",
+    "subject": "História",
+    "chapter": "O Brasil Atual",
+    "prompt": "60. Sobre a história da Fazenda Itamarati, na região de Ponta Porã, estado de Mato Grosso do Sul, é correto afirmar que:",
+    "options": [
+      {
+        "id": "a",
+        "text": "se configurou como uma das pioneiras do período do ciclo da erva-mate no século XIX, fazendo parte das empresas de Thomas Larangeira."
+      },
+      {
+        "id": "b",
+        "text": "se tratou de uma das maiores propriedades rurais do Brasil durante o século XX, focada sobretudo na pecuária, chegando a alçar o Centro-Oeste como principal polo do ramo no País, mas que viu as finanças declinarem com a instituição do Plano Cruzado na década de 1980."
+      },
+      {
+        "id": "c",
+        "text": "acabou desapropriada no final do século XX por interesses governamentais brasileiros, transformando-se em uma área de controle fronteiriço das Forças Armadas."
+      },
+      {
+        "id": "d",
+        "text": "foi e ainda é um grande centro agropecuário de Mato Grosso do Sul, direcionado à soja e ao curtume, sendo uma propriedade privada com fins lucrativos."
+      },
+      {
+        "id": "e",
+        "text": "além da produção de grãos, foi um centro de pesquisa agrícola do Cerrado, acabando por ser adquirida pela União e incorporada ao INCRA para a reforma agrária no início do século XXI, formando o Assentamento Itamarati."
+      }
+    ],
+    "correctOptionId": "e",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 20,
+        "url": "/question-media/oficiais/ufms-2024/p20.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFMS_2024_caderno_presencial.pdf",
+      "page": 20,
+      "questionNumber": 60
+    },
+    "examSource": {
+      "board": "UFMS",
+      "year": 2024,
+      "sourceUrl": "https://ingresso.ufms.br/files/2023/12/PSV_UFMS_PB.pdf",
+      "answerKeyUrl": "https://ingresso.ufms.br/files/2023/12/edital_prograd_415.pdf",
+      "phase": "Prova única · objetivas",
+      "version": "Inglês",
+      "questionNumber": 60
+    },
+    "explanation": "Gabarito oficial: E · UFMS 2024 · Inglês · questão 60.\n\nConceito e pré-requisitos\nA Fazenda Itamarati, em Ponta Porã, foi grande produtora de grãos e centro de pesquisa agrícola no Cerrado; adquirida pela União (INCRA) no início dos anos 2000, tornou-se o Assentamento Itamarati, um dos maiores do país. Pré-requisito: reforma agrária em MS.\n\nResolução por etapas\n1. Identificar dados: Recorde a trajetória: grande empresa agrícola de soja e pesquisa no Cerrado.\n2. Escolher a estratégia: No início do século XXI, a área foi adquirida pela União e destinada à reforma agrária pelo INCRA.\n3. Aplicar o conceito: Formou o Assentamento Itamarati: alternativa E.\n4. Justificar: A, B e C atribuem à fazenda papéis que não correspondem à sua história (erva-mate de Thomas Larangeira, pecuária e Plano Cruzado, controle militar).\n5. Conferir: D erra ao dizer que ela continua propriedade privada com fins lucrativos.\n\nPadrão de cobrança e pegadinha\nA Companhia Matte Larangeira é marca real da história de Ponta Porã, e por isso A atrai. Ela se liga ao ciclo da erva-mate, não à Fazenda Itamarati.\n\nRevisão ativa — responda sem consultar\n1. Que órgão recebeu a fazenda para reforma agrária?\n2. Que atividade econômica marcou a Itamarati antes do assentamento?\n\nTransferência — Exercício autoral: aponte um desafio de grandes assentamentos como o Itamarati.\nCritérios de resposta:\n• Crédito, assistência técnica ou acesso a mercado.\n• Organização coletiva da produção."
   }
 ]
