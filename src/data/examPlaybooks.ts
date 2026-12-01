@@ -387,7 +387,7 @@ const ufms: ExamPlaybook = {
       method: [
         { title: 'Equação balanceada primeiro', text: 'Toda conta parte dela. Em gases nas CNTP, use 22,4 L/mol e aplique o rendimento no fim.' },
         { title: 'Le Chatelier pelo que muda', text: 'Retirar produto desloca para a direita; pressão favorece o lado com menos mols de gás; catalisador e sólido não deslocam.' },
-        { title: 'Funções orgânicas pelo átomo vizinho', text: 'OH no anel é fenol; C=O ligado a N é amida; C=O na ponta é aldeído.' },
+        { title: 'Funções orgânicas pelo átomo vizinho', text: 'OH ligado direto a anel aromático é fenol; OH em C=C fora do anel aromático (furaneol, ácido ascórbico) é enol; C=O ligado a N é amida; C=O na ponta é aldeído.' },
       ],
       traps: [
         { trap: 'Achar que o catalisador aumenta o produto.', fix: 'Ele só acelera os dois sentidos; a composição de equilíbrio não muda.' },

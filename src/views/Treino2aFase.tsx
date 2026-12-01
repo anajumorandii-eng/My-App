@@ -2,7 +2,8 @@ import { StudyExportButton } from '../components/StudyExportButton';
 import React, { useContext, useEffect, useMemo, useRef, useState } from 'react';
 import { UNSAFE_LocationContext } from 'react-router-dom';
 import { discursiveQuestions, boardExamStructure } from '../data/discursiveQuestions';
-import { famerpExpectedChecks } from '../data/famerpExpectedChecks';
+import { expectedChecks } from '../data/expectedChecks';
+import { discursiveMaxScore } from '../lib/discursiveScale';
 import { DiscursiveGrader, HowToGradeGuide } from '../components/DiscursiveGrader';
 import { criterionIds, errorLogsFromGrading, missSummary, MISS_LABELS, parseAiScore, parseCriteriaVerdicts, ratingFromScore, splitIdealAnswer, stripCriteriaBlock, type DiscursiveGrading } from '../lib/discursiveGrading';
 import { addUserErrorLog } from '../lib/userData';
@@ -117,7 +118,7 @@ function DiscursiveTraining() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
   const question = pool.length > 0 ? pool[index % pool.length] : null;
-  const checks = question ? famerpExpectedChecks[question.id] : undefined;
+  const checks = question ? expectedChecks[question.id] : undefined;
   const checkLetters = useMemo(() => (question?.subItems ?? []).map((s) => s.letter), [question]);
   const checkIds = useMemo(() => (checks ? criterionIds(checks, checkLetters) : undefined), [checks, checkLetters]);
   // A cor da tela segue a matéria em foco pelo ambiente do app, em vez da
@@ -206,7 +207,7 @@ function DiscursiveTraining() {
   const saveGrading = async (grading: DiscursiveGrading, toNotebook: boolean) => {
     if (!question || rating || savingRating) return;
     const epoch = feedbackEpoch.current;
-    const value = ratingFromScore(grading.score);
+    const value = ratingFromScore(grading.score, discursiveMaxScore(question.board) ?? 4);
     const date = new Date().toISOString();
     setSavingRating(true); setFeedbackError(null);
     // A gravação (tentativa, Caderno, domínio) vai até o fim mesmo se ela
@@ -561,8 +562,8 @@ function DiscursiveTraining() {
 
               {aiFeedback && (
                 <div className="p-4 rounded-xl text-xs leading-relaxed border border-[var(--primary)]/30 bg-[var(--primary)]/10 text-[var(--text)]">
-                  {!loadingFeedback && parseAiScore(aiFeedback) && (
-                    <p className="mb-3 text-sm">Nota estimada pela IA: <b>{parseAiScore(aiFeedback)}</b> <span className="text-[11px] text-[var(--dim)]">(estimativa, não a nota oficial)</span></p>
+                  {!loadingFeedback && parseAiScore(aiFeedback, discursiveMaxScore(question.board) ?? 4) && (
+                    <p className="mb-3 text-sm">Nota estimada pela IA: <b>{parseAiScore(aiFeedback, discursiveMaxScore(question.board) ?? 4)}</b> <span className="text-[11px] text-[var(--dim)]">(estimativa, não a nota oficial)</span></p>
                   )}
                   <div className="flex items-start gap-2">
                     <Sparkles className="w-4 h-4 subject-text shrink-0 mt-0.5" />
@@ -588,11 +589,11 @@ function DiscursiveTraining() {
 
               {checks ? (gradingResult ? (
                 <div role="status" className="rounded-xl border border-[var(--line)] p-3 text-xs text-[var(--text)]">
-                  <p className="font-semibold">Correção salva: nota estimada {gradingResult.score.toLocaleString('pt-BR')} de 4.</p>
+                  <p className="font-semibold">Correção salva: nota estimada {gradingResult.score.toLocaleString('pt-BR')} de {discursiveMaxScore(question.board) ?? 4}.</p>
                   <p className="text-[var(--dim)] mt-1">{gradingResult.logged > 0 ? `${gradingResult.logged} ${gradingResult.logged === 1 ? 'ponto perdido foi' : 'pontos perdidos foram'} para o Caderno de Erros.` : 'Nenhum ponto foi para o Caderno de Erros.'} Agora reescreva só o item que perdeu ponto, em até três linhas.</p>
                 </div>
               ) : (
-                <DiscursiveGrader key={`${question.id}:${aiSuggestionKey}`} checks={checks} letters={checkLetters} ids={checkIds} suggested={aiSuggested} disabled={savingRating} toNotebook={toNotebook} onToNotebookChange={setToNotebook} onSave={(g, n) => void saveGrading(g, n)} />
+                <DiscursiveGrader key={`${question.id}:${aiSuggestionKey}`} maxScore={discursiveMaxScore(question.board) ?? 4} checks={checks} letters={checkLetters} ids={checkIds} suggested={aiSuggested} disabled={savingRating} toNotebook={toNotebook} onToNotebookChange={setToNotebook} onSave={(g, n) => void saveGrading(g, n)} />
               )) : (
               <div>
                 <div className="flex items-center justify-between mb-2">
@@ -636,5 +637,5 @@ function DiscursiveTraining() {
 }
 
 function checksText(question: DiscursiveQuestion): string[] {
-  return (famerpExpectedChecks[question.id] ?? []).map((item, i) => `Item ${question.subItems?.[i]?.letter ?? i + 1}, o corretor confere: ${item.join(' ')}`);
+  return (expectedChecks[question.id] ?? []).map((item, i) => `Item ${question.subItems?.[i]?.letter ?? i + 1}, o corretor confere: ${item.join(' ')}`);
 }

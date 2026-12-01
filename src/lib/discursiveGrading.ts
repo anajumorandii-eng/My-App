@@ -32,21 +32,23 @@ export interface ItemGrade { letter: string; checks: CheckGrade[] }
 export interface DiscursiveGrading { items: ItemGrade[]; score: number }
 
 /**
- * Nota estimada de 0 a 4. Cada item pesa igual, e dentro dele cada critério
- * pesa igual. O edital da Famerp diz que a questão vale de 0 a 4, mas não
- * publica a divisão interna: é estimativa, arredondada a meio ponto para não
- * fingir uma precisão que a banca não deu.
+ * Nota estimada de 0 a `max` (4 na Famerp, 5 na Fuvest; ver discursiveScale).
+ * Cada item pesa igual, e dentro dele cada critério pesa igual. As bancas dão
+ * a nota da questão mas não publicam a divisão interna: é estimativa,
+ * arredondada a meio ponto para não fingir uma precisão que a banca não deu.
  */
-export function estimateScore(items: ItemGrade[]): number {
+export function estimateScore(items: ItemGrade[], max = 4): number {
   const graded = items.filter((item) => item.checks.length > 0);
   if (graded.length === 0) return 0;
   const mean = graded.reduce((sum, item) => sum + item.checks.reduce((s, c) => s + VERDICT_VALUE[c.verdict], 0) / item.checks.length, 0) / graded.length;
-  return Math.round(mean * 4 * 2) / 2;
+  return Math.round(mean * max * 2) / 2;
 }
 
-/** Leva a nota à escala da autoavaliação que o domínio já entende. */
-export function ratingFromScore(score: number): DiscursiveAttempt['selfRating'] {
-  return score >= 3.5 ? 'forte' : score >= 2 ? 'mediano' : 'fraco';
+/** Leva a nota à escala da autoavaliação que o domínio já entende. Os cortes
+ * eram 3,5 e 2 em 4; valem como fração para servir a qualquer escala. */
+export function ratingFromScore(score: number, max = 4): DiscursiveAttempt['selfRating'] {
+  const f = score / max;
+  return f >= 0.875 ? 'forte' : f >= 0.5 ? 'mediano' : 'fraco';
 }
 
 /** Completa a correção só quando todo critério tem veredito e todo erro tem onde. */
@@ -88,15 +90,18 @@ export function missSummary(attempts: Pick<DiscursiveAttempt, 'grading'>[]): { w
 
 /**
  * Lê a nota que a correção por IA escreve na linha "Nota estimada: …". Saída
- * de modelo é dado suspeito: só aceita "X de 4" com X entre 0 e 4, ou um
- * percentual de 0 a 100, e devolve null em qualquer outra forma, em vez de
- * mostrar um número inventado em destaque.
+ * de modelo é dado suspeito: só aceita "X de max", com X entre 0 e max na
+ * escala da banca, ou um percentual de 0 a 100, e devolve null em qualquer
+ * outra forma, em vez de mostrar um número inventado em destaque.
  */
-export function parseAiScore(text: string): string | null {
+export function parseAiScore(text: string, max = 4): string | null {
   const line = text.match(/nota estimada\s*:\s*\**\s*([^\n*]+)/i)?.[1]?.trim();
   if (!line) return null;
-  const outOf4 = line.match(/^(\d(?:[.,]5|[.,]0)?)\s*(?:de|\/)\s*4\b/);
-  if (outOf4) { const v = Number(outOf4[1].replace(',', '.')); return v >= 0 && v <= 4 ? `${outOf4[1].replace('.', ',')} de 4` : null; }
+  const outOf = line.match(/^(\d(?:[.,]5|[.,]0)?)\s*(?:de|\/)\s*(\d)\b/);
+  if (outOf) {
+    const v = Number(outOf[1].replace(',', '.'));
+    return Number(outOf[2]) === max && v >= 0 && v <= max ? `${outOf[1].replace('.', ',')} de ${max}` : null;
+  }
   const pct = line.match(/^(\d{1,3})\s*%/);
   if (pct) { const v = Number(pct[1]); return v <= 100 ? `${v}%` : null; }
   return null;
