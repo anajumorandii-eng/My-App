@@ -33,7 +33,7 @@ export function BoardTheoryView({ boardName, questionBoard, priorities, theory }
   const essays = theory.essays ?? [];
 
   const wantsDiscursive = hasDiscursive && (requestedTheme || params.get('parte') === 'discursivas' || chapters.length === 0);
-  const initialPart: Part = params.get('parte') === 'redacao' && essays.length > 0 ? 'redacao'
+  const initialPart: Part = essays.length > 0 && (params.get('parte') === 'redacao' || (!chapters.length && !hasDiscursive)) ? 'redacao'
     : wantsDiscursive ? 'discursivas' : 'objetiva';
   const [part, setPart] = useState<Part>(initialPart);
 

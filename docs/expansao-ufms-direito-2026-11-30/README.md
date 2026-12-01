@@ -65,6 +65,13 @@ UFMS, transcritas e conferidas uma a uma.
    pelo mesmo critério de “O que mais cai”. Os tipos de cobrança citam as 35
    questões oficiais desses capítulos. Cada capítulo traz teoria, estratégia,
    exemplo resolvido e armadilhas.
+   A seção **Redação** reutiliza a estrutura da Famerp e traz cinco modelos
+   autorais anotados pelos critérios da UFMS. Propostas conferidas nos
+   cadernos oficiais de [2022](https://ingresso.ufms.br/files/2022/08/prova_vestibular_ufms_2022.pdf),
+   [2023](https://ingresso.ufms.br/files/2022/12/PSV-UFMS-2023.pdf),
+   [2024](https://ingresso.ufms.br/files/2023/12/PSV_UFMS_PB.pdf),
+   [2025](https://ingresso.ufms.br/files/2025/05/Caderno-de-Prova-Vestibular-PSV-UFMS.pdf)
+   e [2026](https://ingresso.ufms.br/files/2026/08/Vestibular_PSV_UFMS_2026.pdf).
 6. **Fuvest, 2ª fase de Direito**: pedido da Ana Júlia em 01/12/2026, fazer
    pela 2ª fase da carreira de Direito o mesmo que foi feito pela Famerp
    (provas oficiais transcritas, estratégia, teoria, treino de discursivas).
