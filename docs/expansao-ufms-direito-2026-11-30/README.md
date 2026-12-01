@@ -45,14 +45,16 @@ UFMS, transcritas e conferidas uma a uma.
    a 26 foi anulada, e a 48 ficou fora porque a chave lê a figura com os
    eixos trocados em relação à rosa dos ventos. A de 2020 entrou com 55 (21, 33, 35, 46 e 57
    anuladas). A de 2019 entrou com 55: 8, 20, 22 e 40 foram anuladas, e a 43 ficou fora
-   porque a chave (pH 2) não sai da concentração impressa. Falta a prova de 2018, nos cadernos públicos de ingresso.ufms.br, cada
-   uma com o gabarito definitivo do ano. Para reimportar ou estender:
+   porque a chave (pH 2) não sai da concentração impressa. A de 2018 ficou fora por decisão da Ana Júlia (01/12/2026): oito
+   provas bastam para a incidência. Para reimportar ou estender:
    `npx tsx scripts/importar-expansao-oficial.ts scripts/data/ufms-<ano>-source.json <prova.pdf> <gabarito.pdf> [--write]`.
    Com dois anos ou mais no banco, a aba Prioridades passa a ter o que
    comparar.
-2. **Estratégia da UFMS** (`examPlaybooks`): tese, plano do dia e como cada
-   área cobra, escritos a partir das questões transcritas, como na Famerp.
-   Precisa dizer o que muda entre Medicina e Direito, porque os pesos mudam.
+2. **Estratégia da UFMS** (`examPlaybooks`): feita. Tese, plano do dia,
+   como cada matéria cobra (contagens das oito provas no banco) e
+   `courseFocus` com o que muda entre Medicina e Direito; a tela põe o curso
+   do perfil primeiro. Sem discursivas na UFMS, a aba vira "Redação", com os
+   cinco tópicos do Edital 295/2026.
 3. **Obras literárias da UFMS**: lista do conteúdo programático do Vestibular
    2027 e as obras que aparecem nas provas (2026: *Água funda*, *Fiandeira*,
    Manoel de Barros).
@@ -60,7 +62,10 @@ UFMS, transcritas e conferidas uma a uma.
    295/2026 no ateliê de redação.
 5. **Incidência e teoria** (`incidence/ufms.json`, `examTheory/ufms`), depois
    do banco.
-6. **Direito nas outras bancas**: carreira de Direito da Fuvest (recorte da 2ª
+6. **Fuvest, 2ª fase de Direito**: pedido da Ana Júlia em 01/12/2026, fazer
+   pela 2ª fase da carreira de Direito o mesmo que foi feito pela Famerp
+   (provas oficiais transcritas, estratégia, teoria, treino de discursivas).
+7. **Direito nas outras bancas**: carreira de Direito da Fuvest (recorte da 2ª
    fase), Unesp Franca e pesos do ENEM/SISU. Revisar textos de tela que ainda
    dizem "Medicina" quando o perfil é Direito, a começar pelo recorte
    "Medicina" das Prioridades da Fuvest.

@@ -56,9 +56,13 @@ const renderAt = (path: string) => render(
 it('lista as bancas com a de estratégia completa primeiro', () => {
   renderAt('/provas');
   const links = screen.getAllByRole('link', { name: /^Abrir / });
-  expect(links[0]).toHaveAccessibleName('Abrir Famerp');
-  expect(within(links[0]).getByText('Estratégia completa')).toBeInTheDocument();
-  expect(within(links[0]).getByText('3 provas para simulado')).toBeInTheDocument();
+  // UFMS e Famerp têm estratégia; entre as duas, vem antes a prova mais próxima.
+  expect(links.slice(0, 2).map((l) => l.getAttribute('aria-label') ?? l.textContent)).toEqual(
+    expect.arrayContaining([expect.stringContaining('UFMS'), expect.stringContaining('Famerp')]),
+  );
+  for (const link of links.slice(0, 2)) expect(within(link).getByText('Estratégia completa')).toBeInTheDocument();
+  const famerp = screen.getByRole('link', { name: 'Abrir Famerp' });
+  expect(within(famerp).getByText('3 provas para simulado')).toBeInTheDocument();
 });
 
 it('a página da Famerp traz estratégia, matérias, prioridades, simulado e discursivas', () => {
@@ -232,4 +236,18 @@ it('a UFMS abre na conta do curso do perfil e deixa comparar com o outro', () =>
   fireEvent.click(screen.getByRole('button', { name: 'Medicina' }));
   // Medicina: 7·500 + 3·800 = 5900, sobre 10.
   expect(screen.getByText('590,0')).toBeTruthy();
+});
+
+it('a estratégia da UFMS põe o curso do perfil primeiro e não promete discursivas', () => {
+  profileHook.mockReturnValue({ profile: { targetCourse: 'Direito' } });
+  renderAt('/provas/ufms/estrategia');
+  const focus = screen.getAllByRole('heading', { name: /: pesos RED/ });
+  expect(focus[0]).toHaveTextContent('Direito');
+  expect(focus[1]).toHaveTextContent('Medicina');
+  expect(screen.getByText('Curso do seu perfil')).toBeInTheDocument();
+  expect(screen.getByRole('tab', { name: 'Redação' })).toBeInTheDocument();
+  expect(screen.queryByRole('tab', { name: 'Discursivas e redação' })).toBeNull();
+  fireEvent.click(screen.getByRole('tab', { name: 'Redação' }));
+  expect(screen.queryByRole('heading', { name: 'Como a discursiva é corrigida' })).toBeNull();
+  expect(screen.getByText(/cinco tópicos de 0 a 200/)).toBeInTheDocument();
 });
