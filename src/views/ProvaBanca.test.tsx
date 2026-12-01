@@ -94,7 +94,7 @@ it('a teoria objetiva da UFMS permanece selecionada durante a carga e abre o cap
   );
   questionsHook.mockReturnValue({ questions: [], loading: true });
   const { rerender } = render(page());
-  expect(screen.getByRole('tab', { name: 'Teoria do que mais cai', selected: true })).toBeInTheDocument();
+  expect(screen.getByRole('tab', { name: 'Teoria por matéria', selected: true })).toBeInTheDocument();
   expect(screen.getByText('Carregando as provas…')).toBeInTheDocument();
 
   questionsHook.mockReturnValue({ questions: ufmsQuestions, loading: false });
@@ -104,6 +104,33 @@ it('a teoria objetiva da UFMS permanece selecionada durante a carga e abre o cap
   expect(screen.queryByText(/Nas discursivas, cada tema/)).not.toBeInTheDocument();
   fireEvent.click(screen.getByRole('button', { name: 'Matemática' }));
   expect(screen.getByText('Sólidos de Revolução')).toBeInTheDocument();
+});
+
+it.each([
+  { ufmsYears: [2024], expectedYears: '2024' },
+  { ufmsYears: [2026, 2024], expectedYears: '2024, 2026' },
+])('a teoria da UFMS abre um único capítulo complementar quando aparece em $expectedYears', ({ ufmsYears, expectedYears }) => {
+  const chapter = 'Introdução à Ecologia';
+  const topicId = 'bio_ecologia';
+  const supplementalQuestion = { ...question(3, 2024), topicId, subject: 'Biologia', chapter };
+  questionsHook.mockReturnValue({ questions: [
+    ...ufmsQuestions,
+    ...ufmsYears.map(year => ({ ...supplementalQuestion, id: `ufms_${year}_bio`, examSource: { board: 'UFMS', year, questionNumber: 3 } })),
+    { ...supplementalQuestion, id: 'famerp_2023_bio', examSource: { board: 'FAMERP', year: 2023, questionNumber: 3 } },
+  ], loading: false });
+  renderAt(`/provas/ufms/teoria?capitulo=${encodeURIComponent(`${topicId}::${chapter}`)}`);
+
+  expect(screen.getByRole('tab', { name: 'Objetiva: teoria por matéria (3)', selected: true })).toBeInTheDocument();
+  expect(screen.getByRole('button', { name: 'Biologia', pressed: true })).toBeInTheDocument();
+  const title = screen.getByText(chapter);
+  const card = title.closest('details')!;
+  expect(card).toHaveAttribute('open');
+  expect(title.closest('summary')).toHaveTextContent(`Complementar · ${expectedYears}`);
+  expect(title.closest('summary')).not.toHaveTextContent('2023');
+  expect(title.closest('summary')).not.toHaveTextContent('★');
+  expect(within(card).getByRole('link', { name: 'Treinar com as questões da UFMS' })).toHaveAttribute('href', `/questoes?board=UFMS&topic=${topicId}&chapter=${encodeURIComponent(chapter)}`);
+  fireEvent.click(screen.getByRole('button', { name: 'Matemática' }));
+  expect(screen.getByText('Sólidos de Revolução').closest('summary')).toHaveTextContent('★★');
 });
 
 it('a página da Famerp traz estratégia, matérias, prioridades, simulado e discursivas', () => {
@@ -217,7 +244,7 @@ it('a aba Redação abre os modelos dos temas reais, sem a fileira de matérias'
 it('usa a estrutura de redações-modelo da Famerp com os critérios da UFMS', () => {
   questionsHook.mockReturnValue({ questions: ufmsQuestions, loading: false });
   renderAt('/provas/ufms/teoria?parte=redacao');
-  expect(screen.getByRole('tab', { name: /Objetiva: o que mais cai/ })).toBeInTheDocument();
+  expect(screen.getByRole('tab', { name: /Objetiva: teoria por matéria/ })).toBeInTheDocument();
   expect(screen.getByRole('tab', { name: 'Redação (5 temas reais)' })).toHaveAttribute('aria-selected', 'true');
   expect(screen.getByText(/15 a 30 linhas/)).toBeInTheDocument();
   expect(screen.getByText(/organização e progressão/)).toBeInTheDocument();

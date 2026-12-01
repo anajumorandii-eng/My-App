@@ -7,7 +7,7 @@ import { Button } from '../ui/Button';
 import { theoryKey, type BoardTheory, type ChapterTheory } from '../../data/examTheory';
 import { EssayModelsView } from './EssayModelsView';
 import { StudyReaderButton } from '../StudyReaderButton';
-import type { BoardPriorities } from '../../lib/boardPrep';
+import type { BoardPriorities, ChapterOccurrence, PriorityChapter } from '../../lib/boardPrep';
 
 const LINK = 'text-sm underline underline-offset-2 hover:text-[var(--action-primary)]';
 
@@ -19,16 +19,21 @@ type Part = 'objetiva' | 'discursivas' | 'redacao';
  * renderiza Markdown e LaTeX: fórmula escrita em texto corrido já exibiu uma
  * divisão errada sem ninguém notar.
  */
-export function BoardTheoryView({ boardName, questionBoard, priorities, theory }: {
+export function BoardTheoryView({ boardName, questionBoard, priorities, additionalChapters, theory }: {
   boardName: string;
   questionBoard?: string;
   priorities: BoardPriorities | null;
+  additionalChapters: ChapterOccurrence[];
   theory: BoardTheory;
 }) {
   const [params] = useSearchParams();
   const requestedChapter = params.get('capitulo');
   const requestedTheme = params.get('tema');
-  const chapters = (priorities?.chapters ?? []).filter((c) => theory.chapters[theoryKey(c.topicId, c.chapter)]);
+  const chapters: (ChapterOccurrence & { stars?: PriorityChapter['stars'] })[] = [
+    ...(priorities?.chapters ?? []).filter((c) => theory.chapters[theoryKey(c.topicId, c.chapter)]),
+    ...additionalChapters,
+  ];
+  const objectiveTitle = theory.additionalChapters ? 'Objetiva: teoria por matéria' : 'Objetiva: o que mais cai';
   const hasDiscursive = theory.discursive.length > 0;
   const essays = theory.essays ?? [];
 
@@ -65,7 +70,7 @@ export function BoardTheoryView({ boardName, questionBoard, priorities, theory }
 
       {[chapters.length > 0, hasDiscursive, essays.length > 0].filter(Boolean).length > 1 && (
         <div role="tablist" aria-label="Parte da prova" className="flex flex-wrap gap-2">
-          {chapters.length > 0 && <Button role="tab" aria-selected={part === 'objetiva'} size="sm" variant={part === 'objetiva' ? 'primary' : 'secondary'} onClick={() => setPart('objetiva')}>Objetiva: o que mais cai ({chapters.length})</Button>}
+          {chapters.length > 0 && <Button role="tab" aria-selected={part === 'objetiva'} size="sm" variant={part === 'objetiva' ? 'primary' : 'secondary'} onClick={() => setPart('objetiva')}>{objectiveTitle} ({chapters.length})</Button>}
           {hasDiscursive && <Button role="tab" aria-selected={part === 'discursivas'} size="sm" variant={part === 'discursivas' ? 'primary' : 'secondary'} onClick={() => setPart('discursivas')}>Discursivas da 2ª fase ({theory.discursive.length})</Button>}
           {essays.length > 0 && <Button role="tab" aria-selected={part === 'redacao'} size="sm" variant={part === 'redacao' ? 'primary' : 'secondary'} onClick={() => setPart('redacao')}>Redação ({essays.length} temas reais)</Button>}
         </div>
@@ -85,8 +90,12 @@ export function BoardTheoryView({ boardName, questionBoard, priorities, theory }
           return (
             <TheoryCard key={key} ref={isTarget ? target : undefined} open={isTarget} boardName={boardName}
               reading={{ subject: c.subject, title: c.chapter }}
-              heading={<><span aria-label={c.stars === 2 ? 'muito frequente' : 'frequente'}>{c.stars === 2 ? '★★' : '★'}</span><span className="font-semibold">{c.chapter}</span><span className="text-xs">{c.years.join(', ')}</span></>}
-              theory={theory.chapters[key]}
+              heading={<>
+                {c.stars && <span aria-label={c.stars === 2 ? 'muito frequente' : 'frequente'}>{c.stars === 2 ? '★★' : '★'}</span>}
+                <span className="font-semibold">{c.chapter}</span>
+                <span className="text-xs">{c.stars ? c.years.join(', ') : `Complementar · ${c.years.join(', ')}`}</span>
+              </>}
+              theory={theory.chapters[key] ?? theory.additionalChapters?.[key]}
               trainLink={questionBoard ? <Link className={LINK} to={`/questoes?board=${questionBoard}&topic=${encodeURIComponent(c.topicId)}&chapter=${encodeURIComponent(c.chapter)}`}>Treinar com as questões da {boardName}</Link> : null} />
           );
         })

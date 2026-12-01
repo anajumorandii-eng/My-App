@@ -91,7 +91,7 @@ export function scoreSimulado(exam: Question[], answers: Record<string, string>)
   return { correct, answered, total: exam.length - annulled, annulled, bySubject, wrongIds, blankIds };
 }
 
-export interface PriorityChapter {
+export interface ChapterOccurrence {
   subject: string;
   topicId: string;
   chapter: string;
@@ -99,6 +99,9 @@ export interface PriorityChapter {
   count: number;
   /** Em quantos anos distintos o capítulo caiu. */
   years: number[];
+}
+
+export interface PriorityChapter extends ChapterOccurrence {
   /** 2 = caiu em 80% ou mais das provas; 1 = em 60% ou mais. */
   stars: 1 | 2;
 }
@@ -112,6 +115,24 @@ export interface BoardPriorities {
   chapters: PriorityChapter[];
 }
 
+export function boardChapterOccurrences(questions: Question[], board: string): { years: number[]; chapters: ChapterOccurrence[] } {
+  const groups = new Map<string, ChapterOccurrence>();
+  const allYears = new Set<number>();
+  for (const question of questions) {
+    if (!isOfficialExamQuestion(question, board)) continue;
+    allYears.add(question.examSource!.year!);
+    if (!question.chapter) continue;
+    const key = `${question.topicId}::${question.chapter}`;
+    const group = groups.get(key) ?? { subject: question.subject, topicId: question.topicId, chapter: question.chapter, count: 0, years: [] };
+    group.count += 1;
+    if (!group.years.includes(question.examSource!.year!)) group.years.push(question.examSource!.year!);
+    groups.set(key, group);
+  }
+  const chapters = [...groups.values()];
+  for (const chapter of chapters) chapter.years.sort((a, b) => a - b);
+  return { years: [...allYears].sort((a, b) => b - a), chapters };
+}
+
 /**
  * Capítulos que se repetem entre os anos. O critério é a repetição entre
  * provas, não a contagem: com 10 questões por matéria em cada ano, cinco
@@ -121,25 +142,13 @@ export interface BoardPriorities {
  * lista volta vazia em vez de chamar de prioridade o que caiu duas vezes.
  */
 export function boardPriorities(questions: Question[], board: string): BoardPriorities {
-  const groups = new Map<string, PriorityChapter>();
-  const allYears = new Set<number>();
-  for (const question of questions) {
-    if (!isOfficialExamQuestion(question, board)) continue;
-    allYears.add(question.examSource!.year!);
-    if (!question.chapter) continue;
-    const key = `${question.topicId}::${question.chapter}`;
-    const group = groups.get(key) ?? { subject: question.subject, topicId: question.topicId, chapter: question.chapter, count: 0, years: [], stars: 1 };
-    group.count += 1;
-    if (!group.years.includes(question.examSource!.year!)) group.years.push(question.examSource!.year!);
-    groups.set(key, group);
-  }
-  const years = [...allYears].sort((a, b) => b - a);
+  const { years, chapters: occurrences } = boardChapterOccurrences(questions, board);
   const oneStar = Math.ceil(years.length * 0.6);
   const twoStars = Math.ceil(years.length * 0.8);
   if (years.length < 3) return { years, oneStar, twoStars, chapters: [] };
-  const chapters = [...groups.values()]
+  const chapters = occurrences
     .filter((g) => g.years.length >= oneStar)
-    .map((g) => ({ ...g, years: g.years.sort(), stars: (g.years.length >= twoStars ? 2 : 1) as 1 | 2 }))
+    .map((g) => ({ ...g, stars: (g.years.length >= twoStars ? 2 : 1) as 1 | 2 }))
     .sort((a, b) => b.years.length - a.years.length || b.count - a.count || a.subject.localeCompare(b.subject));
   return { years, oneStar, twoStars, chapters };
 }

@@ -1,4 +1,3 @@
-import { StudyExportButton } from '../components/StudyExportButton';
 import { EssayReviewAudit, type EssayAudit } from '../components/EssayReviewAudit';
 import { EssayWorkshop } from '../components/EssayWorkshop';
 import { MedicineEssayGuide } from '../components/MedicineEssayGuide';
@@ -111,7 +110,7 @@ function EssayEditor({ scope }: { scope: string }) {
   const PenIcon = SUBJECT_ICONS['Português'] ?? PenLine;
 
   return (
-    <div className="ni-main" data-study-export data-print-subject="Redação" data-print-topic={theme || "Redação"} data-print-board={board} data-print-purpose="Planejamento, escrita e revisão da redação">
+    <div className="ni-main">
       {/* Route Breadcrumb */}
       <div className="ni-route">
         <span>REDAÇÃO</span>
@@ -138,7 +137,6 @@ function EssayEditor({ scope }: { scope: string }) {
       </div>
 
       <div className="mb-4"><StudyDraftNotice statuses={[autoSaveStatus, correctionStatus, rewriteCorrectionStatus]} /><p className="text-xs text-[var(--dim)]">O rascunho atual é salvo automaticamente. Use “Salvar rascunho” para criar uma versão no histórico.</p></div>
-      <div className="mb-4"><StudyExportButton title={`Redação — ${theme || board}`} /></div>
       {/* Tabs */}
       <div className="ni-subjects">
         {TABS.map((t) => {
