@@ -81,6 +81,31 @@ it('a teoria da Fuvest abre nas discursivas do caderno de Direito, por matéria'
   expect(screen.getByText('Obra da lista em diálogo com outro texto')).toBeInTheDocument();
 });
 
+it('a teoria objetiva da UFMS permanece selecionada durante a carga e abre o capítulo pedido', () => {
+  const address = '/provas/ufms/teoria?capitulo=qui_modelos_atomicos%3A%3AEvolu%C3%A7%C3%A3o%20dos%20Modelos%20At%C3%B4micos';
+  const page = () => (
+    <MemoryRouter initialEntries={[address]}>
+      <Routes><Route path="/provas/:slug/:tab" element={<ProvaBanca />} /></Routes>
+    </MemoryRouter>
+  );
+  questionsHook.mockReturnValue({ questions: [], loading: true });
+  const { rerender } = render(page());
+  expect(screen.getByRole('tab', { name: 'Teoria do que mais cai', selected: true })).toBeInTheDocument();
+  expect(screen.getByText('Carregando as provas…')).toBeInTheDocument();
+
+  const questions = [2024, 2025, 2026].flatMap((year) => [
+    { ...question(1, year), id: `ufms_${year}_q01`, topicId: 'mat_geometria_espacial', subject: 'Matemática', chapter: 'Sólidos de Revolução', examSource: { board: 'UFMS', year, questionNumber: 1 } },
+    { ...question(2, year), id: `ufms_${year}_q02`, topicId: 'qui_modelos_atomicos', subject: 'Química', chapter: 'Evolução dos Modelos Atômicos', examSource: { board: 'UFMS', year, questionNumber: 2 } },
+  ]);
+  questionsHook.mockReturnValue({ questions, loading: false });
+  rerender(page());
+  expect(screen.getByRole('button', { name: 'Química', pressed: true })).toBeInTheDocument();
+  expect(screen.getByText('Evolução dos Modelos Atômicos').closest('details')).toHaveAttribute('open');
+  expect(screen.queryByText(/Nas discursivas, cada tema/)).not.toBeInTheDocument();
+  fireEvent.click(screen.getByRole('button', { name: 'Matemática' }));
+  expect(screen.getByText('Sólidos de Revolução')).toBeInTheDocument();
+});
+
 it('a página da Famerp traz estratégia, matérias, prioridades, simulado e discursivas', () => {
   renderAt('/provas/famerp');
   const tabs = screen.getAllByRole('tab').map((t) => t.textContent);

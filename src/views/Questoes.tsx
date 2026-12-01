@@ -38,6 +38,7 @@ import {
 import { Panel } from '../components/ui/Panel';
 import { Button } from '../components/ui/Button';
 import { SUBJECT_ICONS } from './Dashboard';
+import { examBoards as examBoardCatalog } from '../data/examBoards';
 import { questionTopics, isQuestionOnlyTopic } from '../data/questionTopics';
 import { ALL, buildTopicHierarchy, filterByHierarchy } from '../lib/topicHierarchy';
 import { canonicalExamBoard, matchesExamFilters } from '../lib/questionExamFilters';
@@ -64,7 +65,7 @@ export default function Questoes() {
   const requestScope = new URLSearchParams(localLocation?.location.search ?? window.location.search);
   const requestedTopic = questionTopics.find(topic => topic.id === requestScope.get('topic'));
   const rawBoard = canonicalExamBoard(requestScope.get('board') ?? '');
-  const requestedBoard = ['FUVEST', 'UNICAMP', 'UNESP', 'FAMERP', 'UNIFESP', 'ENEM'].includes(rawBoard) ? rawBoard : 'all';
+  const requestedBoard = examBoardCatalog.some(board => board.questionBoard === rawBoard) ? rawBoard : 'all';
   const [subjectFilter, setSubjectFilter] = useState(requestedTopic?.subject ?? 'Todas');
   // A matéria filtrada dá a cor da tela, como nos Resumos e no Visual.
   const ambiente = useMemo(() => (subjectFilter !== 'Todas' ? ambienteDaMateria(subjectFilter) : null), [subjectFilter]);

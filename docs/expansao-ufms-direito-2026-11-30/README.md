@@ -60,8 +60,11 @@ UFMS, transcritas e conferidas uma a uma.
    Manoel de Barros).
 4. **Redação UFMS**: os cinco tópicos de correção do Anexo Único do Edital
    295/2026 no ateliê de redação.
-5. **Incidência e teoria** (`incidence/ufms.json`, `examTheory/ufms`), depois
-   do banco.
+5. **Teoria da objetiva da UFMS** (`examTheory/ufms`): seis capítulos
+   selecionados pela incidência de 2019 a 2026, calculada a partir do banco
+   pelo mesmo critério de “O que mais cai”. Os tipos de cobrança citam as 35
+   questões oficiais desses capítulos. Cada capítulo traz teoria, estratégia,
+   exemplo resolvido e armadilhas.
 6. **Fuvest, 2ª fase de Direito**: pedido da Ana Júlia em 01/12/2026, fazer
    pela 2ª fase da carreira de Direito o mesmo que foi feito pela Famerp
    (provas oficiais transcritas, estratégia, teoria, treino de discursivas).

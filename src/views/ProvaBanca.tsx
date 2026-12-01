@@ -71,10 +71,16 @@ export default function ProvaBanca() {
   // até o fim da carga fazia a fileira crescer de 5 para 7 abas segundos depois
   // da entrada, e parecia que a tela tinha travado.
   const pending = loading && questions.length === 0 && !!board.questionBoard;
+  const { theory } = data;
+  const hasTheory = theory && (
+    theory.discursive.length > 0
+    || (pending && Object.keys(theory.chapters).length > 0)
+    || data.priorities?.chapters.some((c) => theory.chapters[theoryKey(c.topicId, c.chapter)])
+  );
   const tabs: TabId[] = [
     'visao',
     ...(data.playbook ? ['estrategia', 'materias'] as TabId[] : []),
-    ...(data.theory && (data.theory.discursive.length > 0 || data.priorities?.chapters.some((c) => data.theory!.chapters[theoryKey(c.topicId, c.chapter)])) ? ['teoria'] as TabId[] : []),
+    ...(hasTheory ? ['teoria'] as TabId[] : []),
     ...(pending || (data.priorities && data.priorities.chapters.length > 0) ? ['prioridades'] as TabId[] : []),
     ...(pending || data.editions.length > 0 ? ['simulado'] as TabId[] : []),
     ...(data.discursive.length > 0 || data.protocols.length > 0 || data.playbook ? ['segunda-fase'] as TabId[] : []),

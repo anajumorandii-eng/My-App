@@ -32,8 +32,9 @@ export function BoardTheoryView({ boardName, questionBoard, priorities, theory }
   const hasDiscursive = theory.discursive.length > 0;
   const essays = theory.essays ?? [];
 
+  const wantsDiscursive = hasDiscursive && (requestedTheme || params.get('parte') === 'discursivas' || chapters.length === 0);
   const initialPart: Part = params.get('parte') === 'redacao' && essays.length > 0 ? 'redacao'
-    : requestedTheme || (params.get('parte') === 'discursivas' && hasDiscursive) || chapters.length === 0 ? 'discursivas' : 'objetiva';
+    : wantsDiscursive ? 'discursivas' : 'objetiva';
   const [part, setPart] = useState<Part>(initialPart);
 
   const objectiveSubjects = [...new Set(chapters.map((c) => c.subject))];
@@ -55,7 +56,11 @@ export function BoardTheoryView({ boardName, questionBoard, priorities, theory }
     <div className="space-y-4">
       <Panel className="p-5 space-y-2">
         <h2 className="text-lg font-semibold">Teoria no recorte da {boardName}</h2>
-        <p className="text-sm">Cada item traz como o assunto caiu nas provas reais, o mecanismo explicado, as fórmulas, onde se aplica, como atacar a questão, exemplos resolvidos e as armadilhas. Nas discursivas, cada tema traz também uma questão de treino com resposta-modelo e o que a correção confere. Os exemplos têm números próprios, para não entregar as questões do simulado.</p>
+        <p className="text-sm">
+          Cada item traz como o assunto caiu nas provas reais, o mecanismo explicado, as fórmulas, onde se aplica, como atacar a questão, exemplos resolvidos e as armadilhas.
+          {hasDiscursive && ' Nas discursivas, cada tema traz também uma questão de treino com resposta-modelo e o que a correção confere.'}
+          {' Os exemplos têm números próprios, para não entregar as questões do simulado.'}
+        </p>
       </Panel>
 
       {[chapters.length > 0, hasDiscursive, essays.length > 0].filter(Boolean).length > 1 && (

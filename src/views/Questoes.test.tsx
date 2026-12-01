@@ -499,6 +499,23 @@ it('mantém a banca e o tópico encaminhados por Prioridades', () => {
   window.history.replaceState({}, '', '/');
 });
 
+it('aplica a banca UFMS e o subtópico encaminhados pela Teoria', () => {
+  const chapter = 'Evolução dos Modelos Atômicos';
+  const shared = { ...QUESTION, subject: 'Química', topicId: 'qui_modelos_atomicos', chapter };
+  questionsHook.mockReturnValue({ questions: [
+    { ...shared, id: 'outra-banca', prompt: 'Questão de outra banca.', examSource: { board: 'FAMERP', year: 2026 } },
+    { ...shared, id: 'outro-capitulo', chapter: 'Organização da Tabela Periódica dos Elementos', prompt: 'Questão de outro subtópico.', examSource: { board: 'UFMS', year: 2026 } },
+    { ...shared, id: 'ufms', prompt: 'Questão da UFMS no recorte.', examSource: { board: 'UFMS', year: 2026 } },
+  ], loading: false, syncError: null });
+  const address = `/questoes?board=UFMS&topic=qui_modelos_atomicos&chapter=${encodeURIComponent(chapter)}`;
+  render(<MemoryRouter initialEntries={[address]}><Questoes /></MemoryRouter>);
+
+  expect(screen.getByRole('checkbox', { name: 'UFMS' })).toBeChecked();
+  expect(screen.getByRole('combobox', { name: 'Subtópico' })).toHaveValue(chapter);
+  expect(screen.getByRole('status')).toHaveTextContent('1 questão encontrada');
+  expect(screen.getByText('Questão da UFMS no recorte.')).toBeInTheDocument();
+});
+
 it('usa a banca da navegação local da central, preservando o endereço externo',async()=>{
  const {MemoryRouter}=await import('react-router-dom');
  questionsHook.mockReturnValue({questions:[{...QUESTION,id:'local-unicamp',prompt:'Questão da central',examSource:{board:'UNICAMP',year:2026}}],syncError:null});
