@@ -43,7 +43,8 @@ UFMS, transcritas e conferidas uma a uma.
    foram anuladas, e a 38 ficou fora porque a chave (27 °C) não sai dos
    dados impressos por nenhuma leitura. A de 2022 entrou com 57 (15, 22 e 58 anuladas). A de 2021 entrou com 58:
    a 26 foi anulada, e a 48 ficou fora porque a chave lê a figura com os
-   eixos trocados em relação à rosa dos ventos. Faltam as provas de 2018 a 2020, nos cadernos públicos de ingresso.ufms.br, cada
+   eixos trocados em relação à rosa dos ventos. A de 2020 entrou com 55 (21, 33, 35, 46 e 57
+   anuladas). Faltam as provas de 2018 e 2019, nos cadernos públicos de ingresso.ufms.br, cada
    uma com o gabarito definitivo do ano. Para reimportar ou estender:
    `npx tsx scripts/importar-expansao-oficial.ts scripts/data/ufms-<ano>-source.json <prova.pdf> <gabarito.pdf> [--write]`.
    Com dois anos ou mais no banco, a aba Prioridades passa a ter o que
