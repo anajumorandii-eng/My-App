@@ -10,6 +10,110 @@
 // não publica a divisão interna.
 
 export const fuvestExpectedChecks: Record<string, string[][]> = {
+  // 2024 — 1º dia, Português
+  disc_fuvest_2024_p01: [
+    ['Incômodo e ironia com o anglicismo ("rooftop") no Museu da Língua Portuguesa.', 'Defesa do português como língua oficial e patrimônio.'],
+    ['Dois registros informais (né, meu, pra, tão).', 'Efeito: tom de conversa, interação, reforço da crítica.'],
+  ],
+  disc_fuvest_2024_p02: [
+    ['"Olhos de ver": olhar crítico, que interpreta e busca significação.', 'Ligação com o filtro contra desinformação e manipulação.'],
+    ['Três sinônimos na ordem (rápidas; descrentes; repletas/impregnadas).'],
+  ],
+  disc_fuvest_2024_p03: [
+    ['Sufixação (-idade) e prefixação (sub-).', 'Humanidade como casta; sub-humanidade como os excluídos.'],
+    ['"Estávamos sendo lembrados de que éramos tão vulneráveis que, se cortassem nosso ar por alguns minutos, a gente morreria."'],
+  ],
+  disc_fuvest_2024_p04: [
+    ['Michaelis: "traveco" como sinônimo; Glossário: termo ofensivo.', 'Os sentidos se afastam.'],
+    ['Substantivo feminino.', 'Definição como identidade de gênero, sem sinônimos pejorativos.'],
+  ],
+  disc_fuvest_2024_p05: [
+    ['"Ainda": permanência com expectativa de mudança (devolução).', 'Reescrita com "até o momento" ou "até agora".'],
+    ['O manto como artefato sagrado e ancestral, não peça de coleção.'],
+  ],
+  disc_fuvest_2024_p06: [
+    ['Violência policial e execução sem processo.', 'O mesmo agente acusa, julga, condena e mata, contra o Estado de Direito.'],
+    ['"Execução" como cumprimento de sentença e como assassinato.'],
+  ],
+  disc_fuvest_2024_p07: [
+    ['Drummond: destino de exclusão, ser deslocado.', 'Caetano: ordem de inclusão no consumo das telas; paradoxo da virtude no vício.'],
+    ['Azul de Drummond: serenidade natural perdida.', 'Azul de Caetano: artificial e excessivo, das telas.'],
+  ],
+  disc_fuvest_2024_p08: [
+    ['Rubião ingênuo, dominado pelas circunstâncias.', 'Explorado (Palha, Sofia), perde a fortuna e a razão.'],
+    ['Risível: louco que se julga Napoleão III, cópia da cópia.', 'Sério/trágico: ruína e morte na miséria.'],
+  ],
+  disc_fuvest_2024_p09: [
+    ['Disfarce pastoril (Dirceu, pastora).', 'Referências greco-latinas e iluministas.'],
+    ['O pastor ideal virou "mísero coitado".', 'A razão vencida pela Fortuna, contra a ordem árcade.'],
+  ],
+  disc_fuvest_2024_p10: [
+    ['O amor desejado e perigoso nas duas obras.', 'Tratamento distanciado, de advertência.'],
+    ['Amor personificado (Cupido).', 'Contradição: belo e inocente, mas traidor e armado.'],
+  ],
+  // 2024 — 2º dia, Geografia
+  disc_fuvest_2024_g01: [
+    ['Comunidades quilombolas.'],
+    ['Dois fatores (escravidão no açúcar nordestino, quilombos como Palmares, porto de Salvador).'],
+    ['Um fator explicado (agronegócio e especulação, demora na titulação, sobreposição com outras áreas).'],
+  ],
+  disc_fuvest_2024_g02: [
+    ['Grupo de emergentes Brasil, Rússia, Índia, China e África do Sul, de cooperação (não bloco comercial).'],
+    ['Duas vantagens (mercado consumidor, petróleo e capital, peso econômico, comércio em moedas locais).'],
+    ['Uma mudança explicada (multipolaridade, Sul Global, influência no Oriente Médio, menos dólar).'],
+  ],
+  disc_fuvest_2024_g03: [
+    ['Quaternário.'],
+    ['Duas causas (máquina a vapor, combustíveis fósseis, emissões, transformação da paisagem).'],
+    ['Uma medida explicada (metas de emissão, renováveis, conservação, legislação, educação ambiental).'],
+  ],
+  disc_fuvest_2024_g04: [
+    ['Percentual médio de crescimento ao ano, composto.'],
+    ['Duas causas (queda da mortalidade com natalidade alta, imigração, expectativa de vida).'],
+    ['Uma consequência explicada (envelhecimento, previdência e saúde, menos população ativa).'],
+  ],
+  // 2024 — 2º dia, História
+  disc_fuvest_2024_h01: [
+    ['Função residencial (moradia real ou principesca).'],
+    ['Dois elementos militares (muralhas e torres, fosso, arqueiros e cavaleiros).'],
+    ['Poder fragmentado entre senhores feudais.', 'O castelo como base do poder local e da defesa, na suserania e vassalagem.'],
+  ],
+  disc_fuvest_2024_h02: [
+    ['Atônito, passivo, sem participar.'],
+    ['Proclamação feita por militares.', 'Povo como espectador, sem participação.'],
+    ['Um evento caracterizado (Canudos, Contestado, Revolta da Vacina, da Armada, da Chibata).'],
+  ],
+  disc_fuvest_2024_h03: [
+    ['Pompeia: catástrofe natural (vulcão).', 'Hiroshima: ação de guerra deliberada.'],
+    ['Dois motivos (Projeto Manhattan, forçar a rendição do Japão, demonstrar poder à URSS).'],
+    ['Início da era nuclear e da corrida armamentista.', 'Equilíbrio do terror / Guerra Fria.'],
+  ],
+  disc_fuvest_2024_h04: [
+    ['Movimento de união e valorização dos povos africanos e da diáspora contra o colonialismo.'],
+    ['Consciência negra como condição para a emancipação total (política, econômica, cultural).'],
+    ['Recusa do legado colonial pós-independência (fronteiras, elites, guerras, dependência).'],
+  ],
+  // 2024 — 2º dia, Matemática
+  disc_fuvest_2024_m01: [
+    ['Vazios 4 e 11 à esquerda.', 'Direita com 8, 8 e 16; topo 64.'],
+    ['Metades sucessivas 456, 228, 114, 57.', 'n = 27.'],
+    ['Cada lado do topo vale 35.', 'x = 5/4, y = 35/12, z = 7/4, w = 7/6.'],
+  ],
+  disc_fuvest_2024_m02: [
+    ['Aponta que as preferências somam 110% (impossível) ou normaliza os dados.', 'Probabilidade total coerente (≈ 0,209 normalizado).'],
+    ['Condiciona aos pares de preferências distintas.', '≈ 0,629.'],
+    ['Teorema de Bayes: 0,9·B dividido pela probabilidade de ser atendido.', '≈ 0,310.'],
+  ],
+  disc_fuvest_2024_m03: [
+    ['(3, 9) e (−1, 1).'],
+    ['Pé da perpendicular por O.', '(28/25, 21/25).'],
+    ['Paralelismo dá c = b − 1.', 'B = (5/2, 25/4) e C = (3/2, 9/4).'],
+  ],
+  disc_fuvest_2024_m04: [
+    ['Mínimo em x = 0: 2 m.'],
+    ['y(1,5) = 9√2/4 ≈ 3,18 m.'],
+    ['t = 2ˣ: t² − 4t + 1 = 0, t = 2 ± √3.', 'Distância 2·log₂(2 + √3) ≈ 3,80 m.'],
+  ],
   // 2025 — 1º dia, Português
   disc_fuvest_2025_p01: [
     ['Transcreve versos que mostram o contraste (Arcádia/primavera ao lado de impostos; campos ao lado da terra revirada).', 'Justifica: o lugar ameno é desmentido pela opressão e pela mineração.'],
