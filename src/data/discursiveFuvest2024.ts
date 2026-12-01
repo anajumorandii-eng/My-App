@@ -268,7 +268,7 @@ export const fuvest2024Discursive: DiscursiveQuestion[] = [
     modelAnswer: [
       'Item a: atônito, espantado, passivo — o povo assistiu sem entender e sem participar. A expressão traduz o distanciamento da população em relação à mudança de regime, feita por um grupo restrito.',
       'Item b: porque a República foi proclamada por militares, liderados por Deodoro da Fonseca, num ato de tomada do poder sem participação popular: os militares eram os protagonistas e o povo, espectador, como numa parada, em que só a tropa desfila. A imagem marca o caráter militar e excludente da mudança.',
-      'Item c: um entre, caracterizado — rural: Canudos (1896–1897), comunidade de sertanejos pobres liderada por Antônio Conselheiro, no sertão da Bahia, destruída pelo Exército; Contestado (1912–1916), na disputa por terras entre Paraná e Santa Catarina; urbano: Revolta da Vacina (1904), no Rio, contra a vacinação obrigatória e as reformas urbanas que expulsavam os pobres do centro; Revolta da Armada (1891–1894); Revolta da Chibata (1910), dos marinheiros contra os castigos físicos.',
+      'Item c: um entre, caracterizado e dentro de 1889–1909 — rural: Canudos (1896–1897), comunidade de sertanejos pobres liderada por Antônio Conselheiro, no sertão da Bahia, destruída pelo Exército; urbano: Revolta da Vacina (1904), no Rio, contra a vacinação obrigatória e as reformas urbanas que expulsavam os pobres do centro; Revolta da Armada (1891–1894), de oficiais da Marinha contra o governo de Floriano. Contestado (1912–1916) e Revolta da Chibata (1910) ficam fora das duas primeiras décadas pedidas.',
     ],
     suggestedMinutes: 15,
     note: nota('H02', 2),
