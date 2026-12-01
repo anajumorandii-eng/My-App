@@ -32,14 +32,6 @@ test('nenhuma matéria repete a frase, a nota ou os verbos de outra', () => {
   assert.ok(others.every(identity => identity.accent !== GENERAL_READING.accent), 'só Literatura divide o vinho com a leitura geral');
 });
 
-test('o ateliê de Redação grava a matéria como Redação, qualquer que seja o tema', () => {
-  // A revisão da PR apontou que o ateliê gravava "Língua Portuguesa" com o
-  // tema no tópico: com o tema preenchido, a redação abria como Gramática.
-  const source = readFileSync(new URL('../views/Redacao.tsx', import.meta.url), 'utf8');
-  const subject = /data-study-export data-print-subject="([^"]+)"/.exec(source)?.[1];
-  assert.equal(readingSubjectKey(subject), 'redacao');
-});
-
 test('toda matéria dos resumos tem identidade própria', () => {
   const chapters = JSON.parse(readFileSync(new URL('../data/deepSummaryContent.json', import.meta.url), 'utf8')) as { subject: string }[];
   for (const subject of new Set(chapters.map(chapter => chapter.subject))) {

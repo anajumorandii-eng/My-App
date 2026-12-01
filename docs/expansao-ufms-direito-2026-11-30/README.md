@@ -65,6 +65,10 @@ UFMS, transcritas e conferidas uma a uma.
    pelo mesmo critério de “O que mais cai”. Os tipos de cobrança citam as 35
    questões oficiais desses capítulos. Cada capítulo traz teoria, estratégia,
    exemplo resolvido e armadilhas.
+   A Teoria por matéria também inclui um capítulo complementar de Biologia,
+   Física, História, Inglês, Sociologia e Filosofia. Os anos vêm do banco
+   oficial e esses capítulos ampliam a cobertura da Teoria sem alterar o
+   critério da aba “O que mais cai”.
    A seção **Redação** reutiliza a estrutura da Famerp e traz cinco modelos
    autorais anotados pelos critérios da UFMS. Propostas conferidas nos
    cadernos oficiais de [2022](https://ingresso.ufms.br/files/2022/08/prova_vestibular_ufms_2022.pdf),

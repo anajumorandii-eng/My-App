@@ -1,4 +1,3 @@
-import { StudyExportButton } from '../components/StudyExportButton';
 import React, { useContext, useEffect, useMemo, useRef, useState } from 'react';
 import { UNSAFE_LocationContext } from 'react-router-dom';
 import { discursiveQuestions, boardExamStructure } from '../data/discursiveQuestions';
@@ -276,7 +275,7 @@ function DiscursiveTraining() {
   const SubjIcon = SUBJECT_ICONS[question?.subject ?? 'Matemática'] ?? ClipboardEdit;
 
   return (
-    <div className="ni-main" data-study-export data-print-subject={question?.subject} data-print-topic={question?.topic || "Treino discursivo"} data-print-board={question?.board} data-print-purpose="Resolução e correção de questões discursivas">
+    <div className="ni-main">
       {/* Route Breadcrumb */}
       <div className="ni-route">
         <span>Estudar</span>
@@ -310,7 +309,6 @@ function DiscursiveTraining() {
       )}
       {(syncError || masterySyncError) && <p className="text-xs text-rose-800 dark:text-rose-300 mb-2">{syncError || masterySyncError}</p>}
 
-      <div className="mb-4"><StudyExportButton title={`Discursiva — ${question?.topic ?? 'Estudo'}`} /></div>
       {/* Filter bars */}
       <div className="space-y-2 mb-4">
         <div className="ni-subjects" style={{ margin: 0 }}>

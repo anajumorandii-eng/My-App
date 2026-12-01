@@ -11,7 +11,7 @@ import { boardExamStructure, discursiveQuestions } from '../data/discursiveQuest
 import { playbookFor, type ExamPlaybook, type PlaybookStep } from '../data/examPlaybooks';
 import { studyBoardProfiles } from '../data/studyProtocols';
 import { secondPhaseProtocols } from '../data/resolutionStrategies';
-import { boardPriorities, countdownPlan, examEditions, type BoardPriorities } from '../lib/boardPrep';
+import { boardChapterOccurrences, boardPriorities, countdownPlan, examEditions, type BoardPriorities } from '../lib/boardPrep';
 import { theoryFor, theoryKey, type BoardTheory } from '../data/examTheory';
 import { BoardTheoryView } from '../components/provas/BoardTheoryView';
 import { UfmsScorePanel } from '../components/provas/UfmsScorePanel';
@@ -33,7 +33,8 @@ const TAB_LABELS: Record<TabId, string> = {
 
 // Banca sem discursivas (UFMS) tem só a redação nessa aba; chamá-la de
 // "Discursivas e redação" prometia uma parte da prova que não existe.
-function tabLabel(id: TabId, data: { playbook?: ExamPlaybook; discursive: unknown[]; protocols: unknown[] }): string {
+function tabLabel(id: TabId, data: BoardData): string {
+  if (id === 'teoria' && data.theory?.additionalChapters) return 'Teoria por matéria';
   if (id === 'segunda-fase' && data.playbook && !data.playbook.discursive && data.discursive.length === 0 && data.protocols.length === 0) return 'Redação';
   return TAB_LABELS[id];
 }
@@ -60,7 +61,11 @@ export default function ProvaBanca() {
     const profile = board.profileBoard ? studyBoardProfiles.find((p) => p.board === board.profileBoard) : undefined;
     const upcoming = board.calendarBoard ? examsForBoard(board.calendarBoard) : [];
     const theory = theoryFor(board.slug);
-    return { theory, playbook, editions, priorities, discursive, protocols, profile, upcoming };
+    const additionalTheory = theory?.additionalChapters;
+    const additionalChapters = board.questionBoard && additionalTheory
+      ? boardChapterOccurrences(questions, board.questionBoard).chapters.filter((chapter) => additionalTheory[theoryKey(chapter.topicId, chapter.chapter)])
+      : [];
+    return { theory, additionalChapters, playbook, editions, priorities, discursive, protocols, profile, upcoming };
   }, [board, questions]);
 
   if (!board || !data) return <Navigate to="/provas" replace />;
@@ -77,6 +82,7 @@ export default function ProvaBanca() {
     || Boolean(theory.essays?.length)
     || (pending && Object.keys(theory.chapters).length > 0)
     || data.priorities?.chapters.some((c) => theory.chapters[theoryKey(c.topicId, c.chapter)])
+    || data.additionalChapters.length > 0
   );
   const tabs: TabId[] = [
     'visao',
@@ -115,7 +121,7 @@ export default function ProvaBanca() {
         : active === 'visao' ? <VisaoGeral board={board} data={data} go={go} tabs={tabs} />
         : active === 'estrategia' ? <Estrategia playbook={data.playbook!} />
         : active === 'materias' ? <Materias board={board} playbook={data.playbook!} priorities={data.priorities} theory={data.theory?.chapters} hasDiscursiveTheory={Boolean(data.theory?.discursive.length)} />
-        : active === 'teoria' ? <BoardTheoryView boardName={board.name} questionBoard={board.questionBoard} priorities={data.priorities} theory={data.theory!} />
+        : active === 'teoria' ? <BoardTheoryView boardName={board.name} questionBoard={board.questionBoard} priorities={data.priorities} additionalChapters={data.additionalChapters} theory={theory!} />
         : active === 'prioridades' ? <Prioridades board={board} priorities={data.priorities!} theory={data.theory?.chapters} />
         : active === 'simulado' ? <ExamSimulator questions={questions} board={board.questionBoard!} boardName={board.name} defaultMinutes={240} />
         : <SegundaFase board={board} data={data} />}
@@ -204,7 +210,7 @@ function VisaoGeral({ board, data, go, tabs }: { board: ExamBoardEntry; data: Bo
         <h2 className="text-lg font-semibold">O que você tem no Crivo</h2>
         <ul className="text-sm space-y-2">
           {tabs.includes('estrategia') && <li><button type="button" className={LINK} onClick={() => go('estrategia')}>Estratégia para cada dia de prova</button></li>}
-          {tabs.includes('teoria') && <li><button type="button" className={LINK} onClick={() => go('teoria')}>Teoria de cada capítulo que mais cai, no recorte da banca</button></li>}
+          {tabs.includes('teoria') && <li><button type="button" className={LINK} onClick={() => go('teoria')}>{data.theory?.additionalChapters ? 'Teoria por matéria, no recorte da banca' : 'Teoria de cada capítulo que mais cai, no recorte da banca'}</button></li>}
           {tabs.includes('materias') && <li><button type="button" className={LINK} onClick={() => go('materias')}>Como cada matéria é cobrada, com método e armadilhas</button></li>}
           {data.priorities && data.priorities.chapters.length > 0 && <li><button type="button" className={LINK} onClick={() => go('prioridades')}>{data.priorities.chapters.length} capítulos que se repetem em {data.priorities.years.length} provas</button></li>}
           {data.editions.length > 0 && <li><button type="button" className={LINK} onClick={() => go('simulado')}>{data.editions.length} {data.editions.length === 1 ? 'prova real' : 'provas reais'} para simulado com cronômetro</button></li>}
