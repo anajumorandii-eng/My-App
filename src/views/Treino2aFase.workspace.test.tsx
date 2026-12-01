@@ -18,6 +18,26 @@ it('restaura a resposta da mesma questão depois de sair e voltar', () => {
   first.unmount(); open();
   expect(screen.getByLabelText('Sua resposta (redija com rigor)')).toHaveValue('Minha hipótese e cada etapa.');
 });
+it('pula antes de revelar o gabarito, sem registrar tentativa nem perder o rascunho', () => {
+  render(<MemoryRouter initialEntries={['/treino-2a-fase?banca=Famerp']}><Treino2aFase /></MemoryRouter>);
+  fireEvent.change(screen.getByLabelText('Sua resposta (redija com rigor)'), { target: { value: 'Meu rascunho.' } });
+  fireEvent.click(screen.getByRole('button', { name: 'Pular questão' }));
+  expect(screen.getByText(/^Questão 2 de /)).toHaveFocus();
+  expect(screen.getByLabelText('Sua resposta (redija com rigor)')).toHaveValue('');
+  expect(screen.getByRole('button', { name: 'Revelar gabarito comentado' })).toBeEnabled();
+  expect(mocks.save).not.toHaveBeenCalled();
+  expect(mocks.mastery).not.toHaveBeenCalled();
+  expect(mocks.errorLog).not.toHaveBeenCalled();
+  expect(mocks.stream).not.toHaveBeenCalled();
+
+  fireEvent.click(screen.getByRole('button', { name: 'Famerp' }));
+  expect(screen.getByText(/^Questão 1 de /)).toBeInTheDocument();
+  expect(screen.getByLabelText('Sua resposta (redija com rigor)')).toHaveValue('Meu rascunho.');
+
+  fireEvent.click(screen.getByRole('button', { name: /Ciclo de máquina térmica no diagrama P × V/ }));
+  expect(screen.getByText('Questão 1 de 1')).toBeInTheDocument();
+  expect(screen.getByRole('button', { name: 'Pular questão' })).toBeDisabled();
+});
 it('não afirma que salvou antes da confirmação e permite tentar novamente após falha', async () => {
   let finish!: (saved: boolean) => void;
   mocks.save.mockReturnValueOnce(new Promise(resolve => { finish = resolve; }));
