@@ -9,6 +9,8 @@
 // A incidência por capítulo NÃO é escrita aqui: ela sai das próprias provas
 // em boardPriorities, para não haver número no texto que divirja do dado.
 
+import type { CourseId } from '../lib/courses';
+
 export interface PlaybookStep {
   title: string;
   text: string;
@@ -32,7 +34,14 @@ export interface ExamPlaybook {
   structure: string[];
   examDays: { label: string; plan: PlaybookStep[] }[];
   subjects: SubjectPlaybook[];
-  discursive: { scoring: string; protocol: PlaybookStep[]; lostPoints: string[] };
+  /** Ausente em banca sem questões discursivas (UFMS): a aba vira só redação. */
+  discursive?: { scoring: string; protocol: PlaybookStep[]; lostPoints: string[] };
+  /**
+   * Onde a banca pesa diferente para cada curso. A UFMS aplica pesos por curso
+   * à nota de cada área, então o mesmo tempo de estudo rende notas diferentes
+   * em Medicina e em Direito; a tela destaca o curso do perfil.
+   */
+  courseFocus?: { course: CourseId; title: string; points: string[] }[];
   essay: string[];
 }
 
@@ -246,7 +255,216 @@ const famerp: ExamPlaybook = {
   ],
 };
 
-export const examPlaybooks: ExamPlaybook[] = [famerp];
+// UFMS: escrita a partir das oito provas no banco (2019–2026, 453 objetivas,
+// Inglês como língua estrangeira) e do Edital 344/2026 com o conteúdo
+// programático do Edital 295/2026. Não há discursivas: a prova é um dia só,
+// com 60 objetivas e a redação.
+const ufms: ExamPlaybook = {
+  board: 'UFMS',
+  thesis: 'Prova de um dia, sem discursivas: cada área vira um escore padronizado e o curso decide o peso. Em Medicina, Natureza vale três vezes Matemática; em Direito, Natureza vale metade das outras áreas. Estude onde o seu curso pesa, sem deixar área abaixo da média.',
+  structure: [
+    'Dia único, 5 horas: 60 objetivas de cinco alternativas, 15 por área (Linguagens, Humanas, Natureza, Matemática), 2 pontos cada, mais a redação.',
+    'Linguagens: 5 de Inglês (ou Espanhol) e 10 de Português e Literatura. Natureza: cerca de 5 de cada ciência. Humanas: História é a maior parte, com Geografia, Sociologia e, raramente, Filosofia.',
+    'Cada área vira escore padronizado: 500 é a média dos inscritos e 100 pontos, um desvio padrão. A nota final é a média ponderada pelos pesos do curso.',
+    'Redação dissertativo-argumentativa de 15 a 30 linhas, de 0 a 1000, peso 2 nos dois cursos. Fuga do tema ou do tipo dissertativo-argumentativo leva a 100.',
+    'Mato Grosso do Sul aparece em toda a prova: cerca de uma questão em sete usa contexto regional (Pantanal, Bonito, Campo Grande, tereré, história do estado).',
+  ],
+  examDays: [
+    {
+      label: 'Dia da prova — 60 objetivas e redação em 5 horas',
+      plan: [
+        { title: 'Decida a ordem antes de entrar', text: 'O caderno abre com Linguagens e Matemática e termina em Natureza e Humanas. Comece pela área que mais pesa no seu curso (Natureza, em Medicina) enquanto a cabeça está fresca, ou pela redação, se ela costuma ser o seu gargalo. Mudar de plano na hora é o que estoura o tempo.' },
+        { title: 'Reserve 75 a 90 minutos para a redação', text: 'Planejamento, rascunho e passagem a limpo de 15 a 30 linhas não cabem em 40 minutos. Sobram cerca de 3 minutos por objetiva, contando a transcrição do gabarito.' },
+        { title: 'Primeira passada sem travar', text: 'Pule a questão que passar de 4 minutos sem caminho claro e marque no caderno. As provas da UFMS misturam questões curtas de reconhecimento com problemas longos de Matemática e Física: as curtas pagam o tempo das longas.' },
+        { title: 'Texto antes das alternativas nas de leitura', text: 'Português, Inglês e Humanas partem de textos longos, às vezes com duas ou três questões no mesmo texto. Leia as perguntas do bloco, depois o texto uma vez só.' },
+        { title: 'Nunca deixe em branco', text: 'Não há desconto por erro. Na última volta, elimine o que puder e marque todas.' },
+        { title: 'Gabarito com folga', text: 'Transcreva com 15 minutos de sobra. A redação também precisa estar na folha definitiva, com caneta azul ou preta.' },
+      ],
+    },
+  ],
+  courseFocus: [
+    {
+      course: 'medicina',
+      title: 'Medicina: pesos RED 2 · MAT 1 · LIN 2 · HUM 2 · NAT 3',
+      points: [
+        'Natureza responde por 30% da nota final e Matemática por só 10%. Com desvios parecidos entre as áreas, um acerto a mais em Natureza rende cerca de três vezes um acerto a mais em Matemática.',
+        'Por isso Biologia, Química e Física são a prioridade de estudo, apesar de serem só 15 das 60 questões. Química cobra sempre modelos atômicos, equilíbrio, funções orgânicas e estequiometria; Física, hidrostática e energia.',
+        'Matemática é a área com mais questões repetidas por capítulo e a que menos pesa: treine os campeões (sólidos de revolução, estatística, retas, porcentagem) e não vá além disso antes de Natureza estar forte.',
+        'Redação, Linguagens e Humanas pesam 2 cada: juntas são 60% da nota. Cair abaixo de 500 em qualquer uma delas custa mais do que um bom escore em Matemática repõe.',
+      ],
+    },
+    {
+      course: 'direito',
+      title: 'Direito: pesos RED 2 · MAT 2 · LIN 2 · HUM 2 · NAT 1',
+      points: [
+        'Redação, Matemática, Linguagens e Humanas pesam 2 cada, e Natureza pesa 1: só 11% da nota. Com desvios parecidos, um acerto em Natureza rende metade de um acerto em qualquer outra área.',
+        'Humanas e Linguagens são o centro do curso e da prova: História (Brasil Colônia, Império, Era Vargas, Guerra Fria, Renascimento), Geografia ambiental e de MS, interpretação e literatura com as obras indicadas.',
+        'Matemática pesa tanto quanto Linguagens: não dá para abandoná-la. Os capítulos que voltam todo ano (sólidos de revolução, estatística, retas, porcentagem, proporção) bastam para tirar escore acima da média.',
+        'A redação pesa 2 e desempata. Em Direito, argumentação e norma padrão são o dia a dia da carreira e da prova: uma redação semanal com correção vale mais que um capítulo novo de Física.',
+      ],
+    },
+  ],
+  subjects: [
+    {
+      subject: 'Matemática',
+      howItCharges: [
+        'É a área com mais repetição: sólidos de revolução caíram em 6 das 8 provas; estatística descritiva e posição relativa entre retas, em 5; razão e proporção, porcentagem, equações polinomiais e modelagem exponencial, em 4.',
+        'As situações são regionais e concretas: o monumento da UFMS, a pista do velódromo, a escultura girando em torno de um eixo, o terreno que valoriza, a fazenda dividida por condições.',
+        'Muitas questões juntam dois conteúdos: trigonometria com área, sistema linear com matriz, logaritmo com juros.',
+      ],
+      method: [
+        { title: 'Desenhe antes de calcular', text: 'Sólido de revolução: desenhe a figura que gira e o sólido que ela gera. Geometria analítica: marque centro, raio e retas no plano. Metade dos erros está na figura, não na conta.' },
+        { title: 'Traduza o texto em equação', text: 'Dê nome a cada incógnita e escreva as relações do enunciado antes de resolver. Nos sistemas de compra e venda, a soma de um item de cada costuma isolar uma incógnita.' },
+        { title: 'Estatística: ordene os dados', text: 'Moda, média e mediana vêm juntas quase sempre. Ordene primeiro; com quantidade par, a mediana é a média dos dois centrais.' },
+        { title: 'Teste as alternativas', text: 'Em equação polinomial, sistema ou raiz, substituir as opções costuma ser mais rápido que resolver do zero.' },
+      ],
+      traps: [
+        { trap: 'Usar a geratriz como altura do cone.', fix: 'Altura, raio e geratriz formam um triângulo retângulo; no cone equilátero, a geratriz é o diâmetro da base.' },
+        { trap: 'Somar porcentagens sucessivas.', fix: 'Multiplique os fatores: +10%, +8% e −50% dão 1,10 · 1,08 · 0,50.' },
+        { trap: 'Esquecer o módulo na distância de ponto a reta.', fix: 'd = |ax₀ + by₀ + c| / √(a² + b²): distância nunca é negativa.' },
+        { trap: 'Inverter a desigualdade só em logaritmo de base maior que 1.', fix: 'Com base entre 0 e 1, o logaritmo é decrescente: ao tirar o log, a desigualdade se inverte.' },
+      ],
+    },
+    {
+      subject: 'Português',
+      howItCharges: [
+        'Interpretação e coesão dominam: fatores de textualidade caíram em 6 das 8 provas. Quase toda questão de gramática é sobre o efeito de um recurso no texto (pronome que retoma, conectivo, tempo verbal).',
+        'A literatura de Mato Grosso do Sul está em quase toda prova: Manoel de Barros, Raquel Naveira (A fiandeira), Rubenio Marcelo, Emmanuel Marinho. Poesia brasileira contemporânea caiu em 4 provas.',
+        'As obras de leitura obrigatória do Vestibular 2027 são I-Juca-Pirama, Contos fluminenses, Primeiras estórias, Úrsula, Água funda e A fiandeira. A prova de 2026 trouxe Água funda e A fiandeira.',
+        'Textos digitais (blog, meme, charge, gêneros de internet) e variação linguística aparecem com frequência, sempre sem preconceito linguístico.',
+      ],
+      method: [
+        { title: 'Volte ao trecho citado', text: 'A UFMS indica parágrafo e período ("no 3º período do fragmento"). Releia exatamente aquele trecho antes de julgar a alternativa.' },
+        { title: 'Ache o referente', text: 'Pronome relativo, "mesmo", "sua": pergunte a que termo cada um se refere pelo sentido, não pela proximidade.' },
+        { title: 'Explique o efeito do recurso', text: 'Reticências, gerúndio, ponto e vírgula, futuro do pretérito: a pergunta quer o efeito de sentido, não só o nome.' },
+        { title: 'Leia as obras indicadas', text: 'Saber narrador, foco e tema de cada obra resolve a questão literária. Os textos regionais pedem análise da linguagem e da identidade sul-mato-grossense.' },
+      ],
+      traps: [
+        { trap: 'Futuro do pretérito sempre como hipótese.', fix: 'Em narrativa histórica, ele marca fato posterior ao momento narrado e já acontecido.' },
+        { trap: 'Chamar fala regional ou caipira de erro.', fix: 'A UFMS trata variação como identidade. Alternativa que fala em "corrigir" ou "adequar ao modelo urbano" costuma estar errada.' },
+        { trap: 'Vírgula antes de "que" sempre indica explicativa.', fix: 'Em enumeração de adjetivas, a vírgula separa restritivas coordenadas.' },
+        { trap: 'Confundir neologismo com regionalismo.', fix: 'Palavra regional existente (jirau, coité) não é neologismo; neologismo é criação do autor (sub-valentões).' },
+      ],
+    },
+    {
+      subject: 'Inglês',
+      howItCharges: [
+        'Os 5 itens alternam compreensão e gramática: tecnologia digital (4 provas), discriminação e minorias, contos e biografias. Textos de MS em inglês também aparecem (Manoel de Barros, artistas de Campo Grande, indígenas de Dourados).',
+        'Gramática aplicada ao texto: tempo verbal predominante (simple past e present perfect), classes de palavras (preposição, conjunção, adjetivo) e referência pronominal.',
+        'Enunciados ora em inglês, ora em português, com alternativas que muitas vezes são traduções inteiras de um trecho.',
+      ],
+      method: [
+        { title: 'Tradução: confira os pontos críticos', text: 'Número (hundreds, thousands), modal (may = pode), falso cognato e o termo técnico. Elimine a alternativa que erra um deles.' },
+        { title: 'Tempo verbal: ache o verbo principal', text: 'Particípio usado como adjetivo (located, enriched, suffering) não é o verbo da oração.' },
+        { title: 'Referência: siga o pronome', text: 'It, their, his: volte à frase e confira quem pratica ou possui.' },
+      ],
+      traps: [
+        { trap: 'Datas e simple past.', fix: 'Data definida (In 1995) pede simple past; "since" e "for" com período aberto pedem present perfect.' },
+        { trap: 'Had to como past perfect.', fix: 'Had to é o passado de have to (ter de); past perfect é had + particípio.' },
+      ],
+    },
+    {
+      subject: 'Biologia',
+      howItCharges: [
+        'Cinco questões por prova, muito espalhadas: ecologia (4 provas), membranas, histologia vegetal, genética mendeliana e interação gênica, imunologia e evolução.',
+        'Exemplos de MS são frequentes: onça-pintada, Pantanal, mandioca, tereré, rio Paraguai.',
+      ],
+      method: [
+        { title: 'Nomeie o processo', text: 'Pergunte qual estrutura ou relação ecológica explica a situação e procure o termo técnico nas alternativas.' },
+        { title: 'Genética com genótipos escritos', text: 'Escreva os genótipos dos pais antes de calcular. Em epistasia, lembre as proporções 12:3:1 e 9:3:4.' },
+      ],
+      traps: [
+        { trap: 'Mandioca como tubérculo.', fix: 'É raiz tuberosa; tubérculo é caule (batata-inglesa).' },
+        { trap: 'Mitocôndria fazendo fermentação.', fix: 'A fermentação ocorre no citosol; a mitocôndria faz respiração aeróbia.' },
+      ],
+    },
+    {
+      subject: 'Química',
+      howItCharges: [
+        'Evolução dos modelos atômicos caiu em 5 das 8 provas. Deslocamento de equilíbrio, reconhecimento de funções orgânicas e cálculo estequiométrico, em 4.',
+        'Os contextos são do cotidiano e da região: tereré e erva-mate, chuva ácida, ozônio em piscinas, combustíveis.',
+      ],
+      method: [
+        { title: 'Equação balanceada primeiro', text: 'Toda conta parte dela. Em gases nas CNTP, use 22,4 L/mol e aplique o rendimento no fim.' },
+        { title: 'Le Chatelier pelo que muda', text: 'Retirar produto desloca para a direita; pressão favorece o lado com menos mols de gás; catalisador e sólido não deslocam.' },
+        { title: 'Funções orgânicas pelo átomo vizinho', text: 'OH no anel é fenol; C=O ligado a N é amida; C=O na ponta é aldeído.' },
+      ],
+      traps: [
+        { trap: 'Achar que o catalisador aumenta o produto.', fix: 'Ele só acelera os dois sentidos; a composição de equilíbrio não muda.' },
+        { trap: 'Chamar a carbonila da amida de cetona.', fix: 'Se o C=O está ligado a nitrogênio, a função é amida.' },
+      ],
+    },
+    {
+      subject: 'Física',
+      howItCharges: [
+        'Hidrostática (densidade, pressão, empuxo) caiu em 4 provas; trabalho e energia potencial, em 3. Ondas, colisões e dilatação aparecem a cada dois anos.',
+        'As situações são práticas e muitas vezes regionais: o Paliteiro da UFMS, a boia, a prensa, o ciclista do MTB, a corrida da UFMS.',
+      ],
+      method: [
+        { title: 'Escolha a lei pela pergunta', text: 'Flutuação: empuxo igual ao peso. Altura e velocidade sem tempo: energia. Disparo ou choque: quantidade de movimento.' },
+        { title: 'Unidades antes da conta', text: 'km/h para m/s (÷ 3,6), cm³ para L, MHz para Hz. Grande parte dos distratores é a conta certa com a unidade errada.' },
+      ],
+      traps: [
+        { trap: 'Densidade da mistura como média simples.', fix: 'Some as massas e some os volumes; depois divida.' },
+        { trap: 'Esquecer que a alavanca multiplica a força antes da prensa.', fix: 'Aplique as duas razões em sequência.' },
+      ],
+    },
+    {
+      subject: 'História',
+      howItCharges: [
+        'Brasil Colônia (montagem, mineração, interiorização com as monções) e Império são a base. Renascimento e Guerra Fria caíram em 4 provas; América espanhola e América no século XIX, em 3.',
+        'A história de Mato Grosso do Sul está em quase todas as provas: monções, fazenda Camapuã, estado de Maracaju (1932), Matte Larangeira, Guerra do Paraguai, divisão do estado.',
+        'Os textos de apoio são documentos ou historiadores; a pergunta pede causa, consequência ou contexto, raramente data.',
+      ],
+      method: [
+        { title: 'Situe o texto no tempo', text: 'Quem escreve e quando. Muitas alternativas erram por anacronismo (instituição de um século atribuída a outro).' },
+        { title: 'Monte a linha do tempo de MS', text: 'Monções (séc. XVIII) → Guerra do Paraguai (1864–1870) → Matte Larangeira → estado de Maracaju (1932) → criação de MS (1977). Questões regionais cobram essa ordem.' },
+      ],
+      traps: [
+        { trap: 'Achar que Vargas criou o estado de Maracaju.', fix: 'Maracaju nasceu do apoio do sul de MT à Revolução de 1932, contra Vargas, e acabou com ela.' },
+        { trap: 'Guaranis como "índios cavaleiros".', fix: 'Os cavaleiros do Pantanal eram os Guaikuru (Mbayá).' },
+      ],
+    },
+    {
+      subject: 'Geografia',
+      howItCharges: [
+        'Políticas ambientais brasileiras caíram em 5 das 8 provas (SNUC, licenciamento, zoneamento ecológico-econômico); desafios ambientais do século XXI, em 4.',
+        'Clima (climogramas, Köppen), cartografia (escala, coordenadas, GNSS) e o espaço agrário aparecem quase todo ano, muitas vezes com Bonito, o Pantanal e o rio Paraguai.',
+      ],
+      method: [
+        { title: 'Leia a representação', text: 'Climograma: barra é chuva (eixo da direita), linha é temperatura. Escala: converta tudo para centímetros.' },
+        { title: 'Saiba os instrumentos ambientais', text: 'SNUC (Proteção Integral × Uso Sustentável), licenciamento (LP, LI, LO), ZEE, logística reversa: a pergunta descreve um deles e pede o nome.' },
+      ],
+      traps: [
+        { trap: 'Parque Nacional como Uso Sustentável.', fix: 'Parque Nacional é Proteção Integral; turismo é uso indireto.' },
+        { trap: 'Converter km em metros na escala.', fix: 'A medida do mapa está em cm: 1 km = 100.000 cm.' },
+      ],
+    },
+    {
+      subject: 'Sociologia',
+      howItCharges: [
+        'Duas questões por prova, em média: movimentos sociais, identidade e diferença, cultura e etnocentrismo, trabalho (toyotismo), Comte e o positivismo.',
+        'Os temas se ligam à realidade de MS: povos indígenas, Lei 11.645 (história afro-brasileira e indígena), Dia da Consciência Negra.',
+      ],
+      method: [
+        { title: 'Ligue o conceito ao autor', text: 'Física social e leis invariáveis: Comte. Fato social: Durkheim. Ação social: Weber. Modo de produção: Marx.' },
+      ],
+      traps: [
+        { trap: 'Integração "pacífica" de africanos e indígenas.', fix: 'As alternativas que suavizam escravidão e aculturação costumam estar erradas; a UFMS cobra resistência e desigualdade.' },
+      ],
+    },
+  ],
+  essay: [
+    'Correção em cinco tópicos de 0 a 200 (Edital 295/2026): adequação temática; organização e progressão textual; estrutura do texto dissertativo-argumentativo; coesão e coerência; norma padrão.',
+    'Fugir do tema ou do tipo dissertativo-argumentativo leva a 100 pontos, sem avaliar os outros tópicos. Texto só expositivo não basta: é preciso tese e argumentos que busquem a adesão do leitor.',
+    'Zera e elimina: menos de 15 ou mais de 30 linhas, cópia predominante da coletânea, texto com preconceito, identificação na folha.',
+    'O nível mais alto do tópico 1 pede autoria; argumento de senso comum fica nos níveis baixos.',
+    'Proposta de intervenção não é exigida pelo edital.',
+    'Uma redação por semana com correção no ateliê, cronometrada dentro dos 75 a 90 minutos reservados para ela no dia.',
+  ],
+};
+
+export const examPlaybooks: ExamPlaybook[] = [famerp, ufms];
 
 export function playbookFor(board: string): ExamPlaybook | undefined {
   return examPlaybooks.find((p) => p.board.toLowerCase() === board.toLowerCase());

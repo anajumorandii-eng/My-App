@@ -15,6 +15,8 @@ import { boardPriorities, countdownPlan, examEditions, type BoardPriorities } fr
 import { theoryFor, theoryKey, type BoardTheory } from '../data/examTheory';
 import { BoardTheoryView } from '../components/provas/BoardTheoryView';
 import { UfmsScorePanel } from '../components/provas/UfmsScorePanel';
+import { useUserProfile } from '../hooks/useUserProfile';
+import { courseFromText } from '../lib/courses';
 import { CHIP, LINK, daysLabel, formatExamDate } from './Provas';
 
 type TabId = 'visao' | 'estrategia' | 'materias' | 'teoria' | 'prioridades' | 'simulado' | 'segunda-fase';
@@ -28,6 +30,13 @@ const TAB_LABELS: Record<TabId, string> = {
   simulado: 'Simulado',
   'segunda-fase': 'Discursivas e redação',
 };
+
+// Banca sem discursivas (UFMS) tem só a redação nessa aba; chamá-la de
+// "Discursivas e redação" prometia uma parte da prova que não existe.
+function tabLabel(id: TabId, data: { playbook?: ExamPlaybook; discursive: unknown[]; protocols: unknown[] }): string {
+  if (id === 'segunda-fase' && data.playbook && !data.playbook.discursive && data.discursive.length === 0 && data.protocols.length === 0) return 'Redação';
+  return TAB_LABELS[id];
+}
 
 function addDays(iso: string, delta: number): string {
   const date = new Date(`${iso}T12:00:00`);
@@ -90,7 +99,7 @@ export default function ProvaBanca() {
 
       <div role="tablist" aria-label={`Preparação ${board.name}`} className="flex flex-wrap gap-2">
         {tabs.map((id) => (
-          <Button key={id} role="tab" aria-selected={active === id} variant={active === id ? 'primary' : 'secondary'} size="sm" onClick={() => go(id)}>{TAB_LABELS[id]}</Button>
+          <Button key={id} role="tab" aria-selected={active === id} variant={active === id ? 'primary' : 'secondary'} size="sm" onClick={() => go(id)}>{tabLabel(id, data)}</Button>
         ))}
       </div>
 
@@ -209,14 +218,32 @@ function VisaoGeral({ board, data, go, tabs }: { board: ExamBoardEntry; data: Bo
 }
 
 function Estrategia({ playbook }: { playbook: ExamPlaybook }) {
+  const { profile } = useUserProfile();
+  const course = courseFromText(profile.targetCourse);
+  // O curso do perfil vem primeiro e destacado; o outro fica visível para
+  // quem presta os dois ou ainda está decidindo.
+  const focus = [...(playbook.courseFocus ?? [])].sort((a, b) => Number(b.course === course) - Number(a.course === course));
   return (
-    <div className="grid gap-4 lg:grid-cols-2">
-      {playbook.examDays.map((day) => (
-        <Panel key={day.label} className="p-5 space-y-4">
-          <h2 className="text-lg font-semibold">{day.label}</h2>
-          <Steps steps={day.plan} />
-        </Panel>
-      ))}
+    <div className="space-y-4">
+      {focus.length > 0 && (
+        <div className="grid gap-4 lg:grid-cols-2">
+          {focus.map((f) => (
+            <Panel key={f.course} className="p-5 space-y-3" style={f.course === course ? { borderColor: 'var(--action-primary)' } : undefined}>
+              <h2 className="text-lg font-semibold">{f.title}</h2>
+              {f.course === course && <p className="text-xs">Curso do seu perfil</p>}
+              <ul className="text-sm space-y-2 list-disc pl-5">{f.points.map((p) => <li key={p}>{p}</li>)}</ul>
+            </Panel>
+          ))}
+        </div>
+      )}
+      <div className="grid gap-4 lg:grid-cols-2">
+        {playbook.examDays.map((day) => (
+          <Panel key={day.label} className="p-5 space-y-4">
+            <h2 className="text-lg font-semibold">{day.label}</h2>
+            <Steps steps={day.plan} />
+          </Panel>
+        ))}
+      </div>
     </div>
   );
 }
@@ -327,10 +354,10 @@ function SegundaFase({ board, data }: { board: ExamBoardEntry; data: BoardData }
   const playbook = data.playbook;
   return (
     <div className="space-y-4">
-      <div className="grid gap-4 lg:grid-cols-2">
+      {(playbook?.discursive || data.discursive.length > 0 || structure) && <div className="grid gap-4 lg:grid-cols-2">
         <Panel className="p-5 space-y-3">
           <h2 className="text-lg font-semibold">Como a discursiva é corrigida</h2>
-          {playbook && <p className="text-sm">{playbook.discursive.scoring}</p>}
+          {playbook?.discursive && <p className="text-sm">{playbook.discursive.scoring}</p>}
           {!playbook && structure && <p className="text-sm">{structure}</p>}
           {data.discursive.length > 0 && (
             <>
@@ -342,15 +369,15 @@ function SegundaFase({ board, data }: { board: ExamBoardEntry; data: BoardData }
             </>
           )}
         </Panel>
-        {playbook && (
+        {playbook?.discursive && (
           <Panel className="p-5 space-y-3">
             <h2 className="text-lg font-semibold">Onde se perde ponto</h2>
             <ul className="text-sm space-y-2">{playbook.discursive.lostPoints.map((p) => <li key={p} className="flex gap-2"><AlertTriangle className="w-4 h-4 shrink-0 mt-0.5" style={{ color: 'var(--status-warning)' }} aria-hidden />{p}</li>)}</ul>
           </Panel>
         )}
-      </div>
+      </div>}
 
-      {playbook && (
+      {playbook?.discursive && (
         <Panel className="p-5 space-y-4">
           <h2 className="text-lg font-semibold">Protocolo de resposta</h2>
           <Steps steps={playbook.discursive.protocol} />
