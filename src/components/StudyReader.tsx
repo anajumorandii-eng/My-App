@@ -7,6 +7,7 @@ import { readingPreferences, saveReadingPreferences, type ReadingTheme } from '.
 import { addReadingGuidance } from '../lib/readingGuidance';
 import { readingIdentity, type ReadingSubjectKey } from '../lib/readingIdentity';
 import './studyReader.css';
+import './studyReaderEditorial.css';
 
 const editorialCovers: Record<ReadingSubjectKey, string> = {
   matematica: '/reading/editorial/matematica.webp',
@@ -107,7 +108,12 @@ export default function StudyReader({ title, content, sections, onClose }: { tit
             Leitura guiada <span aria-hidden="true">{preferences.showGuidance ? 'Ligada' : 'Desligada'}</span>
           </button>
         </div>}
-        <div ref={article} className="study-reader-content" />
+        <div
+          ref={article}
+          className="study-reader-content"
+          data-reading-editorial={editorial ? '' : undefined}
+          style={editorial ? { '--reading-art': `url("${editorial}")` } as CSSProperties : undefined}
+        />
         <footer><span>CRIVO</span><span>Leitura de consulta · respostas e progresso ficam no material.</span></footer>
       </main>
     </div>

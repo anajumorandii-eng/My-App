@@ -1,0 +1,143 @@
+/* Os motivos reaparecem nas divisórias e nas pausas de leitura. Cada um usa a
+   tinta da capa, com opacidade controlada pelo papel do tema. */
+.study-reader[data-subject=matematica] {
+  --reading-motif: linear-gradient(0deg, var(--reading-ink) 1px, transparent 1px) 0 0 / 7px 5px,
+    linear-gradient(90deg, var(--reading-ink) 1px, transparent 1px) 0 0 / 7px 5px;
+}
+.study-reader[data-subject=fisica] {
+  --reading-motif: repeating-linear-gradient(24deg, transparent 0 5px, var(--reading-ink) 5px 7px, transparent 7px 12px);
+}
+.study-reader[data-subject=quimica] {
+  --reading-motif: radial-gradient(circle, var(--reading-ink) 2px, transparent 2.5px) 0 0 / 12px 10px,
+    radial-gradient(circle, var(--reading-ink) 1.5px, transparent 2px) 6px 5px / 12px 10px;
+}
+.study-reader[data-subject=biologia] {
+  --reading-motif: repeating-radial-gradient(ellipse at 0 100%, transparent 0 5px, var(--reading-ink) 5px 6px, transparent 6px 10px);
+}
+.study-reader[data-subject=historia] {
+  --reading-motif: radial-gradient(circle, var(--reading-ink) 2px, transparent 2.5px) 0 0 / 20px 10px,
+    linear-gradient(var(--reading-ink), var(--reading-ink)) center / 100% 1px no-repeat;
+}
+.study-reader[data-subject=geografia] {
+  --reading-motif: repeating-radial-gradient(ellipse at 68% 180%, var(--reading-ink) 0 1px, transparent 1px 6px);
+}
+.study-reader[data-subject=filosofia] {
+  --reading-motif: linear-gradient(90deg, var(--reading-ink), transparent 42% 58%, var(--reading-ink)) center / 100% 2px no-repeat,
+    conic-gradient(from 45deg, var(--reading-ink) 25%, transparent 0 50%, var(--reading-ink) 0 75%, transparent 0) center / 10px 10px no-repeat;
+}
+.study-reader[data-subject=sociologia] {
+  --reading-motif: radial-gradient(circle, var(--reading-ink) 1.5px, transparent 2px) 0 0 / 9px 5px,
+    linear-gradient(120deg, transparent 47%, var(--reading-ink) 48% 53%, transparent 54%) 0 0 / 18px 10px;
+}
+.study-reader[data-subject=literatura] {
+  --reading-motif: repeating-linear-gradient(90deg, var(--reading-ink) 0 1px, transparent 1px 3px, var(--reading-ink) 3px 6px, transparent 6px 10px);
+}
+.study-reader[data-subject=redacao] {
+  --reading-motif: linear-gradient(90deg, var(--reading-ink) 60%, transparent 60%) 0 2px / 100% 1px no-repeat,
+    linear-gradient(90deg, var(--reading-ink) 42%, transparent 42%) 0 7px / 100% 1px no-repeat;
+}
+.study-reader[data-subject=portugues] {
+  --reading-motif: linear-gradient(45deg, transparent 43%, var(--reading-ink) 45% 54%, transparent 56%) 0 0 / 15px 10px,
+    linear-gradient(-45deg, transparent 43%, var(--reading-ink) 45% 54%, transparent 56%) 0 0 / 15px 10px;
+}
+.study-reader[data-subject=leitura] {
+  --reading-motif: radial-gradient(ellipse at center, transparent 3px, var(--reading-ink) 3.5px 4.5px, transparent 5px) 0 0 / 15px 10px;
+}
+.study-reader[data-subject=ingles] {
+  --reading-motif: repeating-linear-gradient(135deg, var(--reading-ink) 0 3px, transparent 3px 10px);
+}
+.study-reader[data-subject=atualidades] {
+  --reading-motif: repeating-linear-gradient(90deg, var(--reading-ink) 0 12px, transparent 12px 16px) 0 0 / 100% 2px no-repeat,
+    repeating-linear-gradient(90deg, var(--reading-ink) 0 3px, transparent 3px 5px) 0 6px / 100% 3px no-repeat;
+}
+
+@media screen {
+  .study-reader {
+    --reading-ink: color-mix(in srgb, var(--wine) 62%, transparent);
+  }
+  .study-reader-content[data-reading-editorial] {
+    --reading-wash: color-mix(in srgb, var(--wine) 8%, var(--paper));
+  }
+  .study-reader-content[data-reading-editorial] :is(h1, h2):not(:where(figure *, .crivo-figure *, details *, table *)) {
+    border-top-color: color-mix(in srgb, var(--wine) 24%, var(--line));
+  }
+  .study-reader-content[data-reading-editorial] :is(h1, h2):not(:where(figure *, .crivo-figure *, details *, table *))::before {
+    content: '';
+    display: block;
+    inline-size: 72px;
+    block-size: 10px;
+    margin-block-end: 8px;
+    background: var(--reading-motif);
+  }
+  .study-reader-content[data-reading-editorial] p > strong {
+    background: linear-gradient(transparent 66%, var(--reading-wash) 66% 96%, transparent 96%);
+  }
+  .study-reader-content[data-reading-editorial] blockquote {
+    background-color: var(--reading-wash);
+  }
+  .study-reader-content[data-reading-editorial] .study-reader-prompt {
+    position: relative;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) var(--reading-art-column, minmax(80px, 24%));
+    row-gap: 4px;
+    column-gap: 16px;
+    padding: 16px 20px;
+    border: 1px solid color-mix(in srgb, var(--wine) 31%, var(--line));
+    border-inline-start: 3px solid var(--wine);
+    border-radius: 0 12px 12px 0;
+    background: var(--reading-wash);
+  }
+  .study-reader-main[data-guided=false] .study-reader-content[data-reading-editorial] .study-reader-prompt {
+    display: none;
+  }
+  .study-reader-content[data-reading-editorial] .study-reader-prompt::before {
+    content: '';
+    grid-area: 1 / 1;
+    inline-size: 56px;
+    block-size: 10px;
+    background: var(--reading-motif);
+  }
+  .study-reader-content[data-reading-editorial] .study-reader-prompt::after {
+    content: '';
+    grid-area: 1 / 2 / span 3;
+    min-block-size: var(--reading-art-height, 72px);
+    background: var(--reading-art) center / contain no-repeat;
+    opacity: .85;
+    pointer-events: none;
+  }
+  .study-reader-content[data-reading-editorial] .study-reader-prompt > :is(strong, p) {
+    grid-column: 1;
+  }
+  .study-reader-content[data-reading-editorial] .study-reader-prompt > p {
+    margin: 0;
+  }
+  .study-reader[data-subject=biologia] .study-reader-prompt {
+    border-start-end-radius: 36px;
+    border-end-end-radius: 24px;
+  }
+  .study-reader:is([data-subject=historia], [data-subject=sociologia], [data-subject=atualidades]) .study-reader-prompt {
+    border-inline-start-width: 1px;
+    border-block-start: 3px double var(--wine);
+    border-radius: 0;
+  }
+  .study-reader:is([data-subject=matematica], [data-subject=fisica], [data-subject=quimica], [data-subject=geografia]) .study-reader-prompt {
+    border-radius: 0;
+  }
+}
+
+@media screen and (max-width: 650px) {
+  .study-reader-content[data-reading-editorial] .study-reader-prompt {
+    --reading-art-column: 64px;
+    --reading-art-height: 36px;
+    align-items: start;
+    column-gap: 8px;
+    padding: 12px 14px;
+  }
+  .study-reader-content[data-reading-editorial] .study-reader-prompt::after {
+    grid-row: 1 / span 2;
+    align-self: stretch;
+  }
+  .study-reader-content[data-reading-editorial] .study-reader-prompt > p {
+    grid-column: 1 / -1;
+  }
+}

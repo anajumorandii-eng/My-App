@@ -148,6 +148,7 @@ it('Literatura e a leitura sem matéria mantêm as artes aprovadas', async () =>
     const dialog = await screen.findByRole('dialog');
     expect(dialog.querySelector('img.study-reader-hero-art')).toHaveAttribute('src', image);
     expect(Boolean(dialog.querySelector('.study-reader-hero-editorial'))).toBe(Boolean(subject));
+    expect(Boolean(dialog.querySelector('.study-reader-content[data-reading-editorial]'))).toBe(Boolean(subject));
     expect(dialog).toHaveTextContent(verbs);
     view.unmount();
   }
@@ -177,6 +178,8 @@ it.each([
   const cover = dialog.querySelector('.study-reader-hero-editorial');
   expect(cover?.querySelector('img')).toHaveAttribute('src', `/reading/editorial/${key}.webp`);
   expect(cover?.querySelector('img')).toHaveAttribute('alt', '');
+  const body = dialog.querySelector<HTMLElement>('.study-reader-content[data-reading-editorial]');
+  expect(body?.style.getPropertyValue('--reading-art')).toBe(`url("/reading/editorial/${key}.webp")`);
   expect(within(dialog).getByRole('heading', { name: 'Seção do material' })).toBeVisible();
 });
 
