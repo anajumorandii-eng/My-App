@@ -148,6 +148,7 @@ it('Literatura e a leitura sem matéria mantêm as artes aprovadas', async () =>
     const dialog = await screen.findByRole('dialog');
     expect(dialog.querySelector('img.study-reader-hero-art')).toHaveAttribute('src', image);
     expect(Boolean(dialog.querySelector('.study-reader-hero-editorial'))).toBe(Boolean(subject));
+    expect(Boolean(dialog.querySelector('.study-reader-content[data-reading-editorial]'))).toBe(Boolean(subject));
     expect(dialog).toHaveTextContent(verbs);
     view.unmount();
   }
@@ -177,6 +178,8 @@ it.each([
   const cover = dialog.querySelector('.study-reader-hero-editorial');
   expect(cover?.querySelector('img')).toHaveAttribute('src', `/reading/editorial/${key}.webp`);
   expect(cover?.querySelector('img')).toHaveAttribute('alt', '');
+  const body = dialog.querySelector<HTMLElement>('.study-reader-content[data-reading-editorial]');
+  expect(body?.style.getPropertyValue('--reading-art')).toBe(`url("/reading/editorial/${key}.webp")`);
   expect(within(dialog).getByRole('heading', { name: 'Seção do material' })).toBeVisible();
 });
 
@@ -218,4 +221,27 @@ it('distribui as orientações pelo capítulo e lembra a escolha sem mudar o mat
   fireEvent.click(open);
   expect(within(await screen.findByRole('dialog')).getByRole('button', { name: 'Leitura guiada' })).toHaveAttribute('aria-pressed', 'false');
   expect(content.outerHTML).toBe(original);
+});
+
+it.each([
+  ['Fisiologia Animal e Humana: Coração e Vasos Sanguíneos + Fisiologia da Respiração', 'Siga o oxigênio', 'Encontre a etapa que limita'],
+  ['Coração e Vasos Sanguíneos', 'Reconstrua o trajeto do sangue', 'Compare pressão e fluxo'],
+  ['Fisiologia da Respiração', 'Separe as etapas da respiração', 'Explique a troca gasosa'],
+  ['Fisiologia da Excreção', 'Relacione estrutura e função', 'Siga o mecanismo'],
+  ['Circulação de seiva', 'Relacione estrutura e função', 'Siga o mecanismo'],
+])('escolhe as orientações do recorte %s no leitor de revisões', async (subtopic, opening, middle) => {
+  const content = document.createElement('div');
+  Object.assign(content.dataset, {
+    printSubject: 'Biologia',
+    printTopic: 'Fisiologia Animal e Humana',
+    printSubtopic: subtopic,
+    printPurpose: 'Revisão aprofundada',
+  });
+  content.innerHTML = '<h2>Visão geral</h2><p>Introdução.</p><h2>Mecanismos</h2><p>Desenvolvimento.</p>';
+  render(<StudyReaderButton title="Revisão · Fisiologia Animal e Humana" getContent={() => content} />);
+  fireEvent.click(screen.getByRole('button', { name: 'Leitura Crivo' }));
+  const dialog = await screen.findByRole('dialog');
+  expect(within(dialog).getAllByRole('note').map(note => note.querySelector('strong')?.textContent).slice(0, 2))
+    .toEqual([opening, middle]);
+  expect(content.querySelector('aside')).toBeNull();
 });

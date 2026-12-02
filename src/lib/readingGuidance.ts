@@ -1,4 +1,5 @@
 import type { ReadingSubjectKey } from './readingIdentity';
+import { readPrintCoverContext } from './printCoverContext';
 
 type Prompt = readonly [label: string, question: string];
 type ReadingPath = readonly [opening: Prompt, during: Prompt, closing: Prompt];
@@ -76,6 +77,40 @@ const paths: Record<ReadingSubjectKey, ReadingPath> = {
   ],
 };
 
+const physiologyPaths = {
+  combined: [
+    ['Siga o oxigênio', 'Trace o caminho do oxigênio do ar inspirado até uma célula. Marque onde ele muda de meio e onde passa a ser transportado pelo sangue.'],
+    ['Encontre a etapa que limita', 'Separe ventilação, troca gasosa e circulação. Se o ar chega aos alvéolos, mas o fluxo sanguíneo cai, em qual etapa está o problema?'],
+    ['Compare dois mecanismos', 'Compare menor ventilação com menor fluxo sanguíneo. Em cada caso, diga qual etapa se altera primeiro e como isso afeta a oferta de oxigênio aos tecidos.'],
+  ],
+  circulation: [
+    ['Reconstrua o trajeto do sangue', 'Escolha um ponto de partida e siga o sangue pelo coração, pulmões e tecidos até voltar ao início.'],
+    ['Compare pressão e fluxo', 'Em dois pontos do trajeto, o que faz o sangue seguir adiante? Observe onde uma válvula evita o refluxo.'],
+    ['Teste uma mudança no circuito', 'Se o fluxo por um vaso diminuir, qual região será afetada primeiro? Explique o que mudaria na oferta de oxigênio.'],
+  ],
+  respiration: [
+    ['Separe as etapas da respiração', 'Identifique onde o ar se desloca, onde ocorrem trocas gasosas e como o oxigênio segue no sangue.'],
+    ['Explique a troca gasosa', 'Escolha um trecho sobre alvéolos. Que diferença de pressão parcial favorece a passagem de oxigênio para o sangue?'],
+    ['Compare ventilação e difusão', 'Como você distinguiria dificuldade para renovar o ar dos alvéolos de dificuldade para o oxigênio atravessar a superfície de troca?'],
+  ],
+} satisfies Record<string, ReadingPath>;
+
+function physiologyPath(content: HTMLElement): ReadingPath | undefined {
+  const contextRoot = content.hasAttribute('data-print-subject')
+    ? content
+    : content.querySelector<HTMLElement>('[data-print-subject]') ?? content;
+  const { topic, subtopic } = readPrintCoverContext(contextRoot);
+  const scope = [topic, subtopic].filter(Boolean).join(' ')
+    .normalize('NFD').replace(/\p{Diacritic}/gu, '').toLowerCase();
+  const integrated = /\bcirculacao e respiracao\b/.test(scope);
+  const circulation = /\b(coracao e vasos sanguineos|circulacao sanguinea|fisiologia cardiovascular|sistema cardiovascular)\b/.test(scope);
+  const respiration = /\b(fisiologia da respiracao|respiracao pulmonar|sistema respiratorio)\b/.test(scope);
+  if (integrated || (circulation && respiration)) return physiologyPaths.combined;
+  if (circulation) return physiologyPaths.circulation;
+  if (respiration) return physiologyPaths.respiration;
+  return undefined;
+}
+
 function createPrompt([label, question]: Prompt) {
   const note = document.createElement('aside');
   note.className = 'study-reader-prompt';
@@ -90,7 +125,8 @@ function createPrompt([label, question]: Prompt) {
 
 /** Adds optional prompts to the reader's isolated copy, at stable points in the existing material. */
 export function addReadingGuidance(content: HTMLElement, subject: ReadingSubjectKey) {
-  const [opening, during, closing] = paths[subject].map(createPrompt);
+  const contextual = subject === 'biologia' ? physiologyPath(content) : undefined;
+  const [opening, during, closing] = (contextual ?? paths[subject]).map(createPrompt);
   const stages = [...content.querySelectorAll<HTMLElement>('[data-reader-stage]')];
   const headings = stages.length ? stages : [...content.querySelectorAll('h1,h2,h3')].filter(heading =>
     !heading.closest('details, figure, blockquote, a, [hidden], [aria-hidden="true"], [data-review-answer-key]'),

@@ -687,6 +687,9 @@ caderno.
 **Leitura guiada** traz perguntas próprias da matéria na abertura, durante o
 capítulo e na retomada final. Você pode desativá-las logo abaixo da capa. O
 leitor lembra essa escolha no aparelho, e as perguntas ficam fora do PDF.
+A matéria também aparece no acabamento das seções, nos trechos destacados
+e nos quadros ilustrados da leitura guiada. Esse acabamento é próprio
+da versão na tela.
 
 ---
 
