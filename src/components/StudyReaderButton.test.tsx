@@ -219,3 +219,26 @@ it('distribui as orientações pelo capítulo e lembra a escolha sem mudar o mat
   expect(within(await screen.findByRole('dialog')).getByRole('button', { name: 'Leitura guiada' })).toHaveAttribute('aria-pressed', 'false');
   expect(content.outerHTML).toBe(original);
 });
+
+it.each([
+  ['Fisiologia Animal e Humana: Coração e Vasos Sanguíneos + Fisiologia da Respiração', 'Siga o oxigênio', 'Encontre a etapa que limita'],
+  ['Coração e Vasos Sanguíneos', 'Reconstrua o trajeto do sangue', 'Compare pressão e fluxo'],
+  ['Fisiologia da Respiração', 'Separe as etapas da respiração', 'Explique a troca gasosa'],
+  ['Fisiologia da Excreção', 'Relacione estrutura e função', 'Siga o mecanismo'],
+  ['Circulação de seiva', 'Relacione estrutura e função', 'Siga o mecanismo'],
+])('escolhe as orientações do recorte %s no leitor de revisões', async (subtopic, opening, middle) => {
+  const content = document.createElement('div');
+  Object.assign(content.dataset, {
+    printSubject: 'Biologia',
+    printTopic: 'Fisiologia Animal e Humana',
+    printSubtopic: subtopic,
+    printPurpose: 'Revisão aprofundada',
+  });
+  content.innerHTML = '<h2>Visão geral</h2><p>Introdução.</p><h2>Mecanismos</h2><p>Desenvolvimento.</p>';
+  render(<StudyReaderButton title="Revisão · Fisiologia Animal e Humana" getContent={() => content} />);
+  fireEvent.click(screen.getByRole('button', { name: 'Leitura Crivo' }));
+  const dialog = await screen.findByRole('dialog');
+  expect(within(dialog).getAllByRole('note').map(note => note.querySelector('strong')?.textContent).slice(0, 2))
+    .toEqual([opening, middle]);
+  expect(content.querySelector('aside')).toBeNull();
+});
