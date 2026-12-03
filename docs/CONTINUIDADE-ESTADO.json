@@ -2,21 +2,12 @@
   "schema_version": 1,
   "repository": "anajumorandii-eng/My-App",
   "branch": "main",
-  "source_commit": "90275f7350f8d6c4b7a37ed9eefd728c1f768824",
-  "generated_at_utc": "2026-12-03T22:24:38Z",
+  "source_commit": "4c965b8f545330883e013b61d3f710828ba0a37b",
+  "generated_at_utc": "2026-12-03T22:51:28Z",
   "changed_files": [
     "docs/MANUAL-CRIVO.md",
-    "public/reading/editorial/coordenadas.webp",
-    "public/reading/editorial/cop30.webp",
-    "public/reading/editorial/revolucao-industrial.webp",
-    "public/reading/editorial/termologia.webp",
-    "public/reading/editorial/termoquimica.webp",
     "src/components/StudyReader.tsx",
-    "src/components/StudyReaderButton.test.tsx",
-    "src/components/studyReaderEditorial.css",
-    "src/lib/readingGuidance.ts",
-    "src/lib/readingTopicEditorial.ts",
-    "src/lib/studyReading.ts"
+    "src/components/StudyReaderButton.test.tsx"
   ],
   "next_session": {
     "mode": "delta-only",
