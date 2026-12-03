@@ -1,5 +1,6 @@
 import type { ReadingSubjectKey } from './readingIdentity';
 import type { ReadingPhysiology } from './readingPhysiology';
+import type { ReadingPrompt } from './readingTopicEditorial';
 
 type Prompt = readonly [label: string, question: string];
 type ReadingPath = readonly [opening: Prompt, during: Prompt, closing: Prompt];
@@ -108,9 +109,10 @@ function createPrompt([label, question]: Prompt) {
 }
 
 /** Adds optional prompts to the reader's isolated copy, at stable points in the existing material. */
-export function addReadingGuidance(content: HTMLElement, subject: ReadingSubjectKey, physiology?: ReadingPhysiology) {
+export function addReadingGuidance(content: HTMLElement, subject: ReadingSubjectKey, physiology?: ReadingPhysiology, topicPrompt?: ReadingPrompt) {
   const contextual = physiology ? physiologyPaths[physiology] : undefined;
-  const [opening, during, closing] = (contextual ?? paths[subject]).map(createPrompt);
+  const [first, middlePrompt, last] = contextual ?? paths[subject];
+  const [opening, during, closing] = [first, topicPrompt ?? middlePrompt, last].map(createPrompt);
   const stages = [...content.querySelectorAll<HTMLElement>('[data-reader-stage]')];
   const headings = stages.length ? stages : [...content.querySelectorAll('h1,h2,h3')].filter(heading =>
     !heading.closest('details, figure, blockquote, a, [hidden], [aria-hidden="true"], [data-review-answer-key]'),
