@@ -2,14 +2,17 @@
   "schema_version": 1,
   "repository": "anajumorandii-eng/My-App",
   "branch": "main",
-  "source_commit": "09698f84d63d67a212d96a458415c90f6041bce5",
-  "generated_at_utc": "2026-12-02T23:14:51Z",
+  "source_commit": "bd39c28ca43cb219690e9387bf92f048b476e8f2",
+  "generated_at_utc": "2026-12-03T19:43:46Z",
   "changed_files": [
-    "docs/MANUAL-CRIVO.md",
+    "public/reading/editorial/fisiologia-cardiopulmonar.webp",
+    "public/reading/editorial/fisiologia-circulacao.webp",
+    "public/reading/editorial/fisiologia-respiracao.webp",
     "src/components/StudyReader.tsx",
     "src/components/StudyReaderButton.test.tsx",
     "src/components/studyReaderEditorial.css",
-    "src/lib/readingGuidance.ts"
+    "src/lib/readingGuidance.ts",
+    "src/lib/readingPhysiology.ts"
   ],
   "next_session": {
     "mode": "delta-only",
