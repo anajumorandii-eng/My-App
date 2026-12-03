@@ -11,8 +11,15 @@ import { readingTopicEditorial, type ReadingEditorial } from '../lib/readingTopi
 import './studyReader.css';
 import './studyReaderEditorial.css';
 
+const READING_GAP = 16;
+
+function readingLine(reader: HTMLElement, masthead: HTMLElement | null) {
+  return (masthead?.getBoundingClientRect().bottom ?? reader.getBoundingClientRect().top) + READING_GAP;
+}
+
 export default function StudyReader({ title, content, sections, onClose }: { title: string; content: HTMLElement; sections: ReadingSection[]; onClose: () => void }) {
   const dialog = useRef<HTMLDialogElement>(null), article = useRef<HTMLDivElement>(null);
+  const masthead = useRef<HTMLElement>(null), index = useRef<HTMLElement>(null);
   const appearance = useRef<HTMLDivElement>(null), appearanceButton = useRef<HTMLButtonElement>(null);
   const [preferences, setPreferences] = useState(readingPreferences), [appearanceOpen, setAppearanceOpen] = useState(false);
   const [active, setActive] = useState(''), [progress, setProgress] = useState(0);
@@ -46,6 +53,58 @@ export default function StudyReader({ title, content, sections, onClose }: { tit
     element.showModal(); document.body.style.overflow = 'hidden';
     return () => { removeGuidance?.(); element.close(); document.body.style.overflow = previous; };
   }, [content, subject, physiology, topicDesign]);
+  useEffect(() => {
+    const reader = dialog.current!;
+    const text = article.current!;
+    const byId = new Map([...text.querySelectorAll<HTMLElement>('[id]')].map(node => [node.id, node]));
+    const headings = sections.flatMap(section => {
+      const heading = byId.get(section.id);
+      return heading ? [heading] : [];
+    }).reverse();
+    let frame: number | undefined;
+
+    const update = () => {
+      frame = undefined;
+      const distance = reader.scrollHeight - reader.clientHeight;
+      const top = Math.max(0, Math.min(reader.scrollTop, distance));
+      setProgress(distance > 0 ? top / distance * 100 : 0);
+      if (top <= 1) {
+        setActive('');
+        return;
+      }
+      const line = readingLine(reader, masthead.current) + 2;
+      const atEnd = distance - top <= 1;
+      const current = headings.find(heading =>
+        heading.getClientRects().length > 0 &&
+        !heading.closest('details:not([open])') &&
+        (atEnd || heading.getBoundingClientRect().top <= line)
+      );
+      setActive(current?.id ?? '');
+    };
+    const schedule = () => {
+      if (frame === undefined) frame = requestAnimationFrame(update);
+    };
+    const resize = typeof ResizeObserver === 'undefined' ? undefined : new ResizeObserver(schedule);
+    resize?.observe(reader);
+    resize?.observe(text);
+    if (masthead.current) resize?.observe(masthead.current);
+    reader.addEventListener('scroll', schedule, { passive: true });
+    schedule();
+    return () => {
+      reader.removeEventListener('scroll', schedule);
+      resize?.disconnect();
+      if (frame !== undefined) cancelAnimationFrame(frame);
+    };
+  }, [content, sections]);
+  useEffect(() => {
+    const sidebar = index.current;
+    const link = sidebar?.querySelector('a[aria-current="location"]');
+    if (!preferences.showIndex || !sidebar || !link) return;
+    const rail = sidebar.getBoundingClientRect();
+    const item = link.getBoundingClientRect();
+    if (item.top < rail.top) sidebar.scrollTop += item.top - rail.top;
+    else if (item.bottom > rail.bottom) sidebar.scrollTop += item.bottom - rail.bottom;
+  }, [active, preferences.showIndex]);
   useEffect(() => saveReadingPreferences(preferences), [preferences]);
   useEffect(() => {
     if (!appearanceOpen) return;
@@ -54,23 +113,22 @@ export default function StudyReader({ title, content, sections, onClose }: { tit
     return () => document.removeEventListener('pointerdown', dismiss);
   }, [appearanceOpen]);
   const visit = (id: string) => {
+    const reader = dialog.current;
     const candidate = document.getElementById(id);
-    const target = candidate && dialog.current?.contains(candidate) ? candidate : undefined;
-    let parent = target?.parentElement;
+    if (!reader || !candidate || !reader.contains(candidate)) return;
+    let parent = candidate.parentElement;
     while (parent && parent !== article.current) { if (parent instanceof HTMLDetailsElement) parent.open = true; parent = parent.parentElement; }
-    target?.scrollIntoView({ block: 'start' });
-    if (target) { target.tabIndex = -1; target.focus({ preventScroll: true }); }
-    setActive(id);
+    const overview = id === headingId;
+    reader.scrollTop = overview ? 0 : reader.scrollTop + candidate.getBoundingClientRect().top - readingLine(reader, masthead.current);
+    candidate.tabIndex = -1;
+    candidate.focus({ preventScroll: true });
+    setActive(overview ? '' : id);
   };
-  const updateProgress = () => {
-    const element = dialog.current!;
-    setProgress(element.scrollHeight > element.clientHeight ? element.scrollTop / (element.scrollHeight - element.clientHeight) * 100 : 0);
-  };
-  return createPortal(<dialog ref={dialog} className="study-reader study-reader-dialog" data-theme={preferences.theme} data-subject={identity.key} style={{ '--reading-size': `${preferences.fontSize}px`, '--subject-accent': identity.accent, '--subject-accent-night': identity.accentNight } as CSSProperties} aria-label={title} onScroll={updateProgress} onCancel={event => {
+  return createPortal(<dialog ref={dialog} className="study-reader study-reader-dialog" data-theme={preferences.theme} data-subject={identity.key} style={{ '--reading-size': `${preferences.fontSize}px`, '--subject-accent': identity.accent, '--subject-accent-night': identity.accentNight } as CSSProperties} aria-label={title} onCancel={event => {
     event.preventDefault();
     if (appearanceOpen) { setAppearanceOpen(false); appearanceButton.current?.focus(); } else close();
   }}>
-    <header className="study-reader-masthead"><div className="study-reader-topbar">
+    <header ref={masthead} className="study-reader-masthead"><div className="study-reader-topbar">
       <div className="study-reader-brand"><span>CRIVO</span><small>Leitura</small></div>
       <div className="study-reader-tools">
         <button className="study-reader-back" type="button" aria-label="CRIVO · voltar ao material" onClick={close}><ArrowLeft aria-hidden="true" /><span>Voltar ao material</span></button>
@@ -85,9 +143,16 @@ export default function StudyReader({ title, content, sections, onClose }: { tit
       <p className="study-reader-eyebrow">Cor da página</p><div className="study-reader-swatches">{(['paper','sage','night'] as ReadingTheme[]).map(theme => <button type="button" key={theme} data-color={theme} aria-pressed={preferences.theme === theme} onClick={() => setPreferences(value => ({ ...value, theme }))}>{({ paper: 'Marfim', sage: 'Sálvia', night: 'Noturno' })[theme]}</button>)}</div>
     </div>}
     <div className={`study-reader-layout${preferences.showIndex ? '' : ' is-full-width'}`}>
-      <aside className="study-reader-index" id={indexId} hidden={!preferences.showIndex}>
+      <aside ref={index} className="study-reader-index" id={indexId} hidden={!preferences.showIndex}>
         <div className="study-reader-index-heading"><span className="study-reader-eyebrow">Neste caderno</span><BookOpen aria-hidden="true" /></div>
-        <nav aria-label="Seções da leitura"><a className={!active ? 'is-active' : ''} href={`#${headingId}`} onClick={event => { event.preventDefault(); visit(headingId); setActive(''); }}><span aria-hidden="true">01</span>Visão geral</a>{sections.map((section,index) => <a className={active === section.id ? 'is-active' : ''} key={section.id} href={`#${section.id}`} onClick={event => { event.preventDefault(); visit(section.id); }}><span aria-hidden="true">{String(index+2).padStart(2,'0')}</span>{section.label}</a>)}</nav>
+        <nav aria-label="Seções da leitura">
+          <a className={!active ? 'is-active' : undefined} aria-current={!active ? 'location' : undefined} href={`#${headingId}`} onClick={event => { event.preventDefault(); visit(headingId); }}>
+            <span aria-hidden="true">01</span>Visão geral
+          </a>
+          {sections.map((section, position) => <a className={active === section.id ? 'is-active' : undefined} aria-current={active === section.id ? 'location' : undefined} key={section.id} href={`#${section.id}`} onClick={event => { event.preventDefault(); visit(section.id); }}>
+            <span aria-hidden="true">{String(position + 2).padStart(2, '0')}</span>{section.label}
+          </a>)}
+        </nav>
         <p className="study-reader-index-note">{identity.note[0]}<br />{identity.note[1]}</p>
       </aside>
       <main className="study-reader-main" data-guided={preferences.showGuidance}>
