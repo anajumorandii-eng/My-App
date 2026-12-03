@@ -677,12 +677,11 @@ da letra e cor da página no botão **Aa** (Marfim, Sálvia ou Noturno) e
 **Imprimir / salvar PDF**. Suas escolhas ficam guardadas no aparelho.
 
 A capa muda conforme a matéria: cada uma tem sua cor de destaque, uma
-ilustração editorial em gravura e aquarela, uma frase de abertura e três
-palavras que resumem o que aquela leitura pede. Em Física, por exemplo,
+frase de abertura e três palavras que resumem o que aquela leitura pede. Em Física, por exemplo,
 *Observar · Modelar · Prever*; em Redação, *Recorte · Argumento · Proposta*.
 Quando o material já tem uma capa ilustrada preparada, ela tem prioridade.
-O manual e outros materiais sem matéria mantêm a capa neutra do
-caderno.
+Os recortes com arte editorial usam a ilustração do assunto. Na ausência de
+uma arte correspondente, a capa usa o caderno neutro.
 
 **Leitura guiada** traz perguntas próprias da matéria na abertura, durante o
 capítulo e na retomada final. Você pode desativá-las logo abaixo da capa. O
@@ -690,6 +689,10 @@ leitor lembra essa escolha no aparelho, e as perguntas ficam fora do PDF.
 A matéria também aparece no acabamento das seções, nos trechos destacados
 e nos quadros ilustrados da leitura guiada. Esse acabamento é próprio
 da versão na tela.
+
+O **Percurso deste capítulo** leva a seções que já fazem parte do material.
+Os recortes com um mapa de leitura próprio também mostram as relações
+centrais do assunto logo abaixo da capa.
 
 ---
 

@@ -197,3 +197,35 @@
     display: inline;
   }
 }
+
+@media screen {
+  .study-reader-content[data-reading-editorial]:not([data-reading-art]) .study-reader-prompt {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .study-reader-content[data-reading-editorial]:not([data-reading-art]) .study-reader-prompt::after {
+    content: none;
+  }
+}
+.study-reader-checkpoints a {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--ink);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  overflow-wrap: anywhere;
+}
+.study-reader-checkpoints li::marker {
+  content: '';
+}
+.study-reader-checkpoints-compact {
+  border: 0;
+  border-block-end: 1px solid var(--line);
+  background: transparent;
+  padding-inline: 0;
+  padding-block: 8px 12px;
+}
+.study-reader-checkpoints-compact h2 {
+  font: 600 16px/1.5 system-ui, sans-serif;
+  margin-block-end: 4px;
+}

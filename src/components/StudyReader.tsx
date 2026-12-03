@@ -6,26 +6,10 @@ import { readPrintCoverContext, preparedCoverIllustration } from '../lib/printCo
 import { readingPreferences, saveReadingPreferences, type ReadingTheme } from '../lib/readingPreferences';
 import { addReadingGuidance } from '../lib/readingGuidance';
 import { isBotanicalReading, physiologyEditorial, readingPhysiology } from '../lib/readingPhysiology';
-import { readingIdentity, type ReadingSubjectKey } from '../lib/readingIdentity';
+import { readingIdentity } from '../lib/readingIdentity';
+import { readingTopicEditorial, type ReadingEditorial } from '../lib/readingTopicEditorial';
 import './studyReader.css';
 import './studyReaderEditorial.css';
-
-const editorialCovers: Record<ReadingSubjectKey, string> = {
-  matematica: '/reading/editorial/matematica.webp',
-  fisica: '/reading/editorial/fisica.webp',
-  quimica: '/reading/editorial/quimica.webp',
-  biologia: '/reading/editorial/biologia.webp',
-  historia: '/reading/editorial/historia.webp',
-  geografia: '/reading/editorial/geografia.webp',
-  filosofia: '/reading/editorial/filosofia.webp',
-  sociologia: '/reading/editorial/sociologia.webp',
-  literatura: '/reading/literature.png',
-  redacao: '/reading/editorial/redacao.webp',
-  portugues: '/reading/editorial/portugues.webp',
-  leitura: '/reading/editorial/leitura.webp',
-  ingles: '/reading/editorial/ingles.webp',
-  atualidades: '/reading/editorial/atualidades.webp',
-};
 
 export default function StudyReader({ title, content, sections, onClose }: { title: string; content: HTMLElement; sections: ReadingSection[]; onClose: () => void }) {
   const dialog = useRef<HTMLDialogElement>(null), article = useRef<HTMLDivElement>(null);
@@ -42,20 +26,26 @@ export default function StudyReader({ title, content, sections, onClose }: { tit
   const identity = readingIdentity(context.subject || (isLiterature ? 'Literatura' : undefined));
   const subject = identity.key;
   const physiology = subject === 'biologia' ? readingPhysiology(context) : undefined;
-  const physiologyDesign = physiology ? physiologyEditorial[physiology] : undefined;
+  const topicDesign = subject === 'geral' ? undefined : readingTopicEditorial(subject, specific || context.topic || title);
+  const design: ReadingEditorial | undefined = physiology ? physiologyEditorial[physiology] : topicDesign;
+  const outline = sections.filter(section => section.outline);
+  const staged = outline.filter(section => section.stage);
+  const chapters = staged.length ? staged : outline;
+  const checkpoints = chapters.length > 3
+    ? [chapters[0], chapters[Math.floor(chapters.length / 2)], chapters[chapters.length - 1]]
+    : chapters;
   const prepared = preparedCoverIllustration(contextRoot);
-  const subjectArt = subject === 'geral' ? undefined : editorialCovers[subject];
-  const editorial = physiologyDesign?.art ?? (subject === 'biologia' && !isBotanicalReading(context) ? '/reading/notebook.png' : subjectArt);
-  const usesEditorialCover = !prepared && Boolean(editorial);
+  const editorial = design?.art ?? (subject === 'biologia' && isBotanicalReading(context) ? '/reading/editorial/biologia.webp' : undefined);
+  const usesEditorialCover = !prepared && subject !== 'geral';
   const art = prepared || editorial || '/reading/notebook.png';
   const close = () => { dialog.current?.close(); onClose(); };
   useEffect(() => {
-    const removeGuidance = subject === 'geral' ? undefined : addReadingGuidance(content, subject, physiology);
+    const removeGuidance = subject === 'geral' ? undefined : addReadingGuidance(content, subject, physiology, topicDesign?.prompt);
     article.current?.replaceChildren(content);
     const element = dialog.current!, previous = document.body.style.overflow;
     element.showModal(); document.body.style.overflow = 'hidden';
     return () => { removeGuidance?.(); element.close(); document.body.style.overflow = previous; };
-  }, [content, subject, physiology]);
+  }, [content, subject, physiology, topicDesign]);
   useEffect(() => saveReadingPreferences(preferences), [preferences]);
   useEffect(() => {
     if (!appearanceOpen) return;
@@ -103,24 +93,30 @@ export default function StudyReader({ title, content, sections, onClose }: { tit
       <main className="study-reader-main" data-guided={preferences.showGuidance}>
         <header className={`study-reader-hero${usesEditorialCover ? ' study-reader-hero-editorial' : ''}`} id={headingId} tabIndex={-1}>
           <div className="study-reader-meta"><span>{kind}</span>{context.subject && <small>{context.subject}</small>}{context.board && <small>{context.board}</small>}</div>
-          <h1>{physiologyDesign ? <>
-            <span className="study-reader-screen-title">{physiologyDesign.title}</span>
+          <h1>{design?.title ? <>
+            <span className="study-reader-screen-title">{design.title}</span>
             <span className="study-reader-print-title">{displayTitle}</span>
           </> : displayTitle}</h1>
-          <p className="study-reader-deck">{physiologyDesign?.deck ?? (isLiterature && /contempor[aâ]nea/i.test(displayTitle) ? 'Vozes, memória e formas de narrar.' : context.purpose && context.purpose.toLocaleLowerCase('pt-BR') !== kind.toLocaleLowerCase('pt-BR') ? context.purpose : identity.deck)}</p>
+          <p className="study-reader-deck">{design?.deck ?? (isLiterature && /contempor[aâ]nea/i.test(displayTitle) ? 'Vozes, memória e formas de narrar.' : context.purpose && context.purpose.toLocaleLowerCase('pt-BR') !== kind.toLocaleLowerCase('pt-BR') ? context.purpose : identity.deck)}</p>
           <img className="study-reader-hero-art" src={art} alt="" aria-hidden="true" decoding="async" />
           <div className="study-reader-hero-bottom"><span><BookOpen aria-hidden="true" />Caderno de leitura · Crivo</span><em>{identity.verbs.join(' · ')}</em></div>
         </header>
-        {physiologyDesign && <section className="study-reader-mechanism">
-          {specific && <p className="study-reader-mechanism-scope">{specific}</p>}
-          <h2>{physiologyDesign.mapTitle}</h2>
+        {design && <section className="study-reader-mechanism">
+          {design.title && specific && <p className="study-reader-mechanism-scope">{specific}</p>}
+          <h2>{design.mapTitle}</h2>
           <ol>
-            {physiologyDesign.steps.map(([name, detail]) => <li key={name}>
+            {design.steps.map(([name, detail]) => <li key={name}>
               <strong>{name}</strong>
               <span>{detail}</span>
             </li>)}
           </ol>
         </section>}
+        {subject !== 'geral' && checkpoints.length > 0 && <nav className={`study-reader-mechanism study-reader-checkpoints${design ? ' study-reader-checkpoints-compact' : ''}`} aria-label="Percurso deste capítulo">
+          <h2>Percurso deste capítulo</h2>
+          <ol>{checkpoints.map(section => <li key={section.id}>
+            <a href={`#${section.id}`} onClick={event => { event.preventDefault(); visit(section.id); }}>{section.label}</a>
+          </li>)}</ol>
+        </nav>}
         {subject !== 'geral' && <div className="study-reader-guidance-controls">
           <button type="button" aria-pressed={preferences.showGuidance} onClick={() => setPreferences(value => ({ ...value, showGuidance: !value.showGuidance }))}>
             Leitura guiada <span aria-hidden="true">{preferences.showGuidance ? 'Ligada' : 'Desligada'}</span>
@@ -129,7 +125,8 @@ export default function StudyReader({ title, content, sections, onClose }: { tit
         <div
           ref={article}
           className="study-reader-content"
-          data-reading-editorial={editorial ? '' : undefined}
+          data-reading-editorial={subject === 'geral' ? undefined : ''}
+          data-reading-art={editorial ? '' : undefined}
           style={editorial ? { '--reading-art': `url("${editorial}")` } as CSSProperties : undefined}
         />
         <footer><span>CRIVO</span><span>Leitura de consulta · respostas e progresso ficam no material.</span></footer>

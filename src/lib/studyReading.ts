@@ -1,7 +1,7 @@
 import { readPrintCoverContext } from './printCoverContext';
 import type { InteractiveSummary } from '../types/summary';
 
-export interface ReadingSection { id: string; label: string; }
+export interface ReadingSection { id: string; label: string; outline?: boolean; stage?: boolean; }
 
 /** Copia a leitura já renderizada, preservando o material e o estado de estudo originais. */
 export function prepareStudyReading(source: HTMLElement, prefix: string) {
@@ -54,7 +54,14 @@ export function prepareStudyReading(source: HTMLElement, prefix: string) {
   content.querySelectorAll('h1,h2,h3,h4,h5,h6').forEach((heading, index) => {
     if (heading.closest('[data-review-answer-key]') || !heading.textContent?.trim()) return;
     heading.id ||= `${prefix}-section-${index}`;
-    sections.push({ id: heading.id, label: heading.textContent.trim() });
+    const section: ReadingSection = { id: heading.id, label: heading.textContent.trim() };
+    if (heading.matches('h1, h2, h3') &&
+      !heading.matches('[data-reader-annex]') &&
+      !heading.closest('details, figure, blockquote, [hidden], [aria-hidden="true"]')) {
+      section.outline = true;
+      if (heading.hasAttribute('data-reader-stage')) section.stage = true;
+    }
+    sections.push(section);
   });
   return { content, sections };
 }

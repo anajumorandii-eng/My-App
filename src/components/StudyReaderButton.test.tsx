@@ -126,7 +126,7 @@ it('mantém destaque, frase, verbos e nota do índice com a nova capa', async ()
   // Antes, toda leitura abria com o mesmo caderno, "Seu caderno de leitura." e
   // "Recordar · Conectar · Aplicar"; só Literatura trocava a imagem.
   const content = document.createElement('article');
-  Object.assign(content.dataset, { printSubject: 'Química', printTopic: 'Termoquímica' });
+  Object.assign(content.dataset, { printSubject: 'Química', printTopic: 'Estrutura atômica' });
   content.innerHTML = '<h2>Entalpia</h2><p>Texto.</p>';
   render(<StudyReaderButton title="Química" getContent={() => content} />);
   fireEvent.click(screen.getByRole('button', { name: 'Leitura Crivo' }));
@@ -141,7 +141,7 @@ it('mantém destaque, frase, verbos e nota do índice com a nova capa', async ()
 it('Literatura e a leitura sem matéria mantêm as artes aprovadas', async () => {
   for (const [subject, image, verbs] of [['Literatura', '/reading/literature.png', 'Contexto · Forma · Sentido'], ['', '/reading/notebook.png', 'Recordar · Conectar · Aplicar']]) {
     const content = document.createElement('article');
-    if (subject) content.dataset.printSubject = subject;
+    if (subject) Object.assign(content.dataset, { printSubject: subject, printTopic: 'A Arte e suas Linguagens' });
     content.innerHTML = '<h2>Seção</h2><p>Texto.</p>';
     const view = render(<StudyReaderButton title="Manual do CRIVO" getContent={() => content} />);
     fireEvent.click(screen.getByRole('button', { name: 'Leitura Crivo' }));
@@ -155,32 +155,34 @@ it('Literatura e a leitura sem matéria mantêm as artes aprovadas', async () =>
 });
 
 it.each([
-  ['Matemática', 'matematica'],
-  ['Física', 'fisica'],
-  ['Química', 'quimica'],
-  ['Biologia', 'biologia'],
-  ['História', 'historia'],
-  ['Geografia', 'geografia'],
-  ['Filosofia', 'filosofia'],
-  ['Sociologia', 'sociologia'],
-  ['Redação', 'redacao'],
-  ['Gramática', 'portugues'],
-  ['Entendimento de Texto', 'leitura'],
-  ['Língua Inglesa', 'ingles'],
-  ['Atualidades', 'atualidades'],
-])('abre a capa editorial para %s', async (subject, key) => {
+  ['Matemática', 'Função Constante e Função Afim', 'matematica'],
+  ['Física', 'Calor, temperatura e mudanças de estado', 'termologia'],
+  ['Química', 'Termoquímica I', 'termoquimica'],
+  ['Biologia', 'Morfofisiologia Vegetal: Caules e Folhas', 'biologia'],
+  ['História', 'Revolução Industrial', 'revolucao-industrial'],
+  ['Geografia', 'Coordenadas Geográficas', 'coordenadas'],
+  ['Filosofia', 'O Nascimento da Filosofia: do Mito ao Logos', 'filosofia'],
+  ['Sociologia', 'O Contexto Histórico do Surgimento da Sociologia', 'sociologia'],
+  ['Literatura', 'A Arte e suas Linguagens', 'literature'],
+  ['Redação', 'A Dissertação no Vestibular: Mitos e Verdades', 'redacao'],
+  ['Gramática', 'Língua: um Sistema Complexo', 'portugues'],
+  ['Entendimento de Texto', 'Fatores de Textualidade', 'leitura'],
+  ['Língua Inglesa', 'Text Comprehension: Taxonomy and Terminology', 'ingles'],
+  ['Atualidades', 'COP30 em Belém: avanços, limites e leitura de prova', 'cop30'],
+])('abre a arte e o mapa de %s no recorte %s', async (subject, topic, asset) => {
   const content = document.createElement('article');
-  content.dataset.printSubject = subject;
-  if (key === 'biologia') content.dataset.printTopic = 'Morfofisiologia Vegetal';
+  Object.assign(content.dataset, { printSubject: subject, printSubtopic: topic });
+  const art = asset === 'literature' ? '/reading/literature.png' : `/reading/editorial/${asset}.webp`;
   content.innerHTML = '<h2>Seção do material</h2>';
   render(<StudyReaderButton title="Resumo" getContent={() => content} />);
   fireEvent.click(screen.getByRole('button', { name: 'Leitura Crivo' }));
   const dialog = await screen.findByRole('dialog');
   const cover = dialog.querySelector('.study-reader-hero-editorial');
-  expect(cover?.querySelector('img')).toHaveAttribute('src', `/reading/editorial/${key}.webp`);
+  expect(cover?.querySelector('img')).toHaveAttribute('src', art);
   expect(cover?.querySelector('img')).toHaveAttribute('alt', '');
   const body = dialog.querySelector<HTMLElement>('.study-reader-content[data-reading-editorial]');
-  expect(body?.style.getPropertyValue('--reading-art')).toBe(`url("/reading/editorial/${key}.webp")`);
+  expect(body?.style.getPropertyValue('--reading-art')).toBe(`url("${art}")`);
+  expect(dialog.querySelectorAll(".study-reader-mechanism:not(nav) li")).toHaveLength(3);
   expect(within(dialog).getByRole('heading', { name: 'Seção do material' })).toBeVisible();
 });
 
@@ -245,9 +247,24 @@ it.each([
   expect(within(dialog).getAllByRole('note').map(note => note.querySelector('strong')?.textContent).slice(0, 2))
     .toEqual([opening, middle]);
   expect(dialog.querySelector('.study-reader-hero-art')).toHaveAttribute('src', image);
-  expect(dialog.querySelector<HTMLElement>('.study-reader-content')?.style.getPropertyValue('--reading-art')).toBe(`url("${image}")`);
-  const map = dialog.querySelector('.study-reader-mechanism');
+  expect(dialog.querySelector<HTMLElement>('.study-reader-content')?.style.getPropertyValue('--reading-art')).toBe(image === "/reading/notebook.png" ? "" : `url("${image}")`);
+  const map = dialog.querySelector('.study-reader-mechanism:not(nav)');
   expect(map?.querySelector('h2')?.textContent ?? null).toBe(mapTitle);
   if (map) expect(map.querySelectorAll('li')).toHaveLength(3);
   expect(content.querySelector('aside')).toBeNull();
+});
+
+it('usa as seções reais de um recorte sem arte cadastrada, sem aplicar a imagem de outro capítulo', async () => {
+  const content = document.createElement('article');
+  Object.assign(content.dataset, { printSubject: 'Física', printTopic: 'Calor, temperatura e mudanças de estado', printSubtopic: 'Cinemática' });
+  content.innerHTML = '<h2>Velocidade</h2><p>Texto.</p><h2>Aceleração</h2><p>Exemplo.</p><h2 data-reader-annex>Fontes</h2>';
+  render(<StudyReaderButton title="Cinemática" getContent={() => content} />);
+  fireEvent.click(screen.getByRole('button', { name: 'Leitura Crivo' }));
+  const dialog = await screen.findByRole('dialog');
+  expect(dialog.querySelector('.study-reader-hero-art')).toHaveAttribute('src', '/reading/notebook.png');
+  expect(dialog.querySelector('.study-reader-content')).not.toHaveAttribute('data-reading-art');
+  const route = within(dialog).getByRole('navigation', { name: 'Percurso deste capítulo' });
+  expect(within(route).getAllByRole('link').map(link => link.textContent)).toEqual(['Velocidade', 'Aceleração']);
+  fireEvent.click(within(route).getByRole('link', { name: 'Aceleração' }));
+  expect(within(dialog).getByRole('heading', { name: 'Aceleração' })).toHaveFocus();
 });
