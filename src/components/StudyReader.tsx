@@ -5,6 +5,7 @@ import type { ReadingSection } from '../lib/studyReading';
 import { readPrintCoverContext, preparedCoverIllustration } from '../lib/printCoverContext';
 import { readingPreferences, saveReadingPreferences, type ReadingTheme } from '../lib/readingPreferences';
 import { addReadingGuidance } from '../lib/readingGuidance';
+import { isBotanicalReading, physiologyEditorial, readingPhysiology } from '../lib/readingPhysiology';
 import { readingIdentity, type ReadingSubjectKey } from '../lib/readingIdentity';
 import './studyReader.css';
 import './studyReaderEditorial.css';
@@ -40,18 +41,21 @@ export default function StudyReader({ title, content, sections, onClose }: { tit
   const isLiterature = /literatura/i.test(context.subject || title);
   const identity = readingIdentity(context.subject || (isLiterature ? 'Literatura' : undefined));
   const subject = identity.key;
+  const physiology = subject === 'biologia' ? readingPhysiology(context) : undefined;
+  const physiologyDesign = physiology ? physiologyEditorial[physiology] : undefined;
   const prepared = preparedCoverIllustration(contextRoot);
-  const editorial = identity.key === 'geral' ? undefined : editorialCovers[identity.key];
+  const subjectArt = subject === 'geral' ? undefined : editorialCovers[subject];
+  const editorial = physiologyDesign?.art ?? (subject === 'biologia' && !isBotanicalReading(context) ? '/reading/notebook.png' : subjectArt);
   const usesEditorialCover = !prepared && Boolean(editorial);
   const art = prepared || editorial || '/reading/notebook.png';
   const close = () => { dialog.current?.close(); onClose(); };
   useEffect(() => {
-    const removeGuidance = subject === 'geral' ? undefined : addReadingGuidance(content, subject);
+    const removeGuidance = subject === 'geral' ? undefined : addReadingGuidance(content, subject, physiology);
     article.current?.replaceChildren(content);
     const element = dialog.current!, previous = document.body.style.overflow;
     element.showModal(); document.body.style.overflow = 'hidden';
     return () => { removeGuidance?.(); element.close(); document.body.style.overflow = previous; };
-  }, [content, subject]);
+  }, [content, subject, physiology]);
   useEffect(() => saveReadingPreferences(preferences), [preferences]);
   useEffect(() => {
     if (!appearanceOpen) return;
@@ -99,10 +103,24 @@ export default function StudyReader({ title, content, sections, onClose }: { tit
       <main className="study-reader-main" data-guided={preferences.showGuidance}>
         <header className={`study-reader-hero${usesEditorialCover ? ' study-reader-hero-editorial' : ''}`} id={headingId} tabIndex={-1}>
           <div className="study-reader-meta"><span>{kind}</span>{context.subject && <small>{context.subject}</small>}{context.board && <small>{context.board}</small>}</div>
-          <h1>{displayTitle}</h1><p className="study-reader-deck">{isLiterature && /contempor[aâ]nea/i.test(displayTitle) ? 'Vozes, memória e formas de narrar.' : context.purpose && context.purpose.toLocaleLowerCase('pt-BR') !== kind.toLocaleLowerCase('pt-BR') ? context.purpose : identity.deck}</p>
+          <h1>{physiologyDesign ? <>
+            <span className="study-reader-screen-title">{physiologyDesign.title}</span>
+            <span className="study-reader-print-title">{displayTitle}</span>
+          </> : displayTitle}</h1>
+          <p className="study-reader-deck">{physiologyDesign?.deck ?? (isLiterature && /contempor[aâ]nea/i.test(displayTitle) ? 'Vozes, memória e formas de narrar.' : context.purpose && context.purpose.toLocaleLowerCase('pt-BR') !== kind.toLocaleLowerCase('pt-BR') ? context.purpose : identity.deck)}</p>
           <img className="study-reader-hero-art" src={art} alt="" aria-hidden="true" decoding="async" />
           <div className="study-reader-hero-bottom"><span><BookOpen aria-hidden="true" />Caderno de leitura · Crivo</span><em>{identity.verbs.join(' · ')}</em></div>
         </header>
+        {physiologyDesign && <section className="study-reader-mechanism">
+          {specific && <p className="study-reader-mechanism-scope">{specific}</p>}
+          <h2>{physiologyDesign.mapTitle}</h2>
+          <ol>
+            {physiologyDesign.steps.map(([name, detail]) => <li key={name}>
+              <strong>{name}</strong>
+              <span>{detail}</span>
+            </li>)}
+          </ol>
+        </section>}
         {subject !== 'geral' && <div className="study-reader-guidance-controls">
           <button type="button" aria-pressed={preferences.showGuidance} onClick={() => setPreferences(value => ({ ...value, showGuidance: !value.showGuidance }))}>
             Leitura guiada <span aria-hidden="true">{preferences.showGuidance ? 'Ligada' : 'Desligada'}</span>
