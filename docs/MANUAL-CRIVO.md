@@ -693,6 +693,7 @@ da versão na tela.
 O **Percurso deste capítulo** leva a seções que já fazem parte do material.
 Os recortes com um mapa de leitura próprio também mostram as relações
 centrais do assunto logo abaixo da capa.
+O índice de núcleos acompanha a rolagem e destaca a seção atual.
 
 ---
 

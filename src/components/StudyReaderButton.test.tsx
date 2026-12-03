@@ -1,12 +1,12 @@
 import { afterEach, beforeAll, beforeEach, expect, it, vi } from 'vitest';
-import { cleanup, fireEvent, render, screen, within } from '@testing-library/react';
+import { cleanup, fireEvent, render, screen, waitFor, within } from '@testing-library/react';
 import { StudyReaderButton } from './StudyReaderButton';
 import { prepareStudyReading, summaryReadingContent } from '../lib/studyReading';
 import type { InteractiveSummary } from '../types/summary';
 import { coverContextKey, readPrintCoverContext } from '../lib/printCoverContext';
 
 const descriptors = [
-  [HTMLDialogElement.prototype, 'showModal'], [HTMLDialogElement.prototype, 'close'], [Element.prototype, 'scrollIntoView'],
+  [HTMLDialogElement.prototype, 'showModal'], [HTMLDialogElement.prototype, 'close'],
 ].map(([object, name]) => ({ object: object as object, name: name as string, descriptor: Object.getOwnPropertyDescriptor(object, name as string) }));
 beforeAll(async () => {
   // O limite das consultas mede a abertura do diálogo, não a transformação do módulo pelo Vitest.
@@ -16,7 +16,6 @@ beforeEach(() => {
   localStorage.setItem('crivo_reading_appearance_v1', JSON.stringify({theme:'paper',fontSize:20,showIndex:true}));
   Object.defineProperty(HTMLDialogElement.prototype, 'showModal', { configurable: true, value: vi.fn(function (this: HTMLDialogElement) { this.setAttribute('open', ''); }) });
   Object.defineProperty(HTMLDialogElement.prototype, 'close', { configurable: true, value: vi.fn(function (this: HTMLDialogElement) { this.removeAttribute('open'); }) });
-  Object.defineProperty(Element.prototype, 'scrollIntoView', { configurable: true, value: vi.fn() });
 });
 afterEach(() => {
   cleanup(); vi.restoreAllMocks(); document.body.style.overflow = ''; localStorage.removeItem('crivo_reading_appearance_v1');
@@ -60,11 +59,41 @@ it('abre o guia com índice e fecha pelo botão ou Escape, devolvendo o foco ao 
   const dialog = await screen.findByRole('dialog', { name: 'Minha revisão' });
   expect(within(dialog).getByRole('navigation', { name: 'Seções da leitura' })).toBeInTheDocument();
   fireEvent.click(within(dialog).getByRole('link', { name: 'Conceito central' }));
-  expect(Element.prototype.scrollIntoView).toHaveBeenCalled();
+  expect(within(dialog).getByRole('heading', { name: 'Conceito central' })).toHaveFocus();
   fireEvent.click(within(dialog).getByRole('button', { name: 'CRIVO · voltar ao material' }));
   expect(screen.queryByRole('dialog')).not.toBeInTheDocument(); expect(open).toHaveFocus();
   fireEvent.click(open); const second = await screen.findByRole('dialog'); fireEvent(second, new Event('cancel', { bubbles: true, cancelable: true }));
   expect(screen.queryByRole('dialog')).not.toBeInTheDocument(); expect(document.body.style.overflow).toBe('');
+});
+
+it('acompanha a rolagem para frente e para trás sem mover o foco', async () => {
+  const content = document.createElement('article');
+  content.innerHTML = '<h2>Primeira seção</h2><p>Texto</p><h2>Segunda seção</h2><p>Texto</p><h2>Última seção</h2>';
+  render(<StudyReaderButton title="Minha revisão" getContent={() => content} />);
+  fireEvent.click(screen.getByRole('button', { name: 'Leitura Crivo' }));
+  const reader = await screen.findByRole('dialog');
+  const nav = within(reader).getByRole('navigation', { name: 'Seções da leitura' });
+  const button = within(reader).getByRole('button', { name: 'CRIVO · voltar ao material' });
+  button.focus();
+  Object.defineProperties(reader, { scrollHeight: { value: 2400 }, clientHeight: { value: 600 } });
+  vi.spyOn(reader.querySelector('header')!, 'getBoundingClientRect').mockReturnValue(new DOMRect(0, 0, 800, 90));
+  ['Primeira seção', 'Segunda seção', 'Última seção'].forEach((label, position) => {
+    const heading = within(reader).getByRole('heading', { name: label });
+    const rect = () => new DOMRect(0, [350, 950, 2050][position] - reader.scrollTop, 600, 32);
+    vi.spyOn(heading, 'getBoundingClientRect').mockImplementation(rect);
+    vi.spyOn(heading, 'getClientRects').mockImplementation(() => [rect()] as unknown as DOMRectList);
+  });
+  const scrollTo = async (top: number, current: string) => {
+    reader.scrollTop = top;
+    fireEvent.scroll(reader);
+    await waitFor(() => expect(within(nav).getByRole('link', { current: 'location' })).toHaveTextContent(current));
+    expect(button).toHaveFocus();
+  };
+  await scrollTo(410, 'Primeira seção');
+  await scrollTo(940, 'Segunda seção');
+  await scrollTo(1800, 'Última seção');
+  await scrollTo(410, 'Primeira seção');
+  await scrollTo(0, 'Visão geral');
 });
 
 it('espera a formatação do texto antes de congelar a cópia para leitura', async () => {
