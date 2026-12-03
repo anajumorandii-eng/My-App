@@ -141,3 +141,59 @@
     grid-column: 1 / -1;
   }
 }
+
+.study-reader-mechanism {
+  margin-block: 24px 16px;
+  padding: clamp(16px, 3vw, 32px);
+  border: 1px solid var(--line);
+  border-block-start: 3px solid var(--wine);
+  background: color-mix(in srgb, var(--paper) 92%, var(--wine));
+}
+.study-reader-print-title {
+  display: none;
+}
+.study-reader-mechanism-scope {
+  margin: 0 0 8px;
+  color: var(--muted);
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+.study-reader-mechanism h2 {
+  margin: 0 0 16px;
+  font: 600 32px/1.1 'Crivo Reading', Georgia, serif;
+}
+.study-reader-mechanism ol {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  list-style-type: decimal;
+  list-style-position: inside;
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+}
+.study-reader-mechanism li {
+  border-inline-start: 1px solid var(--wine);
+  padding-inline-start: 12px;
+  color: var(--wine);
+  font: 600 15px/1.5 system-ui, sans-serif;
+}
+.study-reader-mechanism li span {
+  display: block;
+  margin-block-start: 4px;
+  color: var(--ink);
+  font: var(--reading-size)/1.5 Georgia, serif;
+}
+@media (max-width: 650px) {
+  .study-reader-mechanism ol {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media print {
+  .study-reader-mechanism,
+  .study-reader-screen-title {
+    display: none !important;
+  }
+  .study-reader-print-title {
+    display: inline;
+  }
+}

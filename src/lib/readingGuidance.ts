@@ -1,5 +1,5 @@
 import type { ReadingSubjectKey } from './readingIdentity';
-import { readPrintCoverContext } from './printCoverContext';
+import type { ReadingPhysiology } from './readingPhysiology';
 
 type Prompt = readonly [label: string, question: string];
 type ReadingPath = readonly [opening: Prompt, during: Prompt, closing: Prompt];
@@ -95,22 +95,6 @@ const physiologyPaths = {
   ],
 } satisfies Record<string, ReadingPath>;
 
-function physiologyPath(content: HTMLElement): ReadingPath | undefined {
-  const contextRoot = content.hasAttribute('data-print-subject')
-    ? content
-    : content.querySelector<HTMLElement>('[data-print-subject]') ?? content;
-  const { topic, subtopic } = readPrintCoverContext(contextRoot);
-  const scope = [topic, subtopic].filter(Boolean).join(' ')
-    .normalize('NFD').replace(/\p{Diacritic}/gu, '').toLowerCase();
-  const integrated = /\bcirculacao e respiracao\b/.test(scope);
-  const circulation = /\b(coracao e vasos sanguineos|circulacao sanguinea|fisiologia cardiovascular|sistema cardiovascular)\b/.test(scope);
-  const respiration = /\b(fisiologia da respiracao|respiracao pulmonar|sistema respiratorio)\b/.test(scope);
-  if (integrated || (circulation && respiration)) return physiologyPaths.combined;
-  if (circulation) return physiologyPaths.circulation;
-  if (respiration) return physiologyPaths.respiration;
-  return undefined;
-}
-
 function createPrompt([label, question]: Prompt) {
   const note = document.createElement('aside');
   note.className = 'study-reader-prompt';
@@ -124,8 +108,8 @@ function createPrompt([label, question]: Prompt) {
 }
 
 /** Adds optional prompts to the reader's isolated copy, at stable points in the existing material. */
-export function addReadingGuidance(content: HTMLElement, subject: ReadingSubjectKey) {
-  const contextual = subject === 'biologia' ? physiologyPath(content) : undefined;
+export function addReadingGuidance(content: HTMLElement, subject: ReadingSubjectKey, physiology?: ReadingPhysiology) {
+  const contextual = physiology ? physiologyPaths[physiology] : undefined;
   const [opening, during, closing] = (contextual ?? paths[subject]).map(createPrompt);
   const stages = [...content.querySelectorAll<HTMLElement>('[data-reader-stage]')];
   const headings = stages.length ? stages : [...content.querySelectorAll('h1,h2,h3')].filter(heading =>

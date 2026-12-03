@@ -171,6 +171,7 @@ it.each([
 ])('abre a capa editorial para %s', async (subject, key) => {
   const content = document.createElement('article');
   content.dataset.printSubject = subject;
+  if (key === 'biologia') content.dataset.printTopic = 'Morfofisiologia Vegetal';
   content.innerHTML = '<h2>Seção do material</h2>';
   render(<StudyReaderButton title="Resumo" getContent={() => content} />);
   fireEvent.click(screen.getByRole('button', { name: 'Leitura Crivo' }));
@@ -224,12 +225,12 @@ it('distribui as orientações pelo capítulo e lembra a escolha sem mudar o mat
 });
 
 it.each([
-  ['Fisiologia Animal e Humana: Coração e Vasos Sanguíneos + Fisiologia da Respiração', 'Siga o oxigênio', 'Encontre a etapa que limita'],
-  ['Coração e Vasos Sanguíneos', 'Reconstrua o trajeto do sangue', 'Compare pressão e fluxo'],
-  ['Fisiologia da Respiração', 'Separe as etapas da respiração', 'Explique a troca gasosa'],
-  ['Fisiologia da Excreção', 'Relacione estrutura e função', 'Siga o mecanismo'],
-  ['Circulação de seiva', 'Relacione estrutura e função', 'Siga o mecanismo'],
-])('escolhe as orientações do recorte %s no leitor de revisões', async (subtopic, opening, middle) => {
+  ['Fisiologia Animal e Humana: Coração e Vasos Sanguíneos + Fisiologia da Respiração', 'Siga o oxigênio', 'Encontre a etapa que limita', '/reading/editorial/fisiologia-cardiopulmonar.webp', 'O caminho do oxigênio'],
+  ['Coração e Vasos Sanguíneos', 'Reconstrua o trajeto do sangue', 'Compare pressão e fluxo', '/reading/editorial/fisiologia-circulacao.webp', 'Os trajetos do sangue'],
+  ['Fisiologia da Respiração', 'Separe as etapas da respiração', 'Explique a troca gasosa', '/reading/editorial/fisiologia-respiracao.webp', 'Do ar ao sangue'],
+  ['Fisiologia da Excreção', 'Relacione estrutura e função', 'Siga o mecanismo', '/reading/notebook.png', null],
+  ['Circulação de seiva', 'Relacione estrutura e função', 'Siga o mecanismo', '/reading/editorial/biologia.webp', null],
+])('escolhe arte e orientações do recorte %s no leitor de revisões', async (subtopic, opening, middle, image, mapTitle) => {
   const content = document.createElement('div');
   Object.assign(content.dataset, {
     printSubject: 'Biologia',
@@ -243,5 +244,10 @@ it.each([
   const dialog = await screen.findByRole('dialog');
   expect(within(dialog).getAllByRole('note').map(note => note.querySelector('strong')?.textContent).slice(0, 2))
     .toEqual([opening, middle]);
+  expect(dialog.querySelector('.study-reader-hero-art')).toHaveAttribute('src', image);
+  expect(dialog.querySelector<HTMLElement>('.study-reader-content')?.style.getPropertyValue('--reading-art')).toBe(`url("${image}")`);
+  const map = dialog.querySelector('.study-reader-mechanism');
+  expect(map?.querySelector('h2')?.textContent ?? null).toBe(mapTitle);
+  if (map) expect(map.querySelectorAll('li')).toHaveLength(3);
   expect(content.querySelector('aside')).toBeNull();
 });
