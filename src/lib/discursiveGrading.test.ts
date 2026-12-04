@@ -40,6 +40,19 @@ it('vira um registro do Caderno por critério perdido, sem confiança de confirm
   assert.equal(logs[0].confidence, 'media');
   assert.equal(logs[0].breakPoint, 'Potência = 60 W.');
   assert.match(logs[0].notes, /item b/);
+  assert.equal(logs[0].examBoard, 'Famerp');
+  assert.equal(logs[0].examYear, 2026);
+});
+
+it('registra só a resposta do item correspondente quando o rascunho é dividido', () => {
+  const grading = { score: 1, items: items(
+    [{ text: 'Descrição', verdict: 'parcial', where: 'conceptual' }],
+    [{ text: 'Justificativa', verdict: 'faltou', where: 'time' }],
+  ) };
+  const logs = errorLogsFromGrading(grading, { id: 'q', topicId: 't', board: 'Unifesp', year: 2026, topic: 'Ecologia' },
+    '2026-11-26', () => 'registro', { a: ' Minha resposta A ', b: '' });
+  assert.equal(logs[0].evidence, 'Minha resposta A');
+  assert.equal(Object.hasOwn(logs[1], 'evidence'), false);
 });
 
 it('resume onde ela mais perde ponto', () => {
@@ -52,6 +65,8 @@ it('lê a nota da correção por IA só nas formas válidas', async () => {
   assert.equal(parseAiScore('Item a: ...\n**Nota estimada: 2,5 de 4**\n**Avaliação: Mediano**'), '2,5 de 4');
   assert.equal(parseAiScore('Nota estimada: 3/4'), '3 de 4');
   assert.equal(parseAiScore('**Nota estimada: 75%**'), '75%');
+  assert.equal(parseAiScore('Nota estimada: 3 de 4', null), null);
+  assert.equal(parseAiScore('Nota estimada: 75%', null), '75%');
   assert.equal(parseAiScore('Nota estimada: 7 de 4'), null);
   assert.equal(parseAiScore('**Nota estimada: 4,5 de 5**', 5), '4,5 de 5');
   // Escala trocada é dado suspeito: "3 de 4" numa questão da Fuvest não vira nota.

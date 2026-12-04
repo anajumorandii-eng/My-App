@@ -55,7 +55,7 @@ export function DiscursiveGrader({ checks, letters, ids, suggested, disabled, to
   return (
     <section aria-labelledby="grader-title" className="rounded-xl border border-[var(--line)] p-4 space-y-4 text-xs">
       <div>
-        <h3 id="grader-title" className="font-semibold text-sm text-[var(--text)]">Corrija sua resposta como a banca</h3>
+        <h3 id="grader-title" className="font-semibold text-sm text-[var(--text)]">Confira sua resposta por critério</h3>
         {aiCount > 0 && <p role="status" className="mt-1 rounded-lg p-2" style={{ background: 'color-mix(in srgb, var(--action-primary) 10%, transparent)' }}>A correção por IA marcou {aiCount} de {checks.flat().length} critérios e disse onde você perdeu ponto. Confira cada um no que você escreveu e ajuste o que discordar antes de salvar.</p>}
         <p className="text-[var(--dim)] mt-1">Para cada critério, procure no que você escreveu. <b>Completo</b>: está lá, com o termo e a justificativa. <b>Parcial</b>: a ideia está, mas falta o termo exato, a justificativa ou a unidade. <b>Faltou</b>: não está.</p>
       </div>
@@ -125,11 +125,11 @@ export function HowToGradeGuide() {
       <ol className="list-decimal pl-5 mt-2 space-y-1.5 text-[var(--text)]">
         <li><b>Antes de abrir a resposta</b>, releia o que escreveu e sublinhe, em cada item, a frase que responde à pergunta. Se não achar uma frase assim, o item já está em risco.</li>
         <li><b>Compare critério por critério</b>, não o texto inteiro: o corretor procura pontos específicos, não uma redação parecida com a dele.</li>
-        <li><b>Seja duro com o parcial.</b> Ideia certa com termo genérico, resposta sem o "por quê" ou conta sem unidade perdem ponto na Vunesp.</li>
+        <li><b>Avalie o que ficou incompleto.</b> Confira se usou o termo pedido, justificou a ideia e incluiu a unidade quando necessária.</li>
         <li><b>Diga onde errou.</b> "Conceito" pede estudo; "termo" pede vocabulário; "conta ou unidade" pede atenção; "faltou justificar" pede o hábito de escrever o porquê.</li>
         <li><b>Reescreva só o item que perdeu ponto</b>, em até três linhas, e compare de novo. É a reescrita que fixa.</li>
       </ol>
-      <p className="mt-2 font-medium text-[var(--text)]">O que mais custa ponto na Vunesp</p>
+      <p className="mt-2 font-medium text-[var(--text)]">O que conferir antes de finalizar</p>
       <ul className="list-disc pl-5 mt-1 space-y-1 text-[var(--dim)]">
         <li>Responder com a categoria ampla quando o item pede o nome exato.</li>
         <li>Pular o "justifique" ou o "explique", dando só a resposta.</li>

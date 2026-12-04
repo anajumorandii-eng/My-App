@@ -138,8 +138,19 @@ export async function getUserErrorLogs(uid: string): Promise<ErrorLog[]> {
   return snap.docs.map((d) => d.data() as ErrorLog);
 }
 
-export async function addUserErrorLog(uid: string, log: ErrorLog): Promise<void> {
+export async function addUserErrorLog(uid: string, log: ErrorLog, options?: { onlyIfMissing?: boolean }): Promise<void> {
   const ref = doc(db, 'users', uid, 'errorLogs', log.id);
+  if (options?.onlyIfMissing) {
+    // Um resultado reenviado reutiliza o mesmo ID. Conserve o diagnóstico ou
+    // as revisões que a estudante já fez desde o primeiro envio.
+    const created = await runTransaction(db, async (transaction) => {
+      if ((await transaction.get(ref)).exists()) return false;
+      transaction.set(ref, log);
+      return true;
+    });
+    if (created) notifyStudyData(uid, 'errors');
+    return;
+  }
   await setDoc(ref, log);
   notifyStudyData(uid, 'errors');
 }

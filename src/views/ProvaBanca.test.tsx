@@ -22,14 +22,20 @@ vi.mock('../components/AiText', () => ({
   AiText: ({ text }: { text: string }) => <div>{text}</div>,
 }));
 
-// Prova sintética de 40 questões, o mínimo para virar simulado.
+// A Famerp tem 80 questões na prova de Conhecimentos Gerais.
 const question = (n: number, year = 2025): Question => ({
   id: `famerp_${year}_v1_q${String(n).padStart(2, '0')}`, topicId: `t${n % 3}`, subject: n % 2 ? 'Biologia' : 'Física', chapter: `Capítulo ${n % 3}`,
   prompt: `Enunciado ${n}`, options: [{ id: 'a', text: 'Alfa' }, { id: 'b', text: 'Beta' }], correctOptionId: 'a',
   explanation: `Explicação ${n}`, difficulty: 'medium',
   examSource: { board: 'FAMERP', year, questionNumber: n, version: 'V1' },
 });
-const exam = (year: number) => Array.from({ length: 40 }, (_, i) => question(i + 1, year)).reverse();
+const exam = (year: number) => Array.from({ length: 80 }, (_, i) => question(i + 1, year)).reverse();
+const unifespExam = exam(2025).slice(-25).map((item): Question => ({
+  ...item,
+  id: item.id.replace('famerp', 'unifesp'),
+  subject: item.examSource.questionNumber <= 15 ? 'Português' : 'Inglês',
+  examSource: { ...item.examSource, board: 'UNIFESP' },
+}));
 const ufmsQuestions = [2024, 2025, 2026].flatMap((year) => [
   { ...question(1, year), id: `ufms_${year}_q01`, topicId: 'mat_geometria_espacial', subject: 'Matemática', chapter: 'Sólidos de Revolução', examSource: { board: 'UFMS', year, questionNumber: 1 } },
   { ...question(2, year), id: `ufms_${year}_q02`, topicId: 'qui_modelos_atomicos', subject: 'Química', chapter: 'Evolução dos Modelos Atômicos', examSource: { board: 'UFMS', year, questionNumber: 2 } },
@@ -153,9 +159,9 @@ it('mostra o método e as armadilhas da matéria escolhida', () => {
 });
 
 it('faz o simulado na ordem do caderno, sem gabarito antes da entrega, e registra os erros', async () => {
-  renderAt('/provas/famerp/simulado');
+  const page = renderAt('/provas/famerp/simulado');
   fireEvent.click(screen.getByRole('button', { name: 'Começar simulado' }));
-  expect(screen.getByText(/Famerp 2023 · 0\/40 respondidas/)).toBeInTheDocument();
+  expect(screen.getByText(/Famerp 2023 · 0\/80 respondidas/)).toBeInTheDocument();
   expect(screen.getByText('Enunciado 1')).toBeInTheDocument();
   fireEvent.click(screen.getByRole('radio', { name: /Alfa/ }));
   expect(screen.queryByText('Explicação 1')).not.toBeInTheDocument();
@@ -163,14 +169,19 @@ it('faz o simulado na ordem do caderno, sem gabarito antes da entrega, e registr
   fireEvent.click(screen.getByRole('radio', { name: /Beta/ }));
   fireEvent.click(screen.getByRole('button', { name: /Entregar prova/ }));
 
-  expect(screen.getByRole('heading', { name: 'Famerp 2023: 1 de 40' })).toBeInTheDocument();
+  expect(screen.getByRole('heading', { name: 'Famerp 2023: 1 de 80' })).toBeInTheDocument();
   expect(updateMastery).toHaveBeenCalledTimes(1);
 
   fireEvent.click(screen.getByRole('button', { name: 'Registrar erros e tentativas' }));
   await waitFor(() => expect(screen.getByRole('button', { name: 'Registrado no Caderno de Erros' })).toBeDisabled());
   expect(addUserAttemptMock).toHaveBeenCalledTimes(2);
   expect(addUserErrorLogMock).toHaveBeenCalledTimes(1);
-  expect(addUserErrorLogMock.mock.calls[0][1]).toMatchObject({ type: 'unknown', confidence: 'baixa', questionId: 'famerp_2023_v1_q02' });
+  expect(addUserErrorLogMock.mock.calls[0][1]).toMatchObject({ type: 'unknown', confidence: 'baixa', questionId: 'famerp_2023_v1_q02', examBoard: 'FAMERP', examYear: 2023 });
+  expect(screen.getByRole('link', { name: 'Caderno de Erros' })).toHaveAttribute('href', '/erros?banca=Famerp');
+  expect(screen.getByRole('link', { name: 'Revisões' })).toHaveAttribute('href', '/revisoes?recurso=fila&destino=%2Ffila%3Fbanca%3DFamerp');
+  page.unmount();
+  renderAt('/provas/famerp/simulado');
+  expect(screen.getByRole('button', { name: 'Registrado no Caderno de Erros' })).toBeDisabled();
 });
 
 it('retoma a prova em andamento depois de recarregar', () => {
@@ -179,7 +190,55 @@ it('retoma a prova em andamento depois de recarregar', () => {
   fireEvent.click(screen.getByRole('radio', { name: /Alfa/ }));
   first.unmount();
   renderAt('/provas/famerp/simulado');
-  expect(screen.getByText(/1\/40 respondidas/)).toBeInTheDocument();
+  expect(screen.getByText(/1\/80 respondidas/)).toBeInTheDocument();
+});
+
+it('pratica as objetivas da Unifesp por matéria e restaura o mesmo bloco após recarregar', () => {
+  questionsHook.mockReturnValue({ questions: unifespExam, loading: false });
+  const page = renderAt('/provas/unifesp/simulado');
+  expect(screen.getByText(/25 questões oficiais de Português e Inglês/)).toBeInTheDocument();
+  expect(screen.queryByRole('option', { name: 'Prova completa' })).not.toBeInTheDocument();
+  fireEvent.change(screen.getByLabelText('Matéria do bloco'), { target: { value: 'Inglês' } });
+  fireEvent.change(screen.getByLabelText('Questões no bloco'), { target: { value: '5' } });
+  fireEvent.click(screen.getByRole('button', { name: 'Começar bloco' }));
+  expect(screen.getByText(/0\/5 respondidas/)).toBeInTheDocument();
+  expect(screen.getByText('Enunciado 16')).toBeInTheDocument();
+  fireEvent.click(screen.getByRole('radio', { name: /Alfa/ }));
+  page.unmount();
+  renderAt('/provas/unifesp/simulado');
+  expect(screen.getByText(/1\/5 respondidas/)).toBeInTheDocument();
+  expect(screen.getByRole('radio', { name: /Alfa/, checked: true })).toBeInTheDocument();
+  fireEvent.click(screen.getByRole('button', { name: 'Entregar bloco' }));
+  expect(screen.getByRole('heading', { name: 'Unifesp 2025 · Bloco cronometrado: 1 de 5' })).toBeInTheDocument();
+  expect(screen.getByRole('rowheader', { name: 'Inglês' })).toBeInTheDocument();
+  expect(screen.queryByRole('rowheader', { name: 'Português' })).not.toBeInTheDocument();
+  const blank = screen.getByText(/Questão 17 · Inglês .* em branco/).closest('details')!;
+  fireEvent.click(within(blank).getByText(/Questão 17 · Inglês .* em branco/));
+  expect(within(blank).getByRole('link', { name: 'Refazer questão 17' })).toHaveAttribute('href', '/questoes?questao=unifesp_2025_v1_q17');
+});
+
+it('mantém o resultado da Unifesp ao retomar um simulado da Famerp salvo na antiga chave comum', () => {
+  questionsHook.mockReturnValue({ questions: [...unifespExam, ...exam(2024)], loading: false });
+  const previous = {
+    board: 'FAMERP', year: 2024, version: 'V1', minutes: 240, startedAt: new Date().toISOString(), answers: { famerp_2024_v1_q01: 'a' },
+  };
+  localStorage.setItem('crivo-simulado-v1:aj', JSON.stringify(previous));
+
+  const unifesp = renderAt('/provas/unifesp/simulado');
+  fireEvent.click(screen.getByRole('button', { name: 'Começar bloco' }));
+  fireEvent.click(screen.getByRole('button', { name: 'Entregar bloco' }));
+  expect(screen.getByRole('heading', { name: 'Unifesp 2025 · Bloco cronometrado: 0 de 25' })).toBeInTheDocument();
+  expect(JSON.parse(localStorage.getItem('crivo-simulado-v1:aj')!)).toEqual(previous);
+  unifesp.unmount();
+
+  const famerp = renderAt('/provas/famerp/simulado');
+  expect(screen.getByText(/Famerp 2024 · 1\/80 respondidas/)).toBeInTheDocument();
+  expect(localStorage.getItem('crivo-simulado-v1:aj')).toBeNull();
+  expect(JSON.parse(localStorage.getItem('crivo-simulado-v1:aj:FAMERP')!)).toEqual(previous);
+  famerp.unmount();
+
+  renderAt('/provas/unifesp/simulado');
+  expect(screen.getByRole('heading', { name: 'Unifesp 2025 · Bloco cronometrado: 0 de 25' })).toBeInTheDocument();
 });
 
 it('prioridades só com capítulos que se repetem entre os anos', () => {
@@ -198,9 +257,9 @@ it('recupera a prova em andamento salva pela antiga tela da Famerp', () => {
     year: 2024, minutes: 240, startedAt: new Date().toISOString(), answers: { famerp_2024_v1_q01: 'a' },
   }));
   renderAt('/provas/famerp/simulado');
-  expect(screen.getByText(/Famerp 2024 · 1\/40 respondidas/)).toBeInTheDocument();
+  expect(screen.getByText(/Famerp 2024 · 1\/80 respondidas/)).toBeInTheDocument();
   expect(localStorage.getItem('crivo-famerp-simulado-v1:aj')).toBeNull();
-  expect(JSON.parse(localStorage.getItem('crivo-simulado-v1:aj')!)).toMatchObject({ board: 'FAMERP', version: 'V1', year: 2024 });
+  expect(JSON.parse(localStorage.getItem('crivo-simulado-v1:aj:FAMERP')!)).toMatchObject({ board: 'FAMERP', version: 'V1', year: 2024 });
 });
 
 it('abre a teoria do capítulo pedido, com a resolução escondida até ela tentar', () => {

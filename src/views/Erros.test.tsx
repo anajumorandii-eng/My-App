@@ -2,14 +2,15 @@ import { fireEvent, render, screen, waitFor } from '@testing-library/react';
 import { MemoryRouter } from 'react-router-dom';
 import { beforeEach, expect, it, vi } from 'vitest';
 import Erros from './Erros';
-import type { ErrorLog } from '../types';
+import type { ErrorLog, Question } from '../types';
 
-const mocks = vi.hoisted(() => ({ logs: [] as ErrorLog[], save: vi.fn().mockResolvedValue(undefined), stream: vi.fn() }));
+const mocks = vi.hoisted(() => ({ logs: [] as ErrorLog[], questions: [] as Question[], save: vi.fn().mockResolvedValue(undefined), stream: vi.fn() }));
 // Objeto estável, como no app: um usuário novo a cada render recarregaria a lista do zero.
-const auth = vi.hoisted(() => ({ user: { uid: 'aluna' }, isConnected: true }));
+const auth = vi.hoisted(() => ({ user: { uid: 'aluna' } as { uid: string } | null, isConnected: true }));
 vi.mock('../context/AuthContext', () => ({ useAuth: () => auth }));
 vi.mock('../hooks/useStudyDataRevision', () => ({ useStudyDataRevision: () => 0 }));
 vi.mock('../hooks/useSummaryProgress', () => ({ useSummaryProgress: () => ({ progress: {} }) }));
+vi.mock('../hooks/useQuestions', () => ({ useQuestions: () => ({ questions: mocks.questions, loading: false }) }));
 vi.mock('../components/SummaryErrorsPanel', () => ({ default: () => null }));
 vi.mock('../lib/userData', () => ({ getUserErrorLogs: () => Promise.resolve(mocks.logs), addUserErrorLog: mocks.save }));
 vi.mock('../lib/aiClient', () => ({ requestAiTextStream: mocks.stream }));
@@ -19,8 +20,14 @@ const chagas: ErrorLog = {
   breakPoint: 'Destruição das fibras cardíacas, inflamação e fibrose, levando a cardiomegalia e insuficiência.',
   notes: 'Famerp 2023, item b: critério parcial.', evidence: 'O parasita ataca o coração.',
 };
-beforeEach(() => { vi.clearAllMocks(); mocks.logs = [{ ...chagas }]; });
-// Espera os registros dela chegarem: antes disso a tela mostra os de demonstração.
+beforeEach(() => {
+  vi.clearAllMocks();
+  mocks.logs = [{ ...chagas }];
+  mocks.questions = [];
+  auth.user = { uid: 'aluna' };
+  auth.isConnected = true;
+});
+// Espera os registros salvos chegarem.
 const open = async () => {
   render(<MemoryRouter><Erros /></MemoryRouter>);
   await waitFor(() => expect(screen.getAllByRole('button', { name: /Abrir erro/ })).toHaveLength(1));
@@ -66,4 +73,44 @@ it('gera a explicação da IA para um erro já registrado, sem gravar campo vazi
   expect(saved.aiHypothesis).toBe('Você descreveu o efeito, não o mecanismo.');
   expect(Object.values(saved).includes(undefined)).toBe(false);
   await waitFor(() => expect(document.body.textContent).toContain('Você descreveu o efeito, não o mecanismo.'));
+});
+
+it('filtra pela banca real, recupera registros antigos e abre a questão de origem', async () => {
+  const objective: Question = {
+    id: 'unifesp-objetiva', topicId: 'bio_zoologia', subject: 'Biologia', prompt: 'Enunciado',
+    options: [], correctOptionId: 'a', explanation: 'Explicação', difficulty: 'hard',
+    examSource: { board: 'Unifesp', year: 2025 },
+  };
+  const { examSource: _source, ...authorial } = objective;
+  mocks.questions = [objective, { ...authorial, id: 'autoral', styleOf: 'Unifesp' }];
+  const { breakPoint: _breakPoint, ...error } = chagas;
+  mocks.logs = [
+    chagas,
+    { ...error, id: 'oficial', questionId: objective.id, type: 'time', notes: 'Erro da prova da Unifesp' },
+    { ...error, id: 'autoral', questionId: 'autoral', notes: 'Erro de exercício autoral' },
+  ];
+  render(<MemoryRouter initialEntries={['/erros?banca=Unifesp&registro=oficial']}><Erros /></MemoryRouter>);
+  expect(await screen.findByText('Erro da prova da Unifesp')).toBeInTheDocument();
+  expect(screen.getByRole('link', { name: /Refazer esta questão/ })).toHaveAttribute('href', '/questoes?questao=unifesp-objetiva&timer=1');
+  fireEvent.click(screen.getByRole('button', { name: 'Voltar à lista de erros' }));
+  expect(screen.getByRole('tab', { name: 'Ativos (1)' })).toBeInTheDocument();
+  expect(screen.queryByText('Erro de exercício autoral')).not.toBeInTheDocument();
+  fireEvent.change(screen.getByLabelText('Banca'), { target: { value: 'Famerp' } });
+  expect(screen.getByText(chagas.breakPoint!)).toBeInTheDocument();
+  expect(screen.queryByText('Erro da prova da Unifesp')).not.toBeInTheDocument();
+});
+
+it('não usa registros de demonstração para a lista de uma banca', () => {
+  auth.user = null;
+  auth.isConnected = false;
+  render(<MemoryRouter initialEntries={['/erros?banca=Famerp']}><Erros /></MemoryRouter>);
+  expect(screen.getByText('Entre na sua conta para ver seus registros de Famerp.')).toBeInTheDocument();
+  expect(screen.getByRole('tab', { name: 'Ativos (0)' })).toBeInTheDocument();
+});
+
+it('retoma o editor da banca de uma redação registrada sem ID de questão', async () => {
+  mocks.logs = [{ ...chagas, id: 'essay-famerp-1', questionId: '', examBoard: 'FAMERP' }];
+  render(<MemoryRouter initialEntries={['/erros?banca=Famerp&registro=essay-famerp-1']}><Erros /></MemoryRouter>);
+  expect(await screen.findByRole('link', { name: 'Retomar redação' })).toHaveAttribute('href', '/redacao?banca=Famerp');
+  expect(screen.queryByRole('link', { name: 'Refazer esta questão' })).not.toBeInTheDocument();
 });

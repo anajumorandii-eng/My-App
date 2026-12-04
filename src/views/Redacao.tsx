@@ -2,13 +2,15 @@ import { EssayReviewAudit, type EssayAudit } from '../components/EssayReviewAudi
 import { EssayWorkshop } from '../components/EssayWorkshop';
 import { MedicineEssayGuide } from '../components/MedicineEssayGuide';
 import { EnemEssayAxesPanel } from '../components/EnemEssayAxesPanel';
-import { emptyEssayPlan } from '../data/essayWorkshop';
+import { emptyEssayPlan, type EssayPlan } from '../data/essayWorkshop';
+import { medicineEssayGuides, type MedicineEssayBoard } from '../data/vunespMedicineEssayGuide';
 import { readEssayCurrent, readEssayVersions, essayCorrectionQuestion, type EssayVersion } from '../lib/essayWorkspace';
 import { useStudyDraft } from '../hooks/useStudyDraft';
 import { isCorrection } from '../lib/tutorWorkspace';
 import { StudyDraftNotice } from '../components/StudyDraftNotice';
 import { useAuth } from '../context/AuthContext';
-import React, { useState, useRef, useEffect } from 'react';
+import React, { useContext, useState, useRef, useEffect } from 'react';
+import { Link, UNSAFE_LocationContext } from 'react-router-dom';
 import {
   essayStructure,
   interventionFormula,
@@ -21,6 +23,9 @@ import { aiErrorMessage, requestAiText } from '../lib/aiClient';
 import { AnswerCorrection, parseAnswerCorrection } from '../lib/tutorContracts';
 import { AiText } from '../components/AiText';
 import { Panel } from '../components/ui/Panel';
+import { Button } from '../components/ui/Button';
+import { addUserErrorLog } from '../lib/userData';
+import { medicineErrorsPath } from '../lib/medicinePreparation';
 import { SUBJECT_ICONS } from './Dashboard';
 
 type Tab = 'enem2026' | 'famerpUnifesp' | 'pratica' | 'estrutura' | 'bancas' | 'erros' | 'checklist';
@@ -36,34 +41,108 @@ const TABS: { id: Tab; label: string }[] = [
 ];
 
 const PART_ORDER: Array<'Introdução' | 'Desenvolvimento' | 'Conclusão'> = ['Introdução', 'Desenvolvimento', 'Conclusão'];
+const ESSAY_REVIEW_TOPICS: Readonly<Record<string, string>> = {
+  A: 'por_red_fundamentos',
+  B: 'por_red_argumentacao',
+  C: 'por_red_estrutura_coesao',
+  D: 'por_red_estrutura_coesao',
+};
+
+function EssayReviewPoint({ uid, board, year, theme, essay, phase }: {
+  uid?: string; board: MedicineEssayBoard; year?: number; theme: string; essay: string; phase: 'draft' | 'rewrite';
+}) {
+  const [criterion, setCriterion] = useState('');
+  const [note, setNote] = useState('');
+  const [savedId, setSavedId] = useState('');
+  const [saving, setSaving] = useState(false);
+  const [error, setError] = useState('');
+  const savingRef = useRef(false);
+
+  const save = async (event: React.FormEvent<HTMLFormElement>) => {
+    event.preventDefault();
+    const topicId = ESSAY_REVIEW_TOPICS[criterion];
+    if (!uid || !topicId || !note.trim() || savedId || savingRef.current) return;
+    savingRef.current = true;
+    setSaving(true);
+    setError('');
+    try {
+      const content = new TextEncoder().encode(JSON.stringify([board, year, theme.trim(), essay.trim(), phase, criterion]));
+      const digest = new Uint8Array(await crypto.subtle.digest('SHA-256', content));
+      const id = `essay-${Array.from(digest, byte => byte.toString(16).padStart(2, '0')).join('')}`;
+      await addUserErrorLog(uid, {
+        id, topicId, questionId: '', date: new Date().toISOString(), examBoard: board,
+        ...(year === undefined ? {} : { examYear: year }),
+        type: 'unknown', confidence: 'baixa', notes: note.trim(),
+      }, { onlyIfMissing: true });
+      setSavedId(id);
+    } catch {
+      setError('Não foi possível salvar o ponto no Caderno de Erros. Seu registro continua aberto.');
+    } finally {
+      savingRef.current = false;
+      setSaving(false);
+    }
+  };
+
+  return <Panel subject="Português" className="ni-panel p-5 space-y-3">
+    <h2 className="font-display text-lg">Levar um ponto à revisão</h2>
+    {savedId ? <div>
+      <p role="status" className="text-sm">Ponto registrado para as próximas revisitas.</p>
+      <Link className="inline-flex min-h-11 items-center text-sm underline" to={medicineErrorsPath(board, savedId)}>Abrir no Caderno de Erros</Link>
+    </div> : !uid ? <p className="text-sm text-[var(--dim)]">Conecte sua conta para enviar um ponto ao Caderno de Erros.</p> : (
+      <form className="space-y-3" onSubmit={save}>
+        <p className="text-sm text-[var(--dim)]">Escolha um ponto da {phase === 'rewrite' ? 'reescrita' : 'primeira versão'} e descreva o que você quer corrigir. O Caderno recebe sua anotação.</p>
+        <label className="block text-sm">Critério para revisar
+          <select required value={criterion} onChange={event => setCriterion(event.target.value)} className="field block w-full min-h-11" disabled={saving}>
+            <option value="">Escolha um critério</option>
+            {medicineEssayGuides[board].criteria.map(item => <option key={item.id} value={item.id}>{item.name}</option>)}
+          </select>
+        </label>
+        <label className="block text-sm">O que você quer corrigir na próxima tentativa?
+          <textarea required value={note} onChange={event => setNote(event.target.value)} className="field block w-full" rows={3} maxLength={800} disabled={saving} />
+        </label>
+        <Button type="submit" variant="secondary" loading={saving} disabled={!criterion || !note.trim()}>{saving ? 'Salvando…' : 'Salvar ponto no Caderno de Erros'}</Button>
+        {error && <p role="alert" className="text-sm text-[var(--status-error)]">{error}</p>}
+      </form>
+    )}
+  </Panel>;
+}
 
 export default function Redacao() {
   const { user } = useAuth();
-  const scope = user?.uid ?? 'demo';
-  return <EssayEditor key={scope} scope={scope} />;
+  const location = useContext(UNSAFE_LocationContext);
+  const params = new URLSearchParams(location?.location.search);
+  const requestedBoard = params.get('banca')?.trim().toLowerCase();
+  const practiceBoard = (Object.keys(medicineEssayGuides) as MedicineEssayBoard[]).find(item => item.toLowerCase() === requestedBoard);
+  const account = user?.uid ?? 'demo';
+  const scope = practiceBoard ? `${account}:${practiceBoard}` : account;
+  const initialTab = practiceBoard && params.get('guia') === '1' ? 'famerpUnifesp' : 'pratica';
+  return <EssayEditor key={`${scope}:${initialTab}`} scope={scope} uid={user?.uid} practiceBoard={practiceBoard} initialTab={initialTab} />;
 }
-function EssayEditor({ scope }: { scope: string }) {
+function EssayEditor({ scope, uid, practiceBoard, initialTab }: { scope: string; uid?: string; practiceBoard?: MedicineEssayBoard; initialTab: Tab }) {
   const currentKey = `crivo_essay_current_v1:${scope}`;
-  const [savedWorkspace] = useState(() => readEssayCurrent(scope));
+  const [savedWorkspace] = useState(() => readEssayCurrent(scope, practiceBoard));
   const versionsKey = `crivo_essay_versions_v1:${scope}`;
   const [plan, setPlan] = useState(savedWorkspace.plan);
-  const [versions, setVersions] = useState(() => readEssayVersions(versionsKey));
+  const [versions, setVersions] = useState(() => readEssayVersions(versionsKey).filter(version => !practiceBoard || version.board === practiceBoard));
   const [audit, setAudit] = useState<EssayAudit>({});
   const [saveMessage, setSaveMessage] = useState('');
-  const [rewriteCorrection, setRewriteCorrection, rewriteCorrectionStatus] = useStudyDraft('redacao:rewriteCorrection', null, isCorrection);
+  const correctionScope = practiceBoard ? `redacao:${practiceBoard}` : 'redacao';
+  const [rewriteCorrection, setRewriteCorrection, rewriteCorrectionStatus] = useStudyDraft(`${correctionScope}:rewriteCorrection`, null, isCorrection);
   const correctionEpoch = useRef(0);
   useEffect(() => () => { correctionEpoch.current++; }, []);
   const invalidate = () => { setAudit({}); correctionEpoch.current++; setCorrection(null); setRewriteCorrection(null); setPracticeError(null); setSaveMessage(''); };
 
-  const [tab, setTab] = useState<Tab>('pratica');
-  const [expandedBoard, setExpandedBoard] = useState<string | null>(essayBoardProfiles[0]?.board ?? null);
+  const [tab, setTab] = useState<Tab>(initialTab);
+  const [expandedBoard, setExpandedBoard] = useState<string | null>(practiceBoard ?? essayBoardProfiles[0]?.board ?? null);
   const [board, setBoard] = useState(savedWorkspace.board);
   const [theme, setTheme] = useState(savedWorkspace.theme);
   const [draft, setDraft] = useState(savedWorkspace.draft);
   const [rewrite, setRewrite] = useState(savedWorkspace.rewrite);
-  const [correction, setCorrection, correctionStatus] = useStudyDraft('redacao:correction', null, isCorrection);
+  const [correction, setCorrection, correctionStatus] = useStudyDraft(`${correctionScope}:correction`, null, isCorrection);
   const [correcting, setCorrecting] = useState(false);
   const [practiceError, setPracticeError] = useState<string | null>(null);
+  const guide = practiceBoard ? medicineEssayGuides[practiceBoard] : undefined;
+  const historicalTheme = guide?.themes.find(item => item.theme === theme);
 
   const [autoSaveStatus, setAutoSaveStatus] = useState('empty');
   useEffect(() => {
@@ -84,10 +163,29 @@ function EssayEditor({ scope }: { scope: string }) {
     } catch { setPracticeError('Não foi possível salvar neste navegador. O texto permanece aberto; copie-o antes de sair.'); return false; }
   };
 
+  const chooseHistoricalTheme = (year: number) => {
+    const next = guide?.themes.find(item => item.year === year);
+    if (!next || next.theme === theme) return;
+    const planned = (Object.keys(emptyEssayPlan) as (keyof EssayPlan)[]).some(key => plan[key] !== emptyEssayPlan[key]);
+    const hasWork = Boolean(theme.trim() || draft.trim() || rewrite.trim() || planned);
+    if (hasWork && !saveDraft()) return;
+    invalidate();
+    setTheme(next.theme);
+    setDraft('');
+    setRewrite('');
+    setPlan({ ...emptyEssayPlan });
+    if (hasWork) setSaveMessage('O texto e o planejamento anteriores estão no histórico.');
+  };
+
   const correctEssay = async (phase: 'draft' | 'rewrite' = 'draft') => {
     const text = phase === 'rewrite' ? rewrite : draft;
     if (!theme.trim() || !text.trim()) return;
-    const question = essayCorrectionQuestion(board, theme.trim(), plan, phase === 'rewrite' ? { draft, rupture: correction?.rupturaPoint ?? 'Sem diagnóstico anterior disponível; compare as duas versões sem inventar o retorno da primeira.' } : undefined);
+    const directions = essayCorrectionQuestion(board, theme.trim(), plan, phase === 'rewrite' ? { draft, rupture: correction?.rupturaPoint ?? 'Sem diagnóstico anterior disponível; compare as duas versões sem inventar o retorno da primeira.' } : undefined);
+    const question = [
+      directions,
+      historicalTheme && `Tema histórico de ${board} ${historicalTheme.year}. Restrinja exigências da edição ao que foi fornecido na proposta ou na coletânea.`,
+      guide && `Na devolutiva, relacione o primeiro ponto de ruptura ao critério pertinente: ${guide.criteria.map(item => item.name).join(', ')}. ${guide.confirmed ? 'Confira as instruções da edição em uso.' : 'Use esses eixos da Vunesp como referência formativa; a grade oficial da Unifesp não foi confirmada.'}`,
+    ].filter(Boolean).join('\n\n');
     if (text.trim().length > 12000 || question.length > 12000) { setPracticeError('O texto ou o contexto de correção excede 12.000 caracteres. Reduza as informações de planejamento ou da coletânea mantendo o necessário para avaliar a proposta.'); return; }
     if (!saveDraft()) return;
     const epoch = ++correctionEpoch.current;
@@ -128,18 +226,18 @@ function EssayEditor({ scope }: { scope: string }) {
       {/* Main Title */}
       <div className="ni-title">
         <div>
-          <h1>Escreva com estrutura, argumente com evidência.</h1>
-          <p>Estrutura de texto, proposta de intervenção, repertório produtivo e análise de critérios específicos por vestibular.</p>
+          <h1>{practiceBoard ? `Redação · ${practiceBoard}` : 'Escreva com estrutura, argumente com evidência.'}</h1>
+          <p>{practiceBoard ? 'Planeje a argumentação, confira os critérios de correção e reescreva o trecho que mais precisa de revisão.' : 'Estrutura de texto, proposta de intervenção, repertório produtivo e análise de critérios específicos por vestibular.'}</p>
         </div>
         <div className="ni-state">
-          <i /> critérios de {essayBoardProfiles.length} bancas
+          <i /> {practiceBoard ? <Link to="/redacao" className="underline inline-flex min-h-11 items-center">Ateliê de todas as bancas</Link> : `critérios de ${essayBoardProfiles.length} bancas`}
         </div>
       </div>
 
       <div className="mb-4"><StudyDraftNotice statuses={[autoSaveStatus, correctionStatus, rewriteCorrectionStatus]} /><p className="text-xs text-[var(--dim)]">O rascunho atual é salvo automaticamente. Use “Salvar rascunho” para criar uma versão no histórico.</p></div>
       {/* Tabs */}
       <div className="ni-subjects">
-        {TABS.map((t) => {
+        {TABS.filter(t => !practiceBoard || t.id !== 'enem2026').map((t) => {
           const active = tab === t.id;
           return (
             <button
@@ -151,7 +249,7 @@ function EssayEditor({ scope }: { scope: string }) {
                   : undefined
               }
             >
-              {t.label}
+              {practiceBoard && t.id === 'famerpUnifesp' ? `Guia de ${practiceBoard}` : t.label}
             </button>
           );
         })}
@@ -169,7 +267,15 @@ function EssayEditor({ scope }: { scope: string }) {
       {tab === 'pratica' && (
         <div className="space-y-4">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
-            <select
+            {guide ? <select
+              aria-label="Tema de prova por edição"
+              value={historicalTheme?.year ?? ''}
+              onChange={event => chooseHistoricalTheme(Number(event.target.value))}
+              className="field min-h-11 w-full min-w-0"
+            >
+              <option value="" disabled>Escolher tema de prova</option>
+              {guide.themes.map(item => <option key={item.year} value={item.year}>{practiceBoard} {item.year}</option>)}
+            </select> : <select
               aria-label="Banca da redação"
               value={board}
               onChange={(e) => { invalidate(); setBoard(e.target.value); }}
@@ -178,7 +284,7 @@ function EssayEditor({ scope }: { scope: string }) {
               {['ENEM', 'Fuvest', 'Unicamp', 'Unesp/Vunesp', 'Famerp', 'Unifesp'].map((item) => (
                 <option key={item} value={item} className="bg-zinc-50 dark:bg-zinc-900 text-zinc-900 dark:text-zinc-100">{item}</option>
               ))}
-            </select>
+            </select>}
             <input
               value={theme}
               aria-label="Tema da redação"
@@ -188,7 +294,8 @@ function EssayEditor({ scope }: { scope: string }) {
             />
           </div>
 
-          {scope !== 'demo' && !savedWorkspace.draft && Boolean(localStorage.getItem('juju-essay-draft')) && <div className="ni-panel p-3 text-sm"><p>Há um rascunho anterior neste navegador que não estava associado a uma conta. Importar copia o texto para o espaço desta conta.</p><button className="ni-button mt-2" onClick={() => { if ((draft.trim() || theme.trim() || rewrite.trim()) && !saveDraft()) return; invalidate(); setTheme(localStorage.getItem('juju-essay-theme') ?? ''); setDraft(localStorage.getItem('juju-essay-draft') ?? ''); setRewrite(localStorage.getItem('juju-essay-rewrite') ?? ''); }}>Importar meu rascunho anterior</button></div>}
+          {historicalTheme && <p className="text-xs text-[var(--dim)]"><strong>{practiceBoard} {historicalTheme.year} · {historicalTheme.theme}</strong><br />Para treinar com a proposta completa, consulte o caderno da edição e preencha o comando e a coletânea abaixo.</p>}
+          {!practiceBoard && scope !== 'demo' && !savedWorkspace.draft && Boolean(localStorage.getItem('juju-essay-draft')) && <div className="ni-panel p-3 text-sm"><p>Há um rascunho anterior neste navegador que não estava associado a uma conta. Importar copia o texto para o espaço desta conta.</p><button className="ni-button mt-2" onClick={() => { if ((draft.trim() || theme.trim() || rewrite.trim()) && !saveDraft()) return; invalidate(); setTheme(localStorage.getItem('juju-essay-theme') ?? ''); setDraft(localStorage.getItem('juju-essay-draft') ?? ''); setRewrite(localStorage.getItem('juju-essay-rewrite') ?? ''); }}>Importar meu rascunho anterior</button></div>}
           <EssayWorkshop board={board} plan={plan} onChange={value => { invalidate(); setPlan(value); }} />
           <p className="text-xs text-[var(--dim)]">A correção por IA é formativa. Compare seus trechos com a proposta e os critérios; ela não é uma nota oficial. Planejamento e versões são salvos neste navegador, até 20 versões recentes.</p>
           {saveMessage && <p role="status" className="text-sm">{saveMessage}</p>}
@@ -274,6 +381,7 @@ function EssayEditor({ scope }: { scope: string }) {
                 {rewriteCorrection && <div className="space-y-3 mt-4 text-sm" role="status"><h3 className="font-semibold">Retorno da reescrita</h3><p><b>O que melhorou ou funcionou:</b> {rewriteCorrection.acertos}</p><p><b>Ponto que ainda exige trabalho:</b> {rewriteCorrection.rupturaPoint}</p><p>{rewriteCorrection.porque}</p><p><b>Próxima mudança:</b> {rewriteCorrection.correcaoMinima}</p></div>}
                 <p className="text-xs mt-3">Após revisar, reconstrua de memória o problema, a mudança feita e seu efeito. No próximo treino, aplique a mesma habilidade a outro tema.</p>
               </Panel>
+              {practiceBoard && !correcting && (correction || rewriteCorrection) && <EssayReviewPoint key={correctionEpoch.current} uid={uid} board={practiceBoard} year={historicalTheme?.year} theme={theme} essay={rewriteCorrection ? rewrite : draft} phase={rewriteCorrection ? 'rewrite' : 'draft'} />}
             </div>
           )}
         </div>
@@ -455,7 +563,7 @@ function EssayEditor({ scope }: { scope: string }) {
         </section>
       )}
 
-      {tab === 'famerpUnifesp' && <MedicineEssayGuide />}
+      {tab === 'famerpUnifesp' && <MedicineEssayGuide initialBoard={practiceBoard} />}
 
       {/* Common Mistakes Tab */}
       {tab === 'erros' && (

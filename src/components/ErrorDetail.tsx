@@ -1,10 +1,12 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { CheckCircle2, ExternalLink, RotateCcw, Sparkles } from 'lucide-react';
-import type { ErrorLog } from '../types';
+import type { ErrorLog, Question } from '../types';
 import { discursiveQuestions } from '../data/discursiveQuestions';
 import { expectedChecks } from '../data/expectedChecks';
 import { ERROR_TYPE_LABELS } from '../lib/errorLabels';
+import { canonicalExamBoard } from '../lib/questionExamFilters';
+import { isEssayError } from '../lib/errorExamSource';
 import { AiText } from './AiText';
 
 // Tipos que ela pode escolher ao corrigir o diagnóstico. 'unknown' entra
@@ -13,7 +15,7 @@ const EDITABLE_TYPES = Object.keys(ERROR_TYPE_LABELS) as ErrorLog['type'][];
 
 // "ni-button" não tem estilo nesta tela: os botões saíam como texto solto.
 const BTN = 'inline-flex items-center gap-1.5 min-h-9 px-3 py-1.5 rounded-lg border border-[var(--line)] text-xs text-[var(--text)] hover:border-[var(--action-primary)] disabled:opacity-50';
-const BTN_PRIMARY = 'inline-flex items-center gap-1.5 min-h-9 px-3 py-1.5 rounded-lg text-xs font-semibold bg-[var(--action-primary)] text-[var(--text-inverse)]';
+const BTN_PRIMARY = 'inline-flex items-center gap-1.5 min-h-11 px-3 py-1.5 rounded-lg text-xs font-semibold bg-[var(--action-primary)] text-[var(--text-inverse)]';
 
 /** O item da discursiva a que o critério perdido pertence, pela lista do corretor. */
 function itemOf(questionId: string, breakPoint: string | undefined): number | null {
@@ -29,8 +31,9 @@ function itemOf(questionId: string, breakPoint: string | undefined): number | nu
  * não abria a questão, não deixava corrigir o tipo nem dar o erro por
  * superado, e o Caderno virava uma lista sem uso.
  */
-export function ErrorDetail({ log, onUpdate, onExplain, explaining }: {
+export function ErrorDetail({ log, objectiveQuestion, onUpdate, onExplain, explaining }: {
   log: ErrorLog;
+  objectiveQuestion?: Question;
   onUpdate: (next: ErrorLog) => void;
   onExplain: (log: ErrorLog) => void;
   explaining: boolean;
@@ -41,9 +44,19 @@ export function ErrorDetail({ log, onUpdate, onExplain, explaining }: {
   const [reflection, setReflection] = useState(log.reflection ?? '');
   const [editingType, setEditingType] = useState(false);
 
+  const topicParams = new URLSearchParams({ topic: log.topicId });
+  if (log.examBoard) topicParams.set('board', log.examBoard);
+  if (log.type === 'time') topicParams.set('timer', '1');
+  const canonicalBoard = canonicalExamBoard(log.examBoard ?? '');
+  const essayBoard = isEssayError(log)
+    ? canonicalBoard === 'FAMERP' ? 'Famerp' : canonicalBoard === 'UNIFESP' ? 'Unifesp' : null
+    : null;
+  const exactObjectiveId = objectiveQuestion?.id ?? (log.examBoard ? log.questionId : '');
   const redoLink = question
     ? `/treino-2a-fase?banca=${encodeURIComponent(question.board)}&questao=${encodeURIComponent(question.id)}`
-    : log.questionId.startsWith('manual_') ? null : `/questoes?topic=${encodeURIComponent(log.topicId)}`;
+    : essayBoard ? `/redacao?banca=${essayBoard}`
+    : exactObjectiveId ? `/questoes?questao=${encodeURIComponent(exactObjectiveId)}${log.type === 'time' ? '&timer=1' : ''}`
+    : !log.questionId || log.questionId.startsWith('manual_') ? null : `/questoes?${topicParams}`;
 
   return (
     <div className="mt-3 space-y-4 border-t border-[var(--line)] pt-3 text-xs text-[var(--text)]">
@@ -57,7 +70,7 @@ export function ErrorDetail({ log, onUpdate, onExplain, explaining }: {
 
       {(log.breakPoint || (question && item !== null)) && (
         <section className="space-y-1">
-          <h4 className="font-semibold">O que a banca esperava</h4>
+          <h4 className="font-semibold">{question?.board === 'Unifesp' ? 'O que conferir na resposta' : 'O que a banca esperava'}</h4>
           {log.breakPoint && <p>Critério que você perdeu: <b>{log.breakPoint}</b></p>}
           {question && item !== null && question.modelAnswer[item] && <p className="text-[var(--dim)] leading-relaxed">{question.modelAnswer[item]}</p>}
         </section>
@@ -110,9 +123,11 @@ export function ErrorDetail({ log, onUpdate, onExplain, explaining }: {
 
       <section className="space-y-2">
         <h4 className="font-semibold">O que fazer agora</h4>
+        {log.type === 'insufficient_justification' && <p>Reescreva a resposta explicando como a evidência ou o cálculo sustenta sua conclusão.</p>}
+        {log.type === 'conceptual' && <p>Explique o conceito com suas palavras e aplique-o ao refazer a questão.</p>}
         <div className="flex flex-wrap gap-2">
           {redoLink && (
-            <Link to={redoLink} className={BTN_PRIMARY}><ExternalLink className="w-3.5 h-3.5" aria-hidden />{question ? 'Refazer esta questão' : 'Treinar questões deste tópico'}</Link>
+            <Link to={redoLink} className={BTN_PRIMARY}><ExternalLink className="w-3.5 h-3.5" aria-hidden />{essayBoard ? 'Retomar redação' : question || exactObjectiveId ? 'Refazer esta questão' : 'Treinar questões deste tópico'}</Link>
           )}
           {log.resolvedAt ? (
             <button type="button" className={BTN} onClick={() => { const { resolvedAt: _drop, ...rest } = log; onUpdate(rest); }}>

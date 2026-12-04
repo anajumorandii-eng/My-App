@@ -1,6 +1,7 @@
 import type { ErrorLog, TopicMastery } from '../types';
 import { urgencyOf } from './reviewUrgency';
 import { isoToLocalDate } from '../features/availability/time';
+import { isEssayError } from './errorExamSource';
 
 export interface ReviewInsight { title: string; evidence: string; action: string; minutes: number; success: string; }
 export function buildReviewInsight(mastery: TopicMastery, now: Date = new Date()): ReviewInsight {
@@ -16,10 +17,27 @@ export function buildReviewInsight(mastery: TopicMastery, now: Date = new Date()
 }
 
 export interface ErrorRevisit { key: string; errorId: string; topicId: string; day: 1 | 3 | 7; dueDate: string; action: string; minutes: 15; overdue: boolean; }
+
+function errorRevisitAction(error: ErrorLog, day: ErrorRevisit['day']): string {
+  if (isEssayError(error)) return 'Reescreva o trecho anotado. Compare as duas versões e aponte o que a nova redação explica melhor.';
+  const { type } = error;
+  if (type === 'insufficient_justification') {
+    return day === 1
+      ? 'Reescreva a resposta sem consulta. Ligue a conclusão a um dado do enunciado e ao conceito ou cálculo que a sustenta.'
+      : 'Escolha uma questão semelhante. Justifique cada conclusão e confira se sua resposta atende a todos os comandos.';
+  }
+  if (type === 'unknown') return 'Refaça a questão em voz alta ou por escrito. Registre a primeira decisão que mudou e a pista que ajudou a corrigir o caminho.';
+  if (type === 'calculation') return 'Refaça o cálculo linha por linha. Confira as unidades, o sinal e a ordem de grandeza antes de ver o resultado.';
+  if (type === 'interpretation' || type === 'data_selection') return 'Antes de responder, reescreva o comando e aponte qual dado do enunciado sustenta sua resposta.';
+  if (day === 1) return 'Refaça o primeiro passo e explique o conceito sem consultar a solução.';
+  if (day === 3) return 'Resolva uma variação e justifique a escolha da estratégia sem consulta.';
+  return 'Misture com um tópico próximo e explique por que as estratégias diferem.';
+}
+
 export function buildErrorRevisitPlan(errors: ErrorLog[], localDate: string): ErrorRevisit[] {
   const result: ErrorRevisit[] = [];
   for (const error of errors) {
-    if (!Number.isFinite(Date.parse(error.date))) continue;
+    if (error.resolvedAt || !Number.isFinite(Date.parse(error.date))) continue;
     const errorDate = isoToLocalDate(error.date);
     const due = ([1, 3, 7] as const).map((day) => {
       const date = new Date(`${errorDate}T12:00:00Z`); date.setUTCDate(date.getUTCDate() + day);
@@ -31,7 +49,7 @@ export function buildErrorRevisitPlan(errors: ErrorLog[], localDate: string): Er
     const latest = due.at(-1);
     if (!latest) continue;
     result.push({ key: `${error.id}:${latest.day}`, errorId: error.id, topicId: error.topicId, day: latest.day, dueDate: latest.dueDate, minutes: 15, overdue: latest.dueDate < localDate,
-      action: latest.day === 1 ? 'Refaça o primeiro passo e explique o conceito sem consultar a solução.' : latest.day === 3 ? 'Resolva uma variação e justifique a escolha da estratégia sem consulta.' : 'Misture com um tópico próximo e explique por que as estratégias diferem.' });
+      action: errorRevisitAction(error, latest.day) });
   }
   return result.sort((a, b) => a.dueDate.localeCompare(b.dueDate));
 }

@@ -1,9 +1,13 @@
 import { fireEvent, render, screen, waitFor } from '@testing-library/react';
+import { Link, MemoryRouter } from 'react-router-dom';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
+import { webcrypto } from 'node:crypto';
 import Redacao from './Redacao';
-const mocks = vi.hoisted(() => ({ request: vi.fn(), uid: null as string | null }));
+import { medicineEssayGuides } from '../data/vunespMedicineEssayGuide';
+const mocks = vi.hoisted(() => ({ request: vi.fn(), addError: vi.fn(), uid: null as string | null }));
 vi.mock('../lib/aiClient', () => ({ requestAiText: mocks.request, aiErrorMessage: () => 'Não foi possível corrigir.' }));
 vi.mock('../context/AuthContext', () => ({ useAuth: () => ({ user: mocks.uid ? { uid: mocks.uid } : null }) }));
+vi.mock('../lib/userData', () => ({ addUserErrorLog: mocks.addError }));
 const correction = (rupture: string) => ({ text: JSON.stringify({ acertos: 'O recorte foi atendido.', rupturaPoint: rupture, porque: 'Falta explicar a ligação.', correcaoMinima: 'Explique o mecanismo.', respostaModelo: 'Exemplo autoral para comparação.' }) });
 function fillDraft() {
   fireEvent.change(screen.getByLabelText('Tema da redação'), { target: { value: 'Acesso à leitura' } });
@@ -114,4 +118,75 @@ it('recupera a redação e o planejamento sem exigir salvar uma versão manualme
   expect(screen.getByLabelText('Primeira versão da redação')).toHaveValue('Texto original de treino.');
   expect(screen.getByLabelText('Banca da redação')).toHaveValue('Unicamp');
   expect(localStorage.getItem('crivo_essay_versions_v1:a')).toBeNull();
+});
+
+it('mantém os espaços de prática independentes ao navegar entre bancas e ateliê geral', () => {
+  localStorage.setItem('juju-essay-draft', 'Rascunho geral legado.');
+  render(<MemoryRouter initialEntries={['/redacao?banca=FAMERP']}>
+    <Link to="/redacao?banca=Famerp">Prática Famerp</Link>
+    <Link to="/redacao?banca=Unifesp">Prática Unifesp</Link>
+    <Redacao />
+  </MemoryRouter>);
+  expect(screen.getByRole('heading', { level: 1, name: 'Redação · Famerp' })).toBeInTheDocument();
+  expect(screen.getByLabelText('Primeira versão da redação')).toHaveValue('');
+  fillDraft();
+  fireEvent.click(screen.getByRole('button', { name: 'Salvar rascunho' }));
+
+  fireEvent.click(screen.getByRole('link', { name: 'Prática Unifesp' }));
+  expect(screen.getByRole('heading', { level: 1, name: 'Redação · Unifesp' })).toBeInTheDocument();
+  expect(screen.getByLabelText('Primeira versão da redação')).toHaveValue('');
+  expect(screen.queryByText(/Versões salvas neste navegador/)).toBeNull();
+
+  fireEvent.click(screen.getByRole('link', { name: 'Ateliê de todas as bancas' }));
+  expect(screen.getByLabelText('Primeira versão da redação')).toHaveValue('Rascunho geral legado.');
+  fireEvent.click(screen.getByRole('link', { name: 'Prática Famerp' }));
+  expect(screen.getByLabelText('Primeira versão da redação')).toHaveValue('Texto original de treino.');
+  expect(screen.getByText('Versões salvas neste navegador (1)')).toBeInTheDocument();
+});
+
+it('abre o guia da Unifesp e corrige um tema de prova pelo contexto histórico escolhido', async () => {
+  render(<MemoryRouter initialEntries={['/redacao?banca=Unifesp&guia=1']}><Redacao /></MemoryRouter>);
+  expect(screen.getByRole('tab', { name: 'Unifesp' })).toHaveAttribute('aria-selected', 'true');
+  fireEvent.click(screen.getByRole('button', { name: 'Escrever e Reescrever' }));
+  fillDraft();
+  const edition = medicineEssayGuides.Unifesp.themes.find(item => item.year === 2025)!;
+  fireEvent.change(screen.getByLabelText('Tema de prova por edição'), { target: { value: '2025' } });
+  expect(screen.getByLabelText('Tema da redação')).toHaveValue(edition.theme);
+  expect(screen.getByLabelText('Primeira versão da redação')).toHaveValue('');
+  expect(screen.getByText('Versões salvas neste navegador (1)')).toBeInTheDocument();
+
+  fireEvent.change(screen.getByLabelText('Primeira versão da redação'), { target: { value: 'Texto para a proposta histórica.' } });
+  fireEvent.click(screen.getByRole('button', { name: 'Corrigir com IA' }));
+  await screen.findByText('Ruptura original');
+  expect(mocks.request).toHaveBeenCalledWith('answer-correction', expect.objectContaining({ board: 'Unifesp', question: expect.stringContaining('Tema histórico de Unifesp 2025') }));
+  expect(mocks.request.mock.calls[0][1].question).toContain('referência formativa');
+});
+
+it('envia apenas o ponto de redação escolhido pela estudante ao Caderno e abre o registro', async () => {
+  mocks.uid = 'a';
+  mocks.addError.mockReset().mockResolvedValue(undefined);
+  vi.stubGlobal('crypto', webcrypto);
+  try {
+    render(<MemoryRouter initialEntries={['/redacao?banca=Famerp']}><Redacao /></MemoryRouter>);
+    fireEvent.change(screen.getByLabelText('Tema de prova por edição'), { target: { value: '2026' } });
+    fireEvent.change(screen.getByLabelText('Primeira versão da redação'), { target: { value: 'Texto particular da estudante.' } });
+    fireEvent.click(screen.getByRole('button', { name: 'Corrigir com IA' }));
+    await screen.findByText('Ruptura original');
+    expect(mocks.addError).not.toHaveBeenCalled();
+    const saveButton = screen.getByRole('button', { name: 'Salvar ponto no Caderno de Erros' });
+    expect(saveButton).toBeDisabled();
+    fireEvent.change(screen.getByLabelText('Critério para revisar'), { target: { value: 'B' } });
+    fireEvent.change(screen.getByLabelText('O que você quer corrigir na próxima tentativa?'), { target: { value: 'Explicar o vínculo entre a evidência e a tese.' } });
+    const form = saveButton.closest('form')!;
+    fireEvent.submit(form);
+    fireEvent.submit(form);
+    const saved = await screen.findByRole('link', { name: 'Abrir no Caderno de Erros' });
+    expect(mocks.addError).toHaveBeenCalledTimes(1);
+    expect(mocks.addError).toHaveBeenCalledWith('a', expect.objectContaining({
+      id: expect.stringMatching(/^essay-[a-f0-9]{64}$/), topicId: 'por_red_argumentacao', questionId: '',
+      examBoard: 'Famerp', examYear: 2026, type: 'unknown', notes: 'Explicar o vínculo entre a evidência e a tese.',
+    }), { onlyIfMissing: true });
+    expect(JSON.stringify(mocks.addError.mock.calls[0][1])).not.toContain('Texto particular da estudante');
+    expect(saved).toHaveAttribute('href', `/erros?banca=Famerp&registro=${mocks.addError.mock.calls[0][1].id}`);
+  } finally { vi.unstubAllGlobals(); }
 });

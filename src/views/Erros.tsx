@@ -1,5 +1,5 @@
 import { useStudyDataRevision } from '../hooks/useStudyDataRevision';
-import { useSearchParams } from 'react-router-dom';
+import { Link, useSearchParams } from 'react-router-dom';
 import React, { useEffect, useMemo, useState } from 'react';
 import { mockErrorLogs, mockTopics } from '../data/mockData';
 import { ErrorLog } from '../types';
@@ -11,7 +11,12 @@ import { AiText } from '../components/AiText';
 import { BookX, Plus, Sparkles, CloudOff, Stethoscope, ChevronDown } from 'lucide-react';
 import { ErrorDetail } from '../components/ErrorDetail';
 import { useSummaryProgress } from '../hooks/useSummaryProgress';
+import { useQuestions } from '../hooks/useQuestions';
 import { interactiveSummaries } from '../data/interactiveSummaries';
+import { discursiveQuestions } from '../data/discursiveQuestions';
+import { canonicalExamBoard } from '../lib/questionExamFilters';
+import { resolveErrorExamSource } from '../lib/errorExamSource';
+import { medicineReviewPath } from '../lib/medicinePreparation';
 import SummaryErrorsPanel from '../components/SummaryErrorsPanel';
 import { Panel } from '../components/ui/Panel';
 import { PALETTES, PALETTE_INK } from '../prototypes/NucleoInstrumentalPrototype';
@@ -23,14 +28,20 @@ const OUTCOME_LABELS: Record<NonNullable<ErrorLog['outcomeRating']>, string> = {
   ainda_dificil: 'Ainda difícil',
 };
 
+const BOARD_FILTERS = ['Famerp', 'Unifesp'] as const;
+const EMPTY_LOGS: ErrorLog[] = [];
+const discursiveById = new Map(discursiveQuestions.map(question => [question.id, question]));
 
 export default function Erros() {
   const { user, isConnected } = useAuth();
+  const userId = user?.uid ?? null;
   const dataRevision = useStudyDataRevision(user?.uid, 'errors');
   const [searchParams, setSearchParams] = useSearchParams();
   const selectedRecord = searchParams.get('registro');
+  const scopeBoard = BOARD_FILTERS.find(board => canonicalExamBoard(board) === canonicalExamBoard(searchParams.get('banca') ?? ''));
   const { progress: summaryProgress } = useSummaryProgress();
-  const [logs, setLogs] = useState<ErrorLog[]>(mockErrorLogs);
+  const [snapshot, setSnapshot] = useState({ userId: null as string | null, logs: mockErrorLogs });
+  const logs = snapshot.userId === userId ? snapshot.logs : userId ? EMPTY_LOGS : mockErrorLogs;
   const [typeFilter, setTypeFilter] = useState<ErrorLog['type'] | 'all'>('all');
   const [showForm, setShowForm] = useState(false);
   const [form, setForm] = useState({ topicId: mockTopics[0].id, type: 'conceptual' as ErrorLog['type'], notes: '' });
@@ -38,42 +49,66 @@ export default function Erros() {
   const [generatingHypothesisFor, setGeneratingHypothesisFor] = useState<string | null>(null);
   const [openId, setOpenId] = useState<string | null>(selectedRecord);
   const [showResolved, setShowResolved] = useState(false);
+  // Registros novos já trazem a banca. O banco integral só é necessário
+  // para identificar a origem de uma questão anterior a esse campo.
+  const needsCatalog = Boolean(userId && logs.some(log =>
+    (scopeBoard || log.id === openId) && !log.examBoard && log.questionId &&
+    !log.questionId.startsWith('manual_') && !discursiveById.has(log.questionId)));
+  const [loadCatalog, setLoadCatalog] = useState(false);
+  useEffect(() => { if (needsCatalog) setLoadCatalog(true); }, [needsCatalog]);
+  const { questions, loading: questionsLoading } = useQuestions(false, loadCatalog);
   useEffect(() => { if (selectedRecord) setOpenId(selectedRecord); }, [selectedRecord]);
 
   useEffect(() => {
-    if (!user) {
-      setLogs(mockErrorLogs);
-      setSyncError(null);
-      return;
-    }
+    setSyncError(null);
+    if (!userId) return;
     let cancelled = false;
-    getUserErrorLogs(user.uid)
+    getUserErrorLogs(userId)
       .then((data) => {
-        if (!cancelled) setLogs(data);
+        if (!cancelled) setSnapshot({ userId, logs: data });
       })
       .catch((error) => {
         console.error('Failed to load error logs:', error);
-        if (!cancelled) setSyncError('Não foi possível carregar seus erros salvos. Mostrando dados de demonstração.');
+        if (!cancelled) setSyncError('Não foi possível carregar seus erros salvos. Tente abrir o Caderno de novo.');
       });
     return () => {
       cancelled = true;
     };
-  }, [user, dataRevision]);
+  }, [userId, dataRevision]);
+
+  const questionById = useMemo(() => new Map(questions.map(question => [question.id, question])), [questions]);
+  const examSources = useMemo(() => new Map(logs.map(log => [
+    log.id,
+    resolveErrorExamSource(log, questionById.get(log.questionId) ?? discursiveById.get(log.questionId)),
+  ])), [logs, questionById]);
+  const scopeLogs = useMemo(() => {
+    if (!scopeBoard) return logs;
+    if (!userId) return EMPTY_LOGS;
+    return logs.filter(log => examSources.get(log.id)?.board === canonicalExamBoard(scopeBoard));
+  }, [examSources, logs, scopeBoard, userId]);
+  const loading = Boolean(userId && !syncError && (snapshot.userId !== userId || (needsCatalog && (!loadCatalog || questionsLoading))));
+
+  const setLogs = (update: (records: ErrorLog[]) => ErrorLog[]) => {
+    setSnapshot(previous => {
+      const current = previous.userId === userId ? previous.logs : userId ? EMPTY_LOGS : mockErrorLogs;
+      return { userId, logs: update(current) };
+    });
+  };
 
   const filtered = useMemo(
-    () => selectedRecord ? logs.filter((log) => log.id === selectedRecord) : logs
+    () => selectedRecord ? scopeLogs.filter((log) => log.id === selectedRecord) : scopeLogs
       .filter((l) => (showResolved ? Boolean(l.resolvedAt) : !l.resolvedAt))
       .filter((l) => typeFilter === 'all' || l.type === typeFilter),
-    [logs, typeFilter, selectedRecord, showResolved]
+    [scopeLogs, typeFilter, selectedRecord, showResolved]
   );
 
   const countsByType = useMemo(() => {
     const counts: Partial<Record<ErrorLog['type'], number>> = {};
-    logs.filter((l) => !l.resolvedAt).forEach((l) => {
+    scopeLogs.filter((l) => Boolean(l.resolvedAt) === showResolved).forEach((l) => {
       counts[l.type] = (counts[l.type] ?? 0) + 1;
     });
     return counts;
-  }, [logs]);
+  }, [scopeLogs, showResolved]);
 
   const addLog = async () => {
     if (!form.notes.trim()) return;
@@ -182,7 +217,7 @@ export default function Erros() {
           <p>Diagnóstico por tipo de erro, causa raiz e intervenção — cada registro vira insumo para o motor de repetição.</p>
         </div>
         <div className="ni-state">
-          <i /> {logs.length} {logs.length === 1 ? 'erro registrado' : 'erros registrados'}
+          <i /> {scopeLogs.length} {scopeLogs.length === 1 ? 'erro registrado' : 'erros registrados'}
         </div>
       </div>
 
@@ -196,6 +231,26 @@ export default function Erros() {
 
       {/* Actions & Filters */}
       <div className="flex items-center justify-between gap-3 flex-wrap mb-4">
+        <label className="crivo-topic-filter">
+          <span>Banca</span>
+          <select value={scopeBoard ?? ''} onChange={event => {
+            const board = event.target.value;
+            setTypeFilter('all');
+            setShowResolved(false);
+            setShowForm(false);
+            setSearchParams(previous => {
+              const next = new URLSearchParams(previous);
+              next.delete('registro');
+              if (board) next.set('banca', board);
+              else next.delete('banca');
+              return next;
+            });
+          }}>
+            <option value="">Todas as bancas</option>
+            {BOARD_FILTERS.map(board => <option key={board}>{board}</option>)}
+          </select>
+        </label>
+        {scopeBoard && <Link className="inline-flex min-h-11 items-center text-sm underline" to={medicineReviewPath(scopeBoard, selectedRecord ?? undefined)}>Ver revisitas da {scopeBoard}</Link>}
         <div className="ni-subjects" style={{ margin: 0 }}>
           <button
             onClick={() => setTypeFilter('all')}
@@ -205,7 +260,7 @@ export default function Erros() {
                 : undefined
             }
           >
-            Todos ({logs.length})
+            Todos ({scopeLogs.filter(log => Boolean(log.resolvedAt) === showResolved).length})
           </button>
           {Object.entries(TYPE_LABELS).map(([value, label]) => {
             const count = countsByType[value as ErrorLog['type']];
@@ -227,17 +282,17 @@ export default function Erros() {
           })}
         </div>
 
-        <button
+        {!scopeBoard && <button
           onClick={() => setShowForm((s) => !s)}
           className="inline-flex items-center px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-[var(--action-primary)] text-[var(--text-inverse)] hover:bg-action-primary-hover transition-colors"
         >
           <Plus className="w-3.5 h-3.5 mr-1.5" />
           Registrar erro
-        </button>
+        </button>}
       </div>
 
       {/* Manual log form */}
-      {showForm && (
+      {showForm && !scopeBoard && (
         <Panel subject="História" className="ni-panel p-6 space-y-4 mb-4">
           <h3 className="font-display font-medium text-base text-[var(--text)]">Novo Registro de Erro</h3>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -294,17 +349,27 @@ export default function Erros() {
         </Panel>
       )}
 
-      {selectedRecord && <div className="ni-panel p-3 mb-3 text-sm"><p>Registro selecionado pela revisita: {selectedRecord}</p><button type="button" className="underline" onClick={() => setSearchParams({})}>Mostrar todos os registros</button></div>}
+      {selectedRecord && (
+        <div className="ni-panel p-3 mb-3 text-sm">
+          <p>Registro selecionado pela revisita</p>
+          <button type="button" className="ni-link min-h-11" onClick={() => setSearchParams(previous => {
+            const next = new URLSearchParams(previous);
+            next.delete('registro');
+            return next;
+          })}>Voltar à lista de erros</button>
+        </div>
+      )}
       {!selectedRecord && (
         <div role="tablist" aria-label="Situação dos erros" className="flex gap-2 mb-3">
-          <button type="button" role="tab" aria-selected={!showResolved} onClick={() => setShowResolved(false)} className={`px-3 py-1.5 rounded-lg text-xs border ${!showResolved ? 'bg-[var(--action-primary)] text-[var(--text-inverse)] border-transparent' : 'border-[var(--line)]'}`}>Ativos ({logs.filter((l) => !l.resolvedAt).length})</button>
-          <button type="button" role="tab" aria-selected={showResolved} onClick={() => setShowResolved(true)} className={`px-3 py-1.5 rounded-lg text-xs border ${showResolved ? 'bg-[var(--action-primary)] text-[var(--text-inverse)] border-transparent' : 'border-[var(--line)]'}`}>Superados ({logs.filter((l) => l.resolvedAt).length})</button>
+          <button type="button" role="tab" aria-selected={!showResolved} onClick={() => setShowResolved(false)} className={`min-h-11 px-3 py-1.5 rounded-lg text-xs border ${!showResolved ? 'bg-[var(--action-primary)] text-[var(--text-inverse)] border-transparent' : 'border-[var(--line)]'}`}>Ativos ({scopeLogs.filter((l) => !l.resolvedAt).length})</button>
+          <button type="button" role="tab" aria-selected={showResolved} onClick={() => setShowResolved(true)} className={`min-h-11 px-3 py-1.5 rounded-lg text-xs border ${showResolved ? 'bg-[var(--action-primary)] text-[var(--text-inverse)] border-transparent' : 'border-[var(--line)]'}`}>Superados ({scopeLogs.filter((l) => l.resolvedAt).length})</button>
         </div>
       )}
       {/* List of error logs */}
       <div className="space-y-3">
         {filtered.map((log) => {
           const topic = mockTopics.find((t) => t.id === log.topicId);
+          const source = examSources.get(log.id);
           const subPalette = PALETTES[topic?.subject ?? 'História'] ?? PALETTES.História;
           const SubjIcon = SUBJECT_ICONS[topic?.subject ?? 'História'] ?? BookX;
 
@@ -333,6 +398,7 @@ export default function Erros() {
                 </span>
               </button>
 
+              {source && <p className="text-xs text-[var(--dim)] mb-2">{source.board}{source.year ? ` · ${source.year}` : ''}</p>}
               <p className="text-xs text-[var(--text)] leading-relaxed mb-1">{log.breakPoint || log.notes}</p>
               {log.breakPoint && log.notes && (
                 <p className="text-[11px] text-[var(--dim)] mb-2">{log.notes}</p>
@@ -345,7 +411,7 @@ export default function Erros() {
               )}
 
               {openId === log.id && (
-                <ErrorDetail log={log} onUpdate={updateLog} onExplain={(l) => void explainLog(l)} explaining={generatingHypothesisFor === log.id} />
+                <ErrorDetail log={log} objectiveQuestion={questionById.get(log.questionId)} onUpdate={updateLog} onExplain={(l) => void explainLog(l)} explaining={generatingHypothesisFor === log.id} />
               )}
 
               {openId !== log.id && log.aiHypothesis && (
@@ -415,15 +481,25 @@ export default function Erros() {
         })}
 
         {filtered.length === 0 && (
-          <div className="text-center py-12 border border-dashed border-[var(--line)] rounded-xl text-[var(--dim)] text-xs">
-            {showResolved ? 'Nenhum erro superado ainda. Quando refizer e acertar, marque o erro como superado.' : 'Nenhum erro ativo nessa categoria.'}
+          <div className="text-center py-12 border border-dashed border-[var(--line)] rounded-xl text-[var(--dim)] text-xs px-4">
+            <p role="status">
+              {loading ? 'Carregando registros…'
+                : syncError && snapshot.userId !== userId ? 'Registros indisponíveis agora.'
+                : selectedRecord ? 'O registro desta revisita não foi encontrado.'
+                : scopeBoard && !userId ? `Entre na sua conta para ver seus registros de ${scopeBoard}.`
+                : showResolved ? 'Nenhum erro superado ainda. Quando refizer e acertar, marque o erro como superado.'
+                : 'Nenhum erro ativo nessa categoria.'}
+            </p>
+            {scopeBoard && !loading && !selectedRecord && (
+              <Link to={`/questoes?board=${canonicalExamBoard(scopeBoard)}`} className="ni-link inline-flex min-h-11 items-center text-sm">Treinar questões de {scopeBoard}</Link>
+            )}
           </div>
         )}
       </div>
 
       {/* Depois da lista principal: os erros dos resumos são outra fonte e só
           aparecem quando existem. */}
-      <div className="mt-8"><SummaryErrorsPanel progress={summaryProgress} summaries={interactiveSummaries} /></div>
+      {!scopeBoard && <div className="mt-8"><SummaryErrorsPanel progress={summaryProgress} summaries={interactiveSummaries} /></div>}
     </div>
   );
 }
