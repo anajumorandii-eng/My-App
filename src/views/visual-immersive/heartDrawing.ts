@@ -1,6 +1,7 @@
 import { connectProjectedLabel, measureProjectedDiagram } from './immersiveLayout';
 import { paintBackdrop, type ImmersiveFrame } from './immersiveStage';
-import { drawCutaway } from './heartCutaway';
+import { drawCutaway, type Landmark } from './heartCutaway';
+import type { CycleSample } from './cardiacCycle';
 import type { HeartView, HeartVolume } from './heartVolume';
 
 export function paintHeart(
@@ -11,15 +12,17 @@ export function paintHeart(
   hotspot: HTMLButtonElement | null,
   volume: HeartVolume | null,
   cutaway: HTMLImageElement | null,
-  selected: Parameters<typeof drawCutaway>[6],
+  selected: Landmark | undefined,
+  beat: CycleSample,
 ) {
   paintBackdrop(frame, []);
   if (!shell) return;
 
   const { ctx, width, rotation, tilt, zoom, still, elapsed, pal } = frame;
-  const diagram = measureProjectedDiagram(shell, width, 318, 418);
-  const available = Math.min(diagram.width, diagram.height);
-  const size = volume ? available : available * (.94 + (zoom - 1) * .48);
+  const diagram = measureProjectedDiagram(shell, width, 302, 450);
+  const size = volume
+    ? Math.min(diagram.width, diagram.height)
+    : Math.min(diagram.width / .79, diagram.height) * (.98 + (zoom - 1) * .44);
   const x = diagram.x + (diagram.width - size) / 2;
   const y = diagram.y + (diagram.height - size) / 2;
 
@@ -28,11 +31,12 @@ export function paintHeart(
     const position = volume.draw({
       size: Math.max(1, Math.round(size * Math.min(1.5, window.devicePixelRatio || 1))),
       yaw: rotation, tilt, zoom: 1 + (zoom - 1) * .65, still, elapsed, view, inspect,
+      contraction: Math.round(beat.ventricular * 40) / 40, moment: beat.moment.id,
     });
     ctx.drawImage(volume.canvas, x, y, size, size);
     anchor = { x: x + size * position.x, y: y + size * position.y };
   } else if (cutaway?.complete && cutaway.naturalWidth) {
-    anchor = drawCutaway(ctx, cutaway, x, y, size, view, selected, elapsed, still);
+    anchor = drawCutaway(ctx, cutaway, x, y, size, view, selected, beat);
   } else {
     return;
   }

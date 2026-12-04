@@ -347,6 +347,7 @@ export function ImmersiveShell(props: {
   /** Nome do objeto nos botões de câmera: "Girar molécula", "Girar cena". */
   objeto: string;
   rotationAvailable?: boolean;
+  motionInReadout?: boolean;
   /** O que a etapa atual mostra, quando difere do que está em `phases` (cenário alternativo). */
   reading?: { number: string; unit: string };
   label?: string;
@@ -362,6 +363,9 @@ export function ImmersiveShell(props: {
   const label = props.label ?? data.label;
   const reading = props.reading ?? { number: data.number, unit: data.unit };
   const { paused, reduced, tema, zoomed, previsao } = state;
+  const motionControl = <button type="button" className="cr-motion" disabled={reduced} aria-pressed={paused || reduced} onClick={() => state.setPaused(value => !value)}>
+            <span aria-hidden="true">{paused || reduced ? '▷' : 'Ⅱ'}</span> {reduced ? 'Movimento reduzido' : paused ? 'Retomar movimento' : 'Pausar movimento'}
+          </button>;
   return <section className="crivo-immersion" data-tema={tema} data-materia={state.materia} style={variaveisDaCasca(state.materia, tema) as React.CSSProperties} aria-label={props.sectionLabel}>
     <div className="cr-shell" ref={refs.shell}>
       <canvas ref={refs.canvas} className="cr-canvas" role="img" aria-label={props.canvasLabel} />
@@ -390,6 +394,7 @@ export function ImmersiveShell(props: {
             </p>}
             <p className="cr-description" aria-live="polite">{props.text ?? data.text}</p>
             {state.detail && <p className="cr-detail">{props.detailText ?? data.detail}</p>}
+            {props.motionInReadout && motionControl}
             {props.children}
           </div>
           {data.predict && <div className="cr-predict" role="group" aria-label="Antes de avançar, preveja">
@@ -406,9 +411,7 @@ export function ImmersiveShell(props: {
           </button>)}
         </nav>
         <div className="cr-foot">
-          <button type="button" className="cr-motion" disabled={reduced} aria-pressed={paused || reduced} onClick={() => state.setPaused(value => !value)}>
-            <span aria-hidden="true">{paused || reduced ? '▷' : 'Ⅱ'}</span> {reduced ? 'Movimento reduzido' : paused ? 'Retomar movimento' : 'Pausar movimento'}
-          </button>
+          {!props.motionInReadout && motionControl}
           <button type="button" className="cr-motion cr-tema" aria-pressed={tema === 'noite'} onClick={state.alternarTinta}>
             <span aria-hidden="true">◐</span> {tema === 'noite' ? 'Ver em caderno' : 'Ver em noite'}
           </button>
