@@ -65,9 +65,9 @@ export function VisualArtifact({
   const vista = escolha.id === summary.id ? escolha.vista : 'cena';
   const setVista = (nova: 'cena' | 'esquema') => setEscolha({ id: summary.id, vista: nova });
   const mostraEsquema = !temPalco || vista === 'esquema';
-  // A PCR já tem uma cena própria. O esquema de Biotecnologia organiza os
-  // assuntos da leitura, em vez de abrir outro laboratório da mesma reação.
-  const mostraPercurso = summary.id === 'summary-biologia-biotecnologia' && mode === 'explorar' && vista === 'esquema';
+  const usaPercursoEditorial = summary.id === 'summary-biologia-biotecnologia'
+    || summary.id === 'summary-biologia-coracao-e-vasos-sanguineos';
+  const mostraPercurso = usaPercursoEditorial && mode === 'explorar' && vista === 'esquema';
 
   return (
     <div data-visual-representation={representation} data-study-artifact-mode={mode}

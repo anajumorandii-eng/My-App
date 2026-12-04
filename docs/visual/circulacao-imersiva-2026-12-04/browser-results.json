@@ -1,0 +1,54 @@
+[
+  {
+    "name": "celular-estreito",
+    "width": 360,
+    "height": 800,
+    "dark": false,
+    "reduced": true,
+    "sizes": {
+      "viewport": 360,
+      "page": 360
+    },
+    "errors": [],
+    "networkErrors": []
+  },
+  {
+    "name": "celular",
+    "width": 390,
+    "height": 844,
+    "dark": false,
+    "reduced": false,
+    "sizes": {
+      "viewport": 390,
+      "page": 390
+    },
+    "errors": [],
+    "networkErrors": []
+  },
+  {
+    "name": "tablet",
+    "width": 834,
+    "height": 1112,
+    "dark": true,
+    "reduced": true,
+    "sizes": {
+      "viewport": 834,
+      "page": 834
+    },
+    "errors": [],
+    "networkErrors": []
+  },
+  {
+    "name": "desktop",
+    "width": 1366,
+    "height": 900,
+    "dark": false,
+    "reduced": false,
+    "sizes": {
+      "viewport": 1366,
+      "page": 1366
+    },
+    "errors": [],
+    "networkErrors": []
+  }
+]

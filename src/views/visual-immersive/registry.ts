@@ -92,6 +92,7 @@ const arithmeticScenes = {
 /** Cenas autorais em canvas, carregadas sob demanda pelo ID exato do capítulo. */
 export const IMMERSIVE_SCENES: Record<string, LazyExoticComponent<ComponentType<ImmersiveSceneProps>>> = {
   'summary-biologia-biotecnologia': lazy(() => import('./PcrImmersion')),
+  'summary-biologia-coracao-e-vasos-sanguineos': lazy(() => import('./HeartImmersion')),
   // Segunda cena, para testar a linguagem fora da Biologia. Aqui a cena é o
   // capítulo inteiro: fluxo, sentido da corrente e o caso do ímã parado.
   'summary-fisica-inducao-eletromagnetica-lei-de-lenz': lazy(() => import('./LenzImmersion')),
