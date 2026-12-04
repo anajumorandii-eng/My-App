@@ -65,8 +65,8 @@ export function VisualArtifact({
   const vista = escolha.id === summary.id ? escolha.vista : 'cena';
   const setVista = (nova: 'cena' | 'esquema') => setEscolha({ id: summary.id, vista: nova });
   const mostraEsquema = !temPalco || vista === 'esquema';
-  const usaPercursoEditorial = summary.id === 'summary-biologia-biotecnologia'
-    || summary.id === 'summary-biologia-coracao-e-vasos-sanguineos';
+  const temCorteAnatomico = summary.id === 'summary-biologia-coracao-e-vasos-sanguineos';
+  const usaPercursoEditorial = summary.id === 'summary-biologia-biotecnologia' || temCorteAnatomico;
   const mostraPercurso = usaPercursoEditorial && mode === 'explorar' && vista === 'esquema';
 
   return (
@@ -74,7 +74,7 @@ export function VisualArtifact({
       data-humanities-workspace={summary.subject === 'Geografia' ? 'geography' : summary.subject === 'História' ? 'history' : undefined}>
       <ChapterSceneFrame chapterId={summary.id} subject={summary.subject} title={summary.title} topic={summary.topic} showComparison={!mostraPercurso}
         lead={temPalco ? <div className="vs-vista-toggle" role="group" aria-label="Vista do capítulo">
-          <button type="button" aria-pressed={vista === 'cena'} onClick={() => setVista('cena')}><Box aria-hidden="true" />Cena 3D</button>
+          <button type="button" aria-pressed={vista === 'cena'} onClick={() => setVista('cena')}><Box aria-hidden="true" />{temCorteAnatomico ? 'Cena anatômica' : 'Cena 3D'}</button>
           <button type="button" aria-pressed={vista === 'esquema'} onClick={() => setVista('esquema')}><LayoutPanelTop aria-hidden="true" />Esquema</button>
         </div> : undefined}>
       {closeFocus => <>
