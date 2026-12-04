@@ -346,6 +346,7 @@ export function ImmersiveShell(props: {
   watermark: string;
   /** Nome do objeto nos botões de câmera: "Girar molécula", "Girar cena". */
   objeto: string;
+  rotationAvailable?: boolean;
   /** O que a etapa atual mostra, quando difere do que está em `phases` (cenário alternativo). */
   reading?: { number: string; unit: string };
   label?: string;
@@ -372,13 +373,13 @@ export function ImmersiveShell(props: {
       <div className="cr-watermark" aria-hidden="true">{props.watermark}</div>
       <div className="cr-temp"><span className="cr-temp-number">{reading.number}</span><span className="cr-temp-caption">{reading.unit}</span></div>
       <div className="cr-tools">
-        <button type="button" className="cr-tool" aria-label={`Girar ${props.objeto}`} onClick={() => { state.turn.current += 1; }}>↻</button>
+        <button type="button" className="cr-tool" disabled={props.rotationAvailable === false} aria-label={`Girar ${props.objeto}`} onClick={() => { state.turn.current += 1; }}>↻</button>
         <button type="button" className="cr-tool" aria-label={`${zoomed ? 'Afastar' : 'Aproximar'} ${props.objeto}`} aria-pressed={zoomed} onClick={() => state.setZoomed(value => !value)}>{zoomed ? '−' : '＋'}</button>
       </div>
       <button type="button" ref={refs.hotspot} className="cr-label" aria-label={`Inspecionar ${label.toLowerCase()}`} aria-expanded={state.detail} onClick={() => { state.setDetail(true); state.setZoomed(true); }}>
         <span className="cr-label-dot" /><span className="cr-label-copy">{label}<small>{props.hotspotHint ?? 'Toque para explorar'}</small></span>
       </button>
-      <div className="cr-view-note">Arraste para girar · Toque para explorar</div>
+      <div className="cr-view-note">{props.rotationAvailable === false ? 'Toque para explorar' : 'Arraste para girar · Toque para explorar'}</div>
       <div className="cr-bottom">
         <div className="cr-readout">
           <div className="cr-copy">
