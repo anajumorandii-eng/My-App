@@ -61,20 +61,30 @@ export function gradingProblems(items: ItemGrade[]): string[] {
 }
 
 /** Um registro no Caderno por critério que não saiu completo. */
-export function errorLogsFromGrading(grading: DiscursiveGrading, question: { id: string; topicId: string; board: string; year: number; topic: string }, date: string, makeId: () => string, studentAnswer?: string): ErrorLog[] {
+export function errorLogsFromGrading(
+  grading: DiscursiveGrading,
+  question: { id: string; topicId: string; board: string; year: number; topic: string },
+  date: string,
+  makeId: () => string,
+  studentAnswer?: string | Readonly<Record<string, string>>,
+): ErrorLog[] {
   const logs: ErrorLog[] = [];
-  for (const item of grading.items) for (const check of item.checks) {
-    if (check.verdict === 'completo' || !check.where) continue;
-    logs.push({
-      id: makeId(), topicId: question.topicId, questionId: question.id, date, type: check.where,
-      // 'media', não 'confirmado': é o diagnóstico dela contra a lista, sem
-      // uma explicação validada (regra do Caderno de Erros).
-      confidence: 'media',
-      breakPoint: check.text,
-      // A resposta dela, para o Caderno mostrar o que foi escrito ao abrir o erro.
-      ...(studentAnswer?.trim() ? { evidence: studentAnswer.trim().slice(0, 2000) } : {}),
-      notes: `${question.board} ${question.year}, ${question.topic}, item ${item.letter}: critério ${check.verdict === 'parcial' ? 'parcial' : 'em falta'}, "${check.text}". Onde: ${MISS_LABELS[check.where].label.toLowerCase()}.`,
-    });
+  for (const item of grading.items) {
+    const rawAnswer = typeof studentAnswer === 'string' ? studentAnswer : studentAnswer?.[item.letter];
+    const evidence = rawAnswer?.trim().slice(0, 2000);
+    for (const check of item.checks) {
+      if (check.verdict === 'completo' || !check.where) continue;
+      logs.push({
+        id: makeId(), topicId: question.topicId, questionId: question.id, date, type: check.where,
+        examBoard: question.board,
+        examYear: question.year,
+        // A estudante marcou onde perdeu o ponto, mas ainda não confirmou a explicação da causa.
+        confidence: 'media',
+        breakPoint: check.text,
+        ...(evidence ? { evidence } : {}),
+        notes: `${question.board} ${question.year}, ${question.topic}, item ${item.letter}: critério ${check.verdict === 'parcial' ? 'parcial' : 'em falta'}, "${check.text}". Onde: ${MISS_LABELS[check.where].label.toLowerCase()}.`,
+      });
+    }
   }
   return logs;
 }
@@ -94,13 +104,13 @@ export function missSummary(attempts: Pick<DiscursiveAttempt, 'grading'>[]): { w
  * escala da banca, ou um percentual de 0 a 100, e devolve null em qualquer
  * outra forma, em vez de mostrar um número inventado em destaque.
  */
-export function parseAiScore(text: string, max = 4): string | null {
+export function parseAiScore(text: string, max: number | null = 4): string | null {
   const line = text.match(/nota estimada\s*:\s*\**\s*([^\n*]+)/i)?.[1]?.trim();
   if (!line) return null;
   const outOf = line.match(/^(\d(?:[.,]5|[.,]0)?)\s*(?:de|\/)\s*(\d)\b/);
   if (outOf) {
     const v = Number(outOf[1].replace(',', '.'));
-    return Number(outOf[2]) === max && v >= 0 && v <= max ? `${outOf[1].replace('.', ',')} de ${max}` : null;
+    return max !== null && Number(outOf[2]) === max && v >= 0 && v <= max ? `${outOf[1].replace('.', ',')} de ${max}` : null;
   }
   const pct = line.match(/^(\d{1,3})\s*%/);
   if (pct) { const v = Number(pct[1]); return v <= 100 ? `${v}%` : null; }

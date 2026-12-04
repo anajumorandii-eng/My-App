@@ -1,18 +1,19 @@
 import React, { useContext, useEffect, useMemo, useRef, useState } from 'react';
-import { UNSAFE_LocationContext } from 'react-router-dom';
+import { Link, UNSAFE_LocationContext } from 'react-router-dom';
 import { discursiveQuestions, boardExamStructure } from '../data/discursiveQuestions';
 import { expectedChecks } from '../data/expectedChecks';
 import { discursiveMaxScore } from '../lib/discursiveScale';
 import { DiscursiveGrader, HowToGradeGuide } from '../components/DiscursiveGrader';
 import { criterionIds, errorLogsFromGrading, missSummary, MISS_LABELS, parseAiScore, parseCriteriaVerdicts, ratingFromScore, splitIdealAnswer, stripCriteriaBlock, type DiscursiveGrading } from '../lib/discursiveGrading';
 import { addUserErrorLog } from '../lib/userData';
+import { ERROR_TYPE_LABELS } from '../lib/errorLabels';
 import { secondPhaseProtocols } from '../data/resolutionStrategies';
 import { useDiscursiveAttempts } from '../hooks/useDiscursiveAttempts';
 import { useUserMastery } from '../hooks/useUserMastery';
 import { registerStudySelfRating } from '../lib/studySelfRating';
 import { aiErrorMessage, requestAiTextStream } from '../lib/aiClient';
 import { AiText } from '../components/AiText';
-import { DiscursiveQuestion } from '../types';
+import type { DiscursiveQuestion, ErrorLog } from '../types';
 import {
   ClipboardEdit,
   AlertTriangle,
@@ -52,6 +53,20 @@ function fullQuestionText(q: DiscursiveQuestion): string {
     text += '\n' + q.subItems.map((s) => `(${s.letter}) ${s.prompt}`).join('\n');
   }
   return text;
+}
+
+type ItemAnswerDraft = { enabled?: boolean; responses: Record<string, string> };
+const ANSWER_LIMIT = 12000;
+const isItemAnswerDraft = (draft: unknown): draft is ItemAnswerDraft => {
+  if (!draft || typeof draft !== 'object') return false;
+  const { enabled, responses } = draft as Partial<ItemAnswerDraft>;
+  return (enabled === undefined || typeof enabled === 'boolean') &&
+    !!responses && typeof responses === 'object' && !Array.isArray(responses) &&
+    Object.values(responses).every(value => typeof value === 'string');
+};
+
+function formatItemAnswer(letter: string, value: string) {
+  return `Item ${letter.toUpperCase()}: ${value || '(em branco)'}`;
 }
 
 type Rating = 'fraco' | 'mediano' | 'forte';
@@ -128,6 +143,22 @@ function DiscursiveTraining() {
   useAmbienteDaTela(ambiente);
 
   const [answer, setAnswer, answerStatus] = useStudyDraft(`discursiva:${question?.id}:answer`, '', isText);
+  const [itemDraft, setItemDraft, itemDraftStatus] = useStudyDraft<ItemAnswerDraft>(
+    `discursiva:${question?.id}:item-answers`, { responses: {} }, isItemAnswerDraft,
+  );
+  const isUnifesp = question?.board === 'Unifesp';
+  const answerItems = isUnifesp ? question?.subItems ?? [] : [];
+  const canAnswerByItem = answerItems.length > 1;
+  const answerByItem = canAnswerByItem && (itemDraft.enabled ?? !answer.trim());
+  const hasAnswer = answerByItem
+    ? answerItems.some(item => itemDraft.responses[item.letter]?.trim())
+    : Boolean(answer.trim());
+  const studentAnswer = answerByItem
+    ? answerItems.map(item => formatItemAnswer(item.letter, itemDraft.responses[item.letter]?.trim() ?? '')).join('\n\n')
+    : answer;
+  // Reserve space for every label and blank-item marker, including after edits.
+  const itemLabelLength = answerItems.map(item => formatItemAnswer(item.letter, '')).join('\n\n').length;
+  const maxScore = discursiveMaxScore(question?.board);
   const [revealed, setRevealed] = useState(false);
   const [showProtocol, setShowProtocol] = useState(false);
   const [rating, setRating] = useState<Rating | null>(null);
@@ -145,6 +176,7 @@ function DiscursiveTraining() {
   // receber a marcação nova sem misturar com a anterior.
   const aiSuggested = useMemo(() => (checkIds && aiFeedback && !loadingFeedback ? parseCriteriaVerdicts(aiFeedback, checkIds.flat()) : undefined), [checkIds, aiFeedback, loadingFeedback]);
   const feedbackParts = useMemo(() => splitIdealAnswer(stripCriteriaBlock(aiFeedback ?? '')), [aiFeedback]);
+  const aiScore = !loadingFeedback && aiFeedback ? parseAiScore(aiFeedback, maxScore) : undefined;
   const aiSuggestionKey = aiSuggested && Object.keys(aiSuggested).length > 0 ? `ia-${aiFeedback.length}` : 'manual';
 
   const [secondsLeft, setSecondsLeft] = useState((question?.suggestedMinutes ?? 15) * 60);
@@ -215,7 +247,7 @@ function DiscursiveTraining() {
   const saveGrading = async (grading: DiscursiveGrading, toNotebook: boolean) => {
     if (!question || rating || savingRating) return;
     const epoch = feedbackEpoch.current;
-    const value = ratingFromScore(grading.score, discursiveMaxScore(question.board) ?? 4);
+    const value = ratingFromScore(grading.score, maxScore ?? 4);
     const date = new Date().toISOString();
     setSavingRating(true); setFeedbackError(null);
     // A gravação (tentativa, Caderno, domínio) vai até o fim mesmo se ela
@@ -230,7 +262,7 @@ function DiscursiveTraining() {
     }
     let logged = 0; let notebookFailed = false;
     if (toNotebook && user) {
-      const logs = errorLogsFromGrading(grading, current, date, () => `error_${crypto.randomUUID()}`, answer);
+      const logs = errorLogsFromGrading(grading, current, date, () => `error_${crypto.randomUUID()}`, answerByItem ? itemDraft.responses : answer);
       try { await Promise.all(logs.map((log) => addUserErrorLog(user.uid, log))); logged = logs.length; }
       catch { notebookFailed = true; }
     }
@@ -243,8 +275,17 @@ function DiscursiveTraining() {
     else if (!masterySaved) setFeedbackError('A correção foi registrada, mas não foi possível atualizar o domínio. Sua resposta foi preservada.');
   };
 
+  const resetAnswerFeedback = () => {
+    feedbackEpoch.current++;
+    setAiFeedback('');
+    setLoadingFeedback(false);
+    setFeedbackError(null);
+    setRating(null);
+    setGradingResult(null);
+  };
+
   const fetchAiFeedback = async () => {
-    if (!question || !answer.trim()) return;
+    if (!question || !hasAnswer) return;
     const epoch = ++feedbackEpoch.current;
     setLoadingFeedback(true); setFeedbackError(null);
     try {
@@ -257,7 +298,7 @@ function DiscursiveTraining() {
         // inteira e dava como certo quem acertava o raciocínio mas omitia o termo
         // exato ou a unidade que a correção exige.
         modelAnswer: [...question.modelAnswer, ...checksText(question)],
-        studentAnswer: answer,
+        studentAnswer,
         ...(checks ? { criteria: checks.flatMap((item, i) => item.map((c, j) => `${checkIds![i][j]}: ${c}`)) } : {}),
       }, (delta) => {
         acumulado += delta;
@@ -444,6 +485,9 @@ function DiscursiveTraining() {
                 <p>{question.note}</p>
               </div>
             )}
+            {isUnifesp && question.sourceUrl && <p className="mt-3 text-xs text-[var(--dim)]">
+              <a className="underline underline-offset-2 focus-visible:outline focus-visible:outline-2" href={question.sourceUrl} target="_blank" rel="noreferrer">Consultar fonte da questão</a>
+            </p>}
           </div>
 
           {/* Protocol popup */}
@@ -506,12 +550,42 @@ function DiscursiveTraining() {
             </div>
           </div>
 
-          <StudyDraftNotice statuses={[answerStatus, feedbackStatus]} />
+          <StudyDraftNotice statuses={[answerByItem ? itemDraftStatus : answerStatus, feedbackStatus]} />
           <details><summary className="text-sm font-semibold cursor-pointer">Antes da resposta: o que lembro e por que escolho esse caminho?</summary><StudyReflectionPanel topicId={question.topicId} topicName={question.topic} subject={question.subject} /></details>
           <StudyJourneyLinks topicId={question.topicId} />
           {feedbackError && <p role="alert" className="text-sm text-status-error">{feedbackError}</p>}
           {/* Answer textarea */}
-          <div>
+          {canAnswerByItem && <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
+            <Button type="button" size="sm" variant="secondary" className="min-h-11" aria-pressed={answerByItem} disabled={savingRating} onClick={() => {
+              setItemDraft(previous => ({ ...previous, enabled: !answerByItem }));
+              resetAnswerFeedback();
+            }}>Responder por item</Button>
+            <p className="text-xs text-[var(--dim)]">{answerByItem ? 'Um campo para cada item.' : 'Campo único para todos os itens.'}</p>
+          </div>}
+          {answerByItem ? <fieldset className="space-y-3 min-w-0">
+            <legend className="text-xs font-medium text-[var(--dim)] mb-1.5">Sua resposta</legend>
+            {answerItems.map(item => {
+              const value = itemDraft.responses[item.letter] ?? '';
+              const otherAnswerLength = answerItems.reduce((length, other) =>
+                other.letter === item.letter ? length : length + (itemDraft.responses[other.letter]?.length ?? 0),
+              0);
+              return <label key={item.letter} className="block">
+                <span className="text-xs font-medium text-[var(--dim)] mb-1.5 block">Resposta do item {item.letter.toUpperCase()}</span>
+                <textarea
+                  disabled={savingRating}
+                  value={value}
+                  maxLength={Math.max(0, ANSWER_LIMIT - itemLabelLength - otherAnswerLength)}
+                  rows={4}
+                  onChange={event => {
+                    const text = event.target.value;
+                    setItemDraft(previous => ({ ...previous, responses: { ...previous.responses, [item.letter]: text } }));
+                    resetAnswerFeedback();
+                  }}
+                  className="w-full px-4 py-3 rounded-xl border border-[var(--line)] bg-[var(--surface2)] text-xs text-[var(--text)] leading-relaxed focus:outline-none focus:border-[var(--primary)]"
+                />
+              </label>;
+            })}
+          </fieldset> : <div>
             <label htmlFor="answer" className="text-xs font-medium text-[var(--dim)] mb-1.5 block">
               Sua resposta (redija com rigor)
             </label>
@@ -519,13 +593,13 @@ function DiscursiveTraining() {
               id="answer"
               disabled={savingRating}
               value={answer}
-              maxLength={12000}
-              onChange={(e) => { feedbackEpoch.current++; setAnswer(e.target.value); setAiFeedback(''); setLoadingFeedback(false); setFeedbackError(null); setRating(null); }}
+              maxLength={ANSWER_LIMIT}
+              onChange={e => { setAnswer(e.target.value); resetAnswerFeedback(); }}
               rows={8}
               placeholder="Escreva sua resposta como se estivesse na prova — demonstre o raciocínio e os passos intermediários."
               className="w-full px-4 py-3 rounded-xl border border-[var(--line)] bg-[var(--surface2)] text-xs text-[var(--text)] leading-relaxed focus:outline-none focus:border-[var(--primary)]"
             />
-          </div>
+          </div>}
 
           {checks && !revealed && <HowToGradeGuide />}
 
@@ -536,12 +610,13 @@ function DiscursiveTraining() {
               className="w-full flex items-center justify-center py-2.5 border border-[var(--primary)] subject-text rounded-xl text-xs font-semibold hover:bg-[var(--surface2)] transition-colors"
             >
               <Eye className="w-4 h-4 mr-2" />
-              Revelar gabarito comentado
+              {isUnifesp ? 'Revelar resposta-modelo' : 'Revelar gabarito comentado'}
             </button>
           ) : (
             <div className="space-y-4">
               <div className="p-4 rounded-xl border border-emerald-500/30 bg-emerald-500/10 text-xs leading-relaxed text-[var(--text)]">
-                <p className="font-semibold text-emerald-800 dark:text-emerald-300 mb-2">{checks ? 'Resposta esperada' : 'Pontos esperados na resposta'}</p>
+                <p className="font-semibold text-emerald-800 dark:text-emerald-300 mb-2">{isUnifesp ? 'Resposta-modelo do CRIVO' : checks ? 'Resposta esperada' : 'Pontos esperados na resposta'}</p>
+                {isUnifesp && <p className="mb-2 text-[var(--dim)]">Referência de estudo elaborada pelo CRIVO. O gabarito oficial e os critérios da banca são fontes distintas.</p>}
                 <ul className="space-y-1.5">
                   {question.modelAnswer.map((m, i) => (
                     <li key={i} className="flex items-start">
@@ -553,7 +628,7 @@ function DiscursiveTraining() {
                 {checks && (
                   <div className="mt-3 pt-3 border-t border-emerald-500/30">
                     <p className="font-semibold text-emerald-800 dark:text-emerald-300 mb-1">O que o corretor confere</p>
-                    <p className="text-[11px] text-[var(--dim)] mb-2">Lista do CRIVO no formato das respostas esperadas da Vunesp (termo exato, justificativa curta, conta com unidade), conferida questão por questão com a resolução comentada do Etapa.</p>
+                    <p className="text-[11px] text-[var(--dim)] mb-2">Critérios de treino do CRIVO para conferir a resposta item por item. A distribuição dos pontos é uma estimativa.</p>
                     {checks.map((item, i) => (
                       <div key={i} className="mb-1.5">
                         <p className="font-medium">Item {question.subItems?.[i]?.letter ?? i + 1}</p>
@@ -567,18 +642,18 @@ function DiscursiveTraining() {
               {(!aiFeedback || feedbackError) && (
                 <button
                   onClick={fetchAiFeedback}
-                  disabled={loadingFeedback || savingRating || !answer.trim()}
+                  disabled={loadingFeedback || savingRating || !hasAnswer}
                   className="w-full flex items-center justify-center py-2.5 border border-[var(--primary)] subject-text rounded-xl font-semibold text-xs hover:bg-[var(--surface2)] disabled:opacity-50 transition-colors"
                 >
                   <Sparkles className={`w-3.5 h-3.5 mr-1.5 ${loadingFeedback ? 'animate-pulse' : ''}`} />
-                  {loadingFeedback ? 'Corrigindo com IA...' : answer.trim() ? 'Corrigir minha resposta com IA' : 'Escreva sua resposta para pedir correção'}
+                  {loadingFeedback ? 'Corrigindo com IA...' : hasAnswer ? 'Corrigir minha resposta com IA' : 'Escreva sua resposta para pedir correção'}
                 </button>
               )}
 
               {aiFeedback && (
                 <div className="p-4 rounded-xl text-xs leading-relaxed border border-[var(--primary)]/30 bg-[var(--primary)]/10 text-[var(--text)]">
-                  {!loadingFeedback && parseAiScore(aiFeedback, discursiveMaxScore(question.board) ?? 4) && (
-                    <p className="mb-3 text-sm">Nota estimada pela IA: <b>{parseAiScore(aiFeedback, discursiveMaxScore(question.board) ?? 4)}</b> <span className="text-[11px] text-[var(--dim)]">(estimativa, não a nota oficial)</span></p>
+                  {aiScore && (
+                    <p className="mb-3 text-sm">Nota estimada pela IA: <b>{aiScore}</b> <span className="text-[11px] text-[var(--dim)]">(estimativa, não a nota oficial)</span></p>
                   )}
                   <div className="flex items-start gap-2">
                     <Sparkles className="w-4 h-4 subject-text shrink-0 mt-0.5" />
@@ -593,7 +668,7 @@ function DiscursiveTraining() {
                 <section aria-label="Comparação das respostas" className="grid gap-3 md:grid-cols-2 text-xs leading-relaxed">
                   <div className="rounded-xl border border-[var(--line)] p-4 min-w-0">
                     <h3 className="font-semibold text-sm mb-2 text-[var(--text)]">Como você fez</h3>
-                    <p className="whitespace-pre-wrap text-[var(--text)]">{answer.trim() || 'Resposta em branco.'}</p>
+                    <p className="whitespace-pre-wrap text-[var(--text)]">{hasAnswer ? studentAnswer.trim() : 'Resposta em branco.'}</p>
                   </div>
                   <div className="rounded-xl border p-4 min-w-0" style={{ borderColor: 'var(--status-success)', background: 'color-mix(in srgb, var(--status-success) 8%, transparent)' }}>
                     <h3 className="font-semibold text-sm mb-2 text-[var(--text)]">Como deveria ter feito</h3>
@@ -604,11 +679,11 @@ function DiscursiveTraining() {
 
               {checks ? (gradingResult ? (
                 <div role="status" className="rounded-xl border border-[var(--line)] p-3 text-xs text-[var(--text)]">
-                  <p className="font-semibold">Correção salva: nota estimada {gradingResult.score.toLocaleString('pt-BR')} de {discursiveMaxScore(question.board) ?? 4}.</p>
+                  <p className="font-semibold">Correção salva: nota estimada {gradingResult.score.toLocaleString('pt-BR')} de {maxScore ?? 4}.</p>
                   <p className="text-[var(--dim)] mt-1">{gradingResult.logged > 0 ? `${gradingResult.logged} ${gradingResult.logged === 1 ? 'ponto perdido foi' : 'pontos perdidos foram'} para o Caderno de Erros.` : 'Nenhum ponto foi para o Caderno de Erros.'} Agora reescreva só o item que perdeu ponto, em até três linhas.</p>
                 </div>
               ) : (
-                <DiscursiveGrader key={`${question.id}:${aiSuggestionKey}`} maxScore={discursiveMaxScore(question.board) ?? 4} checks={checks} letters={checkLetters} ids={checkIds} suggested={aiSuggested} disabled={savingRating} toNotebook={toNotebook} onToNotebookChange={setToNotebook} onSave={(g, n) => void saveGrading(g, n)} />
+                <DiscursiveGrader key={`${question.id}:${aiSuggestionKey}`} maxScore={maxScore ?? 4} checks={checks} letters={checkLetters} ids={checkIds} suggested={aiSuggested} disabled={savingRating} toNotebook={toNotebook} onToNotebookChange={setToNotebook} onSave={(g, n) => void saveGrading(g, n)} />
               )) : (
               <div>
                 <div className="flex items-center justify-between mb-2">
@@ -637,6 +712,15 @@ function DiscursiveTraining() {
               </div>
               )}
 
+              {isUnifesp && !checks && answerItems.length > 0 && (
+                <DiscursiveNotebook
+                  key={question.id}
+                  question={question}
+                  userId={user?.uid}
+                  itemResponses={answerByItem ? itemDraft.responses : undefined}
+                />
+              )}
+
               <button
                 onClick={nextQuestion}
                 className="w-full py-2.5 bg-[var(--action-primary)] text-[var(--text-inverse)] rounded-xl font-semibold text-xs hover:bg-action-primary-hover transition-colors"
@@ -649,6 +733,87 @@ function DiscursiveTraining() {
       )}
     </div>
   );
+}
+
+function DiscursiveNotebook({ question, userId, itemResponses }: {
+  question: DiscursiveQuestion;
+  userId?: string;
+  itemResponses?: Readonly<Record<string, string>>;
+}) {
+  const [item, setItem] = useState('');
+  const [type, setType] = useState<ErrorLog['type']>('unknown');
+  const [reflection, setReflection] = useState('');
+  const [saving, setSaving] = useState(false);
+  const [problem, setProblem] = useState(false);
+  const [savedId, setSavedId] = useState('');
+  const request = useRef<Pick<ErrorLog, 'id' | 'date'> | null>(null);
+  const busy = useRef(false);
+
+  const save = async (event: React.FormEvent<HTMLFormElement>) => {
+    event.preventDefault();
+    if (!userId || busy.current || savedId || !question.subItems?.some(option => option.letter === item)) return;
+    busy.current = true;
+    setSaving(true);
+    setProblem(false);
+    const identity = request.current ??= { id: `error_${crypto.randomUUID()}`, date: new Date().toISOString() };
+    const evidence = itemResponses?.[item]?.trim().slice(0, 2000);
+    const label = `Item ${item.toUpperCase()}`;
+    try {
+      await addUserErrorLog(userId, {
+        ...identity,
+        questionId: question.id,
+        topicId: question.topicId,
+        examBoard: question.board,
+        examYear: question.year,
+        type,
+        confidence: 'baixa',
+        notes: `${question.board} ${question.year} · ${question.topic} · ${label}`,
+        ...(reflection.trim() ? { reflection: reflection.trim() } : {}),
+        ...(evidence ? { evidence } : {}),
+      }, { onlyIfMissing: true });
+      setSavedId(identity.id);
+    } catch {
+      setProblem(true);
+    } finally {
+      busy.current = false;
+      setSaving(false);
+    }
+  };
+
+  return <details className="rounded-xl border border-[var(--line)] p-3 text-sm">
+    <summary className="cursor-pointer min-h-11 py-2 font-semibold text-[var(--text)]">Registrar um item no Caderno de Erros</summary>
+    {!userId ? <p className="text-[var(--dim)]">Entre na sua conta para registrar o item no Caderno de Erros.</p> : savedId ? (
+      <div className="space-y-2">
+        <p role="status" className="text-[var(--text)]">Item {item.toUpperCase()} salvo no Caderno de Erros.</p>
+        <Link className="inline-flex min-h-11 items-center underline underline-offset-2" to={`/erros?${new URLSearchParams({ banca: question.board, registro: savedId })}`}>Abrir registro no Caderno de Erros</Link>
+        <Button type="button" variant="secondary" size="sm" className="min-h-11 block" onClick={() => {
+          request.current = null;
+          setSavedId('');
+          setItem('');
+          setType('unknown');
+          setReflection('');
+        }}>Registrar outro item</Button>
+      </div>
+    ) : <form onSubmit={save} className="space-y-3">
+      <label className="block">Item para revisar
+        <select required value={item} onChange={event => { request.current = null; setItem(event.target.value); }} disabled={saving} className="field block w-full min-h-11">
+          <option value="">Escolha um item</option>
+          {question.subItems?.map(option => <option key={option.letter} value={option.letter}>Item {option.letter.toUpperCase()}</option>)}
+        </select>
+      </label>
+      <label className="block">Tipo do erro
+        <select value={type} onChange={event => { request.current = null; setType(event.target.value as ErrorLog['type']); }} disabled={saving} className="field block w-full min-h-11">
+          <option value="unknown">Ainda não sei</option>
+          {Object.entries(ERROR_TYPE_LABELS).filter(([key]) => key !== 'unknown').map(([key, label]) => <option key={key} value={key}>{label}</option>)}
+        </select>
+      </label>
+      <label className="block">O que aconteceu? (opcional)
+        <textarea value={reflection} onChange={event => { request.current = null; setReflection(event.target.value); }} disabled={saving} maxLength={2000} rows={3} className="field block w-full min-h-11" />
+      </label>
+      {problem && <p role="alert" className="text-status-error">Não foi possível salvar o item. Tente novamente.</p>}
+      <Button type="submit" variant="secondary" size="sm" className="min-h-11" disabled={!item || saving}>{saving ? 'Salvando item…' : 'Salvar no Caderno de Erros'}</Button>
+    </form>}
+  </details>;
 }
 
 function checksText(question: DiscursiveQuestion): string[] {

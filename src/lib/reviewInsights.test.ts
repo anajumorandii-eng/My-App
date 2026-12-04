@@ -22,10 +22,17 @@ test('revisitas de erros seguem datas locais D+1/D+3/D+7 e não repetem checkpoi
   const result = buildErrorRevisitPlan([error], '2026-10-13');
   assert.deepEqual(result.map((r) => r.day), [1]);
   assert.equal(result[0].dueDate, '2026-10-13');
-  assert.match(result[0].action, /primeiro passo/);
+  assert.match(result[0].action, /primeira decisão/);
   assert.equal(buildErrorRevisitPlan([{ ...error, revisitResults: { '1': { completedAt: now.toISOString(), rating: 'independente' } } }], '2026-10-13').length, 0);
   assert.equal(buildErrorRevisitPlan([error], '2026-10-15')[0].day, 3);
   assert.equal(buildErrorRevisitPlan([error], '2026-10-19')[0].day, 7);
+});
+
+test('revisita da justificativa pede evidência e exclui erros já superados', () => {
+  const error: ErrorLog = { id: 'e1', topicId: 'bio_genetica', questionId: 'q1', date: '2026-10-12T18:00:00Z', type: 'insufficient_justification', notes: '' };
+  const [revisit] = buildErrorRevisitPlan([error], '2026-10-13');
+  assert.match(revisit.action, /Ligue a conclusão a um dado do enunciado/);
+  assert.deepEqual(buildErrorRevisitPlan([{ ...error, resolvedAt: '2026-10-12T23:00:00Z' }], '2026-10-13'), []);
 });
 
 test('tentativa com ajuda não encerra a revisita e reaparece na data de nova tentativa', () => {

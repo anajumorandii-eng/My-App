@@ -1,5 +1,5 @@
 import React, { useMemo, useState } from 'react';
-import { Link, Navigate, useNavigate, useParams } from 'react-router-dom';
+import { Link, Navigate, useNavigate, useParams, useSearchParams } from 'react-router-dom';
 import { AlertTriangle, ArrowLeft, CalendarClock, CheckCircle2, ListChecks, PenLine, Target } from 'lucide-react';
 import { useQuestions } from '../hooks/useQuestions';
 import { Panel } from '../components/ui/Panel';
@@ -11,12 +11,15 @@ import { boardExamStructure, discursiveQuestions } from '../data/discursiveQuest
 import { playbookFor, type ExamPlaybook, type PlaybookStep } from '../data/examPlaybooks';
 import { studyBoardProfiles } from '../data/studyProtocols';
 import { secondPhaseProtocols } from '../data/resolutionStrategies';
-import { boardChapterOccurrences, boardPriorities, countdownPlan, examEditions, type BoardPriorities } from '../lib/boardPrep';
+import { boardChapterOccurrences, boardPriorities, countdownPlan, examPracticeEditions, type BoardPriorities } from '../lib/boardPrep';
 import { theoryFor, theoryKey, type BoardTheory } from '../data/examTheory';
 import { BoardTheoryView } from '../components/provas/BoardTheoryView';
 import { UfmsScorePanel } from '../components/provas/UfmsScorePanel';
 import { useUserProfile } from '../hooks/useUserProfile';
 import { courseFromText } from '../lib/courses';
+import { medicineBoard } from '../lib/medicinePreparation';
+import { MedicineBoardPractice } from '../components/MedicinePreparation';
+import { todayInSaoPaulo } from '../features/availability/time';
 import { CHIP, LINK, daysLabel, formatExamDate } from './Provas';
 
 type TabId = 'visao' | 'estrategia' | 'materias' | 'teoria' | 'prioridades' | 'simulado' | 'segunda-fase';
@@ -35,6 +38,7 @@ const TAB_LABELS: Record<TabId, string> = {
 // "Discursivas e redação" prometia uma parte da prova que não existe.
 function tabLabel(id: TabId, data: BoardData): string {
   if (id === 'teoria' && data.theory?.additionalChapters) return 'Teoria por matéria';
+  if (id === 'simulado' && data.editions.length > 0 && data.editions.every((edition) => !edition.isComplete)) return 'Blocos cronometrados';
   if (id === 'segunda-fase' && data.playbook && !data.playbook.discursive && data.discursive.length === 0 && data.protocols.length === 0) return 'Redação';
   return TAB_LABELS[id];
 }
@@ -48,13 +52,14 @@ function addDays(iso: string, delta: number): string {
 export default function ProvaBanca() {
   const { slug, tab } = useParams<{ slug: string; tab?: string }>();
   const navigate = useNavigate();
+  const [query] = useSearchParams();
   const board = examBoardBySlug(slug);
   const { questions, loading } = useQuestions(true);
 
   const data = useMemo(() => {
     if (!board) return null;
     const playbook = playbookFor(board.name);
-    const editions = board.questionBoard ? examEditions(questions, board.questionBoard) : [];
+    const editions = board.questionBoard ? examPracticeEditions(questions, board.questionBoard) : [];
     const priorities = board.questionBoard ? boardPriorities(questions, board.questionBoard) : null;
     const discursive = board.discursiveBoard ? discursiveQuestions.filter((q) => q.board === board.discursiveBoard) : [];
     const protocols = board.protocolBoard ? secondPhaseProtocols.filter((p) => p.board === board.protocolBoard) : [];
@@ -76,6 +81,7 @@ export default function ProvaBanca() {
   // até o fim da carga fazia a fileira crescer de 5 para 7 abas segundos depois
   // da entrada, e parecia que a tela tinha travado.
   const pending = loading && questions.length === 0 && !!board.questionBoard;
+  const target = medicineBoard(board.slug);
   const { theory } = data;
   const hasTheory = theory && (
     theory.discursive.length > 0
@@ -89,7 +95,7 @@ export default function ProvaBanca() {
     ...(data.playbook ? ['estrategia', 'materias'] as TabId[] : []),
     ...(hasTheory ? ['teoria'] as TabId[] : []),
     ...(pending || (data.priorities && data.priorities.chapters.length > 0) ? ['prioridades'] as TabId[] : []),
-    ...(pending || data.editions.length > 0 ? ['simulado'] as TabId[] : []),
+    ...(pending || target || data.editions.length > 0 ? ['simulado'] as TabId[] : []),
     ...(data.discursive.length > 0 || data.protocols.length > 0 || data.playbook ? ['segunda-fase'] as TabId[] : []),
   ];
   const active: TabId = tabs.includes(tab as TabId) ? tab as TabId : 'visao';
@@ -123,7 +129,7 @@ export default function ProvaBanca() {
         : active === 'materias' ? <Materias board={board} playbook={data.playbook!} priorities={data.priorities} theory={data.theory?.chapters} hasDiscursiveTheory={Boolean(data.theory?.discursive.length)} />
         : active === 'teoria' ? <BoardTheoryView boardName={board.name} questionBoard={board.questionBoard} priorities={data.priorities} additionalChapters={data.additionalChapters} theory={theory!} />
         : active === 'prioridades' ? <Prioridades board={board} priorities={data.priorities!} theory={data.theory?.chapters} />
-        : active === 'simulado' ? <ExamSimulator questions={questions} board={board.questionBoard!} boardName={board.name} defaultMinutes={240} />
+        : active === 'simulado' ? <ExamSimulator key={board.slug} questions={questions} board={board.questionBoard!} boardName={board.name} defaultMinutes={240} initialFormat={query.get('formato') === 'bloco' ? 'bloco' : undefined} />
         : <SegundaFase board={board} data={data} />}
     </div>
   );
@@ -132,7 +138,7 @@ export default function ProvaBanca() {
 type BoardData = {
   theory?: BoardTheory;
   playbook?: ExamPlaybook;
-  editions: ReturnType<typeof examEditions>;
+  editions: ReturnType<typeof examPracticeEditions>;
   priorities: BoardPriorities | null;
   discursive: typeof discursiveQuestions;
   protocols: typeof secondPhaseProtocols;
@@ -159,6 +165,8 @@ function VisaoGeral({ board, data, go, tabs }: { board: ExamBoardEntry; data: Bo
   const plan = days !== null ? countdownPlan(days) : [];
   const secondPhase = board.discursiveBoard ? boardExamStructure[board.discursiveBoard] : undefined;
   const structure = data.playbook?.structure ?? [data.profile?.format, secondPhase].filter((x): x is string => Boolean(x));
+  const target = medicineBoard(board.slug);
+  const fullEditions = data.editions.filter((edition) => edition.isComplete).length;
 
   return (
     <div className="space-y-4">
@@ -198,6 +206,7 @@ function VisaoGeral({ board, data, go, tabs }: { board: ExamBoardEntry; data: Bo
       </div>
 
       {board.slug === 'ufms' && <UfmsScorePanel />}
+      {target && <MedicineBoardPractice board={target} localDate={todayInSaoPaulo()} />}
 
       {data.profile && !data.playbook && (
         <Panel className="p-5 space-y-2">
@@ -213,7 +222,8 @@ function VisaoGeral({ board, data, go, tabs }: { board: ExamBoardEntry; data: Bo
           {tabs.includes('teoria') && <li><button type="button" className={LINK} onClick={() => go('teoria')}>{data.theory?.additionalChapters ? 'Teoria por matéria, no recorte da banca' : 'Teoria de cada capítulo que mais cai, no recorte da banca'}</button></li>}
           {tabs.includes('materias') && <li><button type="button" className={LINK} onClick={() => go('materias')}>Como cada matéria é cobrada, com método e armadilhas</button></li>}
           {data.priorities && data.priorities.chapters.length > 0 && <li><button type="button" className={LINK} onClick={() => go('prioridades')}>{data.priorities.chapters.length} capítulos que se repetem em {data.priorities.years.length} provas</button></li>}
-          {data.editions.length > 0 && <li><button type="button" className={LINK} onClick={() => go('simulado')}>{data.editions.length} {data.editions.length === 1 ? 'prova real' : 'provas reais'} para simulado com cronômetro</button></li>}
+          {fullEditions > 0 && <li><button type="button" className={LINK} onClick={() => go('simulado')}>{fullEditions} {fullEditions === 1 ? 'prova real' : 'provas reais'} para simulado com cronômetro</button></li>}
+          {!fullEditions && data.editions.length > 0 && <li><button type="button" className={LINK} onClick={() => go('simulado')}>Questões oficiais em blocos cronometrados</button></li>}
           {data.discursive.length > 0 && <li><button type="button" className={LINK} onClick={() => go('segunda-fase')}>{data.discursive.length} discursivas reais com correção</button></li>}
           {board.questionBoard && <li><Link className={LINK} to={`/questoes?board=${board.questionBoard}`}>Todas as questões da banca no banco</Link></li>}
         </ul>
@@ -365,6 +375,7 @@ function SegundaFase({ board, data }: { board: ExamBoardEntry; data: BoardData }
   const bySubject = data.discursive.reduce<Record<string, number>>((acc, q) => ({ ...acc, [q.subject]: (acc[q.subject] ?? 0) + 1 }), {});
   const structure = board.discursiveBoard ? boardExamStructure[board.discursiveBoard] : undefined;
   const playbook = data.playbook;
+  const essayBoard = medicineBoard(board.slug);
   return (
     <div className="space-y-4">
       {(playbook?.discursive || data.discursive.length > 0 || structure) && <div className="grid gap-4 lg:grid-cols-2">
@@ -406,13 +417,14 @@ function SegundaFase({ board, data }: { board: ExamBoardEntry; data: BoardData }
         </Panel>
       ))}
 
-      {playbook && (
+      {(playbook || essayBoard) && (
         <Panel className="p-5 space-y-3">
           <h2 className="text-lg font-semibold flex items-center gap-2"><PenLine className="w-5 h-5" aria-hidden /> Redação</h2>
-          <ul className="text-sm list-disc pl-5 space-y-1">{playbook.essay.map((e) => <li key={e}>{e}</li>)}</ul>
+          {playbook ? <ul className="text-sm list-disc pl-5 space-y-1">{playbook.essay.map((e) => <li key={e}>{e}</li>)}</ul>
+            : <p className="text-sm">Escolha uma proposta de edição anterior. Confira o atendimento ao tema, a progressão dos argumentos e a sustentação da tese antes de reescrever.</p>}
           <div className="flex flex-wrap gap-4">
             {data.theory?.essays?.length ? <Link className={LINK} to={`/provas/${board.slug}/teoria?parte=redacao`}>Ver redações-modelo</Link> : null}
-            <Link className={LINK} to="/redacao">Abrir o ateliê de redação</Link>
+            <Link className={LINK} to={essayBoard ? `/redacao?banca=${essayBoard}` : '/redacao'}>Abrir o ateliê de redação</Link>
           </div>
         </Panel>
       )}

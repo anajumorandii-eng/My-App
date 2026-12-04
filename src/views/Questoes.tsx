@@ -2,7 +2,7 @@ import { useQuestionTimer } from '../hooks/useQuestionTimer';
 import { QuestionTimer } from '../components/QuestionTimer';
 import { suggestedQuestionSeconds } from '../lib/questionTiming';
 import React, { useContext, useEffect, useMemo, useRef, useState } from 'react';
-import { UNSAFE_LocationContext } from 'react-router-dom';
+import { Link, UNSAFE_LocationContext } from 'react-router-dom';
 import { useAmbienteDaTela } from './visual-boards/ambiente';
 import { ambienteDaMateria } from '../lib/visualAmbiente';
 import { useAuth } from '../context/AuthContext';
@@ -64,6 +64,8 @@ export default function Questoes() {
   const localLocation = useContext(UNSAFE_LocationContext);
   const requestScope = new URLSearchParams(localLocation?.location.search ?? window.location.search);
   const requestedTopic = questionTopics.find(topic => topic.id === requestScope.get('topic'));
+  const requestedQuestionId = requestScope.get('questao');
+  const requestedTimer = requestScope.get('timer') === '1';
   const rawBoard = canonicalExamBoard(requestScope.get('board') ?? '');
   const requestedBoard = examBoardCatalog.some(board => board.questionBoard === rawBoard) ? rawBoard : 'all';
   const [subjectFilter, setSubjectFilter] = useState(requestedTopic?.subject ?? 'Todas');
@@ -89,7 +91,7 @@ export default function Questoes() {
   const [index, setIndex] = useState(0);
   const [answers, setAnswers] = useState<Record<string, string>>({});
   const submittedQuestions = useRef(new Set<string>());
-  const [useTimer, setUseTimer] = useState(false);
+  const [useTimer, setUseTimer] = useState(requestedTimer);
   const [history, setHistory] = useState<{ questionId: string; correct: boolean; durationSeconds?: number }[]>([]);
   const [deepExplanation, setDeepExplanation] = useState<string | null>(null);
   const [loadingDeepExplanation, setLoadingDeepExplanation] = useState(false);
@@ -106,7 +108,11 @@ export default function Questoes() {
   const [diagnosis, setDiagnosis] = useState<ErrorDiagnosis | null>(null);
   const [diagnosing, setDiagnosing] = useState(false);
   const [diagnosisFailed, setDiagnosisFailed] = useState(false);
-  const [diagnosisSaved, setDiagnosisSaved] = useState(false);
+  const [savedLogHref, setSavedLogHref] = useState<string | null>(null);
+  const [savingError, setSavingError] = useState(false);
+  const [errorSaveMessage, setErrorSaveMessage] = useState<string | null>(null);
+  const errorSaveRequest = useRef(0);
+  const pendingErrorId = useRef<string | null>(null);
   const [diagnosisDismissed, setDiagnosisDismissed] = useState(false);
   // Tipo com que o erro vai para o caderno. A IA preenche quando acerta o
   // diagnóstico, mas a escolha final é da estudante: ela sabe por que errou
@@ -175,11 +181,12 @@ export default function Questoes() {
   }, [topicFilters, topicTree]);
 
   const pool = useMemo(() => {
+    if (requestedQuestionId) return mockQuestions.filter(q => q.id === requestedQuestionId);
     if (!topicFilters.length) return scoped;
     const selected = new Set(topicFilters.flatMap(topicId =>
       filterByHierarchy(scoped, { topicId, subtopicId: subtopicFilter }, questionTopics).map(q => q.id)));
     return scoped.filter(q => selected.has(q.id));
-  }, [scoped, topicFilters, subtopicFilter]);
+  }, [mockQuestions, requestedQuestionId, scoped, topicFilters, subtopicFilter]);
 
   const question = pool.length > 0 ? pool[index % pool.length] : null;
   const selectedOptionId = question ? answers[question.id] ?? null : null;
@@ -199,7 +206,11 @@ export default function Questoes() {
     setDiagnosis(null);
     setDiagnosing(false);
     setDiagnosisFailed(false);
-    setDiagnosisSaved(false);
+    errorSaveRequest.current++;
+    pendingErrorId.current = null;
+    setSavedLogHref(null);
+    setSavingError(false);
+    setErrorSaveMessage(null);
     setDiagnosisDismissed(false);
     setErrorType('unknown');
   };
@@ -220,9 +231,19 @@ export default function Questoes() {
     setBoardFilters(requestedBoard !== 'all' ? [requestedBoard] : []);
     setYearFilter('all');
     setOnlyRealExams(requestedBoard !== 'all');
+    setUseTimer(requestedTimer);
     setFiltersOpen(true);
+    if (requestedQuestionId) {
+      // A revisita é uma nova tentativa mesmo se a rota de treino já estiver aberta.
+      submittedQuestions.current.delete(requestedQuestionId);
+      setAnswers(previous => {
+        const next = { ...previous };
+        delete next[requestedQuestionId];
+        return next;
+      });
+    }
     resetQuestionState();
-  }, [requestScope.get('topic'), requestScope.get('chapter'), requestScope.get('board')]);
+  }, [requestScope.get('topic'), requestScope.get('chapter'), requestScope.get('board'), requestedQuestionId, requestedTimer]);
 
   const changeSubject = (subject: string) => {
     setSubjectFilter(subject);
@@ -375,8 +396,15 @@ export default function Questoes() {
   // Registrar o erro NÃO depende da IA. Antes dependia — o guard exigia um
   // diagnóstico, então uma falha de rede tornava o erro impossível de
   // registrar, que é justamente quando registrar importa.
-  const saveErrorToLog = () => {
-    if (!question || !selectedOptionId) return;
+  const saveErrorToLog = async () => {
+    if (!question || !selectedOptionId || savingError) return;
+    if (!user) {
+      setErrorSaveMessage('Entre na sua conta para salvar este erro no Caderno.');
+      return;
+    }
+    const request = ++errorSaveRequest.current;
+    const errorId = pendingErrorId.current ?? `err_${question.id}_${crypto.randomUUID()}`;
+    pendingErrorId.current = errorId;
     const selectedOption = question.options.find((o) => o.id === selectedOptionId);
     const correctOption = question.options.find((o) => o.id === question.correctOptionId);
     // A hipótese só entra no registro se a IA de fato produziu uma E a
@@ -390,9 +418,13 @@ export default function Questoes() {
         ? 'motivo ainda não identificado'
         : 'classificado por você';
     const log: ErrorLog = {
-      id: `err_${question.id}_${Date.now()}`,
+      id: errorId,
       questionId: question.id,
       topicId: question.topicId,
+      ...(question.examSource ? {
+        examBoard: canonicalExamBoard(question.examSource.board),
+        ...(question.examSource.year != null ? { examYear: question.examSource.year } : {}),
+      } : {}),
       date: new Date().toISOString(),
       type: errorType,
       notes: [
@@ -418,10 +450,20 @@ export default function Questoes() {
       // o caderno deixaria de mostrar que esse erro ainda pede diagnostico.
       confidence: errorType === 'unknown' ? 'baixa' : 'confirmado',
     };
-    if (user) {
-      addUserErrorLog(user.uid, log).catch((error) => console.error('Failed to save error log:', error));
+    setSavingError(true);
+    setErrorSaveMessage(null);
+    try {
+      await addUserErrorLog(user.uid, log);
+      if (request !== errorSaveRequest.current) return;
+      const scope = new URLSearchParams({ registro: log.id });
+      if (log.examBoard === 'FAMERP' || log.examBoard === 'UNIFESP') scope.set('banca', log.examBoard);
+      setSavedLogHref(`/erros?${scope}`);
+    } catch (error) {
+      console.error('Failed to save error log:', error);
+      if (request === errorSaveRequest.current) setErrorSaveMessage('Não foi possível salvar o erro. Tente de novo.');
+    } finally {
+      if (request === errorSaveRequest.current) setSavingError(false);
     }
-    setDiagnosisSaved(true);
   };
 
   const dismissDiagnosis = () => {
@@ -514,7 +556,12 @@ export default function Questoes() {
       {syncError && <p className="text-xs text-rose-500 mb-2">{syncError}</p>}
       {questionsSyncError && <p className="text-xs text-rose-500 mb-2">{questionsSyncError}</p>}
 
-      <section aria-label="Seleção de questões" className="mb-5 rounded-xl border border-[var(--line)] bg-[var(--surface)] p-4">
+      {requestedQuestionId ? (
+        <div className="mb-5 flex flex-wrap items-center gap-x-4 gap-y-1">
+          {localLocation && <Link to="/questoes" className="ni-link inline-flex min-h-11 items-center text-sm">Abrir filtros do banco</Link>}
+          {question && <p className="text-sm text-[var(--dim)]">Revisita de uma questão</p>}
+        </div>
+      ) : <section aria-label="Seleção de questões" className="mb-5 rounded-xl border border-[var(--line)] bg-[var(--surface)] p-4">
         <div className="flex flex-wrap items-start justify-between gap-3">
           <div className="min-w-0 flex-1">
             <h2 className="text-base font-medium">{filtersOpen ? 'Escolha suas questões' : 'Seu recorte de treino'}</h2>
@@ -610,7 +657,7 @@ export default function Questoes() {
           <p className="text-xs text-[var(--dim)]">Os filtros ficam recolhidos após a busca. O cronômetro é opcional; você pode responder diretamente.</p>
         </div>
         </form>
-      </section>
+      </section>}
 
       {question ? (
         <section className="grid grid-cols-1">
@@ -733,7 +780,7 @@ export default function Questoes() {
                             Próximo passo ({INTERVENTION_LABELS[diagnosis.intervention.type]}):{' '}
                             {diagnosis.intervention.description}
                           </p>
-                          {!diagnosisSaved && (
+                          {!savedLogHref && !savingError && (
                             <button
                               onClick={dismissDiagnosis}
                               className="text-[11px] underline text-amber-200/70 hover:text-amber-200"
@@ -759,10 +806,11 @@ export default function Questoes() {
                         </div>
                       )}
 
-                      {diagnosisSaved ? (
-                        <div className="flex items-center gap-1.5 text-emerald-300">
+                      {savedLogHref ? (
+                        <div className="flex flex-wrap items-center gap-1.5 text-emerald-300">
                           <CheckCircle2 className="w-3.5 h-3.5" />
                           <span>Registrado no Caderno de Erros.</span>
+                          {localLocation && <Link to={savedLogHref} className="ni-link inline-flex min-h-11 items-center">Abrir este registro</Link>}
                         </div>
                       ) : (
                         <div className="space-y-2 pt-1">
@@ -773,6 +821,7 @@ export default function Questoes() {
                             <select
                               id="tipo-erro"
                               value={errorType}
+                              disabled={savingError}
                               onChange={(e) => setErrorType(e.target.value as ErrorLog['type'])}
                               className="bg-transparent border border-amber-500/40 rounded px-1.5 py-1 text-[11px] text-amber-100"
                             >
@@ -782,10 +831,11 @@ export default function Questoes() {
                                 </option>
                               ))}
                             </select>
-                            <Button onClick={saveErrorToLog} className="text-[11px] px-2 py-1">
-                              Adicionar ao Caderno de Erros
+                            <Button onClick={saveErrorToLog} disabled={savingError} className="text-[11px] px-2 py-1">
+                              {savingError ? 'Salvando erro…' : 'Adicionar ao Caderno de Erros'}
                             </Button>
                           </div>
+                          {errorSaveMessage && <p role="alert">{errorSaveMessage}</p>}
 
                           {/* Nao saber o motivo e o caso mais comum e o mais
                               util de diagnosticar. Em vez de obrigar a escolher
@@ -838,8 +888,8 @@ export default function Questoes() {
         </div>
       ) : (
         <div className="text-center py-16 space-y-2">
-          <p className="text-[var(--dim)]">Nenhuma questão encontrada para este filtro.</p>
-          {onlyRealExams && realExamCount === 0 && !searchQuery.trim() && (
+          <p className="text-[var(--dim)]">{requestedQuestionId ? 'Esta questão não está disponível no banco carregado.' : 'Nenhuma questão encontrada para este filtro.'}</p>
+          {!requestedQuestionId && onlyRealExams && realExamCount === 0 && !searchQuery.trim() && (
             // Distingue "o filtro não achou nada aqui" de "o banco carregado
             // não tem questão de prova nenhuma" — o segundo caso costuma ser
             // Firestore desatualizado, e o caminho é semear em /admin/conteudo.

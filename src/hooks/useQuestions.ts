@@ -9,11 +9,12 @@ export interface UseQuestionsResult {
 }
 
 /** Fontes complementares; uma edição remota substitui apenas o mesmo ID. */
-export function useQuestions(includeAnnulled = false): UseQuestionsResult {
+export function useQuestions(includeAnnulled = false, enabled = true): UseQuestionsResult {
   const [questions, setQuestions] = useState<Question[]>([]);
   const [loading, setLoading] = useState(true);
   const [syncError, setSyncError] = useState<string | null>(null);
   useEffect(() => {
+    if (!enabled) return;
     let cancelled = false;
     let local: Question[] = [];
     let remote: Question[] = [];
@@ -36,6 +37,6 @@ export function useQuestions(includeAnnulled = false): UseQuestionsResult {
       .catch(() => { failures.add('remote'); })
       .finally(() => { settled++; publish(); });
     return () => { cancelled = true; };
-  }, [includeAnnulled]);
-  return { questions, loading, syncError };
+  }, [includeAnnulled, enabled]);
+  return { questions, loading: enabled && loading, syncError };
 }

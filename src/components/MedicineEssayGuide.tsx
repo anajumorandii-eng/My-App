@@ -14,8 +14,8 @@ const BOARDS: MedicineEssayBoard[] = ['Famerp', 'Unifesp'];
 const H2 = 'font-display font-medium text-sm text-[var(--text)] mb-2';
 const TEXT = 'text-xs text-[var(--dim)] leading-relaxed';
 
-export function MedicineEssayGuide() {
-  const [board, setBoard] = useState<MedicineEssayBoard>('Famerp');
+export function MedicineEssayGuide({ initialBoard = 'Famerp' }: { initialBoard?: MedicineEssayBoard }) {
+  const [board, setBoard] = useState<MedicineEssayBoard>(initialBoard);
   const guide = medicineEssayGuides[board];
 
   return (

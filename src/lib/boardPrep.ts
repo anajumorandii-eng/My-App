@@ -23,29 +23,70 @@ export interface ExamEdition {
   count: number;
 }
 
-/**
- * Edições com prova suficiente para simulado. O mínimo existe porque o banco
- * guarda também recortes (25 questões da Unifesp, transcrições parciais do
- * ENEM): oferecer isso como "prova completa" mentiria sobre o simulado.
- */
-export function examEditions(questions: Question[], board: string, minQuestions = 40): ExamEdition[] {
-  const groups = new Map<string, ExamEdition>();
+export interface ExamPracticeEdition extends ExamEdition {
+  isComplete: boolean;
+}
+
+/** Agrupa pelo caderno e mede a cobertura por número oficial, sem contar duplicatas. */
+function groupedEditions(questions: Question[], board: string) {
+  const groups = new Map<string, { year: number; version: string; numbers: Set<number> }>();
   for (const q of questions) {
     if (!isOfficialExamQuestion(q, board)) continue;
     const version = q.examSource!.version ?? '';
-    const key = `${q.examSource!.year}::${version}`;
-    const group = groups.get(key) ?? { year: q.examSource!.year!, version, count: 0 };
-    group.count += 1;
+    const year = q.examSource!.year!;
+    const key = `${year}::${version}`;
+    const group = groups.get(key) ?? { year, version, numbers: new Set<number>() };
+    group.numbers.add(q.examSource!.questionNumber!);
     groups.set(key, group);
   }
-  return [...groups.values()].filter((g) => g.count >= minQuestions).sort((a, b) => b.year - a.year || a.version.localeCompare(b.version));
+  return [...groups.values()].sort((a, b) => b.year - a.year || a.version.localeCompare(b.version));
+}
+
+function completeObjectiveExam(board: string, numbers: Set<number>, minQuestions: number): boolean {
+  if (board === 'UNIFESP') return false;
+  if (board === 'FAMERP') {
+    // A prova de Conhecimentos Gerais tem 80 objetivas. Uma importação parcial
+    // continua disponível como bloco, mesmo que tenha 40 ou mais itens.
+    return numbers.size === 80 && Array.from({ length: 80 }, (_, i) => i + 1).every((n) => numbers.has(n));
+  }
+  return numbers.size >= minQuestions;
+}
+
+export function examEditions(questions: Question[], board: string, minQuestions = 40): ExamEdition[] {
+  const canonical = canonicalExamBoard(board);
+  return groupedEditions(questions, board)
+    .filter(({ numbers }) => completeObjectiveExam(canonical, numbers, minQuestions))
+    .map(({ year, version, numbers }) => ({ year, version, count: numbers.size }));
+}
+
+/** A Unifesp 2025 cobre as 25 objetivas do primeiro dia, sem redação ou discursivas. */
+export function examPracticeEditions(questions: Question[], board: string): ExamPracticeEdition[] {
+  const canonical = canonicalExamBoard(board);
+  return groupedEditions(questions, board).flatMap(({ year, version, numbers }) => {
+    const isComplete = completeObjectiveExam(canonical, numbers, 40);
+    const count = numbers.size;
+    const hasBlock = (canonical === 'FAMERP' || canonical === 'UNIFESP') && count >= 5;
+    return isComplete || hasBlock ? [{ year, version, count, isComplete }] : [];
+  });
 }
 
 /** A prova de uma edição, na ordem do caderno. */
 export function buildExam(questions: Question[], board: string, year: number, version = ''): Question[] {
-  return questions
-    .filter((q) => isOfficialExamQuestion(q, board) && q.examSource!.year === year && (q.examSource!.version ?? '') === version)
-    .sort((a, b) => a.examSource!.questionNumber! - b.examSource!.questionNumber!);
+  const byNumber = new Map<number, Question>();
+  for (const q of questions) {
+    if (!isOfficialExamQuestion(q, board) || q.examSource!.year !== year || (q.examSource!.version ?? '') !== version) continue;
+    const number = q.examSource!.questionNumber!;
+    if (!byNumber.has(number)) byNumber.set(number, q);
+  }
+  return [...byNumber.entries()].sort(([a], [b]) => a - b).map(([, q]) => q);
+}
+
+/** Recupera o mesmo bloco, mesmo quando entram questões novas na edição. */
+export function restorePracticeQuestions(edition: Question[], questionIds?: string[]): Question[] {
+  if (!questionIds) return edition;
+  const byId = new Map(edition.map((q) => [q.id, q]));
+  const restored = questionIds.flatMap((id) => byId.get(id) ?? []);
+  return restored.length === questionIds.length ? restored : [];
 }
 
 export interface SubjectScore {
@@ -161,7 +202,9 @@ export interface SimuladoState {
   minutes: number;
   startedAt: string;
   answers: Record<string, string>;
+  questionIds?: string[];
   finishedAt?: string;
+  recordedAt?: string;
 }
 
 export function parseSimuladoState(raw: string | null): SimuladoState | null {
@@ -169,12 +212,15 @@ export function parseSimuladoState(raw: string | null): SimuladoState | null {
   try {
     const value = JSON.parse(raw) as Partial<SimuladoState>;
     if (typeof value.board !== 'string' || typeof value.year !== 'number' || typeof value.minutes !== 'number' || typeof value.startedAt !== 'string') return null;
-    if (Number.isNaN(Date.parse(value.startedAt)) || value.minutes <= 0) return null;
+    if (Number.isNaN(Date.parse(value.startedAt)) || !Number.isFinite(value.minutes) || value.minutes <= 0) return null;
+    if (value.questionIds !== undefined && (!Array.isArray(value.questionIds) || value.questionIds.length === 0 || value.questionIds.some((id) => typeof id !== 'string' || !id) || new Set(value.questionIds).size !== value.questionIds.length)) return null;
     const answers: Record<string, string> = {};
     for (const [id, option] of Object.entries(value.answers ?? {})) if (typeof option === 'string') answers[id] = option;
     return {
       board: value.board, year: value.year, version: typeof value.version === 'string' ? value.version : '', minutes: value.minutes, startedAt: value.startedAt, answers,
+      ...(value.questionIds ? { questionIds: value.questionIds } : {}),
       ...(typeof value.finishedAt === 'string' ? { finishedAt: value.finishedAt } : {}),
+      ...(typeof value.recordedAt === 'string' ? { recordedAt: value.recordedAt } : {}),
     };
   } catch {
     return null;

@@ -58,6 +58,24 @@ async function startIfReady(user: ReturnType<typeof userEvent.setup>) {
 }
 
 describe('Questoes — banca, ano e fontes oficiais', () => {
+  it('refaz a questão selecionada pelo Caderno com cronômetro e registra a origem oficial', async () => {
+    questionsHook.mockReturnValue({ questions: [
+      QUESTION,
+      { ...QUESTION, id: 'famerp-2025', prompt: 'Questão original', examSource: { board: 'Famerp', year: 2025 } },
+    ], syncError: null });
+    const user = userEvent.setup();
+    render(<MemoryRouter initialEntries={['/questoes?questao=famerp-2025&timer=1']}><Questoes /></MemoryRouter>);
+    expect(screen.getByText('Questão original')).toBeInTheDocument();
+    expect(screen.queryByText(QUESTION.prompt)).not.toBeInTheDocument();
+    await user.click(screen.getByRole('button', { name: 'Iniciar questão' }));
+    await user.click(screen.getByRole('button', { name: /Mitocôndria/ }));
+    await user.click(await screen.findByRole('button', { name: /Adicionar ao Caderno de Erros/i }));
+    expect(addUserErrorLogMock).toHaveBeenCalledWith('user-1', expect.objectContaining({
+      questionId: 'famerp-2025', examBoard: 'FAMERP', examYear: 2025,
+    }));
+    expect(await screen.findByRole('link', { name: 'Abrir este registro' })).toHaveAttribute('href', expect.stringContaining('banca=FAMERP'));
+  });
+
   it('preserva a anulada para consulta sem registrar tentativa ou atualizar domínio', async()=>{
     questionsHook.mockReturnValue({questions:[{...QUESTION,status:'annulled',correctOptionId:''}],syncError:null});
     const user=userEvent.setup();render(<Questoes/>);

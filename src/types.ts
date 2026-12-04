@@ -71,6 +71,8 @@ export interface ErrorLog {
   id: string;
   topicId: string;
   questionId: string;
+  examBoard?: string;
+  examYear?: number;
   date: string;
   type:
     | 'conceptual'

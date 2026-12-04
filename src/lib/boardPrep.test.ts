@@ -3,7 +3,8 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import type { Question } from '../types.ts';
 import {
-  boardPriorities, buildExam, countdownPlan, examEditions, formatClock, parseSimuladoState, scoreSimulado, secondsRemaining,
+  boardPriorities, buildExam, countdownPlan, examEditions, examPracticeEditions, formatClock, parseSimuladoState,
+  restorePracticeQuestions, scoreSimulado, secondsRemaining,
 } from './boardPrep.ts';
 
 const bank = JSON.parse(readFileSync(new URL('../../public/questions.json', import.meta.url), 'utf8')) as Question[];
@@ -32,6 +33,19 @@ describe('provas do banco', () => {
     for (const edition of enem) assert.ok(edition.count >= 40);
     assert.ok(new Set(enem.map((e) => `${e.year}-${e.version}`)).size === enem.length);
     assert.equal(examEditions(bank, 'Unifesp').length, 0, 'as 25 questões da Unifesp não são prova completa');
+  });
+
+  it('abre as objetivas identificadas da Unifesp como bloco, sem simular as demais etapas', () => {
+    assert.deepEqual(examPracticeEditions(bank, 'Unifesp'), [{ year: 2025, version: 'V1', count: 25, isComplete: false }]);
+    const items = buildExam(bank, 'Unifesp', 2025, 'V1');
+    assert.deepEqual(items.map((item) => item.examSource!.questionNumber), Array.from({ length: 25 }, (_, i) => i + 1));
+    assert.deepEqual([...new Set(items.map((item) => item.subject))], ['Português', 'Inglês']);
+  });
+
+  it('registra uma edição incompleta da Famerp como bloco, mesmo acima de 40 questões', () => {
+    const incomplete = buildExam(bank, 'Famerp', 2025, 'V1').slice(0, 79);
+    assert.deepEqual(examEditions(incomplete, 'Famerp'), []);
+    assert.deepEqual(examPracticeEditions(incomplete, 'Famerp'), [{ year: 2025, version: 'V1', count: 79, isComplete: false }]);
   });
 
   it('a trilha da Famerp só traz o que se repete, com os mais repetidos primeiro', () => {
@@ -92,6 +106,18 @@ describe('estado salvo', () => {
   it('descarta respostas que não são texto e mantém as válidas', () => {
     const s = parseSimuladoState(JSON.stringify({ ...base, answers: { a: 'A', b: 3 } }));
     assert.deepEqual(s?.answers, { a: 'A' });
+  });
+
+  it('restaura somente as questões do bloco na ordem em que foram escolhidas', () => {
+    const edition = buildExam(bank, 'Unifesp', 2025, 'V1');
+    const picked = [edition[1], edition[4]];
+    const questionIds = picked.map((item) => item.id);
+    const saved = parseSimuladoState(JSON.stringify({ ...base, questionIds, recordedAt: base.startedAt }));
+    assert.deepEqual(restorePracticeQuestions(edition, saved?.questionIds), picked);
+    assert.deepEqual(restorePracticeQuestions(edition.slice(0, 3), questionIds), []);
+    assert.equal(saved?.recordedAt, base.startedAt);
+    assert.equal(parseSimuladoState(JSON.stringify({ ...base, questionIds: [] })), null);
+    assert.equal(parseSimuladoState(JSON.stringify({ ...base, questionIds: [questionIds[0], questionIds[0]] })), null);
   });
 
   it('conta o tempo restante pelo início, inclusive depois de estourar', () => {

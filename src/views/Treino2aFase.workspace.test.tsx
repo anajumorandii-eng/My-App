@@ -18,6 +18,77 @@ it('restaura a resposta da mesma questão depois de sair e voltar', () => {
   first.unmount(); open();
   expect(screen.getByLabelText('Sua resposta (redija com rigor)')).toHaveValue('Minha hipótese e cada etapa.');
 });
+
+const unifespQuestionId = 'disc_unifesp_bio_2026_javaporco';
+const openUnifespQuestion = () => render(
+  <MemoryRouter initialEntries={[`/treino-2a-fase?questao=${unifespQuestionId}`]}><Treino2aFase /></MemoryRouter>,
+);
+
+it('na Unifesp mantém o rascunho de campo único ao alternar para respostas por item', () => {
+  const legacyKey = `crivo_study_draft_v1:student:${encodeURIComponent(`discursiva:${unifespQuestionId}:answer`)}`;
+  localStorage.setItem(legacyKey, JSON.stringify('Meu rascunho anterior.'));
+  const first = openUnifespQuestion();
+
+  const toggle = screen.getByRole('button', { name: 'Responder por item' });
+  expect(toggle).toHaveAttribute('aria-pressed', 'false');
+  expect(screen.getByLabelText('Sua resposta (redija com rigor)')).toHaveValue('Meu rascunho anterior.');
+  fireEvent.click(toggle);
+  fireEvent.change(screen.getByRole('textbox', { name: 'Resposta do item A' }), { target: { value: 'Resposta A.' } });
+  fireEvent.change(screen.getByRole('textbox', { name: 'Resposta do item B' }), { target: { value: 'Resposta B.' } });
+  first.unmount();
+  openUnifespQuestion();
+
+  expect(screen.getByRole('textbox', { name: 'Resposta do item A' })).toHaveValue('Resposta A.');
+  expect(screen.getByRole('textbox', { name: 'Resposta do item B' })).toHaveValue('Resposta B.');
+  fireEvent.click(screen.getByRole('button', { name: 'Responder por item' }));
+  expect(screen.getByLabelText('Sua resposta (redija com rigor)')).toHaveValue('Meu rascunho anterior.');
+  expect(localStorage.getItem(legacyKey)).toBe(JSON.stringify('Meu rascunho anterior.'));
+});
+
+it('envia respostas identificadas por item e separa a resposta-modelo da avaliação da Unifesp', async () => {
+  mocks.stream.mockResolvedValue({ text: 'Item B em branco.\n**Nota estimada: 50%**' });
+  openUnifespQuestion();
+  expect(screen.getByRole('button', { name: 'Responder por item' })).toHaveAttribute('aria-pressed', 'true');
+  fireEvent.click(screen.getByRole('button', { name: 'Revelar resposta-modelo' }));
+  expect(screen.getByText('Resposta-modelo do CRIVO')).toBeInTheDocument();
+  expect(screen.getByText(/gabarito oficial e os critérios da banca são fontes distintas/)).toBeInTheDocument();
+  expect(screen.getByRole('button', { name: 'Escreva sua resposta para pedir correção' })).toBeDisabled();
+  fireEvent.change(screen.getByRole('textbox', { name: 'Resposta do item A' }), { target: { value: 'Resposta A.' } });
+  fireEvent.click(screen.getByRole('button', { name: 'Corrigir minha resposta com IA' }));
+  expect(await screen.findByText(/Nota estimada pela IA:/)).toHaveTextContent('50%');
+  expect(mocks.stream.mock.calls.at(-1)![1].studentAnswer).toBe('Item A: Resposta A.\n\nItem B: (em branco)');
+  expect(screen.getByRole('button', { name: 'Mediano' })).toBeEnabled();
+});
+
+it('registra no Caderno somente o item escolhido na Unifesp e reutiliza a gravação na nova tentativa', async () => {
+  mocks.errorLog.mockRejectedValueOnce(Error('offline'));
+  openUnifespQuestion();
+  fireEvent.change(screen.getByRole('textbox', { name: 'Resposta do item A' }), { target: { value: 'Resposta A.' } });
+  fireEvent.change(screen.getByRole('textbox', { name: 'Resposta do item B' }), { target: { value: 'Resposta B.' } });
+  fireEvent.click(screen.getByRole('button', { name: 'Revelar resposta-modelo' }));
+  fireEvent.click(screen.getByRole('button', { name: 'Mediano' }));
+  await screen.findByText('Salvo');
+  expect(mocks.errorLog).not.toHaveBeenCalled();
+
+  fireEvent.click(screen.getByText('Registrar um item no Caderno de Erros'));
+  const save = screen.getByRole('button', { name: 'Salvar no Caderno de Erros' });
+  expect(save).toBeDisabled();
+  fireEvent.change(screen.getByLabelText('Item para revisar'), { target: { value: 'b' } });
+  fireEvent.change(screen.getByLabelText('O que aconteceu? (opcional)'), { target: { value: 'Faltou explicar a limitação.' } });
+  fireEvent.click(save);
+  expect(await screen.findByRole('alert')).toHaveTextContent('Não foi possível salvar o item.');
+  const firstLog = mocks.errorLog.mock.calls[0][1];
+  expect(firstLog).toMatchObject({
+    questionId: unifespQuestionId, examBoard: 'Unifesp', examYear: 2026, type: 'unknown',
+    evidence: 'Resposta B.', reflection: 'Faltou explicar a limitação.',
+  });
+  expect(firstLog.notes).toContain('Item B');
+  fireEvent.click(save);
+  const link = await screen.findByRole('link', { name: 'Abrir registro no Caderno de Erros' });
+  expect(link).toHaveAttribute('href', `/erros?banca=Unifesp&registro=${firstLog.id}`);
+  expect(mocks.errorLog.mock.calls[1]).toEqual(['student', firstLog, { onlyIfMissing: true }]);
+  expect(mocks.save).toHaveBeenCalledTimes(1);
+});
 it('pula antes de revelar o gabarito, sem registrar tentativa nem perder o rascunho', () => {
   render(<MemoryRouter initialEntries={['/treino-2a-fase?banca=Famerp']}><Treino2aFase /></MemoryRouter>);
   fireEvent.change(screen.getByLabelText('Sua resposta (redija com rigor)'), { target: { value: 'Meu rascunho.' } });

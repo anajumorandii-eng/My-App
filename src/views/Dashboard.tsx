@@ -7,6 +7,7 @@ import { useNavigate } from 'react-router-dom';
 import { motion, useReducedMotion } from 'motion/react';
 import { BookOpen, CalendarClock, CheckCircle2, CloudOff, History, Stethoscope, WifiOff } from 'lucide-react';
 import { useDailyPlan } from '../hooks/useDailyPlan';
+import { MedicineDailyPreparation } from '../components/MedicinePreparation';
 import { useAuth } from '../context/AuthContext';
 import { useAdaptiveRankingChange } from '../hooks/useAdaptiveRankingChange';
 import { todayInSaoPaulo } from '../features/availability/time';
@@ -407,6 +408,7 @@ export default function Dashboard() {
             )}
           </div>
         )}
+        <MedicineDailyPreparation goals={goals} localDate={todayInSaoPaulo()} />
       </section>
   );
 }
