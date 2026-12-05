@@ -341,6 +341,7 @@ export function ImmersiveShell(props: {
   refs: { shell: React.RefObject<HTMLDivElement | null>; canvas: React.RefObject<HTMLCanvasElement | null>; hotspot: React.RefObject<HTMLButtonElement | null> };
   sectionLabel: string;
   canvasLabel: string;
+  canvasPointer?: Pick<React.ComponentProps<'canvas'>, 'onPointerDown' | 'onPointerUp' | 'onPointerCancel'>;
   eyebrow: string;
   indicator: string;
   watermark: string;
@@ -368,7 +369,7 @@ export function ImmersiveShell(props: {
           </button>;
   return <section className="crivo-immersion" data-tema={tema} data-materia={state.materia} style={variaveisDaCasca(state.materia, tema) as React.CSSProperties} aria-label={props.sectionLabel}>
     <div className="cr-shell" ref={refs.shell}>
-      <canvas ref={refs.canvas} className="cr-canvas" role="img" aria-label={props.canvasLabel} />
+      <canvas ref={refs.canvas} className="cr-canvas" role="img" aria-label={props.canvasLabel} {...props.canvasPointer} />
       <div className="cr-indicator"><span className="cr-dot" /><span>{props.indicator}</span></div>
       <div className="cr-intro">
         <div className="cr-eyebrow">{props.eyebrow}</div>

@@ -78,10 +78,15 @@ export default function HeartImmersion() {
   const [chamber, setChamber] = useState<number>();
   const [valve, setValve] = useState<number>();
   const [moment, setMoment] = useState<MomentId>(MOMENTS[0].id);
-  const clock = useRef<{ offset: number; seek: MomentId | null; moment: MomentId }>({ offset: MOMENTS[0].sample, seek: null, moment: MOMENTS[0].id });
+  const clock = useRef<{ offset: number; seek: MomentId | null; moment: MomentId; elapsed: number; lastFrame: number }>({
+    offset: MOMENTS[0].sample, seek: null, moment: MOMENTS[0].id, elapsed: 0, lastFrame: 0,
+  });
   const [availability, setAvailability] = useState<'loading' | 'model' | 'unavailable'>('loading');
   const volume = useRef<HeartVolume | null>(null);
   const cutaway = useRef<HTMLImageElement | null>(null);
+  const atlas = useRef<HTMLImageElement | null>(null);
+  const mitralBounds = useRef<ReturnType<typeof paintHeart>>(undefined);
+  const start = useRef<{ x: number; y: number } | null>(null);
   const hotspot = useRef<HTMLButtonElement>(null);
   const comparing = state.phase === chapter.phases.length - 1;
   const active = comparing && alternate ? chapter.comparison : chapter.phases[state.phase];
@@ -91,6 +96,13 @@ export default function HeartImmersion() {
   const landmarkIndex = active.model === 'chambers' ? chamber : valve;
   const selected = !showVolume && landmarkIndex !== undefined ? landmarks?.[landmarkIndex] : undefined;
   const showCycle = !showVolume && (active.model === 'chambers' || active.model === 'valves');
+  const inspectingMitral = showCycle && state.detail && (!selected || selected.label === 'Mitral');
+  const openMitral = () => {
+    setChamber(undefined);
+    setValve(undefined);
+    state.setDetail(true);
+    state.setZoomed(true);
+  };
   const currentMoment = MOMENTS.find(item => item.id === moment)!;
   const seek = (next: MomentId) => {
     clock.current.seek = next;
@@ -100,6 +112,7 @@ export default function HeartImmersion() {
     if (active.model === 'chambers') setChamber(index);
     else setValve(index);
     state.setDetail(true);
+    state.setZoomed(active.model === 'valves' && valves[index].label === 'Mitral');
   };
   const show = (next: 'cut' | 'volume') => {
     if (next === presentation) return;
@@ -113,7 +126,13 @@ export default function HeartImmersion() {
     const image = new Image();
     image.src = '/visual-assets/heart-circulation-atlas.webp';
     cutaway.current = image;
-    return () => { cutaway.current = null; };
+    const illustration = new Image();
+    illustration.src = '/visual-assets/heart-anatomy/heart-atlas-cutaway.webp';
+    atlas.current = illustration;
+    return () => {
+      cutaway.current = null;
+      atlas.current = null;
+    };
   }, []);
 
   useEffect(() => {
@@ -151,23 +170,25 @@ export default function HeartImmersion() {
     variant: active.model,
     draw: frame => {
       const timing = clock.current;
+      timing.elapsed += (frame.elapsed - timing.lastFrame) * (inspectingMitral ? .52 : 1);
+      timing.lastFrame = frame.elapsed;
       if (timing.seek) {
-        timing.offset = seekCycle(frame.elapsed, timing.seek);
+        timing.offset = seekCycle(timing.elapsed, timing.seek);
         timing.seek = null;
       }
-      const beat = cycleAt(frame.elapsed, timing.offset);
+      const beat = cycleAt(timing.elapsed, timing.offset);
       if (beat.moment.id !== timing.moment) {
         timing.moment = beat.moment.id;
         setMoment(timing.moment);
       }
-      paintHeart(frame, active.model, inspectingVentricles, refs.shell.current, hotspot.current,
-        showVolume ? volume.current : null, cutaway.current, selected, beat);
+      mitralBounds.current = paintHeart(frame, active.model, inspectingVentricles, refs.shell.current, hotspot.current,
+        showVolume ? volume.current : null, cutaway.current, atlas.current, selected, beat);
     },
   });
 
   const canvasLabel = showVolume
     ? inspectingVentricles ? 'Parede muscular translúcida com as duas cavidades ventriculares visíveis.' : active.diagram
-    : 'Coração humano em corte frontal. Os ventrículos se contraem e as valvas e o fluxo mudam com o batimento.';
+    : 'Coração humano em corte frontal. Os ventrículos se contraem, a mitral abre e fecha e o fluxo muda com o batimento.';
 
   return <>
     <div className="vs-vista-toggle vs-heart-presentation" role="group" aria-label="Apresentação do coração">
@@ -180,17 +201,31 @@ export default function HeartImmersion() {
       refs={{ ...refs, hotspot }}
       sectionLabel="Cena imersiva · Coração e vasos sanguíneos"
       canvasLabel={canvasLabel}
+      canvasPointer={{
+        onPointerDown: event => { start.current = { x: event.clientX, y: event.clientY }; },
+        onPointerCancel: () => { start.current = null; },
+        onPointerUp: event => {
+          const origin = start.current;
+          start.current = null;
+          const point = mitralBounds.current;
+          if (!point || !origin || Math.hypot(event.clientX - origin.x, event.clientY - origin.y) > 8) return;
+          const rect = event.currentTarget.getBoundingClientRect();
+          const dx = (event.clientX - rect.left - point.x) / Math.max(16, point.width);
+          const dy = (event.clientY - rect.top - point.y) / Math.max(14, point.height);
+          if (dx * dx + dy * dy <= 1) openMitral();
+        },
+      }}
       eyebrow={chapter.eyebrow}
       indicator="Sistema circulatório"
       watermark=""
       objeto="coração"
       reading={showCycle ? { number: String(MOMENTS.indexOf(currentMoment) + 1).padStart(2, '0'), unit: currentMoment.label } : active}
-      label={selected?.label ?? (showCycle && active.model === 'chambers' ? 'Paredes ventriculares' : active.label)}
+      label={selected?.label ?? (showCycle ? 'Valva mitral' : active.label)}
       text={active.model === 'chambers' && !showVolume
-        ? 'Siga o sangue pelo coração aberto. Observe as paredes ventriculares encurtarem na contração e voltarem a se alongar no relaxamento.'
+        ? 'Acompanhe o batimento. Toque na mitral para ver os dois folhetos de perto, em câmera lenta.'
         : active.text}
       detailText={selected?.detail ?? (showCycle && active.model === 'chambers'
-        ? 'A parede do ventrículo esquerdo é mais espessa. Ele impulsiona o sangue pela circulação do corpo, enquanto o ventrículo direito o envia aos pulmões.'
+        ? valves[1].detail
         : active.detail)}
       rotationAvailable={showVolume}
       motionInReadout={showCycle}
@@ -210,6 +245,11 @@ export default function HeartImmersion() {
         {landmarks.map((item, index) => <button type="button" key={item.label} className="cr-choice"
           aria-pressed={item === selected} onClick={() => selectLandmark(index)}>{item.label}</button>)}
       </div>}
+      {inspectingMitral && <button type="button" className="cr-choice" onClick={() => {
+        state.setDetail(false);
+        state.setZoomed(false);
+        hotspot.current?.focus();
+      }}>Voltar à vista geral</button>}
       {inspectingVentricles && <button type="button" className="cr-choice" onClick={() => { state.setDetail(false); state.setZoomed(false); hotspot.current?.focus(); }}>
         Voltar ao exterior
       </button>}

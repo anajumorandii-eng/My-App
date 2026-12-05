@@ -2,6 +2,7 @@ import { connectProjectedLabel, measureProjectedDiagram } from './immersiveLayou
 import { paintBackdrop, type ImmersiveFrame } from './immersiveStage';
 import { drawCutaway, type Landmark } from './heartCutaway';
 import type { CycleSample } from './cardiacCycle';
+import { paintAtlasCutaway } from './heartAtlasCutaway';
 import type { HeartView, HeartVolume } from './heartVolume';
 
 export function paintHeart(
@@ -12,6 +13,7 @@ export function paintHeart(
   hotspot: HTMLButtonElement | null,
   volume: HeartVolume | null,
   cutaway: HTMLImageElement | null,
+  atlas: HTMLImageElement | null,
   selected: Landmark | undefined,
   beat: CycleSample,
 ) {
@@ -20,6 +22,11 @@ export function paintHeart(
 
   const { ctx, width, rotation, tilt, zoom, still, elapsed, pal } = frame;
   const diagram = measureProjectedDiagram(shell, width, 302, 450);
+  if (atlas?.complete && atlas.naturalWidth && !volume && (view === 'chambers' || view === 'valves')) {
+    const result = paintAtlasCutaway(ctx, atlas, diagram, zoom, selected, beat, frame.still);
+    connectProjectedLabel(ctx, pal, shell, hotspot, diagram, result.label, 12);
+    return result.mitral;
+  }
   const size = volume
     ? Math.min(diagram.width, diagram.height)
     : Math.min(diagram.width / .79, diagram.height) * (.98 + (zoom - 1) * .44);

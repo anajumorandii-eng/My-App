@@ -1,4 +1,4 @@
-const CYCLE_SECONDS = 3.2;
+const CYCLE_SECONDS = 7.2;
 
 export const MOMENTS = [
   { id: 'filling', label: 'Enchimento', start: 0, sample: .22, description: 'A tricúspide e a mitral abrem. O sangue passa dos átrios aos ventrículos.' },
