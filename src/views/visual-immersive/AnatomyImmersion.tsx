@@ -1,0 +1,174 @@
+import { useEffect, useId, useRef, useState } from 'react';
+import { connectProjectedLabel, measureProjectedDiagram } from './immersiveLayout';
+import { paintBackdrop, ImmersiveShell, useImmersiveCanvas, useImmersiveState, type ImmersivePhase } from './immersiveStage';
+import { paintAtlasFocus, type AtlasPoint } from './atlasArtwork';
+import './AnatomyImmersion.css';
+
+export interface AnatomyFrame {
+  ctx: CanvasRenderingContext2D;
+  image: HTMLImageElement;
+  progress: number;
+  still: boolean;
+  value: number;
+  dark: boolean;
+}
+
+export type AnatomyPhase = ImmersivePhase & {
+  art: string;
+  diagram: string;
+  anchor: AtlasPoint;
+  paint: (frame: AnatomyFrame) => void;
+  duration?: number;
+  snapshot?: number;
+  control?: {
+    label: string;
+    min: number;
+    max: number;
+    step: number;
+    initial: number;
+    display: (value: number) => string;
+    reading: (value: number) => { number: string; unit: string };
+  };
+};
+
+export interface AnatomyChapter {
+  title: string;
+  indicator: string;
+  object: string;
+  phases: readonly AnatomyPhase[];
+}
+
+export function AnatomyImmersion({ chapter }: { chapter: AnatomyChapter }) {
+  const state = useImmersiveState(chapter.phases);
+  const phase = chapter.phases[state.phase];
+  const [changedValue, setChangedValue] = useState<number>();
+  const value = changedValue ?? phase.control?.initial ?? 0;
+  const labelId = useId();
+  const images = useRef(new Map<string, HTMLImageElement>());
+  const hotspot = useRef<HTMLButtonElement>(null);
+  const phaseTime = useRef<number | null>(null);
+  const previousArt = useRef<{ phase: AnatomyPhase; progress: number; value: number } | null>(null);
+  const outgoingArt = useRef<typeof previousArt.current>(null);
+  const position = useRef<{x: number; y: number} | null>(null);
+  const pointerOrigin = useRef<{x: number; y: number} | null>(null);
+
+  useEffect(() => {
+    const loaded = new Map<string, HTMLImageElement>();
+    for (const art of new Set(chapter.phases.map(item => item.art))) {
+      const image = new Image();
+      image.src = `/visual-assets/anatomy-atlas/${art}.webp`;
+      loaded.set(art, image);
+    }
+    images.current = loaded;
+    return () => { images.current = new Map(); };
+  }, [chapter]);
+
+  const refs = useImmersiveCanvas({
+    state,
+    variant: phase.art,
+    draw: frame => {
+      paintBackdrop(frame, []);
+      const shell = refs.shell.current;
+      const image = images.current.get(phase.art);
+      if (!shell || !image?.complete || !image.naturalWidth) return;
+      if (previousArt.current?.phase !== phase || phaseTime.current === null) phaseTime.current = frame.elapsed;
+      if (previousArt.current?.phase !== phase) outgoingArt.current = previousArt.current;
+      const age = frame.elapsed - phaseTime.current;
+      const cycle = age / (phase.duration ?? 5.6);
+      const progress = state.reduced || (frame.still && cycle === 0) ? phase.snapshot ?? .48 : cycle % 1;
+      previousArt.current = { phase, progress, value };
+
+      const focus = Math.min(1, Math.max(0, 4 * (frame.zoom - 1)));
+      const diagram = measureProjectedDiagram(shell, frame.width, 302 + focus * 96, 450 + focus * 118);
+      const paintArt = (item: AnatomyPhase, art: HTMLImageElement, at: number, input: number, opacity: number) => {
+        const ratio = art.naturalWidth / art.naturalHeight;
+        const width = Math.min(diagram.width - 20, (diagram.height - 28) * ratio);
+        const height = width / ratio;
+        const x = diagram.x + (diagram.width - width) / 2;
+        const y = diagram.y + (diagram.height - height) / 2;
+        const paint = (ctx: CanvasRenderingContext2D, ox: number, oy: number) => {
+          ctx.save();
+          ctx.translate(x - ox, y - oy);
+          ctx.scale(width, height);
+          item.paint({ ctx, image: art, progress: at, value: input, still: frame.still, dark: frame.tema === 'noite' });
+          ctx.restore();
+        };
+
+        frame.ctx.save();
+        frame.ctx.globalAlpha = opacity;
+        if (focus > .01) paintAtlasFocus(frame.ctx, { x, y, width, height }, focus, paint);
+        else paint(frame.ctx, 0, 0);
+        frame.ctx.restore();
+        return { x: x + item.anchor[0] * width, y: y + item.anchor[1] * height };
+      };
+
+      const outgoing = outgoingArt.current;
+      const oldImage = outgoing && images.current.get(outgoing.phase.art);
+      let opacity = 1;
+      if (!frame.still && age < .40 && outgoing && oldImage?.complete && oldImage.naturalWidth) {
+        opacity = age / .4;
+        paintArt(outgoing.phase, oldImage, outgoing.progress, outgoing.value, 1 - opacity);
+      } else {
+        outgoingArt.current = null;
+      }
+      const anchor = paintArt(phase, image, progress, value, opacity);
+      position.current = anchor;
+      connectProjectedLabel(frame.ctx, frame.pal, shell, hotspot.current, diagram, anchor, 12);
+    },
+  });
+
+  // A aproximação acompanha a etapa que a abriu. O controle de pressão
+  // permanece disponível quando a estudante vai e volta entre as escalas.
+  const advance = (step: number) => {
+    state.setZoomed(false);
+    position.current = null;
+    state.goTo(step);
+  };
+  const predict = (choice: number) => {
+    state.setZoomed(false);
+    position.current = null;
+    state.prever(choice);
+  };
+
+  return <ImmersiveShell
+    state={{ ...state, goTo: advance, prever: predict }}
+    phases={chapter.phases}
+    refs={{ ...refs, hotspot }}
+    sectionLabel={`Cena imersiva · ${chapter.title}`}
+    canvasLabel={phase.diagram}
+    canvasPointer={{
+      onPointerDown: e => { pointerOrigin.current = { x: e.clientX, y: e.clientY }; },
+      onPointerCancel: () => { pointerOrigin.current = null; },
+      onPointerUp: e => {
+        const start = pointerOrigin.current;
+        pointerOrigin.current = null;
+        if (!start || !position.current || Math.hypot(start.x - e.clientX, start.y - e.clientY) > 8) return;
+        const rect = e.currentTarget.getBoundingClientRect();
+        if (Math.hypot(e.clientX - rect.left - position.current.x, e.clientY - rect.top - position.current.y) <= 30) {
+          state.setDetail(true);
+          state.setZoomed(true);
+        }
+      },
+    }}
+    eyebrow={chapter.title}
+    indicator={chapter.indicator}
+    watermark=""
+    objeto={chapter.object}
+    rotationAvailable={false}
+    motionInReadout
+    reading={phase.control?.reading(value)}
+    footNote="Movimento em escala didática"
+  >
+    {phase.control && <div className="cr-atlas-control">
+      <label htmlFor={labelId}>{phase.control.label} <output htmlFor={labelId}>{phase.control.display(value)}</output></label>
+      <input id={labelId} type="range" min={phase.control.min} max={phase.control.max}
+        step={phase.control.step} value={value} onChange={event => setChangedValue(Number(event.target.value))}
+        aria-valuetext={phase.control.display(value)} />
+    </div>}
+    {state.detail && <button type="button" className="cr-choice" onClick={() => {
+      state.setDetail(false);
+      state.setZoomed(false);
+      hotspot.current?.focus();
+    }}>Voltar à vista geral</button>}
+  </ImmersiveShell>;
+}
