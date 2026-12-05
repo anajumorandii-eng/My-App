@@ -351,6 +351,8 @@ export function ImmersiveShell(props: {
   motionInReadout?: boolean;
   /** O que a etapa atual mostra, quando difere do que está em `phases` (cenário alternativo). */
   reading?: { number: string; unit: string };
+  readingInControls?: boolean;
+  emphasizeCurrentStep?: boolean;
   label?: string;
   text?: string;
   detailText?: string;
@@ -376,7 +378,7 @@ export function ImmersiveShell(props: {
         <h2>{data.title[0]}<br /><em>{data.title[1]}</em></h2>
       </div>
       <div className="cr-watermark" aria-hidden="true">{props.watermark}</div>
-      <div className="cr-temp"><span className="cr-temp-number">{reading.number}</span><span className="cr-temp-caption">{reading.unit}</span></div>
+      {!props.readingInControls && <div className="cr-temp"><span className="cr-temp-number">{reading.number}</span><span className="cr-temp-caption">{reading.unit}</span></div>}
       <div className="cr-tools">
         <button type="button" className="cr-tool" disabled={props.rotationAvailable === false} aria-label={`Girar ${props.objeto}`} onClick={() => { state.turn.current += 1; }}>↻</button>
         <button type="button" className="cr-tool" aria-label={`${zoomed ? 'Afastar' : 'Aproximar'} ${props.objeto}`} aria-pressed={zoomed} onClick={() => state.setZoomed(value => !value)}>{zoomed ? '−' : '＋'}</button>
@@ -406,7 +408,7 @@ export function ImmersiveShell(props: {
             <button type="button" className="cr-next" onClick={() => state.goTo((state.phase + 1) % phases.length)}><span>{data.action}</span><span aria-hidden="true">→</span></button>
           </div>
         </div>
-        <nav className="cr-rail" aria-label="Etapas da experiência" style={{ gridTemplateColumns: `repeat(${phases.length}, minmax(0, 1fr))` }}>
+        <nav className="cr-rail" data-emphasize-current={props.emphasizeCurrentStep || undefined} aria-label="Etapas da experiência" style={{ gridTemplateColumns: `repeat(${phases.length}, minmax(0, 1fr))` }}>
           {phases.map((item, index) => <button key={item.rail} type="button" className="cr-step" aria-current={index === state.phase ? 'step' : undefined} onClick={() => state.goTo(index)}>
             <span>{String(index + 1).padStart(2, '0')}</span>{item.rail}
           </button>)}

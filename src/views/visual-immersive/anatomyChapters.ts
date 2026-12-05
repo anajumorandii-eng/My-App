@@ -1,6 +1,6 @@
 import type { AnatomyChapter, AnatomyPhase } from './AnatomyImmersion';
 
-type PhaseInput = Omit<AnatomyPhase, 'kicker' | 'action'>;
+type PhaseInput = Omit<AnatomyPhase, 'kicker' | 'action'> & Pick<Partial<AnatomyPhase>, 'action'>;
 
 export function anatomyChapter(title: string, indicator: string, object: string, phases: PhaseInput[]): AnatomyChapter {
   return {
@@ -8,7 +8,7 @@ export function anatomyChapter(title: string, indicator: string, object: string,
     phases: phases.map((phase, index) => ({
       ...phase,
       kicker: phase.rail,
-      action: index === phases.length - 1 ? 'Rever a cena' : 'Avançar',
+      action: phase.action ?? (index === phases.length - 1 ? 'Rever a cena' : 'Avançar'),
     })),
   };
 }

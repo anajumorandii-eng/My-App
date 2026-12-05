@@ -16,6 +16,7 @@ export interface AnatomyFrame {
 export type AnatomyPhase = ImmersivePhase & {
   art: string;
   diagram: string;
+  object?: string;
   anchor: AtlasPoint;
   paint: (frame: AnatomyFrame) => void;
   duration?: number;
@@ -35,6 +36,7 @@ export interface AnatomyChapter {
   title: string;
   indicator: string;
   object: string;
+  emphasizeCurrentStep?: boolean;
   phases: readonly AnatomyPhase[];
 }
 
@@ -43,6 +45,7 @@ export function AnatomyImmersion({ chapter }: { chapter: AnatomyChapter }) {
   const phase = chapter.phases[state.phase];
   const [changedValue, setChangedValue] = useState<number>();
   const value = changedValue ?? phase.control?.initial ?? 0;
+  const reading = phase.control?.reading(value);
   const labelId = useId();
   const images = useRef(new Map<string, HTMLImageElement>());
   const hotspot = useRef<HTMLButtonElement>(null);
@@ -153,17 +156,21 @@ export function AnatomyImmersion({ chapter }: { chapter: AnatomyChapter }) {
     eyebrow={chapter.title}
     indicator={chapter.indicator}
     watermark=""
-    objeto={chapter.object}
+    objeto={phase.object ?? chapter.object}
+    emphasizeCurrentStep={chapter.emphasizeCurrentStep}
     rotationAvailable={false}
     motionInReadout
-    reading={phase.control?.reading(value)}
+    readingInControls={Boolean(phase.control)}
     footNote="Movimento em escala didática"
   >
-    {phase.control && <div className="cr-atlas-control">
-      <label htmlFor={labelId}>{phase.control.label} <output htmlFor={labelId}>{phase.control.display(value)}</output></label>
+    {phase.control && reading && <div className="cr-atlas-control">
+      <label htmlFor={labelId}>{phase.control.label} <span aria-hidden="true">{phase.control.display(value)}</span></label>
       <input id={labelId} type="range" min={phase.control.min} max={phase.control.max}
         step={phase.control.step} value={value} onChange={event => setChangedValue(Number(event.target.value))}
         aria-valuetext={phase.control.display(value)} />
+      <output className="cr-atlas-gradient" htmlFor={labelId}>
+        <strong>{reading.number}</strong> {reading.unit}
+      </output>
     </div>}
     {state.detail && <button type="button" className="cr-choice" onClick={() => {
       state.setDetail(false);

@@ -18,3 +18,30 @@
   accent-color: var(--accent);
   pointer-events: auto;
 }
+
+.crivo-immersion .cr-atlas-control input:focus-visible,
+.crivo-immersion .cr-rail[data-emphasize-current] .cr-step:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.crivo-immersion .cr-atlas-gradient {
+  display: block;
+  color: var(--ink);
+  font-size: .9rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.crivo-immersion .cr-atlas-gradient strong {
+  color: var(--accent);
+  font-size: 1.25rem;
+}
+
+.crivo-immersion .cr-rail[data-emphasize-current] .cr-step {
+  padding-inline: 4px;
+  border-radius: 0 0 6px 6px;
+}
+
+.crivo-immersion .cr-rail[data-emphasize-current] .cr-step[aria-current=step] {
+  background: color-mix(in srgb, var(--accent) 12%, var(--bg));
+}

@@ -54,3 +54,6 @@ As 28 etapas foram abertas no Chromium, nas rotas reais da aba Visual. Na respir
 - [Alvéolo no tema escuro](celular-alveolo-noite.png)
 - [Absorção na vilosidade](fisiologia-da-digestao.png)
 - [Reabsorção e secreção no néfron](fisiologia-da-excrecao.png)
+
+
+O [piloto de respiração de 05/12/2026](piloto-respiracao/README.md) registra os achados, as capturas comparativas e a sequência para o próximo lote.
