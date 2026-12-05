@@ -14,6 +14,18 @@ describe('visuais de anatomia humana', () => {
     expect(hasAnatomyImmersion('summary-biologia-coracao-e-vasos-sanguineos')).toBe(false);
   });
 
+  it('identifica a ampliação do alvéolo e a etapa aberta', () => {
+    render(<AnatomyImmersion chapter={respiratoryAnatomy} />);
+    const steps = within(screen.getByRole('navigation', { name: 'Etapas da experiência' }));
+    const expiration = steps.getByRole('button', { name: /Expiração/ });
+    fireEvent.click(expiration);
+    expect(expiration).toHaveAttribute('aria-current', 'step');
+    fireEvent.click(screen.getByRole('button', { name: 'Ampliar o alvéolo' }));
+    expect(expiration).not.toHaveAttribute('aria-current');
+    expect(steps.getByRole('button', { name: /Alvéolo/ })).toHaveAttribute('aria-current', 'step');
+    expect(screen.getByRole('button', { name: 'Aproximar alvéolo' })).toBeInTheDocument();
+  });
+
   it('mantém a leitura do gradiente ao alternar entre o tórax e o alvéolo', () => {
     render(<AnatomyImmersion chapter={respiratoryAnatomy} />);
     const steps = within(screen.getByRole('navigation', { name: 'Etapas da experiência' }));

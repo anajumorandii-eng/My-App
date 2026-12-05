@@ -1,6 +1,6 @@
 import { BIOLOGY_INSTRUMENTS, oxygenGradient } from '../../lib/biologyInstrumentLab';
 import { anatomyChapter } from './anatomyChapters';
-import { atlasFlow, paintAtlasRows, type AtlasCurve } from './atlasArtwork';
+import { atlasFlow, paintAtlasRows, type AtlasCurve, type AtlasPoint } from './atlasArtwork';
 import { easeBetween } from './cardiacCycle';
 import type { AnatomyFrame } from './AnatomyImmersion';
 
@@ -15,6 +15,7 @@ const oxygen: readonly AtlasCurve[] = [
 const carbon: AtlasCurve = [[.75, .83], [.75, .75], [.71, .63], [.68, .54]];
 const blood: AtlasCurve = [[.085, .71], [.29, 1.15], [.68, .94], [.94, .711]];
 const control = BIOLOGY_INSTRUMENTS.respiration.control;
+const alveolarRegion: AtlasPoint = [.27, .64];
 const ink = (dark: boolean) => dark ? '#97e7ff' : '#155b79';
 
 function pump(frame: AnatomyFrame, oneWay?: 'out') {
@@ -28,6 +29,16 @@ function pump(frame: AnatomyFrame, oneWay?: 'out') {
     const movement = .054 * expansion * lower * (1 - easeBetween(y, .86, 1));
     return { x: .5 * (1 - spread), y: y + movement, width: spread };
   });
+  if (oneWay === 'out') {
+    ctx.save();
+    ctx.strokeStyle = ink(dark);
+    ctx.lineWidth = .006;
+    ctx.setLineDash([.012, .008]);
+    ctx.beginPath();
+    ctx.arc(...alveolarRegion, .052, 0, 2 * Math.PI);
+    ctx.stroke();
+    ctx.restore();
+  }
   const amount = Math.sin(Math.PI * (t * 2 % 1));
   if (amount > .17 || still) {
     for (const curve of bronchi) atlasFlow(ctx, curve, t * 3, ink(dark), 3, still, !inhaling);
@@ -46,7 +57,7 @@ function exchange({ ctx, image, progress, still, dark, value }: AnatomyFrame, co
   }
 }
 
-export const respiratoryAnatomy = anatomyChapter('Fisiologia da Respiração', 'Sistema respiratório', 'pulmões', [
+const respiration = anatomyChapter('Fisiologia da Respiração', 'Sistema respiratório', 'pulmões', [
   {
     art: 'lungs', rail: 'Ventilação', title: ['Os pulmões', 'em movimento.'],
     text: 'Na inspiração, o diafragma contrai e desce. O tórax ganha volume, a pressão dentro dos pulmões cai e o ar entra.',
@@ -57,16 +68,16 @@ export const respiratoryAnatomy = anatomyChapter('Fisiologia da Respiração', '
     predict: { question: 'Quando o tórax volta a diminuir de volume, para onde o ar vai?', options: ['Sai dos pulmões', 'Entra nos pulmões'], right: 0, why: 'O volume pulmonar diminui e a pressão interna fica temporariamente acima da atmosférica.' },
   },
   {
-    art: 'lungs', rail: 'Expiração', title: ['O ar sai', 'na expiração.'],
+    art: 'lungs', rail: 'Expiração', action: 'Ampliar o alvéolo', title: ['O ar sai', 'na expiração.'],
     text: 'Na expiração tranquila, o diafragma relaxa, volta a subir e os pulmões diminuem de volume. O ar percorre os brônquios no sentido da saída.',
-    number: '↑', unit: 'Diafragma na expiração', label: 'Traqueia', anchor: [.5, .24],
-    detail: 'A expiração tranquila decorre principalmente do relaxamento muscular e da retração elástica dos pulmões e da parede torácica. Na expiração forçada, outros músculos entram em ação.',
-    diagram: 'Pulmões em corte e marcadores do ar que sobem pelos brônquios rumo à traqueia.',
+    number: '↑', unit: 'Diafragma na expiração', label: 'Região ampliada', anchor: alveolarRegion,
+    detail: 'A região marcada indica o fim das ramificações das vias aéreas, onde ficam os alvéolos. Na expiração tranquila, a retração elástica ajuda a empurrar o ar para fora.',
+    diagram: 'Pulmões em corte e marcadores do ar que sobem pelos brônquios rumo à traqueia. Um círculo marca a região que será ampliada na etapa Alvéolo.',
     paint: frame => pump(frame, 'out'), duration: 4, snapshot: .47,
   },
   {
-    art: 'alveolus', rail: 'Alvéolo', title: ['O ar encontra', 'o sangue.'],
-    text: 'Aproxime-se do alvéolo. O O₂ atravessa a parede fina em direção ao sangue, enquanto o CO₂ passa do sangue para o ar alveolar.',
+    art: 'alveolus', object: 'alvéolo', rail: 'Alvéolo', title: ['O ar encontra', 'o sangue.'],
+    text: 'No fim das ramificações pulmonares, o O₂ atravessa a parede fina em direção ao sangue, enquanto o CO₂ passa do sangue para o ar alveolar.',
     number: 'O₂', unit: 'Do alvéolo ao sangue', label: 'Parede alvéolo-capilar', anchor: [.56, .77],
     detail: 'O alvéolo é um espaço cheio de ar. O capilar encosta na superfície externa. A pequena distância entre os dois compartimentos favorece a difusão.',
     diagram: 'Alvéolo ampliado em corte acima do capilar. O oxigênio desce para o sangue e o dióxido de carbono segue em sentido oposto.',
@@ -74,12 +85,14 @@ export const respiratoryAnatomy = anatomyChapter('Fisiologia da Respiração', '
     predict: { question: 'Se a PO₂ for igual nos dois lados, o que acontece com a passagem líquida de O₂?', options: ['Ela zera', 'Ela aumenta'], right: 0, why: 'A troca líquida depende da diferença de pressão parcial.' },
   },
   {
-    art: 'alveolus', rail: 'Gradiente', title: ['Quanto O₂', 'passa?'],
-    text: 'Altere a PO₂ do alvéolo e compare com os 40 mmHg do sangue que chega. Quanto menor a diferença, menor a passagem líquida de O₂.',
+    art: 'alveolus', object: 'alvéolo', rail: 'Gradiente', title: ['Quanto O₂', 'passa?'],
+    text: 'Compare a PO₂ do alvéolo com os 40 mmHg do sangue que chega. A diferença indica a tendência de passagem líquida de O₂ do alvéolo para o sangue.',
     number: '60', unit: 'mmHg · diferença de PO₂', label: 'Capilar pulmonar', anchor: [.63, .87],
     detail: 'PO₂ significa pressão parcial de oxigênio. Nesta comparação, o sangue que chega começa em 40 mmHg. Na altitude, a PO₂ alveolar tende a ser menor.',
     diagram: 'Alvéolo e capilar em corte. A quantidade de marcadores de oxigênio muda com o gradiente de pressão parcial.',
     paint: frame => exchange(frame, true),
-    control: { ...control, label: 'PO₂ do alvéolo', reading: value => ({ number: String(oxygenGradient(value)), unit: 'mmHg · diferença de PO₂' }) },
+    control: { ...control, label: 'PO₂ do alvéolo', reading: value => ({ number: String(oxygenGradient(value)), unit: 'mmHg de diferença em relação ao sangue (40 mmHg)' }) },
   },
 ]);
+
+export const respiratoryAnatomy = { ...respiration, emphasizeCurrentStep: true };
