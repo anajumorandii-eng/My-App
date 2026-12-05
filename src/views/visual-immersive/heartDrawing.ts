@@ -21,12 +21,14 @@ export function paintHeart(
   if (!shell) return;
 
   const { ctx, width, rotation, tilt, zoom, still, elapsed, pal } = frame;
-  const diagram = measureProjectedDiagram(shell, width, 302, 450);
   if (atlas?.complete && atlas.naturalWidth && !volume && (view === 'chambers' || view === 'valves')) {
-    const result = paintAtlasCutaway(ctx, atlas, diagram, zoom, selected, beat, frame.still);
+    const focus = Math.min(1, Math.max(0, (zoom - 1) * 4));
+    const diagram = measureProjectedDiagram(shell, width, 302 + focus * 106, 450 + focus * 126);
+    const result = paintAtlasCutaway(ctx, atlas, diagram, focus, selected, beat, frame.still);
     connectProjectedLabel(ctx, pal, shell, hotspot, diagram, result.label, 12);
     return result.mitral;
   }
+  const diagram = measureProjectedDiagram(shell, width, 302, 450);
   const size = volume
     ? Math.min(diagram.width, diagram.height)
     : Math.min(diagram.width / .79, diagram.height) * (.98 + (zoom - 1) * .44);

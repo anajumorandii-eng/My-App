@@ -157,6 +157,7 @@ let focusCanvas: HTMLCanvasElement | undefined;
 function paintFocus(
   ctx: CanvasRenderingContext2D,
   { x, y, width, height }: Bounds,
+  focus: number,
   paint: (surface: CanvasRenderingContext2D, x: number, y: number) => void,
 ) {
   focusCanvas ??= document.createElement('canvas');
@@ -172,17 +173,15 @@ function paintFocus(
   paint(surface, x, y);
   surface.save();
   surface.globalCompositeOperation = 'destination-in';
-  // Suaviza o recorte onde a ampliação leva o tecido até a borda do palco.
-  for (const [endX, endY, feather] of [[width, 0, 14 / width], [0, height, 19 / height]]) {
-    const edge = Math.min(.24, feather);
-    const gradient = surface.createLinearGradient(0, 0, endX, endY);
-    gradient.addColorStop(0, 'transparent');
-    gradient.addColorStop(edge, 'black');
-    gradient.addColorStop(1 - edge, 'black');
-    gradient.addColorStop(1, 'transparent');
-    surface.fillStyle = gradient;
-    surface.fillRect(0, 0, width, height);
-  }
+  surface.scale(width, height);
+  // A máscara acompanha a ilustração inteira, inclusive quando o palco muda de tamanho.
+  const gradient = surface.createRadialGradient(.56, .49, .21, .56, .49, .73);
+  gradient.addColorStop(0, 'black');
+  gradient.addColorStop(.3, 'black');
+  gradient.addColorStop(.68, `rgba(0, 0, 0, ${1 - .47 * focus})`);
+  gradient.addColorStop(1, `rgba(0, 0, 0, ${1 - .69 * focus})`);
+  surface.fillStyle = gradient;
+  surface.fillRect(0, 0, 1, 1);
   surface.restore();
   ctx.drawImage(focusCanvas, x, y, width, height);
 }
@@ -191,21 +190,21 @@ export function paintAtlasCutaway(
   ctx: CanvasRenderingContext2D,
   image: HTMLImageElement,
   bounds: Bounds,
-  magnification: number,
+  focus: number,
   selected: Landmark | undefined,
   beat: CycleSample,
   still: boolean,
 ) {
   const { x, y, width, height } = bounds;
-  const focus = Math.max(0, (magnification - 1) * 4);
-  const zoom = 1 + focus * .63;
-  const fittedHeight = Math.min(height - 13, (width - 16) * image.naturalHeight / image.naturalWidth);
-  const h = fittedHeight * zoom;
-  const w = h * image.naturalWidth / image.naturalHeight;
+  const aspect = image.naturalWidth / image.naturalHeight;
+  const margin = 8;
+  const h = Math.min(height - 13, (width - margin * 2) / aspect);
+  const w = h * aspect;
   const centerX = x + width * .5;
   const centerY = y + height * .5;
-  const left = centerX - w * (.5 + (mitral[0] - .5) * focus);
-  const top = centerY - h * (.5 + (mitral[1] - .5) * focus);
+  const alignedLeft = centerX - w * (.5 + (mitral[0] - .5) * focus);
+  const left = Math.max(x + margin, alignedLeft);
+  const top = centerY - h * .5;
   const paint = (surface: CanvasRenderingContext2D, offsetX: number, offsetY: number) => {
     surface.save();
     surface.translate(left - offsetX, top - offsetY);
@@ -226,7 +225,7 @@ export function paintAtlasCutaway(
   };
 
   if (focus > .01) {
-    paintFocus(ctx, bounds, paint);
+    paintFocus(ctx, { x: left, y: top, width: w, height: h }, focus, paint);
   } else {
     paint(ctx, 0, 0);
   }
