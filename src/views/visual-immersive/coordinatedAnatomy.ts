@@ -34,6 +34,7 @@ function paintArm({ ctx, image, progress, still }: AnatomyFrame, extending = fal
 }
 
 const axon: AtlasCurve = [[.19, .502], [.399, .503], [.654, .504], [.873, .502]];
+const nodes = [.363, .464, .565, .659, .752];
 const endings: readonly AtlasCurve[] = [
   [[.866, .505], [.910, .49], [.93, .33], [.974, .305]],
   [[.866, .505], [.926, .503], [.943, .494], [.984, .49]],
@@ -47,20 +48,34 @@ function paintNeuron({ ctx, image, progress, still, dark }: AnatomyFrame, synaps
     for (const path of endings) atlasFlow(ctx, path, progress, color, 4, still);
     for (const path of endings) highlight(ctx, path[3], amber, .046, .49 + .29 * Math.sin(progress * 3.14));
   } else {
-    const index = Math.min(5, Math.floor(progress * 6));
-    for (let n = 0; n < 6; n++) {
-      const p = pointOnAtlasCurve(axon, (n + .5) / 6);
-      highlight(ctx, p, amber, .07, still || n === index ? .92 : .16);
-    }
-    atlasFlow(ctx, axon, progress, color, still ? 4 : 2, still);
+    const active = Math.min(nodes.length - 1, Math.floor(progress * nodes.length));
+    ctx.save();
+    ctx.fillStyle = color;
+    const opacity = ctx.globalAlpha;
+    nodes.forEach((x, index) => {
+      ctx.globalAlpha = opacity * (still || index === active ? 1 : .25);
+      ctx.beginPath();
+      ctx.ellipse(x, .51, .007, .021, 0, 0, Math.PI * 2);
+      ctx.fill();
+    });
+    ctx.restore();
+    atlasFlow(ctx, axon, progress, color, still ? 1 : 2, still);
   }
 }
 
-const afferent: AtlasCurve = [[.969, .385], [.846, .45], [.65, .47], [.486, .316]];
-const efferent: AtlasCurve = [[.356, .647], [.533, .70], [.807, .49], [.968, .744]];
+const afferent: readonly AtlasCurve[] = [
+  [[.969, .385], [.905, .42], [.88, .59], [.82, .605]],
+  [[.82, .605], [.72, .60], [.61, .29], [.486, .316]],
+];
+const efferent: readonly AtlasCurve[] = [
+  [[.356, .647], [.46, .60], [.52, .88], [.69, .58]],
+  [[.69, .58], [.84, .60], [.865, .62], [.961, .875]],
+];
 function paintReflex({ ctx, image, progress, still, dark }: AnatomyFrame, outgoing = false) {
   ctx.drawImage(image, 0, 0, 1, 1);
-  atlasFlow(ctx, outgoing ? efferent : afferent, progress, outgoing ? (dark ? salmon : '#8d2d20') : dark ? blue : '#165978', 7, still);
+  const color = outgoing ? (dark ? salmon : '#8d2d20') : dark ? blue : '#165978';
+  const route = outgoing ? efferent : afferent;
+  route.forEach((segment, index) => atlasFlow(ctx, segment, progress - index * .5 + 1, color, 3, still));
   if (outgoing) highlight(ctx, [.34, .56], amber, .13, .57);
 }
 
@@ -154,28 +169,28 @@ function paintSenses({ ctx, image, progress, still, dark }: AnatomyFrame, hearin
 
 export const movementAnatomy = anatomyChapter('Fisiologia da Sustentação e da Locomoção', 'Sistema locomotor', 'cotovelo', [
   {
-    art: 'elbow', rail: 'Flexão', title: ['A articulação', 'se dobra.'],
+    art: 'elbow', rail: 'Flexão', action: 'Comparar com a extensão', title: ['A articulação', 'se dobra.'],
     text: 'Para flexionar o cotovelo, músculos como o bíceps e o braquial se contraem. Seus tendões puxam os ossos do antebraço.',
-    number: '↗', unit: 'Flexão', label: 'Cotovelo', anchor: [.36, .59],
+    number: 'Bíceps', unit: 'Flexor do cotovelo', label: 'Bíceps braquial', anchor: [.40, .26],
     detail: 'A articulação é o fulcro. A contração muscular aplica força ao osso por meio do tendão.',
     diagram: 'Cotovelo em vista anatômica. O antebraço sobe na flexão e a região dos flexores é destacada.',
     paint: frame => paintArm(frame),
   },
   {
-    art: 'elbow', rail: 'Extensão', title: ['O antagonista', 'entra em ação.'],
+    art: 'elbow', rail: 'Extensão', title: ['O cotovelo', 'se estende.'],
     text: 'O tríceps puxa a ulna e estende o cotovelo. O par antagonista permite controlar o movimento nos dois sentidos.',
-    number: '↘', unit: 'Extensão', label: 'Tendão e osso', anchor: [.37, .64],
-    detail: 'O tendão une músculo e osso. O ligamento estabiliza a articulação ligando ossos entre si.',
+    number: 'Tríceps', unit: 'Extensor do cotovelo', label: 'Tríceps braquial', anchor: [.15, .26],
+    detail: 'O tendão do tríceps transmite a força à ulna. Os ligamentos estabilizam a articulação ligando os ossos entre si.',
     diagram: 'O antebraço se afasta do braço na extensão e a região do tríceps é destacada.',
     paint: frame => paintArm(frame, true),
   },
-]);
+], true);
 
 export const neuralAnatomy = anatomyChapter('Fisiologia da Coordenação Nervosa I', 'Sistema nervoso', 'neurônio', [
   {
-    art: 'neuron', rail: 'Condução', title: ['Um sinal', 'percorre o axônio.'],
-    text: 'Depois de atingir o limiar, o potencial de ação se propaga. Nos axônios mielinizados, ele é regenerado nos nós entre os segmentos de mielina.',
-    number: 'Na⁺', unit: 'Despolarização', label: 'Axônio mielinizado', anchor: [.51, .50],
+    art: 'neuron', rail: 'Condução', action: 'Ver as terminações', title: ['Condução', 'no axônio.'],
+    text: 'Depois de atingir o limiar, o potencial de ação se propaga. Nos axônios mielinizados, ele é regenerado nos nós entre as bainhas de mielina, marcados pelos pontos azuis.',
+    number: 'Na⁺', unit: 'Despolarização', label: 'Nó entre as bainhas', anchor: [.565, .51],
     detail: 'A entrada de Na⁺ despolariza a membrana e a saída de K⁺ contribui para a repolarização. A mielina ajuda a acelerar a condução.',
     diagram: 'Neurônio com um sinal que avança do corpo celular para as terminações, destacando os nós da mielina.',
     paint: frame => paintNeuron(frame),
@@ -188,26 +203,26 @@ export const neuralAnatomy = anatomyChapter('Fisiologia da Coordenação Nervosa
     diagram: 'Sinal chega aos ramos terminais de um axônio. As terminações se iluminam para indicar liberação de neurotransmissor.',
     paint: frame => paintNeuron(frame, true),
   },
-]);
+], true);
 
 export const reflexAnatomy = anatomyChapter('Coordenação Nervosa II', 'Sistema nervoso', 'medula espinal', [
   {
-    art: 'reflex', rail: 'Entrada', title: ['O estímulo', 'chega à medula.'],
+    art: 'reflex', rail: 'Entrada', action: 'Ver a resposta motora', title: ['O estímulo', 'chega à medula.'],
     text: 'Num arco reflexo espinal, um neurônio sensitivo leva a informação em direção à medula pela raiz dorsal.',
-    number: '→', unit: 'Via sensitiva aferente', label: 'Raiz dorsal', anchor: [.61, .358],
+    number: '←', unit: 'Via sensitiva aferente', label: 'Raiz dorsal', anchor: [.61, .358],
     detail: 'O gânglio na raiz dorsal abriga corpos celulares de neurônios sensitivos.',
     diagram: 'Medula em corte e nervo espinal. O trânsito do sinal vai do ramo periférico à raiz dorsal.',
     paint: frame => paintReflex(frame),
   },
   {
-    art: 'reflex', rail: 'Resposta', title: ['A medula', 'aciona o músculo.'],
+    art: 'reflex', rail: 'Resposta', title: ['Da medula', 'ao músculo.'],
     text: 'O neurônio motor leva o sinal pela raiz ventral até o músculo. A resposta espinal pode começar antes da percepção consciente do estímulo.',
-    number: '←', unit: 'Via motora eferente', label: 'Raiz ventral', anchor: [.58, .63],
+    number: '→', unit: 'Via motora eferente', label: 'Raiz ventral', anchor: [.58, .63],
     detail: 'Um reflexo pode envolver interneurônios. No reflexo patelar, a via de ativação do músculo estirado inclui uma sinapse direta entre o neurônio sensitivo e o motor.',
     diagram: 'O sinal sai da medula pela raiz ventral rumo ao nervo periférico.',
     paint: frame => paintReflex(frame, true),
   },
-]);
+], true);
 
 export const endocrineAxisAnatomy = anatomyChapter('Coordenação Endócrina I', 'Sistema endócrino', 'encéfalo', [
   {
