@@ -1,4 +1,9 @@
-# Crivo
+# My Crivo
+
+My Crivo é o produto deste repositório (`anajumorandii-eng/My-App`). A interface
+também usa a forma curta Crivo, e o assistente de IA se chama CRIVO. Para escolher
+a ferramenta para interface, cena interativa ou vídeo, consulte o quadro em
+`AGENTS.md`.
 
 App de estudo para vestibulares de Medicina e de Direito (Fuvest, Unicamp,
 Unesp, Famerp, Unifesp, UFMS, ENEM). O curso-alvo sai do Perfil e é lido por

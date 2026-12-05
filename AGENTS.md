@@ -1,6 +1,11 @@
-# Crivo
+# My Crivo
 
-App de estudo para vestibulares de Medicina. React 19 + TypeScript + Vite no
+My Crivo é o app de estudo para vestibulares de Medicina e Direito neste
+repositório `anajumorandii-eng/My-App`. A interface também usa a forma curta
+Crivo. O assistente de IA do app se chama CRIVO. JUJU/Joju é nomenclatura
+histórica. Use My Crivo em novos registros sobre o produto.
+
+React 19 + TypeScript + Vite no
 cliente, Express no servidor e Firestore para os dados da estudante.
 
 **`CLAUDE.md` é a fonte completa das regras deste projeto.** Leia esse arquivo
@@ -49,8 +54,7 @@ PR em rascunho, registrando bloqueios e o ponto exato de retomada.
 diga isso no enunciado. Os scripts que editam o banco recusam entrada inválida;
 respeite isso, não contorne.
 
-**O assistente de IA do app se chama CRIVO.** As chaves de `localStorage` com
-prefixo `juju_` e `juju-` ficam como estão: renomeá-las apagaria progresso real
+As chaves legadas de `localStorage` com prefixo `juju_` e `juju-` ficam como estão: renomeá-las apagaria progresso real
 da estudante.
 
 **Resumos profundos:** ao reescrever um capítulo, sempre suba o `rev`. É isso que
@@ -96,3 +100,23 @@ aprovação por contagem ou por teste.
 As skills deste repositório estão em `.agents/skills/`, e `skills-lock.json` é a
 fonte da verdade. Mantenha as cópias sincronizadas conforme o `README.md` das
 skills.
+
+## Como escolher a ferramenta no My Crivo
+
+Comece pelo resultado pedido e pela implementação que já atende à rota. Use
+`.agents/skills/` e `skills-lock.json` para confirmar as habilidades do projeto.
+Leia apenas as habilidades que correspondem ao trabalho e confirme que as
+dependências estão disponíveis no ambiente antes de planejar uma renderização.
+
+| Pedido | Ponto de partida e ferramenta |
+| --- | --- |
+| Tela, navegação, filtros ou microinteração | Leia a seção Interface de `CLAUDE.md` e o padrão visual. Reuse os componentes e tokens de `src/design-system/`. Use o pacote `motion` já instalado para movimento de interface quando ele esclarecer estado, navegação ou continuidade. Confira teclado, toque e movimento reduzido. |
+| Prancha, simulação ou anatomia 3D que a estudante manipula | Comece em `src/views/Visual.tsx`, `src/views/visualRepresentation.ts` e no registro relevante. Para imersões, consulte `src/views/visual-immersive/registry.ts` e as cenas existentes. Preserve a seleção por capítulo e a evidência de aprendizagem. Reuse SVG/Canvas/Three.js conforme o mecanismo e teste a interação na rota real. |
+| Clipe narrado, demonstração ou vídeo final em MP4 | Para HTML/SVG/Canvas animado por timeline, escolha HyperFrames com GSAP e use HyperFrames Motion Reel se a batida fizer parte do roteiro. Para composição React controlada por quadros, escolha Remotion e a habilidade específica da tarefa. Para editar material bruto, cortes, legendas ou B-roll, use Herk Edit Kit no ambiente do kit original. Confirme duração, proporção e áudio na saída renderizada. |
+| Questões, resumos, recuperação ativa e caderno de erros | Comece pelos dados e contratos descritos em `CLAUDE.md` e em `docs/FUNCTIONALITY_MAP.md`. Preserve IDs, progresso e evidências. Suba o `rev` somente dos capítulos reescritos e siga os padrões editoriais e as validações da área. |
+| Tutor CRIVO, geração ou diagnóstico por IA | Confira `src/lib/aiClient.ts` e os contratos em `server/ai/`. Ao incluir uma tarefa, alinhe tipo, rota, validação e prompt. Para streaming, capas e PDFs, leia também `docs/CONTEXTO-IA-IMAGENS-PDF-2026-10-27.md`. |
+
+Habilidades de vídeo instaladas na conta podem orientar um trabalho específico.
+Integração de motor de vídeo ou dependência nova ao app exige uma necessidade
+da tarefa. Para validar uma cena interativa, exercite seus controles, estados
+e comportamento no celular na página real.
