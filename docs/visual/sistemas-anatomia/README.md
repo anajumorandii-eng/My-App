@@ -57,3 +57,5 @@ As 28 etapas foram abertas no Chromium, nas rotas reais da aba Visual. Na respir
 
 
 O [piloto de respiração de 05/12/2026](piloto-respiracao/README.md) registra os achados, as capturas comparativas e a sequência para o próximo lote.
+
+O [lote de coração e circulação, digestão e excreção](lote-coracao-digestao-excrecao/README.md) registra a inspeção do corte e as passagens de escala da vilosidade e do néfron.

@@ -228,6 +228,7 @@ export default function HeartImmersion() {
         ? valves[1].detail
         : active.detail)}
       rotationAvailable={showVolume}
+      emphasizeCurrentStep
       motionInReadout={showCycle}
       footNote="Azul indica menos O₂ · Vermelho indica mais O₂"
     >
@@ -245,7 +246,9 @@ export default function HeartImmersion() {
         {landmarks.map((item, index) => <button type="button" key={item.label} className="cr-choice"
           aria-pressed={item === selected} onClick={() => selectLandmark(index)}>{item.label}</button>)}
       </div>}
-      {inspectingMitral && <button type="button" className="cr-choice" onClick={() => {
+      {state.detail && !inspectingVentricles && <button type="button" className="cr-choice" onClick={() => {
+        setChamber(undefined);
+        setValve(undefined);
         state.setDetail(false);
         state.setZoomed(false);
         hotspot.current?.focus();
