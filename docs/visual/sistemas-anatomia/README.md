@@ -22,6 +22,27 @@ A respiração preserva a faixa de 40 a 105 mmHg do instrumento anterior. O grad
 
 A anatomia macroscópica e a inspeção seguem a consulta ao [SampleSize1/Anatomy-Atlas na revisão 6d0db00](https://github.com/SampleSize1/Anatomy-Atlas/tree/6d0db00899de2b4d75684f6d2f85e775190184d9) e à referência do [olho no Anatomy Atelier](https://github.com/thebuggeddev/anatomy/tree/8c0e6f3/public/models). As ilustrações do palco são autorais. A vilosidade é um desenho em Canvas com o trato digestório em segundo plano. As ampliações representam as relações discutidas no currículo em escala didática.
 
+| Atlas | O que conferir na cena do My Crivo |
+| --- | --- |
+| [Heart Atlas][heart] | Câmaras, valvas e vasos; corte frontal e aproximação da mitral na [cena do coração](../coracao-atlas-animado/README.md). |
+| [Organ Atlas][organ] | Posição dos órgãos e relações entre planos superficiais e profundos; contexto macroscópico para respiração, digestão, excreção, reprodução e coordenação endócrina. |
+| [Brain Atlas][brain] e [Nerve Atlas][nerve] | Vista apropriada à região, destaque de estruturas profundas com o entorno visível e trajetos nervosos macroscópicos. |
+| [Muscle Atlas][muscle] e [Joint Atlas][joint] | Camadas musculares e relações com a articulação nas cenas de sustentação e locomoção. |
+| [Lymph Atlas][lymph] | Relação entre vasos, linfonodos e órgãos linfáticos na cena de sangue e imunologia. |
+
+Use as vistas e camadas do atlas para conferir a anatomia. O movimento
+fisiológico, os controles e a escala dos detalhes como alvéolo, vilosidade e
+néfron seguem o mecanismo ensinado no capítulo. Antes de incorporar um modelo
+externo, confira a licença e os créditos do arquivo específico no atlas de origem.
+
+[heart]: https://github.com/SampleSize1/Anatomy-Atlas/tree/6d0db00899de2b4d75684f6d2f85e775190184d9/heart-atlas
+[organ]: https://github.com/SampleSize1/Anatomy-Atlas/tree/6d0db00899de2b4d75684f6d2f85e775190184d9/organ-atlas
+[brain]: https://github.com/SampleSize1/Anatomy-Atlas/tree/6d0db00899de2b4d75684f6d2f85e775190184d9/brain-atlas
+[nerve]: https://github.com/SampleSize1/Anatomy-Atlas/tree/6d0db00899de2b4d75684f6d2f85e775190184d9/nerve-atlas
+[muscle]: https://github.com/SampleSize1/Anatomy-Atlas/tree/6d0db00899de2b4d75684f6d2f85e775190184d9/muscle-atlas
+[joint]: https://github.com/SampleSize1/Anatomy-Atlas/tree/6d0db00899de2b4d75684f6d2f85e775190184d9/joint-atlas
+[lymph]: https://github.com/SampleSize1/Anatomy-Atlas/tree/6d0db00899de2b4d75684f6d2f85e775190184d9/lymph-atlas
+
 ## Conferência
 
 As 28 etapas foram abertas no Chromium, nas rotas reais da aba Visual. Na respiração, as verificações incluíram pausa e retomada do relógio, aproximação pelo botão, navegação pelo teclado, movimento reduzido, os extremos do controle de PO₂, troca para Esquema e os temas claro e escuro. Foram conferidos desktop, tablet e celulares de 360 e 390 px.

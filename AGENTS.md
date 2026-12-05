@@ -116,6 +116,12 @@ dependências estão disponíveis no ambiente antes de planejar uma renderizaç�
 | Questões, resumos, recuperação ativa e caderno de erros | Comece pelos dados e contratos descritos em `CLAUDE.md` e em `docs/FUNCTIONALITY_MAP.md`. Preserve IDs, progresso e evidências. Suba o `rev` somente dos capítulos reescritos e siga os padrões editoriais e as validações da área. |
 | Tutor CRIVO, geração ou diagnóstico por IA | Confira `src/lib/aiClient.ts` e os contratos em `server/ai/`. Ao incluir uma tarefa, alinhe tipo, rota, validação e prompt. Para streaming, capas e PDFs, leia também `docs/CONTEXTO-IA-IMAGENS-PDF-2026-10-27.md`. |
 
+Para anatomia na aba Visual, consulte o
+[Anatomy Atlas](https://github.com/SampleSize1/Anatomy-Atlas) como referência
+de posição, proporção, enquadramento e inspeção por camadas. O
+[guia de sistemas humanos](docs/visual/sistemas-anatomia/README.md#referências)
+registra a revisão consultada e indica qual atlas abrir para cada cena.
+
 Habilidades de vídeo instaladas na conta podem orientar um trabalho específico.
 Integração de motor de vídeo ou dependência nova ao app exige uma necessidade
 da tarefa. Para validar uma cena interativa, exercite seus controles, estados
