@@ -1,4 +1,5 @@
 import { createElement, lazy, type ComponentType, type LazyExoticComponent } from 'react';
+import type { AnatomyChapter } from './AnatomyImmersion';
 import type { WaveKey } from './waveChapters';
 import type { CurrentAffairsSceneId } from './currentAffairsChapters';
 import type { CellSceneId } from './cellChapters';
@@ -89,6 +90,29 @@ const arithmeticScenes = {
   'summary-matematica-sistemas-de-equacoes': arithmeticScene('sistemas'),
 } satisfies Record<keyof typeof ARITHMETIC_CHAPTERS, ReturnType<typeof arithmeticScene>>;
 
+function anatomyScene(load: () => Promise<AnatomyChapter>) {
+  return lazy(async () => {
+    const [{ AnatomyImmersion }, chapter] = await Promise.all([import('./AnatomyImmersion'), load()]);
+    return { default: function ChapterAnatomyScene() { return createElement(AnatomyImmersion, { chapter }); } };
+  });
+}
+
+const anatomyScenes = {
+  'summary-biologia-fisiologia-da-respiracao': anatomyScene(() => import('./respiratoryAnatomy').then(m => m.respiratoryAnatomy)),
+  'summary-biologia-fisiologia-da-digestao': anatomyScene(() => import('./visceralAnatomy').then(m => m.digestiveAnatomy)),
+  'summary-biologia-fisiologia-da-excrecao': anatomyScene(() => import('./visceralAnatomy').then(m => m.urinaryAnatomy)),
+  'summary-biologia-fisiologia-da-sustentacao-e-da-locomocao': anatomyScene(() => import('./coordinatedAnatomy').then(m => m.movementAnatomy)),
+  'summary-biologia-fisiologia-da-coordenacao-nervosa-i': anatomyScene(() => import('./coordinatedAnatomy').then(m => m.neuralAnatomy)),
+  'summary-biologia-coordenacao-nervosa-ii': anatomyScene(() => import('./coordinatedAnatomy').then(m => m.reflexAnatomy)),
+  'summary-biologia-coordenacao-endocrina-i': anatomyScene(() => import('./coordinatedAnatomy').then(m => m.endocrineAxisAnatomy)),
+  'summary-biologia-coordenacao-endocrina-ii': anatomyScene(() => import('./coordinatedAnatomy').then(m => m.bloodSugarAnatomy)),
+  'summary-biologia-reproducao-humana-e-metodos-contraceptivos': anatomyScene(() => import('./coordinatedAnatomy').then(m => m.reproductionAnatomy)),
+  'summary-biologia-sangue-e-imunologia': anatomyScene(() => import('./coordinatedAnatomy').then(m => m.immuneAnatomy)),
+  'summary-biologia-sistemas-sensoriais-visao-e-audicao': anatomyScene(() => import('./coordinatedAnatomy').then(m => m.sensoryAnatomy)),
+};
+
+export const hasAnatomyImmersion = (chapterId: string) => Object.hasOwn(anatomyScenes, chapterId);
+
 /** Cenas autorais em canvas, carregadas sob demanda pelo ID exato do capítulo. */
 export const IMMERSIVE_SCENES: Record<string, LazyExoticComponent<ComponentType<ImmersiveSceneProps>>> = {
   'summary-biologia-biotecnologia': lazy(() => import('./PcrImmersion')),
@@ -108,6 +132,7 @@ export const IMMERSIVE_SCENES: Record<string, LazyExoticComponent<ComponentType<
   'summary-fisica-ondas-estacionarias-em-cordas': waveScene('corda'),
   'summary-fisica-ondas-estacionarias-em-tubos': waveScene('tubo'),
   'summary-fisica-efeito-doppler-descricao-e-estudo-quantitativo': waveScene('doppler'),
+  ...anatomyScenes,
   ...currentAffairsScenes,
   ...cellScenes,
   ...motionScenes,

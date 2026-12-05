@@ -1,4 +1,5 @@
 import { easeBetween, type CycleSample } from './cardiacCycle';
+import { paintAtlasFocus } from './atlasArtwork';
 import type { Landmark } from './heartCutaway';
 
 type Point = readonly [number, number];
@@ -152,40 +153,6 @@ function paintFlow(ctx: CanvasRenderingContext2D, path: Path, color: string, bea
   ctx.globalAlpha = 1;
 }
 
-let focusCanvas: HTMLCanvasElement | undefined;
-
-function paintFocus(
-  ctx: CanvasRenderingContext2D,
-  { x, y, width, height }: Bounds,
-  focus: number,
-  paint: (surface: CanvasRenderingContext2D, x: number, y: number) => void,
-) {
-  focusCanvas ??= document.createElement('canvas');
-  const scale = ctx.getTransform().a;
-  const pixelWidth = Math.max(1, Math.ceil(width * scale));
-  const pixelHeight = Math.max(1, Math.ceil(height * scale));
-  if (focusCanvas.width !== pixelWidth) focusCanvas.width = pixelWidth;
-  if (focusCanvas.height !== pixelHeight) focusCanvas.height = pixelHeight;
-  const surface = focusCanvas.getContext('2d');
-  if (!surface) return;
-  surface.setTransform(pixelWidth / width, 0, 0, pixelHeight / height, 0, 0);
-  surface.clearRect(0, 0, width, height);
-  paint(surface, x, y);
-  surface.save();
-  surface.globalCompositeOperation = 'destination-in';
-  surface.scale(width, height);
-  // A máscara acompanha a ilustração inteira, inclusive quando o palco muda de tamanho.
-  const gradient = surface.createRadialGradient(.56, .49, .21, .56, .49, .73);
-  gradient.addColorStop(0, 'black');
-  gradient.addColorStop(.3, 'black');
-  gradient.addColorStop(.68, `rgba(0, 0, 0, ${1 - .47 * focus})`);
-  gradient.addColorStop(1, `rgba(0, 0, 0, ${1 - .69 * focus})`);
-  surface.fillStyle = gradient;
-  surface.fillRect(0, 0, 1, 1);
-  surface.restore();
-  ctx.drawImage(focusCanvas, x, y, width, height);
-}
-
 export function paintAtlasCutaway(
   ctx: CanvasRenderingContext2D,
   image: HTMLImageElement,
@@ -225,7 +192,7 @@ export function paintAtlasCutaway(
   };
 
   if (focus > .01) {
-    paintFocus(ctx, { x: left, y: top, width: w, height: h }, focus, paint);
+    paintAtlasFocus(ctx, { x: left, y: top, width: w, height: h }, focus, paint);
   } else {
     paint(ctx, 0, 0);
   }

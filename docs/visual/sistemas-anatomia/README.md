@@ -1,0 +1,35 @@
+# Sistemas humanos no palco de anatomia
+
+Onze capítulos de Fisiologia Animal e Humana abrem sua cena anatômica pelo ID exato na aba Visual. Cada cena usa a moldura, a pausa, a aproximação e o tema do palco do coração. O Esquema, Testar e Reconstruir continuam acessíveis pelo fluxo do capítulo.
+
+| Capítulo | Movimento e inspeção |
+| --- | --- |
+| Fisiologia da Respiração | Ciclo ventilatório, expiração, troca alvéolo-capilar e controle de pressão parcial de O₂ |
+| Fisiologia da Digestão | Deslocamento do bolo pelo esôfago, mistura no estômago, secreções no duodeno e absorção na vilosidade |
+| Fisiologia da Excreção | Fluxo pelo ureter, filtração glomerular, reabsorção e secreção no néfron |
+| Fisiologia da Sustentação e da Locomoção | Flexão e extensão, com destaque dos músculos antagonistas |
+| Fisiologia da Coordenação Nervosa I | Condução ao longo do axônio mielinizado e chegada às terminações |
+| Coordenação Nervosa II | Sinal aferente pela raiz dorsal e resposta eferente pela raiz ventral |
+| Coordenação Endócrina I | Sinal entre hipotálamo e hipófise e retorno do feedback negativo |
+| Coordenação Endócrina II | Comparação da liberação hormonal após refeição e durante jejum |
+| Reprodução Humana e Métodos Contraceptivos | Caminho até a tuba e deslocamento do embrião inicial até o útero |
+| Sangue e Imunologia | Percurso da linfa e comparação entre resposta primária e secundária |
+| Sistemas Sensoriais: Visão e Audição | Foco na retina e transmissão da vibração à cóclea |
+
+A respiração preserva a faixa de 40 a 105 mmHg do instrumento anterior. O gradiente exibido segue a função compartilhada com o Esquema. Quando a PO₂ alveolar chega a 40 mmHg, ela se iguala à do sangue que chega e os marcadores de transferência líquida de O₂ param.
+
+## Referências
+
+A anatomia macroscópica e a inspeção seguem a consulta ao [SampleSize1/Anatomy-Atlas na revisão 6d0db00](https://github.com/SampleSize1/Anatomy-Atlas/tree/6d0db00899de2b4d75684f6d2f85e775190184d9) e à referência do [olho no Anatomy Atelier](https://github.com/thebuggeddev/anatomy/tree/8c0e6f3/public/models). As ilustrações do palco são autorais. A vilosidade é um desenho em Canvas com o trato digestório em segundo plano. As ampliações representam as relações discutidas no currículo em escala didática.
+
+## Conferência
+
+As 28 etapas foram abertas no Chromium, nas rotas reais da aba Visual. Na respiração, as verificações incluíram pausa e retomada do relógio, aproximação pelo botão, navegação pelo teclado, movimento reduzido, os extremos do controle de PO₂, troca para Esquema e os temas claro e escuro. Foram conferidos desktop, tablet e celulares de 360 e 390 px.
+
+- [Vídeo de ventilação e hematose](respiracao.mp4)
+- [Pulmões no desktop](pulmoes-desktop.png)
+- [Gradiente de O₂ no desktop](gradiente-desktop.png)
+- [Pulmões aproximados no celular](celular-pulmoes-zoom.png)
+- [Alvéolo no tema escuro](celular-alveolo-noite.png)
+- [Absorção na vilosidade](fisiologia-da-digestao.png)
+- [Reabsorção e secreção no néfron](fisiologia-da-excrecao.png)

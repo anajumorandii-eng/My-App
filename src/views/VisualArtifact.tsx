@@ -11,7 +11,7 @@ import { findBoard } from './visual-boards/registry';
 import { findInstrument } from './visual-instruments/registry';
 import type { VisualRepresentation } from './visualRepresentation';
 import { Box, LayoutPanelTop } from 'lucide-react';
-import { immersiveSceneFor } from './visual-immersive/registry';
+import { hasAnatomyImmersion, immersiveSceneFor } from './visual-immersive/registry';
 import { ChapterOutline } from './ChapterOutline';
 
 type StudyMode = 'explorar' | 'testar' | 'reconstruir';
@@ -74,7 +74,7 @@ export function VisualArtifact({
       data-humanities-workspace={summary.subject === 'Geografia' ? 'geography' : summary.subject === 'História' ? 'history' : undefined}>
       <ChapterSceneFrame chapterId={summary.id} subject={summary.subject} title={summary.title} topic={summary.topic} showComparison={!mostraPercurso}
         lead={temPalco ? <div className="vs-vista-toggle" role="group" aria-label="Vista do capítulo">
-          <button type="button" aria-pressed={vista === 'cena'} onClick={() => setVista('cena')}><Box aria-hidden="true" />{temCorteAnatomico ? 'Cena anatômica' : 'Cena 3D'}</button>
+          <button type="button" aria-pressed={vista === 'cena'} onClick={() => setVista('cena')}><Box aria-hidden="true" />{temCorteAnatomico || hasAnatomyImmersion(summary.id) ? 'Cena anatômica' : 'Cena 3D'}</button>
           <button type="button" aria-pressed={vista === 'esquema'} onClick={() => setVista('esquema')}><LayoutPanelTop aria-hidden="true" />Esquema</button>
         </div> : undefined}>
       {closeFocus => <>
