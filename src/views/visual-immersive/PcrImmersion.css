@@ -285,3 +285,28 @@
 @media(max-width:640px){
   .crivo-immersion .cr-shell:has(.cr-feedback,.cr-detail){min-height:calc(824px + var(--cr-navigation-space) + var(--cr-annotation-space,0px))}
 }
+
+.crivo-immersion .cr-rail[data-emphasize-current] .cr-step {
+  padding-inline: 4px;
+  border-radius: 0 0 6px 6px;
+}
+
+.crivo-immersion .cr-rail[data-emphasize-current] .cr-step[aria-current=step] {
+  background: color-mix(in srgb, var(--accent) 12%, var(--bg));
+}
+
+.crivo-immersion .cr-rail[data-emphasize-current] .cr-step:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+@media(max-width:640px) {
+  .crivo-immersion .cr-rail[data-emphasize-current]:has(.cr-step:nth-child(5)) {
+    gap: 4px;
+  }
+
+  .crivo-immersion .cr-rail[data-emphasize-current]:has(.cr-step:nth-child(5)) .cr-step {
+    padding-inline: 2px;
+    font-size: 11px;
+  }
+}

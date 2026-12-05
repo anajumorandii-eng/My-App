@@ -57,7 +57,7 @@ function exchange({ ctx, image, progress, still, dark, value }: AnatomyFrame, co
   }
 }
 
-const respiration = anatomyChapter('Fisiologia da Respiração', 'Sistema respiratório', 'pulmões', [
+export const respiratoryAnatomy = anatomyChapter('Fisiologia da Respiração', 'Sistema respiratório', 'pulmões', [
   {
     art: 'lungs', rail: 'Ventilação', title: ['Os pulmões', 'em movimento.'],
     text: 'Na inspiração, o diafragma contrai e desce. O tórax ganha volume, a pressão dentro dos pulmões cai e o ar entra.',
@@ -93,6 +93,4 @@ const respiration = anatomyChapter('Fisiologia da Respiração', 'Sistema respir
     paint: frame => exchange(frame, true),
     control: { ...control, label: 'PO₂ do alvéolo', reading: value => ({ number: String(oxygenGradient(value)), unit: 'mmHg de diferença em relação ao sangue (40 mmHg)' }) },
   },
-]);
-
-export const respiratoryAnatomy = { ...respiration, emphasizeCurrentStep: true };
+], true);
