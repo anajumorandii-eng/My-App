@@ -1,0 +1,46 @@
+[
+  {
+    "name": "celular",
+    "width": 390,
+    "height": 844,
+    "dark": false,
+    "reduced": false,
+    "fillingBottom": 556,
+    "ejectionBottom": 522,
+    "errors": [],
+    "network": []
+  },
+  {
+    "name": "tablet",
+    "width": 834,
+    "height": 1112,
+    "dark": true,
+    "reduced": false,
+    "fillingBottom": 669,
+    "ejectionBottom": 618,
+    "errors": [],
+    "network": []
+  },
+  {
+    "name": "desktop",
+    "width": 1366,
+    "height": 900,
+    "dark": false,
+    "reduced": false,
+    "fillingBottom": 659,
+    "ejectionBottom": 608,
+    "errors": [],
+    "network": []
+  },
+  {
+    "name": "reduzido",
+    "width": 360,
+    "height": 800,
+    "dark": false,
+    "reduced": true,
+    "fillingBottom": 556,
+    "ejectionBottom": 522,
+    "errors": [],
+    "network": []
+  }
+]

@@ -3,6 +3,7 @@ import {
   MeshStandardMaterial, OrthographicCamera, Scene, SphereGeometry, Vector3, WebGLRenderer, type BufferGeometry,
 } from 'three';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import type { MomentId } from './cardiacCycle';
 
 export type HeartView = 'chambers' | 'lungs' | 'tissues' | 'valves' | 'wideBed' | 'narrowBed';
 
@@ -65,6 +66,8 @@ export interface HeartPose {
   still: boolean;
   view: HeartView;
   inspect: boolean;
+  contraction: number;
+  moment: MomentId;
 }
 
 function disposeMesh(mesh: Mesh) {
@@ -84,8 +87,10 @@ export async function loadHeartVolume(signal: AbortSignal, onContextLost: () => 
 
   const scene = new Scene();
   const camera = new OrthographicCamera(-1.67, 1.67, 1.67, -1.67, .1, 30);
+  const anatomy = new Group();
   const shape = new Group();
-  scene.add(shape, new HemisphereLight('#fff3e8', '#835260', 2.05));
+  anatomy.add(shape);
+  scene.add(anatomy, new HemisphereLight('#fff3e8', '#835260', 2.05));
 
   const key = new DirectionalLight('#ffe0cb', 2.65);
   key.position.set(-3, 4, 5);
@@ -99,7 +104,7 @@ export async function loadHeartVolume(signal: AbortSignal, onContextLost: () => 
     return Array.from({ length: 3 }, () => {
       const dot = new Mesh(tracerGeometry, material);
       dot.renderOrder = 3;
-      scene.add(dot);
+      anatomy.add(dot);
       return dot;
     });
   });
@@ -143,15 +148,18 @@ export async function loadHeartVolume(signal: AbortSignal, onContextLost: () => 
     canvas,
     dispose,
     draw(pose: HeartPose) {
-      const { size, yaw, tilt, zoom, elapsed, still, view, inspect } = pose;
+      const { size, yaw, tilt, zoom, elapsed, still, view, inspect, contraction, moment } = pose;
       const viewChanged = !previous || previous.view !== view || previous.inspect !== inspect;
       const movingBlood = !still && flows.some(flow => flow.views.includes(view));
       const changed = viewChanged || !previous || previous.yaw !== yaw || previous.tilt !== tilt
         || previous.zoom !== zoom || previous.size !== size || previous.still !== still
+        || previous.contraction !== contraction || previous.moment !== moment
         || (movingBlood && previous.elapsed !== elapsed);
 
       if (changed) {
         if (size !== previous?.size) renderer.setSize(size, size, false);
+        anatomy.scale.set(1 - .07 * contraction, 1 - .105 * contraction, 1 - .04 * contraction);
+        anatomy.position.y = .066 * contraction;
         camera.zoom = zoom;
         camera.position.set(7 * Math.sin(yaw), 7 * Math.sin(tilt), 7 * Math.cos(yaw));
         camera.lookAt(0, 0, 0);
@@ -178,14 +186,14 @@ export async function loadHeartVolume(signal: AbortSignal, onContextLost: () => 
 
         flows.forEach((flow, index) => {
           tracers[index].forEach((dot, step) => {
-            dot.visible = flow.views.includes(view);
+            dot.visible = flow.views.includes(view) && (flow.curve === cava ? moment === 'filling' : moment === 'ejection');
             if (dot.visible) flow.curve.getPoint(still ? .27 + step * .20 : (elapsed * .67 + step / 3) % 1, dot.position);
           });
         });
         renderer.render(scene, camera);
         previous = pose;
       }
-      projected.copy(anchors[view]).project(camera);
+      projected.copy(anchors[view]).applyMatrix4(anatomy.matrixWorld).project(camera);
       return { x: (1 + projected.x) / 2, y: (1 - projected.y) / 2 };
     },
   };

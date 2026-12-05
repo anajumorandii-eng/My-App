@@ -21,3 +21,60 @@
 .crivo-immersion .cr-heart-landmarks {
   flex-wrap: wrap;
 }
+
+.crivo-immersion .cr-heart-cycle {
+  margin-block: 10px 6px;
+}
+
+.crivo-immersion .cr-heart-moments {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  pointer-events: auto;
+}
+
+.crivo-immersion .cr-heart-moments button {
+  padding-inline: 10px;
+}
+
+.crivo-immersion .cr-heart-moments button[aria-current=step] {
+  color: var(--on-accent);
+  background: var(--accent);
+  border-color: var(--accent);
+}
+
+.crivo-immersion .cr-heart-cycle p {
+  color: var(--dim);
+  font-size: 13px;
+  line-height: 1.45;
+  min-height: 4.4em;
+  margin: 7px 0 0;
+}
+
+.crivo-immersion .cr-capillary-bed span {
+  position: relative;
+}
+
+.crivo-immersion .cr-capillary-bed span::after {
+  content: '';
+  position: absolute;
+  width: 4px;
+  height: 4px;
+  inset-block-start: -1px;
+  border-radius: 50%;
+  background: var(--ink);
+  animation: cr-capillary-flow 2.4s linear infinite;
+}
+
+.crivo-immersion .cr-capillary-bed[data-fast=true] span::after {
+  animation-duration: 1.2s;
+}
+
+.crivo-immersion .cr-capillary-bed[data-still=true] span::after {
+  animation-play-state: paused;
+}
+
+@keyframes cr-capillary-flow {
+  from { transform: translateX(0); }
+  to { transform: translateX(60px); }
+}

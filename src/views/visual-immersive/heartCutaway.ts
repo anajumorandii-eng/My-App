@@ -1,7 +1,8 @@
 import type { HeartView } from './heartVolume';
+import { easeBetween, type CycleSample } from './cardiacCycle';
 
 type Point = readonly [number, number];
-interface Landmark { label: string; point: Point; detail: string }
+export interface Landmark { label: string; point: Point; detail: string }
 
 export const chambers: readonly Landmark[] = [
   { label: 'Átrio direito', point: [.36, .46], detail: 'Recebe pelas veias cavas o sangue que volta do corpo e o encaminha ao ventrículo direito.' },
@@ -17,7 +18,7 @@ export const valves: readonly Landmark[] = [
 ];
 
 const pins: Record<HeartView, Point> = {
-  chambers: chambers[0].point,
+  chambers: [.55, .70],
   lungs: [.69, .268],
   tissues: [.55, .16],
   valves: valves[0].point,
@@ -25,14 +26,124 @@ const pins: Record<HeartView, Point> = {
   narrowBed: [.785, .805],
 };
 
-const pulmonary: readonly Point[] = [[.54, .49], [.59, .37], [.66, .29], [.77, .24], [.82, .22]];
-const arterial: readonly Point[] = [[.49, .34], [.49, .25], [.53, .18], [.59, .16], [.645, .175]];
-const venous: readonly Point[] = [[.38, .13], [.37, .24], [.37, .32], [.36, .41], [.36, .46]];
-const flows = [
-  { views: ['lungs', 'valves'], path: pulmonary, color: '#a9e7ff' },
-  { views: ['tissues', 'valves'], path: arterial, color: '#ffe0a6' },
-  { views: ['tissues'], path: venous, color: '#a9e7ff' },
-];
+const blue = '#ade9ff';
+const red = '#ffbfaa';
+
+// Pontos normalizados da ilustração em corte. Cada trajeto termina no vaso da prancha.
+const rightFill: readonly Point[] = [[.359,.15],[.344,.32],[.337,.43],[.375,.50],[.365,.57],[.382,.66],[.407,.72]];
+const leftFill: readonly Point[] = [[.824,.345],[.756,.382],[.687,.433],[.675,.493],[.676,.553],[.686,.659],[.670,.744]];
+const pulmonary: readonly Point[] = [[.415,.714],[.435,.631],[.466,.547],[.507,.488],[.552,.415],[.596,.341],[.684,.277],[.789,.240],[.85,.229]];
+const arterial: readonly Point[] = [[.663,.744],[.634,.634],[.590,.552],[.547,.466],[.493,.371],[.488,.283],[.528,.196],[.594,.144],[.624,.09]];
+
+function warpRow(y: number, beat: CycleSample) {
+  const bottom = easeBetween(y, .49, .95);
+  const atrium = easeBetween(y, .27, .42) * (1 - easeBetween(y, .44, .57));
+  return {
+    width: 1 - (.245 * bottom + .018 * atrium) * beat.ventricular - .047 * atrium * beat.atrial,
+    y: y - .128 * bottom * beat.ventricular + .012 * atrium * beat.atrial,
+  };
+}
+
+function warp([x, y]: Point, beat: CycleSample): Point {
+  const row = warpRow(y, beat);
+  return [.51 + (x - .51) * row.width, row.y];
+}
+
+function drawTissue(ctx: CanvasRenderingContext2D, image: HTMLImageElement, beat: CycleSample) {
+  if (beat.ventricular === 0 && beat.atrial === 0) {
+    ctx.drawImage(image, 0, 0, 1, 1);
+    return;
+  }
+  const { naturalWidth: width, naturalHeight: height } = image;
+  // Fatias curtas deformam a textura do músculo. A base dos grandes vasos
+  // quase não se move, enquanto a ponta e as paredes ventriculares encurtam.
+  const rows = 128;
+  for (let index = 0; index < rows; index++) {
+    const start = index / rows;
+    const end = (index + 1) / rows;
+    const top = warpRow(start, beat);
+    const middle = warpRow((start + end) / 2, beat);
+    const bottom = warpRow(end, beat);
+    const overlap = index === rows - 1 ? 0 : 1.4 / height;
+    ctx.drawImage(image, 0, start * height, width, (end - start + overlap) * height,
+      .51 * (1 - middle.width), top.y, middle.width, bottom.y - top.y + overlap);
+  }
+}
+
+function strokePath(ctx: CanvasRenderingContext2D, points: readonly Point[]) {
+  const [start, ...rest] = points;
+  ctx.beginPath();
+  ctx.moveTo(...start);
+  for (const point of rest) ctx.lineTo(...point);
+  ctx.stroke();
+}
+
+function pointAlong(path: readonly Point[], fraction: number): Point {
+  const position = fraction * (path.length - 1);
+  const index = Math.min(path.length - 2, Math.floor(position));
+  const progress = position - index;
+  const a = path[index], b = path[index + 1];
+  return [a[0] + (b[0] - a[0]) * progress, a[1] + (b[1] - a[1]) * progress];
+}
+
+function drawFlow(ctx: CanvasRenderingContext2D, path: readonly Point[], color: string, beat: CycleSample, opacity: number) {
+  if (opacity === 0) return;
+  const warped = path.map(point => warp(point, beat));
+  ctx.save();
+  ctx.lineCap = 'round';
+  ctx.lineJoin = 'round';
+  ctx.globalAlpha = opacity * .58;
+  ctx.strokeStyle = color;
+  ctx.lineWidth = .007;
+  strokePath(ctx, warped);
+  ctx.globalAlpha = opacity;
+  ctx.fillStyle = color;
+  for (let index = 0; index < 4; index++) {
+    const progress = beat.progress * 1.52 - index * .14;
+    if (progress <= .01 || progress >= .99) continue;
+    const [x, y] = pointAlong(warped, progress);
+    ctx.beginPath();
+    ctx.arc(x, y, index === 0 ? .012 : .008, 0, 2 * Math.PI);
+    ctx.fill();
+  }
+  // A seta permanece legível quando a estudante pausa ou usa movimento reduzido.
+  const destination = warped[warped.length - 1];
+  const before = warped[warped.length - 2];
+  const angle = Math.atan2(destination[1] - before[1], destination[0] - before[0]);
+  ctx.translate(...destination);
+  ctx.rotate(angle);
+  ctx.beginPath();
+  ctx.moveTo(.008, 0);
+  ctx.lineTo(-.021, -.013);
+  ctx.lineTo(-.021, .013);
+  ctx.closePath();
+  ctx.fill();
+  ctx.restore();
+}
+
+function drawValve(ctx: CanvasRenderingContext2D, [x, y]: Point, opening: number, beat: CycleSample, strong: boolean, direction = 1) {
+  const spread = .015 * opening + .0015;
+  const depth = (.016 + .028 * opening) * direction;
+  const hinge = .034;
+  ctx.save();
+  ctx.lineCap = 'round';
+  for (const side of [-1, 1]) {
+    const hingePoint = warp([x + hinge * side, y - .012 * direction], beat);
+    const bend = warp([x + (.02 + .008 * opening) * side, y + .019 * direction], beat);
+    const tip = warp([x + spread * side, y + depth], beat);
+    ctx.beginPath();
+    ctx.moveTo(...hingePoint);
+    ctx.quadraticCurveTo(...bend, ...tip);
+    ctx.strokeStyle = '#56372f';
+    ctx.globalAlpha = strong ? .88 : .55;
+    ctx.lineWidth = .015;
+    ctx.stroke();
+    ctx.strokeStyle = '#ffe9ba';
+    ctx.lineWidth = strong ? .009 : .006;
+    ctx.stroke();
+  }
+  ctx.restore();
+}
 
 export function drawCutaway(
   ctx: CanvasRenderingContext2D,
@@ -42,28 +153,31 @@ export function drawCutaway(
   size: number,
   view: HeartView,
   selected: Landmark | undefined,
-  elapsed: number,
-  still: boolean,
+  beat: CycleSample,
 ) {
-  ctx.drawImage(image, x, y, size, size);
-  for (const { views, path, color } of flows) {
-    if (!views.includes(view)) continue;
-    ctx.save();
-    ctx.fillStyle = color;
-    ctx.shadowColor = color;
-    ctx.shadowBlur = 8;
-    for (let bead = 0; bead < 3; bead++) {
-      const position = (still ? .18 + bead * .27 : (elapsed * .65 + bead / 3) % 1) * (path.length - 1);
-      const segment = Math.floor(position);
-      const fraction = position - segment;
-      const [ax, ay] = path[segment];
-      const [bx, by] = path[segment + 1];
-      ctx.beginPath();
-      ctx.arc(x + size * (ax + (bx - ax) * fraction), y + size * (ay + (by - ay) * fraction), Math.max(2, size * .008), 0, 2 * Math.PI);
-      ctx.fill();
-    }
-    ctx.restore();
+  ctx.save();
+  ctx.translate(x, y);
+  ctx.scale(size, size);
+  drawTissue(ctx, image, beat);
+
+  const right = view === 'tissues' ? .25 : 1;
+  const left = view === 'lungs' ? .25 : 1;
+  const compare = view === 'wideBed' || view === 'narrowBed';
+  if (!compare && beat.moment.id === 'filling') {
+    drawFlow(ctx, rightFill, blue, beat, right);
+    drawFlow(ctx, leftFill, red, beat, left);
   }
-  const [anchorX, anchorY] = selected?.point ?? pins[view];
+  if (!compare && beat.moment.id === 'ejection') {
+    drawFlow(ctx, pulmonary, blue, beat, right);
+    drawFlow(ctx, arterial, red, beat, left);
+  }
+  if (view !== 'wideBed' && view !== 'narrowBed') {
+    drawValve(ctx, valves[0].point, beat.av, beat, view === 'valves');
+    drawValve(ctx, valves[1].point, beat.av, beat, view === 'valves');
+    drawValve(ctx, [.552, .413], beat.outlet, beat, view === 'valves', -1);
+    if (view === 'valves') drawValve(ctx, [.487, .344], beat.outlet, beat, true, -1);
+  }
+  ctx.restore();
+  const [anchorX, anchorY] = warp(selected?.point ?? pins[view], beat);
   return { x: x + anchorX * size, y: y + anchorY * size };
 }

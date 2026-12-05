@@ -3,13 +3,14 @@ import { ImmersiveShell, useImmersiveCanvas, useImmersiveState } from './immersi
 import { diagramChapter } from './comparisonChapter';
 import { paintHeart } from './heartDrawing';
 import { chambers, valves } from './heartCutaway';
+import { cycleAt, MOMENTS, seekCycle, type MomentId } from './cardiacCycle';
 import type { HeartView, HeartVolume } from './heartVolume';
 import './HeartImmersion.css';
 
 const chapter = diagramChapter<HeartView>('Coração e vasos sanguíneos', [
   {
     model: 'chambers',
-    title: ['O coração', 'por dentro.'],
+    title: ['O coração', 'em movimento.'],
     rail: 'Câmaras',
     text: 'As coronárias percorrem a superfície do músculo. Inspecione o miocárdio para revelar o espaço dentro dos ventrículos.',
     number: '4', unit: 'Câmaras cardíacas',
@@ -74,22 +75,44 @@ export default function HeartImmersion() {
   const state = useImmersiveState(chapter.phases);
   const [alternate, setAlternate] = useState(false);
   const [presentation, setPresentation] = useState<'cut' | 'volume'>('cut');
-  const [chamber, setChamber] = useState(0);
-  const [valve, setValve] = useState(0);
+  const [chamber, setChamber] = useState<number>();
+  const [valve, setValve] = useState<number>();
+  const [moment, setMoment] = useState<MomentId>(MOMENTS[0].id);
+  const clock = useRef<{ offset: number; seek: MomentId | null; moment: MomentId; elapsed: number; lastFrame: number }>({
+    offset: MOMENTS[0].sample, seek: null, moment: MOMENTS[0].id, elapsed: 0, lastFrame: 0,
+  });
   const [availability, setAvailability] = useState<'loading' | 'model' | 'unavailable'>('loading');
   const volume = useRef<HeartVolume | null>(null);
   const cutaway = useRef<HTMLImageElement | null>(null);
+  const atlas = useRef<HTMLImageElement | null>(null);
+  const mitralBounds = useRef<ReturnType<typeof paintHeart>>(undefined);
+  const start = useRef<{ x: number; y: number } | null>(null);
   const hotspot = useRef<HTMLButtonElement>(null);
   const comparing = state.phase === chapter.phases.length - 1;
   const active = comparing && alternate ? chapter.comparison : chapter.phases[state.phase];
   const showVolume = presentation === 'volume' && availability === 'model';
   const inspectingVentricles = active.model === 'chambers' && state.detail && showVolume;
   const landmarks = active.model === 'chambers' ? chambers : active.model === 'valves' ? valves : undefined;
-  const selected = !showVolume ? landmarks?.[active.model === 'chambers' ? chamber : valve] : undefined;
+  const landmarkIndex = active.model === 'chambers' ? chamber : valve;
+  const selected = !showVolume && landmarkIndex !== undefined ? landmarks?.[landmarkIndex] : undefined;
+  const showCycle = !showVolume && (active.model === 'chambers' || active.model === 'valves');
+  const inspectingMitral = showCycle && state.detail && (!selected || selected.label === 'Mitral');
+  const openMitral = () => {
+    setChamber(undefined);
+    setValve(undefined);
+    state.setDetail(true);
+    state.setZoomed(true);
+  };
+  const currentMoment = MOMENTS.find(item => item.id === moment)!;
+  const seek = (next: MomentId) => {
+    clock.current.seek = next;
+    state.setPaused(true);
+  };
   const selectLandmark = (index: number) => {
     if (active.model === 'chambers') setChamber(index);
     else setValve(index);
     state.setDetail(true);
+    state.setZoomed(active.model === 'valves' && valves[index].label === 'Mitral');
   };
   const show = (next: 'cut' | 'volume') => {
     if (next === presentation) return;
@@ -103,7 +126,13 @@ export default function HeartImmersion() {
     const image = new Image();
     image.src = '/visual-assets/heart-circulation-atlas.webp';
     cutaway.current = image;
-    return () => { cutaway.current = null; };
+    const illustration = new Image();
+    illustration.src = '/visual-assets/heart-anatomy/heart-atlas-cutaway.webp';
+    atlas.current = illustration;
+    return () => {
+      cutaway.current = null;
+      atlas.current = null;
+    };
   }, []);
 
   useEffect(() => {
@@ -139,12 +168,27 @@ export default function HeartImmersion() {
     state,
     camera: { rotation: .14, tilt: .06 },
     variant: active.model,
-    draw: frame => paintHeart(frame, active.model, inspectingVentricles, refs.shell.current, hotspot.current, showVolume ? volume.current : null, cutaway.current, selected),
+    draw: frame => {
+      const timing = clock.current;
+      timing.elapsed += (frame.elapsed - timing.lastFrame) * (inspectingMitral ? .52 : 1);
+      timing.lastFrame = frame.elapsed;
+      if (timing.seek) {
+        timing.offset = seekCycle(timing.elapsed, timing.seek);
+        timing.seek = null;
+      }
+      const beat = cycleAt(timing.elapsed, timing.offset);
+      if (beat.moment.id !== timing.moment) {
+        timing.moment = beat.moment.id;
+        setMoment(timing.moment);
+      }
+      mitralBounds.current = paintHeart(frame, active.model, inspectingVentricles, refs.shell.current, hotspot.current,
+        showVolume ? volume.current : null, cutaway.current, atlas.current, selected, beat);
+    },
   });
 
   const canvasLabel = showVolume
     ? inspectingVentricles ? 'Parede muscular translúcida com as duas cavidades ventriculares visíveis.' : active.diagram
-    : 'Ilustração do coração humano em corte frontal, com câmaras, valvas e grandes vasos visíveis.';
+    : 'Coração humano em corte frontal. Os ventrículos se contraem, a mitral abre e fecha e o fluxo muda com o batimento.';
 
   return <>
     <div className="vs-vista-toggle vs-heart-presentation" role="group" aria-label="Apresentação do coração">
@@ -157,33 +201,62 @@ export default function HeartImmersion() {
       refs={{ ...refs, hotspot }}
       sectionLabel="Cena imersiva · Coração e vasos sanguíneos"
       canvasLabel={canvasLabel}
+      canvasPointer={{
+        onPointerDown: event => { start.current = { x: event.clientX, y: event.clientY }; },
+        onPointerCancel: () => { start.current = null; },
+        onPointerUp: event => {
+          const origin = start.current;
+          start.current = null;
+          const point = mitralBounds.current;
+          if (!point || !origin || Math.hypot(event.clientX - origin.x, event.clientY - origin.y) > 8) return;
+          const rect = event.currentTarget.getBoundingClientRect();
+          const dx = (event.clientX - rect.left - point.x) / Math.max(16, point.width);
+          const dy = (event.clientY - rect.top - point.y) / Math.max(14, point.height);
+          if (dx * dx + dy * dy <= 1) openMitral();
+        },
+      }}
       eyebrow={chapter.eyebrow}
       indicator="Sistema circulatório"
       watermark=""
       objeto="coração"
-      reading={active}
-      label={selected?.label ?? active.label}
+      reading={showCycle ? { number: String(MOMENTS.indexOf(currentMoment) + 1).padStart(2, '0'), unit: currentMoment.label } : active}
+      label={selected?.label ?? (showCycle ? 'Valva mitral' : active.label)}
       text={active.model === 'chambers' && !showVolume
-        ? 'Conheça as quatro câmaras. Observe a diferença de espessura entre as paredes dos ventrículos e as valvas que os separam dos átrios.'
+        ? 'Acompanhe o batimento. Toque na mitral para ver os dois folhetos de perto, em câmera lenta.'
         : active.text}
-      detailText={selected?.detail ?? active.detail}
+      detailText={selected?.detail ?? (showCycle && active.model === 'chambers'
+        ? valves[1].detail
+        : active.detail)}
       rotationAvailable={showVolume}
+      motionInReadout={showCycle}
       footNote="Azul indica menos O₂ · Vermelho indica mais O₂"
     >
       {presentation === 'volume' && availability !== 'model' && <p className="cr-detail" role="status">
         {availability === 'loading' ? 'Carregando o modelo tridimensional…' : 'O modelo 3D está indisponível neste navegador. O corte anatômico continua aberto.'}
       </p>}
-      {landmarks && selected && <div className="cr-compare cr-heart-landmarks" role="group" aria-label={active.model === 'chambers' ? 'Câmaras do coração' : 'Valvas e cordas tendíneas'}>
+      {showCycle && <div className="cr-heart-cycle">
+        <div className="cr-heart-moments" role="group" aria-label="Fases do batimento">
+          {MOMENTS.map(item => <button type="button" key={item.id} className="cr-choice"
+            aria-current={moment === item.id ? 'step' : undefined} onClick={() => seek(item.id)}>{item.label}</button>)}
+        </div>
+        <p>{currentMoment.description}</p>
+      </div>}
+      {landmarks && !showVolume && <div className="cr-compare cr-heart-landmarks" role="group" aria-label={active.model === 'chambers' ? 'Câmaras do coração' : 'Valvas e cordas tendíneas'}>
         {landmarks.map((item, index) => <button type="button" key={item.label} className="cr-choice"
           aria-pressed={item === selected} onClick={() => selectLandmark(index)}>{item.label}</button>)}
       </div>}
+      {inspectingMitral && <button type="button" className="cr-choice" onClick={() => {
+        state.setDetail(false);
+        state.setZoomed(false);
+        hotspot.current?.focus();
+      }}>Voltar à vista geral</button>}
       {inspectingVentricles && <button type="button" className="cr-choice" onClick={() => { state.setDetail(false); state.setZoomed(false); hotspot.current?.focus(); }}>
         Voltar ao exterior
       </button>}
       {comparing && <div className="cr-compare" role="group" aria-label="Comparar áreas capilares">
         <button type="button" className="cr-choice" aria-pressed={!alternate} onClick={() => setAlternate(false)}>{chapter.initialOption}</button>
         <button type="button" className="cr-choice" aria-pressed={alternate} onClick={() => setAlternate(true)}>{chapter.comparison.option}</button>
-        <span className="cr-capillary-bed" role="img" aria-label={alternate ? 'Quatro canais em paralelo' : 'Oito canais em paralelo'}>
+        <span className="cr-capillary-bed" data-fast={alternate} data-still={state.paused || state.reduced} role="img" aria-label={alternate ? 'Quatro canais em paralelo' : 'Oito canais em paralelo'}>
           {Array.from({ length: alternate ? 4 : 8 }, (_, index) => <span key={index} />)}
         </span>
       </div>}
