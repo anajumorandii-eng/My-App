@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import {
-  ATLAS_WARP, CIRCULATION_WARP, RELIEF_FIT, RELIEF_REST,
+  ATLAS_WARP, RELIEF_FIT, RELIEF_REST,
   projectRelief, reliefRotation, sampleDepth, unwarpPoint, warpPoint,
 } from './heartRelief';
 
@@ -9,7 +9,7 @@ const atrialKick = { ventricular: 0, atrial: 1 };
 
 describe('relevo do coração', () => {
   it('desfaz a deformação do batimento para achar a profundidade certa', () => {
-    for (const warp of [ATLAS_WARP, CIRCULATION_WARP]) {
+    for (const warp of [ATLAS_WARP]) {
       for (const beat of [systole, atrialKick, { ventricular: .4, atrial: .2 }]) {
         for (const point of [[.3, .2], [.7, .48], [.65, .9], [.51, .99]] as const) {
           const [x, y] = unwarpPoint(warpPoint(point, warp, beat), warp, beat);

@@ -20,9 +20,16 @@ batimento e aproximação são pintados na ilustração plana, e essa pintura é
 textura do relevo. O limite é o do desenho — só há frente, então não há volta
 completa. Sem WebGL a cena usa a lâmina em perspectiva anterior.
 
-- [Ilustração do acervo do Crivo](../../../public/visual-assets/heart-circulation-atlas.webp)
+**Um coração em todas as etapas (07/12/2026).** Pulmões, Tecidos e Capilares
+abriam outra pintura, de cores saturadas. A Ana Júlia pediu o mesmo coração de
+Câmaras em tudo, e a segunda ilustração saiu. Cada etapa muda só o ponto
+indicado (tronco pulmonar, arco da aorta, miocárdio) e qual lado do fluxo fica
+em primeiro plano. A ilustração não desenha as coronárias, então a etapa dos
+capilares indica o miocárdio que elas irrigam em vez de um vaso que não está lá.
+
+- [Ilustração do acervo do Crivo](../../../public/visual-assets/heart-anatomy/heart-atlas-cutaway.webp)
 - [Origem dos mapas de profundidade](../../../public/visual-assets/heart-anatomy/ATTRIBUTION.md)
-- [Relevo girado no desktop](relevo-desktop-arraste.jpg) · [Relevo no celular](relevo-celular.jpg) · [Etapa Pulmões](relevo-pulmoes.jpg)
+- [Relevo girado no desktop](relevo-desktop-arraste.jpg) · [Relevo no celular](relevo-celular.jpg) · [Etapa Pulmões](relevo-pulmoes.jpg) · [Etapa Capilares](relevo-capilares.jpg)
 
 ## Conferência no Chromium
 
