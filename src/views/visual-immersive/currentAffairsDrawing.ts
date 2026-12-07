@@ -1,5 +1,5 @@
 import { connectProjectedLabel, focusedDiagram } from './immersiveLayout';
-import { paintBackdrop, type ImmersiveFrame } from './immersiveStage';
+import { PLATE_PARTICLES, paintBackdrop, plateCamera, type ImmersiveFrame } from './immersiveStage';
 import type { CurrentAffairsSceneId } from './currentAffairsChapters';
 
 type Point = [x: number, y: number, depth?: number];
@@ -8,17 +8,18 @@ const along = (first: Point, last: Point, progress: number): Point => [
 ];
 
 function drawing(frame: ImmersiveFrame, centerX: number, centerY: number, scale: number) {
-  const { ctx, pal, tema, rotation, tilt } = frame;
-  const yaw = Math.sin(rotation);
+  const { ctx, pal, tema } = frame;
+  const camera = plateCamera(frame, 255 * scale);
+  const yaw = camera.yaw;
   const colors = tema === 'noite' ? {
     water: '#8ed6e0', warm: '#f4ae78', soil: '#b79475', land: '#91c689', route: '#f2d692', shade: '#273e36',
   } : {
     water: '#256575', warm: '#9c4127', soil: '#816046', land: '#37684d', route: '#735019', shade: '#e3d6b9',
   };
-  const project = ([x, y, depth = 0]: Point) => ({
+  const project = ([x, y, depth = 0]: Point) => camera.depth(centerX, centerY, {
     x: centerX + scale * (x * (1 - .12 * Math.abs(yaw)) + depth * yaw * .52),
-    y: centerY + scale * (y + x * yaw * .08 + depth * (.39 + .13 * Math.cos(tilt))),
-  });
+    y: centerY + scale * (y + x * yaw * .08 + depth * (.39 + .13 * Math.cos(camera.tilt))),
+  }, x * scale);
   function path(points: Point[], stroke: string, width = 2, dashed = false) {
     ctx.strokeStyle = stroke;
     ctx.lineWidth = width;
@@ -330,7 +331,7 @@ const scenes: Record<CurrentAffairsSceneId, Scene> = {
 
 export function paintCurrentAffairs(frame: ImmersiveFrame, id: CurrentAffairsSceneId, model: number, shell: HTMLDivElement | null, hotspot: HTMLButtonElement | null) {
   if (!shell) return;
-  paintBackdrop(frame, []);
+  paintBackdrop(frame, PLATE_PARTICLES);
   const { diagram, scale } = focusedDiagram(shell, frame.width, frame.zoom, 153, 224, 510, 258, .89);
   const d = drawing(frame, diagram.x + diagram.width / 2, diagram.y + diagram.height / 2, scale);
   const anchor = d.project(scenes[id](d, model, frame.elapsed));

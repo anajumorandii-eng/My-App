@@ -1,5 +1,5 @@
 import { connectProjectedLabel, focusedDiagram } from './immersiveLayout';
-import { paintBackdrop, seed, type ImmersiveFrame } from './immersiveStage';
+import { PLATE_PARTICLES, paintBackdrop, plateCamera, seed, type ImmersiveFrame } from './immersiveStage';
 import type { CellSceneId } from './cellChapters';
 
 type Point = [number, number, number?];
@@ -7,14 +7,15 @@ const TAU = 2 * Math.PI;
 
 function plate(frame: ImmersiveFrame, centerX: number, centerY: number, scale: number) {
   const { ctx, pal, tema } = frame;
-  const yaw = Math.sin(frame.rotation);
+  const camera = plateCamera(frame, 245 * scale);
+  const yaw = camera.yaw;
   const hues = tema === 'noite'
     ? { water: '#8FD6DF', lipid: '#E9BC72', carbon: '#A5D190', protein: '#E9A79E', organelle: '#B2ACE4' }
     : { water: '#245D6D', lipid: '#946018', carbon: '#356349', protein: '#9C4552', organelle: '#60548C' };
-  const point = ([x, y, z = 0]: Point) => ({
+  const point = ([x, y, z = 0]: Point) => camera.depth(centerX, centerY, {
     x: centerX + scale * (x * (1 - .11 * Math.abs(yaw)) + z * yaw * .46),
-    y: centerY + scale * (y + x * yaw * .1 + z * (.36 + .14 * Math.cos(frame.tilt))),
-  });
+    y: centerY + scale * (y + x * yaw * .1 + z * (.36 + .14 * Math.cos(camera.tilt))),
+  }, x * scale);
   const trace = (points: Point[]) => {
     ctx.beginPath();
     points.forEach((v, index) => {
@@ -364,7 +365,7 @@ const scenes: Record<CellSceneId, Scene> = {
 
 export function paintCellScene(frame: ImmersiveFrame, id: CellSceneId, model: number, shell: HTMLDivElement | null, hotspot: HTMLButtonElement | null) {
   if (!shell) return;
-  paintBackdrop(frame, []);
+  paintBackdrop(frame, PLATE_PARTICLES);
   const { diagram, scale } = focusedDiagram(shell, frame.width, frame.zoom, 156, 226, 490, 258);
   const art = plate(frame, diagram.x + diagram.width / 2, diagram.y + diagram.height / 2, scale);
   const anchor = art.point(scenes[id](art, model, frame.elapsed));

@@ -36,3 +36,19 @@ A seleção também passou a aparecer na cena. Com o detalhe aberto, o ponto com
 - [Divisão celular em 1440 px, vista aproximada](divisao-1440-aproximada.jpg)
 - [Membrana em 834 px, tema noite](membrana-834-noite.jpg)
 - [Núcleo em 390 px, movimento reduzido](nucleo-390-reduzido.jpg)
+
+## Profundidade 3D da PCR, com os desenhos de cada cena
+
+Pedido da Ana Júlia: a inspiração é a biotecnologia, mas os desenhos permanecem os que estão. O que vem da PCR é a câmera, não o traço.
+
+- **Desenhos em canvas** (células, ondas, movimento, aritmética, atualidades e membrana): `plateCamera`, em `immersiveStage.tsx`, acrescenta à projeção que cada desenho já tinha a perspectiva da PCR (distância de câmera 800) e uma deriva lenta do giro e da inclinação. A deriva oscila, em vez de girar sem fim, porque o desenho tem frente. O arraste continua girando a cena.
+- **Ilustrações do atlas** (anatomia, divisão celular, embriologia, ácidos nucleicos, Mendel, nitrogênio, fotossíntese): `paintAtlasTurned`, em `atlasArtwork.ts`, trata a imagem como uma lâmina que gira em torno do eixo vertical. A imagem é redesenhada em tiras com a escala da sua profundidade, porque o canvas 2D não tem transformação de perspectiva. O giro fica contido em ±0,3 rad além da deriva, e a lâmina se endireita na vista aproximada. O ponto de interesse e o anel de seleção acompanham o giro.
+- **Fundo:** essas cenas recebem a poeira da PCR, com paralaxe. A mais próxima corre mais quando a câmera gira.
+
+Com pausa ou movimento reduzido, o tempo da cena não anda: não há deriva, e a ilustração do atlas fica de frente. O coração não entrou nesta rodada, porque o corte cardíaco tem enquadramento próprio, ajustado na PR #536, e a vista em volume já é 3D.
+
+As tiras do atlas encostam em pixel inteiro do dispositivo. Uma primeira versão sobrepunha meio pixel entre elas, e na vista aproximada, em que a máscara deixa a ilustração translúcida, a sobreposição aparecia como listras verticais.
+
+- [Som em 390 px: três momentos da deriva e o arraste](profundidade-som-390.jpg)
+- [Divisão celular em 390 px: deriva, arraste e vista aproximada](profundidade-divisao-390.jpg)
+- [Membrana em 1440 px: repouso e arraste](profundidade-membrana-1440.jpg)

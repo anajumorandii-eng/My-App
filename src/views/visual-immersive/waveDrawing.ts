@@ -1,6 +1,6 @@
 import { dopplerGeometry } from '../../lib/wavesLab';
 import { connectProjectedLabel, focusedDiagram } from './immersiveLayout';
-import { paintBackdrop, type ImmersiveFrame } from './immersiveStage';
+import { PLATE_PARTICLES, paintBackdrop, plateCamera, type ImmersiveFrame } from './immersiveStage';
 import type { WaveKey } from './waveChapters';
 
 type Point = [x: number, y: number, depth?: number];
@@ -8,11 +8,12 @@ type Curve = (t: number) => Point;
 
 function surface(frame: ImmersiveFrame, centerX: number, centerY: number, scale: number) {
   const { ctx, pal } = frame;
-  const yaw = Math.sin(frame.rotation);
-  const project = ([x, y, z = 0]: Point) => ({
+  const camera = plateCamera(frame, 260 * scale);
+  const yaw = camera.yaw;
+  const project = ([x, y, z = 0]: Point) => camera.depth(centerX, centerY, {
     x: centerX + (x * (1 - .14 * Math.abs(yaw)) + z * yaw * .44) * scale,
-    y: centerY + (y + x * yaw * .10 + z * (.33 + .1 * Math.cos(frame.tilt))) * scale,
-  });
+    y: centerY + (y + x * yaw * .10 + z * (.33 + .1 * Math.cos(camera.tilt))) * scale,
+  }, x * scale);
   const dark = frame.tema === 'noite';
   const ink = { water: dark ? '#8CD9DD' : '#24636E', pulse: pal.acento, support: dark ? '#BDA278' : '#866138', gray: pal.guia, text: pal.texto };
   function path(points: Point[], color: string, width = 2, dashed = false) {
@@ -259,7 +260,7 @@ const models: Record<WaveKey, Model> = { som: sound, eco: echo, pulsos: ropePuls
 
 export function paintWave(frame: ImmersiveFrame, key: WaveKey, value: number, shell: HTMLDivElement | null, hotspot: HTMLButtonElement | null) {
   if (!shell) return;
-  paintBackdrop(frame, []);
+  paintBackdrop(frame, PLATE_PARTICLES);
   const { diagram, scale } = focusedDiagram(shell, frame.width, frame.zoom, 150, 218, 520, 256, .88);
   const s = surface(frame, diagram.x + diagram.width / 2, diagram.y + diagram.height / 2, scale);
   const anchor = s.project(models[key](s, value, frame.still ? 0 : frame.elapsed));

@@ -1,4 +1,4 @@
-import { paintBackdrop, type ImmersiveFrame } from './immersiveStage';
+import { PLATE_PARTICLES, paintBackdrop, plateCamera, type ImmersiveFrame } from './immersiveStage';
 import { paintSelectionHalo, positionImmersiveLabel, zoomFocus } from './immersiveLayout';
 
 export type Transport = 'barreira' | 'oxigenio' | 'glicose' | 'bomba';
@@ -34,8 +34,8 @@ function bead(ctx: CanvasRenderingContext2D, point: Point, radius: number, color
 
 export function paintMembrane(frame: ImmersiveFrame, shell: HTMLDivElement | null, hotspot: HTMLButtonElement | null, transport: Transport, stopped: boolean) {
   if (!shell) return;
-  const { ctx, pal, width, tema, rotation, tilt, zoom, elapsed, still } = frame;
-  paintBackdrop(frame, []);
+  const { ctx, pal, width, tema, zoom, elapsed, still } = frame;
+  paintBackdrop(frame, PLATE_PARTICLES);
   const narrow = window.matchMedia('(max-width: 640px)').matches;
   const origin = shell.getBoundingClientRect();
   const bottom = (selector: string) => (shell.querySelector(selector)?.getBoundingClientRect().bottom ?? origin.top) - origin.top;
@@ -49,10 +49,11 @@ export function paintMembrane(frame: ImmersiveFrame, shell: HTMLDivElement | nul
   const centerY = top + drawingHeight * .51;
   const scale = Math.min((right - left) / 284, drawingHeight / 172) * (.84 + .08 * focus);
   // O giro muda o ângulo do corte e mantém exterior e citoplasma na vertical.
-  const project = (x: number, y: number, z = 0): Point => ({
-    x: centerX + (x * (.86 + .11 * Math.cos(rotation)) + z * Math.sin(rotation)) * scale,
-    y: centerY + (y + z * (.35 + .20 * Math.cos(tilt))) * scale,
-  });
+  const camera = plateCamera(frame, 142 * scale);
+  const project = (x: number, y: number, z = 0): Point => camera.depth(centerX, centerY, {
+    x: centerX + (x * (.86 + .11 * Math.cos(camera.rotation)) + z * Math.sin(camera.rotation)) * scale,
+    y: centerY + (y + z * (.35 + .20 * Math.cos(camera.tilt))) * scale,
+  }, x * scale);
   const night = tema === 'noite';
   const head = night ? '#D8AC66' : '#A2662E';
   const tail = night ? '#B08158' : '#91603B';
