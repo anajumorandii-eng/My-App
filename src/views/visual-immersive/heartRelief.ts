@@ -1,0 +1,124 @@
+import { easeBetween } from './cardiacCycle';
+
+/**
+ * Relevo 3D das ilustrações do coração: a mesma pintura, deslocada em
+ * profundidade por um mapa calculado a partir dela (Depth Anything V2 Small,
+ * Apache-2.0; ver `ATTRIBUTION.md` da pasta). Vasos ficam à frente, paredes no
+ * meio e cavidades ao fundo, e a cena gira de verdade em vez de inclinar uma
+ * lâmina plana.
+ *
+ * Este módulo é só a geometria, sem WebGL, para rodar em teste: o shader e o
+ * cálculo dos rótulos usam as mesmas fórmulas, e é isso que mantém a etiqueta
+ * e a área de toque da mitral em cima da valva com o coração girado.
+ *
+ * O desenho só tem frente. O giro fica em torno de ±0,5 rad: além disso
+ * apareceriam as laterais esticadas de uma superfície que ninguém desenhou.
+ */
+
+/** Deformação do batimento, nos mesmos termos do `warpRow` de cada ilustração. */
+export type ReliefWarp = {
+  /** Faixa vertical que encurta com a sístole ventricular. */
+  ventricle: readonly [number, number];
+  /** Faixa dos átrios: sobe em `atrium` e desce em `atriumEnd`. */
+  atrium: readonly [number, number];
+  atriumEnd: readonly [number, number];
+  /** Estreitamento: ventrículo, átrio na sístole ventricular, átrio na atrial. */
+  narrow: readonly [number, number, number];
+  /** Deslocamento vertical: ápice sobe, átrio desce. */
+  shift: readonly [number, number];
+};
+
+/** `heartAtlasCutaway.ts` */
+export const ATLAS_WARP: ReliefWarp = {
+  ventricle: [.43, .94], atrium: [.255, .365], atriumEnd: [.40, .50],
+  narrow: [.22, 0, .036], shift: [.113, .012],
+};
+
+/** `heartCutaway.ts` */
+export const CIRCULATION_WARP: ReliefWarp = {
+  ventricle: [.49, .95], atrium: [.27, .42], atriumEnd: [.44, .57],
+  narrow: [.245, .018, .047], shift: [.128, .012],
+};
+
+export type ReliefBeat = { ventricular: number; atrial: number };
+export type ReliefPose = { yaw: number; pitch: number };
+export type ReliefPoint = readonly [number, number];
+
+/**
+ * Profundidade em unidades da altura da ilustração. 0,36 foi o que o
+ * protótipo aprovado usou: menos que isso o giro volta a parecer lâmina, mais
+ * que isso as paredes entre vaso e câmara esticam a pintura.
+ */
+export const RELIEF_DEPTH = .36;
+/** Valor do mapa que fica no plano do quadro: o miocárdio, não os vasos. */
+export const RELIEF_REST = .45;
+/** Distância da câmera, a mesma perspectiva suave das outras cenas. */
+export const RELIEF_DISTANCE = 3.2;
+/** Folga em volta do quadro, para o que se aproxima da câmera não ser cortado. */
+export const RELIEF_MARGIN = .1;
+/** Escala que desconta a ampliação da perspectiva e mantém a peça no palco medido. */
+export const RELIEF_FIT = .93;
+
+export function warpRow(y: number, warp: ReliefWarp, beat: ReliefBeat) {
+  const ventricle = easeBetween(y, ...warp.ventricle);
+  const atrium = easeBetween(y, ...warp.atrium) * (1 - easeBetween(y, ...warp.atriumEnd));
+  const [nv, na, nb] = warp.narrow;
+  return {
+    width: 1 - (nv * ventricle + na * atrium) * beat.ventricular - nb * atrium * beat.atrial,
+    y: y - warp.shift[0] * ventricle * beat.ventricular + warp.shift[1] * atrium * beat.atrial,
+  };
+}
+
+/** Do ponto da ilustração em repouso ao ponto na fase atual do batimento. */
+export function warpPoint([x, y]: ReliefPoint, warp: ReliefWarp, beat: ReliefBeat): ReliefPoint {
+  const row = warpRow(y, warp, beat);
+  return [.51 + (x - .51) * row.width, row.y];
+}
+
+/**
+ * Caminho inverso, para achar no mapa a profundidade de um ponto já
+ * deformado. A deformação desloca no máximo 13% da altura, de forma suave, e
+ * a iteração de ponto fixo converge em poucas voltas.
+ */
+export function unwarpPoint([x, y]: ReliefPoint, warp: ReliefWarp, beat: ReliefBeat): ReliefPoint {
+  let source = y;
+  for (let step = 0; step < 6; step++) source += y - warpRow(source, warp, beat).y;
+  return [.51 + (x - .51) / warpRow(source, warp, beat).width, source];
+}
+
+/** Giro em torno do eixo vertical e depois do horizontal: linhas da matriz. */
+export function reliefRotation({ yaw, pitch }: ReliefPose) {
+  const cy = Math.cos(yaw), sy = Math.sin(yaw), cp = Math.cos(pitch), sp = Math.sin(pitch);
+  return [
+    [cy, 0, sy],
+    [sp * sy, cp, -sp * cy],
+    [-cp * sy, sp, cp * cy],
+  ] as const;
+}
+
+/**
+ * Posição na tela, em alturas da ilustração a partir do centro do quadro
+ * (y para cima), de um ponto já deformado com a profundidade `depth` do mapa.
+ */
+export function projectRelief(point: ReliefPoint, depth: number, aspect: number, pose: ReliefPose) {
+  const [u, v] = point;
+  const p = [(u - .5) * aspect, .5 - v, (depth - RELIEF_REST) * RELIEF_DEPTH];
+  const [a, b, c] = reliefRotation(pose);
+  const x = a[0] * p[0] + a[1] * p[1] + a[2] * p[2];
+  const y = b[0] * p[0] + b[1] * p[1] + b[2] * p[2];
+  const z = c[0] * p[0] + c[1] * p[1] + c[2] * p[2];
+  const k = RELIEF_DISTANCE / (RELIEF_DISTANCE - z) * RELIEF_FIT;
+  return { x: x * k, y: y * k, z };
+}
+
+/** Amostra bilinear do mapa de profundidade, de 0 a 1 nos dois eixos. */
+export function sampleDepth(depth: Float32Array, width: number, height: number, [u, v]: ReliefPoint) {
+  const x = Math.max(0, Math.min(width - 1, u * (width - 1)));
+  const y = Math.max(0, Math.min(height - 1, v * (height - 1)));
+  const x0 = Math.floor(x), y0 = Math.floor(y);
+  const x1 = Math.min(width - 1, x0 + 1), y1 = Math.min(height - 1, y0 + 1);
+  const fx = x - x0, fy = y - y0;
+  const top = depth[y0 * width + x0] * (1 - fx) + depth[y0 * width + x1] * fx;
+  const bottom = depth[y1 * width + x0] * (1 - fx) + depth[y1 * width + x1] * fx;
+  return top * (1 - fy) + bottom * fy;
+}

@@ -1,10 +1,11 @@
 import { useEffect, useRef, useState } from 'react';
 import { ImmersiveShell, useImmersiveCanvas, useImmersiveState } from './immersiveStage';
 import { diagramChapter } from './comparisonChapter';
-import { paintHeart } from './heartDrawing';
-import { chambers, valves } from './heartCutaway';
+import { paintHeart, type HeartReliefs } from './heartDrawing';
+import { chambers, valves, type HeartView } from './heartCutaway';
+import { ATLAS_WARP, CIRCULATION_WARP } from './heartRelief';
+import { loadHeartRelief, type HeartRelief } from './heartReliefRenderer';
 import { cycleAt, MOMENTS, seekCycle, type MomentId } from './cardiacCycle';
-import type { HeartView, HeartVolume } from './heartVolume';
 import './HeartImmersion.css';
 
 const chapter = diagramChapter<HeartView>('Coração e vasos sanguíneos', [
@@ -12,11 +13,11 @@ const chapter = diagramChapter<HeartView>('Coração e vasos sanguíneos', [
     model: 'chambers',
     title: ['O coração', 'em movimento.'],
     rail: 'Câmaras',
-    text: 'As coronárias percorrem a superfície do músculo. Inspecione o miocárdio para revelar o espaço dentro dos ventrículos.',
+    text: 'O corte frontal abre as quatro câmaras. Gire o coração para ver a profundidade das cavidades.',
     number: '4', unit: 'Câmaras cardíacas',
     label: 'Miocárdio',
-    detail: 'A parede muscular aparece translúcida para revelar as cavidades dos ventrículos. Os átrios recebem o sangue, e os ventrículos o impulsionam para fora do coração.',
-    diagram: 'Modelo anatômico tridimensional do coração humano com miocárdio, coronárias e grandes vasos.',
+    detail: 'Os átrios recebem o sangue, e os ventrículos o impulsionam para fora do coração. A parede do ventrículo esquerdo é a mais espessa.',
+    diagram: 'Coração humano em corte frontal, em relevo, com as quatro câmaras e os grandes vasos.',
     predict: { question: 'Para onde vai o sangue que sai do ventrículo direito?', options: ['Para os pulmões', 'Para os tecidos do corpo'], right: 0, why: 'As artérias pulmonares levam o sangue do ventrículo direito aos pulmões.' },
   },
   {
@@ -48,7 +49,7 @@ const chapter = diagramChapter<HeartView>('Coração e vasos sanguíneos', [
     text: 'Na contração dos ventrículos, a tricúspide e a mitral fecham. O sangue segue para as artérias quando as valvas de saída abrem.',
     number: 'AV', unit: 'Valvas atrioventriculares',
     label: 'Saídas dos ventrículos',
-    detail: 'A tricúspide e a mitral ficam dentro do coração, entre os átrios e os ventrículos. A malha mostra as saídas para a aorta e o tronco pulmonar.',
+    detail: 'A tricúspide e a mitral ficam dentro do coração, entre os átrios e os ventrículos. O corte mostra as saídas para a aorta e o tronco pulmonar.',
     diagram: 'Coração anatômico com marcadores do fluxo nas saídas dos dois ventrículos.',
     predict: { question: 'Com a mesma vazão, o que acontece com a velocidade média se a área total cair à metade?', options: ['Cai à metade', 'Dobra'], right: 1, why: 'Com vazão constante, a velocidade média é a vazão dividida pela área transversal total.' },
   },
@@ -74,15 +75,13 @@ const chapter = diagramChapter<HeartView>('Coração e vasos sanguíneos', [
 export default function HeartImmersion() {
   const state = useImmersiveState(chapter.phases, undefined, 'biologia', 'circulatorio');
   const [alternate, setAlternate] = useState(false);
-  const [presentation, setPresentation] = useState<'cut' | 'volume'>('cut');
   const [chamber, setChamber] = useState<number>();
   const [valve, setValve] = useState<number>();
   const [moment, setMoment] = useState<MomentId>(MOMENTS[0].id);
   const clock = useRef<{ offset: number; seek: MomentId | null; moment: MomentId; elapsed: number; lastFrame: number }>({
     offset: MOMENTS[0].sample, seek: null, moment: MOMENTS[0].id, elapsed: 0, lastFrame: 0,
   });
-  const [availability, setAvailability] = useState<'loading' | 'model' | 'unavailable'>('loading');
-  const volume = useRef<HeartVolume | null>(null);
+  const reliefs = useRef<HeartReliefs>({ atlas: null, circulation: null });
   const cutaway = useRef<HTMLImageElement | null>(null);
   const atlas = useRef<HTMLImageElement | null>(null);
   const mitralBounds = useRef<ReturnType<typeof paintHeart>>(undefined);
@@ -90,12 +89,10 @@ export default function HeartImmersion() {
   const hotspot = useRef<HTMLButtonElement>(null);
   const comparing = state.phase === chapter.phases.length - 1;
   const active = comparing && alternate ? chapter.comparison : chapter.phases[state.phase];
-  const showVolume = presentation === 'volume' && availability === 'model';
-  const inspectingVentricles = active.model === 'chambers' && state.detail && showVolume;
   const landmarks = active.model === 'chambers' ? chambers : active.model === 'valves' ? valves : undefined;
   const landmarkIndex = active.model === 'chambers' ? chamber : valve;
-  const selected = !showVolume && landmarkIndex !== undefined ? landmarks?.[landmarkIndex] : undefined;
-  const showCycle = !showVolume && (active.model === 'chambers' || active.model === 'valves');
+  const selected = landmarkIndex !== undefined ? landmarks?.[landmarkIndex] : undefined;
+  const showCycle = (active.model === 'chambers' || active.model === 'valves');
   const inspectingMitral = showCycle && state.detail && (!selected || selected.label === 'Mitral');
   const openMitral = () => {
     setChamber(undefined);
@@ -114,13 +111,6 @@ export default function HeartImmersion() {
     state.setDetail(true);
     state.setZoomed(true);
   };
-  const show = (next: 'cut' | 'volume') => {
-    if (next === presentation) return;
-    setPresentation(next);
-    setAvailability('loading');
-    state.setDetail(false);
-    state.setZoomed(false);
-  };
 
   useEffect(() => {
     const image = new Image();
@@ -135,34 +125,30 @@ export default function HeartImmersion() {
     };
   }, []);
 
+  // O relevo chega depois da pintura: até lá, e em navegador sem WebGL, a cena
+  // mostra a lâmina em perspectiva de antes, com os mesmos rótulos.
   useEffect(() => {
-    if (presentation !== 'volume') return;
     const controller = new AbortController();
-    let fallback = false;
-    const showStill = () => {
-      if (controller.signal.aborted || fallback) return;
-      fallback = true;
-      volume.current?.dispose();
-      volume.current = null;
-      setAvailability('unavailable');
-    };
-    void import('./heartVolume').then(({ loadHeartVolume }) => {
-      controller.signal.throwIfAborted();
-      return loadHeartVolume(controller.signal, showStill);
-    }).then(result => {
-      if (controller.signal.aborted || fallback) {
-        result.dispose();
-        return;
-      }
-      volume.current = result;
-      setAvailability('model');
-    }).catch(showStill);
+    const loaded: HeartRelief[] = [];
+    void Promise.allSettled([
+      loadHeartRelief('/visual-assets/heart-anatomy/heart-atlas-cutaway-depth.png', ATLAS_WARP, controller.signal),
+      loadHeartRelief('/visual-assets/heart-anatomy/heart-circulation-atlas-depth.png', CIRCULATION_WARP, controller.signal),
+    ]).then(([atlasRelief, circulationRelief]) => {
+      for (const result of [atlasRelief, circulationRelief]) if (result.status === 'fulfilled') loaded.push(result.value);
+      if (controller.signal.aborted) return;
+      reliefs.current = {
+        atlas: atlasRelief.status === 'fulfilled' ? atlasRelief.value : null,
+        circulation: circulationRelief.status === 'fulfilled' ? circulationRelief.value : null,
+      };
+    }).catch(() => undefined).finally(() => {
+      if (controller.signal.aborted) for (const relief of loaded) relief.dispose();
+    });
     return () => {
       controller.abort();
-      volume.current?.dispose();
-      volume.current = null;
+      for (const relief of [reliefs.current.atlas, reliefs.current.circulation]) relief?.dispose();
+      reliefs.current = { atlas: null, circulation: null };
     };
-  }, [presentation]);
+  }, []);
 
   const refs = useImmersiveCanvas({
     state,
@@ -181,20 +167,16 @@ export default function HeartImmersion() {
         timing.moment = beat.moment.id;
         setMoment(timing.moment);
       }
-      mitralBounds.current = paintHeart(frame, active.model, inspectingVentricles, refs.shell.current, hotspot.current,
-        showVolume ? volume.current : null, cutaway.current, atlas.current, selected, beat);
+      mitralBounds.current = paintHeart(frame, active.model, refs.shell.current, hotspot.current,
+        reliefs.current, cutaway.current, atlas.current, selected, beat);
     },
   });
 
-  const canvasLabel = showVolume
-    ? inspectingVentricles ? 'Parede muscular translúcida com as duas cavidades ventriculares visíveis.' : active.diagram
-    : 'Coração humano em corte frontal. Os ventrículos se contraem, a mitral abre e fecha e o fluxo muda com o batimento.';
+  const canvasLabel = showCycle
+    ? 'Coração humano em corte frontal, em relevo. Os ventrículos se contraem, a mitral abre e fecha e o fluxo muda com o batimento.'
+    : active.diagram;
 
   return <>
-    <div className="vs-vista-toggle vs-heart-presentation" role="group" aria-label="Apresentação do coração">
-      <button type="button" aria-pressed={presentation === 'cut'} onClick={() => show('cut')}>Corte anatômico</button>
-      <button type="button" aria-pressed={presentation === 'volume'} onClick={() => show('volume')}>Modelo 3D</button>
-    </div>
     <ImmersiveShell
       state={state}
       phases={chapter.phases}
@@ -221,19 +203,16 @@ export default function HeartImmersion() {
       objeto="coração"
       reading={showCycle ? { number: String(MOMENTS.indexOf(currentMoment) + 1).padStart(2, '0'), unit: currentMoment.label } : active}
       label={selected?.label ?? (showCycle ? 'Valva mitral' : active.label)}
-      text={active.model === 'chambers' && !showVolume
+      text={active.model === 'chambers'
         ? 'Acompanhe o batimento. Toque na mitral para ver os dois folhetos de perto, em câmera lenta.'
         : active.text}
       detailText={selected?.detail ?? (showCycle && active.model === 'chambers'
         ? valves[1].detail
         : active.detail)}
-      rotationAvailable={showVolume}
+      rotationAvailable
       emphasizeCurrentStep
       footNote="Azul indica menos O₂ · Vermelho indica mais O₂"
     >
-      {presentation === 'volume' && availability !== 'model' && <p className="cr-detail" role="status">
-        {availability === 'loading' ? 'Carregando o modelo tridimensional…' : 'O modelo 3D está indisponível neste navegador. O corte anatômico continua aberto.'}
-      </p>}
       {showCycle && <div className="cr-heart-cycle">
         <div className="cr-heart-moments" role="group" aria-label="Fases do batimento">
           {MOMENTS.map(item => <button type="button" key={item.id} className="cr-choice"
@@ -241,20 +220,17 @@ export default function HeartImmersion() {
         </div>
         <p>{currentMoment.description}</p>
       </div>}
-      {landmarks && !showVolume && <div className="cr-compare cr-heart-landmarks" role="group" aria-label={active.model === 'chambers' ? 'Câmaras do coração' : 'Valvas e cordas tendíneas'}>
+      {landmarks && <div className="cr-compare cr-heart-landmarks" role="group" aria-label={active.model === 'chambers' ? 'Câmaras do coração' : 'Valvas e cordas tendíneas'}>
         {landmarks.map((item, index) => <button type="button" key={item.label} className="cr-choice"
           aria-pressed={item === selected} onClick={() => selectLandmark(index)}>{item.label}</button>)}
       </div>}
-      {state.detail && !inspectingVentricles && <button type="button" className="cr-choice" onClick={() => {
+      {state.detail && <button type="button" className="cr-choice" onClick={() => {
         setChamber(undefined);
         setValve(undefined);
         state.setDetail(false);
         state.setZoomed(false);
         hotspot.current?.focus();
       }}>Voltar à vista geral</button>}
-      {inspectingVentricles && <button type="button" className="cr-choice" onClick={() => { state.setDetail(false); state.setZoomed(false); hotspot.current?.focus(); }}>
-        Voltar ao exterior
-      </button>}
       {comparing && <div className="cr-compare" role="group" aria-label="Comparar áreas capilares">
         <button type="button" className="cr-choice" aria-pressed={!alternate} onClick={() => setAlternate(false)}>{chapter.initialOption}</button>
         <button type="button" className="cr-choice" aria-pressed={alternate} onClick={() => setAlternate(true)}>{chapter.comparison.option}</button>
@@ -264,7 +240,7 @@ export default function HeartImmersion() {
       </div>}
     </ImmersiveShell>
     <p className="mt-2 text-xs">
-      Modelo 3D <a className="underline" href="/visual-assets/heart-anatomy/ATTRIBUTION.md">BodyParts3D · CC BY 4.0</a>
+      Relevo calculado a partir da própria ilustração · <a className="underline" href="/visual-assets/heart-anatomy/ATTRIBUTION.md">créditos</a>
     </p>
   </>;
 }
