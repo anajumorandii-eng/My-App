@@ -1,6 +1,14 @@
 import { fireEvent, render, screen, within } from '@testing-library/react';
 import { describe, expect, it } from 'vitest';
 import { AnatomyImmersion } from './AnatomyImmersion';
+import { cellDivisionBiology, embryologyBiology } from './biologyAtlasChapters';
+import {
+  bloodSugarAnatomy,
+  endocrineAxisAnatomy,
+  immuneAnatomy,
+  reproductionAnatomy,
+  sensoryAnatomy,
+} from './coordinatedAnatomy';
 import { hasAnatomyImmersion, immersiveSceneFor } from './registry';
 import { respiratoryAnatomy } from './respiratoryAnatomy';
 
@@ -39,5 +47,82 @@ describe('visuais de anatomia humana', () => {
     expect(screen.getByRole('img')).toHaveAccessibleName(/Pulmões inteiros/);
     fireEvent.click(steps.getByRole('button', { name: /Gradiente/ }));
     expect(screen.getByRole('slider')).toHaveValue('40');
+  });
+
+  it('distingue comando e feedback negativo em Coordenação Endócrina I', () => {
+    expect(hasAnatomyImmersion('summary-biologia-coordenacao-endocrina-i')).toBe(true);
+    render(<AnatomyImmersion chapter={endocrineAxisAnatomy} />);
+    const steps = within(screen.getByRole('navigation', { name: 'Etapas da experiência' }));
+    expect(steps.getByRole('button', { name: /Comando/ })).toHaveAttribute('aria-current', 'step');
+    expect(screen.getByText('TSH ↑')).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: /Inspecionar hipófise/i })).toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: 'Ver o feedback negativo' }));
+    expect(steps.getByRole('button', { name: /Feedback/ })).toHaveAttribute('aria-current', 'step');
+    expect(screen.getByText('TSH ↓')).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: /Inspecionar hipotálamo/i })).toBeInTheDocument();
+  });
+
+  it('distingue insulina na refeição e glucagon no jejum em Coordenação Endócrina II', () => {
+    expect(hasAnatomyImmersion('summary-biologia-coordenacao-endocrina-ii')).toBe(true);
+    render(<AnatomyImmersion chapter={bloodSugarAnatomy} />);
+    const steps = within(screen.getByRole('navigation', { name: 'Etapas da experiência' }));
+    expect(steps.getByRole('button', { name: /Refeição/ })).toHaveAttribute('aria-current', 'step');
+    expect(screen.getByText('Insulina')).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: /Inspecionar células beta \(insulina\)/i })).toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: 'Comparar com o jejum' }));
+    expect(steps.getByRole('button', { name: /Jejum/ })).toHaveAttribute('aria-current', 'step');
+    expect(screen.getByText('Glucagon')).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: /Inspecionar células alfa \(glucagon\)/i })).toBeInTheDocument();
+  });
+
+  it('distingue fecundação e implantação em Reprodução Humana', () => {
+    expect(hasAnatomyImmersion('summary-biologia-reproducao-humana-e-metodos-contraceptivos')).toBe(true);
+    render(<AnatomyImmersion chapter={reproductionAnatomy} />);
+    expect(screen.getByText('Ampola')).toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: 'Ver a implantação' }));
+    expect(screen.getByText('Nidação')).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: /Inspecionar endométrio/i })).toBeInTheDocument();
+  });
+
+  it('percorre filtração, resposta primária e memória em Sangue e Imunologia', () => {
+    expect(hasAnatomyImmersion('summary-biologia-sangue-e-imunologia')).toBe(true);
+    render(<AnatomyImmersion chapter={immuneAnatomy} />);
+    expect(screen.getByText('Filtração')).toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: 'Ver a resposta primária' }));
+    expect(screen.getByText('1º contato')).toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: 'Comparar com a memória' }));
+    expect(screen.getByText('2º contato')).toBeInTheDocument();
+  });
+
+  it('distingue foco na retina e transdução na cóclea em Sistemas Sensoriais', () => {
+    expect(hasAnatomyImmersion('summary-biologia-sistemas-sensoriais-visao-e-audicao')).toBe(true);
+    render(<AnatomyImmersion chapter={sensoryAnatomy} />);
+    expect(screen.getByText('Foco dos raios luminosos')).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: /Inspecionar retina/i })).toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: 'Ver a audição' }));
+    expect(screen.getByText('Transdução sonora')).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: /Inspecionar cóclea/i })).toBeInTheDocument();
+  });
+
+  it('separa cromátides na mitose e mostra crossing-over na meiose I em Divisão Celular', () => {
+    expect(immersiveSceneFor('summary-biologia-divisao-celular')).not.toBeNull();
+    expect(hasAnatomyImmersion('summary-biologia-divisao-celular')).toBe(false);
+    render(<AnatomyImmersion chapter={cellDivisionBiology} />);
+    expect(screen.getByText('2n → 2n')).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: /Inspecionar cromátides irmãs/i })).toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: 'Ver meiose I' }));
+    expect(screen.getByText('2n → n')).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: /Inspecionar crossing-over/i })).toBeInTheDocument();
+  });
+
+  it('mostra blastocele na blástula e folhetos no blastóporo em Embriologia Animal', () => {
+    expect(immersiveSceneFor('summary-biologia-embriologia-animal')).not.toBeNull();
+    expect(hasAnatomyImmersion('summary-biologia-embriologia-animal')).toBe(false);
+    render(<AnatomyImmersion chapter={embryologyBiology} />);
+    expect(screen.getByText('Camada única · clivagem')).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: /Inspecionar blastocele/i })).toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: 'Ver gastrulação' }));
+    expect(screen.getByText('3 folhetos')).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: /Inspecionar blastóporo/i })).toBeInTheDocument();
   });
 });

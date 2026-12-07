@@ -2,7 +2,8 @@ import React, { useEffect, useRef, useState } from 'react';
 import { useLiveReducedMotion } from '../../hooks/useLiveReducedMotion';
 import { advanceSynthesis, newBaseOpacity } from './pcrAnimation';
 import { positionImmersiveLabel } from './immersiveLayout';
-import './PcrImmersion.css';
+import { ImmersiveControls } from './immersiveStage';
+import { variaveisDaCasca } from './immersivePalette';
 
 /**
  * Cena imersiva da PCR: a molécula ocupa o palco inteiro e as cinco etapas da
@@ -53,10 +54,10 @@ export type TemaDaCena = 'caderno' | 'noite';
  */
 const PALETA = {
   noite: {
-    fundo: '#071b19', brilho: ['#285442', '#163b31', '#071b19'], luz: '#d1eaae13', anel: '#d0ebbb12', poeira: '#d4ecc9', poeiraGrande: '#ddf7c8',
-    atomo: { green: '#9acbb0', cyan: '#83c6ce', gold: '#e9ca7a', violet: '#c7a0e5', white: '#d6e9d6' },
-    esfera: ['#f6ffe8', '#284d42', '#071f1c'], reflexo: '#f6ffea', ponte: '#dcecc3', fio: '#eeffe833', texto: '#d8eddf', guia: '#d6ebcf66', ponto: '#ecffda',
-    calor: (h: number) => `rgba(${Math.round(28 + h * 55)},${Math.round(68 - h * 10)},38,.82)`,
+    fundo: '#152028', brilho: ['#273844', '#1d2a34', '#152028'], luz: '#b3cddb0c', anel: '#b3cddb10', poeira: '#b8c7d1', poeiraGrande: '#b3cddb',
+    atomo: { green: '#9acbb0', cyan: '#83c6ce', gold: '#e9ca7a', violet: '#c7a0e5', white: '#dbe6ee' },
+    esfera: ['#f4f8fb', '#2a3d4a', '#152028'], reflexo: '#f4f8fb', ponte: '#c6d8e3', fio: '#e8f1f72b', texto: '#ede9e7', guia: '#b8c7d180', ponto: '#ede9e7',
+    calor: (h: number) => `rgba(${Math.round(32 + h * 58)},${Math.round(52 - h * 8)},${Math.round(62 - h * 18)},.72)`,
   },
   caderno: {
     fundo: '#f6f0e3', brilho: ['#fffaf0', '#f3ebdb', '#ebe1cd'], luz: '#ffffff40', anel: '#2a211814', poeira: '#8a7d68', poeiraGrande: '#c9b99a',
@@ -334,7 +335,11 @@ export default function PcrImmersion({ onPractice, temaInicial }: { onPractice?:
   const fitaPronta = phase === 3 && (reduced || synthesisComplete);
   const label = semPrimers ? 'Fita molde' : fitaPronta ? 'Nova fita' : data.label;
   const detailText = semPrimers ? DETALHE_SEM_PRIMERS : fitaPronta ? DETALHE_FITA_PRONTA : data.detail;
-  return <section className="crivo-immersion" data-tema={tema} aria-label="Cena imersiva: reação em cadeia da polimerase">
+  return <section className="crivo-immersion" data-tema={tema} data-materia="biologia" data-sistema="biotecnologia" style={variaveisDaCasca('biologia', tema, 'biotecnologia') as React.CSSProperties} aria-label="Cena imersiva: reação em cadeia da polimerase">
+    <ImmersiveControls phases={PCR_PHASES} state={{
+      phase, goTo, paused, setPaused, reduced, tema,
+      alternarTinta: () => setEscolhida(tema === 'noite' ? 'caderno' : 'noite'),
+    }} />
     <div className="cr-shell" ref={shell}>
       <canvas ref={canvas} className="cr-canvas" role="img" aria-label="Modelo tridimensional esquemático do DNA. As etapas mostram a separação das fitas, a ligação dos primers e a síntese de novas fitas." />
       <div className="cr-indicator"><span className="cr-dot" /><span>Exploração molecular</span></div>
@@ -377,18 +382,7 @@ export default function PcrImmersion({ onPractice, temaInicial }: { onPractice?:
             <button type="button" className="cr-next" onClick={() => goTo((phase + 1) % PCR_PHASES.length)}><span>{data.action}</span><span aria-hidden="true">→</span></button>
           </div>
         </div>
-        <nav className="cr-rail" aria-label="Etapas da experiência">
-          {PCR_PHASES.map((item, index) => <button key={item.rail} type="button" className="cr-step" aria-current={index === phase ? 'step' : undefined} onClick={() => goTo(index)}>
-            <span>{String(index + 1).padStart(2, '0')}</span>{item.rail}
-          </button>)}
-        </nav>
         <div className="cr-foot">
-          <button type="button" className="cr-motion" disabled={reduced} aria-pressed={paused || reduced} onClick={() => setPaused(value => !value)}>
-            <span aria-hidden="true">{paused || reduced ? '▷' : 'Ⅱ'}</span> {reduced ? 'Movimento reduzido' : paused ? 'Retomar movimento' : 'Pausar movimento'}
-          </button>
-          <button type="button" className="cr-motion cr-tema" aria-pressed={tema === 'noite'} onClick={() => setEscolhida(tema === 'noite' ? 'caderno' : 'noite')}>
-            <span aria-hidden="true">◐</span> {tema === 'noite' ? 'Ver em caderno' : 'Ver em noite'}
-          </button>
           <span className="cr-foot-text">Geometria e tempo simplificados</span>
         </div>
       </div>

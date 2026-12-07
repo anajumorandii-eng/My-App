@@ -116,7 +116,7 @@ function nephron({ ctx, image, progress, still, dark }: AnatomyFrame, action: 'f
   }
 }
 
-export const digestiveAnatomy = anatomyChapter('Fisiologia da Digestão', 'Sistema digestório', 'sistema digestório', [
+export const digestiveAnatomy = anatomyChapter('digestorio', 'Fisiologia da Digestão', 'Sistema digestório', 'sistema digestório', [
   {
     art: 'digestion', rail: 'Deglutição', title: ['O caminho', 'do alimento.'],
     text: 'Depois da deglutição, uma onda de contração avança atrás do bolo alimentar. O esôfago o empurra até o estômago.',
@@ -152,7 +152,7 @@ export const digestiveAnatomy = anatomyChapter('Fisiologia da Digestão', 'Siste
   },
 ], true);
 
-export const urinaryAnatomy = anatomyChapter('Fisiologia da Excreção', 'Sistema urinário', 'rim', [
+export const urinaryAnatomy = anatomyChapter('urinario', 'Fisiologia da Excreção', 'Sistema urinário', 'rim', [
   {
     art: 'kidney', rail: 'Rim', action: 'Ampliar o néfron', title: ['Por dentro', 'de um rim.'],
     text: 'A urina formada nos néfrons converge para os cálices renais. Da pelve, ela entra no ureter e segue até a bexiga. O círculo marca o córtex, onde começa a filtração.',

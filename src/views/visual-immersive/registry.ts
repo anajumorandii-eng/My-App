@@ -51,6 +51,7 @@ const cellScenes = {
   'summary-biologia-bioenergetica-fermentacao-e-respiracao': cellScene('summary-biologia-bioenergetica-fermentacao-e-respiracao'),
   'summary-biologia-bioenergetica-fotossintese-e-quimiossintese': cellScene('summary-biologia-bioenergetica-fotossintese-e-quimiossintese'),
 } satisfies Record<CellSceneId, ReturnType<typeof cellScene>>;
+
 function motionScene(id: MotionSceneId) {
   return lazy(async () => {
     const { default: MotionImmersion } = await import('./MotionImmersion');
@@ -111,6 +112,11 @@ const anatomyScenes = {
   'summary-biologia-sistemas-sensoriais-visao-e-audicao': anatomyScene(() => import('./coordinatedAnatomy').then(m => m.sensoryAnatomy)),
 };
 
+const biologyAtlasScenes = {
+  'summary-biologia-divisao-celular': anatomyScene(() => import('./biologyAtlasChapters').then(m => m.cellDivisionBiology)),
+  'summary-biologia-embriologia-animal': anatomyScene(() => import('./biologyAtlasChapters').then(m => m.embryologyBiology)),
+};
+
 export const hasAnatomyImmersion = (chapterId: string) => Object.hasOwn(anatomyScenes, chapterId);
 
 /** Cenas autorais em canvas, carregadas sob demanda pelo ID exato do capítulo. */
@@ -133,6 +139,7 @@ export const IMMERSIVE_SCENES: Record<string, LazyExoticComponent<ComponentType<
   'summary-fisica-ondas-estacionarias-em-tubos': waveScene('tubo'),
   'summary-fisica-efeito-doppler-descricao-e-estudo-quantitativo': waveScene('doppler'),
   ...anatomyScenes,
+  ...biologyAtlasScenes,
   ...currentAffairsScenes,
   ...cellScenes,
   ...motionScenes,

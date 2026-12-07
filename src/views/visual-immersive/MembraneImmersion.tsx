@@ -56,7 +56,7 @@ const DIAGRAM_LABELS = [
 ];
 
 export default function MembraneImmersion() {
-  const state = useImmersiveState(CHOICES);
+  const state = useImmersiveState(CHOICES, undefined, 'biologia', 'citologia');
   const [withAtp, setWithAtp] = useState(true);
   const hotspot = useRef<HTMLButtonElement>(null);
   const comparing = state.phase === 4;

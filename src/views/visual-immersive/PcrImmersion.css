@@ -300,6 +300,197 @@
   outline-offset: 2px;
 }
 
+.crivo-immersion .cr-scene-controls {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 4px 20px;
+  padding: 8px 20px;
+  background: var(--panel);
+  border-bottom: 1px solid var(--line);
+}
+
+.crivo-immersion .cr-scene-controls .cr-rail {
+  gap: 4px;
+}
+
+.crivo-immersion .cr-scene-controls .cr-step {
+  min-width: 44px;
+  min-height: 44px;
+  padding: 6px 8px;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  border-radius: 6px;
+  overflow-wrap: anywhere;
+}
+
+.crivo-immersion .cr-scene-controls .cr-step[aria-current=step] {
+  border-color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 12%, var(--panel));
+}
+
+.crivo-immersion .cr-scene-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px 8px;
+}
+
+.crivo-immersion .cr-scene-actions .cr-motion {
+  min-width: 44px;
+  padding-inline: 8px;
+  border-radius: 6px;
+}
+
+.crivo-immersion .cr-scene-actions .cr-motion:not(:disabled):hover,
+.crivo-immersion .cr-scene-controls .cr-step:not([aria-current]):hover {
+  background: color-mix(in srgb, var(--ink) 8%, var(--panel));
+}
+
+.crivo-immersion[data-sistema][data-tema=noite] {
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--ink) 7%, transparent);
+}
+
+.crivo-immersion[data-sistema][data-tema=noite] .cr-shell {
+  background: radial-gradient(ellipse at 62% 38%, color-mix(in srgb, var(--accent) 5%, transparent), transparent 74%);
+}
+
+.crivo-immersion[data-sistema][data-tema=noite] .cr-scene-controls {
+  background: linear-gradient(180deg, color-mix(in srgb, var(--panel) 48%, var(--bg)), var(--bg));
+  border-bottom-color: transparent;
+}
+
+.crivo-immersion[data-sistema][data-tema=noite] .cr-scene-controls .cr-step[aria-current=step] {
+  background: color-mix(in srgb, var(--accent) 8%, transparent);
+  border-color: color-mix(in srgb, var(--accent) 60%, transparent);
+}
+
+.crivo-immersion[data-sistema][data-tema=noite] .cr-bottom {
+  background: linear-gradient(transparent, color-mix(in srgb, var(--bg) 76%, transparent) 36%, var(--bg) 84%);
+}
+
+.crivo-immersion[data-sistema][data-tema=noite] .cr-next {
+  background: linear-gradient(135deg, color-mix(in srgb, var(--accent) 24%, var(--panel)), color-mix(in srgb, var(--accent) 12%, var(--bg)));
+  color: var(--ink);
+  border: 1px solid color-mix(in srgb, var(--accent) 30%, transparent);
+  box-shadow: none;
+}
+
+.crivo-immersion[data-sistema][data-tema=noite] .cr-next:hover {
+  background: linear-gradient(135deg, color-mix(in srgb, var(--accent) 34%, var(--panel)), color-mix(in srgb, var(--accent) 20%, var(--bg)));
+}
+
+.crivo-immersion[data-sistema][data-tema=noite] .cr-tool {
+  border-color: color-mix(in srgb, var(--ink) 14%, transparent);
+  background: color-mix(in srgb, var(--panel) 58%, transparent);
+}
+
+.crivo-immersion[data-sistema][data-tema=noite] .cr-label {
+  background: color-mix(in srgb, var(--panel) 66%, transparent);
+  border: 1px solid color-mix(in srgb, var(--ink) 10%, transparent);
+  filter: none;
+}
+
+.crivo-immersion[data-sistema][data-tema=noite] .cr-choice {
+  border-color: color-mix(in srgb, var(--ink) 16%, transparent);
+  background: color-mix(in srgb, var(--panel) 60%, transparent);
+}
+
+.crivo-immersion[data-sistema][data-tema=noite] .cr-choice[aria-pressed=true],
+.crivo-immersion[data-sistema][data-tema=noite] .cr-choice[aria-current=step] {
+  border-color: color-mix(in srgb, var(--accent) 48%, transparent);
+  background: color-mix(in srgb, var(--accent) 18%, var(--panel));
+  color: var(--ink);
+}
+
+.crivo-immersion[data-sistema][data-tema=noite] .cr-atlas-control {
+  border-top-color: color-mix(in srgb, var(--ink) 8%, transparent);
+}
+
+@container (max-width: 720px) {
+  .crivo-immersion .cr-scene-controls {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+    padding-inline: 12px;
+  }
+}
+
+@container (max-width: 380px) {
+  .crivo-immersion .cr-scene-controls .cr-step {
+    padding-inline: 4px;
+  }
+}
+
+@media (min-width: 641px) {
+  .crivo-immersion[data-sistema] .cr-intro {
+    margin-top: 28px;
+  }
+
+  .crivo-immersion[data-sistema] .cr-indicator {
+    top: 24px;
+  }
+
+  .crivo-immersion[data-sistema] .cr-view-note {
+    top: 46px;
+  }
+
+  .crivo-immersion[data-sistema] .cr-tools {
+    top: 74px;
+  }
+
+  .crivo-immersion[data-sistema] .cr-shell {
+    min-height: calc(740px + var(--cr-annotation-space, 0px));
+  }
+
+  .crivo-immersion[data-sistema] .cr-shell:has(.cr-feedback,.cr-detail) {
+    min-height: calc(820px + var(--cr-annotation-space, 0px));
+  }
+}
+
+@media (min-width: 641px) and (max-width: 1023px) {
+  .crivo-immersion[data-sistema] .cr-shell {
+    min-height: calc(740px + var(--cr-navigation-space) + var(--cr-annotation-space, 0px));
+  }
+
+  .crivo-immersion[data-sistema] .cr-shell:has(.cr-feedback,.cr-detail) {
+    min-height: calc(820px + var(--cr-navigation-space) + var(--cr-annotation-space, 0px));
+  }
+}
+
+@media (max-width: 640px) {
+  .crivo-immersion[data-sistema] .cr-intro {
+    margin: 18px 72px 0 18px;
+  }
+
+  .crivo-immersion[data-sistema] .cr-tools {
+    top: 18px;
+    right: 14px;
+  }
+
+  .crivo-immersion[data-sistema] .cr-temp {
+    position: relative;
+    inset: auto;
+    width: fit-content;
+    max-width: calc(100% - 90px);
+    margin: 10px 0 0 18px;
+    flex-direction: row;
+    align-items: baseline;
+  }
+
+  .crivo-immersion[data-sistema] .cr-temp-number {
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+
+  .crivo-immersion[data-sistema] .cr-temp-caption {
+    max-width: none;
+  }
+
+  .crivo-immersion[data-sistema] .cr-shell {
+    min-height: calc(610px + var(--cr-navigation-space) + var(--cr-annotation-space, 0px));
+  }
+}
+
 @media(max-width:640px) {
   .crivo-immersion .cr-rail[data-emphasize-current]:has(.cr-step:nth-child(5)) {
     gap: 4px;
