@@ -3,21 +3,28 @@ import { ATLAS_WARP, warpPoint, warpRow as reliefWarpRow } from './heartRelief';
 import { paintAtlasFocus } from './atlasArtwork';
 import { heartReliefPoint, paintHeartRelief, type HeartRelief } from './heartReliefRenderer';
 import type { ReliefPose } from './heartRelief';
-import type { Landmark } from './heartCutaway';
+import { mitralPoint, type HeartView, type Landmark } from './heartCutaway';
 
 type Point = readonly [number, number];
 type Path = readonly [Point, Point, Point, Point];
 type Bounds = { x: number; y: number; width: number; height: number };
 
-const mitral: Point = [.703, .475];
-const landmarkPoints: Record<string, Point> = {
-  'Átrio direito': [.225, .425],
-  'Ventrículo direito': [.315, .678],
-  'Átrio esquerdo': [.705, .358],
-  'Ventrículo esquerdo': [.706, .706],
-  'Tricúspide': [.272, .547],
-  'Mitral': mitral,
-  'Cordas tendíneas': [.712, .619],
+const mitral = mitralPoint;
+
+/**
+ * Onde cada etapa aponta quando nenhuma estrutura foi escolhida. São pontos
+ * conferidos na pintura: o tronco pulmonar é o vaso azul que cruza à frente da
+ * aorta, e o arco é o vermelho acima dele. A ilustração não desenha as
+ * coronárias, então a etapa dos capilares aponta o miocárdio que elas irrigam
+ * em vez de um vaso que não está lá.
+ */
+const viewTargets: Record<HeartView, Point> = {
+  chambers: mitral,
+  valves: mitral,
+  lungs: [.555, .30],
+  tissues: [.45, .14],
+  wideBed: [.86, .68],
+  narrowBed: [.86, .68],
 };
 
 // A deformação mora em `heartRelief.ts` porque o relevo 3D precisa dela no
@@ -165,6 +172,7 @@ export function paintAtlasCutaway(
   still: boolean,
   relief: HeartRelief | null = null,
   pose: ReliefPose = { yaw: 0, pitch: 0 },
+  view: HeartView = 'chambers',
 ) {
   const { x, y, width, height } = bounds;
   const aspect = image.naturalWidth / image.naturalHeight;
@@ -173,7 +181,11 @@ export function paintAtlasCutaway(
   const w = h * aspect;
   const centerX = x + width * .5;
   const centerY = y + height * .5;
-  const target = landmarkPoints[selected?.label ?? ''] ?? mitral;
+  const target = selected?.point ?? viewTargets[view];
+  // Em Pulmões o lado esquerdo fica em segundo plano, em Tecidos o direito; na
+  // comparação dos capilares o fluxo pelas câmaras não é o assunto.
+  const compare = view === 'wideBed' || view === 'narrowBed';
+  const sides = [view === 'tissues' ? .25 : 1, view === 'lungs' ? .25 : 1];
   const alignedLeft = centerX - w * (.5 + (target[0] - .5) * focus);
   const left = Math.min(x + width - margin - w, Math.max(x + margin, alignedLeft));
   const top = centerY - h * .5;
@@ -183,14 +195,15 @@ export function paintAtlasCutaway(
     surface.scale(w, h);
     paintMuscle(surface, image, beat);
     paintMitral(surface, beat);
-    for (const [index, color] of ['#a6e6ff', '#ffb193'].entries()) {
+    for (const [index, color] of (compare ? [] : ['#a6e6ff', '#ffb193']).entries()) {
+      const side = sides[index];
       if (beat.av > 0) {
-        paintFlow(surface, fills[index], color, beat, beat.av, beat.progress * 1.43, still);
+        paintFlow(surface, fills[index], color, beat, beat.av * side, beat.progress * 1.43, still);
       }
       if (beat.outlet > 0) {
         const [chamber, vessel] = exits[index];
-        paintFlow(surface, chamber, color, beat, beat.outlet, beat.progress * 1.64, still);
-        paintFlow(surface, vessel, color, beat, beat.outlet, beat.progress * 1.64 + .09, still);
+        paintFlow(surface, chamber, color, beat, beat.outlet * side, beat.progress * 1.64, still);
+        paintFlow(surface, vessel, color, beat, beat.outlet * side, beat.progress * 1.64 + .09, still);
       }
     }
     surface.restore();

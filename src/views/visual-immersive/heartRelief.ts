@@ -1,7 +1,7 @@
 import { easeBetween } from './cardiacCycle';
 
 /**
- * Relevo 3D das ilustrações do coração: a mesma pintura, deslocada em
+ * Relevo 3D da ilustração do coração: a mesma pintura, deslocada em
  * profundidade por um mapa calculado a partir dela (Depth Anything V2 Small,
  * Apache-2.0; ver `ATTRIBUTION.md` da pasta). Vasos ficam à frente, paredes no
  * meio e cavidades ao fundo, e a cena gira de verdade em vez de inclinar uma
@@ -15,7 +15,7 @@ import { easeBetween } from './cardiacCycle';
  * apareceriam as laterais esticadas de uma superfície que ninguém desenhou.
  */
 
-/** Deformação do batimento, nos mesmos termos do `warpRow` de cada ilustração. */
+/** Deformação do batimento da ilustração em corte. */
 export type ReliefWarp = {
   /** Faixa vertical que encurta com a sístole ventricular. */
   ventricle: readonly [number, number];
@@ -28,16 +28,9 @@ export type ReliefWarp = {
   shift: readonly [number, number];
 };
 
-/** `heartAtlasCutaway.ts` */
 export const ATLAS_WARP: ReliefWarp = {
   ventricle: [.43, .94], atrium: [.255, .365], atriumEnd: [.40, .50],
   narrow: [.22, 0, .036], shift: [.113, .012],
-};
-
-/** `heartCutaway.ts` */
-export const CIRCULATION_WARP: ReliefWarp = {
-  ventricle: [.49, .95], atrium: [.27, .42], atriumEnd: [.44, .57],
-  narrow: [.245, .018, .047], shift: [.128, .012],
 };
 
 export type ReliefBeat = { ventricular: number; atrial: number };

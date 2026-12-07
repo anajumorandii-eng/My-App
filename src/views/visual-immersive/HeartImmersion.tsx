@@ -1,9 +1,9 @@
 import { useEffect, useRef, useState } from 'react';
 import { ImmersiveShell, useImmersiveCanvas, useImmersiveState } from './immersiveStage';
 import { diagramChapter } from './comparisonChapter';
-import { paintHeart, type HeartReliefs } from './heartDrawing';
+import { paintHeart } from './heartDrawing';
 import { chambers, valves, type HeartView } from './heartCutaway';
-import { ATLAS_WARP, CIRCULATION_WARP } from './heartRelief';
+import { ATLAS_WARP } from './heartRelief';
 import { loadHeartRelief, type HeartRelief } from './heartReliefRenderer';
 import { cycleAt, MOMENTS, seekCycle, type MomentId } from './cardiacCycle';
 import './HeartImmersion.css';
@@ -28,7 +28,7 @@ const chapter = diagramChapter<HeartView>('Coração e vasos sanguíneos', [
     number: 'O₂', unit: 'Entra no sangue',
     label: 'Tronco pulmonar',
     detail: 'O tronco pulmonar sai do ventrículo direito e se divide em duas artérias pulmonares. Nos pulmões, o sangue recebe O₂ antes de voltar ao átrio esquerdo.',
-    diagram: 'Coração anatômico com o tronco pulmonar em destaque e marcadores saindo do ventrículo direito.',
+    diagram: 'Coração em corte frontal, em relevo, com o tronco pulmonar indicado e o fluxo saindo do ventrículo direito.',
     predict: { question: 'Que vaso leva o sangue do ventrículo esquerdo aos tecidos?', options: ['A veia cava', 'A aorta'], right: 1, why: 'A aorta é a primeira artéria da circulação sistêmica. As veias cavas retornam ao átrio direito.' },
   },
   {
@@ -39,7 +39,7 @@ const chapter = diagramChapter<HeartView>('Coração e vasos sanguíneos', [
     number: 'O₂', unit: 'Passa para os tecidos',
     label: 'Arco da aorta',
     detail: 'A aorta sai do ventrículo esquerdo. No modelo, o arco se curva por cima do coração e a veia cava superior chega ao átrio direito.',
-    diagram: 'Coração anatômico com a aorta e a veia cava superior em destaque.',
+    diagram: 'Coração em corte frontal, em relevo, com o arco da aorta indicado e o fluxo saindo do ventrículo esquerdo.',
     predict: { question: 'Quando um ventrículo contrai, o que impede o refluxo para o átrio?', options: ['A valva entre as duas câmaras', 'O septo entre os dois ventrículos'], right: 0, why: 'A pressão ventricular fecha a valva atrioventricular. O septo separa os lados do coração.' },
   },
   {
@@ -50,7 +50,7 @@ const chapter = diagramChapter<HeartView>('Coração e vasos sanguíneos', [
     number: 'AV', unit: 'Valvas atrioventriculares',
     label: 'Saídas dos ventrículos',
     detail: 'A tricúspide e a mitral ficam dentro do coração, entre os átrios e os ventrículos. O corte mostra as saídas para a aorta e o tronco pulmonar.',
-    diagram: 'Coração anatômico com marcadores do fluxo nas saídas dos dois ventrículos.',
+    diagram: 'Coração em corte frontal, em relevo, com o fluxo nas saídas dos dois ventrículos.',
     predict: { question: 'Com a mesma vazão, o que acontece com a velocidade média se a área total cair à metade?', options: ['Cai à metade', 'Dobra'], right: 1, why: 'Com vazão constante, a velocidade média é a vazão dividida pela área transversal total.' },
   },
   {
@@ -59,17 +59,17 @@ const chapter = diagramChapter<HeartView>('Coração e vasos sanguíneos', [
     rail: 'Capilares',
     text: 'Os capilares são estreitos, mas juntos formam uma grande área transversal. Com a mesma vazão, o sangue passa mais devagar pela rede mais ampla.',
     number: '1×', unit: 'Velocidade de referência',
-    label: 'Artérias coronárias',
-    detail: 'As coronárias acompanham a superfície do coração e levam sangue ao músculo. Na comparação, oito canais de igual calibre têm o dobro da área de quatro.',
-    diagram: 'Coração anatômico com as artérias coronárias em destaque. A comparação usa uma rede de oito canais.',
+    label: 'Miocárdio',
+    detail: 'O músculo do coração é irrigado por capilares, alimentados pelas coronárias que correm na sua superfície. Na comparação, oito canais de igual calibre têm o dobro da área de quatro.',
+    diagram: 'Coração em corte frontal, em relevo, com o miocárdio indicado. A comparação usa uma rede de oito canais.',
   },
 ], 'Área 8×', {
   model: 'narrowBed', option: 'Área 4×',
   number: '2×', unit: 'Velocidade relativa',
   text: 'Com quatro canais em vez de oito, a área total cai à metade. Mantida a vazão, a velocidade média dobra.',
-  label: 'Artérias coronárias',
+  label: 'Miocárdio',
   detail: 'Com Q constante, a velocidade média é dada por v = Q/A. O controle compara duas áreas agregadas possíveis para uma rede de capilares.',
-  diagram: 'Coração anatômico com as artérias coronárias em destaque. A comparação usa uma rede de quatro canais.',
+  diagram: 'Coração em corte frontal, em relevo, com o miocárdio indicado. A comparação usa uma rede de quatro canais.',
 });
 
 export default function HeartImmersion() {
@@ -81,8 +81,7 @@ export default function HeartImmersion() {
   const clock = useRef<{ offset: number; seek: MomentId | null; moment: MomentId; elapsed: number; lastFrame: number }>({
     offset: MOMENTS[0].sample, seek: null, moment: MOMENTS[0].id, elapsed: 0, lastFrame: 0,
   });
-  const reliefs = useRef<HeartReliefs>({ atlas: null, circulation: null });
-  const cutaway = useRef<HTMLImageElement | null>(null);
+  const relief = useRef<HeartRelief | null>(null);
   const atlas = useRef<HTMLImageElement | null>(null);
   const mitralBounds = useRef<ReturnType<typeof paintHeart>>(undefined);
   const start = useRef<{ x: number; y: number } | null>(null);
@@ -113,40 +112,25 @@ export default function HeartImmersion() {
   };
 
   useEffect(() => {
-    const image = new Image();
-    image.src = '/visual-assets/heart-circulation-atlas.webp';
-    cutaway.current = image;
     const illustration = new Image();
     illustration.src = '/visual-assets/heart-anatomy/heart-atlas-cutaway.webp';
     atlas.current = illustration;
-    return () => {
-      cutaway.current = null;
-      atlas.current = null;
-    };
+    return () => { atlas.current = null; };
   }, []);
 
   // O relevo chega depois da pintura: até lá, e em navegador sem WebGL, a cena
   // mostra a lâmina em perspectiva de antes, com os mesmos rótulos.
   useEffect(() => {
     const controller = new AbortController();
-    const loaded: HeartRelief[] = [];
-    void Promise.allSettled([
-      loadHeartRelief('/visual-assets/heart-anatomy/heart-atlas-cutaway-depth.png', ATLAS_WARP, controller.signal),
-      loadHeartRelief('/visual-assets/heart-anatomy/heart-circulation-atlas-depth.png', CIRCULATION_WARP, controller.signal),
-    ]).then(([atlasRelief, circulationRelief]) => {
-      for (const result of [atlasRelief, circulationRelief]) if (result.status === 'fulfilled') loaded.push(result.value);
-      if (controller.signal.aborted) return;
-      reliefs.current = {
-        atlas: atlasRelief.status === 'fulfilled' ? atlasRelief.value : null,
-        circulation: circulationRelief.status === 'fulfilled' ? circulationRelief.value : null,
-      };
-    }).catch(() => undefined).finally(() => {
-      if (controller.signal.aborted) for (const relief of loaded) relief.dispose();
-    });
+    void loadHeartRelief('/visual-assets/heart-anatomy/heart-atlas-cutaway-depth.png', ATLAS_WARP, controller.signal)
+      .then(loaded => {
+        if (controller.signal.aborted) loaded.dispose();
+        else relief.current = loaded;
+      }, () => undefined);
     return () => {
       controller.abort();
-      for (const relief of [reliefs.current.atlas, reliefs.current.circulation]) relief?.dispose();
-      reliefs.current = { atlas: null, circulation: null };
+      relief.current?.dispose();
+      relief.current = null;
     };
   }, []);
 
@@ -168,7 +152,7 @@ export default function HeartImmersion() {
         setMoment(timing.moment);
       }
       mitralBounds.current = paintHeart(frame, active.model, refs.shell.current, hotspot.current,
-        reliefs.current, cutaway.current, atlas.current, selected, beat);
+        relief.current, atlas.current, selected, beat);
     },
   });
 
