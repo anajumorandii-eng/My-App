@@ -14,10 +14,6 @@
   background: linear-gradient(90deg, var(--accent), var(--dim));
 }
 
-.vs-heart-presentation {
-  margin-block-end: 10px;
-}
-
 .crivo-immersion .cr-heart-landmarks {
   flex-wrap: wrap;
 }

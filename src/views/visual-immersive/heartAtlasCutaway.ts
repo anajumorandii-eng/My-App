@@ -1,5 +1,8 @@
 import { easeBetween, type CycleSample } from './cardiacCycle';
-import { atlasTurn, paintAtlasFocus, paintAtlasTurned } from './atlasArtwork';
+import { ATLAS_WARP, warpPoint, warpRow as reliefWarpRow } from './heartRelief';
+import { paintAtlasFocus } from './atlasArtwork';
+import { heartReliefPoint, paintHeartRelief, type HeartRelief } from './heartReliefRenderer';
+import type { ReliefPose } from './heartRelief';
 import type { Landmark } from './heartCutaway';
 
 type Point = readonly [number, number];
@@ -17,15 +20,14 @@ const landmarkPoints: Record<string, Point> = {
   'Cordas tendíneas': [.712, .619],
 };
 
+// A deformação mora em `heartRelief.ts` porque o relevo 3D precisa dela no
+// shader e no cálculo dos rótulos; uma cópia aqui divergiria em silêncio.
 function warpRow(y: number, beat: CycleSample) {
-  const ventricle = easeBetween(y, .43, .94) * beat.ventricular;
-  const atrium = easeBetween(y, .255, .365) * (1 - easeBetween(y, .40, .50)) * beat.atrial;
-  return { width: 1 - .22 * ventricle - .036 * atrium, y: y - .113 * ventricle + .012 * atrium };
+  return reliefWarpRow(y, ATLAS_WARP, beat);
 }
 
-function warp([x, y]: Point, beat: CycleSample): Point {
-  const row = warpRow(y, beat);
-  return [.51 + (x - .51) * row.width, row.y];
+function warp(point: Point, beat: CycleSample): Point {
+  return warpPoint(point, ATLAS_WARP, beat);
 }
 
 function paintMuscle(ctx: CanvasRenderingContext2D, image: HTMLImageElement, beat: CycleSample) {
@@ -161,7 +163,8 @@ export function paintAtlasCutaway(
   selected: Landmark | undefined,
   beat: CycleSample,
   still: boolean,
-  yaw = 0,
+  relief: HeartRelief | null = null,
+  pose: ReliefPose = { yaw: 0, pitch: 0 },
 ) {
   const { x, y, width, height } = bounds;
   const aspect = image.naturalWidth / image.naturalHeight;
@@ -194,16 +197,15 @@ export function paintAtlasCutaway(
   };
 
   const box = { x: left, y: top, width: w, height: h };
-  paintAtlasTurned(ctx, box, yaw, surface => {
+  paintHeartRelief(ctx, box, relief, pose, beat, surface => {
     if (focus > .01) paintAtlasFocus(surface, box, focus, paint, target);
     else paint(surface, 0, 0);
   });
-  // Etiqueta e área de toque da mitral acompanham a lâmina girada: sem isso,
-  // tocar na valva com o corte inclinado caía ao lado dela.
-  const turn = atlasTurn(yaw, box);
-  const mitralCenter = turn.point(warp(mitral, beat));
+  // Etiqueta e área de toque da mitral acompanham o relevo girado: sem isso,
+  // tocar na valva com o coração de lado caía ao lado dela.
+  const mitralCenter = heartReliefPoint(box, relief, pose, beat, warp(mitral, beat));
   return {
-    label: turn.point(warp(target, beat)),
-    mitral: { ...mitralCenter, width: w * .13 * Math.cos(yaw), height: h * .075 },
+    label: heartReliefPoint(box, relief, pose, beat, warp(target, beat)),
+    mitral: { ...mitralCenter, width: w * .13 * Math.cos(pose.yaw), height: h * .075 * Math.cos(pose.pitch) },
   };
 }

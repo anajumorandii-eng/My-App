@@ -1,6 +1,7 @@
-import type { HeartView } from './heartVolume';
 import { easeBetween, type CycleSample } from './cardiacCycle';
+import { CIRCULATION_WARP, warpPoint, warpRow as reliefWarpRow } from './heartRelief';
 
+export type HeartView = 'chambers' | 'lungs' | 'tissues' | 'valves' | 'wideBed' | 'narrowBed';
 type Point = readonly [number, number];
 export interface Landmark { label: string; point: Point; detail: string }
 
@@ -35,18 +36,14 @@ const leftFill: readonly Point[] = [[.824,.345],[.756,.382],[.687,.433],[.675,.4
 const pulmonary: readonly Point[] = [[.415,.714],[.435,.631],[.466,.547],[.507,.488],[.552,.415],[.596,.341],[.684,.277],[.789,.240],[.85,.229]];
 const arterial: readonly Point[] = [[.663,.744],[.634,.634],[.590,.552],[.547,.466],[.493,.371],[.488,.283],[.528,.196],[.594,.144],[.624,.09]];
 
+// A deformação mora em `heartRelief.ts` porque o relevo 3D precisa dela no
+// shader e no cálculo dos rótulos; uma cópia aqui divergiria em silêncio.
 function warpRow(y: number, beat: CycleSample) {
-  const bottom = easeBetween(y, .49, .95);
-  const atrium = easeBetween(y, .27, .42) * (1 - easeBetween(y, .44, .57));
-  return {
-    width: 1 - (.245 * bottom + .018 * atrium) * beat.ventricular - .047 * atrium * beat.atrial,
-    y: y - .128 * bottom * beat.ventricular + .012 * atrium * beat.atrial,
-  };
+  return reliefWarpRow(y, CIRCULATION_WARP, beat);
 }
 
-function warp([x, y]: Point, beat: CycleSample): Point {
-  const row = warpRow(y, beat);
-  return [.51 + (x - .51) * row.width, row.y];
+function warp(point: Point, beat: CycleSample): Point {
+  return warpPoint(point, CIRCULATION_WARP, beat);
 }
 
 function drawTissue(ctx: CanvasRenderingContext2D, image: HTMLImageElement, beat: CycleSample) {

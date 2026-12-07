@@ -9,16 +9,20 @@ Marcadores animados mostram o sentido do fluxo pelos grandes vasos nas etapas
 de circulação. Na comparação de capilares, oito ou quatro canais representam
 duas áreas transversais à mesma vazão.
 
-**Modelo 3D** carrega, sob demanda, a malha do BodyParts3D, um atlas construído
-com base na ressonância magnética de um voluntário e refinado por ilustradores
-anatômicos. É possível girar o órgão, aproximar e tornar a parede muscular
-translúcida para revelar as cavidades ventriculares. A ilustração inicial e a
-malha têm origens distintas. O corte interativo continua disponível em
-navegadores sem WebGL.
+**Relevo 3D (07/12/2026).** A opção "Modelo 3D", com a malha do BodyParts3D,
+foi retirada a pedido da Ana Júlia: a malha não parecia realista, e a cena
+mostrava dois corações diferentes sem explicar por quê. No lugar, as duas
+ilustrações ganharam profundidade calculada a partir da própria pintura
+(Depth Anything V2 Small, Apache 2.0). Vasos ficam à frente, paredes no meio e
+cavidades ao fundo; o arraste gira o coração em até cerca de 0,5 rad, com luz
+própria que corre pela superfície. O desenho não muda: rótulos, mitral, fluxo,
+batimento e aproximação são pintados na ilustração plana, e essa pintura é a
+textura do relevo. O limite é o do desenho — só há frente, então não há volta
+completa. Sem WebGL a cena usa a lâmina em perspectiva anterior.
 
 - [Ilustração do acervo do Crivo](../../../public/visual-assets/heart-circulation-atlas.webp)
-- [Método de criação do atlas](https://doi.org/10.1093/nar/gkn613)
-- [Licença e atribuição da malha](../../../public/visual-assets/heart-anatomy/ATTRIBUTION.md)
+- [Origem dos mapas de profundidade](../../../public/visual-assets/heart-anatomy/ATTRIBUTION.md)
+- [Relevo girado no desktop](relevo-desktop-arraste.jpg) · [Relevo no celular](relevo-celular.jpg) · [Etapa Pulmões](relevo-pulmoes.jpg)
 
 ## Conferência no Chromium
 
