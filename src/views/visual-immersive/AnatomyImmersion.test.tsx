@@ -1,7 +1,14 @@
 import { fireEvent, render, screen, within } from '@testing-library/react';
 import { describe, expect, it } from 'vitest';
 import { AnatomyImmersion } from './AnatomyImmersion';
-import { cellDivisionBiology, embryologyBiology } from './biologyAtlasChapters';
+import {
+  cellDivisionBiology,
+  embryologyBiology,
+  mendelFirstLawBiology,
+  nitrogenCycleBiology,
+  nucleicAcidsBiology,
+  photosynthesisBiology,
+} from './biologyAtlasChapters';
 import {
   bloodSugarAnatomy,
   endocrineAxisAnatomy,
@@ -124,5 +131,47 @@ describe('visuais de anatomia humana', () => {
     fireEvent.click(screen.getByRole('button', { name: 'Ver gastrulação' }));
     expect(screen.getByText('3 folhetos')).toBeInTheDocument();
     expect(screen.getByRole('button', { name: /Inspecionar blastóporo/i })).toBeInTheDocument();
+  });
+
+  it('percorre replicação do DNA e transcrição em RNAm em Ácidos Nucleicos', () => {
+    expect(immersiveSceneFor('summary-biologia-acidos-nucleicos')).not.toBeNull();
+    render(<AnatomyImmersion chapter={nucleicAcidsBiology} />);
+    expect(screen.getByText('A–T · C–G')).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: /Inspecionar forquilha de replicação/i })).toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: 'Ver transcrição' }));
+    expect(screen.getByText('A–U · C–G')).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: /Inspecionar RNA polimerase/i })).toBeInTheDocument();
+  });
+
+  it('compara geração F1 uniforme e proporção 3 : 1 na F2 na 1ª Lei de Mendel', () => {
+    expect(immersiveSceneFor('summary-biologia-introducao-a-genetica')).not.toBeNull();
+    render(<AnatomyImmersion chapter={mendelFirstLawBiology} />);
+    expect(screen.getByText('100% Aa')).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: /Inspecionar polinização cruzada/i })).toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: 'Ver geração F2' }));
+    expect(screen.getByText('3 : 1')).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: /Inspecionar fenótipo recessivo/i })).toBeInTheDocument();
+  });
+
+  it('percorre fixação, nitrificação e desnitrificação no Ciclo do Nitrogênio', () => {
+    expect(immersiveSceneFor('bio-ecologia-ciclo-nitrogenio')).not.toBeNull();
+    render(<AnatomyImmersion chapter={nitrogenCycleBiology} />);
+    expect(screen.getByText('N₂ → NH₃')).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: /Inspecionar nódulos de rhizobium/i })).toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: 'Ver nitrificação' }));
+    expect(screen.getByText('NH₄⁺ → NO₃⁻')).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: /Inspecionar rizosfera nitrificante/i })).toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: 'Ver desnitrificação' }));
+    expect(screen.getByText('NO₃⁻ → N₂')).toBeInTheDocument();
+  });
+
+  it('separa fase clara nos tilacoides e Ciclo de Calvin no estroma em Fotossíntese', () => {
+    expect(immersiveSceneFor('summary-biologia-bioenergetica-fotossintese-e-quimiossintese')).not.toBeNull();
+    render(<AnatomyImmersion chapter={photosynthesisBiology} />);
+    expect(screen.getByText('H₂O → O₂')).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: /Inspecionar tilacoides/i })).toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: 'Ver Ciclo de Calvin' }));
+    expect(screen.getByText('CO₂ → Glicose')).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: /Inspecionar estroma/i })).toBeInTheDocument();
   });
 });
