@@ -1,8 +1,8 @@
 import { easeBetween, type CycleSample } from './cardiacCycle';
-import { ATLAS_WARP, warpPoint, warpRow as reliefWarpRow } from './heartRelief';
+import { HEART_WARP, warpPoint, warpRow as reliefWarpRow } from './atlasRelief';
 import { paintAtlasFocus } from './atlasArtwork';
-import { heartReliefPoint, paintHeartRelief, type HeartRelief } from './heartReliefRenderer';
-import type { ReliefPose } from './heartRelief';
+import { atlasReliefPoint, paintAtlasRelief, type AtlasRelief } from './atlasReliefRenderer';
+import type { ReliefPose } from './atlasRelief';
 import { mitralPoint, type HeartView, type Landmark } from './heartCutaway';
 
 type Point = readonly [number, number];
@@ -30,11 +30,11 @@ const viewTargets: Record<HeartView, Point> = {
 // A deformação mora em `heartRelief.ts` porque o relevo 3D precisa dela no
 // shader e no cálculo dos rótulos; uma cópia aqui divergiria em silêncio.
 function warpRow(y: number, beat: CycleSample) {
-  return reliefWarpRow(y, ATLAS_WARP, beat);
+  return reliefWarpRow(y, HEART_WARP, beat);
 }
 
 function warp(point: Point, beat: CycleSample): Point {
-  return warpPoint(point, ATLAS_WARP, beat);
+  return warpPoint(point, HEART_WARP, beat);
 }
 
 function paintMuscle(ctx: CanvasRenderingContext2D, image: HTMLImageElement, beat: CycleSample) {
@@ -170,7 +170,7 @@ export function paintAtlasCutaway(
   selected: Landmark | undefined,
   beat: CycleSample,
   still: boolean,
-  relief: HeartRelief | null = null,
+  relief: AtlasRelief | null | undefined = null,
   pose: ReliefPose = { yaw: 0, pitch: 0 },
   view: HeartView = 'chambers',
 ) {
@@ -210,15 +210,15 @@ export function paintAtlasCutaway(
   };
 
   const box = { x: left, y: top, width: w, height: h };
-  paintHeartRelief(ctx, box, relief, pose, beat, surface => {
+  paintAtlasRelief(ctx, box, relief, pose, beat, surface => {
     if (focus > .01) paintAtlasFocus(surface, box, focus, paint, target);
     else paint(surface, 0, 0);
   });
   // Etiqueta e área de toque da mitral acompanham o relevo girado: sem isso,
   // tocar na valva com o coração de lado caía ao lado dela.
-  const mitralCenter = heartReliefPoint(box, relief, pose, beat, warp(mitral, beat));
+  const mitralCenter = atlasReliefPoint(box, relief, pose, beat, warp(mitral, beat));
   return {
-    label: heartReliefPoint(box, relief, pose, beat, warp(target, beat)),
+    label: atlasReliefPoint(box, relief, pose, beat, warp(target, beat)),
     mitral: { ...mitralCenter, width: w * .13 * Math.cos(pose.yaw), height: h * .075 * Math.cos(pose.pitch) },
   };
 }

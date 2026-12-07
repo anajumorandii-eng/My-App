@@ -1,21 +1,21 @@
 import { easeBetween } from './cardiacCycle';
 
 /**
- * Relevo 3D da ilustração do coração: a mesma pintura, deslocada em
+ * Relevo 3D das ilustrações do atlas: a mesma pintura, deslocada em
  * profundidade por um mapa calculado a partir dela (Depth Anything V2 Small,
- * Apache-2.0; ver `ATTRIBUTION.md` da pasta). Vasos ficam à frente, paredes no
- * meio e cavidades ao fundo, e a cena gira de verdade em vez de inclinar uma
- * lâmina plana.
+ * Apache-2.0; ver `public/visual-assets/RELEVO.md`). No coração, vasos ficam à
+ * frente, paredes no meio e cavidades ao fundo; no pulmão, a traqueia sai da
+ * frente dos lobos. A cena gira de verdade em vez de inclinar uma lâmina plana.
  *
  * Este módulo é só a geometria, sem WebGL, para rodar em teste: o shader e o
  * cálculo dos rótulos usam as mesmas fórmulas, e é isso que mantém a etiqueta
- * e a área de toque da mitral em cima da valva com o coração girado.
+ * e a área de toque em cima da estrutura com a ilustração girada.
  *
  * O desenho só tem frente. O giro fica em torno de ±0,5 rad: além disso
  * apareceriam as laterais esticadas de uma superfície que ninguém desenhou.
  */
 
-/** Deformação do batimento da ilustração em corte. */
+/** Deformação do batimento do coração; as outras ilustrações usam `NO_WARP`. */
 export type ReliefWarp = {
   /** Faixa vertical que encurta com a sístole ventricular. */
   ventricle: readonly [number, number];
@@ -28,10 +28,17 @@ export type ReliefWarp = {
   shift: readonly [number, number];
 };
 
-export const ATLAS_WARP: ReliefWarp = {
+export const HEART_WARP: ReliefWarp = {
   ventricle: [.43, .94], atrium: [.255, .365], atriumEnd: [.40, .50],
   narrow: [.22, 0, .036], shift: [.113, .012],
 };
+
+/** Ilustração que não se deforma: as faixas existem, os coeficientes são zero. */
+export const NO_WARP: ReliefWarp = {
+  ventricle: [0, 1], atrium: [0, 1], atriumEnd: [0, 1], narrow: [0, 0, 0], shift: [0, 0],
+};
+
+export const REST_BEAT: ReliefBeat = { ventricular: 0, atrial: 0 };
 
 export type ReliefBeat = { ventricular: number; atrial: number };
 export type ReliefPose = { yaw: number; pitch: number };

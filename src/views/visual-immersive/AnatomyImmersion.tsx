@@ -1,7 +1,10 @@
 import { useEffect, useId, useRef, useState } from 'react';
 import { connectProjectedLabel, measureProjectedDiagram } from './immersiveLayout';
 import { PLATE_PARTICLES, paintBackdrop, ImmersiveShell, useImmersiveCanvas, useImmersiveState, type ImmersivePhase } from './immersiveStage';
-import { atlasTurn, paintAtlasFocus, paintAtlasTurned, type AtlasPoint } from './atlasArtwork';
+import { paintAtlasFocus, type AtlasPoint } from './atlasArtwork';
+import { atlasReliefPoint, paintAtlasRelief } from './atlasReliefRenderer';
+import { REST_BEAT } from './atlasRelief';
+import { useAtlasReliefs } from './useAtlasReliefs';
 import type { SistemaAnatomico } from './immersivePalette';
 import './AnatomyImmersion.css';
 
@@ -42,6 +45,11 @@ export interface AnatomyChapter {
   phases: readonly AnatomyPhase[];
 }
 
+/** Endereço da ilustração: nome curto para o atlas de anatomia, caminho completo para as outras. */
+function artUrl(art: string) {
+  return art.startsWith('/') ? art : `/visual-assets/anatomy-atlas/${art}.webp`;
+}
+
 export function AnatomyImmersion({ chapter }: { chapter: AnatomyChapter }) {
   const state = useImmersiveState(chapter.phases, undefined, 'biologia', chapter.system);
   const phase = chapter.phases[state.phase];
@@ -50,6 +58,7 @@ export function AnatomyImmersion({ chapter }: { chapter: AnatomyChapter }) {
   const reading = phase.control?.reading(value);
   const labelId = useId();
   const images = useRef(new Map<string, HTMLImageElement>());
+  const reliefs = useAtlasReliefs(chapter.phases.map(item => artUrl(item.art)));
   const hotspot = useRef<HTMLButtonElement>(null);
   const phaseTime = useRef<number | null>(null);
   const previousArt = useRef<{ phase: AnatomyPhase; progress: number; value: number } | null>(null);
@@ -61,7 +70,7 @@ export function AnatomyImmersion({ chapter }: { chapter: AnatomyChapter }) {
     const loaded = new Map<string, HTMLImageElement>();
     for (const art of new Set(chapter.phases.map(item => item.art))) {
       const image = new Image();
-      image.src = art.startsWith('/') ? art : `/visual-assets/anatomy-atlas/${art}.webp`;
+      image.src = artUrl(art);
       loaded.set(art, image);
     }
     images.current = loaded;
@@ -84,11 +93,17 @@ export function AnatomyImmersion({ chapter }: { chapter: AnatomyChapter }) {
       previousArt.current = { phase, progress, value };
 
       const focus = Math.min(1, Math.max(0, 4 * (frame.zoom - 1)));
-      // Giro da lâmina: a deriva lenta da PCR mais o arraste, contido em ±0,3 rad
-      // para a ilustração continuar de frente. Aproximada, a lâmina se endireita:
-      // o detalhe que se foi ver fica de frente para quem lê.
+      // Giro do relevo: a deriva lenta da PCR mais o arraste, contido em ±0,3 rad
+      // para a ilustração continuar de frente (a pintura só tem frente; ver
+      // `atlasRelief.ts`). Aproximada, a peça se endireita: o detalhe que se foi
+      // ver fica de frente para quem lê.
       const drag = Math.max(-.3, Math.min(.3, frame.rotation - .18));
-      const yaw = (drag + .2 * Math.sin(frame.elapsed * .42)) * (1 - .7 * focus);
+      const lift = Math.max(-.16, Math.min(.16, frame.tilt - .12));
+      const settle = 1 - .7 * focus;
+      const pose = {
+        yaw: (drag + .2 * Math.sin(frame.elapsed * .42)) * settle,
+        pitch: (lift + .07 * Math.sin(frame.elapsed * .31 + 1.3)) * settle,
+      };
       const diagram = measureProjectedDiagram(shell, frame.width, 268 + focus * 126, 396 + focus * 168);
       const paintArt = (item: AnatomyPhase, art: HTMLImageElement, at: number, input: number, opacity: number, entryScale = 1) => {
         const ratio = art.naturalWidth / art.naturalHeight;
@@ -110,12 +125,13 @@ export function AnatomyImmersion({ chapter }: { chapter: AnatomyChapter }) {
         const box = { x, y, width, height };
         frame.ctx.save();
         frame.ctx.globalAlpha = opacity;
-        paintAtlasTurned(frame.ctx, box, yaw, surface => {
+        const relief = reliefs.current.get(artUrl(item.art));
+        paintAtlasRelief(frame.ctx, box, relief, pose, REST_BEAT, surface => {
           if (focus > .01) paintAtlasFocus(surface, box, focus, paint, item.anchor);
           else paint(surface, 0, 0);
         });
         frame.ctx.restore();
-        return atlasTurn(yaw, box).point(item.anchor);
+        return atlasReliefPoint(box, relief, pose, REST_BEAT, item.anchor);
       };
 
       const outgoing = outgoingArt.current;
@@ -171,7 +187,8 @@ export function AnatomyImmersion({ chapter }: { chapter: AnatomyChapter }) {
     watermark=""
     objeto={phase.object ?? chapter.object}
     emphasizeCurrentStep={chapter.emphasizeCurrentStep}
-    rotationAvailable={false}
+    rotationAvailable
+    dragOnly
     readingInControls={Boolean(phase.control)}
     footNote="Movimento em escala didática"
     controls={phase.control && reading && <div className="cr-atlas-control">

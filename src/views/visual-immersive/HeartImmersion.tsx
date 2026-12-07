@@ -3,10 +3,12 @@ import { ImmersiveShell, useImmersiveCanvas, useImmersiveState } from './immersi
 import { diagramChapter } from './comparisonChapter';
 import { paintHeart } from './heartDrawing';
 import { chambers, valves, type HeartView } from './heartCutaway';
-import { ATLAS_WARP } from './heartRelief';
-import { loadHeartRelief, type HeartRelief } from './heartReliefRenderer';
+import { HEART_WARP } from './atlasRelief';
+import { useAtlasReliefs } from './useAtlasReliefs';
 import { cycleAt, MOMENTS, seekCycle, type MomentId } from './cardiacCycle';
 import './HeartImmersion.css';
+
+const HEART_ART = ['/visual-assets/heart-anatomy/heart-atlas-cutaway.webp'] as const;
 
 const chapter = diagramChapter<HeartView>('Coração e vasos sanguíneos', [
   {
@@ -81,7 +83,7 @@ export default function HeartImmersion() {
   const clock = useRef<{ offset: number; seek: MomentId | null; moment: MomentId; elapsed: number; lastFrame: number }>({
     offset: MOMENTS[0].sample, seek: null, moment: MOMENTS[0].id, elapsed: 0, lastFrame: 0,
   });
-  const relief = useRef<HeartRelief | null>(null);
+  const reliefs = useAtlasReliefs(HEART_ART, HEART_WARP);
   const atlas = useRef<HTMLImageElement | null>(null);
   const mitralBounds = useRef<ReturnType<typeof paintHeart>>(undefined);
   const start = useRef<{ x: number; y: number } | null>(null);
@@ -113,26 +115,13 @@ export default function HeartImmersion() {
 
   useEffect(() => {
     const illustration = new Image();
-    illustration.src = '/visual-assets/heart-anatomy/heart-atlas-cutaway.webp';
+    illustration.src = HEART_ART[0];
     atlas.current = illustration;
     return () => { atlas.current = null; };
   }, []);
 
   // O relevo chega depois da pintura: até lá, e em navegador sem WebGL, a cena
   // mostra a lâmina em perspectiva de antes, com os mesmos rótulos.
-  useEffect(() => {
-    const controller = new AbortController();
-    void loadHeartRelief('/visual-assets/heart-anatomy/heart-atlas-cutaway-depth.png', ATLAS_WARP, controller.signal)
-      .then(loaded => {
-        if (controller.signal.aborted) loaded.dispose();
-        else relief.current = loaded;
-      }, () => undefined);
-    return () => {
-      controller.abort();
-      relief.current?.dispose();
-      relief.current = null;
-    };
-  }, []);
 
   const refs = useImmersiveCanvas({
     state,
@@ -152,7 +141,7 @@ export default function HeartImmersion() {
         setMoment(timing.moment);
       }
       mitralBounds.current = paintHeart(frame, active.model, refs.shell.current, hotspot.current,
-        relief.current, atlas.current, selected, beat);
+        reliefs.current.get(HEART_ART[0]), atlas.current, selected, beat);
     },
   });
 
@@ -194,6 +183,7 @@ export default function HeartImmersion() {
         ? valves[1].detail
         : active.detail)}
       rotationAvailable
+      dragOnly
       emphasizeCurrentStep
       footNote="Azul indica menos O₂ · Vermelho indica mais O₂"
     >

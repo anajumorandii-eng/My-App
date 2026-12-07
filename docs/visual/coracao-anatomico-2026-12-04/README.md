@@ -45,3 +45,13 @@ desativado.
 - [Tronco pulmonar em destaque](tronco-pulmonar-desktop.png)
 - [Ventrículos no modelo 3D](ventriculos-tablet.png)
 - [Resultados no navegador](browser-results.json)
+
+**Relevo em todas as cenas de atlas e correção (07/12/2026).** As outras 16
+cenas de Biologia que usam ilustração ganharam o mesmo relevo
+([método](../../../public/visual-assets/RELEVO.md)). A conferência dessa leva
+achou um defeito da PR #539: o uniforme `rotation` estava declarado no vértice
+e no fragmento com precisões diferentes. O programa WebGL não ligava, e o
+coração aparecia na lâmina plana de reserva, sem erro nenhum. As capturas
+anteriores não tinham como distinguir uma da outra. O fragmento passou a ter
+uniforme próprio, e `atlasRelief.test.ts` recusa uniforme repetido nos dois
+estágios. Capturas com o relevo ativo: [pulmões](relevo-pulmoes-atlas.jpg), [DNA](relevo-dna.jpg), [coração](relevo-coracao-ativo.jpg).

@@ -429,6 +429,12 @@ export function ImmersiveShell(props: {
   /** Nome do objeto nos botões de câmera: "Girar molécula", "Girar cena". */
   objeto: string;
   rotationAvailable?: boolean;
+  /**
+   * Giro só pelo arraste, sem o botão ↻. O relevo das ilustrações gira até
+   * ±0,3 rad a partir da frente; o botão soma 60° a cada toque, então o
+   * primeiro toque já batia no limite e os seguintes não faziam nada.
+   */
+  dragOnly?: boolean;
   /** O que a etapa atual mostra, quando difere do que está em `phases` (cenário alternativo). */
   reading?: { number: string; unit: string };
   readingInControls?: boolean;
@@ -460,7 +466,7 @@ export function ImmersiveShell(props: {
       <div className="cr-watermark" aria-hidden="true">{props.watermark}</div>
       {!props.readingInControls && <div className="cr-temp"><span className="cr-temp-number">{reading.number}</span><span className="cr-temp-caption">{reading.unit}</span></div>}
       <div className="cr-tools">
-        {props.rotationAvailable !== false && <button type="button" className="cr-tool" aria-label={`Girar ${props.objeto}`} onClick={() => { state.turn.current += 1; }}>↻</button>}
+        {props.rotationAvailable !== false && !props.dragOnly && <button type="button" className="cr-tool" aria-label={`Girar ${props.objeto}`} onClick={() => { state.turn.current += 1; }}>↻</button>}
         <button type="button" className="cr-tool" aria-label={`${zoomed ? 'Afastar' : 'Aproximar'} ${props.objeto}`} aria-pressed={zoomed} onClick={() => state.setZoomed(value => !value)}>{zoomed ? '−' : '＋'}</button>
       </div>
       <button type="button" ref={refs.hotspot} className="cr-label" aria-label={`Inspecionar ${label.toLowerCase()}`} aria-expanded={state.detail} onClick={() => { state.setDetail(true); state.setZoomed(true); }}>
