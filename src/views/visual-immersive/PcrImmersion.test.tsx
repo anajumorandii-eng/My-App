@@ -146,6 +146,6 @@ describe('registro de cenas imersivas', () => {
   // dele por uma molécula de DNA que não é o assunto.
   it('atende só os três capítulos que têm cena desenhada para eles', () => {
     expect(Object.keys(IMMERSIVE_SCENES)).toContain('summary-biologia-biotecnologia');
-    expect(immersiveSceneFor('summary-biologia-acidos-nucleicos')).toBeNull();
+    expect(immersiveSceneFor('summary-biologia-capitulo-sem-cena-imersiva')).toBeNull();
   });
 });

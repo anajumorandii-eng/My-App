@@ -244,3 +244,253 @@ export const embryologyBiology = anatomyChapter('embriologia', 'Embriologia anim
     paint: paintGastrula,
   },
 ], true);
+
+// Ácidos nucleicos — replicação semiconservativa do DNA e transcrição em RNAm
+const dnaUpperBranch: AtlasCurve = [[.52, .45], [.66, .34], [.80, .22], [.93, .11]];
+const dnaLowerBranch: AtlasCurve = [[.52, .56], [.65, .65], [.78, .77], [.91, .89]];
+const dnaParentFeed: AtlasCurve = [[.07, .51], [.20, .51], [.34, .51], [.46, .51]];
+
+function paintDnaReplication({ ctx, image, progress, still, dark }: AnatomyFrame) {
+  ctx.drawImage(image, 0, 0, 1, 1);
+  const pulse = .5 + .5 * Math.sin(progress * Math.PI * 2);
+  const daughterColor = dark ? blue : '#185c82';
+  const parentColor = dark ? amber : '#9b5a14';
+
+  atlasFlow(ctx, dnaParentFeed, progress, parentColor, still ? 1 : 2, still);
+  atlasFlow(ctx, dnaUpperBranch, (progress + .15) % 1, daughterColor, still ? 1 : 3, still);
+  atlasFlow(ctx, dnaLowerBranch, (progress + .35) % 1, daughterColor, still ? 1 : 3, still);
+
+  highlight(ctx, [.47, .50], amber, .075, .28 + .22 * pulse);
+  markFocusRing(ctx, image, [.47, .50], .052, dark ? salmon : '#972c22', still, pulse);
+}
+
+const rnaInsideBubble: AtlasCurve = [[.64, .34], [.55, .42], [.44, .44], [.36, .52]];
+const rnaEmergingTail: AtlasCurve = [[.36, .52], [.31, .73], [.22, .81], [.12, .91]];
+const dnaTemplateSlide: AtlasCurve = [[.88, .41], [.72, .41], [.56, .58], [.38, .55]];
+
+function paintRnaTranscription({ ctx, image, progress, still, dark }: AnatomyFrame) {
+  ctx.drawImage(image, 0, 0, 1, 1);
+  const pulse = .5 + .5 * Math.sin(progress * Math.PI * 2);
+  const mrnaColor = dark ? salmon : '#9a2e22';
+  const enzymeColor = dark ? blue : '#1d5d7a';
+
+  atlasFlow(ctx, dnaTemplateSlide, progress, enzymeColor, still ? 1 : 2, still);
+  atlasFlow(ctx, rnaInsideBubble, progress, mrnaColor, still ? 1 : 2, still);
+  atlasFlow(ctx, rnaEmergingTail, (progress + .45) % 1, mrnaColor, still ? 1 : 2, still);
+
+  highlight(ctx, [.52, .41], blue, .09, .20 + .16 * pulse);
+  markFocusRing(ctx, image, [.53, .41], .055, enzymeColor, still, pulse);
+}
+
+export const nucleicAcidsBiology = anatomyChapter('genetica', 'Ácidos nucleicos', 'Pareamento', 'a molécula em síntese', [
+  {
+    art: '/visual-assets/biology-atlas/dna-replication.webp',
+    rail: 'DNA',
+    title: ['Dupla fita', 'em cópia.'],
+    number: 'A–T · C–G',
+    unit: 'Replicação semiconservativa',
+    label: 'Forquilha de replicação',
+    action: 'Ver transcrição',
+    diagram: 'Dupla hélice de DNA abrindo-se em forquilha de replicação com síntese de duas fitas complementares novas.',
+    text: 'Na replicação semiconservativa, a dupla hélice se abre na forquilha e cada fita original serve de molde para uma nova fita complementar (A pareia com T; C pareia com G).',
+    detail: 'Ao final, cada molécula-filha conserva uma fita parental e ganha uma fita recém-sintetizada, preservando a sequência genética antes da divisão celular.',
+    anchor: [.47, .50],
+    paint: paintDnaReplication,
+    predict: {
+      question: 'Durante a transcrição do DNA em RNAm, qual base pareia com a adenina (A) do DNA molde?',
+      options: ['Uracila (U)', 'Timina (T)'],
+      right: 0,
+      why: 'O RNA substitui timina por uracila; assim, cada adenina da fita molde de DNA orienta a entrada de uma uracila no RNAm.',
+    },
+  },
+  {
+    art: '/visual-assets/biology-atlas/rna-transcription.webp',
+    rail: 'RNA',
+    title: ['Molde para', 'o RNAm.'],
+    number: 'A–U · C–G',
+    unit: 'Fita simples · uracila',
+    label: 'RNA polimerase',
+    action: 'Rever DNA',
+    diagram: 'RNA polimerase abrindo uma bolha de transcrição no DNA e sintetizando uma fita simples de RNA mensageiro.',
+    text: 'Na transcrição, a RNA polimerase abre um trecho local do DNA e monta uma fita simples de RNA mensageiro com ribose e uracila (U) no lugar de timina.',
+    detail: 'Apenas uma das fitas do DNA atua como molde naquele gene; ao sair da enzima, a dupla hélice se refaz e o RNAm segue para a tradução nos ribossomos.',
+    anchor: [.53, .41],
+    paint: paintRnaTranscription,
+  },
+], true);
+
+// Genética mendeliana (1ª Lei) — polinização cruzada P → F1 e segregação 3 : 1 na F2
+const pollenTransferArc: AtlasCurve = [[.38, .39], [.52, .18], [.67, .17], [.78, .28]];
+const fertilizationPath: AtlasCurve = [[.78, .31], [.74, .56], [.64, .75], [.52, .85]];
+
+function paintMendelCross({ ctx, image, progress, still, dark }: AnatomyFrame) {
+  ctx.drawImage(image, 0, 0, 1, 1);
+  const pulse = .5 + .5 * Math.sin(progress * Math.PI * 2);
+  const pollenColor = dark ? amber : '#9e5d10';
+  const seedColor = dark ? blue : '#26627c';
+
+  atlasFlow(ctx, pollenTransferArc, progress, pollenColor, still ? 1 : 3, still);
+  atlasFlow(ctx, fertilizationPath, (progress + .35) % 1, seedColor, still ? 1 : 2, still);
+
+  highlight(ctx, [.37, .40], amber, .065, .25 + .20 * pulse);
+  highlight(ctx, [.50, .86], amber, .09, .16 + .14 * pulse);
+  markFocusRing(ctx, image, [.78, .28], .048, pollenColor, still, pulse);
+}
+
+const dominantBlossoms: readonly AtlasPoint[] = [[.23, .23], [.77, .23], [.23, .73]];
+
+function paintMendelF2({ ctx, image, progress, still, dark }: AnatomyFrame) {
+  ctx.drawImage(image, 0, 0, 1, 1);
+  const pulse = .5 + .5 * Math.sin(progress * Math.PI * 2);
+  const domColor = dark ? '#d3b8f0' : '#5f2d82';
+  const recColor = dark ? amber : '#9d5a12';
+
+  dominantBlossoms.forEach((point, index) => {
+    const wave = .5 + .5 * Math.sin((progress + index * .22) * Math.PI * 2);
+    highlight(ctx, point, domColor, .13, .14 + .12 * wave);
+  });
+
+  // Destaque no fenótipo recessivo (1/4 aa) que reaparece na geração F2
+  highlight(ctx, [.77, .73], amber, .16, .20 + .18 * pulse);
+  markFocusRing(ctx, image, [.77, .73], .145, recColor, still, pulse);
+}
+
+export const mendelFirstLawBiology = anatomyChapter('genetica', 'Primeira Lei de Mendel', 'Proporção', 'o cruzamento de ervilhas', [
+  {
+    art: '/visual-assets/biology-atlas/mendel-cross.webp',
+    rail: 'Geração F1',
+    title: ['Segregação', 'na 1ª Lei.'],
+    number: '100% Aa',
+    unit: 'Uniformidade na geração F1',
+    label: 'Polinização cruzada',
+    action: 'Ver geração F2',
+    diagram: 'Prancha botânica da polinização cruzada entre ervilha púrpura e ervilha branca, originando vagem uniforme na geração F1.',
+    text: 'Ao cruzar linhagens puras contrastantes (AA × aa), cada genitor envia apenas um alelo no gameta. Toda a geração F1 nasce heterozigota (Aa) e exibe o fenótipo dominante.',
+    detail: 'O alelo recessivo não desaparece nem se mistura: ele permanece intacto no heterozigoto Aa e volta a se segregar na formação dos gametas da F1.',
+    anchor: [.78, .28],
+    paint: paintMendelCross,
+    predict: {
+      question: 'Na autofecundação da geração F1 (Aa × Aa) com dominância completa, qual proporção fenotípica surge na F2?',
+      options: ['3 dominantes : 1 recessivo', '1 dominante : 1 recessivo'],
+      right: 0,
+      why: 'A segregação dos alelos produz 1 AA : 2 Aa : 1 aa. Como AA e Aa manifestam o caráter dominante, a proporção fenotípica é 3 : 1.',
+    },
+  },
+  {
+    art: '/visual-assets/biology-atlas/mendel-f2.webp',
+    rail: 'Geração F2',
+    title: ['Proporção', 'na geração F2.'],
+    number: '3 : 1',
+    unit: '3 dominantes · 1 recessivo',
+    label: 'Fenótipo recessivo (aa)',
+    action: 'Rever geração F1',
+    diagram: 'Prancha botânica da geração F2 exibindo três flores púrpuras dominantes para uma flor branca recessiva.',
+    text: 'Na F2 (Aa × Aa), a segregação independente dos dois alelos nos gametas gera 1 AA : 2 Aa : 1 aa — o fenótipo recessivo (aa) reaparece em 1/4 da descendência.',
+    detail: 'Na dominância incompleta ou codominância, o heterozigoto Aa se distingue fenotipicamente, transformando a proporção visível em 1 : 2 : 1.',
+    anchor: [.77, .73],
+    paint: paintMendelF2,
+  },
+], true);
+
+// Ecologia — Ciclo do nitrogênio (fixação biológica, nitrificação na rizosfera e desnitrificação)
+const atmFixLeft: AtlasCurve = [[.22, .08], [.19, .36], [.28, .55], [.43, .65]];
+const atmFixRight: AtlasCurve = [[.78, .08], [.80, .38], [.70, .56], [.57, .65]];
+const xylemUptake: AtlasCurve = [[.49, .73], [.49, .58], [.50, .45], [.51, .26]];
+
+function paintNitrogenFixation({ ctx, image, progress, still, dark }: AnatomyFrame) {
+  ctx.drawImage(image, 0, 0, 1, 1);
+  const pulse = .5 + .5 * Math.sin(progress * Math.PI * 2);
+  const airColor = dark ? blue : '#185b7c';
+  const uptakeColor = dark ? amber : '#9e5d10';
+
+  atlasFlow(ctx, atmFixLeft, progress, airColor, still ? 1 : 3, still);
+  atlasFlow(ctx, atmFixRight, (progress + .3) % 1, airColor, still ? 1 : 3, still);
+  atlasFlow(ctx, xylemUptake, (progress + .5) % 1, uptakeColor, still ? 1 : 2, still);
+
+  highlight(ctx, [.48, .73], salmon, .09, .28 + .22 * pulse);
+  markFocusRing(ctx, image, [.48, .73], .062, dark ? salmon : '#9a2f22', still, pulse);
+}
+
+const noduleToXylem: AtlasCurve = [[.62, .54], [.47, .46], [.34, .54], [.22, .71]];
+const rhizosphereNitrification: AtlasCurve = [[.56, .87], [.75, .83], [.91, .69], [.94, .48]];
+
+function paintNitrogenNodule({ ctx, image, progress, still, dark }: AnatomyFrame) {
+  ctx.drawImage(image, 0, 0, 1, 1);
+  const pulse = .5 + .5 * Math.sin(progress * Math.PI * 2);
+  const fixColor = dark ? salmon : '#9b2e22';
+  const nitrifColor = dark ? amber : '#9b5c0c';
+
+  atlasFlow(ctx, noduleToXylem, progress, fixColor, still ? 1 : 3, still);
+  atlasFlow(ctx, rhizosphereNitrification, (progress + .25) % 1, nitrifColor, still ? 1 : 3, still);
+
+  highlight(ctx, [.65, .56], salmon, .12, .22 + .18 * pulse);
+  highlight(ctx, [.89, .62], amber, .085, .24 + .18 * pulse);
+  markFocusRing(ctx, image, [.89, .62], .058, nitrifColor, still, pulse);
+}
+
+const denitLeft: AtlasCurve = [[.26, .84], [.17, .64], [.14, .36], [.16, .10]];
+const denitRight: AtlasCurve = [[.74, .84], [.83, .64], [.86, .36], [.84, .10]];
+
+function paintNitrogenDenitrification({ ctx, image, progress, still, dark }: AnatomyFrame) {
+  ctx.drawImage(image, 0, 0, 1, 1);
+  const pulse = .5 + .5 * Math.sin(progress * Math.PI * 2);
+  const returnColor = dark ? blue : '#165a7e';
+  const soilColor = dark ? amber : '#965610';
+
+  atlasFlow(ctx, denitLeft, progress, returnColor, still ? 1 : 3, still);
+  atlasFlow(ctx, denitRight, (progress + .25) % 1, returnColor, still ? 1 : 3, still);
+
+  highlight(ctx, [.74, .82], soilColor, .085, .22 + .18 * pulse);
+  markFocusRing(ctx, image, [.74, .82], .062, returnColor, still, pulse);
+}
+
+export const nitrogenCycleBiology = anatomyChapter('ecologia', 'Ciclo do nitrogênio', 'Transformação', 'o ciclo do nitrogênio', [
+  {
+    art: '/visual-assets/biology-atlas/nitrogen-soil.webp',
+    rail: 'Fixação',
+    title: ['Fixação nos', 'nódulos.'],
+    number: 'N₂ → NH₃',
+    unit: 'Bactérias Rhizobium',
+    label: 'Nódulos de Rhizobium',
+    action: 'Ver nitrificação',
+    diagram: 'Leguminosa em corte de solo com raízes repletas de nódulos de Rhizobium fixando nitrogênio atmosférico.',
+    text: 'Plantas não assimilam o N₂ do ar diretamente. Bactérias fixadoras como Rhizobium, em mutualismo nos nódulos de leguminosas, convertem N₂ em amônia (NH₃), aproveitável no solo.',
+    detail: 'A rotação de culturas e a adubação verde com leguminosas repõem compostos nitrogenados no solo de forma natural, reduzindo a perda de fertilidade.',
+    anchor: [.48, .73],
+    paint: paintNitrogenFixation,
+    predict: {
+      question: 'Qual forma nitrogenada é absorvida com maior facilidade pelas raízes da maioria das plantas após a nitrificação?',
+      options: ['Nitrato (NO₃⁻)', 'Gás nitrogênio (N₂)'],
+      right: 0,
+      why: 'A nitrificação oxida amônio em nitrito (Nitrosomonas) e depois em nitrato (Nitrobacter), principal forma assimilada pelas plantas.',
+    },
+  },
+  {
+    art: '/visual-assets/biology-atlas/nitrogen-nodule.webp',
+    rail: 'Nitrificação',
+    title: ['Nitrificação', 'no solo.'],
+    number: 'NH₄⁺ → NO₃⁻',
+    unit: 'Nitrosomonas · Nitrobacter',
+    label: 'Rizosfera nitrificante',
+    action: 'Ver desnitrificação',
+    diagram: 'Corte ampliado de raiz com nódulo simbiótico conectado ao xilema e rizosfera com bactérias nitrificantes.',
+    text: 'No solo bem aerado, bactérias quimiossintetizantes realizam a nitrificação em duas etapas: nitrosação (amônio em nitrito, por Nitrosomonas) e nitratação (nitrito em nitrato, por Nitrobacter).',
+    detail: 'O nitrato (NO₃⁻) entra pelas raízes e sobe pelo xilema para a síntese de aminoácidos, proteínas e ácidos nucleicos que sustentam toda a cadeia alimentar.',
+    anchor: [.89, .62],
+    paint: paintNitrogenNodule,
+  },
+  {
+    art: '/visual-assets/biology-atlas/nitrogen-soil.webp',
+    rail: 'Desnitrificação',
+    title: ['Retorno à', 'atmosfera.'],
+    number: 'NO₃⁻ → N₂',
+    unit: 'Bactérias anaeróbias',
+    label: 'Desnitrificação',
+    action: 'Rever fixação',
+    diagram: 'Perfil de solo liberando gás nitrogênio de volta à atmosfera por desnitrificação em camadas pouco oxigenadas.',
+    text: 'Em solos encharcados ou pobres em O₂, bactérias desnitrificantes (como Pseudomonas) usam nitrato na respiração anaeróbia e devolvem N₂ à atmosfera, fechando o ciclo.',
+    detail: 'A aeração do solo (aragem e drenagem) reduz a desnitrificação excessiva e preserva o nitrato disponível para as plantas.',
+    anchor: [.74, .82],
+    paint: paintNitrogenDenitrification,
+  },
+], true);

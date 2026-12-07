@@ -171,6 +171,7 @@ export const TINTAS_ANATOMICAS = {
   genetica: noiteAnatomica('#1b1a2c', '#242238', '#312e4a', '#c4bfe3', '#c2bfd5'),
   embriologia: noiteAnatomica('#271b22', '#31222b', '#3f2c37', '#dcb6c8', '#cabac3'),
   biotecnologia: noiteAnatomica('#152028', '#1d2a34', '#273844', '#b3cddb', '#b8c7d1'),
+  ecologia: noiteAnatomica('#142329', '#1c2f36', '#263e47', '#b1cfd6', '#b7c8cd'),
 };
 export type SistemaAnatomico = keyof typeof TINTAS_ANATOMICAS;
 

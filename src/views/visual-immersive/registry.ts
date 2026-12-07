@@ -115,6 +115,9 @@ const anatomyScenes = {
 const biologyAtlasScenes = {
   'summary-biologia-divisao-celular': anatomyScene(() => import('./biologyAtlasChapters').then(m => m.cellDivisionBiology)),
   'summary-biologia-embriologia-animal': anatomyScene(() => import('./biologyAtlasChapters').then(m => m.embryologyBiology)),
+  'summary-biologia-acidos-nucleicos': anatomyScene(() => import('./biologyAtlasChapters').then(m => m.nucleicAcidsBiology)),
+  'summary-biologia-introducao-a-genetica': anatomyScene(() => import('./biologyAtlasChapters').then(m => m.mendelFirstLawBiology)),
+  'bio-ecologia-ciclo-nitrogenio': anatomyScene(() => import('./biologyAtlasChapters').then(m => m.nitrogenCycleBiology)),
 };
 
 export const hasAnatomyImmersion = (chapterId: string) => Object.hasOwn(anatomyScenes, chapterId);
