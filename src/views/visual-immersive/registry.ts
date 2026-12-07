@@ -118,6 +118,7 @@ const biologyAtlasScenes = {
   'summary-biologia-acidos-nucleicos': anatomyScene(() => import('./biologyAtlasChapters').then(m => m.nucleicAcidsBiology)),
   'summary-biologia-introducao-a-genetica': anatomyScene(() => import('./biologyAtlasChapters').then(m => m.mendelFirstLawBiology)),
   'bio-ecologia-ciclo-nitrogenio': anatomyScene(() => import('./biologyAtlasChapters').then(m => m.nitrogenCycleBiology)),
+  'summary-biologia-bioenergetica-fotossintese-e-quimiossintese': anatomyScene(() => import('./biologyAtlasChapters').then(m => m.photosynthesisBiology)),
 };
 
 export const hasAnatomyImmersion = (chapterId: string) => Object.hasOwn(anatomyScenes, chapterId);
@@ -142,9 +143,9 @@ export const IMMERSIVE_SCENES: Record<string, LazyExoticComponent<ComponentType<
   'summary-fisica-ondas-estacionarias-em-tubos': waveScene('tubo'),
   'summary-fisica-efeito-doppler-descricao-e-estudo-quantitativo': waveScene('doppler'),
   ...anatomyScenes,
-  ...biologyAtlasScenes,
   ...currentAffairsScenes,
   ...cellScenes,
+  ...biologyAtlasScenes,
   ...motionScenes,
   ...arithmeticScenes,
 };

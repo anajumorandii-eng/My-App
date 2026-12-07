@@ -494,3 +494,77 @@ export const nitrogenCycleBiology = anatomyChapter('ecologia', 'Ciclo do nitrog�
     paint: paintNitrogenDenitrification,
   },
 ], true);
+
+// Bioenergética — Fotossíntese (fase fotoquímica nos tilacoides e Ciclo de Calvin no estroma)
+const sunlightPath: AtlasCurve = [[.34, .27], [.40, .33], [.43, .41], [.45, .52]];
+const waterInputPath: AtlasCurve = [[.16, .83], [.24, .81], [.29, .75], [.39, .71]];
+const oxygenOutputPath: AtlasCurve = [[.68, .76], [.74, .80], [.80, .82], [.88, .84]];
+
+function paintPhotosynthesisLight({ ctx, image, progress, still, dark }: AnatomyFrame) {
+  ctx.drawImage(image, 0, 0, 1, 1);
+  const pulse = .5 + .5 * Math.sin(progress * Math.PI * 2);
+  const lightColor = dark ? amber : '#b8680a';
+  const waterColor = dark ? blue : '#165a8a';
+  const o2Color = dark ? salmon : '#a32820';
+
+  atlasFlow(ctx, sunlightPath, progress, lightColor, still ? 1 : 3, still);
+  atlasFlow(ctx, waterInputPath, (progress + .2) % 1, waterColor, still ? 1 : 3, still);
+  atlasFlow(ctx, oxygenOutputPath, (progress + .55) % 1, o2Color, still ? 1 : 3, still);
+
+  highlight(ctx, [.31, .24], amber, .10, .20 + .16 * pulse);
+  highlight(ctx, [.46, .56], amber, .09, .24 + .18 * pulse);
+  markFocusRing(ctx, image, [.46, .56], .068, lightColor, still, pulse);
+}
+
+const co2InputPath: AtlasCurve = [[.14, .53], [.20, .60], [.27, .62], [.37, .63]];
+const stromaToGlucose: AtlasCurve = [[.68, .66], [.74, .61], [.80, .57], [.88, .56]];
+
+function paintPhotosynthesisCalvin({ ctx, image, progress, still, dark }: AnatomyFrame) {
+  ctx.drawImage(image, 0, 0, 1, 1);
+  const pulse = .5 + .5 * Math.sin(progress * Math.PI * 2);
+  const co2Color = dark ? salmon : '#972c2a';
+  const sugarColor = dark ? '#b8e89e' : '#266939';
+
+  atlasFlow(ctx, co2InputPath, progress, co2Color, still ? 1 : 3, still);
+  atlasFlow(ctx, stromaToGlucose, (progress + .45) % 1, sugarColor, still ? 1 : 3, still);
+
+  highlight(ctx, [.46, .81], amber, .09, .22 + .18 * pulse);
+  markFocusRing(ctx, image, [.46, .81], .058, sugarColor, still, pulse);
+}
+
+export const photosynthesisBiology = anatomyChapter('bioenergetica', 'Fotossíntese e quimiossíntese', 'Etapa', 'o cloroplasto em corte', [
+  {
+    art: '/visual-assets/photosynthesis-atlas.webp',
+    rail: 'Fase clara',
+    title: ['Luz e fotólise', 'nos tilacoides.'],
+    number: 'H₂O → O₂',
+    unit: 'Tilacoides · ATP e NADPH',
+    label: 'Tilacoides · fase clara',
+    action: 'Ver Ciclo de Calvin',
+    diagram: 'Cloroplasto em corte recebendo luz solar e água nos tilacoides para gerar ATP, NADPH e liberar oxigênio.',
+    text: 'Na fase fotoquímica, a clorofila nos tilacoides capta a luz solar, promove a fotólise da água (liberando O₂) e produz ATP e NADPH que abastecem a etapa seguinte.',
+    detail: 'O O₂ liberado na fotossíntese vem exclusivamente da molécula de água (H₂O), e não do CO₂ — um ponto clássico em provas de Medicina.',
+    anchor: [.46, .56],
+    paint: paintPhotosynthesisLight,
+    predict: {
+      question: 'De qual reagente provém o gás oxigênio (O₂) liberado durante a fotossíntese?',
+      options: ['Da água (H₂O)', 'Do gás carbônico (CO₂)'],
+      right: 0,
+      why: 'Na fotólise da água (reação de Hill), nos tilacoides, a quebra da H₂O fornece elétrons para a clorofila e libera O₂.',
+    },
+  },
+  {
+    art: '/visual-assets/photosynthesis-atlas.webp',
+    rail: 'Ciclo de Calvin',
+    title: ['CO₂ fixado', 'no estroma.'],
+    number: 'CO₂ → Glicose',
+    unit: 'Estroma · fase química',
+    label: 'Estroma · Calvin',
+    action: 'Rever fase clara',
+    diagram: 'Estroma do cloroplasto fixando CO₂ com ATP e NADPH produzidos nos tilacoides para sintetizar compostos orgânicos.',
+    text: 'No estroma, o Ciclo de Calvin usa o ATP e o NADPH da fase clara para fixar CO₂ (via enzima Rubisco) e sintetizar glicose. Na quimiossíntese, bactérias fixam CO₂ usando energia de oxidações inorgânicas, sem luz.',
+    detail: 'Embora não exija luz diretamente, o Ciclo de Calvin para rapidamente no escuro porque depende do fornecimento contínuo de ATP e NADPH dos tilacoides.',
+    anchor: [.46, .81],
+    paint: paintPhotosynthesisCalvin,
+  },
+], true);

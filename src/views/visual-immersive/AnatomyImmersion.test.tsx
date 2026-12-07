@@ -7,6 +7,7 @@ import {
   mendelFirstLawBiology,
   nitrogenCycleBiology,
   nucleicAcidsBiology,
+  photosynthesisBiology,
 } from './biologyAtlasChapters';
 import {
   bloodSugarAnatomy,
@@ -162,5 +163,15 @@ describe('visuais de anatomia humana', () => {
     expect(screen.getByRole('button', { name: /Inspecionar rizosfera nitrificante/i })).toBeInTheDocument();
     fireEvent.click(screen.getByRole('button', { name: 'Ver desnitrificação' }));
     expect(screen.getByText('NO₃⁻ → N₂')).toBeInTheDocument();
+  });
+
+  it('separa fase clara nos tilacoides e Ciclo de Calvin no estroma em Fotossíntese', () => {
+    expect(immersiveSceneFor('summary-biologia-bioenergetica-fotossintese-e-quimiossintese')).not.toBeNull();
+    render(<AnatomyImmersion chapter={photosynthesisBiology} />);
+    expect(screen.getByText('H₂O → O₂')).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: /Inspecionar tilacoides/i })).toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: 'Ver Ciclo de Calvin' }));
+    expect(screen.getByText('CO₂ → Glicose')).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: /Inspecionar estroma/i })).toBeInTheDocument();
   });
 });
