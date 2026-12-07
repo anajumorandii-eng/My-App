@@ -1,5 +1,5 @@
 import { easeBetween, type CycleSample } from './cardiacCycle';
-import { paintAtlasFocus } from './atlasArtwork';
+import { atlasTurn, paintAtlasFocus, paintAtlasTurned } from './atlasArtwork';
 import type { Landmark } from './heartCutaway';
 
 type Point = readonly [number, number];
@@ -161,6 +161,7 @@ export function paintAtlasCutaway(
   selected: Landmark | undefined,
   beat: CycleSample,
   still: boolean,
+  yaw = 0,
 ) {
   const { x, y, width, height } = bounds;
   const aspect = image.naturalWidth / image.naturalHeight;
@@ -192,15 +193,17 @@ export function paintAtlasCutaway(
     surface.restore();
   };
 
-  if (focus > .01) {
-    paintAtlasFocus(ctx, { x: left, y: top, width: w, height: h }, focus, paint, target);
-  } else {
-    paint(ctx, 0, 0);
-  }
-  const [ax, ay] = warp(target, beat);
-  const [mx, my] = warp(mitral, beat);
+  const box = { x: left, y: top, width: w, height: h };
+  paintAtlasTurned(ctx, box, yaw, surface => {
+    if (focus > .01) paintAtlasFocus(surface, box, focus, paint, target);
+    else paint(surface, 0, 0);
+  });
+  // Etiqueta e área de toque da mitral acompanham a lâmina girada: sem isso,
+  // tocar na valva com o corte inclinado caía ao lado dela.
+  const turn = atlasTurn(yaw, box);
+  const mitralCenter = turn.point(warp(mitral, beat));
   return {
-    label: { x: left + ax * w, y: top + ay * h },
-    mitral: { x: left + mx * w, y: top + my * h, width: w * .13, height: h * .075 },
+    label: turn.point(warp(target, beat)),
+    mitral: { ...mitralCenter, width: w * .13 * Math.cos(yaw), height: h * .075 },
   };
 }
