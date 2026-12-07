@@ -326,7 +326,7 @@
 
 .crivo-immersion .cr-scene-controls .cr-step[aria-current=step] {
   border-color: var(--accent);
-  background: color-mix(in srgb, var(--accent) 12%, var(--panel));
+  background: color-mix(in srgb, var(--accent) 19%, var(--panel));
 }
 
 .crivo-immersion .cr-scene-actions {
@@ -361,7 +361,7 @@
 }
 
 .crivo-immersion[data-sistema][data-tema=noite] .cr-scene-controls .cr-step[aria-current=step] {
-  background: color-mix(in srgb, var(--accent) 8%, transparent);
+  background: color-mix(in srgb, var(--accent) 14%, transparent);
   border-color: color-mix(in srgb, var(--accent) 60%, transparent);
 }
 
@@ -383,6 +383,12 @@
 .crivo-immersion[data-sistema][data-tema=noite] .cr-tool {
   border-color: color-mix(in srgb, var(--ink) 14%, transparent);
   background: color-mix(in srgb, var(--panel) 58%, transparent);
+}
+
+.crivo-immersion[data-sistema][data-tema=noite] .cr-tool[aria-pressed=true] {
+  background: color-mix(in srgb, var(--accent) 24%, var(--panel));
+  border-color: color-mix(in srgb, var(--accent) 70%, transparent);
+  color: var(--ink);
 }
 
 .crivo-immersion[data-sistema][data-tema=noite] .cr-label {

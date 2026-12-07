@@ -112,7 +112,7 @@ export default function HeartImmersion() {
     if (active.model === 'chambers') setChamber(index);
     else setValve(index);
     state.setDetail(true);
-    state.setZoomed(active.model === 'valves' && valves[index].label === 'Mitral');
+    state.setZoomed(true);
   };
   const show = (next: 'cut' | 'volume') => {
     if (next === presentation) return;
