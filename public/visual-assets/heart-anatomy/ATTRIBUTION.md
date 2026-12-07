@@ -2,7 +2,7 @@
 
 A ilustração do coração (`heart-atlas-cutaway.webp`) é um recurso do Crivo e
 aparece em todas as etapas da cena. O mapa de profundidade que a transforma em
-relevo 3D, `heart-atlas-cutaway-depth.png`, foi calculado a partir dela.
+relevo 3D, `heart-atlas-cutaway-depth.webp`, foi calculado a partir dela.
 
 Modelo de estimativa de profundidade: Depth Anything V2 Small, licença
 Apache 2.0 — https://huggingface.co/depth-anything/Depth-Anything-V2-Small

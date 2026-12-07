@@ -1,15 +1,15 @@
 import { describe, expect, it } from 'vitest';
 import {
-  ATLAS_WARP, RELIEF_FIT, RELIEF_REST,
+  HEART_WARP, RELIEF_FIT, RELIEF_REST,
   projectRelief, reliefRotation, sampleDepth, unwarpPoint, warpPoint,
-} from './heartRelief';
+} from './atlasRelief';
 
 const systole = { ventricular: 1, atrial: 0 };
 const atrialKick = { ventricular: 0, atrial: 1 };
 
 describe('relevo do coração', () => {
   it('desfaz a deformação do batimento para achar a profundidade certa', () => {
-    for (const warp of [ATLAS_WARP]) {
+    for (const warp of [HEART_WARP]) {
       for (const beat of [systole, atrialKick, { ventricular: .4, atrial: .2 }]) {
         for (const point of [[.3, .2], [.7, .48], [.65, .9], [.51, .99]] as const) {
           const [x, y] = unwarpPoint(warpPoint(point, warp, beat), warp, beat);
@@ -48,5 +48,18 @@ describe('relevo do coração', () => {
     const map = new Float32Array([0, 1, 1, 0]);
     expect(sampleDepth(map, 2, 2, [.5, .5])).toBeCloseTo(.5, 6);
     expect(sampleDepth(map, 2, 2, [-1, 2])).toBe(1);
+  });
+});
+
+describe('shaders do relevo', () => {
+  // O WebGL do jsdom não existe, então o teste lê o código-fonte. O defeito
+  // que ele pega passou por lint, testes e capturas: `rotation` declarado nos
+  // dois estágios com precisões diferentes, o programa não ligava e a cena
+  // mostrava a lâmina plana de reserva sem erro nenhum.
+  it('não declaram o mesmo uniforme no vértice e no fragmento', async () => {
+    const { RELIEF_VERTEX_SHADER, RELIEF_FRAGMENT_SHADER } = await import('./atlasReliefRenderer');
+    const uniforms = (source: string) => new Set([...source.matchAll(/uniform\s+\w+\s+(\w+)/g)].map(match => match[1]));
+    const fragment = uniforms(RELIEF_FRAGMENT_SHADER);
+    expect([...uniforms(RELIEF_VERTEX_SHADER)].filter(name => fragment.has(name))).toEqual([]);
   });
 });

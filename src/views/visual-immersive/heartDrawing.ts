@@ -3,8 +3,8 @@ import { PLATE_PARTICLES, paintBackdrop, type ImmersiveFrame } from './immersive
 import type { HeartView, Landmark } from './heartCutaway';
 import type { CycleSample } from './cardiacCycle';
 import { paintAtlasCutaway } from './heartAtlasCutaway';
-import type { HeartRelief } from './heartReliefRenderer';
-import type { ReliefPose } from './heartRelief';
+import type { AtlasRelief } from './atlasReliefRenderer';
+import type { ReliefPose } from './atlasRelief';
 
 /**
  * Giro do coração em relevo: o arraste mais a deriva lenta da PCR. O arraste é
@@ -36,7 +36,7 @@ export function paintHeart(
   view: HeartView,
   shell: HTMLDivElement | null,
   hotspot: HTMLButtonElement | null,
-  relief: HeartRelief | null,
+  relief: AtlasRelief | null | undefined,
   atlas: HTMLImageElement | null,
   selected: Landmark | undefined,
   beat: CycleSample,
