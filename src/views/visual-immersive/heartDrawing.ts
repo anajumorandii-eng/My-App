@@ -23,7 +23,7 @@ export function paintHeart(
   const { ctx, width, rotation, tilt, zoom, still, elapsed, pal } = frame;
   if (atlas?.complete && atlas.naturalWidth && !volume && (view === 'chambers' || view === 'valves')) {
     const focus = Math.min(1, Math.max(0, (zoom - 1) * 4));
-    const diagram = measureProjectedDiagram(shell, width, 302 + focus * 106, 450 + focus * 126);
+    const diagram = measureProjectedDiagram(shell, width, 302 + focus * 148, 450 + focus * 178);
     const result = paintAtlasCutaway(ctx, atlas, diagram, focus, selected, beat, frame.still);
     connectProjectedLabel(ctx, pal, shell, hotspot, diagram, result.label, 12);
     return result.mitral;

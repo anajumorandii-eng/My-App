@@ -84,10 +84,11 @@ export function AnatomyImmersion({ chapter }: { chapter: AnatomyChapter }) {
       previousArt.current = { phase, progress, value };
 
       const focus = Math.min(1, Math.max(0, 4 * (frame.zoom - 1)));
-      const diagram = measureProjectedDiagram(shell, frame.width, 268 + focus * 88, 396 + focus * 108);
-      const paintArt = (item: AnatomyPhase, art: HTMLImageElement, at: number, input: number, opacity: number) => {
+      const diagram = measureProjectedDiagram(shell, frame.width, 268 + focus * 126, 396 + focus * 168);
+      const paintArt = (item: AnatomyPhase, art: HTMLImageElement, at: number, input: number, opacity: number, entryScale = 1) => {
         const ratio = art.naturalWidth / art.naturalHeight;
-        const width = Math.min(diagram.width - 20, (diagram.height - 28) * ratio);
+        const availableWidth = (diagram.width - 20) * (frame.mobile ? .84 + .16 * focus : 1);
+        const width = Math.min(availableWidth, (diagram.height - 28) * ratio) * entryScale;
         const height = width / ratio;
         const x = diagram.x + (diagram.width - width) / 2;
         const y = diagram.y + (diagram.height - height) / 2;
@@ -110,13 +111,13 @@ export function AnatomyImmersion({ chapter }: { chapter: AnatomyChapter }) {
       const outgoing = outgoingArt.current;
       const oldImage = outgoing && images.current.get(outgoing.phase.art);
       let opacity = 1;
-      if (!frame.still && age < .40 && outgoing && oldImage?.complete && oldImage.naturalWidth) {
-        opacity = age / .4;
+      if (!frame.still && age < .48 && outgoing && oldImage?.complete && oldImage.naturalWidth) {
+        opacity = 1 - (1 - age / .48) ** 2;
         paintArt(outgoing.phase, oldImage, outgoing.progress, outgoing.value, 1 - opacity);
       } else {
         outgoingArt.current = null;
       }
-      const anchor = paintArt(phase, image, progress, value, opacity);
+      const anchor = paintArt(phase, image, progress, value, opacity, .88 + .12 * opacity);
       position.current = anchor;
       connectProjectedLabel(frame.ctx, frame.pal, shell, hotspot.current, diagram, anchor, 12);
     },

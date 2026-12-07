@@ -1,4 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react';
+import { motion } from 'motion/react';
 import { useLiveReducedMotion } from '../../hooks/useLiveReducedMotion';
 import { positionImmersiveLabel, type OverlayBox } from './immersiveLayout';
 import { TINTAS, tintaDaCena, variaveisDaCasca, type MateriaDaCena, type SistemaAnatomico, type TemaDaCena, type Tinta } from './immersivePalette';
@@ -157,7 +158,7 @@ export function useImmersiveCanvas(options: {
     let width = 960, height = 720, frameId = 0, previousTime = 0, visible = true, naTela = true, needsResize = false;
     let elapsed = 0, rotation = inicio.rotation, rotationTarget = inicio.rotation, tilt = inicio.tilt, tiltTarget = inicio.tilt, zoom = 1;
     let dragging = false, lastX = 0, lastY = 0;
-    let lastPhase = live.current.state.phase, lastVariant = live.current.variant, lastPaused = false, lastZoomed = false, lastTurn = live.current.state.turn.current;
+    let lastPhase = live.current.state.phase, lastVariant = live.current.variant, lastPaused = false, lastTurn = live.current.state.turn.current;
 
     const resize = () => {
       const rect = shellEl.getBoundingClientRect(); width = rect.width; height = rect.height;
@@ -176,7 +177,6 @@ export function useImmersiveCanvas(options: {
       const { state: now, variant, autoSpin = 0, draw } = live.current;
       const delta = previousTime ? Math.min((timestamp - previousTime) / 1000, .05) : .016; previousTime = timestamp;
       const changed = now.phase !== lastPhase || variant !== lastVariant; lastPhase = now.phase; lastVariant = variant;
-      const zoomChanged = now.zoomed !== lastZoomed; lastZoomed = now.zoomed;
       if (now.paused && !lastPaused) { rotationTarget = rotation; tiltTarget = tilt; }
       lastPaused = now.paused;
       if (now.turn.current !== lastTurn) { rotationTarget += Math.PI / 3 * (now.turn.current - lastTurn); lastTurn = now.turn.current; }
@@ -187,7 +187,7 @@ export function useImmersiveCanvas(options: {
       const cameraEase = still ? 1 : Math.min(1, delta * 5);
       rotation += (rotationTarget - rotation) * cameraEase;
       tilt += (tiltTarget - tilt) * cameraEase;
-      zoom += ((now.zoomed ? 1.25 : 1) - zoom) * (now.reduced || (still && zoomChanged) ? 1 : ease);
+      zoom += ((now.zoomed ? 1.25 : 1) - zoom) * (still ? 1 : 1 - Math.exp(-delta * 8));
       draw({ ctx, width, height, mobile: width < 641, delta, elapsed, rotation, tilt, zoom, ease, still, changed, pal: tintaDaCena(now.materia, now.tema, now.sistema).canvas, tema: now.tema, dragging });
     };
     frameId = requestAnimationFrame(frame);
@@ -356,7 +356,10 @@ export function ImmersiveControls({ phases, state, emphasizeCurrentStep, childre
     <nav className="cr-rail" data-emphasize-current={emphasizeCurrentStep || undefined} aria-label="Etapas da experiência"
       style={{ gridTemplateColumns: `repeat(${phases.length}, minmax(0, 1fr))` }}>
       {phases.map((item, index) => <button key={item.rail} type="button" className="cr-step" aria-current={index === phase ? 'step' : undefined} onClick={() => goTo(index)}>
-        <span>{String(index + 1).padStart(2, '0')}</span>{item.rail}
+        <motion.span initial={false}
+          animate={{ scale: index === phase ? 1.12 : 1 }}
+          transition={{ duration: reduced || paused ? 0 : .22 }}
+        >{String(index + 1).padStart(2, '0')}</motion.span>{item.rail}
       </button>)}
     </nav>
     <div className="cr-scene-actions" role="group" aria-label="Aparência e movimento da cena">

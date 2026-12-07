@@ -170,7 +170,7 @@ export function paintAtlasCutaway(
   const centerX = x + width * .5;
   const centerY = y + height * .5;
   const alignedLeft = centerX - w * (.5 + (mitral[0] - .5) * focus);
-  const left = Math.max(x + margin, alignedLeft);
+  const left = Math.min(x + width - margin - w, Math.max(x + margin, alignedLeft));
   const top = centerY - h * .5;
   const paint = (surface: CanvasRenderingContext2D, offsetX: number, offsetY: number) => {
     surface.save();
