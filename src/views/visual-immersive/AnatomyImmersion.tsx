@@ -2,6 +2,7 @@ import { useEffect, useId, useRef, useState } from 'react';
 import { connectProjectedLabel, measureProjectedDiagram } from './immersiveLayout';
 import { paintBackdrop, ImmersiveShell, useImmersiveCanvas, useImmersiveState, type ImmersivePhase } from './immersiveStage';
 import { paintAtlasFocus, type AtlasPoint } from './atlasArtwork';
+import type { SistemaAnatomico } from './immersivePalette';
 import './AnatomyImmersion.css';
 
 export interface AnatomyFrame {
@@ -33,6 +34,7 @@ export type AnatomyPhase = ImmersivePhase & {
 };
 
 export interface AnatomyChapter {
+  system: SistemaAnatomico;
   title: string;
   indicator: string;
   object: string;
@@ -41,7 +43,7 @@ export interface AnatomyChapter {
 }
 
 export function AnatomyImmersion({ chapter }: { chapter: AnatomyChapter }) {
-  const state = useImmersiveState(chapter.phases);
+  const state = useImmersiveState(chapter.phases, undefined, 'biologia', chapter.system);
   const phase = chapter.phases[state.phase];
   const [changedValue, setChangedValue] = useState<number>();
   const value = changedValue ?? phase.control?.initial ?? 0;
@@ -159,11 +161,9 @@ export function AnatomyImmersion({ chapter }: { chapter: AnatomyChapter }) {
     objeto={phase.object ?? chapter.object}
     emphasizeCurrentStep={chapter.emphasizeCurrentStep}
     rotationAvailable={false}
-    motionInReadout
     readingInControls={Boolean(phase.control)}
     footNote="Movimento em escala didática"
-  >
-    {phase.control && reading && <div className="cr-atlas-control">
+    controls={phase.control && reading && <div className="cr-atlas-control">
       <label htmlFor={labelId}>{phase.control.label} <span aria-hidden="true">{phase.control.display(value)}</span></label>
       <input id={labelId} type="range" min={phase.control.min} max={phase.control.max}
         step={phase.control.step} value={value} onChange={event => setChangedValue(Number(event.target.value))}
@@ -172,6 +172,7 @@ export function AnatomyImmersion({ chapter }: { chapter: AnatomyChapter }) {
         <strong>{reading.number}</strong> {reading.unit}
       </output>
     </div>}
+  >
     {state.detail && <button type="button" className="cr-choice" onClick={() => {
       state.setDetail(false);
       state.setZoomed(false);

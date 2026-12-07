@@ -1,7 +1,7 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { useLiveReducedMotion } from '../../hooks/useLiveReducedMotion';
 import { positionImmersiveLabel, type OverlayBox } from './immersiveLayout';
-import { TINTAS, tintaDaCena, variaveisDaCasca, type MateriaDaCena, type TemaDaCena, type Tinta } from './immersivePalette';
+import { TINTAS, tintaDaCena, variaveisDaCasca, type MateriaDaCena, type SistemaAnatomico, type TemaDaCena, type Tinta } from './immersivePalette';
 import './PcrImmersion.css';
 
 /**
@@ -67,7 +67,7 @@ function useAppEscuro(): boolean {
  * Estado que a casca mostra e o laço lê: etapa, previsão, detalhe, aproximação,
  * pausa, movimento reduzido e tinta. As regras são as que a PCR fixou.
  */
-export function useImmersiveState(phases: readonly ImmersivePhase[], temaInicial?: TemaDaCena, materia: MateriaDaCena = 'biologia') {
+export function useImmersiveState(phases: readonly ImmersivePhase[], temaInicial?: TemaDaCena, materia: MateriaDaCena = 'biologia', sistema?: SistemaAnatomico) {
   const [phase, setPhase] = useState(0);
   const [zoomed, setZoomed] = useState(false);
   const [detail, setDetail] = useState(false);
@@ -91,7 +91,7 @@ export function useImmersiveState(phases: readonly ImmersivePhase[], temaInicial
     setPrevisao({ acertou: escolha === pergunta.right, porque: pergunta.why });
   };
   return {
-    phase, goTo, prever, previsao, detail, setDetail, zoomed, setZoomed, paused, setPaused, reduced, tema, materia,
+    phase, goTo, prever, previsao, detail, setDetail, zoomed, setZoomed, paused, setPaused, reduced, tema, materia, sistema,
     alternarTinta: () => setEscolhida(tema === 'noite' ? 'caderno' : 'noite'),
     turn,
   };
@@ -188,7 +188,7 @@ export function useImmersiveCanvas(options: {
       rotation += (rotationTarget - rotation) * cameraEase;
       tilt += (tiltTarget - tilt) * cameraEase;
       zoom += ((now.zoomed ? 1.25 : 1) - zoom) * (now.reduced || (still && zoomChanged) ? 1 : ease);
-      draw({ ctx, width, height, mobile: width < 641, delta, elapsed, rotation, tilt, zoom, ease, still, changed, pal: tintaDaCena(now.materia, now.tema).canvas, tema: now.tema, dragging });
+      draw({ ctx, width, height, mobile: width < 641, delta, elapsed, rotation, tilt, zoom, ease, still, changed, pal: tintaDaCena(now.materia, now.tema, now.sistema).canvas, tema: now.tema, dragging });
     };
     frameId = requestAnimationFrame(frame);
 
@@ -335,6 +335,32 @@ export function placeHotspot(frame: ImmersiveFrame, anchor: { x: number; y: numb
  * A casca: tudo o que fica por cima do canvas. A cena entrega as etapas e o
  * que varia com o cenário (leitura, etiqueta, texto); o resto é igual em todas.
  */
+export function ImmersiveControls({ phases, state, emphasizeCurrentStep, children }: {
+  phases: readonly Pick<ImmersivePhase, 'rail'>[];
+  state: Pick<ImmersiveState, 'phase' | 'goTo' | 'paused' | 'setPaused' | 'reduced' | 'tema' | 'alternarTinta'>;
+  emphasizeCurrentStep?: boolean;
+  children?: React.ReactNode;
+}) {
+  const { phase, goTo, paused, reduced, tema, alternarTinta, setPaused } = state;
+  return <div className="cr-scene-controls">
+    <nav className="cr-rail" data-emphasize-current={emphasizeCurrentStep || undefined} aria-label="Etapas da experiência"
+      style={{ gridTemplateColumns: `repeat(${phases.length}, minmax(0, 1fr))` }}>
+      {phases.map((item, index) => <button key={item.rail} type="button" className="cr-step" aria-current={index === phase ? 'step' : undefined} onClick={() => goTo(index)}>
+        <span>{String(index + 1).padStart(2, '0')}</span>{item.rail}
+      </button>)}
+    </nav>
+    <div className="cr-scene-actions" role="group" aria-label="Aparência e movimento da cena">
+      <button type="button" className="cr-motion cr-tema" aria-pressed={tema === 'noite'} onClick={alternarTinta}>
+        <span aria-hidden="true">◐</span> {tema === 'noite' ? 'Ver em caderno' : 'Ver em noite'}
+      </button>
+      <button type="button" className="cr-motion" disabled={reduced} aria-pressed={paused || reduced} onClick={() => setPaused(value => !value)}>
+        <span aria-hidden="true">{paused || reduced ? '▷' : 'Ⅱ'}</span> {reduced ? 'Movimento reduzido' : paused ? 'Retomar movimento' : 'Pausar movimento'}
+      </button>
+    </div>
+    {children}
+  </div>;
+}
+
 export function ImmersiveShell(props: {
   state: ImmersiveState;
   phases: readonly ImmersivePhase[];
@@ -348,7 +374,6 @@ export function ImmersiveShell(props: {
   /** Nome do objeto nos botões de câmera: "Girar molécula", "Girar cena". */
   objeto: string;
   rotationAvailable?: boolean;
-  motionInReadout?: boolean;
   /** O que a etapa atual mostra, quando difere do que está em `phases` (cenário alternativo). */
   reading?: { number: string; unit: string };
   readingInControls?: boolean;
@@ -357,6 +382,7 @@ export function ImmersiveShell(props: {
   text?: string;
   detailText?: string;
   hotspotHint?: string;
+  controls?: React.ReactNode;
   /** Controles próprios da cena, abaixo do texto (ex.: os dois cenários da última etapa). */
   children?: React.ReactNode;
   footNote?: string;
@@ -365,11 +391,10 @@ export function ImmersiveShell(props: {
   const data = phases[state.phase];
   const label = props.label ?? data.label;
   const reading = props.reading ?? { number: data.number, unit: data.unit };
-  const { paused, reduced, tema, zoomed, previsao } = state;
-  const motionControl = <button type="button" className="cr-motion" disabled={reduced} aria-pressed={paused || reduced} onClick={() => state.setPaused(value => !value)}>
-            <span aria-hidden="true">{paused || reduced ? '▷' : 'Ⅱ'}</span> {reduced ? 'Movimento reduzido' : paused ? 'Retomar movimento' : 'Pausar movimento'}
-          </button>;
-  return <section className="crivo-immersion" data-tema={tema} data-materia={state.materia} style={variaveisDaCasca(state.materia, tema) as React.CSSProperties} aria-label={props.sectionLabel}>
+  const { tema, materia, sistema, zoomed, previsao } = state;
+  return <section className="crivo-immersion" data-tema={tema} data-materia={materia} data-sistema={sistema}
+    style={variaveisDaCasca(materia, tema, sistema) as React.CSSProperties} aria-label={props.sectionLabel}>
+    <ImmersiveControls state={state} phases={phases} emphasizeCurrentStep={props.emphasizeCurrentStep}>{props.controls}</ImmersiveControls>
     <div className="cr-shell" ref={refs.shell}>
       <canvas ref={refs.canvas} className="cr-canvas" role="img" aria-label={props.canvasLabel} {...props.canvasPointer} />
       <div className="cr-indicator"><span className="cr-dot" /><span>{props.indicator}</span></div>
@@ -380,7 +405,7 @@ export function ImmersiveShell(props: {
       <div className="cr-watermark" aria-hidden="true">{props.watermark}</div>
       {!props.readingInControls && <div className="cr-temp"><span className="cr-temp-number">{reading.number}</span><span className="cr-temp-caption">{reading.unit}</span></div>}
       <div className="cr-tools">
-        <button type="button" className="cr-tool" disabled={props.rotationAvailable === false} aria-label={`Girar ${props.objeto}`} onClick={() => { state.turn.current += 1; }}>↻</button>
+        {props.rotationAvailable !== false && <button type="button" className="cr-tool" aria-label={`Girar ${props.objeto}`} onClick={() => { state.turn.current += 1; }}>↻</button>}
         <button type="button" className="cr-tool" aria-label={`${zoomed ? 'Afastar' : 'Aproximar'} ${props.objeto}`} aria-pressed={zoomed} onClick={() => state.setZoomed(value => !value)}>{zoomed ? '−' : '＋'}</button>
       </div>
       <button type="button" ref={refs.hotspot} className="cr-label" aria-label={`Inspecionar ${label.toLowerCase()}`} aria-expanded={state.detail} onClick={() => { state.setDetail(true); state.setZoomed(true); }}>
@@ -397,7 +422,6 @@ export function ImmersiveShell(props: {
             </p>}
             <p className="cr-description" aria-live="polite">{props.text ?? data.text}</p>
             {state.detail && <p className="cr-detail">{props.detailText ?? data.detail}</p>}
-            {props.motionInReadout && motionControl}
             {props.children}
           </div>
           {data.predict && <div className="cr-predict" role="group" aria-label="Antes de avançar, preveja">
@@ -408,16 +432,7 @@ export function ImmersiveShell(props: {
             <button type="button" className="cr-next" onClick={() => state.goTo((state.phase + 1) % phases.length)}><span>{data.action}</span><span aria-hidden="true">→</span></button>
           </div>
         </div>
-        <nav className="cr-rail" data-emphasize-current={props.emphasizeCurrentStep || undefined} aria-label="Etapas da experiência" style={{ gridTemplateColumns: `repeat(${phases.length}, minmax(0, 1fr))` }}>
-          {phases.map((item, index) => <button key={item.rail} type="button" className="cr-step" aria-current={index === state.phase ? 'step' : undefined} onClick={() => state.goTo(index)}>
-            <span>{String(index + 1).padStart(2, '0')}</span>{item.rail}
-          </button>)}
-        </nav>
         <div className="cr-foot">
-          {!props.motionInReadout && motionControl}
-          <button type="button" className="cr-motion cr-tema" aria-pressed={tema === 'noite'} onClick={state.alternarTinta}>
-            <span aria-hidden="true">◐</span> {tema === 'noite' ? 'Ver em caderno' : 'Ver em noite'}
-          </button>
           <span className="cr-foot-text">{props.footNote ?? 'Geometria e tempo simplificados'}</span>
         </div>
       </div>

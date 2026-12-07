@@ -2,7 +2,7 @@ import React, { useEffect, useRef, useState } from 'react';
 import { useLiveReducedMotion } from '../../hooks/useLiveReducedMotion';
 import { advanceSynthesis, newBaseOpacity } from './pcrAnimation';
 import { positionImmersiveLabel } from './immersiveLayout';
-import './PcrImmersion.css';
+import { ImmersiveControls } from './immersiveStage';
 
 /**
  * Cena imersiva da PCR: a molécula ocupa o palco inteiro e as cinco etapas da
@@ -335,6 +335,10 @@ export default function PcrImmersion({ onPractice, temaInicial }: { onPractice?:
   const label = semPrimers ? 'Fita molde' : fitaPronta ? 'Nova fita' : data.label;
   const detailText = semPrimers ? DETALHE_SEM_PRIMERS : fitaPronta ? DETALHE_FITA_PRONTA : data.detail;
   return <section className="crivo-immersion" data-tema={tema} aria-label="Cena imersiva: reação em cadeia da polimerase">
+    <ImmersiveControls phases={PCR_PHASES} state={{
+      phase, goTo, paused, setPaused, reduced, tema,
+      alternarTinta: () => setEscolhida(tema === 'noite' ? 'caderno' : 'noite'),
+    }} />
     <div className="cr-shell" ref={shell}>
       <canvas ref={canvas} className="cr-canvas" role="img" aria-label="Modelo tridimensional esquemático do DNA. As etapas mostram a separação das fitas, a ligação dos primers e a síntese de novas fitas." />
       <div className="cr-indicator"><span className="cr-dot" /><span>Exploração molecular</span></div>
@@ -377,18 +381,7 @@ export default function PcrImmersion({ onPractice, temaInicial }: { onPractice?:
             <button type="button" className="cr-next" onClick={() => goTo((phase + 1) % PCR_PHASES.length)}><span>{data.action}</span><span aria-hidden="true">→</span></button>
           </div>
         </div>
-        <nav className="cr-rail" aria-label="Etapas da experiência">
-          {PCR_PHASES.map((item, index) => <button key={item.rail} type="button" className="cr-step" aria-current={index === phase ? 'step' : undefined} onClick={() => goTo(index)}>
-            <span>{String(index + 1).padStart(2, '0')}</span>{item.rail}
-          </button>)}
-        </nav>
         <div className="cr-foot">
-          <button type="button" className="cr-motion" disabled={reduced} aria-pressed={paused || reduced} onClick={() => setPaused(value => !value)}>
-            <span aria-hidden="true">{paused || reduced ? '▷' : 'Ⅱ'}</span> {reduced ? 'Movimento reduzido' : paused ? 'Retomar movimento' : 'Pausar movimento'}
-          </button>
-          <button type="button" className="cr-motion cr-tema" aria-pressed={tema === 'noite'} onClick={() => setEscolhida(tema === 'noite' ? 'caderno' : 'noite')}>
-            <span aria-hidden="true">◐</span> {tema === 'noite' ? 'Ver em caderno' : 'Ver em noite'}
-          </button>
           <span className="cr-foot-text">Geometria e tempo simplificados</span>
         </div>
       </div>

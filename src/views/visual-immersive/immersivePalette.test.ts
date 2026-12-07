@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { TINTAS, type MateriaDaCena, type TemaDaCena } from './immersivePalette';
+import { TINTAS, TINTAS_ANATOMICAS, tintaDaCena, type MateriaDaCena, type SistemaAnatomico, type TemaDaCena } from './immersivePalette';
 
 const luminance = (hex: string) => [1, 3, 5]
   .map(i => parseInt(hex.slice(i, i + 2), 16) / 255)
@@ -45,5 +45,19 @@ describe('tinta das cenas imersivas', () => {
       const distancia = Math.min(Math.abs(tons[i] - tons[j]), 360 - Math.abs(tons[i] - tons[j]));
       expect(distancia, `${materias[i]} × ${materias[j]}`).toBeGreaterThanOrEqual(12);
     }
+  });
+
+  it.each(Object.keys(TINTAS_ANATOMICAS) as SistemaAnatomico[])('%s mantém contraste e sincroniza o palco com o fundo da cena', (system) => {
+    const { casca, canvas } = tintaDaCena('biologia', 'noite', system);
+    expect(canvas.fundo).toBe(casca.bg);
+    expect(canvas.acento).toBe(casca.accent);
+    expect(contrast(casca.bg, canvas.brilho[0])).toBeLessThan(1.5);
+    expect(contrast(casca.onAccent, casca.accent)).toBeGreaterThanOrEqual(4.5);
+    for (const surface of [casca.bg, casca.panel, canvas.brilho[0]]) {
+      for (const text of [casca.ink, casca.dim, casca.accent]) {
+        expect(contrast(text, surface)).toBeGreaterThanOrEqual(4.5);
+      }
+    }
+    expect(tintaDaCena('biologia', 'caderno', system)).toBe(TINTAS.biologia.caderno);
   });
 });

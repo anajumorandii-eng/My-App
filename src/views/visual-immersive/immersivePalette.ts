@@ -139,11 +139,40 @@ export const TINTAS: Record<MateriaDaCena, Record<TemaDaCena, { canvas: Tinta; c
   },
 };
 
-export const tintaDaCena = (materia: MateriaDaCena, tema: TemaDaCena) => TINTAS[materia][tema];
+function noiteAnatomica(bg: string, panel: string, halo: string, accent: string, dim: string) {
+  const ink = '#ede9e7';
+  const canvas: Tinta = {
+    ...TINTAS.biologia.noite.canvas,
+    fundo: bg, brilho: [halo, panel, bg], luz: `${accent}08`, anel: `${accent}0c`,
+    poeira: dim, poeiraGrande: accent, esfera: [ink, halo, bg], reflexo: ink, fio: `${ink}33`,
+    texto: ink, guia: `${dim}80`, ponto: ink, acento: accent, motivoCor: accent,
+  };
+  const casca: TintaDaCasca = { bg, panel, ink, dim, accent, onAccent: bg };
+  return { canvas, casca };
+}
+
+// O fundo acompanha o sistema estudado. As cores de fluxo e das estruturas
+// continuam sendo definidas pelos desenhos, onde têm significado fisiológico.
+export const TINTAS_ANATOMICAS = {
+  respiratorio: noiteAnatomica('#111e2d', '#182737', '#23364a', '#b1c9dc', '#b8c4cf'),
+  circulatorio: noiteAnatomica('#26171e', '#2e1d26', '#3d2731', '#d9adb4', '#cdb7bc'),
+  digestorio: noiteAnatomica('#261d18', '#30251e', '#3d2e23', '#d9b99f', '#cdc0b5'),
+  urinario: noiteAnatomica('#211b28', '#2a2231', '#362b40', '#cab5d7', '#c7bdcd'),
+  locomotor: noiteAnatomica('#231e19', '#2b2620', '#383027', '#d4c0a5', '#c9beb2'),
+  nervoso: noiteAnatomica('#1b192b', '#242036', '#302945', '#c1b9de', '#c2bed3'),
+  endocrino: noiteAnatomica('#272116', '#30291b', '#3d3322', '#d8c398', '#c9bfa9'),
+  reprodutor: noiteAnatomica('#2a1c25', '#35232f', '#432d3c', '#d8b2c6', '#cbb9c4'),
+  linfatico: noiteAnatomica('#172724', '#1e302d', '#29403a', '#afccc3', '#b8cbc6'),
+  sensorial: noiteAnatomica('#191e2c', '#202839', '#2a354a', '#b8c6df', '#bec7d5'),
+};
+export type SistemaAnatomico = keyof typeof TINTAS_ANATOMICAS;
+
+export const tintaDaCena = (materia: MateriaDaCena, tema: TemaDaCena, sistema?: SistemaAnatomico) =>
+  tema === 'noite' && sistema ? TINTAS_ANATOMICAS[sistema] : TINTAS[materia][tema];
 
 /** Estilo inline com as variáveis que `PcrImmersion.css` lê. */
-export function variaveisDaCasca(materia: MateriaDaCena, tema: TemaDaCena): Record<string, string> {
-  const casca = TINTAS[materia][tema].casca;
+export function variaveisDaCasca(materia: MateriaDaCena, tema: TemaDaCena, sistema?: SistemaAnatomico): Record<string, string> {
+  const { casca } = tintaDaCena(materia, tema, sistema);
   return {
     '--bg': casca.bg, '--panel': casca.panel, '--ink': casca.ink, '--dim': casca.dim,
     '--accent': casca.accent, '--on-accent': casca.onAccent,

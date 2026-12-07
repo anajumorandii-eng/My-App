@@ -72,7 +72,7 @@ const chapter = diagramChapter<HeartView>('Coração e vasos sanguíneos', [
 });
 
 export default function HeartImmersion() {
-  const state = useImmersiveState(chapter.phases);
+  const state = useImmersiveState(chapter.phases, undefined, 'biologia', 'circulatorio');
   const [alternate, setAlternate] = useState(false);
   const [presentation, setPresentation] = useState<'cut' | 'volume'>('cut');
   const [chamber, setChamber] = useState<number>();
@@ -229,7 +229,6 @@ export default function HeartImmersion() {
         : active.detail)}
       rotationAvailable={showVolume}
       emphasizeCurrentStep
-      motionInReadout={showCycle}
       footNote="Azul indica menos O₂ · Vermelho indica mais O₂"
     >
       {presentation === 'volume' && availability !== 'model' && <p className="cr-detail" role="status">

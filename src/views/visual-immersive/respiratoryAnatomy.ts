@@ -57,7 +57,7 @@ function exchange({ ctx, image, progress, still, dark, value }: AnatomyFrame, co
   }
 }
 
-export const respiratoryAnatomy = anatomyChapter('Fisiologia da Respiração', 'Sistema respiratório', 'pulmões', [
+export const respiratoryAnatomy = anatomyChapter('respiratorio', 'Fisiologia da Respiração', 'Sistema respiratório', 'pulmões', [
   {
     art: 'lungs', rail: 'Ventilação', title: ['Os pulmões', 'em movimento.'],
     text: 'Na inspiração, o diafragma contrai e desce. O tórax ganha volume, a pressão dentro dos pulmões cai e o ar entra.',

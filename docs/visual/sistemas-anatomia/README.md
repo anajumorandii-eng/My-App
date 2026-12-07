@@ -45,6 +45,9 @@ externo, confira a licença e os créditos do arquivo específico no atlas de or
 
 ## Conferência
 
+Os [controles de cena e o tema escuro por sistema](controles-e-temas/README.md)
+têm registro de interação e capturas da interface.
+
 As 28 etapas foram abertas no Chromium, nas rotas reais da aba Visual. Na respiração, as verificações incluíram pausa e retomada do relógio, aproximação pelo botão, navegação pelo teclado, movimento reduzido, os extremos do controle de PO₂, troca para Esquema e os temas claro e escuro. Foram conferidos desktop, tablet e celulares de 360 e 390 px.
 
 - [Vídeo de ventilação e hematose](respiracao.mp4)

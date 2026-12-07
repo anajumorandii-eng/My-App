@@ -1,6 +1,9 @@
 .crivo-immersion .cr-atlas-control {
-  max-width: 300px;
-  margin-block: 12px;
+  grid-column: 1 / -1;
+  max-width: 440px;
+  width: 100%;
+  padding-block: 8px 4px;
+  border-top: 1px solid var(--line);
 }
 
 .crivo-immersion .cr-atlas-control label {
@@ -13,7 +16,9 @@
 }
 
 .crivo-immersion .cr-atlas-control input {
+  display: block;
   width: 100%;
+  margin: 0;
   min-height: 44px;
   accent-color: var(--accent);
   pointer-events: auto;

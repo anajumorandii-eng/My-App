@@ -167,7 +167,7 @@ function paintSenses({ ctx, image, progress, still, dark }: AnatomyFrame, hearin
   ctx.restore();
 }
 
-export const movementAnatomy = anatomyChapter('Fisiologia da Sustentação e da Locomoção', 'Sistema locomotor', 'cotovelo', [
+export const movementAnatomy = anatomyChapter('locomotor', 'Fisiologia da Sustentação e da Locomoção', 'Sistema locomotor', 'cotovelo', [
   {
     art: 'elbow', rail: 'Flexão', action: 'Comparar com a extensão', title: ['A articulação', 'se dobra.'],
     text: 'Para flexionar o cotovelo, músculos como o bíceps e o braquial se contraem. Seus tendões puxam os ossos do antebraço.',
@@ -186,7 +186,7 @@ export const movementAnatomy = anatomyChapter('Fisiologia da Sustentação e da 
   },
 ], true);
 
-export const neuralAnatomy = anatomyChapter('Fisiologia da Coordenação Nervosa I', 'Sistema nervoso', 'neurônio', [
+export const neuralAnatomy = anatomyChapter('nervoso', 'Fisiologia da Coordenação Nervosa I', 'Sistema nervoso', 'neurônio', [
   {
     art: 'neuron', rail: 'Condução', action: 'Ver as terminações', title: ['Condução', 'no axônio.'],
     text: 'Depois de atingir o limiar, o potencial de ação se propaga. Nos axônios mielinizados, ele é regenerado nos nós entre as bainhas de mielina, marcados pelos pontos azuis.',
@@ -205,7 +205,7 @@ export const neuralAnatomy = anatomyChapter('Fisiologia da Coordenação Nervosa
   },
 ], true);
 
-export const reflexAnatomy = anatomyChapter('Coordenação Nervosa II', 'Sistema nervoso', 'medula espinal', [
+export const reflexAnatomy = anatomyChapter('nervoso', 'Coordenação Nervosa II', 'Sistema nervoso', 'medula espinal', [
   {
     art: 'reflex', rail: 'Entrada', action: 'Ver a resposta motora', title: ['O estímulo', 'chega à medula.'],
     text: 'Num arco reflexo espinal, um neurônio sensitivo leva a informação em direção à medula pela raiz dorsal.',
@@ -224,7 +224,7 @@ export const reflexAnatomy = anatomyChapter('Coordenação Nervosa II', 'Sistema
   },
 ], true);
 
-export const endocrineAxisAnatomy = anatomyChapter('Coordenação Endócrina I', 'Sistema endócrino', 'encéfalo', [
+export const endocrineAxisAnatomy = anatomyChapter('endocrino', 'Coordenação Endócrina I', 'Sistema endócrino', 'encéfalo', [
   {
     art: 'brain', rail: 'Comando', title: ['Do hipotálamo', 'à hipófise.'],
     text: 'O hipotálamo libera sinais que regulam a hipófise anterior. Hormônios hipofisários podem seguir pelo sangue até uma glândula-alvo.',
@@ -243,7 +243,7 @@ export const endocrineAxisAnatomy = anatomyChapter('Coordenação Endócrina I',
   },
 ]);
 
-export const bloodSugarAnatomy = anatomyChapter('Coordenação Endócrina II', 'Sistema endócrino', 'pâncreas', [
+export const bloodSugarAnatomy = anatomyChapter('endocrino', 'Coordenação Endócrina II', 'Sistema endócrino', 'pâncreas', [
   {
     art: 'pancreas', rail: 'Refeição', title: ['A glicemia', 'subiu.'],
     text: 'Depois de uma refeição, a glicemia sobe. As células beta das ilhotas pancreáticas liberam insulina no sangue.',
@@ -262,7 +262,7 @@ export const bloodSugarAnatomy = anatomyChapter('Coordenação Endócrina II', '
   },
 ]);
 
-export const reproductionAnatomy = anatomyChapter('Reprodução Humana e Métodos Contraceptivos', 'Sistema reprodutor', 'útero', [
+export const reproductionAnatomy = anatomyChapter('reprodutor', 'Reprodução Humana e Métodos Contraceptivos', 'Sistema reprodutor', 'útero', [
   {
     art: 'reproductive', rail: 'Fecundação', title: ['O encontro', 'acontece na tuba.'],
     text: 'Após a ovulação, o ovócito é captado pela tuba uterina. Se houver fecundação, ela geralmente ocorre na região mais larga da tuba.',
@@ -281,7 +281,7 @@ export const reproductionAnatomy = anatomyChapter('Reprodução Humana e Método
   },
 ]);
 
-export const immuneAnatomy = anatomyChapter('Sangue e Imunologia', 'Sistema linfático e imunidade', 'linfonodo', [
+export const immuneAnatomy = anatomyChapter('linfatico', 'Sangue e Imunologia', 'Sistema linfático e imunidade', 'linfonodo', [
   {
     art: 'lymph', rail: 'Linfa', title: ['A linfa', 'cruza o linfonodo.'],
     text: 'A linfa chega pelos vasos aferentes e sai pelo vaso eferente. Nesse trajeto, células de defesa podem encontrar antígenos vindos dos tecidos.',
@@ -308,7 +308,7 @@ export const immuneAnatomy = anatomyChapter('Sangue e Imunologia', 'Sistema linf
   },
 ]);
 
-export const sensoryAnatomy = anatomyChapter('Sistemas Sensoriais: Visão e Audição', 'Sistemas sensoriais', 'olho e ouvido', [
+export const sensoryAnatomy = anatomyChapter('sensorial', 'Sistemas Sensoriais: Visão e Audição', 'Sistemas sensoriais', 'olho e ouvido', [
   {
     art: 'eye', rail: 'Visão', title: ['A luz', 'encontra a retina.'],
     text: 'A córnea e o cristalino desviam a luz e ajudam a focalizá-la na retina. Ali, cones e bastonetes iniciam a transformação da luz em sinal nervoso.',

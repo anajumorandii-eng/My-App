@@ -300,6 +300,109 @@
   outline-offset: 2px;
 }
 
+.crivo-immersion .cr-scene-controls {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 4px 20px;
+  padding: 8px 20px;
+  background: var(--panel);
+  border-bottom: 1px solid var(--line);
+}
+
+.crivo-immersion .cr-scene-controls .cr-rail {
+  gap: 4px;
+}
+
+.crivo-immersion .cr-scene-controls .cr-step {
+  min-width: 44px;
+  min-height: 44px;
+  padding: 6px 8px;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  border-radius: 6px;
+  overflow-wrap: anywhere;
+}
+
+.crivo-immersion .cr-scene-controls .cr-step[aria-current=step] {
+  border-color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 12%, var(--panel));
+}
+
+.crivo-immersion .cr-scene-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px 8px;
+}
+
+.crivo-immersion .cr-scene-actions .cr-motion {
+  min-width: 44px;
+  padding-inline: 8px;
+  border-radius: 6px;
+}
+
+.crivo-immersion .cr-scene-actions .cr-motion:not(:disabled):hover,
+.crivo-immersion .cr-scene-controls .cr-step:not([aria-current]):hover {
+  background: color-mix(in srgb, var(--ink) 8%, var(--panel));
+}
+
+.crivo-immersion[data-sistema][data-tema=noite] .cr-scene-controls {
+  background: linear-gradient(180deg, color-mix(in srgb, var(--panel) 55%, var(--bg)), var(--bg));
+  border-bottom-color: transparent;
+}
+
+.crivo-immersion[data-sistema][data-tema=noite] .cr-scene-controls .cr-step[aria-current=step] {
+  background: color-mix(in srgb, var(--accent) 7%, transparent);
+}
+
+.crivo-immersion[data-sistema][data-tema=noite] .cr-atlas-control {
+  border-top-color: color-mix(in srgb, var(--ink) 8%, transparent);
+}
+
+@container (max-width: 720px) {
+  .crivo-immersion .cr-scene-controls {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+    padding-inline: 12px;
+  }
+}
+
+@container (max-width: 380px) {
+  .crivo-immersion .cr-scene-controls .cr-step {
+    padding-inline: 4px;
+  }
+}
+
+@media (max-width: 640px) {
+  .crivo-immersion[data-sistema] .cr-intro {
+    margin: 18px 72px 0 18px;
+  }
+
+  .crivo-immersion[data-sistema] .cr-tools {
+    top: 18px;
+    right: 14px;
+  }
+
+  .crivo-immersion[data-sistema] .cr-temp {
+    position: relative;
+    inset: auto;
+    width: fit-content;
+    max-width: calc(100% - 90px);
+    margin: 10px 0 0 18px;
+    flex-direction: row;
+    align-items: baseline;
+  }
+
+  .crivo-immersion[data-sistema] .cr-temp-caption {
+    max-width: none;
+  }
+
+  .crivo-immersion[data-sistema] .cr-shell {
+    min-height: calc(650px + var(--cr-navigation-space) + var(--cr-annotation-space, 0px));
+  }
+}
+
 @media(max-width:640px) {
   .crivo-immersion .cr-rail[data-emphasize-current]:has(.cr-step:nth-child(5)) {
     gap: 4px;
