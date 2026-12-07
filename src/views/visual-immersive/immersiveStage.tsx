@@ -1,7 +1,7 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { motion } from 'motion/react';
 import { useLiveReducedMotion } from '../../hooks/useLiveReducedMotion';
-import { positionImmersiveLabel, type OverlayBox } from './immersiveLayout';
+import { paintSelectionHalo, positionImmersiveLabel, type OverlayBox } from './immersiveLayout';
 import { TINTAS, tintaDaCena, variaveisDaCasca, type MateriaDaCena, type SistemaAnatomico, type TemaDaCena, type Tinta } from './immersivePalette';
 import './PcrImmersion.css';
 
@@ -187,7 +187,9 @@ export function useImmersiveCanvas(options: {
       const cameraEase = still ? 1 : Math.min(1, delta * 5);
       rotation += (rotationTarget - rotation) * cameraEase;
       tilt += (tiltTarget - tilt) * cameraEase;
-      zoom += ((now.zoomed ? 1.25 : 1) - zoom) * (still ? 1 : 1 - Math.exp(-delta * 8));
+      // Taxa 4: a aproximação leva cerca de meio segundo, tempo de ser vista
+      // como movimento. Com 8 ela terminava num salto e parecia troca de quadro.
+      zoom += ((now.zoomed ? 1.25 : 1) - zoom) * (still ? 1 : 1 - Math.exp(-delta * 4));
       draw({ ctx, width, height, mobile: width < 641, delta, elapsed, rotation, tilt, zoom, ease, still, changed, pal: tintaDaCena(now.materia, now.tema, now.sistema).canvas, tema: now.tema, dragging });
     };
     frameId = requestAnimationFrame(frame);
@@ -238,7 +240,10 @@ export function paintBackdrop(frame: ImmersiveFrame, particles: readonly { x: nu
   ctx.fillStyle = light; ctx.fillRect(0, 0, width, height);
   paintMotif(frame);
   for (let i = 0; i < particles.length; i++) {
-    const p = particles[i]; const x = (p.x * .5 + .5) * width + Math.sin(elapsed * p.speed * .15 + i) * 12;
+    const p = particles[i];
+    // Paralaxe: a poeira mais próxima (z alto) corre mais quando a câmera gira,
+    // que é o que dá fundo à cena da PCR.
+    const x = (p.x * .5 + .5) * width + Math.sin(elapsed * p.speed * .15 + i) * 12 + Math.sin(frame.rotation) * (p.z - .5) * 70;
     const y = (((p.y * .5 + .5) * height - elapsed * p.speed * 3) % height + height) % height;
     ctx.globalAlpha = .05 + p.z * .2;
     if (p.size > 3) { const g = ctx.createRadialGradient(x, y, 0, x, y, p.size * 3); g.addColorStop(0, pal.poeiraGrande); g.addColorStop(1, pal.poeiraGrande + '00'); ctx.fillStyle = g; ctx.beginPath(); ctx.arc(x, y, p.size * 3, 0, Math.PI * 2); ctx.fill(); }
@@ -246,6 +251,9 @@ export function paintBackdrop(frame: ImmersiveFrame, particles: readonly { x: nu
   }
   ctx.globalAlpha = 1;
 }
+
+/** A mesma poeira para todas as cenas planas: determinística, criada uma vez. */
+export const PLATE_PARTICLES = Array.from({ length: 70 }, (_, i) => ({ x: seed(i) * 2 - 1, y: seed(i + 95) * 2 - 1, z: seed(i + 190), size: 1 + seed(i + 285) * 3.5, speed: .18 + seed(i + 380) * .4 }));
 /**
  * Textura da matéria, parada e quase transparente. Parada porque o movimento
  * da cena é do fenômeno; um fundo que anda competiria com ele, e com movimento
@@ -305,6 +313,39 @@ function paintMotif(frame: ImmersiveFrame) {
   ctx.restore();
 }
 
+/**
+ * Câmera dos desenhos planos (células, ondas, movimento, aritmética,
+ * atualidades, membrana), tirada da molécula da PCR.
+ *
+ * Esses desenhos já se projetavam com giro e inclinação, mas o giro só
+ * cisalhava a figura uns 10% e nada se movia até a estudante arrastar: lado a
+ * lado com a PCR, pareciam ilustração chapada. Três coisas da PCR vêm para cá,
+ * sem mexer no traço de nenhum desenho:
+ * - o giro oscila sozinho, devagar, como a deriva da molécula. Oscila em vez
+ *   de girar sem fim porque o desenho tem frente; de costas ele deixaria de ser
+ *   lido. A oscilação anda com o tempo da cena, então para com a pausa e com
+ *   movimento reduzido;
+ * - perspectiva: o lado que gira para longe encolhe e o que vem para perto
+ *   cresce, com a mesma distância de câmera da PCR (800);
+ * - `fit` desconta o que a perspectiva acrescentaria na borda que se aproxima,
+ *   para o desenho não sair do palco medido.
+ *
+ * `reach` é a meia largura do desenho, em pixels da tela.
+ */
+export function plateCamera(frame: ImmersiveFrame, reach: number) {
+  const rotation = frame.rotation + .26 * Math.sin(frame.elapsed * .42);
+  const tilt = frame.tilt + .1 * Math.sin(frame.elapsed * .31 + 1.3);
+  const yaw = Math.sin(rotation);
+  const distance = 800;
+  const fit = 1 + Math.abs(yaw) * reach / distance;
+  /** Aplica a perspectiva a um ponto já projetado; `x` é a coordenada horizontal do desenho em pixels. */
+  const depth = (centerX: number, centerY: number, p: { x: number; y: number }, x: number) => {
+    const k = distance / (distance + x * yaw) / fit;
+    return { x: centerX + (p.x - centerX) * k, y: centerY + (p.y - centerY) * k };
+  };
+  return { rotation, tilt, yaw, depth };
+}
+
 export const makeParticles =(count = 95) => Array.from({ length: count }, (_, i) => ({ x: seed(i) * 2 - 1, y: seed(i + 95) * 2 - 1, z: seed(i + 190), size: 1 + seed(i + 285) * 3.5, speed: .18 + seed(i + 380) * .4 }));
 
 /** Esferas com volume, geradas uma vez por cor e por tinta e desenhadas com `drawImage`. */
@@ -339,6 +380,7 @@ export function placeHotspot(frame: ImmersiveFrame, anchor: { x: number; y: numb
   const placed = shell ? positionImmersiveLabel(shell, hotspot, { x, y }, limits?.canvasObstacles, limits?.reserveBelow) : { x, y };
   ctx.strokeStyle = pal.guia; ctx.lineWidth = .7; ctx.beginPath(); ctx.moveTo(anchor.x, anchor.y); ctx.lineTo(placed.x, placed.y); ctx.stroke();
   ctx.fillStyle = pal.ponto; ctx.beginPath(); ctx.arc(anchor.x, anchor.y, 2.4, 0, Math.PI * 2); ctx.fill();
+  paintSelectionHalo(ctx, pal.ponto, anchor, hotspot, frame);
 }
 
 /**

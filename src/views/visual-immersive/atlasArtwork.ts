@@ -103,3 +103,67 @@ export function paintAtlasRows(
       top.x, top.y, top.width, bottom.y - top.y + margin);
   }
 }
+
+let turnCanvas: HTMLCanvasElement | undefined;
+
+/**
+ * A ilustração do atlas como lâmina em perspectiva, girando em torno do eixo
+ * vertical. É a profundidade da molécula da PCR aplicada a uma imagem: a arte
+ * não muda, muda o plano em que ela está. A imagem é pintada inteira fora da
+ * tela e redesenhada em tiras verticais, cada uma com a escala da sua
+ * profundidade, porque o canvas 2D só tem transformação afim e perspectiva não
+ * é afim.
+ *
+ * O giro fica limitado: a lâmina tem frente, e de lado a ilustração deixaria
+ * de ser lida. `fit` desconta o que a perspectiva acrescenta na borda que se
+ * aproxima, para a lâmina não sair do palco medido.
+ */
+export function atlasTurn(yaw: number, box: OverlayBox) {
+  const distance = 800, half = box.width / 2;
+  const fit = 1 + Math.abs(Math.sin(yaw)) * half / distance;
+  const cx = box.x + half, cy = box.y + box.height / 2;
+  const at = (u: number) => {
+    const local = (u - .5) * box.width;
+    const k = distance / (distance + local * Math.sin(yaw)) / fit;
+    return { x: cx + local * Math.cos(yaw) * k, k };
+  };
+  /** Onde um ponto da ilustração (0 a 1 nos dois eixos) cai depois do giro. */
+  const point = ([u, v]: AtlasPoint) => {
+    const { x, k } = at(u);
+    return { x, y: cy + (v - .5) * box.height * k };
+  };
+  return { at, point, cx, cy };
+}
+
+export function paintAtlasTurned(
+  ctx: CanvasRenderingContext2D,
+  box: OverlayBox,
+  yaw: number,
+  draw: (surface: CanvasRenderingContext2D) => void,
+) {
+  if (Math.abs(yaw) < .002) { draw(ctx); return; }
+  turnCanvas ??= document.createElement('canvas');
+  const ratio = ctx.getTransform().a;
+  const pixelWidth = Math.max(1, Math.ceil(box.width * ratio));
+  const pixelHeight = Math.max(1, Math.ceil(box.height * ratio));
+  if (turnCanvas.width !== pixelWidth) turnCanvas.width = pixelWidth;
+  if (turnCanvas.height !== pixelHeight) turnCanvas.height = pixelHeight;
+  const surface = turnCanvas.getContext('2d');
+  if (!surface) { draw(ctx); return; }
+  surface.setTransform(pixelWidth / box.width, 0, 0, pixelHeight / box.height, -box.x * pixelWidth / box.width, -box.y * pixelHeight / box.height);
+  surface.clearRect(box.x, box.y, box.width, box.height);
+  draw(surface);
+  const turn = atlasTurn(yaw, box);
+  const strips = 56;
+  for (let i = 0; i < strips; i++) {
+    const a = turn.at(i / strips), b = turn.at((i + 1) / strips);
+    const k = (a.k + b.k) / 2, height = box.height * k;
+    const sx = i / strips * pixelWidth, sw = pixelWidth / strips;
+    // As bordas caem em pixel inteiro do dispositivo, e cada tira começa onde a
+    // anterior acabou. Com meio pixel de sobra, a faixa sobreposta dobrava a
+    // opacidade e virava listra na vista aproximada, em que a máscara deixa a
+    // ilustração translúcida; sem sobra e sem arredondar, ficavam frestas.
+    const left = Math.round(Math.min(a.x, b.x) * ratio) / ratio, right = Math.round(Math.max(a.x, b.x) * ratio) / ratio;
+    if (right > left) ctx.drawImage(turnCanvas, sx, 0, sw, pixelHeight, left, turn.cy - height / 2, right - left, height);
+  }
+}

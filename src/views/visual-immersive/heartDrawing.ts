@@ -25,7 +25,7 @@ export function paintHeart(
     const focus = Math.min(1, Math.max(0, (zoom - 1) * 4));
     const diagram = measureProjectedDiagram(shell, width, 302 + focus * 148, 450 + focus * 178);
     const result = paintAtlasCutaway(ctx, atlas, diagram, focus, selected, beat, frame.still);
-    connectProjectedLabel(ctx, pal, shell, hotspot, diagram, result.label, 12);
+    connectProjectedLabel(ctx, pal, shell, hotspot, diagram, result.label, 12, frame);
     return result.mitral;
   }
   const diagram = measureProjectedDiagram(shell, width, 302, 450);
@@ -49,5 +49,5 @@ export function paintHeart(
   } else {
     return;
   }
-  connectProjectedLabel(ctx, pal, shell, hotspot, diagram, anchor, 12);
+  connectProjectedLabel(ctx, pal, shell, hotspot, diagram, anchor, 12, frame);
 }

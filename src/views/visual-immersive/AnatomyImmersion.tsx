@@ -1,7 +1,7 @@
 import { useEffect, useId, useRef, useState } from 'react';
 import { connectProjectedLabel, measureProjectedDiagram } from './immersiveLayout';
-import { paintBackdrop, ImmersiveShell, useImmersiveCanvas, useImmersiveState, type ImmersivePhase } from './immersiveStage';
-import { paintAtlasFocus, type AtlasPoint } from './atlasArtwork';
+import { PLATE_PARTICLES, paintBackdrop, ImmersiveShell, useImmersiveCanvas, useImmersiveState, type ImmersivePhase } from './immersiveStage';
+import { atlasTurn, paintAtlasFocus, paintAtlasTurned, type AtlasPoint } from './atlasArtwork';
 import type { SistemaAnatomico } from './immersivePalette';
 import './AnatomyImmersion.css';
 
@@ -72,7 +72,7 @@ export function AnatomyImmersion({ chapter }: { chapter: AnatomyChapter }) {
     state,
     variant: phase.art,
     draw: frame => {
-      paintBackdrop(frame, []);
+      paintBackdrop(frame, PLATE_PARTICLES);
       const shell = refs.shell.current;
       const image = images.current.get(phase.art);
       if (!shell || !image?.complete || !image.naturalWidth) return;
@@ -84,6 +84,11 @@ export function AnatomyImmersion({ chapter }: { chapter: AnatomyChapter }) {
       previousArt.current = { phase, progress, value };
 
       const focus = Math.min(1, Math.max(0, 4 * (frame.zoom - 1)));
+      // Giro da lâmina: a deriva lenta da PCR mais o arraste, contido em ±0,3 rad
+      // para a ilustração continuar de frente. Aproximada, a lâmina se endireita:
+      // o detalhe que se foi ver fica de frente para quem lê.
+      const drag = Math.max(-.3, Math.min(.3, frame.rotation - .18));
+      const yaw = (drag + .2 * Math.sin(frame.elapsed * .42)) * (1 - .7 * focus);
       const diagram = measureProjectedDiagram(shell, frame.width, 268 + focus * 126, 396 + focus * 168);
       const paintArt = (item: AnatomyPhase, art: HTMLImageElement, at: number, input: number, opacity: number, entryScale = 1) => {
         const ratio = art.naturalWidth / art.naturalHeight;
@@ -102,12 +107,15 @@ export function AnatomyImmersion({ chapter }: { chapter: AnatomyChapter }) {
           ctx.restore();
         };
 
+        const box = { x, y, width, height };
         frame.ctx.save();
         frame.ctx.globalAlpha = opacity;
-        if (focus > .01) paintAtlasFocus(frame.ctx, { x, y, width, height }, focus, paint, item.anchor);
-        else paint(frame.ctx, 0, 0);
+        paintAtlasTurned(frame.ctx, box, yaw, surface => {
+          if (focus > .01) paintAtlasFocus(surface, box, focus, paint, item.anchor);
+          else paint(surface, 0, 0);
+        });
         frame.ctx.restore();
-        return { x: x + item.anchor[0] * width, y: y + item.anchor[1] * height };
+        return atlasTurn(yaw, box).point(item.anchor);
       };
 
       const outgoing = outgoingArt.current;
@@ -121,7 +129,7 @@ export function AnatomyImmersion({ chapter }: { chapter: AnatomyChapter }) {
       }
       const anchor = paintArt(phase, image, progress, value, opacity, .88 + .12 * opacity);
       position.current = anchor;
-      connectProjectedLabel(frame.ctx, frame.pal, shell, hotspot.current, diagram, anchor, 12);
+      connectProjectedLabel(frame.ctx, frame.pal, shell, hotspot.current, diagram, anchor, 12, frame);
     },
   });
 

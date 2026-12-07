@@ -1,5 +1,5 @@
-import { connectProjectedLabel, measureProjectedDiagram } from './immersiveLayout';
-import { paintBackdrop, type ImmersiveFrame } from './immersiveStage';
+import { connectProjectedLabel, focusedDiagram } from './immersiveLayout';
+import { PLATE_PARTICLES, paintBackdrop, plateCamera, type ImmersiveFrame } from './immersiveStage';
 import type { ArithmeticKey } from './arithmeticChapters';
 
 type Point = [number, number, number?];
@@ -7,14 +7,15 @@ const TAU = 2 * Math.PI;
 
 function paper(frame: ImmersiveFrame, center: Point, scale: number) {
   const { ctx, pal, tema } = frame;
-  const yaw = Math.sin(frame.rotation);
+  const camera = plateCamera(frame, 248 * scale);
+  const yaw = camera.yaw;
   const colors = tema === 'noite'
     ? { blue: '#9BDDDC', gold: '#EACB84', coral: '#F0AA9B', green: '#A9D59C' }
     : { blue: '#236675', gold: '#845D17', coral: '#A13B57', green: '#3E6848' };
-  const project = ([x, y, z = 0]: Point) => ({
+  const project = ([x, y, z = 0]: Point) => camera.depth(center[0], center[1], {
     x: center[0] + (x * (1 - .12 * Math.abs(yaw)) + z * yaw * .43) * scale,
-    y: center[1] + (y + x * yaw * .09 + z * (.36 + .14 * Math.cos(frame.tilt))) * scale,
-  });
+    y: center[1] + (y + x * yaw * .09 + z * (.36 + .14 * Math.cos(camera.tilt))) * scale,
+  }, x * scale);
   function trace(points: Point[]) {
     ctx.beginPath();
     points.forEach((point, index) => {
@@ -293,10 +294,9 @@ const painters: Record<ArithmeticKey,Scene> = {
 
 export function paintArithmetic(frame: ImmersiveFrame, key: ArithmeticKey, model: number, shell: HTMLDivElement | null, hotspot: HTMLButtonElement | null) {
   if (!shell) return;
-  paintBackdrop(frame,[]);
-  const diagram = measureProjectedDiagram(shell,frame.width,156,224);
-  const scale = Math.min(diagram.width/496,diagram.height/263) * (.9+(frame.zoom-1)*.39);
+  paintBackdrop(frame, PLATE_PARTICLES);
+  const { diagram, scale } = focusedDiagram(shell, frame.width, frame.zoom, 156, 224, 496, 263);
   const board = paper(frame,[diagram.x+diagram.width/2,diagram.y+diagram.height/2],scale);
   const anchor = board.project(painters[key](board,model,frame.elapsed));
-  connectProjectedLabel(frame.ctx,frame.pal,shell,hotspot,diagram,anchor,32);
+  connectProjectedLabel(frame.ctx, frame.pal, shell, hotspot, diagram, anchor, 32, frame);
 }

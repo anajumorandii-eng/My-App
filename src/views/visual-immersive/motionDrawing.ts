@@ -1,6 +1,6 @@
 import { vectorSpatial } from '../../lib/vectorSpatial';
-import { connectProjectedLabel, measureProjectedDiagram } from './immersiveLayout';
-import { paintBackdrop, type ImmersiveFrame } from './immersiveStage';
+import { connectProjectedLabel, focusedDiagram } from './immersiveLayout';
+import { PLATE_PARTICLES, paintBackdrop, plateCamera, type ImmersiveFrame } from './immersiveStage';
 import type { MotionSceneId } from './motionChapters';
 
 type Point = [number, number, number?];
@@ -9,14 +9,15 @@ const at = (a: Point, b: Point, t: number): Point => [a[0] + (b[0] - a[0]) * t, 
 
 function sheet(frame: ImmersiveFrame, center: Point, scale: number) {
   const { ctx, pal, tema } = frame;
-  const yaw = Math.sin(frame.rotation);
+  const camera = plateCamera(frame, 248 * scale);
+  const yaw = camera.yaw;
   const colors = tema === 'noite'
     ? { path: '#94DEDF', speed: '#EED189', force: '#E9A69C', marker: '#A9D89B', body: '#ABC8D8' }
     : { path: '#266672', speed: '#875219', force: '#983749', marker: '#37694B', body: '#4F7081' };
-  const project = ([x, y, z = 0]: Point) => ({
+  const project = ([x, y, z = 0]: Point) => camera.depth(center[0], center[1], {
     x: center[0] + (x * (1 - .13 * Math.abs(yaw)) + z * yaw * .46) * scale,
-    y: center[1] + (y + x * yaw * .1 + z * (.35 + .14 * Math.cos(frame.tilt))) * scale,
-  });
+    y: center[1] + (y + x * yaw * .1 + z * (.35 + .14 * Math.cos(camera.tilt))) * scale,
+  }, x * scale);
   function trace(points: Point[]) {
     ctx.beginPath();
     points.forEach((vertex, i) => {
@@ -327,10 +328,9 @@ const scenes: Record<MotionSceneId, Scene> = {
 
 export function paintMotion(frame: ImmersiveFrame, id: MotionSceneId, model: number, shell: HTMLDivElement | null, hotspot: HTMLButtonElement | null) {
   if (!shell) return;
-  paintBackdrop(frame, []);
-  const diagram = measureProjectedDiagram(shell,frame.width,156,224);
-  const scale = Math.min(diagram.width/495,diagram.height/262)*(.9+(frame.zoom-1)*.39);
+  paintBackdrop(frame, PLATE_PARTICLES);
+  const { diagram, scale } = focusedDiagram(shell, frame.width, frame.zoom, 156, 224, 495, 262);
   const board = sheet(frame,[diagram.x+diagram.width/2,diagram.y+diagram.height/2],scale);
   const anchor = board.project(scenes[id](board,model,frame.elapsed));
-  connectProjectedLabel(frame.ctx,frame.pal,shell,hotspot,diagram,anchor,32);
+  connectProjectedLabel(frame.ctx, frame.pal, shell, hotspot, diagram, anchor, 32, frame);
 }
