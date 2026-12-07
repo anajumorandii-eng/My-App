@@ -77,6 +77,7 @@ export function connectProjectedLabel(
   diagram: OverlayBox,
   anchor: Point,
   labelGap: number,
+  time?: SelectionTime,
 ) {
   const { x, y, width, height } = diagram;
   const position = positionImmersiveLabel(shell, hotspot, { x: x + width / 2 - 70, y: y + height + labelGap }, [
@@ -92,4 +93,58 @@ export function connectProjectedLabel(
   ctx.beginPath();
   ctx.arc(anchor.x, anchor.y, 3, 0, 2 * Math.PI);
   ctx.fill();
+  paintSelectionHalo(ctx, ink.ponto, anchor, hotspot, time);
+}
+
+/**
+ * Quanto da aproximação já aconteceu, de 0 a 1. A câmera vai de 1 a 1,25; as
+ * cenas medem a partir daí quanto crescem.
+ */
+export const zoomFocus = (zoom: number) => Math.min(1, Math.max(0, 4 * (zoom - 1)));
+
+/**
+ * Palco e escala dos desenhos planos com a aproximação aplicada.
+ *
+ * Antes cada desenho fazia `.9 + (zoom - 1) * .39`: com o zoom de 1,25 a
+ * figura crescia 10%, contra os 25% da PCR, e a estudante apertava "+" sem
+ * perceber mudança. A escala sozinha também não bastava, porque o palco tem
+ * altura fixa e a figura batia no teto dele. Aqui o palco cresce junto, como na
+ * anatomia, e a figura ocupa a largura disponível quando a altura deixa.
+ */
+export function focusedDiagram(shell: HTMLDivElement, width: number, zoom: number, mobileHeight: number, desktopHeight: number, artWidth: number, artHeight: number, rest = .9) {
+  const focus = zoomFocus(zoom);
+  const grow = 1 + .32 * focus;
+  const diagram = measureProjectedDiagram(shell, width, mobileHeight * grow, desktopHeight * grow);
+  const scale = Math.min(diagram.width / artWidth, diagram.height / artHeight) * (rest + (.97 - rest) * focus);
+  return { diagram, scale, focus };
+}
+
+export interface SelectionTime { elapsed: number; still: boolean }
+
+/**
+ * Marca o ponto que a etiqueta comenta enquanto o detalhe dele está aberto.
+ * Sem isso, selecionar só trocava o texto lá embaixo: na cena, o alvo era o
+ * mesmo ponto de 3 px de antes. O anel fixo fica com movimento reduzido ou
+ * pausa; as ondas que saem dele só correm com o tempo da cena.
+ */
+export function paintSelectionHalo(ctx: CanvasRenderingContext2D, color: string, anchor: Point, hotspot: HTMLButtonElement | null, time?: SelectionTime) {
+  if (hotspot?.getAttribute('aria-expanded') !== 'true') return;
+  ctx.save();
+  ctx.strokeStyle = color;
+  ctx.lineWidth = 1.6;
+  ctx.globalAlpha = .9;
+  ctx.beginPath();
+  ctx.arc(anchor.x, anchor.y, 8, 0, 2 * Math.PI);
+  ctx.stroke();
+  if (time && !time.still) {
+    ctx.lineWidth = 1.2;
+    for (const offset of [0, .5]) {
+      const wave = (time.elapsed * .7 + offset) % 1;
+      ctx.globalAlpha = .6 * (1 - wave);
+      ctx.beginPath();
+      ctx.arc(anchor.x, anchor.y, 8 + wave * 24, 0, 2 * Math.PI);
+      ctx.stroke();
+    }
+  }
+  ctx.restore();
 }

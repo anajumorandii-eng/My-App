@@ -1,4 +1,4 @@
-import { connectProjectedLabel, measureProjectedDiagram } from './immersiveLayout';
+import { connectProjectedLabel, focusedDiagram } from './immersiveLayout';
 import { paintBackdrop, type ImmersiveFrame } from './immersiveStage';
 import type { CurrentAffairsSceneId } from './currentAffairsChapters';
 
@@ -331,9 +331,8 @@ const scenes: Record<CurrentAffairsSceneId, Scene> = {
 export function paintCurrentAffairs(frame: ImmersiveFrame, id: CurrentAffairsSceneId, model: number, shell: HTMLDivElement | null, hotspot: HTMLButtonElement | null) {
   if (!shell) return;
   paintBackdrop(frame, []);
-  const diagram = measureProjectedDiagram(shell, frame.width, 153, 224);
-  const scale = Math.min(diagram.width / 510, diagram.height / 258) * (.89 + (frame.zoom - 1) * .39);
+  const { diagram, scale } = focusedDiagram(shell, frame.width, frame.zoom, 153, 224, 510, 258, .89);
   const d = drawing(frame, diagram.x + diagram.width / 2, diagram.y + diagram.height / 2, scale);
   const anchor = d.project(scenes[id](d, model, frame.elapsed));
-  connectProjectedLabel(frame.ctx, frame.pal, shell, hotspot, diagram, anchor, 32);
+  connectProjectedLabel(frame.ctx, frame.pal, shell, hotspot, diagram, anchor, 32, frame);
 }

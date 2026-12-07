@@ -1,7 +1,7 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { motion } from 'motion/react';
 import { useLiveReducedMotion } from '../../hooks/useLiveReducedMotion';
-import { positionImmersiveLabel, type OverlayBox } from './immersiveLayout';
+import { paintSelectionHalo, positionImmersiveLabel, type OverlayBox } from './immersiveLayout';
 import { TINTAS, tintaDaCena, variaveisDaCasca, type MateriaDaCena, type SistemaAnatomico, type TemaDaCena, type Tinta } from './immersivePalette';
 import './PcrImmersion.css';
 
@@ -187,7 +187,9 @@ export function useImmersiveCanvas(options: {
       const cameraEase = still ? 1 : Math.min(1, delta * 5);
       rotation += (rotationTarget - rotation) * cameraEase;
       tilt += (tiltTarget - tilt) * cameraEase;
-      zoom += ((now.zoomed ? 1.25 : 1) - zoom) * (still ? 1 : 1 - Math.exp(-delta * 8));
+      // Taxa 4: a aproximação leva cerca de meio segundo, tempo de ser vista
+      // como movimento. Com 8 ela terminava num salto e parecia troca de quadro.
+      zoom += ((now.zoomed ? 1.25 : 1) - zoom) * (still ? 1 : 1 - Math.exp(-delta * 4));
       draw({ ctx, width, height, mobile: width < 641, delta, elapsed, rotation, tilt, zoom, ease, still, changed, pal: tintaDaCena(now.materia, now.tema, now.sistema).canvas, tema: now.tema, dragging });
     };
     frameId = requestAnimationFrame(frame);
@@ -339,6 +341,7 @@ export function placeHotspot(frame: ImmersiveFrame, anchor: { x: number; y: numb
   const placed = shell ? positionImmersiveLabel(shell, hotspot, { x, y }, limits?.canvasObstacles, limits?.reserveBelow) : { x, y };
   ctx.strokeStyle = pal.guia; ctx.lineWidth = .7; ctx.beginPath(); ctx.moveTo(anchor.x, anchor.y); ctx.lineTo(placed.x, placed.y); ctx.stroke();
   ctx.fillStyle = pal.ponto; ctx.beginPath(); ctx.arc(anchor.x, anchor.y, 2.4, 0, Math.PI * 2); ctx.fill();
+  paintSelectionHalo(ctx, pal.ponto, anchor, hotspot, frame);
 }
 
 /**

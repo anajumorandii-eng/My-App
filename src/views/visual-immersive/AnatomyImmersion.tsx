@@ -121,7 +121,7 @@ export function AnatomyImmersion({ chapter }: { chapter: AnatomyChapter }) {
       }
       const anchor = paintArt(phase, image, progress, value, opacity, .88 + .12 * opacity);
       position.current = anchor;
-      connectProjectedLabel(frame.ctx, frame.pal, shell, hotspot.current, diagram, anchor, 12);
+      connectProjectedLabel(frame.ctx, frame.pal, shell, hotspot.current, diagram, anchor, 12, frame);
     },
   });
 

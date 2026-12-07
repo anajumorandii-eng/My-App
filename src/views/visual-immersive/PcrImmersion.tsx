@@ -1,7 +1,7 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { useLiveReducedMotion } from '../../hooks/useLiveReducedMotion';
 import { advanceSynthesis, newBaseOpacity } from './pcrAnimation';
-import { positionImmersiveLabel } from './immersiveLayout';
+import { paintSelectionHalo, positionImmersiveLabel } from './immersiveLayout';
 import { ImmersiveControls } from './immersiveStage';
 import { variaveisDaCasca } from './immersivePalette';
 
@@ -264,6 +264,7 @@ export default function PcrImmersion({ onPractice, temaInicial }: { onPractice?:
       const labelPosition = positionImmersiveLabel(shellEl, hotspot.current, { x: labelX, y: labelY });
       ctx.strokeStyle = pal.guia; ctx.lineWidth = .7; ctx.beginPath(); ctx.moveTo(anchor.x, anchor.y); ctx.lineTo(labelPosition.x, labelPosition.y); ctx.stroke();
       ctx.fillStyle = pal.ponto; ctx.beginPath(); ctx.arc(anchor.x, anchor.y, 2.4, 0, Math.PI * 2); ctx.fill();
+      paintSelectionHalo(ctx, pal.ponto, anchor, hotspot.current, { elapsed, still: live.current.paused || live.current.reduced });
     };
 
     const frame = (timestamp: number) => {

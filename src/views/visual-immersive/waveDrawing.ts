@@ -1,5 +1,5 @@
 import { dopplerGeometry } from '../../lib/wavesLab';
-import { connectProjectedLabel, measureProjectedDiagram } from './immersiveLayout';
+import { connectProjectedLabel, focusedDiagram } from './immersiveLayout';
 import { paintBackdrop, type ImmersiveFrame } from './immersiveStage';
 import type { WaveKey } from './waveChapters';
 
@@ -260,9 +260,8 @@ const models: Record<WaveKey, Model> = { som: sound, eco: echo, pulsos: ropePuls
 export function paintWave(frame: ImmersiveFrame, key: WaveKey, value: number, shell: HTMLDivElement | null, hotspot: HTMLButtonElement | null) {
   if (!shell) return;
   paintBackdrop(frame, []);
-  const diagram = measureProjectedDiagram(shell, frame.width, 150, 218);
-  const scale = Math.min(diagram.width / 520, diagram.height / 256) * (.88 + (frame.zoom - 1)*.4);
+  const { diagram, scale } = focusedDiagram(shell, frame.width, frame.zoom, 150, 218, 520, 256, .88);
   const s = surface(frame, diagram.x + diagram.width / 2, diagram.y + diagram.height / 2, scale);
   const anchor = s.project(models[key](s, value, frame.still ? 0 : frame.elapsed));
-  connectProjectedLabel(frame.ctx, frame.pal, shell, hotspot, diagram, anchor, 31);
+  connectProjectedLabel(frame.ctx, frame.pal, shell, hotspot, diagram, anchor, 31, frame);
 }

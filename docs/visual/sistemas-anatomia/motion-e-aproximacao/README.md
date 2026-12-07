@@ -19,3 +19,20 @@ A conferência incluiu voltar à vista geral, trocar o tema no tablet com movime
 - [Respiração em 834 px, tema noite e movimento reduzido](respiracao-834-noite.jpg)
 - [Respiração em 1440 px, vista aproximada](respiracao-1440-aproximada.jpg)
 - [Inspeção da mitral em 390 px](coracao-390-mitral.jpg)
+
+## Segunda rodada: paridade com a PCR (07/12/2026)
+
+A referência passou a ser a cena de Biotecnologia, em que o botão de aproximar aplica os 25% inteiros do zoom à molécula. Nas cenas desenhadas em canvas plano (células, ondas, movimento, aritmética, atualidades e membrana) o fator era amortecido para `.39` ou `.5`: com o mesmo clique, a figura crescia cerca de 10%. Agora `focusedDiagram`, em `immersiveLayout.ts`, aumenta o palco junto com a escala, como a anatomia já fazia, e a aproximação leva cerca de meio segundo, em vez de terminar num salto.
+
+| Cena | Largura | Antes | Depois (calculado pela escala) |
+| --- | ---: | ---: | ---: |
+| Divisão celular | 1440 px | +11% | +42% |
+| Som | 390 px | +11% | ocupa a largura útil (+31%) |
+| Membrana | 834 px | +15% | +45% |
+
+A seleção também passou a aparecer na cena. Com o detalhe aberto, o ponto comentado recebe um anel e duas ondas que saem dele (`paintSelectionHalo`); a etiqueta ganha borda e ponto na cor da matéria, e o ponto pulsa duas vezes. Vale para todas as cenas imersivas, PCR incluída. Com pausa ou movimento reduzido, fica só o anel fixo, e a etiqueta não pulsa. Nenhuma das capturas tem rolagem horizontal.
+
+- [Som em 390 px, vista aproximada com seleção](som-390-aproximada.jpg)
+- [Divisão celular em 1440 px, vista aproximada](divisao-1440-aproximada.jpg)
+- [Membrana em 834 px, tema noite](membrana-834-noite.jpg)
+- [Núcleo em 390 px, movimento reduzido](nucleo-390-reduzido.jpg)

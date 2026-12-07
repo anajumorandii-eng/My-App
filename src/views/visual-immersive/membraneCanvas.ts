@@ -1,5 +1,5 @@
 import { paintBackdrop, type ImmersiveFrame } from './immersiveStage';
-import { positionImmersiveLabel } from './immersiveLayout';
+import { paintSelectionHalo, positionImmersiveLabel, zoomFocus } from './immersiveLayout';
 
 export type Transport = 'barreira' | 'oxigenio' | 'glicose' | 'bomba';
 type Point = { x: number; y: number };
@@ -42,10 +42,12 @@ export function paintMembrane(frame: ImmersiveFrame, shell: HTMLDivElement | nul
   const top = Math.ceil(narrow ? Math.max(bottom('.cr-tools'), bottom('.cr-temp'), bottom('.cr-intro')) + 17 : bottom('.cr-intro') + 25);
   const left = narrow ? 16 : Math.max(206, width * .32);
   const right = width - (narrow ? 16 : 30);
-  const drawingHeight = narrow ? 155 : 200;
+  // O palco cresce com a aproximação, pela mesma razão de `focusedDiagram`.
+  const focus = zoomFocus(zoom);
+  const drawingHeight = (narrow ? 155 : 200) * (1 + .32 * focus);
   const centerX = (left + right) / 2;
   const centerY = top + drawingHeight * .51;
-  const scale = Math.min((right - left) / 284, drawingHeight / 172) * (.84 + (zoom - 1) * .5);
+  const scale = Math.min((right - left) / 284, drawingHeight / 172) * (.84 + .08 * focus);
   // O giro muda o ângulo do corte e mantém exterior e citoplasma na vertical.
   const project = (x: number, y: number, z = 0): Point => ({
     x: centerX + (x * (.86 + .11 * Math.cos(rotation)) + z * Math.sin(rotation)) * scale,
@@ -171,4 +173,5 @@ export function paintMembrane(frame: ImmersiveFrame, shell: HTMLDivElement | nul
   ctx.beginPath();
   ctx.arc(anchor.x, anchor.y, 3, 0, 2 * Math.PI);
   ctx.fill();
+  paintSelectionHalo(ctx, pal.ponto, anchor, hotspot, frame);
 }
