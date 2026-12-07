@@ -52,3 +52,9 @@ As tiras do atlas encostam em pixel inteiro do dispositivo. Uma primeira versão
 - [Som em 390 px: três momentos da deriva e o arraste](profundidade-som-390.jpg)
 - [Divisão celular em 390 px: deriva, arraste e vista aproximada](profundidade-divisao-390.jpg)
 - [Membrana em 1440 px: repouso e arraste](profundidade-membrana-1440.jpg)
+
+### Coração
+
+O corte anatômico do coração recebe a mesma lâmina em perspectiva (`cutYaw`, em `heartDrawing.ts`): deriva lenta, arraste contido em ±0,3 rad a partir do giro inicial da câmera do coração e lâmina de frente na vista aproximada. Vale para o corte do atlas (câmaras e valvas) e para o corte das demais etapas. A etiqueta, o anel de seleção e a área de toque da mitral são recalculados sobre a lâmina girada: sem isso, tocar na valva com o corte inclinado cairia ao lado dela. O modelo em volume já era 3D e continua igual.
+
+- [Coração em 390 px: deriva, arraste e mitral aproximada](profundidade-coracao-390.jpg)
