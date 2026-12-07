@@ -217,12 +217,22 @@ export function useImmersiveCanvas(options: {
   return { shell, canvas };
 }
 
-/** Fundo comum: cor chapada, brilho radial (que pode esquentar), feixe de luz e poeira determinística. */
+/** Fundo comum: base suave, degradê amplo que se mistura às bordas e poeira determinística. */
 export function paintBackdrop(frame: ImmersiveFrame, particles: readonly { x: number; y: number; z: number; size: number; speed: number }[], centro?: string) {
-  const { ctx, width, height, pal, elapsed } = frame;
-  ctx.fillStyle = pal.fundo; ctx.fillRect(0, 0, width, height);
-  const glow = ctx.createRadialGradient(width * .67, height * .36, 0, width * .65, height * .35, width * .65);
-  glow.addColorStop(0, centro ?? pal.brilho[0]); glow.addColorStop(.45, pal.brilho[1]); glow.addColorStop(1, pal.brilho[2]);
+  const { ctx, width, height, pal, elapsed, tema } = frame;
+  const base = ctx.createLinearGradient(0, 0, 0, height);
+  if (tema === 'noite') {
+    base.addColorStop(0, pal.fundo);
+    base.addColorStop(.42, pal.brilho[1]);
+    base.addColorStop(1, pal.fundo);
+  } else {
+    base.addColorStop(0, pal.fundo);
+    base.addColorStop(1, pal.fundo);
+  }
+  ctx.fillStyle = base; ctx.fillRect(0, 0, width, height);
+  const radius = tema === 'noite' ? Math.max(width, height) * .78 : width * .65;
+  const glow = ctx.createRadialGradient(width * .62, height * .38, 0, width * .6, height * .38, radius);
+  glow.addColorStop(0, centro ?? pal.brilho[0]); glow.addColorStop(.52, pal.brilho[1]); glow.addColorStop(1, pal.brilho[2]);
   ctx.fillStyle = glow; ctx.fillRect(0, 0, width, height);
   const light = ctx.createLinearGradient(width * .7, 0, width * .2, height * .7); light.addColorStop(0, pal.luz); light.addColorStop(.6, pal.fundo + '00');
   ctx.fillStyle = light; ctx.fillRect(0, 0, width, height);

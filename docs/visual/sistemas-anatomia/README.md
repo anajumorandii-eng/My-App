@@ -64,3 +64,7 @@ O [piloto de respiração de 05/12/2026](piloto-respiracao/README.md) registra o
 O [lote de coração e circulação, digestão e excreção](lote-coracao-digestao-excrecao/README.md) registra a inspeção do corte e as passagens de escala da vilosidade e do néfron.
 
 O [lote de locomoção e coordenação nervosa](lote-locomocao-coordenacao/README.md) registra a comparação de flexores e extensores, os nós da mielina e os sentidos do arco reflexo.
+
+O [lote de coordenação endócrina I e II](lote-coordenacao-endocrina/README.md) registra a trajetória da hipófise sem cruzar o tronco encefálico, o feedback negativo no eixo e a distinção entre insulina na refeição e glucagon no jejum.
+
+O [lote de reprodução humana, sangue e imunologia e sistemas sensoriais](lote-reproducao-imunologia-sensoriais/README.md) encerra os onze sistemas humanos, com o trajeto tubário, os vasos aferentes/eferentes e a memória imune no linfonodo, o foco óptico na retina e a transmissão pelos ossículos até a cóclea.

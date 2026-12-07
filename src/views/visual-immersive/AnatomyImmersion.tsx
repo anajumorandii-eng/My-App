@@ -61,7 +61,7 @@ export function AnatomyImmersion({ chapter }: { chapter: AnatomyChapter }) {
     const loaded = new Map<string, HTMLImageElement>();
     for (const art of new Set(chapter.phases.map(item => item.art))) {
       const image = new Image();
-      image.src = `/visual-assets/anatomy-atlas/${art}.webp`;
+      image.src = art.startsWith('/') ? art : `/visual-assets/anatomy-atlas/${art}.webp`;
       loaded.set(art, image);
     }
     images.current = loaded;
@@ -84,7 +84,7 @@ export function AnatomyImmersion({ chapter }: { chapter: AnatomyChapter }) {
       previousArt.current = { phase, progress, value };
 
       const focus = Math.min(1, Math.max(0, 4 * (frame.zoom - 1)));
-      const diagram = measureProjectedDiagram(shell, frame.width, 302 + focus * 96, 450 + focus * 118);
+      const diagram = measureProjectedDiagram(shell, frame.width, 268 + focus * 88, 396 + focus * 108);
       const paintArt = (item: AnatomyPhase, art: HTMLImageElement, at: number, input: number, opacity: number) => {
         const ratio = art.naturalWidth / art.naturalHeight;
         const width = Math.min(diagram.width - 20, (diagram.height - 28) * ratio);

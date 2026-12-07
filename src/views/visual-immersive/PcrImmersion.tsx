@@ -3,6 +3,7 @@ import { useLiveReducedMotion } from '../../hooks/useLiveReducedMotion';
 import { advanceSynthesis, newBaseOpacity } from './pcrAnimation';
 import { positionImmersiveLabel } from './immersiveLayout';
 import { ImmersiveControls } from './immersiveStage';
+import { variaveisDaCasca } from './immersivePalette';
 
 /**
  * Cena imersiva da PCR: a molécula ocupa o palco inteiro e as cinco etapas da
@@ -53,10 +54,10 @@ export type TemaDaCena = 'caderno' | 'noite';
  */
 const PALETA = {
   noite: {
-    fundo: '#071b19', brilho: ['#285442', '#163b31', '#071b19'], luz: '#d1eaae13', anel: '#d0ebbb12', poeira: '#d4ecc9', poeiraGrande: '#ddf7c8',
-    atomo: { green: '#9acbb0', cyan: '#83c6ce', gold: '#e9ca7a', violet: '#c7a0e5', white: '#d6e9d6' },
-    esfera: ['#f6ffe8', '#284d42', '#071f1c'], reflexo: '#f6ffea', ponte: '#dcecc3', fio: '#eeffe833', texto: '#d8eddf', guia: '#d6ebcf66', ponto: '#ecffda',
-    calor: (h: number) => `rgba(${Math.round(28 + h * 55)},${Math.round(68 - h * 10)},38,.82)`,
+    fundo: '#152028', brilho: ['#273844', '#1d2a34', '#152028'], luz: '#b3cddb0c', anel: '#b3cddb10', poeira: '#b8c7d1', poeiraGrande: '#b3cddb',
+    atomo: { green: '#9acbb0', cyan: '#83c6ce', gold: '#e9ca7a', violet: '#c7a0e5', white: '#dbe6ee' },
+    esfera: ['#f4f8fb', '#2a3d4a', '#152028'], reflexo: '#f4f8fb', ponte: '#c6d8e3', fio: '#e8f1f72b', texto: '#ede9e7', guia: '#b8c7d180', ponto: '#ede9e7',
+    calor: (h: number) => `rgba(${Math.round(32 + h * 58)},${Math.round(52 - h * 8)},${Math.round(62 - h * 18)},.72)`,
   },
   caderno: {
     fundo: '#f6f0e3', brilho: ['#fffaf0', '#f3ebdb', '#ebe1cd'], luz: '#ffffff40', anel: '#2a211814', poeira: '#8a7d68', poeiraGrande: '#c9b99a',
@@ -334,7 +335,7 @@ export default function PcrImmersion({ onPractice, temaInicial }: { onPractice?:
   const fitaPronta = phase === 3 && (reduced || synthesisComplete);
   const label = semPrimers ? 'Fita molde' : fitaPronta ? 'Nova fita' : data.label;
   const detailText = semPrimers ? DETALHE_SEM_PRIMERS : fitaPronta ? DETALHE_FITA_PRONTA : data.detail;
-  return <section className="crivo-immersion" data-tema={tema} aria-label="Cena imersiva: reação em cadeia da polimerase">
+  return <section className="crivo-immersion" data-tema={tema} data-materia="biologia" data-sistema="biotecnologia" style={variaveisDaCasca('biologia', tema, 'biotecnologia') as React.CSSProperties} aria-label="Cena imersiva: reação em cadeia da polimerase">
     <ImmersiveControls phases={PCR_PHASES} state={{
       phase, goTo, paused, setPaused, reduced, tema,
       alternarTinta: () => setEscolhida(tema === 'noite' ? 'caderno' : 'noite'),

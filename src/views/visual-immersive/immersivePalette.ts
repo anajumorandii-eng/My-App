@@ -151,8 +151,9 @@ function noiteAnatomica(bg: string, panel: string, halo: string, accent: string,
   return { canvas, casca };
 }
 
-// O fundo acompanha o sistema estudado. As cores de fluxo e das estruturas
-// continuam sendo definidas pelos desenhos, onde têm significado fisiológico.
+// O fundo acompanha o sistema ou área de Biologia estudada, em degradê suave
+// sem contraste estourado. As cores de fluxo e das estruturas continuam sendo
+// definidas pelos desenhos, onde têm significado fisiológico.
 export const TINTAS_ANATOMICAS = {
   respiratorio: noiteAnatomica('#111e2d', '#182737', '#23364a', '#b1c9dc', '#b8c4cf'),
   circulatorio: noiteAnatomica('#26171e', '#2e1d26', '#3d2731', '#d9adb4', '#cdb7bc'),
@@ -162,8 +163,14 @@ export const TINTAS_ANATOMICAS = {
   nervoso: noiteAnatomica('#1b192b', '#242036', '#302945', '#c1b9de', '#c2bed3'),
   endocrino: noiteAnatomica('#272116', '#30291b', '#3d3322', '#d8c398', '#c9bfa9'),
   reprodutor: noiteAnatomica('#2a1c25', '#35232f', '#432d3c', '#d8b2c6', '#cbb9c4'),
-  linfatico: noiteAnatomica('#172724', '#1e302d', '#29403a', '#afccc3', '#b8cbc6'),
+  linfatico: noiteAnatomica('#15222c', '#1c2c38', '#263c4b', '#b0cad9', '#b8c7d1'),
   sensorial: noiteAnatomica('#191e2c', '#202839', '#2a354a', '#b8c6df', '#bec7d5'),
+  citologia: noiteAnatomica('#16222d', '#1e2d3b', '#293c4d', '#b4cde0', '#bcc8d4'),
+  bioquimica: noiteAnatomica('#241d17', '#2e251d', '#3b3026', '#dac2a2', '#cbbeb0'),
+  bioenergetica: noiteAnatomica('#261a16', '#30221d', '#3e2c26', '#deb6a4', '#cebcb4'),
+  genetica: noiteAnatomica('#1b1a2c', '#242238', '#312e4a', '#c4bfe3', '#c2bfd5'),
+  embriologia: noiteAnatomica('#271b22', '#31222b', '#3f2c37', '#dcb6c8', '#cabac3'),
+  biotecnologia: noiteAnatomica('#152028', '#1d2a34', '#273844', '#b3cddb', '#b8c7d1'),
 };
 export type SistemaAnatomico = keyof typeof TINTAS_ANATOMICAS;
 
