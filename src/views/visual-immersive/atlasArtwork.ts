@@ -7,6 +7,7 @@ export function paintAtlasFocus(
   { x, y, width, height }: OverlayBox,
   focus: number,
   paint: (surface: CanvasRenderingContext2D, x: number, y: number) => void,
+  point: AtlasPoint,
 ) {
   focusCanvas ??= document.createElement('canvas');
   const scale = ctx.getTransform().a;
@@ -23,7 +24,8 @@ export function paintAtlasFocus(
   surface.globalCompositeOperation = 'destination-in';
   surface.scale(width, height);
   // A máscara acompanha a ilustração inteira, inclusive quando o palco muda de tamanho.
-  const gradient = surface.createRadialGradient(.56, .49, .21, .56, .49, .73);
+  const [anchorX, anchorY] = point;
+  const gradient = surface.createRadialGradient(anchorX, anchorY, .21, anchorX, anchorY, .83);
   gradient.addColorStop(0, 'black');
   gradient.addColorStop(.3, 'black');
   gradient.addColorStop(.68, `rgba(0, 0, 0, ${1 - .47 * focus})`);

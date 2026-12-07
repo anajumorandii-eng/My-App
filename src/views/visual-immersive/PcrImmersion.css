@@ -385,6 +385,12 @@
   background: color-mix(in srgb, var(--panel) 58%, transparent);
 }
 
+.crivo-immersion[data-sistema][data-tema=noite] .cr-tool[aria-pressed=true] {
+  background: color-mix(in srgb, var(--accent) 24%, var(--panel));
+  border-color: color-mix(in srgb, var(--accent) 70%, transparent);
+  color: var(--ink);
+}
+
 .crivo-immersion[data-sistema][data-tema=noite] .cr-label {
   background: color-mix(in srgb, var(--panel) 66%, transparent);
   border: 1px solid color-mix(in srgb, var(--ink) 10%, transparent);

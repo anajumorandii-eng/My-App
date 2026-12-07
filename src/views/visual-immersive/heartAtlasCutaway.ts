@@ -169,7 +169,8 @@ export function paintAtlasCutaway(
   const w = h * aspect;
   const centerX = x + width * .5;
   const centerY = y + height * .5;
-  const alignedLeft = centerX - w * (.5 + (mitral[0] - .5) * focus);
+  const target = landmarkPoints[selected?.label ?? ''] ?? mitral;
+  const alignedLeft = centerX - w * (.5 + (target[0] - .5) * focus);
   const left = Math.min(x + width - margin - w, Math.max(x + margin, alignedLeft));
   const top = centerY - h * .5;
   const paint = (surface: CanvasRenderingContext2D, offsetX: number, offsetY: number) => {
@@ -192,11 +193,11 @@ export function paintAtlasCutaway(
   };
 
   if (focus > .01) {
-    paintAtlasFocus(ctx, { x: left, y: top, width: w, height: h }, focus, paint);
+    paintAtlasFocus(ctx, { x: left, y: top, width: w, height: h }, focus, paint, target);
   } else {
     paint(ctx, 0, 0);
   }
-  const [ax, ay] = warp(landmarkPoints[selected?.label ?? ''] ?? mitral, beat);
+  const [ax, ay] = warp(target, beat);
   const [mx, my] = warp(mitral, beat);
   return {
     label: { x: left + ax * w, y: top + ay * h },
