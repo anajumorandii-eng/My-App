@@ -2,13 +2,17 @@
   "schema_version": 1,
   "repository": "anajumorandii-eng/My-App",
   "branch": "main",
-  "source_commit": "3bdcbc2d53ef4b58cdce1619d38c4a9c45f4d347",
-  "generated_at_utc": "2026-12-08T21:42:24Z",
+  "source_commit": "01ae3df733c02d3640d80fba963e725701783c98",
+  "generated_at_utc": "2026-12-08T22:59:34Z",
   "changed_files": [
-    "src/views/visual-immersive/ChemistryReactionImmersion.tsx",
-    "src/views/visual-immersive/organicReactionChapters.ts",
-    "src/views/visual-immersive/organicReactionImmersion.test.tsx",
-    "src/views/visual-immersive/organicReactionModels.ts",
+    "src/views/visual-immersive/PhysicsDynamicsExtImmersion.tsx",
+    "src/views/visual-immersive/PhysicsDynamicsImmersion.tsx",
+    "src/views/visual-immersive/dynamicsChapters.ts",
+    "src/views/visual-immersive/dynamicsExtChapters.ts",
+    "src/views/visual-immersive/dynamicsExtModels.ts",
+    "src/views/visual-immersive/dynamicsImmersion.test.tsx",
+    "src/views/visual-immersive/dynamicsModels.ts",
+    "src/views/visual-immersive/physics3d.ts",
     "src/views/visual-immersive/registry.ts"
   ],
   "next_session": {
