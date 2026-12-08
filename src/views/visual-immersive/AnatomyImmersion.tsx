@@ -3,8 +3,9 @@ import { connectProjectedLabel, measureProjectedDiagram } from './immersiveLayou
 import { PLATE_PARTICLES, paintBackdrop, ImmersiveShell, useImmersiveCanvas, useImmersiveState, type ImmersivePhase } from './immersiveStage';
 import { paintAtlasFocus, type AtlasPoint } from './atlasArtwork';
 import { atlasReliefPoint, paintAtlasRelief } from './atlasReliefRenderer';
-import { REST_BEAT } from './atlasRelief';
+import { REST_BEAT, type ReliefLayout } from './atlasRelief';
 import { useAtlasReliefs } from './useAtlasReliefs';
+import { loadAtlasCut, type LoadedCut } from './atlasPieces';
 import type { SistemaAnatomico } from './immersivePalette';
 import './AnatomyImmersion.css';
 
@@ -12,6 +13,10 @@ export interface AnatomyFrame {
   ctx: CanvasRenderingContext2D;
   image: HTMLImageElement;
   progress: number;
+  /** Quantas voltas a etapa já deu; zero em movimento reduzido. */
+  loop: number;
+  /** Recortes móveis da ilustração, quando ela tem (ver `atlasPieces.ts`). */
+  pieces?: LoadedCut;
   still: boolean;
   value: number;
   dark: boolean;
@@ -22,7 +27,8 @@ export type AnatomyPhase = ImmersivePhase & {
   diagram: string;
   object?: string;
   anchor: AtlasPoint;
-  paint: (frame: AnatomyFrame) => void;
+  /** Devolve as peças móveis do quadro, quando há, para o relevo acompanhá-las. */
+  paint: (frame: AnatomyFrame) => ReliefLayout | void;
   duration?: number;
   snapshot?: number;
   control?: {
@@ -58,10 +64,11 @@ export function AnatomyImmersion({ chapter }: { chapter: AnatomyChapter }) {
   const reading = phase.control?.reading(value);
   const labelId = useId();
   const images = useRef(new Map<string, HTMLImageElement>());
+  const cuts = useRef(new Map<string, LoadedCut>());
   const reliefs = useAtlasReliefs(chapter.phases.map(item => artUrl(item.art)));
   const hotspot = useRef<HTMLButtonElement>(null);
   const phaseTime = useRef<number | null>(null);
-  const previousArt = useRef<{ phase: AnatomyPhase; progress: number; value: number } | null>(null);
+  const previousArt = useRef<{ phase: AnatomyPhase; progress: number; loop: number; value: number } | null>(null);
   const outgoingArt = useRef<typeof previousArt.current>(null);
   const position = useRef<{x: number; y: number} | null>(null);
   const pointerOrigin = useRef<{x: number; y: number} | null>(null);
@@ -74,7 +81,13 @@ export function AnatomyImmersion({ chapter }: { chapter: AnatomyChapter }) {
       loaded.set(art, image);
     }
     images.current = loaded;
-    return () => { images.current = new Map(); };
+    const pieces = new Map<string, LoadedCut>();
+    for (const art of loaded.keys()) {
+      const cut = loadAtlasCut(artUrl(art));
+      if (cut) pieces.set(art, cut);
+    }
+    cuts.current = pieces;
+    return () => { images.current = new Map(); cuts.current = new Map(); };
   }, [chapter]);
 
   const refs = useImmersiveCanvas({
@@ -89,8 +102,10 @@ export function AnatomyImmersion({ chapter }: { chapter: AnatomyChapter }) {
       if (previousArt.current?.phase !== phase) outgoingArt.current = previousArt.current;
       const age = frame.elapsed - phaseTime.current;
       const cycle = age / (phase.duration ?? 5.6);
-      const progress = state.reduced || (frame.still && cycle === 0) ? phase.snapshot ?? .48 : cycle % 1;
-      previousArt.current = { phase, progress, value };
+      const fixed = state.reduced || (frame.still && cycle === 0);
+      const progress = fixed ? phase.snapshot ?? .48 : cycle % 1;
+      const loop = fixed ? 0 : Math.floor(cycle);
+      previousArt.current = { phase, progress, loop, value };
 
       const focus = Math.min(1, Math.max(0, 4 * (frame.zoom - 1)));
       // Giro do relevo: a deriva lenta da PCR mais o arraste, contido em ±0,3 rad
@@ -105,7 +120,7 @@ export function AnatomyImmersion({ chapter }: { chapter: AnatomyChapter }) {
         pitch: (lift + .07 * Math.sin(frame.elapsed * .31 + 1.3)) * settle,
       };
       const diagram = measureProjectedDiagram(shell, frame.width, 268 + focus * 126, 396 + focus * 168);
-      const paintArt = (item: AnatomyPhase, art: HTMLImageElement, at: number, input: number, opacity: number, entryScale = 1) => {
+      const paintArt = (item: AnatomyPhase, art: HTMLImageElement, at: number, turn: number, input: number, opacity: number, entryScale = 1) => {
         const ratio = art.naturalWidth / art.naturalHeight;
         const availableWidth = (diagram.width - 20) * (frame.mobile ? .84 + .16 * focus : 1);
         const width = Math.min(availableWidth, (diagram.height - 28) * ratio) * entryScale;
@@ -118,18 +133,17 @@ export function AnatomyImmersion({ chapter }: { chapter: AnatomyChapter }) {
           ctx.save();
           ctx.translate(x - ox, y - oy);
           ctx.scale(width, height);
-          item.paint({ ctx, image: art, progress: at, value: input, still: frame.still, dark: frame.tema === 'noite' });
+          const layout = item.paint({ ctx, image: art, pieces: cuts.current.get(item.art), progress: at, loop: turn, value: input, still: frame.still, dark: frame.tema === 'noite' });
           ctx.restore();
+          return layout;
         };
 
         const box = { x, y, width, height };
         frame.ctx.save();
         frame.ctx.globalAlpha = opacity;
         const relief = reliefs.current.get(artUrl(item.art));
-        paintAtlasRelief(frame.ctx, box, relief, pose, REST_BEAT, surface => {
-          if (focus > .01) paintAtlasFocus(surface, box, focus, paint, item.anchor);
-          else paint(surface, 0, 0);
-        });
+        paintAtlasRelief(frame.ctx, box, relief, pose, REST_BEAT, surface =>
+          focus > .01 ? paintAtlasFocus(surface, box, focus, paint, item.anchor) : paint(surface, 0, 0));
         frame.ctx.restore();
         return atlasReliefPoint(box, relief, pose, REST_BEAT, item.anchor);
       };
@@ -139,11 +153,11 @@ export function AnatomyImmersion({ chapter }: { chapter: AnatomyChapter }) {
       let opacity = 1;
       if (!frame.still && age < .48 && outgoing && oldImage?.complete && oldImage.naturalWidth) {
         opacity = 1 - (1 - age / .48) ** 2;
-        paintArt(outgoing.phase, oldImage, outgoing.progress, outgoing.value, 1 - opacity);
+        paintArt(outgoing.phase, oldImage, outgoing.progress, outgoing.loop, outgoing.value, 1 - opacity);
       } else {
         outgoingArt.current = null;
       }
-      const anchor = paintArt(phase, image, progress, value, opacity, .88 + .12 * opacity);
+      const anchor = paintArt(phase, image, progress, loop, value, opacity, .88 + .12 * opacity);
       position.current = anchor;
       connectProjectedLabel(frame.ctx, frame.pal, shell, hotspot.current, diagram, anchor, 12, frame);
     },

@@ -2,8 +2,8 @@ import type { OverlayBox } from './immersiveLayout';
 import { atlasTurn, paintAtlasTurned, type AtlasPoint } from './atlasArtwork';
 import {
   RELIEF_DEPTH, RELIEF_DISTANCE, RELIEF_FIT, RELIEF_MARGIN, RELIEF_REST,
-  projectRelief, reliefRotation, sampleDepth, unwarpPoint,
-  type ReliefBeat, type ReliefPose, type ReliefWarp,
+  composeDepth, projectRelief, reliefRotation, sampleDepth, unwarpPoint,
+  type DepthGrid, type ReliefBeat, type ReliefLayout, type ReliefPose, type ReliefWarp,
 } from './atlasRelief';
 
 export const RELIEF_VERTEX_SHADER = `
@@ -63,15 +63,22 @@ void main() {
 }`;
 
 export type AtlasRelief = {
-  /** Pinta `draw` (a ilustração plana, com os sobrepostos) em relevo; `false` se o WebGL falhar. */
+  /**
+   * Pinta `draw` (a ilustração plana, com os sobrepostos) em relevo; `false` se
+   * o WebGL falhar. Se `draw` devolve as peças móveis do quadro, o relevo
+   * acompanha as peças (ver `composeDepth`).
+   */
   paint: (ctx: CanvasRenderingContext2D, box: OverlayBox, pose: ReliefPose, beat: ReliefBeat,
-    draw: (surface: CanvasRenderingContext2D) => void) => boolean;
+    draw: ReliefDraw) => boolean;
   /** Onde um ponto já deformado da ilustração cai na tela. */
   point: (box: OverlayBox, pose: ReliefPose, beat: ReliefBeat, point: AtlasPoint) => { x: number; y: number };
 };
 
+export type ReliefDraw = (surface: CanvasRenderingContext2D) => ReliefLayout | void;
+
 export type ReliefRenderer = {
-  load: (url: string, warp: ReliefWarp, signal: AbortSignal) => Promise<AtlasRelief>;
+  /** `plateUrl`: o mapa do fundo sem as peças móveis, quando a ilustração as tem. */
+  load: (url: string, warp: ReliefWarp, signal: AbortSignal, plateUrl?: string) => Promise<AtlasRelief>;
   dispose: () => void;
 };
 
@@ -84,7 +91,7 @@ function compile(gl: WebGLRenderingContext, type: number, source: string) {
   return shader;
 }
 
-async function readDepth(url: string, signal: AbortSignal) {
+async function readDepth(url: string, signal: AbortSignal): Promise<DepthGrid> {
   const response = await fetch(url, { signal });
   if (!response.ok) throw new Error(`relevo ${response.status}`);
   const bitmap = await createImageBitmap(await response.blob(), { colorSpaceConversion: 'none', premultiplyAlpha: 'none' });
@@ -187,8 +194,8 @@ export function createReliefRenderer(): ReliefRenderer | null {
   const art = texture(0);
   let disposed = false;
 
-  const load: ReliefRenderer['load'] = async (url, warp, signal) => {
-    const map = await readDepth(url, signal);
+  const load: ReliefRenderer['load'] = async (url, warp, signal, plateUrl) => {
+    const [map, plate] = await Promise.all([readDepth(url, signal), plateUrl ? readDepth(plateUrl, signal) : null]);
     signal.throwIfAborted();
     if (disposed) throw new Error('relevo descartado');
     const aspect = map.width / map.height;
@@ -229,12 +236,37 @@ export function createReliefRenderer(): ReliefRenderer | null {
     const depthBuffer = buffer(context.ARRAY_BUFFER, depths);
     const indexBuffer = buffer(context.ELEMENT_ARRAY_BUFFER, indices);
     const normals = texture(1);
-    context.pixelStorei(context.UNPACK_PREMULTIPLY_ALPHA_WEBGL, false);
-    context.texImage2D(context.TEXTURE_2D, 0, context.RGBA, map.width, map.height, 0, context.RGBA, context.UNSIGNED_BYTE,
-      normalMap(map.depth, map.width, map.height, aspect));
+    const uploadNormals = (grid: DepthGrid) => {
+      context.activeTexture(context.TEXTURE1);
+      context.bindTexture(context.TEXTURE_2D, normals);
+      context.pixelStorei(context.UNPACK_PREMULTIPLY_ALPHA_WEBGL, false);
+      context.texImage2D(context.TEXTURE_2D, 0, context.RGBA, grid.width, grid.height, 0, context.RGBA, context.UNSIGNED_BYTE,
+        normalMap(grid.depth, grid.width, grid.height, aspect));
+    };
+    uploadNormals(map);
+
+    // Relevo do quadro: o mapa original, ou o fundo com as peças onde elas estão.
+    // Recompor custa uns milissegundos; por isso só acontece quando alguma peça
+    // muda de lugar, e na metade da resolução do mapa.
+    let current: DepthGrid = map;
+    let currentKey = '';
+    const reshape = (layout: ReliefLayout | null) => {
+      const key = layout && plate ? layout.key : '';
+      if (key === currentKey) return;
+      currentKey = key;
+      current = layout && plate
+        ? composeDepth(map, plate, layout, Math.max(64, Math.round(map.width / 2)), Math.max(64, Math.round(map.height / 2)))
+        : map;
+      for (let index = 0; index < depths.length; index++) {
+        depths[index] = sampleDepth(current.depth, current.width, current.height, [sources[index * 2], sources[index * 2 + 1]]);
+      }
+      context.bindBuffer(context.ARRAY_BUFFER, depthBuffer);
+      context.bufferData(context.ARRAY_BUFFER, depths, context.DYNAMIC_DRAW);
+      uploadNormals(current);
+    };
 
     const point: AtlasRelief['point'] = (box, pose, beat, shown) => {
-      const depth = sampleDepth(map.depth, map.width, map.height, unwarpPoint(shown, warp, beat));
+      const depth = sampleDepth(current.depth, current.width, current.height, unwarpPoint(shown, warp, beat));
       const p = projectRelief(shown, depth, aspect, pose);
       return { x: box.x + box.width / 2 + p.x * box.height, y: box.y + box.height / 2 - p.y * box.height };
     };
@@ -252,7 +284,7 @@ export function createReliefRenderer(): ReliefRenderer | null {
       if (!flat) return false;
       flat.setTransform(flatWidth / box.width, 0, 0, flatHeight / box.height, -box.x * flatWidth / box.width, -box.y * flatHeight / box.height);
       flat.clearRect(box.x, box.y, box.width, box.height);
-      draw(flat);
+      reshape(draw(flat) || null);
 
       const outWidth = box.width + margin * 2, outHeight = box.height + margin * 2;
       const pixelWidth = Math.min(2048, Math.ceil(outWidth * ratio)), pixelHeight = Math.min(2048, Math.ceil(outHeight * ratio));
@@ -305,7 +337,7 @@ export function createReliefRenderer(): ReliefRenderer | null {
  */
 export function paintAtlasRelief(
   ctx: CanvasRenderingContext2D, box: OverlayBox, relief: AtlasRelief | null | undefined,
-  pose: ReliefPose, beat: ReliefBeat, draw: (surface: CanvasRenderingContext2D) => void,
+  pose: ReliefPose, beat: ReliefBeat, draw: ReliefDraw,
 ) {
   if (relief?.paint(ctx, box, pose, beat, draw)) return;
   paintAtlasTurned(ctx, box, pose.yaw, draw);

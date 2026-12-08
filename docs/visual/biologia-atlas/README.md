@@ -20,3 +20,34 @@ Capítulos de Biologia em **pranchas autorais em corte com fundo transparente** 
 | Ligação Gênica | `linkage-coupled.webp`: loci próximos no mesmo cromossomo migrando juntos sem permuta (`50% · 50%`). `linkage-recombination.webp`: quiasma no paquíteno trocando segmentos nas cromátides internas e gerando gametas recombinantes (`UR ≤ 50%`). | [Genes ligados (834 px · noite)](ligacao-sem-permuta-noite-834.jpg), [Quiasma e recombinação (390 px · noite)](ligacao-recombinacao-noite-390.jpg) |
 
 Todas as etapas foram verificadas em Chromium nas rotas reais (`/visual?summary=...`) em 834 px (claro e escuro) e 390 px (escuro), com `overflowX === 0`, sem colisão entre título e leitura e sem salto de rolagem na alternância de tema.
+
+## Separação e junção nas próprias ilustrações
+
+As oito pranchas em que o fenômeno é uma separação ou uma junção agora movem as
+peças da pintura, como as fitas na PCR, em vez de só passar brilhos e setas por
+cima de um desenho parado:
+
+| Prancha | Movimento | Ciclo |
+| --- | --- | --- |
+| `mitosis.webp` | Cromátides irmãs encostadas na placa equatorial são levadas para polos opostos. | Segura e dissolve |
+| `dna-replication.webp` | A forquilha abre: os dois ramos giram em torno do ponto de abertura. | Segura e dissolve |
+| `mendel-cross.webp` | As duas plantas se inclinam uma para a outra e só depois a vagem da F1 aparece. | Vaivém |
+| `abo-agglutination.webp` | Os anticorpos puxam as hemácias de fora contra a do centro. | Segura e dissolve |
+| `mendel2-assortment.webp` | Os homólogos de cada par vão para polos opostos; a cada volta o par menor troca de lado (`1 : 1 : 1 : 1`). | Segura e dissolve |
+| `sex-linked-xy.webp` | O Y vem parear com o X pelas pontas claras e volta. | Vaivém |
+| `sex-linked-inheritance.webp` | Os espermatozoides nadam em direção ao ovócito e os quatro filhos surgem um a um. | Segura e dissolve |
+| `linkage-coupled.webp` | Os homólogos se separam inteiros, cada um levando as duas faixas ligadas. | Segura e dissolve |
+
+"Segura e dissolve" é para o que não volta atrás na biologia: desfazer a anáfase
+ensinaria o processo ao contrário. O vaivém fica para o que é de fato ida e
+volta, ou onde as peças já se tocam no desenho e a dissolução sobreporia duas
+cópias. Os brilhos e anéis de destaque acompanham a peça que destacam. Em
+movimento reduzido, cada etapa mostra o estado que o texto descreve.
+
+Os recortes saem de `scripts/recortar-pecas-atlas.py`; o método está em
+`public/visual-assets/RELEVO.md`. Ficaram parados, por ora, os cortes em que
+separar a peça exigiria pintar o que está atrás dela (meiose com quiasmas
+cruzados, transcrição, nódulo) e os ecossistemas, que pedem outro tipo de
+movimento.
+
+![Quatro momentos de cada uma das oito pranchas](pecas-moveis-quadros.jpg)

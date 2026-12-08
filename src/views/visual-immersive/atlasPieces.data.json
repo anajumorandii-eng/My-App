@@ -1,0 +1,71 @@
+{
+  "/visual-assets/biology-atlas/abo-agglutination.webp": {
+    "plate": "/visual-assets/biology-atlas/pieces/abo-agglutination/plate.webp",
+    "pieces": {
+      "top": [0.2675, 0.00525, 0.29333, 0.33054],
+      "left": [0.005, 0.35257, 0.26417, 0.30535],
+      "right": [0.56, 0.35152, 0.2675, 0.3022],
+      "bottom": [0.28917, 0.67366, 0.24333, 0.32109],
+      "abUpperLeft": [0.19667, 0.23715, 0.16, 0.20986],
+      "abUpperRight": [0.46917, 0.2361, 0.15833, 0.20672],
+      "abLowerLeft": [0.20083, 0.56768, 0.15917, 0.20986],
+      "abLowerRight": [0.46917, 0.56243, 0.15833, 0.20776]
+    }
+  },
+  "/visual-assets/biology-atlas/dna-replication.webp": {
+    "plate": "/visual-assets/biology-atlas/pieces/dna-replication/plate.webp",
+    "pieces": {
+      "upper": [0.46833, 0.00513, 0.52833, 0.49551],
+      "lower": [0.46833, 0.49422, 0.50833, 0.50064]
+    }
+  },
+  "/visual-assets/biology-atlas/linkage-coupled.webp": {
+    "plate": "/visual-assets/biology-atlas/pieces/linkage-coupled/plate.webp",
+    "pieces": {
+      "red": [0.25333, 0.00659, 0.18583, 0.98681],
+      "blue": [0.56167, 0.00659, 0.18583, 0.98681]
+    }
+  },
+  "/visual-assets/biology-atlas/mendel-cross.webp": {
+    "plate": null,
+    "pieces": {
+      "purple": [0.00417, 0.01542, 0.47167, 0.78173],
+      "white": [0.49667, 0.00474, 0.5, 0.77699],
+      "pod": [0.2, 0.77224, 0.67917, 0.22301]
+    }
+  },
+  "/visual-assets/biology-atlas/mendel2-assortment.webp": {
+    "plate": "/visual-assets/biology-atlas/pieces/mendel2-assortment/plate.webp",
+    "pieces": {
+      "red": [0.26, 0.00516, 0.20333, 0.59236],
+      "blue": [0.5375, 0.00516, 0.20667, 0.59236],
+      "green": [0.28167, 0.62848, 0.18083, 0.36636],
+      "brown": [0.54, 0.63055, 0.17917, 0.36429]
+    }
+  },
+  "/visual-assets/biology-atlas/mitosis.webp": {
+    "plate": "/visual-assets/biology-atlas/pieces/mitosis/plate.webp",
+    "pieces": {
+      "left": [0.30833, 0.10152, 0.18083, 0.78934],
+      "right": [0.5125, 0.10279, 0.1775, 0.7868]
+    }
+  },
+  "/visual-assets/biology-atlas/sex-linked-inheritance.webp": {
+    "plate": "/visual-assets/biology-atlas/pieces/sex-linked-inheritance/plate.webp",
+    "pieces": {
+      "spermX": [0.54, 0.01391, 0.165, 0.48673],
+      "spermY": [0.74333, 0.01391, 0.16583, 0.48673],
+      "child1": [0.00333, 0.62832, 0.23167, 0.34766],
+      "child2": [0.25, 0.62705, 0.23167, 0.35019],
+      "child3": [0.49583, 0.62832, 0.23167, 0.34766],
+      "child4": [0.73667, 0.59798, 0.26, 0.39697]
+    }
+  },
+  "/visual-assets/biology-atlas/sex-linked-xy.webp": {
+    "plate": null,
+    "pieces": {
+      "x": [0.00868, 0.00917, 0.33623, 0.98333],
+      "y": [0.7256, 0.00667, 0.26464, 0.44417]
+    }
+  }
+}

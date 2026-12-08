@@ -122,3 +122,69 @@ export function sampleDepth(depth: Float32Array, width: number, height: number, 
   const bottom = depth[y1 * width + x0] * (1 - fx) + depth[y1 * width + x1] * fx;
   return top * (1 - fy) + bottom * fy;
 }
+
+export interface DepthGrid {
+  depth: Float32Array;
+  width: number;
+  height: number;
+}
+
+/** Máscara de uma peça em baixa resolução: de 0 (fundo) a 255 (peça), com borda esfumada. */
+export interface PieceMask {
+  data: Uint8Array;
+  width: number;
+  height: number;
+}
+
+/** Uma peça no quadro atual: onde ela fica e de onde cada ponto dela veio. */
+export interface ReliefPiece {
+  /** Caixa do recorte na ilustração parada (x, y, largura, altura). */
+  box: readonly [number, number, number, number];
+  mask: PieceMask;
+  /** Leva um ponto da tela de volta ao ponto da ilustração parada. */
+  source: (point: ReliefPoint) => ReliefPoint;
+}
+
+/** Peças móveis do quadro; `key` muda quando alguma peça muda de lugar. */
+export interface ReliefLayout {
+  key: string;
+  pieces: readonly ReliefPiece[];
+}
+
+/**
+ * Relevo de um quadro com peças móveis: o fundo sem as peças e, por cima, a
+ * profundidade original de cada peça levada até onde ela está. A última peça
+ * fica na frente, como no desenho.
+ */
+function sampleMask({ data, width, height }: PieceMask, x: number, y: number) {
+  const x0 = Math.floor(x), y0 = Math.floor(y);
+  const at = (cx: number, cy: number) => cx < 0 || cy < 0 || cx >= width || cy >= height ? 0 : data[cy * width + cx];
+  const fx = x - x0, fy = y - y0;
+  const top = at(x0, y0) * (1 - fx) + at(x0 + 1, y0) * fx;
+  const bottom = at(x0, y0 + 1) * (1 - fx) + at(x0 + 1, y0 + 1) * fx;
+  return (top * (1 - fy) + bottom * fy) / 255;
+}
+
+export function composeDepth(original: DepthGrid, plate: DepthGrid, layout: ReliefLayout, width: number, height: number): DepthGrid {
+  const depth = new Float32Array(width * height);
+  for (let y = 0; y < height; y++) {
+    const v = y / (height - 1);
+    for (let x = 0; x < width; x++) {
+      const u = x / (width - 1);
+      // Do fundo para a frente: cada peça cobre o que está atrás na medida da
+      // sua máscara, então a borda é uma rampa, não um degrau.
+      let value = sampleDepth(plate.depth, plate.width, plate.height, [u, v]);
+      for (const { box, mask, source } of layout.pieces) {
+        const [su, sv] = source([u, v]);
+        const mx = (su - box[0]) / box[2] * mask.width - .5;
+        const my = (sv - box[1]) / box[3] * mask.height - .5;
+        if (mx <= -1 || my <= -1 || mx >= mask.width || my >= mask.height) continue;
+        const weight = sampleMask(mask, mx, my);
+        if (weight <= 0) continue;
+        value += (sampleDepth(original.depth, original.width, original.height, [su, sv]) - value) * weight;
+      }
+      depth[y * width + x] = value;
+    }
+  }
+  return { depth, width, height };
+}

@@ -1,0 +1,232 @@
+#!/usr/bin/env python3
+"""Recorta as peças móveis das ilustrações de atlas.
+
+Cada ilustração listada em `scripts/pecas-atlas.json` vira:
+
+- `<pasta>/pieces/<nome>/plate.webp`: a ilustração sem as peças. Onde a peça
+  ficava sobre fundo transparente, o buraco fica transparente. Onde ficava
+  sobre outra pintura (cromossomos dentro da célula), o buraco é preenchido
+  por inpainting. Sem isso, a cópia parada continuaria visível embaixo da peça
+  que se move.
+- `<pasta>/pieces/<nome>/<peça>.webp`: cada peça recortada na própria caixa.
+- `<pasta>/pieces/<nome>/plate-depth.webp`: o mapa de profundidade do fundo,
+  no formato de `public/visual-assets/RELEVO.md`, sem o relevo das peças.
+- `src/views/visual-immersive/atlasPieces.data.json`: a caixa de cada peça, em
+  coordenadas 0..1 da ilustração, que a cena usa para encaixar o recorte.
+
+Modos de máscara (campo `mask` de cada peça):
+
+- `seed`: o componente opaco que contém o ponto `at`. Com `open`, uma abertura
+  morfológica desse raio corta as linhas finas (fibras do fuso) antes de
+  separar o componente, e o recorte é refeito por dentro do alfa original.
+- `ink`: dentro do polígono `area`, o que tem cor fora da faixa quente do fundo
+  creme e das fibras (`warm`, `sat`) ou é escuro (`val`), com a mesma abertura
+  opcional `open` para descartar fibras. `extra` acrescenta círculos `[x, y, r]`
+  para partes da peça que têm a cor do fundo, como o centrômero. Serve para peças
+  pintadas sobre outra pintura, como os cromossomos dentro da célula.
+- `polygon`: o alfa dentro do polígono `area`. Corte geométrico, para peças
+  que continuam outra pintura (os ramos da forquilha do DNA).
+
+Requer numpy, pillow e opencv-python-headless. Uso:
+
+    python3 scripts/recortar-pecas-atlas.py            # todas
+    python3 scripts/recortar-pecas-atlas.py mitosis    # só as que contêm o nome
+"""
+import json
+import re
+import sys
+from pathlib import Path
+
+import cv2
+import numpy as np
+from PIL import Image
+
+ROOT = Path(__file__).resolve().parent.parent
+CONFIG = ROOT / 'scripts' / 'pecas-atlas.json'
+MANIFEST = ROOT / 'src' / 'views' / 'visual-immersive' / 'atlasPieces.data.json'
+
+
+def disk(radius):
+    size = 2 * radius + 1
+    return cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (size, size))
+
+
+def polygon_mask(shape, area):
+    h, w = shape
+    mask = np.zeros(shape, np.uint8)
+    points = np.array([[x * w, y * h] for x, y in area], np.int32)
+    cv2.fillPoly(mask, [points], 1)
+    return mask
+
+
+def seed_mask(alpha, piece):
+    solid = (alpha > 40).astype(np.uint8)
+    radius = piece.get('open', 0)
+    work = cv2.morphologyEx(solid, cv2.MORPH_OPEN, disk(radius)) if radius else solid
+    if 'area' in piece:
+        work &= polygon_mask(alpha.shape, piece['area'])
+    count, labels = cv2.connectedComponents(work, connectivity=8)
+    h, w = alpha.shape
+    x, y = int(piece['at'][0] * w), int(piece['at'][1] * h)
+    label = labels[y, x]
+    if label == 0:
+        ys, xs = np.nonzero(labels)
+        nearest = np.argmin((xs - x) ** 2 + (ys - y) ** 2)
+        label = labels[ys[nearest], xs[nearest]]
+    mask = (labels == label).astype(np.uint8)
+    if radius:
+        mask = cv2.dilate(mask, disk(radius + 1)) & solid
+    return mask
+
+
+def ink_mask(rgba, piece):
+    hsv = cv2.cvtColor(np.ascontiguousarray(rgba[..., :3]), cv2.COLOR_RGB2HSV)
+    hue = hsv[..., 0]
+    sat = hsv[..., 1] / 255
+    val = hsv[..., 2] / 255
+    # O fundo dessas pinturas é creme e as fibras são castanhas: as duas ficam na
+    # faixa quente de matiz. A peça é o que tem cor fora dela ou é escuro.
+    warm_low, warm_high = piece.get('warm', [8, 30])
+    colored = (sat > piece.get('sat', .1)) & ((hue < warm_low) | (hue > warm_high))
+    ink = (colored | (val < piece.get('val', .62))) & (rgba[..., 3] > 40)
+    ink = ink.astype(np.uint8) & polygon_mask(ink.shape, piece['area'])
+    if piece.get('open'):
+        ink = cv2.morphologyEx(ink, cv2.MORPH_OPEN, disk(piece['open']))
+    ink = cv2.morphologyEx(ink, cv2.MORPH_CLOSE, disk(piece.get('close', 2)))
+    count, labels, stats, _ = cv2.connectedComponentsWithStats(ink, connectivity=8)
+    minimum = piece.get('min', .002) * ink.size
+    keep = np.zeros_like(ink)
+    for label in range(1, count):
+        if stats[label, cv2.CC_STAT_AREA] >= minimum:
+            keep[labels == label] = 1
+    # Furos pequenos são brilho da própria peça; furos grandes são fundo cercado
+    # (o vão entre os braços do cromossomo) e continuam fora.
+    contours, _ = cv2.findContours(keep, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_NONE)
+    filled = np.zeros_like(keep)
+    cv2.drawContours(filled, contours, -1, 1, cv2.FILLED)
+    holes = filled & (1 - keep)
+    count, labels, stats, _ = cv2.connectedComponentsWithStats(holes, connectivity=4)
+    for label in range(1, count):
+        if stats[label, cv2.CC_STAT_AREA] < piece.get('hole', .0004) * ink.size:
+            keep[labels == label] = 1
+    h, w = keep.shape
+    # Partes da peça da mesma cor do fundo (o centrômero claro) entram como círculo.
+    for x, y, r in piece.get('extra', []):
+        cv2.circle(keep, (int(x * w), int(y * h)), int(r * w), 1, cv2.FILLED)
+    return keep
+
+
+def write_plate_depth(source, folder, removed):
+    """Mapa de profundidade do fundo, sem o relevo das peças.
+
+    O relevo da cena é fixo, mas as peças andam: com o mapa original, a luz
+    rasante desenhava o contorno do cromossomo onde ele estava antes, e a peça
+    que chegava ficava com sombra de outra forma. A cena monta o relevo de cada
+    quadro com este fundo mais a profundidade da peça levada junto com ela.
+    """
+    depth_file = source.with_name(source.stem + '-depth.webp')
+    encoded = np.array(Image.open(depth_file).convert('RGB')).astype(np.uint16)
+    depth = encoded[..., 0] * 256 + encoded[..., 1]
+    dh, dw = depth.shape
+    hole = cv2.resize(removed, (dw, dh), interpolation=cv2.INTER_NEAREST)
+    hole = cv2.dilate(hole, disk(3))
+    filled = cv2.inpaint(depth.astype(np.uint16), hole, 7, cv2.INPAINT_TELEA).astype(np.float32)
+    smooth = cv2.GaussianBlur(filled, (0, 0), 4)
+    soft = cv2.GaussianBlur(hole.astype(np.float32), (0, 0), 2)
+    result = np.clip(np.round(smooth * soft + depth * (1 - soft)), 0, 65535).astype(np.uint16)
+    out = np.zeros((dh, dw, 3), np.uint8)
+    out[..., 0] = result >> 8
+    out[..., 1] = result & 255
+    Image.fromarray(out).save(folder / 'plate-depth.webp', lossless=True)
+
+
+def cut(entry):
+    source = ROOT / 'public' / entry['art'].lstrip('/')
+    rgba = np.array(Image.open(source).convert('RGBA'))
+    h, w = rgba.shape[:2]
+    alpha = rgba[..., 3]
+    folder = source.parent / 'pieces' / source.stem
+    folder.mkdir(parents=True, exist_ok=True)
+    removed = np.zeros((h, w), np.uint8)
+    pieces = {}
+    for piece in entry['pieces']:
+        kind = piece['mask']
+        if kind == 'seed':
+            mask = seed_mask(alpha, piece)
+        elif kind == 'ink':
+            mask = ink_mask(rgba, piece)
+        elif kind == 'polygon':
+            mask = (alpha > 0).astype(np.uint8) & polygon_mask((h, w), piece['area'])
+        else:
+            raise SystemExit(f"{entry['art']}: modo de máscara desconhecido: {kind}")
+        if not mask.any():
+            raise SystemExit(f"{entry['art']}: a peça {piece['name']} saiu vazia")
+        mask = cv2.dilate(mask, disk(piece.get('grow', 1)))
+        removed |= mask
+        soft = cv2.GaussianBlur(mask.astype(np.float32), (0, 0), .8)
+        out = rgba.copy()
+        out[..., 3] = (alpha * np.clip(soft * 1.4, 0, 1)).astype(np.uint8)
+        ys, xs = np.nonzero(out[..., 3] > 0)
+        x0, x1, y0, y1 = xs.min(), xs.max() + 1, ys.min(), ys.max() + 1
+        Image.fromarray(out[y0:y1, x0:x1]).save(folder / f"{piece['name']}.webp", lossless=False, quality=92, alpha_quality=100, method=6)
+        pieces[piece['name']] = [round(x0 / w, 5), round(y0 / h, 5), round((x1 - x0) / w, 5), round((y1 - y0) / h, 5)]
+
+    plate = rgba.copy()
+    hole = cv2.dilate(removed, disk(2))
+    if entry.get('inpaint'):
+        # Só se preenche onde havia pintura atrás: fora dela o buraco é transparente.
+        behind = cv2.erode((alpha > 200).astype(np.uint8), disk(3))
+        fill = hole & behind
+        # O inpainting na resolução cheia esticava as fibras para dentro do buraco
+        # e deixava borrões em forma de seta. Em 1/6 da resolução as fibras somem
+        # e sobra só a cor do citoplasma, que volta ampliada. O pontilhado do papel
+        # é ruído com a mesma amplitude do grão em volta: copiar o grão de uma
+        # faixa vizinha trazia junto pedaços de fibra.
+        small = cv2.resize(np.ascontiguousarray(rgba[..., :3]), (w // 6, h // 6), interpolation=cv2.INTER_AREA)
+        small_hole = cv2.resize(cv2.dilate(fill, disk(6)), (w // 6, h // 6), interpolation=cv2.INTER_NEAREST)
+        small = cv2.inpaint(small, small_hole, 5, cv2.INPAINT_TELEA)
+        rgb = cv2.resize(small, (w, h), interpolation=cv2.INTER_CUBIC).astype(np.float32)
+        gray = rgba[..., :3].astype(np.float32).mean(axis=2)
+        ring = cv2.dilate(fill, disk(14)) & (1 - cv2.dilate(fill, disk(4))) & behind
+        # Desvio robusto (MAD): o desvio padrão simples somava as fibras ao grão
+        # e o remendo saía como areia.
+        detail = (gray - cv2.GaussianBlur(gray, (0, 0), 2))[ring == 1]
+        amplitude = 1.4826 * float(np.median(np.abs(detail - np.median(detail)))) if detail.size else 2
+        noise = cv2.GaussianBlur(np.random.default_rng(7).normal(0, 1, (h, w)).astype(np.float32), (0, 0), .7)
+        noise *= amplitude / max(float(noise.std()), 1e-6)
+        rgb = np.clip(rgb + noise[..., None], 0, 255).astype(np.uint8)
+        soft = cv2.GaussianBlur(fill.astype(np.float32), (0, 0), 2)[..., None]
+        plate[..., :3] = (rgb * soft + rgba[..., :3] * (1 - soft)).astype(np.uint8)
+        plate[..., 3] = np.where((hole == 1) & (fill == 0), 0, alpha)
+    else:
+        plate[..., 3] = np.where(hole == 1, 0, alpha)
+    write_plate_depth(source, folder, removed)
+    plate_file = folder / 'plate.webp'
+    if not (plate[..., 3] > 8).any():
+        # Tudo o que havia na ilustração virou peça: não há fundo a baixar.
+        plate_file.unlink(missing_ok=True)
+        return {'plate': None, 'pieces': pieces}
+    Image.fromarray(plate).save(plate_file, lossless=False, quality=92, alpha_quality=100, method=6)
+    return {'plate': f"{entry['art'].rsplit('/', 1)[0]}/pieces/{source.stem}/plate.webp", 'pieces': pieces}
+
+
+def main():
+    config = json.loads(CONFIG.read_text())
+    only = sys.argv[1:]
+    manifest = json.loads(MANIFEST.read_text()) if MANIFEST.exists() else {}
+    for entry in config:
+        if only and not any(name in entry['art'] for name in only):
+            continue
+        manifest[entry['art']] = cut(entry)
+        print(entry['art'], ', '.join(manifest[entry['art']]['pieces']))
+    known = {entry['art'] for entry in config}
+    manifest = {art: manifest[art] for art in sorted(manifest) if art in known}
+    # Uma caixa por linha: o arquivo é lido em revisão, e quatro números
+    # empilhados um por linha escondiam qual peça é qual.
+    text = json.dumps(manifest, indent=2, ensure_ascii=False)
+    text = re.sub(r'\[\s*([-\d.e]+),\s*([-\d.e]+),\s*([-\d.e]+),\s*([-\d.e]+)\s*\]', r'[\1, \2, \3, \4]', text)
+    MANIFEST.write_text(text + '\n')
+
+
+if __name__ == '__main__':
+    main()
