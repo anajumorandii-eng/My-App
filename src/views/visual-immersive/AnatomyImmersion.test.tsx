@@ -9,13 +9,16 @@ import {
   ecologicalSuccessionBiology,
   embryologyBiology,
   eutrophicationBiology,
+  flatwormsNematodesBiology,
   geneticLinkageBiology,
   mendelFirstLawBiology,
   mendelSecondLawBiology,
   nitrogenCycleBiology,
   nucleicAcidsBiology,
   photosynthesisBiology,
+  protozoaDiseasesBiology,
   sexLinkedBiology,
+  virusBiology,
   waterCyclePollutionBiology,
 } from './biologyAtlasChapters';
 import {
@@ -275,5 +278,35 @@ describe('visuais de anatomia humana', () => {
     fireEvent.click(screen.getByRole('button', { name: 'Ver solo urbano' }));
     expect(screen.getByText('Escoamento ↑')).toBeInTheDocument();
     expect(screen.getByRole('button', { name: /Inspecionar efluente e dbo/i })).toBeInTheDocument();
+  });
+
+  it('distingue malária nas hemácias e Trypanosoma cruzi em Protozoários e Protozooses', () => {
+    expect(immersiveSceneFor('summary-biologia-protozoarios-e-protozooses')).not.toBeNull();
+    render(<AnatomyImmersion chapter={protozoaDiseasesBiology} />);
+    expect(screen.getByText('Plasmodium')).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: /Inspecionar lise das hemácias/i })).toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: 'Ver Doença de Chagas' }));
+    expect(screen.getByText('T. cruzi')).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: /Inspecionar trypanosoma cruzi/i })).toBeInTheDocument();
+  });
+
+  it('compara acelomado e pseudocelomado em Platelmintos e Nematódeos', () => {
+    expect(immersiveSceneFor('summary-biologia-arquitetura-corporal-dos-animais-e-o-filo-dos-platelmintos-e-dos-nematodeos')).not.toBeNull();
+    render(<AnatomyImmersion chapter={flatwormsNematodesBiology} />);
+    expect(screen.getByText('Acelomado')).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: /Inspecionar parênquima maciço/i })).toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: 'Ver nematódeo' }));
+    expect(screen.getByText('Pseudoceloma')).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: /Inspecionar cavidade fluida/i })).toBeInTheDocument();
+  });
+
+  it('separa adsorção por gp120 e transcrição reversa em Vírus', () => {
+    expect(immersiveSceneFor('summary-biologia-virus')).not.toBeNull();
+    render(<AnatomyImmersion chapter={virusBiology} />);
+    expect(screen.getByText('Acelular')).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: /Inspecionar espículas gp120/i })).toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: 'Ver transcriptase reversa' }));
+    expect(screen.getByText('RNA → DNA')).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: /Inspecionar transcriptase reversa/i })).toBeInTheDocument();
   });
 });

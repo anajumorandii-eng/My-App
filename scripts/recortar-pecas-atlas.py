@@ -44,7 +44,8 @@ parada. Não há buraco a preencher, e preencher o buraco da gordura deixava
 manchas lisas onde estavam as gotículas.
 
 Com `inpaint` na ilustração, o buraco de cada peça é preenchido, salvo a peça
-com `"inpaint": false`, que estava sobre o vazio. `fill: [r, g, b]` troca o
+com `"inpaint": false`, que estava sobre o vazio. `fill` também vale numa peça,
+só em volta dela. `fill: [r, g, b]` troca o
 preenchimento pela vizinhança por uma cor (o húmus no lugar do tronco) e
 `grain` escala o grão do preenchimento.
 
@@ -276,6 +277,7 @@ def cut(entry):
     # floresta), mesmo numa ilustração que tem outras peças sobre pintura.
     painted = np.zeros((h, w), np.uint8)
     pieces = {}
+    colored = []
     for piece in entry['pieces']:
         kind = piece['mask']
         if kind == 'seed':
@@ -305,6 +307,8 @@ def cut(entry):
             removed |= cv2.dilate(drawn, disk(piece.get('grow', 1)))
             if piece.get('inpaint', True):
                 painted |= cv2.dilate(drawn, disk(piece.get('grow', 1)))
+            if 'fill' in piece:
+                colored.append((cv2.dilate(part, disk(piece.get('grow', 1) + 8)), piece['fill']))
 
     if not removed.any():
         # Só peças `keep`: o fundo é a própria ilustração, sem cópia.
@@ -331,6 +335,10 @@ def cut(entry):
             # coisa: o tronco decomposto vira húmus. Sobre folhagem densa, o
             # preenchimento pela vizinhança saía como mancha verde lisa.
             rgb[:] = entry['fill']
+        # `fill` na peça vale só em volta dela: as duas enzimas do vírus estão
+        # sobre marrons diferentes, e uma cor única deixava uma das duas como mancha.
+        for region, color in colored:
+            rgb[region == 1] = color
         gray = rgba[..., :3].astype(np.float32).mean(axis=2)
         ring = cv2.dilate(fill, disk(14)) & (1 - cv2.dilate(fill, disk(4))) & behind
         # Desvio robusto (MAD): o desvio padrão simples somava as fibras ao grão

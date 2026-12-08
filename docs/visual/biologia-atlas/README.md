@@ -21,12 +21,15 @@ Capítulos de Biologia em **pranchas autorais em corte com fundo transparente** 
 | Biomagnificação | `biomagnification-tissue.webp`: corte anatômico de peixe retendo poluente lipossolúvel no tecido adiposo (`Absorção > saída`). `biomagnification-chain.webp`: amplificação `×10 por nível` do plâncton ao predador de topo. | [Bioacumulação no tecido (834 px · noite)](biomagnificacao-tecido-noite-834.jpg), [Cadeia trófica (390 px · noite)](biomagnificacao-cadeia-noite-390.jpg) |
 | Sucessão Ecológica | `succession-pioneer.webp`: bloco de rocha basáltica colonizado por liquens e musgos (`Rocha → solo`). `succession-climax.webp`: floresta clímax estratificada sobre solo profundo com húmus e micorrizas (`PPB ≈ R`). | [Pioneiras na rocha (834 px · noite)](sucessao-pioneira-noite-834.jpg), [Floresta em clímax (834 px · caderno)](sucessao-climax-caderno-834.jpg) |
 | Ciclo Hidrológico e Poluição da Água | `water-cycle-forest.webp`: bacia florestada com chuva, infiltração e recarga do lençol freático (`Solo permeável`). `water-cycle-urban.webp`: asfalto impermeável, enxurrada rápida, rebaixamento do aquífero e lançamento de esgoto (`Escoamento ↑`). | [Bacia preservada (834 px · noite)](agua-floresta-noite-834.jpg), [Impermeabilização e DBO (390 px · noite)](agua-urbano-noite-390.jpg) |
+| Protozoários e Protozooses | `protozoa-malaria.webp`: fêmea de *Anopheles* e esquizogonia eritrocitária com lise de hemácias liberando merozoítos (`Plasmodium`). `protozoa-chagas.webp`: barbeiro (*Triatoma*) e flagelados *Trypanosoma cruzi* entre hemácias (`T. cruzi`). | [Malária nas hemácias (834 px · noite)](protozoa-malaria-noite-834.jpg), [Doença de Chagas (390 px · noite)](protozoa-chagas-noite-390.jpg) |
+| Platelmintos e Nematódeos | `worms-body-plans.webp`: corte comparativo lado a lado entre platelminto achatado acelomado (parênquima maciço e difusão direta) e nematódeo cilíndrico pseudocelomado (cavidade fluida e tubo completo). | [Platelminto acelomado (834 px · noite)](vermes-acelomado-noite-834.jpg), [Nematódeo pseudocelomado (834 px · caderno)](vermes-pseudoceloma-caderno-834.jpg) |
+| Vírus | `virus-retrovirus.webp`: retrovírus envelopado (HIV) em corte 3D destacando adsorção pelas espículas `gp120` (`Acelular`) e síntese `RNA → DNA` pela transcriptase reversa no capsídeo cônico interno. | [Adsorção e espículas gp120 (834 px · noite)](virus-adsorcao-noite-834.jpg), [Transcriptase reversa (390 px · noite)](virus-retrovirus-noite-390.jpg) |
 
 Todas as etapas foram verificadas em Chromium nas rotas reais (`/visual?summary=...`) em 834 px (claro e escuro) e 390 px (escuro), com `overflowX === 0`, sem colisão entre título e leitura e sem salto de rolagem na alternância de tema.
 
 ## Separação e junção nas próprias ilustrações
 
-As dezessete pranchas em que o fenômeno é uma separação ou uma junção agora movem as
+As vinte pranchas em que o fenômeno é uma separação, uma junção ou um deslocamento agora movem as
 peças da pintura, como as fitas na PCR, em vez de só passar brilhos e setas por
 cima de um desenho parado:
 
@@ -49,6 +52,9 @@ cima de um desenho parado:
 | `meiosis.webp` | Os homólogos pareados se soltam no quiasma e vão inteiros a polos opostos, cada um levando o segmento trocado no crossing-over. | Segura e dissolve |
 | `rna-transcription.webp` | A fita de RNAm cresce a partir da saída da RNA polimerase. | Segura e dissolve |
 | `nitrogen-nodule.webp` | Na rizosfera, os bastões de *Nitrosomonas* se ativam primeiro e só depois os de *Nitrobacter*, que dependem do nitrito. | Segura e dissolve |
+| `protozoa-malaria.webp` | Lise: os merozoítos soltos saem, um depois do outro, pela boca da hemácia rompida e se espalham. | Segura e dissolve |
+| `protozoa-chagas.webp` | Os dois tripomastigotas livres nadam com o flagelo à frente, ondulando a membrana. | Segura e dissolve |
+| `virus-retrovirus.webp` | Na transcrição reversa, cada enzima percorre a própria fita de RNA, uma descendo e outra subindo. | Segura e dissolve |
 
 "Segura e dissolve" é para o que não volta atrás na biologia: desfazer a anáfase
 ensinaria o processo ao contrário. O vaivém fica para o que é de fato ida e
@@ -65,7 +71,10 @@ central: a ponta trocada no crossing-over vai com o braço que a carrega
 próprio tubo (`bridge`), só na peça. A cauda do RNAm
 estava sobre o vazio, então sai sem remendo (`"inpaint": false`); os bastões
 do nódulo só crescem no lugar (`keep`), porque o solo pontilhado remendado
-deixava fantasmas dos bastões.
+deixava fantasmas dos bastões. Ficou parado, por ora, o tripomastigota
+sobreposto à hemácia em Chagas, que exigiria pintar o que está atrás dele. Os
+cortes transversais de platelminto e nematódeo também ficaram parados: nada se
+separa neles, e mover um pedaço seria enfeite, não conteúdo.
 
 Três recursos do recorte saíram do lote 6. As gotículas só incham a partir do
 próprio lugar (`keep`), então cobrem sempre a cópia parada e a gordura não
@@ -74,6 +83,13 @@ estavam. No lugar do tronco e da pluma o fundo é uma cor escolhida (`fill`),
 húmus e água limpa, porque o preenchimento pela vizinhança sobre folhagem e
 sobre o redemoinho saía como chuvisco. Liquens, musgo e gotículas são recortados
 pela cor (`hue`) e separados mancha a mancha (`split`).
+
+No vírus, `fill` vale por peça: cada transcriptase reversa estava sobre um
+marrom diferente do capsídeo, e uma cor única deixava uma das duas como mancha.
+As enzimas andam com `solid` no movimento: o relevo delas tapa o das fitas de
+RNA em vez de se somar a ele, porque somado a esfera herdava as cristas das
+fitas e a malha a riscava. As setas que corriam pelas fitas saíram da cena,
+porque passavam por cima da esfera em movimento.
 Para recortar uma prancha nova: entrada em `scripts/pecas-atlas.json`, o
 script, e os movimentos na função que pinta a cena.
 

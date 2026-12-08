@@ -1,6 +1,6 @@
 import { anatomyChapter } from './anatomyChapters';
 import { atlasFlow, type AtlasCurve, type AtlasPoint } from './atlasArtwork';
-import { drawAtlasPieces, piecesNamed, stage, staggered, type PieceMove } from './atlasPieces';
+import { ATLAS_CUTS, drawAtlasPieces, piecesNamed, stage, staggered, type PieceMove } from './atlasPieces';
 import type { AnatomyFrame } from './AnatomyImmersion';
 
 const amber = '#ffe2a4';
@@ -1464,5 +1464,259 @@ export const waterCyclePollutionBiology = anatomyChapter('ecologia', 'Ciclo hidr
     detail: 'Quanto maior a Demanda Bioquímica de Oxigênio (DBO), maior a atividade dos decompositores aeróbios sobre o esgoto lançado e menor o O₂ disponível para peixes e invertebrados.',
     anchor: [.27, .64],
     paint: paintWaterCycleUrban,
+  },
+], true);
+
+// Parasitologia — Protozoários e Protozooses (Malária/Anopheles e Doença de Chagas/Triatoma)
+const malariaInoculation: AtlasCurve = [[.46, .35], [.57, .39], [.67, .42], [.76, .44]];
+const malariaBurst: AtlasCurve = [[.78, .68], [.84, .67], [.89, .66], [.95, .64]];
+
+// Boca da hemácia rompida, de onde os merozoítos saem.
+const malariaRupture: AtlasPoint = [.86, .665];
+
+function paintProtozoaMalaria(frame: AnatomyFrame) {
+  const { ctx, image, progress, still, dark } = frame;
+  // A lise é a separação: os merozoítos soltos saem da hemácia rompida, um
+  // depois do outro, e só no fim ficam onde a pintura os pôs. Não voltam para
+  // dentro da célula, então o ciclo segura e dissolve.
+  const { layout } = drawAtlasPieces(frame, 'reset', amount => Object.fromEntries(
+    ['merozoite1', 'merozoite2', 'merozoite3', 'merozoite4', 'merozoite5'].map((name, index) => {
+      const [x, y, w, h] = ATLAS_CUTS['/visual-assets/biology-atlas/protozoa-malaria.webp'].pieces[name];
+      const start = index * .08;
+      return [name, {
+        dx: stage(amount, malariaRupture[0] - (x + w / 2), 0, start, start + .6),
+        dy: stage(amount, malariaRupture[1] - (y + h / 2), 0, start, start + .6),
+        scale: stage(amount, .4, 1, start, start + .6),
+        opacity: stage(amount, 0, 1, start, start + .14),
+      }];
+    }),
+  ));
+  const pulse = .5 + .5 * Math.sin(progress * Math.PI * 2);
+  const meroColor = dark ? amber : '#a45d0e';
+  const bloodColor = dark ? salmon : '#9a2f22';
+
+  atlasFlow(ctx, malariaInoculation, progress, bloodColor, still ? 1 : 2, still);
+  atlasFlow(ctx, malariaBurst, (progress + .35) % 1, meroColor, still ? 1 : 3, still);
+
+  highlight(ctx, [.76, .44], meroColor, .09, .16 + .12 * pulse);
+  highlight(ctx, [.83, .67], meroColor, .13, .24 + .18 * pulse);
+  markFocusRing(ctx, image, [.83, .67], .11, meroColor, still, pulse);
+  return layout;
+}
+
+const chagasEntry: AtlasCurve = [[.30, .42], [.33, .51], [.36, .60], [.39, .67]];
+const chagasSwim: AtlasCurve = [[.72, .56], [.77, .46], [.83, .36], [.91, .25]];
+
+/** Nado do tripomastigota: avança com o flagelo na frente, ondulando a membrana. */
+function swim(amount: number, dx: number, dy: number) {
+  return { dx: stage(amount, -dx, 0), dy: stage(amount, -dy, 0), rotate: .035 * Math.sin(amount * Math.PI * 4) };
+}
+
+function paintProtozoaChagas(frame: AnatomyFrame) {
+  const { ctx, image, progress, still, dark } = frame;
+  // Os flagelados nadam no sangue com o flagelo à frente (o cinetoplasto, o
+  // ponto escuro, fica atrás). Cada um termina onde a pintura o pôs, para a
+  // cena parada ser a ilustração.
+  const { follow, layout } = drawAtlasPieces(frame, 'reset', amount => ({
+    flagellateLeft: swim(amount, .05, -.017),
+    flagellateRight: swim(amount, .026, -.045),
+  }));
+  const pulse = .5 + .5 * Math.sin(progress * Math.PI * 2);
+  const flagellateColor = dark ? blue : '#1c5a82';
+  const vectorColor = dark ? amber : '#a45d0e';
+
+  atlasFlow(ctx, chagasEntry, progress, vectorColor, still ? 1 : 2, still);
+  atlasFlow(ctx, chagasSwim, (progress + .45) % 1, flagellateColor, still ? 1 : 3, still);
+
+  highlight(ctx, follow('flagellateLeft', [.39, .68]), flagellateColor, .13, .22 + .18 * pulse);
+  highlight(ctx, follow('flagellateRight', [.77, .45]), flagellateColor, .10, .16 + .12 * pulse);
+  markFocusRing(ctx, image, follow('flagellateLeft', [.39, .68]), .115, flagellateColor, still, pulse);
+  return layout;
+}
+
+export const protozoaDiseasesBiology = anatomyChapter('circulatorio', 'Protozoários e protozooses', 'Protozoose', 'o vetor e os protozoários', [
+  {
+    art: '/visual-assets/biology-atlas/protozoa-malaria.webp',
+    rail: 'Malária',
+    title: ['Febre e lise', 'das hemácias.'],
+    number: 'Plasmodium',
+    unit: 'Picada · fêmea Anopheles',
+    label: 'Lise das hemácias',
+    action: 'Ver Doença de Chagas',
+    diagram: 'Fêmea de mosquito Anopheles acima de hemácias humanas infectadas por Plasmodium, com uma hemácia rompendo-se e liberando merozoítos.',
+    text: 'Na malária, a fêmea do mosquito Anopheles inocula esporozoítos de Plasmodium pela picada. Após passar pelo fígado, o parasita multiplica-se nas hemácias e as rompe em ciclos sincronizados — causa dos acessos febris periódicos.',
+    detail: 'A prevenção concentra-se no controle do vetor (mosquiteiros impregnados, telas e eliminação de criadouros) e no diagnóstico precoce, pois não há vacina de bloqueio amplo para todos os cenários.',
+    anchor: [.83, .67],
+    paint: paintProtozoaMalaria,
+    predict: {
+      question: 'O que provoca os picos periódicos de febre alta e calafrios característicos da malária?',
+      options: ['O rompimento sincronizado das hemácias liberando merozoítos e toxinas', 'A penetração direta de larvas aquáticas pela pele intacta'],
+      right: 0,
+      why: 'Na esquizogonia eritrocitária, as hemácias infectadas sofrem lise em intervalos regulares (48 h ou 72 h conforme a espécie de Plasmodium), disparando o acesso febril.',
+    },
+  },
+  {
+    art: '/visual-assets/biology-atlas/protozoa-chagas.webp',
+    rail: 'Chagas',
+    title: ['Triatoma e', 'flagelado.'],
+    number: 'T. cruzi',
+    unit: 'Fezes do barbeiro · mucosa',
+    label: 'Trypanosoma cruzi',
+    action: 'Rever malária',
+    diagram: 'Inseto barbeiro (Triatoma) junto a protozoários flagelados Trypanosoma cruzi nadando entre hemácias humanas.',
+    text: 'A doença de Chagas é causada pelo flagelado Trypanosoma cruzi. O barbeiro (Triatoma) não transmite o parasita pela picada em si, mas pelas fezes contaminadas depositadas junto à ferida ou por alimentos contaminados (como açaí e caldo de cana).',
+    detail: 'Na fase crônica, o T. cruzi pode alojar-se em fibras do miocárdio e em plexos nervosos do esôfago e cólon, causando cardiomegalia e insuficiência cardíaca.',
+    anchor: [.39, .68],
+    paint: paintProtozoaChagas,
+  },
+], true);
+
+// Zoologia — Arquitetura Corporal: Platelmintos (acelomado) e Nematódeos (pseudocelomado)
+const flatwormDiffLeft: AtlasCurve = [[.05, .51], [.12, .51], [.19, .51], [.25, .51]];
+const flatwormDiffRight: AtlasCurve = [[.47, .51], [.40, .51], [.33, .51], [.27, .51]];
+
+function paintWormsAcoelomate({ ctx, image, progress, still, dark }: AnatomyFrame) {
+  ctx.drawImage(image, 0, 0, 1, 1);
+  const pulse = .5 + .5 * Math.sin(progress * Math.PI * 2);
+  const mesodermColor = dark ? amber : '#a45d0e';
+
+  atlasFlow(ctx, flatwormDiffLeft, progress, mesodermColor, still ? 1 : 2, still);
+  atlasFlow(ctx, flatwormDiffRight, (progress + .4) % 1, mesodermColor, still ? 1 : 2, still);
+
+  highlight(ctx, [.26, .51], mesodermColor, .16, .22 + .16 * pulse);
+  markFocusRing(ctx, image, [.26, .51], .13, mesodermColor, still, pulse);
+}
+
+const pseudoFlowTop: AtlasCurve = [[.66, .48], [.68, .28], [.86, .28], [.88, .48]];
+const pseudoFlowBottom: AtlasCurve = [[.88, .54], [.86, .74], [.68, .74], [.66, .54]];
+
+function paintWormsPseudocoelomate({ ctx, image, progress, still, dark }: AnatomyFrame) {
+  ctx.drawImage(image, 0, 0, 1, 1);
+  const pulse = .5 + .5 * Math.sin(progress * Math.PI * 2);
+  const cavityColor = dark ? blue : '#1c5a82';
+
+  atlasFlow(ctx, pseudoFlowTop, progress, cavityColor, still ? 1 : 3, still);
+  atlasFlow(ctx, pseudoFlowBottom, (progress + .5) % 1, cavityColor, still ? 1 : 3, still);
+
+  highlight(ctx, [.77, .30], cavityColor, .12, .22 + .18 * pulse);
+  highlight(ctx, [.77, .72], cavityColor, .10, .14 + .12 * pulse);
+  markFocusRing(ctx, image, [.77, .30], .085, cavityColor, still, pulse);
+}
+
+export const flatwormsNematodesBiology = anatomyChapter('embriologia', 'Platelmintos e nematódeos', 'Plano corporal', 'os cortes transversais', [
+  {
+    art: '/visual-assets/biology-atlas/worms-body-plans.webp',
+    rail: 'Platelmintos',
+    title: ['Corpo plano', 'sem celoma.'],
+    number: 'Acelomado',
+    unit: 'Difusão direta · incompleto',
+    label: 'Parênquima maciço',
+    action: 'Ver nematódeo',
+    diagram: 'Corte transversal achatado de platelminto acelomado à esquerda, preenchido por mesoderme maciça, ao lado de corte cilíndrico de nematódeo.',
+    text: 'Platelmintos (planárias, tênias, esquistossomos) são triblásticos acelomados e achatados. Sem sistemas circulatório ou respiratório, o corpo achatado encurta a distância de difusão direta de O₂ e nutrientes até cada célula.',
+    detail: 'O tubo digestório é incompleto (só boca, sem ânus — ou ausente nas tênias) e a excreção usa células-flama (protonefrídios). Na esquistossomose, cercárias de Schistosoma liberadas pelo caramujo Biomphalaria penetram ativamente pela pele.',
+    anchor: [.26, .51],
+    paint: paintWormsAcoelomate,
+    predict: {
+      question: 'Por que o corpo dorsoventralmente achatado é funcionalmente indispensável para os platelmintos?',
+      options: ['Porque não têm sistema circulatório nem respiratório e dependem de difusão direta', 'Porque o achatamento forma um celoma verdadeiro capaz de bombear hemolinfa'],
+      right: 0,
+      why: 'Sem vasos sanguíneos nem órgãos respiratórios, nenhuma célula pode ficar distante da superfície de troca gasosa — razão fisiológica do corpo achatado.',
+    },
+  },
+  {
+    art: '/visual-assets/biology-atlas/worms-body-plans.webp',
+    rail: 'Nematódeos',
+    title: ['Cilíndrico', 'com cavidade.'],
+    number: 'Pseudoceloma',
+    unit: 'Cutícula · boca e ânus',
+    label: 'Cavidade fluida',
+    action: 'Rever acelomado',
+    diagram: 'Corte transversal cilíndrico de nematódeo pseudocelomado à direita com cavidade fluida entre a musculatura mesodérmica externa e o intestino endodérmico.',
+    text: 'Nematódeos (lombriga, ancilóstomo, oxiúro) são cilíndricos, revestidos por cutícula e pseudocelomados: a cavidade fluida fica entre a mesoderme externa e o intestino endodérmico, atuando como esqueleto hidrostático.',
+    detail: 'Trazem o primeiro sistema digestório completo (boca e ânus) na escala evolutiva, permitindo digestão sequencial em sentido único — um marco cobrado com frequência junto às profilaxias de verminoses.',
+    anchor: [.77, .30],
+    paint: paintWormsPseudocoelomate,
+  },
+], true);
+
+// Microbiologia — Vírus (estrutura acelular/adsorção por gp120 e retrovírus RNA → DNA)
+const spikeDockTop: AtlasCurve = [[.95, .36], [.90, .42], [.86, .46], [.83, .49]];
+const spikeDockBottom: AtlasCurve = [[.90, .89], [.85, .85], [.81, .82], [.76, .79]];
+
+function paintVirusAttachment(frame: AnatomyFrame) {
+  const { ctx, image, progress, still, dark } = frame;
+  // Mesma ilustração da transcrição reversa, com as enzimas paradas no lugar:
+  // a adsorção acontece do lado de fora do vírion.
+  const { layout } = drawAtlasPieces(frame, 'reset', () => ({}));
+  const pulse = .5 + .5 * Math.sin(progress * Math.PI * 2);
+  const spikeColor = dark ? amber : '#a45d0e';
+  const envColor = dark ? blue : '#1c5a82';
+
+  atlasFlow(ctx, spikeDockTop, progress, spikeColor, still ? 1 : 2, still);
+  atlasFlow(ctx, spikeDockBottom, (progress + .45) % 1, spikeColor, still ? 1 : 2, still);
+
+  highlight(ctx, [.50, .07], envColor, .08, .14 + .10 * pulse);
+  highlight(ctx, [.76, .79], spikeColor, .11, .24 + .18 * pulse);
+  markFocusRing(ctx, image, [.76, .79], .09, spikeColor, still, pulse);
+  return layout;
+}
+
+function paintVirusRetrovirus(frame: AnatomyFrame) {
+  const { ctx, image, progress, still, dark } = frame;
+  // A transcriptase reversa percorre o molde de RNA: cada esfera desce ou sobe
+  // pela própria fita enquanto copia. O molde não é lido de volta, então o
+  // ciclo segura e dissolve. No lugar de onde a esfera sai, o fundo é o marrom
+  // do capsídeo (`fill`): o preenchimento pela vizinhança puxava a fita e
+  // deixava um borrão claro. As setas que corriam pelas fitas saíram: passavam
+  // por cima da esfera em movimento e a riscavam.
+  const { follow, layout } = drawAtlasPieces(frame, 'reset', amount => ({
+    enzymeUpper: { dx: stage(amount, 0, .012), dy: stage(amount, 0, .1), solid: true },
+    enzymeLower: { dx: stage(amount, 0, .004), dy: stage(amount, 0, -.155), solid: true },
+  }));
+  const pulse = .5 + .5 * Math.sin(progress * Math.PI * 2);
+  const enzymeColor = dark ? amber : '#a45d0e';
+
+  highlight(ctx, [.53, .48], enzymeColor, .15, .24 + .18 * pulse);
+  highlight(ctx, follow('enzymeUpper', [.5575, .408]), enzymeColor, .05, .2 + .16 * pulse);
+  highlight(ctx, follow('enzymeLower', [.4744, .5417]), enzymeColor, .05, .2 + .16 * pulse);
+  markFocusRing(ctx, image, [.53, .48], .13, enzymeColor, still, pulse);
+  return layout;
+}
+
+export const virusBiology = anatomyChapter('genetica', 'Vírus', 'Estrutura viral', 'o vírion em corte', [
+  {
+    art: '/visual-assets/biology-atlas/virus-retrovirus.webp',
+    rail: 'Adsorção',
+    title: ['Espículas', 'de encaixe.'],
+    number: 'Acelular',
+    unit: 'Envelope · espículas gp120',
+    label: 'Espículas gp120',
+    action: 'Ver transcriptase reversa',
+    diagram: 'Retrovírus envelopado em corte 3D exibindo bicamada lipídica externa com espículas glicoproteicas gp120, matriz e capsídeo cônico.',
+    text: 'Vírus são parasitas intracelulares obrigatórios e acelulares (sem ribossomos nem metabolismo próprio). Na adsorção, glicoproteínas de superfície — como a gp120 do HIV — reconhecem receptores específicos da célula-alvo (como o CD4 dos linfócitos T).',
+    detail: 'Por não terem parede bacteriana nem ribossomos próprios, antibióticos não agem sobre vírus; a prevenção apoia-se em vacinas, barreiras e bloqueio de etapas específicas do ciclo viral.',
+    anchor: [.76, .79],
+    paint: paintVirusAttachment,
+    predict: {
+      question: 'Por que antibióticos convencionais não tratam infecções virais como gripe, dengue ou HIV?',
+      options: ['Porque vírus são acelulares e não possuem parede celular nem ribossomos próprios', 'Porque vírus possuem parede de quitina impermeável a qualquer medicamento'],
+      right: 0,
+      why: 'Antibióticos bloqueiam estruturas exclusivas de bactérias (como síntese de parede de peptidoglicano ou ribossomos 70S), inexistentes nos vírus.',
+    },
+  },
+  {
+    art: '/visual-assets/biology-atlas/virus-retrovirus.webp',
+    rail: 'Retrovírus',
+    title: ['RNA viral', 'vira DNA.'],
+    number: 'RNA → DNA',
+    unit: 'Transcriptase reversa · HIV',
+    label: 'Transcriptase reversa',
+    action: 'Rever adsorção',
+    diagram: 'Interior do capsídeo cônico viral aberto expondo duas fitas de RNA viral associadas às enzimas esféricas de transcriptase reversa.',
+    text: 'Nos retrovírus (como o HIV), o capsídeo carrega RNA e a enzima transcriptase reversa, que sintetiza DNA a partir do molde de RNA viral. Esse DNA integra-se ao genoma da célula hospedeira para comandar a produção de novos vírions.',
+    detail: 'A alta taxa de mutação da transcriptase reversa (sem revisão de erros eficiente) dificulta vacinas definitivas e explica por que a terapia antirretroviral combina múltiplos alvos (coquetel).',
+    anchor: [.53, .48],
+    paint: paintVirusRetrovirus,
   },
 ], true);
