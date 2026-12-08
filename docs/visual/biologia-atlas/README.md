@@ -29,7 +29,7 @@ Todas as etapas foram verificadas em Chromium nas rotas reais (`/visual?summary=
 
 ## Separação e junção nas próprias ilustrações
 
-As dezessete pranchas em que o fenômeno é uma separação, uma junção ou um deslocamento agora movem as
+As vinte pranchas em que o fenômeno é uma separação, uma junção ou um deslocamento agora movem as
 peças da pintura, como as fitas na PCR, em vez de só passar brilhos e setas por
 cima de um desenho parado:
 
@@ -49,6 +49,9 @@ cima de um desenho parado:
 | `succession-pioneer.webp` | A rocha começa nua; os liquens crostosos colonizam, depois os foliosos, e por último o musgo. | Segura e dissolve |
 | `succession-climax.webp` | O tronco caído se desfaz rente ao chão e deixa húmus no lugar. | Segura e dissolve |
 | `water-cycle-urban.webp` | A pluma de esgoto sai do cano e se espalha pelo rio limpo. | Segura e dissolve |
+| `meiosis.webp` | Os homólogos pareados se soltam no quiasma e vão inteiros a polos opostos, cada um levando o segmento trocado no crossing-over. | Segura e dissolve |
+| `rna-transcription.webp` | A fita de RNAm cresce a partir da saída da RNA polimerase. | Segura e dissolve |
+| `nitrogen-nodule.webp` | Na rizosfera, os bastões de *Nitrosomonas* se ativam primeiro e só depois os de *Nitrobacter*, que dependem do nitrito. | Segura e dissolve |
 | `protozoa-malaria.webp` | Lise: os merozoítos soltos saem, um depois do outro, pela boca da hemácia rompida e se espalham. | Segura e dissolve |
 | `protozoa-chagas.webp` | Os dois tripomastigotas livres nadam com o flagelo à frente, ondulando a membrana. | Segura e dissolve |
 | `virus-retrovirus.webp` | Na transcrição reversa, cada enzima percorre a própria fita de RNA, uma descendo e outra subindo. | Segura e dissolve |
@@ -60,10 +63,16 @@ cópias. Os brilhos e anéis de destaque acompanham a peça que destacam. Em
 movimento reduzido, cada etapa mostra o estado que o texto descreve.
 
 Os recortes saem de `scripts/recortar-pecas-atlas.py`; o método está em
-`public/visual-assets/RELEVO.md`. Ficaram parados, por ora, os cortes em que
-separar a peça exigiria pintar o que está atrás dela (meiose com quiasmas
-cruzados, transcrição, nódulo, o tripomastigota sobreposto à hemácia em
-Chagas). Os
+`public/visual-assets/RELEVO.md`. Na meiose, parada, a cena fica no
+pareamento, onde existe o quiasma que é a âncora da etapa. Os homólogos se
+entrelaçam ali, então o corte segue o contorno de cada um, e não uma linha
+central: a ponta trocada no crossing-over vai com o braço que a carrega
+(`drop`), e o trecho do braço paterno que o materno cobria é completado com o
+próprio tubo (`bridge`), só na peça. A cauda do RNAm
+estava sobre o vazio, então sai sem remendo (`"inpaint": false`); os bastões
+do nódulo só crescem no lugar (`keep`), porque o solo pontilhado remendado
+deixava fantasmas dos bastões. Ficou parado, por ora, o tripomastigota
+sobreposto à hemácia em Chagas, que exigiria pintar o que está atrás dele. Os
 cortes transversais de platelminto e nematódeo também ficaram parados: nada se
 separa neles, e mover um pedaço seria enfeite, não conteúdo.
 
