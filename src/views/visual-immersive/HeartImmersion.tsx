@@ -125,7 +125,8 @@ export default function HeartImmersion() {
 
   const refs = useImmersiveCanvas({
     state,
-    camera: { rotation: .14, tilt: .06 },
+    // O limite é o mesmo ±0,3 rad de `heartDrawing.ts`; o passo cobre o arco em quatro toques.
+    camera: { rotation: .14, tilt: .06, yawLimit: .3, turnStep: .15 },
     variant: active.model,
     draw: frame => {
       const timing = clock.current;
