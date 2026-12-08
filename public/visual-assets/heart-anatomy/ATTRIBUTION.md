@@ -1,4 +1,19 @@
-# Coração em relevo
+# Coração 3D
+
+`heart-3d.glb` é a cena do coração. Ele vem do modelo "Beating Heart", de
+Dreamwasabducted (https://skfb.ly/owVVo), republicado no Sketchfab por jalmer
+(https://sketchfab.com/3d-models/beating-heart-d9845afb1ee64ad094adc96320c67d98),
+sob licença Creative Commons Attribution 4.0
+(http://creativecommons.org/licenses/by/4.0/).
+
+Alterações feitas no Crivo, por `scripts/montar-coracao-3d.py`: a textura de cor
+foi repintada com a paleta da ilustração `heart-atlas-cutaway.webp`, os
+folhetos das valvas foram pintados de creme, o material passou de
+especular/brilho para metal/rugosidade e as texturas e coordenadas sem uso
+foram retiradas. Na cena, as valvas e os átrios são movidos pelo ciclo cardíaco
+do app, e não pela animação original.
+
+# Coração em relevo (enquanto o modelo 3D carrega)
 
 A ilustração do coração (`heart-atlas-cutaway.webp`) é um recurso do Crivo e
 aparece em todas as etapas da cena. O mapa de profundidade que a transforma em
