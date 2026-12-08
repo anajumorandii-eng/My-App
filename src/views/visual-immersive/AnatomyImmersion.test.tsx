@@ -7,10 +7,13 @@ import {
   cellDivisionBiology,
   embryologyBiology,
   eutrophicationBiology,
+  geneticLinkageBiology,
   mendelFirstLawBiology,
+  mendelSecondLawBiology,
   nitrogenCycleBiology,
   nucleicAcidsBiology,
   photosynthesisBiology,
+  sexLinkedBiology,
 } from './biologyAtlasChapters';
 import {
   bloodSugarAnatomy,
@@ -205,5 +208,35 @@ describe('visuais de anatomia humana', () => {
     fireEvent.click(screen.getByRole('button', { name: 'Ver eutrofização' }));
     expect(screen.getByText('DBO ↑ · O₂ ↓')).toBeInTheDocument();
     expect(screen.getByRole('button', { name: /Inspecionar floração de algas/i })).toBeInTheDocument();
+  });
+
+  it('mostra segregação independente e proporção 9:3:3:1 na Segunda Lei de Mendel', () => {
+    expect(immersiveSceneFor('summary-biologia-segunda-lei-de-mendel')).not.toBeNull();
+    render(<AnatomyImmersion chapter={mendelSecondLawBiology} />);
+    expect(screen.getByText('1 : 1 : 1 : 1')).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: /Inspecionar par independente/i })).toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: 'Ver proporção 9:3:3:1' }));
+    expect(screen.getByText('9 : 3 : 3 : 1')).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: /Inspecionar duplo recessivo/i })).toBeInTheDocument();
+  });
+
+  it('distingue hemizigose no par XY e transmissão ligada ao X em Herança Sexual', () => {
+    expect(immersiveSceneFor('summary-biologia-heranca-sexual')).not.toBeNull();
+    render(<AnatomyImmersion chapter={sexLinkedBiology} />);
+    expect(screen.getByText('XY · hemizigoto')).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: /Inspecionar região exclusiva do x/i })).toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: 'Ver transmissão' }));
+    expect(screen.getByText('50% dos filhos XY')).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: /Inspecionar filho xy afetado/i })).toBeInTheDocument();
+  });
+
+  it('compara ligação sem permuta e crossing-over no quiasma em Ligação Gênica', () => {
+    expect(immersiveSceneFor('summary-biologia-ligacao-genica')).not.toBeNull();
+    render(<AnatomyImmersion chapter={geneticLinkageBiology} />);
+    expect(screen.getByText('50% · 50%')).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: /Inspecionar loci próximos/i })).toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: 'Ver crossing-over' }));
+    expect(screen.getByText('UR ≤ 50%')).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: /Inspecionar quiasma/i })).toBeInTheDocument();
   });
 });
