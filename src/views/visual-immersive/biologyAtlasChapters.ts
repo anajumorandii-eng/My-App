@@ -568,3 +568,253 @@ export const photosynthesisBiology = anatomyChapter('bioenergetica', 'Fotossínt
     paint: paintPhotosynthesisCalvin,
   },
 ], true);
+
+// Genética — Sistema ABO (alelos múltiplos, codominância e aglutinação)
+function paintAboCodominance({ ctx, image, progress, still, dark }: AnatomyFrame) {
+  ctx.drawImage(image, 0, 0, 1, 1);
+  const pulse = .5 + .5 * Math.sin(progress * Math.PI * 2);
+  const aColor = dark ? amber : '#a45d0e';
+  const bColor = dark ? blue : '#1c5a82';
+
+  highlight(ctx, [.24, .24], aColor, .14, .14 + .10 * pulse);
+  highlight(ctx, [.77, .24], bColor, .14, .14 + .10 * pulse);
+  highlight(ctx, [.24, .75], salmon, .16, .20 + .16 * pulse);
+  markFocusRing(ctx, image, [.24, .75], .165, dark ? amber : '#9b4a10', still, pulse);
+}
+
+const antibodyIncoming: AtlasCurve = [[.95, .50], [.89, .50], [.83, .50], [.77, .50]];
+const agglutinationBridges: readonly AtlasPoint[] = [[.29, .34], [.54, .34], [.29, .66], [.54, .66]];
+
+function paintAboAgglutination({ ctx, image, progress, still, dark }: AnatomyFrame) {
+  ctx.drawImage(image, 0, 0, 1, 1);
+  const pulse = .5 + .5 * Math.sin(progress * Math.PI * 2);
+  const abColor = dark ? blue : '#1b5a82';
+
+  atlasFlow(ctx, antibodyIncoming, progress, abColor, still ? 1 : 2, still);
+  agglutinationBridges.forEach((pt, idx) => {
+    const wave = .5 + .5 * Math.sin((progress + idx * .25) * Math.PI * 2);
+    highlight(ctx, pt, abColor, .065, .20 + .18 * wave);
+  });
+  markFocusRing(ctx, image, [.54, .34], .075, abColor, still, pulse);
+}
+
+export const aboBloodGroupsBiology = anatomyChapter('circulatorio', 'Sistema ABO e alelos múltiplos', 'Fenótipo', 'as hemácias e antígenos', [
+  {
+    art: '/visual-assets/biology-atlas/abo-codominance.webp',
+    rail: 'Antígenos',
+    title: ['Codominância', 'na membrana.'],
+    number: 'Iᴬ · Iᴮ · i',
+    unit: 'Três alelos · quatro tipos',
+    label: 'Hemácia AB (IᴬIᴮ)',
+    action: 'Ver aglutinação',
+    diagram: 'Quatro hemácias exibindo os aglutinogênios de superfície dos tipos A, B, AB (com ambos os antígenos) e O (sem antígenos).',
+    text: 'No sistema ABO, três alelos (Iᴬ, Iᴮ e i) determinam os aglutinogênios na membrana das hemácias. Iᴬ e Iᴮ são codominantes entre si (a hemácia AB expressa os dois antígenos) e dominantes sobre i (tipo O, sem antígenos A ou B).',
+    detail: 'O plasma produz naturalmente aglutininas contra os antígenos ausentes na própria hemácia: tipo A tem anti-B; tipo B tem anti-A; tipo AB não produz nenhuma; tipo O possui anti-A e anti-B.',
+    anchor: [.24, .75],
+    paint: paintAboCodominance,
+    predict: {
+      question: 'Por que hemácias do tipo O são usadas como doadoras de emergência no sistema ABO?',
+      options: ['Não têm aglutinogênios A nem B na membrana', 'Não existem anticorpos no plasma de quem recebe'],
+      right: 0,
+      why: 'Sem antígenos A ou B na superfície, as hemácias O não são aglutinadas pelas aglutininas anti-A ou anti-B do plasma do receptor.',
+    },
+  },
+  {
+    art: '/visual-assets/biology-atlas/abo-agglutination.webp',
+    rail: 'Aglutinação',
+    title: ['Aglutinação', 'das hemácias.'],
+    number: 'Antígeno + Ig',
+    unit: 'Ligação cruzada · grumos',
+    label: 'Ponte de anticorpos',
+    action: 'Rever antígenos',
+    diagram: 'Hemácias com antígenos de superfície sendo aglutinadas por anticorpos em forma de Y formando grumos.',
+    text: 'Em uma transfusão incompatível, as aglutininas do receptor ligam-se aos aglutinogênios das hemácias doadas, formando pontes que aglutinam as células em grumos e podem obstruir capilares.',
+    detail: 'No fator Rh, a lógica é diferente: um indivíduo Rh⁻ só produz anti-Rh após sensibilização prévia (transfusão incompatível ou gestação de feto Rh⁺, base da eritroblastose fetal).',
+    anchor: [.54, .34],
+    paint: paintAboAgglutination,
+  },
+], true);
+
+// Ecologia — Ciclo do carbono (captura fotossintética, respiração/decomposição e reservatórios fósseis)
+const co2CaptureLeft: AtlasCurve = [[.18, .05], [.24, .14], [.31, .22], [.39, .29]];
+const co2CaptureRight: AtlasCurve = [[.74, .07], [.67, .15], [.59, .23], [.51, .30]];
+const organicToRoots: AtlasCurve = [[.42, .36], [.42, .50], [.42, .63], [.43, .74]];
+const organicToHerbivore: AtlasCurve = [[.52, .45], [.62, .48], [.70, .52], [.76, .54]];
+
+function paintCarbonCapture({ ctx, image, progress, still, dark }: AnatomyFrame) {
+  ctx.drawImage(image, 0, 0, 1, 1);
+  const pulse = .5 + .5 * Math.sin(progress * Math.PI * 2);
+  const co2Color = dark ? blue : '#185b7c';
+  const orgColor = dark ? amber : '#9b5a14';
+
+  atlasFlow(ctx, co2CaptureLeft, progress, co2Color, still ? 1 : 3, still);
+  atlasFlow(ctx, co2CaptureRight, (progress + .25) % 1, co2Color, still ? 1 : 3, still);
+  atlasFlow(ctx, organicToRoots, (progress + .45) % 1, orgColor, still ? 1 : 2, still);
+  atlasFlow(ctx, organicToHerbivore, (progress + .6) % 1, orgColor, still ? 1 : 2, still);
+
+  highlight(ctx, [.44, .26], amber, .10, .18 + .16 * pulse);
+  markFocusRing(ctx, image, [.44, .26], .075, dark ? '#b8e89e' : '#266939', still, pulse);
+}
+
+const respDeer: AtlasCurve = [[.82, .47], [.85, .36], [.87, .22], [.88, .08]];
+const respDecomposers: AtlasCurve = [[.55, .60], [.62, .45], [.68, .28], [.72, .10]];
+const respRoots: AtlasCurve = [[.34, .74], [.27, .58], [.22, .38], [.19, .14]];
+
+function paintCarbonRespiration({ ctx, image, progress, still, dark }: AnatomyFrame) {
+  ctx.drawImage(image, 0, 0, 1, 1);
+  const pulse = .5 + .5 * Math.sin(progress * Math.PI * 2);
+  const releaseColor = dark ? salmon : '#9a2f22';
+
+  atlasFlow(ctx, respDeer, progress, releaseColor, still ? 1 : 3, still);
+  atlasFlow(ctx, respDecomposers, (progress + .3) % 1, releaseColor, still ? 1 : 3, still);
+  atlasFlow(ctx, respRoots, (progress + .6) % 1, releaseColor, still ? 1 : 2, still);
+
+  highlight(ctx, [.54, .62], amber, .08, .24 + .18 * pulse);
+  markFocusRing(ctx, image, [.54, .62], .058, releaseColor, still, pulse);
+}
+
+const fossilExtraction: AtlasCurve = [[.73, .69], [.79, .54], [.83, .39], [.84, .25]];
+const chimneyPlume: AtlasCurve = [[.84, .23], [.86, .16], [.88, .10], [.91, .04]];
+const oceanSink: AtlasCurve = [[.20, .35], [.22, .48], [.24, .60], [.26, .73]];
+
+function paintCarbonFossil({ ctx, image, progress, still, dark }: AnatomyFrame) {
+  ctx.drawImage(image, 0, 0, 1, 1);
+  const pulse = .5 + .5 * Math.sin(progress * Math.PI * 2);
+  const emitColor = dark ? salmon : '#982c22';
+  const oceanColor = dark ? blue : '#185c80';
+
+  atlasFlow(ctx, fossilExtraction, progress, emitColor, still ? 1 : 3, still);
+  atlasFlow(ctx, chimneyPlume, (progress + .4) % 1, emitColor, still ? 1 : 2, still);
+  atlasFlow(ctx, oceanSink, (progress + .2) % 1, oceanColor, still ? 1 : 3, still);
+
+  highlight(ctx, [.73, .69], amber, .09, .20 + .16 * pulse);
+  markFocusRing(ctx, image, [.73, .69], .068, emitColor, still, pulse);
+}
+
+export const carbonCycleBiology = anatomyChapter('ecologia', 'Ciclo do carbono', 'Fluxo', 'os reservatórios de carbono', [
+  {
+    art: '/visual-assets/biology-atlas/carbon-biosphere.webp',
+    rail: 'Captura',
+    title: ['CO₂ fixado', 'na biomassa.'],
+    number: 'CO₂ → Orgânico',
+    unit: 'Fotossíntese · produtores',
+    label: 'Captura na copa',
+    action: 'Ver respiração',
+    diagram: 'Ecossistema florestal em corte capturando CO₂ atmosférico pela copa e transferindo carbono orgânico para raízes e herbívoros.',
+    text: 'Produtores (plantas, algas e cianobactérias) retiram CO₂ da atmosfera pela fotossíntese e o incorporam em moléculas orgânicas, transferindo carbono ao longo das cadeias alimentares.',
+    detail: 'Parte da matéria orgânica soterrada em condições anóxicas ao longo de milhões de anos forma reservatórios geológicos de longo prazo, como carvão mineral e petróleo.',
+    anchor: [.44, .26],
+    paint: paintCarbonCapture,
+    predict: {
+      question: 'Por que a queima de combustíveis fósseis desequilibra o ciclo do carbono em escala climática?',
+      options: ['Libera rapidamente carbono estocado há milhões de anos', 'Impede a respiração celular nos produtores'],
+      right: 0,
+      why: 'O ciclo biológico (fotossíntese e respiração) oscila em anos; a queima fóssil injeta na atmosfera carbono que estava retirado de circulação em escalas geológicas.',
+    },
+  },
+  {
+    art: '/visual-assets/biology-atlas/carbon-biosphere.webp',
+    rail: 'Respiração',
+    title: ['Retorno pela', 'decomposição.'],
+    number: 'Orgânico → CO₂',
+    unit: 'Respiração · decompositores',
+    label: 'Decomposição no solo',
+    action: 'Ver reservatórios',
+    diagram: 'Fluxo de retorno do carbono à atmosfera pela respiração de animais, plantas e decomposição fúngica no solo.',
+    text: 'Produtores, consumidores e decompositores oxidam compostos orgânicos na respiração celular e na decomposição, devolvendo CO₂ à atmosfera em um ciclo biológico contínuo.',
+    detail: 'No solo, fungos e bactérias decompositoras fecham o ciclo da matéria morta; sem eles, o carbono ficaria retido na serrapilheira sem retornar aos produtores.',
+    anchor: [.54, .62],
+    paint: paintCarbonRespiration,
+  },
+  {
+    art: '/visual-assets/biology-atlas/carbon-ocean-fossil.webp',
+    rail: 'Reservatórios',
+    title: ['Oceanos e', 'queima fóssil.'],
+    number: 'Fósseis → CO₂',
+    unit: 'Acidificação · efeito estufa',
+    label: 'Camadas fósseis',
+    action: 'Rever captura',
+    diagram: 'Corte costeiro mostrando absorção de CO₂ no oceano (fitoplâncton e conchas carbonáticas) e liberação rápida pela queima de camadas fósseis.',
+    text: 'Os oceanos absorvem parte do CO₂ excedente (formando ácido carbônico e reduzindo o pH marinho), enquanto a queima de carvão e petróleo transfere carbono fóssil rapidamente para a atmosfera.',
+    detail: 'A acidificação oceânica reduz a disponibilidade de íons carbonato (CO₃²⁻), prejudicando a calcificação de corais, moluscos e organismos planctônicos.',
+    anchor: [.73, .69],
+    paint: paintCarbonFossil,
+  },
+], true);
+
+// Ecologia — Eutrofização e fluxo de energia (lago equilibrado vs floração e hipóxia)
+const lakeSunLeft: AtlasCurve = [[.42, .16], [.39, .32], [.37, .48], [.35, .64]];
+const lakeSunRight: AtlasCurve = [[.56, .16], [.60, .32], [.64, .48], [.68, .62]];
+const lakeO2Left: AtlasCurve = [[.32, .64], [.31, .50], [.30, .36], [.29, .22]];
+const lakeO2Right: AtlasCurve = [[.69, .62], [.70, .48], [.71, .35], [.72, .22]];
+
+function paintClearLake({ ctx, image, progress, still, dark }: AnatomyFrame) {
+  ctx.drawImage(image, 0, 0, 1, 1);
+  const pulse = .5 + .5 * Math.sin(progress * Math.PI * 2);
+  const sunColor = dark ? amber : '#b56c0e';
+  const o2Color = dark ? blue : '#185c82';
+
+  atlasFlow(ctx, lakeSunLeft, progress, sunColor, still ? 1 : 2, still);
+  atlasFlow(ctx, lakeSunRight, (progress + .2) % 1, sunColor, still ? 1 : 2, still);
+  atlasFlow(ctx, lakeO2Left, (progress + .4) % 1, o2Color, still ? 1 : 3, still);
+  atlasFlow(ctx, lakeO2Right, (progress + .65) % 1, o2Color, still ? 1 : 3, still);
+
+  highlight(ctx, [.34, .66], dark ? '#b8e89e' : '#266939', .09, .18 + .16 * pulse);
+  markFocusRing(ctx, image, [.34, .66], .068, o2Color, still, pulse);
+}
+
+const runoffLeft: AtlasCurve = [[.11, .16], [.22, .20], [.34, .23], [.46, .26]];
+const runoffRight: AtlasCurve = [[.88, .19], [.76, .22], [.64, .24], [.52, .26]];
+const benthicDecay: AtlasCurve = [[.54, .76], [.53, .66], [.52, .56], [.51, .47]];
+
+function paintEutrophicLake({ ctx, image, progress, still, dark }: AnatomyFrame) {
+  ctx.drawImage(image, 0, 0, 1, 1);
+  const pulse = .5 + .5 * Math.sin(progress * Math.PI * 2);
+  const nutrientColor = dark ? amber : '#a35d0c';
+  const hypoxiaColor = dark ? salmon : '#9a2f22';
+
+  atlasFlow(ctx, runoffLeft, progress, nutrientColor, still ? 1 : 3, still);
+  atlasFlow(ctx, runoffRight, (progress + .25) % 1, nutrientColor, still ? 1 : 3, still);
+  atlasFlow(ctx, benthicDecay, (progress + .5) % 1, hypoxiaColor, still ? 1 : 2, still);
+
+  highlight(ctx, [.48, .26], dark ? '#c2dc8c' : '#4a6b22', .12, .20 + .16 * pulse);
+  highlight(ctx, [.54, .68], hypoxiaColor, .11, .18 + .16 * pulse);
+  markFocusRing(ctx, image, [.48, .26], .078, nutrientColor, still, pulse);
+}
+
+export const eutrophicationBiology = anatomyChapter('ecologia', 'Eutrofização e fluxo de energia', 'Oxigênio', 'o ecossistema aquático', [
+  {
+    art: '/visual-assets/biology-atlas/eutrophication-clear.webp',
+    rail: 'Equilíbrio',
+    title: ['Luz e O₂', 'em água limpa.'],
+    number: 'O₂ alto',
+    unit: 'Água transparente · DBO baixa',
+    label: 'Macrófitas submersas',
+    action: 'Ver eutrofização',
+    diagram: 'Corte de lago oligotrófico transparente com luz atingindo plantas submersas, bolhas de oxigênio e peixes em equilíbrio.',
+    text: 'Em um corpo d’água equilibrado (oligotrófico), a baixa carga de nutrientes mantém a água transparente: a luz alcança o fundo, plantas submersas realizam fotossíntese e o oxigênio dissolvido permanece alto.',
+    detail: 'Com pouca matéria orgânica em excesso, a demanda bioquímica de oxigênio (DBO) pelos decompositores aeróbios é baixa, sustentando peixes e toda a cadeia trófica.',
+    anchor: [.34, .66],
+    paint: paintClearLake,
+    predict: {
+      question: 'Na eutrofização, qual processo consome diretamente a maior parte do O₂ dissolvido e causa a mortandade de peixes?',
+      options: ['Proliferação de bactérias decompositoras aeróbias', 'Fotossíntese das algas na superfície'],
+      right: 0,
+      why: 'O excesso de algas morre e afunda; a decomposição aeróbia dessa biomassa eleva drasticamente a DBO e esgota o O₂ dissolvido na água.',
+    },
+  },
+  {
+    art: '/visual-assets/biology-atlas/eutrophication-bloom.webp',
+    rail: 'Eutrofização',
+    title: ['Floração e', 'queda de O₂.'],
+    number: 'DBO ↑ · O₂ ↓',
+    unit: 'Excesso de N e P · hipóxia',
+    label: 'Floração de algas',
+    action: 'Rever equilíbrio',
+    diagram: 'Corte de lago eutrofizado coberto por tapete denso de algas bloqueando a luz, água turva, decomposição no fundo e hipóxia.',
+    text: 'O despejo de esgoto ou fertilizantes ricos em nitrogênio e fósforo dispara a floração de algas e cianobactérias na superfície. A turbidez bloqueia a luz, mata plantas submersas e multiplica decompositores aeróbios, esgotando o O₂.',
+    detail: 'Após a exaustão do oxigênio (anóxia), predominam bactérias anaeróbias que liberam gases como H₂S e metano, agravando a degradação do ecossistema aquático.',
+    anchor: [.48, .26],
+    paint: paintEutrophicLake,
+  },
+], true);

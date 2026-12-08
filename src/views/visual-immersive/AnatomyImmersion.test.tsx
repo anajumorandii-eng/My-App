@@ -2,8 +2,11 @@ import { fireEvent, render, screen, within } from '@testing-library/react';
 import { describe, expect, it } from 'vitest';
 import { AnatomyImmersion } from './AnatomyImmersion';
 import {
+  aboBloodGroupsBiology,
+  carbonCycleBiology,
   cellDivisionBiology,
   embryologyBiology,
+  eutrophicationBiology,
   mendelFirstLawBiology,
   nitrogenCycleBiology,
   nucleicAcidsBiology,
@@ -173,5 +176,34 @@ describe('visuais de anatomia humana', () => {
     fireEvent.click(screen.getByRole('button', { name: 'Ver Ciclo de Calvin' }));
     expect(screen.getByText('CO₂ → Glicose')).toBeInTheDocument();
     expect(screen.getByRole('button', { name: /Inspecionar estroma/i })).toBeInTheDocument();
+  });
+
+  it('mostra codominância na membrana e aglutinação no Sistema ABO', () => {
+    expect(immersiveSceneFor('summary-biologia-alelos-multiplos-e-heranca-dos-grupos-sanguineos')).not.toBeNull();
+    render(<AnatomyImmersion chapter={aboBloodGroupsBiology} />);
+    expect(screen.getByText('Iᴬ · Iᴮ · i')).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: /Inspecionar hemácia ab/i })).toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: 'Ver aglutinação' }));
+    expect(screen.getByText('Antígeno + Ig')).toBeInTheDocument();
+  });
+
+  it('percorre captura, respiração e reservatórios no Ciclo do Carbono', () => {
+    expect(immersiveSceneFor('bio-ecologia-ciclo-carbono')).not.toBeNull();
+    render(<AnatomyImmersion chapter={carbonCycleBiology} />);
+    expect(screen.getByText('CO₂ → Orgânico')).toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: 'Ver respiração' }));
+    expect(screen.getByText('Orgânico → CO₂')).toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: 'Ver reservatórios' }));
+    expect(screen.getByText('Fósseis → CO₂')).toBeInTheDocument();
+  });
+
+  it('compara lago equilibrado e floração com hipóxia em Eutrofização', () => {
+    expect(immersiveSceneFor('bio-ecologia-eutrofizacao')).not.toBeNull();
+    render(<AnatomyImmersion chapter={eutrophicationBiology} />);
+    expect(screen.getByText('O₂ alto')).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: /Inspecionar macrófitas/i })).toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: 'Ver eutrofização' }));
+    expect(screen.getByText('DBO ↑ · O₂ ↓')).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: /Inspecionar floração de algas/i })).toBeInTheDocument();
   });
 });
