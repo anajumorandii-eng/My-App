@@ -1032,3 +1032,222 @@ export const geneticLinkageBiology = anatomyChapter('genetica', 'Ligação Gêni
     paint: paintLinkageRecombination,
   },
 ], true);
+
+// Ecologia — Biomagnificação (bioacumulação em tecido adiposo e amplificação ×10 por nível trófico)
+const bioaccumEntry: AtlasCurve = [[.08, .55], [.20, .55], [.34, .61], [.49, .66]];
+const bioaccumGill: AtlasCurve = [[.14, .46], [.21, .52], [.34, .58], [.47, .64]];
+
+function paintBiomagnificationTissue({ ctx, image, progress, still, dark }: AnatomyFrame) {
+  ctx.drawImage(image, 0, 0, 1, 1);
+  const pulse = .5 + .5 * Math.sin(progress * Math.PI * 2);
+  const toxinColor = dark ? salmon : '#a32820';
+  const fatColor = dark ? amber : '#a45d0e';
+
+  atlasFlow(ctx, bioaccumEntry, progress, toxinColor, still ? 1 : 3, still);
+  atlasFlow(ctx, bioaccumGill, (progress + .4) % 1, fatColor, still ? 1 : 2, still);
+
+  highlight(ctx, [.22, .56], salmon, .09, .14 + .12 * pulse);
+  highlight(ctx, [.50, .66], toxinColor, .14, .22 + .18 * pulse);
+  markFocusRing(ctx, image, [.50, .66], .11, toxinColor, still, pulse);
+}
+
+const trophicAscentLeft: AtlasCurve = [[.36, .87], [.39, .68], [.44, .48], [.48, .25]];
+const trophicAscentRight: AtlasCurve = [[.62, .87], [.58, .68], [.53, .48], [.50, .25]];
+
+function paintBiomagnificationChain({ ctx, image, progress, still, dark }: AnatomyFrame) {
+  ctx.drawImage(image, 0, 0, 1, 1);
+  const pulse = .5 + .5 * Math.sin(progress * Math.PI * 2);
+  const toxinColor = dark ? salmon : '#a32820';
+  const planktonColor = dark ? '#b8e89e' : '#266939';
+
+  atlasFlow(ctx, trophicAscentLeft, progress, toxinColor, still ? 1 : 3, still);
+  atlasFlow(ctx, trophicAscentRight, (progress + .35) % 1, toxinColor, still ? 1 : 3, still);
+
+  highlight(ctx, [.48, .88], planktonColor, .10, .12 + .08 * pulse);
+  highlight(ctx, [.49, .48], toxinColor, .12, .18 + .14 * pulse);
+  highlight(ctx, [.49, .24], toxinColor, .11, .24 + .18 * pulse);
+  markFocusRing(ctx, image, [.49, .24], .095, toxinColor, still, pulse);
+}
+
+export const biomagnificationBiology = anatomyChapter('ecologia', 'Biomagnificação', 'Poluente', 'a cadeia trófica', [
+  {
+    art: '/visual-assets/biology-atlas/biomagnification-tissue.webp',
+    rail: 'Bioacumulação',
+    title: ['Retenção na', 'gordura.'],
+    number: 'Absorção > saída',
+    unit: 'Lipossolúvel · persistente',
+    label: 'Tecido adiposo',
+    action: 'Ver cadeia trófica',
+    diagram: 'Corte anatômico de peixe mostrando brânquias, vísceras e tecido adiposo acumulando gotículas de poluente lipossolúvel.',
+    text: 'Na bioacumulação, um organismo absorve um poluente lipossolúvel e persistente (como metilmercúrio ou DDT) mais rápido do que consegue excretá-lo, retendo-o no tecido adiposo e no fígado ao longo da vida.',
+    detail: 'Substâncias hidrossolúveis (como sais minerais ou nitratos) são filtradas e excretadas na urina; apenas compostos lipossolúveis e não biodegradáveis se acumulam nos tecidos.',
+    anchor: [.50, .66],
+    paint: paintBiomagnificationTissue,
+    predict: {
+      question: 'Por que nitratos e fosfatos causam eutrofização, mas não sofrem biomagnificação ao longo da cadeia alimentar?',
+      options: ['Porque são hidrossolúveis e assimilados/excretados sem se acumular na gordura', 'Porque são destruídos pela fotossíntese antes de atingir os peixes'],
+      right: 0,
+      why: 'Para biomagnificar, a substância precisa ser lipossolúvel, persistente e de baixa excreção — caso do metilmercúrio e dos organoclorados, não de sais solúveis.',
+    },
+  },
+  {
+    art: '/visual-assets/biology-atlas/biomagnification-chain.webp',
+    rail: 'Magnificação',
+    title: ['Salto de 10×', 'por nível.'],
+    number: '×10 por nível',
+    unit: 'Energia ↓ · poluente ↑',
+    label: 'Predador de topo',
+    action: 'Rever bioacumulação',
+    diagram: 'Quatro níveis tróficos empilhados (plâncton, peixes pequenos, peixe predador e ave piscívora) com concentração crescente de poluente.',
+    text: 'Como só ~10% da energia passa de um nível trófico ao seguinte, cada consumidor ingere muita biomassa do nível inferior e retém quase todo o poluente: a energia cai, mas a concentração do tóxico multiplica-se até o topo.',
+    detail: 'Bioacumulação ocorre dentro de um único indivíduo ao longo do tempo; biomagnificação (magnificação trófica) é o aumento da concentração entre níveis sucessivos da cadeia.',
+    anchor: [.49, .24],
+    paint: paintBiomagnificationChain,
+  },
+], true);
+
+// Ecologia — Sucessão Ecológica (pioneiras em rocha nua e floresta em clímax)
+const lichenWeatherLeft: AtlasCurve = [[.26, .28], [.34, .32], [.41, .36], [.46, .40]];
+const lichenWeatherRight: AtlasCurve = [[.74, .36], [.66, .37], [.58, .38], [.51, .41]];
+
+function paintSuccessionPioneer({ ctx, image, progress, still, dark }: AnatomyFrame) {
+  ctx.drawImage(image, 0, 0, 1, 1);
+  const pulse = .5 + .5 * Math.sin(progress * Math.PI * 2);
+  const lichenColor = dark ? amber : '#a45d0e';
+  const mossColor = dark ? '#b8e89e' : '#266939';
+
+  atlasFlow(ctx, lichenWeatherLeft, progress, lichenColor, still ? 1 : 2, still);
+  atlasFlow(ctx, lichenWeatherRight, (progress + .45) % 1, mossColor, still ? 1 : 2, still);
+
+  highlight(ctx, [.34, .29], lichenColor, .11, .22 + .16 * pulse);
+  highlight(ctx, [.55, .36], mossColor, .10, .18 + .14 * pulse);
+  markFocusRing(ctx, image, [.34, .29], .095, lichenColor, still, pulse);
+}
+
+const climaxRootCycle: AtlasCurve = [[.46, .84], [.36, .72], [.29, .54], [.27, .32]];
+const climaxLitterCycle: AtlasCurve = [[.68, .28], [.66, .42], [.62, .54], [.57, .62]];
+
+function paintSuccessionClimax({ ctx, image, progress, still, dark }: AnatomyFrame) {
+  ctx.drawImage(image, 0, 0, 1, 1);
+  const pulse = .5 + .5 * Math.sin(progress * Math.PI * 2);
+  const canopyColor = dark ? '#b8e89e' : '#266939';
+  const humusColor = dark ? amber : '#9b5a0a';
+
+  atlasFlow(ctx, climaxRootCycle, progress, canopyColor, still ? 1 : 3, still);
+  atlasFlow(ctx, climaxLitterCycle, (progress + .5) % 1, humusColor, still ? 1 : 2, still);
+
+  highlight(ctx, [.58, .62], humusColor, .11, .20 + .16 * pulse);
+  highlight(ctx, [.50, .24], canopyColor, .12, .14 + .12 * pulse);
+  markFocusRing(ctx, image, [.58, .62], .095, canopyColor, still, pulse);
+}
+
+export const ecologicalSuccessionBiology = anatomyChapter('ecologia', 'Sucessão ecológica', 'Comunidade', 'o bloco de sucessão', [
+  {
+    art: '/visual-assets/biology-atlas/succession-pioneer.webp',
+    rail: 'Pioneira',
+    title: ['Pioneiras', 'na rocha nua.'],
+    number: 'Rocha → solo',
+    unit: 'Liquens · musgos · PL alta',
+    label: 'Liquens pioneiros',
+    action: 'Ver comunidade clímax',
+    diagram: 'Bloco de rocha basáltica nua colonizado por liquens crostosos, musgos e gramíneas pioneiras formando o primeiro solo.',
+    text: 'Na sucessão primária, espécies pioneiras resistentes — como liquens e musgos — colonizam substrato estéril sem solo. Seus ácidos e restos orgânicos desagregam a rocha e abrem caminho para plantas maiores.',
+    detail: 'Nos estágios iniciais, a produtividade primária líquida (PPL = PPB − R) é alta porque a biomassa acumulada ainda é pequena e a respiração total da comunidade é baixa.',
+    anchor: [.34, .29],
+    paint: paintSuccessionPioneer,
+    predict: {
+      question: 'Por que a sucessão secundária (após incêndio ou lavoura abandonada) é muito mais rápida do que a primária?',
+      options: ['Porque o local já preserva solo formado, matéria orgânica e banco de sementes', 'Porque na sucessão secundária não participam espécies pioneiras'],
+      right: 0,
+      why: 'Na sucessão secundária já existem solo, nutrientes, micro-organismos e propágulos, dispensando séculos de intemperismo sobre rocha nua.',
+    },
+  },
+  {
+    art: '/visual-assets/biology-atlas/succession-climax.webp',
+    rail: 'Clímax',
+    title: ['Floresta', 'em clímax.'],
+    number: 'PPB ≈ R',
+    unit: 'Solo profundo · alta riqueza',
+    label: 'Dossel e húmus',
+    action: 'Rever pioneiras',
+    diagram: 'Bloco de floresta clímax estratificada com árvores altas, epífitas, samambaias, tronco com fungos e solo profundo com raízes.',
+    text: 'Com o tempo, crescem a biodiversidade, o número de nichos, a complexidade das teias alimentares e a biomassa. No clímax, a comunidade atinge equilíbrio dinâmico: a produção bruta aproxima-se da respiração (PPL ≈ 0).',
+    detail: 'Na floresta clímax, a floresta não é “pulmão do mundo” em saldo líquido anual de O₂, pois quase todo o oxigênio produzido na fotossíntese é consumido pela própria respiração da comunidade.',
+    anchor: [.58, .62],
+    paint: paintSuccessionClimax,
+  },
+], true);
+
+// Ecologia — Ciclo Hidrológico e Poluição da Água (bacia preservada vs impermeabilização e esgoto)
+const waterEvapPath: AtlasCurve = [[.28, .58], [.40, .44], [.52, .30], [.60, .18]];
+const waterInfiltrate: AtlasCurve = [[.74, .46], [.71, .56], [.68, .66], [.64, .75]];
+const waterAquiferFlow: AtlasCurve = [[.82, .67], [.68, .74], [.52, .81], [.34, .74]];
+
+function paintWaterCycleForest({ ctx, image, progress, still, dark }: AnatomyFrame) {
+  ctx.drawImage(image, 0, 0, 1, 1);
+  const pulse = .5 + .5 * Math.sin(progress * Math.PI * 2);
+  const vaporColor = dark ? amber : '#b56c0e';
+  const aquiferColor = dark ? blue : '#165a8a';
+
+  atlasFlow(ctx, waterEvapPath, progress, vaporColor, still ? 1 : 2, still);
+  atlasFlow(ctx, waterInfiltrate, (progress + .3) % 1, aquiferColor, still ? 1 : 3, still);
+  atlasFlow(ctx, waterAquiferFlow, (progress + .6) % 1, aquiferColor, still ? 1 : 3, still);
+
+  highlight(ctx, [.64, .76], aquiferColor, .12, .22 + .18 * pulse);
+  highlight(ctx, [.62, .16], vaporColor, .10, .14 + .10 * pulse);
+  markFocusRing(ctx, image, [.64, .76], .095, aquiferColor, still, pulse);
+}
+
+const urbanRunoffPath: AtlasCurve = [[.64, .34], [.56, .46], [.48, .58], [.41, .70]];
+const urbanEffluentPath: AtlasCurve = [[.30, .58], [.27, .64], [.24, .70], [.34, .79]];
+
+function paintWaterCycleUrban({ ctx, image, progress, still, dark }: AnatomyFrame) {
+  ctx.drawImage(image, 0, 0, 1, 1);
+  const pulse = .5 + .5 * Math.sin(progress * Math.PI * 2);
+  const runoffColor = dark ? blue : '#1c5a82';
+  const sewageColor = dark ? salmon : '#9a2f22';
+
+  atlasFlow(ctx, urbanRunoffPath, progress, runoffColor, still ? 1 : 3, still);
+  atlasFlow(ctx, urbanEffluentPath, (progress + .4) % 1, sewageColor, still ? 1 : 3, still);
+
+  highlight(ctx, [.27, .64], sewageColor, .12, .22 + .18 * pulse);
+  highlight(ctx, [.52, .54], runoffColor, .10, .14 + .12 * pulse);
+  markFocusRing(ctx, image, [.27, .64], .095, sewageColor, still, pulse);
+}
+
+export const waterCyclePollutionBiology = anatomyChapter('ecologia', 'Ciclo hidrológico e poluição da água', 'Bacia', 'a bacia hidrográfica', [
+  {
+    art: '/visual-assets/biology-atlas/water-cycle-forest.webp',
+    rail: 'Ciclo natural',
+    title: ['Floresta e', 'infiltração.'],
+    number: 'Solo permeável',
+    unit: 'Evapotranspiração · aquífero',
+    label: 'Lençol freático',
+    action: 'Ver solo urbano',
+    diagram: 'Bacia hidrográfica florestada com chuva, evapotranspiração, solo permeável com raízes e recarga do lençol freático azul.',
+    text: 'Movido pela energia solar e pela gravidade, o ciclo da água devolve umidade pelas florestas (evapotranspiração). A vegetação freia a chuva, favorece a infiltração no solo permeável e recarrega o lençol freático.',
+    detail: 'O escoamento subterrâneo abastece nascentes e rios mesmo na estação seca, mantendo a água limpa pela filtração natural nas camadas de solo e rocha sedimentar.',
+    anchor: [.64, .76],
+    paint: paintWaterCycleForest,
+    predict: {
+      question: 'Qual é o efeito direto da impermeabilização urbana do solo (asfalto e concreto) sobre o ciclo hidrológico local?',
+      options: ['Reduz a infiltração no aquífero e aumenta o escoamento superficial e enchentes', 'Aumenta a evapotranspiração vegetal e eleva o nível do lençol freático'],
+      right: 0,
+      why: 'O pavimento sela os poros do solo: menos água infiltra para recarregar o lençol freático e a enxurrada chega muito mais rápido aos córregos.',
+    },
+  },
+  {
+    art: '/visual-assets/biology-atlas/water-cycle-urban.webp',
+    rail: 'Poluição',
+    title: ['Asfalto,', 'cheia e DBO.'],
+    number: 'Escoamento ↑',
+    unit: 'Infiltração ↓ · esgoto ↑',
+    label: 'Efluente e DBO',
+    action: 'Rever ciclo natural',
+    diagram: 'Encosta urbana asfaltada com enxurrada superficial, lençol freático rebaixado e duto lançando esgoto orgânico em rio turvo.',
+    text: 'A impermeabilização reduz a recarga subterrânea e acelera enxurradas que carregam resíduos ao rio. Sem tratamento, o esgoto doméstico eleva a carga orgânica e a DBO, consumindo o oxigênio dissolvido da água.',
+    detail: 'Quanto maior a Demanda Bioquímica de Oxigênio (DBO), maior a atividade dos decompositores aeróbios sobre o esgoto lançado e menor o O₂ disponível para peixes e invertebrados.',
+    anchor: [.27, .64],
+    paint: paintWaterCycleUrban,
+  },
+], true);
