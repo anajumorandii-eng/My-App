@@ -92,6 +92,8 @@ export function AnatomyImmersion({ chapter }: { chapter: AnatomyChapter }) {
 
   const refs = useImmersiveCanvas({
     state,
+    // O limite é o mesmo ±0,3 rad do relevo, abaixo; o passo cobre o arco em quatro toques.
+    camera: { rotation: .18, tilt: .12, yawLimit: .3, turnStep: .15 },
     variant: phase.art,
     draw: frame => {
       paintBackdrop(frame, PLATE_PARTICLES);
