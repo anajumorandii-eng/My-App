@@ -413,3 +413,252 @@ export function paintGroundShadow(
   ctx.fill();
   ctx.restore();
 }
+
+/** Grade de bancada em perspectiva sobre o plano horizontal `y` para ancorar cenas 3D. */
+export function paintFloorGrid(
+  ctx: CanvasRenderingContext2D,
+  camera: Camera3D,
+  bounds: { xMin: number; xMax: number; zMin: number; zMax: number; y: number; stepX?: number; stepZ?: number },
+  color: string,
+) {
+  const stepX = bounds.stepX ?? 28;
+  const stepZ = bounds.stepZ ?? 24;
+  ctx.save();
+  ctx.strokeStyle = color;
+  ctx.lineWidth = 1;
+  for (let x = bounds.xMin; x <= bounds.xMax + 0.5; x += stepX) {
+    const a = project3D([x, bounds.y, bounds.zMin], camera);
+    const b = project3D([x, bounds.y, bounds.zMax], camera);
+    ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke();
+  }
+  for (let z = bounds.zMin; z <= bounds.zMax + 0.5; z += stepZ) {
+    const a = project3D([bounds.xMin, bounds.y, z], camera);
+    const b = project3D([bounds.xMax, bounds.y, z], camera);
+    ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke();
+  }
+  ctx.restore();
+}
+
+/** Constrói base ortonormal `(axis, u, v)` ao longo do vetor `dir`. */
+function orthonormalBasis(dir: Vec3): { axis: Vec3; u: Vec3; v: Vec3 } {
+  const axis = vNorm(dir);
+  const ref: Vec3 = Math.abs(axis[1]) < 0.85 ? [0, 1, 0] : [1, 0, 0];
+  const u = vNorm(vCross(axis, ref));
+  const v = vNorm(vCross(axis, u));
+  return { axis, u, v };
+}
+
+/** Fio ou cabo tensionado 3D com sombreamento cilíndrico e filete especular. */
+export function pushRope3D(
+  items: RenderItem3D[],
+  ctx: CanvasRenderingContext2D,
+  camera: Camera3D,
+  from: Vec3,
+  to: Vec3,
+  color: string,
+  options?: { width?: number; alpha?: number; zBias?: number },
+) {
+  const a = project3D(from, camera);
+  const b = project3D(to, camera);
+  const w = (options?.width ?? 2.8) * ((a.scale + b.scale) / 2);
+  const alpha = options?.alpha ?? 1;
+  items.push({
+    z: (a.z + b.z) / 2 + (options?.zBias ?? -4),
+    draw: () => {
+      ctx.save();
+      ctx.globalAlpha = alpha;
+      ctx.lineCap = 'round';
+      ctx.strokeStyle = 'rgba(0, 0, 0, 0.24)';
+      ctx.lineWidth = Math.max(2, w + 1.4);
+      ctx.beginPath(); ctx.moveTo(a.x, a.y + 1); ctx.lineTo(b.x, b.y + 1); ctx.stroke();
+      ctx.strokeStyle = color;
+      ctx.lineWidth = Math.max(1.5, w);
+      ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke();
+      ctx.strokeStyle = shadeHex(color, 0.45);
+      ctx.lineWidth = Math.max(0.7, w * 0.28);
+      ctx.beginPath(); ctx.moveTo(a.x - 0.8, a.y - 0.6); ctx.lineTo(b.x - 0.8, b.y - 0.6); ctx.stroke();
+      ctx.restore();
+    },
+  });
+}
+
+/**
+ * Mola helicoidal 3D real entre `from` e `to`: à medida que a distância muda,
+ * o passo de cada espira alonga ou comprime com profundidade e brilho metálico.
+ */
+export function pushHelicalSpring3D(
+  items: RenderItem3D[],
+  ctx: CanvasRenderingContext2D,
+  camera: Camera3D,
+  from: Vec3,
+  to: Vec3,
+  color: string,
+  options?: { coils?: number; radius?: number; wireWidth?: number; alpha?: number; zBias?: number },
+) {
+  const span = vSub(to, from);
+  const totalLen = vLen(span);
+  if (totalLen < 4) return;
+  const coils = options?.coils ?? 8;
+  const radius = options?.radius ?? 10;
+  const wireW = options?.wireWidth ?? 2.5;
+  const alpha = options?.alpha ?? 1;
+  const zBias = options?.zBias ?? -8;
+  const { axis, u, v } = orthonormalBasis(span);
+
+  const lead = Math.min(10, totalLen * 0.14);
+  const bodyLen = Math.max(4, totalLen - lead * 2);
+  const samples = coils * 10;
+  const pts: Vec3[] = [from, vAdd(from, vScale(axis, lead * 0.7))];
+  for (let i = 0; i <= samples; i++) {
+    const f = i / samples;
+    const angle = f * coils * Math.PI * 2;
+    const envelope = Math.sin(Math.min(1, f * 8) * Math.PI * 0.5) * Math.sin(Math.min(1, (1 - f) * 8) * Math.PI * 0.5);
+    const r = radius * envelope;
+    const along = lead + f * bodyLen;
+    pts.push(
+      vAdd(
+        from,
+        vAdd(vScale(axis, along), vAdd(vScale(u, Math.cos(angle) * r), vScale(v, Math.sin(angle) * r))),
+      ),
+    );
+  }
+  pts.push(vAdd(from, vScale(axis, totalLen - lead * 0.7)), to);
+
+  const proj = pts.map(p => project3D(p, camera));
+  for (let i = 0; i < proj.length - 1; i++) {
+    const p0 = proj[i];
+    const p1 = proj[i + 1];
+    const avgZ = (p0.z + p1.z) / 2;
+    const w = Math.max(1.4, wireW * ((p0.scale + p1.scale) / 2));
+    // Espiras de frente recebem brilho metálico; espiras de trás escurecem para dar volume real.
+    const frontFactor = i > 1 && i < proj.length - 3 ? Math.sin(((i - 2) / samples) * coils * Math.PI * 2) : 0;
+    const segColor = shadeHex(color, frontFactor < 0 ? 0.22 : -0.22);
+    items.push({
+      z: avgZ + zBias,
+      draw: () => {
+        ctx.save();
+        ctx.globalAlpha = alpha;
+        ctx.lineCap = 'round';
+        ctx.strokeStyle = 'rgba(0, 0, 0, 0.22)';
+        ctx.lineWidth = w + 1.2;
+        ctx.beginPath(); ctx.moveTo(p0.x, p0.y + 0.8); ctx.lineTo(p1.x, p1.y + 0.8); ctx.stroke();
+        ctx.strokeStyle = segColor;
+        ctx.lineWidth = w;
+        ctx.beginPath(); ctx.moveTo(p0.x, p0.y); ctx.lineTo(p1.x, p1.y); ctx.stroke();
+        ctx.restore();
+      },
+    });
+  }
+}
+
+/** Disco circular 3D orientado (para pratos de balança, polias, órbitas e anéis). */
+export function pushDisc3D(
+  items: RenderItem3D[],
+  ctx: CanvasRenderingContext2D,
+  camera: Camera3D,
+  center: Vec3,
+  normalDir: Vec3,
+  radius: number,
+  color: string,
+  options?: { segments?: number; alpha?: number; strokeColor?: string; shininess?: number; zBias?: number },
+) {
+  const segs = options?.segments ?? 20;
+  const { u, v } = orthonormalBasis(normalDir);
+  const corners: Vec3[] = [];
+  for (let i = 0; i < segs; i++) {
+    const a = (i / segs) * Math.PI * 2;
+    corners.push(vAdd(center, vAdd(vScale(u, Math.cos(a) * radius), vScale(v, Math.sin(a) * radius))));
+  }
+  pushShadedFace(items, ctx, camera, corners, color, {
+    alpha: options?.alpha ?? 1,
+    strokeColor: options?.strokeColor,
+    shininess: options?.shininess ?? 0.36,
+    zBias: options?.zBias,
+  });
+}
+
+/** Esfera 3D com gradiente especular e halo opcional (planetas, satélites, pêndulos, projéteis, cargas). */
+export function pushSphere3D(
+  items: RenderItem3D[],
+  ctx: CanvasRenderingContext2D,
+  camera: Camera3D,
+  center: Vec3,
+  radius: number,
+  color: string,
+  options?: { alpha?: number; glowColor?: string; glowRadiusScale?: number; zBias?: number },
+) {
+  const p = project3D(center, camera);
+  const r = Math.max(2.5, radius * p.scale);
+  const alpha = options?.alpha ?? 1;
+  const z = p.z + (options?.zBias ?? -6);
+
+  if (options?.glowColor) {
+    const gr = r * (options.glowRadiusScale ?? 2.1);
+    items.push({
+      z: z + 2,
+      draw: () => {
+        ctx.save();
+        ctx.globalAlpha = alpha * 0.45;
+        const grad = ctx.createRadialGradient(p.x, p.y, r * 0.35, p.x, p.y, gr);
+        grad.addColorStop(0, hexRgba(options.glowColor!, 0.9));
+        grad.addColorStop(0.55, hexRgba(options.glowColor!, 0.25));
+        grad.addColorStop(1, hexRgba(options.glowColor!, 0));
+        ctx.fillStyle = grad;
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, gr, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.restore();
+      },
+    });
+  }
+
+  items.push({
+    z,
+    draw: () => {
+      ctx.save();
+      ctx.globalAlpha = alpha;
+      const grad = ctx.createRadialGradient(p.x - r * 0.32, p.y - r * 0.34, r * 0.08, p.x, p.y, r);
+      grad.addColorStop(0, shadeHex(color, 0.52));
+      grad.addColorStop(0.45, color);
+      grad.addColorStop(1, shadeHex(color, -0.48));
+      ctx.fillStyle = grad;
+      ctx.beginPath();
+      ctx.arc(p.x, p.y, r, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.restore();
+    },
+  });
+}
+
+/** Curva 3D (órbitas elípticas, trilho de loop vertical, trajetórias parabólicas e círculos). */
+export function pushPolyline3D(
+  items: RenderItem3D[],
+  ctx: CanvasRenderingContext2D,
+  camera: Camera3D,
+  points: readonly Vec3[],
+  color: string,
+  options?: { width?: number; alpha?: number; dashed?: boolean; closed?: boolean; zBias?: number },
+) {
+  if (points.length < 2) return;
+  const proj = points.map(pt => project3D(pt, camera));
+  const avgZ = proj.reduce((s, p) => s + p.z, 0) / proj.length + (options?.zBias ?? 0);
+  const w = options?.width ?? 2;
+  const alpha = options?.alpha ?? 1;
+  items.push({
+    z: avgZ,
+    draw: () => {
+      ctx.save();
+      ctx.globalAlpha = alpha;
+      ctx.strokeStyle = color;
+      ctx.lineWidth = w;
+      ctx.lineCap = 'round';
+      ctx.lineJoin = 'round';
+      if (options?.dashed) ctx.setLineDash([5, 5]);
+      ctx.beginPath();
+      proj.forEach((p, i) => (i === 0 ? ctx.moveTo(p.x, p.y) : ctx.lineTo(p.x, p.y)));
+      if (options?.closed) ctx.closePath();
+      ctx.stroke();
+      ctx.restore();
+    },
+  });
+}
