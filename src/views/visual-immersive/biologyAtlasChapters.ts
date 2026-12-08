@@ -105,12 +105,22 @@ const meiosisRightFibers: readonly AtlasCurve[] = [
   [[.57, .68], [.67, .66], [.77, .59], [.85, .51]],
 ];
 
-function paintMeiosis({ ctx, image, progress, still, dark }: AnatomyFrame) {
-  ctx.drawImage(image, 0, 0, 1, 1);
+function paintMeiosis(frame: AnatomyFrame) {
+  const { ctx, image, progress, still, dark } = frame;
+  // Anáfase I: os homólogos, que trocaram pedaços no quiasma, se soltam e vão
+  // inteiros para polos opostos. Cada um leva consigo o segmento da outra cor
+  // recebido no crossing-over, que é o que a cena precisa mostrar.
+  const { follow, layout } = drawAtlasPieces(frame, 'reset', amount => ({
+    maternal: { dx: stage(amount, 0, -.07, .1, .9) },
+    paternal: { dx: stage(amount, 0, .07, .1, .9) },
+  }));
   const pulse = .5 + .5 * Math.sin(progress * Math.PI * 2);
   const maternalColor = dark ? salmon : '#972b24';
   const paternalColor = dark ? blue : '#1d567c';
   const chiasmaColor = dark ? amber : '#9e5d10';
+  // Quanto o homólogo paterno já andou, lido da própria peça: acompanha também
+  // o retorno dissolvido do fim do ciclo.
+  const paired = 1 - Math.min(1, Math.max(0, (follow('paternal', [.5, .5])[0] - .5) / .035));
 
   meiosisLeftFibers.forEach((curve, index) => {
     atlasFlow(ctx, curve, (progress + index * .22) % 1, maternalColor, still ? 1 : 2, still);
@@ -119,10 +129,11 @@ function paintMeiosis({ ctx, image, progress, still, dark }: AnatomyFrame) {
     atlasFlow(ctx, curve, (progress + index * .22) % 1, paternalColor, still ? 1 : 2, still);
   });
 
-  // Destaque dos quiasmas (crossing-over entre cromátides não-irmãs)
-  highlight(ctx, [.505, .39], amber, .07, .36 + .28 * pulse);
-  highlight(ctx, [.505, .79], amber, .06, .24 + .22 * pulse);
-  markFocusRing(ctx, image, [.505, .39], .048, chiasmaColor, still, pulse);
+  // O brilho do quiasma só vale enquanto os homólogos estão encostados.
+  highlight(ctx, [.505, .39], amber, .07, (.36 + .28 * pulse) * paired);
+  highlight(ctx, [.505, .79], amber, .06, (.24 + .22 * pulse) * paired);
+  markFocusRing(ctx, image, follow('paternal', [.53, .39]), .048, chiasmaColor, still, pulse);
+  return layout;
 }
 
 export const cellDivisionBiology = anatomyChapter('genetica', 'Divisão celular', 'Ploidia', 'a célula em divisão', [
@@ -158,6 +169,8 @@ export const cellDivisionBiology = anatomyChapter('genetica', 'Divisão celular'
     text: 'Na meiose I, cromossomos homólogos pareiam e trocam segmentos nos quiasmas (crossing-over). Depois, cada homólogo inteiro segue para um polo, reduzindo o número cromossômico à metade.',
     detail: 'O crossing-over na prófase I e a segregação independente dos pares na anáfase I são as duas fontes de variabilidade genética nos gametas.',
     anchor: [.505, .39],
+    // Parada, a cena fica no pareamento: é ali que o quiasma, a âncora da fase, existe.
+    snapshot: 0,
     paint: paintMeiosis,
   },
 ], true);
@@ -285,18 +298,32 @@ const rnaInsideBubble: AtlasCurve = [[.64, .34], [.55, .42], [.44, .44], [.36, .
 const rnaEmergingTail: AtlasCurve = [[.36, .52], [.31, .73], [.22, .81], [.12, .91]];
 const dnaTemplateSlide: AtlasCurve = [[.88, .41], [.72, .41], [.56, .58], [.38, .55]];
 
-function paintRnaTranscription({ ctx, image, progress, still, dark }: AnatomyFrame) {
-  ctx.drawImage(image, 0, 0, 1, 1);
+function paintRnaTranscription(frame: AnatomyFrame) {
+  const { ctx, image, progress, still, dark } = frame;
+  // O RNA sai da RNA polimerase já pronto e vai se alongando para fora da
+  // bolha: a cauda cresce a partir da saída da enzima, nunca chega solta.
+  const { follow, layout } = drawAtlasPieces(frame, 'reset', amount => ({
+    tail: { scale: stage(amount, .2, 1, 0, .85), opacity: stage(amount, 0, 1, 0, .25), pivot: [.36, .53] },
+  }));
   const pulse = .5 + .5 * Math.sin(progress * Math.PI * 2);
   const mrnaColor = dark ? salmon : '#9a2e22';
   const enzymeColor = dark ? blue : '#1d5d7a';
 
   atlasFlow(ctx, dnaTemplateSlide, progress, enzymeColor, still ? 1 : 2, still);
   atlasFlow(ctx, rnaInsideBubble, progress, mrnaColor, still ? 1 : 2, still);
+  // O fluxo da cauda só aparece na parte já crescida: antes, as partículas
+  // corriam pelo vazio onde a cauda ainda não estava.
+  const tip = rnaEmergingTail[rnaEmergingTail.length - 1];
+  const grown = Math.hypot(...follow('tail', tip).map((value, axis) => value - [.36, .53][axis]) as [number, number])
+    / Math.hypot(tip[0] - .36, tip[1] - .53);
+  ctx.save();
+  ctx.globalAlpha *= Math.max(0, (grown - .7) / .3);
   atlasFlow(ctx, rnaEmergingTail, (progress + .45) % 1, mrnaColor, still ? 1 : 2, still);
+  ctx.restore();
 
   highlight(ctx, [.52, .41], blue, .09, .20 + .16 * pulse);
   markFocusRing(ctx, image, [.53, .41], .055, enzymeColor, still, pulse);
+  return layout;
 }
 
 export const nucleicAcidsBiology = anatomyChapter('genetica', 'Ácidos nucleicos', 'Pareamento', 'a molécula em síntese', [
@@ -445,8 +472,21 @@ function paintNitrogenFixation({ ctx, image, progress, still, dark }: AnatomyFra
 const noduleToXylem: AtlasCurve = [[.62, .54], [.47, .46], [.34, .54], [.22, .71]];
 const rhizosphereNitrification: AtlasCurve = [[.56, .87], [.75, .83], [.91, .69], [.94, .48]];
 
-function paintNitrogenNodule({ ctx, image, progress, still, dark }: AnatomyFrame) {
-  ctx.drawImage(image, 0, 0, 1, 1);
+const noduleArt = '/visual-assets/biology-atlas/nitrogen-nodule.webp';
+const nitrosoRods = piecesNamed(noduleArt, 'nitroso');
+const nitratoRods = piecesNamed(noduleArt, 'nitrato');
+
+function paintNitrogenNodule(frame: AnatomyFrame) {
+  const { ctx, image, progress, still, dark } = frame;
+  // Duas etapas, nessa ordem: os bastões laranja (Nitrosomonas, amônio em
+  // nitrito) se ativam primeiro, e só depois os azuis (Nitrobacter, nitrito em
+  // nitrato), que dependem do nitrito da primeira. Eles só crescem a partir do
+  // próprio lugar, como as gotículas do tecido, porque o fundo arenoso
+  // pontilhado não se reconstrói sem deixar fantasma.
+  const { layout } = drawAtlasPieces(frame, 'reset', amount => Object.fromEntries([
+    ...nitrosoRods.map((name, index) => [name, { scale: 1 + .5 * staggered(amount, index, nitrosoRods.length, 0, .55, .25) }]),
+    ...nitratoRods.map((name, index) => [name, { scale: 1 + .5 * staggered(amount, index, nitratoRods.length, .45, 1, .25) }]),
+  ]));
   const pulse = .5 + .5 * Math.sin(progress * Math.PI * 2);
   const fixColor = dark ? salmon : '#9b2e22';
   const nitrifColor = dark ? amber : '#9b5c0c';
@@ -457,6 +497,7 @@ function paintNitrogenNodule({ ctx, image, progress, still, dark }: AnatomyFrame
   highlight(ctx, [.65, .56], salmon, .12, .22 + .18 * pulse);
   highlight(ctx, [.89, .62], amber, .085, .24 + .18 * pulse);
   markFocusRing(ctx, image, [.89, .62], .058, nitrifColor, still, pulse);
+  return layout;
 }
 
 const denitLeft: AtlasCurve = [[.26, .84], [.17, .64], [.14, .36], [.16, .10]];

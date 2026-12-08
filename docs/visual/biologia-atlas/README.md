@@ -26,7 +26,7 @@ Todas as etapas foram verificadas em Chromium nas rotas reais (`/visual?summary=
 
 ## Separação e junção nas próprias ilustrações
 
-As catorze pranchas em que o fenômeno é uma separação ou uma junção agora movem as
+As dezessete pranchas em que o fenômeno é uma separação ou uma junção agora movem as
 peças da pintura, como as fitas na PCR, em vez de só passar brilhos e setas por
 cima de um desenho parado:
 
@@ -46,6 +46,9 @@ cima de um desenho parado:
 | `succession-pioneer.webp` | A rocha começa nua; os liquens crostosos colonizam, depois os foliosos, e por último o musgo. | Segura e dissolve |
 | `succession-climax.webp` | O tronco caído se desfaz rente ao chão e deixa húmus no lugar. | Segura e dissolve |
 | `water-cycle-urban.webp` | A pluma de esgoto sai do cano e se espalha pelo rio limpo. | Segura e dissolve |
+| `meiosis.webp` | Os homólogos pareados se soltam no quiasma e vão inteiros a polos opostos, cada um levando o segmento trocado no crossing-over. | Segura e dissolve |
+| `rna-transcription.webp` | A fita de RNAm cresce a partir da saída da RNA polimerase. | Segura e dissolve |
+| `nitrogen-nodule.webp` | Na rizosfera, os bastões de *Nitrosomonas* se ativam primeiro e só depois os de *Nitrobacter*, que dependem do nitrito. | Segura e dissolve |
 
 "Segura e dissolve" é para o que não volta atrás na biologia: desfazer a anáfase
 ensinaria o processo ao contrário. O vaivém fica para o que é de fato ida e
@@ -54,9 +57,11 @@ cópias. Os brilhos e anéis de destaque acompanham a peça que destacam. Em
 movimento reduzido, cada etapa mostra o estado que o texto descreve.
 
 Os recortes saem de `scripts/recortar-pecas-atlas.py`; o método está em
-`public/visual-assets/RELEVO.md`. Ficaram parados, por ora, os cortes em que
-separar a peça exigiria pintar o que está atrás dela (meiose com quiasmas
-cruzados, transcrição, nódulo).
+`public/visual-assets/RELEVO.md`. Na meiose, parada, a cena fica no
+pareamento, onde existe o quiasma que é a âncora da etapa. A cauda do RNAm
+estava sobre o vazio, então sai sem remendo (`"inpaint": false`); os bastões
+do nódulo só crescem no lugar (`keep`), porque o solo pontilhado remendado
+deixava fantasmas dos bastões.
 
 Três recursos do recorte saíram do lote 6. As gotículas só incham a partir do
 próprio lugar (`keep`), então cobrem sempre a cópia parada e a gordura não
