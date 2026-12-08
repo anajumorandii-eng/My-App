@@ -29,7 +29,7 @@ Todas as etapas foram verificadas em Chromium nas rotas reais (`/visual?summary=
 
 ## Separação e junção nas próprias ilustrações
 
-As dezesseis pranchas em que o fenômeno é uma separação, uma junção ou um deslocamento agora movem as
+As dezessete pranchas em que o fenômeno é uma separação, uma junção ou um deslocamento agora movem as
 peças da pintura, como as fitas na PCR, em vez de só passar brilhos e setas por
 cima de um desenho parado:
 
@@ -51,6 +51,7 @@ cima de um desenho parado:
 | `water-cycle-urban.webp` | A pluma de esgoto sai do cano e se espalha pelo rio limpo. | Segura e dissolve |
 | `protozoa-malaria.webp` | Lise: os merozoítos soltos saem, um depois do outro, pela boca da hemácia rompida e se espalham. | Segura e dissolve |
 | `protozoa-chagas.webp` | Os dois tripomastigotas livres nadam com o flagelo à frente, ondulando a membrana. | Segura e dissolve |
+| `virus-retrovirus.webp` | Na transcrição reversa, cada enzima percorre a própria fita de RNA, uma descendo e outra subindo. | Segura e dissolve |
 
 "Segura e dissolve" é para o que não volta atrás na biologia: desfazer a anáfase
 ensinaria o processo ao contrário. O vaivém fica para o que é de fato ida e
@@ -61,8 +62,8 @@ movimento reduzido, cada etapa mostra o estado que o texto descreve.
 Os recortes saem de `scripts/recortar-pecas-atlas.py`; o método está em
 `public/visual-assets/RELEVO.md`. Ficaram parados, por ora, os cortes em que
 separar a peça exigiria pintar o que está atrás dela (meiose com quiasmas
-cruzados, transcrição, nódulo, as transcriptases reversas pintadas sobre as
-fitas de RNA do vírus, o tripomastigota sobreposto à hemácia em Chagas). Os
+cruzados, transcrição, nódulo, o tripomastigota sobreposto à hemácia em
+Chagas). Os
 cortes transversais de platelminto e nematódeo também ficaram parados: nada se
 separa neles, e mover um pedaço seria enfeite, não conteúdo.
 
@@ -73,6 +74,13 @@ estavam. No lugar do tronco e da pluma o fundo é uma cor escolhida (`fill`),
 húmus e água limpa, porque o preenchimento pela vizinhança sobre folhagem e
 sobre o redemoinho saía como chuvisco. Liquens, musgo e gotículas são recortados
 pela cor (`hue`) e separados mancha a mancha (`split`).
+
+No vírus, `fill` vale por peça: cada transcriptase reversa estava sobre um
+marrom diferente do capsídeo, e uma cor única deixava uma das duas como mancha.
+As enzimas andam com `solid` no movimento: o relevo delas tapa o das fitas de
+RNA em vez de se somar a ele, porque somado a esfera herdava as cristas das
+fitas e a malha a riscava. As setas que corriam pelas fitas saíram da cena,
+porque passavam por cima da esfera em movimento.
 Para recortar uma prancha nova: entrada em `scripts/pecas-atlas.json`, o
 script, e os movimentos na função que pinta a cena.
 

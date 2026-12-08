@@ -146,6 +146,13 @@
       "moss3": [0.79333, 0.33537, 0.055, 0.05183]
     }
   },
+  "/visual-assets/biology-atlas/virus-retrovirus.webp": {
+    "plate": "/visual-assets/biology-atlas/pieces/virus-retrovirus/plate.webp",
+    "pieces": {
+      "enzymeUpper": [0.52477, 0.37583, 0.06633, 0.06667],
+      "enzymeLower": [0.43829, 0.50833, 0.06969, 0.06583]
+    }
+  },
   "/visual-assets/biology-atlas/water-cycle-forest.webp": {
     "plate": "/visual-assets/biology-atlas/pieces/water-cycle-forest/plate.webp",
     "pieces": {

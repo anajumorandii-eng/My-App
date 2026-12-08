@@ -40,3 +40,7 @@ partir de `scripts/pecas-atlas.json`:
 
 Ao recortar uma ilustração nova, gere o mapa de profundidade dela antes, porque
 o `plate-depth.webp` sai dele.
+
+O relevo da peça se soma ao do fundo para onde ela vai. Quando a peça passa por
+cima de outra pintura com relevo próprio (a enzima sobre as fitas de RNA), use
+`solid: true` no movimento: a peça tapa o relevo de baixo, e não herda as cristas.

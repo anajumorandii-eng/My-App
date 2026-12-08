@@ -150,6 +150,12 @@ export interface ReliefPiece {
   inverse: ReliefAffine;
   /** Retângulo que a peça ocupa na tela agora: x0, y0, x1, y1. */
   bounds: readonly [number, number, number, number];
+  /**
+   * A peça tapa o relevo de baixo em vez de se somar a ele. A enzima do vírus
+   * anda por cima das fitas de RNA: somado, o volume dela herdava as cristas
+   * das fitas e a malha riscava a esfera.
+   */
+  solid?: boolean;
 }
 
 /** Peças móveis do quadro; `key` muda quando alguma peça muda de lugar. */
@@ -190,7 +196,7 @@ function plateAt(plate: DepthGrid, width: number, height: number) {
 export function composeDepth(original: DepthGrid, plate: DepthGrid, layout: ReliefLayout, width: number, height: number): DepthGrid {
   const depth = plateAt(plate, width, height).slice();
   const { depth: source, width: sw, height: sh } = original;
-  for (const { box, mask, inverse: [a, b, c, d, e, f], bounds } of layout.pieces) {
+  for (const { box, mask, inverse: [a, b, c, d, e, f], bounds, solid } of layout.pieces) {
     const x0 = Math.max(0, Math.floor(bounds[0] * (width - 1)));
     const x1 = Math.min(width - 1, Math.ceil(bounds[2] * (width - 1)));
     const y0 = Math.max(0, Math.floor(bounds[1] * (height - 1)));
@@ -210,7 +216,12 @@ export function composeDepth(original: DepthGrid, plate: DepthGrid, layout: Reli
           + (m(mx0, my0 + 1) * (1 - fx) + m(mx0 + 1, my0 + 1) * fx) * fy) / 255;
         if (weight <= 0) continue;
         const index = y * width + x;
-        const bump = sampleDepth(source, sw, sh, [su, sv]) - sampleDepth(plate.depth, plate.width, plate.height, [su, sv]);
+        const height = sampleDepth(source, sw, sh, [su, sv]);
+        if (solid) {
+          depth[index] += (height - depth[index]) * weight;
+          continue;
+        }
+        const bump = height - sampleDepth(plate.depth, plate.width, plate.height, [su, sv]);
         depth[index] += bump * weight;
       }
     }

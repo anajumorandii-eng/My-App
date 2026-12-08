@@ -129,6 +129,26 @@ describe('relevo das peças móveis', () => {
     expect(at(.9, .5)).toBeCloseTo(.2);
   });
 
+  it('a peça sólida tapa o relevo de baixo em vez de somar a ele', () => {
+    // Uma crista (0,6) no lugar para onde a peça vai: somada, a peça subiria a
+    // 1,3 e herdaria a crista; sólida, fica com a própria altura, 0,9.
+    const size = 40;
+    const original = new Float32Array(size * size).fill(.2);
+    for (let y = 0; y < size; y++) for (let x = 0; x < size / 4; x++) original[y * size + x] = .9;
+    const plate = new Float32Array(size * size).fill(.2);
+    for (let y = 0; y < size; y++) for (let x = size / 2; x < size * 3 / 4; x++) plate[y * size + x] = .6;
+    const box = [0, 0, .25, 1] as const;
+    const mask = { data: new Uint8Array(16).fill(255), width: 4, height: 4 };
+    const compose = (solid: boolean) => composeDepth(
+      { depth: original, width: size, height: size },
+      { depth: plate, width: size, height: size },
+      { key: 'a', pieces: [reliefPiece(box, { dx: .5, solid }, 1, mask)] },
+      size, size,
+    ).depth[Math.round(.5 * (size - 1)) * size + Math.round(.62 * (size - 1))];
+    expect(compose(false)).toBeCloseTo(1.3);
+    expect(compose(true)).toBeCloseTo(.9);
+  });
+
   it('o inverso afim da peça bate com o movimento, também girado', () => {
     const box = [.2, .1, .3, .4] as const;
     const move = { dx: .05, dy: -.03, rotate: .4, scale: .8, pivot: [.3, .2] as const };

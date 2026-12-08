@@ -1603,8 +1603,11 @@ export const flatwormsNematodesBiology = anatomyChapter('embriologia', 'Platelmi
 const spikeDockTop: AtlasCurve = [[.95, .36], [.90, .42], [.86, .46], [.83, .49]];
 const spikeDockBottom: AtlasCurve = [[.90, .89], [.85, .85], [.81, .82], [.76, .79]];
 
-function paintVirusAttachment({ ctx, image, progress, still, dark }: AnatomyFrame) {
-  ctx.drawImage(image, 0, 0, 1, 1);
+function paintVirusAttachment(frame: AnatomyFrame) {
+  const { ctx, image, progress, still, dark } = frame;
+  // Mesma ilustração da transcrição reversa, com as enzimas paradas no lugar:
+  // a adsorção acontece do lado de fora do vírion.
+  const { layout } = drawAtlasPieces(frame, 'reset', () => ({}));
   const pulse = .5 + .5 * Math.sin(progress * Math.PI * 2);
   const spikeColor = dark ? amber : '#a45d0e';
   const envColor = dark ? blue : '#1c5a82';
@@ -1615,22 +1618,29 @@ function paintVirusAttachment({ ctx, image, progress, still, dark }: AnatomyFram
   highlight(ctx, [.50, .07], envColor, .08, .14 + .10 * pulse);
   highlight(ctx, [.76, .79], spikeColor, .11, .24 + .18 * pulse);
   markFocusRing(ctx, image, [.76, .79], .09, spikeColor, still, pulse);
+  return layout;
 }
 
-const retroTranscriptLeft: AtlasCurve = [[.49, .35], [.48, .43], [.49, .50], [.49, .56]];
-const retroTranscriptRight: AtlasCurve = [[.56, .44], [.57, .49], [.58, .54], [.58, .59]];
-
-function paintVirusRetrovirus({ ctx, image, progress, still, dark }: AnatomyFrame) {
-  ctx.drawImage(image, 0, 0, 1, 1);
+function paintVirusRetrovirus(frame: AnatomyFrame) {
+  const { ctx, image, progress, still, dark } = frame;
+  // A transcriptase reversa percorre o molde de RNA: cada esfera desce ou sobe
+  // pela própria fita enquanto copia. O molde não é lido de volta, então o
+  // ciclo segura e dissolve. No lugar de onde a esfera sai, o fundo é o marrom
+  // do capsídeo (`fill`): o preenchimento pela vizinhança puxava a fita e
+  // deixava um borrão claro. As setas que corriam pelas fitas saíram: passavam
+  // por cima da esfera em movimento e a riscavam.
+  const { follow, layout } = drawAtlasPieces(frame, 'reset', amount => ({
+    enzymeUpper: { dx: stage(amount, 0, .012), dy: stage(amount, 0, .1), solid: true },
+    enzymeLower: { dx: stage(amount, 0, .004), dy: stage(amount, 0, -.155), solid: true },
+  }));
   const pulse = .5 + .5 * Math.sin(progress * Math.PI * 2);
-  const rnaColor = dark ? salmon : '#a32820';
   const enzymeColor = dark ? amber : '#a45d0e';
 
-  atlasFlow(ctx, retroTranscriptLeft, progress, rnaColor, still ? 1 : 3, still);
-  atlasFlow(ctx, retroTranscriptRight, (progress + .4) % 1, enzymeColor, still ? 1 : 2, still);
-
   highlight(ctx, [.53, .48], enzymeColor, .15, .24 + .18 * pulse);
+  highlight(ctx, follow('enzymeUpper', [.5575, .408]), enzymeColor, .05, .2 + .16 * pulse);
+  highlight(ctx, follow('enzymeLower', [.4744, .5417]), enzymeColor, .05, .2 + .16 * pulse);
   markFocusRing(ctx, image, [.53, .48], .13, enzymeColor, still, pulse);
+  return layout;
 }
 
 export const virusBiology = anatomyChapter('genetica', 'Vírus', 'Estrutura viral', 'o vírion em corte', [
