@@ -157,3 +157,19 @@ Os grupos de microalgas e de esporos foram recortados com `split`: cada
 diatomácea, dinoflagelado e esporo é uma peça e se move com fase própria.
 Todas as pinturas do lote têm fundo transparente, então o recorte não deixa
 placa a reconstruir.
+
+## Lote 13
+
+| Capítulo | Prancha | Movimento | Capturas |
+| --- | --- | --- | --- |
+| Plantas terrestres I: briófitas e pteridófitas | `botany-bryo-pterido.webp` | O musgo e a cápsula se destacam e os esporos saem pelo perístoma. Na etapa das pteridófitas, a seiva sobe pela fronde e o anterozoide nada até a oosfera no protalo. | [834 px](lote13-briofitas-pteridofitas-noite-834.jpg) · [390 px](lote13-briofitas-pteridofitas-noite-390.jpg) |
+| Plantas terrestres II: gimnospermas e angiospermas | `botany-gymno-angio.webp` | As sementes caem de entre as escamas da pinha. Na etapa das angiospermas, o pólen vai das anteras ao estigma, ao lado da maçã em corte. | [834 px](lote13-gimnospermas-angiospermas-noite-834.jpg) · [390 px](lote13-gimnospermas-angiospermas-noite-390.jpg) |
+| Histologia e morfologia vegetal | `botany-plant-histology.webp` | O ápice do caule e a ponta da raiz se alongam a partir dos meristemas. Na etapa do câmbio, o lenho se forma para dentro do anel e o floema para fora. | [834 px](lote13-histologia-vegetal-noite-834.jpg) · [390 px](lote13-histologia-vegetal-noite-390.jpg) |
+| Morfofisiologia vegetal: caules e folhas | `botany-leaf-cross-section.webp` | A luz entra pelo paliçádico e o CO₂ sobe dos estômatos para o lacunoso. Na etapa dos estômatos, a água entra nas células-guarda do estômato aberto. | [834 px](lote13-caules-folhas-noite-834.jpg) · [390 px](lote13-caules-folhas-noite-390.jpg) |
+| Traqueófitas: transpiração e reposição rápida de água | `botany-xylem-cohesion.webp` | O vapor sai pelos estômatos e a água sobe pelos três vasos. Na etapa da raiz, a água atravessa o córtex até o cilindro central. | [834 px](lote13-transpiracao-noite-834.jpg) · [390 px](lote13-transpiracao-noite-390.jpg) |
+| Fisiologia vegetal: transporte no floema | `botany-phloem-munch.webp` | A sacarose corre pelas nervuras da folha-fonte. Na etapa do dreno, o açúcar desce pela casca e para no anel de Malpighi, e chega à raiz tuberosa. | [834 px](lote13-floema-noite-834.jpg) · [390 px](lote13-floema-noite-390.jpg) |
+| Fisiologia vegetal: hormônios vegetais | `botany-plant-hormones.webp` | A luz chega por um lado e a auxina desce pelo lado sombreado da plântula curvada. Na etapa do etileno, o gás passa do fruto maduro ao verde. | [834 px](lote13-hormonios-noite-834.jpg) · [390 px](lote13-hormonios-noite-390.jpg) |
+
+Cada órgão destas pinturas é uma mancha separada no fundo transparente, então
+todas as peças foram recortadas por semente (`seed`), sem polígono. Com o lote
+13, o atlas de biologia cobre os 72 capítulos previstos.

@@ -4370,5 +4370,263 @@
         ]
       }
     ]
+  },
+  {
+    "art": "/visual-assets/biology-atlas/botany-bryo-pterido.webp",
+    "inpaint": false,
+    "pieces": [
+      {
+        "name": "moss",
+        "mask": "seed",
+        "at": [
+          0.143,
+          0.651
+        ]
+      },
+      {
+        "name": "fern",
+        "mask": "seed",
+        "at": [
+          0.401,
+          0.43
+        ]
+      },
+      {
+        "name": "pinna",
+        "mask": "seed",
+        "at": [
+          0.643,
+          0.23
+        ]
+      },
+      {
+        "name": "prothallus",
+        "mask": "seed",
+        "at": [
+          0.591,
+          0.644
+        ]
+      },
+      {
+        "name": "capsule",
+        "mask": "seed",
+        "at": [
+          0.848,
+          0.427
+        ]
+      }
+    ]
+  },
+  {
+    "art": "/visual-assets/biology-atlas/botany-gymno-angio.webp",
+    "inpaint": false,
+    "pieces": [
+      {
+        "name": "cone",
+        "mask": "seed",
+        "at": [
+          0.239,
+          0.532
+        ]
+      },
+      {
+        "name": "seedA",
+        "mask": "seed",
+        "at": [
+          0.278,
+          0.787
+        ]
+      },
+      {
+        "name": "seedB",
+        "mask": "seed",
+        "at": [
+          0.302,
+          0.873
+        ]
+      },
+      {
+        "name": "flower",
+        "mask": "seed",
+        "at": [
+          0.407,
+          0.472
+        ]
+      },
+      {
+        "name": "apple",
+        "mask": "seed",
+        "at": [
+          0.863,
+          0.53
+        ]
+      }
+    ]
+  },
+  {
+    "art": "/visual-assets/biology-atlas/botany-plant-histology.webp",
+    "inpaint": false,
+    "pieces": [
+      {
+        "name": "shoot",
+        "mask": "seed",
+        "at": [
+          0.245,
+          0.498
+        ]
+      },
+      {
+        "name": "root",
+        "mask": "seed",
+        "at": [
+          0.477,
+          0.41
+        ]
+      },
+      {
+        "name": "trunk",
+        "mask": "seed",
+        "at": [
+          0.774,
+          0.502
+        ]
+      }
+    ]
+  },
+  {
+    "art": "/visual-assets/biology-atlas/botany-leaf-cross-section.webp",
+    "inpaint": false,
+    "pieces": [
+      {
+        "name": "leaf",
+        "mask": "seed",
+        "at": [
+          0.618,
+          0.445
+        ]
+      },
+      {
+        "name": "open",
+        "mask": "seed",
+        "at": [
+          0.909,
+          0.26
+        ]
+      },
+      {
+        "name": "closed",
+        "mask": "seed",
+        "at": [
+          0.846,
+          0.755
+        ]
+      }
+    ]
+  },
+  {
+    "art": "/visual-assets/biology-atlas/botany-xylem-cohesion.webp",
+    "inpaint": false,
+    "pieces": [
+      {
+        "name": "root",
+        "mask": "seed",
+        "at": [
+          0.217,
+          0.48
+        ]
+      },
+      {
+        "name": "vessels",
+        "mask": "seed",
+        "at": [
+          0.57,
+          0.512
+        ]
+      },
+      {
+        "name": "leaf",
+        "mask": "seed",
+        "at": [
+          0.945,
+          0.47
+        ]
+      }
+    ]
+  },
+  {
+    "art": "/visual-assets/biology-atlas/botany-phloem-munch.webp",
+    "inpaint": false,
+    "pieces": [
+      {
+        "name": "leaf",
+        "mask": "seed",
+        "at": [
+          0.195,
+          0.487
+        ]
+      },
+      {
+        "name": "stem",
+        "mask": "seed",
+        "at": [
+          0.458,
+          0.453
+        ]
+      },
+      {
+        "name": "tuber",
+        "mask": "seed",
+        "at": [
+          0.779,
+          0.482
+        ]
+      }
+    ]
+  },
+  {
+    "art": "/visual-assets/biology-atlas/botany-plant-hormones.webp",
+    "inpaint": false,
+    "pieces": [
+      {
+        "name": "upright",
+        "mask": "seed",
+        "at": [
+          0.103,
+          0.172
+        ]
+      },
+      {
+        "name": "bent",
+        "mask": "seed",
+        "at": [
+          0.323,
+          0.357
+        ]
+      },
+      {
+        "name": "green",
+        "mask": "seed",
+        "at": [
+          0.413,
+          0.557
+        ]
+      },
+      {
+        "name": "ripe",
+        "mask": "seed",
+        "at": [
+          0.677,
+          0.552
+        ]
+      },
+      {
+        "name": "stoma",
+        "mask": "seed",
+        "at": [
+          0.772,
+          0.51
+        ]
+      }
+    ]
   }
 ]
