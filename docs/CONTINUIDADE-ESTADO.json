@@ -2,17 +2,13 @@
   "schema_version": 1,
   "repository": "anajumorandii-eng/My-App",
   "branch": "main",
-  "source_commit": "6f8d923e13ca2f9d437e7865133fa3db327a746e",
-  "generated_at_utc": "2026-12-08T21:17:30Z",
+  "source_commit": "3bdcbc2d53ef4b58cdce1619d38c4a9c45f4d347",
+  "generated_at_utc": "2026-12-08T21:42:24Z",
   "changed_files": [
-    "src/views/visual-immersive/EsterificationImmersion.test.tsx",
-    "src/views/visual-immersive/EsterificationImmersion.tsx",
-    "src/views/visual-immersive/InclinedPlaneImmersion.test.tsx",
-    "src/views/visual-immersive/InclinedPlaneImmersion.tsx",
-    "src/views/visual-immersive/chemistry3d.ts",
-    "src/views/visual-immersive/esterificationModel.ts",
-    "src/views/visual-immersive/inclinedPlanePhysics.ts",
-    "src/views/visual-immersive/physics3d.ts",
+    "src/views/visual-immersive/ChemistryReactionImmersion.tsx",
+    "src/views/visual-immersive/organicReactionChapters.ts",
+    "src/views/visual-immersive/organicReactionImmersion.test.tsx",
+    "src/views/visual-immersive/organicReactionModels.ts",
     "src/views/visual-immersive/registry.ts"
   ],
   "next_session": {
