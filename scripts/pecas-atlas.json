@@ -495,5 +495,141 @@
         ]
       }
     ]
+  },
+  {
+    "art": "/visual-assets/biology-atlas/biomagnification-chain.webp",
+    "pieces": [
+      {
+        "name": "bird",
+        "mask": "polygon",
+        "area": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0.346
+          ],
+          [
+            0,
+            0.346
+          ]
+        ],
+        "grow": 0
+      },
+      {
+        "name": "bigFish",
+        "mask": "polygon",
+        "area": [
+          [
+            0,
+            0.346
+          ],
+          [
+            1,
+            0.346
+          ],
+          [
+            1,
+            0.59
+          ],
+          [
+            0,
+            0.59
+          ]
+        ],
+        "grow": 0
+      },
+      {
+        "name": "smallFish",
+        "mask": "polygon",
+        "area": [
+          [
+            0,
+            0.59
+          ],
+          [
+            1,
+            0.59
+          ],
+          [
+            1,
+            0.775
+          ],
+          [
+            0,
+            0.775
+          ]
+        ],
+        "grow": 0
+      }
+    ]
+  },
+  {
+    "art": "/visual-assets/biology-atlas/water-cycle-forest.webp",
+    "inpaint": true,
+    "pieces": [
+      {
+        "name": "cloud",
+        "mask": "polygon",
+        "area": [
+          [
+            0.44,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0.25
+          ],
+          [
+            0.44,
+            0.25
+          ]
+        ],
+        "grow": 0,
+        "inpaint": false
+      },
+      {
+        "name": "rain",
+        "mask": "ink",
+        "warm": [
+          5,
+          92
+        ],
+        "sat": 0.12,
+        "val": 0,
+        "min": 0,
+        "hole": 0,
+        "close": 1,
+        "area": [
+          [
+            0.44,
+            0.25
+          ],
+          [
+            1,
+            0.25
+          ],
+          [
+            1,
+            0.34
+          ],
+          [
+            0.44,
+            0.34
+          ]
+        ],
+        "grow": 1
+      }
+    ]
   }
 ]
