@@ -26,9 +26,27 @@ Modos de máscara (campo `mask` de cada peça):
   pintadas sobre outra pintura, como os cromossomos dentro da célula.
 - `polygon`: o alfa dentro do polígono `area`. Corte geométrico, para peças
   que continuam outra pintura (os ramos da forquilha do DNA).
+- `hue`: dentro do polígono `area`, a cor na faixa de matiz `hue: [de, até]`
+  (escala 0..180 do OpenCV; `de > até` dá a volta pelo vermelho), com `sat` e
+  `val` mínimos, `satmax` (o líquen pálido, que o musgo saturado não é) e
+  `valmax` (a pluma de esgoto, mais escura que o rio). Para peças de uma cor
+  espalhadas pela pintura, como as gotículas de poluente na gordura ou os
+  liquens na rocha.
+
+Com `split`, cada mancha da máscara vira uma peça própria, `<nome>0`, `<nome>1`,
+..., da esquerda para a direita; manchas menores que `min` (fração da
+ilustração) ficam no fundo, e com `round` também as que não são redondas
+(circularidade abaixo do valor).
+
+Com `keep`, a peça é recortada mas continua no fundo: para peças que só crescem
+a partir do próprio lugar (a gotícula que incha), que sempre cobrem a cópia
+parada. Não há buraco a preencher, e preencher o buraco da gordura deixava
+manchas lisas onde estavam as gotículas.
 
 Com `inpaint` na ilustração, o buraco de cada peça é preenchido, salvo a peça
-com `"inpaint": false`, que estava sobre o vazio.
+com `"inpaint": false`, que estava sobre o vazio. `fill: [r, g, b]` troca o
+preenchimento pela vizinhança por uma cor (o húmus no lugar do tronco) e
+`grain` escala o grão do preenchimento.
 
 Requer numpy, pillow e opencv-python-headless. Uso:
 
@@ -143,6 +161,48 @@ def write_plate_depth(source, folder, removed):
     Image.fromarray(out).save(folder / 'plate-depth.webp', lossless=True)
 
 
+def hue_mask(rgba, piece):
+    hsv = cv2.cvtColor(np.ascontiguousarray(rgba[..., :3]), cv2.COLOR_RGB2HSV)
+    hue = hsv[..., 0]
+    low, high = piece['hue']
+    band = (hue >= low) & (hue <= high) if low <= high else (hue >= low) | (hue <= high)
+    keep = band & (hsv[..., 1] / 255 >= piece.get('sat', .3)) & (hsv[..., 1] / 255 <= piece.get('satmax', 1)) & (hsv[..., 2] / 255 >= piece.get('val', 0)) & (hsv[..., 2] / 255 <= piece.get('valmax', 1)) & (rgba[..., 3] > 40)
+    keep = keep.astype(np.uint8) & polygon_mask(keep.shape, piece['area'])
+    if piece.get('open'):
+        keep = cv2.morphologyEx(keep, cv2.MORPH_OPEN, disk(piece['open']))
+    if piece.get('close'):
+        keep = cv2.morphologyEx(keep, cv2.MORPH_CLOSE, disk(piece['close']))
+    return keep
+
+
+def split_mask(mask, piece):
+    count, labels, stats, _ = cv2.connectedComponentsWithStats(mask, connectivity=8)
+    minimum = piece.get('min', .0002) * mask.size
+    parts = [label for label in range(1, count) if stats[label, cv2.CC_STAT_AREA] >= minimum]
+    if 'round' in piece:
+        # Só as manchas redondas: a gotícula de poluente é um círculo, e o
+        # sombreado da gordura, da mesma faixa de cor, é uma mancha comprida.
+        def roundness(label):
+            contours, _ = cv2.findContours((labels == label).astype(np.uint8), cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_NONE)
+            perimeter = cv2.arcLength(max(contours, key=cv2.contourArea), True)
+            return 4 * np.pi * stats[label, cv2.CC_STAT_AREA] / max(perimeter * perimeter, 1)
+        parts = [label for label in parts if roundness(label) >= piece['round']]
+    parts.sort(key=lambda label: stats[label, cv2.CC_STAT_LEFT] + stats[label, cv2.CC_STAT_WIDTH] / 2)
+    return [(f"{piece['name']}{index}", (labels == label).astype(np.uint8)) for index, label in enumerate(parts)]
+
+
+def save_piece(rgba, mask, folder, name):
+    h, w = mask.shape
+    alpha = rgba[..., 3]
+    soft = cv2.GaussianBlur(mask.astype(np.float32), (0, 0), .8)
+    out = rgba.copy()
+    out[..., 3] = (alpha * np.clip(soft * 1.4, 0, 1)).astype(np.uint8)
+    ys, xs = np.nonzero(out[..., 3] > 0)
+    x0, x1, y0, y1 = xs.min(), xs.max() + 1, ys.min(), ys.max() + 1
+    Image.fromarray(out[y0:y1, x0:x1]).save(folder / f"{name}.webp", lossless=False, quality=92, alpha_quality=100, method=6)
+    return [round(x0 / w, 5), round(y0 / h, 5), round((x1 - x0) / w, 5), round((y1 - y0) / h, 5)]
+
+
 def cut(entry):
     source = ROOT / 'public' / entry['art'].lstrip('/')
     rgba = np.array(Image.open(source).convert('RGBA'))
@@ -163,22 +223,25 @@ def cut(entry):
             mask = ink_mask(rgba, piece)
         elif kind == 'polygon':
             mask = (alpha > 0).astype(np.uint8) & polygon_mask((h, w), piece['area'])
+        elif kind == 'hue':
+            mask = hue_mask(rgba, piece)
         else:
             raise SystemExit(f"{entry['art']}: modo de máscara desconhecido: {kind}")
         if not mask.any():
             raise SystemExit(f"{entry['art']}: a peça {piece['name']} saiu vazia")
-        mask = cv2.dilate(mask, disk(piece.get('grow', 1)))
-        removed |= mask
-        if piece.get('inpaint', True):
-            painted |= mask
-        soft = cv2.GaussianBlur(mask.astype(np.float32), (0, 0), .8)
-        out = rgba.copy()
-        out[..., 3] = (alpha * np.clip(soft * 1.4, 0, 1)).astype(np.uint8)
-        ys, xs = np.nonzero(out[..., 3] > 0)
-        x0, x1, y0, y1 = xs.min(), xs.max() + 1, ys.min(), ys.max() + 1
-        Image.fromarray(out[y0:y1, x0:x1]).save(folder / f"{piece['name']}.webp", lossless=False, quality=92, alpha_quality=100, method=6)
-        pieces[piece['name']] = [round(x0 / w, 5), round(y0 / h, 5), round((x1 - x0) / w, 5), round((y1 - y0) / h, 5)]
+        for name, part in split_mask(mask, piece) if piece.get('split') else [(piece['name'], mask)]:
+            pieces[name] = save_piece(rgba, cv2.dilate(part, disk(piece.get('grow', 1))), folder, name)
+            if piece.get('keep'):
+                continue
+            removed |= cv2.dilate(part, disk(piece.get('grow', 1)))
+            if piece.get('inpaint', True):
+                painted |= cv2.dilate(part, disk(piece.get('grow', 1)))
 
+    if not removed.any():
+        # Só peças `keep`: o fundo é a própria ilustração, sem cópia.
+        write_plate_depth(source, folder, removed)
+        (folder / 'plate.webp').unlink(missing_ok=True)
+        return {'plate': entry['art'], 'pieces': pieces}
     plate = rgba.copy()
     hole = cv2.dilate(removed, disk(2))
     if entry.get('inpaint'):
@@ -194,6 +257,11 @@ def cut(entry):
         small_hole = cv2.resize(cv2.dilate(fill, disk(6)), (w // 6, h // 6), interpolation=cv2.INTER_NEAREST)
         small = cv2.inpaint(small, small_hole, 5, cv2.INPAINT_TELEA)
         rgb = cv2.resize(small, (w, h), interpolation=cv2.INTER_CUBIC).astype(np.float32)
+        if 'fill' in entry:
+            # Cor fixa no lugar da peça, quando o que fica no lugar dela é outra
+            # coisa: o tronco decomposto vira húmus. Sobre folhagem densa, o
+            # preenchimento pela vizinhança saía como mancha verde lisa.
+            rgb[:] = entry['fill']
         gray = rgba[..., :3].astype(np.float32).mean(axis=2)
         ring = cv2.dilate(fill, disk(14)) & (1 - cv2.dilate(fill, disk(4))) & behind
         # Desvio robusto (MAD): o desvio padrão simples somava as fibras ao grão
@@ -201,7 +269,10 @@ def cut(entry):
         detail = (gray - cv2.GaussianBlur(gray, (0, 0), 2))[ring == 1]
         amplitude = 1.4826 * float(np.median(np.abs(detail - np.median(detail)))) if detail.size else 2
         noise = cv2.GaussianBlur(np.random.default_rng(7).normal(0, 1, (h, w)).astype(np.float32), (0, 0), .7)
-        noise *= amplitude / max(float(noise.std()), 1e-6)
+        # `grain` abaixo de 1 serve a pinturas de detalhe miúdo (folhagem): ali o
+        # desvio mede o contraste das linhas, e o grão nessa amplitude saía como
+        # chuvisco de televisão.
+        noise *= entry.get('grain', 1) * amplitude / max(float(noise.std()), 1e-6)
         rgb = np.clip(rgb + noise[..., None], 0, 255).astype(np.uint8)
         soft = cv2.GaussianBlur(fill.astype(np.float32), (0, 0), 2)[..., None]
         plate[..., :3] = (rgb * soft + rgba[..., :3] * (1 - soft)).astype(np.uint8)
