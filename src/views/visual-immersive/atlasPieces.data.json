@@ -57,6 +57,44 @@
       "lower": [0.46833, 0.49422, 0.50833, 0.50064]
     }
   },
+  "/visual-assets/biology-atlas/ecology-air-pollution.webp": {
+    "plate": "/visual-assets/biology-atlas/pieces/ecology-air-pollution/plate.webp",
+    "pieces": {
+      "smog": [0.01, 0.1475, 0.69, 0.3175],
+      "rain": [0.76167, 0.3025, 0.23667, 0.2675]
+    }
+  },
+  "/visual-assets/biology-atlas/ecology-climate-bioremediation.webp": {
+    "plate": "/visual-assets/biology-atlas/pieces/ecology-climate-bioremediation/plate.webp",
+    "pieces": {
+      "microbes": [0.68667, 0.52125, 0.305, 0.4225]
+    }
+  },
+  "/visual-assets/biology-atlas/ecology-invasive-control.webp": {
+    "plate": null,
+    "pieces": {
+      "infestation": [0.00167, 0.00167, 0.71167, 0.58333],
+      "meadow": [0.0125, 0.6, 0.70083, 0.38833],
+      "cochineal": [0.7075, 0.02833, 0.29167, 0.91667]
+    }
+  },
+  "/visual-assets/biology-atlas/ecology-levels-web.webp": {
+    "plate": "/visual-assets/biology-atlas/pieces/ecology-levels-web/plate.webp",
+    "pieces": {
+      "grasshopperTop": [0.48667, 0.005, 0.32583, 0.2525],
+      "grasshopperRight": [0.7075, 0.15625, 0.27583, 0.26125],
+      "grasshopperNear": [0.43, 0.27, 0.2825, 0.275],
+      "frog": [0.5725, 0.58375, 0.40417, 0.39875],
+      "litter": [0.01667, 0.62125, 0.47333, 0.3675]
+    }
+  },
+  "/visual-assets/biology-atlas/ecology-population-k.webp": {
+    "plate": "/visual-assets/biology-atlas/pieces/ecology-population-k/plate.webp",
+    "pieces": {
+      "hares": [0.4675, 0.00625, 0.51083, 0.46625],
+      "fox": [0.48417, 0.5425, 0.505, 0.3925]
+    }
+  },
   "/visual-assets/biology-atlas/linkage-coupled.webp": {
     "plate": "/visual-assets/biology-atlas/pieces/linkage-coupled/plate.webp",
     "pieces": {

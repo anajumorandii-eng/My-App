@@ -3,6 +3,11 @@ import { describe, expect, it } from 'vitest';
 import { AnatomyImmersion } from './AnatomyImmersion';
 import {
   aboBloodGroupsBiology,
+  airPollutionBiology,
+  climateBioremediationBiology,
+  ecologyLevelsBiology,
+  invasiveControlBiology,
+  populationDynamicsBiology,
   biomagnificationBiology,
   carbonCycleBiology,
   cellDivisionBiology,
@@ -308,5 +313,22 @@ describe('visuais de anatomia humana', () => {
     fireEvent.click(screen.getByRole('button', { name: 'Ver transcriptase reversa' }));
     expect(screen.getByText('RNA → DNA')).toBeInTheDocument();
     expect(screen.getByRole('button', { name: /Inspecionar transcriptase reversa/i })).toBeInTheDocument();
+  });
+});
+
+
+describe('atlas de Ecologia do lote 8', () => {
+  it.each([
+    ['bio-ecologia-introducao', ecologyLevelsBiology, 'População de gafanhotos', 'Seguir a energia', 'Gramínea, gafanhoto e rã'],
+    ['bio-ecologia-dinamica-populacoes', populationDynamicsBiology, 'Lebres na área', 'Ver a predação', 'Raposa e lebres'],
+    ['bio-ecologia-invasoras-controle-biologico', invasiveControlBiology, 'Mancha de cactos', 'Ver o controle', 'Colônia de cochonilhas'],
+    ['bio-ecologia-poluicao-ar', airPollutionBiology, 'Poluentes no vale', 'Ver a chuva ácida', 'Precipitação sobre a mata'],
+    ['bio-ecologia-aquecimento-global-pops-biorremediacao', climateBioremediationBiology, 'Camada atmosférica', 'Ver a biorremediação', 'Micro-organismos e solo'],
+  ] as const)('registra e abre as duas etapas de %s', (id, chapter, first, action, second) => {
+    expect(immersiveSceneFor(id)).not.toBeNull();
+    render(<AnatomyImmersion chapter={chapter} />);
+    expect(screen.getByRole('button', { name: new RegExp(`Inspecionar ${first}`, 'i') })).toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: action }));
+    expect(screen.getByRole('button', { name: new RegExp(`Inspecionar ${second}`, 'i') })).toBeInTheDocument();
   });
 });

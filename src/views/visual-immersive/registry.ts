@@ -113,6 +113,11 @@ const anatomyScenes = {
 };
 
 const biologyAtlasScenes = {
+  'bio-ecologia-dinamica-populacoes': anatomyScene(() => import('./biologyAtlasChapters').then(m => m.populationDynamicsBiology)),
+  'bio-ecologia-invasoras-controle-biologico': anatomyScene(() => import('./biologyAtlasChapters').then(m => m.invasiveControlBiology)),
+  'bio-ecologia-poluicao-ar': anatomyScene(() => import('./biologyAtlasChapters').then(m => m.airPollutionBiology)),
+  'bio-ecologia-aquecimento-global-pops-biorremediacao': anatomyScene(() => import('./biologyAtlasChapters').then(m => m.climateBioremediationBiology)),
+  'bio-ecologia-introducao': anatomyScene(() => import('./biologyAtlasChapters').then(m => m.ecologyLevelsBiology)),
   'summary-biologia-divisao-celular': anatomyScene(() => import('./biologyAtlasChapters').then(m => m.cellDivisionBiology)),
   'summary-biologia-embriologia-animal': anatomyScene(() => import('./biologyAtlasChapters').then(m => m.embryologyBiology)),
   'summary-biologia-acidos-nucleicos': anatomyScene(() => import('./biologyAtlasChapters').then(m => m.nucleicAcidsBiology)),

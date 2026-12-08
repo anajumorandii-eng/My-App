@@ -1720,3 +1720,196 @@ export const virusBiology = anatomyChapter('genetica', 'Vírus', 'Estrutura vira
     paint: paintVirusRetrovirus,
   },
 ], true);
+
+const ecologyLevelsArt = '/visual-assets/biology-atlas/ecology-levels-web.webp';
+const grassToInsect: AtlasCurve = [[.39, .33], [.44, .31], [.47, .38], [.51, .42]];
+const insectToFrog: AtlasCurve = [[.65, .51], [.64, .55], [.63, .59], [.62, .63]];
+const litterToSoil: AtlasCurve = [[.30, .74], [.24, .70], [.22, .63], [.22, .56]];
+
+export const ecologyLevelsBiology = anatomyChapter('ecologia', 'Introdução à Ecologia', 'Relações ecológicas', 'a comunidade do campo', [
+  {
+    art: ecologyLevelsArt,
+    rail: 'Níveis',
+    title: ['Do indivíduo', 'ao ambiente.'],
+    number: '4 níveis',
+    unit: 'Organismo · população · comunidade · ecossistema',
+    label: 'População de gafanhotos',
+    action: 'Seguir a energia',
+    diagram: 'Uma gramínea, três gafanhotos da mesma espécie, uma rã e fungos na serapilheira.',
+    text: 'Um gafanhoto é um organismo. Os gafanhotos da mesma espécie que vivem no campo formam uma população. As populações de espécies diferentes formam a comunidade, que interage com água, solo, ar e luz no ecossistema.',
+    detail: 'A reunião de gafanhotos realça a população na prancha. Para pertencer à mesma população, os indivíduos precisam ser da mesma espécie e ocupar a mesma área no mesmo período.',
+    anchor: [.70, .28],
+    paint: frame => drawAtlasPieces(frame, 'return', amount => ({
+      grasshopperTop: { dx: -.04 * amount, dy: .06 * amount },
+      grasshopperRight: { dx: -.07 * amount, dy: -.02 * amount },
+      grasshopperNear: { dx: .025 * amount, dy: -.045 * amount },
+    })).layout,
+    predict: {
+      question: 'Qual nível inclui as rãs, as gramíneas e os fatores físicos do campo?',
+      options: ['População', 'Ecossistema'],
+      right: 1,
+      why: 'O ecossistema inclui a comunidade e suas interações com o ambiente físico.',
+    },
+  },
+  {
+    art: ecologyLevelsArt,
+    rail: 'Alimentação',
+    title: ['Energia', 'e matéria.'],
+    number: 'Fluxo →',
+    unit: 'Produtores · consumidores · decompositores',
+    label: 'Gramínea, gafanhoto e rã',
+    action: 'Rever os níveis',
+    diagram: 'O gafanhoto se aproxima da gramínea e a rã se aproxima dele. Os fungos se destacam na serapilheira.',
+    text: 'A gramínea produz matéria orgânica pela fotossíntese, o gafanhoto come a planta e a rã come insetos. Fungos e bactérias decompõem restos de organismos de diferentes níveis tróficos.',
+    detail: 'A energia entra pela luz e se dissipa como calor. A decomposição devolve nutrientes ao ambiente, onde podem ser reutilizados pelos produtores.',
+    anchor: [.64, .65],
+    paint: frame => {
+      const { ctx, progress, dark, still } = frame;
+      const { layout } = drawAtlasPieces(frame, 'reset', amount => ({
+        grasshopperNear: { dx: stage(amount, 0, -.11, 0, .46), dy: stage(amount, 0, -.045, 0, .46) },
+        frog: { dx: stage(amount, 0, -.07, .4, .78), dy: stage(amount, 0, -.055, .4, .78) },
+        litter: { scale: stage(amount, 1, 1.045, .7, 1) },
+      }));
+      const color = dark ? amber : '#874e15';
+      atlasFlow(ctx, grassToInsect, progress, color, 1, still);
+      atlasFlow(ctx, insectToFrog, progress, color, 1, still);
+      atlasFlow(ctx, litterToSoil, progress, dark ? blue : '#245f75', 1, still);
+      return layout;
+    },
+    predict: {
+      question: 'O que pode voltar ao produtor após a decomposição?',
+      options: ['A energia que se dissipou como calor', 'Nutrientes liberados no solo'],
+      right: 1,
+      why: 'Os nutrientes circulam. A energia dissipada como calor não retorna pela decomposição.',
+    },
+  },
+], true);
+const populationGrowth: AtlasCurve = [[.11, .85], [.32, .82], [.38, .20], [.76, .20]];
+const bioticPotential: AtlasCurve = [[.11, .85], [.48, .86], [.62, .71], [.73, .07]];
+const infraredOut: AtlasCurve = [[.36, .42], [.30, .32], [.31, .18], [.36, .07]];
+const infraredBack: AtlasCurve = [[.53, .14], [.63, .17], [.63, .33], [.57, .41]];
+
+export const populationDynamicsBiology = anatomyChapter('ecologia', 'Dinâmica de populações', 'Densidade', 'a população de lebres', [
+  {
+    art: '/visual-assets/biology-atlas/ecology-population-k.webp', rail: 'Crescimento',
+    title: ['Crescimento', 'tem limites.'], number: 'J × S', unit: 'Capacidade de suporte',
+    label: 'Lebres na área', action: 'Ver a predação', anchor: [.65, .23],
+    diagram: 'Lebres na pradaria e duas curvas de crescimento esquemáticas, em J e em S.',
+    text: 'O potencial biótico pode produzir uma curva em J sob condições ideais. Com recursos limitados, a resistência do meio desacelera o crescimento. No modelo logístico, a curva em S tende à capacidade de suporte K.',
+    detail: 'K é a população que o ambiente pode sustentar nas condições observadas. Se alimento, espaço ou clima mudam, K também pode mudar.',
+    paint: frame => {
+      const { layout } = drawAtlasPieces(frame, 'reset', amount => ({
+        hares: { opacity: stage(amount, .56, 1), dx: stage(amount, .04, 0) },
+      }));
+      const { ctx, progress, dark, still } = frame;
+      atlasFlow(ctx, bioticPotential, progress, dark ? amber : '#8b4414', 1, still);
+      atlasFlow(ctx, populationGrowth, progress, dark ? blue : '#235e75', 1, still);
+      return layout;
+    },
+    predict: { question: 'O que tende a acontecer com K se o alimento diminui?', options: ['Cai', 'Aumenta'], right: 0, why: 'A área passa a sustentar menos indivíduos.' },
+  },
+  {
+    art: '/visual-assets/biology-atlas/ecology-population-k.webp', rail: 'Interações',
+    title: ['Predador', 'e presa.'], number: 'Densidade', unit: 'Predação · competição',
+    label: 'Raposa e lebres', action: 'Rever o crescimento', anchor: [.75, .66],
+    diagram: 'A raposa aproxima-se e o grupo de lebres se afasta.',
+    text: 'O aumento de presas pode favorecer o crescimento da população de predadores. Com algum atraso, a predação exerce pressão sobre as presas. As lebres também competem entre si por alimento e espaço.',
+    detail: 'Predação e competição podem regular a densidade. Os ciclos naturais também dependem de clima, recursos e outras espécies.',
+    paint: frame => drawAtlasPieces(frame, 'reset', amount => ({
+      fox: { dx: stage(amount, 0, -.045, 0, .55), dy: stage(amount, 0, -.085, 0, .55) },
+      hares: { dx: stage(amount, 0, -.05, .42, 1), dy: stage(amount, 0, -.045, .42, 1) },
+    })).layout,
+    predict: { question: 'Se há mais lebres, por que pode haver mais raposas depois?', options: ['Há mais alimento disponível', 'As raposas deixam de competir'], right: 0, why: 'Mais presas aumentam a disponibilidade de alimento para as raposas.' },
+  },
+], true);
+
+export const invasiveControlBiology = anatomyChapter('ecologia', 'Espécies invasoras e controle biológico', 'Invasões', 'as manchas de vegetação', [
+  {
+    art: '/visual-assets/biology-atlas/ecology-invasive-control.webp', rail: 'Invasão',
+    title: ['A invasora', 'ganha espaço.'], number: 'Expansão', unit: 'Competição por recursos',
+    label: 'Mancha de cactos', action: 'Ver o controle', anchor: [.34, .29],
+    diagram: 'A mancha de cactos invasores ocupa uma área maior.',
+    text: 'Uma espécie exótica é invasora quando se estabelece, se espalha e causa impactos. A ausência de inimigos naturais pode favorecer a expansão e a competição com espécies nativas.',
+    detail: 'A introdução por si só não torna uma espécie invasora. O impacto depende do estabelecimento, da dispersão e das condições locais.',
+    paint: frame => drawAtlasPieces(frame, 'reset', amount => ({
+      infestation: { scale: stage(amount, .70, 1), pivot: [.28, .30] },
+      meadow: { opacity: stage(amount, 1, .55) },
+    })).layout,
+    predict: { question: 'O que diferencia uma exótica invasora de uma exótica que não se espalha?', options: ['A expansão com impactos', 'A origem fora da região'], right: 0, why: 'A origem externa caracteriza ambas. A invasora se espalha e causa impactos.' },
+  },
+  {
+    art: '/visual-assets/biology-atlas/ecology-invasive-control.webp', rail: 'Controle',
+    title: ['Controle', 'biológico.'], number: 'Regulação', unit: 'Inimigos naturais',
+    label: 'Colônia de cochonilhas', action: 'Rever a invasão', anchor: [.81, .43],
+    diagram: 'O detalhe das cochonilhas se aproxima da mancha de cactos, que recua enquanto a vegetação nativa ganha destaque.',
+    text: 'O controle biológico usa inimigos naturais para reduzir uma população-alvo. A ilustração compara uma mancha de cactos invasores com uma área onde a vegetação nativa ocupa mais espaço.',
+    detail: 'A especificidade do inimigo natural importa porque espécies fora do alvo também podem sofrer impactos.',
+    paint: frame => drawAtlasPieces(frame, 'reset', amount => ({
+      cochineal: { dx: stage(amount, 0, -.11, 0, .48), scale: stage(amount, .88, 1, 0, .48) },
+      infestation: { scale: stage(amount, 1, .74, .38, .95), opacity: stage(amount, 1, .52, .38, .95) },
+      meadow: { opacity: stage(amount, .6, 1, .6, 1) },
+    })).layout,
+    predict: { question: 'Por que a especificidade é desejável?', options: ['Reduz a chance de atingir outras espécies', 'Elimina toda a competição'], right: 0, why: 'Um inimigo natural específico é menos propenso a afetar espécies fora do alvo.' },
+  },
+], true);
+
+export const airPollutionBiology = anatomyChapter('ecologia', 'Poluição do ar', 'Atmosfera', 'a atmosfera do vale', [
+  {
+    art: '/visual-assets/biology-atlas/ecology-air-pollution.webp', rail: 'Inversão',
+    title: ['Ar frio', 'rente ao solo'], number: 'Inversão', unit: 'Dispersão reduzida',
+    label: 'Poluentes no vale', action: 'Ver a chuva ácida', anchor: [.37, .41],
+    diagram: 'A camada de poluentes se concentra junto à cidade no fundo do vale.',
+    text: 'Na inversão térmica, uma camada de ar mais quente fica acima de ar mais frio perto do solo. A mistura vertical diminui e os poluentes emitidos na cidade podem se acumular.',
+    detail: 'A inversão é uma condição meteorológica. O aumento de poluição depende das emissões existentes e da baixa dispersão.',
+    paint: frame => drawAtlasPieces(frame, 'reset', amount => ({
+      smog: { dy: stage(amount, .07, .15), opacity: stage(amount, .56, 1) },
+      rain: { opacity: .56 },
+    })).layout,
+    predict: { question: 'Por que a concentração de poluentes pode aumentar?', options: ['O ar perto do solo se mistura menos', 'A inversão cria os poluentes'], right: 0, why: 'Com menor mistura vertical, as emissões se acumulam na baixa atmosfera.' },
+  },
+  {
+    art: '/visual-assets/biology-atlas/ecology-air-pollution.webp', rail: 'Deposição',
+    title: ['Chuva', 'mais ácida.'], number: 'SO₂ e NOₓ', unit: 'Ácidos sulfúrico e nítrico',
+    label: 'Precipitação sobre a mata', action: 'Rever a inversão', anchor: [.85, .39],
+    diagram: 'As gotas descem da nuvem até as árvores enquanto a pluma se dispersa.',
+    text: 'Na atmosfera, SO₂ e NOₓ sofrem reações de oxidação que podem formar ácido sulfúrico e ácido nítrico. Esses ácidos ou seus produtos chegam ao solo e à água por deposição úmida ou seca.',
+    detail: 'A deposição pode acidificar lagos e solos e remover nutrientes da vegetação. O efeito depende da capacidade de neutralização local.',
+    paint: frame => drawAtlasPieces(frame, 'reset', amount => ({
+      smog: { dx: stage(amount, 0, .06, 0, .55), opacity: stage(amount, 1, .56, 0, .65) },
+      rain: { dy: stage(amount, 0, .082, .38, 1), opacity: stage(amount, .56, 1, .38, 1) },
+    })).layout,
+    predict: { question: 'Qual par está associado à deposição ácida?', options: ['SO₂ e NOₓ', 'O₂ e N₂'], right: 0, why: 'SO₂ e NOₓ são precursores dos principais ácidos envolvidos.' },
+  },
+], true);
+
+export const climateBioremediationBiology = anatomyChapter('ecologia', 'Aquecimento global, POPs e biorremediação', 'Clima e solo', 'a atmosfera e o solo', [
+  {
+    art: '/visual-assets/biology-atlas/ecology-climate-bioremediation.webp', rail: 'Clima',
+    title: ['Calor', 'na atmosfera'], number: 'CO₂ e CH₄', unit: 'Intensificação do efeito estufa',
+    label: 'Camada atmosférica', action: 'Ver a biorremediação', anchor: [.47, .13],
+    diagram: 'O fluxo parte da superfície e uma trajetória esquemática retorna da atmosfera.',
+    text: 'A Terra emite radiação infravermelha. Gases de efeito estufa absorvem e reemitem parte dela em várias direções. O aumento de CO₂ e CH₄ altera o balanço de energia e intensifica o aquecimento.',
+    detail: 'A energia que retorna em direção à superfície é parte da radiação reemitida. O efeito estufa natural ajuda a manter a temperatura do planeta.',
+    paint: frame => {
+      const { layout } = drawAtlasPieces(frame, 'return', () => ({ microbes: { opacity: .62 } }));
+      const { ctx, progress, dark, still } = frame;
+      const color = dark ? amber : '#944b12';
+      atlasFlow(ctx, infraredOut, progress, color, 2, still);
+      atlasFlow(ctx, infraredBack, (progress + .5) % 1, color, 1, still);
+      return layout;
+    },
+    predict: { question: 'Que radiação é absorvida pelos gases de efeito estufa após a emissão pela superfície?', options: ['Infravermelha', 'Raios X'], right: 0, why: 'A superfície terrestre emite principalmente no infravermelho térmico.' },
+  },
+  {
+    art: '/visual-assets/biology-atlas/ecology-climate-bioremediation.webp', rail: 'Solo',
+    title: ['Organismos', 'em ação.'], number: 'Remediação', unit: 'Óleo · poluentes persistentes',
+    label: 'Micro-organismos e solo', action: 'Rever o efeito estufa', anchor: [.48, .69],
+    diagram: 'O detalhe ampliado dos micro-organismos aproxima-se da área contaminada.',
+    text: 'Na biorremediação, organismos podem transformar ou remover certos contaminantes. Alguns micro-organismos degradam componentes do petróleo. Poluentes orgânicos persistentes (POPs) resistem à degradação e exigem avaliação específica.',
+    detail: 'A eficácia depende do contaminante, da disponibilidade de oxigênio e de outras condições ambientais. A ampliação indica a atuação microbiana na mancha de óleo.',
+    paint: frame => drawAtlasPieces(frame, 'reset', amount => ({
+      microbes: { dx: stage(amount, 0, -.13), dy: stage(amount, 0, -.08), scale: stage(amount, 1, .76) },
+    })).layout,
+    predict: { question: 'Por que um POP pode persistir após uma intervenção?', options: ['Resiste à degradação', 'É sempre um gás de efeito estufa'], right: 0, why: 'A persistência é uma característica desses compostos e dificulta sua remoção.' },
+  },
+], true);
