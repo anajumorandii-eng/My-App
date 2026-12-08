@@ -48,6 +48,17 @@ com `"inpaint": false`, que estava sobre o vazio. `fill: [r, g, b]` troca o
 preenchimento pela vizinhança por uma cor (o húmus no lugar do tronco) e
 `grain` escala o grão do preenchimento.
 
+Duas correções servem a peças entrelaçadas, como os homólogos que se cruzam
+no quiasma. `drop: {hue, sat, own, keep}` tira da peça a cor do outro homólogo (as
+lascas da borda do braço vizinho), salvo dentro dos polígonos `keep`: a ponta
+trocada no crossing-over é da outra cor e pertence a esta peça. O contorno
+escuro vai para a cor mais próxima, e `own` é a saturação mínima da cor da
+própria peça. `bridge: [{area,
+shift}]` completa o trecho do braço que o outro cobria no desenho com o próprio
+tubo deslocado de `shift` ao longo do eixo, só na peça: sem isso, o homólogo
+que se afasta mostra o braço amputado onde o outro passava por cima. A ordem
+das peças no JSON é a ordem de pintura; a de cima vem por último.
+
 Requer numpy, pillow e opencv-python-headless. Uso:
 
     python3 scripts/recortar-pecas-atlas.py            # todas
@@ -78,6 +89,56 @@ def polygon_mask(shape, area):
     points = np.array([[x * w, y * h] for x, y in area], np.int32)
     cv2.fillPoly(mask, [points], 1)
     return mask
+
+
+def drop_hue(rgba, mask, rule):
+    hsv = cv2.cvtColor(np.ascontiguousarray(rgba[..., :3]), cv2.COLOR_RGB2HSV)
+    low, high = rule['hue']
+    band = (hsv[..., 0] >= low) & (hsv[..., 0] <= high) if low <= high else (hsv[..., 0] >= low) | (hsv[..., 0] <= high)
+    saturation = hsv[..., 1] / 255
+    other = band & (saturation >= rule.get('sat', .2))
+    # A cor da própria peça tem limiar próprio: o azul do homólogo paterno é
+    # pálido (saturação perto de .16) e, com o limiar do vermelho, todo o
+    # contorno dele ia para o outro lado.
+    own = ~band & (saturation >= rule.get('own', rule.get('sat', .2)))
+    colored = other | own
+    # O contorno escuro entre os dois braços não tem cor: fica com a cor mais
+    # próxima. Pelo matiz só, o contorno da lasca sobrava grudado na peça.
+    near_other = cv2.distanceTransform((1 - other).astype(np.uint8), cv2.DIST_L2, 3)
+    near_own = cv2.distanceTransform((1 - own).astype(np.uint8), cv2.DIST_L2, 3)
+    drop = other | (~colored & (near_other < near_own))
+    for area in rule.get('keep', []):
+        drop &= polygon_mask(mask.shape, area) == 0
+    mask = mask & (1 - drop.astype(np.uint8))
+    mask = cv2.morphologyEx(mask, cv2.MORPH_OPEN, disk(1))
+    count, labels, stats, _ = cv2.connectedComponentsWithStats(mask, connectivity=8)
+    minimum = rule.get('min', .0005) * mask.size
+    keep = np.zeros_like(mask)
+    for label in range(1, count):
+        if stats[label, cv2.CC_STAT_AREA] >= minimum:
+            keep[labels == label] = 1
+    return keep
+
+
+def bridge(rgba, mask, spans):
+    h, w = mask.shape
+    out = rgba.copy()
+    grown = mask.copy()
+    for span in spans:
+        dx, dy = round(span['shift'][0] * w), round(span['shift'][1] * h)
+        shifted_rgba = np.roll(rgba, (dy, dx), axis=(0, 1))
+        shifted_mask = np.roll(mask, (dy, dx), axis=(0, 1))
+        area = polygon_mask(mask.shape, span['area'])
+        # O tubo escondido fica entre as duas pontas visíveis do braço: o
+        # envoltório delas. Sem esse limite, o braço deslocado, que é curvo,
+        # transbordava para fora do contorno.
+        ends = np.argwhere(mask & cv2.dilate(area, disk(12)))[:, ::-1].astype(np.int32)
+        tube = np.zeros_like(mask)
+        cv2.fillConvexPoly(tube, cv2.convexHull(ends), 1)
+        target = (area == 1) & (tube == 1) & (grown == 0) & (shifted_mask == 1)
+        out[target] = shifted_rgba[target]
+        grown[target] = 1
+    return out, grown
 
 
 def seed_mask(alpha, piece):
@@ -227,15 +288,23 @@ def cut(entry):
             mask = hue_mask(rgba, piece)
         else:
             raise SystemExit(f"{entry['art']}: modo de máscara desconhecido: {kind}")
+        if 'drop' in piece:
+            mask = drop_hue(rgba, mask, piece['drop'])
         if not mask.any():
             raise SystemExit(f"{entry['art']}: a peça {piece['name']} saiu vazia")
+        source_rgba, piece_drawn = rgba, mask
+        if 'bridge' in piece:
+            source_rgba, mask = bridge(rgba, mask, piece['bridge'])
         for name, part in split_mask(mask, piece) if piece.get('split') else [(piece['name'], mask)]:
-            pieces[name] = save_piece(rgba, cv2.dilate(part, disk(piece.get('grow', 1))), folder, name)
+            pieces[name] = save_piece(source_rgba, cv2.dilate(part, disk(piece.get('grow', 1))), folder, name)
             if piece.get('keep'):
                 continue
-            removed |= cv2.dilate(part, disk(piece.get('grow', 1)))
+            # O trecho completado pela ponte não existe no desenho: lá está o
+            # outro homólogo, que sai na própria peça.
+            drawn = part & piece_drawn if 'bridge' in piece else part
+            removed |= cv2.dilate(drawn, disk(piece.get('grow', 1)))
             if piece.get('inpaint', True):
-                painted |= cv2.dilate(part, disk(piece.get('grow', 1)))
+                painted |= cv2.dilate(drawn, disk(piece.get('grow', 1)))
 
     if not removed.any():
         # Só peças `keep`: o fundo é a própria ilustração, sem cópia.

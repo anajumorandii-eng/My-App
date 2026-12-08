@@ -59,8 +59,8 @@
   "/visual-assets/biology-atlas/meiosis.webp": {
     "plate": "/visual-assets/biology-atlas/pieces/meiosis/plate.webp",
     "pieces": {
-      "maternal": [0.36333, 0.07364, 0.14167, 0.80717],
-      "paternal": [0.49583, 0.07364, 0.14667, 0.8062]
+      "paternal": [0.4425, 0.07364, 0.2, 0.80717],
+      "maternal": [0.36333, 0.07364, 0.20333, 0.8062]
     }
   },
   "/visual-assets/biology-atlas/mendel-cross.webp": {

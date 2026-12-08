@@ -58,7 +58,11 @@ movimento reduzido, cada etapa mostra o estado que o texto descreve.
 
 Os recortes saem de `scripts/recortar-pecas-atlas.py`; o método está em
 `public/visual-assets/RELEVO.md`. Na meiose, parada, a cena fica no
-pareamento, onde existe o quiasma que é a âncora da etapa. A cauda do RNAm
+pareamento, onde existe o quiasma que é a âncora da etapa. Os homólogos se
+entrelaçam ali, então o corte segue o contorno de cada um, e não uma linha
+central: a ponta trocada no crossing-over vai com o braço que a carrega
+(`drop`), e o trecho do braço paterno que o materno cobria é completado com o
+próprio tubo (`bridge`), só na peça. A cauda do RNAm
 estava sobre o vazio, então sai sem remendo (`"inpaint": false`); os bastões
 do nódulo só crescem no lugar (`keep`), porque o solo pontilhado remendado
 deixava fantasmas dos bastões.
