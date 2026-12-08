@@ -4,6 +4,10 @@ import { AnatomyImmersion } from './AnatomyImmersion';
 import {
   aboBloodGroupsBiology,
   brazilianBiomesBiology,
+  arachnidsBiology,
+  echinodermsBiology,
+  chordatesFishBiology,
+  tetrapodsBiology,
   phylogeneticSystematicsBiology,
   poriferaCnidariaBiology,
   molluscaBiology,
@@ -369,6 +373,21 @@ describe('atlas de Biomas, Sistemática e Invertebrados I do lote 10', () => {
     ['summary-biologia-moluscos', molluscaBiology, 'Caramujo e mexilhão', 'Ver a propulsão a jato', 'Lula em corte'],
     ['summary-biologia-anelideos', annelidaBiology, 'Corte longitudinal', 'Ver o celoma', 'Corte transversal'],
     ['summary-biologia-artropodes-insetos-crustaceos-e-miriapodes', arthropodsBiology, 'Gafanhoto, lagostim e lacraia', 'Ver a metamorfose', 'Lagarta, pupa e borboleta'],
+  ] as const)('registra e abre as duas etapas de %s', (id, chapter, first, action, second) => {
+    expect(immersiveSceneFor(id)).not.toBeNull();
+    render(<AnatomyImmersion chapter={chapter} />);
+    expect(screen.getByRole('button', { name: new RegExp(`Inspecionar ${first}`, 'i') })).toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: action }));
+    expect(screen.getByRole('button', { name: new RegExp(`Inspecionar ${second}`, 'i') })).toBeInTheDocument();
+  });
+});
+
+describe('atlas de Aracnídeos, Equinodermos, Peixes e Tetrápodes do lote 11', () => {
+  it.each([
+    ['summary-biologia-artropodes-aracnideos', arachnidsBiology, 'Aranha vista de cima', 'Ver a respiração', 'Filotraqueia e fiandeiras'],
+    ['summary-biologia-equinodermos', echinodermsBiology, 'Canais radiais', 'Ver a simetria', 'Estrela e larva'],
+    ['summary-biologia-introducao-aos-cordados-e-os-peixes', chordatesFishBiology, 'Anfioxo em corte', 'Ver as brânquias', 'Brânquias e coração'],
+    ['summary-biologia-cordados-tetrapodes', tetrapodsBiology, 'Ovo em corte', 'Ver os corações', 'Corações comparados'],
   ] as const)('registra e abre as duas etapas de %s', (id, chapter, first, action, second) => {
     expect(immersiveSceneFor(id)).not.toBeNull();
     render(<AnatomyImmersion chapter={chapter} />);

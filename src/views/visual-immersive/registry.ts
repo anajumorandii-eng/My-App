@@ -113,6 +113,10 @@ const anatomyScenes = {
 };
 
 const biologyAtlasScenes = {
+  'summary-biologia-artropodes-aracnideos': anatomyScene(() => import('./biologyAtlasChapters').then(m => m.arachnidsBiology)),
+  'summary-biologia-equinodermos': anatomyScene(() => import('./biologyAtlasChapters').then(m => m.echinodermsBiology)),
+  'summary-biologia-introducao-aos-cordados-e-os-peixes': anatomyScene(() => import('./biologyAtlasChapters').then(m => m.chordatesFishBiology)),
+  'summary-biologia-cordados-tetrapodes': anatomyScene(() => import('./biologyAtlasChapters').then(m => m.tetrapodsBiology)),
   'summary-biologia-biomas-brasileiros': anatomyScene(() => import('./biologyAtlasChapters').then(m => m.brazilianBiomesBiology)),
   'summary-biologia-classificacao-biologica-nomenclatura-cientifica-e-nocoes-de-sistematica-filogenetica': anatomyScene(() => import('./biologyAtlasChapters').then(m => m.phylogeneticSystematicsBiology)),
   'summary-biologia-poriferos-e-cnidarios': anatomyScene(() => import('./biologyAtlasChapters').then(m => m.poriferaCnidariaBiology)),
