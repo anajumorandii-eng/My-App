@@ -95,6 +95,45 @@
       "fox": [0.48417, 0.5425, 0.505, 0.3925]
     }
   },
+  "/visual-assets/biology-atlas/evolution-darwin-selection.webp": {
+    "plate": "/visual-assets/biology-atlas/pieces/evolution-darwin-selection/plate.webp",
+    "pieces": {
+      "paleMoth": [0.00417, 0.02, 0.3025, 0.32],
+      "darkMoth": [0.31333, 0.01333, 0.31333, 0.32833]
+    }
+  },
+  "/visual-assets/biology-atlas/evolution-speciation-drift.webp": {
+    "plate": "/visual-assets/biology-atlas/pieces/evolution-speciation-drift/plate.webp",
+    "pieces": {
+      "firstFish": [0.02583, 0.0, 0.26667, 0.405],
+      "secondFish": [0.68583, 0.0075, 0.2675, 0.4025]
+    }
+  },
+  "/visual-assets/biology-atlas/genetics-epistasis.webp": {
+    "plate": null,
+    "pieces": {
+      "darkCoat": [0.0, 0.015, 0.33833, 0.7275],
+      "brownCoat": [0.33417, 0.015, 0.33417, 0.73],
+      "paleCoat": [0.66417, 0.015, 0.335, 0.73],
+      "pigments": [0.01667, 0.7775, 0.96417, 0.205]
+    }
+  },
+  "/visual-assets/biology-atlas/genetics-nondisjunction.webp": {
+    "plate": "/visual-assets/biology-atlas/pieces/genetics-nondisjunction/plate.webp",
+    "pieces": {
+      "extraChromosome": [0.13917, 0.38, 0.04667, 0.2225],
+      "sperm": [0.76833, 0.135, 0.22833, 0.7375],
+      "ovum": [0.44833, 0.0, 0.32417, 0.9825]
+    }
+  },
+  "/visual-assets/biology-atlas/genetics-point-frameshift.webp": {
+    "plate": "/visual-assets/biology-atlas/pieces/genetics-point-frameshift/plate.webp",
+    "pieces": {
+      "strand": [0.01417, 0.05868, 0.485, 0.15159],
+      "shiftedStrand": [0.01333, 0.29829, 0.4875, 0.15159],
+      "sickledCell": [0.79, 0.11736, 0.19583, 0.74328]
+    }
+  },
   "/visual-assets/biology-atlas/linkage-coupled.webp": {
     "plate": "/visual-assets/biology-atlas/pieces/linkage-coupled/plate.webp",
     "pieces": {

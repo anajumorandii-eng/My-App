@@ -113,6 +113,11 @@ const anatomyScenes = {
 };
 
 const biologyAtlasScenes = {
+  'summary-biologia-mutacoes-cromossomicas-e-gametogenese': anatomyScene(() => import('./biologyAtlasChapters').then(m => m.nondisjunctionBiology)),
+  'summary-biologia-segunda-lei-de-mendel-e-interacao-genica': anatomyScene(() => import('./biologyAtlasChapters').then(m => m.epistasisBiology)),
+  'summary-biologia-mutacoes-genicas': anatomyScene(() => import('./biologyAtlasChapters').then(m => m.geneMutationBiology)),
+  'summary-biologia-evolucao-biologica-construcao-historica': anatomyScene(() => import('./biologyAtlasChapters').then(m => m.historicalEvolutionBiology)),
+  'summary-biologia-mecanismos-da-evolucao-biologica': anatomyScene(() => import('./biologyAtlasChapters').then(m => m.evolutionaryMechanismsBiology)),
   'bio-ecologia-dinamica-populacoes': anatomyScene(() => import('./biologyAtlasChapters').then(m => m.populationDynamicsBiology)),
   'bio-ecologia-invasoras-controle-biologico': anatomyScene(() => import('./biologyAtlasChapters').then(m => m.invasiveControlBiology)),
   'bio-ecologia-poluicao-ar': anatomyScene(() => import('./biologyAtlasChapters').then(m => m.airPollutionBiology)),
