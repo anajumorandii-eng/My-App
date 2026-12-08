@@ -12,6 +12,14 @@
       "abLowerRight": [0.46917, 0.56243, 0.15833, 0.20776]
     }
   },
+  "/visual-assets/biology-atlas/biomagnification-chain.webp": {
+    "plate": "/visual-assets/biology-atlas/pieces/biomagnification-chain/plate.webp",
+    "pieces": {
+      "bird": [0.00468, 0.00333, 0.99064, 0.33167],
+      "bigFish": [0.10877, 0.3575, 0.77076, 0.215],
+      "smallFish": [0.15205, 0.60583, 0.67135, 0.15167]
+    }
+  },
   "/visual-assets/biology-atlas/dna-replication.webp": {
     "plate": "/visual-assets/biology-atlas/pieces/dna-replication/plate.webp",
     "pieces": {
@@ -66,6 +74,13 @@
     "pieces": {
       "x": [0.00868, 0.00917, 0.33623, 0.98333],
       "y": [0.7256, 0.00667, 0.26464, 0.44417]
+    }
+  },
+  "/visual-assets/biology-atlas/water-cycle-forest.webp": {
+    "plate": "/visual-assets/biology-atlas/pieces/water-cycle-forest/plate.webp",
+    "pieces": {
+      "cloud": [0.46583, 0.0049, 0.53, 0.24804],
+      "rain": [0.4775, 0.24706, 0.47667, 0.06275]
     }
   }
 }

@@ -27,6 +27,9 @@ Modos de máscara (campo `mask` de cada peça):
 - `polygon`: o alfa dentro do polígono `area`. Corte geométrico, para peças
   que continuam outra pintura (os ramos da forquilha do DNA).
 
+Com `inpaint` na ilustração, o buraco de cada peça é preenchido, salvo a peça
+com `"inpaint": false`, que estava sobre o vazio.
+
 Requer numpy, pillow e opencv-python-headless. Uso:
 
     python3 scripts/recortar-pecas-atlas.py            # todas
@@ -148,6 +151,9 @@ def cut(entry):
     folder = source.parent / 'pieces' / source.stem
     folder.mkdir(parents=True, exist_ok=True)
     removed = np.zeros((h, w), np.uint8)
+    # Peças com `"inpaint": false` estavam sobre o vazio (a nuvem acima da
+    # floresta), mesmo numa ilustração que tem outras peças sobre pintura.
+    painted = np.zeros((h, w), np.uint8)
     pieces = {}
     for piece in entry['pieces']:
         kind = piece['mask']
@@ -163,6 +169,8 @@ def cut(entry):
             raise SystemExit(f"{entry['art']}: a peça {piece['name']} saiu vazia")
         mask = cv2.dilate(mask, disk(piece.get('grow', 1)))
         removed |= mask
+        if piece.get('inpaint', True):
+            painted |= mask
         soft = cv2.GaussianBlur(mask.astype(np.float32), (0, 0), .8)
         out = rgba.copy()
         out[..., 3] = (alpha * np.clip(soft * 1.4, 0, 1)).astype(np.uint8)
@@ -176,7 +184,7 @@ def cut(entry):
     if entry.get('inpaint'):
         # Só se preenche onde havia pintura atrás: fora dela o buraco é transparente.
         behind = cv2.erode((alpha > 200).astype(np.uint8), disk(3))
-        fill = hole & behind
+        fill = hole & behind & cv2.dilate(painted, disk(2))
         # O inpainting na resolução cheia esticava as fibras para dentro do buraco
         # e deixava borrões em forma de seta. Em 1/6 da resolução as fibras somem
         # e sobra só a cor do citoplasma, que volta ampliada. O pontilhado do papel

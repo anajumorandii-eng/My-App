@@ -26,7 +26,7 @@ Todas as etapas foram verificadas em Chromium nas rotas reais (`/visual?summary=
 
 ## Separação e junção nas próprias ilustrações
 
-As oito pranchas em que o fenômeno é uma separação ou uma junção agora movem as
+As dez pranchas em que o fenômeno é uma separação ou uma junção agora movem as
 peças da pintura, como as fitas na PCR, em vez de só passar brilhos e setas por
 cima de um desenho parado:
 
@@ -40,6 +40,8 @@ cima de um desenho parado:
 | `sex-linked-xy.webp` | O Y vem parear com o X pelas pontas claras e volta. | Vaivém |
 | `sex-linked-inheritance.webp` | Os espermatozoides nadam em direção ao ovócito e os quatro filhos surgem um a um. | Segura e dissolve |
 | `linkage-coupled.webp` | Os homólogos se separam inteiros, cada um levando as duas faixas ligadas. | Segura e dissolve |
+| `biomagnification-chain.webp` | Os peixes pequenos sobem e entram no predador, e ele na ave: a presa leva o poluente junto. | Segura e dissolve |
+| `water-cycle-forest.webp` | A nuvem se forma sobre o mar, o vento a leva à floresta e só então chove. | Segura e dissolve |
 
 "Segura e dissolve" é para o que não volta atrás na biologia: desfazer a anáfase
 ensinaria o processo ao contrário. O vaivém fica para o que é de fato ida e
@@ -50,7 +52,10 @@ movimento reduzido, cada etapa mostra o estado que o texto descreve.
 Os recortes saem de `scripts/recortar-pecas-atlas.py`; o método está em
 `public/visual-assets/RELEVO.md`. Ficaram parados, por ora, os cortes em que
 separar a peça exigiria pintar o que está atrás dela (meiose com quiasmas
-cruzados, transcrição, nódulo) e os ecossistemas, que pedem outro tipo de
-movimento.
+cruzados, transcrição, nódulo, o tecido adiposo dentro do peixe) e os blocos
+inteiriços (rocha pioneira, floresta clímax, encosta urbana), em que nenhuma
+parte se separa no fenômeno: mover um pedaço ali seria enfeite, não conteúdo.
+Para recortar uma prancha nova: entrada em `scripts/pecas-atlas.json`, o
+script, e os movimentos na função que pinta a cena.
 
 ![Quatro momentos de cada uma das oito pranchas](pecas-moveis-quadros.jpg)

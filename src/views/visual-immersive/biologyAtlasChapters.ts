@@ -1149,8 +1149,18 @@ function paintBiomagnificationTissue({ ctx, image, progress, still, dark }: Anat
 const trophicAscentLeft: AtlasCurve = [[.36, .87], [.39, .68], [.44, .48], [.48, .25]];
 const trophicAscentRight: AtlasCurve = [[.62, .87], [.58, .68], [.53, .48], [.50, .25]];
 
-function paintBiomagnificationChain({ ctx, image, progress, still, dark }: AnatomyFrame) {
-  ctx.drawImage(image, 0, 0, 1, 1);
+function paintBiomagnificationChain(frame: AnatomyFrame) {
+  const { ctx, image, progress, still, dark } = frame;
+  // Cada nível é comido pelo de cima: os peixes pequenos sobem e somem no
+  // peixe predador, e ele na ave. A presa entra inteira, com o poluente dela,
+  // e é isso que a concentração crescente da cadeia conta.
+  const { follow, layout } = drawAtlasPieces(frame, 'reset', amount => {
+    const prey = stage(amount, 0, 1, 0, .5), predator = stage(amount, 0, 1, .5, 1);
+    return {
+      smallFish: { dy: -.19 * prey, scale: 1 - .55 * prey, opacity: 1 - stage(amount, 0, 1, .32, .5) },
+      bigFish: { dy: -.27 * predator, scale: 1 - .55 * predator, opacity: 1 - stage(amount, 0, 1, .82, 1) },
+    };
+  });
   const pulse = .5 + .5 * Math.sin(progress * Math.PI * 2);
   const toxinColor = dark ? salmon : '#a32820';
   const planktonColor = dark ? '#b8e89e' : '#266939';
@@ -1159,9 +1169,10 @@ function paintBiomagnificationChain({ ctx, image, progress, still, dark }: Anato
   atlasFlow(ctx, trophicAscentRight, (progress + .35) % 1, toxinColor, still ? 1 : 3, still);
 
   highlight(ctx, [.48, .88], planktonColor, .10, .12 + .08 * pulse);
-  highlight(ctx, [.49, .48], toxinColor, .12, .18 + .14 * pulse);
+  highlight(ctx, follow('bigFish', [.49, .48]), toxinColor, .12, .18 + .14 * pulse);
   highlight(ctx, [.49, .24], toxinColor, .11, .24 + .18 * pulse);
   markFocusRing(ctx, image, [.49, .24], .095, toxinColor, still, pulse);
+  return layout;
 }
 
 export const biomagnificationBiology = anatomyChapter('ecologia', 'Biomagnificação', 'Poluente', 'a cadeia trófica', [
@@ -1198,6 +1209,9 @@ export const biomagnificationBiology = anatomyChapter('ecologia', 'Biomagnifica�
     detail: 'Bioacumulação ocorre dentro de um único indivíduo ao longo do tempo; biomagnificação (magnificação trófica) é o aumento da concentração entre níveis sucessivos da cadeia.',
     anchor: [.49, .24],
     paint: paintBiomagnificationChain,
+    // Parada (movimento reduzido), a cena mostra o começo do ciclo: no meio ou
+    // no fim, os peixes já foram comidos e a cadeia perderia dois níveis.
+    snapshot: 0,
   },
 ], true);
 
@@ -1278,8 +1292,23 @@ const waterEvapPath: AtlasCurve = [[.28, .58], [.40, .44], [.52, .30], [.60, .18
 const waterInfiltrate: AtlasCurve = [[.74, .46], [.71, .56], [.68, .66], [.64, .75]];
 const waterAquiferFlow: AtlasCurve = [[.82, .67], [.68, .74], [.52, .81], [.34, .74]];
 
-function paintWaterCycleForest({ ctx, image, progress, still, dark }: AnatomyFrame) {
-  ctx.drawImage(image, 0, 0, 1, 1);
+function paintWaterCycleForest(frame: AnatomyFrame) {
+  const { ctx, image, progress, still, dark } = frame;
+  // A nuvem nasce do vapor sobre o mar, rente à água, e o vento a leva até a
+  // floresta. A chuva só cai depois de ela chegar: é a água evaporada voltando
+  // ao solo, onde infiltra.
+  // O brilho do vapor acompanha a nuvem e some com ela; senão ficava uma
+  // mancha no céu vazio antes de a nuvem se formar.
+  let cloudShown = 0;
+  const { follow, layout } = drawAtlasPieces(frame, 'reset', amount => {
+    const drift = { dx: stage(amount, -.42, 0), dy: stage(amount, .18, 0), scale: stage(amount, .55, 1) };
+    const opacity = stage(amount, 0, 1, 0, .35);
+    cloudShown = Math.max(cloudShown, opacity);
+    return {
+      cloud: { ...drift, opacity },
+      rain: { ...drift, opacity: stage(amount, 0, 1, .78, 1) },
+    };
+  });
   const pulse = .5 + .5 * Math.sin(progress * Math.PI * 2);
   const vaporColor = dark ? amber : '#b56c0e';
   const aquiferColor = dark ? blue : '#165a8a';
@@ -1289,8 +1318,9 @@ function paintWaterCycleForest({ ctx, image, progress, still, dark }: AnatomyFra
   atlasFlow(ctx, waterAquiferFlow, (progress + .6) % 1, aquiferColor, still ? 1 : 3, still);
 
   highlight(ctx, [.64, .76], aquiferColor, .12, .22 + .18 * pulse);
-  highlight(ctx, [.62, .16], vaporColor, .10, .14 + .10 * pulse);
+  highlight(ctx, follow('cloud', [.62, .16]), vaporColor, .10, (.14 + .10 * pulse) * cloudShown);
   markFocusRing(ctx, image, [.64, .76], .095, aquiferColor, still, pulse);
+  return layout;
 }
 
 const urbanRunoffPath: AtlasCurve = [[.64, .34], [.56, .46], [.48, .58], [.41, .70]];
