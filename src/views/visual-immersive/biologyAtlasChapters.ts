@@ -1209,6 +1209,9 @@ export const biomagnificationBiology = anatomyChapter('ecologia', 'Biomagnifica�
     detail: 'Bioacumulação ocorre dentro de um único indivíduo ao longo do tempo; biomagnificação (magnificação trófica) é o aumento da concentração entre níveis sucessivos da cadeia.',
     anchor: [.49, .24],
     paint: paintBiomagnificationChain,
+    // Parada (movimento reduzido), a cena mostra o começo do ciclo: no meio ou
+    // no fim, os peixes já foram comidos e a cadeia perderia dois níveis.
+    snapshot: 0,
   },
 ], true);
 

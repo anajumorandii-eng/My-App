@@ -37,6 +37,39 @@ describe('peças móveis das ilustrações', () => {
     }
   });
 
+  it('parada, a cena mostra todas as peças da ilustração', () => {
+    // Em movimento reduzido a etapa fica num único instante. Se nele uma peça
+    // estiver apagada (a presa já comida na cadeia trófica), ela some da cena
+    // de vez: o fundo recortado não a tem mais.
+    const phases = Object.values(biology)
+      .filter((value): value is AnatomyChapter => typeof value === 'object' && value !== null && 'phases' in value)
+      .flatMap(chapter => chapter.phases)
+      .filter(phase => ATLAS_CUTS[phase.art]);
+    const image = (name: string) => ({ name, complete: true, naturalWidth: 100, naturalHeight: 100 }) as unknown as HTMLImageElement;
+    for (const phase of phases) {
+      const cut = ATLAS_CUTS[phase.art];
+      const drawn = new Map<string, number>();
+      const state: Record<string, unknown> = { globalAlpha: 1 };
+      const stack: number[] = [];
+      const ctx = new Proxy(state, {
+        get: (target, key) => {
+          if (key === 'drawImage') return (img: { name: string }) => drawn.set(img.name, Math.max(drawn.get(img.name) ?? 0, target.globalAlpha as number));
+          if (key === 'save') return () => stack.push(target.globalAlpha as number);
+          if (key === 'restore') return () => { target.globalAlpha = stack.pop(); };
+          if (key in target) return target[key as string];
+          return () => new Proxy({}, { get: () => () => undefined });
+        },
+        set: (target, key, value) => { target[key as string] = value; return true; },
+      }) as unknown as CanvasRenderingContext2D;
+      const pieces = new Map(Object.entries(cut.pieces).map(([name, box]) => [name, { image: image(name), box }]));
+      phase.paint({
+        ctx, image: image('art'), progress: phase.snapshot ?? .48, loop: 0, still: true, value: 0, dark: false,
+        pieces: { plate: cut.plate ? image('plate') : null, pieces },
+      });
+      for (const name of pieces.keys()) expect(drawn.get(name) ?? 0, `${phase.art} ${name}`).toBeGreaterThan(.5);
+    }
+  });
+
   it('a separação não volta atrás: segura o fim e dissolve para o começo', () => {
     const amounts = Array.from({ length: 86 }, (_, index) => pieceLayers(index / 100, 0, 'reset')[0].amount);
     for (let index = 1; index < amounts.length; index++) expect(amounts[index]).toBeGreaterThanOrEqual(amounts[index - 1]);
