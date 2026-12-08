@@ -134,15 +134,22 @@ export interface PieceMask {
   data: Uint8Array;
   width: number;
   height: number;
+  /** Células de margem em cada lado, além da caixa do recorte. */
+  pad?: number;
 }
+
+/** Transformação afim: (u, v) → (a·u + b·v + c, d·u + e·v + f). */
+export type ReliefAffine = readonly [number, number, number, number, number, number];
 
 /** Uma peça no quadro atual: onde ela fica e de onde cada ponto dela veio. */
 export interface ReliefPiece {
-  /** Caixa do recorte na ilustração parada (x, y, largura, altura). */
+  /** Caixa que a máscara cobre na ilustração parada (x, y, largura, altura). */
   box: readonly [number, number, number, number];
   mask: PieceMask;
   /** Leva um ponto da tela de volta ao ponto da ilustração parada. */
-  source: (point: ReliefPoint) => ReliefPoint;
+  inverse: ReliefAffine;
+  /** Retângulo que a peça ocupa na tela agora: x0, y0, x1, y1. */
+  bounds: readonly [number, number, number, number];
 }
 
 /** Peças móveis do quadro; `key` muda quando alguma peça muda de lugar. */
@@ -151,39 +158,61 @@ export interface ReliefLayout {
   pieces: readonly ReliefPiece[];
 }
 
-/**
- * Relevo de um quadro com peças móveis: o fundo sem as peças e, por cima, a
- * profundidade original de cada peça levada até onde ela está. A última peça
- * fica na frente, como no desenho.
- */
-function sampleMask({ data, width, height }: PieceMask, x: number, y: number) {
-  const x0 = Math.floor(x), y0 = Math.floor(y);
-  const at = (cx: number, cy: number) => cx < 0 || cy < 0 || cx >= width || cy >= height ? 0 : data[cy * width + cx];
-  const fx = x - x0, fy = y - y0;
-  const top = at(x0, y0) * (1 - fx) + at(x0 + 1, y0) * fx;
-  const bottom = at(x0, y0 + 1) * (1 - fx) + at(x0 + 1, y0 + 1) * fx;
-  return (top * (1 - fy) + bottom * fy) / 255;
-}
+const resampled = new WeakMap<Float32Array, { width: number; height: number; depth: Float32Array }>();
 
-export function composeDepth(original: DepthGrid, plate: DepthGrid, layout: ReliefLayout, width: number, height: number): DepthGrid {
+/** O fundo na resolução do quadro, uma vez só por tamanho: ele não se move. */
+function plateAt(plate: DepthGrid, width: number, height: number) {
+  const cached = resampled.get(plate.depth);
+  if (cached && cached.width === width && cached.height === height) return cached.depth;
   const depth = new Float32Array(width * height);
   for (let y = 0; y < height; y++) {
-    const v = y / (height - 1);
     for (let x = 0; x < width; x++) {
-      const u = x / (width - 1);
-      // Do fundo para a frente: cada peça cobre o que está atrás na medida da
-      // sua máscara, então a borda é uma rampa, não um degrau.
-      let value = sampleDepth(plate.depth, plate.width, plate.height, [u, v]);
-      for (const { box, mask, source } of layout.pieces) {
-        const [su, sv] = source([u, v]);
-        const mx = (su - box[0]) / box[2] * mask.width - .5;
-        const my = (sv - box[1]) / box[3] * mask.height - .5;
-        if (mx <= -1 || my <= -1 || mx >= mask.width || my >= mask.height) continue;
-        const weight = sampleMask(mask, mx, my);
+      depth[y * width + x] = sampleDepth(plate.depth, plate.width, plate.height, [x / (width - 1), y / (height - 1)]);
+    }
+  }
+  resampled.set(plate.depth, { width, height, depth });
+  return depth;
+}
+
+/**
+ * Relevo de um quadro com peças móveis: o fundo sem as peças e, somado a ele,
+ * o relevo de cada peça levado até onde ela está.
+ *
+ * A peça leva o próprio volume, não a altura absoluta: a diferença entre o mapa
+ * original e o fundo no lugar de onde ela saiu. Levar a altura absoluta para
+ * um fundo de outra altura criava um degrau na borda, e a malha esticava a
+ * pintura ali em riscos escuros.
+ *
+ * Cada peça só percorre o retângulo que ocupa. Percorrer o quadro inteiro uma
+ * vez por peça custava uns 45 ms na aglutinação (oito peças), mais que um
+ * quadro inteiro de animação.
+ */
+export function composeDepth(original: DepthGrid, plate: DepthGrid, layout: ReliefLayout, width: number, height: number): DepthGrid {
+  const depth = plateAt(plate, width, height).slice();
+  const { depth: source, width: sw, height: sh } = original;
+  for (const { box, mask, inverse: [a, b, c, d, e, f], bounds } of layout.pieces) {
+    const x0 = Math.max(0, Math.floor(bounds[0] * (width - 1)));
+    const x1 = Math.min(width - 1, Math.ceil(bounds[2] * (width - 1)));
+    const y0 = Math.max(0, Math.floor(bounds[1] * (height - 1)));
+    const y1 = Math.min(height - 1, Math.ceil(bounds[3] * (height - 1)));
+    const mw = mask.width, mh = mask.height, data = mask.data;
+    for (let y = y0; y <= y1; y++) {
+      const v = y / (height - 1);
+      for (let x = x0; x <= x1; x++) {
+        const u = x / (width - 1);
+        const su = a * u + b * v + c, sv = d * u + e * v + f;
+        // Máscara com borda esfumada, em leitura bilinear: a borda vira rampa.
+        const mx = (su - box[0]) / box[2] * mw - .5, my = (sv - box[1]) / box[3] * mh - .5;
+        if (mx <= -1 || my <= -1 || mx >= mw || my >= mh) continue;
+        const mx0 = Math.floor(mx), my0 = Math.floor(my), fx = mx - mx0, fy = my - my0;
+        const m = (cx: number, cy: number) => cx < 0 || cy < 0 || cx >= mw || cy >= mh ? 0 : data[cy * mw + cx];
+        const weight = ((m(mx0, my0) * (1 - fx) + m(mx0 + 1, my0) * fx) * (1 - fy)
+          + (m(mx0, my0 + 1) * (1 - fx) + m(mx0 + 1, my0 + 1) * fx) * fy) / 255;
         if (weight <= 0) continue;
-        value += (sampleDepth(original.depth, original.width, original.height, [su, sv]) - value) * weight;
+        const index = y * width + x;
+        const bump = sampleDepth(source, sw, sh, [su, sv]) - sampleDepth(plate.depth, plate.width, plate.height, [su, sv]);
+        depth[index] += bump * weight;
       }
-      depth[y * width + x] = value;
     }
   }
   return { depth, width, height };

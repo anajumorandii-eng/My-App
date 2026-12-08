@@ -1,6 +1,6 @@
 import data from './atlasPieces.data.json';
 import type { AtlasPoint } from './atlasArtwork';
-import type { PieceMask, ReliefLayout } from './atlasRelief';
+import type { PieceMask, ReliefLayout, ReliefPiece } from './atlasRelief';
 
 /**
  * Peças móveis das ilustrações de atlas.
@@ -115,10 +115,8 @@ export function unmovePiecePoint(point: AtlasPoint, box: PieceBox, move: PieceMo
 }
 
 /**
- * Borda macia da máscara: alarga dois pixels e esfuma outros três. Com a borda
- * dura, a profundidade saltava da peça para o fundo num degrau, e a malha em
- * relevo esticava a pintura ao longo dele em riscos escuros (no mapa original
- * esse degrau não existe: fora da silhueta ele repete o valor de dentro).
+ * Borda macia da máscara: alarga dois pixels e esfuma outros três, para o
+ * volume da peça entrar no fundo em rampa, não em degrau.
  */
 export function softenMask(alpha: Uint8Array, width: number, height: number, grow = 2, blur = 3) {
   const pass = (source: Uint8Array, radius: number, reduce: (values: number[]) => number) => {
@@ -140,27 +138,61 @@ export function softenMask(alpha: Uint8Array, width: number, height: number, gro
   return pass(grown, blur, values => Math.round(values.reduce((sum, value) => sum + value, 0) / values.length));
 }
 
+const STEP = .004;
+
+function snap(value: number | undefined) {
+  return Math.round((value ?? 0) / STEP) * STEP;
+}
+
+/** A peça como o relevo a usa: o inverso do movimento como afim e o retângulo que ela ocupa. */
+export function reliefPiece(box: PieceBox, move: PieceMove | undefined, ratio: number, mask: PieceMask): ReliefPiece {
+  // O movimento é afim; três pontos bastam para ler os coeficientes do inverso.
+  const [c, f] = unmovePiecePoint([0, 0], box, move, ratio);
+  const [ua, ud] = unmovePiecePoint([1, 0], box, move, ratio);
+  const [ub, ue] = unmovePiecePoint([0, 1], box, move, ratio);
+  // A máscara tem margem: a caixa que ela cobre é a do recorte alargada.
+  const pad = mask.pad ?? 0;
+  const padX = box[2] * pad / Math.max(1, mask.width - 2 * pad);
+  const padY = box[3] * pad / Math.max(1, mask.height - 2 * pad);
+  const covered = [box[0] - padX, box[1] - padY, box[2] + 2 * padX, box[3] + 2 * padY] as const;
+  const [x, y, w, h] = covered;
+  const corners = ([[x, y], [x + w, y], [x, y + h], [x + w, y + h]] as const).map(corner => movePiecePoint(corner, box, move, ratio));
+  const xs = corners.map(point => point[0]), ys = corners.map(point => point[1]);
+  return {
+    box: covered, mask,
+    inverse: [ua - c, ub - c, c, ud - f, ue - f, f],
+    bounds: [Math.min(...xs), Math.min(...ys), Math.max(...xs), Math.max(...ys)],
+  };
+}
+
 const masks = new WeakMap<HTMLImageElement, PieceMask | null>();
 
-/** Máscara da peça a partir do alfa do recorte, em até 96 px, lida uma vez só. */
+/** Margem da máscara, em células, além da caixa do recorte: cabe o alargamento e o esfumado. */
+const MASK_PAD = 6;
+
+/**
+ * Máscara da peça a partir do alfa do recorte, em até 96 px, lida uma vez só.
+ * A caixa do recorte termina rente à pintura; sem margem, a borda esfumada era
+ * cortada na beira da caixa e o degrau voltava ali.
+ */
 function maskOf(image: HTMLImageElement): PieceMask | null {
   const cached = masks.get(image);
   if (cached !== undefined) return cached;
   let mask: PieceMask | null = null;
   try {
     const scale = Math.min(1, 96 / Math.max(image.naturalWidth, image.naturalHeight));
-    const width = Math.max(1, Math.round(image.naturalWidth * scale));
-    const height = Math.max(1, Math.round(image.naturalHeight * scale));
+    const inner = [Math.max(1, Math.round(image.naturalWidth * scale)), Math.max(1, Math.round(image.naturalHeight * scale))];
+    const width = inner[0] + 2 * MASK_PAD, height = inner[1] + 2 * MASK_PAD;
     const canvas = document.createElement('canvas');
     canvas.width = width;
     canvas.height = height;
     const ctx = canvas.getContext('2d', { willReadFrequently: true });
     if (ctx) {
-      ctx.drawImage(image, 0, 0, width, height);
+      ctx.drawImage(image, MASK_PAD, MASK_PAD, inner[0], inner[1]);
       const pixels = ctx.getImageData(0, 0, width, height).data;
       const alpha = new Uint8Array(width * height);
       for (let index = 0; index < alpha.length; index++) alpha[index] = pixels[index * 4 + 3] > 127 ? 255 : 0;
-      mask = { data: softenMask(alpha, width, height), width, height };
+      mask = { data: softenMask(alpha, width, height), width, height, pad: MASK_PAD };
     }
   } catch {
     mask = null;
@@ -257,16 +289,21 @@ export function drawAtlasPieces(
   };
 
   // O relevo segue o estado mais visível; no instante da dissolução ele troca
-  // de uma vez, o que some sob a troca de opacidade.
-  const relief: ReliefLayout['pieces'][number][] = [];
+  // de uma vez, o que some sob a troca de opacidade. As posições vão em passos
+  // de 0,004 (uns 2 px no mapa): o relevo só é refeito quando uma peça anda
+  // um passo, e não a cada quadro.
+  const relief: ReliefPiece[] = [];
   const key: string[] = [];
   for (const [name, { image: part, box }] of pieces.pieces) {
-    const move = mainMoves[name];
-    if ((move?.opacity ?? 1) * main.opacity < .5) continue;
+    const exact = mainMoves[name];
+    if ((exact?.opacity ?? 1) * main.opacity < .5) continue;
     const mask = maskOf(part);
     if (!mask) return { follow };
-    relief.push({ box, mask, source: point => unmovePiecePoint(point, box, move, ratio) });
-    key.push(`${name}:${[move?.dx, move?.dy, move?.rotate, move?.scale].map(value => (value ?? 0).toFixed(3)).join(',')}`);
+    const move = exact && {
+      dx: snap(exact.dx), dy: snap(exact.dy), rotate: snap(exact.rotate), scale: exact.scale === undefined ? 1 : snap(exact.scale), pivot: exact.pivot,
+    };
+    relief.push(reliefPiece(box, move, ratio, mask));
+    key.push(`${name}:${move ? [move.dx, move.dy, move.rotate, move.scale].join(',') : ''}`);
   }
   return { follow, layout: { key: key.join('|'), pieces: relief } };
 }

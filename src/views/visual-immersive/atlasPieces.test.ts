@@ -1,7 +1,7 @@
 import { existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
-import { ATLAS_CUTS, movePiecePoint, pieceLayers, pieceUrl, unmovePiecePoint } from './atlasPieces';
+import { ATLAS_CUTS, movePiecePoint, pieceLayers, pieceUrl, reliefPiece, unmovePiecePoint } from './atlasPieces';
 import { composeDepth } from './atlasRelief';
 import * as biology from './biologyAtlasChapters';
 import type { AnatomyChapter } from './AnatomyImmersion';
@@ -75,24 +75,37 @@ describe('relevo das peças móveis', () => {
     }
   });
 
-  it('a profundidade da peça anda com ela e o fundo fica no lugar de onde ela saiu', () => {
-    // Fundo raso (0,2) e, no original, uma peça alta (0,9) no quarto esquerdo.
+  it('o volume da peça anda com ela e o fundo fica no lugar de onde ela saiu', () => {
+    // Fundo raso (0,2) e, no original, uma peça alta (0,9) no quarto esquerdo:
+    // o volume dela é 0,7 acima do fundo.
     const size = 40;
     const original = new Float32Array(size * size).fill(.2);
     for (let y = 0; y < size; y++) for (let x = 0; x < size / 4; x++) original[y * size + x] = .9;
     const plate = new Float32Array(size * size).fill(.2);
     const box = [0, 0, .25, 1] as const;
     const mask = { data: new Uint8Array(16).fill(255), width: 4, height: 4 };
-    const move = { dx: .5 };
     const grid = composeDepth(
       { depth: original, width: size, height: size },
       { depth: plate, width: size, height: size },
-      { key: 'a', pieces: [{ box, mask, source: point => unmovePiecePoint(point, box, move, 1) }] },
+      { key: 'a', pieces: [reliefPiece(box, { dx: .5 }, 1, mask)] },
       size, size,
     );
     const at = (u: number, v: number) => grid.depth[Math.round(v * (size - 1)) * size + Math.round(u * (size - 1))];
     expect(at(.1, .5)).toBeCloseTo(.2);
     expect(at(.62, .5)).toBeCloseTo(.9);
     expect(at(.9, .5)).toBeCloseTo(.2);
+  });
+
+  it('o inverso afim da peça bate com o movimento, também girado', () => {
+    const box = [.2, .1, .3, .4] as const;
+    const move = { dx: .05, dy: -.03, rotate: .4, scale: .8, pivot: [.3, .2] as const };
+    const piece = reliefPiece(box, move, 1.6, { data: new Uint8Array(1), width: 1, height: 1 });
+    const [a, b, c, d, e, f] = piece.inverse;
+    const point = [.33, .27] as const;
+    const [mx, my] = movePiecePoint(point, box, move, 1.6);
+    expect(a * mx + b * my + c).toBeCloseTo(point[0]);
+    expect(d * mx + e * my + f).toBeCloseTo(point[1]);
+    expect(mx).toBeGreaterThanOrEqual(piece.bounds[0]);
+    expect(my).toBeLessThanOrEqual(piece.bounds[3]);
   });
 });
