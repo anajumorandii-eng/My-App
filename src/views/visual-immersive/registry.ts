@@ -125,6 +125,9 @@ const biologyAtlasScenes = {
   'summary-biologia-segunda-lei-de-mendel': anatomyScene(() => import('./biologyAtlasChapters').then(m => m.mendelSecondLawBiology)),
   'summary-biologia-heranca-sexual': anatomyScene(() => import('./biologyAtlasChapters').then(m => m.sexLinkedBiology)),
   'summary-biologia-ligacao-genica': anatomyScene(() => import('./biologyAtlasChapters').then(m => m.geneticLinkageBiology)),
+  'bio-ecologia-biomagnificacao': anatomyScene(() => import('./biologyAtlasChapters').then(m => m.biomagnificationBiology)),
+  'bio-ecologia-sucessao': anatomyScene(() => import('./biologyAtlasChapters').then(m => m.ecologicalSuccessionBiology)),
+  'bio-ecologia-ciclo-hidrologico-poluicao-agua': anatomyScene(() => import('./biologyAtlasChapters').then(m => m.waterCyclePollutionBiology)),
 };
 
 export const hasAnatomyImmersion = (chapterId: string) => Object.hasOwn(anatomyScenes, chapterId);

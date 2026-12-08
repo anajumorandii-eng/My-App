@@ -3,8 +3,10 @@ import { describe, expect, it } from 'vitest';
 import { AnatomyImmersion } from './AnatomyImmersion';
 import {
   aboBloodGroupsBiology,
+  biomagnificationBiology,
   carbonCycleBiology,
   cellDivisionBiology,
+  ecologicalSuccessionBiology,
   embryologyBiology,
   eutrophicationBiology,
   geneticLinkageBiology,
@@ -14,6 +16,7 @@ import {
   nucleicAcidsBiology,
   photosynthesisBiology,
   sexLinkedBiology,
+  waterCyclePollutionBiology,
 } from './biologyAtlasChapters';
 import {
   bloodSugarAnatomy,
@@ -238,5 +241,35 @@ describe('visuais de anatomia humana', () => {
     fireEvent.click(screen.getByRole('button', { name: 'Ver crossing-over' }));
     expect(screen.getByText('UR ≤ 50%')).toBeInTheDocument();
     expect(screen.getByRole('button', { name: /Inspecionar quiasma/i })).toBeInTheDocument();
+  });
+
+  it('distingue bioacumulação no tecido e salto trófico em Biomagnificação', () => {
+    expect(immersiveSceneFor('bio-ecologia-biomagnificacao')).not.toBeNull();
+    render(<AnatomyImmersion chapter={biomagnificationBiology} />);
+    expect(screen.getByText('Absorção > saída')).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: /Inspecionar tecido adiposo/i })).toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: 'Ver cadeia trófica' }));
+    expect(screen.getByText('×10 por nível')).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: /Inspecionar predador de topo/i })).toBeInTheDocument();
+  });
+
+  it('compara pioneiras na rocha e floresta clímax em Sucessão Ecológica', () => {
+    expect(immersiveSceneFor('bio-ecologia-sucessao')).not.toBeNull();
+    render(<AnatomyImmersion chapter={ecologicalSuccessionBiology} />);
+    expect(screen.getByText('Rocha → solo')).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: /Inspecionar liquens pioneiros/i })).toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: 'Ver comunidade clímax' }));
+    expect(screen.getByText('PPB ≈ R')).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: /Inspecionar dossel e húmus/i })).toBeInTheDocument();
+  });
+
+  it('contrasta infiltração florestal e escoamento com esgoto no Ciclo Hidrológico', () => {
+    expect(immersiveSceneFor('bio-ecologia-ciclo-hidrologico-poluicao-agua')).not.toBeNull();
+    render(<AnatomyImmersion chapter={waterCyclePollutionBiology} />);
+    expect(screen.getByText('Solo permeável')).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: /Inspecionar lençol freático/i })).toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: 'Ver solo urbano' }));
+    expect(screen.getByText('Escoamento ↑')).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: /Inspecionar efluente e dbo/i })).toBeInTheDocument();
   });
 });
