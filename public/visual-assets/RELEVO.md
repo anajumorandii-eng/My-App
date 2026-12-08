@@ -18,7 +18,11 @@ desloca a pintura por esse mapa e a gira em 3D. O desenho não muda.
 - **Geometria e luz:** `src/views/visual-immersive/atlasRelief.ts` (puro, com
   teste) e `atlasReliefRenderer.ts` (WebGL, um contexto por cena).
 
-Ao acrescentar uma ilustração a uma cena de atlas, gere o mapa dela. Sem o
+Ao acrescentar uma ilustração a uma cena de atlas, gere o mapa dela.
+`scripts/gerar-relevo-atlas.py` faz isso no formato acima. Os pesos ONNX não
+ficam no repositório: baixe `onnx/model.onnx` do endereço acima e passe o
+caminho em `--modelo`. Comparado aos mapas já publicados, o script dá
+correlação entre 0,79 e 0,97. Sem o
 mapa, a cena mostra a ilustração como lâmina em perspectiva. Isso funciona, mas
 fica plano.
 

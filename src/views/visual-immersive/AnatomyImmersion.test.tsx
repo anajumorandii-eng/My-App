@@ -3,6 +3,12 @@ import { describe, expect, it } from 'vitest';
 import { AnatomyImmersion } from './AnatomyImmersion';
 import {
   aboBloodGroupsBiology,
+  brazilianBiomesBiology,
+  phylogeneticSystematicsBiology,
+  poriferaCnidariaBiology,
+  molluscaBiology,
+  annelidaBiology,
+  arthropodsBiology,
   nondisjunctionBiology,
   epistasisBiology,
   geneMutationBiology,
@@ -346,6 +352,23 @@ describe('atlas de Genética e Evolução do lote 9', () => {
     ['summary-biologia-mutacoes-genicas', geneMutationBiology, 'Sequência e hemácias', 'Ver o quadro de leitura', 'Agrupamento em códons'],
     ['summary-biologia-evolucao-biologica-construcao-historica', historicalEvolutionBiology, 'Mariposas claras e escuras', 'Ver a seleção', 'Contraste com a casca'],
     ['summary-biologia-mecanismos-da-evolucao-biologica', evolutionaryMechanismsBiology, 'Grupos de peixes', 'Ver o isolamento', 'Trechos de água separados'],
+  ] as const)('registra e abre as duas etapas de %s', (id, chapter, first, action, second) => {
+    expect(immersiveSceneFor(id)).not.toBeNull();
+    render(<AnatomyImmersion chapter={chapter} />);
+    expect(screen.getByRole('button', { name: new RegExp(`Inspecionar ${first}`, 'i') })).toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: action }));
+    expect(screen.getByRole('button', { name: new RegExp(`Inspecionar ${second}`, 'i') })).toBeInTheDocument();
+  });
+});
+
+describe('atlas de Biomas, Sistemática e Invertebrados I do lote 10', () => {
+  it.each([
+    ['summary-biologia-biomas-brasileiros', brazilianBiomesBiology, 'Florestas e semiárido', 'Ver fogo, cheia e campo', 'Cerrado, Pantanal e Pampa'],
+    ['summary-biologia-classificacao-biologica-nomenclatura-cientifica-e-nocoes-de-sistematica-filogenetica', phylogeneticSystematicsBiology, 'Lagarto e ave', 'Ver os tetrápodes', 'Os três tetrápodes'],
+    ['summary-biologia-poriferos-e-cnidarios', poriferaCnidariaBiology, 'Esponja em corte', 'Ver pólipo e medusa', 'Pólipo e medusa'],
+    ['summary-biologia-moluscos', molluscaBiology, 'Caramujo e mexilhão', 'Ver a propulsão a jato', 'Lula em corte'],
+    ['summary-biologia-anelideos', annelidaBiology, 'Corte longitudinal', 'Ver o celoma', 'Corte transversal'],
+    ['summary-biologia-artropodes-insetos-crustaceos-e-miriapodes', arthropodsBiology, 'Gafanhoto, lagostim e lacraia', 'Ver a metamorfose', 'Lagarta, pupa e borboleta'],
   ] as const)('registra e abre as duas etapas de %s', (id, chapter, first, action, second) => {
     expect(immersiveSceneFor(id)).not.toBeNull();
     render(<AnatomyImmersion chapter={chapter} />);

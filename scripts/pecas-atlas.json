@@ -3084,5 +3084,679 @@
         ]
       }
     ]
+  },
+  {
+    "art": "/visual-assets/biology-atlas/ecology-brazilian-biomes.webp",
+    "inpaint": false,
+    "pieces": [
+      {
+        "name": "cerrado",
+        "mask": "polygon",
+        "area": [
+          [
+            0,
+            0
+          ],
+          [
+            0.33,
+            0
+          ],
+          [
+            0.33,
+            0.5
+          ],
+          [
+            0,
+            0.5
+          ]
+        ]
+      },
+      {
+        "name": "caatinga",
+        "mask": "polygon",
+        "area": [
+          [
+            0.33,
+            0
+          ],
+          [
+            0.655,
+            0
+          ],
+          [
+            0.655,
+            0.5
+          ],
+          [
+            0.33,
+            0.5
+          ]
+        ]
+      },
+      {
+        "name": "amazon",
+        "mask": "polygon",
+        "area": [
+          [
+            0.655,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0.5
+          ],
+          [
+            0.655,
+            0.5
+          ]
+        ]
+      },
+      {
+        "name": "atlantic",
+        "mask": "polygon",
+        "area": [
+          [
+            0,
+            0.5
+          ],
+          [
+            0.33,
+            0.5
+          ],
+          [
+            0.33,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "name": "pantanal",
+        "mask": "polygon",
+        "area": [
+          [
+            0.33,
+            0.5
+          ],
+          [
+            0.655,
+            0.5
+          ],
+          [
+            0.655,
+            1
+          ],
+          [
+            0.33,
+            1
+          ]
+        ]
+      },
+      {
+        "name": "pampa",
+        "mask": "polygon",
+        "area": [
+          [
+            0.655,
+            0.5
+          ],
+          [
+            1,
+            0.5
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0.655,
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "art": "/visual-assets/biology-atlas/evolution-cladogram-nodes.webp",
+    "inpaint": false,
+    "pieces": [
+      {
+        "name": "salamander",
+        "mask": "polygon",
+        "area": [
+          [
+            0,
+            0
+          ],
+          [
+            0.33,
+            0
+          ],
+          [
+            0.33,
+            0.65
+          ],
+          [
+            0,
+            0.65
+          ]
+        ]
+      },
+      {
+        "name": "lizard",
+        "mask": "polygon",
+        "area": [
+          [
+            0.33,
+            0
+          ],
+          [
+            0.7,
+            0
+          ],
+          [
+            0.7,
+            0.65
+          ],
+          [
+            0.33,
+            0.65
+          ]
+        ]
+      },
+      {
+        "name": "bird",
+        "mask": "polygon",
+        "area": [
+          [
+            0.7,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0.65
+          ],
+          [
+            0.7,
+            0.65
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "art": "/visual-assets/biology-atlas/zoology-porifera-cnidaria.webp",
+    "inpaint": false,
+    "pieces": [
+      {
+        "name": "sponge",
+        "mask": "polygon",
+        "area": [
+          [
+            0,
+            0
+          ],
+          [
+            0.25,
+            0
+          ],
+          [
+            0.25,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "name": "polyp",
+        "mask": "polygon",
+        "area": [
+          [
+            0.27,
+            0
+          ],
+          [
+            0.66,
+            0
+          ],
+          [
+            0.66,
+            1
+          ],
+          [
+            0.27,
+            1
+          ]
+        ]
+      },
+      {
+        "name": "medusa",
+        "mask": "polygon",
+        "area": [
+          [
+            0.66,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0.66,
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "art": "/visual-assets/biology-atlas/zoology-mollusca-cutaway.webp",
+    "inpaint": false,
+    "pieces": [
+      {
+        "name": "snail",
+        "mask": "polygon",
+        "area": [
+          [
+            0,
+            0
+          ],
+          [
+            0.33,
+            0
+          ],
+          [
+            0.33,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "name": "mussel",
+        "mask": "polygon",
+        "area": [
+          [
+            0.33,
+            0
+          ],
+          [
+            0.6,
+            0
+          ],
+          [
+            0.6,
+            1
+          ],
+          [
+            0.33,
+            1
+          ]
+        ]
+      },
+      {
+        "name": "squid",
+        "mask": "polygon",
+        "area": [
+          [
+            0.6,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0.6,
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "art": "/visual-assets/biology-atlas/zoology-annelida-cutaway.webp",
+    "inpaint": false,
+    "pieces": [
+      {
+        "name": "worm",
+        "mask": "polygon",
+        "area": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0.46
+          ],
+          [
+            0,
+            0.46
+          ]
+        ]
+      },
+      {
+        "name": "segment0",
+        "mask": "polygon",
+        "area": [
+          [
+            0,
+            0.47
+          ],
+          [
+            0.123,
+            0.47
+          ],
+          [
+            0.123,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "name": "segment1",
+        "mask": "polygon",
+        "area": [
+          [
+            0.123,
+            0.47
+          ],
+          [
+            0.228,
+            0.47
+          ],
+          [
+            0.228,
+            1
+          ],
+          [
+            0.123,
+            1
+          ]
+        ]
+      },
+      {
+        "name": "segment2",
+        "mask": "polygon",
+        "area": [
+          [
+            0.228,
+            0.47
+          ],
+          [
+            0.332,
+            0.47
+          ],
+          [
+            0.332,
+            1
+          ],
+          [
+            0.228,
+            1
+          ]
+        ]
+      },
+      {
+        "name": "segment3",
+        "mask": "polygon",
+        "area": [
+          [
+            0.332,
+            0.47
+          ],
+          [
+            0.44,
+            0.47
+          ],
+          [
+            0.44,
+            1
+          ],
+          [
+            0.332,
+            1
+          ]
+        ]
+      },
+      {
+        "name": "segment4",
+        "mask": "polygon",
+        "area": [
+          [
+            0.44,
+            0.47
+          ],
+          [
+            0.531,
+            0.47
+          ],
+          [
+            0.531,
+            1
+          ],
+          [
+            0.44,
+            1
+          ]
+        ]
+      },
+      {
+        "name": "segment5",
+        "mask": "polygon",
+        "area": [
+          [
+            0.531,
+            0.47
+          ],
+          [
+            0.62,
+            0.47
+          ],
+          [
+            0.62,
+            1
+          ],
+          [
+            0.531,
+            1
+          ]
+        ]
+      },
+      {
+        "name": "section",
+        "mask": "polygon",
+        "area": [
+          [
+            0.62,
+            0.42
+          ],
+          [
+            1,
+            0.42
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0.62,
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "art": "/visual-assets/biology-atlas/zoology-arthropods-insect.webp",
+    "inpaint": false,
+    "pieces": [
+      {
+        "name": "grasshopper",
+        "mask": "polygon",
+        "area": [
+          [
+            0,
+            0
+          ],
+          [
+            0.335,
+            0
+          ],
+          [
+            0.335,
+            0.47
+          ],
+          [
+            0,
+            0.47
+          ]
+        ]
+      },
+      {
+        "name": "crayfish",
+        "mask": "polygon",
+        "area": [
+          [
+            0.335,
+            0
+          ],
+          [
+            0.655,
+            0
+          ],
+          [
+            0.655,
+            0.47
+          ],
+          [
+            0.335,
+            0.47
+          ]
+        ]
+      },
+      {
+        "name": "centipede",
+        "mask": "polygon",
+        "area": [
+          [
+            0.645,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0.47
+          ],
+          [
+            0.645,
+            0.47
+          ]
+        ]
+      },
+      {
+        "name": "caterpillar",
+        "mask": "polygon",
+        "area": [
+          [
+            0,
+            0.55
+          ],
+          [
+            0.36,
+            0.55
+          ],
+          [
+            0.36,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "name": "pupa",
+        "mask": "polygon",
+        "area": [
+          [
+            0.37,
+            0.5
+          ],
+          [
+            0.52,
+            0.5
+          ],
+          [
+            0.52,
+            1
+          ],
+          [
+            0.37,
+            1
+          ]
+        ]
+      },
+      {
+        "name": "butterfly",
+        "mask": "polygon",
+        "area": [
+          [
+            0.56,
+            0.48
+          ],
+          [
+            1,
+            0.48
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0.56,
+            1
+          ]
+        ]
+      }
+    ]
   }
 ]
