@@ -143,3 +143,17 @@ O pé ambulacrário não é peça móvel: recortado acima da rocha, ao girar ele
 abria uma fresta clara na linha do corte. A água descendo pelo pé mostra o
 mesmo mecanismo. Na aranha, o abdome não foi separado do cefalotórax porque o
 último par de patas encosta nele e sairia cortado.
+
+## Lote 12
+
+| Capítulo | Prancha | Movimento | Capturas |
+| --- | --- | --- | --- |
+| Procariotos | `micro-prokaryote-cutaway.webp` | A bactéria em corte se destaca: parede, membrana, nucleoide e ribossomos. Na etapa da bipartição, as duas células-filhas, ainda encostadas, se afastam. | [834 px](lote12-procariotos-noite-834.jpg) · [390 px](lote12-procariotos-noite-390.jpg) |
+| Fungos | `micro-fungi-mycelium.webp` | Os esporos saem das lamelas e se espalham. Na etapa da micorriza, o alimento digerido corre pelas hifas, a água e o fósforo entram na raiz e o açúcar sai para o fungo. | [834 px](lote12-fungos-noite-834.jpg) · [390 px](lote12-fungos-noite-390.jpg) |
+| Algas | `micro-algae-diversity.webp` | Diatomáceas e dinoflagelados flutuam, cada um no seu ritmo. Na etapa do talo, a alga parda balança presa pelo apressório. | [834 px](lote12-algas-noite-834.jpg) · [390 px](lote12-algas-noite-390.jpg) |
+| Ciclos de vida | `biology-life-cycles.webp` | Os esporos saem dos soros da fronde. Na etapa do gametófito, o anterozoide nada até a oosfera e o novo esporófito cresce sobre o protalo. | [834 px](lote12-ciclos-de-vida-noite-834.jpg) · [390 px](lote12-ciclos-de-vida-noite-390.jpg) |
+
+Os grupos de microalgas e de esporos foram recortados com `split`: cada
+diatomácea, dinoflagelado e esporo é uma peça e se move com fase própria.
+Todas as pinturas do lote têm fundo transparente, então o recorte não deixa
+placa a reconstruir.

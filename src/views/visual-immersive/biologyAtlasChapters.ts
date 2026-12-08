@@ -2429,3 +2429,149 @@ export const tetrapodsBiology = anatomyChapter('embriologia', 'Cordados tetrápo
     predict: { question: 'Em que coração o sangue venoso e o arterial chegam ao mesmo ventrículo?', options: ['No de três cavidades', 'No de quatro cavidades'], right: 0, why: 'Com um só ventrículo, as duas correntes chegam à mesma câmara.' },
   },
 ], true);
+
+const prokaryoteArt = '/visual-assets/biology-atlas/micro-prokaryote-cutaway.webp';
+const fungiArt = '/visual-assets/biology-atlas/micro-fungi-mycelium.webp';
+const algaeArt = '/visual-assets/biology-atlas/micro-algae-diversity.webp';
+const lifeCycleArt = '/visual-assets/biology-atlas/biology-life-cycles.webp';
+
+export const prokaryotesBiology = anatomyChapter('embriologia', 'Procariotos', 'Célula sem núcleo', 'a bactéria em corte', [
+  {
+    art: prokaryoteArt, rail: 'Nucleoide', title: ['Sem núcleo,', 'com nucleoide'], number: '1 cromossomo',
+    unit: 'Circular, sem carioteca', label: 'Bactéria em corte', action: 'Ver a bipartição',
+    anchor: [.2, .5], diagram: 'A bactéria em corte se destaca: parede, membrana e o citoplasma com o nucleoide no centro e os ribossomos ao redor.',
+    text: 'Procariotos não têm núcleo nem organelas membranosas. O cromossomo circular fica condensado no nucleoide, solto no citoplasma; plasmídeos são anéis menores de DNA extra.',
+    detail: 'Por fora da membrana há a parede de peptidoglicano, e muitas bactérias têm flagelos e fímbrias. Os ribossomos são 70S, menores que os dos eucariontes.',
+    paint: frame => focusPieces(frame, ['cell', 'daughterA', 'daughterB'], ['cell']).layout,
+    predict: { question: 'Onde fica o DNA de uma bactéria?', options: ['No nucleoide, solto no citoplasma', 'Num núcleo com carioteca'], right: 0, why: 'Não há carioteca: o cromossomo circular ocupa uma região do citoplasma, o nucleoide.' },
+  },
+  {
+    art: prokaryoteArt, rail: 'Bipartição', title: ['Uma célula,', 'duas'], number: '~20 min',
+    unit: 'Por geração, em cultura ideal', label: 'Células-filhas', action: 'Rever a célula',
+    anchor: [.72, .5], diagram: 'As duas células-filhas, ainda encostadas, se afastam depois do septo.',
+    text: 'Na bipartição, a bactéria duplica o cromossomo, cresce e forma um septo no meio. Cada célula-filha leva uma cópia e é geneticamente idêntica à outra.',
+    detail: 'Sem meiose, a variabilidade vem de mutação e de três vias de troca de DNA: transformação, transdução por vírus e conjugação pelo pilus.',
+    paint: frame => drawAtlasPieces(frame, 'reset', amount => ({
+      cell: { opacity: 1 - .3 * stage(amount, 0, 1, 0, .3) },
+      daughterA: { dx: stage(amount, .07, 0, .1, .8), solid: true },
+      daughterB: { dx: stage(amount, -.07, 0, .1, .8), solid: true },
+    })).layout,
+    predict: { question: 'Por que uma cultura de bactérias cresce tão depressa?', options: ['Cada bipartição dobra a população', 'Cada célula libera muitos esporos'], right: 0, why: 'Uma célula vira duas a cada geração, e a população cresce em progressão geométrica.' },
+  },
+], true);
+
+const fungiSpores = piecesNamed(fungiArt, 'spore');
+const hyphaFlows: readonly AtlasCurve[] = [
+  [[.33, .72], [.38, .68], [.44, .64], [.49, .62]],
+  [[.67, .56], [.62, .58], [.57, .6], [.52, .62]],
+  [[.5, .93], [.5, .84], [.5, .74], [.5, .65]],
+];
+const mycorrhizaWater: readonly AtlasCurve[] = [
+  [[.75, .44], [.78, .46], [.81, .48], [.84, .5]],
+  [[.95, .6], [.92, .58], [.89, .58], [.86, .58]],
+];
+const mycorrhizaSugar: AtlasCurve = [[.85, .66], [.87, .68], [.89, .71], [.92, .74]];
+
+export const fungiBiology = anatomyChapter('embriologia', 'Fungos', 'Micélio', 'o cogumelo, o micélio e a micorriza', [
+  {
+    art: fungiArt, rail: 'Esporos', title: ['Chapéu que', 'solta esporos'], number: 'Lamelas',
+    unit: 'Esporos sob o chapéu', label: 'Cogumelo e esporos', action: 'Ver o micélio',
+    anchor: [.18, .33], diagram: 'Os esporos saem das lamelas, sob o chapéu, e se espalham pelo ar.',
+    text: 'O cogumelo é só o corpo de frutificação. Nas lamelas, os basídios formam esporos por meiose, e o vento os leva para longe.',
+    detail: 'Zigomicetos formam zigósporo, ascomicetos formam esporos em ascos e basidiomicetos em basídios. A reprodução assexuada usa esporos de mitose, brotamento ou fragmentação.',
+    paint: frame => drawAtlasPieces(frame, 'reset', amount => Object.fromEntries(fungiSpores.map((name, index) => {
+      const out = staggered(amount, index, fungiSpores.length, 0, 1, .5);
+      return [name, { dx: -.2 * (1 - out), dy: .18 * (1 - out), scale: .5 + .5 * out, opacity: .6 + .4 * out }];
+    }))).layout,
+    predict: { question: 'O cogumelo é o fungo inteiro?', options: ['Não, é o corpo de frutificação', 'Sim, o corpo todo é o chapéu'], right: 0, why: 'O corpo do fungo é o micélio no substrato; o cogumelo só forma e solta esporos.' },
+  },
+  {
+    art: fungiArt, rail: 'Micorriza', title: ['Hifas que', 'trocam'], number: 'Micorriza',
+    unit: 'Mutualismo com a raiz', label: 'Micélio e raiz', action: 'Rever o cogumelo',
+    anchor: [.84, .55], diagram: 'No micélio, o alimento digerido corre pelas hifas. Na raiz, água e fósforo entram pelas hifas e o açúcar da planta sai para o fungo.',
+    text: 'O fungo lança enzimas no substrato e absorve o que foi digerido fora do corpo. As hifas, ramificadas, dão a maior superfície de contato possível.',
+    detail: 'Na micorriza, as hifas ampliam a absorção de água e de fósforo da raiz e recebem açúcares da planta. No líquen, o fungo se associa a uma alga ou cianobactéria.',
+    paint: frame => {
+      const { ctx, progress, still, dark } = frame;
+      const { layout } = focusPieces(frame, ['mushroom', ...fungiSpores, 'mycelium', 'root'], ['mycelium', 'root']);
+      const water = dark ? blue : '#2f6f9a';
+      const sugar = dark ? amber : '#9a6a1c';
+      hyphaFlows.forEach((path, index) => atlasFlow(ctx, path, (progress + index * .33) % 1, sugar, still ? 1 : 2, still));
+      mycorrhizaWater.forEach((path, index) => atlasFlow(ctx, path, (progress + index * .5) % 1, water, still ? 1 : 2, still));
+      atlasFlow(ctx, mycorrhizaSugar, (progress + .25) % 1, sugar, still ? 1 : 2, still);
+      return layout;
+    },
+    predict: { question: 'O que a planta ganha com a micorriza?', options: ['Mais água e fósforo', 'Açúcar produzido pelo fungo'], right: 0, why: 'O fungo não faz fotossíntese: recebe açúcar da planta e devolve água e fósforo.' },
+  },
+], true);
+
+const diatoms = piecesNamed(algaeArt, 'diatom');
+const dinoflagellates = piecesNamed(algaeArt, 'dino');
+
+export const algaeBiology = anatomyChapter('embriologia', 'Algas', 'Talo', 'o fitoplâncton e a alga parda', [
+  {
+    art: algaeArt, rail: 'Fitoplâncton', title: ['Metade do', 'oxigênio'], number: '~50%',
+    unit: 'Da produção primária do planeta', label: 'Diatomáceas e dinoflagelados', action: 'Ver a alga parda',
+    anchor: [.11, .21], diagram: 'Diatomáceas, à esquerda, e dinoflagelados, à direita, flutuam enquanto a alga parda recua.',
+    text: 'O fitoplâncton marinho, sobretudo diatomáceas e dinoflagelados, faz cerca de metade da fotossíntese do planeta e sustenta as cadeias alimentares do oceano.',
+    detail: 'Diatomáceas têm carapaça de sílica em duas metades. Dinoflagelados têm placas de celulose e dois flagelos; sua proliferação causa a maré vermelha.',
+    paint: frame => {
+      const drift = [...diatoms, ...dinoflagellates];
+      return drawAtlasPieces(frame, 'return', amount => ({
+        kelp: { scale: 1 - .04 * amount, opacity: 1 - .36 * amount },
+        ...Object.fromEntries(drift.map((name, index) => [name, {
+          dy: (index % 2 ? .014 : -.014) * amount,
+          rotate: (index % 3 - 1) * .08 * amount,
+        }])),
+      })).layout;
+    },
+    predict: { question: 'Por que o fitoplâncton importa para o oxigênio da atmosfera?', options: ['Faz cerca de metade da fotossíntese do planeta', 'Respira menos que as plantas'], right: 0, why: 'A produção primária marinha é comparável à terrestre, e o fitoplâncton é quase toda ela.' },
+  },
+  {
+    art: algaeArt, rail: 'Talo', title: ['Talo, não', 'planta'], number: 'Fucoxantina',
+    unit: 'Pigmento das algas pardas', label: 'Alga parda', action: 'Rever o fitoplâncton',
+    anchor: [.47, .35], diagram: 'A alga parda balança presa ao fundo pelo apressório; os flutuadores mantêm as lâminas perto da luz.',
+    text: 'O corpo da alga é um talo: não tem raiz, caule nem folha verdadeiros, nem tecido condutor. O apressório só fixa, e os flutuadores cheios de gás erguem as lâminas.',
+    detail: 'A água absorve primeiro o vermelho. Verdes, com clorofila b, ficam no raso; pardas, com fucoxantina, no meio; vermelhas, com ficoeritrina, que absorve azul-verde, vão mais fundo.',
+    paint: frame => drawAtlasPieces(frame, 'return', amount => ({
+      kelp: { rotate: .05 * Math.sin(amount * Math.PI * 2), pivot: [.45, .93] },
+      ...Object.fromEntries([...diatoms, ...dinoflagellates].map(name => [name, { scale: 1 - .04 * amount, opacity: 1 - .36 * amount }])),
+    })).layout,
+    predict: { question: 'Por que a alga parda não é considerada planta?', options: ['Não tem tecido condutor nem órgãos verdadeiros', 'Não faz fotossíntese'], right: 0, why: 'Ela fotossintetiza, mas o talo não tem raiz, caule, folha nem vasos.' },
+  },
+], true);
+
+const fernSpores = piecesNamed(lifeCycleArt, 'spore');
+const spermSwim: AtlasCurve = [[.27, .8], [.26, .74], [.28, .68], [.3, .64]];
+
+export const lifeCyclesBiology = anatomyChapter('embriologia', 'Ciclos de vida', 'Alternância de gerações', 'o ciclo da samambaia', [
+  {
+    art: lifeCycleArt, rail: 'Esporófito', title: ['Meiose', 'no soro'], number: '2n → n',
+    unit: 'Esporos formados por meiose', label: 'Fronde com soros', action: 'Ver o protalo',
+    anchor: [.33, .18], diagram: 'Os esporos saem dos soros, sob a fronde, e se espalham.',
+    text: 'A samambaia que se vê é o esporófito, diploide. Nos esporângios, agrupados em soros sob a fronde, a meiose forma esporos haploides.',
+    detail: 'Em planta, a meiose produz esporos, não gametas. O esporo germina sozinho e cresce por mitose até formar o gametófito.',
+    paint: frame => drawAtlasPieces(frame, 'reset', amount => Object.fromEntries(fernSpores.map((name, index) => {
+      const out = staggered(amount, index, fernSpores.length, 0, 1, .5);
+      return [name, { dx: -.3 * (1 - out), dy: -.04 * (1 - out), scale: .4 + .6 * out, opacity: .6 + .4 * out }];
+    }))).layout,
+    predict: { question: 'O que a meiose produz no esporófito da samambaia?', options: ['Esporos', 'Gametas'], right: 0, why: 'Na planta, a meiose ocorre nos esporângios e forma esporos haploides.' },
+  },
+  {
+    art: lifeCycleArt, rail: 'Gametófito', title: ['Protalo', 'haploide'], number: 'n → 2n',
+    unit: 'Gameta por mitose, fecundação na água', label: 'Protalo e jovem esporófito', action: 'Rever a fronde',
+    anchor: [.3, .66], diagram: 'O anterozoide nada no filme de água até a oosfera, e o novo esporófito cresce sobre o protalo.',
+    text: 'O protalo é o gametófito, haploide e independente. Ele forma gametas por mitose; o anterozoide precisa de água para nadar até a oosfera.',
+    detail: 'A fecundação restaura o 2n. O zigoto vira o novo esporófito, que cresce sobre o protalo até se tornar independente. Nos musgos, a dominância se inverte.',
+    paint: frame => {
+      const { ctx, progress, still, dark } = frame;
+      const { layout } = drawAtlasPieces(frame, 'reset', amount => ({
+        young: { scale: stage(amount, .6, 1, .2, 1), pivot: [.705, .88] },
+        frond: { scale: 1 - .04 * amount, opacity: 1 - .36 * amount },
+      }));
+      atlasFlow(ctx, spermSwim, progress, dark ? blue : '#2f6f9a', still ? 1 : 2, still);
+      return layout;
+    },
+    predict: { question: 'Como o protalo forma gametas?', options: ['Por mitose', 'Por meiose'], right: 0, why: 'O protalo já é haploide: a redução aconteceu antes, na formação do esporo.' },
+  },
+], true);

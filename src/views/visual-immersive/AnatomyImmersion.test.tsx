@@ -8,6 +8,10 @@ import {
   echinodermsBiology,
   chordatesFishBiology,
   tetrapodsBiology,
+  prokaryotesBiology,
+  fungiBiology,
+  algaeBiology,
+  lifeCyclesBiology,
   phylogeneticSystematicsBiology,
   poriferaCnidariaBiology,
   molluscaBiology,
@@ -388,6 +392,21 @@ describe('atlas de Aracnídeos, Equinodermos, Peixes e Tetrápodes do lote 11', 
     ['summary-biologia-equinodermos', echinodermsBiology, 'Canais radiais', 'Ver a simetria', 'Estrela e larva'],
     ['summary-biologia-introducao-aos-cordados-e-os-peixes', chordatesFishBiology, 'Anfioxo em corte', 'Ver as brânquias', 'Brânquias e coração'],
     ['summary-biologia-cordados-tetrapodes', tetrapodsBiology, 'Ovo em corte', 'Ver os corações', 'Corações comparados'],
+  ] as const)('registra e abre as duas etapas de %s', (id, chapter, first, action, second) => {
+    expect(immersiveSceneFor(id)).not.toBeNull();
+    render(<AnatomyImmersion chapter={chapter} />);
+    expect(screen.getByRole('button', { name: new RegExp(`Inspecionar ${first}`, 'i') })).toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: action }));
+    expect(screen.getByRole('button', { name: new RegExp(`Inspecionar ${second}`, 'i') })).toBeInTheDocument();
+  });
+});
+
+describe('atlas de Procariotos, Fungos, Algas e Ciclos de vida do lote 12', () => {
+  it.each([
+    ['summary-biologia-procariotos', prokaryotesBiology, 'Bactéria em corte', 'Ver a bipartição', 'Células-filhas'],
+    ['summary-biologia-fungos', fungiBiology, 'Cogumelo e esporos', 'Ver o micélio', 'Micélio e raiz'],
+    ['summary-biologia-algas', algaeBiology, 'Diatomáceas e dinoflagelados', 'Ver a alga parda', 'Alga parda'],
+    ['summary-biologia-ciclos-de-vida', lifeCyclesBiology, 'Fronde com soros', 'Ver o protalo', 'Protalo e jovem esporófito'],
   ] as const)('registra e abre as duas etapas de %s', (id, chapter, first, action, second) => {
     expect(immersiveSceneFor(id)).not.toBeNull();
     render(<AnatomyImmersion chapter={chapter} />);

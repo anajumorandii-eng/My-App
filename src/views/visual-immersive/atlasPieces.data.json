@@ -20,6 +20,21 @@
       "abLowerRight": [0.46917, 0.56243, 0.15833, 0.20776]
     }
   },
+  "/visual-assets/biology-atlas/biology-life-cycles.webp": {
+    "plate": null,
+    "pieces": {
+      "frond": [0.045, 0.01, 0.64417, 0.46833],
+      "spore0": [0.7325, 0.21167, 0.05167, 0.09333],
+      "spore1": [0.75917, 0.29667, 0.04917, 0.08833],
+      "spore2": [0.765, 0.10833, 0.0525, 0.095],
+      "spore3": [0.80667, 0.24667, 0.05333, 0.09333],
+      "spore4": [0.82417, 0.13833, 0.05083, 0.10167],
+      "spore5": [0.85333, 0.315, 0.0475, 0.08833],
+      "spore6": [0.88667, 0.20333, 0.05083, 0.10667],
+      "prothallus": [0.16, 0.49833, 0.2925, 0.49333],
+      "young": [0.585, 0.44833, 0.24333, 0.53333]
+    }
+  },
   "/visual-assets/biology-atlas/biomagnification-chain.webp": {
     "plate": "/visual-assets/biology-atlas/pieces/biomagnification-chain/plate.webp",
     "pieces": {
@@ -182,6 +197,46 @@
       "blue": [0.5375, 0.00516, 0.20667, 0.59236],
       "green": [0.28167, 0.62848, 0.18083, 0.36636],
       "brown": [0.54, 0.63055, 0.17917, 0.36429]
+    }
+  },
+  "/visual-assets/biology-atlas/micro-algae-diversity.webp": {
+    "plate": "/visual-assets/biology-atlas/pieces/micro-algae-diversity/plate.webp",
+    "pieces": {
+      "diatom0": [0.00833, 0.38167, 0.15667, 0.29333],
+      "diatom1": [0.03333, 0.66833, 0.115, 0.29667],
+      "diatom2": [0.03083, 0.06667, 0.15417, 0.31],
+      "diatom3": [0.16167, 0.66833, 0.13833, 0.27833],
+      "diatom4": [0.15417, 0.33833, 0.15583, 0.32833],
+      "diatom5": [0.18833, 0.055, 0.14083, 0.31333],
+      "kelp": [0.33083, 0.01167, 0.35167, 0.96833],
+      "dino0": [0.6725, 0.58333, 0.09583, 0.4],
+      "dino1": [0.69667, 0.02667, 0.14, 0.455],
+      "dino2": [0.7425, 0.38, 0.11833, 0.305],
+      "dino3": [0.79083, 0.63, 0.16417, 0.29833],
+      "dino4": [0.84, 0.03333, 0.15167, 0.35333],
+      "dino5": [0.88667, 0.35833, 0.1, 0.33167]
+    }
+  },
+  "/visual-assets/biology-atlas/micro-fungi-mycelium.webp": {
+    "plate": "/visual-assets/biology-atlas/pieces/micro-fungi-mycelium/plate.webp",
+    "pieces": {
+      "mushroom": [0.0025, 0.03167, 0.36833, 0.95833],
+      "spore0": [0.42667, 0.105, 0.04917, 0.105],
+      "spore1": [0.445, 0.22333, 0.04333, 0.06833],
+      "spore2": [0.49417, 0.15167, 0.04583, 0.10333],
+      "spore3": [0.49417, 0.045, 0.0575, 0.08833],
+      "spore4": [0.52167, 0.23, 0.05667, 0.09667],
+      "spore5": [0.54167, 0.10333, 0.05583, 0.07667],
+      "mycelium": [0.29333, 0.35, 0.38917, 0.625],
+      "root": [0.66833, 0.0, 0.32667, 0.98833]
+    }
+  },
+  "/visual-assets/biology-atlas/micro-prokaryote-cutaway.webp": {
+    "plate": null,
+    "pieces": {
+      "cell": [0.0075, 0.2, 0.39833, 0.665],
+      "daughterA": [0.42, 0.32, 0.25667, 0.365],
+      "daughterB": [0.7675, 0.315, 0.225, 0.35]
     }
   },
   "/visual-assets/biology-atlas/mitosis.webp": {
