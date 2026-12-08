@@ -4070,5 +4070,305 @@
         ]
       }
     ]
+  },
+  {
+    "art": "/visual-assets/biology-atlas/micro-prokaryote-cutaway.webp",
+    "inpaint": false,
+    "pieces": [
+      {
+        "name": "cell",
+        "mask": "polygon",
+        "area": [
+          [
+            0,
+            0
+          ],
+          [
+            0.413,
+            0
+          ],
+          [
+            0.413,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "name": "daughterA",
+        "mask": "polygon",
+        "area": [
+          [
+            0.413,
+            0
+          ],
+          [
+            0.72,
+            0
+          ],
+          [
+            0.72,
+            1
+          ],
+          [
+            0.413,
+            1
+          ]
+        ]
+      },
+      {
+        "name": "daughterB",
+        "mask": "polygon",
+        "area": [
+          [
+            0.72,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0.72,
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "art": "/visual-assets/biology-atlas/micro-fungi-mycelium.webp",
+    "inpaint": false,
+    "pieces": [
+      {
+        "name": "mushroom",
+        "mask": "seed",
+        "at": [
+          0.15,
+          0.5
+        ]
+      },
+      {
+        "name": "spore",
+        "mask": "polygon",
+        "area": [
+          [
+            0.41,
+            0.02
+          ],
+          [
+            0.61,
+            0.02
+          ],
+          [
+            0.61,
+            0.338
+          ],
+          [
+            0.41,
+            0.338
+          ]
+        ],
+        "split": true,
+        "min": 0.0015
+      },
+      {
+        "name": "mycelium",
+        "mask": "seed",
+        "at": [
+          0.5,
+          0.7
+        ]
+      },
+      {
+        "name": "root",
+        "mask": "seed",
+        "at": [
+          0.85,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "art": "/visual-assets/biology-atlas/micro-algae-diversity.webp",
+    "inpaint": false,
+    "pieces": [
+      {
+        "name": "diatom",
+        "mask": "polygon",
+        "area": [
+          [
+            0,
+            0
+          ],
+          [
+            0.335,
+            0
+          ],
+          [
+            0.335,
+            0.88
+          ],
+          [
+            0.32,
+            0.88
+          ],
+          [
+            0.32,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "split": true,
+        "min": 0.003
+      },
+      {
+        "name": "kelp",
+        "mask": "seed",
+        "at": [
+          0.5,
+          0.5
+        ]
+      },
+      {
+        "name": "dino",
+        "mask": "polygon",
+        "area": [
+          [
+            0.69,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0.66,
+            1
+          ],
+          [
+            0.66,
+            0.53
+          ],
+          [
+            0.69,
+            0.53
+          ]
+        ],
+        "split": true,
+        "min": 0.003
+      }
+    ]
+  },
+  {
+    "art": "/visual-assets/biology-atlas/biology-life-cycles.webp",
+    "inpaint": false,
+    "pieces": [
+      {
+        "name": "frond",
+        "mask": "polygon",
+        "area": [
+          [
+            0,
+            0
+          ],
+          [
+            0.71,
+            0
+          ],
+          [
+            0.71,
+            0.488
+          ],
+          [
+            0,
+            0.488
+          ]
+        ]
+      },
+      {
+        "name": "spore",
+        "mask": "polygon",
+        "area": [
+          [
+            0.72,
+            0.08
+          ],
+          [
+            0.95,
+            0.08
+          ],
+          [
+            0.95,
+            0.42
+          ],
+          [
+            0.72,
+            0.42
+          ]
+        ],
+        "split": true,
+        "min": 0.0015
+      },
+      {
+        "name": "prothallus",
+        "mask": "polygon",
+        "area": [
+          [
+            0.1,
+            0.489
+          ],
+          [
+            0.5,
+            0.489
+          ],
+          [
+            0.5,
+            1
+          ],
+          [
+            0.1,
+            1
+          ]
+        ]
+      },
+      {
+        "name": "young",
+        "mask": "polygon",
+        "area": [
+          [
+            0.55,
+            0.43
+          ],
+          [
+            0.86,
+            0.43
+          ],
+          [
+            0.86,
+            1
+          ],
+          [
+            0.55,
+            1
+          ]
+        ]
+      }
+    ]
   }
 ]
