@@ -1913,3 +1913,138 @@ export const climateBioremediationBiology = anatomyChapter('ecologia', 'Aquecime
     predict: { question: 'Por que um POP pode persistir após uma intervenção?', options: ['Resiste à degradação', 'É sempre um gás de efeito estufa'], right: 0, why: 'A persistência é uma característica desses compostos e dificulta sua remoção.' },
   },
 ], true);
+
+const nondisjunctionArt = '/visual-assets/biology-atlas/genetics-nondisjunction.webp';
+const epistasisArt = '/visual-assets/biology-atlas/genetics-epistasis.webp';
+const geneMutationArt = '/visual-assets/biology-atlas/genetics-point-frameshift.webp';
+const naturalSelectionArt = '/visual-assets/biology-atlas/evolution-darwin-selection.webp';
+const driftSpeciationArt = '/visual-assets/biology-atlas/evolution-speciation-drift.webp';
+
+export const nondisjunctionBiology = anatomyChapter('genetica', 'Mutações cromossômicas e gametogênese', 'Meiose', 'a formação de gametas', [
+  {
+    art: nondisjunctionArt, rail: 'Não disjunção', title: ['Falha na', 'separação'], number: 'n + 1 / n − 1',
+    unit: 'Número de cromossomos', label: 'Cromossomos na meiose', action: 'Comparar os gametas',
+    anchor: [.28, .32], diagram: 'A transferência esquemática de um cromossomo mostra como a segregação desigual deixa uma célula com uma unidade a mais e outra com uma a menos.',
+    text: 'Na meiose I, os cromossomos homólogos normalmente se separam. Na meiose II, separam-se as cromátides-irmãs. Uma falha em qualquer uma das divisões pode produzir gametas com um cromossomo a mais ou a menos.',
+    detail: 'Na não disjunção da meiose I, nenhum dos quatro produtos tem número normal. Se a falha ocorre em uma das células na meiose II, dois dos quatro produtos mantêm o número normal.',
+    paint: frame => drawAtlasPieces(frame, 'reset', amount => ({
+      extraChromosome: { dx: stage(amount, 0, .265), dy: stage(amount, 0, -.105) },
+    })).layout,
+    predict: { question: 'O que deixa de se separar em uma não disjunção da meiose I?', options: ['Os homólogos', 'As cromátides-irmãs'], right: 0, why: 'A separação dos homólogos ocorre na primeira divisão. As cromátides-irmãs se separam na segunda.' },
+  },
+  {
+    art: nondisjunctionArt, rail: 'Gametogênese', title: ['Quatro ou', 'um funcional'], number: '4 × 1',
+    unit: 'Espermatozoides e gameta feminino', label: 'Produtos da gametogênese', action: 'Rever a separação',
+    anchor: [.72, .65], diagram: 'A formação de quatro espermatozoides contrasta com a de um gameta feminino funcional e corpúsculos polares.',
+    text: 'Na espermatogênese, os quatro produtos meióticos podem se diferenciar em espermatozoides. Na ovogênese, a divisão desigual do citoplasma conserva a maior parte dele em uma célula e produz corpúsculos polares.',
+    detail: 'Em humanos, o ovócito secundário completa a meiose II em geral após a fecundação. A fecundação com gametas aneuploides pode gerar alterações como trissomia 21, 45,X ou 47,XXY.',
+    paint: frame => drawAtlasPieces(frame, 'reset', amount => ({
+      sperm: { dx: stage(amount, -.035, .025), dy: stage(amount, -.035, .025) },
+      ovum: { scale: stage(amount, .87, 1) },
+    })).layout,
+    predict: { question: 'Em qual processo a maior parte do citoplasma fica concentrada em uma célula?', options: ['Ovogênese', 'Espermatogênese'], right: 0, why: 'As divisões citoplasmáticas da ovogênese são desiguais.' },
+  },
+], true);
+
+export const epistasisBiology = anatomyChapter('genetica', 'Segunda Lei de Mendel e interação gênica', 'Dois loci', 'a variação da pelagem', [
+  {
+    art: epistasisArt, rail: 'Epistasia', title: ['Um locus', 'mascara outro'], number: '9 : 3 : 4',
+    unit: 'Preto · chocolate · amarelo', label: 'Pelagens dos labradores', action: 'Ver o gradiente',
+    anchor: [.51, .36], diagram: 'Labradores pretos, chocolate e amarelos aparecem lado a lado.',
+    text: 'Em labradores, variantes em um locus influenciam o tipo de eumelanina. O genótipo ee em outro locus impede seu depósito no pelo e produz pelagem amarela independentemente do primeiro locus.',
+    detail: 'No cruzamento EeBb × EeBb, com segregação independente e dominância completa, espera-se 9 pretos, 3 chocolate e 4 amarelos dentre 16 combinações.',
+    paint: frame => drawAtlasPieces(frame, 'return', amount => ({
+      darkCoat: { dx: -.035 * amount }, brownCoat: { dy: -.035 * amount }, paleCoat: { dx: .035 * amount },
+    })).layout,
+    predict: { question: 'Que pelagem aparece quando o genótipo é ee?', options: ['Amarela', 'Sempre preta'], right: 0, why: 'A condição ee mascara o efeito do outro locus sobre a eumelanina da pelagem.' },
+  },
+  {
+    art: epistasisArt, rail: 'Poligenia', title: ['Efeitos', 'se somam'], number: 'Gradiente',
+    unit: 'Herança quantitativa', label: 'Amostras de pigmentação', action: 'Rever a epistasia',
+    anchor: [.55, .79], diagram: 'Amostras de pigmento ilustram graus de intensidade.',
+    text: 'Em características poligênicas, variantes de vários genes contribuem para o fenótipo. Quando os efeitos se acumulam, muitas combinações podem produzir uma gradação de valores.',
+    detail: 'A variação contínua pode refletir tanto a contribuição de muitos loci quanto efeitos ambientais. As amostras representam um gradiente didático separado das classes de pelagem dos cães.',
+    paint: frame => drawAtlasPieces(frame, 'return', amount => ({
+      pigments: { scale: stage(amount, .91, 1.13), dy: -.03 * amount },
+    })).layout,
+    predict: { question: 'Por que um caráter poligênico pode apresentar muitos fenótipos?', options: ['Há muitas combinações de variantes contribuindo para ele', 'Cada indivíduo tem apenas um gene para o caráter'], right: 0, why: 'As contribuições de vários loci podem se somar em graus variados.' },
+  },
+], true);
+
+export const geneMutationBiology = anatomyChapter('genetica', 'Mutações gênicas', 'Sequência', 'as alterações na sequência', [
+  {
+    art: geneMutationArt, rail: 'Substituição', title: ['Uma base', 'é trocada'], number: '1 base',
+    unit: 'Sinônima · missense · nonsense', label: 'Sequência e hemácias', action: 'Ver o quadro de leitura',
+    anchor: [.43, .31], diagram: 'Contas coloridas representam uma sequência esquemática junto de duas formas de hemácia.',
+    text: 'Uma substituição pode manter o aminoácido, trocar o aminoácido ou introduzir um sinal de parada. Um exemplo de missense altera a cadeia beta da hemoglobina na anemia falciforme.',
+    detail: 'Uma substituição sinônima pode manter o aminoácido porque mais de um códon pode codificá-lo. A mutação nonsense introduz uma parada prematura.',
+    paint: frame => drawAtlasPieces(frame, 'return', amount => ({
+      strand: { scale: stage(amount, 1, 1.05) }, sickledCell: { dx: .04 * amount, dy: -.035 * amount },
+    })).layout,
+    predict: { question: 'Que alteração introduz um códon de parada prematuro?', options: ['Nonsense', 'Sinônima'], right: 0, why: 'A mutação nonsense pode encerrar a tradução antes do ponto usual.' },
+  },
+  {
+    art: geneMutationArt, rail: 'Quadro de leitura', title: ['Mudança', 'na leitura'], number: '3 em 3',
+    unit: 'Inserções e deleções', label: 'Agrupamento em códons', action: 'Rever as substituições',
+    anchor: [.51, .47], diagram: 'O deslocamento das contas sugere o reagrupamento da sequência em trincas.',
+    text: 'Quando uma inserção ou deleção em uma região codificante altera o comprimento em um valor que não é múltiplo de três, as bases passam a ser agrupadas em outros códons a partir do ponto da mudança.',
+    detail: 'Uma alteração de comprimento em múltiplos de três pode acrescentar ou remover aminoácidos e preservar a leitura das trincas posteriores.',
+    paint: frame => drawAtlasPieces(frame, 'reset', amount => ({
+      strand: { dx: stage(amount, 0, -.07) }, shiftedStrand: { dx: stage(amount, 0, .085) },
+    })).layout,
+    predict: { question: 'Qual deleção preserva o quadro de leitura a jusante?', options: ['Três bases', 'Uma base'], right: 0, why: 'A perda de três bases conserva o agrupamento das trincas posteriores.' },
+  },
+], true);
+
+export const historicalEvolutionBiology = anatomyChapter('ecologia', 'Evolução biológica: construção histórica', 'Seleção', 'as variantes de mariposas', [
+  {
+    art: naturalSelectionArt, rail: 'Variação', title: ['A população', 'já varia'], number: 'Variantes',
+    unit: 'Diferenças herdáveis', label: 'Mariposas claras e escuras', action: 'Ver a seleção',
+    anchor: [.50, .28], diagram: 'Mariposas claras e escuras são comparadas sobre amostras de casca.',
+    text: 'A seleção natural atua sobre diferenças herdáveis entre indivíduos. As variantes podem existir antes de uma mudança ambiental.',
+    detail: 'Na explicação darwiniana, a produção de descendentes difere entre variantes. Essa diferença modifica a composição da população ao longo das gerações.',
+    paint: frame => drawAtlasPieces(frame, 'return', amount => ({
+      paleMoth: { dy: -.028 * amount, scale: 1 + .06 * amount }, darkMoth: { dy: -.028 * amount, scale: 1 + .06 * amount },
+    })).layout,
+    predict: { question: 'Quando podem surgir variantes úteis em um ambiente futuro?', options: ['Antes da mudança ambiental', 'Somente quando o organismo precisa delas'], right: 0, why: 'A seleção pode atuar sobre diversidade que já existe.' },
+  },
+  {
+    art: naturalSelectionArt, rail: 'Seleção', title: ['O ambiente', 'filtra formas'], number: 'Gerações',
+    unit: 'Camuflagem e predação', label: 'Contraste com a casca', action: 'Rever as variantes',
+    anchor: [.58, .69], diagram: 'As mariposas se aproximam das cascas, onde a visibilidade de cada variante muda.',
+    text: 'A camuflagem depende do fundo. Em ambientes onde uma variante é menos visível para predadores, ela pode deixar mais descendentes e se tornar mais frequente.',
+    detail: 'As mariposas do exemplo não mudam individualmente de cor para se adaptar. Ao longo das gerações, muda a frequência de variantes na população.',
+    paint: frame => drawAtlasPieces(frame, 'reset', amount => ({
+      paleMoth: { dy: stage(amount, 0, .24), dx: stage(amount, 0, .54), scale: stage(amount, 1, .53) },
+      darkMoth: { dy: stage(amount, 0, .46), dx: stage(amount, 0, .43), scale: stage(amount, 1, .53) },
+    })).layout,
+    predict: { question: 'O que muda ao longo das gerações por seleção natural?', options: ['A frequência das variantes', 'A cor de cada indivíduo durante a vida'], right: 0, why: 'As variantes deixam números diferentes de descendentes, alterando as frequências.' },
+  },
+], true);
+
+export const evolutionaryMechanismsBiology = anatomyChapter('ecologia', 'Mecanismos da evolução biológica', 'Populações', 'os peixes e a barreira', [
+  {
+    art: driftSpeciationArt, rail: 'Deriva', title: ['O acaso', 'muda amostras'], number: 'Gargalo',
+    unit: 'Amostragem de variantes', label: 'Grupos de peixes', action: 'Ver o isolamento',
+    anchor: [.31, .29], diagram: 'Uma amostra de peixes é destacada em relação ao conjunto inicial.',
+    text: 'A deriva genética altera frequências por amostragem aleatória. Em um gargalo, poucos sobreviventes podem carregar uma amostra pouco representativa da população anterior.',
+    detail: 'No efeito fundador, uma nova população começa com poucos indivíduos. O pequeno tamanho inicial também favorece mudanças aleatórias de frequência.',
+    paint: frame => drawAtlasPieces(frame, 'reset', amount => ({
+      firstFish: { opacity: stage(amount, 1, .64), scale: stage(amount, 1, .88) },
+      secondFish: { dx: stage(amount, 0, -.09), scale: stage(amount, .89, 1) },
+    })).layout,
+    predict: { question: 'A deriva exige vantagem adaptativa na variante que aumenta de frequência?', options: ['Não, a mudança pode ser aleatória', 'Sim, toda mudança de frequência é seleção'], right: 0, why: 'A deriva pode alterar frequências por acaso, sobretudo em populações pequenas.' },
+  },
+  {
+    art: driftSpeciationArt, rail: 'Especiação', title: ['A barreira', 'isola grupos'], number: 'Fluxo menor',
+    unit: 'Isolamento geográfico', label: 'Trechos de água separados', action: 'Rever a deriva',
+    anchor: [.55, .66], diagram: 'Os grupos de peixes se afastam em direção a ambientes separados.',
+    text: 'Uma barreira geográfica pode reduzir ou interromper o fluxo gênico. Com o tempo, mutação, deriva e seleção podem levar as populações a divergir.',
+    detail: 'O afastamento geográfico pode iniciar a especiação alopátrica. O isolamento reprodutivo é o que impede a retomada efetiva do cruzamento quando há reencontro.',
+    paint: frame => drawAtlasPieces(frame, 'reset', amount => ({
+      firstFish: { dx: stage(amount, 0, -.065), dy: stage(amount, 0, .09) },
+      secondFish: { dx: stage(amount, 0, .065), dy: stage(amount, 0, .09) },
+    })).layout,
+    predict: { question: 'O que tende a diminuir após uma barreira separar populações?', options: ['O fluxo gênico', 'A ocorrência de qualquer mutação'], right: 0, why: 'A barreira reduz encontros e cruzamentos entre populações.' },
+  },
+], true);

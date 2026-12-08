@@ -2736,5 +2736,353 @@
         ]
       }
     ]
+  },
+  {
+    "art": "/visual-assets/biology-atlas/genetics-nondisjunction.webp",
+    "inpaint": true,
+    "pieces": [
+      {
+        "name": "extraChromosome",
+        "mask": "hue",
+        "area": [
+          [
+            0.142,
+            0.368
+          ],
+          [
+            0.198,
+            0.368
+          ],
+          [
+            0.198,
+            0.593
+          ],
+          [
+            0.142,
+            0.593
+          ]
+        ],
+        "hue": [
+          173,
+          21
+        ],
+        "sat": 0.43,
+        "val": 0.2,
+        "close": 2,
+        "inpaint": true
+      },
+      {
+        "name": "sperm",
+        "inpaint": false,
+        "mask": "polygon",
+        "area": [
+          [
+            0.771,
+            0.14
+          ],
+          [
+            1,
+            0.14
+          ],
+          [
+            1,
+            0.88
+          ],
+          [
+            0.771,
+            0.88
+          ]
+        ]
+      },
+      {
+        "name": "ovum",
+        "inpaint": false,
+        "mask": "polygon",
+        "area": [
+          [
+            0.451,
+            0
+          ],
+          [
+            0.772,
+            0
+          ],
+          [
+            0.772,
+            1
+          ],
+          [
+            0.451,
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "art": "/visual-assets/biology-atlas/genetics-epistasis.webp",
+    "inpaint": false,
+    "pieces": [
+      {
+        "name": "darkCoat",
+        "mask": "polygon",
+        "area": [
+          [
+            0,
+            0
+          ],
+          [
+            0.335,
+            0
+          ],
+          [
+            0.335,
+            0.75
+          ],
+          [
+            0,
+            0.75
+          ]
+        ]
+      },
+      {
+        "name": "brownCoat",
+        "mask": "polygon",
+        "area": [
+          [
+            0.337,
+            0
+          ],
+          [
+            0.665,
+            0
+          ],
+          [
+            0.665,
+            0.75
+          ],
+          [
+            0.337,
+            0.75
+          ]
+        ]
+      },
+      {
+        "name": "paleCoat",
+        "mask": "polygon",
+        "area": [
+          [
+            0.667,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0.75
+          ],
+          [
+            0.667,
+            0.75
+          ]
+        ]
+      },
+      {
+        "name": "pigments",
+        "mask": "polygon",
+        "area": [
+          [
+            0,
+            0.77
+          ],
+          [
+            1,
+            0.77
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "art": "/visual-assets/biology-atlas/genetics-point-frameshift.webp",
+    "inpaint": false,
+    "pieces": [
+      {
+        "name": "strand",
+        "mask": "polygon",
+        "area": [
+          [
+            0,
+            0
+          ],
+          [
+            0.5,
+            0
+          ],
+          [
+            0.5,
+            0.26
+          ],
+          [
+            0,
+            0.26
+          ]
+        ]
+      },
+      {
+        "name": "shiftedStrand",
+        "mask": "polygon",
+        "area": [
+          [
+            0,
+            0.28
+          ],
+          [
+            0.5,
+            0.28
+          ],
+          [
+            0.5,
+            0.47
+          ],
+          [
+            0,
+            0.47
+          ]
+        ]
+      },
+      {
+        "name": "sickledCell",
+        "mask": "polygon",
+        "area": [
+          [
+            0.78,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0.78,
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "art": "/visual-assets/biology-atlas/evolution-darwin-selection.webp",
+    "inpaint": false,
+    "pieces": [
+      {
+        "name": "paleMoth",
+        "mask": "polygon",
+        "area": [
+          [
+            0,
+            0
+          ],
+          [
+            0.309,
+            0
+          ],
+          [
+            0.309,
+            0.338
+          ],
+          [
+            0,
+            0.338
+          ]
+        ]
+      },
+      {
+        "name": "darkMoth",
+        "mask": "polygon",
+        "area": [
+          [
+            0.31,
+            0
+          ],
+          [
+            0.624,
+            0
+          ],
+          [
+            0.624,
+            0.338
+          ],
+          [
+            0.31,
+            0.338
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "art": "/visual-assets/biology-atlas/evolution-speciation-drift.webp",
+    "inpaint": false,
+    "pieces": [
+      {
+        "name": "firstFish",
+        "mask": "polygon",
+        "area": [
+          [
+            0,
+            0
+          ],
+          [
+            0.3,
+            0
+          ],
+          [
+            0.3,
+            0.395
+          ],
+          [
+            0,
+            0.395
+          ]
+        ]
+      },
+      {
+        "name": "secondFish",
+        "mask": "polygon",
+        "area": [
+          [
+            0.65,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0.4
+          ],
+          [
+            0.65,
+            0.4
+          ]
+        ]
+      }
+    ]
   }
 ]

@@ -3,6 +3,11 @@ import { describe, expect, it } from 'vitest';
 import { AnatomyImmersion } from './AnatomyImmersion';
 import {
   aboBloodGroupsBiology,
+  nondisjunctionBiology,
+  epistasisBiology,
+  geneMutationBiology,
+  historicalEvolutionBiology,
+  evolutionaryMechanismsBiology,
   airPollutionBiology,
   climateBioremediationBiology,
   ecologyLevelsBiology,
@@ -324,6 +329,23 @@ describe('atlas de Ecologia do lote 8', () => {
     ['bio-ecologia-invasoras-controle-biologico', invasiveControlBiology, 'Mancha de cactos', 'Ver o controle', 'Colônia de cochonilhas'],
     ['bio-ecologia-poluicao-ar', airPollutionBiology, 'Poluentes no vale', 'Ver a chuva ácida', 'Precipitação sobre a mata'],
     ['bio-ecologia-aquecimento-global-pops-biorremediacao', climateBioremediationBiology, 'Camada atmosférica', 'Ver a biorremediação', 'Micro-organismos e solo'],
+  ] as const)('registra e abre as duas etapas de %s', (id, chapter, first, action, second) => {
+    expect(immersiveSceneFor(id)).not.toBeNull();
+    render(<AnatomyImmersion chapter={chapter} />);
+    expect(screen.getByRole('button', { name: new RegExp(`Inspecionar ${first}`, 'i') })).toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: action }));
+    expect(screen.getByRole('button', { name: new RegExp(`Inspecionar ${second}`, 'i') })).toBeInTheDocument();
+  });
+});
+
+
+describe('atlas de Genética e Evolução do lote 9', () => {
+  it.each([
+    ['summary-biologia-mutacoes-cromossomicas-e-gametogenese', nondisjunctionBiology, 'Cromossomos na meiose', 'Comparar os gametas', 'Produtos da gametogênese'],
+    ['summary-biologia-segunda-lei-de-mendel-e-interacao-genica', epistasisBiology, 'Pelagens dos labradores', 'Ver o gradiente', 'Amostras de pigmentação'],
+    ['summary-biologia-mutacoes-genicas', geneMutationBiology, 'Sequência e hemácias', 'Ver o quadro de leitura', 'Agrupamento em códons'],
+    ['summary-biologia-evolucao-biologica-construcao-historica', historicalEvolutionBiology, 'Mariposas claras e escuras', 'Ver a seleção', 'Contraste com a casca'],
+    ['summary-biologia-mecanismos-da-evolucao-biologica', evolutionaryMechanismsBiology, 'Grupos de peixes', 'Ver o isolamento', 'Trechos de água separados'],
   ] as const)('registra e abre as duas etapas de %s', (id, chapter, first, action, second) => {
     expect(immersiveSceneFor(id)).not.toBeNull();
     render(<AnatomyImmersion chapter={chapter} />);

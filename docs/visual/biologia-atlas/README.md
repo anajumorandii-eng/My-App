@@ -104,3 +104,13 @@ script, e os movimentos na função que pinta a cena.
 | Espécies invasoras e controle biológico | `ecology-invasive-control.webp` | A mancha de cactos cresce. Na etapa seguinte, o detalhe das cochonilhas aproxima-se da mancha, que recua enquanto o campo ganha destaque. | [834 px](lote8-invasoras-controle-biologico-noite-834.jpg) · [390 px](lote8-invasoras-controle-biologico-noite-390.jpg) |
 | Poluição do ar | `ecology-air-pollution.webp` | A camada de poluentes adensa-se no vale. Na deposição ácida, a pluma se dispersa e as gotas descem até a vegetação. | [834 px](lote8-poluicao-ar-noite-834.jpg) · [390 px](lote8-poluicao-ar-noite-390.jpg) |
 | Aquecimento global, POPs e biorremediação | `ecology-climate-bioremediation.webp` | As trajetórias acompanham a radiação infravermelha. Na etapa do solo, os micro-organismos ampliados aproximam-se da mancha de óleo. | [834 px](lote8-aquecimento-global-pops-biorremediacao-noite-834.jpg) · [390 px](lote8-aquecimento-global-pops-biorremediacao-noite-390.jpg) |
+
+## Lote 9
+
+| Capítulo | Prancha | Movimento | Capturas |
+| --- | --- | --- | --- |
+| Mutações cromossômicas e gametogênese | `genetics-nondisjunction.webp` | Um cromossomo muda de polo para explicitar a segregação desigual. Os produtos da gametogênese se aproximam para comparação. | [834 px](lote9-nao-disjuncao-noite-834.jpg) · [390 px](lote9-nao-disjuncao-noite-390.jpg) |
+| Segunda Lei de Mendel e interação gênica | `genetics-epistasis.webp` | As pelagens se afastam para comparar as classes, e a faixa de pigmentação ganha destaque na poligenia. | [834 px](lote9-epistasia-noite-834.jpg) · [390 px](lote9-epistasia-noite-390.jpg) |
+| Mutações gênicas | `genetics-point-frameshift.webp` | Os recortes comparam as hemácias e mostram o deslocamento de sequências usadas para exemplificar o quadro de leitura. | [834 px](lote9-mutacoes-genicas-noite-834.jpg) · [390 px](lote9-mutacoes-genicas-noite-390.jpg) |
+| Evolução biológica: construção histórica | `evolution-darwin-selection.webp` | Mariposas claras e escuras pousam em cascas diferentes para comparar camuflagem. | [834 px](lote9-selecao-natural-noite-834.jpg) · [390 px](lote9-selecao-natural-noite-390.jpg) |
+| Mecanismos da evolução biológica | `evolution-speciation-drift.webp` | Grupos de peixes são destacados como amostras e se afastam em direção a áreas separadas. | [834 px](lote9-deriva-especiacao-noite-834.jpg) · [390 px](lote9-deriva-especiacao-noite-390.jpg) |
