@@ -94,3 +94,13 @@ Para recortar uma prancha nova: entrada em `scripts/pecas-atlas.json`, o
 script, e os movimentos na função que pinta a cena.
 
 ![Quatro momentos de cada uma das oito pranchas](pecas-moveis-quadros.jpg)
+
+## Lote 8 — Ecologia
+
+| Capítulo | Prancha em relevo | Movimento  Capturas |
+| --- | --- | ---  --- |
+| Introdução à Ecologia | `ecology-levels-web.webp` | Os gafanhotos se agrupam para mostrar uma população. Na etapa trófica, um gafanhoto aproxima-se da gramínea, a rã aproxima-se do gafanhoto e a serapilheira ganha destaque. | [834 px](lote8-introducao-noite-834.jpg) · [390 px](lote8-introducao-noite-390.jpg) |
+| Dinâmica de populações | `ecology-population-k.webp` | A população de lebres ganha destaque durante o crescimento. Na etapa de predação, a raposa aproxima-se e o grupo se afasta. | [834 px](lote8-dinamica-populacoes-noite-834.jpg) · [390 px](lote8-dinamica-populacoes-noite-390.jpg) |
+| Espécies invasoras e controle biológico | `ecology-invasive-control.webp` | A mancha de cactos cresce. Na etapa seguinte, o detalhe das cochonilhas aproxima-se da mancha, que recua enquanto o campo ganha destaque. | [834 px](lote8-invasoras-controle-biologico-noite-834.jpg) · [390 px](lote8-invasoras-controle-biologico-noite-390.jpg) |
+| Poluição do ar | `ecology-air-pollution.webp` | A camada de poluentes adensa-se no vale. Na deposição ácida, a pluma se dispersa e as gotas descem até a vegetação. | [834 px](lote8-poluicao-ar-noite-834.jpg) · [390 px](lote8-poluicao-ar-noite-390.jpg) |
+| Aquecimento global, POPs e biorremediação | `ecology-climate-bioremediation.webp` | As trajetórias acompanham a radiação infravermelha. Na etapa do solo, os micro-organismos ampliados aproximam-se da mancha de óleo. | [834 px](lote8-aquecimento-global-pops-biorremediacao-noite-834.jpg) · [390 px](lote8-aquecimento-global-pops-biorremediacao-noite-390.jpg) |
