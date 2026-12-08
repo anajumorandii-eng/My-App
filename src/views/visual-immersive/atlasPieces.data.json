@@ -1,4 +1,12 @@
 {
+  "/visual-assets/anatomy-atlas/alveolus.webp": {
+    "plate": "/visual-assets/anatomy-atlas/pieces/alveolus/plate.webp",
+    "pieces": {
+      "cell1": [0.15391, 0.77113, 0.1244, 0.11722],
+      "cell2": [0.39553, 0.86364, 0.14912, 0.10207],
+      "cell3": [0.67624, 0.78788, 0.14753, 0.11404]
+    }
+  },
   "/visual-assets/biology-atlas/abo-agglutination.webp": {
     "plate": "/visual-assets/biology-atlas/pieces/abo-agglutination/plate.webp",
     "pieces": {

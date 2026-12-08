@@ -4,9 +4,22 @@ import { describe, expect, it } from 'vitest';
 import { ATLAS_CUTS, movePiecePoint, pieceLayers, pieceUrl, reliefPiece, unmovePiecePoint } from './atlasPieces';
 import { composeDepth } from './atlasRelief';
 import * as biology from './biologyAtlasChapters';
-import type { AnatomyChapter } from './AnatomyImmersion';
+import * as coordinated from './coordinatedAnatomy';
+import * as respiratory from './respiratoryAnatomy';
+import * as visceral from './visceralAnatomy';
+import type { AnatomyChapter, AnatomyPhase } from './AnatomyImmersion';
 
 const publicDir = join(__dirname, '..', '..', '..', 'public');
+
+/**
+ * Etapas de todas as cenas de relevo, com a ilustração no endereço completo:
+ * as de anatomia usam só o nome (`alveolus`), como `artUrl` em `AnatomyImmersion`.
+ */
+const scenePhases: AnatomyPhase[] = [biology, coordinated, respiratory, visceral]
+  .flatMap(module => Object.values(module))
+  .filter((value): value is AnatomyChapter => typeof value === 'object' && value !== null && 'phases' in value)
+  .flatMap(chapter => chapter.phases)
+  .map(phase => ({ ...phase, art: phase.art.startsWith('/') ? phase.art : `/visual-assets/anatomy-atlas/${phase.art}.webp` }));
 
 describe('peças móveis das ilustrações', () => {
   it('cada recorte listado existe e cabe na ilustração', () => {
@@ -25,26 +38,17 @@ describe('peças móveis das ilustrações', () => {
     }
   });
 
-  it('toda ilustração recortada está numa cena, e a cena move as peças', () => {
-    const phases = Object.values(biology)
-      .filter((value): value is AnatomyChapter => typeof value === 'object' && value !== null && 'phases' in value)
-      .flatMap(chapter => chapter.phases);
-    for (const art of Object.keys(ATLAS_CUTS)) {
-      const phase = phases.find(item => item.art === art);
-      expect(phase, art).toBeDefined();
-      // Uma cena que ainda desenha a ilustração inteira baixaria os recortes à toa.
-      expect(phase!.paint.toString(), art).toContain('drawAtlasPieces');
-    }
+  it('toda ilustração recortada está numa cena', () => {
+    // Que a cena de fato desenha as peças, e não a ilustração inteira, é o
+    // teste seguinte que confere: ele exige cada peça pintada.
+    for (const art of Object.keys(ATLAS_CUTS)) expect(scenePhases.some(item => item.art === art), art).toBe(true);
   });
 
   it('parada, a cena mostra todas as peças da ilustração', () => {
     // Em movimento reduzido a etapa fica num único instante. Se nele uma peça
     // estiver apagada (a presa já comida na cadeia trófica), ela some da cena
     // de vez: o fundo recortado não a tem mais.
-    const phases = Object.values(biology)
-      .filter((value): value is AnatomyChapter => typeof value === 'object' && value !== null && 'phases' in value)
-      .flatMap(chapter => chapter.phases)
-      .filter(phase => ATLAS_CUTS[phase.art]);
+    const phases = scenePhases.filter(phase => ATLAS_CUTS[phase.art]);
     const image = (name: string) => ({ name, complete: true, naturalWidth: 100, naturalHeight: 100 }) as unknown as HTMLImageElement;
     for (const phase of phases) {
       const cut = ATLAS_CUTS[phase.art];

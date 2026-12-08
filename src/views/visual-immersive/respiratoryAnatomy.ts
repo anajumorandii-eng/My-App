@@ -1,6 +1,7 @@
 import { BIOLOGY_INSTRUMENTS, oxygenGradient } from '../../lib/biologyInstrumentLab';
 import { anatomyChapter } from './anatomyChapters';
 import { atlasFlow, paintAtlasRows, type AtlasCurve, type AtlasPoint } from './atlasArtwork';
+import { drawAtlasPieces, stage } from './atlasPieces';
 import { easeBetween } from './cardiacCycle';
 import type { AnatomyFrame } from './AnatomyImmersion';
 
@@ -13,7 +14,6 @@ const oxygen: readonly AtlasCurve[] = [
   [[.62, .51], [.61, .62], [.62, .76], [.60, .87]],
 ];
 const carbon: AtlasCurve = [[.75, .83], [.75, .75], [.71, .63], [.68, .54]];
-const blood: AtlasCurve = [[.085, .71], [.29, 1.15], [.68, .94], [.94, .711]];
 const control = BIOLOGY_INSTRUMENTS.respiration.control;
 const alveolarRegion: AtlasPoint = [.27, .64];
 const ink = (dark: boolean) => dark ? '#97e7ff' : '#155b79';
@@ -45,16 +45,29 @@ function pump(frame: AnatomyFrame, oneWay?: 'out') {
   }
 }
 
-function exchange({ ctx, image, progress, still, dark, value }: AnatomyFrame, compare = false) {
-  ctx.drawImage(image, 0, 0, 1, 1);
+/** Trecho que cada hemácia desliza no capilar, no sentido do fluxo (do lado venoso, azul, ao arterial). */
+const capillaryGlide = {
+  cell1: [.034, .03],
+  cell2: [.044, -.011],
+  cell3: [.039, -.023],
+} as const;
+
+function exchange(frame: AnatomyFrame, compare = false) {
+  const { ctx, progress, still, dark, value } = frame;
+  // As hemácias andam no capilar: cada uma desliza um trecho no sentido do
+  // fluxo e o ciclo dissolve para o começo. O trecho é curto de propósito: o
+  // vaso é curvo e listrado, e o lugar de onde a hemácia sai só tem cor
+  // chapada, que a própria hemácia cobre quase todo o tempo. Os marcadores que
+  // corriam pelo vaso saíram, porque passavam por cima das hemácias.
+  const { layout } = drawAtlasPieces(frame, 'reset', amount => Object.fromEntries(
+    Object.entries(capillaryGlide).map(([name, [dx, dy]]) => [name, { dx: stage(amount, 0, dx), dy: stage(amount, 0, dy), solid: true }]),
+  ));
   const gradient = compare ? oxygenGradient(value) : 60;
   if (gradient > 0) {
     for (const path of oxygen) atlasFlow(ctx, path, progress, ink(dark), Math.max(1, Math.ceil(gradient / 22)), still);
   }
-  if (!compare) {
-    atlasFlow(ctx, carbon, progress, dark ? '#ffb599' : '#942c2e', 3, still);
-    atlasFlow(ctx, blood, progress, dark ? '#ffe1cc' : '#fff2bf', 5, still);
-  }
+  if (!compare) atlasFlow(ctx, carbon, progress, dark ? '#ffb599' : '#942c2e', 3, still);
+  return layout;
 }
 
 export const respiratoryAnatomy = anatomyChapter('respiratorio', 'Fisiologia da Respiração', 'Sistema respiratório', 'pulmões', [

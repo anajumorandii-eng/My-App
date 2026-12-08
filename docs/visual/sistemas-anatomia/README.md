@@ -18,6 +18,22 @@ Onze capítulos de Fisiologia Animal e Humana abrem sua cena anatômica pelo ID 
 
 A respiração preserva a faixa de 40 a 105 mmHg do instrumento anterior. O gradiente exibido segue a função compartilhada com o Esquema. Quando a PO₂ alveolar chega a 40 mmHg, ela se iguala à do sangue que chega e os marcadores de transferência líquida de O₂ param.
 
+## Peças móveis
+
+Os pulmões e o cotovelo já movem a própria pintura (a caixa torácica se expande,
+o antebraço dobra). No alvéolo, as três hemácias do capilar foram recortadas
+como peças, no método de `public/visual-assets/RELEVO.md`: cada uma desliza um
+trecho no sentido do fluxo, do lado venoso (azul) ao arterial (vermelho), e o
+ciclo dissolve para o começo. O trecho é curto porque atrás delas só há cor
+chapada, e o vaso é curvo e listrado; a média de cópias deslocadas do próprio
+vaso foi testada e puxava pedaços da parede e das outras hemácias. Os
+marcadores que corriam pelo vaso saíram, porque passavam por cima delas.
+
+Ficaram sem peça, por ora: a cadeia de ossículos (no tamanho da cena, um giro
+visível já enfiava o estribo na parede da janela oval) e os órgãos inteiriços
+(rim, néfron, encéfalo, pâncreas, linfonodo, útero, medula, neurônio, olho),
+em que nada se separa na própria pintura.
+
 ## Referências
 
 A anatomia macroscópica e a inspeção seguem a consulta ao [SampleSize1/Anatomy-Atlas na revisão 6d0db00](https://github.com/SampleSize1/Anatomy-Atlas/tree/6d0db00899de2b4d75684f6d2f85e775190184d9) e à referência do [olho no Anatomy Atelier](https://github.com/thebuggeddev/anatomy/tree/8c0e6f3/public/models). As ilustrações do palco são autorais. A vilosidade é um desenho em Canvas com o trato digestório em segundo plano. As ampliações representam as relações discutidas no currículo em escala didática.
