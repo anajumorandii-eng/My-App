@@ -40,6 +40,8 @@ export interface PieceMove {
   opacity?: number;
   /** Centro do giro e da escala; por padrão, o centro da peça. */
   pivot?: AtlasPoint;
+  /** O relevo da peça tapa o de baixo em vez de se somar (ver `ReliefPiece.solid`). */
+  solid?: boolean;
 }
 
 export type PieceMoves = Readonly<Record<string, PieceMove | undefined>>;
@@ -178,6 +180,7 @@ export function reliefPiece(box: PieceBox, move: PieceMove | undefined, ratio: n
     box: covered, mask,
     inverse: [ua - c, ub - c, c, ud - f, ue - f, f],
     bounds: [Math.min(...xs), Math.min(...ys), Math.max(...xs), Math.max(...ys)],
+    solid: move?.solid,
   };
 }
 
@@ -316,7 +319,7 @@ export function drawAtlasPieces(
     const mask = maskOf(part);
     if (!mask) return { follow };
     const move = exact && {
-      dx: snap(exact.dx), dy: snap(exact.dy), rotate: snap(exact.rotate), scale: exact.scale === undefined ? 1 : snap(exact.scale), pivot: exact.pivot,
+      dx: snap(exact.dx), dy: snap(exact.dy), rotate: snap(exact.rotate), scale: exact.scale === undefined ? 1 : snap(exact.scale), pivot: exact.pivot, solid: exact.solid,
     };
     relief.push(reliefPiece(box, move, ratio, mask));
     key.push(`${name}:${move ? [move.dx, move.dy, move.rotate, move.scale].join(',') : ''}`);
