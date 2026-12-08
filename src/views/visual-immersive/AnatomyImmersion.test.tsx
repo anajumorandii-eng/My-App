@@ -51,6 +51,10 @@ describe('visuais de anatomia humana', () => {
     expect(expiration).not.toHaveAttribute('aria-current');
     expect(steps.getByRole('button', { name: /Alvéolo/ })).toHaveAttribute('aria-current', 'step');
     expect(screen.getByRole('button', { name: 'Aproximar alvéolo' })).toBeInTheDocument();
+    // O relevo gira pouco, então o ↻ de 60° saiu; o giro por teclado ficou nos dois passos curtos.
+    expect(screen.queryByRole('button', { name: /^Girar alvéolo$/ })).not.toBeInTheDocument();
+    expect(screen.getByRole('button', { name: 'Girar alvéolo para a esquerda' })).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: 'Girar alvéolo para a direita' })).toBeInTheDocument();
   });
 
   it('mantém a leitura do gradiente ao alternar entre o tórax e o alvéolo', () => {

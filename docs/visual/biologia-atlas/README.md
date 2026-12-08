@@ -26,3 +26,39 @@ Capítulos de Biologia em **pranchas autorais em corte com fundo transparente** 
 | Vírus | `virus-retrovirus.webp`: retrovírus envelopado (HIV) em corte 3D destacando adsorção pelas espículas `gp120` (`Acelular`) e síntese `RNA → DNA` pela transcriptase reversa no capsídeo cônico interno. | [Adsorção e espículas gp120 (834 px · noite)](virus-adsorcao-noite-834.jpg), [Transcriptase reversa (390 px · noite)](virus-retrovirus-noite-390.jpg) |
 
 Todas as etapas foram verificadas em Chromium nas rotas reais (`/visual?summary=...`) em 834 px (claro e escuro) e 390 px (escuro), com `overflowX === 0`, sem colisão entre título e leitura e sem salto de rolagem na alternância de tema.
+
+## Separação e junção nas próprias ilustrações
+
+As dez pranchas em que o fenômeno é uma separação ou uma junção agora movem as
+peças da pintura, como as fitas na PCR, em vez de só passar brilhos e setas por
+cima de um desenho parado:
+
+| Prancha | Movimento | Ciclo |
+| --- | --- | --- |
+| `mitosis.webp` | Cromátides irmãs encostadas na placa equatorial são levadas para polos opostos. | Segura e dissolve |
+| `dna-replication.webp` | A forquilha abre: os dois ramos giram em torno do ponto de abertura. | Segura e dissolve |
+| `mendel-cross.webp` | As duas plantas se inclinam uma para a outra e só depois a vagem da F1 aparece. | Vaivém |
+| `abo-agglutination.webp` | Os anticorpos puxam as hemácias de fora contra a do centro. | Segura e dissolve |
+| `mendel2-assortment.webp` | Os homólogos de cada par vão para polos opostos; a cada volta o par menor troca de lado (`1 : 1 : 1 : 1`). | Segura e dissolve |
+| `sex-linked-xy.webp` | O Y vem parear com o X pelas pontas claras e volta. | Vaivém |
+| `sex-linked-inheritance.webp` | Os espermatozoides nadam em direção ao ovócito e os quatro filhos surgem um a um. | Segura e dissolve |
+| `linkage-coupled.webp` | Os homólogos se separam inteiros, cada um levando as duas faixas ligadas. | Segura e dissolve |
+| `biomagnification-chain.webp` | Os peixes pequenos sobem e entram no predador, e ele na ave: a presa leva o poluente junto. | Segura e dissolve |
+| `water-cycle-forest.webp` | A nuvem se forma sobre o mar, o vento a leva à floresta e só então chove. | Segura e dissolve |
+
+"Segura e dissolve" é para o que não volta atrás na biologia: desfazer a anáfase
+ensinaria o processo ao contrário. O vaivém fica para o que é de fato ida e
+volta, ou onde as peças já se tocam no desenho e a dissolução sobreporia duas
+cópias. Os brilhos e anéis de destaque acompanham a peça que destacam. Em
+movimento reduzido, cada etapa mostra o estado que o texto descreve.
+
+Os recortes saem de `scripts/recortar-pecas-atlas.py`; o método está em
+`public/visual-assets/RELEVO.md`. Ficaram parados, por ora, os cortes em que
+separar a peça exigiria pintar o que está atrás dela (meiose com quiasmas
+cruzados, transcrição, nódulo, o tecido adiposo dentro do peixe) e os blocos
+inteiriços (rocha pioneira, floresta clímax, encosta urbana), em que nenhuma
+parte se separa no fenômeno: mover um pedaço ali seria enfeite, não conteúdo.
+Para recortar uma prancha nova: entrada em `scripts/pecas-atlas.json`, o
+script, e os movimentos na função que pinta a cena.
+
+![Quatro momentos de cada uma das oito pranchas](pecas-moveis-quadros.jpg)

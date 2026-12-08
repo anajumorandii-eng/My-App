@@ -21,3 +21,22 @@ desloca a pintura por esse mapa e a gira em 3D. O desenho não muda.
 Ao acrescentar uma ilustração a uma cena de atlas, gere o mapa dela. Sem o
 mapa, a cena mostra a ilustração como lâmina em perspectiva. Isso funciona, mas
 fica plano.
+
+## Peças móveis
+
+Algumas ilustrações têm peças que se movem sobre o fundo: cromátides,
+hemácias, flores, ramos da forquilha do DNA. Cada uma fica em
+`<pasta>/pieces/<ilustração>/`, gerada por `scripts/recortar-pecas-atlas.py` a
+partir de `scripts/pecas-atlas.json`:
+
+- `plate.webp`: a ilustração sem as peças. O buraco é preenchido quando havia
+  pintura atrás, como o citoplasma em volta dos cromossomos.
+- `<peça>.webp`: o recorte de cada peça.
+- `plate-depth.webp`: o relevo do fundo sem as peças. A cena monta o relevo de
+  cada quadro com este fundo mais o relevo original de cada peça, levado até
+  onde ela está e com a borda esfumada. Com o mapa fixo, a luz desenhava o
+  contorno da peça no lugar de onde ela saiu, e o degrau na borda esticava a
+  pintura em riscos.
+
+Ao recortar uma ilustração nova, gere o mapa de profundidade dela antes, porque
+o `plate-depth.webp` sai dele.
