@@ -56,6 +56,13 @@
       "blue": [0.56167, 0.00659, 0.18583, 0.98681]
     }
   },
+  "/visual-assets/biology-atlas/meiosis.webp": {
+    "plate": "/visual-assets/biology-atlas/pieces/meiosis/plate.webp",
+    "pieces": {
+      "paternal": [0.4425, 0.07364, 0.2, 0.80717],
+      "maternal": [0.36333, 0.07364, 0.20333, 0.8062]
+    }
+  },
   "/visual-assets/biology-atlas/mendel-cross.webp": {
     "plate": null,
     "pieces": {
@@ -80,6 +87,47 @@
       "right": [0.5125, 0.10279, 0.1775, 0.7868]
     }
   },
+  "/visual-assets/biology-atlas/nitrogen-nodule.webp": {
+    "plate": "/visual-assets/biology-atlas/nitrogen-nodule.webp",
+    "pieces": {
+      "nitroso0": [0.71167, 0.93582, 0.02583, 0.01656],
+      "nitroso1": [0.8275, 0.84576, 0.02333, 0.02588],
+      "nitroso2": [0.855, 0.77226, 0.03, 0.03313],
+      "nitroso3": [0.88417, 0.73913, 0.025, 0.03002],
+      "nitroso4": [0.89833, 0.79814, 0.02583, 0.03416],
+      "nitroso5": [0.90667, 0.60455, 0.02167, 0.02899],
+      "nitroso6": [0.91417, 0.38716, 0.01833, 0.02899],
+      "nitroso7": [0.91667, 0.56004, 0.01583, 0.02484],
+      "nitroso8": [0.92, 0.47412, 0.02, 0.02692],
+      "nitroso9": [0.92167, 0.61698, 0.0175, 0.03727],
+      "nitroso10": [0.925, 0.53209, 0.01583, 0.03106],
+      "nitroso11": [0.93167, 0.73706, 0.01833, 0.02381],
+      "nitroso12": [0.94083, 0.61801, 0.01417, 0.03209],
+      "nitroso13": [0.9425, 0.50828, 0.01917, 0.03416],
+      "nitroso14": [0.945, 0.59006, 0.01667, 0.02277],
+      "nitroso15": [0.95, 0.67909, 0.015, 0.02692],
+      "nitroso16": [0.96167, 0.64079, 0.01417, 0.02795],
+      "nitrato0": [0.69167, 0.91718, 0.01917, 0.03313],
+      "nitrato1": [0.72167, 0.90166, 0.02917, 0.0207],
+      "nitrato2": [0.76583, 0.91304, 0.0225, 0.03106],
+      "nitrato3": [0.77417, 0.8913, 0.02833, 0.03002],
+      "nitrato4": [0.80333, 0.84576, 0.03083, 0.02692],
+      "nitrato5": [0.81417, 0.87888, 0.02167, 0.03727],
+      "nitrato6": [0.8225, 0.81263, 0.0175, 0.02484],
+      "nitrato7": [0.89833, 0.63043, 0.0225, 0.02899],
+      "nitrato8": [0.90583, 0.57557, 0.0175, 0.03313],
+      "nitrato9": [0.90333, 0.54141, 0.02583, 0.0207],
+      "nitrato10": [0.92833, 0.44099, 0.01667, 0.0352],
+      "nitrato11": [0.92833, 0.57557, 0.02333, 0.03727],
+      "nitrato12": [0.93167, 0.65217, 0.02417, 0.02588],
+      "nitrato13": [0.935, 0.54658, 0.0225, 0.03106],
+      "nitrato14": [0.95083, 0.48965, 0.01667, 0.04141],
+      "nitrato15": [0.94833, 0.46273, 0.02667, 0.02692],
+      "nitrato16": [0.95, 0.61594, 0.025, 0.02588],
+      "nitrato17": [0.95833, 0.58385, 0.0225, 0.03416],
+      "nitrato18": [0.96167, 0.54348, 0.02333, 0.02899]
+    }
+  },
   "/visual-assets/biology-atlas/protozoa-chagas.webp": {
     "plate": "/visual-assets/biology-atlas/pieces/protozoa-chagas/plate.webp",
     "pieces": {
@@ -95,6 +143,12 @@
       "merozoite3": [0.94583, 0.61093, 0.04, 0.04571],
       "merozoite4": [0.9, 0.66667, 0.05083, 0.0379],
       "merozoite5": [0.94833, 0.68673, 0.04667, 0.04013]
+    }
+  },
+  "/visual-assets/biology-atlas/rna-transcription.webp": {
+    "plate": "/visual-assets/biology-atlas/pieces/rna-transcription/plate.webp",
+    "pieces": {
+      "tail": [0.1025, 0.53069, 0.2575, 0.46209]
     }
   },
   "/visual-assets/biology-atlas/sex-linked-inheritance.webp": {
