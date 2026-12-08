@@ -129,3 +129,17 @@ profundidade saíram de `scripts/gerar-relevo-atlas.py`.
 | Moluscos | `zoology-mollusca-cutaway.webp` | O caramujo desliza sobre o pé e o mexilhão se aproxima. Na etapa dos cefalópodes, a lula avança com o manto à frente enquanto o jato sai pelo sifão. | [834 px](lote10-moluscos-noite-834.jpg) · [390 px](lote10-moluscos-noite-390.jpg) |
 | Anelídeos | `zoology-annelida-cutaway.webp` | Os seis metâmeros do corte longitudinal se separam nos septos e voltam a se juntar. Na etapa do celoma, a minhoca avança e o corte transversal se aproxima. | [834 px](lote10-anelideos-noite-834.jpg) · [390 px](lote10-anelideos-noite-390.jpg) |
 | Artrópodes: insetos, crustáceos e miriápodes | `zoology-arthropods-insect.webp` | Gafanhoto, lagostim e lacraia se destacam um de cada vez. Na metamorfose, a lagarta entra na pupa e a borboleta abre por último. | [834 px](lote10-artropodes-noite-834.jpg) · [390 px](lote10-artropodes-noite-390.jpg) |
+
+## Lote 11
+
+| Capítulo | Prancha | Movimento | Capturas |
+| --- | --- | --- | --- |
+| Artrópodes: aracnídeos | `zoology-arachnid-cutaway.webp` | A aranha se destaca e os detalhes recuam. Na etapa da filotraqueia, o ar entra pela abertura e passa entre as lâminas. | [834 px](lote11-aracnideos-noite-834.jpg) · [390 px](lote11-aracnideos-noite-390.jpg) |
+| Equinodermos | `zoology-echinoderm-cutaway.webp` | A água corre do centro pelos cinco canais radiais e desce pelos pés ambulacrários. Na etapa da simetria, a estrela gira um quinto de volta e volta a coincidir consigo, ao lado da larva bilateral. | [834 px](lote11-equinodermos-noite-834.jpg) · [390 px](lote11-equinodermos-noite-390.jpg) |
+| Introdução aos cordados e os peixes | `zoology-chordates-fish.webp` | A água entra pela boca do anfioxo e sai pelas fendas da faringe. Na etapa dos peixes, a água atravessa os filamentos e o sangue venoso passa pelo coração de duas cavidades. | [834 px](lote11-cordados-peixes-noite-834.jpg) · [390 px](lote11-cordados-peixes-noite-390.jpg) |
+| Cordados tetrápodes | `zoology-amniote-egg-heart.webp` | O vitelo alimenta o embrião e a alantoide troca gases. Na etapa do coração, as correntes venosa e arterial chegam ao mesmo ventrículo no coração de três cavidades e seguem separadas no de quatro. | [834 px](lote11-tetrapodes-noite-834.jpg) · [390 px](lote11-tetrapodes-noite-390.jpg) |
+
+O pé ambulacrário não é peça móvel: recortado acima da rocha, ao girar ele
+abria uma fresta clara na linha do corte. A água descendo pelo pé mostra o
+mesmo mecanismo. Na aranha, o abdome não foi separado do cefalotórax porque o
+último par de patas encosta nele e sairia cortado.

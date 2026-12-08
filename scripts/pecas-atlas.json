@@ -3758,5 +3758,317 @@
         ]
       }
     ]
+  },
+  {
+    "art": "/visual-assets/biology-atlas/zoology-arachnid-cutaway.webp",
+    "inpaint": false,
+    "pieces": [
+      {
+        "name": "spider",
+        "mask": "polygon",
+        "area": [
+          [
+            0,
+            0
+          ],
+          [
+            0.42,
+            0
+          ],
+          [
+            0.42,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "name": "bookLung",
+        "mask": "polygon",
+        "area": [
+          [
+            0.421,
+            0.15
+          ],
+          [
+            0.7,
+            0.15
+          ],
+          [
+            0.7,
+            0.82
+          ],
+          [
+            0.421,
+            0.82
+          ]
+        ]
+      },
+      {
+        "name": "spinnerets",
+        "mask": "polygon",
+        "area": [
+          [
+            0.71,
+            0.25
+          ],
+          [
+            1,
+            0.25
+          ],
+          [
+            1,
+            0.8
+          ],
+          [
+            0.71,
+            0.8
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "art": "/visual-assets/biology-atlas/zoology-echinoderm-cutaway.webp",
+    "inpaint": false,
+    "pieces": [
+      {
+        "name": "star",
+        "mask": "polygon",
+        "area": [
+          [
+            0,
+            0
+          ],
+          [
+            0.66,
+            0
+          ],
+          [
+            0.66,
+            0.47
+          ],
+          [
+            0.58,
+            0.47
+          ],
+          [
+            0.56,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "name": "larva",
+        "mask": "polygon",
+        "area": [
+          [
+            0.64,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0.49
+          ],
+          [
+            0.7,
+            0.49
+          ],
+          [
+            0.7,
+            0.33
+          ],
+          [
+            0.662,
+            0.33
+          ],
+          [
+            0.662,
+            0.25
+          ],
+          [
+            0.64,
+            0.25
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "art": "/visual-assets/biology-atlas/zoology-chordates-fish.webp",
+    "inpaint": false,
+    "pieces": [
+      {
+        "name": "amphioxus",
+        "mask": "polygon",
+        "area": [
+          [
+            0,
+            0.1
+          ],
+          [
+            0.495,
+            0.1
+          ],
+          [
+            0.495,
+            0.42
+          ],
+          [
+            0,
+            0.42
+          ]
+        ]
+      },
+      {
+        "name": "perch",
+        "mask": "polygon",
+        "area": [
+          [
+            0.495,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0.478
+          ],
+          [
+            0.495,
+            0.478
+          ]
+        ]
+      },
+      {
+        "name": "fishHeart",
+        "mask": "polygon",
+        "area": [
+          [
+            0,
+            0.48
+          ],
+          [
+            0.42,
+            0.48
+          ],
+          [
+            0.42,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "name": "gills",
+        "mask": "polygon",
+        "area": [
+          [
+            0.5,
+            0.48
+          ],
+          [
+            1,
+            0.48
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0.5,
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "art": "/visual-assets/biology-atlas/zoology-amniote-egg-heart.webp",
+    "inpaint": false,
+    "pieces": [
+      {
+        "name": "egg",
+        "mask": "polygon",
+        "area": [
+          [
+            0,
+            0
+          ],
+          [
+            0.44,
+            0
+          ],
+          [
+            0.44,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "name": "threeChambers",
+        "mask": "polygon",
+        "area": [
+          [
+            0.44,
+            0
+          ],
+          [
+            0.725,
+            0
+          ],
+          [
+            0.725,
+            1
+          ],
+          [
+            0.44,
+            1
+          ]
+        ]
+      },
+      {
+        "name": "fourChambers",
+        "mask": "polygon",
+        "area": [
+          [
+            0.725,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0.725,
+            1
+          ]
+        ]
+      }
+    ]
   }
 ]

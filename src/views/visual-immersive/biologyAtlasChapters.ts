@@ -2246,3 +2246,186 @@ export const arthropodsBiology = anatomyChapter('embriologia', 'Artrópodes: ins
     predict: { question: 'Que estágio existe só no desenvolvimento holometábolo?', options: ['A pupa', 'A ninfa'], right: 0, why: 'A pupa é o estágio de reorganização da metamorfose completa. A ninfa é dos hemimetábolos.' },
   },
 ], true);
+
+// Lote 11 — Aracnídeos, Equinodermos, Peixes e Tetrápodes.
+const arachnidArt = '/visual-assets/biology-atlas/zoology-arachnid-cutaway.webp';
+const echinodermArt = '/visual-assets/biology-atlas/zoology-echinoderm-cutaway.webp';
+const chordateArt = '/visual-assets/biology-atlas/zoology-chordates-fish.webp';
+const amnioteArt = '/visual-assets/biology-atlas/zoology-amniote-egg-heart.webp';
+const venous = '#4f7fb8';
+const arterial = '#b8332c';
+
+/** As peças nomeadas sobem; as outras recuam, sem trocar de lugar. */
+function focusPieces(frame: AnatomyFrame, names: readonly string[], raised: readonly string[]) {
+  return drawAtlasPieces(frame, 'return', amount => Object.fromEntries(names.map(name => [name, raised.includes(name)
+    ? { scale: 1 + .04 * amount }
+    : { scale: 1 - .04 * amount, opacity: 1 - .36 * amount }])));
+}
+
+const bookLungAir: readonly AtlasCurve[] = [
+  [[.445, .77], [.5, .6], [.58, .45], [.66, .33]],
+  [[.445, .77], [.52, .66], [.6, .58], [.68, .52]],
+  [[.445, .77], [.5, .72], [.57, .7], [.63, .68]],
+];
+
+export const arachnidsBiology = anatomyChapter('embriologia', 'Artrópodes: aracnídeos', 'Quelicerados', 'a aranha e seus órgãos', [
+  {
+    art: arachnidArt, rail: 'Quelicerados', title: ['Oito patas,', 'sem antenas'], number: '4 pares',
+    unit: 'Patas locomotoras', label: 'Aranha vista de cima', action: 'Ver a respiração',
+    anchor: [.21, .37], diagram: 'A aranha se destaca, com o cefalotórax à frente e o abdome atrás.',
+    text: 'O corpo dos aracnídeos tem cefalotórax e abdome. Não há antenas nem mandíbulas: o primeiro par de apêndices são as quelíceras, que perfuram e inoculam, e o segundo, os pedipalpos.',
+    detail: 'Quatro pares de patas locomotoras são o critério mais rápido de identificação. Nos escorpiões, os pedipalpos viram pinças.',
+    paint: frame => focusPieces(frame, ['spider', 'bookLung', 'spinnerets'], ['spider']).layout,
+    predict: { question: 'Que par de apêndices perfura a presa e inocula veneno?', options: ['As quelíceras', 'Os pedipalpos'], right: 0, why: 'As quelíceras são o primeiro par de apêndices. Os pedipalpos manipulam e percebem.' },
+  },
+  {
+    art: arachnidArt, rail: 'Filotraqueia', title: ['Ar entre', 'lâminas'], number: 'Pulmão foliáceo',
+    unit: 'Respiração', label: 'Filotraqueia e fiandeiras', action: 'Rever o corpo',
+    anchor: [.58, .5], diagram: 'O ar entra pela abertura e passa entre as lâminas da filotraqueia. As fiandeiras ficam na ponta do abdome.',
+    text: 'A filotraqueia, ou pulmão foliáceo, empilha lâminas como páginas de um livro. O ar passa entre elas, e a hemolinfa circula por dentro, trocando gases pela superfície fina.',
+    detail: 'Alguns aracnídeos respiram também por traqueias. A excreção usa túbulos de Malpighi e glândulas coxais, com eliminação de guanina. As fiandeiras produzem a seda.',
+    paint: frame => {
+      const { ctx, progress, still, dark } = frame;
+      const { layout } = focusPieces(frame, ['spider', 'bookLung', 'spinnerets'], ['bookLung', 'spinnerets']);
+      bookLungAir.forEach((path, index) => atlasFlow(ctx, path, (progress + index * .33) % 1, dark ? blue : '#2f6f9a', still ? 1 : 2, still));
+      return layout;
+    },
+    predict: { question: 'Por que a filotraqueia tem tantas lâminas?', options: ['Para ampliar a superfície de troca', 'Para guardar a seda'], right: 0, why: 'Muitas lâminas finas somam uma área grande de contato entre ar e hemolinfa.' },
+  },
+], true);
+
+const STAR_CENTER: AtlasPoint = [.335, .455];
+const starArms: readonly AtlasPoint[] = [[.36, .1], [.08, .34], [.6, .34], [.16, .82], [.5, .8]];
+const radialCanals: readonly AtlasCurve[] = starArms.map(([x, y]) => {
+  const [cx, cy] = STAR_CENTER;
+  const at = (t: number): AtlasPoint => [cx + (x - cx) * t, cy + (y - cy) * t];
+  return [at(.12), at(.4), at(.7), at(1)];
+});
+
+// O pé ambulacrário não é peça: recortado acima da rocha, ao girar ele abria
+// uma fresta clara na linha do corte. A água descendo pelo pé mostra o mesmo
+// mecanismo sem descolar a pintura.
+const tubeFeet: readonly AtlasCurve[] = [
+  [[.73, .6], [.73, .67], [.72, .74], [.71, .82]],
+  [[.85, .6], [.85, .67], [.84, .74], [.83, .82]],
+];
+
+export const echinodermsBiology = anatomyChapter('embriologia', 'Equinodermos', 'Simetria', 'a estrela-do-mar e a larva', [
+  {
+    art: echinodermArt, rail: 'Ambulacrário', title: ['Água que', 'move os pés'], number: '5 canais',
+    unit: 'Um por braço', label: 'Canais radiais', action: 'Ver a simetria',
+    anchor: [.79, .66], diagram: 'A água corre do centro para os cinco braços e desce pelos pés ambulacrários até as ventosas.',
+    text: 'O sistema ambulacrário é uma rede de canais com água do mar. A água entra pelo madreporito, passa pelo canal circular e segue por cinco canais radiais até os pés ambulacrários.',
+    detail: 'Quando a ampola na base do pé se contrai, empurra água para o pé, que se estende; a ventosa adere e o pé traciona o corpo. A força somada abre as valvas de um bivalve.',
+    paint: frame => {
+      const { ctx, progress, still, dark } = frame;
+      const { layout } = drawAtlasPieces(frame, 'return', amount => ({ star: { scale: 1 + .02 * amount } }));
+      const color = dark ? blue : '#2f6f9a';
+      radialCanals.forEach((path, index) => atlasFlow(ctx, path, (progress + index * .2) % 1, color, still ? 1 : 2, still));
+      tubeFeet.forEach((path, index) => atlasFlow(ctx, path, (progress + index * .5) % 1, color, still ? 1 : 2, still));
+      return layout;
+    },
+    predict: { question: 'O que faz o pé ambulacrário se estender?', options: ['A água empurrada pela ampola', 'A contração de um exoesqueleto'], right: 0, why: 'O sistema é hidráulico: a ampola se contrai e a água enche o pé.' },
+  },
+  {
+    art: echinodermArt, rail: 'Pentarradial', title: ['Bilateral', 'e radial'], number: '72°',
+    unit: 'Um quinto de volta', label: 'Estrela e larva', action: 'Rever os canais',
+    anchor: [.8, .2], diagram: 'A estrela gira um quinto de volta e volta a coincidir consigo. A larva, ao lado, só tem um plano de simetria.',
+    text: 'O adulto tem simetria pentarradial: girar a estrela um quinto de volta a deixa igual. A larva é bilateral, o que mostra que a simetria radial é secundária.',
+    detail: 'O endoesqueleto calcário, de origem mesodérmica, e o desenvolvimento deuterostômio aproximam os equinodermos dos cordados. São todos marinhos.',
+    paint: frame => drawAtlasPieces(frame, 'reset', amount => ({
+      star: { rotate: stage(amount, 0, Math.PI * 2 / 5) },
+      larva: { dy: -.02 * Math.sin(amount * Math.PI * 2) },
+    })).layout,
+    predict: { question: 'Que fase dos equinodermos tem simetria bilateral?', options: ['A larva', 'O adulto'], right: 0, why: 'A larva é bilateral; a simetria pentarradial aparece no adulto.' },
+  },
+], true);
+
+const amphioxusWater: readonly AtlasCurve[] = [
+  [[.015, .29], [.05, .29], [.09, .29], [.13, .3]],
+  [[.12, .3], [.17, .33], [.22, .35], [.27, .36]],
+];
+const gillWater: readonly AtlasCurve[] = [.58, .66, .74, .82].map(y => [[.63, y], [.73, y], [.83, y + .01], [.93, y + .02]] as const);
+const fishBlood: AtlasCurve = [[.06, .74], [.18, .7], [.3, .8], [.39, .87]];
+
+export const chordatesFishBiology = anatomyChapter('embriologia', 'Introdução aos cordados e os peixes', 'Cordados', 'o anfioxo e o peixe', [
+  {
+    art: chordateArt, rail: 'Cordados', title: ['Quatro', 'marcas'], number: '4',
+    unit: 'Caracteres dos cordados', label: 'Anfioxo em corte', action: 'Ver as brânquias',
+    anchor: [.2, .22], diagram: 'A água entra pela boca do anfioxo e sai pelas fendas da faringe.',
+    text: 'Notocorda, tubo nervoso dorsal, fendas faringianas e cauda pós-anal definem os cordados. O anfioxo mantém as quatro no adulto e filtra a água que passa pelas fendas.',
+    detail: 'Nos vertebrados, a notocorda é substituída pela coluna vertebral. O tubo nervoso dos cordados é dorsal e oco, o oposto do cordão ventral e maciço de anelídeos e artrópodes.',
+    paint: frame => {
+      const { ctx, progress, still, dark } = frame;
+      const { layout, follow } = drawAtlasPieces(frame, 'return', amount => ({ amphioxus: { dx: .015 * amount } }));
+      amphioxusWater.forEach((path, index) => {
+        const [a, b, c, d] = path.map(point => follow('amphioxus', point));
+        atlasFlow(ctx, [a, b, c, d], (progress + index * .5) % 1, dark ? blue : '#2f6f9a', still ? 1 : 2, still);
+      });
+      return layout;
+    },
+    predict: { question: 'Onde fica o tubo nervoso dos cordados?', options: ['Dorsal, acima do tubo digestório', 'Ventral, abaixo do tubo digestório'], right: 0, why: 'O tubo nervoso dorsal e oco é uma das quatro marcas do filo.' },
+  },
+  {
+    art: chordateArt, rail: 'Peixes', title: ['Brânquias e', 'coração'], number: '2 cavidades',
+    unit: 'Átrio e ventrículo', label: 'Brânquias e coração', action: 'Rever os cordados',
+    anchor: [.78, .7], diagram: 'A água passa pelos filamentos das brânquias, e o sangue venoso atravessa o coração de duas cavidades.',
+    text: 'Nos peixes, a água passa pelos filamentos das brânquias, onde o sangue capta oxigênio. O coração tem um átrio e um ventrículo e bombeia só sangue venoso, que vai às brânquias.',
+    detail: 'A circulação é simples: o sangue passa uma vez pelo coração a cada volta. Peixes ósseos têm opérculo protegendo as brânquias e bexiga natatória.',
+    paint: frame => {
+      const { ctx, progress, still, dark } = frame;
+      const { layout } = drawAtlasPieces(frame, 'return', amount => ({ gills: { scale: 1 + .03 * amount }, fishHeart: { scale: 1 + .04 * amount } }));
+      gillWater.forEach((path, index) => atlasFlow(ctx, path, (progress + index * .25) % 1, dark ? blue : '#2f6f9a', still ? 1 : 2, still));
+      atlasFlow(ctx, fishBlood, progress, dark ? '#9cc3ff' : venous, still ? 1 : 3, still);
+      return layout;
+    },
+    predict: { question: 'Que sangue passa pelo coração de um peixe?', options: ['Venoso', 'Arterial'], right: 0, why: 'O coração recebe o sangue do corpo e o manda às brânquias, onde ele é oxigenado.' },
+  },
+], true);
+
+const eggFlows: readonly AtlasCurve[] = [
+  [[.3, .8], [.29, .68], [.28, .6], [.24, .52]],
+  [[.33, .2], [.32, .3], [.3, .4], [.28, .5]],
+];
+const threeChamberBlood: readonly [AtlasCurve, string][] = [
+  [[[.5, .22], [.53, .32], [.57, .48], [.6, .64]], venous],
+  [[[.69, .22], [.66, .32], [.63, .48], [.61, .64]], arterial],
+];
+const fourChamberBlood: readonly [AtlasCurve, string][] = [
+  [[[.78, .14], [.79, .3], [.8, .48], [.82, .64]], venous],
+  [[[.96, .32], [.93, .4], [.91, .5], [.9, .64]], arterial],
+];
+
+export const tetrapodsBiology = anatomyChapter('embriologia', 'Cordados tetrápodes', 'Independência da água', 'o ovo amniótico e os corações', [
+  {
+    art: amnioteArt, rail: 'Ovo amniótico', title: ['Um lago', 'dentro da casca'], number: '4 anexos',
+    unit: 'Âmnio · córion · alantoide · saco vitelino', label: 'Ovo em corte', action: 'Ver os corações',
+    anchor: [.22, .45], diagram: 'O vitelo alimenta o embrião pelos vasos do saco vitelino, e a alantoide troca gases perto da casca.',
+    text: 'O ovo amniótico, com casca e quatro anexos, permite o desenvolvimento fora da água. O âmnio envolve o embrião em líquido, o saco vitelino nutre, e a alantoide troca gases e guarda excretas.',
+    detail: 'O ovo revestido exige fecundação interna. Répteis e aves excretam ácido úrico, insolúvel, que fica guardado na alantoide sem intoxicar o embrião.',
+    paint: frame => {
+      const { ctx, progress, still, dark } = frame;
+      const { layout } = focusPieces(frame, ['egg', 'threeChambers', 'fourChambers'], ['egg']);
+      atlasFlow(ctx, eggFlows[0], progress, dark ? amber : '#a8741a', still ? 1 : 2, still);
+      atlasFlow(ctx, eggFlows[1], (progress + .5) % 1, dark ? salmon : arterial, still ? 1 : 2, still);
+      return layout;
+    },
+    predict: { question: 'Que anexo envolve o embrião em líquido?', options: ['O âmnio', 'A alantoide'], right: 0, why: 'O âmnio forma a bolsa de líquido que protege o embrião.' },
+  },
+  {
+    art: amnioteArt, rail: 'Coração', title: ['Três ou', 'quatro'], number: '3 · 4',
+    unit: 'Cavidades: anfíbio · ave e mamífero', label: 'Corações comparados', action: 'Rever o ovo',
+    anchor: [.86, .55], diagram: 'No coração de três cavidades, o sangue venoso e o arterial chegam ao mesmo ventrículo. No de quatro, o septo os mantém separados.',
+    text: 'Anfíbios têm dois átrios e um ventrículo, onde o sangue venoso e o arterial podem se misturar. Aves e mamíferos têm quatro cavidades e separam totalmente as duas circulações.',
+    detail: 'Na maioria dos répteis, o septo ventricular é incompleto; nos crocodilianos, o coração já tem quatro cavidades. A separação completa sustenta a endotermia de aves e mamíferos.',
+    paint: frame => {
+      const { ctx, progress, still, dark } = frame;
+      const { layout } = focusPieces(frame, ['egg', 'threeChambers', 'fourChambers'], ['threeChambers', 'fourChambers']);
+      [...threeChamberBlood, ...fourChamberBlood].forEach(([path, color], index) => atlasFlow(
+        ctx, path, (progress + index * .25) % 1, dark ? (color === venous ? '#9cc3ff' : salmon) : color, still ? 1 : 2, still,
+      ));
+      return layout;
+    },
+    predict: { question: 'Em que coração o sangue venoso e o arterial chegam ao mesmo ventrículo?', options: ['No de três cavidades', 'No de quatro cavidades'], right: 0, why: 'Com um só ventrículo, as duas correntes chegam à mesma câmara.' },
+  },
+], true);
