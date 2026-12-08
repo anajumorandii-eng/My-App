@@ -29,7 +29,7 @@ Todas as etapas foram verificadas em Chromium nas rotas reais (`/visual?summary=
 
 ## Separação e junção nas próprias ilustrações
 
-As dez pranchas em que o fenômeno é uma separação ou uma junção agora movem as
+As doze pranchas em que o fenômeno é uma separação, uma junção ou um deslocamento agora movem as
 peças da pintura, como as fitas na PCR, em vez de só passar brilhos e setas por
 cima de um desenho parado:
 
@@ -45,6 +45,8 @@ cima de um desenho parado:
 | `linkage-coupled.webp` | Os homólogos se separam inteiros, cada um levando as duas faixas ligadas. | Segura e dissolve |
 | `biomagnification-chain.webp` | Os peixes pequenos sobem e entram no predador, e ele na ave: a presa leva o poluente junto. | Segura e dissolve |
 | `water-cycle-forest.webp` | A nuvem se forma sobre o mar, o vento a leva à floresta e só então chove. | Segura e dissolve |
+| `protozoa-malaria.webp` | Lise: os merozoítos soltos saem, um depois do outro, pela boca da hemácia rompida e se espalham. | Segura e dissolve |
+| `protozoa-chagas.webp` | Os dois tripomastigotas livres nadam com o flagelo à frente, ondulando a membrana. | Segura e dissolve |
 
 "Segura e dissolve" é para o que não volta atrás na biologia: desfazer a anáfase
 ensinaria o processo ao contrário. O vaivém fica para o que é de fato ida e
@@ -55,8 +57,11 @@ movimento reduzido, cada etapa mostra o estado que o texto descreve.
 Os recortes saem de `scripts/recortar-pecas-atlas.py`; o método está em
 `public/visual-assets/RELEVO.md`. Ficaram parados, por ora, os cortes em que
 separar a peça exigiria pintar o que está atrás dela (meiose com quiasmas
-cruzados, transcrição, nódulo, o tecido adiposo dentro do peixe) e os blocos
-inteiriços (rocha pioneira, floresta clímax, encosta urbana), em que nenhuma
+cruzados, transcrição, nódulo, o tecido adiposo dentro do peixe, as
+transcriptases reversas sobre as fitas de RNA do vírus, o tripomastigota
+sobreposto à hemácia em Chagas) e os blocos
+inteiriços (rocha pioneira, floresta clímax, encosta urbana, os cortes
+transversais de platelminto e nematódeo), em que nenhuma
 parte se separa no fenômeno: mover um pedaço ali seria enfeite, não conteúdo.
 Para recortar uma prancha nova: entrada em `scripts/pecas-atlas.json`, o
 script, e os movimentos na função que pinta a cena.

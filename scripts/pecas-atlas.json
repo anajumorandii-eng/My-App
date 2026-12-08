@@ -631,5 +631,71 @@
         "grow": 1
       }
     ]
+  },
+  {
+    "art": "/visual-assets/biology-atlas/protozoa-malaria.webp",
+    "pieces": [
+      {
+        "name": "merozoite1",
+        "mask": "seed",
+        "at": [
+          0.866,
+          0.601
+        ]
+      },
+      {
+        "name": "merozoite2",
+        "mask": "seed",
+        "at": [
+          0.918,
+          0.621
+        ]
+      },
+      {
+        "name": "merozoite3",
+        "mask": "seed",
+        "at": [
+          0.966,
+          0.633
+        ]
+      },
+      {
+        "name": "merozoite4",
+        "mask": "seed",
+        "at": [
+          0.928,
+          0.686
+        ]
+      },
+      {
+        "name": "merozoite5",
+        "mask": "seed",
+        "at": [
+          0.975,
+          0.707
+        ]
+      }
+    ]
+  },
+  {
+    "art": "/visual-assets/biology-atlas/protozoa-chagas.webp",
+    "pieces": [
+      {
+        "name": "flagellateLeft",
+        "mask": "seed",
+        "at": [
+          0.4,
+          0.66
+        ]
+      },
+      {
+        "name": "flagellateRight",
+        "mask": "seed",
+        "at": [
+          0.76,
+          0.48
+        ]
+      }
+    ]
   }
 ]

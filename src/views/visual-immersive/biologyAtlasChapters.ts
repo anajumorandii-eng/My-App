@@ -1,6 +1,6 @@
 import { anatomyChapter } from './anatomyChapters';
 import { atlasFlow, type AtlasCurve, type AtlasPoint } from './atlasArtwork';
-import { drawAtlasPieces, stage } from './atlasPieces';
+import { ATLAS_CUTS, drawAtlasPieces, stage } from './atlasPieces';
 import type { AnatomyFrame } from './AnatomyImmersion';
 
 const amber = '#ffe2a4';
@@ -1381,8 +1381,26 @@ export const waterCyclePollutionBiology = anatomyChapter('ecologia', 'Ciclo hidr
 const malariaInoculation: AtlasCurve = [[.46, .35], [.57, .39], [.67, .42], [.76, .44]];
 const malariaBurst: AtlasCurve = [[.78, .68], [.84, .67], [.89, .66], [.95, .64]];
 
-function paintProtozoaMalaria({ ctx, image, progress, still, dark }: AnatomyFrame) {
-  ctx.drawImage(image, 0, 0, 1, 1);
+// Boca da hemácia rompida, de onde os merozoítos saem.
+const malariaRupture: AtlasPoint = [.86, .665];
+
+function paintProtozoaMalaria(frame: AnatomyFrame) {
+  const { ctx, image, progress, still, dark } = frame;
+  // A lise é a separação: os merozoítos soltos saem da hemácia rompida, um
+  // depois do outro, e só no fim ficam onde a pintura os pôs. Não voltam para
+  // dentro da célula, então o ciclo segura e dissolve.
+  const { layout } = drawAtlasPieces(frame, 'reset', amount => Object.fromEntries(
+    ['merozoite1', 'merozoite2', 'merozoite3', 'merozoite4', 'merozoite5'].map((name, index) => {
+      const [x, y, w, h] = ATLAS_CUTS['/visual-assets/biology-atlas/protozoa-malaria.webp'].pieces[name];
+      const start = index * .08;
+      return [name, {
+        dx: stage(amount, malariaRupture[0] - (x + w / 2), 0, start, start + .6),
+        dy: stage(amount, malariaRupture[1] - (y + h / 2), 0, start, start + .6),
+        scale: stage(amount, .4, 1, start, start + .6),
+        opacity: stage(amount, 0, 1, start, start + .14),
+      }];
+    }),
+  ));
   const pulse = .5 + .5 * Math.sin(progress * Math.PI * 2);
   const meroColor = dark ? amber : '#a45d0e';
   const bloodColor = dark ? salmon : '#9a2f22';
@@ -1393,13 +1411,26 @@ function paintProtozoaMalaria({ ctx, image, progress, still, dark }: AnatomyFram
   highlight(ctx, [.76, .44], meroColor, .09, .16 + .12 * pulse);
   highlight(ctx, [.83, .67], meroColor, .13, .24 + .18 * pulse);
   markFocusRing(ctx, image, [.83, .67], .11, meroColor, still, pulse);
+  return layout;
 }
 
 const chagasEntry: AtlasCurve = [[.30, .42], [.33, .51], [.36, .60], [.39, .67]];
 const chagasSwim: AtlasCurve = [[.72, .56], [.77, .46], [.83, .36], [.91, .25]];
 
-function paintProtozoaChagas({ ctx, image, progress, still, dark }: AnatomyFrame) {
-  ctx.drawImage(image, 0, 0, 1, 1);
+/** Nado do tripomastigota: avança com o flagelo na frente, ondulando a membrana. */
+function swim(amount: number, dx: number, dy: number) {
+  return { dx: stage(amount, -dx, 0), dy: stage(amount, -dy, 0), rotate: .035 * Math.sin(amount * Math.PI * 4) };
+}
+
+function paintProtozoaChagas(frame: AnatomyFrame) {
+  const { ctx, image, progress, still, dark } = frame;
+  // Os flagelados nadam no sangue com o flagelo à frente (o cinetoplasto, o
+  // ponto escuro, fica atrás). Cada um termina onde a pintura o pôs, para a
+  // cena parada ser a ilustração.
+  const { follow, layout } = drawAtlasPieces(frame, 'reset', amount => ({
+    flagellateLeft: swim(amount, .05, -.017),
+    flagellateRight: swim(amount, .026, -.045),
+  }));
   const pulse = .5 + .5 * Math.sin(progress * Math.PI * 2);
   const flagellateColor = dark ? blue : '#1c5a82';
   const vectorColor = dark ? amber : '#a45d0e';
@@ -1407,9 +1438,10 @@ function paintProtozoaChagas({ ctx, image, progress, still, dark }: AnatomyFrame
   atlasFlow(ctx, chagasEntry, progress, vectorColor, still ? 1 : 2, still);
   atlasFlow(ctx, chagasSwim, (progress + .45) % 1, flagellateColor, still ? 1 : 3, still);
 
-  highlight(ctx, [.39, .68], flagellateColor, .13, .22 + .18 * pulse);
-  highlight(ctx, [.77, .45], flagellateColor, .10, .16 + .12 * pulse);
-  markFocusRing(ctx, image, [.39, .68], .115, flagellateColor, still, pulse);
+  highlight(ctx, follow('flagellateLeft', [.39, .68]), flagellateColor, .13, .22 + .18 * pulse);
+  highlight(ctx, follow('flagellateRight', [.77, .45]), flagellateColor, .10, .16 + .12 * pulse);
+  markFocusRing(ctx, image, follow('flagellateLeft', [.39, .68]), .115, flagellateColor, still, pulse);
+  return layout;
 }
 
 export const protozoaDiseasesBiology = anatomyChapter('circulatorio', 'Protozoários e protozooses', 'Protozoose', 'o vetor e os protozoários', [
