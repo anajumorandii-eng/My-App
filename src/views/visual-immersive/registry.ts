@@ -113,6 +113,12 @@ const anatomyScenes = {
 };
 
 const biologyAtlasScenes = {
+  'summary-biologia-biomas-brasileiros': anatomyScene(() => import('./biologyAtlasChapters').then(m => m.brazilianBiomesBiology)),
+  'summary-biologia-classificacao-biologica-nomenclatura-cientifica-e-nocoes-de-sistematica-filogenetica': anatomyScene(() => import('./biologyAtlasChapters').then(m => m.phylogeneticSystematicsBiology)),
+  'summary-biologia-poriferos-e-cnidarios': anatomyScene(() => import('./biologyAtlasChapters').then(m => m.poriferaCnidariaBiology)),
+  'summary-biologia-moluscos': anatomyScene(() => import('./biologyAtlasChapters').then(m => m.molluscaBiology)),
+  'summary-biologia-anelideos': anatomyScene(() => import('./biologyAtlasChapters').then(m => m.annelidaBiology)),
+  'summary-biologia-artropodes-insetos-crustaceos-e-miriapodes': anatomyScene(() => import('./biologyAtlasChapters').then(m => m.arthropodsBiology)),
   'summary-biologia-mutacoes-cromossomicas-e-gametogenese': anatomyScene(() => import('./biologyAtlasChapters').then(m => m.nondisjunctionBiology)),
   'summary-biologia-segunda-lei-de-mendel-e-interacao-genica': anatomyScene(() => import('./biologyAtlasChapters').then(m => m.epistasisBiology)),
   'summary-biologia-mutacoes-genicas': anatomyScene(() => import('./biologyAtlasChapters').then(m => m.geneMutationBiology)),

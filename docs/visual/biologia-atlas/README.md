@@ -114,3 +114,18 @@ script, e os movimentos na função que pinta a cena.
 | Mutações gênicas | `genetics-point-frameshift.webp` | Os recortes comparam as hemácias e mostram o deslocamento de sequências usadas para exemplificar o quadro de leitura. | [834 px](lote9-mutacoes-genicas-noite-834.jpg) · [390 px](lote9-mutacoes-genicas-noite-390.jpg) |
 | Evolução biológica: construção histórica | `evolution-darwin-selection.webp` | Mariposas claras e escuras pousam em cascas diferentes para comparar camuflagem. | [834 px](lote9-selecao-natural-noite-834.jpg) · [390 px](lote9-selecao-natural-noite-390.jpg) |
 | Mecanismos da evolução biológica | `evolution-speciation-drift.webp` | Grupos de peixes são destacados como amostras e se afastam em direção a áreas separadas. | [834 px](lote9-deriva-especiacao-noite-834.jpg) · [390 px](lote9-deriva-especiacao-noite-390.jpg) |
+
+## Lote 10
+
+As pranchas trazem cada bioma ou animal isolado sobre fundo transparente. As
+peças são os próprios organismos e não deixam buraco no fundo. Os mapas de
+profundidade saíram de `scripts/gerar-relevo-atlas.py`.
+
+| Capítulo | Prancha | Movimento | Capturas |
+| --- | --- | --- | --- |
+| Biomas brasileiros | `ecology-brazilian-biomes.webp` | Na etapa da água, Amazônia, Mata Atlântica e Caatinga sobem e os outros biomas recuam. Na etapa seguinte, sobem Cerrado, Pantanal e Pampa. | [834 px](lote10-biomas-noite-834.jpg) · [390 px](lote10-biomas-noite-390.jpg) |
+| Classificação biológica e sistemática filogenética | `evolution-cladogram-nodes.webp` | O lagarto e a ave se juntam no clado dos amniotas, com a salamandra de fora. Depois a salamandra se junta aos dois em Tetrapoda. | [834 px](lote10-sistematica-noite-834.jpg) · [390 px](lote10-sistematica-noite-390.jpg) |
+| Poríferos e cnidários | `zoology-porifera-cnidaria.webp` | A água entra pelos óstios da esponja e sai pelo ósculo. Na etapa dos cnidários, a medusa vira de cabeça para baixo ao lado do pólipo. | [834 px](lote10-poriferos-cnidarios-noite-834.jpg) · [390 px](lote10-poriferos-cnidarios-noite-390.jpg) |
+| Moluscos | `zoology-mollusca-cutaway.webp` | O caramujo desliza sobre o pé e o mexilhão se aproxima. Na etapa dos cefalópodes, a lula avança com o manto à frente enquanto o jato sai pelo sifão. | [834 px](lote10-moluscos-noite-834.jpg) · [390 px](lote10-moluscos-noite-390.jpg) |
+| Anelídeos | `zoology-annelida-cutaway.webp` | Os seis metâmeros do corte longitudinal se separam nos septos e voltam a se juntar. Na etapa do celoma, a minhoca avança e o corte transversal se aproxima. | [834 px](lote10-anelideos-noite-834.jpg) · [390 px](lote10-anelideos-noite-390.jpg) |
+| Artrópodes: insetos, crustáceos e miriápodes | `zoology-arthropods-insect.webp` | Gafanhoto, lagostim e lacraia se destacam um de cada vez. Na metamorfose, a lagarta entra na pupa e a borboleta abre por último. | [834 px](lote10-artropodes-noite-834.jpg) · [390 px](lote10-artropodes-noite-390.jpg) |

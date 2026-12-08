@@ -2048,3 +2048,201 @@ export const evolutionaryMechanismsBiology = anatomyChapter('ecologia', 'Mecanis
     predict: { question: 'O que tende a diminuir após uma barreira separar populações?', options: ['O fluxo gênico', 'A ocorrência de qualquer mutação'], right: 0, why: 'A barreira reduz encontros e cruzamentos entre populações.' },
   },
 ], true);
+
+// Lote 10 — Biomas, Sistemática e Invertebrados I. As pranchas trazem cada
+// animal ou bioma isolado sobre fundo transparente, então as peças são os
+// próprios organismos: nada fica para trás no fundo.
+const biomesArt = '/visual-assets/biology-atlas/ecology-brazilian-biomes.webp';
+const cladogramArt = '/visual-assets/biology-atlas/evolution-cladogram-nodes.webp';
+const poriferaArt = '/visual-assets/biology-atlas/zoology-porifera-cnidaria.webp';
+const molluscaArt = '/visual-assets/biology-atlas/zoology-mollusca-cutaway.webp';
+const annelidaArt = '/visual-assets/biology-atlas/zoology-annelida-cutaway.webp';
+const arthropodArt = '/visual-assets/biology-atlas/zoology-arthropods-insect.webp';
+
+const BIOMES = ['cerrado', 'caatinga', 'amazon', 'atlantic', 'pantanal', 'pampa'] as const;
+
+/**
+ * Os biomas da etapa sobem e os outros recuam. A comparação é entre grupos,
+ * então nada troca de lugar: mover um quadro de bioma por cima do vizinho
+ * misturaria duas paisagens.
+ */
+function liftBiomes(frame: AnatomyFrame, raised: readonly (typeof BIOMES)[number][]) {
+  return drawAtlasPieces(frame, 'return', amount => Object.fromEntries(BIOMES.map(name => [name, raised.includes(name)
+    ? { scale: 1 + .045 * amount, dy: -.012 * amount }
+    : { scale: 1 - .05 * amount, opacity: 1 - .38 * amount }]))).layout;
+}
+
+export const brazilianBiomesBiology = anatomyChapter('ecologia', 'Biomas brasileiros', 'Fator limitante', 'os seis biomas', [
+  {
+    art: biomesArt, rail: 'Água', title: ['Chuva', 'define a mata'], number: '49% · 12%',
+    unit: 'Amazônia · Mata Atlântica restante', label: 'Florestas e semiárido', action: 'Ver fogo, cheia e campo',
+    anchor: [.83, .25], diagram: 'Amazônia e Mata Atlântica, florestas úmidas, aparecem ao lado da Caatinga, o semiárido.',
+    text: 'A Amazônia, com cerca de 49% do território, e a Mata Atlântica são florestas úmidas, densas e perenes. A Caatinga, único bioma exclusivamente brasileiro, recebe chuvas escassas e irregulares.',
+    detail: 'Na Caatinga, a vegetação perde as folhas na seca e as cactáceas armazenam água no caule. Na Amazônia, a fertilidade está na biomassa: o solo é pobre e se esgota quando a floresta sai.',
+    paint: frame => liftBiomes(frame, ['caatinga', 'amazon', 'atlantic']),
+    predict: { question: 'Por que o cultivo após o desmatamento esgota o solo amazônico em poucos anos?', options: ['Os nutrientes estão na biomassa, não no solo', 'O solo amazônico é o mais fértil do país'], right: 0, why: 'A serapilheira é ciclada depressa e os nutrientes ficam na vegetação. Sem ela, o solo pobre se esgota.' },
+  },
+  {
+    art: biomesArt, rail: 'Fogo e cheia', title: ['Fogo e', 'cheia'], number: '24%',
+    unit: 'Área do Cerrado', label: 'Cerrado, Pantanal e Pampa', action: 'Rever as florestas',
+    anchor: [.5, .78], diagram: 'O Cerrado, o Pantanal e o Pampa ganham destaque.',
+    text: 'O Cerrado é uma savana de árvores tortuosas, casca grossa e raízes profundas, adaptada ao fogo. O Pantanal é definido pela cheia sazonal da planície. O Pampa tem campos de gramíneas em clima subtropical.',
+    detail: 'As raízes profundas do Cerrado alcançam o lençol freático, e as árvores ficam verdes na seca. No Pantanal, a água das chuvas do planalto escoa devagar pela baixa declividade.',
+    paint: frame => liftBiomes(frame, ['cerrado', 'pantanal', 'pampa']),
+    predict: { question: 'O que define o Pantanal?', options: ['O regime de cheias sazonais', 'Uma vegetação exclusiva dele'], right: 0, why: 'A identidade do Pantanal é hidrológica: a planície alaga na cheia e seca na vazante.' },
+  },
+], true);
+
+export const phylogeneticSystematicsBiology = anatomyChapter('ecologia', 'Classificação biológica e sistemática filogenética', 'Clado', 'os tetrápodes', [
+  {
+    art: cladogramArt, rail: 'Sinapomorfia', title: ['Novidade', 'compartilhada'], number: 'Âmnio',
+    unit: 'Caráter derivado', label: 'Lagarto e ave', action: 'Ver os tetrápodes',
+    anchor: [.79, .3], diagram: 'O lagarto e a ave se aproximam e formam um grupo. A salamandra fica de fora.',
+    text: 'A cladística agrupa por caracteres derivados compartilhados, as sinapomorfias. O ovo amniótico une lagartos e aves num mesmo clado, do qual os anfíbios ficam fora.',
+    detail: 'As aves descendem de dinossauros terópodes. Por isso "répteis" sem as aves é um grupo parafilético: reúne o ancestral e só parte dos descendentes.',
+    paint: frame => drawAtlasPieces(frame, 'reset', amount => ({
+      salamander: { dx: stage(amount, 0, -.015) },
+      lizard: { dx: stage(amount, 0, .035) },
+      bird: { dx: stage(amount, 0, -.045) },
+    })).layout,
+    predict: { question: 'Que tipo de caráter serve para agrupar em um clado?', options: ['Derivado e compartilhado', 'Ancestral, presente em todos'], right: 0, why: 'Só a novidade herdada de um ancestral exclusivo indica parentesco mais próximo.' },
+  },
+  {
+    art: cladogramArt, rail: 'Monofilia', title: ['O ancestral', 'e todos'], number: '4 membros',
+    unit: 'Tetrapoda', label: 'Os três tetrápodes', action: 'Rever os amniotas',
+    anchor: [.2, .3], diagram: 'A salamandra se junta ao lagarto e à ave, e o grupo inteiro reúne os tetrápodes.',
+    text: 'Um grupo monofilético reúne um ancestral e todos os seus descendentes. Os quatro membros locomotores unem anfíbios, répteis, aves e mamíferos em Tetrapoda.',
+    detail: 'Na nomenclatura de Lineu, o nome científico é binomial: gênero com maiúscula e epíteto com minúscula, em itálico, como Homo sapiens.',
+    paint: frame => drawAtlasPieces(frame, 'reset', amount => ({
+      salamander: { dx: stage(amount, 0, .04) },
+      lizard: { dx: stage(amount, 0, .01) },
+      bird: { dx: stage(amount, 0, -.025) },
+    })).layout,
+    predict: { question: 'Por que a coluna vertebral não aproxima peixes e humanos num clado exclusivo?', options: ['Ela é ancestral de todos os vertebrados', 'Ela surgiu duas vezes'], right: 0, why: 'Caracteres ancestrais, as plesiomorfias, estão em todo o grupo e não separam linhagens.' },
+  },
+], true);
+
+const spongeInflow: readonly AtlasCurve[] = [
+  [[.03, .3], [.06, .32], [.09, .35], [.115, .4]],
+  [[.03, .55], [.06, .55], [.09, .55], [.115, .55]],
+  [[.22, .45], [.19, .46], [.16, .48], [.135, .5]],
+];
+const spongeOutflow: AtlasCurve = [[.125, .62], [.125, .42], [.125, .2], [.125, .02]];
+
+export const poriferaCnidariaBiology = anatomyChapter('embriologia', 'Poríferos e cnidários', 'Organização', 'a esponja, o pólipo e a medusa', [
+  {
+    art: poriferaArt, rail: 'Poríferos', title: ['A água', 'atravessa'], number: 'Óstio → ósculo',
+    unit: 'Fluxo pela esponja', label: 'Esponja em corte', action: 'Ver pólipo e medusa',
+    anchor: [.12, .45], diagram: 'A água entra pelos poros da esponja, passa pelo átrio e sai pelo ósculo.',
+    text: 'As esponjas não têm tecidos verdadeiros. A água entra pelos óstios, impulsionada pelos flagelos dos coanócitos que revestem o átrio, e sai pelo ósculo.',
+    detail: 'Os coanócitos capturam partículas por fagocitose: a digestão é intracelular. Espículas ou fibras de espongina sustentam o corpo.',
+    paint: frame => {
+      const { ctx, progress, still, dark } = frame;
+      const { layout } = drawAtlasPieces(frame, 'return', amount => ({ sponge: { scale: 1 + .03 * amount } }));
+      const color = dark ? blue : '#2f6f9a';
+      spongeInflow.forEach((path, index) => atlasFlow(ctx, path, (progress + index * .3) % 1, color, still ? 1 : 2, still));
+      atlasFlow(ctx, spongeOutflow, progress, color, still ? 1 : 3, still);
+      return layout;
+    },
+    predict: { question: 'Por onde a água sai da esponja?', options: ['Pelo ósculo', 'Pelos óstios'], right: 0, why: 'Os óstios são os poros de entrada. A abertura maior no topo, o ósculo, é a saída.' },
+  },
+  {
+    art: poriferaArt, rail: 'Cnidários', title: ['Pólipo e', 'medusa'], number: 'Boca ↑ · boca ↓',
+    unit: 'Duas formas do mesmo plano', label: 'Pólipo e medusa', action: 'Rever a esponja',
+    anchor: [.83, .35], diagram: 'A medusa vira de cabeça para baixo ao lado do pólipo: as duas formas têm o mesmo plano, invertido.',
+    text: 'Cnidários têm tecidos verdadeiros e uma cavidade gastrovascular com uma só abertura. O pólipo é fixo, com a boca para cima; a medusa nada livre, com a boca para baixo.',
+    detail: 'Na metagênese, como em Aurelia, a medusa produz gametas, a larva plânula se fixa e vira pólipo, e o pólipo gera novas medusas por brotamento. Os cnidócitos são exclusivos do filo.',
+    paint: frame => drawAtlasPieces(frame, 'return', amount => ({
+      polyp: { scale: 1 + .02 * amount },
+      medusa: { rotate: Math.PI * amount, dx: -.035 * amount },
+    })).layout,
+    predict: { question: 'Que forma dos cnidários é séssil?', options: ['O pólipo', 'A medusa'], right: 0, why: 'O pólipo vive fixo ao substrato; a medusa é a forma livre-natante.' },
+  },
+], true);
+
+const squidJet: AtlasCurve = [[.78, .5], [.74, .52], [.7, .55], [.65, .58]];
+
+export const molluscaBiology = anatomyChapter('embriologia', 'Moluscos', 'Plano corporal', 'o caramujo, o mexilhão e a lula', [
+  {
+    art: molluscaArt, rail: 'Gastrópodes e bivalves', title: ['Pé, manto e', 'massa visceral'], number: '3 regiões',
+    unit: 'Cabeça · pé · massa visceral', label: 'Caramujo e mexilhão', action: 'Ver a propulsão a jato',
+    anchor: [.16, .45], diagram: 'O caramujo desliza sobre o pé, e o mexilhão aparece aberto entre as duas valvas.',
+    text: 'Moluscos têm corpo mole, não segmentado, com cabeça, pé muscular e massa visceral coberta pelo manto. Gastrópodes rastejam sobre o pé; bivalves têm concha de duas valvas e filtram partículas com as brânquias.',
+    detail: 'O manto secreta a concha, e é ele, não a concha, o caráter definidor do filo. Bivalves não têm rádula nem cabeça diferenciada.',
+    paint: frame => drawAtlasPieces(frame, 'return', amount => ({
+      snail: { dx: .02 * amount },
+      mussel: { scale: 1 + .035 * amount },
+    })).layout,
+    predict: { question: 'Que estrutura secreta a concha dos moluscos?', options: ['O manto', 'O pé'], right: 0, why: 'O manto é a dobra que cobre a massa visceral e produz a concha calcária.' },
+  },
+  {
+    art: molluscaArt, rail: 'Cefalópodes', title: ['Jato pelo', 'sifão'], number: 'Circulação fechada',
+    unit: 'Exceção no filo', label: 'Lula em corte', action: 'Rever o plano corporal',
+    anchor: [.84, .45], diagram: 'A água sai pelo sifão em direção à cabeça, e a lula avança com o manto à frente.',
+    text: 'Nos cefalópodes, o pé virou tentáculos ao redor da cabeça. A contração do manto expulsa água pelo sifão, e o jato empurra o animal no sentido oposto.',
+    detail: 'Lulas e polvos têm circulação fechada e o sistema nervoso mais desenvolvido entre os invertebrados. A concha da lula é interna e reduzida.',
+    paint: frame => {
+      const { ctx, progress, still, dark } = frame;
+      const { layout, follow } = drawAtlasPieces(frame, 'reset', amount => ({ squid: { dx: stage(amount, -.012, .012) } }));
+      const [a, b, c, d] = squidJet.map(point => follow('squid', point));
+      atlasFlow(ctx, [a, b, c, d], progress, dark ? blue : '#2f6f9a', still ? 1 : 3, still);
+      return layout;
+    },
+    predict: { question: 'Para que lado a lula se move quando expulsa água pelo sifão?', options: ['Para o lado oposto ao jato', 'Para o mesmo lado do jato'], right: 0, why: 'O jato empurra a água num sentido e o corpo no outro, por ação e reação.' },
+  },
+], true);
+
+const SEGMENTS = ['segment0', 'segment1', 'segment2', 'segment3', 'segment4', 'segment5'] as const;
+
+export const annelidaBiology = anatomyChapter('embriologia', 'Anelídeos', 'Metameria', 'a minhoca em corte', [
+  {
+    art: annelidaArt, rail: 'Metameria', title: ['Anéis', 'repetidos'], number: 'Septos',
+    unit: 'Câmaras celomáticas', label: 'Corte longitudinal', action: 'Ver o celoma',
+    anchor: [.3, .72], diagram: 'Os metâmeros do corte longitudinal se separam nos septos e voltam a se juntar.',
+    text: 'O corpo dos anelídeos é dividido em metâmeros. Septos internos separam as câmaras do celoma, e cada metâmero repete estruturas como nefrídios, gânglios e vasos.',
+    detail: 'Com as câmaras isoladas, a musculatura circular e a longitudinal se contraem em segmentos diferentes ao mesmo tempo. É essa onda peristáltica que faz a minhoca avançar.',
+    paint: frame => drawAtlasPieces(frame, 'return', amount => Object.fromEntries(
+      SEGMENTS.map((name, index) => [name, { dx: (index - 2.5) * .012 * amount }]),
+    )).layout,
+    predict: { question: 'O que separa as câmaras do celoma de um anelídeo?', options: ['Os septos', 'O clitelo'], right: 0, why: 'Os septos dividem o celoma em câmaras, uma por metâmero.' },
+  },
+  {
+    art: annelidaArt, rail: 'Celoma', title: ['Esqueleto', 'hidrostático'], number: 'Triblástico',
+    unit: 'Celomado', label: 'Corte transversal', action: 'Rever a metameria',
+    anchor: [.81, .72], diagram: 'O corte transversal mostra o tubo digestório no celoma, e a minhoca avança.',
+    text: 'O celoma cheio de líquido funciona como esqueleto hidrostático: a musculatura comprime o líquido e o segmento alonga ou encurta. O tubo digestório atravessa o celoma de ponta a ponta.',
+    detail: 'A minhoca é oligoqueta: tem poucas cerdas por segmento e clitelo, que secreta o casulo. Ao escavar, aera o solo, e seus coprólitos devolvem nutrientes às plantas.',
+    paint: frame => drawAtlasPieces(frame, 'return', amount => ({
+      worm: { dx: .02 * amount },
+      section: { scale: 1 + .04 * amount },
+    })).layout,
+    predict: { question: 'Que estrutura funciona como esqueleto hidrostático na minhoca?', options: ['O celoma cheio de líquido', 'O exoesqueleto de quitina'], right: 0, why: 'O líquido incompressível do celoma transmite a força dos músculos.' },
+  },
+], true);
+
+export const arthropodsBiology = anatomyChapter('embriologia', 'Artrópodes: insetos, crustáceos e miriápodes', 'Exoesqueleto', 'os artrópodes', [
+  {
+    art: arthropodArt, rail: 'Grupos', title: ['Apêndices', 'articulados'], number: '3 · 2 · muitos',
+    unit: 'Pares de patas e antenas', label: 'Gafanhoto, lagostim e lacraia', action: 'Ver a metamorfose',
+    anchor: [.5, .2], diagram: 'Inseto, crustáceo e miriápode se destacam um de cada vez.',
+    text: 'Insetos têm cabeça, tórax e abdome, três pares de patas e um par de antenas. Crustáceos têm dois pares de antenas e cefalotórax. Miriápodes têm o corpo em muitos segmentos.',
+    detail: 'O exoesqueleto de quitina protege e reduz a perda de água, mas não cresce: o crescimento exige mudas, as ecdises, controladas pela ecdisona. Lacraias têm um par de patas por segmento.',
+    paint: frame => drawAtlasPieces(frame, 'return', amount => Object.fromEntries(
+      (['grasshopper', 'crayfish', 'centipede'] as const).map((name, index) => [name, { scale: 1 + .05 * staggered(amount, index, 3, 0, 1, .5) }]),
+    )).layout,
+    predict: { question: 'Que grupo tem dois pares de antenas?', options: ['Crustáceos', 'Insetos'], right: 0, why: 'Dois pares de antenas são exclusivos dos crustáceos entre os artrópodes.' },
+  },
+  {
+    art: arthropodArt, rail: 'Metamorfose', title: ['Larva, pupa', 'e adulto'], number: 'Holometábolo',
+    unit: 'Desenvolvimento completo', label: 'Lagarta, pupa e borboleta', action: 'Rever os grupos',
+    anchor: [.78, .78], diagram: 'A lagarta avança até a pupa, e a borboleta abre as asas por último.',
+    text: 'Na metamorfose completa, a larva se alimenta e cresce, a pupa reorganiza o corpo e o adulto emerge com asas. A borboleta é holometábola.',
+    detail: 'Hemimetábolos, como o gafanhoto, têm ninfas parecidas com o adulto e não passam por pupa. Ametábolos não têm metamorfose.',
+    paint: frame => drawAtlasPieces(frame, 'reset', amount => ({
+      caterpillar: { dx: stage(amount, 0, .26, 0, .45), scale: stage(amount, 1, .32, 0, .45), opacity: stage(amount, 1, .56, .25, .45) },
+      pupa: { scale: stage(amount, 1, 1.08, .3, .6) },
+      butterfly: { scale: stage(amount, .82, 1, .5, .95), opacity: stage(amount, .6, 1, .5, .8) },
+    })).layout,
+    predict: { question: 'Que estágio existe só no desenvolvimento holometábolo?', options: ['A pupa', 'A ninfa'], right: 0, why: 'A pupa é o estágio de reorganização da metamorfose completa. A ninfa é dos hemimetábolos.' },
+  },
+], true);
