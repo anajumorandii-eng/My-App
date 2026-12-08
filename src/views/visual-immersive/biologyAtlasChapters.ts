@@ -818,3 +818,217 @@ export const eutrophicationBiology = anatomyChapter('ecologia', 'Eutrofização 
     paint: paintEutrophicLake,
   },
 ], true);
+
+// Genética — Segunda Lei de Mendel (segregação independente e cruzamento di-híbrido 9:3:3:1)
+const mendel2PullUpperLeft: AtlasCurve = [[.35, .31], [.24, .38], [.14, .44], [.06, .49]];
+const mendel2PullUpperRight: AtlasCurve = [[.66, .31], [.76, .38], [.86, .44], [.94, .49]];
+const mendel2PullLowerLeft: AtlasCurve = [[.36, .77], [.26, .68], [.16, .59], [.06, .51]];
+const mendel2PullLowerRight: AtlasCurve = [[.65, .77], [.75, .68], [.85, .59], [.94, .51]];
+
+function paintMendel2Assortment({ ctx, image, progress, still, dark }: AnatomyFrame) {
+  ctx.drawImage(image, 0, 0, 1, 1);
+  const pulse = .5 + .5 * Math.sin(progress * Math.PI * 2);
+  const pairAColor = dark ? amber : '#a45d0e';
+  const pairBColor = dark ? blue : '#1c5a82';
+
+  atlasFlow(ctx, mendel2PullUpperLeft, progress, pairAColor, still ? 1 : 2, still);
+  atlasFlow(ctx, mendel2PullUpperRight, (progress + .15) % 1, pairAColor, still ? 1 : 2, still);
+  atlasFlow(ctx, mendel2PullLowerLeft, (progress + .45) % 1, pairBColor, still ? 1 : 2, still);
+  atlasFlow(ctx, mendel2PullLowerRight, (progress + .6) % 1, pairBColor, still ? 1 : 2, still);
+
+  highlight(ctx, [.37, .49], pairAColor, .09, .16 + .14 * pulse);
+  highlight(ctx, [.38, .77], pairBColor, .10, .20 + .16 * pulse);
+  markFocusRing(ctx, image, [.38, .77], .095, pairBColor, still, pulse);
+}
+
+function paintMendel2Dihybrid({ ctx, image, progress, still, dark }: AnatomyFrame) {
+  ctx.drawImage(image, 0, 0, 1, 1);
+  const pulse = .5 + .5 * Math.sin(progress * Math.PI * 2);
+  const yellowColor = dark ? amber : '#9b5a0a';
+  const greenColor = dark ? '#b8e89e' : '#266939';
+
+  highlight(ctx, [.10, .12], yellowColor, .09, .14 + .10 * pulse);
+  highlight(ctx, [.38, .38], yellowColor, .09, .14 + .10 * pulse);
+  highlight(ctx, [.64, .63], greenColor, .09, .16 + .12 * pulse);
+  highlight(ctx, [.91, .89], greenColor, .11, .24 + .18 * pulse);
+  markFocusRing(ctx, image, [.91, .89], .095, greenColor, still, pulse);
+}
+
+export const mendelSecondLawBiology = anatomyChapter('genetica', 'Segunda Lei de Mendel', 'Segregação', 'os pares de cromossomos e ervilhas', [
+  {
+    art: '/visual-assets/biology-atlas/mendel2-assortment.webp',
+    rail: 'Meiose I',
+    title: ['Pares livres', 'na meiose I.'],
+    number: '1 : 1 : 1 : 1',
+    unit: 'Quatro tipos de gametas',
+    label: 'Par independente',
+    action: 'Ver proporção 9:3:3:1',
+    diagram: 'Dois pares distintos de cromossomos homólogos alinhados na metáfase I, cada par segregando-se independentemente para os polos.',
+    text: 'Genes situados em pares de cromossomos não homólogos separam-se de forma independente na meiose I. Um duplo heterozigoto (VvRr) forma quatro gametas equiprováveis: VR, Vr, vR e vr.',
+    detail: 'Essa segregação independente explica por que podemos decompor o cruzamento di-híbrido em dois cruzamentos da 1ª Lei e multiplicar as probabilidades de cada característica.',
+    anchor: [.38, .77],
+    paint: paintMendel2Assortment,
+    predict: {
+      question: 'Qual condição é indispensável para que um duplo heterozigoto AaBb produza gametas na proporção 1 : 1 : 1 : 1?',
+      options: ['Os genes A e B estarem em pares de cromossomos diferentes', 'Os alelos A e B apresentarem codominância completa'],
+      right: 0,
+      why: 'A segregação independente ocorre quando os loci estão em cromossomos não homólogos (ou suficientemente distantes para recombinação de 50%).',
+    },
+  },
+  {
+    art: '/visual-assets/biology-atlas/mendel2-dihybrid.webp',
+    rail: 'Di-híbrido F2',
+    title: ['Quatro tipos', 'na geração F2.'],
+    number: '9 : 3 : 3 : 1',
+    unit: 'Amarela/verde · lisa/rugosa',
+    label: 'Duplo recessivo (vvrr)',
+    action: 'Rever meiose I',
+    diagram: 'Matriz 4×4 de 16 ervilhas no cruzamento di-híbrido: 9 amarelas lisas, 3 amarelas rugosas, 3 verdes lisas e 1 verde rugosa.',
+    text: 'Cruzando dois di-híbridos (VvRr × VvRr), os quatro tipos de gametas recombinam-se em 16 possibilidades: 9 amarelas lisas, 3 amarelas rugosas, 3 verdes lisas e apenas 1/16 verde rugosa (vvrr).',
+    detail: 'Na prova, evite montar todo o quadro de Punnett: calcule cada característica isolada (3/4 × 3/4 = 9/16; 1/4 × 1/4 = 1/16) sempre que os genes forem independentes.',
+    anchor: [.91, .89],
+    paint: paintMendel2Dihybrid,
+  },
+], true);
+
+// Genética — Herança Sexual (cromossomos X e Y, hemizigose e transmissão ligada ao X)
+function paintSexLinkedXY({ ctx, image, progress, still, dark }: AnatomyFrame) {
+  ctx.drawImage(image, 0, 0, 1, 1);
+  const pulse = .5 + .5 * Math.sin(progress * Math.PI * 2);
+  const xLocusColor = dark ? amber : '#a45d0e';
+  const parColor = dark ? blue : '#1c5a82';
+  const sryColor = dark ? salmon : '#9a2f22';
+
+  highlight(ctx, [.17, .06], parColor, .07, .16 + .12 * pulse);
+  highlight(ctx, [.85, .06], parColor, .06, .16 + .12 * pulse);
+  highlight(ctx, [.85, .12], sryColor, .07, .18 + .14 * pulse);
+  highlight(ctx, [.18, .72], xLocusColor, .12, .24 + .18 * pulse);
+  markFocusRing(ctx, image, [.18, .72], .115, xLocusColor, still, pulse);
+}
+
+const carrierXToSon: AtlasCurve = [[.28, .44], [.44, .54], [.64, .63], [.81, .73]];
+const paternalYToSon: AtlasCurve = [[.78, .31], [.82, .45], [.85, .58], [.88, .71]];
+
+function paintSexLinkedTransmission({ ctx, image, progress, still, dark }: AnatomyFrame) {
+  ctx.drawImage(image, 0, 0, 1, 1);
+  const pulse = .5 + .5 * Math.sin(progress * Math.PI * 2);
+  const xCarrierColor = dark ? amber : '#a45d0e';
+  const yColor = dark ? salmon : '#9a2f22';
+
+  atlasFlow(ctx, carrierXToSon, progress, xCarrierColor, still ? 1 : 3, still);
+  atlasFlow(ctx, paternalYToSon, (progress + .3) % 1, yColor, still ? 1 : 2, still);
+
+  highlight(ctx, [.28, .38], xCarrierColor, .09, .18 + .14 * pulse);
+  highlight(ctx, [.86, .80], xCarrierColor, .13, .22 + .18 * pulse);
+  markFocusRing(ctx, image, [.86, .80], .12, xCarrierColor, still, pulse);
+}
+
+export const sexLinkedBiology = anatomyChapter('genetica', 'Herança Sexual', 'Cromossomos', 'os cromossomos X e Y', [
+  {
+    art: '/visual-assets/biology-atlas/sex-linked-xy.webp',
+    rail: 'Par X e Y',
+    title: ['Um X sem par', 'no homem XY.'],
+    number: 'XY · hemizigoto',
+    unit: 'Região exclusiva do X · SRY no Y',
+    label: 'Região exclusiva do X',
+    action: 'Ver transmissão',
+    diagram: 'Comparação entre o cromossomo X humano, longo e rico em genes não homólogos, e o cromossomo Y muito menor com a região SRY.',
+    text: 'O cromossomo X é muito maior que o Y e carrega centenas de genes sem correspondente no Y. Por ser hemizigoto (apenas um X), o homem expressa qualquer alelo recessivo ligado ao X, como no daltonismo e na hemofilia.',
+    detail: 'As pontas claras no topo formam a pequena região pseudoautossômica homóloga; abaixo dela, no Y, fica a região exclusiva com o gene SRY (herança holândrica, passada apenas de pai para filho).',
+    anchor: [.18, .72],
+    paint: paintSexLinkedXY,
+    predict: {
+      question: 'Um homem daltônico (herança recessiva ligada ao X) transmite o alelo do daltonismo para quais filhos?',
+      options: ['Para todas as filhas e nenhum filho homem', 'Para metade dos filhos homens e metade das filhas'],
+      right: 0,
+      why: 'O pai envia seu cromossomo Y aos filhos homens e seu único cromossomo X (com o alelo) a 100% das filhas.',
+    },
+  },
+  {
+    art: '/visual-assets/biology-atlas/sex-linked-inheritance.webp',
+    rail: 'Transmissão',
+    title: ['Portadora', 'e filho XY.'],
+    number: '50% dos filhos XY',
+    unit: 'Mãe XᴬXᵃ × Pai XᴬY',
+    label: 'Filho XY afetado',
+    action: 'Rever par X e Y',
+    diagram: 'Ovócito de mãe portadora (XᴬXᵃ) e espermatozoides X ou Y paternos originando filhas XX (normal e portadora) e filhos XY (normal e afetado).',
+    text: 'No cruzamento entre mãe portadora (XᴬXᵃ) e pai normal (XᴬY), nenhuma filha manifesta a condição, mas 50% dos filhos homens herdam o X com o alelo recessivo (faixa dourada) junto ao Y e expressam o fenótipo.',
+    detail: 'Em questões de Medicina, atenção à pergunta: a chance de nascer um filho afetado no total da prole é 1/4 (25%), mas, sabendo que é menino (XY), a probabilidade sobe para 1/2 (50%).',
+    anchor: [.86, .80],
+    paint: paintSexLinkedTransmission,
+  },
+], true);
+
+// Genética — Ligação Gênica (genes ligados sem permuta e crossing-over com mapa genético)
+const linkagePullLeft: AtlasCurve = [[.35, .35], [.26, .33], [.18, .31], [.10, .28]];
+const linkagePullRight: AtlasCurve = [[.66, .35], [.75, .33], [.83, .31], [.91, .28]];
+
+function paintLinkageCoupled({ ctx, image, progress, still, dark }: AnatomyFrame) {
+  ctx.drawImage(image, 0, 0, 1, 1);
+  const pulse = .5 + .5 * Math.sin(progress * Math.PI * 2);
+  const locusColor = dark ? amber : '#a45d0e';
+  const spindleColor = dark ? blue : '#1c5a82';
+
+  atlasFlow(ctx, linkagePullLeft, progress, locusColor, still ? 1 : 2, still);
+  atlasFlow(ctx, linkagePullRight, (progress + .35) % 1, spindleColor, still ? 1 : 2, still);
+
+  highlight(ctx, [.36, .75], locusColor, .12, .22 + .16 * pulse);
+  highlight(ctx, [.65, .75], spindleColor, .11, .16 + .12 * pulse);
+  markFocusRing(ctx, image, [.36, .75], .105, locusColor, still, pulse);
+}
+
+const chiasmaRedToBlue: AtlasCurve = [[.36, .34], [.45, .46], [.59, .62], [.62, .88]];
+const chiasmaBlueToRed: AtlasCurve = [[.65, .34], [.56, .46], [.42, .62], [.38, .88]];
+
+function paintLinkageRecombination({ ctx, image, progress, still, dark }: AnatomyFrame) {
+  ctx.drawImage(image, 0, 0, 1, 1);
+  const pulse = .5 + .5 * Math.sin(progress * Math.PI * 2);
+  const swapGold = dark ? amber : '#a45d0e';
+  const swapBlue = dark ? blue : '#1c5a82';
+
+  atlasFlow(ctx, chiasmaRedToBlue, progress, swapGold, still ? 1 : 3, still);
+  atlasFlow(ctx, chiasmaBlueToRed, (progress + .45) % 1, swapBlue, still ? 1 : 3, still);
+
+  highlight(ctx, [.50, .52], swapGold, .14, .24 + .18 * pulse);
+  highlight(ctx, [.38, .89], swapGold, .09, .18 + .14 * pulse);
+  highlight(ctx, [.62, .89], swapBlue, .09, .18 + .14 * pulse);
+  markFocusRing(ctx, image, [.50, .52], .14, swapGold, still, pulse);
+}
+
+export const geneticLinkageBiology = anatomyChapter('genetica', 'Ligação Gênica', 'Linkage', 'os cromossomos homólogos', [
+  {
+    art: '/visual-assets/biology-atlas/linkage-coupled.webp',
+    rail: 'Sem permuta',
+    title: ['Genes juntos', 'no mesmo par.'],
+    number: '50% · 50%',
+    unit: 'Só gametas parentais',
+    label: 'Loci próximos (cis)',
+    action: 'Ver crossing-over',
+    diagram: 'Par de cromossomos homólogos paralelos com dois loci muito próximos no mesmo braço migrando juntos sem crossing-over.',
+    text: 'Quando dois genes ocupam loci próximos no mesmo cromossomo, tendem a ser herdados em bloco (ligação gênica). Sem permutação, um heterozigoto AB/ab forma apenas dois tipos de gametas parentais (50% AB e 50% ab).',
+    detail: 'Em cruzamentos-teste, o desvio da proporção 1 : 1 : 1 : 1 (com duas classes muito maiores e duas menores, ou apenas duas) denuncia que os genes estão ligados no mesmo cromossomo.',
+    anchor: [.36, .75],
+    paint: paintLinkageCoupled,
+    predict: {
+      question: 'Num cruzamento-teste de AaBb (em cis, AB/ab) com 16% de recombinação, qual é a distância genética entre os genes A e B?',
+      options: ['16 unidades de recombinação (16 cM)', '8 unidades de recombinação (8 cM)'],
+      right: 0,
+      why: 'A distância em centimorgans (UR) corresponde à soma das duas classes recombinantes minoritárias (8% Ab + 8% aB = 16 UR).',
+    },
+  },
+  {
+    art: '/visual-assets/biology-atlas/linkage-recombination.webp',
+    rail: 'Recombinação',
+    title: ['Quiasma e', 'recombinação.'],
+    number: 'UR ≤ 50%',
+    unit: 'Parentais > recombinantes',
+    label: 'Quiasma (permuta)',
+    action: 'Rever genes ligados',
+    diagram: 'Par de homólogos formando quiasma entre dois loci distantes, gerando duas cromátides externas parentais intactas e duas internas recombinantes.',
+    text: 'Se ocorre crossing-over no paquíteno entre os dois loci, as cromátides internas trocam segmentos formando gametas recombinantes (Ab e aB), enquanto as externas permanecem parentais (AB e ab) em maior proporção.',
+    detail: 'Quanto maior a distância física entre dois genes no cromossomo, maior a chance de permuta entre eles — mas a taxa de recombinação nunca ultrapassa 50%, limite em que já equivale à segregação independente.',
+    anchor: [.50, .52],
+    paint: paintLinkageRecombination,
+  },
+], true);

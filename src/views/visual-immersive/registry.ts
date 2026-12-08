@@ -122,6 +122,9 @@ const biologyAtlasScenes = {
   'summary-biologia-alelos-multiplos-e-heranca-dos-grupos-sanguineos': anatomyScene(() => import('./biologyAtlasChapters').then(m => m.aboBloodGroupsBiology)),
   'bio-ecologia-ciclo-carbono': anatomyScene(() => import('./biologyAtlasChapters').then(m => m.carbonCycleBiology)),
   'bio-ecologia-eutrofizacao': anatomyScene(() => import('./biologyAtlasChapters').then(m => m.eutrophicationBiology)),
+  'summary-biologia-segunda-lei-de-mendel': anatomyScene(() => import('./biologyAtlasChapters').then(m => m.mendelSecondLawBiology)),
+  'summary-biologia-heranca-sexual': anatomyScene(() => import('./biologyAtlasChapters').then(m => m.sexLinkedBiology)),
+  'summary-biologia-ligacao-genica': anatomyScene(() => import('./biologyAtlasChapters').then(m => m.geneticLinkageBiology)),
 };
 
 export const hasAnatomyImmersion = (chapterId: string) => Object.hasOwn(anatomyScenes, chapterId);
