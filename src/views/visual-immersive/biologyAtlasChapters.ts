@@ -2575,3 +2575,288 @@ export const lifeCyclesBiology = anatomyChapter('embriologia', 'Ciclos de vida',
     predict: { question: 'Como o protalo forma gametas?', options: ['Por mitose', 'Por meiose'], right: 0, why: 'O protalo já é haploide: a redução aconteceu antes, na formação do esporo.' },
   },
 ], true);
+
+const bryoArt = '/visual-assets/biology-atlas/botany-bryo-pterido.webp';
+const seedPlantArt = '/visual-assets/biology-atlas/botany-gymno-angio.webp';
+const histologyArt = '/visual-assets/biology-atlas/botany-plant-histology.webp';
+const leafSectionArt = '/visual-assets/biology-atlas/botany-leaf-cross-section.webp';
+const xylemArt = '/visual-assets/biology-atlas/botany-xylem-cohesion.webp';
+const phloemArt = '/visual-assets/biology-atlas/botany-phloem-munch.webp';
+const hormoneArt = '/visual-assets/biology-atlas/botany-plant-hormones.webp';
+
+/** Cada fluxo da lista passa com um deslocamento de fase próprio. */
+function flows(frame: AnatomyFrame, paths: readonly AtlasCurve[], color: string) {
+  const { ctx, progress, still } = frame;
+  paths.forEach((path, index) => atlasFlow(ctx, path, (progress + index / paths.length) % 1, color, still ? 1 : 2, still));
+}
+const waterOf = (frame: AnatomyFrame) => frame.dark ? blue : '#2f6f9a';
+const sugarOf = (frame: AnatomyFrame) => frame.dark ? amber : '#9a6a1c';
+
+const BRYO_PIECES = ['moss', 'fern', 'pinna', 'prothallus', 'capsule'];
+const capsuleSpores: readonly AtlasCurve[] = [
+  [[.87, .31], [.86, .25], [.84, .19], [.81, .14]],
+  [[.9, .31], [.92, .25], [.95, .2], [.98, .16]],
+];
+const fernSap: AtlasCurve = [[.345, .84], [.36, .6], [.39, .35], [.45, .05]];
+const prothallusSwim: AtlasCurve = [[.69, .72], [.68, .68], [.67, .64], [.66, .6]];
+
+export const bryophytesPteridophytesBiology = anatomyChapter('embriologia', 'Plantas terrestres I: briófitas e pteridófitas', 'Conquista da terra', 'o musgo e a samambaia', [
+  {
+    art: bryoArt, rail: 'Briófitas', title: ['Gametófito', 'dominante'], number: 'Sem vasos',
+    unit: 'Rizoide, cauloide e filoide', label: 'Musgo e cápsula', action: 'Ver a samambaia',
+    anchor: [.14, .6], diagram: 'O musgo e a cápsula se destacam; os esporos saem por entre os dentes do perístoma.',
+    text: 'Nos musgos, a planta verde que se vê é o gametófito, haploide. O esporófito é a haste com a cápsula, pequeno e preso a ele.',
+    detail: 'Sem xilema e floema verdadeiros, a água passa de célula a célula, o que limita o porte a poucos centímetros. Na cápsula, a meiose forma os esporos.',
+    paint: frame => {
+      const { layout } = focusPieces(frame, BRYO_PIECES, ['moss', 'capsule']);
+      flows(frame, capsuleSpores, sugarOf(frame));
+      return layout;
+    },
+    predict: { question: 'Por que os musgos são pequenos?', options: ['Não têm vasos condutores', 'Não fazem fotossíntese'], right: 0, why: 'Sem xilema, a água só avança por difusão de célula a célula.' },
+  },
+  {
+    art: bryoArt, rail: 'Pteridófitas', title: ['Vasos', 'e fronde'], number: 'Xilema',
+    unit: 'Esporófito dominante', label: 'Samambaia e protalo', action: 'Rever o musgo',
+    anchor: [.4, .45], diagram: 'A seiva sobe pelos vasos da fronde. No protalo, o anterozoide nada até a oosfera.',
+    text: 'As samambaias têm xilema e floema, raiz, caule e folha verdadeiros. A planta grande é o esporófito; o gametófito é o protalo, pequeno e independente.',
+    detail: 'Musgos e samambaias ainda dependem de água para a fecundação: o anterozoide flagelado precisa de um filme líquido para chegar à oosfera.',
+    paint: frame => {
+      const { layout } = focusPieces(frame, BRYO_PIECES, ['fern', 'pinna', 'prothallus']);
+      flows(frame, [fernSap, prothallusSwim], waterOf(frame));
+      return layout;
+    },
+    predict: { question: 'O que musgos e samambaias ainda exigem para a fecundação?', options: ['Água líquida', 'Insetos polinizadores'], right: 0, why: 'O anterozoide é flagelado e nada até a oosfera.' },
+  },
+], true);
+
+const pollination: readonly AtlasCurve[] = [
+  [[.5, .3], [.52, .25], [.545, .22], [.565, .22]],
+  [[.58, .38], [.58, .31], [.575, .26], [.567, .23]],
+];
+
+export const seedPlantsBiology = anatomyChapter('embriologia', 'Plantas terrestres II: gimnospermas e angiospermas', 'Semente', 'a pinha, a flor e o fruto', [
+  {
+    art: seedPlantArt, rail: 'Gimnospermas', title: ['Semente', 'nua'], number: 'Sem fruto',
+    unit: 'Semente sobre a escama', label: 'Pinha e sementes', action: 'Ver a flor',
+    anchor: [.13, .5], diagram: 'As sementes saem de entre as escamas da pinha e caem ao lado.',
+    text: 'Nas gimnospermas, a semente fica exposta sobre as escamas do estróbilo, sem fruto em volta. O pólen leva o gameta masculino pelo vento, sem precisar de água.',
+    detail: 'O tubo polínico entrega o gameta ao óvulo. A semente guarda o embrião com reserva, e ele espera o momento de germinar. O pinhão da araucária é uma semente.',
+    paint: frame => drawAtlasPieces(frame, 'reset', amount => ({
+      seedA: { dx: -.05 * (1 - staggered(amount, 0, 2, 0, 1, .6)), dy: -.35 * (1 - staggered(amount, 0, 2, 0, 1, .6)) },
+      seedB: { dx: -.07 * (1 - staggered(amount, 1, 2, 0, 1, .6)), dy: -.4 * (1 - staggered(amount, 1, 2, 0, 1, .6)) },
+      flower: { opacity: .7 }, apple: { opacity: .7 },
+    })).layout,
+    predict: { question: 'Por que o pinhão não é um fruto?', options: ['É uma semente nua, sem ovário em volta', 'Porque não tem embrião'], right: 0, why: 'Gimnosperma não forma fruto: a semente fica exposta na escama.' },
+  },
+  {
+    art: seedPlantArt, rail: 'Angiospermas', title: ['Ovário', 'vira fruto'], number: 'Fruto',
+    unit: 'Ovário desenvolvido', label: 'Flor e fruto', action: 'Rever a pinha',
+    anchor: [.86, .5], diagram: 'O pólen sai das anteras e chega ao estigma. Ao lado, a maçã em corte mostra as sementes dentro do fruto.',
+    text: 'Nas angiospermas, o óvulo fica dentro do ovário da flor. Depois da fecundação, o óvulo vira semente e o ovário vira fruto, que a envolve.',
+    detail: 'A dupla fecundação forma o zigoto e o endosperma triploide. Na maçã, a parte carnosa vem do receptáculo; é um pseudofruto.',
+    paint: frame => {
+      const { layout } = focusPieces(frame, ['cone', 'seedA', 'seedB', 'flower', 'apple'], ['flower', 'apple']);
+      flows(frame, pollination, sugarOf(frame));
+      return layout;
+    },
+    predict: { question: 'Que parte da flor forma o fruto?', options: ['O ovário', 'As pétalas'], right: 0, why: 'Depois da fecundação, a parede do ovário se desenvolve e envolve as sementes.' },
+  },
+], true);
+
+const TRUNK_CENTER: AtlasPoint = [.79, .495];
+const cambiumFlows: readonly AtlasCurve[] = [0, 1, 2, 3, 4, 5].flatMap(index => {
+  const angle = index * Math.PI / 3 + .3;
+  const at = (r: number): AtlasPoint => [TRUNK_CENTER[0] + Math.cos(angle) * r * .135, TRUNK_CENTER[1] + Math.sin(angle) * r * .32];
+  return [[at(1.02), at(.92), at(.82), at(.72)], [at(1.05), at(1.1), at(1.15), at(1.2)]] as AtlasCurve[];
+});
+
+export const plantHistologyBiology = anatomyChapter('embriologia', 'Histologia e morfologia vegetal', 'Tecidos', 'o ápice, a raiz e o caule', [
+  {
+    art: histologyArt, rail: 'Meristemas', title: ['Pontas', 'que crescem'], number: 'Apical',
+    unit: 'Crescimento em comprimento', label: 'Ápice do caule e da raiz', action: 'Ver o caule em corte',
+    anchor: [.2, .2], diagram: 'O ápice do caule e a ponta da raiz se alongam a partir dos meristemas; o caule em corte recua.',
+    text: 'Meristemas são tecidos de células indiferenciadas que se dividem sem parar. Os apicais, nas pontas do caule e da raiz, fazem a planta crescer em comprimento.',
+    detail: 'Na raiz, a coifa protege o meristema enquanto ele empurra o solo. Os pelos absorventes surgem logo acima, na zona de maturação.',
+    paint: frame => drawAtlasPieces(frame, 'return', amount => ({
+      shoot: { scale: 1 + .05 * amount, pivot: [.17, .95] },
+      root: { scale: 1 + .05 * amount, pivot: [.465, .03] },
+      trunk: { scale: 1 - .04 * amount, opacity: 1 - .36 * amount },
+    })).layout,
+    predict: { question: 'Que tecido faz a raiz crescer em comprimento?', options: ['O meristema apical', 'O súber'], right: 0, why: 'O crescimento em comprimento vem das divisões no ápice, protegido pela coifa.' },
+  },
+  {
+    art: histologyArt, rail: 'Câmbio', title: ['Anéis', 'do câmbio'], number: 'Câmbio',
+    unit: 'Crescimento em espessura', label: 'Caule em corte', action: 'Rever os ápices',
+    anchor: [.79, .2], diagram: 'Do anel do câmbio, o lenho se forma para dentro e o floema para fora.',
+    text: 'O câmbio vascular é um meristema secundário em anel. Para dentro forma xilema, o lenho; para fora, floema. Cada estação deixa um anel no tronco.',
+    detail: 'O felogênio, mais externo, forma a casca de súber. Os raios, que cruzam o lenho, levam substâncias no sentido radial.',
+    paint: frame => {
+      const { layout } = focusPieces(frame, ['shoot', 'root', 'trunk'], ['trunk']);
+      flows(frame, cambiumFlows, sugarOf(frame));
+      return layout;
+    },
+    predict: { question: 'Para que lado o câmbio forma o xilema?', options: ['Para dentro', 'Para fora'], right: 0, why: 'Xilema para dentro, floema para fora: por isso o lenho ocupa quase todo o tronco.' },
+  },
+], true);
+
+const stomataIn: readonly AtlasCurve[] = [
+  [[.135, .92], [.135, .84], [.14, .74], [.16, .62]],
+  [[.49, .92], [.49, .84], [.5, .74], [.52, .62]],
+];
+const sunlight: readonly AtlasCurve[] = [.2, .4, .62].map(x => [[x, .0], [x, .1], [x, .2], [x, .32]] as const);
+const guardWater: readonly AtlasCurve[] = [
+  [[.79, .25], [.81, .24], [.83, .24], [.85, .25]],
+  [[.97, .25], [.95, .24], [.93, .24], [.91, .25]],
+];
+
+export const stemsLeavesBiology = anatomyChapter('embriologia', 'Morfofisiologia vegetal: caules e folhas', 'Folha', 'a folha em corte e os estômatos', [
+  {
+    art: leafSectionArt, rail: 'Mesofilo', title: ['Luz em', 'cima'], number: 'Paliçádico',
+    unit: 'Cloroplastos voltados à luz', label: 'Folha em corte', action: 'Ver os estômatos',
+    anchor: [.3, .32], diagram: 'A luz entra por cima, no paliçádico. O CO₂ entra pelos estômatos de baixo e se espalha pelos espaços do lacunoso.',
+    text: 'O limbo é fino e largo para captar luz. Embaixo da epiderme superior, o parênquima paliçádico concentra cloroplastos; o lacunoso, com espaços de ar, distribui o CO₂.',
+    detail: 'A nervura central leva xilema para cima e floema para baixo. A cutícula reduz a perda de água, e os estômatos ficam mais na face inferior.',
+    paint: frame => {
+      const { layout } = focusPieces(frame, ['leaf', 'open', 'closed'], ['leaf']);
+      flows(frame, sunlight, sugarOf(frame));
+      flows(frame, stomataIn, waterOf(frame));
+      return layout;
+    },
+    predict: { question: 'Por que o paliçádico fica logo abaixo da epiderme superior?', options: ['É onde chega mais luz', 'É onde entra o CO₂'], right: 0, why: 'A luz vem de cima; o CO₂ entra pelos estômatos da face inferior.' },
+  },
+  {
+    art: leafSectionArt, rail: 'Estômatos', title: ['Abre com', 'turgor'], number: 'K⁺ e água',
+    unit: 'Células-guarda túrgidas', label: 'Estômato aberto e fechado', action: 'Rever a folha',
+    anchor: [.88, .5], diagram: 'A água entra nas células-guarda do estômato de cima, que fica aberto. O de baixo, murcho, fica fechado.',
+    text: 'As células-guarda acumulam potássio, a água entra por osmose e elas incham. Como a parede voltada ao ostíolo é mais grossa, elas se curvam e o poro abre.',
+    detail: 'Luz e pouco CO₂ abrem o estômato; falta de água e ácido abscísico o fecham. Abrir para o CO₂ sempre custa água.',
+    paint: frame => {
+      const { layout } = focusPieces(frame, ['leaf', 'open', 'closed'], ['open', 'closed']);
+      flows(frame, guardWater, waterOf(frame));
+      return layout;
+    },
+    predict: { question: 'O que faz as células-guarda incharem?', options: ['Água que entra depois do potássio', 'Gás carbônico que entra no poro'], right: 0, why: 'O potássio entra ativamente e a água segue por osmose, deixando as células túrgidas.' },
+  },
+], true);
+
+const VESSEL_X = [.497, .567, .613];
+const vesselWater: readonly AtlasCurve[] = VESSEL_X.map(x => [[x, .93], [x, .65], [x, .38], [x, .1]] as const);
+const transpiration: readonly AtlasCurve[] = [
+  [[.89, .63], [.88, .55], [.86, .48], [.84, .42]],
+  [[.95, .68], [.96, .6], [.97, .52], [.99, .46]],
+];
+const ROOT_CENTER: AtlasPoint = [.272, .5];
+const rootUptake: readonly AtlasCurve[] = [0, 1, 2, 3, 4].map(index => {
+  const angle = index * Math.PI * 2 / 5 + .4;
+  const at = (r: number): AtlasPoint => [ROOT_CENTER[0] + Math.cos(angle) * r * .11, ROOT_CENTER[1] + Math.sin(angle) * r * .32];
+  return [at(1), at(.75), at(.5), at(.25)];
+});
+
+export const transpirationBiology = anatomyChapter('embriologia', 'Traqueófitas: transpiração e reposição rápida de água', 'Tensão-coesão', 'a raiz, os vasos e a folha', [
+  {
+    art: xylemArt, rail: 'Xilema', title: ['A folha', 'puxa a água'], number: 'Coesão',
+    unit: 'Pontes de hidrogênio na coluna', label: 'Vasos e folha', action: 'Ver a raiz',
+    anchor: [.56, .5], diagram: 'O vapor sai pelos estômatos e a coluna de água sobe pelos três vasos, puxada de cima.',
+    text: 'A transpiração nas folhas cria uma tensão no topo da coluna de água. Como as moléculas se mantêm unidas por coesão, a coluna inteira sobe pelo xilema.',
+    detail: 'Os elementos de vaso são células mortas, ocas, com espessamento de lignina em anel ou espiral, que resiste ao colapso sob tensão. A planta não gasta ATP nesse transporte.',
+    paint: frame => {
+      const { layout } = focusPieces(frame, ['root', 'vessels', 'leaf'], ['vessels', 'leaf']);
+      flows(frame, [...vesselWater, ...transpiration], waterOf(frame));
+      return layout;
+    },
+    predict: { question: 'O que move a seiva bruta numa árvore alta?', options: ['A tensão criada pela transpiração', 'O bombeamento ativo das células do vaso'], right: 0, why: 'Os vasos são células mortas; a força vem da evaporação nas folhas, transmitida pela coesão.' },
+  },
+  {
+    art: xylemArt, rail: 'Raiz', title: ['Água entra', 'pela raiz'], number: 'Endoderme',
+    unit: 'Estrias de Caspary', label: 'Raiz em corte', action: 'Rever os vasos',
+    anchor: [.272, .5], diagram: 'A água entra pelos pelos absorventes e atravessa o córtex até o cilindro central.',
+    text: 'Os pelos absorventes aumentam a superfície de entrada. A água cruza o córtex até a endoderme, cujas estrias de Caspary obrigam tudo a passar pelas células.',
+    detail: 'Essa passagem obrigatória deixa a raiz escolher os íons. Com pouca transpiração, a pressão radicular empurra a coluna e causa a gutação.',
+    paint: frame => {
+      const { layout } = focusPieces(frame, ['root', 'vessels', 'leaf'], ['root']);
+      flows(frame, rootUptake, waterOf(frame));
+      return layout;
+    },
+    predict: { question: 'Para que servem as estrias de Caspary?', options: ['Obrigar a água a passar pelas células', 'Armazenar amido'], right: 0, why: 'Elas bloqueiam o caminho entre as paredes, e a raiz controla o que entra no cilindro central.' },
+  },
+], true);
+
+const leafSugar: readonly AtlasCurve[] = [
+  [[.21, .08], [.2, .3], [.19, .55], [.185, .78]],
+  [[.1, .45], [.13, .5], [.16, .58], [.185, .66]],
+  [[.29, .4], [.26, .48], [.22, .56], [.19, .64]],
+  [[.185, .78], [.175, .84], [.165, .9], [.155, .96]],
+];
+const stemSugar: readonly AtlasCurve[] = [.483, .508].map(x => [[x, .1], [x, .3], [x, .45], [x, .6]] as const);
+const tuberSugar: AtlasCurve = [[.83, .05], [.83, .2], [.825, .35], [.82, .5]];
+
+export const phloemBiology = anatomyChapter('embriologia', 'Fisiologia vegetal: transporte no floema', 'Fluxo por pressão', 'a folha, o caule e a raiz', [
+  {
+    art: phloemArt, rail: 'Fonte', title: ['Açúcar', 'entra'], number: 'Sacarose',
+    unit: 'Carregada com ATP na fonte', label: 'Folha-fonte', action: 'Ver o dreno',
+    anchor: [.19, .5], diagram: 'A sacarose produzida na folha corre pelas nervuras até o pecíolo.',
+    text: 'Na folha, a fonte, a sacarose é carregada com gasto de ATP para o tubo crivado. O soluto baixa o potencial hídrico, a água entra do xilema e a pressão sobe.',
+    detail: 'É a hipótese de Münch: o floema anda por diferença de pressão entre fonte e dreno, não por gravidade, e pode correr para cima ou para baixo.',
+    paint: frame => {
+      const { layout } = focusPieces(frame, ['leaf', 'stem', 'tuber'], ['leaf']);
+      flows(frame, leafSugar, sugarOf(frame));
+      return layout;
+    },
+    predict: { question: 'Por que a água entra no tubo crivado da folha?', options: ['O açúcar carregado baixa o potencial hídrico', 'A raiz a empurra para cima'], right: 0, why: 'Com sacarose dentro, a água segue por osmose e eleva a pressão na fonte.' },
+  },
+  {
+    art: phloemArt, rail: 'Dreno', title: ['Pressão', 'leva ao dreno'], number: 'Anelamento',
+    unit: 'O açúcar para acima do anel', label: 'Caule anelado e raiz', action: 'Rever a fonte',
+    anchor: [.82, .55], diagram: 'O açúcar desce pela casca do caule e para no anel, onde o caule incha. Na raiz tuberosa, ele chega e é guardado.',
+    text: 'No dreno, a raiz tuberosa, a sacarose sai do floema e a pressão cai. A diferença de pressão empurra a seiva elaborada da fonte para o dreno.',
+    detail: 'O anel de Malpighi remove a casca com o floema: o açúcar se acumula acima do corte e a raiz, sem receber, acaba morrendo. O xilema, mais interno, continua intacto.',
+    paint: frame => {
+      const { layout } = focusPieces(frame, ['leaf', 'stem', 'tuber'], ['stem', 'tuber']);
+      flows(frame, [...stemSugar, tuberSugar], sugarOf(frame));
+      return layout;
+    },
+    predict: { question: 'Por que a casca incha acima de um anel de Malpighi?', options: ['O açúcar do floema para ali', 'A água do xilema vaza ali'], right: 0, why: 'O anel corta o floema, e a seiva elaborada que desce se acumula logo acima.' },
+  },
+], true);
+
+const sideLight: readonly AtlasCurve[] = [
+  [[.17, .14], [.19, .17], [.21, .2], [.23, .23]],
+  [[.17, .3], [.19, .3], [.21, .29], [.23, .28]],
+];
+const shadedAuxin: AtlasCurve = [[.27, .22], [.31, .27], [.34, .36], [.34, .5]];
+const ethylene: AtlasCurve = [[.6, .45], [.56, .45], [.52, .46], [.49, .47]];
+
+export const plantHormonesBiology = anatomyChapter('embriologia', 'Fisiologia vegetal: hormônios vegetais', 'Hormônios', 'as plântulas, os frutos e o estômato', [
+  {
+    art: hormoneArt, rail: 'Auxina', title: ['Luz de', 'um lado'], number: 'Fototropismo',
+    unit: 'A auxina migra para a sombra', label: 'Plântula curvada', action: 'Ver o amadurecimento',
+    anchor: [.3, .4], diagram: 'A luz chega pela esquerda. A auxina desce pelo lado sombreado, que cresce mais e curva a plântula para a luz.',
+    text: 'A auxina é feita no ápice e desce do ápice para a base. Sob luz lateral, ela se acumula no lado escuro, que se alonga mais, e o caule se curva para a luz.',
+    detail: 'A mesma dose que alonga o caule inibe a raiz. A auxina do ápice também inibe as gemas laterais: é a dominância apical, quebrada pela poda.',
+    paint: frame => {
+      const { layout } = focusPieces(frame, ['upright', 'bent', 'green', 'ripe', 'stoma'], ['upright', 'bent']);
+      flows(frame, sideLight, sugarOf(frame));
+      flows(frame, [shadedAuxin], frame.dark ? salmon : '#8e2d25');
+      return layout;
+    },
+    predict: { question: 'Para que lado da plântula a auxina migra sob luz lateral?', options: ['Para o lado sombreado', 'Para o lado iluminado'], right: 0, why: 'O lado escuro, com mais auxina, se alonga mais e curva o caule para a luz.' },
+  },
+  {
+    art: hormoneArt, rail: 'Etileno e ABA', title: ['Gás que', 'amadurece'], number: 'Etileno',
+    unit: 'O único hormônio gasoso', label: 'Frutos e estômato', action: 'Rever a plântula',
+    anchor: [.66, .55], diagram: 'O etileno sai do fruto maduro e chega ao verde. O estômato fechado mostra a ação do ácido abscísico.',
+    text: 'O etileno é um gás: difunde-se pelo ar e faz os frutos vizinhos amadurecerem. Como o fruto maduro produz mais etileno, o processo se acelera sozinho.',
+    detail: 'O ácido abscísico é o hormônio do estresse: fecha os estômatos na seca e mantém a dormência de sementes e gemas.',
+    paint: frame => {
+      const { layout } = drawAtlasPieces(frame, 'return', amount => ({
+        upright: { scale: 1 - .04 * amount, opacity: 1 - .36 * amount },
+        bent: { scale: 1 - .04 * amount, opacity: 1 - .36 * amount },
+        ripe: { scale: 1 + .04 * amount },
+        green: { scale: 1 + .02 * amount },
+      }));
+      flows(frame, [ethylene], sugarOf(frame));
+      return layout;
+    },
+    predict: { question: 'Por que um fruto maduro faz os vizinhos amadurecerem?', options: ['Libera etileno, que é um gás', 'Libera auxina pelas raízes'], right: 0, why: 'O etileno se espalha pelo ar e dispara o amadurecimento nos frutos próximos.' },
+  },
+], true);

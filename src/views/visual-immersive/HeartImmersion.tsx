@@ -6,6 +6,9 @@ import { chambers, valves, type HeartView } from './heartCutaway';
 import { HEART_WARP } from './atlasRelief';
 import { useAtlasReliefs } from './useAtlasReliefs';
 import { cycleAt, MOMENTS, seekCycle, type MomentId } from './cardiacCycle';
+import { HEART_POINTS, loadHeart3d, type Heart3d, type HeartPointName } from './heartModel3d';
+import { connectProjectedLabel, measureProjectedDiagram } from './immersiveLayout';
+import { PLATE_PARTICLES, paintBackdrop } from './immersiveStage';
 import './HeartImmersion.css';
 
 const HEART_ART = ['/visual-assets/heart-anatomy/heart-atlas-cutaway.webp'] as const;
@@ -113,6 +116,22 @@ export default function HeartImmersion() {
     state.setZoomed(true);
   };
 
+  // O coração em 3D. Enquanto o modelo carrega, e em navegador sem WebGL, a
+  // cena mostra a ilustração em relevo, com os mesmos rótulos e etapas.
+  const heart3d = useRef<Heart3d | null>(null);
+  useEffect(() => {
+    const controller = new AbortController();
+    loadHeart3d(controller.signal).then(model => {
+      if (controller.signal.aborted) model.dispose();
+      else heart3d.current = model;
+    }).catch(() => undefined);
+    return () => {
+      controller.abort();
+      heart3d.current?.dispose();
+      heart3d.current = null;
+    };
+  }, []);
+
   useEffect(() => {
     const illustration = new Image();
     illustration.src = HEART_ART[0];
@@ -125,8 +144,10 @@ export default function HeartImmersion() {
 
   const refs = useImmersiveCanvas({
     state,
-    // O limite é o mesmo ±0,3 rad de `heartDrawing.ts`; o passo cobre o arco em quatro toques.
-    camera: { rotation: .14, tilt: .06, yawLimit: .3, turnStep: .15 },
+    // Em 3D o coração gira até mostrar o lado de fora, sem o corte; a
+    // ilustração em relevo, usada enquanto o modelo carrega, limita o próprio
+    // giro a ±0,3 rad em `heartDrawing.ts`.
+    camera: { rotation: .14, tilt: .06, yawLimit: 1.2, turnStep: .3 },
     variant: active.model,
     draw: frame => {
       const timing = clock.current;
@@ -140,6 +161,33 @@ export default function HeartImmersion() {
       if (beat.moment.id !== timing.moment) {
         timing.moment = beat.moment.id;
         setMoment(timing.moment);
+      }
+      const model = heart3d.current;
+      const shell = refs.shell.current;
+      if (model && shell) {
+        paintBackdrop(frame, PLATE_PARTICLES);
+        const focus = Math.min(1, Math.max(0, (frame.zoom - 1) * 4));
+        const diagram = measureProjectedDiagram(shell, frame.width, 340 + focus * 120, 520 + focus * 150);
+        const named = (label: string | undefined, fallback: HeartPointName) =>
+          label && label in HEART_POINTS ? label as HeartPointName : fallback;
+        const result = model.paint(frame.ctx, diagram, {
+          view: active.model,
+          focus,
+          focusPoint: named(selected?.label, 'Mitral'),
+          labelPoint: named(selected?.label ?? (showCycle ? 'Mitral' : active.label), 'Miocárdio'),
+          beat,
+          dragYaw: frame.rotation - .14,
+          dragPitch: frame.tilt - .06,
+          elapsed: frame.elapsed,
+          delta: frame.delta,
+          ease: frame.ease,
+          still: frame.still,
+        });
+        if (result) {
+          connectProjectedLabel(frame.ctx, frame.pal, shell, hotspot.current, diagram, result.label, 12, frame);
+          mitralBounds.current = result.mitral;
+          return;
+        }
       }
       mitralBounds.current = paintHeart(frame, active.model, refs.shell.current, hotspot.current,
         reliefs.current.get(HEART_ART[0]), atlas.current, selected, beat);
@@ -215,7 +263,7 @@ export default function HeartImmersion() {
       </div>}
     </ImmersiveShell>
     <p className="mt-2 text-xs">
-      Relevo calculado a partir da própria ilustração · <a className="underline" href="/visual-assets/heart-anatomy/ATTRIBUTION.md">créditos</a>
+      Modelo 3D “Beating Heart”, de Dreamwasabducted (CC BY 4.0), repintado · <a className="underline" href="/visual-assets/heart-anatomy/ATTRIBUTION.md">créditos</a>
     </p>
   </>;
 }

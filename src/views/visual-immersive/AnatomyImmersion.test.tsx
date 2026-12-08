@@ -12,6 +12,13 @@ import {
   fungiBiology,
   algaeBiology,
   lifeCyclesBiology,
+  bryophytesPteridophytesBiology,
+  seedPlantsBiology,
+  plantHistologyBiology,
+  stemsLeavesBiology,
+  transpirationBiology,
+  phloemBiology,
+  plantHormonesBiology,
   phylogeneticSystematicsBiology,
   poriferaCnidariaBiology,
   molluscaBiology,
@@ -407,6 +414,24 @@ describe('atlas de Procariotos, Fungos, Algas e Ciclos de vida do lote 12', () =
     ['summary-biologia-fungos', fungiBiology, 'Cogumelo e esporos', 'Ver o micélio', 'Micélio e raiz'],
     ['summary-biologia-algas', algaeBiology, 'Diatomáceas e dinoflagelados', 'Ver a alga parda', 'Alga parda'],
     ['summary-biologia-ciclos-de-vida', lifeCyclesBiology, 'Fronde com soros', 'Ver o protalo', 'Protalo e jovem esporófito'],
+  ] as const)('registra e abre as duas etapas de %s', (id, chapter, first, action, second) => {
+    expect(immersiveSceneFor(id)).not.toBeNull();
+    render(<AnatomyImmersion chapter={chapter} />);
+    expect(screen.getByRole('button', { name: new RegExp(`Inspecionar ${first}`, 'i') })).toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: action }));
+    expect(screen.getByRole('button', { name: new RegExp(`Inspecionar ${second}`, 'i') })).toBeInTheDocument();
+  });
+});
+
+describe('atlas de Botânica do lote 13', () => {
+  it.each([
+    ['summary-biologia-plantas-terrestres-i-briofitas-e-pteridofitas', bryophytesPteridophytesBiology, 'Musgo e cápsula', 'Ver a samambaia', 'Samambaia e protalo'],
+    ['summary-biologia-plantas-terrestres-ii-gimnospermas-e-angiospermas', seedPlantsBiology, 'Pinha e sementes', 'Ver a flor', 'Flor e fruto'],
+    ['summary-biologia-histologia-e-morfologia-vegetal', plantHistologyBiology, 'Ápice do caule e da raiz', 'Ver o caule em corte', 'Caule em corte'],
+    ['summary-biologia-morfofisiologia-vegetal-caules-e-folhas', stemsLeavesBiology, 'Folha em corte', 'Ver os estômatos', 'Estômato aberto e fechado'],
+    ['summary-biologia-traqueofitas-transpiracao-e-reposicao-rapida-de-agua', transpirationBiology, 'Vasos e folha', 'Ver a raiz', 'Raiz em corte'],
+    ['summary-biologia-fisiologia-vegetal-transporte-no-floema', phloemBiology, 'Folha-fonte', 'Ver o dreno', 'Caule anelado e raiz'],
+    ['summary-biologia-fisiologia-vegetal-hormonios-vegetais', plantHormonesBiology, 'Plântula curvada', 'Ver o amadurecimento', 'Frutos e estômato'],
   ] as const)('registra e abre as duas etapas de %s', (id, chapter, first, action, second) => {
     expect(immersiveSceneFor(id)).not.toBeNull();
     render(<AnatomyImmersion chapter={chapter} />);

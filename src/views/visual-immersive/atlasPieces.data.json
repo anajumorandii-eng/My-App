@@ -65,6 +65,68 @@
       "drop16": [0.62917, 0.69199, 0.0175, 0.04312]
     }
   },
+  "/visual-assets/biology-atlas/botany-bryo-pterido.webp": {
+    "plate": "/visual-assets/biology-atlas/pieces/botany-bryo-pterido/plate.webp",
+    "pieces": {
+      "moss": [0.01167, 0.07, 0.205, 0.85875],
+      "fern": [0.19167, 0.0125, 0.3325, 0.96],
+      "pinna": [0.54917, 0.0925, 0.22, 0.3725],
+      "prothallus": [0.51833, 0.48875, 0.28667, 0.465],
+      "capsule": [0.8025, 0.15125, 0.18417, 0.73375]
+    }
+  },
+  "/visual-assets/biology-atlas/botany-gymno-angio.webp": {
+    "plate": null,
+    "pieces": {
+      "cone": [0.00917, 0.0275, 0.24083, 0.9275],
+      "seedA": [0.2225, 0.71, 0.065, 0.1725],
+      "seedB": [0.2375, 0.8075, 0.0725, 0.13],
+      "flower": [0.32083, 0.0175, 0.33417, 0.9575],
+      "apple": [0.695, 0.0275, 0.29, 0.9125]
+    }
+  },
+  "/visual-assets/biology-atlas/botany-leaf-cross-section.webp": {
+    "plate": null,
+    "pieces": {
+      "leaf": [0.01083, 0.065, 0.73333, 0.8475],
+      "open": [0.77333, 0.01, 0.20917, 0.4875],
+      "closed": [0.77, 0.505, 0.20333, 0.485]
+    }
+  },
+  "/visual-assets/biology-atlas/botany-phloem-munch.webp": {
+    "plate": "/visual-assets/biology-atlas/pieces/botany-phloem-munch/plate.webp",
+    "pieces": {
+      "leaf": [0.06, 0.015, 0.24833, 0.97],
+      "stem": [0.42917, 0.01, 0.1325, 0.9825],
+      "tuber": [0.71917, 0.01, 0.21083, 0.975]
+    }
+  },
+  "/visual-assets/biology-atlas/botany-plant-histology.webp": {
+    "plate": null,
+    "pieces": {
+      "shoot": [0.015, 0.01953, 0.32083, 0.94336],
+      "root": [0.35583, 0.01367, 0.21917, 0.95703],
+      "trunk": [0.59083, 0.01562, 0.3975, 0.95898]
+    }
+  },
+  "/visual-assets/biology-atlas/botany-plant-hormones.webp": {
+    "plate": "/visual-assets/biology-atlas/pieces/botany-plant-hormones/plate.webp",
+    "pieces": {
+      "upright": [0.01, 0.045, 0.165, 0.9225],
+      "bent": [0.18, 0.1525, 0.18417, 0.805],
+      "green": [0.3875, 0.19, 0.15167, 0.61],
+      "ripe": [0.57667, 0.1875, 0.15917, 0.61],
+      "stoma": [0.75583, 0.17, 0.23667, 0.6625]
+    }
+  },
+  "/visual-assets/biology-atlas/botany-xylem-cohesion.webp": {
+    "plate": "/visual-assets/biology-atlas/pieces/botany-xylem-cohesion/plate.webp",
+    "pieces": {
+      "root": [0.01, 0.0075, 0.39167, 0.9725],
+      "vessels": [0.42417, 0.0175, 0.235, 0.955],
+      "leaf": [0.69, 0.0075, 0.3025, 0.9525]
+    }
+  },
   "/visual-assets/biology-atlas/dna-replication.webp": {
     "plate": "/visual-assets/biology-atlas/pieces/dna-replication/plate.webp",
     "pieces": {
