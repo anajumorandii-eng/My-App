@@ -128,6 +128,9 @@ const biologyAtlasScenes = {
   'bio-ecologia-biomagnificacao': anatomyScene(() => import('./biologyAtlasChapters').then(m => m.biomagnificationBiology)),
   'bio-ecologia-sucessao': anatomyScene(() => import('./biologyAtlasChapters').then(m => m.ecologicalSuccessionBiology)),
   'bio-ecologia-ciclo-hidrologico-poluicao-agua': anatomyScene(() => import('./biologyAtlasChapters').then(m => m.waterCyclePollutionBiology)),
+  'summary-biologia-protozoarios-e-protozooses': anatomyScene(() => import('./biologyAtlasChapters').then(m => m.protozoaDiseasesBiology)),
+  'summary-biologia-arquitetura-corporal-dos-animais-e-o-filo-dos-platelmintos-e-dos-nematodeos': anatomyScene(() => import('./biologyAtlasChapters').then(m => m.flatwormsNematodesBiology)),
+  'summary-biologia-virus': anatomyScene(() => import('./biologyAtlasChapters').then(m => m.virusBiology)),
 };
 
 export const hasAnatomyImmersion = (chapterId: string) => Object.hasOwn(anatomyScenes, chapterId);
