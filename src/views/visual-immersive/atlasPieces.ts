@@ -82,6 +82,22 @@ export function stage(amount: number, from: number, to: number, start = 0, end =
   return from + (to - from) * easeInOut((amount - start) / (end - start));
 }
 
+/**
+ * As peças `<prefixo>0`, `<prefixo>1`, ... de uma ilustração, na ordem do
+ * recorte (da esquerda para a direita). O número de manchas sai do recorte
+ * (`split` em `scripts/pecas-atlas.json`), e a cena não precisa repeti-lo.
+ */
+export function piecesNamed(art: string, prefix: string): string[] {
+  const names = Object.keys(ATLAS_CUTS[art]?.pieces ?? {}).filter(name => /^\d+$/.test(name.slice(prefix.length)) && name.startsWith(prefix));
+  return names.sort((a, b) => Number(a.slice(prefix.length)) - Number(b.slice(prefix.length)));
+}
+
+/** Entrada escalonada: a peça `index` de `count` chega entre `start` e `end`, cada uma num trecho `span`. */
+export function staggered(amount: number, index: number, count: number, start: number, end: number, span: number) {
+  const begin = start + (end - start - span) * (count > 1 ? index / (count - 1) : 0);
+  return stage(amount, 0, 1, begin, begin + span);
+}
+
 function centerOf([x, y, w, h]: PieceBox): AtlasPoint {
   return [x + w / 2, y + h / 2];
 }

@@ -1,6 +1,6 @@
 import { anatomyChapter } from './anatomyChapters';
 import { atlasFlow, type AtlasCurve, type AtlasPoint } from './atlasArtwork';
-import { drawAtlasPieces, stage } from './atlasPieces';
+import { drawAtlasPieces, piecesNamed, stage, staggered, type PieceMove } from './atlasPieces';
 import type { AnatomyFrame } from './AnatomyImmersion';
 
 const amber = '#ffe2a4';
@@ -1132,8 +1132,16 @@ export const geneticLinkageBiology = anatomyChapter('genetica', 'Ligação Gêni
 const bioaccumEntry: AtlasCurve = [[.08, .55], [.20, .55], [.34, .61], [.49, .66]];
 const bioaccumGill: AtlasCurve = [[.14, .46], [.21, .52], [.34, .58], [.47, .64]];
 
-function paintBiomagnificationTissue({ ctx, image, progress, still, dark }: AnatomyFrame) {
-  ctx.drawImage(image, 0, 0, 1, 1);
+const tissueArt = '/visual-assets/biology-atlas/biomagnification-tissue.webp';
+const tissueDrops = piecesNamed(tissueArt, 'drop');
+
+function paintBiomagnificationTissue(frame: AnatomyFrame) {
+  const { ctx, image, progress, still, dark } = frame;
+  // Bioacumulação: as gotículas de poluente incham uma a uma ao longo da vida
+  // do peixe, porque entra mais do que sai. Elas só crescem a partir do próprio
+  // lugar, então cobrem sempre a cópia parada da ilustração.
+  const { layout } = drawAtlasPieces(frame, 'reset', amount => Object.fromEntries(tissueDrops.map((name, index) =>
+    [name, { scale: 1 + .45 * staggered(amount, index, tissueDrops.length, 0, 1, .35) }])));
   const pulse = .5 + .5 * Math.sin(progress * Math.PI * 2);
   const toxinColor = dark ? salmon : '#a32820';
   const fatColor = dark ? amber : '#a45d0e';
@@ -1144,6 +1152,7 @@ function paintBiomagnificationTissue({ ctx, image, progress, still, dark }: Anat
   highlight(ctx, [.22, .56], salmon, .09, .14 + .12 * pulse);
   highlight(ctx, [.50, .66], toxinColor, .14, .22 + .18 * pulse);
   markFocusRing(ctx, image, [.50, .66], .11, toxinColor, still, pulse);
+  return layout;
 }
 
 const trophicAscentLeft: AtlasCurve = [[.36, .87], [.39, .68], [.44, .48], [.48, .25]];
@@ -1219,8 +1228,30 @@ export const biomagnificationBiology = anatomyChapter('ecologia', 'Biomagnifica�
 const lichenWeatherLeft: AtlasCurve = [[.26, .28], [.34, .32], [.41, .36], [.46, .40]];
 const lichenWeatherRight: AtlasCurve = [[.74, .36], [.66, .37], [.58, .38], [.51, .41]];
 
-function paintSuccessionPioneer({ ctx, image, progress, still, dark }: AnatomyFrame) {
-  ctx.drawImage(image, 0, 0, 1, 1);
+const pioneerArt = '/visual-assets/biology-atlas/succession-pioneer.webp';
+const pioneerWaves = [
+  { names: piecesNamed(pioneerArt, 'lichen'), start: 0 },
+  { names: piecesNamed(pioneerArt, 'pale'), start: .25 },
+  { names: piecesNamed(pioneerArt, 'moss'), start: .55 },
+];
+
+function paintSuccessionPioneer(frame: AnatomyFrame) {
+  const { ctx, image, progress, still, dark } = frame;
+  // Sucessão primária em ordem: a rocha começa nua, os liquens crostosos
+  // colonizam primeiro, os foliosos depois, e só sobre o solo que eles formam
+  // o musgo se instala.
+  let mossShown = 0;
+  const { layout } = drawAtlasPieces(frame, 'reset', amount => {
+    const moves: Record<string, PieceMove> = {};
+    for (const { names, start } of pioneerWaves) {
+      names.forEach((name, index) => {
+        const shown = staggered(amount, index, names.length, start, start + .45, .2);
+        moves[name] = { scale: .35 + .65 * shown, opacity: shown };
+      });
+    }
+    mossShown = Math.max(mossShown, stage(amount, 0, 1, .7, 1));
+    return moves;
+  });
   const pulse = .5 + .5 * Math.sin(progress * Math.PI * 2);
   const lichenColor = dark ? amber : '#a45d0e';
   const mossColor = dark ? '#b8e89e' : '#266939';
@@ -1229,15 +1260,21 @@ function paintSuccessionPioneer({ ctx, image, progress, still, dark }: AnatomyFr
   atlasFlow(ctx, lichenWeatherRight, (progress + .45) % 1, mossColor, still ? 1 : 2, still);
 
   highlight(ctx, [.34, .29], lichenColor, .11, .22 + .16 * pulse);
-  highlight(ctx, [.55, .36], mossColor, .10, .18 + .14 * pulse);
+  highlight(ctx, [.55, .36], mossColor, .10, (.18 + .14 * pulse) * mossShown);
   markFocusRing(ctx, image, [.34, .29], .095, lichenColor, still, pulse);
+  return layout;
 }
 
 const climaxRootCycle: AtlasCurve = [[.46, .84], [.36, .72], [.29, .54], [.27, .32]];
 const climaxLitterCycle: AtlasCurve = [[.68, .28], [.66, .42], [.62, .54], [.57, .62]];
 
-function paintSuccessionClimax({ ctx, image, progress, still, dark }: AnatomyFrame) {
-  ctx.drawImage(image, 0, 0, 1, 1);
+function paintSuccessionClimax(frame: AnatomyFrame) {
+  const { ctx, image, progress, still, dark } = frame;
+  // Decomposição: o tronco caído se desfaz rente ao chão e deixa húmus no
+  // lugar, o retorno da biomassa ao solo que sustenta o equilíbrio do clímax.
+  const { layout } = drawAtlasPieces(frame, 'reset', amount => ({
+    log: { scale: stage(amount, 1, .9, .1, .9), opacity: 1 - stage(amount, 0, 1, .1, .9), pivot: [.57, .68] },
+  }));
   const pulse = .5 + .5 * Math.sin(progress * Math.PI * 2);
   const canopyColor = dark ? '#b8e89e' : '#266939';
   const humusColor = dark ? amber : '#9b5a0a';
@@ -1248,6 +1285,7 @@ function paintSuccessionClimax({ ctx, image, progress, still, dark }: AnatomyFra
   highlight(ctx, [.58, .62], humusColor, .11, .20 + .16 * pulse);
   highlight(ctx, [.50, .24], canopyColor, .12, .14 + .12 * pulse);
   markFocusRing(ctx, image, [.58, .62], .095, canopyColor, still, pulse);
+  return layout;
 }
 
 export const ecologicalSuccessionBiology = anatomyChapter('ecologia', 'Sucessão ecológica', 'Comunidade', 'o bloco de sucessão', [
@@ -1284,6 +1322,8 @@ export const ecologicalSuccessionBiology = anatomyChapter('ecologia', 'Sucessão
     detail: 'Na floresta clímax, a floresta não é “pulmão do mundo” em saldo líquido anual de O₂, pois quase todo o oxigênio produzido na fotossíntese é consumido pela própria respiração da comunidade.',
     anchor: [.58, .62],
     paint: paintSuccessionClimax,
+    // Parada, a floresta mostra o tronco ainda inteiro, como no desenho.
+    snapshot: 0,
   },
 ], true);
 
@@ -1326,8 +1366,16 @@ function paintWaterCycleForest(frame: AnatomyFrame) {
 const urbanRunoffPath: AtlasCurve = [[.64, .34], [.56, .46], [.48, .58], [.41, .70]];
 const urbanEffluentPath: AtlasCurve = [[.30, .58], [.27, .64], [.24, .70], [.34, .79]];
 
-function paintWaterCycleUrban({ ctx, image, progress, still, dark }: AnatomyFrame) {
-  ctx.drawImage(image, 0, 0, 1, 1);
+function paintWaterCycleUrban(frame: AnatomyFrame) {
+  const { ctx, image, progress, still, dark } = frame;
+  // A pluma de esgoto sai da boca do cano e se espalha pelo rio limpo: é a
+  // carga orgânica que eleva a DBO a partir do ponto de lançamento.
+  let plumeShown = 0;
+  const { follow, layout } = drawAtlasPieces(frame, 'reset', amount => {
+    const opacity = stage(amount, 0, 1, 0, .3);
+    plumeShown = Math.max(plumeShown, opacity);
+    return { plume: { scale: stage(amount, .4, 1), opacity, pivot: [.229, .511] } };
+  });
   const pulse = .5 + .5 * Math.sin(progress * Math.PI * 2);
   const runoffColor = dark ? blue : '#1c5a82';
   const sewageColor = dark ? salmon : '#9a2f22';
@@ -1335,9 +1383,10 @@ function paintWaterCycleUrban({ ctx, image, progress, still, dark }: AnatomyFram
   atlasFlow(ctx, urbanRunoffPath, progress, runoffColor, still ? 1 : 3, still);
   atlasFlow(ctx, urbanEffluentPath, (progress + .4) % 1, sewageColor, still ? 1 : 3, still);
 
-  highlight(ctx, [.27, .64], sewageColor, .12, .22 + .18 * pulse);
+  highlight(ctx, follow('plume', [.27, .64]), sewageColor, .12, (.22 + .18 * pulse) * plumeShown);
   highlight(ctx, [.52, .54], runoffColor, .10, .14 + .12 * pulse);
   markFocusRing(ctx, image, [.27, .64], .095, sewageColor, still, pulse);
+  return layout;
 }
 
 export const waterCyclePollutionBiology = anatomyChapter('ecologia', 'Ciclo hidrológico e poluição da água', 'Bacia', 'a bacia hidrográfica', [

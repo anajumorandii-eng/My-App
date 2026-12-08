@@ -26,7 +26,7 @@ Todas as etapas foram verificadas em Chromium nas rotas reais (`/visual?summary=
 
 ## Separação e junção nas próprias ilustrações
 
-As dez pranchas em que o fenômeno é uma separação ou uma junção agora movem as
+As catorze pranchas em que o fenômeno é uma separação ou uma junção agora movem as
 peças da pintura, como as fitas na PCR, em vez de só passar brilhos e setas por
 cima de um desenho parado:
 
@@ -42,6 +42,10 @@ cima de um desenho parado:
 | `linkage-coupled.webp` | Os homólogos se separam inteiros, cada um levando as duas faixas ligadas. | Segura e dissolve |
 | `biomagnification-chain.webp` | Os peixes pequenos sobem e entram no predador, e ele na ave: a presa leva o poluente junto. | Segura e dissolve |
 | `water-cycle-forest.webp` | A nuvem se forma sobre o mar, o vento a leva à floresta e só então chove. | Segura e dissolve |
+| `biomagnification-tissue.webp` | As gotículas de poluente incham uma a uma na gordura: entra mais do que sai. | Segura e dissolve |
+| `succession-pioneer.webp` | A rocha começa nua; os liquens crostosos colonizam, depois os foliosos, e por último o musgo. | Segura e dissolve |
+| `succession-climax.webp` | O tronco caído se desfaz rente ao chão e deixa húmus no lugar. | Segura e dissolve |
+| `water-cycle-urban.webp` | A pluma de esgoto sai do cano e se espalha pelo rio limpo. | Segura e dissolve |
 
 "Segura e dissolve" é para o que não volta atrás na biologia: desfazer a anáfase
 ensinaria o processo ao contrário. O vaivém fica para o que é de fato ida e
@@ -52,9 +56,15 @@ movimento reduzido, cada etapa mostra o estado que o texto descreve.
 Os recortes saem de `scripts/recortar-pecas-atlas.py`; o método está em
 `public/visual-assets/RELEVO.md`. Ficaram parados, por ora, os cortes em que
 separar a peça exigiria pintar o que está atrás dela (meiose com quiasmas
-cruzados, transcrição, nódulo, o tecido adiposo dentro do peixe) e os blocos
-inteiriços (rocha pioneira, floresta clímax, encosta urbana), em que nenhuma
-parte se separa no fenômeno: mover um pedaço ali seria enfeite, não conteúdo.
+cruzados, transcrição, nódulo).
+
+Três recursos do recorte saíram do lote 6. As gotículas só incham a partir do
+próprio lugar (`keep`), então cobrem sempre a cópia parada e a gordura não
+precisa de remendo: o remendo pela vizinhança deixava manchas lisas onde elas
+estavam. No lugar do tronco e da pluma o fundo é uma cor escolhida (`fill`),
+húmus e água limpa, porque o preenchimento pela vizinhança sobre folhagem e
+sobre o redemoinho saía como chuvisco. Liquens, musgo e gotículas são recortados
+pela cor (`hue`) e separados mancha a mancha (`split`).
 Para recortar uma prancha nova: entrada em `scripts/pecas-atlas.json`, o
 script, e os movimentos na função que pinta a cena.
 
