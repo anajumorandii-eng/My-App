@@ -8,6 +8,7 @@ import type { ARITHMETIC_CHAPTERS, ArithmeticKey } from './arithmeticChapters';
 import type { OrganicReactionKey } from './organicReactionModels';
 import type { DynamicsChapterKey } from './dynamicsChapters';
 import type { DynamicsExtKey } from './dynamicsExtChapters';
+import type { FluidsKey } from './fluidsChapters';
 
 export interface ImmersiveSceneProps { onPractice?: () => void }
 
@@ -29,6 +30,13 @@ function dynamicsExtScene(kind: DynamicsExtKey) {
   return lazy(async () => {
     const { default: PhysicsDynamicsExtImmersion } = await import('./PhysicsDynamicsExtImmersion');
     return { default: function ChapterDynamicsExtScene() { return createElement(PhysicsDynamicsExtImmersion, { kind }); } };
+  });
+}
+
+function fluidsScene(kind: FluidsKey) {
+  return lazy(async () => {
+    const { default: PhysicsFluidsImmersion } = await import('./PhysicsFluidsImmersion');
+    return { default: function ChapterFluidsScene() { return createElement(PhysicsFluidsImmersion, { kind }); } };
   });
 }
 
@@ -204,6 +212,7 @@ export const IMMERSIVE_SCENES: Record<string, LazyExoticComponent<ComponentType<
   'summary-fisica-orbitas': dynamicsExtScene('orbitas'),
   'summary-fisica-balistica': dynamicsExtScene('balistica'),
   'summary-fisica-movimento-harmonico-simples-mhs': dynamicsExtScene('mhs'),
+  'summary-fisica-hidrostatica-densidade-e-pressao': fluidsScene('hidrostatica'),
   // A geometria molecular segue a referência da PCR em Canvas 2D, com
   // repulsão entre nuvens, pares livres e comparação de polaridade.
   'summary-quimica-geometria-molecular': lazy(() => import('./MoleculeImmersion')),
