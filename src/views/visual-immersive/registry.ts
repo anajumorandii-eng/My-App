@@ -5,8 +5,16 @@ import type { CurrentAffairsSceneId } from './currentAffairsChapters';
 import type { CellSceneId } from './cellChapters';
 import type { MotionSceneId } from './motionChapters';
 import type { ARITHMETIC_CHAPTERS, ArithmeticKey } from './arithmeticChapters';
+import type { OrganicReactionKey } from './organicReactionModels';
 
 export interface ImmersiveSceneProps { onPractice?: () => void }
+
+function organicReactionScene(kind: OrganicReactionKey) {
+  return lazy(async () => {
+    const { default: ChemistryReactionImmersion } = await import('./ChemistryReactionImmersion');
+    return { default: function ChapterOrganicReactionScene() { return createElement(ChemistryReactionImmersion, { kind }); } };
+  });
+}
 
 function waveScene(kind: WaveKey) {
   return lazy(async () => {
@@ -173,6 +181,11 @@ export const IMMERSIVE_SCENES: Record<string, LazyExoticComponent<ComponentType<
   'summary-quimica-geometria-molecular': lazy(() => import('./MoleculeImmersion')),
   // Piloto 3D de Química Orgânica (Q3): quebra/junção real na esterificação e saponificação.
   'summary-quimica-acidos-graxos-e-esterificacao': lazy(() => import('./EsterificationImmersion')),
+  // Lote Q3b-1 de Química Orgânica 3D: adição, substituição, oxidação e polímeros.
+  'summary-quimica-reacoes-de-adicao': organicReactionScene('adicao'),
+  'summary-quimica-reacoes-de-substituicao': organicReactionScene('substituicao'),
+  'summary-quimica-reacoes-de-oxidacao-em-hidrocarbonetos': organicReactionScene('oxidacao'),
+  'summary-quimica-polimeros': organicReactionScene('polimeros'),
   'summary-biologia-membranas-celulares': lazy(() => import('./MembraneImmersion')),
   'summary-fisica-ondulatoria-som-e-suas-propriedades': waveScene('som'),
   'summary-fisica-reflexao-eco-reverberacao-e-refracao-de-ondas': waveScene('eco'),
