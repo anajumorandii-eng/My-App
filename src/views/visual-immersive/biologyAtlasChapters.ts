@@ -1,5 +1,6 @@
 import { anatomyChapter } from './anatomyChapters';
 import { atlasFlow, type AtlasCurve, type AtlasPoint } from './atlasArtwork';
+import { drawAtlasPieces, stage } from './atlasPieces';
 import type { AnatomyFrame } from './AnatomyImmersion';
 
 const amber = '#ffe2a4';
@@ -56,8 +57,15 @@ const mitosisRightFibers: readonly AtlasCurve[] = [
   [[.66, .79], [.74, .76], [.81, .64], [.88, .51]],
 ];
 
-function paintMitosis({ ctx, image, progress, still, dark }: AnatomyFrame) {
-  ctx.drawImage(image, 0, 0, 1, 1);
+function paintMitosis(frame: AnatomyFrame) {
+  const { ctx, image, progress, still, dark } = frame;
+  // As cromátides irmãs começam encostadas na placa equatorial e o fuso as
+  // leva para polos opostos. Não voltam a se juntar: o ciclo dissolve para o
+  // começo (ver `pieceLayers`).
+  const { follow, layout } = drawAtlasPieces(frame, 'reset', amount => ({
+    left: { dx: stage(amount, .022, -.04) },
+    right: { dx: stage(amount, -.022, .04) },
+  }));
   const pulse = .5 + .5 * Math.sin(progress * Math.PI * 2);
   const pullColor = dark ? amber : '#9b5a14';
   const lineColor = dark ? blue : '#245d78';
@@ -83,7 +91,8 @@ function paintMitosis({ ctx, image, progress, still, dark }: AnatomyFrame) {
 
   highlight(ctx, [.115, .50], amber, .065, .30 + .22 * pulse);
   highlight(ctx, [.885, .50], amber, .065, .30 + .22 * pulse);
-  markFocusRing(ctx, image, [.66, .21], .038, dark ? salmon : '#8e2d25', still, pulse);
+  markFocusRing(ctx, image, follow('right', [.66, .21]), .038, dark ? salmon : '#8e2d25', still, pulse);
+  return layout;
 }
 
 const meiosisLeftFibers: readonly AtlasCurve[] = [
@@ -250,8 +259,15 @@ const dnaUpperBranch: AtlasCurve = [[.52, .45], [.66, .34], [.80, .22], [.93, .1
 const dnaLowerBranch: AtlasCurve = [[.52, .56], [.65, .65], [.78, .77], [.91, .89]];
 const dnaParentFeed: AtlasCurve = [[.07, .51], [.20, .51], [.34, .51], [.46, .51]];
 
-function paintDnaReplication({ ctx, image, progress, still, dark }: AnatomyFrame) {
-  ctx.drawImage(image, 0, 0, 1, 1);
+function paintDnaReplication(frame: AnatomyFrame) {
+  const { ctx, image, progress, still, dark } = frame;
+  // Os dois ramos giram em torno da forquilha: quase fechados no começo, abrem
+  // até o desenho. É a fita molde se separando para cada metade receber a nova.
+  const fork: AtlasPoint = [.47, .497];
+  const { layout } = drawAtlasPieces(frame, 'reset', amount => ({
+    upper: { rotate: stage(amount, .2, 0), pivot: fork },
+    lower: { rotate: stage(amount, -.2, 0), pivot: fork },
+  }));
   const pulse = .5 + .5 * Math.sin(progress * Math.PI * 2);
   const daughterColor = dark ? blue : '#185c82';
   const parentColor = dark ? amber : '#9b5a14';
@@ -262,6 +278,7 @@ function paintDnaReplication({ ctx, image, progress, still, dark }: AnatomyFrame
 
   highlight(ctx, [.47, .50], amber, .075, .28 + .22 * pulse);
   markFocusRing(ctx, image, [.47, .50], .052, dark ? salmon : '#972c22', still, pulse);
+  return layout;
 }
 
 const rnaInsideBubble: AtlasCurve = [[.64, .34], [.55, .42], [.44, .44], [.36, .52]];
@@ -323,8 +340,21 @@ export const nucleicAcidsBiology = anatomyChapter('genetica', 'Ácidos nucleicos
 const pollenTransferArc: AtlasCurve = [[.38, .39], [.52, .18], [.67, .17], [.78, .28]];
 const fertilizationPath: AtlasCurve = [[.78, .31], [.74, .56], [.64, .75], [.52, .85]];
 
-function paintMendelCross({ ctx, image, progress, still, dark }: AnatomyFrame) {
-  ctx.drawImage(image, 0, 0, 1, 1);
+function paintMendelCross(frame: AnatomyFrame) {
+  const { ctx, image, progress, still, dark } = frame;
+  // As duas plantas se inclinam uma para a outra (polinização cruzada) e só
+  // depois a vagem da F1 aparece: a semente é consequência da junção. É um
+  // vaivém porque as flores já se tocam no desenho; dissolver de volta
+  // sobrepunha duas cópias de cada flor durante a troca.
+  let podShown = 0;
+  const { follow, layout } = drawAtlasPieces(frame, 'return', amount => {
+    podShown = stage(amount, 0, 1, .6, 1);
+    return {
+      purple: { dx: stage(amount, 0, .014, 0, .55), rotate: stage(amount, 0, .035, 0, .55), pivot: [.2, .78] },
+      white: { dx: stage(amount, 0, -.014, 0, .55), rotate: stage(amount, 0, -.035, 0, .55), pivot: [.76, .78] },
+      pod: { scale: .7 + .3 * podShown, opacity: podShown },
+    };
+  });
   const pulse = .5 + .5 * Math.sin(progress * Math.PI * 2);
   const pollenColor = dark ? amber : '#9e5d10';
   const seedColor = dark ? blue : '#26627c';
@@ -333,8 +363,9 @@ function paintMendelCross({ ctx, image, progress, still, dark }: AnatomyFrame) {
   atlasFlow(ctx, fertilizationPath, (progress + .35) % 1, seedColor, still ? 1 : 2, still);
 
   highlight(ctx, [.37, .40], amber, .065, .25 + .20 * pulse);
-  highlight(ctx, [.50, .86], amber, .09, .16 + .14 * pulse);
-  markFocusRing(ctx, image, [.78, .28], .048, pollenColor, still, pulse);
+  highlight(ctx, [.50, .86], amber, .09, (.16 + .14 * pulse) * podShown);
+  markFocusRing(ctx, image, follow('white', [.78, .28]), .048, pollenColor, still, pulse);
+  return layout;
 }
 
 const dominantBlossoms: readonly AtlasPoint[] = [[.23, .23], [.77, .23], [.23, .73]];
@@ -585,8 +616,22 @@ function paintAboCodominance({ ctx, image, progress, still, dark }: AnatomyFrame
 const antibodyIncoming: AtlasCurve = [[.95, .50], [.89, .50], [.83, .50], [.77, .50]];
 const agglutinationBridges: readonly AtlasPoint[] = [[.29, .34], [.54, .34], [.29, .66], [.54, .66]];
 
-function paintAboAgglutination({ ctx, image, progress, still, dark }: AnatomyFrame) {
-  ctx.drawImage(image, 0, 0, 1, 1);
+function paintAboAgglutination(frame: AnatomyFrame) {
+  const { ctx, image, progress, still, dark } = frame;
+  // Os anticorpos puxam as hemácias de fora contra a do centro: a junção é a
+  // aglutinação. Os anticorpos andam a metade, porque ficam entre duas células.
+  const toward = (amount: number, dx: number, dy: number, share = 1) =>
+    ({ dx: stage(amount, 0, dx * share), dy: stage(amount, 0, dy * share) });
+  const { layout } = drawAtlasPieces(frame, 'reset', amount => ({
+    top: toward(amount, 0, .04),
+    bottom: toward(amount, 0, -.04),
+    left: toward(amount, .034, 0),
+    right: toward(amount, -.034, 0),
+    abUpperLeft: toward(amount, .017, .02),
+    abUpperRight: toward(amount, -.017, .02),
+    abLowerLeft: toward(amount, .017, -.02),
+    abLowerRight: toward(amount, -.017, -.02),
+  }));
   const pulse = .5 + .5 * Math.sin(progress * Math.PI * 2);
   const abColor = dark ? blue : '#1b5a82';
 
@@ -596,6 +641,7 @@ function paintAboAgglutination({ ctx, image, progress, still, dark }: AnatomyFra
     highlight(ctx, pt, abColor, .065, .20 + .18 * wave);
   });
   markFocusRing(ctx, image, [.54, .34], .075, abColor, still, pulse);
+  return layout;
 }
 
 export const aboBloodGroupsBiology = anatomyChapter('circulatorio', 'Sistema ABO e alelos múltiplos', 'Fenótipo', 'as hemácias e antígenos', [
@@ -825,8 +871,22 @@ const mendel2PullUpperRight: AtlasCurve = [[.66, .31], [.76, .38], [.86, .44], [
 const mendel2PullLowerLeft: AtlasCurve = [[.36, .77], [.26, .68], [.16, .59], [.06, .51]];
 const mendel2PullLowerRight: AtlasCurve = [[.65, .77], [.75, .68], [.85, .59], [.94, .51]];
 
-function paintMendel2Assortment({ ctx, image, progress, still, dark }: AnatomyFrame) {
-  ctx.drawImage(image, 0, 0, 1, 1);
+function paintMendel2Assortment(frame: AnatomyFrame) {
+  const { ctx, image, progress, still, dark } = frame;
+  // Os homólogos de cada par começam juntos no equador e vão para polos
+  // opostos. A cada volta o par menor troca de lado: o verde segue ora com o
+  // vermelho, ora com o azul. É a segregação independente acontecendo, não
+  // descrita (1 : 1 : 1 : 1).
+  const swap = .26;
+  const { follow, layout } = drawAtlasPieces(frame, 'reset', (amount, loop) => {
+    const crossed = loop % 2 === 1 ? swap : 0;
+    return {
+      red: { dx: stage(amount, .035, -.06) },
+      blue: { dx: stage(amount, -.035, .06) },
+      green: { dx: crossed + stage(amount, .035, -.06) * (crossed ? -1 : 1) },
+      brown: { dx: -crossed + stage(amount, -.035, .06) * (crossed ? -1 : 1) },
+    };
+  });
   const pulse = .5 + .5 * Math.sin(progress * Math.PI * 2);
   const pairAColor = dark ? amber : '#a45d0e';
   const pairBColor = dark ? blue : '#1c5a82';
@@ -836,9 +896,10 @@ function paintMendel2Assortment({ ctx, image, progress, still, dark }: AnatomyFr
   atlasFlow(ctx, mendel2PullLowerLeft, (progress + .45) % 1, pairBColor, still ? 1 : 2, still);
   atlasFlow(ctx, mendel2PullLowerRight, (progress + .6) % 1, pairBColor, still ? 1 : 2, still);
 
-  highlight(ctx, [.37, .49], pairAColor, .09, .16 + .14 * pulse);
-  highlight(ctx, [.38, .77], pairBColor, .10, .20 + .16 * pulse);
-  markFocusRing(ctx, image, [.38, .77], .095, pairBColor, still, pulse);
+  highlight(ctx, follow('red', [.37, .49]), pairAColor, .09, .16 + .14 * pulse);
+  highlight(ctx, follow('green', [.38, .77]), pairBColor, .10, .20 + .16 * pulse);
+  markFocusRing(ctx, image, follow('green', [.38, .77]), .095, pairBColor, still, pulse);
+  return layout;
 }
 
 function paintMendel2Dihybrid({ ctx, image, progress, still, dark }: AnatomyFrame) {
@@ -892,25 +953,49 @@ export const mendelSecondLawBiology = anatomyChapter('genetica', 'Segunda Lei de
 ], true);
 
 // Genética — Herança Sexual (cromossomos X e Y, hemizigose e transmissão ligada ao X)
-function paintSexLinkedXY({ ctx, image, progress, still, dark }: AnatomyFrame) {
-  ctx.drawImage(image, 0, 0, 1, 1);
+function paintSexLinkedXY(frame: AnatomyFrame) {
+  const { ctx, image, progress, still, dark } = frame;
+  // O Y vem parear com o X pelas pontas claras (região pseudoautossômica) e
+  // volta. O vaivém é o próprio fenômeno da meiose masculina, por isso não
+  // dissolve como a separação das cromátides.
+  const { follow, layout } = drawAtlasPieces(frame, 'return', amount => ({
+    y: { dx: stage(amount, 0, -.375) },
+  }));
   const pulse = .5 + .5 * Math.sin(progress * Math.PI * 2);
   const xLocusColor = dark ? amber : '#a45d0e';
   const parColor = dark ? blue : '#1c5a82';
   const sryColor = dark ? salmon : '#9a2f22';
 
   highlight(ctx, [.17, .06], parColor, .07, .16 + .12 * pulse);
-  highlight(ctx, [.85, .06], parColor, .06, .16 + .12 * pulse);
-  highlight(ctx, [.85, .12], sryColor, .07, .18 + .14 * pulse);
+  highlight(ctx, follow('y', [.85, .06]), parColor, .06, .16 + .12 * pulse);
+  highlight(ctx, follow('y', [.85, .12]), sryColor, .07, .18 + .14 * pulse);
   highlight(ctx, [.18, .72], xLocusColor, .12, .24 + .18 * pulse);
   markFocusRing(ctx, image, [.18, .72], .115, xLocusColor, still, pulse);
+  return layout;
 }
 
 const carrierXToSon: AtlasCurve = [[.28, .44], [.44, .54], [.64, .63], [.81, .73]];
 const paternalYToSon: AtlasCurve = [[.78, .31], [.82, .45], [.85, .58], [.88, .71]];
 
-function paintSexLinkedTransmission({ ctx, image, progress, still, dark }: AnatomyFrame) {
-  ctx.drawImage(image, 0, 0, 1, 1);
+function paintSexLinkedTransmission(frame: AnatomyFrame) {
+  const { ctx, image, progress, still, dark } = frame;
+  // Os espermatozoides nadam em direção ao ovócito e os quatro filhos surgem
+  // um a um: cada combinação nasce da junção de um gameta de cada lado.
+  const swim = Math.sin(progress * Math.PI * 8);
+  const { follow, layout } = drawAtlasPieces(frame, 'reset', amount => {
+    const child = (index: number) => ({
+      scale: stage(amount, .6, 1, .3 + index * .14, .5 + index * .14),
+      opacity: stage(amount, 0, 1, .3 + index * .14, .46 + index * .14),
+    });
+    return {
+      spermX: { dx: stage(amount, 0, -.09, 0, .45), rotate: still ? 0 : .035 * swim, pivot: [.62, .06] },
+      spermY: { dx: stage(amount, 0, -.09, 0, .45), rotate: still ? 0 : -.035 * swim, pivot: [.83, .06] },
+      child1: child(0),
+      child2: child(1),
+      child3: child(2),
+      child4: child(3),
+    };
+  });
   const pulse = .5 + .5 * Math.sin(progress * Math.PI * 2);
   const xCarrierColor = dark ? amber : '#a45d0e';
   const yColor = dark ? salmon : '#9a2f22';
@@ -919,8 +1004,9 @@ function paintSexLinkedTransmission({ ctx, image, progress, still, dark }: Anato
   atlasFlow(ctx, paternalYToSon, (progress + .3) % 1, yColor, still ? 1 : 2, still);
 
   highlight(ctx, [.28, .38], xCarrierColor, .09, .18 + .14 * pulse);
-  highlight(ctx, [.86, .80], xCarrierColor, .13, .22 + .18 * pulse);
-  markFocusRing(ctx, image, [.86, .80], .12, xCarrierColor, still, pulse);
+  highlight(ctx, follow('child4', [.86, .80]), xCarrierColor, .13, .22 + .18 * pulse);
+  markFocusRing(ctx, image, follow('child4', [.86, .80]), .12, xCarrierColor, still, pulse);
+  return layout;
 }
 
 export const sexLinkedBiology = anatomyChapter('genetica', 'Herança Sexual', 'Cromossomos', 'os cromossomos X e Y', [
@@ -936,6 +1022,8 @@ export const sexLinkedBiology = anatomyChapter('genetica', 'Herança Sexual', 'C
     text: 'O cromossomo X é muito maior que o Y e carrega centenas de genes sem correspondente no Y. Por ser hemizigoto (apenas um X), o homem expressa qualquer alelo recessivo ligado ao X, como no daltonismo e na hemofilia.',
     detail: 'As pontas claras no topo formam a pequena região pseudoautossômica homóloga; abaixo dela, no Y, fica a região exclusiva com o gene SRY (herança holândrica, passada apenas de pai para filho).',
     anchor: [.18, .72],
+    // Parado, o par fica como o desenho o mostra: separado, o Y pequeno ao lado.
+    snapshot: 0,
     paint: paintSexLinkedXY,
     predict: {
       question: 'Um homem daltônico (herança recessiva ligada ao X) transmite o alelo do daltonismo para quais filhos?',
@@ -964,8 +1052,14 @@ export const sexLinkedBiology = anatomyChapter('genetica', 'Herança Sexual', 'C
 const linkagePullLeft: AtlasCurve = [[.35, .35], [.26, .33], [.18, .31], [.10, .28]];
 const linkagePullRight: AtlasCurve = [[.66, .35], [.75, .33], [.83, .31], [.91, .28]];
 
-function paintLinkageCoupled({ ctx, image, progress, still, dark }: AnatomyFrame) {
-  ctx.drawImage(image, 0, 0, 1, 1);
+function paintLinkageCoupled(frame: AnatomyFrame) {
+  const { ctx, image, progress, still, dark } = frame;
+  // Os homólogos se separam inteiros, cada um levando as duas faixas: os genes
+  // ligados viajam juntos porque estão no mesmo cromossomo.
+  const { follow, layout } = drawAtlasPieces(frame, 'reset', amount => ({
+    red: { dx: stage(amount, .05, -.04) },
+    blue: { dx: stage(amount, -.05, .04) },
+  }));
   const pulse = .5 + .5 * Math.sin(progress * Math.PI * 2);
   const locusColor = dark ? amber : '#a45d0e';
   const spindleColor = dark ? blue : '#1c5a82';
@@ -973,9 +1067,10 @@ function paintLinkageCoupled({ ctx, image, progress, still, dark }: AnatomyFrame
   atlasFlow(ctx, linkagePullLeft, progress, locusColor, still ? 1 : 2, still);
   atlasFlow(ctx, linkagePullRight, (progress + .35) % 1, spindleColor, still ? 1 : 2, still);
 
-  highlight(ctx, [.36, .75], locusColor, .12, .22 + .16 * pulse);
-  highlight(ctx, [.65, .75], spindleColor, .11, .16 + .12 * pulse);
-  markFocusRing(ctx, image, [.36, .75], .105, locusColor, still, pulse);
+  highlight(ctx, follow('red', [.36, .75]), locusColor, .12, .22 + .16 * pulse);
+  highlight(ctx, follow('blue', [.65, .75]), spindleColor, .11, .16 + .12 * pulse);
+  markFocusRing(ctx, image, follow('red', [.36, .75]), .105, locusColor, still, pulse);
+  return layout;
 }
 
 const chiasmaRedToBlue: AtlasCurve = [[.36, .34], [.45, .46], [.59, .62], [.62, .88]];
