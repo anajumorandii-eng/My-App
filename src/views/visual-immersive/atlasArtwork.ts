@@ -2,13 +2,14 @@ import type { OverlayBox } from './immersiveLayout';
 
 let focusCanvas: HTMLCanvasElement | undefined;
 
-export function paintAtlasFocus(
+/** Devolve o que `paint` devolver (as peças móveis do quadro, para o relevo). */
+export function paintAtlasFocus<T>(
   ctx: CanvasRenderingContext2D,
   { x, y, width, height }: OverlayBox,
   focus: number,
-  paint: (surface: CanvasRenderingContext2D, x: number, y: number) => void,
+  paint: (surface: CanvasRenderingContext2D, x: number, y: number) => T,
   point: AtlasPoint,
-) {
+): T | undefined {
   focusCanvas ??= document.createElement('canvas');
   const scale = ctx.getTransform().a;
   const pixelWidth = Math.max(1, Math.ceil(width * scale));
@@ -16,10 +17,10 @@ export function paintAtlasFocus(
   if (focusCanvas.width !== pixelWidth) focusCanvas.width = pixelWidth;
   if (focusCanvas.height !== pixelHeight) focusCanvas.height = pixelHeight;
   const surface = focusCanvas.getContext('2d');
-  if (!surface) return;
+  if (!surface) return undefined;
   surface.setTransform(pixelWidth / width, 0, 0, pixelHeight / height, 0, 0);
   surface.clearRect(0, 0, width, height);
-  paint(surface, x, y);
+  const result = paint(surface, x, y);
   surface.save();
   surface.globalCompositeOperation = 'destination-in';
   surface.scale(width, height);
@@ -34,6 +35,7 @@ export function paintAtlasFocus(
   surface.fillRect(0, 0, 1, 1);
   surface.restore();
   ctx.drawImage(focusCanvas, x, y, width, height);
+  return result;
 }
 
 export type AtlasPoint = readonly [number, number];

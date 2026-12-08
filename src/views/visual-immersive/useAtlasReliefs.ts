@@ -1,6 +1,7 @@
 import { useEffect, useRef } from 'react';
 import { createReliefRenderer, type AtlasRelief } from './atlasReliefRenderer';
 import { NO_WARP, type ReliefWarp } from './atlasRelief';
+import { ATLAS_CUTS, pieceUrl } from './atlasPieces';
 
 /** O mapa de profundidade mora ao lado da ilustração: `x.webp` → `x-depth.webp`. */
 export function depthMapFor(art: string) {
@@ -23,7 +24,9 @@ export function useAtlasReliefs(arts: readonly string[], warp: ReliefWarp = NO_W
     const loaded = new Map<string, AtlasRelief>();
     reliefs.current = loaded;
     for (const art of key.split('|').filter(Boolean)) {
-      void renderer.load(depthMapFor(art), warp, controller.signal)
+      // Ilustração com peças móveis: o relevo do fundo vem sem elas.
+      const plate = ATLAS_CUTS[art] ? pieceUrl(art, 'plate-depth') : undefined;
+      void renderer.load(depthMapFor(art), warp, controller.signal, plate)
         .then(relief => { loaded.set(art, relief); }, () => undefined);
     }
     return () => {
