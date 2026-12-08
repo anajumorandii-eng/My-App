@@ -139,7 +139,11 @@ export function useImmersiveCanvas(options: {
   variant?: string;
   /** Deriva da câmera em rad/s; 0 para cenas que não devem girar sozinhas. */
   autoSpin?: number;
-  camera?: { rotation: number; tilt: number; tiltLimit?: number };
+  /**
+   * `yawLimit` prende o giro a ± esse valor em torno da rotação inicial, e
+   * `turnStep` é quanto cada toque nos botões de giro soma (padrão: 60°).
+   */
+  camera?: { rotation: number; tilt: number; tiltLimit?: number; yawLimit?: number; turnStep?: number };
   draw: (frame: ImmersiveFrame) => void;
 }) {
   const shell = useRef<HTMLDivElement>(null), canvas = useRef<HTMLCanvasElement>(null);
@@ -155,6 +159,11 @@ export function useImmersiveCanvas(options: {
     if (!shellEl || !canvasEl || !ctx) return;
     const inicio = live.current.camera ?? { rotation: .18, tilt: .12 };
     const limite = inicio.tiltLimit ?? .4;
+    const passo = inicio.turnStep ?? Math.PI / 3;
+    // Sem o limite, arrastar além do que a cena mostra acumulava giro invisível:
+    // era preciso arrastar tudo de volta antes de a peça voltar a se mexer.
+    const preso = (value: number) => inicio.yawLimit === undefined ? value
+      : Math.max(inicio.rotation - inicio.yawLimit, Math.min(inicio.rotation + inicio.yawLimit, value));
     let width = 960, height = 720, frameId = 0, previousTime = 0, visible = true, naTela = true, needsResize = false;
     let elapsed = 0, rotation = inicio.rotation, rotationTarget = inicio.rotation, tilt = inicio.tilt, tiltTarget = inicio.tilt, zoom = 1;
     let dragging = false, lastX = 0, lastY = 0;
@@ -179,7 +188,7 @@ export function useImmersiveCanvas(options: {
       const changed = now.phase !== lastPhase || variant !== lastVariant; lastPhase = now.phase; lastVariant = variant;
       if (now.paused && !lastPaused) { rotationTarget = rotation; tiltTarget = tilt; }
       lastPaused = now.paused;
-      if (now.turn.current !== lastTurn) { rotationTarget += Math.PI / 3 * (now.turn.current - lastTurn); lastTurn = now.turn.current; }
+      if (now.turn.current !== lastTurn) { rotationTarget = preso(rotationTarget + passo * (now.turn.current - lastTurn)); lastTurn = now.turn.current; }
       const instant = now.reduced || (now.paused && changed);
       const ease = instant ? 1 : now.paused ? 0 : 1 - Math.exp(-delta * 3);
       const still = now.paused || now.reduced;
@@ -197,7 +206,7 @@ export function useImmersiveCanvas(options: {
     const down = (event: PointerEvent) => { dragging = true; lastX = event.clientX; lastY = event.clientY; canvasEl.setPointerCapture?.(event.pointerId); };
     const move = (event: PointerEvent) => {
       if (!dragging) return;
-      rotationTarget += (event.clientX - lastX) * .008; tiltTarget = Math.max(-limite, Math.min(limite, tiltTarget + (event.clientY - lastY) * .002));
+      rotationTarget = preso(rotationTarget + (event.clientX - lastX) * .008); tiltTarget = Math.max(-limite, Math.min(limite, tiltTarget + (event.clientY - lastY) * .002));
       lastX = event.clientX; lastY = event.clientY;
     };
     const up = () => { dragging = false; };
@@ -430,9 +439,11 @@ export function ImmersiveShell(props: {
   objeto: string;
   rotationAvailable?: boolean;
   /**
-   * Giro só pelo arraste, sem o botão ↻. O relevo das ilustrações gira até
-   * ±0,3 rad a partir da frente; o botão soma 60° a cada toque, então o
-   * primeiro toque já batia no limite e os seguintes não faziam nada.
+   * Giro contido, sem o botão ↻. O relevo das ilustrações gira até ±0,3 rad a
+   * partir da frente; o ↻ soma 60° a cada toque, então o primeiro toque já
+   * batia no limite e os seguintes não faziam nada. No lugar dele ficam dois
+   * botões de passo curto, para esquerda e direita: sem eles o giro seria só
+   * de arraste, fora do alcance de quem usa teclado.
    */
   dragOnly?: boolean;
   /** O que a etapa atual mostra, quando difere do que está em `phases` (cenário alternativo). */
@@ -466,13 +477,17 @@ export function ImmersiveShell(props: {
       <div className="cr-watermark" aria-hidden="true">{props.watermark}</div>
       {!props.readingInControls && <div className="cr-temp"><span className="cr-temp-number">{reading.number}</span><span className="cr-temp-caption">{reading.unit}</span></div>}
       <div className="cr-tools">
+        {props.rotationAvailable !== false && props.dragOnly && <>
+          <button type="button" className="cr-tool" aria-label={`Girar ${props.objeto} para a esquerda`} onClick={() => { state.turn.current -= 1; }}>‹</button>
+          <button type="button" className="cr-tool" aria-label={`Girar ${props.objeto} para a direita`} onClick={() => { state.turn.current += 1; }}>›</button>
+        </>}
         {props.rotationAvailable !== false && !props.dragOnly && <button type="button" className="cr-tool" aria-label={`Girar ${props.objeto}`} onClick={() => { state.turn.current += 1; }}>↻</button>}
         <button type="button" className="cr-tool" aria-label={`${zoomed ? 'Afastar' : 'Aproximar'} ${props.objeto}`} aria-pressed={zoomed} onClick={() => state.setZoomed(value => !value)}>{zoomed ? '−' : '＋'}</button>
       </div>
       <button type="button" ref={refs.hotspot} className="cr-label" aria-label={`Inspecionar ${label.toLowerCase()}`} aria-expanded={state.detail} onClick={() => { state.setDetail(true); state.setZoomed(true); }}>
         <span className="cr-label-dot" /><span className="cr-label-copy">{label}<small>{props.hotspotHint ?? 'Toque para explorar'}</small></span>
       </button>
-      <div className="cr-view-note">{props.rotationAvailable === false ? 'Toque para explorar' : 'Arraste para girar · Toque para explorar'}</div>
+      <div className="cr-view-note">{props.rotationAvailable === false ? 'Toque para explorar' : props.dragOnly ? 'Arraste ou use ‹ › para girar · Toque para explorar' : 'Arraste para girar · Toque para explorar'}</div>
       <div className="cr-bottom">
         <div className="cr-readout">
           <div className="cr-copy">
