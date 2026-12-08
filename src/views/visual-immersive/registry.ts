@@ -6,6 +6,8 @@ import type { CellSceneId } from './cellChapters';
 import type { MotionSceneId } from './motionChapters';
 import type { ARITHMETIC_CHAPTERS, ArithmeticKey } from './arithmeticChapters';
 import type { OrganicReactionKey } from './organicReactionModels';
+import type { DynamicsChapterKey } from './dynamicsChapters';
+import type { DynamicsExtKey } from './dynamicsExtChapters';
 
 export interface ImmersiveSceneProps { onPractice?: () => void }
 
@@ -13,6 +15,20 @@ function organicReactionScene(kind: OrganicReactionKey) {
   return lazy(async () => {
     const { default: ChemistryReactionImmersion } = await import('./ChemistryReactionImmersion');
     return { default: function ChapterOrganicReactionScene() { return createElement(ChemistryReactionImmersion, { kind }); } };
+  });
+}
+
+function dynamicsScene(kind: DynamicsChapterKey) {
+  return lazy(async () => {
+    const { default: PhysicsDynamicsImmersion } = await import('./PhysicsDynamicsImmersion');
+    return { default: function ChapterDynamicsScene() { return createElement(PhysicsDynamicsImmersion, { kind }); } };
+  });
+}
+
+function dynamicsExtScene(kind: DynamicsExtKey) {
+  return lazy(async () => {
+    const { default: PhysicsDynamicsExtImmersion } = await import('./PhysicsDynamicsExtImmersion');
+    return { default: function ChapterDynamicsExtScene() { return createElement(PhysicsDynamicsExtImmersion, { kind }); } };
   });
 }
 
@@ -176,6 +192,18 @@ export const IMMERSIVE_SCENES: Record<string, LazyExoticComponent<ComponentType<
   'summary-fisica-inducao-eletromagnetica-lei-de-lenz': lazy(() => import('./LenzImmersion')),
   // Piloto 3D volumétrico de Física (F1): rampa 3D, decomposição vetorial, MRUV e atrito.
   'summary-fisica-plano-inclinado': lazy(() => import('./InclinedPlaneImmersion')),
+  // Bloco F1 de Física (Dinâmica, Gravitação, Circular, Órbitas, Balística e MHS 3D — 100% completo).
+  'summary-fisica-forca-e-seus-tipos': dynamicsScene('forcaTipos'),
+  'summary-fisica-resultante-de-um-sistema-de-forcas': dynamicsScene('resultante'),
+  'summary-fisica-as-leis-de-newton': dynamicsScene('leisNewton'),
+  'summary-fisica-a-forca-de-contato': dynamicsScene('forcaContato'),
+  'summary-fisica-sistema-de-corpos-interagindo-e-os-elementos-transmissores-de-forca': dynamicsExtScene('atwood'),
+  'summary-fisica-leis-da-gravitacao': dynamicsExtScene('gravitacao'),
+  'summary-fisica-dinamica-do-movimento-circular': dynamicsExtScene('circular'),
+  'summary-fisica-analisando-movimentos-contidos-em-um-plano-vertical': dynamicsExtScene('planoVertical'),
+  'summary-fisica-orbitas': dynamicsExtScene('orbitas'),
+  'summary-fisica-balistica': dynamicsExtScene('balistica'),
+  'summary-fisica-movimento-harmonico-simples-mhs': dynamicsExtScene('mhs'),
   // A geometria molecular segue a referência da PCR em Canvas 2D, com
   // repulsão entre nuvens, pares livres e comparação de polaridade.
   'summary-quimica-geometria-molecular': lazy(() => import('./MoleculeImmersion')),
