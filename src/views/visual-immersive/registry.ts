@@ -162,9 +162,13 @@ export const IMMERSIVE_SCENES: Record<string, LazyExoticComponent<ComponentType<
   // Segunda cena, para testar a linguagem fora da Biologia. Aqui a cena é o
   // capítulo inteiro: fluxo, sentido da corrente e o caso do ímã parado.
   'summary-fisica-inducao-eletromagnetica-lei-de-lenz': lazy(() => import('./LenzImmersion')),
+  // Piloto 3D volumétrico de Física (F1): rampa 3D, decomposição vetorial, MRUV e atrito.
+  'summary-fisica-plano-inclinado': lazy(() => import('./InclinedPlaneImmersion')),
   // A geometria molecular segue a referência da PCR em Canvas 2D, com
   // repulsão entre nuvens, pares livres e comparação de polaridade.
   'summary-quimica-geometria-molecular': lazy(() => import('./MoleculeImmersion')),
+  // Piloto 3D de Química Orgânica (Q3): quebra/junção real na esterificação e saponificação.
+  'summary-quimica-acidos-graxos-e-esterificacao': lazy(() => import('./EsterificationImmersion')),
   'summary-biologia-membranas-celulares': lazy(() => import('./MembraneImmersion')),
   'summary-fisica-ondulatoria-som-e-suas-propriedades': waveScene('som'),
   'summary-fisica-reflexao-eco-reverberacao-e-refracao-de-ondas': waveScene('eco'),
