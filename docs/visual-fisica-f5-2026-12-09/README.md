@@ -73,6 +73,11 @@ etapa:
   - "Sombra" (penumbra) era texto branco sobre o halo creme e virava uma mancha
     no anteparo. Agora fica abaixo do disco.
   - O prolongamento tracejado da ocular invadia o texto da etapa. Foi encurtado.
+- Correções da revisão da PR, depois reauditadas no Chromium:
+  - Força em fio: com a corrente em +x e B em −y, F = iL × B aponta para −z.
+    A seta apontava para +z.
+  - Microscópio: os raios chegam à ocular perto de y = −58, e a lente tinha
+    meia altura 34. Eles se dobravam fora dela; agora a ocular os alcança.
 - Os E2E `visual-refinement-continuation.spec.ts` e `visual-recovery.spec.ts`
   usavam o capítulo de refração, que agora abre a cena imersiva. Ele foi
   trocado pelo de trigonometria no triângulo retângulo, de Matemática. Os dois

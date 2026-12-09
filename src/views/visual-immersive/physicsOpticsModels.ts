@@ -585,7 +585,9 @@ export function makePhysicsOpticsPainter() {
         // Microscópio: objetiva f = 4 u em −70 (objeto a 4,2 u → imagem 20× em 14); ocular em 40.
         const xObj = -70, xOc = 40;
         pushThinLens(items, ctx, camera, xObj, 16, true, p);
-        if (phase >= 1) pushThinLens(items, ctx, camera, xOc, 34, true, p);
+        // A imagem intermediária fica a −44 e os raios chegam à ocular perto de −58: com meia altura 34,
+        // eles se dobravam no vazio, fora da lente.
+        if (phase >= 1) pushThinLens(items, ctx, camera, xOc, 64, true, p);
         const ho = 2.2, xo = xObj - 4.2, xi = xObj + 84, hi = -20 * ho;
         pushVectorArrow3D(items, ctx, camera, [xo, 0, 0], [xo, ho, 0], p.object, { width: 3 });
         pushVectorArrow3D(items, ctx, camera, [xi, 0, 0], [xi, hi, 0], p.image, { width: 3.4, alpha: phase === 3 ? 0.6 : 1 });
@@ -611,7 +613,7 @@ export function makePhysicsOpticsPainter() {
           pushSphere3D(items, ctx, camera, eye, 7, p.eye);
         }
         addLabel('Objetiva', [xObj, 26, 0], p.glass, 10.5);
-        if (phase >= 1) addLabel('Ocular', [xOc, 46, 0], p.glass, 10.5);
+        if (phase >= 1) addLabel('Ocular', [xOc, 74, 0], p.glass, 10.5);
         const msg = phase === 0 ? '20×, real e invertida' : phase === 1 ? 'Ocular: lupa de 10×' : phase === 2 || phase === 4 ? '20 × 10 = 200×' : 'Final: virtual, invertida';
         addLabel(msg, [xi, hi - 14, 0], p.image);
         anchor = phase === 0 ? [xi, hi / 2, 0] : phase === 1 ? [xOc, 0, 0] : [xi, hi, 0];

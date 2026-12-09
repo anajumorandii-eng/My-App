@@ -314,11 +314,11 @@ export function makePhysicsMagnetismPainter() {
           pushPolyline3D(items, ctx, camera, [a, b], p.wire, { width: 5 });
           const k = (t * 0.5) % 1;
           pushSphere3D(items, ctx, camera, [a[0] + (b[0] - a[0]) * k, a[1] + (b[1] - a[1]) * k, 0], 3, p.current, { glowColor: p.current });
-          // F = i L × B: (dir) × (−y) → +z com o fio em +x.
+          // F = i L × B: (+x) × (−y) = −z. A seta já apontou para +z, o contrário da regra da mão direita.
           const fLen = phase === 1 ? 18 : 36;
           const wob = 3 * Math.sin(t * 3);
-          pushVectorArrow3D(items, ctx, camera, [0, 12, 0], [0, 12, fLen + wob], p.force, { width: 4 });
-          addLabel(phase === 1 ? 'F = 1,5 N' : 'F = 3 N', [0, 26, fLen + 8], p.force, 12);
+          pushVectorArrow3D(items, ctx, camera, [0, 12, 0], [0, 12, -(fLen + wob)], p.force, { width: 4 });
+          addLabel(phase === 1 ? 'F = 1,5 N' : 'F = 3 N', [0, 26, -(fLen + 8)], p.force, 12);
           // Na ponta de baixo o rótulo caía sobre o polo sul; ao lado do fio, entre os polos, fica livre.
           addLabel(phase === 1 ? '30° com B' : 'L = 2 m · 5 A', phase === 1 ? [64, 0, 0] : [b[0], b[1] + 12, 0], p.wire, 10.5);
           addLabel('B = 0,3 T', [-82, 30, -22], p.field, 10.5);
