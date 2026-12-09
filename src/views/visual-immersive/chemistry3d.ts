@@ -43,7 +43,7 @@ export interface Bond3D {
   order: 1 | 2 | 3;
   /** 0..1: 1 = ligação plena, valores intermediários = formando ou rompendo. */
   strength: number;
-  kind?: 'normal' | 'forming' | 'breaking';
+  kind?: 'normal' | 'forming' | 'breaking' | 'hbond' | 'resonance';
   /** 0..1: destaque luminoso da nuvem π em ligações duplas/triplas. */
   piGlow?: number;
   colorOverride?: string;
@@ -66,11 +66,20 @@ export interface SceneTag3D {
   alpha?: number;
 }
 
+export interface Plane3D {
+  verts: readonly Vec3[];
+  fill: string;
+  stroke?: string;
+  alpha?: number;
+  zBias?: number;
+}
+
 export interface ChemistrySceneSnapshot {
   atoms: readonly Atom3D[];
   bonds: readonly Bond3D[];
   arrows?: readonly CurvedArrow3D[];
   tags?: readonly SceneTag3D[];
+  planes?: readonly Plane3D[];
   hotspotAnchor: Vec3;
   /** Pontos de referência fixos para manter a escala da câmera estável durante a reação. */
   boundsPoints?: readonly Vec3[];
@@ -168,10 +177,40 @@ export function makeChemistryPainter() {
     const items: RenderItem3D[] = [];
     const symbols: (() => void)[] = [];
 
-    // 1. Ligações 3D (simples, duplas com nuvem π, triplas, formando/rompendo).
+    // 0. Planos translúcidos 3D (plano-espelho óptico, bandejas de destilação, divisores).
+    for (const plane of snapshot.planes ?? []) {
+      const pAlpha = plane.alpha ?? 0.24;
+      if (pAlpha <= 0.01 || plane.verts.length < 3) continue;
+      const pts = plane.verts.map(v => project3D(v, camera));
+      const zAvg = pts.reduce((acc, q) => acc + q.z, 0) / pts.length + (plane.zBias ?? 0);
+      items.push({
+        z: zAvg,
+        draw: () => {
+          ctx.save();
+          ctx.globalAlpha = pAlpha;
+          ctx.beginPath();
+          ctx.moveTo(pts[0].x, pts[0].y);
+          for (let i = 1; i < pts.length; i++) ctx.lineTo(pts[i].x, pts[i].y);
+          ctx.closePath();
+          ctx.fillStyle = plane.fill;
+          ctx.fill();
+          if (plane.stroke) {
+            ctx.globalAlpha = Math.min(1, pAlpha * 2.1);
+            ctx.strokeStyle = plane.stroke;
+            ctx.lineWidth = 1.4;
+            ctx.stroke();
+          }
+          ctx.restore();
+        },
+      });
+    }
+
+    // 1. Ligações 3D (simples, duplas com nuvem π, triplas, formando/rompendo, ponte de H e ressonância).
     const defaultBondColor = tema === 'noite' ? '#cfd8df' : '#6c6254';
     const formingColor = tema === 'noite' ? '#8ce3b6' : '#227a52';
     const breakingColor = tema === 'noite' ? '#f6bd60' : '#b8680a';
+    const hbondColor = tema === 'noite' ? '#7fd6e8' : '#186a85';
+    const resonanceColor = tema === 'noite' ? '#c8b2ff' : '#5e3ba6';
     const piColor = tema === 'noite' ? '#f4b078' : '#b8501a';
 
     for (const bond of snapshot.bonds) {
@@ -185,9 +224,14 @@ export function makeChemistryPainter() {
       const avgZ = (a.proj.z + b.proj.z) / 2;
       const avgScale = (a.proj.scale + b.proj.scale) / 2;
       const rodWidth = Math.max(2.6, 4.6 * avgScale);
-      const color = bond.colorOverride
-        ?? (bond.kind === 'forming' ? formingColor : bond.kind === 'breaking' ? breakingColor : defaultBondColor);
-      const dashed = bond.kind === 'forming' || bond.kind === 'breaking';
+      const color = bond.colorOverride ?? (
+        bond.kind === 'forming' ? formingColor
+          : bond.kind === 'breaking' ? breakingColor
+            : bond.kind === 'hbond' ? hbondColor
+              : bond.kind === 'resonance' ? resonanceColor
+                : defaultBondColor
+      );
+      const dashed = bond.kind === 'forming' || bond.kind === 'breaking' || bond.kind === 'hbond' || bond.kind === 'resonance';
 
       items.push({
         z: avgZ + 0.4,
@@ -198,7 +242,7 @@ export function makeChemistryPainter() {
             const seg = clipBondToSpheres(a.proj, b.proj, a.r * 0.94, b.r * 0.94, offset, w);
             if (!seg) return;
             ctx.globalAlpha = segAlpha;
-            if (isDashed) ctx.setLineDash([4.5, 4.5]);
+            if (isDashed) ctx.setLineDash(bond.kind === 'hbond' ? [3, 5] : [4.5, 4.5]);
             else ctx.setLineDash([]);
             ctx.strokeStyle = strokeCol;
             ctx.lineWidth = w;
@@ -218,12 +262,11 @@ export function makeChemistryPainter() {
           };
 
           if (bond.order === 2) {
-            // Destaque suave da nuvem π entre as duas ligações paralelas.
             if (bond.piGlow && bond.piGlow > 0.05) {
               const segPi = clipBondToSpheres(a.proj, b.proj, a.r * 0.9, b.r * 0.9, 0, rodWidth * 2.2);
               if (segPi) {
                 ctx.globalAlpha = alpha * bond.piGlow * 0.28;
-                ctx.strokeStyle = piColor;
+                ctx.strokeStyle = bond.kind === 'resonance' ? resonanceColor : piColor;
                 ctx.lineWidth = rodWidth * 2.4;
                 ctx.beginPath();
                 ctx.moveTo(segPi.a.x, segPi.a.y);
@@ -232,15 +275,16 @@ export function makeChemistryPainter() {
               }
             }
             const sep = rodWidth * 0.72;
-            drawSingleSegment(-sep, rodWidth * 0.62, color, alpha, false);
-            drawSingleSegment(sep, rodWidth * 0.62, bond.piGlow ? shadeHex(piColor, 0.12) : color, alpha, dashed);
+            drawSingleSegment(-sep, rodWidth * 0.62, bond.kind === 'resonance' ? defaultBondColor : color, alpha, false);
+            drawSingleSegment(sep, rodWidth * 0.62, bond.kind === 'resonance' ? resonanceColor : (bond.piGlow ? shadeHex(piColor, 0.12) : color), alpha, dashed);
           } else if (bond.order === 3) {
             const sep = rodWidth * 0.92;
             drawSingleSegment(-sep, rodWidth * 0.52, color, alpha, dashed);
             drawSingleSegment(0, rodWidth * 0.56, color, alpha, false);
             drawSingleSegment(sep, rodWidth * 0.52, color, alpha, dashed);
           } else {
-            drawSingleSegment(0, rodWidth * (dashed ? 0.8 : 1), color, alpha, dashed);
+            const wScale = bond.kind === 'hbond' ? 0.65 : dashed ? 0.8 : 1;
+            drawSingleSegment(0, rodWidth * wScale, color, alpha, dashed);
           }
           ctx.restore();
         },
