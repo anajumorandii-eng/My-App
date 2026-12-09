@@ -2,16 +2,19 @@
   "schema_version": 1,
   "repository": "anajumorandii-eng/My-App",
   "branch": "main",
-  "source_commit": "3cff1cfa203ce809ad84f2a71d1c79fc99312f9c",
-  "generated_at_utc": "2026-12-09T03:03:43Z",
+  "source_commit": "3298981907539a4b85fe00faf17358478aa04c49",
+  "generated_at_utc": "2026-12-09T03:44:51Z",
   "changed_files": [
-    "src/views/visual-immersive/ChemistryGeneralQ14Immersion.tsx",
-    "src/views/visual-immersive/chemistryPhysChemChapters.ts",
-    "src/views/visual-immersive/chemistryPhysChemModels.ts",
-    "src/views/visual-immersive/chemistryQ14Immersion.test.tsx",
-    "src/views/visual-immersive/chemistryStructureChapters.ts",
-    "src/views/visual-immersive/chemistryStructureModels.ts",
-    "src/views/visual-immersive/registry.ts"
+    "src/views/Visual.test.tsx",
+    "src/views/visual-immersive/PhysicsThermoQuantumImmersion.tsx",
+    "src/views/visual-immersive/physicsThermoChapters.ts",
+    "src/views/visual-immersive/physicsThermoModels.ts",
+    "src/views/visual-immersive/physicsWavesQuantumChapters.ts",
+    "src/views/visual-immersive/physicsWavesQuantumModels.ts",
+    "src/views/visual-immersive/registry.ts",
+    "src/views/visual-immersive/thermoQuantumImmersion.test.tsx",
+    "tests/e2e/visual-recovery.spec.ts",
+    "tests/e2e/visual-refinement-continuation.spec.ts"
   ],
   "next_session": {
     "mode": "delta-only",
