@@ -4,7 +4,7 @@ import { expect, test } from '@playwright/test';
 
 const chapters = [
   ['Linguagens', 'summary-gramatica-concordancia'],
-  ['Matemática', 'summary-matematica-trigonometria-no-triangulo-retangulo'],
+  ['Matemática', 'summary-matematica-estatistica-descritiva'],
   ['Geografia', 'summary-geografia-dinamica-climatica'],
   ['História', 'summary-historia-introducao-a-historia-e-primeiras-civilizacoes'],
 ] as const;
