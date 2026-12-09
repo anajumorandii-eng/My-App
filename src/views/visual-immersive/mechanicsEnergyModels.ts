@@ -732,11 +732,13 @@ export function makeMechanicsEnergyPainter() {
       if (phase === 1) {
         // Destaque do pivô A e dos braços perpendiculares de 1 m e 1,5 m!
         pushSphere3D(items, ctx, camera, [xA, beamY + 5, -12], 6.5, cor.energy, { glowColor: cor.energy, zBias: -30 });
-        pushPolyline3D(items, ctx, camera, [[xA, beamY + 44, 0], [blockX, beamY + 44, 0]], cor.energy, { width: 2.2, dashed: true, zBias: -60 });
-        pushPolyline3D(items, ctx, camera, [[xA, beamY + 58, 0], [0, beamY + 58, 0]], cor.area, { width: 2.2, dashed: true, zBias: -60 });
+        // Cotas acima do rótulo de F_A (que chega a beamY + 61 com 60 N): na altura
+        // antiga, a cota de d₂ cortava "F_A = 60 N" e as duas legendas se apertavam.
+        pushPolyline3D(items, ctx, camera, [[xA, beamY + 70, 0], [blockX, beamY + 70, 0]], cor.energy, { width: 2.2, dashed: true, zBias: -60 });
+        pushPolyline3D(items, ctx, camera, [[xA, beamY + 84, 0], [0, beamY + 84, 0]], cor.area, { width: 2.2, dashed: true, zBias: -60 });
         addLabel('Pivô A', [xA - 18, beamY + 20, -12], cor.energy, camera);
-        addLabel('d₁ = 1,0 m', [(xA + blockX) / 2, beamY + 52, 0], cor.energy, camera);
-        addLabel('d₂ = 1,5 m', [xA / 2, beamY + 68, 0], cor.area, camera);
+        addLabel('d₁ = 1,0 m', [(xA + blockX) / 2 + 6, beamY + 77, 0], cor.energy, camera);
+        addLabel('d₂ = 1,5 m', [xA / 2 + 6, beamY + 91, 0], cor.area, camera);
       }
 
       // Reações verticais F_A e F_B crescendo/encolhendo em tempo real!

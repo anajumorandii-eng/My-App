@@ -61,12 +61,25 @@ console:
 - **Potência:** "Calor 400 W" passa para a direita da sua coluna. Antes, o
   texto invadia a coluna útil, mais alta.
 
+## Terceira rodada — Teorema da Ec e Estática
+
+Folhas regeneradas no claro, no escuro e a 390 px, com zero erros de console:
+
+- **Teorema da Ec:**
+  - "+90 J − 30 J = +60 J" foi para baixo da bancada.
+  - "W_freio = −24 J" foi para cima do bloco, à esquerda. Abaixo da bancada
+    ele saía do quadro na frenagem, em que a cena fica mais baixa.
+  - Os dois saíram da faixa vermelha, onde o texto vermelho perdia contraste.
+  - "Ec" ganhou altura mínima, porque na frenagem a coluna encolhe e o rótulo
+    pousava sobre ela.
+- **Estática:** as cotas d₁ e d₂ subiram acima do rótulo de F_A. Na altura
+  antiga, a cota de d₂ cortava "F_A = 60 N".
+
 ## O que ainda não está no nível
 
-- **Teorema da Ec:** "W_freio = −24 J" e "+90 J − 30 J = +60 J" continuam
-  escritos sobre a faixa vermelha. É de propósito, porque a faixa representa o
-  trabalho, mas o contraste do texto sobre ela merece conferência.
-- **Estática:** d₁ e d₂ seguem próximos de "F_A", embora legíveis.
 - **Conservativos:** no trecho final da descida, "v = 9,2 m/s" passa sobre a
   coluna verde. O texto acompanha o bloco, que cruza a região das colunas.
 - **Celular (390 px), Trabalho:** na fase 1, "W" encosta na seta da força.
+- **Teorema da Ec, frenagem:** "Ec 9 J" é empurrado para cima pelo desvio entre
+  legendas e fica um pouco afastado da sua coluna. Continua legível e na cor
+  da coluna.

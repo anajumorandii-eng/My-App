@@ -582,12 +582,16 @@ export function makeMechanicsMomentumPainter() {
       if (!isInitial) {
         if (braking) {
           pushVectorArrow3D(items, ctx, camera, [bx - 16, baseY + 10, 0], [bx - 52, baseY + 10, 0], cor.resist, { width: 3.8, alpha, zBias: -92 });
-          addLabel('W_freio = −24 J', [bx - 36, baseY - 16, 0], cor.resist, camera, alpha);
+          // Acima do bloco, à esquerda: em baseY − 16 o texto vermelho caía
+          // sobre a faixa vermelha do trabalho, e abaixo da bancada saía do quadro
+          // nesta etapa, em que a cena fica mais baixa.
+          addLabel('W_freio = −24 J', [bx - 46, baseY + 44, 0], cor.resist, camera, alpha);
         } else {
           pushVectorArrow3D(items, ctx, camera, [bx + 16, baseY + 14, 0], [bx + 64, baseY + 14, 0], cor.accent, { width: 3.8, alpha, zBias: -92 });
           if (phase === 2) {
             pushVectorArrow3D(items, ctx, camera, [bx - 16, baseY + 10, 0], [bx - 42, baseY + 10, 0], cor.resist, { width: 3.2, alpha, zBias: -92 });
-            addLabel('+90 J − 30 J = +60 J', [bx + 12, baseY - 18, 0], cor.accent, camera, alpha);
+            // Abaixo da bancada: em baseY − 18 o texto caía sobre a faixa vermelha.
+            addLabel('+90 J − 30 J = +60 J', [bx + 12, baseY - 32, 0], cor.accent, camera, alpha);
           }
         }
       }
@@ -602,7 +606,8 @@ export function makeMechanicsMomentumPainter() {
         { top: braking ? cor.resist : cor.vel, front: braking ? cor.resist : cor.vel, side: shadeHex(braking ? cor.resist : cor.vel, -0.25) }, { alpha, zBias: 4 });
       // À esquerda da própria coluna: em cima dela, o texto invadia a coluna vizinha (22 de distância).
       addLabel('Ec_i 24 J', [-104, barY + hInit * 0.5, 24], cor.area, camera, alpha);
-      addLabel(`Ec ${ec.toFixed(0)} J`, [-52, barY + hNow + 12, 24], braking ? cor.resist : cor.vel, camera, alpha);
+      // Altura mínima: na frenagem a coluna encolhe a 3 e o rótulo pousava sobre ela.
+      addLabel(`Ec ${ec.toFixed(0)} J`, [-52, barY + Math.max(hNow, 12) + 12, 24], braking ? cor.resist : cor.vel, camera, alpha);
       hotspotAnchor = [bx, baseY + 28, 0];
     }
 

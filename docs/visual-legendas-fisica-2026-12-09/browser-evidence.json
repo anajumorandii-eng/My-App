@@ -48,30 +48,6 @@
   "errors": []
  },
  {
-  "id": "summary-fisica-estatica",
-  "w": 1366,
-  "theme": "light",
-  "docTheme": "",
-  "phases": 5,
-  "errors": []
- },
- {
-  "id": "summary-fisica-estatica",
-  "w": 1366,
-  "theme": "dark",
-  "docTheme": "dark",
-  "phases": 5,
-  "errors": []
- },
- {
-  "id": "summary-fisica-estatica",
-  "w": 390,
-  "theme": "light",
-  "docTheme": "",
-  "phases": 5,
-  "errors": []
- },
- {
   "id": "summary-fisica-impulso-e-quantidade-de-movimento",
   "w": 1366,
   "theme": "light",
@@ -137,30 +113,6 @@
  },
  {
   "id": "summary-fisica-trabalho-e-energia-o-teorema-da-energia-potencial",
-  "w": 390,
-  "theme": "light",
-  "docTheme": "",
-  "phases": 5,
-  "errors": []
- },
- {
-  "id": "summary-fisica-trabalho-e-energia-teorema-da-energia-cinetica",
-  "w": 1366,
-  "theme": "light",
-  "docTheme": "",
-  "phases": 5,
-  "errors": []
- },
- {
-  "id": "summary-fisica-trabalho-e-energia-teorema-da-energia-cinetica",
-  "w": 1366,
-  "theme": "dark",
-  "docTheme": "dark",
-  "phases": 5,
-  "errors": []
- },
- {
-  "id": "summary-fisica-trabalho-e-energia-teorema-da-energia-cinetica",
   "w": 390,
   "theme": "light",
   "docTheme": "",
@@ -257,6 +209,54 @@
  },
  {
   "id": "summary-fisica-potencia-maquina-e-rendimento",
+  "w": 390,
+  "theme": "light",
+  "docTheme": "",
+  "phases": 5,
+  "errors": []
+ },
+ {
+  "id": "summary-fisica-estatica",
+  "w": 1366,
+  "theme": "light",
+  "docTheme": "",
+  "phases": 5,
+  "errors": []
+ },
+ {
+  "id": "summary-fisica-estatica",
+  "w": 1366,
+  "theme": "dark",
+  "docTheme": "dark",
+  "phases": 5,
+  "errors": []
+ },
+ {
+  "id": "summary-fisica-estatica",
+  "w": 390,
+  "theme": "light",
+  "docTheme": "",
+  "phases": 5,
+  "errors": []
+ },
+ {
+  "id": "summary-fisica-trabalho-e-energia-teorema-da-energia-cinetica",
+  "w": 1366,
+  "theme": "light",
+  "docTheme": "",
+  "phases": 5,
+  "errors": []
+ },
+ {
+  "id": "summary-fisica-trabalho-e-energia-teorema-da-energia-cinetica",
+  "w": 1366,
+  "theme": "dark",
+  "docTheme": "dark",
+  "phases": 5,
+  "errors": []
+ },
+ {
+  "id": "summary-fisica-trabalho-e-energia-teorema-da-energia-cinetica",
   "w": 390,
   "theme": "light",
   "docTheme": "",
