@@ -9,6 +9,7 @@ import type { OrganicReactionKey } from './organicReactionModels';
 import type { OrganicFullKey } from './ChemistryOrganicImmersion';
 import type { ChemistryQ14Key } from './ChemistryGeneralQ14Immersion';
 import type { ChemistryQ2Key } from './ChemistryQ2Immersion';
+import type { ChemistryQ5Key } from './chemistryQ5Chapters';
 import type { DynamicsChapterKey } from './dynamicsChapters';
 import type { DynamicsExtKey } from './dynamicsExtChapters';
 import type { FluidsKey } from './fluidsChapters';
@@ -43,6 +44,13 @@ function chemistryQ2Scene(kind: ChemistryQ2Key) {
   return lazy(async () => {
     const { default: ChemistryQ2Immersion } = await import('./ChemistryQ2Immersion');
     return { default: function ChapterChemistryQ2Scene() { return createElement(ChemistryQ2Immersion, { kind }); } };
+  });
+}
+
+function chemistryQ5Scene(kind: ChemistryQ5Key) {
+  return lazy(async () => {
+    const { default: ChemistryQ5Immersion } = await import('./ChemistryQ5Immersion');
+    return { default: function ChapterChemistryQ5Scene() { return createElement(ChemistryQ5Immersion, { kind }); } };
   });
 }
 
@@ -359,6 +367,14 @@ export const IMMERSIVE_SCENES: Record<string, LazyExoticComponent<ComponentType<
   'summary-quimica-equacoes-ionicas-e-outras-teorias-para-acidos-e-bases': chemistryQ2Scene('equacoesIonicas'),
   'summary-quimica-processos-de-oxirreducao': chemistryQ2Scene('oxirreducao'),
   'summary-quimica-quimica-ambiental': chemistryQ2Scene('quimicaAmbiental'),
+  'summary-quimica-introducao-ao-estudo-das-pilhas-e-baterias': chemistryQ5Scene('pilhas'),
+  'summary-quimica-eletroquimica-de-processos-espontaneos': chemistryQ5Scene('daniell'),
+  'summary-quimica-eletroquimica-de-processos-nao-espontaneos': chemistryQ5Scene('eletrolise'),
+  'summary-quimica-aspectos-quantitativos-da-eletroquimica-e-metalurgia': chemistryQ5Scene('faraday'),
+  'summary-quimica-deslocamento-de-equilibrio': chemistryQ5Scene('leChatelier'),
+  'summary-quimica-equilibrios-ionicos': chemistryQ5Scene('ionicos'),
+  'summary-quimica-equilibrios-ionicos-ii': chemistryQ5Scene('ionicosII'),
+  'qui-equilibrio-acidificacao': chemistryQ5Scene('acidificacao'),
   'summary-biologia-membranas-celulares': lazy(() => import('./MembraneImmersion')),
   'summary-fisica-ondulatoria-som-e-suas-propriedades': waveScene('som'),
   'summary-fisica-reflexao-eco-reverberacao-e-refracao-de-ondas': waveScene('eco'),
