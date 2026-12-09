@@ -41,6 +41,15 @@ export function ambiguousCount(a: number, b: number, aDeg: number): number {
   if (Math.abs(a - h) < 1e-9 || a >= b) return 1;
   return 2;
 }
+/**
+ * Ângulo que a cena da lei dos cossenos usa. Perto de 90° ele encaixa em 90°
+ * exatos: a faixa existe para o "reto" ficar visível enquanto o ângulo varre,
+ * mas com 89° na tela c² dá 146,56 contra a² + b² = 149, e escrever
+ * "c² = a² + b²" ali ensinaria uma igualdade falsa.
+ */
+export const snapRightAngle = (deg: number) => (Math.abs(deg - 90) < 1.5 ? 90 : deg);
+/** Classificação pelo ângulo já encaixado: só 90° exatos é reto. */
+export const angleKind = (deg: number) => (deg < 90 ? 'agudo' : deg > 90 ? 'obtuso' : 'reto');
 /** Primeira determinação positiva, em [0, 360). */
 export const firstDetermination = (deg: number) => ((deg % 360) + 360) % 360;
 /** Quadrante (1 a 4) de um ângulo fora dos eixos. */
@@ -256,10 +265,10 @@ function paintPoligonos(s: Scene): Vec3 {
   if (phase === 1 || phase === 2) {
     const k = 7;
     const C: Vec3 = [-34, -42, 0];
-    const cDeg = phase === 1 ? 60 : sweep(t, 45, 135, 7);
+    const cDeg = phase === 1 ? 60 : snapRightAngle(sweep(t, 45, 135, 7));
     const A: Vec3 = [C[0] + 7 * k, C[1], 0];
     const B: Vec3 = [C[0] + 10 * k * Math.cos(rad(cDeg)), C[1] + 10 * k * Math.sin(rad(cDeg)), 0];
-    const kind = cDeg < 88.5 ? 'agudo' : cDeg > 91.5 ? 'obtuso' : 'reto';
+    const kind = angleKind(cDeg);
     tri(s, C, A, B, kind === 'obtuso' ? p.plate2 : kind === 'reto' ? p.plate3 : p.plate, 0.32);
     pushBar(items, ctx, camera, C, A, p.cos, 3);
     pushBar(items, ctx, camera, C, B, p.sen, 3);
@@ -845,7 +854,9 @@ export function makeMathTrigPainter() {
     const { camera, items, addLabel, reserve, finish } = beginQ5Scene(frame, stage);
     paintFloorGrid(ctx, camera, { xMin: -124, xMax: 124, zMin: -58, zMax: 58, y: -64, stepX: 26, stepZ: 26 }, p.floor);
     const t = still ? 1.45 : elapsed;
-    const { u } = resetCycle(elapsed, still);
+    // Com movimento reduzido a cena fica parada no estado completo (u = 1): o padrão do `resetCycle`
+    // parado (0,68) deixava a peça da fatoração no ar e o rótulo "1 + cos" nunca aparecia.
+    const u = still ? 1 : resetCycle(elapsed, false).u;
     const alt = phase === 4 && scenario === 'alternate';
     const anchor = PAINTERS[kind]({ items, ctx, camera, p, addLabel, reserve, t, u, phase, alt });
     finish(anchor, hotspot);
