@@ -631,7 +631,7 @@ export const MATH_AREA_CHAPTERS: Record<MathAreaKey, ChemistryQ14Spec> = {
           question: 'P(3, −5) refletido no eixo x vai para?',
           options: ['(3, 5)', '(−3, −5)'],
           right: 0,
-          why: 'No eixo x, x fica e y troca de sinal. (−3, −5) seria a simetria na origem.',
+          why: 'No eixo x, x fica e y troca de sinal. (−3, −5) seria a reflexão no eixo y.',
         },
       },
       {

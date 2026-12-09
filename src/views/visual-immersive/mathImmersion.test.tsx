@@ -328,6 +328,19 @@ describe('Matemática: geometria plana (ângulos, medidas e proporção)', () =>
 });
 
 describe('Matemática: semelhança, áreas e simetrias', () => {
+  // Girar o canto 180° no meio da hipotenusa leva o ângulo reto ao centro do losango;
+  // refletir no lado (a versão anterior) não ladrilhava.
+  it('os cantos do retângulo 6 × 4 giram e viram os quatro quartos do losango', () => {
+    const corners: [number, number][][] = [[[0, 2], [0, 0], [3, 0]], [[3, 0], [6, 0], [6, 2]], [[6, 2], [6, 4], [3, 4]], [[3, 4], [0, 4], [0, 2]]];
+    for (const tri of corners) {
+      const M: [number, number] = [(tri[0][0] + tri[2][0]) / 2, (tri[0][1] + tri[2][1]) / 2];
+      const r = rotateAbout(tri[1], M, 180);
+      expect(r[0]).toBeCloseTo(3, 9);
+      expect(r[1]).toBeCloseTo(2, 9);
+    }
+    expect(reflectDiag([3, -5])).toEqual([-5, 3]);
+  });
+
   it('DE ∥ BC com AD = 4, AB = 6, DE = 6 dá BC = 9 e áreas na razão 9/4', () => {
     expect(parallelCut(4, 6, 6)).toEqual({ k: 1.5, BC: 9, areaRatio: 2.25 });
   });
