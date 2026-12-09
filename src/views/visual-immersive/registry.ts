@@ -12,6 +12,7 @@ import type { DynamicsChapterKey } from './dynamicsChapters';
 import type { DynamicsExtKey } from './dynamicsExtChapters';
 import type { FluidsKey } from './fluidsChapters';
 import type { MechanicsF2Key } from './PhysicsMechanicsF2Immersion';
+import type { PhysicsF36Key } from './PhysicsThermoQuantumImmersion';
 
 export interface ImmersiveSceneProps { onPractice?: () => void }
 
@@ -61,6 +62,13 @@ function mechanicsF2Scene(kind: MechanicsF2Key) {
   return lazy(async () => {
     const { default: PhysicsMechanicsF2Immersion } = await import('./PhysicsMechanicsF2Immersion');
     return { default: function ChapterMechanicsF2Scene() { return createElement(PhysicsMechanicsF2Immersion, { kind }); } };
+  });
+}
+
+function thermoQuantumScene(kind: PhysicsF36Key) {
+  return lazy(async () => {
+    const { default: PhysicsThermoQuantumImmersion } = await import('./PhysicsThermoQuantumImmersion');
+    return { default: function ChapterThermoQuantumScene() { return createElement(PhysicsThermoQuantumImmersion, { kind }); } };
   });
 }
 
@@ -256,6 +264,21 @@ export const IMMERSIVE_SCENES: Record<string, LazyExoticComponent<ComponentType<
   'summary-fisica-a-fisica-por-tras-da-obtencao-de-energia-eletrica-das-quedas-d-agua-aos-reatores-nucleares': mechanicsF2Scene('usinasEnergia'),
   'summary-fisica-equivalencia-massa-energia': mechanicsF2Scene('massaEnergia'),
   'summary-fisica-estatica': mechanicsF2Scene('estatica'),
+  // Blocos F3 e F6 completos de Física 3D (14 capítulos: Termologia, Gases, Termodinâmica, Carnot, Ondulatória Complementar e Física Quântica).
+  'fis-termologia-calor': thermoQuantumScene('calorTemp'),
+  'summary-fisica-dilatacao-ou-contracao-termica-dos-solidos-e-liquidos': thermoQuantumScene('dilatacao'),
+  'summary-fisica-calor-sensivel-e-calor-latente': thermoQuantumScene('sensivelLatente'),
+  'summary-fisica-gases-ideais-variaveis-de-estado-e-as-transformacoes-gasosas': thermoQuantumScene('gasesIdeais'),
+  'summary-fisica-trabalho-da-forca-de-pressao-do-gas': thermoQuantumScene('trabalhoGas'),
+  'summary-fisica-primeira-lei-da-termodinamica': thermoQuantumScene('primeiraLei'),
+  'summary-fisica-primeira-lei-da-termodinamica-aplicada-a-algumas-transformacoes-particulares': thermoQuantumScene('transformacoesGas'),
+  'summary-fisica-maquinas-termicas-e-ciclo-de-carnot': thermoQuantumScene('carnot'),
+  'summary-fisica-conceitos-basicos': thermoQuantumScene('ondaBasico'),
+  'summary-fisica-equacao-fundamental-da-ondulatoria': thermoQuantumScene('eqOndulatoria'),
+  'summary-fisica-ondulatoria-ondas-eletromagneticas': thermoQuantumScene('ondasEM'),
+  'summary-fisica-intensidade-sonora': thermoQuantumScene('intensidadeSonora'),
+  'summary-fisica-um-caso-particular-de-interferencia-onda-estacionaria': thermoQuantumScene('ondaEstacionaria'),
+  'summary-fisica-nocoes-basicas-de-fisica-quantica': thermoQuantumScene('fisicaQuantica'),
   // A geometria molecular segue a referência da PCR em Canvas 2D, com
   // repulsão entre nuvens, pares livres e comparação de polaridade.
   'summary-quimica-geometria-molecular': lazy(() => import('./MoleculeImmersion')),
