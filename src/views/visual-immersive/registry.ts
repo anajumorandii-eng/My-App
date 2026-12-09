@@ -7,6 +7,7 @@ import type { MotionSceneId } from './motionChapters';
 import type { ARITHMETIC_CHAPTERS, ArithmeticKey } from './arithmeticChapters';
 import type { OrganicReactionKey } from './organicReactionModels';
 import type { OrganicFullKey } from './ChemistryOrganicImmersion';
+import type { ChemistryQ14Key } from './ChemistryGeneralQ14Immersion';
 import type { DynamicsChapterKey } from './dynamicsChapters';
 import type { DynamicsExtKey } from './dynamicsExtChapters';
 import type { FluidsKey } from './fluidsChapters';
@@ -25,6 +26,13 @@ function organicFullScene(kind: OrganicFullKey) {
   return lazy(async () => {
     const { default: ChemistryOrganicImmersion } = await import('./ChemistryOrganicImmersion');
     return { default: function ChapterOrganicFullScene() { return createElement(ChemistryOrganicImmersion, { kind }); } };
+  });
+}
+
+function chemistryQ14Scene(kind: ChemistryQ14Key) {
+  return lazy(async () => {
+    const { default: ChemistryGeneralQ14Immersion } = await import('./ChemistryGeneralQ14Immersion');
+    return { default: function ChapterChemistryQ14Scene() { return createElement(ChemistryGeneralQ14Immersion, { kind }); } };
   });
 }
 
@@ -269,6 +277,18 @@ export const IMMERSIVE_SCENES: Record<string, LazyExoticComponent<ComponentType<
   'summary-quimica-alcoois': organicFullScene('alcoois'),
   'summary-quimica-transesterificacao-alcoolise': organicFullScene('transesterificacao'),
   'summary-quimica-acidez-e-basicidade-pka': organicFullScene('acidezPka'),
+  // Blocos Q1 e Q4 completos de Química 3D (11 capítulos: Atomística, Tabela, Radioatividade, Ligações/Alotropia, Polaridade, Intermoleculares, Dispersões, Coligativas, Termoquímica I/II e Cinética).
+  'summary-quimica-evolucao-dos-modelos-atomicos': chemistryQ14Scene('modelosAtomicos'),
+  'summary-quimica-organizacao-da-tabela-periodica-dos-elementos': chemistryQ14Scene('tabelaPeriodica'),
+  'summary-quimica-radioatividade-o-estudo-das-radiacoes': chemistryQ14Scene('radioatividade'),
+  'summary-quimica-ligacoes-quimicas-e-alotropia': chemistryQ14Scene('ligacoesAlotropia'),
+  'summary-quimica-polaridade-das-ligacoes-e-das-moleculas': chemistryQ14Scene('polaridade'),
+  'summary-quimica-interacoes-intermoleculares': chemistryQ14Scene('intermoleculares'),
+  'summary-quimica-dispersoes': chemistryQ14Scene('dispersoes'),
+  'summary-quimica-efeitos-coligativos': chemistryQ14Scene('coligativos'),
+  'summary-quimica-termoquimica-i': chemistryQ14Scene('termoquimicaI'),
+  'summary-quimica-termoquimica-ii': chemistryQ14Scene('termoquimicaII'),
+  'summary-quimica-cinetica-quimica': chemistryQ14Scene('cinetica'),
   'summary-biologia-membranas-celulares': lazy(() => import('./MembraneImmersion')),
   'summary-fisica-ondulatoria-som-e-suas-propriedades': waveScene('som'),
   'summary-fisica-reflexao-eco-reverberacao-e-refracao-de-ondas': waveScene('eco'),
