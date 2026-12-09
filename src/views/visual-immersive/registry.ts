@@ -11,6 +11,7 @@ import type { ChemistryQ14Key } from './ChemistryGeneralQ14Immersion';
 import type { ChemistryQ2Key } from './ChemistryQ2Immersion';
 import type { ChemistryQ5Key } from './chemistryQ5Chapters';
 import type { PhysicsF5Key } from './PhysicsF5Immersion';
+import type { MathKey } from './MathImmersion';
 import type { DynamicsChapterKey } from './dynamicsChapters';
 import type { DynamicsExtKey } from './dynamicsExtChapters';
 import type { FluidsKey } from './fluidsChapters';
@@ -59,6 +60,13 @@ function physicsF5Scene(kind: PhysicsF5Key) {
   return lazy(async () => {
     const { default: PhysicsF5Immersion } = await import('./PhysicsF5Immersion');
     return { default: function ChapterPhysicsF5Scene() { return createElement(PhysicsF5Immersion, { kind }); } };
+  });
+}
+
+function mathScene(kind: MathKey) {
+  return lazy(async () => {
+    const { default: MathImmersion } = await import('./MathImmersion');
+    return { default: function ChapterMathScene() { return createElement(MathImmersion, { kind }); } };
   });
 }
 
@@ -186,6 +194,16 @@ const arithmeticScenes = {
   'summary-matematica-tabelas-e-matrizes': arithmeticScene('matrizes'),
   'summary-matematica-sistemas-de-equacoes': arithmeticScene('sistemas'),
 } satisfies Record<keyof typeof ARITHMETIC_CHAPTERS, ReturnType<typeof arithmeticScene>>;
+
+const mathScenes = {
+  'summary-matematica-trigonometria-no-triangulo-retangulo': mathScene('trianguloRetangulo'),
+  'summary-matematica-relacoes-trigonometricas-em-poligonos': mathScene('poligonos'),
+  'summary-matematica-a-trigonometria-dos-numeros-reais': mathScene('numerosReais'),
+  'summary-matematica-outras-razoes-trigonometricas': mathScene('outrasRazoes'),
+  'summary-matematica-a-relacao-fundamental-da-trigonometria': mathScene('relacaoFundamental'),
+  'summary-matematica-transformacoes-trigonometricas': mathScene('transformacoes'),
+  'summary-matematica-funcoes-trigonometricas': mathScene('funcoesTrig'),
+};
 
 function anatomyScene(load: () => Promise<AnatomyChapter>) {
   return lazy(async () => {
@@ -413,6 +431,7 @@ export const IMMERSIVE_SCENES: Record<string, LazyExoticComponent<ComponentType<
   ...biologyAtlasScenes,
   ...motionScenes,
   ...arithmeticScenes,
+  ...mathScenes,
 };
 
 export const immersiveSceneFor = (chapterId: string) => IMMERSIVE_SCENES[chapterId] ?? null;
