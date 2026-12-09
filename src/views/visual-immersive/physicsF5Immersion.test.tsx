@@ -6,11 +6,6 @@ import {
   ELECTRON, PROTON, cyclotronPeriod, cyclotronRadius, loopField, lorentzForce, midpointField,
   parallelForcePerLength, physicsMagnetismMetricsAt, transformerVoltage, wireField, wireForce,
 } from './physicsMagnetismModels';
-import { PHYSICS_OPTICS_CHAPTERS, type PhysicsOpticsKey } from './physicsOpticsChapters';
-import {
-  criticalAngle, gaussImage, hyperopiaLens, lensmakerFocal, magnification, mirrorMinHeight, myopiaLens,
-  physicsOpticsMetricsAt, reflectedRotation, shadowRadius, snellAngle, telescopeGain, vergence,
-} from './physicsOpticsModels';
 import { immersiveSceneFor } from './registry';
 
 const ALL_F5 = Object.values(PHYSICS_F5_CHAPTERS).map(s => ({
@@ -51,63 +46,11 @@ describe('Física F5a: eletromagnetismo', () => {
   });
 });
 
-describe('Física F5b: óptica', () => {
-  it('sombra de 0,75 m, espelho mínimo de 0,85 m e raio refletido girando o dobro', () => {
-    expect(shadowRadius(0.3, 2, 5)).toBeCloseTo(0.75, 10);
-    expect(mirrorMinHeight(1.7)).toBeCloseTo(0.85, 10);
-    expect(reflectedRotation(10)).toBe(20);
-  });
-
-  it("espelho e lente com f = 20 e p = 30: p' = 60 e A = −2; com f = −20: p' = −12 e A = +0,4", () => {
-    expect(gaussImage(20, 30)).toBeCloseTo(60, 8);
-    expect(magnification(30, 60)).toBeCloseTo(-2, 8);
-    expect(gaussImage(-20, 30)).toBeCloseTo(-12, 8);
-    expect(magnification(30, -12)).toBeCloseTo(0.4, 8);
-    expect(vergence(0.2)).toBeCloseTo(5, 8);
-  });
-
-  it('lente de f = 10 cm: objeto a 3f dá imagem a 15 cm (A = −0,5); em 2F, 20 cm; a 5 cm, virtual 2×; divergente, 7,5 cm', () => {
-    expect(gaussImage(10, 30)).toBeCloseTo(15, 8);
-    expect(magnification(30, 15)).toBeCloseTo(-0.5, 8);
-    expect(gaussImage(10, 20)).toBeCloseTo(20, 8);
-    expect(magnification(5, gaussImage(10, 5))).toBeCloseTo(2, 8);
-    expect(gaussImage(-10, 30)).toBeCloseTo(-7.5, 8);
-  });
-
-  it('Snell ar → vidro a 60°: 35°; saindo do vidro a 30°: 49°; a 60°, reflexão total; ângulo limite 42°', () => {
-    expect(snellAngle(1, 60, 1.5)).toBeCloseTo(35.26, 1);
-    expect(snellAngle(1.5, 30, 1)).toBeCloseTo(48.59, 1);
-    expect(snellAngle(1.5, 60, 1)).toBeNull();
-    expect(criticalAngle(1.5, 1)).toBeCloseTo(41.81, 1);
-  });
-
-  it('Halley: R₁ = +20, R₂ = −30, n = 1,5 dá f = 24 cm no ar e ≈ 96 cm na água', () => {
-    expect(lensmakerFocal(1.5, 1, 20, -30)).toBeCloseTo(24, 8);
-    expect(vergence(0.24)).toBeCloseTo(4.17, 2);
-    expect(lensmakerFocal(1.5, 4 / 3, 20, -30)).toBeCloseTo(96, 6);
-  });
-
-  it('visão: míope com ponto remoto a 50 cm usa −2 di; hipermétrope com ponto próximo a 50 cm, +2 di', () => {
-    expect(myopiaLens(0.5)).toBeCloseTo(-2, 8);
-    expect(hyperopiaLens(0.5)).toBeCloseTo(2, 8);
-  });
-
-  it('instrumentos: microscópio 20× · 10× = 200×; luneta 100/5 = 20×', () => {
-    expect(physicsOpticsMetricsAt('instrumentos', 4, 'primary', 1, true).secondaryValue).toBe(200);
-    expect(telescopeGain(100, 5)).toBe(20);
-  });
-});
-
 describe('Física F5: movimento e tipografia', () => {
-  it('os 14 capítulos produzem métricas com movimento real entre t=0,4 s e t=2,0 s', () => {
+  it('os 5 capítulos produzem métricas com movimento real entre t=0,4 s e t=2,0 s', () => {
     for (const key of Object.keys(PHYSICS_MAGNETISM_CHAPTERS) as PhysicsMagnetismKey[]) {
       const a = physicsMagnetismMetricsAt(key, 2, 'primary', 0.4, false);
       const b = physicsMagnetismMetricsAt(key, 2, 'primary', 2.0, false);
-      expect(b.primaryCoord).not.toBeCloseTo(a.primaryCoord, 3);
-    }
-    for (const key of Object.keys(PHYSICS_OPTICS_CHAPTERS) as PhysicsOpticsKey[]) {
-      const a = physicsOpticsMetricsAt(key, 2, 'primary', 0.4, false);
-      const b = physicsOpticsMetricsAt(key, 2, 'primary', 2.0, false);
       expect(b.primaryCoord).not.toBeCloseTo(a.primaryCoord, 3);
     }
   });
@@ -130,8 +73,8 @@ describe('Física F5: movimento e tipografia', () => {
 });
 
 describe('Física F5: registro e interação', () => {
-  it('registra os 14 capítulos em immersiveSceneFor', () => {
-    expect(ALL_F5).toHaveLength(14);
+  it('registra os 5 capítulos em immersiveSceneFor', () => {
+    expect(ALL_F5).toHaveLength(5);
     for (const item of ALL_F5) expect(immersiveSceneFor(item.id)).not.toBeNull();
   });
 

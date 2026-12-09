@@ -1,15 +1,12 @@
 import type { TemaDaCena } from './immersiveStage';
-import {
-  hexRgba, pushPolyline3D, pushShadedFace, pushSphere3D, pushVectorArrow3D,
-  type Camera3D, type RenderItem3D, type Vec3,
-} from './physics3d';
+import type { Vec3 } from './physics3d';
 
 /**
- * Peças comuns às 14 cenas do Bloco F5 (eletromagnetismo e óptica). A câmera,
+ * Peças comuns às cinco cenas de eletromagnetismo do Bloco F5. A câmera,
  * a ordenação e o escritor de legendas vêm de `chemistryQ5Kit` (`beginQ5Scene`),
  * que nada tem de químico: é a mesma caixa de mundo e o mesmo desvio de
  * legendas. Aqui ficam a paleta e o que só a física desenha: polos, linhas de
- * campo, raios de luz, lentes e espelhos.
+ * campo e correntes. A óptica saiu para o laboratório 2D de `visual-optics/`.
  */
 
 export interface F5Paleta {
@@ -40,66 +37,6 @@ export const F5_PALETA: Record<TemaDaCena, F5Paleta> = {
     alert: '#c92626', guide: '#3a3026', grid: '#2a55a51c', red: '#c92626', blue: '#1e5fc0', white: '#f2ede3',
   },
 };
-
-type Items = RenderItem3D[];
-
-/** Raio de luz: linha com brilho, opcionalmente tracejada (prolongamento virtual). */
-export function pushRay(items: Items, ctx: CanvasRenderingContext2D, camera: Camera3D, points: readonly Vec3[], color: string, options?: { dashed?: boolean; width?: number; alpha?: number }) {
-  const width = options?.width ?? 2.2;
-  if (!options?.dashed) pushPolyline3D(items, ctx, camera, points, hexRgba(color, 0.22), { width: width * 3, zBias: -2 });
-  pushPolyline3D(items, ctx, camera, points, color, { width, dashed: options?.dashed, alpha: options?.alpha, zBias: -3 });
-}
-
-/** Pulso de luz correndo pelo raio, para a cena nunca parar. */
-export function pushPhoton(items: Items, ctx: CanvasRenderingContext2D, camera: Camera3D, pos: Vec3, color: string) {
-  pushSphere3D(items, ctx, camera, pos, 2.6, color, { glowColor: color, glowRadiusScale: 2.6, zBias: -8 });
-}
-
-/** Seta vertical que faz o papel de objeto ou de imagem num banco óptico (y = 0 é o eixo). */
-export function pushUprightArrow(items: Items, ctx: CanvasRenderingContext2D, camera: Camera3D, x: number, h: number, color: string, options?: { dashed?: boolean; z?: number }) {
-  const z = options?.z ?? 0;
-  const tip: Vec3 = [x, h, z];
-  pushVectorArrow3D(items, ctx, camera, [x, 0, z], tip, color, { width: 3.4, dashed: options?.dashed, alpha: options?.dashed ? 0.8 : 1 });
-}
-
-/**
- * Lente delgada vista no banco: disco translúcido de vidro e o símbolo de
- * pontas (para fora na convergente, para dentro na divergente).
- */
-export function pushThinLens(items: Items, ctx: CanvasRenderingContext2D, camera: Camera3D, x: number, half: number, converging: boolean, p: F5Paleta) {
-  const segs = 22;
-  const bulge = converging ? 7 : -5;
-  const rim = converging ? 1.2 : 6;
-  const front: Vec3[] = [], back: Vec3[] = [];
-  for (let i = 0; i <= segs; i++) {
-    const a = -Math.PI / 2 + (i / segs) * Math.PI;
-    const y = Math.sin(a) * half;
-    const t = rim + bulge * Math.cos(a);
-    front.push([x - t, y, 0]);
-    back.push([x + t, y, 0]);
-  }
-  const outline = [...front, ...back.reverse()];
-  pushShadedFace(items, ctx, camera, outline, p.glass, { alpha: 0.24, strokeColor: hexRgba(p.glass, 0.9), strokeWidth: 1.6, zBias: 2 });
-  const tipDir = converging ? 1 : -1;
-  for (const s of [1, -1]) {
-    const y = s * half;
-    pushPolyline3D(items, ctx, camera, [[x - 7, y - s * 8 * tipDir, 0], [x, y, 0], [x + 7, y - s * 8 * tipDir, 0]], p.glass, { width: 2, zBias: 1 });
-  }
-}
-
-/** Trilho do banco óptico, com o eixo principal marcado. */
-export function pushOpticalBench(items: Items, ctx: CanvasRenderingContext2D, camera: Camera3D, xMin: number, xMax: number, yFloor: number, p: F5Paleta) {
-  const w = xMax - xMin;
-  const corners = (y: number, d: number): Vec3[] => [[xMin, y, -d], [xMax, y, -d], [xMax, y, d], [xMin, y, d]];
-  pushShadedFace(items, ctx, camera, corners(yFloor + 6, 16), p.bench, { alpha: 1, zBias: 30 });
-  pushShadedFace(items, ctx, camera, [[xMin, yFloor, 16], [xMax, yFloor, 16], [xMax, yFloor + 6, 16], [xMin, yFloor + 6, 16]], p.benchSide, { alpha: 1, zBias: 28 });
-  pushPolyline3D(items, ctx, camera, [[xMin + 4, 0, 0], [xMin + w - 4, 0, 0]], hexRgba(p.guide, 0.5), { width: 1.1, dashed: true, zBias: 4 });
-}
-
-/** Marca de ponto notável no eixo (F, F', C, V). */
-export function pushAxisMark(items: Items, ctx: CanvasRenderingContext2D, camera: Camera3D, x: number, color: string) {
-  pushSphere3D(items, ctx, camera, [x, 0, 0], 2.8, color, { zBias: -6 });
-}
 
 /** Linhas de campo de dipolo: r = k · sen²θ, giradas em torno do eixo x. */
 export function dipoleLine(center: Vec3, k: number, phi: number, axisSign = 1, steps = 40): Vec3[] {

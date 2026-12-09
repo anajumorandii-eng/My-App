@@ -1,0 +1,187 @@
+/* Laboratório de óptica. As tintas saem dos tokens do app (folha, tinta,
+   carimbo); só as cores físicas são próprias: violeta dos raios, verde da
+   imagem, azul do vidro. Elas têm par no tema escuro, porque o violeta que lê
+   bem no papel some no fundo noturno. */
+.olab-caixa { container-type: inline-size; }
+.olab {
+  --olab-fundo: var(--surface-default, #fbf8f2);
+  --olab-tinta: var(--text-primary, #2e1f14);
+  --olab-dim: var(--text-secondary, #6f5b46);
+  --olab-linha: var(--border-subtle, rgba(74, 47, 28, .2));
+  --olab-grade: color-mix(in srgb, var(--olab-tinta) 7%, transparent);
+  --olab-eixo: color-mix(in srgb, var(--olab-tinta) 45%, transparent);
+  --olab-raio: #5b3fd0;
+  --olab-raio2: #b8307d;
+  --olab-raio3: #1f63c4;
+  --olab-objeto: #4d33b8;
+  --olab-imagem: #17804a;
+  --olab-alerta: #a35a00;
+  --olab-vidro: rgba(80, 170, 225, .2);
+  --olab-vidro-borda: #3a8fc4;
+  --olab-agua: rgba(70, 150, 220, .14);
+  --olab-diamante: rgba(150, 120, 230, .14);
+  --olab-sombra: rgba(30, 24, 20, .62);
+  --olab-penumbra: rgba(30, 24, 20, .22);
+  --olab-luz: #f3c94a;
+  --olab-mono: ui-monospace, "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-areas: "exps" "palco" "painel" "como";
+  gap: 12px;
+  color: var(--olab-tinta);
+}
+:root.dark .olab {
+  --olab-grade: color-mix(in srgb, var(--olab-tinta) 8%, transparent);
+  --olab-raio: #a594ff;
+  --olab-raio2: #f08cc4;
+  --olab-raio3: #7fb2ff;
+  --olab-objeto: #b9a9ff;
+  --olab-imagem: #5fd395;
+  --olab-alerta: #f0b45a;
+  --olab-vidro: rgba(120, 200, 245, .2);
+  --olab-vidro-borda: #8fd0f5;
+  --olab-agua: rgba(90, 170, 240, .16);
+  --olab-sombra: rgba(0, 0, 0, .6);
+  --olab-penumbra: rgba(0, 0, 0, .28);
+}
+
+.olab h3 { margin: 0 0 8px; font-size: .95rem; font-weight: 650; }
+.olab-exps, .olab-painel, .olab-como, .olab-palco {
+  background: var(--olab-fundo);
+  border: 1px solid var(--olab-linha);
+  border-radius: 14px;
+}
+.olab-exps { grid-area: exps; padding: 12px; }
+.olab-exps ul { list-style: none; margin: 0; padding: 0; display: flex; gap: 6px; overflow-x: auto; }
+.olab-exps button, .olab-escolha button {
+  font: inherit; font-size: .88rem; color: var(--olab-tinta);
+  background: transparent; border: 1px solid transparent; border-radius: 9px;
+  padding: 8px 11px; min-height: 40px; cursor: pointer; white-space: nowrap; text-align: left;
+}
+.olab-exps button:hover { background: color-mix(in srgb, var(--olab-raio) 8%, transparent); }
+.olab-exps button[aria-pressed="true"] {
+  background: color-mix(in srgb, var(--olab-raio) 15%, transparent);
+  border-color: color-mix(in srgb, var(--olab-raio) 35%, transparent);
+  font-weight: 600;
+}
+
+.olab-palco { grid-area: palco; position: relative; overflow: hidden; min-width: 0; padding: 0; }
+.olab-svg { display: block; width: 100%; height: auto; touch-action: none; user-select: none; }
+.olab-barra { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 8px 10px; border-top: 1px solid var(--olab-linha); }
+.olab-acoes { display: flex; gap: 6px; margin-left: auto; }
+.olab-acoes button {
+  display: inline-flex; align-items: center; gap: 6px; font: inherit; font-size: .82rem;
+  min-height: 36px; padding: 6px 12px; border-radius: 999px; cursor: pointer; white-space: nowrap;
+  color: var(--olab-tinta); background: var(--olab-fundo); border: 1px solid var(--olab-linha);
+}
+.olab-acoes button[aria-pressed="true"] { background: var(--action-primary, #4d33b8); color: var(--text-inverse, #fff); border-color: transparent; }
+.olab-acoes svg { width: 15px; height: 15px; }
+.olab-dica { flex: 1; min-width: 0; margin: 0; font-size: .78rem; color: var(--olab-dim); }
+
+.olab-grade line { stroke: var(--olab-grade); stroke-width: 1; }
+.olab-eixo { stroke: var(--olab-eixo); stroke-width: 1.2; }
+.olab-raio { fill: none; stroke-width: 2.2; stroke-linejoin: round; stroke-linecap: round; }
+.olab-raio--raio { stroke: var(--olab-raio); }
+.olab-raio--raio2 { stroke: var(--olab-raio2); }
+.olab-raio--raio3 { stroke: var(--olab-raio3); }
+.olab-raio--imagem { stroke: var(--olab-imagem); }
+.olab-raio--objeto { stroke: var(--olab-objeto); }
+.olab-raio--guia { stroke: var(--olab-eixo); stroke-width: 1.2; }
+.olab-raio--fraco { stroke: var(--olab-dim); stroke-width: 2; }
+.olab-raio.is-tracejado { stroke-dasharray: 6 5; stroke-width: 1.7; }
+/* O pulso que corre pelos raios mostra o sentido da luz. */
+.olab-fluxo { fill: none; stroke: var(--olab-fundo); stroke-width: 2.6; stroke-dasharray: 2 26; stroke-linecap: round; opacity: .85; animation: olab-fluxo 1.6s linear infinite; pointer-events: none; }
+@keyframes olab-fluxo { to { stroke-dashoffset: -28; } }
+@media (prefers-reduced-motion: reduce) { .olab-fluxo { display: none; } }
+
+.olab-lente { fill: var(--olab-vidro); stroke: var(--olab-vidro-borda); stroke-width: 1.6; }
+.olab-espelho path { fill: none; stroke: var(--olab-vidro-borda); stroke-width: 3; stroke-linecap: round; }
+.olab-hachura line { stroke: var(--olab-dim); stroke-width: 1.1; }
+.olab-superficie > line { stroke: var(--olab-vidro-borda); stroke-width: 3; stroke-linecap: round; }
+.olab-marca circle { fill: var(--olab-dim); }
+.olab-marca.is-forte circle { fill: var(--olab-alerta); }
+.olab-marca text, .olab-texto, .olab-rotulo, .olab-arco text { font-size: 12px; fill: var(--olab-dim); font-family: inherit; }
+.olab-texto { fill: var(--olab-tinta); }
+.olab-texto.is-fraco { fill: var(--olab-dim); }
+.olab-arco path { fill: none; stroke: var(--olab-tinta); stroke-width: 1.2; }
+.olab-arco text { fill: var(--olab-tinta); font-size: 12.5px; }
+
+.olab-seta line { stroke-width: 3; stroke-linecap: round; }
+.olab-seta--objeto line { stroke: var(--olab-objeto); }
+.olab-seta--objeto path { fill: var(--olab-objeto); }
+.olab-seta--imagem line { stroke: var(--olab-imagem); }
+.olab-seta--imagem path { fill: var(--olab-imagem); }
+.olab-seta.is-virtual line { stroke-dasharray: 5 4; }
+.olab-seta.is-virtual path { fill-opacity: .6; }
+.olab-alca { fill: var(--olab-objeto); stroke: var(--olab-fundo); stroke-width: 3; cursor: grab; }
+.olab-alca:active { cursor: grabbing; }
+
+.olab-ponto--fonte { fill: var(--olab-luz); stroke: color-mix(in srgb, var(--olab-luz) 60%, #000); stroke-width: 1; }
+.olab-ponto--foco { fill: var(--olab-tinta); }
+.olab-ponto--imagem { fill: var(--olab-imagem); }
+.olab-olho ellipse { fill: var(--olab-fundo); stroke: var(--olab-tinta); stroke-width: 1.5; }
+.olab-olho circle { fill: var(--olab-tinta); }
+
+.olab-regiao--vidro { fill: var(--olab-vidro); stroke: var(--olab-vidro-borda); stroke-width: 1.5; }
+.olab-regiao--sombra { fill: var(--olab-sombra); }
+.olab-regiao--penumbra { fill: var(--olab-penumbra); }
+.olab-regiao--luz { fill: var(--olab-luz); opacity: .85; }
+.olab-regiao--olho { fill: color-mix(in srgb, var(--olab-vidro) 50%, transparent); stroke: var(--olab-dim); stroke-width: 1.5; }
+.olab-regiao--caixa { fill: color-mix(in srgb, var(--olab-tinta) 6%, transparent); stroke: var(--olab-tinta); stroke-width: 1.5; }
+
+.olab-selo rect { fill: var(--olab-fundo); stroke-width: 1.4; }
+.olab-selo text { font-size: 12px; font-weight: 600; }
+.olab-selo--imagem rect { stroke: var(--olab-imagem); }
+.olab-selo--imagem text { fill: var(--olab-imagem); }
+.olab-selo--alerta rect { stroke: var(--olab-alerta); }
+.olab-selo--alerta text { fill: var(--olab-alerta); }
+.olab-selo--neutro rect { stroke: var(--olab-linha); }
+.olab-selo--neutro text { fill: var(--olab-dim); }
+
+.olab-painel { grid-area: painel; padding: 14px; display: grid; gap: 12px; align-content: start; }
+.olab-escolha { border: 0; margin: 0; padding: 0; }
+.olab-escolha legend { font-size: .82rem; color: var(--olab-dim); margin-bottom: 6px; }
+.olab-escolha div { display: flex; flex-wrap: wrap; gap: 6px; }
+.olab-escolha button { border-color: var(--olab-linha); border-radius: 999px; min-height: 36px; padding: 6px 12px; }
+.olab-escolha button[aria-pressed="true"] { background: var(--action-primary, #4d33b8); color: var(--text-inverse, #fff); border-color: transparent; }
+.olab-desl { display: grid; grid-template-columns: 1fr auto; gap: 4px 10px; align-items: baseline; }
+.olab-desl label { font-size: .86rem; }
+.olab-desl label i { color: var(--olab-dim); }
+.olab-desl output { font-family: var(--olab-mono); font-size: .84rem; }
+.olab-desl input { grid-column: 1 / -1; width: 100%; accent-color: var(--olab-raio); min-height: 28px; margin: 0; }
+.olab-leituras { margin: 0; padding: 10px 12px; border-radius: 10px; background: color-mix(in srgb, var(--olab-tinta) 5%, transparent); display: grid; gap: 3px; }
+.olab-leituras div { display: flex; justify-content: space-between; gap: 12px; font-size: .82rem; }
+.olab-leituras dt { color: var(--olab-dim); }
+.olab-leituras dd { margin: 0; font-family: var(--olab-mono); text-align: right; }
+.olab-leituras .is-destaque dd { color: var(--olab-imagem); font-weight: 650; }
+.olab-mancha { fill: var(--olab-luz); }
+.olab-legenda { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; font-size: .82rem; }
+.olab-legenda li { display: flex; align-items: center; gap: 8px; }
+.olab-amostra { width: 22px; height: 3px; border-radius: 2px; flex: none; }
+.olab-amostra--raio { background: var(--olab-raio); }
+.olab-amostra--raio2 { background: var(--olab-raio2); }
+.olab-amostra--raio3 { background: var(--olab-raio3); }
+.olab-equacao { margin: 0; font-family: var(--olab-mono); font-size: .8rem; line-height: 1.5; color: var(--olab-tinta); padding: 8px 10px; border-left: 3px solid var(--olab-raio); background: color-mix(in srgb, var(--olab-raio) 6%, transparent); border-radius: 0 8px 8px 0; overflow-wrap: anywhere; }
+
+.olab-como { grid-area: como; padding: 14px; font-size: .9rem; line-height: 1.55; }
+.olab-como p { margin: 0 0 8px; }
+.olab-como h3 { font-size: .74rem; letter-spacing: .08em; text-transform: uppercase; color: var(--olab-dim); }
+.olab-experimente { color: var(--olab-raio); }
+
+/* Lado a lado só com folga: na coluna de ~730 px da aba Visual, o painel de
+   290 px espremia a cena para ~430 px, menor do que empilhada. */
+@container (min-width: 960px) {
+  .olab { grid-template-columns: minmax(0, 1fr) 290px; grid-template-areas: "exps exps" "palco painel" "como painel"; }
+  .olab:not(:has(.olab-exps)) { grid-template-areas: "palco painel" "como painel"; }
+  .olab-palco { align-self: start; }
+}
+@container (min-width: 1200px) {
+  .olab { grid-template-columns: 200px minmax(0, 1fr) 300px; grid-template-areas: "exps palco painel" "como palco painel"; }
+  .olab:not(:has(.olab-exps)) { grid-template-columns: minmax(0, 1fr) 300px; grid-template-areas: "palco painel" "como painel"; }
+  .olab-exps ul { flex-direction: column; }
+  .olab-exps button { width: 100%; white-space: normal; }
+  .olab-palco { align-self: start; }
+}
+@container (max-width: 480px) {
+  .olab-dica { display: none; }
+}
