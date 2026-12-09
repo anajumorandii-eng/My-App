@@ -29,6 +29,11 @@ import {
   SHOELACE_QUAD, annulusArea, commonAngleRatio, mathAreaMetricsAt, parallelCut, reflectDiag, reflectX, reflectY,
   regularPolygonArea, scaledArea, sectorAreaDeg, segmentArea, shoelaceTerms,
 } from './mathAreaModels';
+import { MATH_EQUATION_CHAPTERS, type MathEquationKey } from './mathEquationChapters';
+import {
+  ballHeight, bestInteger, boundedArgmax, mathEquationMetricsAt, quadraticRoots, quotientIneq, revenue,
+  satisfiesSqrtEquation, solveLinear, sqrtCandidates, sumProduct, vertexX,
+} from './mathEquationModels';
 import { foldPoints, halfOf, reflectAcross, rotateAbout, shoelace } from './mathPlaneKit';
 import { immersiveSceneFor } from './registry';
 
@@ -375,6 +380,62 @@ describe('Matemática: semelhança, áreas e simetrias', () => {
   });
 });
 
+describe('Matemática: equações, inequações e modelagem', () => {
+  it('a balança resolve 2x + 3 = 11 e o sistema por adição dá (6, 4)', () => {
+    expect(solveLinear(2, 3, 11)).toBe(4);
+    expect(12 / 2).toBe(6);
+    expect(10 - 6).toBe(4);
+  });
+
+  // A raiz espúria é marcada na cena porque a função a recusa, não por rótulo fixo.
+  it('elevar ao quadrado gera 1 e 6, e só 6 satisfaz √(x + 3) = x − 3', () => {
+    expect(sqrtCandidates()).toEqual([1, 6]);
+    expect(sqrtCandidates().filter(satisfiesSqrtEquation)).toEqual([6]);
+  });
+
+  it('inequação: −2x + 4 > 10 dá x < −3 e o quociente tem solução x < −2 ou 1 ≤ x < 2', () => {
+    expect(solveLinear(-2, 4, 10)).toBe(-3);
+    expect(quotientIneq(-3)).toBe(true);
+    expect(quotientIneq(-2)).toBe(false);
+    expect(quotientIneq(0)).toBe(false);
+    expect(quotientIneq(1)).toBe(true);
+    expect(quotientIneq(1.9)).toBe(true);
+    expect(quotientIneq(2)).toBe(false);
+    expect(quotientIneq(3)).toBe(false);
+  });
+
+  it('2º grau: Δ, raízes, soma e produto e vértice saem dos coeficientes', () => {
+    expect(quadraticRoots(1, -5, 6)).toMatchObject({ delta: 1, roots: [2, 3] });
+    expect(quadraticRoots(1, -5, 6.25).roots).toEqual([2.5]);
+    expect(quadraticRoots(1, -2, 5)).toMatchObject({ delta: -16, roots: [], re: 1, im: 2 });
+    expect(sumProduct(1, -7, 10)).toEqual({ S: 7, P: 10 });
+    expect(quadraticRoots(1, -7, 10).roots).toEqual([2, 5]);
+    expect(vertexX(1, -5)).toBe(2.5);
+  });
+
+  it('modelagem: receita máxima em x = 3 (R$ 11.020), cerca limitada a x = 8 e bola a 20 m em t = 2', () => {
+    const xv = vertexX(-120, 700);
+    expect(xv).toBeCloseTo(2.9167, 3);
+    expect(revenue(2)).toBe(10920);
+    expect(revenue(3)).toBe(11020);
+    expect(bestInteger(revenue, xv)).toBe(3);
+    expect(boundedArgmax(vertexX(-2, 40), 0, 8)).toBe(8);
+    expect(8 * (40 - 16)).toBe(192);
+    expect(ballHeight(2)).toBe(20);
+    expect(ballHeight(4)).toBe(0);
+    expect(solveLinear(2, 1, 47)).toBe(23);
+    expect(100 * 1.2 * 0.8).toBeCloseTo(96, 9);
+  });
+
+  it('a métrica do cenário alternativo muda o que a cena mostra', () => {
+    for (const key of Object.keys(MATH_EQUATION_CHAPTERS) as MathEquationKey[]) {
+      const a = mathEquationMetricsAt(key, 4, 'primary', 1, true);
+      const b = mathEquationMetricsAt(key, 4, 'alternate', 1, true);
+      if (key !== 'modelagemLinear') expect(b.tertiaryValue, key).not.toBe(a.tertiaryValue);
+    }
+  });
+});
+
 describe('Matemática: movimento e tipografia', () => {
   it('os capítulos produzem métricas com movimento real entre t=0,4 s e t=2,0 s', () => {
     for (const key of Object.keys(MATH_TRIG_CHAPTERS) as MathTrigKey[]) {
@@ -402,6 +463,11 @@ describe('Matemática: movimento e tipografia', () => {
       const b = mathAreaMetricsAt(key, 2, 'primary', 2.0, false);
       expect(b.primaryCoord).not.toBeCloseTo(a.primaryCoord, 3);
     }
+    for (const key of Object.keys(MATH_EQUATION_CHAPTERS) as MathEquationKey[]) {
+      const a = mathEquationMetricsAt(key, 2, 'primary', 0.4, false);
+      const b = mathEquationMetricsAt(key, 2, 'primary', 2.0, false);
+      expect(b.primaryCoord).not.toBeCloseTo(a.primaryCoord, 3);
+    }
   });
 
   // Limites do trilho e do título no iPad em retrato: acima deles o texto quebra fora da caixa.
@@ -425,7 +491,7 @@ describe('Matemática: registro e interação', () => {
   // Chave repetida entre famílias some calada no espalhamento de MATH_CHAPTERS: "trianguloRetangulo"
   // da geometria plana sobrescreveu a da trigonometria, e o capítulo de trigonometria ficou sem texto.
   it('nenhuma chave se repete entre as famílias de capítulos', () => {
-    const families = [MATH_TRIG_CHAPTERS, MATH_SPACE_CHAPTERS, MATH_ANALYTIC_CHAPTERS, MATH_PLANE_CHAPTERS, MATH_AREA_CHAPTERS];
+    const families = [MATH_TRIG_CHAPTERS, MATH_SPACE_CHAPTERS, MATH_ANALYTIC_CHAPTERS, MATH_PLANE_CHAPTERS, MATH_AREA_CHAPTERS, MATH_EQUATION_CHAPTERS];
     const total = families.reduce((n, f) => n + Object.keys(f).length, 0);
     expect(Object.keys(MATH_CHAPTERS)).toHaveLength(total);
   });

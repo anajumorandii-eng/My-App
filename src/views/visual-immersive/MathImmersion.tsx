@@ -10,6 +10,8 @@ import { MATH_PLANE_CHAPTERS, type MathPlaneKey } from './mathPlaneChapters';
 import { makeMathPlanePainter } from './mathPlaneModels';
 import { MATH_AREA_CHAPTERS, type MathAreaKey } from './mathAreaChapters';
 import { makeMathAreaPainter } from './mathAreaModels';
+import { MATH_EQUATION_CHAPTERS, type MathEquationKey } from './mathEquationChapters';
+import { makeMathEquationPainter } from './mathEquationModels';
 import type { DynamicsScenarioSlot } from './dynamicsModels';
 import {
   ImmersiveShell, useImmersiveCanvas, useImmersiveState,
@@ -17,7 +19,7 @@ import {
 } from './immersiveStage';
 import { measureVolumetricStage, type StageRect } from './physics3d';
 
-export type MathKey = MathTrigKey | MathSpaceKey | MathAnalyticKey | MathPlaneKey | MathAreaKey;
+export type MathKey = MathTrigKey | MathSpaceKey | MathAnalyticKey | MathPlaneKey | MathAreaKey | MathEquationKey;
 
 export const MATH_CHAPTERS: Record<MathKey, ChemistryQ14Spec> = {
   ...MATH_TRIG_CHAPTERS,
@@ -25,6 +27,7 @@ export const MATH_CHAPTERS: Record<MathKey, ChemistryQ14Spec> = {
   ...MATH_ANALYTIC_CHAPTERS,
   ...MATH_PLANE_CHAPTERS,
   ...MATH_AREA_CHAPTERS,
+  ...MATH_EQUATION_CHAPTERS,
 };
 
 type Painter = (frame: ImmersiveFrame, kind: never, phase: number, scenario: DynamicsScenarioSlot, stage: StageRect, hotspot: HTMLButtonElement | null) => void;
@@ -48,6 +51,7 @@ const FAMILIES: { chapters: Record<string, ChemistryQ14Spec>; make: () => Painte
   { chapters: MATH_ANALYTIC_CHAPTERS, make: makeMathAnalyticPainter as () => Painter, camera: FLAT_CAMERA },
   { chapters: MATH_PLANE_CHAPTERS, make: makeMathPlanePainter as () => Painter, camera: FLAT_CAMERA },
   { chapters: MATH_AREA_CHAPTERS, make: makeMathAreaPainter as () => Painter, camera: FLAT_CAMERA },
+  { chapters: MATH_EQUATION_CHAPTERS, make: makeMathEquationPainter as () => Painter, camera: FLAT_CAMERA },
 ];
 
 const familyOf = (key: MathKey) => FAMILIES.findIndex(f => key in f.chapters);
