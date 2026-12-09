@@ -24,6 +24,12 @@ import {
   heightByShadow, mathPlaneMetricsAt, midpoint, onR, polygonAngleSum, quadAngles, regularInterior, secantVertex,
   sectorArea, sidesFromExterior, triangleExists, CIRCLE,
 } from './mathPlaneModels';
+import { MATH_AREA_CHAPTERS, type MathAreaKey } from './mathAreaChapters';
+import {
+  SHOELACE_QUAD, annulusArea, commonAngleRatio, mathAreaMetricsAt, parallelCut, reflectDiag, reflectX, reflectY,
+  regularPolygonArea, scaledArea, sectorAreaDeg, segmentArea, shoelaceTerms,
+} from './mathAreaModels';
+import { foldPoints, halfOf, reflectAcross, rotateAbout, shoelace } from './mathPlaneKit';
 import { immersiveSceneFor } from './registry';
 
 const ALL = Object.values(MATH_CHAPTERS).map(s => ({
@@ -316,6 +322,72 @@ describe('Matemática: geometria plana (ângulos, medidas e proporção)', () =>
   });
 });
 
+describe('Matemática: semelhança, áreas e simetrias', () => {
+  // Girar o canto 180° no meio da hipotenusa leva o ângulo reto ao centro do losango;
+  // refletir no lado (a versão anterior) não ladrilhava.
+  it('os cantos do retângulo 6 × 4 giram e viram os quatro quartos do losango', () => {
+    const corners: [number, number][][] = [[[0, 2], [0, 0], [3, 0]], [[3, 0], [6, 0], [6, 2]], [[6, 2], [6, 4], [3, 4]], [[3, 4], [0, 4], [0, 2]]];
+    for (const tri of corners) {
+      const M: [number, number] = [(tri[0][0] + tri[2][0]) / 2, (tri[0][1] + tri[2][1]) / 2];
+      const r = rotateAbout(tri[1], M, 180);
+      expect(r[0]).toBeCloseTo(3, 9);
+      expect(r[1]).toBeCloseTo(2, 9);
+    }
+    expect(reflectDiag([3, -5])).toEqual([-5, 3]);
+  });
+
+  it('DE ∥ BC com AD = 4, AB = 6, DE = 6 dá BC = 9 e áreas na razão 9/4', () => {
+    expect(parallelCut(4, 6, 6)).toEqual({ k: 1.5, BC: 9, areaRatio: 2.25 });
+  });
+
+  it('27 cm² ampliado 4/3 vai a 48 cm²; ângulo comum 6, 8 e 9, 4 dá 3/4', () => {
+    expect(scaledArea(27, 4 / 3)).toBeCloseTo(48, 9);
+    expect(commonAngleRatio(6, 8, 9, 4)).toBe(0.75);
+  });
+
+  it('setor de raio 8 e 90° é 16π; o segmento é 16π − 32 ≈ 18,27; a coroa 10 e 6 é 64π', () => {
+    expect(sectorAreaDeg(8, 90)).toBeCloseTo(16 * Math.PI, 9);
+    expect(segmentArea(8, 90)).toBeCloseTo(18.27, 2);
+    expect(annulusArea(10, 6)).toBeCloseTo(64 * Math.PI, 9);
+    expect(annulusArea(10, 6) / 6).toBeCloseTo(33.51, 2);
+  });
+
+  it('parede 15 − 1,8 − 1,68 = 11,52; terreno 300 − 9π ≈ 271,73; cantos 100 − 25π ≈ 21,46', () => {
+    expect(15 - 1.5 * 1.2 - 0.8 * 2.1).toBeCloseTo(11.52, 9);
+    expect(300 - 9 * Math.PI).toBeCloseTo(271.73, 2);
+    expect(100 - 25 * Math.PI).toBeCloseTo(21.46, 2);
+  });
+
+  it('cadarço em (0, 0), (4, 0), (5, 3), (1, 4): termos 0, 12, 17, 0 e área 14,5 = 20 − 5,5', () => {
+    expect(shoelaceTerms(SHOELACE_QUAD)).toEqual([0, 12, 17, 0]);
+    expect(shoelace(SHOELACE_QUAD)).toBe(14.5);
+    expect(20 - 1.5 - 2 - 2).toBe(14.5);
+    expect(regularPolygonArea(6, 6, 5.2)).toBeCloseTo(93.6, 9);
+  });
+
+  it('P(3, −5): (3, 5) no eixo x, (−3, 5) depois no eixo y, (5, 3) depois em y = x', () => {
+    expect(reflectX([3, -5])).toEqual([3, 5]);
+    expect(reflectY(reflectX([3, -5]))).toEqual([-3, 5]);
+    expect(reflectDiag(reflectX([3, -5]))).toEqual([5, 3]);
+    // Duas reflexões em retas a 30° compõem um giro de 60°.
+    const q = reflectAcross(reflectAcross([4, -1], [0, 0], 0), [0, 0], 30);
+    const r = rotateAbout([4, -1], [0, 0], 60);
+    expect(q[0]).toBeCloseTo(r[0], 9);
+    expect(q[1]).toBeCloseTo(r[1], 9);
+  });
+
+  it('a dobra de 180° assenta a metade esquerda espelhada sobre a direita, na lousa', () => {
+    const half = halfOf([[-3, 0], [3, 0], [3, 3], [0, 5], [-3, 3]], [0, 0], 90, true);
+    expect(half.every(([x]) => x <= 1e-9)).toBe(true);
+    const pl = { ox: 0, oy: 0, s: 1 };
+    const folded = foldPoints(pl, half, [0, 0], 90, 180, 2);
+    folded.forEach(([x, , z], i) => {
+      expect(x).toBeCloseTo(-half[i][0], 9);
+      expect(z).toBeCloseTo(2, 9);
+    });
+  });
+});
+
 describe('Matemática: movimento e tipografia', () => {
   it('os capítulos produzem métricas com movimento real entre t=0,4 s e t=2,0 s', () => {
     for (const key of Object.keys(MATH_TRIG_CHAPTERS) as MathTrigKey[]) {
@@ -336,6 +408,11 @@ describe('Matemática: movimento e tipografia', () => {
     for (const key of Object.keys(MATH_PLANE_CHAPTERS) as MathPlaneKey[]) {
       const a = mathPlaneMetricsAt(key, 2, 'primary', 0.4, false);
       const b = mathPlaneMetricsAt(key, 2, 'primary', 2.0, false);
+      expect(b.primaryCoord).not.toBeCloseTo(a.primaryCoord, 3);
+    }
+    for (const key of Object.keys(MATH_AREA_CHAPTERS) as MathAreaKey[]) {
+      const a = mathAreaMetricsAt(key, 2, 'primary', 0.4, false);
+      const b = mathAreaMetricsAt(key, 2, 'primary', 2.0, false);
       expect(b.primaryCoord).not.toBeCloseTo(a.primaryCoord, 3);
     }
   });
@@ -361,7 +438,7 @@ describe('Matemática: registro e interação', () => {
   // Chave repetida entre famílias some calada no espalhamento de MATH_CHAPTERS: "trianguloRetangulo"
   // da geometria plana sobrescreveu a da trigonometria, e o capítulo de trigonometria ficou sem texto.
   it('nenhuma chave se repete entre as famílias de capítulos', () => {
-    const families = [MATH_TRIG_CHAPTERS, MATH_SPACE_CHAPTERS, MATH_ANALYTIC_CHAPTERS, MATH_PLANE_CHAPTERS];
+    const families = [MATH_TRIG_CHAPTERS, MATH_SPACE_CHAPTERS, MATH_ANALYTIC_CHAPTERS, MATH_PLANE_CHAPTERS, MATH_AREA_CHAPTERS];
     const total = families.reduce((n, f) => n + Object.keys(f).length, 0);
     expect(Object.keys(MATH_CHAPTERS)).toHaveLength(total);
   });

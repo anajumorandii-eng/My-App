@@ -233,6 +233,14 @@ const mathScenes = {
   'summary-matematica-triangulo-retangulo': mathScene('relacoesMetricas'),
   'summary-matematica-o-ponto-medio-e-o-baricentro-de-um-triangulo': mathScene('baricentro'),
   'summary-matematica-a-geometria-da-proporcionalidade': mathScene('proporcionalidade'),
+  'summary-matematica-semelhanca-de-triangulos': mathScene('semelhanca'),
+  'summary-matematica-razoes-entre-areas-de-figuras-planas': mathScene('razoesAreas'),
+  'summary-matematica-area-do-circulo-e-de-suas-partes': mathScene('areaCirculo'),
+  'summary-matematica-areas-de-figuras-planas': mathScene('areasFiguras'),
+  'summary-matematica-areas-de-poligonos': mathScene('areasPoligonos'),
+  'summary-matematica-identificacao-de-simetrias-i': mathScene('simetriasI'),
+  'summary-matematica-identificacao-de-simetrias-ii': mathScene('simetriasII'),
+  'summary-matematica-simetrias-e-congruencias': mathScene('congruencias'),
 };
 
 function anatomyScene(load: () => Promise<AnatomyChapter>) {
