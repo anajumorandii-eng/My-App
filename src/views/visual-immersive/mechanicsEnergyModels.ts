@@ -386,10 +386,12 @@ export function makeMechanicsEnergyPainter() {
         if (hHeat > 1) {
           pushOrientedBox(items, ctx, camera, [68, barY, 24], UX, UY, UZ, 14, hHeat, 10,
             { top: cor.heat, front: cor.heat, side: shadeHex(cor.heat, -0.25) }, { alpha, zBias: 4 });
-          addLabel(`Calor ${heat.toFixed(0)}`, [68, barY + hHeat + 12, 24], cor.heat, camera, alpha);
+          addLabel(`Calor ${heat.toFixed(0)}`, [68, barY + 70, 24], cor.heat, camera, alpha);
         }
-        addLabel('Ep', [24, barY + hEp + 12, 24], cor.energy, camera, alpha);
-        addLabel('Ec', [46, barY + hEc + 12, 24], cor.vel, camera, alpha);
+        // Acima da linha dos 100 J, em zigue-zague: no topo de cada coluna, o rótulo
+        // da mais baixa caía sobre a vizinha e sob "v = 9,2 m/s" do bloco.
+        addLabel('Ep', [24, barY + 70, 24], cor.energy, camera, alpha);
+        addLabel('Ec', [46, barY + 86, 24], cor.vel, camera, alpha);
         hotspotAnchor = [bx, by + 24, 0];
       }
     }
@@ -462,7 +464,8 @@ export function makeMechanicsEnergyPainter() {
           pushOrientedBox(items, ctx, camera, [58, by, 12], UX, UY, UZ, 14, (pHeat / 2000) * 68, 12,
             { top: cor.heat, front: cor.heat, side: shadeHex(cor.heat, -0.25) }, { zBias: -4 });
           addLabel(`Útil ${pUtil} W`, [34, by + (pUtil / 2000) * 68 + 14, 12], cor.vel, camera);
-          addLabel(`Calor ${pHeat} W`, [58, by + (pHeat / 2000) * 68 + 14, 12], cor.heat, camera);
+          // À direita da coluna: em cima dela, o texto largo invadia a coluna útil, mais alta.
+          addLabel(`Calor ${pHeat} W`, [96, by + Math.max(8, (pHeat / 2000) * 68) / 2 + 4, 12], cor.heat, camera);
         }
         hotspotAnchor = anchor;
       }

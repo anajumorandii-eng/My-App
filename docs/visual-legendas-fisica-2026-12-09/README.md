@@ -46,16 +46,27 @@ Tema escuro e celular mantêm as mesmas legendas, legíveis, sem corte na moldur
 Também foram conferidos cinco capítulos que usam a mesma função (dois de
 Química, dois de Termologia, um de Ondas). Nenhum piorou.
 
+## Segunda rodada — legendas sobre colunas
+
+Na primeira rodada sobraram legendas sobre peças, que o desvio entre legendas
+não alcança. Três capítulos foram corrigidos à mão, com as folhas de
+`capturas/` regeneradas no claro, no escuro e a 390 px, e zero erros de
+console:
+
+- **Colisões:** os rótulos das colunas ficam acima da mais alta (Q), em
+  zigue-zague. Q e Calor ficam numa linha, Ec na de cima. Antes, "Ec 23 J",
+  no topo da sua coluna, caía sobre a coluna de Q.
+- **Conservativos:** Ep, Ec e Calor ficam acima da linha dos 100 J, também em
+  zigue-zague. Antes, "Ep" ficava espremido sob "v = 9,2 m/s".
+- **Potência:** "Calor 400 W" passa para a direita da sua coluna. Antes, o
+  texto invadia a coluna útil, mais alta.
+
 ## O que ainda não está no nível
 
-Estas sobreposições são de legenda sobre peça, que esta mudança não trata.
-Ficam para a próxima PR:
-
-- **Colisões:** "Ec 23 J" sobre a coluna; "Calor" e "e = 0,5" apertados na
-  fase 4.
-- **Conservativos:** "Ep" espremido sob "v = 9,2 m/s".
-- **Teorema da Ec:** "W_freio = −24 J" e "+90 J − 30 J = +60 J" escritos sobre
-  a faixa vermelha.
-- **Potência:** "Calor 400 W" sobre a coluna.
-- **Estática:** d₁ e d₂ apertados perto de "F_A".
+- **Teorema da Ec:** "W_freio = −24 J" e "+90 J − 30 J = +60 J" continuam
+  escritos sobre a faixa vermelha. É de propósito, porque a faixa representa o
+  trabalho, mas o contraste do texto sobre ela merece conferência.
+- **Estática:** d₁ e d₂ seguem próximos de "F_A", embora legíveis.
+- **Conservativos:** no trecho final da descida, "v = 9,2 m/s" passa sobre a
+  coluna verde. O texto acompanha o bloco, que cruza a região das colunas.
 - **Celular (390 px), Trabalho:** na fase 1, "W" encosta na seta da força.

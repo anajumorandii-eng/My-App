@@ -489,10 +489,13 @@ export function makeMechanicsMomentumPainter() {
       if (heatNow > 0.5) {
         pushOrientedBox(items, ctx, camera, [-22, barY, 24], UX, UY, UZ, 14, (heatNow / 36) * 42, 10,
           { top: cor.fire, front: cor.fire, side: shadeHex(cor.fire, -0.25) }, { alpha, zBias: 4 });
-        addLabel('Calor', [-22, barY + (heatNow / 36) * 42 + 11, 24], cor.fire, camera, alpha);
+        addLabel('Calor', [-22, barY + 53, 24], cor.fire, camera, alpha);
       }
+      // Rótulos em zigue-zague acima da coluna mais alta (Q, 42), não no topo de
+      // cada coluna: com 8 de vão entre elas, "Ec 23 J" no topo da sua caía
+      // sobre a coluna de Q, mais alta. Q e Calor ficam numa linha, Ec na de cima.
       addLabel('Q = 12', [-66, barY + 53, 24], cor.area, camera, alpha);
-      addLabel(`Ec ${ecNow.toFixed(0)} J`, [-44, barY + (ecNow / 36) * 42 + 11, 24], cor.vel, camera, alpha);
+      addLabel(`Ec ${ecNow.toFixed(0)} J`, [-44, barY + 70, 24], cor.vel, camera, alpha);
       hotspotAnchor = [(x1 + x2) / 2, baseY + 26, 0];
     }
 
