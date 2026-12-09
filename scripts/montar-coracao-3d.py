@@ -15,6 +15,10 @@ estética da pintura antiga, então este script:
   vértices presos às articulações das valvas), como na pintura;
 - troca o material por metal/rugosidade fosco e descarta as texturas que o
   material novo não usa e as cinco coordenadas de textura extras.
+
+Atenção: o `heart-3d.glb` publicado tem os vasos coloridos à mão depois deste
+script (aorta e veias pulmonares em vermelho, cavas e tronco pulmonar em azul).
+Rodar o script de novo sobrescreve essa pintura.
 """
 import io, json, struct, sys
 from pathlib import Path
