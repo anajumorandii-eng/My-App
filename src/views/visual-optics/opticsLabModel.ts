@@ -114,7 +114,8 @@ export interface Experimento {
   /** Deslizador varrido pelo botão Animar: o movimento que forma a imagem. */
   varrer?: { id: string; de: number; ate: number };
   /** Arrastar o objeto mexe nestes dois controles (x → distância, y → altura). */
-  arraste?: { x: string; y: string; sinalX: 1 | -1 };
+  /** `base`: altura do pé do objeto; o controle `y` guarda a altura acima dele. */
+  arraste?: { x: string; y: string; sinalX: 1 | -1; base?: number };
   comoFunciona: string;
   experimente: string;
   montar: (e: Estado, opcoes: { equacao: boolean }) => Cena;
@@ -431,6 +432,9 @@ export function acomodar(defeito: Defeito, objeto: number) {
   const imagem = Number.isFinite(objeto) ? 1 / (1 / f - 1 / objeto) : f;
   return { f, imagem, foco: Math.abs(imagem - L) < 0.004 ? 'na retina' : imagem < L ? 'antes da retina' : 'depois da retina' };
 }
+
+/** Pé do objeto da câmara escura abaixo do furo, para a imagem não ficar presa ao eixo. */
+const BASE_CAMARA = -3;
 
 export const EXPERIMENTOS: Record<ExperimentoId, Experimento> = {
   lenteConvergente: {
@@ -806,14 +810,14 @@ export const EXPERIMENTOS: Record<ExperimentoId, Experimento> = {
       { id: 'p', rotulo: 'Objeto até o furo', simbolo: 'p', min: 8, max: 30, passo: 0.5, unidade: 'cm' },
       { id: 'q', rotulo: 'Profundidade da câmara', simbolo: "p'", min: 4, max: 14, passo: 0.5, unidade: 'cm' },
     ],
-    inicial: { o: 8, p: 24, q: 10 }, varrer: { id: 'p', de: 30, ate: 9 }, arraste: { x: 'p', y: 'o', sinalX: -1 },
+    inicial: { o: 8, p: 24, q: 10 }, varrer: { id: 'p', de: 30, ate: 9 }, arraste: { x: 'p', y: 'o', sinalX: -1, base: BASE_CAMARA },
     comoFunciona: 'Num furo pequeno, só um raio de cada ponto do objeto entra. Os raios se cruzam no furo, e por isso a imagem no fundo sai invertida. Os triângulos são semelhantes: i/o = p′/p.',
     experimente: 'Aproxime o objeto do furo: a imagem cresce. Uma câmara mais funda também aumenta a imagem.',
     montar: e => {
       const o = num(e, 'o'), p = num(e, 'p'), q = num(e, 'q');
       const i = (o * q) / p;
       const vista: Vista = { xMin: -32, xMax: 17, yMin: -10, yMax: 12, passo: 2, unidade: 'cm' };
-      const base = -3; // pé do objeto abaixo do furo, para a imagem não ficar presa ao eixo
+      const base = BASE_CAMARA;
       const topo = base + o;
       const pecas: Peca[] = [
         { tipo: 'regiao', papel: 'caixa', pontos: [[0, -8], [q, -8], [q, 9], [0, 9]] },

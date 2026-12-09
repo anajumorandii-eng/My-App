@@ -243,6 +243,22 @@ describe('Laboratório de óptica: registro e tela', () => {
     }
   });
 
+  it('câmara escura: arrastar a ponta sem mexer na vertical não muda a altura do objeto', () => {
+    // O pé do objeto fica em y = −3; a ponta de 8 cm está em y = 5. O arraste
+    // gravava y = 5 como altura e a ponta pulava 3 cm abaixo do ponteiro.
+    const { container } = render(<OpticsLab kind="fundamentos" />);
+    fireEvent.click(screen.getByRole('button', { name: 'Câmara escura' }));
+    const svg = container.querySelector('svg.olab-svg') as SVGSVGElement;
+    // Vista de x −32…17 e y −10…12: 10 px por cm.
+    svg.getBoundingClientRect = () => ({ left: 0, top: 0, width: 490, height: 220, right: 490, bottom: 220, x: 0, y: 0, toJSON: () => ({}) });
+    fireEvent.pointerDown(container.querySelector('.olab-alca')!);
+    fireEvent.pointerMove(window, { clientX: (-20 + 32) * 10, clientY: (12 - 5) * 10 });
+    fireEvent.pointerUp(window);
+    const [altura, distancia] = Array.from(container.querySelectorAll('.olab-painel input[type="range"]')) as HTMLInputElement[];
+    expect(distancia.value).toBe('20');
+    expect(altura.value).toBe('8');
+  });
+
   it('Restaurar devolve o estado inicial do experimento', () => {
     const { container } = render(<OpticsLab kind="lentesGrafico" />);
     const slider = container.querySelector('.olab-painel input[type="range"]') as HTMLInputElement;

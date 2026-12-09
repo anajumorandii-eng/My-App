@@ -256,7 +256,7 @@ export default function OpticsLab({ kind }: { kind: OpticsLabKey }) {
     if (!alvo || !exp.arraste) return;
     ev.preventDefault();
     setAnimando(false);
-    const { x: idX, y: idY, sinalX } = exp.arraste;
+    const { x: idX, y: idY, sinalX, base = 0 } = exp.arraste;
     const dx = exp.deslizadores.find(d => d.id === idX)!, dy = exp.deslizadores.find(d => d.id === idY)!;
     const mover = (e: PointerEvent) => {
       const r = alvo.getBoundingClientRect();
@@ -265,7 +265,7 @@ export default function OpticsLab({ kind }: { kind: OpticsLabKey }) {
       const wy = v.yMax - ((e.clientY - r.top) / r.height) * (v.yMax - v.yMin);
       setEstados(prev => ({
         ...prev,
-        [expId]: { ...(prev[expId] ?? exp.inicial), [idX]: arredonda(sinalX * wx, dx.passo, dx.min, dx.max), [idY]: arredonda(wy, dy.passo, dy.min, dy.max) },
+        [expId]: { ...(prev[expId] ?? exp.inicial), [idX]: arredonda(sinalX * wx, dx.passo, dx.min, dx.max), [idY]: arredonda(wy - base, dy.passo, dy.min, dy.max) },
       }));
     };
     const soltar = () => { window.removeEventListener('pointermove', mover); window.removeEventListener('pointerup', soltar); window.removeEventListener('pointercancel', soltar); };
@@ -275,6 +275,9 @@ export default function OpticsLab({ kind }: { kind: OpticsLabKey }) {
   };
 
   return (
+    // A consulta de contêiner só enxerga ancestrais: a caixa externa é o que
+    // mede a largura para a grade de `.olab` trocar de arranjo.
+    <div className="olab-caixa">
     <section className="olab" aria-label={`Laboratório de óptica: ${capitulo.titulo}`} data-optics-lab={kind}>
       {capitulo.experimentos.length > 1 && (
         <nav className="olab-exps" aria-label="Experimentos">
@@ -351,5 +354,6 @@ export default function OpticsLab({ kind }: { kind: OpticsLabKey }) {
         <p className="olab-experimente"><strong>Experimente:</strong> {exp.experimente}</p>
       </div>
     </section>
+    </div>
   );
 }

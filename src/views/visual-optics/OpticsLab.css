@@ -2,6 +2,7 @@
    carimbo); só as cores físicas são próprias: violeta dos raios, verde da
    imagem, azul do vidro. Elas têm par no tema escuro, porque o violeta que lê
    bem no papel some no fundo noturno. */
+.olab-caixa { container-type: inline-size; }
 .olab {
   --olab-fundo: var(--surface-default, #fbf8f2);
   --olab-tinta: var(--text-primary, #2e1f14);
@@ -23,7 +24,6 @@
   --olab-penumbra: rgba(30, 24, 20, .22);
   --olab-luz: #f3c94a;
   --olab-mono: ui-monospace, "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace;
-  container-type: inline-size;
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   grid-template-areas: "exps" "palco" "painel" "como";
@@ -168,11 +168,14 @@
 .olab-como h3 { font-size: .74rem; letter-spacing: .08em; text-transform: uppercase; color: var(--olab-dim); }
 .olab-experimente { color: var(--olab-raio); }
 
-@container (min-width: 720px) {
+/* Lado a lado só com folga: na coluna de ~730 px da aba Visual, o painel de
+   290 px espremia a cena para ~430 px, menor do que empilhada. */
+@container (min-width: 960px) {
   .olab { grid-template-columns: minmax(0, 1fr) 290px; grid-template-areas: "exps exps" "palco painel" "como painel"; }
   .olab:not(:has(.olab-exps)) { grid-template-areas: "palco painel" "como painel"; }
+  .olab-palco { align-self: start; }
 }
-@container (min-width: 1080px) {
+@container (min-width: 1200px) {
   .olab { grid-template-columns: 200px minmax(0, 1fr) 300px; grid-template-areas: "exps palco painel" "como palco painel"; }
   .olab:not(:has(.olab-exps)) { grid-template-columns: minmax(0, 1fr) 300px; grid-template-areas: "palco painel" "como painel"; }
   .olab-exps ul { flex-direction: column; }
