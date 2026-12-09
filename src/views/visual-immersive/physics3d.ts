@@ -23,6 +23,8 @@ export interface StageRect {
    * dois conforme o formato do aparato.
    */
   alternate?: StageRect;
+  /** Palco principal original, guardado na primeira escolha (ver fitStageCamera). */
+  main?: StageRect;
 }
 
 export interface Projected3D {
@@ -121,9 +123,10 @@ const stageChoice = new Map<string, 'main' | 'alternate'>();
 /**
  * Enquadra os pontos de sonda no melhor dos dois palcos e estreita `stage` para
  * o escolhido, de modo que as legendas presas a `stage` fiquem no mesmo espaço
- * que o aparato. A troca de palco exige 8% de ganho: o balanço ocioso da câmera
- * muda as projeções a cada quadro, e sem essa folga a cena pulava de um
- * retângulo para o outro quando os dois davam escala parecida.
+ * que o aparato; vale a última chamada do quadro. A troca de palco exige 8% de
+ * ganho: o balanço ocioso da câmera muda as projeções a cada quadro, e sem essa
+ * folga a cena pulava de um retângulo para o outro quando os dois davam escala
+ * parecida.
  */
 export function fitStageCamera(
   stage: StageRect,
@@ -143,18 +146,25 @@ export function fitStageCamera(
   const spanY = Math.max(110, maxPy - minPy);
   const pad = options.padding ?? 0.9;
   const scaleIn = (r: StageRect) => Math.min(((r.right - r.left) * pad) / spanX, ((r.bottom - r.top) * pad) / spanY);
-  let chosen: StageRect = stage;
   if (stage.alternate) {
-    const key = probePts.map(p => p.join(',')).join(';');
+    // Os dois retângulos originais ficam guardados: há pintores que enquadram
+    // duas vezes no mesmo quadro (sondas genéricas, depois as do aparato da
+    // etapa), e a primeira escolha não pode consumir o palco que a segunda
+    // precisaria.
+    const main = stage.main ?? { left: stage.left, right: stage.right, top: stage.top, bottom: stage.bottom };
+    stage.main = main;
+    // Chave arredondada e mapa limitado: as sondas do plano inclinado dependem
+    // do ângulo, que anima entre cenários e geraria uma chave nova por quadro.
+    const key = probePts.map(p => p.map(Math.round).join(',')).join(';');
+    if (stageChoice.size > 64 && !stageChoice.has(key)) stageChoice.clear();
     const previous = stageChoice.get(key) ?? 'main';
-    const mainScale = scaleIn(stage), altScale = scaleIn(stage.alternate);
+    const mainScale = scaleIn(main), altScale = scaleIn(stage.alternate);
     const pick = previous === 'main'
       ? (altScale > mainScale * 1.08 ? 'alternate' : 'main')
       : (mainScale > altScale * 1.08 ? 'main' : 'alternate');
     stageChoice.set(key, pick);
-    if (pick === 'alternate') chosen = stage.alternate;
-    const { left, right, top, bottom } = chosen;
-    Object.assign(stage, { left, right, top, bottom, alternate: undefined });
+    const { left, right, top, bottom } = pick === 'alternate' ? stage.alternate : main;
+    Object.assign(stage, { left, right, top, bottom });
   }
   const fitScale = scaleIn(stage) * (0.94 + (zoom - 1) * options.zoomGain);
   return {
