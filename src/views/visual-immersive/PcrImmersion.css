@@ -126,6 +126,12 @@
 .crivo-immersion .cr-step span{font-size:11.5px}
 .crivo-immersion .cr-label-copy{font-size:13px}
 .crivo-immersion .cr-label-copy small{font-size:10.5px}
+/* A fonte subiu para 13px e a caixa ficou nos 190px de antes, com nowrap: rótulo
+   de mais de ~22 letras ("Carbonila terminal (aldeído)") vazava da pílula e era
+   cortado pela borda da cena. 250px é a largura que placeHotspot já reserva; a
+   quebra fica de rede para o que ainda passar disso. */
+.crivo-immersion .cr-label{max-width:250px}
+.crivo-immersion .cr-label-copy{white-space:normal;text-wrap:balance;min-width:0}
 .crivo-immersion .cr-next,.crivo-immersion .cr-practice{font-size:14px}
 .crivo-immersion .cr-choice{font-size:14px;min-height:44px;padding:9px 16px}
 .crivo-immersion .cr-foot{font-size:12px;align-items:center;flex-wrap:wrap}

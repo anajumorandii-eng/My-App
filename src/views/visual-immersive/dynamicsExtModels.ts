@@ -605,7 +605,13 @@ export function makeDynamicsExtPainter() {
     // 5. ÓRBITAS E SATÉLITE GEOESTACIONÁRIO (`orbitas`)
     // ─────────────────────────────────────────────────────────────────────────
     else if (key === 'orbitas') {
-      camera = fitCamera(stage, [[-110, -56, -98], [110, -56, 98], [-110, 66, 98], [110, 66, -98]], rot, tilt, zoom);
+      // O plano da órbita é inclinado para a câmera. Deitado no chão, com a
+      // câmera quase rasante (tilt −0,28), o anel virava um traço: o satélite
+      // passava por trás da Terra e as duas legendas caíam em cima dela.
+      const incl = 0.62;
+      const inS = Math.sin(incl), inC = Math.cos(incl);
+      const onOrbit = (a: number, rad: number): Vec3 => [Math.cos(a) * rad, Math.sin(a) * rad * inS, Math.sin(a) * rad * inC];
+      camera = fitCamera(stage, [[-108, -60, -84], [108, -60, 84], [-108, 60, 84], [108, 60, -84]], rot, tilt, zoom);
 
       const geo = phase === 3 || (phase === 4 && scenario === 'alternate');
       const rLow = 62;
@@ -615,43 +621,44 @@ export function makeDynamicsExtPainter() {
 
       // Terra 3D no centro + marcador equatorial girando na mesma fase quando geoestacionário!
       pushSphere3D(items, ctx, camera, [0, 0, 0], 26, cor.earth, { glowColor: cor.normal, glowRadiusScale: 1.9, zBias: -6 });
-      const eqSpot: Vec3 = [Math.cos(phi) * 26, 0, Math.sin(phi) * 26];
+      const eqSpot = onOrbit(phi, 26);
       pushSphere3D(items, ctx, camera, eqSpot, 4.2, cor.resultant, { zBias: -14 });
+      registerBox([[-26, -26, 0], [26, 26, 0]], camera, 4);
 
       // Órbita circular 3D.
-      const ringPts = (rad: number): Vec3[] => Array.from({ length: 48 }, (_, i) => {
-        const a = (i / 48) * Math.PI * 2;
-        return [Math.cos(a) * rad, 0, Math.sin(a) * rad];
-      });
+      const ringPts = (rad: number): Vec3[] => Array.from({ length: 64 }, (_, i) => onOrbit((i / 64) * Math.PI * 2, rad));
       pushPolyline3D(items, ctx, camera, ringPts(rLow), cor.orbit, { width: geo ? 1.3 : 2.5, dashed: geo, closed: true, zBias: 4 });
       if (geo || phase === 4) {
         pushPolyline3D(items, ctx, camera, ringPts(rGeo), cor.resultant, { width: geo ? 2.6 : 1.3, dashed: !geo, closed: true, zBias: 4 });
       }
 
-      const satPos: Vec3 = [Math.cos(phi) * rActive, 0, Math.sin(phi) * rActive];
+      const satPos = onOrbit(phi, rActive);
       pushSphere3D(items, ctx, camera, satPos, 9.5, cor.sat, { glowColor: cor.drive, zBias: -12 });
-      registerBox([[0, -28, 0], satPos], camera, 14);
+      registerBox([satPos], camera, 14);
+      // Direção radial para fora: as legendas ficam do lado de fora do anel,
+      // onde nunca há Terra por baixo.
+      const outward = vScale(satPos, 1 / rActive);
 
       if (phase === 2) {
         // Dois satélites de massas distintas (500 kg e 5.000 kg) correndo juntos na mesma órbita!
-        const satHeavy: Vec3 = [Math.cos(phi - 0.52) * rActive, 0, Math.sin(phi - 0.52) * rActive];
+        const satHeavy = onOrbit(phi - 0.62, rActive);
         pushSphere3D(items, ctx, camera, satHeavy, 13, cor.blockA.top, { zBias: -12 });
-        addLabel('5.000 kg', [satHeavy[0], 20, satHeavy[2]], cor.blockA.top, camera);
-        addLabel('500 kg', [satPos[0], 20, satPos[2]], cor.sat, camera);
+        addLabel('5.000 kg', vAdd(satHeavy, vScale(satHeavy, 30 / rActive)), cor.blockA.top, camera);
+        addLabel('500 kg', vAdd(satPos, vScale(outward, 26)), cor.sat, camera);
       }
 
       if (geo) {
         // Raio de sincronia 24h ligando o satélite ao ponto fixo no equador da Terra!
         pushPolyline3D(items, ctx, camera, [eqSpot, satPos], cor.resultant, { width: 2.2, dashed: true, zBias: -8 });
-        addLabel('Fixo sobre o equador (24 h)', [satPos[0], 24, satPos[2]], cor.resultant, camera);
+        addLabel('Fixo sobre o equador (24 h)', vAdd(satPos, [0, 22, 0]), cor.resultant, camera);
       } else {
-        // Vetores Fg (para a Terra) e v (tangencial).
-        const toE: Vec3 = [-Math.cos(phi) * 34, 0, -Math.sin(phi) * 34];
-        const tangV: Vec3 = [-Math.sin(phi) * 44, 0, Math.cos(phi) * 44];
+        // Vetores Fg (para a Terra) e v (tangencial), ambos no plano da órbita.
+        const toE = vScale(outward, -30);
+        const tangV = vScale(vAdd(onOrbit(phi + 0.01, rActive), vScale(satPos, -1)), 44 / (rActive * 0.01));
         pushVectorArrow3D(items, ctx, camera, satPos, vAdd(satPos, toE), cor.weight, { width: 3.3, zBias: -90 });
         pushVectorArrow3D(items, ctx, camera, satPos, vAdd(satPos, tangV), cor.drive, { width: 3.4, zBias: -90 });
-        addLabel('Fg = Fcp', vAdd(satPos, [toE[0] * 0.7, -16, toE[2] * 0.7]), cor.weight, camera);
-        addLabel('v = 7,56 km/s', vAdd(satPos, vScale(tangV, 1.1)), cor.drive, camera);
+        addLabel('Fg = Fcp', vAdd(satPos, vScale(outward, 24)), cor.weight, camera);
+        addLabel('v = 7,56 km/s', vAdd(satPos, vScale(tangV, 1.32)), cor.drive, camera);
       }
       hotspotAnchor = [0, -34, 0];
     }
@@ -715,11 +722,22 @@ export function makeDynamicsExtPainter() {
       if (Math.abs(vyNow) > 1.5) {
         const tipVy: Vec3 = [px, py + vyNow * 1.6, 0];
         pushVectorArrow3D(items, ctx, camera, pPos, tipVy, cor.normal, { width: 3.2, alpha, zBias: -92 });
-        addLabel(`vy = ${Math.round(vyNow)}`, [px - 24, tipVy[1], 0], cor.normal, camera, alpha);
+        // No meio da seta, não na ponta: perto do solo a ponta de vy descia até
+        // a legenda do alcance.
+        // Com seta curta, um piso de 12 unidades tira o texto de cima do arco.
+        addLabel(`vy = ${Math.round(vyNow)}`, [px - 30, py + Math.sign(vyNow) * Math.max(12, Math.abs(vyNow) * 0.8), 0], cor.normal, camera, alpha);
       } else {
         addLabel('Topo: vy = 0 · vx ≠ 0!', [px, py + 24, 0], cor.resultant, camera, alpha);
       }
-      addLabel(is45 ? '45° · 160 m' : '30° · 139 m', [startX + (is45 ? 160 : 138.6) * mToWorld, baseY - 16, 0], is45 ? cor.resultant : cor.normal, camera);
+      // Alcance como cota sob a pista, do disparo à queda, com o valor no meio.
+      // Preso ao ponto de queda, o rótulo ficava sob a bola justamente no fim
+      // do voo e disputava espaço com vy.
+      const landX = startX + (is45 ? 160 : 138.6) * mToWorld;
+      const dimY = baseY - 20;
+      const dimColor = is45 ? cor.resultant : cor.normal;
+      pushPolyline3D(items, ctx, camera, [[startX, dimY, 0], [landX, dimY, 0]], dimColor, { width: 1.3, zBias: 16 });
+      for (const x of [startX, landX]) pushPolyline3D(items, ctx, camera, [[x, dimY - 4, 0], [x, dimY + 4, 0]], dimColor, { width: 1.3, zBias: 16 });
+      addLabel(is45 ? 'A = 160 m (45°)' : 'A = 139 m (30°)', [(startX + landX) / 2, dimY - 12, 0], dimColor, camera);
       hotspotAnchor = pPos;
     }
 

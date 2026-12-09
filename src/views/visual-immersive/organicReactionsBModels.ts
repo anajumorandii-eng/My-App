@@ -49,7 +49,6 @@ function interpretandoScene(
 ): ChemistrySceneSnapshot {
   const c = colorsFor(tema);
   const breath = still ? 0 : Math.sin(elapsed * 1.55) * 2.2;
-  const boundsPoints: Vec3[] = [[-116, -62, -30], [116, -62, 30], [-116, 76, 30], [116, 76, -30]];
 
   // Etapas 01 e 02: Ataque nucleofílico HO⁻ → C(δ+)–Br(δ−) e Substituição mantendo sp³.
   if (phase === 0 || phase === 1) {
@@ -85,7 +84,7 @@ function interpretandoScene(
     const tags: SceneTag3D[] = [
       { text: phase === 0 ? 'Seta curva vai do par de e⁻ ao C(δ+)' : 'Substituição: entra –OH, sai Br⁻ (0 ligações π)', pos: [0, -54, 0], color: c.green, alpha },
     ];
-    return { atoms, bonds, arrows, tags, hotspotAnchor: cPos, boundsPoints };
+    return { atoms, bonds, arrows, tags, hotspotAnchor: cPos };
   }
 
   // Etapa 04: Intermediário carbocátion 2° trigonal plano!
@@ -110,7 +109,7 @@ function interpretandoScene(
     const tags: SceneTag3D[] = [
       { text: 'Carbocátion 2° plano · doação dos 2 CH₃', pos: [0, -54, 0], color: c.coral },
     ];
-    return { atoms, bonds, arrows, tags, hotspotAnchor: cMid, boundsPoints };
+    return { atoms, bonds, arrows, tags, hotspotAnchor: cMid };
   }
 
   // Etapas 03 e 05: Eliminação (CH₃CH₂Br + OH⁻ → CH₂=CH₂ + H₂O + Br⁻) × Adição (CH₂=CH₂ + HBr → CH₃CH₂Br).
@@ -161,7 +160,7 @@ function interpretandoScene(
       alpha,
     },
   ];
-  return { atoms, bonds, tags, hotspotAnchor: c1, boundsPoints };
+  return { atoms, bonds, tags, hotspotAnchor: c1 };
 }
 
 // ─────────────────────────────────────────────────────────────────────────────
@@ -176,7 +175,6 @@ function alcooisScene(
 ): ChemistrySceneSnapshot {
   const c = colorsFor(tema);
   const breath = still ? 0 : Math.sin(elapsed * 1.6) * 2.2;
-  const boundsPoints: Vec3[] = [[-116, -64, -32], [116, -64, 32], [-116, 78, 32], [116, 78, -32]];
 
   // Etapa 01 e 02: Propan-2-ol (2°) com 1 H carbinólico + pontes de H com água na Etapa 02!
   if (phase === 0 || phase === 1) {
@@ -223,7 +221,7 @@ function alcooisScene(
         color: phase === 0 ? c.amber : c.cyan,
       },
     ];
-    return { atoms, bonds, tags, hotspotAnchor: phase === 0 ? cMid : oAlc, boundsPoints };
+    return { atoms, bonds, tags, hotspotAnchor: phase === 0 ? cMid : oAlc };
   }
 
   // Etapa 03: Oxidação de álcool 1° (Etanol → Etanal → Ácido Acético).
@@ -265,7 +263,7 @@ function alcooisScene(
         alpha,
       },
     ];
-    return { atoms, bonds, tags, hotspotAnchor: c2, boundsPoints };
+    return { atoms, bonds, tags, hotspotAnchor: c2 };
   }
 
   // Etapas 04 e 05: Álcool 2° (propan-2-ol → propanona) × Álcool 3° (terc-butanol bloqueado!).
@@ -296,7 +294,7 @@ function alcooisScene(
     const tags: SceneTag3D[] = [
       { text: 'Terc-butanol (3°): 0 H no C-OH → NÃO oxida!', pos: [0, -58, 0], color: c.coral },
     ];
-    return { atoms, bonds, tags, hotspotAnchor: c0, boundsPoints };
+    return { atoms, bonds, tags, hotspotAnchor: c0 };
   }
 
   // Álcool 2° (propan-2-ol) perdendo 2 H → Propanona (cetona) + H₂O!
@@ -328,7 +326,7 @@ function alcooisScene(
   const tags: SceneTag3D[] = [
     { text: oxT > 0.55 ? 'Propanona (cetona) + H₂O' : 'Propan-2-ol (2°): 1 H sai com [O]', pos: [0, -56, 0], color: c.green, alpha },
   ];
-  return { atoms, bonds, tags, hotspotAnchor: cMid, boundsPoints };
+  return { atoms, bonds, tags, hotspotAnchor: cMid };
 }
 
 // ─────────────────────────────────────────────────────────────────────────────
@@ -343,7 +341,6 @@ function transesterificacaoScene(
 ): ChemistrySceneSnapshot {
   const c = colorsFor(tema);
   const breath = still ? 0 : Math.sin(elapsed * 1.55) * 2.2;
-  const boundsPoints: Vec3[] = [[-118, -64, -30], [118, -64, 30], [-118, 76, 30], [118, 76, -30]];
 
   const isEsterif = phase === 4 && scenario === 'alternate';
   const { u, alpha } = resetProgress(elapsed, still, phase === 0 ? 0.15 : 0.82);
@@ -406,7 +403,7 @@ function transesterificacaoScene(
       alpha,
     },
   ];
-  return { atoms, bonds, arrows, tags, hotspotAnchor: cCarb, boundsPoints };
+  return { atoms, bonds, arrows, tags, hotspotAnchor: cCarb };
 }
 
 // ─────────────────────────────────────────────────────────────────────────────
@@ -421,7 +418,6 @@ function acidezPkaScene(
 ): ChemistrySceneSnapshot {
   const c = colorsFor(tema);
   const breath = still ? 0 : Math.sin(elapsed * 1.65) * 2.2;
-  const boundsPoints: Vec3[] = [[-116, -64, -30], [116, -64, 30], [-116, 76, 30], [116, 76, -30]];
 
   // Etapa 01: Ionização CH₃COOH + H₂O → CH₃COO⁻ + H₃O⁺.
   if (phase === 0) {
@@ -456,7 +452,7 @@ function acidezPkaScene(
     const tags: SceneTag3D[] = [
       { text: 'CH₃COOH + H₂O ⇌ CH₃COO⁻ + H₃O⁺ (pKa = 4,8)', pos: [0, -56, 0], color: c.violet, alpha },
     ];
-    return { atoms, bonds, tags, hotspotAnchor: cCarb, boundsPoints };
+    return { atoms, bonds, tags, hotspotAnchor: cCarb };
   }
 
   // Etapa 04: Força (pKa) ≠ Concentração (muitas moléculas fracas intactas vs poucos H⁺ soltos).
@@ -482,7 +478,7 @@ function acidezPkaScene(
     const tags: SceneTag3D[] = [
       { text: 'Concentrado, mas fraco: maioria continua HA intacto', pos: [0, -56, 0], color: c.amber },
     ];
-    return { atoms, bonds, tags, hotspotAnchor: [92, 20, 4], boundsPoints };
+    return { atoms, bonds, tags, hotspotAnchor: [92, 20, 4] };
   }
 
   // Etapa 05 alternativa: Íon etóxido (CH₃CH₂O⁻) — carga negativa presa e instável em 1 único oxigênio!
@@ -508,7 +504,7 @@ function acidezPkaScene(
     const tags: SceneTag3D[] = [
       { text: 'Etóxido (pKa ≈ 16): carga presa em 1 só oxigênio!', pos: [0, -56, 0], color: c.coral },
     ];
-    return { atoms, bonds, tags, hotspotAnchor: oEnd, boundsPoints };
+    return { atoms, bonds, tags, hotspotAnchor: oEnd };
   }
 
   // Etapas 02, 03 e 05 primária: Ressonância 3D no Acetato (CH₃COO⁻) + Efeito Indutivo do Cloro na Etapa 03!
@@ -546,7 +542,7 @@ function acidezPkaScene(
       color: hasCl ? c.green : c.violet,
     },
   ];
-  return { atoms, bonds, arrows, tags, hotspotAnchor: hasCl ? clPos : cCarb, boundsPoints };
+  return { atoms, bonds, arrows, tags, hotspotAnchor: hasCl ? clPos : cCarb };
 }
 
 export function organicReactionsBSceneAt(

@@ -50,7 +50,6 @@ function additionScene(
 ): ChemistrySceneSnapshot {
   const c = colorsFor(tema);
   const breath = still ? 0 : Math.sin(elapsed * 1.4) * 2;
-  const boundsPoints: Vec3[] = [[-110, -56, -24], [110, -56, 24], [-110, 82, 24], [110, 82, -24]];
 
   // Cenário alternativo da Etapa 05: Hidrogenação catalítica do eteno (CH₂=CH₂ + H₂ → CH₃–CH₃).
   if (phase === 4 && scenario === 'alternate') {
@@ -90,7 +89,7 @@ function additionScene(
     const tags: SceneTag3D[] = [
       { text: addT > 0.65 ? 'Etano (CH₃–CH₃, saturado)' : 'Eteno + H₂ (cat. Ni/Pt)', pos: [0, y0 - 44, 0], color: c.green, alpha },
     ];
-    return { atoms, bonds, tags, hotspotAnchor: c1, boundsPoints };
+    return { atoms, bonds, tags, hotspotAnchor: c1 };
   }
 
   // Fluxo principal: Propeno (CH₃–CH=CH₂) + HBr → Carbocátion 2° → 2-bromopropano.
@@ -204,7 +203,7 @@ function additionScene(
   }
 
   const hotspotAnchor = carbocationActive ? cMid : step2T > 0.6 ? brPos : cEnd;
-  return { atoms, bonds, arrows, tags, hotspotAnchor, boundsPoints };
+  return { atoms, bonds, arrows, tags, hotspotAnchor };
 }
 
 // ─────────────────────────────────────────────────────────────────────────────
@@ -219,7 +218,6 @@ function substitutionScene(
 ): ChemistrySceneSnapshot {
   const c = colorsFor(tema);
   const breath = still ? 0 : Math.sin(elapsed * 1.35) * 2;
-  const boundsPoints: Vec3[] = [[-106, -58, -26], [112, -58, 26], [-106, 78, 26], [112, 78, -26]];
 
   // Etapa 04 ou Etapa 05 (primário): Substituição Eletrofílica Aromática no Benzeno (preserva o anel!).
   if (phase === 3 || (phase === 4 && scenario === 'primary')) {
@@ -275,7 +273,7 @@ function substitutionScene(
       { text: 'Anel aromático preservado', pos: [cx, cy - 64, 0], color: c.amber, alpha },
       { text: swapT > 0.6 ? 'Clorobenzeno + H⁺' : 'Ataque eletrofílico (Cl⁺)', pos: [62, -52, 0], color: c.green, alpha },
     ];
-    return { atoms, bonds, tags, hotspotAnchor: ringC[0], boundsPoints };
+    return { atoms, bonds, tags, hotspotAnchor: ringC[0] };
   }
 
   // Etapa 05 (alternativo): Mecanismo SN2 em haleto primário (ataque dorsal + inversão de guarda-chuva!).
@@ -317,7 +315,7 @@ function substitutionScene(
     const tags: SceneTag3D[] = [
       { text: sn2 > 0.6 ? 'Inversão SN2 concluída (CH₃OH + Br⁻)' : 'Ataque dorsal 180° (haleto 1°)', pos: [0, -54, 0], color: c.green, alpha },
     ];
-    return { atoms, bonds, arrows, tags, hotspotAnchor: cPos, boundsPoints };
+    return { atoms, bonds, arrows, tags, hotspotAnchor: cPos };
   }
 
   // Etapas 01–03: Halogenação radicalar do Metano (CH₄ + Cl₂ → CH₃Cl + HCl).
@@ -378,7 +376,7 @@ function substitutionScene(
       { text: 'HCl liberado', pos: shift(hclCenter, 0, 26, 0), color: c.amber, alpha: alpha * smoothStep((swapT - 0.2) / 0.5) },
     );
   }
-  return { atoms, bonds, tags, hotspotAnchor: phase === 2 ? cl2Pos : hSubPos, boundsPoints };
+  return { atoms, bonds, tags, hotspotAnchor: phase === 2 ? cl2Pos : hSubPos };
 }
 
 // ─────────────────────────────────────────────────────────────────────────────
@@ -393,7 +391,6 @@ function oxidationScene(
 ): ChemistrySceneSnapshot {
   const c = colorsFor(tema);
   const breath = still ? 0 : Math.sin(elapsed * 1.35) * 2;
-  const boundsPoints: Vec3[] = [[-132, -62, -24], [132, -62, 24], [-132, 96, 24], [132, 96, -24]];
 
   // Oxidação Branda (Etapas 01–02 ou Etapa 05 primário): Eteno + [O]/H₂O → Etano-1,2-diol (etilenoglicol).
   if (phase <= 1 || (phase === 4 && scenario === 'primary')) {
@@ -437,7 +434,7 @@ function oxidationScene(
         alpha,
       },
     ];
-    return { atoms, bonds, tags, hotspotAnchor: t > 0.5 ? o1 : c1, boundsPoints };
+    return { atoms, bonds, tags, hotspotAnchor: t > 0.5 ? o1 : c1 };
   }
 
   // Oxidação Enérgica (Etapas 03–04 ou Etapa 05 alternativo): 2-Buteno rompe C=C ao meio → 2 Ácidos Acéticos!
@@ -503,7 +500,7 @@ function oxidationScene(
       alpha,
     },
   ];
-  return { atoms, bonds, tags, hotspotAnchor: cleave > 0.5 ? cL2 : [0, y0, 0], boundsPoints };
+  return { atoms, bonds, tags, hotspotAnchor: cleave > 0.5 ? cL2 : [0, y0, 0] };
 }
 
 // ─────────────────────────────────────────────────────────────────────────────
@@ -518,7 +515,6 @@ function polymerScene(
 ): ChemistrySceneSnapshot {
   const c = colorsFor(tema);
   const breath = still ? 0 : Math.sin(elapsed * 1.4) * 2;
-  const boundsPoints: Vec3[] = [[-122, -56, -24], [122, -56, 24], [-122, 92, 24], [122, 92, -24]];
 
   // Condensação (Etapa 04 ou Etapa 05 alternativo): diácido + diol unindo-se e expulsando H₂O!
   if (phase === 3 || (phase === 4 && scenario === 'alternate')) {
@@ -572,7 +568,7 @@ function polymerScene(
       { text: 'Poliéster (PET) · elo éster', pos: [0, y0 - 46, 0], color: c.green, alpha },
       { text: '− H₂O eliminada a cada elo', pos: shift(wCenter, 0, 24, 0), color: c.amber, alpha: alpha * smoothStep((lift - 0.1) / 0.45) },
     ];
-    return { atoms, bonds, tags, hotspotAnchor: lift > 0.35 ? wCenter : oAlc, boundsPoints };
+    return { atoms, bonds, tags, hotspotAnchor: lift > 0.35 ? wCenter : oAlc };
   }
 
   // Adição (Etapas 01–03 ou Etapa 05 primário): 3 monômeros de Eteno (CH₂=CH₂) se aproximam e encaixam!
@@ -635,7 +631,7 @@ function polymerScene(
       alpha,
     },
   ];
-  return { atoms, bonds, tags, hotspotAnchor: c2, boundsPoints };
+  return { atoms, bonds, tags, hotspotAnchor: c2 };
 }
 
 export function organicReactionSceneAt(
