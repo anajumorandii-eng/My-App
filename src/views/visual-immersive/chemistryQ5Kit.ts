@@ -144,15 +144,26 @@ export function beginQ5Scene(frame: ImmersiveFrame, stage: StageRect) {
     });
   };
 
+  // Peças que a etiqueta de toque não pode cobrir, mas que as legendas podem
+  // ladear: um gráfico com o próprio rótulo ao lado. Separadas dos obstáculos
+  // das legendas para não empurrar esse rótulo para longe do que ele nomeia.
+  const reserved: OverlayBox[] = [];
+  const reserve = (points: readonly Vec3[], pad = 6) => {
+    const pr = points.map(pt => project3D(pt, camera));
+    const xs = pr.map(q => q.x), ys = pr.map(q => q.y);
+    const x = Math.min(...xs) - pad, y = Math.min(...ys) - pad;
+    reserved.push({ x, y, width: Math.max(...xs) + pad - x, height: Math.max(...ys) + pad - y });
+  };
+
   const finish = (anchor: Vec3, hotspot: HTMLButtonElement | null) => {
     items.sort((a, b) => b.z - a.z);
     for (const item of items) item.draw();
     for (const draw of labels) draw();
     const projected = project3D(anchor, camera);
     placeHotspot(frame, projected, hotspot, {
-      canvasObstacles: [{ x: projected.x - 24, y: projected.y - 24, width: 48, height: 48 }, ...obstacles],
+      canvasObstacles: [{ x: projected.x - 24, y: projected.y - 24, width: 48, height: 48 }, ...obstacles, ...reserved],
     });
   };
 
-  return { camera, items, addLabel, finish };
+  return { camera, items, addLabel, reserve, finish };
 }

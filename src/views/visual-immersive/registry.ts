@@ -10,6 +10,7 @@ import type { OrganicFullKey } from './ChemistryOrganicImmersion';
 import type { ChemistryQ14Key } from './ChemistryGeneralQ14Immersion';
 import type { ChemistryQ2Key } from './ChemistryQ2Immersion';
 import type { ChemistryQ5Key } from './chemistryQ5Chapters';
+import type { PhysicsF5Key } from './PhysicsF5Immersion';
 import type { DynamicsChapterKey } from './dynamicsChapters';
 import type { DynamicsExtKey } from './dynamicsExtChapters';
 import type { FluidsKey } from './fluidsChapters';
@@ -51,6 +52,13 @@ function chemistryQ5Scene(kind: ChemistryQ5Key) {
   return lazy(async () => {
     const { default: ChemistryQ5Immersion } = await import('./ChemistryQ5Immersion');
     return { default: function ChapterChemistryQ5Scene() { return createElement(ChemistryQ5Immersion, { kind }); } };
+  });
+}
+
+function physicsF5Scene(kind: PhysicsF5Key) {
+  return lazy(async () => {
+    const { default: PhysicsF5Immersion } = await import('./PhysicsF5Immersion');
+    return { default: function ChapterPhysicsF5Scene() { return createElement(PhysicsF5Immersion, { kind }); } };
   });
 }
 
@@ -320,6 +328,21 @@ export const IMMERSIVE_SCENES: Record<string, LazyExoticComponent<ComponentType<
   'summary-fisica-circuitos-de-malha-unica': electricityF4Scene('malhaUnica'),
   'summary-fisica-eletrodinamica-as-leis-de-kirchhoff': electricityF4Scene('kirchhoff'),
   'summary-fisica-capacitores': electricityF4Scene('capacitores'),
+  // Bloco F5 de Física 3D (14 capítulos: eletromagnetismo e óptica).
+  'summary-fisica-imas-campo-de-inducao-magnetico-devido-a-imas-e-campo-magnetico-terrestre': physicsF5Scene('imas'),
+  'summary-fisica-campo-magnetico-devido-a-corrente-em-fio-reto-e-espira-descricao-vetorial-e-aplicacoes': physicsF5Scene('campoCorrente'),
+  'summary-fisica-forca-magnetica-e-analise-de-lancamentos-de-cargas-em-um-campo-magnetico-uniforme': physicsF5Scene('forcaCarga'),
+  'summary-fisica-analise-de-forca-magnetica-em-fios-percorridos-por-correntes-continuas': physicsF5Scene('forcaFio'),
+  'summary-fisica-inducao-eletromagnetica-analise-da-corrente-induzida-em-geradores': physicsF5Scene('geradores'),
+  'summary-fisica-fundamentos-da-optica-geometrica': physicsF5Scene('fundamentos'),
+  'summary-fisica-reflexao-em-superficies-planas': physicsF5Scene('espelhoPlano'),
+  'summary-fisica-reflexao-em-superficies-esfericas': physicsF5Scene('espelhoEsferico'),
+  'summary-fisica-refracao-fundamentos-leis-e-aplicacoes': physicsF5Scene('refracao'),
+  'summary-fisica-lentes-esfericas-estudo-grafico': physicsF5Scene('lentesGrafico'),
+  'summary-fisica-estudo-analitico-das-lentes-esfericas': physicsF5Scene('lentesGauss'),
+  'summary-fisica-equacao-do-fabricante-de-lentes-e-associacao-de-lentes': physicsF5Scene('fabricante'),
+  'summary-fisica-optica-da-visao': physicsF5Scene('visao'),
+  'summary-fisica-microscopio-e-luneta-astronomica-ou-telescopio-refrator-nocoes-basicas': physicsF5Scene('instrumentos'),
   // A geometria molecular segue a referência da PCR em Canvas 2D, com
   // repulsão entre nuvens, pares livres e comparação de polaridade.
   'summary-quimica-geometria-molecular': lazy(() => import('./MoleculeImmersion')),
