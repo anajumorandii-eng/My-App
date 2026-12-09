@@ -13,6 +13,11 @@ import {
   hexagonArea, mathSpaceMetricsAt, obliqueHeight, pyramidApothem, pyramidVolume, spaceDiagonal, sphereVolumePi,
 } from './mathSpaceModels';
 import { boxMesh, visibleFaces } from './mathSolids';
+import { MATH_ANALYTIC_CHAPTERS, type MathAnalyticKey } from './mathAnalyticChapters';
+import {
+  __test as analytic, angleBetween, completeSquares, conicKind, distance, ellipseFocus, footOf, hyperbolaFocus,
+  lineCircleXs, lineValue, mathAnalyticMetricsAt, meet, pointLineDistance, slope, tangentDelta, triangleAreaPts,
+} from './mathAnalyticModels';
 import { immersiveSceneFor } from './registry';
 
 const ALL = Object.values(MATH_CHAPTERS).map(s => ({
@@ -141,6 +146,84 @@ describe('Matemática: geometria espacial', () => {
   });
 });
 
+describe('Matemática: geometria analítica', () => {
+  it('A(1, 2) e B(4, 6) distam 5; (1, 1), (3, 5) e (5, 9) têm área 0 e, com C(5, 6), deixam de estar alinhados', () => {
+    expect(distance([1, 2], [4, 6])).toBe(5);
+    expect(triangleAreaPts([1, 1], [3, 5], [5, 9])).toBe(0);
+    expect(triangleAreaPts([1, 1], [3, 5], [5, 6])).toBeGreaterThan(0);
+  });
+
+  it('completar quadrados: −4, 6, −3 dá C(2, −3) e r² = 16; com +13 sobra só o ponto e com +17 o vazio', () => {
+    expect(completeSquares(-4, 6, -3)).toEqual({ a: 2, b: -3, k: 16 });
+    expect(completeSquares(-6, 4, 13)).toEqual({ a: 3, b: -2, k: 0 });
+    expect(completeSquares(-6, 4, 4).k).toBe(9);
+    expect(completeSquares(-6, 4, 17).k).toBe(-4);
+  });
+
+  it('reta: m = 2 e ≈ 63,4°; a perpendicular a 3x + 4y − 12 = 0 por (2, 5) é 4x − 3y + 7 = 0', () => {
+    expect(slope([1, 2], [4, 8])).toBe(2);
+    expect(Math.atan(2) * 180 / Math.PI).toBeCloseTo(63.43, 2);
+    expect(lineValue([4, -3, 7], [2, 5])).toBe(0);
+    expect((-3 / 4) * (4 / 3)).toBeCloseTo(-1, 12);
+    expect(lineValue([3, 4, -26], [2, 5])).toBe(0);
+  });
+
+  it('duas retas: y = 3x + 1 e y = −x/2 + 4 se cortam em (6/7, 25/7) com tg θ = 7; m₂ = −1/3 dá 90°', () => {
+    const [x, y] = meet(3, 1, -0.5, 4);
+    expect(x).toBeCloseTo(6 / 7, 12);
+    expect(y).toBeCloseTo(25 / 7, 12);
+    expect(Math.tan(angleBetween(3, -0.5) * Math.PI / 180)).toBeCloseTo(7, 9);
+    expect(angleBetween(3, -0.5)).toBeCloseTo(81.87, 2);
+    expect(angleBetween(3, -1 / 3)).toBe(90);
+  });
+
+  it('distância de P(2, 3) a 3x + 4y − 12 = 0 é 1,2, com o pé sobre a reta; P(4, 0) está na reta', () => {
+    expect(pointLineDistance([2, 3], [3, 4, -12])).toBeCloseTo(1.2, 12);
+    const F = footOf([2, 3], [3, 4, -12]);
+    expect(lineValue([3, 4, -12], F)).toBeCloseTo(0, 12);
+    expect(distance([2, 3], F)).toBeCloseTo(1.2, 12);
+    expect(pointLineDistance([4, 0], [3, 4, -12])).toBe(0);
+    expect(lineValue([3, 4, -12], [2, 3])).toBe(6);
+    expect(lineValue([3, 4, -12], [0, 0])).toBe(-12);
+    expect(triangleAreaPts([0, 0], [6, 0], [2, 5])).toBe(15);
+  });
+
+  it('3x + 4y = c contra x² + y² = 25: c = 25 tangencia em (3, 4); c = 20 corta em (0, 5) e (4,8; 1,4)', () => {
+    expect(tangentDelta(25)).toBe(0);
+    expect(lineCircleXs(25)).toEqual([3]);
+    expect(tangentDelta(20)).toBeGreaterThan(0);
+    const xs = lineCircleXs(20);
+    expect(xs[0]).toBeCloseTo(0, 12);
+    expect(xs[1]).toBeCloseTo(4.8, 12);
+    expect((20 - 3 * 4.8) / 4).toBeCloseTo(1.4, 12);
+    expect(lineCircleXs(30)).toEqual([]);
+  });
+
+  it('cônicas: focos √5 e √13; o corte do cone de 30° é elipse, parábola em 60° e hipérbole acima', () => {
+    expect(ellipseFocus(3, 2)).toBeCloseTo(Math.sqrt(5), 12);
+    expect(hyperbolaFocus(3, 2)).toBeCloseTo(Math.sqrt(13), 12);
+    expect(conicKind(30, 30)).toBe('elipse');
+    expect(conicKind(30, 60)).toBe('parábola');
+    expect(conicKind(30, 70)).toBe('hipérbole');
+    // Soma das distâncias aos focos é 2a = 6 em qualquer ponto da elipse.
+    for (const th of [0.3, 1.2, 2.5]) {
+      const Q: [number, number] = [3 * Math.cos(th), 2 * Math.sin(th)];
+      expect(distance(Q, [-Math.sqrt(5), 0]) + distance(Q, [Math.sqrt(5), 0])).toBeCloseTo(6, 9);
+    }
+  });
+
+  it('inequações: a origem dá −4 em 2x + y − 4; o sistema x, y ≥ 0 e x + y ≤ 10 recorta um triângulo de área 50', () => {
+    expect(lineValue([2, 1, -4], [0, 0])).toBe(-4);
+    let poly = analytic.rect([-2, 13], [-2, 13]);
+    for (const L of [[-1, 0, 0], [0, -1, 0], [1, 1, -10]] as const) poly = analytic.clipHalf(poly, [...L]);
+    const area = Math.abs(poly.reduce((acc, [x, y], i) => {
+      const [x2, y2] = poly[(i + 1) % poly.length];
+      return acc + x * y2 - x2 * y;
+    }, 0)) / 2;
+    expect(area).toBeCloseTo(50, 9);
+  });
+});
+
 describe('Matemática: movimento e tipografia', () => {
   it('os capítulos produzem métricas com movimento real entre t=0,4 s e t=2,0 s', () => {
     for (const key of Object.keys(MATH_TRIG_CHAPTERS) as MathTrigKey[]) {
@@ -151,6 +234,11 @@ describe('Matemática: movimento e tipografia', () => {
     for (const key of Object.keys(MATH_SPACE_CHAPTERS) as MathSpaceKey[]) {
       const a = mathSpaceMetricsAt(key, 2, 'primary', 0.4, false);
       const b = mathSpaceMetricsAt(key, 2, 'primary', 2.0, false);
+      expect(b.primaryCoord).not.toBeCloseTo(a.primaryCoord, 3);
+    }
+    for (const key of Object.keys(MATH_ANALYTIC_CHAPTERS) as MathAnalyticKey[]) {
+      const a = mathAnalyticMetricsAt(key, 2, 'primary', 0.4, false);
+      const b = mathAnalyticMetricsAt(key, 2, 'primary', 2.0, false);
       expect(b.primaryCoord).not.toBeCloseTo(a.primaryCoord, 3);
     }
   });
