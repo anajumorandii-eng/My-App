@@ -170,11 +170,15 @@ export default function HeartImmersion() {
         const diagram = measureProjectedDiagram(shell, frame.width, 340 + focus * 120, 520 + focus * 150);
         const named = (label: string | undefined, fallback: HeartPointName) =>
           label && label in HEART_POINTS ? label as HeartPointName : fallback;
+        // A ampliação mira a estrutura que o rótulo nomeia. Mirar sempre a
+        // mitral levava o arco da aorta para fora da tela em Tecidos enquanto
+        // o texto continuava falando dele.
+        const inspected = named(selected?.label ?? (showCycle ? 'Mitral' : active.label), 'Miocárdio');
         const result = model.paint(frame.ctx, diagram, {
           view: active.model,
           focus,
-          focusPoint: named(selected?.label, 'Mitral'),
-          labelPoint: named(selected?.label ?? (showCycle ? 'Mitral' : active.label), 'Miocárdio'),
+          focusPoint: inspected,
+          labelPoint: inspected,
           beat,
           dragYaw: frame.rotation - .14,
           dragPitch: frame.tilt - .06,
