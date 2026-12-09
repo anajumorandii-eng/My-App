@@ -503,12 +503,15 @@ function paintTecnicas(s: Scene): Vec3 {
     const k1 = still ? 1 : smooth(u * 2.2), k2 = still ? 1 : smooth(u * 2.2 - 1.1);
     outlineRect(s, pl, rect(0, 0, 5, 5), p.guide);
     tile(s, pl, rect(0, 0, 3, 3), p.plate, 1, 0.6, p.white);
-    tile(s, pl, rect(3, 0, 5, 3), p.alert, 1 + 12 * k1, 0.45, p.white);
-    tile(s, pl, rect(0, 3, 3, 5), p.alert, 1 + 12 * k1, 0.45, p.white);
-    // O canto 2 × 2 saiu nas duas tiras: volta uma vez, de cima para a lousa.
-    tile(s, pl, rect(3, 3, 5, 5), k2 > 0.5 ? p.ok : p.alert, 1 + 24 * k1 * (1 - k2), 0.5, p.white);
-    lab(s, pl, '−2ab = −20', [5, 1.5], p.alert, 46, 0, 12);
-    lab(s, pl, k2 > 0.5 ? '+b² volta' : 'canto sai 2×', [4, 4], k2 > 0.5 ? p.ok : p.alert, 0, -18, 12);
+    // As duas tiras 5 × 2 sobem inteiras e se sobrepõem no canto 2 × 2, que saiu duas vezes.
+    // O +4 devolve só a cópia a mais: ela some da tira de cima e o canto continua fora da lousa.
+    // Antes o canto voltava para a lousa, e a figura final tinha área 13 com a legenda dizendo 9.
+    const h = 1 + 12 * k1;
+    tile(s, pl, rect(3, 0, 5, 5), p.alert, h, 0.45, p.white);
+    tile(s, pl, rect(0, 3, 3, 5), p.alert, h + 3, 0.45, p.white);
+    if (k2 < 0.99) tile(s, pl, rect(3, 3, 5, 5), k2 > 0.5 ? p.ok : p.alert, h + 3 + 6 * k2, 0.5 * (1 - k2), p.white);
+    lab(s, pl, '−2 · 5 · 2 = −20', [5, 1.5], p.alert, 56, 0, 12);
+    lab(s, pl, k2 > 0.5 ? '+4: cópia a mais volta' : 'canto sai 2×', [4, 4], k2 > 0.5 ? p.ok : p.alert, 0, -26, 12);
     lab(s, pl, '9 = 3²', [1.5, 1.5], p.guide, 0, 0, 13);
     lab(s, pl, '25 − 20 + 4 = 9', [2.5, 6.4], p.ok, 0, 0, 13);
     s.reserve([P(pl, [0, 0]), P(pl, [5, 5.6])]);
