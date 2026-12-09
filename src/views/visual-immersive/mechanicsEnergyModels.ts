@@ -442,7 +442,8 @@ export function makeMechanicsEnergyPainter() {
       if (twin) {
         const a1 = drawHoist(-44, smoothStep(Math.min(1, u * 1.45)), '4 s · 1.500 W', cor.blockA, 0);
         drawHoist(44, smoothStep(u * 0.72), '8 s · 750 W', cor.blockB, 0);
-        addLabel('Mesmos 6.000 J', [0, baseY + 24, 20], cor.energy, camera);
+        // Abaixo da base: a meia altura, a legenda caía sobre a caixa do guincho lento.
+        addLabel('Mesmos 6.000 J', [0, baseY - 16, 30], cor.energy, camera);
         hotspotAnchor = a1;
       } else {
         const speed = showEff ? (oldMotor ? 0.55 : 0.92) : 1.0;
@@ -617,7 +618,8 @@ export function makeMechanicsEnergyPainter() {
         registerBox([pL, pR], camera, 24);
         addLabel('Antes: 4,028 u', [pL[0], pL[1] - 20, 0], cor.force, camera);
         addLabel('Depois: 4,024 u', [pR[0], pR[1] - 20, 0], cor.vel, camera);
-        addLabel('Δm = 0,004 u → 3,73 MeV', [pR[0] - 4, pR[1] + 58, 0], cor.energy, camera);
+        // Ao lado do fim da trajetória do pulso, que antes atravessava o texto; mais alto, encostava no título.
+        addLabel('Δm = 0,004 u → 3,73 MeV', [pR[0] + 30, pR[1] + 72, 0], cor.energy, camera);
         hotspotAnchor = [pR[0], pR[1] + 24, 0];
       } else if (isFission) {
         // Fissão do Urânio-235: nêutron lento atinge o cacho de núcleons e o parte em 2 núcleos + 3 nêutrons!

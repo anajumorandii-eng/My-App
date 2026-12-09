@@ -446,6 +446,12 @@ export function pushVectorArrow3D(
   });
 }
 
+const LABEL_BOXES = new WeakSet<OverlayBox>();
+/** Tentativas, da mais perto à mais longe: acima, abaixo, depois ao lado (dx em meias larguras). */
+const LABEL_NUDGES: readonly (readonly [number, number])[] = [
+  [0, -18], [0, 18], [0, -34], [0, 34], [1.1, 0], [-1.1, 0], [1.1, -18], [-1.1, -18], [1.1, 18], [-1.1, 18],
+];
+
 /** Escreve legenda nítida no canvas com contorno da cor do fundo e registra obstáculo. */
 export function writeCanvasLabel(
   ctx: CanvasRenderingContext2D,
@@ -468,8 +474,23 @@ export function writeCanvasLabel(
   ctx.globalAlpha = options.alpha ?? 1;
   const measured = typeof ctx.measureText === 'function' ? ctx.measureText(text).width : text.length * 7;
   const half = measured / 2 + 6;
-  const x = Math.max(options.bounds.left + half, Math.min(options.bounds.right - half, rawX));
-  const y = Math.max(options.bounds.top + 12, Math.min(options.bounds.bottom - 12, rawY));
+  const clampX = (v: number) => Math.max(options.bounds.left + half, Math.min(options.bounds.right - half, v));
+  const clampY = (v: number) => Math.max(options.bounds.top + 12, Math.min(options.bounds.bottom - 12, v));
+  // Legenda não pousa em cima de outra legenda. As cenas posicionam cada uma à
+  // mão, perto do que nomeia, e em várias etapas duas caíam no mesmo lugar
+  // ("F = 20 N" sobre "W = +42 J", "Ec_i" sobre "Ec"). Só as caixas de legenda
+  // contam aqui: as do aparato servem para a etiqueta da cena, e fugir delas
+  // levaria o texto para longe do que ele nomeia.
+  const labels = (options.obstacles ?? []).filter(box => LABEL_BOXES.has(box));
+  const hits = (cx: number, cy: number) => labels.some(box =>
+    cx - half < box.x + box.width && cx + half > box.x && cy - 10 < box.y + box.height && cy + 10 > box.y);
+  let x = clampX(rawX), y = clampY(rawY);
+  if (hits(x, y)) {
+    const spot = LABEL_NUDGES
+      .map(([dx, dy]) => [clampX(rawX + dx * half), clampY(rawY + dy)] as const)
+      .find(([cx, cy]) => !hits(cx, cy));
+    if (spot) [x, y] = spot;
+  }
   ctx.lineJoin = 'round';
   ctx.lineWidth = 4.5;
   ctx.strokeStyle = options.haloColor;
@@ -477,7 +498,9 @@ export function writeCanvasLabel(
   ctx.fillStyle = options.color;
   ctx.fillText(text, x, y);
   ctx.restore();
-  options.obstacles?.push({ x: x - half, y: y - 11, width: half * 2, height: 22 });
+  const box = { x: x - half, y: y - 11, width: half * 2, height: 22 };
+  LABEL_BOXES.add(box);
+  options.obstacles?.push(box);
 }
 
 /** Sombra suave projetada no plano horizontal (y = baseY) para ancorar o aparato 3D. */

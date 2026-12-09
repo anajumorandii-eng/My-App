@@ -597,7 +597,8 @@ export function makeMechanicsMomentumPainter() {
         { top: cor.area, front: cor.area, side: shadeHex(cor.area, -0.25) }, { alpha: 0.75 * alpha, zBias: 4 });
       pushOrientedBox(items, ctx, camera, [-52, barY, 24], UX, UY, UZ, 14, hNow, 12,
         { top: braking ? cor.resist : cor.vel, front: braking ? cor.resist : cor.vel, side: shadeHex(braking ? cor.resist : cor.vel, -0.25) }, { alpha, zBias: 4 });
-      addLabel('Ec_i 24 J', [-74, barY + hInit + 12, 24], cor.area, camera, alpha);
+      // À esquerda da própria coluna: em cima dela, o texto invadia a coluna vizinha (22 de distância).
+      addLabel('Ec_i 24 J', [-104, barY + hInit * 0.5, 24], cor.area, camera, alpha);
       addLabel(`Ec ${ec.toFixed(0)} J`, [-52, barY + hNow + 12, 24], braking ? cor.resist : cor.vel, camera, alpha);
       hotspotAnchor = [bx, baseY + 28, 0];
     }
