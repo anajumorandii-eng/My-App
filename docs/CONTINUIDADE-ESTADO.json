@@ -2,11 +2,18 @@
   "schema_version": 1,
   "repository": "anajumorandii-eng/My-App",
   "branch": "main",
-  "source_commit": "c359d945e18d9d9bf9ecea7cf49e2a54e9053418",
-  "generated_at_utc": "2026-12-09T00:46:25Z",
+  "source_commit": "dc9f2ce2c9f0942aa2b783395274e8106afce486",
+  "generated_at_utc": "2026-12-09T02:03:28Z",
   "changed_files": [
-    "src/views/visual-immersive/HeartImmersion.tsx",
-    "src/views/visual-immersive/heartModel3d.ts"
+    "src/views/visual-immersive/ChemistryOrganicImmersion.tsx",
+    "src/views/visual-immersive/chemistry3d.ts",
+    "src/views/visual-immersive/organicFoundationsChapters.ts",
+    "src/views/visual-immersive/organicFoundationsModels.ts",
+    "src/views/visual-immersive/organicFullImmersion.test.tsx",
+    "src/views/visual-immersive/organicReactionsBChapters.ts",
+    "src/views/visual-immersive/organicReactionsBModels.ts",
+    "src/views/visual-immersive/registry.ts",
+    "tests/e2e/visual-refinement-continuation.spec.ts"
   ],
   "next_session": {
     "mode": "delta-only",

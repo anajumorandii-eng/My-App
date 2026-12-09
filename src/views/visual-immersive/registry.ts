@@ -6,6 +6,7 @@ import type { CellSceneId } from './cellChapters';
 import type { MotionSceneId } from './motionChapters';
 import type { ARITHMETIC_CHAPTERS, ArithmeticKey } from './arithmeticChapters';
 import type { OrganicReactionKey } from './organicReactionModels';
+import type { OrganicFullKey } from './ChemistryOrganicImmersion';
 import type { DynamicsChapterKey } from './dynamicsChapters';
 import type { DynamicsExtKey } from './dynamicsExtChapters';
 import type { FluidsKey } from './fluidsChapters';
@@ -16,6 +17,13 @@ function organicReactionScene(kind: OrganicReactionKey) {
   return lazy(async () => {
     const { default: ChemistryReactionImmersion } = await import('./ChemistryReactionImmersion');
     return { default: function ChapterOrganicReactionScene() { return createElement(ChemistryReactionImmersion, { kind }); } };
+  });
+}
+
+function organicFullScene(kind: OrganicFullKey) {
+  return lazy(async () => {
+    const { default: ChemistryOrganicImmersion } = await import('./ChemistryOrganicImmersion');
+    return { default: function ChapterOrganicFullScene() { return createElement(ChemistryOrganicImmersion, { kind }); } };
   });
 }
 
@@ -230,6 +238,17 @@ export const IMMERSIVE_SCENES: Record<string, LazyExoticComponent<ComponentType<
   'summary-quimica-reacoes-de-substituicao': organicReactionScene('substituicao'),
   'summary-quimica-reacoes-de-oxidacao-em-hidrocarbonetos': organicReactionScene('oxidacao'),
   'summary-quimica-polimeros': organicReactionScene('polimeros'),
+  // Bloco Q3 completo de Química Orgânica 3D (10 capítulos restantes — fecha 100% de Orgânica).
+  'summary-quimica-introducao-a-quimica-organica': organicFullScene('introOrg'),
+  'summary-quimica-nomenclatura-de-compostos-organicos': organicFullScene('nomenclaturaHc'),
+  'summary-quimica-nomenclatura-de-compostos-organicos-oxigenados-e-nitrogenados': organicFullScene('nomenclaturaOx'),
+  'summary-quimica-reconhecimento-de-funcoes-organicas-e-algumas-de-suas-propriedades': organicFullScene('funcoesOrg'),
+  'summary-quimica-isomeria': organicFullScene('isomeria'),
+  'summary-quimica-combustiveis-fosseis': organicFullScene('combustiveis'),
+  'summary-quimica-interpretando-reacoes-organicas': organicFullScene('interpretando'),
+  'summary-quimica-alcoois': organicFullScene('alcoois'),
+  'summary-quimica-transesterificacao-alcoolise': organicFullScene('transesterificacao'),
+  'summary-quimica-acidez-e-basicidade-pka': organicFullScene('acidezPka'),
   'summary-biologia-membranas-celulares': lazy(() => import('./MembraneImmersion')),
   'summary-fisica-ondulatoria-som-e-suas-propriedades': waveScene('som'),
   'summary-fisica-reflexao-eco-reverberacao-e-refracao-de-ondas': waveScene('eco'),
