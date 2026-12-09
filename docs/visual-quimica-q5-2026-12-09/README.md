@@ -8,7 +8,7 @@ Química chega a 48 de 48 capítulos com cena 3D imersiva.
 
 | Capítulo | Chave | O que a cena mostra |
 | --- | --- | --- |
-| `summary-quimica-introducao-ao-estudo-das-pilhas-e-baterias` | `pilhas` | Ânodo de zinco afinando e cátodo de cobre engrossando, com elétrons no fio. No cenário B, a pilha alcalina numa recarga forçada: gás, calor e inchaço. |
+| `summary-quimica-introducao-ao-estudo-das-pilhas-e-baterias` | `pilhas` | Ânodo de zinco afinando e cátodo de cobre engrossando, com elétrons no fio. No cenário B, a mesma pilha primária numa recarga forçada: gás, calor e inchaço. |
 | `summary-quimica-eletroquimica-de-processos-espontaneos` | `daniell` | Escada de E° (−0,76 / +0,34), voltímetro em 1,10 V e ânions e cátions na ponte salina. No cenário B, um bloco de Mg protegendo o casco. |
 | `summary-quimica-eletroquimica-de-processos-nao-espontaneos` | `eletrolise` | Fonte com polaridade, NaCl fundido (Na e Cl₂) e NaCl aquoso (H₂ e NaOH). No cenário B, a cuba de alumínio com os ânodos de carbono se gastando. |
 | `summary-quimica-aspectos-quantitativos-da-eletroquimica-e-metalurgia` | `faraday` | 5 A × 3 h = 54.000 C → 0,56 mol e⁻ → 0,28 mol → 17,8 g de Cu. No cenário B, a mesma carga deposita 60 g de Ag (1 e⁻). |

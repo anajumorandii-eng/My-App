@@ -124,7 +124,7 @@ export function makeChemistryElectroPainter() {
 
     if (kind === 'pilhas') {
       if (alt) {
-        // Pilha alcalina comum num carregador: corrente forçada ao contrário.
+        // Pilha primária num carregador: corrente forçada ao contrário.
         drawShadowRect(ctx, camera, 0, floorY, 86, 36, tema);
         pushBox(items, ctx, camera, [0, floorY + 8, 0], [150, 16, 64], p.metalDark);
         const swell = 1 + 0.08 * smoothStep(u);
