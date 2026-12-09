@@ -10,7 +10,10 @@ Alterações feitas no Crivo, por `scripts/montar-coracao-3d.py`: a textura de c
 foi repintada com a paleta da ilustração `heart-atlas-cutaway.webp`, os
 folhetos das valvas foram pintados de creme, o material passou de
 especular/brilho para metal/rugosidade e as texturas e coordenadas sem uso
-foram retiradas. Na cena, as valvas e os átrios são movidos pelo ciclo cardíaco
+foram retiradas. Depois, a Ana Júlia coloriu os vasos à mão, como na animação
+de referência: aorta e veias pulmonares em vermelho, veias cavas e tronco
+pulmonar em azul. Por isso o arquivo publicado não é mais a saída direta do
+script. Na cena, as valvas e os átrios são movidos pelo ciclo cardíaco
 do app, e não pela animação original.
 
 # Coração em relevo (enquanto o modelo 3D carrega)

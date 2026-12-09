@@ -2,6 +2,7 @@ import * as THREE from 'three';
 import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';
 import { RoomEnvironment } from 'three/examples/jsm/environments/RoomEnvironment.js';
 import { MOMENTS, type CycleSample } from './cardiacCycle';
+import { bloodPhaseProfile, createBloodFluidMaterial } from './bloodFluid';
 import type { HeartView } from './heartCutaway';
 
 export const HEART_MODEL_URL = '/visual-assets/heart-anatomy/heart-3d.glb';
@@ -31,7 +32,7 @@ export const HEART_POINTS = {
 export type HeartPointName = keyof typeof HEART_POINTS;
 
 /** Enquadramento: para onde a câmera olha, de que distância e de que lado. */
-export interface HeartShot { target: Vec; distance: number; yaw: number; pitch: number }
+export interface HeartShot { target: Vec; distance: number; yaw: number; pitch: number; close?: number }
 
 /**
  * Cada etapa leva a câmera à estrutura de que fala, como nas animações médicas
@@ -43,7 +44,9 @@ export const HEART_SHOTS: Record<HeartView, HeartShot> = {
   chambers: { target: [0, 0, 0], distance: 1.9, yaw: 0, pitch: .08 },
   lungs: { target: [-.04, .08, .1], distance: 1.5, yaw: -.42, pitch: .1 },
   tissues: { target: [.02, .22, .06], distance: 1.55, yaw: .38, pitch: .32 },
-  valves: { target: [.0, -.08, .1], distance: 1.2, yaw: .08, pitch: .05 },
+  // As valvas são pequenas entre o sangue das câmaras: a .78, o líquido
+  // tomava a tela e a valva sumia. Ampliada, a câmera fica mais longe.
+  valves: { target: [.0, -.08, .1], distance: 1.2, yaw: .08, pitch: .05, close: 1.05 },
   wideBed: { target: [.15, -.18, .06], distance: 1.6, yaw: .5, pitch: 0 },
   narrowBed: { target: [.15, -.18, .06], distance: 1.6, yaw: .5, pitch: 0 },
 };
@@ -69,14 +72,7 @@ const FLOWS = {
   leftOut: [[.1, -.25, .08], [.06, -.14, .1], [.033, -.05, .12], [.015, -.01, .09], [0, .01, .06]],
 } as const satisfies Record<string, readonly Vec[]>;
 
-/**
- * Azul royal para o sangue com menos O₂ e carmim para o com mais, medidos na
- * referência que a Ana Júlia escolheu (≈ #385DA4 e #901D1F), como diz a
- * legenda da cena.
- */
-const VENOUS = new THREE.Color('#183680');
-const ARTERIAL = new THREE.Color('#8c1519');
-const BLOOD_RADIUS = .024;
+const BLOOD_RADIUS = .026;
 
 /**
  * O sangue que ocupa cada câmara: centro, semieixos e giro em torno do eixo
@@ -85,10 +81,10 @@ const BLOOD_RADIUS = .024;
  * que aparece pelo corte é a câmara cheia.
  */
 const CHAMBERS = [
-  { name: 'right', kind: 'atrium', center: [-.163, .04, .108], radii: [.048, .075, .048], roll: 0 },
-  { name: 'right', kind: 'ventricle', center: [-.06, -.19, .08], radii: [.07, .13, .06], roll: .35 },
-  { name: 'left', kind: 'atrium', center: [.125, .085, .09], radii: [.055, .048, .045], roll: 0 },
-  { name: 'left', kind: 'ventricle', center: [.11, -.2, .07], radii: [.065, .13, .06], roll: -.3 },
+  { name: 'right', kind: 'atrium', center: [-.165, .04, .09], radii: [.072, .1, .05], roll: 0 },
+  { name: 'right', kind: 'ventricle', center: [-.065, -.19, .065], radii: [.1, .17, .055], roll: .35 },
+  { name: 'left', kind: 'atrium', center: [.125, .085, .075], radii: [.08, .068, .045], roll: 0 },
+  { name: 'left', kind: 'ventricle', center: [.11, -.2, .055], radii: [.095, .17, .055], roll: -.3 },
 ] as const;
 
 /**
@@ -99,8 +95,8 @@ const CHAMBERS = [
  * ventrículo contrai.
  */
 function chamberFill(kind: 'atrium' | 'ventricle', time: number) {
-  if (kind === 'ventricle') return .4 + .6 * smooth(time / .37) * (1 - smooth((time - .49) / .29));
-  return time < .37 ? .45 + .55 * (1 - smooth(time / .32)) : .45 + .55 * smooth((time - .37) / .55);
+  if (kind === 'ventricle') return .55 + .45 * smooth(time / .37) * (1 - smooth((time - .49) / .29));
+  return time < .37 ? .6 + .4 * (1 - smooth(time / .32)) : .6 + .4 * smooth((time - .37) / .55);
 }
 
 /**
@@ -219,72 +215,35 @@ export async function loadHeart3d(signal: AbortSignal): Promise<Heart3d> {
   scene.add(pivot);
   const pose = gltf.animations[0] ? jointPoses(model, gltf.animations[0]) : () => undefined;
 
-  // O sangue é um líquido escuro e brilhante, como nas animações de
-  // referência que a Ana Júlia trouxe: uma coluna viscosa cuja frente avança
-  // pela valva quando ela abre e cuja cauda escoa para o ventrículo ou a
-  // artéria. A primeira versão, uma corrente translúcida com pulsos de luz,
-  // parecia fibra óptica, não sangue.
+  // O sangue é líquido, não peça. A versão anterior, um tubo envernizado com
+  // câmaras em forma de ovo, foi lida pela Ana Júlia como "plástico", e o
+  // sangue que surgia do nada ignorava que o coração está sempre cheio. Agora
+  // as câmaras ficam cheias o ciclo todo, o volume passa da cavidade e a
+  // parede esconde o excesso (o que aparece tem o contorno da câmara), e o
+  // material de `bloodFluid.ts` dá cor de volume e reflexo molhado.
+  // O jato pela valva engrossa enquanto ela está aberta e afina até sumir
+  // quando fecha; a frente avança só no começo.
   const flows = Object.entries(FLOWS).map(([name, points]) => {
     const curve = new THREE.CatmullRomCurve3(points.map(point => new THREE.Vector3(...point)));
-    const geometry = new THREE.TubeGeometry(curve, 140, BLOOD_RADIUS, 14, false);
-    const uniforms = { uHead: { value: 0 }, uTail: { value: 0 }, uTime: { value: 0 } };
-    const material = new THREE.MeshPhysicalMaterial({
-      color: name.startsWith('right') ? VENOUS : ARTERIAL,
-      roughness: .26, clearcoat: 1, clearcoatRoughness: .04, envMapIntensity: .9,
-    });
-    material.onBeforeCompile = shader => {
-      Object.assign(shader.uniforms, uniforms);
-      shader.vertexShader = shader.vertexShader
-        .replace('#include <common>', `#include <common>
-          uniform float uHead;
-          uniform float uTail;
-          uniform float uTime;
-          varying float vAlong;`)
-        .replace('#include <begin_vertex>', `#include <begin_vertex>
-          vAlong = uv.x;
-          // Pontas arredondadas e gotas que correm com o líquido: o raio do
-          // tubo cresce e encolhe em torno do eixo do caminho.
-          float body = smoothstep(0.0, 0.05, uHead - uv.x) * smoothstep(0.0, 0.05, uv.x - uTail);
-          // Mais volume no meio do caminho, dentro das câmaras, e mais fino nos vasos.
-          float swell = (0.7 + 0.65 * sin(3.1416 * uv.x)) * (0.86 + 0.24 * pow(abs(sin(uv.x * 22.0 - uTime * 4.5)), 0.6) + 0.05 * sin(uv.x * 97.0 - uTime * 9.0 + uv.y * 6.283));
-          vec3 axis = position - normal * ${BLOOD_RADIUS.toFixed(4)};
-          transformed = axis + normal * ${BLOOD_RADIUS.toFixed(4)} * max(0.0, body * swell);`);
-      shader.fragmentShader = shader.fragmentShader
-        .replace('#include <common>', `#include <common>
-          uniform float uHead;
-          uniform float uTail;
-          varying float vAlong;`)
-        .replace('void main() {', `void main() {
-          if (vAlong > uHead || vAlong < uTail) discard;`);
-    };
+    const geometry = new THREE.TubeGeometry(curve, 120, BLOOD_RADIUS, 24, false);
+    const material = createBloodFluidMaterial(name.startsWith('right') ? 'venous' : 'arterial', 'stream', BLOOD_RADIUS * .34, .14);
+    material.uniforms.uRadius.value = BLOOD_RADIUS;
     const mesh = new THREE.Mesh(geometry, material);
     mesh.visible = false;
+    mesh.renderOrder = 2;
     scene.add(mesh);
-    return { name, geometry, material, mesh, uniforms };
+    return { name, geometry, material, mesh, uniforms: material.uniforms };
   });
 
   const volumes = CHAMBERS.map(chamber => {
     const geometry = new THREE.IcosahedronGeometry(1, 5);
-    const uniforms = { uTime: { value: 0 } };
-    const material = new THREE.MeshPhysicalMaterial({
-      color: chamber.name === 'right' ? VENOUS : ARTERIAL,
-      roughness: .24, clearcoat: 1, clearcoatRoughness: .04, envMapIntensity: .9,
-    });
-    // Superfície irregular que se mexe devagar: líquido, não bola de gude.
-    material.onBeforeCompile = shader => {
-      Object.assign(shader.uniforms, uniforms);
-      shader.vertexShader = shader.vertexShader
-        .replace('#include <common>', '#include <common>\n          uniform float uTime;')
-        .replace('#include <begin_vertex>', `#include <begin_vertex>
-          float lump = sin(position.x * 7.0 + uTime * 1.3) * sin(position.y * 6.0 - uTime * 1.1) * sin(position.z * 8.0 + uTime * .9)
-            + .5 * sin(position.x * 15.0 - position.y * 11.0 + uTime * 2.1);
-          transformed *= 1.0 + .16 * lump;`);
-    };
+    const material = createBloodFluidMaterial(chamber.name === 'right' ? 'venous' : 'arterial', 'chamber', .2, .48);
     const mesh = new THREE.Mesh(geometry, material);
     mesh.position.set(chamber.center[0], chamber.center[1], chamber.center[2]);
     mesh.rotation.z = chamber.roll;
+    mesh.renderOrder = 2;
     scene.add(mesh);
-    return { ...chamber, geometry, material, mesh, uniforms };
+    return { ...chamber, geometry, material, mesh, uniforms: material.uniforms, heading: new THREE.Vector3(0, -1, 0) };
   });
 
   const camera = new THREE.PerspectiveCamera(30, 1, .01, 20);
@@ -317,7 +276,7 @@ export async function loadHeart3d(signal: AbortSignal): Promise<Heart3d> {
     const focus = Math.max(0, Math.min(1, input.focus));
     const goal: Pose = {
       target: new THREE.Vector3(...shot.target).lerp(new THREE.Vector3(...close), focus),
-      distance: shot.distance + (CLOSE_DISTANCE - shot.distance) * focus,
+      distance: shot.distance + ((shot.close ?? CLOSE_DISTANCE) - shot.distance) * focus,
       // Aproximado, o corte fica de frente: a estrutura que se foi ver não
       // pode ficar de perfil.
       yaw: (shot.yaw + input.dragYaw) * (1 - .75 * focus) + (input.still ? 0 : .06 * Math.sin(input.elapsed * .35)),
@@ -355,22 +314,41 @@ export async function loadHeart3d(signal: AbortSignal): Promise<Heart3d> {
       : input.view === 'tissues' ? (side === 'left' ? 1 : .2)
         : input.view === 'wideBed' || input.view === 'narrowBed' ? 0 : 1;
     const time = cycleTime(input.beat);
+    // O líquido anda pela fase acumulada, não pelo relógio: assim a direção e
+    // a velocidade mudam com o ciclo sem a ondulação pular de lugar.
+    const step = input.still ? 0 : Math.min(.1, input.delta);
+    const profile = bloodPhaseProfile(input.beat.moment.id, input.beat.progress);
+    const pulse = (uniforms: { [uniform: string]: THREE.IUniform }) => {
+      uniforms.uTime.value += step * profile.speed;
+      uniforms.uPulse.value += (profile.pulse - uniforms.uPulse.value) * (input.still ? 1 : .12);
+    };
     for (const flow of flows) {
       const side = flow.name.startsWith('right') ? 'right' : 'left';
       const [start, pour, drain] = flow.name.endsWith('In') ? INFLOW : OUTFLOW;
-      const head = smooth((time - start) / pour);
-      const tail = smooth((time - start - pour) / drain);
-      flow.uniforms.uHead.value = head * 1.04;
-      flow.uniforms.uTail.value = tail * 1.04;
-      flow.uniforms.uTime.value = input.still ? 0 : input.elapsed;
-      flow.mesh.visible = emphasis(side) > 0 && head > tail;
+      const open = (time - start) / (pour + drain);
+      const rate = open > 0 && open < 1 ? Math.pow(Math.sin(Math.PI * open), .6) : 0;
+      flow.uniforms.uHead.value = smooth((time - start) / (pour * .45)) * 1.05;
+      flow.uniforms.uRate.value = rate;
+      pulse(flow.uniforms);
+      flow.mesh.visible = emphasis(side) > 0 && rate > .02;
     }
+    const filling = time < .41;
+    const ejecting = time > .49 && time < .68;
     for (const volume of volumes) {
       const fill = chamberFill(volume.kind, time);
       const [rx, ry, rz] = volume.radii;
-      const size = .55 + .45 * fill;
-      volume.mesh.scale.set(rx * size, ry * (.4 + .6 * fill), rz * size);
-      volume.uniforms.uTime.value = input.still ? 0 : input.elapsed;
+      const size = .72 + .28 * fill;
+      volume.mesh.scale.set(rx * size, ry * (.6 + .4 * fill), rz * size);
+      // Direção do fluxo dentro da câmara: do átrio para o ventrículo no
+      // enchimento, do ventrículo para a artéria na ejeção, da veia para o
+      // átrio no resto do ciclo.
+      const path = FLOWS[`${volume.name}${volume.kind === 'ventricle' && ejecting ? 'Out' : 'In'}` as keyof typeof FLOWS];
+      const [from, to] = volume.kind === 'atrium' && !filling ? [path[0], path[2]]
+        : volume.kind === 'ventricle' && ejecting ? [path[0], path[3]] : [path[2], path[4]];
+      volume.heading.lerp(new THREE.Vector3(to[0] - from[0], to[1] - from[1], to[2] - from[2]).normalize(), Math.min(1, step * 4)).normalize();
+      const speed = volume.kind === 'atrium' ? (filling ? 1.6 : .9) : filling || ejecting ? 2 : .35;
+      volume.uniforms.uDrift.value.addScaledVector(volume.heading, step * speed * .18);
+      pulse(volume.uniforms);
       volume.mesh.visible = emphasis(volume.name) > 0;
     }
 
