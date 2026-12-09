@@ -13,7 +13,9 @@ export const chambers: readonly Landmark[] = [
 ];
 
 export const valves: readonly Landmark[] = [
-  { label: 'Tricúspide', point: [.272, .547], detail: 'Separa o átrio e o ventrículo direitos. Fecha na contração do ventrículo para impedir o retorno ao átrio.' },
-  { label: 'Mitral', point: mitralPoint, detail: 'Separa o átrio e o ventrículo esquerdos. As cordas tendíneas ajudam a impedir que seus folhetos se invertam durante a contração.' },
-  { label: 'Cordas tendíneas', point: [.712, .619], detail: 'Ligam os folhetos das valvas atrioventriculares aos músculos papilares. Ao tensionar as cordas, os músculos ajudam a manter a vedação.' },
+  { label: 'Tricúspide', point: [.272, .547], detail: 'Valva atrioventricular direita (3 cúspides). Abre no enchimento e fecha na contração ventricular para impedir o refluxo ao átrio direito.' },
+  { label: 'Mitral', point: mitralPoint, detail: 'Valva atrioventricular esquerda (bicúspide). Abre no enchimento e fecha na contração ventricular; as cordas tendíneas evitam que seus folhetos se invertam.' },
+  { label: 'Pulmonar', point: [.462, .426], detail: 'Valva semilunar de saída do ventrículo direito. Abre na ejeção para o sangue subir ao tronco pulmonar e fecha no relaxamento para impedir retorno.' },
+  { label: 'Aórtica', point: [.564, .464], detail: 'Valva semilunar de saída do ventrículo esquerdo. Abre quando a pressão ventricular supera a da aorta e fecha no relaxamento.' },
+  { label: 'Cordas tendíneas', point: [.712, .619], detail: 'Ligam os folhetos das valvas atrioventriculares aos músculos papilares. Ao tensionar as cordas durante a sístole, mantêm a vedação.' },
 ];

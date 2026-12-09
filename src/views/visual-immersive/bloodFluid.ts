@@ -1,19 +1,18 @@
 import * as THREE from 'three';
 
 /**
- * Sangue líquido do coração 3D. Substitui o material físico anterior, que a
- * Ana Júlia leu como "plástico": aqui a cor é de volume (núcleo escuro, borda
- * translúcida), a normal ondula com ruído que corre com o fluxo e o reflexo é
- * uma poça branca recortada, como o clearcoat molhado da referência.
+ * Material líquido de sangue do coração 3D.
+ *
+ * Mantém cor volumétrica (núcleo profundo e borda translúcida) com ondulação
+ * orgânica contida e brilho acetinado úmido, sem a distorção excessiva nem o
+ * recorte especular rígido que fazia as câmaras parecerem plástico amassado.
  */
 export type BloodType = 'venous' | 'arterial';
 export type BloodMode = 'stream' | 'chamber';
 
 const BLOOD_PALETTES: Record<BloodType, { core: string; mid: string; edge: string; specularTint: string }> = {
-  // Azul medido na referência (meio ≈ #385DA4): a cena usa azul para o sangue
-  // com menos O₂, como a legenda e a animação que a Ana Júlia escolheu.
-  venous: { core: '#0b1638', mid: '#1f3c8a', edge: '#4f7cca', specularTint: '#f5f8ff' },
-  arterial: { core: '#5c0408', mid: '#a80c14', edge: '#e3242b', specularTint: '#ffffff' },
+  venous: { core: '#0d1d4d', mid: '#1d4396', edge: '#4a7fe0', specularTint: '#e8f1ff' },
+  arterial: { core: '#54060b', mid: '#a8121b', edge: '#e02d36', specularTint: '#fff2f2' },
 };
 
 const SIMPLEX_NOISE_GLSL = /* glsl */ `
@@ -65,11 +64,11 @@ float snoise(vec3 v) {
 
 float fbm(vec3 p) {
   float value = 0.0;
-  float amp = 0.55;
+  float amp = 0.58;
   for (int i = 0; i < 3; i++) {
     value += amp * snoise(p);
-    p = p * 2.08 + vec3(13.7, -9.2, 5.4);
-    amp *= 0.48;
+    p = p * 1.95 + vec3(11.3, -7.8, 4.9);
+    amp *= 0.45;
   }
   return value;
 }
@@ -98,41 +97,37 @@ void main() {
   vec3 pos = position;
   vec3 nrm = normalize(normal);
 
-  // Em volta do jato a coordenada é um círculo: com uv.y direto, a costura
-  // em uv.y = 0/1 aparecia como uma risca ao longo do tubo.
   float around = uv.y * 6.2832;
   vec3 flowCoord = (uMode < 0.5)
-    ? vec3(uv.x * 7.0 - uTime * 1.8, cos(around) * .9, sin(around) * .9 + uTime * .2)
-    : pos * uChamberScale - uDrift + vec3(0.0, 0.0, uTime * 0.35);
+    ? vec3(uv.x * 5.5 - uTime * 2.1, cos(around) * 0.75, sin(around) * 0.75 + uTime * 0.16)
+    : pos * uChamberScale - uDrift + vec3(0.0, 0.0, uTime * 0.28);
 
   float organicWave = fbm(flowCoord);
-  float secondaryBlob = snoise(flowCoord * 1.9 + vec3(4.1, -2.3, uTime * 0.6));
+  float secondaryBlob = snoise(flowCoord * 1.6 + vec3(3.1, -1.9, uTime * 0.42));
   float radialMod = 1.0;
 
   if (uMode < 0.5) {
-    // O jato engrossa com a abertura da valva (uRate) e tem frente arredondada.
-    float bolus = pow(sin(uv.x * 16.0 - uTime * 4.2) * 0.5 + 0.5, 1.6);
-    float ends = mix(.35, 1.0, smoothstep(0.0, .14, uv.x) * smoothstep(0.0, .14, 1.0 - uv.x));
-    float front = 1.0 - smoothstep(uHead - 0.1, uHead, uv.x);
+    float bolus = pow(sin(uv.x * 13.0 - uTime * 4.0) * 0.5 + 0.5, 1.4);
+    float ends = mix(0.28, 1.0, smoothstep(0.0, 0.16, uv.x) * smoothstep(0.0, 0.16, 1.0 - uv.x));
+    float front = 1.0 - smoothstep(uHead - 0.12, uHead, uv.x);
     float body = uRate * ends * front;
     vec3 axis = pos - nrm * uRadius;
     float disp = (organicWave * 0.65 + secondaryBlob * 0.35) * uDisplacementScale;
-    float swell = (bolus - 0.35) * uDisplacementScale * (1.2 + uPulse * 0.9);
+    float swell = (bolus - 0.35) * uDisplacementScale * (1.1 + uPulse * 0.7);
     pos = axis + nrm * max(0.0, (uRadius + disp + swell) * body);
-    radialMod = body * (0.7 + 0.3 * bolus);
+    radialMod = body * (0.72 + 0.28 * bolus);
   } else {
-    float swell = 1.0 + uPulse * 0.08;
-    float disp = (organicWave * 0.7 + secondaryBlob * 0.3) * uDisplacementScale * (1.0 + uPulse * 0.6);
+    // Deslocamento suave para o sangue permanecer estritamente dentro da cavidade
+    // sem atravessar as paredes das veias cavas nem do teto atrial.
+    float swell = 1.0 + uPulse * 0.04;
+    float disp = (organicWave * 0.7 + secondaryBlob * 0.3) * uDisplacementScale * (1.0 + uPulse * 0.35);
     pos = pos * swell + nrm * disp;
-    radialMod = clamp(0.65 + organicWave * 0.35, 0.2, 1.0);
+    radialMod = clamp(0.7 + organicWave * 0.25, 0.35, 1.0);
   }
 
   vec4 worldPosition = modelMatrix * vec4(pos, 1.0);
   vWorldPos = worldPosition.xyz;
-  // As câmaras têm escala não uniforme: com mat3(modelMatrix) a normal saía
-  // torta (até ~47° nos ventrículos) e luz, borda e reflexo erravam o lugar.
-  // A normalMatrix corrige a escala; a rotação inversa da vista leva o
-  // resultado de volta ao espaço do mundo, onde a iluminação é calculada.
+  // Normal corrigida para escalas não uniformes das câmaras.
   vNormalWorld = normalize((vec4(normalMatrix * nrm, 0.0) * viewMatrix).xyz);
   vFlowCoord = flowCoord;
   vThickness = radialMod;
@@ -160,67 +155,74 @@ varying vec3 vFlowCoord;
 varying vec2 vUv;
 varying float vThickness;
 
-// Normal ondulada pelo gradiente do ruído, projetado no plano da superfície.
 vec3 computeLiquidNormal(vec3 baseNormal, vec3 coord, float strength) {
-  float eps = 0.06;
-  vec3 p = coord * 1.45 + vec3(0.0, 0.0, uTime * 0.55);
+  float eps = 0.08;
+  vec3 p = coord * 1.15 + vec3(0.0, 0.0, uTime * 0.38);
   float n0 = fbm(p);
-  vec3 grad = vec3(fbm(p + vec3(eps, 0.0, 0.0)) - n0, fbm(p + vec3(0.0, eps, 0.0)) - n0, fbm(p + vec3(0.0, 0.0, eps)) - n0) / eps;
+  vec3 grad = vec3(
+    fbm(p + vec3(eps, 0.0, 0.0)) - n0,
+    fbm(p + vec3(0.0, eps, 0.0)) - n0,
+    fbm(p + vec3(0.0, 0.0, eps)) - n0
+  ) / eps;
   return normalize(baseNormal - (grad - baseNormal * dot(grad, baseNormal)) * strength);
 }
 
-// Reflexo de estúdio com a "poça" branca recortada do clearcoat molhado.
-float wetSpecular(vec3 N, vec3 V, vec3 L, float sharpness, float glossyCutoff) {
-  float spec = pow(max(dot(N, normalize(L + V)), 0.0), sharpness);
-  return spec * 0.55 + smoothstep(glossyCutoff, glossyCutoff + 0.14, spec) * 0.95;
+// Brilho úmido suave sem o recorte duro de plástico amassado.
+float softWetSpecular(vec3 N, vec3 V, vec3 L, float sharpness) {
+  vec3 H = normalize(L + V);
+  float spec = pow(max(dot(N, H), 0.0), sharpness);
+  return spec * 0.42 + smoothstep(0.45, 0.82, spec) * 0.32;
 }
 
 void main() {
-  float alphaMask = 1.0;
-  if (uMode < 0.5) {
-    alphaMask = 1.0 - smoothstep(uHead - 0.05, uHead, vUv.x);
-    if (alphaMask < 0.01) discard;
-  }
-
   vec3 V = normalize(cameraPosition - vWorldPos);
   vec3 baseN = normalize(vNormalWorld);
   if (!gl_FrontFacing) baseN = -baseN;
+
+  float alphaMask = 1.0;
+  if (uMode < 0.5) {
+    alphaMask = 1.0 - smoothstep(uHead - 0.06, uHead, vUv.x);
+    if (alphaMask < 0.01) discard;
+  } else {
+    // Suaviza o contorno rasante do volume de sangue na câmara para fundir
+    // naturalmente com a parede interna escura, sem aspecto de esfera solta.
+    alphaMask = smoothstep(0.06, 0.44, max(dot(baseN, V), 0.0));
+  }
+
   vec3 N = computeLiquidNormal(baseN, vFlowCoord, uRippleIntensity);
 
-  // Luzes fixas de estúdio: o brilho molhado não depende das luzes da cena.
-  vec3 keyLightDir = normalize(vec3(0.45, 0.82, 0.65));
-  vec3 fillLightDir = normalize(vec3(-0.75, 0.35, 0.55));
-  vec3 rimLightDir = normalize(vec3(0.15, -0.55, -0.80));
+  vec3 keyLightDir = normalize(vec3(-0.35, 0.78, 0.72));
+  vec3 fillLightDir = normalize(vec3(0.65, 0.25, 0.65));
+  vec3 rimLightDir = normalize(vec3(0.18, -0.45, -0.82));
   float keyDiff = max(dot(N, keyLightDir), 0.0);
   float fillDiff = max(dot(N, fillLightDir), 0.0);
 
-  // Centro escuro (líquido fundo) e borda acesa (líquido fino, translúcido).
-  float fresnel = pow(1.0 - max(dot(N, V), 0.0), 2.8);
-  float internalSwirl = snoise(vFlowCoord * 2.2) * 0.5 + 0.5;
-  vec3 baseColor = mix(uCoreColor, uMidColor, clamp(keyDiff * 0.75 + internalSwirl * 0.25, 0.0, 1.0));
-  baseColor = mix(baseColor, uEdgeColor, clamp(fresnel * uEdgeMix + (1.0 - vThickness) * 0.25, 0.0, 1.0));
-  baseColor += uEdgeColor * pow(clamp(dot(V, -keyLightDir + N * 0.45), 0.0, 1.0), 3.0) * 0.35;
+  float fresnel = pow(1.0 - max(dot(N, V), 0.0), 2.4);
+  float internalSwirl = snoise(vFlowCoord * 1.8) * 0.5 + 0.5;
+  vec3 baseColor = mix(uCoreColor, uMidColor, clamp(keyDiff * 0.72 + internalSwirl * 0.28, 0.0, 1.0));
+  baseColor = mix(baseColor, uEdgeColor, clamp(fresnel * uEdgeMix + (1.0 - vThickness) * 0.22, 0.0, 1.0));
+  baseColor += uEdgeColor * pow(clamp(dot(V, -keyLightDir + N * 0.4), 0.0, 1.0), 3.0) * 0.22;
 
-  float specKey = wetSpecular(N, V, keyLightDir, 190.0, 0.32);
-  float specFill = wetSpecular(N, V, fillLightDir, 130.0, 0.42) * 0.55;
-  float specRim = wetSpecular(N, V, rimLightDir, 90.0, 0.50) * 0.35;
-  float sheen = pow(max(dot(N, normalize(keyLightDir + V)), 0.0), 28.0) * 0.18;
+  float specKey = softWetSpecular(N, V, keyLightDir, 96.0);
+  float specFill = softWetSpecular(N, V, fillLightDir, 64.0) * 0.35;
+  float specRim = softWetSpecular(N, V, rimLightDir, 56.0) * 0.22;
+  float sheen = pow(max(dot(N, normalize(keyLightDir + V)), 0.0), 20.0) * 0.14;
   vec3 specularColor = uSpecularTint * (specKey + specFill + specRim) + uEdgeColor * sheen;
-  vec3 envBounce = uAmbientBounce * fresnel * 0.18 + uMidColor * fillDiff * 0.16;
+  vec3 envBounce = uAmbientBounce * fresnel * 0.12 + uMidColor * fillDiff * 0.18;
 
   vec3 finalColor = baseColor + envBounce + specularColor;
-  finalColor = finalColor / (finalColor + vec3(0.32)) * 1.28;
+  finalColor = finalColor / (finalColor + vec3(0.38)) * 1.24;
   gl_FragColor = vec4(finalColor, uOpacity * alphaMask);
 }
 `;
 
-export function createBloodFluidMaterial(type: BloodType, mode: BloodMode, displacementScale: number, rippleIntensity = .42) {
+export function createBloodFluidMaterial(type: BloodType, mode: BloodMode, displacementScale: number, rippleIntensity = 0.18) {
   const palette = BLOOD_PALETTES[type];
   return new THREE.ShaderMaterial({
     vertexShader: VERTEX_SHADER,
     fragmentShader: FRAGMENT_SHADER,
     transparent: true,
-    depthWrite: true,
+    depthWrite: mode === 'stream',
     side: THREE.DoubleSide,
     uniforms: {
       uTime: { value: 0 },
@@ -232,13 +234,9 @@ export function createBloodFluidMaterial(type: BloodType, mode: BloodMode, displ
       uRate: { value: mode === 'chamber' ? 1 : 0 },
       uRadius: { value: 0 },
       uDrift: { value: new THREE.Vector3() },
-      // O volume da câmara é uma esfera de raio 1 escalada na cena: nesta
-      // escala cabem poucas ondas largas, e não um granulado.
-      uChamberScale: { value: .55 },
-      // A câmara é vista de lado em boa parte da superfície: com a borda tão
-      // acesa quanto a do jato, ela clareava inteira.
-      uEdgeMix: { value: mode === 'chamber' ? .38 : .78 },
-      uOpacity: { value: .96 },
+      uChamberScale: { value: 0.72 },
+      uEdgeMix: { value: mode === 'chamber' ? 0.18 : 0.65 },
+      uOpacity: { value: mode === 'chamber' ? 0.88 : 0.94 },
       uCoreColor: { value: new THREE.Color(palette.core) },
       uMidColor: { value: new THREE.Color(palette.mid) },
       uEdgeColor: { value: new THREE.Color(palette.edge) },
@@ -254,9 +252,9 @@ export function createBloodFluidMaterial(type: BloodType, mode: BloodMode, displ
  */
 export function bloodPhaseProfile(phase: string, progress: number) {
   switch (phase) {
-    case 'filling': return { speed: 1.05, pulse: .45 + .25 * Math.sin(progress * Math.PI) };
-    case 'contraction': return { speed: 1.35, pulse: .85 };
-    case 'ejection': return { speed: 2.15, pulse: Math.sin(progress * Math.PI) };
-    default: return { speed: .55, pulse: .15 };
+    case 'filling': return { speed: 1.1, pulse: 0.4 + 0.25 * Math.sin(progress * Math.PI) };
+    case 'contraction': return { speed: 1.35, pulse: 0.88 };
+    case 'ejection': return { speed: 2.25, pulse: Math.sin(progress * Math.PI) };
+    default: return { speed: 0.55, pulse: 0.15 };
   }
 }
