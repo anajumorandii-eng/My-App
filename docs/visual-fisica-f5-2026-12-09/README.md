@@ -2,8 +2,9 @@
 
 Este documento reúne a evidência visual do Bloco F5 de Física (magnetismo e
 óptica geométrica), conforme a regra de entrega de
-`docs/visual/PADRAO-VISUAL-OBRIGATORIO.md`. São 14 capítulos com cena 3D
-imersiva em movimento contínuo, no mesmo padrão das cenas de Química Q5.
+`docs/visual/PADRAO-VISUAL-OBRIGATORIO.md`. Os cinco de eletromagnetismo têm cena 3D
+imersiva em movimento contínuo, no mesmo padrão das cenas de Química Q5; os
+nove de óptica foram refeitos como laboratório 2D (seção F5b).
 
 ## Capítulos
 
@@ -17,32 +18,41 @@ imersiva em movimento contínuo, no mesmo padrão das cenas de Química Q5.
 | `summary-fisica-analise-de-forca-magnetica-em-fios-percorridos-por-correntes-continuas` | `forcaFio` | F = BiL = 3 N (0,3 T, 5 A, 2 m), 1,5 N a 30°, fios paralelos que se atraem ou se repelem (4 × 10⁻⁵ N/m) e a espira do motor. No cenário B, sem comutador, a espira só oscila. |
 | `summary-fisica-inducao-eletromagnetica-analise-da-corrente-induzida-em-geradores` | `geradores` | Espira girando entre polos, com Φ = B·A·cos θ e a senoide da fem a 60 Hz desenhada ao lado; transformador de 200 para 1.000 espiras elevando 110 V a 550 V. No cenário B, em corrente contínua, o fluxo fica constante e o secundário marca 0 V. |
 
-### F5b — óptica (`physicsOpticsModels.ts`)
+### F5b — óptica: laboratório 2D (`src/views/visual-optics/`)
 
-| Capítulo | Chave | O que a cena mostra |
-| --- | --- | --- |
-| `summary-fisica-fundamentos-da-optica-geometrica` | `fundamentos` | Raios retilíneos, sombra por semelhança (r = 0,3 m, d = 2 m, D = 5 m → R = 0,75 m), sombra e penumbra com fonte extensa e o eclipse solar. No cenário B, a maçã sob luz azul fica escura. |
-| `summary-fisica-reflexao-em-superficies-planas` | `espelhoPlano` | i = r a 40°, imagem virtual por prolongamentos, simetria p = p' e o espelho mínimo de 0,85 m para 1,70 m. No cenário B, o espelho gira 10° e o raio refletido gira 20°. |
-| `summary-fisica-reflexao-em-superficies-esfericas` | `espelhoEsferico` | Raios notáveis, f = R/2 = 20 cm e o objeto a 30 cm: p' = 60 cm, A = −2. No cenário B, o convexo de mesmo raio: p' = −12 cm, A = +0,4. |
-| `summary-fisica-refracao-fundamentos-leis-e-aplicacoes` | `refracao` | Pulsos que freiam no vidro (2 × 10⁸ m/s), Snell de 60° para 35° com n = 1,5, desvio de 25° e o prisma separando as cores. No cenário B, a 60° no vidro, acima do limite de 42°, há reflexão total. |
-| `summary-fisica-lentes-esfericas-estudo-grafico` | `lentesGrafico` | Três raios notáveis com f = 10 cm e o objeto em 3f, em 2F e dentro de F (lupa). No cenário B, a divergente dá imagem virtual, direita e menor (A = +0,25). |
-| `summary-fisica-estudo-analitico-das-lentes-esfericas` | `lentesGauss` | f = 20 cm, p = 30 cm → p' = 60 cm, A = −2, vergência de 5 di. No cenário B, f = −20 cm → p' = −12 cm, A = +0,4. |
-| `summary-fisica-equacao-do-fabricante-de-lentes-e-associacao-de-lentes` | `fabricante` | Lente biconvexa com R₁ = +20 cm, R₂ = −30 cm e n = 1,5 → f = 24 cm (≈ 4,2 di); +5 di com −2 di encostadas → +3 di. No cenário B, a mesma lente na água: o foco vai a 96 cm. |
-| `summary-fisica-optica-da-visao` | `visao` | Olho emétrope, miopia com o foco antes da retina e a correção por lente de −2 di, hipermetropia com o foco depois da retina e a correção por +2 di. A etapa 5 compara as duas correções: miopia no cenário A, hipermetropia no B. |
-| `summary-fisica-microscopio-e-luneta-astronomica-ou-telescopio-refrator-nocoes-basicas` | `instrumentos` | Objetiva com imagem real 20×, ocular como lupa de 10× e o prolongamento até a imagem final, 200× invertida. No cenário B, a luneta com objetiva de 100 cm e ocular de 5 cm (G = 20×). |
+A primeira versão destes nove capítulos era um banco óptico 3D inclinado, com
+traço fino e fórmula fantasma ao fundo. A Ana Júlia recusou as cenas e
+escolheu, entre dois exemplos, o B (a vela recua pelo trilho, os três raios
+chegam ao anteparo como borrão até coincidirem e a chama aparecer nítida e
+invertida), na linguagem de simulador: perfil plano sobre quadriculado, objeto
+que se arrasta, controles deslizantes e leitura numérica ao lado. Daí o
+laboratório:
 
-As contas exibidas saem de funções puras (`physicsMagnetismModels.ts` e
-`physicsOpticsModels.ts`), conferidas em `physicsF5Immersion.test.tsx`. O
-traçado de raios de lentes e espelhos usa um único traçador
-(`traceImaging`): quando a imagem é real, os raios de saída vão até a ponta
-dela; quando é virtual, eles se afastam e os prolongamentos tracejados
-voltam até a imagem. O mesmo teste confere os limites de tipografia de cada
-etapa:
+- `opticsLabModel.ts` é puro: fórmulas, traçador (raios notáveis exatos,
+  refração vetorial de Snell, Cauchy para a dispersão) e os 18 experimentos,
+  cada um com controles, "Como funciona" e "Experimente". `OpticsLab.tsx` só
+  desenha; a tela troca o rótulo "Cena 3D" por "Laboratório".
+- O mecanismo do exemplo B está na lente convergente: o anteparo é um controle,
+  os raios terminam nele, o borrão mostra o espalhamento dos três toques e a
+  imagem só aparece quando o anteparo está em p′. **Animar** faz a varredura
+  do objeto que o exemplo B fazia com a vela.
+- O teste confere que os três raios (ou seus prolongamentos) passam pela ponta
+  da imagem dada por Gauss, em lentes e espelhos, e que nenhum experimento
+  produz `NaN` nos extremos dos controles.
+- Exageros declarados: no olho, a inclinação dos raios externos (×12) e o erro
+  de foco (×6) são ampliados só no desenho; as leituras usam o valor real.
 
-- título com até 11 caracteres por linha;
-- trilho com até 6;
-- rótulo com até 20;
-- nenhuma letra grega minúscula no kicker ou na unidade.
+| Capítulo | Experimentos |
+| --- | --- |
+| `fundamentos` | Sombra e penumbra (0,3 m, 2 m, 5 m → 0,75 m), câmara escura, cor dos corpos |
+| `espelhoPlano` | Leis da reflexão com giro do espelho (α → 2α), imagem no espelho plano, espelho mínimo (H/2) |
+| `espelhoEsferico` | Espelho côncavo e convexo, com a equação de Gauss |
+| `refracao` | Refração e reflexão total (Fresnel e ângulo limite), profundidade aparente, dispersão no prisma |
+| `lentesGrafico` | Lente convergente com anteparo, lente divergente; legenda dos três raios notáveis |
+| `lentesGauss` | As mesmas lentes, com a equação de Gauss preenchida pelos números da tela |
+| `fabricante` | Equação de Halley (R₁ = 20, R₂ = −30, n = 1,5 → 24 cm; ≈ 94 cm na água com n = 1,33), associação de lentes |
+| `visao` | Olho emétrope, míope e hipermétrope, com e sem lente corretora (−2 di e +2 di) |
+| `instrumentos` | Microscópio (A = A_ob · A_oc) e luneta (G = f_ob/f_oc) |
 
 ## Como foi conferido
 

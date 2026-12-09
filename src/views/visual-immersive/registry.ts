@@ -1,3 +1,4 @@
+import { OPTICS_LAB_CHAPTERS, type OpticsLabKey } from '../visual-optics/opticsLabChapters';
 import { createElement, lazy, type ComponentType, type LazyExoticComponent } from 'react';
 import type { AnatomyChapter } from './AnatomyImmersion';
 import type { WaveKey } from './waveChapters';
@@ -52,6 +53,13 @@ function chemistryQ5Scene(kind: ChemistryQ5Key) {
   return lazy(async () => {
     const { default: ChemistryQ5Immersion } = await import('./ChemistryQ5Immersion');
     return { default: function ChapterChemistryQ5Scene() { return createElement(ChemistryQ5Immersion, { kind }); } };
+  });
+}
+
+function opticsLabScene(kind: OpticsLabKey) {
+  return lazy(async () => {
+    const { default: OpticsLab } = await import('../visual-optics/OpticsLab');
+    return { default: function ChapterOpticsLab() { return createElement(OpticsLab, { kind }); } };
   });
 }
 
@@ -334,15 +342,15 @@ export const IMMERSIVE_SCENES: Record<string, LazyExoticComponent<ComponentType<
   'summary-fisica-forca-magnetica-e-analise-de-lancamentos-de-cargas-em-um-campo-magnetico-uniforme': physicsF5Scene('forcaCarga'),
   'summary-fisica-analise-de-forca-magnetica-em-fios-percorridos-por-correntes-continuas': physicsF5Scene('forcaFio'),
   'summary-fisica-inducao-eletromagnetica-analise-da-corrente-induzida-em-geradores': physicsF5Scene('geradores'),
-  'summary-fisica-fundamentos-da-optica-geometrica': physicsF5Scene('fundamentos'),
-  'summary-fisica-reflexao-em-superficies-planas': physicsF5Scene('espelhoPlano'),
-  'summary-fisica-reflexao-em-superficies-esfericas': physicsF5Scene('espelhoEsferico'),
-  'summary-fisica-refracao-fundamentos-leis-e-aplicacoes': physicsF5Scene('refracao'),
-  'summary-fisica-lentes-esfericas-estudo-grafico': physicsF5Scene('lentesGrafico'),
-  'summary-fisica-estudo-analitico-das-lentes-esfericas': physicsF5Scene('lentesGauss'),
-  'summary-fisica-equacao-do-fabricante-de-lentes-e-associacao-de-lentes': physicsF5Scene('fabricante'),
-  'summary-fisica-optica-da-visao': physicsF5Scene('visao'),
-  'summary-fisica-microscopio-e-luneta-astronomica-ou-telescopio-refrator-nocoes-basicas': physicsF5Scene('instrumentos'),
+  'summary-fisica-fundamentos-da-optica-geometrica': opticsLabScene('fundamentos'),
+  'summary-fisica-reflexao-em-superficies-planas': opticsLabScene('espelhoPlano'),
+  'summary-fisica-reflexao-em-superficies-esfericas': opticsLabScene('espelhoEsferico'),
+  'summary-fisica-refracao-fundamentos-leis-e-aplicacoes': opticsLabScene('refracao'),
+  'summary-fisica-lentes-esfericas-estudo-grafico': opticsLabScene('lentesGrafico'),
+  'summary-fisica-estudo-analitico-das-lentes-esfericas': opticsLabScene('lentesGauss'),
+  'summary-fisica-equacao-do-fabricante-de-lentes-e-associacao-de-lentes': opticsLabScene('fabricante'),
+  'summary-fisica-optica-da-visao': opticsLabScene('visao'),
+  'summary-fisica-microscopio-e-luneta-astronomica-ou-telescopio-refrator-nocoes-basicas': opticsLabScene('instrumentos'),
   // A geometria molecular segue a referência da PCR em Canvas 2D, com
   // repulsão entre nuvens, pares livres e comparação de polaridade.
   'summary-quimica-geometria-molecular': lazy(() => import('./MoleculeImmersion')),
@@ -414,5 +422,8 @@ export const IMMERSIVE_SCENES: Record<string, LazyExoticComponent<ComponentType<
   ...motionScenes,
   ...arithmeticScenes,
 };
+
+/** Capítulos de óptica: o palco é um laboratório 2D, não uma cena 3D. */
+export const hasOpticsLab = (chapterId: string) => Object.values(OPTICS_LAB_CHAPTERS).some(c => c.id === chapterId);
 
 export const immersiveSceneFor = (chapterId: string) => IMMERSIVE_SCENES[chapterId] ?? null;
