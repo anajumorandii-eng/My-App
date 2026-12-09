@@ -5,7 +5,7 @@ import { MATH_TRIG_CHAPTERS, type MathTrigKey } from './mathTrigChapters';
 import {
   ambiguousCount, circumDiameter, cosDoubleForms, cosFromSin, firstDetermination, halfAngleCos,
   heightFromElevation, hypotenuse, lawOfCosines, mathTrigMetricsAt, quadrant, sinSum, sinePeriod,
-  sineLawSide, temperatureModel, triangleArea,
+  angleKind, sineLawSide, snapRightAngle, temperatureModel, triangleArea,
 } from './mathTrigModels';
 import { immersiveSceneFor } from './registry';
 
@@ -29,6 +29,19 @@ describe('Matemática: trigonometria', () => {
     expect(circumDiameter(12, 40)).toBeCloseTo(18.67, 2);
     expect(sineLawSide(12, 40, 65)).toBeCloseTo(16.92, 1);
     expect(triangleArea(12, sineLawSide(12, 40, 65), 75)).toBeCloseTo(98, 0);
+  });
+
+  it('perto de 90° o ângulo encaixa em 90° exatos: "reto" nunca aparece com c² ≠ a² + b²', () => {
+    for (let deg = 45; deg <= 135; deg += 0.25) {
+      const c = snapRightAngle(deg);
+      const kind = angleKind(c);
+      const c2 = lawOfCosines(7, 10, c) ** 2;
+      if (kind === 'reto') expect(c2).toBeCloseTo(149, 9);
+      else if (kind === 'agudo') expect(c2).toBeLessThan(149);
+      else expect(c2).toBeGreaterThan(149);
+    }
+    expect(snapRightAngle(89)).toBe(90);
+    expect(angleKind(88.4)).toBe('agudo');
   });
 
   it('caso ambíguo com b = 10 e A = 30°: a = 6 dá dois, a = 12 dá um, a = 4 nenhum', () => {
