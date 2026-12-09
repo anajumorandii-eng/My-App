@@ -98,13 +98,6 @@ export function esterificationSceneAt(
   const accentText = tema === 'noite' ? '#f2b788' : '#8c4519';
   const subtleText = tema === 'noite' ? '#d8e3e0' : '#4a3f33';
 
-  // Pontos de enquadramento fixos para evitar zoom/salto enquanto as moléculas se aproximam e a água sobe.
-  const boundsPoints: Vec3[] = [
-    [-112, -46, -24],
-    [118, -46, 24],
-    [-112, 86, 24],
-    [118, 86, -24],
-  ];
 
   // ── Caso especial: Saponificação (Etapa 05, cenário alternativo) ──
   if (phase === 4 && scenario === 'saponificacao') {
@@ -220,7 +213,7 @@ export function esterificationSceneAt(
       },
     ];
 
-    return { atoms, bonds, arrows, tags, hotspotAnchor: cl > 0.5 ? oBase : cCarb, boundsPoints };
+    return { atoms, bonds, arrows, tags, hotspotAnchor: cl > 0.5 ? oBase : cCarb };
   }
 
   // ── Fluxo principal: Esterificação (Etapas 01–04 e Etapa 05 padrão) ──
@@ -413,5 +406,5 @@ export function esterificationSceneAt(
     : waterCenter;
 
   void subtleText;
-  return { atoms, bonds, arrows, tags, hotspotAnchor, boundsPoints };
+  return { atoms, bonds, arrows, tags, hotspotAnchor };
 }

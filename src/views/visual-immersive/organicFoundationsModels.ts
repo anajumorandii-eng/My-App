@@ -52,7 +52,6 @@ function introOrgScene(
   const c = colorsFor(tema);
   const breath = still ? 0 : Math.sin(elapsed * 1.6) * 2.5;
   const rotT = still ? 0.5 : elapsed * 0.65;
-  const boundsPoints: Vec3[] = [[-116, -64, -36], [116, -64, 36], [-116, 76, 36], [116, 76, -36]];
 
   // Etapa 01: Tetraedro CH₄ 3D girando continuamente em torno do carbono central.
   if (phase === 0) {
@@ -83,7 +82,7 @@ function introOrgScene(
     const tags: SceneTag3D[] = [
       { text: 'Metano (CH₄) · 4 ligações a 109,5°', pos: [0, -60, 0], color: c.amber },
     ];
-    return { atoms, bonds, tags, hotspotAnchor: center, boundsPoints };
+    return { atoms, bonds, tags, hotspotAnchor: center };
   }
 
   // Etapa 02: Encadeamento de carbonos em zigue-zague 3D (butano montando-se continuamente).
@@ -123,7 +122,7 @@ function introOrgScene(
     const tags: SceneTag3D[] = [
       { text: 'Cadeia em zigue-zague 3D (109,5°)', pos: [0, -56, 0], color: c.amber, alpha },
     ];
-    return { atoms, bonds, tags, hotspotAnchor: c2, boundsPoints };
+    return { atoms, bonds, tags, hotspotAnchor: c2 };
   }
 
   // Etapas 03, 04 e 05: Etanol (CH₃–CH₂–OH, pontes de H) × Dimetil éter (CH₃–O–CH₃, sem O–H).
@@ -173,7 +172,7 @@ function introOrgScene(
     const tags: SceneTag3D[] = [
       { text: 'Ligação de H (O–H ··· O) → PE = 78 °C', pos: [16, -54, 0], color: c.cyan },
     ];
-    return { atoms, bonds, tags, hotspotAnchor: oa, boundsPoints };
+    return { atoms, bonds, tags, hotspotAnchor: oa };
   }
 
   // Dimetil éter: reorganização C–C–O → C–O–C (Etapa 04 anima a troca; Etapa 05 alt mostra o gás livre!).
@@ -208,7 +207,7 @@ function introOrgScene(
   const tags: SceneTag3D[] = [
     { text: 'Dimetil éter (CH₃–O–CH₃) · sem O–H · PE = −24 °C', pos: [0, -56, 0], color: c.amber, alpha },
   ];
-  return { atoms, bonds, tags, hotspotAnchor: oCenter, boundsPoints };
+  return { atoms, bonds, tags, hotspotAnchor: oCenter };
 }
 
 // ─────────────────────────────────────────────────────────────────────────────
@@ -223,7 +222,6 @@ function nomenclaturaHcScene(
 ): ChemistrySceneSnapshot {
   const c = colorsFor(tema);
   const breath = still ? 0 : Math.sin(elapsed * 1.5) * 2.2;
-  const boundsPoints: Vec3[] = [[-116, -68, -28], [116, -68, 28], [-116, 76, 28], [116, 76, -28]];
 
   // Cadeia de 6 carbonos dobrada em L/zigue-zague para derrubar a armadilha visual da linha reta!
   const pts: Vec3[] = [
@@ -310,7 +308,7 @@ function nomenclaturaHcScene(
   const tags: SceneTag3D[] = [
     { text: tagText, pos: [4, -60, 0], color: isWrong ? c.coral : phase >= 2 ? c.green : c.amber },
   ];
-  return { atoms, bonds, arrows, tags, hotspotAnchor: pts[2], boundsPoints };
+  return { atoms, bonds, arrows, tags, hotspotAnchor: pts[2] };
 }
 
 // ─────────────────────────────────────────────────────────────────────────────
@@ -325,7 +323,6 @@ function nomenclaturaOxScene(
 ): ChemistrySceneSnapshot {
   const c = colorsFor(tema);
   const breath = still ? 0 : Math.sin(elapsed * 1.55) * 2.4;
-  const boundsPoints: Vec3[] = [[-114, -62, -30], [114, -62, 30], [-114, 74, 30], [114, 74, -30]];
 
   // Etapa 03: Etanamida (N ligado à carbonila C=O) vs Etanamina (anima entrada do =O para virar amida!).
   if (phase === 2) {
@@ -357,7 +354,7 @@ function nomenclaturaOxScene(
     const tags: SceneTag3D[] = [
       { text: addO > 0.6 ? 'Amida: N ligado direto a C=O' : 'Sem C=O seria apenas amina', pos: [0, -54, 0], color: c.cyan, alpha },
     ];
-    return { atoms, bonds, tags, hotspotAnchor: nPos, boundsPoints };
+    return { atoms, bonds, tags, hotspotAnchor: nPos };
   }
 
   // Etapa 04: Prioridade IUPAC em HOOC–CH₂–CH₂–OH (Ácido 3-hidroxipropanoico).
@@ -394,7 +391,7 @@ function nomenclaturaOxScene(
     const tags: SceneTag3D[] = [
       { text: 'C1 = –COOH (sufixo -oico) · C3 = 3-hidroxi', pos: [0, -54, 0], color: c.amber },
     ];
-    return { atoms, bonds, tags, hotspotAnchor: c1, boundsPoints };
+    return { atoms, bonds, tags, hotspotAnchor: c1 };
   }
 
   // Etapas 01, 02 e 05: Aldeído (etanal, C=O na ponta com H) × Cetona (propanona, C=O entre 2 C).
@@ -439,7 +436,7 @@ function nomenclaturaOxScene(
       alpha,
     },
   ];
-  return { atoms, bonds, tags, hotspotAnchor: cMid, boundsPoints };
+  return { atoms, bonds, tags, hotspotAnchor: cMid };
 }
 
 // ─────────────────────────────────────────────────────────────────────────────
@@ -455,7 +452,6 @@ function funcoesOrgScene(
   const c = colorsFor(tema);
   const breath = still ? 0 : Math.sin(elapsed * 1.7) * 2.5;
   const osc = still ? 0.75 : 0.4 + 0.6 * (0.5 + 0.5 * Math.sin(elapsed * 2.0));
-  const boundsPoints: Vec3[] = [[-116, -62, -30], [116, -62, 30], [-116, 76, 30], [116, 76, -30]];
 
   // Etapa 04: Etanol solvatado por 2 moléculas de água com ligações de hidrogênio 3D!
   if (phase === 3) {
@@ -494,7 +490,7 @@ function funcoesOrgScene(
     const tags: SceneTag3D[] = [
       { text: 'Parte polar –OH forma pontes de H com H₂O', pos: [0, 62, 0], color: c.cyan },
     ];
-    return { atoms, bonds, tags, hotspotAnchor: oEt, boundsPoints };
+    return { atoms, bonds, tags, hotspotAnchor: oEt };
   }
 
   // Etapas 03 e 05 alt: Duas moléculas de etanol unidas por ligação de hidrogênio O–H···O (PE 78 °C).
@@ -533,7 +529,7 @@ function funcoesOrgScene(
     const tags: SceneTag3D[] = [
       { text: 'Etanol: ligação de H forte → PE = 78 °C', pos: [4, -52, 0], color: c.cyan },
     ];
-    return { atoms, bonds, tags, hotspotAnchor: ha, boundsPoints };
+    return { atoms, bonds, tags, hotspotAnchor: ha };
   }
 
   // Etapas 01, 02 e 05 primária: Etanal (1 molécula na Etapa 1; 2 moléculas em dipolo–dipolo na 2 e 5).
@@ -582,7 +578,7 @@ function funcoesOrgScene(
       color: c.amber,
     },
   ];
-  return { atoms, bonds, tags, hotspotAnchor: oa, boundsPoints };
+  return { atoms, bonds, tags, hotspotAnchor: oa };
 }
 
 // ─────────────────────────────────────────────────────────────────────────────
@@ -597,7 +593,6 @@ function isomeriaScene(
 ): ChemistrySceneSnapshot {
   const c = colorsFor(tema);
   const breath = still ? 0 : Math.sin(elapsed * 1.65) * 2.2;
-  const boundsPoints: Vec3[] = [[-116, -64, -34], [116, -64, 34], [-116, 76, 34], [116, 76, -34]];
 
   // Etapa 01: Isomeria plana lado a lado (Etanol vs Dimetil éter, ambos C₂H₆O).
   if (phase === 0) {
@@ -626,7 +621,7 @@ function isomeriaScene(
       { text: 'Etanol (álcool)', pos: [-62, -46, 0], color: c.cyan },
       { text: 'Dimetil éter', pos: [66, -46, 0], color: c.amber },
     ];
-    return { atoms, bonds, planes, tags, hotspotAnchor: [-34, -4, 4], boundsPoints };
+    return { atoms, bonds, planes, tags, hotspotAnchor: [-34, -4, 4] };
   }
 
   // Etapa 04: Isomeria Óptica 3D — Ácido Lático (R) e (S) separados por um PLANO-ESPELHO 3D real!
@@ -671,7 +666,7 @@ function isomeriaScene(
     const tags: SceneTag3D[] = [
       { text: 'Plano-espelho (R × S não se sobrepõem)', pos: [0, -58, 0], color: c.violet },
     ];
-    return { atoms, bonds, planes, tags, hotspotAnchor: cL, boundsPoints };
+    return { atoms, bonds, planes, tags, hotspotAnchor: cL };
   }
 
   // Etapas 02, 03 e 05: Cis-2-buteno (polar, mesmo lado) × Trans-2-buteno (apolar, lados opostos).
@@ -720,7 +715,7 @@ function isomeriaScene(
       color: isTrans ? c.cyan : c.coral,
     },
   ];
-  return { atoms, bonds, arrows, tags, hotspotAnchor: c1, boundsPoints };
+  return { atoms, bonds, arrows, tags, hotspotAnchor: c1 };
 }
 
 // ─────────────────────────────────────────────────────────────────────────────
@@ -735,7 +730,6 @@ function combustiveisScene(
 ): ChemistrySceneSnapshot {
   const c = colorsFor(tema);
   const breath = still ? 0 : Math.sin(elapsed * 1.6) * 2.2;
-  const boundsPoints: Vec3[] = [[-116, -68, -32], [116, -68, 32], [-116, 78, 32], [116, 78, -32]];
 
   // Etapas 01 e 02: Torre de destilação fracionada 3D com 3 bandejas térmicas!
   if (phase === 0 || phase === 1) {
@@ -787,7 +781,7 @@ function combustiveisScene(
       { text: 'Meio (~150 °C): gasolina', pos: [-52, 16, 0], color: c.amber, alpha },
       { text: 'Base (>300 °C): óleo / asfalto', pos: [0, -60, 0], color: c.coral, alpha },
     ];
-    return { atoms, bonds, planes, tags, hotspotAnchor: [40, midY + 10, -4], boundsPoints };
+    return { atoms, bonds, planes, tags, hotspotAnchor: [40, midY + 10, -4] };
   }
 
   // Etapa 03: Forças de dispersão de London entre duas cadeias carbônicas longas paralelas.
@@ -810,7 +804,7 @@ function combustiveisScene(
     const tags: SceneTag3D[] = [
       { text: 'Grande superfície = forças de London intensas', pos: [0, -56, 0], color: c.amber },
     ];
-    return { atoms, bonds, tags, hotspotAnchor: [0, 22, 4], boundsPoints };
+    return { atoms, bonds, tags, hotspotAnchor: [0, 22, 4] };
   }
 
   // Etapas 04 e 05: Combustão completa (CH₄ + 2 O₂ → CO₂ + 2 H₂O) × Incompleta (gera CO tóxico!).
@@ -851,7 +845,7 @@ function combustiveisScene(
       alpha,
     },
   ];
-  return { atoms, bonds, tags, hotspotAnchor: cPos, boundsPoints };
+  return { atoms, bonds, tags, hotspotAnchor: cPos };
 }
 
 export function organicFoundationSceneAt(

@@ -81,8 +81,6 @@ export interface ChemistrySceneSnapshot {
   tags?: readonly SceneTag3D[];
   planes?: readonly Plane3D[];
   hotspotAnchor: Vec3;
-  /** Pontos de referência fixos para manter a escala da câmera estável durante a reação. */
-  boundsPoints?: readonly Vec3[];
 }
 
 interface ElementPalette {
@@ -112,9 +110,36 @@ export const ELEMENT_PALETTE: Record<TemaDaCena, Record<ElementSymbol, ElementPa
   },
 };
 
+/** Acima disso a molécula pequena vira desenho de bolas gigantes. */
+const MAX_FIT_SCALE = 2.3;
+/** Meia-extensão mínima: um íon ou uma molécula de dois átomos não enche a tela. */
+const MIN_HALF_EXTENT = 48;
+
+type Box3 = { min: [number, number, number]; max: [number, number, number] };
+
+function contentBox(snapshot: ChemistrySceneSnapshot): Box3 {
+  const min: Box3['min'] = [Infinity, Infinity, Infinity];
+  const max: Box3['max'] = [-Infinity, -Infinity, -Infinity];
+  const take = (p: Vec3, axes: readonly number[]) => {
+    for (const k of axes) { min[k] = Math.min(min[k], p[k]); max[k] = Math.max(max[k], p[k]); }
+  };
+  for (const atom of snapshot.atoms) take(atom.pos, [0, 1, 2]);
+  for (const tag of snapshot.tags ?? []) if ((tag.alpha ?? 1) > 0.05) take(tag.pos, [1]);
+  for (const arrow of snapshot.arrows ?? []) for (const p of [arrow.from, arrow.control, arrow.to]) take(p, [0, 1, 2]);
+  if (!Number.isFinite(min[0])) return { min: [-MIN_HALF_EXTENT, -MIN_HALF_EXTENT, -MIN_HALF_EXTENT], max: [MIN_HALF_EXTENT, MIN_HALF_EXTENT, MIN_HALF_EXTENT] };
+  for (let k = 0; k < 3; k++) {
+    if (!Number.isFinite(min[k])) { min[k] = -MIN_HALF_EXTENT; max[k] = MIN_HALF_EXTENT; continue; }
+    const mid = (min[k] + max[k]) / 2;
+    const half = Math.max(MIN_HALF_EXTENT * (k === 2 ? 0.5 : 1), (max[k] - min[k]) / 2);
+    min[k] = mid - half; max[k] = mid + half;
+  }
+  return { min, max };
+}
+
 export function makeChemistryPainter() {
   const particles = makeParticles(20);
   const sphere = makeSphereSprites();
+  let fit: { key: string; target: Box3; shown: Box3 } | null = null;
 
   return (
     frame: ImmersiveFrame,
@@ -128,12 +153,34 @@ export function makeChemistryPainter() {
     const rot = frame.rotation + (still || frame.dragging ? 0 : Math.sin(elapsed * 0.34) * 0.14);
     const tilt = frame.tilt + (still || frame.dragging ? 0 : Math.cos(elapsed * 0.27) * 0.04);
 
-    // Enquadramento automático estável usando os pontos de referência da cena.
+    // Enquadramento pelo conteúdo. Os modelos de Química Orgânica passavam todos
+    // a mesma caixa fixa (cerca de ±116 × 140), pensada para a maior cena: o
+    // metano de ±46 ocupava um quarto do palco. A caixa agora é a união, em
+    // espaço do mundo, de tudo o que a cena já mostrou desde que o conjunto de
+    // átomos mudou — reagente que se aproxima não provoca zoom de vaivém, porque
+    // a caixa só cresce — e as legendas entram só na altura, já que o texto é
+    // preso ao palco por conta própria.
+    const atomKey = snapshot.atoms.map(a => a.id).join('|');
+    const content = contentBox(snapshot);
+    if (!fit || fit.key !== atomKey) {
+      const copy = (b: Box3): Box3 => ({ min: [...b.min], max: [...b.max] });
+      fit = { key: atomKey, target: copy(content), shown: fit && !still ? fit.shown : copy(content) };
+    } else {
+      for (let k = 0; k < 3; k++) {
+        fit.target.min[k] = Math.min(fit.target.min[k], content.min[k]);
+        fit.target.max[k] = Math.max(fit.target.max[k], content.max[k]);
+      }
+    }
+    const follow = still ? 1 : 1 - Math.exp(-frame.delta * 4);
+    for (let k = 0; k < 3; k++) {
+      fit.shown.min[k] += (fit.target.min[k] - fit.shown.min[k]) * follow;
+      fit.shown.max[k] += (fit.target.max[k] - fit.shown.max[k]) * follow;
+    }
+    const { min: lo, max: hi } = fit.shown;
     const probeCam: Camera3D = { cx: 0, cy: 0, scale: 1, rotation: rot, tilt, distance: 780 };
-    const refPoints = snapshot.boundsPoints && snapshot.boundsPoints.length > 0
-      ? snapshot.boundsPoints
-      : snapshot.atoms.filter(a => (a.alpha ?? 1) > 0.05).map(a => a.pos);
-    const probed = refPoints.map(p => project3D(p, probeCam));
+    const corners: Vec3[] = [];
+    for (const x of [lo[0], hi[0]]) for (const y of [lo[1], hi[1]]) for (const z of [lo[2], hi[2]]) corners.push([x, y, z]);
+    const probed = corners.map(p => project3D(p, probeCam));
     const minPx = Math.min(...probed.map(p => p.x)) - 22;
     const maxPx = Math.max(...probed.map(p => p.x)) + 22;
     const minPy = Math.min(...probed.map(p => p.y)) - 22;
@@ -142,7 +189,7 @@ export function makeChemistryPainter() {
     const spanY = Math.max(90, maxPy - minPy);
     const stageW = stage.right - stage.left;
     const stageH = stage.bottom - stage.top;
-    const fitScale = Math.min((stageW * 0.92) / spanX, (stageH * 0.9) / spanY) * (0.94 + (zoom - 1) * 0.52);
+    const fitScale = Math.min(MAX_FIT_SCALE, Math.min((stageW * 0.92) / spanX, (stageH * 0.9) / spanY)) * (0.94 + (zoom - 1) * 0.52);
     const camera: Camera3D = {
       cx: (stage.left + stage.right) / 2 - ((minPx + maxPx) / 2) * fitScale,
       cy: (stage.top + stage.bottom) / 2 - ((minPy + maxPy) / 2) * fitScale,
@@ -152,7 +199,10 @@ export function makeChemistryPainter() {
       distance: 780,
     };
 
-    const baseAtomR = Math.max(11.5, Math.min(20, 14.5 * Math.sqrt(Math.max(0.55, fitScale))));
+    // Raio em unidades do mundo, para crescer junto com as ligações. Antes ele
+    // crescia com √escala por cima da escala da projeção: ao aproximar, a bola
+    // inchava mais que a molécula. O piso de 12 px mantém o símbolo legível.
+    const baseAtomR = Math.max(14.5, 12 / fitScale);
     const elemStyles = ELEMENT_PALETTE[tema];
 
     const projectedAtoms = new Map<string, {
