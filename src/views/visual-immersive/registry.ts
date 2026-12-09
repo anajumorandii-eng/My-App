@@ -8,6 +8,7 @@ import type { ARITHMETIC_CHAPTERS, ArithmeticKey } from './arithmeticChapters';
 import type { OrganicReactionKey } from './organicReactionModels';
 import type { OrganicFullKey } from './ChemistryOrganicImmersion';
 import type { ChemistryQ14Key } from './ChemistryGeneralQ14Immersion';
+import type { ChemistryQ2Key } from './ChemistryQ2Immersion';
 import type { DynamicsChapterKey } from './dynamicsChapters';
 import type { DynamicsExtKey } from './dynamicsExtChapters';
 import type { FluidsKey } from './fluidsChapters';
@@ -34,6 +35,13 @@ function chemistryQ14Scene(kind: ChemistryQ14Key) {
   return lazy(async () => {
     const { default: ChemistryGeneralQ14Immersion } = await import('./ChemistryGeneralQ14Immersion');
     return { default: function ChapterChemistryQ14Scene() { return createElement(ChemistryGeneralQ14Immersion, { kind }); } };
+  });
+}
+
+function chemistryQ2Scene(kind: ChemistryQ2Key) {
+  return lazy(async () => {
+    const { default: ChemistryQ2Immersion } = await import('./ChemistryQ2Immersion');
+    return { default: function ChapterChemistryQ2Scene() { return createElement(ChemistryQ2Immersion, { kind }); } };
   });
 }
 
@@ -312,6 +320,20 @@ export const IMMERSIVE_SCENES: Record<string, LazyExoticComponent<ComponentType<
   'summary-quimica-termoquimica-i': chemistryQ14Scene('termoquimicaI'),
   'summary-quimica-termoquimica-ii': chemistryQ14Scene('termoquimicaII'),
   'summary-quimica-cinetica-quimica': chemistryQ14Scene('cinetica'),
+  // Bloco Q2 completo de Química 3D (13 capítulos: Estados Físicos, Gases I/II, Separação, Balanceamento, Mol, Fórmulas, Leis Ponderais, Estequiometria, Inorgânica, Ácido-Base, Oxirredução e Ambiental).
+  'summary-quimica-composicao-da-materia-estados-fisicos': chemistryQ2Scene('estadosFisicos'),
+  'summary-quimica-o-estado-gasoso': chemistryQ2Scene('estadoGasoso'),
+  'summary-quimica-estudo-dos-gases-ii': chemistryQ2Scene('gasesII'),
+  'summary-quimica-separacao-de-misturas': chemistryQ2Scene('separacaoMisturas'),
+  'summary-quimica-transformacoes-fisicas-e-quimicas-e-balanceamento-de-equacoes': chemistryQ2Scene('transformacoesBalanceamento'),
+  'summary-quimica-massa-atomica-mol-e-massa-molar': chemistryQ2Scene('massaMol'),
+  'summary-quimica-determinacao-de-formulas-quimicas': chemistryQ2Scene('formulasQuimicas'),
+  'summary-quimica-estequiometria-leis-ponderais': chemistryQ2Scene('leisPonderais'),
+  'summary-quimica-calculos-estequiometricos': chemistryQ2Scene('calculosEstequiometricos'),
+  'summary-quimica-quimica-inorganica': chemistryQ2Scene('quimicaInorganica'),
+  'summary-quimica-equacoes-ionicas-e-outras-teorias-para-acidos-e-bases': chemistryQ2Scene('equacoesIonicas'),
+  'summary-quimica-processos-de-oxirreducao': chemistryQ2Scene('oxirreducao'),
+  'summary-quimica-quimica-ambiental': chemistryQ2Scene('quimicaAmbiental'),
   'summary-biologia-membranas-celulares': lazy(() => import('./MembraneImmersion')),
   'summary-fisica-ondulatoria-som-e-suas-propriedades': waveScene('som'),
   'summary-fisica-reflexao-eco-reverberacao-e-refracao-de-ondas': waveScene('eco'),
