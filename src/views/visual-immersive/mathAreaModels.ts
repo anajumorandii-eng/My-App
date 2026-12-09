@@ -576,7 +576,12 @@ function paintAreasPoligonos(s: Scene): Vec3 {
     plate(s, pl, Rh, p.plate, 0, 0.45, 3);
     outline(s, pl, Rh, p.curve2, 2.4, 3);
     const corners: P2[][] = [[[0, 2], [0, 0], [3, 0]], [[3, 0], [6, 0], [6, 2]], [[6, 2], [6, 4], [3, 4]], [[3, 4], [0, 4], [0, 2]]];
-    corners.forEach(tri => foldPlate(s, pl, tri, tri[0], dirDeg(tri[0], tri[2]), k, p.plate2, 2, 0.45));
+    // Cada canto gira 180° em torno do ponto médio da hipotenusa e vira um quarto do losango.
+    // Dobrar o canto sobre o lado (reflexão) não ladrilha: deixava (3, 2) descoberto e (1,8; 2) coberto duas vezes.
+    corners.forEach(tri => {
+      const M = lerp2(tri[0], tri[2], 0.5);
+      plate(s, pl, tri.map(q => rotateAbout(q, M, 180 * k)), p.plate2, 2 + 8 * Math.sin(Math.PI * k), 0.45, 3);
+    });
     seg(s, pl, [0, 2], [6, 2], p.cos, 5, 2);
     seg(s, pl, [3, 0], [3, 4], p.sen, 5, 2);
     lab(s, pl, 'D = 6', [4.6, 2], p.cos, 0, -10, 11.5);
@@ -811,7 +816,7 @@ function paintSimetriasII(s: Scene): Vec3 {
   if (phase === 3) {
     const imgs: [P2, string, string, number][] = [
       [reflectX(Pt), '(3, 5)', 'eixo x', 0], [reflectY(Pt), '(−3, −5)', 'eixo y', 90],
-      [[-3, 5], '(−3, 5)', 'origem', -1], [reflectDiag(reflectX(reflectY(Pt))), '(−5, 3)', 'y = x', 45],
+      [[-3, 5], '(−3, 5)', 'origem', -1], [reflectDiag(Pt), '(−5, 3)', 'y = x', 45],
     ];
     const on = Math.floor(t * 0.5) % 4;
     imgs.forEach(([q, name, mirror, a], i) => {
