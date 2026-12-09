@@ -145,8 +145,10 @@ export interface SolidStyle {
 export function pushSolid(items: RenderItem3D[], ctx: CanvasRenderingContext2D, camera: Camera3D, m: Mesh & { smooth?: boolean }, color: string, style: SolidStyle = {}) {
   const alpha = style.alpha ?? 0.34;
   const zb = style.zBias ?? 0;
+  // Sem contorno próprio nas faces: o contorno padrão desenhava toda aresta, inclusive as escondidas e as
+  // costuras da superfície curva, por baixo da classificação visível/tracejada feita abaixo.
   m.faces.forEach((f, k) => {
-    pushShadedFace(items, ctx, camera, f.map(i => m.verts[i]), style.faceColors?.[k] ?? color, { alpha, zBias: zb + 2 });
+    pushShadedFace(items, ctx, camera, f.map(i => m.verts[i]), style.faceColors?.[k] ?? color, { alpha, zBias: zb + 2, strokeWidth: 0 });
   });
   const edge = style.edge ?? color;
   const width = style.edgeWidth ?? 1.7;

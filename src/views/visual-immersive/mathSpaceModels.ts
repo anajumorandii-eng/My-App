@@ -62,6 +62,8 @@ interface Scene {
   addLabel: (text: string, pos: Vec3, color: string, fontSize?: number) => void;
   reserve: (points: readonly Vec3[], pad?: number) => void;
   t: number; u: number; phase: number; alt: boolean;
+  /** Movimento reduzido: as construções em etapas aparecem completas, não no instante fixo de t. */
+  still: boolean;
 }
 
 const FLOOR = -58;
@@ -217,7 +219,7 @@ function paintParalelepipedo(s: Scene): Vec3 {
   const v = box.verts;
   reserve(v);
   if (phase === 0) {
-    const layers = Math.min(12, 1 + Math.floor((t * 1.6) % 15));
+    const layers = s.still ? 12 : Math.min(12, 1 + Math.floor((t * 1.6) % 15));
     pushSolid(items, ctx, camera, box, p.solid, { alpha: 0.04, edge: hexRgba(p.axis, 0.4), hidden: 'none' });
     for (let i = 0; i < layers; i++) {
       const lc: Vec3 = [C[0], FLOOR + k * (i + 0.5), C[2]];
@@ -475,7 +477,7 @@ function paintRevolucao(s: Scene): Vec3 {
   if (phase === 0 || phase === 3) {
     // Retângulo (ou triângulo) girando em torno do eixo; o rastro é a superfície gerada até agora.
     const R = 30, H = 72;
-    const theta = ((t * 0.9) % (Math.PI * 2)) + 0.05;
+    const theta = s.still ? Math.PI * 2 : ((t * 0.9) % (Math.PI * 2)) + 0.05;
     const cone = phase === 3;
     pushPolyline3D(items, ctx, camera, [[0, FLOOR - 8, 0], [0, FLOOR + H + 16, 0]], p.guide, { width: 1.6, dashed: true, zBias: -6 });
     if (cone) pushSolid(items, ctx, camera, frustumMesh([0, FLOOR, 0], R, R, H), p.solid, { alpha: 0.03, hidden: 'none', edge: hexRgba(p.axis, 0.35) });
@@ -571,7 +573,7 @@ function paintRazoes(s: Scene): Vec3 {
         all.push({ c: [ox + (x + 0.5) * q, FLOOR + (y + 0.5) * q, (z - n / 2 + 0.5) * q], big });
       }
     }
-    const shown = Math.min(all.length, 1 + Math.floor((t * 5) % (all.length + 10)));
+    const shown = s.still ? all.length : Math.min(all.length, 1 + Math.floor((t * 5) % (all.length + 10)));
     all.slice(0, shown).forEach(({ c, big }) => {
       pushSolid(items, ctx, camera, boxMesh(c, [q - 1.2, q - 1.2, q - 1.2]), big ? p.plate2 : p.plate, { alpha: 0.5, hidden: 'none', edgeWidth: 1 });
     });
@@ -672,9 +674,9 @@ export function makeMathSpacePainter() {
     camera.scale *= 1.4;
     paintFloorGrid(ctx, camera, { xMin: -124, xMax: 124, zMin: -58, zMax: 58, y: -64, stepX: 26, stepZ: 26 }, p.floor);
     const t = still ? 1.45 : elapsed;
-    const { u } = resetCycle(elapsed, still);
+    const u = still ? 1 : resetCycle(elapsed, false).u;
     const alt = phase === 4 && scenario === 'alternate';
-    const anchor = PAINTERS[kind]({ items, ctx, camera, p, addLabel, reserve, t, u, phase, alt });
+    const anchor = PAINTERS[kind]({ items, ctx, camera, p, addLabel, reserve, t, u, phase, alt, still });
     finish(anchor, hotspot);
   };
 }
