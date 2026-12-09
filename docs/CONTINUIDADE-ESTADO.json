@@ -2,16 +2,16 @@
   "schema_version": 1,
   "repository": "anajumorandii-eng/My-App",
   "branch": "main",
-  "source_commit": "6c887fad8b0423dc51e39819d8bf33a5a69c672e",
-  "generated_at_utc": "2026-12-09T03:01:28Z",
+  "source_commit": "3cff1cfa203ce809ad84f2a71d1c79fc99312f9c",
+  "generated_at_utc": "2026-12-09T03:03:43Z",
   "changed_files": [
-    "src/views/visual-immersive/PcrImmersion.css",
-    "src/views/visual-immersive/chemistry3d.ts",
-    "src/views/visual-immersive/dynamicsExtModels.ts",
-    "src/views/visual-immersive/esterificationModel.ts",
-    "src/views/visual-immersive/organicFoundationsModels.ts",
-    "src/views/visual-immersive/organicReactionModels.ts",
-    "src/views/visual-immersive/organicReactionsBModels.ts"
+    "src/views/visual-immersive/ChemistryGeneralQ14Immersion.tsx",
+    "src/views/visual-immersive/chemistryPhysChemChapters.ts",
+    "src/views/visual-immersive/chemistryPhysChemModels.ts",
+    "src/views/visual-immersive/chemistryQ14Immersion.test.tsx",
+    "src/views/visual-immersive/chemistryStructureChapters.ts",
+    "src/views/visual-immersive/chemistryStructureModels.ts",
+    "src/views/visual-immersive/registry.ts"
   ],
   "next_session": {
     "mode": "delta-only",
