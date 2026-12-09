@@ -203,6 +203,12 @@ const mathScenes = {
   'summary-matematica-a-relacao-fundamental-da-trigonometria': mathScene('relacaoFundamental'),
   'summary-matematica-transformacoes-trigonometricas': mathScene('transformacoes'),
   'summary-matematica-funcoes-trigonometricas': mathScene('funcoesTrig'),
+  'summary-matematica-o-universo-tridimensional': mathScene('universo'),
+  'summary-matematica-cubos-e-paralelepipedos': mathScene('paralelepipedo'),
+  'summary-matematica-prismas': mathScene('prismas'),
+  'summary-matematica-piramides': mathScene('piramides'),
+  'summary-matematica-solidos-de-revolucao': mathScene('revolucao'),
+  'summary-matematica-razoes-entre-volumes-de-solidos': mathScene('razoesVolumes'),
 };
 
 function anatomyScene(load: () => Promise<AnatomyChapter>) {

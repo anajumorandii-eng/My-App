@@ -7,6 +7,12 @@ import {
   heightFromElevation, hypotenuse, lawOfCosines, mathTrigMetricsAt, quadrant, sinSum, sinePeriod,
   angleKind, sineLawSide, snapRightAngle, temperatureModel, triangleArea,
 } from './mathTrigModels';
+import { MATH_SPACE_CHAPTERS, type MathSpaceKey } from './mathSpaceChapters';
+import {
+  boxArea, boxVolume, coneVolumePi, cylinderAreaPi, cylinderVolumePi, faceDiagonal, frustumBySimilarity,
+  hexagonArea, mathSpaceMetricsAt, obliqueHeight, pyramidApothem, pyramidVolume, spaceDiagonal, sphereVolumePi,
+} from './mathSpaceModels';
+import { boxMesh, visibleFaces } from './mathSolids';
 import { immersiveSceneFor } from './registry';
 
 const ALL = Object.values(MATH_CHAPTERS).map(s => ({
@@ -85,11 +91,66 @@ describe('Matemática: trigonometria', () => {
   });
 });
 
+describe('Matemática: geometria espacial', () => {
+  it('bloco 3 × 4 × 12: V = 144, A = 192, d = 5, D = 13 e 19² = 169 + 192', () => {
+    expect(boxVolume(3, 4, 12)).toBe(144);
+    expect(boxArea(3, 4, 12)).toBe(192);
+    expect(faceDiagonal(3, 4)).toBe(5);
+    expect(spaceDiagonal(3, 4, 12)).toBe(13);
+    expect(19 ** 2).toBe(spaceDiagonal(3, 4, 12) ** 2 + boxArea(3, 4, 12));
+    expect(Math.sqrt(41 + 94)).toBeCloseTo(11.62, 2);
+  });
+
+  it('prisma hexagonal de lado 4 e altura 15: base 24√3, V ≈ 623,5, área total ≈ 443,1; oblíquo 30° ≈ 540', () => {
+    expect(hexagonArea(4)).toBeCloseTo(24 * Math.sqrt(3), 9);
+    expect(hexagonArea(4) * 15).toBeCloseTo(623.5, 1);
+    expect(24 * 15 + 2 * hexagonArea(4)).toBeCloseTo(443.1, 1);
+    expect(obliqueHeight(15, 30)).toBeCloseTo(12.99, 2);
+    expect(hexagonArea(4) * obliqueHeight(15, 30)).toBeCloseTo(540, 0);
+  });
+
+  it('pirâmide de base 6 e altura 4: V = 48, apótema 5, tronco 42 a meia altura e 47,25 a 1 cm do topo', () => {
+    expect(pyramidVolume(36, 4)).toBe(48);
+    expect(pyramidApothem(4, 3)).toBe(5);
+    expect(4 * (6 * pyramidApothem(4, 3)) / 2).toBe(60);
+    expect(frustumBySimilarity(48, 1 / 2)).toBe(42);
+    expect(frustumBySimilarity(48, 1 / 4)).toBe(47.25);
+  });
+
+  it('corpos redondos: 300π, 170π, cone 100π e Arquimedes 432 : 288 : 144', () => {
+    expect(cylinderVolumePi(5, 12)).toBe(300);
+    expect(cylinderAreaPi(5, 12)).toBe(170);
+    expect(coneVolumePi(5, 12)).toBe(100);
+    expect(cylinderVolumePi(6, 12)).toBe(432);
+    expect(sphereVolumePi(6)).toBeCloseTo(288, 9);
+    expect(coneVolumePi(6, 12)).toBe(144);
+  });
+
+  it('cone de volume 300 cortado a 8 do vértice: ≈ 88,9 em cima, ≈ 211,1 no tronco; razão trocada dá ≈ 288,9', () => {
+    expect(300 * (2 / 3) ** 3).toBeCloseTo(88.89, 2);
+    expect(frustumBySimilarity(300, 2 / 3)).toBeCloseTo(211.11, 2);
+    expect(frustumBySimilarity(300, 1 / 3)).toBeCloseTo(288.89, 2);
+  });
+
+  it('aresta escondida: um cubo visto de qualquer lado mostra exatamente três faces quando a câmera está inclinada', () => {
+    const cube = boxMesh([0, 0, 0], [10, 10, 10]);
+    for (const rotation of [-1.2, -0.35, 0.4, 2.1]) {
+      const vis = visibleFaces({ cx: 0, cy: 0, scale: 1, rotation, tilt: -0.38, distance: 860 }, cube);
+      expect(vis.filter(Boolean)).toHaveLength(3);
+    }
+  });
+});
+
 describe('Matemática: movimento e tipografia', () => {
   it('os capítulos produzem métricas com movimento real entre t=0,4 s e t=2,0 s', () => {
     for (const key of Object.keys(MATH_TRIG_CHAPTERS) as MathTrigKey[]) {
       const a = mathTrigMetricsAt(key, 2, 'primary', 0.4, false);
       const b = mathTrigMetricsAt(key, 2, 'primary', 2.0, false);
+      expect(b.primaryCoord).not.toBeCloseTo(a.primaryCoord, 3);
+    }
+    for (const key of Object.keys(MATH_SPACE_CHAPTERS) as MathSpaceKey[]) {
+      const a = mathSpaceMetricsAt(key, 2, 'primary', 0.4, false);
+      const b = mathSpaceMetricsAt(key, 2, 'primary', 2.0, false);
       expect(b.primaryCoord).not.toBeCloseTo(a.primaryCoord, 3);
     }
   });
