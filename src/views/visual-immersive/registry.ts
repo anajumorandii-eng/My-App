@@ -225,6 +225,14 @@ const mathScenes = {
   'summary-matematica-posicoes-relativas-entre-uma-reta-e-uma-circunferencia': mathScene('retaCirc'),
   'summary-matematica-introducao-ao-estudo-analitico-das-conicas': mathScene('conicas'),
   'summary-matematica-representacao-geometrica-de-inequacoes': mathScene('inequacoes'),
+  'summary-matematica-introducao-a-geometria-plana': mathScene('introPlana'),
+  'summary-matematica-angulos-em-triangulos': mathScene('angTriangulos'),
+  'summary-matematica-angulos-em-poligonos': mathScene('angPoligonos'),
+  'summary-matematica-angulos-e-circunferencias': mathScene('angCircunferencia'),
+  'summary-matematica-a-geometria-metrica-plana': mathScene('metricaPlana'),
+  'summary-matematica-triangulo-retangulo': mathScene('relacoesMetricas'),
+  'summary-matematica-o-ponto-medio-e-o-baricentro-de-um-triangulo': mathScene('baricentro'),
+  'summary-matematica-a-geometria-da-proporcionalidade': mathScene('proporcionalidade'),
 };
 
 function anatomyScene(load: () => Promise<AnatomyChapter>) {

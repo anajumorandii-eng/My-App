@@ -18,6 +18,12 @@ import {
   __test as analytic, angleBetween, completeSquares, conicKind, distance, ellipseFocus, footOf, hyperbolaFocus,
   lineCircleXs, lineValue, mathAnalyticMetricsAt, meet, pointLineDistance, slope, tangentDelta, triangleAreaPts,
 } from './mathAnalyticModels';
+import { MATH_PLANE_CHAPTERS, type MathPlaneKey } from './mathPlaneChapters';
+import {
+  angleAt, apexFromAngles, apexFromSides, arcLength, centroid, complementSolve, diagonals, dist, fromProjections,
+  heightByShadow, mathPlaneMetricsAt, midpoint, onR, polygonAngleSum, quadAngles, regularInterior, secantVertex,
+  sectorArea, sidesFromExterior, triangleExists, CIRCLE,
+} from './mathPlaneModels';
 import { immersiveSceneFor } from './registry';
 
 const ALL = Object.values(MATH_CHAPTERS).map(s => ({
@@ -224,6 +230,86 @@ describe('Matemática: geometria analítica', () => {
   });
 });
 
+describe('Matemática: geometria plana (ângulos, medidas e proporção)', () => {
+  it('complementares x + (3x − 10) = 90 dão 25° e 65°; alterno e colateral de 65° são 65° e 115°', () => {
+    expect(complementSolve()).toEqual([25, 65]);
+    const L: [number, number] = [0, 0], d = onR(1, 65), U: [number, number] = [d[0] * 3 / d[1], 3];
+    expect(angleAt(L, [5, 0], U)).toBeCloseTo(65, 9);
+    expect(angleAt(U, [U[0] - 5, 3], L)).toBeCloseTo(65, 9);
+    expect(angleAt(U, [U[0] + 5, 3], L)).toBeCloseTo(115, 9);
+  });
+
+  it('triângulo 50°, 70°: ápice faz 60°, externo 120°; varetas 3 e 4 fecham com 6 e não com 8', () => {
+    const C = apexFromAngles(6, 50, 70);
+    expect(angleAt(C, [0, 0], [6, 0])).toBeCloseTo(60, 9);
+    expect(180 - angleAt(C, [0, 0], [6, 0])).toBeCloseTo(50 + 70, 9);
+    expect(triangleExists(3, 4, 6)).toBe(true);
+    expect(triangleExists(3, 4, 8)).toBe(false);
+    expect(triangleExists(3, 4, 7)).toBe(false);
+    const apex = apexFromSides(3, 4, 6)!;
+    expect(dist([0, 0], apex)).toBeCloseTo(3, 9);
+    expect(dist([6, 0], apex)).toBeCloseTo(4, 9);
+    expect(apexFromSides(3, 4, 8)).toBeNull();
+  });
+
+  it('octógono: 1.080°, 135° e 20 diagonais; externo 24° dá 15 lados e 90 diagonais, 72° dá 5 e 5', () => {
+    expect(polygonAngleSum(8)).toBe(1080);
+    expect(regularInterior(8)).toBe(135);
+    expect(diagonals(8)).toBe(20);
+    expect(sidesFromExterior(24)).toBe(15);
+    expect(diagonals(15)).toBe(90);
+    expect(sidesFromExterior(72)).toBe(5);
+    expect(diagonals(5)).toBe(5);
+  });
+
+  it('circunferência: cordas dão 80°, secantes 40°; o quadrilátero inscrito tem 75°, 95°, 105° e 85°', () => {
+    const { R, chords } = CIRCLE;
+    const inscribed = angleAt(onR(R, 90), onR(R, 230), onR(R, 310));
+    expect(inscribed).toBeCloseTo(40, 9);
+    expect(angleAt(onR(R, 70), onR(R, 180), onR(R, 0))).toBeCloseTo(90, 9);
+    const P1 = onR(R, chords.P1), P2 = onR(R, chords.P2), Q1 = onR(R, chords.Q1), Q2 = onR(R, chords.Q2);
+    const den = (Q1[0] - P1[0]) * (Q2[1] - P2[1]) - (Q1[1] - P1[1]) * (Q2[0] - P2[0]);
+    const k = ((P2[0] - P1[0]) * (Q2[1] - P2[1]) - (P2[1] - P1[1]) * (Q2[0] - P2[0])) / den;
+    const X: [number, number] = [P1[0] + (Q1[0] - P1[0]) * k, P1[1] + (Q1[1] - P1[1]) * k];
+    expect(angleAt(X, P1, P2)).toBeCloseTo(80, 9);
+    const E = secantVertex();
+    expect(angleAt(E, onR(R, 120), onR(R, -120))).toBeCloseTo(40, 9);
+    const q = quadAngles();
+    expect([q.A, q.B, q.C, q.D].map(v => Math.round(v * 1e9) / 1e9)).toEqual([75, 95, 105, 85]);
+    const out = quadAngles(1.35);
+    expect(out.A + out.C).not.toBeCloseTo(180, 1);
+  });
+
+  it('métrica: arco de 60° com raio 6 é 2π e o setor 6π; fatia de 45° com raio 20 é 50π e oito bordas 40π', () => {
+    expect(arcLength(6, Math.PI / 3)).toBeCloseTo(2 * Math.PI, 12);
+    expect(sectorArea(6, Math.PI / 3)).toBeCloseTo(6 * Math.PI, 12);
+    expect(sectorArea(20, Math.PI / 4)).toBeCloseTo(50 * Math.PI, 12);
+    expect(8 * arcLength(20, Math.PI / 4)).toBeCloseTo(2 * Math.PI * 20, 12);
+  });
+
+  it('projeções 9 e 16: h = 12, a = 25, catetos 20 e 15; o desenho tem V(9, 12)', () => {
+    expect(fromProjections(9, 16)).toEqual({ a: 25, h: 12, b: 20, c: 15 });
+    expect(dist([0, 0], [9, 12])).toBe(15);
+    expect(dist([25, 0], [9, 12])).toBe(20);
+    expect(angleAt([9, 12], [0, 0], [25, 0])).toBeCloseTo(90, 9);
+    expect(Math.atan(15 / 20) * 180 / Math.PI).toBeCloseTo(36.87, 2);
+  });
+
+  it('baricentro de (0, 0), (6, 0), (3, 9) é (3, 3) e divide a mediana de C em 6 e 3', () => {
+    const G = centroid([0, 0], [6, 0], [3, 9]);
+    expect(G).toEqual([3, 3]);
+    const M = midpoint([0, 0], [6, 0]);
+    expect(M).toEqual([3, 0]);
+    expect(dist([3, 9], G)).toBe(6);
+    expect(dist(G, M)).toBe(3);
+  });
+
+  it('sombra: 12 · 2 / 1,5 = 16 m; terreno 180 m² na razão 3:5 vai a 500 m²', () => {
+    expect(heightByShadow(12, 2, 1.5)).toBe(16);
+    expect(180 * (5 / 3) ** 2).toBeCloseTo(500, 9);
+  });
+});
+
 describe('Matemática: movimento e tipografia', () => {
   it('os capítulos produzem métricas com movimento real entre t=0,4 s e t=2,0 s', () => {
     for (const key of Object.keys(MATH_TRIG_CHAPTERS) as MathTrigKey[]) {
@@ -239,6 +325,11 @@ describe('Matemática: movimento e tipografia', () => {
     for (const key of Object.keys(MATH_ANALYTIC_CHAPTERS) as MathAnalyticKey[]) {
       const a = mathAnalyticMetricsAt(key, 2, 'primary', 0.4, false);
       const b = mathAnalyticMetricsAt(key, 2, 'primary', 2.0, false);
+      expect(b.primaryCoord).not.toBeCloseTo(a.primaryCoord, 3);
+    }
+    for (const key of Object.keys(MATH_PLANE_CHAPTERS) as MathPlaneKey[]) {
+      const a = mathPlaneMetricsAt(key, 2, 'primary', 0.4, false);
+      const b = mathPlaneMetricsAt(key, 2, 'primary', 2.0, false);
       expect(b.primaryCoord).not.toBeCloseTo(a.primaryCoord, 3);
     }
   });
@@ -261,6 +352,14 @@ describe('Matemática: movimento e tipografia', () => {
 });
 
 describe('Matemática: registro e interação', () => {
+  // Chave repetida entre famílias some calada no espalhamento de MATH_CHAPTERS: "trianguloRetangulo"
+  // da geometria plana sobrescreveu a da trigonometria, e o capítulo de trigonometria ficou sem texto.
+  it('nenhuma chave se repete entre as famílias de capítulos', () => {
+    const families = [MATH_TRIG_CHAPTERS, MATH_SPACE_CHAPTERS, MATH_ANALYTIC_CHAPTERS, MATH_PLANE_CHAPTERS];
+    const total = families.reduce((n, f) => n + Object.keys(f).length, 0);
+    expect(Object.keys(MATH_CHAPTERS)).toHaveLength(total);
+  });
+
   it('registra todos os capítulos em immersiveSceneFor, sem repetir id', () => {
     expect(new Set(ALL.map(c => c.id)).size).toBe(ALL.length);
     for (const item of ALL) expect(immersiveSceneFor(item.id)).not.toBeNull();
