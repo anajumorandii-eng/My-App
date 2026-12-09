@@ -217,6 +217,14 @@ const mathScenes = {
   'summary-matematica-piramides': mathScene('piramides'),
   'summary-matematica-solidos-de-revolucao': mathScene('revolucao'),
   'summary-matematica-razoes-entre-volumes-de-solidos': mathScene('razoesVolumes'),
+  'summary-matematica-introducao-a-geometria-analitica': mathScene('introAnalitica'),
+  'summary-matematica-lugar-geometrico-e-equacao-da-circunferencia': mathScene('circunferencia'),
+  'summary-matematica-estudo-analitico-da-reta': mathScene('reta'),
+  'summary-matematica-posicoes-relativas-entre-duas-retas': mathScene('duasRetas'),
+  'summary-matematica-distancia-entre-um-ponto-e-uma-reta': mathScene('distanciaPR'),
+  'summary-matematica-posicoes-relativas-entre-uma-reta-e-uma-circunferencia': mathScene('retaCirc'),
+  'summary-matematica-introducao-ao-estudo-analitico-das-conicas': mathScene('conicas'),
+  'summary-matematica-representacao-geometrica-de-inequacoes': mathScene('inequacoes'),
 };
 
 function anatomyScene(load: () => Promise<AnatomyChapter>) {

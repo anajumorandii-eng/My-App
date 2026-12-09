@@ -4,6 +4,8 @@ import { MATH_TRIG_CHAPTERS, type MathTrigKey } from './mathTrigChapters';
 import { makeMathTrigPainter } from './mathTrigModels';
 import { MATH_SPACE_CHAPTERS, type MathSpaceKey } from './mathSpaceChapters';
 import { makeMathSpacePainter } from './mathSpaceModels';
+import { MATH_ANALYTIC_CHAPTERS, type MathAnalyticKey } from './mathAnalyticChapters';
+import { makeMathAnalyticPainter } from './mathAnalyticModels';
 import type { DynamicsScenarioSlot } from './dynamicsModels';
 import {
   ImmersiveShell, useImmersiveCanvas, useImmersiveState,
@@ -11,11 +13,12 @@ import {
 } from './immersiveStage';
 import { measureVolumetricStage, type StageRect } from './physics3d';
 
-export type MathKey = MathTrigKey | MathSpaceKey;
+export type MathKey = MathTrigKey | MathSpaceKey | MathAnalyticKey;
 
 export const MATH_CHAPTERS: Record<MathKey, ChemistryQ14Spec> = {
   ...MATH_TRIG_CHAPTERS,
   ...MATH_SPACE_CHAPTERS,
+  ...MATH_ANALYTIC_CHAPTERS,
 };
 
 type Painter = (frame: ImmersiveFrame, kind: never, phase: number, scenario: DynamicsScenarioSlot, stage: StageRect, hotspot: HTMLButtonElement | null) => void;
@@ -36,6 +39,7 @@ const SOLID_CAMERA = { rotation: -0.35, tilt: -0.38, tiltLimit: 0.7 };
 const FAMILIES: { chapters: Record<string, ChemistryQ14Spec>; make: () => Painter; camera: typeof FLAT_CAMERA }[] = [
   { chapters: MATH_TRIG_CHAPTERS, make: makeMathTrigPainter as () => Painter, camera: FLAT_CAMERA },
   { chapters: MATH_SPACE_CHAPTERS, make: makeMathSpacePainter as () => Painter, camera: SOLID_CAMERA },
+  { chapters: MATH_ANALYTIC_CHAPTERS, make: makeMathAnalyticPainter as () => Painter, camera: FLAT_CAMERA },
 ];
 
 const familyOf = (key: MathKey) => FAMILIES.findIndex(f => key in f.chapters);
