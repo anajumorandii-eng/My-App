@@ -2,6 +2,8 @@ import React, { useEffect, useRef, useState } from 'react';
 import type { ChemistryQ14Spec } from './chemistryStructureChapters';
 import { MATH_TRIG_CHAPTERS, type MathTrigKey } from './mathTrigChapters';
 import { makeMathTrigPainter } from './mathTrigModels';
+import { MATH_SPACE_CHAPTERS, type MathSpaceKey } from './mathSpaceChapters';
+import { makeMathSpacePainter } from './mathSpaceModels';
 import type { DynamicsScenarioSlot } from './dynamicsModels';
 import {
   ImmersiveShell, useImmersiveCanvas, useImmersiveState,
@@ -9,10 +11,11 @@ import {
 } from './immersiveStage';
 import { measureVolumetricStage, type StageRect } from './physics3d';
 
-export type MathKey = MathTrigKey;
+export type MathKey = MathTrigKey | MathSpaceKey;
 
 export const MATH_CHAPTERS: Record<MathKey, ChemistryQ14Spec> = {
   ...MATH_TRIG_CHAPTERS,
+  ...MATH_SPACE_CHAPTERS,
 };
 
 type Painter = (frame: ImmersiveFrame, kind: never, phase: number, scenario: DynamicsScenarioSlot, stage: StageRect, hotspot: HTMLButtonElement | null) => void;
@@ -22,8 +25,17 @@ type Painter = (frame: ImmersiveFrame, kind: never, phase: number, scenario: Dyn
  * cena dela aparece. A família de um capítulo é decidida pelo registro de
  * especificações em que a chave está, e não por prefixo de nome.
  */
-const FAMILIES: { chapters: Record<string, ChemistryQ14Spec>; make: () => Painter }[] = [
-  { chapters: MATH_TRIG_CHAPTERS, make: makeMathTrigPainter as () => Painter },
+/**
+ * Gráfico e figura plana são lidos de frente (inclinação −0,2); sólido
+ * precisa mostrar o topo, senão o cubo vira um quadrado com uma faixa e a
+ * aresta escondida não se distingue da visível.
+ */
+const FLAT_CAMERA = { rotation: -0.3, tilt: -0.2, tiltLimit: 0.65 };
+const SOLID_CAMERA = { rotation: -0.35, tilt: -0.38, tiltLimit: 0.7 };
+
+const FAMILIES: { chapters: Record<string, ChemistryQ14Spec>; make: () => Painter; camera: typeof FLAT_CAMERA }[] = [
+  { chapters: MATH_TRIG_CHAPTERS, make: makeMathTrigPainter as () => Painter, camera: FLAT_CAMERA },
+  { chapters: MATH_SPACE_CHAPTERS, make: makeMathSpacePainter as () => Painter, camera: SOLID_CAMERA },
 ];
 
 const familyOf = (key: MathKey) => FAMILIES.findIndex(f => key in f.chapters);
@@ -62,7 +74,7 @@ export default function MathImmersion({
   const refs = useImmersiveCanvas({
     state,
     variant: `${kind}:${fase}:${scenario}`,
-    camera: { rotation: -0.3, tilt: -0.2, tiltLimit: 0.65 },
+    camera: FAMILIES[familyOf(kind)].camera,
     draw: frame => {
       const stage = measureVolumetricStage(refs.shell.current, frame);
       const current = live.current;
