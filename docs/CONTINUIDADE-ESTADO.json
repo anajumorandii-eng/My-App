@@ -2,14 +2,10 @@
   "schema_version": 1,
   "repository": "anajumorandii-eng/My-App",
   "branch": "main",
-  "source_commit": "e09aa78ade0436aafb6ae8ad1964235783ce988f",
-  "generated_at_utc": "2026-12-09T02:22:13Z",
+  "source_commit": "02d3e0a161c794aa7ca0dd54db6f7081560be623",
+  "generated_at_utc": "2026-12-09T02:48:16Z",
   "changed_files": [
-    "public/visual-assets/heart-anatomy/ATTRIBUTION.md",
-    "public/visual-assets/heart-anatomy/heart-3d.glb",
-    "scripts/montar-coracao-3d.py",
-    "src/views/visual-immersive/bloodFluid.ts",
-    "src/views/visual-immersive/heartModel3d.ts"
+    "src/views/visual-immersive/bloodFluid.ts"
   ],
   "next_session": {
     "mode": "delta-only",

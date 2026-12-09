@@ -10,6 +10,7 @@ import type { OrganicFullKey } from './ChemistryOrganicImmersion';
 import type { DynamicsChapterKey } from './dynamicsChapters';
 import type { DynamicsExtKey } from './dynamicsExtChapters';
 import type { FluidsKey } from './fluidsChapters';
+import type { MechanicsF2Key } from './PhysicsMechanicsF2Immersion';
 
 export interface ImmersiveSceneProps { onPractice?: () => void }
 
@@ -45,6 +46,13 @@ function fluidsScene(kind: FluidsKey) {
   return lazy(async () => {
     const { default: PhysicsFluidsImmersion } = await import('./PhysicsFluidsImmersion');
     return { default: function ChapterFluidsScene() { return createElement(PhysicsFluidsImmersion, { kind }); } };
+  });
+}
+
+function mechanicsF2Scene(kind: MechanicsF2Key) {
+  return lazy(async () => {
+    const { default: PhysicsMechanicsF2Immersion } = await import('./PhysicsMechanicsF2Immersion');
+    return { default: function ChapterMechanicsF2Scene() { return createElement(PhysicsMechanicsF2Immersion, { kind }); } };
   });
 }
 
@@ -228,6 +236,18 @@ export const IMMERSIVE_SCENES: Record<string, LazyExoticComponent<ComponentType<
   'summary-fisica-balistica': dynamicsExtScene('balistica'),
   'summary-fisica-movimento-harmonico-simples-mhs': dynamicsExtScene('mhs'),
   'summary-fisica-hidrostatica-densidade-e-pressao': fluidsScene('hidrostatica'),
+  // Bloco F2 de Física completo (Impulso, Conservação de Q, Colisões, Trabalho, Energia, Potência, Usinas, Massa-Energia e Estática 3D).
+  'summary-fisica-impulso-e-quantidade-de-movimento': mechanicsF2Scene('impulso'),
+  'summary-fisica-sistemas-isolados-e-a-conservacao-da-quantidade-de-movimento': mechanicsF2Scene('conservacaoQ'),
+  'summary-fisica-colisoes': mechanicsF2Scene('colisoes'),
+  'summary-fisica-trabalho-e-energia-trabalho-de-uma-forca': mechanicsF2Scene('trabalhoForca'),
+  'summary-fisica-trabalho-e-energia-teorema-da-energia-cinetica': mechanicsF2Scene('teoremaEc'),
+  'summary-fisica-trabalho-e-energia-o-teorema-da-energia-potencial': mechanicsF2Scene('teoremaEp'),
+  'summary-fisica-sistemas-conservativos-e-sistemas-nao-conservativos': mechanicsF2Scene('conservativos'),
+  'summary-fisica-potencia-maquina-e-rendimento': mechanicsF2Scene('potenciaRendimento'),
+  'summary-fisica-a-fisica-por-tras-da-obtencao-de-energia-eletrica-das-quedas-d-agua-aos-reatores-nucleares': mechanicsF2Scene('usinasEnergia'),
+  'summary-fisica-equivalencia-massa-energia': mechanicsF2Scene('massaEnergia'),
+  'summary-fisica-estatica': mechanicsF2Scene('estatica'),
   // A geometria molecular segue a referência da PCR em Canvas 2D, com
   // repulsão entre nuvens, pares livres e comparação de polaridade.
   'summary-quimica-geometria-molecular': lazy(() => import('./MoleculeImmersion')),
