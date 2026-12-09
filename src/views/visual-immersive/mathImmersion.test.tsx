@@ -20,7 +20,7 @@ import {
 } from './mathAnalyticModels';
 import { MATH_PLANE_CHAPTERS, type MathPlaneKey } from './mathPlaneChapters';
 import {
-  angleAt, apexFromAngles, apexFromSides, arcLength, centroid, complementSolve, diagonals, dist, fromProjections,
+  angleAt, apexFromAngles, apexFromSides, arcLength, centroid, complementSolve, diagonals, dist, exteriorTurn, fromProjections,
   heightByShadow, mathPlaneMetricsAt, midpoint, onR, polygonAngleSum, quadAngles, regularInterior, secantVertex,
   sectorArea, sidesFromExterior, triangleExists, CIRCLE,
 } from './mathPlaneModels';
@@ -250,6 +250,12 @@ describe('Matemática: geometria plana (ângulos, medidas e proporção)', () =>
     expect(dist([0, 0], apex)).toBeCloseTo(3, 9);
     expect(dist([6, 0], apex)).toBeCloseTo(4, 9);
     expect(apexFromSides(3, 4, 8)).toBeNull();
+  });
+
+  it('as oito cunhas externas do octógono medem 45° cada, inclusive onde a direção passa de 180° a −135°', () => {
+    const V = Array.from({ length: 8 }, (_, i) => onR(4, -90 - 22.5 + 45 * i));
+    const turns = V.map((v, i) => exteriorTurn(V[(i + 7) % 8], v, V[(i + 1) % 8]));
+    for (const t of turns) expect(t).toBeCloseTo(45, 9);
   });
 
   it('octógono: 1.080°, 135° e 20 diagonais; externo 24° dá 15 lados e 90 diagonais, 72° dá 5 e 5', () => {

@@ -37,6 +37,15 @@ export const polygonAngleSum = (n: number) => (n - 2) * 180;
 export const regularInterior = (n: number) => polygonAngleSum(n) / n;
 export const sidesFromExterior = (ext: number) => 360 / ext;
 export const diagonals = (n: number) => (n * (n - 3)) / 2;
+/**
+ * Ângulo externo no vértice v, com sinal: o menor giro da direção de chegada
+ * para a de saída. Sem normalizar, no vértice do octógono com chegada a 180° e
+ * saída a −135° a cunha abria 315° no sentido horário e cobria as outras sete.
+ */
+export function exteriorTurn(prev: P2, v: P2, next: P2) {
+  const din = Math.atan2(v[1] - prev[1], v[0] - prev[0]) / DEG, dout = Math.atan2(next[1] - v[1], next[0] - v[0]) / DEG;
+  return ((dout - din + 540) % 360) - 180;
+}
 /** Desigualdade triangular: cada lado menor que a soma dos outros dois. */
 export const triangleExists = (a: number, b: number, c: number) => a < b + c && b < a + c && c < a + b;
 /** Ápice do triângulo de base [0, c] com lados a (da origem) e b (do outro extremo). */
@@ -431,8 +440,9 @@ function paintAngPoligonos(s: Scene): Vec3 {
     const cols = [p.sen, p.cos, p.plate2, p.accent];
     for (let i = 0; i < n; i++) {
       const v = V[i], din = dirDeg(V[(i + n - 1) % n], v), dout = dirDeg(v, V[(i + 1) % n]);
+      const turn = exteriorTurn(V[(i + n - 1) % n], v, V[(i + 1) % n]);
       dash(s, pl, v, onR(1.3, din, v), p.guide, 2);
-      wedge(s, pl, lerp2(v, [0, 0], k), 1.2, din, dout, cols[i % 4], 4 + 8 * Math.sin(k * Math.PI), 0.55);
+      wedge(s, pl, lerp2(v, [0, 0], k), 1.2, din, din + turn, cols[i % 4], 4 + 8 * Math.sin(k * Math.PI), 0.55);
     }
     lab(s, pl, k > 0.98 ? '8 × 45° = 360°' : 'externo: 45°', [0, -2.6], p.ok, 0, 0, 13);
     s.reserve([P(pl, [-4.4, -4.4]), P(pl, [4.4, 4.4])]);
