@@ -11,7 +11,7 @@ import {
 import {
   hexRgba, measureVolumetricStage, paintGroundShadow, project3D, pushOrientedBox,
   pushShadedFace, pushVectorArrow3D, vAdd, vMix, vScale, writeCanvasLabel,
-  type Camera3D, type RenderItem3D, type StageRect, type Vec3,
+  type Camera3D, type RenderItem3D, type StageRect, type Vec3, fitStageCamera,
 } from './physics3d';
 
 /**
@@ -224,33 +224,13 @@ export function makeInclinedPlanePainter() {
     const tilt = frame.tilt;
 
     // Autoajuste exato dentro do palco medido para nunca cortar em 390 px nem 834 px.
-    const probeCam: Camera3D = { cx: 0, cy: 0, scale: 1, rotation: rot, tilt, distance: 860 };
     const probePts: Vec3[] = [
       [topLeftX - 18, BASE_Y - 12, -halfDepth],
       [topLeftX - 18, topLeftY + 56, halfDepth],
       [TOE_X + 26, BASE_Y - 52, -halfDepth],
       [TOE_X + 26, BASE_Y + 34, halfDepth],
     ];
-    const projectedProbe = probePts.map(p => project3D(p, probeCam));
-    const minPx = Math.min(...projectedProbe.map(p => p.x));
-    const maxPx = Math.max(...projectedProbe.map(p => p.x));
-    const minPy = Math.min(...projectedProbe.map(p => p.y));
-    const maxPy = Math.max(...projectedProbe.map(p => p.y));
-    const spanX = Math.max(120, maxPx - minPx);
-    const spanY = Math.max(110, maxPy - minPy);
-    const stageW = stage.right - stage.left;
-    const stageH = stage.bottom - stage.top;
-    const fitScale = Math.min((stageW * 0.9) / spanX, (stageH * 0.9) / spanY) * (0.94 + (zoom - 1) * 0.55);
-    const centerProbeX = (minPx + maxPx) / 2;
-    const centerProbeY = (minPy + maxPy) / 2;
-    const camera: Camera3D = {
-      cx: (stage.left + stage.right) / 2 - centerProbeX * fitScale,
-      cy: (stage.top + stage.bottom) / 2 - centerProbeY * fitScale,
-      scale: fitScale,
-      rotation: rot,
-      tilt,
-      distance: 860,
-    };
+    const camera = fitStageCamera(stage, probePts, rot, tilt, zoom, { distance: 860, zoomGain: 0.55 });
 
     const canvasObstacles: OverlayBox[] = [];
     const registerObstacle = (pts: readonly Vec3[], pad = 6) => {
