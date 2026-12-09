@@ -2,19 +2,16 @@
   "schema_version": 1,
   "repository": "anajumorandii-eng/My-App",
   "branch": "main",
-  "source_commit": "3298981907539a4b85fe00faf17358478aa04c49",
-  "generated_at_utc": "2026-12-09T03:44:51Z",
+  "source_commit": "7be297cbaee44d1485377be7deab904c9ef58347",
+  "generated_at_utc": "2026-12-09T03:48:10Z",
   "changed_files": [
-    "src/views/Visual.test.tsx",
-    "src/views/visual-immersive/PhysicsThermoQuantumImmersion.tsx",
-    "src/views/visual-immersive/physicsThermoChapters.ts",
-    "src/views/visual-immersive/physicsThermoModels.ts",
-    "src/views/visual-immersive/physicsWavesQuantumChapters.ts",
-    "src/views/visual-immersive/physicsWavesQuantumModels.ts",
-    "src/views/visual-immersive/registry.ts",
-    "src/views/visual-immersive/thermoQuantumImmersion.test.tsx",
-    "tests/e2e/visual-recovery.spec.ts",
-    "tests/e2e/visual-refinement-continuation.spec.ts"
+    "src/views/visual-immersive/InclinedPlaneImmersion.tsx",
+    "src/views/visual-immersive/dynamicsExtModels.ts",
+    "src/views/visual-immersive/dynamicsModels.ts",
+    "src/views/visual-immersive/fluidsModels.ts",
+    "src/views/visual-immersive/mechanicsEnergyModels.ts",
+    "src/views/visual-immersive/mechanicsMomentumModels.ts",
+    "src/views/visual-immersive/physics3d.ts"
   ],
   "next_session": {
     "mode": "delta-only",
