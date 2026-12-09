@@ -1,6 +1,6 @@
 import { expect, test } from '@playwright/test';
 
-for (const id of ['summary-gramatica-concordancia', 'fis-termologia-calor', 'summary-historia-introducao-a-historia-e-primeiras-civilizacoes']) {
+for (const id of ['summary-gramatica-concordancia', 'summary-fisica-refracao-fundamentos-leis-e-aplicacoes', 'summary-historia-introducao-a-historia-e-primeiras-civilizacoes']) {
   test(`${id}: cena e leitura completas, sem janelas de rolagem concorrentes`, async ({ page }, info) => {
     test.setTimeout(120_000);
     await page.emulateMedia({ reducedMotion: 'reduce' });
