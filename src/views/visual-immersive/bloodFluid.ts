@@ -129,7 +129,11 @@ void main() {
 
   vec4 worldPosition = modelMatrix * vec4(pos, 1.0);
   vWorldPos = worldPosition.xyz;
-  vNormalWorld = normalize(mat3(modelMatrix) * nrm);
+  // As câmaras têm escala não uniforme: com mat3(modelMatrix) a normal saía
+  // torta (até ~47° nos ventrículos) e luz, borda e reflexo erravam o lugar.
+  // A normalMatrix corrige a escala; a rotação inversa da vista leva o
+  // resultado de volta ao espaço do mundo, onde a iluminação é calculada.
+  vNormalWorld = normalize((vec4(normalMatrix * nrm, 0.0) * viewMatrix).xyz);
   vFlowCoord = flowCoord;
   vThickness = radialMod;
   gl_Position = projectionMatrix * viewMatrix * worldPosition;
