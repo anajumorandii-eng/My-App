@@ -536,10 +536,14 @@ function paintDistancia(s: Scene): Vec3 {
   } else {
     const d = pointLineDistance(Pt, r);
     if (d > 0.01) {
-      const rr = d * (0.96 + 0.04 * Math.sin(t * 2));
-      pushCurve(items, ctx, camera, circlePts(pl, Pt, rr, 5), p.plate2, { width: 2.6 });
+      // O raio é exatamente d: um raio pulsando deixava o círculo descolado da reta em quase todo
+      // instante (e para sempre no movimento reduzido), contra o "toque único" escrito ao lado.
+      // O movimento fica num ponto que percorre o círculo e passa pelo pé.
+      pushCurve(items, ctx, camera, circlePts(pl, Pt, d, 5), p.plate2, { width: 2.6 });
       pushBar(items, ctx, camera, P(pl, Pt, 6), P(pl, F, 6), p.ok, 2.4);
       pushDot(items, ctx, camera, P(pl, F, 7), p.ok, 3.4, true);
+      const run = Math.atan2(F[1] - Pt[1], F[0] - Pt[0]) + t * 0.9;
+      pushDot(items, ctx, camera, P(pl, [Pt[0] + d * Math.cos(run), Pt[1] + d * Math.sin(run)], 7), p.plate2, 2.6, true);
       lab(s, pl, 'r = 1,2', Pt, p.plate2, 30, 16, 12);
       lab(s, pl, 'toque único', F, p.ok, -34, -10, 11);
     } else {
