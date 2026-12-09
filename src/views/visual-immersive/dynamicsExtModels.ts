@@ -10,7 +10,7 @@ import {
   hexRgba, paintFloorGrid, paintGroundShadow, project3D, pushDisc3D, pushHelicalSpring3D,
   pushOrientedBox, pushPolyline3D, pushRope3D, pushShadedFace, pushSphere3D, pushVectorArrow3D,
   vAdd, vScale, writeCanvasLabel,
-  type Camera3D, type RenderItem3D, type StageRect, type Vec3,
+  type Camera3D, type RenderItem3D, type StageRect, type Vec3, fitStageCamera,
 } from './physics3d';
 
 /**
@@ -226,25 +226,7 @@ export function dynamicsExtMetricsAt(
 }
 
 function fitCamera(stage: StageRect, probePts: readonly Vec3[], rot: number, tilt: number, zoom: number): Camera3D {
-  const probeCam: Camera3D = { cx: 0, cy: 0, scale: 1, rotation: rot, tilt, distance: 880 };
-  const projected = probePts.map(p => project3D(p, probeCam));
-  const minPx = Math.min(...projected.map(p => p.x));
-  const maxPx = Math.max(...projected.map(p => p.x));
-  const minPy = Math.min(...projected.map(p => p.y));
-  const maxPy = Math.max(...projected.map(p => p.y));
-  const spanX = Math.max(120, maxPx - minPx);
-  const spanY = Math.max(110, maxPy - minPy);
-  const stageW = stage.right - stage.left;
-  const stageH = stage.bottom - stage.top;
-  const fitScale = Math.min((stageW * 0.9) / spanX, (stageH * 0.9) / spanY) * (0.94 + (zoom - 1) * 0.5);
-  return {
-    cx: (stage.left + stage.right) / 2 - ((minPx + maxPx) / 2) * fitScale,
-    cy: (stage.top + stage.bottom) / 2 - ((minPy + maxPy) / 2) * fitScale,
-    scale: fitScale,
-    rotation: rot,
-    tilt,
-    distance: 880,
-  };
+  return fitStageCamera(stage, probePts, rot, tilt, zoom, { distance: 880, zoomGain: 0.5 });
 }
 
 function pushStamp(
@@ -346,6 +328,9 @@ export function makeDynamicsExtPainter() {
       }, { zBias: 4 });
       pushDisc3D(items, ctx, camera, [0, pulleyY, -4], UZ, pulleyR, cor.brass, { zBias: -2 });
       pushDisc3D(items, ctx, camera, [0, pulleyY, -5], UZ, pulleyR * 0.45, cor.metalDark, { zBias: -4 });
+      // Suporte e polia como obstáculo: sem isso a etiqueta "Polia e fio ideal"
+      // pousava exatamente em cima da polia que nomeia.
+      registerBox([[-55, pulleyY + 30, 0], [55, pulleyY - pulleyR, 0]], camera, 4);
       // Raio giratório na polia mostrando rotação real conforme o fio desce!
       const pRot = -disp / pulleyR;
       const spA = project3D([Math.cos(pRot) * pulleyR * 0.85, pulleyY + Math.sin(pRot) * pulleyR * 0.85, -5.5], camera);

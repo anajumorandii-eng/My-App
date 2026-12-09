@@ -17,6 +17,12 @@ export interface StageRect {
   right: number;
   top: number;
   bottom: number;
+  /**
+   * Segundo palco possível no desktop: mais largo e mais baixo, abaixo do
+   * título e à direita da leitura numérica. `fitStageCamera` escolhe entre os
+   * dois conforme o formato do aparato.
+   */
+  alternate?: StageRect;
 }
 
 export interface Projected3D {
@@ -86,11 +92,78 @@ export function measureVolumetricStage(
   const minimumStage = mobile ? 220 : 310;
   const required = Math.ceil(Math.max(mobile ? 820 : 820, top + minimumStage + 12 + bottomHeight));
   if (shell.style.minHeight !== `${required}px`) shell.style.minHeight = `${required}px`;
+  if (mobile) {
+    return {
+      left,
+      right: Math.max(left + 120, right),
+      top,
+      bottom: Math.min(required - bottomHeight - 10, top + 260),
+    };
+  }
+  // O rodapé começa com uns 120 px de degradê transparente antes do texto; o
+  // palco avança 30 px nele. Antes parava 10 px acima e o aparato ficava num
+  // retângulo de ~346 × 312 numa cena de 728 × 881.
+  const bottom = Math.min(required - bottomHeight + 30, top + 420);
+  const main: StageRect = { left, right: Math.max(left + 120, right), top, bottom };
+  // A faixa abaixo do título, à direita da leitura numérica, ficava vazia. Ela
+  // vira um segundo palco, largo e baixo, para aparato deitado (pista,
+  // trajetória, mola).
+  const altTop = Math.max(top, (intro?.bottom ?? origin.top + 200) - origin.top + 10);
+  const altLeft = Math.max(24, (reading?.right ?? origin.left + 200) - origin.left + 18);
+  if (bottom - altTop >= 160 && main.right - altLeft > main.right - main.left + 40) {
+    main.alternate = { left: altLeft, right: main.right, top: altTop, bottom };
+  }
+  return main;
+}
+
+const stageChoice = new Map<string, 'main' | 'alternate'>();
+
+/**
+ * Enquadra os pontos de sonda no melhor dos dois palcos e estreita `stage` para
+ * o escolhido, de modo que as legendas presas a `stage` fiquem no mesmo espaço
+ * que o aparato. A troca de palco exige 8% de ganho: o balanço ocioso da câmera
+ * muda as projeções a cada quadro, e sem essa folga a cena pulava de um
+ * retângulo para o outro quando os dois davam escala parecida.
+ */
+export function fitStageCamera(
+  stage: StageRect,
+  probePts: readonly Vec3[],
+  rot: number,
+  tilt: number,
+  zoom: number,
+  options: { distance: number; zoomGain: number; padding?: number },
+): Camera3D {
+  const probeCam: Camera3D = { cx: 0, cy: 0, scale: 1, rotation: rot, tilt, distance: options.distance };
+  const projected = probePts.map(p => project3D(p, probeCam));
+  const minPx = Math.min(...projected.map(p => p.x));
+  const maxPx = Math.max(...projected.map(p => p.x));
+  const minPy = Math.min(...projected.map(p => p.y));
+  const maxPy = Math.max(...projected.map(p => p.y));
+  const spanX = Math.max(120, maxPx - minPx);
+  const spanY = Math.max(110, maxPy - minPy);
+  const pad = options.padding ?? 0.9;
+  const scaleIn = (r: StageRect) => Math.min(((r.right - r.left) * pad) / spanX, ((r.bottom - r.top) * pad) / spanY);
+  let chosen: StageRect = stage;
+  if (stage.alternate) {
+    const key = probePts.map(p => p.join(',')).join(';');
+    const previous = stageChoice.get(key) ?? 'main';
+    const mainScale = scaleIn(stage), altScale = scaleIn(stage.alternate);
+    const pick = previous === 'main'
+      ? (altScale > mainScale * 1.08 ? 'alternate' : 'main')
+      : (mainScale > altScale * 1.08 ? 'main' : 'alternate');
+    stageChoice.set(key, pick);
+    if (pick === 'alternate') chosen = stage.alternate;
+    const { left, right, top, bottom } = chosen;
+    Object.assign(stage, { left, right, top, bottom, alternate: undefined });
+  }
+  const fitScale = scaleIn(stage) * (0.94 + (zoom - 1) * options.zoomGain);
   return {
-    left,
-    right: Math.max(left + 120, right),
-    top,
-    bottom: Math.min(required - bottomHeight - 10, top + (mobile ? 260 : 390)),
+    cx: (stage.left + stage.right) / 2 - ((minPx + maxPx) / 2) * fitScale,
+    cy: (stage.top + stage.bottom) / 2 - ((minPy + maxPy) / 2) * fitScale,
+    scale: fitScale,
+    rotation: rot,
+    tilt,
+    distance: options.distance,
   };
 }
 
