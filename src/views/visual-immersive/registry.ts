@@ -14,6 +14,7 @@ import type { DynamicsExtKey } from './dynamicsExtChapters';
 import type { FluidsKey } from './fluidsChapters';
 import type { MechanicsF2Key } from './PhysicsMechanicsF2Immersion';
 import type { PhysicsF36Key } from './PhysicsThermoQuantumImmersion';
+import type { PhysicsF4Key } from './PhysicsElectricityImmersion';
 
 export interface ImmersiveSceneProps { onPractice?: () => void }
 
@@ -77,6 +78,13 @@ function thermoQuantumScene(kind: PhysicsF36Key) {
   return lazy(async () => {
     const { default: PhysicsThermoQuantumImmersion } = await import('./PhysicsThermoQuantumImmersion');
     return { default: function ChapterThermoQuantumScene() { return createElement(PhysicsThermoQuantumImmersion, { kind }); } };
+  });
+}
+
+function electricityF4Scene(kind: PhysicsF4Key) {
+  return lazy(async () => {
+    const { default: PhysicsElectricityImmersion } = await import('./PhysicsElectricityImmersion');
+    return { default: function ChapterElectricityF4Scene() { return createElement(PhysicsElectricityImmersion, { kind }); } };
   });
 }
 
@@ -287,6 +295,23 @@ export const IMMERSIVE_SCENES: Record<string, LazyExoticComponent<ComponentType<
   'summary-fisica-intensidade-sonora': thermoQuantumScene('intensidadeSonora'),
   'summary-fisica-um-caso-particular-de-interferencia-onda-estacionaria': thermoQuantumScene('ondaEstacionaria'),
   'summary-fisica-nocoes-basicas-de-fisica-quantica': thermoQuantumScene('fisicaQuantica'),
+  // Bloco F4 completo de Física 3D (16 capítulos: Eletrostática e Eletrodinâmica).
+  'summary-fisica-eletrostatica-processos-de-eletrizacao-e-aplicacoes': electricityF4Scene('eletrizacao'),
+  'summary-fisica-forca-eletrica-lei-de-coulomb': electricityF4Scene('coulomb'),
+  'summary-fisica-campo-eletrico': electricityF4Scene('campoEletrico'),
+  'summary-fisica-energia-potencial-e-potencial-eletrico': electricityF4Scene('potencialEletrico'),
+  'summary-fisica-mapeamento-do-campo-eletrico-linhas-de-forca-e-superficies-equipotenciais': electricityF4Scene('equipotenciais'),
+  'summary-fisica-campo-eletrico-uniforme-abordagem-escalar-e-abordagem-vetorial': electricityF4Scene('campoUniforme'),
+  'summary-fisica-dinamica-das-cargas-eletricas': electricityF4Scene('dinamicaCargas'),
+  'summary-fisica-corrente-eletrica': electricityF4Scene('correnteEletrica'),
+  'summary-fisica-potencia-eletrica': electricityF4Scene('potenciaEletrica'),
+  'summary-fisica-resistores': electricityF4Scene('resistores'),
+  'summary-fisica-medidores-eletricos': electricityF4Scene('medidores'),
+  'summary-fisica-geradores': electricityF4Scene('geradores'),
+  'summary-fisica-receptores': electricityF4Scene('receptores'),
+  'summary-fisica-circuitos-de-malha-unica': electricityF4Scene('malhaUnica'),
+  'summary-fisica-eletrodinamica-as-leis-de-kirchhoff': electricityF4Scene('kirchhoff'),
+  'summary-fisica-capacitores': electricityF4Scene('capacitores'),
   // A geometria molecular segue a referência da PCR em Canvas 2D, com
   // repulsão entre nuvens, pares livres e comparação de polaridade.
   'summary-quimica-geometria-molecular': lazy(() => import('./MoleculeImmersion')),
