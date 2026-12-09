@@ -2,18 +2,14 @@
   "schema_version": 1,
   "repository": "anajumorandii-eng/My-App",
   "branch": "main",
-  "source_commit": "dc9f2ce2c9f0942aa2b783395274e8106afce486",
-  "generated_at_utc": "2026-12-09T02:03:28Z",
+  "source_commit": "e09aa78ade0436aafb6ae8ad1964235783ce988f",
+  "generated_at_utc": "2026-12-09T02:22:13Z",
   "changed_files": [
-    "src/views/visual-immersive/ChemistryOrganicImmersion.tsx",
-    "src/views/visual-immersive/chemistry3d.ts",
-    "src/views/visual-immersive/organicFoundationsChapters.ts",
-    "src/views/visual-immersive/organicFoundationsModels.ts",
-    "src/views/visual-immersive/organicFullImmersion.test.tsx",
-    "src/views/visual-immersive/organicReactionsBChapters.ts",
-    "src/views/visual-immersive/organicReactionsBModels.ts",
-    "src/views/visual-immersive/registry.ts",
-    "tests/e2e/visual-refinement-continuation.spec.ts"
+    "public/visual-assets/heart-anatomy/ATTRIBUTION.md",
+    "public/visual-assets/heart-anatomy/heart-3d.glb",
+    "scripts/montar-coracao-3d.py",
+    "src/views/visual-immersive/bloodFluid.ts",
+    "src/views/visual-immersive/heartModel3d.ts"
   ],
   "next_session": {
     "mode": "delta-only",
