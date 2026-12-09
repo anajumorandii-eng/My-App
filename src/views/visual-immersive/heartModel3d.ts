@@ -50,6 +50,7 @@ export const HEART_SHOTS: Record<HeartView, HeartShot> = {
 
 /** Aproximado numa estrutura, o coração fica a esta distância dela. */
 const CLOSE_DISTANCE = .78;
+const FOCUS_LIFT = .2;
 
 /**
  * Caminhos do sangue. Entrada: da veia ao ventrículo, passando pela valva
@@ -335,6 +336,12 @@ export async function loadHeart3d(signal: AbortSignal): Promise<Heart3d> {
     camera.aspect = box.width / box.height;
     // Em palco estreito a câmera recua para o coração inteiro caber de lado.
     camera.fov = camera.aspect < .9 ? 30 / Math.max(.6, camera.aspect) * .9 : 30;
+    // Ampliada, a estrutura ficava no centro da caixa de pintura, que começa
+    // abaixo do título: o arco da aorta caía na metade de baixo da tela, com
+    // fundo vazio em cima. O deslocamento da vista sobe o alvo na ampliação.
+    const lift = Math.round(pixelHeight * FOCUS_LIFT * focus);
+    if (lift > 0) camera.setViewOffset(pixelWidth, pixelHeight, 0, lift, pixelWidth, pixelHeight);
+    else camera.clearViewOffset();
     camera.updateProjectionMatrix();
     camera.position.set(
       current.target.x + Math.sin(current.yaw) * Math.cos(current.pitch) * current.distance,
