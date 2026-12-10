@@ -71,19 +71,19 @@ const cyc = (t: number, speed: number) => (t * speed) % 1;
  * altas cabem sem virar uma faixa estreita. Sem grade, porque a grade
  * quadrada mentiria a escala; os eixos e as marcas são desenhados à parte.
  */
-function sheetQ(s: Scene, xr: P2, yr: P2, Q: number): MathPlane {
+export function sheetQ(s: Scene, xr: P2, yr: P2, Q: number): MathPlane {
   const pl = sheet(s, xr, [yr[0] / Q, yr[1] / Q]);
   pl.sy = pl.s / Q;
   return pl;
 }
-function axes(s: Scene, pl: MathPlane, xr: P2, yr: P2, ticks: { x?: number[]; y?: number[] } = {}) {
+export function axes(s: Scene, pl: MathPlane, xr: P2, yr: P2, ticks: { x?: number[]; y?: number[] } = {}) {
   const { p } = s;
   seg(s, pl, [xr[0], 0], [xr[1], 0], p.axis, 1, 1.4);
   seg(s, pl, [0, yr[0]], [0, yr[1]], p.axis, 1, 1.4);
   for (const x of ticks.x ?? []) lab(s, pl, num(x), [x, 0], p.guide, 0, 14, 11);
   for (const y of ticks.y ?? []) lab(s, pl, num(y), [0, y], p.guide, -16, 0, 11);
 }
-function arrow(s: Scene, pl: MathPlane, a: P2, b: P2, color: string, z = 4, head = 0.4) {
+export function arrow(s: Scene, pl: MathPlane, a: P2, b: P2, color: string, z = 4, head = 0.4) {
   seg(s, pl, a, b, color, z, 2);
   const ang = Math.atan2(b[1] - a[1], b[0] - a[0]);
   for (const d of [2.6, -2.6]) seg(s, pl, b, [b[0] + head * Math.cos(ang + d), b[1] + head * Math.sin(ang + d)], color, z, 2);
@@ -93,7 +93,7 @@ function ellipse(s: Scene, pl: MathPlane, c: P2, rx: number, ry: number, color: 
   pushCurve(s.items, s.ctx, s.camera, pts, color, { width: 2 });
 }
 /** Amostra a curva dentro da janela e gira os pontos em torno do eixo (Q, a): a reflexão como movimento. */
-function foldGraph(s: Scene, pl: MathPlane, f: (x: number) => number, x0: number, x1: number, yr: P2, Q: P2, a: number, phi: number, color: string, width = 3) {
+export function foldGraph(s: Scene, pl: MathPlane, f: (x: number) => number, x0: number, x1: number, yr: P2, Q: P2, a: number, phi: number, color: string, width = 3) {
   const pts: P2[] = [];
   for (let i = 0; i <= 140; i++) {
     const x = x0 + ((x1 - x0) * i) / 140, y = f(x);
@@ -101,7 +101,7 @@ function foldGraph(s: Scene, pl: MathPlane, f: (x: number) => number, x0: number
   }
   if (pts.length > 1) pushCurve(s.items, s.ctx, s.camera, foldPoints(pl, pts, Q, a, phi, 4), color, { width });
 }
-const foldDot = (s: Scene, pl: MathPlane, q: P2, Q: P2, a: number, phi: number, color: string) => {
+export const foldDot = (s: Scene, pl: MathPlane, q: P2, Q: P2, a: number, phi: number, color: string) => {
   const v = foldPoints(pl, [q], Q, a, phi, 6)[0];
   pushDot(s.items, s.ctx, s.camera, v, color, 4, true);
   return v;

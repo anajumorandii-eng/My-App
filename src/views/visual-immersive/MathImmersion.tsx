@@ -14,6 +14,8 @@ import { MATH_EQUATION_CHAPTERS, type MathEquationKey } from './mathEquationChap
 import { makeMathEquationPainter } from './mathEquationModels';
 import { MATH_FUNCTION_CHAPTERS, type MathFunctionKey } from './mathFunctionChapters';
 import { makeMathFunctionPainter } from './mathFunctionModels';
+import { MATH_LOG_CHAPTERS, type MathLogKey } from './mathLogChapters';
+import { makeMathLogPainter } from './mathLogModels';
 import type { DynamicsScenarioSlot } from './dynamicsModels';
 import {
   ImmersiveShell, useImmersiveCanvas, useImmersiveState,
@@ -21,7 +23,7 @@ import {
 } from './immersiveStage';
 import { measureVolumetricStage, type StageRect } from './physics3d';
 
-export type MathKey = MathTrigKey | MathSpaceKey | MathAnalyticKey | MathPlaneKey | MathAreaKey | MathEquationKey | MathFunctionKey;
+export type MathKey = MathTrigKey | MathSpaceKey | MathAnalyticKey | MathPlaneKey | MathAreaKey | MathEquationKey | MathFunctionKey | MathLogKey;
 
 export const MATH_CHAPTERS: Record<MathKey, ChemistryQ14Spec> = {
   ...MATH_TRIG_CHAPTERS,
@@ -31,6 +33,7 @@ export const MATH_CHAPTERS: Record<MathKey, ChemistryQ14Spec> = {
   ...MATH_AREA_CHAPTERS,
   ...MATH_EQUATION_CHAPTERS,
   ...MATH_FUNCTION_CHAPTERS,
+  ...MATH_LOG_CHAPTERS,
 };
 
 type Painter = (frame: ImmersiveFrame, kind: never, phase: number, scenario: DynamicsScenarioSlot, stage: StageRect, hotspot: HTMLButtonElement | null) => void;
@@ -56,6 +59,7 @@ const FAMILIES: { chapters: Record<string, ChemistryQ14Spec>; make: () => Painte
   { chapters: MATH_AREA_CHAPTERS, make: makeMathAreaPainter as () => Painter, camera: FLAT_CAMERA },
   { chapters: MATH_EQUATION_CHAPTERS, make: makeMathEquationPainter as () => Painter, camera: FLAT_CAMERA },
   { chapters: MATH_FUNCTION_CHAPTERS, make: makeMathFunctionPainter as () => Painter, camera: FLAT_CAMERA },
+  { chapters: MATH_LOG_CHAPTERS, make: makeMathLogPainter as () => Painter, camera: FLAT_CAMERA },
 ];
 
 const familyOf = (key: MathKey) => FAMILIES.findIndex(f => key in f.chapters);

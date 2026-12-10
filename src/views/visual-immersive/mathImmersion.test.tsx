@@ -39,6 +39,11 @@ import {
   afimInverse, compose, crossing, fC, fInv, fenceArea, gC, gRoot, gRootInv, inDomainIntro, mathFunctionMetricsAt,
   signExpr, squareHits, taxiA, taxiCost, transformRight, transformWrong,
 } from './mathFunctionModels';
+import { MATH_LOG_CHAPTERS, type MathLogKey } from './mathLogChapters';
+import {
+  compound, decay, expBeatsLinear, halvings, linearTime, log10, logEquationValid, logIneqHolds, mathLogMetricsAt,
+  spuriousCandidates, timeToFraction, timeToReach,
+} from './mathLogModels';
 import { foldPoints, halfOf, reflectAcross, rotateAbout, shoelace } from './mathPlaneKit';
 import { immersiveSceneFor } from './registry';
 
@@ -510,6 +515,48 @@ describe('Matemática: funções', () => {
   });
 });
 
+describe('Matemática: exponencial e logaritmo', () => {
+  it('juros de 8% levam R$ 2.000 a R$ 2.519,42 em 3 anos; 80 g chegam a 10 g em 3 meias-vidas', () => {
+    expect(compound(2000, 0.08, 3)).toBeCloseTo(2519.424, 3);
+    expect(halvings(80, 10)).toBe(3);
+    expect(decay(80, 10, 30)).toBe(10);
+  });
+
+  it('2ᵗ alcança 10t perto de 5,9 e não é mais alcançada', () => {
+    const tc = expBeatsLinear();
+    expect(tc).toBeCloseTo(5.88, 2);
+    expect(2 ** (tc + 1)).toBeGreaterThan(10 * (tc + 1));
+  });
+
+  it('log 72 = 3 log 2 + 2 log 3, e log 2 + log 3 é log 6, não log 5', () => {
+    expect(3 * log10(2) + 2 * log10(3)).toBeCloseTo(log10(72), 12);
+    expect(log10(2) + log10(3)).toBeCloseTo(log10(6), 12);
+    expect(log10(2) + log10(3)).not.toBeCloseTo(log10(5), 2);
+    expect(log10(32) / log10(2)).toBeCloseTo(5, 12);
+  });
+
+  it('a raiz −2 é espúria e a inequação de base 1/2 vale só entre 2/3 e 3', () => {
+    expect(spuriousCandidates().filter(logEquationValid)).toEqual([5]);
+    expect([0.5, 1, 2.9, 3, 5].map(x => logIneqHolds(0.5, x))).toEqual([false, true, true, false, false]);
+    expect([1, 2.9, 3.1, 6].map(x => logIneqHolds(2, x))).toEqual([false, false, true, true]);
+  });
+
+  it('modelagem: 18,58 anos até 20%, 12,97 h até 10.000 bactérias e 57 h no modelo afim', () => {
+    expect(timeToFraction(8, 0.2)).toBeCloseTo(18.58, 2);
+    expect(timeToReach(500, 3, 8000)).toBeCloseTo(12, 12);
+    expect(timeToReach(500, 3, 10000)).toBeCloseTo(12.97, 2);
+    expect(linearTime(500, 500, 3, 10000)).toBe(57);
+  });
+
+  it('a métrica do cenário alternativo muda o que a cena mostra', () => {
+    for (const key of Object.keys(MATH_LOG_CHAPTERS) as MathLogKey[]) {
+      const a = mathLogMetricsAt(key, 4, 'primary', 1, true);
+      const b = mathLogMetricsAt(key, 4, 'alternate', 1, true);
+      expect(b.tertiaryValue, key).not.toBe(a.tertiaryValue);
+    }
+  });
+});
+
 describe('Matemática: movimento e tipografia', () => {
   it('os capítulos produzem métricas com movimento real entre t=0,4 s e t=2,0 s', () => {
     for (const key of Object.keys(MATH_TRIG_CHAPTERS) as MathTrigKey[]) {
@@ -547,6 +594,11 @@ describe('Matemática: movimento e tipografia', () => {
       const b = mathFunctionMetricsAt(key, 2, 'primary', 2.0, false);
       expect(b.primaryCoord).not.toBeCloseTo(a.primaryCoord, 3);
     }
+    for (const key of Object.keys(MATH_LOG_CHAPTERS) as MathLogKey[]) {
+      const a = mathLogMetricsAt(key, 2, 'primary', 0.4, false);
+      const b = mathLogMetricsAt(key, 2, 'primary', 2.0, false);
+      expect(b.primaryCoord).not.toBeCloseTo(a.primaryCoord, 3);
+    }
   });
 
   // Limites do trilho e do título no iPad em retrato: acima deles o texto quebra fora da caixa.
@@ -570,7 +622,7 @@ describe('Matemática: registro e interação', () => {
   // Chave repetida entre famílias some calada no espalhamento de MATH_CHAPTERS: "trianguloRetangulo"
   // da geometria plana sobrescreveu a da trigonometria, e o capítulo de trigonometria ficou sem texto.
   it('nenhuma chave se repete entre as famílias de capítulos', () => {
-    const families = [MATH_TRIG_CHAPTERS, MATH_SPACE_CHAPTERS, MATH_ANALYTIC_CHAPTERS, MATH_PLANE_CHAPTERS, MATH_AREA_CHAPTERS, MATH_EQUATION_CHAPTERS, MATH_FUNCTION_CHAPTERS];
+    const families = [MATH_TRIG_CHAPTERS, MATH_SPACE_CHAPTERS, MATH_ANALYTIC_CHAPTERS, MATH_PLANE_CHAPTERS, MATH_AREA_CHAPTERS, MATH_EQUATION_CHAPTERS, MATH_FUNCTION_CHAPTERS, MATH_LOG_CHAPTERS];
     const total = families.reduce((n, f) => n + Object.keys(f).length, 0);
     expect(Object.keys(MATH_CHAPTERS)).toHaveLength(total);
   });
