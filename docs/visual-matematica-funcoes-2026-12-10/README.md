@@ -28,9 +28,16 @@ Os números escritos nas cenas saem de funções puras testadas em `mathImmersio
 
 ## Verificação
 
-- Capturas em Chromium real (1366 px), com duas rodadas. Correções feitas a partir delas:
+- Auditoria em Chromium real nas três configurações do padrão visual:
+  - iPad em retrato (834 × 1112), tema caderno: todas as etapas e o cenário B;
+  - iPad em retrato, tema noite: etapa 1 e 5B;
+  - celular (390 × 844): etapa 1 e 5B.
+- Resultado nas 24 combinações (`browser-evidence.json`): a cena se move entre duas capturas, não há rolagem horizontal, o rótulo de foco fica dentro do canvas e o console fica sem erros. As pranchas estão em `capturas/`.
+- Movimento reduzido (`capturas/movimento-reduzido.webp`): a etapa 5 mostra a construção completa, e não um instante qualquer da animação.
+- Correções feitas a partir das capturas:
   - barras de sombra grossas demais;
   - a parábola girada, que saía da lousa;
   - as linhas do quadro de sinais, apertadas;
   - as máquinas de composição, pequenas, com rótulos maiores que a caixa.
+- Correção da revisão: no gráfico comprimido do quadro de sinais, o ramo à direita da assíntota nunca desce de log(1 + 99,8) ≈ 4,61 e ficava todo acima da janela. A janela foi até 6,6, e um teste confere que o ramo tem pontos dentro dela.
 - `npm run lint` limpo e `npm test` verde antes do envio.

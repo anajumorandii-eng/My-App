@@ -579,19 +579,20 @@ function paintSinal(s: Scene): Vec3 {
     s.reserve([P(pl, [-6.6, -1.4]), P(pl, [8.6, 7.4])]);
     return P(pl, [x, 1.4], 7);
   }
-  const pl = sheet(s, [-3.6, 9.6], [-3.6, 4.2], true);
+  const pl = sheet(s, [-3.6, 9.6], [-3.6, 6.8], true);
   // Os valores vão de −20 a mais de cem: o eixo y é comprimido por log, que guarda sinal e zeros.
+  // O ramo depois da assíntota nunca desce de ≈ 99,8 (log ≈ 4,6): a janela vai até 6,6 para ele aparecer.
   const Y = (x: number) => { const v = signExpr(x); return Math.sign(v) * Math.log1p(Math.abs(v)); };
-  dash(s, pl, [5, -3.5], [5, 4.1], p.alert, 2);
-  graph(s, pl, Y, -3.4, 4.97, [-3.5, 4.1], p.curve, { width: 3 });
-  graph(s, pl, Y, 5.03, 9.4, [-3.5, 4.1], p.curve, { width: 3 });
+  dash(s, pl, [5, -3.5], [5, 6.7], p.alert, 2);
+  graph(s, pl, Y, -3.4, 4.97, [-3.5, 6.6], p.curve, { width: 3 });
+  graph(s, pl, Y, 5.03, 9.4, [-3.5, 6.6], p.curve, { width: 3 });
   const k = still ? 1 : smooth(u * 1.3);
   signStrip(s, pl, signExpr, -3.4, 9.4, -3.4 + 12.8 * k);
   dot(s, pl, [2, 0], p.point, 8, 4.8);
   dot(s, pl, [-1, 0], p.point, 7, 4);
   lab(s, pl, 'toca em 2', [2, 0], p.point, 0, -20, 12);
   lab(s, pl, 'eixo y comprimido: só o sinal', [3, -3.3], p.guide, 0, 0, 11);
-  s.reserve([P(pl, [-3.4, -3.4]), P(pl, [9.4, 4])]);
+  s.reserve([P(pl, [-3.4, -3.4]), P(pl, [9.4, 6.6])]);
   return P(pl, [2, 0], 8);
 }
 

@@ -477,6 +477,12 @@ describe('Matemática: funções', () => {
     expect(signExpr(6)).toBeGreaterThan(0);
   });
 
+  // O gráfico comprimido corta acima de 6,6: o ramo à direita da assíntota precisa ter pontos abaixo disso.
+  it('o ramo depois de x = 5 cabe na janela do gráfico comprimido', () => {
+    const ys = Array.from({ length: 400 }, (_, i) => Math.log1p(signExpr(5.03 + (4.37 * i) / 399)));
+    expect(ys.filter(y => y <= 6.6).length).toBeGreaterThan(200);
+  });
+
   it('bijeção, composição e inversa batem com os números do resumo', () => {
     expect([-1, 0, 4].map(squareHits)).toEqual([0, 1, 2]);
     expect(afimInverse(7)).toBe(3);
