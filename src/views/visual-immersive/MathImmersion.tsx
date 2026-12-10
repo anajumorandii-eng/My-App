@@ -22,6 +22,8 @@ import { MATH_COUNT_CHAPTERS, type MathCountKey } from './mathCountChapters';
 import { makeMathCountPainter } from './mathCountModels';
 import { MATH_PROB_CHAPTERS, type MathProbKey } from './mathProbChapters';
 import { makeMathProbPainter } from './mathProbModels';
+import { MATH_MATRIX_CHAPTERS, type MathMatrixKey } from './mathMatrixChapters';
+import { makeMathMatrixPainter } from './mathMatrixModels';
 import type { DynamicsScenarioSlot } from './dynamicsModels';
 import {
   ImmersiveShell, useImmersiveCanvas, useImmersiveState,
@@ -29,7 +31,7 @@ import {
 } from './immersiveStage';
 import { measureVolumetricStage, type StageRect } from './physics3d';
 
-export type MathKey = MathTrigKey | MathSpaceKey | MathAnalyticKey | MathPlaneKey | MathAreaKey | MathEquationKey | MathFunctionKey | MathLogKey | MathComplexKey | MathCountKey | MathProbKey;
+export type MathKey = MathTrigKey | MathSpaceKey | MathAnalyticKey | MathPlaneKey | MathAreaKey | MathEquationKey | MathFunctionKey | MathLogKey | MathComplexKey | MathCountKey | MathProbKey | MathMatrixKey;
 
 export const MATH_CHAPTERS: Record<MathKey, ChemistryQ14Spec> = {
   ...MATH_TRIG_CHAPTERS,
@@ -43,6 +45,7 @@ export const MATH_CHAPTERS: Record<MathKey, ChemistryQ14Spec> = {
   ...MATH_COMPLEX_CHAPTERS,
   ...MATH_COUNT_CHAPTERS,
   ...MATH_PROB_CHAPTERS,
+  ...MATH_MATRIX_CHAPTERS,
 };
 
 type Painter = (frame: ImmersiveFrame, kind: never, phase: number, scenario: DynamicsScenarioSlot, stage: StageRect, hotspot: HTMLButtonElement | null) => void;
@@ -72,6 +75,7 @@ const FAMILIES: { chapters: Record<string, ChemistryQ14Spec>; make: () => Painte
   { chapters: MATH_COMPLEX_CHAPTERS, make: makeMathComplexPainter as () => Painter, camera: FLAT_CAMERA },
   { chapters: MATH_COUNT_CHAPTERS, make: makeMathCountPainter as () => Painter, camera: FLAT_CAMERA },
   { chapters: MATH_PROB_CHAPTERS, make: makeMathProbPainter as () => Painter, camera: FLAT_CAMERA },
+  { chapters: MATH_MATRIX_CHAPTERS, make: makeMathMatrixPainter as () => Painter, camera: FLAT_CAMERA },
 ];
 
 const familyOf = (key: MathKey) => FAMILIES.findIndex(f => key in f.chapters);
