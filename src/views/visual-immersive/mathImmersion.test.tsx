@@ -773,6 +773,9 @@ describe('Matemática: matrizes', () => {
     expect(classify2([[2, 3], [4, 6]], [6, 15])).toBe('impossivel');
     expect(cramer2([[2, 3], [4, 6]], [6, 15]).Dx).toBe(-9);
     expect(classify2([[2, 3], [4, 6]], [6, 12])).toBe('indeterminado');
+    // Os três determinantes zeram, mas 0x + 0y = 1 não tem solução.
+    expect(classify2([[0, 0], [0, 0]], [1, 0])).toBe('impossivel');
+    expect(classify2([[0, 0], [0, 0]], [0, 0])).toBe('indeterminado');
   });
 
   it('a escada do escalonamento chega a (1, 2, 3) e cada degrau preserva as soluções', () => {

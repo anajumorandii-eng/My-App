@@ -39,7 +39,11 @@ export type Classe = 'determinado' | 'impossivel' | 'indeterminado';
 export function classify2(M: Mat, b: number[]): Classe {
   const { D, Dx, Dy } = cramer2(M, b);
   if (Math.abs(D) > 1e-12) return 'determinado';
-  return Math.abs(Dx) > 1e-12 || Math.abs(Dy) > 1e-12 ? 'impossivel' : 'indeterminado';
+  if (Math.abs(Dx) > 1e-12 || Math.abs(Dy) > 1e-12) return 'impossivel';
+  // D = Dₓ = Dᵧ = 0 não basta quando uma linha inteira de coeficientes é nula:
+  // 0x + 0y = 1 zera os três e não tem solução. A linha nula precisa de termo nulo.
+  const zero = (v: number) => Math.abs(v) <= 1e-12;
+  return M.some((r, i) => r.every(zero) && !zero(b[i])) ? 'impossivel' : 'indeterminado';
 }
 
 /** Gauss com substituição de volta, para conferir a escada da cena. */

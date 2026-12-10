@@ -191,7 +191,7 @@ export const MATH_MATRIX_CHAPTERS: Record<MathMatrixKey, ChemistryQ14Spec> = {
     indicator: 'Exploração 3D da classificação de sistemas',
     watermark: 'S',
     objeto: 'retas e escada em 3D',
-    footNote: 'D ≠ 0: possível e determinado · D = 0 e algum Dₓ, Dᵧ ≠ 0: impossível · D = Dₓ = Dᵧ = 0 (em 2 × 2): indeterminado · Escalonar até uma linha decidir',
+    footNote: 'D ≠ 0: possível e determinado · D = 0 e algum Dₓ, Dᵧ ≠ 0: impossível · D = Dₓ = Dᵧ = 0 e nenhuma linha 0 = k ≠ 0: indeterminado · Escalonar até uma linha decidir',
     compareLabel: 'D = 0 conclui',
     primaryButton: 'Olhar Dₓ, Dᵧ',
     alternateButton: 'Impossível',
