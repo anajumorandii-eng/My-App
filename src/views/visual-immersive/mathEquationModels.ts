@@ -75,7 +75,7 @@ const moveRect = (r: P2[], d: P2): P2[] => r.map(q => [q[0] + d[0], q[1] + d[1]]
  * assíntota a curva vira vários trechos, em vez de uma linha que atravessa a
  * lousa de cima a baixo ligando os dois lados.
  */
-function graph(s: Scene, pl: MathPlane, f: (x: number) => number, x0: number, x1: number, yr: P2, color: string, opts: { width?: number; dashed?: boolean; z?: number; n?: number } = {}) {
+export function graph(s: Scene, pl: MathPlane, f: (x: number) => number, x0: number, x1: number, yr: P2, color: string, opts: { width?: number; dashed?: boolean; z?: number; n?: number } = {}) {
   const n = opts.n ?? 160, z = opts.z ?? 3;
   let run: Vec3[] = [];
   const flush = () => { if (run.length > 1) pushCurve(s.items, s.ctx, s.camera, run, color, { width: opts.width ?? 2.6, dashed: opts.dashed }); run = []; };
@@ -86,7 +86,7 @@ function graph(s: Scene, pl: MathPlane, f: (x: number) => number, x0: number, x1
   }
   flush();
 }
-function hollow(s: Scene, pl: MathPlane, q: P2, color: string, r = 0.2, z = 5) {
+export function hollow(s: Scene, pl: MathPlane, q: P2, color: string, r = 0.2, z = 5) {
   const pts = Array.from({ length: 25 }, (_, i) => P(pl, [q[0] + r * Math.cos((i / 24) * 2 * Math.PI), q[1] + r * Math.sin((i / 24) * 2 * Math.PI)], z));
   pushCurve(s.items, s.ctx, s.camera, pts, color, { width: 2.4 });
 }
@@ -230,7 +230,7 @@ function paintIgualdades(s: Scene): Vec3 {
 // ───────────────────────── Desigualdades ─────────────────────────
 
 /** Reta real com marcas inteiras; `phi` gira a reta em torno do zero, saindo da lousa. */
-function numberLine(s: Scene, pl: MathPlane, x0: number, x1: number, y: number, phi = 0, every = 1) {
+export function numberLine(s: Scene, pl: MathPlane, x0: number, x1: number, y: number, phi = 0, every = 1) {
   const { p } = s;
   const c = Math.cos(phi * DEG), sn = Math.sin(phi * DEG);
   const W = (x: number, dy = 0, z = 3): Vec3 => { const w = at(pl, x * c, y + dy, z); return [w[0], w[1], z + x * sn * pl.s]; };
@@ -240,7 +240,7 @@ function numberLine(s: Scene, pl: MathPlane, x0: number, x1: number, y: number, 
   }
   return W;
 }
-function signRow(s: Scene, pl: MathPlane, y: number, name: string, cuts: number[], signs: number[], x0: number, x1: number) {
+export function signRow(s: Scene, pl: MathPlane, y: number, name: string, cuts: number[], signs: number[], x0: number, x1: number) {
   const { p } = s;
   const edges = [x0, ...cuts, x1];
   for (let i = 0; i < signs.length; i++) {
