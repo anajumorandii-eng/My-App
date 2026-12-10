@@ -34,6 +34,11 @@ import {
   ballHeight, bestInteger, boundedArgmax, mathEquationMetricsAt, quadraticRoots, quotientIneq, revenue,
   satisfiesSqrtEquation, solveLinear, sqrtCandidates, sumProduct, vertexX,
 } from './mathEquationModels';
+import { MATH_FUNCTION_CHAPTERS, type MathFunctionKey } from './mathFunctionChapters';
+import {
+  afimInverse, compose, crossing, fC, fInv, fenceArea, gC, gRoot, gRootInv, inDomainIntro, mathFunctionMetricsAt,
+  signExpr, squareHits, taxiA, taxiCost, transformRight, transformWrong,
+} from './mathFunctionModels';
 import { foldPoints, halfOf, reflectAcross, rotateAbout, shoelace } from './mathPlaneKit';
 import { immersiveSceneFor } from './registry';
 
@@ -449,6 +454,62 @@ describe('Matemática: equações, inequações e modelagem', () => {
   });
 });
 
+describe('Matemática: funções', () => {
+  it('domínio de √(x − 2)/(x − 5) é x ≥ 2 sem o 5, e o táxi custa R$ 25 em 8 km', () => {
+    expect([1.9, 2, 4, 5, 6].map(inDomainIntro)).toEqual([false, true, true, false, true]);
+    expect(taxiCost(0)).toBe(5);
+    expect(taxiCost(8)).toBe(25);
+  });
+
+  it('as tarifas empatam em 4 km e R$ 14; a quadrática da cerca tem máximo 800 em x = 20', () => {
+    expect(crossing(2, 6, 2.5, 4)).toBe(4);
+    expect(taxiA(4)).toBe(14);
+    expect(fenceArea(20)).toBe(800);
+    expect(fenceArea(19)).toBeLessThan(800);
+    expect(fenceArea(21)).toBeLessThan(800);
+  });
+
+  it('o quadro de sinais: positivo fora de [−1, 5], zero em 2 sem trocar de sinal', () => {
+    expect(signExpr(-2)).toBeGreaterThan(0);
+    expect(signExpr(0)).toBeLessThan(0);
+    expect(Math.abs(signExpr(2))).toBe(0);
+    expect(signExpr(3)).toBeLessThan(0);
+    expect(signExpr(6)).toBeGreaterThan(0);
+  });
+
+  // O gráfico comprimido corta acima de 6,6: o ramo à direita da assíntota precisa ter pontos abaixo disso.
+  it('o ramo depois de x = 5 cabe na janela do gráfico comprimido', () => {
+    const ys = Array.from({ length: 400 }, (_, i) => Math.log1p(signExpr(5.03 + (4.37 * i) / 399)));
+    expect(ys.filter(y => y <= 6.6).length).toBeGreaterThan(200);
+  });
+
+  it('bijeção, composição e inversa batem com os números do resumo', () => {
+    expect([-1, 0, 4].map(squareHits)).toEqual([0, 1, 2]);
+    expect(afimInverse(7)).toBe(3);
+    expect(compose(fC, gC)(2)).toBe(9);
+    expect(compose(gC, fC)(2)).toBe(48);
+    expect(compose(fC, gC)(0)).toBe(1);
+    expect(compose(gC, fC)(0)).toBe(8);
+    expect(fInv(11)).toBe(2);
+    expect(gRoot(13)).toBe(3);
+    expect(gRootInv(3)).toBe(13);
+  });
+
+  it('−2f(x + 1) − 3 tem vértice (−1, −3); descer antes de refletir leva a (−1, 6)', () => {
+    const sq = (x: number) => x * x;
+    expect(transformRight(sq)(-1)).toBe(-3);
+    expect(transformWrong(sq)(-1)).toBe(6);
+  });
+
+  it('a métrica do cenário alternativo muda o que a cena mostra', () => {
+    for (const key of Object.keys(MATH_FUNCTION_CHAPTERS) as MathFunctionKey[]) {
+      const a = mathFunctionMetricsAt(key, 4, 'primary', 1, true);
+      const b = mathFunctionMetricsAt(key, 4, 'alternate', 1, true);
+      expect(b.tertiaryValue, key).not.toBe(a.tertiaryValue);
+    }
+  });
+});
+
 describe('Matemática: movimento e tipografia', () => {
   it('os capítulos produzem métricas com movimento real entre t=0,4 s e t=2,0 s', () => {
     for (const key of Object.keys(MATH_TRIG_CHAPTERS) as MathTrigKey[]) {
@@ -481,6 +542,11 @@ describe('Matemática: movimento e tipografia', () => {
       const b = mathEquationMetricsAt(key, 2, 'primary', 2.0, false);
       expect(b.primaryCoord).not.toBeCloseTo(a.primaryCoord, 3);
     }
+    for (const key of Object.keys(MATH_FUNCTION_CHAPTERS) as MathFunctionKey[]) {
+      const a = mathFunctionMetricsAt(key, 2, 'primary', 0.4, false);
+      const b = mathFunctionMetricsAt(key, 2, 'primary', 2.0, false);
+      expect(b.primaryCoord).not.toBeCloseTo(a.primaryCoord, 3);
+    }
   });
 
   // Limites do trilho e do título no iPad em retrato: acima deles o texto quebra fora da caixa.
@@ -504,7 +570,7 @@ describe('Matemática: registro e interação', () => {
   // Chave repetida entre famílias some calada no espalhamento de MATH_CHAPTERS: "trianguloRetangulo"
   // da geometria plana sobrescreveu a da trigonometria, e o capítulo de trigonometria ficou sem texto.
   it('nenhuma chave se repete entre as famílias de capítulos', () => {
-    const families = [MATH_TRIG_CHAPTERS, MATH_SPACE_CHAPTERS, MATH_ANALYTIC_CHAPTERS, MATH_PLANE_CHAPTERS, MATH_AREA_CHAPTERS, MATH_EQUATION_CHAPTERS];
+    const families = [MATH_TRIG_CHAPTERS, MATH_SPACE_CHAPTERS, MATH_ANALYTIC_CHAPTERS, MATH_PLANE_CHAPTERS, MATH_AREA_CHAPTERS, MATH_EQUATION_CHAPTERS, MATH_FUNCTION_CHAPTERS];
     const total = families.reduce((n, f) => n + Object.keys(f).length, 0);
     expect(Object.keys(MATH_CHAPTERS)).toHaveLength(total);
   });

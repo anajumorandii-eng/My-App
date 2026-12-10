@@ -247,6 +247,14 @@ const mathScenes = {
   'summary-matematica-tecnicas-algebricas': mathScene('tecnicasAlgebricas'),
   'summary-matematica-modelagem-algebrica-de-problemas-i': mathScene('modelagemLinear'),
   'summary-matematica-modelagem-algebrica-de-problemas-ii': mathScene('modelagemQuadratica'),
+  'summary-matematica-introducao-as-funcoes': mathScene('fnIntro'),
+  'summary-matematica-funcao-constante-e-funcao-afim': mathScene('fnAfim'),
+  'summary-matematica-funcao-quadratica': mathScene('fnQuadratica'),
+  'summary-matematica-estudo-do-sinal-de-funcoes': mathScene('fnSinal'),
+  'summary-matematica-funcoes-bijetoras': mathScene('fnBijetora'),
+  'summary-matematica-composicao-de-funcoes': mathScene('fnComposicao'),
+  'summary-matematica-inversao-de-funcoes': mathScene('fnInversa'),
+  'summary-matematica-transformacoes-em-graficos-de-funcoes': mathScene('fnTransformacoes'),
 };
 
 function anatomyScene(load: () => Promise<AnatomyChapter>) {
