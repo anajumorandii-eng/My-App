@@ -1,8 +1,19 @@
 /* Uma linha de identidade, uma de modo e a vista da cena logo abaixo. */
-.crivo-visual.crivo-visual--atlas .vs-topic-bar{grid-template-columns:44px minmax(0,1fr) auto;margin-bottom:0;gap:10px}
+.crivo-visual.crivo-visual--atlas .vs-topic-bar{grid-template-columns:44px minmax(0,1fr) auto auto;margin-bottom:0;gap:10px}
 .crivo-visual.crivo-visual--atlas .vs-topic-bar .vs-back-button{width:44px;height:44px}
 .crivo-visual.crivo-visual--atlas .vs-topic-bar .vs-domain-toggle{grid-column:auto;grid-row:auto;min-height:44px;justify-self:end;padding:8px 12px;font-size:12px}
 .vs-topic-bar .vs-domain-toggle svg{width:18px;height:18px;flex-shrink:0}
+.crivo-visual.crivo-visual--atlas .vs-chapter-nav{display:inline-flex;align-items:center;gap:6px;justify-self:end;min-width:0}
+.crivo-visual.crivo-visual--atlas .vs-chapter-nav-btn{display:inline-flex;align-items:center;justify-content:center;gap:4px;min-height:44px;min-width:44px;padding:8px 12px;border:1px solid var(--vs-line);border-radius:999px;background:var(--vs-paper-strong);color:var(--vs-ink);font:600 12px/1 Inter,system-ui,sans-serif;white-space:nowrap;cursor:pointer;transition:border-color 150ms ease,color 150ms ease;scroll-margin-block:80px calc(88px + env(safe-area-inset-bottom,0px))}
+.crivo-visual.crivo-visual--atlas .vs-chapter-nav-btn svg{width:16px;height:16px;flex-shrink:0}
+.crivo-visual.crivo-visual--atlas .vs-chapter-nav-btn:not(:disabled):hover{border-color:var(--vs-burgundy);color:var(--vs-burgundy)}
+.crivo-visual.crivo-visual--atlas .vs-chapter-nav-btn:disabled{opacity:.45;cursor:not-allowed}
+.crivo-visual.crivo-visual--atlas .vs-chapter-nav-btn:focus-visible{outline:3px solid var(--vs-burgundy);outline-offset:3px}
+.crivo-visual.crivo-visual--atlas .vs-chapter-nav-pos{font:500 12px/1.4 Inter,system-ui,sans-serif;font-variant-numeric:tabular-nums;color:var(--vs-dim);white-space:nowrap;text-align:center;min-width:44px}
+@media(max-width:1080px){
+  .crivo-visual.crivo-visual--atlas .vs-topic-bar{grid-template-columns:44px minmax(0,1fr) auto}
+  .crivo-visual.crivo-visual--atlas .vs-chapter-nav{grid-column:1/-1;display:flex;justify-content:space-between;justify-self:stretch;padding-top:8px;border-top:1px solid var(--vs-line)}
+}
 .crivo-visual.crivo-visual--atlas .vs-study-toolbar{margin-bottom:0;gap:6px}
 .crivo-visual.crivo-visual--atlas .vs-mode-row{margin:0}
 .crivo-visual.crivo-visual--atlas .vs-mode-row .vs-modes{flex:1 1 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));width:100%}

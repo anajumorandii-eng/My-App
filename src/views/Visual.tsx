@@ -1,7 +1,7 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { AnimatePresence, motion, useReducedMotion } from 'motion/react';
 import { useNavigate, useSearchParams } from 'react-router-dom';
-import { ArrowLeft, ChartNoAxesColumn, Compass, HelpCircle, RotateCcw, Search, Undo2, Waypoints, X } from 'lucide-react';
+import { ArrowLeft, ChartNoAxesColumn, ChevronLeft, ChevronRight, Compass, HelpCircle, RotateCcw, Search, Undo2, Waypoints, X } from 'lucide-react';
 import { interactiveSummaries } from '../data/interactiveSummaries';
 import { useMateriaLembrada } from '../hooks/useMateriaLembrada';
 
@@ -292,6 +292,17 @@ export default function Visual() {
   // Preferências do Personalizar, que agora mora no topo do app (layout).
   const preferencias = useAmbienteApp()?.preferencias ?? PREFERENCIAS_PADRAO;
   const summary = summaryId ? interactiveSummaries.find((item) => item.id === summaryId) : undefined;
+  // A ordem global de `interactiveSummaries` intercala blocos soltos de outras
+  // matérias (ex.: índice 0 é Física seguido por Atualidades no índice 1). A
+  // navegação fica na disciplina do capítulo aberto, preservando a mesma ordem
+  // que a estudante vê ao filtrar a biblioteca visual.
+  const subjectChapters = useMemo(
+    () => (summary ? interactiveSummaries.filter((item) => item.subject === summary.subject) : []),
+    [summary],
+  );
+  const chapterIndex = summary ? subjectChapters.findIndex((item) => item.id === summary.id) : -1;
+  const prevChapter = chapterIndex > 0 ? subjectChapters[chapterIndex - 1] : null;
+  const nextChapter = chapterIndex >= 0 && chapterIndex < subjectChapters.length - 1 ? subjectChapters[chapterIndex + 1] : null;
   const map = useMemo(() => (summary ? buildVisualMap(summary) : null), [summary]);
   const itemProgress = summary ? progress[summary.id] : undefined;
   const answers = useMemo(
@@ -466,17 +477,45 @@ export default function Visual() {
           <span>{summary.subject}{summary.topic !== summary.title ? ` / ${summary.topic}` : ''}</span>
           <strong>{summary.title}</strong>
         </div>
-      <button
-        type="button"
-        className="vs-domain-toggle"
-        aria-label="Mostrar domínio"
-        title="Mostrar domínio"
-        aria-pressed={mostrarDominio}
-        onClick={() => setMostrarDominio((v) => !v)}
-      >
-        <ChartNoAxesColumn aria-hidden="true" />
-        <span>Mostrar domínio</span>
-      </button>
+        <button
+          type="button"
+          className="vs-domain-toggle"
+          aria-label="Mostrar domínio"
+          title="Mostrar domínio"
+          aria-pressed={mostrarDominio}
+          onClick={() => setMostrarDominio((v) => !v)}
+        >
+          <ChartNoAxesColumn aria-hidden="true" />
+          <span>Mostrar domínio</span>
+        </button>
+        <nav className="vs-chapter-nav" aria-label="Navegação entre capítulos">
+          <button
+            type="button"
+            className="vs-chapter-nav-btn"
+            disabled={!prevChapter}
+            aria-label={prevChapter ? `Anterior: ${prevChapter.title}` : 'Anterior (primeiro capítulo da disciplina)'}
+            title={prevChapter ? `Anterior: ${prevChapter.title}` : 'Primeiro capítulo da disciplina'}
+            onClick={() => prevChapter && setSearchParams({ summary: prevChapter.id })}
+          >
+            <ChevronLeft aria-hidden="true" />
+            <span>Anterior</span>
+          </button>
+          <span className="vs-chapter-nav-pos">
+            <span className="sr-only">Capítulo {chapterIndex + 1} de {subjectChapters.length} em {summary.subject}</span>
+            <span aria-hidden="true">{chapterIndex + 1} / {subjectChapters.length}</span>
+          </span>
+          <button
+            type="button"
+            className="vs-chapter-nav-btn"
+            disabled={!nextChapter}
+            aria-label={nextChapter ? `Próximo: ${nextChapter.title}` : 'Próximo (último capítulo da disciplina)'}
+            title={nextChapter ? `Próximo: ${nextChapter.title}` : 'Último capítulo da disciplina'}
+            onClick={() => nextChapter && setSearchParams({ summary: nextChapter.id })}
+          >
+            <span>Próximo</span>
+            <ChevronRight aria-hidden="true" />
+          </button>
+        </nav>
       </header>
 
       {syncError && <div role="alert" className="rounded-xl border border-amber-200 bg-amber-50 p-3 text-sm text-amber-900">{syncError}</div>}
