@@ -363,7 +363,7 @@ export const MATH_COMPLEX_CHAPTERS: Record<MathComplexKey, ChemistryQ14Spec> = {
       },
     ],
     alternate: {
-      text: 'P(x) + 8 = x³ − 2x² − 5x + 14: a curva subiu 8 e o vale, que estava em −4, ficou em 4. Ela corta o eixo uma vez só, perto de −2,4. Continuam sendo três raízes, mas duas são complexas.',
+      text: 'P(x) + 8 = x³ − 2x² − 5x + 14: a curva subiu 8, e o vale, perto de x = 2,12, saiu de −4,06 para 3,94. Ela corta o eixo uma vez só, perto de −2,4. Continuam sendo três raízes, mas duas são complexas.',
       detail: 'Grau n: exatamente n raízes complexas, até n reais.',
       reading: { number: '1 real', unit: '2 complexas' },
       label: 'Um corte só',

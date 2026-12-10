@@ -74,6 +74,12 @@ export function realRoots(c: readonly number[], lo: number, hi: number, steps = 
   }
   return out;
 }
+/** Pontos críticos de ax³ + bx² + cx + d, as raízes de 3ax² + 2bx + c, em ordem. */
+export function cubicCritical(c: readonly number[]) {
+  const [a, b, k] = [3 * c[0], 2 * c[1], c[2]];
+  const d = Math.sqrt(b * b - 4 * a * k);
+  return [(-b - d) / (2 * a), (-b + d) / (2 * a)].sort((x, y) => x - y);
+}
 /** Girard para grau n: soma = −a₁/a₀, produto = (−1)ⁿ · aₙ/a₀. */
 export function girard(c: readonly number[]) {
   const n = c.length - 1;
@@ -524,8 +530,10 @@ function paintPolinomios(s: Scene): Vec3 {
   if (g(x) > -13 && g(x) < 21.5) dot(s, pl, [x, g(x)], p.point, 8, 4.4);
   lab(s, pl, `cortes: ${roots.filter(r => x >= r).length} de ${roots.length}`, [-1.6, 18], p.point, 0, 0, 12.5);
   if (alt) {
-    dot(s, pl, [2, 4], p.plate2, 6, 3.6);
-    lab(s, pl, 'vale em 4: não corta', [2, 4], p.plate2, 40, -16, 11.5);
+    // O vale é o mínimo local (derivada nula em x ≈ 2,12), não o ponto x = 2, onde a curva ainda desce.
+    const xv = cubicCritical(c)[1], yv = g(xv);
+    dot(s, pl, [xv, yv], p.plate2, 6, 3.6);
+    lab(s, pl, `vale ≈ ${br(yv, 2)}: não corta`, [xv, yv], p.plate2, 40, -16, 11.5);
   }
   s.reserve([P(pl, [-3.4, -13]), P(pl, [4.6, 21.5])]);
   return P(pl, [roots[roots.length - 1], 0], 7);

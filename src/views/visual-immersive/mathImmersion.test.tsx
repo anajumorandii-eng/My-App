@@ -46,7 +46,7 @@ import {
 } from './mathLogModels';
 import { MATH_COMPLEX_CHAPTERS, type MathComplexKey } from './mathComplexChapters';
 import {
-  CUBIC, P3, P3_UP, absGeHolds, absLtHolds, cabs, cdiv, cmul, conjugateQuadratic, cpow, cstr, evalPoly, girard, polyStr,
+  CUBIC, P3, P3_UP, absGeHolds, absLtHolds, cabs, cdiv, cmul, conjugateQuadratic, cpow, cstr, cubicCritical, evalPoly, girard, polyStr,
   mathComplexMetricsAt, nthRoots, realRoots, ruffini, solveAbsEq,
 } from './mathComplexModels';
 import { foldPoints, halfOf, reflectAcross, rotateAbout, shoelace } from './mathPlaneKit';
@@ -611,6 +611,11 @@ describe('Matemática: módulo, complexos e polinômios', () => {
     const up = realRoots(P3_UP, -5, 5);
     expect(up).toHaveLength(1);
     expect(up[0]).toBeCloseTo(-2.4, 1);
+    // O vale de P + 8 é o mínimo local, em x ≈ 2,12, e fica acima do eixo: por isso não há outro corte.
+    const xv = cubicCritical(P3_UP)[1];
+    expect(xv).toBeCloseTo(2.1196, 4);
+    expect(evalPoly(P3_UP, xv)).toBeCloseTo(3.9393, 4);
+    expect(evalPoly(P3, xv)).toBeCloseTo(-4.0607, 4);
   });
 
   it('Girard dá soma 6 e produto 6, e o par conjugado de 3 + 2i dá x² − 6x + 13', () => {
