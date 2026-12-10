@@ -37,6 +37,14 @@ export const womenCases = (H: number, M: number, k: number) =>
   Array.from({ length: Math.min(M, k) }, (_, i) => comb(M, i + 1) * comb(H, k - i - 1));
 export const atLeastOne = (H: number, M: number, k: number) => comb(H + M, k) - comb(H, k);
 /** O atalho errado: fixa uma mulher e completa com quaisquer; conta comissões repetidas. */
+/**
+ * k índices distintos de 0..n−1 a passo fixo. Com o passo primo com n, os k
+ * primeiros saltos nunca repetem posição. Antes a mão era sorteada por três
+ * fórmulas soltas e filtrada: no tick 22 saíam [50, 39, 39], e a cena mostrava
+ * só duas cartas numa contagem de trios.
+ */
+export const spreadPick = (n: number, k: number, seed: number, step: number) =>
+  Array.from({ length: k }, (_, j) => (((seed + j * step) % n) + n) % n);
 export const overlapShortcut = (H: number, M: number, k: number) => M * comb(H + M - 1, k - 1);
 
 export function mathCountMetricsAt(
@@ -369,8 +377,7 @@ function paintCtGrupo(s: Scene): Vec3 {
   const pool = LETTERS.concat(['H']);
   const rest = pool.slice(1);
   const need = alt ? 3 : 2;
-  const pick = [0, 1, 2].map(j => rest[(tick * (j + 2) + j * 3) % 7]).filter((v, i, a) => a.indexOf(v) === i);
-  while (pick.length < need) pick.push(rest.find(r => !pick.includes(r))!);
+  const pick = spreadPick(rest.length, 3, tick * 2, 3).map(i => rest[i]);
   pool.forEach((L, i) => {
     const home: P2 = [(i % 4) * 1.1, 1.6 - Math.floor(i / 4) * 1.2];
     if (i === 0) {
@@ -397,7 +404,7 @@ function paintCtTecnicas(s: Scene): Vec3 {
     const pl = sheet(s, [-0.8, 13.4], [-3.8, 4.4]);
     const suits = [p.plate, p.plate2, p.plate3, p.curve3];
     const tick = still ? 0 : Math.floor(t * 0.8);
-    const chosen = [(tick * 7) % 52, (tick * 11 + 5) % 52, (tick * 17 + 29) % 52].filter((v, i, a) => a.indexOf(v) === i);
+    const chosen = spreadPick(52, 3, tick * 7, 17);
     for (let i = 0; i < 52; i++) {
       const r = Math.floor(i / 13), c = i % 13;
       const on = chosen.includes(i);
