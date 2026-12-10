@@ -268,6 +268,11 @@ const mathScenes = {
   'summary-matematica-o-problema-da-fila': mathScene('ctFila'),
   'summary-matematica-o-problema-do-grupo': mathScene('ctGrupo'),
   'summary-matematica-tecnicas-de-contagem': mathScene('ctTecnicas'),
+  'mat-probabilidade-contagem': mathScene('pbIntro'),
+  'summary-matematica-eventos-disjuntos-e-eventos-independentes': mathScene('pbEventos'),
+  'summary-matematica-operacoes-com-probabilidades': mathScene('pbOperacoes'),
+  'summary-matematica-estatistica-descritiva': mathScene('esDescritiva'),
+  'summary-matematica-medias': mathScene('esMedias'),
 };
 
 function anatomyScene(load: () => Promise<AnatomyChapter>) {

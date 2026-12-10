@@ -55,12 +55,12 @@ export function mathCountMetricsAt(
 type Scene = PlaneScene;
 const lab = (s: Scene, pl: MathPlane, text: string, q: P2, color: string, dx = 0, dy = 0, size?: number) =>
   labWorld(s, pl, text, q, color, dx, -dy, size);
-const rect = (x0: number, y0: number, x1: number, y1: number): P2[] => [[x0, y0], [x1, y0], [x1, y1], [x0, y1]];
+export const rect = (x0: number, y0: number, x1: number, y1: number): P2[] => [[x0, y0], [x1, y0], [x1, y1], [x0, y1]];
 const cyc = (t: number, speed: number) => (t * speed) % 1;
 const milhar = (v: number) => v.toLocaleString('pt-BR');
 
 /** Ficha com corpo: um cubo achatado com a letra por cima. */
-function token(s: Scene, pl: MathPlane, q: P2, color: string, text = '', w = 0.8, alpha = 0.7) {
+export function token(s: Scene, pl: MathPlane, q: P2, color: string, text = '', w = 0.8, alpha = 0.7) {
   plate(s, pl, rect(q[0] - w / 2, q[1] - w / 2, q[0] + w / 2, q[1] + w / 2), color, 4, alpha, w * pl.s * 0.7);
   if (text) lab(s, pl, text, q, s.p.guide, 0, 0, 12.5);
 }
@@ -71,7 +71,7 @@ function slot(s: Scene, pl: MathPlane, q: P2, w = 0.9) {
   c.forEach((a, i) => dash(s, pl, a, c[(i + 1) % 4], s.p.boardEdge, 2));
 }
 /** Barra horizontal com corpo, de x0 a x1. */
-function hbar(s: Scene, pl: MathPlane, x0: number, x1: number, y: number, h: number, color: string, alpha = 0.6, z = 2) {
+export function hbar(s: Scene, pl: MathPlane, x0: number, x1: number, y: number, h: number, color: string, alpha = 0.6, z = 2) {
   if (x1 - x0 < 1e-3) return;
   plate(s, pl, rect(x0, y - h / 2, x1, y + h / 2), color, z, alpha, 10);
 }
