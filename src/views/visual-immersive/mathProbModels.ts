@@ -329,7 +329,8 @@ function unitSquare(s: Scene, pl: MathPlane, S: number, x0: number, y0: number, 
   const ga = smooth(k * 2.2), gb = smooth(k * 2.2 - 0.8);
   plate(s, pl, rect(x0, y0, x0 + pa * S * ga, y0 + S), p.plate, 2, 0.4, 5);
   if (gb > 0) plate(s, pl, rect(x0, y0, x0 + S, y0 + pb * S * gb), p.plate2, 3, 0.4, 5);
-  const gc = smooth(k * 2.2 - 1.4);
+  // 2,4 e não 2,2: com k no teto, smooth(0,8) parava em ≈ 0,896 e a correção, que exige 0,9, nunca aparecia.
+  const gc = smooth(k * 2.4 - 1.4);
   if (gc > 0) plate(s, pl, rect(x0, y0, x0 + pa * S, y0 + pb * S), p.alert, 4 + 20 * gc, 0.7, 8);
   return gc;
 }
