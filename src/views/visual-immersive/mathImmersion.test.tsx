@@ -51,7 +51,7 @@ import {
 } from './mathComplexModels';
 import { MATH_COUNT_CHAPTERS, type MathCountKey } from './mathCountChapters';
 import {
-  adjacentPairs, arr, atLeastOne, comb, fact, mathCountMetricsAt, notAdjacent, overlapShortcut, permRep, plateCount, womenCases,
+  adjacentPairs, arr, atLeastOne, comb, fact, mathCountMetricsAt, notAdjacent, overlapShortcut, permRep, spreadPick, plateCount, womenCases,
 } from './mathCountModels';
 import { MATH_PROB_CHAPTERS, type MathProbKey } from './mathProbChapters';
 import {
@@ -674,6 +674,13 @@ describe('Matemática: contagem', () => {
     expect(womenCases(5, 4, 4).reduce((a, b) => a + b, 0)).toBe(atLeastOne(5, 4, 4));
     expect(atLeastOne(5, 4, 4)).toBe(121);
     expect(overlapShortcut(5, 4, 4)).toBe(224);
+  });
+
+  it('a mão de cartas e a escolha de letras têm sempre três índices distintos', () => {
+    for (let tick = 0; tick < 200; tick++) {
+      expect(new Set(spreadPick(52, 3, tick * 7, 17)).size, `tick ${tick}`).toBe(3);
+      expect(new Set(spreadPick(7, 3, tick * 2, 3)).size, `tick ${tick}`).toBe(3);
+    }
   });
 
   it('a métrica do cenário alternativo muda o que a cena mostra', () => {
