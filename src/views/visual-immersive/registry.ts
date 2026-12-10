@@ -259,6 +259,11 @@ const mathScenes = {
   'summary-matematica-introducao-aos-logaritmos': mathScene('logIntro'),
   'summary-matematica-equacoes-e-funcoes-logaritmicas': mathScene('logFuncoes'),
   'summary-matematica-modelagem-exponencial-de-problemas': mathScene('expModelagem'),
+  'summary-matematica-modulo-de-um-numero-real': mathScene('moduloReal'),
+  'summary-matematica-numeros-complexos': mathScene('cxIntro'),
+  'summary-matematica-a-geometria-dos-numeros-complexos': mathScene('cxGeometria'),
+  'summary-matematica-polinomios': mathScene('polinomios'),
+  'summary-matematica-equacoes-polinomiais': mathScene('polEquacoes'),
 };
 
 function anatomyScene(load: () => Promise<AnatomyChapter>) {
