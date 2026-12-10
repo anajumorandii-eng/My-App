@@ -58,6 +58,11 @@ import {
   DADOS, EXAME, EXTREMO, atLeastOneIndep, deviations, frac, harmonicSpeed, mathProbMetricsAt, mean, median, mode,
   redAfterBlue, stdev, twoReds, unionProb, variance, weightedMean,
 } from './mathProbModels';
+import { MATH_MATRIX_CHAPTERS, type MathMatrixKey } from './mathMatrixChapters';
+import {
+  A_NUL, A_RES, B_NUL, B_RES, DET_B, DET_M, ELIMINACAO, ESTICA, ROT, SIS3, SIS3_B,
+  classify2, cramer2, det2, det3, mathMatrixMetricsAt, matMul, solve3,
+} from './mathMatrixModels';
 import { foldPoints, halfOf, reflectAcross, rotateAbout, shoelace } from './mathPlaneKit';
 import { immersiveSceneFor } from './registry';
 
@@ -746,6 +751,47 @@ describe('Matemática: probabilidade e estatística', () => {
   });
 });
 
+describe('Matemática: matrizes', () => {
+  it('AB e BA dos resumos, produto nulo e a ordem das transformações', () => {
+    expect(matMul(A_RES, B_RES)).toEqual([[19, 22], [43, 50]]);
+    expect(matMul(B_RES, A_RES)).toEqual([[23, 34], [31, 46]]);
+    expect(matMul(A_NUL, B_NUL)).toEqual([[0, 0], [0, 0]]);
+    expect(matMul(ESTICA, ROT)).toEqual([[0, -2], [1, 0]]);
+    expect(matMul(ROT, ESTICA)).toEqual([[0, -1], [2, 0]]);
+  });
+
+  it('determinante, troca de linhas, colapso e Cramer', () => {
+    expect(det2(DET_M)).toBe(-2);
+    expect(det2([DET_M[1], DET_M[0]])).toBe(2);
+    expect(det2([[1, 2], [2, 4]])).toBe(0);
+    expect(cramer2(DET_M, DET_B)).toEqual({ D: -2, Dx: -4, Dy: -2, x: 2, y: 1 });
+    expect(det3([[2, 0, 0], [5, 3, 0], [1, 4, 7]])).toBe(42);
+  });
+
+  it('discussão: determinado, impossível e indeterminado', () => {
+    expect(classify2([[1, 1], [1, -1]], [3, 1])).toBe('determinado');
+    expect(classify2([[2, 3], [4, 6]], [6, 15])).toBe('impossivel');
+    expect(cramer2([[2, 3], [4, 6]], [6, 15]).Dx).toBe(-9);
+    expect(classify2([[2, 3], [4, 6]], [6, 12])).toBe('indeterminado');
+    // Os três determinantes zeram, mas 0x + 0y = 1 não tem solução.
+    expect(classify2([[0, 0], [0, 0]], [1, 0])).toBe('impossivel');
+    expect(classify2([[0, 0], [0, 0]], [0, 0])).toBe('indeterminado');
+  });
+
+  it('a escada do escalonamento chega a (1, 2, 3) e cada degrau preserva as soluções', () => {
+    expect(solve3(SIS3, SIS3_B).map(v => Math.round(v * 1e9) / 1e9)).toEqual([1, 2, 3]);
+    for (const M of ELIMINACAO) for (const row of M) expect(row[0] * 1 + row[1] * 2 + row[2] * 3).toBe(row[3]);
+  });
+
+  it('a métrica do cenário alternativo muda o que a cena mostra', () => {
+    for (const key of Object.keys(MATH_MATRIX_CHAPTERS) as MathMatrixKey[]) {
+      const a = mathMatrixMetricsAt(key, 4, 'primary', 1, true);
+      const b = mathMatrixMetricsAt(key, 4, 'alternate', 1, true);
+      expect(b.tertiaryValue, key).not.toBe(a.tertiaryValue);
+    }
+  });
+});
+
 describe('Matemática: movimento e tipografia', () => {
   it('os capítulos produzem métricas com movimento real entre t=0,4 s e t=2,0 s', () => {
     for (const key of Object.keys(MATH_TRIG_CHAPTERS) as MathTrigKey[]) {
@@ -803,6 +849,11 @@ describe('Matemática: movimento e tipografia', () => {
       const b = mathProbMetricsAt(key, 2, 'primary', 2.0, false);
       expect(b.primaryCoord).not.toBeCloseTo(a.primaryCoord, 3);
     }
+    for (const key of Object.keys(MATH_MATRIX_CHAPTERS) as MathMatrixKey[]) {
+      const a = mathMatrixMetricsAt(key, 2, 'primary', 0.4, false);
+      const b = mathMatrixMetricsAt(key, 2, 'primary', 2.0, false);
+      expect(b.primaryCoord).not.toBeCloseTo(a.primaryCoord, 3);
+    }
   });
 
   // Limites do trilho e do título no iPad em retrato: acima deles o texto quebra fora da caixa.
@@ -826,7 +877,7 @@ describe('Matemática: registro e interação', () => {
   // Chave repetida entre famílias some calada no espalhamento de MATH_CHAPTERS: "trianguloRetangulo"
   // da geometria plana sobrescreveu a da trigonometria, e o capítulo de trigonometria ficou sem texto.
   it('nenhuma chave se repete entre as famílias de capítulos', () => {
-    const families = [MATH_TRIG_CHAPTERS, MATH_SPACE_CHAPTERS, MATH_ANALYTIC_CHAPTERS, MATH_PLANE_CHAPTERS, MATH_AREA_CHAPTERS, MATH_EQUATION_CHAPTERS, MATH_FUNCTION_CHAPTERS, MATH_LOG_CHAPTERS, MATH_COMPLEX_CHAPTERS, MATH_COUNT_CHAPTERS, MATH_PROB_CHAPTERS];
+    const families = [MATH_TRIG_CHAPTERS, MATH_SPACE_CHAPTERS, MATH_ANALYTIC_CHAPTERS, MATH_PLANE_CHAPTERS, MATH_AREA_CHAPTERS, MATH_EQUATION_CHAPTERS, MATH_FUNCTION_CHAPTERS, MATH_LOG_CHAPTERS, MATH_COMPLEX_CHAPTERS, MATH_COUNT_CHAPTERS, MATH_PROB_CHAPTERS, MATH_MATRIX_CHAPTERS];
     const total = families.reduce((n, f) => n + Object.keys(f).length, 0);
     expect(Object.keys(MATH_CHAPTERS)).toHaveLength(total);
   });

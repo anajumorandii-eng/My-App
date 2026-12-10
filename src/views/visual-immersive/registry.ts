@@ -273,6 +273,9 @@ const mathScenes = {
   'summary-matematica-operacoes-com-probabilidades': mathScene('pbOperacoes'),
   'summary-matematica-estatistica-descritiva': mathScene('esDescritiva'),
   'summary-matematica-medias': mathScene('esMedias'),
+  'summary-matematica-multiplicacao-de-matrizes': mathScene('mxProduto'),
+  'summary-matematica-determinantes': mathScene('mxDet'),
+  'summary-matematica-discussao-de-sistemas-lineares': mathScene('mxSistemas'),
 };
 
 function anatomyScene(load: () => Promise<AnatomyChapter>) {
