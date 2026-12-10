@@ -255,6 +255,10 @@ const mathScenes = {
   'summary-matematica-composicao-de-funcoes': mathScene('fnComposicao'),
   'summary-matematica-inversao-de-funcoes': mathScene('fnInversa'),
   'summary-matematica-transformacoes-em-graficos-de-funcoes': mathScene('fnTransformacoes'),
+  'summary-matematica-introducao-ao-modelo-exponencial': mathScene('expModelo'),
+  'summary-matematica-introducao-aos-logaritmos': mathScene('logIntro'),
+  'summary-matematica-equacoes-e-funcoes-logaritmicas': mathScene('logFuncoes'),
+  'summary-matematica-modelagem-exponencial-de-problemas': mathScene('expModelagem'),
 };
 
 function anatomyScene(load: () => Promise<AnatomyChapter>) {
