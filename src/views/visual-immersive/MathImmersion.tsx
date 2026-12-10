@@ -18,6 +18,8 @@ import { MATH_LOG_CHAPTERS, type MathLogKey } from './mathLogChapters';
 import { makeMathLogPainter } from './mathLogModels';
 import { MATH_COMPLEX_CHAPTERS, type MathComplexKey } from './mathComplexChapters';
 import { makeMathComplexPainter } from './mathComplexModels';
+import { MATH_COUNT_CHAPTERS, type MathCountKey } from './mathCountChapters';
+import { makeMathCountPainter } from './mathCountModels';
 import type { DynamicsScenarioSlot } from './dynamicsModels';
 import {
   ImmersiveShell, useImmersiveCanvas, useImmersiveState,
@@ -25,7 +27,7 @@ import {
 } from './immersiveStage';
 import { measureVolumetricStage, type StageRect } from './physics3d';
 
-export type MathKey = MathTrigKey | MathSpaceKey | MathAnalyticKey | MathPlaneKey | MathAreaKey | MathEquationKey | MathFunctionKey | MathLogKey | MathComplexKey;
+export type MathKey = MathTrigKey | MathSpaceKey | MathAnalyticKey | MathPlaneKey | MathAreaKey | MathEquationKey | MathFunctionKey | MathLogKey | MathComplexKey | MathCountKey;
 
 export const MATH_CHAPTERS: Record<MathKey, ChemistryQ14Spec> = {
   ...MATH_TRIG_CHAPTERS,
@@ -37,6 +39,7 @@ export const MATH_CHAPTERS: Record<MathKey, ChemistryQ14Spec> = {
   ...MATH_FUNCTION_CHAPTERS,
   ...MATH_LOG_CHAPTERS,
   ...MATH_COMPLEX_CHAPTERS,
+  ...MATH_COUNT_CHAPTERS,
 };
 
 type Painter = (frame: ImmersiveFrame, kind: never, phase: number, scenario: DynamicsScenarioSlot, stage: StageRect, hotspot: HTMLButtonElement | null) => void;
@@ -64,6 +67,7 @@ const FAMILIES: { chapters: Record<string, ChemistryQ14Spec>; make: () => Painte
   { chapters: MATH_FUNCTION_CHAPTERS, make: makeMathFunctionPainter as () => Painter, camera: FLAT_CAMERA },
   { chapters: MATH_LOG_CHAPTERS, make: makeMathLogPainter as () => Painter, camera: FLAT_CAMERA },
   { chapters: MATH_COMPLEX_CHAPTERS, make: makeMathComplexPainter as () => Painter, camera: FLAT_CAMERA },
+  { chapters: MATH_COUNT_CHAPTERS, make: makeMathCountPainter as () => Painter, camera: FLAT_CAMERA },
 ];
 
 const familyOf = (key: MathKey) => FAMILIES.findIndex(f => key in f.chapters);
