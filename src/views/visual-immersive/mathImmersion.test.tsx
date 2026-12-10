@@ -53,6 +53,11 @@ import { MATH_COUNT_CHAPTERS, type MathCountKey } from './mathCountChapters';
 import {
   adjacentPairs, arr, atLeastOne, comb, fact, mathCountMetricsAt, notAdjacent, overlapShortcut, permRep, spreadPick, plateCount, womenCases,
 } from './mathCountModels';
+import { MATH_PROB_CHAPTERS, type MathProbKey } from './mathProbChapters';
+import {
+  DADOS, EXAME, EXTREMO, atLeastOneIndep, deviations, frac, harmonicSpeed, mathProbMetricsAt, mean, median, mode,
+  redAfterBlue, stdev, twoReds, unionProb, variance, weightedMean,
+} from './mathProbModels';
 import { foldPoints, halfOf, reflectAcross, rotateAbout, shoelace } from './mathPlaneKit';
 import { immersiveSceneFor } from './registry';
 
@@ -687,6 +692,60 @@ describe('Matemática: contagem', () => {
   });
 });
 
+describe('Matemática: probabilidade e estatística', () => {
+  it('dado, união, urna sem reposição e o exame de 10.000 pessoas', () => {
+    expect(frac(3, 6)).toBe('1/2');
+    expect(unionProb(3 / 6, 3 / 6, 2 / 6)).toBeCloseTo(4 / 6, 12);
+    expect(redAfterBlue(4, 6)).toBeCloseTo(4 / 9, 12);
+    expect(EXAME).toMatchObject({ sick: 100, tp: 95, fp: 990, positives: 1085 });
+    expect(EXAME.ppv * 100).toBeCloseTo(8.76, 2);
+    expect(EXAME.tp / EXAME.sick).toBeCloseTo(0.95, 12);
+  });
+
+  it('disjuntos somam, independentes multiplicam e pelo menos um sai do complemento', () => {
+    expect(5 / 8 + 3 / 8).toBe(1);
+    expect(0.5 * 0.5 + 0.5 * 0.5).toBe(0.5);
+    expect(atLeastOneIndep([0.7, 0.6])).toBeCloseTo(0.88, 12);
+    expect(0.7 + 0.6 - 0.7 * 0.6).toBeCloseTo(atLeastOneIndep([0.7, 0.6]), 12);
+    expect(atLeastOneIndep([0.5, 0.5])).toBeCloseTo(0.75, 12);
+  });
+
+  it('duas vermelhas sem reposição dão 5/14, pela árvore e pela contagem; com reposição, 25/64', () => {
+    expect(twoReds(5, 3)).toBeCloseTo(5 / 14, 12);
+    expect(twoReds(5, 3)).toBeCloseTo(comb(5, 2) / comb(8, 2), 12);
+    expect(frac(comb(5, 2), comb(8, 2))).toBe('5/14');
+    expect(twoReds(5, 3, true)).toBeCloseTo(25 / 64, 12);
+  });
+
+  it('média, mediana, desvios e variância de 4, 8, 6, 5, 3, 7', () => {
+    expect(mean(DADOS)).toBe(5.5);
+    expect(median(DADOS)).toBe(5.5);
+    expect(median([...DADOS.slice(0, 1), 80, ...DADOS.slice(2)])).toBe(5.5);
+    expect(deviations(DADOS).reduce((a, b) => a + b, 0)).toBeCloseTo(0, 12);
+    expect(variance(DADOS) * 6).toBeCloseTo(17.5, 12);
+    expect(variance(DADOS)).toBeCloseTo(2.9167, 4);
+    expect(stdev(DADOS)).toBeCloseTo(1.708, 3);
+  });
+
+  it('média ponderada 6,8, valor extremo e velocidade média 72 km/h', () => {
+    expect(weightedMean([8, 6], [2, 3])).toBeCloseTo(6.8, 12);
+    expect(weightedMean([8, 6], [1, 1])).toBe(7);
+    expect(mean(EXTREMO)).toBe(8);
+    expect([median(EXTREMO), mode(EXTREMO)]).toEqual([3, 3]);
+    expect(harmonicSpeed([60, 90])).toBeCloseTo(72, 12);
+    expect(360 / (180 / 60 + 180 / 90)).toBe(72);
+    expect(mean([60, 90])).toBe(75);
+  });
+
+  it('a métrica do cenário alternativo muda o que a cena mostra', () => {
+    for (const key of Object.keys(MATH_PROB_CHAPTERS) as MathProbKey[]) {
+      const a = mathProbMetricsAt(key, 4, 'primary', 1, true);
+      const b = mathProbMetricsAt(key, 4, 'alternate', 1, true);
+      expect(b.tertiaryValue, key).not.toBe(a.tertiaryValue);
+    }
+  });
+});
+
 describe('Matemática: movimento e tipografia', () => {
   it('os capítulos produzem métricas com movimento real entre t=0,4 s e t=2,0 s', () => {
     for (const key of Object.keys(MATH_TRIG_CHAPTERS) as MathTrigKey[]) {
@@ -739,6 +798,11 @@ describe('Matemática: movimento e tipografia', () => {
       const b = mathCountMetricsAt(key, 2, 'primary', 2.0, false);
       expect(b.primaryCoord).not.toBeCloseTo(a.primaryCoord, 3);
     }
+    for (const key of Object.keys(MATH_PROB_CHAPTERS) as MathProbKey[]) {
+      const a = mathProbMetricsAt(key, 2, 'primary', 0.4, false);
+      const b = mathProbMetricsAt(key, 2, 'primary', 2.0, false);
+      expect(b.primaryCoord).not.toBeCloseTo(a.primaryCoord, 3);
+    }
   });
 
   // Limites do trilho e do título no iPad em retrato: acima deles o texto quebra fora da caixa.
@@ -762,7 +826,7 @@ describe('Matemática: registro e interação', () => {
   // Chave repetida entre famílias some calada no espalhamento de MATH_CHAPTERS: "trianguloRetangulo"
   // da geometria plana sobrescreveu a da trigonometria, e o capítulo de trigonometria ficou sem texto.
   it('nenhuma chave se repete entre as famílias de capítulos', () => {
-    const families = [MATH_TRIG_CHAPTERS, MATH_SPACE_CHAPTERS, MATH_ANALYTIC_CHAPTERS, MATH_PLANE_CHAPTERS, MATH_AREA_CHAPTERS, MATH_EQUATION_CHAPTERS, MATH_FUNCTION_CHAPTERS, MATH_LOG_CHAPTERS, MATH_COMPLEX_CHAPTERS, MATH_COUNT_CHAPTERS];
+    const families = [MATH_TRIG_CHAPTERS, MATH_SPACE_CHAPTERS, MATH_ANALYTIC_CHAPTERS, MATH_PLANE_CHAPTERS, MATH_AREA_CHAPTERS, MATH_EQUATION_CHAPTERS, MATH_FUNCTION_CHAPTERS, MATH_LOG_CHAPTERS, MATH_COMPLEX_CHAPTERS, MATH_COUNT_CHAPTERS, MATH_PROB_CHAPTERS];
     const total = families.reduce((n, f) => n + Object.keys(f).length, 0);
     expect(Object.keys(MATH_CHAPTERS)).toHaveLength(total);
   });
