@@ -44,6 +44,11 @@ import {
   compound, decay, expBeatsLinear, markerLimit, halvings, linearTime, log10, logEquationValid, logIneqHolds, mathLogMetricsAt,
   spuriousCandidates, timeToFraction, timeToReach,
 } from './mathLogModels';
+import { MATH_COMPLEX_CHAPTERS, type MathComplexKey } from './mathComplexChapters';
+import {
+  CUBIC, P3, P3_UP, absGeHolds, absLtHolds, cabs, cdiv, cmul, conjugateQuadratic, cpow, cstr, cubicCritical, evalPoly, girard, polyStr,
+  mathComplexMetricsAt, nthRoots, realRoots, ruffini, solveAbsEq,
+} from './mathComplexModels';
 import { foldPoints, halfOf, reflectAcross, rotateAbout, shoelace } from './mathPlaneKit';
 import { immersiveSceneFor } from './registry';
 
@@ -563,6 +568,74 @@ describe('Matemática: exponencial e logaritmo', () => {
   });
 });
 
+describe('Matemática: módulo, complexos e polinômios', () => {
+  it('|2x − 3| = 7 em −2 e 5; k negativo não tem solução; ≥ 9 é união e < 9 é interseção', () => {
+    expect(solveAbsEq(2, -3, 7)).toEqual([-2, 5]);
+    expect(solveAbsEq(1, -1, -2)).toEqual([]);
+    expect(solveAbsEq(1, -1, 0)).toEqual([1]);
+    expect([-2, -1, 0, 4.9, 5, 7].map(absGeHolds)).toEqual([true, true, false, false, true, true]);
+    expect([-1, -0.9, 3, 4.9, 5].map(absLtHolds)).toEqual([false, true, true, true, false]);
+  });
+
+  it('produto, divisão pelo conjugado e potências batem com os resumos', () => {
+    expect(cmul([3, 2], [1, -4])).toEqual([11, -10]);
+    const q = cdiv([5, 3], [2, -1]);
+    expect(q[0]).toBeCloseTo(1.4, 12);
+    expect(q[1]).toBeCloseTo(2.2, 12);
+    expect(cmul([2, -1], [2, 1])).toEqual([5, 0]);
+    expect(cpow([1, 1], 4)).toEqual([-4, 0]);
+    expect(cpow([0, 1], 2)).toEqual([-1, 0]);
+    expect(cabs([3, 4])).toBe(5);
+    expect(cstr([4, -2])).toBe('4 − 2i');
+    expect(cstr([0, 2])).toBe('2i');
+  });
+
+  it('as raízes cúbicas de 8 formam um triângulo de raio 2 e as quartas de 16 um quadrado', () => {
+    const r3 = nthRoots(8, 0, 3);
+    for (const z of r3) {
+      expect(cabs(z)).toBeCloseTo(2, 12);
+      const c = cpow(z, 3);
+      expect(c[0]).toBeCloseTo(8, 9);
+      expect(c[1]).toBeCloseTo(0, 9);
+    }
+    expect(r3[1][0]).toBeCloseTo(-1, 12);
+    expect(r3[1][1]).toBeCloseTo(1.732, 3);
+    expect(nthRoots(16, 0, 4)).toHaveLength(4);
+  });
+
+  it('Ruffini: resto 0 por (x − 1) e resto −4 = P(2) por (x − 2)', () => {
+    expect(ruffini(P3, 1)).toEqual({ row: [1, -1, -6, 0], quotient: [1, -1, -6], rest: 0 });
+    expect(ruffini(P3, 2).rest).toBe(-4);
+    expect(evalPoly(P3, 2)).toBe(-4);
+    expect(realRoots(P3, -5, 5).map(r => Math.round(r * 1e6) / 1e6)).toEqual([-2, 1, 3]);
+    const up = realRoots(P3_UP, -5, 5);
+    expect(up).toHaveLength(1);
+    expect(up[0]).toBeCloseTo(-2.4, 1);
+    // O vale de P + 8 é o mínimo local, em x ≈ 2,12, e fica acima do eixo: por isso não há outro corte.
+    const xv = cubicCritical(P3_UP)[1];
+    expect(xv).toBeCloseTo(2.1196, 4);
+    expect(evalPoly(P3_UP, xv)).toBeCloseTo(3.9393, 4);
+    expect(evalPoly(P3, xv)).toBeCloseTo(-4.0607, 4);
+  });
+
+  it('Girard dá soma 6 e produto 6, e o par conjugado de 3 + 2i dá x² − 6x + 13', () => {
+    expect(girard(CUBIC)).toEqual({ S: 6, P: 6 });
+    expect(girard([1, -5, 6])).toEqual({ S: 5, P: 6 });
+    expect(conjugateQuadratic(3, 2)).toEqual([1, -6, 13]);
+    expect(polyStr(ruffini(P3, 1).quotient)).toBe('x² − x − 6');
+    expect(polyStr(ruffini(P3, 2).quotient)).toBe('x² − 5');
+    expect(realRoots([1, -7, 17, -1, -26], -5, 5).map(r => Math.round(r * 1e6) / 1e6)).toEqual([-1, 2]);
+  });
+
+  it('a métrica do cenário alternativo muda o que a cena mostra', () => {
+    for (const key of Object.keys(MATH_COMPLEX_CHAPTERS) as MathComplexKey[]) {
+      const a = mathComplexMetricsAt(key, 4, 'primary', 1, true);
+      const b = mathComplexMetricsAt(key, 4, 'alternate', 1, true);
+      expect(b.tertiaryValue, key).not.toBe(a.tertiaryValue);
+    }
+  });
+});
+
 describe('Matemática: movimento e tipografia', () => {
   it('os capítulos produzem métricas com movimento real entre t=0,4 s e t=2,0 s', () => {
     for (const key of Object.keys(MATH_TRIG_CHAPTERS) as MathTrigKey[]) {
@@ -605,6 +678,11 @@ describe('Matemática: movimento e tipografia', () => {
       const b = mathLogMetricsAt(key, 2, 'primary', 2.0, false);
       expect(b.primaryCoord).not.toBeCloseTo(a.primaryCoord, 3);
     }
+    for (const key of Object.keys(MATH_COMPLEX_CHAPTERS) as MathComplexKey[]) {
+      const a = mathComplexMetricsAt(key, 2, 'primary', 0.4, false);
+      const b = mathComplexMetricsAt(key, 2, 'primary', 2.0, false);
+      expect(b.primaryCoord).not.toBeCloseTo(a.primaryCoord, 3);
+    }
   });
 
   // Limites do trilho e do título no iPad em retrato: acima deles o texto quebra fora da caixa.
@@ -628,7 +706,7 @@ describe('Matemática: registro e interação', () => {
   // Chave repetida entre famílias some calada no espalhamento de MATH_CHAPTERS: "trianguloRetangulo"
   // da geometria plana sobrescreveu a da trigonometria, e o capítulo de trigonometria ficou sem texto.
   it('nenhuma chave se repete entre as famílias de capítulos', () => {
-    const families = [MATH_TRIG_CHAPTERS, MATH_SPACE_CHAPTERS, MATH_ANALYTIC_CHAPTERS, MATH_PLANE_CHAPTERS, MATH_AREA_CHAPTERS, MATH_EQUATION_CHAPTERS, MATH_FUNCTION_CHAPTERS, MATH_LOG_CHAPTERS];
+    const families = [MATH_TRIG_CHAPTERS, MATH_SPACE_CHAPTERS, MATH_ANALYTIC_CHAPTERS, MATH_PLANE_CHAPTERS, MATH_AREA_CHAPTERS, MATH_EQUATION_CHAPTERS, MATH_FUNCTION_CHAPTERS, MATH_LOG_CHAPTERS, MATH_COMPLEX_CHAPTERS];
     const total = families.reduce((n, f) => n + Object.keys(f).length, 0);
     expect(Object.keys(MATH_CHAPTERS)).toHaveLength(total);
   });
