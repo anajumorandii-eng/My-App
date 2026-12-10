@@ -264,6 +264,10 @@ const mathScenes = {
   'summary-matematica-a-geometria-dos-numeros-complexos': mathScene('cxGeometria'),
   'summary-matematica-polinomios': mathScene('polinomios'),
   'summary-matematica-equacoes-polinomiais': mathScene('polEquacoes'),
+  'summary-matematica-introducao-as-tecnicas-de-contagem': mathScene('ctIntro'),
+  'summary-matematica-o-problema-da-fila': mathScene('ctFila'),
+  'summary-matematica-o-problema-do-grupo': mathScene('ctGrupo'),
+  'summary-matematica-tecnicas-de-contagem': mathScene('ctTecnicas'),
 };
 
 function anatomyScene(load: () => Promise<AnatomyChapter>) {

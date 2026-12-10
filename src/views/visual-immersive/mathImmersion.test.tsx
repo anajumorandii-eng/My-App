@@ -49,6 +49,10 @@ import {
   CUBIC, P3, P3_UP, absGeHolds, absLtHolds, cabs, cdiv, cmul, conjugateQuadratic, cpow, cstr, cubicCritical, evalPoly, girard, polyStr,
   mathComplexMetricsAt, nthRoots, realRoots, ruffini, solveAbsEq,
 } from './mathComplexModels';
+import { MATH_COUNT_CHAPTERS, type MathCountKey } from './mathCountChapters';
+import {
+  adjacentPairs, arr, atLeastOne, comb, fact, mathCountMetricsAt, notAdjacent, overlapShortcut, permRep, spreadPick, plateCount, womenCases,
+} from './mathCountModels';
 import { foldPoints, halfOf, reflectAcross, rotateAbout, shoelace } from './mathPlaneKit';
 import { immersiveSceneFor } from './registry';
 
@@ -636,6 +640,53 @@ describe('Matemática: módulo, complexos e polinômios', () => {
   });
 });
 
+describe('Matemática: contagem', () => {
+  it('placas, fila com A e B separados e o erro do bloco que não gira', () => {
+    expect(plateCount()).toBe(175760000);
+    expect(adjacentPairs(5)).toBe(48);
+    expect(notAdjacent(5)).toBe(72);
+    expect(fact(5) - adjacentPairs(5, 1)).toBe(96);
+  });
+
+  it('arranjo, permutação e repetição batem com os resumos', () => {
+    expect(arr(7, 4)).toBe(840);
+    expect(arr(7, 7)).toBe(5040);
+    expect(permRep(6, [3, 2])).toBe(60);
+    expect(permRep(4, [2])).toBe(12);
+  });
+
+  it('combinações: 56, cargos contra grupo, 120 e reservar contra tirar somam o total', () => {
+    expect(comb(8, 3)).toBe(56);
+    expect(arr(8, 3) / fact(3)).toBe(56);
+    expect([arr(8, 2), comb(8, 2)]).toEqual([56, 28]);
+    expect(comb(6, 3) * comb(4, 2)).toBe(120);
+    expect(comb(7, 2) + comb(7, 3)).toBe(comb(8, 3));
+  });
+
+  it('casos disjuntos e complemento dão 121; o atalho da mulher garantida conta 224', () => {
+    expect(comb(52, 3)).toBe(22100);
+    expect(womenCases(5, 4, 4)).toEqual([40, 60, 20, 1]);
+    expect(womenCases(5, 4, 4).reduce((a, b) => a + b, 0)).toBe(atLeastOne(5, 4, 4));
+    expect(atLeastOne(5, 4, 4)).toBe(121);
+    expect(overlapShortcut(5, 4, 4)).toBe(224);
+  });
+
+  it('a mão de cartas e a escolha de letras têm sempre três índices distintos', () => {
+    for (let tick = 0; tick < 200; tick++) {
+      expect(new Set(spreadPick(52, 3, tick * 7, 17)).size, `tick ${tick}`).toBe(3);
+      expect(new Set(spreadPick(7, 3, tick * 2, 3)).size, `tick ${tick}`).toBe(3);
+    }
+  });
+
+  it('a métrica do cenário alternativo muda o que a cena mostra', () => {
+    for (const key of Object.keys(MATH_COUNT_CHAPTERS) as MathCountKey[]) {
+      const a = mathCountMetricsAt(key, 4, 'primary', 1, true);
+      const b = mathCountMetricsAt(key, 4, 'alternate', 1, true);
+      expect(b.tertiaryValue, key).not.toBe(a.tertiaryValue);
+    }
+  });
+});
+
 describe('Matemática: movimento e tipografia', () => {
   it('os capítulos produzem métricas com movimento real entre t=0,4 s e t=2,0 s', () => {
     for (const key of Object.keys(MATH_TRIG_CHAPTERS) as MathTrigKey[]) {
@@ -683,6 +734,11 @@ describe('Matemática: movimento e tipografia', () => {
       const b = mathComplexMetricsAt(key, 2, 'primary', 2.0, false);
       expect(b.primaryCoord).not.toBeCloseTo(a.primaryCoord, 3);
     }
+    for (const key of Object.keys(MATH_COUNT_CHAPTERS) as MathCountKey[]) {
+      const a = mathCountMetricsAt(key, 2, 'primary', 0.4, false);
+      const b = mathCountMetricsAt(key, 2, 'primary', 2.0, false);
+      expect(b.primaryCoord).not.toBeCloseTo(a.primaryCoord, 3);
+    }
   });
 
   // Limites do trilho e do título no iPad em retrato: acima deles o texto quebra fora da caixa.
@@ -706,7 +762,7 @@ describe('Matemática: registro e interação', () => {
   // Chave repetida entre famílias some calada no espalhamento de MATH_CHAPTERS: "trianguloRetangulo"
   // da geometria plana sobrescreveu a da trigonometria, e o capítulo de trigonometria ficou sem texto.
   it('nenhuma chave se repete entre as famílias de capítulos', () => {
-    const families = [MATH_TRIG_CHAPTERS, MATH_SPACE_CHAPTERS, MATH_ANALYTIC_CHAPTERS, MATH_PLANE_CHAPTERS, MATH_AREA_CHAPTERS, MATH_EQUATION_CHAPTERS, MATH_FUNCTION_CHAPTERS, MATH_LOG_CHAPTERS, MATH_COMPLEX_CHAPTERS];
+    const families = [MATH_TRIG_CHAPTERS, MATH_SPACE_CHAPTERS, MATH_ANALYTIC_CHAPTERS, MATH_PLANE_CHAPTERS, MATH_AREA_CHAPTERS, MATH_EQUATION_CHAPTERS, MATH_FUNCTION_CHAPTERS, MATH_LOG_CHAPTERS, MATH_COMPLEX_CHAPTERS, MATH_COUNT_CHAPTERS];
     const total = families.reduce((n, f) => n + Object.keys(f).length, 0);
     expect(Object.keys(MATH_CHAPTERS)).toHaveLength(total);
   });
