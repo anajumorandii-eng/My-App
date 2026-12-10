@@ -493,3 +493,56 @@ describe('palco único', () => {
     expect(container.querySelectorAll('.vs-chain-link').length).toBeGreaterThan(0);
   });
 });
+
+describe('navegação entre capítulos no topo do Visual', () => {
+  const fisica = interactiveSummaries.filter((item) => item.subject === 'Física');
+
+  it('avança e volta dentro da mesma disciplina sem pular para outra matéria e limpa o estado do modo', async () => {
+    const user = userEvent.setup();
+    const { container } = renderBase(
+      <MemoryRouter initialEntries={['/visual?summary=' + fisica[0].id]}>
+        <Visual />
+      </MemoryRouter>,
+    );
+
+    const nav = screen.getByRole('navigation', { name: 'Navegação entre capítulos' });
+    const anterior = within(nav).getByRole('button', { name: /^Anterior/ });
+    const proximo = within(nav).getByRole('button', { name: /^Próximo/ });
+
+    expect(anterior).toBeDisabled();
+    expect(proximo).toBeEnabled();
+    expect(proximo).toHaveAccessibleName(`Próximo: ${fisica[1].title}`);
+    expect(within(nav).getByText(`1 / ${fisica.length}`)).toBeInTheDocument();
+    expect(within(nav).getByText(`Capítulo 1 de ${fisica.length} em Física`)).toBeInTheDocument();
+
+    // Sai de Explorar e digita rascunho para garantir que trocar de capítulo limpa a mesa.
+    await user.click(screen.getByRole('tab', { name: 'Testar' }));
+    await user.type(screen.getByLabelText('Sua resposta'), 'Rascunho temporário');
+
+    await user.click(proximo);
+    await waitFor(() => expect(container.querySelector('.vs-topic-identity strong')).toHaveTextContent(fisica[1].title));
+    expect(screen.getByRole('tab', { name: 'Explorar' })).toHaveAttribute('aria-selected', 'true');
+    expect(within(nav).getByText(`2 / ${fisica.length}`)).toBeInTheDocument();
+    expect(within(nav).getByRole('button', { name: /^Anterior/ })).toBeEnabled();
+    expect(within(nav).getByRole('button', { name: /^Anterior/ })).toHaveAccessibleName(`Anterior: ${fisica[0].title}`);
+
+    await user.click(within(nav).getByRole('button', { name: /^Anterior/ }));
+    await waitFor(() => expect(container.querySelector('.vs-topic-identity strong')).toHaveTextContent(fisica[0].title));
+    expect(within(nav).getByRole('button', { name: /^Anterior/ })).toBeDisabled();
+    expect(within(nav).getByText(`1 / ${fisica.length}`)).toBeInTheDocument();
+  });
+
+  it('desabilita Próximo no último capítulo da disciplina', () => {
+    const ultimo = fisica[fisica.length - 1];
+    renderBase(
+      <MemoryRouter initialEntries={['/visual?summary=' + ultimo.id]}>
+        <Visual />
+      </MemoryRouter>,
+    );
+
+    const nav = screen.getByRole('navigation', { name: 'Navegação entre capítulos' });
+    expect(within(nav).getByRole('button', { name: /^Anterior/ })).toBeEnabled();
+    expect(within(nav).getByRole('button', { name: /^Próximo/ })).toBeDisabled();
+    expect(within(nav).getByText(`${fisica.length} / ${fisica.length}`)).toBeInTheDocument();
+  });
+});
