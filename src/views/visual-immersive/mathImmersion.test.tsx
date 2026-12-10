@@ -41,7 +41,7 @@ import {
 } from './mathFunctionModels';
 import { MATH_LOG_CHAPTERS, type MathLogKey } from './mathLogChapters';
 import {
-  compound, decay, expBeatsLinear, halvings, linearTime, log10, logEquationValid, logIneqHolds, mathLogMetricsAt,
+  compound, decay, expBeatsLinear, markerLimit, halvings, linearTime, log10, logEquationValid, logIneqHolds, mathLogMetricsAt,
   spuriousCandidates, timeToFraction, timeToReach,
 } from './mathLogModels';
 import { foldPoints, halfOf, reflectAcross, rotateAbout, shoelace } from './mathPlaneKit';
@@ -520,6 +520,12 @@ describe('Matemática: exponencial e logaritmo', () => {
     expect(compound(2000, 0.08, 3)).toBeCloseTo(2519.424, 3);
     expect(halvings(80, 10)).toBe(3);
     expect(decay(80, 10, 30)).toBe(10);
+  });
+
+  it('o ponto da curva 100 · 1,5ᵗ não passa do topo do quadro', () => {
+    const x = markerLimit(820, 1.5);
+    expect(100 * 1.5 ** x).toBeLessThanOrEqual(820);
+    expect(x).toBeGreaterThan(5);
   });
 
   it('2ᵗ alcança 10t perto de 5,9 e não é mais alcançada', () => {

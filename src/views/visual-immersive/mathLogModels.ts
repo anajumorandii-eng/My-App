@@ -36,6 +36,8 @@ export const logEquationValid = (x: number) => x > 0 && x - 3 > 0 && Math.abs(lo
 export const logIneqHolds = (b: number, x: number) => 3 * x - 2 > 0 && x + 4 > 0 && logb(b, 3 * x - 2) > logb(b, x + 4);
 export const timeToReach = (A: number, T: number, alvo: number) => T * Math.log2(alvo / A);
 export const timeToFraction = (T: number, frac: number) => (T * Math.log(frac)) / Math.log(0.5);
+/** Último t em que 100 · bᵗ (b > 1) ainda cabe sob 95% do topo do quadro. */
+export const markerLimit = (top: number, b: number) => Math.min(6.2, Math.log((top * 0.95) / 100) / Math.log(b));
 export const linearTime = (A: number, passo: number, T: number, alvo: number) => ((alvo - A) / passo) * T;
 
 export function mathLogMetricsAt(
@@ -158,7 +160,9 @@ function paintExpModelo(s: Scene): Vec3 {
     dash(s, pl, [0, 0.6], [6.6, 0.6], p.alert, 3);
     lab(s, pl, 'y = 0: nunca tocado', [4.6, 0], p.alert, 0, 18, 11.5);
   }
-  const x = still ? 5.5 : 6.2 * cyc(t, 0.1);
+  // O ponto para onde a curva sai do quadro: 100 · 1,5⁵·⁵ ≈ 930 passaria do topo de 820.
+  const xMax = alt ? 6.2 : markerLimit(top, b);
+  const x = still ? Math.min(5.5, xMax) : xMax * cyc(t, 0.1);
   dot(s, pl, [x, 100 * b ** x], p.point, 7, 4.2);
   lab(s, pl, alt ? '100 · (2/3)ᵗ' : '100 · 1,5ᵗ', [3.4, top * 0.86], p.curve3, 0, 0, 13);
   s.reserve([P(pl, [-0.4, -top * 0.1]), P(pl, [6.8, top])]);
