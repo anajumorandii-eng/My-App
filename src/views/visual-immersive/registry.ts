@@ -241,6 +241,12 @@ const mathScenes = {
   'summary-matematica-identificacao-de-simetrias-i': mathScene('simetriasI'),
   'summary-matematica-identificacao-de-simetrias-ii': mathScene('simetriasII'),
   'summary-matematica-simetrias-e-congruencias': mathScene('congruencias'),
+  'summary-matematica-igualdades': mathScene('igualdades'),
+  'summary-matematica-desigualdades': mathScene('desigualdades'),
+  'summary-matematica-equacoes-do-2-grau': mathScene('segundoGrau'),
+  'summary-matematica-tecnicas-algebricas': mathScene('tecnicasAlgebricas'),
+  'summary-matematica-modelagem-algebrica-de-problemas-i': mathScene('modelagemLinear'),
+  'summary-matematica-modelagem-algebrica-de-problemas-ii': mathScene('modelagemQuadratica'),
 };
 
 function anatomyScene(load: () => Promise<AnatomyChapter>) {
