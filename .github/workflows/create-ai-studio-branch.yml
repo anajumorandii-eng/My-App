@@ -15,18 +15,18 @@ jobs:
         with:
           ref: main
 
-      - name: Remove heavy media folders
+      - name: Remove heavy media, docs, and test files
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git checkout -B ai-studio
 
-          git rm -rf --ignore-unmatch public/question-media public/flashcard-media public/visual-assets
-          find . -maxdepth 3 -type d -name "*-brutos" -not -path "./.git/*" -exec git rm -rf --ignore-unmatch {} +
+          git rm -rf --ignore-unmatch public/question-media public/flashcard-media public/visual-assets docs
+          find . -maxdepth 4 -type d \( -name "*-brutos" -o -name "__tests__" -o -name "tests" -o -name "test" -o -name "e2e" -o -name "coverage" \) -not -path "./.git/*" -exec git rm -rf --ignore-unmatch {} +
+          find . -type f \( -name "*.test.*" -o -name "*.spec.*" \) -not -path "./.git/*" -exec git rm -f --ignore-unmatch {} +
 
-          if [ -d "docs" ]; then
-            find docs -type f \( -iname "*.png" -o -iname "*.jpg" -o -iname "*.jpeg" -o -iname "*.webp" -o -iname "*.gif" -o -iname "*.svg" -o -iname "*.glb" \) -exec git rm -f --ignore-unmatch {} +
-          fi
+          echo "Total de arquivos na branch ai-studio:"
+          git ls-files | wc -l
 
-          git commit -m "chore: branch leve sem mídias pesadas para Google AI Studio" --allow-empty
+          git commit -m "chore: branch enxuta para Google AI Studio" --allow-empty
           git push -f origin ai-studio
