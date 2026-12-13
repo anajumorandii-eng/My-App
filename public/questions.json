@@ -308890,5 +308890,1330 @@
       "questionNumber": 25
     },
     "explanation": "Gabarito: A · UNIFESP 2026 · V1 · questão 25 (gabarito transcrito de duas fontes independentes que concordam; o PDF oficial da Vunesp não estava acessível).\n\nConceito e pré-requisitos\nHumor por subversão da autoimagem em tirinha; pré-requisito: perceber o duplo sentido de “few words”.\n\nResolução por etapas\n1. Identificar dados: “A man of few words” é elogio: pessoa que fala pouco e com ponderação, um sábio reservado.\n2. Escolher a estratégia: Hobbes lê a frase ao pé da letra: “few words” seria vocabulário pequeno, e por isso sugere que Calvin leia mais.\n3. Aplicar o conceito: A resposta desmonta a imagem de sabedoria que Calvin tinha de si; daí a raiva no último quadro.\n4. Justificar: Hobbes não concorda com Calvin (C, D), não diz ter o mesmo problema (B), e Calvin não queria irritá-lo (E).\n5. Conferir: Alternativa A.\n\nPadrão de cobrança e pegadinha\nMarcar D por achar que Hobbes apenas confirmou que Calvin fala pouco, sem perceber a ofensa ao vocabulário.\n\nRevisão ativa — responda sem consultar\n1. Que sentido Calvin dá a “a man of few words”?\n2. Como Hobbes reinterpreta a expressão?\n\nTransferência — Exercício autoral: alguém diz “I’m an open book” e o amigo responde “Yes, with many blank pages”. Explique o humor.\nCritérios de resposta:\n• “Open book” significa pessoa transparente.\n• O amigo leva a imagem ao pé da letra e insinua que a pessoa tem pouco conteúdo."
+  },
+  {
+    "id": "unifesp_2023_v1_q01",
+    "topicId": "por_texto",
+    "subject": "Português",
+    "chapter": "Fatores de Textualidade",
+    "prompt": "Para responder às questões 01 e 02, examine o cartum de Will Santino, publicado em sua conta do Instagram, em 13.04.2022.\n\n[Cartum: diante de uma casa redonda de palha, um lobo de terno e gravata, com uma pasta debaixo do braço, gesticula para três porquinhos que olham a casa. Legenda: “Straw¹ is actually very popular right now.”]\n\n¹ straw: palha.\n\nMostra-se decisivo para o efeito de humor do cartum o recurso",
+    "options": [
+      {
+        "id": "a",
+        "text": "ao eufemismo."
+      },
+      {
+        "id": "b",
+        "text": "à metalinguagem."
+      },
+      {
+        "id": "c",
+        "text": "à intertextualidade."
+      },
+      {
+        "id": "d",
+        "text": "ao pleonasmo."
+      },
+      {
+        "id": "e",
+        "text": "à hipérbole."
+      }
+    ],
+    "correctOptionId": "c",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 3,
+        "url": "/question-media/oficiais/unifesp-2023-v1/p03.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UNIFESP_2023_dia_1_objetiva_V1.pdf",
+      "page": 3,
+      "questionNumber": 1
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2023,
+      "sourceUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2023/1dia/unifesp2023_1dia_prova.pdf",
+      "answerKeyUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2023/1dia/unifesp2023_1dia_gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 1
+    },
+    "explanation": "Gabarito: C · UNIFESP 2023 · V1 · questão 1 (gabarito transcrito de duas fontes independentes que concordam; o PDF oficial da Vunesp não estava acessível).\n\nConceito e pré-requisitos\nIntertextualidade com conto conhecido; pré-requisito: reconhecer a história de origem e o que o cartum muda nela.\n\nResolução por etapas\n1. Identificar dados: Lobo, três porquinhos e casa de palha remetem ao conto “Os três porquinhos”, em que o lobo derruba com um sopro justamente a casa de palha.\n2. Escolher a estratégia: No cartum, o lobo aparece como corretor e elogia a palha como material “muito popular agora”.\n3. Aplicar o conceito: A graça só existe para quem conhece o conto: o leitor sabe por que o lobo quer que os porquinhos fiquem na casa frágil. Esse diálogo com outro texto é intertextualidade.\n4. Justificar: Não há suavização (eufemismo), exagero (hipérbole), repetição (pleonasmo) nem texto falando de si (metalinguagem).\n5. Conferir: Alternativa C.\n\nPadrão de cobrança e pegadinha\nMarcar eufemismo, achando que o lobo “suaviza” a fragilidade da palha; o efeito depende de conhecer o conto, não de uma escolha de palavra.\n\nRevisão ativa — responda sem consultar\n1. Que conto o cartum retoma?\n2. Por que o humor exige conhecer esse conto?\n\nTransferência — Exercício autoral: uma charge mostra Chapeuzinho Vermelho recebendo pelo aplicativo uma entrega feita por um lobo. Que recurso sustenta o humor? Justifique.\nCritérios de resposta:\n• Intertextualidade.\n• A cena só ganha sentido para quem conhece o conto e o perigo do lobo."
+  },
+  {
+    "id": "unifesp_2023_v1_q02",
+    "topicId": "por_texto",
+    "subject": "Português",
+    "chapter": "Leitura de Textos Cômicos",
+    "prompt": "Para responder às questões 01 e 02, examine o cartum de Will Santino, publicado em sua conta do Instagram, em 13.04.2022.\n\n[Cartum: diante de uma casa redonda de palha, um lobo de terno e gravata, com uma pasta debaixo do braço, gesticula para três porquinhos que olham a casa. Legenda: “Straw¹ is actually very popular right now.”]\n\n¹ straw: palha.\n\nA análise contextualizada do cartum permite caracterizar o lobo como",
+    "options": [
+      {
+        "id": "a",
+        "text": "calculista."
+      },
+      {
+        "id": "b",
+        "text": "subserviente."
+      },
+      {
+        "id": "c",
+        "text": "impaciente."
+      },
+      {
+        "id": "d",
+        "text": "ingênuo."
+      },
+      {
+        "id": "e",
+        "text": "vaidoso."
+      }
+    ],
+    "correctOptionId": "a",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 3,
+        "url": "/question-media/oficiais/unifesp-2023-v1/p03.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UNIFESP_2023_dia_1_objetiva_V1.pdf",
+      "page": 3,
+      "questionNumber": 2
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2023,
+      "sourceUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2023/1dia/unifesp2023_1dia_prova.pdf",
+      "answerKeyUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2023/1dia/unifesp2023_1dia_gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 2
+    },
+    "explanation": "Gabarito: A · UNIFESP 2023 · V1 · questão 2 (gabarito transcrito de duas fontes independentes que concordam; o PDF oficial da Vunesp não estava acessível).\n\nConceito e pré-requisitos\nCaracterização de personagem por intenção; pré-requisito: ligar a fala do lobo ao seu interesse no conto.\n\nResolução por etapas\n1. Identificar dados: No conto, a casa de palha é a primeira que o lobo derruba para comer o porquinho.\n2. Escolher a estratégia: Vestido de corretor, o lobo recomenda exatamente esse material, com argumento de moda (“muito popular agora”).\n3. Aplicar o conceito: Ele age com plano: convence as vítimas a escolher a casa que sabe derrubar. Isso é ser calculista.\n4. Justificar: Ele não se submete a ninguém, não tem pressa, não é ingênuo e não está exibindo a si mesmo.\n5. Conferir: Alternativa A.\n\nPadrão de cobrança e pegadinha\nMarcar subserviente pela postura de vendedor que agrada o cliente; a simpatia é tática, não submissão.\n\nRevisão ativa — responda sem consultar\n1. O que o lobo ganha se os porquinhos escolherem a casa de palha?\n2. Que traço o disfarce de corretor revela?\n\nTransferência — Exercício autoral: numa tirinha, a raposa oferece ao corvo um curso de canto grátis, “só hoje”. Caracterize a raposa e explique.\nCritérios de resposta:\n• Calculista.\n• A oferta esconde o interesse de fazer o corvo abrir o bico e soltar o queijo."
+  },
+  {
+    "id": "unifesp_2023_v1_q03",
+    "topicId": "por_lit_classica_barroca",
+    "subject": "Português",
+    "chapter": "A Estética Neoclássica",
+    "prompt": "Leia o poema de Leonor de Almeida Portugal Lorena e Lencastre, também conhecida como Marquesa de Alorna, para responder às questões de 03 a 06.\n\nRetratar a tristeza em vão procura\nQuem na vida um só pesar não sente,\nPorque sempre vestígios de contente\nHão-de apar’cer por baixo da pintura:\n\nPorém eu, infeliz, que a desventura\nO mínimo prazer me não consente,\nEm dizendo o que sinto, a mim somente,\nParece que compete esta figura.\n\nSinto o bárbaro efeito das mudanças,\nDos prazeres o mais cruel pesar,\nSinto do que perdi tristes lembranças;\n\nCondenam-me a chorar, e a não chorar,\nSinto a perda total das esperanças,\nE sinto-me morrer sem acabar.\n\n(Marquesa de Alorna. Sonetos, 2007.)\n\nNa primeira estrofe, o eu lírico explora, sobretudo, a seguinte oposição:",
+    "options": [
+      {
+        "id": "a",
+        "text": "razão x loucura."
+      },
+      {
+        "id": "b",
+        "text": "abstração x concretude."
+      },
+      {
+        "id": "c",
+        "text": "essência x aparência."
+      },
+      {
+        "id": "d",
+        "text": "determinação x hesitação."
+      },
+      {
+        "id": "e",
+        "text": "consideração x indiferença."
+      }
+    ],
+    "correctOptionId": "c",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 3,
+        "url": "/question-media/oficiais/unifesp-2023-v1/p03.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UNIFESP_2023_dia_1_objetiva_V1.pdf",
+      "page": 3,
+      "questionNumber": 3
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2023,
+      "sourceUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2023/1dia/unifesp2023_1dia_prova.pdf",
+      "answerKeyUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2023/1dia/unifesp2023_1dia_gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 3
+    },
+    "explanation": "Gabarito: C · UNIFESP 2023 · V1 · questão 3 (gabarito transcrito de duas fontes independentes que concordam; o PDF oficial da Vunesp não estava acessível).\n\nConceito e pré-requisitos\nOposição essência x aparência; pré-requisito: entender “pintura” como representação que pode enganar.\n\nResolução por etapas\n1. Identificar dados: A estrofe diz que quem não sente pesar tenta à toa retratar a tristeza.\n2. Escolher a estratégia: O motivo: “vestígios de contente” aparecerão “por baixo da pintura”. A tristeza pintada é a aparência; o contentamento verdadeiro, a essência, aparece por baixo.\n3. Aplicar o conceito: A oposição é entre o que se mostra e o que se é: essência x aparência.\n4. Justificar: O poema não trata de loucura, de hesitação nem de indiferença; e o par abstrato/concreto não organiza a estrofe.\n5. Conferir: Alternativa C.\n\nPadrão de cobrança e pegadinha\nEscolher abstração x concretude por causa da “pintura”, que é imagem concreta, sem ver que ela representa a aparência fingida.\n\nRevisão ativa — responda sem consultar\n1. O que fica “por baixo da pintura”?\n2. Por que quem não sofre não consegue retratar a tristeza?\n\nTransferência — Exercício autoral: “Sorria no retrato, mas o olhar a traía.” Que oposição organiza a frase?\nCritérios de resposta:\n• Essência x aparência.\n• O sorriso é a aparência; o olhar revela o que ela de fato sente."
+  },
+  {
+    "id": "unifesp_2023_v1_q04",
+    "topicId": "por_sintaxe",
+    "subject": "Português",
+    "chapter": "Tipos de Sujeito",
+    "prompt": "Leia o poema de Leonor de Almeida Portugal Lorena e Lencastre, também conhecida como Marquesa de Alorna, para responder às questões de 03 a 06.\n\nRetratar a tristeza em vão procura\nQuem na vida um só pesar não sente,\nPorque sempre vestígios de contente\nHão-de apar’cer por baixo da pintura:\n\nPorém eu, infeliz, que a desventura\nO mínimo prazer me não consente,\nEm dizendo o que sinto, a mim somente,\nParece que compete esta figura.\n\nSinto o bárbaro efeito das mudanças,\nDos prazeres o mais cruel pesar,\nSinto do que perdi tristes lembranças;\n\nCondenam-me a chorar, e a não chorar,\nSinto a perda total das esperanças,\nE sinto-me morrer sem acabar.\n\n(Marquesa de Alorna. Sonetos, 2007.)\n\nOs sujeitos dos verbos “procura” e “sente” (ambos na 1ª estrofe) são, respectivamente,",
+    "options": [
+      {
+        "id": "a",
+        "text": "“Retratar a tristeza” e “Quem”."
+      },
+      {
+        "id": "b",
+        "text": "“Retratar a tristeza” e “um só pesar”."
+      },
+      {
+        "id": "c",
+        "text": "“em vão” e “um só pesar”."
+      },
+      {
+        "id": "d",
+        "text": "“Quem na vida um só pesar não sente” e “um só pesar”."
+      },
+      {
+        "id": "e",
+        "text": "“Quem na vida um só pesar não sente” e “Quem”."
+      }
+    ],
+    "correctOptionId": "e",
+    "difficulty": "hard",
+    "originalPages": [
+      {
+        "page": 3,
+        "url": "/question-media/oficiais/unifesp-2023-v1/p03.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UNIFESP_2023_dia_1_objetiva_V1.pdf",
+      "page": 3,
+      "questionNumber": 4
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2023,
+      "sourceUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2023/1dia/unifesp2023_1dia_prova.pdf",
+      "answerKeyUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2023/1dia/unifesp2023_1dia_gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 4
+    },
+    "explanation": "Gabarito: E · UNIFESP 2023 · V1 · questão 4 (gabarito transcrito de duas fontes independentes que concordam; o PDF oficial da Vunesp não estava acessível).\n\nConceito e pré-requisitos\nSujeito oracional e pronome relativo indefinido; pré-requisito: perguntar “quem/o que” ao verbo.\n\nResolução por etapas\n1. Identificar dados: Na ordem direta: “Quem na vida um só pesar não sente procura em vão retratar a tristeza”.\n2. Escolher a estratégia: Quem procura? “Quem na vida um só pesar não sente”: uma oração inteira funciona como sujeito de “procura”. “Retratar a tristeza” é o objeto do que se procura fazer.\n3. Aplicar o conceito: Dentro dessa oração, quem não sente? “Quem”. “Um só pesar” é o objeto direto de “sente”.\n4. Justificar: A sequência é a oração inteira e “Quem”.\n5. Conferir: Alternativa E.\n\nPadrão de cobrança e pegadinha\nTomar “Retratar a tristeza” como sujeito por vir no início do verso, ignorando a inversão.\n\nRevisão ativa — responda sem consultar\n1. Como fica o verso na ordem direta?\n2. Qual é a função de “um só pesar”?\n\nTransferência — Exercício autoral: identifique o sujeito de “deve” e de “estudou” em “Quem não estudou deve revisar o capítulo”.\nCritérios de resposta:\n• Sujeito de “deve”: “Quem não estudou”.\n• Sujeito de “estudou”: “Quem”."
+  },
+  {
+    "id": "unifesp_2023_v1_q05",
+    "topicId": "por_lit_classica_barroca",
+    "subject": "Português",
+    "chapter": "A Estética Neoclássica",
+    "prompt": "Leia o poema de Leonor de Almeida Portugal Lorena e Lencastre, também conhecida como Marquesa de Alorna, para responder às questões de 03 a 06.\n\nRetratar a tristeza em vão procura\nQuem na vida um só pesar não sente,\nPorque sempre vestígios de contente\nHão-de apar’cer por baixo da pintura:\n\nPorém eu, infeliz, que a desventura\nO mínimo prazer me não consente,\nEm dizendo o que sinto, a mim somente,\nParece que compete esta figura.\n\nSinto o bárbaro efeito das mudanças,\nDos prazeres o mais cruel pesar,\nSinto do que perdi tristes lembranças;\n\nCondenam-me a chorar, e a não chorar,\nSinto a perda total das esperanças,\nE sinto-me morrer sem acabar.\n\n(Marquesa de Alorna. Sonetos, 2007.)\n\nUma característica do poema que antecipa a estética romântica é",
+    "options": [
+      {
+        "id": "a",
+        "text": "a predileção pela forma fixa."
+      },
+      {
+        "id": "b",
+        "text": "o tom socialmente engajado."
+      },
+      {
+        "id": "c",
+        "text": "o ideal da impessoalidade."
+      },
+      {
+        "id": "d",
+        "text": "a ênfase na expressão subjetiva."
+      },
+      {
+        "id": "e",
+        "text": "o retrato bucólico da paisagem."
+      }
+    ],
+    "correctOptionId": "d",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 4,
+        "url": "/question-media/oficiais/unifesp-2023-v1/p04.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UNIFESP_2023_dia_1_objetiva_V1.pdf",
+      "page": 4,
+      "questionNumber": 5
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2023,
+      "sourceUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2023/1dia/unifesp2023_1dia_prova.pdf",
+      "answerKeyUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2023/1dia/unifesp2023_1dia_gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 5
+    },
+    "explanation": "Gabarito: D · UNIFESP 2023 · V1 · questão 5 (gabarito transcrito de duas fontes independentes que concordam; o PDF oficial da Vunesp não estava acessível).\n\nConceito e pré-requisitos\nPré-romantismo; pré-requisito: distinguir convenção neoclássica de expressão do eu.\n\nResolução por etapas\n1. Identificar dados: A Marquesa de Alorna escreve no fim do Neoclassicismo, e o soneto ainda segue a forma fixa da época.\n2. Escolher a estratégia: O conteúdo, porém, é centrado no sofrimento pessoal: “Porém eu, infeliz”, “Sinto” repetido, “sinto-me morrer sem acabar”.\n3. Aplicar o conceito: Fazer da própria dor o centro do poema é a marca romântica que o texto antecipa: expressão subjetiva.\n4. Justificar: Forma fixa e bucolismo são neoclássicos; impessoalidade é o contrário do que o poema faz; não há engajamento social.\n5. Conferir: Alternativa D.\n\nPadrão de cobrança e pegadinha\nMarcar a forma fixa porque o texto é um soneto, que é justamente o traço herdado, não o antecipado.\n\nRevisão ativa — responda sem consultar\n1. Que palavra se repete marcando o eu?\n2. Qual traço do poema ainda é neoclássico?\n\nTransferência — Exercício autoral: um poema árcade troca a paisagem pastoril por um desabafo sobre noites sem dormir. Que traço romântico ele antecipa?\nCritérios de resposta:\n• Subjetividade.\n• O foco passa para os sentimentos do eu lírico."
+  },
+  {
+    "id": "unifesp_2023_v1_q06",
+    "topicId": "por_texto",
+    "subject": "Português",
+    "chapter": "Figuras de Linguagem",
+    "prompt": "Leia o poema de Leonor de Almeida Portugal Lorena e Lencastre, também conhecida como Marquesa de Alorna, para responder às questões de 03 a 06.\n\nRetratar a tristeza em vão procura\nQuem na vida um só pesar não sente,\nPorque sempre vestígios de contente\nHão-de apar’cer por baixo da pintura:\n\nPorém eu, infeliz, que a desventura\nO mínimo prazer me não consente,\nEm dizendo o que sinto, a mim somente,\nParece que compete esta figura.\n\nSinto o bárbaro efeito das mudanças,\nDos prazeres o mais cruel pesar,\nSinto do que perdi tristes lembranças;\n\nCondenam-me a chorar, e a não chorar,\nSinto a perda total das esperanças,\nE sinto-me morrer sem acabar.\n\n(Marquesa de Alorna. Sonetos, 2007.)\n\nO eu lírico recorre a um enunciado paradoxal no seguinte verso:",
+    "options": [
+      {
+        "id": "a",
+        "text": "“Sinto o bárbaro efeito das mudanças,” (3ª estrofe)"
+      },
+      {
+        "id": "b",
+        "text": "“Dos prazeres o mais cruel pesar,” (3ª estrofe)"
+      },
+      {
+        "id": "c",
+        "text": "“O mínimo prazer me não consente,” (2ª estrofe)"
+      },
+      {
+        "id": "d",
+        "text": "“Quem na vida um só pesar não sente,” (1ª estrofe)"
+      },
+      {
+        "id": "e",
+        "text": "“Sinto do que perdi tristes lembranças;” (3ª estrofe)"
+      }
+    ],
+    "correctOptionId": "b",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 4,
+        "url": "/question-media/oficiais/unifesp-2023-v1/p04.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UNIFESP_2023_dia_1_objetiva_V1.pdf",
+      "page": 4,
+      "questionNumber": 6
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2023,
+      "sourceUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2023/1dia/unifesp2023_1dia_prova.pdf",
+      "answerKeyUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2023/1dia/unifesp2023_1dia_gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 6
+    },
+    "explanation": "Gabarito: B · UNIFESP 2023 · V1 · questão 6 (gabarito transcrito de duas fontes independentes que concordam; o PDF oficial da Vunesp não estava acessível).\n\nConceito e pré-requisitos\nParadoxo; pré-requisito: diferenciar contradição afirmada (paradoxo) de simples oposição.\n\nResolução por etapas\n1. Identificar dados: Paradoxo afirma algo que parece contraditório em si mesmo.\n2. Escolher a estratégia: Em B, os prazeres produzem “o mais cruel pesar”: aquilo que deveria alegrar é fonte de dor. As duas ideias se fundem numa só afirmação aparentemente absurda.\n3. Aplicar o conceito: A, C, D e E dizem coisas coerentes: mudanças podem doer, a desventura impede prazer, alguém pode não sentir pesar, perdas deixam lembranças tristes.\n4. Justificar: No poema, “sinto-me morrer sem acabar” também é paradoxal, mas não está entre as alternativas.\n5. Conferir: Alternativa B.\n\nPadrão de cobrança e pegadinha\nMarcar C por haver “prazer” e “não consente” juntos; ali não há contradição, só negação.\n\nRevisão ativa — responda sem consultar\n1. Por que B é contraditório?\n2. Por que C não é paradoxo?\n\nTransferência — Exercício autoral: em “Já estou cheio de me sentir vazio”, identifique a figura e explique.\nCritérios de resposta:\n• Paradoxo.\n• Estar cheio de vazio afirma ao mesmo tempo dois estados opostos."
+  },
+  {
+    "id": "unifesp_2023_v1_q07",
+    "topicId": "por_lit_romantismo_realismo",
+    "subject": "Português",
+    "chapter": "Machado de Assis",
+    "prompt": "Mesmo em seus primeiros livros, quando ainda o cerceavam os cânones românticos e possivelmente o inibia a timidez, o receio de ser diferente dos outros, de enveredar por caminhos até então indevassáveis, já as suas figuras se distinguem pela independência em relação ao meio físico e ao moralismo convencional. Não obedeceu nem ao preconceito, então de rigor, de filiar à natureza tropical o feitio das criaturas, nem ao de fazer personagens exclusivamente boas ou más, tão caro ao romantismo.\n\nSem preocupação de escola literária desde que se libertou do romantismo, ele observou, como ninguém entre nós, as criaturas em toda a sua realidade, dando a cada aspecto o justo valor, isto é, apreciando a todos com um critério relativo. Foi assim que esse tímido realizou uma audaciosa revolução na nossa literatura ficcionista, até ele subordinada a valores absolutos, que reduziam a simples figurantes as personagens dominadas pela natureza e pela ética convencional.\n\nDentro, porém, do mundo burguês que descreveu, e que foi, afinal, o seu, não se contentou com as aparências; abismava-se na contemplação das perspectivas inumeráveis da alma humana. Tudo o que o homem da época e da condição de suas criaturas pode pensar, sentir e sonhar, ele o perscrutou. A realidade que via se prolongava na que pressentia, nas reações interiores que acima de tudo o atraíam.\n\n(Lúcia Miguel Pereira. História da literatura brasileira: prosa de ficção, 1988. Adaptado.)\n\nO texto trata do escritor",
+    "options": [
+      {
+        "id": "a",
+        "text": "Graciliano Ramos."
+      },
+      {
+        "id": "b",
+        "text": "José de Alencar."
+      },
+      {
+        "id": "c",
+        "text": "Aluísio Azevedo."
+      },
+      {
+        "id": "d",
+        "text": "Machado de Assis."
+      },
+      {
+        "id": "e",
+        "text": "Manuel Antônio de Almeida."
+      }
+    ],
+    "correctOptionId": "d",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 4,
+        "url": "/question-media/oficiais/unifesp-2023-v1/p04.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UNIFESP_2023_dia_1_objetiva_V1.pdf",
+      "page": 4,
+      "questionNumber": 7
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2023,
+      "sourceUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2023/1dia/unifesp2023_1dia_prova.pdf",
+      "answerKeyUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2023/1dia/unifesp2023_1dia_gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 7
+    },
+    "explanation": "Gabarito: D · UNIFESP 2023 · V1 · questão 7 (gabarito transcrito de duas fontes independentes que concordam; o PDF oficial da Vunesp não estava acessível).\n\nConceito e pré-requisitos\nReconhecer Machado pela crítica; pré-requisito: ligar fase romântica inicial, análise psicológica e mundo burguês.\n\nResolução por etapas\n1. Identificar dados: O autor começou preso aos “cânones românticos”, libertou-se deles e passou a ver personagens sem bem e mal absolutos.\n2. Escolher a estratégia: Ele recusa “filiar à natureza tropical o feitio das criaturas”, ou seja, não explica a pessoa pelo meio: isso o afasta do Naturalismo de Aluísio Azevedo.\n3. Aplicar o conceito: Descreve o “mundo burguês” e mergulha na “alma humana”, nas reações interiores. Fase romântica inicial, depois análise psicológica da burguesia: Machado de Assis.\n4. Justificar: Alencar e Manuel Antônio de Almeida ficaram no Romantismo; Graciliano é do século XX e não teve fase romântica.\n5. Conferir: Alternativa D.\n\nPadrão de cobrança e pegadinha\nMarcar Aluísio Azevedo por associar “realidade” ao Realismo-Naturalismo, sem notar a recusa do determinismo do meio.\n\nRevisão ativa — responda sem consultar\n1. Que trecho afasta o autor do Naturalismo?\n2. Que dado biográfico-literário aponta para Machado?\n\nTransferência — Exercício autoral: um crítico diz que certo autor “explicou suas personagens pela raça, pelo meio e pelo momento”. A quem e a que estética o comentário se aplica melhor?\nCritérios de resposta:\n• Aluísio Azevedo, no Naturalismo.\n• O determinismo do meio é traço naturalista, oposto ao que o texto diz de Machado."
+  },
+  {
+    "id": "unifesp_2023_v1_q08",
+    "topicId": "por_texto",
+    "subject": "Português",
+    "chapter": "Os Dois Níveis da Leitura",
+    "prompt": "Leia o trecho do livro O erro de Descartes: emoção, razão e o cérebro humano, do neurocientista português António Rosa Damásio, para responder às questões de 08 a 11.\n\n1º parágrafo: O principal enfoque em O erro de Descartes é a relação entre emoção e razão. Baseado em meu estudo de pacientes neurológicos que apresentavam deficiências na tomada de decisão e distúrbios da emoção, construí a hipótese de que a emoção era parte integrante do processo de raciocínio e poderia auxiliar esse processo ao invés de, como se costumava supor, necessariamente perturbá-lo. Hoje em dia essa ideia já não causa espécie, mas na época em que a apresentei muita gente estranhou, e mesmo a recebeu com certo ceticismo. Tudo sopesado, a ideia, em grande medida, foi aceita e até, em certos casos, acolhida com tanta sofreguidão que acabou deturpada. Por exemplo, nunca afirmei que a emoção era um substituto para a razão, mas em algumas versões superficiais depreendia-se que minha ideia era que se você seguisse o coração em vez da razão tudo daria certo.\n\n2º parágrafo: Na verdade, em certas ocasiões a emoção pode ser um substituto para a razão. O programa de ação emocional que denominamos medo pode afastar rapidamente do perigo a maioria dos seres humanos com pouca ou nenhuma ajuda da razão. Um esquilo ou um pássaro não pensa para reagir a uma ameaça, e o mesmo pode acontecer a um humano. Aí é que está a beleza no modo como a emoção tem funcionado no decorrer da evolução: ela abre a possibilidade de levar seres vivos a agir de maneira inteligente sem precisar pensar com inteligência. Acontece que, nos humanos, essa história tornou-se mais complexa, para o bem e para o mal. O raciocínio faz o que fazem as emoções, mas alcança o resultado conscientemente. O raciocínio nos dá a opção de pensar com inteligência antes de agir de maneira inteligente, e isso é bom: descobrimos que muitos dos problemas que encontramos em nosso complexo ambiente podem ser resolvidos apenas com emoções, porém não todos, e nestas ocasiões as soluções que a emoção oferece são, na realidade, contraproducentes.\n\n3º parágrafo: Mas como evoluiu nas espécies complexas o sistema de raciocínio inteligente? A proposta inovadora em O erro de Descartes é que o sistema de raciocínio evoluiu como uma extensão do sistema emocional automático, com a emoção desempenhando vários papéis no processo de raciocínio.\n\n(O erro de Descartes: emoção, razão e o cérebro humano, 2012. Adaptado.)\n\nDe acordo com o autor,",
+    "options": [
+      {
+        "id": "a",
+        "text": "o sistema emocional automático pode vir a substituir, com a progressiva evolução humana, o sistema de raciocínio."
+      },
+      {
+        "id": "b",
+        "text": "a mente humana evolui ao tornar a inteligência cada vez mais independente das limitações impostas pela emoção."
+      },
+      {
+        "id": "c",
+        "text": "a evolução do sistema de raciocínio humano está intrinsecamente associada ao sistema emocional automático."
+      },
+      {
+        "id": "d",
+        "text": "a emoção representa um entrave para o homem contemporâneo que quer tomar decisões racionais eficazes."
+      },
+      {
+        "id": "e",
+        "text": "o desenvolvimento das potencialidades humanas pressupõe o abandono da ideia de que a emoção pode ser de algum modo benéfica."
+      }
+    ],
+    "correctOptionId": "c",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 4,
+        "url": "/question-media/oficiais/unifesp-2023-v1/p04.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UNIFESP_2023_dia_1_objetiva_V1.pdf",
+      "page": 4,
+      "questionNumber": 8
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2023,
+      "sourceUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2023/1dia/unifesp2023_1dia_prova.pdf",
+      "answerKeyUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2023/1dia/unifesp2023_1dia_gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 8
+    },
+    "explanation": "Gabarito: C · UNIFESP 2023 · V1 · questão 8 (gabarito transcrito de duas fontes independentes que concordam; o PDF oficial da Vunesp não estava acessível).\n\nConceito e pré-requisitos\nTese central de texto expositivo; pré-requisito: localizar a “proposta inovadora” no 3º parágrafo.\n\nResolução por etapas\n1. Identificar dados: O 3º parágrafo traz a tese: o raciocínio “evoluiu como uma extensão do sistema emocional automático”, com a emoção atuando dentro dele.\n2. Escolher a estratégia: Logo, razão e emoção estão ligadas na própria origem: é o que C diz.\n3. Aplicar o conceito: A inverte: o autor nega ter dito que a emoção substitui a razão. B e D tratam a emoção como obstáculo, ideia que ele combate.\n4. Justificar: E contradiz o texto, que defende que a emoção pode auxiliar o raciocínio.\n5. Conferir: Alternativa C.\n\nPadrão de cobrança e pegadinha\nMarcar A pelo exemplo do medo (emoção que substitui a razão em certas ocasiões), tomando um caso pontual pela tese.\n\nRevisão ativa — responda sem consultar\n1. Qual é a “proposta inovadora” do livro?\n2. Que ideia deturpada o autor recusa no 1º parágrafo?\n\nTransferência — Exercício autoral: resuma em uma frase a relação entre emoção e razão segundo o texto.\nCritérios de resposta:\n• A razão nasceu da emoção e continua usando-a.\n• A emoção não é inimiga do raciocínio, mas parte dele."
+  },
+  {
+    "id": "unifesp_2023_v1_q09",
+    "topicId": "por_norma_culta",
+    "subject": "Português",
+    "chapter": "O Léxico em Contexto: Variadas Possibilidades Semânticas",
+    "prompt": "Leia o trecho do livro O erro de Descartes: emoção, razão e o cérebro humano, do neurocientista português António Rosa Damásio, para responder às questões de 08 a 11.\n\n1º parágrafo: O principal enfoque em O erro de Descartes é a relação entre emoção e razão. Baseado em meu estudo de pacientes neurológicos que apresentavam deficiências na tomada de decisão e distúrbios da emoção, construí a hipótese de que a emoção era parte integrante do processo de raciocínio e poderia auxiliar esse processo ao invés de, como se costumava supor, necessariamente perturbá-lo. Hoje em dia essa ideia já não causa espécie, mas na época em que a apresentei muita gente estranhou, e mesmo a recebeu com certo ceticismo. Tudo sopesado, a ideia, em grande medida, foi aceita e até, em certos casos, acolhida com tanta sofreguidão que acabou deturpada. Por exemplo, nunca afirmei que a emoção era um substituto para a razão, mas em algumas versões superficiais depreendia-se que minha ideia era que se você seguisse o coração em vez da razão tudo daria certo.\n\n2º parágrafo: Na verdade, em certas ocasiões a emoção pode ser um substituto para a razão. O programa de ação emocional que denominamos medo pode afastar rapidamente do perigo a maioria dos seres humanos com pouca ou nenhuma ajuda da razão. Um esquilo ou um pássaro não pensa para reagir a uma ameaça, e o mesmo pode acontecer a um humano. Aí é que está a beleza no modo como a emoção tem funcionado no decorrer da evolução: ela abre a possibilidade de levar seres vivos a agir de maneira inteligente sem precisar pensar com inteligência. Acontece que, nos humanos, essa história tornou-se mais complexa, para o bem e para o mal. O raciocínio faz o que fazem as emoções, mas alcança o resultado conscientemente. O raciocínio nos dá a opção de pensar com inteligência antes de agir de maneira inteligente, e isso é bom: descobrimos que muitos dos problemas que encontramos em nosso complexo ambiente podem ser resolvidos apenas com emoções, porém não todos, e nestas ocasiões as soluções que a emoção oferece são, na realidade, contraproducentes.\n\n3º parágrafo: Mas como evoluiu nas espécies complexas o sistema de raciocínio inteligente? A proposta inovadora em O erro de Descartes é que o sistema de raciocínio evoluiu como uma extensão do sistema emocional automático, com a emoção desempenhando vários papéis no processo de raciocínio.\n\n(O erro de Descartes: emoção, razão e o cérebro humano, 2012. Adaptado.)\n\n“Hoje em dia essa ideia já não causa espécie, mas na época em que a apresentei muita gente estranhou, e mesmo (sublinhado) a recebeu com certo ceticismo.” (1º parágrafo)\n\nNo contexto em que se insere, o termo sublinhado indica",
+    "options": [
+      {
+        "id": "a",
+        "text": "inclusão."
+      },
+      {
+        "id": "b",
+        "text": "concessão."
+      },
+      {
+        "id": "c",
+        "text": "condição."
+      },
+      {
+        "id": "d",
+        "text": "comparação."
+      },
+      {
+        "id": "e",
+        "text": "finalidade."
+      }
+    ],
+    "correctOptionId": "a",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 5,
+        "url": "/question-media/oficiais/unifesp-2023-v1/p05.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UNIFESP_2023_dia_1_objetiva_V1.pdf",
+      "page": 5,
+      "questionNumber": 9
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2023,
+      "sourceUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2023/1dia/unifesp2023_1dia_prova.pdf",
+      "answerKeyUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2023/1dia/unifesp2023_1dia_gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 9
+    },
+    "explanation": "Gabarito: A · UNIFESP 2023 · V1 · questão 9 (gabarito transcrito de duas fontes independentes que concordam; o PDF oficial da Vunesp não estava acessível).\n\nConceito e pré-requisitos\nValor de inclusão de “mesmo”; pré-requisito: parafrasear com “até”.\n\nResolução por etapas\n1. Identificar dados: Paráfrase: “muita gente estranhou, e até a recebeu com certo ceticismo”.\n2. Escolher a estratégia: “Mesmo” acrescenta uma reação mais forte à anterior, numa gradação: estranhar e, além disso, desconfiar. Isso é inclusão.\n3. Aplicar o conceito: Seria concessão em “mesmo que” ou “mesmo + adjetivo” (embora); aqui não há oposição.\n4. Justificar: Não há condição, comparação ou finalidade na frase.\n5. Conferir: Alternativa A.\n\nPadrão de cobrança e pegadinha\nMarcar concessão por associar “mesmo” a “mesmo que”, sem testar a paráfrase com “até”.\n\nRevisão ativa — responda sem consultar\n1. Que palavra substitui “mesmo” no trecho?\n2. Como seria uma frase com “mesmo” concessivo?\n\nTransferência — Exercício autoral: classifique “mesmo” em “Mesmo doente, foi à aula” e em “Todos riram, e mesmo o diretor achou graça”.\nCritérios de resposta:\n• Na primeira, concessão (embora doente).\n• Na segunda, inclusão (até o diretor)."
+  },
+  {
+    "id": "unifesp_2023_v1_q10",
+    "topicId": "por_norma_culta",
+    "subject": "Português",
+    "chapter": "Mecanismo de Regência",
+    "prompt": "Leia o trecho do livro O erro de Descartes: emoção, razão e o cérebro humano, do neurocientista português António Rosa Damásio, para responder às questões de 08 a 11.\n\n1º parágrafo: O principal enfoque em O erro de Descartes é a relação entre emoção e razão. Baseado em meu estudo de pacientes neurológicos que apresentavam deficiências na tomada de decisão e distúrbios da emoção, construí a hipótese de que a emoção era parte integrante do processo de raciocínio e poderia auxiliar esse processo ao invés de, como se costumava supor, necessariamente perturbá-lo. Hoje em dia essa ideia já não causa espécie, mas na época em que a apresentei muita gente estranhou, e mesmo a recebeu com certo ceticismo. Tudo sopesado, a ideia, em grande medida, foi aceita e até, em certos casos, acolhida com tanta sofreguidão que acabou deturpada. Por exemplo, nunca afirmei que a emoção era um substituto para a razão, mas em algumas versões superficiais depreendia-se que minha ideia era que se você seguisse o coração em vez da razão tudo daria certo.\n\n2º parágrafo: Na verdade, em certas ocasiões a emoção pode ser um substituto para a razão. O programa de ação emocional que denominamos medo pode afastar rapidamente do perigo a maioria dos seres humanos com pouca ou nenhuma ajuda da razão. Um esquilo ou um pássaro não pensa para reagir a uma ameaça, e o mesmo pode acontecer a um humano. Aí é que está a beleza no modo como a emoção tem funcionado no decorrer da evolução: ela abre a possibilidade de levar seres vivos a agir de maneira inteligente sem precisar pensar com inteligência. Acontece que, nos humanos, essa história tornou-se mais complexa, para o bem e para o mal. O raciocínio faz o que fazem as emoções, mas alcança o resultado conscientemente. O raciocínio nos dá a opção de pensar com inteligência antes de agir de maneira inteligente, e isso é bom: descobrimos que muitos dos problemas que encontramos em nosso complexo ambiente podem ser resolvidos apenas com emoções, porém não todos, e nestas ocasiões as soluções que a emoção oferece são, na realidade, contraproducentes.\n\n3º parágrafo: Mas como evoluiu nas espécies complexas o sistema de raciocínio inteligente? A proposta inovadora em O erro de Descartes é que o sistema de raciocínio evoluiu como uma extensão do sistema emocional automático, com a emoção desempenhando vários papéis no processo de raciocínio.\n\n(O erro de Descartes: emoção, razão e o cérebro humano, 2012. Adaptado.)\n\nO termo sublinhado em “nunca afirmei que a emoção era um substituto para (sublinhado) a razão” (1º parágrafo) pertence à mesma classe gramatical do termo sublinhado em:\n\n(Em cada alternativa, o termo sublinhado é a palavra “a”.)",
+    "options": [
+      {
+        "id": "a",
+        "text": "“na época em que a apresentei muita gente estranhou” (1º parágrafo)."
+      },
+      {
+        "id": "b",
+        "text": "“O raciocínio nos dá a opção de pensar com inteligência” (2º parágrafo)."
+      },
+      {
+        "id": "c",
+        "text": "“a hipótese de que a emoção era parte integrante do processo de raciocínio” (1º parágrafo)."
+      },
+      {
+        "id": "d",
+        "text": "“com a emoção desempenhando vários papéis no processo de raciocínio” (3º parágrafo)."
+      },
+      {
+        "id": "e",
+        "text": "“Um esquilo ou um pássaro não pensa para reagir a uma ameaça” (2º parágrafo)."
+      }
+    ],
+    "correctOptionId": "e",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 5,
+        "url": "/question-media/oficiais/unifesp-2023-v1/p05.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UNIFESP_2023_dia_1_objetiva_V1.pdf",
+      "page": 5,
+      "questionNumber": 10
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2023,
+      "sourceUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2023/1dia/unifesp2023_1dia_prova.pdf",
+      "answerKeyUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2023/1dia/unifesp2023_1dia_gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 10
+    },
+    "explanation": "Gabarito: E · UNIFESP 2023 · V1 · questão 10 (gabarito transcrito de duas fontes independentes que concordam; o PDF oficial da Vunesp não estava acessível).\n\nConceito e pré-requisitos\nClasse gramatical da palavra “a”; pré-requisito: distinguir artigo, pronome e preposição.\n\nResolução por etapas\n1. Identificar dados: “Para” é preposição: liga “substituto” a “a razão”.\n2. Escolher a estratégia: Em E, “reagir a uma ameaça”: o “a” vem antes de outro determinante (“uma”), então não pode ser artigo. É a preposição exigida por “reagir”.\n3. Aplicar o conceito: Em A, “a” substitui “a ideia” (pronome oblíquo, objeto de “apresentei”).\n4. Justificar: Em B, C e D, “a” acompanha um substantivo feminino (opção, emoção, emoção): é artigo definido.\n5. Conferir: Alternativa E.\n\nPadrão de cobrança e pegadinha\nMarcar A por ver “a” antes de verbo e achar que é preposição; ali ele é pronome que retoma “essa ideia”.\n\nRevisão ativa — responda sem consultar\n1. Por que o “a” de E não pode ser artigo?\n2. A que palavra o “a” de A se refere?\n\nTransferência — Exercício autoral: classifique cada “a” em “Entreguei a carta a ela e a guardei”.\nCritérios de resposta:\n• “a carta”: artigo; “a ela”: preposição.\n• “a guardei”: pronome oblíquo (retoma a carta)."
+  },
+  {
+    "id": "unifesp_2023_v1_q11",
+    "topicId": "por_norma_culta",
+    "subject": "Português",
+    "chapter": "Verbo",
+    "prompt": "Leia o trecho do livro O erro de Descartes: emoção, razão e o cérebro humano, do neurocientista português António Rosa Damásio, para responder às questões de 08 a 11.\n\n1º parágrafo: O principal enfoque em O erro de Descartes é a relação entre emoção e razão. Baseado em meu estudo de pacientes neurológicos que apresentavam deficiências na tomada de decisão e distúrbios da emoção, construí a hipótese de que a emoção era parte integrante do processo de raciocínio e poderia auxiliar esse processo ao invés de, como se costumava supor, necessariamente perturbá-lo. Hoje em dia essa ideia já não causa espécie, mas na época em que a apresentei muita gente estranhou, e mesmo a recebeu com certo ceticismo. Tudo sopesado, a ideia, em grande medida, foi aceita e até, em certos casos, acolhida com tanta sofreguidão que acabou deturpada. Por exemplo, nunca afirmei que a emoção era um substituto para a razão, mas em algumas versões superficiais depreendia-se que minha ideia era que se você seguisse o coração em vez da razão tudo daria certo.\n\n2º parágrafo: Na verdade, em certas ocasiões a emoção pode ser um substituto para a razão. O programa de ação emocional que denominamos medo pode afastar rapidamente do perigo a maioria dos seres humanos com pouca ou nenhuma ajuda da razão. Um esquilo ou um pássaro não pensa para reagir a uma ameaça, e o mesmo pode acontecer a um humano. Aí é que está a beleza no modo como a emoção tem funcionado no decorrer da evolução: ela abre a possibilidade de levar seres vivos a agir de maneira inteligente sem precisar pensar com inteligência. Acontece que, nos humanos, essa história tornou-se mais complexa, para o bem e para o mal. O raciocínio faz o que fazem as emoções, mas alcança o resultado conscientemente. O raciocínio nos dá a opção de pensar com inteligência antes de agir de maneira inteligente, e isso é bom: descobrimos que muitos dos problemas que encontramos em nosso complexo ambiente podem ser resolvidos apenas com emoções, porém não todos, e nestas ocasiões as soluções que a emoção oferece são, na realidade, contraproducentes.\n\n3º parágrafo: Mas como evoluiu nas espécies complexas o sistema de raciocínio inteligente? A proposta inovadora em O erro de Descartes é que o sistema de raciocínio evoluiu como uma extensão do sistema emocional automático, com a emoção desempenhando vários papéis no processo de raciocínio.\n\n(O erro de Descartes: emoção, razão e o cérebro humano, 2012. Adaptado.)\n\nO verbo sublinhado, na conjugação em que se apresenta, indica um fato pontual no passado no seguinte trecho:",
+    "options": [
+      {
+        "id": "a",
+        "text": "“se você seguisse o coração em vez da razão tudo daria (sublinhado) certo” (1º parágrafo)."
+      },
+      {
+        "id": "b",
+        "text": "“a emoção era (sublinhado) um substituto para a razão” (1º parágrafo)."
+      },
+      {
+        "id": "c",
+        "text": "“construí (sublinhado) a hipótese de que a emoção era parte integrante do processo de raciocínio” (1º parágrafo)."
+      },
+      {
+        "id": "d",
+        "text": "“Baseado em meu estudo de pacientes neurológicos que apresentavam (sublinhado) deficiências na tomada de decisão” (1º parágrafo)."
+      },
+      {
+        "id": "e",
+        "text": "“O raciocínio nos dá (sublinhado) a opção de pensar com inteligência antes de agir de maneira inteligente” (2º parágrafo)."
+      }
+    ],
+    "correctOptionId": "c",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 5,
+        "url": "/question-media/oficiais/unifesp-2023-v1/p05.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UNIFESP_2023_dia_1_objetiva_V1.pdf",
+      "page": 5,
+      "questionNumber": 11
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2023,
+      "sourceUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2023/1dia/unifesp2023_1dia_prova.pdf",
+      "answerKeyUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2023/1dia/unifesp2023_1dia_gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 11
+    },
+    "explanation": "Gabarito: C · UNIFESP 2023 · V1 · questão 11 (gabarito transcrito de duas fontes independentes que concordam; o PDF oficial da Vunesp não estava acessível).\n\nConceito e pré-requisitos\nPretérito perfeito x imperfeito; pré-requisito: diferenciar ação concluída de ação durativa ou habitual.\n\nResolução por etapas\n1. Identificar dados: Fato pontual no passado, começado e concluído, é expresso pelo pretérito perfeito do indicativo.\n2. Escolher a estratégia: “Construí” está no pretérito perfeito: a hipótese foi formulada num momento e a ação terminou.\n3. Aplicar o conceito: “Era” e “apresentavam” estão no pretérito imperfeito, que indica estado ou duração; “daria” é futuro do pretérito, hipotético.\n4. Justificar: “Dá” está no presente e indica verdade geral.\n5. Conferir: Alternativa C.\n\nPadrão de cobrança e pegadinha\nMarcar “apresentavam” por estar no passado, sem notar que o imperfeito expressa estado contínuo dos pacientes.\n\nRevisão ativa — responda sem consultar\n1. Que tempo verbal expressa fato concluído?\n2. Que valor tem o pretérito imperfeito?\n\nTransferência — Exercício autoral: em “Quando eu morava no interior, ganhei um prêmio”, indique o verbo que expressa fato pontual e o tempo dele.\nCritérios de resposta:\n• “Ganhei”, pretérito perfeito.\n• “Morava” é imperfeito e indica situação que durava."
+  },
+  {
+    "id": "unifesp_2023_v1_q12",
+    "topicId": "por_norma_culta",
+    "subject": "Português",
+    "chapter": "Tipos de Discurso",
+    "prompt": "Para responder às questões de 12 a 15, leia a crônica “Descanso de garçom”, de Carlos Drummond de Andrade, publicada originalmente em 20.11.1965.\n\nA confeitaria esteve fechada bem uns seis meses, para obras. Passando pela calçada, os antigos frequentadores já não tinham esperança de voltar ao lanche costumeiro, pois qualquer casa que se fecha para remodelação, já sabe: vira banco ou companhia de investimentos muito sofisticada, com letras na porta de vidro dizendo assim: Kredytar, Finanlys, Ríkox...\n\nPois aquela, desmentindo a lei econômica, reabrira confeitaria mesmo, e tão moderna que muitos clientes se sentiram enleados ao entrar em local antes de conhecida modéstia; o estabelecimento exigiria talvez fregueses também remodelados, de gabarito mais alto. Pouco a pouco foram regressando, se abancando. Era tudo novo, menos o garçom, a louça e o talher. “Por sinal que talher e louça também estão pedindo reforma, hein, Belisário?”.\n\nBelisário, garçom boa-praça, admitiu que sim. Até já fizera ver isso ao gerente, ponderando-lhe que numa casa tão bacana aqueles elementos inferiores destoavam; o pessoal acabaria espalhando que a firma não aguentou o repuxo das obras, ficou sem grana para miudezas.\n\n— E ficou mesmo — respondeu-lhe o gerente. — Belisário, vê se te manca, tá?\n\nBelisário remeteu-se ao silêncio. Aos patrões não adianta ajudar; pois que se danem. E foi cuidar da vida, que não anda mole.\n\n— Estou vendo pela sua cara, Belisário. Você encolheu, rapaz!\n\nAí, ele me confiou que passara seis meses comendo só uma vez por dia, e não era comida de banquete. Para variar, durante um mês, somente almoçava; no mês seguinte, jantava apenas. Dessa maneira, reeducou o estômago e pôde sobreviver. Mas o Otacílio, esse, “já reparou no Otacílio?”.\n\nOtacílio, um baixote, gordo, servia no setor da esquerda. Passeei os olhos pelo salão, não o encontrei.\n\n— Pois é aquele ali, no lugar de sempre. O senhor não reconheceu? Natural. Perdeu vinte quilos com as obras. Quase abotoa o paletó.\n\nLuva-de-Pelica, um todo cheio de salamaleques, perdera quinze e teve de voltar para Miracema. João Velho, dez; João Novo, onze; outros ficaram entre dez e doze quilos. Toda a turma emagrecera. O salário fora pago pontualmente pela firma, porém sumiram as gorjetas, e é gorjeta que sustenta um homem.\n\n— Mas, Belisário, vocês podiam se defender com biscates, servir em reuniões, casamentos.\n\n— Não, doutor. Biscate é sagrado: fica para os colegas aposentados pelo Instituto.\n\nAdmirei a generosidade de Belisário e de seus pares da ativa, e ia louvá-la, mas ele não deixou:\n\n— E daí, se a gente pega a xepa deles, eles vêm de sarrafo em cima da gente, morou? Tem muito aposentado bom de briga, e lá um dia a gente vai ser um velhinho igual a eles, tem de pensar no amanhã e no depois de amanhã... Não vale a pena chupar jabuticaba dos outros.\n\n— E que é que você fez durante esse meio ano?\n\n— Eu? Nada. Tempo havia de sobra, dava vontade de aproveitar, mas aproveitar como? o quê? Ficava de mãos abanando, esperando uma bandeja, um bule de chá que não aparecia. Até o barulho da louça, os gritos para a cozinha faziam falta. Então ia para a porta das confeitarias espiar os colegas de mais sorte, que trabalhavam, com uma inveja deles, do cansaço deles! Meu garoto mais moço, de quatro anos, veio me servir, de brincadeira, dizendo que agora eu é que era o freguês, queria com pão alemão ou pão de Petrópolis? Mineral com gás ou sem gás? Quis achar graça, mas foi me subindo um nervoso, empurrei a mão do garoto, a louça caiu no chão, se espatifou, ele saiu chorando... Sabe que mais? A patroa me dizendo sempre: “Belisário, some de minha presença que tu está me enchendo!”. Sumir pra onde? Gostei não, doutor. Descanso de garçom é fogo. Quer mais umas torradinhas?\n\n(Carlos Drummond de Andrade. Caminhos de João Brandão, 2016.)\n\nA voz de um dos personagens mescla-se à voz do narrador, configurando o chamado discurso indireto livre, em:",
+    "options": [
+      {
+        "id": "a",
+        "text": "“— E ficou mesmo — respondeu-lhe o gerente.” (4º parágrafo)"
+      },
+      {
+        "id": "b",
+        "text": "“Dessa maneira, reeducou o estômago e pôde sobreviver.” (7º parágrafo)"
+      },
+      {
+        "id": "c",
+        "text": "“‘Por sinal que talher e louça também estão pedindo reforma, hein, Belisário?’” (2º parágrafo)"
+      },
+      {
+        "id": "d",
+        "text": "“Aos patrões não adianta ajudar; pois que se danem.” (5º parágrafo)"
+      },
+      {
+        "id": "e",
+        "text": "“Belisário remeteu-se ao silêncio.” (5º parágrafo)"
+      }
+    ],
+    "correctOptionId": "d",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 6,
+        "url": "/question-media/oficiais/unifesp-2023-v1/p06.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UNIFESP_2023_dia_1_objetiva_V1.pdf",
+      "page": 6,
+      "questionNumber": 12
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2023,
+      "sourceUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2023/1dia/unifesp2023_1dia_prova.pdf",
+      "answerKeyUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2023/1dia/unifesp2023_1dia_gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 12
+    },
+    "explanation": "Gabarito: D · UNIFESP 2023 · V1 · questão 12 (gabarito transcrito de duas fontes independentes que concordam; o PDF oficial da Vunesp não estava acessível).\n\nConceito e pré-requisitos\nDiscurso indireto livre; pré-requisito: reconhecer fala de personagem sem marca de diálogo.\n\nResolução por etapas\n1. Identificar dados: No indireto livre, o pensamento ou a fala da personagem entra no texto do narrador sem travessão, aspas ou verbo de dizer.\n2. Escolher a estratégia: “Aos patrões não adianta ajudar; pois que se danem” é o desabafo de Belisário, com sua linguagem e irritação, mas aparece no corpo da narração.\n3. Aplicar o conceito: A tem travessão e “respondeu-lhe”: discurso direto. C está entre aspas: também direto.\n4. Justificar: B e E são narração: o narrador resume o que Belisário fez.\n5. Conferir: Alternativa D.\n\nPadrão de cobrança e pegadinha\nMarcar B por resumir o relato de Belisário; ali o narrador conta, com voz própria, o que ouviu.\n\nRevisão ativa — responda sem consultar\n1. Que marcas faltam no indireto livre?\n2. De quem é a irritação em D?\n\nTransferência — Exercício autoral: “Ana olhou a pilha de provas. Meu Deus, quando ia terminar aquilo?” Identifique o tipo de discurso da segunda frase.\nCritérios de resposta:\n• Discurso indireto livre.\n• A dúvida é de Ana, mas vem sem travessão nem verbo de dizer."
+  },
+  {
+    "id": "unifesp_2023_v1_q13",
+    "topicId": "por_texto",
+    "subject": "Português",
+    "chapter": "Gêneros Textuais",
+    "prompt": "Para responder às questões de 12 a 15, leia a crônica “Descanso de garçom”, de Carlos Drummond de Andrade, publicada originalmente em 20.11.1965.\n\nA confeitaria esteve fechada bem uns seis meses, para obras. Passando pela calçada, os antigos frequentadores já não tinham esperança de voltar ao lanche costumeiro, pois qualquer casa que se fecha para remodelação, já sabe: vira banco ou companhia de investimentos muito sofisticada, com letras na porta de vidro dizendo assim: Kredytar, Finanlys, Ríkox...\n\nPois aquela, desmentindo a lei econômica, reabrira confeitaria mesmo, e tão moderna que muitos clientes se sentiram enleados ao entrar em local antes de conhecida modéstia; o estabelecimento exigiria talvez fregueses também remodelados, de gabarito mais alto. Pouco a pouco foram regressando, se abancando. Era tudo novo, menos o garçom, a louça e o talher. “Por sinal que talher e louça também estão pedindo reforma, hein, Belisário?”.\n\nBelisário, garçom boa-praça, admitiu que sim. Até já fizera ver isso ao gerente, ponderando-lhe que numa casa tão bacana aqueles elementos inferiores destoavam; o pessoal acabaria espalhando que a firma não aguentou o repuxo das obras, ficou sem grana para miudezas.\n\n— E ficou mesmo — respondeu-lhe o gerente. — Belisário, vê se te manca, tá?\n\nBelisário remeteu-se ao silêncio. Aos patrões não adianta ajudar; pois que se danem. E foi cuidar da vida, que não anda mole.\n\n— Estou vendo pela sua cara, Belisário. Você encolheu, rapaz!\n\nAí, ele me confiou que passara seis meses comendo só uma vez por dia, e não era comida de banquete. Para variar, durante um mês, somente almoçava; no mês seguinte, jantava apenas. Dessa maneira, reeducou o estômago e pôde sobreviver. Mas o Otacílio, esse, “já reparou no Otacílio?”.\n\nOtacílio, um baixote, gordo, servia no setor da esquerda. Passeei os olhos pelo salão, não o encontrei.\n\n— Pois é aquele ali, no lugar de sempre. O senhor não reconheceu? Natural. Perdeu vinte quilos com as obras. Quase abotoa o paletó.\n\nLuva-de-Pelica, um todo cheio de salamaleques, perdera quinze e teve de voltar para Miracema. João Velho, dez; João Novo, onze; outros ficaram entre dez e doze quilos. Toda a turma emagrecera. O salário fora pago pontualmente pela firma, porém sumiram as gorjetas, e é gorjeta que sustenta um homem.\n\n— Mas, Belisário, vocês podiam se defender com biscates, servir em reuniões, casamentos.\n\n— Não, doutor. Biscate é sagrado: fica para os colegas aposentados pelo Instituto.\n\nAdmirei a generosidade de Belisário e de seus pares da ativa, e ia louvá-la, mas ele não deixou:\n\n— E daí, se a gente pega a xepa deles, eles vêm de sarrafo em cima da gente, morou? Tem muito aposentado bom de briga, e lá um dia a gente vai ser um velhinho igual a eles, tem de pensar no amanhã e no depois de amanhã... Não vale a pena chupar jabuticaba dos outros.\n\n— E que é que você fez durante esse meio ano?\n\n— Eu? Nada. Tempo havia de sobra, dava vontade de aproveitar, mas aproveitar como? o quê? Ficava de mãos abanando, esperando uma bandeja, um bule de chá que não aparecia. Até o barulho da louça, os gritos para a cozinha faziam falta. Então ia para a porta das confeitarias espiar os colegas de mais sorte, que trabalhavam, com uma inveja deles, do cansaço deles! Meu garoto mais moço, de quatro anos, veio me servir, de brincadeira, dizendo que agora eu é que era o freguês, queria com pão alemão ou pão de Petrópolis? Mineral com gás ou sem gás? Quis achar graça, mas foi me subindo um nervoso, empurrei a mão do garoto, a louça caiu no chão, se espatifou, ele saiu chorando... Sabe que mais? A patroa me dizendo sempre: “Belisário, some de minha presença que tu está me enchendo!”. Sumir pra onde? Gostei não, doutor. Descanso de garçom é fogo. Quer mais umas torradinhas?\n\n(Carlos Drummond de Andrade. Caminhos de João Brandão, 2016.)\n\nUma característica recorrente no gênero crônica que está presente no texto de Drummond é",
+    "options": [
+      {
+        "id": "a",
+        "text": "o registro informal."
+      },
+      {
+        "id": "b",
+        "text": "a linguagem hermética."
+      },
+      {
+        "id": "c",
+        "text": "o tom moralizante."
+      },
+      {
+        "id": "d",
+        "text": "a crítica política."
+      },
+      {
+        "id": "e",
+        "text": "o viés metalinguístico."
+      }
+    ],
+    "correctOptionId": "a",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 6,
+        "url": "/question-media/oficiais/unifesp-2023-v1/p06.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UNIFESP_2023_dia_1_objetiva_V1.pdf",
+      "page": 6,
+      "questionNumber": 13
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2023,
+      "sourceUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2023/1dia/unifesp2023_1dia_prova.pdf",
+      "answerKeyUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2023/1dia/unifesp2023_1dia_gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 13
+    },
+    "explanation": "Gabarito: A · UNIFESP 2023 · V1 · questão 13 (gabarito transcrito de duas fontes independentes que concordam; o PDF oficial da Vunesp não estava acessível).\n\nConceito e pré-requisitos\nTraços do gênero crônica; pré-requisito: identificar marcas de oralidade.\n\nResolução por etapas\n1. Identificar dados: A crônica parte do cotidiano e usa linguagem próxima da conversa.\n2. Escolher a estratégia: O texto está cheio de gírias e oralidade: “vê se te manca, tá?”, “grana”, “morou?”, “xepa”, “de sarrafo”, “é fogo”.\n3. Aplicar o conceito: Esse registro informal é traço recorrente do gênero e está claramente presente.\n4. Justificar: A linguagem não é hermética, não há lição de moral, crítica política explícita ou reflexão sobre o próprio texto.\n5. Conferir: Alternativa A.\n\nPadrão de cobrança e pegadinha\nMarcar crítica política por causa das demissões e da firma sem dinheiro; o texto observa o drama do garçom, não discute política.\n\nRevisão ativa — responda sem consultar\n1. Cite três marcas de oralidade do texto.\n2. De onde a crônica costuma tirar seus temas?\n\nTransferência — Exercício autoral: aponte dois traços de crônica numa narrativa curta sobre a fila da padaria, contada em tom de conversa.\nCritérios de resposta:\n• Tema do cotidiano.\n• Linguagem informal, próxima da fala."
+  },
+  {
+    "id": "unifesp_2023_v1_q14",
+    "topicId": "por_norma_culta",
+    "subject": "Português",
+    "chapter": "Processos de Formação de Palavras",
+    "prompt": "Para responder às questões de 12 a 15, leia a crônica “Descanso de garçom”, de Carlos Drummond de Andrade, publicada originalmente em 20.11.1965.\n\nA confeitaria esteve fechada bem uns seis meses, para obras. Passando pela calçada, os antigos frequentadores já não tinham esperança de voltar ao lanche costumeiro, pois qualquer casa que se fecha para remodelação, já sabe: vira banco ou companhia de investimentos muito sofisticada, com letras na porta de vidro dizendo assim: Kredytar, Finanlys, Ríkox...\n\nPois aquela, desmentindo a lei econômica, reabrira confeitaria mesmo, e tão moderna que muitos clientes se sentiram enleados ao entrar em local antes de conhecida modéstia; o estabelecimento exigiria talvez fregueses também remodelados, de gabarito mais alto. Pouco a pouco foram regressando, se abancando. Era tudo novo, menos o garçom, a louça e o talher. “Por sinal que talher e louça também estão pedindo reforma, hein, Belisário?”.\n\nBelisário, garçom boa-praça, admitiu que sim. Até já fizera ver isso ao gerente, ponderando-lhe que numa casa tão bacana aqueles elementos inferiores destoavam; o pessoal acabaria espalhando que a firma não aguentou o repuxo das obras, ficou sem grana para miudezas.\n\n— E ficou mesmo — respondeu-lhe o gerente. — Belisário, vê se te manca, tá?\n\nBelisário remeteu-se ao silêncio. Aos patrões não adianta ajudar; pois que se danem. E foi cuidar da vida, que não anda mole.\n\n— Estou vendo pela sua cara, Belisário. Você encolheu, rapaz!\n\nAí, ele me confiou que passara seis meses comendo só uma vez por dia, e não era comida de banquete. Para variar, durante um mês, somente almoçava; no mês seguinte, jantava apenas. Dessa maneira, reeducou o estômago e pôde sobreviver. Mas o Otacílio, esse, “já reparou no Otacílio?”.\n\nOtacílio, um baixote, gordo, servia no setor da esquerda. Passeei os olhos pelo salão, não o encontrei.\n\n— Pois é aquele ali, no lugar de sempre. O senhor não reconheceu? Natural. Perdeu vinte quilos com as obras. Quase abotoa o paletó.\n\nLuva-de-Pelica, um todo cheio de salamaleques, perdera quinze e teve de voltar para Miracema. João Velho, dez; João Novo, onze; outros ficaram entre dez e doze quilos. Toda a turma emagrecera. O salário fora pago pontualmente pela firma, porém sumiram as gorjetas, e é gorjeta que sustenta um homem.\n\n— Mas, Belisário, vocês podiam se defender com biscates, servir em reuniões, casamentos.\n\n— Não, doutor. Biscate é sagrado: fica para os colegas aposentados pelo Instituto.\n\nAdmirei a generosidade de Belisário e de seus pares da ativa, e ia louvá-la, mas ele não deixou:\n\n— E daí, se a gente pega a xepa deles, eles vêm de sarrafo em cima da gente, morou? Tem muito aposentado bom de briga, e lá um dia a gente vai ser um velhinho igual a eles, tem de pensar no amanhã e no depois de amanhã... Não vale a pena chupar jabuticaba dos outros.\n\n— E que é que você fez durante esse meio ano?\n\n— Eu? Nada. Tempo havia de sobra, dava vontade de aproveitar, mas aproveitar como? o quê? Ficava de mãos abanando, esperando uma bandeja, um bule de chá que não aparecia. Até o barulho da louça, os gritos para a cozinha faziam falta. Então ia para a porta das confeitarias espiar os colegas de mais sorte, que trabalhavam, com uma inveja deles, do cansaço deles! Meu garoto mais moço, de quatro anos, veio me servir, de brincadeira, dizendo que agora eu é que era o freguês, queria com pão alemão ou pão de Petrópolis? Mineral com gás ou sem gás? Quis achar graça, mas foi me subindo um nervoso, empurrei a mão do garoto, a louça caiu no chão, se espatifou, ele saiu chorando... Sabe que mais? A patroa me dizendo sempre: “Belisário, some de minha presença que tu está me enchendo!”. Sumir pra onde? Gostei não, doutor. Descanso de garçom é fogo. Quer mais umas torradinhas?\n\n(Carlos Drummond de Andrade. Caminhos de João Brandão, 2016.)\n\nVerifica-se o emprego de palavra formada com prefixo que exprime ideia de repetição em:",
+    "options": [
+      {
+        "id": "a",
+        "text": "“Pouco a pouco foram regressando, se abancando” (2º parágrafo)."
+      },
+      {
+        "id": "b",
+        "text": "“o estabelecimento exigiria talvez fregueses também remodelados” (2º parágrafo)."
+      },
+      {
+        "id": "c",
+        "text": "“ele me confiou que passara seis meses comendo só uma vez por dia” (7º parágrafo)."
+      },
+      {
+        "id": "d",
+        "text": "“os antigos frequentadores já não tinham esperança de voltar ao lanche costumeiro” (1º parágrafo)."
+      },
+      {
+        "id": "e",
+        "text": "“numa casa tão bacana aqueles elementos inferiores destoavam” (3º parágrafo)."
+      }
+    ],
+    "correctOptionId": "b",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 6,
+        "url": "/question-media/oficiais/unifesp-2023-v1/p06.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UNIFESP_2023_dia_1_objetiva_V1.pdf",
+      "page": 6,
+      "questionNumber": 14
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2023,
+      "sourceUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2023/1dia/unifesp2023_1dia_prova.pdf",
+      "answerKeyUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2023/1dia/unifesp2023_1dia_gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 14
+    },
+    "explanation": "Gabarito: B · UNIFESP 2023 · V1 · questão 14 (gabarito transcrito de duas fontes independentes que concordam; o PDF oficial da Vunesp não estava acessível).\n\nConceito e pré-requisitos\nPrefixo re- de repetição x falso prefixo; pré-requisito: testar se existe a palavra primitiva e se “de novo” cabe.\n\nResolução por etapas\n1. Identificar dados: O teste: retirar o prefixo, ver se sobra palavra com sentido e se o prefixo significa “de novo”.\n2. Escolher a estratégia: “Remodelados” = re + modelados: modelados de novo, como a confeitaria remodelada. Há prefixo de repetição.\n3. Aplicar o conceito: “Regressando” vem do latim regressus; “gressar” não existe em português, e regressar não é “gressar de novo”.\n4. Justificar: “Passara” e “esperança” não têm prefixo de repetição; em “destoavam”, des- indica oposição (fora do tom).\n5. Conferir: Alternativa B.\n\nPadrão de cobrança e pegadinha\nMarcar “regressando” pelo começo “re-”, sem testar se a palavra primitiva existe.\n\nRevisão ativa — responda sem consultar\n1. Que teste confirma o prefixo de repetição?\n2. Por que “regressar” não serve?\n\nTransferência — Exercício autoral: diga se há prefixo de repetição em “reler”, “reparar” e “recomeçar”.\nCritérios de resposta:\n• Há em “reler” e “recomeçar” (ler e começar de novo).\n• Em “reparar” não: não significa “parar de novo”."
+  },
+  {
+    "id": "unifesp_2023_v1_q15",
+    "topicId": "por_texto",
+    "subject": "Português",
+    "chapter": "Figuras de Linguagem",
+    "prompt": "Para responder às questões de 12 a 15, leia a crônica “Descanso de garçom”, de Carlos Drummond de Andrade, publicada originalmente em 20.11.1965.\n\nA confeitaria esteve fechada bem uns seis meses, para obras. Passando pela calçada, os antigos frequentadores já não tinham esperança de voltar ao lanche costumeiro, pois qualquer casa que se fecha para remodelação, já sabe: vira banco ou companhia de investimentos muito sofisticada, com letras na porta de vidro dizendo assim: Kredytar, Finanlys, Ríkox...\n\nPois aquela, desmentindo a lei econômica, reabrira confeitaria mesmo, e tão moderna que muitos clientes se sentiram enleados ao entrar em local antes de conhecida modéstia; o estabelecimento exigiria talvez fregueses também remodelados, de gabarito mais alto. Pouco a pouco foram regressando, se abancando. Era tudo novo, menos o garçom, a louça e o talher. “Por sinal que talher e louça também estão pedindo reforma, hein, Belisário?”.\n\nBelisário, garçom boa-praça, admitiu que sim. Até já fizera ver isso ao gerente, ponderando-lhe que numa casa tão bacana aqueles elementos inferiores destoavam; o pessoal acabaria espalhando que a firma não aguentou o repuxo das obras, ficou sem grana para miudezas.\n\n— E ficou mesmo — respondeu-lhe o gerente. — Belisário, vê se te manca, tá?\n\nBelisário remeteu-se ao silêncio. Aos patrões não adianta ajudar; pois que se danem. E foi cuidar da vida, que não anda mole.\n\n— Estou vendo pela sua cara, Belisário. Você encolheu, rapaz!\n\nAí, ele me confiou que passara seis meses comendo só uma vez por dia, e não era comida de banquete. Para variar, durante um mês, somente almoçava; no mês seguinte, jantava apenas. Dessa maneira, reeducou o estômago e pôde sobreviver. Mas o Otacílio, esse, “já reparou no Otacílio?”.\n\nOtacílio, um baixote, gordo, servia no setor da esquerda. Passeei os olhos pelo salão, não o encontrei.\n\n— Pois é aquele ali, no lugar de sempre. O senhor não reconheceu? Natural. Perdeu vinte quilos com as obras. Quase abotoa o paletó.\n\nLuva-de-Pelica, um todo cheio de salamaleques, perdera quinze e teve de voltar para Miracema. João Velho, dez; João Novo, onze; outros ficaram entre dez e doze quilos. Toda a turma emagrecera. O salário fora pago pontualmente pela firma, porém sumiram as gorjetas, e é gorjeta que sustenta um homem.\n\n— Mas, Belisário, vocês podiam se defender com biscates, servir em reuniões, casamentos.\n\n— Não, doutor. Biscate é sagrado: fica para os colegas aposentados pelo Instituto.\n\nAdmirei a generosidade de Belisário e de seus pares da ativa, e ia louvá-la, mas ele não deixou:\n\n— E daí, se a gente pega a xepa deles, eles vêm de sarrafo em cima da gente, morou? Tem muito aposentado bom de briga, e lá um dia a gente vai ser um velhinho igual a eles, tem de pensar no amanhã e no depois de amanhã... Não vale a pena chupar jabuticaba dos outros.\n\n— E que é que você fez durante esse meio ano?\n\n— Eu? Nada. Tempo havia de sobra, dava vontade de aproveitar, mas aproveitar como? o quê? Ficava de mãos abanando, esperando uma bandeja, um bule de chá que não aparecia. Até o barulho da louça, os gritos para a cozinha faziam falta. Então ia para a porta das confeitarias espiar os colegas de mais sorte, que trabalhavam, com uma inveja deles, do cansaço deles! Meu garoto mais moço, de quatro anos, veio me servir, de brincadeira, dizendo que agora eu é que era o freguês, queria com pão alemão ou pão de Petrópolis? Mineral com gás ou sem gás? Quis achar graça, mas foi me subindo um nervoso, empurrei a mão do garoto, a louça caiu no chão, se espatifou, ele saiu chorando... Sabe que mais? A patroa me dizendo sempre: “Belisário, some de minha presença que tu está me enchendo!”. Sumir pra onde? Gostei não, doutor. Descanso de garçom é fogo. Quer mais umas torradinhas?\n\n(Carlos Drummond de Andrade. Caminhos de João Brandão, 2016.)\n\nExpressão expletiva é aquela que, embora seja desnecessária ao sentido da frase, é empregada como realce ou ênfase. Ocorre expressão expletiva no seguinte trecho:",
+    "options": [
+      {
+        "id": "a",
+        "text": "“Quer mais umas torradinhas?” (16º parágrafo)"
+      },
+      {
+        "id": "b",
+        "text": "“Você encolheu, rapaz!” (6º parágrafo)"
+      },
+      {
+        "id": "c",
+        "text": "“Passeei os olhos pelo salão, não o encontrei.” (8º parágrafo)"
+      },
+      {
+        "id": "d",
+        "text": "“Não vale a pena chupar jabuticaba dos outros.” (14º parágrafo)"
+      },
+      {
+        "id": "e",
+        "text": "“E que é que você fez durante esse meio ano?” (15º parágrafo)"
+      }
+    ],
+    "correctOptionId": "e",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 6,
+        "url": "/question-media/oficiais/unifesp-2023-v1/p06.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UNIFESP_2023_dia_1_objetiva_V1.pdf",
+      "page": 6,
+      "questionNumber": 15
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2023,
+      "sourceUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2023/1dia/unifesp2023_1dia_prova.pdf",
+      "answerKeyUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2023/1dia/unifesp2023_1dia_gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 15
+    },
+    "explanation": "Gabarito: E · UNIFESP 2023 · V1 · questão 15 (gabarito transcrito de duas fontes independentes que concordam; o PDF oficial da Vunesp não estava acessível).\n\nConceito e pré-requisitos\nExpressão expletiva “é que”; pré-requisito: retirar a expressão e conferir o sentido.\n\nResolução por etapas\n1. Identificar dados: Retirando “é que”, a pergunta fica “E que você fez durante esse meio ano?”, com o mesmo sentido.\n2. Escolher a estratégia: O “é que” só dá ênfase à pergunta: é expressão expletiva.\n3. Aplicar o conceito: Em A, B, C e D nenhuma palavra pode sair sem mudar ou quebrar a frase.\n4. Justificar: “Rapaz”, em B, é vocativo: chama o interlocutor, não é realce dispensável.\n5. Conferir: Alternativa E.\n\nPadrão de cobrança e pegadinha\nMarcar B achando que o vocativo é dispensável; vocativo tem função própria, de chamamento.\n\nRevisão ativa — responda sem consultar\n1. Como fica E sem o “é que”?\n2. Qual a função de “rapaz” em B?\n\nTransferência — Exercício autoral: retire a expressão expletiva de “Nós é que pagamos a conta”.\nCritérios de resposta:\n• “Nós pagamos a conta.”\n• “É que” só destaca o sujeito."
+  },
+  {
+    "id": "unifesp_2023_v1_q16",
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Taxonomy and Terminology",
+    "prompt": "Leia o texto para responder às questões de 16 a 21.\n\nEvie Kalo is what you might call a serial home-swapper. She and her husband are among the millions of global workers who became fully remote during the pandemic. Ever since, they’ve swapped their apartment in Amsterdam for a series of “workcations” across Europe, in places such as a beach in Barcelona and a French Riviera resort town. “What we love about it is that we trust people to be at our home because they are trusting us to be at theirs,” says Kalo.\n\nThe couple tries to stay in each place for about two weeks so they can have enough time to explore sites around their busy work schedules. Home swaps allow people to attain the kind of journeying lifestyle they desire at a fraction of the cost of purchasing a pricey holiday — or second home. By capitalising on their own most valuable asset — a house or apartment — they’re able to stay in other people’s comfortable accommodations around the world.\n\nSo far, people are finding their homes informally through work colleagues or friends. Others have turned to social media. Yet, the most popular method is the search on online marketplaces.\n\nGlobally, the number of swaps finalised per day on Home Exchange (an online marketplace) in August 2022 was up 50% from August 2019, according to statistics provided by the company. The company has also seen the average trip length increase well beyond the standard seven days in 2019. Some 59% of its members now want to stay for 10 days or more, and many are opting for locations closer to home. Domestic travel is 25% higher than it was is 2019, which is attributed to workcation deals to a great extent.\n\n(Mark Johanson. www.bbc.com, 30.08.2022. Adaptado.)\n\nA “serial home-swapper” is described in the two first paragraphs of the text as someone who",
+    "options": [
+      {
+        "id": "a",
+        "text": "is expected to continually start life and work in new countries due to their job requirements."
+      },
+      {
+        "id": "b",
+        "text": "knows how to travel and live cheaply by finding free accomodation wherever they go."
+      },
+      {
+        "id": "c",
+        "text": "seeks frequent exchange of houses as an alternative way of living and working."
+      },
+      {
+        "id": "d",
+        "text": "has become a full-time remote home worker by virtue of the recent pandemic."
+      },
+      {
+        "id": "e",
+        "text": "uses vacation exchange services regularly so they can freely wander around the world."
+      }
+    ],
+    "correctOptionId": "c",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 7,
+        "url": "/question-media/oficiais/unifesp-2023-v1/p07.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UNIFESP_2023_dia_1_objetiva_V1.pdf",
+      "page": 7,
+      "questionNumber": 16
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2023,
+      "sourceUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2023/1dia/unifesp2023_1dia_prova.pdf",
+      "answerKeyUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2023/1dia/unifesp2023_1dia_gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 16
+    },
+    "explanation": "Gabarito: C · UNIFESP 2023 · V1 · questão 16 (gabarito transcrito de duas fontes independentes que concordam; o PDF oficial da Vunesp não estava acessível).\n\nConceito e pré-requisitos\nDefinição pelo contexto; pré-requisito: juntar troca de casa, trabalho remoto e frequência.\n\nResolução por etapas\n1. Identificar dados: “Serial” indica repetição; “home-swapper”, quem troca de casa.\n2. Escolher a estratégia: O casal troca o apartamento de Amsterdã por uma série de “workcations”: trabalha enquanto mora temporariamente em outros lugares.\n3. Aplicar o conceito: É uma troca frequente de casas como forma de viver e trabalhar: C.\n4. Justificar: Não é exigência do emprego (A); a hospedagem não é grátis, é troca (B); D descreve só o trabalho remoto; E fala de férias e de vagar pelo mundo, mas eles trabalham na Europa.\n5. Conferir: Alternativa C.\n\nPadrão de cobrança e pegadinha\nMarcar D porque o texto cita a pandemia, mas ela explica o trabalho remoto, não a troca de casas.\n\nRevisão ativa — responda sem consultar\n1. O que “serial” acrescenta ao termo?\n2. O que é uma “workcation”?\n\nTransferência — Exercício autoral: deduza o sentido de “serial job-hopper” num texto sobre alguém que muda de emprego todo ano.\nCritérios de resposta:\n• Pessoa que troca de emprego com frequência.\n• “Serial” indica repetição constante."
+  },
+  {
+    "id": "unifesp_2023_v1_q17",
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Taxonomy and Terminology",
+    "prompt": "Leia o texto para responder às questões de 16 a 21.\n\nEvie Kalo is what you might call a serial home-swapper. She and her husband are among the millions of global workers who became fully remote during the pandemic. Ever since, they’ve swapped their apartment in Amsterdam for a series of “workcations” across Europe, in places such as a beach in Barcelona and a French Riviera resort town. “What we love about it is that we trust people to be at our home because they are trusting us to be at theirs,” says Kalo.\n\nThe couple tries to stay in each place for about two weeks so they can have enough time to explore sites around their busy work schedules. Home swaps allow people to attain the kind of journeying lifestyle they desire at a fraction of the cost of purchasing a pricey holiday — or second home. By capitalising on their own most valuable asset — a house or apartment — they’re able to stay in other people’s comfortable accommodations around the world.\n\nSo far, people are finding their homes informally through work colleagues or friends. Others have turned to social media. Yet, the most popular method is the search on online marketplaces.\n\nGlobally, the number of swaps finalised per day on Home Exchange (an online marketplace) in August 2022 was up 50% from August 2019, according to statistics provided by the company. The company has also seen the average trip length increase well beyond the standard seven days in 2019. Some 59% of its members now want to stay for 10 days or more, and many are opting for locations closer to home. Domestic travel is 25% higher than it was is 2019, which is attributed to workcation deals to a great extent.\n\n(Mark Johanson. www.bbc.com, 30.08.2022. Adaptado.)\n\nNa opinião de Evie Kalo, é um aspecto positivo da experiência relatada no primeiro parágrafo:",
+    "options": [
+      {
+        "id": "a",
+        "text": "a perspectiva de vida em lugares mais amplos que um pequeno apartamento."
+      },
+      {
+        "id": "b",
+        "text": "a aventura de estar a cada momento em um lugar diferente do mundo."
+      },
+      {
+        "id": "c",
+        "text": "a possibilidade de combinar trabalho com a sensação de férias."
+      },
+      {
+        "id": "d",
+        "text": "a confiança mútua entre as partes envolvidas."
+      },
+      {
+        "id": "e",
+        "text": "a viabilidade de trabalho remoto em tempo integral."
+      }
+    ],
+    "correctOptionId": "d",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 7,
+        "url": "/question-media/oficiais/unifesp-2023-v1/p07.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UNIFESP_2023_dia_1_objetiva_V1.pdf",
+      "page": 7,
+      "questionNumber": 17
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2023,
+      "sourceUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2023/1dia/unifesp2023_1dia_prova.pdf",
+      "answerKeyUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2023/1dia/unifesp2023_1dia_gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 17
+    },
+    "explanation": "Gabarito: D · UNIFESP 2023 · V1 · questão 17 (gabarito transcrito de duas fontes independentes que concordam; o PDF oficial da Vunesp não estava acessível).\n\nConceito e pré-requisitos\nLocalizar opinião citada; pré-requisito: ler a fala entre aspas.\n\nResolução por etapas\n1. Identificar dados: A opinião de Kalo está entre aspas: “What we love about it is that we trust people to be at our home because they are trusting us to be at theirs”.\n2. Escolher a estratégia: O que ela diz amar é a confiança recíproca: ela confia nos outros porque eles confiam nela.\n3. Aplicar o conceito: C é verdade sobre a experiência, mas é informação do narrador, não o que ela declara amar.\n4. Justificar: A, B e E não aparecem na fala dela.\n5. Conferir: Alternativa D.\n\nPadrão de cobrança e pegadinha\nMarcar C por ser o assunto do texto, sem conferir o que a pessoa realmente diz.\n\nRevisão ativa — responda sem consultar\n1. Que expressão introduz o que ela valoriza?\n2. Por que a confiança é mútua?\n\nTransferência — Exercício autoral: “‘What I enjoy most is meeting locals,’ says the guide.” Qual é o aspecto positivo para o guia?\nCritérios de resposta:\n• Conhecer moradores locais.\n• A opinião está na fala citada."
+  },
+  {
+    "id": "unifesp_2023_v1_q18",
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Taxonomy and Terminology",
+    "prompt": "Leia o texto para responder às questões de 16 a 21.\n\nEvie Kalo is what you might call a serial home-swapper. She and her husband are among the millions of global workers who became fully remote during the pandemic. Ever since, they’ve swapped their apartment in Amsterdam for a series of “workcations” across Europe, in places such as a beach in Barcelona and a French Riviera resort town. “What we love about it is that we trust people to be at our home because they are trusting us to be at theirs,” says Kalo.\n\nThe couple tries to stay in each place for about two weeks so they can have enough time to explore sites around their busy work schedules. Home swaps allow people to attain the kind of journeying lifestyle they desire at a fraction of the cost of purchasing a pricey holiday — or second home. By capitalising on their own most valuable asset — a house or apartment — they’re able to stay in other people’s comfortable accommodations around the world.\n\nSo far, people are finding their homes informally through work colleagues or friends. Others have turned to social media. Yet, the most popular method is the search on online marketplaces.\n\nGlobally, the number of swaps finalised per day on Home Exchange (an online marketplace) in August 2022 was up 50% from August 2019, according to statistics provided by the company. The company has also seen the average trip length increase well beyond the standard seven days in 2019. Some 59% of its members now want to stay for 10 days or more, and many are opting for locations closer to home. Domestic travel is 25% higher than it was is 2019, which is attributed to workcation deals to a great extent.\n\n(Mark Johanson. www.bbc.com, 30.08.2022. Adaptado.)\n\nIn the fragment from the second paragraph “they’re (sublinhado: they) able to stay in other people’s comfortable accommodations around the world”, the underlined word refers most specifically to",
+    "options": [
+      {
+        "id": "a",
+        "text": "home swappers."
+      },
+      {
+        "id": "b",
+        "text": "couples with busy work schedules."
+      },
+      {
+        "id": "c",
+        "text": "money-saving travellers."
+      },
+      {
+        "id": "d",
+        "text": "people searching for a second home."
+      },
+      {
+        "id": "e",
+        "text": "people seeking travel for leisure."
+      }
+    ],
+    "correctOptionId": "a",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 7,
+        "url": "/question-media/oficiais/unifesp-2023-v1/p07.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UNIFESP_2023_dia_1_objetiva_V1.pdf",
+      "page": 7,
+      "questionNumber": 18
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2023,
+      "sourceUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2023/1dia/unifesp2023_1dia_prova.pdf",
+      "answerKeyUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2023/1dia/unifesp2023_1dia_gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 18
+    },
+    "explanation": "Gabarito: A · UNIFESP 2023 · V1 · questão 18 (gabarito transcrito de duas fontes independentes que concordam; o PDF oficial da Vunesp não estava acessível).\n\nConceito e pré-requisitos\nReferência pronominal; pré-requisito: localizar o sujeito da oração anterior.\n\nResolução por etapas\n1. Identificar dados: A frase anterior fala de “Home swaps allow people...”, e a seguinte começa com “By capitalising on their own most valuable asset — a house or apartment”.\n2. Escolher a estratégia: Quem usa a própria casa como moeda para ficar na casa de outros são os que fazem a troca: os home swappers.\n3. Aplicar o conceito: Economizar é consequência, mas não define o grupo; o texto não fala de quem procura segunda casa nem só de lazer.\n4. Justificar: “Couples with busy schedules” remete ao casal específico, e o trecho generaliza.\n5. Conferir: Alternativa A.\n\nPadrão de cobrança e pegadinha\nMarcar “money-saving travellers” por causa de “a fraction of the cost”, que é vantagem, não o referente.\n\nRevisão ativa — responda sem consultar\n1. O que “they” oferecem em troca?\n2. Por que o referente não é só o casal?\n\nTransferência — Exercício autoral: “Volunteers donate their time; in return, they gain experience.” A quem “they” se refere?\nCritérios de resposta:\n• Aos voluntários.\n• É o sujeito da oração anterior."
+  },
+  {
+    "id": "unifesp_2023_v1_q19",
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Taxonomy and Terminology",
+    "prompt": "Leia o texto para responder às questões de 16 a 21.\n\nEvie Kalo is what you might call a serial home-swapper. She and her husband are among the millions of global workers who became fully remote during the pandemic. Ever since, they’ve swapped their apartment in Amsterdam for a series of “workcations” across Europe, in places such as a beach in Barcelona and a French Riviera resort town. “What we love about it is that we trust people to be at our home because they are trusting us to be at theirs,” says Kalo.\n\nThe couple tries to stay in each place for about two weeks so they can have enough time to explore sites around their busy work schedules. Home swaps allow people to attain the kind of journeying lifestyle they desire at a fraction of the cost of purchasing a pricey holiday — or second home. By capitalising on their own most valuable asset — a house or apartment — they’re able to stay in other people’s comfortable accommodations around the world.\n\nSo far, people are finding their homes informally through work colleagues or friends. Others have turned to social media. Yet, the most popular method is the search on online marketplaces.\n\nGlobally, the number of swaps finalised per day on Home Exchange (an online marketplace) in August 2022 was up 50% from August 2019, according to statistics provided by the company. The company has also seen the average trip length increase well beyond the standard seven days in 2019. Some 59% of its members now want to stay for 10 days or more, and many are opting for locations closer to home. Domestic travel is 25% higher than it was is 2019, which is attributed to workcation deals to a great extent.\n\n(Mark Johanson. www.bbc.com, 30.08.2022. Adaptado.)\n\nNo trecho do terceiro parágrafo “Yet (sublinhado), the most popular method is the search on online marketplaces”, a palavra sublinhada equivale, em português, a",
+    "options": [
+      {
+        "id": "a",
+        "text": "dessa forma."
+      },
+      {
+        "id": "b",
+        "text": "no entanto."
+      },
+      {
+        "id": "c",
+        "text": "com frequência."
+      },
+      {
+        "id": "d",
+        "text": "até agora."
+      },
+      {
+        "id": "e",
+        "text": "ou ainda."
+      }
+    ],
+    "correctOptionId": "b",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 7,
+        "url": "/question-media/oficiais/unifesp-2023-v1/p07.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UNIFESP_2023_dia_1_objetiva_V1.pdf",
+      "page": 7,
+      "questionNumber": 19
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2023,
+      "sourceUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2023/1dia/unifesp2023_1dia_prova.pdf",
+      "answerKeyUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2023/1dia/unifesp2023_1dia_gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 19
+    },
+    "explanation": "Gabarito: B · UNIFESP 2023 · V1 · questão 19 (gabarito transcrito de duas fontes independentes que concordam; o PDF oficial da Vunesp não estava acessível).\n\nConceito e pré-requisitos\nConectivo adversativo; pré-requisito: perceber a quebra de expectativa entre as frases.\n\nResolução por etapas\n1. Identificar dados: As frases anteriores citam caminhos informais (colegas, amigos, redes sociais).\n2. Escolher a estratégia: A seguinte contrapõe: apesar disso, o método mais popular são os sites. “Yet” no começo da frase é adversativo: “no entanto”.\n3. Aplicar o conceito: “Até agora” seria o sentido de “yet” em negativas e perguntas (“not yet”), que não é o caso.\n4. Justificar: Não há conclusão (dessa forma), frequência ou adição (ou ainda).\n5. Conferir: Alternativa B.\n\nPadrão de cobrança e pegadinha\nMarcar “até agora” por decorar “yet” como “ainda”, sem ver a posição e a função na frase.\n\nRevisão ativa — responda sem consultar\n1. Que ideia “yet” contrapõe?\n2. Quando “yet” significa “ainda”?\n\nTransferência — Exercício autoral: traduza “The plan was simple, yet it failed”.\nCritérios de resposta:\n• “O plano era simples, no entanto falhou.”\n• “Yet” liga orações em contraste."
+  },
+  {
+    "id": "unifesp_2023_v1_q20",
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Taxonomy and Terminology",
+    "prompt": "Leia o texto para responder às questões de 16 a 21.\n\nEvie Kalo is what you might call a serial home-swapper. She and her husband are among the millions of global workers who became fully remote during the pandemic. Ever since, they’ve swapped their apartment in Amsterdam for a series of “workcations” across Europe, in places such as a beach in Barcelona and a French Riviera resort town. “What we love about it is that we trust people to be at our home because they are trusting us to be at theirs,” says Kalo.\n\nThe couple tries to stay in each place for about two weeks so they can have enough time to explore sites around their busy work schedules. Home swaps allow people to attain the kind of journeying lifestyle they desire at a fraction of the cost of purchasing a pricey holiday — or second home. By capitalising on their own most valuable asset — a house or apartment — they’re able to stay in other people’s comfortable accommodations around the world.\n\nSo far, people are finding their homes informally through work colleagues or friends. Others have turned to social media. Yet, the most popular method is the search on online marketplaces.\n\nGlobally, the number of swaps finalised per day on Home Exchange (an online marketplace) in August 2022 was up 50% from August 2019, according to statistics provided by the company. The company has also seen the average trip length increase well beyond the standard seven days in 2019. Some 59% of its members now want to stay for 10 days or more, and many are opting for locations closer to home. Domestic travel is 25% higher than it was is 2019, which is attributed to workcation deals to a great extent.\n\n(Mark Johanson. www.bbc.com, 30.08.2022. Adaptado.)\n\nA subtitle to closely represent the content of the fourth paragraph is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Swaps: rising demand, longer stays."
+      },
+      {
+        "id": "b",
+        "text": "Statistics confirm expectations."
+      },
+      {
+        "id": "c",
+        "text": "Willing to move? Find help here."
+      },
+      {
+        "id": "d",
+        "text": "Travelling easier than ever. Know why?"
+      },
+      {
+        "id": "e",
+        "text": "Main reasons for home-swapping."
+      }
+    ],
+    "correctOptionId": "a",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 8,
+        "url": "/question-media/oficiais/unifesp-2023-v1/p08.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UNIFESP_2023_dia_1_objetiva_V1.pdf",
+      "page": 8,
+      "questionNumber": 20
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2023,
+      "sourceUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2023/1dia/unifesp2023_1dia_prova.pdf",
+      "answerKeyUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2023/1dia/unifesp2023_1dia_gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 20
+    },
+    "explanation": "Gabarito: A · UNIFESP 2023 · V1 · questão 20 (gabarito transcrito de duas fontes independentes que concordam; o PDF oficial da Vunesp não estava acessível).\n\nConceito e pré-requisitos\nSíntese de parágrafo; pré-requisito: identificar as duas informações centrais.\n\nResolução por etapas\n1. Identificar dados: O 4º parágrafo traz dois dados: trocas por dia subiram 50% em relação a 2019, e a duração média passou de 7 para 10 dias ou mais para 59% dos membros.\n2. Escolher a estratégia: Mais procura e estadias mais longas: exatamente o subtítulo A.\n3. Aplicar o conceito: B fala de “expectativas” que o texto não menciona; C é anúncio; D e E prometem causas e facilidades que o parágrafo não traz.\n4. Justificar: Subtítulo bom resume o que o trecho efetivamente diz.\n5. Conferir: Alternativa A.\n\nPadrão de cobrança e pegadinha\nMarcar B, genérico demais e com uma ideia (expectativas) ausente no texto.\n\nRevisão ativa — responda sem consultar\n1. Quais são os dois dados do parágrafo?\n2. O que torna B inadequado?\n\nTransferência — Exercício autoral: dê um subtítulo para “Sales of e-books fell 10% while audiobook sales doubled”.\nCritérios de resposta:\n• Por exemplo: “E-books down, audiobooks up”.\n• O subtítulo reúne as duas tendências."
+  },
+  {
+    "id": "unifesp_2023_v1_q21",
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Taxonomy and Terminology",
+    "prompt": "Leia o texto para responder às questões de 16 a 21.\n\nEvie Kalo is what you might call a serial home-swapper. She and her husband are among the millions of global workers who became fully remote during the pandemic. Ever since, they’ve swapped their apartment in Amsterdam for a series of “workcations” across Europe, in places such as a beach in Barcelona and a French Riviera resort town. “What we love about it is that we trust people to be at our home because they are trusting us to be at theirs,” says Kalo.\n\nThe couple tries to stay in each place for about two weeks so they can have enough time to explore sites around their busy work schedules. Home swaps allow people to attain the kind of journeying lifestyle they desire at a fraction of the cost of purchasing a pricey holiday — or second home. By capitalising on their own most valuable asset — a house or apartment — they’re able to stay in other people’s comfortable accommodations around the world.\n\nSo far, people are finding their homes informally through work colleagues or friends. Others have turned to social media. Yet, the most popular method is the search on online marketplaces.\n\nGlobally, the number of swaps finalised per day on Home Exchange (an online marketplace) in August 2022 was up 50% from August 2019, according to statistics provided by the company. The company has also seen the average trip length increase well beyond the standard seven days in 2019. Some 59% of its members now want to stay for 10 days or more, and many are opting for locations closer to home. Domestic travel is 25% higher than it was is 2019, which is attributed to workcation deals to a great extent.\n\n(Mark Johanson. www.bbc.com, 30.08.2022. Adaptado.)\n\nNa última frase do texto, a expressão “to a great extent” significa",
+    "options": [
+      {
+        "id": "a",
+        "text": "por prazos estendidos."
+      },
+      {
+        "id": "b",
+        "text": "por uma longa extensão."
+      },
+      {
+        "id": "c",
+        "text": "em grande parte."
+      },
+      {
+        "id": "d",
+        "text": "para lugares distantes."
+      },
+      {
+        "id": "e",
+        "text": "cada vez mais."
+      }
+    ],
+    "correctOptionId": "c",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 8,
+        "url": "/question-media/oficiais/unifesp-2023-v1/p08.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UNIFESP_2023_dia_1_objetiva_V1.pdf",
+      "page": 8,
+      "questionNumber": 21
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2023,
+      "sourceUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2023/1dia/unifesp2023_1dia_prova.pdf",
+      "answerKeyUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2023/1dia/unifesp2023_1dia_gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 21
+    },
+    "explanation": "Gabarito: C · UNIFESP 2023 · V1 · questão 21 (gabarito transcrito de duas fontes independentes que concordam; o PDF oficial da Vunesp não estava acessível).\n\nConceito e pré-requisitos\nExpressão idiomática de grau; pré-requisito: não traduzir “extent” como extensão física.\n\nResolução por etapas\n1. Identificar dados: A frase: o turismo doméstico subiu 25%, o que é atribuído “to a great extent” aos acordos de workcation.\n2. Escolher a estratégia: “To a great extent” mede o grau da atribuição: em grande parte, em boa medida.\n3. Aplicar o conceito: A, B e D traduzem “extent” como extensão de tempo ou espaço, o que não faz sentido aqui.\n4. Justificar: “Cada vez mais” indica progressão, não grau.\n5. Conferir: Alternativa C.\n\nPadrão de cobrança e pegadinha\nMarcar “por uma longa extensão” traduzindo palavra por palavra.\n\nRevisão ativa — responda sem consultar\n1. O que a expressão está medindo?\n2. Qual a tradução de “to some extent”?\n\nTransferência — Exercício autoral: traduza “The success was, to a great extent, due to luck”.\nCritérios de resposta:\n• “O sucesso deveu-se, em grande parte, à sorte.”\n• A expressão indica grau, não espaço."
+  },
+  {
+    "id": "unifesp_2023_v1_q22",
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Taxonomy and Terminology",
+    "prompt": "Leia o texto para responder às questões de 22 a 25.\n\nThe accelerating loss of species around the globe is so extensive that many experts now refer to it as the sixth mass extinction. It’s driven in large part by an unprecedented loss of vital ecosystems such as forests and wetlands, the result of social and economic systems that are focused on constant growth.\n\nThe latest United Nations (UN) Biodiversity Conference, COP15, the second session of which is due to take place in December 2022, aims to implement ambitious measures for preventing biodiversity loss. The ultimate goal is to establish harmony between humans and nature by 2050. However, key players such as the body of conservation scientists that produces reports on biodiversity for the UN continue to prioritise human wellbeing above all else. This prioritisation may be the result of an anthropocentric culture that typically considers humans to be separate from and of greater value than other species.\n\nTo effectively address our extinction crisis, we need more than merely technical advances or policies that remain stuck in anthropocentric assumptions. Rather, we need fundamental changes in how we view nature and other species.\n\n(Heather Alberro et al. https://theconversation.com, 08.06.2022. Adaptado.)\n\nThe main purpose of the text is to",
+    "options": [
+      {
+        "id": "a",
+        "text": "announce the “sixth mass extinction”, which the present times are dangerously promoting."
+      },
+      {
+        "id": "b",
+        "text": "argue that biodiversity loss is in fact much more extensive than publicised."
+      },
+      {
+        "id": "c",
+        "text": "praise COP15, which strongly supports environmental awareness and alertness."
+      },
+      {
+        "id": "d",
+        "text": "criticise people’s and countries’ attitudes which have led to ecological degradation."
+      },
+      {
+        "id": "e",
+        "text": "defend the assumption that humans, animals and nature are all inherently valuable."
+      }
+    ],
+    "correctOptionId": "e",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 8,
+        "url": "/question-media/oficiais/unifesp-2023-v1/p08.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UNIFESP_2023_dia_1_objetiva_V1.pdf",
+      "page": 8,
+      "questionNumber": 22
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2023,
+      "sourceUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2023/1dia/unifesp2023_1dia_prova.pdf",
+      "answerKeyUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2023/1dia/unifesp2023_1dia_gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 22
+    },
+    "explanation": "Gabarito: E · UNIFESP 2023 · V1 · questão 22 (gabarito transcrito de duas fontes independentes que concordam; o PDF oficial da Vunesp não estava acessível).\n\nConceito e pré-requisitos\nPropósito de texto argumentativo; pré-requisito: ler a conclusão (“Rather, we need...”).\n\nResolução por etapas\n1. Identificar dados: O texto critica a cultura antropocêntrica, que considera os humanos separados das outras espécies e mais valiosos que elas.\n2. Escolher a estratégia: Conclui que avanços técnicos não bastam: “we need fundamental changes in how we view nature and other species”.\n3. Aplicar o conceito: Defender essa mudança é defender que humanos, animais e natureza têm valor em si: E.\n4. Justificar: A é só o ponto de partida; B não aparece; C contradiz a crítica aos atores da COP15; D é genérica e não alcança a proposta.\n5. Conferir: Alternativa E.\n\nPadrão de cobrança e pegadinha\nMarcar D, que descreve a crítica mas deixa de fora o que o texto propõe.\n\nRevisão ativa — responda sem consultar\n1. Qual é a conclusão do texto?\n2. Que crença o texto combate?\n\nTransferência — Exercício autoral: um texto aponta o excesso de carros e termina com “we need to rethink who cities are for”. Qual é o propósito?\nCritérios de resposta:\n• Defender cidades pensadas para pessoas, não para carros.\n• A conclusão indica a mudança de visão proposta."
+  },
+  {
+    "id": "unifesp_2023_v1_q23",
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Taxonomy and Terminology",
+    "prompt": "Leia o texto para responder às questões de 22 a 25.\n\nThe accelerating loss of species around the globe is so extensive that many experts now refer to it as the sixth mass extinction. It’s driven in large part by an unprecedented loss of vital ecosystems such as forests and wetlands, the result of social and economic systems that are focused on constant growth.\n\nThe latest United Nations (UN) Biodiversity Conference, COP15, the second session of which is due to take place in December 2022, aims to implement ambitious measures for preventing biodiversity loss. The ultimate goal is to establish harmony between humans and nature by 2050. However, key players such as the body of conservation scientists that produces reports on biodiversity for the UN continue to prioritise human wellbeing above all else. This prioritisation may be the result of an anthropocentric culture that typically considers humans to be separate from and of greater value than other species.\n\nTo effectively address our extinction crisis, we need more than merely technical advances or policies that remain stuck in anthropocentric assumptions. Rather, we need fundamental changes in how we view nature and other species.\n\n(Heather Alberro et al. https://theconversation.com, 08.06.2022. Adaptado.)\n\nIn the fragment from the first paragraph “an unprecedented (sublinhado) loss of vital ecosystems such as forests and wetlands”, the underlined term refers to a loss which",
+    "options": [
+      {
+        "id": "a",
+        "text": "cannot be questioned."
+      },
+      {
+        "id": "b",
+        "text": "could not be predicted."
+      },
+      {
+        "id": "c",
+        "text": "will never be totally recovered."
+      },
+      {
+        "id": "d",
+        "text": "has experienced no limits."
+      },
+      {
+        "id": "e",
+        "text": "has never existed before."
+      }
+    ],
+    "correctOptionId": "e",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 9,
+        "url": "/question-media/oficiais/unifesp-2023-v1/p09.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UNIFESP_2023_dia_1_objetiva_V1.pdf",
+      "page": 9,
+      "questionNumber": 23
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2023,
+      "sourceUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2023/1dia/unifesp2023_1dia_prova.pdf",
+      "answerKeyUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2023/1dia/unifesp2023_1dia_gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 23
+    },
+    "explanation": "Gabarito: E · UNIFESP 2023 · V1 · questão 23 (gabarito transcrito de duas fontes independentes que concordam; o PDF oficial da Vunesp não estava acessível).\n\nConceito e pré-requisitos\nFormação de palavras em inglês; pré-requisito: decompor prefixo, radical e sufixo.\n\nResolução por etapas\n1. Identificar dados: “Precedent” é algo que veio antes e serve de comparação; “un-” nega; “-ed” forma adjetivo.\n2. Escolher a estratégia: “Unprecedented” = sem precedente: nunca houve perda igual antes.\n3. Aplicar o conceito: Não significa indiscutível, imprevisível, irrecuperável ou ilimitada.\n4. Justificar: A tradução é “sem precedentes”, em português também usada para fatos inéditos.\n5. Conferir: Alternativa E.\n\nPadrão de cobrança e pegadinha\nMarcar “could not be predicted” por confundir inédito com imprevisto.\n\nRevisão ativa — responda sem consultar\n1. O que é um precedente?\n2. Que prefixo nega a palavra?\n\nTransferência — Exercício autoral: dê o sentido de “unparalleled growth”.\nCritérios de resposta:\n• Crescimento sem paralelo, sem igual.\n• “Un-” nega “parallel” (algo comparável)."
+  },
+  {
+    "id": "unifesp_2023_v1_q24",
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Taxonomy and Terminology",
+    "prompt": "Leia o texto para responder às questões de 22 a 25.\n\nThe accelerating loss of species around the globe is so extensive that many experts now refer to it as the sixth mass extinction. It’s driven in large part by an unprecedented loss of vital ecosystems such as forests and wetlands, the result of social and economic systems that are focused on constant growth.\n\nThe latest United Nations (UN) Biodiversity Conference, COP15, the second session of which is due to take place in December 2022, aims to implement ambitious measures for preventing biodiversity loss. The ultimate goal is to establish harmony between humans and nature by 2050. However, key players such as the body of conservation scientists that produces reports on biodiversity for the UN continue to prioritise human wellbeing above all else. This prioritisation may be the result of an anthropocentric culture that typically considers humans to be separate from and of greater value than other species.\n\nTo effectively address our extinction crisis, we need more than merely technical advances or policies that remain stuck in anthropocentric assumptions. Rather, we need fundamental changes in how we view nature and other species.\n\n(Heather Alberro et al. https://theconversation.com, 08.06.2022. Adaptado.)\n\nNo segundo e no terceiro parágrafos, “conservation scientists” são criticados porque",
+    "options": [
+      {
+        "id": "a",
+        "text": "têm preparado relatórios para as Nações Unidas que contradizem a realidade da atual crise global de biodiversidade."
+      },
+      {
+        "id": "b",
+        "text": "construíram o conceito de antropocentrismo e este vem favorecendo indevidamente a devastação de recursos naturais."
+      },
+      {
+        "id": "c",
+        "text": "seguem uma visão antropocêntrica que entende as outras espécies e a natureza como recursos para os objetivos humanos."
+      },
+      {
+        "id": "d",
+        "text": "se autoproclamam peças-chave nas discussões globais sobre declínio da biodiversidade."
+      },
+      {
+        "id": "e",
+        "text": "desconsideram o fato de que a destruição de ecossistemas resulta de uma busca desenfreada pelo progresso."
+      }
+    ],
+    "correctOptionId": "c",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 9,
+        "url": "/question-media/oficiais/unifesp-2023-v1/p09.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UNIFESP_2023_dia_1_objetiva_V1.pdf",
+      "page": 9,
+      "questionNumber": 24
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2023,
+      "sourceUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2023/1dia/unifesp2023_1dia_prova.pdf",
+      "answerKeyUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2023/1dia/unifesp2023_1dia_gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 24
+    },
+    "explanation": "Gabarito: C · UNIFESP 2023 · V1 · questão 24 (gabarito transcrito de duas fontes independentes que concordam; o PDF oficial da Vunesp não estava acessível).\n\nConceito e pré-requisitos\nInferência sobre crítica; pré-requisito: ligar “prioritise human wellbeing” a antropocentrismo.\n\nResolução por etapas\n1. Identificar dados: O texto diz que esses cientistas “continue to prioritise human wellbeing above all else”.\n2. Escolher a estratégia: E atribui isso a uma cultura antropocêntrica, que põe os humanos acima das outras espécies; o 3º parágrafo critica políticas “stuck in anthropocentric assumptions”.\n3. Aplicar o conceito: Ou seja: a crítica é seguirem essa visão, que vê a natureza em função dos humanos. É C.\n4. Justificar: O texto não diz que os relatórios mentem (A), que eles criaram o conceito (B), que se autoproclamam (D: “key players” é termo do autor) nem que ignoram o crescimento (E).\n5. Conferir: Alternativa C.\n\nPadrão de cobrança e pegadinha\nMarcar D por ler “key players” como autodenominação, quando é o autor quem os chama assim.\n\nRevisão ativa — responda sem consultar\n1. O que os cientistas priorizam, segundo o texto?\n2. De quem é a expressão “key players”?\n\nTransferência — Exercício autoral: “The committee keeps judging rivers only by how much water they supply to cities.” Que visão é criticada?\nCritérios de resposta:\n• Antropocêntrica (utilitária).\n• O rio é avaliado só pelo que serve aos humanos."
+  },
+  {
+    "id": "unifesp_2023_v1_q25",
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Taxonomy and Terminology",
+    "prompt": "Leia o texto para responder às questões de 22 a 25.\n\nThe accelerating loss of species around the globe is so extensive that many experts now refer to it as the sixth mass extinction. It’s driven in large part by an unprecedented loss of vital ecosystems such as forests and wetlands, the result of social and economic systems that are focused on constant growth.\n\nThe latest United Nations (UN) Biodiversity Conference, COP15, the second session of which is due to take place in December 2022, aims to implement ambitious measures for preventing biodiversity loss. The ultimate goal is to establish harmony between humans and nature by 2050. However, key players such as the body of conservation scientists that produces reports on biodiversity for the UN continue to prioritise human wellbeing above all else. This prioritisation may be the result of an anthropocentric culture that typically considers humans to be separate from and of greater value than other species.\n\nTo effectively address our extinction crisis, we need more than merely technical advances or policies that remain stuck in anthropocentric assumptions. Rather, we need fundamental changes in how we view nature and other species.\n\n(Heather Alberro et al. https://theconversation.com, 08.06.2022. Adaptado.)\n\nRead the cartoon by Joel Pett.\n\n[Charge: dois homens serram, com uma serra longa, o tronco de uma grande árvore; perto deles há um papel com a palavra “HABITAT”. Do alto da árvore, um orangotango diz: “JUST LIKE YOU, WE HAVE LANGUAGE... AND YES, WE BOTH HAVE CULTURE... NOW, ABOUT THOSE PRIMITIVE TOOLS...”]\n\n(www.gocomics.com)\n\nThe comparison between the content of the text and the content of the cartoon helps us understand that the animal in the tree",
+    "options": [
+      {
+        "id": "a",
+        "text": "saves the ecosystem by protecting the tree."
+      },
+      {
+        "id": "b",
+        "text": "disregards the harmony between humans and nature."
+      },
+      {
+        "id": "c",
+        "text": "is an activist for animal supremacy."
+      },
+      {
+        "id": "d",
+        "text": "is not a follower of anthropocentrism."
+      },
+      {
+        "id": "e",
+        "text": "blames the two humans for the destruction of the forest."
+      }
+    ],
+    "correctOptionId": "d",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 9,
+        "url": "/question-media/oficiais/unifesp-2023-v1/p09.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UNIFESP_2023_dia_1_objetiva_V1.pdf",
+      "page": 9,
+      "questionNumber": 25
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2023,
+      "sourceUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2023/1dia/unifesp2023_1dia_prova.pdf",
+      "answerKeyUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2023/1dia/unifesp2023_1dia_gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 25
+    },
+    "explanation": "Gabarito: D · UNIFESP 2023 · V1 · questão 25 (gabarito transcrito de duas fontes independentes que concordam; o PDF oficial da Vunesp não estava acessível).\n\nConceito e pré-requisitos\nRelação entre texto e charge; pré-requisito: perceber a ironia da fala do animal.\n\nResolução por etapas\n1. Identificar dados: O orangotango lembra que animais também têm linguagem e cultura: recusa a ideia de que os humanos sejam separados e superiores.\n2. Escolher a estratégia: E inverte o rótulo: os “primitive tools” agora são as ferramentas dos humanos que destroem o habitat.\n3. Aplicar o conceito: Isso é rejeitar o antropocentrismo que o texto critica: D.\n4. Justificar: Ele não protege a árvore (A); não despreza a harmonia (B); não defende superioridade animal (C), defende igualdade; E é leitura possível da cena, mas não é o que o confronto com o texto destaca.\n5. Conferir: Alternativa D.\n\nPadrão de cobrança e pegadinha\nMarcar C por causa da provocação final, quando o animal afirma igualdade, não supremacia.\n\nRevisão ativa — responda sem consultar\n1. Que traços o animal diz partilhar com os humanos?\n2. Quem tem “ferramentas primitivas” na charge?\n\nTransferência — Exercício autoral: numa charge, um golfinho diz a um pescador: “We also talk; we just don’t throw plastic in your house”. Que visão o golfinho recusa?\nCritérios de resposta:\n• A antropocêntrica.\n• Ele aproxima humanos e animais e inverte quem é “menos civilizado”."
   }
 ]
