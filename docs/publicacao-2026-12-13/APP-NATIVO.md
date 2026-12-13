@@ -47,18 +47,29 @@ Firestore são os mesmos da web. A conexão de agenda e Drive abre a tela de
 consentimento no navegador do sistema; ao voltar para o app, Conexões relê o
 status.
 
-### Registro no Firebase (uma vez, no console do projeto)
+### Registro no Firebase (feito em 13/12/2026)
 
-1. **Android:** adicionar app Android com pacote `app.crivo.estudos`, cadastrar
-   as impressões SHA-1 e SHA-256 da chave de assinatura (a de depuração e a do
-   Google Play App Signing) e salvar `google-services.json` em `android/app/`.
-2. **iOS:** adicionar app iOS com bundle ID `app.crivo.estudos`, salvar
-   `GoogleService-Info.plist` em `ios/App/App/` (incluir no target no Xcode) e
-   adicionar em Info.plist um *URL Type* com o `REVERSED_CLIENT_ID` desse
-   arquivo.
-3. Os dois arquivos trazem só identificadores públicos do projeto (como
-   `firebase-applet-config.json`), mas cada um é específico de um app; não
-   reaproveitar de outro projeto.
+Os dois apps estão cadastrados no projeto `gen-lang-client-0346381323`:
+
+- **Android** "Crivo Android", pacote `app.crivo.estudos`
+  (`1:150170824812:android:ac40eb1c2091e05e832849`). O arquivo
+  `android/app/google-services.json` já está no repositório.
+- **iOS** "Crivo iOS", bundle `app.crivo.estudos`
+  (`1:150170824812:ios:df9299ab577fb3af832849`). O arquivo
+  `ios/App/App/GoogleService-Info.plist` já está no repositório e incluído no
+  target pelo `project.pbxproj`; o `REVERSED_CLIENT_ID` já é *URL Type* no
+  `Info.plist`.
+
+Os dois arquivos trazem só identificadores públicos do projeto (como
+`firebase-applet-config.json`). Se o app for recadastrado, baixe de novo os
+dois: cada um é específico de um app.
+
+**Falta no Android:** cadastrar no console do Firebase as impressões SHA-1 e
+SHA-256 da chave de depuração e, depois, da chave do Google Play App Signing.
+Elas não existem neste ambiente (sem Android SDK nem conta do Play). Sem a
+impressão da chave que assinou o APK, o Google recusa o login com
+`DEVELOPER_ERROR`. Depois de cadastrar, baixe de novo o
+`google-services.json`, que passa a trazer o cliente OAuth do Android.
 
 Sem esses arquivos o app compila, mas o login do Google falha ao abrir.
 
