@@ -1,0 +1,86 @@
+{
+  "board": "UNIFESP",
+  "year": 2026,
+  "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+  "version": "V1",
+  "examUrl": "https://ingresso.unifesp.br/vestibulares-anteriores/1-2026/95-misto.html",
+  "answerKeyUrl": "https://vestibularmed.com/blog/gabarito-oficial-unifesp-2026-dia-1",
+  "excludedNumbers": [],
+  "media": [
+    {
+      "page": 3,
+      "url": "/question-media/oficiais/unifesp-2026-v1/p03.webp",
+      "sha256": "2da6c5259c9e4555d491f7ae88e4884e83ada59f0095e7da183a60da4f0788f5"
+    },
+    {
+      "page": 4,
+      "url": "/question-media/oficiais/unifesp-2026-v1/p04.webp",
+      "sha256": "3e16970f22e62e9fd768923ef6122ce2a89c7ff6bec3dad8dc61ae91dcbd7192"
+    },
+    {
+      "page": 5,
+      "url": "/question-media/oficiais/unifesp-2026-v1/p05.webp",
+      "sha256": "3c13c1fe35fd46e038fb0e31b4b4cf62ce3eb0824f48f1f12c2e0187f913b186"
+    },
+    {
+      "page": 6,
+      "url": "/question-media/oficiais/unifesp-2026-v1/p06.webp",
+      "sha256": "240830c974ba239dacfcf85dbac5defc396a86c96c0231f4f7fdc2da0da7ac14"
+    },
+    {
+      "page": 7,
+      "url": "/question-media/oficiais/unifesp-2026-v1/p07.webp",
+      "sha256": "845febb1aa96dfb6db6729d53a3951b3851dfbe93e882056b47f144ab7facefd"
+    },
+    {
+      "page": 8,
+      "url": "/question-media/oficiais/unifesp-2026-v1/p08.webp",
+      "sha256": "54c92afb83082b2b30ac068a42e36a4d39b07a9c2ec1efd9d78367a6964f5e07"
+    },
+    {
+      "page": 9,
+      "url": "/question-media/oficiais/unifesp-2026-v1/p09.webp",
+      "sha256": "5791c43ac3bf31d9621c261734dc04267f5a4c5500e84344b4a2d807c62e5072"
+    }
+  ],
+  "idPrefix": "unifesp_2026_v1",
+  "sourceFile": "UNIFESP_2026_dia_1_objetiva_V1.pdf",
+  "totalQuestions": 25,
+  "firstNumber": 1,
+  "optionIds": "abcde",
+  "selectedNumbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25
+  ],
+  "answerKeyFormat": "vunesp-transcrito",
+  "keyMarker": "UFSP2502",
+  "examSha256": "a8f1d5ea8451e4fdde9c2ddf788e9dc0e56a949aa2d6ab2fded5eb2653a787fa",
+  "answerKeySha256": "ac0d0bb00f1429b78acdeb5142dcfb48e5bbb9db44546ce4fa654844b126f852",
+  "answerKeyTextSha256": "ac0d0bb00f1429b78acdeb5142dcfb48e5bbb9db44546ce4fa654844b126f852",
+  "answerKeyTextFile": "gabaritos/UNIFESP/unifesp-2026-v1.txt",
+  "itemsFile": "scripts/data/unifesp-2026-v1-expansao.json",
+  "answerKeyNote": "gabarito transcrito de duas fontes independentes que concordam; o PDF oficial da Vunesp não estava acessível"
+}

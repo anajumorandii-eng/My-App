@@ -30,6 +30,8 @@ export interface OfficialExamSource {
   excludedNumbers?: number[];
   examUrl: string;
   answerKeyUrl: string;
+  /** Presente quando a chave não é o PDF oficial; aparece no comentário da questão. */
+  answerKeyNote?: string;
   media: { page: number; url: string; sha256: string }[];
 }
 
@@ -193,7 +195,9 @@ export function buildReviewedOfficialQuestions(
         answerKeyUrl: source.answerKeyUrl, phase: source.phase, version: source.version, questionNumber: item.number,
       },
       explanation: [
-        `Gabarito oficial: ${answer.toUpperCase()} · ${source.board} ${source.year} · ${source.version} · questão ${item.number}.`,
+        source.answerKeyNote
+          ? `Gabarito: ${answer.toUpperCase()} · ${source.board} ${source.year} · ${source.version} · questão ${item.number} (${source.answerKeyNote}).`
+          : `Gabarito oficial: ${answer.toUpperCase()} · ${source.board} ${source.year} · ${source.version} · questão ${item.number}.`,
         `Conceito e pré-requisitos\n${item.concept}`,
         `Resolução por etapas\n${item.steps.map((step, index) => `${index + 1}. ${labels[index]}: ${step}`).join('\n')}`,
         `Padrão de cobrança e pegadinha\n${item.trap}`,
