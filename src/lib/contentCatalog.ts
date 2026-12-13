@@ -1,6 +1,7 @@
 import { collection, getDocs } from 'firebase/firestore';
 import { db } from './firestore';
 import { Question, StudyMethod, PodcastEpisode } from '../types';
+import { rewriteMediaInData } from './mediaBase';
 
 // Leitura pelo lado do aluno do banco de conteúdo compartilhado (questões,
 // métodos de estudo, episódios de podcast) — antes hardcoded em
@@ -20,13 +21,13 @@ import { Question, StudyMethod, PodcastEpisode } from '../types';
 export async function getLocalQuestionBank(includeAnnulled = false): Promise<Question[]> {
   const res = await fetch('/questions.json', { cache: 'no-cache' });
   if (!res.ok) throw new Error('Não foi possível carregar o banco de questões local.');
-  const questions = await res.json() as Question[];
+  const questions = rewriteMediaInData(await res.json() as Question[]);
   return includeAnnulled ? questions : questions.filter(q => q.status !== 'annulled');
 }
 
 export async function getQuestions(): Promise<Question[]> {
   const snap = await getDocs(collection(db, 'questions'));
-  return snap.docs.map((d) => d.data() as Question);
+  return snap.docs.map((d) => rewriteMediaInData(d.data() as Question));
 }
 
 export async function getStudyMethods(): Promise<StudyMethod[]> {

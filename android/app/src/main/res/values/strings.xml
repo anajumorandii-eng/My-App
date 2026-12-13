@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Crivo</string>
+    <string name="title_activity_main">Crivo</string>
+    <string name="package_name">app.crivo.estudos</string>
+    <string name="custom_url_scheme">app.crivo.estudos</string>
+</resources>

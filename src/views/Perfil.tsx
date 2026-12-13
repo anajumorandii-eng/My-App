@@ -23,6 +23,7 @@ import { Panel } from '../components/ui/Panel';
 import { AccountDeletion } from '../components/AccountDeletion';
 import { COURSES, courseFromText, type CourseId } from '../lib/courses';
 import { setAiCourse } from '../lib/aiClient';
+import { isNativeApp } from '../lib/platform';
 
 const KNOWN_EXAMS = ['ENEM', 'FUVEST', 'UNICAMP', 'UNESP', 'FAMERP', 'UNIFESP', 'UFMS'];
 const KNOWN_UNIVERSITIES = ['USP', 'UNICAMP', 'UNESP', 'FAMERP', 'UNIFESP', 'UFMS'];
@@ -446,6 +447,8 @@ export default function Perfil() {
             ? 'Conecte sua conta Google para ativar notificações.'
             : needsIosHomeScreenInstall()
             ? 'No iOS, adicione o Crivo à Tela de Início (Compartilhar → "Adicionar à Tela de Início") para receber notificações push.'
+            : !isPushSupported() && isNativeApp()
+            ? 'Os lembretes ainda não chegam pelo app; por enquanto, ative-os no site.'
             : !isPushSupported()
             ? 'Seu navegador atual não suporta notificações push.'
             : 'Receba avisos quando houver revisões adaptativas críticas antes do vencimento do intervalo SM-2.'}

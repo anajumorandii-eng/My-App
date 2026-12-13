@@ -4,9 +4,10 @@
 // caderno e descrita no enunciado.
 
 import type { DiscursiveQuestion } from '../types';
+import { mediaUrl } from '../lib/mediaBase';
 
 const SRC = 'https://www.curso-objetivo.br/vestibular/resolucao-comentada/famerp/2025/2dia/famerp2025_2dia_prova.pdf';
-const fig = (n: number, alt: string) => [{ url: `/question-media/discursivas/famerp-2025/q${String(n).padStart(2, '0')}.webp`, alt }];
+const fig = (n: number, alt: string) => [{ url: mediaUrl(`/question-media/discursivas/famerp-2025/q${String(n).padStart(2, '0')}.webp`), alt }];
 const base = { board: 'Famerp', year: 2025, sourceUrl: SRC } as const;
 
 export const famerp2025Discursive: DiscursiveQuestion[] = [
