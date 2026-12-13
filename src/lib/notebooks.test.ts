@@ -70,3 +70,11 @@ test('leitura tolerante descarta item inválido sem derrubar o caderno', () => {
   assert.equal(parseNotebooks({}).length, 0);
   assert.equal(parseNotebook({ id: 'nb', title: 'Vazio', pages: [] })?.pages.length, 1, 'sem página, ganha uma em branco');
 });
+
+test('caderno antigo, sem cor da folha nem opção de capa, abre com creme e capa', () => {
+  const nb = parseNotebook({ id: 'nb1', title: 'Antigo', pages: [{ id: 'p1', paper: 'pautado' }] });
+  assert.equal(nb?.tone, 'creme');
+  assert.equal(nb?.hasCover, true);
+  assert.equal(nb?.pages[0].tone, 'creme');
+  assert.equal(parseNotebook({ id: 'n', title: 't', tone: 'neon', paper: 'papiro' })?.paper, 'pautado');
+});

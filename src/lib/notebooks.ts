@@ -10,16 +10,35 @@
 export const PAGE_WIDTH = 820;
 export const PAGE_HEIGHT = 1160;
 
-export type PaperKind = 'pautado' | 'quadriculado' | 'pontilhado' | 'liso' | 'cornell';
+export type PaperKind =
+  | 'pautado' | 'pautado-largo' | 'quadriculado' | 'pontilhado' | 'liso'
+  | 'cornell' | 'juridico' | 'duas-colunas' | 'tres-colunas' | 'tarefas' | 'semana';
 export type InkTool = 'pen' | 'highlighter';
 
-export const PAPERS: { id: PaperKind; label: string }[] = [
-  { id: 'pautado', label: 'Pautado' },
-  { id: 'quadriculado', label: 'Quadriculado' },
-  { id: 'pontilhado', label: 'Pontilhado' },
-  { id: 'liso', label: 'Liso' },
-  { id: 'cornell', label: 'Cornell' },
+export type PaperGroup = 'Essenciais' | 'Folhas de estudo' | 'Planejamento';
+
+export const PAPERS: { id: PaperKind; label: string; group: PaperGroup }[] = [
+  { id: 'liso', label: 'Liso', group: 'Essenciais' },
+  { id: 'pontilhado', label: 'Pontilhado', group: 'Essenciais' },
+  { id: 'quadriculado', label: 'Quadriculado', group: 'Essenciais' },
+  { id: 'pautado', label: 'Pautado estreito', group: 'Essenciais' },
+  { id: 'pautado-largo', label: 'Pautado largo', group: 'Essenciais' },
+  { id: 'cornell', label: 'Cornell', group: 'Folhas de estudo' },
+  { id: 'juridico', label: 'Jurídico', group: 'Folhas de estudo' },
+  { id: 'duas-colunas', label: 'Duas colunas', group: 'Folhas de estudo' },
+  { id: 'tres-colunas', label: 'Três colunas', group: 'Folhas de estudo' },
+  { id: 'tarefas', label: 'Tarefas', group: 'Planejamento' },
+  { id: 'semana', label: 'Semana', group: 'Planejamento' },
 ];
+
+/** Cor da folha. A tinta preta some na folha escura; o editor troca a cor inicial. */
+export type PaperTone = 'creme' | 'branco' | 'escuro';
+export const TONES: { id: PaperTone; label: string; fill: string; line: string; dot: string; margin: string }[] = [
+  { id: 'creme', label: 'Creme', fill: '#fbf8f1', line: '#b9c6d6', dot: '#a7b4c4', margin: '#e3a3a3' },
+  { id: 'branco', label: 'Branco', fill: '#ffffff', line: '#c4cfdc', dot: '#aab6c5', margin: '#e8a9a9' },
+  { id: 'escuro', label: 'Escuro', fill: '#262729', line: '#4a4e55', dot: '#5c6169', margin: '#8c4a52' },
+];
+const TONE_IDS = new Set(TONES.map((t) => t.id));
 
 export const COVERS = ['#7a2e3b', '#2f5d50', '#2c4a7a', '#8a5a1c', '#5b3f7a', '#3d3d3d'] as const;
 
@@ -44,6 +63,7 @@ export interface TextBox {
 export interface NotebookPage {
   id: string;
   paper: PaperKind;
+  tone: PaperTone;
   strokes: Stroke[];
   texts: TextBox[];
   updatedAt: string;
@@ -54,7 +74,10 @@ export interface Notebook {
   title: string;
   subject: string;
   cover: string;
+  /** Sem capa, a biblioteca mostra a primeira folha. */
+  hasCover: boolean;
   paper: PaperKind;
+  tone: PaperTone;
   createdAt: string;
   updatedAt: string;
   pages: NotebookPage[];
@@ -64,16 +87,20 @@ export function newId(prefix: string, random: () => number = Math.random): strin
   return `${prefix}_${Date.now().toString(36)}${Math.floor(random() * 1e8).toString(36)}`;
 }
 
-export function createPage(paper: PaperKind, now = new Date().toISOString(), id = newId('pg')): NotebookPage {
-  return { id, paper, strokes: [], texts: [], updatedAt: now };
+export function createPage(paper: PaperKind, now = new Date().toISOString(), id = newId('pg'), tone: PaperTone = 'creme'): NotebookPage {
+  return { id, paper, tone, strokes: [], texts: [], updatedAt: now };
 }
 
-export function createNotebook(input: { title: string; subject?: string; cover?: string; paper?: PaperKind }, now = new Date().toISOString()): Notebook {
+export function createNotebook(
+  input: { title: string; subject?: string; cover?: string; hasCover?: boolean; paper?: PaperKind; tone?: PaperTone },
+  now = new Date().toISOString(),
+): Notebook {
   const paper = input.paper ?? 'pautado';
+  const tone = input.tone ?? 'creme';
   const title = input.title.trim() || 'Caderno sem título';
   return {
-    id: newId('nb'), title, subject: input.subject?.trim() ?? '', cover: input.cover ?? COVERS[0], paper,
-    createdAt: now, updatedAt: now, pages: [createPage(paper, now)],
+    id: newId('nb'), title, subject: input.subject?.trim() ?? '', cover: input.cover ?? COVERS[0], hasCover: input.hasCover ?? true,
+    paper, tone, createdAt: now, updatedAt: now, pages: [createPage(paper, now, undefined, tone)],
   };
 }
 
@@ -241,6 +268,7 @@ export function parsePage(raw: unknown): NotebookPage | null {
   return {
     id: r.id,
     paper: PAPER_IDS.has(r.paper as PaperKind) ? (r.paper as PaperKind) : 'pautado',
+    tone: TONE_IDS.has(r.tone as PaperTone) ? (r.tone as PaperTone) : 'creme',
     strokes: Array.isArray(r.strokes) ? r.strokes.map(parseStroke).filter((s): s is Stroke => s !== null) : [],
     texts: Array.isArray(r.texts) ? r.texts.map(parseTextBox).filter((t): t is TextBox => t !== null) : [],
     updatedAt: isStr(r.updatedAt) ? r.updatedAt : new Date(0).toISOString(),
@@ -253,13 +281,14 @@ export function parseNotebook(raw: unknown): Notebook | null {
   if (!isStr(r.id) || !isStr(r.title)) return null;
   const pages = Array.isArray(r.pages) ? r.pages.map(parsePage).filter((p): p is NotebookPage => p !== null) : [];
   const paper = PAPER_IDS.has(r.paper as PaperKind) ? (r.paper as PaperKind) : 'pautado';
+  const tone = TONE_IDS.has(r.tone as PaperTone) ? (r.tone as PaperTone) : 'creme';
   return {
     id: r.id, title: r.title, subject: isStr(r.subject) ? r.subject : '',
-    cover: isStr(r.cover) && COLOR.test(r.cover) ? r.cover : COVERS[0], paper,
+    cover: isStr(r.cover) && COLOR.test(r.cover) ? r.cover : COVERS[0], hasCover: r.hasCover !== false, paper, tone,
     createdAt: isStr(r.createdAt) ? r.createdAt : new Date(0).toISOString(),
     updatedAt: isStr(r.updatedAt) ? r.updatedAt : new Date(0).toISOString(),
     // Caderno sem página não abre no editor; recebe uma em branco.
-    pages: pages.length ? pages : [createPage(paper)],
+    pages: pages.length ? pages : [createPage(paper, undefined, undefined, tone)],
   };
 }
 

@@ -1,25 +1,25 @@
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import {
   ArrowLeft, BookPlus, Download, Eraser, Hand, Highlighter, Lasso, Minus, NotebookTabs, PenLine, Plus, Redo2, Search,
-  Trash2, Type, Undo2, ZoomIn, ZoomOut,
+  Trash2, Type, Undo2, ZoomIn, ZoomOut, Check, X,
 } from 'lucide-react';
 import { mockTopics } from '../data/mockData';
 import { useNotebooks } from '../hooks/useNotebooks';
 import {
-  COVERS, PAGE_HEIGHT, PAGE_WIDTH, PAPERS, createNotebook, createPage, eraseAt, lassoSelect, newId, notebookStats,
+  COVERS, PAGE_HEIGHT, PAGE_WIDTH, PAPERS, TONES, createNotebook, createPage, eraseAt, lassoSelect, newId, notebookStats,
   recolorStrokes, simplifyPoints, strokeBounds, strokeOutline, translateStrokes,
-  type Notebook, type NotebookPage, type PaperKind, type Stroke, type TextBox,
+  type Notebook, type NotebookPage, type PaperKind, type PaperGroup, type PaperTone, type Stroke, type TextBox,
   TEXT_LIMIT,
 } from '../lib/notebooks';
 import './Cadernos.css';
 
 type Tool = 'pen' | 'highlighter' | 'eraser' | 'lasso' | 'text' | 'hand';
 
-const INKS = ['#1f1f1f', '#2c4a7a', '#7a2e3b', '#2f5d50', '#8a5a1c', '#5b3f7a'];
+const INKS = ['#1f1f1f', '#f2f2f2', '#2c4a7a', '#7a2e3b', '#2f5d50', '#8a5a1c', '#5b3f7a'];
 const HIGHLIGHTS = ['#ffe066', '#9be7a1', '#9ad0ff', '#ffb3c7'];
 const WIDTHS: Record<'pen' | 'highlighter', number[]> = { pen: [1.6, 2.6, 4.2], highlighter: [12, 18, 26] };
 const INK_NAMES: Record<string, string> = {
-  '#1f1f1f': 'Preto', '#2c4a7a': 'Azul', '#7a2e3b': 'Vinho', '#2f5d50': 'Verde', '#8a5a1c': 'Ocre', '#5b3f7a': 'Roxo',
+  '#1f1f1f': 'Preto', '#f2f2f2': 'Branco', '#2c4a7a': 'Azul', '#7a2e3b': 'Vinho', '#2f5d50': 'Verde', '#8a5a1c': 'Ocre', '#5b3f7a': 'Roxo',
   '#ffe066': 'Amarelo', '#9be7a1': 'Verde-claro', '#9ad0ff': 'Azul-claro', '#ffb3c7': 'Rosa',
 };
 const SUBJECTS = [...new Set(mockTopics.map((t) => t.subject))].sort((a, b) => a.localeCompare(b, 'pt-BR'));
@@ -47,6 +47,10 @@ function Library({ store, onOpen }: { store: ReturnType<typeof useNotebooks>; on
   const [subject, setSubject] = useState('');
   const [cover, setCover] = useState<string>(COVERS[0]);
   const [paper, setPaper] = useState<PaperKind>('pautado');
+  const [tone, setTone] = useState<PaperTone>('creme');
+  const [hasCover, setHasCover] = useState(true);
+  const [pane, setPane] = useState<'capa' | 'papel'>('papel');
+  const [menu, setMenu] = useState(false);
   const [queryText, setQueryText] = useState('');
   const [filter, setFilter] = useState('');
   const [renaming, setRenaming] = useState<string | null>(null);
@@ -59,52 +63,131 @@ function Library({ store, onOpen }: { store: ReturnType<typeof useNotebooks>; on
 
   const submit = (e: React.FormEvent) => {
     e.preventDefault();
-    const nb = createNotebook({ title, subject, cover, paper });
+    const nb = createNotebook({ title, subject, cover, hasCover, paper, tone });
     store.save(nb);
     setCreating(false); setTitle('');
     onOpen(nb.id);
   };
+  // Nota rápida: abre direto numa folha pautada, sem passar pelo formulário.
+  const quickNote = () => {
+    setMenu(false);
+    const nb = createNotebook({ title: `Nota rápida ${new Date().toLocaleDateString('pt-BR')}`, hasCover: false });
+    store.save(nb);
+    onOpen(nb.id);
+  };
+  const groups = useMemo(() => {
+    const out = new Map<PaperGroup, typeof PAPERS>();
+    for (const p of PAPERS) out.set(p.group, [...(out.get(p.group) ?? []), p]);
+    return [...out];
+  }, []);
 
   return (
     <>
       <header className="cadernos-head">
         <div>
           <h1 id="cadernos-title" className="text-2xl font-semibold">Cadernos</h1>
-          <p className="cadernos-lede">Escreva à mão com caneta, marca-texto e laço, em papel pautado, quadriculado, pontilhado ou Cornell.</p>
+          <p className="cadernos-lede">Escreva à mão com caneta, marca-texto e laço, em papel pautado, quadriculado, pontilhado, Cornell, jurídico ou de planejamento.</p>
         </div>
-        <button type="button" className="cadernos-primary" onClick={() => setCreating((v) => !v)} aria-expanded={creating}>
-          <BookPlus size={18} aria-hidden="true" /> Novo caderno
-        </button>
+        <div className="cadernos-new-wrap">
+          <button type="button" className="cadernos-primary" onClick={() => setMenu((v) => !v)} aria-expanded={menu} aria-haspopup="menu">
+            <Plus size={18} aria-hidden="true" /> Novo
+          </button>
+          {menu && (
+            <div className="ni-panel cadernos-menu" role="menu">
+              <button type="button" role="menuitem" onClick={() => { setMenu(false); setCreating(true); }}>
+                <BookPlus size={18} aria-hidden="true" /> Novo caderno
+              </button>
+              <button type="button" role="menuitem" onClick={quickNote}>
+                <PenLine size={18} aria-hidden="true" /> Nota rápida
+              </button>
+            </div>
+          )}
+        </div>
       </header>
 
       {creating && (
-        <form className="ni-panel cadernos-new" onSubmit={submit} aria-label="Novo caderno">
-          <label>Título<input value={title} onChange={(e) => setTitle(e.target.value)} placeholder="Ex.: Genética — aulas" autoFocus /></label>
-          <label>Matéria
-            <select value={subject} onChange={(e) => setSubject(e.target.value)}>
-              <option value="">Sem matéria</option>
-              {SUBJECTS.map((s) => <option key={s} value={s}>{s}</option>)}
-            </select>
-          </label>
-          <label>Papel
-            <select value={paper} onChange={(e) => setPaper(e.target.value as PaperKind)}>
-              {PAPERS.map((p) => <option key={p.id} value={p.id}>{p.label}</option>)}
-            </select>
-          </label>
-          <fieldset className="cadernos-covers">
-            <legend>Capa</legend>
-            {COVERS.map((c) => (
-              <label key={c} className="cadernos-swatch" style={{ background: c }}>
-                <input type="radio" name="capa" value={c} checked={cover === c} onChange={() => setCover(c)} />
-                <span className="sr-only">Capa {c}</span>
-              </label>
-            ))}
-          </fieldset>
-          <div className="cadernos-new-actions">
-            <button type="submit" className="cadernos-primary">Criar e abrir</button>
-            <button type="button" className="cadernos-ghost" onClick={() => setCreating(false)}>Cancelar</button>
-          </div>
-        </form>
+        <div className="cadernos-backdrop" onClick={(e) => { if (e.target === e.currentTarget) setCreating(false); }}>
+          <form className="ni-panel cadernos-dialog" role="dialog" aria-modal="true" aria-labelledby="cadernos-dialog-title" onSubmit={submit}
+            onKeyDown={(e) => { if (e.key === 'Escape') setCreating(false); }}>
+            <div className="cadernos-dialog-bar">
+              <button type="button" className="cadernos-round" onClick={() => setCreating(false)} aria-label="Fechar"><X size={18} aria-hidden="true" /></button>
+              <h2 id="cadernos-dialog-title">Novo caderno</h2>
+              <button type="submit" className="cadernos-round is-primary" aria-label="Criar e abrir"><Check size={18} aria-hidden="true" /></button>
+            </div>
+
+            <div className="cadernos-dialog-top">
+              <div className="cadernos-previews" role="tablist" aria-label="O que escolher">
+                <button type="button" role="tab" aria-selected={pane === 'capa'} className="cadernos-preview" onClick={() => setPane('capa')}>
+                  <span className="cadernos-preview-kicker">Capa</span>
+                  {hasCover
+                    ? <span className="cadernos-preview-cover" style={{ ['--cover' as string]: cover }}><span>{title.trim() || 'Caderno sem título'}</span></span>
+                    : <span className="cadernos-preview-none">Sem capa</span>}
+                </button>
+                <button type="button" role="tab" aria-selected={pane === 'papel'} className="cadernos-preview" onClick={() => setPane('papel')}>
+                  <span className="cadernos-preview-kicker">Papel</span>
+                  <PaperPreview kind={paper} tone={tone} />
+                  <span className="cadernos-preview-name">{PAPERS.find((p) => p.id === paper)?.label}</span>
+                </button>
+              </div>
+
+              <div className="cadernos-fields">
+                <label>Título<input value={title} onChange={(e) => setTitle(e.target.value)} placeholder="Caderno sem título" autoFocus /></label>
+                <label>Matéria
+                  <select value={subject} onChange={(e) => setSubject(e.target.value)}>
+                    <option value="">Sem matéria</option>
+                    {SUBJECTS.map((s) => <option key={s} value={s}>{s}</option>)}
+                  </select>
+                </label>
+                <label className="cadernos-switch">
+                  <span>Capa</span>
+                  <input type="checkbox" role="switch" checked={hasCover} onChange={(e) => setHasCover(e.target.checked)} />
+                  {/* Trilho desenhado num span: o tema força fundo em todo input da área do app. */}
+                  <span className="cadernos-switch-track" aria-hidden="true" />
+                </label>
+                <fieldset className="cadernos-tones">
+                  <legend>Cor da folha</legend>
+                  {TONES.map((t) => (
+                    <label key={t.id} className="cadernos-tone">
+                      <input type="radio" name="tom" value={t.id} checked={tone === t.id} onChange={() => setTone(t.id)} />
+                      <span className="cadernos-tone-chip" style={{ background: t.fill }} />
+                      {t.label}
+                    </label>
+                  ))}
+                </fieldset>
+              </div>
+            </div>
+
+            <div className="cadernos-dialog-body">
+              {pane === 'capa' ? (
+                <fieldset className="cadernos-section">
+                  <legend>Capas</legend>
+                  <div className="cadernos-cover-grid">
+                    {COVERS.map((c) => (
+                      <label key={c} className="cadernos-cover-option">
+                        <input type="radio" name="capa" value={c} checked={hasCover && cover === c} onChange={() => { setCover(c); setHasCover(true); }} />
+                        <span className="cadernos-preview-cover" style={{ ['--cover' as string]: c }} />
+                        <span className="sr-only">Capa {INK_NAMES[c] ?? c}</span>
+                      </label>
+                    ))}
+                  </div>
+                </fieldset>
+              ) : groups.map(([group, items]) => (
+                <fieldset key={group} className="cadernos-section">
+                  <legend>{group}</legend>
+                  <div className="cadernos-paper-grid">
+                    {items.map((p) => (
+                      <label key={p.id} className="cadernos-paper-option">
+                        <input type="radio" name="papel" value={p.id} checked={paper === p.id} onChange={() => setPaper(p.id)} />
+                        <PaperPreview kind={p.id} tone={tone} />
+                        <span>{p.label}</span>
+                      </label>
+                    ))}
+                  </div>
+                </fieldset>
+              ))}
+            </div>
+          </form>
+        </div>
       )}
 
       {store.notebooks.length > 0 && (
@@ -136,8 +219,8 @@ function Library({ store, onOpen }: { store: ReturnType<typeof useNotebooks>; on
               const stats = notebookStats(nb);
               return (
                 <li key={nb.id} className="cadernos-card">
-                  <button type="button" className="cadernos-cover" style={{ ['--cover' as string]: nb.cover }} onClick={() => onOpen(nb.id)} aria-label={`Abrir ${nb.title}`}>
-                    <span className="cadernos-cover-label">{nb.title}</span>
+                  <button type="button" className={`cadernos-cover${nb.hasCover ? '' : ' is-bare'}`} style={{ ['--cover' as string]: nb.cover }} onClick={() => onOpen(nb.id)} aria-label={`Abrir ${nb.title}`}>
+                    {nb.hasCover && <span className="cadernos-cover-label">{nb.title}</span>}
                     <PageThumb page={nb.pages[0]} />
                   </button>
                   {renaming === nb.id ? (
@@ -165,20 +248,50 @@ function Library({ store, onOpen }: { store: ReturnType<typeof useNotebooks>; on
 
 // ---------------- Papel e página ----------------
 
-function Paper({ kind }: { kind: PaperKind }) {
+function Paper({ kind, tone = 'creme' }: { kind: PaperKind; tone?: PaperTone }) {
+  const t = TONES.find((x) => x.id === tone) ?? TONES[0];
   const lines: React.ReactNode[] = [];
-  const ink = '#b9c6d6';
-  if (kind === 'pautado' || kind === 'cornell') {
-    for (let y = 120; y < PAGE_HEIGHT - 40; y += 32) lines.push(<line key={`h${y}`} x1={0} x2={PAGE_WIDTH} y1={y} y2={y} stroke={ink} strokeWidth={1} />);
-    lines.push(<line key="margin" x1={kind === 'cornell' ? 240 : 96} x2={kind === 'cornell' ? 240 : 96} y1={0} y2={kind === 'cornell' ? PAGE_HEIGHT - 220 : PAGE_HEIGHT} stroke="#e3a3a3" strokeWidth={1.4} />);
-    if (kind === 'cornell') lines.push(<line key="sum" x1={0} x2={PAGE_WIDTH} y1={PAGE_HEIGHT - 220} y2={PAGE_HEIGHT - 220} stroke="#e3a3a3" strokeWidth={1.4} />);
-  } else if (kind === 'quadriculado') {
-    for (let x = 20; x < PAGE_WIDTH; x += 24) lines.push(<line key={`v${x}`} x1={x} x2={x} y1={0} y2={PAGE_HEIGHT} stroke={ink} strokeWidth={0.6} />);
-    for (let y = 20; y < PAGE_HEIGHT; y += 24) lines.push(<line key={`h${y}`} x1={0} x2={PAGE_WIDTH} y1={y} y2={y} stroke={ink} strokeWidth={0.6} />);
-  } else if (kind === 'pontilhado') {
-    for (let x = 20; x < PAGE_WIDTH; x += 24) for (let y = 20; y < PAGE_HEIGHT; y += 24) lines.push(<circle key={`${x}-${y}`} cx={x} cy={y} r={1.1} fill="#a7b4c4" />);
+  const hline = (y: number, key: string, x1 = 0, x2 = PAGE_WIDTH, color = t.line, w = 1) =>
+    lines.push(<line key={key} x1={x1} x2={x2} y1={y} y2={y} stroke={color} strokeWidth={w} />);
+  const vline = (x: number, key: string, y1 = 0, y2 = PAGE_HEIGHT, color = t.margin, w = 1.4) =>
+    lines.push(<line key={key} x1={x} x2={x} y1={y1} y2={y2} stroke={color} strokeWidth={w} />);
+  const ruled = (gap: number, top = 120) => { for (let y = top; y < PAGE_HEIGHT - 40; y += gap) hline(y, `h${y}`); };
+  switch (kind) {
+    case 'pautado': ruled(32); vline(96, 'm'); break;
+    case 'pautado-largo': ruled(44); vline(96, 'm'); break;
+    case 'cornell': ruled(32); vline(240, 'm', 0, PAGE_HEIGHT - 220); hline(PAGE_HEIGHT - 220, 'sum', 0, PAGE_WIDTH, t.margin, 1.4); break;
+    // Jurídico: margem dupla e pauta larga, como o bloco de advogado.
+    case 'juridico': ruled(36, 132); vline(110, 'm1'); vline(116, 'm2'); hline(96, 'top', 0, PAGE_WIDTH, t.margin, 1.4); break;
+    case 'duas-colunas': ruled(32); vline(PAGE_WIDTH / 2, 'c'); break;
+    case 'tres-colunas': ruled(32); vline(PAGE_WIDTH / 3, 'c1'); vline((2 * PAGE_WIDTH) / 3, 'c2'); break;
+    case 'tarefas':
+      for (let y = 140; y < PAGE_HEIGHT - 60; y += 48) {
+        lines.push(<rect key={`b${y}`} x={60} y={y - 24} width={20} height={20} rx={4} fill="none" stroke={t.dot} strokeWidth={1.4} />);
+        hline(y, `h${y}`, 96, PAGE_WIDTH - 50);
+      }
+      break;
+    case 'semana': {
+      const h = (PAGE_HEIGHT - 120) / 4;
+      for (let i = 0; i <= 4; i++) hline(80 + i * h, `s${i}`, 40, PAGE_WIDTH - 40, t.dot, 1.2);
+      vline(PAGE_WIDTH / 2, 'mid', 80, PAGE_HEIGHT - 40, t.dot, 1.2);
+      ['Segunda', 'Terça', 'Quarta', 'Quinta', 'Sexta', 'Sábado', 'Domingo', 'Notas'].forEach((d, i) => lines.push(
+        <text key={d} x={(i % 2 ? PAGE_WIDTH / 2 : 40) + 12} y={80 + Math.floor(i / 2) * h + 26} fontSize={16} fill={t.dot}>{d}</text>));
+      break;
+    }
+    case 'quadriculado':
+      for (let x = 20; x < PAGE_WIDTH; x += 24) vline(x, `v${x}`, 0, PAGE_HEIGHT, t.line, 0.6);
+      for (let y = 20; y < PAGE_HEIGHT; y += 24) hline(y, `h${y}`, 0, PAGE_WIDTH, t.line, 0.6);
+      break;
+    case 'pontilhado':
+      for (let x = 20; x < PAGE_WIDTH; x += 24) for (let y = 20; y < PAGE_HEIGHT; y += 24) lines.push(<circle key={`${x}-${y}`} cx={x} cy={y} r={1.1} fill={t.dot} />);
+      break;
+    default: break;
   }
-  return <g aria-hidden="true"><rect width={PAGE_WIDTH} height={PAGE_HEIGHT} fill="#fbf8f1" />{lines}</g>;
+  return <g aria-hidden="true"><rect width={PAGE_WIDTH} height={PAGE_HEIGHT} fill={t.fill} />{lines}</g>;
+}
+
+function PaperPreview({ kind, tone }: { kind: PaperKind; tone: PaperTone }) {
+  return <svg className="cadernos-paper-preview" viewBox={`0 0 ${PAGE_WIDTH} ${PAGE_HEIGHT}`} aria-hidden="true"><Paper kind={kind} tone={tone} /></svg>;
 }
 
 function Ink({ strokes, selected }: { strokes: Stroke[]; selected?: ReadonlySet<string> }) {
@@ -210,7 +323,7 @@ function Texts({ texts }: { texts: TextBox[] }) {
 function PageThumb({ page }: { page: NotebookPage }) {
   return (
     <svg className="cadernos-thumb" viewBox={`0 0 ${PAGE_WIDTH} ${PAGE_HEIGHT}`} aria-hidden="true">
-      <Paper kind={page.paper} /><Ink strokes={page.strokes} /><Texts texts={page.texts} />
+      <Paper kind={page.paper} tone={page.tone} /><Ink strokes={page.strokes} /><Texts texts={page.texts} />
     </svg>
   );
 }
@@ -223,7 +336,8 @@ function NotebookEditor({ notebook, onSave, onClose }: { notebook: Notebook; onS
   const [pageIndex, setPageIndex] = useState(0);
   const page = notebook.pages[Math.min(pageIndex, notebook.pages.length - 1)];
   const [tool, setTool] = useState<Tool>('pen');
-  const [inkColor, setInkColor] = useState(INKS[0]);
+  // Na folha escura, a caneta começa branca: preto sobre escuro não aparece.
+  const [inkColor, setInkColor] = useState(notebook.pages[0]?.tone === 'escuro' ? '#f2f2f2' : INKS[0]);
   const [hlColor, setHlColor] = useState(HIGHLIGHTS[0]);
   const [penWidth, setPenWidth] = useState(WIDTHS.pen[1]);
   const [hlWidth, setHlWidth] = useState(WIDTHS.highlighter[1]);
@@ -393,7 +507,7 @@ function NotebookEditor({ notebook, onSave, onClose }: { notebook: Notebook; onS
     setPageIndex(Math.max(0, Math.min(nextIndex, pages.length - 1)));
   };
   const addPage = () => {
-    const p = createPage(page.paper);
+    const p = createPage(page.paper, undefined, undefined, page.tone);
     const pages = [...notebook.pages]; pages.splice(pageIndex + 1, 0, p);
     updatePages(pages, [p.id], pageIndex + 1);
   };
@@ -409,6 +523,7 @@ function NotebookEditor({ notebook, onSave, onClose }: { notebook: Notebook; onS
     [pages[pageIndex], pages[target]] = [pages[target], pages[pageIndex]];
     updatePages(pages, [], target);
   };
+  const changeTone = (tone: PaperTone) => updatePages(notebook.pages.map((p) => (p.id === page.id ? { ...p, tone } : p)), [page.id], pageIndex);
   const changePaper = (kind: PaperKind) => updatePages(notebook.pages.map((p) => (p.id === page.id ? { ...p, paper: kind } : p)), [page.id], pageIndex);
 
   const exportPng = async () => {
@@ -547,6 +662,11 @@ function NotebookEditor({ notebook, onSave, onClose }: { notebook: Notebook; onS
               {PAPERS.map((p) => <option key={p.id} value={p.id}>{p.label}</option>)}
             </select>
           </label>
+          <label className="cadernos-paper">Cor da folha
+            <select value={page.tone} onChange={(e) => changeTone(e.target.value as PaperTone)}>
+              {TONES.map((t) => <option key={t.id} value={t.id}>{t.label}</option>)}
+            </select>
+          </label>
           <button type="button" className="cadernos-ghost" onClick={() => void exportPng()}><Download size={16} aria-hidden="true" /> Exportar PNG</button>
         </nav>
 
@@ -560,7 +680,7 @@ function NotebookEditor({ notebook, onSave, onClose }: { notebook: Notebook; onS
             aria-label={`Página ${pageIndex + 1} de ${notebook.title}: ${shown.strokes.length} traços e ${shown.texts.filter((t) => t.text.trim()).length} caixas de texto`}
             onPointerDown={onDown} onPointerMove={onMove} onPointerUp={onUp} onPointerCancel={onUp}
           >
-            <Paper kind={page.paper} />
+            <Paper kind={page.paper} tone={page.tone} />
             <Ink strokes={shown.strokes} selected={selection} />
             <Texts texts={shown.texts} />
             {liveStroke && <Ink strokes={[liveStroke]} />}

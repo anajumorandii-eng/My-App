@@ -35,7 +35,7 @@ function writeLocal(uid: string | null, notebooks: Notebook[]): boolean {
 }
 
 const meta = (nb: Notebook) => ({
-  id: nb.id, title: nb.title, subject: nb.subject, cover: nb.cover, paper: nb.paper,
+  id: nb.id, title: nb.title, subject: nb.subject, cover: nb.cover, hasCover: nb.hasCover, paper: nb.paper, tone: nb.tone,
   createdAt: nb.createdAt, updatedAt: nb.updatedAt, pageIds: nb.pages.map((p) => p.id),
 });
 
