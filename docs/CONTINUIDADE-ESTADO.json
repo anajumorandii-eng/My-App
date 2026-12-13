@@ -2,10 +2,21 @@
   "schema_version": 1,
   "repository": "anajumorandii-eng/My-App",
   "branch": "main",
-  "source_commit": "9763b99dc7afd54abc81432fd3dc6af5451366b5",
-  "generated_at_utc": "2026-12-12T03:20:37Z",
+  "source_commit": "70971b714e617ae93576de2e536db41e1e189120",
+  "generated_at_utc": "2026-12-13T16:50:37Z",
   "changed_files": [
-    ".github/workflows/create-ai-studio-branch.yml"
+    "docs/publicacao-2026-12-13/AUDITORIA-PRONTIDAO.md",
+    "index.html",
+    "public/manifest.webmanifest",
+    "src/components/SummaryProgressDashboard.tsx",
+    "src/components/SummaryProgressDashboard.ui.test.tsx",
+    "src/design-system/css/crivo-editorial.css",
+    "src/hooks/useStudyMethods.ts",
+    "src/lib/dayLabels.test.ts",
+    "src/lib/dayLabels.ts",
+    "src/views/Dashboard.tsx",
+    "src/views/Evolucao.tsx",
+    "src/views/EvolucaoSummaryDashboard.ui.test.tsx"
   ],
   "next_session": {
     "mode": "delta-only",
