@@ -2,6 +2,7 @@ import { podcastWavDuration, readPodcastCues, type PodcastCue } from './podcastT
 import { splitPodcastScript, mergePodcastWav } from './podcastChunks';
 import type { PodcastSpeechOptions } from './podcastConfig';
 import { getFirebaseIdToken } from './auth';
+import { apiUrl } from './apiBase';
 
 export class PodcastAudioError extends Error {
   constructor(
@@ -34,7 +35,7 @@ export async function synthesizePodcastAudio(text: string, voiceName: string, op
     control?.signal?.throwIfAborted();
     const timeout = AbortSignal.timeout(160000);
     const signal = control?.signal ? AbortSignal.any([control.signal, timeout]) : timeout;
-    const response = await fetch('/api/podcast-audio', {
+    const response = await fetch(apiUrl('/api/podcast-audio'), {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${idToken}` },
       body: JSON.stringify({ text: chunk, voiceName, options }),
@@ -75,7 +76,7 @@ export async function fetchPodcastVoices(signal?: AbortSignal): Promise<{ provid
   const idToken = await getFirebaseIdToken();
   if (!idToken) throw new PodcastAudioError('Conecte sua conta para escolher as vozes.', 401, 'AUTH_REQUIRED');
   const timeout = AbortSignal.timeout(25000);
-  const response = await fetch('/api/podcast-audio/voices', { headers: { Authorization: `Bearer ${idToken}` }, signal: signal ? AbortSignal.any([signal, timeout]) : timeout });
+  const response = await fetch(apiUrl('/api/podcast-audio/voices'), { headers: { Authorization: `Bearer ${idToken}` }, signal: signal ? AbortSignal.any([signal, timeout]) : timeout });
   const body = await response.json().catch(() => ({}));
   if (!response.ok) throw new PodcastAudioError(body.error || 'Não foi possível consultar as vozes.', response.status, body.code);
   if (!Array.isArray(body.voices) || !body.voices.length || body.voices.some((v: any) => typeof v.value !== 'string' || typeof v.label !== 'string')) throw new PodcastAudioError('O catálogo de vozes está indisponível.');

@@ -6,6 +6,7 @@ import {
   readPrintCoverContext,
   preparedCoverIllustration,
 } from "../lib/printCoverContext";
+import { apiUrl } from '../lib/apiBase';
 
 export function CoverIllustrationButton({
   getContent,
@@ -30,7 +31,7 @@ export function CoverIllustrationButton({
     if (user)
       void (async () => {
         try {
-          const response = await fetch("/api/cover-illustrations", {
+          const response = await fetch(apiUrl("/api/cover-illustrations"), {
             headers: await authHeaders(),
             signal: controller.signal,
           });
@@ -69,7 +70,7 @@ export function CoverIllustrationButton({
     setBusy(true);
     setError("");
     try {
-      const response = await fetch("/api/cover-illustrations", {
+      const response = await fetch(apiUrl("/api/cover-illustrations"), {
         method: "POST",
         headers: {
           ...(await authHeaders()),

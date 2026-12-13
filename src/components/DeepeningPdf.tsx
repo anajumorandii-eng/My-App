@@ -10,6 +10,7 @@ import { requestStudyPdf } from '../lib/printPdfFile';
 import { bookletPrintLayout } from '../lib/bookletPrintLayout';
 import { printStyles } from '../lib/printStyles';
 import { loadSavedStudyPdf, studyPdfDocumentId } from '../lib/savedStudyPdf';
+import { apiUrl } from '../lib/apiBase';
 
 // Reuse the completed file when opening its library entry in this session.
 const completedFiles = new Map<string, Blob>();
@@ -86,10 +87,10 @@ export function DeepeningPdf({ getContent, title, guideKey, revision, generateCo
             try {
               const signal = AbortSignal.any([controller.signal, AbortSignal.timeout(160_000)]);
               const headers = await authHeaders();
-              const capability = await fetch('/api/cover-illustrations', { headers, signal });
+              const capability = await fetch(apiUrl('/api/cover-illustrations'), { headers, signal });
               if (capability.ok && (await capability.json()).enabled === true) {
                 const context = readPrintCoverContext(content);
-                const response = await fetch('/api/cover-illustrations', {
+                const response = await fetch(apiUrl('/api/cover-illustrations'), {
                   method: 'POST', headers: { ...headers, 'Content-Type': 'application/json' },
                   body: JSON.stringify(context), signal,
                 });

@@ -2,6 +2,7 @@ import React, { useCallback, useEffect, useState } from 'react';
 import { BookOpen, Upload, ScanSearch, ListChecks, ShieldCheck } from 'lucide-react';
 import { getFirebaseIdToken } from '../lib/auth';
 import { LiteraryWork, WorkEdition, WorkUnit, ExamRequirement, ExamBoard, AuditStatus, WorkUnitType } from '../../src/types/literaryWorks';
+import { apiUrl } from '../lib/apiBase';
 
 // Painel administrativo da Fase 1 do roteiro de Obras Obrigatórias — cobre a
 // esteira Etapa A (upload) → B (auditoria) → C (segmentação, com validação
@@ -20,7 +21,7 @@ interface UnitCandidate {
 }
 
 async function adminFetch<T>(path: string, token: string, options: RequestInit = {}): Promise<T> {
-  const response = await fetch(`/api/admin/literary${path}`, {
+  const response = await fetch(apiUrl(`/api/admin/literary${path}`), {
     ...options,
     headers: { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json', ...options.headers },
   });

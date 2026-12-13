@@ -1,5 +1,6 @@
 import { getFirebaseIdToken } from './auth';
 import type { CourseId } from './courses';
+import { apiUrl } from './apiBase';
 
 // O curso do perfil vai em toda chamada à IA para o servidor adaptar o
 // prompt (server/ai/course.ts). Fica num registro do módulo, preenchido por
@@ -60,7 +61,7 @@ export async function requestAiText(
     if (!idToken) {
       throw new AiRequestError('Entre na sua conta para usar a IA.', 401, 'AUTH_REQUIRED');
     }
-    const response = await fetch(`/api/ai/${endpoint}`, {
+    const response = await fetch(apiUrl(`/api/ai/${endpoint}`), {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${idToken}`, 'X-Crivo-Source': window.location?.pathname ?? '' },
       body: JSON.stringify(withCourse(payload)),
@@ -129,7 +130,7 @@ export async function requestAiTextStream(
     if (!idToken) throw new AiRequestError('Entre na sua conta para usar a IA.', 401, 'AUTH_REQUIRED');
 
     rearmar();
-    const response = await fetch(`/api/ai/${endpoint}`, {
+    const response = await fetch(apiUrl(`/api/ai/${endpoint}`), {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',

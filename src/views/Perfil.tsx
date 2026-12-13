@@ -20,6 +20,7 @@ import {
   type LucideIcon,
 } from 'lucide-react';
 import { Panel } from '../components/ui/Panel';
+import { AccountDeletion } from '../components/AccountDeletion';
 import { COURSES, courseFromText, type CourseId } from '../lib/courses';
 import { setAiCourse } from '../lib/aiClient';
 
@@ -451,6 +452,8 @@ export default function Perfil() {
         </p>
         {reminderError && <p className="text-xs text-rose-500 mt-1">{reminderError}</p>}
       </Panel>
+
+      {isConnected && <AccountDeletion onDeleted={() => window.location.assign('/')} />}
 
       <div className="flex items-center text-[11px] text-[var(--dim)] font-mono">
         <Save className="w-3.5 h-3.5 mr-1.5" />

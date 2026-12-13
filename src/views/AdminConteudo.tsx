@@ -4,6 +4,7 @@ import { getFirebaseIdToken } from '../lib/auth';
 import { mockTopics } from '../data/mockData';
 import { questionTopics } from '../data/questionTopics';
 import { Question, StudyMethod, PodcastEpisode, QuizOption } from '../types';
+import { apiUrl } from '../lib/apiBase';
 
 // Painel administrativo do banco de conteúdo compartilhado — questões,
 // métodos de estudo e episódios de podcast, que antes só existiam
@@ -13,7 +14,7 @@ import { Question, StudyMethod, PodcastEpisode, QuizOption } from '../types';
 // ser cadastrado por aqui, sem deploy.
 
 async function adminFetch<T>(path: string, token: string, options: RequestInit = {}): Promise<T> {
-  const response = await fetch(`/api/admin/content${path}`, {
+  const response = await fetch(apiUrl(`/api/admin/content${path}`), {
     ...options,
     headers: { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json', ...options.headers },
   });

@@ -1,10 +1,11 @@
 import { authHeaders } from './auth';
 import type { PrintCoverContext } from './printCoverSpec';
+import { apiUrl } from './apiBase';
 
 /** A geração da composição contínua ocorre só quando a estudante escolhe o livreto. */
 export async function requestBookletArtwork(context: PrintCoverContext, signal: AbortSignal): Promise<Uint8Array> {
   if (!context.subject || !(context.topic || context.work)) throw new Error('Não foi possível identificar o conteúdo para ilustrar as capas.');
-  const response = await fetch('/api/cover-illustrations', {
+  const response = await fetch(apiUrl('/api/cover-illustrations'), {
     method: 'POST',
     headers: { ...(await authHeaders()), 'Content-Type': 'application/json' },
     body: JSON.stringify({ ...context, side: 'spread' }),
