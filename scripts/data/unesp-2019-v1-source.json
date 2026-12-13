@@ -1,0 +1,268 @@
+{
+  "board": "UNESP",
+  "year": 2019,
+  "phase": "1ª fase",
+  "version": "V1",
+  "examUrl": "https://vestibular.unesp.br/Home/2019/caderno-cg-1a-fase-versao-1-2019.pdf",
+  "answerKeyUrl": "https://vestibular.unesp.br/Home/2019/gabarito-cg-1a-fase-versao-1-2019.pdf",
+  "excludedNumbers": [],
+  "media": [
+    {
+      "page": 3,
+      "url": "/question-media/oficiais/unesp-2019-v1/p03.webp",
+      "sha256": "19428f88b4d60358483f4afe1a9cb8f84a0d38e516d969684a300fc3ba987227"
+    },
+    {
+      "page": 4,
+      "url": "/question-media/oficiais/unesp-2019-v1/p04.webp",
+      "sha256": "3eda1db8442d0d5cd1b1dc5380b2f4140e54fd7c9c5b5bb9eaf3147b0f65ea6f"
+    },
+    {
+      "page": 5,
+      "url": "/question-media/oficiais/unesp-2019-v1/p05.webp",
+      "sha256": "72004d8b99ca79a741946810915852975dc2334216b9ba9e6ffbf3094c4bc1b2"
+    },
+    {
+      "page": 6,
+      "url": "/question-media/oficiais/unesp-2019-v1/p06.webp",
+      "sha256": "fc2aeeaf13675097b0a26be6d52a5746cba17b2b5ea4f3467887e2dfee5b660a"
+    },
+    {
+      "page": 7,
+      "url": "/question-media/oficiais/unesp-2019-v1/p07.webp",
+      "sha256": "3295010f92f82b582fc2348cd6d81fe41b27a655d9ffe50ec69a563c1eaebb3d"
+    },
+    {
+      "page": 8,
+      "url": "/question-media/oficiais/unesp-2019-v1/p08.webp",
+      "sha256": "faac735afe9a1fc9785360f1f5553fd4d4a0c39e99a9ff1df1c67964e67e7f21"
+    },
+    {
+      "page": 9,
+      "url": "/question-media/oficiais/unesp-2019-v1/p09.webp",
+      "sha256": "e3f53a982828f97d7603b5968fb3ca51c1d40e420bcf05520505fbba6bb24fed"
+    },
+    {
+      "page": 10,
+      "url": "/question-media/oficiais/unesp-2019-v1/p10.webp",
+      "sha256": "04babefeaf66a26e863b5b95ca8a45e5753e0f166cde283b801c0a8cf0b92f83"
+    },
+    {
+      "page": 11,
+      "url": "/question-media/oficiais/unesp-2019-v1/p11.webp",
+      "sha256": "bdfd945f60aaee670dbbe4c93b71fe7fa323b48e2083ca93a67fb293244b9e6c"
+    },
+    {
+      "page": 12,
+      "url": "/question-media/oficiais/unesp-2019-v1/p12.webp",
+      "sha256": "92e9397634c4aa19fa35681e847eaffa84a89b25ca5a9849115c63c63d919df3"
+    },
+    {
+      "page": 13,
+      "url": "/question-media/oficiais/unesp-2019-v1/p13.webp",
+      "sha256": "1f4406d31a9fc032c4c98ad4ed883165318bee6989fe4b2178357d99cd93e0b0"
+    },
+    {
+      "page": 16,
+      "url": "/question-media/oficiais/unesp-2019-v1/p16.webp",
+      "sha256": "2f614080d237d3bdf25274d346836a7f24bc370b4a21bbbb330ccaf2e6ea7764"
+    },
+    {
+      "page": 17,
+      "url": "/question-media/oficiais/unesp-2019-v1/p17.webp",
+      "sha256": "0a67d6b6f4ef920fb4fb46dc1ee7bdcb2fdc5860058959a8ba607006c1c8804a"
+    },
+    {
+      "page": 18,
+      "url": "/question-media/oficiais/unesp-2019-v1/p18.webp",
+      "sha256": "4b77266261c53a18e4253b4de0af665e7a1bf24fac4a48b0c4af5d4122879ccb"
+    },
+    {
+      "page": 19,
+      "url": "/question-media/oficiais/unesp-2019-v1/p19.webp",
+      "sha256": "5c317d157b3df24325e854617a83c787d323c9d46c924f88b75ea8c562214c89"
+    },
+    {
+      "page": 20,
+      "url": "/question-media/oficiais/unesp-2019-v1/p20.webp",
+      "sha256": "27beece231a87a0929045ff7fa446ef5c3b7b2b64805132e10b77516c84697c3"
+    },
+    {
+      "page": 21,
+      "url": "/question-media/oficiais/unesp-2019-v1/p21.webp",
+      "sha256": "b618bbdec837fcfc98cbdabe4f3415918fec621c9fa35c783107e28d660363f9"
+    },
+    {
+      "page": 22,
+      "url": "/question-media/oficiais/unesp-2019-v1/p22.webp",
+      "sha256": "61374e8efcf6af2fb9eeb64aaa23ea62368b240e17105a9b66c608f006d3bff4"
+    },
+    {
+      "page": 23,
+      "url": "/question-media/oficiais/unesp-2019-v1/p23.webp",
+      "sha256": "fb1ebad702f9df38d50d95136166f9f8c45545b1ca4b292f3ed4efefa3967c63"
+    },
+    {
+      "page": 24,
+      "url": "/question-media/oficiais/unesp-2019-v1/p24.webp",
+      "sha256": "2de296c209290ac4b5cfa9f0c93b2206f95a68fe3c7b243808d49de7b5dfc1ef"
+    },
+    {
+      "page": 25,
+      "url": "/question-media/oficiais/unesp-2019-v1/p25.webp",
+      "sha256": "6f512389af263a9fadd64f24f5da9ca062d73a95be7bd1b6f1e9702521284e76"
+    },
+    {
+      "page": 26,
+      "url": "/question-media/oficiais/unesp-2019-v1/p26.webp",
+      "sha256": "b0d9469520c5db93e0df31fda25cc3e6d8a6b6334a6dce11e3853dc66946ec54"
+    },
+    {
+      "page": 27,
+      "url": "/question-media/oficiais/unesp-2019-v1/p27.webp",
+      "sha256": "7aaeec6c87288ece080a796ca12422c4780a5321039ad734656b01ef04fa9b9f"
+    },
+    {
+      "page": 28,
+      "url": "/question-media/oficiais/unesp-2019-v1/p28.webp",
+      "sha256": "a418aac2a9fb69bba6ebf9c9abdae1255f126e536e7abf8feb9c1604628c3d5f"
+    },
+    {
+      "page": 29,
+      "url": "/question-media/oficiais/unesp-2019-v1/p29.webp",
+      "sha256": "16e57e1c502a36c29336b9f57434dd9711e70f92421edb1595bce3cde428cf68"
+    },
+    {
+      "page": 30,
+      "url": "/question-media/oficiais/unesp-2019-v1/p30.webp",
+      "sha256": "8a6797fd37f24433d417f0eda1231365ca332ca9ab06cb75f3f7a4f3e9b8c18f"
+    },
+    {
+      "page": 31,
+      "url": "/question-media/oficiais/unesp-2019-v1/p31.webp",
+      "sha256": "fa192348dbb55929f7dba3183f89e3c9f83c80c2718e8351094e040274abdb4c"
+    },
+    {
+      "page": 32,
+      "url": "/question-media/oficiais/unesp-2019-v1/p32.webp",
+      "sha256": "603c1b284ae4e1fe254bb90241fdb00d78b2c4a3e4ce9a807867f8d69554b3b5"
+    },
+    {
+      "page": 33,
+      "url": "/question-media/oficiais/unesp-2019-v1/p33.webp",
+      "sha256": "a4ec013b2e7b7fe9bde84ce355ea687e414a2e21e3af6f51534a3ee058b167b5"
+    },
+    {
+      "page": 34,
+      "url": "/question-media/oficiais/unesp-2019-v1/p34.webp",
+      "sha256": "677b7ec39d55390d3e9f86b11049f051ab1ee1decf15d14ad3da6b0031bb1d74"
+    },
+    {
+      "page": 35,
+      "url": "/question-media/oficiais/unesp-2019-v1/p35.webp",
+      "sha256": "612726bb15c5a32eb655d7ab4d3cd86b211854f5b19b96f6317cb516f9d13102"
+    },
+    {
+      "page": 36,
+      "url": "/question-media/oficiais/unesp-2019-v1/p36.webp",
+      "sha256": "d6c3262da04645632b43998285d30eba801679510ac6182ffdca0394b3385739"
+    }
+  ],
+  "idPrefix": "unesp_2019_v1",
+  "sourceFile": "UNESP_2019_1a_fase_V1.pdf",
+  "totalQuestions": 90,
+  "firstNumber": 1,
+  "optionIds": "abcde",
+  "selectedNumbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    33,
+    34,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90
+  ],
+  "answerKeyFormat": "vunesp",
+  "keyMarker": "VNSP1803",
+  "examSha256": "dbeba9650b1feb964a5d84783780ff702b671540c6cb17721c70a1082376b1d5",
+  "answerKeySha256": "4d9f3c511a49ad5e393c411222ddef34963db4354d9311f74abbec43f4023e95",
+  "answerKeyTextSha256": "5947f3650b97d20302e3ca3b74226b2c94d016a1767e4cf85b21b8b40f7501cf",
+  "answerKeyTextFile": "gabaritos/UNESP/unesp-2019-v1.txt",
+  "itemsFile": "scripts/data/unesp-2019-v1-expansao.json"
+}
