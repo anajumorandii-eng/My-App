@@ -9,6 +9,13 @@ import type { RequestHandler } from 'express';
  * usar a cota de IA de quem estiver logada. A web continua sem CORS, porque
  * serve cliente e API na mesma origem.
  */
+// Cabeçalhos que o cliente envia além dos simples, e os de resposta que ele lê.
+// Faltando um, o navegador recusa o preflight (pedido) ou devolve null em
+// headers.get (resposta) — só no app nativo, nunca na web. nativeCors.test.ts
+// confere as duas listas contra o código de src/.
+export const ALLOWED_REQUEST_HEADERS = ['Authorization', 'Content-Type', 'X-Crivo-Source'];
+export const EXPOSED_RESPONSE_HEADERS = ['Retry-After', 'X-Booklet-Sheets', 'X-Booklet-Metadata', 'X-Booklet-Layout'];
+
 export const DEFAULT_NATIVE_ORIGINS = ['capacitor://localhost', 'https://localhost'];
 
 export function parseAllowedOrigins(value: string | undefined): string[] {
@@ -23,7 +30,8 @@ export function nativeCors(allowed: readonly string[]): RequestHandler {
     if (origin && origins.has(origin)) {
       res.setHeader('Access-Control-Allow-Origin', origin);
       res.setHeader('Vary', 'Origin');
-      res.setHeader('Access-Control-Allow-Headers', 'Authorization, Content-Type');
+      res.setHeader('Access-Control-Allow-Headers', ALLOWED_REQUEST_HEADERS.join(', '));
+      res.setHeader('Access-Control-Expose-Headers', EXPOSED_RESPONSE_HEADERS.join(', '));
       res.setHeader('Access-Control-Allow-Methods', 'GET, POST, PUT, PATCH, DELETE, OPTIONS');
       res.setHeader('Access-Control-Max-Age', '600');
       if (req.method === 'OPTIONS') return res.status(204).end();
