@@ -13,7 +13,9 @@ async function main() {
   if (!manifest || !examFile || !keyFile) throw new Error('Informe manifesto, PDF da prova e PDF do gabarito pareado.');
   const source = JSON.parse(await readFile(manifest, 'utf8')) as OfficialBatchSource;
   const exam = await readFile(examFile), key = await readFile(keyFile);
-  if (!exam.subarray(0,5).equals(Buffer.from('%PDF-')) || !key.subarray(0,5).equals(Buffer.from('%PDF-')) ||
+  // Chave transcrita não tem PDF: o terceiro argumento é o próprio texto da transcrição.
+  const keyIsPdf = source.answerKeyFormat !== 'vunesp-transcrito';
+  if (!exam.subarray(0,5).equals(Buffer.from('%PDF-')) || (keyIsPdf && !key.subarray(0,5).equals(Buffer.from('%PDF-'))) ||
       sha256(exam) !== source.examSha256 || sha256(key) !== source.answerKeySha256) {
     throw new Error('PDFs diferem das fontes oficiais conferidas. Nenhum registro foi gravado.');
   }

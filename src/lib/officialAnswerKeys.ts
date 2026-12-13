@@ -1,7 +1,7 @@
 import { readComvestAnswerKey, readUfmsAnswerKey, type ReviewedOfficialSource } from './officialExamExpansion';
 
 export interface OfficialBatchSource extends ReviewedOfficialSource {
-  answerKeyFormat: 'comvest' | 'fuvest' | 'vunesp' | 'enem' | 'ufms';
+  answerKeyFormat: 'comvest' | 'fuvest' | 'vunesp' | 'vunesp-transcrito' | 'enem' | 'ufms';
   keyMarker: string;
   examSha256: string;
   answerKeySha256: string;
@@ -48,7 +48,15 @@ export function readOfficialAnswerKey(text: string, source: OfficialBatchSource)
       }
       break;
     }
-    case 'vunesp': {
+    case 'vunesp':
+    case 'vunesp-transcrito': {
+      // Transcrito: o PDF oficial da chave não está acessível (os sites da
+      // Unifesp e da Vunesp recusam acesso automatizado). Só vale com duas
+      // fontes independentes que concordam letra a letra, listadas no próprio
+      // arquivo, e a questão avisa que o gabarito não é o PDF oficial.
+      if (source.answerKeyFormat === 'vunesp-transcrito' &&
+          (new Set([...text.matchAll(/^Fonte:\s*(https:\/\/\S+)/gm)].map(m => new URL(m[1]).host)).size < 2 ||
+           !source.answerKeyNote?.trim())) throw new Error('Gabarito transcrito exige duas fontes independentes e aviso.');
       const totals: Record<string,number> = { UNESP: 90, FAMERP: 80, UNIFESP: 25 };
       if (source.version !== 'V1' || source.firstNumber !== 1 || totals[source.board] !== source.totalQuestions ||
           !/VERSÃO\s+1\b/i.test(text)) throw new Error('Versão Vunesp incompatível.');
