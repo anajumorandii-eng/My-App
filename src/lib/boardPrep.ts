@@ -159,8 +159,18 @@ export interface BoardPriorities {
 export function boardChapterOccurrences(questions: Question[], board: string): { years: number[]; chapters: ChapterOccurrence[] } {
   const groups = new Map<string, ChapterOccurrence>();
   const allYears = new Set<number>();
+  // Só conta o ano cuja prova está inteira no banco. As questões que saíram
+  // da apostila e foram ligadas à prova oficial (sete da Unesp 2019, duas da
+  // de 2020, todas de História) carregam ano e número, mas um ano com sete
+  // questões entraria no denominador como se o resto da prova não tivesse
+  // caído em capítulo nenhum, e derrubaria a incidência de todos os outros.
+  const canonical = canonicalExamBoard(board);
+  const completeYears = new Set(groupedEditions(questions, board)
+    .filter(({ numbers }) => completeObjectiveExam(canonical, numbers, 40))
+    .map(({ year }) => year));
   for (const question of questions) {
     if (!isOfficialExamQuestion(question, board)) continue;
+    if (completeYears.size > 0 && !completeYears.has(question.examSource!.year!)) continue;
     allYears.add(question.examSource!.year!);
     if (!question.chapter) continue;
     const key = `${question.topicId}::${question.chapter}`;

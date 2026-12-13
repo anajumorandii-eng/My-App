@@ -60640,7 +60640,13 @@
     "correctOptionId": "a",
     "difficulty": "medium",
     "examSource": {
-      "board": "UNESP"
+      "board": "UNESP",
+      "year": 2019,
+      "sourceUrl": "https://vestibular.unesp.br/Home/2019/caderno-cg-1a-fase-versao-1-2019.pdf",
+      "answerKeyUrl": "https://vestibular.unesp.br/Home/2019/gabarito-cg-1a-fase-versao-1-2019.pdf",
+      "phase": "1ª fase",
+      "version": "V1",
+      "questionNumber": 37
     },
     "prompt": "É particularmente no Oeste da província de São Paulo – o Oeste de 1840, não o de 1940 – que os cafezais adquirem seu caráter próprio, emancipando-se das formas de exploração agrária estereotipadas desde os tempos coloniais no modelo clássico da lavoura canavieira e do “engenho” de açúcar. A silhueta antiga do senhor de engenho perde aqui alguns dos seus traços característicos, desprendendo-se mais da terra e da tradição – da rotina rural. A terra de lavoura deixa então de ser o seu pequeno mundo para se tornar unicamente seu meio de vida, sua fonte de renda […]. (Sérgio Buarque de Holanda. Raízes do Brasil, 1987.) O “caráter próprio” das fazendas de café do Oeste paulista de 1840 pode ser explicado, em parte, pelo;",
     "options": [
@@ -60665,7 +60671,13 @@
         "text": "esforço de produzir prioritariamente para o mercado interno"
       }
     ],
-    "explanation": "O Oeste Paulista de 1840 se distingue da fazenda colonial isolada porque nasce articulado a vilas, estradas, e depois ferrovias e a Santos — a produção depende do escoamento, e por isso a fazenda vive perto do meio urbano e dele depende. (b) antecipa o trabalho livre, que só se generaliza a partir de 1870; (c) supõe o fim do mandonismo, que na verdade se reproduz no coronelismo; e (e) inverte o destino da produção, que era o mercado externo."
+    "explanation": "O Oeste Paulista de 1840 se distingue da fazenda colonial isolada porque nasce articulado a vilas, estradas, e depois ferrovias e a Santos — a produção depende do escoamento, e por isso a fazenda vive perto do meio urbano e dele depende. (b) antecipa o trabalho livre, que só se generaliza a partir de 1870; (c) supõe o fim do mandonismo, que na verdade se reproduz no coronelismo; e (e) inverte o destino da produção, que era o mercado externo.",
+    "originalPages": [
+      {
+        "page": 14,
+        "url": "/question-media/oficiais/unesp-2019-v1/p14.webp"
+      }
+    ]
   },
   {
     "id": "ap_hisbra_unesp_047",
@@ -65400,7 +65412,13 @@
     "correctOptionId": "e",
     "difficulty": "medium",
     "examSource": {
-      "board": "UNESP"
+      "board": "UNESP",
+      "year": 2019,
+      "sourceUrl": "https://vestibular.unesp.br/Home/2019/caderno-cg-1a-fase-versao-1-2019.pdf",
+      "answerKeyUrl": "https://vestibular.unesp.br/Home/2019/gabarito-cg-1a-fase-versao-1-2019.pdf",
+      "phase": "1ª fase",
+      "version": "V1",
+      "questionNumber": 36
     },
     "prompt": "Um homem transporta o fio metálico, outro endireita-o, um terceiro corta-o, um quarto aguça a extremidade, um quinto prepara a extremidade superior para receber a cabeça; para fazer a cabeça são precisas duas ou três operações distintas; colocá-la constitui também uma tarefa específica, branquear o alfinete, outra; colocar os alfinetes sobre o papel da embalagem é também uma tarefa independente. [...] Tive ocasião de ver uma pequena fábrica deste tipo, em que só estavam empregados dez homens, e onde alguns deles, consequentemente, realizavam duas ou três operações diferentes. Mas, apesar de serem muito pobres, e possuindo apenas a maquinaria estritamente necessária, [...] conseguiam produzir mais de quarenta e oito mil alfinetes por dia. Se dividirmos esse trabalho pelo número de trabalhadores, poderemos considerar que cada um deles produz quatro mil e oitocentos alfinetes por dia; mas se trabalhassem separadamente uns dos outros, e sem terem sido educados para este ramo particular de produção, não conseguiriam produzir vinte alfinetes, nem talvez mesmo um único alfinete por dia. (Adam Smith. Investigação sobre a natureza e as causas da riqueza das nações, 1984.) O texto, originalmente publicado em 1776, demonstra;",
     "options": [
@@ -65425,7 +65443,13 @@
         "text": "a disciplina no trabalho e o parcelamento de tarefas presentes nas manufaturas e fábricas inglesas, associando o crescimento da riqueza à produtividade do trabalho"
       }
     ],
-    "explanation": "O texto é a fábrica de alfinetes de Adam Smith, o exemplo clássico da divisão do trabalho: em vez de um artesão fazer o alfinete inteiro, dez operários executam cada um uma operação mínima, e a produção multiplica-se muitas vezes. O ganho vem do parcelamento das tarefas e da disciplina que ele exige — o trabalhador deixa de dominar o processo inteiro. (d) diz o contrário do que o texto mostra, e (a) e (b) deslocam o foco para tecnologia e mercado, quando a questão é organização do trabalho."
+    "explanation": "O texto é a fábrica de alfinetes de Adam Smith, o exemplo clássico da divisão do trabalho: em vez de um artesão fazer o alfinete inteiro, dez operários executam cada um uma operação mínima, e a produção multiplica-se muitas vezes. O ganho vem do parcelamento das tarefas e da disciplina que ele exige — o trabalhador deixa de dominar o processo inteiro. (d) diz o contrário do que o texto mostra, e (a) e (b) deslocam o foco para tecnologia e mercado, quando a questão é organização do trabalho.",
+    "originalPages": [
+      {
+        "page": 14,
+        "url": "/question-media/oficiais/unesp-2019-v1/p14.webp"
+      }
+    ]
   },
   {
     "id": "ap_hisger_unesp_055",
@@ -80477,7 +80501,13 @@
     "correctOptionId": "e",
     "difficulty": "medium",
     "examSource": {
-      "board": "UNESP"
+      "board": "UNESP",
+      "year": 2020,
+      "sourceUrl": "https://vestibular.unesp.br/Home/2020/unesp_caderno_de_questoes_prova_de_conhecimentos_gerais_15_nov_2019__v1.pdf",
+      "answerKeyUrl": "https://vestibular.unesp.br/Home/2020/gabarito_apos_recursos_vnsp1901_prova_1a_fase_15nov2019.pdf",
+      "phase": "1ª fase",
+      "version": "V1",
+      "questionNumber": 38
     },
     "prompt": "Na Europa, as forças reacionárias que compunham a Santa Aliança não viam com bons olhos a emancipação política das colônias ibéricas na América. […] Todavia, o novo Império do Brasil podia contar com a aliança da poderosa Inglaterra, representada por George Canning, primeiro-ministro do rei Jorge IV. […] Canning acabaria por convencer o governo português a aceitar a soberania do Brasil, em 1825. Uma atitude coerente com o apoio que o governo britânico dera aos EUA, no ano anterior, por ocasião do lançamento da Doutrina Monroe, que afirmava o princípio da não intervenção europeia na América. (Ilmar Rohloff de Mattos e Luis Affonso Seigneur de Albuquerque. Independência ou morte: a emancipação política do Brasil, 1991.) O texto relaciona;",
     "options": [
@@ -80505,12 +80535,8 @@
     "explanation": "Gabarito: e. O trecho situa o reconhecimento da independência brasileira num tabuleiro de três peças: a Europa reorganizada pelo Congresso de Viena e vigiada pela Santa Aliança, hostil às emancipações; as independências que se sucediam na América hispânica; e a Inglaterra, que sob Canning apoiou os novos Estados por interesse comercial e acabou convencendo Portugal a aceitar a soberania do Brasil em 1825. As alternativas c e b deslocam o quadro para o Bloqueio Continental ou para a influência da Igreja; a d reduz tudo ao comércio britânico; e a a mistura elementos corretos com a industrialização norte-americana, alheia ao argumento.",
     "originalPages": [
       {
-        "url": "/question-media/apostilas/ap_hisbra_unesp/ap_hisbra_unesp_032-p24.webp",
-        "page": 24
-      },
-      {
-        "url": "/question-media/apostilas/ap_hisbra_unesp/ap_hisbra_unesp_032-p25.webp",
-        "page": 25
+        "page": 12,
+        "url": "/question-media/oficiais/unesp-2020-v1/p12.webp"
       }
     ]
   },
@@ -81555,7 +81581,13 @@
     "correctOptionId": "d",
     "difficulty": "medium",
     "examSource": {
-      "board": "UNESP"
+      "board": "UNESP",
+      "year": 2019,
+      "sourceUrl": "https://vestibular.unesp.br/Home/2019/caderno-cg-1a-fase-versao-1-2019.pdf",
+      "answerKeyUrl": "https://vestibular.unesp.br/Home/2019/gabarito-cg-1a-fase-versao-1-2019.pdf",
+      "phase": "1ª fase",
+      "version": "V1",
+      "questionNumber": 39
     },
     "prompt": "Leia o poema “Pobre alimária”, de Oswald de Andrade, publicado originalmente em 1925. O cavalo e a carroça Estavam atravancados no trilho E como o motorneiro se impacientasse Porque levava os advogados para os escritórios Desatravancaram o veículo E o animal disparou Mas o lesto carroceiro Trepou na boleia E castigou o fugitivo atrelado Com um grandioso chicote (Pau-Brasil, 1990.) Considerando o momento de sua produção, o poema;",
     "options": [
@@ -81583,16 +81615,8 @@
     "explanation": "Gabarito: d. Em poucos versos, o poema flagra o bonde elétrico que leva advogados aos escritórios travado pelo cavalo e pela carroça — dois tempos históricos ocupando o mesmo trilho. A cena termina na chicotada, isto é, no atrito resolvido pela violência, e é essa ambiguidade da modernização paulistana que Oswald registra. A alternativa a lê o poema como celebração das tradições rurais; a b como elogio dos transportes; a c reduz tudo à denúncia de maus-tratos a animais, tomando o detalhe pelo todo; e a e transforma o episódio num choque entre classes que o texto apenas sugere de raspão.",
     "originalPages": [
       {
-        "url": "/question-media/apostilas/ap_hisbra_unesp/ap_hisbra_unesp_075-p53.webp",
-        "page": 53
-      },
-      {
-        "url": "/question-media/apostilas/ap_hisbra_unesp/ap_hisbra_unesp_075-p54.webp",
-        "page": 54
-      },
-      {
-        "url": "/question-media/apostilas/ap_hisbra_unesp/ap_hisbra_unesp_075-p55.webp",
-        "page": 55
+        "page": 15,
+        "url": "/question-media/oficiais/unesp-2019-v1/p15.webp"
       }
     ]
   },
@@ -81819,7 +81843,13 @@
     "correctOptionId": "a",
     "difficulty": "medium",
     "examSource": {
-      "board": "UNESP"
+      "board": "UNESP",
+      "year": 2020,
+      "sourceUrl": "https://vestibular.unesp.br/Home/2020/unesp_caderno_de_questoes_prova_de_conhecimentos_gerais_15_nov_2019__v1.pdf",
+      "answerKeyUrl": "https://vestibular.unesp.br/Home/2020/gabarito_apos_recursos_vnsp1901_prova_1a_fase_15nov2019.pdf",
+      "phase": "1ª fase",
+      "version": "V1",
+      "questionNumber": 40
     },
     "prompt": "A construção de Brasília pode ser considerada a principal meta do Plano de Metas [...]. Para alguns analistas, a nova capital seria o elemento propulsor de um projeto de identidade nacional comprometido com a modernidade, cuja face mais visível seria a arquitetura modernista de Oscar Niemeyer e Lúcio Costa. Ao mesmo tempo, no entanto, a interiorização da capital faria parte de um antigo projeto de organização espacial do território brasileiro, que visava ampliar as fronteiras econômicas rumo ao Oeste e alavancar a expansão capitalista nacional. (Marly Motta. “Um presidente bossa-nova”. In: Luciano Figueiredo (org.). História do Brasil para ocupados, 2013.) O texto expõe dois significados da construção de Brasília durante o governo de Juscelino Kubitschek. Esses dois significados relacionam-se, pois;",
     "options": [
@@ -81847,12 +81877,8 @@
     "explanation": "Gabarito: a. A interiorização da capital respondia a uma ideia antiga de ocupar e articular o território, corrigindo a concentração de população, riqueza e poder na faixa litorânea. Brasília seria o nó de uma rede rodoviária que ligaria o Centro-Oeste e o Norte ao Sudeste, buscando equilíbrio econômico e integração espacial. As alternativas b e c atribuem ao governo Kubitschek xenofobia e restrição à entrada de estrangeiros, quando ele atraiu capital externo; a d o descreve como antiliberal em busca de igualdade social; e a e afirma que a arquitetura de Niemeyer se baseava no modelo predominante entre os brasileiros, sendo justamente uma ruptura.",
     "originalPages": [
       {
-        "url": "/question-media/apostilas/ap_hisbra_unesp/ap_hisbra_unesp_090-p63.webp",
-        "page": 63
-      },
-      {
-        "url": "/question-media/apostilas/ap_hisbra_unesp/ap_hisbra_unesp_090-p64.webp",
-        "page": 64
+        "page": 13,
+        "url": "/question-media/oficiais/unesp-2020-v1/p13.webp"
       }
     ]
   },
@@ -83771,7 +83797,13 @@
     "correctOptionId": "b",
     "difficulty": "medium",
     "examSource": {
-      "board": "UNESP"
+      "board": "UNESP",
+      "year": 2019,
+      "sourceUrl": "https://vestibular.unesp.br/Home/2019/caderno-cg-1a-fase-versao-1-2019.pdf",
+      "answerKeyUrl": "https://vestibular.unesp.br/Home/2019/gabarito-cg-1a-fase-versao-1-2019.pdf",
+      "phase": "1ª fase",
+      "version": "V1",
+      "questionNumber": 32
     },
     "prompt": "Por muitíssimo tempo escreveu-se a história sem se preocupar com as mulheres. No século XII assim como hoje, masculino e feminino não andam um sem o outro. As damas de Guînes e as damas de Ardres tiveram todas por marido um ás da guerra, senhor de uma fortaleza que seu mais remoto ancestral havia edificado. (Georges Duby. Damas do século XII: a lembrança das ancestrais, 1997. Adaptado.) O texto trata de relações desenvolvidas num meio social específico, durante a Idade Média ocidental. Nele,",
     "options": [
@@ -83799,12 +83831,8 @@
     "explanation": "Gabarito: b. Duby descreve a sociedade feudal do século XII como um mundo repartido: aos homens cabiam a guerra, a defesa da fortaleza, a justiça e a representação da linhagem — tudo o que se fazia em público; às damas, a vida da casa, a gestão doméstica, a criação dos filhos e a memória familiar. Reconstruir a história delas é justamente recuperar o que ficou registrado à margem. As demais alternativas invertem essa divisão, atribuindo aos homens a instrução dos filhos ou o comércio como atividade definidora, ou colocam as mulheres na igreja em tempo integral e sob tributação específica.",
     "originalPages": [
       {
-        "url": "/question-media/apostilas/ap_hisger_unesp/ap_hisger_unesp_001-p4.webp",
-        "page": 4
-      },
-      {
-        "url": "/question-media/apostilas/ap_hisger_unesp/ap_hisger_unesp_001-p5.webp",
-        "page": 5
+        "page": 12,
+        "url": "/question-media/oficiais/unesp-2019-v1/p12.webp"
       }
     ]
   },
@@ -83815,7 +83843,13 @@
     "correctOptionId": "d",
     "difficulty": "medium",
     "examSource": {
-      "board": "UNESP"
+      "board": "UNESP",
+      "year": 2019,
+      "sourceUrl": "https://vestibular.unesp.br/Home/2019/caderno-cg-1a-fase-versao-1-2019.pdf",
+      "answerKeyUrl": "https://vestibular.unesp.br/Home/2019/gabarito-cg-1a-fase-versao-1-2019.pdf",
+      "phase": "1ª fase",
+      "version": "V1",
+      "questionNumber": 35
     },
     "prompt": "Analise a tela Marat assassinado, pintada por Jacques-Louis David em 1793. Essa pintura apresenta estilo;",
     "options": [
@@ -83843,8 +83877,8 @@
     "explanation": "Gabarito: d. Marat assassinado é um dos quadros mais conhecidos do neoclassicismo: contorno nítido, luz que modela a musculatura do corpo como numa escultura antiga, composição sóbria e fundo vazio. E o tema não é bíblico nem mitológico, mas político e imediato — o assassinato de Jean-Paul Marat por Charlotte Corday em 1793, transformado por David num martírio revolucionário. As alternativas a e c atribuem à cena conteúdo religioso; a b a chama de barroca; e a e fala em imprecisão de formas e cotidiano, características que não descrevem a pintura.",
     "originalPages": [
       {
-        "url": "/question-media/apostilas/ap_hisger_unesp/ap_hisger_unesp_002-p6.webp",
-        "page": 6
+        "page": 13,
+        "url": "/question-media/oficiais/unesp-2019-v1/p13.webp"
       }
     ],
     "figures": [
@@ -83860,7 +83894,13 @@
     "correctOptionId": "b",
     "difficulty": "medium",
     "examSource": {
-      "board": "UNESP"
+      "board": "UNESP",
+      "year": 2019,
+      "sourceUrl": "https://vestibular.unesp.br/Home/2019/caderno-cg-1a-fase-versao-1-2019.pdf",
+      "answerKeyUrl": "https://vestibular.unesp.br/Home/2019/gabarito-cg-1a-fase-versao-1-2019.pdf",
+      "phase": "1ª fase",
+      "version": "V1",
+      "questionNumber": 31
     },
     "prompt": "– São uma formosura os governantes que tu modelaste, como se fosses um estatuário, ó Sócrates! [...] – Ora pois! Concordais que não são inteiramente utopias o que estivemos a dizer sobre a cidade e a constituição; que, embora difíceis, eram de algum modo possíveis, mas não de outra maneira que não seja a que dissemos, quando os governantes, um ou vários, forem filósofos verdadeiros, que desprezem as honrarias atuais, por as considerarem impróprias de um homem livre e destituídas de valor, mas, por outro lado, que atribuem a máxima importância à retidão e às honrarias que dela derivam, e consideram o mais alto e o mais necessário dos bens a justiça, à qual servirão e farão prosperar, organizando assim a sua cidade? (Platão. A República, 1987.) O texto, concluído na primeira metade do século IV a.C., caracteriza;",
     "options": [
@@ -83888,12 +83928,8 @@
     "explanation": "Gabarito: b. O trecho é da República de Platão, e o argumento é o do rei-filósofo: a cidade justa só é possível quando governam aqueles que conhecem o bem e desprezam as honrarias, isto é, quando sabedoria e poder coincidem. Trata-se, portanto, de uma proposta de organização da pólis fundada na justiça e no saber. A alternativa a desloca o texto para a oposição entre campo e cidade; a c fala em igualdade social, que Platão não defende, já que sua cidade é rigidamente hierarquizada; a d atribui ao trecho a defesa da democracia, que ele critica; e a e o liga a Drácon e Sólon.",
     "originalPages": [
       {
-        "url": "/question-media/apostilas/ap_hisger_unesp/ap_hisger_unesp_004-p6.webp",
-        "page": 6
-      },
-      {
-        "url": "/question-media/apostilas/ap_hisger_unesp/ap_hisger_unesp_004-p7.webp",
-        "page": 7
+        "page": 12,
+        "url": "/question-media/oficiais/unesp-2019-v1/p12.webp"
       }
     ]
   },
@@ -85122,7 +85158,13 @@
     "correctOptionId": "c",
     "difficulty": "medium",
     "examSource": {
-      "board": "UNESP"
+      "board": "UNESP",
+      "year": 2019,
+      "sourceUrl": "https://vestibular.unesp.br/Home/2019/caderno-cg-1a-fase-versao-1-2019.pdf",
+      "answerKeyUrl": "https://vestibular.unesp.br/Home/2019/gabarito-cg-1a-fase-versao-1-2019.pdf",
+      "phase": "1ª fase",
+      "version": "V1",
+      "questionNumber": 38
     },
     "prompt": "O mapa mostra a África no final do século XIX repartida entre potências europeias — Império Britânico, Terceira República Francesa, Império Alemão, Império Português, Império Espanhol, Reino da Bélgica e Reino da Itália —, restando como países africanos livres apenas a Libéria e a Etiópia. (Lucas Claro Martinez. “África colonizada”. In: Regina Claro. Olhar a África, 2012.) O mapa representa a divisão da África no final do século XIX. Essa divisão:",
     "options": [
@@ -85150,8 +85192,8 @@
     "explanation": "Gabarito: c. O mapa mistura dois momentos: as feitorias e possessões antigas de Portugal e Espanha no litoral, herdadas da expansão marítima dos séculos XV e XVI, e as vastas áreas interiores repartidas na corrida imperialista do fim do século XIX, consagrada pela Conferência de Berlim. A alternativa a antecipa em décadas a descolonização, que só se completa entre 1950 e 1970; a b afirma rejeição da divisão pelos participantes de Berlim, que a estabeleceram; a d inventa negociação com povos africanos; e a e supõe que as fronteiras coloniais respeitassem divisões africanas, quando elas as ignoraram.",
     "originalPages": [
       {
-        "url": "/question-media/apostilas/ap_hisger_unesp/ap_hisger_unesp_051-p40.webp",
-        "page": 40
+        "page": 15,
+        "url": "/question-media/oficiais/unesp-2019-v1/p15.webp"
       }
     ],
     "figures": [
