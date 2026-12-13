@@ -1,0 +1,1329 @@
+[
+  {
+    "number": 1,
+    "topicId": "por_texto",
+    "subject": "Português",
+    "chapter": "Leitura de Textos Cômicos",
+    "title": "A crise do inferno nas pesquisas",
+    "concept": "Humor por inversão de valores em tirinha; pré-requisito: perceber que, para o diabo, rejeição é desempenho.",
+    "steps": [
+      "O chefe convoca a reunião para “abafar a crise”, e o motivo aparece só no último quadro: a taxa de rejeição caiu 1%.",
+      "Para uma instituição comum, queda na rejeição seria boa notícia. Para o inferno, ser rejeitado é sinal de sucesso: o humor está nessa inversão.",
+      "Logo, a crise é causada pela diminuição da rejeição, que é o que E afirma.",
+      "B diz o contrário do desejo do chefe (tornar o inferno atraente); C e D supõem que ele queira manter ou ampliar a queda; A trata a rejeição como caminho de saída, e não como o próprio problema.",
+      "Alternativa E."
+    ],
+    "trap": "Ler a tirinha com a lógica de uma empresa comum e marcar D, como se o chefe quisesse diminuir a rejeição.",
+    "retrieval": [
+      "Por que uma queda na rejeição é crise para o inferno?",
+      "Em que quadro se revela a causa da crise?"
+    ],
+    "transfer": "Exercício autoral: numa tirinha, o dono de uma casa mal-assombrada reclama: “Os visitantes estão saindo daqui calmos e satisfeitos!”. Explique a inversão de valores que produz o humor.",
+    "criteria": [
+      "Para a casa mal-assombrada, sucesso é assustar.",
+      "A satisfação dos visitantes, normalmente boa notícia, vira fracasso nessa lógica invertida."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "acredita que a taxa de rejeição observada nas pesquisas seja um caminho para superar a crise no inferno."
+      },
+      {
+        "id": "b",
+        "text": "pretende reverter a tendência observada nas pesquisas de modo a tornar novamente o inferno um lugar mais atraente."
+      },
+      {
+        "id": "c",
+        "text": "acredita que seja possível superar a crise no inferno se a tendência observada nas pesquisas for mantida."
+      },
+      {
+        "id": "d",
+        "text": "pretende diminuir a taxa de rejeição observada nas pesquisas a partir da discussão de novas ideias para o inferno."
+      },
+      {
+        "id": "e",
+        "text": "acredita que o inferno esteja em crise por conta da diminuição da taxa de rejeição observada nas pesquisas."
+      }
+    ],
+    "pages": [
+      3
+    ],
+    "statement": "Examine a tirinha de Caco Galhardo.\n\n[Tirinha “El Diablo”, em três quadros, com diabos vermelhos reunidos. 1º quadro: o chefe diz: “Convoquei esta reunião para discutirmos ideias para o inferno e abafar a crise.”. 2º quadro: um diabo pergunta: “Qual o problema, chefe?”. 3º quadro: o chefe responde: “Nossa taxa de rejeição caiu em 1% nas últimas pesquisas.”]\n\n(Caco Galhardo. Cinco mil anos, 2019.)\n\nNa tirinha, o chefe",
+    "statementComplete": true
+  },
+  {
+    "number": 2,
+    "topicId": "por_lit_romantismo_realismo",
+    "subject": "Português",
+    "chapter": "A Estética Romântica: Prosa",
+    "title": "O narrador que conversa com o leitor",
+    "concept": "Metalinguagem na narrativa; pré-requisito: distinguir narrar a história de comentar o próprio ato de narrar.",
+    "steps": [
+      "O parágrafo começa com “Cremos, pelo que temos referido”: o narrador fala do que ele mesmo já contou no livro.",
+      "Ele supõe o que os leitores já perceberam (“para nenhum dos leitores será ainda duvidoso”) e decide o que não precisa dizer (“É escusado dizer a quem”).",
+      "Comentar a própria narração e a relação com o leitor é metalinguagem: o texto fala de si mesmo enquanto se faz.",
+      "Não há saudade (nostálgico), registro de época (histórico), embelezamento do amor (idealizante) nem lição de moral (moralizante).",
+      "Alternativa C."
+    ],
+    "trap": "Escolher moralizante por causa da sentença geral sobre o “tributo de que ninguém escapa”, que é comentário, não lição.",
+    "retrieval": [
+      "Que expressões mostram o narrador comentando a própria narração?",
+      "Por que a frase sobre o amor não torna o parágrafo moralizante?"
+    ],
+    "transfer": "Exercício autoral: um narrador escreve “Não vou cansar o leitor com a descrição da casa; basta dizer que era velha”. Identifique o viés do trecho e justifique.",
+    "criteria": [
+      "Viés metalinguístico.",
+      "O narrador comenta suas escolhas de narração e se dirige ao leitor."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "nostálgico."
+      },
+      {
+        "id": "b",
+        "text": "histórico."
+      },
+      {
+        "id": "c",
+        "text": "metalinguístico."
+      },
+      {
+        "id": "d",
+        "text": "idealizante."
+      },
+      {
+        "id": "e",
+        "text": "moralizante."
+      }
+    ],
+    "pages": [
+      3
+    ],
+    "statement": "Leia um trecho do romance Memórias de um sargento de milícias, do escritor Manuel Antônio de Almeida, para responder às questões de 02 a 05.\n\nCremos, pelo que temos referido, que para nenhum dos leitores será ainda duvidoso que chegara ao Leonardo a hora de pagar o tributo de que ninguém escapa neste mundo, ainda que para alguns seja ele fácil e leve, e para outros pesado e custoso: o rapaz amava. É escusado dizer a quem.\n\nComo é que a sobrinha de D. Maria, que a princípio tanto desafiara a sua hilaridade por esquisita e feia, lhe viera depois a inspirar amor, é isso segredo do coração do rapaz que nos não é dado penetrar: o fato é que ele a amava, e isto nos basta. Convém lembrar que se pela sorte de um pai se pode augurar¹ a de um filho, o Leonardo em matéria de amor não prometia decerto grande fortuna. E com efeito, logo depois da noite do fogo no Campo², em que as coisas começavam a tomar vulto, principiou a roda a desandar-lhe em quase todos os sentidos. Luisinha, uma vez extinto o entusiasmo que, suscitado pelas emoções que experimentara na noite do fogo, a acordara da sua apatia, voltara de novo ao seu antigo estado: e, como de tudo esquecida, na primeira visita que o barbeiro e o Leonardo fizeram a D. Maria depois desses acontecimentos, nem para este último levantara os olhos; conservara-se de cabeça baixa e olhos no chão.\n\n(Memórias de um sargento de milícias, 2003.)\n\n¹ augurar: adivinhar.\n² fogo no Campo: referência à Festa do Divino (celebração religiosa de origem católica), comemorada com fogos de artifício.\n\nO primeiro parágrafo caracteriza-se, sobretudo, pelo seu viés",
+    "statementComplete": true
+  },
+  {
+    "number": 3,
+    "topicId": "por_lit_romantismo_realismo",
+    "subject": "Português",
+    "chapter": "A Estética Romântica: Prosa",
+    "title": "O segredo que o narrador não penetra",
+    "concept": "Limites do foco narrativo; pré-requisito: diferenciar omissão deliberada de ignorância declarada.",
+    "steps": [
+      "Narrador onisciente sabe tudo, inclusive o que se passa dentro das personagens. Não onisciência é admitir que algo escapa ao seu conhecimento.",
+      "Em A, o narrador declara que o coração do rapaz é um segredo que “nos não é dado penetrar”: ele não tem acesso à mudança de sentimento de Leonardo.",
+      "B e C são escolhas de não dizer ou de se contentar com o fato; o narrador sabe, apenas não desenvolve.",
+      "D é uma máxima geral e E descreve a má sorte do rapaz; nenhuma das duas fala dos limites do saber do narrador.",
+      "Alternativa A."
+    ],
+    "trap": "Confundir omissão voluntária (“É escusado dizer”) com falta de conhecimento.",
+    "retrieval": [
+      "Qual a diferença entre não dizer e não saber?",
+      "Que verbo em A indica o limite do narrador?"
+    ],
+    "transfer": "Exercício autoral: classifique quanto ao saber do narrador: “Por que ela chorou, nunca soube” e “Não direi o nome dele, que o leitor já adivinhou”.",
+    "criteria": [
+      "A primeira mostra limite de conhecimento.",
+      "A segunda é omissão deliberada de quem sabe."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "“é isso segredo do coração do rapaz que nos não é dado penetrar” (2º parágrafo)."
+      },
+      {
+        "id": "b",
+        "text": "“É escusado dizer a quem” (1º parágrafo)."
+      },
+      {
+        "id": "c",
+        "text": "“o fato é que ele a amava, e isto nos basta” (2º parágrafo)."
+      },
+      {
+        "id": "d",
+        "text": "“pela sorte de um pai se pode augurar a de um filho” (2º parágrafo)."
+      },
+      {
+        "id": "e",
+        "text": "“principiou a roda a desandar-lhe em quase todos os sentidos” (2º parágrafo)."
+      }
+    ],
+    "pages": [
+      3
+    ],
+    "statement": "Leia um trecho do romance Memórias de um sargento de milícias, do escritor Manuel Antônio de Almeida, para responder às questões de 02 a 05.\n\nCremos, pelo que temos referido, que para nenhum dos leitores será ainda duvidoso que chegara ao Leonardo a hora de pagar o tributo de que ninguém escapa neste mundo, ainda que para alguns seja ele fácil e leve, e para outros pesado e custoso: o rapaz amava. É escusado dizer a quem.\n\nComo é que a sobrinha de D. Maria, que a princípio tanto desafiara a sua hilaridade por esquisita e feia, lhe viera depois a inspirar amor, é isso segredo do coração do rapaz que nos não é dado penetrar: o fato é que ele a amava, e isto nos basta. Convém lembrar que se pela sorte de um pai se pode augurar¹ a de um filho, o Leonardo em matéria de amor não prometia decerto grande fortuna. E com efeito, logo depois da noite do fogo no Campo², em que as coisas começavam a tomar vulto, principiou a roda a desandar-lhe em quase todos os sentidos. Luisinha, uma vez extinto o entusiasmo que, suscitado pelas emoções que experimentara na noite do fogo, a acordara da sua apatia, voltara de novo ao seu antigo estado: e, como de tudo esquecida, na primeira visita que o barbeiro e o Leonardo fizeram a D. Maria depois desses acontecimentos, nem para este último levantara os olhos; conservara-se de cabeça baixa e olhos no chão.\n\n(Memórias de um sargento de milícias, 2003.)\n\n¹ augurar: adivinhar.\n² fogo no Campo: referência à Festa do Divino (celebração religiosa de origem católica), comemorada com fogos de artifício.\n\nA não onisciência do narrador das Memórias de um sargento de milícias está bem exemplificada no seguinte trecho:",
+    "statementComplete": true
+  },
+  {
+    "number": 4,
+    "topicId": "por_sintaxe",
+    "subject": "Português",
+    "chapter": "Orações Adverbiais",
+    "title": "Ainda que fácil para uns: a concessão",
+    "concept": "Valor semântico de oração adverbial; pré-requisito: reconhecer a locução “ainda que”.",
+    "steps": [
+      "A locução “ainda que”, com verbo no subjuntivo (seja), é típica da oração concessiva.",
+      "Teste: “ninguém escapa do amor, embora para uns ele seja leve e para outros pesado”. O sentido se mantém.",
+      "A concessiva apresenta um fato que poderia contrariar a ideia principal, mas não a impede: seja leve ou pesado, todos pagam o tributo.",
+      "Há um contraste interno (fácil × pesado), mas ele não é comparação; não há condição, causa nem consequência.",
+      "Alternativa C."
+    ],
+    "trap": "Ver comparação por causa dos pares “fácil e leve” × “pesado e custoso”, ignorando a conjunção que articula as orações.",
+    "retrieval": [
+      "Que locução introduz o trecho e qual seu valor?",
+      "Que paráfrase com “embora” confirma a resposta?"
+    ],
+    "transfer": "Exercício autoral: classifique a oração em “Ainda que estude pouco, ela passa nas provas” e reescreva-a com outra conjunção de mesmo valor.",
+    "criteria": [
+      "Valor concessivo.",
+      "Reescrita com “embora”, “mesmo que” ou “conquanto”, com verbo no subjuntivo."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "comparação."
+      },
+      {
+        "id": "b",
+        "text": "condição."
+      },
+      {
+        "id": "c",
+        "text": "concessão."
+      },
+      {
+        "id": "d",
+        "text": "consequência."
+      },
+      {
+        "id": "e",
+        "text": "causa."
+      }
+    ],
+    "pages": [
+      4
+    ],
+    "statement": "Leia um trecho do romance Memórias de um sargento de milícias, do escritor Manuel Antônio de Almeida, para responder às questões de 02 a 05.\n\nCremos, pelo que temos referido, que para nenhum dos leitores será ainda duvidoso que chegara ao Leonardo a hora de pagar o tributo de que ninguém escapa neste mundo, ainda que para alguns seja ele fácil e leve, e para outros pesado e custoso: o rapaz amava. É escusado dizer a quem.\n\nComo é que a sobrinha de D. Maria, que a princípio tanto desafiara a sua hilaridade por esquisita e feia, lhe viera depois a inspirar amor, é isso segredo do coração do rapaz que nos não é dado penetrar: o fato é que ele a amava, e isto nos basta. Convém lembrar que se pela sorte de um pai se pode augurar¹ a de um filho, o Leonardo em matéria de amor não prometia decerto grande fortuna. E com efeito, logo depois da noite do fogo no Campo², em que as coisas começavam a tomar vulto, principiou a roda a desandar-lhe em quase todos os sentidos. Luisinha, uma vez extinto o entusiasmo que, suscitado pelas emoções que experimentara na noite do fogo, a acordara da sua apatia, voltara de novo ao seu antigo estado: e, como de tudo esquecida, na primeira visita que o barbeiro e o Leonardo fizeram a D. Maria depois desses acontecimentos, nem para este último levantara os olhos; conservara-se de cabeça baixa e olhos no chão.\n\n(Memórias de um sargento de milícias, 2003.)\n\n¹ augurar: adivinhar.\n² fogo no Campo: referência à Festa do Divino (celebração religiosa de origem católica), comemorada com fogos de artifício.\n\n“chegara ao Leonardo a hora de pagar o tributo de que ninguém escapa neste mundo, ainda que para alguns seja ele fácil e leve, e para outros pesado e custoso” (1º parágrafo)\n\nEm relação ao trecho que o antecede, o trecho sublinhado (ainda que para alguns seja ele fácil e leve, e para outros pesado e custoso) expressa ideia de",
+    "statementComplete": true
+  },
+  {
+    "number": 5,
+    "topicId": "por_sintaxe",
+    "subject": "Português",
+    "chapter": "Tipos de Sujeito",
+    "title": "“Dizer a quem” como sujeito",
+    "concept": "Sujeito oracional e sujeito posposto; pré-requisito: perguntar ao verbo “o que é?” ou “quem?”.",
+    "steps": [
+      "Pergunte ao verbo: o que é escusado? “Dizer a quem”. A oração infinitiva é o sujeito de “é escusado”, posposto ao verbo.",
+      "Em A, o que principiou a desandar? “A roda”. É o sujeito, também posposto ao verbo.",
+      "B é adjunto adverbial de lugar; C é objeto direto de “prometia”; D é complemento de “voltara”, de valor adverbial.",
+      "E é a armadilha: em “chegara ao Leonardo a hora”, o sujeito é “a hora”; “ao Leonardo” é complemento introduzido por preposição.",
+      "Alternativa A."
+    ],
+    "trap": "Tomar “ao Leonardo” por sujeito porque é a personagem, sem notar a preposição e que quem chega é “a hora”.",
+    "retrieval": [
+      "Que pergunta ao verbo revela o sujeito em cada frase?",
+      "Por que um termo preposicionado não pode ser sujeito?"
+    ],
+    "transfer": "Exercício autoral: indique o sujeito em “Faltou ao time uma boa defesa” e em “É preciso estudar mais”.",
+    "criteria": [
+      "“Uma boa defesa” é sujeito posposto; “ao time” é complemento.",
+      "“Estudar mais” é sujeito oracional de “é preciso”."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "“principiou a roda a desandar-lhe em quase todos os sentidos” (2º parágrafo)."
+      },
+      {
+        "id": "b",
+        "text": "“ninguém escapa neste mundo” (1º parágrafo)."
+      },
+      {
+        "id": "c",
+        "text": "“o Leonardo em matéria de amor não prometia decerto grande fortuna” (2º parágrafo)."
+      },
+      {
+        "id": "d",
+        "text": "“Luisinha […] voltara de novo ao seu antigo estado” (2º parágrafo)."
+      },
+      {
+        "id": "e",
+        "text": "“chegara ao Leonardo a hora de pagar o tributo” (1º parágrafo)."
+      }
+    ],
+    "pages": [
+      4
+    ],
+    "statement": "Leia um trecho do romance Memórias de um sargento de milícias, do escritor Manuel Antônio de Almeida, para responder às questões de 02 a 05.\n\nCremos, pelo que temos referido, que para nenhum dos leitores será ainda duvidoso que chegara ao Leonardo a hora de pagar o tributo de que ninguém escapa neste mundo, ainda que para alguns seja ele fácil e leve, e para outros pesado e custoso: o rapaz amava. É escusado dizer a quem.\n\nComo é que a sobrinha de D. Maria, que a princípio tanto desafiara a sua hilaridade por esquisita e feia, lhe viera depois a inspirar amor, é isso segredo do coração do rapaz que nos não é dado penetrar: o fato é que ele a amava, e isto nos basta. Convém lembrar que se pela sorte de um pai se pode augurar¹ a de um filho, o Leonardo em matéria de amor não prometia decerto grande fortuna. E com efeito, logo depois da noite do fogo no Campo², em que as coisas começavam a tomar vulto, principiou a roda a desandar-lhe em quase todos os sentidos. Luisinha, uma vez extinto o entusiasmo que, suscitado pelas emoções que experimentara na noite do fogo, a acordara da sua apatia, voltara de novo ao seu antigo estado: e, como de tudo esquecida, na primeira visita que o barbeiro e o Leonardo fizeram a D. Maria depois desses acontecimentos, nem para este último levantara os olhos; conservara-se de cabeça baixa e olhos no chão.\n\n(Memórias de um sargento de milícias, 2003.)\n\n¹ augurar: adivinhar.\n² fogo no Campo: referência à Festa do Divino (celebração religiosa de origem católica), comemorada com fogos de artifício.\n\nA expressão sublinhada em “É escusado dizer a quem” (dizer a quem) (1º parágrafo) exerce a mesma função sintática daquela sublinhada em:\n\n(Expressões sublinhadas nas alternativas: A, “a roda”; B, “neste mundo”; C, “grande fortuna”; D, “ao seu antigo estado”; E, “ao Leonardo”.)",
+    "statementComplete": true
+  },
+  {
+    "number": 6,
+    "topicId": "por_texto",
+    "subject": "Português",
+    "chapter": "Figuras de Linguagem",
+    "title": "Os bons vikings",
+    "concept": "Ironia em meme; pré-requisito: confrontar legenda e imagem.",
+    "steps": [
+      "A legenda diz: “Bons vikings salvam objetos de valor de uma casa em chamas, enquanto moradores preguiçosos relaxam na grama”.",
+      "A imagem mostra o oposto: um saque, com a casa incendiada pelos invasores e os moradores caídos, feridos ou mortos.",
+      "Dizer o contrário do que se quer significar, esperando que o leitor perceba, é ironia: chamar saqueadores de “bons” e vítimas de “preguiçosas”.",
+      "Não há repetição de ideia (pleonasmo), ser inanimado com traço humano (personificação), contradição lógica numa expressão (paradoxo) nem palavra com dois sentidos sustentando o efeito (ambiguidade).",
+      "Alternativa B."
+    ],
+    "trap": "Marcar paradoxo pela contradição entre texto e imagem, quando ela é justamente o mecanismo da ironia.",
+    "retrieval": [
+      "O que a imagem mostra de fato?",
+      "Que palavras da legenda invertem a avaliação da cena?"
+    ],
+    "transfer": "Exercício autoral: a foto de um carro amassado contra um poste tem a legenda “Estacionamento perfeito”. Identifique o recurso e explique a relação entre imagem e texto.",
+    "criteria": [
+      "Ironia.",
+      "A legenda elogia o que a imagem mostra como desastre."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "pleonasmo."
+      },
+      {
+        "id": "b",
+        "text": "ironia."
+      },
+      {
+        "id": "c",
+        "text": "personificação."
+      },
+      {
+        "id": "d",
+        "text": "paradoxo."
+      },
+      {
+        "id": "e",
+        "text": "ambiguidade."
+      }
+    ],
+    "pages": [
+      4
+    ],
+    "statement": "Examine o meme publicado pelo perfil “Art Memes Central” no Instagram, em 17.05.2023.\n\n[Meme: ilustração de um saque viking. Uma casa pega fogo ao fundo; vikings armados carregam baús, sacos e objetos de valor rumo aos barcos na praia, enquanto moradores aparecem caídos no chão. Legenda: “Good Vikings save valuables from a burning house, while lazy locals are chilling on the grass”.]\n\nNa construção de seu sentido, o meme explora fundamentalmente o seguinte recurso expressivo:",
+    "statementComplete": true
+  },
+  {
+    "number": 7,
+    "topicId": "por_lit_contemporanea",
+    "subject": "Português",
+    "chapter": "Guimarães Rosa",
+    "title": "O palavreado recriado do sertão",
+    "concept": "Identificação de autor por sua linguagem; pré-requisito: lembrar o neologismo como marca de Rosa.",
+    "steps": [
+      "Reúna as pistas: obra ligada à prosa regionalista, mas que a supera; uso experimental do idioma; palavras recriadas e inventadas a partir das “virtualidades do idioma”; sintaxe não canônica.",
+      "Esse é o retrato de Guimarães Rosa: o sertão de Grande sertão: veredas e Sagarana, contado com neologismos e sintaxe reinventada.",
+      "Graciliano também é regionalista, mas com linguagem seca, enxuta e de norma culta. Euclides usa vocabulário técnico e difícil, que o texto diz não ser o caso.",
+      "Clarice é experimental, mas na introspecção urbana, não em diálogo com o regionalismo; Machado é o estilista clássico da língua.",
+      "Alternativa E."
+    ],
+    "trap": "Escolher Graciliano Ramos pela ligação com o regionalismo, ignorando que sua marca é a contenção, e não a invenção de palavras.",
+    "retrieval": [
+      "Que pista liga o autor ao regionalismo?",
+      "Por que o “palavreado diferente” exclui Euclides da Cunha?"
+    ],
+    "transfer": "Exercício autoral: explique por que “nonada” e “sozinhez” servem de exemplo de “recriações forjadas a partir das virtualidades do idioma”.",
+    "criteria": [
+      "São palavras criadas com recursos da própria língua portuguesa.",
+      "Não são termos raros ou arcaicos, e sim invenções compreensíveis pelo leitor."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "Clarice Lispector."
+      },
+      {
+        "id": "b",
+        "text": "Machado de Assis."
+      },
+      {
+        "id": "c",
+        "text": "Euclides da Cunha."
+      },
+      {
+        "id": "d",
+        "text": "Graciliano Ramos."
+      },
+      {
+        "id": "e",
+        "text": "João Guimarães Rosa."
+      }
+    ],
+    "pages": [
+      5
+    ],
+    "statement": "Nota-se em sua obra um sentido de aprofundamento das coisas e dos seres e um uso experimental do idioma que se opõem, de certa forma, aos escritos mais característicos da prosa regionalista, tendendo a superar tanto o mero pitoresco quanto o realismo documental. Por outro lado, embora revele um notável e incomum domínio artesanal, sua linguagem não se confunde com a dos estilistas da Língua. O seu palavreado diferente não é constituído propriamente de vocábulos “difíceis” ou desusados, mas de recriações e invenções forjadas a partir das virtualidades do idioma, que levam o leitor a constantes descobertas. Com seu léxico e sua sintaxe peculiares, não canônicos, mas coerentemente articulados, esse(a) autor(a) nos força a uma experiência viva com a linguagem.\n\n(José Paulo Paes e Massaud Moisés (orgs.). Pequeno dicionário de literatura brasileira, 1980. Adaptado.)\n\nTal comentário refere-se a",
+    "statementComplete": true
+  },
+  {
+    "number": 8,
+    "topicId": "por_lit_classica_barroca",
+    "subject": "Português",
+    "chapter": "A Estética Neoclássica",
+    "title": "Antes camponês do que cortesão",
+    "concept": "Tópicos neoclássicos; pré-requisito: distinguir descrever um lugar e defender a saída da cidade.",
+    "steps": [
+      "O soneto opõe o camponês (vilão), que vive em paz no campo, ao nobre, que sofre na corte apesar do luxo.",
+      "O último terceto dá a conclusão em forma de conselho: “Sai do palácio majestoso”, “Antes ser camponês e venturoso!”.",
+      "A recomendação de abandonar a cidade e a corte pela vida simples do campo é o fugere urbem.",
+      "O campo não é descrito em detalhe, então locus amoenus não é o centro; não há lugar horrível, lembrança da morte nem convite a aproveitar o instante.",
+      "Alternativa C."
+    ],
+    "trap": "Escolher locus amoenus por haver campo no poema, quando o soneto não descreve a paisagem e sim aconselha a fuga da corte.",
+    "retrieval": [
+      "Que verso dá a ordem de deixar o palácio?",
+      "Por que o campo aqui é mais um modo de vida que uma paisagem?"
+    ],
+    "transfer": "Exercício autoral: num poema árcade, o pastor diz “Deixa a cidade e seus vãos cuidados; vem viver comigo à sombra das faias”. Identifique o tópico e o verso que o expressa.",
+    "criteria": [
+      "Fugere urbem.",
+      "O convite a deixar a cidade pela vida simples no campo."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "locus horrendus (lugar horrível)."
+      },
+      {
+        "id": "b",
+        "text": "locus amoenus (lugar aprazível)."
+      },
+      {
+        "id": "c",
+        "text": "fugere urbem (fugir da cidade)."
+      },
+      {
+        "id": "d",
+        "text": "memento mori (lembra da morte)."
+      },
+      {
+        "id": "e",
+        "text": "carpe diem (aproveita o momento)."
+      }
+    ],
+    "pages": [
+      5
+    ],
+    "statement": "Leia o soneto de Manuel Maria Barbosa du Bocage para responder às questões de 08 a 12.\n\nNos campos o vilão¹ sem sustos passa,\nInquieto na corte o nobre mora;\nO que é ser infeliz aquele ignora,\nEste encontra nas pompas a desgraça.\n\nAquele canta e ri; não se embaraça\nCom essas coisas vãs que o mundo adora;\nEste (oh, cega ambição!) mil vezes chora,\nPorque não acha bem que o satisfaça.\n\nAquele dorme em paz no chão deitado,\nEste, no ebúrneo² leito precioso,\nNutre, exaspera velador cuidado³.\n\nTriste! Sai do palácio majestoso:\nSe hás-de ser cortesão, mas desgraçado,\nAntes ser camponês e venturoso!\n\n(Bocage. Poemas escolhidos, 1974.)\n\n¹ vilão: camponês.\n² ebúrneo: feito de marfim.\n³ cuidado: preocupação, inquietação.\n\nO soneto explora, sobretudo, o seguinte tópico neoclássico:",
+    "statementComplete": true
+  },
+  {
+    "number": 9,
+    "topicId": "por_texto",
+    "subject": "Português",
+    "chapter": "Figuras de Linguagem",
+    "title": "Mil vezes chora",
+    "concept": "Hipérbole; pré-requisito: distinguir exagero expressivo de afirmação literal.",
+    "steps": [
+      "Hipérbole é o exagero intencional para intensificar uma ideia.",
+      "“Mil vezes chora” não é uma contagem: o número exagerado expressa o sofrimento contínuo do nobre ambicioso.",
+      "A e C descrevem estados (sem sustos, inquieto) sem exagero; B é apóstrofe e ordem; E é uma preferência.",
+      "No mesmo verso, “cega ambição” é metáfora, mas a hipérbole está em “mil vezes”.",
+      "Alternativa D."
+    ],
+    "trap": "Procurar exagero em “palácio majestoso”, que é só adjetivação, e não aumento intencional de quantidade ou intensidade.",
+    "retrieval": [
+      "Que expressão numérica não deve ser lida literalmente?",
+      "Que outra figura aparece no mesmo verso?"
+    ],
+    "transfer": "Exercício autoral: identifique a hipérbole e diga o que ela intensifica em “Já te disse um milhão de vezes que a porta fica trancada”.",
+    "criteria": [
+      "“Um milhão de vezes” é hipérbole.",
+      "Intensifica a repetição e a impaciência de quem fala."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "“Nos campos o vilão sem sustos passa,” (1ª estrofe)"
+      },
+      {
+        "id": "b",
+        "text": "“Triste! Sai do palácio majestoso:” (4ª estrofe)"
+      },
+      {
+        "id": "c",
+        "text": "“Inquieto na corte o nobre mora;” (1ª estrofe)"
+      },
+      {
+        "id": "d",
+        "text": "“Este (oh, cega ambição!) mil vezes chora,” (2ª estrofe)"
+      },
+      {
+        "id": "e",
+        "text": "“Antes ser camponês e venturoso!” (4ª estrofe)"
+      }
+    ],
+    "pages": [
+      5
+    ],
+    "statement": "Leia o soneto de Manuel Maria Barbosa du Bocage para responder às questões de 08 a 12.\n\nNos campos o vilão¹ sem sustos passa,\nInquieto na corte o nobre mora;\nO que é ser infeliz aquele ignora,\nEste encontra nas pompas a desgraça.\n\nAquele canta e ri; não se embaraça\nCom essas coisas vãs que o mundo adora;\nEste (oh, cega ambição!) mil vezes chora,\nPorque não acha bem que o satisfaça.\n\nAquele dorme em paz no chão deitado,\nEste, no ebúrneo² leito precioso,\nNutre, exaspera velador cuidado³.\n\nTriste! Sai do palácio majestoso:\nSe hás-de ser cortesão, mas desgraçado,\nAntes ser camponês e venturoso!\n\n(Bocage. Poemas escolhidos, 1974.)\n\n¹ vilão: camponês.\n² ebúrneo: feito de marfim.\n³ cuidado: preocupação, inquietação.\n\nO eu lírico lança mão do recurso retórico conhecido como hipérbole no seguinte verso:",
+    "statementComplete": true
+  },
+  {
+    "number": 10,
+    "topicId": "por_norma_culta",
+    "subject": "Português",
+    "chapter": "Pronomes",
+    "title": "Quem se embaraça e quem se satisfaz",
+    "concept": "Referência de pronomes num soneto de antíteses; pré-requisito: rastrear “aquele” e “este”.",
+    "steps": [
+      "No soneto, “aquele” retoma o vilão (citado primeiro, mais distante) e “este” retoma o nobre (citado por último, mais próximo).",
+      "“Aquele canta e ri; não se embaraça”: o pronome reflexivo “se” refere-se ao sujeito, o vilão.",
+      "“Essas coisas vãs que o mundo adora”: o pronome relativo “que” retoma o antecedente “essas coisas vãs”, objeto de “adora”; “o mundo” é o sujeito.",
+      "“Este... não acha bem que o satisfaça”: o relativo “que” retoma “bem”, e o oblíquo “o” retoma o nobre, que não encontra satisfação.",
+      "Alternativa D."
+    ],
+    "trap": "Ligar o primeiro “que” a “o mundo” por estar logo depois dele, quando “o mundo” é o sujeito que adora as coisas vãs.",
+    "retrieval": [
+      "A quem se referem “aquele” e “este” no soneto?",
+      "Qual é o sujeito de “adora”?"
+    ],
+    "transfer": "Exercício autoral: em “Ana e Rui viajaram; esta dormiu o tempo todo, aquele leu o livro que o pai lhe deu”, indique a quem se referem “esta”, “aquele”, “que” e “lhe”.",
+    "criteria": [
+      "“Esta” retoma Ana; “aquele” retoma Rui.",
+      "“Que” retoma “o livro”; “lhe” retoma Rui."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "vilão, “o mundo”, “bem” e nobre."
+      },
+      {
+        "id": "b",
+        "text": "nobre, “essas coisas vãs”, “bem” e vilão."
+      },
+      {
+        "id": "c",
+        "text": "nobre, “o mundo”, nobre e vilão."
+      },
+      {
+        "id": "d",
+        "text": "vilão, “essas coisas vãs”, “bem” e nobre."
+      },
+      {
+        "id": "e",
+        "text": "vilão, “essas coisas vãs”, nobre e nobre."
+      }
+    ],
+    "pages": [
+      5
+    ],
+    "statement": "Leia o soneto de Manuel Maria Barbosa du Bocage para responder às questões de 08 a 12.\n\nNos campos o vilão¹ sem sustos passa,\nInquieto na corte o nobre mora;\nO que é ser infeliz aquele ignora,\nEste encontra nas pompas a desgraça.\n\nAquele canta e ri; não se embaraça\nCom essas coisas vãs que o mundo adora;\nEste (oh, cega ambição!) mil vezes chora,\nPorque não acha bem que o satisfaça.\n\nAquele dorme em paz no chão deitado,\nEste, no ebúrneo² leito precioso,\nNutre, exaspera velador cuidado³.\n\nTriste! Sai do palácio majestoso:\nSe hás-de ser cortesão, mas desgraçado,\nAntes ser camponês e venturoso!\n\n(Bocage. Poemas escolhidos, 1974.)\n\n¹ vilão: camponês.\n² ebúrneo: feito de marfim.\n³ cuidado: preocupação, inquietação.\n\nConsiderando o contexto, os termos sublinhados na segunda estrofe do soneto referem-se, respectivamente, a\n\n(Termos sublinhados na segunda estrofe, nesta ordem: “se”, em “não se embaraça”; “que”, em “coisas vãs que o mundo adora”; “que”, em “bem que o satisfaça”; “o”, em “que o satisfaça”.)",
+    "statementComplete": true
+  },
+  {
+    "number": 11,
+    "topicId": "por_sintaxe",
+    "subject": "Português",
+    "chapter": "Funções Sintáticas Nominais e Vocativo",
+    "title": "Ordem direta no verso",
+    "concept": "Ordem direta da oração; pré-requisito: sujeito + verbo + complementos + adjuntos.",
+    "steps": [
+      "Ordem direta: sujeito, verbo, complementos e, por fim, adjuntos adverbiais.",
+      "Em B: sujeito (Este), verbo (encontra), objeto direto (a desgraça), adjunto adverbial (nas pompas). A reescrita segue exatamente essa ordem.",
+      "A e C deixam o verbo antes do sujeito (passa o vilão, mora o nobre) e mantêm adjuntos no início.",
+      "D põe o objeto (O que é ser infeliz) antes do verbo e o sujeito no fim; E antecipa os adjuntos (No chão deitado).",
+      "Alternativa B."
+    ],
+    "trap": "Achar que basta mudar a posição de algum termo, sem verificar se o sujeito vem antes do verbo e os adjuntos depois dos complementos.",
+    "retrieval": [
+      "Qual a sequência da ordem direta?",
+      "Por que A continua em ordem inversa?"
+    ],
+    "transfer": "Exercício autoral: coloque em ordem direta o verso “Da janela a moça o mar contempla”.",
+    "criteria": [
+      "A moça contempla o mar da janela.",
+      "Sujeito, verbo, objeto direto e adjunto adverbial nessa ordem."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "“Nos campos o vilão sem sustos passa,” (1ª estrofe) → Nos campos passa o vilão sem sustos."
+      },
+      {
+        "id": "b",
+        "text": "“Este encontra nas pompas a desgraça.” (1ª estrofe) → Este encontra a desgraça nas pompas."
+      },
+      {
+        "id": "c",
+        "text": "“Inquieto na corte o nobre mora;” (1ª estrofe) → Inquieto mora o nobre na corte."
+      },
+      {
+        "id": "d",
+        "text": "“O que é ser infeliz aquele ignora,” (1ª estrofe) → O que é ser infeliz ignora aquele."
+      },
+      {
+        "id": "e",
+        "text": "“Aquele dorme em paz no chão deitado,” (3ª estrofe) → No chão deitado aquele dorme em paz."
+      }
+    ],
+    "pages": [
+      5
+    ],
+    "statement": "Leia o soneto de Manuel Maria Barbosa du Bocage para responder às questões de 08 a 12.\n\nNos campos o vilão¹ sem sustos passa,\nInquieto na corte o nobre mora;\nO que é ser infeliz aquele ignora,\nEste encontra nas pompas a desgraça.\n\nAquele canta e ri; não se embaraça\nCom essas coisas vãs que o mundo adora;\nEste (oh, cega ambição!) mil vezes chora,\nPorque não acha bem que o satisfaça.\n\nAquele dorme em paz no chão deitado,\nEste, no ebúrneo² leito precioso,\nNutre, exaspera velador cuidado³.\n\nTriste! Sai do palácio majestoso:\nSe hás-de ser cortesão, mas desgraçado,\nAntes ser camponês e venturoso!\n\n(Bocage. Poemas escolhidos, 1974.)\n\n¹ vilão: camponês.\n² ebúrneo: feito de marfim.\n³ cuidado: preocupação, inquietação.\n\nEstá reescrito em ordem direta o seguinte verso do soneto:",
+    "statementComplete": true
+  },
+  {
+    "number": 12,
+    "topicId": "por_sintaxe",
+    "subject": "Português",
+    "chapter": "Funções Sintáticas Nominais e Vocativo",
+    "title": "O vocativo “Triste!”",
+    "concept": "Vocativo e pontuação; pré-requisito: reconhecer o termo que chama o interlocutor.",
+    "steps": [
+      "Vocativo é o termo usado para chamar ou interpelar alguém ou algo, fora da estrutura da oração.",
+      "Na segunda estrofe, o vocativo é “oh, cega ambição!”, uma apóstrofe à ambição.",
+      "No último terceto, o eu lírico se dirige ao nobre: “Triste! Sai do palácio majestoso”. “Triste” chama o interlocutor, que recebe a ordem “Sai”.",
+      "Esse vocativo está isolado pelo ponto de exclamação. Os dois-pontos aparecem depois, no fim do verso, e não isolam o vocativo.",
+      "Alternativa E."
+    ],
+    "trap": "Responder dois-pontos por causa do fim do verso “Sai do palácio majestoso:”, que vem depois da ordem e não junto ao vocativo.",
+    "retrieval": [
+      "Quem é chamado com “Triste!”?",
+      "Que verbo no imperativo confirma a interpelação?"
+    ],
+    "transfer": "Exercício autoral: identifique o vocativo e o sinal que o isola em “Amigo! Volta antes que anoiteça”.",
+    "criteria": [
+      "O vocativo é “Amigo”.",
+      "Está isolado por ponto de exclamação."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "vírgula."
+      },
+      {
+        "id": "b",
+        "text": "dois-pontos."
+      },
+      {
+        "id": "c",
+        "text": "ponto final."
+      },
+      {
+        "id": "d",
+        "text": "ponto e vírgula."
+      },
+      {
+        "id": "e",
+        "text": "exclamação."
+      }
+    ],
+    "pages": [
+      5
+    ],
+    "statement": "Leia o soneto de Manuel Maria Barbosa du Bocage para responder às questões de 08 a 12.\n\nNos campos o vilão¹ sem sustos passa,\nInquieto na corte o nobre mora;\nO que é ser infeliz aquele ignora,\nEste encontra nas pompas a desgraça.\n\nAquele canta e ri; não se embaraça\nCom essas coisas vãs que o mundo adora;\nEste (oh, cega ambição!) mil vezes chora,\nPorque não acha bem que o satisfaça.\n\nAquele dorme em paz no chão deitado,\nEste, no ebúrneo² leito precioso,\nNutre, exaspera velador cuidado³.\n\nTriste! Sai do palácio majestoso:\nSe hás-de ser cortesão, mas desgraçado,\nAntes ser camponês e venturoso!\n\n(Bocage. Poemas escolhidos, 1974.)\n\n¹ vilão: camponês.\n² ebúrneo: feito de marfim.\n³ cuidado: preocupação, inquietação.\n\nAlém do vocativo que ocorre na segunda estrofe, há no soneto outro vocativo. Esse outro vocativo é isolado pelo seguinte sinal de pontuação:",
+    "statementComplete": true
+  },
+  {
+    "number": 13,
+    "topicId": "por_texto",
+    "subject": "Português",
+    "chapter": "Os Dois Níveis da Leitura",
+    "title": "Do grito ao silêncio da reflexão",
+    "concept": "Inferência de transformação de personagens coletivas; pré-requisito: comparar o antes e o depois do dicionário.",
+    "steps": [
+      "Antes, o português dos alunos era “corta-mato”, de rua, feito de “ruído”, “grito” e “ponta afiada”, ligado ao ódio à ordem.",
+      "Depois do dicionário: “O silêncio, as formas de pensar e julgar, e as escalas de valor foram aprofundados”.",
+      "Pensar, julgar e medir valores com cuidado é ponderação: a reflexão substitui a reação impulsiva.",
+      "Rebeldia era o traço anterior; introversão não é o mesmo que refletir; volubilidade é inconstância; objetividade era justamente a qualidade da frase curta e eficaz de rua.",
+      "Alternativa C."
+    ],
+    "trap": "Escolher objetividade, que descreve o português de rua (“frase curta, intensa, eficaz”), e não o efeito do dicionário.",
+    "retrieval": [
+      "Que palavras descrevem a língua antes do dicionário?",
+      "Que verbos mostram o que foi aprofundado depois?"
+    ],
+    "transfer": "Exercício autoral: um aluno que respondia a tudo com gírias passa a escolher palavras com cuidado depois de ler muito. Nomeie a qualidade adquirida e indique uma evidência.",
+    "criteria": [
+      "Ponderação, ou reflexão.",
+      "Evidência: a escolha cuidadosa das palavras em vez da resposta impulsiva."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "introversão."
+      },
+      {
+        "id": "b",
+        "text": "rebeldia."
+      },
+      {
+        "id": "c",
+        "text": "ponderação."
+      },
+      {
+        "id": "d",
+        "text": "volubilidade."
+      },
+      {
+        "id": "e",
+        "text": "objetividade."
+      }
+    ],
+    "pages": [
+      6,
+      7
+    ],
+    "statement": "Para responder às questões 13 e 14, leia a crônica “Nós, o dicionário e a professora Dina” da escritora angolana Ana Paula Tavares.\n\nO dicionário e a professora Dina entraram nas nossas vidas ao mesmo tempo. Também as palavras tática, guerra, resistência. A professora Dina pretendia domesticar o nosso português corta-mato, infalível nas batalhas de rua, eficaz no nosso ódio à ordem, disciplina. Era um português praticado na rua pedindo de empréstimo às outras línguas palavras, construções, tudo o que pudesse facilitar a frase curta, intensa, eficaz. A professora […] apresentou-nos o Dicionário. A partir daquele dia tal livrinho devia permanecer aberto para sempre nas nossas vidas. A professora Dina acreditava […] que “se olhássemos tempo suficiente para o escuro, acabaríamos por ver aí alguma coisa”. Descobrimos juntos a história dos dicionários e da língua. Fomos à procura da palavra através da “compilação completa ou parcial das unidades léxicas de uma língua (palavras, locuções, afixos) ou de certas categorias dessa língua, organizadas numa certa ordem convencionada, geralmente alfabética, e que fornece, além das definições, informações sobre sinônimos, antônimos, ortografia, pronúncia, classe gramatical e etimologia”. Descobrimos os mais variados dicionários, desde os especializados na linguagem de uma época, ou de um escritor determinado, aos das diferentes áreas do saber. A história da língua tornou-se-nos familiar através da origem das palavras e da sua evolução no tempo.\n\nFomos tomando posse de uma língua que era a nossa língua materna mas da qual só conhecíamos o ruído, o grito, a ponta afiada para ser usada na rua. O silêncio, as formas de pensar e julgar, e as escalas de valor foram aprofundados com a consulta do dicionário. […] Um dicionário, mesmo de recursos simples, oferece palavras e expressões saídas da poeira da memória, que voltam aqui prontas para nosso serviço […]. A linguagem em si não é precisa nem imprecisa. Nós é que a podemos usar de forma menos cuidada, alterando os caminhos que a semântica nos propõe. […] A sugestão continua a ser: mantenham o dicionário sempre aberto, em revisita aos falares e sabores em e da língua portuguesa e de todas as outras que nos rodeiam.\n\n(Ana Paula Tavares. Um rio preso nas mãos, 2019.)\n\nDe acordo com a cronista, o intenso convívio com os dicionários acabou por conferir aos alunos a seguinte qualidade:",
+    "statementComplete": true
+  },
+  {
+    "number": 14,
+    "topicId": "por_norma_culta",
+    "subject": "Português",
+    "chapter": "Processos de Formação de Palavras",
+    "title": "O livrinho querido",
+    "concept": "Valor afetivo do diminutivo; pré-requisito: distinguir tamanho, afeto e desprezo no sufixo -inho.",
+    "steps": [
+      "Procure um sufixo com valor afetivo. O diminutivo -inho pode indicar tamanho, afeto ou desprezo, conforme o contexto.",
+      "“Livrinho” (livro + -inho) refere-se ao dicionário, que devia ficar aberto “para sempre nas nossas vidas”: o tom é de apego e carinho.",
+      "As outras palavras sufixadas não têm valor afetivo: dicionário (-ário), especializados (-izar), familiar (-ar), evolução (-ção) e professora têm sentido neutro.",
+      "Por isso, A é a única em que o sufixo expressa afetividade.",
+      "Alternativa A."
+    ],
+    "trap": "Ler o diminutivo só como tamanho, quando o contexto de admiração pelo dicionário aponta para afeto.",
+    "retrieval": [
+      "Que sufixo forma “livrinho”?",
+      "Que contexto mostra o afeto pelo dicionário?"
+    ],
+    "transfer": "Exercício autoral: indique o valor do diminutivo em “Meu cafezinho da tarde é sagrado” e em “Que filmezinho chato!”.",
+    "criteria": [
+      "Em “cafezinho”, afeto.",
+      "Em “filmezinho”, desprezo, ou valor pejorativo."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "“A partir daquele dia tal livrinho devia permanecer aberto para sempre nas nossas vidas.” (1º parágrafo)"
+      },
+      {
+        "id": "b",
+        "text": "“A sugestão continua a ser: mantenham o dicionário sempre aberto, em revisita aos falares e sabores em e da língua portuguesa e de todas as outras que nos rodeiam.” (2º parágrafo)"
+      },
+      {
+        "id": "c",
+        "text": "“Descobrimos os mais variados dicionários, desde os especializados na linguagem de uma época, ou de um escritor determinado, aos das diferentes áreas do saber.” (1º parágrafo)"
+      },
+      {
+        "id": "d",
+        "text": "“O dicionário e a professora Dina entraram nas nossas vidas ao mesmo tempo.” (1º parágrafo)"
+      },
+      {
+        "id": "e",
+        "text": "“A história da língua tornou-se-nos familiar através da origem das palavras e da sua evolução no tempo.” (1º parágrafo)"
+      }
+    ],
+    "pages": [
+      6,
+      7
+    ],
+    "statement": "Para responder às questões 13 e 14, leia a crônica “Nós, o dicionário e a professora Dina” da escritora angolana Ana Paula Tavares.\n\nO dicionário e a professora Dina entraram nas nossas vidas ao mesmo tempo. Também as palavras tática, guerra, resistência. A professora Dina pretendia domesticar o nosso português corta-mato, infalível nas batalhas de rua, eficaz no nosso ódio à ordem, disciplina. Era um português praticado na rua pedindo de empréstimo às outras línguas palavras, construções, tudo o que pudesse facilitar a frase curta, intensa, eficaz. A professora […] apresentou-nos o Dicionário. A partir daquele dia tal livrinho devia permanecer aberto para sempre nas nossas vidas. A professora Dina acreditava […] que “se olhássemos tempo suficiente para o escuro, acabaríamos por ver aí alguma coisa”. Descobrimos juntos a história dos dicionários e da língua. Fomos à procura da palavra através da “compilação completa ou parcial das unidades léxicas de uma língua (palavras, locuções, afixos) ou de certas categorias dessa língua, organizadas numa certa ordem convencionada, geralmente alfabética, e que fornece, além das definições, informações sobre sinônimos, antônimos, ortografia, pronúncia, classe gramatical e etimologia”. Descobrimos os mais variados dicionários, desde os especializados na linguagem de uma época, ou de um escritor determinado, aos das diferentes áreas do saber. A história da língua tornou-se-nos familiar através da origem das palavras e da sua evolução no tempo.\n\nFomos tomando posse de uma língua que era a nossa língua materna mas da qual só conhecíamos o ruído, o grito, a ponta afiada para ser usada na rua. O silêncio, as formas de pensar e julgar, e as escalas de valor foram aprofundados com a consulta do dicionário. […] Um dicionário, mesmo de recursos simples, oferece palavras e expressões saídas da poeira da memória, que voltam aqui prontas para nosso serviço […]. A linguagem em si não é precisa nem imprecisa. Nós é que a podemos usar de forma menos cuidada, alterando os caminhos que a semântica nos propõe. […] A sugestão continua a ser: mantenham o dicionário sempre aberto, em revisita aos falares e sabores em e da língua portuguesa e de todas as outras que nos rodeiam.\n\n(Ana Paula Tavares. Um rio preso nas mãos, 2019.)\n\nObserva-se o emprego de palavra formada com sufixo que, no contexto, expressa afetividade em:",
+    "statementComplete": true
+  },
+  {
+    "number": 15,
+    "topicId": "por_lit_romantismo_realismo",
+    "subject": "Português",
+    "chapter": "Naturalismo",
+    "title": "Zola e o homem vítima do meio",
+    "concept": "Identificação de movimento literário em texto em inglês; pré-requisito: determinismo naturalista.",
+    "steps": [
+      "O texto define uma forma mais radical de realismo, em que o ser humano é “vítima passiva de forças naturais e do meio social”.",
+      "Os nomes e obras confirmam: Émile Zola, Germinal, Thérèse Raquin, e a pretensão de estudo “científico” de personagens submetidas à fome, ao sexo e à hereditariedade.",
+      "Meio, raça e momento determinando o comportamento é o determinismo do Naturalismo; no Brasil, O cortiço, de Aluísio Azevedo, segue essa linha.",
+      "Romantismo idealiza, Parnasianismo busca a forma perfeita, Simbolismo explora o mistério e a musicalidade, e Modernismo é ruptura do século XX.",
+      "Alternativa A."
+    ],
+    "trap": "Responder romântico por causa do “sexual sensationalism”, que no texto serve à descrição crua dos instintos, e não à idealização.",
+    "retrieval": [
+      "Que expressão em inglês resume o determinismo?",
+      "Que autor francês liderou o movimento?"
+    ],
+    "transfer": "Exercício autoral: um romance mostra uma família pobre que se degrada no cortiço por causa da miséria e do meio. Indique o movimento e dois traços que o justificam.",
+    "criteria": [
+      "Naturalismo.",
+      "Determinismo do meio e personagens vistas como produto de forças biológicas e sociais."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "naturalista."
+      },
+      {
+        "id": "b",
+        "text": "modernista."
+      },
+      {
+        "id": "c",
+        "text": "romântico."
+      },
+      {
+        "id": "d",
+        "text": "parnasiano."
+      },
+      {
+        "id": "e",
+        "text": "simbolista."
+      }
+    ],
+    "pages": [
+      7
+    ],
+    "statement": "A more deliberate kind of realism in novels, stories, and plays, usually involving a view of human beings as passive victims of natural forces and social environment. As a literary movement, was initiated in France by Jules and Edmond Goncourt with their novel Germinie Lacerteux (1865), but it came to be led by Émile Zola, who claimed a “scientific” status for his studies of impoverished characters miserably subjected to hunger, sexual obsession, and hereditary defects in Thérèse Raquin (1867), Germinal (1885), and many other novels. This fiction aspired to a sociological objectivity, offering detailed and fully researched investigations into unexplored corners of modern society, while enlivening this with a new sexual sensationalism.\n\n(Chris Baldick. The concise Oxford dictionary of literary terms, 2001. Adaptado.)\n\nO texto trata do movimento",
+    "statementComplete": true
+  },
+  {
+    "number": 16,
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Taxonomy and Terminology",
+    "title": "O sentido de “bust”",
+    "concept": "Vocabulário pelo contexto; pré-requisito: usar a frase de abertura para definir o título.",
+    "steps": [
+      "O título é “The great global baby bust is under way”. A primeira frase explica: “birth rates are declining more rapidly than expected”.",
+      "“Baby bust” é a forte queda de nascimentos, em oposição a “baby boom”, explosão de nascimentos.",
+      "O sinônimo, no contexto, é “decrease”, diminuição.",
+      "Degradation sugere deterioração de qualidade; flaw é defeito; difference e regeneration não indicam queda.",
+      "Alternativa B."
+    ],
+    "trap": "Escolher degradation, ideia negativa próxima, mas que fala de piora de qualidade, não de redução de número.",
+    "retrieval": [
+      "Que frase do texto define o título?",
+      "Qual o oposto de “baby bust”?"
+    ],
+    "transfer": "Exercício autoral: explique o sentido de “bust” em “After the housing boom came the bust” e traduza a frase.",
+    "criteria": [
+      "“Bust” é colapso ou queda forte, oposto a “boom”.",
+      "Depois da explosão do mercado imobiliário veio o colapso."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "difference."
+      },
+      {
+        "id": "b",
+        "text": "decrease."
+      },
+      {
+        "id": "c",
+        "text": "degradation."
+      },
+      {
+        "id": "d",
+        "text": "flaw."
+      },
+      {
+        "id": "e",
+        "text": "regeneration."
+      }
+    ],
+    "pages": [
+      8
+    ],
+    "statement": "Leia o texto para responder às questões de 16 a 22.\n\nThe great global baby bust is under way\n\nAcross the world, birth rates are declining more rapidly than expected. That worries retired people and policymakers. In 2010, there were 98 nations and territories with fertility rates below 2.1 (known as the replacement rate) according to the United Nations. In 2021, that number had risen to 124, or more than half the countries for which data were available. The world’s 15 largest economies all have fertility rates below the replacement rate.\n\nAs the proportion of children declines, average ages rise, particularly as old people live longer (though the rise in longevity has slowed in recent years: in Britain lifespans are flatlining and in America they are falling). Some long-running demographic trends are changing, too. Educated women have for decades tended to have fewer children. Nevertheless, fertility among the less educated is now falling.\n\n[Gráfico “China, population aged 21-30”, em milhões, de 1950 a 2090, com previsão (forecast) a partir de cerca de 2022. A curva parte de cerca de 85 milhões em 1950, sobe a cerca de 175 milhões por volta de 1980, atinge o pico de cerca de 250 milhões por volta de 1995, cai a cerca de 205 milhões perto de 2005, volta a cerca de 230 milhões por volta de 2012 e desce a cerca de 165 milhões em 2025. Na previsão, há leve alta até cerca de 175 milhões perto de 2038, queda a cerca de 100 milhões por volta de 2050, estabilidade em torno de 100 milhões até 2070 e nova queda até cerca de 65 milhões em 2090. Fonte: United Nations Population Division.]\n\nAll of this poses a huge economic challenge. In parts of the world where birth rates were already low, the shortfall of young employees, who are needed to subsidise the retired, will be felt intensely. In China, the number of workers aged between 21 and 30 has already declined from 232 million in 2012, to 181 million in 2021. By the mid-2050s the United Nations forecasts there will be fewer than 100 million (see chart). China’s one-child — and later two-child — policy has contributed to the country’s decline in young workers. Recent history has shown that it is much more difficult to raise fertility levels than it is to crush them in the first place.\n\n(www.economist.com, 14.06.2023. Adaptado.)\n\nAccording to the information provided by the text, the word “bust”, in the title, can be replaced, without meaning change, by",
+    "statementComplete": true
+  },
+  {
+    "number": 17,
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Taxonomy and Terminology",
+    "title": "A que se refere “that number”",
+    "concept": "Referência anafórica; pré-requisito: identificar o número de países citado antes.",
+    "steps": [
+      "A frase anterior diz que em 2010 havia 98 nações e territórios com fertilidade abaixo de 2.1.",
+      "“That number had risen to 124” significa que esse número de países subiu para 124 em 2021.",
+      "Logo, “that number” retoma 98, a quantidade de países em 2010.",
+      "124 é o novo valor, não o referente; 2.1 é a taxa de reposição; 2021 é o ano; 15 aparece depois, para as maiores economias.",
+      "Alternativa D."
+    ],
+    "trap": "Marcar 124, que é o valor para o qual o número subiu, e não o número retomado.",
+    "retrieval": [
+      "Que número de países aparece em 2010?",
+      "Por que 2.1 não pode ser o referente?"
+    ],
+    "transfer": "Exercício autoral: em “In 2015, 40 students joined the club. By 2020, that figure had doubled”, indique o referente de “that figure” e o novo total.",
+    "criteria": [
+      "“That figure” retoma 40.",
+      "O novo total é 80."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "“124”."
+      },
+      {
+        "id": "b",
+        "text": "“2.1”."
+      },
+      {
+        "id": "c",
+        "text": "“2021”."
+      },
+      {
+        "id": "d",
+        "text": "“98”."
+      },
+      {
+        "id": "e",
+        "text": "“15”."
+      }
+    ],
+    "pages": [
+      8
+    ],
+    "statement": "Leia o texto para responder às questões de 16 a 22.\n\nThe great global baby bust is under way\n\nAcross the world, birth rates are declining more rapidly than expected. That worries retired people and policymakers. In 2010, there were 98 nations and territories with fertility rates below 2.1 (known as the replacement rate) according to the United Nations. In 2021, that number had risen to 124, or more than half the countries for which data were available. The world’s 15 largest economies all have fertility rates below the replacement rate.\n\nAs the proportion of children declines, average ages rise, particularly as old people live longer (though the rise in longevity has slowed in recent years: in Britain lifespans are flatlining and in America they are falling). Some long-running demographic trends are changing, too. Educated women have for decades tended to have fewer children. Nevertheless, fertility among the less educated is now falling.\n\n[Gráfico “China, population aged 21-30”, em milhões, de 1950 a 2090, com previsão (forecast) a partir de cerca de 2022. A curva parte de cerca de 85 milhões em 1950, sobe a cerca de 175 milhões por volta de 1980, atinge o pico de cerca de 250 milhões por volta de 1995, cai a cerca de 205 milhões perto de 2005, volta a cerca de 230 milhões por volta de 2012 e desce a cerca de 165 milhões em 2025. Na previsão, há leve alta até cerca de 175 milhões perto de 2038, queda a cerca de 100 milhões por volta de 2050, estabilidade em torno de 100 milhões até 2070 e nova queda até cerca de 65 milhões em 2090. Fonte: United Nations Population Division.]\n\nAll of this poses a huge economic challenge. In parts of the world where birth rates were already low, the shortfall of young employees, who are needed to subsidise the retired, will be felt intensely. In China, the number of workers aged between 21 and 30 has already declined from 232 million in 2012, to 181 million in 2021. By the mid-2050s the United Nations forecasts there will be fewer than 100 million (see chart). China’s one-child — and later two-child — policy has contributed to the country’s decline in young workers. Recent history has shown that it is much more difficult to raise fertility levels than it is to crush them in the first place.\n\n(www.economist.com, 14.06.2023. Adaptado.)\n\nIn the excerpt from the first paragraph “In 2021, that number had risen to 124”, the underlined expression (that number) refers to",
+    "statementComplete": true
+  },
+  {
+    "number": 18,
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Taxonomy and Terminology",
+    "title": "“As” com valor de causa",
+    "concept": "Conectivos em inglês; pré-requisito: diferenciar “as” causal, temporal e comparativo.",
+    "steps": [
+      "“As” tem vários usos: comparação (as... as), tempo (enquanto) e causa (porque, já que).",
+      "Paráfrase: “a idade média sobe, sobretudo porque os idosos vivem mais”. Viver mais é o motivo do envelhecimento médio.",
+      "Logo, “as” introduz uma causa.",
+      "Não há comparação de igualdade (as tall as), e viver mais não é consequência nem finalidade da subida das idades.",
+      "Alternativa C."
+    ],
+    "trap": "Traduzir “as” sempre como “como” e marcar comparação.",
+    "retrieval": [
+      "Que paráfrase com “porque” confirma a causa?",
+      "Em que construção “as” é comparativo?"
+    ],
+    "transfer": "Exercício autoral: classifique “as” em “As it was raining, we stayed home” e em “She is as tall as her brother”.",
+    "criteria": [
+      "No primeiro, causa.",
+      "No segundo, comparação de igualdade."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "comparação."
+      },
+      {
+        "id": "b",
+        "text": "consequência."
+      },
+      {
+        "id": "c",
+        "text": "causa."
+      },
+      {
+        "id": "d",
+        "text": "alternância."
+      },
+      {
+        "id": "e",
+        "text": "finalidade."
+      }
+    ],
+    "pages": [
+      8
+    ],
+    "statement": "Leia o texto para responder às questões de 16 a 22.\n\nThe great global baby bust is under way\n\nAcross the world, birth rates are declining more rapidly than expected. That worries retired people and policymakers. In 2010, there were 98 nations and territories with fertility rates below 2.1 (known as the replacement rate) according to the United Nations. In 2021, that number had risen to 124, or more than half the countries for which data were available. The world’s 15 largest economies all have fertility rates below the replacement rate.\n\nAs the proportion of children declines, average ages rise, particularly as old people live longer (though the rise in longevity has slowed in recent years: in Britain lifespans are flatlining and in America they are falling). Some long-running demographic trends are changing, too. Educated women have for decades tended to have fewer children. Nevertheless, fertility among the less educated is now falling.\n\n[Gráfico “China, population aged 21-30”, em milhões, de 1950 a 2090, com previsão (forecast) a partir de cerca de 2022. A curva parte de cerca de 85 milhões em 1950, sobe a cerca de 175 milhões por volta de 1980, atinge o pico de cerca de 250 milhões por volta de 1995, cai a cerca de 205 milhões perto de 2005, volta a cerca de 230 milhões por volta de 2012 e desce a cerca de 165 milhões em 2025. Na previsão, há leve alta até cerca de 175 milhões perto de 2038, queda a cerca de 100 milhões por volta de 2050, estabilidade em torno de 100 milhões até 2070 e nova queda até cerca de 65 milhões em 2090. Fonte: United Nations Population Division.]\n\nAll of this poses a huge economic challenge. In parts of the world where birth rates were already low, the shortfall of young employees, who are needed to subsidise the retired, will be felt intensely. In China, the number of workers aged between 21 and 30 has already declined from 232 million in 2012, to 181 million in 2021. By the mid-2050s the United Nations forecasts there will be fewer than 100 million (see chart). China’s one-child — and later two-child — policy has contributed to the country’s decline in young workers. Recent history has shown that it is much more difficult to raise fertility levels than it is to crush them in the first place.\n\n(www.economist.com, 14.06.2023. Adaptado.)\n\nNo trecho do segundo parágrafo “average ages rise, particularly as old people live longer”, o termo sublinhado (as) introduz uma",
+    "statementComplete": true
+  },
+  {
+    "number": 19,
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Taxonomy and Terminology",
+    "title": "A tendência que mudou",
+    "concept": "Mudança de tendência; pré-requisito: identificar o conectivo que marca a novidade.",
+    "steps": [
+      "O texto: “Educated women have for decades tended to have fewer children. Nevertheless, fertility among the less educated is now falling.”",
+      "A tendência antiga: só as mulheres mais escolarizadas tinham menos filhos. A mudança, marcada por “Nevertheless” e “now”: as menos escolarizadas também passaram a ter menos filhos.",
+      "O resultado da mudança é E.",
+      "C descreve a tendência antiga, não a mudança; A, B e D falam de outros assuntos do texto ou de nenhum.",
+      "Alternativa E."
+    ],
+    "trap": "Escolher C, que é a tendência que existia “for decades”, e não o resultado da mudança recente.",
+    "retrieval": [
+      "Que palavras marcam a mudança?",
+      "Qual era a tendência antiga?"
+    ],
+    "transfer": "Exercício autoral: “For years, only big cities had fast internet. However, rural areas are now getting connected too.” Indique a tendência antiga e o resultado da mudança.",
+    "criteria": [
+      "Antiga: só grandes cidades tinham internet rápida.",
+      "Mudança: áreas rurais também passam a ter conexão."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "two children per family to keep the replacement rate."
+      },
+      {
+        "id": "b",
+        "text": "rise in longevity in developing countries."
+      },
+      {
+        "id": "c",
+        "text": "educated women have fewer children."
+      },
+      {
+        "id": "d",
+        "text": "variation in longevity in developed countries."
+      },
+      {
+        "id": "e",
+        "text": "less educated women have fewer children."
+      }
+    ],
+    "pages": [
+      8
+    ],
+    "statement": "Leia o texto para responder às questões de 16 a 22.\n\nThe great global baby bust is under way\n\nAcross the world, birth rates are declining more rapidly than expected. That worries retired people and policymakers. In 2010, there were 98 nations and territories with fertility rates below 2.1 (known as the replacement rate) according to the United Nations. In 2021, that number had risen to 124, or more than half the countries for which data were available. The world’s 15 largest economies all have fertility rates below the replacement rate.\n\nAs the proportion of children declines, average ages rise, particularly as old people live longer (though the rise in longevity has slowed in recent years: in Britain lifespans are flatlining and in America they are falling). Some long-running demographic trends are changing, too. Educated women have for decades tended to have fewer children. Nevertheless, fertility among the less educated is now falling.\n\n[Gráfico “China, population aged 21-30”, em milhões, de 1950 a 2090, com previsão (forecast) a partir de cerca de 2022. A curva parte de cerca de 85 milhões em 1950, sobe a cerca de 175 milhões por volta de 1980, atinge o pico de cerca de 250 milhões por volta de 1995, cai a cerca de 205 milhões perto de 2005, volta a cerca de 230 milhões por volta de 2012 e desce a cerca de 165 milhões em 2025. Na previsão, há leve alta até cerca de 175 milhões perto de 2038, queda a cerca de 100 milhões por volta de 2050, estabilidade em torno de 100 milhões até 2070 e nova queda até cerca de 65 milhões em 2090. Fonte: United Nations Population Division.]\n\nAll of this poses a huge economic challenge. In parts of the world where birth rates were already low, the shortfall of young employees, who are needed to subsidise the retired, will be felt intensely. In China, the number of workers aged between 21 and 30 has already declined from 232 million in 2012, to 181 million in 2021. By the mid-2050s the United Nations forecasts there will be fewer than 100 million (see chart). China’s one-child — and later two-child — policy has contributed to the country’s decline in young workers. Recent history has shown that it is much more difficult to raise fertility levels than it is to crush them in the first place.\n\n(www.economist.com, 14.06.2023. Adaptado.)\n\nAs to women, the text presents a tendency that has recently changed. The result of this change is:",
+    "statementComplete": true
+  },
+  {
+    "number": 20,
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Taxonomy and Terminology",
+    "title": "“Though” e “embora”",
+    "concept": "Conectivo concessivo; pré-requisito: valor de “though” no início de oração.",
+    "steps": [
+      "“Though”, como “although”, introduz concessão: um fato que contrasta com a ideia principal sem anulá-la.",
+      "Contexto: os idosos vivem mais, embora o aumento da longevidade tenha desacelerado nos últimos anos.",
+      "O equivalente é “embora”.",
+      "“Porque” seria “because”; “também”, “too” ou “also”; “sobretudo”, “particularly”, palavra que aparece logo antes no texto.",
+      "Alternativa D."
+    ],
+    "trap": "Confundir “though” com “thought” ou com “through” e perder o valor concessivo.",
+    "retrieval": [
+      "Qual a diferença entre though e although?",
+      "Que fato o trecho concede?"
+    ],
+    "transfer": "Exercício autoral: traduza “Though she was tired, she finished the essay” e indique o valor do conectivo.",
+    "criteria": [
+      "Embora estivesse cansada, ela terminou a redação.",
+      "Valor concessivo."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "senão."
+      },
+      {
+        "id": "b",
+        "text": "também."
+      },
+      {
+        "id": "c",
+        "text": "sobretudo."
+      },
+      {
+        "id": "d",
+        "text": "embora."
+      },
+      {
+        "id": "e",
+        "text": "porque."
+      }
+    ],
+    "pages": [
+      9
+    ],
+    "statement": "Leia o texto para responder às questões de 16 a 22.\n\nThe great global baby bust is under way\n\nAcross the world, birth rates are declining more rapidly than expected. That worries retired people and policymakers. In 2010, there were 98 nations and territories with fertility rates below 2.1 (known as the replacement rate) according to the United Nations. In 2021, that number had risen to 124, or more than half the countries for which data were available. The world’s 15 largest economies all have fertility rates below the replacement rate.\n\nAs the proportion of children declines, average ages rise, particularly as old people live longer (though the rise in longevity has slowed in recent years: in Britain lifespans are flatlining and in America they are falling). Some long-running demographic trends are changing, too. Educated women have for decades tended to have fewer children. Nevertheless, fertility among the less educated is now falling.\n\n[Gráfico “China, population aged 21-30”, em milhões, de 1950 a 2090, com previsão (forecast) a partir de cerca de 2022. A curva parte de cerca de 85 milhões em 1950, sobe a cerca de 175 milhões por volta de 1980, atinge o pico de cerca de 250 milhões por volta de 1995, cai a cerca de 205 milhões perto de 2005, volta a cerca de 230 milhões por volta de 2012 e desce a cerca de 165 milhões em 2025. Na previsão, há leve alta até cerca de 175 milhões perto de 2038, queda a cerca de 100 milhões por volta de 2050, estabilidade em torno de 100 milhões até 2070 e nova queda até cerca de 65 milhões em 2090. Fonte: United Nations Population Division.]\n\nAll of this poses a huge economic challenge. In parts of the world where birth rates were already low, the shortfall of young employees, who are needed to subsidise the retired, will be felt intensely. In China, the number of workers aged between 21 and 30 has already declined from 232 million in 2012, to 181 million in 2021. By the mid-2050s the United Nations forecasts there will be fewer than 100 million (see chart). China’s one-child — and later two-child — policy has contributed to the country’s decline in young workers. Recent history has shown that it is much more difficult to raise fertility levels than it is to crush them in the first place.\n\n(www.economist.com, 14.06.2023. Adaptado.)\n\nNo trecho do segundo parágrafo “though the rise in longevity has slowed in recent years”, o termo sublinhado (though) equivale, em português, a",
+    "statementComplete": true
+  },
+  {
+    "number": 21,
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Taxonomy and Terminology",
+    "title": "Leitura do gráfico da China",
+    "concept": "Leitura de gráfico de linha; pré-requisito: comparar valores em dois pontos do eixo do tempo.",
+    "steps": [
+      "Leia os dois pontos de A: em 1970, a curva está pouco acima de 100 milhões; em 2070, na faixa de previsão, também fica em torno de 100 milhões. A comparação é compatível, e o “might” marca a incerteza da previsão.",
+      "B erra o pico: o máximo ocorre por volta de 1995, não em 2010.",
+      "C ignora a nova alta por volta de 2010; E contradiz a queda depois de 2012, confirmada no texto (232 milhões em 2012, 181 em 2021).",
+      "D falha porque a curva não se estabiliza de vez depois de 2050: fica plana até cerca de 2070 e volta a cair até 2090.",
+      "Alternativa A."
+    ],
+    "trap": "Escolher D por ver o trecho plano entre 2050 e 2070, sem notar a nova queda depois.",
+    "retrieval": [
+      "Qual é o ano aproximado do pico da curva?",
+      "O que acontece depois de 2070?"
+    ],
+    "transfer": "Exercício autoral: num gráfico, as vendas foram 50 em 2010, subiram a 80 em 2015 e devem voltar a 50 em 2030. Escreva, em inglês, uma frase que compare 2010 e 2030.",
+    "criteria": [
+      "Algo como “Sales might be the same in 2030 as in 2010”.",
+      "O modal indica que 2030 é previsão."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "might be the same in 2070 as it was in 1970."
+      },
+      {
+        "id": "b",
+        "text": "has already reached its peak in 2010."
+      },
+      {
+        "id": "c",
+        "text": "has been falling steadily since 2000."
+      },
+      {
+        "id": "d",
+        "text": "should flatten after 2050."
+      },
+      {
+        "id": "e",
+        "text": "has been growing from 2000 to 2023."
+      }
+    ],
+    "pages": [
+      8
+    ],
+    "statement": "Leia o texto para responder às questões de 16 a 22.\n\nThe great global baby bust is under way\n\nAcross the world, birth rates are declining more rapidly than expected. That worries retired people and policymakers. In 2010, there were 98 nations and territories with fertility rates below 2.1 (known as the replacement rate) according to the United Nations. In 2021, that number had risen to 124, or more than half the countries for which data were available. The world’s 15 largest economies all have fertility rates below the replacement rate.\n\nAs the proportion of children declines, average ages rise, particularly as old people live longer (though the rise in longevity has slowed in recent years: in Britain lifespans are flatlining and in America they are falling). Some long-running demographic trends are changing, too. Educated women have for decades tended to have fewer children. Nevertheless, fertility among the less educated is now falling.\n\n[Gráfico “China, population aged 21-30”, em milhões, de 1950 a 2090, com previsão (forecast) a partir de cerca de 2022. A curva parte de cerca de 85 milhões em 1950, sobe a cerca de 175 milhões por volta de 1980, atinge o pico de cerca de 250 milhões por volta de 1995, cai a cerca de 205 milhões perto de 2005, volta a cerca de 230 milhões por volta de 2012 e desce a cerca de 165 milhões em 2025. Na previsão, há leve alta até cerca de 175 milhões perto de 2038, queda a cerca de 100 milhões por volta de 2050, estabilidade em torno de 100 milhões até 2070 e nova queda até cerca de 65 milhões em 2090. Fonte: United Nations Population Division.]\n\nAll of this poses a huge economic challenge. In parts of the world where birth rates were already low, the shortfall of young employees, who are needed to subsidise the retired, will be felt intensely. In China, the number of workers aged between 21 and 30 has already declined from 232 million in 2012, to 181 million in 2021. By the mid-2050s the United Nations forecasts there will be fewer than 100 million (see chart). China’s one-child — and later two-child — policy has contributed to the country’s decline in young workers. Recent history has shown that it is much more difficult to raise fertility levels than it is to crush them in the first place.\n\n(www.economist.com, 14.06.2023. Adaptado.)\n\nAccording to the chart, China’s population aged 21-30",
+    "statementComplete": true
+  },
+  {
+    "number": 22,
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Taxonomy and Terminology",
+    "title": "Por que faltam jovens trabalhadores na China",
+    "concept": "Causa explícita no texto; pré-requisito: separar causa de efeito.",
+    "steps": [
+      "Frase-chave: “China’s one-child — and later two-child — policy has contributed to the country’s decline in young workers”.",
+      "“Has contributed to” indica causa: a política de filho único, e depois de dois filhos, ajudou a reduzir a população jovem.",
+      "O subsídio aos aposentados e o desafio econômico são consequências da escassez de jovens, não causas dela.",
+      "C inverte o texto, que diz ser difícil reverter a fertilidade baixa; D não aparece.",
+      "Alternativa B."
+    ],
+    "trap": "Escolher o desafio econômico, que o texto apresenta como efeito do declínio, e não como seu motivo.",
+    "retrieval": [
+      "Que expressão em inglês indica causa?",
+      "Por que o subsídio aos aposentados é efeito?"
+    ],
+    "transfer": "Exercício autoral: “Heavy rains have contributed to the rise in dengue cases, which now poses a challenge to hospitals.” Identifique a causa e a consequência.",
+    "criteria": [
+      "Causa: as chuvas fortes.",
+      "Consequência: o aumento de casos e o desafio aos hospitais."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "o subsídio aos aposentados."
+      },
+      {
+        "id": "b",
+        "text": "a política de um ou dois filhos."
+      },
+      {
+        "id": "c",
+        "text": "a facilidade em controlar a fertilidade."
+      },
+      {
+        "id": "d",
+        "text": "a falta de empregos."
+      },
+      {
+        "id": "e",
+        "text": "o desafio econômico."
+      }
+    ],
+    "pages": [
+      8
+    ],
+    "statement": "Leia o texto para responder às questões de 16 a 22.\n\nThe great global baby bust is under way\n\nAcross the world, birth rates are declining more rapidly than expected. That worries retired people and policymakers. In 2010, there were 98 nations and territories with fertility rates below 2.1 (known as the replacement rate) according to the United Nations. In 2021, that number had risen to 124, or more than half the countries for which data were available. The world’s 15 largest economies all have fertility rates below the replacement rate.\n\nAs the proportion of children declines, average ages rise, particularly as old people live longer (though the rise in longevity has slowed in recent years: in Britain lifespans are flatlining and in America they are falling). Some long-running demographic trends are changing, too. Educated women have for decades tended to have fewer children. Nevertheless, fertility among the less educated is now falling.\n\n[Gráfico “China, population aged 21-30”, em milhões, de 1950 a 2090, com previsão (forecast) a partir de cerca de 2022. A curva parte de cerca de 85 milhões em 1950, sobe a cerca de 175 milhões por volta de 1980, atinge o pico de cerca de 250 milhões por volta de 1995, cai a cerca de 205 milhões perto de 2005, volta a cerca de 230 milhões por volta de 2012 e desce a cerca de 165 milhões em 2025. Na previsão, há leve alta até cerca de 175 milhões perto de 2038, queda a cerca de 100 milhões por volta de 2050, estabilidade em torno de 100 milhões até 2070 e nova queda até cerca de 65 milhões em 2090. Fonte: United Nations Population Division.]\n\nAll of this poses a huge economic challenge. In parts of the world where birth rates were already low, the shortfall of young employees, who are needed to subsidise the retired, will be felt intensely. In China, the number of workers aged between 21 and 30 has already declined from 232 million in 2012, to 181 million in 2021. By the mid-2050s the United Nations forecasts there will be fewer than 100 million (see chart). China’s one-child — and later two-child — policy has contributed to the country’s decline in young workers. Recent history has shown that it is much more difficult to raise fertility levels than it is to crush them in the first place.\n\n(www.economist.com, 14.06.2023. Adaptado.)\n\nDe acordo com o terceiro parágrafo, um dos motivos para o declínio da população em idade produtiva na China é",
+    "statementComplete": true
+  },
+  {
+    "number": 23,
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Taxonomy and Terminology",
+    "title": "A nota do Editor",
+    "concept": "Finalidade de um gênero; pré-requisito: reconhecer a função da nota de editor.",
+    "steps": [
+      "A nota diz que o título original foi criticado, foi mudado (“We have changed it”) e explica o objetivo do artigo (“Our aim is to draw attention to the structural causes...”).",
+      "Ou seja, explica por que a alteração foi feita e qual é o propósito da matéria: alternativa C.",
+      "A erra: a mudança foi do título antigo, não do novo. D contraria a nota, que diz que as causas estão fora do controle dos trabalhadores.",
+      "B e E não aparecem na nota.",
+      "Alternativa C."
+    ],
+    "trap": "Escolher A por falar de título ofensivo, sem notar que o novo título é o resultado da correção.",
+    "retrieval": [
+      "O que foi mudado e por quê?",
+      "Que frase apresenta o objetivo do artigo?"
+    ],
+    "transfer": "Exercício autoral: uma nota diz “Corrigimos o nome da cidade citada no segundo parágrafo; a matéria trata do aumento de casos de dengue”. Indique as duas funções da nota.",
+    "criteria": [
+      "Explicar a correção feita.",
+      "Reafirmar o assunto e o objetivo da matéria."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "change the new headline of the article because it is inadequate and offensive."
+      },
+      {
+        "id": "b",
+        "text": "point out that the readers might not fully understand the job market in Latin America."
+      },
+      {
+        "id": "c",
+        "text": "explain the reason why an alteration was made and the aim of the article."
+      },
+      {
+        "id": "d",
+        "text": "show that workers in Latin America are slow and do not care about productivity."
+      },
+      {
+        "id": "e",
+        "text": "compare Latin American workers to the American and European standards."
+      }
+    ],
+    "pages": [
+      9
+    ],
+    "statement": "Leia a chamada e o título de uma matéria do The Economist, acompanhados da nota do Editor, para responder às questões de 23 a 25.\n\n[The Economist — The Americas | A land of frustrated workers]\nWhy are Latin American workers so strikingly unproductive?\n\nEditor’s note (June 9th): The original headline in this article attracted criticism for the phrase “A land of useless workers”. We have changed it to make clear that we are analysing the social and economic costs of low productivity. Our aim is to draw attention to the structural causes of low average labour productivity in Latin American countries, including powerful oligopolies that mute competition and a large informal sector which forces many businesses to remain subscale. As the article makes clear, all of this is beyond the control of individual Latin Americans, whose living standards have suffered. We end with a call for better policymaking.\n\n(www.economist.com, 09.06.2023. Adaptado.)\n\nThe Editor’s note published by The Economist intends to",
+    "statementComplete": true
+  },
+  {
+    "number": 24,
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Taxonomy and Terminology",
+    "title": "Por que “useless” ofendeu",
+    "concept": "Valor pejorativo de vocábulo; pré-requisito: traduzir “useless” e avaliar seu efeito.",
+    "steps": [
+      "“Useless” significa inútil, imprestável.",
+      "Chamar os trabalhadores de toda uma região de inúteis desqualifica as pessoas, e não a produtividade.",
+      "Termo que deprecia ou ofende é pejorativo.",
+      "Por isso a revista trocou “useless” por “frustrated” e explicou que as causas são estruturais. Conveniente, trivial, ambíguo e cômico não explicam a crítica.",
+      "Alternativa A."
+    ],
+    "trap": "Escolher ambíguo, embora “useless” tenha um único sentido negativo claro.",
+    "retrieval": [
+      "O que significa “useless”?",
+      "Por que a troca por “frustrated” resolve a crítica?"
+    ],
+    "transfer": "Exercício autoral: um jornal escreve “uma geração de preguiçosos” e depois muda para “uma geração sem oportunidades”. Explique o problema do primeiro título.",
+    "criteria": [
+      "O termo “preguiçosos” é pejorativo e culpa as pessoas.",
+      "O novo título desloca a causa para fatores externos."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "pejorativo."
+      },
+      {
+        "id": "b",
+        "text": "conveniente."
+      },
+      {
+        "id": "c",
+        "text": "trivial."
+      },
+      {
+        "id": "d",
+        "text": "ambíguo."
+      },
+      {
+        "id": "e",
+        "text": "cômico."
+      }
+    ],
+    "pages": [
+      9
+    ],
+    "statement": "Leia a chamada e o título de uma matéria do The Economist, acompanhados da nota do Editor, para responder às questões de 23 a 25.\n\n[The Economist — The Americas | A land of frustrated workers]\nWhy are Latin American workers so strikingly unproductive?\n\nEditor’s note (June 9th): The original headline in this article attracted criticism for the phrase “A land of useless workers”. We have changed it to make clear that we are analysing the social and economic costs of low productivity. Our aim is to draw attention to the structural causes of low average labour productivity in Latin American countries, including powerful oligopolies that mute competition and a large informal sector which forces many businesses to remain subscale. As the article makes clear, all of this is beyond the control of individual Latin Americans, whose living standards have suffered. We end with a call for better policymaking.\n\n(www.economist.com, 09.06.2023. Adaptado.)\n\nA chamada original que consta da nota do Editor, “A land of useless workers”, foi criticada pois o termo “useless” pode ser considerado",
+    "statementComplete": true
+  },
+  {
+    "number": 25,
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Taxonomy and Terminology",
+    "title": "Causas estruturais da baixa produtividade",
+    "concept": "Localização de informação explícita; pré-requisito: traduzir “informal sector” e “subscale”.",
+    "steps": [
+      "A nota cita duas causas: “powerful oligopolies that mute competition” e “a large informal sector which forces many businesses to remain subscale”.",
+      "“Subscale” significa abaixo da escala adequada: o grande setor informal obriga muitas empresas a continuarem pequenas, ou seja, dificulta seu avanço.",
+      "A corresponde a essa segunda causa.",
+      "Os oligopólios aparecem, mas por sufocar a concorrência, não por explorar mão de obra (B) ou deixar de investir (D); salários (C) e padrões internacionais (E) não são citados.",
+      "Alternativa A."
+    ],
+    "trap": "Escolher B ou D porque mencionam os oligopólios, mas atribuindo a eles uma ação que a nota não diz.",
+    "retrieval": [
+      "Quais são as duas causas citadas na nota?",
+      "O que significa “remain subscale”?"
+    ],
+    "transfer": "Exercício autoral: traduza “Red tape forces many startups to remain small” e indique a causa e o efeito.",
+    "criteria": [
+      "A burocracia obriga muitas startups a continuarem pequenas.",
+      "Causa: a burocracia; efeito: as empresas não crescem."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "o setor informal considerável, que acaba dificultando o avanço das empresas."
+      },
+      {
+        "id": "b",
+        "text": "a exploração de mão de obra barata pelos oligopólios poderosos."
+      },
+      {
+        "id": "c",
+        "text": "os baixos salários pagos por falta de concorrência em alguns setores."
+      },
+      {
+        "id": "d",
+        "text": "a falta de investimento em qualificação e modernização por parte de oligopólios."
+      },
+      {
+        "id": "e",
+        "text": "a ineficácia do mercado de trabalho ao tentar atender os padrões internacionais."
+      }
+    ],
+    "pages": [
+      9
+    ],
+    "statement": "Leia a chamada e o título de uma matéria do The Economist, acompanhados da nota do Editor, para responder às questões de 23 a 25.\n\n[The Economist — The Americas | A land of frustrated workers]\nWhy are Latin American workers so strikingly unproductive?\n\nEditor’s note (June 9th): The original headline in this article attracted criticism for the phrase “A land of useless workers”. We have changed it to make clear that we are analysing the social and economic costs of low productivity. Our aim is to draw attention to the structural causes of low average labour productivity in Latin American countries, including powerful oligopolies that mute competition and a large informal sector which forces many businesses to remain subscale. As the article makes clear, all of this is beyond the control of individual Latin Americans, whose living standards have suffered. We end with a call for better policymaking.\n\n(www.economist.com, 09.06.2023. Adaptado.)\n\nDe acordo com a nota do Editor, uma das causas estruturais da baixa produtividade dos trabalhadores na América Latina é:",
+    "statementComplete": true
+  }
+]

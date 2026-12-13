@@ -306232,5 +306232,1338 @@
       "questionNumber": 25
     },
     "explanation": "Gabarito oficial: A · UNIFESP 2022 · V1 · questão 25.\n\nConceito e pré-requisitos\nHumor em tirinha; pré-requisito: entender a ambiguidade de “tablets”.\n\nResolução por etapas\n1. Identificar dados: “How’s that bad?” significa “Por que isso é ruim?”. O “that” retoma a fala imediatamente anterior.\n2. Escolher a estratégia: A fala anterior diz que o médico deu a Shifty uma receita: tomar 2 “tablets” por dia.\n3. Aplicar o conceito: O menino entende tablets como comprimidos e não vê problema numa receita. O terceiro quadro revela o duplo sentido: Shifty leva dois tablets, aparelhos eletrônicos, o que agrava o vício.\n4. Justificar: B, C e D são informações do primeiro quadro, já comentadas; E não aparece na tirinha.\n5. Conferir: Alternativa A.\n\nPadrão de cobrança e pegadinha\nResponder B, o problema de fundo de Shifty, quando o pronome “that” retoma a receita mencionada logo antes.\n\nRevisão ativa — responda sem consultar\n1. O que o pronome “that” retoma?\n2. Quais os dois sentidos de “tablets” na tirinha?\n\nTransferência — Exercício autoral: numa tirinha, alguém diz “The coach told him to hit the books”, e o atleta aparece socando livros. Explique o duplo sentido de “hit the books” que produz o humor.\nCritérios de resposta:\n• Sentido idiomático: estudar com afinco.\n• Sentido literal: bater nos livros, que o personagem executa."
+  },
+  {
+    "id": "unifesp_2024_v1_q01",
+    "topicId": "por_texto",
+    "subject": "Português",
+    "chapter": "Leitura de Textos Cômicos",
+    "prompt": "Examine a tirinha de Caco Galhardo.\n\n[Tirinha “El Diablo”, em três quadros, com diabos vermelhos reunidos. 1º quadro: o chefe diz: “Convoquei esta reunião para discutirmos ideias para o inferno e abafar a crise.”. 2º quadro: um diabo pergunta: “Qual o problema, chefe?”. 3º quadro: o chefe responde: “Nossa taxa de rejeição caiu em 1% nas últimas pesquisas.”]\n\n(Caco Galhardo. Cinco mil anos, 2019.)\n\nNa tirinha, o chefe",
+    "options": [
+      {
+        "id": "a",
+        "text": "acredita que a taxa de rejeição observada nas pesquisas seja um caminho para superar a crise no inferno."
+      },
+      {
+        "id": "b",
+        "text": "pretende reverter a tendência observada nas pesquisas de modo a tornar novamente o inferno um lugar mais atraente."
+      },
+      {
+        "id": "c",
+        "text": "acredita que seja possível superar a crise no inferno se a tendência observada nas pesquisas for mantida."
+      },
+      {
+        "id": "d",
+        "text": "pretende diminuir a taxa de rejeição observada nas pesquisas a partir da discussão de novas ideias para o inferno."
+      },
+      {
+        "id": "e",
+        "text": "acredita que o inferno esteja em crise por conta da diminuição da taxa de rejeição observada nas pesquisas."
+      }
+    ],
+    "correctOptionId": "e",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 3,
+        "url": "/question-media/oficiais/unifesp-2024-v1/p03.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UNIFESP_2024_dia_1_objetiva_V1.pdf",
+      "page": 3,
+      "questionNumber": 1
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2024,
+      "sourceUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2024/Unifesp/FaseUnica_561/prova/prova.pdf",
+      "answerKeyUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2024/Unifesp/FaseUnica_561/gabarito/gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 1
+    },
+    "explanation": "Gabarito oficial: E · UNIFESP 2024 · V1 · questão 1.\n\nConceito e pré-requisitos\nHumor por inversão de valores em tirinha; pré-requisito: perceber que, para o diabo, rejeição é desempenho.\n\nResolução por etapas\n1. Identificar dados: O chefe convoca a reunião para “abafar a crise”, e o motivo aparece só no último quadro: a taxa de rejeição caiu 1%.\n2. Escolher a estratégia: Para uma instituição comum, queda na rejeição seria boa notícia. Para o inferno, ser rejeitado é sinal de sucesso: o humor está nessa inversão.\n3. Aplicar o conceito: Logo, a crise é causada pela diminuição da rejeição, que é o que E afirma.\n4. Justificar: B diz o contrário do desejo do chefe (tornar o inferno atraente); C e D supõem que ele queira manter ou ampliar a queda; A trata a rejeição como caminho de saída, e não como o próprio problema.\n5. Conferir: Alternativa E.\n\nPadrão de cobrança e pegadinha\nLer a tirinha com a lógica de uma empresa comum e marcar D, como se o chefe quisesse diminuir a rejeição.\n\nRevisão ativa — responda sem consultar\n1. Por que uma queda na rejeição é crise para o inferno?\n2. Em que quadro se revela a causa da crise?\n\nTransferência — Exercício autoral: numa tirinha, o dono de uma casa mal-assombrada reclama: “Os visitantes estão saindo daqui calmos e satisfeitos!”. Explique a inversão de valores que produz o humor.\nCritérios de resposta:\n• Para a casa mal-assombrada, sucesso é assustar.\n• A satisfação dos visitantes, normalmente boa notícia, vira fracasso nessa lógica invertida."
+  },
+  {
+    "id": "unifesp_2024_v1_q02",
+    "topicId": "por_lit_romantismo_realismo",
+    "subject": "Português",
+    "chapter": "A Estética Romântica: Prosa",
+    "prompt": "Leia um trecho do romance Memórias de um sargento de milícias, do escritor Manuel Antônio de Almeida, para responder às questões de 02 a 05.\n\nCremos, pelo que temos referido, que para nenhum dos leitores será ainda duvidoso que chegara ao Leonardo a hora de pagar o tributo de que ninguém escapa neste mundo, ainda que para alguns seja ele fácil e leve, e para outros pesado e custoso: o rapaz amava. É escusado dizer a quem.\n\nComo é que a sobrinha de D. Maria, que a princípio tanto desafiara a sua hilaridade por esquisita e feia, lhe viera depois a inspirar amor, é isso segredo do coração do rapaz que nos não é dado penetrar: o fato é que ele a amava, e isto nos basta. Convém lembrar que se pela sorte de um pai se pode augurar¹ a de um filho, o Leonardo em matéria de amor não prometia decerto grande fortuna. E com efeito, logo depois da noite do fogo no Campo², em que as coisas começavam a tomar vulto, principiou a roda a desandar-lhe em quase todos os sentidos. Luisinha, uma vez extinto o entusiasmo que, suscitado pelas emoções que experimentara na noite do fogo, a acordara da sua apatia, voltara de novo ao seu antigo estado: e, como de tudo esquecida, na primeira visita que o barbeiro e o Leonardo fizeram a D. Maria depois desses acontecimentos, nem para este último levantara os olhos; conservara-se de cabeça baixa e olhos no chão.\n\n(Memórias de um sargento de milícias, 2003.)\n\n¹ augurar: adivinhar.\n² fogo no Campo: referência à Festa do Divino (celebração religiosa de origem católica), comemorada com fogos de artifício.\n\nO primeiro parágrafo caracteriza-se, sobretudo, pelo seu viés",
+    "options": [
+      {
+        "id": "a",
+        "text": "nostálgico."
+      },
+      {
+        "id": "b",
+        "text": "histórico."
+      },
+      {
+        "id": "c",
+        "text": "metalinguístico."
+      },
+      {
+        "id": "d",
+        "text": "idealizante."
+      },
+      {
+        "id": "e",
+        "text": "moralizante."
+      }
+    ],
+    "correctOptionId": "c",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 3,
+        "url": "/question-media/oficiais/unifesp-2024-v1/p03.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UNIFESP_2024_dia_1_objetiva_V1.pdf",
+      "page": 3,
+      "questionNumber": 2
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2024,
+      "sourceUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2024/Unifesp/FaseUnica_561/prova/prova.pdf",
+      "answerKeyUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2024/Unifesp/FaseUnica_561/gabarito/gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 2
+    },
+    "explanation": "Gabarito oficial: C · UNIFESP 2024 · V1 · questão 2.\n\nConceito e pré-requisitos\nMetalinguagem na narrativa; pré-requisito: distinguir narrar a história de comentar o próprio ato de narrar.\n\nResolução por etapas\n1. Identificar dados: O parágrafo começa com “Cremos, pelo que temos referido”: o narrador fala do que ele mesmo já contou no livro.\n2. Escolher a estratégia: Ele supõe o que os leitores já perceberam (“para nenhum dos leitores será ainda duvidoso”) e decide o que não precisa dizer (“É escusado dizer a quem”).\n3. Aplicar o conceito: Comentar a própria narração e a relação com o leitor é metalinguagem: o texto fala de si mesmo enquanto se faz.\n4. Justificar: Não há saudade (nostálgico), registro de época (histórico), embelezamento do amor (idealizante) nem lição de moral (moralizante).\n5. Conferir: Alternativa C.\n\nPadrão de cobrança e pegadinha\nEscolher moralizante por causa da sentença geral sobre o “tributo de que ninguém escapa”, que é comentário, não lição.\n\nRevisão ativa — responda sem consultar\n1. Que expressões mostram o narrador comentando a própria narração?\n2. Por que a frase sobre o amor não torna o parágrafo moralizante?\n\nTransferência — Exercício autoral: um narrador escreve “Não vou cansar o leitor com a descrição da casa; basta dizer que era velha”. Identifique o viés do trecho e justifique.\nCritérios de resposta:\n• Viés metalinguístico.\n• O narrador comenta suas escolhas de narração e se dirige ao leitor."
+  },
+  {
+    "id": "unifesp_2024_v1_q03",
+    "topicId": "por_lit_romantismo_realismo",
+    "subject": "Português",
+    "chapter": "A Estética Romântica: Prosa",
+    "prompt": "Leia um trecho do romance Memórias de um sargento de milícias, do escritor Manuel Antônio de Almeida, para responder às questões de 02 a 05.\n\nCremos, pelo que temos referido, que para nenhum dos leitores será ainda duvidoso que chegara ao Leonardo a hora de pagar o tributo de que ninguém escapa neste mundo, ainda que para alguns seja ele fácil e leve, e para outros pesado e custoso: o rapaz amava. É escusado dizer a quem.\n\nComo é que a sobrinha de D. Maria, que a princípio tanto desafiara a sua hilaridade por esquisita e feia, lhe viera depois a inspirar amor, é isso segredo do coração do rapaz que nos não é dado penetrar: o fato é que ele a amava, e isto nos basta. Convém lembrar que se pela sorte de um pai se pode augurar¹ a de um filho, o Leonardo em matéria de amor não prometia decerto grande fortuna. E com efeito, logo depois da noite do fogo no Campo², em que as coisas começavam a tomar vulto, principiou a roda a desandar-lhe em quase todos os sentidos. Luisinha, uma vez extinto o entusiasmo que, suscitado pelas emoções que experimentara na noite do fogo, a acordara da sua apatia, voltara de novo ao seu antigo estado: e, como de tudo esquecida, na primeira visita que o barbeiro e o Leonardo fizeram a D. Maria depois desses acontecimentos, nem para este último levantara os olhos; conservara-se de cabeça baixa e olhos no chão.\n\n(Memórias de um sargento de milícias, 2003.)\n\n¹ augurar: adivinhar.\n² fogo no Campo: referência à Festa do Divino (celebração religiosa de origem católica), comemorada com fogos de artifício.\n\nA não onisciência do narrador das Memórias de um sargento de milícias está bem exemplificada no seguinte trecho:",
+    "options": [
+      {
+        "id": "a",
+        "text": "“é isso segredo do coração do rapaz que nos não é dado penetrar” (2º parágrafo)."
+      },
+      {
+        "id": "b",
+        "text": "“É escusado dizer a quem” (1º parágrafo)."
+      },
+      {
+        "id": "c",
+        "text": "“o fato é que ele a amava, e isto nos basta” (2º parágrafo)."
+      },
+      {
+        "id": "d",
+        "text": "“pela sorte de um pai se pode augurar a de um filho” (2º parágrafo)."
+      },
+      {
+        "id": "e",
+        "text": "“principiou a roda a desandar-lhe em quase todos os sentidos” (2º parágrafo)."
+      }
+    ],
+    "correctOptionId": "a",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 3,
+        "url": "/question-media/oficiais/unifesp-2024-v1/p03.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UNIFESP_2024_dia_1_objetiva_V1.pdf",
+      "page": 3,
+      "questionNumber": 3
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2024,
+      "sourceUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2024/Unifesp/FaseUnica_561/prova/prova.pdf",
+      "answerKeyUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2024/Unifesp/FaseUnica_561/gabarito/gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 3
+    },
+    "explanation": "Gabarito oficial: A · UNIFESP 2024 · V1 · questão 3.\n\nConceito e pré-requisitos\nLimites do foco narrativo; pré-requisito: diferenciar omissão deliberada de ignorância declarada.\n\nResolução por etapas\n1. Identificar dados: Narrador onisciente sabe tudo, inclusive o que se passa dentro das personagens. Não onisciência é admitir que algo escapa ao seu conhecimento.\n2. Escolher a estratégia: Em A, o narrador declara que o coração do rapaz é um segredo que “nos não é dado penetrar”: ele não tem acesso à mudança de sentimento de Leonardo.\n3. Aplicar o conceito: B e C são escolhas de não dizer ou de se contentar com o fato; o narrador sabe, apenas não desenvolve.\n4. Justificar: D é uma máxima geral e E descreve a má sorte do rapaz; nenhuma das duas fala dos limites do saber do narrador.\n5. Conferir: Alternativa A.\n\nPadrão de cobrança e pegadinha\nConfundir omissão voluntária (“É escusado dizer”) com falta de conhecimento.\n\nRevisão ativa — responda sem consultar\n1. Qual a diferença entre não dizer e não saber?\n2. Que verbo em A indica o limite do narrador?\n\nTransferência — Exercício autoral: classifique quanto ao saber do narrador: “Por que ela chorou, nunca soube” e “Não direi o nome dele, que o leitor já adivinhou”.\nCritérios de resposta:\n• A primeira mostra limite de conhecimento.\n• A segunda é omissão deliberada de quem sabe."
+  },
+  {
+    "id": "unifesp_2024_v1_q04",
+    "topicId": "por_sintaxe",
+    "subject": "Português",
+    "chapter": "Orações Adverbiais",
+    "prompt": "Leia um trecho do romance Memórias de um sargento de milícias, do escritor Manuel Antônio de Almeida, para responder às questões de 02 a 05.\n\nCremos, pelo que temos referido, que para nenhum dos leitores será ainda duvidoso que chegara ao Leonardo a hora de pagar o tributo de que ninguém escapa neste mundo, ainda que para alguns seja ele fácil e leve, e para outros pesado e custoso: o rapaz amava. É escusado dizer a quem.\n\nComo é que a sobrinha de D. Maria, que a princípio tanto desafiara a sua hilaridade por esquisita e feia, lhe viera depois a inspirar amor, é isso segredo do coração do rapaz que nos não é dado penetrar: o fato é que ele a amava, e isto nos basta. Convém lembrar que se pela sorte de um pai se pode augurar¹ a de um filho, o Leonardo em matéria de amor não prometia decerto grande fortuna. E com efeito, logo depois da noite do fogo no Campo², em que as coisas começavam a tomar vulto, principiou a roda a desandar-lhe em quase todos os sentidos. Luisinha, uma vez extinto o entusiasmo que, suscitado pelas emoções que experimentara na noite do fogo, a acordara da sua apatia, voltara de novo ao seu antigo estado: e, como de tudo esquecida, na primeira visita que o barbeiro e o Leonardo fizeram a D. Maria depois desses acontecimentos, nem para este último levantara os olhos; conservara-se de cabeça baixa e olhos no chão.\n\n(Memórias de um sargento de milícias, 2003.)\n\n¹ augurar: adivinhar.\n² fogo no Campo: referência à Festa do Divino (celebração religiosa de origem católica), comemorada com fogos de artifício.\n\n“chegara ao Leonardo a hora de pagar o tributo de que ninguém escapa neste mundo, ainda que para alguns seja ele fácil e leve, e para outros pesado e custoso” (1º parágrafo)\n\nEm relação ao trecho que o antecede, o trecho sublinhado (ainda que para alguns seja ele fácil e leve, e para outros pesado e custoso) expressa ideia de",
+    "options": [
+      {
+        "id": "a",
+        "text": "comparação."
+      },
+      {
+        "id": "b",
+        "text": "condição."
+      },
+      {
+        "id": "c",
+        "text": "concessão."
+      },
+      {
+        "id": "d",
+        "text": "consequência."
+      },
+      {
+        "id": "e",
+        "text": "causa."
+      }
+    ],
+    "correctOptionId": "c",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 4,
+        "url": "/question-media/oficiais/unifesp-2024-v1/p04.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UNIFESP_2024_dia_1_objetiva_V1.pdf",
+      "page": 4,
+      "questionNumber": 4
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2024,
+      "sourceUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2024/Unifesp/FaseUnica_561/prova/prova.pdf",
+      "answerKeyUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2024/Unifesp/FaseUnica_561/gabarito/gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 4
+    },
+    "explanation": "Gabarito oficial: C · UNIFESP 2024 · V1 · questão 4.\n\nConceito e pré-requisitos\nValor semântico de oração adverbial; pré-requisito: reconhecer a locução “ainda que”.\n\nResolução por etapas\n1. Identificar dados: A locução “ainda que”, com verbo no subjuntivo (seja), é típica da oração concessiva.\n2. Escolher a estratégia: Teste: “ninguém escapa do amor, embora para uns ele seja leve e para outros pesado”. O sentido se mantém.\n3. Aplicar o conceito: A concessiva apresenta um fato que poderia contrariar a ideia principal, mas não a impede: seja leve ou pesado, todos pagam o tributo.\n4. Justificar: Há um contraste interno (fácil × pesado), mas ele não é comparação; não há condição, causa nem consequência.\n5. Conferir: Alternativa C.\n\nPadrão de cobrança e pegadinha\nVer comparação por causa dos pares “fácil e leve” × “pesado e custoso”, ignorando a conjunção que articula as orações.\n\nRevisão ativa — responda sem consultar\n1. Que locução introduz o trecho e qual seu valor?\n2. Que paráfrase com “embora” confirma a resposta?\n\nTransferência — Exercício autoral: classifique a oração em “Ainda que estude pouco, ela passa nas provas” e reescreva-a com outra conjunção de mesmo valor.\nCritérios de resposta:\n• Valor concessivo.\n• Reescrita com “embora”, “mesmo que” ou “conquanto”, com verbo no subjuntivo."
+  },
+  {
+    "id": "unifesp_2024_v1_q05",
+    "topicId": "por_sintaxe",
+    "subject": "Português",
+    "chapter": "Tipos de Sujeito",
+    "prompt": "Leia um trecho do romance Memórias de um sargento de milícias, do escritor Manuel Antônio de Almeida, para responder às questões de 02 a 05.\n\nCremos, pelo que temos referido, que para nenhum dos leitores será ainda duvidoso que chegara ao Leonardo a hora de pagar o tributo de que ninguém escapa neste mundo, ainda que para alguns seja ele fácil e leve, e para outros pesado e custoso: o rapaz amava. É escusado dizer a quem.\n\nComo é que a sobrinha de D. Maria, que a princípio tanto desafiara a sua hilaridade por esquisita e feia, lhe viera depois a inspirar amor, é isso segredo do coração do rapaz que nos não é dado penetrar: o fato é que ele a amava, e isto nos basta. Convém lembrar que se pela sorte de um pai se pode augurar¹ a de um filho, o Leonardo em matéria de amor não prometia decerto grande fortuna. E com efeito, logo depois da noite do fogo no Campo², em que as coisas começavam a tomar vulto, principiou a roda a desandar-lhe em quase todos os sentidos. Luisinha, uma vez extinto o entusiasmo que, suscitado pelas emoções que experimentara na noite do fogo, a acordara da sua apatia, voltara de novo ao seu antigo estado: e, como de tudo esquecida, na primeira visita que o barbeiro e o Leonardo fizeram a D. Maria depois desses acontecimentos, nem para este último levantara os olhos; conservara-se de cabeça baixa e olhos no chão.\n\n(Memórias de um sargento de milícias, 2003.)\n\n¹ augurar: adivinhar.\n² fogo no Campo: referência à Festa do Divino (celebração religiosa de origem católica), comemorada com fogos de artifício.\n\nA expressão sublinhada em “É escusado dizer a quem” (dizer a quem) (1º parágrafo) exerce a mesma função sintática daquela sublinhada em:\n\n(Expressões sublinhadas nas alternativas: A, “a roda”; B, “neste mundo”; C, “grande fortuna”; D, “ao seu antigo estado”; E, “ao Leonardo”.)",
+    "options": [
+      {
+        "id": "a",
+        "text": "“principiou a roda a desandar-lhe em quase todos os sentidos” (2º parágrafo)."
+      },
+      {
+        "id": "b",
+        "text": "“ninguém escapa neste mundo” (1º parágrafo)."
+      },
+      {
+        "id": "c",
+        "text": "“o Leonardo em matéria de amor não prometia decerto grande fortuna” (2º parágrafo)."
+      },
+      {
+        "id": "d",
+        "text": "“Luisinha […] voltara de novo ao seu antigo estado” (2º parágrafo)."
+      },
+      {
+        "id": "e",
+        "text": "“chegara ao Leonardo a hora de pagar o tributo” (1º parágrafo)."
+      }
+    ],
+    "correctOptionId": "a",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 4,
+        "url": "/question-media/oficiais/unifesp-2024-v1/p04.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UNIFESP_2024_dia_1_objetiva_V1.pdf",
+      "page": 4,
+      "questionNumber": 5
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2024,
+      "sourceUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2024/Unifesp/FaseUnica_561/prova/prova.pdf",
+      "answerKeyUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2024/Unifesp/FaseUnica_561/gabarito/gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 5
+    },
+    "explanation": "Gabarito oficial: A · UNIFESP 2024 · V1 · questão 5.\n\nConceito e pré-requisitos\nSujeito oracional e sujeito posposto; pré-requisito: perguntar ao verbo “o que é?” ou “quem?”.\n\nResolução por etapas\n1. Identificar dados: Pergunte ao verbo: o que é escusado? “Dizer a quem”. A oração infinitiva é o sujeito de “é escusado”, posposto ao verbo.\n2. Escolher a estratégia: Em A, o que principiou a desandar? “A roda”. É o sujeito, também posposto ao verbo.\n3. Aplicar o conceito: B é adjunto adverbial de lugar; C é objeto direto de “prometia”; D é complemento de “voltara”, de valor adverbial.\n4. Justificar: E é a armadilha: em “chegara ao Leonardo a hora”, o sujeito é “a hora”; “ao Leonardo” é complemento introduzido por preposição.\n5. Conferir: Alternativa A.\n\nPadrão de cobrança e pegadinha\nTomar “ao Leonardo” por sujeito porque é a personagem, sem notar a preposição e que quem chega é “a hora”.\n\nRevisão ativa — responda sem consultar\n1. Que pergunta ao verbo revela o sujeito em cada frase?\n2. Por que um termo preposicionado não pode ser sujeito?\n\nTransferência — Exercício autoral: indique o sujeito em “Faltou ao time uma boa defesa” e em “É preciso estudar mais”.\nCritérios de resposta:\n• “Uma boa defesa” é sujeito posposto; “ao time” é complemento.\n• “Estudar mais” é sujeito oracional de “é preciso”."
+  },
+  {
+    "id": "unifesp_2024_v1_q06",
+    "topicId": "por_texto",
+    "subject": "Português",
+    "chapter": "Figuras de Linguagem",
+    "prompt": "Examine o meme publicado pelo perfil “Art Memes Central” no Instagram, em 17.05.2023.\n\n[Meme: ilustração de um saque viking. Uma casa pega fogo ao fundo; vikings armados carregam baús, sacos e objetos de valor rumo aos barcos na praia, enquanto moradores aparecem caídos no chão. Legenda: “Good Vikings save valuables from a burning house, while lazy locals are chilling on the grass”.]\n\nNa construção de seu sentido, o meme explora fundamentalmente o seguinte recurso expressivo:",
+    "options": [
+      {
+        "id": "a",
+        "text": "pleonasmo."
+      },
+      {
+        "id": "b",
+        "text": "ironia."
+      },
+      {
+        "id": "c",
+        "text": "personificação."
+      },
+      {
+        "id": "d",
+        "text": "paradoxo."
+      },
+      {
+        "id": "e",
+        "text": "ambiguidade."
+      }
+    ],
+    "correctOptionId": "b",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 4,
+        "url": "/question-media/oficiais/unifesp-2024-v1/p04.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UNIFESP_2024_dia_1_objetiva_V1.pdf",
+      "page": 4,
+      "questionNumber": 6
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2024,
+      "sourceUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2024/Unifesp/FaseUnica_561/prova/prova.pdf",
+      "answerKeyUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2024/Unifesp/FaseUnica_561/gabarito/gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 6
+    },
+    "explanation": "Gabarito oficial: B · UNIFESP 2024 · V1 · questão 6.\n\nConceito e pré-requisitos\nIronia em meme; pré-requisito: confrontar legenda e imagem.\n\nResolução por etapas\n1. Identificar dados: A legenda diz: “Bons vikings salvam objetos de valor de uma casa em chamas, enquanto moradores preguiçosos relaxam na grama”.\n2. Escolher a estratégia: A imagem mostra o oposto: um saque, com a casa incendiada pelos invasores e os moradores caídos, feridos ou mortos.\n3. Aplicar o conceito: Dizer o contrário do que se quer significar, esperando que o leitor perceba, é ironia: chamar saqueadores de “bons” e vítimas de “preguiçosas”.\n4. Justificar: Não há repetição de ideia (pleonasmo), ser inanimado com traço humano (personificação), contradição lógica numa expressão (paradoxo) nem palavra com dois sentidos sustentando o efeito (ambiguidade).\n5. Conferir: Alternativa B.\n\nPadrão de cobrança e pegadinha\nMarcar paradoxo pela contradição entre texto e imagem, quando ela é justamente o mecanismo da ironia.\n\nRevisão ativa — responda sem consultar\n1. O que a imagem mostra de fato?\n2. Que palavras da legenda invertem a avaliação da cena?\n\nTransferência — Exercício autoral: a foto de um carro amassado contra um poste tem a legenda “Estacionamento perfeito”. Identifique o recurso e explique a relação entre imagem e texto.\nCritérios de resposta:\n• Ironia.\n• A legenda elogia o que a imagem mostra como desastre."
+  },
+  {
+    "id": "unifesp_2024_v1_q07",
+    "topicId": "por_lit_contemporanea",
+    "subject": "Português",
+    "chapter": "Guimarães Rosa",
+    "prompt": "Nota-se em sua obra um sentido de aprofundamento das coisas e dos seres e um uso experimental do idioma que se opõem, de certa forma, aos escritos mais característicos da prosa regionalista, tendendo a superar tanto o mero pitoresco quanto o realismo documental. Por outro lado, embora revele um notável e incomum domínio artesanal, sua linguagem não se confunde com a dos estilistas da Língua. O seu palavreado diferente não é constituído propriamente de vocábulos “difíceis” ou desusados, mas de recriações e invenções forjadas a partir das virtualidades do idioma, que levam o leitor a constantes descobertas. Com seu léxico e sua sintaxe peculiares, não canônicos, mas coerentemente articulados, esse(a) autor(a) nos força a uma experiência viva com a linguagem.\n\n(José Paulo Paes e Massaud Moisés (orgs.). Pequeno dicionário de literatura brasileira, 1980. Adaptado.)\n\nTal comentário refere-se a",
+    "options": [
+      {
+        "id": "a",
+        "text": "Clarice Lispector."
+      },
+      {
+        "id": "b",
+        "text": "Machado de Assis."
+      },
+      {
+        "id": "c",
+        "text": "Euclides da Cunha."
+      },
+      {
+        "id": "d",
+        "text": "Graciliano Ramos."
+      },
+      {
+        "id": "e",
+        "text": "João Guimarães Rosa."
+      }
+    ],
+    "correctOptionId": "e",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 5,
+        "url": "/question-media/oficiais/unifesp-2024-v1/p05.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UNIFESP_2024_dia_1_objetiva_V1.pdf",
+      "page": 5,
+      "questionNumber": 7
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2024,
+      "sourceUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2024/Unifesp/FaseUnica_561/prova/prova.pdf",
+      "answerKeyUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2024/Unifesp/FaseUnica_561/gabarito/gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 7
+    },
+    "explanation": "Gabarito oficial: E · UNIFESP 2024 · V1 · questão 7.\n\nConceito e pré-requisitos\nIdentificação de autor por sua linguagem; pré-requisito: lembrar o neologismo como marca de Rosa.\n\nResolução por etapas\n1. Identificar dados: Reúna as pistas: obra ligada à prosa regionalista, mas que a supera; uso experimental do idioma; palavras recriadas e inventadas a partir das “virtualidades do idioma”; sintaxe não canônica.\n2. Escolher a estratégia: Esse é o retrato de Guimarães Rosa: o sertão de Grande sertão: veredas e Sagarana, contado com neologismos e sintaxe reinventada.\n3. Aplicar o conceito: Graciliano também é regionalista, mas com linguagem seca, enxuta e de norma culta. Euclides usa vocabulário técnico e difícil, que o texto diz não ser o caso.\n4. Justificar: Clarice é experimental, mas na introspecção urbana, não em diálogo com o regionalismo; Machado é o estilista clássico da língua.\n5. Conferir: Alternativa E.\n\nPadrão de cobrança e pegadinha\nEscolher Graciliano Ramos pela ligação com o regionalismo, ignorando que sua marca é a contenção, e não a invenção de palavras.\n\nRevisão ativa — responda sem consultar\n1. Que pista liga o autor ao regionalismo?\n2. Por que o “palavreado diferente” exclui Euclides da Cunha?\n\nTransferência — Exercício autoral: explique por que “nonada” e “sozinhez” servem de exemplo de “recriações forjadas a partir das virtualidades do idioma”.\nCritérios de resposta:\n• São palavras criadas com recursos da própria língua portuguesa.\n• Não são termos raros ou arcaicos, e sim invenções compreensíveis pelo leitor."
+  },
+  {
+    "id": "unifesp_2024_v1_q08",
+    "topicId": "por_lit_classica_barroca",
+    "subject": "Português",
+    "chapter": "A Estética Neoclássica",
+    "prompt": "Leia o soneto de Manuel Maria Barbosa du Bocage para responder às questões de 08 a 12.\n\nNos campos o vilão¹ sem sustos passa,\nInquieto na corte o nobre mora;\nO que é ser infeliz aquele ignora,\nEste encontra nas pompas a desgraça.\n\nAquele canta e ri; não se embaraça\nCom essas coisas vãs que o mundo adora;\nEste (oh, cega ambição!) mil vezes chora,\nPorque não acha bem que o satisfaça.\n\nAquele dorme em paz no chão deitado,\nEste, no ebúrneo² leito precioso,\nNutre, exaspera velador cuidado³.\n\nTriste! Sai do palácio majestoso:\nSe hás-de ser cortesão, mas desgraçado,\nAntes ser camponês e venturoso!\n\n(Bocage. Poemas escolhidos, 1974.)\n\n¹ vilão: camponês.\n² ebúrneo: feito de marfim.\n³ cuidado: preocupação, inquietação.\n\nO soneto explora, sobretudo, o seguinte tópico neoclássico:",
+    "options": [
+      {
+        "id": "a",
+        "text": "locus horrendus (lugar horrível)."
+      },
+      {
+        "id": "b",
+        "text": "locus amoenus (lugar aprazível)."
+      },
+      {
+        "id": "c",
+        "text": "fugere urbem (fugir da cidade)."
+      },
+      {
+        "id": "d",
+        "text": "memento mori (lembra da morte)."
+      },
+      {
+        "id": "e",
+        "text": "carpe diem (aproveita o momento)."
+      }
+    ],
+    "correctOptionId": "c",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 5,
+        "url": "/question-media/oficiais/unifesp-2024-v1/p05.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UNIFESP_2024_dia_1_objetiva_V1.pdf",
+      "page": 5,
+      "questionNumber": 8
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2024,
+      "sourceUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2024/Unifesp/FaseUnica_561/prova/prova.pdf",
+      "answerKeyUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2024/Unifesp/FaseUnica_561/gabarito/gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 8
+    },
+    "explanation": "Gabarito oficial: C · UNIFESP 2024 · V1 · questão 8.\n\nConceito e pré-requisitos\nTópicos neoclássicos; pré-requisito: distinguir descrever um lugar e defender a saída da cidade.\n\nResolução por etapas\n1. Identificar dados: O soneto opõe o camponês (vilão), que vive em paz no campo, ao nobre, que sofre na corte apesar do luxo.\n2. Escolher a estratégia: O último terceto dá a conclusão em forma de conselho: “Sai do palácio majestoso”, “Antes ser camponês e venturoso!”.\n3. Aplicar o conceito: A recomendação de abandonar a cidade e a corte pela vida simples do campo é o fugere urbem.\n4. Justificar: O campo não é descrito em detalhe, então locus amoenus não é o centro; não há lugar horrível, lembrança da morte nem convite a aproveitar o instante.\n5. Conferir: Alternativa C.\n\nPadrão de cobrança e pegadinha\nEscolher locus amoenus por haver campo no poema, quando o soneto não descreve a paisagem e sim aconselha a fuga da corte.\n\nRevisão ativa — responda sem consultar\n1. Que verso dá a ordem de deixar o palácio?\n2. Por que o campo aqui é mais um modo de vida que uma paisagem?\n\nTransferência — Exercício autoral: num poema árcade, o pastor diz “Deixa a cidade e seus vãos cuidados; vem viver comigo à sombra das faias”. Identifique o tópico e o verso que o expressa.\nCritérios de resposta:\n• Fugere urbem.\n• O convite a deixar a cidade pela vida simples no campo."
+  },
+  {
+    "id": "unifesp_2024_v1_q09",
+    "topicId": "por_texto",
+    "subject": "Português",
+    "chapter": "Figuras de Linguagem",
+    "prompt": "Leia o soneto de Manuel Maria Barbosa du Bocage para responder às questões de 08 a 12.\n\nNos campos o vilão¹ sem sustos passa,\nInquieto na corte o nobre mora;\nO que é ser infeliz aquele ignora,\nEste encontra nas pompas a desgraça.\n\nAquele canta e ri; não se embaraça\nCom essas coisas vãs que o mundo adora;\nEste (oh, cega ambição!) mil vezes chora,\nPorque não acha bem que o satisfaça.\n\nAquele dorme em paz no chão deitado,\nEste, no ebúrneo² leito precioso,\nNutre, exaspera velador cuidado³.\n\nTriste! Sai do palácio majestoso:\nSe hás-de ser cortesão, mas desgraçado,\nAntes ser camponês e venturoso!\n\n(Bocage. Poemas escolhidos, 1974.)\n\n¹ vilão: camponês.\n² ebúrneo: feito de marfim.\n³ cuidado: preocupação, inquietação.\n\nO eu lírico lança mão do recurso retórico conhecido como hipérbole no seguinte verso:",
+    "options": [
+      {
+        "id": "a",
+        "text": "“Nos campos o vilão sem sustos passa,” (1ª estrofe)"
+      },
+      {
+        "id": "b",
+        "text": "“Triste! Sai do palácio majestoso:” (4ª estrofe)"
+      },
+      {
+        "id": "c",
+        "text": "“Inquieto na corte o nobre mora;” (1ª estrofe)"
+      },
+      {
+        "id": "d",
+        "text": "“Este (oh, cega ambição!) mil vezes chora,” (2ª estrofe)"
+      },
+      {
+        "id": "e",
+        "text": "“Antes ser camponês e venturoso!” (4ª estrofe)"
+      }
+    ],
+    "correctOptionId": "d",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 5,
+        "url": "/question-media/oficiais/unifesp-2024-v1/p05.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UNIFESP_2024_dia_1_objetiva_V1.pdf",
+      "page": 5,
+      "questionNumber": 9
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2024,
+      "sourceUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2024/Unifesp/FaseUnica_561/prova/prova.pdf",
+      "answerKeyUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2024/Unifesp/FaseUnica_561/gabarito/gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 9
+    },
+    "explanation": "Gabarito oficial: D · UNIFESP 2024 · V1 · questão 9.\n\nConceito e pré-requisitos\nHipérbole; pré-requisito: distinguir exagero expressivo de afirmação literal.\n\nResolução por etapas\n1. Identificar dados: Hipérbole é o exagero intencional para intensificar uma ideia.\n2. Escolher a estratégia: “Mil vezes chora” não é uma contagem: o número exagerado expressa o sofrimento contínuo do nobre ambicioso.\n3. Aplicar o conceito: A e C descrevem estados (sem sustos, inquieto) sem exagero; B é apóstrofe e ordem; E é uma preferência.\n4. Justificar: No mesmo verso, “cega ambição” é metáfora, mas a hipérbole está em “mil vezes”.\n5. Conferir: Alternativa D.\n\nPadrão de cobrança e pegadinha\nProcurar exagero em “palácio majestoso”, que é só adjetivação, e não aumento intencional de quantidade ou intensidade.\n\nRevisão ativa — responda sem consultar\n1. Que expressão numérica não deve ser lida literalmente?\n2. Que outra figura aparece no mesmo verso?\n\nTransferência — Exercício autoral: identifique a hipérbole e diga o que ela intensifica em “Já te disse um milhão de vezes que a porta fica trancada”.\nCritérios de resposta:\n• “Um milhão de vezes” é hipérbole.\n• Intensifica a repetição e a impaciência de quem fala."
+  },
+  {
+    "id": "unifesp_2024_v1_q10",
+    "topicId": "por_norma_culta",
+    "subject": "Português",
+    "chapter": "Pronomes",
+    "prompt": "Leia o soneto de Manuel Maria Barbosa du Bocage para responder às questões de 08 a 12.\n\nNos campos o vilão¹ sem sustos passa,\nInquieto na corte o nobre mora;\nO que é ser infeliz aquele ignora,\nEste encontra nas pompas a desgraça.\n\nAquele canta e ri; não se embaraça\nCom essas coisas vãs que o mundo adora;\nEste (oh, cega ambição!) mil vezes chora,\nPorque não acha bem que o satisfaça.\n\nAquele dorme em paz no chão deitado,\nEste, no ebúrneo² leito precioso,\nNutre, exaspera velador cuidado³.\n\nTriste! Sai do palácio majestoso:\nSe hás-de ser cortesão, mas desgraçado,\nAntes ser camponês e venturoso!\n\n(Bocage. Poemas escolhidos, 1974.)\n\n¹ vilão: camponês.\n² ebúrneo: feito de marfim.\n³ cuidado: preocupação, inquietação.\n\nConsiderando o contexto, os termos sublinhados na segunda estrofe do soneto referem-se, respectivamente, a\n\n(Termos sublinhados na segunda estrofe, nesta ordem: “se”, em “não se embaraça”; “que”, em “coisas vãs que o mundo adora”; “que”, em “bem que o satisfaça”; “o”, em “que o satisfaça”.)",
+    "options": [
+      {
+        "id": "a",
+        "text": "vilão, “o mundo”, “bem” e nobre."
+      },
+      {
+        "id": "b",
+        "text": "nobre, “essas coisas vãs”, “bem” e vilão."
+      },
+      {
+        "id": "c",
+        "text": "nobre, “o mundo”, nobre e vilão."
+      },
+      {
+        "id": "d",
+        "text": "vilão, “essas coisas vãs”, “bem” e nobre."
+      },
+      {
+        "id": "e",
+        "text": "vilão, “essas coisas vãs”, nobre e nobre."
+      }
+    ],
+    "correctOptionId": "d",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 5,
+        "url": "/question-media/oficiais/unifesp-2024-v1/p05.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UNIFESP_2024_dia_1_objetiva_V1.pdf",
+      "page": 5,
+      "questionNumber": 10
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2024,
+      "sourceUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2024/Unifesp/FaseUnica_561/prova/prova.pdf",
+      "answerKeyUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2024/Unifesp/FaseUnica_561/gabarito/gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 10
+    },
+    "explanation": "Gabarito oficial: D · UNIFESP 2024 · V1 · questão 10.\n\nConceito e pré-requisitos\nReferência de pronomes num soneto de antíteses; pré-requisito: rastrear “aquele” e “este”.\n\nResolução por etapas\n1. Identificar dados: No soneto, “aquele” retoma o vilão (citado primeiro, mais distante) e “este” retoma o nobre (citado por último, mais próximo).\n2. Escolher a estratégia: “Aquele canta e ri; não se embaraça”: o pronome reflexivo “se” refere-se ao sujeito, o vilão.\n3. Aplicar o conceito: “Essas coisas vãs que o mundo adora”: o pronome relativo “que” retoma o antecedente “essas coisas vãs”, objeto de “adora”; “o mundo” é o sujeito.\n4. Justificar: “Este... não acha bem que o satisfaça”: o relativo “que” retoma “bem”, e o oblíquo “o” retoma o nobre, que não encontra satisfação.\n5. Conferir: Alternativa D.\n\nPadrão de cobrança e pegadinha\nLigar o primeiro “que” a “o mundo” por estar logo depois dele, quando “o mundo” é o sujeito que adora as coisas vãs.\n\nRevisão ativa — responda sem consultar\n1. A quem se referem “aquele” e “este” no soneto?\n2. Qual é o sujeito de “adora”?\n\nTransferência — Exercício autoral: em “Ana e Rui viajaram; esta dormiu o tempo todo, aquele leu o livro que o pai lhe deu”, indique a quem se referem “esta”, “aquele”, “que” e “lhe”.\nCritérios de resposta:\n• “Esta” retoma Ana; “aquele” retoma Rui.\n• “Que” retoma “o livro”; “lhe” retoma Rui."
+  },
+  {
+    "id": "unifesp_2024_v1_q11",
+    "topicId": "por_sintaxe",
+    "subject": "Português",
+    "chapter": "Funções Sintáticas Nominais e Vocativo",
+    "prompt": "Leia o soneto de Manuel Maria Barbosa du Bocage para responder às questões de 08 a 12.\n\nNos campos o vilão¹ sem sustos passa,\nInquieto na corte o nobre mora;\nO que é ser infeliz aquele ignora,\nEste encontra nas pompas a desgraça.\n\nAquele canta e ri; não se embaraça\nCom essas coisas vãs que o mundo adora;\nEste (oh, cega ambição!) mil vezes chora,\nPorque não acha bem que o satisfaça.\n\nAquele dorme em paz no chão deitado,\nEste, no ebúrneo² leito precioso,\nNutre, exaspera velador cuidado³.\n\nTriste! Sai do palácio majestoso:\nSe hás-de ser cortesão, mas desgraçado,\nAntes ser camponês e venturoso!\n\n(Bocage. Poemas escolhidos, 1974.)\n\n¹ vilão: camponês.\n² ebúrneo: feito de marfim.\n³ cuidado: preocupação, inquietação.\n\nEstá reescrito em ordem direta o seguinte verso do soneto:",
+    "options": [
+      {
+        "id": "a",
+        "text": "“Nos campos o vilão sem sustos passa,” (1ª estrofe) → Nos campos passa o vilão sem sustos."
+      },
+      {
+        "id": "b",
+        "text": "“Este encontra nas pompas a desgraça.” (1ª estrofe) → Este encontra a desgraça nas pompas."
+      },
+      {
+        "id": "c",
+        "text": "“Inquieto na corte o nobre mora;” (1ª estrofe) → Inquieto mora o nobre na corte."
+      },
+      {
+        "id": "d",
+        "text": "“O que é ser infeliz aquele ignora,” (1ª estrofe) → O que é ser infeliz ignora aquele."
+      },
+      {
+        "id": "e",
+        "text": "“Aquele dorme em paz no chão deitado,” (3ª estrofe) → No chão deitado aquele dorme em paz."
+      }
+    ],
+    "correctOptionId": "b",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 5,
+        "url": "/question-media/oficiais/unifesp-2024-v1/p05.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UNIFESP_2024_dia_1_objetiva_V1.pdf",
+      "page": 5,
+      "questionNumber": 11
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2024,
+      "sourceUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2024/Unifesp/FaseUnica_561/prova/prova.pdf",
+      "answerKeyUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2024/Unifesp/FaseUnica_561/gabarito/gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 11
+    },
+    "explanation": "Gabarito oficial: B · UNIFESP 2024 · V1 · questão 11.\n\nConceito e pré-requisitos\nOrdem direta da oração; pré-requisito: sujeito + verbo + complementos + adjuntos.\n\nResolução por etapas\n1. Identificar dados: Ordem direta: sujeito, verbo, complementos e, por fim, adjuntos adverbiais.\n2. Escolher a estratégia: Em B: sujeito (Este), verbo (encontra), objeto direto (a desgraça), adjunto adverbial (nas pompas). A reescrita segue exatamente essa ordem.\n3. Aplicar o conceito: A e C deixam o verbo antes do sujeito (passa o vilão, mora o nobre) e mantêm adjuntos no início.\n4. Justificar: D põe o objeto (O que é ser infeliz) antes do verbo e o sujeito no fim; E antecipa os adjuntos (No chão deitado).\n5. Conferir: Alternativa B.\n\nPadrão de cobrança e pegadinha\nAchar que basta mudar a posição de algum termo, sem verificar se o sujeito vem antes do verbo e os adjuntos depois dos complementos.\n\nRevisão ativa — responda sem consultar\n1. Qual a sequência da ordem direta?\n2. Por que A continua em ordem inversa?\n\nTransferência — Exercício autoral: coloque em ordem direta o verso “Da janela a moça o mar contempla”.\nCritérios de resposta:\n• A moça contempla o mar da janela.\n• Sujeito, verbo, objeto direto e adjunto adverbial nessa ordem."
+  },
+  {
+    "id": "unifesp_2024_v1_q12",
+    "topicId": "por_sintaxe",
+    "subject": "Português",
+    "chapter": "Funções Sintáticas Nominais e Vocativo",
+    "prompt": "Leia o soneto de Manuel Maria Barbosa du Bocage para responder às questões de 08 a 12.\n\nNos campos o vilão¹ sem sustos passa,\nInquieto na corte o nobre mora;\nO que é ser infeliz aquele ignora,\nEste encontra nas pompas a desgraça.\n\nAquele canta e ri; não se embaraça\nCom essas coisas vãs que o mundo adora;\nEste (oh, cega ambição!) mil vezes chora,\nPorque não acha bem que o satisfaça.\n\nAquele dorme em paz no chão deitado,\nEste, no ebúrneo² leito precioso,\nNutre, exaspera velador cuidado³.\n\nTriste! Sai do palácio majestoso:\nSe hás-de ser cortesão, mas desgraçado,\nAntes ser camponês e venturoso!\n\n(Bocage. Poemas escolhidos, 1974.)\n\n¹ vilão: camponês.\n² ebúrneo: feito de marfim.\n³ cuidado: preocupação, inquietação.\n\nAlém do vocativo que ocorre na segunda estrofe, há no soneto outro vocativo. Esse outro vocativo é isolado pelo seguinte sinal de pontuação:",
+    "options": [
+      {
+        "id": "a",
+        "text": "vírgula."
+      },
+      {
+        "id": "b",
+        "text": "dois-pontos."
+      },
+      {
+        "id": "c",
+        "text": "ponto final."
+      },
+      {
+        "id": "d",
+        "text": "ponto e vírgula."
+      },
+      {
+        "id": "e",
+        "text": "exclamação."
+      }
+    ],
+    "correctOptionId": "e",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 5,
+        "url": "/question-media/oficiais/unifesp-2024-v1/p05.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UNIFESP_2024_dia_1_objetiva_V1.pdf",
+      "page": 5,
+      "questionNumber": 12
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2024,
+      "sourceUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2024/Unifesp/FaseUnica_561/prova/prova.pdf",
+      "answerKeyUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2024/Unifesp/FaseUnica_561/gabarito/gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 12
+    },
+    "explanation": "Gabarito oficial: E · UNIFESP 2024 · V1 · questão 12.\n\nConceito e pré-requisitos\nVocativo e pontuação; pré-requisito: reconhecer o termo que chama o interlocutor.\n\nResolução por etapas\n1. Identificar dados: Vocativo é o termo usado para chamar ou interpelar alguém ou algo, fora da estrutura da oração.\n2. Escolher a estratégia: Na segunda estrofe, o vocativo é “oh, cega ambição!”, uma apóstrofe à ambição.\n3. Aplicar o conceito: No último terceto, o eu lírico se dirige ao nobre: “Triste! Sai do palácio majestoso”. “Triste” chama o interlocutor, que recebe a ordem “Sai”.\n4. Justificar: Esse vocativo está isolado pelo ponto de exclamação. Os dois-pontos aparecem depois, no fim do verso, e não isolam o vocativo.\n5. Conferir: Alternativa E.\n\nPadrão de cobrança e pegadinha\nResponder dois-pontos por causa do fim do verso “Sai do palácio majestoso:”, que vem depois da ordem e não junto ao vocativo.\n\nRevisão ativa — responda sem consultar\n1. Quem é chamado com “Triste!”?\n2. Que verbo no imperativo confirma a interpelação?\n\nTransferência — Exercício autoral: identifique o vocativo e o sinal que o isola em “Amigo! Volta antes que anoiteça”.\nCritérios de resposta:\n• O vocativo é “Amigo”.\n• Está isolado por ponto de exclamação."
+  },
+  {
+    "id": "unifesp_2024_v1_q13",
+    "topicId": "por_texto",
+    "subject": "Português",
+    "chapter": "Os Dois Níveis da Leitura",
+    "prompt": "Para responder às questões 13 e 14, leia a crônica “Nós, o dicionário e a professora Dina” da escritora angolana Ana Paula Tavares.\n\nO dicionário e a professora Dina entraram nas nossas vidas ao mesmo tempo. Também as palavras tática, guerra, resistência. A professora Dina pretendia domesticar o nosso português corta-mato, infalível nas batalhas de rua, eficaz no nosso ódio à ordem, disciplina. Era um português praticado na rua pedindo de empréstimo às outras línguas palavras, construções, tudo o que pudesse facilitar a frase curta, intensa, eficaz. A professora […] apresentou-nos o Dicionário. A partir daquele dia tal livrinho devia permanecer aberto para sempre nas nossas vidas. A professora Dina acreditava […] que “se olhássemos tempo suficiente para o escuro, acabaríamos por ver aí alguma coisa”. Descobrimos juntos a história dos dicionários e da língua. Fomos à procura da palavra através da “compilação completa ou parcial das unidades léxicas de uma língua (palavras, locuções, afixos) ou de certas categorias dessa língua, organizadas numa certa ordem convencionada, geralmente alfabética, e que fornece, além das definições, informações sobre sinônimos, antônimos, ortografia, pronúncia, classe gramatical e etimologia”. Descobrimos os mais variados dicionários, desde os especializados na linguagem de uma época, ou de um escritor determinado, aos das diferentes áreas do saber. A história da língua tornou-se-nos familiar através da origem das palavras e da sua evolução no tempo.\n\nFomos tomando posse de uma língua que era a nossa língua materna mas da qual só conhecíamos o ruído, o grito, a ponta afiada para ser usada na rua. O silêncio, as formas de pensar e julgar, e as escalas de valor foram aprofundados com a consulta do dicionário. […] Um dicionário, mesmo de recursos simples, oferece palavras e expressões saídas da poeira da memória, que voltam aqui prontas para nosso serviço […]. A linguagem em si não é precisa nem imprecisa. Nós é que a podemos usar de forma menos cuidada, alterando os caminhos que a semântica nos propõe. […] A sugestão continua a ser: mantenham o dicionário sempre aberto, em revisita aos falares e sabores em e da língua portuguesa e de todas as outras que nos rodeiam.\n\n(Ana Paula Tavares. Um rio preso nas mãos, 2019.)\n\nDe acordo com a cronista, o intenso convívio com os dicionários acabou por conferir aos alunos a seguinte qualidade:",
+    "options": [
+      {
+        "id": "a",
+        "text": "introversão."
+      },
+      {
+        "id": "b",
+        "text": "rebeldia."
+      },
+      {
+        "id": "c",
+        "text": "ponderação."
+      },
+      {
+        "id": "d",
+        "text": "volubilidade."
+      },
+      {
+        "id": "e",
+        "text": "objetividade."
+      }
+    ],
+    "correctOptionId": "c",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 6,
+        "url": "/question-media/oficiais/unifesp-2024-v1/p06.webp"
+      },
+      {
+        "page": 7,
+        "url": "/question-media/oficiais/unifesp-2024-v1/p07.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UNIFESP_2024_dia_1_objetiva_V1.pdf",
+      "page": 6,
+      "questionNumber": 13
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2024,
+      "sourceUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2024/Unifesp/FaseUnica_561/prova/prova.pdf",
+      "answerKeyUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2024/Unifesp/FaseUnica_561/gabarito/gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 13
+    },
+    "explanation": "Gabarito oficial: C · UNIFESP 2024 · V1 · questão 13.\n\nConceito e pré-requisitos\nInferência de transformação de personagens coletivas; pré-requisito: comparar o antes e o depois do dicionário.\n\nResolução por etapas\n1. Identificar dados: Antes, o português dos alunos era “corta-mato”, de rua, feito de “ruído”, “grito” e “ponta afiada”, ligado ao ódio à ordem.\n2. Escolher a estratégia: Depois do dicionário: “O silêncio, as formas de pensar e julgar, e as escalas de valor foram aprofundados”.\n3. Aplicar o conceito: Pensar, julgar e medir valores com cuidado é ponderação: a reflexão substitui a reação impulsiva.\n4. Justificar: Rebeldia era o traço anterior; introversão não é o mesmo que refletir; volubilidade é inconstância; objetividade era justamente a qualidade da frase curta e eficaz de rua.\n5. Conferir: Alternativa C.\n\nPadrão de cobrança e pegadinha\nEscolher objetividade, que descreve o português de rua (“frase curta, intensa, eficaz”), e não o efeito do dicionário.\n\nRevisão ativa — responda sem consultar\n1. Que palavras descrevem a língua antes do dicionário?\n2. Que verbos mostram o que foi aprofundado depois?\n\nTransferência — Exercício autoral: um aluno que respondia a tudo com gírias passa a escolher palavras com cuidado depois de ler muito. Nomeie a qualidade adquirida e indique uma evidência.\nCritérios de resposta:\n• Ponderação, ou reflexão.\n• Evidência: a escolha cuidadosa das palavras em vez da resposta impulsiva."
+  },
+  {
+    "id": "unifesp_2024_v1_q14",
+    "topicId": "por_norma_culta",
+    "subject": "Português",
+    "chapter": "Processos de Formação de Palavras",
+    "prompt": "Para responder às questões 13 e 14, leia a crônica “Nós, o dicionário e a professora Dina” da escritora angolana Ana Paula Tavares.\n\nO dicionário e a professora Dina entraram nas nossas vidas ao mesmo tempo. Também as palavras tática, guerra, resistência. A professora Dina pretendia domesticar o nosso português corta-mato, infalível nas batalhas de rua, eficaz no nosso ódio à ordem, disciplina. Era um português praticado na rua pedindo de empréstimo às outras línguas palavras, construções, tudo o que pudesse facilitar a frase curta, intensa, eficaz. A professora […] apresentou-nos o Dicionário. A partir daquele dia tal livrinho devia permanecer aberto para sempre nas nossas vidas. A professora Dina acreditava […] que “se olhássemos tempo suficiente para o escuro, acabaríamos por ver aí alguma coisa”. Descobrimos juntos a história dos dicionários e da língua. Fomos à procura da palavra através da “compilação completa ou parcial das unidades léxicas de uma língua (palavras, locuções, afixos) ou de certas categorias dessa língua, organizadas numa certa ordem convencionada, geralmente alfabética, e que fornece, além das definições, informações sobre sinônimos, antônimos, ortografia, pronúncia, classe gramatical e etimologia”. Descobrimos os mais variados dicionários, desde os especializados na linguagem de uma época, ou de um escritor determinado, aos das diferentes áreas do saber. A história da língua tornou-se-nos familiar através da origem das palavras e da sua evolução no tempo.\n\nFomos tomando posse de uma língua que era a nossa língua materna mas da qual só conhecíamos o ruído, o grito, a ponta afiada para ser usada na rua. O silêncio, as formas de pensar e julgar, e as escalas de valor foram aprofundados com a consulta do dicionário. […] Um dicionário, mesmo de recursos simples, oferece palavras e expressões saídas da poeira da memória, que voltam aqui prontas para nosso serviço […]. A linguagem em si não é precisa nem imprecisa. Nós é que a podemos usar de forma menos cuidada, alterando os caminhos que a semântica nos propõe. […] A sugestão continua a ser: mantenham o dicionário sempre aberto, em revisita aos falares e sabores em e da língua portuguesa e de todas as outras que nos rodeiam.\n\n(Ana Paula Tavares. Um rio preso nas mãos, 2019.)\n\nObserva-se o emprego de palavra formada com sufixo que, no contexto, expressa afetividade em:",
+    "options": [
+      {
+        "id": "a",
+        "text": "“A partir daquele dia tal livrinho devia permanecer aberto para sempre nas nossas vidas.” (1º parágrafo)"
+      },
+      {
+        "id": "b",
+        "text": "“A sugestão continua a ser: mantenham o dicionário sempre aberto, em revisita aos falares e sabores em e da língua portuguesa e de todas as outras que nos rodeiam.” (2º parágrafo)"
+      },
+      {
+        "id": "c",
+        "text": "“Descobrimos os mais variados dicionários, desde os especializados na linguagem de uma época, ou de um escritor determinado, aos das diferentes áreas do saber.” (1º parágrafo)"
+      },
+      {
+        "id": "d",
+        "text": "“O dicionário e a professora Dina entraram nas nossas vidas ao mesmo tempo.” (1º parágrafo)"
+      },
+      {
+        "id": "e",
+        "text": "“A história da língua tornou-se-nos familiar através da origem das palavras e da sua evolução no tempo.” (1º parágrafo)"
+      }
+    ],
+    "correctOptionId": "a",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 6,
+        "url": "/question-media/oficiais/unifesp-2024-v1/p06.webp"
+      },
+      {
+        "page": 7,
+        "url": "/question-media/oficiais/unifesp-2024-v1/p07.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UNIFESP_2024_dia_1_objetiva_V1.pdf",
+      "page": 6,
+      "questionNumber": 14
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2024,
+      "sourceUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2024/Unifesp/FaseUnica_561/prova/prova.pdf",
+      "answerKeyUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2024/Unifesp/FaseUnica_561/gabarito/gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 14
+    },
+    "explanation": "Gabarito oficial: A · UNIFESP 2024 · V1 · questão 14.\n\nConceito e pré-requisitos\nValor afetivo do diminutivo; pré-requisito: distinguir tamanho, afeto e desprezo no sufixo -inho.\n\nResolução por etapas\n1. Identificar dados: Procure um sufixo com valor afetivo. O diminutivo -inho pode indicar tamanho, afeto ou desprezo, conforme o contexto.\n2. Escolher a estratégia: “Livrinho” (livro + -inho) refere-se ao dicionário, que devia ficar aberto “para sempre nas nossas vidas”: o tom é de apego e carinho.\n3. Aplicar o conceito: As outras palavras sufixadas não têm valor afetivo: dicionário (-ário), especializados (-izar), familiar (-ar), evolução (-ção) e professora têm sentido neutro.\n4. Justificar: Por isso, A é a única em que o sufixo expressa afetividade.\n5. Conferir: Alternativa A.\n\nPadrão de cobrança e pegadinha\nLer o diminutivo só como tamanho, quando o contexto de admiração pelo dicionário aponta para afeto.\n\nRevisão ativa — responda sem consultar\n1. Que sufixo forma “livrinho”?\n2. Que contexto mostra o afeto pelo dicionário?\n\nTransferência — Exercício autoral: indique o valor do diminutivo em “Meu cafezinho da tarde é sagrado” e em “Que filmezinho chato!”.\nCritérios de resposta:\n• Em “cafezinho”, afeto.\n• Em “filmezinho”, desprezo, ou valor pejorativo."
+  },
+  {
+    "id": "unifesp_2024_v1_q15",
+    "topicId": "por_lit_romantismo_realismo",
+    "subject": "Português",
+    "chapter": "Naturalismo",
+    "prompt": "A more deliberate kind of realism in novels, stories, and plays, usually involving a view of human beings as passive victims of natural forces and social environment. As a literary movement, was initiated in France by Jules and Edmond Goncourt with their novel Germinie Lacerteux (1865), but it came to be led by Émile Zola, who claimed a “scientific” status for his studies of impoverished characters miserably subjected to hunger, sexual obsession, and hereditary defects in Thérèse Raquin (1867), Germinal (1885), and many other novels. This fiction aspired to a sociological objectivity, offering detailed and fully researched investigations into unexplored corners of modern society, while enlivening this with a new sexual sensationalism.\n\n(Chris Baldick. The concise Oxford dictionary of literary terms, 2001. Adaptado.)\n\nO texto trata do movimento",
+    "options": [
+      {
+        "id": "a",
+        "text": "naturalista."
+      },
+      {
+        "id": "b",
+        "text": "modernista."
+      },
+      {
+        "id": "c",
+        "text": "romântico."
+      },
+      {
+        "id": "d",
+        "text": "parnasiano."
+      },
+      {
+        "id": "e",
+        "text": "simbolista."
+      }
+    ],
+    "correctOptionId": "a",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 7,
+        "url": "/question-media/oficiais/unifesp-2024-v1/p07.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UNIFESP_2024_dia_1_objetiva_V1.pdf",
+      "page": 7,
+      "questionNumber": 15
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2024,
+      "sourceUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2024/Unifesp/FaseUnica_561/prova/prova.pdf",
+      "answerKeyUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2024/Unifesp/FaseUnica_561/gabarito/gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 15
+    },
+    "explanation": "Gabarito oficial: A · UNIFESP 2024 · V1 · questão 15.\n\nConceito e pré-requisitos\nIdentificação de movimento literário em texto em inglês; pré-requisito: determinismo naturalista.\n\nResolução por etapas\n1. Identificar dados: O texto define uma forma mais radical de realismo, em que o ser humano é “vítima passiva de forças naturais e do meio social”.\n2. Escolher a estratégia: Os nomes e obras confirmam: Émile Zola, Germinal, Thérèse Raquin, e a pretensão de estudo “científico” de personagens submetidas à fome, ao sexo e à hereditariedade.\n3. Aplicar o conceito: Meio, raça e momento determinando o comportamento é o determinismo do Naturalismo; no Brasil, O cortiço, de Aluísio Azevedo, segue essa linha.\n4. Justificar: Romantismo idealiza, Parnasianismo busca a forma perfeita, Simbolismo explora o mistério e a musicalidade, e Modernismo é ruptura do século XX.\n5. Conferir: Alternativa A.\n\nPadrão de cobrança e pegadinha\nResponder romântico por causa do “sexual sensationalism”, que no texto serve à descrição crua dos instintos, e não à idealização.\n\nRevisão ativa — responda sem consultar\n1. Que expressão em inglês resume o determinismo?\n2. Que autor francês liderou o movimento?\n\nTransferência — Exercício autoral: um romance mostra uma família pobre que se degrada no cortiço por causa da miséria e do meio. Indique o movimento e dois traços que o justificam.\nCritérios de resposta:\n• Naturalismo.\n• Determinismo do meio e personagens vistas como produto de forças biológicas e sociais."
+  },
+  {
+    "id": "unifesp_2024_v1_q16",
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Taxonomy and Terminology",
+    "prompt": "Leia o texto para responder às questões de 16 a 22.\n\nThe great global baby bust is under way\n\nAcross the world, birth rates are declining more rapidly than expected. That worries retired people and policymakers. In 2010, there were 98 nations and territories with fertility rates below 2.1 (known as the replacement rate) according to the United Nations. In 2021, that number had risen to 124, or more than half the countries for which data were available. The world’s 15 largest economies all have fertility rates below the replacement rate.\n\nAs the proportion of children declines, average ages rise, particularly as old people live longer (though the rise in longevity has slowed in recent years: in Britain lifespans are flatlining and in America they are falling). Some long-running demographic trends are changing, too. Educated women have for decades tended to have fewer children. Nevertheless, fertility among the less educated is now falling.\n\n[Gráfico “China, population aged 21-30”, em milhões, de 1950 a 2090, com previsão (forecast) a partir de cerca de 2022. A curva parte de cerca de 85 milhões em 1950, sobe a cerca de 175 milhões por volta de 1980, atinge o pico de cerca de 250 milhões por volta de 1995, cai a cerca de 205 milhões perto de 2005, volta a cerca de 230 milhões por volta de 2012 e desce a cerca de 165 milhões em 2025. Na previsão, há leve alta até cerca de 175 milhões perto de 2038, queda a cerca de 100 milhões por volta de 2050, estabilidade em torno de 100 milhões até 2070 e nova queda até cerca de 65 milhões em 2090. Fonte: United Nations Population Division.]\n\nAll of this poses a huge economic challenge. In parts of the world where birth rates were already low, the shortfall of young employees, who are needed to subsidise the retired, will be felt intensely. In China, the number of workers aged between 21 and 30 has already declined from 232 million in 2012, to 181 million in 2021. By the mid-2050s the United Nations forecasts there will be fewer than 100 million (see chart). China’s one-child — and later two-child — policy has contributed to the country’s decline in young workers. Recent history has shown that it is much more difficult to raise fertility levels than it is to crush them in the first place.\n\n(www.economist.com, 14.06.2023. Adaptado.)\n\nAccording to the information provided by the text, the word “bust”, in the title, can be replaced, without meaning change, by",
+    "options": [
+      {
+        "id": "a",
+        "text": "difference."
+      },
+      {
+        "id": "b",
+        "text": "decrease."
+      },
+      {
+        "id": "c",
+        "text": "degradation."
+      },
+      {
+        "id": "d",
+        "text": "flaw."
+      },
+      {
+        "id": "e",
+        "text": "regeneration."
+      }
+    ],
+    "correctOptionId": "b",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 8,
+        "url": "/question-media/oficiais/unifesp-2024-v1/p08.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UNIFESP_2024_dia_1_objetiva_V1.pdf",
+      "page": 8,
+      "questionNumber": 16
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2024,
+      "sourceUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2024/Unifesp/FaseUnica_561/prova/prova.pdf",
+      "answerKeyUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2024/Unifesp/FaseUnica_561/gabarito/gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 16
+    },
+    "explanation": "Gabarito oficial: B · UNIFESP 2024 · V1 · questão 16.\n\nConceito e pré-requisitos\nVocabulário pelo contexto; pré-requisito: usar a frase de abertura para definir o título.\n\nResolução por etapas\n1. Identificar dados: O título é “The great global baby bust is under way”. A primeira frase explica: “birth rates are declining more rapidly than expected”.\n2. Escolher a estratégia: “Baby bust” é a forte queda de nascimentos, em oposição a “baby boom”, explosão de nascimentos.\n3. Aplicar o conceito: O sinônimo, no contexto, é “decrease”, diminuição.\n4. Justificar: Degradation sugere deterioração de qualidade; flaw é defeito; difference e regeneration não indicam queda.\n5. Conferir: Alternativa B.\n\nPadrão de cobrança e pegadinha\nEscolher degradation, ideia negativa próxima, mas que fala de piora de qualidade, não de redução de número.\n\nRevisão ativa — responda sem consultar\n1. Que frase do texto define o título?\n2. Qual o oposto de “baby bust”?\n\nTransferência — Exercício autoral: explique o sentido de “bust” em “After the housing boom came the bust” e traduza a frase.\nCritérios de resposta:\n• “Bust” é colapso ou queda forte, oposto a “boom”.\n• Depois da explosão do mercado imobiliário veio o colapso."
+  },
+  {
+    "id": "unifesp_2024_v1_q17",
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Taxonomy and Terminology",
+    "prompt": "Leia o texto para responder às questões de 16 a 22.\n\nThe great global baby bust is under way\n\nAcross the world, birth rates are declining more rapidly than expected. That worries retired people and policymakers. In 2010, there were 98 nations and territories with fertility rates below 2.1 (known as the replacement rate) according to the United Nations. In 2021, that number had risen to 124, or more than half the countries for which data were available. The world’s 15 largest economies all have fertility rates below the replacement rate.\n\nAs the proportion of children declines, average ages rise, particularly as old people live longer (though the rise in longevity has slowed in recent years: in Britain lifespans are flatlining and in America they are falling). Some long-running demographic trends are changing, too. Educated women have for decades tended to have fewer children. Nevertheless, fertility among the less educated is now falling.\n\n[Gráfico “China, population aged 21-30”, em milhões, de 1950 a 2090, com previsão (forecast) a partir de cerca de 2022. A curva parte de cerca de 85 milhões em 1950, sobe a cerca de 175 milhões por volta de 1980, atinge o pico de cerca de 250 milhões por volta de 1995, cai a cerca de 205 milhões perto de 2005, volta a cerca de 230 milhões por volta de 2012 e desce a cerca de 165 milhões em 2025. Na previsão, há leve alta até cerca de 175 milhões perto de 2038, queda a cerca de 100 milhões por volta de 2050, estabilidade em torno de 100 milhões até 2070 e nova queda até cerca de 65 milhões em 2090. Fonte: United Nations Population Division.]\n\nAll of this poses a huge economic challenge. In parts of the world where birth rates were already low, the shortfall of young employees, who are needed to subsidise the retired, will be felt intensely. In China, the number of workers aged between 21 and 30 has already declined from 232 million in 2012, to 181 million in 2021. By the mid-2050s the United Nations forecasts there will be fewer than 100 million (see chart). China’s one-child — and later two-child — policy has contributed to the country’s decline in young workers. Recent history has shown that it is much more difficult to raise fertility levels than it is to crush them in the first place.\n\n(www.economist.com, 14.06.2023. Adaptado.)\n\nIn the excerpt from the first paragraph “In 2021, that number had risen to 124”, the underlined expression (that number) refers to",
+    "options": [
+      {
+        "id": "a",
+        "text": "“124”."
+      },
+      {
+        "id": "b",
+        "text": "“2.1”."
+      },
+      {
+        "id": "c",
+        "text": "“2021”."
+      },
+      {
+        "id": "d",
+        "text": "“98”."
+      },
+      {
+        "id": "e",
+        "text": "“15”."
+      }
+    ],
+    "correctOptionId": "d",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 8,
+        "url": "/question-media/oficiais/unifesp-2024-v1/p08.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UNIFESP_2024_dia_1_objetiva_V1.pdf",
+      "page": 8,
+      "questionNumber": 17
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2024,
+      "sourceUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2024/Unifesp/FaseUnica_561/prova/prova.pdf",
+      "answerKeyUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2024/Unifesp/FaseUnica_561/gabarito/gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 17
+    },
+    "explanation": "Gabarito oficial: D · UNIFESP 2024 · V1 · questão 17.\n\nConceito e pré-requisitos\nReferência anafórica; pré-requisito: identificar o número de países citado antes.\n\nResolução por etapas\n1. Identificar dados: A frase anterior diz que em 2010 havia 98 nações e territórios com fertilidade abaixo de 2.1.\n2. Escolher a estratégia: “That number had risen to 124” significa que esse número de países subiu para 124 em 2021.\n3. Aplicar o conceito: Logo, “that number” retoma 98, a quantidade de países em 2010.\n4. Justificar: 124 é o novo valor, não o referente; 2.1 é a taxa de reposição; 2021 é o ano; 15 aparece depois, para as maiores economias.\n5. Conferir: Alternativa D.\n\nPadrão de cobrança e pegadinha\nMarcar 124, que é o valor para o qual o número subiu, e não o número retomado.\n\nRevisão ativa — responda sem consultar\n1. Que número de países aparece em 2010?\n2. Por que 2.1 não pode ser o referente?\n\nTransferência — Exercício autoral: em “In 2015, 40 students joined the club. By 2020, that figure had doubled”, indique o referente de “that figure” e o novo total.\nCritérios de resposta:\n• “That figure” retoma 40.\n• O novo total é 80."
+  },
+  {
+    "id": "unifesp_2024_v1_q18",
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Taxonomy and Terminology",
+    "prompt": "Leia o texto para responder às questões de 16 a 22.\n\nThe great global baby bust is under way\n\nAcross the world, birth rates are declining more rapidly than expected. That worries retired people and policymakers. In 2010, there were 98 nations and territories with fertility rates below 2.1 (known as the replacement rate) according to the United Nations. In 2021, that number had risen to 124, or more than half the countries for which data were available. The world’s 15 largest economies all have fertility rates below the replacement rate.\n\nAs the proportion of children declines, average ages rise, particularly as old people live longer (though the rise in longevity has slowed in recent years: in Britain lifespans are flatlining and in America they are falling). Some long-running demographic trends are changing, too. Educated women have for decades tended to have fewer children. Nevertheless, fertility among the less educated is now falling.\n\n[Gráfico “China, population aged 21-30”, em milhões, de 1950 a 2090, com previsão (forecast) a partir de cerca de 2022. A curva parte de cerca de 85 milhões em 1950, sobe a cerca de 175 milhões por volta de 1980, atinge o pico de cerca de 250 milhões por volta de 1995, cai a cerca de 205 milhões perto de 2005, volta a cerca de 230 milhões por volta de 2012 e desce a cerca de 165 milhões em 2025. Na previsão, há leve alta até cerca de 175 milhões perto de 2038, queda a cerca de 100 milhões por volta de 2050, estabilidade em torno de 100 milhões até 2070 e nova queda até cerca de 65 milhões em 2090. Fonte: United Nations Population Division.]\n\nAll of this poses a huge economic challenge. In parts of the world where birth rates were already low, the shortfall of young employees, who are needed to subsidise the retired, will be felt intensely. In China, the number of workers aged between 21 and 30 has already declined from 232 million in 2012, to 181 million in 2021. By the mid-2050s the United Nations forecasts there will be fewer than 100 million (see chart). China’s one-child — and later two-child — policy has contributed to the country’s decline in young workers. Recent history has shown that it is much more difficult to raise fertility levels than it is to crush them in the first place.\n\n(www.economist.com, 14.06.2023. Adaptado.)\n\nNo trecho do segundo parágrafo “average ages rise, particularly as old people live longer”, o termo sublinhado (as) introduz uma",
+    "options": [
+      {
+        "id": "a",
+        "text": "comparação."
+      },
+      {
+        "id": "b",
+        "text": "consequência."
+      },
+      {
+        "id": "c",
+        "text": "causa."
+      },
+      {
+        "id": "d",
+        "text": "alternância."
+      },
+      {
+        "id": "e",
+        "text": "finalidade."
+      }
+    ],
+    "correctOptionId": "c",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 8,
+        "url": "/question-media/oficiais/unifesp-2024-v1/p08.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UNIFESP_2024_dia_1_objetiva_V1.pdf",
+      "page": 8,
+      "questionNumber": 18
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2024,
+      "sourceUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2024/Unifesp/FaseUnica_561/prova/prova.pdf",
+      "answerKeyUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2024/Unifesp/FaseUnica_561/gabarito/gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 18
+    },
+    "explanation": "Gabarito oficial: C · UNIFESP 2024 · V1 · questão 18.\n\nConceito e pré-requisitos\nConectivos em inglês; pré-requisito: diferenciar “as” causal, temporal e comparativo.\n\nResolução por etapas\n1. Identificar dados: “As” tem vários usos: comparação (as... as), tempo (enquanto) e causa (porque, já que).\n2. Escolher a estratégia: Paráfrase: “a idade média sobe, sobretudo porque os idosos vivem mais”. Viver mais é o motivo do envelhecimento médio.\n3. Aplicar o conceito: Logo, “as” introduz uma causa.\n4. Justificar: Não há comparação de igualdade (as tall as), e viver mais não é consequência nem finalidade da subida das idades.\n5. Conferir: Alternativa C.\n\nPadrão de cobrança e pegadinha\nTraduzir “as” sempre como “como” e marcar comparação.\n\nRevisão ativa — responda sem consultar\n1. Que paráfrase com “porque” confirma a causa?\n2. Em que construção “as” é comparativo?\n\nTransferência — Exercício autoral: classifique “as” em “As it was raining, we stayed home” e em “She is as tall as her brother”.\nCritérios de resposta:\n• No primeiro, causa.\n• No segundo, comparação de igualdade."
+  },
+  {
+    "id": "unifesp_2024_v1_q19",
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Taxonomy and Terminology",
+    "prompt": "Leia o texto para responder às questões de 16 a 22.\n\nThe great global baby bust is under way\n\nAcross the world, birth rates are declining more rapidly than expected. That worries retired people and policymakers. In 2010, there were 98 nations and territories with fertility rates below 2.1 (known as the replacement rate) according to the United Nations. In 2021, that number had risen to 124, or more than half the countries for which data were available. The world’s 15 largest economies all have fertility rates below the replacement rate.\n\nAs the proportion of children declines, average ages rise, particularly as old people live longer (though the rise in longevity has slowed in recent years: in Britain lifespans are flatlining and in America they are falling). Some long-running demographic trends are changing, too. Educated women have for decades tended to have fewer children. Nevertheless, fertility among the less educated is now falling.\n\n[Gráfico “China, population aged 21-30”, em milhões, de 1950 a 2090, com previsão (forecast) a partir de cerca de 2022. A curva parte de cerca de 85 milhões em 1950, sobe a cerca de 175 milhões por volta de 1980, atinge o pico de cerca de 250 milhões por volta de 1995, cai a cerca de 205 milhões perto de 2005, volta a cerca de 230 milhões por volta de 2012 e desce a cerca de 165 milhões em 2025. Na previsão, há leve alta até cerca de 175 milhões perto de 2038, queda a cerca de 100 milhões por volta de 2050, estabilidade em torno de 100 milhões até 2070 e nova queda até cerca de 65 milhões em 2090. Fonte: United Nations Population Division.]\n\nAll of this poses a huge economic challenge. In parts of the world where birth rates were already low, the shortfall of young employees, who are needed to subsidise the retired, will be felt intensely. In China, the number of workers aged between 21 and 30 has already declined from 232 million in 2012, to 181 million in 2021. By the mid-2050s the United Nations forecasts there will be fewer than 100 million (see chart). China’s one-child — and later two-child — policy has contributed to the country’s decline in young workers. Recent history has shown that it is much more difficult to raise fertility levels than it is to crush them in the first place.\n\n(www.economist.com, 14.06.2023. Adaptado.)\n\nAs to women, the text presents a tendency that has recently changed. The result of this change is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "two children per family to keep the replacement rate."
+      },
+      {
+        "id": "b",
+        "text": "rise in longevity in developing countries."
+      },
+      {
+        "id": "c",
+        "text": "educated women have fewer children."
+      },
+      {
+        "id": "d",
+        "text": "variation in longevity in developed countries."
+      },
+      {
+        "id": "e",
+        "text": "less educated women have fewer children."
+      }
+    ],
+    "correctOptionId": "e",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 8,
+        "url": "/question-media/oficiais/unifesp-2024-v1/p08.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UNIFESP_2024_dia_1_objetiva_V1.pdf",
+      "page": 8,
+      "questionNumber": 19
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2024,
+      "sourceUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2024/Unifesp/FaseUnica_561/prova/prova.pdf",
+      "answerKeyUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2024/Unifesp/FaseUnica_561/gabarito/gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 19
+    },
+    "explanation": "Gabarito oficial: E · UNIFESP 2024 · V1 · questão 19.\n\nConceito e pré-requisitos\nMudança de tendência; pré-requisito: identificar o conectivo que marca a novidade.\n\nResolução por etapas\n1. Identificar dados: O texto: “Educated women have for decades tended to have fewer children. Nevertheless, fertility among the less educated is now falling.”\n2. Escolher a estratégia: A tendência antiga: só as mulheres mais escolarizadas tinham menos filhos. A mudança, marcada por “Nevertheless” e “now”: as menos escolarizadas também passaram a ter menos filhos.\n3. Aplicar o conceito: O resultado da mudança é E.\n4. Justificar: C descreve a tendência antiga, não a mudança; A, B e D falam de outros assuntos do texto ou de nenhum.\n5. Conferir: Alternativa E.\n\nPadrão de cobrança e pegadinha\nEscolher C, que é a tendência que existia “for decades”, e não o resultado da mudança recente.\n\nRevisão ativa — responda sem consultar\n1. Que palavras marcam a mudança?\n2. Qual era a tendência antiga?\n\nTransferência — Exercício autoral: “For years, only big cities had fast internet. However, rural areas are now getting connected too.” Indique a tendência antiga e o resultado da mudança.\nCritérios de resposta:\n• Antiga: só grandes cidades tinham internet rápida.\n• Mudança: áreas rurais também passam a ter conexão."
+  },
+  {
+    "id": "unifesp_2024_v1_q20",
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Taxonomy and Terminology",
+    "prompt": "Leia o texto para responder às questões de 16 a 22.\n\nThe great global baby bust is under way\n\nAcross the world, birth rates are declining more rapidly than expected. That worries retired people and policymakers. In 2010, there were 98 nations and territories with fertility rates below 2.1 (known as the replacement rate) according to the United Nations. In 2021, that number had risen to 124, or more than half the countries for which data were available. The world’s 15 largest economies all have fertility rates below the replacement rate.\n\nAs the proportion of children declines, average ages rise, particularly as old people live longer (though the rise in longevity has slowed in recent years: in Britain lifespans are flatlining and in America they are falling). Some long-running demographic trends are changing, too. Educated women have for decades tended to have fewer children. Nevertheless, fertility among the less educated is now falling.\n\n[Gráfico “China, population aged 21-30”, em milhões, de 1950 a 2090, com previsão (forecast) a partir de cerca de 2022. A curva parte de cerca de 85 milhões em 1950, sobe a cerca de 175 milhões por volta de 1980, atinge o pico de cerca de 250 milhões por volta de 1995, cai a cerca de 205 milhões perto de 2005, volta a cerca de 230 milhões por volta de 2012 e desce a cerca de 165 milhões em 2025. Na previsão, há leve alta até cerca de 175 milhões perto de 2038, queda a cerca de 100 milhões por volta de 2050, estabilidade em torno de 100 milhões até 2070 e nova queda até cerca de 65 milhões em 2090. Fonte: United Nations Population Division.]\n\nAll of this poses a huge economic challenge. In parts of the world where birth rates were already low, the shortfall of young employees, who are needed to subsidise the retired, will be felt intensely. In China, the number of workers aged between 21 and 30 has already declined from 232 million in 2012, to 181 million in 2021. By the mid-2050s the United Nations forecasts there will be fewer than 100 million (see chart). China’s one-child — and later two-child — policy has contributed to the country’s decline in young workers. Recent history has shown that it is much more difficult to raise fertility levels than it is to crush them in the first place.\n\n(www.economist.com, 14.06.2023. Adaptado.)\n\nNo trecho do segundo parágrafo “though the rise in longevity has slowed in recent years”, o termo sublinhado (though) equivale, em português, a",
+    "options": [
+      {
+        "id": "a",
+        "text": "senão."
+      },
+      {
+        "id": "b",
+        "text": "também."
+      },
+      {
+        "id": "c",
+        "text": "sobretudo."
+      },
+      {
+        "id": "d",
+        "text": "embora."
+      },
+      {
+        "id": "e",
+        "text": "porque."
+      }
+    ],
+    "correctOptionId": "d",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 9,
+        "url": "/question-media/oficiais/unifesp-2024-v1/p09.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UNIFESP_2024_dia_1_objetiva_V1.pdf",
+      "page": 9,
+      "questionNumber": 20
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2024,
+      "sourceUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2024/Unifesp/FaseUnica_561/prova/prova.pdf",
+      "answerKeyUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2024/Unifesp/FaseUnica_561/gabarito/gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 20
+    },
+    "explanation": "Gabarito oficial: D · UNIFESP 2024 · V1 · questão 20.\n\nConceito e pré-requisitos\nConectivo concessivo; pré-requisito: valor de “though” no início de oração.\n\nResolução por etapas\n1. Identificar dados: “Though”, como “although”, introduz concessão: um fato que contrasta com a ideia principal sem anulá-la.\n2. Escolher a estratégia: Contexto: os idosos vivem mais, embora o aumento da longevidade tenha desacelerado nos últimos anos.\n3. Aplicar o conceito: O equivalente é “embora”.\n4. Justificar: “Porque” seria “because”; “também”, “too” ou “also”; “sobretudo”, “particularly”, palavra que aparece logo antes no texto.\n5. Conferir: Alternativa D.\n\nPadrão de cobrança e pegadinha\nConfundir “though” com “thought” ou com “through” e perder o valor concessivo.\n\nRevisão ativa — responda sem consultar\n1. Qual a diferença entre though e although?\n2. Que fato o trecho concede?\n\nTransferência — Exercício autoral: traduza “Though she was tired, she finished the essay” e indique o valor do conectivo.\nCritérios de resposta:\n• Embora estivesse cansada, ela terminou a redação.\n• Valor concessivo."
+  },
+  {
+    "id": "unifesp_2024_v1_q21",
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Taxonomy and Terminology",
+    "prompt": "Leia o texto para responder às questões de 16 a 22.\n\nThe great global baby bust is under way\n\nAcross the world, birth rates are declining more rapidly than expected. That worries retired people and policymakers. In 2010, there were 98 nations and territories with fertility rates below 2.1 (known as the replacement rate) according to the United Nations. In 2021, that number had risen to 124, or more than half the countries for which data were available. The world’s 15 largest economies all have fertility rates below the replacement rate.\n\nAs the proportion of children declines, average ages rise, particularly as old people live longer (though the rise in longevity has slowed in recent years: in Britain lifespans are flatlining and in America they are falling). Some long-running demographic trends are changing, too. Educated women have for decades tended to have fewer children. Nevertheless, fertility among the less educated is now falling.\n\n[Gráfico “China, population aged 21-30”, em milhões, de 1950 a 2090, com previsão (forecast) a partir de cerca de 2022. A curva parte de cerca de 85 milhões em 1950, sobe a cerca de 175 milhões por volta de 1980, atinge o pico de cerca de 250 milhões por volta de 1995, cai a cerca de 205 milhões perto de 2005, volta a cerca de 230 milhões por volta de 2012 e desce a cerca de 165 milhões em 2025. Na previsão, há leve alta até cerca de 175 milhões perto de 2038, queda a cerca de 100 milhões por volta de 2050, estabilidade em torno de 100 milhões até 2070 e nova queda até cerca de 65 milhões em 2090. Fonte: United Nations Population Division.]\n\nAll of this poses a huge economic challenge. In parts of the world where birth rates were already low, the shortfall of young employees, who are needed to subsidise the retired, will be felt intensely. In China, the number of workers aged between 21 and 30 has already declined from 232 million in 2012, to 181 million in 2021. By the mid-2050s the United Nations forecasts there will be fewer than 100 million (see chart). China’s one-child — and later two-child — policy has contributed to the country’s decline in young workers. Recent history has shown that it is much more difficult to raise fertility levels than it is to crush them in the first place.\n\n(www.economist.com, 14.06.2023. Adaptado.)\n\nAccording to the chart, China’s population aged 21-30",
+    "options": [
+      {
+        "id": "a",
+        "text": "might be the same in 2070 as it was in 1970."
+      },
+      {
+        "id": "b",
+        "text": "has already reached its peak in 2010."
+      },
+      {
+        "id": "c",
+        "text": "has been falling steadily since 2000."
+      },
+      {
+        "id": "d",
+        "text": "should flatten after 2050."
+      },
+      {
+        "id": "e",
+        "text": "has been growing from 2000 to 2023."
+      }
+    ],
+    "correctOptionId": "a",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 8,
+        "url": "/question-media/oficiais/unifesp-2024-v1/p08.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UNIFESP_2024_dia_1_objetiva_V1.pdf",
+      "page": 8,
+      "questionNumber": 21
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2024,
+      "sourceUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2024/Unifesp/FaseUnica_561/prova/prova.pdf",
+      "answerKeyUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2024/Unifesp/FaseUnica_561/gabarito/gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 21
+    },
+    "explanation": "Gabarito oficial: A · UNIFESP 2024 · V1 · questão 21.\n\nConceito e pré-requisitos\nLeitura de gráfico de linha; pré-requisito: comparar valores em dois pontos do eixo do tempo.\n\nResolução por etapas\n1. Identificar dados: Leia os dois pontos de A: em 1970, a curva está pouco acima de 100 milhões; em 2070, na faixa de previsão, também fica em torno de 100 milhões. A comparação é compatível, e o “might” marca a incerteza da previsão.\n2. Escolher a estratégia: B erra o pico: o máximo ocorre por volta de 1995, não em 2010.\n3. Aplicar o conceito: C ignora a nova alta por volta de 2010; E contradiz a queda depois de 2012, confirmada no texto (232 milhões em 2012, 181 em 2021).\n4. Justificar: D falha porque a curva não se estabiliza de vez depois de 2050: fica plana até cerca de 2070 e volta a cair até 2090.\n5. Conferir: Alternativa A.\n\nPadrão de cobrança e pegadinha\nEscolher D por ver o trecho plano entre 2050 e 2070, sem notar a nova queda depois.\n\nRevisão ativa — responda sem consultar\n1. Qual é o ano aproximado do pico da curva?\n2. O que acontece depois de 2070?\n\nTransferência — Exercício autoral: num gráfico, as vendas foram 50 em 2010, subiram a 80 em 2015 e devem voltar a 50 em 2030. Escreva, em inglês, uma frase que compare 2010 e 2030.\nCritérios de resposta:\n• Algo como “Sales might be the same in 2030 as in 2010”.\n• O modal indica que 2030 é previsão."
+  },
+  {
+    "id": "unifesp_2024_v1_q22",
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Taxonomy and Terminology",
+    "prompt": "Leia o texto para responder às questões de 16 a 22.\n\nThe great global baby bust is under way\n\nAcross the world, birth rates are declining more rapidly than expected. That worries retired people and policymakers. In 2010, there were 98 nations and territories with fertility rates below 2.1 (known as the replacement rate) according to the United Nations. In 2021, that number had risen to 124, or more than half the countries for which data were available. The world’s 15 largest economies all have fertility rates below the replacement rate.\n\nAs the proportion of children declines, average ages rise, particularly as old people live longer (though the rise in longevity has slowed in recent years: in Britain lifespans are flatlining and in America they are falling). Some long-running demographic trends are changing, too. Educated women have for decades tended to have fewer children. Nevertheless, fertility among the less educated is now falling.\n\n[Gráfico “China, population aged 21-30”, em milhões, de 1950 a 2090, com previsão (forecast) a partir de cerca de 2022. A curva parte de cerca de 85 milhões em 1950, sobe a cerca de 175 milhões por volta de 1980, atinge o pico de cerca de 250 milhões por volta de 1995, cai a cerca de 205 milhões perto de 2005, volta a cerca de 230 milhões por volta de 2012 e desce a cerca de 165 milhões em 2025. Na previsão, há leve alta até cerca de 175 milhões perto de 2038, queda a cerca de 100 milhões por volta de 2050, estabilidade em torno de 100 milhões até 2070 e nova queda até cerca de 65 milhões em 2090. Fonte: United Nations Population Division.]\n\nAll of this poses a huge economic challenge. In parts of the world where birth rates were already low, the shortfall of young employees, who are needed to subsidise the retired, will be felt intensely. In China, the number of workers aged between 21 and 30 has already declined from 232 million in 2012, to 181 million in 2021. By the mid-2050s the United Nations forecasts there will be fewer than 100 million (see chart). China’s one-child — and later two-child — policy has contributed to the country’s decline in young workers. Recent history has shown that it is much more difficult to raise fertility levels than it is to crush them in the first place.\n\n(www.economist.com, 14.06.2023. Adaptado.)\n\nDe acordo com o terceiro parágrafo, um dos motivos para o declínio da população em idade produtiva na China é",
+    "options": [
+      {
+        "id": "a",
+        "text": "o subsídio aos aposentados."
+      },
+      {
+        "id": "b",
+        "text": "a política de um ou dois filhos."
+      },
+      {
+        "id": "c",
+        "text": "a facilidade em controlar a fertilidade."
+      },
+      {
+        "id": "d",
+        "text": "a falta de empregos."
+      },
+      {
+        "id": "e",
+        "text": "o desafio econômico."
+      }
+    ],
+    "correctOptionId": "b",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 8,
+        "url": "/question-media/oficiais/unifesp-2024-v1/p08.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UNIFESP_2024_dia_1_objetiva_V1.pdf",
+      "page": 8,
+      "questionNumber": 22
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2024,
+      "sourceUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2024/Unifesp/FaseUnica_561/prova/prova.pdf",
+      "answerKeyUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2024/Unifesp/FaseUnica_561/gabarito/gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 22
+    },
+    "explanation": "Gabarito oficial: B · UNIFESP 2024 · V1 · questão 22.\n\nConceito e pré-requisitos\nCausa explícita no texto; pré-requisito: separar causa de efeito.\n\nResolução por etapas\n1. Identificar dados: Frase-chave: “China’s one-child — and later two-child — policy has contributed to the country’s decline in young workers”.\n2. Escolher a estratégia: “Has contributed to” indica causa: a política de filho único, e depois de dois filhos, ajudou a reduzir a população jovem.\n3. Aplicar o conceito: O subsídio aos aposentados e o desafio econômico são consequências da escassez de jovens, não causas dela.\n4. Justificar: C inverte o texto, que diz ser difícil reverter a fertilidade baixa; D não aparece.\n5. Conferir: Alternativa B.\n\nPadrão de cobrança e pegadinha\nEscolher o desafio econômico, que o texto apresenta como efeito do declínio, e não como seu motivo.\n\nRevisão ativa — responda sem consultar\n1. Que expressão em inglês indica causa?\n2. Por que o subsídio aos aposentados é efeito?\n\nTransferência — Exercício autoral: “Heavy rains have contributed to the rise in dengue cases, which now poses a challenge to hospitals.” Identifique a causa e a consequência.\nCritérios de resposta:\n• Causa: as chuvas fortes.\n• Consequência: o aumento de casos e o desafio aos hospitais."
+  },
+  {
+    "id": "unifesp_2024_v1_q23",
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Taxonomy and Terminology",
+    "prompt": "Leia a chamada e o título de uma matéria do The Economist, acompanhados da nota do Editor, para responder às questões de 23 a 25.\n\n[The Economist — The Americas | A land of frustrated workers]\nWhy are Latin American workers so strikingly unproductive?\n\nEditor’s note (June 9th): The original headline in this article attracted criticism for the phrase “A land of useless workers”. We have changed it to make clear that we are analysing the social and economic costs of low productivity. Our aim is to draw attention to the structural causes of low average labour productivity in Latin American countries, including powerful oligopolies that mute competition and a large informal sector which forces many businesses to remain subscale. As the article makes clear, all of this is beyond the control of individual Latin Americans, whose living standards have suffered. We end with a call for better policymaking.\n\n(www.economist.com, 09.06.2023. Adaptado.)\n\nThe Editor’s note published by The Economist intends to",
+    "options": [
+      {
+        "id": "a",
+        "text": "change the new headline of the article because it is inadequate and offensive."
+      },
+      {
+        "id": "b",
+        "text": "point out that the readers might not fully understand the job market in Latin America."
+      },
+      {
+        "id": "c",
+        "text": "explain the reason why an alteration was made and the aim of the article."
+      },
+      {
+        "id": "d",
+        "text": "show that workers in Latin America are slow and do not care about productivity."
+      },
+      {
+        "id": "e",
+        "text": "compare Latin American workers to the American and European standards."
+      }
+    ],
+    "correctOptionId": "c",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 9,
+        "url": "/question-media/oficiais/unifesp-2024-v1/p09.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UNIFESP_2024_dia_1_objetiva_V1.pdf",
+      "page": 9,
+      "questionNumber": 23
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2024,
+      "sourceUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2024/Unifesp/FaseUnica_561/prova/prova.pdf",
+      "answerKeyUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2024/Unifesp/FaseUnica_561/gabarito/gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 23
+    },
+    "explanation": "Gabarito oficial: C · UNIFESP 2024 · V1 · questão 23.\n\nConceito e pré-requisitos\nFinalidade de um gênero; pré-requisito: reconhecer a função da nota de editor.\n\nResolução por etapas\n1. Identificar dados: A nota diz que o título original foi criticado, foi mudado (“We have changed it”) e explica o objetivo do artigo (“Our aim is to draw attention to the structural causes...”).\n2. Escolher a estratégia: Ou seja, explica por que a alteração foi feita e qual é o propósito da matéria: alternativa C.\n3. Aplicar o conceito: A erra: a mudança foi do título antigo, não do novo. D contraria a nota, que diz que as causas estão fora do controle dos trabalhadores.\n4. Justificar: B e E não aparecem na nota.\n5. Conferir: Alternativa C.\n\nPadrão de cobrança e pegadinha\nEscolher A por falar de título ofensivo, sem notar que o novo título é o resultado da correção.\n\nRevisão ativa — responda sem consultar\n1. O que foi mudado e por quê?\n2. Que frase apresenta o objetivo do artigo?\n\nTransferência — Exercício autoral: uma nota diz “Corrigimos o nome da cidade citada no segundo parágrafo; a matéria trata do aumento de casos de dengue”. Indique as duas funções da nota.\nCritérios de resposta:\n• Explicar a correção feita.\n• Reafirmar o assunto e o objetivo da matéria."
+  },
+  {
+    "id": "unifesp_2024_v1_q24",
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Taxonomy and Terminology",
+    "prompt": "Leia a chamada e o título de uma matéria do The Economist, acompanhados da nota do Editor, para responder às questões de 23 a 25.\n\n[The Economist — The Americas | A land of frustrated workers]\nWhy are Latin American workers so strikingly unproductive?\n\nEditor’s note (June 9th): The original headline in this article attracted criticism for the phrase “A land of useless workers”. We have changed it to make clear that we are analysing the social and economic costs of low productivity. Our aim is to draw attention to the structural causes of low average labour productivity in Latin American countries, including powerful oligopolies that mute competition and a large informal sector which forces many businesses to remain subscale. As the article makes clear, all of this is beyond the control of individual Latin Americans, whose living standards have suffered. We end with a call for better policymaking.\n\n(www.economist.com, 09.06.2023. Adaptado.)\n\nA chamada original que consta da nota do Editor, “A land of useless workers”, foi criticada pois o termo “useless” pode ser considerado",
+    "options": [
+      {
+        "id": "a",
+        "text": "pejorativo."
+      },
+      {
+        "id": "b",
+        "text": "conveniente."
+      },
+      {
+        "id": "c",
+        "text": "trivial."
+      },
+      {
+        "id": "d",
+        "text": "ambíguo."
+      },
+      {
+        "id": "e",
+        "text": "cômico."
+      }
+    ],
+    "correctOptionId": "a",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 9,
+        "url": "/question-media/oficiais/unifesp-2024-v1/p09.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UNIFESP_2024_dia_1_objetiva_V1.pdf",
+      "page": 9,
+      "questionNumber": 24
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2024,
+      "sourceUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2024/Unifesp/FaseUnica_561/prova/prova.pdf",
+      "answerKeyUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2024/Unifesp/FaseUnica_561/gabarito/gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 24
+    },
+    "explanation": "Gabarito oficial: A · UNIFESP 2024 · V1 · questão 24.\n\nConceito e pré-requisitos\nValor pejorativo de vocábulo; pré-requisito: traduzir “useless” e avaliar seu efeito.\n\nResolução por etapas\n1. Identificar dados: “Useless” significa inútil, imprestável.\n2. Escolher a estratégia: Chamar os trabalhadores de toda uma região de inúteis desqualifica as pessoas, e não a produtividade.\n3. Aplicar o conceito: Termo que deprecia ou ofende é pejorativo.\n4. Justificar: Por isso a revista trocou “useless” por “frustrated” e explicou que as causas são estruturais. Conveniente, trivial, ambíguo e cômico não explicam a crítica.\n5. Conferir: Alternativa A.\n\nPadrão de cobrança e pegadinha\nEscolher ambíguo, embora “useless” tenha um único sentido negativo claro.\n\nRevisão ativa — responda sem consultar\n1. O que significa “useless”?\n2. Por que a troca por “frustrated” resolve a crítica?\n\nTransferência — Exercício autoral: um jornal escreve “uma geração de preguiçosos” e depois muda para “uma geração sem oportunidades”. Explique o problema do primeiro título.\nCritérios de resposta:\n• O termo “preguiçosos” é pejorativo e culpa as pessoas.\n• O novo título desloca a causa para fatores externos."
+  },
+  {
+    "id": "unifesp_2024_v1_q25",
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Taxonomy and Terminology",
+    "prompt": "Leia a chamada e o título de uma matéria do The Economist, acompanhados da nota do Editor, para responder às questões de 23 a 25.\n\n[The Economist — The Americas | A land of frustrated workers]\nWhy are Latin American workers so strikingly unproductive?\n\nEditor’s note (June 9th): The original headline in this article attracted criticism for the phrase “A land of useless workers”. We have changed it to make clear that we are analysing the social and economic costs of low productivity. Our aim is to draw attention to the structural causes of low average labour productivity in Latin American countries, including powerful oligopolies that mute competition and a large informal sector which forces many businesses to remain subscale. As the article makes clear, all of this is beyond the control of individual Latin Americans, whose living standards have suffered. We end with a call for better policymaking.\n\n(www.economist.com, 09.06.2023. Adaptado.)\n\nDe acordo com a nota do Editor, uma das causas estruturais da baixa produtividade dos trabalhadores na América Latina é:",
+    "options": [
+      {
+        "id": "a",
+        "text": "o setor informal considerável, que acaba dificultando o avanço das empresas."
+      },
+      {
+        "id": "b",
+        "text": "a exploração de mão de obra barata pelos oligopólios poderosos."
+      },
+      {
+        "id": "c",
+        "text": "os baixos salários pagos por falta de concorrência em alguns setores."
+      },
+      {
+        "id": "d",
+        "text": "a falta de investimento em qualificação e modernização por parte de oligopólios."
+      },
+      {
+        "id": "e",
+        "text": "a ineficácia do mercado de trabalho ao tentar atender os padrões internacionais."
+      }
+    ],
+    "correctOptionId": "a",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 9,
+        "url": "/question-media/oficiais/unifesp-2024-v1/p09.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UNIFESP_2024_dia_1_objetiva_V1.pdf",
+      "page": 9,
+      "questionNumber": 25
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2024,
+      "sourceUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2024/Unifesp/FaseUnica_561/prova/prova.pdf",
+      "answerKeyUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2024/Unifesp/FaseUnica_561/gabarito/gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 25
+    },
+    "explanation": "Gabarito oficial: A · UNIFESP 2024 · V1 · questão 25.\n\nConceito e pré-requisitos\nLocalização de informação explícita; pré-requisito: traduzir “informal sector” e “subscale”.\n\nResolução por etapas\n1. Identificar dados: A nota cita duas causas: “powerful oligopolies that mute competition” e “a large informal sector which forces many businesses to remain subscale”.\n2. Escolher a estratégia: “Subscale” significa abaixo da escala adequada: o grande setor informal obriga muitas empresas a continuarem pequenas, ou seja, dificulta seu avanço.\n3. Aplicar o conceito: A corresponde a essa segunda causa.\n4. Justificar: Os oligopólios aparecem, mas por sufocar a concorrência, não por explorar mão de obra (B) ou deixar de investir (D); salários (C) e padrões internacionais (E) não são citados.\n5. Conferir: Alternativa A.\n\nPadrão de cobrança e pegadinha\nEscolher B ou D porque mencionam os oligopólios, mas atribuindo a eles uma ação que a nota não diz.\n\nRevisão ativa — responda sem consultar\n1. Quais são as duas causas citadas na nota?\n2. O que significa “remain subscale”?\n\nTransferência — Exercício autoral: traduza “Red tape forces many startups to remain small” e indique a causa e o efeito.\nCritérios de resposta:\n• A burocracia obriga muitas startups a continuarem pequenas.\n• Causa: a burocracia; efeito: as empresas não crescem."
   }
 ]
