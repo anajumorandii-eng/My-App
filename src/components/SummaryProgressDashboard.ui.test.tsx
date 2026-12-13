@@ -39,7 +39,7 @@ describe('Painel de evolução dos resumos', () => {
 
   it('expõe métricas acionáveis e links profundos com nomes acessíveis', () => {
     render(<MemoryRouter><SummaryProgressDashboard model={model} /></MemoryRouter>);
-    expect(screen.getByRole('heading', { name: 'Evolução dos resumos de Ana Júlia' })).toBeInTheDocument();
+    expect(screen.getByRole('heading', { name: 'Evolução dos seus resumos' })).toBeInTheDocument();
     expect(screen.getByRole('link', { name: /Continuar Resumo real/ })).toHaveAttribute('href', '/resumos?summary=bio-real');
     expect(screen.getByRole('link', { name: /Retomar erro reincidente/ })).toHaveAttribute('href', '/resumos?summary=bio-real&question=q1');
     expect(screen.getByRole('link', { name: 'Abrir Caderno de Erros' })).toHaveAttribute('href', '/erros');

@@ -23,6 +23,8 @@ import { useSummaryProgress } from '../hooks/useSummaryProgress';
 import { interactiveSummaries } from '../data/interactiveSummaries';
 import { buildSummaryProgressDashboard } from '../lib/summaryProgressDashboard';
 import SummaryProgressDashboard from '../components/SummaryProgressDashboard';
+import { useUserProfile } from '../hooks/useUserProfile';
+import { courseFromText, courseInfo } from '../lib/courses';
 import { Panel } from '../components/ui/Panel';
 import { PALETTES, PALETTE_INK } from '../prototypes/NucleoInstrumentalPrototype';
 import { SUBJECT_ICONS } from './Dashboard';
@@ -42,6 +44,7 @@ function ChartTooltip({ active, payload }: any) {
 export default function Evolucao() {
   const { mastery: masteryData, isPersisted } = useUserMastery();
   const { progress: summaryProgress, loading: summaryLoading, syncError: summaryError } = useSummaryProgress();
+  const { profile } = useUserProfile();
   const [insight, setInsight] = useState<string | null>(null);
   const [loadingInsight, setLoadingInsight] = useState(false);
   const [expandedTopicId, setExpandedTopicId] = useState<string | null>(null);
@@ -140,7 +143,7 @@ export default function Evolucao() {
         </p>
       )}
 
-      <SummaryProgressDashboard model={summaryDashboard} loading={summaryLoading} error={summaryError} />
+      <SummaryProgressDashboard model={summaryDashboard} loading={summaryLoading} error={summaryError} courseLabel={courseInfo(courseFromText(profile.targetCourse)).label} />
 
       {isPersisted ? (
         <>

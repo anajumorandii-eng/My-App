@@ -115,7 +115,7 @@
 }
 :root[data-ambiente="tecnologico"] .ni-production-app.crivo-editorial .ni-title p { font-size: 13px; margin-top: 10px; color: var(--editorial-muted); }
 :root[data-ambiente="tecnologico"] .ni-production-app.crivo-editorial .ni-title .crivo-today-date {
-  margin: 0 0 9px; font: 500 11px/1.4 Inter, sans-serif; text-transform: capitalize;
+  margin: 0 0 9px; font: 500 11px/1.4 Inter, sans-serif;
 }
 :root[data-ambiente="tecnologico"] .ni-production-app.crivo-editorial .ni-state {
   font: 500 10px/1.5 Inter, sans-serif; white-space: normal; max-width: 230px;

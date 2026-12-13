@@ -1,7 +1,7 @@
 {
   "name": "Crivo",
   "short_name": "Crivo",
-  "description": "Plataforma de estudos adaptativa para vestibulares de Medicina.",
+  "description": "Plataforma de estudos adaptativa para vestibulares de Medicina e de Direito.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",

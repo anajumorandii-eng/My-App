@@ -13,6 +13,7 @@ import { useAdaptiveRankingChange } from '../hooks/useAdaptiveRankingChange';
 import { todayInSaoPaulo } from '../features/availability/time';
 import { computeBoardSignals, examFocusFor } from '../lib/efficiencyEngine';
 import { examsForBoard, daysUntil, sameBoard, VestibularExam } from '../data/examCalendar';
+import { inDays, todayLabel } from '../lib/dayLabels';
 import { mockTopics } from '../data/mockData';
 import { addPlanFeedback } from '../lib/userData';
 import { deriveMasteryOrigin } from '../lib/masteryOrigin';
@@ -268,13 +269,13 @@ export default function Dashboard() {
         </div>
         <div className="ni-title">
           <div>
-            <p className="crivo-today-date">{new Intl.DateTimeFormat('pt-BR', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'America/Sao_Paulo' }).format(new Date())}</p>
+            <p className="crivo-today-date">{todayLabel()}</p>
             <h1>Seu estudo de hoje.</h1>
             <p>Uma prioridade de cada vez. Comece pelo que faz diferença no seu plano.</p>
           </div>
           {/* Era "perfil wave · foco ativo": o nome interno da família de cor da
               paleta, em inglês, sem sentido para quem estuda. */}
-          {phase && <div className="ni-state"><i /> {phase.label}{nextExam ? ` · ${nextExam.board} em ${daysUntil(nextExam.date)} dias` : ''}</div>}
+          {phase && <div className="ni-state"><i /> {phase.label}{nextExam ? ` · ${nextExam.board} ${inDays(daysUntil(nextExam.date))}` : ''}</div>}
         </div>
         <div className="ni-subjects" aria-label="Matérias">
             {SUBJECT_OPTIONS.map((subj) => {
