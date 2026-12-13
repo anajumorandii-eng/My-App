@@ -66,5 +66,8 @@
 	</array>
 	<key>UIViewControllerBasedStatusBarAppearance</key>
 	<true/>
+	<!-- Sem esta chave o iOS encerra o app quando a gravação de reflexão pede o microfone. -->
+	<key>NSMicrophoneUsageDescription</key>
+	<string>O Crivo usa o microfone só quando você grava uma reflexão de estudo em voz.</string>
 </dict>
 </plist>
