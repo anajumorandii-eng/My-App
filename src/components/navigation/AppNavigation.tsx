@@ -15,6 +15,7 @@ import {
   Map,
   MessageCircleQuestion,
   NotebookPen,
+  NotebookTabs,
   PenLine,
   Repeat2,
   Sparkles,
@@ -52,6 +53,7 @@ const secondaryGroups = [
     label: 'Consolidar',
     items: [
       { name: 'Revisões', path: '/revisoes', icon: Repeat2 },
+      { name: 'Cadernos', path: '/cadernos', icon: NotebookTabs },
       { name: 'Caderno de Erros', path: '/erros', icon: NotebookPen },
       { name: 'Flashcards', path: '/flashcards', icon: Layers3 },
       { name: 'Recuperação', path: '/recuperacao', icon: ListTodo },

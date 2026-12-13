@@ -510,6 +510,22 @@ amplia a arte e usa uma composição com espaço próprio para o texto.
   Em telas menores, a ilustração fica abaixo do texto. A capa neutra e a
   preparada mantêm o encaixe original.
 
+## Cadernos
+
+`/cadernos` (`src/views/Cadernos.tsx`) é o caderno à mão livre, inspirado no
+GoodNotes e no Notas+: caneta com pressão, marca-texto, borracha de traço,
+laço (mover, recolorir, apagar), caixa de texto, papéis pautado, quadriculado,
+pontilhado, liso e Cornell, páginas, zoom, "Só caneta" (o dedo rola e não
+risca) e exportação PNG. Geometria e leitura ficam em `src/lib/notebooks.ts`,
+módulo puro em `node:test`.
+
+- **O traço é vetor (x, y, pressão), nunca imagem**, pela mesma razão das
+  pranchas: raster não deixa apagar um traço só nem mover a seleção.
+- **Uma página por documento** em `users/{uid}/notebooks/{id}/pages/{pageId}`,
+  com os pontos codificados em base 36: um caderno inteiro estoura 1 MiB.
+- Local primeiro: `crivo-notebooks-v1:<uid|local>` no `localStorage`. A chave
+  leva o uid para quem troca de conta não abrir cadernos alheios.
+
 ## Cronograma na aba Revisões
 
 Com um cronograma importado, `/revisoes` abre pelo dia dele (`StudyPlanToday`):

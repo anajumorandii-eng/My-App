@@ -25,7 +25,7 @@ import { CrivoAppMark } from './CrivoAppMark';
 
 const PATH_BY_SCREEN: Record<string, string> = {
   hoje: '/', diagnostico: '/diagnostico', plano: '/plano', agenda: '/agenda', 'reta-final': '/reta-final', recuperacao: '/recuperacao',
-  sessao: '/sessao', questoes: '/questoes', resumos: '/resumos', visual: '/visual', revisoes: '/revisoes', flashcards: '/flashcards',
+  sessao: '/sessao', questoes: '/questoes', resumos: '/resumos', visual: '/visual', revisoes: '/revisoes', flashcards: '/flashcards', cadernos: '/cadernos',
   'obras-obrigatorias': '/obras-obrigatorias', obras: '/obras', 'obra-detalhe': '/obras', erros: '/erros', podcast: '/podcast',
   tutor: '/tutor', laboratorio: '/laboratorio', 'treino-2a-fase': '/treino-2a-fase', provas: '/provas', redacao: '/redacao', estrategias: '/estrategias', aprofundamentos: '/aprofundamentos', 'meus-resumos-revisao': '/meus-resumos-revisao',
   evolucao: '/evolucao', prioridades: '/prioridades', conexoes: '/conexoes', perfil: '/perfil', ajuda: '/ajuda', admin: '/admin',

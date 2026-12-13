@@ -45,6 +45,7 @@ const Admin = lazy(() => import('./views/Admin'));
 const AdminObras = lazy(() => import('./views/AdminObras'));
 const AdminConteudo = lazy(() => import('./views/AdminConteudo'));
 const Flashcards = lazy(() => import('./views/Flashcards'));
+const Cadernos = lazy(() => import('./views/Cadernos'));
 const ObrasObrigatorias = lazy(() => import('./views/ObrasObrigatorias'));
 const Obras = lazy(() => import('./views/Obras'));
 const ObraDetalhe = lazy(() => import('./views/ObraDetalhe'));
@@ -133,6 +134,7 @@ export default function App() {
                 <Route path="recuperacao" element={<Recuperacao />} />
                 <Route path="diagnostico" element={<Diagnostico />} />
                 <Route path="flashcards" element={<Flashcards />} />
+                <Route path="cadernos" element={<Cadernos />} />
                 <Route path="obras-obrigatorias" element={<ObrasObrigatorias />} />
                 <Route path="obras" element={<Obras />} />
                 <Route path="obras/:workSlug" element={<ObraDetalhe />} />
