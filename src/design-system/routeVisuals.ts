@@ -37,6 +37,7 @@ const ROUTE_VISUALS: Record<string, RouteVisual> = {
   '/recuperacao': { subject: 'Química', kind: 'decision' },
   '/diagnostico': { kind: 'analysis' },
   '/flashcards': { subject: 'Química', kind: 'practice' },
+  '/cadernos': { kind: 'library' },
   '/obras-obrigatorias': { subject: 'Literatura', kind: 'practice' },
   '/obras': { subject: 'Literatura', kind: 'library' },
   '/admin': { kind: 'admin' },
