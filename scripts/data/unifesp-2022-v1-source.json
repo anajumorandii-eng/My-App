@@ -1,0 +1,85 @@
+{
+  "board": "UNIFESP",
+  "year": 2022,
+  "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+  "version": "V1",
+  "examUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2022/Unifesp/FaseUnica_466/prova/prova.pdf",
+  "answerKeyUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2022/Unifesp/FaseUnica_466/gabarito/gabarito.pdf",
+  "excludedNumbers": [],
+  "media": [
+    {
+      "page": 3,
+      "url": "/question-media/oficiais/unifesp-2022-v1/p03.webp",
+      "sha256": "9c0f69c529d369470d3d3ea16259931b6a5f03ab47583c67ba4f86b9fa6b1f0e"
+    },
+    {
+      "page": 4,
+      "url": "/question-media/oficiais/unifesp-2022-v1/p04.webp",
+      "sha256": "8085750287e7d7d03982a5cc2a6e4dba47541c0229a404fd202f63c8b328ff61"
+    },
+    {
+      "page": 5,
+      "url": "/question-media/oficiais/unifesp-2022-v1/p05.webp",
+      "sha256": "c70586b503d1af96b8d65f54866878dddf96244db7dd0e1a97ba62e01af77602"
+    },
+    {
+      "page": 6,
+      "url": "/question-media/oficiais/unifesp-2022-v1/p06.webp",
+      "sha256": "f6a397bc2303c58fa2f30e67332e28ddc27a0f6d0b4804c3c0d174ff07254d0e"
+    },
+    {
+      "page": 7,
+      "url": "/question-media/oficiais/unifesp-2022-v1/p07.webp",
+      "sha256": "32bde362a2780c6b9c81e71ac04eade10f7ab17520c3dbf03f236f2d85dc2060"
+    },
+    {
+      "page": 8,
+      "url": "/question-media/oficiais/unifesp-2022-v1/p08.webp",
+      "sha256": "96686f74afd872735fc2243e03026d4d4073491630f6290906c30dd8181a6a7e"
+    },
+    {
+      "page": 9,
+      "url": "/question-media/oficiais/unifesp-2022-v1/p09.webp",
+      "sha256": "b132b09cb328d3ccfe2d29bcafd940b8fce8f64d247cd1cfd0dd7bf05a90acb1"
+    }
+  ],
+  "idPrefix": "unifesp_2022_v1",
+  "sourceFile": "UNIFESP_2022_dia_1_objetiva_V1.pdf",
+  "totalQuestions": 25,
+  "firstNumber": 1,
+  "optionIds": "abcde",
+  "selectedNumbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25
+  ],
+  "answerKeyFormat": "vunesp",
+  "keyMarker": "UFSP2101",
+  "examSha256": "a5ab46b020127a3ccfec5c399cd4d0e149313754c67b4b90663c9cf7ea9ef7c4",
+  "answerKeySha256": "a95bdcb45fe6481830d6263a4c723f14d2331831a021fcc2ec138ba92ebcfa20",
+  "answerKeyTextSha256": "12e6813b5758582eec36a6f1093dbdc69754d1ff9f9513937650a57a269a8511",
+  "answerKeyTextFile": "gabaritos/UNIFESP/unifesp-2022-v1.txt",
+  "itemsFile": "scripts/data/unifesp-2022-v1-expansao.json"
+}

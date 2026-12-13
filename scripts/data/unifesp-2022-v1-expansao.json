@@ -1,0 +1,1336 @@
+[
+  {
+    "number": 1,
+    "topicId": "por_texto",
+    "subject": "Português",
+    "chapter": "Leitura de Textos Cômicos",
+    "title": "O celeiro onde se trancam os sentimentos",
+    "concept": "Humor por inversão de valores em cartum; pré-requisito: reconhecer o que a fala trata como virtude.",
+    "steps": [
+      "Traduza a fala: “Este é o celeiro onde guardamos nossos sentimentos. Se um sentimento vier até você, traga-o aqui e tranque-o”.",
+      "O pai ensina ao filho um procedimento: sentir algo é tratado como perigo que precisa ser contido, como um animal bravo.",
+      "Quem tranca as emoções valoriza não senti-las; o valor implícito é a insensibilidade, apresentada como conduta exemplar.",
+      "Isolamento e privacidade dizem respeito a pessoas e espaços, não às emoções; ingenuidade e agressividade não aparecem na cena. O humor está em tratar a repressão afetiva como virtude doméstica.",
+      "Alternativa B."
+    ],
+    "trap": "Escolher isolamento porque o celeiro fica afastado, quando o que se isola são os sentimentos, e não a pessoa.",
+    "retrieval": [
+      "O que o cadeado e as correntes dizem sobre como a família vê os sentimentos?",
+      "Por que privacidade não é o valor elogiado?"
+    ],
+    "transfer": "Exercício autoral: uma mãe diz ao filho “Aqui em casa, choro só no banheiro, com a porta trancada”. Identifique o valor implícito elogiado e o recurso que produz humor.",
+    "criteria": [
+      "O valor é o controle ou a ocultação das emoções.",
+      "O humor vem de tratar uma regra emocional como norma doméstica banal."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "à ingenuidade."
+      },
+      {
+        "id": "b",
+        "text": "à insensibilidade."
+      },
+      {
+        "id": "c",
+        "text": "ao isolamento."
+      },
+      {
+        "id": "d",
+        "text": "à agressividade."
+      },
+      {
+        "id": "e",
+        "text": "à privacidade."
+      }
+    ],
+    "pages": [
+      3
+    ],
+    "statement": "Examine o cartum de Farley Katz, publicado no Instagram da revista The New Yorker em 18.06.2018.\n\n[Cartum: à noite, um fazendeiro de macacão e forcado, ao lado de um menino, aponta para um grande celeiro cujas portas estão fechadas por correntes cruzadas e um cadeado enorme.]\n\n“This is the barn where we keep our feelings.\nIf a feeling comes to you,\nbring it out here and lock it up.”\n\nImplícito à fala do homem está um elogio",
+    "statementComplete": true
+  },
+  {
+    "number": 2,
+    "topicId": "por_lit_romantismo_realismo",
+    "subject": "Português",
+    "chapter": "Machado de Assis",
+    "title": "A viúva cansada de viver só",
+    "concept": "Interpretação de crônica machadiana; pré-requisito: distinguir desejo de amor e desejo de companhia.",
+    "steps": [
+      "Localize as frases-chave do cronista: “Não queres amar; estás cansada de viver só” e, no fim, “queres menos um companheiro que uma companhia”.",
+      "O cronista descarta motivo religioso, metafísico ou romântico: o anúncio nasce da “triste, longa e aborrecida experiência” da solidão.",
+      "A imagem do enjoo do mar reforça: a travessia (o resto da vida) é longa, e ela busca remédio contra o tédio de estar só.",
+      "A e D falam de amor, que o cronista diz que ela não quer; B e E não têm apoio no texto. Resta o receio de seguir sozinha.",
+      "Alternativa C."
+    ],
+    "trap": "Ler “não queres amar” como despreparo emocional (A), quando o cronista afirma que ela simplesmente não procura amor, e sim companhia.",
+    "retrieval": [
+      "Que diferença o cronista faz entre companheiro e companhia?",
+      "Que papel tem a metáfora do enjoo do mar?"
+    ],
+    "transfer": "Exercício autoral: num anúncio, um aposentado procura “alguém para dividir o café da manhã e as notícias do jornal”. Explique o que ele busca, usando a distinção machadiana entre companheiro e companhia.",
+    "criteria": [
+      "Ele busca presença e convivência, não paixão.",
+      "A resposta usa a distinção do texto, e não uma suposição sobre o passado dele."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "ainda não se mostra preparada para um novo relacionamento amoroso."
+      },
+      {
+        "id": "b",
+        "text": "revela, sobretudo, receio de se mostrar uma mulher vulnerável."
+      },
+      {
+        "id": "c",
+        "text": "revela, sobretudo, receio de passar o restante da vida sozinha."
+      },
+      {
+        "id": "d",
+        "text": "procura um novo companheiro que a faça perder o medo de amar."
+      },
+      {
+        "id": "e",
+        "text": "ainda não encontrou, ao longo da vida, um amor verdadeiro."
+      }
+    ],
+    "pages": [
+      3
+    ],
+    "statement": "Para responder às questões de 02 a 06, leia o trecho inicial de uma crônica de Machado de Assis, publicada originalmente em 17.07.1892.\n\nUm dia desta semana, farto de vendavais, naufrágios, boatos, mentiras, polêmicas, farto de ver como se descompõem os homens, acionistas e diretores, importadores e industriais, farto de mim, de ti, de todos, de um tumulto sem vida, de um silêncio sem quietação, peguei de uma página de anúncios, e disse comigo:\n\n— Eia, passemos em revista as procuras e ofertas, caixeiros desempregados, pianos, magnésias, sabonetes, oficiais de barbeiro, casas para alugar, amas de leite, cobradores, coqueluche, hipotecas, professores, tosses crônicas...\n\nE o meu espírito, estendendo e juntando as mãos e os braços, como fazem os nadadores, que caem do alto, mergulhou por uma coluna abaixo. Quando voltou à tona, trazia entre os dedos esta pérola:\n\n“Uma viúva interessante, distinta, de boa família e independente de meios, deseja encontrar por esposo um homem de meia-idade, sério, instruído, e também com meios de vida, que esteja como ela cansado de viver só; resposta por carta ao escritório desta folha, com as iniciais M.R...., anunciando, a fim de ser procurada essa carta.”\n\nGentil viúva, eu não sou o homem que procuras, mas desejava ver-te, ou, quando menos, possuir o teu retrato, porque tu não és qualquer pessoa, tu vales alguma coisa mais que o comum das mulheres. Ai de quem está só! dizem as sagradas letras, mas não foi a religião que te inspirou esse anúncio. Nem motivo teológico, nem metafísico. Positivo também não, porque o positivismo é infenso às segundas núpcias. Que foi então, senão a triste, longa e aborrecida experiência? Não queres amar; estás cansada de viver só.\n\nE a cláusula de ser o esposo outro aborrecido, farto de solidão, mostra que tu não queres enganar, nem sacrificar ninguém. Ficam desde já excluídos os sonhadores, os que amem o mistério e procurem justamente esta ocasião de comprar um bilhete na loteria da vida. Que não pedes um diálogo de amor, é claro, desde que impões a cláusula da meia-idade, zona em que as paixões arrefecem, onde as flores vão perdendo a cor purpúrea e o viço eterno. Não há de ser um náufrago, à espera de uma tábua de salvação, pois que exiges que também possua. E há de ser instruído, para encher com as coisas do espírito as longas noites do coração, e contar (sem as mãos presas) a tomada de Constantinopla.\n\nViúva dos meus pecados, quem és tu que sabes tanto? O teu anúncio lembra a carta de certo capitão da guarda de Nero. Rico, interessante, aborrecido, como tu, escreveu um dia ao grave Sêneca, perguntando-lhe como se havia de curar do tédio que sentia, e explicava-se por figura: “Não é a tempestade que me aflige, é o enjoo do mar”. Viúva minha, o que tu queres realmente, não é um marido, é um remédio contra o enjoo. Vês que a travessia ainda é longa — porque a tua idade está entre trinta e dois e trinta e oito anos —, o mar é agitado, o navio joga muito; precisas de um preparado para matar esse mal cruel e indefinível. Não te contentas com o remédio de Sêneca, que era justamente a solidão, “a vida retirada, em que a alma acha todo o seu sossego”. Tu já provaste esse preparado; não te fez nada. Tentas outro; mas queres menos um companheiro que uma companhia.\n\n(Machado de Assis. Crônicas escolhidas, 2013.)\n\nPara o cronista, a viúva",
+    "statementComplete": true
+  },
+  {
+    "number": 3,
+    "topicId": "por_texto",
+    "subject": "Português",
+    "chapter": "Figuras de Linguagem",
+    "title": "O náufrago que espera a tábua de salvação",
+    "concept": "Metáfora em contexto; pré-requisito: ligar a imagem à oração explicativa que a acompanha.",
+    "steps": [
+      "Releia a frase completa: “Não há de ser um náufrago, à espera de uma tábua de salvação, pois que exiges que também possua”.",
+      "A conjunção “pois que” explica por que o náufrago está excluído: a viúva exige que o pretendente também possua bens.",
+      "O anúncio pedia um homem “também com meios de vida”. Quem espera ser salvo por um casamento é, portanto, quem não tem recursos.",
+      "Preguiça, religião, melancolia e egoísmo não se ligam ao verbo possuir. A metáfora designa o homem pobre que veria no casamento uma salvação financeira.",
+      "Alternativa A."
+    ],
+    "trap": "Associar náufrago a tristeza (melancólico) pelo clima marítimo da crônica, sem ler a explicação introduzida por “pois que”.",
+    "retrieval": [
+      "Qual exigência do anúncio a metáfora retoma?",
+      "O que a conjunção “pois que” introduz?"
+    ],
+    "transfer": "Exercício autoral: em “Não aceitamos sócio que chegue de paraquedas, pois exigimos experiência no ramo”, explique o sentido de “de paraquedas” com base na oração explicativa.",
+    "criteria": [
+      "Chegar de paraquedas é chegar sem preparo ou experiência.",
+      "A oração com “pois” mostra a exigência que define o sentido da imagem."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "pobre."
+      },
+      {
+        "id": "b",
+        "text": "preguiçoso."
+      },
+      {
+        "id": "c",
+        "text": "religioso."
+      },
+      {
+        "id": "d",
+        "text": "melancólico."
+      },
+      {
+        "id": "e",
+        "text": "egoísta."
+      }
+    ],
+    "pages": [
+      3,
+      4
+    ],
+    "statement": "Para responder às questões de 02 a 06, leia o trecho inicial de uma crônica de Machado de Assis, publicada originalmente em 17.07.1892.\n\nUm dia desta semana, farto de vendavais, naufrágios, boatos, mentiras, polêmicas, farto de ver como se descompõem os homens, acionistas e diretores, importadores e industriais, farto de mim, de ti, de todos, de um tumulto sem vida, de um silêncio sem quietação, peguei de uma página de anúncios, e disse comigo:\n\n— Eia, passemos em revista as procuras e ofertas, caixeiros desempregados, pianos, magnésias, sabonetes, oficiais de barbeiro, casas para alugar, amas de leite, cobradores, coqueluche, hipotecas, professores, tosses crônicas...\n\nE o meu espírito, estendendo e juntando as mãos e os braços, como fazem os nadadores, que caem do alto, mergulhou por uma coluna abaixo. Quando voltou à tona, trazia entre os dedos esta pérola:\n\n“Uma viúva interessante, distinta, de boa família e independente de meios, deseja encontrar por esposo um homem de meia-idade, sério, instruído, e também com meios de vida, que esteja como ela cansado de viver só; resposta por carta ao escritório desta folha, com as iniciais M.R...., anunciando, a fim de ser procurada essa carta.”\n\nGentil viúva, eu não sou o homem que procuras, mas desejava ver-te, ou, quando menos, possuir o teu retrato, porque tu não és qualquer pessoa, tu vales alguma coisa mais que o comum das mulheres. Ai de quem está só! dizem as sagradas letras, mas não foi a religião que te inspirou esse anúncio. Nem motivo teológico, nem metafísico. Positivo também não, porque o positivismo é infenso às segundas núpcias. Que foi então, senão a triste, longa e aborrecida experiência? Não queres amar; estás cansada de viver só.\n\nE a cláusula de ser o esposo outro aborrecido, farto de solidão, mostra que tu não queres enganar, nem sacrificar ninguém. Ficam desde já excluídos os sonhadores, os que amem o mistério e procurem justamente esta ocasião de comprar um bilhete na loteria da vida. Que não pedes um diálogo de amor, é claro, desde que impões a cláusula da meia-idade, zona em que as paixões arrefecem, onde as flores vão perdendo a cor purpúrea e o viço eterno. Não há de ser um náufrago, à espera de uma tábua de salvação, pois que exiges que também possua. E há de ser instruído, para encher com as coisas do espírito as longas noites do coração, e contar (sem as mãos presas) a tomada de Constantinopla.\n\nViúva dos meus pecados, quem és tu que sabes tanto? O teu anúncio lembra a carta de certo capitão da guarda de Nero. Rico, interessante, aborrecido, como tu, escreveu um dia ao grave Sêneca, perguntando-lhe como se havia de curar do tédio que sentia, e explicava-se por figura: “Não é a tempestade que me aflige, é o enjoo do mar”. Viúva minha, o que tu queres realmente, não é um marido, é um remédio contra o enjoo. Vês que a travessia ainda é longa — porque a tua idade está entre trinta e dois e trinta e oito anos —, o mar é agitado, o navio joga muito; precisas de um preparado para matar esse mal cruel e indefinível. Não te contentas com o remédio de Sêneca, que era justamente a solidão, “a vida retirada, em que a alma acha todo o seu sossego”. Tu já provaste esse preparado; não te fez nada. Tentas outro; mas queres menos um companheiro que uma companhia.\n\n(Machado de Assis. Crônicas escolhidas, 2013.)\n\nNo sexto parágrafo, por “náufrago, à espera de uma tábua de salvação” deve-se entender um homem",
+    "statementComplete": true
+  },
+  {
+    "number": 4,
+    "topicId": "por_norma_culta",
+    "subject": "Português",
+    "chapter": "Tipos de Discurso",
+    "title": "“Passemos” no discurso indireto",
+    "concept": "Transposição do imperativo para o discurso indireto; pré-requisito: correlação entre verbo dicendi no passado e subjuntivo pretérito.",
+    "steps": [
+      "“Passemos” é imperativo (exortação), expresso com forma do presente do subjuntivo.",
+      "No discurso indireto, a ordem ou exortação vira oração subordinada: “disse que passasse em revista...”.",
+      "Como o verbo introdutor “disse” está no pretérito perfeito, o subjuntivo recua do presente para o pretérito imperfeito: passe → passasse.",
+      "Passe mantém o presente, sem a correlação; passaria é futuro do pretérito, de hipótese; passou e passara são indicativo e transformariam a exortação em fato narrado.",
+      "Alternativa B."
+    ],
+    "trap": "Manter o presente do subjuntivo (passe), esquecendo que o verbo de elocução no passado exige o recuo temporal.",
+    "retrieval": [
+      "Que forma assume o imperativo no discurso indireto?",
+      "Por que o verbo dicendi no pretérito muda o tempo do subjuntivo?"
+    ],
+    "transfer": "Exercício autoral: transponha para o discurso indireto “A professora disse aos alunos: — Abram o livro na página 10”.",
+    "criteria": [
+      "A professora disse aos alunos que abrissem o livro na página 10.",
+      "O imperativo vira pretérito imperfeito do subjuntivo por correlação com “disse”."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "passe."
+      },
+      {
+        "id": "b",
+        "text": "passasse."
+      },
+      {
+        "id": "c",
+        "text": "passaria."
+      },
+      {
+        "id": "d",
+        "text": "passou."
+      },
+      {
+        "id": "e",
+        "text": "passara."
+      }
+    ],
+    "pages": [
+      3,
+      4
+    ],
+    "statement": "Para responder às questões de 02 a 06, leia o trecho inicial de uma crônica de Machado de Assis, publicada originalmente em 17.07.1892.\n\nUm dia desta semana, farto de vendavais, naufrágios, boatos, mentiras, polêmicas, farto de ver como se descompõem os homens, acionistas e diretores, importadores e industriais, farto de mim, de ti, de todos, de um tumulto sem vida, de um silêncio sem quietação, peguei de uma página de anúncios, e disse comigo:\n\n— Eia, passemos em revista as procuras e ofertas, caixeiros desempregados, pianos, magnésias, sabonetes, oficiais de barbeiro, casas para alugar, amas de leite, cobradores, coqueluche, hipotecas, professores, tosses crônicas...\n\nE o meu espírito, estendendo e juntando as mãos e os braços, como fazem os nadadores, que caem do alto, mergulhou por uma coluna abaixo. Quando voltou à tona, trazia entre os dedos esta pérola:\n\n“Uma viúva interessante, distinta, de boa família e independente de meios, deseja encontrar por esposo um homem de meia-idade, sério, instruído, e também com meios de vida, que esteja como ela cansado de viver só; resposta por carta ao escritório desta folha, com as iniciais M.R...., anunciando, a fim de ser procurada essa carta.”\n\nGentil viúva, eu não sou o homem que procuras, mas desejava ver-te, ou, quando menos, possuir o teu retrato, porque tu não és qualquer pessoa, tu vales alguma coisa mais que o comum das mulheres. Ai de quem está só! dizem as sagradas letras, mas não foi a religião que te inspirou esse anúncio. Nem motivo teológico, nem metafísico. Positivo também não, porque o positivismo é infenso às segundas núpcias. Que foi então, senão a triste, longa e aborrecida experiência? Não queres amar; estás cansada de viver só.\n\nE a cláusula de ser o esposo outro aborrecido, farto de solidão, mostra que tu não queres enganar, nem sacrificar ninguém. Ficam desde já excluídos os sonhadores, os que amem o mistério e procurem justamente esta ocasião de comprar um bilhete na loteria da vida. Que não pedes um diálogo de amor, é claro, desde que impões a cláusula da meia-idade, zona em que as paixões arrefecem, onde as flores vão perdendo a cor purpúrea e o viço eterno. Não há de ser um náufrago, à espera de uma tábua de salvação, pois que exiges que também possua. E há de ser instruído, para encher com as coisas do espírito as longas noites do coração, e contar (sem as mãos presas) a tomada de Constantinopla.\n\nViúva dos meus pecados, quem és tu que sabes tanto? O teu anúncio lembra a carta de certo capitão da guarda de Nero. Rico, interessante, aborrecido, como tu, escreveu um dia ao grave Sêneca, perguntando-lhe como se havia de curar do tédio que sentia, e explicava-se por figura: “Não é a tempestade que me aflige, é o enjoo do mar”. Viúva minha, o que tu queres realmente, não é um marido, é um remédio contra o enjoo. Vês que a travessia ainda é longa — porque a tua idade está entre trinta e dois e trinta e oito anos —, o mar é agitado, o navio joga muito; precisas de um preparado para matar esse mal cruel e indefinível. Não te contentas com o remédio de Sêneca, que era justamente a solidão, “a vida retirada, em que a alma acha todo o seu sossego”. Tu já provaste esse preparado; não te fez nada. Tentas outro; mas queres menos um companheiro que uma companhia.\n\n(Machado de Assis. Crônicas escolhidas, 2013.)\n\n“e disse comigo:\n— Eia, passemos em revista as procuras e ofertas, caixeiros desempregados, pianos, magnésias, sabonetes, oficiais de barbeiro, casas para alugar, amas de leite, cobradores, coqueluche, hipotecas, professores, tosses crônicas...” (1º e 2º parágrafos)\n\nNesse trecho, observa-se um diálogo interior do cronista. Se a fala do cronista fosse dirigida a um outro personagem, o termo sublinhado (passemos) assumiria, na transposição do trecho para o discurso indireto, a forma:",
+    "statementComplete": true
+  },
+  {
+    "number": 5,
+    "topicId": "por_norma_culta",
+    "subject": "Português",
+    "chapter": "Pronomes",
+    "title": "A quem se referem “lhe” e “se”",
+    "concept": "Referência pronominal; pré-requisito: identificar sujeito e complemento da oração de gerúndio.",
+    "steps": [
+      "Monte a cena: o capitão da guarda de Nero “escreveu um dia ao grave Sêneca, perguntando-lhe...”.",
+      "Quem pergunta é o capitão; a quem ele pergunta é Sêneca. Logo, “lhe”, objeto indireto de perguntar, retoma Sêneca.",
+      "“Como se havia de curar do tédio que sentia”: quem sente o tédio e quer curar-se é o próprio capitão, que é o sujeito desse verbo pronominal.",
+      "Nero apenas qualifica o cargo do capitão e não participa da ação. A ordem pedida é Sêneca e capitão.",
+      "Alternativa E."
+    ],
+    "trap": "Ligar “se” a Nero por proximidade na frase, quando Nero só aparece como complemento de “guarda”.",
+    "retrieval": [
+      "Quem escreve e quem recebe a carta?",
+      "Quem sente o tédio?"
+    ],
+    "transfer": "Exercício autoral: em “A aluna procurou o diretor da escola de Rui, pedindo-lhe que a deixasse sair”, diga a quem se referem “lhe” e “a”.",
+    "criteria": [
+      "“lhe” retoma o diretor, a quem se faz o pedido.",
+      "“a” retoma a aluna, que quer sair; Rui só especifica a escola."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "a Sêneca e a Nero."
+      },
+      {
+        "id": "b",
+        "text": "a Nero e ao capitão da guarda de Nero."
+      },
+      {
+        "id": "c",
+        "text": "ao capitão da guarda de Nero e a Sêneca."
+      },
+      {
+        "id": "d",
+        "text": "a Nero e a Sêneca."
+      },
+      {
+        "id": "e",
+        "text": "a Sêneca e ao capitão da guarda de Nero."
+      }
+    ],
+    "pages": [
+      3,
+      4
+    ],
+    "statement": "Para responder às questões de 02 a 06, leia o trecho inicial de uma crônica de Machado de Assis, publicada originalmente em 17.07.1892.\n\nUm dia desta semana, farto de vendavais, naufrágios, boatos, mentiras, polêmicas, farto de ver como se descompõem os homens, acionistas e diretores, importadores e industriais, farto de mim, de ti, de todos, de um tumulto sem vida, de um silêncio sem quietação, peguei de uma página de anúncios, e disse comigo:\n\n— Eia, passemos em revista as procuras e ofertas, caixeiros desempregados, pianos, magnésias, sabonetes, oficiais de barbeiro, casas para alugar, amas de leite, cobradores, coqueluche, hipotecas, professores, tosses crônicas...\n\nE o meu espírito, estendendo e juntando as mãos e os braços, como fazem os nadadores, que caem do alto, mergulhou por uma coluna abaixo. Quando voltou à tona, trazia entre os dedos esta pérola:\n\n“Uma viúva interessante, distinta, de boa família e independente de meios, deseja encontrar por esposo um homem de meia-idade, sério, instruído, e também com meios de vida, que esteja como ela cansado de viver só; resposta por carta ao escritório desta folha, com as iniciais M.R...., anunciando, a fim de ser procurada essa carta.”\n\nGentil viúva, eu não sou o homem que procuras, mas desejava ver-te, ou, quando menos, possuir o teu retrato, porque tu não és qualquer pessoa, tu vales alguma coisa mais que o comum das mulheres. Ai de quem está só! dizem as sagradas letras, mas não foi a religião que te inspirou esse anúncio. Nem motivo teológico, nem metafísico. Positivo também não, porque o positivismo é infenso às segundas núpcias. Que foi então, senão a triste, longa e aborrecida experiência? Não queres amar; estás cansada de viver só.\n\nE a cláusula de ser o esposo outro aborrecido, farto de solidão, mostra que tu não queres enganar, nem sacrificar ninguém. Ficam desde já excluídos os sonhadores, os que amem o mistério e procurem justamente esta ocasião de comprar um bilhete na loteria da vida. Que não pedes um diálogo de amor, é claro, desde que impões a cláusula da meia-idade, zona em que as paixões arrefecem, onde as flores vão perdendo a cor purpúrea e o viço eterno. Não há de ser um náufrago, à espera de uma tábua de salvação, pois que exiges que também possua. E há de ser instruído, para encher com as coisas do espírito as longas noites do coração, e contar (sem as mãos presas) a tomada de Constantinopla.\n\nViúva dos meus pecados, quem és tu que sabes tanto? O teu anúncio lembra a carta de certo capitão da guarda de Nero. Rico, interessante, aborrecido, como tu, escreveu um dia ao grave Sêneca, perguntando-lhe como se havia de curar do tédio que sentia, e explicava-se por figura: “Não é a tempestade que me aflige, é o enjoo do mar”. Viúva minha, o que tu queres realmente, não é um marido, é um remédio contra o enjoo. Vês que a travessia ainda é longa — porque a tua idade está entre trinta e dois e trinta e oito anos —, o mar é agitado, o navio joga muito; precisas de um preparado para matar esse mal cruel e indefinível. Não te contentas com o remédio de Sêneca, que era justamente a solidão, “a vida retirada, em que a alma acha todo o seu sossego”. Tu já provaste esse preparado; não te fez nada. Tentas outro; mas queres menos um companheiro que uma companhia.\n\n(Machado de Assis. Crônicas escolhidas, 2013.)\n\nEm “perguntando-lhe como se havia de curar do tédio que sentia” (7º parágrafo), os termos sublinhados (lhe e se) referem-se, respectivamente,",
+    "statementComplete": true
+  },
+  {
+    "number": 6,
+    "topicId": "por_norma_culta",
+    "subject": "Português",
+    "chapter": "Processos de Formação de Palavras",
+    "title": "O prefixo de negação em “indefinível”",
+    "concept": "Sentido de prefixos; pré-requisito: separar prefixo e radical e testar a paráfrase.",
+    "steps": [
+      "Paráfrase: indefinível = “que não se pode definir”. O prefixo “in-” tem valor de negação ou privação.",
+      "Teste cada prefixo: contra- = oposição; inter- = posição intermediária ou reciprocidade; meta- = além, posterioridade; trans- = através, além.",
+      "“A-” em anormal significa “não normal”, ou seja, negação, mesmo valor de “in-”.",
+      "Cuidado com interconectado: começa com “in”, mas o prefixo é “inter-”, de reciprocidade, sem negação.",
+      "Alternativa D."
+    ],
+    "trap": "Escolher interconectado pela semelhança gráfica com “in-”, sem separar o prefixo inter-.",
+    "retrieval": [
+      "Que paráfrase revela o valor de “in-”?",
+      "Por que contramão indica oposição, e não negação?"
+    ],
+    "transfer": "Exercício autoral: agrupe por sentido do prefixo as palavras ilegal, apolítico, desleal, antiaéreo e intercâmbio.",
+    "criteria": [
+      "Ilegal, apolítico e desleal têm negação; antiaéreo tem oposição; intercâmbio, reciprocidade.",
+      "A justificativa parafraseia cada palavra."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "contramão."
+      },
+      {
+        "id": "b",
+        "text": "interconectado."
+      },
+      {
+        "id": "c",
+        "text": "metafísico."
+      },
+      {
+        "id": "d",
+        "text": "anormal."
+      },
+      {
+        "id": "e",
+        "text": "transnacional."
+      }
+    ],
+    "pages": [
+      4
+    ],
+    "statement": "Para responder às questões de 02 a 06, leia o trecho inicial de uma crônica de Machado de Assis, publicada originalmente em 17.07.1892.\n\nUm dia desta semana, farto de vendavais, naufrágios, boatos, mentiras, polêmicas, farto de ver como se descompõem os homens, acionistas e diretores, importadores e industriais, farto de mim, de ti, de todos, de um tumulto sem vida, de um silêncio sem quietação, peguei de uma página de anúncios, e disse comigo:\n\n— Eia, passemos em revista as procuras e ofertas, caixeiros desempregados, pianos, magnésias, sabonetes, oficiais de barbeiro, casas para alugar, amas de leite, cobradores, coqueluche, hipotecas, professores, tosses crônicas...\n\nE o meu espírito, estendendo e juntando as mãos e os braços, como fazem os nadadores, que caem do alto, mergulhou por uma coluna abaixo. Quando voltou à tona, trazia entre os dedos esta pérola:\n\n“Uma viúva interessante, distinta, de boa família e independente de meios, deseja encontrar por esposo um homem de meia-idade, sério, instruído, e também com meios de vida, que esteja como ela cansado de viver só; resposta por carta ao escritório desta folha, com as iniciais M.R...., anunciando, a fim de ser procurada essa carta.”\n\nGentil viúva, eu não sou o homem que procuras, mas desejava ver-te, ou, quando menos, possuir o teu retrato, porque tu não és qualquer pessoa, tu vales alguma coisa mais que o comum das mulheres. Ai de quem está só! dizem as sagradas letras, mas não foi a religião que te inspirou esse anúncio. Nem motivo teológico, nem metafísico. Positivo também não, porque o positivismo é infenso às segundas núpcias. Que foi então, senão a triste, longa e aborrecida experiência? Não queres amar; estás cansada de viver só.\n\nE a cláusula de ser o esposo outro aborrecido, farto de solidão, mostra que tu não queres enganar, nem sacrificar ninguém. Ficam desde já excluídos os sonhadores, os que amem o mistério e procurem justamente esta ocasião de comprar um bilhete na loteria da vida. Que não pedes um diálogo de amor, é claro, desde que impões a cláusula da meia-idade, zona em que as paixões arrefecem, onde as flores vão perdendo a cor purpúrea e o viço eterno. Não há de ser um náufrago, à espera de uma tábua de salvação, pois que exiges que também possua. E há de ser instruído, para encher com as coisas do espírito as longas noites do coração, e contar (sem as mãos presas) a tomada de Constantinopla.\n\nViúva dos meus pecados, quem és tu que sabes tanto? O teu anúncio lembra a carta de certo capitão da guarda de Nero. Rico, interessante, aborrecido, como tu, escreveu um dia ao grave Sêneca, perguntando-lhe como se havia de curar do tédio que sentia, e explicava-se por figura: “Não é a tempestade que me aflige, é o enjoo do mar”. Viúva minha, o que tu queres realmente, não é um marido, é um remédio contra o enjoo. Vês que a travessia ainda é longa — porque a tua idade está entre trinta e dois e trinta e oito anos —, o mar é agitado, o navio joga muito; precisas de um preparado para matar esse mal cruel e indefinível. Não te contentas com o remédio de Sêneca, que era justamente a solidão, “a vida retirada, em que a alma acha todo o seu sossego”. Tu já provaste esse preparado; não te fez nada. Tentas outro; mas queres menos um companheiro que uma companhia.\n\n(Machado de Assis. Crônicas escolhidas, 2013.)\n\nO prefixo “in-” que compõe a palavra “indefinível” (7º parágrafo) tem o mesmo sentido do prefixo da palavra:",
+    "statementComplete": true
+  },
+  {
+    "number": 7,
+    "topicId": "por_texto",
+    "subject": "Português",
+    "chapter": "Leitura de Textos Cômicos",
+    "title": "A Morte veio pelas plantas",
+    "concept": "Recursos expressivos em meme; pré-requisito: reconhecer personificação e quebra de expectativa irônica.",
+    "steps": [
+      "Traduza o diálogo: “— Quem é você? — Sou a Morte. — Veio por mim? — Não. Pelas suas plantas de dentro de casa.”",
+      "A Morte aparece como personagem que fala e age: é a personificação.",
+      "A cena grave do filme cria a expectativa de que a Morte venha buscar o homem; a resposta frustra essa expectativa e zomba, indiretamente, do fato de ele deixar as plantas morrerem. É ironia.",
+      "Não há suavização da morte (eufemismo), exagero (hipérbole) nem par de termos opostos (antítese) que sustente a graça.",
+      "Alternativa B."
+    ],
+    "trap": "Ver antítese entre homem e plantas, quando o humor depende da expectativa frustrada e da crítica velada, que é ironia.",
+    "retrieval": [
+      "Que expectativa a cena do filme cria?",
+      "Qual crítica a resposta faz ao homem?"
+    ],
+    "transfer": "Exercício autoral: um meme mostra o Tempo, de ampulheta na mão, dizendo “Não vim por você, vim pelo seu leite na geladeira”. Identifique os dois recursos e explique o efeito.",
+    "criteria": [
+      "O Tempo personificado fala e age.",
+      "A ironia vem da quebra da expectativa solene e da crítica implícita ao descuido."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "eufemismo e antítese."
+      },
+      {
+        "id": "b",
+        "text": "personificação e ironia."
+      },
+      {
+        "id": "c",
+        "text": "personificação e antítese."
+      },
+      {
+        "id": "d",
+        "text": "hipérbole e ambiguidade."
+      },
+      {
+        "id": "e",
+        "text": "eufemismo e ironia."
+      }
+    ],
+    "pages": [
+      4
+    ],
+    "statement": "Examine o meme criado a partir de uma cena famosa do filme O sétimo selo, do cineasta sueco Ingmar Bergman.\n\n[Meme: fotograma em preto e branco em que a Morte, figura de rosto pálido e capuz negro, encara um homem de costas, diante do mar. Legenda: “— Who are you? / — I am Death. / — Are you here for me? / — No. For your indoor plants.”]\n\nPara obter seu efeito de humor, o meme explora os recursos expressivos:",
+    "statementComplete": true
+  },
+  {
+    "number": 8,
+    "topicId": "por_texto",
+    "subject": "Português",
+    "chapter": "Os Dois Níveis da Leitura",
+    "title": "Renascimento e mutação tecnocientífica",
+    "concept": "Comparação construída pelo autor; pré-requisito: localizar o que o texto diz que existe e o que falta hoje.",
+    "steps": [
+      "A última frase do texto é decisiva: “Nada disso vemos hoje na mutação tecnocientífica, a não ser o elogio dos fatos e dos acontecimentos técnicos”.",
+      "O “a não ser” ressalva o único traço que permanece: a atenção aos fatos e às técnicas, que o Renascimento também tinha, ao tentar fundar nova ciência, física e astronomia.",
+      "Por isso a relação é de semelhança nesse ponto (“a exemplo do Renascimento”), e não de diferença.",
+      "D e E contradizem o texto, que diz que a mutação atual não recorre ao passado nem ao futuro; B atribui à mutação atual a destruição de crenças, que o texto liga ao Renascimento.",
+      "Alternativa C."
+    ],
+    "trap": "Ler o “Nada disso” como negação total e não perceber a ressalva “a não ser”, que preserva justamente o traço comum.",
+    "retrieval": [
+      "Qual traço o “a não ser” mantém?",
+      "Por que E contraria a ideia de presente eterno?"
+    ],
+    "transfer": "Exercício autoral: “Nada das velhas festas restou, a não ser a música.” Explique o que a ressalva mantém em comum entre as festas antigas e as atuais.",
+    "criteria": [
+      "A música é o único traço comum mantido.",
+      "A ressalva limita a negação anterior."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "diferentemente do Renascimento, mostra-se atenta aos fatos produzidos pela técnica."
+      },
+      {
+        "id": "b",
+        "text": "diferentemente do Renascimento, mostra-se empenhada em destruir antigas crenças."
+      },
+      {
+        "id": "c",
+        "text": "a exemplo do Renascimento, mostra-se atenta aos fatos produzidos pela técnica."
+      },
+      {
+        "id": "d",
+        "text": "a exemplo do Renascimento, mostra-se empenhada em resgatar antigas crenças."
+      },
+      {
+        "id": "e",
+        "text": "a exemplo do Renascimento, mostra-se preocupada com as consequências futuras da ciência."
+      }
+    ],
+    "pages": [
+      4,
+      5
+    ],
+    "statement": "Leia o trecho do texto “A invenção das crenças”, de Adauto Novaes, para responder às questões de 08 a 11.\n\nNos três últimos livros publicados na série “Mutações”, procuramos analisar as principais questões postas pelas grandes transformações por que passa o Ocidente a partir das revoluções tecnocientífica, biotecnológica e da informática. Os três livros foram:\n\n• Mutações — Novas configurações do mundo. Este primeiro livro mostra de que maneira a ciência e a técnica estão produzindo transformações sem precedentes na história, em todas as áreas da atividade humana.\n\n• Mutações — A condição humana. No segundo livro, os ensaios respondem à questão: o que é viver neste novo mundo?\n\n• Mutações — A experiência do pensamento. Este terceiro livro procurou analisar um problema muito específico dessa mutação: posto que ela se origina da revolução tecnocientífica e praticamente sem a ação dos pressupostos das ciências humanas, tendemos a dizer que ela é feita no vazio do pensamento. Ou melhor, vivemos uma realidade tão inteiramente nova que nem mesmo os velhos conceitos conseguem explicar o que acontece. Como escreveu, portanto, Montaigne: quando a razão falha, voltemos à experiência. O que há de peculiar na mutação hoje é que ela não recorre às “duas maiores invenções da humanidade, o passado e o futuro”. Tomemos como exemplo outra prodigiosa mutação que foi o Renascimento: ela apontava ao mesmo tempo para o futuro e para o passado, verdadeira paixão pelo novo e paixão pelo antigo. Seus eruditos, escreve o filósofo Alexandre Koyré, “exumaram todos os textos esquecidos em velhas bibliotecas monásticas: leram tudo, estudaram tudo, tudo editaram. Fizeram renascer todas as doutrinas esquecidas dos velhos filósofos da Grécia e do Oriente: Platão, Plotino, o estoicismo, o epicurismo e pitagorismo, o hermetismo e a cabala. Seus sábios tentaram fundar uma nova ciência, uma nova física, uma nova astronomia; ampliação sem precedente da imagem histórica, geográfica, científica do homem e do mundo. Efervescência confusa e fecunda de ideias novas e ideias renovadas. Renascimento de um mundo esquecido e nascimento de um mundo novo. Mas também: crítica, abalo e, enfim, destruição e morte progressiva das antigas crenças, das antigas concepções, das antigas verdades tradicionais, que davam ao homem a certeza do saber e a segurança da ação”. Nada disso vemos hoje na mutação tecnocientífica, a não ser o elogio dos fatos e dos acontecimentos técnicos e, principalmente, o elogio do presente eterno, sem passado nem futuro.\n\n(https://artepensamento.ims.com.br. Adaptado.)\n\nDe acordo com o autor, a atual mutação tecnocientífica,",
+    "statementComplete": true
+  },
+  {
+    "number": 9,
+    "topicId": "por_texto",
+    "subject": "Português",
+    "chapter": "Os Dois Níveis da Leitura",
+    "title": "O caráter ambivalente do Renascimento",
+    "concept": "Síntese de caracterização; pré-requisito: reunir pares opostos atribuídos a um mesmo fenômeno.",
+    "steps": [
+      "Liste o que o texto diz do Renascimento: aponta “ao mesmo tempo para o futuro e para o passado”, “paixão pelo novo e paixão pelo antigo”.",
+      "Seguem mais pares: “ideias novas e ideias renovadas”, “Renascimento de um mundo esquecido e nascimento de um mundo novo”, construção de nova ciência e destruição de antigas crenças.",
+      "Um fenômeno que reúne direções opostas ao mesmo tempo é ambivalente.",
+      "Conservador e visionário pegam só uma das metades; dogmático contraria a crítica às verdades tradicionais; ingênuo não tem apoio no texto.",
+      "Alternativa A."
+    ],
+    "trap": "Escolher visionário por causa da nova ciência, ignorando a outra metade, que é o resgate do passado.",
+    "retrieval": [
+      "Quais pares opostos o texto atribui ao Renascimento?",
+      "Por que conservador e visionário são respostas parciais?"
+    ],
+    "transfer": "Exercício autoral: um bairro mantém casarões tombados e recebe prédios de vidro, festeja tradições e atrai empresas de tecnologia. Que adjetivo sintetiza esse bairro? Justifique com dois pares.",
+    "criteria": [
+      "Ambivalente, ou de dupla orientação.",
+      "Dois pares opostos simultâneos, um ligado à tradição e outro à novidade."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "ambivalente."
+      },
+      {
+        "id": "b",
+        "text": "conservador."
+      },
+      {
+        "id": "c",
+        "text": "ingênuo."
+      },
+      {
+        "id": "d",
+        "text": "dogmático."
+      },
+      {
+        "id": "e",
+        "text": "visionário."
+      }
+    ],
+    "pages": [
+      4,
+      5
+    ],
+    "statement": "Leia o trecho do texto “A invenção das crenças”, de Adauto Novaes, para responder às questões de 08 a 11.\n\nNos três últimos livros publicados na série “Mutações”, procuramos analisar as principais questões postas pelas grandes transformações por que passa o Ocidente a partir das revoluções tecnocientífica, biotecnológica e da informática. Os três livros foram:\n\n• Mutações — Novas configurações do mundo. Este primeiro livro mostra de que maneira a ciência e a técnica estão produzindo transformações sem precedentes na história, em todas as áreas da atividade humana.\n\n• Mutações — A condição humana. No segundo livro, os ensaios respondem à questão: o que é viver neste novo mundo?\n\n• Mutações — A experiência do pensamento. Este terceiro livro procurou analisar um problema muito específico dessa mutação: posto que ela se origina da revolução tecnocientífica e praticamente sem a ação dos pressupostos das ciências humanas, tendemos a dizer que ela é feita no vazio do pensamento. Ou melhor, vivemos uma realidade tão inteiramente nova que nem mesmo os velhos conceitos conseguem explicar o que acontece. Como escreveu, portanto, Montaigne: quando a razão falha, voltemos à experiência. O que há de peculiar na mutação hoje é que ela não recorre às “duas maiores invenções da humanidade, o passado e o futuro”. Tomemos como exemplo outra prodigiosa mutação que foi o Renascimento: ela apontava ao mesmo tempo para o futuro e para o passado, verdadeira paixão pelo novo e paixão pelo antigo. Seus eruditos, escreve o filósofo Alexandre Koyré, “exumaram todos os textos esquecidos em velhas bibliotecas monásticas: leram tudo, estudaram tudo, tudo editaram. Fizeram renascer todas as doutrinas esquecidas dos velhos filósofos da Grécia e do Oriente: Platão, Plotino, o estoicismo, o epicurismo e pitagorismo, o hermetismo e a cabala. Seus sábios tentaram fundar uma nova ciência, uma nova física, uma nova astronomia; ampliação sem precedente da imagem histórica, geográfica, científica do homem e do mundo. Efervescência confusa e fecunda de ideias novas e ideias renovadas. Renascimento de um mundo esquecido e nascimento de um mundo novo. Mas também: crítica, abalo e, enfim, destruição e morte progressiva das antigas crenças, das antigas concepções, das antigas verdades tradicionais, que davam ao homem a certeza do saber e a segurança da ação”. Nada disso vemos hoje na mutação tecnocientífica, a não ser o elogio dos fatos e dos acontecimentos técnicos e, principalmente, o elogio do presente eterno, sem passado nem futuro.\n\n(https://artepensamento.ims.com.br. Adaptado.)\n\nEm relação ao Renascimento, o autor ressalta, sobretudo, seu caráter",
+    "statementComplete": true
+  },
+  {
+    "number": 10,
+    "topicId": "por_texto",
+    "subject": "Português",
+    "chapter": "Fatores de Textualidade",
+    "title": "O trecho mais impessoal",
+    "concept": "Marcas de subjetividade; pré-requisito: identificar primeira pessoa, adjetivos avaliativos e retificações.",
+    "steps": [
+      "Procure marcas de subjetividade: verbos na primeira pessoa (tomemos, procuramos, vivemos, tendemos), adjetivos avaliativos e retificações do próprio enunciador.",
+      "A tem “tomemos” e o avaliativo “prodigiosa”; B tem “procuramos”; C tem “ou melhor” e “vivemos”; D tem “tendemos a dizer”.",
+      "E está na terceira pessoa, com sujeito “este primeiro livro”, e descreve o conteúdo da obra sem o autor se pôr no enunciado.",
+      "O critério não é o assunto, e sim a ausência de marcas do enunciador.",
+      "Alternativa E."
+    ],
+    "trap": "Escolher D por começar em terceira pessoa (“Este terceiro livro”), sem notar o “tendemos a dizer” no meio do período.",
+    "retrieval": [
+      "Quais formas verbais denunciam a primeira pessoa?",
+      "Por que “prodigiosa” pesa contra A?"
+    ],
+    "transfer": "Exercício autoral: ordene da mais pessoal para a mais impessoal: “Acho que a pesquisa falhou”; “A pesquisa, infelizmente, falhou”; “A pesquisa não confirmou a hipótese”.",
+    "criteria": [
+      "A primeira tem opinião em primeira pessoa; a segunda, advérbio avaliativo; a terceira é impessoal.",
+      "A justificativa nomeia a marca de subjetividade de cada uma."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "“Tomemos como exemplo outra prodigiosa mutação que foi o Renascimento: ela apontava ao mesmo tempo para o futuro e para o passado, verdadeira paixão pelo novo e paixão pelo antigo.” (4º parágrafo)"
+      },
+      {
+        "id": "b",
+        "text": "“Nos três últimos livros publicados na série ‘Mutações’, procuramos analisar as principais questões postas pelas grandes transformações por que passa o Ocidente a partir das revoluções tecnocientífica, biotecnológica e da informática.” (1º parágrafo)"
+      },
+      {
+        "id": "c",
+        "text": "“Ou melhor, vivemos uma realidade tão inteiramente nova que nem mesmo os velhos conceitos conseguem explicar o que acontece.” (4º parágrafo)"
+      },
+      {
+        "id": "d",
+        "text": "“Este terceiro livro procurou analisar um problema muito específico dessa mutação: posto que ela se origina da revolução tecnocientífica e praticamente sem a ação dos pressupostos das ciências humanas, tendemos a dizer que ela é feita no vazio do pensamento.” (4º parágrafo)"
+      },
+      {
+        "id": "e",
+        "text": "“Este primeiro livro mostra de que maneira a ciência e a técnica estão produzindo transformações sem precedentes na história, em todas as áreas da atividade humana.” (2º parágrafo)"
+      }
+    ],
+    "pages": [
+      4,
+      5
+    ],
+    "statement": "Leia o trecho do texto “A invenção das crenças”, de Adauto Novaes, para responder às questões de 08 a 11.\n\nNos três últimos livros publicados na série “Mutações”, procuramos analisar as principais questões postas pelas grandes transformações por que passa o Ocidente a partir das revoluções tecnocientífica, biotecnológica e da informática. Os três livros foram:\n\n• Mutações — Novas configurações do mundo. Este primeiro livro mostra de que maneira a ciência e a técnica estão produzindo transformações sem precedentes na história, em todas as áreas da atividade humana.\n\n• Mutações — A condição humana. No segundo livro, os ensaios respondem à questão: o que é viver neste novo mundo?\n\n• Mutações — A experiência do pensamento. Este terceiro livro procurou analisar um problema muito específico dessa mutação: posto que ela se origina da revolução tecnocientífica e praticamente sem a ação dos pressupostos das ciências humanas, tendemos a dizer que ela é feita no vazio do pensamento. Ou melhor, vivemos uma realidade tão inteiramente nova que nem mesmo os velhos conceitos conseguem explicar o que acontece. Como escreveu, portanto, Montaigne: quando a razão falha, voltemos à experiência. O que há de peculiar na mutação hoje é que ela não recorre às “duas maiores invenções da humanidade, o passado e o futuro”. Tomemos como exemplo outra prodigiosa mutação que foi o Renascimento: ela apontava ao mesmo tempo para o futuro e para o passado, verdadeira paixão pelo novo e paixão pelo antigo. Seus eruditos, escreve o filósofo Alexandre Koyré, “exumaram todos os textos esquecidos em velhas bibliotecas monásticas: leram tudo, estudaram tudo, tudo editaram. Fizeram renascer todas as doutrinas esquecidas dos velhos filósofos da Grécia e do Oriente: Platão, Plotino, o estoicismo, o epicurismo e pitagorismo, o hermetismo e a cabala. Seus sábios tentaram fundar uma nova ciência, uma nova física, uma nova astronomia; ampliação sem precedente da imagem histórica, geográfica, científica do homem e do mundo. Efervescência confusa e fecunda de ideias novas e ideias renovadas. Renascimento de um mundo esquecido e nascimento de um mundo novo. Mas também: crítica, abalo e, enfim, destruição e morte progressiva das antigas crenças, das antigas concepções, das antigas verdades tradicionais, que davam ao homem a certeza do saber e a segurança da ação”. Nada disso vemos hoje na mutação tecnocientífica, a não ser o elogio dos fatos e dos acontecimentos técnicos e, principalmente, o elogio do presente eterno, sem passado nem futuro.\n\n(https://artepensamento.ims.com.br. Adaptado.)\n\nDos seguintes trechos extraídos do texto, aquele cuja formulação pode ser considerada mais objetiva e impessoal é:",
+    "statementComplete": true
+  },
+  {
+    "number": 11,
+    "topicId": "por_sintaxe",
+    "subject": "Português",
+    "chapter": "Orações Adverbiais",
+    "title": "“Posto que” com valor causal",
+    "concept": "Valor semântico de conjunção; pré-requisito: testar paráfrases causal e concessiva.",
+    "steps": [
+      "Isole a relação: [a mutação nasce sem os pressupostos das ciências humanas] → [tendemos a dizer que é feita no vazio do pensamento].",
+      "Teste a paráfrase: “como ela se origina... sem a ação das ciências humanas, tendemos a dizer...”. O sentido se mantém: a primeira oração é o motivo da segunda.",
+      "“Posto que” costuma ser concessiva na gramática normativa, mas aqui o contexto não admite oposição; o texto usa o valor causal, frequente no uso.",
+      "Não é condição (não há hipótese), nem consequência ou conclusão (a oração vem antes e justifica), nem comparação.",
+      "Alternativa D."
+    ],
+    "trap": "Responder pela regra decorada (“posto que” é concessiva) e não pelo sentido construído no trecho.",
+    "retrieval": [
+      "Que paráfrase com “como” confirma a causa?",
+      "Por que a oração não pode ser consequência?"
+    ],
+    "transfer": "Exercício autoral: em “Posto que chovia muito, o jogo foi adiado”, identifique o valor da oração e reescreva-a com outra conjunção de mesmo sentido.",
+    "criteria": [
+      "Valor causal.",
+      "Reescrita com “como”, “visto que” ou “já que”, mantendo o sentido."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "comparação."
+      },
+      {
+        "id": "b",
+        "text": "conclusão."
+      },
+      {
+        "id": "c",
+        "text": "condição."
+      },
+      {
+        "id": "d",
+        "text": "causa."
+      },
+      {
+        "id": "e",
+        "text": "consequência."
+      }
+    ],
+    "pages": [
+      5
+    ],
+    "statement": "Leia o trecho do texto “A invenção das crenças”, de Adauto Novaes, para responder às questões de 08 a 11.\n\nNos três últimos livros publicados na série “Mutações”, procuramos analisar as principais questões postas pelas grandes transformações por que passa o Ocidente a partir das revoluções tecnocientífica, biotecnológica e da informática. Os três livros foram:\n\n• Mutações — Novas configurações do mundo. Este primeiro livro mostra de que maneira a ciência e a técnica estão produzindo transformações sem precedentes na história, em todas as áreas da atividade humana.\n\n• Mutações — A condição humana. No segundo livro, os ensaios respondem à questão: o que é viver neste novo mundo?\n\n• Mutações — A experiência do pensamento. Este terceiro livro procurou analisar um problema muito específico dessa mutação: posto que ela se origina da revolução tecnocientífica e praticamente sem a ação dos pressupostos das ciências humanas, tendemos a dizer que ela é feita no vazio do pensamento. Ou melhor, vivemos uma realidade tão inteiramente nova que nem mesmo os velhos conceitos conseguem explicar o que acontece. Como escreveu, portanto, Montaigne: quando a razão falha, voltemos à experiência. O que há de peculiar na mutação hoje é que ela não recorre às “duas maiores invenções da humanidade, o passado e o futuro”. Tomemos como exemplo outra prodigiosa mutação que foi o Renascimento: ela apontava ao mesmo tempo para o futuro e para o passado, verdadeira paixão pelo novo e paixão pelo antigo. Seus eruditos, escreve o filósofo Alexandre Koyré, “exumaram todos os textos esquecidos em velhas bibliotecas monásticas: leram tudo, estudaram tudo, tudo editaram. Fizeram renascer todas as doutrinas esquecidas dos velhos filósofos da Grécia e do Oriente: Platão, Plotino, o estoicismo, o epicurismo e pitagorismo, o hermetismo e a cabala. Seus sábios tentaram fundar uma nova ciência, uma nova física, uma nova astronomia; ampliação sem precedente da imagem histórica, geográfica, científica do homem e do mundo. Efervescência confusa e fecunda de ideias novas e ideias renovadas. Renascimento de um mundo esquecido e nascimento de um mundo novo. Mas também: crítica, abalo e, enfim, destruição e morte progressiva das antigas crenças, das antigas concepções, das antigas verdades tradicionais, que davam ao homem a certeza do saber e a segurança da ação”. Nada disso vemos hoje na mutação tecnocientífica, a não ser o elogio dos fatos e dos acontecimentos técnicos e, principalmente, o elogio do presente eterno, sem passado nem futuro.\n\n(https://artepensamento.ims.com.br. Adaptado.)\n\n“posto que ela se origina da revolução tecnocientífica e praticamente sem a ação dos pressupostos das ciências humanas, tendemos a dizer que ela é feita no vazio do pensamento.” (4º parágrafo)\n\nEm relação ao trecho que a sucede, a oração sublinhada (posto que ela se origina da revolução tecnocientífica e praticamente sem a ação dos pressupostos das ciências humanas) expressa ideia de",
+    "statementComplete": true
+  },
+  {
+    "number": 12,
+    "topicId": "por_lit_modernismo",
+    "subject": "Português",
+    "chapter": "Semana de Arte Moderna",
+    "title": "Do escândalo à renovação",
+    "concept": "Identificação de movimento literário por sua recepção histórica; pré-requisito: lembrar a reação inicial à Semana de 22.",
+    "steps": [
+      "Junte as pistas: movimento “complexo e contraditório”, visto primeiro como “excentricidade e afronta ao bom gosto” e depois como referência da renovação artística.",
+      "Essa trajetória é a do Modernismo: a Semana de 1922 foi recebida com vaias e escândalo e, depois, tornou-se marco da arte brasileira.",
+      "“Assimilar com originalidade as sugestões das matrizes culturais” lembra a Antropofagia de Oswald de Andrade: deglutir as vanguardas europeias para produzir algo próprio.",
+      "O Romantismo também buscou literatura nacional, mas não foi recebido como afronta ao bom gosto; Arcadismo, Realismo e Naturalismo não correspondem à “fase mais fecunda” aberta pela ruptura.",
+      "Alternativa A."
+    ],
+    "trap": "Escolher Romantismo pela ideia de literatura própria, ignorando a recepção escandalosa que define o Modernismo.",
+    "retrieval": [
+      "Que episódio histórico corresponde à “afronta ao bom gosto”?",
+      "Que conceito modernista explica a assimilação original das matrizes?"
+    ],
+    "transfer": "Exercício autoral: um crítico afirma que certo movimento “devorou as vanguardas europeias para devolvê-las com sabor brasileiro”. Nomeie o manifesto e explique a metáfora.",
+    "criteria": [
+      "Manifesto Antropófago, de Oswald de Andrade.",
+      "Devorar é absorver criticamente a influência estrangeira para criar algo nacional."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "Modernismo."
+      },
+      {
+        "id": "b",
+        "text": "Romantismo."
+      },
+      {
+        "id": "c",
+        "text": "Arcadismo."
+      },
+      {
+        "id": "d",
+        "text": "Realismo."
+      },
+      {
+        "id": "e",
+        "text": "Naturalismo."
+      }
+    ],
+    "pages": [
+      6
+    ],
+    "statement": "Este movimento foi complexo e contraditório, com linhas centrais e linhas secundárias, mas iniciou uma era de transformações essenciais. Depois de ter sido considerado excentricidade e afronta ao bom gosto, acabou tornando-se um grande fator de renovação e o ponto de referência da atividade artística e literária. De certo modo, abriu a fase mais fecunda da literatura brasileira, que já havia adquirido maturidade suficiente para assimilar com originalidade as sugestões das matrizes culturais, produzindo em larga escala uma literatura própria.\n\n(Antonio Candido. Iniciação à literatura brasileira, 2010. Adaptado.)\n\nO movimento a que o texto se refere é o",
+    "statementComplete": true
+  },
+  {
+    "number": 13,
+    "topicId": "por_lit_classica_barroca",
+    "subject": "Português",
+    "chapter": "Renascimento e Camões",
+    "title": "Onde está o locus amoenus",
+    "concept": "Tópico clássico em soneto; pré-requisito: diferenciar descrição da natureza e reflexão amorosa.",
+    "steps": [
+      "Locus amoenus é o “lugar ameno”: a paisagem natural agradável e serena, típica da tradição clássica.",
+      "Os dois quartetos enumeram essa paisagem: a serra fresca, os castanheiros, os ribeiros, o som do mar, o pôr do sol, os gados, as nuvens.",
+      "O primeiro terceto resume (“enfim, tudo o que a rara natureza... nos of’rece”) e já introduz a dor; o segundo terceto trata só do sofrimento pela ausência da amada.",
+      "A quarta estrofe não descreve a natureza, então B e E caem; A e D cortam metade da enumeração.",
+      "Alternativa C."
+    ],
+    "trap": "Contar a quarta estrofe por causa de “alegrias”, quando ali o tema já é a tristeza pela ausência da amada.",
+    "retrieval": [
+      "Quais elementos da paisagem aparecem em cada quarteto?",
+      "O que muda a partir de “enfim”?"
+    ],
+    "transfer": "Exercício autoral: num poema, as duas primeiras estrofes descrevem um jardim florido e a terceira diz “mas sem teu riso tudo é deserto”. Indique onde está o locus amoenus e que contraste a última estrofe cria.",
+    "criteria": [
+      "As duas primeiras estrofes trazem o lugar ameno.",
+      "A última estrofe opõe a beleza externa ao vazio interior causado pela ausência."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "na primeira estrofe, apenas."
+      },
+      {
+        "id": "b",
+        "text": "na primeira e na quarta estrofes."
+      },
+      {
+        "id": "c",
+        "text": "na primeira e na segunda estrofes."
+      },
+      {
+        "id": "d",
+        "text": "na segunda estrofe, apenas."
+      },
+      {
+        "id": "e",
+        "text": "na segunda e na quarta estrofes."
+      }
+    ],
+    "pages": [
+      6
+    ],
+    "statement": "Leia o soneto de Luís de Camões para responder às questões de 13 a 15.\n\nA fermosura desta fresca serra\ne a sombra dos verdes castanheiros,\no manso caminhar destes ribeiros,\ndonde toda a tristeza se desterra;\n\no rouco som do mar, a estranha¹ terra,\no esconder do sol pelos outeiros²,\no recolher dos gados derradeiros,\ndas nuvens pelo ar a branda guerra;\n\nenfim, tudo o que a rara natureza\ncom tanta variedade nos of’rece,\nme está, se não te vejo, magoando.\n\nSem ti, tudo me enoja e me aborrece;\nsem ti, perpetuamente estou passando,\nnas mores alegrias, mor tristeza.\n\n(Luís de Camões. Sonetos, 2001.)\n\n¹ estranha: rara, que não é comum, que não é vulgar.\n² outeiros: montes.\n\nNo soneto, o tópico clássico do locus amoenus está bem exemplificado",
+    "statementComplete": true
+  },
+  {
+    "number": 14,
+    "topicId": "por_texto",
+    "subject": "Português",
+    "chapter": "Figuras de Linguagem",
+    "title": "A branda guerra das nuvens",
+    "concept": "Paradoxo; pré-requisito: diferenciar termos que se excluem de termos apenas contrastantes.",
+    "steps": [
+      "Paradoxo é a união, numa mesma expressão, de ideias que logicamente se excluem.",
+      "“Guerra” evoca violência e conflito; “branda” significa suave, mansa. Uma guerra branda é contraditória em si, e descreve as nuvens que se movem e se chocam com suavidade.",
+      "Nos outros versos não há choque lógico: A diz que a tristeza é afastada; B expressa desgosto; C elogia a serra; D personifica o pôr do sol.",
+      "Atenção: o último verso do soneto (“nas mores alegrias, mor tristeza”) também é paradoxal, mas não está entre as alternativas.",
+      "Alternativa E."
+    ],
+    "trap": "Escolher D por ver figura de linguagem no “esconder do sol”, que é personificação, não paradoxo.",
+    "retrieval": [
+      "Que traços de sentido de “guerra” e “branda” se chocam?",
+      "Por que A não é paradoxo?"
+    ],
+    "transfer": "Exercício autoral: classifique como paradoxo ou antítese: “silêncio ensurdecedor” e “riam uns, choravam outros”.",
+    "criteria": [
+      "“Silêncio ensurdecedor” é paradoxo: os termos se excluem na mesma expressão.",
+      "“Riam uns, choravam outros” é antítese: termos opostos aplicados a sujeitos diferentes."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "“donde toda a tristeza se desterra;” (1ª estrofe)"
+      },
+      {
+        "id": "b",
+        "text": "“Sem ti, tudo me enoja e me aborrece;” (4ª estrofe)"
+      },
+      {
+        "id": "c",
+        "text": "“A fermosura desta fresca serra” (1ª estrofe)"
+      },
+      {
+        "id": "d",
+        "text": "“o esconder do sol pelos outeiros,” (2ª estrofe)"
+      },
+      {
+        "id": "e",
+        "text": "“das nuvens pelo ar a branda guerra;” (2ª estrofe)"
+      }
+    ],
+    "pages": [
+      6
+    ],
+    "statement": "Leia o soneto de Luís de Camões para responder às questões de 13 a 15.\n\nA fermosura desta fresca serra\ne a sombra dos verdes castanheiros,\no manso caminhar destes ribeiros,\ndonde toda a tristeza se desterra;\n\no rouco som do mar, a estranha¹ terra,\no esconder do sol pelos outeiros²,\no recolher dos gados derradeiros,\ndas nuvens pelo ar a branda guerra;\n\nenfim, tudo o que a rara natureza\ncom tanta variedade nos of’rece,\nme está, se não te vejo, magoando.\n\nSem ti, tudo me enoja e me aborrece;\nsem ti, perpetuamente estou passando,\nnas mores alegrias, mor tristeza.\n\n(Luís de Camões. Sonetos, 2001.)\n\n¹ estranha: rara, que não é comum, que não é vulgar.\n² outeiros: montes.\n\nO eu lírico recorre a uma expressão paradoxal no verso:",
+    "statementComplete": true
+  },
+  {
+    "number": 15,
+    "topicId": "por_norma_culta",
+    "subject": "Português",
+    "chapter": "Processos de Formação de Palavras",
+    "title": "O caminhar que vira substantivo",
+    "concept": "Derivação imprópria; pré-requisito: reconhecer o artigo como marca de substantivação.",
+    "steps": [
+      "Procure uma palavra que mudou de classe sem ganhar prefixo nem sufixo.",
+      "Em “o manso caminhar”, o infinitivo caminhar vem precedido de artigo (o) e qualificado por adjetivo (manso): funciona como substantivo.",
+      "O verbo virou substantivo sem alteração de forma, que é a derivação imprópria.",
+      "Tristeza (triste + -eza) e perpetuamente (perpétua + -mente) são derivações sufixais; desterra tem prefixo; som, ar e guerra são substantivos primitivos. O soneto tem outros casos, como “o esconder” e “o recolher”, mas eles não estão nas alternativas.",
+      "Alternativa B."
+    ],
+    "trap": "Marcar E por causa do advérbio em -mente, que é derivação sufixal, e não mudança de classe sem alteração de forma.",
+    "retrieval": [
+      "Que palavras acompanham “caminhar” e mostram que ele virou substantivo?",
+      "Por que “tristeza” não é derivação imprópria?"
+    ],
+    "transfer": "Exercício autoral: em “O amanhã a Deus pertence” e “Ouvi um não seco”, identifique a palavra substantivada e sua classe original.",
+    "criteria": [
+      "“Amanhã”, advérbio substantivado pelo artigo “o”.",
+      "“Não”, advérbio substantivado por “um” e qualificado por “seco”."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "“donde toda a tristeza se desterra;” (1ª estrofe)"
+      },
+      {
+        "id": "b",
+        "text": "“o manso caminhar destes ribeiros,” (1ª estrofe)"
+      },
+      {
+        "id": "c",
+        "text": "“o rouco som do mar, a estranha terra,” (2ª estrofe)"
+      },
+      {
+        "id": "d",
+        "text": "“das nuvens pelo ar a branda guerra;” (2ª estrofe)"
+      },
+      {
+        "id": "e",
+        "text": "“sem ti, perpetuamente estou passando,” (4ª estrofe)"
+      }
+    ],
+    "pages": [
+      6
+    ],
+    "statement": "Leia o soneto de Luís de Camões para responder às questões de 13 a 15.\n\nA fermosura desta fresca serra\ne a sombra dos verdes castanheiros,\no manso caminhar destes ribeiros,\ndonde toda a tristeza se desterra;\n\no rouco som do mar, a estranha¹ terra,\no esconder do sol pelos outeiros²,\no recolher dos gados derradeiros,\ndas nuvens pelo ar a branda guerra;\n\nenfim, tudo o que a rara natureza\ncom tanta variedade nos of’rece,\nme está, se não te vejo, magoando.\n\nSem ti, tudo me enoja e me aborrece;\nsem ti, perpetuamente estou passando,\nnas mores alegrias, mor tristeza.\n\n(Luís de Camões. Sonetos, 2001.)\n\n¹ estranha: rara, que não é comum, que não é vulgar.\n² outeiros: montes.\n\nUm vocábulo também pode ser formado quando passa de uma classe gramatical a outra, sem qualquer modificação de sua forma. Tal processo de formação de palavras é denominado derivação imprópria. Observa-se um exemplo de derivação imprópria no verso:",
+    "statementComplete": true
+  },
+  {
+    "number": 16,
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Digital Technology",
+    "title": "Por que o artigo saiu naquela data",
+    "concept": "Contexto de publicação; pré-requisito: relacionar a data do artigo à notícia citada no primeiro parágrafo.",
+    "steps": [
+      "O primeiro parágrafo cita uma reportagem do Wall Street Journal de 14.09.2021: o Facebook tinha pesquisa interna sobre os danos do Instagram e a escondeu (“swept those findings under the rug”).",
+      "O artigo é de 16.09.2021, dois dias depois. A publicação reage, portanto, a essa revelação recente.",
+      "“Acobertamento de informações relevantes à saúde pública” traduz o ato de esconder dados sobre autoimagem e bem-estar de adolescentes.",
+      "A e E são genéricas e não explicam a data; C culpa os jovens; D contradiz o texto, que denuncia a busca de lucro.",
+      "Alternativa B."
+    ],
+    "trap": "Escolher A, verdadeira em termos gerais, mas sem relação com o “em particular” e com a data pedida.",
+    "retrieval": [
+      "Que fato de 14 de setembro motivou o artigo?",
+      "O que significa “swept under the rug”?"
+    ],
+    "transfer": "Exercício autoral: um artigo de 3 de março comenta “a multa aplicada ontem a uma montadora que fraudou testes de emissão”. Explique o fato que motiva a publicação e por que essa explicação é mais precisa que “o interesse pelo meio ambiente”.",
+    "criteria": [
+      "O fato é a multa por fraude divulgada no dia anterior.",
+      "A explicação específica liga data e notícia; a genérica não explica o momento."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "à relevância que temas relacionados às mídias sociais assumem no universo da pesquisa hoje em dia."
+      },
+      {
+        "id": "b",
+        "text": "à divulgação recente de acobertamento de informações relevantes à saúde pública por parte de empresa de mídia social."
+      },
+      {
+        "id": "c",
+        "text": "à urgência de exposição ao grande público de determinados comportamentos nocivos dos jovens."
+      },
+      {
+        "id": "d",
+        "text": "ao interesse de grandes companhias americanas em salvaguardar o bem-estar da população."
+      },
+      {
+        "id": "e",
+        "text": "à preocupação da sociedade quanto à crescente obsessão dos jovens pelo uso do Facebook ou Instagram."
+      }
+    ],
+    "pages": [
+      7
+    ],
+    "statement": "Leia o texto para responder às questões de 16 a 22.\n\nFacebook officials had internal research in March 2020 showing that Instagram — the social media platform most used by adolescents — is harmful to teen girls’ body image and well-being but swept those findings under the rug to continue conducting business as usual, according to a Sept. 14, 2021, Wall Street Journal report.\n\nFacebook’s policy of pursuing profits regardless of documented harm has sparked comparisons to Big Tobacco, which knew in the 1950s that its products were carcinogenic but publicly denied it into the 21st century. Those of us who study social media use in teens didn’t need a suppressed internal research study to know that Instagram can harm teens.\n\nUnderstanding the impact of social media on teens is important. A Pew Research Center poll shows that 89% of teens report they are online “almost constantly” or “several times a day”. Teens are more likely to log on to Instagram than any other social media site. It is a prevalent part of adolescent life. Yet studies consistently show that the more often teens use Instagram, the worse their overall well-being, self-esteem, life satisfaction, mood and body image.\n\nBut Instagram isn’t problematic simply because it is popular. There are two key features that seem to make it particularly risky. First, it allows users to follow both celebrities and peers, both of whom can present a manipulated, filtered picture of an unrealistic body along with a highly curated impression of a perfect life. Meanwhile, Facebook has been relegated to the uncool soccer moms and grandparents. For teens, this integration of celebrities and retouched versions of real-life peers presents a ripe environment for upward social comparison, or comparing yourself to someone who is “better” in some respect.\n\nInstagram is also risky for teens because its emphasis on pictures of the body leads users to focus on how their bodies look to others. Being an object for others to view doesn’t help the “selfie generation” feel empowered and sure of themselves — it can do exactly the opposite. These are not insignificant health concerns, because body dissatisfaction during the teen years is a powerful and consistent predictor of later eating disorder symptoms.\n\nFacebook has acknowledged internally what researchers have been documenting for years: Instagram can be harmful to teens. The big question will be how Facebook handles these damaging results. History and the courts have been less than forgiving of the head-in-the-sand approach of Big Tobacco.\n\n(Christia Spears Brown. www.theconversation.com, 16.09.2021. Adaptado.)\n\nA publicação do texto no site theconversation.com, na data de 16 de setembro de 2021, deve-se, em particular,",
+    "statementComplete": true
+  },
+  {
+    "number": 17,
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Digital Technology",
+    "title": "Facebook e Big Tobacco lado a lado",
+    "concept": "Comparação argumentativa; pré-requisito: identificar o traço comum entre os dois termos comparados.",
+    "steps": [
+      "Big Tobacco: “knew in the 1950s that its products were carcinogenic but publicly denied it”.",
+      "Facebook: tinha pesquisa interna sobre os danos do Instagram, mas a escondeu para seguir com os negócios.",
+      "O ponto comum é saber dos danos à saúde e não reconhecê-los publicamente, exatamente o que diz A.",
+      "B fala de sucesso de mercado; C diz que admitiram a ganância, o que o texto não afirma; D e E trazem fatos que o texto não atribui às duas empresas.",
+      "Alternativa A."
+    ],
+    "trap": "Escolher C pela menção a “pursuing profits”, quando o texto não diz que as empresas admitiram essa busca.",
+    "retrieval": [
+      "Que verbo descreve a atitude pública da indústria do tabaco?",
+      "Que expressão mostra que o Facebook escondeu a pesquisa?"
+    ],
+    "transfer": "Exercício autoral: “Like the asbestos industry decades ago, the company hid lab results showing its product was toxic.” Indique o traço comum da comparação, em português.",
+    "criteria": [
+      "Ocultar evidência conhecida de toxicidade do produto.",
+      "A resposta não confunde o traço comum com sucesso comercial."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "neither of the two have publicly acknowledged proven health damage precipitated by their products."
+      },
+      {
+        "id": "b",
+        "text": "their products, though at different time periods, have been top brands in the world market."
+      },
+      {
+        "id": "c",
+        "text": "both companies have admitted their eagerness for increasing gains and achieving success."
+      },
+      {
+        "id": "d",
+        "text": "they have both been subject of articles by The Wall Street Journal, an important mainstream media institution."
+      },
+      {
+        "id": "e",
+        "text": "both companies have been the subject of research papers on carcinogenic illnesses."
+      }
+    ],
+    "pages": [
+      7
+    ],
+    "statement": "Leia o texto para responder às questões de 16 a 22.\n\nFacebook officials had internal research in March 2020 showing that Instagram — the social media platform most used by adolescents — is harmful to teen girls’ body image and well-being but swept those findings under the rug to continue conducting business as usual, according to a Sept. 14, 2021, Wall Street Journal report.\n\nFacebook’s policy of pursuing profits regardless of documented harm has sparked comparisons to Big Tobacco, which knew in the 1950s that its products were carcinogenic but publicly denied it into the 21st century. Those of us who study social media use in teens didn’t need a suppressed internal research study to know that Instagram can harm teens.\n\nUnderstanding the impact of social media on teens is important. A Pew Research Center poll shows that 89% of teens report they are online “almost constantly” or “several times a day”. Teens are more likely to log on to Instagram than any other social media site. It is a prevalent part of adolescent life. Yet studies consistently show that the more often teens use Instagram, the worse their overall well-being, self-esteem, life satisfaction, mood and body image.\n\nBut Instagram isn’t problematic simply because it is popular. There are two key features that seem to make it particularly risky. First, it allows users to follow both celebrities and peers, both of whom can present a manipulated, filtered picture of an unrealistic body along with a highly curated impression of a perfect life. Meanwhile, Facebook has been relegated to the uncool soccer moms and grandparents. For teens, this integration of celebrities and retouched versions of real-life peers presents a ripe environment for upward social comparison, or comparing yourself to someone who is “better” in some respect.\n\nInstagram is also risky for teens because its emphasis on pictures of the body leads users to focus on how their bodies look to others. Being an object for others to view doesn’t help the “selfie generation” feel empowered and sure of themselves — it can do exactly the opposite. These are not insignificant health concerns, because body dissatisfaction during the teen years is a powerful and consistent predictor of later eating disorder symptoms.\n\nFacebook has acknowledged internally what researchers have been documenting for years: Instagram can be harmful to teens. The big question will be how Facebook handles these damaging results. History and the courts have been less than forgiving of the head-in-the-sand approach of Big Tobacco.\n\n(Christia Spears Brown. www.theconversation.com, 16.09.2021. Adaptado.)\n\nFacebook and Big Tobacco have been put side by side in the first two paragraphs for the reason that",
+    "statementComplete": true
+  },
+  {
+    "number": 18,
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Digital Technology",
+    "title": "O sentido de “pursuing”",
+    "concept": "Vocabulário em contexto; pré-requisito: reconhecer pursue + objeto como “buscar”.",
+    "steps": [
+      "“To pursue” significa perseguir, buscar, ir atrás de algo.",
+      "No trecho, o Facebook segue uma política de buscar lucros “regardless of documented harm”, sem considerar os danos documentados.",
+      "O sinônimo é “seeking”, de buscar.",
+      "Generating (gerar) e increasing (aumentar) falam do resultado, não da busca; exhibiting (exibir) e hiding (esconder) mudam o sentido.",
+      "Alternativa D."
+    ],
+    "trap": "Escolher generating porque lucro costuma ser “gerado”, trocando a intenção (buscar) pelo resultado (gerar).",
+    "retrieval": [
+      "Qual o sentido básico de “to pursue”?",
+      "Por que generating altera o sentido?"
+    ],
+    "transfer": "Exercício autoral: em “She is pursuing a degree in medicine”, substitua “pursuing” por um sinônimo e traduza a frase.",
+    "criteria": [
+      "Seeking ou working towards.",
+      "Ela está cursando, ou buscando, uma graduação em medicina."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "exhibiting."
+      },
+      {
+        "id": "b",
+        "text": "generating."
+      },
+      {
+        "id": "c",
+        "text": "increasing."
+      },
+      {
+        "id": "d",
+        "text": "seeking."
+      },
+      {
+        "id": "e",
+        "text": "hiding."
+      }
+    ],
+    "pages": [
+      7
+    ],
+    "statement": "Leia o texto para responder às questões de 16 a 22.\n\nFacebook officials had internal research in March 2020 showing that Instagram — the social media platform most used by adolescents — is harmful to teen girls’ body image and well-being but swept those findings under the rug to continue conducting business as usual, according to a Sept. 14, 2021, Wall Street Journal report.\n\nFacebook’s policy of pursuing profits regardless of documented harm has sparked comparisons to Big Tobacco, which knew in the 1950s that its products were carcinogenic but publicly denied it into the 21st century. Those of us who study social media use in teens didn’t need a suppressed internal research study to know that Instagram can harm teens.\n\nUnderstanding the impact of social media on teens is important. A Pew Research Center poll shows that 89% of teens report they are online “almost constantly” or “several times a day”. Teens are more likely to log on to Instagram than any other social media site. It is a prevalent part of adolescent life. Yet studies consistently show that the more often teens use Instagram, the worse their overall well-being, self-esteem, life satisfaction, mood and body image.\n\nBut Instagram isn’t problematic simply because it is popular. There are two key features that seem to make it particularly risky. First, it allows users to follow both celebrities and peers, both of whom can present a manipulated, filtered picture of an unrealistic body along with a highly curated impression of a perfect life. Meanwhile, Facebook has been relegated to the uncool soccer moms and grandparents. For teens, this integration of celebrities and retouched versions of real-life peers presents a ripe environment for upward social comparison, or comparing yourself to someone who is “better” in some respect.\n\nInstagram is also risky for teens because its emphasis on pictures of the body leads users to focus on how their bodies look to others. Being an object for others to view doesn’t help the “selfie generation” feel empowered and sure of themselves — it can do exactly the opposite. These are not insignificant health concerns, because body dissatisfaction during the teen years is a powerful and consistent predictor of later eating disorder symptoms.\n\nFacebook has acknowledged internally what researchers have been documenting for years: Instagram can be harmful to teens. The big question will be how Facebook handles these damaging results. History and the courts have been less than forgiving of the head-in-the-sand approach of Big Tobacco.\n\n(Christia Spears Brown. www.theconversation.com, 16.09.2021. Adaptado.)\n\nOn the first line of the second paragraph “Facebook’s policy of pursuing profits”, the underlined term (pursuing) can be replaced, with no change in meaning, by",
+    "statementComplete": true
+  },
+  {
+    "number": 19,
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Digital Technology",
+    "title": "Por que estudar adolescentes e Instagram",
+    "concept": "Justificativa no parágrafo; pré-requisito: ligar os dados de uso à importância declarada.",
+    "steps": [
+      "O parágrafo abre com a tese: “Understanding the impact of social media on teens is important”.",
+      "A justificativa vem em dados: 89% dos adolescentes estão online quase o tempo todo ou várias vezes ao dia; o Instagram é a rede que eles mais acessam; “It is a prevalent part of adolescent life”.",
+      "Isso é o que E diz: o Instagram ocupa espaço muito significativo no dia a dia dos adolescentes.",
+      "A confunde a fonte do dado com a justificativa; B generaliza para todas as idades; C e D contradizem a frase com “Yet”, que aponta piora no bem-estar.",
+      "Alternativa E."
+    ],
+    "trap": "Escolher A porque o Pew Research Center aparece no parágrafo, quando ele é só a fonte da estatística.",
+    "retrieval": [
+      "Que frase resume o papel do Instagram na vida adolescente?",
+      "Por que C contradiz o parágrafo?"
+    ],
+    "transfer": "Exercício autoral: “Studying sleep in medical students matters: 70% of them sleep less than six hours a night.” Indique a tese e o dado que a justifica.",
+    "criteria": [
+      "Tese: é importante estudar o sono desses estudantes.",
+      "Justificativa: a alta proporção que dorme pouco."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "they have been carried out by well-reputed institutions such as the Pew Research Center."
+      },
+      {
+        "id": "b",
+        "text": "social media platforms are part of nearly every age group’s lives nowadays."
+      },
+      {
+        "id": "c",
+        "text": "social media have proved to be a source of life satisfaction for a number of young people."
+      },
+      {
+        "id": "d",
+        "text": "Instagram is, by far, the most suitable platform for teenagers’ mental health."
+      },
+      {
+        "id": "e",
+        "text": "Instagram occupies a highly significant space in teenagers’ day-to-day time."
+      }
+    ],
+    "pages": [
+      7,
+      8
+    ],
+    "statement": "Leia o texto para responder às questões de 16 a 22.\n\nFacebook officials had internal research in March 2020 showing that Instagram — the social media platform most used by adolescents — is harmful to teen girls’ body image and well-being but swept those findings under the rug to continue conducting business as usual, according to a Sept. 14, 2021, Wall Street Journal report.\n\nFacebook’s policy of pursuing profits regardless of documented harm has sparked comparisons to Big Tobacco, which knew in the 1950s that its products were carcinogenic but publicly denied it into the 21st century. Those of us who study social media use in teens didn’t need a suppressed internal research study to know that Instagram can harm teens.\n\nUnderstanding the impact of social media on teens is important. A Pew Research Center poll shows that 89% of teens report they are online “almost constantly” or “several times a day”. Teens are more likely to log on to Instagram than any other social media site. It is a prevalent part of adolescent life. Yet studies consistently show that the more often teens use Instagram, the worse their overall well-being, self-esteem, life satisfaction, mood and body image.\n\nBut Instagram isn’t problematic simply because it is popular. There are two key features that seem to make it particularly risky. First, it allows users to follow both celebrities and peers, both of whom can present a manipulated, filtered picture of an unrealistic body along with a highly curated impression of a perfect life. Meanwhile, Facebook has been relegated to the uncool soccer moms and grandparents. For teens, this integration of celebrities and retouched versions of real-life peers presents a ripe environment for upward social comparison, or comparing yourself to someone who is “better” in some respect.\n\nInstagram is also risky for teens because its emphasis on pictures of the body leads users to focus on how their bodies look to others. Being an object for others to view doesn’t help the “selfie generation” feel empowered and sure of themselves — it can do exactly the opposite. These are not insignificant health concerns, because body dissatisfaction during the teen years is a powerful and consistent predictor of later eating disorder symptoms.\n\nFacebook has acknowledged internally what researchers have been documenting for years: Instagram can be harmful to teens. The big question will be how Facebook handles these damaging results. History and the courts have been less than forgiving of the head-in-the-sand approach of Big Tobacco.\n\n(Christia Spears Brown. www.theconversation.com, 16.09.2021. Adaptado.)\n\nAccording to the third paragraph, studies about the impact of social media on the teen generation are justified considering that",
+    "statementComplete": true
+  },
+  {
+    "number": 20,
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Digital Technology",
+    "title": "O contraste introduzido por “Yet”",
+    "concept": "Conectivos em inglês; pré-requisito: reconhecer “yet” no início de oração como adversativo.",
+    "steps": [
+      "No início de oração, “yet” equivale a “however” ou “but”: porém, no entanto.",
+      "Antes: o Instagram é parte predominante da vida adolescente. Depois: quanto mais o usam, pior o bem-estar.",
+      "A presença massiva vem acompanhada de um efeito negativo, e “yet” marca essa oposição: é contraste.",
+      "O valor de tempo (“ainda”, “até agora”) aparece em frases como “not yet”, não no início de oração; causa, consequência e reiteração não descrevem a relação.",
+      "Alternativa C."
+    ],
+    "trap": "Traduzir “yet” sempre como “ainda” e marcar relação de tempo, ignorando a posição no início da oração.",
+    "retrieval": [
+      "Que conectivo em português substitui “Yet” aqui?",
+      "Em que construção “yet” tem valor temporal?"
+    ],
+    "transfer": "Exercício autoral: classifique “yet” em “The drug is cheap, yet effective” e em “The results have not arrived yet”.",
+    "criteria": [
+      "No primeiro, contraste (barato, porém eficaz).",
+      "No segundo, tempo (ainda não chegaram)."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "cause-and-effect relation."
+      },
+      {
+        "id": "b",
+        "text": "consequence."
+      },
+      {
+        "id": "c",
+        "text": "contrast."
+      },
+      {
+        "id": "d",
+        "text": "reiteration."
+      },
+      {
+        "id": "e",
+        "text": "time relation."
+      }
+    ],
+    "pages": [
+      8
+    ],
+    "statement": "Leia o texto para responder às questões de 16 a 22.\n\nFacebook officials had internal research in March 2020 showing that Instagram — the social media platform most used by adolescents — is harmful to teen girls’ body image and well-being but swept those findings under the rug to continue conducting business as usual, according to a Sept. 14, 2021, Wall Street Journal report.\n\nFacebook’s policy of pursuing profits regardless of documented harm has sparked comparisons to Big Tobacco, which knew in the 1950s that its products were carcinogenic but publicly denied it into the 21st century. Those of us who study social media use in teens didn’t need a suppressed internal research study to know that Instagram can harm teens.\n\nUnderstanding the impact of social media on teens is important. A Pew Research Center poll shows that 89% of teens report they are online “almost constantly” or “several times a day”. Teens are more likely to log on to Instagram than any other social media site. It is a prevalent part of adolescent life. Yet studies consistently show that the more often teens use Instagram, the worse their overall well-being, self-esteem, life satisfaction, mood and body image.\n\nBut Instagram isn’t problematic simply because it is popular. There are two key features that seem to make it particularly risky. First, it allows users to follow both celebrities and peers, both of whom can present a manipulated, filtered picture of an unrealistic body along with a highly curated impression of a perfect life. Meanwhile, Facebook has been relegated to the uncool soccer moms and grandparents. For teens, this integration of celebrities and retouched versions of real-life peers presents a ripe environment for upward social comparison, or comparing yourself to someone who is “better” in some respect.\n\nInstagram is also risky for teens because its emphasis on pictures of the body leads users to focus on how their bodies look to others. Being an object for others to view doesn’t help the “selfie generation” feel empowered and sure of themselves — it can do exactly the opposite. These are not insignificant health concerns, because body dissatisfaction during the teen years is a powerful and consistent predictor of later eating disorder symptoms.\n\nFacebook has acknowledged internally what researchers have been documenting for years: Instagram can be harmful to teens. The big question will be how Facebook handles these damaging results. History and the courts have been less than forgiving of the head-in-the-sand approach of Big Tobacco.\n\n(Christia Spears Brown. www.theconversation.com, 16.09.2021. Adaptado.)\n\nIn the fragment from the third paragraph “Yet studies consistently show that the more often teens use Instagram”, the underlined word (Yet) indicates a",
+    "statementComplete": true
+  },
+  {
+    "number": 21,
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Digital Technology",
+    "title": "Comparação social com vidas editadas",
+    "concept": "Síntese de dois parágrafos; pré-requisito: distinguir o que o texto afirma do que extrapola.",
+    "steps": [
+      "O quarto parágrafo diz que celebridades e colegas exibem imagens “manipulated, filtered” e vidas “highly curated”, criando “a ripe environment for upward social comparison”.",
+      "B parafraseia isso: “fruitful context” (ambiente fértil) para “unhealthy analogies” (comparações nocivas) com “edited versions” (versões editadas) da vida alheia.",
+      "A extrapola: o texto diz que a insatisfação corporal prevê sintomas futuros, não que já haja aumento constante de casos. C atribui intenção deliberada ao Instagram, que o texto não afirma.",
+      "D inventa um empoderamento já conquistado; E fica só com as celebridades e esquece os colegas, que o texto destaca.",
+      "Alternativa B."
+    ],
+    "trap": "Escolher A pela menção a eating disorder, sem notar que o texto fala de preditor, e não de aumento já constatado.",
+    "retrieval": [
+      "O que é “upward social comparison”?",
+      "Por que C exagera a responsabilidade da plataforma?"
+    ],
+    "transfer": "Exercício autoral: um texto diz que fotos com filtro de colegas levam jovens a se acharem inferiores. Escreva, em inglês, uma frase que resuma o risco sem extrapolar.",
+    "criteria": [
+      "Algo como “Filtered photos of peers encourage unfavourable comparisons”.",
+      "A frase não afirma intenção da plataforma nem dados que o texto não traz."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "has contributed to ever increasing instances of eating disorder symptoms in youth."
+      },
+      {
+        "id": "b",
+        "text": "is a fruitful context for unhealthy analogies with edited versions of other people’s lives."
+      },
+      {
+        "id": "c",
+        "text": "deliberately manipulates and plays on young people’s feelings of insecurity and inadequacy."
+      },
+      {
+        "id": "d",
+        "text": "somehow sabotages the arduously achieved empowerment by the youngest generations."
+      },
+      {
+        "id": "e",
+        "text": "offers easy access to celebrities and their unreachable and perfect life styles."
+      }
+    ],
+    "pages": [
+      7,
+      8
+    ],
+    "statement": "Leia o texto para responder às questões de 16 a 22.\n\nFacebook officials had internal research in March 2020 showing that Instagram — the social media platform most used by adolescents — is harmful to teen girls’ body image and well-being but swept those findings under the rug to continue conducting business as usual, according to a Sept. 14, 2021, Wall Street Journal report.\n\nFacebook’s policy of pursuing profits regardless of documented harm has sparked comparisons to Big Tobacco, which knew in the 1950s that its products were carcinogenic but publicly denied it into the 21st century. Those of us who study social media use in teens didn’t need a suppressed internal research study to know that Instagram can harm teens.\n\nUnderstanding the impact of social media on teens is important. A Pew Research Center poll shows that 89% of teens report they are online “almost constantly” or “several times a day”. Teens are more likely to log on to Instagram than any other social media site. It is a prevalent part of adolescent life. Yet studies consistently show that the more often teens use Instagram, the worse their overall well-being, self-esteem, life satisfaction, mood and body image.\n\nBut Instagram isn’t problematic simply because it is popular. There are two key features that seem to make it particularly risky. First, it allows users to follow both celebrities and peers, both of whom can present a manipulated, filtered picture of an unrealistic body along with a highly curated impression of a perfect life. Meanwhile, Facebook has been relegated to the uncool soccer moms and grandparents. For teens, this integration of celebrities and retouched versions of real-life peers presents a ripe environment for upward social comparison, or comparing yourself to someone who is “better” in some respect.\n\nInstagram is also risky for teens because its emphasis on pictures of the body leads users to focus on how their bodies look to others. Being an object for others to view doesn’t help the “selfie generation” feel empowered and sure of themselves — it can do exactly the opposite. These are not insignificant health concerns, because body dissatisfaction during the teen years is a powerful and consistent predictor of later eating disorder symptoms.\n\nFacebook has acknowledged internally what researchers have been documenting for years: Instagram can be harmful to teens. The big question will be how Facebook handles these damaging results. History and the courts have been less than forgiving of the head-in-the-sand approach of Big Tobacco.\n\n(Christia Spears Brown. www.theconversation.com, 16.09.2021. Adaptado.)\n\nAccording to the fourth and fifth paragraphs, Instagram is problematic and risky because it",
+    "statementComplete": true
+  },
+  {
+    "number": 22,
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Digital Technology",
+    "title": "O que a história fez com a Big Tobacco",
+    "concept": "Interpretação de litotes; pré-requisito: entender “less than forgiving” como “nada indulgente”.",
+    "steps": [
+      "Frase-chave: “History and the courts have been less than forgiving of the head-in-the-sand approach of Big Tobacco”.",
+      "“Less than forgiving” é uma atenuação irônica que significa “nada indulgentes”: a história e os tribunais puniram a indústria do tabaco.",
+      "“Head-in-the-sand approach”, a postura do avestruz, é ignorar ou negar riscos conhecidos. Logo, a indústria foi condenada por sua atitude diante dos riscos confirmados dos produtos.",
+      "A e D dizem o contrário; C e E acrescentam fatos que o texto não traz. “The latter” retoma o último termo citado, Big Tobacco.",
+      "Alternativa B."
+    ],
+    "trap": "Ler “forgiving” isoladamente e marcar A, sem perceber que “less than” inverte o sentido.",
+    "retrieval": [
+      "O que significa “less than forgiving”?",
+      "A que se refere “the latter”?"
+    ],
+    "transfer": "Exercício autoral: interprete “The critics were less than enthusiastic about the film” e indique a figura de linguagem envolvida.",
+    "criteria": [
+      "Os críticos não gostaram do filme.",
+      "É uma litotes ou atenuação: nega-se o positivo para sugerir o negativo."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "been forgiven for its clandestine approach to business."
+      },
+      {
+        "id": "b",
+        "text": "been condemned for its attitude on the confirmed health risks of its goods."
+      },
+      {
+        "id": "c",
+        "text": "continued using an aggressive business style despite court warnings."
+      },
+      {
+        "id": "d",
+        "text": "been able to bring History and the courts to its side of the story."
+      },
+      {
+        "id": "e",
+        "text": "had accusations against it dismissed as complete falsehood."
+      }
+    ],
+    "pages": [
+      8
+    ],
+    "statement": "Leia o texto para responder às questões de 16 a 22.\n\nFacebook officials had internal research in March 2020 showing that Instagram — the social media platform most used by adolescents — is harmful to teen girls’ body image and well-being but swept those findings under the rug to continue conducting business as usual, according to a Sept. 14, 2021, Wall Street Journal report.\n\nFacebook’s policy of pursuing profits regardless of documented harm has sparked comparisons to Big Tobacco, which knew in the 1950s that its products were carcinogenic but publicly denied it into the 21st century. Those of us who study social media use in teens didn’t need a suppressed internal research study to know that Instagram can harm teens.\n\nUnderstanding the impact of social media on teens is important. A Pew Research Center poll shows that 89% of teens report they are online “almost constantly” or “several times a day”. Teens are more likely to log on to Instagram than any other social media site. It is a prevalent part of adolescent life. Yet studies consistently show that the more often teens use Instagram, the worse their overall well-being, self-esteem, life satisfaction, mood and body image.\n\nBut Instagram isn’t problematic simply because it is popular. There are two key features that seem to make it particularly risky. First, it allows users to follow both celebrities and peers, both of whom can present a manipulated, filtered picture of an unrealistic body along with a highly curated impression of a perfect life. Meanwhile, Facebook has been relegated to the uncool soccer moms and grandparents. For teens, this integration of celebrities and retouched versions of real-life peers presents a ripe environment for upward social comparison, or comparing yourself to someone who is “better” in some respect.\n\nInstagram is also risky for teens because its emphasis on pictures of the body leads users to focus on how their bodies look to others. Being an object for others to view doesn’t help the “selfie generation” feel empowered and sure of themselves — it can do exactly the opposite. These are not insignificant health concerns, because body dissatisfaction during the teen years is a powerful and consistent predictor of later eating disorder symptoms.\n\nFacebook has acknowledged internally what researchers have been documenting for years: Instagram can be harmful to teens. The big question will be how Facebook handles these damaging results. History and the courts have been less than forgiving of the head-in-the-sand approach of Big Tobacco.\n\n(Christia Spears Brown. www.theconversation.com, 16.09.2021. Adaptado.)\n\nThe last paragraph goes back to the comparison between Facebook and Big Tobacco and states that the latter has",
+    "statementComplete": true
+  },
+  {
+    "number": 23,
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Digital Technology",
+    "title": "O anúncio contra o artigo",
+    "concept": "Leitura comparativa; pré-requisito: localizar a afirmação do artigo sobre o público do Facebook.",
+    "steps": [
+      "No quarto parágrafo do artigo: “Facebook has been relegated to the uncool soccer moms and grandparents”, ou seja, ficou para mães e avós, deixou de atrair jovens.",
+      "O anúncio afirma o oposto: “65% of users are under the age of 35” e “still being adopted by 18–24-year-olds”.",
+      "A contradição está no público jovem: o anúncio diz que o Facebook continua amplamente usado por jovens.",
+      "A, D e E não aparecem em nenhum dos textos; C fala de alcance em todas as idades, ponto que o artigo não contesta.",
+      "Alternativa B."
+    ],
+    "trap": "Escolher C por causa de “A social platform for every age”, quando o artigo não discute alcance, e sim o desinteresse dos jovens.",
+    "retrieval": [
+      "Quem, segundo o artigo, ainda usa o Facebook?",
+      "Que dados do anúncio contestam isso?"
+    ],
+    "transfer": "Exercício autoral: um artigo diz que o rádio “ficou para motoristas mais velhos”; um anúncio diz que “60% dos ouvintes têm menos de 30 anos”. Formule a contradição em uma frase.",
+    "criteria": [
+      "O artigo associa o rádio a público velho; o anúncio diz que a maioria é jovem.",
+      "A frase compara o mesmo critério, a faixa etária, nos dois textos."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "é menos propício à mobilidade social do que o Instagram."
+      },
+      {
+        "id": "b",
+        "text": "é ainda hoje amplamente utilizado por grande parte da população mais jovem."
+      },
+      {
+        "id": "c",
+        "text": "é a mídia social de mais longo alcance em todas as faixas etárias."
+      },
+      {
+        "id": "d",
+        "text": "é acessado por pessoas de qualquer idade em busca de perfis profissionais."
+      },
+      {
+        "id": "e",
+        "text": "tende a focar em fatos positivos verdadeiros mais do que em imagens fabricadas."
+      }
+    ],
+    "pages": [
+      7,
+      8
+    ],
+    "statement": "Leia o texto para responder às questões de 16 a 22.\n\nFacebook officials had internal research in March 2020 showing that Instagram — the social media platform most used by adolescents — is harmful to teen girls’ body image and well-being but swept those findings under the rug to continue conducting business as usual, according to a Sept. 14, 2021, Wall Street Journal report.\n\nFacebook’s policy of pursuing profits regardless of documented harm has sparked comparisons to Big Tobacco, which knew in the 1950s that its products were carcinogenic but publicly denied it into the 21st century. Those of us who study social media use in teens didn’t need a suppressed internal research study to know that Instagram can harm teens.\n\nUnderstanding the impact of social media on teens is important. A Pew Research Center poll shows that 89% of teens report they are online “almost constantly” or “several times a day”. Teens are more likely to log on to Instagram than any other social media site. It is a prevalent part of adolescent life. Yet studies consistently show that the more often teens use Instagram, the worse their overall well-being, self-esteem, life satisfaction, mood and body image.\n\nBut Instagram isn’t problematic simply because it is popular. There are two key features that seem to make it particularly risky. First, it allows users to follow both celebrities and peers, both of whom can present a manipulated, filtered picture of an unrealistic body along with a highly curated impression of a perfect life. Meanwhile, Facebook has been relegated to the uncool soccer moms and grandparents. For teens, this integration of celebrities and retouched versions of real-life peers presents a ripe environment for upward social comparison, or comparing yourself to someone who is “better” in some respect.\n\nInstagram is also risky for teens because its emphasis on pictures of the body leads users to focus on how their bodies look to others. Being an object for others to view doesn’t help the “selfie generation” feel empowered and sure of themselves — it can do exactly the opposite. These are not insignificant health concerns, because body dissatisfaction during the teen years is a powerful and consistent predictor of later eating disorder symptoms.\n\nFacebook has acknowledged internally what researchers have been documenting for years: Instagram can be harmful to teens. The big question will be how Facebook handles these damaging results. History and the courts have been less than forgiving of the head-in-the-sand approach of Big Tobacco.\n\n(Christia Spears Brown. www.theconversation.com, 16.09.2021. Adaptado.)\n\nLeia o texto para responder às questões 23 e 24.\n\nIntroducing social media advertising\n\nWondering which social media platform complements your desired demographic and business Performance Indicators? Here is something about Facebook.\n\n• Active users: 2.6 billion\n• Device: 96% of Facebook users are on mobile\n• Demographic: 65% of users are under the age of 35\n• Time spent on Facebook: 58.5 minutes per day\n\nA social platform for every age — and surprisingly, still being adopted by 18–24-year-olds — Facebook offers a wide-reaching platform for social media ads.\n\nWhen it comes to advertising, Facebook is very switched on. It offers a plethora of options for businesses looking to promote their services. People turn to Facebook for first-hand reviews and recommendations too. This means it’s worth keeping this in mind and ensuring customers only have positive things to say when they visit your profile.\n\n(www.bannerflow. Adaptado.)\n\nO anúncio contradiz informações no quarto parágrafo do texto utilizado para as questões de 16 a 22 ao afirmar que o Facebook",
+    "statementComplete": true
+  },
+  {
+    "number": 24,
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Digital Technology",
+    "title": "O sentido de “ensuring”",
+    "concept": "Vocabulário em contexto; pré-requisito: reconhecer o verbo “ensure” como garantir.",
+    "steps": [
+      "“To ensure” significa garantir, assegurar que algo aconteça.",
+      "No anúncio: vale a pena “ensuring customers only have positive things to say”, ou seja, garantir que os clientes só tenham elogios a fazer.",
+      "O sinônimo é “guaranteeing”.",
+      "Hoping (esperar) é mais fraco; offering e proposing mudam o sentido; obliging (obrigar) sugere coação sobre os clientes, que a frase não diz.",
+      "Alternativa D."
+    ],
+    "trap": "Escolher hoping, que expressa desejo, e não a ação de assegurar o resultado.",
+    "retrieval": [
+      "Qual a diferença entre ensure e hope?",
+      "Por que obliging distorce o sentido?"
+    ],
+    "transfer": "Exercício autoral: traduza “Please ensure that all doors are locked before leaving” e indique um sinônimo de “ensure”.",
+    "criteria": [
+      "Por favor, certifique-se, ou garanta, de que todas as portas estejam trancadas antes de sair.",
+      "Sinônimos: make sure, guarantee."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "offering."
+      },
+      {
+        "id": "b",
+        "text": "proposing."
+      },
+      {
+        "id": "c",
+        "text": "hoping."
+      },
+      {
+        "id": "d",
+        "text": "guaranteeing."
+      },
+      {
+        "id": "e",
+        "text": "obliging."
+      }
+    ],
+    "pages": [
+      8
+    ],
+    "statement": "Leia o texto para responder às questões 23 e 24.\n\nIntroducing social media advertising\n\nWondering which social media platform complements your desired demographic and business Performance Indicators? Here is something about Facebook.\n\n• Active users: 2.6 billion\n• Device: 96% of Facebook users are on mobile\n• Demographic: 65% of users are under the age of 35\n• Time spent on Facebook: 58.5 minutes per day\n\nA social platform for every age — and surprisingly, still being adopted by 18–24-year-olds — Facebook offers a wide-reaching platform for social media ads.\n\nWhen it comes to advertising, Facebook is very switched on. It offers a plethora of options for businesses looking to promote their services. People turn to Facebook for first-hand reviews and recommendations too. This means it’s worth keeping this in mind and ensuring customers only have positive things to say when they visit your profile.\n\n(www.bannerflow. Adaptado.)\n\nIn the last sentence of the ad, the term “ensuring” means",
+    "statementComplete": true
+  },
+  {
+    "number": 25,
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Digital Technology",
+    "title": "Remédio que piora a dependência",
+    "concept": "Humor em tirinha; pré-requisito: entender a ambiguidade de “tablets”.",
+    "steps": [
+      "“How’s that bad?” significa “Por que isso é ruim?”. O “that” retoma a fala imediatamente anterior.",
+      "A fala anterior diz que o médico deu a Shifty uma receita: tomar 2 “tablets” por dia.",
+      "O menino entende tablets como comprimidos e não vê problema numa receita. O terceiro quadro revela o duplo sentido: Shifty leva dois tablets, aparelhos eletrônicos, o que agrava o vício.",
+      "B, C e D são informações do primeiro quadro, já comentadas; E não aparece na tirinha.",
+      "Alternativa A."
+    ],
+    "trap": "Responder B, o problema de fundo de Shifty, quando o pronome “that” retoma a receita mencionada logo antes.",
+    "retrieval": [
+      "O que o pronome “that” retoma?",
+      "Quais os dois sentidos de “tablets” na tirinha?"
+    ],
+    "transfer": "Exercício autoral: numa tirinha, alguém diz “The coach told him to hit the books”, e o atleta aparece socando livros. Explique o duplo sentido de “hit the books” que produz o humor.",
+    "criteria": [
+      "Sentido idiomático: estudar com afinco.",
+      "Sentido literal: bater nos livros, que o personagem executa."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "being given a prescription by the doctor."
+      },
+      {
+        "id": "b",
+        "text": "being addicted to social media."
+      },
+      {
+        "id": "c",
+        "text": "visiting the doctor."
+      },
+      {
+        "id": "d",
+        "text": "having a poor health condition."
+      },
+      {
+        "id": "e",
+        "text": "refusing to follow the doctor’s advice."
+      }
+    ],
+    "pages": [
+      9
+    ],
+    "statement": "Leia a tirinha.\n\n[Tirinha em três quadros. 1º quadro: um rato pergunta a um menino: “Did you know Shifty went to a doctor last week for his addiction to social media?”; o menino responde: “It sounds serious! Is he going to be okay?”. 2º quadro: o rato diz: “Debatable... They gave him a prescription and told him to take 2 tablets daily.”; o menino pergunta: “How’s that bad?”. 3º quadro: diante de uma loja de computadores com o cartaz “Tablets on sale!”, um homem corre atrás de outro rato, que foge com dois tablets, gritando: “Hey... come back with those!”.]\n\n(www.reddit.com. Adaptado.)\n\nThe question “How’s that bad?”, in the second panel, refers to Shifty’s",
+    "statementComplete": true
+  }
+]
