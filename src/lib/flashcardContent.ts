@@ -1,4 +1,5 @@
 import { Flashcard, WorkFlashcard } from '../types';
+import { rewriteMediaInData } from './mediaBase';
 
 // Conteúdo estático (mesmo pra toda estudante, não muda por usuária) —
 // ~17 mil cartões inteiros no bundle JS estourariam o tamanho do app à toa;
@@ -30,12 +31,12 @@ export function dropIncompleteFlashcards(cards: Flashcard[]): Flashcard[] {
 export async function loadFlashcardsForSubject(subject: string): Promise<Flashcard[]> {
   const res = await fetch(`/flashcards/${slugify(subject)}.json`);
   if (!res.ok) throw new Error(`Não foi possível carregar os flashcards de ${subject}.`);
-  const cards = await res.json() as Flashcard[];
+  const cards = rewriteMediaInData(await res.json() as Flashcard[]);
   return dropIncompleteFlashcards(cards);
 }
 
 export async function loadObraFlashcards(): Promise<WorkFlashcard[]> {
   const res = await fetch('/flashcards/obras.json');
   if (!res.ok) throw new Error('Não foi possível carregar os flashcards de obras obrigatórias.');
-  return res.json();
+  return rewriteMediaInData(await res.json() as WorkFlashcard[]);
 }

@@ -72,6 +72,16 @@ export default function Conexoes() {
     }
   }, [loadGoogleData]);
 
+  // No app, a autorização do Google acontece no navegador do sistema, e o
+  // callback cai no site, não aqui. Ao voltar para o app a tela fica visível de
+  // novo: é a hora de reler o status no servidor.
+  useEffect(() => {
+    if (!signedIn) return;
+    const onVisible = () => { if (document.visibilityState === 'visible') void refreshConnection(); };
+    document.addEventListener('visibilitychange', onVisible);
+    return () => document.removeEventListener('visibilitychange', onVisible);
+  }, [signedIn, refreshConnection]);
+
   // O callback do Google devolve a aluna pra cá com ?google=... dizendo como
   // a autorização terminou.
   useEffect(() => {

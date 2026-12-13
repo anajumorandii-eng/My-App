@@ -8,9 +8,10 @@
 // cada uma mostra, para a questão continuar legível se a imagem não carregar.
 
 import type { DiscursiveQuestion } from '../types';
+import { mediaUrl } from '../lib/mediaBase';
 
 const SRC = 'https://www.curso-objetivo.br/vestibular/resolucao-comentada/famerp/2026/2dia/famerp2026_2dia_prova.pdf';
-const fig = (n: number, alt: string) => [{ url: `/question-media/discursivas/famerp-2026/q${String(n).padStart(2, '0')}.webp`, alt }];
+const fig = (n: number, alt: string) => [{ url: mediaUrl(`/question-media/discursivas/famerp-2026/q${String(n).padStart(2, '0')}.webp`), alt }];
 
 const base = { board: 'Famerp', year: 2026, sourceUrl: SRC } as const;
 

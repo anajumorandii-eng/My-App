@@ -1,5 +1,6 @@
 import { getFirebaseIdToken } from './auth';
 import { apiUrl } from './apiBase';
+import { isNativeApp } from './platform';
 
 export function isPushSupported(): boolean {
   return typeof window !== 'undefined' && 'serviceWorker' in navigator && 'PushManager' in window;
@@ -10,7 +11,9 @@ export function isPushSupported(): boolean {
 // with notification permission granted. Detecting this lets the UI point
 // the student at the actual fix instead of a dead-end "not supported".
 export function needsIosHomeScreenInstall(): boolean {
-  if (typeof window === 'undefined' || isPushSupported()) return false;
+  // Dentro do app de loja não existe "Tela de Início" a adicionar: o aviso
+  // mandaria a pessoa fazer algo impossível. Lembretes nativos vêm depois.
+  if (typeof window === 'undefined' || isPushSupported() || isNativeApp()) return false;
   const isIos = /iphone|ipad|ipod/i.test(navigator.userAgent)
     || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1); // iPadOS reports as Mac
   const isStandalone = window.matchMedia('(display-mode: standalone)').matches

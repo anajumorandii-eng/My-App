@@ -10,7 +10,10 @@ import {
   onAuthStateChanged,
   User,
   signOut,
+  signInWithCredential,
 } from 'firebase/auth';
+import { FirebaseAuthentication } from '@capacitor-firebase/authentication';
+import { isNativeApp } from './platform';
 import firebaseConfig from '../../firebase-applet-config.json';
 
 export const app = initializeApp({
@@ -163,7 +166,36 @@ export const initAuth = (
   };
 };
 
+// No app de loja o popup e o redirect não servem: o Google recusa login em
+// WebView embutida ("disallowed_useragent"). O SDK nativo abre a conta do
+// aparelho e devolve só o ID token do Google; quem entra é o SDK web, com a
+// mesma credencial (skipNativeAuth em capacitor.config.ts). Assim o User, o
+// ID token mandado ao servidor e as regras do Firestore são os mesmos da web.
+const NATIVE_CANCEL_PATTERN = /cancel/i;
+
+async function nativeGoogleSignIn(): Promise<User | null> {
+  let idToken: string | undefined;
+  try {
+    const result = await FirebaseAuthentication.signInWithGoogle();
+    idToken = result.credential?.idToken;
+  } catch (error: any) {
+    if (NATIVE_CANCEL_PATTERN.test(String(error?.message ?? error?.code ?? ''))) {
+      throw new Error('O login com o Google foi cancelado antes de concluir. Tente novamente.');
+    }
+    console.error('Native sign in error:', error);
+    throw new Error(describeAuthError(error));
+  }
+  if (!idToken) throw new Error('O Google não devolveu a credencial de login. Tente novamente.');
+  const result = await signInWithCredential(auth, GoogleAuthProvider.credential(idToken));
+  setConnectedUser(result.user);
+  return result.user;
+}
+
 export const googleSignIn = async (): Promise<User | null> => {
+  if (isNativeApp()) {
+    await persistenceReady;
+    return nativeGoogleSignIn();
+  }
   try {
     await persistenceReady;
     const result = await signInWithPopup(auth, provider);
@@ -184,6 +216,9 @@ export const googleSignIn = async (): Promise<User | null> => {
 };
 
 export const logout = async () => {
+  // Sem sair também do SDK nativo, o próximo "Entrar" reusaria a conta Google
+  // anterior sem perguntar qual conta usar.
+  if (isNativeApp()) await FirebaseAuthentication.signOut().catch(() => undefined);
   await signOut(auth);
   setConnectedUser(null);
 };

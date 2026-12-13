@@ -1,5 +1,7 @@
 import { authHeaders } from './auth';
 import { apiUrl } from './apiBase';
+import { Browser } from '@capacitor/browser';
+import { isNativeApp } from './platform';
 
 /**
  * Conexão com a agenda e o Drive. O que a aluna autoriza aqui vale até ela
@@ -44,6 +46,13 @@ export async function startGoogleConnection(returnTo = '/conexoes'): Promise<voi
   });
   if (!response.ok) throw await readError(response, 'Não foi possível iniciar a conexão com o Google.');
   const { url } = await response.json() as { url: string };
+  // A tela de consentimento do Google também recusa WebView embutida. No app,
+  // ela abre no navegador do sistema; a autorização fica guardada no servidor,
+  // e a tela de Conexões lê o status de novo quando a pessoa volta ao app.
+  if (isNativeApp()) {
+    await Browser.open({ url });
+    return;
+  }
   window.location.assign(url);
 }
 
