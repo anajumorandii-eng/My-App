@@ -10,6 +10,7 @@ import {
 } from '../lib/googleConnection';
 import { isoToLocalDate } from '../features/availability/time';
 import { Panel } from '../components/ui/Panel';
+import { apiUrl } from '../lib/apiBase';
 
 export default function Conexoes() {
   // Dois estados diferentes, que antes viviam colapsados num só: estar logada
@@ -30,8 +31,8 @@ export default function Conexoes() {
       const headers = await authHeaders();
       const localDate = isoToLocalDate(new Date().toISOString());
       const [eventsRes, filesRes] = await Promise.all([
-        fetch(`/api/calendar/events?date=${encodeURIComponent(localDate)}`, { headers }),
-        fetch('/api/drive/files', { headers }),
+        fetch(apiUrl(`/api/calendar/events?date=${encodeURIComponent(localDate)}`), { headers }),
+        fetch(apiUrl('/api/drive/files'), { headers }),
       ]);
 
       // 409 = a autorização do Google não existe mais (revogada na conta dela,

@@ -1,6 +1,7 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import { BarChart3, ShieldCheck } from 'lucide-react';
 import { getFirebaseIdToken } from '../lib/auth';
+import { apiUrl } from '../lib/apiBase';
 
 interface DayMetric { date: string; requests: number; failures: number; cached: number; fallbacks: number; totalTokens: number; estimatedCostUsd: number }
 
@@ -10,7 +11,7 @@ export default function Admin() {
   useEffect(() => {
     getFirebaseIdToken().then(async (token) => {
       if (!token) throw new Error('Entre na conta administrativa.');
-      const response = await fetch('/api/admin/metrics', { headers: { Authorization: `Bearer ${token}` } });
+      const response = await fetch(apiUrl('/api/admin/metrics'), { headers: { Authorization: `Bearer ${token}` } });
       const body = await response.json();
       if (!response.ok) throw new Error(body.error || 'Falha ao carregar métricas.');
       setDays(body.days);

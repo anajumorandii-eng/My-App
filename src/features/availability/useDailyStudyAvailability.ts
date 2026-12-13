@@ -18,6 +18,7 @@ import {
   type WeeklySchedule,
 } from './types';
 import { createInitialWeeklySchedule } from './weeklyScheduleSeed';
+import { apiUrl } from '../../lib/apiBase';
 
 const CALENDAR_WARNING = 'Não foi possível carregar as exceções do Google Calendar.';
 const SCHEDULE_WARNING = 'Não foi possível carregar sua disponibilidade salva.';
@@ -192,7 +193,7 @@ async function loadCalendarOverlay(localDate: string, isConnected: boolean, cont
     const request = (async (): Promise<CalendarOverlayInput> => {
       const headers = await authHeaders();
       if (controller.signal.aborted) throw new Error('Calendar request cancelled');
-      const response = await fetch(`/api/calendar/events?date=${encodeURIComponent(localDate)}`, {
+      const response = await fetch(apiUrl(`/api/calendar/events?date=${encodeURIComponent(localDate)}`), {
         headers, signal: controller.signal,
       });
       if (response.status === 409) return { status: 'disconnected' };

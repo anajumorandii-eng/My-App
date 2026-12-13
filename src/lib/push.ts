@@ -1,4 +1,5 @@
 import { getFirebaseIdToken } from './auth';
+import { apiUrl } from './apiBase';
 
 export function isPushSupported(): boolean {
   return typeof window !== 'undefined' && 'serviceWorker' in navigator && 'PushManager' in window;
@@ -45,7 +46,7 @@ export async function enableReviewReminders(): Promise<void> {
   const permission = await Notification.requestPermission();
   if (permission !== 'granted') throw new Error('Permissão de notificação negada.');
 
-  const keyResponse = await fetch('/api/push/vapid-public-key');
+  const keyResponse = await fetch(apiUrl('/api/push/vapid-public-key'));
   if (!keyResponse.ok) throw new Error('Notificações push não estão configuradas no servidor.');
   const { publicKey } = await keyResponse.json() as { publicKey: string };
 
@@ -60,7 +61,7 @@ export async function enableReviewReminders(): Promise<void> {
   });
 
   try {
-    const response = await authedFetch('/api/push/subscribe', {
+    const response = await authedFetch(apiUrl('/api/push/subscribe'), {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify(subscription.toJSON()),
@@ -79,5 +80,5 @@ export async function enableReviewReminders(): Promise<void> {
 export async function disableReviewReminders(): Promise<void> {
   const subscription = await getCurrentPushSubscription();
   await subscription?.unsubscribe();
-  await authedFetch('/api/push/unsubscribe', { method: 'POST' }).catch(() => undefined);
+  await authedFetch(apiUrl('/api/push/unsubscribe'), { method: 'POST' }).catch(() => undefined);
 }

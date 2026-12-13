@@ -33,7 +33,7 @@ async function montagens(): Promise<Array<{ caminho: string; instrucao: string }
 
 test('o teste encontra as rotas /api do server.ts (senão ele passaria vazio)', async () => {
   const caminhos = (await montagens()).map((m) => m.caminho);
-  for (const esperado of ['/api/health', '/api/ai', '/api/admin', '/api/admin/content', '/api/podcast-audio', '/api/internal', '/api/push', '/api/calendar/events', '/api/drive/files', '/api/oauth/google']) {
+  for (const esperado of ['/api/health', '/api/ai', '/api/admin', '/api/admin/content', '/api/podcast-audio', '/api/internal', '/api/push', '/api/calendar/events', '/api/drive/files', '/api/oauth/google', '/api/account']) {
     assert.ok(caminhos.includes(esperado), `não achei a montagem de ${esperado}`);
   }
 });

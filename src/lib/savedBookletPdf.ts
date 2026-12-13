@@ -1,8 +1,9 @@
 import { authHeaders } from './auth';
 import { validateBookletMetadata, type BookletMode, type BookletMetadata } from './bookletPlan';
+import { apiUrl } from './apiBase';
 
 export type SavedBookletPdf = { blob: Blob; sheets: number; blankPages?: number; coverBlob?: Blob; contentPages?: number; layoutVersion?: 2; legacy?: boolean };
-const path=(id:string,mode:BookletMode)=>`/api/study-pdf/saved/${id}/booklet${mode==='separate'?'?mode=separate':''}`;
+const path=(id:string,mode:BookletMode)=>apiUrl(`/api/study-pdf/saved/${id}/booklet${mode==='separate'?'?mode=separate':''}`);
 const readError=()=>new Error('Não foi possível recuperar o livreto salvo. Tente novamente para manter suas capas.');
 export async function loadSavedBookletPdf(documentId:string,signal:AbortSignal,mode:BookletMode='integrated'):Promise<SavedBookletPdf|undefined>{
  const response=await fetch(path(documentId,mode),{headers:await authHeaders(),signal});
