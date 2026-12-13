@@ -304871,5 +304871,1366 @@
       "questionNumber": 90
     },
     "explanation": "Gabarito oficial: C · UNESP 2019 · V1 · questão 90.\n\nConceito e pré-requisitos\nLogaritmo decimal: inverter 10 − log n; pré-requisito: definição de log.\n\nResolução por etapas\n1. Identificar dados: 10 − log n = 8 → log n = 2.\n2. Escolher a estratégia: n = 10² = 100.\n3. Aplicar o conceito: Risco: 1 em 100.\n4. Justificar: = 1%.\n5. Conferir: Alternativa C.\n\nPadrão de cobrança e pegadinha\nLer o 8 como log n leva a 1 em 100 milhões.\n\nRevisão ativa — responda sem consultar\n1. O que significa log n = 2?\n2. Como transformar “1 em 100” em porcentagem?\n\nTransferência — Exercício autoral: qual risco corresponde a índice 7?\nCritérios de resposta:\n• Equação resolvida.\n• Conversão em porcentagem."
+  },
+  {
+    "id": "unifesp_2022_v1_q01",
+    "topicId": "por_texto",
+    "subject": "Português",
+    "chapter": "Leitura de Textos Cômicos",
+    "prompt": "Examine o cartum de Farley Katz, publicado no Instagram da revista The New Yorker em 18.06.2018.\n\n[Cartum: à noite, um fazendeiro de macacão e forcado, ao lado de um menino, aponta para um grande celeiro cujas portas estão fechadas por correntes cruzadas e um cadeado enorme.]\n\n“This is the barn where we keep our feelings.\nIf a feeling comes to you,\nbring it out here and lock it up.”\n\nImplícito à fala do homem está um elogio",
+    "options": [
+      {
+        "id": "a",
+        "text": "à ingenuidade."
+      },
+      {
+        "id": "b",
+        "text": "à insensibilidade."
+      },
+      {
+        "id": "c",
+        "text": "ao isolamento."
+      },
+      {
+        "id": "d",
+        "text": "à agressividade."
+      },
+      {
+        "id": "e",
+        "text": "à privacidade."
+      }
+    ],
+    "correctOptionId": "b",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 3,
+        "url": "/question-media/oficiais/unifesp-2022-v1/p03.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UNIFESP_2022_dia_1_objetiva_V1.pdf",
+      "page": 3,
+      "questionNumber": 1
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2022,
+      "sourceUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2022/Unifesp/FaseUnica_466/prova/prova.pdf",
+      "answerKeyUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2022/Unifesp/FaseUnica_466/gabarito/gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 1
+    },
+    "explanation": "Gabarito oficial: B · UNIFESP 2022 · V1 · questão 1.\n\nConceito e pré-requisitos\nHumor por inversão de valores em cartum; pré-requisito: reconhecer o que a fala trata como virtude.\n\nResolução por etapas\n1. Identificar dados: Traduza a fala: “Este é o celeiro onde guardamos nossos sentimentos. Se um sentimento vier até você, traga-o aqui e tranque-o”.\n2. Escolher a estratégia: O pai ensina ao filho um procedimento: sentir algo é tratado como perigo que precisa ser contido, como um animal bravo.\n3. Aplicar o conceito: Quem tranca as emoções valoriza não senti-las; o valor implícito é a insensibilidade, apresentada como conduta exemplar.\n4. Justificar: Isolamento e privacidade dizem respeito a pessoas e espaços, não às emoções; ingenuidade e agressividade não aparecem na cena. O humor está em tratar a repressão afetiva como virtude doméstica.\n5. Conferir: Alternativa B.\n\nPadrão de cobrança e pegadinha\nEscolher isolamento porque o celeiro fica afastado, quando o que se isola são os sentimentos, e não a pessoa.\n\nRevisão ativa — responda sem consultar\n1. O que o cadeado e as correntes dizem sobre como a família vê os sentimentos?\n2. Por que privacidade não é o valor elogiado?\n\nTransferência — Exercício autoral: uma mãe diz ao filho “Aqui em casa, choro só no banheiro, com a porta trancada”. Identifique o valor implícito elogiado e o recurso que produz humor.\nCritérios de resposta:\n• O valor é o controle ou a ocultação das emoções.\n• O humor vem de tratar uma regra emocional como norma doméstica banal."
+  },
+  {
+    "id": "unifesp_2022_v1_q02",
+    "topicId": "por_lit_romantismo_realismo",
+    "subject": "Português",
+    "chapter": "Machado de Assis",
+    "prompt": "Para responder às questões de 02 a 06, leia o trecho inicial de uma crônica de Machado de Assis, publicada originalmente em 17.07.1892.\n\nUm dia desta semana, farto de vendavais, naufrágios, boatos, mentiras, polêmicas, farto de ver como se descompõem os homens, acionistas e diretores, importadores e industriais, farto de mim, de ti, de todos, de um tumulto sem vida, de um silêncio sem quietação, peguei de uma página de anúncios, e disse comigo:\n\n— Eia, passemos em revista as procuras e ofertas, caixeiros desempregados, pianos, magnésias, sabonetes, oficiais de barbeiro, casas para alugar, amas de leite, cobradores, coqueluche, hipotecas, professores, tosses crônicas...\n\nE o meu espírito, estendendo e juntando as mãos e os braços, como fazem os nadadores, que caem do alto, mergulhou por uma coluna abaixo. Quando voltou à tona, trazia entre os dedos esta pérola:\n\n“Uma viúva interessante, distinta, de boa família e independente de meios, deseja encontrar por esposo um homem de meia-idade, sério, instruído, e também com meios de vida, que esteja como ela cansado de viver só; resposta por carta ao escritório desta folha, com as iniciais M.R...., anunciando, a fim de ser procurada essa carta.”\n\nGentil viúva, eu não sou o homem que procuras, mas desejava ver-te, ou, quando menos, possuir o teu retrato, porque tu não és qualquer pessoa, tu vales alguma coisa mais que o comum das mulheres. Ai de quem está só! dizem as sagradas letras, mas não foi a religião que te inspirou esse anúncio. Nem motivo teológico, nem metafísico. Positivo também não, porque o positivismo é infenso às segundas núpcias. Que foi então, senão a triste, longa e aborrecida experiência? Não queres amar; estás cansada de viver só.\n\nE a cláusula de ser o esposo outro aborrecido, farto de solidão, mostra que tu não queres enganar, nem sacrificar ninguém. Ficam desde já excluídos os sonhadores, os que amem o mistério e procurem justamente esta ocasião de comprar um bilhete na loteria da vida. Que não pedes um diálogo de amor, é claro, desde que impões a cláusula da meia-idade, zona em que as paixões arrefecem, onde as flores vão perdendo a cor purpúrea e o viço eterno. Não há de ser um náufrago, à espera de uma tábua de salvação, pois que exiges que também possua. E há de ser instruído, para encher com as coisas do espírito as longas noites do coração, e contar (sem as mãos presas) a tomada de Constantinopla.\n\nViúva dos meus pecados, quem és tu que sabes tanto? O teu anúncio lembra a carta de certo capitão da guarda de Nero. Rico, interessante, aborrecido, como tu, escreveu um dia ao grave Sêneca, perguntando-lhe como se havia de curar do tédio que sentia, e explicava-se por figura: “Não é a tempestade que me aflige, é o enjoo do mar”. Viúva minha, o que tu queres realmente, não é um marido, é um remédio contra o enjoo. Vês que a travessia ainda é longa — porque a tua idade está entre trinta e dois e trinta e oito anos —, o mar é agitado, o navio joga muito; precisas de um preparado para matar esse mal cruel e indefinível. Não te contentas com o remédio de Sêneca, que era justamente a solidão, “a vida retirada, em que a alma acha todo o seu sossego”. Tu já provaste esse preparado; não te fez nada. Tentas outro; mas queres menos um companheiro que uma companhia.\n\n(Machado de Assis. Crônicas escolhidas, 2013.)\n\nPara o cronista, a viúva",
+    "options": [
+      {
+        "id": "a",
+        "text": "ainda não se mostra preparada para um novo relacionamento amoroso."
+      },
+      {
+        "id": "b",
+        "text": "revela, sobretudo, receio de se mostrar uma mulher vulnerável."
+      },
+      {
+        "id": "c",
+        "text": "revela, sobretudo, receio de passar o restante da vida sozinha."
+      },
+      {
+        "id": "d",
+        "text": "procura um novo companheiro que a faça perder o medo de amar."
+      },
+      {
+        "id": "e",
+        "text": "ainda não encontrou, ao longo da vida, um amor verdadeiro."
+      }
+    ],
+    "correctOptionId": "c",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 3,
+        "url": "/question-media/oficiais/unifesp-2022-v1/p03.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UNIFESP_2022_dia_1_objetiva_V1.pdf",
+      "page": 3,
+      "questionNumber": 2
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2022,
+      "sourceUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2022/Unifesp/FaseUnica_466/prova/prova.pdf",
+      "answerKeyUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2022/Unifesp/FaseUnica_466/gabarito/gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 2
+    },
+    "explanation": "Gabarito oficial: C · UNIFESP 2022 · V1 · questão 2.\n\nConceito e pré-requisitos\nInterpretação de crônica machadiana; pré-requisito: distinguir desejo de amor e desejo de companhia.\n\nResolução por etapas\n1. Identificar dados: Localize as frases-chave do cronista: “Não queres amar; estás cansada de viver só” e, no fim, “queres menos um companheiro que uma companhia”.\n2. Escolher a estratégia: O cronista descarta motivo religioso, metafísico ou romântico: o anúncio nasce da “triste, longa e aborrecida experiência” da solidão.\n3. Aplicar o conceito: A imagem do enjoo do mar reforça: a travessia (o resto da vida) é longa, e ela busca remédio contra o tédio de estar só.\n4. Justificar: A e D falam de amor, que o cronista diz que ela não quer; B e E não têm apoio no texto. Resta o receio de seguir sozinha.\n5. Conferir: Alternativa C.\n\nPadrão de cobrança e pegadinha\nLer “não queres amar” como despreparo emocional (A), quando o cronista afirma que ela simplesmente não procura amor, e sim companhia.\n\nRevisão ativa — responda sem consultar\n1. Que diferença o cronista faz entre companheiro e companhia?\n2. Que papel tem a metáfora do enjoo do mar?\n\nTransferência — Exercício autoral: num anúncio, um aposentado procura “alguém para dividir o café da manhã e as notícias do jornal”. Explique o que ele busca, usando a distinção machadiana entre companheiro e companhia.\nCritérios de resposta:\n• Ele busca presença e convivência, não paixão.\n• A resposta usa a distinção do texto, e não uma suposição sobre o passado dele."
+  },
+  {
+    "id": "unifesp_2022_v1_q03",
+    "topicId": "por_texto",
+    "subject": "Português",
+    "chapter": "Figuras de Linguagem",
+    "prompt": "Para responder às questões de 02 a 06, leia o trecho inicial de uma crônica de Machado de Assis, publicada originalmente em 17.07.1892.\n\nUm dia desta semana, farto de vendavais, naufrágios, boatos, mentiras, polêmicas, farto de ver como se descompõem os homens, acionistas e diretores, importadores e industriais, farto de mim, de ti, de todos, de um tumulto sem vida, de um silêncio sem quietação, peguei de uma página de anúncios, e disse comigo:\n\n— Eia, passemos em revista as procuras e ofertas, caixeiros desempregados, pianos, magnésias, sabonetes, oficiais de barbeiro, casas para alugar, amas de leite, cobradores, coqueluche, hipotecas, professores, tosses crônicas...\n\nE o meu espírito, estendendo e juntando as mãos e os braços, como fazem os nadadores, que caem do alto, mergulhou por uma coluna abaixo. Quando voltou à tona, trazia entre os dedos esta pérola:\n\n“Uma viúva interessante, distinta, de boa família e independente de meios, deseja encontrar por esposo um homem de meia-idade, sério, instruído, e também com meios de vida, que esteja como ela cansado de viver só; resposta por carta ao escritório desta folha, com as iniciais M.R...., anunciando, a fim de ser procurada essa carta.”\n\nGentil viúva, eu não sou o homem que procuras, mas desejava ver-te, ou, quando menos, possuir o teu retrato, porque tu não és qualquer pessoa, tu vales alguma coisa mais que o comum das mulheres. Ai de quem está só! dizem as sagradas letras, mas não foi a religião que te inspirou esse anúncio. Nem motivo teológico, nem metafísico. Positivo também não, porque o positivismo é infenso às segundas núpcias. Que foi então, senão a triste, longa e aborrecida experiência? Não queres amar; estás cansada de viver só.\n\nE a cláusula de ser o esposo outro aborrecido, farto de solidão, mostra que tu não queres enganar, nem sacrificar ninguém. Ficam desde já excluídos os sonhadores, os que amem o mistério e procurem justamente esta ocasião de comprar um bilhete na loteria da vida. Que não pedes um diálogo de amor, é claro, desde que impões a cláusula da meia-idade, zona em que as paixões arrefecem, onde as flores vão perdendo a cor purpúrea e o viço eterno. Não há de ser um náufrago, à espera de uma tábua de salvação, pois que exiges que também possua. E há de ser instruído, para encher com as coisas do espírito as longas noites do coração, e contar (sem as mãos presas) a tomada de Constantinopla.\n\nViúva dos meus pecados, quem és tu que sabes tanto? O teu anúncio lembra a carta de certo capitão da guarda de Nero. Rico, interessante, aborrecido, como tu, escreveu um dia ao grave Sêneca, perguntando-lhe como se havia de curar do tédio que sentia, e explicava-se por figura: “Não é a tempestade que me aflige, é o enjoo do mar”. Viúva minha, o que tu queres realmente, não é um marido, é um remédio contra o enjoo. Vês que a travessia ainda é longa — porque a tua idade está entre trinta e dois e trinta e oito anos —, o mar é agitado, o navio joga muito; precisas de um preparado para matar esse mal cruel e indefinível. Não te contentas com o remédio de Sêneca, que era justamente a solidão, “a vida retirada, em que a alma acha todo o seu sossego”. Tu já provaste esse preparado; não te fez nada. Tentas outro; mas queres menos um companheiro que uma companhia.\n\n(Machado de Assis. Crônicas escolhidas, 2013.)\n\nNo sexto parágrafo, por “náufrago, à espera de uma tábua de salvação” deve-se entender um homem",
+    "options": [
+      {
+        "id": "a",
+        "text": "pobre."
+      },
+      {
+        "id": "b",
+        "text": "preguiçoso."
+      },
+      {
+        "id": "c",
+        "text": "religioso."
+      },
+      {
+        "id": "d",
+        "text": "melancólico."
+      },
+      {
+        "id": "e",
+        "text": "egoísta."
+      }
+    ],
+    "correctOptionId": "a",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 3,
+        "url": "/question-media/oficiais/unifesp-2022-v1/p03.webp"
+      },
+      {
+        "page": 4,
+        "url": "/question-media/oficiais/unifesp-2022-v1/p04.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UNIFESP_2022_dia_1_objetiva_V1.pdf",
+      "page": 3,
+      "questionNumber": 3
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2022,
+      "sourceUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2022/Unifesp/FaseUnica_466/prova/prova.pdf",
+      "answerKeyUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2022/Unifesp/FaseUnica_466/gabarito/gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 3
+    },
+    "explanation": "Gabarito oficial: A · UNIFESP 2022 · V1 · questão 3.\n\nConceito e pré-requisitos\nMetáfora em contexto; pré-requisito: ligar a imagem à oração explicativa que a acompanha.\n\nResolução por etapas\n1. Identificar dados: Releia a frase completa: “Não há de ser um náufrago, à espera de uma tábua de salvação, pois que exiges que também possua”.\n2. Escolher a estratégia: A conjunção “pois que” explica por que o náufrago está excluído: a viúva exige que o pretendente também possua bens.\n3. Aplicar o conceito: O anúncio pedia um homem “também com meios de vida”. Quem espera ser salvo por um casamento é, portanto, quem não tem recursos.\n4. Justificar: Preguiça, religião, melancolia e egoísmo não se ligam ao verbo possuir. A metáfora designa o homem pobre que veria no casamento uma salvação financeira.\n5. Conferir: Alternativa A.\n\nPadrão de cobrança e pegadinha\nAssociar náufrago a tristeza (melancólico) pelo clima marítimo da crônica, sem ler a explicação introduzida por “pois que”.\n\nRevisão ativa — responda sem consultar\n1. Qual exigência do anúncio a metáfora retoma?\n2. O que a conjunção “pois que” introduz?\n\nTransferência — Exercício autoral: em “Não aceitamos sócio que chegue de paraquedas, pois exigimos experiência no ramo”, explique o sentido de “de paraquedas” com base na oração explicativa.\nCritérios de resposta:\n• Chegar de paraquedas é chegar sem preparo ou experiência.\n• A oração com “pois” mostra a exigência que define o sentido da imagem."
+  },
+  {
+    "id": "unifesp_2022_v1_q04",
+    "topicId": "por_norma_culta",
+    "subject": "Português",
+    "chapter": "Tipos de Discurso",
+    "prompt": "Para responder às questões de 02 a 06, leia o trecho inicial de uma crônica de Machado de Assis, publicada originalmente em 17.07.1892.\n\nUm dia desta semana, farto de vendavais, naufrágios, boatos, mentiras, polêmicas, farto de ver como se descompõem os homens, acionistas e diretores, importadores e industriais, farto de mim, de ti, de todos, de um tumulto sem vida, de um silêncio sem quietação, peguei de uma página de anúncios, e disse comigo:\n\n— Eia, passemos em revista as procuras e ofertas, caixeiros desempregados, pianos, magnésias, sabonetes, oficiais de barbeiro, casas para alugar, amas de leite, cobradores, coqueluche, hipotecas, professores, tosses crônicas...\n\nE o meu espírito, estendendo e juntando as mãos e os braços, como fazem os nadadores, que caem do alto, mergulhou por uma coluna abaixo. Quando voltou à tona, trazia entre os dedos esta pérola:\n\n“Uma viúva interessante, distinta, de boa família e independente de meios, deseja encontrar por esposo um homem de meia-idade, sério, instruído, e também com meios de vida, que esteja como ela cansado de viver só; resposta por carta ao escritório desta folha, com as iniciais M.R...., anunciando, a fim de ser procurada essa carta.”\n\nGentil viúva, eu não sou o homem que procuras, mas desejava ver-te, ou, quando menos, possuir o teu retrato, porque tu não és qualquer pessoa, tu vales alguma coisa mais que o comum das mulheres. Ai de quem está só! dizem as sagradas letras, mas não foi a religião que te inspirou esse anúncio. Nem motivo teológico, nem metafísico. Positivo também não, porque o positivismo é infenso às segundas núpcias. Que foi então, senão a triste, longa e aborrecida experiência? Não queres amar; estás cansada de viver só.\n\nE a cláusula de ser o esposo outro aborrecido, farto de solidão, mostra que tu não queres enganar, nem sacrificar ninguém. Ficam desde já excluídos os sonhadores, os que amem o mistério e procurem justamente esta ocasião de comprar um bilhete na loteria da vida. Que não pedes um diálogo de amor, é claro, desde que impões a cláusula da meia-idade, zona em que as paixões arrefecem, onde as flores vão perdendo a cor purpúrea e o viço eterno. Não há de ser um náufrago, à espera de uma tábua de salvação, pois que exiges que também possua. E há de ser instruído, para encher com as coisas do espírito as longas noites do coração, e contar (sem as mãos presas) a tomada de Constantinopla.\n\nViúva dos meus pecados, quem és tu que sabes tanto? O teu anúncio lembra a carta de certo capitão da guarda de Nero. Rico, interessante, aborrecido, como tu, escreveu um dia ao grave Sêneca, perguntando-lhe como se havia de curar do tédio que sentia, e explicava-se por figura: “Não é a tempestade que me aflige, é o enjoo do mar”. Viúva minha, o que tu queres realmente, não é um marido, é um remédio contra o enjoo. Vês que a travessia ainda é longa — porque a tua idade está entre trinta e dois e trinta e oito anos —, o mar é agitado, o navio joga muito; precisas de um preparado para matar esse mal cruel e indefinível. Não te contentas com o remédio de Sêneca, que era justamente a solidão, “a vida retirada, em que a alma acha todo o seu sossego”. Tu já provaste esse preparado; não te fez nada. Tentas outro; mas queres menos um companheiro que uma companhia.\n\n(Machado de Assis. Crônicas escolhidas, 2013.)\n\n“e disse comigo:\n— Eia, passemos em revista as procuras e ofertas, caixeiros desempregados, pianos, magnésias, sabonetes, oficiais de barbeiro, casas para alugar, amas de leite, cobradores, coqueluche, hipotecas, professores, tosses crônicas...” (1º e 2º parágrafos)\n\nNesse trecho, observa-se um diálogo interior do cronista. Se a fala do cronista fosse dirigida a um outro personagem, o termo sublinhado (passemos) assumiria, na transposição do trecho para o discurso indireto, a forma:",
+    "options": [
+      {
+        "id": "a",
+        "text": "passe."
+      },
+      {
+        "id": "b",
+        "text": "passasse."
+      },
+      {
+        "id": "c",
+        "text": "passaria."
+      },
+      {
+        "id": "d",
+        "text": "passou."
+      },
+      {
+        "id": "e",
+        "text": "passara."
+      }
+    ],
+    "correctOptionId": "b",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 3,
+        "url": "/question-media/oficiais/unifesp-2022-v1/p03.webp"
+      },
+      {
+        "page": 4,
+        "url": "/question-media/oficiais/unifesp-2022-v1/p04.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UNIFESP_2022_dia_1_objetiva_V1.pdf",
+      "page": 3,
+      "questionNumber": 4
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2022,
+      "sourceUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2022/Unifesp/FaseUnica_466/prova/prova.pdf",
+      "answerKeyUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2022/Unifesp/FaseUnica_466/gabarito/gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 4
+    },
+    "explanation": "Gabarito oficial: B · UNIFESP 2022 · V1 · questão 4.\n\nConceito e pré-requisitos\nTransposição do imperativo para o discurso indireto; pré-requisito: correlação entre verbo dicendi no passado e subjuntivo pretérito.\n\nResolução por etapas\n1. Identificar dados: “Passemos” é imperativo (exortação), expresso com forma do presente do subjuntivo.\n2. Escolher a estratégia: No discurso indireto, a ordem ou exortação vira oração subordinada: “disse que passasse em revista...”.\n3. Aplicar o conceito: Como o verbo introdutor “disse” está no pretérito perfeito, o subjuntivo recua do presente para o pretérito imperfeito: passe → passasse.\n4. Justificar: Passe mantém o presente, sem a correlação; passaria é futuro do pretérito, de hipótese; passou e passara são indicativo e transformariam a exortação em fato narrado.\n5. Conferir: Alternativa B.\n\nPadrão de cobrança e pegadinha\nManter o presente do subjuntivo (passe), esquecendo que o verbo de elocução no passado exige o recuo temporal.\n\nRevisão ativa — responda sem consultar\n1. Que forma assume o imperativo no discurso indireto?\n2. Por que o verbo dicendi no pretérito muda o tempo do subjuntivo?\n\nTransferência — Exercício autoral: transponha para o discurso indireto “A professora disse aos alunos: — Abram o livro na página 10”.\nCritérios de resposta:\n• A professora disse aos alunos que abrissem o livro na página 10.\n• O imperativo vira pretérito imperfeito do subjuntivo por correlação com “disse”."
+  },
+  {
+    "id": "unifesp_2022_v1_q05",
+    "topicId": "por_norma_culta",
+    "subject": "Português",
+    "chapter": "Pronomes",
+    "prompt": "Para responder às questões de 02 a 06, leia o trecho inicial de uma crônica de Machado de Assis, publicada originalmente em 17.07.1892.\n\nUm dia desta semana, farto de vendavais, naufrágios, boatos, mentiras, polêmicas, farto de ver como se descompõem os homens, acionistas e diretores, importadores e industriais, farto de mim, de ti, de todos, de um tumulto sem vida, de um silêncio sem quietação, peguei de uma página de anúncios, e disse comigo:\n\n— Eia, passemos em revista as procuras e ofertas, caixeiros desempregados, pianos, magnésias, sabonetes, oficiais de barbeiro, casas para alugar, amas de leite, cobradores, coqueluche, hipotecas, professores, tosses crônicas...\n\nE o meu espírito, estendendo e juntando as mãos e os braços, como fazem os nadadores, que caem do alto, mergulhou por uma coluna abaixo. Quando voltou à tona, trazia entre os dedos esta pérola:\n\n“Uma viúva interessante, distinta, de boa família e independente de meios, deseja encontrar por esposo um homem de meia-idade, sério, instruído, e também com meios de vida, que esteja como ela cansado de viver só; resposta por carta ao escritório desta folha, com as iniciais M.R...., anunciando, a fim de ser procurada essa carta.”\n\nGentil viúva, eu não sou o homem que procuras, mas desejava ver-te, ou, quando menos, possuir o teu retrato, porque tu não és qualquer pessoa, tu vales alguma coisa mais que o comum das mulheres. Ai de quem está só! dizem as sagradas letras, mas não foi a religião que te inspirou esse anúncio. Nem motivo teológico, nem metafísico. Positivo também não, porque o positivismo é infenso às segundas núpcias. Que foi então, senão a triste, longa e aborrecida experiência? Não queres amar; estás cansada de viver só.\n\nE a cláusula de ser o esposo outro aborrecido, farto de solidão, mostra que tu não queres enganar, nem sacrificar ninguém. Ficam desde já excluídos os sonhadores, os que amem o mistério e procurem justamente esta ocasião de comprar um bilhete na loteria da vida. Que não pedes um diálogo de amor, é claro, desde que impões a cláusula da meia-idade, zona em que as paixões arrefecem, onde as flores vão perdendo a cor purpúrea e o viço eterno. Não há de ser um náufrago, à espera de uma tábua de salvação, pois que exiges que também possua. E há de ser instruído, para encher com as coisas do espírito as longas noites do coração, e contar (sem as mãos presas) a tomada de Constantinopla.\n\nViúva dos meus pecados, quem és tu que sabes tanto? O teu anúncio lembra a carta de certo capitão da guarda de Nero. Rico, interessante, aborrecido, como tu, escreveu um dia ao grave Sêneca, perguntando-lhe como se havia de curar do tédio que sentia, e explicava-se por figura: “Não é a tempestade que me aflige, é o enjoo do mar”. Viúva minha, o que tu queres realmente, não é um marido, é um remédio contra o enjoo. Vês que a travessia ainda é longa — porque a tua idade está entre trinta e dois e trinta e oito anos —, o mar é agitado, o navio joga muito; precisas de um preparado para matar esse mal cruel e indefinível. Não te contentas com o remédio de Sêneca, que era justamente a solidão, “a vida retirada, em que a alma acha todo o seu sossego”. Tu já provaste esse preparado; não te fez nada. Tentas outro; mas queres menos um companheiro que uma companhia.\n\n(Machado de Assis. Crônicas escolhidas, 2013.)\n\nEm “perguntando-lhe como se havia de curar do tédio que sentia” (7º parágrafo), os termos sublinhados (lhe e se) referem-se, respectivamente,",
+    "options": [
+      {
+        "id": "a",
+        "text": "a Sêneca e a Nero."
+      },
+      {
+        "id": "b",
+        "text": "a Nero e ao capitão da guarda de Nero."
+      },
+      {
+        "id": "c",
+        "text": "ao capitão da guarda de Nero e a Sêneca."
+      },
+      {
+        "id": "d",
+        "text": "a Nero e a Sêneca."
+      },
+      {
+        "id": "e",
+        "text": "a Sêneca e ao capitão da guarda de Nero."
+      }
+    ],
+    "correctOptionId": "e",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 3,
+        "url": "/question-media/oficiais/unifesp-2022-v1/p03.webp"
+      },
+      {
+        "page": 4,
+        "url": "/question-media/oficiais/unifesp-2022-v1/p04.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UNIFESP_2022_dia_1_objetiva_V1.pdf",
+      "page": 3,
+      "questionNumber": 5
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2022,
+      "sourceUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2022/Unifesp/FaseUnica_466/prova/prova.pdf",
+      "answerKeyUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2022/Unifesp/FaseUnica_466/gabarito/gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 5
+    },
+    "explanation": "Gabarito oficial: E · UNIFESP 2022 · V1 · questão 5.\n\nConceito e pré-requisitos\nReferência pronominal; pré-requisito: identificar sujeito e complemento da oração de gerúndio.\n\nResolução por etapas\n1. Identificar dados: Monte a cena: o capitão da guarda de Nero “escreveu um dia ao grave Sêneca, perguntando-lhe...”.\n2. Escolher a estratégia: Quem pergunta é o capitão; a quem ele pergunta é Sêneca. Logo, “lhe”, objeto indireto de perguntar, retoma Sêneca.\n3. Aplicar o conceito: “Como se havia de curar do tédio que sentia”: quem sente o tédio e quer curar-se é o próprio capitão, que é o sujeito desse verbo pronominal.\n4. Justificar: Nero apenas qualifica o cargo do capitão e não participa da ação. A ordem pedida é Sêneca e capitão.\n5. Conferir: Alternativa E.\n\nPadrão de cobrança e pegadinha\nLigar “se” a Nero por proximidade na frase, quando Nero só aparece como complemento de “guarda”.\n\nRevisão ativa — responda sem consultar\n1. Quem escreve e quem recebe a carta?\n2. Quem sente o tédio?\n\nTransferência — Exercício autoral: em “A aluna procurou o diretor da escola de Rui, pedindo-lhe que a deixasse sair”, diga a quem se referem “lhe” e “a”.\nCritérios de resposta:\n• “lhe” retoma o diretor, a quem se faz o pedido.\n• “a” retoma a aluna, que quer sair; Rui só especifica a escola."
+  },
+  {
+    "id": "unifesp_2022_v1_q06",
+    "topicId": "por_norma_culta",
+    "subject": "Português",
+    "chapter": "Processos de Formação de Palavras",
+    "prompt": "Para responder às questões de 02 a 06, leia o trecho inicial de uma crônica de Machado de Assis, publicada originalmente em 17.07.1892.\n\nUm dia desta semana, farto de vendavais, naufrágios, boatos, mentiras, polêmicas, farto de ver como se descompõem os homens, acionistas e diretores, importadores e industriais, farto de mim, de ti, de todos, de um tumulto sem vida, de um silêncio sem quietação, peguei de uma página de anúncios, e disse comigo:\n\n— Eia, passemos em revista as procuras e ofertas, caixeiros desempregados, pianos, magnésias, sabonetes, oficiais de barbeiro, casas para alugar, amas de leite, cobradores, coqueluche, hipotecas, professores, tosses crônicas...\n\nE o meu espírito, estendendo e juntando as mãos e os braços, como fazem os nadadores, que caem do alto, mergulhou por uma coluna abaixo. Quando voltou à tona, trazia entre os dedos esta pérola:\n\n“Uma viúva interessante, distinta, de boa família e independente de meios, deseja encontrar por esposo um homem de meia-idade, sério, instruído, e também com meios de vida, que esteja como ela cansado de viver só; resposta por carta ao escritório desta folha, com as iniciais M.R...., anunciando, a fim de ser procurada essa carta.”\n\nGentil viúva, eu não sou o homem que procuras, mas desejava ver-te, ou, quando menos, possuir o teu retrato, porque tu não és qualquer pessoa, tu vales alguma coisa mais que o comum das mulheres. Ai de quem está só! dizem as sagradas letras, mas não foi a religião que te inspirou esse anúncio. Nem motivo teológico, nem metafísico. Positivo também não, porque o positivismo é infenso às segundas núpcias. Que foi então, senão a triste, longa e aborrecida experiência? Não queres amar; estás cansada de viver só.\n\nE a cláusula de ser o esposo outro aborrecido, farto de solidão, mostra que tu não queres enganar, nem sacrificar ninguém. Ficam desde já excluídos os sonhadores, os que amem o mistério e procurem justamente esta ocasião de comprar um bilhete na loteria da vida. Que não pedes um diálogo de amor, é claro, desde que impões a cláusula da meia-idade, zona em que as paixões arrefecem, onde as flores vão perdendo a cor purpúrea e o viço eterno. Não há de ser um náufrago, à espera de uma tábua de salvação, pois que exiges que também possua. E há de ser instruído, para encher com as coisas do espírito as longas noites do coração, e contar (sem as mãos presas) a tomada de Constantinopla.\n\nViúva dos meus pecados, quem és tu que sabes tanto? O teu anúncio lembra a carta de certo capitão da guarda de Nero. Rico, interessante, aborrecido, como tu, escreveu um dia ao grave Sêneca, perguntando-lhe como se havia de curar do tédio que sentia, e explicava-se por figura: “Não é a tempestade que me aflige, é o enjoo do mar”. Viúva minha, o que tu queres realmente, não é um marido, é um remédio contra o enjoo. Vês que a travessia ainda é longa — porque a tua idade está entre trinta e dois e trinta e oito anos —, o mar é agitado, o navio joga muito; precisas de um preparado para matar esse mal cruel e indefinível. Não te contentas com o remédio de Sêneca, que era justamente a solidão, “a vida retirada, em que a alma acha todo o seu sossego”. Tu já provaste esse preparado; não te fez nada. Tentas outro; mas queres menos um companheiro que uma companhia.\n\n(Machado de Assis. Crônicas escolhidas, 2013.)\n\nO prefixo “in-” que compõe a palavra “indefinível” (7º parágrafo) tem o mesmo sentido do prefixo da palavra:",
+    "options": [
+      {
+        "id": "a",
+        "text": "contramão."
+      },
+      {
+        "id": "b",
+        "text": "interconectado."
+      },
+      {
+        "id": "c",
+        "text": "metafísico."
+      },
+      {
+        "id": "d",
+        "text": "anormal."
+      },
+      {
+        "id": "e",
+        "text": "transnacional."
+      }
+    ],
+    "correctOptionId": "d",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 4,
+        "url": "/question-media/oficiais/unifesp-2022-v1/p04.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UNIFESP_2022_dia_1_objetiva_V1.pdf",
+      "page": 4,
+      "questionNumber": 6
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2022,
+      "sourceUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2022/Unifesp/FaseUnica_466/prova/prova.pdf",
+      "answerKeyUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2022/Unifesp/FaseUnica_466/gabarito/gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 6
+    },
+    "explanation": "Gabarito oficial: D · UNIFESP 2022 · V1 · questão 6.\n\nConceito e pré-requisitos\nSentido de prefixos; pré-requisito: separar prefixo e radical e testar a paráfrase.\n\nResolução por etapas\n1. Identificar dados: Paráfrase: indefinível = “que não se pode definir”. O prefixo “in-” tem valor de negação ou privação.\n2. Escolher a estratégia: Teste cada prefixo: contra- = oposição; inter- = posição intermediária ou reciprocidade; meta- = além, posterioridade; trans- = através, além.\n3. Aplicar o conceito: “A-” em anormal significa “não normal”, ou seja, negação, mesmo valor de “in-”.\n4. Justificar: Cuidado com interconectado: começa com “in”, mas o prefixo é “inter-”, de reciprocidade, sem negação.\n5. Conferir: Alternativa D.\n\nPadrão de cobrança e pegadinha\nEscolher interconectado pela semelhança gráfica com “in-”, sem separar o prefixo inter-.\n\nRevisão ativa — responda sem consultar\n1. Que paráfrase revela o valor de “in-”?\n2. Por que contramão indica oposição, e não negação?\n\nTransferência — Exercício autoral: agrupe por sentido do prefixo as palavras ilegal, apolítico, desleal, antiaéreo e intercâmbio.\nCritérios de resposta:\n• Ilegal, apolítico e desleal têm negação; antiaéreo tem oposição; intercâmbio, reciprocidade.\n• A justificativa parafraseia cada palavra."
+  },
+  {
+    "id": "unifesp_2022_v1_q07",
+    "topicId": "por_texto",
+    "subject": "Português",
+    "chapter": "Leitura de Textos Cômicos",
+    "prompt": "Examine o meme criado a partir de uma cena famosa do filme O sétimo selo, do cineasta sueco Ingmar Bergman.\n\n[Meme: fotograma em preto e branco em que a Morte, figura de rosto pálido e capuz negro, encara um homem de costas, diante do mar. Legenda: “— Who are you? / — I am Death. / — Are you here for me? / — No. For your indoor plants.”]\n\nPara obter seu efeito de humor, o meme explora os recursos expressivos:",
+    "options": [
+      {
+        "id": "a",
+        "text": "eufemismo e antítese."
+      },
+      {
+        "id": "b",
+        "text": "personificação e ironia."
+      },
+      {
+        "id": "c",
+        "text": "personificação e antítese."
+      },
+      {
+        "id": "d",
+        "text": "hipérbole e ambiguidade."
+      },
+      {
+        "id": "e",
+        "text": "eufemismo e ironia."
+      }
+    ],
+    "correctOptionId": "b",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 4,
+        "url": "/question-media/oficiais/unifesp-2022-v1/p04.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UNIFESP_2022_dia_1_objetiva_V1.pdf",
+      "page": 4,
+      "questionNumber": 7
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2022,
+      "sourceUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2022/Unifesp/FaseUnica_466/prova/prova.pdf",
+      "answerKeyUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2022/Unifesp/FaseUnica_466/gabarito/gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 7
+    },
+    "explanation": "Gabarito oficial: B · UNIFESP 2022 · V1 · questão 7.\n\nConceito e pré-requisitos\nRecursos expressivos em meme; pré-requisito: reconhecer personificação e quebra de expectativa irônica.\n\nResolução por etapas\n1. Identificar dados: Traduza o diálogo: “— Quem é você? — Sou a Morte. — Veio por mim? — Não. Pelas suas plantas de dentro de casa.”\n2. Escolher a estratégia: A Morte aparece como personagem que fala e age: é a personificação.\n3. Aplicar o conceito: A cena grave do filme cria a expectativa de que a Morte venha buscar o homem; a resposta frustra essa expectativa e zomba, indiretamente, do fato de ele deixar as plantas morrerem. É ironia.\n4. Justificar: Não há suavização da morte (eufemismo), exagero (hipérbole) nem par de termos opostos (antítese) que sustente a graça.\n5. Conferir: Alternativa B.\n\nPadrão de cobrança e pegadinha\nVer antítese entre homem e plantas, quando o humor depende da expectativa frustrada e da crítica velada, que é ironia.\n\nRevisão ativa — responda sem consultar\n1. Que expectativa a cena do filme cria?\n2. Qual crítica a resposta faz ao homem?\n\nTransferência — Exercício autoral: um meme mostra o Tempo, de ampulheta na mão, dizendo “Não vim por você, vim pelo seu leite na geladeira”. Identifique os dois recursos e explique o efeito.\nCritérios de resposta:\n• O Tempo personificado fala e age.\n• A ironia vem da quebra da expectativa solene e da crítica implícita ao descuido."
+  },
+  {
+    "id": "unifesp_2022_v1_q08",
+    "topicId": "por_texto",
+    "subject": "Português",
+    "chapter": "Os Dois Níveis da Leitura",
+    "prompt": "Leia o trecho do texto “A invenção das crenças”, de Adauto Novaes, para responder às questões de 08 a 11.\n\nNos três últimos livros publicados na série “Mutações”, procuramos analisar as principais questões postas pelas grandes transformações por que passa o Ocidente a partir das revoluções tecnocientífica, biotecnológica e da informática. Os três livros foram:\n\n• Mutações — Novas configurações do mundo. Este primeiro livro mostra de que maneira a ciência e a técnica estão produzindo transformações sem precedentes na história, em todas as áreas da atividade humana.\n\n• Mutações — A condição humana. No segundo livro, os ensaios respondem à questão: o que é viver neste novo mundo?\n\n• Mutações — A experiência do pensamento. Este terceiro livro procurou analisar um problema muito específico dessa mutação: posto que ela se origina da revolução tecnocientífica e praticamente sem a ação dos pressupostos das ciências humanas, tendemos a dizer que ela é feita no vazio do pensamento. Ou melhor, vivemos uma realidade tão inteiramente nova que nem mesmo os velhos conceitos conseguem explicar o que acontece. Como escreveu, portanto, Montaigne: quando a razão falha, voltemos à experiência. O que há de peculiar na mutação hoje é que ela não recorre às “duas maiores invenções da humanidade, o passado e o futuro”. Tomemos como exemplo outra prodigiosa mutação que foi o Renascimento: ela apontava ao mesmo tempo para o futuro e para o passado, verdadeira paixão pelo novo e paixão pelo antigo. Seus eruditos, escreve o filósofo Alexandre Koyré, “exumaram todos os textos esquecidos em velhas bibliotecas monásticas: leram tudo, estudaram tudo, tudo editaram. Fizeram renascer todas as doutrinas esquecidas dos velhos filósofos da Grécia e do Oriente: Platão, Plotino, o estoicismo, o epicurismo e pitagorismo, o hermetismo e a cabala. Seus sábios tentaram fundar uma nova ciência, uma nova física, uma nova astronomia; ampliação sem precedente da imagem histórica, geográfica, científica do homem e do mundo. Efervescência confusa e fecunda de ideias novas e ideias renovadas. Renascimento de um mundo esquecido e nascimento de um mundo novo. Mas também: crítica, abalo e, enfim, destruição e morte progressiva das antigas crenças, das antigas concepções, das antigas verdades tradicionais, que davam ao homem a certeza do saber e a segurança da ação”. Nada disso vemos hoje na mutação tecnocientífica, a não ser o elogio dos fatos e dos acontecimentos técnicos e, principalmente, o elogio do presente eterno, sem passado nem futuro.\n\n(https://artepensamento.ims.com.br. Adaptado.)\n\nDe acordo com o autor, a atual mutação tecnocientífica,",
+    "options": [
+      {
+        "id": "a",
+        "text": "diferentemente do Renascimento, mostra-se atenta aos fatos produzidos pela técnica."
+      },
+      {
+        "id": "b",
+        "text": "diferentemente do Renascimento, mostra-se empenhada em destruir antigas crenças."
+      },
+      {
+        "id": "c",
+        "text": "a exemplo do Renascimento, mostra-se atenta aos fatos produzidos pela técnica."
+      },
+      {
+        "id": "d",
+        "text": "a exemplo do Renascimento, mostra-se empenhada em resgatar antigas crenças."
+      },
+      {
+        "id": "e",
+        "text": "a exemplo do Renascimento, mostra-se preocupada com as consequências futuras da ciência."
+      }
+    ],
+    "correctOptionId": "c",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 4,
+        "url": "/question-media/oficiais/unifesp-2022-v1/p04.webp"
+      },
+      {
+        "page": 5,
+        "url": "/question-media/oficiais/unifesp-2022-v1/p05.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UNIFESP_2022_dia_1_objetiva_V1.pdf",
+      "page": 4,
+      "questionNumber": 8
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2022,
+      "sourceUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2022/Unifesp/FaseUnica_466/prova/prova.pdf",
+      "answerKeyUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2022/Unifesp/FaseUnica_466/gabarito/gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 8
+    },
+    "explanation": "Gabarito oficial: C · UNIFESP 2022 · V1 · questão 8.\n\nConceito e pré-requisitos\nComparação construída pelo autor; pré-requisito: localizar o que o texto diz que existe e o que falta hoje.\n\nResolução por etapas\n1. Identificar dados: A última frase do texto é decisiva: “Nada disso vemos hoje na mutação tecnocientífica, a não ser o elogio dos fatos e dos acontecimentos técnicos”.\n2. Escolher a estratégia: O “a não ser” ressalva o único traço que permanece: a atenção aos fatos e às técnicas, que o Renascimento também tinha, ao tentar fundar nova ciência, física e astronomia.\n3. Aplicar o conceito: Por isso a relação é de semelhança nesse ponto (“a exemplo do Renascimento”), e não de diferença.\n4. Justificar: D e E contradizem o texto, que diz que a mutação atual não recorre ao passado nem ao futuro; B atribui à mutação atual a destruição de crenças, que o texto liga ao Renascimento.\n5. Conferir: Alternativa C.\n\nPadrão de cobrança e pegadinha\nLer o “Nada disso” como negação total e não perceber a ressalva “a não ser”, que preserva justamente o traço comum.\n\nRevisão ativa — responda sem consultar\n1. Qual traço o “a não ser” mantém?\n2. Por que E contraria a ideia de presente eterno?\n\nTransferência — Exercício autoral: “Nada das velhas festas restou, a não ser a música.” Explique o que a ressalva mantém em comum entre as festas antigas e as atuais.\nCritérios de resposta:\n• A música é o único traço comum mantido.\n• A ressalva limita a negação anterior."
+  },
+  {
+    "id": "unifesp_2022_v1_q09",
+    "topicId": "por_texto",
+    "subject": "Português",
+    "chapter": "Os Dois Níveis da Leitura",
+    "prompt": "Leia o trecho do texto “A invenção das crenças”, de Adauto Novaes, para responder às questões de 08 a 11.\n\nNos três últimos livros publicados na série “Mutações”, procuramos analisar as principais questões postas pelas grandes transformações por que passa o Ocidente a partir das revoluções tecnocientífica, biotecnológica e da informática. Os três livros foram:\n\n• Mutações — Novas configurações do mundo. Este primeiro livro mostra de que maneira a ciência e a técnica estão produzindo transformações sem precedentes na história, em todas as áreas da atividade humana.\n\n• Mutações — A condição humana. No segundo livro, os ensaios respondem à questão: o que é viver neste novo mundo?\n\n• Mutações — A experiência do pensamento. Este terceiro livro procurou analisar um problema muito específico dessa mutação: posto que ela se origina da revolução tecnocientífica e praticamente sem a ação dos pressupostos das ciências humanas, tendemos a dizer que ela é feita no vazio do pensamento. Ou melhor, vivemos uma realidade tão inteiramente nova que nem mesmo os velhos conceitos conseguem explicar o que acontece. Como escreveu, portanto, Montaigne: quando a razão falha, voltemos à experiência. O que há de peculiar na mutação hoje é que ela não recorre às “duas maiores invenções da humanidade, o passado e o futuro”. Tomemos como exemplo outra prodigiosa mutação que foi o Renascimento: ela apontava ao mesmo tempo para o futuro e para o passado, verdadeira paixão pelo novo e paixão pelo antigo. Seus eruditos, escreve o filósofo Alexandre Koyré, “exumaram todos os textos esquecidos em velhas bibliotecas monásticas: leram tudo, estudaram tudo, tudo editaram. Fizeram renascer todas as doutrinas esquecidas dos velhos filósofos da Grécia e do Oriente: Platão, Plotino, o estoicismo, o epicurismo e pitagorismo, o hermetismo e a cabala. Seus sábios tentaram fundar uma nova ciência, uma nova física, uma nova astronomia; ampliação sem precedente da imagem histórica, geográfica, científica do homem e do mundo. Efervescência confusa e fecunda de ideias novas e ideias renovadas. Renascimento de um mundo esquecido e nascimento de um mundo novo. Mas também: crítica, abalo e, enfim, destruição e morte progressiva das antigas crenças, das antigas concepções, das antigas verdades tradicionais, que davam ao homem a certeza do saber e a segurança da ação”. Nada disso vemos hoje na mutação tecnocientífica, a não ser o elogio dos fatos e dos acontecimentos técnicos e, principalmente, o elogio do presente eterno, sem passado nem futuro.\n\n(https://artepensamento.ims.com.br. Adaptado.)\n\nEm relação ao Renascimento, o autor ressalta, sobretudo, seu caráter",
+    "options": [
+      {
+        "id": "a",
+        "text": "ambivalente."
+      },
+      {
+        "id": "b",
+        "text": "conservador."
+      },
+      {
+        "id": "c",
+        "text": "ingênuo."
+      },
+      {
+        "id": "d",
+        "text": "dogmático."
+      },
+      {
+        "id": "e",
+        "text": "visionário."
+      }
+    ],
+    "correctOptionId": "a",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 4,
+        "url": "/question-media/oficiais/unifesp-2022-v1/p04.webp"
+      },
+      {
+        "page": 5,
+        "url": "/question-media/oficiais/unifesp-2022-v1/p05.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UNIFESP_2022_dia_1_objetiva_V1.pdf",
+      "page": 4,
+      "questionNumber": 9
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2022,
+      "sourceUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2022/Unifesp/FaseUnica_466/prova/prova.pdf",
+      "answerKeyUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2022/Unifesp/FaseUnica_466/gabarito/gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 9
+    },
+    "explanation": "Gabarito oficial: A · UNIFESP 2022 · V1 · questão 9.\n\nConceito e pré-requisitos\nSíntese de caracterização; pré-requisito: reunir pares opostos atribuídos a um mesmo fenômeno.\n\nResolução por etapas\n1. Identificar dados: Liste o que o texto diz do Renascimento: aponta “ao mesmo tempo para o futuro e para o passado”, “paixão pelo novo e paixão pelo antigo”.\n2. Escolher a estratégia: Seguem mais pares: “ideias novas e ideias renovadas”, “Renascimento de um mundo esquecido e nascimento de um mundo novo”, construção de nova ciência e destruição de antigas crenças.\n3. Aplicar o conceito: Um fenômeno que reúne direções opostas ao mesmo tempo é ambivalente.\n4. Justificar: Conservador e visionário pegam só uma das metades; dogmático contraria a crítica às verdades tradicionais; ingênuo não tem apoio no texto.\n5. Conferir: Alternativa A.\n\nPadrão de cobrança e pegadinha\nEscolher visionário por causa da nova ciência, ignorando a outra metade, que é o resgate do passado.\n\nRevisão ativa — responda sem consultar\n1. Quais pares opostos o texto atribui ao Renascimento?\n2. Por que conservador e visionário são respostas parciais?\n\nTransferência — Exercício autoral: um bairro mantém casarões tombados e recebe prédios de vidro, festeja tradições e atrai empresas de tecnologia. Que adjetivo sintetiza esse bairro? Justifique com dois pares.\nCritérios de resposta:\n• Ambivalente, ou de dupla orientação.\n• Dois pares opostos simultâneos, um ligado à tradição e outro à novidade."
+  },
+  {
+    "id": "unifesp_2022_v1_q10",
+    "topicId": "por_texto",
+    "subject": "Português",
+    "chapter": "Fatores de Textualidade",
+    "prompt": "Leia o trecho do texto “A invenção das crenças”, de Adauto Novaes, para responder às questões de 08 a 11.\n\nNos três últimos livros publicados na série “Mutações”, procuramos analisar as principais questões postas pelas grandes transformações por que passa o Ocidente a partir das revoluções tecnocientífica, biotecnológica e da informática. Os três livros foram:\n\n• Mutações — Novas configurações do mundo. Este primeiro livro mostra de que maneira a ciência e a técnica estão produzindo transformações sem precedentes na história, em todas as áreas da atividade humana.\n\n• Mutações — A condição humana. No segundo livro, os ensaios respondem à questão: o que é viver neste novo mundo?\n\n• Mutações — A experiência do pensamento. Este terceiro livro procurou analisar um problema muito específico dessa mutação: posto que ela se origina da revolução tecnocientífica e praticamente sem a ação dos pressupostos das ciências humanas, tendemos a dizer que ela é feita no vazio do pensamento. Ou melhor, vivemos uma realidade tão inteiramente nova que nem mesmo os velhos conceitos conseguem explicar o que acontece. Como escreveu, portanto, Montaigne: quando a razão falha, voltemos à experiência. O que há de peculiar na mutação hoje é que ela não recorre às “duas maiores invenções da humanidade, o passado e o futuro”. Tomemos como exemplo outra prodigiosa mutação que foi o Renascimento: ela apontava ao mesmo tempo para o futuro e para o passado, verdadeira paixão pelo novo e paixão pelo antigo. Seus eruditos, escreve o filósofo Alexandre Koyré, “exumaram todos os textos esquecidos em velhas bibliotecas monásticas: leram tudo, estudaram tudo, tudo editaram. Fizeram renascer todas as doutrinas esquecidas dos velhos filósofos da Grécia e do Oriente: Platão, Plotino, o estoicismo, o epicurismo e pitagorismo, o hermetismo e a cabala. Seus sábios tentaram fundar uma nova ciência, uma nova física, uma nova astronomia; ampliação sem precedente da imagem histórica, geográfica, científica do homem e do mundo. Efervescência confusa e fecunda de ideias novas e ideias renovadas. Renascimento de um mundo esquecido e nascimento de um mundo novo. Mas também: crítica, abalo e, enfim, destruição e morte progressiva das antigas crenças, das antigas concepções, das antigas verdades tradicionais, que davam ao homem a certeza do saber e a segurança da ação”. Nada disso vemos hoje na mutação tecnocientífica, a não ser o elogio dos fatos e dos acontecimentos técnicos e, principalmente, o elogio do presente eterno, sem passado nem futuro.\n\n(https://artepensamento.ims.com.br. Adaptado.)\n\nDos seguintes trechos extraídos do texto, aquele cuja formulação pode ser considerada mais objetiva e impessoal é:",
+    "options": [
+      {
+        "id": "a",
+        "text": "“Tomemos como exemplo outra prodigiosa mutação que foi o Renascimento: ela apontava ao mesmo tempo para o futuro e para o passado, verdadeira paixão pelo novo e paixão pelo antigo.” (4º parágrafo)"
+      },
+      {
+        "id": "b",
+        "text": "“Nos três últimos livros publicados na série ‘Mutações’, procuramos analisar as principais questões postas pelas grandes transformações por que passa o Ocidente a partir das revoluções tecnocientífica, biotecnológica e da informática.” (1º parágrafo)"
+      },
+      {
+        "id": "c",
+        "text": "“Ou melhor, vivemos uma realidade tão inteiramente nova que nem mesmo os velhos conceitos conseguem explicar o que acontece.” (4º parágrafo)"
+      },
+      {
+        "id": "d",
+        "text": "“Este terceiro livro procurou analisar um problema muito específico dessa mutação: posto que ela se origina da revolução tecnocientífica e praticamente sem a ação dos pressupostos das ciências humanas, tendemos a dizer que ela é feita no vazio do pensamento.” (4º parágrafo)"
+      },
+      {
+        "id": "e",
+        "text": "“Este primeiro livro mostra de que maneira a ciência e a técnica estão produzindo transformações sem precedentes na história, em todas as áreas da atividade humana.” (2º parágrafo)"
+      }
+    ],
+    "correctOptionId": "e",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 4,
+        "url": "/question-media/oficiais/unifesp-2022-v1/p04.webp"
+      },
+      {
+        "page": 5,
+        "url": "/question-media/oficiais/unifesp-2022-v1/p05.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UNIFESP_2022_dia_1_objetiva_V1.pdf",
+      "page": 4,
+      "questionNumber": 10
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2022,
+      "sourceUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2022/Unifesp/FaseUnica_466/prova/prova.pdf",
+      "answerKeyUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2022/Unifesp/FaseUnica_466/gabarito/gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 10
+    },
+    "explanation": "Gabarito oficial: E · UNIFESP 2022 · V1 · questão 10.\n\nConceito e pré-requisitos\nMarcas de subjetividade; pré-requisito: identificar primeira pessoa, adjetivos avaliativos e retificações.\n\nResolução por etapas\n1. Identificar dados: Procure marcas de subjetividade: verbos na primeira pessoa (tomemos, procuramos, vivemos, tendemos), adjetivos avaliativos e retificações do próprio enunciador.\n2. Escolher a estratégia: A tem “tomemos” e o avaliativo “prodigiosa”; B tem “procuramos”; C tem “ou melhor” e “vivemos”; D tem “tendemos a dizer”.\n3. Aplicar o conceito: E está na terceira pessoa, com sujeito “este primeiro livro”, e descreve o conteúdo da obra sem o autor se pôr no enunciado.\n4. Justificar: O critério não é o assunto, e sim a ausência de marcas do enunciador.\n5. Conferir: Alternativa E.\n\nPadrão de cobrança e pegadinha\nEscolher D por começar em terceira pessoa (“Este terceiro livro”), sem notar o “tendemos a dizer” no meio do período.\n\nRevisão ativa — responda sem consultar\n1. Quais formas verbais denunciam a primeira pessoa?\n2. Por que “prodigiosa” pesa contra A?\n\nTransferência — Exercício autoral: ordene da mais pessoal para a mais impessoal: “Acho que a pesquisa falhou”; “A pesquisa, infelizmente, falhou”; “A pesquisa não confirmou a hipótese”.\nCritérios de resposta:\n• A primeira tem opinião em primeira pessoa; a segunda, advérbio avaliativo; a terceira é impessoal.\n• A justificativa nomeia a marca de subjetividade de cada uma."
+  },
+  {
+    "id": "unifesp_2022_v1_q11",
+    "topicId": "por_sintaxe",
+    "subject": "Português",
+    "chapter": "Orações Adverbiais",
+    "prompt": "Leia o trecho do texto “A invenção das crenças”, de Adauto Novaes, para responder às questões de 08 a 11.\n\nNos três últimos livros publicados na série “Mutações”, procuramos analisar as principais questões postas pelas grandes transformações por que passa o Ocidente a partir das revoluções tecnocientífica, biotecnológica e da informática. Os três livros foram:\n\n• Mutações — Novas configurações do mundo. Este primeiro livro mostra de que maneira a ciência e a técnica estão produzindo transformações sem precedentes na história, em todas as áreas da atividade humana.\n\n• Mutações — A condição humana. No segundo livro, os ensaios respondem à questão: o que é viver neste novo mundo?\n\n• Mutações — A experiência do pensamento. Este terceiro livro procurou analisar um problema muito específico dessa mutação: posto que ela se origina da revolução tecnocientífica e praticamente sem a ação dos pressupostos das ciências humanas, tendemos a dizer que ela é feita no vazio do pensamento. Ou melhor, vivemos uma realidade tão inteiramente nova que nem mesmo os velhos conceitos conseguem explicar o que acontece. Como escreveu, portanto, Montaigne: quando a razão falha, voltemos à experiência. O que há de peculiar na mutação hoje é que ela não recorre às “duas maiores invenções da humanidade, o passado e o futuro”. Tomemos como exemplo outra prodigiosa mutação que foi o Renascimento: ela apontava ao mesmo tempo para o futuro e para o passado, verdadeira paixão pelo novo e paixão pelo antigo. Seus eruditos, escreve o filósofo Alexandre Koyré, “exumaram todos os textos esquecidos em velhas bibliotecas monásticas: leram tudo, estudaram tudo, tudo editaram. Fizeram renascer todas as doutrinas esquecidas dos velhos filósofos da Grécia e do Oriente: Platão, Plotino, o estoicismo, o epicurismo e pitagorismo, o hermetismo e a cabala. Seus sábios tentaram fundar uma nova ciência, uma nova física, uma nova astronomia; ampliação sem precedente da imagem histórica, geográfica, científica do homem e do mundo. Efervescência confusa e fecunda de ideias novas e ideias renovadas. Renascimento de um mundo esquecido e nascimento de um mundo novo. Mas também: crítica, abalo e, enfim, destruição e morte progressiva das antigas crenças, das antigas concepções, das antigas verdades tradicionais, que davam ao homem a certeza do saber e a segurança da ação”. Nada disso vemos hoje na mutação tecnocientífica, a não ser o elogio dos fatos e dos acontecimentos técnicos e, principalmente, o elogio do presente eterno, sem passado nem futuro.\n\n(https://artepensamento.ims.com.br. Adaptado.)\n\n“posto que ela se origina da revolução tecnocientífica e praticamente sem a ação dos pressupostos das ciências humanas, tendemos a dizer que ela é feita no vazio do pensamento.” (4º parágrafo)\n\nEm relação ao trecho que a sucede, a oração sublinhada (posto que ela se origina da revolução tecnocientífica e praticamente sem a ação dos pressupostos das ciências humanas) expressa ideia de",
+    "options": [
+      {
+        "id": "a",
+        "text": "comparação."
+      },
+      {
+        "id": "b",
+        "text": "conclusão."
+      },
+      {
+        "id": "c",
+        "text": "condição."
+      },
+      {
+        "id": "d",
+        "text": "causa."
+      },
+      {
+        "id": "e",
+        "text": "consequência."
+      }
+    ],
+    "correctOptionId": "d",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 5,
+        "url": "/question-media/oficiais/unifesp-2022-v1/p05.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UNIFESP_2022_dia_1_objetiva_V1.pdf",
+      "page": 5,
+      "questionNumber": 11
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2022,
+      "sourceUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2022/Unifesp/FaseUnica_466/prova/prova.pdf",
+      "answerKeyUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2022/Unifesp/FaseUnica_466/gabarito/gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 11
+    },
+    "explanation": "Gabarito oficial: D · UNIFESP 2022 · V1 · questão 11.\n\nConceito e pré-requisitos\nValor semântico de conjunção; pré-requisito: testar paráfrases causal e concessiva.\n\nResolução por etapas\n1. Identificar dados: Isole a relação: [a mutação nasce sem os pressupostos das ciências humanas] → [tendemos a dizer que é feita no vazio do pensamento].\n2. Escolher a estratégia: Teste a paráfrase: “como ela se origina... sem a ação das ciências humanas, tendemos a dizer...”. O sentido se mantém: a primeira oração é o motivo da segunda.\n3. Aplicar o conceito: “Posto que” costuma ser concessiva na gramática normativa, mas aqui o contexto não admite oposição; o texto usa o valor causal, frequente no uso.\n4. Justificar: Não é condição (não há hipótese), nem consequência ou conclusão (a oração vem antes e justifica), nem comparação.\n5. Conferir: Alternativa D.\n\nPadrão de cobrança e pegadinha\nResponder pela regra decorada (“posto que” é concessiva) e não pelo sentido construído no trecho.\n\nRevisão ativa — responda sem consultar\n1. Que paráfrase com “como” confirma a causa?\n2. Por que a oração não pode ser consequência?\n\nTransferência — Exercício autoral: em “Posto que chovia muito, o jogo foi adiado”, identifique o valor da oração e reescreva-a com outra conjunção de mesmo sentido.\nCritérios de resposta:\n• Valor causal.\n• Reescrita com “como”, “visto que” ou “já que”, mantendo o sentido."
+  },
+  {
+    "id": "unifesp_2022_v1_q12",
+    "topicId": "por_lit_modernismo",
+    "subject": "Português",
+    "chapter": "Semana de Arte Moderna",
+    "prompt": "Este movimento foi complexo e contraditório, com linhas centrais e linhas secundárias, mas iniciou uma era de transformações essenciais. Depois de ter sido considerado excentricidade e afronta ao bom gosto, acabou tornando-se um grande fator de renovação e o ponto de referência da atividade artística e literária. De certo modo, abriu a fase mais fecunda da literatura brasileira, que já havia adquirido maturidade suficiente para assimilar com originalidade as sugestões das matrizes culturais, produzindo em larga escala uma literatura própria.\n\n(Antonio Candido. Iniciação à literatura brasileira, 2010. Adaptado.)\n\nO movimento a que o texto se refere é o",
+    "options": [
+      {
+        "id": "a",
+        "text": "Modernismo."
+      },
+      {
+        "id": "b",
+        "text": "Romantismo."
+      },
+      {
+        "id": "c",
+        "text": "Arcadismo."
+      },
+      {
+        "id": "d",
+        "text": "Realismo."
+      },
+      {
+        "id": "e",
+        "text": "Naturalismo."
+      }
+    ],
+    "correctOptionId": "a",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 6,
+        "url": "/question-media/oficiais/unifesp-2022-v1/p06.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UNIFESP_2022_dia_1_objetiva_V1.pdf",
+      "page": 6,
+      "questionNumber": 12
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2022,
+      "sourceUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2022/Unifesp/FaseUnica_466/prova/prova.pdf",
+      "answerKeyUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2022/Unifesp/FaseUnica_466/gabarito/gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 12
+    },
+    "explanation": "Gabarito oficial: A · UNIFESP 2022 · V1 · questão 12.\n\nConceito e pré-requisitos\nIdentificação de movimento literário por sua recepção histórica; pré-requisito: lembrar a reação inicial à Semana de 22.\n\nResolução por etapas\n1. Identificar dados: Junte as pistas: movimento “complexo e contraditório”, visto primeiro como “excentricidade e afronta ao bom gosto” e depois como referência da renovação artística.\n2. Escolher a estratégia: Essa trajetória é a do Modernismo: a Semana de 1922 foi recebida com vaias e escândalo e, depois, tornou-se marco da arte brasileira.\n3. Aplicar o conceito: “Assimilar com originalidade as sugestões das matrizes culturais” lembra a Antropofagia de Oswald de Andrade: deglutir as vanguardas europeias para produzir algo próprio.\n4. Justificar: O Romantismo também buscou literatura nacional, mas não foi recebido como afronta ao bom gosto; Arcadismo, Realismo e Naturalismo não correspondem à “fase mais fecunda” aberta pela ruptura.\n5. Conferir: Alternativa A.\n\nPadrão de cobrança e pegadinha\nEscolher Romantismo pela ideia de literatura própria, ignorando a recepção escandalosa que define o Modernismo.\n\nRevisão ativa — responda sem consultar\n1. Que episódio histórico corresponde à “afronta ao bom gosto”?\n2. Que conceito modernista explica a assimilação original das matrizes?\n\nTransferência — Exercício autoral: um crítico afirma que certo movimento “devorou as vanguardas europeias para devolvê-las com sabor brasileiro”. Nomeie o manifesto e explique a metáfora.\nCritérios de resposta:\n• Manifesto Antropófago, de Oswald de Andrade.\n• Devorar é absorver criticamente a influência estrangeira para criar algo nacional."
+  },
+  {
+    "id": "unifesp_2022_v1_q13",
+    "topicId": "por_lit_classica_barroca",
+    "subject": "Português",
+    "chapter": "Renascimento e Camões",
+    "prompt": "Leia o soneto de Luís de Camões para responder às questões de 13 a 15.\n\nA fermosura desta fresca serra\ne a sombra dos verdes castanheiros,\no manso caminhar destes ribeiros,\ndonde toda a tristeza se desterra;\n\no rouco som do mar, a estranha¹ terra,\no esconder do sol pelos outeiros²,\no recolher dos gados derradeiros,\ndas nuvens pelo ar a branda guerra;\n\nenfim, tudo o que a rara natureza\ncom tanta variedade nos of’rece,\nme está, se não te vejo, magoando.\n\nSem ti, tudo me enoja e me aborrece;\nsem ti, perpetuamente estou passando,\nnas mores alegrias, mor tristeza.\n\n(Luís de Camões. Sonetos, 2001.)\n\n¹ estranha: rara, que não é comum, que não é vulgar.\n² outeiros: montes.\n\nNo soneto, o tópico clássico do locus amoenus está bem exemplificado",
+    "options": [
+      {
+        "id": "a",
+        "text": "na primeira estrofe, apenas."
+      },
+      {
+        "id": "b",
+        "text": "na primeira e na quarta estrofes."
+      },
+      {
+        "id": "c",
+        "text": "na primeira e na segunda estrofes."
+      },
+      {
+        "id": "d",
+        "text": "na segunda estrofe, apenas."
+      },
+      {
+        "id": "e",
+        "text": "na segunda e na quarta estrofes."
+      }
+    ],
+    "correctOptionId": "c",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 6,
+        "url": "/question-media/oficiais/unifesp-2022-v1/p06.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UNIFESP_2022_dia_1_objetiva_V1.pdf",
+      "page": 6,
+      "questionNumber": 13
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2022,
+      "sourceUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2022/Unifesp/FaseUnica_466/prova/prova.pdf",
+      "answerKeyUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2022/Unifesp/FaseUnica_466/gabarito/gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 13
+    },
+    "explanation": "Gabarito oficial: C · UNIFESP 2022 · V1 · questão 13.\n\nConceito e pré-requisitos\nTópico clássico em soneto; pré-requisito: diferenciar descrição da natureza e reflexão amorosa.\n\nResolução por etapas\n1. Identificar dados: Locus amoenus é o “lugar ameno”: a paisagem natural agradável e serena, típica da tradição clássica.\n2. Escolher a estratégia: Os dois quartetos enumeram essa paisagem: a serra fresca, os castanheiros, os ribeiros, o som do mar, o pôr do sol, os gados, as nuvens.\n3. Aplicar o conceito: O primeiro terceto resume (“enfim, tudo o que a rara natureza... nos of’rece”) e já introduz a dor; o segundo terceto trata só do sofrimento pela ausência da amada.\n4. Justificar: A quarta estrofe não descreve a natureza, então B e E caem; A e D cortam metade da enumeração.\n5. Conferir: Alternativa C.\n\nPadrão de cobrança e pegadinha\nContar a quarta estrofe por causa de “alegrias”, quando ali o tema já é a tristeza pela ausência da amada.\n\nRevisão ativa — responda sem consultar\n1. Quais elementos da paisagem aparecem em cada quarteto?\n2. O que muda a partir de “enfim”?\n\nTransferência — Exercício autoral: num poema, as duas primeiras estrofes descrevem um jardim florido e a terceira diz “mas sem teu riso tudo é deserto”. Indique onde está o locus amoenus e que contraste a última estrofe cria.\nCritérios de resposta:\n• As duas primeiras estrofes trazem o lugar ameno.\n• A última estrofe opõe a beleza externa ao vazio interior causado pela ausência."
+  },
+  {
+    "id": "unifesp_2022_v1_q14",
+    "topicId": "por_texto",
+    "subject": "Português",
+    "chapter": "Figuras de Linguagem",
+    "prompt": "Leia o soneto de Luís de Camões para responder às questões de 13 a 15.\n\nA fermosura desta fresca serra\ne a sombra dos verdes castanheiros,\no manso caminhar destes ribeiros,\ndonde toda a tristeza se desterra;\n\no rouco som do mar, a estranha¹ terra,\no esconder do sol pelos outeiros²,\no recolher dos gados derradeiros,\ndas nuvens pelo ar a branda guerra;\n\nenfim, tudo o que a rara natureza\ncom tanta variedade nos of’rece,\nme está, se não te vejo, magoando.\n\nSem ti, tudo me enoja e me aborrece;\nsem ti, perpetuamente estou passando,\nnas mores alegrias, mor tristeza.\n\n(Luís de Camões. Sonetos, 2001.)\n\n¹ estranha: rara, que não é comum, que não é vulgar.\n² outeiros: montes.\n\nO eu lírico recorre a uma expressão paradoxal no verso:",
+    "options": [
+      {
+        "id": "a",
+        "text": "“donde toda a tristeza se desterra;” (1ª estrofe)"
+      },
+      {
+        "id": "b",
+        "text": "“Sem ti, tudo me enoja e me aborrece;” (4ª estrofe)"
+      },
+      {
+        "id": "c",
+        "text": "“A fermosura desta fresca serra” (1ª estrofe)"
+      },
+      {
+        "id": "d",
+        "text": "“o esconder do sol pelos outeiros,” (2ª estrofe)"
+      },
+      {
+        "id": "e",
+        "text": "“das nuvens pelo ar a branda guerra;” (2ª estrofe)"
+      }
+    ],
+    "correctOptionId": "e",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 6,
+        "url": "/question-media/oficiais/unifesp-2022-v1/p06.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UNIFESP_2022_dia_1_objetiva_V1.pdf",
+      "page": 6,
+      "questionNumber": 14
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2022,
+      "sourceUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2022/Unifesp/FaseUnica_466/prova/prova.pdf",
+      "answerKeyUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2022/Unifesp/FaseUnica_466/gabarito/gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 14
+    },
+    "explanation": "Gabarito oficial: E · UNIFESP 2022 · V1 · questão 14.\n\nConceito e pré-requisitos\nParadoxo; pré-requisito: diferenciar termos que se excluem de termos apenas contrastantes.\n\nResolução por etapas\n1. Identificar dados: Paradoxo é a união, numa mesma expressão, de ideias que logicamente se excluem.\n2. Escolher a estratégia: “Guerra” evoca violência e conflito; “branda” significa suave, mansa. Uma guerra branda é contraditória em si, e descreve as nuvens que se movem e se chocam com suavidade.\n3. Aplicar o conceito: Nos outros versos não há choque lógico: A diz que a tristeza é afastada; B expressa desgosto; C elogia a serra; D personifica o pôr do sol.\n4. Justificar: Atenção: o último verso do soneto (“nas mores alegrias, mor tristeza”) também é paradoxal, mas não está entre as alternativas.\n5. Conferir: Alternativa E.\n\nPadrão de cobrança e pegadinha\nEscolher D por ver figura de linguagem no “esconder do sol”, que é personificação, não paradoxo.\n\nRevisão ativa — responda sem consultar\n1. Que traços de sentido de “guerra” e “branda” se chocam?\n2. Por que A não é paradoxo?\n\nTransferência — Exercício autoral: classifique como paradoxo ou antítese: “silêncio ensurdecedor” e “riam uns, choravam outros”.\nCritérios de resposta:\n• “Silêncio ensurdecedor” é paradoxo: os termos se excluem na mesma expressão.\n• “Riam uns, choravam outros” é antítese: termos opostos aplicados a sujeitos diferentes."
+  },
+  {
+    "id": "unifesp_2022_v1_q15",
+    "topicId": "por_norma_culta",
+    "subject": "Português",
+    "chapter": "Processos de Formação de Palavras",
+    "prompt": "Leia o soneto de Luís de Camões para responder às questões de 13 a 15.\n\nA fermosura desta fresca serra\ne a sombra dos verdes castanheiros,\no manso caminhar destes ribeiros,\ndonde toda a tristeza se desterra;\n\no rouco som do mar, a estranha¹ terra,\no esconder do sol pelos outeiros²,\no recolher dos gados derradeiros,\ndas nuvens pelo ar a branda guerra;\n\nenfim, tudo o que a rara natureza\ncom tanta variedade nos of’rece,\nme está, se não te vejo, magoando.\n\nSem ti, tudo me enoja e me aborrece;\nsem ti, perpetuamente estou passando,\nnas mores alegrias, mor tristeza.\n\n(Luís de Camões. Sonetos, 2001.)\n\n¹ estranha: rara, que não é comum, que não é vulgar.\n² outeiros: montes.\n\nUm vocábulo também pode ser formado quando passa de uma classe gramatical a outra, sem qualquer modificação de sua forma. Tal processo de formação de palavras é denominado derivação imprópria. Observa-se um exemplo de derivação imprópria no verso:",
+    "options": [
+      {
+        "id": "a",
+        "text": "“donde toda a tristeza se desterra;” (1ª estrofe)"
+      },
+      {
+        "id": "b",
+        "text": "“o manso caminhar destes ribeiros,” (1ª estrofe)"
+      },
+      {
+        "id": "c",
+        "text": "“o rouco som do mar, a estranha terra,” (2ª estrofe)"
+      },
+      {
+        "id": "d",
+        "text": "“das nuvens pelo ar a branda guerra;” (2ª estrofe)"
+      },
+      {
+        "id": "e",
+        "text": "“sem ti, perpetuamente estou passando,” (4ª estrofe)"
+      }
+    ],
+    "correctOptionId": "b",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 6,
+        "url": "/question-media/oficiais/unifesp-2022-v1/p06.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UNIFESP_2022_dia_1_objetiva_V1.pdf",
+      "page": 6,
+      "questionNumber": 15
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2022,
+      "sourceUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2022/Unifesp/FaseUnica_466/prova/prova.pdf",
+      "answerKeyUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2022/Unifesp/FaseUnica_466/gabarito/gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 15
+    },
+    "explanation": "Gabarito oficial: B · UNIFESP 2022 · V1 · questão 15.\n\nConceito e pré-requisitos\nDerivação imprópria; pré-requisito: reconhecer o artigo como marca de substantivação.\n\nResolução por etapas\n1. Identificar dados: Procure uma palavra que mudou de classe sem ganhar prefixo nem sufixo.\n2. Escolher a estratégia: Em “o manso caminhar”, o infinitivo caminhar vem precedido de artigo (o) e qualificado por adjetivo (manso): funciona como substantivo.\n3. Aplicar o conceito: O verbo virou substantivo sem alteração de forma, que é a derivação imprópria.\n4. Justificar: Tristeza (triste + -eza) e perpetuamente (perpétua + -mente) são derivações sufixais; desterra tem prefixo; som, ar e guerra são substantivos primitivos. O soneto tem outros casos, como “o esconder” e “o recolher”, mas eles não estão nas alternativas.\n5. Conferir: Alternativa B.\n\nPadrão de cobrança e pegadinha\nMarcar E por causa do advérbio em -mente, que é derivação sufixal, e não mudança de classe sem alteração de forma.\n\nRevisão ativa — responda sem consultar\n1. Que palavras acompanham “caminhar” e mostram que ele virou substantivo?\n2. Por que “tristeza” não é derivação imprópria?\n\nTransferência — Exercício autoral: em “O amanhã a Deus pertence” e “Ouvi um não seco”, identifique a palavra substantivada e sua classe original.\nCritérios de resposta:\n• “Amanhã”, advérbio substantivado pelo artigo “o”.\n• “Não”, advérbio substantivado por “um” e qualificado por “seco”."
+  },
+  {
+    "id": "unifesp_2022_v1_q16",
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Digital Technology",
+    "prompt": "Leia o texto para responder às questões de 16 a 22.\n\nFacebook officials had internal research in March 2020 showing that Instagram — the social media platform most used by adolescents — is harmful to teen girls’ body image and well-being but swept those findings under the rug to continue conducting business as usual, according to a Sept. 14, 2021, Wall Street Journal report.\n\nFacebook’s policy of pursuing profits regardless of documented harm has sparked comparisons to Big Tobacco, which knew in the 1950s that its products were carcinogenic but publicly denied it into the 21st century. Those of us who study social media use in teens didn’t need a suppressed internal research study to know that Instagram can harm teens.\n\nUnderstanding the impact of social media on teens is important. A Pew Research Center poll shows that 89% of teens report they are online “almost constantly” or “several times a day”. Teens are more likely to log on to Instagram than any other social media site. It is a prevalent part of adolescent life. Yet studies consistently show that the more often teens use Instagram, the worse their overall well-being, self-esteem, life satisfaction, mood and body image.\n\nBut Instagram isn’t problematic simply because it is popular. There are two key features that seem to make it particularly risky. First, it allows users to follow both celebrities and peers, both of whom can present a manipulated, filtered picture of an unrealistic body along with a highly curated impression of a perfect life. Meanwhile, Facebook has been relegated to the uncool soccer moms and grandparents. For teens, this integration of celebrities and retouched versions of real-life peers presents a ripe environment for upward social comparison, or comparing yourself to someone who is “better” in some respect.\n\nInstagram is also risky for teens because its emphasis on pictures of the body leads users to focus on how their bodies look to others. Being an object for others to view doesn’t help the “selfie generation” feel empowered and sure of themselves — it can do exactly the opposite. These are not insignificant health concerns, because body dissatisfaction during the teen years is a powerful and consistent predictor of later eating disorder symptoms.\n\nFacebook has acknowledged internally what researchers have been documenting for years: Instagram can be harmful to teens. The big question will be how Facebook handles these damaging results. History and the courts have been less than forgiving of the head-in-the-sand approach of Big Tobacco.\n\n(Christia Spears Brown. www.theconversation.com, 16.09.2021. Adaptado.)\n\nA publicação do texto no site theconversation.com, na data de 16 de setembro de 2021, deve-se, em particular,",
+    "options": [
+      {
+        "id": "a",
+        "text": "à relevância que temas relacionados às mídias sociais assumem no universo da pesquisa hoje em dia."
+      },
+      {
+        "id": "b",
+        "text": "à divulgação recente de acobertamento de informações relevantes à saúde pública por parte de empresa de mídia social."
+      },
+      {
+        "id": "c",
+        "text": "à urgência de exposição ao grande público de determinados comportamentos nocivos dos jovens."
+      },
+      {
+        "id": "d",
+        "text": "ao interesse de grandes companhias americanas em salvaguardar o bem-estar da população."
+      },
+      {
+        "id": "e",
+        "text": "à preocupação da sociedade quanto à crescente obsessão dos jovens pelo uso do Facebook ou Instagram."
+      }
+    ],
+    "correctOptionId": "b",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 7,
+        "url": "/question-media/oficiais/unifesp-2022-v1/p07.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UNIFESP_2022_dia_1_objetiva_V1.pdf",
+      "page": 7,
+      "questionNumber": 16
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2022,
+      "sourceUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2022/Unifesp/FaseUnica_466/prova/prova.pdf",
+      "answerKeyUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2022/Unifesp/FaseUnica_466/gabarito/gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 16
+    },
+    "explanation": "Gabarito oficial: B · UNIFESP 2022 · V1 · questão 16.\n\nConceito e pré-requisitos\nContexto de publicação; pré-requisito: relacionar a data do artigo à notícia citada no primeiro parágrafo.\n\nResolução por etapas\n1. Identificar dados: O primeiro parágrafo cita uma reportagem do Wall Street Journal de 14.09.2021: o Facebook tinha pesquisa interna sobre os danos do Instagram e a escondeu (“swept those findings under the rug”).\n2. Escolher a estratégia: O artigo é de 16.09.2021, dois dias depois. A publicação reage, portanto, a essa revelação recente.\n3. Aplicar o conceito: “Acobertamento de informações relevantes à saúde pública” traduz o ato de esconder dados sobre autoimagem e bem-estar de adolescentes.\n4. Justificar: A e E são genéricas e não explicam a data; C culpa os jovens; D contradiz o texto, que denuncia a busca de lucro.\n5. Conferir: Alternativa B.\n\nPadrão de cobrança e pegadinha\nEscolher A, verdadeira em termos gerais, mas sem relação com o “em particular” e com a data pedida.\n\nRevisão ativa — responda sem consultar\n1. Que fato de 14 de setembro motivou o artigo?\n2. O que significa “swept under the rug”?\n\nTransferência — Exercício autoral: um artigo de 3 de março comenta “a multa aplicada ontem a uma montadora que fraudou testes de emissão”. Explique o fato que motiva a publicação e por que essa explicação é mais precisa que “o interesse pelo meio ambiente”.\nCritérios de resposta:\n• O fato é a multa por fraude divulgada no dia anterior.\n• A explicação específica liga data e notícia; a genérica não explica o momento."
+  },
+  {
+    "id": "unifesp_2022_v1_q17",
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Digital Technology",
+    "prompt": "Leia o texto para responder às questões de 16 a 22.\n\nFacebook officials had internal research in March 2020 showing that Instagram — the social media platform most used by adolescents — is harmful to teen girls’ body image and well-being but swept those findings under the rug to continue conducting business as usual, according to a Sept. 14, 2021, Wall Street Journal report.\n\nFacebook’s policy of pursuing profits regardless of documented harm has sparked comparisons to Big Tobacco, which knew in the 1950s that its products were carcinogenic but publicly denied it into the 21st century. Those of us who study social media use in teens didn’t need a suppressed internal research study to know that Instagram can harm teens.\n\nUnderstanding the impact of social media on teens is important. A Pew Research Center poll shows that 89% of teens report they are online “almost constantly” or “several times a day”. Teens are more likely to log on to Instagram than any other social media site. It is a prevalent part of adolescent life. Yet studies consistently show that the more often teens use Instagram, the worse their overall well-being, self-esteem, life satisfaction, mood and body image.\n\nBut Instagram isn’t problematic simply because it is popular. There are two key features that seem to make it particularly risky. First, it allows users to follow both celebrities and peers, both of whom can present a manipulated, filtered picture of an unrealistic body along with a highly curated impression of a perfect life. Meanwhile, Facebook has been relegated to the uncool soccer moms and grandparents. For teens, this integration of celebrities and retouched versions of real-life peers presents a ripe environment for upward social comparison, or comparing yourself to someone who is “better” in some respect.\n\nInstagram is also risky for teens because its emphasis on pictures of the body leads users to focus on how their bodies look to others. Being an object for others to view doesn’t help the “selfie generation” feel empowered and sure of themselves — it can do exactly the opposite. These are not insignificant health concerns, because body dissatisfaction during the teen years is a powerful and consistent predictor of later eating disorder symptoms.\n\nFacebook has acknowledged internally what researchers have been documenting for years: Instagram can be harmful to teens. The big question will be how Facebook handles these damaging results. History and the courts have been less than forgiving of the head-in-the-sand approach of Big Tobacco.\n\n(Christia Spears Brown. www.theconversation.com, 16.09.2021. Adaptado.)\n\nFacebook and Big Tobacco have been put side by side in the first two paragraphs for the reason that",
+    "options": [
+      {
+        "id": "a",
+        "text": "neither of the two have publicly acknowledged proven health damage precipitated by their products."
+      },
+      {
+        "id": "b",
+        "text": "their products, though at different time periods, have been top brands in the world market."
+      },
+      {
+        "id": "c",
+        "text": "both companies have admitted their eagerness for increasing gains and achieving success."
+      },
+      {
+        "id": "d",
+        "text": "they have both been subject of articles by The Wall Street Journal, an important mainstream media institution."
+      },
+      {
+        "id": "e",
+        "text": "both companies have been the subject of research papers on carcinogenic illnesses."
+      }
+    ],
+    "correctOptionId": "a",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 7,
+        "url": "/question-media/oficiais/unifesp-2022-v1/p07.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UNIFESP_2022_dia_1_objetiva_V1.pdf",
+      "page": 7,
+      "questionNumber": 17
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2022,
+      "sourceUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2022/Unifesp/FaseUnica_466/prova/prova.pdf",
+      "answerKeyUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2022/Unifesp/FaseUnica_466/gabarito/gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 17
+    },
+    "explanation": "Gabarito oficial: A · UNIFESP 2022 · V1 · questão 17.\n\nConceito e pré-requisitos\nComparação argumentativa; pré-requisito: identificar o traço comum entre os dois termos comparados.\n\nResolução por etapas\n1. Identificar dados: Big Tobacco: “knew in the 1950s that its products were carcinogenic but publicly denied it”.\n2. Escolher a estratégia: Facebook: tinha pesquisa interna sobre os danos do Instagram, mas a escondeu para seguir com os negócios.\n3. Aplicar o conceito: O ponto comum é saber dos danos à saúde e não reconhecê-los publicamente, exatamente o que diz A.\n4. Justificar: B fala de sucesso de mercado; C diz que admitiram a ganância, o que o texto não afirma; D e E trazem fatos que o texto não atribui às duas empresas.\n5. Conferir: Alternativa A.\n\nPadrão de cobrança e pegadinha\nEscolher C pela menção a “pursuing profits”, quando o texto não diz que as empresas admitiram essa busca.\n\nRevisão ativa — responda sem consultar\n1. Que verbo descreve a atitude pública da indústria do tabaco?\n2. Que expressão mostra que o Facebook escondeu a pesquisa?\n\nTransferência — Exercício autoral: “Like the asbestos industry decades ago, the company hid lab results showing its product was toxic.” Indique o traço comum da comparação, em português.\nCritérios de resposta:\n• Ocultar evidência conhecida de toxicidade do produto.\n• A resposta não confunde o traço comum com sucesso comercial."
+  },
+  {
+    "id": "unifesp_2022_v1_q18",
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Digital Technology",
+    "prompt": "Leia o texto para responder às questões de 16 a 22.\n\nFacebook officials had internal research in March 2020 showing that Instagram — the social media platform most used by adolescents — is harmful to teen girls’ body image and well-being but swept those findings under the rug to continue conducting business as usual, according to a Sept. 14, 2021, Wall Street Journal report.\n\nFacebook’s policy of pursuing profits regardless of documented harm has sparked comparisons to Big Tobacco, which knew in the 1950s that its products were carcinogenic but publicly denied it into the 21st century. Those of us who study social media use in teens didn’t need a suppressed internal research study to know that Instagram can harm teens.\n\nUnderstanding the impact of social media on teens is important. A Pew Research Center poll shows that 89% of teens report they are online “almost constantly” or “several times a day”. Teens are more likely to log on to Instagram than any other social media site. It is a prevalent part of adolescent life. Yet studies consistently show that the more often teens use Instagram, the worse their overall well-being, self-esteem, life satisfaction, mood and body image.\n\nBut Instagram isn’t problematic simply because it is popular. There are two key features that seem to make it particularly risky. First, it allows users to follow both celebrities and peers, both of whom can present a manipulated, filtered picture of an unrealistic body along with a highly curated impression of a perfect life. Meanwhile, Facebook has been relegated to the uncool soccer moms and grandparents. For teens, this integration of celebrities and retouched versions of real-life peers presents a ripe environment for upward social comparison, or comparing yourself to someone who is “better” in some respect.\n\nInstagram is also risky for teens because its emphasis on pictures of the body leads users to focus on how their bodies look to others. Being an object for others to view doesn’t help the “selfie generation” feel empowered and sure of themselves — it can do exactly the opposite. These are not insignificant health concerns, because body dissatisfaction during the teen years is a powerful and consistent predictor of later eating disorder symptoms.\n\nFacebook has acknowledged internally what researchers have been documenting for years: Instagram can be harmful to teens. The big question will be how Facebook handles these damaging results. History and the courts have been less than forgiving of the head-in-the-sand approach of Big Tobacco.\n\n(Christia Spears Brown. www.theconversation.com, 16.09.2021. Adaptado.)\n\nOn the first line of the second paragraph “Facebook’s policy of pursuing profits”, the underlined term (pursuing) can be replaced, with no change in meaning, by",
+    "options": [
+      {
+        "id": "a",
+        "text": "exhibiting."
+      },
+      {
+        "id": "b",
+        "text": "generating."
+      },
+      {
+        "id": "c",
+        "text": "increasing."
+      },
+      {
+        "id": "d",
+        "text": "seeking."
+      },
+      {
+        "id": "e",
+        "text": "hiding."
+      }
+    ],
+    "correctOptionId": "d",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 7,
+        "url": "/question-media/oficiais/unifesp-2022-v1/p07.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UNIFESP_2022_dia_1_objetiva_V1.pdf",
+      "page": 7,
+      "questionNumber": 18
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2022,
+      "sourceUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2022/Unifesp/FaseUnica_466/prova/prova.pdf",
+      "answerKeyUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2022/Unifesp/FaseUnica_466/gabarito/gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 18
+    },
+    "explanation": "Gabarito oficial: D · UNIFESP 2022 · V1 · questão 18.\n\nConceito e pré-requisitos\nVocabulário em contexto; pré-requisito: reconhecer pursue + objeto como “buscar”.\n\nResolução por etapas\n1. Identificar dados: “To pursue” significa perseguir, buscar, ir atrás de algo.\n2. Escolher a estratégia: No trecho, o Facebook segue uma política de buscar lucros “regardless of documented harm”, sem considerar os danos documentados.\n3. Aplicar o conceito: O sinônimo é “seeking”, de buscar.\n4. Justificar: Generating (gerar) e increasing (aumentar) falam do resultado, não da busca; exhibiting (exibir) e hiding (esconder) mudam o sentido.\n5. Conferir: Alternativa D.\n\nPadrão de cobrança e pegadinha\nEscolher generating porque lucro costuma ser “gerado”, trocando a intenção (buscar) pelo resultado (gerar).\n\nRevisão ativa — responda sem consultar\n1. Qual o sentido básico de “to pursue”?\n2. Por que generating altera o sentido?\n\nTransferência — Exercício autoral: em “She is pursuing a degree in medicine”, substitua “pursuing” por um sinônimo e traduza a frase.\nCritérios de resposta:\n• Seeking ou working towards.\n• Ela está cursando, ou buscando, uma graduação em medicina."
+  },
+  {
+    "id": "unifesp_2022_v1_q19",
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Digital Technology",
+    "prompt": "Leia o texto para responder às questões de 16 a 22.\n\nFacebook officials had internal research in March 2020 showing that Instagram — the social media platform most used by adolescents — is harmful to teen girls’ body image and well-being but swept those findings under the rug to continue conducting business as usual, according to a Sept. 14, 2021, Wall Street Journal report.\n\nFacebook’s policy of pursuing profits regardless of documented harm has sparked comparisons to Big Tobacco, which knew in the 1950s that its products were carcinogenic but publicly denied it into the 21st century. Those of us who study social media use in teens didn’t need a suppressed internal research study to know that Instagram can harm teens.\n\nUnderstanding the impact of social media on teens is important. A Pew Research Center poll shows that 89% of teens report they are online “almost constantly” or “several times a day”. Teens are more likely to log on to Instagram than any other social media site. It is a prevalent part of adolescent life. Yet studies consistently show that the more often teens use Instagram, the worse their overall well-being, self-esteem, life satisfaction, mood and body image.\n\nBut Instagram isn’t problematic simply because it is popular. There are two key features that seem to make it particularly risky. First, it allows users to follow both celebrities and peers, both of whom can present a manipulated, filtered picture of an unrealistic body along with a highly curated impression of a perfect life. Meanwhile, Facebook has been relegated to the uncool soccer moms and grandparents. For teens, this integration of celebrities and retouched versions of real-life peers presents a ripe environment for upward social comparison, or comparing yourself to someone who is “better” in some respect.\n\nInstagram is also risky for teens because its emphasis on pictures of the body leads users to focus on how their bodies look to others. Being an object for others to view doesn’t help the “selfie generation” feel empowered and sure of themselves — it can do exactly the opposite. These are not insignificant health concerns, because body dissatisfaction during the teen years is a powerful and consistent predictor of later eating disorder symptoms.\n\nFacebook has acknowledged internally what researchers have been documenting for years: Instagram can be harmful to teens. The big question will be how Facebook handles these damaging results. History and the courts have been less than forgiving of the head-in-the-sand approach of Big Tobacco.\n\n(Christia Spears Brown. www.theconversation.com, 16.09.2021. Adaptado.)\n\nAccording to the third paragraph, studies about the impact of social media on the teen generation are justified considering that",
+    "options": [
+      {
+        "id": "a",
+        "text": "they have been carried out by well-reputed institutions such as the Pew Research Center."
+      },
+      {
+        "id": "b",
+        "text": "social media platforms are part of nearly every age group’s lives nowadays."
+      },
+      {
+        "id": "c",
+        "text": "social media have proved to be a source of life satisfaction for a number of young people."
+      },
+      {
+        "id": "d",
+        "text": "Instagram is, by far, the most suitable platform for teenagers’ mental health."
+      },
+      {
+        "id": "e",
+        "text": "Instagram occupies a highly significant space in teenagers’ day-to-day time."
+      }
+    ],
+    "correctOptionId": "e",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 7,
+        "url": "/question-media/oficiais/unifesp-2022-v1/p07.webp"
+      },
+      {
+        "page": 8,
+        "url": "/question-media/oficiais/unifesp-2022-v1/p08.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UNIFESP_2022_dia_1_objetiva_V1.pdf",
+      "page": 7,
+      "questionNumber": 19
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2022,
+      "sourceUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2022/Unifesp/FaseUnica_466/prova/prova.pdf",
+      "answerKeyUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2022/Unifesp/FaseUnica_466/gabarito/gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 19
+    },
+    "explanation": "Gabarito oficial: E · UNIFESP 2022 · V1 · questão 19.\n\nConceito e pré-requisitos\nJustificativa no parágrafo; pré-requisito: ligar os dados de uso à importância declarada.\n\nResolução por etapas\n1. Identificar dados: O parágrafo abre com a tese: “Understanding the impact of social media on teens is important”.\n2. Escolher a estratégia: A justificativa vem em dados: 89% dos adolescentes estão online quase o tempo todo ou várias vezes ao dia; o Instagram é a rede que eles mais acessam; “It is a prevalent part of adolescent life”.\n3. Aplicar o conceito: Isso é o que E diz: o Instagram ocupa espaço muito significativo no dia a dia dos adolescentes.\n4. Justificar: A confunde a fonte do dado com a justificativa; B generaliza para todas as idades; C e D contradizem a frase com “Yet”, que aponta piora no bem-estar.\n5. Conferir: Alternativa E.\n\nPadrão de cobrança e pegadinha\nEscolher A porque o Pew Research Center aparece no parágrafo, quando ele é só a fonte da estatística.\n\nRevisão ativa — responda sem consultar\n1. Que frase resume o papel do Instagram na vida adolescente?\n2. Por que C contradiz o parágrafo?\n\nTransferência — Exercício autoral: “Studying sleep in medical students matters: 70% of them sleep less than six hours a night.” Indique a tese e o dado que a justifica.\nCritérios de resposta:\n• Tese: é importante estudar o sono desses estudantes.\n• Justificativa: a alta proporção que dorme pouco."
+  },
+  {
+    "id": "unifesp_2022_v1_q20",
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Digital Technology",
+    "prompt": "Leia o texto para responder às questões de 16 a 22.\n\nFacebook officials had internal research in March 2020 showing that Instagram — the social media platform most used by adolescents — is harmful to teen girls’ body image and well-being but swept those findings under the rug to continue conducting business as usual, according to a Sept. 14, 2021, Wall Street Journal report.\n\nFacebook’s policy of pursuing profits regardless of documented harm has sparked comparisons to Big Tobacco, which knew in the 1950s that its products were carcinogenic but publicly denied it into the 21st century. Those of us who study social media use in teens didn’t need a suppressed internal research study to know that Instagram can harm teens.\n\nUnderstanding the impact of social media on teens is important. A Pew Research Center poll shows that 89% of teens report they are online “almost constantly” or “several times a day”. Teens are more likely to log on to Instagram than any other social media site. It is a prevalent part of adolescent life. Yet studies consistently show that the more often teens use Instagram, the worse their overall well-being, self-esteem, life satisfaction, mood and body image.\n\nBut Instagram isn’t problematic simply because it is popular. There are two key features that seem to make it particularly risky. First, it allows users to follow both celebrities and peers, both of whom can present a manipulated, filtered picture of an unrealistic body along with a highly curated impression of a perfect life. Meanwhile, Facebook has been relegated to the uncool soccer moms and grandparents. For teens, this integration of celebrities and retouched versions of real-life peers presents a ripe environment for upward social comparison, or comparing yourself to someone who is “better” in some respect.\n\nInstagram is also risky for teens because its emphasis on pictures of the body leads users to focus on how their bodies look to others. Being an object for others to view doesn’t help the “selfie generation” feel empowered and sure of themselves — it can do exactly the opposite. These are not insignificant health concerns, because body dissatisfaction during the teen years is a powerful and consistent predictor of later eating disorder symptoms.\n\nFacebook has acknowledged internally what researchers have been documenting for years: Instagram can be harmful to teens. The big question will be how Facebook handles these damaging results. History and the courts have been less than forgiving of the head-in-the-sand approach of Big Tobacco.\n\n(Christia Spears Brown. www.theconversation.com, 16.09.2021. Adaptado.)\n\nIn the fragment from the third paragraph “Yet studies consistently show that the more often teens use Instagram”, the underlined word (Yet) indicates a",
+    "options": [
+      {
+        "id": "a",
+        "text": "cause-and-effect relation."
+      },
+      {
+        "id": "b",
+        "text": "consequence."
+      },
+      {
+        "id": "c",
+        "text": "contrast."
+      },
+      {
+        "id": "d",
+        "text": "reiteration."
+      },
+      {
+        "id": "e",
+        "text": "time relation."
+      }
+    ],
+    "correctOptionId": "c",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 8,
+        "url": "/question-media/oficiais/unifesp-2022-v1/p08.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UNIFESP_2022_dia_1_objetiva_V1.pdf",
+      "page": 8,
+      "questionNumber": 20
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2022,
+      "sourceUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2022/Unifesp/FaseUnica_466/prova/prova.pdf",
+      "answerKeyUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2022/Unifesp/FaseUnica_466/gabarito/gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 20
+    },
+    "explanation": "Gabarito oficial: C · UNIFESP 2022 · V1 · questão 20.\n\nConceito e pré-requisitos\nConectivos em inglês; pré-requisito: reconhecer “yet” no início de oração como adversativo.\n\nResolução por etapas\n1. Identificar dados: No início de oração, “yet” equivale a “however” ou “but”: porém, no entanto.\n2. Escolher a estratégia: Antes: o Instagram é parte predominante da vida adolescente. Depois: quanto mais o usam, pior o bem-estar.\n3. Aplicar o conceito: A presença massiva vem acompanhada de um efeito negativo, e “yet” marca essa oposição: é contraste.\n4. Justificar: O valor de tempo (“ainda”, “até agora”) aparece em frases como “not yet”, não no início de oração; causa, consequência e reiteração não descrevem a relação.\n5. Conferir: Alternativa C.\n\nPadrão de cobrança e pegadinha\nTraduzir “yet” sempre como “ainda” e marcar relação de tempo, ignorando a posição no início da oração.\n\nRevisão ativa — responda sem consultar\n1. Que conectivo em português substitui “Yet” aqui?\n2. Em que construção “yet” tem valor temporal?\n\nTransferência — Exercício autoral: classifique “yet” em “The drug is cheap, yet effective” e em “The results have not arrived yet”.\nCritérios de resposta:\n• No primeiro, contraste (barato, porém eficaz).\n• No segundo, tempo (ainda não chegaram)."
+  },
+  {
+    "id": "unifesp_2022_v1_q21",
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Digital Technology",
+    "prompt": "Leia o texto para responder às questões de 16 a 22.\n\nFacebook officials had internal research in March 2020 showing that Instagram — the social media platform most used by adolescents — is harmful to teen girls’ body image and well-being but swept those findings under the rug to continue conducting business as usual, according to a Sept. 14, 2021, Wall Street Journal report.\n\nFacebook’s policy of pursuing profits regardless of documented harm has sparked comparisons to Big Tobacco, which knew in the 1950s that its products were carcinogenic but publicly denied it into the 21st century. Those of us who study social media use in teens didn’t need a suppressed internal research study to know that Instagram can harm teens.\n\nUnderstanding the impact of social media on teens is important. A Pew Research Center poll shows that 89% of teens report they are online “almost constantly” or “several times a day”. Teens are more likely to log on to Instagram than any other social media site. It is a prevalent part of adolescent life. Yet studies consistently show that the more often teens use Instagram, the worse their overall well-being, self-esteem, life satisfaction, mood and body image.\n\nBut Instagram isn’t problematic simply because it is popular. There are two key features that seem to make it particularly risky. First, it allows users to follow both celebrities and peers, both of whom can present a manipulated, filtered picture of an unrealistic body along with a highly curated impression of a perfect life. Meanwhile, Facebook has been relegated to the uncool soccer moms and grandparents. For teens, this integration of celebrities and retouched versions of real-life peers presents a ripe environment for upward social comparison, or comparing yourself to someone who is “better” in some respect.\n\nInstagram is also risky for teens because its emphasis on pictures of the body leads users to focus on how their bodies look to others. Being an object for others to view doesn’t help the “selfie generation” feel empowered and sure of themselves — it can do exactly the opposite. These are not insignificant health concerns, because body dissatisfaction during the teen years is a powerful and consistent predictor of later eating disorder symptoms.\n\nFacebook has acknowledged internally what researchers have been documenting for years: Instagram can be harmful to teens. The big question will be how Facebook handles these damaging results. History and the courts have been less than forgiving of the head-in-the-sand approach of Big Tobacco.\n\n(Christia Spears Brown. www.theconversation.com, 16.09.2021. Adaptado.)\n\nAccording to the fourth and fifth paragraphs, Instagram is problematic and risky because it",
+    "options": [
+      {
+        "id": "a",
+        "text": "has contributed to ever increasing instances of eating disorder symptoms in youth."
+      },
+      {
+        "id": "b",
+        "text": "is a fruitful context for unhealthy analogies with edited versions of other people’s lives."
+      },
+      {
+        "id": "c",
+        "text": "deliberately manipulates and plays on young people’s feelings of insecurity and inadequacy."
+      },
+      {
+        "id": "d",
+        "text": "somehow sabotages the arduously achieved empowerment by the youngest generations."
+      },
+      {
+        "id": "e",
+        "text": "offers easy access to celebrities and their unreachable and perfect life styles."
+      }
+    ],
+    "correctOptionId": "b",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 7,
+        "url": "/question-media/oficiais/unifesp-2022-v1/p07.webp"
+      },
+      {
+        "page": 8,
+        "url": "/question-media/oficiais/unifesp-2022-v1/p08.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UNIFESP_2022_dia_1_objetiva_V1.pdf",
+      "page": 7,
+      "questionNumber": 21
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2022,
+      "sourceUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2022/Unifesp/FaseUnica_466/prova/prova.pdf",
+      "answerKeyUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2022/Unifesp/FaseUnica_466/gabarito/gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 21
+    },
+    "explanation": "Gabarito oficial: B · UNIFESP 2022 · V1 · questão 21.\n\nConceito e pré-requisitos\nSíntese de dois parágrafos; pré-requisito: distinguir o que o texto afirma do que extrapola.\n\nResolução por etapas\n1. Identificar dados: O quarto parágrafo diz que celebridades e colegas exibem imagens “manipulated, filtered” e vidas “highly curated”, criando “a ripe environment for upward social comparison”.\n2. Escolher a estratégia: B parafraseia isso: “fruitful context” (ambiente fértil) para “unhealthy analogies” (comparações nocivas) com “edited versions” (versões editadas) da vida alheia.\n3. Aplicar o conceito: A extrapola: o texto diz que a insatisfação corporal prevê sintomas futuros, não que já haja aumento constante de casos. C atribui intenção deliberada ao Instagram, que o texto não afirma.\n4. Justificar: D inventa um empoderamento já conquistado; E fica só com as celebridades e esquece os colegas, que o texto destaca.\n5. Conferir: Alternativa B.\n\nPadrão de cobrança e pegadinha\nEscolher A pela menção a eating disorder, sem notar que o texto fala de preditor, e não de aumento já constatado.\n\nRevisão ativa — responda sem consultar\n1. O que é “upward social comparison”?\n2. Por que C exagera a responsabilidade da plataforma?\n\nTransferência — Exercício autoral: um texto diz que fotos com filtro de colegas levam jovens a se acharem inferiores. Escreva, em inglês, uma frase que resuma o risco sem extrapolar.\nCritérios de resposta:\n• Algo como “Filtered photos of peers encourage unfavourable comparisons”.\n• A frase não afirma intenção da plataforma nem dados que o texto não traz."
+  },
+  {
+    "id": "unifesp_2022_v1_q22",
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Digital Technology",
+    "prompt": "Leia o texto para responder às questões de 16 a 22.\n\nFacebook officials had internal research in March 2020 showing that Instagram — the social media platform most used by adolescents — is harmful to teen girls’ body image and well-being but swept those findings under the rug to continue conducting business as usual, according to a Sept. 14, 2021, Wall Street Journal report.\n\nFacebook’s policy of pursuing profits regardless of documented harm has sparked comparisons to Big Tobacco, which knew in the 1950s that its products were carcinogenic but publicly denied it into the 21st century. Those of us who study social media use in teens didn’t need a suppressed internal research study to know that Instagram can harm teens.\n\nUnderstanding the impact of social media on teens is important. A Pew Research Center poll shows that 89% of teens report they are online “almost constantly” or “several times a day”. Teens are more likely to log on to Instagram than any other social media site. It is a prevalent part of adolescent life. Yet studies consistently show that the more often teens use Instagram, the worse their overall well-being, self-esteem, life satisfaction, mood and body image.\n\nBut Instagram isn’t problematic simply because it is popular. There are two key features that seem to make it particularly risky. First, it allows users to follow both celebrities and peers, both of whom can present a manipulated, filtered picture of an unrealistic body along with a highly curated impression of a perfect life. Meanwhile, Facebook has been relegated to the uncool soccer moms and grandparents. For teens, this integration of celebrities and retouched versions of real-life peers presents a ripe environment for upward social comparison, or comparing yourself to someone who is “better” in some respect.\n\nInstagram is also risky for teens because its emphasis on pictures of the body leads users to focus on how their bodies look to others. Being an object for others to view doesn’t help the “selfie generation” feel empowered and sure of themselves — it can do exactly the opposite. These are not insignificant health concerns, because body dissatisfaction during the teen years is a powerful and consistent predictor of later eating disorder symptoms.\n\nFacebook has acknowledged internally what researchers have been documenting for years: Instagram can be harmful to teens. The big question will be how Facebook handles these damaging results. History and the courts have been less than forgiving of the head-in-the-sand approach of Big Tobacco.\n\n(Christia Spears Brown. www.theconversation.com, 16.09.2021. Adaptado.)\n\nThe last paragraph goes back to the comparison between Facebook and Big Tobacco and states that the latter has",
+    "options": [
+      {
+        "id": "a",
+        "text": "been forgiven for its clandestine approach to business."
+      },
+      {
+        "id": "b",
+        "text": "been condemned for its attitude on the confirmed health risks of its goods."
+      },
+      {
+        "id": "c",
+        "text": "continued using an aggressive business style despite court warnings."
+      },
+      {
+        "id": "d",
+        "text": "been able to bring History and the courts to its side of the story."
+      },
+      {
+        "id": "e",
+        "text": "had accusations against it dismissed as complete falsehood."
+      }
+    ],
+    "correctOptionId": "b",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 8,
+        "url": "/question-media/oficiais/unifesp-2022-v1/p08.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UNIFESP_2022_dia_1_objetiva_V1.pdf",
+      "page": 8,
+      "questionNumber": 22
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2022,
+      "sourceUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2022/Unifesp/FaseUnica_466/prova/prova.pdf",
+      "answerKeyUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2022/Unifesp/FaseUnica_466/gabarito/gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 22
+    },
+    "explanation": "Gabarito oficial: B · UNIFESP 2022 · V1 · questão 22.\n\nConceito e pré-requisitos\nInterpretação de litotes; pré-requisito: entender “less than forgiving” como “nada indulgente”.\n\nResolução por etapas\n1. Identificar dados: Frase-chave: “History and the courts have been less than forgiving of the head-in-the-sand approach of Big Tobacco”.\n2. Escolher a estratégia: “Less than forgiving” é uma atenuação irônica que significa “nada indulgentes”: a história e os tribunais puniram a indústria do tabaco.\n3. Aplicar o conceito: “Head-in-the-sand approach”, a postura do avestruz, é ignorar ou negar riscos conhecidos. Logo, a indústria foi condenada por sua atitude diante dos riscos confirmados dos produtos.\n4. Justificar: A e D dizem o contrário; C e E acrescentam fatos que o texto não traz. “The latter” retoma o último termo citado, Big Tobacco.\n5. Conferir: Alternativa B.\n\nPadrão de cobrança e pegadinha\nLer “forgiving” isoladamente e marcar A, sem perceber que “less than” inverte o sentido.\n\nRevisão ativa — responda sem consultar\n1. O que significa “less than forgiving”?\n2. A que se refere “the latter”?\n\nTransferência — Exercício autoral: interprete “The critics were less than enthusiastic about the film” e indique a figura de linguagem envolvida.\nCritérios de resposta:\n• Os críticos não gostaram do filme.\n• É uma litotes ou atenuação: nega-se o positivo para sugerir o negativo."
+  },
+  {
+    "id": "unifesp_2022_v1_q23",
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Digital Technology",
+    "prompt": "Leia o texto para responder às questões de 16 a 22.\n\nFacebook officials had internal research in March 2020 showing that Instagram — the social media platform most used by adolescents — is harmful to teen girls’ body image and well-being but swept those findings under the rug to continue conducting business as usual, according to a Sept. 14, 2021, Wall Street Journal report.\n\nFacebook’s policy of pursuing profits regardless of documented harm has sparked comparisons to Big Tobacco, which knew in the 1950s that its products were carcinogenic but publicly denied it into the 21st century. Those of us who study social media use in teens didn’t need a suppressed internal research study to know that Instagram can harm teens.\n\nUnderstanding the impact of social media on teens is important. A Pew Research Center poll shows that 89% of teens report they are online “almost constantly” or “several times a day”. Teens are more likely to log on to Instagram than any other social media site. It is a prevalent part of adolescent life. Yet studies consistently show that the more often teens use Instagram, the worse their overall well-being, self-esteem, life satisfaction, mood and body image.\n\nBut Instagram isn’t problematic simply because it is popular. There are two key features that seem to make it particularly risky. First, it allows users to follow both celebrities and peers, both of whom can present a manipulated, filtered picture of an unrealistic body along with a highly curated impression of a perfect life. Meanwhile, Facebook has been relegated to the uncool soccer moms and grandparents. For teens, this integration of celebrities and retouched versions of real-life peers presents a ripe environment for upward social comparison, or comparing yourself to someone who is “better” in some respect.\n\nInstagram is also risky for teens because its emphasis on pictures of the body leads users to focus on how their bodies look to others. Being an object for others to view doesn’t help the “selfie generation” feel empowered and sure of themselves — it can do exactly the opposite. These are not insignificant health concerns, because body dissatisfaction during the teen years is a powerful and consistent predictor of later eating disorder symptoms.\n\nFacebook has acknowledged internally what researchers have been documenting for years: Instagram can be harmful to teens. The big question will be how Facebook handles these damaging results. History and the courts have been less than forgiving of the head-in-the-sand approach of Big Tobacco.\n\n(Christia Spears Brown. www.theconversation.com, 16.09.2021. Adaptado.)\n\nLeia o texto para responder às questões 23 e 24.\n\nIntroducing social media advertising\n\nWondering which social media platform complements your desired demographic and business Performance Indicators? Here is something about Facebook.\n\n• Active users: 2.6 billion\n• Device: 96% of Facebook users are on mobile\n• Demographic: 65% of users are under the age of 35\n• Time spent on Facebook: 58.5 minutes per day\n\nA social platform for every age — and surprisingly, still being adopted by 18–24-year-olds — Facebook offers a wide-reaching platform for social media ads.\n\nWhen it comes to advertising, Facebook is very switched on. It offers a plethora of options for businesses looking to promote their services. People turn to Facebook for first-hand reviews and recommendations too. This means it’s worth keeping this in mind and ensuring customers only have positive things to say when they visit your profile.\n\n(www.bannerflow. Adaptado.)\n\nO anúncio contradiz informações no quarto parágrafo do texto utilizado para as questões de 16 a 22 ao afirmar que o Facebook",
+    "options": [
+      {
+        "id": "a",
+        "text": "é menos propício à mobilidade social do que o Instagram."
+      },
+      {
+        "id": "b",
+        "text": "é ainda hoje amplamente utilizado por grande parte da população mais jovem."
+      },
+      {
+        "id": "c",
+        "text": "é a mídia social de mais longo alcance em todas as faixas etárias."
+      },
+      {
+        "id": "d",
+        "text": "é acessado por pessoas de qualquer idade em busca de perfis profissionais."
+      },
+      {
+        "id": "e",
+        "text": "tende a focar em fatos positivos verdadeiros mais do que em imagens fabricadas."
+      }
+    ],
+    "correctOptionId": "b",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 7,
+        "url": "/question-media/oficiais/unifesp-2022-v1/p07.webp"
+      },
+      {
+        "page": 8,
+        "url": "/question-media/oficiais/unifesp-2022-v1/p08.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UNIFESP_2022_dia_1_objetiva_V1.pdf",
+      "page": 7,
+      "questionNumber": 23
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2022,
+      "sourceUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2022/Unifesp/FaseUnica_466/prova/prova.pdf",
+      "answerKeyUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2022/Unifesp/FaseUnica_466/gabarito/gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 23
+    },
+    "explanation": "Gabarito oficial: B · UNIFESP 2022 · V1 · questão 23.\n\nConceito e pré-requisitos\nLeitura comparativa; pré-requisito: localizar a afirmação do artigo sobre o público do Facebook.\n\nResolução por etapas\n1. Identificar dados: No quarto parágrafo do artigo: “Facebook has been relegated to the uncool soccer moms and grandparents”, ou seja, ficou para mães e avós, deixou de atrair jovens.\n2. Escolher a estratégia: O anúncio afirma o oposto: “65% of users are under the age of 35” e “still being adopted by 18–24-year-olds”.\n3. Aplicar o conceito: A contradição está no público jovem: o anúncio diz que o Facebook continua amplamente usado por jovens.\n4. Justificar: A, D e E não aparecem em nenhum dos textos; C fala de alcance em todas as idades, ponto que o artigo não contesta.\n5. Conferir: Alternativa B.\n\nPadrão de cobrança e pegadinha\nEscolher C por causa de “A social platform for every age”, quando o artigo não discute alcance, e sim o desinteresse dos jovens.\n\nRevisão ativa — responda sem consultar\n1. Quem, segundo o artigo, ainda usa o Facebook?\n2. Que dados do anúncio contestam isso?\n\nTransferência — Exercício autoral: um artigo diz que o rádio “ficou para motoristas mais velhos”; um anúncio diz que “60% dos ouvintes têm menos de 30 anos”. Formule a contradição em uma frase.\nCritérios de resposta:\n• O artigo associa o rádio a público velho; o anúncio diz que a maioria é jovem.\n• A frase compara o mesmo critério, a faixa etária, nos dois textos."
+  },
+  {
+    "id": "unifesp_2022_v1_q24",
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Digital Technology",
+    "prompt": "Leia o texto para responder às questões 23 e 24.\n\nIntroducing social media advertising\n\nWondering which social media platform complements your desired demographic and business Performance Indicators? Here is something about Facebook.\n\n• Active users: 2.6 billion\n• Device: 96% of Facebook users are on mobile\n• Demographic: 65% of users are under the age of 35\n• Time spent on Facebook: 58.5 minutes per day\n\nA social platform for every age — and surprisingly, still being adopted by 18–24-year-olds — Facebook offers a wide-reaching platform for social media ads.\n\nWhen it comes to advertising, Facebook is very switched on. It offers a plethora of options for businesses looking to promote their services. People turn to Facebook for first-hand reviews and recommendations too. This means it’s worth keeping this in mind and ensuring customers only have positive things to say when they visit your profile.\n\n(www.bannerflow. Adaptado.)\n\nIn the last sentence of the ad, the term “ensuring” means",
+    "options": [
+      {
+        "id": "a",
+        "text": "offering."
+      },
+      {
+        "id": "b",
+        "text": "proposing."
+      },
+      {
+        "id": "c",
+        "text": "hoping."
+      },
+      {
+        "id": "d",
+        "text": "guaranteeing."
+      },
+      {
+        "id": "e",
+        "text": "obliging."
+      }
+    ],
+    "correctOptionId": "d",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 8,
+        "url": "/question-media/oficiais/unifesp-2022-v1/p08.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UNIFESP_2022_dia_1_objetiva_V1.pdf",
+      "page": 8,
+      "questionNumber": 24
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2022,
+      "sourceUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2022/Unifesp/FaseUnica_466/prova/prova.pdf",
+      "answerKeyUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2022/Unifesp/FaseUnica_466/gabarito/gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 24
+    },
+    "explanation": "Gabarito oficial: D · UNIFESP 2022 · V1 · questão 24.\n\nConceito e pré-requisitos\nVocabulário em contexto; pré-requisito: reconhecer o verbo “ensure” como garantir.\n\nResolução por etapas\n1. Identificar dados: “To ensure” significa garantir, assegurar que algo aconteça.\n2. Escolher a estratégia: No anúncio: vale a pena “ensuring customers only have positive things to say”, ou seja, garantir que os clientes só tenham elogios a fazer.\n3. Aplicar o conceito: O sinônimo é “guaranteeing”.\n4. Justificar: Hoping (esperar) é mais fraco; offering e proposing mudam o sentido; obliging (obrigar) sugere coação sobre os clientes, que a frase não diz.\n5. Conferir: Alternativa D.\n\nPadrão de cobrança e pegadinha\nEscolher hoping, que expressa desejo, e não a ação de assegurar o resultado.\n\nRevisão ativa — responda sem consultar\n1. Qual a diferença entre ensure e hope?\n2. Por que obliging distorce o sentido?\n\nTransferência — Exercício autoral: traduza “Please ensure that all doors are locked before leaving” e indique um sinônimo de “ensure”.\nCritérios de resposta:\n• Por favor, certifique-se, ou garanta, de que todas as portas estejam trancadas antes de sair.\n• Sinônimos: make sure, guarantee."
+  },
+  {
+    "id": "unifesp_2022_v1_q25",
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Digital Technology",
+    "prompt": "Leia a tirinha.\n\n[Tirinha em três quadros. 1º quadro: um rato pergunta a um menino: “Did you know Shifty went to a doctor last week for his addiction to social media?”; o menino responde: “It sounds serious! Is he going to be okay?”. 2º quadro: o rato diz: “Debatable... They gave him a prescription and told him to take 2 tablets daily.”; o menino pergunta: “How’s that bad?”. 3º quadro: diante de uma loja de computadores com o cartaz “Tablets on sale!”, um homem corre atrás de outro rato, que foge com dois tablets, gritando: “Hey... come back with those!”.]\n\n(www.reddit.com. Adaptado.)\n\nThe question “How’s that bad?”, in the second panel, refers to Shifty’s",
+    "options": [
+      {
+        "id": "a",
+        "text": "being given a prescription by the doctor."
+      },
+      {
+        "id": "b",
+        "text": "being addicted to social media."
+      },
+      {
+        "id": "c",
+        "text": "visiting the doctor."
+      },
+      {
+        "id": "d",
+        "text": "having a poor health condition."
+      },
+      {
+        "id": "e",
+        "text": "refusing to follow the doctor’s advice."
+      }
+    ],
+    "correctOptionId": "a",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 9,
+        "url": "/question-media/oficiais/unifesp-2022-v1/p09.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UNIFESP_2022_dia_1_objetiva_V1.pdf",
+      "page": 9,
+      "questionNumber": 25
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2022,
+      "sourceUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2022/Unifesp/FaseUnica_466/prova/prova.pdf",
+      "answerKeyUrl": "https://filescol.grupoetapa.com.br/etaparesolve/etaparesolve/etaparesolve/2022/Unifesp/FaseUnica_466/gabarito/gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 25
+    },
+    "explanation": "Gabarito oficial: A · UNIFESP 2022 · V1 · questão 25.\n\nConceito e pré-requisitos\nHumor em tirinha; pré-requisito: entender a ambiguidade de “tablets”.\n\nResolução por etapas\n1. Identificar dados: “How’s that bad?” significa “Por que isso é ruim?”. O “that” retoma a fala imediatamente anterior.\n2. Escolher a estratégia: A fala anterior diz que o médico deu a Shifty uma receita: tomar 2 “tablets” por dia.\n3. Aplicar o conceito: O menino entende tablets como comprimidos e não vê problema numa receita. O terceiro quadro revela o duplo sentido: Shifty leva dois tablets, aparelhos eletrônicos, o que agrava o vício.\n4. Justificar: B, C e D são informações do primeiro quadro, já comentadas; E não aparece na tirinha.\n5. Conferir: Alternativa A.\n\nPadrão de cobrança e pegadinha\nResponder B, o problema de fundo de Shifty, quando o pronome “that” retoma a receita mencionada logo antes.\n\nRevisão ativa — responda sem consultar\n1. O que o pronome “that” retoma?\n2. Quais os dois sentidos de “tablets” na tirinha?\n\nTransferência — Exercício autoral: numa tirinha, alguém diz “The coach told him to hit the books”, e o atleta aparece socando livros. Explique o duplo sentido de “hit the books” que produz o humor.\nCritérios de resposta:\n• Sentido idiomático: estudar com afinco.\n• Sentido literal: bater nos livros, que o personagem executa."
   }
 ]
