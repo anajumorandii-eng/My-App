@@ -212,6 +212,9 @@ export function recolorStrokes(strokes: Stroke[], ids: ReadonlySet<string>, colo
 
 const isStr = (v: unknown): v is string => typeof v === 'string';
 const isNum = (v: unknown): v is number => typeof v === 'number' && Number.isFinite(v);
+/** Limite de uma caixa de texto: imposto no editor, não só na leitura. */
+export const TEXT_LIMIT = 5000;
+
 const PAPER_IDS = new Set(PAPERS.map((p) => p.id));
 const COLOR = /^#[0-9a-f]{3,8}$/i;
 
@@ -228,7 +231,7 @@ export function parseTextBox(raw: unknown): TextBox | null {
   if (!raw || typeof raw !== 'object') return null;
   const r = raw as Record<string, unknown>;
   if (!isStr(r.id) || !isNum(r.x) || !isNum(r.y) || !isStr(r.text) || !isStr(r.color) || !COLOR.test(r.color) || !isNum(r.size)) return null;
-  return { id: r.id, x: r.x, y: r.y, text: r.text.slice(0, 5000), color: r.color, size: Math.max(10, Math.min(48, r.size)) };
+  return { id: r.id, x: r.x, y: r.y, text: r.text.slice(0, TEXT_LIMIT), color: r.color, size: Math.max(10, Math.min(48, r.size)) };
 }
 
 export function parsePage(raw: unknown): NotebookPage | null {

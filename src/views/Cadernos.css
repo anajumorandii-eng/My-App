@@ -95,3 +95,9 @@
   .cadernos-topbar, .cadernos-toolbar, .cadernos-pages, .cadernos-textedit { display: none !important; }
   .cadernos-page { box-shadow: none; width: 100% !important; }
 }
+
+.cadernos-text-count {
+  align-self: flex-end;
+  font-size: 0.75rem;
+  color: var(--text-muted, inherit);
+}

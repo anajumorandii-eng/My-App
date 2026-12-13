@@ -9,6 +9,7 @@ import {
   COVERS, PAGE_HEIGHT, PAGE_WIDTH, PAPERS, createNotebook, createPage, eraseAt, lassoSelect, newId, notebookStats,
   recolorStrokes, simplifyPoints, strokeBounds, strokeOutline, translateStrokes,
   type Notebook, type NotebookPage, type PaperKind, type Stroke, type TextBox,
+  TEXT_LIMIT,
 } from '../lib/notebooks';
 import './Cadernos.css';
 
@@ -510,7 +511,8 @@ function NotebookEditor({ notebook, onSave, onClose }: { notebook: Notebook; onS
       {text && tool === 'text' && (
         <div className="ni-panel cadernos-textedit">
           <label htmlFor="cadernos-text">Texto da caixa</label>
-          <textarea id="cadernos-text" value={text.text} onChange={(e) => setText({ text: e.target.value })} rows={3} autoFocus />
+          <textarea id="cadernos-text" value={text.text} onChange={(e) => setText({ text: e.target.value.slice(0, TEXT_LIMIT) })} maxLength={TEXT_LIMIT} rows={3} autoFocus />
+          <small className="cadernos-text-count">{text.text.length}/{TEXT_LIMIT}</small>
           <div className="cadernos-textedit-row">
             <label>Tamanho
               <select value={text.size} onChange={(e) => setText({ size: Number(e.target.value) })}>

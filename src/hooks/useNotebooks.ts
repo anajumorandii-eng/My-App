@@ -28,8 +28,8 @@ function writeLocal(uid: string | null, notebooks: Notebook[]): boolean {
     localStorage.setItem(localKey(uid), JSON.stringify(notebooks.map((nb) => ({ ...nb, pages: nb.pages.map(encodePage) }))));
     return true;
   } catch {
-    // Cota do navegador cheia: com conta, a nuvem ainda guarda; sem conta,
-    // a tela avisa em vez de fingir que salvou.
+    // Cota do navegador cheia. Avisa mesmo com conta: o envio à nuvem é
+    // adiado e pode não acontecer (offline, app fechado antes do envio).
     return false;
   }
 }
@@ -53,13 +53,15 @@ async function loadRemote(uid: string): Promise<Notebook[]> {
   return out;
 }
 
+type Job = { nb: Notebook; pageIds: Set<string>; removed: Set<string>; metaChanged: boolean };
+
 export function useNotebooks() {
   const { user } = useAuth();
   const uid = user?.uid ?? null;
   const [notebooks, setNotebooks] = useState<Notebook[]>(() => readLocal(uid));
   const [loading, setLoading] = useState(Boolean(uid));
   const [warning, setWarning] = useState<string | null>(null);
-  const pending = useRef(new Map<string, { nb: Notebook; pageIds: Set<string>; removed: Set<string>; metaChanged: boolean }>());
+  const pending = useRef(new Map<string, Job>());
   const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
   const latest = useRef(notebooks);
   latest.current = notebooks;
@@ -73,15 +75,27 @@ export function useNotebooks() {
       if (cancelled) return;
       // Junta por id ficando com a versão mais nova: o que foi escrito
       // offline neste aparelho não é apagado pela cópia antiga da nuvem.
+      // A versão local mais nova volta para a fila de envio: um envio que
+      // falhou na sessão anterior não pode ficar só neste aparelho para sempre.
       const local = readLocal(uid);
       const merged = new Map(remote.map((nb) => [nb.id, nb]));
+      let stale = false;
       for (const nb of local) {
         const other = merged.get(nb.id);
-        if (!other || nb.updatedAt > other.updatedAt) merged.set(nb.id, nb);
+        if (!other || nb.updatedAt > other.updatedAt) {
+          merged.set(nb.id, nb);
+          const ids = new Set(nb.pages.map((p) => p.id));
+          pending.current.set(nb.id, {
+            nb, pageIds: ids, metaChanged: true,
+            removed: new Set((other?.pages ?? []).map((p) => p.id).filter((id) => !ids.has(id))),
+          });
+          stale = true;
+        }
       }
       const list = [...merged.values()].sort((a, b) => b.updatedAt.localeCompare(a.updatedAt));
       setNotebooks(list);
       writeLocal(uid, list);
+      if (stale) scheduleRef.current();
     }).catch(() => {
       if (!cancelled) setWarning('Sem conexão com a nuvem agora: os cadernos ficam salvos neste aparelho.');
     }).finally(() => { if (!cancelled) setLoading(false); });
@@ -93,25 +107,39 @@ export function useNotebooks() {
     if (!uid) { pending.current.clear(); return; }
     const jobs = [...pending.current.values()];
     pending.current.clear();
-    try {
-      for (const job of jobs) {
+    let failed = false;
+    for (const job of jobs) {
+      try {
         const base = doc(db, 'users', uid, 'notebooks', job.nb.id);
         const batch = writeBatch(db);
         if (job.metaChanged) batch.set(base, meta(job.nb));
         for (const page of job.nb.pages) if (job.pageIds.has(page.id)) batch.set(doc(base, 'pages', page.id), encodePage(page));
         for (const id of job.removed) batch.delete(doc(base, 'pages', id));
         await batch.commit();
+      } catch {
+        // Devolve o job à fila, somando ao que chegou depois, para a próxima
+        // gravação reenviar também estas páginas.
+        failed = true;
+        const later = pending.current.get(job.nb.id);
+        if (later) {
+          for (const id of job.pageIds) later.pageIds.add(id);
+          for (const id of job.removed) if (!later.nb.pages.some((p) => p.id === id)) later.removed.add(id);
+          later.metaChanged = later.metaChanged || job.metaChanged;
+        } else {
+          pending.current.set(job.nb.id, job);
+        }
       }
-      setWarning(null);
-    } catch {
-      setWarning('Não consegui enviar a última alteração para a nuvem; ela continua salva neste aparelho.');
     }
+    setWarning(failed ? 'Não consegui enviar a última alteração para a nuvem; ela continua salva neste aparelho e será reenviada.' : null);
   }, [uid]);
 
   const schedule = useCallback(() => {
     if (timer.current) clearTimeout(timer.current);
     timer.current = setTimeout(() => { void flush(); }, 1200);
   }, [flush]);
+
+  const scheduleRef = useRef(schedule);
+  scheduleRef.current = schedule;
 
   useEffect(() => () => { if (timer.current) { clearTimeout(timer.current); void flush(); } }, [flush]);
 
@@ -120,7 +148,9 @@ export function useNotebooks() {
     const prev = latest.current.find((n) => n.id === nb.id);
     const next = [nb, ...latest.current.filter((n) => n.id !== nb.id)];
     setNotebooks(next);
-    if (!writeLocal(uid, next) && !uid) setWarning('O armazenamento deste navegador encheu. Entre na sua conta para guardar os cadernos na nuvem.');
+    if (!writeLocal(uid, next)) setWarning(uid
+      ? 'O armazenamento deste navegador encheu: a última alteração depende do envio à nuvem. Mantenha a conexão até ele terminar.'
+      : 'O armazenamento deste navegador encheu. Entre na sua conta para guardar os cadernos na nuvem.');
     const job = pending.current.get(nb.id) ?? { nb, pageIds: new Set<string>(), removed: new Set<string>(), metaChanged: false };
     job.nb = nb;
     for (const id of changedPages ?? nb.pages.map((p) => p.id)) job.pageIds.add(id);
