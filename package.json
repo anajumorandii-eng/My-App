@@ -21,7 +21,7 @@
     "lint": "node --max-old-space-size=4096 node_modules/typescript/bin/tsc --noEmit",
     "test": "npm run test:node && npm run test:vitest",
     "test:node": "node --import tsx --test server/account/*.test.ts server/admin/*.test.ts server/ai/*.test.ts server/auth/*.test.ts server/content/*.test.ts server/http/*.test.ts server/podcast/*.test.ts server/push/*.test.ts server/literary/*.test.ts src/lib/*.test.ts src/design-system/*.test.ts",
-    "test:vitest": "vitest run serverCalendar.test.ts src/features/availability src/features/daily-plan src/hooks src/components src/views",
+    "test:vitest": "vitest run serverCalendar.test.ts src/lib/auth.native.spec.ts src/features/availability src/features/daily-plan src/hooks src/components src/views",
     "test:e2e:crivo": "playwright test tests/e2e/crivo-phase-a.spec.ts",
     "test:e2e:crivo:update": "playwright test tests/e2e/crivo-phase-a.spec.ts --update-snapshots",
     "prebuild": "node scripts/buildEnemStudyGuidance.mjs",
@@ -29,7 +29,9 @@
     "cap:sync": "npm run build:native && npx cap sync"
   },
   "dependencies": {
+    "@capacitor-firebase/authentication": "^8.7.0",
     "@capacitor/android": "^8.7.1",
+    "@capacitor/browser": "^8.0.5",
     "@capacitor/core": "^8.7.1",
     "@capacitor/ios": "^8.7.1",
     "@capacitor/splash-screen": "^8.0.2",

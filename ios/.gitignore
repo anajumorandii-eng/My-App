@@ -11,3 +11,6 @@ capacitor-cordova-ios-plugins
 # Generated Config files
 App/App/capacitor.config.json
 App/App/config.xml
+
+# Links absolutos para node_modules, recriados por `npx cap sync` em cada máquina
+App/CapApp-SPM/symlinks
