@@ -1,0 +1,86 @@
+{
+  "board": "UNIFESP",
+  "year": 2023,
+  "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+  "version": "V1",
+  "examUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2023/1dia/unifesp2023_1dia_prova.pdf",
+  "answerKeyUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2023/1dia/unifesp2023_1dia_gabarito.pdf",
+  "excludedNumbers": [],
+  "media": [
+    {
+      "page": 3,
+      "url": "/question-media/oficiais/unifesp-2023-v1/p03.webp",
+      "sha256": "76781839891040bbbb983a5ab351f54deb7a6f13d3d512954b0314728fd01a62"
+    },
+    {
+      "page": 4,
+      "url": "/question-media/oficiais/unifesp-2023-v1/p04.webp",
+      "sha256": "4c0dc97888ca399bf45291f3f647343c96bdd539ab9a3db681885f083382d0c6"
+    },
+    {
+      "page": 5,
+      "url": "/question-media/oficiais/unifesp-2023-v1/p05.webp",
+      "sha256": "890439832fd4dcc451a7387b402d6f7697890ca2f201cdae9e6a5c6201afc627"
+    },
+    {
+      "page": 6,
+      "url": "/question-media/oficiais/unifesp-2023-v1/p06.webp",
+      "sha256": "df7d814e20def2cc0d4cc99b9239fe07d60eed1885def959a0935db7711d771c"
+    },
+    {
+      "page": 7,
+      "url": "/question-media/oficiais/unifesp-2023-v1/p07.webp",
+      "sha256": "ec14b6743f7980f0e92944847eaa314bc4e43b996162df7decd9278a27cc91d1"
+    },
+    {
+      "page": 8,
+      "url": "/question-media/oficiais/unifesp-2023-v1/p08.webp",
+      "sha256": "810a35cb82f3be13505692169c0343116b6cd20706bc6044a1a9197f12f07118"
+    },
+    {
+      "page": 9,
+      "url": "/question-media/oficiais/unifesp-2023-v1/p09.webp",
+      "sha256": "40c664e0f4eb343c2aefafe74cd21dad30ba2d9cc8cce15292392ccc7a02d732"
+    }
+  ],
+  "idPrefix": "unifesp_2023_v1",
+  "sourceFile": "UNIFESP_2023_dia_1_objetiva_V1.pdf",
+  "totalQuestions": 25,
+  "firstNumber": 1,
+  "optionIds": "abcde",
+  "selectedNumbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25
+  ],
+  "answerKeyFormat": "vunesp-transcrito",
+  "keyMarker": "UFSP2201",
+  "examSha256": "b82836da4d7576e02ce1f4283e08ce24b2490551c5a3c53e8aa757f64b4cc337",
+  "answerKeySha256": "edcecdb16533949bf696d140481e4e55336c75cb60fc70587c3dd596e31b7ede",
+  "answerKeyTextSha256": "edcecdb16533949bf696d140481e4e55336c75cb60fc70587c3dd596e31b7ede",
+  "answerKeyTextFile": "gabaritos/UNIFESP/unifesp-2023-v1.txt",
+  "itemsFile": "scripts/data/unifesp-2023-v1-expansao.json",
+  "answerKeyNote": "gabarito transcrito de duas fontes independentes que concordam; o PDF oficial da Vunesp não estava acessível"
+}
