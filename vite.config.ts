@@ -14,6 +14,15 @@ export default defineConfig(() => ({
             return;
           }
 
+          // `@capacitor-firebase/authentication` casava com o teste de
+          // firebase+auth abaixo e ia para o chunk firebase-auth, mas importa
+          // `@capacitor/core`, que fica no vendor: o ciclo entre os dois chunks
+          // quebrava a abertura do /visual em produção com "Cannot access ...
+          // before initialization". Todo o Capacitor fica num chunk só.
+          if (id.includes('@capacitor')) {
+            return 'capacitor';
+          }
+
           // Both the `firebase/*` wrapper packages and their `@firebase/*`
           // implementations must land in the same chunk per sub-area, or
           // Rollup produces circular chunk dependencies between them.
