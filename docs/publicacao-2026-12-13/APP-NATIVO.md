@@ -30,10 +30,12 @@ repositório.
 `assets/brand/app-icon-master.png`) com
 `npx capacitor-assets generate --assetPath assets/native --ios --android`.
 
-## Decisões a confirmar antes do primeiro envio
+## Decisões tomadas
 
-- **Identificador `app.crivo.estudos`** (`capacitor.config.ts`). Ele vira
-  permanente na primeira publicação em cada loja.
+- **Identificador `app.crivo.estudos`** (`capacitor.config.ts`), confirmado
+  pela Ana Júlia em 13/12/2026. Vale para iOS (bundle ID) e Android
+  (applicationId) e vira permanente na primeira publicação em cada loja: não
+  trocar.
 
 ## Ainda falta (próximas PRs)
 
