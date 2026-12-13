@@ -64,6 +64,9 @@ describe('provas do banco', () => {
   it('com 4 anos os cortes ficam em 3 e 4, e com menos de 3 anos não há trilha', () => {
     const unesp = boardPriorities(bank, 'UNESP');
     assert.equal(unesp.years.length, 4);
+    // 2019 e 2020 têm só as questões de História religadas da apostila: não são prova inteira.
+    assert.ok(bank.some((q) => q.examSource?.board === 'UNESP' && q.examSource.year === 2019));
+    assert.ok(!unesp.years.includes(2019) && !unesp.years.includes(2020));
     assert.equal(unesp.oneStar, 3);
     assert.equal(unesp.twoStars, 4);
     assert.deepEqual(boardPriorities(bank, 'Unicamp').chapters, []);

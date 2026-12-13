@@ -13,6 +13,13 @@ const batches = [
   ['famerp-2025-v1',80], ['unifesp-2025-v1',25], ['famerp-2026-v1',80], ['enem-2022-d2-cd5',12], ['unesp-2026-v1',89], ['famerp-2024-v1',80], ['unesp-2023-v1',90], ['unesp-2024-v1',90], ['famerp-2023-v1',80], ['famerp-2022-v1',80],
 ] as const;
 const hash = (bytes: Uint8Array | string) => createHash('sha256').update(bytes).digest('hex');
+
+/** Páginas da apostila que cada questão religada à prova oficial usava antes. */
+const UNESP_RELINKED: Record<string, number[]> = {
+  ap_hisbra_unesp_032: [24, 25], ap_hisbra_unesp_044: [], ap_hisbra_unesp_075: [53, 54, 55],
+  ap_hisbra_unesp_090: [63, 64], ap_hisger_unesp_001: [4, 5], ap_hisger_unesp_002: [6],
+  ap_hisger_unesp_004: [6, 7], ap_hisger_unesp_050: [], ap_hisger_unesp_051: [40],
+};
 // `figures` é gravado depois, por scripts/extrair-figuras.py, a partir da
 // página; não faz parte do que a revisão das provas gera nem do hash histórico.
 const bank: Question[] = (JSON.parse(readFileSync('public/questions.json','utf8')) as Question[])
@@ -58,7 +65,20 @@ test('preserva os registros anteriores fora da correção conferida de G6PD, sem
   assert.equal(bank.filter(q => q.id === 'q_real_fuvest_2022_bio').length, 1);
   // A diagramação do poema mudou apenas espaços para quebras de verso.
   // Normalizar só esse enunciado mantém o hash histórico protegendo o conteúdo.
-  assert.equal(hash(JSON.stringify(preserved.map(({ statementComplete: _complete, ...q }) =>
+  // Nove questões da apostila foram ligadas à prova oficial da Unesp: só a
+  // fonte e as páginas trocaram (de recorte da apostila para página do
+  // caderno oficial). Voltar esses dois campos ao que eram antes prova que o
+  // enunciado, as alternativas e o gabarito ficaram intactos.
+  const relinked = preserved.filter(q => q.id in UNESP_RELINKED);
+  assert.equal(relinked.length, 9);
+  for (const q of relinked) assert.match(q.originalPages?.[0]?.url ?? '', /^\/question-media\/oficiais\/unesp-20(19|20)-v1\//);
+  const beforeRelink = (q: Question): Question => {
+    if (!(q.id in UNESP_RELINKED)) return q;
+    const { originalPages: _pages, ...rest } = q;
+    const pages = UNESP_RELINKED[q.id];
+    return { ...rest, examSource: { board: 'UNESP' }, ...(pages.length ? { originalPages: pages.map(page => ({ url: `/question-media/apostilas/${q.id.replace(/_\d+$/, '')}/${q.id}-p${page}.webp`, page })) } : {}) } as Question;
+  };
+  assert.equal(hash(JSON.stringify(preserved.map(beforeRelink).map(({ statementComplete: _complete, ...q }) =>
     q.id === 'ap_hisbra_unesp_003' ? { ...q, prompt: q.prompt.replace(/\s+/g, ' ') } : q))), '7dca5c26bac9342c1b33fb72ad47c375d67ad813e96ebb84cb457e010fc75d1e');
   // Questões autorais (crivo_*) têm teste próprio; aqui só conta o que veio de prova.
   assert.equal(bank.filter(q=>!q.id.startsWith('crivo_')).length,5753);
