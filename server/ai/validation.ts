@@ -10,6 +10,17 @@ type Payload = Record<string, unknown>;
 const MAX_SHORT_TEXT = 300;
 const MAX_LONG_TEXT = 12_000;
 const MAX_ARRAY_ITEMS = 50;
+/** Página do caderno em JPEG: ~250 mil caracteres em 820×1160; o teto dá folga. */
+const MAX_NOTEBOOK_IMAGE = 1_500_000;
+const NOTEBOOK_IMAGE = /^data:image\/(jpeg|png);base64,[A-Za-z0-9+/]+={0,2}$/;
+const NOTEBOOK_MODES = new Set(['flashcards', 'quiz', 'notes', 'capture']);
+
+/** Converte a página validada no formato de imagem que os provedores recebem. */
+export function notebookImage(dataUrl: string): { mimeType: string; data: string } {
+  const match = NOTEBOOK_IMAGE.exec(dataUrl);
+  if (!match) throw new AiValidationError('Imagem da página inválida.');
+  return { mimeType: `image/${match[1]}`, data: dataUrl.slice(dataUrl.indexOf(',') + 1) };
+}
 
 function asObject(value: unknown): Payload {
   if (!value || typeof value !== 'object' || Array.isArray(value)) {
@@ -293,6 +304,21 @@ function validateTaskPayload(task: AiTask, body: unknown): Payload {
         level: requiredNumber(payload, 'level', 0, 100),
         daysSinceReview: requiredNumber(payload, 'daysSinceReview', 0, 36_500),
       };
+    case 'notebook-assist': {
+      const mode = payload.mode;
+      if (typeof mode !== 'string' || !NOTEBOOK_MODES.has(mode)) throw new AiValidationError('Modo do caderno inválido.');
+      const pageImage = payload.pageImage;
+      if (typeof pageImage !== 'string' || pageImage.length > MAX_NOTEBOOK_IMAGE || !NOTEBOOK_IMAGE.test(pageImage)) {
+        throw new AiValidationError('Imagem da página inválida ou grande demais.');
+      }
+      return {
+        mode,
+        pageImage,
+        title: optionalString(payload, 'title', MAX_SHORT_TEXT),
+        subject: optionalString(payload, 'subject', MAX_SHORT_TEXT),
+        typedText: optionalString(payload, 'typedText', 6000),
+      };
+    }
     case 'method-example':
       return {
         methodName: requiredString(payload, 'methodName'),

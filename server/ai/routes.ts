@@ -17,6 +17,7 @@ import { estimateAiCostUsd } from './cost';
 import { AiMetricsRecorder } from './metrics';
 import { ApostilaReferenceStore } from './apostilaReferenceStore';
 import { groundQuestion } from './questionGrounding';
+import { notebookImage } from './validation';
 
 // Prompt já é grande o bastante sem precisar de um trecho de apostila
 // inteiro — isso aqui é só grounding factual/terminológico, não a fonte
@@ -50,6 +51,7 @@ const ROUTES: Array<{ path: string; task: AiTask }> = [
   { path: '/progress-insight', task: 'progress-insight' },
   { path: '/review-tip', task: 'review-tip' },
   { path: '/method-example', task: 'method-example' },
+  { path: '/notebook-assist', task: 'notebook-assist' },
 ];
 
 export function createAiRouter(service: AiService, metrics?: AiMetricsRecorder, apostilaReferences?: ApostilaReferenceStore, evaluation?: EvaluationService): Router {
@@ -74,7 +76,11 @@ export function createAiRouter(service: AiService, metrics?: AiMetricsRecorder, 
       };
       try {
         const payload = validateAiPayload(task, req.body);
-        const images = ['question-explanation','error-diagnosis'].includes(task) ? await groundQuestion(payload) : undefined;
+        const images = ['question-explanation','error-diagnosis'].includes(task)
+          ? await groundQuestion(payload)
+          // A página do caderno é a única imagem que vem do cliente: é a letra
+          // da própria estudante, e a validação já conferiu formato e tamanho.
+          : task === 'notebook-assist' ? [notebookImage(String(payload.pageImage))] : undefined;
         const serverSources: import('../../src/lib/studySources').StudySource[] = [];
 
         if (task === 'review-tip' && payload.guideMode === 'review-summary') {

@@ -99,3 +99,12 @@ test('a ilustração da capa é guardada como asset e sobrevive à leitura', () 
   // Valor que não é id de asset não pode virar caminho de leitura.
   assert.equal(parseNotebook({ ...nb, coverArt: '../x' })?.coverArt, undefined);
 });
+
+test('cartões do caderno sobrevivem à leitura; id fora do padrão e verso vazio caem', () => {
+  const nb = parseNotebook({ id: 'nb_1', title: 'T', cards: [
+    { id: 'nbc_a1', front: 'F', back: 'V', pageId: 'pg_1', createdAt: '2026-12-14T00:00:00Z' },
+    { id: 'x', front: 'F', back: 'V' },
+    { id: 'nbc_b2', front: 'F', back: '  ' },
+  ] });
+  assert.deepEqual(nb?.cards?.map((c) => c.id), ['nbc_a1']);
+});

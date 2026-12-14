@@ -6,6 +6,7 @@
 // não acompanha o tema, não deixa apagar um traço só nem mover a seleção do
 // laço, e cresceria a cada página. É a mesma razão pela qual as pranchas do
 // Visual são SVG desenhado, e não .webp.
+import { isPenStyle, strokeReach, styleFits, type PenStyle } from './notebookPens';
 
 export const PAGE_WIDTH = 820;
 export const PAGE_HEIGHT = 1160;
@@ -47,6 +48,8 @@ export interface Stroke {
   tool: InkTool;
   color: string;
   width: number;
+  /** Ponta usada (tinteiro, lápis, tracejada…). Ausente nos traços antigos. */
+  style?: PenStyle;
   /** Triplas x, y, pressão (0–1), achatadas. */
   points: number[];
 }
@@ -96,11 +99,37 @@ export interface Notebook {
   hasCover: boolean;
   /** Ilustração da capa, gerada pelo mesmo serviço das capas de PDF. */
   coverArt?: string;
+  /** Flashcards gerados das páginas pelo CRIVO e guardados pela estudante. */
+  cards?: NotebookCard[];
   paper: PaperKind;
   tone: PaperTone;
   createdAt: string;
   updatedAt: string;
   pages: NotebookPage[];
+}
+
+export interface NotebookCard {
+  id: string;
+  front: string;
+  back: string;
+  /** Página de onde o cartão saiu, para voltar a ela. */
+  pageId?: string;
+  createdAt: string;
+}
+
+/** Teto de cartões por caderno: o documento de metadados não pode crescer sem fim. */
+export const NOTEBOOK_CARD_LIMIT = 300;
+const CARD_ID = /^nbc_[0-9a-z]+$/;
+
+export function parseNotebookCard(raw: unknown): NotebookCard | null {
+  if (!raw || typeof raw !== 'object') return null;
+  const r = raw as Record<string, unknown>;
+  if (!isStr(r.id) || !CARD_ID.test(r.id) || !isStr(r.front) || !isStr(r.back) || !r.front.trim() || !r.back.trim()) return null;
+  return {
+    id: r.id, front: r.front.slice(0, 600), back: r.back.slice(0, 600),
+    ...(isStr(r.pageId) ? { pageId: r.pageId } : {}),
+    createdAt: isStr(r.createdAt) ? r.createdAt : new Date(0).toISOString(),
+  };
 }
 
 export function newId(prefix: string, random: () => number = Math.random): string {
@@ -191,13 +220,13 @@ export function strokeOutline(stroke: Pick<Stroke, 'points' | 'width' | 'tool'>)
 const f = (v: number) => (Math.round(v * 10) / 10).toString();
 const clamp01 = (v: number) => (Number.isFinite(v) ? Math.max(0, Math.min(1, v)) : 0.5);
 
-export function strokeBounds(stroke: Pick<Stroke, 'points' | 'width'>) {
+export function strokeBounds(stroke: Pick<Stroke, 'points' | 'width' | 'tool' | 'style'>) {
   let minX = Infinity, minY = Infinity, maxX = -Infinity, maxY = -Infinity;
   for (let i = 0; i < stroke.points.length; i += 3) {
     minX = Math.min(minX, stroke.points[i]); maxX = Math.max(maxX, stroke.points[i]);
     minY = Math.min(minY, stroke.points[i + 1]); maxY = Math.max(maxY, stroke.points[i + 1]);
   }
-  const pad = stroke.width;
+  const pad = strokeReach(stroke);
   return { minX: minX - pad, minY: minY - pad, maxX: maxX + pad, maxY: maxY + pad };
 }
 
@@ -205,7 +234,7 @@ export function strokeBounds(stroke: Pick<Stroke, 'points' | 'width'>) {
 export function strokeHit(stroke: Stroke, x: number, y: number, radius: number): boolean {
   const b = strokeBounds(stroke);
   if (x < b.minX - radius || x > b.maxX + radius || y < b.minY - radius || y > b.maxY + radius) return false;
-  const p = stroke.points, reach = radius + stroke.width / 2;
+  const p = stroke.points, reach = radius + strokeReach(stroke) - stroke.width / 2;
   if (p.length === 3) return Math.hypot(p[0] - x, p[1] - y) <= reach;
   for (let i = 0; i + 5 < p.length; i += 3) {
     if (segmentDistance(x, y, p[i], p[i + 1], p[i + 3], p[i + 4]) <= reach) return true;
@@ -271,7 +300,11 @@ export function parseStroke(raw: unknown): Stroke | null {
   const points = isStr(r.points) ? decodePoints(r.points) : Array.isArray(r.points) ? r.points : null;
   if (!isStr(r.id) || (r.tool !== 'pen' && r.tool !== 'highlighter') || !isStr(r.color) || !COLOR.test(r.color) || !isNum(r.width)
     || !points || points.length < 3 || points.length % 3 !== 0 || !points.every(isNum)) return null;
-  return { id: r.id, tool: r.tool, color: r.color, width: Math.max(0.5, Math.min(60, r.width)), points: points as number[] };
+  const stroke: Stroke = { id: r.id, tool: r.tool, color: r.color, width: Math.max(0.5, Math.min(60, r.width)), points: points as number[] };
+  // Estilo desconhecido (de versão futura) ou de outra ferramenta cai no
+  // padrão da ferramenta, em vez de descartar o traço inteiro.
+  if (isPenStyle(r.style) && styleFits(r.tool, r.style)) stroke.style = r.style;
+  return stroke;
 }
 
 export function parseTextBox(raw: unknown): TextBox | null {
@@ -342,6 +375,7 @@ export function parseNotebook(raw: unknown): Notebook | null {
     id: r.id, title: r.title, subject: isStr(r.subject) ? r.subject : '',
     cover: isStr(r.cover) && COLOR.test(r.cover) ? r.cover : COVERS[0], hasCover: r.hasCover !== false, paper, tone,
     ...(isStr(r.coverArt) && ASSET_ID.test(r.coverArt) ? { coverArt: r.coverArt } : {}),
+    ...(Array.isArray(r.cards) ? { cards: r.cards.map(parseNotebookCard).filter((c): c is NotebookCard => c !== null).slice(0, NOTEBOOK_CARD_LIMIT) } : {}),
     createdAt: isStr(r.createdAt) ? r.createdAt : new Date(0).toISOString(),
     updatedAt: isStr(r.updatedAt) ? r.updatedAt : new Date(0).toISOString(),
     // Caderno sem página não abre no editor; recebe uma em branco.

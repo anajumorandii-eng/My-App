@@ -39,6 +39,7 @@ const meta = (nb: Notebook) => ({
   id: nb.id, title: nb.title, subject: nb.subject, cover: nb.cover, hasCover: nb.hasCover, paper: nb.paper, tone: nb.tone,
   // Firestore recusa campo undefined; sem ilustração o campo some.
   ...(nb.coverArt ? { coverArt: nb.coverArt } : {}),
+  ...(nb.cards?.length ? { cards: nb.cards } : {}),
   createdAt: nb.createdAt, updatedAt: nb.updatedAt, pageIds: nb.pages.map((p) => p.id),
 });
 
