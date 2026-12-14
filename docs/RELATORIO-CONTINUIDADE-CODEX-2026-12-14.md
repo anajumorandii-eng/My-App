@@ -69,11 +69,11 @@ O Direito à Literatura (`source: 'crivo_autoral'`, ids `crivo_<sigla>_NN`). A
 tela já filtra pelo ano do Perfil: o ciclo de cada baralho fica em
 `src/lib/obraFlashcardCycles.ts`, e o teste confere esse mapa contra as
 exigências do seed. **Toda obra nova com cartões precisa entrar nesse mapa**,
-senão ela aparece só em "Obras fora da lista deste ano". Faltam: Conselhos à
-minha filha, João Miguel, Nós matamos o cão tinhoso!, Quarenta dias, Broquéis,
-Lésbia, Chá do príncipe e as Unicamp que seguem (Canções escolhidas, Funerais
-da Mamãe Grande, Prosas seguidas de odes mínimas, Gonzaga de Sá, No seu
-pescoço). Confira cada fato na obra: não escreva cartão de obra que não leu.
+senão ela aparece só em "Obras fora da lista deste ano". O segundo lote
+acrescentou Os Funerais da Mamãe Grande, No Seu Pescoço, Broquéis e Nós Matamos
+o Cão Tinhoso! (20 cada). Faltam: Conselhos à minha filha, João Miguel, Quarenta
+dias, Lésbia, Chá do príncipe, Canções escolhidas, Prosas seguidas de odes
+mínimas e Gonzaga de Sá. Confira cada fato na obra: não escreva cartão de obra que não leu.
 
 - **Onde estão:** os flashcards de obras vêm de `public/flashcards/obras.json`
   (`loadObraFlashcards`, em `src/lib/flashcardContent.ts`). Formato de cada
