@@ -153,3 +153,38 @@ it('o que se escreve enquanto a imagem é preparada não se perde na inserção'
   await waitFor(() => expect(stored()[0].pages[0].images).toHaveLength(1));
   expect(stored()[0].pages[0].strokes).toHaveLength(1);
 });
+
+it('depois da caneta, o dedo deixa de riscar sem precisar ligar "Só caneta"', () => {
+  render(<Cadernos />);
+  openNew();
+  fireEvent.click(screen.getByRole('button', { name: 'Criar e abrir' }));
+  const page = screen.getByRole('img', { name: /Página 1/ });
+  draw(page, [[100, 100], [200, 200]], 'touch');
+  expect(screen.getByRole('img', { name: /1 traços/ })).toBeTruthy();
+  draw(page, [[100, 300], [200, 400]], 'pen');
+  draw(page, [[300, 300], [400, 400]], 'touch');
+  expect(screen.getByRole('img', { name: /2 traços/ })).toBeTruthy();
+});
+
+it('a ponta escolhida na caixa de canetas fica gravada no traço', () => {
+  render(<Cadernos />);
+  openNew();
+  fireEvent.click(screen.getByRole('button', { name: 'Criar e abrir' }));
+  fireEvent.click(screen.getByRole('button', { name: 'Caixa de canetas' }));
+  fireEvent.click(screen.getByRole('button', { name: 'Usar Linha dupla' }));
+  draw(screen.getByRole('img', { name: /Página 1/ }), [[100, 100], [200, 200]]);
+  expect(stored()[0].pages[0].strokes[0].style).toBe('double');
+});
+
+it('com a caixa de canetas aberta, Ctrl+Z não mexe na página por trás', () => {
+  render(<Cadernos />);
+  openNew();
+  fireEvent.click(screen.getByRole('button', { name: 'Criar e abrir' }));
+  draw(screen.getByRole('img', { name: /Página 1/ }), [[100, 100], [200, 200]]);
+  fireEvent.click(screen.getByRole('button', { name: 'Caixa de canetas' }));
+  expect(screen.getByRole('dialog', { name: 'Caixa de canetas' }).contains(document.activeElement)).toBe(true);
+  fireEvent.keyDown(window, { key: 'z', ctrlKey: true });
+  expect(stored()[0].pages[0].strokes).toHaveLength(1);
+  fireEvent.keyDown(screen.getByRole('dialog'), { key: 'Escape' });
+  expect(screen.queryByRole('dialog')).toBeNull();
+});

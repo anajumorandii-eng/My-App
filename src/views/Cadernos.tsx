@@ -574,6 +574,7 @@ function NotebookEditor({ notebook, onSave, onClose, addAsset, loadAsset }: {
     try { return parseKit(JSON.parse(localStorage.getItem(KIT_KEY) ?? 'null')); } catch { return [...DEFAULT_KIT_IDS]; }
   });
   const [kitOpen, setKitOpen] = useState(false);
+  const kitOpener = useRef<HTMLButtonElement>(null);
   const [zoom, setZoom] = useState(1);
   const [penOnly, setPenOnly] = useState(false);
   // Rejeição da palma automática: a primeira vez que a caneta encosta, o dedo
@@ -637,6 +638,9 @@ function NotebookEditor({ notebook, onSave, onClose, addAsset, loadAsset }: {
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       if ((e.target as HTMLElement)?.closest?.('input, textarea, select')) return;
+      // Com a caixa de canetas aberta, o teclado é dela: Delete e Ctrl+Z
+      // apagavam a seleção da página por trás do diálogo.
+      if (kitOpen) return;
       if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'z') { e.preventDefault(); restore(e.shiftKey ? 'redo' : 'undo'); }
       if ((e.key === 'Delete' || e.key === 'Backspace') && pickedImage) {
         e.preventDefault(); removePicked(); return;
@@ -1002,7 +1006,7 @@ function NotebookEditor({ notebook, onSave, onClose, addAsset, loadAsset }: {
               </button>
             );
           })}
-          <button type="button" className="cadernos-tool" onClick={() => setKitOpen(true)} title="Caixa de canetas" aria-label="Caixa de canetas">
+          <button ref={kitOpener} type="button" className="cadernos-tool" onClick={() => setKitOpen(true)} title="Caixa de canetas" aria-label="Caixa de canetas">
             <Settings2 size={18} aria-hidden="true" /><span>Canetas</span>
           </button>
           {toolButton('eraser', 'Borracha', Eraser)}
@@ -1072,11 +1076,21 @@ function NotebookEditor({ notebook, onSave, onClose, addAsset, loadAsset }: {
 
       {kitOpen && (
         <div className="cadernos-backdrop" role="presentation" onClick={(e) => { if (e.target === e.currentTarget) setKitOpen(false); }}>
-          <section className="cadernos-dialog ni-panel" role="dialog" aria-modal="true" aria-labelledby="cadernos-kit-title">
+          <section className="cadernos-dialog ni-panel" role="dialog" aria-modal="true" aria-labelledby="cadernos-kit-title"
+            ref={(el) => { if (el && !el.contains(document.activeElement)) el.querySelector<HTMLElement>('button')?.focus(); }}
+            onKeyDown={(e) => {
+              if (e.key === 'Escape') { e.stopPropagation(); setKitOpen(false); kitOpener.current?.focus(); return; }
+              if (e.key !== 'Tab') return;
+              // Foco preso no diálogo: o Tab não passeia pela barra por trás.
+              const items = [...e.currentTarget.querySelectorAll<HTMLElement>('button, input')];
+              const first = items[0], last = items[items.length - 1];
+              if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+              else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+            }}>
             <div className="cadernos-dialog-bar">
               <span />
               <h2 id="cadernos-kit-title">Caixa de canetas</h2>
-              <button type="button" className="cadernos-ghost" onClick={() => setKitOpen(false)} aria-label="Fechar"><Check size={18} aria-hidden="true" /></button>
+              <button type="button" className="cadernos-ghost" onClick={() => { setKitOpen(false); kitOpener.current?.focus(); }} aria-label="Fechar"><Check size={18} aria-hidden="true" /></button>
             </div>
             <div className="cadernos-kit">
               <p className="cadernos-note">Marque as pontas que ficam na barra. Tocar no desenho já escolhe a ponta.</p>
