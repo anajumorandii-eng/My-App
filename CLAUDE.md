@@ -540,7 +540,10 @@ módulo puro em `node:test`.
 
 Com um cronograma importado, `/revisoes` abre pelo dia dele (`StudyPlanToday`):
 fase, blocos com horário e o botão que abre a atividade dentro da central,
-provas e prazos. Sem cronograma, segue o roteiro genérico de antes. Os dois
+provas e prazos. Sem cronograma, o dia vem da semana recorrente da Agenda
+(`routineStudyPlan`, em `src/features/availability/routineDay.ts`), com o
+roteiro genérico logo abaixo. A rotina tem um editor só, o da Agenda: não crie
+outro. Os dois
 não aparecem juntos: o roteiro monta blocos de 5 a 15 minutos e discordaria
 dos blocos de 2h do cronograma.
 
