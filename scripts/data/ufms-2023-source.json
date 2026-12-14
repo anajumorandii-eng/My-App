@@ -1,0 +1,186 @@
+{
+ "board": "UFMS",
+ "year": 2023,
+ "phase": "Prova única · objetivas",
+ "version": "Inglês",
+ "examUrl": "https://ingresso.ufms.br/files/2022/12/PSV-UFMS-2023.pdf",
+ "answerKeyUrl": "https://ingresso.ufms.br/files/2023/01/edital_prograd_2023_13_consolidado-1.pdf",
+ "excludedNumbers": [
+  13,
+  40,
+  57,
+  59
+ ],
+ "idPrefix": "ufms_2023",
+ "sourceFile": "UFMS_2023_caderno_presencial.pdf",
+ "totalQuestions": 60,
+ "firstNumber": 1,
+ "optionIds": "abcde",
+ "selectedNumbers": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  39,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56,
+  58,
+  60
+ ],
+ "answerKeyFormat": "ufms",
+ "keyMarker": "EDITAL Nº 13/2023",
+ "examSha256": "6e76da5889cb26b000000b9d75b3e6a2cff5eb2b6f4cb1756de58ea539da840b",
+ "answerKeySha256": "eea31d36009d1da6cfd5312f4859076e446aa3c7f0a890e740719613130cdb49",
+ "answerKeyTextSha256": "fe4c23391cc99ab8ff9c947330d1bf7f51be9d2d2f18dc43ec2ff9c47ee384aa",
+ "answerKeyTextFile": "gabaritos/UFMS/UFMS-2023_gabarito_definitivo_presencial.txt",
+ "itemsFile": "scripts/data/ufms-2023-expansao.json",
+ "notes": "Caderno presencial do PSV-UFMS 2023 e gabarito definitivo (Edital 13/2023, Anexo Único). A 38 (aquecimento da piscina) também fica fora, embora não anulada: com os dados impressos a variação é de 0,0075 °C (7,5 °C ignorando a eficiência), e a chave marca 27 °C; nenhuma leitura dos dados chega a ela, e não se inventa resolução. Questões anuladas ficam fora; as 01 a 05 de Espanhol também, porque o currículo do app não tem Espanhol.",
+ "media": [
+  {
+   "page": 3,
+   "url": "/question-media/oficiais/ufms-2023/p03.webp",
+   "sha256": "972a7dd33561a3476c7e82531a294a4a1980f4196a5ece2c8cc1bf0659334263"
+  },
+  {
+   "page": 4,
+   "url": "/question-media/oficiais/ufms-2023/p04.webp",
+   "sha256": "6dabe179f08ce4026b537434dfdd7cafa553c77f65c7202ec8203676c06229da"
+  },
+  {
+   "page": 5,
+   "url": "/question-media/oficiais/ufms-2023/p05.webp",
+   "sha256": "ec3aae4a63edfbb771def30a16e4f0efe3d21e71a02a0b35db7119b45a723dbc"
+  },
+  {
+   "page": 6,
+   "url": "/question-media/oficiais/ufms-2023/p06.webp",
+   "sha256": "4fb06f8807bdb63f662771209fa0f890766163ba771ea4142e0ceaf18fe98def"
+  },
+  {
+   "page": 7,
+   "url": "/question-media/oficiais/ufms-2023/p07.webp",
+   "sha256": "ca51eaf019c1ecd294b0031ae179e0c8acd94ae46e2035937da3680e6b3852fe"
+  },
+  {
+   "page": 8,
+   "url": "/question-media/oficiais/ufms-2023/p08.webp",
+   "sha256": "cec47ca167bd3161abfc35d9537a9d29adfc932990c2e0b9f27107f4399ef935"
+  },
+  {
+   "page": 9,
+   "url": "/question-media/oficiais/ufms-2023/p09.webp",
+   "sha256": "5297dd1db1035f5a2d75ce5ff3f13b742c78d1e1ff54a5d86dd0a07d85434843"
+  },
+  {
+   "page": 10,
+   "url": "/question-media/oficiais/ufms-2023/p10.webp",
+   "sha256": "5bbc292847579c68bd0828c03b6956f02c1278d455121e85a44faf7801c54659"
+  },
+  {
+   "page": 11,
+   "url": "/question-media/oficiais/ufms-2023/p11.webp",
+   "sha256": "0500ea62497e789ad645202cad0db07bfcba1c9787d7576821d9d00c6e4b508e"
+  },
+  {
+   "page": 12,
+   "url": "/question-media/oficiais/ufms-2023/p12.webp",
+   "sha256": "7d0f30b3609f24982fb00cb5e19c8b129579ef292d9a5bdf4cdc3ad23bbb5149"
+  },
+  {
+   "page": 13,
+   "url": "/question-media/oficiais/ufms-2023/p13.webp",
+   "sha256": "c8a005cc95330737a20e5c50853045f2c6162dbef63b5dd6207eb05f51c5c9ae"
+  },
+  {
+   "page": 14,
+   "url": "/question-media/oficiais/ufms-2023/p14.webp",
+   "sha256": "98f8c04577e441fa3321475c2caaabdf3d4ae81bc2847b5c51d04c71dbd29c5d"
+  },
+  {
+   "page": 15,
+   "url": "/question-media/oficiais/ufms-2023/p15.webp",
+   "sha256": "67cea369fbc4fa8a5a71eb57b47d5373218a9815cb18b3e4c0b1bcf70a5d53e7"
+  },
+  {
+   "page": 16,
+   "url": "/question-media/oficiais/ufms-2023/p16.webp",
+   "sha256": "1145daa4b94ba9745422dac8ea5f45eb92eeaa159d169e120adf55e338d7ada6"
+  },
+  {
+   "page": 17,
+   "url": "/question-media/oficiais/ufms-2023/p17.webp",
+   "sha256": "11cc2854b2d93d02fbfabea13b60c50c0aa890bb521c96282e37b6528dc0977d"
+  },
+  {
+   "page": 18,
+   "url": "/question-media/oficiais/ufms-2023/p18.webp",
+   "sha256": "a219f2b2026523d3e07fc100164fb54e1ecce45dd071d7eb520b75de8ae2a2b8"
+  },
+  {
+   "page": 19,
+   "url": "/question-media/oficiais/ufms-2023/p19.webp",
+   "sha256": "a4337a47dfd057e3d00a5ce53c6e531f9a31b57fca3a573ed6eeef2c7848dfd3"
+  },
+  {
+   "page": 20,
+   "url": "/question-media/oficiais/ufms-2023/p20.webp",
+   "sha256": "b85e80defbc46c67cc759b021d985ae0fdd121d41232566a7099234e0cdb9d87"
+  },
+  {
+   "page": 21,
+   "url": "/question-media/oficiais/ufms-2023/p21.webp",
+   "sha256": "2d4fc7eb15b495ae29ae761bebd1cc95a64eeb131237cafdabee73b692f9c41a"
+  },
+  {
+   "page": 22,
+   "url": "/question-media/oficiais/ufms-2023/p22.webp",
+   "sha256": "bb842d5cc49b2a147c9c984804bb1ef703baf2477f05e0b962dba5241f085891"
+  }
+ ]
+}

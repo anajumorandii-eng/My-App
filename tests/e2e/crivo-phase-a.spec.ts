@@ -114,6 +114,41 @@ for (const theme of ['light', 'dark']) {
   });
 }
 
+test('Visual theme keeps the anatomy scene and its controls together on mobile', async ({ page }) => {
+  test.setTimeout(120_000);
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.emulateMedia({ colorScheme: 'light', reducedMotion: 'reduce' });
+  await page.addInitScript(() => localStorage.setItem('crivo_theme', 'light'));
+  await page.goto('/visual?summary=summary-biologia-fisiologia-da-respiracao', { waitUntil: 'domcontentloaded' });
+  const scene = page.getByRole('region', { name: /Cena imersiva.*Respiração/ });
+  const theme = scene.getByRole('button', { name: /Ver em (noite|caderno)/ });
+  const gradient = scene.getByRole('button', { name: /Gradiente/ });
+  await expect(theme).toBeInViewport({ ratio: 1 });
+  await expect(gradient).toBeInViewport({ ratio: 1 });
+  const scroll = await page.evaluate(() => window.scrollY);
+  await gradient.press('Enter');
+  const oxygen = scene.getByRole('slider', { name: /PO₂ do alvéolo/ });
+  await expect(oxygen).toBeInViewport({ ratio: 1 });
+  await oxygen.press('End');
+  await theme.press('Enter');
+  await expect(scene).toHaveAttribute('data-tema', 'noite');
+  await expect(scene).toHaveCSS('background-color', 'rgb(17, 30, 45)');
+  await expect(scene.locator('.cr-scene-controls')).toHaveCSS('background-image', /^linear-gradient/);
+  await expect(gradient).toHaveAttribute('aria-current', 'step');
+  await expect(oxygen).toHaveValue('105');
+  await oxygen.press('Home');
+  await expect(oxygen).toHaveValue('40');
+  expect(await page.evaluate(() => window.scrollY)).toBe(scroll);
+  await expect(scene.getByRole('img', { name: /Alvéolo e capilar/ })).toBeInViewport();
+
+  await page.goto('/visual?summary=summary-biologia-coracao-e-vasos-sanguineos', { waitUntil: 'domcontentloaded' });
+  const heart = page.getByRole('region', { name: /Cena imersiva.*coração/i });
+  const heartTheme = heart.getByRole('button', { name: 'Ver em noite' });
+  await expect(heartTheme).toBeInViewport({ ratio: 1 });
+  await heartTheme.click();
+  await expect(heart).toHaveCSS('background-color', 'rgb(38, 23, 30)');
+});
+
 test('"Discordo" is immediately accessible without opening the explanation panel', async ({ page }) => {
   await page.goto('/', { waitUntil: 'domcontentloaded' });
   const stage = page.getByTestId('today-decision-stage');

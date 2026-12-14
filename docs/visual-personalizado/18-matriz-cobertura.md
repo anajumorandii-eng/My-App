@@ -14,9 +14,9 @@ outro assunto. O detalhe capítulo a capítulo está em
 
 | Representação | Capítulos | Parcela |
 | --- | ---: | ---: |
-| Experimento exato | 8 | 1,3% |
+| Experimento exato | 7 | 1,1% |
 | Prancha autoral | 43 | 6,8% |
-| Instrumento | 375 | 59,1% |
+| Instrumento | 376 | 59,3% |
 | Cena validada | 187 | 29,5% |
 | Lacuna honesta | 21 | 3,3% |
 | **Total** | **634** | |
@@ -31,7 +31,7 @@ outro assunto. O detalhe capítulo a capítulo está em
 | Geografia | 63 | 1 | 0 | 4 | 58 | 0 |
 | História | 49 | 0 | 1 | 3 | 45 | 0 |
 | Língua Inglesa | 17 | 0 | 0 | 17 | 0 | 0 |
-| Redação | 58 | 1 | 0 | 57 | 0 | 0 |
+| Redação | 58 | 0 | 0 | 58 | 0 | 0 |
 | Gramática | 26 | 1 | 0 | 25 | 0 | 0 |
 | Literatura | 37 | 1 | 0 | 36 | 0 | 0 |
 | Entendimento de Texto | 12 | 0 | 0 | 12 | 0 | 0 |

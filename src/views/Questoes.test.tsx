@@ -1,5 +1,5 @@
 import { Link, MemoryRouter } from 'react-router-dom';
-import { fireEvent, render, screen, waitFor, within } from '@testing-library/react';
+import { act, fireEvent, render, screen, waitFor, within } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 import type { Question } from '../types';
@@ -52,12 +52,36 @@ beforeEach(() => {
   });
 });
 
+async function startIfReady(user: ReturnType<typeof userEvent.setup>) {
+  const start=screen.queryByRole('button',{name:'Iniciar questão'});
+  if(start)await user.click(start);
+}
+
 describe('Questoes — banca, ano e fontes oficiais', () => {
+  it('refaz a questão selecionada pelo Caderno com cronômetro e registra a origem oficial', async () => {
+    questionsHook.mockReturnValue({ questions: [
+      QUESTION,
+      { ...QUESTION, id: 'famerp-2025', prompt: 'Questão original', examSource: { board: 'Famerp', year: 2025 } },
+    ], syncError: null });
+    const user = userEvent.setup();
+    render(<MemoryRouter initialEntries={['/questoes?questao=famerp-2025&timer=1']}><Questoes /></MemoryRouter>);
+    expect(screen.getByText('Questão original')).toBeInTheDocument();
+    expect(screen.queryByText(QUESTION.prompt)).not.toBeInTheDocument();
+    await user.click(screen.getByRole('button', { name: 'Iniciar questão' }));
+    await user.click(screen.getByRole('button', { name: /Mitocôndria/ }));
+    await user.click(await screen.findByRole('button', { name: /Adicionar ao Caderno de Erros/i }));
+    expect(addUserErrorLogMock).toHaveBeenCalledWith('user-1', expect.objectContaining({
+      questionId: 'famerp-2025', examBoard: 'FAMERP', examYear: 2025,
+    }));
+    expect(await screen.findByRole('link', { name: 'Abrir este registro' })).toHaveAttribute('href', expect.stringContaining('banca=FAMERP'));
+  });
+
   it('preserva a anulada para consulta sem registrar tentativa ou atualizar domínio', async()=>{
     questionsHook.mockReturnValue({questions:[{...QUESTION,status:'annulled',correctOptionId:''}],syncError:null});
     const user=userEvent.setup();render(<Questoes/>);
     expect(screen.getByText(/Questão anulada no gabarito definitivo/)).toBeInTheDocument();
     expect(screen.getByRole('button',{name:/Citoplasma/})).toBeDisabled();
+    await startIfReady(user);
     await user.click(screen.getByRole('button',{name:/Citoplasma/}));
     expect(addUserAttemptMock).not.toHaveBeenCalled();
     expect(masteryHook.mock.results[0].value.updateMastery).not.toHaveBeenCalled();
@@ -67,6 +91,7 @@ describe('Questoes — banca, ano e fontes oficiais', () => {
     questionsHook.mockReturnValue({questions:[{...QUESTION,statementComplete:true,originalPages:[{page:2,url:'/fonte-conferida.webp'}]}],syncError:null});
     requestAiTextStreamMock.mockImplementation(async(_endpoint,_payload,onDelta)=>{onDelta('Comentário fundamentado');return {text:'Comentário fundamentado'};});
     const user=userEvent.setup();render(<Questoes/>);
+    await startIfReady(user);
     await user.click(screen.getByRole('button',{name:/Citoplasma/}));
     await user.click(screen.getByRole('button',{name:'Resolução por etapas'}));
     await waitFor(()=>expect(requestAiTextStreamMock).toHaveBeenCalledWith('question-explanation',expect.objectContaining({questionId:'q1',selectedOptionId:'a'}),expect.any(Function)));
@@ -78,6 +103,7 @@ describe('Questoes — banca, ano e fontes oficiais', () => {
     let emit!:(text:string)=>void;let finish!:(result:{text:string})=>void;
     requestAiTextStreamMock.mockImplementation((_endpoint,_payload,onDelta)=>{emit=onDelta;return new Promise(resolve=>{finish=resolve;});});
     const user=userEvent.setup();render(<Questoes/>);
+    await startIfReady(user);
     await user.click(screen.getByRole('button',{name:/Citoplasma/}));
     await user.click(screen.getByRole('button',{name:'Resolução por etapas'}));
     await user.click(screen.getByRole('button',{name:'Próxima questão'}));
@@ -90,9 +116,11 @@ describe('Questoes — banca, ano e fontes oficiais', () => {
     let emit!:(text:string)=>void;let finish!:(result:{text:string})=>void;
     requestAiTextStreamMock.mockImplementation((_endpoint,_payload,onDelta)=>{emit=onDelta;return new Promise(resolve=>{finish=resolve;});});
     const user=userEvent.setup();render(<Questoes/>);
+    await startIfReady(user);
     await user.click(screen.getByRole('button',{name:/Citoplasma/}));
     await user.click(screen.getByRole('button',{name:'Resolução por etapas'}));
-    await user.click(screen.getByRole('button',{name:'Próxima questão'}));
+    await user.click(screen.getByRole('button',{name:'Reiniciar treino'}));
+    await startIfReady(user);
     await user.click(screen.getByRole('button',{name:/Mitocôndria/}));
     emit('Comentário da tentativa A');finish({text:'Comentário da tentativa A'});
     await waitFor(()=>expect(screen.queryByText('Comentário da tentativa A')).not.toBeInTheDocument());
@@ -104,6 +132,7 @@ describe('Questoes — banca, ano e fontes oficiais', () => {
     ], syncError: null });
     const user = userEvent.setup();
     render(<Questoes />);
+    await startIfReady(user);
     await user.click(screen.getByRole('button', { name: /Citoplasma/ }));
     await user.type(screen.getByRole('searchbox', { name: 'Buscar questões' }), 'fotossintese');
     expect(screen.getByText('Onde ocorre a fotossíntese?')).toBeInTheDocument();
@@ -127,6 +156,7 @@ describe('Questoes — banca, ano e fontes oficiais', () => {
     render(<Questoes />);
     await user.click(screen.getByRole('checkbox', { name: 'UNICAMP' }));
     expect(screen.getByText(/Questão 1 de 2/)).toBeInTheDocument();
+    await startIfReady(user);
     await user.click(screen.getByRole('button', { name: /Citoplasma/ }));
     expect(screen.getByText(QUESTION.explanation)).toBeInTheDocument();
     await user.selectOptions(screen.getByLabelText('Ano da prova'), '2026');
@@ -187,6 +217,7 @@ describe('Questoes — banca, ano e fontes oficiais', () => {
     const user = userEvent.setup();
     render(<Questoes />);
     expect(screen.queryByRole('img')).not.toBeInTheDocument();
+    await startIfReady(user);
     await user.click(screen.getByRole('button', { name: /Citoplasma/ }));
     expect(screen.getByRole('link', { name: 'Conferir prova original' })).toHaveAttribute('href', 'https://www.comvest.unicamp.br/prova.pdf');
     expect(screen.getByRole('link', { name: 'Conferir gabarito oficial' })).toHaveAttribute('href', 'https://www.comvest.unicamp.br/gabarito.pdf');
@@ -213,6 +244,7 @@ describe('Questoes — diagnóstico de erro salvo no Caderno', () => {
     const user = userEvent.setup();
     render(<Questoes />);
 
+    await startIfReady(user);
     await user.click(screen.getByRole('button', { name: /Mitocôndria/ }));
 
     const saveButton = await screen.findByRole('button', { name: /Adicionar ao Caderno de Erros/i });
@@ -237,6 +269,7 @@ describe('Questoes — diagnóstico de erro salvo no Caderno', () => {
     const user = userEvent.setup();
     render(<Questoes />);
 
+    await startIfReady(user);
     await user.click(screen.getByRole('button', { name: /Mitocôndria/ }));
 
     expect(await screen.findByText(/Não consegui diagnosticar agora/i)).toBeInTheDocument();
@@ -258,6 +291,7 @@ describe('Questoes — diagnóstico de erro salvo no Caderno', () => {
     const user = userEvent.setup();
     render(<Questoes />);
 
+    await startIfReady(user);
     await user.click(screen.getByRole('button', { name: /Mitocôndria/ }));
     expect(await screen.findByText(/Não consegui diagnosticar agora/i)).toBeInTheDocument();
 
@@ -288,6 +322,7 @@ describe('Questoes — diagnóstico de erro salvo no Caderno', () => {
     const user = userEvent.setup();
     render(<Questoes />);
 
+    await startIfReady(user);
     await user.click(screen.getByRole('button', { name: /Mitocôndria/ }));
     const select = await screen.findByLabelText(/Tipo do erro/i);
     await user.selectOptions(select, 'attention');
@@ -304,6 +339,7 @@ describe('Questoes — diagnóstico de erro salvo no Caderno', () => {
     const user = userEvent.setup();
     render(<Questoes />);
 
+    await startIfReady(user);
     await user.click(screen.getByRole('button', { name: /Citoplasma/ }));
 
     expect(screen.queryByRole('button', { name: /Adicionar ao Caderno de Erros/i })).not.toBeInTheDocument();
@@ -382,7 +418,7 @@ describe('Questoes — navegação por tópico e subtópico', () => {
     await escolherTopico(user, 'Estrutura e Fisiologia Celular');
     expect(seletorSubtopico()).toBeEnabled();
 
-    await user.click(screen.getByRole('button', { name: /^Biologia$/ }));
+    await user.selectOptions(screen.getByLabelText('Matéria'), 'Biologia');
 
     expect(within(seletorTopico()).getByRole('checkbox', { name: /^Todos os tópicos/ })).toBeChecked();
     expect(seletorSubtopico()).toBeDisabled();
@@ -439,17 +475,10 @@ describe('Questoes — visibilidade do filtro de questões reais', () => {
     await waitFor(() => expect(screen.getByText(/Questão 1 de 2/)).toBeInTheDocument());
   });
 
-  it('a barra de precisão acompanha o valor em vez de ficar cheia por padrão', async () => {
-    // Regressão: .ni-metric>i span tinha width:62% fixo no CSS, então a barra
-    // aparecia mais da metade cheia num treino 0/0, ao lado de um valor "—".
-    const user = userEvent.setup();
+  it('remove o painel lateral do treino', () => {
     const { container } = render(<Questoes />);
-
-    const barra = () => container.querySelector('.ni-metric > i > span') as HTMLElement;
-    expect(barra().style.getPropertyValue('--bar-fill')).toBe('0%');
-
-    await user.click(screen.getByRole('button', { name: /Mitocôndria/ }));
-    await waitFor(() => expect(barra().style.getPropertyValue('--bar-fill')).toBe('0%'));
+    expect(screen.queryByText('Este treino')).not.toBeInTheDocument();
+    expect(container.querySelector('.ni-session-side')).toBeNull();
   });
 
   it('agrupa os tópicos por matéria em vez de listar todos de uma vez', async () => {
@@ -463,6 +492,7 @@ describe('Questoes — visibilidade do filtro de questões reais', () => {
 it.each(['Citoplasma', 'Mitocôndria'])('mostra justificativa da alternativa correta ao responder %s', async answer => {
   const user = userEvent.setup();
   render(<Questoes />);
+    await startIfReady(user);
   await user.click(screen.getByRole('button', { name: new RegExp(answer) }));
   expect(screen.getByText('Por que a alternativa correta está certa')).toBeInTheDocument();
   expect(screen.getByText(QUESTION.explanation)).toBeInTheDocument();
@@ -485,6 +515,23 @@ it('mantém a banca e o tópico encaminhados por Prioridades', () => {
   expect(screen.getByText('Treino Fuvest encaminhado')).toBeInTheDocument();
   expect(screen.queryByText('Questão de outra banca')).toBeNull();
   window.history.replaceState({}, '', '/');
+});
+
+it('aplica a banca UFMS e o subtópico encaminhados pela Teoria', () => {
+  const chapter = 'Evolução dos Modelos Atômicos';
+  const shared = { ...QUESTION, subject: 'Química', topicId: 'qui_modelos_atomicos', chapter };
+  questionsHook.mockReturnValue({ questions: [
+    { ...shared, id: 'outra-banca', prompt: 'Questão de outra banca.', examSource: { board: 'FAMERP', year: 2026 } },
+    { ...shared, id: 'outro-capitulo', chapter: 'Organização da Tabela Periódica dos Elementos', prompt: 'Questão de outro subtópico.', examSource: { board: 'UFMS', year: 2026 } },
+    { ...shared, id: 'ufms', prompt: 'Questão da UFMS no recorte.', examSource: { board: 'UFMS', year: 2026 } },
+  ], loading: false, syncError: null });
+  const address = `/questoes?board=UFMS&topic=qui_modelos_atomicos&chapter=${encodeURIComponent(chapter)}`;
+  render(<MemoryRouter initialEntries={[address]}><Questoes /></MemoryRouter>);
+
+  expect(screen.getByRole('checkbox', { name: 'UFMS' })).toBeChecked();
+  expect(screen.getByRole('combobox', { name: 'Subtópico' })).toHaveValue(chapter);
+  expect(screen.getByRole('status')).toHaveTextContent('1 questão encontrada');
+  expect(screen.getByText('Questão da UFMS no recorte.')).toBeInTheDocument();
 });
 
 it('usa a banca da navegação local da central, preservando o endereço externo',async()=>{
@@ -522,15 +569,16 @@ describe('Questoes — seleção múltipla', () => {
 
   it('combina dois tópicos e duas bancas, permite desmarcar e voltar a todos', async () => {
     const user = userEvent.setup(); render(<Questoes />);
-    await user.click(screen.getByRole('button', { name: /^Biologia$/ }));
+    await user.selectOptions(screen.getByLabelText('Matéria'), 'Biologia');
     await user.click(screen.getByRole('checkbox', { name: /^Estrutura e Fisiologia Celular/ }));
     await user.click(screen.getByRole('checkbox', { name: /^Genética/ }));
     expect(screen.getByRole('status')).toHaveTextContent('3 questões encontradas');
     expect(screen.getByLabelText('Subtópico')).toHaveTextContent('Membranas Celulares (1)');
     expect(screen.getByLabelText('Subtópico')).toHaveTextContent('Herança Sexual (2)');
+    await startIfReady(user);
     await user.click(screen.getByRole('button', { name: /Citoplasma/ }));
     await user.click(screen.getByRole('checkbox', { name: 'FUVEST' }));
-    expect(screen.queryByText(QUESTION.explanation)).not.toBeInTheDocument();
+    expect(screen.getByText(QUESTION.explanation)).toBeInTheDocument();
     await user.click(screen.getByRole('checkbox', { name: 'ENEM' }));
     expect(screen.getByRole('status')).toHaveTextContent('2 questões encontradas');
     await user.selectOptions(screen.getByLabelText('Subtópico'), 'Herança Sexual');
@@ -564,9 +612,124 @@ describe('Questoes — seleção múltipla', () => {
     await user.selectOptions(screen.getByLabelText('Ano da prova'), '2026');
     expect(screen.getByText('Enunciado gen-unicamp')).toBeInTheDocument();
     await user.click(screen.getByRole('checkbox', { name: /^Genética/ }));
-    await user.click(screen.getByRole('button', { name: /^Biologia$/ }));
+    await user.selectOptions(screen.getByLabelText('Matéria'), 'Biologia');
     expect(screen.getByRole('checkbox', { name: /^Todos os tópicos/ })).toBeChecked();
     expect(screen.getByRole('checkbox', { name: 'ENEM' })).toBeChecked();
     expect(screen.getByRole('checkbox', { name: 'UNICAMP' })).toBeChecked();
+  });
+});
+
+
+describe('cronômetro da questão',()=>{
+  it('registra duração e meta ao responder, congela no feedback e reinicia ao repetir',()=>{
+    vi.useFakeTimers();
+    try {
+      render(<Questoes/>);
+      fireEvent.click(screen.getByRole('checkbox',{name:'Usar cronômetro (opcional)'}));
+      expect(screen.getByRole('timer',{name:'Tempo decorrido'})).toHaveTextContent('00:00');
+      expect(screen.getByLabelText('Tempo esperado por questão')).toHaveValue('120');
+      fireEvent.change(screen.getByLabelText('Tempo esperado por questão'),{target:{value:'180'}});
+      act(()=>vi.advanceTimersByTime(60000));
+      expect(screen.getByRole('timer',{name:'Tempo decorrido'})).toHaveTextContent('00:00');
+      fireEvent.click(screen.getByRole('button',{name:'Iniciar questão'}));
+      act(()=>vi.advanceTimersByTime(46500));
+      fireEvent.click(screen.getByRole('button',{name:/Citoplasma/}));
+      expect(addUserAttemptMock).toHaveBeenCalledWith('user-1',expect.objectContaining({questionId:'q1',durationSeconds:46,expectedDurationSeconds:180,startedAt:expect.any(String),completedAt:expect.any(String)}));
+      expect(screen.getByRole('timer',{name:'Tempo decorrido'})).toHaveTextContent('00:46');
+      expect(screen.getByText('02:14 abaixo do tempo esperado.')).toBeInTheDocument();
+      act(()=>vi.advanceTimersByTime(120000));
+      expect(screen.getByRole('timer',{name:'Tempo decorrido'})).toHaveTextContent('00:46');
+      fireEvent.click(screen.getByRole('button',{name:/Citoplasma/}));expect(addUserAttemptMock).toHaveBeenCalledTimes(1);
+      fireEvent.click(screen.getByRole('button',{name:'Reiniciar treino'}));
+      expect(screen.getByRole('timer',{name:'Tempo decorrido'})).toHaveTextContent('00:00');
+      act(()=>vi.advanceTimersByTime(3000));expect(screen.getByRole('timer',{name:'Tempo decorrido'})).toHaveTextContent('00:00');
+      fireEvent.click(screen.getByRole('button',{name:'Iniciar questão'}));
+      act(()=>vi.advanceTimersByTime(3000));expect(screen.getByRole('timer',{name:'Tempo decorrido'})).toHaveTextContent('00:03');
+      fireEvent.click(screen.getByRole('button',{name:'Reiniciar treino'}));
+      expect(screen.getByRole('timer',{name:'Tempo decorrido'})).toHaveTextContent('00:00');
+    } finally { vi.useRealTimers(); }
+  });
+  it('permite ultrapassar a meta e responder sem penalidade ou bloqueio',()=>{
+    vi.useFakeTimers();
+    try {
+      render(<Questoes/>);fireEvent.click(screen.getByRole('checkbox',{name:'Usar cronômetro (opcional)'}));fireEvent.click(screen.getByRole('button',{name:'Iniciar questão'}));act(()=>vi.advanceTimersByTime(121000));
+      expect(screen.getByText(/Você passou da meta/)).toBeInTheDocument();
+      expect(screen.getByRole('button',{name:/Citoplasma/})).toBeEnabled();
+      fireEvent.click(screen.getByRole('button',{name:/Citoplasma/}));
+      expect(screen.getByText('00:01 acima do tempo esperado.')).toBeInTheDocument();
+    } finally { vi.useRealTimers(); }
+  });
+});
+
+describe('Questoes — filtros recolhidos após a busca',()=>{
+ it('busca, recolhe, permite resolver e restaura os filtros para edição',async()=>{
+  const user=userEvent.setup();render(<Questoes/>);
+  expect(screen.getByRole('button',{name:/Citoplasma/})).toBeEnabled();
+  await user.selectOptions(screen.getByLabelText('Matéria'),'Biologia');
+  await user.type(screen.getByRole('searchbox',{name:'Buscar questões'}),'glicolise');
+  await user.click(screen.getByRole('button',{name:'Buscar questões'}));
+  expect(screen.queryByRole('searchbox')).not.toBeInTheDocument();
+  expect(screen.getByText(/Busca: “glicolise”/)).toBeInTheDocument();
+  await waitFor(()=>expect(screen.getByRole('heading',{name:'Escolha uma alternativa.'})).toHaveFocus());
+  await startIfReady(user);
+  expect(screen.getByRole('button',{name:/Citoplasma/})).toBeEnabled();
+  await user.click(screen.getByRole('button',{name:'Editar filtros'}));
+  expect(screen.getByRole('searchbox',{name:'Buscar questões'})).toHaveValue('glicolise');
+  expect(screen.getByLabelText('Matéria')).toHaveValue('Biologia');
+  expect(screen.getByRole('checkbox',{name:'Usar cronômetro (opcional)'})).not.toBeChecked();
+ });
+ it('mantém filtros acessíveis quando a busca não encontra questões e não inicia o relógio',async()=>{
+  const user=userEvent.setup();render(<Questoes/>);
+  await user.type(screen.getByRole('searchbox',{name:'Buscar questões'}),'inexistente');
+  expect(screen.getByRole('status')).toHaveTextContent('0 questões encontradas');
+  expect(screen.getByRole('button',{name:'Buscar questões'})).toBeDisabled();
+  expect(screen.getByRole('searchbox')).toBeVisible();
+  await user.click(screen.getByRole('button',{name:'Limpar busca'}));
+  expect(screen.queryByRole('timer')).not.toBeInTheDocument();
+  expect(addUserAttemptMock).not.toHaveBeenCalled();
+ });
+});
+
+it.each([
+  ['q_ef_cultura_corporal', 'Educação Física', 'Valores Olímpicos e Paralímpicos', 'Cultura Corporal e Esporte'],
+  ['q_fil_helenistica', 'Filosofia', 'Epicurismo e Moderação dos Desejos', 'Filosofia Helenística'],
+])('abre o assunto complementar %s com tópico e subtópico próprios', async (topicId,subject,chapter,name)=>{
+  questionsHook.mockReturnValue({questions:[{...QUESTION,subject,topicId,chapter,examSource:{board:'ENEM',year:2018}}],loading:false,syncError:null});
+  const user=userEvent.setup();
+  render(<MemoryRouter initialEntries={[`/questoes?topic=${topicId}&board=ENEM`]}><Questoes/></MemoryRouter>);
+  expect(screen.getByLabelText('Matéria')).toHaveValue(subject);
+  expect(screen.getByRole('checkbox',{name:new RegExp(`^${name}`)})).toBeChecked();
+  expect(screen.getByLabelText('Subtópico')).toHaveTextContent(chapter);
+  expect(screen.getByText(/Assunto complementar do banco de questões/)).toBeInTheDocument();
+  await user.click(screen.getByRole('button',{name:'Buscar questões'}));
+  expect(screen.queryByRole('searchbox')).not.toBeInTheDocument();
+  expect(screen.getByText(new RegExp(chapter))).toBeInTheDocument();
+  await startIfReady(user);
+  await user.click(screen.getByRole('button',{name:/Citoplasma/}));
+  expect(addUserAttemptMock).toHaveBeenCalledWith('user-1',expect.objectContaining({topicId,questionId:'q1'}));
+});
+
+
+describe('navegação livre', () => {
+  it('pula sem registrar tentativa e restaura a resposta ao voltar', async () => {
+    questionsHook.mockReturnValue({ questions: [QUESTION, {...QUESTION, id:'q2', prompt:'Segunda questão'}], syncError:null });
+    const user = userEvent.setup(); render(<Questoes />);
+    expect(screen.getByRole('button',{name:'Questão anterior'})).toBeDisabled();
+    await user.click(screen.getByRole('button',{name:'Próxima questão'}));
+    expect(screen.getByText('Segunda questão')).toBeInTheDocument();
+    expect(addUserAttemptMock).not.toHaveBeenCalled();
+    expect(masteryHook.mock.results[0].value.updateMastery).not.toHaveBeenCalled();
+    expect(screen.getByRole('button',{name:'Próxima questão'})).toBeDisabled();
+    await user.click(screen.getByRole('button',{name:'Questão anterior'}));
+    await user.click(screen.getByRole('button',{name:/Citoplasma/}));
+    expect(addUserAttemptMock).toHaveBeenCalledTimes(1);
+    const attempt = addUserAttemptMock.mock.calls[0][1];
+    expect(attempt.durationSeconds).toBeUndefined();
+    expect(attempt.expectedDurationSeconds).toBeUndefined();
+    await user.click(screen.getByRole('button',{name:'Próxima questão'}));
+    await user.click(screen.getByRole('button',{name:'Questão anterior'}));
+    expect(screen.getByRole('button',{name:/Citoplasma/})).toBeDisabled();
+    expect(screen.getByText(/Alternativa correta:/)).toBeInTheDocument();
+    expect(addUserAttemptMock).toHaveBeenCalledTimes(1);
   });
 });

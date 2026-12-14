@@ -1,3 +1,4 @@
+import type { BookletMode } from './bookletPlan';
 import { preparedCoverIllustration, coverContextKey, readPrintCoverContext } from './printCoverContext';
 import { createPrintFrontMatter } from './printFrontMatter';
 import { printStyles } from './printStyles';
@@ -62,6 +63,31 @@ export function createStrategyPrintRoot(content: HTMLElement, title: string) {
     cell.append(printable);
     root.append(cover, toc, layout);
   }
+  return root;
+}
+
+/** Recompõe o mesmo texto para A5; a capa definitiva é desenhada na imposição. */
+export function createBookletSourceRoot(content: HTMLElement, title: string, mode: BookletMode = 'integrated') {
+  const root = createStrategyPrintRoot(content, title);
+  root.dataset.printBookletSource = '';
+  root.dataset.printBookletMode = mode;
+  delete root.dataset.printReviewCompact;
+  delete root.dataset.printDeepeningCompact;
+  const toc = root.querySelector('[data-print-toc]');
+  const cell = root.querySelector('[data-print-layout] > tbody > tr > td');
+  if (toc && cell) {
+    // As fichas continuam completas no corpo, agrupadas sob a seção de fontes.
+    const sourceIds = new Set([...root.querySelectorAll<HTMLElement>('[data-print-content] [data-study-source][id], [data-print-content] [data-study-source] [id]')].map(element => element.id));
+    for (const link of toc.querySelectorAll('a')) {
+      if (sourceIds.has(link.getAttribute('href')!.slice(1))) link.closest('li')!.remove();
+    }
+    // O CSS do livreto usa page:auto: índice e texto compartilham as mesmas
+    // margens, sem a página nomeada que reduziria a escala dentro da tabela.
+    cell.prepend(toc);
+  }
+  // A arte conjunta já é responsabilidade do livreto: não carregar outra imagem para esta reserva.
+  const cover = root.querySelector<HTMLElement>('[data-print-cover]');
+  if (cover) { const heading = document.createElement('p'); heading.textContent = title; cover.replaceChildren(heading); }
   return root;
 }
 

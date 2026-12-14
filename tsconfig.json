@@ -23,5 +23,5 @@
     "allowImportingTsExtensions": true,
     "noEmit": true
   },
-  "exclude": ["node_modules", "dist", "work"]
+  "exclude": ["node_modules", "dist", "dist-native", "android", "ios", "work"]
 }

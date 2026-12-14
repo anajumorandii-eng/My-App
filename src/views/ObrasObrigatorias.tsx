@@ -12,6 +12,9 @@ import {
 } from '../lib/flashcardSessionFlow';
 import { Panel } from '../components/ui/Panel';
 import { SUBJECT_ICONS } from './Dashboard';
+import { useUserProfile } from '../hooks/useUserProfile';
+import { KNOWN_EXAM_CYCLES, ExamCycle, resolveExamCycle } from '../lib/examCycle';
+import { deckWorksForCycle } from '../lib/obraFlashcardCycles';
 
 function toSessionCard(card: WorkFlashcard): SessionCard {
   return { id: card.id, front: card.front, back: card.back };
@@ -34,6 +37,11 @@ export default function ObrasObrigatorias() {
   const [work, setWork] = useState<string | null>(null);
   const [sessionCards, setSessionCards] = useState<SessionCard[] | null>(null);
   const reviewAccess = createFlashcardReviewAccess(hydrationStatus, isReadyForStudy);
+  const { profile } = useUserProfile();
+  const profileCycle = resolveExamCycle(profile.targetExamYear);
+  // Consultar outro ano não muda o Perfil, como na tela de Obras.
+  const [cycleChoice, setCycleChoice] = useState<ExamCycle | null>(null);
+  const cycle = cycleChoice ?? profileCycle;
 
   useEffect(() => {
     setWork(null);
@@ -56,6 +64,16 @@ export default function ObrasObrigatorias() {
     for (const c of allCards) counts.set(c.work, (counts.get(c.work) ?? 0) + 1);
     return Array.from(counts.entries()).sort((a, b) => b[1] - a[1]);
   }, [allCards]);
+
+  // O baralho guarda também obras de listas antigas (O Ateneu, Quincas
+  // Borba...). Elas seguem estudáveis, mas fora da lista do ano.
+  const cycleWorks = useMemo(() => {
+    const inCycle = new Set(deckWorksForCycle(worksWithCounts.map(([name]) => name), cycle));
+    return {
+      current: worksWithCounts.filter(([name]) => inCycle.has(name)),
+      others: worksWithCounts.filter(([name]) => !inCycle.has(name)),
+    };
+  }, [worksWithCounts, cycle]);
 
   const startWorkSession = (name: string) => {
     if (!reviewAccess.canStudy || !allCards || sessionCards !== null) return;
@@ -98,7 +116,7 @@ export default function ObrasObrigatorias() {
           <p>Flashcards temáticos por obra literária exigida na FUVEST e UNICAMP — repetição espaçada focada no repertório.</p>
         </div>
         <div className="ni-state">
-          <i /> {worksWithCounts.length} obras cadastradas
+          <i /> {cycleWorks.current.length} {cycleWorks.current.length === 1 ? 'obra' : 'obras'} com cartões no ciclo {cycle}
         </div>
       </div>
 
@@ -143,8 +161,24 @@ export default function ObrasObrigatorias() {
       )}
 
       {!loading && reviewAccess.canStudy && !work && (
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
-          {worksWithCounts.map(([name, count]) => (
+        <>
+          <div className="ni-subjects" role="group" aria-label="Ano do vestibular">
+            {KNOWN_EXAM_CYCLES.map((y) => (
+              <button
+                key={y}
+                aria-pressed={cycle === y}
+                onClick={() => setCycleChoice(y)}
+                style={cycle === y ? { backgroundColor: 'color-mix(in srgb, var(--primary) 18%, transparent)', color: 'var(--text)', borderRadius: '4px', padding: '2px 8px' } : { display: 'inline-flex', alignItems: 'center' }}
+              >
+                Vestibular {y}{y === profileCycle ? ' · seu ano' : ''}
+              </button>
+            ))}
+          </div>
+          {cycleWorks.current.length === 0 && allCards && (
+            <p className="text-sm text-[var(--dim)] py-4">Ainda não há cartões para as obras do Vestibular {cycle}.</p>
+          )}
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+            {cycleWorks.current.map(([name, count]) => (
             <Panel
               key={name}
               subject="Literatura"
@@ -155,8 +189,28 @@ export default function ObrasObrigatorias() {
               <p className="font-display font-medium text-xs text-[var(--text)]">{name}</p>
               <p className="text-[11px] font-mono text-[var(--dim)] mt-1">{count} cartões de análise</p>
             </Panel>
-          ))}
-        </div>
+            ))}
+          </div>
+          {cycleWorks.others.length > 0 && (
+            <details className="mt-4">
+              <summary className="min-h-11 cursor-pointer py-2 text-sm font-semibold">Obras fora da lista deste ano ({cycleWorks.others.length})</summary>
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 mt-2">
+                {cycleWorks.others.map(([name, count]) => (
+                <Panel
+                  key={name}
+                  subject="Literatura"
+                  interactive
+                  onClick={() => startWorkSession(name)}
+                  className="ni-panel p-4 text-left cursor-pointer hover:border-[var(--primary)] transition-colors"
+                >
+                  <p className="font-display font-medium text-xs text-[var(--text)]">{name}</p>
+                  <p className="text-[11px] font-mono text-[var(--dim)] mt-1">{count} cartões de análise</p>
+                </Panel>
+                ))}
+              </div>
+            </details>
+          )}
+        </>
       )}
 
       {!loading && reviewAccess.canStudy && work && sessionCards && (

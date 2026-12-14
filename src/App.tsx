@@ -4,10 +4,11 @@
  */
 
 import React, { Suspense, lazy } from 'react';
-import { BrowserRouter, Routes, Route, Link, useLocation } from 'react-router-dom';
+import { BrowserRouter, Routes, Route, Link, useLocation, Navigate } from 'react-router-dom';
 import NucleoInstrumentalProductionLayout from './components/NucleoInstrumentalProductionLayout';
 import { LegacyPrototypeRedirect } from './components/LegacyPrototypeRedirect';
 import { AuthProvider } from './context/AuthContext';
+import { AiCourseSync } from './components/AiCourseSync';
 import { ErrorBoundary } from './components/ErrorBoundary';
 import { Skeleton } from './components/ui/Skeleton';
 
@@ -32,8 +33,11 @@ const SavedReviewSummaries = lazy(() => import('./views/Aprofundamentos').then(m
 const Aprofundamentos = lazy(() => import('./views/Aprofundamentos'));
 const Conexoes = lazy(() => import('./views/Conexoes'));
 const Perfil = lazy(() => import('./views/Perfil'));
+const Ajuda = lazy(() => import('./views/Ajuda'));
 const Redacao = lazy(() => import('./views/Redacao'));
 const Treino2aFase = lazy(() => import('./views/Treino2aFase'));
+const Provas = lazy(() => import('./views/Provas'));
+const ProvaBanca = lazy(() => import('./views/ProvaBanca'));
 const Recuperacao = lazy(() => import('./views/Recuperacao'));
 const Diagnostico = lazy(() => import('./views/Diagnostico'));
 const AiEvaluation = lazy(() => import('./views/AiEvaluation'));
@@ -41,6 +45,7 @@ const Admin = lazy(() => import('./views/Admin'));
 const AdminObras = lazy(() => import('./views/AdminObras'));
 const AdminConteudo = lazy(() => import('./views/AdminConteudo'));
 const Flashcards = lazy(() => import('./views/Flashcards'));
+const Cadernos = lazy(() => import('./views/Cadernos'));
 const ObrasObrigatorias = lazy(() => import('./views/ObrasObrigatorias'));
 const Obras = lazy(() => import('./views/Obras'));
 const ObraDetalhe = lazy(() => import('./views/ObraDetalhe'));
@@ -86,6 +91,7 @@ export default function App() {
   return (
     <ErrorBoundary>
       <AuthProvider>
+        <AiCourseSync />
         <BrowserRouter>
           <RouteShell>
             <Routes>
@@ -117,11 +123,18 @@ export default function App() {
                 <Route path="aprofundamentos" element={<Aprofundamentos />} />
                 <Route path="conexoes" element={<Conexoes />} />
                 <Route path="perfil" element={<Perfil />} />
+                <Route path="ajuda" element={<Ajuda />} />
                 <Route path="redacao" element={<Redacao />} />
                 <Route path="treino-2a-fase" element={<Treino2aFase />} />
+                <Route path="provas" element={<Provas />} />
+                <Route path="provas/:slug" element={<ProvaBanca />} />
+                <Route path="provas/:slug/:tab" element={<ProvaBanca />} />
+                {/* A tela avulsa /famerp virou a página da banca dentro de Provas. */}
+                <Route path="famerp" element={<Navigate to="/provas/famerp" replace />} />
                 <Route path="recuperacao" element={<Recuperacao />} />
                 <Route path="diagnostico" element={<Diagnostico />} />
                 <Route path="flashcards" element={<Flashcards />} />
+                <Route path="cadernos" element={<Cadernos />} />
                 <Route path="obras-obrigatorias" element={<ObrasObrigatorias />} />
                 <Route path="obras" element={<Obras />} />
                 <Route path="obras/:workSlug" element={<ObraDetalhe />} />

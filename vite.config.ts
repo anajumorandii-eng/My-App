@@ -14,6 +14,15 @@ export default defineConfig(() => ({
             return;
           }
 
+          // `@capacitor-firebase/authentication` casava com o teste de
+          // firebase+auth abaixo e ia para o chunk firebase-auth, mas importa
+          // `@capacitor/core`, que fica no vendor: o ciclo entre os dois chunks
+          // quebrava a abertura do /visual em produção com "Cannot access ...
+          // before initialization". Todo o Capacitor fica num chunk só.
+          if (id.includes('@capacitor')) {
+            return 'capacitor';
+          }
+
           // Both the `firebase/*` wrapper packages and their `@firebase/*`
           // implementations must land in the same chunk per sub-area, or
           // Rollup produces circular chunk dependencies between them.
@@ -106,6 +115,11 @@ export default defineConfig(() => ({
     // Do not modify — file watching is disabled to prevent flickering during agent edits.
     hmr: process.env.DISABLE_HMR !== 'true',
     // Disable file watching when DISABLE_HMR is true to save CPU during agent edits.
-    watch: process.env.DISABLE_HMR === 'true' ? null : {},
+      watch: process.env.DISABLE_HMR === 'true'
+          ? null
+          : {
+              ignored: ['**/.vs/**'],
+          },
+
   },
 }));

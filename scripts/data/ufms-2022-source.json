@@ -1,0 +1,192 @@
+{
+ "board": "UFMS",
+ "year": 2022,
+ "phase": "Prova única · objetivas",
+ "version": "Inglês",
+ "examUrl": "https://ingresso.ufms.br/files/2022/08/prova_vestibular_ufms_2022.pdf",
+ "answerKeyUrl": "https://ingresso.ufms.br/files/2022/01/edital_prograd_2022_010.pdf",
+ "excludedNumbers": [
+  15,
+  22,
+  58
+ ],
+ "idPrefix": "ufms_2022",
+ "sourceFile": "UFMS_2022_caderno_presencial.pdf",
+ "totalQuestions": 60,
+ "firstNumber": 1,
+ "optionIds": "abcde",
+ "selectedNumbers": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56,
+  57,
+  59,
+  60
+ ],
+ "answerKeyFormat": "ufms",
+ "keyMarker": "DIVULGAÇÃO Nº 10/2022",
+ "examSha256": "d7a80d4aa7b966bb15f9bae700e4a5c16ac37b575fbf3d5cf7aa722adc0fb67e",
+ "answerKeySha256": "4313f27aa47863aaa4fcbd6c40383b3b31f919d2a64a869d982e41216b2b2f01",
+ "answerKeyTextSha256": "247bd3cd053acd9714a329b378187d6f60f888b90318f40d75e75a0cc34deba6",
+ "answerKeyTextFile": "gabaritos/UFMS/UFMS-2022_gabarito_definitivo_presencial.txt",
+ "itemsFile": "scripts/data/ufms-2022-expansao.json",
+ "notes": "Caderno presencial do PSV-UFMS 2022 e gabarito definitivo (Edital 10/2022, Anexo Único). Questões anuladas ficam fora; as 01 a 05 de Espanhol também, porque o currículo do app não tem Espanhol.",
+ "media": [
+  {
+   "page": 3,
+   "url": "/question-media/oficiais/ufms-2022/p03.webp",
+   "sha256": "e2ca4bb46baf20afeb63c68b70752fe2f870b28fed7da85d2c319889d68b9eb8"
+  },
+  {
+   "page": 4,
+   "url": "/question-media/oficiais/ufms-2022/p04.webp",
+   "sha256": "9f1c6f593b1679cadcf4d3e7d5eecbc90b1471a94e6135978a9396dd5e789062"
+  },
+  {
+   "page": 5,
+   "url": "/question-media/oficiais/ufms-2022/p05.webp",
+   "sha256": "df727a7393e786e4d0eaf1286c686ed12347d286506924ec83bfac1b46382a57"
+  },
+  {
+   "page": 6,
+   "url": "/question-media/oficiais/ufms-2022/p06.webp",
+   "sha256": "7579cfdf503699f96a57293c595435c7abbcaa2aeec1a05a4d8160f354961dd7"
+  },
+  {
+   "page": 7,
+   "url": "/question-media/oficiais/ufms-2022/p07.webp",
+   "sha256": "4d1c3f73668aa87656330ee7680fbca6e509042c3cc380312ffa6dff393d1307"
+  },
+  {
+   "page": 8,
+   "url": "/question-media/oficiais/ufms-2022/p08.webp",
+   "sha256": "62321378aa180abeaf04533176d94a3904327ad838874676d3a108dc57b564ef"
+  },
+  {
+   "page": 9,
+   "url": "/question-media/oficiais/ufms-2022/p09.webp",
+   "sha256": "b1d740e10e97585408c8445de5e9097d346d6aae68444b3c828b32a801832472"
+  },
+  {
+   "page": 10,
+   "url": "/question-media/oficiais/ufms-2022/p10.webp",
+   "sha256": "1db783776588553eee11c43199fbdc3482e6fbc6c9abff0aebf398da93aaa2b3"
+  },
+  {
+   "page": 11,
+   "url": "/question-media/oficiais/ufms-2022/p11.webp",
+   "sha256": "6847446182c5343b0713615280514b3739f60aecdf232c7ddcb709bdc7b61fe3"
+  },
+  {
+   "page": 12,
+   "url": "/question-media/oficiais/ufms-2022/p12.webp",
+   "sha256": "2f7012d630452b782b56042b332c439757eb19bab9c32888ddb62dc001190807"
+  },
+  {
+   "page": 13,
+   "url": "/question-media/oficiais/ufms-2022/p13.webp",
+   "sha256": "9f86d3b6af564436ce8fa37ba9813b46a3e630e36312088a3226fd43eff30319"
+  },
+  {
+   "page": 14,
+   "url": "/question-media/oficiais/ufms-2022/p14.webp",
+   "sha256": "3a197687407834b95a864942acae96c6c3bcbe110cd86b9dea09e7a3dbf2b1ac"
+  },
+  {
+   "page": 15,
+   "url": "/question-media/oficiais/ufms-2022/p15.webp",
+   "sha256": "64063d0c29d3691ba3b8f708b373800790b766e3dae0459e631e85fe8c8d22dc"
+  },
+  {
+   "page": 16,
+   "url": "/question-media/oficiais/ufms-2022/p16.webp",
+   "sha256": "0dd16eb2bcb2dd9ebc476b0e9a7dafc343ddd8e0876a7e791ef670d64e3a3623"
+  },
+  {
+   "page": 17,
+   "url": "/question-media/oficiais/ufms-2022/p17.webp",
+   "sha256": "95b24010d1e5771790090d6f3e99d261c70d678623ba55f3033a88a3be13b06a"
+  },
+  {
+   "page": 18,
+   "url": "/question-media/oficiais/ufms-2022/p18.webp",
+   "sha256": "1058dc6c1d103d0c33a3cd637c8bd88d6f7b98d6c7f1639346f8452fb5628825"
+  },
+  {
+   "page": 19,
+   "url": "/question-media/oficiais/ufms-2022/p19.webp",
+   "sha256": "39605c134d79f8de1de9a3144574b8e2251dc374aa42fb6cc1bbd783d6124f02"
+  },
+  {
+   "page": 20,
+   "url": "/question-media/oficiais/ufms-2022/p20.webp",
+   "sha256": "5d01b2121c0fc40908e4ac97e822b1d8f4cbf052826c2466a39607b2bf747a7f"
+  },
+  {
+   "page": 21,
+   "url": "/question-media/oficiais/ufms-2022/p21.webp",
+   "sha256": "e07c68c7dc02d4dc880f9486a9b054bc0169129a0cfd786a76474f469a6a3437"
+  },
+  {
+   "page": 22,
+   "url": "/question-media/oficiais/ufms-2022/p22.webp",
+   "sha256": "7400628b88fcf40a0ad1eeebec50ea82b59453e7d6cb806a0b419070bae7fbab"
+  },
+  {
+   "page": 23,
+   "url": "/question-media/oficiais/ufms-2022/p23.webp",
+   "sha256": "05760c81020d84534d0ed77707fa14021708eaedb9a49ceea09551b4044db10a"
+  }
+ ]
+}

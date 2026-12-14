@@ -1,0 +1,162 @@
+{
+ "board": "UFMS",
+ "year": 2020,
+ "phase": "Prova única · objetivas",
+ "version": "Inglês",
+ "examUrl": "https://ingresso.ufms.br/files/2022/06/prova_vestibular_ufms_2020.pdf",
+ "answerKeyUrl": "https://ingresso.ufms.br/files/2020/01/SEI_UFMS___1733453___Edital_5.2020_Prograd___divulga_gabarito_PSV_2020.pdf",
+ "excludedNumbers": [
+  21,
+  33,
+  35,
+  46,
+  57
+ ],
+ "idPrefix": "ufms_2020",
+ "sourceFile": "UFMS_2020_caderno_presencial.pdf",
+ "totalQuestions": 60,
+ "firstNumber": 1,
+ "optionIds": "abcde",
+ "selectedNumbers": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  34,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  47,
+  48,
+  49,
+  50,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56,
+  58,
+  59,
+  60
+ ],
+ "answerKeyFormat": "ufms",
+ "keyMarker": "Nº 5/2020",
+ "examSha256": "e2ba25993d194a728a34e30db085b446283002e95fdd2b01bd30c32c1cccc779",
+ "answerKeySha256": "03466948140b740aa19f1b4368222762fceb360f8a95f621ef927ed2ecf1ba84",
+ "answerKeyTextSha256": "341c7fa9ff67388c78e5bf9626c2a649485256d585c2867259b7fb8ae7f309b0",
+ "answerKeyTextFile": "gabaritos/UFMS/UFMS-2020_gabarito_definitivo_presencial.txt",
+ "itemsFile": "scripts/data/ufms-2020-expansao.json",
+ "notes": "Caderno do PSV-UFMS 2020 e gabarito definitivo (Edital 5/2020, Anexo I). Questões anuladas ficam fora; as 01 a 05 de Espanhol também, porque o currículo do app não tem Espanhol.",
+ "media": [
+  {
+   "page": 4,
+   "url": "/question-media/oficiais/ufms-2020/p04.webp",
+   "sha256": "bc03aa7df3633ce54dbcf2eaf72f43739344cbda08a2e4985859a823eb4f62d5"
+  },
+  {
+   "page": 5,
+   "url": "/question-media/oficiais/ufms-2020/p05.webp",
+   "sha256": "8b0e71676de6712dc4afa654e818c78c2262e238f5f54e88d5c9e6c15846a695"
+  },
+  {
+   "page": 6,
+   "url": "/question-media/oficiais/ufms-2020/p06.webp",
+   "sha256": "ca7c67f7707375780ac89c9225934f4903f26d4cca2b1d91743c9c6ac98e593d"
+  },
+  {
+   "page": 7,
+   "url": "/question-media/oficiais/ufms-2020/p07.webp",
+   "sha256": "243048c891ee0c9eac9e7a4be24f3fc2301d11ec31ba5d5e008e0d7ee3f605cf"
+  },
+  {
+   "page": 8,
+   "url": "/question-media/oficiais/ufms-2020/p08.webp",
+   "sha256": "3af16b19a583ec5db23886fe60561e954517a9b64a0b94677f88b98881ef9c32"
+  },
+  {
+   "page": 9,
+   "url": "/question-media/oficiais/ufms-2020/p09.webp",
+   "sha256": "94b211ae136916f3ab88ec5d508de74db12bae22ffd5dace1b529aa2325fb89c"
+  },
+  {
+   "page": 10,
+   "url": "/question-media/oficiais/ufms-2020/p10.webp",
+   "sha256": "79ba5d8bf1ef041ed6897497bbb5c99fd2f848ddb1ed188ed07414c276d72162"
+  },
+  {
+   "page": 11,
+   "url": "/question-media/oficiais/ufms-2020/p11.webp",
+   "sha256": "f0e9020bccbb04cf4c943320e0f32a40f249fe68ab59da7f170c14f7853179ed"
+  },
+  {
+   "page": 12,
+   "url": "/question-media/oficiais/ufms-2020/p12.webp",
+   "sha256": "79e3d30bfc361cfeb70e4b1c739321ed34653a036e8443d4fbeaea4e21cebfe0"
+  },
+  {
+   "page": 13,
+   "url": "/question-media/oficiais/ufms-2020/p13.webp",
+   "sha256": "c4760e6f1046555e808c4ab93bad01856447475774cf48e9f5bc47601e2e84d0"
+  },
+  {
+   "page": 14,
+   "url": "/question-media/oficiais/ufms-2020/p14.webp",
+   "sha256": "79b136c587292a6363b0bcf916980721e50ad6830711e2cfba3fed6989f3e4ce"
+  },
+  {
+   "page": 15,
+   "url": "/question-media/oficiais/ufms-2020/p15.webp",
+   "sha256": "e8a5e16251df7c69d0929fe14865b96ef221bbc1baed72a58e127551654b5088"
+  },
+  {
+   "page": 16,
+   "url": "/question-media/oficiais/ufms-2020/p16.webp",
+   "sha256": "d759e3e1aada1667f0d8b2e68230c32b84aa10853d49ecf97c1d28c4120a4410"
+  },
+  {
+   "page": 17,
+   "url": "/question-media/oficiais/ufms-2020/p17.webp",
+   "sha256": "f3a17f64b73c3abfda4b60ce05e1b49e7855844d6b457cc3630fb5f3c119154b"
+  },
+  {
+   "page": 18,
+   "url": "/question-media/oficiais/ufms-2020/p18.webp",
+   "sha256": "30865074025fe6091758f45aa136112a18a2fcd8eef12464de50bf3d4ca2348f"
+  }
+ ]
+}

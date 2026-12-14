@@ -1,0 +1,1327 @@
+[
+  {
+    "number": 1,
+    "topicId": "por_lit_romantismo_realismo",
+    "subject": "Português",
+    "chapter": "Machado de Assis",
+    "title": "A criatura que tudo olha igual",
+    "concept": "Caracterização pela imparcialidade; pré-requisito: juntar os traços repetidos ao longo das estrofes.",
+    "steps": [
+      "O traço que se repete em quase todas as estrofes é tratar opostos da mesma maneira: “Friamente contempla o desespero e o gozo”, “Gosta do colibri, como gosta do verme”.",
+      "A mesma ideia volta em “o chacal é, como a rola, inerme”, em “caminha [...] imperturbável” e em “Ama de igual amor o poluto e o impoluto”.",
+      "Quem não distingue o belo do monstruoso nem o forte do fraco é indiferente: essa é a marca da criatura.",
+      "“Espreguiça-se” e “egoísmo” aparecem uma vez cada, sem sustentar o poema; altruísmo e ingenuidade não têm apoio no texto.",
+      "Alternativa B."
+    ],
+    "trap": "Marcar egoísmo porque a palavra aparece no 3º terceto, sem notar que ela vem junto de “amor”, num olhar ao mesmo tempo “acerbo e mavioso”.",
+    "retrieval": [
+      "Que versos mostram a criatura tratando opostos do mesmo modo?",
+      "Por que a palavra “egoísmo” não basta para definir a criatura?"
+    ],
+    "transfer": "Exercício autoral: um poema descreve o mar que “afoga o pescador e embala o navio rico com a mesma calma”. Qual traço é atribuído ao mar? Justifique.",
+    "criteria": [
+      "Indiferença.",
+      "O mar trata destinos opostos com a mesma calma, sem preferir nenhum."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "pela preguiça."
+      },
+      {
+        "id": "b",
+        "text": "pela indiferença."
+      },
+      {
+        "id": "c",
+        "text": "pelo egoísmo."
+      },
+      {
+        "id": "d",
+        "text": "pelo ingenuidade."
+      },
+      {
+        "id": "e",
+        "text": "pelo altruísmo."
+      }
+    ],
+    "pages": [
+      3
+    ],
+    "statement": "Para responder às questões de 01 a 05, leia o poema “Uma criatura”, de Machado de Assis, publicado originalmente em 1880.\n\nSei de uma criatura antiga e formidável,\nQue a si mesma devora os membros e as entranhas,\nCom a sofreguidão¹ da fome insaciável.\n\nHabita juntamente os vales e as montanhas;\nE no mar, que se rasga, à maneira de abismo,\nEspreguiça-se toda em convulsões estranhas.\n\nTraz impresso na fronte o obscuro despotismo.\nCada olhar que despede, acerbo e mavioso²,\nParece uma expansão de amor e de egoísmo.\n\nFriamente contempla o desespero e o gozo,\nGosta do colibri, como gosta do verme,\nE cinge ao coração o belo e o monstruoso.\n\nPara ela o chacal é, como a rola, inerme³;\nE caminha na terra imperturbável, como\nPelo vasto areal um vasto paquiderme.\n\nNa árvore que rebenta o seu primeiro gomo\nVem a folha, que lento e lento se desdobra,\nDepois a flor, depois o suspirado pomo.\n\nPois essa criatura está em toda a obra:\nCresta o seio da flor e corrompe-lhe o fruto;\nE é nesse destruir que as suas forças dobra.\n\nAma de igual amor o poluto⁴ e o impoluto;\nComeça e recomeça uma perpétua lida,\nE sorrindo obedece ao divino estatuto.\n\nTu dirás que é a Morte: eu direi que é a Vida.\n\n(Machado de Assis. Poesias completas, 2024.)\n\n¹ sofreguidão: voracidade.\n² mavioso: compassivo.\n³ inerme: indefeso.\n⁴ poluto: impuro.\n\nA criatura a que o eu lírico se refere distingue-se, sobretudo,",
+    "statementComplete": true
+  },
+  {
+    "number": 2,
+    "topicId": "por_texto",
+    "subject": "Português",
+    "chapter": "Figuras de Linguagem",
+    "title": "Opostos e personificação",
+    "concept": "Antítese e prosopopeia na construção de um ser abstrato; pré-requisito: reconhecer pares de opostos e ações humanas atribuídas a não humanos.",
+    "steps": [
+      "O poema enfileira pares de opostos: vales e montanhas, desespero e gozo, colibri e verme, belo e monstruoso, poluto e impoluto, Morte e Vida. Isso é antítese.",
+      "A criatura, que no último verso se revela ser a Vida, devora, contempla, gosta, ama, caminha e sorri: são ações humanas dadas a uma ideia. Isso é prosopopeia.",
+      "Não há metalinguagem, porque o poema não fala de si mesmo nem da linguagem.",
+      "Antítese aproxima opostos sem afirmar que coexistem de forma absurda; o paradoxo seria a afirmação contraditória em si, que não é o eixo do texto.",
+      "Alternativa A."
+    ],
+    "trap": "Trocar antítese por paradoxo: aqui os opostos são enumerados lado a lado, não fundidos numa afirmação logicamente impossível.",
+    "retrieval": [
+      "Cite três antíteses do poema.",
+      "Que verbos personificam a criatura?"
+    ],
+    "transfer": "Exercício autoral: “O tempo, sentado à porta, ri do jovem e consola o velho.” Identifique os dois recursos presentes.",
+    "criteria": [
+      "Prosopopeia: o tempo senta, ri e consola.",
+      "Antítese: jovem e velho."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "antítese e prosopopeia."
+      },
+      {
+        "id": "b",
+        "text": "paradoxo e metalinguagem."
+      },
+      {
+        "id": "c",
+        "text": "pleonasmo e paradoxo."
+      },
+      {
+        "id": "d",
+        "text": "pleonasmo e prosopopeia."
+      },
+      {
+        "id": "e",
+        "text": "antítese e metalinguagem."
+      }
+    ],
+    "pages": [
+      3
+    ],
+    "statement": "Para responder às questões de 01 a 05, leia o poema “Uma criatura”, de Machado de Assis, publicado originalmente em 1880.\n\nSei de uma criatura antiga e formidável,\nQue a si mesma devora os membros e as entranhas,\nCom a sofreguidão¹ da fome insaciável.\n\nHabita juntamente os vales e as montanhas;\nE no mar, que se rasga, à maneira de abismo,\nEspreguiça-se toda em convulsões estranhas.\n\nTraz impresso na fronte o obscuro despotismo.\nCada olhar que despede, acerbo e mavioso²,\nParece uma expansão de amor e de egoísmo.\n\nFriamente contempla o desespero e o gozo,\nGosta do colibri, como gosta do verme,\nE cinge ao coração o belo e o monstruoso.\n\nPara ela o chacal é, como a rola, inerme³;\nE caminha na terra imperturbável, como\nPelo vasto areal um vasto paquiderme.\n\nNa árvore que rebenta o seu primeiro gomo\nVem a folha, que lento e lento se desdobra,\nDepois a flor, depois o suspirado pomo.\n\nPois essa criatura está em toda a obra:\nCresta o seio da flor e corrompe-lhe o fruto;\nE é nesse destruir que as suas forças dobra.\n\nAma de igual amor o poluto⁴ e o impoluto;\nComeça e recomeça uma perpétua lida,\nE sorrindo obedece ao divino estatuto.\n\nTu dirás que é a Morte: eu direi que é a Vida.\n\n(Machado de Assis. Poesias completas, 2024.)\n\n¹ sofreguidão: voracidade.\n² mavioso: compassivo.\n³ inerme: indefeso.\n⁴ poluto: impuro.\n\nNa construção do sentido do poema, o eu lírico recorre fundamentalmente aos seguintes recursos retóricos:",
+    "statementComplete": true
+  },
+  {
+    "number": 3,
+    "topicId": "por_lit_romantismo_realismo",
+    "subject": "Português",
+    "chapter": "Machado de Assis",
+    "title": "O tema do poema",
+    "concept": "Temática filosófica; pré-requisito: separar o assunto amplo (a natureza da vida) de gêneros como lírica amorosa ou sátira.",
+    "steps": [
+      "O poema descreve uma força que cria e destrói ao mesmo tempo, presente “em toda a obra”, e a nomeia no fim: a Vida, que outros chamariam Morte.",
+      "Trata-se de uma reflexão sobre a natureza da existência, o ciclo de nascimento e destruição: tema filosófico.",
+      "A menção ao “divino estatuto” é um detalhe, não transforma o poema em texto religioso; não há destinatário amado, crítica a costumes ou questão social.",
+      "Esse olhar desencantado sobre a natureza é coerente com o Machado maduro.",
+      "Alternativa E."
+    ],
+    "trap": "Escolher místico-religiosa por causa de “divino estatuto”, tomando uma expressão isolada pelo tema.",
+    "retrieval": [
+      "Qual é a revelação do último verso?",
+      "Por que a menção ao “divino” não define o tema?"
+    ],
+    "transfer": "Exercício autoral: um soneto pergunta se o tempo passa ou se somos nós que passamos por ele. Classifique a temática.",
+    "criteria": [
+      "Filosófica.",
+      "O texto reflete sobre a natureza do tempo e da existência."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "místico-religiosa."
+      },
+      {
+        "id": "b",
+        "text": "lírico-amorosa."
+      },
+      {
+        "id": "c",
+        "text": "satírica."
+      },
+      {
+        "id": "d",
+        "text": "social."
+      },
+      {
+        "id": "e",
+        "text": "filosófica."
+      }
+    ],
+    "pages": [
+      3
+    ],
+    "statement": "Para responder às questões de 01 a 05, leia o poema “Uma criatura”, de Machado de Assis, publicado originalmente em 1880.\n\nSei de uma criatura antiga e formidável,\nQue a si mesma devora os membros e as entranhas,\nCom a sofreguidão¹ da fome insaciável.\n\nHabita juntamente os vales e as montanhas;\nE no mar, que se rasga, à maneira de abismo,\nEspreguiça-se toda em convulsões estranhas.\n\nTraz impresso na fronte o obscuro despotismo.\nCada olhar que despede, acerbo e mavioso²,\nParece uma expansão de amor e de egoísmo.\n\nFriamente contempla o desespero e o gozo,\nGosta do colibri, como gosta do verme,\nE cinge ao coração o belo e o monstruoso.\n\nPara ela o chacal é, como a rola, inerme³;\nE caminha na terra imperturbável, como\nPelo vasto areal um vasto paquiderme.\n\nNa árvore que rebenta o seu primeiro gomo\nVem a folha, que lento e lento se desdobra,\nDepois a flor, depois o suspirado pomo.\n\nPois essa criatura está em toda a obra:\nCresta o seio da flor e corrompe-lhe o fruto;\nE é nesse destruir que as suas forças dobra.\n\nAma de igual amor o poluto⁴ e o impoluto;\nComeça e recomeça uma perpétua lida,\nE sorrindo obedece ao divino estatuto.\n\nTu dirás que é a Morte: eu direi que é a Vida.\n\n(Machado de Assis. Poesias completas, 2024.)\n\n¹ sofreguidão: voracidade.\n² mavioso: compassivo.\n³ inerme: indefeso.\n⁴ poluto: impuro.\n\nA temática do poema pode ser caracterizada, sobretudo, como",
+    "statementComplete": true
+  },
+  {
+    "number": 4,
+    "topicId": "por_texto",
+    "subject": "Português",
+    "chapter": "Figuras de Linguagem",
+    "title": "O “que” de realce",
+    "concept": "Expressão expletiva “é... que”; pré-requisito: testar se a retirada da expressão mantém o sentido.",
+    "steps": [
+      "O teste é retirar a expressão e ver se a frase continua completa e com o mesmo sentido.",
+      "Em C, tirando “é” e “que”: “E nesse destruir as suas forças dobra.” A frase fica inteira; o par “é... que” só realça “nesse destruir”.",
+      "Em A, “que” é conjunção integrante e introduz o objeto de “dirás” e “direi”; sem ela a frase se desfaz.",
+      "Em B, D e E, “que” é pronome relativo, retomando a criatura, o mar e a folha; também não pode ser retirado.",
+      "Alternativa C."
+    ],
+    "trap": "Ver “que é” em A e supor realce, quando ali o “que” introduz o que será dito.",
+    "retrieval": [
+      "Como se testa se uma expressão é expletiva?",
+      "Qual a função do “que” em D e E?"
+    ],
+    "transfer": "Exercício autoral: em “Foi ontem que ela chegou”, retire a expressão de realce e reescreva a frase.",
+    "criteria": [
+      "“Ela chegou ontem.”",
+      "O par “foi... que” é expletivo: só destaca “ontem”."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "“Tu dirás que é a Morte: eu direi que é a Vida.” (8ª estrofe)"
+      },
+      {
+        "id": "b",
+        "text": "“Que a si mesma devora os membros e as entranhas,” (1ª estrofe)"
+      },
+      {
+        "id": "c",
+        "text": "“E é nesse destruir que as suas forças dobra.” (7ª estrofe)"
+      },
+      {
+        "id": "d",
+        "text": "“E no mar, que se rasga, à maneira de abismo,” (2ª estrofe)"
+      },
+      {
+        "id": "e",
+        "text": "“Vem a folha, que lento e lento se desdobra,” (6ª estrofe)"
+      }
+    ],
+    "pages": [
+      3
+    ],
+    "statement": "Para responder às questões de 01 a 05, leia o poema “Uma criatura”, de Machado de Assis, publicado originalmente em 1880.\n\nSei de uma criatura antiga e formidável,\nQue a si mesma devora os membros e as entranhas,\nCom a sofreguidão¹ da fome insaciável.\n\nHabita juntamente os vales e as montanhas;\nE no mar, que se rasga, à maneira de abismo,\nEspreguiça-se toda em convulsões estranhas.\n\nTraz impresso na fronte o obscuro despotismo.\nCada olhar que despede, acerbo e mavioso²,\nParece uma expansão de amor e de egoísmo.\n\nFriamente contempla o desespero e o gozo,\nGosta do colibri, como gosta do verme,\nE cinge ao coração o belo e o monstruoso.\n\nPara ela o chacal é, como a rola, inerme³;\nE caminha na terra imperturbável, como\nPelo vasto areal um vasto paquiderme.\n\nNa árvore que rebenta o seu primeiro gomo\nVem a folha, que lento e lento se desdobra,\nDepois a flor, depois o suspirado pomo.\n\nPois essa criatura está em toda a obra:\nCresta o seio da flor e corrompe-lhe o fruto;\nE é nesse destruir que as suas forças dobra.\n\nAma de igual amor o poluto⁴ e o impoluto;\nComeça e recomeça uma perpétua lida,\nE sorrindo obedece ao divino estatuto.\n\nTu dirás que é a Morte: eu direi que é a Vida.\n\n(Machado de Assis. Poesias completas, 2024.)\n\n¹ sofreguidão: voracidade.\n² mavioso: compassivo.\n³ inerme: indefeso.\n⁴ poluto: impuro.\n\nSão expletivas as palavras ou expressões que, embora desnecessárias ao sentido da frase, lhe dão realce, lhe transmitem ênfase. O termo “que” compõe uma expressão expletiva no seguinte verso:",
+    "statementComplete": true
+  },
+  {
+    "number": 5,
+    "topicId": "por_norma_culta",
+    "subject": "Português",
+    "chapter": "Processos de Formação de Palavras",
+    "title": "Verbo que vira substantivo",
+    "concept": "Conversão (derivação imprópria); pré-requisito: reconhecer a classe pela presença de determinante.",
+    "steps": [
+      "Conversão é mudar de classe sem mudar de forma. O indício mais seguro é um determinante antes de uma palavra que normalmente é de outra classe.",
+      "Em B, “destruir” é verbo no infinitivo, mas vem precedido de “nesse” (em + esse): funciona como substantivo, “nessa destruição”.",
+      "Em A, “sorrindo” continua verbo (gerúndio com valor de modo).",
+      "Em C, D e E, “rasga”, “devora” e “rebenta” são verbos usados como verbos.",
+      "Alternativa B."
+    ],
+    "trap": "Escolher o gerúndio “sorrindo” por ser forma nominal do verbo, confundindo forma nominal com mudança de classe.",
+    "retrieval": [
+      "O que indica que “destruir” virou substantivo?",
+      "Por que “sorrindo” não é conversão?"
+    ],
+    "transfer": "Exercício autoral: em “O jantar estava frio” e “Vamos jantar cedo”, diga em qual frase houve conversão e por quê.",
+    "criteria": [
+      "Na primeira.",
+      "“O jantar” tem artigo e funciona como substantivo; na segunda, “jantar” é verbo."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "“E sorrindo obedece ao divino estatuto.” (8ª estrofe)"
+      },
+      {
+        "id": "b",
+        "text": "“E é nesse destruir que as suas forças dobra.” (7ª estrofe)"
+      },
+      {
+        "id": "c",
+        "text": "“E no mar, que se rasga, à maneira de abismo,” (2ª estrofe)"
+      },
+      {
+        "id": "d",
+        "text": "“Que a si mesma devora os membros e as entranhas,” (1ª estrofe)"
+      },
+      {
+        "id": "e",
+        "text": "“Na árvore que rebenta o seu primeiro gomo” (6ª estrofe)"
+      }
+    ],
+    "pages": [
+      3
+    ],
+    "statement": "Para responder às questões de 01 a 05, leia o poema “Uma criatura”, de Machado de Assis, publicado originalmente em 1880.\n\nSei de uma criatura antiga e formidável,\nQue a si mesma devora os membros e as entranhas,\nCom a sofreguidão¹ da fome insaciável.\n\nHabita juntamente os vales e as montanhas;\nE no mar, que se rasga, à maneira de abismo,\nEspreguiça-se toda em convulsões estranhas.\n\nTraz impresso na fronte o obscuro despotismo.\nCada olhar que despede, acerbo e mavioso²,\nParece uma expansão de amor e de egoísmo.\n\nFriamente contempla o desespero e o gozo,\nGosta do colibri, como gosta do verme,\nE cinge ao coração o belo e o monstruoso.\n\nPara ela o chacal é, como a rola, inerme³;\nE caminha na terra imperturbável, como\nPelo vasto areal um vasto paquiderme.\n\nNa árvore que rebenta o seu primeiro gomo\nVem a folha, que lento e lento se desdobra,\nDepois a flor, depois o suspirado pomo.\n\nPois essa criatura está em toda a obra:\nCresta o seio da flor e corrompe-lhe o fruto;\nE é nesse destruir que as suas forças dobra.\n\nAma de igual amor o poluto⁴ e o impoluto;\nComeça e recomeça uma perpétua lida,\nE sorrindo obedece ao divino estatuto.\n\nTu dirás que é a Morte: eu direi que é a Vida.\n\n(Machado de Assis. Poesias completas, 2024.)\n\n¹ sofreguidão: voracidade.\n² mavioso: compassivo.\n³ inerme: indefeso.\n⁴ poluto: impuro.\n\nDiferentemente dos processos de formação vocabular que consistem em acréscimo ou subtração de afixos a um radical, um vocábulo também pode ser formado quando passa de uma classe gramatical a outra sem alterações formais. Tal processo é denominado conversão. Verifica-se uma palavra formada por conversão no seguinte verso:",
+    "statementComplete": true
+  },
+  {
+    "number": 6,
+    "topicId": "por_lit_romantismo_realismo",
+    "subject": "Português",
+    "chapter": "A Estética Romântica: Poesia",
+    "title": "O movimento que desprezou a razão",
+    "concept": "Romantismo como ruptura com o racionalismo ilustrado; pré-requisito: ler pistas em inglês sobre sentimento e individualidade.",
+    "steps": [
+      "O texto destaca o direito do artista de seguir os próprios sentimentos e a disposição individual, com intensidade inédita desde o gótico.",
+      "Diz também que o racionalismo, fortalecido pelo Iluminismo (“the enlightenment”), sofreu seu pior revés: razão e autocontrole passaram a ser tratados com desprezo.",
+      "Um movimento que vem logo depois do Iluminismo e põe o sentimento acima da razão é o Romantismo.",
+      "O Arcadismo é justamente racional e equilibrado; Realismo reage ao sentimentalismo; Barroco antecede o Iluminismo; Modernismo é do século XX.",
+      "Alternativa C."
+    ],
+    "trap": "Marcar Arcadismo por associar o texto ao século XVIII, quando o trecho fala do movimento que derrubou a razão desse período.",
+    "retrieval": [
+      "Que movimento o texto diz ter sido derrotado?",
+      "Que valor o novo movimento coloca acima da razão?"
+    ],
+    "transfer": "Exercício autoral: um crítico escreve que certo movimento “trocou a sinceridade do eu pela objetividade da observação”. Esse movimento sucede ou antecede o Romantismo? Justifique.",
+    "criteria": [
+      "Sucede: é o Realismo.",
+      "Ele reage à subjetividade romântica com observação objetiva."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "Arcadismo."
+      },
+      {
+        "id": "b",
+        "text": "Realismo."
+      },
+      {
+        "id": "c",
+        "text": "Romantismo."
+      },
+      {
+        "id": "d",
+        "text": "Barroco."
+      },
+      {
+        "id": "e",
+        "text": "Modernismo."
+      }
+    ],
+    "pages": [
+      4
+    ],
+    "statement": "This artistic and intellectual movement was not only of epoch-making importance, it was also aware of its importance. It represented one of the most decisive turning points in the history of the European mind, and it was perfectly conscious of its historical rôle. Since the Gothic, the development of sensibility had received no stronger impulse and the artist’s right to follow the call of his feelings and individual disposition had probably never been emphasized with such absoluteness. The rationalism that had been steadily progressing since the Renaissance, and was given a position of dominating importance in the whole civilized world by the enlightenment, suffered the most painful setback in its history. Never since the dissolution of the supernaturalism and traditionalism of the Middle Ages had reason, alertness and sobriety of mind, the will to and the capacity for self-control, been spoken of with such contempt.\n\n(Arnold Hauser. The social history of art, 1999. Adaptado.)\n\nO movimento artístico e intelectual a que o texto se refere é denominado",
+    "statementComplete": true
+  },
+  {
+    "number": 7,
+    "topicId": "por_norma_culta",
+    "subject": "Português",
+    "chapter": "O Léxico em Contexto: Variadas Possibilidades Semânticas",
+    "title": "Artes cínicas",
+    "concept": "Paronímia como recurso de humor; pré-requisito: distinguir palavras parecidas (parônimos) de palavras iguais (homônimos).",
+    "steps": [
+      "O curso esperado seria de Artes Cênicas (teatro). O cartum escreve “Artes Cínicas”, trocando uma única vogal.",
+      "“Cênico” e “cínico” são parônimos: parecidos na forma e no som, diferentes no sentido.",
+      "A segunda cena mostra o que seria esse curso: alguém admite ter enganado e ainda diz que foi para o bem do outro, que é a atitude cínica.",
+      "Não são palavras iguais (homonímia), de mesmo sentido (sinonímia), opostas (antonímia) ou de relação parte-todo/gênero-espécie (hiponímia).",
+      "Alternativa A."
+    ],
+    "trap": "Marcar homonímia por achar que as palavras “soam iguais”; elas diferem numa vogal, o que caracteriza paronímia.",
+    "retrieval": [
+      "Que palavra foi trocada e por qual?",
+      "Qual a diferença entre parônimo e homônimo?"
+    ],
+    "transfer": "Exercício autoral: “O fiscal mediu o cumprimento da sala e elogiou o comprimento das regras.” Que par de parônimos foi trocado?",
+    "criteria": [
+      "Comprimento (medida) e cumprimento (ato de cumprir ou saudação), trocados entre si.",
+      "São palavras parecidas na forma e com sentidos diferentes."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "paronímia."
+      },
+      {
+        "id": "b",
+        "text": "sinonímia."
+      },
+      {
+        "id": "c",
+        "text": "hiponímia."
+      },
+      {
+        "id": "d",
+        "text": "homonímia."
+      },
+      {
+        "id": "e",
+        "text": "antonímia."
+      }
+    ],
+    "pages": [
+      4
+    ],
+    "statement": "Examine o cartum de Richard Bittencourt, conhecido como Fí.\n\n[Cartum em duas cenas. À esquerda, uma moça com uma prancheta pergunta a um homem que espia por uma porta: “AQUI QUE É O CURSO DE ARTES CÍNICAS?”. À direita, um homem de óculos, com a mão no ombro de outro, diz: “SE O ENGANEI? SIM, ENGANEI. MAS FOI PARA O SEU PRÓPRIO BEM.”]\n\n(Richard Bittencourt. Í, fala, Fí, 2022.)\n\nPara obter seu efeito de humor, o cartum mobiliza, sobretudo, o seguinte fenômeno linguístico:",
+    "statementComplete": true
+  },
+  {
+    "number": 8,
+    "topicId": "por_texto",
+    "subject": "Português",
+    "chapter": "Os Dois Níveis da Leitura",
+    "title": "O pai pedante",
+    "concept": "Inferência sobre personagem; pré-requisito: localizar o trecho em que Solange avalia o pai.",
+    "steps": [
+      "A pergunta pede o juízo da própria Solange, que aparece em “Mesmo a Solange reconhece que o pai [...] extrapolava”.",
+      "O que ela reconhece é que ele imitava a linguagem forense que admirava e enchia a fala de “pronomes descabidos”.",
+      "Exibir erudição de forma excessiva e afetada é pedantismo.",
+      "Ele censurava palavras (“censor implacável”), mas isso é dito pelo narrador, não reconhecido por Solange; o trecho não fala de hostilidade, ironia ou tédio.",
+      "Alternativa D."
+    ],
+    "trap": "Marcar autoritário por causa de “censor implacável”, que é avaliação do narrador e não o que Solange reconhece.",
+    "retrieval": [
+      "Qual frase mostra o juízo de Solange sobre o pai?",
+      "Que comportamento linguístico do pai é criticado?"
+    ],
+    "transfer": "Exercício autoral: um colega usa “outrossim” e “destarte” para pedir a caneta emprestada. Que adjetivo caracteriza esse uso da língua?",
+    "criteria": [
+      "Pedante.",
+      "A erudição é exibida fora de contexto, sem necessidade."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "autoritário."
+      },
+      {
+        "id": "b",
+        "text": "hostil."
+      },
+      {
+        "id": "c",
+        "text": "irônico."
+      },
+      {
+        "id": "d",
+        "text": "pedante."
+      },
+      {
+        "id": "e",
+        "text": "enfadonho."
+      }
+    ],
+    "pages": [
+      5
+    ],
+    "statement": "Para responder às questões de 08 a 14, leia o início da crônica “Assepsia vocabular”, do escritor Humberto Werneck, publicada originalmente em 06.05.2012.\n\n1º parágrafo: Solange, a prima que adora falar difícil, vai ficar muito contrariada se você disser que ela é uma chata.\n\n2º parágrafo: Talvez o seja mesmo, admite, sempre impecável na colocação dos pronomes — mas está acima de suas forças tolerar que para qualificá-la se lance mão, ainda que no feminino, de substantivo tão vulgar, assimilando-a ao inseto anopluro da família dos ftiriídeos que tem por habitat preferencial o púbis humano; sim, ele mesmo, o infernal carrapatinho também conhecido como carango, ladro, piolho-das-virilhas, piolho-do-púbis ou piolho-ladro e, entre os cientistas, como Pthirus pubis.\n\n3º parágrafo: A Solange, portanto, em sua solanjal chatice, prefere que a chamem de maçante ou maçadora, como se usava dizer no tempo de seus pais. Quando também se dizia, aliás, que fulano ou fulana era “pau”, mas este a prima não quer que se lhe apliquem.\n\n4º parágrafo: Na casa onde a Solange se criou, já faz tempo, a palavra “chato” fazia companhia aos mais nefandos palavrões na lista daquilo que não se podia dizer. E quem zelava pela assepsia vocabular, censor implacável, era o tio Américo. Mesmo (sublinhado) a Solange reconhece que o pai, serventuário da Justiça, extrapolava na macaqueação da fauna e do jargão forense, que tanto admirava, e até ia além, cravejando sua fala ribombante com profusão de pronomes descabidos.\n\n5º parágrafo: Eu estava lá, meninote, no dia em que um dos primos lhe pediu um par de velhas abotoaduras, pedido que o tio Américo, na cabeceira da mesa, indeferiu nestes termos:\n\n6º parágrafo: — Não lhas dou porque já não lhas tenho, e mesmo que ainda lhas tivesse, não lhas daria!\n\n7º parágrafo: Ousasse alguém, na sua presença, dizer “esculhambar”, palavra que aos ouvidos do pai da Solange remetia a recônditos berloques da anatomia masculina. [...] Já o avô Manuel, natural dos Açores, ao se encaminhar para o banheiro [...], costumava anunciar, sem que lhe houvessem perguntado, que estava indo “dar de corpo”, como se diz em sua terra natal. Em certas regiões do Sul do Brasil, aprendemos depois, a mesma operação se chama — do ponto de vista das calças, imagino — “ir aos pés”.\n\n(Humberto Werneck. Sonhos rebobinados, 2014.)\n\nDepreende-se do quarto parágrafo que a própria Solange considerava seu pai",
+    "statementComplete": true
+  },
+  {
+    "number": 9,
+    "topicId": "por_norma_culta",
+    "subject": "Português",
+    "chapter": "Pronomes",
+    "title": "Tirando os pronomes descabidos",
+    "concept": "Pronome “lhas” (lhe + as) e regência de dar e ter; pré-requisito: saber que só “dar” pede objeto indireto.",
+    "steps": [
+      "“Lhas” junta “lhe” (a ele, o primo) e “as” (as abotoaduras). Só cabe com verbo que tenha objeto direto e indireto.",
+      "“Dar” é transitivo direto e indireto (dar algo a alguém): “lhas dou” e “lhas daria” estão corretos.",
+      "“Ter” só pede objeto direto (ter algo): “lhas tenho” e “lhas tivesse” têm um “lhe” sobrando. Corrigidos, ficam “as tenho” e “as tivesse”.",
+      "A única alternativa que mantém “lhas” com “dar” e usa “as” com “ter” é A.",
+      "Alternativa A."
+    ],
+    "trap": "Tirar todos os “lhas”, como em C, achando que o pronome combinado é o erro em si.",
+    "retrieval": [
+      "Por que “lhas” cabe com “dar” e não com “ter”?",
+      "Quais são os dois pronomes que formam “lhas”?"
+    ],
+    "transfer": "Exercício autoral: corrija, se necessário, “Pediu-me os livros, mas não lhos emprestei porque já não lhos possuo”.",
+    "criteria": [
+      "“...não lhos emprestei porque já não os possuo.”",
+      "“Emprestar” admite objeto indireto (a ele); “possuir” só objeto direto."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "Não lhas dou porque já não as tenho, e mesmo que ainda as tivesse, não lhas daria!"
+      },
+      {
+        "id": "b",
+        "text": "Não as dou porque já não lhas tenho, e mesmo que ainda lhas tivesse, não as daria!"
+      },
+      {
+        "id": "c",
+        "text": "Não as dou porque já não as tenho, e mesmo que ainda lhas tivesse, não as daria!"
+      },
+      {
+        "id": "d",
+        "text": "Não lhas dou porque já não lhas tenho, e mesmo que ainda as tivesse, não as daria!"
+      },
+      {
+        "id": "e",
+        "text": "Não as dou porque já não as tenho, e mesmo que ainda lhas tivesse, não lhas daria!"
+      }
+    ],
+    "pages": [
+      5
+    ],
+    "statement": "Para responder às questões de 08 a 14, leia o início da crônica “Assepsia vocabular”, do escritor Humberto Werneck, publicada originalmente em 06.05.2012.\n\n1º parágrafo: Solange, a prima que adora falar difícil, vai ficar muito contrariada se você disser que ela é uma chata.\n\n2º parágrafo: Talvez o seja mesmo, admite, sempre impecável na colocação dos pronomes — mas está acima de suas forças tolerar que para qualificá-la se lance mão, ainda que no feminino, de substantivo tão vulgar, assimilando-a ao inseto anopluro da família dos ftiriídeos que tem por habitat preferencial o púbis humano; sim, ele mesmo, o infernal carrapatinho também conhecido como carango, ladro, piolho-das-virilhas, piolho-do-púbis ou piolho-ladro e, entre os cientistas, como Pthirus pubis.\n\n3º parágrafo: A Solange, portanto, em sua solanjal chatice, prefere que a chamem de maçante ou maçadora, como se usava dizer no tempo de seus pais. Quando também se dizia, aliás, que fulano ou fulana era “pau”, mas este a prima não quer que se lhe apliquem.\n\n4º parágrafo: Na casa onde a Solange se criou, já faz tempo, a palavra “chato” fazia companhia aos mais nefandos palavrões na lista daquilo que não se podia dizer. E quem zelava pela assepsia vocabular, censor implacável, era o tio Américo. Mesmo (sublinhado) a Solange reconhece que o pai, serventuário da Justiça, extrapolava na macaqueação da fauna e do jargão forense, que tanto admirava, e até ia além, cravejando sua fala ribombante com profusão de pronomes descabidos.\n\n5º parágrafo: Eu estava lá, meninote, no dia em que um dos primos lhe pediu um par de velhas abotoaduras, pedido que o tio Américo, na cabeceira da mesa, indeferiu nestes termos:\n\n6º parágrafo: — Não lhas dou porque já não lhas tenho, e mesmo que ainda lhas tivesse, não lhas daria!\n\n7º parágrafo: Ousasse alguém, na sua presença, dizer “esculhambar”, palavra que aos ouvidos do pai da Solange remetia a recônditos berloques da anatomia masculina. [...] Já o avô Manuel, natural dos Açores, ao se encaminhar para o banheiro [...], costumava anunciar, sem que lhe houvessem perguntado, que estava indo “dar de corpo”, como se diz em sua terra natal. Em certas regiões do Sul do Brasil, aprendemos depois, a mesma operação se chama — do ponto de vista das calças, imagino — “ir aos pés”.\n\n(Humberto Werneck. Sonhos rebobinados, 2014.)\n\nSe fosse reescrita sem os “pronomes descabidos”, a fala do tio Américo assumiria a seguinte redação:",
+    "statementComplete": true
+  },
+  {
+    "number": 10,
+    "topicId": "por_norma_culta",
+    "subject": "Português",
+    "chapter": "O Léxico em Contexto: Variadas Possibilidades Semânticas",
+    "title": "Os sentidos de “mesmo”",
+    "concept": "Polissemia de “mesmo”; pré-requisito: parafrasear cada ocorrência para descobrir o sentido.",
+    "steps": [
+      "No texto: “Mesmo a Solange reconhece”. A paráfrase que funciona é “Até a Solange reconhece”: inclusão de quem menos se esperava.",
+      "Em C, “Mesmo os amigos deixaram de lhe emprestar” = “Até os amigos”: mesma acepção.",
+      "Em A, “mesmo ressentido” = “embora ressentido” (concessão); em B, “foi mesmo” = “de fato”.",
+      "Em D, “hoje mesmo” reforça o momento; em E, “ele mesmo” = “em pessoa”.",
+      "Alternativa C."
+    ],
+    "trap": "Escolher E por ver “mesmo” junto de um nome de pessoa, quando ali ele reforça a identidade e não inclui alguém inesperado.",
+    "retrieval": [
+      "Que paráfrase cabe ao “mesmo” do texto?",
+      "Que sentido “mesmo” tem em A?"
+    ],
+    "transfer": "Exercício autoral: dê o sentido de “mesmo” em “Mesmo cansada, ela terminou a prova” e em “Mesmo o professor errou a conta”.",
+    "criteria": [
+      "Na primeira, concessão (embora cansada).",
+      "Na segunda, inclusão (até o professor)."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "Mesmo ressentido, continuou conversando com ela."
+      },
+      {
+        "id": "b",
+        "text": "Foi mesmo uma notícia que alegrou a todos."
+      },
+      {
+        "id": "c",
+        "text": "Mesmo os amigos deixaram de lhe emprestar dinheiro."
+      },
+      {
+        "id": "d",
+        "text": "Hoje mesmo lhe darei a resposta."
+      },
+      {
+        "id": "e",
+        "text": "Ele mesmo veio receber os convidados."
+      }
+    ],
+    "pages": [
+      5
+    ],
+    "statement": "Para responder às questões de 08 a 14, leia o início da crônica “Assepsia vocabular”, do escritor Humberto Werneck, publicada originalmente em 06.05.2012.\n\n1º parágrafo: Solange, a prima que adora falar difícil, vai ficar muito contrariada se você disser que ela é uma chata.\n\n2º parágrafo: Talvez o seja mesmo, admite, sempre impecável na colocação dos pronomes — mas está acima de suas forças tolerar que para qualificá-la se lance mão, ainda que no feminino, de substantivo tão vulgar, assimilando-a ao inseto anopluro da família dos ftiriídeos que tem por habitat preferencial o púbis humano; sim, ele mesmo, o infernal carrapatinho também conhecido como carango, ladro, piolho-das-virilhas, piolho-do-púbis ou piolho-ladro e, entre os cientistas, como Pthirus pubis.\n\n3º parágrafo: A Solange, portanto, em sua solanjal chatice, prefere que a chamem de maçante ou maçadora, como se usava dizer no tempo de seus pais. Quando também se dizia, aliás, que fulano ou fulana era “pau”, mas este a prima não quer que se lhe apliquem.\n\n4º parágrafo: Na casa onde a Solange se criou, já faz tempo, a palavra “chato” fazia companhia aos mais nefandos palavrões na lista daquilo que não se podia dizer. E quem zelava pela assepsia vocabular, censor implacável, era o tio Américo. Mesmo (sublinhado) a Solange reconhece que o pai, serventuário da Justiça, extrapolava na macaqueação da fauna e do jargão forense, que tanto admirava, e até ia além, cravejando sua fala ribombante com profusão de pronomes descabidos.\n\n5º parágrafo: Eu estava lá, meninote, no dia em que um dos primos lhe pediu um par de velhas abotoaduras, pedido que o tio Américo, na cabeceira da mesa, indeferiu nestes termos:\n\n6º parágrafo: — Não lhas dou porque já não lhas tenho, e mesmo que ainda lhas tivesse, não lhas daria!\n\n7º parágrafo: Ousasse alguém, na sua presença, dizer “esculhambar”, palavra que aos ouvidos do pai da Solange remetia a recônditos berloques da anatomia masculina. [...] Já o avô Manuel, natural dos Açores, ao se encaminhar para o banheiro [...], costumava anunciar, sem que lhe houvessem perguntado, que estava indo “dar de corpo”, como se diz em sua terra natal. Em certas regiões do Sul do Brasil, aprendemos depois, a mesma operação se chama — do ponto de vista das calças, imagino — “ir aos pés”.\n\n(Humberto Werneck. Sonhos rebobinados, 2014.)\n\nO termo sublinhado no quarto parágrafo da crônica está empregado na mesma acepção daquele sublinhado em:\n\n(Nas alternativas, o termo sublinhado é “Mesmo”/“mesmo”.)",
+    "statementComplete": true
+  },
+  {
+    "number": 11,
+    "topicId": "por_sintaxe",
+    "subject": "Português",
+    "chapter": "Orações Adverbiais",
+    "title": "Sem que ninguém perguntasse",
+    "concept": "Oração com “sem que” de valor concessivo; pré-requisito: parafrasear com “embora”.",
+    "steps": [
+      "“Sem que” pode indicar condição ou concessão; o contexto decide.",
+      "Paráfrase: “costumava anunciar, embora ninguém lhe tivesse perguntado”. O anúncio acontece apesar de não haver pergunta: concessão.",
+      "Não é condição, porque a frase não diz que ele anunciaria só se não perguntassem; o fato já está dado (“houvessem perguntado”, no passado).",
+      "Também não há causa, comparação ou consequência ligando as duas orações.",
+      "Alternativa E."
+    ],
+    "trap": "Marcar condição por decorar “sem que” como conjunção condicional, sem testar a paráfrase.",
+    "retrieval": [
+      "Que conjunção substitui “sem que” aqui sem mudar o sentido?",
+      "Por que não é condição?"
+    ],
+    "transfer": "Exercício autoral: classifique “sem que” em “Não sairá sem que termine a lição” e em “Saiu sem que ninguém notasse”.",
+    "criteria": [
+      "Na primeira, condição (a menos que termine).",
+      "Na segunda, concessão (embora ninguém notasse)."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "condição."
+      },
+      {
+        "id": "b",
+        "text": "causa."
+      },
+      {
+        "id": "c",
+        "text": "comparação."
+      },
+      {
+        "id": "d",
+        "text": "consequência."
+      },
+      {
+        "id": "e",
+        "text": "concessão."
+      }
+    ],
+    "pages": [
+      5
+    ],
+    "statement": "Para responder às questões de 08 a 14, leia o início da crônica “Assepsia vocabular”, do escritor Humberto Werneck, publicada originalmente em 06.05.2012.\n\n1º parágrafo: Solange, a prima que adora falar difícil, vai ficar muito contrariada se você disser que ela é uma chata.\n\n2º parágrafo: Talvez o seja mesmo, admite, sempre impecável na colocação dos pronomes — mas está acima de suas forças tolerar que para qualificá-la se lance mão, ainda que no feminino, de substantivo tão vulgar, assimilando-a ao inseto anopluro da família dos ftiriídeos que tem por habitat preferencial o púbis humano; sim, ele mesmo, o infernal carrapatinho também conhecido como carango, ladro, piolho-das-virilhas, piolho-do-púbis ou piolho-ladro e, entre os cientistas, como Pthirus pubis.\n\n3º parágrafo: A Solange, portanto, em sua solanjal chatice, prefere que a chamem de maçante ou maçadora, como se usava dizer no tempo de seus pais. Quando também se dizia, aliás, que fulano ou fulana era “pau”, mas este a prima não quer que se lhe apliquem.\n\n4º parágrafo: Na casa onde a Solange se criou, já faz tempo, a palavra “chato” fazia companhia aos mais nefandos palavrões na lista daquilo que não se podia dizer. E quem zelava pela assepsia vocabular, censor implacável, era o tio Américo. Mesmo (sublinhado) a Solange reconhece que o pai, serventuário da Justiça, extrapolava na macaqueação da fauna e do jargão forense, que tanto admirava, e até ia além, cravejando sua fala ribombante com profusão de pronomes descabidos.\n\n5º parágrafo: Eu estava lá, meninote, no dia em que um dos primos lhe pediu um par de velhas abotoaduras, pedido que o tio Américo, na cabeceira da mesa, indeferiu nestes termos:\n\n6º parágrafo: — Não lhas dou porque já não lhas tenho, e mesmo que ainda lhas tivesse, não lhas daria!\n\n7º parágrafo: Ousasse alguém, na sua presença, dizer “esculhambar”, palavra que aos ouvidos do pai da Solange remetia a recônditos berloques da anatomia masculina. [...] Já o avô Manuel, natural dos Açores, ao se encaminhar para o banheiro [...], costumava anunciar, sem que lhe houvessem perguntado, que estava indo “dar de corpo”, como se diz em sua terra natal. Em certas regiões do Sul do Brasil, aprendemos depois, a mesma operação se chama — do ponto de vista das calças, imagino — “ir aos pés”.\n\n(Humberto Werneck. Sonhos rebobinados, 2014.)\n\n“Já o avô Manuel [...] costumava anunciar, sem que lhe houvessem perguntado, que estava indo ‘dar de corpo’” (7º parágrafo)\n\nNo contexto em que se insere, a oração sublinhada (“sem que lhe houvessem perguntado”) expressa ideia de",
+    "statementComplete": true
+  },
+  {
+    "number": 12,
+    "topicId": "por_norma_culta",
+    "subject": "Português",
+    "chapter": "Pronomes",
+    "title": "A quem cada pronome se refere",
+    "concept": "Referência de pronomes relativos e pessoais; pré-requisito: achar o antecedente imediato.",
+    "steps": [
+      "O primeiro “que” vem logo depois de “no dia em”: é relativo, retoma “dia” (o dia em que o pedido ocorreu).",
+      "“Lhe” é o objeto indireto de “pediu”: o primo pediu a alguém, e esse alguém é o tio Américo, que depois indefere o pedido.",
+      "O segundo “que” vem depois de “pedido”: é relativo e retoma “pedido”, objeto de “indeferiu”.",
+      "A sequência é dia, tio Américo e pedido.",
+      "Alternativa B."
+    ],
+    "trap": "Ligar “lhe” a “um dos primos”, que é o sujeito de “pediu”; o pronome indica a quem se pediu.",
+    "retrieval": [
+      "Qual é a função de “lhe” em relação a “pediu”?",
+      "Que palavra vem imediatamente antes de cada “que”?"
+    ],
+    "transfer": "Exercício autoral: em “Lembro a tarde em que a vizinha lhe ofereceu o bolo, oferta que meu avô recusou”, indique a referência de “que”, “lhe” e “que”.",
+    "criteria": [
+      "“tarde”, “meu avô” e “oferta”.",
+      "Os relativos retomam o termo anterior; “lhe” indica a quem se ofereceu."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "“um dos primos”, “um par de velhas abotoaduras” e “pedido”."
+      },
+      {
+        "id": "b",
+        "text": "“dia”, “tio Américo” e “pedido”."
+      },
+      {
+        "id": "c",
+        "text": "“dia”, “um dos primos” e “pedido”."
+      },
+      {
+        "id": "d",
+        "text": "“um dos primos”, “tio Américo” e “pedido”."
+      },
+      {
+        "id": "e",
+        "text": "“dia”, “um par de velhas abotoaduras” e “tio Américo”."
+      }
+    ],
+    "pages": [
+      6
+    ],
+    "statement": "Para responder às questões de 08 a 14, leia o início da crônica “Assepsia vocabular”, do escritor Humberto Werneck, publicada originalmente em 06.05.2012.\n\n1º parágrafo: Solange, a prima que adora falar difícil, vai ficar muito contrariada se você disser que ela é uma chata.\n\n2º parágrafo: Talvez o seja mesmo, admite, sempre impecável na colocação dos pronomes — mas está acima de suas forças tolerar que para qualificá-la se lance mão, ainda que no feminino, de substantivo tão vulgar, assimilando-a ao inseto anopluro da família dos ftiriídeos que tem por habitat preferencial o púbis humano; sim, ele mesmo, o infernal carrapatinho também conhecido como carango, ladro, piolho-das-virilhas, piolho-do-púbis ou piolho-ladro e, entre os cientistas, como Pthirus pubis.\n\n3º parágrafo: A Solange, portanto, em sua solanjal chatice, prefere que a chamem de maçante ou maçadora, como se usava dizer no tempo de seus pais. Quando também se dizia, aliás, que fulano ou fulana era “pau”, mas este a prima não quer que se lhe apliquem.\n\n4º parágrafo: Na casa onde a Solange se criou, já faz tempo, a palavra “chato” fazia companhia aos mais nefandos palavrões na lista daquilo que não se podia dizer. E quem zelava pela assepsia vocabular, censor implacável, era o tio Américo. Mesmo (sublinhado) a Solange reconhece que o pai, serventuário da Justiça, extrapolava na macaqueação da fauna e do jargão forense, que tanto admirava, e até ia além, cravejando sua fala ribombante com profusão de pronomes descabidos.\n\n5º parágrafo: Eu estava lá, meninote, no dia em que um dos primos lhe pediu um par de velhas abotoaduras, pedido que o tio Américo, na cabeceira da mesa, indeferiu nestes termos:\n\n6º parágrafo: — Não lhas dou porque já não lhas tenho, e mesmo que ainda lhas tivesse, não lhas daria!\n\n7º parágrafo: Ousasse alguém, na sua presença, dizer “esculhambar”, palavra que aos ouvidos do pai da Solange remetia a recônditos berloques da anatomia masculina. [...] Já o avô Manuel, natural dos Açores, ao se encaminhar para o banheiro [...], costumava anunciar, sem que lhe houvessem perguntado, que estava indo “dar de corpo”, como se diz em sua terra natal. Em certas regiões do Sul do Brasil, aprendemos depois, a mesma operação se chama — do ponto de vista das calças, imagino — “ir aos pés”.\n\n(Humberto Werneck. Sonhos rebobinados, 2014.)\n\n“Eu estava lá, meninote, no dia em que (sublinhado) um dos primos lhe (sublinhado) pediu um par de velhas abotoaduras, pedido que (sublinhado) o tio Américo, na cabeceira da mesa, indeferiu nestes termos:” (5º parágrafo)\n\nOs termos sublinhados nesse trecho referem-se, respectivamente, a",
+    "statementComplete": true
+  },
+  {
+    "number": 13,
+    "topicId": "por_sintaxe",
+    "subject": "Português",
+    "chapter": "Vozes Verbais",
+    "title": "O “se” que apassiva",
+    "concept": "Voz passiva sintética; pré-requisito: converter para a passiva analítica para testar.",
+    "steps": [
+      "Pronome apassivador acompanha verbo transitivo direto e permite reescrever na passiva analítica.",
+      "Em C, “daquilo que não se podia dizer” = “daquilo que não podia ser dito”: o “se” apassiva, e “que” (aquilo) é o sujeito paciente.",
+      "Em B, “se” é conjunção condicional; em E, “se encaminhar” é verbo pronominal (o “se” é parte do verbo).",
+      "Em A e D o termo sublinhado é “lhe”, pronome oblíquo de objeto indireto, não “se”.",
+      "Alternativa C."
+    ],
+    "trap": "Marcar E porque ali há um “se” junto ao verbo, sem testar a passiva: “ser encaminhado para o banheiro” não equivale ao original.",
+    "retrieval": [
+      "Como se transforma o trecho de C em passiva analítica?",
+      "Por que o “se” de E não é apassivador?"
+    ],
+    "transfer": "Exercício autoral: classifique o “se” em “Alugam-se salas” e em “Ela se penteou”.",
+    "criteria": [
+      "Em “Alugam-se salas”, apassivador (salas são alugadas).",
+      "Em “Ela se penteou”, pronome reflexivo."
+    ],
+    "difficulty": "hard",
+    "options": [
+      {
+        "id": "a",
+        "text": "“Já o avô Manuel, natural dos Açores, ao se encaminhar para o banheiro [...], costumava anunciar, sem que lhe (sublinhado) houvessem perguntado, que estava indo ‘dar de corpo’” (7º parágrafo)."
+      },
+      {
+        "id": "b",
+        "text": "“Solange, a prima que adora falar difícil, vai ficar muito contrariada se (sublinhado) você disser que ela é uma chata” (1º parágrafo)."
+      },
+      {
+        "id": "c",
+        "text": "“Na casa onde a Solange se criou, já faz tempo, a palavra ‘chato’ fazia companhia aos mais nefandos palavrões na lista daquilo que não se (sublinhado) podia dizer” (4º parágrafo)."
+      },
+      {
+        "id": "d",
+        "text": "“Quando também se dizia, aliás, que fulano ou fulana era ‘pau’, mas este a prima não quer que se lhe (sublinhado) apliquem” (3º parágrafo)."
+      },
+      {
+        "id": "e",
+        "text": "“Já o avô Manuel, natural dos Açores, ao se (sublinhado) encaminhar para o banheiro [...], costumava anunciar, sem que lhe houvessem perguntado, que estava indo ‘dar de corpo’” (7º parágrafo)."
+      }
+    ],
+    "pages": [
+      6
+    ],
+    "statement": "Para responder às questões de 08 a 14, leia o início da crônica “Assepsia vocabular”, do escritor Humberto Werneck, publicada originalmente em 06.05.2012.\n\n1º parágrafo: Solange, a prima que adora falar difícil, vai ficar muito contrariada se você disser que ela é uma chata.\n\n2º parágrafo: Talvez o seja mesmo, admite, sempre impecável na colocação dos pronomes — mas está acima de suas forças tolerar que para qualificá-la se lance mão, ainda que no feminino, de substantivo tão vulgar, assimilando-a ao inseto anopluro da família dos ftiriídeos que tem por habitat preferencial o púbis humano; sim, ele mesmo, o infernal carrapatinho também conhecido como carango, ladro, piolho-das-virilhas, piolho-do-púbis ou piolho-ladro e, entre os cientistas, como Pthirus pubis.\n\n3º parágrafo: A Solange, portanto, em sua solanjal chatice, prefere que a chamem de maçante ou maçadora, como se usava dizer no tempo de seus pais. Quando também se dizia, aliás, que fulano ou fulana era “pau”, mas este a prima não quer que se lhe apliquem.\n\n4º parágrafo: Na casa onde a Solange se criou, já faz tempo, a palavra “chato” fazia companhia aos mais nefandos palavrões na lista daquilo que não se podia dizer. E quem zelava pela assepsia vocabular, censor implacável, era o tio Américo. Mesmo (sublinhado) a Solange reconhece que o pai, serventuário da Justiça, extrapolava na macaqueação da fauna e do jargão forense, que tanto admirava, e até ia além, cravejando sua fala ribombante com profusão de pronomes descabidos.\n\n5º parágrafo: Eu estava lá, meninote, no dia em que um dos primos lhe pediu um par de velhas abotoaduras, pedido que o tio Américo, na cabeceira da mesa, indeferiu nestes termos:\n\n6º parágrafo: — Não lhas dou porque já não lhas tenho, e mesmo que ainda lhas tivesse, não lhas daria!\n\n7º parágrafo: Ousasse alguém, na sua presença, dizer “esculhambar”, palavra que aos ouvidos do pai da Solange remetia a recônditos berloques da anatomia masculina. [...] Já o avô Manuel, natural dos Açores, ao se encaminhar para o banheiro [...], costumava anunciar, sem que lhe houvessem perguntado, que estava indo “dar de corpo”, como se diz em sua terra natal. Em certas regiões do Sul do Brasil, aprendemos depois, a mesma operação se chama — do ponto de vista das calças, imagino — “ir aos pés”.\n\n(Humberto Werneck. Sonhos rebobinados, 2014.)\n\nEstá empregado como pronome apassivador o termo sublinhado em:",
+    "statementComplete": true
+  },
+  {
+    "number": 14,
+    "topicId": "por_norma_culta",
+    "subject": "Português",
+    "chapter": "Tipos de Discurso",
+    "title": "A fala do tio no discurso indireto",
+    "concept": "Correlação de tempos na passagem ao discurso indireto; pré-requisito: recuar o presente para o pretérito imperfeito.",
+    "steps": [
+      "Com verbo de dizer no passado (“o tio disse que...”), o presente do indicativo recua para o pretérito imperfeito.",
+      "“Dou” vira “dava” e “tenho” vira “tinha”: “disse que não lhas dava porque já não as tinha”.",
+      "“Tivesse” (imperfeito do subjuntivo) e “daria” (futuro do pretérito) já estão no passado e permanecem: “e que, mesmo que ainda as tivesse, não lhas daria”.",
+      "Mudam só “dou” e “tenho”.",
+      "Alternativa A."
+    ],
+    "trap": "Alterar também “daria”, supondo que todo verbo muda na transposição.",
+    "retrieval": [
+      "Para que tempo vai o presente do indicativo no discurso indireto?",
+      "Por que “tivesse” e “daria” não mudam?"
+    ],
+    "transfer": "Exercício autoral: passe para o discurso indireto: “— Eu vou se você for”, disse ela.",
+    "criteria": [
+      "Ela disse que ia se ele fosse.",
+      "“Vou” recua para “ia”; “for” (futuro do subjuntivo) vai para “fosse”."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "“dou” e “tenho”, apenas."
+      },
+      {
+        "id": "b",
+        "text": "“tivesse” e “daria”, apenas."
+      },
+      {
+        "id": "c",
+        "text": "“dou”, “tenho” e “tivesse”, apenas."
+      },
+      {
+        "id": "d",
+        "text": "“dou”, “tenho”, “tivesse” e “daria”."
+      },
+      {
+        "id": "e",
+        "text": "“dou” e “daria”, apenas."
+      }
+    ],
+    "pages": [
+      6
+    ],
+    "statement": "Para responder às questões de 08 a 14, leia o início da crônica “Assepsia vocabular”, do escritor Humberto Werneck, publicada originalmente em 06.05.2012.\n\n1º parágrafo: Solange, a prima que adora falar difícil, vai ficar muito contrariada se você disser que ela é uma chata.\n\n2º parágrafo: Talvez o seja mesmo, admite, sempre impecável na colocação dos pronomes — mas está acima de suas forças tolerar que para qualificá-la se lance mão, ainda que no feminino, de substantivo tão vulgar, assimilando-a ao inseto anopluro da família dos ftiriídeos que tem por habitat preferencial o púbis humano; sim, ele mesmo, o infernal carrapatinho também conhecido como carango, ladro, piolho-das-virilhas, piolho-do-púbis ou piolho-ladro e, entre os cientistas, como Pthirus pubis.\n\n3º parágrafo: A Solange, portanto, em sua solanjal chatice, prefere que a chamem de maçante ou maçadora, como se usava dizer no tempo de seus pais. Quando também se dizia, aliás, que fulano ou fulana era “pau”, mas este a prima não quer que se lhe apliquem.\n\n4º parágrafo: Na casa onde a Solange se criou, já faz tempo, a palavra “chato” fazia companhia aos mais nefandos palavrões na lista daquilo que não se podia dizer. E quem zelava pela assepsia vocabular, censor implacável, era o tio Américo. Mesmo (sublinhado) a Solange reconhece que o pai, serventuário da Justiça, extrapolava na macaqueação da fauna e do jargão forense, que tanto admirava, e até ia além, cravejando sua fala ribombante com profusão de pronomes descabidos.\n\n5º parágrafo: Eu estava lá, meninote, no dia em que um dos primos lhe pediu um par de velhas abotoaduras, pedido que o tio Américo, na cabeceira da mesa, indeferiu nestes termos:\n\n6º parágrafo: — Não lhas dou porque já não lhas tenho, e mesmo que ainda lhas tivesse, não lhas daria!\n\n7º parágrafo: Ousasse alguém, na sua presença, dizer “esculhambar”, palavra que aos ouvidos do pai da Solange remetia a recônditos berloques da anatomia masculina. [...] Já o avô Manuel, natural dos Açores, ao se encaminhar para o banheiro [...], costumava anunciar, sem que lhe houvessem perguntado, que estava indo “dar de corpo”, como se diz em sua terra natal. Em certas regiões do Sul do Brasil, aprendemos depois, a mesma operação se chama — do ponto de vista das calças, imagino — “ir aos pés”.\n\n(Humberto Werneck. Sonhos rebobinados, 2014.)\n\n“— Não lhas dou porque já não lhas tenho, e mesmo que ainda lhas tivesse, não lhas daria!” (6º parágrafo)\n\nAo se transpor a fala do tio Américo para o discurso indireto, os seguintes verbos deverão sofrer alteração em sua forma:",
+    "statementComplete": true
+  },
+  {
+    "number": 15,
+    "topicId": "por_sintaxe",
+    "subject": "Português",
+    "chapter": "Vozes Verbais",
+    "title": "Mudar de assunto mudando a voz",
+    "concept": "Humor por troca de voz verbal; pré-requisito: reconhecer ativa e passiva em inglês.",
+    "steps": [
+      "“Change the subject” significa “mudar de assunto”, mas “subject” também é “sujeito” da oração.",
+      "O primeiro homem entende literalmente: troca o sujeito da frase. “You” (sujeito na voz ativa) sai, e “Rome” passa a sujeito na voz passiva: “Rome needs to be abandoned by you”.",
+      "O conteúdo da exigência continua idêntico; só mudou a voz verbal. A graça está nesse duplo sentido, que depende de saber transformar ativa em passiva.",
+      "Regência, concordância e modos verbais não explicam a troca de sujeito.",
+      "Alternativa D."
+    ],
+    "trap": "Ficar no sentido comum de “change the subject” e não perceber que a resposta brinca com o sujeito gramatical.",
+    "retrieval": [
+      "Quais os dois sentidos de “subject”?",
+      "Qual é o sujeito em cada fala do primeiro homem?"
+    ],
+    "transfer": "Exercício autoral: passe “The committee rejected the proposal” para a voz passiva e indique o novo sujeito.",
+    "criteria": [
+      "“The proposal was rejected by the committee.”",
+      "O novo sujeito é “the proposal”."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "regência verbal."
+      },
+      {
+        "id": "b",
+        "text": "concordância nominal."
+      },
+      {
+        "id": "c",
+        "text": "modos verbais."
+      },
+      {
+        "id": "d",
+        "text": "vozes verbais."
+      },
+      {
+        "id": "e",
+        "text": "regência nominal."
+      }
+    ],
+    "pages": [
+      6
+    ],
+    "statement": "Examine o meme, publicado pelo perfil @classicalcringe no Instagram, em 30.01.2025.\n\n[Meme sobre mosaico romano: dois homens de túnica conversam sentados. O primeiro diz: “You need to abandon Rome immediately!”. O segundo responde: “Let’s change the subject”. O primeiro, então, diz: “Rome needs to be abandoned by you immediately!”]\n\nA compreensão do humor do meme demanda o conhecimento do seguinte tópico gramatical:",
+    "statementComplete": true
+  },
+  {
+    "number": 16,
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Taxonomy and Terminology",
+    "title": "O propósito do texto",
+    "concept": "Ideia central de texto jornalístico; pré-requisito: ler título e conclusão do 2º parágrafo.",
+    "steps": [
+      "O título diz que um novo tipo de música brasileira está “poised for a global boom”: pronto para estourar no mundo.",
+      "O 2º parágrafo descarta o sertanejo (“little export potential”) e conclui que o funk é “the genre that could go global”.",
+      "O 3º parágrafo apresenta o funk ao leitor estrangeiro. O propósito é mostrar o potencial global do funk.",
+      "B exagera (“already achieved”): o texto fala de potencial, não de domínio já alcançado; A, D e E contrariam o texto.",
+      "Alternativa C."
+    ],
+    "trap": "Marcar B, ignorando que “could go global” e “poised for” indicam possibilidade futura.",
+    "retrieval": [
+      "Que expressão do título indica possibilidade?",
+      "Por que o sertanejo é descartado?"
+    ],
+    "transfer": "Exercício autoral: um texto se chama “Electric scooters are set to take over Brazilian cities”. O texto afirma que isso já aconteceu? Justifique.",
+    "criteria": [
+      "Não.",
+      "“Are set to” indica algo previsto ou iminente, não consumado."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "create a global market for the sertanejo genre of music."
+      },
+      {
+        "id": "b",
+        "text": "argue that Brazilian funk has already achieved global dominance."
+      },
+      {
+        "id": "c",
+        "text": "show that funk genre has the potential to become a worldwide success."
+      },
+      {
+        "id": "d",
+        "text": "discuss the globalisation of bossa nova as representative of Brazilian music."
+      },
+      {
+        "id": "e",
+        "text": "present sertanejo as the successor of bossa nova and samba music."
+      }
+    ],
+    "pages": [
+      7
+    ],
+    "statement": "Leia o texto para responder às questões de 16 a 21.\n\nA new kind of Brazilian music is poised for a global boom\n\nThe world is watching Brazil after the country won its first Oscar for “I’m Still Here”, a film set in Rio de Janeiro during the dictatorship in the 1970s. The film’s smooth soundtrack feeds into foreigners’ imagination of Brazil as a country where samba and bossa nova bands croon jazzy songs on sandy boardwalks. But this image is out of date. Modern Brazilians prefer sertanejo, a bouncing country genre, and funk, a style that emerged from Rio’s favelas.\n\nSertanejo has been the most listened-to genre on Brazilian radio and streaming platforms for a decade. Its ascent reflects changes in Brazil’s economy, which used to be based on manufacturing but is now driven by agriculture. “Most music producers in Brazil used to be based in Rio,” says Leo Morel of Midia Research, a market-research firm. But as agriculture became more important, “rural states started winning a voice”. Sertanejo singers’ themes are cattle, beer and American pickup trucks. In 2003 the genre accounted for 15 of the 100 most-played songs on Brazilian radio; in 2022 that figure was 76. But, despite this dominance, sertanejo has little export potential. Few artists care about going global, says Mr Morel. That leaves funk (which Brazilians pronounce as “funky”) as the genre that could go global and alter Brazil’s brand.\n\nBrazilian funk emerged in the late 1980s, inspired by Miami bass and electro-funk, two sub-genres of American hip-hop that incorporate electronic drums. Brazilians made funk their own by speeding up the underlying rhythms. Where hip-hop or reggaeton, the genre popularised in Puerto Rico, run at around 90 beats per minute, funk races along at 130 or more. Brazilians have developed a sub-culture around the genre, including weekly baile funk (dance parties) in favelas, with moves like the acrobatic passinho for men, which involves elaborate footwork, and the rebolada for women, a paced variant of twerking.\n\n(www.economist.com, 06.03.2025. Adaptado.)\n\nThe main purpose of the text is to",
+    "statementComplete": true
+  },
+  {
+    "number": 17,
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Taxonomy and Terminology",
+    "title": "Que música é a nova?",
+    "concept": "Referência no título; pré-requisito: acompanhar a progressão do texto até o fim do 2º parágrafo.",
+    "steps": [
+      "O título só se esclarece no fim do 2º parágrafo: “That leaves funk [...] as the genre that could go global”.",
+      "Samba e bossa nova são a imagem antiga (“out of date”); o sertanejo domina dentro do país, mas tem pouco potencial de exportação.",
+      "Hip-hop é gênero americano, citado como uma das origens do funk.",
+      "A nova música pronta para o boom global é o funk.",
+      "Alternativa A."
+    ],
+    "trap": "Marcar sertanejo porque é o gênero mais ouvido no Brasil, confundindo popularidade interna com potencial global.",
+    "retrieval": [
+      "Onde o texto identifica a música do título?",
+      "Por que não é o sertanejo?"
+    ],
+    "transfer": "Exercício autoral: num texto, “this old-fashioned approach” retoma um método descrito antes. Que estratégia de leitura localiza o referente?",
+    "criteria": [
+      "Procurar no trecho anterior o termo que a expressão resume.",
+      "Conferir se o referente combina com o sentido da expressão."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "funk."
+      },
+      {
+        "id": "b",
+        "text": "samba."
+      },
+      {
+        "id": "c",
+        "text": "hip-hop."
+      },
+      {
+        "id": "d",
+        "text": "sertanejo."
+      },
+      {
+        "id": "e",
+        "text": "bossa nova."
+      }
+    ],
+    "pages": [
+      7
+    ],
+    "statement": "Leia o texto para responder às questões de 16 a 21.\n\nA new kind of Brazilian music is poised for a global boom\n\nThe world is watching Brazil after the country won its first Oscar for “I’m Still Here”, a film set in Rio de Janeiro during the dictatorship in the 1970s. The film’s smooth soundtrack feeds into foreigners’ imagination of Brazil as a country where samba and bossa nova bands croon jazzy songs on sandy boardwalks. But this image is out of date. Modern Brazilians prefer sertanejo, a bouncing country genre, and funk, a style that emerged from Rio’s favelas.\n\nSertanejo has been the most listened-to genre on Brazilian radio and streaming platforms for a decade. Its ascent reflects changes in Brazil’s economy, which used to be based on manufacturing but is now driven by agriculture. “Most music producers in Brazil used to be based in Rio,” says Leo Morel of Midia Research, a market-research firm. But as agriculture became more important, “rural states started winning a voice”. Sertanejo singers’ themes are cattle, beer and American pickup trucks. In 2003 the genre accounted for 15 of the 100 most-played songs on Brazilian radio; in 2022 that figure was 76. But, despite this dominance, sertanejo has little export potential. Few artists care about going global, says Mr Morel. That leaves funk (which Brazilians pronounce as “funky”) as the genre that could go global and alter Brazil’s brand.\n\nBrazilian funk emerged in the late 1980s, inspired by Miami bass and electro-funk, two sub-genres of American hip-hop that incorporate electronic drums. Brazilians made funk their own by speeding up the underlying rhythms. Where hip-hop or reggaeton, the genre popularised in Puerto Rico, run at around 90 beats per minute, funk races along at 130 or more. Brazilians have developed a sub-culture around the genre, including weekly baile funk (dance parties) in favelas, with moves like the acrobatic passinho for men, which involves elaborate footwork, and the rebolada for women, a paced variant of twerking.\n\n(www.economist.com, 06.03.2025. Adaptado.)\n\nIn the title of the text “A new kind of Brazilian music is poised for a global boom”, the underlined phrase (“A new kind of Brazilian music”) refers to",
+    "statementComplete": true
+  },
+  {
+    "number": 18,
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Taxonomy and Terminology",
+    "title": "Por que o filme aparece",
+    "concept": "Função de exemplo na abertura; pré-requisito: ligar o filme à “imagem” que o texto critica.",
+    "steps": [
+      "O filme entra para mostrar que o mundo está olhando para o Brasil, e logo o texto fala da trilha sonora.",
+      "A trilha “feeds into foreigners’ imagination”: alimenta a imagem estrangeira de um Brasil de samba e bossa nova.",
+      "Em seguida o texto diz que essa imagem está ultrapassada. A menção serve para apresentar o que os estrangeiros acham ser a música brasileira.",
+      "A, B, C e D trazem dados soltos ou inventados (o texto não fala de praias como cenário do filme nem de estilo country).",
+      "Alternativa E."
+    ],
+    "trap": "Marcar C por conhecer o tema do filme, quando o texto não o cita por causa da ditadura.",
+    "retrieval": [
+      "Que elemento do filme o texto destaca?",
+      "Que imagem essa trilha alimenta?"
+    ],
+    "transfer": "Exercício autoral: um texto começa citando um anúncio de café com fazendas idílicas e depois diz “but this image is out of date”. Qual a função do anúncio?",
+    "criteria": [
+      "Apresentar a visão comum que o texto vai corrigir.",
+      "Serve de contraponto à realidade descrita depois."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "its huge success among viewers made it win an Oscar for the first time."
+      },
+      {
+        "id": "b",
+        "text": "its setting in Rio de Janeiro produced a pleasant image of Brazilian sandy beaches."
+      },
+      {
+        "id": "c",
+        "text": "it exposes the dictatorship cruel actions that happened in Brazil in the 1970s."
+      },
+      {
+        "id": "d",
+        "text": "its beach culture along with country style are what foreigners seek in Brazil."
+      },
+      {
+        "id": "e",
+        "text": "its soundtrack represents what foreigners believe to be the most popular Brazilian music."
+      }
+    ],
+    "pages": [
+      7
+    ],
+    "statement": "Leia o texto para responder às questões de 16 a 21.\n\nA new kind of Brazilian music is poised for a global boom\n\nThe world is watching Brazil after the country won its first Oscar for “I’m Still Here”, a film set in Rio de Janeiro during the dictatorship in the 1970s. The film’s smooth soundtrack feeds into foreigners’ imagination of Brazil as a country where samba and bossa nova bands croon jazzy songs on sandy boardwalks. But this image is out of date. Modern Brazilians prefer sertanejo, a bouncing country genre, and funk, a style that emerged from Rio’s favelas.\n\nSertanejo has been the most listened-to genre on Brazilian radio and streaming platforms for a decade. Its ascent reflects changes in Brazil’s economy, which used to be based on manufacturing but is now driven by agriculture. “Most music producers in Brazil used to be based in Rio,” says Leo Morel of Midia Research, a market-research firm. But as agriculture became more important, “rural states started winning a voice”. Sertanejo singers’ themes are cattle, beer and American pickup trucks. In 2003 the genre accounted for 15 of the 100 most-played songs on Brazilian radio; in 2022 that figure was 76. But, despite this dominance, sertanejo has little export potential. Few artists care about going global, says Mr Morel. That leaves funk (which Brazilians pronounce as “funky”) as the genre that could go global and alter Brazil’s brand.\n\nBrazilian funk emerged in the late 1980s, inspired by Miami bass and electro-funk, two sub-genres of American hip-hop that incorporate electronic drums. Brazilians made funk their own by speeding up the underlying rhythms. Where hip-hop or reggaeton, the genre popularised in Puerto Rico, run at around 90 beats per minute, funk races along at 130 or more. Brazilians have developed a sub-culture around the genre, including weekly baile funk (dance parties) in favelas, with moves like the acrobatic passinho for men, which involves elaborate footwork, and the rebolada for women, a paced variant of twerking.\n\n(www.economist.com, 06.03.2025. Adaptado.)\n\nThe first paragraph mentions the film “I’m Still Here” because",
+    "statementComplete": true
+  },
+  {
+    "number": 19,
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Taxonomy and Terminology",
+    "title": "A ascensão do sertanejo",
+    "concept": "Relação causal em texto expositivo; pré-requisito: identificar “reflects changes in”.",
+    "steps": [
+      "O texto diz: “Its ascent reflects changes in Brazil’s economy, which used to be based on manufacturing but is now driven by agriculture.”",
+      "Manufacturing = produção industrial; a mudança para a agricultura deu voz aos estados rurais.",
+      "A contraria o texto: Rio deixou de concentrar os produtores.",
+      "Cerveja e picapes são temas das letras, não a causa da popularidade; D e E não aparecem.",
+      "Alternativa B."
+    ],
+    "trap": "Marcar C por confundir os temas das canções com a explicação do sucesso.",
+    "retrieval": [
+      "Que palavra do texto equivale a “industrial production”?",
+      "Que papel têm cerveja e picapes no parágrafo?"
+    ],
+    "transfer": "Exercício autoral: “The rise of streaming reflects cheaper mobile data.” Qual é a causa e qual é o efeito?",
+    "criteria": [
+      "Causa: dados móveis mais baratos.",
+      "Efeito: crescimento do streaming."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "the consolidation of Rio de Janeiro as the music producing hub."
+      },
+      {
+        "id": "b",
+        "text": "a shift in the economy focus, from industrial production to agriculture."
+      },
+      {
+        "id": "c",
+        "text": "the influence of the American country style, such as drinking beer and driving pickup trucks."
+      },
+      {
+        "id": "d",
+        "text": "the similarities among most global country music, especially the American one."
+      },
+      {
+        "id": "e",
+        "text": "people’s fascination for the ordinary ancient rural way of life."
+      }
+    ],
+    "pages": [
+      8
+    ],
+    "statement": "Leia o texto para responder às questões de 16 a 21.\n\nA new kind of Brazilian music is poised for a global boom\n\nThe world is watching Brazil after the country won its first Oscar for “I’m Still Here”, a film set in Rio de Janeiro during the dictatorship in the 1970s. The film’s smooth soundtrack feeds into foreigners’ imagination of Brazil as a country where samba and bossa nova bands croon jazzy songs on sandy boardwalks. But this image is out of date. Modern Brazilians prefer sertanejo, a bouncing country genre, and funk, a style that emerged from Rio’s favelas.\n\nSertanejo has been the most listened-to genre on Brazilian radio and streaming platforms for a decade. Its ascent reflects changes in Brazil’s economy, which used to be based on manufacturing but is now driven by agriculture. “Most music producers in Brazil used to be based in Rio,” says Leo Morel of Midia Research, a market-research firm. But as agriculture became more important, “rural states started winning a voice”. Sertanejo singers’ themes are cattle, beer and American pickup trucks. In 2003 the genre accounted for 15 of the 100 most-played songs on Brazilian radio; in 2022 that figure was 76. But, despite this dominance, sertanejo has little export potential. Few artists care about going global, says Mr Morel. That leaves funk (which Brazilians pronounce as “funky”) as the genre that could go global and alter Brazil’s brand.\n\nBrazilian funk emerged in the late 1980s, inspired by Miami bass and electro-funk, two sub-genres of American hip-hop that incorporate electronic drums. Brazilians made funk their own by speeding up the underlying rhythms. Where hip-hop or reggaeton, the genre popularised in Puerto Rico, run at around 90 beats per minute, funk races along at 130 or more. Brazilians have developed a sub-culture around the genre, including weekly baile funk (dance parties) in favelas, with moves like the acrobatic passinho for men, which involves elaborate footwork, and the rebolada for women, a paced variant of twerking.\n\n(www.economist.com, 06.03.2025. Adaptado.)\n\nConsidering the information presented in the second paragraph, the popularity of sertanejo music is attributed to",
+    "statementComplete": true
+  },
+  {
+    "number": 20,
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Taxonomy and Terminology",
+    "title": "Despite = notwithstanding",
+    "concept": "Conectivos de concessão em inglês; pré-requisito: distinguir concessão de causa, adição e contraste.",
+    "steps": [
+      "“Despite” é preposição concessiva: “apesar de”. O sertanejo domina, mas mesmo assim exporta pouco.",
+      "“Notwithstanding” também significa “apesar de” e pode vir antes de um sintagma nominal: “notwithstanding this dominance”.",
+      "“Due to” é causa (por causa de); “as well as” é adição; “instead of” é substituição.",
+      "“Whereas” é conjunção de contraste entre orações e não se encaixa antes de “this dominance”.",
+      "Alternativa C."
+    ],
+    "trap": "Marcar whereas por ser “contraste”, sem notar que ele exige oração e não tem valor concessivo.",
+    "retrieval": [
+      "Qual o sentido de “despite”?",
+      "Por que “whereas” não cabe na frase?"
+    ],
+    "transfer": "Exercício autoral: reescreva “Despite the rain, the match went on” com “although”.",
+    "criteria": [
+      "“Although it was raining, the match went on.”",
+      "“Although” é conjunção e exige oração com verbo."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "as well as."
+      },
+      {
+        "id": "b",
+        "text": "due to."
+      },
+      {
+        "id": "c",
+        "text": "notwithstanding."
+      },
+      {
+        "id": "d",
+        "text": "whereas."
+      },
+      {
+        "id": "e",
+        "text": "instead of."
+      }
+    ],
+    "pages": [
+      8
+    ],
+    "statement": "Leia o texto para responder às questões de 16 a 21.\n\nA new kind of Brazilian music is poised for a global boom\n\nThe world is watching Brazil after the country won its first Oscar for “I’m Still Here”, a film set in Rio de Janeiro during the dictatorship in the 1970s. The film’s smooth soundtrack feeds into foreigners’ imagination of Brazil as a country where samba and bossa nova bands croon jazzy songs on sandy boardwalks. But this image is out of date. Modern Brazilians prefer sertanejo, a bouncing country genre, and funk, a style that emerged from Rio’s favelas.\n\nSertanejo has been the most listened-to genre on Brazilian radio and streaming platforms for a decade. Its ascent reflects changes in Brazil’s economy, which used to be based on manufacturing but is now driven by agriculture. “Most music producers in Brazil used to be based in Rio,” says Leo Morel of Midia Research, a market-research firm. But as agriculture became more important, “rural states started winning a voice”. Sertanejo singers’ themes are cattle, beer and American pickup trucks. In 2003 the genre accounted for 15 of the 100 most-played songs on Brazilian radio; in 2022 that figure was 76. But, despite this dominance, sertanejo has little export potential. Few artists care about going global, says Mr Morel. That leaves funk (which Brazilians pronounce as “funky”) as the genre that could go global and alter Brazil’s brand.\n\nBrazilian funk emerged in the late 1980s, inspired by Miami bass and electro-funk, two sub-genres of American hip-hop that incorporate electronic drums. Brazilians made funk their own by speeding up the underlying rhythms. Where hip-hop or reggaeton, the genre popularised in Puerto Rico, run at around 90 beats per minute, funk races along at 130 or more. Brazilians have developed a sub-culture around the genre, including weekly baile funk (dance parties) in favelas, with moves like the acrobatic passinho for men, which involves elaborate footwork, and the rebolada for women, a paced variant of twerking.\n\n(www.economist.com, 06.03.2025. Adaptado.)\n\nNo trecho do segundo parágrafo “But, despite (sublinhado) this dominance”, o termo sublinhado pode ser substituído, sem alteração de sentido, por",
+    "statementComplete": true
+  },
+  {
+    "number": 21,
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Taxonomy and Terminology",
+    "title": "Explicando o funk ao estrangeiro",
+    "concept": "Apostos explicativos e público-alvo; pré-requisito: perceber para quem o texto escreve.",
+    "steps": [
+      "Os trechos sublinhados vêm logo depois de termos em português (baile funk, passinho, rebolada), que aparecem em itálico no original.",
+      "Cada um traduz ou explica o termo: “dance parties”, “which involves elaborate footwork”, “a paced variant of twerking”.",
+      "O texto é da The Economist, para leitores estrangeiros; esses apostos dão a explicação cultural e linguística que eles não têm.",
+      "Não falam de hip-hop, de influência latino-americana nem de danças em Miami ou Porto Rico; C contraria a comparação com o twerking.",
+      "Alternativa D."
+    ],
+    "trap": "Marcar A pela palavra “visual”, ignorando que o trecho explica termos do funk, não do hip-hop.",
+    "retrieval": [
+      "Que termos em português os trechos sublinhados explicam?",
+      "Quem é o leitor previsto do texto?"
+    ],
+    "transfer": "Exercício autoral: “They ate feijoada, a black-bean and pork stew, every Saturday.” Qual a função do trecho após a vírgula?",
+    "criteria": [
+      "Explicar o termo cultural ao leitor estrangeiro.",
+      "É um aposto explicativo."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "intend to create a visual image of the sub-culture of hip-hop."
+      },
+      {
+        "id": "b",
+        "text": "suggest that funk sub-culture has already influenced other Latin-American cultural trends."
+      },
+      {
+        "id": "c",
+        "text": "present Rio de Janeiro funk as unique with no similarities with other sub-cultures."
+      },
+      {
+        "id": "d",
+        "text": "provide cultural and language explanations for foreign readers unfamiliar with funk."
+      },
+      {
+        "id": "e",
+        "text": "describe the dance movements present in Miami, Puerto Rico and Rio de Janeiro."
+      }
+    ],
+    "pages": [
+      8
+    ],
+    "statement": "Leia o texto para responder às questões de 16 a 21.\n\nA new kind of Brazilian music is poised for a global boom\n\nThe world is watching Brazil after the country won its first Oscar for “I’m Still Here”, a film set in Rio de Janeiro during the dictatorship in the 1970s. The film’s smooth soundtrack feeds into foreigners’ imagination of Brazil as a country where samba and bossa nova bands croon jazzy songs on sandy boardwalks. But this image is out of date. Modern Brazilians prefer sertanejo, a bouncing country genre, and funk, a style that emerged from Rio’s favelas.\n\nSertanejo has been the most listened-to genre on Brazilian radio and streaming platforms for a decade. Its ascent reflects changes in Brazil’s economy, which used to be based on manufacturing but is now driven by agriculture. “Most music producers in Brazil used to be based in Rio,” says Leo Morel of Midia Research, a market-research firm. But as agriculture became more important, “rural states started winning a voice”. Sertanejo singers’ themes are cattle, beer and American pickup trucks. In 2003 the genre accounted for 15 of the 100 most-played songs on Brazilian radio; in 2022 that figure was 76. But, despite this dominance, sertanejo has little export potential. Few artists care about going global, says Mr Morel. That leaves funk (which Brazilians pronounce as “funky”) as the genre that could go global and alter Brazil’s brand.\n\nBrazilian funk emerged in the late 1980s, inspired by Miami bass and electro-funk, two sub-genres of American hip-hop that incorporate electronic drums. Brazilians made funk their own by speeding up the underlying rhythms. Where hip-hop or reggaeton, the genre popularised in Puerto Rico, run at around 90 beats per minute, funk races along at 130 or more. Brazilians have developed a sub-culture around the genre, including weekly baile funk (dance parties) in favelas, with moves like the acrobatic passinho for men, which involves elaborate footwork, and the rebolada for women, a paced variant of twerking.\n\n(www.economist.com, 06.03.2025. Adaptado.)\n\nIn the excerpt from the third paragraph “Brazilians have developed a sub-culture around the genre, including weekly baile funk (dance parties) in favelas, with moves like the acrobatic passinho for men, which involves elaborate footwork, and the rebolada for women, a paced variant of twerking”, the underlined passages (“dance parties”, “which involves elaborate footwork” e “a paced variant of twerking”)",
+    "statementComplete": true
+  },
+  {
+    "number": 22,
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Taxonomy and Terminology",
+    "title": "On any given day",
+    "concept": "Expressão idiomática de frequência; pré-requisito: não confundir “given” com “determinado”.",
+    "steps": [
+      "“On any given day” é expressão fixa: “num dia qualquer”, “num dia típico”.",
+      "O dado diz que, num dia comum, 28% liam por prazer em 2004 e só 16% em 2023.",
+      "“Given” aqui não significa “determinado pela pesquisa”; a expressão toma um dia ao acaso.",
+      "Não há referência a feriados, folgas ou a leitura diária durante todo o período.",
+      "Alternativa A."
+    ],
+    "trap": "Traduzir “given” palavra por palavra como “dado/determinado” e marcar B.",
+    "retrieval": [
+      "O que a porcentagem mede?",
+      "Por que “given” não significa “escolhido pela pesquisa” aqui?"
+    ],
+    "transfer": "Exercício autoral: traduza “On any given night, thousands of people sleep in the streets of the city”.",
+    "criteria": [
+      "“Numa noite qualquer, milhares de pessoas dormem nas ruas da cidade.”",
+      "A expressão indica uma noite típica, não uma específica."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "em um dia qualquer."
+      },
+      {
+        "id": "b",
+        "text": "em dias determinados pela pesquisa."
+      },
+      {
+        "id": "c",
+        "text": "em feriados."
+      },
+      {
+        "id": "d",
+        "text": "em dias de folga."
+      },
+      {
+        "id": "e",
+        "text": "todos os dias no período de 2004 a 2023."
+      }
+    ],
+    "pages": [
+      8
+    ],
+    "statement": "Leia o texto para responder às questões de 22 a 24.\n\nAmerica puts the book down\n\n[Foto: um jovem de mochila lê um livro em pé numa estação de metrô.]\n\nAmericans are reading for pleasure far less than they once did. An analysis by the University of Florida and University College London finds that the share of people who read for enjoyment on any given day fell from 28% in 2004 to 16% in 2023.\n\nThe American Time Use Survey, which tracks how 236,270 participants spent every minute of a given day, reveals widening disparities. Reading fell most among black Americans, those with lower income or education levels and people living outside metropolitan areas. Women and highly educated adults remained the most voracious readers. Among those groups time spent reading increased from 83 minutes per day in 2003 to 97 minutes in 2023.\n\nThe researchers blame digital distractions, shrinking leisure time and limited library access for the overall decline. They said that longer library hours and early-childhood reading initiatives could help reverse the trend.\n\n(www.economist.com, 25.08.2025. Adaptado.)\n\nNo trecho do primeiro parágrafo “the share of people who read for enjoyment on any given day (sublinhado) fell from 28% in 2004 to 16% in 2023”, a expressão sublinhada equivale, em português, a",
+    "statementComplete": true
+  },
+  {
+    "number": 23,
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Taxonomy and Terminology",
+    "title": "A exceção à queda",
+    "concept": "Leitura de dado contrastivo; pré-requisito: notar que o tempo de leitura de alguns grupos subiu.",
+    "steps": [
+      "A tendência geral é de queda na leitura por prazer.",
+      "Mas “Women and highly educated adults remained the most voracious readers”, e nesses grupos o tempo de leitura subiu de 83 para 97 minutos por dia.",
+      "Esses grupos vão contra a tendência: são a exceção.",
+      "B generaliza (“all”); C contraria “widening disparities”; D e E tiram conclusões que o texto não faz (ler menos não é falta de proficiência; o texto não diz que faltam livros nessas áreas).",
+      "Alternativa A."
+    ],
+    "trap": "Marcar C por ler “disparities” como “diferenças que diminuem”, quando “widening” diz que elas aumentam.",
+    "retrieval": [
+      "Quais grupos leram mais em 2023?",
+      "O que significa “widening disparities”?"
+    ],
+    "transfer": "Exercício autoral: “Sales fell in every region except the South, where they rose 5%.” Qual região é a exceção e por quê?",
+    "criteria": [
+      "O Sul.",
+      "As vendas subiram ali, enquanto caíram no resto."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "highly educated adults and women were an exception to the trend."
+      },
+      {
+        "id": "b",
+        "text": "all the 236,270 participants of the survey were reading less for pleasure than before."
+      },
+      {
+        "id": "c",
+        "text": "different socioeconomic groups are showing a convergence in how they spend their time."
+      },
+      {
+        "id": "d",
+        "text": "people with low educational level are not proficient readers."
+      },
+      {
+        "id": "e",
+        "text": "adults who live outside metropolitan areas have difficulties to obtain books."
+      }
+    ],
+    "pages": [
+      9
+    ],
+    "statement": "Leia o texto para responder às questões de 22 a 24.\n\nAmerica puts the book down\n\n[Foto: um jovem de mochila lê um livro em pé numa estação de metrô.]\n\nAmericans are reading for pleasure far less than they once did. An analysis by the University of Florida and University College London finds that the share of people who read for enjoyment on any given day fell from 28% in 2004 to 16% in 2023.\n\nThe American Time Use Survey, which tracks how 236,270 participants spent every minute of a given day, reveals widening disparities. Reading fell most among black Americans, those with lower income or education levels and people living outside metropolitan areas. Women and highly educated adults remained the most voracious readers. Among those groups time spent reading increased from 83 minutes per day in 2003 to 97 minutes in 2023.\n\nThe researchers blame digital distractions, shrinking leisure time and limited library access for the overall decline. They said that longer library hours and early-childhood reading initiatives could help reverse the trend.\n\n(www.economist.com, 25.08.2025. Adaptado.)\n\nIn the second paragraph, the American Time Use Survey disclosed that",
+    "statementComplete": true
+  },
+  {
+    "number": 24,
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Taxonomy and Terminology",
+    "title": "Como reverter a queda",
+    "concept": "Localizar recomendação no texto; pré-requisito: separar causas apontadas de soluções propostas.",
+    "steps": [
+      "O 3º parágrafo traz primeiro as causas (distrações digitais, menos tempo livre, pouco acesso a bibliotecas) e depois as soluções.",
+      "As soluções são “longer library hours and early-childhood reading initiatives”.",
+      "“Early-childhood reading initiatives” são iniciativas de leitura para crianças pequenas, o que E reformula.",
+      "C fala em recursos para a gestão das bibliotecas, mas o texto propõe horário maior, não verbas de administração; A, B e D não são propostas do texto.",
+      "Alternativa E."
+    ],
+    "trap": "Marcar B por inferir que, se o digital distrai, a solução seria limitá-lo; o texto não propõe isso.",
+    "retrieval": [
+      "Quais são as duas propostas dos pesquisadores?",
+      "Qual a diferença entre causa e solução no parágrafo?"
+    ],
+    "transfer": "Exercício autoral: “Experts blame poor sleep for low grades and recommend later school start times.” Qual é a solução proposta?",
+    "criteria": [
+      "Começar as aulas mais tarde.",
+      "Sono ruim é a causa apontada, não a solução."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "prioritize the use of technology to enhance reading habits."
+      },
+      {
+        "id": "b",
+        "text": "limit digital access to improve reading habits."
+      },
+      {
+        "id": "c",
+        "text": "allocate additional resources to library management."
+      },
+      {
+        "id": "d",
+        "text": "focus on controlling unnecessary leisure time."
+      },
+      {
+        "id": "e",
+        "text": "promote literacy activities targeted at young children."
+      }
+    ],
+    "pages": [
+      9
+    ],
+    "statement": "Leia o texto para responder às questões de 22 a 24.\n\nAmerica puts the book down\n\n[Foto: um jovem de mochila lê um livro em pé numa estação de metrô.]\n\nAmericans are reading for pleasure far less than they once did. An analysis by the University of Florida and University College London finds that the share of people who read for enjoyment on any given day fell from 28% in 2004 to 16% in 2023.\n\nThe American Time Use Survey, which tracks how 236,270 participants spent every minute of a given day, reveals widening disparities. Reading fell most among black Americans, those with lower income or education levels and people living outside metropolitan areas. Women and highly educated adults remained the most voracious readers. Among those groups time spent reading increased from 83 minutes per day in 2003 to 97 minutes in 2023.\n\nThe researchers blame digital distractions, shrinking leisure time and limited library access for the overall decline. They said that longer library hours and early-childhood reading initiatives could help reverse the trend.\n\n(www.economist.com, 25.08.2025. Adaptado.)\n\nIn the third paragraph, with the aim of reversing the trend, the researchers suggest to",
+    "statementComplete": true
+  },
+  {
+    "number": 25,
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Taxonomy and Terminology",
+    "title": "Um homem de poucas palavras",
+    "concept": "Humor por subversão da autoimagem em tirinha; pré-requisito: perceber o duplo sentido de “few words”.",
+    "steps": [
+      "“A man of few words” é elogio: pessoa que fala pouco e com ponderação, um sábio reservado.",
+      "Hobbes lê a frase ao pé da letra: “few words” seria vocabulário pequeno, e por isso sugere que Calvin leia mais.",
+      "A resposta desmonta a imagem de sabedoria que Calvin tinha de si; daí a raiva no último quadro.",
+      "Hobbes não concorda com Calvin (C, D), não diz ter o mesmo problema (B), e Calvin não queria irritá-lo (E).",
+      "Alternativa A."
+    ],
+    "trap": "Marcar D por achar que Hobbes apenas confirmou que Calvin fala pouco, sem perceber a ofensa ao vocabulário.",
+    "retrieval": [
+      "Que sentido Calvin dá a “a man of few words”?",
+      "Como Hobbes reinterpreta a expressão?"
+    ],
+    "transfer": "Exercício autoral: alguém diz “I’m an open book” e o amigo responde “Yes, with many blank pages”. Explique o humor.",
+    "criteria": [
+      "“Open book” significa pessoa transparente.",
+      "O amigo leva a imagem ao pé da letra e insinua que a pessoa tem pouco conteúdo."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "he believed that he was wise but the tiger undermined his self-perception."
+      },
+      {
+        "id": "b",
+        "text": "the tiger said it had the same problem but, in fact, it was not true."
+      },
+      {
+        "id": "c",
+        "text": "the tiger agreed that he was a thoughtful boy."
+      },
+      {
+        "id": "d",
+        "text": "the tiger agreed with his statement that he was not talkative."
+      },
+      {
+        "id": "e",
+        "text": "he intended to annoy the tiger but the feline became happy with the result."
+      }
+    ],
+    "pages": [
+      9
+    ],
+    "statement": "Examine a tirinha Calvin and Hobbes de Bill Watterson.\n\n[Tirinha em três quadros. 1º quadro: Calvin, andando ao lado de Hobbes, diz com ar satisfeito: “I’M A MAN OF FEW WORDS.”. 2º quadro: Hobbes, sorrindo, responde: “MAYBE IF YOU READ MORE, YOU’D HAVE A LARGER VOCABULARY.”. 3º quadro: Calvin, furioso, corre atrás de Hobbes, que foge.]\n\n(www.facebook.com, 10.06.1995.)\n\nIn the last panel, based on the cartoon, the boy got angry because",
+    "statementComplete": true
+  }
+]

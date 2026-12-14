@@ -1,0 +1,955 @@
+import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import {
+  ArrowLeft, BookPlus, Download, Eraser, Hand, Highlighter, Lasso, Minus, NotebookTabs, PenLine, Plus, Redo2, Search,
+  Trash2, Type, Undo2, ZoomIn, ZoomOut, Check, X, FileUp, ImagePlus,
+} from 'lucide-react';
+import { mockTopics } from '../data/mockData';
+import { useAuth } from '../context/AuthContext';
+import { authHeaders } from '../lib/auth';
+import { apiUrl } from '../lib/apiBase';
+import { COVER_PNG, notebookCoverContext, standardNotebookCover } from '../lib/notebookCover';
+import { useNotebooks } from '../hooks/useNotebooks';
+import { peekAsset } from '../lib/notebookAssets';
+import { PDF_PAGE_LIMIT, imageFileToAsset, pdfFileToAssets } from '../lib/notebookMedia';
+import {
+  COVERS, PAGE_HEIGHT, PAGE_WIDTH, PAPERS, TONES, createNotebook, fitInto, imageHit, createPage, eraseAt, lassoSelect, newId, notebookStats,
+  recolorStrokes, simplifyPoints, strokeBounds, strokeOutline, translateStrokes,
+  type ImageItem, type Notebook, type NotebookPage, type PaperKind, type PaperGroup, type PaperTone, type Stroke, type TextBox,
+  TEXT_LIMIT,
+} from '../lib/notebooks';
+import './Cadernos.css';
+
+type Tool = 'pen' | 'highlighter' | 'eraser' | 'lasso' | 'text' | 'hand';
+type AssetLoader = (nbId: string, id: string) => Promise<string | null>;
+
+// O conteúdo da imagem chega depois do render (IndexedDB ou nuvem). Enquanto
+// não chega, um quadro cinza marca o lugar, para a tinta por cima continuar
+// fazendo sentido.
+function useAsset(load: AssetLoader | undefined, nbId: string, id: string | undefined) {
+  const [data, setData] = useState<string | null>(() => (id ? peekAsset(null, id) ?? null : null));
+  useEffect(() => {
+    let alive = true;
+    if (!id || !load) { setData(null); return; }
+    void load(nbId, id).then((d) => { if (alive) setData(d); });
+    return () => { alive = false; };
+  }, [load, nbId, id]);
+  return data;
+}
+
+function AssetImage({ load, nbId, asset, x, y, w, h }: { load?: AssetLoader; nbId: string; asset: string; x: number; y: number; w: number; h: number }) {
+  const data = useAsset(load, nbId, asset);
+  return data
+    ? <image href={data} x={x} y={y} width={w} height={h} preserveAspectRatio="xMidYMid meet" />
+    : <rect x={x} y={y} width={w} height={h} fill="#d9dde3" opacity={0.6} />;
+}
+
+function Media({ page, nbId, load }: { page: NotebookPage; nbId: string; load?: AssetLoader }) {
+  return (
+    <g>
+      {page.background && <AssetImage load={load} nbId={nbId} asset={page.background} x={0} y={0} w={PAGE_WIDTH} h={PAGE_HEIGHT} />}
+      {page.images.map((m) => <AssetImage key={m.id} load={load} nbId={nbId} asset={m.asset} x={m.x} y={m.y} w={m.w} h={m.h} />)}
+    </g>
+  );
+}
+
+const INKS = ['#1f1f1f', '#f2f2f2', '#2c4a7a', '#7a2e3b', '#2f5d50', '#8a5a1c', '#5b3f7a'];
+const HIGHLIGHTS = ['#ffe066', '#9be7a1', '#9ad0ff', '#ffb3c7'];
+const WIDTHS: Record<'pen' | 'highlighter', number[]> = { pen: [1.6, 2.6, 4.2], highlighter: [12, 18, 26] };
+const INK_NAMES: Record<string, string> = {
+  '#1f1f1f': 'Preto', '#f2f2f2': 'Branco', '#2c4a7a': 'Azul', '#7a2e3b': 'Vinho', '#2f5d50': 'Verde', '#8a5a1c': 'Ocre', '#5b3f7a': 'Roxo',
+  '#ffe066': 'Amarelo', '#9be7a1': 'Verde-claro', '#9ad0ff': 'Azul-claro', '#ffb3c7': 'Rosa',
+};
+const SUBJECTS = [...new Set(mockTopics.map((t) => t.subject))].sort((a, b) => a.localeCompare(b, 'pt-BR'));
+
+export default function Cadernos() {
+  const store = useNotebooks();
+  // Fica na raiz: a capa é gerada depois que o caderno já abriu no editor.
+  const cover = useCoverIllustration(store);
+  const [openId, setOpenId] = useState<string | null>(null);
+  const open = store.notebooks.find((n) => n.id === openId) ?? null;
+
+  return (
+    <main className="ni-main cadernos" aria-labelledby="cadernos-title">
+      {store.warning && <p className="cadernos-warning" role="status">{store.warning}</p>}
+      {open
+        ? <NotebookEditor notebook={open} onSave={store.save} addAsset={store.addAsset} loadAsset={store.loadAsset} onClose={() => { void store.flush(); setOpenId(null); }} />
+        : <Library store={store} onOpen={setOpenId} cover={cover} />}
+    </main>
+  );
+}
+
+// ---------------- Biblioteca ----------------
+
+function Library({ store, onOpen, cover }: { store: ReturnType<typeof useNotebooks>; onOpen: (id: string) => void; cover: ReturnType<typeof useCoverIllustration> }) {
+  const [creating, setCreating] = useState(false);
+  const [title, setTitle] = useState('');
+  const [subject, setSubject] = useState('');
+  const [coverColor, setCover] = useState<string>(COVERS[0]);
+  const [paper, setPaper] = useState<PaperKind>('pautado');
+  const [tone, setTone] = useState<PaperTone>('creme');
+  const [hasCover, setHasCover] = useState(true);
+  const [pane, setPane] = useState<'capa' | 'papel'>('papel');
+  const [menu, setMenu] = useState(false);
+  const [importing, setImporting] = useState<string | null>(null);
+  const pdfInput = useRef<HTMLInputElement>(null);
+  const [queryText, setQueryText] = useState('');
+  const [filter, setFilter] = useState('');
+  const [renaming, setRenaming] = useState<string | null>(null);
+  const [illustrated, setIllustrated] = useState(true);
+
+  const visible = useMemo(() => store.notebooks
+    .filter((n) => !filter || n.subject === filter)
+    .filter((n) => !queryText.trim() || n.title.toLocaleLowerCase('pt-BR').includes(queryText.trim().toLocaleLowerCase('pt-BR'))),
+  [store.notebooks, filter, queryText]);
+  const usedSubjects = useMemo(() => [...new Set(store.notebooks.map((n) => n.subject).filter(Boolean))].sort(), [store.notebooks]);
+
+  const submit = (e: React.FormEvent) => {
+    e.preventDefault();
+    const nb = createNotebook({ title, subject, cover: coverColor, hasCover, paper, tone });
+    store.save(nb);
+    setCreating(false); setTitle('');
+    // A ilustração demora até dois minutos: o caderno abre já, e a capa
+    // chega à biblioteca quando ficar pronta.
+    if (hasCover && subject && illustrated && cover.enabled) void cover.draw(nb);
+    onOpen(nb.id);
+  };
+  // Nota rápida: abre direto numa folha pautada, sem passar pelo formulário.
+  const quickNote = () => {
+    setMenu(false);
+    const nb = createNotebook({ title: `Nota rápida ${new Date().toLocaleDateString('pt-BR')}`, hasCover: false });
+    store.save(nb);
+    onOpen(nb.id);
+  };
+  // Cada folha do PDF vira uma página com a imagem por baixo da tinta: dá
+  // para escrever, grifar e apagar a anotação sem tocar no original.
+  const importPdf = async (file: File) => {
+    setMenu(false);
+    setImporting('Abrindo o PDF…');
+    try {
+      const shell = createNotebook({ title: file.name.replace(/\.pdf$/i, '') || 'PDF importado', paper: 'liso', tone: 'branco' });
+      const result = await pdfFileToAssets(file, (done, total) => setImporting(`Preparando página ${done} de ${total}…`));
+      if (!result.pages.length) { window.alert('Não consegui ler esse PDF.'); return; }
+      const now = new Date().toISOString();
+      const pages = [];
+      for (const pg of result.pages) {
+        const background = await store.addAsset(shell.id, pg.data);
+        pages.push({ ...createPage('liso', now, undefined, 'branco'), background });
+      }
+      store.save({ ...shell, pages, updatedAt: now });
+      if (result.truncated) window.alert(`O PDF tem ${result.total} páginas; importei as ${PDF_PAGE_LIMIT} primeiras.`);
+      onOpen(shell.id);
+    } catch {
+      window.alert('Não consegui ler esse PDF. Se ele tiver senha, remova a proteção e tente de novo.');
+    } finally {
+      setImporting(null);
+    }
+  };
+  const groups = useMemo(() => {
+    const out = new Map<PaperGroup, typeof PAPERS>();
+    for (const p of PAPERS) out.set(p.group, [...(out.get(p.group) ?? []), p]);
+    return [...out];
+  }, []);
+
+  return (
+    <>
+      <header className="cadernos-head">
+        <div>
+          <h1 id="cadernos-title" className="text-2xl font-semibold">Cadernos</h1>
+          <p className="cadernos-lede">Escreva à mão com caneta, marca-texto e laço, em papel pautado, quadriculado, pontilhado, Cornell, jurídico ou de planejamento.</p>
+        </div>
+        <div className="cadernos-new-wrap">
+          <button type="button" className="cadernos-primary" onClick={() => setMenu((v) => !v)} aria-expanded={menu} aria-haspopup="menu">
+            <Plus size={18} aria-hidden="true" /> Novo
+          </button>
+          {menu && (
+            <div className="ni-panel cadernos-menu" role="menu">
+              <button type="button" role="menuitem" onClick={() => { setMenu(false); setCreating(true); }}>
+                <BookPlus size={18} aria-hidden="true" /> Novo caderno
+              </button>
+              <button type="button" role="menuitem" onClick={quickNote}>
+                <PenLine size={18} aria-hidden="true" /> Nota rápida
+              </button>
+              <button type="button" role="menuitem" onClick={() => pdfInput.current?.click()}>
+                <FileUp size={18} aria-hidden="true" /> Importar PDF
+              </button>
+            </div>
+          )}
+          <input ref={pdfInput} type="file" accept="application/pdf,.pdf" hidden aria-label="Escolher PDF"
+            onChange={(e) => { const f = e.target.files?.[0]; e.target.value = ''; if (f) void importPdf(f); }} />
+        </div>
+      </header>
+
+      {importing && <p className="cadernos-busy" role="status">{importing}</p>}
+      {cover.error && <p className="cadernos-busy" role="alert">{cover.error}</p>}
+
+      {creating && (
+        <div className="cadernos-backdrop" onClick={(e) => { if (e.target === e.currentTarget) setCreating(false); }}>
+          <form className="ni-panel cadernos-dialog" role="dialog" aria-modal="true" aria-labelledby="cadernos-dialog-title" onSubmit={submit}
+            onKeyDown={(e) => { if (e.key === 'Escape') setCreating(false); }}>
+            <div className="cadernos-dialog-bar">
+              <button type="button" className="cadernos-round" onClick={() => setCreating(false)} aria-label="Fechar"><X size={18} aria-hidden="true" /></button>
+              <h2 id="cadernos-dialog-title">Novo caderno</h2>
+              <button type="submit" className="cadernos-round is-primary" aria-label="Criar e abrir"><Check size={18} aria-hidden="true" /></button>
+            </div>
+
+            <div className="cadernos-dialog-top">
+              <div className="cadernos-previews" role="tablist" aria-label="O que escolher">
+                <button type="button" role="tab" aria-selected={pane === 'capa'} className="cadernos-preview" onClick={() => setPane('capa')}>
+                  <span className="cadernos-preview-kicker">Capa</span>
+                  {hasCover
+                    ? <span className="cadernos-preview-cover" style={{ ['--cover' as string]: coverColor }}>
+                        {subject && <img className="cadernos-cover-art" src={standardNotebookCover({ id: '', title, subject }) ?? undefined} alt="" />}
+                        <span>{title.trim() || 'Caderno sem título'}</span>
+                      </span>
+                    : <span className="cadernos-preview-none">Sem capa</span>}
+                </button>
+                <button type="button" role="tab" aria-selected={pane === 'papel'} className="cadernos-preview" onClick={() => setPane('papel')}>
+                  <span className="cadernos-preview-kicker">Papel</span>
+                  <PaperPreview kind={paper} tone={tone} />
+                  <span className="cadernos-preview-name">{PAPERS.find((p) => p.id === paper)?.label}</span>
+                </button>
+              </div>
+
+              <div className="cadernos-fields">
+                <label>Título<input value={title} onChange={(e) => setTitle(e.target.value)} placeholder="Caderno sem título" autoFocus /></label>
+                <label>Matéria
+                  <select value={subject} onChange={(e) => setSubject(e.target.value)}>
+                    <option value="">Sem matéria</option>
+                    {SUBJECTS.map((s) => <option key={s} value={s}>{s}</option>)}
+                  </select>
+                </label>
+                <label className="cadernos-switch">
+                  <span>Capa</span>
+                  <input type="checkbox" role="switch" checked={hasCover} onChange={(e) => setHasCover(e.target.checked)} />
+                  {/* Trilho desenhado num span: o tema força fundo em todo input da área do app. */}
+                  <span className="cadernos-switch-track" aria-hidden="true" />
+                </label>
+                <fieldset className="cadernos-tones">
+                  <legend>Cor da folha</legend>
+                  {TONES.map((t) => (
+                    <label key={t.id} className="cadernos-tone">
+                      <input type="radio" name="tom" value={t.id} checked={tone === t.id} onChange={() => setTone(t.id)} />
+                      <span className="cadernos-tone-chip" style={{ background: t.fill }} />
+                      {t.label}
+                    </label>
+                  ))}
+                </fieldset>
+              </div>
+            </div>
+
+            <div className="cadernos-dialog-body">
+              {pane === 'capa' ? (<>
+                <fieldset className="cadernos-section">
+                  <legend>Ilustração</legend>
+                  {!subject ? <p className="cadernos-note">Escolha a matéria para a capa ganhar ilustração, como nas capas dos PDFs.</p>
+                    : cover.enabled ? (
+                      <label className="cadernos-switch">
+                        <span>Gerar ilustração para “{title.trim() || subject}”</span>
+                        <input type="checkbox" role="switch" checked={illustrated} onChange={(e) => setIllustrated(e.target.checked)} />
+                        <span className="cadernos-switch-track" aria-hidden="true" />
+                      </label>
+                    ) : <p className="cadernos-note">O serviço de ilustração não está disponível agora; a capa usa a arte padrão de {subject}.</p>}
+                </fieldset>
+                <fieldset className="cadernos-section">
+                  <legend>Cor da lombada</legend>
+                  <div className="cadernos-cover-grid">
+                    {COVERS.map((c) => (
+                      <label key={c} className="cadernos-cover-option">
+                        <input type="radio" name="capa" value={c} checked={hasCover && coverColor === c} onChange={() => { setCover(c); setHasCover(true); }} />
+                        <span className="cadernos-preview-cover" style={{ ['--cover' as string]: c }} />
+                        <span className="sr-only">Capa {INK_NAMES[c] ?? c}</span>
+                      </label>
+                    ))}
+                  </div>
+                </fieldset>
+                </>
+              ) : groups.map(([group, items]) => (
+                <fieldset key={group} className="cadernos-section">
+                  <legend>{group}</legend>
+                  <div className="cadernos-paper-grid">
+                    {items.map((p) => (
+                      <label key={p.id} className="cadernos-paper-option">
+                        <input type="radio" name="papel" value={p.id} checked={paper === p.id} onChange={() => setPaper(p.id)} />
+                        <PaperPreview kind={p.id} tone={tone} />
+                        <span>{p.label}</span>
+                      </label>
+                    ))}
+                  </div>
+                </fieldset>
+              ))}
+            </div>
+          </form>
+        </div>
+      )}
+
+      {store.notebooks.length > 0 && (
+        <div className="cadernos-filters">
+          <label className="cadernos-search"><Search size={16} aria-hidden="true" />
+            <span className="sr-only">Buscar caderno</span>
+            <input type="search" value={queryText} onChange={(e) => setQueryText(e.target.value)} placeholder="Buscar pelo título" />
+          </label>
+          {usedSubjects.length > 0 && (
+            <label>Matéria
+              <select value={filter} onChange={(e) => setFilter(e.target.value)}>
+                <option value="">Todas</option>
+                {usedSubjects.map((s) => <option key={s} value={s}>{s}</option>)}
+              </select>
+            </label>
+          )}
+        </div>
+      )}
+
+      {store.loading && store.notebooks.length === 0 ? <p>Carregando seus cadernos…</p>
+        : store.notebooks.length === 0 ? (
+          <div className="ni-panel cadernos-empty">
+            <NotebookTabs size={28} aria-hidden="true" />
+            <p>Você ainda não tem cadernos. Crie o primeiro para anotar aulas, resolver exercícios à mão ou montar mapas.</p>
+          </div>
+        ) : (
+          <ul className="cadernos-grid" aria-label="Seus cadernos">
+            {visible.map((nb) => {
+              const stats = notebookStats(nb);
+              return (
+                <li key={nb.id} className="cadernos-card">
+                  <button type="button" className={`cadernos-cover${nb.hasCover ? '' : ' is-bare'}`} style={{ ['--cover' as string]: nb.cover }} onClick={() => onOpen(nb.id)} aria-label={`Abrir ${nb.title}`}>
+                    {nb.hasCover && <CoverArt nb={nb} load={store.loadAsset} />}
+                    {nb.hasCover && <span className="cadernos-cover-label">{nb.title}</span>}
+                    {!(nb.hasCover && (nb.coverArt || nb.subject)) && <PageThumb page={nb.pages[0]} nbId={nb.id} load={store.loadAsset} />}
+                    {cover.drawing.has(nb.id) && <span className="cadernos-cover-busy" role="status">Desenhando a capa…</span>}
+                  </button>
+                  {renaming === nb.id ? (
+                    <form onSubmit={(e) => { e.preventDefault(); const v = new FormData(e.currentTarget).get('t'); if (typeof v === 'string' && v.trim()) store.save({ ...nb, title: v.trim(), updatedAt: new Date().toISOString() }, []); setRenaming(null); }}>
+                      <label className="sr-only" htmlFor={`rn-${nb.id}`}>Novo título</label>
+                      <input id={`rn-${nb.id}`} name="t" defaultValue={nb.title} autoFocus onBlur={(e) => e.currentTarget.form?.requestSubmit()} />
+                    </form>
+                  ) : (
+                    <p className="cadernos-card-title">{nb.title}</p>
+                  )}
+                  <p className="cadernos-card-meta">{nb.subject || 'Sem matéria'} · {stats.pages} {stats.pages === 1 ? 'página' : 'páginas'}</p>
+                  <div className="cadernos-card-actions">
+                    <button type="button" className="cadernos-ghost" onClick={() => setRenaming(nb.id)}>Renomear</button>
+                    {cover.enabled && nb.hasCover && nb.subject && (
+                      <button type="button" className="cadernos-ghost" disabled={cover.drawing.has(nb.id)} onClick={() => void cover.draw(nb)}>
+                        {nb.coverArt ? 'Nova capa' : 'Ilustrar capa'}
+                      </button>
+                    )}
+                    <button type="button" className="cadernos-ghost" onClick={() => { if (window.confirm(`Excluir “${nb.title}”? Isso não pode ser desfeito.`)) void store.remove(nb.id); }}>Excluir</button>
+                  </div>
+                </li>
+              );
+            })}
+            {visible.length === 0 && <li className="cadernos-none">Nenhum caderno com esse filtro.</li>}
+          </ul>
+        )}
+    </>
+  );
+}
+
+// ---------------- Capa ilustrada ----------------
+
+/**
+ * Mesmo serviço e mesmo contrato das capas de PDF (DeepeningPdf): a rota
+ * responde se está habilitada no GET e devolve um PNG em data URL no POST.
+ * O PNG de 1024×1536 passa de 2 MB; recomprimido como as fotos coladas, cabe
+ * num documento do Firestore e sincroniza como qualquer outro asset.
+ */
+function useCoverIllustration(store: ReturnType<typeof useNotebooks>) {
+  const { user } = useAuth();
+  const [enabled, setEnabled] = useState(false);
+  const [drawing, setDrawing] = useState<Set<string>>(() => new Set());
+  const [error, setError] = useState('');
+  const latest = useRef(store);
+  latest.current = store;
+  useEffect(() => {
+    setEnabled(false);
+    if (!user) return;
+    const controller = new AbortController();
+    void (async () => {
+      try {
+        const response = await fetch(apiUrl('/api/cover-illustrations'), { headers: await authHeaders(), signal: controller.signal });
+        const data = response.ok ? await response.json() : {};
+        if (!controller.signal.aborted) setEnabled(data.enabled === true);
+      } catch { /* Sem o serviço, a capa fica com a arte padrão da matéria. */ }
+    })();
+    return () => controller.abort();
+  }, [user?.uid]);
+  const draw = useCallback(async (nb: Notebook) => {
+    setDrawing((d) => new Set(d).add(nb.id));
+    setError('');
+    try {
+      const response = await fetch(apiUrl('/api/cover-illustrations'), {
+        method: 'POST', headers: { ...(await authHeaders()), 'Content-Type': 'application/json' },
+        // Edição nova a cada pedido: o servidor exige UUID (o id nb_… dava 400)
+        // e "Nova capa" precisa de outra cena, não da mesma.
+        body: JSON.stringify({ ...notebookCoverContext(nb), edition: crypto.randomUUID() }), signal: AbortSignal.timeout(160_000),
+      });
+      const data = await response.json().catch(() => ({}));
+      if (!response.ok) throw new Error(response.status === 429 ? 'O limite de capas foi atingido. Tente de novo em alguns minutos.' : 'O serviço de ilustração falhou.');
+      if (typeof data.dataUrl !== 'string' || data.dataUrl.length > 8_388_640 || !COVER_PNG.test(data.dataUrl)) throw new Error('A ilustração recebida é inválida.');
+      const blob = await (await fetch(data.dataUrl)).blob();
+      const asset = await imageFileToAsset(new File([blob], 'capa.png', { type: 'image/png' }), 1100);
+      if (!asset) throw new Error('Não consegui guardar a ilustração.');
+      const id = await latest.current.addAsset(nb.id, asset.data);
+      latest.current.setCoverArt(nb.id, id);
+    } catch (failure) {
+      setError(`Capa de “${nb.title}”: ${failure instanceof Error && failure.name === 'Error' ? failure.message : 'a ilustração não ficou pronta a tempo.'} A capa segue com a arte padrão da matéria.`);
+    } finally {
+      setDrawing((d) => { const next = new Set(d); next.delete(nb.id); return next; });
+    }
+  }, []);
+  return { enabled, drawing, error, draw };
+}
+
+function CoverArt({ nb, load }: { nb: Notebook; load: AssetLoader }) {
+  const [art, setArt] = useState<string | null>(null);
+  useEffect(() => {
+    let live = true;
+    setArt(null);
+    if (nb.coverArt) void load(nb.id, nb.coverArt).then((d) => { if (live) setArt(d); });
+    return () => { live = false; };
+  }, [nb.id, nb.coverArt, load]);
+  const src = art ?? standardNotebookCover(nb);
+  return src ? <img className="cadernos-cover-art" src={src} alt="" /> : null;
+}
+
+// ---------------- Papel e página ----------------
+
+function Paper({ kind, tone = 'creme' }: { kind: PaperKind; tone?: PaperTone }) {
+  const t = TONES.find((x) => x.id === tone) ?? TONES[0];
+  const lines: React.ReactNode[] = [];
+  const hline = (y: number, key: string, x1 = 0, x2 = PAGE_WIDTH, color = t.line, w = 1) =>
+    lines.push(<line key={key} x1={x1} x2={x2} y1={y} y2={y} stroke={color} strokeWidth={w} />);
+  const vline = (x: number, key: string, y1 = 0, y2 = PAGE_HEIGHT, color = t.margin, w = 1.4) =>
+    lines.push(<line key={key} x1={x} x2={x} y1={y1} y2={y2} stroke={color} strokeWidth={w} />);
+  const ruled = (gap: number, top = 120) => { for (let y = top; y < PAGE_HEIGHT - 40; y += gap) hline(y, `h${y}`); };
+  switch (kind) {
+    case 'pautado': ruled(32); vline(96, 'm'); break;
+    case 'pautado-largo': ruled(44); vline(96, 'm'); break;
+    case 'cornell': ruled(32); vline(240, 'm', 0, PAGE_HEIGHT - 220); hline(PAGE_HEIGHT - 220, 'sum', 0, PAGE_WIDTH, t.margin, 1.4); break;
+    // Jurídico: margem dupla e pauta larga, como o bloco de advogado.
+    case 'juridico': ruled(36, 132); vline(110, 'm1'); vline(116, 'm2'); hline(96, 'top', 0, PAGE_WIDTH, t.margin, 1.4); break;
+    case 'duas-colunas': ruled(32); vline(PAGE_WIDTH / 2, 'c'); break;
+    case 'tres-colunas': ruled(32); vline(PAGE_WIDTH / 3, 'c1'); vline((2 * PAGE_WIDTH) / 3, 'c2'); break;
+    case 'tarefas':
+      for (let y = 140; y < PAGE_HEIGHT - 60; y += 48) {
+        lines.push(<rect key={`b${y}`} x={60} y={y - 24} width={20} height={20} rx={4} fill="none" stroke={t.dot} strokeWidth={1.4} />);
+        hline(y, `h${y}`, 96, PAGE_WIDTH - 50);
+      }
+      break;
+    case 'semana': {
+      const h = (PAGE_HEIGHT - 120) / 4;
+      for (let i = 0; i <= 4; i++) hline(80 + i * h, `s${i}`, 40, PAGE_WIDTH - 40, t.dot, 1.2);
+      vline(PAGE_WIDTH / 2, 'mid', 80, PAGE_HEIGHT - 40, t.dot, 1.2);
+      ['Segunda', 'Terça', 'Quarta', 'Quinta', 'Sexta', 'Sábado', 'Domingo', 'Notas'].forEach((d, i) => lines.push(
+        <text key={d} x={(i % 2 ? PAGE_WIDTH / 2 : 40) + 12} y={80 + Math.floor(i / 2) * h + 26} fontSize={16} fill={t.dot}>{d}</text>));
+      break;
+    }
+    case 'quadriculado':
+      for (let x = 20; x < PAGE_WIDTH; x += 24) vline(x, `v${x}`, 0, PAGE_HEIGHT, t.line, 0.6);
+      for (let y = 20; y < PAGE_HEIGHT; y += 24) hline(y, `h${y}`, 0, PAGE_WIDTH, t.line, 0.6);
+      break;
+    case 'pontilhado':
+      for (let x = 20; x < PAGE_WIDTH; x += 24) for (let y = 20; y < PAGE_HEIGHT; y += 24) lines.push(<circle key={`${x}-${y}`} cx={x} cy={y} r={1.1} fill={t.dot} />);
+      break;
+    default: break;
+  }
+  return <g aria-hidden="true"><rect width={PAGE_WIDTH} height={PAGE_HEIGHT} fill={t.fill} />{lines}</g>;
+}
+
+function PaperPreview({ kind, tone }: { kind: PaperKind; tone: PaperTone }) {
+  return <svg className="cadernos-paper-preview" viewBox={`0 0 ${PAGE_WIDTH} ${PAGE_HEIGHT}`} aria-hidden="true"><Paper kind={kind} tone={tone} /></svg>;
+}
+
+function Ink({ strokes, selected }: { strokes: Stroke[]; selected?: ReadonlySet<string> }) {
+  // Marca-texto embaixo da caneta, como na folha de verdade: senão o amarelo
+  // cobre a letra escrita antes dele.
+  const ordered = [...strokes.filter((s) => s.tool === 'highlighter'), ...strokes.filter((s) => s.tool === 'pen')];
+  return (
+    <g>
+      {ordered.map((s) => (
+        <path key={s.id} d={strokeOutline(s)} fill={s.color} opacity={s.tool === 'highlighter' ? 0.45 : 1}
+          className={selected?.has(s.id) ? 'cadernos-selected' : undefined} style={s.tool === 'highlighter' ? { mixBlendMode: 'multiply' } : undefined} />
+      ))}
+    </g>
+  );
+}
+
+function Texts({ texts }: { texts: TextBox[] }) {
+  return (
+    <g>
+      {texts.map((t) => (
+        <text key={t.id} x={t.x} y={t.y} fill={t.color} fontSize={t.size} fontFamily="Inter, system-ui, sans-serif">
+          {t.text.split('\n').map((line, i) => <tspan key={i} x={t.x} dy={i === 0 ? 0 : t.size * 1.3}>{line || ' '}</tspan>)}
+        </text>
+      ))}
+    </g>
+  );
+}
+
+function PageThumb({ page, nbId, load }: { page: NotebookPage; nbId: string; load?: AssetLoader }) {
+  return (
+    <svg className="cadernos-thumb" viewBox={`0 0 ${PAGE_WIDTH} ${PAGE_HEIGHT}`} aria-hidden="true">
+      <Paper kind={page.paper} tone={page.tone} /><Media page={page} nbId={nbId} load={load} /><Ink strokes={page.strokes} /><Texts texts={page.texts} />
+    </svg>
+  );
+}
+
+// ---------------- Editor ----------------
+
+type Snapshot = { strokes: Stroke[]; texts: TextBox[]; images?: ImageItem[] };
+
+function NotebookEditor({ notebook, onSave, onClose, addAsset, loadAsset }: {
+  notebook: Notebook; onSave: (nb: Notebook, pages?: string[]) => void; onClose: () => void;
+  addAsset: (nbId: string, data: string) => Promise<string>; loadAsset: AssetLoader;
+}) {
+  const [pageIndex, setPageIndex] = useState(0);
+  const page = notebook.pages[Math.min(pageIndex, notebook.pages.length - 1)];
+  const [tool, setTool] = useState<Tool>('pen');
+  // Na folha escura, a caneta começa branca: preto sobre escuro não aparece.
+  const [inkColor, setInkColor] = useState(notebook.pages[0]?.tone === 'escuro' ? '#f2f2f2' : INKS[0]);
+  const [hlColor, setHlColor] = useState(HIGHLIGHTS[0]);
+  const [penWidth, setPenWidth] = useState(WIDTHS.pen[1]);
+  const [hlWidth, setHlWidth] = useState(WIDTHS.highlighter[1]);
+  const [zoom, setZoom] = useState(1);
+  const [penOnly, setPenOnly] = useState(false);
+  const [selection, setSelection] = useState<Set<string>>(new Set());
+  const [activeText, setActiveText] = useState<string | null>(null);
+  const history = useRef(new Map<string, { undo: Snapshot[]; redo: Snapshot[] }>());
+  const [, bump] = useState(0);
+  const svgRef = useRef<SVGSVGElement>(null);
+  const live = useRef<{ kind: Tool; points: number[]; pointerId: number; start?: [number, number]; base?: Snapshot; moved?: boolean; imageMode?: 'move' | 'resize' } | null>(null);
+  const [liveStroke, setLiveStroke] = useState<Stroke | null>(null);
+  const [lassoPath, setLassoPath] = useState<number[] | null>(null);
+  const [draft, setDraft] = useState<Snapshot | null>(null);
+  const shown: Snapshot = draft ?? { strokes: page.strokes, texts: page.texts, images: page.images };
+  const shownImages = shown.images ?? page.images;
+  const [pickedImage, setPickedImage] = useState<string | null>(null);
+  const [busy, setBusy] = useState<string | null>(null);
+  const imageInput = useRef<HTMLInputElement>(null);
+
+  useEffect(() => { setSelection(new Set()); setActiveText(null); setDraft(null); setPickedImage(null); }, [page.id]);
+
+  const stack = () => {
+    let h = history.current.get(page.id);
+    if (!h) { h = { undo: [], redo: [] }; history.current.set(page.id, h); }
+    return h;
+  };
+
+  const commit = useCallback((next: Snapshot, before: Snapshot = { strokes: page.strokes, texts: page.texts, images: page.images }) => {
+    const h = stack();
+    h.undo.push(before); if (h.undo.length > 80) h.undo.shift();
+    h.redo = [];
+    const now = new Date().toISOString();
+    const pages = notebook.pages.map((p) => (p.id === page.id ? { ...p, ...next, updatedAt: now } : p));
+    onSave({ ...notebook, pages, updatedAt: now }, [page.id]);
+    bump((v) => v + 1);
+  }, [notebook, page, onSave]);
+
+  const commitRef = useRef(commit);
+  commitRef.current = commit;
+  const pageRef = useRef(page);
+  pageRef.current = page;
+
+  const restore = (from: 'undo' | 'redo') => {
+    const h = stack();
+    const snap = h[from].pop();
+    if (!snap) return;
+    h[from === 'undo' ? 'redo' : 'undo'].push({ strokes: page.strokes, texts: page.texts, images: page.images });
+    const now = new Date().toISOString();
+    onSave({ ...notebook, pages: notebook.pages.map((p) => (p.id === page.id ? { ...p, ...snap, updatedAt: now } : p)), updatedAt: now }, [page.id]);
+    setSelection(new Set());
+    bump((v) => v + 1);
+  };
+
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if ((e.target as HTMLElement)?.closest?.('input, textarea, select')) return;
+      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'z') { e.preventDefault(); restore(e.shiftKey ? 'redo' : 'undo'); }
+      if ((e.key === 'Delete' || e.key === 'Backspace') && pickedImage) {
+        e.preventDefault(); removePicked(); return;
+      }
+      if ((e.key === 'Delete' || e.key === 'Backspace') && selection.size) {
+        e.preventDefault();
+        commit({ strokes: page.strokes.filter((s) => !selection.has(s.id)), texts: page.texts });
+        setSelection(new Set());
+      }
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  });
+
+  const toPage = (e: React.PointerEvent): [number, number] => {
+    const svg = svgRef.current!;
+    const r = svg.getBoundingClientRect();
+    return [((e.clientX - r.left) / r.width) * PAGE_WIDTH, ((e.clientY - r.top) / r.height) * PAGE_HEIGHT];
+  };
+  // Pressão real só vem da caneta; mouse informa 0 ou 0,5 fixo, e o toque
+  // às vezes 1. Nesses casos a largura fica constante.
+  const pressureOf = (e: React.PointerEvent) => (e.pointerType === 'pen' && e.pressure > 0 ? e.pressure : 0.5);
+
+  const selectionBox = useMemo(() => {
+    const chosen = shown.strokes.filter((s) => selection.has(s.id));
+    if (!chosen.length) return null;
+    const b = chosen.map(strokeBounds).reduce((a, c) => ({ minX: Math.min(a.minX, c.minX), minY: Math.min(a.minY, c.minY), maxX: Math.max(a.maxX, c.maxX), maxY: Math.max(a.maxY, c.maxY) }));
+    return b;
+  }, [shown.strokes, selection]);
+
+  const onDown = (e: React.PointerEvent<SVGSVGElement>) => {
+    if (tool === 'hand') return;
+    // Rejeição da palma: com "Só caneta", o dedo rola a página e não risca.
+    if (penOnly && e.pointerType === 'touch') return;
+    if (e.button !== 0 && e.pointerType === 'mouse') return;
+    const [x, y] = toPage(e);
+    e.currentTarget.setPointerCapture?.(e.pointerId);
+    const base = { strokes: page.strokes, texts: page.texts, images: page.images };
+    if (tool === 'lasso') {
+      // Alça de redimensionar da imagem escolhida, depois a própria imagem.
+      const cur = page.images.find((m) => m.id === pickedImage);
+      if (cur && Math.hypot(x - (cur.x + cur.w), y - (cur.y + cur.h)) < 28) {
+        live.current = { kind: 'lasso', points: [], pointerId: e.pointerId, start: [x, y], base, imageMode: 'resize' };
+        return;
+      }
+      const inStrokes = selectionBox && x >= selectionBox.minX && x <= selectionBox.maxX && y >= selectionBox.minY && y <= selectionBox.maxY;
+      const hitImage = !inStrokes ? imageHit(page.images, x, y) : null;
+      if (hitImage) {
+        setSelection(new Set()); setPickedImage(hitImage.id);
+        live.current = { kind: 'lasso', points: [], pointerId: e.pointerId, start: [x, y], base, imageMode: 'move' };
+        return;
+      }
+      setPickedImage(null);
+    }
+    if (tool === 'text') {
+      const hit = [...page.texts].reverse().find((t) => x >= t.x - 6 && x <= t.x + Math.max(60, t.text.length * t.size * 0.55) && y >= t.y - t.size && y <= t.y + t.size * 1.3 * t.text.split('\n').length);
+      if (hit) { setActiveText(hit.id); return; }
+      const box: TextBox = { id: newId('tx'), x, y: y + 16, text: '', color: inkColor, size: 20 };
+      commit({ strokes: page.strokes, texts: [...page.texts, box] });
+      setActiveText(box.id);
+      return;
+    }
+    if (tool === 'lasso' && selectionBox && x >= selectionBox.minX && x <= selectionBox.maxX && y >= selectionBox.minY && y <= selectionBox.maxY) {
+      live.current = { kind: 'lasso', points: [], pointerId: e.pointerId, start: [x, y], base, moved: true };
+      return;
+    }
+    if (tool === 'lasso') { setSelection(new Set()); setLassoPath([x, y]); }
+    live.current = { kind: tool, points: [x, y, pressureOf(e)], pointerId: e.pointerId, base };
+    if (tool === 'eraser') {
+      const next = eraseAt(page.strokes, x, y, 10);
+      if (next !== page.strokes) setDraft({ strokes: next, texts: page.texts });
+    } else if (tool === 'pen' || tool === 'highlighter') {
+      setLiveStroke(makeStroke(tool, [x, y, pressureOf(e)]));
+    }
+  };
+
+  const makeStroke = (kind: 'pen' | 'highlighter', points: number[]): Stroke => ({
+    id: newId('st'), tool: kind, color: kind === 'pen' ? inkColor : hlColor, width: kind === 'pen' ? penWidth : hlWidth, points,
+  });
+
+  const onMove = (e: React.PointerEvent<SVGSVGElement>) => {
+    const cur = live.current;
+    if (!cur || cur.pointerId !== e.pointerId) return;
+    // Eventos agrupados: a caneta do iPad entrega 240 Hz, e só o último ponto
+    // de cada quadro deixava a curva em segmentos retos.
+    const events = (e.nativeEvent as PointerEvent).getCoalescedEvents?.() ?? [e.nativeEvent];
+    for (const ev of events.length ? events : [e.nativeEvent]) {
+      const [x, y] = toPage(ev as unknown as React.PointerEvent);
+      if (cur.imageMode && cur.start) {
+        const dx = x - cur.start[0], dy = y - cur.start[1];
+        const images = (cur.base!.images ?? []).map((m) => {
+          if (m.id !== pickedImage) return m;
+          if (cur.imageMode === 'move') return { ...m, x: Math.round(m.x + dx), y: Math.round(m.y + dy) };
+          // Redimensiona pela largura e mantém a proporção: imagem esticada
+          // em uma direção só deforma gráfico e foto de lousa.
+          const w = Math.max(40, Math.round(m.w + dx));
+          return { ...m, w, h: Math.round((w * m.h) / m.w) };
+        });
+        setDraft({ strokes: cur.base!.strokes, texts: cur.base!.texts, images });
+      } else if (cur.kind === 'lasso' && cur.start) {
+        const dx = x - cur.start[0], dy = y - cur.start[1];
+        setDraft({ strokes: translateStrokes(cur.base!.strokes, selection, dx, dy), texts: cur.base!.texts });
+      } else if (cur.kind === 'lasso') {
+        cur.points.push(x, y, 0); setLassoPath((p) => [...(p ?? []), x, y]);
+      } else if (cur.kind === 'eraser') {
+        setDraft((d) => {
+          const src = d ?? cur.base!;
+          const next = eraseAt(src.strokes, x, y, 10);
+          return next === src.strokes ? d : { strokes: next, texts: src.texts };
+        });
+      } else {
+        const ev2 = ev as PointerEvent;
+        cur.points.push(x, y, ev2.pointerType === 'pen' && ev2.pressure > 0 ? ev2.pressure : 0.5);
+      }
+    }
+    if (cur.kind === 'pen' || cur.kind === 'highlighter') setLiveStroke((s) => (s ? { ...s, points: cur.points.slice() } : s));
+  };
+
+  const onUp = (e: React.PointerEvent<SVGSVGElement>) => {
+    const cur = live.current;
+    if (!cur || cur.pointerId !== e.pointerId) return;
+    live.current = null;
+    if (cur.kind === 'pen' || cur.kind === 'highlighter') {
+      let pts = simplifyPoints(cur.points);
+      // Marca-texto segue reto, como a régua do GoodNotes, quando o gesto é
+      // quase horizontal: é o uso dele sobre uma linha de texto.
+      if (cur.kind === 'highlighter' && pts.length >= 6) {
+        const dy = Math.abs(pts[pts.length - 2] - pts[1]), dx = Math.abs(pts[pts.length - 3] - pts[0]);
+        if (dx > 40 && dy < dx * 0.12) pts = [pts[0], pts[1], 0.5, pts[pts.length - 3], pts[1], 0.5];
+      }
+      commit({ strokes: [...page.strokes, { ...(liveStroke ?? makeStroke(cur.kind, pts)), points: pts }], texts: page.texts });
+      setLiveStroke(null);
+    } else if (cur.kind === 'eraser') {
+      if (draft) commit(draft, cur.base);
+      setDraft(null);
+    } else if (cur.imageMode) {
+      if (draft) commit(draft, cur.base);
+      setDraft(null);
+    } else if (cur.kind === 'lasso' && cur.start) {
+      if (draft) commit(draft, cur.base);
+      setDraft(null);
+    } else if (cur.kind === 'lasso') {
+      const poly = cur.points.filter((_, i) => i % 3 !== 2);
+      setSelection(new Set(lassoSelect(page.strokes, poly)));
+      setLassoPath(null);
+    }
+  };
+
+  const updatePages = (pages: NotebookPage[], changed: string[], nextIndex: number) => {
+    const now = new Date().toISOString();
+    onSave({ ...notebook, pages, updatedAt: now }, changed);
+    setPageIndex(Math.max(0, Math.min(nextIndex, pages.length - 1)));
+  };
+  const addPage = () => {
+    const p = createPage(page.paper, undefined, undefined, page.tone);
+    const pages = [...notebook.pages]; pages.splice(pageIndex + 1, 0, p);
+    updatePages(pages, [p.id], pageIndex + 1);
+  };
+  const deletePage = () => {
+    if (notebook.pages.length === 1) { commit({ strokes: [], texts: [] }); return; }
+    if (!window.confirm(`Excluir a página ${pageIndex + 1}?`)) return;
+    updatePages(notebook.pages.filter((p) => p.id !== page.id), [], pageIndex - 1 < 0 ? 0 : pageIndex - 1);
+  };
+  const movePage = (delta: number) => {
+    const target = pageIndex + delta;
+    if (target < 0 || target >= notebook.pages.length) return;
+    const pages = [...notebook.pages];
+    [pages[pageIndex], pages[target]] = [pages[target], pages[pageIndex]];
+    updatePages(pages, [], target);
+  };
+  const changeTone = (tone: PaperTone) => updatePages(notebook.pages.map((p) => (p.id === page.id ? { ...p, tone } : p)), [page.id], pageIndex);
+  const changePaper = (kind: PaperKind) => updatePages(notebook.pages.map((p) => (p.id === page.id ? { ...p, paper: kind } : p)), [page.id], pageIndex);
+
+  const removePicked = () => {
+    commit({ strokes: page.strokes, texts: page.texts, images: page.images.filter((m) => m.id !== pickedImage) });
+    setPickedImage(null);
+  };
+  const insertImage = async (file: File) => {
+    setBusy('Preparando a imagem…');
+    try {
+      const out = await imageFileToAsset(file);
+      if (!out) { window.alert('Não consegui abrir essa imagem. Tente um arquivo JPG, PNG ou WebP.'); return; }
+      const asset = await addAsset(notebook.id, out.data);
+      const size = fitInto(out.w, out.h, PAGE_WIDTH * 0.7, PAGE_HEIGHT * 0.5);
+      const item: ImageItem = { id: newId('im'), asset, x: Math.round((PAGE_WIDTH - size.w) / 2), y: Math.round((PAGE_HEIGHT - size.h) / 3), ...size };
+      // Decodificar e guardar a imagem leva tempo, e a escrita continua
+      // liberada enquanto isso: o commit e a página capturados antes dos
+      // awaits refariam o caderno a partir de uma cópia antiga e apagariam o
+      // que foi feito no meio. Por isso a inserção usa o estado mais recente.
+      const cur = pageRef.current;
+      commitRef.current({ strokes: cur.strokes, texts: cur.texts, images: [...cur.images, item] });
+      setTool('lasso'); setSelection(new Set()); setPickedImage(item.id);
+    } finally {
+      setBusy(null);
+    }
+  };
+
+  const exportPng = async () => {
+    const svg = svgRef.current;
+    if (!svg) return;
+    const clone = svg.cloneNode(true) as SVGSVGElement;
+    clone.setAttribute('width', String(PAGE_WIDTH * 2)); clone.setAttribute('height', String(PAGE_HEIGHT * 2));
+    clone.querySelectorAll('.cadernos-overlay').forEach((n) => n.remove());
+    const url = URL.createObjectURL(new Blob([new XMLSerializer().serializeToString(clone)], { type: 'image/svg+xml' }));
+    const img = new Image();
+    img.onload = () => {
+      const canvas = document.createElement('canvas');
+      canvas.width = PAGE_WIDTH * 2; canvas.height = PAGE_HEIGHT * 2;
+      canvas.getContext('2d')?.drawImage(img, 0, 0);
+      URL.revokeObjectURL(url);
+      const a = document.createElement('a');
+      a.download = `${notebook.title} - página ${pageIndex + 1}.png`;
+      a.href = canvas.toDataURL('image/png');
+      a.click();
+    };
+    img.src = url;
+  };
+
+  const text = page.texts.find((t) => t.id === activeText) ?? null;
+  const setText = (patch: Partial<TextBox>) => {
+    if (!text) return;
+    const texts = page.texts.map((t) => (t.id === text.id ? { ...t, ...patch } : t));
+    const now = new Date().toISOString();
+    // Digitar não empilha uma entrada de desfazer por tecla.
+    onSave({ ...notebook, pages: notebook.pages.map((p) => (p.id === page.id ? { ...p, texts, updatedAt: now } : p)), updatedAt: now }, [page.id]);
+  };
+  const h = stack();
+  const toolButton = (id: Tool, label: string, Icon: typeof PenLine) => (
+    <button type="button" className={`cadernos-tool${tool === id ? ' is-active' : ''}`} aria-pressed={tool === id} onClick={() => { setTool(id); if (id !== 'lasso') setSelection(new Set()); if (id !== 'text') setActiveText(null); }} title={label}>
+      <Icon size={18} aria-hidden="true" /><span>{label}</span>
+    </button>
+  );
+  const colors = tool === 'highlighter' ? HIGHLIGHTS : INKS;
+  const currentColor = tool === 'highlighter' ? hlColor : inkColor;
+
+  return (
+    <div className="cadernos-editor">
+      <div className="cadernos-topbar">
+        <button type="button" className="cadernos-ghost" onClick={onClose}><ArrowLeft size={16} aria-hidden="true" /> Cadernos</button>
+        <h1 id="cadernos-title" className="cadernos-editor-title">{notebook.title}</h1>
+        <span className="cadernos-pagecount">Página {pageIndex + 1} de {notebook.pages.length}</span>
+      </div>
+
+      <div className="cadernos-toolbar ni-panel" role="toolbar" aria-label="Ferramentas de escrita">
+        <div className="cadernos-group">
+          {toolButton('pen', 'Caneta', PenLine)}
+          {toolButton('highlighter', 'Marca-texto', Highlighter)}
+          {toolButton('eraser', 'Borracha', Eraser)}
+          {toolButton('lasso', 'Laço', Lasso)}
+          {toolButton('text', 'Texto', Type)}
+          {toolButton('hand', 'Rolar', Hand)}
+          <button type="button" className="cadernos-tool" onClick={() => imageInput.current?.click()} disabled={Boolean(busy)} title="Inserir imagem">
+            <ImagePlus size={18} aria-hidden="true" /><span>Imagem</span>
+          </button>
+          <input ref={imageInput} type="file" accept="image/*" hidden aria-label="Escolher imagem"
+            onChange={(e) => { const f = e.target.files?.[0]; e.target.value = ''; if (f) void insertImage(f); }} />
+        </div>
+        {(tool === 'pen' || tool === 'highlighter' || tool === 'text' || (tool === 'lasso' && selection.size > 0)) && (
+          <div className="cadernos-group" role="group" aria-label="Cor">
+            {colors.map((c) => (
+              <button key={c} type="button" className={`cadernos-color${currentColor === c ? ' is-active' : ''}`} style={{ background: c }} aria-pressed={currentColor === c} aria-label={INK_NAMES[c] ?? c}
+                onClick={() => {
+                  if (tool === 'highlighter') setHlColor(c); else setInkColor(c);
+                  if (tool === 'lasso') commit({ strokes: recolorStrokes(page.strokes, selection, c), texts: page.texts });
+                  if (tool === 'text' && text) setText({ color: c });
+                }} />
+            ))}
+          </div>
+        )}
+        {(tool === 'pen' || tool === 'highlighter') && (
+          <div className="cadernos-group" role="group" aria-label="Espessura">
+            {WIDTHS[tool].map((w, i) => {
+              const active = (tool === 'pen' ? penWidth : hlWidth) === w;
+              return (
+                <button key={w} type="button" className={`cadernos-width${active ? ' is-active' : ''}`} aria-pressed={active} aria-label={['Fina', 'Média', 'Grossa'][i]}
+                  onClick={() => (tool === 'pen' ? setPenWidth(w) : setHlWidth(w))}>
+                  <span style={{ height: Math.max(2, w / (tool === 'pen' ? 1 : 3)) }} />
+                </button>
+              );
+            })}
+          </div>
+        )}
+        <div className="cadernos-group">
+          <button type="button" className="cadernos-tool" onClick={() => restore('undo')} disabled={!h.undo.length} title="Desfazer"><Undo2 size={18} aria-hidden="true" /><span>Desfazer</span></button>
+          <button type="button" className="cadernos-tool" onClick={() => restore('redo')} disabled={!h.redo.length} title="Refazer"><Redo2 size={18} aria-hidden="true" /><span>Refazer</span></button>
+          {pickedImage && (
+            <button type="button" className="cadernos-tool" onClick={removePicked}>
+              <Trash2 size={18} aria-hidden="true" /><span>Apagar imagem</span>
+            </button>
+          )}
+          {selection.size > 0 && (
+            <button type="button" className="cadernos-tool" onClick={() => { commit({ strokes: page.strokes.filter((s) => !selection.has(s.id)), texts: page.texts }); setSelection(new Set()); }}>
+              <Trash2 size={18} aria-hidden="true" /><span>Apagar seleção</span>
+            </button>
+          )}
+        </div>
+        <div className="cadernos-group">
+          <button type="button" className="cadernos-tool" onClick={() => setZoom((z) => Math.max(0.5, +(z - 0.25).toFixed(2)))} aria-label="Diminuir zoom"><ZoomOut size={18} aria-hidden="true" /></button>
+          <span className="cadernos-zoom" aria-live="polite">{Math.round(zoom * 100)}%</span>
+          <button type="button" className="cadernos-tool" onClick={() => setZoom((z) => Math.min(3, +(z + 0.25).toFixed(2)))} aria-label="Aumentar zoom"><ZoomIn size={18} aria-hidden="true" /></button>
+          <label className="cadernos-check"><input type="checkbox" checked={penOnly} onChange={(e) => setPenOnly(e.target.checked)} /> Só caneta</label>
+        </div>
+      </div>
+
+      {busy && <p className="cadernos-busy" role="status">{busy}</p>}
+
+      {text && tool === 'text' && (
+        <div className="ni-panel cadernos-textedit">
+          <label htmlFor="cadernos-text">Texto da caixa</label>
+          <textarea id="cadernos-text" value={text.text} onChange={(e) => setText({ text: e.target.value.slice(0, TEXT_LIMIT) })} maxLength={TEXT_LIMIT} rows={3} autoFocus />
+          <small className="cadernos-text-count">{text.text.length}/{TEXT_LIMIT}</small>
+          <div className="cadernos-textedit-row">
+            <label>Tamanho
+              <select value={text.size} onChange={(e) => setText({ size: Number(e.target.value) })}>
+                {[14, 18, 20, 24, 32].map((s) => <option key={s} value={s}>{s}</option>)}
+              </select>
+            </label>
+            <button type="button" className="cadernos-ghost" onClick={() => { commit({ strokes: page.strokes, texts: page.texts.filter((t) => t.id !== text.id) }); setActiveText(null); }}>Excluir caixa</button>
+            <button type="button" className="cadernos-ghost" onClick={() => setActiveText(null)}>Pronto</button>
+          </div>
+        </div>
+      )}
+
+      <div className="cadernos-workspace">
+        <nav className="cadernos-pages" aria-label="Páginas">
+          <ol>
+            {notebook.pages.map((p, i) => (
+              <li key={p.id}>
+                <button type="button" className={i === pageIndex ? 'is-active' : undefined} aria-current={i === pageIndex ? 'page' : undefined} onClick={() => setPageIndex(i)} aria-label={`Página ${i + 1}`}>
+                  <PageThumb page={p} nbId={notebook.id} load={loadAsset} /><span>{i + 1}</span>
+                </button>
+              </li>
+            ))}
+          </ol>
+          <button type="button" className="cadernos-ghost" onClick={addPage}><Plus size={16} aria-hidden="true" /> Página</button>
+          <div className="cadernos-pagetools">
+            <button type="button" className="cadernos-ghost" onClick={() => movePage(-1)} disabled={pageIndex === 0} aria-label="Mover página para cima">↑</button>
+            <button type="button" className="cadernos-ghost" onClick={() => movePage(1)} disabled={pageIndex === notebook.pages.length - 1} aria-label="Mover página para baixo">↓</button>
+            <button type="button" className="cadernos-ghost" onClick={deletePage} aria-label={notebook.pages.length === 1 ? 'Limpar página' : 'Excluir página'}><Minus size={16} aria-hidden="true" /></button>
+          </div>
+          <label className="cadernos-paper">Papel
+            <select value={page.paper} onChange={(e) => changePaper(e.target.value as PaperKind)}>
+              {PAPERS.map((p) => <option key={p.id} value={p.id}>{p.label}</option>)}
+            </select>
+          </label>
+          <label className="cadernos-paper">Cor da folha
+            <select value={page.tone} onChange={(e) => changeTone(e.target.value as PaperTone)}>
+              {TONES.map((t) => <option key={t.id} value={t.id}>{t.label}</option>)}
+            </select>
+          </label>
+          <button type="button" className="cadernos-ghost" onClick={() => void exportPng()}><Download size={16} aria-hidden="true" /> Exportar PNG</button>
+        </nav>
+
+        <div className="cadernos-canvas-wrap">
+          <svg
+            ref={svgRef}
+            className={`cadernos-page tool-${tool}${penOnly ? ' pen-only' : ''}`}
+            viewBox={`0 0 ${PAGE_WIDTH} ${PAGE_HEIGHT}`}
+            style={{ width: PAGE_WIDTH * zoom }}
+            role="img"
+            aria-label={`Página ${pageIndex + 1} de ${notebook.title}: ${shown.strokes.length} traços e ${shown.texts.filter((t) => t.text.trim()).length} caixas de texto`}
+            onPointerDown={onDown} onPointerMove={onMove} onPointerUp={onUp} onPointerCancel={onUp}
+          >
+            <Paper kind={page.paper} tone={page.tone} />
+            <Media page={{ ...page, images: shownImages }} nbId={notebook.id} load={loadAsset} />
+            <Ink strokes={shown.strokes} selected={selection} />
+            <Texts texts={shown.texts} />
+            {liveStroke && <Ink strokes={[liveStroke]} />}
+            <g className="cadernos-overlay">
+              {lassoPath && lassoPath.length >= 4 && <polyline points={lassoPath.join(' ')} fill="rgba(44,74,122,0.06)" stroke="#2c4a7a" strokeDasharray="6 5" strokeWidth={1.5} />}
+              {selectionBox && tool === 'lasso' && <rect x={selectionBox.minX} y={selectionBox.minY} width={selectionBox.maxX - selectionBox.minX} height={selectionBox.maxY - selectionBox.minY} fill="none" stroke="#2c4a7a" strokeDasharray="4 4" strokeWidth={1.2} />}
+              {pickedImage && (() => {
+                const m = shownImages.find((i) => i.id === pickedImage);
+                return m && (
+                  <g>
+                    <rect x={m.x} y={m.y} width={m.w} height={m.h} fill="none" stroke="#2c4a7a" strokeDasharray="5 4" strokeWidth={1.6} />
+                    <circle cx={m.x + m.w} cy={m.y + m.h} r={11} fill="#fff" stroke="#2c4a7a" strokeWidth={2} />
+                  </g>
+                );
+              })()}
+              {text && <rect x={text.x - 6} y={text.y - text.size} width={Math.max(60, text.text.split('\n').reduce((m, l) => Math.max(m, l.length), 0) * text.size * 0.55) + 12} height={text.size * 1.3 * Math.max(1, text.text.split('\n').length) + 8} fill="none" stroke="#2c4a7a" strokeDasharray="4 4" />}
+            </g>
+          </svg>
+        </div>
+      </div>
+    </div>
+  );
+}
+

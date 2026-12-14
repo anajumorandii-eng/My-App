@@ -1,7 +1,15 @@
-# Crivo
+# My Crivo
 
-App de estudo para vestibulares de Medicina (Fuvest, Unicamp, Unesp, Famerp,
-Unifesp, ENEM). React 19 + TypeScript + Vite no cliente, Express no servidor,
+My Crivo é o produto deste repositório (`anajumorandii-eng/My-App`). A interface
+também usa a forma curta Crivo, e o assistente de IA se chama CRIVO. Para escolher
+a ferramenta para interface, cena interativa ou vídeo, consulte o quadro em
+`AGENTS.md`.
+
+App de estudo para vestibulares de Medicina e de Direito (Fuvest, Unicamp,
+Unesp, Famerp, Unifesp, UFMS, ENEM). O curso-alvo sai do Perfil e é lido por
+`src/lib/courses.ts`; o plano da expansão está em
+`docs/expansao-ufms-direito-2026-11-30/README.md`.
+React 19 + TypeScript + Vite no cliente, Express no servidor,
 Firestore para os dados da estudante.
 
 A estudante é a Ana Júlia. **O assistente de IA do app se chama CRIVO** — nunca
@@ -15,20 +23,26 @@ renomeadas.
 
 ## Estado atual e precedência — auditoria de 05/10/2026
 
-Base confirmada com `origin/main`: `4c6227f6998157275b7d7fd5db0b64a988e4dac5`.
-A Entrega E/Gramática foi integrada na PR #260; isolamento de Resumos e contraste na PR #261. A Entrega F (oito fundamentos de Literatura) foi integrada na PR #262. A Entrega G (século XIX) foi integrada na PR #263. A Entrega H (Machado e Modernismo até 30) foi integrada na PR #264. A Entrega I (45-1980) foi integrada na PR #266. A Entrega J (Literatura final) foi integrada na PR #267. A Entrega K (Sociologia do H3) foi integrada na PR #268. As Entregas L (19 de Filosofia) e N (12 de Sociologia do H2), que encerram Humanas, foram integradas juntas na PR #269. A Entrega O propõe os 16 capítulos R1 de Redação, com evidências em `docs/visual-integral-2026-10-06/entrega-o/README.md`. A fonte operacional é
+Base confirmada com `origin/main`: `baa56d9` (30/11/2026).
+A Entrega E/Gramática foi integrada na PR #260; isolamento de Resumos e contraste na PR #261. A Entrega F (oito fundamentos de Literatura) foi integrada na PR #262. A Entrega G (século XIX) foi integrada na PR #263. A Entrega H (Machado e Modernismo até 30) foi integrada na PR #264. A Entrega I (45-1980) foi integrada na PR #266. A Entrega J (Literatura final) foi integrada na PR #267. A Entrega K (Sociologia do H3) foi integrada na PR #268. As Entregas L (19 de Filosofia) e N (12 de Sociologia do H2), que encerram Humanas, foram integradas juntas na PR #269. A Entrega O tratou os 16 capítulos R1 de Redação (`docs/visual-integral-2026-10-06/entrega-o/README.md`). A Entrega P (15 capítulos R2) foi integrada na PR #499, com evidências em `docs/visual-integral-2026-11-30/entrega-p/README.md`. A fonte operacional é
 `docs/PLANO-GERAL-CRIVO-2026-10-03.md` + `docs/FILA-VISUAL-2026-10-03.json`;
 as filas históricas da continuidade não são tarefas novas.
 
-- 613 capítulos com representação: 8 experimentos, 43 pranchas, 375 instrumentos
-  e 187 cenas; zero lacunas. Isso mede presença, não aprovação editorial.
-- 612 resumos profundos: 568 em revisão 2, dois em revisão 3 e 42 em revisão 1
-  (todos de Redação, R2 e R3).
-- Fila: 255 achados tratados, 43 pendentes, 315 mecanismos preservados.
-- Inventário formal: 532 não revisados, 81 em validação, zero aprovações
-  registradas. Não promover aprovação por contagem ou teste automático.
-- Humanas (H1, H2, H3) sem pendências na proposta. R1 tratado na proposta O. Próxima
-  entrega editorial/visual: R2/R3 (Redação, 42) e A1. Defeitos confirmados de persistência/acessibilidade podem
+- 613 capítulos de resumo com representação: 7 experimentos, 43 pranchas,
+  376 instrumentos e 187 cenas. O catálogo do Visual tem 634 entradas: as 21
+  a mais são capítulos de Atualidades (`atu-*`) sem artefato próprio, que
+  recebem o aviso como lacuna honesta. Isso mede presença, não aprovação
+  editorial.
+- 612 resumos profundos: 504 em revisão 2, 78 em revisão 3, três em revisão 4
+  e 27 em revisão 1 (todos de Redação, lote R3).
+- Fila: 270 achados tratados, 28 pendentes (R3 com 27 e A1 com 1), 315
+  mecanismos preservados.
+- Inventário formal (634 linhas): 553 não revisados, 81 em validação, zero
+  aprovações registradas. Não promover aprovação por contagem ou teste
+  automático.
+- Humanas (H1, H2, H3) sem pendências na proposta. R1 tratado na Entrega O e R2
+  na Entrega P (#499). Próxima entrega editorial/visual: R3 (Redação, 27), com A1
+  integrada. Defeitos confirmados de persistência/acessibilidade podem
   receber prioridade, conforme o plano geral.
 - A personalização visual vigente abrange **todas as matérias**. O escopo antigo
   limitado a Ciências foi substituído; seus números abaixo são históricos.
@@ -56,7 +70,20 @@ outro artefato que vá para o repositório. Isso vale só para a conversa.
 **Trabalhe em branches e abra PR automaticamente.** A instrução posterior da
 Ana Júlia, reafirmada em 03/10/2026, autoriza publicar alterações em outra
 branch e abrir PR sem pedir confirmação novamente. Ela substitui a decisão
-de trabalhar somente na `main` de 14/09/2026. Não faça merge automático.
+de trabalhar somente na `main` de 14/09/2026.
+
+**Merge automático é permitido** (Ana Júlia, 30/11/2026), e substitui a
+proibição anterior. Antes de fazer o merge de uma PR, todas estas condições
+precisam valer:
+- a implementação está completa, e a PR não é rascunho;
+- `npm run lint` está limpo e `npm test` está verde no commit final;
+- o CI da PR não está vermelho;
+- não há conflito com a `main`.
+
+Se faltar qualquer uma delas, a PR fica aberta e o bloqueio é registrado.
+PR em rascunho, aberta como checkpoint de trabalho incompleto, nunca recebe
+merge.
+
 Antes de editar, atualize e audite `origin/main` e confira PRs abertas para
 não repetir nem sobrescrever trabalho recente. Preserve alterações locais.
 
@@ -74,7 +101,7 @@ git switch -c fix/nome-da-correcao
 trabalho. Concluir as verificações obrigatórias, enviar a branch e abrir ou
 atualizar PR em rascunho quando a implementação estiver incompleta. Não
 encerrar como salvo apenas localmente; registrar qualquer bloqueio real de
-envio e o ponto exato de retomada. Nunca fazer merge automático.
+envio e o ponto exato de retomada. Checkpoint em rascunho não recebe merge.
 
 ## Comandos
 
@@ -111,9 +138,10 @@ retrato é 834×1112, em paisagem 1366×900.
   com `MODULE_NOT_FOUND` em vez de erro de tipo, e `npm test` para em
   `tsx: not found` sem rodar um teste sequer.
 - `settings.json` registra esse hook e autoriza instalação local (`npm install`,
-  `npm ci`), lint/testes/build e leitura Git (`status`, `diff`, `log`, `show`).
-  Instalação e build escrevem arquivos locais; a lista não autoriza push ou
-  merge. O fluxo de branch/PR vem da instrução explícita registrada acima.
+  `npm ci`), lint/testes/build, leitura Git (`status`, `diff`, `log`, `show`)
+  e, a pedido da Ana Júlia em 21/11/2026, o fluxo de branch (`add`, `commit`,
+  `push`, `fetch`, `pull`, `switch`, `checkout`, `branch`, `merge`): sem isso o
+  verificador do modo automático recusava commits já autorizados por ela.
 - `skills/` tem as 36 skills do projeto no formato que o Claude Code lê. Elas
   vivem também em `.agents/skills/`, que é o formato do Codex, e
   `skills-lock.json` continua sendo a fonte da verdade — o README de
@@ -121,7 +149,7 @@ retrato é 834×1112, em paisagem 1366×900.
 
 ## Banco de questões
 
-`public/questions.json` guarda 4.127 questões e é mesclado por id com o
+`public/questions.json` guarda 7.874 questões e é mesclado por id com o
 Firestore em `src/hooks/useQuestions.ts`. Questões vindas de apostila carregam
 `originalPages: {url, page}[]`, apontando para recortes WebP em
 `public/question-media/apostilas/<colecao>/<id>-p<N>.webp`.
@@ -183,8 +211,9 @@ revisão no id das seções (`-editorial-v${rev}-`). **É isso que impede o
 progresso de leitura dos 612 capítulos de zerar** a cada mudança de texto: só o
 capítulo que mudou volta a pedir leitura. Ao reescrever, sempre suba o `rev`.
 
-Estado na proposta O: 570 de 612 com aprofundamento (568 em revisão 2 e dois
-em revisão 3). Resta Redação (42, R2 e R3), depois dos 16 de R1; Literatura (37), Filosofia (35) e Sociologia (27) foram tratadas. Executar
+Estado após a Entrega P (#499): 585 de 612 com aprofundamento (504 em revisão 2, 78 em
+revisão 3 e três em revisão 4). Resta Redação R3 (27), depois dos 16 de R1 e
+dos 15 de R2; Literatura (37), Filosofia (35) e Sociologia (27) foram tratadas. Executar
 junto à fila visual por ID; LG3 continua; fundamentos (F, #262), século XIX
 (G, #263) Machado/Modernismo até 30 (H, #264), 45-1980 (I, #266) e os finais (J, #267) já foram tratados. Reconciliar a integração de K antes de repetir os capítulos. Não repetir Gramática.
 
@@ -295,6 +324,31 @@ defeito de "Inversão de Funções" abrindo "Função logarítmica".
 cartão o texto do nó 0 enquanto o `boardPair` coloria ali o nó 1.
 `pairContract.test.tsx` renderiza todo instrumento registrado e falha se isso
 voltar.
+
+### Oficina de redação
+
+`src/views/visual-instruments/WritingOperations.tsx` atende R1 e R2 (31
+capítulos). Cada estado cita literalmente uma seção do resumo
+(`WritingOperations.test.tsx` confere a âncora), e a cena mostra o efeito de
+uma decisão sobre um trecho: versões do mesmo trecho, notas por competência,
+corte do mapa de ideias, proporção da introdução, marcas da redação-modelo.
+Cena que só nomeia fatores ("quem lê / voz / função / efeito") foi o achado
+que tirou esses capítulos de `writingInstrumentLab.ts`; o R3 ainda está lá.
+
+- **A cena é remontada a cada estado** (`key={state}`). Dois estados seguidos
+  com versões reaproveitavam o índice escolhido, e o índice 2 num estado de
+  duas versões quebrava a tela.
+- **Botão interno não pode ter o nome de um estado.** O teste e a leitura por
+  leitor de tela procuram o estado pelo nome; "Tese" como versão e como
+  estado era ambíguo.
+- **Projeto de Texto saiu do experimento exato `argument`.** O experimento
+  vence o instrumento no resolvedor, e a lista de parágrafos escondia a
+  oficina. Ao trocar a representação, regenere a matriz (`npm run
+  visual:matrix`), o inventário (`UPDATE_VISUAL_QUALITY=1 npx vitest run
+  src/views/visualQuality.test.ts`) e `challenge-links.json`; subir o `rev`
+  muda os IDs de seção, e os testes desses arquivos falham até isso.
+- Para capturar, a tela abre na **Cena 3D**; a oficina fica no botão
+  **Esquema**.
 
 ### Anotação manuscrita
 
@@ -427,11 +481,69 @@ Decorrências que devem ser preservadas:
   tentativa, e renomeá-lo orfanaria a evidência já registrada. A tela corrige só
   a inicial, na exibição.
 
+## Leitura Crivo por matéria
+
+`src/components/StudyReader.tsx` abre qualquer material em página inteira.
+Até 30/11/2026, toda leitura tinha a mesma capa: vinheta de caderno, "Seu
+caderno de leitura.", "Recordar · Conectar · Aplicar" e destaque vinho; só
+Literatura trocava a imagem. Agora `src/lib/readingIdentity.ts` (módulo puro,
+em `node:test`) dá a cada matéria destaque, frase, nota do índice e três
+verbos. A PR #500 introduziu as vinhetas desenhadas em SVG. A capa editorial
+amplia a arte e usa uma composição com espaço próprio para o texto.
+
+- **A matéria vem de `data-print-subject`**, com nomes variados ("Língua
+  Portuguesa", "Gramática", "Língua Inglesa", "Entendimento de Texto").
+  `readingSubjectKey` reconhece os apelidos. Não deduza a matéria do tópico:
+  o ateliê de Redação gravava "Língua Portuguesa" com o tema da estudante no
+  tópico, e a redação com tema preenchido abria como Gramática; o ateliê
+  agora grava "Redação". Material novo com nome de matéria inédito cai na
+  capa neutra: acrescente o apelido.
+- **O destaque substitui `--wine`** pela especificidade de `[data-subject]`,
+  inclusive no tema noturno e na impressão. A cor não vem de
+  `SUBJECT_REGISTRY`, desenhada para fundo escuro de cena; o teste confere
+  4,5:1 contra Marfim, Sálvia e Noturno.
+- **Ordem da arte:** capa preparada para o material, arte editorial da matéria
+  (a arte aprovada `literature.png` em Literatura) e `notebook.png` na leitura
+  sem matéria. As artes editoriais são decorativas e as novas imagens ficam
+  em `public/reading/editorial/`.
+- **Composição:** texto e arte editorial ficam em colunas próprias no desktop.
+  Em telas menores, a ilustração fica abaixo do texto. A capa neutra e a
+  preparada mantêm o encaixe original.
+
+## Cadernos
+
+`/cadernos` (`src/views/Cadernos.tsx`) é o caderno à mão livre, inspirado no
+GoodNotes e no Notas+: caneta com pressão, marca-texto, borracha de traço,
+laço (mover, recolorir, apagar), caixa de texto, onze modelos de papel
+(essenciais, folhas de estudo e planejamento) em três cores de folha, páginas, zoom, "Só caneta" (o dedo rola e não
+risca) e exportação PNG. Geometria e leitura ficam em `src/lib/notebooks.ts`,
+módulo puro em `node:test`.
+
+- **O traço é vetor (x, y, pressão), nunca imagem**, pela mesma razão das
+  pranchas: raster não deixa apagar um traço só nem mover a seleção.
+- **Uma página por documento** em `users/{uid}/notebooks/{id}/pages/{pageId}`,
+  com os pontos codificados em base 36: um caderno inteiro estoura 1 MiB.
+- A criação segue o fluxo pedido pela Ana Júlia a partir do GoodNotes: menu
+  Novo (caderno ou nota rápida) e diálogo com prévia de capa e papel. Na folha
+  escura a caneta começa branca, porque preto sobre escuro não aparece.
+- **Importar PDF e inserir imagem.** Cada folha do PDF vira uma página com a
+  imagem por baixo da tinta (`background`); imagem colada é `images[]`, movida
+  e redimensionada pelo laço. O conteúdo fica fora da página: IndexedDB
+  (`crivo-notebook-assets`) no aparelho e `notebooks/{id}/assets/{assetId}`
+  na nuvem, comprimido até caber em 900 mil caracteres. No localStorage um PDF
+  de vinte folhas já estouraria os ~5 MB. O envio sobe os assets antes das
+  páginas, para nenhuma página na nuvem apontar para imagem que lá não existe.
+- Local primeiro: `crivo-notebooks-v1:<uid|local>` no `localStorage`. A chave
+  leva o uid para quem troca de conta não abrir cadernos alheios.
+
 ## Cronograma na aba Revisões
 
 Com um cronograma importado, `/revisoes` abre pelo dia dele (`StudyPlanToday`):
 fase, blocos com horário e o botão que abre a atividade dentro da central,
-provas e prazos. Sem cronograma, segue o roteiro genérico de antes. Os dois
+provas e prazos. Sem cronograma, o dia vem da semana recorrente da Agenda
+(`routineStudyPlan`, em `src/features/availability/routineDay.ts`), com o
+roteiro genérico logo abaixo. A rotina tem um editor só, o da Agenda: não crie
+outro. Os dois
 não aparecem juntos: o roteiro monta blocos de 5 a 15 minutos e discordaria
 dos blocos de 2h do cronograma.
 
@@ -465,6 +577,14 @@ compara as chamadas do cliente com as rotas do servidor — mantenha-o passando.
 Capas por IA, PDF e streaming de revisões: ler antes
 `docs/CONTEXTO-IA-IMAGENS-PDF-2026-10-27.md`. As variáveis `OMNIROUTE_*` são
 nomes legados e não identificam o provedor atual.
+
+Capas: a direção aprovada em 09/11/2026 para todas as matérias está em
+`docs/capas-vivas-2026-11-09/README.md`, com referências visuais. Exige cenas
+vivas e amplas, integradas à página e conectadas através da dobra por um
+elemento do próprio recorte, preservando tipografia e moldura nativas.
+O refinamento de cor exige pigmentos vivos nos protagonistas e aquarelas
+leves nas margens. Conferir a saída pela rota real e pelo compositor nativo;
+uma prévia feita fora desse fluxo não certifica o resultado do motor ativo.
 
 Prompts que produzem JSON estruturado são analisados por parsers tolerantes
 (`src/lib/errorDiagnosis.ts`), que nunca lançam e rebaixam confiança que o

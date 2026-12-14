@@ -1,5 +1,7 @@
 {
-    "recommendations": [
-        "openai.chatgpt"
-    ]
+  "recommendations": [
+    "anthropic.claude-code",
+    "openai.chatgpt",
+    "vitest.explorer"
+  ]
 }

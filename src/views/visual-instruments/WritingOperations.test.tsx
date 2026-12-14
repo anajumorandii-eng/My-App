@@ -13,7 +13,7 @@ afterEach(cleanup);
 const ids = Object.keys(WRITING_OPERATIONS) as WritingOperationId[];
 const summaryOf = (id: WritingOperationId) => interactiveSummaries.find(item => item.subject === 'Redação' && item.topic === WRITING_OPERATIONS[id].topic)!;
 
-describe('Redação R1: repertório e análise de tema com o caso do próprio capítulo', () => {
+describe('Redação R1 e R2: oficina com o caso do próprio capítulo', () => {
   it.each(ids)('%s abre a oficina própria e mantém o par dos nós 1 e 2', async id => {
     const summary = summaryOf(id);
     const candidate = visualCandidates(summary)[0];
@@ -64,7 +64,7 @@ describe('Redação R1: repertório e análise de tema com o caso do próprio ca
     expect(screen.getByText(/3 de 5: falta agente, meio/)).toBeInTheDocument();
   });
 
-  it('os dezesseis capítulos estão revisados no padrão do aprofundamento', () => {
+  it('os capítulos da oficina estão revisados no padrão do aprofundamento', () => {
     for (const config of Object.values(WRITING_OPERATIONS)) {
       const chapter = chapters.find(item => item.subject === 'Redação' && item.topic === config.topic)!;
       expect(chapter.rev).toBe(2);
@@ -82,5 +82,63 @@ describe('Redação R1: repertório e análise de tema com o caso do próprio ca
     // O texto antigo creditava o conceito a José Murilo de Carvalho, que o usa
     // na leitura histórica mas não o formulou.
     expect(chapter.sections[4].content).toContain('descrito por Wanderley Guilherme dos Santos');
+  });
+
+  it('o R2 inteiro está na oficina, e o Projeto de Texto deixou o experimento antigo', () => {
+    const r2 = ['banca-rules', 'competency-score', 'idea-cut', 'text-project', 'repertoire-link', 'axis-to-cut', 'fit-levels', 'theme-border', 'genre-voice', 'classic-blocks', 'thesis-promise', 'context-door', 'closing-synthesis', 'closing-effect', 'model-marks'] as const;
+    expect(r2.filter(id => id in WRITING_OPERATIONS)).toHaveLength(15);
+    const project = summaryOf('text-project');
+    // A fila registrava uma lista de parágrafos que só mudava de destaque; o
+    // experimento exato vencia o instrumento na resolução e escondia a oficina.
+    expect(visualCandidates(project)[0].kind).toBe('instrument');
+  });
+
+  it('autor citado sem aplicação não conta como repertório cumprido', () => {
+    // A revisão automática da PR apontou que a cena marcava a competência 2
+    // como cumprida só pela citação, contra a pegadinha do próprio capítulo.
+    const view = render(<WritingOperation id="competency-score"/>);
+    const drawing = view.container.querySelector('svg')!.textContent!;
+    expect(drawing).toContain('citado, sem aplicação');
+    expect(drawing).toContain('1 de 4 cumpridos');
+  });
+
+  it('corrigir um defeito devolve os pontos só da competência dele', () => {
+    render(<WritingOperation id="competency-score"/>);
+    fireEvent.click(screen.getByRole('button', { name: 'Soma' }));
+    expect(screen.getByText(/Total 720 de 1000/)).toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: 'proposta sem meio nem fim' }));
+    expect(screen.getByText(/Total 840 de 1000/)).toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: '2º argumento repete o 1º' }));
+    expect(screen.getByText(/Total 920 de 1000/)).toBeInTheDocument();
+  });
+
+  it('o critério de corte risca as ideias com o motivo e ordena os ramos', () => {
+    const view = render(<WritingOperation id="idea-cut"/>);
+    fireEvent.click(screen.getByRole('button', { name: 'Seleção' }));
+    expect(view.container.querySelector('svg')!.textContent).not.toContain('sai:');
+    fireEvent.click(screen.getByRole('button', { name: 'Aplicar o critério' }));
+    const drawing = view.container.querySelector('svg')!.textContent!;
+    expect(drawing).toContain('sai: outro recorte');
+    expect(drawing).toContain('2º ramo');
+  });
+
+  it('retirar a explicação deixa a vaga vazia no parágrafo', () => {
+    const view = render(<WritingOperation id="classic-blocks"/>);
+    fireEvent.click(screen.getByRole('button', { name: 'Tempos' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Retirar a explicação' }));
+    expect(view.container.querySelector('svg')!.textContent).not.toContain('urgência, não hábito');
+    expect(screen.getByText(/nada diz por que ele importa/)).toBeInTheDocument();
+  });
+
+  it('cada versão do trecho redesenha o efeito, e a escolha não vaza para o estado seguinte', () => {
+    const view = render(<WritingOperation id="thesis-promise"/>);
+    fireEvent.click(screen.getByRole('button', { name: 'Formulação' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Afirmação' }));
+    expect(view.container.querySelector('svg')!.textContent).toContain('sim: há o que provar');
+    // O terceiro botão do estado anterior não existe no seguinte, de duas versões.
+    fireEvent.click(screen.getByRole('button', { name: 'Anúncio' }));
+    expect(screen.getByRole('button', { name: 'Cumpre' })).toHaveAttribute('aria-pressed', 'true');
+    fireEvent.click(screen.getByRole('button', { name: 'Desvia' }));
+    expect(view.container.querySelector('svg')!.textContent).toContain('projeto abandonado');
   });
 });

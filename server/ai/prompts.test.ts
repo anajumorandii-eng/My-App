@@ -295,3 +295,45 @@ test('guia combinado pede conexões, limites por tópico e palavras de comando s
   assert.match(prompt, /Não omita silenciosamente um tópico/);
   assert.doesNotMatch(prompt, /Domínio atual estimado/);
 });
+
+test('feedback discursivo pede nota estimada na escala da banca: 0 a 4 na Famerp, 0 a 5 na Fuvest', () => {
+  const build = (board: string) => buildAiPrompt('discursive-feedback', validateAiPayload('discursive-feedback', {
+    board, subject: 'Física', prompt: 'Calcule.', modelAnswer: ['Ponto'], studentAnswer: 'Resposta.',
+  }));
+  const famerp = build('Famerp');
+  assert.match(famerp, /vale de 0 a 4 pontos/);
+  assert.match(famerp, /nota item por item/);
+  assert.match(famerp, /\*\*Nota estimada: X de 4\*\*/);
+  const fuvest = build('Fuvest');
+  assert.match(fuvest, /vale de 0 a 5 pontos/);
+  assert.match(fuvest, /\*\*Nota estimada: X de 5\*\*/);
+  assert.doesNotMatch(fuvest, /0 a 4 pontos/);
+  // Sem escala confirmada, a nota sai em percentual, sem inventar a da banca.
+  const unicamp = build('Unicamp / Comvest');
+  assert.match(unicamp, /percentual dos pontos esperados/);
+  assert.match(unicamp, /\*\*Nota estimada: X%\*\*/);
+});
+
+test('com a lista do corretor, a correção pede a marcação de cada critério em JSON', () => {
+  const prompt = buildAiPrompt('discursive-feedback', validateAiPayload('discursive-feedback', {
+    board: 'Famerp', subject: 'Biologia', prompt: 'Cite.', modelAnswer: ['Ponto'], studentAnswer: 'Resposta.',
+    criteria: ['a1: Nematoda.', 'b1: Intestino delgado.'],
+  }));
+  assert.match(prompt, /- a1: Nematoda\.\n- b1: Intestino delgado\./);
+  assert.match(prompt, /"criterios"/);
+  const without = buildAiPrompt('discursive-feedback', validateAiPayload('discursive-feedback', {
+    board: 'Famerp', subject: 'Biologia', prompt: 'Cite.', modelAnswer: ['Ponto'], studentAnswer: 'Resposta.',
+  }));
+  assert.doesNotMatch(without, /"criterios"/);
+});
+
+test('a correção traz a resposta nota máxima e como chegar lá, a partir da resposta do aluno', () => {
+  const prompt = buildAiPrompt('discursive-feedback', validateAiPayload('discursive-feedback', {
+    board: 'Famerp', subject: 'Física', prompt: 'Calcule.', modelAnswer: ['Ponto'], studentAnswer: 'Resposta.',
+  }));
+  assert.match(prompt, /## Resposta nota máxima/);
+  assert.match(prompt, /Parta do que o aluno escreveu/);
+  assert.match(prompt, /## Como chegar lá/);
+  // As seções vêm antes das linhas finais, que a tela lê.
+  assert.ok(prompt.indexOf('## Como chegar lá') < prompt.indexOf('Termine exatamente'));
+});

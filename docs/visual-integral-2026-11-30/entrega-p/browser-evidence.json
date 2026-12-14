@@ -1,0 +1,1202 @@
+[
+ {
+  "id": "summary-redacao-a-dissertacao-no-vestibular-mitos-e-verdades",
+  "op": "banca-rules",
+  "w": 360,
+  "theme": "light",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-o-que-se-avalia-na-dissertacao-competencias-e-habilidades",
+  "op": "competency-score",
+  "w": 360,
+  "theme": "light",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-organizando-as-ideias-brainstorm-e-mind-maps",
+  "op": "idea-cut",
+  "w": 360,
+  "theme": "light",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-projeto-de-texto-em-favor-da-progressao-textual",
+  "op": "text-project",
+  "w": 360,
+  "theme": "light",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-repertorio-o-diferencial-de-redacoes-de-sucesso",
+  "op": "repertoire-link",
+  "w": 360,
+  "theme": "light",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-qual-sera-o-tema-deste-ano-grandes-eixos-tematicos",
+  "op": "axis-to-cut",
+  "w": 360,
+  "theme": "light",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-diferentes-graus-de-adequacao-a-proposta",
+  "op": "fit-levels",
+  "w": 360,
+  "theme": "light",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-tangenciamento-e-fuga-a-fronteira-do-tema",
+  "op": "theme-border",
+  "w": 360,
+  "theme": "light",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-generos-e-sua-relacao-com-a-estrutura-do-texto",
+  "op": "genre-voice",
+  "w": 360,
+  "theme": "light",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-estrutura-classica-do-texto-dissertativo",
+  "op": "classic-blocks",
+  "w": 360,
+  "theme": "light",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-paragrafo-de-introducao-delimitando-a-opiniao",
+  "op": "thesis-promise",
+  "w": 360,
+  "theme": "light",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-paragrafo-de-introducao-como-contextualizar",
+  "op": "context-door",
+  "w": 360,
+  "theme": "light",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-conclusao-por-sintese-ou-retomada-da-tese",
+  "op": "closing-synthesis",
+  "w": 360,
+  "theme": "light",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-conclusao-sumarizacao-focalizacao-e-expressividade",
+  "op": "closing-effect",
+  "w": 360,
+  "theme": "light",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-redacoes-nota-1000-trunfos-a-inspirar",
+  "op": "model-marks",
+  "w": 360,
+  "theme": "light",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-a-dissertacao-no-vestibular-mitos-e-verdades",
+  "op": "banca-rules",
+  "w": 390,
+  "theme": "light",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-o-que-se-avalia-na-dissertacao-competencias-e-habilidades",
+  "op": "competency-score",
+  "w": 390,
+  "theme": "light",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-organizando-as-ideias-brainstorm-e-mind-maps",
+  "op": "idea-cut",
+  "w": 390,
+  "theme": "light",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-projeto-de-texto-em-favor-da-progressao-textual",
+  "op": "text-project",
+  "w": 390,
+  "theme": "light",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-repertorio-o-diferencial-de-redacoes-de-sucesso",
+  "op": "repertoire-link",
+  "w": 390,
+  "theme": "light",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-qual-sera-o-tema-deste-ano-grandes-eixos-tematicos",
+  "op": "axis-to-cut",
+  "w": 390,
+  "theme": "light",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-diferentes-graus-de-adequacao-a-proposta",
+  "op": "fit-levels",
+  "w": 390,
+  "theme": "light",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-tangenciamento-e-fuga-a-fronteira-do-tema",
+  "op": "theme-border",
+  "w": 390,
+  "theme": "light",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-generos-e-sua-relacao-com-a-estrutura-do-texto",
+  "op": "genre-voice",
+  "w": 390,
+  "theme": "light",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-estrutura-classica-do-texto-dissertativo",
+  "op": "classic-blocks",
+  "w": 390,
+  "theme": "light",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-paragrafo-de-introducao-delimitando-a-opiniao",
+  "op": "thesis-promise",
+  "w": 390,
+  "theme": "light",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-paragrafo-de-introducao-como-contextualizar",
+  "op": "context-door",
+  "w": 390,
+  "theme": "light",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-conclusao-por-sintese-ou-retomada-da-tese",
+  "op": "closing-synthesis",
+  "w": 390,
+  "theme": "light",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-conclusao-sumarizacao-focalizacao-e-expressividade",
+  "op": "closing-effect",
+  "w": 390,
+  "theme": "light",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-redacoes-nota-1000-trunfos-a-inspirar",
+  "op": "model-marks",
+  "w": 390,
+  "theme": "light",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-a-dissertacao-no-vestibular-mitos-e-verdades",
+  "op": "banca-rules",
+  "w": 834,
+  "theme": "light",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-o-que-se-avalia-na-dissertacao-competencias-e-habilidades",
+  "op": "competency-score",
+  "w": 834,
+  "theme": "light",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-organizando-as-ideias-brainstorm-e-mind-maps",
+  "op": "idea-cut",
+  "w": 834,
+  "theme": "light",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-projeto-de-texto-em-favor-da-progressao-textual",
+  "op": "text-project",
+  "w": 834,
+  "theme": "light",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-repertorio-o-diferencial-de-redacoes-de-sucesso",
+  "op": "repertoire-link",
+  "w": 834,
+  "theme": "light",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-qual-sera-o-tema-deste-ano-grandes-eixos-tematicos",
+  "op": "axis-to-cut",
+  "w": 834,
+  "theme": "light",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-diferentes-graus-de-adequacao-a-proposta",
+  "op": "fit-levels",
+  "w": 834,
+  "theme": "light",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-tangenciamento-e-fuga-a-fronteira-do-tema",
+  "op": "theme-border",
+  "w": 834,
+  "theme": "light",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-generos-e-sua-relacao-com-a-estrutura-do-texto",
+  "op": "genre-voice",
+  "w": 834,
+  "theme": "light",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-estrutura-classica-do-texto-dissertativo",
+  "op": "classic-blocks",
+  "w": 834,
+  "theme": "light",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-paragrafo-de-introducao-delimitando-a-opiniao",
+  "op": "thesis-promise",
+  "w": 834,
+  "theme": "light",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-paragrafo-de-introducao-como-contextualizar",
+  "op": "context-door",
+  "w": 834,
+  "theme": "light",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-conclusao-por-sintese-ou-retomada-da-tese",
+  "op": "closing-synthesis",
+  "w": 834,
+  "theme": "light",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-conclusao-sumarizacao-focalizacao-e-expressividade",
+  "op": "closing-effect",
+  "w": 834,
+  "theme": "light",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-redacoes-nota-1000-trunfos-a-inspirar",
+  "op": "model-marks",
+  "w": 834,
+  "theme": "light",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-a-dissertacao-no-vestibular-mitos-e-verdades",
+  "op": "banca-rules",
+  "w": 1366,
+  "theme": "light",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-o-que-se-avalia-na-dissertacao-competencias-e-habilidades",
+  "op": "competency-score",
+  "w": 1366,
+  "theme": "light",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-organizando-as-ideias-brainstorm-e-mind-maps",
+  "op": "idea-cut",
+  "w": 1366,
+  "theme": "light",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-projeto-de-texto-em-favor-da-progressao-textual",
+  "op": "text-project",
+  "w": 1366,
+  "theme": "light",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-repertorio-o-diferencial-de-redacoes-de-sucesso",
+  "op": "repertoire-link",
+  "w": 1366,
+  "theme": "light",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-qual-sera-o-tema-deste-ano-grandes-eixos-tematicos",
+  "op": "axis-to-cut",
+  "w": 1366,
+  "theme": "light",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-diferentes-graus-de-adequacao-a-proposta",
+  "op": "fit-levels",
+  "w": 1366,
+  "theme": "light",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-tangenciamento-e-fuga-a-fronteira-do-tema",
+  "op": "theme-border",
+  "w": 1366,
+  "theme": "light",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-generos-e-sua-relacao-com-a-estrutura-do-texto",
+  "op": "genre-voice",
+  "w": 1366,
+  "theme": "light",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-estrutura-classica-do-texto-dissertativo",
+  "op": "classic-blocks",
+  "w": 1366,
+  "theme": "light",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-paragrafo-de-introducao-delimitando-a-opiniao",
+  "op": "thesis-promise",
+  "w": 1366,
+  "theme": "light",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-paragrafo-de-introducao-como-contextualizar",
+  "op": "context-door",
+  "w": 1366,
+  "theme": "light",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-conclusao-por-sintese-ou-retomada-da-tese",
+  "op": "closing-synthesis",
+  "w": 1366,
+  "theme": "light",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-conclusao-sumarizacao-focalizacao-e-expressividade",
+  "op": "closing-effect",
+  "w": 1366,
+  "theme": "light",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-redacoes-nota-1000-trunfos-a-inspirar",
+  "op": "model-marks",
+  "w": 1366,
+  "theme": "light",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-a-dissertacao-no-vestibular-mitos-e-verdades",
+  "op": "banca-rules",
+  "w": 360,
+  "theme": "dark",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-o-que-se-avalia-na-dissertacao-competencias-e-habilidades",
+  "op": "competency-score",
+  "w": 360,
+  "theme": "dark",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-organizando-as-ideias-brainstorm-e-mind-maps",
+  "op": "idea-cut",
+  "w": 360,
+  "theme": "dark",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-projeto-de-texto-em-favor-da-progressao-textual",
+  "op": "text-project",
+  "w": 360,
+  "theme": "dark",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-repertorio-o-diferencial-de-redacoes-de-sucesso",
+  "op": "repertoire-link",
+  "w": 360,
+  "theme": "dark",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-qual-sera-o-tema-deste-ano-grandes-eixos-tematicos",
+  "op": "axis-to-cut",
+  "w": 360,
+  "theme": "dark",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-diferentes-graus-de-adequacao-a-proposta",
+  "op": "fit-levels",
+  "w": 360,
+  "theme": "dark",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-tangenciamento-e-fuga-a-fronteira-do-tema",
+  "op": "theme-border",
+  "w": 360,
+  "theme": "dark",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-generos-e-sua-relacao-com-a-estrutura-do-texto",
+  "op": "genre-voice",
+  "w": 360,
+  "theme": "dark",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-estrutura-classica-do-texto-dissertativo",
+  "op": "classic-blocks",
+  "w": 360,
+  "theme": "dark",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-paragrafo-de-introducao-delimitando-a-opiniao",
+  "op": "thesis-promise",
+  "w": 360,
+  "theme": "dark",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-paragrafo-de-introducao-como-contextualizar",
+  "op": "context-door",
+  "w": 360,
+  "theme": "dark",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-conclusao-por-sintese-ou-retomada-da-tese",
+  "op": "closing-synthesis",
+  "w": 360,
+  "theme": "dark",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-conclusao-sumarizacao-focalizacao-e-expressividade",
+  "op": "closing-effect",
+  "w": 360,
+  "theme": "dark",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-redacoes-nota-1000-trunfos-a-inspirar",
+  "op": "model-marks",
+  "w": 360,
+  "theme": "dark",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-a-dissertacao-no-vestibular-mitos-e-verdades",
+  "op": "banca-rules",
+  "w": 390,
+  "theme": "dark",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-o-que-se-avalia-na-dissertacao-competencias-e-habilidades",
+  "op": "competency-score",
+  "w": 390,
+  "theme": "dark",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-organizando-as-ideias-brainstorm-e-mind-maps",
+  "op": "idea-cut",
+  "w": 390,
+  "theme": "dark",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-projeto-de-texto-em-favor-da-progressao-textual",
+  "op": "text-project",
+  "w": 390,
+  "theme": "dark",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-repertorio-o-diferencial-de-redacoes-de-sucesso",
+  "op": "repertoire-link",
+  "w": 390,
+  "theme": "dark",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-qual-sera-o-tema-deste-ano-grandes-eixos-tematicos",
+  "op": "axis-to-cut",
+  "w": 390,
+  "theme": "dark",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-diferentes-graus-de-adequacao-a-proposta",
+  "op": "fit-levels",
+  "w": 390,
+  "theme": "dark",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-tangenciamento-e-fuga-a-fronteira-do-tema",
+  "op": "theme-border",
+  "w": 390,
+  "theme": "dark",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-generos-e-sua-relacao-com-a-estrutura-do-texto",
+  "op": "genre-voice",
+  "w": 390,
+  "theme": "dark",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-estrutura-classica-do-texto-dissertativo",
+  "op": "classic-blocks",
+  "w": 390,
+  "theme": "dark",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-paragrafo-de-introducao-delimitando-a-opiniao",
+  "op": "thesis-promise",
+  "w": 390,
+  "theme": "dark",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-paragrafo-de-introducao-como-contextualizar",
+  "op": "context-door",
+  "w": 390,
+  "theme": "dark",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-conclusao-por-sintese-ou-retomada-da-tese",
+  "op": "closing-synthesis",
+  "w": 390,
+  "theme": "dark",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-conclusao-sumarizacao-focalizacao-e-expressividade",
+  "op": "closing-effect",
+  "w": 390,
+  "theme": "dark",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-redacoes-nota-1000-trunfos-a-inspirar",
+  "op": "model-marks",
+  "w": 390,
+  "theme": "dark",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-a-dissertacao-no-vestibular-mitos-e-verdades",
+  "op": "banca-rules",
+  "w": 834,
+  "theme": "dark",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-o-que-se-avalia-na-dissertacao-competencias-e-habilidades",
+  "op": "competency-score",
+  "w": 834,
+  "theme": "dark",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-organizando-as-ideias-brainstorm-e-mind-maps",
+  "op": "idea-cut",
+  "w": 834,
+  "theme": "dark",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-projeto-de-texto-em-favor-da-progressao-textual",
+  "op": "text-project",
+  "w": 834,
+  "theme": "dark",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-repertorio-o-diferencial-de-redacoes-de-sucesso",
+  "op": "repertoire-link",
+  "w": 834,
+  "theme": "dark",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-qual-sera-o-tema-deste-ano-grandes-eixos-tematicos",
+  "op": "axis-to-cut",
+  "w": 834,
+  "theme": "dark",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-diferentes-graus-de-adequacao-a-proposta",
+  "op": "fit-levels",
+  "w": 834,
+  "theme": "dark",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-tangenciamento-e-fuga-a-fronteira-do-tema",
+  "op": "theme-border",
+  "w": 834,
+  "theme": "dark",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-generos-e-sua-relacao-com-a-estrutura-do-texto",
+  "op": "genre-voice",
+  "w": 834,
+  "theme": "dark",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-estrutura-classica-do-texto-dissertativo",
+  "op": "classic-blocks",
+  "w": 834,
+  "theme": "dark",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-paragrafo-de-introducao-delimitando-a-opiniao",
+  "op": "thesis-promise",
+  "w": 834,
+  "theme": "dark",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-paragrafo-de-introducao-como-contextualizar",
+  "op": "context-door",
+  "w": 834,
+  "theme": "dark",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-conclusao-por-sintese-ou-retomada-da-tese",
+  "op": "closing-synthesis",
+  "w": 834,
+  "theme": "dark",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-conclusao-sumarizacao-focalizacao-e-expressividade",
+  "op": "closing-effect",
+  "w": 834,
+  "theme": "dark",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-redacoes-nota-1000-trunfos-a-inspirar",
+  "op": "model-marks",
+  "w": 834,
+  "theme": "dark",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-a-dissertacao-no-vestibular-mitos-e-verdades",
+  "op": "banca-rules",
+  "w": 1366,
+  "theme": "dark",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-o-que-se-avalia-na-dissertacao-competencias-e-habilidades",
+  "op": "competency-score",
+  "w": 1366,
+  "theme": "dark",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-organizando-as-ideias-brainstorm-e-mind-maps",
+  "op": "idea-cut",
+  "w": 1366,
+  "theme": "dark",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-projeto-de-texto-em-favor-da-progressao-textual",
+  "op": "text-project",
+  "w": 1366,
+  "theme": "dark",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-repertorio-o-diferencial-de-redacoes-de-sucesso",
+  "op": "repertoire-link",
+  "w": 1366,
+  "theme": "dark",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-qual-sera-o-tema-deste-ano-grandes-eixos-tematicos",
+  "op": "axis-to-cut",
+  "w": 1366,
+  "theme": "dark",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-diferentes-graus-de-adequacao-a-proposta",
+  "op": "fit-levels",
+  "w": 1366,
+  "theme": "dark",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-tangenciamento-e-fuga-a-fronteira-do-tema",
+  "op": "theme-border",
+  "w": 1366,
+  "theme": "dark",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-generos-e-sua-relacao-com-a-estrutura-do-texto",
+  "op": "genre-voice",
+  "w": 1366,
+  "theme": "dark",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-estrutura-classica-do-texto-dissertativo",
+  "op": "classic-blocks",
+  "w": 1366,
+  "theme": "dark",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-paragrafo-de-introducao-delimitando-a-opiniao",
+  "op": "thesis-promise",
+  "w": 1366,
+  "theme": "dark",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-paragrafo-de-introducao-como-contextualizar",
+  "op": "context-door",
+  "w": 1366,
+  "theme": "dark",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-conclusao-por-sintese-ou-retomada-da-tese",
+  "op": "closing-synthesis",
+  "w": 1366,
+  "theme": "dark",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-conclusao-sumarizacao-focalizacao-e-expressividade",
+  "op": "closing-effect",
+  "w": 1366,
+  "theme": "dark",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ },
+ {
+  "id": "summary-redacao-redacoes-nota-1000-trunfos-a-inspirar",
+  "op": "model-marks",
+  "w": 1366,
+  "theme": "dark",
+  "maxOverflow": 0,
+  "clipped": [],
+  "collisions": [],
+  "errors": []
+ }
+]

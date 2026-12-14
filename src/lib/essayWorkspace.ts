@@ -26,11 +26,11 @@ export function essayCorrectionQuestion(board: string, theme: string, plan: Essa
     previous ? `Reavalie a reescrita, verificando se a ruptura anterior foi resolvida sem criar novo problema. Ruptura anterior: ${previous.rupture}\nVersão original para comparação:\n${previous.draft}` : '',
   ].filter(Boolean).join('\n\n');
 }
-export function readEssayCurrent(scope: string): Omit<EssayVersion, 'id' | 'date'> {
+export function readEssayCurrent(scope: string, practiceBoard?: string): Omit<EssayVersion, 'id' | 'date'> {
   try {
     const value = JSON.parse(localStorage.getItem(`crivo_essay_current_v1:${scope}`) ?? 'null');
-    if (value && ['ENEM', 'Fuvest', 'Unicamp', 'Unesp/Vunesp', 'Famerp', 'Unifesp'].includes(value.board) && ['theme', 'draft', 'rewrite'].every(key => typeof value[key] === 'string') && value.plan && Object.keys(emptyEssayPlan).every(key => typeof value.plan[key] === 'string')) return value;
+    if (value && (!practiceBoard || value.board === practiceBoard) && ['ENEM', 'Fuvest', 'Unicamp', 'Unesp/Vunesp', 'Famerp', 'Unifesp'].includes(value.board) && ['theme', 'draft', 'rewrite'].every(key => typeof value[key] === 'string') && value.plan && Object.keys(emptyEssayPlan).every(key => typeof value.plan[key] === 'string')) return value;
   } catch { /* Um registro inválido não substitui o rascunho legado. */ }
   const legacy = (key: string) => { try { return scope === 'demo' ? localStorage.getItem(key) ?? '' : ''; } catch { return ''; } };
-  return { board: 'ENEM', theme: legacy('juju-essay-theme'), draft: legacy('juju-essay-draft'), rewrite: legacy('juju-essay-rewrite'), plan: readEssayPlan(`crivo_essay_plan_v1:${scope}`) };
+  return { board: practiceBoard ?? 'ENEM', theme: legacy('juju-essay-theme'), draft: legacy('juju-essay-draft'), rewrite: legacy('juju-essay-rewrite'), plan: readEssayPlan(`crivo_essay_plan_v1:${scope}`) };
 }

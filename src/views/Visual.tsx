@@ -1,7 +1,7 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { AnimatePresence, motion, useReducedMotion } from 'motion/react';
 import { useNavigate, useSearchParams } from 'react-router-dom';
-import { ArrowLeft, Compass, HelpCircle, RotateCcw, Search, Undo2, Waypoints, X } from 'lucide-react';
+import { ArrowLeft, ChartNoAxesColumn, ChevronLeft, ChevronRight, Compass, HelpCircle, RotateCcw, Search, Undo2, Waypoints, X } from 'lucide-react';
 import { interactiveSummaries } from '../data/interactiveSummaries';
 import { useMateriaLembrada } from '../hooks/useMateriaLembrada';
 
@@ -30,24 +30,12 @@ import { registrarRecente } from './visual-boards/BuscaRapida';
 import { ChapterObjectIcon } from './visual-boards/ChapterObjectIcon';
 import './Visual.css';
 import './VisualAtlas.css';
+import './VisualNavigation.css';
+import './VisualStudyFlow.css';
 
 type Mode = 'explorar' | 'testar' | 'reconstruir';
 
 const MODE_LABEL: Record<Mode, string> = { explorar: 'Explorar', testar: 'Testar', reconstruir: 'Reconstruir' };
-const MODE_HINT: Record<Mode, string> = {
-  explorar: 'Observe a cena e percorra as etapas. Depois, teste o que aprendeu.',
-  testar: 'Recupere sem consultar. O que você escrever vira evidência.',
-  reconstruir: 'Recomponha os elos que o diagnóstico escondeu.',
-};
-
-const REPRESENTATION_LABEL = {
-  board: 'na mesma prancha',
-  experiment: 'no mesmo experimento',
-  instrument: 'no mesmo instrumento',
-  scene: 'na mesma cena',
-  fallback: 'na mesma estrutura visual',
-} as const;
-
 const MODES: Mode[] = ['explorar', 'testar', 'reconstruir'];
 const NODE_H = 62;
 const NODE_GAP = 46;
@@ -95,7 +83,7 @@ const displayLabel = (label: string) => label.charAt(0).toUpperCase() + label.sl
 
 function StateBadge({ state }: { state: NodeState }) {
   return (
-    <span data-state={state} className="inline-flex items-center gap-1.5 rounded-full border border-zinc-200 dark:border-zinc-700 px-2.5 py-1 text-xs font-semibold">
+    <span data-state={state} className="inline-flex items-center gap-1.5 rounded-full border border-[var(--line)] px-2.5 py-1 text-xs font-semibold">
       <span className="vs-swatch" aria-hidden="true" />
       {NODE_STATE_LABEL[state]}
     </span>
@@ -140,32 +128,32 @@ function VisualLibrary({ onOpen, preferencias }: {
       {/* Mais de sessenta tópicos não cabem em fileira de chips: campo agrupado. */}
       <div className="vs-lib-filtros grid gap-3 sm:grid-cols-[220px_1fr]">
         <label className="text-sm">
-          <span className="mb-1 block font-semibold text-zinc-600 dark:text-zinc-400">Disciplina</span>
+          <span className="mb-1 block font-semibold text-[var(--dim)]">Disciplina</span>
           <select
             value={subject}
             onChange={(event) => { setSubject(event.target.value); setLimit(60); }}
-            className="w-full rounded-xl border border-zinc-300 bg-transparent px-3 py-2.5 dark:border-zinc-700"
+            className="w-full rounded-xl border border-[var(--line)] bg-transparent px-3 py-2.5"
           >
             <option value="">Todas</option>
             {subjects.map((item) => <option key={item} value={item}>{item}</option>)}
           </select>
         </label>
         <label className="text-sm">
-          <span className="mb-1 block font-semibold text-zinc-600 dark:text-zinc-400">Buscar capítulo</span>
+          <span className="mb-1 block font-semibold text-[var(--dim)]">Buscar capítulo</span>
           <span className="relative block">
             <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-zinc-400" aria-hidden="true" />
             <input
               value={query}
               onChange={(event) => { setQuery(event.target.value); setLimit(60); }}
               placeholder="Termodinâmica, Revolução Francesa…"
-              className="w-full rounded-xl border border-zinc-300 bg-transparent py-2.5 pl-9 pr-3 dark:border-zinc-700"
+              className="w-full rounded-xl border border-[var(--line)] bg-transparent py-2.5 pl-9 pr-3"
             />
           </span>
         </label>
       </div>
 
       {list.length === 0 ? (
-        <p role="status" className="rounded-2xl border border-zinc-200 p-6 text-sm text-zinc-500 dark:border-zinc-800">
+        <p role="status" className="rounded-2xl border border-[var(--line)] p-6 text-sm text-[var(--dim)]">
           Nenhum capítulo encontrado com esses filtros.
         </p>
       ) : (
@@ -174,7 +162,7 @@ function VisualLibrary({ onOpen, preferencias }: {
             <li key={item.id}>
               <button
                 onClick={() => onOpen(item.id)}
-                className="vs-lib-card w-full rounded-2xl border border-zinc-200 bg-white p-4 text-left transition hover:border-indigo-400 dark:border-zinc-800 dark:bg-zinc-900"
+                className="vs-lib-card w-full rounded-2xl border border-[var(--line)] bg-[var(--surface)] p-4 text-left transition hover:border-[var(--action-primary)]"
                 style={{ '--card-cor': ambienteDoCapitulo(item, preferencias.cor).paleta.a } as React.CSSProperties}
               >
                   {/* O quadradinho com o ícone da matéria e o do tópico ficava em
@@ -184,11 +172,11 @@ function VisualLibrary({ onOpen, preferencias }: {
                   <div className="flex items-start gap-4">
                     <ChapterObjectIcon chapterId={item.id} />
                     <div>
-                      <span className="vs-lib-card-materia text-xs font-bold uppercase tracking-wide text-indigo-600 dark:text-indigo-400">
+                      <span className="vs-lib-card-materia text-xs font-bold uppercase tracking-wide text-[var(--text)]">
                         {item.subject} • {item.topic}
                       </span>
                       <span className="mt-1 block font-bold">{item.title}</span>
-                      <span className="mt-1 block text-sm text-zinc-500">{item.sections.length} nós • {item.retrieval[0]?.expectedElements.length ?? 0} relações</span>
+                      <span className="mt-1 block text-sm text-[var(--dim)]">{item.sections.length} nós • {item.retrieval[0]?.expectedElements.length ?? 0} relações</span>
                     </div>
                   </div>
               </button>
@@ -286,6 +274,10 @@ export default function Visual() {
   const [mode, setMode] = useState<Mode>('explorar');
   const [journeyStep, setJourneyStep] = useState(0);
   const [focusReading, setFocusReading] = useState(false);
+  const [showStudyReference, setShowStudyReference] = useState(false);
+  const [reconstructionRound, setReconstructionRound] = useState<{
+    chapterId: string; relations: ReturnType<typeof chooseHiddenRelations>;
+  } | null>(null);
   const [selectedNode, setSelectedNode] = useState<string | null>(null);
   const [disagreed, setDisagreed] = useState(false);
   const [mostrarDominio, setMostrarDominio] = useState(false);
@@ -300,6 +292,17 @@ export default function Visual() {
   // Preferências do Personalizar, que agora mora no topo do app (layout).
   const preferencias = useAmbienteApp()?.preferencias ?? PREFERENCIAS_PADRAO;
   const summary = summaryId ? interactiveSummaries.find((item) => item.id === summaryId) : undefined;
+  // A ordem global de `interactiveSummaries` intercala blocos soltos de outras
+  // matérias (ex.: índice 0 é Física seguido por Atualidades no índice 1). A
+  // navegação fica na disciplina do capítulo aberto, preservando a mesma ordem
+  // que a estudante vê ao filtrar a biblioteca visual.
+  const subjectChapters = useMemo(
+    () => (summary ? interactiveSummaries.filter((item) => item.subject === summary.subject) : []),
+    [summary],
+  );
+  const chapterIndex = summary ? subjectChapters.findIndex((item) => item.id === summary.id) : -1;
+  const prevChapter = chapterIndex > 0 ? subjectChapters[chapterIndex - 1] : null;
+  const nextChapter = chapterIndex >= 0 && chapterIndex < subjectChapters.length - 1 ? subjectChapters[chapterIndex + 1] : null;
   const map = useMemo(() => (summary ? buildVisualMap(summary) : null), [summary]);
   const itemProgress = summary ? progress[summary.id] : undefined;
   const answers = useMemo(
@@ -315,7 +318,11 @@ export default function Visual() {
   useAmbienteDaTela(ambiente, preferencias);
   useEffect(() => { if (summary) registrarRecente(summary.id); }, [summary]);
 
-  const hidden = useMemo(() => (map ? chooseHiddenRelations(map, answers) : []), [map, answers]);
+  const suggestedHidden = useMemo(() => (map ? chooseHiddenRelations(map, answers) : []), [map, answers]);
+  // Registrar evidência pode mudar as prioridades. A rodada conserva as
+  // questões que a estudante respondeu até ela escolher reiniciar.
+  const hidden = mode === 'reconstruir' && reconstructionRound && reconstructionRound.chapterId === summary?.id
+    ? reconstructionRound.relations : suggestedHidden;
   const intervention = useMemo(() => (map ? minimalIntervention(map, answers) : null), [map, answers]);
 
   const states = useMemo(() => {
@@ -324,10 +331,20 @@ export default function Visual() {
     return Object.fromEntries(map.nodes.map((node) => [node.id, nodeState(node, itemProgress, relationStates)]));
   }, [map, answers, itemProgress]);
 
-  const changeMode = (next: Mode) => {
+  const changeMode = (next: Mode, focusPanel = false) => {
+    if (next === 'reconstruir' && summary && reconstructionRound?.chapterId !== summary.id) {
+      setReconstructionRound({ chapterId: summary.id, relations: suggestedHidden });
+    }
     setMode(next);
+    setShowStudyReference(false);
     setSelectedNode(null);
     setDisagreed(false);
+    if (focusPanel) {
+      requestAnimationFrame(() => {
+        const heading = document.getElementById(`visual-mode-panel-${next}`)?.querySelector<HTMLElement>('.vs-practice-panel h2');
+        heading?.scrollIntoView?.({ block: 'start' }); heading?.focus({ preventScroll: true });
+      });
+    }
   };
 
   const readChallenge = () => {
@@ -359,19 +376,19 @@ export default function Visual() {
   // Trocar de capítulo tem de limpar a mesa: manter resposta e peças da anterior
   // faria a reconstrução corrigir o texto errado contra o mapa novo.
   useEffect(() => {
-    setFocusReading(false); setJourneyStep(0); setMode('explorar'); setSelectedNode(null); setDisagreed(false); setDraft(''); setFeedback(null);
+    setReconstructionRound(null); setShowStudyReference(false); setFocusReading(false); setJourneyStep(0); setMode('explorar'); setSelectedNode(null); setDisagreed(false); setDraft(''); setFeedback(null);
     setPlacements({}); setHistory([]); setGrades({}); setShowWhyHidden(false);
   }, [summaryId]);
 
   if (loading) {
-    return <div role="status" className="py-24 text-center text-zinc-500"><Waypoints className="mx-auto mb-3 h-8 w-8 animate-pulse" />Carregando o mapa e suas evidências…</div>;
+    return <div role="status" className="py-24 text-center text-[var(--dim)]"><Waypoints className="mx-auto mb-3 h-8 w-8 animate-pulse" />Carregando o mapa e suas evidências…</div>;
   }
 
   if (!summaryId || !map || !summary) {
     if (summaryId && !summary) {
       return (
         <div className="ni-main crivo-visual space-y-5">
-          <button onClick={() => setSearchParams({})} className="inline-flex items-center text-sm font-medium text-indigo-700 dark:text-indigo-300">
+          <button onClick={() => setSearchParams({})} className="inline-flex items-center text-sm font-medium text-[var(--text)]">
             <ArrowLeft className="mr-2 h-4 w-4" />Voltar ao Visual
           </button>
           <div role="alert" className="rounded-2xl border border-amber-300 bg-amber-50 p-6 dark:border-amber-900 dark:bg-amber-950/20">
@@ -451,15 +468,54 @@ export default function Visual() {
     <MolduraTecnologicaContext.Provider value={false}>
     {/* ni-main dá as margens que toda tela tem: sem ele o Visual encostava na
         barra lateral e na borda direita do iPad. */}
-    <div className={`ni-main crivo-visual crivo-visual--atlas${tecnologico ? ' crivo-visual--tech' : ''}`}>
+    <div className={`ni-main crivo-visual crivo-visual--atlas${tecnologico ? ' crivo-visual--tech' : ''} crivo-visual--focused-study`}>
       <header className="vs-topic-bar">
         <button onClick={() => setSearchParams({})} className="vs-back-button" aria-label="Voltar à biblioteca visual">
           <ArrowLeft aria-hidden="true" />
         </button>
         <div className="vs-topic-identity">
-          <span>{summary.subject} / {summary.topic}</span>
+          <span>{summary.subject}{summary.topic !== summary.title ? ` / ${summary.topic}` : ''}</span>
           <strong>{summary.title}</strong>
         </div>
+        <button
+          type="button"
+          className="vs-domain-toggle"
+          aria-label="Mostrar domínio"
+          title="Mostrar domínio"
+          aria-pressed={mostrarDominio}
+          onClick={() => setMostrarDominio((v) => !v)}
+        >
+          <ChartNoAxesColumn aria-hidden="true" />
+          <span>Mostrar domínio</span>
+        </button>
+        <nav className="vs-chapter-nav" aria-label="Navegação entre capítulos">
+          <button
+            type="button"
+            className="vs-chapter-nav-btn"
+            disabled={!prevChapter}
+            aria-label={prevChapter ? `Anterior: ${prevChapter.title}` : 'Anterior (primeiro capítulo da disciplina)'}
+            title={prevChapter ? `Anterior: ${prevChapter.title}` : 'Primeiro capítulo da disciplina'}
+            onClick={() => prevChapter && setSearchParams({ summary: prevChapter.id })}
+          >
+            <ChevronLeft aria-hidden="true" />
+            <span>Anterior</span>
+          </button>
+          <span className="vs-chapter-nav-pos">
+            <span className="sr-only">Capítulo {chapterIndex + 1} de {subjectChapters.length} em {summary.subject}</span>
+            <span aria-hidden="true">{chapterIndex + 1} / {subjectChapters.length}</span>
+          </span>
+          <button
+            type="button"
+            className="vs-chapter-nav-btn"
+            disabled={!nextChapter}
+            aria-label={nextChapter ? `Próximo: ${nextChapter.title}` : 'Próximo (último capítulo da disciplina)'}
+            title={nextChapter ? `Próximo: ${nextChapter.title}` : 'Último capítulo da disciplina'}
+            onClick={() => nextChapter && setSearchParams({ summary: nextChapter.id })}
+          >
+            <span>Próximo</span>
+            <ChevronRight aria-hidden="true" />
+          </button>
+        </nav>
       </header>
 
       {syncError && <div role="alert" className="rounded-xl border border-amber-200 bg-amber-50 p-3 text-sm text-amber-900">{syncError}</div>}
@@ -495,22 +551,7 @@ export default function Visual() {
         ))}
       </div>
 
-      {/* "Mostrar domínio": a leitura do capítulo inteiro de uma vez, em vez de
-          nó por nó pelo inspetor. Não é dado novo — é o mesmo `states` que já
-          colore cada cartão, reunido numa lista com a legenda ao lado. Sem a
-          legenda, a cor sozinha não diz o que significa para quem abriu a tela
-          pela primeira vez. */}
-      <button
-        type="button"
-        className="vs-domain-toggle"
-        aria-pressed={mostrarDominio}
-        onClick={() => setMostrarDominio((v) => !v)}
-      >
-        <span className="vs-domain-switch" aria-hidden="true" />
-        Mostrar domínio
-      </button>
       </div>
-      <p className="vs-mode-hint">{MODE_HINT[mode]}</p>
       </div>
 
       {mostrarDominio && (
@@ -545,7 +586,7 @@ export default function Visual() {
 
       <div data-study-mode={mode} className={`vs-workspace${!selectedNode && !intervention ? ' vs-workspace--solo' : ''}`}>
         <motion.section key={mode} id={`visual-mode-panel-${mode}`} role="tabpanel" aria-labelledby={`visual-mode-${mode}`} className="vs-main" initial={reducedMotion ? false : { opacity: 0 }} animate={{ opacity: 1 }} transition={{ duration: reducedMotion ? 0 : MOTION_DURATION.component }}>
-          {mode !== 'testar' && (
+          {mode === 'explorar' && (
             <AnimatePresence mode="wait">
               <motion.div
                 key={summary.id}
@@ -565,54 +606,47 @@ export default function Visual() {
                   mode={mode}
                   activeIndex={journeyStep}
                   onSelectStep={setJourneyStep}
-                  onPractice={() => changeMode('testar')}
-                  onReadChallenge={readChallenge}
+                  onReadStep={() => setFocusReading(true)}
                 />
               </motion.div>
             </AnimatePresence>
           )}
 
-          {mode !== 'testar' && <ConceptChain
-            key={'map-' + summary.id}
-            map={map}
-            states={states}
-            selectedId={selectedNode}
-            onSelect={selectNode}
-            hiddenEdgeIds={hiddenEdgeIds}
-            escondendo={mode === 'reconstruir'}
-          />}
-
-          {mode === 'explorar' && <VisualJourney key={'journey-' + summary.id} summary={summary} initialIndex={journeyStep} onStepChange={setJourneyStep} onPractice={() => changeMode('testar')} />}
-          {/* Quantas conexões o diagnóstico escondeu. Vivia dentro da prancha
-              adiabática — a única das 26 que não usava o BoardShell —, então
-              valia para um capítulo só. Aqui vale para todos, e a frase sobre
-              "responder sem consultar" saiu porque o MODE_HINT acima já a diz. */}
-          {mode === 'reconstruir' && hiddenEdgeIds.length > 0 && (
-            <p className="vs-active-mode-note" role="status">
-              {hiddenEdgeIds.length === 1
-                ? '1 conexão frágil priorizada para reconstrução.'
-                : `${hiddenEdgeIds.length} conexões frágeis priorizadas para reconstrução.`}
-            </p>
-          )}
-
+          {mode === 'explorar' && <VisualJourney key={'journey-' + summary.id} summary={summary} initialIndex={journeyStep} onStepChange={setJourneyStep} onPractice={() => changeMode('testar', true)} />}
+          {/* Em Explorar o mapa era mais uma leitura do capítulo logo abaixo da
+              cena, repetindo as cinco etapas que a leitura guiada já percorre.
+              Continua disponível — é por ele que se abre o conceito no
+              inspetor —, mas recolhido e depois da leitura. Em Reconstruir ele
+              fica na consulta sob demanda, depois do exercício. */}
+          {mode === 'explorar' && <details className="vs-mapa-recolhido">
+            <summary>Mapa do capítulo e domínio de cada conceito</summary>
+            <ConceptChain
+              key={'map-' + summary.id}
+              map={map}
+              states={states}
+              selectedId={selectedNode}
+              onSelect={selectNode}
+              hiddenEdgeIds={hiddenEdgeIds}
+              escondendo={false}
+            />
+          </details>}
           {mode === 'testar' && (
-            <section className="rounded-2xl border-2 border-indigo-200 bg-white p-5 dark:border-indigo-900 dark:bg-zinc-900">
-              <h2 className="font-bold">Recuperação sem consulta</h2>
+            <section className="vs-practice-panel">
+              <h2 tabIndex={-1} className="font-bold">Teste sua compreensão</h2>
               <p className="vs-recall-note mt-2 text-sm" data-visual-representation={representation}>
-                Recupere as relações que explorou {REPRESENTATION_LABEL[representation]}, sem consultar a cena ou a leitura.
+                Responda sem consultar a leitura.
               </p>
               {question ? (
                 <>
                   <p id="visual-recall-question" className="mt-2 font-semibold">{question.prompt}</p>
-                  <p id="visual-recall-context" className="vs-recall-note mt-2 text-sm">Etapa relacionada: {summary.sections[challengeSectionIndex(summary)]?.title}</p>
                   <textarea
                     aria-label="Sua resposta"
-                    aria-describedby="visual-recall-question visual-recall-context"
+                    aria-describedby="visual-recall-question"
                     rows={5}
                     value={draft}
                     onChange={(event) => { setDraft(event.target.value); setFeedback(null); }}
-                    placeholder="Reconstrua a relação entre os conceitos, sem voltar ao texto…"
-                    className="mt-3 w-full rounded-xl border border-zinc-300 bg-transparent p-3 dark:border-zinc-700"
+                    placeholder="Escreva sua resposta…"
+                    className="mt-3 w-full rounded-xl border border-[var(--line)] bg-transparent p-3"
                   />
                   <details className="mt-2">
                     <summary className="vs-recall-note cursor-pointer text-sm">Preciso de uma pista</summary>
@@ -621,45 +655,48 @@ export default function Visual() {
                   <button
                     disabled={!draft.trim()}
                     onClick={submitRecall}
-                    className="mt-4 rounded-xl bg-indigo-600 px-4 py-2.5 font-semibold text-white disabled:opacity-40"
+                    className="mt-4 rounded-xl bg-[var(--action-primary)] px-4 py-2.5 font-semibold text-[var(--text-inverse)] disabled:opacity-40"
                   >
                     Enviar para correção
                   </button>
                   {feedback && (
-                    <div role="status" className="mt-4 rounded-xl bg-zinc-100 p-4 text-sm dark:bg-zinc-800">
-                      <button type="button" onClick={readChallenge} className="mb-3 min-h-11 rounded-lg border px-3 py-2">Revisar a explicação deste desafio</button>
+                    <div role="status" className="mt-4 rounded-xl bg-[var(--surface2)] p-4 text-sm">
                       <p><strong>Você preservou:</strong> {feedback.matched.length ? feedback.matched.join(', ') : 'ainda nenhuma relação identificável'}</p>
                       {feedback.missing
-                        ? <p className="mt-2 text-amber-700 dark:text-amber-300"><strong>Primeiro elo ausente:</strong> {feedback.missing}.</p>
+                        ? <p className="mt-2 text-amber-800 dark:text-amber-300"><strong>Primeiro elo ausente:</strong> {feedback.missing}.</p>
                         : <p className="mt-2 text-emerald-700 dark:text-emerald-300"><strong>Estrutura essencial completa.</strong> {question.transferPrompt}</p>}
+                      <div className="vs-practice-next">
+                        <button type="button" onClick={readChallenge}>Revisar a leitura</button>
+                        <button type="button" onClick={() => changeMode('reconstruir', true)}>Reconstruir relações</button>
+                      </div>
                     </div>
                   )}
                 </>
               ) : (
-                <p className="mt-2 text-sm text-zinc-500">Este capítulo ainda não tem pergunta de recuperação.</p>
+                <p className="mt-2 text-sm text-[var(--dim)]">Este capítulo ainda não tem pergunta de recuperação.</p>
               )}
             </section>
           )}
 
           {mode === 'reconstruir' && (
-            <section className="rounded-2xl border-2 border-indigo-200 bg-white p-5 dark:border-indigo-900 dark:bg-zinc-900">
-              <h2 className="font-bold">Reconstrução ativa</h2>
+            <section className="vs-practice-panel">
+              <h2 tabIndex={-1} className="font-bold">Reconstrução ativa</h2>
               {hidden.length === 0 ? (
-                <p className="mt-2 text-sm text-zinc-500">Não há relação para ocultar neste capítulo.</p>
+                <p className="mt-2 text-sm text-[var(--dim)]">Não há relação para ocultar neste capítulo.</p>
               ) : (
                 <>
-                  <p className="mt-2 text-sm text-zinc-600 dark:text-zinc-300">
-                    O CRIVO ocultou primeiro as relações em que suas evidências são mais frágeis.
+                  <p className="mt-2 text-sm text-[var(--dim)]">
+                    Escolha uma relação para cada lacuna. Você também pode arrastar as opções.
                   </p>
                   <button
                     onClick={() => setShowWhyHidden((value) => !value)}
                     aria-expanded={showWhyHidden}
-                    className="mt-1 inline-flex items-center text-sm font-medium text-indigo-700 dark:text-indigo-300"
+                    className="mt-1 inline-flex items-center text-sm font-medium text-[var(--text)]"
                   >
                     <HelpCircle className="mr-1.5 h-4 w-4" aria-hidden="true" />Por que estas?
                   </button>
                   {showWhyHidden && (
-                    <ul className="mt-2 space-y-1 rounded-xl bg-zinc-100 p-3 text-sm dark:bg-zinc-800">
+                    <ul className="mt-2 space-y-1 rounded-xl bg-[var(--surface2)] p-3 text-sm">
                       {hidden.map((item) => <li key={item.relationId}>{item.reason}</li>)}
                     </ul>
                   )}
@@ -670,7 +707,7 @@ export default function Visual() {
                       return (
                         <li
                           key={item.relationId}
-                          className="vs-gap rounded-xl border border-zinc-200 p-4 dark:border-zinc-800"
+                          className="vs-gap rounded-xl border border-[var(--line)] p-4"
                           onDragOver={(event) => {
                             if (event.dataTransfer.types.includes('text/plain')) event.preventDefault();
                           }}
@@ -680,13 +717,12 @@ export default function Visual() {
                             if (bank.includes(label)) place(item.relationId, label);
                           }}
                         >
-                          <p className="text-xs font-bold uppercase tracking-wide text-zinc-500">Lacuna {index + 1}</p>
-                          <p className="mt-1 text-sm">Qual relação preenche este elo?</p>
+                          <p className="text-xs font-bold uppercase tracking-wide text-[var(--dim)]">Lacuna {index + 1}</p>
                           <div className="vs-drop-target" aria-live="polite">
                             <span aria-hidden="true">{placements[item.relationId] ? '✓' : '↳'}</span>
                             {placements[item.relationId]
                               ? displayLabel(placements[item.relationId])
-                              : 'Arraste uma relação para este espaço'}
+                              : 'Escolha uma opção abaixo'}
                           </div>
                           <div className="vs-bank mt-3 flex flex-wrap gap-2">
                             {bank.map((label) => {
@@ -704,7 +740,7 @@ export default function Visual() {
                                   }}
                                   onClick={() => place(item.relationId, label)}
                                   className={`rounded-lg border px-3 py-1.5 text-sm disabled:opacity-35 ${
-                                    chosen ? 'border-indigo-500 bg-indigo-50 font-semibold dark:bg-indigo-950/40' : 'border-zinc-300 dark:border-zinc-700'
+                                    chosen ? 'border-[var(--action-primary)] bg-[var(--surface2)] font-semibold' : 'border-[var(--line)]'
                                   }`}
                                 >
                                   {displayLabel(label)}
@@ -733,20 +769,20 @@ export default function Visual() {
                     <button
                       disabled={Object.keys(placements).length === 0}
                       onClick={submitReconstruction}
-                      className="rounded-xl bg-indigo-600 px-4 py-2.5 font-semibold text-white disabled:opacity-40"
+                      className="rounded-xl bg-[var(--action-primary)] px-4 py-2.5 font-semibold text-[var(--text-inverse)] disabled:opacity-40"
                     >
                       Conferir reconstrução
                     </button>
                     <button
                       disabled={history.length === 0}
                       onClick={() => { setPlacements(history[history.length - 1]); setHistory((items) => items.slice(0, -1)); setGrades({}); }}
-                      className="inline-flex items-center rounded-xl border border-zinc-300 px-4 py-2.5 text-sm font-medium disabled:opacity-40 dark:border-zinc-700"
+                      className="inline-flex items-center rounded-xl border border-[var(--line)] px-4 py-2.5 text-sm font-medium disabled:opacity-40"
                     >
                       <Undo2 className="mr-1.5 h-4 w-4" aria-hidden="true" />Desfazer
                     </button>
                     <button
-                      onClick={() => { setPlacements({}); setHistory([]); setGrades({}); }}
-                      className="inline-flex items-center rounded-xl border border-zinc-300 px-4 py-2.5 text-sm font-medium dark:border-zinc-700"
+                      onClick={() => { setPlacements({}); setHistory([]); setGrades({}); setReconstructionRound({ chapterId: summary.id, relations: suggestedHidden }); }}
+                      className="inline-flex items-center rounded-xl border border-[var(--line)] px-4 py-2.5 text-sm font-medium"
                     >
                       <RotateCcw className="mr-1.5 h-4 w-4" aria-hidden="true" />Reiniciar
                     </button>
@@ -755,6 +791,19 @@ export default function Visual() {
               )}
             </section>
           )}
+          {mode === 'reconstruir' && <details className="vs-rebuild-map" open={showStudyReference}>
+            <summary onClick={event => { event.preventDefault(); setShowStudyReference(value => !value); }}>
+              {summary.id === 'summary-biologia-biotecnologia' ? 'Consultar mapa do capítulo' : 'Consultar cena e mapa do capítulo'}
+            </summary>
+            {showStudyReference && <>
+              {summary.id !== 'summary-biologia-biotecnologia' && <VisualArtifact
+                summary={summary} representation={representation} map={map} states={states}
+                selectedId={selectedNode} onSelect={selectNode} hiddenEdgeIds={hiddenEdgeIds}
+                mode="reconstruir" activeIndex={journeyStep} onSelectStep={setJourneyStep}
+              />}
+              <ConceptChain map={map} states={states} selectedId={selectedNode} onSelect={selectNode} hiddenEdgeIds={hiddenEdgeIds} escondendo />
+            </>}
+          </details>}
         </motion.section>
 
 

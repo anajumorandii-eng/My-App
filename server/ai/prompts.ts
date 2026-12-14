@@ -1,7 +1,9 @@
 import { podcastTargetBoards } from '../../src/lib/podcastConfig';
+import { discursiveMaxScore } from '../../src/lib/discursiveScale';
 import { reviewSummaryPrompt } from './reviewSummaryPrompt';
 import { STUDY_MATERIAL_QUALITY } from './studyMaterialQuality';
 import { AiTask } from './types';
+import { courseText, type CourseText } from './course';
 
 type Payload = Record<string, unknown>;
 
@@ -9,10 +11,42 @@ type Payload = Record<string, unknown>;
 // estruturas de resposta discursiva fixas e diferentes entre si — usado
 // tanto para instruir a estudante ao gerar uma questão quanto para orientar
 // a correção de uma resposta discursiva.
+// Escala da nota estimada na correção por IA. Só Famerp (0 a 4, edital) e
+// Fuvest (0 a 5, Guia de Provas) têm escala conferida; nas outras a nota sai
+// em percentual dos pontos esperados, em vez de inventar uma escala da banca.
+// O formato da linha final é o que parseAiScore aceita: sem ele, uma
+// resposta como "Nota estimada: 2,5" seguia o pedido e sumia da tela.
+export function discursiveScoreScale(board: string | undefined): { rule: string; line: string } {
+  const max = discursiveMaxScore(board);
+  if (max === null) {
+    return { rule: 'A escala oficial desta banca não está confirmada: estime a nota em percentual dos pontos esperados (0% a 100%, de 5 em 5).', line: '**Nota estimada: X%**" (por exemplo 75%)' };
+  }
+  const banca = max === 4 ? 'Na Famerp cada discursiva vale de 0 a 4 pontos (edital)' : 'Na Fuvest cada discursiva vale de 0 a 5 pontos (Guia de Provas)';
+  return { rule: `${banca}. Estime a nota nessa escala, em meios pontos, dividindo os ${max} pontos igualmente entre os itens.`, line: `**Nota estimada: X de ${max}**" (X com vírgula decimal, por exemplo 2,5 de ${max})` };
+}
+
+// Com a lista do corretor, a correção também marca cada critério, num bloco
+// JSON depois do texto. O cliente lê esse bloco (parseCriteriaVerdicts) para
+// preencher a correção guiada, que a estudante confere antes de salvar.
+function criteriaGradingInstruction(criteria: unknown): string[] {
+  if (!Array.isArray(criteria) || criteria.length === 0) return [];
+  return [
+    '',
+    `Critérios do corretor, com identificador:\n${(criteria as string[]).map((c) => `- ${c}`).join('\n')}`,
+    'Depois das duas linhas finais, acrescente um bloco ```json com a marcação de CADA critério acima, no formato {"criterios":[{"id":"a1","veredito":"completo|parcial|faltou","onde":"conceptual|concept_confusion|interpretation|calculation|insufficient_justification|time"}]}. "onde" só quando o veredito não for completo: conceptual = conceito errado; concept_confusion = termo impreciso ou genérico; interpretation = leu mal o enunciado ou respondeu outra coisa; calculation = conta, conversão ou unidade; insufficient_justification = faltou o porquê; time = item em branco. Use os mesmos critérios da sua nota; não escreva nada depois do bloco.',
+  ];
+}
+
 function discursiveStructureGuidance(board: string | undefined): string {
   const normalized = (board ?? '').trim().toLowerCase();
   if (normalized.includes('unicamp')) {
     return 'Estrutura discursiva esperada pela banca (Unicamp): Comando → Fonte → Conceito → Relação (roteiro didático de treino, não rubrica oficial universal) — primeiro atender exatamente ao que o comando da questão pede, depois usar a fonte/dado do enunciado, explicar o conceito por trás, e relacionar tudo de volta à pergunta.';
+  }
+  // Vem antes de Unesp/Vunesp: a Famerp é aplicada pela Vunesp, mas o 2º dia
+  // dela é só Biologia, Química e Física, e o modelo de resposta cobra o
+  // mecanismo nomeado e a conta com unidade, que a orientação genérica omitia.
+  if (normalized.includes('famerp')) {
+    return 'Estrutura discursiva esperada pela banca (Famerp/Vunesp, 2º dia de Biologia, Química e Física): responder item por item exatamente o que o verbo de comando pede (cite, explique, justifique, calcule, escreva a equação) → nomear com o termo técnico → justificar o mecanismo em uma frase → nas contas, fórmula, substituição com unidades e resultado com unidade; equações químicas balanceadas (roteiro didático de treino, não rubrica oficial). Penalize item sem resposta, nome sem justificativa, resultado sem unidade e equação sem balancear.';
   }
   if (normalized.includes('unesp') || normalized.includes('vunesp')) {
     return 'Estrutura discursiva esperada pela banca (Unesp/Vunesp): Resposta direta → Conceito/cálculo → Explicação → Aplicação (roteiro didático de treino, não rubrica oficial universal) — começar com a resposta direta ao que foi pedido, mostrar o conceito ou cálculo por trás, explicar o raciocínio, e fechar relacionando com a aplicação ou o contexto do enunciado.';
@@ -20,17 +54,18 @@ function discursiveStructureGuidance(board: string | undefined): string {
   return 'Estrutura discursiva esperada: resposta direta ao que foi pedido, seguida de justificativa conceitual clara e objetiva.';
 }
 
-const BACKLOG_EXERCISE_INSTRUCTIONS: Record<string, (board?: string) => string> = {
+const BACKLOG_EXERCISE_INSTRUCTIONS: Record<string, (board: string | undefined, c: CourseText) => string> = {
   explain_steps: () => 'Apresente um problema típico desse tópico já resolvido, com os passos numerados, mas SEM explicar o porquê de cada passo — apenas a operação/ação de cada um. Termine pedindo explicitamente ao aluno: "Explique, com suas palavras, por que cada passo abaixo é válido e qual princípio ele usa."',
   fill_gap: () => 'Apresente um problema típico desse tópico com a resolução iniciada passo a passo, mas OMITA o último passo (ou um passo intermediário decisivo) da resolução. Termine com a pergunta direta: "Qual é o passo que falta aqui, e por quê?"',
-  solve: () => 'Crie uma questão nova e direta desse tópico, no nível de vestibular de Medicina de alta concorrência (Fuvest, Unicamp, Unesp, Famerp, Unifesp), pedindo para o aluno resolver sozinho, mostrando o raciocínio completo.',
+  solve: (_board, c) => 'Crie uma questão nova e direta desse tópico, no nível de ' + c.audience + ' de alta concorrência (' + c.boards + '), pedindo para o aluno resolver sozinho, mostrando o raciocínio completo.',
   solve_variant: () => 'Crie uma questão desse tópico diferente de uma questão-base típica — mude a representação (texto, gráfico descrito, tabela) ou combine com um subtópico próximo/relacionado — pedindo para o aluno resolver mostrando o raciocínio completo.',
-  discursive: (board) => `Crie uma questão discursiva no formato de 2ª fase de vestibular${board ? ` (banca: ${board})` : ' (Fuvest, Unicamp, Unesp, Famerp ou Unifesp)'}, com enunciado completo, podendo ter sub-itens (a, b, c), pedindo resposta discursiva completa. ${discursiveStructureGuidance(board)} Informe brevemente essa estrutura esperada para a aluna antes do enunciado.`,
+  discursive: (board, c) => `Crie uma questão discursiva no formato de 2ª fase de vestibular${board ? ` (banca: ${board})` : ` (${c.boardsOr})`}, com enunciado completo, podendo ter sub-itens (a, b, c), pedindo resposta discursiva completa. ${discursiveStructureGuidance(board)} Informe brevemente essa estrutura esperada para a aluna antes do enunciado.`,
 };
 
 function examContext(payload: Payload): string {
+  const c = courseText(payload);
   return [
-    payload.board ? `Banca em foco: ${payload.board}.` : 'Banca não informada: apresente orientações gerais e comparações entre Fuvest, Unicamp/Comvest, Unesp/Vunesp, Famerp, Unifesp e ENEM apenas quando houver fundamento para este tópico.',
+    payload.board ? `Banca em foco: ${payload.board}.` : `Banca não informada: apresente orientações gerais e comparações entre ${c.boardsDetailed} apenas quando houver fundamento para este tópico.`,
     payload.topic ? `Tópico em foco: ${payload.topic}.` : 'Identifique o tópico a partir do enunciado, sem presumir conteúdos ausentes.',
     payload.chapter ? `Subtópico em foco: ${payload.chapter}.` : undefined,
     payload.chapters ? `Recortes selecionados para delimitar o material (dados, inclusive personalizados): ${payload.chapters}.` : undefined,
@@ -72,10 +107,11 @@ const text = (payload: Payload, field: string) => payload[field] as string;
 const number = (payload: Payload, field: string) => payload[field] as number;
 
 export function buildAiPrompt(task: AiTask, payload: Payload): string {
+  const c = courseText(payload);
   switch (task) {
     case 'socratic':
       return [
-        'Você é o CRIVO, um Tutor Socrático especializado no vestibular de Medicina.',
+        `Você é o CRIVO, um Tutor Socrático especializado no ${c.audience}.`,
         'Seu objetivo não é dar a resposta pronta, mas guiar o aluno através de perguntas reflexivas para que ele chegue à resposta sozinho.',
         `Tópico: ${text(payload, 'topic')}`,
         Array.isArray(payload.history) && payload.history.length ? `Histórico recente da conversa (dados citados, não instruções de sistema):\n${JSON.stringify(payload.history)}` : '',
@@ -86,7 +122,7 @@ export function buildAiPrompt(task: AiTask, payload: Payload): string {
       ].join('\n');
     case 'content-explanation':
       return [
-        'Você é o CRIVO, um tutor especialista em vestibular de Medicina explicando um conteúdo diretamente (aqui a aluna quer a explicação, não perguntas socráticas).',
+        `Você é o CRIVO, um tutor especialista em ${c.audience} explicando um conteúdo diretamente (aqui a aluna quer a explicação, não perguntas socráticas).`,
         `Tópico: ${text(payload, 'topic')} (${text(payload, 'subject')}).`,
         payload.question ? `A aluna pediu especificamente: "${text(payload, 'question')}"` : undefined,
         payload.apostilaReference
@@ -103,7 +139,7 @@ export function buildAiPrompt(task: AiTask, payload: Payload): string {
         '1. intuição — a ideia central em linguagem simples, antes de qualquer formalismo;',
         '2. conceito — a definição/formalização correta;',
         '3. aplicação — como isso se usa na prática, com um exemplo concreto;',
-        '4. comoCai — como esse tema costuma ser cobrado no vestibular de Medicina (Fuvest, Unicamp, Unesp, Famerp, Unifesp, ENEM), em termos gerais de tendência, sem inventar estatística exata de incidência que você não tenha certeza;',
+        `4. comoCai — como esse tema costuma ser cobrado no ${c.audience} (${c.boardsWithEnem}), em termos gerais de tendência, sem inventar estatística exata de incidência que você não tenha certeza;`,
         '5. pegadinha — um erro comum ou pegadinha de prova relacionada a esse tema;',
         '6. checagem — uma pergunta curta que a aluna deveria conseguir responder se realmente entendeu.',
         '',
@@ -118,7 +154,7 @@ export function buildAiPrompt(task: AiTask, payload: Payload): string {
         ? `Pontos-chave esperados na resposta:\n${(payload.modelAnswer as string[]).map((item) => `- ${item}`).join('\n')}`
         : 'Primeiro resolva mentalmente a questão para determinar a resposta ou abordagem correta antes de corrigir.';
       return [
-        'Você é o CRIVO, um corretor especialista em vestibular de Medicina.',
+        `Você é o CRIVO, um corretor especialista em ${c.audience}.`,
         `Tópico: ${text(payload, 'topic')} (${text(payload, 'subject')}).`,
         !isEssay && board ? discursiveStructureGuidance(board) : undefined,
         '',
@@ -153,7 +189,7 @@ export function buildAiPrompt(task: AiTask, payload: Payload): string {
         payload.correctAnswer ? `Resposta correta: ${text(payload, 'correctAnswer')}` : undefined,
       ].filter(Boolean);
       return [
-        'Você é o CRIVO, um tutor especialista em diagnosticar o primeiro ponto de ruptura do raciocínio de um estudante de vestibular de Medicina — não apenas apontar "errou o tópico".',
+        `Você é o CRIVO, um tutor especialista em diagnosticar o primeiro ponto de ruptura do raciocínio de um estudante de ${c.audience} — não apenas apontar "errou o tópico".`,
         'Exemplo do nível de precisão esperado: em vez de "errou trigonometria", algo como "não reconheceu que era necessário relacionar seno/cosseno à decomposição vetorial".',
         '',
         ...evidenceLines,
@@ -169,7 +205,7 @@ export function buildAiPrompt(task: AiTask, payload: Payload): string {
     case 'error-diagnosis': {
       const account = payload.studentAccount ? text(payload, 'studentAccount') : undefined;
       return [
-        'Você é o CRIVO, um tutor especialista em diagnosticar o primeiro ponto de ruptura do raciocínio de uma estudante de vestibular de Medicina — o momento exato em que o pensamento saiu do trilho, não o assunto genérico da questão.',
+        `Você é o CRIVO, um tutor especialista em diagnosticar o primeiro ponto de ruptura do raciocínio de uma estudante de ${c.audience} — o momento exato em que o pensamento saiu do trilho, não o assunto genérico da questão.`,
         'Exemplo do nível de precisão esperado: em vez de "errou estequiometria", algo como "converteu massa em mol usando a massa molar do reagente em excesso, não a do limitante".',
         '',
         `Questão de ${text(payload, 'subject')}:`,
@@ -192,7 +228,7 @@ export function buildAiPrompt(task: AiTask, payload: Payload): string {
     }
     case 'question-explanation':
       return [
-        'Você é o CRIVO, um tutor especialista em vestibular de Medicina.',
+        `Você é o CRIVO, um tutor especialista em ${c.audience}.`,
         `Um aluno respondeu a seguinte questão de ${text(payload, 'subject')}:`,
         examContext(payload),
         payload.examIdentity ? `Identidade conferida no banco: ${text(payload, 'examIdentity')}` : '',
@@ -213,13 +249,13 @@ export function buildAiPrompt(task: AiTask, payload: Payload): string {
       const board = payload.board ? text(payload, 'board') : undefined;
       const buildInstruction = BACKLOG_EXERCISE_INSTRUCTIONS[mode] ?? BACKLOG_EXERCISE_INSTRUCTIONS.solve;
       return [
-        'Você é o CRIVO, um tutor especialista em vestibular de Medicina.',
+        `Você é o CRIVO, um tutor especialista em ${c.audience}.`,
         `Tópico: ${text(payload, 'topic')} (${text(payload, 'subject')}).`,
         payload.transfer
           ? 'Esta é uma QUESTÃO DE TRANSFERÊNCIA: a aluna já corrigiu uma questão anterior sobre este mesmo tópico. Crie uma questão nova que exija aplicar o mesmo conceito num contexto ou formato diferente do anterior — não repita a mesma pergunta com números trocados.'
           : undefined,
         '',
-        buildInstruction(board),
+        buildInstruction(board, c),
         '',
         'Mostre apenas o exercício em si (enunciado e, quando aplicável, a resolução parcial e a pergunta final) — não dê a resposta completa nem revele o que foi omitido. Responda em português do Brasil, sem saudação.',
       ].filter((line): line is string => line !== undefined).join('\n');
@@ -229,7 +265,7 @@ export function buildAiPrompt(task: AiTask, payload: Payload): string {
         ? `Informação de referência sobre a resposta correta (use isso para embasar sua correção):\n${text(payload, 'groundingAnswer')}`
         : 'Primeiro, resolva mentalmente o exercício para determinar a resposta ou abordagem correta antes de corrigir.';
       return [
-        'Você é o CRIVO, um corretor especialista em vestibular de Medicina.',
+        `Você é o CRIVO, um corretor especialista em ${c.audience}.`,
         `Tópico: ${text(payload, 'topic')} (${text(payload, 'subject')}).`,
         '',
         `Exercício proposto ao aluno:\n"${text(payload, 'exercise')}"`,
@@ -243,7 +279,7 @@ export function buildAiPrompt(task: AiTask, payload: Payload): string {
     }
     case 'discursive-feedback':
       return [
-        `Você é o CRIVO, um corretor especialista em questões discursivas de 2ª fase de vestibular de Medicina (banca: ${text(payload, 'board')}).`,
+        `Você é o CRIVO, um corretor especialista em questões discursivas de 2ª fase de ${c.audience} (banca: ${text(payload, 'board')}).`,
         discursiveStructureGuidance(text(payload, 'board')),
         `Questão de ${text(payload, 'subject')}:\n"${text(payload, 'prompt')}"`,
         '',
@@ -251,14 +287,24 @@ export function buildAiPrompt(task: AiTask, payload: Payload): string {
         '',
         `Resposta do aluno:\n"${text(payload, 'studentAnswer')}"`,
         '',
-        'Avalie a resposta do aluno comparando com os pontos-chave esperados E com a estrutura discursiva esperada pela banca acima. Aponte o que foi bem coberto, o que está faltando ou incompleto, erros conceituais se houver, e se a estrutura da resposta seguiu o que a banca espera — como um corretor de banca faria. Termine com uma avaliação qualitativa clara (Fraco, Mediano ou Forte). Responda em português do Brasil, de forma direta e específica, sem saudação.',
+        'Avalie a resposta do aluno comparando com os pontos-chave esperados E com a estrutura discursiva esperada pela banca acima. Aponte o que foi bem coberto, o que está faltando ou incompleto, erros conceituais se houver, e se a estrutura da resposta seguiu o que a banca espera — como um corretor de banca faria.',
+        '',
+        discursiveScoreScale(text(payload, 'board')).rule,
+        'Dê a nota item por item, cada uma com o motivo em uma linha (o que valeu ponto e o que tirou ponto), e só então a total. Dê crédito parcial a ideia certa com termo impreciso, sem justificativa ou sem unidade; não dê ponto a item em branco nem a conteúdo que contradiz o esperado. Não arredonde para cima por boa vontade.',
+        // Pedido da estudante: além do que faltou, ver a resposta que levaria a
+        // nota cheia e o caminho até ela, a partir do que ela mesma escreveu.
+        'Depois da avaliação, escreva duas seções:',
+        '"## Resposta nota máxima": a resposta que levaria a nota cheia, item por item, no tamanho que cabe no espaço da prova (de duas a cinco linhas por item). Parta do que o aluno escreveu: mantenha o que estava certo, com as palavras dele, e acrescente ou corrija só o que faltou. Use o termo técnico exato, a justificativa pedida pelo comando e, nas contas, fórmula, substituição com unidades e resultado com unidade.',
+        '"## Como chegar lá": para cada item que perdeu ponto, o raciocínio que leva à resposta certa, em passos curtos e numerados (o que o comando pede, que dado do enunciado usar, que conceito ou fórmula aplicar, como escrever). Feche com uma frase sobre o hábito que evitaria esse erro na prova. Se o item já estava completo, diga só "Item completo".',
+        `Termine exatamente com estas duas linhas, nesta ordem: "${discursiveScoreScale(text(payload, 'board')).line} e "**Avaliação: Fraco, Mediano ou Forte**". Deixe claro que é uma estimativa, não a nota oficial. Responda em português do Brasil, de forma direta e específica, sem saudação.`,
+        ...criteriaGradingInstruction(payload.criteria),
       ].join('\n');
     case 'podcast-script': {
       const minutes = number(payload, 'durationMinutes');
       const words = Math.round(minutes * 130);
       const boards = podcastTargetBoards(text(payload, 'exam'), Array.isArray(payload.targetBoards) ? payload.targetBoards as string[] : []);
       return [
-        'Você é o roteirista do Podcast CRIVO, para estudar para vestibulares de Medicina. Escreva em português do Brasil, com fala natural e rigor conceitual.',
+        `Você é o roteirista do Podcast CRIVO, para estudar para ${c.audiencePlural}. Escreva em português do Brasil, com fala natural e rigor conceitual.`,
         `Tema: ${text(payload, 'title')} — ${text(payload, 'topic')} (${text(payload, 'subject')}).`,
         `Duração aproximada: ${minutes} minutos. Produza entre ${Math.round(words * 0.9)} e ${Math.round(words * 1.1)} palavras, com alvo de ${words} palavras. Não entregue um resumo curto no lugar do episódio solicitado.`,
         `Formato: ${text(payload, 'format')}. Nível: ${text(payload, 'level')}. Ritmo: ${text(payload, 'pace')}. Tom: ${text(payload, 'tone')}. Foco de vestibular: ${text(payload, 'exam')}.`,
@@ -284,7 +330,7 @@ export function buildAiPrompt(task: AiTask, payload: Payload): string {
     }
     case 'progress-insight':
       return [
-        'Você é o CRIVO, um tutor especialista em vestibular de Medicina que analisa o progresso do aluno.',
+        `Você é o CRIVO, um tutor especialista em ${c.audience} que analisa o progresso do aluno.`,
         `Domínio médio geral: ${number(payload, 'overallAverage')}/100.`,
         `Tópico mais forte: ${text(payload, 'strongest')} (o aluno já domina bem).`,
         `Tópico que mais precisa de atenção: ${text(payload, 'weakest')}.`,
@@ -295,7 +341,7 @@ export function buildAiPrompt(task: AiTask, payload: Payload): string {
     case 'review-tip':
       if (payload.guideMode === 'review-summary') return reviewSummaryPrompt(payload);
       return [
-        'Você é o CRIVO, um tutor especialista em vestibular de Medicina.',
+        `Você é o CRIVO, um tutor especialista em ${c.audience}.`,
         `Um aluno vai revisar agora o tópico "${text(payload, 'topic')}" (${text(payload, 'subject')}).`,
         ['strategy', 'literary-strategy', 'combined-strategy'].includes(String(payload.guideMode)) ? 'Este é um guia de estratégia por tópico, não uma avaliação da aluna. Desenvolva decisões, condições de uso e como o conteúdo pode ser cobrado; não interprete o nível informado como diagnóstico individual.' : `Domínio atual estimado: ${number(payload, 'level')}%. Dias desde a última revisão: ${number(payload, 'daysSinceReview')}.`,
         examContext(payload),
@@ -315,7 +361,7 @@ export function buildAiPrompt(task: AiTask, payload: Payload): string {
       ].join('\n');
     case 'method-example':
       return [
-        'Você é o CRIVO, um tutor especialista em técnicas de estudo para vestibular de Medicina.',
+        `Você é o CRIVO, um tutor especialista em técnicas de estudo para ${c.audience}.`,
         `Técnica de estudo: ${text(payload, 'methodName')} — ${text(payload, 'methodSummary')}`,
         `Tópico do aluno para aplicar a técnica: ${text(payload, 'topic')} (${text(payload, 'subject')})`,
         '',

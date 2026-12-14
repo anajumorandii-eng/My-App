@@ -12,19 +12,19 @@ it('only confirms a completed successful save', async () => {
   let finish!: (saved: boolean) => void;
   state.save.mockImplementation(() => new Promise(resolve => { finish = resolve; }));
   render(<Perfil />);
-  fireEvent.change(screen.getByLabelText('Curso-alvo'), { target: { value: 'Outro curso' } });
-  fireEvent.blur(screen.getByLabelText('Curso-alvo'));
+  // O curso deixou de ser texto livre: a gravação parte da escolha.
+  fireEvent.click(screen.getByRole('button', { name: 'Direito' }));
   expect(screen.queryByText('Salvo automaticamente')).toBeNull();
   finish(false);
   await waitFor(() => expect(state.save).toHaveBeenCalledOnce());
   expect(screen.queryByText('Salvo automaticamente')).toBeNull();
-  fireEvent.blur(screen.getByLabelText('Curso-alvo'));
+  fireEvent.click(screen.getByRole('button', { name: 'Direito' }));
   finish(true);
   await screen.findByText('Salvo automaticamente');
 });
 it('disables profile controls while loading and displays sync errors', () => {
   state.loading = true; state.error = 'Falha ao carregar';
   render(<Perfil />);
-  expect(screen.getByLabelText('Curso-alvo')).toBeDisabled();
+  expect(screen.getByRole('button', { name: 'Direito' })).toBeDisabled();
   expect(screen.getByRole('alert')).toHaveTextContent('Falha ao carregar');
 });

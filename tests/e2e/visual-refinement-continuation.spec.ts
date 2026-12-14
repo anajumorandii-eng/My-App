@@ -4,8 +4,8 @@ import { expect, test } from '@playwright/test';
 
 const chapters = [
   ['Linguagens', 'summary-gramatica-concordancia'],
-  ['Física', 'fis-termologia-calor'],
-  ['Química', 'summary-quimica-interpretando-reacoes-organicas'],
+  ['Filosofia', 'summary-filosofia-o-metodo-socratico-e-a-maieutica'],
+  ['Geografia', 'summary-geografia-dinamica-climatica'],
   ['História', 'summary-historia-introducao-a-historia-e-primeiras-civilizacoes'],
 ] as const;
 
@@ -44,6 +44,8 @@ for (const [subject, id] of chapters) {
     await page.emulateMedia({ reducedMotion: 'no-preference' });
     await lab.getByRole('button', { name: 'Girar o modelo' }).click();
     await expect(lab.getByRole('button', { name: 'Pausar giro' })).toHaveAttribute('aria-pressed', 'true');
+    // Os controles de ponto de vista moram em "Personalizar cena", recolhido por padrão.
+    await lab.getByRole('button', { name: 'Personalizar cena' }).click();
     await lab.getByRole('slider', { name: /Girar a vista/ }).fill('140');
     await page.evaluate(() => new Promise<void>(resolve => requestAnimationFrame(() => requestAnimationFrame(() => resolve()))));
     await expect(lab.getByRole('img')).toHaveAttribute('data-view-yaw', '140');
@@ -67,13 +69,12 @@ for (const [subject, id] of chapters) {
     await lab.getByRole('button', { name: 'Limpar comparação' }).click();
     await expect(lab.getByRole('button', { name: 'Guardar para comparar' })).toBeFocused();
     const section = challengeLinks.find(link => link.id === id)!;
-    await page.getByRole('button', { name: 'Entender o desafio' })[activate]();
+    await page.getByRole('button', { name: 'Continuar na leitura' })[activate]();
     await expect(page.locator('#visual-chapter-reading')).toBeFocused();
-    await expect(page.getByRole('navigation', { name: 'Etapas do capítulo' }).locator('[aria-current="step"]')).toContainText(section.sectionTitle);
-    await page.getByRole('button', { name: 'Responder ao desafio' })[activate]();
+    await page.getByRole('tab', { name: 'Testar', exact: true })[activate]();
     await page.getByLabel('Sua resposta', { exact: true }).fill('Hipótese para revisar');
     await page.getByRole('button', { name: 'Enviar para correção' }).click();
-    await page.getByRole('button', { name: 'Revisar a explicação deste desafio' })[activate]();
+    await page.getByRole('button', { name: 'Revisar a leitura' })[activate]();
     await expect(page.locator('#visual-chapter-reading')).toBeFocused();
     await expect(page.getByRole('navigation', { name: 'Etapas do capítulo' }).locator('[aria-current="step"]')).toContainText(section.sectionTitle);
     await page.getByRole('tab', { name: 'Testar', exact: true }).click();

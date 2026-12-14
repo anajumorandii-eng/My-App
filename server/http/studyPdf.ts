@@ -1,3 +1,4 @@
+import { createSavedBookletPdfRouter } from './savedBookletPdf';
 import { fitPrintMath } from '../../src/lib/fitPrintMath';
 import { Router } from 'express';
 import { existsSync } from 'node:fs';
@@ -30,7 +31,7 @@ export async function renderStudyPdf(html: string): Promise<Uint8Array> {
     });
     await page.evaluate(fitPrintMath);
     await page.evaluate(() => {
-      const usefulHeight = 245 * 96 / 25.4;
+      const usefulHeight = (document.querySelector('[data-print-booklet-source]') ? 190 : 245) * 96 / 25.4;
       // Keep modest tables and individual solution steps intact; large units flow.
       for (const unit of document.querySelectorAll<HTMLElement>('[data-print-content] table, [data-print-content] li, [data-print-step]')) {
         if (unit.getBoundingClientRect().height < usefulHeight * .35) unit.dataset.printKeep = '';
@@ -43,6 +44,10 @@ export async function renderStudyPdf(html: string): Promise<Uint8Array> {
       }
     });
     const ids = await page.$$eval('[data-toc-page]', entries => entries.map(entry => entry.getAttribute('data-toc-page')!));
+    const pageOffset = await page.evaluate(() => {
+      const root = document.querySelector<HTMLElement>('[data-print-booklet-source]');
+      return root ? root.dataset.printBookletMode === 'separate' ? -1 : 1 : 0;
+    });
     let previous: Record<string, number> = {};
     // Reprint the source after filling the index. No PDF pages are cut or reassembled.
     for (let pass = 0; pass < 5; pass++) {
@@ -51,8 +56,8 @@ export async function renderStudyPdf(html: string): Promise<Uint8Array> {
       const current = await readSectionPages(pdf, ids);
       if (ids.every(id => previous[id] === current[id])) return pdf;
       await page.evaluate(numbers => {
-        for (const entry of document.querySelectorAll<HTMLElement>('[data-toc-page]')) entry.textContent = String(numbers[entry.dataset.tocPage!]);
-      }, current);
+        for (const entry of document.querySelectorAll<HTMLElement>('[data-toc-page]')) entry.textContent = String(numbers.pages[entry.dataset.tocPage!] + numbers.offset);
+      }, { pages: current, offset: pageOffset });
       previous = current;
     }
     throw new Error('PDF pagination did not converge');
@@ -66,6 +71,7 @@ export function createStudyPdfRouter(render: (html: string) => Promise<Uint8Arra
   const router = Router();
   let rendering = false;
   router.use((_req, res, next) => { res.setHeader('Cache-Control', 'no-store'); next(); });
+  router.use(createSavedBookletPdfRouter(storage));
   router.get('/saved/:documentId', async (req, res) => {
     const uid = res.locals.userId as string | undefined;
     if (!uid) return res.status(401).json({ error: 'Entre na sua conta para recuperar o PDF.' });

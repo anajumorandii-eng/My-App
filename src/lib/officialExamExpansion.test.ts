@@ -4,7 +4,7 @@ import { readFileSync } from 'node:fs';
 import test from 'node:test';
 import { mockTopics } from '../data/mockData';
 import type { Question } from '../types';
-import { buildReviewedExamQuestions, readComvestQXAnswerKey, type OfficialExamSource, type ReviewedExamItem } from './officialExamExpansion';
+import { buildReviewedExamQuestions, readComvestQXAnswerKey, readUfmsAnswerKey, type OfficialExamSource, type ReviewedExamItem } from './officialExamExpansion';
 
 const keyText = readFileSync('gabaritos/UNICAMP/UNICAMP-2026_Provas_Q_e_X.txt', 'utf8');
 const answers = readComvestQXAnswerKey(keyText);
@@ -71,4 +71,32 @@ test('importação recusa anulada, contexto sem mídia, alternativa vazia e curr
   assert.throws(() => buildReviewedExamQuestions(replace({ pages: [99] }), answers, source, mockTopics), /não preservada/);
   assert.throws(() => buildReviewedExamQuestions(replace({ options: [{ id: 'a', text: '' }, ...items[0].options.slice(1)] }), answers, source, mockTopics), /incompletas/);
   assert.throws(() => buildReviewedExamQuestions(replace({ chapter: 'Capítulo inexistente' }), answers, source, mockTopics), /currículo/);
+});
+
+test('gabarito da UFMS 2026: língua escolhida nas posições 1 a 5 e anulada marcada', () => {
+  const text = readFileSync('gabaritos/UFMS/UFMS-2026_gabarito_definitivo_presencial.txt', 'utf8');
+  const english = readUfmsAnswerKey(text, 'Inglês');
+  const spanish = readUfmsAnswerKey(text, 'Espanhol');
+  assert.equal(english.size, 60);
+  assert.deepEqual([1, 2, 3, 4, 5].map(n => english.get(n)).join(''), 'ebadc');
+  assert.deepEqual([1, 2, 3, 4, 5].map(n => spanish.get(n)).join(''), 'ebbce');
+  assert.equal(english.get(16), '*');
+  assert.equal(english.get(6), 'b');
+  assert.equal(english.get(60), 'a');
+  assert.throws(() => readUfmsAnswerKey(text.replace(/ANULADA/, 'X'), 'Inglês'), /Marca desconhecida/);
+  assert.throws(() => readUfmsAnswerKey(text.replace(/\n.*GABARITO\s+B\s+C\s+E\s+B\s+A.*$/m, ''), 'Inglês'), /incompleto/);
+});
+
+test('gabaritos UFMS 2018-2025: ordem das línguas lida do cabeçalho e anulada em "*"', () => {
+  const read = (year: number) => readFileSync(`gabaritos/UFMS/UFMS-${year}_gabarito_definitivo_presencial.txt`, 'utf8');
+  // Em 2018 o Inglês abre a tabela; nos outros anos, o Espanhol.
+  assert.deepEqual([1, 2, 3, 4, 5].map(n => readUfmsAnswerKey(read(2018), 'Inglês').get(n)).join(''), 'eacdb');
+  assert.deepEqual([1, 2, 3, 4, 5].map(n => readUfmsAnswerKey(read(2018), 'Espanhol').get(n)).join(''), 'dc*db');
+  assert.deepEqual([1, 2, 3, 4, 5].map(n => readUfmsAnswerKey(read(2020), 'Inglês').get(n)).join(''), 'cdaeb');
+  const annulled: Record<number, number[]> = { 2018: [23, 27, 28, 42], 2019: [8, 20, 22, 40], 2020: [21, 33, 35, 46, 57], 2021: [26], 2022: [15, 22, 58], 2023: [13, 40, 57, 59], 2024: [24, 32, 41, 53, 57], 2025: [20] };
+  for (const [year, numbers] of Object.entries(annulled)) {
+    const key = readUfmsAnswerKey(read(Number(year)), 'Inglês');
+    assert.equal(key.size, 60, year);
+    assert.deepEqual([...key].filter(([, a]) => a === '*').map(([n]) => n), numbers, year);
+  }
 });

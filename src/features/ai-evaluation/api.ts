@@ -1,9 +1,10 @@
 import { authHeaders } from "../../lib/auth";
+import { apiUrl } from '../../lib/apiBase';
 export async function evaluationRequest<T = unknown>(
   path: string,
   options: RequestInit = {},
 ): Promise<T> {
-  const response = await fetch(`/api/ai-evaluation${path}`, {
+  const response = await fetch(apiUrl(`/api/ai-evaluation${path}`), {
     ...options,
     headers: {
       ...(await authHeaders()),
@@ -22,7 +23,7 @@ export async function downloadEvaluation(
   format: "json" | "csv",
 ) {
   const response = await fetch(
-    `/api/ai-evaluation/sessions/${sessionId}/export?format=${format}`,
+    apiUrl(`/api/ai-evaluation/sessions/${sessionId}/export?format=${format}`),
     { headers: await authHeaders(), signal: AbortSignal.timeout(30_000) },
   );
   if (!response.ok) throw new Error("Não foi possível exportar a sessão.");

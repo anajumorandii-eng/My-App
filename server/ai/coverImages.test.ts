@@ -20,6 +20,57 @@ const context = {
   board: "UNICAMP",
 };
 
+test('elaboração aprovada alcança capa, contracapa e livreto em todas as matérias', () => {
+ for(const subject of ['Biologia','Matemática','Física','Química','Geografia','História','Literatura','Português','Gramática','Inglês','Redação','Filosofia','Sociologia']) {
+  for(const side of ['front','back','spread'] as const) {
+   const prompt=buildCoverImagePrompt({subject,topic:'Tema específico',side});
+   assert.match(prompt,/ELABORATED CRIVO ATLAS/);
+   assert.match(prompt,/LIVING CRIVO ATLAS/);
+   assert.match(prompt,/meaningful motion or transformation/);
+   assert.match(prompt,/near the inner frame/);
+   assert.match(prompt,/LIGHTNESS AND MARGINS/);
+   assert.match(prompt,/VIVID PIGMENT AND COLOR FIDELITY/);
+   assert.match(prompt,/Low-opacity washes belong to the margins, not the protagonists/);
+   assert.match(prompt,/almost-transparent watercolor/);
+   assert.match(prompt,/foreground, middle ground and fine background studies/);
+   assert.match(prompt,/rich botanical green, luminous oxblood accents and antique copper/);
+   assert.match(prompt,/No text, lettering/);
+   assert.match(prompt,/transparent/);
+  }
+ }
+});
+
+test('leveza permite fenômenos exigidos pelo recorte sem impor efeitos decorativos', () => {
+ for(const topic of ['Teste de chama','Combustão','Formação de espuma']){
+  const prompt=buildCoverImagePrompt({subject:'Química',topic,side:'spread'});
+  assert.ok(prompt.includes(topic));
+  assert.match(prompt,/phenomena required by the exact scope remain allowed/);
+ }
+});
+
+test('livreto exige conexão contínua e ocupação ampla em qualquer matéria sem invadir a tipografia', () => {
+ for(const subject of ['Biologia','Matemática','Física','Química','Geografia','História','Literatura','Português','Gramática','Inglês','Redação','Filosofia','Sociologia']) {
+  const prompt=buildCoverImagePrompt({subject,topic:'Tema específico',side:'spread'});
+  assert.match(prompt,/MANDATORY CONTINUOUS CONNECTION/);
+  assert.match(prompt,/visibly touches BOTH scenes/);
+  assert.match(prompt,/matching palette alone is insufficient/);
+  assert.match(prompt,/LEFT.*y=20%-84%/);
+  assert.match(prompt,/RIGHT.*y=34%-84%/);
+  assert.doesNotMatch(prompt,/generous clear margins|Shared palette and linework also create continuity/);
+ }
+ const portrait=buildCoverImagePrompt({subject:'Física',topic:'Dinâmica energética'});
+ assert.doesNotMatch(portrait,/MANDATORY CONTINUOUS CONNECTION|visibly touches BOTH scenes/);
+});
+
+test('capa individual também recebe o plano de cena elaborado para o recorte', () => {
+ const general=buildCoverImagePrompt({subject:'Biologia',topic:'Genética'});
+ assert.match(general,/paired DNA strands.*chromatin/);
+ assert.doesNotMatch(general,/Mendelian|backScenes|Plan both sides|DNA filament becomes/);
+ const specific=buildCoverImagePrompt({subject:'Biologia',topic:'Genética',subtopic:'Replicação do DNA'});
+ assert.match(specific,/replication/);
+ assert.doesNotMatch(specific,/Mendelian/);
+});
+
 test("capa valida apenas metadados limitados, recusando prompt, modelo ou URL do cliente", () => {
   assert.deepEqual(validateCoverContext(context), context);
   for (const payload of [
@@ -47,7 +98,7 @@ test("revisões não reintroduzem medalhão nem cartões radiais no vocabulário
     const prompt = buildCoverImagePrompt({ subject: "Matemática", topic, purpose: "Revisão aprofundada" });
     assert.match(prompt, /Revision cover: compose one unified central illustration/);
     assert.match(prompt, /ornamental scientific atlas/);
-    assert.match(prompt, /muted botanical green, oxblood accents and antique copper/);
+    assert.match(prompt, /rich botanical green, luminous oxblood accents and antique copper/);
     assert.match(prompt, /topic below determines the objects/);
     assert.doesNotMatch(prompt, /recall cards arranged around|central subject medallion|restrained circular path/);
     assert.match(prompt, new RegExp(topic));
@@ -412,4 +463,61 @@ test('pedido de Português contém orientação própria antes da estética e ev
     assert.match(prompt,/every supporting object can be justified/);
     assert.match(prompt,/No text, lettering, labels, borders/);
   }
+});
+
+ test('contracapa é uma segunda cena complementar, com escopo e transparência preservados',()=>{
+ const payload={subject:'Geografia',topic:'Climatologia e Problemas Socioambientais',side:'back'};
+ assert.deepEqual(validateCoverContext(payload),payload);
+ assert.throws(()=>validateCoverContext({...payload,side:'anything'}));
+ const prompt=buildCoverImagePrompt(validateCoverContext(payload));
+ assert.match(prompt,/ONLY a new BACK COVER/);assert.match(prompt,/never the same image, mirrored image/);
+ assert.match(prompt,/Brazilian watershed landscape/);assert.match(prompt,/without another globe or weather instruments/);
+ assert.match(prompt,/transparent background/);assert.match(prompt,/No text, lettering/);
+ for(const subject of ['Matemática','Biologia','Literatura','Português']){
+  const scoped=buildCoverImagePrompt({subject,topic:'Tópico selecionado',subtopic:'Recorte específico',side:'back'});
+  assert.match(scoped,/Recorte específico/);assert.match(scoped,/quoted subtopic always takes precedence/);
+ }
+ });
+
+test('livreto solicita uma única arte panorâmica contínua com capa e contracapa planejadas juntas',async()=>{
+ const input={subject:'Geografia',topic:'Climatologia e Problemas Socioambientais',side:'spread' as const};
+ assert.deepEqual(validateCoverContext(input),input);
+ const prompt=buildCoverImagePrompt(input);assert.match(prompt,/ONE SINGLE PAIRED COVER/);assert.match(prompt,/TWO DISTINCT TALL VERTICAL COMPOSITIONS/);assert.match(prompt,/x=2.5%-49%, y=20%-84%/);assert.match(prompt,/untrusted data/);
+ let calls=0;
+ const wide=Buffer.from('iVBORw0KGgoAAAANSUhEUgAAACAAAAAUCAYAAADskT9PAAAAKklEQVR4nGNgGAWjYIABo1Fm6P+BdADTQFo+6oBRB4w6YNQBo2AUDAoAAAS6AgP2cc2iAAAAAElFTkSuQmCC','base64');
+ const service=new CoverImageService({baseUrl:'https://gateway.test/v1',apiKey:'private-test-key',model:'cover-image-route',fetch:async(_url,init)=>{
+  calls++;const body=JSON.parse(String(init?.body));assert.equal(body.n,1);assert.equal(body.size,'1536x1024');assert.equal(body.background,'transparent');assert.equal(body.prompt,prompt.replace(JSON.stringify(input),JSON.stringify({...input,edition:'c8d8a3ac-3a14-4ea3-8e88-e177de5cebf5'})));
+  return Response.json({data:[{b64_json:wide.toString('base64')}]});
+ }});
+ await service.generate({...input,edition:'c8d8a3ac-3a14-4ea3-8e88-e177de5cebf5'});assert.equal(calls,1);
+ const portrait=new CoverImageService({baseUrl:'https://gateway.test/v1',apiKey:'private-test-key',model:'cover-image-route',fetch:async()=>Response.json({data:[{b64_json:imageBytes.toString('base64')}]})});
+ await assert.rejects(portrait.generate(input),/panorâmico/);
+});
+
+test('capas de população e urbanização não recebem a cena de climatologia como exemplo',()=>{
+ for(const side of ['back','spread'] as const){
+  const prompt=buildCoverImagePrompt({subject:'Geografia',topic:'Geografia da População e Urbana do Brasil',side});
+  assert.match(prompt,/urban neighborhoods|urban fabric/);
+  assert.match(prompt,/population|demograph/);
+  assert.doesNotMatch(prompt,/Brazilian watershed|lush Brazilian watershed|globe IN ITS ANTIQUE BRASS/);
+ }
+});
+test('o recorte específico decide as duas cenas, sem herdar o exemplo de clima do tópico amplo',()=>{
+ const prompt=buildCoverImagePrompt({subject:'Geografia',topic:'Climatologia e população',subtopic:'Migrações internas no Brasil',side:'spread'});
+ assert.match(prompt,/migration/);
+ assert.doesNotMatch(prompt,/Brazilian watershed|globe IN ITS ANTIQUE BRASS/);
+});
+test('cenas de outras disciplinas não recebem inventários de geografia',()=>{
+ for(const context of [
+  {subject:'Português',topic:'Orações subordinadas'},
+  {subject:'Literatura',topic:'Literatura contemporânea'},
+  {subject:'Biologia',topic:'Trocas gasosas'},
+  {subject:'Física',topic:'Efeito Doppler'},
+  {subject:'Matemática',topic:'Semelhança de triângulos'},
+ ])for(const side of ['back','spread'] as const){
+  const prompt=buildCoverImagePrompt({...context,side});
+  assert.doesNotMatch(prompt,/Brazilian watershed|For Climatologia|For climatology|globe IN ITS ANTIQUE BRASS/);
+  assert.ok(prompt.includes(context.topic));
+  assert.match(prompt,/exact.*scope/);
+ }
 });

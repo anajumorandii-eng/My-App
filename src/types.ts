@@ -39,6 +39,9 @@ export interface UserProfile {
   targetCourse: string;
   targetUniversities: string[];
   targetExams: string[];
+  // Ano do vestibular que vai prestar ('2028'). Ausente: derivado da data em
+  // src/lib/examCycle.ts. Decide a lista de obras exibida.
+  targetExamYear?: string | null;
   availableHoursPerWeek: number;
   currentEnergyLevel: 'low' | 'medium' | 'high';
   autonomyIndex: number; // 0 to 100
@@ -71,6 +74,8 @@ export interface ErrorLog {
   id: string;
   topicId: string;
   questionId: string;
+  examBoard?: string;
+  examYear?: number;
   date: string;
   type:
     | 'conceptual'
@@ -102,6 +107,10 @@ export interface ErrorLog {
   proposedIntervention?: Intervention;
   interventionStatus?: 'pendente' | 'concluida' | 'recusada';
   outcomeRating?: 'melhorou' | 'sem_mudanca' | 'ainda_dificil';
+  // Relato dela, escrito depois, ao abrir o erro no Caderno.
+  reflection?: string;
+  // Quando ela refez e deu o erro por superado. Sai da lista de ativos, sem apagar.
+  resolvedAt?: string;
   revisitResults?: Partial<Record<'1' | '3' | '7', { completedAt: string; rating: 'independente' | 'com_ajuda' | 'nao_consegui'; nextAttemptDate?: string }>>;
 }
 
@@ -302,6 +311,8 @@ export interface DiscursiveQuestion {
   modelAnswer: string[];
   suggestedMinutes: number;
   sourceUrl?: string;
+  /** Recortes do caderno oficial; o enunciado também descreve a figura. */
+  figures?: { url: string; alt: string }[];
   uncertain?: boolean;
   note?: string;
 }
@@ -314,6 +325,9 @@ export interface DiscursiveAttempt {
   topicId?: string;
   selfRating: 'fraco' | 'mediano' | 'forte';
   date: string;
+  // Correção guiada, critério por critério (src/lib/discursiveGrading.ts).
+  // Ausente nas tentativas avaliadas só por fraco/mediano/forte.
+  grading?: import('./lib/discursiveGrading').DiscursiveGrading;
 }
 
 export interface BacklogItem {
@@ -403,5 +417,5 @@ export interface WorkFlashcard {
   front: string;
   back: string;
   tags: string[];
-  source: 'lembre_se' | 'obras_fuvest';
+  source: 'lembre_se' | 'obras_fuvest' | 'crivo_autoral';
 }

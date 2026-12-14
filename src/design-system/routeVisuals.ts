@@ -30,11 +30,14 @@ const ROUTE_VISUALS: Record<string, RouteVisual> = {
   '/estrategias': { subject: 'Matemática', kind: 'library' },
   '/conexoes': { kind: 'account' },
   '/perfil': { kind: 'account' },
+  '/ajuda': { kind: 'account' },
   '/redacao': { subject: 'Redação', kind: 'practice' },
   '/treino-2a-fase': { subject: 'História', kind: 'practice' },
+  '/provas': { subject: 'Biologia', kind: 'decision' },
   '/recuperacao': { subject: 'Química', kind: 'decision' },
   '/diagnostico': { kind: 'analysis' },
   '/flashcards': { subject: 'Química', kind: 'practice' },
+  '/cadernos': { kind: 'library' },
   '/obras-obrigatorias': { subject: 'Literatura', kind: 'practice' },
   '/obras': { subject: 'Literatura', kind: 'library' },
   '/admin': { kind: 'admin' },
@@ -46,6 +49,7 @@ const FALLBACK_VISUAL: RouteVisual = { kind: 'account' };
 
 export function routeVisualFor(pathname: string): RouteVisual {
   if (pathname.startsWith('/obras/')) return { subject: 'Literatura', kind: 'library' };
+  if (pathname.startsWith('/provas/')) return ROUTE_VISUALS['/provas'];
   return ROUTE_VISUALS[pathname] ?? FALLBACK_VISUAL;
 }
 

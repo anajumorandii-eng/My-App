@@ -9,10 +9,17 @@ import { readOfficialAnswerKey, type OfficialBatchSource } from './officialAnswe
 import { appendReviewedQuestions } from './officialExamImport';
 
 const batches = [
-  ['unicamp-2025-qz',71], ['fuvest-2026-v1',49], ['unesp-2025-v1',12],
-  ['famerp-2025-v1',12], ['unifesp-2025-v1',12], ['enem-2022-d2-cd5',12],
+  ['ufms-2026',59], ['ufms-2025',59], ['ufms-2024',55], ['ufms-2023',55], ['ufms-2022',57], ['ufms-2021',58], ['ufms-2020',55], ['ufms-2019',55], ['unicamp-2025-qz',71], ['fuvest-2026-v1',49], ['unesp-2025-v1',89],
+  ['famerp-2025-v1',80], ['unifesp-2025-v1',25], ['famerp-2026-v1',80], ['enem-2022-d2-cd5',12], ['unesp-2026-v1',89], ['famerp-2024-v1',80], ['unesp-2023-v1',90], ['unesp-2024-v1',90], ['famerp-2023-v1',80], ['famerp-2022-v1',80], ['unesp-2019-v1',83], ['unesp-2020-v1',88], ['unifesp-2022-v1',25], ['unifesp-2023-v1',25], ['unifesp-2024-v1',25], ['unifesp-2026-v1',25],
 ] as const;
 const hash = (bytes: Uint8Array | string) => createHash('sha256').update(bytes).digest('hex');
+
+/** Páginas da apostila que cada questão religada à prova oficial usava antes. */
+const UNESP_RELINKED: Record<string, number[]> = {
+  ap_hisbra_unesp_032: [24, 25], ap_hisbra_unesp_044: [], ap_hisbra_unesp_075: [53, 54, 55],
+  ap_hisbra_unesp_090: [63, 64], ap_hisger_unesp_001: [4, 5], ap_hisger_unesp_002: [6],
+  ap_hisger_unesp_004: [6, 7], ap_hisger_unesp_050: [], ap_hisger_unesp_051: [40],
+};
 // `figures` é gravado depois, por scripts/extrair-figuras.py, a partir da
 // página; não faz parte do que a revisão das provas gera nem do hash histórico.
 const bank: Question[] = (JSON.parse(readFileSync('public/questions.json','utf8')) as Question[])
@@ -45,6 +52,16 @@ for (const [slug,count] of batches) {
   });
 }
 
+test('gabarito transcrito só vale com duas fontes de hosts distintos e aviso na questão', () => {
+  const {source,text} = load('unifesp-2026-v1');
+  const fontes = text.split('\n').filter(l=>l.startsWith('Fonte:'));
+  assert.throws(()=>readOfficialAnswerKey(text.replace(fontes[1]!,''),source),/duas fontes/);
+  assert.throws(()=>readOfficialAnswerKey(text.replace(fontes[1]!,fontes[0]!.replace('#','')+'#outra'),source),/duas fontes/);
+  assert.throws(()=>readOfficialAnswerKey(text,{...source,answerKeyNote:' '}),/aviso/);
+  for (const q of bank.filter(q=>q.id.startsWith('unifesp_2026_v1')))
+    assert.match(q.explanation ?? '', /^Gabarito: [A-E] · UNIFESP 2026 · V1 · questão \d+ \(gabarito transcrito/);
+});
+
 test('preserva os registros anteriores fora da correção conferida de G6PD, sem reaplicar conteúdo', () => {
   // Hash refeito quando os 72 enunciados da Unicamp 2026 foram transcritos
   // (prompt dessas questões, e o texto das alternativas gráficas da 13, que
@@ -56,9 +73,25 @@ test('preserva os registros anteriores fora da correção conferida de G6PD, sem
   const preserved = bank.slice(0, 2959).filter(q => q.id !== 'q_real_fuvest_2022_bio');
   assert.equal(preserved.length, 2958);
   assert.equal(bank.filter(q => q.id === 'q_real_fuvest_2022_bio').length, 1);
-  assert.equal(hash(JSON.stringify(preserved.map(({ statementComplete: _complete, ...q }) => q))), '7dca5c26bac9342c1b33fb72ad47c375d67ad813e96ebb84cb457e010fc75d1e');
+  // A diagramação do poema mudou apenas espaços para quebras de verso.
+  // Normalizar só esse enunciado mantém o hash histórico protegendo o conteúdo.
+  // Nove questões da apostila foram ligadas à prova oficial da Unesp: só a
+  // fonte e as páginas trocaram (de recorte da apostila para página do
+  // caderno oficial). Voltar esses dois campos ao que eram antes prova que o
+  // enunciado, as alternativas e o gabarito ficaram intactos.
+  const relinked = preserved.filter(q => q.id in UNESP_RELINKED);
+  assert.equal(relinked.length, 9);
+  for (const q of relinked) assert.match(q.originalPages?.[0]?.url ?? '', /^\/question-media\/oficiais\/unesp-20(19|20)-v1\//);
+  const beforeRelink = (q: Question): Question => {
+    if (!(q.id in UNESP_RELINKED)) return q;
+    const { originalPages: _pages, ...rest } = q;
+    const pages = UNESP_RELINKED[q.id];
+    return { ...rest, examSource: { board: 'UNESP' }, ...(pages.length ? { originalPages: pages.map(page => ({ url: `/question-media/apostilas/${q.id.replace(/_\d+$/, '')}/${q.id}-p${page}.webp`, page })) } : {}) } as Question;
+  };
+  assert.equal(hash(JSON.stringify(preserved.map(beforeRelink).map(({ statementComplete: _complete, ...q }) =>
+    q.id === 'ap_hisbra_unesp_003' ? { ...q, prompt: q.prompt.replace(/\s+/g, ' ') } : q))), '7dca5c26bac9342c1b33fb72ad47c375d67ad813e96ebb84cb457e010fc75d1e');
   // Questões autorais (crivo_*) têm teste próprio; aqui só conta o que veio de prova.
-  assert.equal(bank.filter(q=>!q.id.startsWith('crivo_')).length,4553);
+  assert.equal(bank.filter(q=>!q.id.startsWith('crivo_')).length,6024);
   const additions = batches.flatMap(([slug])=>{
     const {source,items,answers}=load(slug);
     return buildReviewedOfficialQuestions(items,answers,source,mockTopics);

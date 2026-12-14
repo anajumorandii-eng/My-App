@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { useUserProfile } from '../hooks/useUserProfile';
+import { KNOWN_EXAM_CYCLES, resolveExamCycle } from '../lib/examCycle';
 import { useStudentGoals } from '../hooks/useStudentGoals';
 import { useAuth } from '../context/AuthContext';
 import { disableReviewReminders, enableReviewReminders, getCurrentPushSubscription, isPushSupported, needsIosHomeScreenInstall } from '../lib/push';
@@ -20,9 +21,13 @@ import {
   type LucideIcon,
 } from 'lucide-react';
 import { Panel } from '../components/ui/Panel';
+import { AccountDeletion } from '../components/AccountDeletion';
+import { COURSES, courseFromText, type CourseId } from '../lib/courses';
+import { setAiCourse } from '../lib/aiClient';
+import { isNativeApp } from '../lib/platform';
 
-const KNOWN_EXAMS = ['ENEM', 'FUVEST', 'UNICAMP', 'UNESP', 'FAMERP', 'UNIFESP'];
-const KNOWN_UNIVERSITIES = ['USP', 'UNICAMP', 'UNESP', 'FAMERP', 'UNIFESP'];
+const KNOWN_EXAMS = ['ENEM', 'FUVEST', 'UNICAMP', 'UNESP', 'FAMERP', 'UNIFESP', 'UFMS'];
+const KNOWN_UNIVERSITIES = ['USP', 'UNICAMP', 'UNESP', 'FAMERP', 'UNIFESP', 'UFMS'];
 
 const PHASE_OPTIONS: { value: BoardWeight['phaseFocus']; label: string }[] = [
   { value: '1a-fase', label: '1ª fase' },
@@ -44,7 +49,6 @@ export default function Perfil() {
   const { profile, updateProfile, isPersisted, syncError, loading: profileLoading } = useUserProfile();
   const { goals, updateGoals, loading: goalsLoading, syncError: goalsError, isPersisted: goalsPersisted } = useStudentGoals();
   const { isConnected } = useAuth();
-  const [courseDraft, setCourseDraft] = useState(profile.targetCourse);
   const [hoursDraft, setHoursDraft] = useState(profile.availableHoursPerWeek);
   const [primaryGoalDraft, setPrimaryGoalDraft] = useState(goals.primaryGoal);
   const [secondaryGoalDraft, setSecondaryGoalDraft] = useState('');
@@ -55,9 +59,8 @@ export default function Perfil() {
 
   // Keep local drafts in sync once the persisted profile finishes loading.
   useEffect(() => {
-    setCourseDraft(profile.targetCourse);
     setHoursDraft(profile.availableHoursPerWeek);
-  }, [profile.targetCourse, profile.availableHoursPerWeek]);
+  }, [profile.availableHoursPerWeek]);
 
   useEffect(() => {
     setPrimaryGoalDraft(goals.primaryGoal);
@@ -98,11 +101,16 @@ export default function Perfil() {
     return true;
   };
 
-  const commitCourse = () => {
-    const trimmed = courseDraft.trim();
-    if (trimmed && trimmed !== profile.targetCourse) {
-      void flashSaved(updateProfile((prev) => ({ ...prev, targetCourse: trimmed })));
-    }
+  // Curso vira escolha fechada: o texto livre de antes não era lido por nada,
+  // e agora bancas, pesos da UFMS e prompts dependem dele. Grava o rótulo
+  // ("Medicina", "Direito") para continuar compatível com perfis antigos.
+  const currentCourse = courseFromText(profile.targetCourse);
+  const chooseCourse = (id: CourseId) => {
+    const label = COURSES.find((c) => c.id === id)!.label;
+    if (label === profile.targetCourse) return;
+    // AiCourseSync, na raiz, leu o perfil ao abrir o app e não vê esta
+    // gravação; sem avisar aqui, a IA seguiria no curso antigo até recarregar.
+    void flashSaved(updateProfile((prev) => ({ ...prev, targetCourse: label }))).then((saved) => { if (saved) setAiCourse(id); });
   };
 
   const commitHours = () => {
@@ -110,6 +118,12 @@ export default function Perfil() {
       void flashSaved(updateProfile((prev) => ({ ...prev, availableHoursPerWeek: hoursDraft })));
     }
   };
+
+  const chooseExamYear = (year: string) => {
+    void flashSaved(updateProfile((prev) => ({ ...prev, targetExamYear: year })));
+  };
+
+  const currentExamYear = resolveExamCycle(profile.targetExamYear);
 
   const toggleExam = (exam: string) => {
     void flashSaved(updateProfile((prev) => ({ ...prev, targetExams: toggleItem(prev.targetExams, exam) })));
@@ -200,18 +214,47 @@ export default function Perfil() {
       <fieldset disabled={profileLoading || goalsLoading || (isConnected && (!isPersisted || !goalsPersisted))} className="contents">
       {/* Personal Settings */}
       <Panel subject="Matemática" className="ni-panel p-6 space-y-5">
+        <div role="group" aria-labelledby="course-label">
+          <p id="course-label" className="text-xs font-semibold text-[var(--text)] mb-1.5">Curso-alvo</p>
+          <div className="flex flex-wrap gap-1.5">
+            {COURSES.map((course) => {
+              const active = currentCourse === course.id;
+              return (
+                <button
+                  key={course.id}
+                  type="button"
+                  aria-pressed={active}
+                  onClick={() => chooseCourse(course.id)}
+                  className="px-3 py-1 rounded-full text-xs font-semibold border border-[var(--line)] bg-[var(--surface2)] text-[var(--text)] transition-colors"
+                  style={active ? { backgroundColor: 'var(--action-primary)', color: 'var(--text-inverse)', borderColor: 'var(--action-primary)' } : undefined}
+                >
+                  {course.label}
+                </button>
+              );
+            })}
+          </div>
+          <p className="text-xs text-[var(--dim)] mt-1">Muda as bancas em destaque, os pesos da UFMS e o foco das respostas do CRIVO.</p>
+        </div>
+
         <div>
-          <label htmlFor="course" className="text-xs font-semibold text-[var(--text)] mb-1 block">
-            Curso-alvo
-          </label>
-          <input
-            id="course"
-            type="text"
-            value={courseDraft}
-            onChange={(e) => setCourseDraft(e.target.value)}
-            onBlur={commitCourse}
-            className="w-full px-3 py-2 rounded-xl border border-[var(--line)] bg-[var(--surface2)] text-xs text-[var(--text)] outline-none focus:border-[var(--primary)]"
-          />
+          <p className="text-xs font-semibold text-[var(--text)] mb-1.5">Ano do vestibular</p>
+          <div className="flex flex-wrap gap-1.5">
+            {KNOWN_EXAM_CYCLES.map((year) => {
+              const active = currentExamYear === year;
+              return (
+                <button
+                  key={year}
+                  aria-pressed={active}
+                  onClick={() => chooseExamYear(year)}
+                  className="px-3 py-1 rounded-full text-xs font-semibold border border-[var(--line)] bg-[var(--surface2)] text-[var(--text)] transition-colors"
+                  style={active ? { backgroundColor: 'var(--action-primary)', color: 'var(--text-inverse)', borderColor: 'var(--action-primary)' } : undefined}
+                >
+                  {year}
+                </button>
+              );
+            })}
+          </div>
+          <p className="text-xs text-[var(--dim)] mt-1">Define a lista de obras obrigatórias da Fuvest e da Unicamp que aparece para você.</p>
         </div>
 
         <div>
@@ -432,12 +475,16 @@ export default function Perfil() {
             ? 'Conecte sua conta Google para ativar notificações.'
             : needsIosHomeScreenInstall()
             ? 'No iOS, adicione o Crivo à Tela de Início (Compartilhar → "Adicionar à Tela de Início") para receber notificações push.'
+            : !isPushSupported() && isNativeApp()
+            ? 'Os lembretes ainda não chegam pelo app; por enquanto, ative-os no site.'
             : !isPushSupported()
             ? 'Seu navegador atual não suporta notificações push.'
             : 'Receba avisos quando houver revisões adaptativas críticas antes do vencimento do intervalo SM-2.'}
         </p>
         {reminderError && <p className="text-xs text-rose-500 mt-1">{reminderError}</p>}
       </Panel>
+
+      {isConnected && <AccountDeletion onDeleted={() => window.location.assign('/')} />}
 
       <div className="flex items-center text-[11px] text-[var(--dim)] font-mono">
         <Save className="w-3.5 h-3.5 mr-1.5" />

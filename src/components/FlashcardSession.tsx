@@ -27,7 +27,24 @@ export interface SessionCard {
   front: string;
   back: string;
   label?: string; // ex.: capítulo ou obra, mostrado como contexto acima da pergunta
+  /** Foco de cada banca no tópico, mostrado com a resposta. */
+  boardFocus?: SessionBoardFocus[];
 }
+
+export interface SessionBoardFocus {
+  board: string;
+  level: 'frequente' | 'aparece' | 'nao-apareceu' | 'sem-dados';
+  label: string;
+  detail: string;
+  how: string;
+}
+
+const FOCUS_TONE: Record<SessionBoardFocus['level'], string> = {
+  frequente: 'text-emerald-700 dark:text-emerald-300',
+  aparece: 'text-amber-700 dark:text-amber-300',
+  'nao-apareceu': 'text-[var(--dim)]',
+  'sem-dados': 'text-[var(--dim)]',
+};
 
 interface FlashcardSessionProps {
   title: string;
@@ -74,13 +91,13 @@ export default function FlashcardSession({ title, cards, onRate, onExit, onCompl
 
   if (!current) {
     return (
-      <div className="bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 rounded-2xl p-8 text-center shadow-sm">
+      <div className="bg-[var(--surface)] border border-[var(--line)] rounded-2xl p-8 text-center shadow-sm">
         <CheckCircle2 className="w-10 h-10 text-emerald-500 mx-auto mb-3" />
         <h3 className="font-semibold text-lg mb-1">Sessão concluída!</h3>
-        <p className="text-sm text-zinc-500 mb-5">Você revisou todos os cartões de {title.toLowerCase()} por agora.</p>
+        <p className="text-sm text-[var(--dim)] mb-5">Você revisou todos os cartões de {title.toLowerCase()} por agora.</p>
         <button
           onClick={onExit}
-          className="inline-flex items-center px-4 py-2 rounded-lg bg-indigo-600 text-white text-sm font-medium hover:bg-indigo-700"
+          className="inline-flex items-center px-4 py-2 rounded-lg bg-[var(--action-primary)] text-[var(--text-inverse)] text-sm font-medium hover:opacity-90"
         >
           <ArrowLeft className="w-4 h-4 mr-2" /> Voltar
         </button>
@@ -120,21 +137,39 @@ export default function FlashcardSession({ title, cards, onRate, onExit, onCompl
   return (
     <div className="space-y-4">
       <div className="flex items-center justify-between">
-        <button onClick={onExit} className="flex items-center text-sm text-zinc-500 hover:text-zinc-800 dark:hover:text-zinc-200">
+        <button onClick={onExit} className="flex items-center text-sm text-[var(--dim)] hover:text-[var(--text)]">
           <ArrowLeft className="w-4 h-4 mr-1.5" /> Voltar
         </button>
-        <span className="text-xs font-medium text-zinc-500">{progressLabel}</span>
+        <span className="text-xs font-medium text-[var(--dim)]">{progressLabel}</span>
       </div>
 
-      <div className="bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 rounded-2xl p-6 shadow-sm min-h-[220px] flex flex-col">
+      <div className="bg-[var(--surface)] border border-[var(--line)] rounded-2xl p-6 shadow-sm min-h-[220px] flex flex-col">
         {current.label && (
-          <span className="text-xs font-semibold text-indigo-600 dark:text-indigo-400 mb-3">{current.label}</span>
+          <span className="text-xs font-semibold text-[var(--text)] mb-3">{current.label}</span>
         )}
         <div className="flex-1 flex flex-col justify-center">
           <div className="prose prose-zinc dark:prose-invert max-w-none text-base" dangerouslySetInnerHTML={{ __html: current.front }} />
           {revealed && (
-            <div className="mt-5 pt-5 border-t border-zinc-100 dark:border-zinc-800">
+            <div className="mt-5 pt-5 border-t border-[var(--line)]">
               <div className="prose prose-zinc dark:prose-invert max-w-none text-base" dangerouslySetInnerHTML={{ __html: current.back }} />
+              {current.boardFocus && current.boardFocus.length > 0 && (
+                <section aria-label="Foco por banca" className="mt-5 pt-4 border-t border-[var(--line)]">
+                  <h4 className="text-xs font-semibold uppercase tracking-wide text-[var(--dim)] mb-2">Foco por banca</h4>
+                  <ul className="space-y-2">
+                    {current.boardFocus.map((focus) => (
+                      <li key={focus.board} className="text-sm">
+                        <span className="font-semibold">{focus.board}</span>
+                        {' · '}
+                        <span className={`font-medium ${FOCUS_TONE[focus.level]}`}>{focus.label}</span>
+                        <span className="text-[var(--dim)]"> — {focus.detail}</span>
+                        {(focus.level === 'frequente' || focus.level === 'aparece') && (
+                          <span className="block text-[var(--dim)]">{focus.how}</span>
+                        )}
+                      </li>
+                    ))}
+                  </ul>
+                </section>
+              )}
             </div>
           )}
         </div>
@@ -143,7 +178,7 @@ export default function FlashcardSession({ title, cards, onRate, onExit, onCompl
       {!revealed ? (
         <button
           onClick={() => setRevealed(true)}
-          className="w-full flex items-center justify-center px-4 py-3 rounded-xl bg-indigo-600 text-white font-medium hover:bg-indigo-700"
+          className="w-full flex items-center justify-center px-4 py-3 rounded-xl bg-[var(--action-primary)] text-[var(--text-inverse)] font-medium hover:opacity-90"
         >
           <RotateCcw className="w-4 h-4 mr-2" /> Mostrar resposta
         </button>

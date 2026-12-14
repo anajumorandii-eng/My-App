@@ -1,4 +1,6 @@
 import { getFirebaseIdToken } from './auth';
+import { apiUrl } from './apiBase';
+import { isNativeApp } from './platform';
 
 export function isPushSupported(): boolean {
   return typeof window !== 'undefined' && 'serviceWorker' in navigator && 'PushManager' in window;
@@ -9,7 +11,9 @@ export function isPushSupported(): boolean {
 // with notification permission granted. Detecting this lets the UI point
 // the student at the actual fix instead of a dead-end "not supported".
 export function needsIosHomeScreenInstall(): boolean {
-  if (typeof window === 'undefined' || isPushSupported()) return false;
+  // Dentro do app de loja não existe "Tela de Início" a adicionar: o aviso
+  // mandaria a pessoa fazer algo impossível. Lembretes nativos vêm depois.
+  if (typeof window === 'undefined' || isPushSupported() || isNativeApp()) return false;
   const isIos = /iphone|ipad|ipod/i.test(navigator.userAgent)
     || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1); // iPadOS reports as Mac
   const isStandalone = window.matchMedia('(display-mode: standalone)').matches
@@ -45,7 +49,7 @@ export async function enableReviewReminders(): Promise<void> {
   const permission = await Notification.requestPermission();
   if (permission !== 'granted') throw new Error('Permissão de notificação negada.');
 
-  const keyResponse = await fetch('/api/push/vapid-public-key');
+  const keyResponse = await fetch(apiUrl('/api/push/vapid-public-key'));
   if (!keyResponse.ok) throw new Error('Notificações push não estão configuradas no servidor.');
   const { publicKey } = await keyResponse.json() as { publicKey: string };
 
@@ -60,7 +64,7 @@ export async function enableReviewReminders(): Promise<void> {
   });
 
   try {
-    const response = await authedFetch('/api/push/subscribe', {
+    const response = await authedFetch(apiUrl('/api/push/subscribe'), {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify(subscription.toJSON()),
@@ -79,5 +83,5 @@ export async function enableReviewReminders(): Promise<void> {
 export async function disableReviewReminders(): Promise<void> {
   const subscription = await getCurrentPushSubscription();
   await subscription?.unsubscribe();
-  await authedFetch('/api/push/unsubscribe', { method: 'POST' }).catch(() => undefined);
+  await authedFetch(apiUrl('/api/push/unsubscribe'), { method: 'POST' }).catch(() => undefined);
 }

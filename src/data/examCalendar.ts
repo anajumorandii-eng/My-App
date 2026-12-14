@@ -56,6 +56,11 @@ export const vestibularCalendar2026: VestibularExam[] = [
     source: 'https://www.comvest.unicamp.br/wp-content/uploads/2026/07/VU2027-Manual-do-Ingresso.pdf', verifiedOn: '2026-10-13', confidence: 'alta',
   },
   {
+    id: 'ufms-psv', board: 'UFMS', phase: 'unica',
+    label: 'UFMS — Vestibular 2027 (60 objetivas e redação, 8h às 13h de MS)', date: '2026-12-06',
+    source: 'https://ingresso.ufms.br/files/2026/11/edital_prograd_344_4.pdf', verifiedOn: '2026-11-30', confidence: 'alta',
+  },
+  {
     id: 'fuvest-1fase', board: 'Fuvest', phase: '1a-fase',
     label: 'FUVEST — 1ª fase', date: '2026-11-01',
     source: 'https://www.fuvest.br/vestibular-da-usp/', verifiedOn: '2026-10-13', confidence: 'alta',

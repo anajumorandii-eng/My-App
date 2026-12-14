@@ -35,6 +35,8 @@ export const canvasContext = {
   stroke: vi.fn(),
   fillRect: vi.fn(),
   strokeRect: vi.fn(),
+  strokeText: vi.fn(),
+  fillText: vi.fn(),
   save: vi.fn(),
   restore: vi.fn(),
   translate: vi.fn(),

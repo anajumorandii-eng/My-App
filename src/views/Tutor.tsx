@@ -1,4 +1,3 @@
-import { StudyExportButton } from '../components/StudyExportButton';
 import React, { useMemo, useState, useRef, useEffect } from 'react';
 import { useNavigate, useSearchParams } from 'react-router-dom';
 import { mockTopics } from '../data/mockData';
@@ -652,7 +651,7 @@ export default function Tutor() {
   useAmbienteDaTela(ambiente);
 
   return (
-    <div className="ni-main" data-study-export data-print-subject={picker.topic.subject} data-print-topic={picker.effectiveTopic} data-print-purpose="Compreensão e aplicação do conteúdo">
+    <div className="ni-main">
       {/* Route Breadcrumb */}
       <div className="ni-route">
         <span>Biblioteca</span>
@@ -678,7 +677,6 @@ export default function Tutor() {
         </div>
       </div>
 
-      <div className="mb-4"><StudyExportButton title={`Tutor — ${picker.effectiveTopic}`} /></div>
       {/* Mode selectors */}
       <div className="ni-subjects">
         {MODES.map((m) => {

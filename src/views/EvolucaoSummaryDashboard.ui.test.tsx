@@ -34,7 +34,7 @@ describe('integração do painel com Evolução', () => {
 
   it('mostra primeiro acesso com dados reais do hook, sem usar o domínio demonstrativo', () => {
     render(<MemoryRouter><Evolucao /></MemoryRouter>);
-    expect(screen.getByRole('heading', { name: 'Evolução dos resumos de Ana Júlia' })).toBeInTheDocument();
+    expect(screen.getByRole('heading', { name: 'Evolução dos seus resumos' })).toBeInTheDocument();
     expect(screen.getByText('Comece por uma recuperação ativa')).toBeInTheDocument();
     expect(screen.queryByRole('heading', { name: 'Domínio médio geral' })).not.toBeInTheDocument();
   });

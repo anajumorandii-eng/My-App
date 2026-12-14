@@ -7,6 +7,7 @@ import { currentStudyPhase } from '../lib/studyPhase';
 import { upcomingMilestones } from '../lib/studyRoadmap';
 import { daysUntil } from '../data/examCalendar';
 import { Panel } from '../components/ui/Panel';
+import { MedicineDailyPreparation } from '../components/MedicinePreparation';
 import { PALETTES, PALETTE_INK } from '../prototypes/NucleoInstrumentalPrototype';
 import { SUBJECT_ICONS } from './Dashboard';
 import { STUDY_ACTION_TYPE_LABELS } from '../lib/studyActionLabels';
@@ -98,6 +99,8 @@ export default function Plano() {
           </div>
         </div>
       </Panel>
+
+      <MedicineDailyPreparation goals={goals} localDate={todayInSaoPaulo()} />
 
       {/* Availability panel */}
       <Panel className="ni-panel p-5 mb-4 space-y-4">

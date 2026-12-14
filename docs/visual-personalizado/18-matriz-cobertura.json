@@ -1,9 +1,9 @@
 {
   "total": 634,
   "counts": {
-    "experiment": 8,
+    "experiment": 7,
     "board": 43,
-    "instrument": 375,
+    "instrument": 376,
     "scene": 187,
     "fallback": 21
   },
@@ -79,9 +79,9 @@
       "subject": "Redação",
       "chapters": 58,
       "counts": {
-        "experiment": 1,
+        "experiment": 0,
         "board": 0,
-        "instrument": 57,
+        "instrument": 58,
         "scene": 0,
         "fallback": 0
       }
@@ -2939,8 +2939,8 @@
       "id": "summary-redacao-projeto-de-texto-em-favor-da-progressao-textual",
       "subject": "Redação",
       "title": "Projeto de Texto em Favor da Progressão Textual",
-      "primary": "experiment",
-      "artifact": "argument",
+      "primary": "instrument",
+      "artifact": "projeto-texto",
       "ignored": []
     },
     {

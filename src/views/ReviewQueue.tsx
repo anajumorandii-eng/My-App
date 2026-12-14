@@ -4,7 +4,8 @@ import { useQuestions } from '../hooks/useQuestions';
 import ReviewDayContext from '../components/ReviewDayContext';
 import { ReviewInsightCard } from '../components/ReviewInsightCard';
 import { isoToLocalDate } from '../features/availability/time';
-import React, { useEffect, useMemo, useState } from 'react';
+import React, { useContext, useEffect, useMemo, useState } from 'react';
+import { UNSAFE_LocationContext } from 'react-router-dom';
 import { mockTopics } from '../data/mockData';
 import { TopicMastery } from '../types';
 import { useUserMastery } from '../hooks/useUserMastery';
@@ -21,10 +22,14 @@ import { PALETTES, PALETTE_INK } from '../prototypes/NucleoInstrumentalPrototype
 import { SUBJECT_ICONS } from './Dashboard';
 import { useAmbienteDaTela } from './visual-boards/ambiente';
 import { ambienteDaMateria } from '../lib/visualAmbiente';
+import { medicineBoard } from '../lib/medicinePreparation';
 
 type SelfRating = 'fraco' | 'mediano' | 'forte';
 
 export default function ReviewQueue() {
+  const query = new URLSearchParams(useContext(UNSAFE_LocationContext)?.location.search);
+  const revisitBoard = medicineBoard(query.get('banca'));
+  const requestedError = query.get('registro') ?? undefined;
   const { questions, loading: questionsLoading } = useQuestions();
   const { mastery: masteryState, updateMastery, acceptCommittedMastery, isPersisted, syncError } = useUserMastery();
   const { progress: summaryProgress } = useSummaryProgress();
@@ -139,6 +144,8 @@ export default function ReviewQueue() {
         })}
       </div>}
 
+      {revisitBoard && <ReviewDayContext localDate={isoToLocalDate(new Date().toISOString())} examBoard={revisitBoard} requestedError={requestedError} questions={questions} />}
+
       <details className="border-b border-[var(--line)] py-3"><summary className="cursor-pointer py-2 text-sm font-semibold">Revisões de resumos estudados</summary><SummaryReviewsPanel progress={summaryProgress} summaries={interactiveSummaries} /></details>
 
       <p className="py-3 text-sm" role="status">{pendingToday>0?`${pendingToday} revisões com alta urgência.`:'Nenhuma revisão urgente nos dados carregados.'}</p>
@@ -151,7 +158,7 @@ export default function ReviewQueue() {
         </select>
       </label>
 
-      <ReviewDayContext localDate={isoToLocalDate(new Date().toISOString())} />
+      {!revisitBoard && <ReviewDayContext localDate={isoToLocalDate(new Date().toISOString())} />}
 
       <section className="mt-4 rounded-lg border border-[var(--line)] p-4" aria-label="Plano de revisão de hoje">
         <label>Tempo disponível para revisão <select value={budget} onChange={e => setBudget(Number(e.target.value))} className="ml-2 bg-[var(--surface2)] p-2 rounded">{[15, 30, 45].map(minutes => <option key={minutes} value={minutes}>{minutes} minutos</option>)}</select></label>

@@ -1,4 +1,7 @@
 import { authHeaders } from './auth';
+import { apiUrl } from './apiBase';
+import { Browser } from '@capacitor/browser';
+import { isNativeApp } from './platform';
 
 /**
  * Conexão com a agenda e o Drive. O que a aluna autoriza aqui vale até ela
@@ -24,7 +27,7 @@ async function readError(response: Response, fallback: string): Promise<GoogleCo
 }
 
 export async function getGoogleConnectionStatus(): Promise<GoogleConnectionStatus> {
-  const response = await fetch('/api/oauth/google/status', { headers: await authHeaders() });
+  const response = await fetch(apiUrl('/api/oauth/google/status'), { headers: await authHeaders() });
   if (!response.ok) throw await readError(response, 'Não foi possível verificar a conexão com o Google.');
   return response.json() as Promise<GoogleConnectionStatus>;
 }
@@ -36,18 +39,25 @@ export async function getGoogleConnectionStatus(): Promise<GoogleConnectionStatu
  * autorização que está começando.
  */
 export async function startGoogleConnection(returnTo = '/conexoes'): Promise<void> {
-  const response = await fetch('/api/oauth/google/start', {
+  const response = await fetch(apiUrl('/api/oauth/google/start'), {
     method: 'POST',
     headers: { ...(await authHeaders()), 'Content-Type': 'application/json' },
     body: JSON.stringify({ returnTo }),
   });
   if (!response.ok) throw await readError(response, 'Não foi possível iniciar a conexão com o Google.');
   const { url } = await response.json() as { url: string };
+  // A tela de consentimento do Google também recusa WebView embutida. No app,
+  // ela abre no navegador do sistema; a autorização fica guardada no servidor,
+  // e a tela de Conexões lê o status de novo quando a pessoa volta ao app.
+  if (isNativeApp()) {
+    await Browser.open({ url });
+    return;
+  }
   window.location.assign(url);
 }
 
 export async function disconnectGoogle(): Promise<void> {
-  const response = await fetch('/api/oauth/google', { method: 'DELETE', headers: await authHeaders() });
+  const response = await fetch(apiUrl('/api/oauth/google'), { method: 'DELETE', headers: await authHeaders() });
   if (!response.ok) throw await readError(response, 'Não foi possível desconectar sua conta Google.');
 }
 

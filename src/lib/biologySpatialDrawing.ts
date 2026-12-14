@@ -69,13 +69,47 @@ export function biologySpatialDrawing(kind:BiologySpatialKind,value:number,time:
     for(let i=0;i<value;i++){const y=(i-(value-1)/2)*32,x=-55+time*(match?68:25);line([[x-13,y,0],[x,y,0],[x+14,y-7,4]],'signal');line([[x,y,0],[x+14,y+7,-4]],'signal');if(match)line([[27,y+7,-4],[32,y+12,-4],[37,y+7,-4]],'signal');else ellipse(30,y+7,-4,4,4,'reference');}
     label([50,77,0],'Antígeno');reading=`${value} anticorpos; epítopo ${match?'compatível: reconhecimento específico':'diferente: sem ligação específica representada'}; aproximação ${fmt(time*100)}%.`;
   } else if(kind==='heart') {
-    const d=value,centers:SpatialPoint[]=[[-d,22,0],[-d,-27,0],[d,22,12],[d,-27,12]];
-    centers.forEach((p,i)=>{sphere(...p,i%2?20:16,i<2?'sum':'signal');label(p,['AD','VD','AE','VE'][i]);});
-    const route:SpatialPoint[]=[[-70,-75,-8],centers[0],centers[1],[0,78,-10],centers[2],centers[3],[70,-75,-8],[-70,-75,-8]];
-    line(route.slice(0,4),'sum',{arrow:true});line(route.slice(3,7),'signal',{arrow:true});line(route.slice(6),'reference',{arrow:true});dot(routePoint(route,time),'body',6);
-    label([0,98,-10],'Pulmões');label([0,-98,-8],'Corpo');
-    reading=`Separação visual ${value}. ${HEART_ROUTE.join(' → ')}. Percurso funcional ${fmt(time*100)}%; azul: menor oxigenação, vinho: maior.`;
-    legend='AD/VD: lado direito anatômico · AE/VE: lado esquerdo · vista funcional, sem anatomia detalhada';
+    const d=value;
+    const chambers: SpatialPoint[] = [[-d,23,0],[-d,-24,0],[d,23,0],[d,-24,0]];
+    const names = ['Átrio direito', 'Ventrículo direito', 'Átrio esquerdo', 'Ventrículo esquerdo'];
+    chambers.forEach(([x,y], i) => {
+      const role = i < 2 ? 'sum' : 'signal';
+      const ventricular = i % 2 === 1;
+      const radiusY = ventricular ? 21 : 14;
+      for (const depth of [-9, 0, 9]) ellipse(x,y,depth,17-Math.abs(depth)/3,radiusY-Math.abs(depth)/3,role);
+      line([[x-17,y,0],[x-11,y,9],[x+11,y,9],[x+17,y,0]],role);
+      label([x,y,13], ['AD','VD','AE','VE'][i]);
+    });
+    line([[0,35,0],[0,4,9],[0,-38,9]],'reference');
+    for (const side of [-1, 1]) {
+      const x = side * d;
+      line([[x-11,0,3],[x,-5,8],[x+11,0,3]], side < 0 ? 'sum' : 'signal');
+      ellipse(side * 18,73,-14,15,21,'reference');
+      line([[0,96,-14],[0,82,-14],[side*18,73,-14],[side*23,62,-11]],'reference');
+    }
+    const lung: SpatialPoint = [0,69,-13];
+    const tissue: SpatialPoint = [0,-76,-12];
+    const segments: SpatialPoint[][] = [
+      [tissue,[-67,-76,-12],[-67,23,0],chambers[0]],
+      [chambers[0],chambers[1]],
+      [chambers[1],[-57,-22,0],[-57,62,-9],lung],
+      [lung,[57,65,-9],[57,23,0],chambers[2]],
+      [chambers[2],chambers[3]],
+      [chambers[3],[67,-24,0],[67,-76,-12],tissue],
+    ];
+    for (const y of [-82,-76,-70]) {
+      line([[26,-76,-12],[15,y,-12],[0,y,-12]],'signal');
+      line([[0,y,-12],[-15,y,-12],[-26,-76,-12]],'sum');
+    }
+    segments.forEach((segment,i)=>line(segment,i<3?'sum':'signal',{arrow:true}));
+    const position = Math.max(0,Math.min(1,time)) * segments.length;
+    const active = Math.min(segments.length-1,Math.floor(position));
+    dot(routePoint(segments[active],position-active),active<3?'sum':'signal',7);
+    label([0,109,-14],'Pulmões');
+    label([0,-99,-12],'Tecidos');
+    const destinations = [names[0],names[1],'Pulmões',names[2],names[3],'Tecidos'];
+    reading=`Destino do trecho: ${destinations[active]}. ${HEART_ROUTE.join(' → ')}. Percurso funcional ${fmt(time*100)}%.`;
+    legend='AD/VD: lado direito · AE/VE: lado esquerdo · azul: menos O₂ · vinho: mais O₂';
   } else if(kind==='lung') {
     const drop=value*time;for(const x of [-35,35]){ellipse(x,2,0,26+drop*.2,51+drop*.15,'sum');line([[0,76,0],[0,35,0],[x,12,0],[x-12,-16,8]]);line([[x,12,0],[x+12,-16,-8]]);}
     const dia=Array.from({length:25},(_,i):SpatialPoint=>{const x=-65+i*130/24;return[x,-62+18*(1-x*x/4225)-drop,0];});line(dia,'signal');arrow([0,93,0],[0,57,0]);label([0,-99,0],'Diafragma');

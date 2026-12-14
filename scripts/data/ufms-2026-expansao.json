@@ -1,0 +1,3135 @@
+[
+ {
+  "number": 1,
+  "topicId": "ing_01",
+  "subject": "Inglês",
+  "chapter": "Text Comprehension: Digital Technology",
+  "title": "Tipo textual de um artigo de opinião sobre IA",
+  "concept": "Tipologia textual: o texto argumentativo defende uma tese e a sustenta com dados e exemplos. Pré-requisito: separar o que o texto faz (convencer) do assunto de que trata (tecnologia).",
+  "steps": [
+   "Localize a pergunta que organiza o texto: até que ponto a dependência da IA compromete a capacidade de pensar.",
+   "Observe como o autor responde: afirma que o uso passivo enfraquece raciocínio e criatividade e apoia isso no estudo do MIT e no caso relatado pela Forbes.",
+   "Reconheça o movimento argumentativo: tese, evidência citada com fonte e conclusão avaliativa (ilusão de competência).",
+   "Descarte as outras tipologias: não há sequência de ações de personagens (narrativo), nem instruções ao leitor (injuntivo), nem retrato estático de um objeto (descritivo); poetry essay não é tipo textual.",
+   "Confira que a alternativa E nomeia a função dominante do texto inteiro, e não de um trecho isolado."
+  ],
+  "trap": "O texto cita um estudo e relata fatos, o que pode sugerir texto descritivo ou narrativo. O critério é a função dominante: os dados servem a uma tese, e por isso o tipo é argumentativo.",
+  "retrieval": [
+   "Que marcas linguísticas indicam que um texto defende uma tese?",
+   "Por que citar uma pesquisa não torna o texto expositivo puro?"
+  ],
+  "transfer": "Exercício autoral: escreva duas frases sobre redes sociais, uma narrativa e outra argumentativa, e explique o que muda entre elas.",
+  "criteria": [
+   "A frase narrativa relata ações em sequência no tempo.",
+   "A frase argumentativa toma posição e oferece uma razão ou evidência."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "Injunctive Text."
+   },
+   {
+    "id": "b",
+    "text": "Poetry Essay."
+   },
+   {
+    "id": "c",
+    "text": "Descriptive Text."
+   },
+   {
+    "id": "d",
+    "text": "Narrative Text."
+   },
+   {
+    "id": "e",
+    "text": "Argumentative Text."
+   }
+  ],
+  "pages": [
+   4
+  ],
+  "statement": "Leia o Texto para responder às questões de 01 a 05.\n\nAI Dependence: Are We Losing Our Ability to Think?\n\nIn recent years, Artificial Intelligence (AI) stopped being just a technological promise to become part of the daily lives of millions of people. Tools like chatbots and generative systems started to produce texts, images and even decisions that previously depended exclusively on human intellect. If, on the one hand, this transformation awakens fascination, on the other hand, it raises a growing concern: to what extent are we becoming dependent on AI to the point of compromising our own ability to think?\n\nHuman beings' greatest characteristics have always been their capacity for reasoning and creativity. However, recent studies warn that the excessive and passive use of AI may be weakening precisely these abilities. A study conducted by the Massachusetts Institute of Technology (MIT), in 2025, showed that students who used AI systems intensively had lower brain activity on memory and critical analysis tasks, when compared to groups who did not use the technology (INFO VERUS, 2025).\n\nThis risk manifests itself clearly in education: young people turn to AI to solve exercises, write essays or interpret texts, but they often don't understand the generated content, accepting it without reflection. In some cases, students submitted papers written by AI without even knowing how to explain the concepts contained therein (FORBES, 2025). This practice, in addition to compromising learning, creates an illusion of competence, in which intellectual autonomy is replaced by blind trust in the machine.\n\n(SANTOS, L. M. dos. A dependência das IAS, 2025. Disponível em: <https://ufsm.br/r-791-3644>. Acesso em: 13 out. 2025)\n\n01. Assinale a alternativa que apresenta o tipo textual predominante no Texto.",
+  "statementComplete": true
+ },
+ {
+  "number": 2,
+  "topicId": "ing_01",
+  "subject": "Inglês",
+  "chapter": "Text Comprehension: Digital Technology",
+  "title": "Localizar o resultado do estudo do MIT",
+  "concept": "Leitura de informação explícita: o enunciado em português pede um dado que está literalmente no texto em inglês. Pré-requisito: reconhecer comparativos como lower e intensively.",
+  "steps": [
+   "Procure no texto a menção ao MIT: está no segundo parágrafo.",
+   "Leia a frase inteira: students who used AI systems intensively had lower brain activity on memory and critical analysis tasks.",
+   "Identifique o sentido de lower brain activity: atividade cerebral menor, não maior.",
+   "Compare com as alternativas: A, C e E dizem o oposto (melhora ou aumento); D fala em rejeitar o conteúdo, que o texto não menciona.",
+   "A alternativa B reproduz o resultado com paráfrase mínima: demonstrated lower brain activity in memory and critical analysis tasks."
+  ],
+  "trap": "As alternativas erradas trocam o sentido do comparativo (lower por improved ou increased). Ler só as palavras-chave memory e critical, sem o adjetivo, leva ao erro.",
+  "retrieval": [
+   "Qual palavra da frase do texto decide entre B e C?",
+   "Por que a alternativa D não pode ser marcada mesmo parecendo plausível?"
+  ],
+  "transfer": "Exercício autoral: em 'participants who slept less had poorer recall', diga o que aconteceu com a memória e qual palavra comprova.",
+  "criteria": [
+   "A memória piorou.",
+   "A palavra que comprova é poorer, comparativo de poor."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "They showed improved performance in memory and critical thinking tasks."
+   },
+   {
+    "id": "b",
+    "text": "They demonstrated lower brain activity in memory and critical analysis tasks."
+   },
+   {
+    "id": "c",
+    "text": "Their brain activity increased during analytical exercises."
+   },
+   {
+    "id": "d",
+    "text": "They were more likely to reject AI-generated content."
+   },
+   {
+    "id": "e",
+    "text": "Their creativity and reasoning skills were significantly enhanced."
+   }
+  ],
+  "pages": [
+   4
+  ],
+  "statement": "Leia o Texto para responder às questões de 01 a 05.\n\nAI Dependence: Are We Losing Our Ability to Think?\n\nIn recent years, Artificial Intelligence (AI) stopped being just a technological promise to become part of the daily lives of millions of people. Tools like chatbots and generative systems started to produce texts, images and even decisions that previously depended exclusively on human intellect. If, on the one hand, this transformation awakens fascination, on the other hand, it raises a growing concern: to what extent are we becoming dependent on AI to the point of compromising our own ability to think?\n\nHuman beings' greatest characteristics have always been their capacity for reasoning and creativity. However, recent studies warn that the excessive and passive use of AI may be weakening precisely these abilities. A study conducted by the Massachusetts Institute of Technology (MIT), in 2025, showed that students who used AI systems intensively had lower brain activity on memory and critical analysis tasks, when compared to groups who did not use the technology (INFO VERUS, 2025).\n\nThis risk manifests itself clearly in education: young people turn to AI to solve exercises, write essays or interpret texts, but they often don't understand the generated content, accepting it without reflection. In some cases, students submitted papers written by AI without even knowing how to explain the concepts contained therein (FORBES, 2025). This practice, in addition to compromising learning, creates an illusion of competence, in which intellectual autonomy is replaced by blind trust in the machine.\n\n(SANTOS, L. M. dos. A dependência das IAS, 2025. Disponível em: <https://ufsm.br/r-791-3644>. Acesso em: 13 out. 2025)\n\n02. O que o estudo do MIT, de 2025, revelou sobre os alunos que usaram intensamente os sistemas de IA?",
+  "statementComplete": true
+ },
+ {
+  "number": 3,
+  "topicId": "ing_01",
+  "subject": "Inglês",
+  "chapter": "Text Comprehension: Digital Technology",
+  "title": "Simple present para fato habitual",
+  "concept": "Tempos verbais do inglês: o simple present expressa hábito e verdade geral; o auxiliar do/don't marca a negação. Pré-requisito: reconhecer as formas manifests, turn e don't understand.",
+  "steps": [
+   "Liste os verbos da frase: manifests, turn, don't understand.",
+   "Observe a forma: verbo base ou com -s na terceira pessoa (manifests), e negação com don't. Não há be + -ing, nem have/has + particípio.",
+   "Relacione forma e sentido: o autor descreve um comportamento habitual dos jovens, reforçado pelo advérbio often.",
+   "Descarte B e D (exigiriam is/are + -ing), C (exigiria have/has + particípio) e E (exigiria passado: manifested, turned, didn't).",
+   "Conclua pelo simple present, alternativa A."
+  ],
+  "trap": "O texto fala de algo recente (2025), o que pode puxar para present perfect. O tempo é decidido pela forma do verbo, não pela época do assunto.",
+  "retrieval": [
+   "Qual é a forma negativa do simple present na terceira pessoa do plural?",
+   "Que estrutura caracteriza o present perfect?"
+  ],
+  "transfer": "Exercício autoral: reescreva 'young people turn to AI' no simple past e no present continuous.",
+  "criteria": [
+   "Simple past: young people turned to AI.",
+   "Present continuous: young people are turning to AI."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "Simple Present Tense."
+   },
+   {
+    "id": "b",
+    "text": "Present Continuous Tense."
+   },
+   {
+    "id": "c",
+    "text": "Present Perfect Tense."
+   },
+   {
+    "id": "d",
+    "text": "Present Perfect Continuous Tense."
+   },
+   {
+    "id": "e",
+    "text": "Simple Past Tense."
+   }
+  ],
+  "pages": [
+   4
+  ],
+  "statement": "Leia o Texto para responder às questões de 01 a 05.\n\nAI Dependence: Are We Losing Our Ability to Think?\n\nIn recent years, Artificial Intelligence (AI) stopped being just a technological promise to become part of the daily lives of millions of people. Tools like chatbots and generative systems started to produce texts, images and even decisions that previously depended exclusively on human intellect. If, on the one hand, this transformation awakens fascination, on the other hand, it raises a growing concern: to what extent are we becoming dependent on AI to the point of compromising our own ability to think?\n\nHuman beings' greatest characteristics have always been their capacity for reasoning and creativity. However, recent studies warn that the excessive and passive use of AI may be weakening precisely these abilities. A study conducted by the Massachusetts Institute of Technology (MIT), in 2025, showed that students who used AI systems intensively had lower brain activity on memory and critical analysis tasks, when compared to groups who did not use the technology (INFO VERUS, 2025).\n\nThis risk manifests itself clearly in education: young people turn to AI to solve exercises, write essays or interpret texts, but they often don't understand the generated content, accepting it without reflection. In some cases, students submitted papers written by AI without even knowing how to explain the concepts contained therein (FORBES, 2025). This practice, in addition to compromising learning, creates an illusion of competence, in which intellectual autonomy is replaced by blind trust in the machine.\n\n(SANTOS, L. M. dos. A dependência das IAS, 2025. Disponível em: <https://ufsm.br/r-791-3644>. Acesso em: 13 out. 2025)\n\n03. Assinale a alternativa que indica o tempo verbal utilizado na seguinte frase:\n\"This risk manifests itself clearly in education: young people turn to AI to solve exercises, write essays or interpret texts, but they often don't understand the generated content\".",
+  "statementComplete": true
+ },
+ {
+  "number": 4,
+  "topicId": "ing_01",
+  "subject": "Inglês",
+  "chapter": "Text Comprehension: Digital Technology",
+  "title": "Classes de palavras sublinhadas",
+  "concept": "Classes gramaticais do inglês: pronome possessivo, conjunção coordenativa e adversativa, artigo definido, preposição e pronome demonstrativo. Pré-requisito: reconhecer a função de cada palavra na frase, não a tradução.",
+  "steps": [
+   "their acompanha capacity e indica posse: pronome (possessivo).",
+   "and liga reasoning e creativity: conjunção coordenativa aditiva.",
+   "However abre o segundo período em oposição ao primeiro: conjunção (conectivo adversativo).",
+   "the é artigo definido; of é preposição (use of AI).",
+   "these acompanha abilities e aponta para algo já mencionado: pronome demonstrativo. A sequência pronoun; conjunction; conjunction; definite article; preposition; pronoun é a da alternativa D."
+  ],
+  "trap": "However costuma ser classificado como advérbio conjuntivo em gramáticas descritivas; a banca o trata como conjunção pela função de ligar ideias. A eliminação resolve: nenhuma outra alternativa acerta the como definite article com as demais classes.",
+  "retrieval": [
+   "Por que the é artigo definido e não indefinido?",
+   "Que função these exerce em 'these abilities'?"
+  ],
+  "transfer": "Exercício autoral: classifique as palavras destacadas em 'My sister and I studied, but our results were different'. Destaque: My, and, but, our.",
+  "criteria": [
+   "My e our: pronomes possessivos.",
+   "and e but: conjunções (aditiva e adversativa)."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "Pronoun; preposition; conjunction; indefinite article; preposition; verb."
+   },
+   {
+    "id": "b",
+    "text": "Noun; article; verb; definite article; pronoun; preposition."
+   },
+   {
+    "id": "c",
+    "text": "Verb; conjunction; noun; conjunction; preposition; pronoun."
+   },
+   {
+    "id": "d",
+    "text": "Pronoun; conjunction; conjunction; definite article; preposition; pronoun."
+   },
+   {
+    "id": "e",
+    "text": "Pronoun; article; pronoun; indefinite article; preposition; conjunction."
+   }
+  ],
+  "pages": [
+   4
+  ],
+  "statement": "Leia o Texto para responder às questões de 01 a 05.\n\nAI Dependence: Are We Losing Our Ability to Think?\n\nIn recent years, Artificial Intelligence (AI) stopped being just a technological promise to become part of the daily lives of millions of people. Tools like chatbots and generative systems started to produce texts, images and even decisions that previously depended exclusively on human intellect. If, on the one hand, this transformation awakens fascination, on the other hand, it raises a growing concern: to what extent are we becoming dependent on AI to the point of compromising our own ability to think?\n\nHuman beings' greatest characteristics have always been their capacity for reasoning and creativity. However, recent studies warn that the excessive and passive use of AI may be weakening precisely these abilities. A study conducted by the Massachusetts Institute of Technology (MIT), in 2025, showed that students who used AI systems intensively had lower brain activity on memory and critical analysis tasks, when compared to groups who did not use the technology (INFO VERUS, 2025).\n\nThis risk manifests itself clearly in education: young people turn to AI to solve exercises, write essays or interpret texts, but they often don't understand the generated content, accepting it without reflection. In some cases, students submitted papers written by AI without even knowing how to explain the concepts contained therein (FORBES, 2025). This practice, in addition to compromising learning, creates an illusion of competence, in which intellectual autonomy is replaced by blind trust in the machine.\n\n(SANTOS, L. M. dos. A dependência das IAS, 2025. Disponível em: <https://ufsm.br/r-791-3644>. Acesso em: 13 out. 2025)\n\n04. Leia o período a seguir: \"Human beings' greatest characteristics have always been their capacity for reasoning and creativity. However, recent studies warn that the excessive and passive use of AI may be weakening precisely these abilities\". Assinale a alternativa correta que expressa o que as palavras destacadas representam, respectivamente.\n[Palavras sublinhadas na prova, nesta ordem: their, and, However, the, of, these.]",
+  "statementComplete": true
+ },
+ {
+  "number": 5,
+  "topicId": "ing_01",
+  "subject": "Inglês",
+  "chapter": "Text Comprehension: Digital Technology",
+  "title": "Sujeito e predicado em oração com adjunto inicial",
+  "concept": "Análise sintática em inglês: o adjunto adverbial anteposto (In recent years) não é sujeito; o sujeito é quem pratica stopped. Pré-requisito: identificar o verbo principal e perguntar quem realiza a ação.",
+  "steps": [
+   "Ache o verbo principal conjugado: stopped.",
+   "Pergunte quem stopped: Artificial Intelligence (AI). Esse é o sujeito.",
+   "Classifique In recent years: expressão de tempo, adjunto adverbial deslocado para o início.",
+   "Delimite o predicado: tudo o que se diz do sujeito, de stopped até people. A oração está na voz ativa e to become... é complemento de finalidade, não oração principal.",
+   "Confira os erros: A toma o adjunto por sujeito, B inventa voz passiva, D chama stopped de modal, E inverte principal e subordinada. Resta C."
+  ],
+  "trap": "Em português e em inglês, o termo que abre a frase costuma ser lido como sujeito. A vírgula depois de In recent years sinaliza um adjunto deslocado.",
+  "retrieval": [
+   "Que pergunta identifica o sujeito de uma oração?",
+   "Por que stopped não é verbo modal?"
+  ],
+  "transfer": "Exercício autoral: identifique sujeito e predicado em 'Last week, the new students started a reading club'.",
+  "criteria": [
+   "Sujeito: the new students.",
+   "Predicado: started a reading club; Last week é adjunto de tempo."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "The subject is \"In recent years\" and the main verb is \"stopped.\""
+   },
+   {
+    "id": "b",
+    "text": "The sentence is in passive voice and has no clear subject."
+   },
+   {
+    "id": "c",
+    "text": "The subject is \"Artificial Intelligence (AI)\" and the predicate is \"stopped being just a technological promise to become part of the daily lives of millions of people.\""
+   },
+   {
+    "id": "d",
+    "text": "The verb \"stopped\" is a modal verb modifying \"being.\""
+   },
+   {
+    "id": "e",
+    "text": "The phrase \"to become part of the daily lives\" is the main clause of the sentence."
+   }
+  ],
+  "pages": [
+   4
+  ],
+  "statement": "Leia o Texto para responder às questões de 01 a 05.\n\nAI Dependence: Are We Losing Our Ability to Think?\n\nIn recent years, Artificial Intelligence (AI) stopped being just a technological promise to become part of the daily lives of millions of people. Tools like chatbots and generative systems started to produce texts, images and even decisions that previously depended exclusively on human intellect. If, on the one hand, this transformation awakens fascination, on the other hand, it raises a growing concern: to what extent are we becoming dependent on AI to the point of compromising our own ability to think?\n\nHuman beings' greatest characteristics have always been their capacity for reasoning and creativity. However, recent studies warn that the excessive and passive use of AI may be weakening precisely these abilities. A study conducted by the Massachusetts Institute of Technology (MIT), in 2025, showed that students who used AI systems intensively had lower brain activity on memory and critical analysis tasks, when compared to groups who did not use the technology (INFO VERUS, 2025).\n\nThis risk manifests itself clearly in education: young people turn to AI to solve exercises, write essays or interpret texts, but they often don't understand the generated content, accepting it without reflection. In some cases, students submitted papers written by AI without even knowing how to explain the concepts contained therein (FORBES, 2025). This practice, in addition to compromising learning, creates an illusion of competence, in which intellectual autonomy is replaced by blind trust in the machine.\n\n(SANTOS, L. M. dos. A dependência das IAS, 2025. Disponível em: <https://ufsm.br/r-791-3644>. Acesso em: 13 out. 2025)\n\n05. Qual é a análise sintática correta sobre a oração: \"In recent years, Artificial Intelligence (AI) stopped being just a technological promise to become part of the daily lives of millions of people\"?",
+  "statementComplete": true
+ },
+ {
+  "number": 6,
+  "topicId": "por_norma_culta",
+  "subject": "Português",
+  "chapter": "Pontuação II: Vírgula entre Orações e Outros Sinais de Pontuação",
+  "title": "Oração adjetiva explicativa pede vírgula",
+  "concept": "Orações adjetivas restritivas (sem vírgula) delimitam o antecedente; explicativas (com vírgula) acrescentam informação sobre um antecedente já definido. Pré-requisito: identificar o antecedente do pronome relativo.",
+  "steps": [
+   "Localize a oração destacada do 2º período de [1]: que só se concretizou durante o regime militar; o antecedente é esse processo.",
+   "Pergunte se a oração escolhe um processo entre vários: não, esse processo já está definido (a separação de Mato Grosso do Sul). Ela apenas acrescenta um fato sobre ele.",
+   "Conclua que a oração tem valor explicativo e, pela norma, deveria vir isolada por vírgula: esse processo, que só se concretizou...",
+   "Teste os distratores: A erra porque Sérgio Cruz e Ernesto Geisel funcionam como apostos especificadores, que dispensam vírgula; C não há ambiguidade em 'de Cuiabá para Corumbá'; D a ausência de vírgula antes de 'liderado' não pressupõe movimento único; E retirar a vírgula colaria 'à frente de Mato Grosso' a 4,4%, mudando a leitura.",
+   "Marque B."
+  ],
+  "trap": "O texto, publicado em jornal, omite a vírgula, e o candidato tende a tomar o texto como modelo correto. A questão pede análise da norma, e a ausência de vírgula num texto real não prova que a oração seja restritiva.",
+  "retrieval": [
+   "Que teste distingue oração adjetiva restritiva de explicativa?",
+   "Por que 'o jornalista Sérgio Cruz' não exige vírgula?"
+  ],
+  "transfer": "Exercício autoral: pontue e explique a diferença entre 'Os alunos que estudaram passaram' e 'Os alunos, que estudaram, passaram'.",
+  "criteria": [
+   "Sem vírgula: só passaram os que estudaram (restritiva).",
+   "Com vírgula: todos estudaram e todos passaram (explicativa)."
+  ],
+  "difficulty": "hard",
+  "options": [
+   {
+    "id": "a",
+    "text": "Para garantir o paralelismo sintático, os nomes \"Sérgio Cruz\", em [1], e Ernesto Geisel, em [3], deveriam estar entre vírgulas, assim como ocorre com \"Luiz Fernando Cenora\", em [5], pois os apostos devem ser isolados por vírgulas."
+   },
+   {
+    "id": "b",
+    "text": "No conjunto das relações sintático-semânticas estabelecidas no primeiro parágrafo [1], a oração adjetiva destacada no 2º período assume sentido explicativo, o que demandaria ou justificaria uso de vírgula antes do pronome relativo \"que\"."
+   },
+   {
+    "id": "c",
+    "text": "No trecho \"transferir a capital de Cuiabá para Corumbá\" [1], é possível perceber certa ambiguidade ou incoerência; para solucionar o problema, basta pôr uma vírgula após \"Cuiabá\"."
+   },
+   {
+    "id": "d",
+    "text": "Na frase destacada no último período de [2], a ausência de vírgula antes de \"liderado\" deixa pressuposto que só houve um Movimento de Divisão."
+   },
+   {
+    "id": "e",
+    "text": "Em [4], se suprimirmos a vírgula entre \"4,4%\" e \"à frente\", o sentido do enunciado permanecerá o mesmo."
+   }
+  ],
+  "pages": [
+   5
+  ],
+  "statement": "As questões 06 a 09 tomam como referência o texto a seguir. Os parágrafos estão numerados e alguns termos ou enunciados estão sublinhados (inclusive no título) para facilitar sua localização.\n\nMato Grosso do Sul, 48 anos: das lutas pela Divisão até a consolidação da economia\n\n[1] Antes de se tornar oficialmente um estado em 1977, Mato Grosso do Sul viveu seis tentativas de separação. Revoltas, articulações políticas e divergências regionais marcaram esse processo que só se concretizou durante o regime militar. O jornalista e historiador Sérgio Cruz recorda que a primeira proposta para sua criação surgiu em 1870, quando um jornal do Rio de Janeiro sugeriu transferir a capital de Cuiabá para Corumbá. [...].\n\n[2] Outras iniciativas surgiram em 1907, 1932 e 1934 – esta liderada por Vespasiano Barbosa Martins, que reuniu dez mil assinaturas pedindo a criação do Estado de Maracaju –. [...] A ideia voltou em 1959, com o Movimento de Divisão liderado por Paulo Coelho Machado, símbolo de uma longa luta.\n\n[3] Durante o regime militar, a pauta só avançou quando o presidente Ernesto Geisel decidiu criar o novo Estado. [...]\n\n[4] Quase cinco décadas depois, o Estado que nasceu dividido se uniu em torno do desenvolvimento. Formado sobre a base da pecuária e da soja, Mato Grosso do Sul consolidou uma economia sustentável e diversificada, que hoje inclui agroindústria, bioenergia e setor florestal. Segundo a consultoria Tendências, o Estado deve liderar o PIB nacional em 2025, com crescimento de 4,4%, à frente de Mato Grosso (3,7%).\n\n[5] Com a economia fortalecida, Mato Grosso do Sul se transformou também em um estado de oportunidades. Segundo o professor de Geografia, Luiz Fernando Cenora, a expansão agrícola e industrial atraiu fluxos migratórios desde os anos 1970, transformando o Centro-Oeste \"em uma terra de oportunidades\" [...].\n\n[6] Atualmente, a nova onda migratória é marcada por atuação de profissionais qualificados atraídos pelos complexos de celulose e logística do Corredor Bioceânico.\n\n[7] Para o mecânico Sidmar Freitas, que veio de Mato Grosso em 2010, a mudança foi definitiva: \"Me apaixonei pela Cidade Morena e pretendo ficar até o fim da vida\".\n\n(SCHINDLER, Duda; CARVALHO, Fernando de; ANUNCIATO, Karina. Jornal do Povo, Três Lagoas, p. 8, 11 out. 2025. Com supressões, adaptações e grifos.)\n\nTrechos sublinhados na prova: no título, \"até a\"; em [1], \"estado\", \"seis tentativas\", \"marcaram\", \"esse processo\", \"que só se concretizou durante o regime militar\", \"Sérgio Cruz\", \"sua\", \"quando\", \"a capital de Cuiabá para Corumbá\"; em [2], \"Outras\", \"surgiram\", \"esta\", \"Estado\", \"com o Movimento de Divisão liderado por Paulo Coelho Machado\"; em [3], \"Ernesto Geisel\", \"Estado\"; em [4], \"Estado\" (duas vezes), \"Formado sobre a base da pecuária e da soja\", \"que\", \"com crescimento de 4,4%, à frente de Mato Grosso (3,7%)\"; em [5], \"Com a economia fortalecida\", \"também\", \"estado\", \"Luiz Fernando Cenora\", \"atraiu\", \"transformando o Centro-Oeste 'em uma terra de oportunidades'\".\n\n06. Esta questão avalia conhecimentos de prática de leitura e de análise linguística. Assinale a alternativa que analisa corretamente o uso de sinais de pontuação no texto.",
+  "statementComplete": true
+ },
+ {
+  "number": 7,
+  "topicId": "por_texto",
+  "subject": "Português",
+  "chapter": "Fatores de Textualidade",
+  "title": "Referência anafórica de 'sua'",
+  "concept": "Coesão referencial: pronomes e expressões retomam (anáfora) ou antecipam (catáfora) termos do texto. Pré-requisito: localizar o antecedente que dá sentido à expressão.",
+  "steps": [
+   "Teste A: 'a primeira proposta para sua criação' – criação de quê? De Mato Grosso do Sul, sujeito do período anterior. A retomada está correta.",
+   "Teste B: 'Outras iniciativas' não retoma 'seis tentativas'; contrapõe-se à primeira proposta, de 1870, citada no período anterior.",
+   "Teste C: 'também' é articulador de inclusão, mas acrescenta 'estado de oportunidades' a 'estado desenvolvido'; não retoma Mato Grosso.",
+   "Teste D: 'esse processo' retoma a separação (as tentativas de criação do estado); revoltas, articulações e divergências são o sujeito que marcou o processo, não o próprio processo.",
+   "Teste E: 'esta' é anafórico, retoma a iniciativa de 1934. Fica A."
+  ],
+  "trap": "Em D, o termo vizinho ('Revoltas, articulações...') parece o antecedente por proximidade. O antecedente se confirma pelo sentido: o que se concretizou no regime militar foi a separação, não as revoltas.",
+  "retrieval": [
+   "Qual é a diferença entre anáfora e catáfora?",
+   "Que termo 'esta' retoma em [2]?"
+  ],
+  "transfer": "Exercício autoral: em 'Ana e Luísa estudaram para a UFMS; esta foi aprovada em Direito', diga a quem 'esta' se refere e por quê.",
+  "criteria": [
+   "'Esta' retoma Luísa.",
+   "O demonstrativo 'esta' aponta para o termo mais próximo, o último mencionado."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "Em [1], \"sua\" retoma \"Mato Grosso do Sul\" [1]."
+   },
+   {
+    "id": "b",
+    "text": "Em [2], o pronome \"Outras\" retoma \"seis tentativas\" [1]."
+   },
+   {
+    "id": "c",
+    "text": "Em [5], o articulador de inclusão \"também\" retoma \"Mato Grosso\" [4]."
+   },
+   {
+    "id": "d",
+    "text": "Em [1], \"esse processo\" retoma \"Revoltas, articulações políticas e divergências regionais\" [1]."
+   },
+   {
+    "id": "e",
+    "text": "Em [2], o pronome \"esta\" não retoma nenhum termo anterior; seu referente é esclarecido adiante: \"Estado de Maracaju\" [2]."
+   }
+  ],
+  "pages": [
+   5
+  ],
+  "statement": "As questões 06 a 09 tomam como referência o texto a seguir. Os parágrafos estão numerados e alguns termos ou enunciados estão sublinhados (inclusive no título) para facilitar sua localização.\n\nMato Grosso do Sul, 48 anos: das lutas pela Divisão até a consolidação da economia\n\n[1] Antes de se tornar oficialmente um estado em 1977, Mato Grosso do Sul viveu seis tentativas de separação. Revoltas, articulações políticas e divergências regionais marcaram esse processo que só se concretizou durante o regime militar. O jornalista e historiador Sérgio Cruz recorda que a primeira proposta para sua criação surgiu em 1870, quando um jornal do Rio de Janeiro sugeriu transferir a capital de Cuiabá para Corumbá. [...].\n\n[2] Outras iniciativas surgiram em 1907, 1932 e 1934 – esta liderada por Vespasiano Barbosa Martins, que reuniu dez mil assinaturas pedindo a criação do Estado de Maracaju –. [...] A ideia voltou em 1959, com o Movimento de Divisão liderado por Paulo Coelho Machado, símbolo de uma longa luta.\n\n[3] Durante o regime militar, a pauta só avançou quando o presidente Ernesto Geisel decidiu criar o novo Estado. [...]\n\n[4] Quase cinco décadas depois, o Estado que nasceu dividido se uniu em torno do desenvolvimento. Formado sobre a base da pecuária e da soja, Mato Grosso do Sul consolidou uma economia sustentável e diversificada, que hoje inclui agroindústria, bioenergia e setor florestal. Segundo a consultoria Tendências, o Estado deve liderar o PIB nacional em 2025, com crescimento de 4,4%, à frente de Mato Grosso (3,7%).\n\n[5] Com a economia fortalecida, Mato Grosso do Sul se transformou também em um estado de oportunidades. Segundo o professor de Geografia, Luiz Fernando Cenora, a expansão agrícola e industrial atraiu fluxos migratórios desde os anos 1970, transformando o Centro-Oeste \"em uma terra de oportunidades\" [...].\n\n[6] Atualmente, a nova onda migratória é marcada por atuação de profissionais qualificados atraídos pelos complexos de celulose e logística do Corredor Bioceânico.\n\n[7] Para o mecânico Sidmar Freitas, que veio de Mato Grosso em 2010, a mudança foi definitiva: \"Me apaixonei pela Cidade Morena e pretendo ficar até o fim da vida\".\n\n(SCHINDLER, Duda; CARVALHO, Fernando de; ANUNCIATO, Karina. Jornal do Povo, Três Lagoas, p. 8, 11 out. 2025. Com supressões, adaptações e grifos.)\n\nTrechos sublinhados na prova: no título, \"até a\"; em [1], \"estado\", \"seis tentativas\", \"marcaram\", \"esse processo\", \"que só se concretizou durante o regime militar\", \"Sérgio Cruz\", \"sua\", \"quando\", \"a capital de Cuiabá para Corumbá\"; em [2], \"Outras\", \"surgiram\", \"esta\", \"Estado\", \"com o Movimento de Divisão liderado por Paulo Coelho Machado\"; em [3], \"Ernesto Geisel\", \"Estado\"; em [4], \"Estado\" (duas vezes), \"Formado sobre a base da pecuária e da soja\", \"que\", \"com crescimento de 4,4%, à frente de Mato Grosso (3,7%)\"; em [5], \"Com a economia fortalecida\", \"também\", \"estado\", \"Luiz Fernando Cenora\", \"atraiu\", \"transformando o Centro-Oeste 'em uma terra de oportunidades'\".\n\n07. Ainda no âmbito da prática de análise linguística, assinale a alternativa correta quanto ao uso de recursos linguísticos em processo de coesão textual.",
+  "statementComplete": true
+ },
+ {
+  "number": 8,
+  "topicId": "por_sintaxe",
+  "subject": "Português",
+  "chapter": "Orações Adverbiais",
+  "title": "Valor semântico de orações reduzidas",
+  "concept": "Orações reduzidas de particípio e de gerúndio e expressões adverbiais assumem valores circunstanciais (causa, tempo, consequência) que se revelam ao desenvolvê-las com um conectivo. Pré-requisito: reescrever o trecho com conjunção.",
+  "steps": [
+   "Desenvolva o primeiro: 'Como foi formado sobre a base da pecuária e da soja, MS consolidou...' – causa.",
+   "Desenvolva o segundo: 'Como a economia se fortaleceu' ou 'Quando a economia se fortaleceu, MS se transformou...' – causa ou tempo; as duas leituras cabem.",
+   "Desenvolva o terceiro: a expansão atraiu fluxos migratórios, 'de modo que transformou o Centro-Oeste' – consequência do que foi dito antes.",
+   "Junte: causa; causa ou tempo; consequência.",
+   "Somente a alternativa E traz essa combinação."
+  ],
+  "trap": "O gerúndio no fim do período ('transformando...') costuma ser lido como modo ou causa. Posposto à ação principal, ele expressa o resultado dela: consequência.",
+  "retrieval": [
+   "Que conectivo usar para testar valor de consequência?",
+   "Por que 'Com a economia fortalecida' admite leitura temporal?"
+  ],
+  "transfer": "Exercício autoral: dê o valor de 'Terminada a prova, os alunos saíram' e de 'Choveu muito, alagando as ruas'.",
+  "criteria": [
+   "Primeira: tempo (quando a prova terminou).",
+   "Segunda: consequência (de modo que alagou as ruas)."
+  ],
+  "difficulty": "hard",
+  "options": [
+   {
+    "id": "a",
+    "text": "Os três enunciados introduzem, nos respectivos períodos, sentido de causa."
+   },
+   {
+    "id": "b",
+    "text": "Os três enunciados introduzem, nos respectivos períodos, sentido de consequência."
+   },
+   {
+    "id": "c",
+    "text": "O primeiro e o segundo introduzem sentido de tempo; o terceiro, sentido de causa."
+   },
+   {
+    "id": "d",
+    "text": "O primeiro introduz sentido de condição; o segundo, sentido de consequência; o terceiro, de adição."
+   },
+   {
+    "id": "e",
+    "text": "O primeiro introduz sentido de causa; o segundo, sentido de causa ou tempo; o terceiro, de consequência."
+   }
+  ],
+  "pages": [
+   5
+  ],
+  "statement": "As questões 06 a 09 tomam como referência o texto a seguir. Os parágrafos estão numerados e alguns termos ou enunciados estão sublinhados (inclusive no título) para facilitar sua localização.\n\nMato Grosso do Sul, 48 anos: das lutas pela Divisão até a consolidação da economia\n\n[1] Antes de se tornar oficialmente um estado em 1977, Mato Grosso do Sul viveu seis tentativas de separação. Revoltas, articulações políticas e divergências regionais marcaram esse processo que só se concretizou durante o regime militar. O jornalista e historiador Sérgio Cruz recorda que a primeira proposta para sua criação surgiu em 1870, quando um jornal do Rio de Janeiro sugeriu transferir a capital de Cuiabá para Corumbá. [...].\n\n[2] Outras iniciativas surgiram em 1907, 1932 e 1934 – esta liderada por Vespasiano Barbosa Martins, que reuniu dez mil assinaturas pedindo a criação do Estado de Maracaju –. [...] A ideia voltou em 1959, com o Movimento de Divisão liderado por Paulo Coelho Machado, símbolo de uma longa luta.\n\n[3] Durante o regime militar, a pauta só avançou quando o presidente Ernesto Geisel decidiu criar o novo Estado. [...]\n\n[4] Quase cinco décadas depois, o Estado que nasceu dividido se uniu em torno do desenvolvimento. Formado sobre a base da pecuária e da soja, Mato Grosso do Sul consolidou uma economia sustentável e diversificada, que hoje inclui agroindústria, bioenergia e setor florestal. Segundo a consultoria Tendências, o Estado deve liderar o PIB nacional em 2025, com crescimento de 4,4%, à frente de Mato Grosso (3,7%).\n\n[5] Com a economia fortalecida, Mato Grosso do Sul se transformou também em um estado de oportunidades. Segundo o professor de Geografia, Luiz Fernando Cenora, a expansão agrícola e industrial atraiu fluxos migratórios desde os anos 1970, transformando o Centro-Oeste \"em uma terra de oportunidades\" [...].\n\n[6] Atualmente, a nova onda migratória é marcada por atuação de profissionais qualificados atraídos pelos complexos de celulose e logística do Corredor Bioceânico.\n\n[7] Para o mecânico Sidmar Freitas, que veio de Mato Grosso em 2010, a mudança foi definitiva: \"Me apaixonei pela Cidade Morena e pretendo ficar até o fim da vida\".\n\n(SCHINDLER, Duda; CARVALHO, Fernando de; ANUNCIATO, Karina. Jornal do Povo, Três Lagoas, p. 8, 11 out. 2025. Com supressões, adaptações e grifos.)\n\nTrechos sublinhados na prova: no título, \"até a\"; em [1], \"estado\", \"seis tentativas\", \"marcaram\", \"esse processo\", \"que só se concretizou durante o regime militar\", \"Sérgio Cruz\", \"sua\", \"quando\", \"a capital de Cuiabá para Corumbá\"; em [2], \"Outras\", \"surgiram\", \"esta\", \"Estado\", \"com o Movimento de Divisão liderado por Paulo Coelho Machado\"; em [3], \"Ernesto Geisel\", \"Estado\"; em [4], \"Estado\" (duas vezes), \"Formado sobre a base da pecuária e da soja\", \"que\", \"com crescimento de 4,4%, à frente de Mato Grosso (3,7%)\"; em [5], \"Com a economia fortalecida\", \"também\", \"estado\", \"Luiz Fernando Cenora\", \"atraiu\", \"transformando o Centro-Oeste 'em uma terra de oportunidades'\".\n\n08. Para responder à questão, analise os seguintes enunciados textuais: \"Formado sobre a base da pecuária e da soja\" (em [4]); \"Com a economia fortalecida\" (em [5]); \"transformando o Centro-Oeste 'em uma terra de oportunidades'\" (em [5]). Assinale a alternativa com o comentário correto sobre o(s) sentido(s) que o(s) enunciado(s) assume(m) no(s) respectivo(s) período(s) de que faz(em) parte.",
+  "statementComplete": true
+ },
+ {
+  "number": 9,
+  "topicId": "por_sintaxe",
+  "subject": "Português",
+  "chapter": "Orações Adjetivas",
+  "title": "Função sintática do pronome relativo",
+  "concept": "O pronome relativo retoma o antecedente e exerce uma função dentro da oração adjetiva. Pré-requisito: substituir o relativo pelo antecedente e analisar a oração resultante.",
+  "steps": [
+   "Isole a oração adjetiva de [4]: que hoje inclui agroindústria, bioenergia e setor florestal.",
+   "Troque 'que' pelo antecedente: 'uma economia sustentável e diversificada hoje inclui agroindústria...'. O termo é quem inclui: sujeito. A alternativa D está correta.",
+   "Teste A: 'um estado' em [1] e [5] é substantivo comum (unidade da federação em geral); a maiúscula fica para o Estado como ente específico.",
+   "Teste B e C: 'onde' indica lugar e 1870 é tempo; o sujeito de 'atraiu' é 'a expansão agrícola e industrial', com um só núcleo, então o singular está certo.",
+   "Teste E: diante de substantivo feminino após 'até', a crase é facultativa; 'deveria' torna a afirmação falsa. Marque D."
+  ],
+  "trap": "Em C, 'agrícola e industrial' parece sujeito composto. São dois adjetivos para um núcleo só, 'expansão'; o sujeito é simples.",
+  "retrieval": [
+   "Como descobrir a função do pronome relativo?",
+   "Quando a crase depois de 'até' é facultativa?"
+  ],
+  "transfer": "Exercício autoral: diga a função do relativo em 'O livro que li ontem é de Ruth Guimarães'.",
+  "criteria": [
+   "Substituindo: 'li o livro ontem'.",
+   "O relativo é objeto direto de 'li'."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "Em [1] e [5], a palavra \"estado\" deveria ter sido grafada com inicial maiúscula, assim como está nas demais ocorrências (em [2], [3] e [4])."
+   },
+   {
+    "id": "b",
+    "text": "Em [1], a palavra \"quando\" poderia ser substituída por \"onde\", sem qualquer prejuízo ao sentido nem à norma culta."
+   },
+   {
+    "id": "c",
+    "text": "Em [5], a forma verbal \"atraiu\" deveria estar no plural, para concordar com o sujeito, que é composto."
+   },
+   {
+    "id": "d",
+    "text": "Em [4], o pronome relativo \"que\", que retoma \"uma economia [sustentável e diversificada]\", desempenha função de sujeito."
+   },
+   {
+    "id": "e",
+    "text": "Em \"até a\" [no título], o \"a\" deveria receber o sinal indicativo de crase."
+   }
+  ],
+  "pages": [
+   5,
+   6
+  ],
+  "statement": "As questões 06 a 09 tomam como referência o texto a seguir. Os parágrafos estão numerados e alguns termos ou enunciados estão sublinhados (inclusive no título) para facilitar sua localização.\n\nMato Grosso do Sul, 48 anos: das lutas pela Divisão até a consolidação da economia\n\n[1] Antes de se tornar oficialmente um estado em 1977, Mato Grosso do Sul viveu seis tentativas de separação. Revoltas, articulações políticas e divergências regionais marcaram esse processo que só se concretizou durante o regime militar. O jornalista e historiador Sérgio Cruz recorda que a primeira proposta para sua criação surgiu em 1870, quando um jornal do Rio de Janeiro sugeriu transferir a capital de Cuiabá para Corumbá. [...].\n\n[2] Outras iniciativas surgiram em 1907, 1932 e 1934 – esta liderada por Vespasiano Barbosa Martins, que reuniu dez mil assinaturas pedindo a criação do Estado de Maracaju –. [...] A ideia voltou em 1959, com o Movimento de Divisão liderado por Paulo Coelho Machado, símbolo de uma longa luta.\n\n[3] Durante o regime militar, a pauta só avançou quando o presidente Ernesto Geisel decidiu criar o novo Estado. [...]\n\n[4] Quase cinco décadas depois, o Estado que nasceu dividido se uniu em torno do desenvolvimento. Formado sobre a base da pecuária e da soja, Mato Grosso do Sul consolidou uma economia sustentável e diversificada, que hoje inclui agroindústria, bioenergia e setor florestal. Segundo a consultoria Tendências, o Estado deve liderar o PIB nacional em 2025, com crescimento de 4,4%, à frente de Mato Grosso (3,7%).\n\n[5] Com a economia fortalecida, Mato Grosso do Sul se transformou também em um estado de oportunidades. Segundo o professor de Geografia, Luiz Fernando Cenora, a expansão agrícola e industrial atraiu fluxos migratórios desde os anos 1970, transformando o Centro-Oeste \"em uma terra de oportunidades\" [...].\n\n[6] Atualmente, a nova onda migratória é marcada por atuação de profissionais qualificados atraídos pelos complexos de celulose e logística do Corredor Bioceânico.\n\n[7] Para o mecânico Sidmar Freitas, que veio de Mato Grosso em 2010, a mudança foi definitiva: \"Me apaixonei pela Cidade Morena e pretendo ficar até o fim da vida\".\n\n(SCHINDLER, Duda; CARVALHO, Fernando de; ANUNCIATO, Karina. Jornal do Povo, Três Lagoas, p. 8, 11 out. 2025. Com supressões, adaptações e grifos.)\n\nTrechos sublinhados na prova: no título, \"até a\"; em [1], \"estado\", \"seis tentativas\", \"marcaram\", \"esse processo\", \"que só se concretizou durante o regime militar\", \"Sérgio Cruz\", \"sua\", \"quando\", \"a capital de Cuiabá para Corumbá\"; em [2], \"Outras\", \"surgiram\", \"esta\", \"Estado\", \"com o Movimento de Divisão liderado por Paulo Coelho Machado\"; em [3], \"Ernesto Geisel\", \"Estado\"; em [4], \"Estado\" (duas vezes), \"Formado sobre a base da pecuária e da soja\", \"que\", \"com crescimento de 4,4%, à frente de Mato Grosso (3,7%)\"; em [5], \"Com a economia fortalecida\", \"também\", \"estado\", \"Luiz Fernando Cenora\", \"atraiu\", \"transformando o Centro-Oeste 'em uma terra de oportunidades'\".\n\n09. Esta questão avalia conhecimentos sobre itens diversos do conteúdo previsto no Edital. Assinale a alternativa que apresenta a análise correta do respectivo item sob avaliação.",
+  "statementComplete": true
+ },
+ {
+  "number": 10,
+  "topicId": "por_texto",
+  "subject": "Português",
+  "chapter": "Leitura de Textos Cômicos",
+  "title": "Pertencimento à terra na tirinha do Armandinho",
+  "concept": "Leitura de tira: o efeito de sentido nasce da inversão da última fala. Pré-requisito: comparar a pergunta inicial com a resposta final.",
+  "steps": [
+   "Leia o primeiro quadro: perguntaram se a terra era 'nossa'; a avó disse que não; por isso expulsaram a família.",
+   "Leia o segundo: 'Aquela terra nunca foi nossa... nós que somos daquela terra!'.",
+   "Perceba a inversão: quem perguntou pensava em posse (a terra pertence a alguém); a avó pensa em pertencimento (o povo pertence à terra).",
+   "Conclua que o vínculo é afetivo e de identidade, não de propriedade ou produção. A tira critica a expulsão de povos indígenas por uma lógica de posse.",
+   "Descarte exploração produtiva, dependência financeira, obrigação religiosa e alienação política, que a tira não sugere. Fica A."
+  ],
+  "trap": "Ler 'nunca foi nossa' como confissão de que o povo não tinha direito à terra. A tira usa a frase justamente para recusar a ideia de terra como mercadoria.",
+  "retrieval": [
+   "Qual inversão sintática produz o sentido da tira?",
+   "Por que a resposta da avó foi usada para justificar a expulsão?"
+  ],
+  "transfer": "Exercício autoral: explique em duas linhas a diferença entre 'a terra é nossa' e 'nós somos da terra'.",
+  "criteria": [
+   "A primeira expressa posse ou propriedade.",
+   "A segunda expressa pertencimento e identidade."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "Um vínculo sentimental e identitário."
+   },
+   {
+    "id": "b",
+    "text": "Uma relação de exploração produtiva."
+   },
+   {
+    "id": "c",
+    "text": "Uma dependência financeira."
+   },
+   {
+    "id": "d",
+    "text": "Uma obrigação religiosa."
+   },
+   {
+    "id": "e",
+    "text": "Uma alienação política."
+   }
+  ],
+  "pages": [
+   6
+  ],
+  "statement": "10. Leia a tirinha e responda à questão.\n[Tirinha do Armandinho em dois quadros. Personagens: um menino indígena com cocar, Armandinho, um cachorro e um sapo. Quadro 1 – Menino indígena: \"Perguntaram se a terra era nossa... e minha avó disse que não! Por isso expulsaram a gente!\". Quadro 2 – Menino indígena: \"Aquela terra nunca foi 'nossa'... nós que somos daquela terra!\"]\n(Tirinhas do Armandinho. Acesso em: 13 out. 2025)\n\nCom base na tirinha apresentada, assinale a alternativa correta quanto à relação estabelecida entre o povo e a terra, considerando o sentido global do texto.",
+  "statementComplete": true
+ },
+ {
+  "number": 11,
+  "topicId": "por_norma_culta",
+  "subject": "Português",
+  "chapter": "Processos de Formação de Palavras",
+  "title": "Formação de 'invencionática'",
+  "concept": "Derivação sufixal acrescenta sufixo a um radical; aglutinação funde dois radicais com perda de fonemas. Pré-requisito: segmentar a palavra em radical e afixos.",
+  "steps": [
+   "Segmente: invencion- (radical de invenção, como em invencionice) + -ática.",
+   "Note que de 'informática' sobra apenas -ática, terminação que funciona como sufixo também em matemática e gramática; nenhum radical de informação aparece.",
+   "Logo a palavra nasce de um radical mais sufixo: derivação sufixal, alternativa C, que é o gabarito oficial.",
+   "Descarte A (não há palavra 'vencionática' nem sentido de negação), B (justaposição manteria os dois radicais inteiros) e E (há sentido próprio: oposição ao mundo da informação).",
+   "D é o distrator mais forte: lê a palavra como mistura de invenção e informática. A banca considera que o elemento tomado de informática é só o sufixo, e por isso não há fusão de dois radicais."
+  ],
+  "trap": "O poema contrapõe 'informática' e 'invencionática', o que sugere aglutinação. O critério morfológico é o que se conserva: radical inteiro de invenção mais um sufixo.",
+  "retrieval": [
+   "O que diferencia derivação sufixal de aglutinação?",
+   "Que parte de 'informática' aparece em 'invencionática'?"
+  ],
+  "transfer": "Exercício autoral: classifique o processo de formação de 'planalto' e de 'felizmente'.",
+  "criteria": [
+   "Planalto: composição por aglutinação (plano + alto, com perda de fonema).",
+   "Felizmente: derivação sufixal (feliz + -mente)."
+  ],
+  "difficulty": "hard",
+  "options": [
+   {
+    "id": "a",
+    "text": "É formada por derivação prefixal, pois o autor acrescenta o prefixo in- à palavra vencionática, sugerindo negação."
+   },
+   {
+    "id": "b",
+    "text": "Trata-se de composição por justaposição entre as palavras invenção e informática, unidas sem alteração de radicais."
+   },
+   {
+    "id": "c",
+    "text": "É formada por derivação sufixal, a partir da palavra \"invenção\" acrescida do sufixo –ática."
+   },
+   {
+    "id": "d",
+    "text": "É uma palavra composta por aglutinação, fundindo-se invenção + informática, com perda de fonemas."
+   },
+   {
+    "id": "e",
+    "text": "É apenas uma variação ortográfica de informática, criada para rimar com poética, sem valor semântico próprio."
+   }
+  ],
+  "pages": [
+   6
+  ],
+  "statement": "Leia o poema e responda às questões 11 e 12:\n\nO apanhador de desperdícios\n\nUso a palavra para compor meus silêncios.\nNão gosto das palavras\nfatigadas de informar.\nDou mais respeito\nàs que vivem de barriga no chão\ntipo água pedra sapo.\nEntendo bem o sotaque das águas\nDou respeito às coisas desimportantes\ne aos seres desimportantes.\nPrezo insetos mais que aviões.\nPrezo a velocidade\ndas tartarugas mais que a dos mísseis.\nTenho em mim um atraso de nascença.\nEu fui aparelhado\npara gostar de passarinhos.\nTenho abundância de ser feliz por isso.\nMeu quintal é maior do que o mundo.\nSou um apanhador de desperdícios:\nAmo os restos\ncomo as boas moscas.\nQueria que a minha voz tivesse um formato de\ncanto.\nPorque eu não sou da informática:\neu sou da invencionática.\nSó uso a palavra para compor meus silêncios.\n\n(Manoel de Barros, 2008)\n\n11. No poema \"O apanhador de desperdícios\", de Manoel de Barros, o autor emprega o neologismo \"invencionática\". Assinale a alternativa correta quanto ao processo de formação da palavra.",
+  "statementComplete": true
+ },
+ {
+  "number": 12,
+  "topicId": "por_lit_contemporanea",
+  "subject": "Português",
+  "chapter": "Poesia Brasileira Contemporânea",
+  "title": "O poeta como apanhador de desperdícios",
+  "concept": "Na poesia de Manoel de Barros, o que é pequeno, inútil ou descartado vira matéria poética. Pré-requisito: ler a metáfora do título à luz dos versos.",
+  "steps": [
+   "Reúna o que o eu lírico valoriza: água, pedra, sapo, insetos, tartarugas, passarinhos, 'coisas desimportantes'.",
+   "Leia o verso central: 'Sou um apanhador de desperdícios: / Amo os restos'.",
+   "Relacione com o primeiro e o último verso: ele usa a palavra para compor silêncios, ou seja, faz poesia com o que a linguagem utilitária descarta.",
+   "Conclua que o apanhador é o poeta que transforma sobras em poesia: alternativa B.",
+   "Descarte A e C (o poema recusa a informática), D (não há crítica à ciência como incapaz de conhecimento) e E (os restos não são riqueza material)."
+  ],
+  "trap": "Tomar 'eu não sou da informática' como rejeição total da tecnologia e marcar D. O verso contrapõe a palavra que informa à palavra que inventa; é uma poética, não um ataque à ciência.",
+  "retrieval": [
+   "Que seres o eu lírico prefere aos aviões e mísseis?",
+   "Por que o poeta diz usar a palavra 'para compor silêncios'?"
+  ],
+  "transfer": "Exercício autoral: escreva dois versos em que um objeto descartado ganhe valor poético e explique o recurso.",
+  "criteria": [
+   "Os versos atribuem sentido novo a algo sem utilidade prática.",
+   "A explicação nomeia o recurso (metáfora, personificação ou outro)."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "O sujeito que rejeita a poesia tradicional e assume a tecnologia como fonte de criação literária."
+   },
+   {
+    "id": "b",
+    "text": "O poeta que transforma restos, sobras e insignificâncias em matéria de poesia, revelando a beleza no que é desprezado."
+   },
+   {
+    "id": "c",
+    "text": "Um personagem que vive afastado da natureza, privilegiando apenas a linguagem técnica da informática."
+   },
+   {
+    "id": "d",
+    "text": "A crítica direta à ciência e ao progresso, considerados incapazes de gerar qualquer conhecimento válido."
+   },
+   {
+    "id": "e",
+    "text": "O indivíduo que busca acumular desperdícios como a riqueza material e de consumo."
+   }
+  ],
+  "pages": [
+   6,
+   7
+  ],
+  "statement": "Leia o poema e responda às questões 11 e 12:\n\nO apanhador de desperdícios\n\nUso a palavra para compor meus silêncios.\nNão gosto das palavras\nfatigadas de informar.\nDou mais respeito\nàs que vivem de barriga no chão\ntipo água pedra sapo.\nEntendo bem o sotaque das águas\nDou respeito às coisas desimportantes\ne aos seres desimportantes.\nPrezo insetos mais que aviões.\nPrezo a velocidade\ndas tartarugas mais que a dos mísseis.\nTenho em mim um atraso de nascença.\nEu fui aparelhado\npara gostar de passarinhos.\nTenho abundância de ser feliz por isso.\nMeu quintal é maior do que o mundo.\nSou um apanhador de desperdícios:\nAmo os restos\ncomo as boas moscas.\nQueria que a minha voz tivesse um formato de\ncanto.\nPorque eu não sou da informática:\neu sou da invencionática.\nSó uso a palavra para compor meus silêncios.\n\n(Manoel de Barros, 2008)\n\n12. No poema \"O apanhador de desperdícios\", de Manoel de Barros, observa-se a valorização do que é considerado pequeno ou sem importância. Nesse contexto, assinale a alternativa que apresenta, corretamente, o simbolismo da figura do \"apanhador de desperdícios\".",
+  "statementComplete": true
+ },
+ {
+  "number": 13,
+  "topicId": "por_lit_modernismo",
+  "subject": "Português",
+  "chapter": "Segunda Geração Modernista: Prosa",
+  "title": "Água funda: permanência de estruturas sociais",
+  "concept": "Água funda, de Ruth Guimarães (1946), acompanha a vida de uma fazenda e de seus moradores e mostra a continuidade de relações de exploração e de preconceitos. Pré-requisito: leitura da obra indicada pela UFMS.",
+  "steps": [
+   "Identifique o tema pedido: permanência de estruturas sociais e de preconceitos, desdobrada em subtemas.",
+   "Procure a alternativa que liga um episódio da obra a esse tema: a história de Mané Pão Doce representa o desrespeito a direitos trabalhistas e humanos, alternativa E, confirmada pelo gabarito oficial.",
+   "Desconfie das alternativas que atribuem à obra pautas que ela não desenvolve como tese: reforma agrária (D) e empoderamento feminino progressivo (C).",
+   "Desconfie também de B, que transforma personagens em debatedores de visões conflitantes sobre escravidão, e de A, que fala em proteção de jazidas contra garimpeiros.",
+   "Fique com E: exploração do trabalho é a forma concreta da permanência das estruturas sociais."
+  ],
+  "trap": "Alternativas que soam progressistas (empoderamento, reforma agrária) parecem combinar com uma autora negra e com um romance social. A questão pede o que a narrativa efetivamente desenvolve, não o que seria desejável que desenvolvesse.",
+  "retrieval": [
+   "Qual é o tema geral que a questão atribui a Água funda?",
+   "Que personagem representa o desrespeito a direitos trabalhistas?"
+  ],
+  "transfer": "Exercício autoral: explique em três linhas como um romance pode mostrar 'permanência de estruturas sociais' depois da abolição.",
+  "criteria": [
+   "Cita relações de trabalho ou de poder que continuam iguais apesar da mudança legal.",
+   "Liga a permanência a um personagem ou situação concreta."
+  ],
+  "difficulty": "hard",
+  "options": [
+   {
+    "id": "a",
+    "text": "a proteção de jazidas de ouro do domínio de exploradores gananciosos ou garimpeiros ilegais."
+   },
+   {
+    "id": "b",
+    "text": "a escravidão e as mazelas sociais, discutidas por Joca e Curiango, cujas visões são conflitantes."
+   },
+   {
+    "id": "c",
+    "text": "o progressivo empoderamento feminino, representado por Sinhá Carolina nas duas fases de sua vida."
+   },
+   {
+    "id": "d",
+    "text": "a questão da reforma agrária, representada pela escolha da extensa fazenda Olhos D´Água como cenário."
+   },
+   {
+    "id": "e",
+    "text": "a questão do desrespeito a direitos trabalhistas e humanos, representada na história de Mané Pão Doce."
+   }
+  ],
+  "pages": [
+   7
+  ],
+  "statement": "13. Na obra Água funda, a discussão da permanência de certas estruturas sociais e de preconceitos percorre toda a narrativa, desdobrando-se em subtemas, dentre os quais podemos incluir:",
+  "statementComplete": true
+ },
+ {
+  "number": 14,
+  "topicId": "por_lit_modernismo",
+  "subject": "Português",
+  "chapter": "Segunda Geração Modernista: Prosa",
+  "title": "Discurso de gênero em Água funda e outras obras",
+  "concept": "Comparação de obras: foco narrativo, desfecho e discurso das personagens. Pré-requisito: leitura de Contos fluminenses, Primeiras estórias, Úrsula, Água funda e I-Juca Pirama.",
+  "steps": [
+   "Teste D: a fala 'Mulher, pelo coração, a gente leva para onde quer' atribui à mulher o sentimento e ao homem o controle racional; a obra dá voz a esse discurso masculino do início do século XX. Correto.",
+   "Teste A: em 'Luís Soares', o protagonista não se regenera; o conto termina com o suicídio dele.",
+   "Teste B: 'O espelho', de Guimarães Rosa, é narrado em primeira pessoa e se dirige a um interlocutor, o leitor, que não é personagem da história contada.",
+   "Teste C: em Úrsula, de Maria Firmina dos Reis, as personagens negras não têm final feliz; Túlio e Mãe Susana morrem, e o romance denuncia a escravidão em vez de resolvê-la.",
+   "Teste E: I-Juca Pirama é polimétrico (varia a medida dos versos de canto para canto) e não tem narrador-protagonista. Fica D."
+  ],
+  "trap": "Cada alternativa errada mistura um dado verdadeiro (o tema da obra) com um detalhe falso (desfecho, foco narrativo, métrica). É preciso conferir o detalhe, não só o tema.",
+  "retrieval": [
+   "Qual é o foco narrativo de 'O espelho'?",
+   "O que caracteriza a métrica de I-Juca Pirama?"
+  ],
+  "transfer": "Exercício autoral: aponte, em uma frase, um traço romântico de I-Juca Pirama e um traço que o afasta da epopeia clássica.",
+  "criteria": [
+   "Traço romântico: indianismo e idealização do herói indígena.",
+   "Afastamento: variação métrica e estrutura em cantos breves, não decassílabos contínuos."
+  ],
+  "difficulty": "hard",
+  "options": [
+   {
+    "id": "a",
+    "text": "Num momento raro de continuidade entre Romantismo e Realismo, o clímax do conto machadiano \"Luís Soares\", em Contos fluminenses, é a regeneração do protagonista, articulada como recompensa por sua transformação: de preconceituoso, avesso ao trabalho e ao casamento, Luís Soares passa a ser um sujeito trabalhador, marido fiel e respeitoso para com os escravos."
+   },
+   {
+    "id": "b",
+    "text": "O conto \"O espelho\", de Primeiras estórias, é narrado em terceira pessoa, representando o pensamento confuso daquele que vê um outro, e não um eu, na imagem refletida. Tal estratégia relaciona-se ao fato de todos os seus \"interlocutores\" fazerem parte, como personagens, da história que ele conta."
+   },
+   {
+    "id": "c",
+    "text": "Em Úrsula, a morte da protagonista é diretamente decorrente de abusos machistas e patriarcais praticados contra ela; quanto aos negros, que ela sempre defendeu, conhecem um final feliz: recebem a alforria e libertam-se definitivamente das marcas físicas e psicológicas da escravidão."
+   },
+   {
+    "id": "d",
+    "text": "Em Água funda, é concedida voz a um sujeito masculino do início do século XX, que, ao afirmar \"Mulher, pelo coração, a gente leva para onde quer\" (p. 21), assume e propaga o discurso da racionalidade do homem e do sentimentalismo da mulher."
+   },
+   {
+    "id": "e",
+    "text": "Na obra I-Juca Pirama, predominam estruturas e temas do gênero épico, mobilizados por um narrador-protagonista. Os versos são todos decassílabos, imitando a trajetória heroica do indígena da etnia Timbira."
+   }
+  ],
+  "pages": [
+   7
+  ],
+  "statement": "14. Assinale a alternativa que contém o comentário correto sobre a obra ou o texto que menciona.",
+  "statementComplete": true
+ },
+ {
+  "number": 15,
+  "topicId": "por_lit_contemporanea",
+  "subject": "Português",
+  "chapter": "Poesia Brasileira Contemporânea",
+  "title": "A regularidade das seções de Fiandeira",
+  "concept": "Fiandeira, de Raquel Naveira, poeta sul-mato-grossense, organiza os poemas em seções temáticas. Pré-requisito: leitura da obra indicada pela UFMS.",
+  "steps": [
+   "Note o que a questão pede: um traço que se repete em todas as seções, segundo a própria autora, e não um tema frequente.",
+   "Separe traço de organização (estrutura do livro) de traço de conteúdo (temas e tom).",
+   "O gabarito oficial aponta a alternativa A: a presença, nas seções, de textos em prosa da autora que comentam a origem dos poemas (metatextos).",
+   "As demais alternativas descrevem traços de conteúdo que podem aparecer em poemas isolados, mas não são a regularidade estrutural declarada pela autora.",
+   "Marque A e registre a lição: 'regularidade em todas as seções' aponta para a arquitetura do livro."
+  ],
+  "trap": "Lirismo, religiosidade e tom confessional são traços plausíveis numa poeta lírica, e por isso atraem. A pergunta, porém, é sobre o que se repete em todas as seções conforme a autora, o que é um dado de organização da obra.",
+  "retrieval": [
+   "O que é um metatexto?",
+   "Por que 'em todas as seções' afasta as alternativas de tema?"
+  ],
+  "transfer": "Exercício autoral: escreva duas linhas de prosa apresentando a origem de um poema seu, como faria um metatexto.",
+  "criteria": [
+   "O texto fala sobre o poema, não é o poema.",
+   "Indica a circunstância ou a motivação de criação."
+  ],
+  "difficulty": "hard",
+  "options": [
+   {
+    "id": "a",
+    "text": "Presença de metatextos em prosa esclarecendo a gênese dos poemas."
+   },
+   {
+    "id": "b",
+    "text": "Exploração do lirismo e da primeira pessoa em todos os poemas."
+   },
+   {
+    "id": "c",
+    "text": "Defesa de posicionamentos feministas."
+   },
+   {
+    "id": "d",
+    "text": "Presença de simbologia religiosa."
+   },
+   {
+    "id": "e",
+    "text": "Tom confessional dos poemas."
+   }
+  ],
+  "pages": [
+   7
+  ],
+  "statement": "15. Os poemas que compõem Fiandeira são organizados pela autora sul-mato-grossense Raquel Naveira de acordo com o critério temático das composições. Pela leitura e análise do livro e conforme palavras da própria autora, há uma regularidade, que se mantém em todas as seções. Em qual das alternativas se identifica essa regularidade?",
+  "statementComplete": true
+ },
+ {
+  "number": 17,
+  "topicId": "mat_sequencias_matrizes",
+  "subject": "Matemática",
+  "chapter": "Multiplicação de Matrizes",
+  "title": "Potência de matriz com ciclo de período 3",
+  "concept": "Potências de matriz quadrada podem se repetir em ciclo; achar o período reduz A^n a A^(n mod período). Pré-requisito: multiplicar matrizes 2×2 linha por coluna.",
+  "steps": [
+   "Calcule A² = A·A com A = [[0, −1], [1, −1]]: A² = [[−1, 1], [−1, 0]].",
+   "Calcule A³ = A²·A: [[(−1)·0 + 1·1, (−1)(−1) + 1·(−1)], [(−1)·0 + 0·1, (−1)(−1) + 0·(−1)]] = [[1, 0], [0, 1]] = I.",
+   "Com A³ = I, as potências se repetem de 3 em 3: A⁴ = A, A⁵ = A², A⁶ = I.",
+   "Divida o expoente: 2026 = 3·675 + 1, então A²⁰²⁶ = (A³)⁶⁷⁵·A = I·A = A.",
+   "A matriz pedida é a própria A, alternativa A. A alternativa D é A², resultado de quem erra o resto da divisão."
+  ],
+  "trap": "Calcular só A² e tentar adivinhar o padrão, ou errar o resto de 2026 por 3 (que é 1, não 2). As alternativas trazem A, A², I e −I justamente para punir esse erro.",
+  "retrieval": [
+   "Por que A³ = I simplifica qualquer potência de A?",
+   "Qual é o resto de 2026 na divisão por 3?"
+  ],
+  "transfer": "Exercício autoral: com a mesma matriz A, calcule A²⁰²⁷ e A²⁰²⁸ sem multiplicar novamente.",
+  "criteria": [
+   "2027 = 3·675 + 2, então A²⁰²⁷ = A² = [[−1, 1], [−1, 0]].",
+   "2028 é múltiplo de 3, então A²⁰²⁸ = I."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "[[0, −1], [1, −1]]"
+   },
+   {
+    "id": "b",
+    "text": "[[0, 1], [−1, 1]]"
+   },
+   {
+    "id": "c",
+    "text": "[[1, 0], [0, 1]]"
+   },
+   {
+    "id": "d",
+    "text": "[[−1, 1], [−1, 0]]"
+   },
+   {
+    "id": "e",
+    "text": "[[−1, 0], [0, −1]]"
+   }
+  ],
+  "pages": [
+   8
+  ],
+  "statement": "17. Dada a matriz\nA = [[0, −1], [1, −1]]\na matriz A²⁰²⁶ é igual a:\n[Matrizes escritas por linhas: [[a, b], [c, d]] tem primeira linha a, b e segunda linha c, d.]",
+  "statementComplete": true
+ },
+ {
+  "number": 18,
+  "topicId": "mat_combinatoria",
+  "subject": "Matemática",
+  "chapter": "Técnicas de Contagem",
+  "title": "Senhas com símbolos obrigatórios",
+  "concept": "Contagem com restrição 'pelo menos um': escolher primeiro os símbolos (combinação) descontando os grupos proibidos, e depois ordenar (permutação). Pré-requisito: diferenciar escolha de arranjo.",
+  "steps": [
+   "Separe os 8 símbolos: 4 letras (U, F, M, S), 3 números (2, 0, 6) e o caractere _.",
+   "O _ é obrigatório; falta escolher 4 símbolos entre os outros 7, com pelo menos uma letra e pelo menos um número.",
+   "Total de escolhas sem restrição: C(7,4) = 35. Proibidas: só letras, C(4,4) = 1; só números é impossível (há só 3). Válidas: 35 − 1 = 34.",
+   "Cada escolha de 5 símbolos distintos pode ser ordenada de 5! = 120 maneiras.",
+   "Total: 34 · 120 = 4.080 senhas, alternativa C."
+  ],
+  "trap": "Fixar uma letra, um número e o _ e depois escolher os outros dois livremente conta a mesma senha várias vezes. Subtrair os casos proibidos do total evita a contagem dupla.",
+  "retrieval": [
+   "Por que o grupo 'só números' não precisa ser descontado?",
+   "Em que etapa a ordem dos símbolos entra na conta?"
+  ],
+  "transfer": "Exercício autoral: com os mesmos 8 símbolos, quantas senhas de 4 símbolos distintos contêm o _ e pelo menos um número?",
+  "criteria": [
+   "Escolha dos outros 3 entre 7 sem nenhum número: C(4,3) = 4; total C(7,3) = 35; válidas 31.",
+   "Ordenação 4! = 24; total 31 · 24 = 744."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "1.920."
+   },
+   {
+    "id": "b",
+    "text": "2.880."
+   },
+   {
+    "id": "c",
+    "text": "4.080."
+   },
+   {
+    "id": "d",
+    "text": "5.280."
+   },
+   {
+    "id": "e",
+    "text": "6.720."
+   }
+  ],
+  "pages": [
+   8
+  ],
+  "statement": "18. Da expressão \"UFMS_2026\", composta pelos símbolos\n{ U, F, M, S, _, 2, 0, 6 }\n(considerando apenas um \"2\" para evitar repetição), deseja-se formar senhas de 5 símbolos distintos, que contenham obrigatoriamente pelo menos uma letra, um número e o caractere especial \"_\".\nO número total de senhas diferentes que podem ser formadas será:",
+  "statementComplete": true
+ },
+ {
+  "number": 19,
+  "topicId": "mat_geometria_analitica",
+  "subject": "Matemática",
+  "chapter": "Estudo Analítico da Reta",
+  "title": "Triângulo formado por três retas",
+  "concept": "Área de triângulo a partir das interseções de retas; coeficiente angular de ax + y + c = 0 é −a. Pré-requisito: resolver sistemas lineares 2×2 e reconhecer retas verticais e horizontais.",
+  "steps": [
+   "Reescreva as retas: r é x = 4 (vertical), s é y = 2 (horizontal), t é y = −ax + 2.",
+   "O coeficiente angular de t é −a; como ele é positivo, a < 0.",
+   "Ache os vértices: s ∩ t = (0, 2); r ∩ s = (4, 2); r ∩ t = (4, 2 − 4a).",
+   "O triângulo é retângulo em (4, 2): catetos de medida 4 (sobre s) e |−4a| = 4|a| (sobre r). Área = ½ · 4 · 4|a| = 8|a|.",
+   "8|a| = 32 dá |a| = 4; com a < 0, a = −4, alternativa D."
+  ],
+  "trap": "Esquecer a condição do coeficiente angular e marcar a = 4 por pressa, que nem está entre as alternativas, ou confundir o coeficiente angular de ax + y − 2 = 0 com a em vez de −a.",
+  "retrieval": [
+   "Qual é o coeficiente angular da reta ax + by + c = 0?",
+   "Por que o triângulo é retângulo?"
+  ],
+  "transfer": "Exercício autoral: as retas x = 0, y = 0 e y = −2x + k (k > 0) formam um triângulo de área 9. Ache k.",
+  "criteria": [
+   "Vértices (0,0), (0,k) e (k/2, 0).",
+   "Área k²/4 = 9, logo k = 6."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "a = – 10."
+   },
+   {
+    "id": "b",
+    "text": "a = – 8."
+   },
+   {
+    "id": "c",
+    "text": "a = – 6."
+   },
+   {
+    "id": "d",
+    "text": "a = – 4."
+   },
+   {
+    "id": "e",
+    "text": "a = – 2."
+   }
+  ],
+  "pages": [
+   8
+  ],
+  "statement": "19. Sejam as retas r, s, t dadas pelas equações:\nr: x − 4 = 0\ns: y − 2 = 0\nt: ax + y − 2 = 0, a ≠ 0\nSabendo que:\n• a área delimitada entre as retas r, s e t é igual a 32 unidades de área;\n• o coeficiente angular da reta t é positivo,\nentão o valor de a é igual a:",
+  "statementComplete": true
+ },
+ {
+  "number": 20,
+  "topicId": "mat_geometria_plana",
+  "subject": "Matemática",
+  "chapter": "Área do Círculo e de suas Partes",
+  "title": "Coroas circulares de raios em progressão aritmética",
+  "concept": "Área da coroa circular entre raios R e r: π(R² − r²). Pré-requisito: desenvolver quadrados de binômios.",
+  "steps": [
+   "A₁ = π[(r + d)² − r²] = π(2rd + d²).",
+   "A₂ = π[(r + 2d)² − (r + d)²] = π(2rd + 3d²).",
+   "A₃ = π[(r + 3d)² − (r + 2d)²] = π(2rd + 5d²).",
+   "Imponha A₃ = A₁ + A₂: 2rd + 5d² = 4rd + 4d², ou seja, d² = 2rd.",
+   "Como d ≠ 0, d = 2r, alternativa A."
+  ],
+  "trap": "Usar a área do círculo de raio d como se fosse a coroa, ou somar raios em vez de subtrair áreas. A coroa é diferença de dois círculos, não um círculo de raio igual à largura.",
+  "retrieval": [
+   "Qual é a área de uma coroa entre raios R e r?",
+   "Por que se pode dividir d² = 2rd por d?"
+  ],
+  "transfer": "Exercício autoral: com os mesmos raios, para que valor de d em função de r vale A₂ = 2A₁?",
+  "criteria": [
+   "2rd + 3d² = 4rd + 2d².",
+   "d² = 2rd, logo d = 2r também."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "d = 2r."
+   },
+   {
+    "id": "b",
+    "text": "d = 3r."
+   },
+   {
+    "id": "c",
+    "text": "d = 4r."
+   },
+   {
+    "id": "d",
+    "text": "d = 5r."
+   },
+   {
+    "id": "e",
+    "text": "d = 6r."
+   }
+  ],
+  "pages": [
+   9
+  ],
+  "statement": "20. Quatro circunferências concêntricas C₁, C₂, C₃, C₄ têm raios:\nC₁: r, C₂: r + d, C₃: r + 2d, C₄: r + 3d\nSejam A₁, A₂, A₃ a área das coroas circulares formadas entre circunferências consecutivas, isto é:\n• A₁: área da coroa circular entre C₁ e C₂.\n• A₂: área da coroa circular entre C₂ e C₃.\n• A₃: área da coroa circular entre C₃ e C₄.\n[Figura 1: quatro circunferências concêntricas com as coroas A₁, A₂ e A₃ sombreadas, fora de escala.]\nSe A₃ = A₁ + A₂, então o valor de d (em função de r) é igual a:",
+  "statementComplete": true
+ },
+ {
+  "number": 21,
+  "topicId": "mat_complexos_polinomios",
+  "subject": "Matemática",
+  "chapter": "Equações Polinomiais",
+  "title": "Raízes em PG e soma dos coeficientes",
+  "concept": "Para P(x) = x³ + ax² + bx + c, P(1) = 1 + a + b + c. Se 1 é raiz, a + b + c = −1. Pré-requisito: relações de Girard e teorema do resto.",
+  "steps": [
+   "Escreva as raízes da PG com raiz central 1: 1/q, 1 e q.",
+   "Observe que x = 1 é raiz, então P(1) = 1 + a + b + c = 0.",
+   "Daí a + b + c = −1 imediatamente, alternativa E.",
+   "Conferência pelo caminho longo: P(2) = (2 − 1/q)(2 − 1)(2 − q) = −10 dá q + 1/q = 15/2; então a = −(1 + 15/2) = −17/2, b = 1 + 15/2 = 17/2 e c = −(produto) = −1.",
+   "Soma: −17/2 + 17/2 − 1 = −1, igual ao atalho."
+  ],
+  "trap": "Ir direto às relações de Girard e se perder nas frações de q. O dado 'raiz central 1' já resolve a pergunta; o resto da divisão por x − 2 só seria necessário para achar cada coeficiente.",
+  "retrieval": [
+   "O que P(1) representa num polinômio?",
+   "Qual é o produto das raízes de x³ + ax² + bx + c?"
+  ],
+  "transfer": "Exercício autoral: P(x) = x³ + ax² + bx + c tem raízes em PA com termo central 2. Quanto vale P(2)?",
+  "criteria": [
+   "2 é raiz, logo P(2) = 0.",
+   "Isso equivale a 8 + 4a + 2b + c = 0."
+  ],
+  "difficulty": "hard",
+  "options": [
+   {
+    "id": "a",
+    "text": "– 7."
+   },
+   {
+    "id": "b",
+    "text": "– 5."
+   },
+   {
+    "id": "c",
+    "text": "– 3."
+   },
+   {
+    "id": "d",
+    "text": "– 2."
+   },
+   {
+    "id": "e",
+    "text": "– 1."
+   }
+  ],
+  "pages": [
+   9
+  ],
+  "statement": "21. Considere o polinômio\nP(x) = x³ + ax² + bx + c,\ncujas raízes r₁, r₂, r₃ formam uma progressão geométrica de razão q positiva. Sabe-se ainda que a \"raiz central\" é r₂ = 1 e que, ao dividir P(x) por x − 2, o resto é −10.\nO valor de a + b + c é igual a:",
+  "statementComplete": true
+ },
+ {
+  "number": 22,
+  "topicId": "mat_funcoes",
+  "subject": "Matemática",
+  "chapter": "Função Quadrática",
+  "title": "Receita máxima pelo vértice da parábola",
+  "concept": "A função quadrática R(p) = −4p² + 752p tem máximo no vértice, p = −b/(2a). Pré-requisito: identificar coeficientes e o sinal de a.",
+  "steps": [
+   "Desenvolva: R(p) = 752p − 4p², parábola com a = −4 < 0, concavidade para baixo, logo há máximo.",
+   "Abscissa do vértice: p = −752 / (2 · (−4)) = 94 reais.",
+   "Substitua: R(94) = 94 · (752 − 4 · 94) = 94 · 376.",
+   "94 · 376 = 35.344.",
+   "A receita máxima é R$ 35.344,00, alternativa A."
+  ],
+  "trap": "Achar o preço ótimo (R$ 94) e esquecer de calcular a receita, ou usar 752/4 = 188 (a raiz da parábola, onde a receita é zero) no lugar do vértice.",
+  "retrieval": [
+   "Por que o vértice fica no meio das raízes 0 e 188?",
+   "Quantos ingressos são vendidos no preço ótimo?"
+  ],
+  "transfer": "Exercício autoral: se a receita fosse R(p) = p(600 − 5p), qual seria o preço que a maximiza e a receita máxima?",
+  "criteria": [
+   "Vértice em p = 60.",
+   "Receita máxima 60 · 300 = 18.000."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "R$ 35.344,00."
+   },
+   {
+    "id": "b",
+    "text": "R$ 35.414,00."
+   },
+   {
+    "id": "c",
+    "text": "R$ 35.672,00."
+   },
+   {
+    "id": "d",
+    "text": "R$ 35.892,00."
+   },
+   {
+    "id": "e",
+    "text": "R$ 36.122,00."
+   }
+  ],
+  "pages": [
+   10
+  ],
+  "statement": "22. O Teatro Glauce Rocha, localizado no Campus da UFMS de Campo Grande, é um dos principais espaços culturais de Mato Grosso do Sul, com 752 lugares numerados. O teatro recebe apresentações de música, teatro, dança e eventos acadêmicos, oferecendo excelente visibilidade, acústica de qualidade e infraestrutura moderna, incluindo palco amplo, iluminação cênica e sistema de som profissional. Por sua importância cultural e acadêmica, o Teatro Glauce Rocha é referência para eventos culturais, espetáculos profissionais e programas da UFMS que promovem integração entre ensino, pesquisa e extensão cultural.\nUma produtora organiza um concerto nesse teatro e estima que o número de ingressos vendidos depende do preço p (em reais) por ingresso. A produtora conseguiu modelar que a receita total R(p) (em reais) é dada pela função\nR(p) = p · (752 − 4p)\nonde:\n• 752 representa a capacidade máxima do teatro;\n• 4p representa a redução no número de ingressos vendidos à medida que o preço aumenta.\nA receita máxima que pode ser arrecadada com a venda de ingressos nesse concerto será igual a:",
+  "statementComplete": true
+ },
+ {
+  "number": 23,
+  "topicId": "mat_log_exponenciais",
+  "subject": "Matemática",
+  "chapter": "Modelagem Exponencial de Problemas",
+  "title": "Juros compostos com troca de banco e multa",
+  "concept": "Montante a juros compostos: M = C(1 + i)ⁿ. A multa incide só sobre os rendimentos. Pré-requisito: separar capital de rendimento.",
+  "steps": [
+   "Ficar no Banco A por 12 meses: 25.000 · 1,15 = 28.750.",
+   "Após 6 meses no Banco A: 25.000 · 1,07 = 26.750; rendimento de 1.750.",
+   "Multa de 30% sobre o rendimento: 0,30 · 1.750 = 525; saque de 26.750 − 525 = 26.225.",
+   "Reaplicar 6 meses no Banco B: 26.225 · 1,12 = 29.372.",
+   "Diferença: 29.372 − 28.750 = 622 a favor da troca, alternativa C."
+  ],
+  "trap": "Aplicar a multa sobre o montante inteiro (o que inverteria a conclusão) ou somar as taxas mensais como juros simples. O enunciado diz que a multa é sobre os rendimentos acumulados.",
+  "retrieval": [
+   "Sobre qual valor a multa de 30% incide?",
+   "Por que não se pode somar 1,2% ao mês doze vezes?"
+  ],
+  "transfer": "Exercício autoral: com as mesmas aproximações, qual seria a diferença se a multa fosse de 60% sobre os rendimentos?",
+  "criteria": [
+   "Multa 1.050; saque 25.700; montante 25.700 · 1,12 = 28.784.",
+   "Vantagem de apenas 34 reais para a troca."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "Bianca deveria ter permanecido por um ano no Banco A, pois migrar para o Banco B resultou em uma desvantagem de, aproximadamente, R$ 622,00."
+   },
+   {
+    "id": "b",
+    "text": "Bianca deveria ter permanecido por um ano no Banco A, pois migrar para o Banco B resultou em uma desvantagem de, aproximadamente, R$ 277,00."
+   },
+   {
+    "id": "c",
+    "text": "Bianca fez certo em mudar do Banco A para o Banco B, pois a migração trouxe uma vantagem de, aproximadamente, R$ 622,00."
+   },
+   {
+    "id": "d",
+    "text": "Bianca fez certo em mudar do Banco A para o Banco B, pois migrar para o Banco B resultou em uma vantagem de, aproximadamente, R$ 277,00."
+   },
+   {
+    "id": "e",
+    "text": "A mudança do investimento do Banco A para o Banco B foi irrelevante, pois em qualquer caso, após um ano de aplicação, o montante acumulado foi o mesmo em qualquer um dos bancos."
+   }
+  ],
+  "pages": [
+   10,
+   11
+  ],
+  "statement": "23. Bianca possui R$ 25.000,00 para investir durante um ano. No início, ela aplica todo o valor no Banco A, que paga 1,2% ao mês (a juros compostos) e com montante final a ser sacado apenas após um ano do valor investido, passível de multa de 30% sobre os rendimentos gerados em caso de saque antecipado. Entretanto, após 6 meses, o Banco B lhe oferece uma aplicação a uma taxa de 1,9% ao mês (a juros compostos), e Bianca considera transferir seu dinheiro para o Banco B. Na ocasião, é informada pelo Banco A a respeito da cobrança da multa sobre os rendimentos acumulados ao longo dos 6 meses, ou seja, sobre o valor de rendimentos que gerou no Banco A até aquele momento.\nApós fazer as operações financeiras envolvidas, Bianca concluiu que, mesmo pagando a multa, era mais vantajoso sacar o montante acumulado no Banco A e reinvesti-lo por mais 6 meses (sem saque antecipado) no Banco B.\nCom base nessas informações, é correto afirmar que:\n(Observação: use as seguintes aproximações: (1,012)¹² ≈ 1,15; (1,012)⁶ ≈ 1,07; (1,019)⁶ ≈ 1,12)",
+  "statementComplete": true
+ },
+ {
+  "number": 24,
+  "topicId": "mat_funcoes",
+  "subject": "Matemática",
+  "chapter": "Função Constante e Função Afim",
+  "title": "Coeficientes da função afim pelo gráfico",
+  "concept": "Na função afim f(x) = ax + b, b é o ponto em que o gráfico corta o eixo y e a = Δy/Δx. Pré-requisito: ler interceptos num gráfico.",
+  "steps": [
+   "Leia o gráfico: corta o eixo y em 4 e o eixo x em 2.",
+   "Então b = 4 e a = (0 − 4)/(2 − 0) = −2.",
+   "Monte g: g(x) = bx − 2a = 4x − 2(−2) = 4x + 4.",
+   "Teste os pontos: g(1) = 8, então (1; 8) pertence ao gráfico de g.",
+   "As outras falham: g(8) = 36, g(−1) = 0, g(0) = 4, g(2) = 12. Alternativa B."
+  ],
+  "trap": "Trocar os papéis de a e b na definição de g, ou ler a inclinação como +2 porque a reta 'vai até 2'. A reta desce da esquerda para a direita, então a é negativo.",
+  "retrieval": [
+   "Como ler b diretamente no gráfico de uma função afim?",
+   "Por que a é negativo aqui?"
+  ],
+  "transfer": "Exercício autoral: uma reta passa por (0, −3) e (3, 0). Escreva f(x) e diga se (5, 2) pertence a ela.",
+  "criteria": [
+   "f(x) = x − 3.",
+   "f(5) = 2, então (5, 2) pertence."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "(8; 1)."
+   },
+   {
+    "id": "b",
+    "text": "(1; 8)."
+   },
+   {
+    "id": "c",
+    "text": "(− 1; 4)."
+   },
+   {
+    "id": "d",
+    "text": "(0; 8)."
+   },
+   {
+    "id": "e",
+    "text": "(2; 4)."
+   }
+  ],
+  "pages": [
+   11
+  ],
+  "statement": "24. Um esboço da função f: R → R, da forma f(x) = ax + b, é apresentado a seguir.\n[Gráfico: reta decrescente que corta o eixo y no ponto (0, 4) e o eixo x no ponto (2, 0).]\nUma função g: R → R, definida por g(x) = bx − 2a, certamente conterá o ponto:",
+  "statementComplete": true
+ },
+ {
+  "number": 25,
+  "topicId": "mat_trigonometria",
+  "subject": "Matemática",
+  "chapter": "A Trigonometria dos Números Reais",
+  "title": "Equação do 2º grau em seno num intervalo de duas voltas",
+  "concept": "Substituir sen x = s transforma a equação trigonométrica em equação do 2º grau; cada valor de s gera soluções em cada volta do ciclo. Pré-requisito: arcos notáveis e periodicidade 2π.",
+  "steps": [
+   "Faça s = sen x: 2s² − 3s + 1 = 0, cujas raízes são s = 1 e s = 1/2.",
+   "sen x = 1 em [0, 4π]: x = π/2 e x = 5π/2. Soma 3π.",
+   "sen x = 1/2 em [0, 4π]: x = π/6, 5π/6, 13π/6 e 17π/6. Soma π + 5π = 6π.",
+   "Some tudo: 3π + 6π = 9π.",
+   "Alternativa E."
+  ],
+  "trap": "Resolver só na primeira volta [0, 2π] e encontrar 3π/2 + π = 5π/2 por engano, ou esquecer a segunda solução de sen x = 1/2 em cada volta (o arco suplementar).",
+  "retrieval": [
+   "Quantas soluções sen x = 1/2 tem em uma volta?",
+   "Como as soluções da segunda volta se relacionam com as da primeira?"
+  ],
+  "transfer": "Exercício autoral: some as soluções de 2cos²x − cos x − 1 = 0 em [0, 2π].",
+  "criteria": [
+   "cos x = 1 dá x = 0 e 2π; cos x = −1/2 dá 2π/3 e 4π/3.",
+   "Soma 0 + 2π + 2π/3 + 4π/3 = 4π."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "5π."
+   },
+   {
+    "id": "b",
+    "text": "6π."
+   },
+   {
+    "id": "c",
+    "text": "7π."
+   },
+   {
+    "id": "d",
+    "text": "8π."
+   },
+   {
+    "id": "e",
+    "text": "9π."
+   }
+  ],
+  "pages": [
+   11
+  ],
+  "statement": "25. A soma de todos os valores de x ∈ [0, 4π], que satisfazem a equação\n2 sen²(x) − 3 sen(x) + 1 = 0\né igual a:",
+  "statementComplete": true
+ },
+ {
+  "number": 26,
+  "topicId": "mat_geometria_analitica",
+  "subject": "Matemática",
+  "chapter": "Posições Relativas entre uma Reta e uma Circunferência",
+  "title": "Corda determinada pela diagonal do retângulo",
+  "concept": "Corda de circunferência: comprimento 2√(R² − d²), em que d é a distância do centro à reta. Pré-requisito: colocar a figura num sistema de coordenadas e calcular distância de ponto a reta.",
+  "steps": [
+   "A circunferência tangencia os lados AB, CD e BC; logo a altura do retângulo é o diâmetro, 10 cm, e a base é 200/10 = 20 cm.",
+   "Coordenadas: A(0, 0), B(20, 0), C(20, 10), D(0, 10); centro em (15, 5), raio 5.",
+   "Reta BD: passa por (0, 10) e (20, 0): x + 2y − 20 = 0.",
+   "Distância do centro: |15 + 10 − 20|/√5 = 5/√5 = √5.",
+   "Corda XY = 2√(25 − 5) = 2√20 = 4√5 cm, alternativa E."
+  ],
+  "trap": "Tomar XY como metade da diagonal ou como a distância √5 (alternativa B). A distância do centro à reta é só o primeiro passo; a corda vem de Pitágoras com o raio.",
+  "retrieval": [
+   "Por que a altura do retângulo é 10 cm?",
+   "Qual triângulo retângulo dá a meia corda?"
+  ],
+  "transfer": "Exercício autoral: uma reta está a 3 cm do centro de uma circunferência de raio 5 cm. Qual o comprimento da corda?",
+  "criteria": [
+   "Meia corda: √(25 − 9) = 4.",
+   "Corda de 8 cm."
+  ],
+  "difficulty": "hard",
+  "options": [
+   {
+    "id": "a",
+    "text": "√5/2."
+   },
+   {
+    "id": "b",
+    "text": "√5."
+   },
+   {
+    "id": "c",
+    "text": "3√5/2."
+   },
+   {
+    "id": "d",
+    "text": "2√5."
+   },
+   {
+    "id": "e",
+    "text": "4√5."
+   }
+  ],
+  "pages": [
+   12
+  ],
+  "statement": "26. Na figura a seguir, a circunferência tangencia três dos lados do retângulo ABCD nos pontos E, F e G.\n[Figura: retângulo ABCD com A no canto inferior esquerdo, B no inferior direito, C no superior direito e D no superior esquerdo. A circunferência fica junto ao lado BC, tangente ao lado de baixo em E, ao lado direito em F e ao lado de cima em G. A diagonal BD corta a circunferência nos pontos X (mais perto de D) e Y (mais perto de B).]\nSabe-se que tal circunferência tem raio medindo 5 cm e o retângulo ABCD tem área igual a 200 cm². Se X e Y são os pontos de interseção da circunferência com a diagonal BD do retângulo, então o segmento XY tem comprimento, em centímetros, igual a:",
+  "statementComplete": true
+ },
+ {
+  "number": 27,
+  "topicId": "mat_equacoes",
+  "subject": "Matemática",
+  "chapter": "Técnicas Algébricas",
+  "title": "Sistema com raízes resolvido por soma de cubos",
+  "concept": "Trocar √a = u e √b = v transforma o sistema em u³ + v³ e uv(u + v), peças do cubo da soma. Pré-requisito: (u + v)³ = u³ + v³ + 3uv(u + v).",
+  "steps": [
+   "Faça u = √a e v = √b, ambos positivos: a√a = u³, b√b = v³, a√b + b√a = u²v + uv² = uv(u + v).",
+   "O sistema vira u³ + v³ = 152 e uv(u + v) = 120.",
+   "Some com peso: (u + v)³ = u³ + v³ + 3uv(u + v) = 152 + 360 = 512, logo u + v = 8.",
+   "Daí uv = 120/8 = 15.",
+   "a + b = u² + v² = (u + v)² − 2uv = 64 − 30 = 34, alternativa A."
+  ],
+  "trap": "Tentar isolar a ou b e cair em equações com raízes de difícil manejo. A troca de variável revela a identidade do cubo da soma.",
+  "retrieval": [
+   "Que identidade relaciona u³ + v³ com u + v e uv?",
+   "Como obter u² + v² a partir de u + v e uv?"
+  ],
+  "transfer": "Exercício autoral: se u + v = 5 e uv = 6, calcule u³ + v³.",
+  "criteria": [
+   "u³ + v³ = (u + v)³ − 3uv(u + v).",
+   "125 − 90 = 35."
+  ],
+  "difficulty": "hard",
+  "options": [
+   {
+    "id": "a",
+    "text": "34."
+   },
+   {
+    "id": "b",
+    "text": "32."
+   },
+   {
+    "id": "c",
+    "text": "30."
+   },
+   {
+    "id": "d",
+    "text": "28."
+   },
+   {
+    "id": "e",
+    "text": "26."
+   }
+  ],
+  "pages": [
+   12
+  ],
+  "statement": "27. Se a e b são números reais positivos e\na√a + b√b = 152\na√b + b√a = 120\nentão o valor de a + b é igual a:",
+  "statementComplete": true
+ },
+ {
+  "number": 28,
+  "topicId": "mat_equacoes",
+  "subject": "Matemática",
+  "chapter": "Técnicas Algébricas",
+  "title": "Expressão simétrica pelas somas elementares",
+  "concept": "Somas simétricas como x² + y² + z² se escrevem com x + y + z e xy + xz + yz. Pré-requisito: (x + y + z)² = x² + y² + z² + 2(xy + xz + yz).",
+  "steps": [
+   "Ponha a expressão sobre denominador comum xyz: z/(xy) + y/(xz) + x/(yz) = (z² + y² + x²)/(xyz).",
+   "Calcule x² + y² + z² = (x + y + z)² − 2(xy + xz + yz) = 4 − 2(−1) = 6.",
+   "Divida por xyz = −2: 6/(−2) = −3.",
+   "Note que não foi preciso descobrir x, y e z.",
+   "Alternativa E."
+  ],
+  "trap": "Errar o sinal em −2(xy + xz + yz) com a soma negativa: −2 · (−1) = +2, não −2. Com o sinal errado, a soma dos quadrados daria 2 e a resposta −1 (alternativa D).",
+  "retrieval": [
+   "Qual o denominador comum das três frações?",
+   "Como achar x² + y² + z² sem calcular cada variável?"
+  ],
+  "transfer": "Exercício autoral: com os mesmos dados, calcule 1/x + 1/y + 1/z.",
+  "criteria": [
+   "1/x + 1/y + 1/z = (xy + xz + yz)/xyz.",
+   "(−1)/(−2) = 1/2."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "6."
+   },
+   {
+    "id": "b",
+    "text": "4."
+   },
+   {
+    "id": "c",
+    "text": "1."
+   },
+   {
+    "id": "d",
+    "text": "– 1."
+   },
+   {
+    "id": "e",
+    "text": "– 3."
+   }
+  ],
+  "pages": [
+   12
+  ],
+  "statement": "28. Sabe-se que x, y e z são números inteiros e não nulos, tais que x + y + z = 2, xy + xz + yz = −1 e xyz = −2. Sendo assim, a expressão z/(xy) + y/(xz) + x/(yz) tem valor igual a:",
+  "statementComplete": true
+ },
+ {
+  "number": 29,
+  "topicId": "mat_geometria_analitica",
+  "subject": "Matemática",
+  "chapter": "Distância entre um Ponto e uma Reta",
+  "title": "Distância de ponto a reta por dois pontos",
+  "concept": "Distância de P(x₀, y₀) à reta ax + by + c = 0: |ax₀ + by₀ + c| / √(a² + b²). Pré-requisito: obter a equação geral da reta.",
+  "steps": [
+   "Coeficiente angular de AB: (3 − 3/4)/(3 − 0) = (9/4)/3 = 3/4.",
+   "Reta: y = (3/4)x + 3/4; multiplicando por 4, 3x − 4y + 3 = 0.",
+   "Substitua P(1, −1): |3 · 1 − 4 · (−1) + 3| = |3 + 4 + 3| = 10.",
+   "Divida por √(3² + 4²) = 5: distância 2.",
+   "Alternativa B."
+  ],
+  "trap": "Esquecer o módulo ou o denominador √(a² + b²), ou errar o sinal de −4y com y negativo. O triângulo 3-4-5 é o sinal de que a conta está no caminho.",
+  "retrieval": [
+   "Qual é a fórmula da distância de ponto a reta?",
+   "Como passar de y = mx + n para a forma geral?"
+  ],
+  "transfer": "Exercício autoral: calcule a distância da origem à reta 6x + 8y − 20 = 0.",
+  "criteria": [
+   "|−20|/√(36 + 64) = 20/10.",
+   "Distância 2."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "1."
+   },
+   {
+    "id": "b",
+    "text": "2."
+   },
+   {
+    "id": "c",
+    "text": "3."
+   },
+   {
+    "id": "d",
+    "text": "4."
+   },
+   {
+    "id": "e",
+    "text": "5."
+   }
+  ],
+  "pages": [
+   12
+  ],
+  "statement": "29. A reta r passa pelos pontos A = (3; 3) e B = (0; 3/4). Sendo assim, a distância de P = (1; −1) à reta r, em unidades de comprimento, é igual a:",
+  "statementComplete": true
+ },
+ {
+  "number": 30,
+  "topicId": "mat_dados_probabilidade",
+  "subject": "Matemática",
+  "chapter": "Estatística Descritiva",
+  "title": "Média, moda e mediana de gastos semanais",
+  "concept": "Média é a soma dividida pela quantidade; moda é o valor mais frequente; mediana é o valor central dos dados ordenados. Pré-requisito: ordenar o conjunto antes da mediana.",
+  "steps": [
+   "Ordene: 190, 215, 225, 230, 230.",
+   "Média: (190 + 215 + 225 + 230 + 230)/5 = 1.090/5 = 218.",
+   "Moda: 230, que aparece duas vezes.",
+   "Mediana: o terceiro valor da lista ordenada, 225.",
+   "218 < 225 < 230, ou seja, x̄ < Md < Mo, alternativa E."
+  ],
+  "trap": "Tomar a mediana na ordem em que os dados aparecem (o terceiro valor original é 190) em vez de ordenar. O valor baixo de 190 puxa a média para baixo da mediana.",
+  "retrieval": [
+   "Por que é preciso ordenar os dados para achar a mediana?",
+   "Que valor puxa a média para baixo neste conjunto?"
+  ],
+  "transfer": "Exercício autoral: acrescente um gasto de R$ 300 ao conjunto e recalcule média, moda e mediana.",
+  "criteria": [
+   "Média 1.390/6 ≈ 231,7; moda 230.",
+   "Mediana (225 + 230)/2 = 227,5."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "Md < x̄ < Mo."
+   },
+   {
+    "id": "b",
+    "text": "x̄ < Mo < Md."
+   },
+   {
+    "id": "c",
+    "text": "Mo < Md < x̄."
+   },
+   {
+    "id": "d",
+    "text": "Md < Mo < x̄."
+   },
+   {
+    "id": "e",
+    "text": "x̄ < Md < Mo."
+   }
+  ],
+  "pages": [
+   13
+  ],
+  "statement": "30. Os valores a seguir, em R$, são os gastos semanais de uma família em um supermercado:\nR$ 215; R$ 230; R$ 190; R$ 225; R$ 230.\nConsiderando que média, moda e mediana desse conjunto de dados sejam representadas, respectivamente, por x̄, Mo e Md, é correto afirmar que:",
+  "statementComplete": true
+ },
+ {
+  "number": 31,
+  "topicId": "bio_estrutura_fisio_celular",
+  "subject": "Biologia",
+  "chapter": "Membranas Celulares",
+  "title": "Fluidez no modelo do mosaico fluido",
+  "concept": "No modelo de Singer e Nicolson (1972), a membrana é uma bicamada de fosfolipídios com proteínas inseridas, e esses componentes se deslocam lateralmente. Pré-requisito: estrutura anfipática do fosfolipídio.",
+  "steps": [
+   "Lembre o nome do modelo: 'mosaico' pelas proteínas espalhadas na bicamada, 'fluido' porque fosfolipídios e proteínas se movem lateralmente.",
+   "A fluidez vem desse movimento lateral, que permite à membrana se deformar, fundir vesículas e reorganizar proteínas para funções diversas.",
+   "Descarte B e C: falam em rigidez e organização estática, o oposto do modelo.",
+   "Descarte A: os carboidratos formam o glicocálix só na face externa, não uma camada dupla em toda a superfície; e E: colesterol modula a fluidez, não torna a membrana impermeável a tudo.",
+   "Fica D: natureza lipoproteica com componentes que se movem na bicamada."
+  ],
+  "trap": "Associar colesterol a 'controle da fluidez' e marcar E. O colesterol estabiliza a fluidez em diferentes temperaturas, mas a membrana continua seletivamente permeável, não impermeável.",
+  "retrieval": [
+   "O que as palavras 'mosaico' e 'fluido' descrevem no modelo?",
+   "Onde fica o glicocálix?"
+  ],
+  "transfer": "Exercício autoral: explique por que uma célula consegue englobar partículas por fagocitose usando o modelo do mosaico fluido.",
+  "criteria": [
+   "A membrana se deforma e envolve a partícula graças à mobilidade dos lipídios.",
+   "Há fusão de membranas para formar o fagossomo."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "A presença de uma camada dupla de carboidratos que se estende por toda a superfície da membrana."
+   },
+   {
+    "id": "b",
+    "text": "A rigidez estrutural dos fosfolipídios, que mantém os componentes da membrana em posições fixas."
+   },
+   {
+    "id": "c",
+    "text": "A organização estática das proteínas, que formam canais fixos para o transporte de íons."
+   },
+   {
+    "id": "d",
+    "text": "A natureza lipoproteica, com fosfolipídios e proteínas que se movem lateralmente na bicamada lipídica."
+   },
+   {
+    "id": "e",
+    "text": "A alta concentração de colesterol, que torna a membrana completamente impermeável a todas as moléculas."
+   }
+  ],
+  "pages": [
+   13
+  ],
+  "statement": "31. A membrana plasmática é uma estrutura fundamental para a vida celular, atuando como uma barreira seletiva que controla o fluxo de substâncias entre o meio intracelular e o extracelular. De acordo com o modelo do mosaico fluido, proposto por Singer e Nicolson, qual a principal característica que confere à membrana plasmática sua fluidez e sua capacidade de realizar diversas funções?",
+  "statementComplete": true
+ },
+ {
+  "number": 32,
+  "topicId": "bio_genetica",
+  "subject": "Biologia",
+  "chapter": "Segunda Lei de Mendel",
+  "title": "Proporção genotípica de cada gene no di-híbrido",
+  "concept": "Com segregação independente, cada par de alelos se comporta como num monoibridismo: Aa × Aa dá 1 AA : 2 Aa : 1 aa. Pré-requisito: quadro de Punnett de um gene.",
+  "steps": [
+   "Separe os genes, como pede o enunciado: Dd × Dd e Ee × Ee.",
+   "Dd × Dd: gametas D e d de cada lado; combinações DD, Dd, dD, dd = 1 DD : 2 Dd : 1 dd.",
+   "Ee × Ee: mesma lógica, 1 EE : 2 Ee : 1 ee.",
+   "Não confunda com a proporção fenotípica do di-híbrido (9 : 3 : 3 : 1), que a questão não pede.",
+   "Alternativa A."
+  ],
+  "trap": "Ler 'proporção genotípica' e pensar em 9 : 3 : 3 : 1, que é fenotípica e combina os dois genes. A questão pede cada característica separadamente.",
+  "retrieval": [
+   "Qual é a proporção fenotípica de Dd × Dd com dominância completa?",
+   "O que a segregação independente permite fazer na conta?"
+  ],
+  "transfer": "Exercício autoral: no mesmo cruzamento DdEe × DdEe, qual a probabilidade de um descendente ser ddEe?",
+  "criteria": [
+   "P(dd) = 1/4 e P(Ee) = 1/2.",
+   "Produto: 1/8."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "1 DD : 2 Dd : 1 dd e 1 EE : 2 Ee : 1 ee."
+   },
+   {
+    "id": "b",
+    "text": "1 DD : 1 Dd : 2 dd e 1 EE : 1 Ee : 2 ee."
+   },
+   {
+    "id": "c",
+    "text": "1 DD : 2 Dd : 1 dd e 2 EE : 1 Ee : 1 ee."
+   },
+   {
+    "id": "d",
+    "text": "2 DD : 1 Dd : 1 dd e 2 EE : 1 Ee : 1 ee."
+   },
+   {
+    "id": "e",
+    "text": "1 DD : 2 Dd : 1 dd e 1 EE : 1 Ee : 2 ee."
+   }
+  ],
+  "pages": [
+   13
+  ],
+  "statement": "32. Em uma espécie de borboleta, a cor das asas (D = azul metálico; d = marrom) e o padrão de manchas (E = com ocelos; e = sem ocelos) são controlados por pares de alelos distintos, localizados em cromossomos diferentes. Um pesquisador cruzou duas borboletas heterozigotas para ambas as características (DdEe × DdEe). Considerando a segregação independente dos genes, qual é a proporção genotípica esperada para cada característica analisada separadamente?",
+  "statementComplete": true
+ },
+ {
+  "number": 33,
+  "topicId": "bio_ecologia",
+  "subject": "Biologia",
+  "chapter": "Ciclo do Nitrogênio",
+  "title": "Fixação biológica do nitrogênio",
+  "concept": "Etapas do ciclo do nitrogênio: fixação (N₂ → NH₃), amonificação (matéria orgânica → NH₃), nitrificação (NH₃ → NO₂⁻ → NO₃⁻), desnitrificação (NO₃⁻ → N₂) e assimilação pelas plantas. Pré-requisito: saber o reagente e o produto de cada etapa.",
+  "steps": [
+   "Identifique reagente e produto pedidos: N₂ atmosférico virando amônia.",
+   "Essa conversão é a fixação, feita por bactérias como Rhizobium (em nódulos de leguminosas) e por cianobactérias, com a enzima nitrogenase.",
+   "Amonificação também produz amônia, mas a partir de matéria orgânica em decomposição, não de N₂.",
+   "Nitrificação oxida amônia a nitrito e nitrato; desnitrificação devolve N₂ à atmosfera; assimilação é a incorporação pelas plantas.",
+   "Alternativa D."
+  ],
+  "trap": "Confundir amonificação com fixação, porque ambas terminam em amônia. O que distingue é a origem do nitrogênio: N₂ do ar (fixação) ou compostos orgânicos (amonificação).",
+  "retrieval": [
+   "Que enzima bacteriana quebra a ligação tripla do N₂?",
+   "Qual etapa devolve nitrogênio à atmosfera?"
+  ],
+  "transfer": "Exercício autoral: explique por que agricultores plantam leguminosas em rotação com milho.",
+  "criteria": [
+   "As leguminosas abrigam bactérias fixadoras nos nódulos das raízes.",
+   "O solo fica enriquecido de nitrogênio para a cultura seguinte."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "Nitrificação."
+   },
+   {
+    "id": "b",
+    "text": "Desnitrificação."
+   },
+   {
+    "id": "c",
+    "text": "Amonificação."
+   },
+   {
+    "id": "d",
+    "text": "Fixação biológica."
+   },
+   {
+    "id": "e",
+    "text": "Assimilação."
+   }
+  ],
+  "pages": [
+   13
+  ],
+  "statement": "33. Os ciclos biogeoquímicos são processos naturais que garantem a reciclagem de elementos químicos essenciais à vida, como carbono, nitrogênio, fósforo e água, entre os componentes bióticos e abióticos dos ecossistemas. No ciclo do nitrogênio, diversas etapas são cruciais para a sua disponibilidade para os seres vivos. Qual das seguintes etapas é realizada por bactérias e converte o nitrogênio atmosférico (N₂) em amônia (NH₃), tornando-o utilizável pelas plantas?",
+  "statementComplete": true
+ },
+ {
+  "number": 34,
+  "topicId": "bio_ecologia",
+  "subject": "Biologia",
+  "chapter": "Biomagnificação",
+  "title": "Harpias do Pantanal e acúmulo de poluentes no topo da cadeia",
+  "concept": "Biomagnificação: poluentes persistentes e lipossolúveis (como organoclorados) se acumulam nos tecidos e sua concentração aumenta a cada nível trófico. Pré-requisito: cadeia alimentar e posição de predador de topo.",
+  "steps": [
+   "Reconheça a harpia como predadora de topo, que recebe a carga de poluentes acumulada em todos os níveis abaixo.",
+   "Relacione o cenário: agrotóxicos das lavouras e resíduos de queimadas chegam à água e aos sedimentos de uma zona úmida.",
+   "A alternativa C descreve o mecanismo: o Pantanal retém água como esponja, a fauna aquática se expõe e o poluente sobe pela cadeia até a águia.",
+   "Descarte A e B (cheias não dissolvem nem neutralizam organoclorados, que são persistentes; desnitrificação não age sobre eles), D (a dieta pode variar, e qualquer presa contaminada transmite o poluente) e E (metabolismo alto não elimina compostos lipossolúveis).",
+   "Alternativa C."
+  ],
+  "trap": "Achar que a água abundante dilui o problema. Poluentes persistentes não somem pela diluição: entram na cadeia e se concentram no topo.",
+  "retrieval": [
+   "Por que compostos lipossolúveis se acumulam nos tecidos?",
+   "Por que o predador de topo é o mais afetado?"
+  ],
+  "transfer": "Exercício autoral: um lago tem DDT a 0,01 ppm na água e a concentração aumenta 10 vezes a cada nível. Qual a concentração no quarto nível (predador de topo)?",
+  "criteria": [
+   "Fitoplâncton 0,1; zooplâncton 1; peixe 10; predador de topo 100 ppm.",
+   "Justificar pelo acúmulo sem excreção eficiente."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "Embora as queimadas e uso de agrotóxicos sejam um risco a qualquer ambiente, o ciclo de cheia e seca no Pantanal é suficiente para dissolver rapidamente os poluentes, o que diminui bastante os riscos de desequilíbrio ambiental."
+   },
+   {
+    "id": "b",
+    "text": "Durante as cheias no Pantanal, o processo de desnitrificação é tão intenso que neutraliza os organoclorados antes que cheguem à fauna e flora."
+   },
+   {
+    "id": "c",
+    "text": "O Pantanal funciona como uma \"esponja natural\"; porém, o acúmulo de poluentes na água e nos sedimentos aumenta a exposição da fauna aquática, afetando as presas da águia e, consequentemente, a própria águia, por acúmulo de poluentes no topo da cadeia alimentar."
+   },
+   {
+    "id": "d",
+    "text": "A águia é um animal que prioriza mamíferos de tamanho médio; portanto, os peixes contaminados não afetam esses predadores do topo da cadeia alimentar."
+   },
+   {
+    "id": "e",
+    "text": "O metabolismo das águias é bastante alto; assim, logo os nutrientes são metabolizados sem que possam afetar a vida dessas aves de rapina."
+   }
+  ],
+  "pages": [
+   13
+  ],
+  "statement": "34. Em julho de 2025, foi confirmada a presença de um casal de harpias no Pantanal de Mato Grosso do Sul na região do Maciço do Urucum, em Corumbá. Apesar da ótima notícia, deve-se considerar que o Pantanal é um bioma de zona úmida, com períodos de planície alagada e seca. O avanço das áreas de plantio combinado às queimadas é motivo de preocupação dos ambientalistas com relação à sobrevivência desse casal de harpias no Pantanal. Assinale a alternativa que apresenta uma justificativa ecológica correta para a ameaça à sobrevivência dessas aves nesse cenário:",
+  "statementComplete": true
+ },
+ {
+  "number": 35,
+  "topicId": "bio_evolucao",
+  "subject": "Biologia",
+  "chapter": "Evolução Biológica: Construção Histórica",
+  "title": "Explosão Cambriana depois dos fósseis de Corumbá",
+  "concept": "A Explosão Cambriana (cerca de 540 milhões de anos atrás) marca a diversificação rápida de animais com a maioria dos planos corporais atuais e com partes mineralizadas. Pré-requisito: ordem dos grandes eventos da história da vida.",
+  "steps": [
+   "Situe os fósseis de Corumbá (Cloudina, Corumbella) no fim do Neoproterozoico, antes do Cambriano, já com os primeiros indícios de esqueleto.",
+   "A Explosão Cambriana vem depois: aparecimento rápido, no registro fóssil, de quase todos os filos animais e de conchas e esqueletos mineralizados.",
+   "Descarte A: cianobactérias são bilhões de anos mais antigas.",
+   "Descarte B (fauna de Ediacara é anterior e de corpo mole), C (Pangeia é do Paleozoico tardio, centenas de milhões de anos depois) e D (impacto K-Pg encerra o Cretáceo, há 66 milhões de anos).",
+   "Alternativa E."
+  ],
+  "trap": "A fauna de Ediacara (B) também é neoproterozoica e multicelular, e por isso atrai. Ela é anterior e de corpo mole; o Cambriano se define pela diversidade de filos com partes duras.",
+  "retrieval": [
+   "Em que éon e período ficam Cloudina e Corumbella?",
+   "Por que estruturas mineralizadas aumentaram tanto o registro fóssil?"
+  ],
+  "transfer": "Exercício autoral: ordene do mais antigo ao mais recente: impacto K-Pg, cianobactérias, Explosão Cambriana, fauna de Ediacara.",
+  "criteria": [
+   "Cianobactérias, fauna de Ediacara, Explosão Cambriana, impacto K-Pg.",
+   "Justificar ao menos uma passagem com o tipo de organismo."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "o surgimento dos primeiros organismos procariontes fotossintetizantes (cianobactérias)."
+   },
+   {
+    "id": "b",
+    "text": "o surgimento da multicelularidade em águas rasas, confinada a corpos moles e gelatinosos (fauna de Ediacara)."
+   },
+   {
+    "id": "c",
+    "text": "a formação dos continentes Pangeia e Gondwana e o início da deriva continental."
+   },
+   {
+    "id": "d",
+    "text": "a extinção em massa de 90% das espécies terrestres devido ao impacto de um asteroide (Evento K-Pg)."
+   },
+   {
+    "id": "e",
+    "text": "a rápida e simultânea aparição de fósseis de animais (metazoários) com a maioria dos planos corporais modernos (filos) e o surgimento de estruturas mineralizadas (esqueletos e conchas)."
+   }
+  ],
+  "pages": [
+   14
+  ],
+  "statement": "35. Os antigos mares que cobriam Mato Grosso do Sul guardam um segredo incrível. A descoberta de microfósseis como as cloudinas e corumbellas na região não é apenas um achado paleontológico local, mas sim um portal para a Pré-História profunda. A descoberta desses microfósseis em rochas neoproterozoicas de Corumbá (MS) é crucial para datar o marco evolutivo do esqueleto e da multicelularidade. A principal característica que define a chamada \"Explosão Cambriana\", um evento posterior a esses fósseis, é:",
+  "statementComplete": true
+ },
+ {
+  "number": 36,
+  "topicId": "fis_calorimetria",
+  "subject": "Física",
+  "chapter": "Dilatação ou Contração Térmica dos Sólidos e Líquidos",
+  "title": "Transbordamento com dilatação do recipiente",
+  "concept": "Volume transbordado = dilatação aparente do líquido = V₀(γ_líquido − γ_recipiente)ΔT. Pré-requisito: ΔV = V₀γΔT.",
+  "steps": [
+   "Coeficientes: γA = 2,0 × 10⁻⁵ °C⁻¹, γB = 0,5γA = 1,0 × 10⁻⁵ °C⁻¹, γL = 5γA = 1,0 × 10⁻⁴ °C⁻¹.",
+   "Recipiente A: V = 1000 · (1,0 × 10⁻⁴ − 2,0 × 10⁻⁵) · 100 = 1000 · 8 × 10⁻⁵ · 100 = 8 mL.",
+   "Recipiente B: V = 1000 · (1,0 × 10⁻⁴ − 1,0 × 10⁻⁵) · 100 = 1000 · 9 × 10⁻⁵ · 100 = 9 mL.",
+   "B transborda mais porque o recipiente dilata menos e 'abre menos espaço' para o líquido.",
+   "Alternativa C: VTA = 8 mL e VTB = 9 mL."
+  ],
+  "trap": "Calcular só a dilatação do líquido (10 mL nos dois casos) e esquecer que o recipiente também dilata. A alternativa B traz 10 mL para atrair esse erro.",
+  "retrieval": [
+   "O que é dilatação aparente?",
+   "Por que o recipiente de menor coeficiente transborda mais?"
+  ],
+  "transfer": "Exercício autoral: para que valor de γ do recipiente o líquido (γL = 1,0 × 10⁻⁴ °C⁻¹) não transbordaria nada?",
+  "criteria": [
+   "Transbordamento nulo quando γ_recipiente = γL.",
+   "γ = 1,0 × 10⁻⁴ °C⁻¹."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "VTA = 0 mL; VTB = 8 mL."
+   },
+   {
+    "id": "b",
+    "text": "VTA = 10 mL; VTB = 8 mL."
+   },
+   {
+    "id": "c",
+    "text": "VTA = 8 mL; VTB = 9 mL."
+   },
+   {
+    "id": "d",
+    "text": "VTA = 7 mL; VTB = 10 mL."
+   },
+   {
+    "id": "e",
+    "text": "VTA = 1 mL; VTB = 2 mL."
+   }
+  ],
+  "pages": [
+   14
+  ],
+  "statement": "36. Dois recipientes, A e B, de mesma forma e volume, V₀ = 1000 mL, em temperatura ambiente, que apresentam coeficientes de dilatação volumétrica γA = 2,0 × 10⁻⁵ (°C)⁻¹ e γB = 0,5·γA, foram preenchidos com 100% de seu volume inicial com um líquido com coeficiente de dilatação volumétrica γL = 5γA. Em um dado instante, ambos os recipientes foram submetidos à mesma variação de temperatura, ΔT = 100 °C. Nessa situação, os volumes de líquido transbordados, a partir dos recipientes A e B, VTA e VTB, são, respectivamente:",
+  "statementComplete": true
+ },
+ {
+  "number": 37,
+  "topicId": "fis_estatica",
+  "subject": "Física",
+  "chapter": "Hidrostática: Densidade e Pressão",
+  "title": "Pressão no fundo de coluna de água e de mercúrio",
+  "concept": "Lei de Stevin: P = P_atm + ρgh; a pressão depende da profundidade, não da forma do recipiente. Pré-requisito: converter g/cm³ em kg/m³.",
+  "steps": [
+   "Converta: ρ_água = 1.000 kg/m³ e ρ_mercúrio = 13.600 kg/m³.",
+   "No ponto P: P_P = 1 × 10⁵ + 1.000 · 10 · 10 = 2 × 10⁵ Pa.",
+   "No ponto A, imponha P_A = P_P: 1 × 10⁵ + 13.600 · 10 · h_A = 2 × 10⁵.",
+   "h_A = 1 × 10⁵ / 136.000 = 10/13,6 m (cerca de 0,74 m).",
+   "Alternativa E. A forma de tronco de cone do recipiente de mercúrio não interfere."
+  ],
+  "trap": "Esquecer a pressão atmosférica (dá P_P = 1 × 10⁵ e leva a A ou C) ou achar que o recipiente mais largo exige outra fórmula. Pelo paradoxo hidrostático, só a profundidade conta.",
+  "retrieval": [
+   "Por que a forma do recipiente não altera a pressão no fundo?",
+   "Quantas vezes o mercúrio é mais denso que a água?"
+  ],
+  "transfer": "Exercício autoral: a que profundidade, num lago de água, a pressão total é 3 × 10⁵ Pa (com P_atm = 1 × 10⁵ Pa e g = 10 m/s²)?",
+  "criteria": [
+   "ρgh = 2 × 10⁵ Pa.",
+   "h = 20 m."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "P_P = 1·10⁵ Pa; h_A = (20/13,6) m."
+   },
+   {
+    "id": "b",
+    "text": "P_P = 2·10⁵ Pa; h_A = (2/13,6) m."
+   },
+   {
+    "id": "c",
+    "text": "P_P = 1·10⁵ Pa; h_A = (10/13,6) m."
+   },
+   {
+    "id": "d",
+    "text": "P_P = 2·10⁵ Pa; h_A = (13,6/20) m."
+   },
+   {
+    "id": "e",
+    "text": "P_P = 2·10⁵ Pa; h_A = (10/13,6) m."
+   }
+  ],
+  "pages": [
+   14,
+   15
+  ],
+  "statement": "37. Os dois recipientes apresentados na figura a seguir estão completamente preenchidos com água e mercúrio, respectivamente. A pressão atmosférica, P_atm, em que estão localizados os recipientes, é 1·10⁵ Pa. Determine: a pressão total, P_P, no ponto P, localizado em uma altura h = 10 m no fundo do recipiente contendo água; e a altura, h_A, localizado o ponto A dentro do recipiente contendo mercúrio, de forma que a pressão total no ponto A, P_A, seja igual à pressão no ponto P, P_P. (Considere os seguintes dados: a densidade da água, ρ_água = 1 g·cm⁻³; a densidade do mercúrio, ρ_mercúrio = 13,6 g·cm⁻³; e que o módulo da aceleração da gravidade no local é g = 10 m·s⁻².)\n[Figura: à esquerda, recipiente retangular de água com altura h = 10 m e o ponto P no fundo; à direita, recipiente de mercúrio em forma de tronco de cone invertido (mais largo em cima), com o ponto A a uma profundidade h_A = ? abaixo da superfície.]",
+  "statementComplete": true
+ },
+ {
+  "number": 38,
+  "topicId": "fis_estatica",
+  "subject": "Física",
+  "chapter": "Hidrostática: Densidade e Pressão",
+  "title": "Profundidade medida pelo empuxo sobre ar aprisionado",
+  "concept": "Empuxo E = ρ_água · g · V_submerso; ar aprisionado a temperatura constante segue Boyle (PV = constante); P = P₀ + ρgh. Pré-requisito: articular hidrostática e gases.",
+  "steps": [
+   "Perto da superfície: E = 1.000 · 10 · 1,0 × 10⁻³ = 10 N, de acordo com a leitura. O ar ocupa 1,0 L a P₀ = 1,0 × 10⁵ Pa.",
+   "No fundo: E = 5,0 N, então o volume de ar caiu para 0,5 L (a água entra pela boca aberta e comprime o ar).",
+   "Boyle (temperatura constante): P₀V₀ = PV → P = 1,0 × 10⁵ · 1,0 / 0,5 = 2,0 × 10⁵ Pa.",
+   "Stevin: P − P₀ = ρgh → 1,0 × 10⁵ = 1.000 · 10 · h → h = 10 m.",
+   "Alternativa B."
+  ],
+  "trap": "Supor que o volume da garrafa (e não do ar) define o empuxo. Com a boca aberta, a água invade a garrafa e só o ar desloca água; é a compressão desse ar que reduz a leitura.",
+  "retrieval": [
+   "Por que a leitura do dinamômetro cai com a profundidade?",
+   "Que lei relaciona pressão e volume a temperatura constante?"
+  ],
+  "transfer": "Exercício autoral: no mesmo experimento, que leitura o dinamômetro marcaria a 30 m de profundidade?",
+  "criteria": [
+   "P = 4,0 × 10⁵ Pa, então V = 0,25 L.",
+   "E = 2,5 N."
+  ],
+  "difficulty": "hard",
+  "options": [
+   {
+    "id": "a",
+    "text": "5 m."
+   },
+   {
+    "id": "b",
+    "text": "10 m."
+   },
+   {
+    "id": "c",
+    "text": "50 m."
+   },
+   {
+    "id": "d",
+    "text": "100 m."
+   },
+   {
+    "id": "e",
+    "text": "1000 m."
+   }
+  ],
+  "pages": [
+   15
+  ],
+  "statement": "38. Um mergulhador decidiu usar uma garrafa de volume interno igual a 1,0 L e um dinamômetro (medidor de força) para avaliar a profundidade que ele alcançava em uma lagoa com base na medida do empuxo. Para isso, ele fixou a garrafa pela boca ao dinamômetro e a manteve totalmente imersa, com a boca virada para baixo, de modo a aprisionar o ar em seu interior. A figura a seguir mostra a situação descrita quando a garrafa está próxima à superfície. Considere que a massa da garrafa e a do ar dentro dela são desprezíveis, de modo que a força medida no dinamômetro corresponde ao empuxo exercido pela água na garrafa. O ar no interior da garrafa pode ser tratado como um gás ideal e sua pressão interna, quando imerso e próximo à superfície, é a pressão atmosférica, P₀ = 1,0 × 10⁵ Pa. Se, ao medir a força no dinamômetro próximo à superfície, o mergulhador encontrou um valor de 10,0 N e no ponto mais profundo do lago ele mediu 5,0 N, qual é a variação da profundidade alcançada? (Considere os dados: aceleração da gravidade g = 10,0 m/s²; a densidade da água e a temperatura da água na lagoa são constantes, sendo T = 27 °C.)\n[Figura: garrafa de boca para baixo presa pela boca a um dinamômetro de mostrador, debaixo d'água.]",
+  "statementComplete": true
+ },
+ {
+  "number": 39,
+  "topicId": "fis_ondulatoria",
+  "subject": "Física",
+  "chapter": "Ondas Estacionárias em Cordas",
+  "title": "Ressonância entre cordas do violão",
+  "concept": "Frequência fundamental de corda: f = v/(2L). Com a mesma corda (mesma tração e densidade), f é inversamente proporcional ao comprimento vibrante. Pré-requisito: entender ressonância como coincidência de frequências.",
+  "steps": [
+   "Ressonância: a sexta corda pressionada vibra na mesma frequência da quinta solta, 110 Hz.",
+   "Pressionada, a sexta corda tem 80% do comprimento: 0,8L.",
+   "Como f ∝ 1/L, f_pressionada / f_solta = L / (0,8L) = 1,25.",
+   "f_solta = 110 / 1,25 = 88 Hz.",
+   "Alternativa B. O comprimento de 0,65 m não é necessário para a resposta."
+  ],
+  "trap": "Multiplicar ao contrário (110 × 1,25 ≈ 137 Hz, que nem aparece) ou achar que encurtar a corda abaixa o som. Encurtar sobe a frequência, por isso a corda solta é mais grave.",
+  "retrieval": [
+   "Por que encurtar a corda torna o som mais agudo?",
+   "Qual dado do enunciado é dispensável?"
+  ],
+  "transfer": "Exercício autoral: se a sexta corda solta vibra a 82 Hz, em que fração do comprimento ela deve ser pressionada para soar a 110 Hz?",
+  "criteria": [
+   "L'/L = 82/110.",
+   "Cerca de 0,75, ou 75% do comprimento."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "80 Hz."
+   },
+   {
+    "id": "b",
+    "text": "88 Hz."
+   },
+   {
+    "id": "c",
+    "text": "100 Hz."
+   },
+   {
+    "id": "d",
+    "text": "110 Hz."
+   },
+   {
+    "id": "e",
+    "text": "120 Hz."
+   }
+  ],
+  "pages": [
+   16
+  ],
+  "statement": "39. Glaucius observou que, ao tocar a sexta corda (corda mais grossa) de seu violão, pressionada em uma posição do braço, a quinta corda começou a vibrar sem que ele a tocasse. Esse fenômeno é chamado ressonância e ocorre porque as duas cordas apresentam a mesma frequência de vibração. Assim, considere que todas as cordas soltas do violão possuem o mesmo comprimento, L = 0,65 m, e que a quinta corda solta oscila com frequência fundamental f = 110 Hz (correspondente a uma nota Lá). Se quando Glaucius verificou a ressonância, seu dedo pressionava a sexta corda de modo que o comprimento da corda vibrante ficou reduzido a 80% de seu comprimento original, qual seria a frequência fundamental de oscilação da sexta corda solta?",
+  "statementComplete": true
+ },
+ {
+  "number": 40,
+  "topicId": "fis_calorimetria",
+  "subject": "Física",
+  "chapter": "Calor Sensível e Calor Latente",
+  "title": "Potência de um gerador termoelétrico",
+  "concept": "Calor sensível Q = mcΔT; a energia convertida é a diferença entre o calor cedido pela fonte quente e o recebido pela fria; potência média P = E/Δt. Pré-requisito: converter volume de água em massa.",
+  "steps": [
+   "Massa de cada reservatório: 0,5 L de água = 500 g.",
+   "Calor cedido pelo quente: 500 · 4,0 · (80 − 74) = 12.000 J.",
+   "Calor recebido pelo frio: 500 · 4,0 · (18 − 15) = 6.000 J.",
+   "Energia elétrica gerada: 12.000 − 6.000 = 6.000 J em 10 min = 600 s.",
+   "Potência média: 6.000/600 = 10 W, alternativa C."
+  ],
+  "trap": "Usar só o calor cedido (12.000 J → 20 W, alternativa E) ou esquecer de converter minutos em segundos. A energia útil é a diferença entre os dois calores.",
+  "retrieval": [
+   "Por que a energia elétrica é a diferença entre os calores?",
+   "Como passar de 10 min para segundos?"
+  ],
+  "transfer": "Exercício autoral: qual o rendimento desse gerador (energia elétrica / calor retirado da fonte quente)?",
+  "criteria": [
+   "Rendimento = 6.000/12.000.",
+   "50%."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "5 W."
+   },
+   {
+    "id": "b",
+    "text": "8 W."
+   },
+   {
+    "id": "c",
+    "text": "10 W."
+   },
+   {
+    "id": "d",
+    "text": "12 W."
+   },
+   {
+    "id": "e",
+    "text": "20 W."
+   }
+  ],
+  "pages": [
+   16
+  ],
+  "statement": "40. Paloma e Bruno decidiram investigar a geração de eletricidade a partir de diferenças de temperatura, utilizando um gerador termoelétrico baseado em uma placa Peltier, operando em efeito Seebeck. A placa Peltier é um dispositivo semicondutor que, quando submetido a uma diferença de potencial entre seus polos, transfere calor de um lado para outro, mas também pode produzir energia elétrica quando seus lados são mantidos em temperaturas diferentes. Para o experimento, cada lado da placa foi colocado em contato térmico com um reservatório que contém 0,5 L de água, inicialmente a temperaturas T_Q,i = 80 °C (reservatório quente) e T_F,i = 15 °C (reservatório frio). Os reservatórios estavam isolados do restante do ambiente e trocavam calor apenas com o seu respectivo lado da placa. Após 10 minutos, as temperaturas medidas foram T_Q,f = 74 °C e T_F,f = 18 °C, respectivamente. Desprezando quaisquer perdas e considerando que a diferença entre o calor cedido pelo reservatório quente e o calor absorvido pelo frio tenha sido totalmente convertida em energia elétrica, determine a potência elétrica média dissipada em uma lâmpada ligada ao gerador. (Considere os dados: calor específico da água c = 4,0 J/g °C; densidade da água ρ = 1,0 g/cm³.)",
+  "statementComplete": true
+ },
+ {
+  "number": 41,
+  "topicId": "qui_estequiometria",
+  "subject": "Química",
+  "chapter": "Massa Atômica, Mol e Massa Molar",
+  "title": "Massa de oxigênio a partir do volume molar",
+  "concept": "Nas CNTP, 1 mol de gás ideal ocupa 22,4 L; n = V/22,4 e m = n · M. Pré-requisito: massa molar do O₂.",
+  "steps": [
+   "Quantidade de matéria: n = 4,48 / 22,4 = 0,2 mol.",
+   "Massa: m = 0,2 · 32 = 6,4 g.",
+   "Confira a ordem de grandeza: 4,48 L é um quinto do volume molar, então a massa é um quinto de 32 g.",
+   "Descarte 3,2 g (quem usa a massa do átomo, 16 g/mol) e 16 g (meio mol).",
+   "Alternativa C."
+  ],
+  "trap": "Usar 16 g/mol (massa molar do O, não do O₂) e chegar a 3,2 g, alternativa A.",
+  "retrieval": [
+   "Quanto ocupa 1 mol de gás nas CNTP?",
+   "Qual a diferença entre a massa molar de O e de O₂?"
+  ],
+  "transfer": "Exercício autoral: quantas moléculas de O₂ há nesse cilindro? Use 6,0 × 10²³ mol⁻¹.",
+  "criteria": [
+   "0,2 mol × 6,0 × 10²³.",
+   "1,2 × 10²³ moléculas."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "3,2 g."
+   },
+   {
+    "id": "b",
+    "text": "4,0 g."
+   },
+   {
+    "id": "c",
+    "text": "6,4 g."
+   },
+   {
+    "id": "d",
+    "text": "8,0 g."
+   },
+   {
+    "id": "e",
+    "text": "16,0 g."
+   }
+  ],
+  "pages": [
+   16,
+   17
+  ],
+  "statement": "41. Os cilindros de oxigênio são amplamente utilizados em hospitais para auxiliar pacientes com dificuldades respiratórias. Suponha que, durante o enchimento de um pequeno cilindro, um técnico verifique que ele contém 4,48 L de gás oxigênio (O₂) em condições normais de temperatura e pressão (CNTP). Sabendo que a massa molar do O₂ é 32 g/mol e que 1 mol de gás ocupa 22,4 L nas CNTP, determine a massa de oxigênio armazenada nesse cilindro.",
+  "statementComplete": true
+ },
+ {
+  "number": 42,
+  "topicId": "qui_oxirreducao",
+  "subject": "Química",
+  "chapter": "Processos de Oxirredução",
+  "title": "Antioxidantes se oxidam para reduzir radicais livres",
+  "concept": "Oxidação é perda de elétrons; redução é ganho. O agente redutor (o antioxidante) doa elétrons e se oxida. Pré-requisito: associar quem doa e quem recebe elétrons.",
+  "steps": [
+   "Leia o texto: os antioxidantes doam elétrons (ou átomos de hidrogênio) aos radicais livres.",
+   "Quem doa elétrons se oxida: o antioxidante é oxidado.",
+   "Quem recebe elétrons se reduz: o radical livre é reduzido e se estabiliza.",
+   "Descarte B (inverte os papéis), C (os radicais participam, recebendo elétrons), D e E (há transferência de elétrons, não hidrólise nem só ácido-base).",
+   "Alternativa A."
+  ],
+  "trap": "O nome 'antioxidante' sugere que ele não se oxida. É o contrário: ele se oxida no lugar das biomoléculas, protegendo-as.",
+  "retrieval": [
+   "O que acontece com quem doa elétrons numa reação redox?",
+   "Por que o antioxidante é chamado de agente redutor?"
+  ],
+  "transfer": "Exercício autoral: na reação Zn + Cu²⁺ → Zn²⁺ + Cu, identifique o agente redutor e a espécie reduzida.",
+  "criteria": [
+   "Zn perde elétrons: é o agente redutor.",
+   "Cu²⁺ ganha elétrons: é reduzido."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "os radicais livres sofrem redução ao receber elétrons dos antioxidantes, enquanto os antioxidantes são oxidados."
+   },
+   {
+    "id": "b",
+    "text": "os radicais livres sofrem oxidação ao doar elétrons aos antioxidantes, enquanto os antioxidantes são reduzidos."
+   },
+   {
+    "id": "c",
+    "text": "os antioxidantes sofrem oxidação, mas os radicais livres não participam de transferência de elétrons."
+   },
+   {
+    "id": "d",
+    "text": "tanto os radicais livres quanto os antioxidantes sofrem apenas processos de hidrólise, sem oxirredução."
+   },
+   {
+    "id": "e",
+    "text": "a reação ocorre sem transferência de elétrons, sendo apenas uma neutralização ácido-base."
+   }
+  ],
+  "pages": [
+   17
+  ],
+  "statement": "42. No organismo humano, processos metabólicos e a exposição a poluentes podem gerar radicais livres, espécies químicas altamente reativas que danificam células e tecidos. Substâncias conhecidas como antioxidantes, presentes em frutas, vegetais e vitaminas, atuam prevenindo esses danos, doando elétrons ou átomos de hidrogênio aos radicais livres. Esse fenômeno envolve reações de oxirredução, fundamentais para o equilíbrio químico das células. Diante desse contexto, é correto afirmar que:",
+  "statementComplete": true
+ },
+ {
+  "number": 43,
+  "topicId": "qui_equilibrio",
+  "subject": "Química",
+  "chapter": "Deslocamento de Equilíbrio",
+  "title": "CO₂ no solo e acidificação pelo princípio de Le Chatelier",
+  "concept": "Le Chatelier: aumentar a concentração de um reagente desloca o equilíbrio no sentido de consumi-lo; catalisador não altera a posição de equilíbrio. Pré-requisito: identificar reagentes e produtos na equação.",
+  "steps": [
+   "Equilíbrio: CO₂(g) + H₂O(l) ⇌ H₂CO₃(aq) ⇌ H⁺(aq) + HCO₃⁻(aq).",
+   "Mais CO₂ (reagente) desloca para a direita: forma-se mais H₂CO₃ e mais H⁺, o que acidifica o solo. É a alternativa B.",
+   "A erra: mais H⁺ (produto) desloca para a esquerda, consumindo HCO₃⁻.",
+   "C erra: menos CO₂ desloca para a esquerda e diminui a acidez.",
+   "D e E erram: catalisador acelera ida e volta igualmente e não muda a posição do equilíbrio. Alternativa B."
+  ],
+  "trap": "Atribuir ao catalisador efeito sobre o rendimento. Ele só faz o sistema chegar mais depressa ao mesmo equilíbrio.",
+  "retrieval": [
+   "Para que lado o equilíbrio vai quando se adiciona produto?",
+   "O que um catalisador muda num equilíbrio?"
+  ],
+  "transfer": "Exercício autoral: um agricultor aplica calcário (CaCO₃), que consome H⁺. Para que lado o equilíbrio se desloca e o que acontece com o pH?",
+  "criteria": [
+   "Consumir H⁺ desloca para a direita.",
+   "A acidez livre diminui e o pH sobe."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "O aumento da concentração de íons H⁺ no solo desloca o equilíbrio para a direita, favorecendo a formação de mais HCO₃⁻."
+   },
+   {
+    "id": "b",
+    "text": "A elevação da concentração de CO₂ no solo desloca o equilíbrio para a direita, aumentando a formação de ácido carbônico (H₂CO₃) e de íons H⁺, o que pode acidificar o solo."
+   },
+   {
+    "id": "c",
+    "text": "A diminuição da quantidade de CO₂ no solo favorece a formação de H₂CO₃ e o aumento da acidez do meio."
+   },
+   {
+    "id": "d",
+    "text": "A adição de um catalisador altera a posição do equilíbrio, aumentando a concentração de H⁺ e HCO₃⁻."
+   },
+   {
+    "id": "e",
+    "text": "A adição de um catalisador desloca o equilíbrio para a esquerda, aumentando a concentração de CO₂."
+   }
+  ],
+  "pages": [
+   17
+  ],
+  "statement": "43. Em solos agrícolas, o equilíbrio químico entre o dióxido de carbono dissolvido na água e os íons de carbonato e bicarbonato é essencial para a manutenção do pH e para a disponibilidade de nutrientes. Esse equilíbrio pode ser representado pela equação:\nCO₂(g) + H₂O(l) ⇌ H₂CO₃(aq) ⇌ H⁺(aq) + HCO₃⁻(aq)\nCom base nessa reação e nos princípios do equilíbrio químico, assinale a alternativa correta quanto aos fatores que podem alterar o equilíbrio no solo.",
+  "statementComplete": true
+ },
+ {
+  "number": 44,
+  "topicId": "qui_estequiometria",
+  "subject": "Química",
+  "chapter": "Separação de Misturas",
+  "title": "A 'cabeça' da destilação da cachaça",
+  "concept": "Na destilação fracionada, a fração que sai primeiro é a mais volátil, de menor ponto de ebulição. Pré-requisito: relacionar ponto de ebulição e ordem de saída.",
+  "steps": [
+   "Compare os pontos de ebulição: metanol 64,7 °C, etanol 78,4 °C, água 100 °C.",
+   "O mais volátil (menor ponto de ebulição) é o metanol, que se concentra na primeira fração.",
+   "O metanol é tóxico: pode causar cegueira e morte, como o enunciado lembra; por isso a 'cabeça' é descartada.",
+   "Descarte B (a água sai por último), C (o etanol é o produto desejado), D (não é isso que define a cabeça) e E (não voláteis ficam no resíduo, não no destilado).",
+   "Alternativa A."
+  ],
+  "trap": "Pensar que o etanol, por ser o álcool principal, sai primeiro. A ordem é decidida pelo ponto de ebulição, e o do metanol é o menor.",
+  "retrieval": [
+   "O que determina a ordem de saída na destilação fracionada?",
+   "Por que o metanol é perigoso?"
+  ],
+  "transfer": "Exercício autoral: numa mistura de acetona (56 °C) e água (100 °C), qual sai primeiro na destilação e por quê?",
+  "criteria": [
+   "Acetona, pelo menor ponto de ebulição.",
+   "Ela é mais volátil."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "metanol, que evapora primeiro."
+   },
+   {
+    "id": "b",
+    "text": "água, devido ao seu maior ponto de ebulição."
+   },
+   {
+    "id": "c",
+    "text": "etanol, tornando a bebida menos intoxicante."
+   },
+   {
+    "id": "d",
+    "text": "mistura azeotrópica de etanol e água, que se forma no processo."
+   },
+   {
+    "id": "e",
+    "text": "compostos não voláteis, como açúcares e sais, por permanecerem no resíduo da destilação."
+   }
+  ],
+  "pages": [
+   18
+  ],
+  "statement": "44. Em um processo artesanal de produção de cachaça, o caldo de cana é fermentado e posteriormente aquecido em um alambique para separação dos componentes voláteis. Durante a destilação fracionada, a primeira fração do destilado (\"cabeça\") deve ser descartada, pois seu consumo pode causar cegueira e até morte.\nA tabela a seguir mostra os pontos de ebulição dos principais compostos presentes na cachaça:\nMetanol: 64,7 °C\nEtanol: 78,4 °C\nÁgua: 100,0 °C\nConsiderando as informações apresentadas, o controle adequado da temperatura durante a destilação é essencial para garantir a qualidade e a segurança da bebida.\nNesse contexto, o produtor deve descartar a fração inicial do destilado, pois ela contém, predominantemente:",
+  "statementComplete": true
+ },
+ {
+  "number": 45,
+  "topicId": "qui_gases",
+  "subject": "Química",
+  "chapter": "Estudo dos Gases II",
+  "title": "Pressão manométrica no freezer",
+  "concept": "Transformação isocórica: P₁/T₁ = P₂/T₂, com temperaturas em kelvin. O manômetro mede a diferença entre a pressão interna e a externa. Pré-requisito: converter °C em K.",
+  "steps": [
+   "Converta: 27 °C = 300 K e −23 °C = 250 K.",
+   "Volume e quantidade de gás constantes: P₂ = 750 · 250/300 = 625 mmHg.",
+   "O manômetro marca P_interna − P_externa = 625 − 750 = −125 mmHg.",
+   "O sinal negativo indica pressão interna menor que a externa; é por isso que a porta 'gruda' depois de fechada.",
+   "Alternativa A."
+  ],
+  "trap": "Usar temperaturas em °C (dá razão negativa sem sentido físico) ou responder a pressão absoluta, 625 mmHg (alternativa E com sinal), em vez da manométrica.",
+  "retrieval": [
+   "Por que as temperaturas precisam estar em kelvin?",
+   "O que o manômetro mede, segundo o enunciado?"
+  ],
+  "transfer": "Exercício autoral: um pneu a 27 °C tem 30 psi de pressão absoluta. Qual a pressão absoluta a 57 °C, com volume constante?",
+  "criteria": [
+   "P₂ = 30 · 330/300.",
+   "33 psi."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "− 125."
+   },
+   {
+    "id": "b",
+    "text": "− 50."
+   },
+   {
+    "id": "c",
+    "text": "+ 4."
+   },
+   {
+    "id": "d",
+    "text": "+ 250."
+   },
+   {
+    "id": "e",
+    "text": "+ 625."
+   }
+  ],
+  "pages": [
+   18
+  ],
+  "statement": "45. Um freezer foi ligado numa residência em Campo Grande, onde a pressão atmosférica local é de 750 mmHg. Inicialmente, o ar no interior do freezer estava a uma temperatura de 27 °C, e a pressão exercida pelo ar nas paredes do freezer era igual à pressão externa (750 mmHg). Depois de algum tempo de funcionamento e com a porta hermeticamente fechada, a temperatura interna caiu para −23 °C. O dono então instalou um manômetro, que mede a diferença entre a pressão interna e a pressão ambiente (usa a pressão externa como referência).\nConsidere o ar como um gás ideal e que o volume e a quantidade de gás no interior do freezer permanecem constantes. Nessas condições, o valor (em mmHg) que o manômetro apresentará será de:",
+  "statementComplete": true
+ },
+ {
+  "number": 46,
+  "topicId": "geo_climatologia_socioambiental",
+  "subject": "Geografia",
+  "chapter": "Desafios Ambientais do Século XXI",
+  "title": "Savanização da Amazônia e aridez",
+  "concept": "Desmatamento e aquecimento reduzem a reciclagem de umidade pela floresta; passado um limiar, partes da Amazônia podem se converter em vegetação aberta (savanização). Pré-requisito: papel da evapotranspiração no regime de chuvas.",
+  "steps": [
+   "Identifique o tema: riscos combinados de mudança climática e mudança de uso da terra, na linha dos estudos de Carlos Nobre.",
+   "Lembre o mecanismo: menos floresta significa menos evapotranspiração, estação seca mais longa e mais fogo, o que enfraquece a floresta restante.",
+   "Isso leva ao risco de savanização e agrava a aridez em áreas já secas, como partes do Semiárido.",
+   "Descarte A (o aquecimento não expande geleiras, e o Sul não tem geleiras), B (eventos extremos aumentam), C (aquecimento rápido reduz biodiversidade) e D (o nível do mar sobe, por derretimento de gelo e expansão térmica).",
+   "Alternativa E."
+  ],
+  "trap": "Alternativas com aparência científica (D fala em evaporação dos oceanos) invertem o efeito. O aquecimento eleva o nível do mar.",
+  "retrieval": [
+   "Por que a floresta amazônica ajuda a produzir a própria chuva?",
+   "Que dois fatores elevam o nível do mar com o aquecimento?"
+  ],
+  "transfer": "Exercício autoral: relacione desmatamento na Amazônia e chuvas no Centro-Oeste e no Sudeste em três linhas.",
+  "criteria": [
+   "Menciona o transporte de umidade amazônica pelos 'rios voadores'.",
+   "Conclui que menos floresta tende a reduzir chuva em outras regiões."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "a expansão das geleiras nas áreas de maior altitude da Região Sul, devido ao aumento da umidade atmosférica."
+   },
+   {
+    "id": "b",
+    "text": "a diminuição da frequência de eventos climáticos extremos, como secas prolongadas e chuvas intensas, em todas as regiões do país."
+   },
+   {
+    "id": "c",
+    "text": "o aumento da biodiversidade em todos os biomas, pois as espécies se adaptam rapidamente às novas condições de temperatura."
+   },
+   {
+    "id": "d",
+    "text": "a redução do nível do mar no litoral brasileiro, causada pela maior evaporação da água dos oceanos."
+   },
+   {
+    "id": "e",
+    "text": "o risco de savanização de partes da Floresta Amazônica e o aumento da aridez em regiões já vulneráveis à seca."
+   }
+  ],
+  "pages": [
+   19
+  ],
+  "statement": "46. As mudanças climáticas representam um dos maiores desafios ambientais da atualidade, com consequências que afetam ecossistemas, economias e sociedades em todo o mundo. Carlos Nobre e colaboradores analisam os riscos associados ao uso da terra e às mudanças climáticas na Amazônia, destacando a necessidade de um novo paradigma de desenvolvimento sustentável para a região. Os impactos dessas transformações ambientais estendem-se para além da Amazônia, afetando outros biomas brasileiros, inclusive aqueles presentes em Mato Grosso do Sul.\nUma das principais consequências do aquecimento global e das mudanças no uso da terra para os ecossistemas brasileiros é:",
+  "statementComplete": true
+ },
+ {
+  "number": 47,
+  "topicId": "geo_fisica_brasil",
+  "subject": "Geografia",
+  "chapter": "Políticas Ambientais Brasileiras",
+  "title": "Unidades de conservação no SNUC",
+  "concept": "O SNUC (Lei 9.985/2000) divide as unidades em Proteção Integral (só uso indireto dos recursos) e Uso Sustentável (conciliam conservação e uso de parte dos recursos). Pré-requisito: exemplos de cada grupo.",
+  "steps": [
+   "Teste E: Reservas Extrativistas são de Uso Sustentável e existem para que populações tradicionais usem parte dos recursos de forma compatível com a conservação. Correto.",
+   "Teste A: Áreas de Proteção Ambiental admitem terras privadas e atividades econômicas sob regras; são justamente a categoria mais flexível.",
+   "Teste B: Proteção Integral admite só uso indireto (pesquisa, educação, visitação regrada), não uso direto.",
+   "Teste C: Estações Ecológicas e Reservas Biológicas não admitem turismo; a visitação é restrita a fins educacionais.",
+   "Teste D: a gestão pode ser federal, estadual, municipal e até privada (RPPN), como o próprio enunciado diz. Fica E."
+  ],
+  "trap": "C parece certa até a última palavra: 'turismo'. Nas categorias mais restritivas, só educação e pesquisa justificam a entrada.",
+  "retrieval": [
+   "Qual a diferença entre uso direto e indireto dos recursos?",
+   "Dê um exemplo de unidade de cada grupo."
+  ],
+  "transfer": "Exercício autoral: classifique Parque Nacional da Serra da Bodoquena e Reserva Particular do Patrimônio Natural (RPPN) no SNUC.",
+  "criteria": [
+   "Parque Nacional: Proteção Integral.",
+   "RPPN: Uso Sustentável na lei, mas com uso restrito na prática a pesquisa, turismo e educação."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "As Áreas de Proteção Ambiental, embora se insiram no grupo de Uso Sustentável, não permitem propriedades privadas nem atividades econômicas, sendo voltadas exclusivamente à preservação integral da biodiversidade."
+   },
+   {
+    "id": "b",
+    "text": "As Unidades de Proteção Integral, como os Parques Nacionais, permitem tanto o uso indireto quanto o direto dos recursos naturais, desde que esse uso não comprometa a biodiversidade."
+   },
+   {
+    "id": "c",
+    "text": "Nas Estações Ecológicas e nas Reservas Biológicas, o uso dos recursos naturais é indireto, e a visitação pública é permitida apenas para fins de educação ambiental, pesquisa científica e turismo."
+   },
+   {
+    "id": "d",
+    "text": "A gestão das Unidades de Conservação cabe apenas ao poder público federal, que detém a exclusividade na criação e administração desses espaços protegidos."
+   },
+   {
+    "id": "e",
+    "text": "As Unidades de Uso Sustentável, como as Reservas Extrativistas, têm por finalidade conciliar a conservação da natureza com o uso sustentável de parte dos seus recursos naturais pelas populações locais."
+   }
+  ],
+  "pages": [
+   19
+  ],
+  "statement": "47. No Brasil, as unidades de conservação são áreas naturais demarcadas e criadas pelo poder público com a finalidade de proteger e conservar a biodiversidade, as características culturais das populações originárias e seus patrimônios históricos e culturais. De acordo com a legislação brasileira, essas unidades podem ser classificadas em dois grandes grupos: as de proteção integral e as de uso sustentável (SNUC, 2000). A gestão desses espaços pode ser de responsabilidade da União, dos estados, dos municípios ou, ainda, de particulares. Em relação a essa constatação, assinale a alternativa correta.",
+  "statementComplete": true
+ },
+ {
+  "number": 48,
+  "topicId": "geo_economica_brasil",
+  "subject": "Geografia",
+  "chapter": "O Espaço Agrário Brasileiro",
+  "title": "Modernização conservadora da agricultura e o II PND",
+  "concept": "A modernização agrícola brasileira foi induzida pelo Estado (crédito rural subsidiado, pesquisa, programas de ocupação do Cerrado) e favoreceu médios e grandes produtores de grãos para exportação. Pré-requisito: noção de 'modernização conservadora'.",
+  "steps": [
+   "Identifique o processo descrito: expansão de grãos sobre o Cerrado, viabilizada por tecnologia e com produção intensiva.",
+   "Lembre que essa expansão dependeu do Estado: crédito rural, pesquisa agropecuária e programas para o Cerrado. O II PND (1975-1979) incluiu iniciativas como o Polocentro, voltado à ocupação produtiva do Cerrado.",
+   "Por isso B, que atribui ao II PND papel central com crédito, subsídios e pesquisa e aponta a orientação exportadora, é o gabarito.",
+   "Descarte A (houve forte planejamento estatal), C (a mecanização reduziu o emprego rural e não reduziu desigualdades), D (a prioridade não foi a agricultura familiar) e E (a modernização foi seletiva, não homogênea).",
+   "Alternativa B."
+  ],
+  "trap": "A alternativa E repete o vocabulário do enunciado (cerrado, pesquisa, desenvolvimento) e parece um resumo dele. O erro está em 'homogêneo': a modernização deixou de fora pequenos produtores e regiões inteiras.",
+  "retrieval": [
+   "Por que a modernização agrícola é chamada de conservadora?",
+   "Que efeito a mecanização teve sobre o emprego no campo?"
+  ],
+  "transfer": "Exercício autoral: cite duas consequências socioespaciais da modernização agrícola no Cerrado.",
+  "criteria": [
+   "Concentração fundiária ou êxodo rural.",
+   "Conversão de vegetação nativa e conflitos por terra e água."
+  ],
+  "difficulty": "hard",
+  "options": [
+   {
+    "id": "a",
+    "text": "a modernização da agricultura brasileira ocorreu de forma espontânea, sem planejamento do Estado, e foi conduzida pela iniciativa privada interessada na expansão das exportações e ampliação do capital."
+   },
+   {
+    "id": "b",
+    "text": "o II Plano Nacional de Desenvolvimento (PND) foi fundamental para a modernização da agricultura brasileira, ao estimular políticas de crédito rural, subsídios a insumos e pesquisas agropecuárias, consolidando um modelo produtivo voltado majoritariamente à exportação de grãos."
+   },
+   {
+    "id": "c",
+    "text": "o processo de mecanização do campo, intensificado a partir do governo JK, resultou no aumento do emprego rural e na redução das desigualdades sociais nas regiões agrícolas do Brasil, sobretudo no Nordeste."
+   },
+   {
+    "id": "d",
+    "text": "a modernização agrícola brasileira, ao priorizar a agricultura familiar, ampliou o acesso dos pequenos produtores às tecnologias modernas e ao crédito rural, garantindo a soberania alimentar do país."
+   },
+   {
+    "id": "e",
+    "text": "o avanço da fronteira agrícola no cerrado brasileiro representou um processo homogêneo de modernização, no qual o território incorporado recebeu as inovações técnicas e sociais, bem como o incentivo a pesquisas, essencial ao processo de desenvolvimento regional."
+   }
+  ],
+  "pages": [
+   19
+  ],
+  "statement": "48. O Matopiba é uma região formada pelo estado do Tocantins e partes dos estados do Maranhão, Piauí e Bahia, onde ocorreu forte expansão agrícola a partir da segunda metade da década de 1980, especialmente no cultivo de grãos (EMBRAPA, 2025). A expansão aconteceu sobre áreas de cerrado, sobretudo pastagens subutilizadas, e só foi possível por conta da disponibilidade de tecnologias que viabilizam os plantios nas condições locais. Os sistemas de produção são intensivos desde a implantação e buscam alta produtividade. Sobre o processo de modernização da agricultura no Brasil, é correto afirmar que:",
+  "statementComplete": true
+ },
+ {
+  "number": 49,
+  "topicId": "soc_trabalho_sociedade",
+  "subject": "Sociologia",
+  "chapter": "Precarização e Uberização do Trabalho",
+  "title": "Trabalho por plataformas segundo Ricardo Antunes",
+  "concept": "Uberização: trabalho mediado por plataformas, com riscos e custos transferidos ao trabalhador, gestão por algoritmo e ausência de vínculo formal. Pré-requisito: diferença entre autonomia formal e controle real.",
+  "steps": [
+   "Releia o enunciado: as plataformas transferem riscos e custos e mantêm o controle de processos, dados e remuneração.",
+   "Junte os traços: sem vínculo empregatício formal e com avaliação contínua por algoritmo, o trabalho se torna mais precário.",
+   "Isso corresponde à alternativa A.",
+   "Descarte B e D (não há mais direitos nem sindicatos fortalecidos), C (não são cooperativas igualitárias; a empresa controla a remuneração) e E (a jornada tende a se alongar para garantir renda).",
+   "Alternativa A."
+  ],
+  "trap": "O discurso de 'flexibilidade e autonomia' citado no enunciado pode levar a E. A questão o apresenta justamente como discurso, contraposto ao controle real exercido pela plataforma.",
+  "retrieval": [
+   "Que riscos a plataforma transfere ao trabalhador?",
+   "Como o algoritmo exerce controle sem um chefe presencial?"
+  ],
+  "transfer": "Exercício autoral: aponte uma semelhança e uma diferença entre o trabalho por aplicativo e o trabalho fabril do início do século XX.",
+  "criteria": [
+   "Semelhança: controle do ritmo e da remuneração por quem detém os meios.",
+   "Diferença: ausência de vínculo formal e gestão algorítmica."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "a intensificação da precarização das relações de trabalho, com trabalhadores submetidos à avaliação algorítmica contínua e à ausência de vínculos empregatícios formais."
+   },
+   {
+    "id": "b",
+    "text": "a consolidação de vínculos laborais mais estáveis, com ampliação dos direitos trabalhistas e previdenciários garantidos por lei."
+   },
+   {
+    "id": "c",
+    "text": "a formação de estruturas cooperativas autogeridas, baseadas na igualdade de remuneração e na partilha democrática dos lucros entre trabalhadores."
+   },
+   {
+    "id": "d",
+    "text": "o fortalecimento da organização sindical no setor de serviços digitais, ampliando a proteção social e as negociações coletivas."
+   },
+   {
+    "id": "e",
+    "text": "a redução da jornada de trabalho e do controle sobre o tempo dos trabalhadores, resultando em melhores condições de vida."
+   }
+  ],
+  "pages": [
+   20
+  ],
+  "statement": "49. O avanço da globalização e das tecnologias digitais transformou profundamente as relações de trabalho no século XXI. Plataformas digitais tornaram-se mediadoras entre consumidores e prestadores de serviços, reconfigurando vínculos laborais tradicionais. Sob o discurso da flexibilidade e da autonomia, emerge um novo perfil de trabalhador, que atua por meio de aplicativos e plataformas digitais. Ricardo Antunes (O privilégio da servidão: o novo proletariado de serviços na era digital. São Paulo: Boitempo, 2018.), em suas análises sobre o mundo do trabalho contemporâneo, destaca as contradições desse modelo produtivo, no qual as empresas-plataforma transferem riscos e custos operacionais aos trabalhadores, mantendo o controle sobre processos, dados e remuneração.\nCom base nesse cenário, é correto afirmar que uma característica do trabalho mediado por plataformas digitais no Brasil e no mundo é:",
+  "statementComplete": true
+ },
+ {
+  "number": 50,
+  "topicId": "geo_fisica_brasil",
+  "subject": "Geografia",
+  "chapter": "Domínios Morfoclimáticos",
+  "title": "Mosaico de ambientes do Pantanal sul-mato-grossense",
+  "concept": "O Pantanal é planície baixa e de pouca declividade, com clima tropical de verão chuvoso; as cheias lentas criam mosaico de cerrados não inundáveis, campos inundáveis e ambientes aquáticos. Pré-requisito: relação entre relevo plano e inundação.",
+  "steps": [
+   "Lembre o relevo: planície aluvial baixa, de altitudes modestas, cercada por planaltos.",
+   "Pouca declividade faz a água escoar devagar; por isso há inundação sazonal e ambientes que alternam cheia e seca.",
+   "O resultado é um mosaico: cerrados e cerradões nas partes mais altas, campos inundáveis e lagoas, rios e corixos. É a alternativa B.",
+   "Descarte A (não é planalto elevado), C (clima quente, sem geadas frequentes no verão), D (a declividade é baixa e o escoamento é lento) e E (há formações abertas, não só floresta densa).",
+   "Alternativa B."
+  ],
+  "trap": "D usa termos técnicos (declividade, escoamento) com sentido invertido. É a baixa declividade que explica as cheias prolongadas.",
+  "retrieval": [
+   "Por que a baixa declividade favorece cheias longas?",
+   "O que é um corixo?"
+  ],
+  "transfer": "Exercício autoral: explique por que a cheia no sul do Pantanal pode ocorrer meses depois do pico de chuvas no norte da bacia.",
+  "criteria": [
+   "A água percorre lentamente a planície de baixa declividade.",
+   "O pulso de inundação se desloca de norte para sul ao longo do rio Paraguai."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "trata-se de uma região de planaltos elevados, com altitude média superior a 800 metros, o que impede a ocorrência de inundações periódicas."
+   },
+   {
+    "id": "b",
+    "text": "os ecossistemas são caracterizados por: cerrados e cerradões sem alagamento periódico; campos inundáveis e diversos ambientes aquáticos como lagoas, rios e corixos."
+   },
+   {
+    "id": "c",
+    "text": "o clima é caracterizado por temperaturas baixas durante todo o ano, com ocorrência frequente de geadas mesmo no período de verão."
+   },
+   {
+    "id": "d",
+    "text": "a região apresenta alta declividade no sentido norte-sul, o que faz com que a água das chuvas escoe rapidamente em direção ao rio Paraguai."
+   },
+   {
+    "id": "e",
+    "text": "a vegetação é predominantemente composta por florestas tropicais densas, com ausência de formações abertas de cerrado ou campos naturais."
+   }
+  ],
+  "pages": [
+   20
+  ],
+  "statement": "50. O Pantanal é uma das maiores extensões úmidas contínuas do planeta e está localizado no centro da América do Sul, na bacia hidrográfica do Alto Paraguai. Com área de 138.183 km², sendo 65% de seu território de Mato Grosso do Sul e 35% em Mato Grosso, essa região é uma planície aluvial influenciada por quatro grandes biomas: Amazônia, Cerrado, Chaco e Mata Atlântica. Silva e Abdon, em estudos realizados pela Embrapa Pantanal, analisam a delimitação e as características das sub-regiões pantaneiras.\nSobre as características ambientais do Pantanal Sul-Mato-Grossense, é correto afirmar que:",
+  "statementComplete": true
+ },
+ {
+  "number": 51,
+  "topicId": "his_idade_antiga",
+  "subject": "História",
+  "chapter": "Antiguidade Clássica: o Mundo Grego",
+  "title": "Quem era cidadão em Atenas",
+  "concept": "Na democracia ateniense, a cidadania era restrita a homens adultos livres, filhos de pais atenienses; mulheres, estrangeiros (metecos) e escravizados ficavam excluídos. Pré-requisito: distinguir democracia direta de cidadania universal.",
+  "steps": [
+   "Lembre os critérios: ser homem, livre, adulto e nascido de família ateniense (a partir de Péricles, de pai e mãe atenienses).",
+   "Cidadãos votavam e participavam da Eclésia diretamente.",
+   "A alternativa B traduz esses critérios.",
+   "Descarte A e C (mulheres, estrangeiros e escravizados não votavam), D (após Clístenes, o critério não era a renda) e E (a participação era real e direta).",
+   "Alternativa B."
+  ],
+  "trap": "Confundir a Atenas de Clístenes com regimes censitários anteriores (como o de Sólon), em que a renda definia direitos. A democracia clássica se baseava na origem, não na riqueza.",
+  "retrieval": [
+   "Quais grupos estavam excluídos da cidadania ateniense?",
+   "O que era a Eclésia?"
+  ],
+  "transfer": "Exercício autoral: compare em duas linhas a cidadania ateniense e a cidadania na Constituição brasileira de 1988.",
+  "criteria": [
+   "Atenas: restrita por sexo, condição livre e origem.",
+   "1988: ampliada, com voto universal para maiores de 16 anos."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "homens, mulheres, estrangeiros e escravos eram considerados cidadãos plenos, podendo exercer os direitos políticos."
+   },
+   {
+    "id": "b",
+    "text": "a cidadania era restrita a homens livres nascidos na cidade, tendo direito de votar e de participar da vida política."
+   },
+   {
+    "id": "c",
+    "text": "estrangeiros e metecos tinham direitos políticos iguais aos cidadãos, inclusive os direitos políticos."
+   },
+   {
+    "id": "d",
+    "text": "a cidadania e o exercício de direitos políticos era baseada na riqueza pessoal, sem relação com a nacionalidade."
+   },
+   {
+    "id": "e",
+    "text": "a cidadania era simbólica e não conferia participação política. Nesse sentido, o cidadão ateniense votava, independente de sua classe social."
+   }
+  ],
+  "pages": [
+   20
+  ],
+  "statement": "51. Na Grécia Antiga, especialmente em Atenas, a participação política era considerada um dos pilares da vida pública. Sobre o conceito de cidadania ateniense, é correto afirmar que:",
+  "statementComplete": true
+ },
+ {
+  "number": 52,
+  "topicId": "his_brasil_imperio",
+  "subject": "História",
+  "chapter": "Brasil Império: o Período Regencial (1831-1840)",
+  "title": "A Revolta dos Malês em Salvador (1835)",
+  "concept": "Levante de africanos muçulmanos, escravizados e libertos, em Salvador, em janeiro de 1835, durante o Ramadã. Pré-requisito: diferenciar as revoltas regenciais por grupo social e objetivo.",
+  "steps": [
+   "Identifique os sujeitos: africanos islamizados (malê vem de imale, muçulmano em iorubá), escravizados e libertos, sobretudo nagôs e haussás.",
+   "Identifique os objetivos: fim da escravidão para os africanos e liberdade religiosa diante da repressão ao islã.",
+   "Isso é a alternativa C.",
+   "Descarte A (não eram mulatos libertos contra Portugal), B e E (exageros e anacronismos: expulsar jesuítas, que já não estavam no Brasil; eliminar indígenas) e D (não há proposta republicana; e a liderança incluía libertos).",
+   "Alternativa C."
+  ],
+  "trap": "D soa plausível porque fala em escravizados e abolição, mas acrescenta 'implantar a república', objetivo de outras revoltas regenciais (como a Farroupilha), não da dos Malês.",
+  "retrieval": [
+   "Por que a revolta foi marcada para o Ramadã?",
+   "Que efeito a revolta teve sobre a vigilância de africanos libertos em Salvador?"
+  ],
+  "transfer": "Exercício autoral: diferencie, em uma linha cada, os grupos sociais da Revolta dos Malês e da Cabanagem.",
+  "criteria": [
+   "Malês: africanos muçulmanos escravizados e libertos, em Salvador.",
+   "Cabanagem: população pobre do Pará (indígenas, mestiços, ribeirinhos)."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "foi uma revolta conduzida por mulatos libertos contra a dominação portuguesa, que buscavam igualdade política com os brancos e o apoio do Império para abolir o tráfico negreiro."
+   },
+   {
+    "id": "b",
+    "text": "caracterizou-se como uma insurreição de libertação cujo propósito incluía escravizar brancos, destruir igrejas católicas, expulsar jesuítas e padres e exilar membros da família real."
+   },
+   {
+    "id": "c",
+    "text": "foi articulado por africanos islamizados, que organizaram uma forma de levante cujos principais objetivos eram o fim da escravidão e a liberdade de praticar sua religião."
+   },
+   {
+    "id": "d",
+    "text": "foi liderada por africanos escravizados, que lutaram pela abolição. Os insurgentes pretendiam confiscar bens dos brancos, acabar com a monarquia e implantar a república no Brasil."
+   },
+   {
+    "id": "e",
+    "text": "foi inspirado pela Revolução Haitiana; tinha como objetivo pôr fim à escravidão no Brasil, eliminar brancos e indígenas, derrubar a monarquia e assumir o controle político do País."
+   }
+  ],
+  "pages": [
+   20
+  ],
+  "statement": "52. A Revolta dos Malês, ocorrida durante o período regencial em 1835, foi um dos mais expressivos levantes no Brasil monárquico. Esse movimento foi importante pois:",
+  "statementComplete": true
+ },
+ {
+  "number": 53,
+  "topicId": "his_guerra_fria_contemporaneo",
+  "subject": "História",
+  "chapter": "Guerra Fria",
+  "title": "Doutrina Truman e Plano Marshall como contenção",
+  "concept": "Política de contenção: os EUA apoiaram política e economicamente países ameaçados pelo avanço comunista. Pré-requisito: distinguir ajuda econômica de finalidade política.",
+  "steps": [
+   "Doutrina Truman (1947): compromisso dos EUA de apoiar 'povos livres' contra pressões comunistas, começando por Grécia e Turquia.",
+   "Plano Marshall (1948): ajuda econômica à reconstrução da Europa Ocidental, que fortalecia economias capitalistas e reduzia o apelo comunista.",
+   "Ambos servem à contenção e à formação do bloco capitalista sob liderança dos EUA: alternativa B.",
+   "Descarte A (havia finalidade ideológica explícita), C (não foi da ONU), D (aprofundaram a bipolaridade; a OTAN surgiu em 1949) e E (a URSS recusou o plano e criou o Comecon).",
+   "Alternativa B."
+  ],
+  "trap": "A apresenta o Plano Marshall só como ajuda humanitária. O financiamento tinha condição política: integrar a Europa Ocidental à órbita norte-americana.",
+  "retrieval": [
+   "Qual foi a resposta soviética ao Plano Marshall?",
+   "Que países motivaram a Doutrina Truman?"
+  ],
+  "transfer": "Exercício autoral: explique por que a ajuda econômica foi uma arma da Guerra Fria.",
+  "criteria": [
+   "A recuperação econômica reduzia a adesão ao comunismo.",
+   "Criava dependência e alinhamento com os EUA."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "iniciativas de cooperação econômica internacional, desvinculadas de interesses políticos ou ideológicos."
+   },
+   {
+    "id": "b",
+    "text": "medidas de contenção do avanço comunista na Europa e de fortalecimento do bloco capitalista sob a direção norte-americana."
+   },
+   {
+    "id": "c",
+    "text": "políticas de reconstrução europeia lideradas pelas Nações Unidas, com financiamento conjunto dos países aliados."
+   },
+   {
+    "id": "d",
+    "text": "tentativas de restabelecer o equilíbrio de poder entre o Ocidente e o Oriente, evitando a formação de alianças militares contrárias."
+   },
+   {
+    "id": "e",
+    "text": "programas multilaterais de reconstrução econômica sob direção soviética, voltados à integração e ao fortalecimento dos países do Leste Europeu."
+   }
+  ],
+  "pages": [
+   20,
+   21
+  ],
+  "statement": "53. O cenário internacional do pós-Segunda Guerra Mundial foi marcado pela consolidação de uma ordem bipolar entre Estados Unidos e União Soviética. Nesse contexto, a Doutrina Truman (1947) e o Plano Marshall (1948) representaram:",
+  "statementComplete": true
+ },
+ {
+  "number": 54,
+  "topicId": "his_moderna_iluminismo",
+  "subject": "História",
+  "chapter": "Vida Urbana e Renascimento Cultural",
+  "title": "Maquiavel e a autonomia da política",
+  "concept": "Em O Príncipe (1513), Maquiavel separa a política da moral cristã: o governante age segundo a realidade efetiva das coisas, com virtù diante da fortuna. Pré-requisito: contexto do Renascimento italiano.",
+  "steps": [
+   "Leia o enunciado: manter o poder e o Estado, usando os meios necessários conforme as circunstâncias.",
+   "Isso é pragmatismo político: a ação se mede pelo resultado e pela adequação à realidade, não por ideais absolutos.",
+   "Alternativa C.",
+   "Descarte A (Maquiavel separa a política da moral, não a subordina), B e D (justiça divina, tradição feudal e dogmas da Igreja são o oposto do seu realismo) e E (ele prefere ser temido a ser amado, se não puder ser os dois).",
+   "Alternativa C."
+  ],
+  "trap": "Reduzir Maquiavel ao slogan 'os fins justificam os meios' e escolher uma alternativa moralista por reação. A questão pede a concepção do autor, que é a autonomia da política.",
+  "retrieval": [
+   "O que são virtù e fortuna em Maquiavel?",
+   "Por que se diz que ele funda a ciência política moderna?"
+  ],
+  "transfer": "Exercício autoral: explique em duas linhas por que, para Maquiavel, é melhor ser temido do que amado quando não se pode ser os dois.",
+  "criteria": [
+   "O amor depende da vontade dos súditos, que muda.",
+   "O temor depende do governante, que o controla."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "A política deve subordinar-se à moral e à ética."
+   },
+   {
+    "id": "b",
+    "text": "O poder deve basear-se na virtude cívica e na justiça divina."
+   },
+   {
+    "id": "c",
+    "text": "A ação política exige pragmatismo e adequação à realidade."
+   },
+   {
+    "id": "d",
+    "text": "O príncipe ideal deve ser guiado pela tradição feudal e pelos dogmas da igreja."
+   },
+   {
+    "id": "e",
+    "text": "O príncipe deve governar com afetividade, para manter o apoio popular."
+   }
+  ],
+  "pages": [
+   21
+  ],
+  "statement": "54. Em O Príncipe, Maquiavel afirma que a principal obrigação de um governante é manter o poder e a segurança do Estado. Para atingir seus objetivos, ele deve ser capaz de usar qualquer meio necessário, mesmo que moralmente questionável, agindo conforme as circunstâncias e não segundo ideais absolutos. Que alternativa define corretamente essa concepção?",
+  "statementComplete": true
+ },
+ {
+  "number": 55,
+  "topicId": "his_moderna_iluminismo",
+  "subject": "História",
+  "chapter": "Iluminismo",
+  "title": "Separação de poderes em Montesquieu",
+  "concept": "Em O Espírito das Leis (1748), Montesquieu propõe dividir as funções do Estado para que 'o poder freie o poder' e a liberdade seja preservada. Pré-requisito: crítica iluminista ao absolutismo.",
+  "steps": [
+   "Parta do diagnóstico do enunciado: poder concentrado leva ao despotismo.",
+   "A solução é distribuir as funções (legislar, executar, julgar) entre instâncias que se limitem mutuamente.",
+   "A finalidade é o equilíbrio e a liberdade dos cidadãos: alternativa A.",
+   "Descarte B e E (hierarquia centralizada e vontade do soberano negam a proposta), C (nenhum poder recebe supremacia absoluta) e D (absolutismo ilustrado concentra o poder).",
+   "Alternativa A."
+  ],
+  "trap": "C parece democrática por exaltar o Legislativo, mas dar supremacia a um poder recria a concentração que Montesquieu combatia.",
+  "retrieval": [
+   "Que três funções do Estado Montesquieu distingue?",
+   "Qual a relação entre separação de poderes e liberdade?"
+  ],
+  "transfer": "Exercício autoral: dê um exemplo do sistema de freios e contrapesos na Constituição brasileira.",
+  "criteria": [
+   "Cita um mecanismo real, como veto presidencial, derrubada de veto ou controle de constitucionalidade.",
+   "Explica qual poder limita qual."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "Assegurar equilíbrio entre as esferas do poder político, evitando que qualquer uma delas exerça autoridade ilimitada e, assim, preservar a liberdade dos cidadãos."
+   },
+   {
+    "id": "b",
+    "text": "Estabelecer hierarquia funcional entre Executivo, Legislativo e Judiciário, permitindo que o poder real coordene de modo centralizado as decisões estatais."
+   },
+   {
+    "id": "c",
+    "text": "Evitar conflitos entre as instituições, concedendo supremacia ao poder Legislativo como único guardião das leis e representante da vontade popular."
+   },
+   {
+    "id": "d",
+    "text": "Defender o absolutismo ilustrado, em que o monarca, embora limitado por conselheiros, concentra em si as funções essenciais do Estado."
+   },
+   {
+    "id": "e",
+    "text": "Organizar o governo em torno da vontade do soberano, suprimindo a autonomia dos poderes em nome da eficiência administrativa."
+   }
+  ],
+  "pages": [
+   21
+  ],
+  "statement": "55. No contexto do século XVIII, Montesquieu, em O Espírito das Leis (1748), analisou os diferentes regimes políticos e observou que a concentração de poder em uma única autoridade favorecia o despotismo. A partir dessa reflexão, propôs a divisão das funções do Estado entre diferentes instâncias. Segundo essa teoria, qual é a finalidade principal dessa separação?",
+  "statementComplete": true
+ },
+ {
+  "number": 56,
+  "topicId": "soc_movimentos_sociais",
+  "subject": "Sociologia",
+  "chapter": "Movimentos Sociais Clássicos e Contemporâneos",
+  "title": "Função histórica dos movimentos sociais",
+  "concept": "Movimentos sociais são ações coletivas organizadas que contestam desigualdades e reivindicam mudanças políticas, econômicas ou culturais. Pré-requisito: diferenciar ação coletiva política de associação recreativa.",
+  "steps": [
+   "Defina o conceito: ação coletiva, relativamente organizada e duradoura, que questiona uma situação considerada injusta.",
+   "Exemplos: movimento operário, feminista, negro, indígena, ambientalista.",
+   "Alternativa B traduz essa função.",
+   "Descarte A (eles contestam normas), C (não visam entretenimento), D (ampliam a participação política) e E (costumam dar visibilidade a grupos marginalizados, não à elite).",
+   "Alternativa B."
+  ],
+  "trap": "Achar que 'apolítico' é qualidade de movimento social (D). Mesmo sem partido, eles disputam decisões políticas.",
+  "retrieval": [
+   "Dê dois exemplos de movimentos sociais contemporâneos no Brasil.",
+   "Que diferença há entre movimento social e partido político?"
+  ],
+  "transfer": "Exercício autoral: escolha um movimento social e indique a desigualdade que ele contesta e uma conquista associada a ele.",
+  "criteria": [
+   "Nomeia o movimento e a desigualdade de forma coerente.",
+   "Cita uma conquista real, como lei, política pública ou direito reconhecido."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "Movimentos sociais são aqueles que reproduzem as normas existentes sem realização de mudanças."
+   },
+   {
+    "id": "b",
+    "text": "Movimentos sociais surgem para contestar desigualdades e promover mudanças políticas, econômicas ou culturais."
+   },
+   {
+    "id": "c",
+    "text": "Movimentos sociais são formas organizadas de ação coletiva voltadas ao entretenimento popular e diversão."
+   },
+   {
+    "id": "d",
+    "text": "Movimentos sociais não incentivam a participação da população nas decisões políticas, visto que devem ser apolíticos."
+   },
+   {
+    "id": "e",
+    "text": "Movimentos sociais constituem um instrumento de visibilidade de grupos historicamente mais representativos da elite social."
+   }
+  ],
+  "pages": [
+   21
+  ],
+  "statement": "56. Os movimentos sociais desempenham papel central na transformação política e cultural. Qual alternativa apresenta corretamente sua função histórica?",
+  "statementComplete": true
+ },
+ {
+  "number": 57,
+  "topicId": "his_brasil_colonia",
+  "subject": "História",
+  "chapter": "A Montagem da Colonização",
+  "title": "Catequese e imposição cultural a partir da Carta de Caminha",
+  "concept": "A colonização portuguesa articulou exploração econômica e conversão religiosa; os jesuítas, chegados em 1549, conduziram a catequese e os aldeamentos. Pré-requisito: ler a Carta como fonte do olhar europeu.",
+  "steps": [
+   "Leia a Carta: Caminha vê os indígenas como 'sem crença' e prontos a receber 'qualquer marca que lhes quiserem dar'.",
+   "Esse olhar já anuncia o projeto de conversão: a cultura nativa é tratada como vazio a preencher.",
+   "A consequência histórica foi a imposição da religião católica e da cultura europeia, com os jesuítas como agentes: alternativa C.",
+   "Descarte A (não houve preservação das culturas pela metrópole; o Dia dos Povos Indígenas é recente), B (houve conflitos e violência), D (indígenas também foram escravizados) e E (centenas de línguas indígenas são faladas hoje).",
+   "Alternativa C."
+  ],
+  "trap": "B usa o tom amistoso da Carta como prova de convivência pacífica. O documento expressa a visão do colonizador e antecede a violência da conquista.",
+  "retrieval": [
+   "Que trecho da Carta indica o projeto de conversão?",
+   "Quando os jesuítas chegaram ao Brasil e com quem?"
+  ],
+  "transfer": "Exercício autoral: aponte um limite da Carta de Caminha como fonte sobre os povos indígenas.",
+  "criteria": [
+   "É o olhar de um europeu que não entendia a língua nem a cultura nativas.",
+   "Atribui ausência de crença por desconhecimento."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "a observação e a manutenção das culturas e religiões indígenas por parte da metrópole, como se pode observar pela criação do Dia dos Povos Indígenas."
+   },
+   {
+    "id": "b",
+    "text": "a ausência de conflitos entre europeus e nativos, como se pode observar pela amizade, respeito e fusão dos povos, expressos na Carta."
+   },
+   {
+    "id": "c",
+    "text": "a imposição da cultura e da religião católica aos povos indígenas como método colonial, como se pode observar pelo posterior envio dos jesuítas."
+   },
+   {
+    "id": "d",
+    "text": "a escravidão exclusivamente negra africana, como se pode observar pela inexistência de experiências escravistas e senzalas de indígenas."
+   },
+   {
+    "id": "e",
+    "text": "a eliminação completa das línguas indígenas, como se pode observar pelo idioma português como único a ser falado no Brasil atualmente."
+   }
+  ],
+  "pages": [
+   21
+  ],
+  "statement": "57. Leia a seguir o trecho da Carta de Pero Vaz de Caminha, escrita para dar notícias ao rei de Portugal acerca da chegada da esquadra comandada por Cabral, em 1500. O trecho refere-se ao ponto de vista de Caminha sobre a população indígena contactada, que é descrita por ele como:\n\"Parece-me gente de tal inocência que, se nós entendêssemos a sua fala e eles a nossa, eles se tornariam logo cristãos, visto que não aparentam ter nem conhecer crença alguma. Portanto, se os degredados que vão ficar aqui aprenderem bem a sua fala e só entenderem, não duvido que eles, de acordo com a santa intenção de Vossa Alteza, se tornem cristãos e passem a crer na nossa santa fé. Isso há de agradar a Nosso Senhor, porque certamente essa gente é boa e de bela simplicidade. E poderá ser facilmente impressa neles qualquer marca que lhes quiserem dar, já que Nosso Senhor lhes deu bons corpos e bons rostos, como a bons homens. E creio que não foi sem razão o fato de Ele nos ter trazido até aqui.\"\n(Carta a el-Rei Dom Manoel, 1/5/1500.)\nA conquista do território posteriormente denominado Brasil, por parte de Portugal, gerou profundas transformações culturais nas populações originárias. Entre as consequências desse processo, está/estão:",
+  "statementComplete": true
+ },
+ {
+  "number": 58,
+  "topicId": "his_moderna_iluminismo",
+  "subject": "História",
+  "chapter": "Absolutismo",
+  "title": "Revoluções inglesas como primeira revolução burguesa",
+  "concept": "As revoluções inglesas do século XVII limitaram o poder real, afirmaram o Parlamento e criaram condições institucionais para a burguesia e a economia de mercado. Pré-requisito: diferença entre revolução burguesa e mudança de dinastia.",
+  "steps": [
+   "Situe o processo: Revolução Puritana (1640-1649, com a execução de Carlos I e a república de Cromwell), Restauração (1660) e Revolução Gloriosa (1688-1689).",
+   "O resultado foi a monarquia parlamentar, com a Declaração de Direitos de 1689 limitando o rei.",
+   "A burguesia e a gentry ganharam peso político e garantias à propriedade: por isso o conjunto é chamado de primeira revolução burguesa.",
+   "Descarte A, C e D (não são classificações correntes desse processo) e B (o movimento foi antiabsolutista).",
+   "Alternativa E."
+  ],
+  "trap": "O enunciado fala em 'restauração da monarquia' e pode sugerir revolução absolutista. A monarquia que sai de 1688 é limitada pelo Parlamento, o contrário do absolutismo. (A restauração dos Stuart foi em 1660; 1688 é a Revolução Gloriosa.)",
+  "retrieval": [
+   "O que a Declaração de Direitos de 1689 garantiu ao Parlamento?",
+   "Por que o processo é chamado de burguês?"
+  ],
+  "transfer": "Exercício autoral: compare em duas linhas o resultado da Revolução Gloriosa e o da Revolução Francesa quanto à monarquia.",
+  "criteria": [
+   "Inglaterra: a monarquia permanece, limitada pelo Parlamento.",
+   "França: a monarquia é abolida em 1792."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "Revolução Urbana."
+   },
+   {
+    "id": "b",
+    "text": "Revolução Absolutista."
+   },
+   {
+    "id": "c",
+    "text": "Revolução Anglicana."
+   },
+   {
+    "id": "d",
+    "text": "Revolução Comercial."
+   },
+   {
+    "id": "e",
+    "text": "Revolução Burguesa."
+   }
+  ],
+  "pages": [
+   22
+  ],
+  "statement": "58. A Revolução Inglesa de 1640 (Revolução Puritana), que culminou na restauração da monarquia, em 1688 (Revolução Gloriosa), é considerada como a primeira:",
+  "statementComplete": true
+ },
+ {
+  "number": 59,
+  "topicId": "his_brasil_imperio",
+  "subject": "História",
+  "chapter": "Brasil Império: Segundo Reinado (1840-1889)",
+  "title": "Os Terena na Guerra do Paraguai",
+  "concept": "Povos indígenas do sul do antigo Mato Grosso, como Terena, Kinikinau e Kadiwéu, atuaram ao lado do Império na Guerra do Paraguai, em combate e como guias; essa participação ficou por muito tempo à margem da historiografia. Pré-requisito: o conflito no território do atual Mato Grosso do Sul.",
+  "steps": [
+   "Lembre o teatro de guerra: o Paraguai invadiu o sul de Mato Grosso em 1864-1865, região de povos como os Terena.",
+   "Estudos recentes recuperam a atuação indígena: combatentes, guias, vigias de fronteira; e essa memória foi silenciada nas narrativas tradicionais.",
+   "Alternativa B.",
+   "Descarte A (Guerra Guasu é o nome guarani usado no Paraguai, não uma expressão do movimento indígena brasileiro), C e D (houve participação direta e há registros e memórias) e E (os Kadiwéu lutaram ao lado do Brasil; 'brasiguaio' designa migrantes brasileiros no Paraguai no século XX).",
+   "Alternativa B."
+  ],
+  "trap": "E traz um termo conhecido, brasiguaios, deslocado de época e sentido. O nome designa brasileiros que migraram para o Paraguai a partir dos anos 1970.",
+  "retrieval": [
+   "Por que o sul de Mato Grosso foi palco da guerra?",
+   "De que lado lutaram os Kadiwéu?"
+  ],
+  "transfer": "Exercício autoral: explique por que a participação indígena pode ter sido silenciada na historiografia tradicional da guerra.",
+  "criteria": [
+   "A historiografia tradicional privilegiou chefes militares, Estado e diplomacia.",
+   "Fontes indígenas eram orais e pouco consideradas como documento."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "A expressão Guerra Guasu é usada pelo movimento indígena para enfatizar o protagonismo guarani no conflito."
+   },
+   {
+    "id": "b",
+    "text": "Povos indígenas como os Terena, do antigo Mato Grosso, tiveram participação ativa, seja no combate, seja como guias e vigias de fronteira, embora sua contribuição tenha sido muitas vezes silenciada."
+   },
+   {
+    "id": "c",
+    "text": "Durante a Guerra, os indígenas não participaram diretamente dos conflitos, mas foram realocados de suas terras para não atrapalharem os conflitos."
+   },
+   {
+    "id": "d",
+    "text": "Apesar das teorias, não existem memórias ou registros confirmados da participação de povos indígenas na Guerra, pois aquelas populações originárias foram exterminadas."
+   },
+   {
+    "id": "e",
+    "text": "Os indígenas Kadiwéu, presentes no antigo Mato Grosso, aliaram-se aos paraguaios contra o exército do Império de D. Pedro II e ficaram conhecidos como brasiguaios."
+   }
+  ],
+  "pages": [
+   22
+  ],
+  "statement": "59. A Guerra do Paraguai (1864-1870), também chamada de Guerra Guasu (Guerra Grande), envolveu o Paraguai contra a Tríplice Aliança (Brasil, Argentina e Uruguai). Embora tradicionalmente os historiadores destaquem os aspectos militares, políticos e diplomáticos, há estudos recentes que recuperam também a participação de povos indígenas nesse conflito. Com base nisso, assinale a alternativa correta.",
+  "statementComplete": true
+ },
+ {
+  "number": 60,
+  "topicId": "his_moderna_iluminismo",
+  "subject": "História",
+  "chapter": "América Espanhola",
+  "title": "Potosí e o início da mineração colonial",
+  "concept": "A prata de Potosí (Alto Peru, atual Bolívia), explorada a partir de 1545, foi o primeiro grande polo minerador da América e abasteceu o mercantilismo europeu. Pré-requisito: cronologia da mineração colonial espanhola e portuguesa.",
+  "steps": [
+   "Lembre a cronologia: Potosí em 1545; Zacatecas, no México, logo depois; o ouro de Minas Gerais só no fim do século XVII.",
+   "Potosí usou trabalho indígena compulsório (a mita) e se tornou símbolo da drenagem de riquezas descrita por Galeano.",
+   "Alternativa A.",
+   "Descarte B (Ouro Preto é do ciclo do ouro, cerca de 150 anos depois), C, D e E (não são os marcos iniciais da mineração colonial; o Atacama é associado ao salitre e ao cobre em períodos posteriores).",
+   "Alternativa A."
+  ],
+  "trap": "Pensar em Ouro Preto por ser o caso brasileiro mais estudado. A pergunta é sobre o início da mineração na América Latina, e Potosí é bem anterior.",
+  "retrieval": [
+   "O que era a mita?",
+   "Em que século começa a mineração de ouro em Minas Gerais?"
+  ],
+  "transfer": "Exercício autoral: relacione a prata de Potosí com a inflação na Europa do século XVI em duas linhas.",
+  "criteria": [
+   "A entrada maciça de metal aumentou a moeda em circulação.",
+   "Os preços subiram (a chamada revolução dos preços)."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "Potosí, na atual Bolívia, com a extração de prata."
+   },
+   {
+    "id": "b",
+    "text": "Ouro Preto, no Brasil, com a extração de ouro."
+   },
+   {
+    "id": "c",
+    "text": "Tunja, na atual Colômbia, com a extração de prata."
+   },
+   {
+    "id": "d",
+    "text": "Deserto do Atacama, no atual Chile, com a extração de prata."
+   },
+   {
+    "id": "e",
+    "text": "Nambija, no atual Equador, com a extração de ouro."
+   }
+  ],
+  "pages": [
+   22
+  ],
+  "statement": "60. Eduardo Galeano, em As veias abertas da América Latina, afirma: \"Uma única bolsa de pimenta valia, na Idade Média, mais do que a vida de um homem, mas o ouro e a prata eram as chaves que o Renascimento empregava para abrir as portas do paraíso no céu e as portas do mercantilismo capitalista na terra\" (Galeano, 1983, p. 26).\nA exploração do ouro e da prata na América Latina foi, durante longo período, a base para o desenvolvimento econômico da Europa. Considerando esse contexto, assinale a alternativa que representa corretamente o início da exploração de minas na América Latina:",
+  "statementComplete": true
+ }
+]

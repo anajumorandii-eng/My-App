@@ -1,0 +1,221 @@
+{
+ "board": "UFMS",
+ "year": 2019,
+ "phase": "Prova única · objetivas",
+ "version": "Inglês",
+ "examUrl": "https://ingresso.ufms.br/files/2019/04/prova_vestibular_ufms_2019.pdf",
+ "answerKeyUrl": "https://ingresso.ufms.br/files/2019/01/edital_prograd_2019_006.pdf",
+ "excludedNumbers": [
+  8,
+  20,
+  22,
+  40
+ ],
+ "idPrefix": "ufms_2019",
+ "sourceFile": "UFMS_2019_caderno_presencial.pdf",
+ "totalQuestions": 60,
+ "firstNumber": 1,
+ "optionIds": "abcde",
+ "selectedNumbers": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  21,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  41,
+  42,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56,
+  57,
+  58,
+  59,
+  60
+ ],
+ "answerKeyFormat": "ufms",
+ "keyMarker": "PROGRAD Nº 6",
+ "examSha256": "126cfb23cdbd7a437d3cb2334f64eda117f5cf8c2b0b35e21f29f6da12c0af8b",
+ "answerKeySha256": "77ca2c0fb3abde0477d33a08b430c897a5bce9ba3986a5137e2478b5fdcb12d2",
+ "answerKeyTextSha256": "79e9724c9113be2bb38afcd9c61a7411eca8ecbc66f5c1c1e5d0b194e7ad4e28",
+ "answerKeyTextFile": "gabaritos/UFMS/UFMS-2019_gabarito_definitivo_presencial.txt",
+ "itemsFile": "scripts/data/ufms-2019-expansao.json",
+ "notes": "Caderno do PSV-UFMS 2019 e gabarito definitivo (Edital 6/2019, Anexo I). A 43 (pH da chuva) também fica fora, embora não anulada: com a concentração impressa (5 × 10⁻⁵ mol/L de H₂SO₄, α = 100%) o pH é 4, e a chave marca 2, que só sairia de 5 × 10⁻³ mol/L; não se inventa o dado que falta. Questões anuladas ficam fora; as 01 a 05 de Espanhol também, porque o currículo do app não tem Espanhol.",
+ "media": [
+  {
+   "page": 3,
+   "url": "/question-media/oficiais/ufms-2019/p03.webp",
+   "sha256": "9c6134a6b0a8d6f464705a78286b449fc9705c764d4cf54ba6bd3f7f87430854"
+  },
+  {
+   "page": 4,
+   "url": "/question-media/oficiais/ufms-2019/p04.webp",
+   "sha256": "76048b6de7b41a365dadf85abb5ea784a6239a77bcedb3f205e66f324deda063"
+  },
+  {
+   "page": 5,
+   "url": "/question-media/oficiais/ufms-2019/p05.webp",
+   "sha256": "33d8570b18babedf489f0e08034e860be14afebfeca2425036fa1a1450176e5c"
+  },
+  {
+   "page": 6,
+   "url": "/question-media/oficiais/ufms-2019/p06.webp",
+   "sha256": "1a4fd2d47ee1220c4d3203a5e9d4492a4b3290e57743d0711ea1fb21e62d672f"
+  },
+  {
+   "page": 7,
+   "url": "/question-media/oficiais/ufms-2019/p07.webp",
+   "sha256": "3ca8816efe146886900e562f8c6e57ec8676f676a656a461d32ddea5869e6968"
+  },
+  {
+   "page": 8,
+   "url": "/question-media/oficiais/ufms-2019/p08.webp",
+   "sha256": "f705f4e20f89b4c51e638e5ef33373cb5751bc7a7cfb9952a906fd1367d009e9"
+  },
+  {
+   "page": 9,
+   "url": "/question-media/oficiais/ufms-2019/p09.webp",
+   "sha256": "64f3ee04539a1dec02778b974306ddc12c22c3bd586b743f28a5055ccbc75156"
+  },
+  {
+   "page": 10,
+   "url": "/question-media/oficiais/ufms-2019/p10.webp",
+   "sha256": "cdd1394f2aaa770e6730aea4d758c5278ef92431259668cdeee4864c26441166"
+  },
+  {
+   "page": 11,
+   "url": "/question-media/oficiais/ufms-2019/p11.webp",
+   "sha256": "3215af7befedc66b2ef811b0c6dd045e6399577784d93878be916e4d22e7ab88"
+  },
+  {
+   "page": 12,
+   "url": "/question-media/oficiais/ufms-2019/p12.webp",
+   "sha256": "1b598bf3de54c5fe45889546ff8e459e87d924ab0b3e71a52b315bff49ec8c8f"
+  },
+  {
+   "page": 13,
+   "url": "/question-media/oficiais/ufms-2019/p13.webp",
+   "sha256": "1626885b3ade8d42726e2d0d6d4e2f5bba3c73df3f4b227eb4c683acbdb22041"
+  },
+  {
+   "page": 14,
+   "url": "/question-media/oficiais/ufms-2019/p14.webp",
+   "sha256": "fcbecce265d5a11a2cfcf640a9ec31a332185dd7dd35f6c0c4ada1206ac7ad49"
+  },
+  {
+   "page": 15,
+   "url": "/question-media/oficiais/ufms-2019/p15.webp",
+   "sha256": "055e688899de0a6e0a514298a726f74f34067d341be11ff912ab4c0a51cec6d4"
+  },
+  {
+   "page": 16,
+   "url": "/question-media/oficiais/ufms-2019/p16.webp",
+   "sha256": "7e718eb610838a6b5175557f3fbceec5bce39c787744c0cdadeb5d94eaf105ba"
+  },
+  {
+   "page": 17,
+   "url": "/question-media/oficiais/ufms-2019/p17.webp",
+   "sha256": "94c730d88d025478ad4424527cca2720673fc4eb53e577ce5225353a5e556111"
+  },
+  {
+   "page": 18,
+   "url": "/question-media/oficiais/ufms-2019/p18.webp",
+   "sha256": "66eea8c355e7f6314379996daed43ae3cebef8d77f4c21af67066404da57e71c"
+  },
+  {
+   "page": 19,
+   "url": "/question-media/oficiais/ufms-2019/p19.webp",
+   "sha256": "a2111f27584458cf6af8990a671dacbd93b2c9077a884d8b3abff8164d64b8b7"
+  },
+  {
+   "page": 20,
+   "url": "/question-media/oficiais/ufms-2019/p20.webp",
+   "sha256": "d28a397342f98c285fb0426f0202f7172b41b1d3360f1ac0d1b498e829710890"
+  },
+  {
+   "page": 21,
+   "url": "/question-media/oficiais/ufms-2019/p21.webp",
+   "sha256": "06ab503eca43a72a720997ade7385c77aaafc9872ebc0fabd8ccff0faece3d6a"
+  },
+  {
+   "page": 22,
+   "url": "/question-media/oficiais/ufms-2019/p22.webp",
+   "sha256": "d533290762f27eab49e8dbe3a483f256ec7eb468308c451a9c474cea1513b8a2"
+  },
+  {
+   "page": 23,
+   "url": "/question-media/oficiais/ufms-2019/p23.webp",
+   "sha256": "61f0023d7e185ff12d77955cd21a8a1b515a076ca256b086bc3fc10cf48ace3c"
+  },
+  {
+   "page": 24,
+   "url": "/question-media/oficiais/ufms-2019/p24.webp",
+   "sha256": "d9805725c2f4e629247b78c92a653ae21bb63f402c1c9decabbb6c8fa89c3ece"
+  },
+  {
+   "page": 25,
+   "url": "/question-media/oficiais/ufms-2019/p25.webp",
+   "sha256": "6ada8aeb03bf9bd3548b7404d9bba11b9b5ed0554617a2524d552e5fd355557c"
+  },
+  {
+   "page": 26,
+   "url": "/question-media/oficiais/ufms-2019/p26.webp",
+   "sha256": "64499157863bc8be493b8ae51ef92563751b5f7b9d6036a58517af5fe9e98c2a"
+  },
+  {
+   "page": 27,
+   "url": "/question-media/oficiais/ufms-2019/p27.webp",
+   "sha256": "6491b461ea57f24cc87b3d630999fec3a50d57bbf06d560d9102fa62dfda810f"
+  },
+  {
+   "page": 28,
+   "url": "/question-media/oficiais/ufms-2019/p28.webp",
+   "sha256": "c16c9b6abb0d7865c7349ba1f9c528829dc747fe7a3de62cf9f710d9329ecc18"
+  },
+  {
+   "page": 29,
+   "url": "/question-media/oficiais/ufms-2019/p29.webp",
+   "sha256": "fcab98d14a1c6ec477c00fe486f4eae91c8f43224dc618d07a8a15a0f989b6f6"
+  }
+ ]
+}

@@ -2,7 +2,9 @@ import React, { useCallback, useEffect, useMemo, useState } from 'react';
 import { Database, HelpCircle, FlaskConical, Headphones, ShieldCheck } from 'lucide-react';
 import { getFirebaseIdToken } from '../lib/auth';
 import { mockTopics } from '../data/mockData';
+import { questionTopics } from '../data/questionTopics';
 import { Question, StudyMethod, PodcastEpisode, QuizOption } from '../types';
+import { apiUrl } from '../lib/apiBase';
 
 // Painel administrativo do banco de conteúdo compartilhado — questões,
 // métodos de estudo e episódios de podcast, que antes só existiam
@@ -12,7 +14,7 @@ import { Question, StudyMethod, PodcastEpisode, QuizOption } from '../types';
 // ser cadastrado por aqui, sem deploy.
 
 async function adminFetch<T>(path: string, token: string, options: RequestInit = {}): Promise<T> {
-  const response = await fetch(`/api/admin/content${path}`, {
+  const response = await fetch(apiUrl(`/api/admin/content${path}`), {
     ...options,
     headers: { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json', ...options.headers },
   });
@@ -251,7 +253,7 @@ export default function AdminConteudo() {
       )}
       <form key={editingQuestion?.id ?? 'new-question'} onSubmit={(e) => { e.preventDefault(); handleSubmitQuestion(e.currentTarget); }} className="grid min-w-0 grid-cols-1 sm:grid-cols-2 gap-2 text-sm">
         <select aria-label="Tópico da questão" name="topicId" required defaultValue={editingQuestion?.topicId} className="min-w-0 w-full max-w-full border rounded-lg px-2 py-1.5 dark:bg-zinc-800 sm:col-span-2">
-          {mockTopics.map((t) => <option key={t.id} value={t.id}>{t.subject} — {t.name}</option>)}
+          {questionTopics.map((t) => <option key={t.id} value={t.id}>{t.subject} — {t.name}</option>)}
         </select>
         <input name="subject" placeholder="Matéria (ex.: Biologia)" required defaultValue={editingQuestion?.subject} className="min-w-0 w-full max-w-full border rounded-lg px-2 py-1.5 dark:bg-zinc-800" />
         <select aria-label="Dificuldade da questão" name="difficulty" required defaultValue={editingQuestion?.difficulty} className="min-w-0 w-full max-w-full border rounded-lg px-2 py-1.5 dark:bg-zinc-800">

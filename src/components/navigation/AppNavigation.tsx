@@ -15,6 +15,7 @@ import {
   Map,
   MessageCircleQuestion,
   NotebookPen,
+  NotebookTabs,
   PenLine,
   Repeat2,
   Sparkles,
@@ -23,6 +24,7 @@ import {
   ListTodo,
   Link2,
   UserRound,
+  GraduationCap,
 } from 'lucide-react';
 import { AJMark } from '../brand/AJMark';
 
@@ -40,6 +42,7 @@ const secondaryGroups = [
     items: [
       { name: 'Questões', path: '/questoes', icon: HelpCircle },
       { name: 'Resumos', path: '/resumos', icon: FileText },
+      { name: 'Provas e bancas', path: '/provas', icon: GraduationCap },
       { name: 'Segunda fase', path: '/treino-2a-fase', icon: ClipboardCheck },
       { name: 'Redação', path: '/redacao', icon: PenLine },
       { name: 'Tutor', path: '/tutor', icon: MessageCircleQuestion },
@@ -50,6 +53,7 @@ const secondaryGroups = [
     label: 'Consolidar',
     items: [
       { name: 'Revisões', path: '/revisoes', icon: Repeat2 },
+      { name: 'Cadernos', path: '/cadernos', icon: NotebookTabs },
       { name: 'Caderno de Erros', path: '/erros', icon: NotebookPen },
       { name: 'Flashcards', path: '/flashcards', icon: Layers3 },
       { name: 'Recuperação', path: '/recuperacao', icon: ListTodo },

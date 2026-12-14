@@ -23,6 +23,7 @@ import { FirestoreApostilaReferenceStore } from './server/ai/apostilaReferenceSt
 import { createAdminRouter } from './server/admin/routes';
 import { createApostilaIngestRouter } from './server/admin/apostilaIngestRoutes';
 import { jsonBodyAfter } from './server/http/jsonBodyAfter';
+import { firebaseAuthProxy } from './server/http/firebaseAuthProxy';
 import { securityHeaders } from './server/http/securityHeaders';
 import { createStudyPdfRouter } from './server/http/studyPdf';
 import { createLiteraryAdminRouter } from './server/literary/literaryAdminRoutes';
@@ -33,13 +34,25 @@ import { createPodcastAudioRouter } from './server/podcast/routes';
 import { GeminiTtsService } from './server/podcast/ttsService';
 import { CloudTtsService } from './server/podcast/cloudTtsService';
 import { buildCalendarEventsQuery } from './serverCalendar';
+import { nativeCors, parseAllowedOrigins } from './server/http/nativeCors';
+import { createAccountRouter, firebaseAccountDeletionSteps } from './server/account/accountRoutes';
+import { getAuth } from 'firebase-admin/auth';
+import { getStorage } from 'firebase-admin/storage';
+import firebaseConfig from './firebase-applet-config.json';
 
 const app = express();
 const PORT = Number(process.env.PORT) || 3000;
 
 // Primeiro de tudo, para valer também em 404 e nas respostas de erro. HSTS só
 // em produção: em desenvolvimento o servidor responde em http.
+// Firebase embeds its helper iframe on the app origin; mount before frame denial.
+app.use('/__/auth', firebaseAuthProxy());
+
 app.use(securityHeaders({ hsts: process.env.NODE_ENV === 'production' }));
+
+// Antes de qualquer rota /api, para o preflight do app nativo não cair em
+// autenticação ou parser. Ver server/http/nativeCors.ts.
+app.use('/api', nativeCors(parseAllowedOrigins(process.env.CORS_ALLOWED_ORIGINS)));
 
 // Antes de qualquer rota: sem isso o bundle e os JSON de flashcards viajam
 // sem compressão nenhuma (o de Português sozinho tem 3,8MB).
@@ -83,7 +96,11 @@ app.use(cookieParser());
 const aiProvider = createAiProvider();
 const aiService = new AiService(aiProvider, parseAiTimeout(process.env.AI_TIMEOUT_MS));
 const aiEvaluation = createEvaluationService(getFirestore(getFirebaseAdminApp()));
-const dailyQuotaStore = process.env.AI_QUOTA_STORE === 'firestore'
+// Em produção a cota fica no Firestore por padrão: em memória ela zerava a
+// cada reinício e cada instância do Cloud Run contava a sua, o que multiplicava
+// o limite diário de cada pessoa pelo número de instâncias.
+const quotaStoreKind = process.env.AI_QUOTA_STORE ?? (process.env.NODE_ENV === 'production' ? 'firestore' : 'memory');
+const dailyQuotaStore = quotaStoreKind === 'firestore'
   ? new FirestoreDailyQuotaStore(getFirestore(getFirebaseAdminApp()))
   : new MemoryDailyQuotaStore();
 const aiMetrics = process.env.AI_METRICS_STORE === 'firestore'
@@ -179,6 +196,21 @@ app.use('/api/oauth/google', createGoogleOAuthRouter({
   isConfigured: GOOGLE_OAUTH_CONFIGURED,
   requireAuth: firebaseAuthMiddleware(),
 }));
+
+const accountDeletionSteps = firebaseAccountDeletionSteps({
+  db: getFirestore(getFirebaseAdminApp()),
+  auth: getAuth(getFirebaseAdminApp()),
+  bucket: () => getStorage(getFirebaseAdminApp()).bucket(process.env.FIREBASE_STORAGE_BUCKET || firebaseConfig.storageBucket),
+  revokeGoogle: async (uid) => {
+    const grant = await googleOAuthStore.getGrant(uid);
+    googleTokens.forget(uid);
+    if (!grant || !GOOGLE_OAUTH_CONFIGURED) return;
+    const client = getOAuthClient();
+    await client.revokeToken(grant.refreshToken);
+  },
+});
+// Exclusão confere revogação do token: uma sessão já encerrada não pode apagar a conta.
+app.use('/api/account', createAccountRouter(accountDeletionSteps, firebaseAuthMiddleware({ checkRevoked: true })));
 
 // Fetch events from Calendar
 app.get('/api/calendar/events', firebaseAuthMiddleware(), createAiRateLimit(), async (req, res) => {

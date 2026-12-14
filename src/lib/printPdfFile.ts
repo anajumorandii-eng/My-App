@@ -1,3 +1,4 @@
+import { apiUrl } from './apiBase';
 export const nativeMathPrintStyles = `.katex .katex-mathml { display: none !important; } .katex-display { margin: 3mm 0; max-width: 100%; } .katex { text-indent: 0; } .katex:not(.katex-display > .katex) { display: inline-block; } [data-print-content] .katex svg { height: inherit; max-height: none !important; max-width: none !important; } [data-print-content] .katex .hide-tail, [data-print-content] .katex .katex-stretchy, [data-print-content] .katex .pstrut { overflow: hidden !important; }`;
 /** Prepares a file without opening a dialog or requiring a second generation. */
 export async function requestStudyPdf(root: HTMLElement, title: string, styles: string, signal: AbortSignal, documentId?: string): Promise<Blob> {
@@ -14,7 +15,7 @@ export async function requestStudyPdf(root: HTMLElement, title: string, styles: 
   const { authHeaders } = await import('./auth');
   const titleNode = document.createElement('title'); titleNode.textContent = title;
   const html = `<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">${titleNode.outerHTML}<style>${styles}\n${nativeMathPrintStyles}</style></head><body>${root.outerHTML}</body></html>`;
-  const response = await fetch('/api/study-pdf', { method: 'POST', headers: { ...(await authHeaders()), 'Content-Type': 'application/json' }, body: JSON.stringify({ title: title.slice(0, 300), html, ...(documentId ? { documentId } : {}) }), signal });
+  const response = await fetch(apiUrl('/api/study-pdf'), { method: 'POST', headers: { ...(await authHeaders()), 'Content-Type': 'application/json' }, body: JSON.stringify({ title: title.slice(0, 300), html, ...(documentId ? { documentId } : {}) }), signal });
   if (!response.ok) {
     const data = await response.json().catch(() => ({}));
     throw new Error(data.error || 'Não foi possível preparar o PDF. Tente novamente.');

@@ -2,6 +2,7 @@ import React, { useCallback, useEffect, useState } from 'react';
 import { BookOpen, Upload, ScanSearch, ListChecks, ShieldCheck } from 'lucide-react';
 import { getFirebaseIdToken } from '../lib/auth';
 import { LiteraryWork, WorkEdition, WorkUnit, ExamRequirement, ExamBoard, AuditStatus, WorkUnitType } from '../../src/types/literaryWorks';
+import { apiUrl } from '../lib/apiBase';
 
 // Painel administrativo da Fase 1 do roteiro de Obras Obrigatórias — cobre a
 // esteira Etapa A (upload) → B (auditoria) → C (segmentação, com validação
@@ -20,7 +21,7 @@ interface UnitCandidate {
 }
 
 async function adminFetch<T>(path: string, token: string, options: RequestInit = {}): Promise<T> {
-  const response = await fetch(`/api/admin/literary${path}`, {
+  const response = await fetch(apiUrl(`/api/admin/literary${path}`), {
     ...options,
     headers: { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json', ...options.headers },
   });
@@ -199,11 +200,12 @@ export default function AdminObras() {
       {works.length > 0 && (
         <p className="text-sm text-zinc-500 mb-4">{Object.keys(editionCounts).length} de {works.length} obras com PDF/edição enviada.</p>
       )}
-      {works.length === 0 && (
-        <button disabled={busy} onClick={handleSeed} className="mb-4 bg-action-primary text-text-inverse rounded-lg px-3 py-1.5 text-sm disabled:opacity-50">
-          Semear as 18 obras do ciclo 2027 (Fase 0)
-        </button>
-      )}
+      {/* A semeadura é idempotente (ids fixos). Antes o botão só aparecia com o
+          catálogo vazio, e um catálogo já semeado com 2027 não tinha como
+          receber as listas de 2028 e 2029. */}
+      <button disabled={busy} onClick={handleSeed} className="mb-4 bg-action-primary text-text-inverse rounded-lg px-3 py-1.5 text-sm disabled:opacity-50">
+        {works.length === 0 ? 'Semear as obras dos ciclos 2027 a 2029' : 'Atualizar catálogo com as listas oficiais (2027 a 2029)'}
+      </button>
       <div className="flex flex-wrap gap-2 mb-4">
         {works.map((w) => (
           <button key={w.id} onClick={() => setSelectedWorkId(w.id)}

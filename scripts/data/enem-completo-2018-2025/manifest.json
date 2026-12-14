@@ -636,8 +636,7 @@
       "version": "CD2 amarelo",
       "language": null,
       "pages": [
-        18,
-        19
+        18
       ],
       "classificationMethod": "automatic-lexical-similarity"
     },
@@ -3158,8 +3157,7 @@
       "version": "CD2 amarelo",
       "language": null,
       "pages": [
-        19,
-        20
+        19
       ],
       "classificationMethod": "automatic-lexical-similarity"
     },
@@ -3789,8 +3787,7 @@
       "version": "CD2 amarelo",
       "language": null,
       "pages": [
-        31,
-        32
+        31
       ],
       "classificationMethod": "automatic-lexical-similarity"
     },
@@ -5680,8 +5677,7 @@
       "version": "CD2 amarelo",
       "language": null,
       "pages": [
-        18,
-        19
+        18
       ],
       "classificationMethod": "automatic-lexical-similarity"
     },
@@ -6311,8 +6307,7 @@
       "version": "CD2 amarelo",
       "language": null,
       "pages": [
-        31,
-        32
+        31
       ],
       "classificationMethod": "automatic-lexical-similarity"
     },
@@ -8202,8 +8197,7 @@
       "version": "CD2 amarelo",
       "language": null,
       "pages": [
-        20,
-        21
+        20
       ],
       "classificationMethod": "automatic-lexical-similarity"
     },
@@ -8833,8 +8827,7 @@
       "version": "CD2 amarelo",
       "language": null,
       "pages": [
-        31,
-        32
+        31
       ],
       "classificationMethod": "automatic-lexical-similarity"
     },
@@ -10886,8 +10879,7 @@
       "version": "CD2 amarelo",
       "language": null,
       "pages": [
-        19,
-        20
+        19
       ],
       "classificationMethod": "automatic-lexical-similarity"
     },
@@ -11625,8 +11617,7 @@
       "version": "CD2 amarelo",
       "language": null,
       "pages": [
-        31,
-        32
+        31
       ],
       "classificationMethod": "automatic-lexical-similarity"
     },
@@ -17443,8 +17434,7 @@
       "version": "CD2 amarelo",
       "language": null,
       "pages": [
-        18,
-        19
+        18
       ],
       "classificationMethod": "existing-editorial-incidence"
     },
@@ -18074,8 +18064,7 @@
       "version": "CD2 amarelo",
       "language": null,
       "pages": [
-        31,
-        32
+        31
       ],
       "classificationMethod": "existing-editorial-incidence"
     },
@@ -19965,9 +19954,7 @@
       "version": "CD2 amarelo",
       "language": null,
       "pages": [
-        19,
-        20,
-        21
+        19
       ],
       "classificationMethod": "existing-editorial-incidence"
     },
@@ -22089,21 +22076,6 @@
       "alphaCanvas": true
     },
     {
-      "questionId": "enem_completo_2018_d1_q045",
-      "url": "/question-media/enem-completo/enem-2018-d1-q045-p19-0.webp",
-      "width": 702,
-      "height": 447,
-      "sha256": "daa17134e865de7d57e7dfc93813666ea02230fc705e6c665265f75a431ac965",
-      "page": 19,
-      "box": [
-        290.81597900390625,
-        366.0429992675781,
-        570.0289916992188,
-        544.6739501953125
-      ],
-      "alphaCanvas": true
-    },
-    {
       "questionId": "enem_completo_2018_d1_q048",
       "url": "/question-media/enem-completo/enem-2018-d1-q048-p20-0.webp",
       "width": 562,
@@ -23814,21 +23786,6 @@
       ]
     },
     {
-      "questionId": "enem_completo_2019_d1_q045",
-      "url": "/question-media/enem-completo/enem-2019-d1-q045-p20-0.webp",
-      "width": 504,
-      "height": 657,
-      "sha256": "8d6871e0f89eb7a1acae13e9021024d03439c4d2d9b8ce5164951da963b0d0b2",
-      "alphaCanvas": true,
-      "page": 20,
-      "box": [
-        29.281949996948242,
-        377.4404602050781,
-        230.0153045654297,
-        642.3379516601562
-      ]
-    },
-    {
       "questionId": "enem_completo_2019_d1_q053",
       "url": "/question-media/enem-completo/enem-2019-d1-q053-p22-0.webp",
       "width": 620,
@@ -24036,21 +23993,6 @@
         468.4208068847656,
         280.4645080566406,
         597.1949462890625
-      ]
-    },
-    {
-      "questionId": "enem_completo_2019_d1_q090",
-      "url": "/question-media/enem-completo/enem-2019-d1-q090-p32-0.webp",
-      "width": 900,
-      "height": 127,
-      "sha256": "9a8ed9221fc2d1dedcc99e2363fdcae608f5e37321689693f15c0bc556855efa",
-      "alphaCanvas": true,
-      "page": 32,
-      "box": [
-        104.05841064453125,
-        79.3701171875,
-        462.8714904785156,
-        129.17811584472656
       ]
     },
     {
@@ -25329,21 +25271,6 @@
       "alphaCanvas": true
     },
     {
-      "questionId": "enem_completo_2020_d1_q045",
-      "url": "/question-media/enem-completo/enem-2020-d1-q045-p19-0.webp",
-      "width": 451,
-      "height": 750,
-      "sha256": "92a42975e0473f984eff4b466a563bd8917033a90b0efa7fb58f09d2cccca10c",
-      "page": 19,
-      "box": [
-        357.09515380859375,
-        344.9381103515625,
-        536.1881713867188,
-        644.5057373046875
-      ],
-      "alphaCanvas": true
-    },
-    {
       "questionId": "enem_completo_2020_d1_q053",
       "url": "/question-media/enem-completo/enem-2020-d1-q053-p22-0.webp",
       "width": 619,
@@ -25400,36 +25327,6 @@
         90.20530700683594,
         364.8914794921875,
         419.96527099609375
-      ],
-      "alphaCanvas": true
-    },
-    {
-      "questionId": "enem_completo_2020_d1_q090",
-      "url": "/question-media/enem-completo/enem-2020-d1-q090-p32-0.webp",
-      "width": 966,
-      "height": 128,
-      "sha256": "8862b4430acc9560dca13951b3f1845ef4ab25199c51a421294179632e9b078c",
-      "page": 32,
-      "box": [
-        89.96931457519531,
-        77.52001190185547,
-        474.95916748046875,
-        127.4074935913086
-      ],
-      "alphaCanvas": true
-    },
-    {
-      "questionId": "enem_completo_2020_d1_q090",
-      "url": "/question-media/enem-completo/enem-2020-d1-q090-p32-1.webp",
-      "width": 1217,
-      "height": 1385,
-      "sha256": "5bba66c6b968ba68769855f8f0957e832befa200c26a4daa57f6dd7c5d401570",
-      "page": 32,
-      "box": [
-        31.232999801635742,
-        174.9210205078125,
-        514.4229736328125,
-        727.0549926757812
       ],
       "alphaCanvas": true
     },
@@ -25580,21 +25477,6 @@
         574.3013916015625,
         503.424560546875,
         660.0059204101562
-      ],
-      "alphaCanvas": true
-    },
-    {
-      "questionId": "enem_completo_2020_d2_q108",
-      "url": "/question-media/enem-completo/enem-2020-d2-q108-p7-0.webp",
-      "width": 296,
-      "height": 1289,
-      "sha256": "4db992cabc9a086b357cbea54f9ab2bfef1a91ca2f5cdd2fe354028d9f643f4e",
-      "page": 7,
-      "box": [
-        83.65299987792969,
-        217.25543212890625,
-        200.9188995361328,
-        731.8040161132812
       ],
       "alphaCanvas": true
     },
@@ -27069,36 +26951,6 @@
       "alphaCanvas": true
     },
     {
-      "questionId": "enem_completo_2021_d1_q045",
-      "url": "/question-media/enem-completo/enem-2021-d1-q045-p21-0.webp",
-      "width": 622,
-      "height": 577,
-      "sha256": "b13f7788d76d55ee26839406c111426104a0d6e6e5487cf1bb75d719b2da0071",
-      "page": 21,
-      "box": [
-        288.4739990234375,
-        337.39251708984375,
-        536.885986328125,
-        567.8159790039062
-      ],
-      "alphaCanvas": true
-    },
-    {
-      "questionId": "enem_completo_2021_d1_q045",
-      "url": "/question-media/enem-completo/enem-2021-d1-q045-p21-1.webp",
-      "width": 330,
-      "height": 445,
-      "sha256": "8ede983e6c69977b70d00ee214bc957d17b0ad28a23bb89628362554ef74040a",
-      "page": 21,
-      "box": [
-        88.11500549316406,
-        481.5740051269531,
-        219.9669952392578,
-        659.5870361328125
-      ],
-      "alphaCanvas": true
-    },
-    {
       "questionId": "enem_completo_2021_d1_q046",
       "url": "/question-media/enem-completo/enem-2021-d1-q046-p22-1.webp",
       "width": 821,
@@ -27140,36 +26992,6 @@
         325.63800048828125,
         277.2019958496094,
         608.0159912109375
-      ],
-      "alphaCanvas": true
-    },
-    {
-      "questionId": "enem_completo_2021_d1_q090",
-      "url": "/question-media/enem-completo/enem-2021-d1-q090-p32-0.webp",
-      "width": 966,
-      "height": 141,
-      "sha256": "712a0e4ad347921c0a2c7c57f650503253d546a6624dc85490efdf30cb71b75d",
-      "page": 32,
-      "box": [
-        90.78399658203125,
-        77.98898315429688,
-        475.7729797363281,
-        132.85000610351562
-      ],
-      "alphaCanvas": true
-    },
-    {
-      "questionId": "enem_completo_2021_d1_q090",
-      "url": "/question-media/enem-completo/enem-2021-d1-q090-p32-1.webp",
-      "width": 1217,
-      "height": 1385,
-      "sha256": "7e8ee964e599f4db219b4de09ae7d4be49f196c846db8a3b7e6631f4b6af4df1",
-      "page": 32,
-      "box": [
-        31.336999893188477,
-        175.3900146484375,
-        514.5280151367188,
-        727.5250244140625
       ],
       "alphaCanvas": true
     },
@@ -27231,6 +27053,9 @@
         702.4901733398438,
         391.89581298828125,
         734.896728515625
+      ],
+      "alternativeLabels": [
+        "C"
       ]
     },
     {
@@ -28059,156 +27884,6 @@
       ]
     },
     {
-      "questionId": "enem_completo_2021_d2_q154",
-      "url": "/question-media/enem-completo/enem-2021-d2-q154-p21-1.webp",
-      "width": 381,
-      "height": 389,
-      "sha256": "5f24e91a71c28866e016846b6438c5b13877fea296d4886fa92bd014c1336242",
-      "alphaCanvas": true,
-      "page": 21,
-      "box": [
-        57.36268997192383,
-        198.71218872070312,
-        209.24400329589844,
-        353.82861328125
-      ]
-    },
-    {
-      "questionId": "enem_completo_2021_d2_q154",
-      "url": "/question-media/enem-completo/enem-2021-d2-q154-p21-2.webp",
-      "width": 362,
-      "height": 132,
-      "sha256": "075f67a20eb3522aab5a62457444f0e4006eacd50b98cfca7ee9d14921299df4",
-      "alphaCanvas": true,
-      "page": 21,
-      "box": [
-        319.25140380859375,
-        303.67657470703125,
-        463.4179992675781,
-        353.82763671875
-      ]
-    },
-    {
-      "questionId": "enem_completo_2021_d2_q154",
-      "url": "/question-media/enem-completo/enem-2021-d2-q154-p21-3.webp",
-      "width": 379,
-      "height": 232,
-      "sha256": "bff4e8a07ee59a8c6b62d2f18c758f5b97a40edfb5f415f481e9ed3671d826f7",
-      "alphaCanvas": true,
-      "page": 21,
-      "box": [
-        57.36366653442383,
-        433.6094055175781,
-        209.24400329589844,
-        526.594970703125
-      ]
-    },
-    {
-      "questionId": "enem_completo_2021_d2_q154",
-      "url": "/question-media/enem-completo/enem-2021-d2-q154-p21-4.webp",
-      "width": 380,
-      "height": 232,
-      "sha256": "1dcdb0c9285f645c63bce003f343bd2e65068da01bf263022ec05dd5ba392231",
-      "alphaCanvas": true,
-      "page": 21,
-      "box": [
-        311.5372009277344,
-        433.6094055175781,
-        463.4179992675781,
-        526.594970703125
-      ]
-    },
-    {
-      "questionId": "enem_completo_2021_d2_q154",
-      "url": "/question-media/enem-completo/enem-2021-d2-q154-p21-5.webp",
-      "width": 379,
-      "height": 232,
-      "sha256": "9796feec5affd1ade46a1fdd66a158ca0a073ee8b62443b0e9531b8f722a6f11",
-      "alphaCanvas": true,
-      "page": 21,
-      "box": [
-        57.36366653442383,
-        603.8966674804688,
-        209.24400329589844,
-        696.8822631835938
-      ]
-    },
-    {
-      "questionId": "enem_completo_2021_d2_q155",
-      "url": "/question-media/enem-completo/enem-2021-d2-q155-p22-0.webp",
-      "width": 473,
-      "height": 163,
-      "sha256": "6da75b21c37a6244ce23b6522c988ae7fbedecd2a8ec8aab05b1e1ed68dbbf49",
-      "alphaCanvas": true,
-      "page": 22,
-      "box": [
-        46.068599700927734,
-        196.27816772460938,
-        234.02000427246094,
-        256.2303466796875
-      ]
-    },
-    {
-      "questionId": "enem_completo_2021_d2_q155",
-      "url": "/question-media/enem-completo/enem-2021-d2-q155-p22-1.webp",
-      "width": 609,
-      "height": 416,
-      "sha256": "63e88ad26c24cc917c448e1a56bb65e4b93c94bb4b4cee679501de22865b330f",
-      "alphaCanvas": true,
-      "page": 22,
-      "box": [
-        292.3916015625,
-        153.41299438476562,
-        532.8768920898438,
-        319.5639953613281
-      ]
-    },
-    {
-      "questionId": "enem_completo_2021_d2_q155",
-      "url": "/question-media/enem-completo/enem-2021-d2-q155-p22-2.webp",
-      "width": 506,
-      "height": 166,
-      "sha256": "4181e7d1b4ed9559d2213c0da9e7be02a7dc1b87e4c54b2fa55a91cd6feb50b8",
-      "alphaCanvas": true,
-      "page": 22,
-      "box": [
-        46.068599700927734,
-        388.52081298828125,
-        247.0989990234375,
-        449.8908996582031
-      ]
-    },
-    {
-      "questionId": "enem_completo_2021_d2_q155",
-      "url": "/question-media/enem-completo/enem-2021-d2-q155-p22-3.webp",
-      "width": 407,
-      "height": 220,
-      "sha256": "4a1fdcd153d8742001fd8fac71e670c0b09bb095952861a88028f5ee1a78314c",
-      "alphaCanvas": true,
-      "page": 22,
-      "box": [
-        292.3916015625,
-        372.1482849121094,
-        453.6679992675781,
-        456.1072998046875
-      ]
-    },
-    {
-      "questionId": "enem_completo_2021_d2_q155",
-      "url": "/question-media/enem-completo/enem-2021-d2-q155-p22-4.webp",
-      "width": 495,
-      "height": 97,
-      "sha256": "841d915fa24de2a5653c493a07225f499153ccd70c13055397f515df9ec59b2c",
-      "alphaCanvas": true,
-      "page": 22,
-      "box": [
-        46.068599700927734,
-        606.8171997070312,
-        243.14500427246094,
-        640.525634765625
-      ]
-    },
-    {
       "questionId": "enem_completo_2021_d2_q156",
       "url": "/question-media/enem-completo/enem-2021-d2-q156-p23-0.webp",
       "width": 203,
@@ -28899,36 +28574,6 @@
       "alphaCanvas": true
     },
     {
-      "questionId": "enem_completo_2022_d1_q045",
-      "url": "/question-media/enem-completo/enem-2022-d1-q045-p20-0.webp",
-      "width": 140,
-      "height": 386,
-      "sha256": "85a188a571789f28e9e3e83aae3808ce588d5fd3f4a027edc150381bc9788522",
-      "page": 20,
-      "box": [
-        40.4652099609375,
-        469.99310302734375,
-        93.26200103759766,
-        626.450439453125
-      ],
-      "alphaCanvas": true
-    },
-    {
-      "questionId": "enem_completo_2022_d1_q045",
-      "url": "/question-media/enem-completo/enem-2022-d1-q045-p20-1.webp",
-      "width": 246,
-      "height": 285,
-      "sha256": "2d31a94e883a0c01f7299efaa2be9222ea44eaac84e7fc4d6b1b172aa6ef5cc6",
-      "page": 20,
-      "box": [
-        170.4984130859375,
-        470.7021179199219,
-        268.1411437988281,
-        585.9309692382812
-      ],
-      "alphaCanvas": true
-    },
-    {
       "questionId": "enem_completo_2022_d1_q053",
       "url": "/question-media/enem-completo/enem-2022-d1-q053-p22-0.webp",
       "width": 579,
@@ -29030,36 +28675,6 @@
         126.44342041015625,
         280.4645080566406,
         326.87200927734375
-      ],
-      "alphaCanvas": true
-    },
-    {
-      "questionId": "enem_completo_2022_d1_q090",
-      "url": "/question-media/enem-completo/enem-2022-d1-q090-p32-0.webp",
-      "width": 972,
-      "height": 138,
-      "sha256": "2715ae660c8d3dfead0d740625c61b98df6f3e8d206ef9c6515ab02bc7a0d88e",
-      "page": 32,
-      "box": [
-        89.60810852050781,
-        78.58480834960938,
-        477.3212890625,
-        132.4328155517578
-      ],
-      "alphaCanvas": true
-    },
-    {
-      "questionId": "enem_completo_2022_d1_q090",
-      "url": "/question-media/enem-completo/enem-2022-d1-q090-p32-1.webp",
-      "width": 61,
-      "height": 1386,
-      "sha256": "aea9fdcc217007c43c4869614ae53d923f8b364349b4ae3f6c45c80bfa7c6d23",
-      "page": 32,
-      "box": [
-        31.181100845336914,
-        176.91583251953125,
-        52.157100677490234,
-        729.6716918945312
       ],
       "alphaCanvas": true
     },
@@ -29649,36 +29264,6 @@
       "alphaCanvas": true
     },
     {
-      "questionId": "enem_completo_2024_d1_q045",
-      "url": "/question-media/enem-completo/enem-2024-d1-q045-p19-0.webp",
-      "width": 575,
-      "height": 333,
-      "sha256": "afef5ef330241aef9f12a5a3580e4e1dd5bbde09e49a1b18857cf60aeb0b60e5",
-      "page": 19,
-      "box": [
-        32.179298400878906,
-        315.95904541015625,
-        262.88592529296875,
-        445.78631591796875
-      ],
-      "alphaCanvas": true
-    },
-    {
-      "questionId": "enem_completo_2024_d1_q045",
-      "url": "/question-media/enem-completo/enem-2024-d1-q045-p19-1.webp",
-      "width": 525,
-      "height": 320,
-      "sha256": "023af233554a71e553529720d0d761570bd572d578402c3dd6c7e85b20c8c705",
-      "page": 19,
-      "box": [
-        308.8865966796875,
-        515.7168579101562,
-        517.6488647460938,
-        640.7015380859375
-      ],
-      "alphaCanvas": true
-    },
-    {
       "questionId": "enem_completo_2024_d1_q048",
       "url": "/question-media/enem-completo/enem-2024-d1-q048-p20-0.webp",
       "width": 619,
@@ -29735,36 +29320,6 @@
         443.2486572265625,
         497.9479675292969,
         615.8870849609375
-      ],
-      "alphaCanvas": true
-    },
-    {
-      "questionId": "enem_completo_2024_d1_q090",
-      "url": "/question-media/enem-completo/enem-2024-d1-q090-p32-0.webp",
-      "width": 761,
-      "height": 108,
-      "sha256": "814127ea534fb463a27cca179aab4dc45a2be97e0d973a012b43a80b54aaa850",
-      "page": 32,
-      "box": [
-        122.24288940429688,
-        69.39129638671875,
-        425.43035888671875,
-        111.37800598144531
-      ],
-      "alphaCanvas": true
-    },
-    {
-      "questionId": "enem_completo_2024_d1_q090",
-      "url": "/question-media/enem-completo/enem-2024-d1-q090-p32-1.webp",
-      "width": 60,
-      "height": 1386,
-      "sha256": "dc8c118937153ed0cf60c73d0315e6a5c420b3344aa5dfcc4df047ea7170b827",
-      "page": 32,
-      "box": [
-        32.007896423339844,
-        163.3603515625,
-        52.98389434814453,
-        716.1163330078125
       ],
       "alphaCanvas": true
     },
@@ -31415,51 +30970,6 @@
         501.291015625,
         531.7045288085938,
         637.18896484375
-      ],
-      "alphaCanvas": true
-    },
-    {
-      "questionId": "enem_completo_2025_d1_q045",
-      "url": "/question-media/enem-completo/enem-2025-d1-q045-p20-0.webp",
-      "width": 358,
-      "height": 239,
-      "sha256": "2fc967ae14f6ebc50a77f6a46ddebce006e7d16150da51308401af776a6657c6",
-      "page": 20,
-      "box": [
-        83.86149597167969,
-        449.9926452636719,
-        225.8214874267578,
-        544.0726318359375
-      ],
-      "alphaCanvas": true
-    },
-    {
-      "questionId": "enem_completo_2025_d1_q045",
-      "url": "/question-media/enem-completo/enem-2025-d1-q045-p20-1.webp",
-      "width": 616,
-      "height": 257,
-      "sha256": "7d73c95d361093e189902aec2dcf1cb54d4494e2af968151ff40086366761665",
-      "page": 20,
-      "box": [
-        295.6322326660156,
-        239.6566162109375,
-        542.7122192382812,
-        343.59564208984375
-      ],
-      "alphaCanvas": true
-    },
-    {
-      "questionId": "enem_completo_2025_d1_q045",
-      "url": "/question-media/enem-completo/enem-2025-d1-q045-p22-1.webp",
-      "width": 631,
-      "height": 78,
-      "sha256": "277e658dc920d8691ed3eee29dece42a8eebd28d9632046b2aa022016da9f906",
-      "page": 22,
-      "box": [
-        29.762802124023438,
-        76.53520202636719,
-        281.0068054199219,
-        106.46827697753906
       ],
       "alphaCanvas": true
     },
@@ -37279,6 +36789,326 @@
       "backgroundMode": "neutral-white",
       "sourceUrl": "https://media.githubusercontent.com/media/anajumorandii-eng/My-App/main/provas%20brutas/ENEM/2023/ENEM_2023_dia_2_caderno_amarelo.pdf",
       "sourceSha256": "722d68f4b39f0b508ae2f17086d48422ec5a0b479b190fff33c89e3bdedfbd00"
+    },
+    {
+      "url": "/question-media/enem-completo/enem-2021-d2-q094-p2-4.webp",
+      "width": 258,
+      "height": 228,
+      "sha256": "779aa46c78276be22c93040f0b181f94e6f1e376b42293ca6ad69e0040c1f018",
+      "alphaCanvas": true,
+      "questionId": "enem_completo_2021_d2_q094",
+      "page": 2,
+      "box": [
+        288,
+        529,
+        399,
+        632
+      ],
+      "alternativeLabels": [
+        "A"
+      ],
+      "sourceUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/enem/2021/2dia/enem2021_2dia_prova_amarelo.pdf",
+      "sourceSha256": "1d85f9bab48ecd7b2cb53869b78a0a0c249af593abb1c7cb057403a43cd9b477"
+    },
+    {
+      "url": "/question-media/enem-completo/enem-2021-d2-q094-p2-5.webp",
+      "width": 210,
+      "height": 103,
+      "sha256": "572c9dd90bb5cfc539b640b90b112b59bf5ac2725abdc44d722002faefd5bf18",
+      "alphaCanvas": true,
+      "questionId": "enem_completo_2021_d2_q094",
+      "page": 2,
+      "box": [
+        288,
+        635,
+        399,
+        683
+      ],
+      "alternativeLabels": [
+        "B"
+      ],
+      "sourceUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/enem/2021/2dia/enem2021_2dia_prova_amarelo.pdf",
+      "sourceSha256": "1d85f9bab48ecd7b2cb53869b78a0a0c249af593abb1c7cb057403a43cd9b477"
+    },
+    {
+      "url": "/question-media/enem-completo/enem-2021-d2-q094-p2-6.webp",
+      "width": 209,
+      "height": 77,
+      "sha256": "d954f1150fbb2c9490c23db930a0423a0deb1781dd6dde7b3870a79eaa0f2c7d",
+      "alphaCanvas": true,
+      "questionId": "enem_completo_2021_d2_q094",
+      "page": 2,
+      "box": [
+        411,
+        529,
+        512,
+        566
+      ],
+      "alternativeLabels": [
+        "D"
+      ],
+      "sourceUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/enem/2021/2dia/enem2021_2dia_prova_amarelo.pdf",
+      "sourceSha256": "1d85f9bab48ecd7b2cb53869b78a0a0c249af593abb1c7cb057403a43cd9b477"
+    },
+    {
+      "url": "/question-media/enem-completo/enem-2021-d2-q094-p2-7.webp",
+      "width": 264,
+      "height": 160,
+      "sha256": "2c38b444ef26f1897011bdc188871f2226d00d760447eb29f95dafbc5e3fe939",
+      "alphaCanvas": true,
+      "questionId": "enem_completo_2021_d2_q094",
+      "page": 2,
+      "box": [
+        411,
+        578,
+        523,
+        648
+      ],
+      "alternativeLabels": [
+        "E"
+      ],
+      "sourceUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/enem/2021/2dia/enem2021_2dia_prova_amarelo.pdf",
+      "sourceSha256": "1d85f9bab48ecd7b2cb53869b78a0a0c249af593abb1c7cb057403a43cd9b477"
+    },
+    {
+      "url": "/question-media/enem-completo/enem-2021-d2-q154-p21-6.webp",
+      "width": 436,
+      "height": 392,
+      "sha256": "9c9b7f068817850ad0d00546728864ec5af4cdb5d15b06416f0160de50e1ba2b",
+      "alphaCanvas": true,
+      "questionId": "enem_completo_2021_d2_q154",
+      "page": 21,
+      "box": [
+        34,
+        194,
+        212,
+        357
+      ],
+      "alternativeLabels": [
+        "A"
+      ],
+      "sourceUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/enem/2021/2dia/enem2021_2dia_prova_amarelo.pdf",
+      "sourceSha256": "1d85f9bab48ecd7b2cb53869b78a0a0c249af593abb1c7cb057403a43cd9b477"
+    },
+    {
+      "url": "/question-media/enem-completo/enem-2021-d2-q154-p21-7.webp",
+      "width": 436,
+      "height": 283,
+      "sha256": "3524a13c092bbfd28ac3a986281621150163a02e8dd57f3f0de1558c6065eb5b",
+      "alphaCanvas": true,
+      "questionId": "enem_completo_2021_d2_q154",
+      "page": 21,
+      "box": [
+        34,
+        406,
+        212,
+        530
+      ],
+      "alternativeLabels": [
+        "B"
+      ],
+      "sourceUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/enem/2021/2dia/enem2021_2dia_prova_amarelo.pdf",
+      "sourceSha256": "1d85f9bab48ecd7b2cb53869b78a0a0c249af593abb1c7cb057403a43cd9b477"
+    },
+    {
+      "url": "/question-media/enem-completo/enem-2021-d2-q154-p21-8.webp",
+      "width": 436,
+      "height": 284,
+      "sha256": "b5527308b8638770d63eba725f2ba77d0d484dca0fc8b9def73f9a8152aad775",
+      "alphaCanvas": true,
+      "questionId": "enem_completo_2021_d2_q154",
+      "page": 21,
+      "box": [
+        34,
+        578,
+        212,
+        700
+      ],
+      "alternativeLabels": [
+        "C"
+      ],
+      "sourceUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/enem/2021/2dia/enem2021_2dia_prova_amarelo.pdf",
+      "sourceSha256": "1d85f9bab48ecd7b2cb53869b78a0a0c249af593abb1c7cb057403a43cd9b477"
+    },
+    {
+      "url": "/question-media/enem-completo/enem-2021-d2-q154-p21-9.webp",
+      "width": 442,
+      "height": 392,
+      "sha256": "faa58b942c47735968f043f2bb3f4709c19f97cf96545d68e966c5ab59dc7e85",
+      "alphaCanvas": true,
+      "questionId": "enem_completo_2021_d2_q154",
+      "page": 21,
+      "box": [
+        288,
+        194,
+        467,
+        357
+      ],
+      "alternativeLabels": [
+        "D"
+      ],
+      "sourceUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/enem/2021/2dia/enem2021_2dia_prova_amarelo.pdf",
+      "sourceSha256": "1d85f9bab48ecd7b2cb53869b78a0a0c249af593abb1c7cb057403a43cd9b477"
+    },
+    {
+      "url": "/question-media/enem-completo/enem-2021-d2-q154-p21-10.webp",
+      "width": 442,
+      "height": 283,
+      "sha256": "ae418ec7a26dba7e9533b3adeef2515b560240fe15f31ffa6a75ab2595ac43bc",
+      "alphaCanvas": true,
+      "questionId": "enem_completo_2021_d2_q154",
+      "page": 21,
+      "box": [
+        288,
+        406,
+        467,
+        530
+      ],
+      "alternativeLabels": [
+        "E"
+      ],
+      "sourceUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/enem/2021/2dia/enem2021_2dia_prova_amarelo.pdf",
+      "sourceSha256": "1d85f9bab48ecd7b2cb53869b78a0a0c249af593abb1c7cb057403a43cd9b477"
+    },
+    {
+      "questionId": "enem_completo_2020_d2_q108",
+      "url": "/question-media/enem-completo/enem-2020-d2-q108-p7-1.webp",
+      "width": 414,
+      "height": 1289,
+      "sha256": "6c4572ea658948f9d718adbd19a391b0158d928584a61fcdf2e37bfa9e096ca9",
+      "page": 7,
+      "box": [
+        30,
+        215,
+        205,
+        735
+      ],
+      "alphaCanvas": true,
+      "alternativeLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "sourceUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/enem/2020/presencial/2dia/enem2020_2dia_prova_amarelo.pdf",
+      "sourceSha256": "3ea8f537cfaf836fbb337c73aac954320bd0a3098a382cba17f2d196d501fa1c"
+    },
+    {
+      "url": "/question-media/enem-completo/enem-2021-d2-q155-p22-5.webp",
+      "width": 589,
+      "height": 361,
+      "sha256": "897caf27a35df820510ac3852fa9d90e4fa898216bc171b0d9cccf267f52e28e",
+      "alphaCanvas": true,
+      "questionId": "enem_completo_2021_d2_q155",
+      "page": 22,
+      "box": [
+        30,
+        178,
+        268,
+        327
+      ],
+      "alternativeLabels": [
+        "A"
+      ],
+      "sourceUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/enem/2021/2dia/enem2021_2dia_prova_amarelo.pdf",
+      "sourceSha256": "1d85f9bab48ecd7b2cb53869b78a0a0c249af593abb1c7cb057403a43cd9b477"
+    },
+    {
+      "url": "/question-media/enem-completo/enem-2021-d2-q155-p22-6.webp",
+      "width": 627,
+      "height": 368,
+      "sha256": "dfcb3dbe7760d78a3fb1d5e3aab4de79935fd9a2ebe1300f080b01e4389953dc",
+      "alphaCanvas": true,
+      "questionId": "enem_completo_2021_d2_q155",
+      "page": 22,
+      "box": [
+        30,
+        371,
+        282,
+        521
+      ],
+      "alternativeLabels": [
+        "B"
+      ],
+      "sourceUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/enem/2021/2dia/enem2021_2dia_prova_amarelo.pdf",
+      "sourceSha256": "1d85f9bab48ecd7b2cb53869b78a0a0c249af593abb1c7cb057403a43cd9b477",
+      "excludedAdjacentBoxes": [
+        [
+          278,
+          368,
+          286,
+          384
+        ]
+      ]
+    },
+    {
+      "url": "/question-media/enem-completo/enem-2021-d2-q155-p22-7.webp",
+      "width": 616,
+      "height": 363,
+      "sha256": "1d365a79930bbcefddf85647b8be37b0ccbbdda3ff7c334b1abacb4030d01d0a",
+      "alphaCanvas": true,
+      "questionId": "enem_completo_2021_d2_q155",
+      "page": 22,
+      "box": [
+        30,
+        554,
+        282,
+        704
+      ],
+      "alternativeLabels": [
+        "C"
+      ],
+      "sourceUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/enem/2021/2dia/enem2021_2dia_prova_amarelo.pdf",
+      "sourceSha256": "1d85f9bab48ecd7b2cb53869b78a0a0c249af593abb1c7cb057403a43cd9b477"
+    },
+    {
+      "url": "/question-media/enem-completo/enem-2021-d2-q155-p22-8.webp",
+      "width": 635,
+      "height": 375,
+      "sha256": "7518b60c8594a200d35338b596fc9bc5479e2e3efed5d2db357db9d46a5850b2",
+      "alphaCanvas": true,
+      "questionId": "enem_completo_2021_d2_q155",
+      "page": 22,
+      "box": [
+        278,
+        178,
+        535,
+        333
+      ],
+      "alternativeLabels": [
+        "D"
+      ],
+      "sourceUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/enem/2021/2dia/enem2021_2dia_prova_amarelo.pdf",
+      "sourceSha256": "1d85f9bab48ecd7b2cb53869b78a0a0c249af593abb1c7cb057403a43cd9b477"
+    },
+    {
+      "url": "/question-media/enem-completo/enem-2021-d2-q155-p22-9.webp",
+      "width": 609,
+      "height": 358,
+      "sha256": "85e2a478104f2f1e678b6b8158cf12c9a25e1a4e19d0b62f8185dac2887b8730",
+      "alphaCanvas": true,
+      "questionId": "enem_completo_2021_d2_q155",
+      "page": 22,
+      "box": [
+        278,
+        371,
+        525,
+        521
+      ],
+      "alternativeLabels": [
+        "E"
+      ],
+      "sourceUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/enem/2021/2dia/enem2021_2dia_prova_amarelo.pdf",
+      "sourceSha256": "1d85f9bab48ecd7b2cb53869b78a0a0c249af593abb1c7cb057403a43cd9b477",
+      "excludedAdjacentBoxes": [
+        [
+          275,
+          480,
+          282,
+          522
+        ]
+      ]
     }
   ],
   "documents": [

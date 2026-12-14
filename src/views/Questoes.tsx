@@ -1,5 +1,8 @@
+import { useQuestionTimer } from '../hooks/useQuestionTimer';
+import { QuestionTimer } from '../components/QuestionTimer';
+import { suggestedQuestionSeconds } from '../lib/questionTiming';
 import React, { useContext, useEffect, useMemo, useRef, useState } from 'react';
-import { UNSAFE_LocationContext } from 'react-router-dom';
+import { Link, UNSAFE_LocationContext } from 'react-router-dom';
 import { useAmbienteDaTela } from './visual-boards/ambiente';
 import { ambienteDaMateria } from '../lib/visualAmbiente';
 import { useAuth } from '../context/AuthContext';
@@ -21,24 +24,22 @@ const ERROR_TYPE_ORDER: ErrorLog['type'][] = [
 import { Skeleton } from '../components/ui/Skeleton';
 import { AiText } from '../components/AiText';
 import { TopicMastery, ErrorLog, Question } from '../types';
-import { applyReviewOutcome, qualityFromAnswerCorrectness, intervalDaysOf, nextReviewDate } from '../lib/spacedRepetition';
+import { applyReviewOutcome, qualityFromAnswerCorrectness } from '../lib/spacedRepetition';
 import { motion, AnimatePresence } from 'motion/react';
 import {
   CheckCircle2,
   XCircle,
   RotateCcw,
   Sparkles,
-  BadgeCheck,
   Stethoscope,
-  ArrowRight,
   BookOpen,
   CloudOff,
 } from 'lucide-react';
 import { Panel } from '../components/ui/Panel';
 import { Button } from '../components/ui/Button';
-import { PALETTES } from '../prototypes/NucleoInstrumentalPrototype';
 import { SUBJECT_ICONS } from './Dashboard';
-import { mockTopics } from '../data/mockData';
+import { examBoards as examBoardCatalog } from '../data/examBoards';
+import { questionTopics, isQuestionOnlyTopic } from '../data/questionTopics';
 import { ALL, buildTopicHierarchy, filterByHierarchy } from '../lib/topicHierarchy';
 import { canonicalExamBoard, matchesExamFilters } from '../lib/questionExamFilters';
 import { matchesQuestionSearch } from '../lib/questionSearch';
@@ -50,37 +51,6 @@ function matchesSelectedExams(question: Question, boards: string[], year: string
     : boards.some(board => matchesExamFilters(question, board, year));
 }
 
-function Metric({
-  label,
-  value,
-  bar = false,
-  fill,
-  warn = false,
-}: {
-  label: string;
-  value: string;
-  bar?: boolean;
-  // Quanto da barra preencher, de 0 a 1. Sem isto a barra vinha com 62% fixos
-  // no CSS: ela aparecia cheia pela metade num treino 0/0 e nunca se mexia,
-  // o que fazia o painel mostrar um número e desenhar outro.
-  fill?: number;
-  warn?: boolean;
-}) {
-  return (
-    <div className="ni-metric">
-      <small>{label}</small>
-      <b className={warn ? 'warn' : ''}>{value}</b>
-      {bar && (
-        <i>
-          <span
-            style={{ '--bar-fill': `${Math.round(Math.min(1, Math.max(0, fill ?? 0)) * 100)}%` } as React.CSSProperties}
-          />
-        </i>
-      )}
-    </div>
-  );
-}
-
 function examSourceLabel(source: Question['examSource'] | string | undefined, styleOf?: string) {
   if (!source) return styleOf ? `Autoral · estilo ${styleOf}` : 'Banco de Questões';
   return typeof source === 'string' ? source : `${source.board}${source.year ? ` ${source.year}` : ' · reprodução em apostila'}${source.phase ? ` · ${source.phase}` : ''}${source.version ? ` · ${source.version}` : ''}${source.questionNumber ? ` · questão ${source.questionNumber}` : ''}`;
@@ -88,14 +58,16 @@ function examSourceLabel(source: Question['examSource'] | string | undefined, st
 
 export default function Questoes() {
   const { user } = useAuth();
-  const { mastery, updateMastery, isPersisted, syncError } = useUserMastery();
+  const { updateMastery, isPersisted, syncError } = useUserMastery();
   const { questions: mockQuestions, loading: questionsLoading, syncError: questionsSyncError } = useQuestions(true);
   const subjects = useMemo(() => ['Todas', ...new Set(mockQuestions.map((q) => q.subject))], [mockQuestions]);
   const localLocation = useContext(UNSAFE_LocationContext);
   const requestScope = new URLSearchParams(localLocation?.location.search ?? window.location.search);
-  const requestedTopic = mockTopics.find(topic => topic.id === requestScope.get('topic'));
+  const requestedTopic = questionTopics.find(topic => topic.id === requestScope.get('topic'));
+  const requestedQuestionId = requestScope.get('questao');
+  const requestedTimer = requestScope.get('timer') === '1';
   const rawBoard = canonicalExamBoard(requestScope.get('board') ?? '');
-  const requestedBoard = ['FUVEST', 'UNICAMP', 'UNESP', 'FAMERP', 'UNIFESP', 'ENEM'].includes(rawBoard) ? rawBoard : 'all';
+  const requestedBoard = examBoardCatalog.some(board => board.questionBoard === rawBoard) ? rawBoard : 'all';
   const [subjectFilter, setSubjectFilter] = useState(requestedTopic?.subject ?? 'Todas');
   // A matéria filtrada dá a cor da tela, como nos Resumos e no Visual.
   const ambiente = useMemo(() => (subjectFilter !== 'Todas' ? ambienteDaMateria(subjectFilter) : null), [subjectFilter]);
@@ -106,6 +78,8 @@ export default function Questoes() {
   const [boardFilters, setBoardFilters] = useState<string[]>(requestedBoard !== 'all' ? [requestedBoard] : []);
   const [yearFilter, setYearFilter] = useState('all');
   const [searchQuery, setSearchQuery] = useState('');
+  const [filtersOpen, setFiltersOpen] = useState(true);
+  const questionHeading = useRef<HTMLHeadingElement>(null);
   const examBoards = useMemo(() => [...new Set([...(requestedBoard !== 'all' ? [requestedBoard] : []), ...mockQuestions.flatMap(q => q.examSource ? [canonicalExamBoard(q.examSource.board)] : [])])].sort(), [mockQuestions, requestedBoard]);
   const examYears = useMemo(() => {
     const questions = mockQuestions.filter(q => q.examSource && matchesSelectedExams(q, boardFilters, 'all'));
@@ -115,8 +89,10 @@ export default function Questoes() {
     };
   }, [mockQuestions, boardFilters]);
   const [index, setIndex] = useState(0);
-  const [selectedOptionId, setSelectedOptionId] = useState<string | null>(null);
-  const [history, setHistory] = useState<{ questionId: string; correct: boolean }[]>([]);
+  const [answers, setAnswers] = useState<Record<string, string>>({});
+  const submittedQuestions = useRef(new Set<string>());
+  const [useTimer, setUseTimer] = useState(requestedTimer);
+  const [history, setHistory] = useState<{ questionId: string; correct: boolean; durationSeconds?: number }[]>([]);
   const [deepExplanation, setDeepExplanation] = useState<string | null>(null);
   const [loadingDeepExplanation, setLoadingDeepExplanation] = useState(false);
   const [deepExplanationError, setDeepExplanationError] = useState<string | null>(null);
@@ -132,7 +108,11 @@ export default function Questoes() {
   const [diagnosis, setDiagnosis] = useState<ErrorDiagnosis | null>(null);
   const [diagnosing, setDiagnosing] = useState(false);
   const [diagnosisFailed, setDiagnosisFailed] = useState(false);
-  const [diagnosisSaved, setDiagnosisSaved] = useState(false);
+  const [savedLogHref, setSavedLogHref] = useState<string | null>(null);
+  const [savingError, setSavingError] = useState(false);
+  const [errorSaveMessage, setErrorSaveMessage] = useState<string | null>(null);
+  const errorSaveRequest = useRef(0);
+  const pendingErrorId = useRef<string | null>(null);
   const [diagnosisDismissed, setDiagnosisDismissed] = useState(false);
   // Tipo com que o erro vai para o caderno. A IA preenche quando acerta o
   // diagnóstico, mas a escolha final é da estudante: ela sabe por que errou
@@ -166,8 +146,8 @@ export default function Questoes() {
   }, [mockQuestions, subjectFilter, boardFilters, yearFilter, searchQuery]);
 
   const topicTree = useMemo(() => {
-    const available = buildTopicHierarchy(scoped, mockTopics);
-    const selected = buildTopicHierarchy(mockQuestions.filter(q => subjectFilter === 'Todas' || q.subject === subjectFilter), mockTopics)
+    const available = buildTopicHierarchy(scoped, questionTopics);
+    const selected = buildTopicHierarchy(mockQuestions.filter(q => subjectFilter === 'Todas' || q.subject === subjectFilter), questionTopics)
       .filter(node => topicFilters.includes(node.id) && !available.some(other => other.id === node.id))
       .map(node => ({ ...node, count: 0, subtopics: [] }));
     return [...available, ...selected];
@@ -201,18 +181,23 @@ export default function Questoes() {
   }, [topicFilters, topicTree]);
 
   const pool = useMemo(() => {
+    if (requestedQuestionId) return mockQuestions.filter(q => q.id === requestedQuestionId);
     if (!topicFilters.length) return scoped;
     const selected = new Set(topicFilters.flatMap(topicId =>
-      filterByHierarchy(scoped, { topicId, subtopicId: subtopicFilter }, mockTopics).map(q => q.id)));
+      filterByHierarchy(scoped, { topicId, subtopicId: subtopicFilter }, questionTopics).map(q => q.id)));
     return scoped.filter(q => selected.has(q.id));
-  }, [scoped, topicFilters, subtopicFilter]);
+  }, [mockQuestions, requestedQuestionId, scoped, topicFilters, subtopicFilter]);
 
   const question = pool.length > 0 ? pool[index % pool.length] : null;
+  const selectedOptionId = question ? answers[question.id] ?? null : null;
+  const timer = useQuestionTimer(`${user?.uid ?? 'guest'}:${question?.id ?? 'empty'}`, Boolean(useTimer && question && question.status !== 'annulled'));
+  const [expectedOverride, setExpectedOverride] = useState<number | null>(null);
+  const expectedSeconds = expectedOverride ?? suggestedQuestionSeconds(question?.difficulty);
+  useEffect(() => { setHistory([]); setAnswers({}); submittedQuestions.current.clear(); setExpectedOverride(null); }, [user?.uid]);
   useEffect(() => {
     invalidateQuestionAi();
-    setSelectedOptionId(null);
     resetDiagnosisState();
-  }, [question?.id]);
+  }, [question?.id, user?.uid]);
   const answered = selectedOptionId !== null;
   const isCorrect = answered && question !== null && selectedOptionId === question.correctOptionId;
   const correctCount = history.filter((h) => h.correct).length;
@@ -221,15 +206,19 @@ export default function Questoes() {
     setDiagnosis(null);
     setDiagnosing(false);
     setDiagnosisFailed(false);
-    setDiagnosisSaved(false);
+    errorSaveRequest.current++;
+    pendingErrorId.current = null;
+    setSavedLogHref(null);
+    setSavingError(false);
+    setErrorSaveMessage(null);
     setDiagnosisDismissed(false);
     setErrorType('unknown');
   };
 
   const resetQuestionState = () => {
+    timer.restart();
     invalidateQuestionAi();
     setIndex(0);
-    setSelectedOptionId(null);
     setDeepExplanation(null);
     resetDiagnosisState();
   };
@@ -242,8 +231,19 @@ export default function Questoes() {
     setBoardFilters(requestedBoard !== 'all' ? [requestedBoard] : []);
     setYearFilter('all');
     setOnlyRealExams(requestedBoard !== 'all');
+    setUseTimer(requestedTimer);
+    setFiltersOpen(true);
+    if (requestedQuestionId) {
+      // A revisita é uma nova tentativa mesmo se a rota de treino já estiver aberta.
+      submittedQuestions.current.delete(requestedQuestionId);
+      setAnswers(previous => {
+        const next = { ...previous };
+        delete next[requestedQuestionId];
+        return next;
+      });
+    }
     resetQuestionState();
-  }, [requestScope.get('topic'), requestScope.get('chapter'), requestScope.get('board')]);
+  }, [requestScope.get('topic'), requestScope.get('chapter'), requestScope.get('board'), requestedQuestionId, requestedTimer]);
 
   const changeSubject = (subject: string) => {
     setSubjectFilter(subject);
@@ -288,10 +288,12 @@ export default function Questoes() {
   };
 
   const selectOption = (optionId: string) => {
-    if (answered || !question || question.status === 'annulled') return;
+    if (answered || !question || question.status === 'annulled' || submittedQuestions.current.has(question.id)) return;
+    submittedQuestions.current.add(question.id);
+    const timing = useTimer ? timer.finish() : null;
     const correct = optionId === question.correctOptionId;
-    setSelectedOptionId(optionId);
-    setHistory((h) => [...h, { questionId: question.id, correct }]);
+    setAnswers(previous => ({ ...previous, [question.id]: optionId }));
+    setHistory((h) => [...h, { questionId: question.id, correct, ...(timing ? { durationSeconds: timing.durationSeconds } : {}) }]);
 
     updateMastery((previous) => {
       const current = previous.find((item) => item.topicId === question.topicId);
@@ -316,7 +318,8 @@ export default function Questoes() {
 
     if (user) {
       addUserAttempt(user.uid, {
-        id: `attempt_${Date.now()}`,
+        id: `attempt_${crypto.randomUUID()}`,
+        ...(timing ? { ...timing, expectedDurationSeconds: expectedSeconds } : {}),
         questionId: question.id,
         topicId: question.topicId,
         correct,
@@ -329,10 +332,10 @@ export default function Questoes() {
     }
   };
 
-  const nextQuestion = () => {
+  const navigateQuestion = (direction: number) => {
+    timer.restart();
     invalidateQuestionAi();
-    setIndex((i) => (i + 1) % pool.length);
-    setSelectedOptionId(null);
+    setIndex((i) => Math.max(0, Math.min(pool.length - 1, i + direction)));
     setDeepExplanation(null);
     setErrorType('unknown');
     setStudentAccount('');
@@ -340,10 +343,12 @@ export default function Questoes() {
   };
 
   const resetSession = () => {
+    timer.restart();
     invalidateQuestionAi();
     setIndex(0);
-    setSelectedOptionId(null);
     setHistory([]);
+    setAnswers({});
+    submittedQuestions.current.clear();
     setDeepExplanation(null);
     setErrorType('unknown');
     setStudentAccount('');
@@ -391,8 +396,15 @@ export default function Questoes() {
   // Registrar o erro NÃO depende da IA. Antes dependia — o guard exigia um
   // diagnóstico, então uma falha de rede tornava o erro impossível de
   // registrar, que é justamente quando registrar importa.
-  const saveErrorToLog = () => {
-    if (!question || !selectedOptionId) return;
+  const saveErrorToLog = async () => {
+    if (!question || !selectedOptionId || savingError) return;
+    if (!user) {
+      setErrorSaveMessage('Entre na sua conta para salvar este erro no Caderno.');
+      return;
+    }
+    const request = ++errorSaveRequest.current;
+    const errorId = pendingErrorId.current ?? `err_${question.id}_${crypto.randomUUID()}`;
+    pendingErrorId.current = errorId;
     const selectedOption = question.options.find((o) => o.id === selectedOptionId);
     const correctOption = question.options.find((o) => o.id === question.correctOptionId);
     // A hipótese só entra no registro se a IA de fato produziu uma E a
@@ -406,9 +418,13 @@ export default function Questoes() {
         ? 'motivo ainda não identificado'
         : 'classificado por você';
     const log: ErrorLog = {
-      id: `err_${question.id}_${Date.now()}`,
+      id: errorId,
       questionId: question.id,
       topicId: question.topicId,
+      ...(question.examSource ? {
+        examBoard: canonicalExamBoard(question.examSource.board),
+        ...(question.examSource.year != null ? { examYear: question.examSource.year } : {}),
+      } : {}),
       date: new Date().toISOString(),
       type: errorType,
       notes: [
@@ -434,10 +450,20 @@ export default function Questoes() {
       // o caderno deixaria de mostrar que esse erro ainda pede diagnostico.
       confidence: errorType === 'unknown' ? 'baixa' : 'confirmado',
     };
-    if (user) {
-      addUserErrorLog(user.uid, log).catch((error) => console.error('Failed to save error log:', error));
+    setSavingError(true);
+    setErrorSaveMessage(null);
+    try {
+      await addUserErrorLog(user.uid, log);
+      if (request !== errorSaveRequest.current) return;
+      const scope = new URLSearchParams({ registro: log.id });
+      if (log.examBoard === 'FAMERP' || log.examBoard === 'UNIFESP') scope.set('banca', log.examBoard);
+      setSavedLogHref(`/erros?${scope}`);
+    } catch (error) {
+      console.error('Failed to save error log:', error);
+      if (request === errorSaveRequest.current) setErrorSaveMessage('Não foi possível salvar o erro. Tente de novo.');
+    } finally {
+      if (request === errorSaveRequest.current) setSavingError(false);
     }
-    setDiagnosisSaved(true);
   };
 
   const dismissDiagnosis = () => {
@@ -464,7 +490,7 @@ export default function Questoes() {
         questionId: question.id,
         selectedOptionId,
         board: question.examSource?.board,
-        topic: mockTopics.find((topic) => topic.id === question.topicId)?.name,
+        topic: questionTopics.find((topic) => topic.id === question.topicId)?.name,
         chapter: question.chapter,
         prompt: question.prompt,
         subject: question.subject,
@@ -485,22 +511,6 @@ export default function Questoes() {
       if (explanationRequest.current === requestNumber) setLoadingDeepExplanation(false);
     }
   };
-
-  const precisionPercent = history.length > 0 ? `${Math.round((correctCount / history.length) * 100)}%` : '—';
-
-  // O painel afirma que cada acerto estende o ciclo de revisão do tópico. Isso
-  // é verdade — applyReviewOutcome roda a cada resposta —, mas nada disso
-  // aparecia na tela, então a frase era indistinguível de enfeite. Estes dois
-  // números são lidos do mesmo registro que o motor grava.
-  const topicMastery = question ? mastery.find((item) => item.topicId === question.topicId) : undefined;
-  const masteryPercent = topicMastery ? `${Math.round(topicMastery.level)}%` : '—';
-  const nextReviewLabel = (() => {
-    if (!topicMastery) return 'após a 1ª resposta';
-    const dias = Math.round((nextReviewDate(topicMastery).getTime() - Date.now()) / 86400000);
-    if (dias <= 0) return 'hoje';
-    if (dias === 1) return 'amanhã';
-    return `em ${dias} dias`;
-  })();
 
   return (
     // A tela fixava no contêiner a paleta da matéria da questão, e a variável
@@ -546,51 +556,59 @@ export default function Questoes() {
       {syncError && <p className="text-xs text-rose-500 mb-2">{syncError}</p>}
       {questionsSyncError && <p className="text-xs text-rose-500 mb-2">{questionsSyncError}</p>}
 
-      {/* Subject Filter & Real Exams Toggle */}
-      <div className="ni-subjects">
-        {subjects.map((subject) => {
-          const active = subjectFilter === subject;
-          const Icon = SUBJECT_ICONS[subject] ?? BookOpen;
-          const subPalette = PALETTES[subject] ?? PALETTES.Matemática;
-          return (
-            <button
-              key={subject}
-              onClick={() => changeSubject(subject)}
-              // O estado ativo vem do design system (.ni-subjects button.active),
-              // igual ao botão de questões reais logo abaixo. O estilo inline que
-              // ficava aqui pintava o chip com a paleta da matéria e escrevia o
-              // rótulo na cor "wash" dela — em "Todas", que não é matéria nenhuma,
-              // isso caía no fallback de Matemática e dava azul sobre azul, com
-              // contraste de 2,19:1 (o mínimo legível é 4,5:1).
-              className={active ? 'active' : ''}
-              style={{ display: 'inline-flex', alignItems: 'center', gap: '6px' }}
-            >
-              {subject !== 'Todas' && <Icon className="w-3 h-3" style={{ color: subPalette.primary }} />}
-              <span>{subject}</span>
-            </button>
-          );
-        })}
-        <button
-          onClick={toggleRealExams}
-          className={onlyRealExams ? 'active' : ''}
-          style={{ display: 'inline-flex', alignItems: 'center', gap: '6px' }}
-        >
-          <BadgeCheck className="w-3 h-3" />
-          <span>Só Questões Reais ({realExamCount})</span>
-        </button>
-      </div>
-
+      {requestedQuestionId ? (
+        <div className="mb-5 flex flex-wrap items-center gap-x-4 gap-y-1">
+          {localLocation && <Link to="/questoes" className="ni-link inline-flex min-h-11 items-center text-sm">Abrir filtros do banco</Link>}
+          {question && <p className="text-sm text-[var(--dim)]">Revisita de uma questão</p>}
+        </div>
+      ) : <section aria-label="Seleção de questões" className="mb-5 rounded-xl border border-[var(--line)] bg-[var(--surface)] p-4">
+        <div className="flex flex-wrap items-start justify-between gap-3">
+          <div className="min-w-0 flex-1">
+            <h2 className="text-base font-medium">{filtersOpen ? 'Escolha suas questões' : 'Seu recorte de treino'}</h2>
+            {!filtersOpen && <p className="mt-1 break-words text-sm text-[var(--dim)]">{[
+              subjectFilter === 'Todas' ? 'Todas as matérias' : subjectFilter,
+              ...topicFilters.map(id => questionTopics.find(topic => topic.id === id)?.name ?? 'Fora do currículo'),
+              subtopicFilter !== ALL ? subtopicFilter : '',
+              boardFilters.length ? boardFilters.join(', ') : 'Todas as bancas',
+              yearFilter === 'all' ? '' : yearFilter === 'unknown' ? 'Ano não identificado' : yearFilter,
+              onlyRealExams ? 'Só questões reais' : '',
+              searchQuery ? `Busca: “${searchQuery}”` : '',
+            ].filter(Boolean).join(' · ')}</p>}
+            <p role="status" className="mt-1 text-xs text-[var(--dim)]">{questionsLoading ? 'Carregando questões…' : `${pool.length} ${pool.length === 1 ? 'questão encontrada' : 'questões encontradas'}`}</p>
+          </div>
+          <button type="button" aria-expanded={filtersOpen} aria-controls="question-filters" onClick={() => {
+            if (!filtersOpen && timer.running) timer.togglePause();
+            setFiltersOpen(open => !open);
+            if (filtersOpen) requestAnimationFrame(() => questionHeading.current?.focus());
+          }} className="min-h-11 shrink-0 rounded-lg border border-[var(--line)] px-3 py-2 text-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2">{filtersOpen ? 'Recolher filtros' : 'Editar filtros'}</button>
+        </div>
+        <form id="question-filters" hidden={!filtersOpen} onSubmit={event => {
+          event.preventDefault();
+          if (questionsLoading || !pool.length) return;
+          resetQuestionState();
+          setFiltersOpen(false);
+          requestAnimationFrame(() => questionHeading.current?.focus());
+        }} className="mt-4 space-y-4">
+        <div className="flex flex-wrap items-end gap-3">
+          <label className="crivo-topic-filter flex-1"><span>Matéria</span>
+            <select value={subjectFilter} onChange={event => changeSubject(event.target.value)}>
+              {subjects.map(subject => <option key={subject} value={subject}>{subject === 'Todas' ? 'Todas as matérias' : subject}</option>)}
+            </select>
+          </label>
+          <button type="button" onClick={toggleRealExams} aria-pressed={onlyRealExams} className="min-h-11 rounded-lg border border-[var(--line)] px-3 py-2 text-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2">
+            Só Questões Reais ({realExamCount}){onlyRealExams ? ' · selecionado' : ''}
+          </button>
+        </div>
       <div className="mb-4 space-y-2">
         <label className="crivo-topic-filter">
-          <span>Buscar questões</span>
+          <span>Palavras-chave</span>
           <input type="search" value={searchQuery} maxLength={200}
             placeholder="Palavras do enunciado, capítulo ou origem"
             onChange={event => { setSearchQuery(event.target.value); resetQuestionState(); }}
-            aria-describedby="question-search-help"
+            aria-label="Buscar questões" aria-describedby="question-search-help"
             className="w-full min-w-0 rounded-lg border border-[var(--line)] bg-transparent p-3 text-sm" />
         </label>
         <p id="question-search-help" className="text-xs text-[var(--dim)]">Busca no banco carregado, sem diferenciar acentos. Os filtros abaixo continuam valendo.</p>
-        <p role="status" className="text-xs text-[var(--dim)]">{questionsLoading ? 'Carregando questões…' : `${pool.length} ${pool.length === 1 ? 'questão encontrada' : 'questões encontradas'}`}</p>
         {searchQuery && <button type="button" className="ni-link text-sm" onClick={() => { setSearchQuery(''); resetQuestionState(); }}>Limpar busca</button>}
       </div>
       <div className="crivo-topic-filters">
@@ -634,8 +652,15 @@ export default function Questoes() {
         </p>
       )}
 
+        <div className="flex flex-wrap items-center gap-3">
+          <Button type="submit" disabled={questionsLoading || !pool.length}>Buscar questões</Button>
+          <p className="text-xs text-[var(--dim)]">Os filtros ficam recolhidos após a busca. O cronômetro é opcional; você pode responder diretamente.</p>
+        </div>
+        </form>
+      </section>}
+
       {question ? (
-        <section className="ni-grid ni-grid--practice">
+        <section className="grid grid-cols-1">
           {/* Left Workspace Panel */}
           <Panel subject={question.subject} interactive className="ni-panel ni-workspace">
             <div className="flex items-center justify-between gap-4">
@@ -647,12 +672,28 @@ export default function Questoes() {
               </span>
             </div>
 
+            {isQuestionOnlyTopic(question.topicId) && <p className="my-3 text-xs text-[var(--dim)]">Assunto complementar do banco de questões. Ainda não há um módulo correspondente na sua grade de estudo.</p>}
+
+            <nav aria-label="Navegação das questões" className="my-4 flex flex-wrap items-center gap-3">
+              <Button variant="secondary" subject={question.subject} disabled={index === 0} onClick={() => navigateQuestion(-1)}>Questão anterior</Button>
+              <Button subject={question.subject} disabled={index >= pool.length - 1} onClick={() => navigateQuestion(1)}>Próxima questão</Button>
+              <Button variant="ghost" onClick={resetSession}><RotateCcw className="h-4 w-4" aria-hidden="true" />Reiniciar treino</Button>
+            </nav>
+
+            {question.status !== 'annulled' && <>
+              <label className="my-4 flex min-h-11 items-center gap-2 text-sm">
+                <input type="checkbox" checked={useTimer} disabled={answered} onChange={event => { setUseTimer(event.target.checked); timer.restart(); }} />
+                Usar cronômetro (opcional)
+              </label>
+              {useTimer && (!answered || timer.finished) && <QuestionTimer seconds={timer.seconds} expectedSeconds={expectedSeconds} started={timer.started} onStart={timer.start} running={timer.running} manualPause={timer.manualPause} finished={timer.finished} onTogglePause={timer.togglePause} onExpectedChange={setExpectedOverride} />}
+            </>}
+
             {/* O título era "Qual é o próximo passo do raciocínio?" em toda
                 questão, inclusive nas que não pedem raciocínio em etapas. */}
-            <h2>Escolha uma alternativa.</h2>
+            <h2 ref={questionHeading} tabIndex={-1} className="scroll-mt-24">Escolha uma alternativa.</h2>
             <p>O feedback e a justificativa só aparecem após a sua tentativa.</p>
 
-            <div className="ni-question"><QuestionStatement question={question} /></div>
+            <div className="ni-question min-w-0" style={{ maxWidth: 'none' }}><QuestionStatement question={question} /></div>
 
             <div className="ni-options" style={{ gridTemplateColumns: '1fr' }}>
               {question.options.map((option) => {
@@ -685,19 +726,9 @@ export default function Questoes() {
 
             {question.status === 'annulled' && <div className="mt-6 space-y-3" role="status">
               <p>Questão anulada no gabarito definitivo. Disponível para consulta, sem correção ou efeito no progresso.</p>
-              <Button subject={question.subject} onClick={nextQuestion}>Próxima questão</Button>
             </div>}
             {answered && question.status !== 'annulled' && (
               <div className="mt-6 flex flex-col gap-4">
-                <Button
-                  subject={question.subject}
-                  onClick={nextQuestion}
-                  className="ni-primary w-full"
-                >
-                  <ArrowRight className="w-4 h-4 mr-2" />
-                  Próxima questão
-                </Button>
-
                 {/* Explanation & Diagnosis */}
                 <div className="p-4 rounded-xl border border-[var(--line)] bg-[var(--surface2)]/40 text-left space-y-3">
                   <div className="flex items-center justify-between">
@@ -749,7 +780,7 @@ export default function Questoes() {
                             Próximo passo ({INTERVENTION_LABELS[diagnosis.intervention.type]}):{' '}
                             {diagnosis.intervention.description}
                           </p>
-                          {!diagnosisSaved && (
+                          {!savedLogHref && !savingError && (
                             <button
                               onClick={dismissDiagnosis}
                               className="text-[11px] underline text-amber-200/70 hover:text-amber-200"
@@ -775,10 +806,11 @@ export default function Questoes() {
                         </div>
                       )}
 
-                      {diagnosisSaved ? (
-                        <div className="flex items-center gap-1.5 text-emerald-300">
+                      {savedLogHref ? (
+                        <div className="flex flex-wrap items-center gap-1.5 text-emerald-300">
                           <CheckCircle2 className="w-3.5 h-3.5" />
                           <span>Registrado no Caderno de Erros.</span>
+                          {localLocation && <Link to={savedLogHref} className="ni-link inline-flex min-h-11 items-center">Abrir este registro</Link>}
                         </div>
                       ) : (
                         <div className="space-y-2 pt-1">
@@ -789,6 +821,7 @@ export default function Questoes() {
                             <select
                               id="tipo-erro"
                               value={errorType}
+                              disabled={savingError}
                               onChange={(e) => setErrorType(e.target.value as ErrorLog['type'])}
                               className="bg-transparent border border-amber-500/40 rounded px-1.5 py-1 text-[11px] text-amber-100"
                             >
@@ -798,10 +831,11 @@ export default function Questoes() {
                                 </option>
                               ))}
                             </select>
-                            <Button onClick={saveErrorToLog} className="text-[11px] px-2 py-1">
-                              Adicionar ao Caderno de Erros
+                            <Button onClick={saveErrorToLog} disabled={savingError} className="text-[11px] px-2 py-1">
+                              {savingError ? 'Salvando erro…' : 'Adicionar ao Caderno de Erros'}
                             </Button>
                           </div>
+                          {errorSaveMessage && <p role="alert">{errorSaveMessage}</p>}
 
                           {/* Nao saber o motivo e o caso mais comum e o mais
                               util de diagnosticar. Em vez de obrigar a escolher
@@ -842,47 +876,6 @@ export default function Questoes() {
             )}
           </Panel>
 
-          {/* Right Session Side Panel */}
-          <Panel subject={question.subject} interactive className="ni-panel ni-session-side">
-            <span className="ni-kicker">Este treino</span>
-            <div className="ni-timer" style={{ fontSize: '36px' }}>
-              {correctCount} / {history.length}
-            </div>
-
-            <Metric
-              label="Taxa de acerto"
-              value={precisionPercent}
-              bar
-              fill={history.length > 0 ? correctCount / history.length : 0}
-            />
-            <Metric label="Filtro ativo" value={subjectFilter} />
-            <Metric
-              label="Domínio deste tópico"
-              value={masteryPercent}
-              bar
-              fill={topicMastery ? topicMastery.level / 100 : 0}
-            />
-            <Metric label="Próxima revisão" value={nextReviewLabel} />
-
-            <div className="ni-stack">
-              <span />
-              <span />
-              <span />
-            </div>
-
-            <p>
-              Cada resposta recalcula o domínio e o intervalo acima: acerto empurra a próxima revisão para mais
-              longe, erro traz de volta para perto.
-            </p>
-
-            <div className="mt-6 pt-3 border-t border-[var(--line)] flex items-center justify-between text-xs text-[var(--dim)]">
-              <button onClick={resetSession} className="flex items-center gap-1.5 hover:text-[var(--text)]">
-                <RotateCcw className="w-3.5 h-3.5" />
-                Reiniciar treino
-              </button>
-              <span>{pool.length} questões disponíveis</span>
-            </div>
-          </Panel>
         </section>
       ) : questionsLoading ? (
         // O banco de questões agora é buscado, não vem no bundle: sem este
@@ -895,8 +888,8 @@ export default function Questoes() {
         </div>
       ) : (
         <div className="text-center py-16 space-y-2">
-          <p className="text-[var(--dim)]">Nenhuma questão encontrada para este filtro.</p>
-          {onlyRealExams && realExamCount === 0 && !searchQuery.trim() && (
+          <p className="text-[var(--dim)]">{requestedQuestionId ? 'Esta questão não está disponível no banco carregado.' : 'Nenhuma questão encontrada para este filtro.'}</p>
+          {!requestedQuestionId && onlyRealExams && realExamCount === 0 && !searchQuery.trim() && (
             // Distingue "o filtro não achou nada aqui" de "o banco carregado
             // não tem questão de prova nenhuma" — o segundo caso costuma ser
             // Firestore desatualizado, e o caminho é semear em /admin/conteudo.
