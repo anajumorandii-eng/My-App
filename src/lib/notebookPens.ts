@@ -1,0 +1,269 @@
+// Kit de canetas dos Cadernos. Pedido da Ana Júlia em 14/12/2026, com o
+// Notas+ de referência: "pouquíssimas canetas". Antes havia uma caneta e um
+// marca-texto; agora cada traço guarda o estilo da ponta e é desenhado por
+// ele. O estilo é um campo opcional do traço: traço antigo, sem estilo, lê
+// como caneta-tinteiro ou marcador, que era exatamente como já aparecia.
+//
+// Módulo puro, em node:test: a geometria de cada ponta é conferida sem DOM.
+import type { InkTool, Stroke } from './notebooks';
+
+export type PenStyle =
+  | 'fountain' | 'ballpoint' | 'monoline' | 'pencil' | 'brush' | 'calligraphy'
+  | 'crayon' | 'watercolor' | 'dashed' | 'dotted' | 'wavy' | 'double' | 'triple'
+  | 'marker' | 'chisel';
+
+export const PEN_STYLES: readonly PenStyle[] = [
+  'fountain', 'ballpoint', 'monoline', 'pencil', 'brush', 'calligraphy', 'crayon', 'watercolor',
+  'dashed', 'dotted', 'wavy', 'double', 'triple', 'marker', 'chisel',
+];
+const STYLE_SET = new Set<string>(PEN_STYLES);
+const HIGHLIGHT_STYLES = new Set<PenStyle>(['marker', 'chisel']);
+
+export function isPenStyle(v: unknown): v is PenStyle {
+  return typeof v === 'string' && STYLE_SET.has(v);
+}
+
+/** O estilo vale para a ferramenta? Marcador com ponta de lápis não existe. */
+export function styleFits(tool: InkTool, style: PenStyle): boolean {
+  return (tool === 'highlighter') === HIGHLIGHT_STYLES.has(style);
+}
+
+export function styleOf(stroke: Pick<Stroke, 'tool' | 'style'>): PenStyle {
+  if (stroke.style && styleFits(stroke.tool, stroke.style)) return stroke.style;
+  return stroke.tool === 'highlighter' ? 'marker' : 'fountain';
+}
+
+export interface PenPreset {
+  id: string;
+  label: string;
+  group: 'Canetas' | 'Lápis' | 'Marcadores' | 'Linhas' | 'Arte';
+  tool: InkTool;
+  style: PenStyle;
+  color: string;
+  width: number;
+}
+
+const P = (id: string, label: string, group: PenPreset['group'], tool: InkTool, style: PenStyle, color: string, width: number): PenPreset =>
+  ({ id, label, group, tool, style, color, width });
+
+/** Caixa de canetas. Cor e espessura são o ponto de partida: mudam na barra. */
+export const PEN_KIT: readonly PenPreset[] = [
+  P('fonte-1', 'Tinteiro preta', 'Canetas', 'pen', 'fountain', '#1f1f1f', 2.6),
+  P('fonte-2', 'Tinteiro azul', 'Canetas', 'pen', 'fountain', '#2c4a7a', 2.6),
+  P('fonte-3', 'Tinteiro vinho', 'Canetas', 'pen', 'fountain', '#7a2e3b', 2.6),
+  P('fonte-4', 'Tinteiro verde', 'Canetas', 'pen', 'fountain', '#2f5d50', 2.6),
+  P('esfero-1', 'Esferográfica preta', 'Canetas', 'pen', 'ballpoint', '#1f1f1f', 2),
+  P('esfero-2', 'Esferográfica azul', 'Canetas', 'pen', 'ballpoint', '#1d4fa8', 2),
+  P('esfero-3', 'Esferográfica vermelha', 'Canetas', 'pen', 'ballpoint', '#b3261e', 2),
+  P('mono-1', 'Monolinha preta', 'Canetas', 'pen', 'monoline', '#1f1f1f', 2.4),
+  P('mono-2', 'Monolinha roxa', 'Canetas', 'pen', 'monoline', '#5b3f7a', 2.4),
+  P('caligrafia', 'Caligrafia', 'Canetas', 'pen', 'calligraphy', '#1f1f1f', 5),
+  P('lapis-1', 'Lápis grafite', 'Lápis', 'pen', 'pencil', '#4a4a4a', 2.2),
+  P('lapis-2', 'Lápis azul', 'Lápis', 'pen', 'pencil', '#2c4a7a', 2.2),
+  P('lapis-3', 'Lápis vermelho', 'Lápis', 'pen', 'pencil', '#b3261e', 2.2),
+  P('lapis-4', 'Lápis verde', 'Lápis', 'pen', 'pencil', '#2f7a4f', 2.2),
+  P('cera', 'Lápis de cera', 'Lápis', 'pen', 'crayon', '#c0562b', 7),
+  P('marca-1', 'Marcador amarelo', 'Marcadores', 'highlighter', 'marker', '#ffe066', 18),
+  P('marca-2', 'Marcador verde', 'Marcadores', 'highlighter', 'marker', '#9be7a1', 18),
+  P('marca-3', 'Marcador azul', 'Marcadores', 'highlighter', 'marker', '#9ad0ff', 18),
+  P('marca-4', 'Marcador rosa', 'Marcadores', 'highlighter', 'marker', '#ffb3c7', 18),
+  P('chanfro', 'Marcador chanfrado', 'Marcadores', 'highlighter', 'chisel', '#ffc46b', 18),
+  P('tracejada', 'Linha tracejada', 'Linhas', 'pen', 'dashed', '#1f1f1f', 2.4),
+  P('pontilhada', 'Linha pontilhada', 'Linhas', 'pen', 'dotted', '#2c4a7a', 3),
+  P('ondulada', 'Linha ondulada', 'Linhas', 'pen', 'wavy', '#7a2e3b', 2),
+  P('dupla', 'Linha dupla', 'Linhas', 'pen', 'double', '#1f1f1f', 1.6),
+  P('tripla', 'Linha tripla', 'Linhas', 'pen', 'triple', '#2f5d50', 1.4),
+  P('pincel', 'Pincel', 'Arte', 'pen', 'brush', '#1f1f1f', 6),
+  P('aquarela', 'Aquarela', 'Arte', 'pen', 'watercolor', '#3d7ab8', 14),
+];
+
+/** A barra começa com estas, as mesmas marcadas por padrão no Notas+. */
+export const DEFAULT_KIT_IDS: readonly string[] = ['fonte-1', 'esfero-2', 'lapis-1', 'marca-1', 'marca-3', 'tracejada', 'ondulada', 'pincel'];
+
+const KIT_IDS = new Set(PEN_KIT.map((p) => p.id));
+/** Lê a escolha guardada; id desconhecido some, lista vazia volta ao padrão. */
+export function parseKit(raw: unknown): string[] {
+  if (!Array.isArray(raw)) return [...DEFAULT_KIT_IDS];
+  const ids = [...new Set(raw.filter((v): v is string => typeof v === 'string' && KIT_IDS.has(v)))];
+  return ids.length ? ids : [...DEFAULT_KIT_IDS];
+}
+
+export function presetById(id: string): PenPreset | undefined {
+  return PEN_KIT.find((p) => p.id === id);
+}
+
+// ---------------------------------------------------------------- geometria
+
+/** Uma peça desenhável: área preenchida ou linha de centro com traço. */
+export interface InkPiece {
+  d: string;
+  mode: 'fill' | 'stroke';
+  /** Só em 'stroke': espessura e tracejado da linha. */
+  width?: number;
+  dash?: string;
+  opacity: number;
+  /** Textura do papel aplicada pelo filtro SVG do mesmo nome. */
+  filter?: 'grain' | 'wax' | 'bleed';
+  blend?: 'multiply';
+}
+
+const f = (v: number) => (Math.round(v * 10) / 10).toString();
+const clamp01 = (v: number) => (Number.isFinite(v) ? Math.max(0, Math.min(1, v)) : 0.5);
+
+type Half = (i: number, dx: number, dy: number) => number;
+
+/** Contorno com meia-largura por ponto: a forma de toda ponta preenchida. */
+function outline(p: number[], half: Half): string {
+  const n = p.length / 3;
+  if (n === 0) return '';
+  if (n === 1) {
+    const r = half(0, 1, 0), x = p[0], y = p[1];
+    return `M${f(x - r)} ${f(y)}a${f(r)} ${f(r)} 0 1 0 ${f(2 * r)} 0a${f(r)} ${f(r)} 0 1 0 ${f(-2 * r)} 0Z`;
+  }
+  const left: string[] = [], right: string[] = [], radii: number[] = [];
+  for (let i = 0; i < n; i++) {
+    const a = Math.max(0, i - 1), b = Math.min(n - 1, i + 1);
+    let dx = p[b * 3] - p[a * 3], dy = p[b * 3 + 1] - p[a * 3 + 1];
+    const len = Math.hypot(dx, dy) || 1;
+    dx /= len; dy /= len;
+    const r = half(i, dx, dy);
+    radii.push(r);
+    left.push(`${f(p[i * 3] - dy * r)} ${f(p[i * 3 + 1] + dx * r)}`);
+    right.push(`${f(p[i * 3] + dy * r)} ${f(p[i * 3 + 1] - dx * r)}`);
+  }
+  const end = radii[n - 1], start = radii[0];
+  return `M${left[0]}L${left.slice(1).join('L')}A${f(end)} ${f(end)} 0 0 0 ${right[n - 1]}L${right.slice(0, -1).reverse().join('L')}A${f(start)} ${f(start)} 0 0 0 ${left[0]}Z`;
+}
+
+/** Linha de centro deslocada na perpendicular: base das linhas duplas e da onda. */
+function offsetLine(p: number[], offset: (i: number, along: number) => number): string {
+  const n = p.length / 3;
+  if (n === 0) return '';
+  const out: string[] = [];
+  let along = 0;
+  for (let i = 0; i < n; i++) {
+    if (i > 0) along += Math.hypot(p[i * 3] - p[i * 3 - 3], p[i * 3 + 1] - p[i * 3 - 2]);
+    const a = Math.max(0, i - 1), b = Math.min(n - 1, i + 1);
+    let dx = p[b * 3] - p[a * 3], dy = p[b * 3 + 1] - p[a * 3 + 1];
+    const len = Math.hypot(dx, dy) || 1;
+    dx /= len; dy /= len;
+    const o = offset(i, along);
+    out.push(`${f(p[i * 3] - dy * o)} ${f(p[i * 3 + 1] + dx * o)}`);
+  }
+  // Um ponto só vira um segmento de zero comprimento, que com ponta redonda
+  // aparece como pingo em vez de sumir.
+  return n === 1 ? `M${out[0]}L${out[0]}` : `M${out[0]}L${out.slice(1).join('L')}`;
+}
+
+/**
+ * Densifica a linha antes da onda: com pontos simplificados a 30 px de
+ * distância, uma onda de 14 px de período virava ziguezague aleatório.
+ */
+export function resample(p: number[], step: number): number[] {
+  const n = p.length / 3;
+  if (n < 2) return p.slice();
+  const out = [p[0], p[1], p[2]];
+  for (let i = 1; i < n; i++) {
+    const ax = p[i * 3 - 3], ay = p[i * 3 - 2], az = p[i * 3 - 1];
+    const bx = p[i * 3], by = p[i * 3 + 1], bz = p[i * 3 + 2];
+    const k = Math.max(1, Math.ceil(Math.hypot(bx - ax, by - ay) / step));
+    for (let j = 1; j <= k; j++) out.push(ax + ((bx - ax) * j) / k, ay + ((by - ay) * j) / k, az + ((bz - az) * j) / k);
+  }
+  return out;
+}
+
+/** Peças que desenham o traço; a tela e a exportação PNG usam as mesmas. */
+export function strokePieces(stroke: Pick<Stroke, 'points' | 'width' | 'tool' | 'style'>): InkPiece[] {
+  const p = stroke.points, w = stroke.width;
+  if (p.length < 3) return [];
+  const pressure = (i: number) => clamp01(p[i * 3 + 2]);
+  switch (styleOf(stroke)) {
+    case 'fountain':
+      return [{ d: outline(p, (i) => (w / 2) * (0.45 + 1.1 * pressure(i))), mode: 'fill', opacity: 1 }];
+    case 'ballpoint':
+      // Esferográfica quase não responde à pressão: a esfera rola igual.
+      return [{ d: outline(p, (i) => (w / 2) * (0.85 + 0.3 * pressure(i))), mode: 'fill', opacity: 0.94 }];
+    case 'monoline':
+      return [{ d: outline(p, () => w / 2), mode: 'fill', opacity: 1 }];
+    case 'brush':
+      // Pincel vai do fio à mancha: a pressão manda quase toda a largura.
+      return [{ d: outline(p, (i) => (w / 2) * (0.12 + 1.6 * pressure(i) ** 1.4)), mode: 'fill', opacity: 0.96 }];
+    case 'calligraphy': {
+      // Bico chato a 45°: largo quando o gesto cruza o bico, fino ao longo dele.
+      const nx = Math.SQRT1_2, ny = -Math.SQRT1_2;
+      return [{ d: outline(p, (_, dx, dy) => (w / 2) * (0.18 + 0.82 * Math.abs(dx * ny - dy * nx))), mode: 'fill', opacity: 1 }];
+    }
+    case 'pencil':
+      return [{ d: outline(p, (i) => (w / 2) * (0.6 + 0.7 * pressure(i))), mode: 'fill', opacity: 0.55 + 0.4 * avgPressure(p), filter: 'grain' }];
+    case 'crayon':
+      return [{ d: outline(p, (i) => (w / 2) * (0.8 + 0.4 * pressure(i))), mode: 'fill', opacity: 0.88, filter: 'wax' }];
+    case 'watercolor':
+      return [{ d: outline(p, (i) => (w / 2) * (0.6 + 0.8 * pressure(i))), mode: 'fill', opacity: 0.38, filter: 'bleed', blend: 'multiply' }];
+    case 'dashed':
+      return [{ d: offsetLine(p, () => 0), mode: 'stroke', width: w, dash: `${f(w * 4)} ${f(w * 3)}`, opacity: 1 }];
+    case 'dotted':
+      // Traço de comprimento 0 com ponta redonda: cada um vira um ponto.
+      return [{ d: offsetLine(p, () => 0), mode: 'stroke', width: w, dash: `0 ${f(w * 2.6)}`, opacity: 1 }];
+    case 'wavy': {
+      const dense = resample(p, 2);
+      const amp = Math.max(2.5, w * 1.6), period = Math.max(10, w * 7);
+      return [{ d: offsetLine(dense, (_, along) => amp * Math.sin((along / period) * 2 * Math.PI)), mode: 'stroke', width: w, opacity: 1 }];
+    }
+    case 'double': {
+      const gap = Math.max(2.5, w * 1.8);
+      return [-1, 1].map((s) => ({ d: offsetLine(p, () => s * gap), mode: 'stroke' as const, width: w, opacity: 1 }));
+    }
+    case 'triple': {
+      const gap = Math.max(3, w * 2.2);
+      return [-1, 0, 1].map((s) => ({ d: offsetLine(p, () => s * gap), mode: 'stroke' as const, width: w, opacity: 1 }));
+    }
+    case 'chisel': {
+      const nx = 0, ny = 1;
+      return [{ d: outline(p, (_, dx, dy) => (w / 2) * (0.3 + 0.7 * Math.abs(dx * ny - dy * nx))), mode: 'fill', opacity: 0.45, blend: 'multiply' }];
+    }
+    case 'marker':
+    default:
+      return [{ d: outline(p, () => w / 2), mode: 'fill', opacity: 0.45, blend: 'multiply' }];
+  }
+}
+
+function avgPressure(p: number[]): number {
+  let s = 0;
+  for (let i = 2; i < p.length; i += 3) s += clamp01(p[i]);
+  return s / (p.length / 3);
+}
+
+/** Quanto o desenho sai da linha de centro, para seleção e borracha. */
+export function strokeReach(stroke: Pick<Stroke, 'width' | 'tool' | 'style'>): number {
+  const w = stroke.width;
+  switch (styleOf(stroke)) {
+    case 'wavy': return Math.max(2.5, w * 1.6) + w;
+    case 'double': return Math.max(2.5, w * 1.8) + w;
+    case 'triple': return Math.max(3, w * 2.2) + w;
+    case 'brush': return w * 1.1;
+    default: return w;
+  }
+}
+
+// ---------------------------------------------------- rejeição da palma
+
+/**
+ * Toque de palma: área de contato larga. O iPad informa width/height do
+ * toque em pixels CSS; ponta de dedo fica entre 10 e 25, a lateral da mão
+ * passa de 40. Navegador que não informa (0 ou 1) não é tratado como palma.
+ */
+export function looksLikePalm(contact: { pointerType: string; width?: number; height?: number }): boolean {
+  if (contact.pointerType !== 'touch') return false;
+  return Math.max(contact.width ?? 0, contact.height ?? 0) >= 40;
+}
+
+/**
+ * Decide se um toque pode riscar. Com a caneta já vista nesta sessão, o
+ * dedo deixa de riscar sozinho, sem precisar ligar "Só caneta": é assim no
+ * GoodNotes e no Notas+, e é o que faz a mão apoiada não deixar rabisco.
+ */
+export function touchMayDraw(state: { penOnly: boolean; penSeen: boolean; penDown: boolean }, contact: { pointerType: string; width?: number; height?: number }): boolean {
+  if (contact.pointerType !== 'touch') return true;
+  if (state.penOnly || state.penSeen || state.penDown) return false;
+  return !looksLikePalm(contact);
+}

@@ -1,7 +1,7 @@
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import {
-  ArrowLeft, BookPlus, Download, Eraser, Hand, Highlighter, Lasso, Minus, NotebookTabs, PenLine, Plus, Redo2, Search,
-  Trash2, Type, Undo2, ZoomIn, ZoomOut, Check, X, FileUp, ImagePlus,
+  ArrowLeft, BookPlus, Download, Eraser, Hand, Lasso, Minus, NotebookTabs, PenLine, Plus, Redo2, Search,
+  Trash2, Type, Undo2, ZoomIn, ZoomOut, Check, X, FileUp, ImagePlus, Wand2, Settings2,
 } from 'lucide-react';
 import { mockTopics } from '../data/mockData';
 import { useAuth } from '../context/AuthContext';
@@ -13,13 +13,17 @@ import { peekAsset } from '../lib/notebookAssets';
 import { PDF_PAGE_LIMIT, imageFileToAsset, pdfFileToAssets } from '../lib/notebookMedia';
 import {
   COVERS, PAGE_HEIGHT, PAGE_WIDTH, PAPERS, TONES, createNotebook, fitInto, imageHit, createPage, eraseAt, lassoSelect, newId, notebookStats,
-  recolorStrokes, simplifyPoints, strokeBounds, strokeOutline, translateStrokes,
+  recolorStrokes, simplifyPoints, strokeBounds, translateStrokes,
   type ImageItem, type Notebook, type NotebookPage, type PaperKind, type PaperGroup, type PaperTone, type Stroke, type TextBox,
   TEXT_LIMIT,
 } from '../lib/notebooks';
+import {
+  DEFAULT_KIT_IDS, PEN_KIT, parseKit, presetById, strokePieces, styleOf, touchMayDraw, type PenPreset, type PenStyle,
+} from '../lib/notebookPens';
 import './Cadernos.css';
 
-type Tool = 'pen' | 'highlighter' | 'eraser' | 'lasso' | 'text' | 'hand';
+type Tool = 'pen' | 'highlighter' | 'eraser' | 'lasso' | 'text' | 'hand' | 'laser';
+const KIT_KEY = 'crivo-pen-kit-v1';
 type AssetLoader = (nbId: string, id: string) => Promise<string | null>;
 
 // O conteúdo da imagem chega depois do render (IndexedDB ou nuvem). Enquanto
@@ -52,12 +56,13 @@ function Media({ page, nbId, load }: { page: NotebookPage; nbId: string; load?: 
   );
 }
 
-const INKS = ['#1f1f1f', '#f2f2f2', '#2c4a7a', '#7a2e3b', '#2f5d50', '#8a5a1c', '#5b3f7a'];
-const HIGHLIGHTS = ['#ffe066', '#9be7a1', '#9ad0ff', '#ffb3c7'];
-const WIDTHS: Record<'pen' | 'highlighter', number[]> = { pen: [1.6, 2.6, 4.2], highlighter: [12, 18, 26] };
+const INKS = ['#1f1f1f', '#f2f2f2', '#4a4a4a', '#2c4a7a', '#1d4fa8', '#3d7ab8', '#7a2e3b', '#b3261e', '#c0562b', '#2f5d50', '#2f7a4f', '#8a5a1c', '#5b3f7a'];
+const HIGHLIGHTS = ['#ffe066', '#ffc46b', '#9be7a1', '#9ad0ff', '#ffb3c7', '#d4b3ff'];
+const WIDTH_RANGE: Record<'pen' | 'highlighter', [number, number]> = { pen: [0.8, 16], highlighter: [8, 40] };
 const INK_NAMES: Record<string, string> = {
-  '#1f1f1f': 'Preto', '#f2f2f2': 'Branco', '#2c4a7a': 'Azul', '#7a2e3b': 'Vinho', '#2f5d50': 'Verde', '#8a5a1c': 'Ocre', '#5b3f7a': 'Roxo',
-  '#ffe066': 'Amarelo', '#9be7a1': 'Verde-claro', '#9ad0ff': 'Azul-claro', '#ffb3c7': 'Rosa',
+  '#1f1f1f': 'Preto', '#f2f2f2': 'Branco', '#4a4a4a': 'Grafite', '#2c4a7a': 'Azul', '#1d4fa8': 'Azul-caneta', '#3d7ab8': 'Azul-aquarela',
+  '#7a2e3b': 'Vinho', '#b3261e': 'Vermelho', '#c0562b': 'Laranja', '#2f5d50': 'Verde', '#2f7a4f': 'Verde-folha', '#8a5a1c': 'Ocre', '#5b3f7a': 'Roxo',
+  '#ffe066': 'Amarelo', '#ffc46b': 'Laranja-claro', '#9be7a1': 'Verde-claro', '#9ad0ff': 'Azul-claro', '#ffb3c7': 'Rosa', '#d4b3ff': 'Lilás',
 };
 const SUBJECTS = [...new Set(mockTopics.map((t) => t.subject))].sort((a, b) => a.localeCompare(b, 'pt-BR'));
 
@@ -467,10 +472,60 @@ function Ink({ strokes, selected }: { strokes: Stroke[]; selected?: ReadonlySet<
   return (
     <g>
       {ordered.map((s) => (
-        <path key={s.id} d={strokeOutline(s)} fill={s.color} opacity={s.tool === 'highlighter' ? 0.45 : 1}
-          className={selected?.has(s.id) ? 'cadernos-selected' : undefined} style={s.tool === 'highlighter' ? { mixBlendMode: 'multiply' } : undefined} />
+        <g key={s.id} className={selected?.has(s.id) ? 'cadernos-selected' : undefined}>
+          {strokePieces(s).map((piece, i) => (
+            <path key={i} d={piece.d} opacity={piece.opacity}
+              fill={piece.mode === 'fill' ? s.color : 'none'}
+              stroke={piece.mode === 'stroke' ? s.color : undefined} strokeWidth={piece.width}
+              strokeDasharray={piece.dash} strokeLinecap="round" strokeLinejoin="round"
+              filter={piece.filter ? `url(#cad-${piece.filter})` : undefined}
+              style={piece.blend ? { mixBlendMode: piece.blend } : undefined} />
+          ))}
+        </g>
       ))}
     </g>
+  );
+}
+
+/**
+ * Texturas das pontas. Ficam dentro de cada SVG, e não num SVG global, para
+ * a exportação PNG (que serializa só a página) levar a textura junto.
+ */
+function InkDefs() {
+  return (
+    <defs>
+      <filter id="cad-grain" x="-5%" y="-5%" width="110%" height="110%">
+        <feTurbulence type="fractalNoise" baseFrequency="1.4" numOctaves={1} seed={3} result="n" />
+        <feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -1.1 1.3" result="m" />
+        <feComposite in="SourceGraphic" in2="m" operator="in" />
+      </filter>
+      <filter id="cad-wax" x="-5%" y="-5%" width="110%" height="110%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.55" numOctaves={2} seed={7} result="n" />
+        <feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -2.2 1.6" result="m" />
+        <feComposite in="SourceGraphic" in2="m" operator="in" />
+      </filter>
+      <filter id="cad-bleed" x="-10%" y="-10%" width="120%" height="120%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves={2} seed={11} result="n" />
+        <feDisplacementMap in="SourceGraphic" in2="n" scale={6} result="d" />
+        <feGaussianBlur in="d" stdDeviation={1.2} />
+      </filter>
+    </defs>
+  );
+}
+
+/** Desenho miniatura da ponta, para a barra e a caixa de canetas. */
+function PenSwatch({ preset }: { preset: Pick<PenPreset, 'tool' | 'style' | 'color' | 'width'> }) {
+  const pts: number[] = [];
+  for (let i = 0; i <= 24; i++) {
+    const t = i / 24;
+    pts.push(6 + t * 52, 16 + Math.sin(t * Math.PI * 1.6) * 6, 0.25 + 0.7 * Math.sin(t * Math.PI));
+  }
+  const width = preset.tool === 'highlighter' ? 10 : Math.min(6, Math.max(1.6, preset.width * 0.9));
+  return (
+    <svg className="cadernos-swatch" viewBox="0 0 64 32" aria-hidden="true">
+      <InkDefs />
+      <Ink strokes={[{ id: 'sw', tool: preset.tool, style: preset.style, color: preset.color, width, points: pts }]} />
+    </svg>
   );
 }
 
@@ -489,7 +544,7 @@ function Texts({ texts }: { texts: TextBox[] }) {
 function PageThumb({ page, nbId, load }: { page: NotebookPage; nbId: string; load?: AssetLoader }) {
   return (
     <svg className="cadernos-thumb" viewBox={`0 0 ${PAGE_WIDTH} ${PAGE_HEIGHT}`} aria-hidden="true">
-      <Paper kind={page.paper} tone={page.tone} /><Media page={page} nbId={nbId} load={load} /><Ink strokes={page.strokes} /><Texts texts={page.texts} />
+      <InkDefs /><Paper kind={page.paper} tone={page.tone} /><Media page={page} nbId={nbId} load={load} /><Ink strokes={page.strokes} /><Texts texts={page.texts} />
     </svg>
   );
 }
@@ -508,16 +563,30 @@ function NotebookEditor({ notebook, onSave, onClose, addAsset, loadAsset }: {
   // Na folha escura, a caneta começa branca: preto sobre escuro não aparece.
   const [inkColor, setInkColor] = useState(notebook.pages[0]?.tone === 'escuro' ? '#f2f2f2' : INKS[0]);
   const [hlColor, setHlColor] = useState(HIGHLIGHTS[0]);
-  const [penWidth, setPenWidth] = useState(WIDTHS.pen[1]);
-  const [hlWidth, setHlWidth] = useState(WIDTHS.highlighter[1]);
+  const [penWidth, setPenWidth] = useState(2.6);
+  const [hlWidth, setHlWidth] = useState(18);
+  const [penStyle, setPenStyle] = useState<PenStyle>('fountain');
+  const [hlStyle, setHlStyle] = useState<PenStyle>('marker');
+  const [activePreset, setActivePreset] = useState<string | null>(null);
+  const [kitIds, setKitIds] = useState<string[]>(() => {
+    try { return parseKit(JSON.parse(localStorage.getItem(KIT_KEY) ?? 'null')); } catch { return [...DEFAULT_KIT_IDS]; }
+  });
+  const [kitOpen, setKitOpen] = useState(false);
   const [zoom, setZoom] = useState(1);
   const [penOnly, setPenOnly] = useState(false);
+  // Rejeição da palma automática: a primeira vez que a caneta encosta, o dedo
+  // deixa de riscar (rola e dá zoom). Antes só "Só caneta" fazia isso, e quem
+  // não ligava escrevia com o rabisco da mão apoiada junto.
+  const [penSeen, setPenSeen] = useState(false);
+  const penDown = useRef(false);
+  const [laser, setLaser] = useState<number[][]>([]);
+  const laserTimer = useRef<number | undefined>(undefined);
   const [selection, setSelection] = useState<Set<string>>(new Set());
   const [activeText, setActiveText] = useState<string | null>(null);
   const history = useRef(new Map<string, { undo: Snapshot[]; redo: Snapshot[] }>());
   const [, bump] = useState(0);
   const svgRef = useRef<SVGSVGElement>(null);
-  const live = useRef<{ kind: Tool; points: number[]; pointerId: number; start?: [number, number]; base?: Snapshot; moved?: boolean; imageMode?: 'move' | 'resize' } | null>(null);
+  const live = useRef<{ kind: Tool; points: number[]; pointerId: number; pointerType?: string; start?: [number, number]; base?: Snapshot; moved?: boolean; imageMode?: 'move' | 'resize' } | null>(null);
   const [liveStroke, setLiveStroke] = useState<Stroke | null>(null);
   const [lassoPath, setLassoPath] = useState<number[] | null>(null);
   const [draft, setDraft] = useState<Snapshot | null>(null);
@@ -596,8 +665,16 @@ function NotebookEditor({ notebook, onSave, onClose, addAsset, loadAsset }: {
 
   const onDown = (e: React.PointerEvent<SVGSVGElement>) => {
     if (tool === 'hand') return;
-    // Rejeição da palma: com "Só caneta", o dedo rola a página e não risca.
-    if (penOnly && e.pointerType === 'touch') return;
+    if (e.pointerType === 'pen') {
+      if (!penSeen) setPenSeen(true);
+      penDown.current = true;
+      // A palma costuma encostar um instante antes da ponta: o traço que ela
+      // começou é descartado quando a caneta chega.
+      if (live.current && live.current.pointerType === 'touch') {
+        live.current = null; setLiveStroke(null); setDraft(null); setLassoPath(null);
+      }
+    }
+    if (!touchMayDraw({ penOnly, penSeen: penSeen || e.pointerType === 'pen', penDown: penDown.current }, e.nativeEvent)) return;
     if (e.button !== 0 && e.pointerType === 'mouse') return;
     const [x, y] = toPage(e);
     e.currentTarget.setPointerCapture?.(e.pointerId);
@@ -631,7 +708,12 @@ function NotebookEditor({ notebook, onSave, onClose, addAsset, loadAsset }: {
       return;
     }
     if (tool === 'lasso') { setSelection(new Set()); setLassoPath([x, y]); }
-    live.current = { kind: tool, points: [x, y, pressureOf(e)], pointerId: e.pointerId, base };
+    live.current = { kind: tool, points: [x, y, pressureOf(e)], pointerId: e.pointerId, base, pointerType: e.pointerType };
+    if (tool === 'laser') {
+      window.clearTimeout(laserTimer.current);
+      setLaser((l) => [...l, [x, y]]);
+      return;
+    }
     if (tool === 'eraser') {
       const next = eraseAt(page.strokes, x, y, 10);
       if (next !== page.strokes) setDraft({ strokes: next, texts: page.texts });
@@ -640,9 +722,14 @@ function NotebookEditor({ notebook, onSave, onClose, addAsset, loadAsset }: {
     }
   };
 
-  const makeStroke = (kind: 'pen' | 'highlighter', points: number[]): Stroke => ({
-    id: newId('st'), tool: kind, color: kind === 'pen' ? inkColor : hlColor, width: kind === 'pen' ? penWidth : hlWidth, points,
-  });
+  const makeStroke = (kind: 'pen' | 'highlighter', points: number[]): Stroke => {
+    const style = kind === 'pen' ? penStyle : hlStyle;
+    const stroke: Stroke = { id: newId('st'), tool: kind, color: kind === 'pen' ? inkColor : hlColor, width: kind === 'pen' ? penWidth : hlWidth, points };
+    // Sem o campo quando é a ponta padrão: o Firestore recusa undefined, e o
+    // traço fica igual ao que já existia antes do kit.
+    if (style !== styleOf({ tool: kind })) stroke.style = style;
+    return stroke;
+  };
 
   const onMove = (e: React.PointerEvent<SVGSVGElement>) => {
     const cur = live.current;
@@ -666,6 +753,8 @@ function NotebookEditor({ notebook, onSave, onClose, addAsset, loadAsset }: {
       } else if (cur.kind === 'lasso' && cur.start) {
         const dx = x - cur.start[0], dy = y - cur.start[1];
         setDraft({ strokes: translateStrokes(cur.base!.strokes, selection, dx, dy), texts: cur.base!.texts });
+      } else if (cur.kind === 'laser') {
+        setLaser((l) => { const next = l.slice(); next[next.length - 1] = [...(next[next.length - 1] ?? []), x, y]; return next; });
       } else if (cur.kind === 'lasso') {
         cur.points.push(x, y, 0); setLassoPath((p) => [...(p ?? []), x, y]);
       } else if (cur.kind === 'eraser') {
@@ -683,9 +772,16 @@ function NotebookEditor({ notebook, onSave, onClose, addAsset, loadAsset }: {
   };
 
   const onUp = (e: React.PointerEvent<SVGSVGElement>) => {
+    if (e.pointerType === 'pen') penDown.current = false;
     const cur = live.current;
     if (!cur || cur.pointerId !== e.pointerId) return;
     live.current = null;
+    if (cur.kind === 'laser') {
+      // A caneta laser aponta, não escreve: o rastro some e nada é salvo.
+      window.clearTimeout(laserTimer.current);
+      laserTimer.current = window.setTimeout(() => setLaser([]), 1100);
+      return;
+    }
     if (cur.kind === 'pen' || cur.kind === 'highlighter') {
       let pts = simplifyPoints(cur.points);
       // Marca-texto segue reto, como a régua do GoodNotes, quando o gesto é
@@ -796,6 +892,19 @@ function NotebookEditor({ notebook, onSave, onClose, addAsset, loadAsset }: {
       <Icon size={18} aria-hidden="true" /><span>{label}</span>
     </button>
   );
+  const choosePreset = (p: PenPreset) => {
+    setTool(p.tool); setSelection(new Set()); setActiveText(null); setActivePreset(p.id);
+    // Na folha escura, a ponta preta do kit vira branca pelo mesmo motivo
+    // da caneta inicial: preto sobre escuro não aparece.
+    const color = page.tone === 'escuro' && p.color === '#1f1f1f' ? '#f2f2f2' : p.color;
+    if (p.tool === 'pen') { setPenStyle(p.style); setInkColor(color); setPenWidth(p.width); }
+    else { setHlStyle(p.style); setHlColor(color); setHlWidth(p.width); }
+  };
+  const saveKit = (ids: string[]) => {
+    const next = ids.length ? ids : [...DEFAULT_KIT_IDS];
+    setKitIds(next);
+    try { localStorage.setItem(KIT_KEY, JSON.stringify(next)); } catch { /* sem espaço: vale só nesta sessão */ }
+  };
   const colors = tool === 'highlighter' ? HIGHLIGHTS : INKS;
   const currentColor = tool === 'highlighter' ? hlColor : inkColor;
 
@@ -809,12 +918,23 @@ function NotebookEditor({ notebook, onSave, onClose, addAsset, loadAsset }: {
 
       <div className="cadernos-toolbar ni-panel" role="toolbar" aria-label="Ferramentas de escrita">
         <div className="cadernos-group">
-          {toolButton('pen', 'Caneta', PenLine)}
-          {toolButton('highlighter', 'Marca-texto', Highlighter)}
+          {kitIds.map((id) => presetById(id)).filter((p): p is PenPreset => Boolean(p)).map((p) => {
+            const on = activePreset === p.id && tool === p.tool;
+            return (
+              <button key={p.id} type="button" className={`cadernos-tool cadernos-pen${on ? ' is-active' : ''}`} aria-pressed={on} title={p.label} aria-label={p.label}
+                onClick={() => choosePreset(p)}>
+                <PenSwatch preset={on ? { ...p, color: p.tool === 'pen' ? inkColor : hlColor } : p} />
+              </button>
+            );
+          })}
+          <button type="button" className="cadernos-tool" onClick={() => setKitOpen(true)} title="Caixa de canetas" aria-label="Caixa de canetas">
+            <Settings2 size={18} aria-hidden="true" /><span>Canetas</span>
+          </button>
           {toolButton('eraser', 'Borracha', Eraser)}
           {toolButton('lasso', 'Laço', Lasso)}
           {toolButton('text', 'Texto', Type)}
           {toolButton('hand', 'Rolar', Hand)}
+          {toolButton('laser', 'Laser', Wand2)}
           <button type="button" className="cadernos-tool" onClick={() => imageInput.current?.click()} disabled={Boolean(busy)} title="Inserir imagem">
             <ImagePlus size={18} aria-hidden="true" /><span>Imagem</span>
           </button>
@@ -834,16 +954,16 @@ function NotebookEditor({ notebook, onSave, onClose, addAsset, loadAsset }: {
           </div>
         )}
         {(tool === 'pen' || tool === 'highlighter') && (
-          <div className="cadernos-group" role="group" aria-label="Espessura">
-            {WIDTHS[tool].map((w, i) => {
-              const active = (tool === 'pen' ? penWidth : hlWidth) === w;
-              return (
-                <button key={w} type="button" className={`cadernos-width${active ? ' is-active' : ''}`} aria-pressed={active} aria-label={['Fina', 'Média', 'Grossa'][i]}
-                  onClick={() => (tool === 'pen' ? setPenWidth(w) : setHlWidth(w))}>
-                  <span style={{ height: Math.max(2, w / (tool === 'pen' ? 1 : 3)) }} />
-                </button>
-              );
-            })}
+          <div className="cadernos-group" role="group" aria-label="Cor própria e espessura">
+            <label className="cadernos-custom-color" title="Outra cor">
+              <input type="color" value={currentColor.length === 7 ? currentColor : '#1f1f1f'} aria-label="Escolher outra cor"
+                onChange={(e) => (tool === 'highlighter' ? setHlColor(e.target.value) : setInkColor(e.target.value))} />
+            </label>
+            <label className="cadernos-range">Espessura
+              <input type="range" min={WIDTH_RANGE[tool][0]} max={WIDTH_RANGE[tool][1]} step={0.2}
+                value={tool === 'pen' ? penWidth : hlWidth}
+                onChange={(e) => (tool === 'pen' ? setPenWidth(Number(e.target.value)) : setHlWidth(Number(e.target.value)))} />
+            </label>
           </div>
         )}
         <div className="cadernos-group">
@@ -869,6 +989,44 @@ function NotebookEditor({ notebook, onSave, onClose, addAsset, loadAsset }: {
       </div>
 
       {busy && <p className="cadernos-busy" role="status">{busy}</p>}
+      {penSeen && !penOnly && <p className="cadernos-note" role="status">Caneta detectada: agora o dedo só rola e dá zoom, e a mão apoiada não risca.</p>}
+
+      {kitOpen && (
+        <div className="cadernos-backdrop" role="presentation" onClick={(e) => { if (e.target === e.currentTarget) setKitOpen(false); }}>
+          <section className="cadernos-dialog ni-panel" role="dialog" aria-modal="true" aria-labelledby="cadernos-kit-title">
+            <div className="cadernos-dialog-bar">
+              <span />
+              <h2 id="cadernos-kit-title">Caixa de canetas</h2>
+              <button type="button" className="cadernos-ghost" onClick={() => setKitOpen(false)} aria-label="Fechar"><Check size={18} aria-hidden="true" /></button>
+            </div>
+            <div className="cadernos-kit">
+              <p className="cadernos-note">Marque as pontas que ficam na barra. Tocar no desenho já escolhe a ponta.</p>
+              {(['Canetas', 'Lápis', 'Marcadores', 'Linhas', 'Arte'] as const).map((group) => (
+                <fieldset key={group} className="cadernos-kit-group">
+                  <legend>{group}</legend>
+                  <ul>
+                    {PEN_KIT.filter((p) => p.group === group).map((p) => {
+                      const inBar = kitIds.includes(p.id);
+                      return (
+                        <li key={p.id}>
+                          <button type="button" className="cadernos-kit-pen" onClick={() => { choosePreset(p); setKitOpen(false); }} aria-label={`Usar ${p.label}`}>
+                            <PenSwatch preset={p} />
+                          </button>
+                          <label className="cadernos-check">
+                            <input type="checkbox" checked={inBar}
+                              onChange={() => saveKit(inBar ? kitIds.filter((id) => id !== p.id) : [...kitIds, p.id])} />
+                            {p.label}
+                          </label>
+                        </li>
+                      );
+                    })}
+                  </ul>
+                </fieldset>
+              ))}
+            </div>
+          </section>
+        </div>
+      )}
 
       {text && tool === 'text' && (
         <div className="ni-panel cadernos-textedit">
@@ -920,18 +1078,26 @@ function NotebookEditor({ notebook, onSave, onClose, addAsset, loadAsset }: {
         <div className="cadernos-canvas-wrap">
           <svg
             ref={svgRef}
-            className={`cadernos-page tool-${tool}${penOnly ? ' pen-only' : ''}`}
+            className={`cadernos-page tool-${tool}${penOnly || penSeen ? ' pen-only' : ''}`}
             viewBox={`0 0 ${PAGE_WIDTH} ${PAGE_HEIGHT}`}
             style={{ width: PAGE_WIDTH * zoom }}
             role="img"
             aria-label={`Página ${pageIndex + 1} de ${notebook.title}: ${shown.strokes.length} traços e ${shown.texts.filter((t) => t.text.trim()).length} caixas de texto`}
             onPointerDown={onDown} onPointerMove={onMove} onPointerUp={onUp} onPointerCancel={onUp}
           >
+            <InkDefs />
             <Paper kind={page.paper} tone={page.tone} />
             <Media page={{ ...page, images: shownImages }} nbId={notebook.id} load={loadAsset} />
             <Ink strokes={shown.strokes} selected={selection} />
             <Texts texts={shown.texts} />
             {liveStroke && <Ink strokes={[liveStroke]} />}
+            {laser.length > 0 && (
+              <g className="cadernos-overlay cadernos-laser">
+                {laser.map((pts, i) => pts.length >= 2 && (
+                  <polyline key={i} points={pts.join(' ')} fill="none" stroke="#ff2d55" strokeWidth={5} strokeLinecap="round" strokeLinejoin="round" />
+                ))}
+              </g>
+            )}
             <g className="cadernos-overlay">
               {lassoPath && lassoPath.length >= 4 && <polyline points={lassoPath.join(' ')} fill="rgba(44,74,122,0.06)" stroke="#2c4a7a" strokeDasharray="6 5" strokeWidth={1.5} />}
               {selectionBox && tool === 'lasso' && <rect x={selectionBox.minX} y={selectionBox.minY} width={selectionBox.maxX - selectionBox.minX} height={selectionBox.maxY - selectionBox.minY} fill="none" stroke="#2c4a7a" strokeDasharray="4 4" strokeWidth={1.2} />}

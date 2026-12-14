@@ -1,0 +1,81 @@
+import assert from 'node:assert/strict';
+import test from 'node:test';
+import {
+  DEFAULT_KIT_IDS, PEN_KIT, PEN_STYLES, looksLikePalm, parseKit, resample, strokePieces, strokeReach, styleFits, styleOf, touchMayDraw,
+} from './notebookPens';
+import { parseStroke, strokeHit } from './notebooks';
+
+const line = (x0: number, y0: number, x1: number, y1: number) => [x0, y0, 0.5, (x0 + x1) / 2, (y0 + y1) / 2, 0.8, x1, y1, 0.5];
+
+test('o kit tem dezenas de pontas, ids únicos e estilo coerente com a ferramenta', () => {
+  assert.ok(PEN_KIT.length >= 25);
+  assert.equal(new Set(PEN_KIT.map((p) => p.id)).size, PEN_KIT.length);
+  for (const p of PEN_KIT) assert.ok(styleFits(p.tool, p.style), p.id);
+  for (const id of DEFAULT_KIT_IDS) assert.ok(PEN_KIT.some((p) => p.id === id), id);
+});
+
+test('todo estilo desenha algo, inclusive com um ponto só', () => {
+  for (const style of PEN_STYLES) {
+    const tool = style === 'marker' || style === 'chisel' ? 'highlighter' : 'pen';
+    for (const points of [line(10, 10, 200, 60), [50, 50, 0.5]]) {
+      const pieces = strokePieces({ tool, style, width: 3, points });
+      assert.ok(pieces.length >= 1, style);
+      for (const p of pieces) assert.match(p.d, /^M/, style);
+    }
+  }
+});
+
+test('linha dupla e tripla viram duas e três linhas; tracejada usa traço', () => {
+  assert.equal(strokePieces({ tool: 'pen', style: 'double', width: 2, points: line(0, 0, 100, 0) }).length, 2);
+  assert.equal(strokePieces({ tool: 'pen', style: 'triple', width: 2, points: line(0, 0, 100, 0) }).length, 3);
+  const dash = strokePieces({ tool: 'pen', style: 'dashed', width: 2, points: line(0, 0, 100, 0) })[0];
+  assert.equal(dash.mode, 'stroke');
+  assert.ok(dash.dash);
+});
+
+test('a onda oscila em volta da linha, mesmo com pontos esparsos', () => {
+  const d = strokePieces({ tool: 'pen', style: 'wavy', width: 2, points: [0, 100, 0.5, 300, 100, 0.5] })[0].d;
+  const ys = [...d.matchAll(/[ML]([\d.-]+) ([\d.-]+)/g)].map((m) => Number(m[2]));
+  assert.ok(Math.max(...ys) > 102 && Math.min(...ys) < 98);
+  assert.ok(resample([0, 0, 0.5, 10, 0, 0.5], 2).length / 3 >= 6);
+});
+
+test('traço antigo, sem estilo, continua tinteiro ou marcador', () => {
+  assert.equal(styleOf({ tool: 'pen' }), 'fountain');
+  assert.equal(styleOf({ tool: 'highlighter' }), 'marker');
+  // Marcador com estilo de lápis é dado inválido: cai no padrão.
+  assert.equal(styleOf({ tool: 'highlighter', style: 'pencil' }), 'marker');
+});
+
+test('o estilo sobrevive à leitura; desconhecido é descartado sem perder o traço', () => {
+  const base = { id: 's', tool: 'pen', color: '#1f1f1f', width: 2, points: line(0, 0, 10, 10) };
+  assert.equal(parseStroke({ ...base, style: 'pencil' })?.style, 'pencil');
+  const unknown = parseStroke({ ...base, style: 'nanquim-futuro' });
+  assert.ok(unknown);
+  assert.equal('style' in unknown!, false);
+});
+
+test('a borracha alcança a onda e a linha dupla, que saem da linha de centro', () => {
+  const s = { id: 'w', tool: 'pen' as const, style: 'double' as const, color: '#000', width: 2, points: line(0, 100, 200, 100) };
+  assert.ok(strokeReach(s) > s.width);
+  assert.ok(strokeHit(s, 100, 104.5, 0.5));
+});
+
+test('rejeição da palma: contato largo não risca, e depois da caneta o dedo não risca', () => {
+  assert.equal(looksLikePalm({ pointerType: 'touch', width: 60, height: 45 }), true);
+  assert.equal(looksLikePalm({ pointerType: 'touch', width: 18, height: 18 }), false);
+  assert.equal(looksLikePalm({ pointerType: 'pen', width: 80, height: 80 }), false);
+  const idle = { penOnly: false, penSeen: false, penDown: false };
+  assert.equal(touchMayDraw(idle, { pointerType: 'touch', width: 15, height: 15 }), true);
+  assert.equal(touchMayDraw(idle, { pointerType: 'touch', width: 70, height: 50 }), false);
+  assert.equal(touchMayDraw({ ...idle, penSeen: true }, { pointerType: 'touch', width: 15 }), false);
+  assert.equal(touchMayDraw({ ...idle, penDown: true }, { pointerType: 'touch', width: 15 }), false);
+  assert.equal(touchMayDraw({ ...idle, penSeen: true }, { pointerType: 'pen' }), true);
+  assert.equal(touchMayDraw(idle, { pointerType: 'mouse' }), true);
+});
+
+test('kit guardado: id desconhecido some, vazio volta ao padrão', () => {
+  assert.deepEqual(parseKit(['lapis-1', 'xyz', 'lapis-1']), ['lapis-1']);
+  assert.deepEqual(parseKit([]), [...DEFAULT_KIT_IDS]);
+  assert.deepEqual(parseKit('lixo'), [...DEFAULT_KIT_IDS]);
+});

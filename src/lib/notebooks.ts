@@ -6,6 +6,7 @@
 // não acompanha o tema, não deixa apagar um traço só nem mover a seleção do
 // laço, e cresceria a cada página. É a mesma razão pela qual as pranchas do
 // Visual são SVG desenhado, e não .webp.
+import { isPenStyle, strokeReach, styleFits, type PenStyle } from './notebookPens';
 
 export const PAGE_WIDTH = 820;
 export const PAGE_HEIGHT = 1160;
@@ -47,6 +48,8 @@ export interface Stroke {
   tool: InkTool;
   color: string;
   width: number;
+  /** Ponta usada (tinteiro, lápis, tracejada…). Ausente nos traços antigos. */
+  style?: PenStyle;
   /** Triplas x, y, pressão (0–1), achatadas. */
   points: number[];
 }
@@ -191,13 +194,13 @@ export function strokeOutline(stroke: Pick<Stroke, 'points' | 'width' | 'tool'>)
 const f = (v: number) => (Math.round(v * 10) / 10).toString();
 const clamp01 = (v: number) => (Number.isFinite(v) ? Math.max(0, Math.min(1, v)) : 0.5);
 
-export function strokeBounds(stroke: Pick<Stroke, 'points' | 'width'>) {
+export function strokeBounds(stroke: Pick<Stroke, 'points' | 'width' | 'tool' | 'style'>) {
   let minX = Infinity, minY = Infinity, maxX = -Infinity, maxY = -Infinity;
   for (let i = 0; i < stroke.points.length; i += 3) {
     minX = Math.min(minX, stroke.points[i]); maxX = Math.max(maxX, stroke.points[i]);
     minY = Math.min(minY, stroke.points[i + 1]); maxY = Math.max(maxY, stroke.points[i + 1]);
   }
-  const pad = stroke.width;
+  const pad = strokeReach(stroke);
   return { minX: minX - pad, minY: minY - pad, maxX: maxX + pad, maxY: maxY + pad };
 }
 
@@ -205,7 +208,7 @@ export function strokeBounds(stroke: Pick<Stroke, 'points' | 'width'>) {
 export function strokeHit(stroke: Stroke, x: number, y: number, radius: number): boolean {
   const b = strokeBounds(stroke);
   if (x < b.minX - radius || x > b.maxX + radius || y < b.minY - radius || y > b.maxY + radius) return false;
-  const p = stroke.points, reach = radius + stroke.width / 2;
+  const p = stroke.points, reach = radius + strokeReach(stroke) - stroke.width / 2;
   if (p.length === 3) return Math.hypot(p[0] - x, p[1] - y) <= reach;
   for (let i = 0; i + 5 < p.length; i += 3) {
     if (segmentDistance(x, y, p[i], p[i + 1], p[i + 3], p[i + 4]) <= reach) return true;
@@ -271,7 +274,11 @@ export function parseStroke(raw: unknown): Stroke | null {
   const points = isStr(r.points) ? decodePoints(r.points) : Array.isArray(r.points) ? r.points : null;
   if (!isStr(r.id) || (r.tool !== 'pen' && r.tool !== 'highlighter') || !isStr(r.color) || !COLOR.test(r.color) || !isNum(r.width)
     || !points || points.length < 3 || points.length % 3 !== 0 || !points.every(isNum)) return null;
-  return { id: r.id, tool: r.tool, color: r.color, width: Math.max(0.5, Math.min(60, r.width)), points: points as number[] };
+  const stroke: Stroke = { id: r.id, tool: r.tool, color: r.color, width: Math.max(0.5, Math.min(60, r.width)), points: points as number[] };
+  // Estilo desconhecido (de versão futura) ou de outra ferramenta cai no
+  // padrão da ferramenta, em vez de descartar o traço inteiro.
+  if (isPenStyle(r.style) && styleFits(r.tool, r.style)) stroke.style = r.style;
+  return stroke;
 }
 
 export function parseTextBox(raw: unknown): TextBox | null {
