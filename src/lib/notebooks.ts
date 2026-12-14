@@ -60,12 +60,30 @@ export interface TextBox {
   size: number;
 }
 
+/**
+ * Imagem colada na folha. O arquivo não fica na página: `asset` aponta para
+ * o conteúdo guardado à parte (IndexedDB no aparelho, documento próprio no
+ * Firestore). Assim a página continua pequena e um PDF de 40 folhas não
+ * estoura o localStorage nem o limite de 1 MiB por documento.
+ */
+export interface ImageItem {
+  id: string;
+  asset: string;
+  x: number;
+  y: number;
+  w: number;
+  h: number;
+}
+
 export interface NotebookPage {
   id: string;
   paper: PaperKind;
   tone: PaperTone;
+  /** Folha importada de PDF: a imagem ocupa a página inteira, sob a tinta. */
+  background?: string;
   strokes: Stroke[];
   texts: TextBox[];
+  images: ImageItem[];
   updatedAt: string;
 }
 
@@ -88,7 +106,7 @@ export function newId(prefix: string, random: () => number = Math.random): strin
 }
 
 export function createPage(paper: PaperKind, now = new Date().toISOString(), id = newId('pg'), tone: PaperTone = 'creme'): NotebookPage {
-  return { id, paper, tone, strokes: [], texts: [], updatedAt: now };
+  return { id, paper, tone, strokes: [], texts: [], images: [], updatedAt: now };
 }
 
 export function createNotebook(
@@ -261,6 +279,39 @@ export function parseTextBox(raw: unknown): TextBox | null {
   return { id: r.id, x: r.x, y: r.y, text: r.text.slice(0, TEXT_LIMIT), color: r.color, size: Math.max(10, Math.min(48, r.size)) };
 }
 
+const ASSET_ID = /^as_[0-9a-z]+$/;
+
+export function parseImage(raw: unknown): ImageItem | null {
+  if (!raw || typeof raw !== 'object') return null;
+  const r = raw as Record<string, unknown>;
+  if (!isStr(r.id) || !isStr(r.asset) || !ASSET_ID.test(r.asset) || ![r.x, r.y, r.w, r.h].every(isNum) || (r.w as number) <= 0 || (r.h as number) <= 0) return null;
+  return { id: r.id, asset: r.asset, x: r.x as number, y: r.y as number, w: r.w as number, h: r.h as number };
+}
+
+/** Cabe (w, h) na caixa sem distorcer nem ampliar além do tamanho real. */
+export function fitInto(w: number, h: number, maxW: number, maxH: number): { w: number; h: number } {
+  const k = Math.min(1, maxW / w, maxH / h);
+  return { w: Math.round(w * k), h: Math.round(h * k) };
+}
+
+export function imageHit(images: ImageItem[], x: number, y: number): ImageItem | null {
+  for (let i = images.length - 1; i >= 0; i--) {
+    const m = images[i];
+    if (x >= m.x && x <= m.x + m.w && y >= m.y && y <= m.y + m.h) return m;
+  }
+  return null;
+}
+
+/** Assets que um caderno ainda usa: o que sobrar pode ser apagado. */
+export function assetsInUse(nb: Notebook): Set<string> {
+  const out = new Set<string>();
+  for (const p of nb.pages) {
+    if (p.background) out.add(p.background);
+    for (const m of p.images) out.add(m.asset);
+  }
+  return out;
+}
+
 export function parsePage(raw: unknown): NotebookPage | null {
   if (!raw || typeof raw !== 'object') return null;
   const r = raw as Record<string, unknown>;
@@ -271,6 +322,8 @@ export function parsePage(raw: unknown): NotebookPage | null {
     tone: TONE_IDS.has(r.tone as PaperTone) ? (r.tone as PaperTone) : 'creme',
     strokes: Array.isArray(r.strokes) ? r.strokes.map(parseStroke).filter((s): s is Stroke => s !== null) : [],
     texts: Array.isArray(r.texts) ? r.texts.map(parseTextBox).filter((t): t is TextBox => t !== null) : [],
+    images: Array.isArray(r.images) ? r.images.map(parseImage).filter((m): m is ImageItem => m !== null) : [],
+    ...(isStr(r.background) && ASSET_ID.test(r.background) ? { background: r.background } : {}),
     updatedAt: isStr(r.updatedAt) ? r.updatedAt : new Date(0).toISOString(),
   };
 }
@@ -327,7 +380,7 @@ export function encodePage(page: NotebookPage) {
 }
 
 export function pageIsEmpty(page: NotebookPage) {
-  return page.strokes.length === 0 && page.texts.every((t) => !t.text.trim());
+  return page.strokes.length === 0 && page.images.length === 0 && !page.background && page.texts.every((t) => !t.text.trim());
 }
 
 export function notebookStats(nb: Notebook) {

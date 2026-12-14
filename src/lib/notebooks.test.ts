@@ -78,3 +78,16 @@ test('caderno antigo, sem cor da folha nem opção de capa, abre com creme e cap
   assert.equal(nb?.pages[0].tone, 'creme');
   assert.equal(parseNotebook({ id: 'n', title: 't', tone: 'neon', paper: 'papiro' })?.paper, 'pautado');
 });
+
+test('imagem: leitura tolerante, encaixe sem ampliar e acerto pelo ponto', async () => {
+  const { parseImage, fitInto, imageHit, assetsInUse, parseNotebook: pn } = await import('./notebooks');
+  assert.equal(parseImage({ id: 'i', asset: 'https://x/y.png', x: 0, y: 0, w: 10, h: 10 }), null);
+  assert.equal(parseImage({ id: 'i', asset: 'as_1', x: 0, y: 0, w: 0, h: 10 }), null);
+  assert.deepEqual(fitInto(1600, 900, 574, 580), { w: 574, h: 323 });
+  assert.deepEqual(fitInto(200, 100, 574, 580), { w: 200, h: 100 });
+  const imgs = [{ id: 'a', asset: 'as_1', x: 0, y: 0, w: 100, h: 100 }, { id: 'b', asset: 'as_2', x: 50, y: 50, w: 100, h: 100 }];
+  assert.equal(imageHit(imgs, 60, 60)?.id, 'b');
+  assert.equal(imageHit(imgs, 300, 300), null);
+  const nb = pn({ id: 'n', title: 't', pages: [{ id: 'p', background: 'as_9', images: imgs }] })!;
+  assert.deepEqual([...assetsInUse(nb)].sort(), ['as_1', 'as_2', 'as_9']);
+});

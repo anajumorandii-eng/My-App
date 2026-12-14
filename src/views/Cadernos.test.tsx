@@ -1,11 +1,20 @@
 import { beforeEach, expect, it, vi } from 'vitest';
-import { fireEvent, render, screen, within } from '@testing-library/react';
+import { fireEvent, render, screen, waitFor, within } from '@testing-library/react';
 import Cadernos from './Cadernos';
 import { NOTEBOOKS_KEY } from '../hooks/useNotebooks';
 import { parseNotebooks } from '../lib/notebooks';
+import { imageFileToAsset } from '../lib/notebookMedia';
 
 vi.mock('../context/AuthContext', () => ({ useAuth: () => ({ user: null }) }));
 vi.mock('../lib/firestore', () => ({ db: {} }));
+vi.mock('../lib/notebookMedia', () => ({
+  PDF_PAGE_LIMIT: 60,
+  imageFileToAsset: vi.fn(async () => ({ data: 'data:image/webp;base64,AAAA', w: 1600, h: 900 })),
+  pdfFileToAssets: vi.fn(async (_f: File, onProgress?: (d: number, t: number) => void) => {
+    onProgress?.(1, 2); onProgress?.(2, 2);
+    return { pages: [{ data: 'data:image/webp;base64,P1', w: 1240, h: 1754 }, { data: 'data:image/webp;base64,P2', w: 1240, h: 1754 }], total: 2, truncated: false };
+  }),
+}));
 
 const stored = () => parseNotebooks(JSON.parse(localStorage.getItem(`${NOTEBOOKS_KEY}:local`) ?? '[]'));
 
@@ -96,4 +105,51 @@ it('nota rápida abre direto numa folha, sem formulário', () => {
   fireEvent.click(screen.getByRole('menuitem', { name: /Nota rápida/ }));
   expect(screen.queryByRole('dialog')).toBeNull();
   expect(screen.getByRole('img', { name: /Página 1 de Nota rápida/ })).toBeTruthy();
+});
+
+it('importa um PDF como caderno, uma folha por página, com a imagem por baixo da tinta', async () => {
+  const { container } = render(<Cadernos />);
+  fireEvent.click(screen.getByRole('button', { name: 'Novo' }));
+  const input = screen.getByLabelText('Escolher PDF') as HTMLInputElement;
+  fireEvent.change(input, { target: { files: [new File(['%PDF'], 'Lista de Genética.pdf', { type: 'application/pdf' })] } });
+  await waitFor(() => expect(screen.getByRole('img', { name: /Página 1 de Lista de Genética/ })).toBeTruthy());
+  const nb = stored()[0];
+  expect(nb.pages).toHaveLength(2);
+  expect(nb.pages.every((p) => /^as_/.test(p.background ?? ''))).toBe(true);
+  // O conteúdo da imagem não vai para o localStorage, só a referência.
+  expect(localStorage.getItem(`${NOTEBOOKS_KEY}:local`)).not.toContain('base64');
+  await waitFor(() => expect(container.querySelector('.cadernos-sheet image, svg[role="img"] image')).toBeTruthy());
+});
+
+it('insere imagem, move com o laço e apaga', async () => {
+  render(<Cadernos />);
+  openNew();
+  fireEvent.click(screen.getByRole('button', { name: 'Criar e abrir' }));
+  fireEvent.change(screen.getByLabelText('Escolher imagem'), { target: { files: [new File(['x'], 'lousa.jpg', { type: 'image/jpeg' })] } });
+  await waitFor(() => expect(stored()[0].pages[0].images).toHaveLength(1));
+  const before = stored()[0].pages[0].images[0];
+  expect(before.w).toBeLessThanOrEqual(820 * 0.7);
+  const page = screen.getByRole('img', { name: /Página 1/ });
+  draw(page, [[before.x + 20, before.y + 20], [before.x + 70, before.y + 60]]);
+  const after = stored()[0].pages[0].images[0];
+  expect([after.x - before.x, after.y - before.y]).toEqual([50, 40]);
+  fireEvent.click(screen.getByRole('button', { name: 'Apagar imagem' }));
+  expect(stored()[0].pages[0].images).toHaveLength(0);
+  fireEvent.click(screen.getByRole('button', { name: 'Desfazer' }));
+  expect(stored()[0].pages[0].images).toHaveLength(1);
+});
+
+it('o que se escreve enquanto a imagem é preparada não se perde na inserção', async () => {
+  let finish: (v: { data: string; w: number; h: number }) => void = () => {};
+  vi.mocked(imageFileToAsset).mockImplementationOnce(() => new Promise((r) => { finish = r; }));
+  render(<Cadernos />);
+  openNew();
+  fireEvent.click(screen.getByRole('button', { name: 'Criar e abrir' }));
+  fireEvent.change(screen.getByLabelText('Escolher imagem'), { target: { files: [new File(['x'], 'lousa.jpg', { type: 'image/jpeg' })] } });
+  await waitFor(() => expect(screen.getByRole('status')).toBeTruthy());
+  draw(screen.getByRole('img', { name: /Página 1/ }), [[100, 100], [150, 120], [200, 140]]);
+  expect(stored()[0].pages[0].strokes).toHaveLength(1);
+  finish({ data: 'data:image/webp;base64,AAAA', w: 1600, h: 900 });
+  await waitFor(() => expect(stored()[0].pages[0].images).toHaveLength(1));
+  expect(stored()[0].pages[0].strokes).toHaveLength(1);
 });

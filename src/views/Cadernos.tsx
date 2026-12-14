@@ -1,19 +1,52 @@
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import {
   ArrowLeft, BookPlus, Download, Eraser, Hand, Highlighter, Lasso, Minus, NotebookTabs, PenLine, Plus, Redo2, Search,
-  Trash2, Type, Undo2, ZoomIn, ZoomOut, Check, X,
+  Trash2, Type, Undo2, ZoomIn, ZoomOut, Check, X, FileUp, ImagePlus,
 } from 'lucide-react';
 import { mockTopics } from '../data/mockData';
 import { useNotebooks } from '../hooks/useNotebooks';
+import { peekAsset } from '../lib/notebookAssets';
+import { PDF_PAGE_LIMIT, imageFileToAsset, pdfFileToAssets } from '../lib/notebookMedia';
 import {
-  COVERS, PAGE_HEIGHT, PAGE_WIDTH, PAPERS, TONES, createNotebook, createPage, eraseAt, lassoSelect, newId, notebookStats,
+  COVERS, PAGE_HEIGHT, PAGE_WIDTH, PAPERS, TONES, createNotebook, fitInto, imageHit, createPage, eraseAt, lassoSelect, newId, notebookStats,
   recolorStrokes, simplifyPoints, strokeBounds, strokeOutline, translateStrokes,
-  type Notebook, type NotebookPage, type PaperKind, type PaperGroup, type PaperTone, type Stroke, type TextBox,
+  type ImageItem, type Notebook, type NotebookPage, type PaperKind, type PaperGroup, type PaperTone, type Stroke, type TextBox,
   TEXT_LIMIT,
 } from '../lib/notebooks';
 import './Cadernos.css';
 
 type Tool = 'pen' | 'highlighter' | 'eraser' | 'lasso' | 'text' | 'hand';
+type AssetLoader = (nbId: string, id: string) => Promise<string | null>;
+
+// O conteúdo da imagem chega depois do render (IndexedDB ou nuvem). Enquanto
+// não chega, um quadro cinza marca o lugar, para a tinta por cima continuar
+// fazendo sentido.
+function useAsset(load: AssetLoader | undefined, nbId: string, id: string | undefined) {
+  const [data, setData] = useState<string | null>(() => (id ? peekAsset(null, id) ?? null : null));
+  useEffect(() => {
+    let alive = true;
+    if (!id || !load) { setData(null); return; }
+    void load(nbId, id).then((d) => { if (alive) setData(d); });
+    return () => { alive = false; };
+  }, [load, nbId, id]);
+  return data;
+}
+
+function AssetImage({ load, nbId, asset, x, y, w, h }: { load?: AssetLoader; nbId: string; asset: string; x: number; y: number; w: number; h: number }) {
+  const data = useAsset(load, nbId, asset);
+  return data
+    ? <image href={data} x={x} y={y} width={w} height={h} preserveAspectRatio="xMidYMid meet" />
+    : <rect x={x} y={y} width={w} height={h} fill="#d9dde3" opacity={0.6} />;
+}
+
+function Media({ page, nbId, load }: { page: NotebookPage; nbId: string; load?: AssetLoader }) {
+  return (
+    <g>
+      {page.background && <AssetImage load={load} nbId={nbId} asset={page.background} x={0} y={0} w={PAGE_WIDTH} h={PAGE_HEIGHT} />}
+      {page.images.map((m) => <AssetImage key={m.id} load={load} nbId={nbId} asset={m.asset} x={m.x} y={m.y} w={m.w} h={m.h} />)}
+    </g>
+  );
+}
 
 const INKS = ['#1f1f1f', '#f2f2f2', '#2c4a7a', '#7a2e3b', '#2f5d50', '#8a5a1c', '#5b3f7a'];
 const HIGHLIGHTS = ['#ffe066', '#9be7a1', '#9ad0ff', '#ffb3c7'];
@@ -33,7 +66,7 @@ export default function Cadernos() {
     <main className="ni-main cadernos" aria-labelledby="cadernos-title">
       {store.warning && <p className="cadernos-warning" role="status">{store.warning}</p>}
       {open
-        ? <NotebookEditor notebook={open} onSave={store.save} onClose={() => { void store.flush(); setOpenId(null); }} />
+        ? <NotebookEditor notebook={open} onSave={store.save} addAsset={store.addAsset} loadAsset={store.loadAsset} onClose={() => { void store.flush(); setOpenId(null); }} />
         : <Library store={store} onOpen={setOpenId} />}
     </main>
   );
@@ -51,6 +84,8 @@ function Library({ store, onOpen }: { store: ReturnType<typeof useNotebooks>; on
   const [hasCover, setHasCover] = useState(true);
   const [pane, setPane] = useState<'capa' | 'papel'>('papel');
   const [menu, setMenu] = useState(false);
+  const [importing, setImporting] = useState<string | null>(null);
+  const pdfInput = useRef<HTMLInputElement>(null);
   const [queryText, setQueryText] = useState('');
   const [filter, setFilter] = useState('');
   const [renaming, setRenaming] = useState<string | null>(null);
@@ -74,6 +109,30 @@ function Library({ store, onOpen }: { store: ReturnType<typeof useNotebooks>; on
     const nb = createNotebook({ title: `Nota rápida ${new Date().toLocaleDateString('pt-BR')}`, hasCover: false });
     store.save(nb);
     onOpen(nb.id);
+  };
+  // Cada folha do PDF vira uma página com a imagem por baixo da tinta: dá
+  // para escrever, grifar e apagar a anotação sem tocar no original.
+  const importPdf = async (file: File) => {
+    setMenu(false);
+    setImporting('Abrindo o PDF…');
+    try {
+      const shell = createNotebook({ title: file.name.replace(/\.pdf$/i, '') || 'PDF importado', paper: 'liso', tone: 'branco' });
+      const result = await pdfFileToAssets(file, (done, total) => setImporting(`Preparando página ${done} de ${total}…`));
+      if (!result.pages.length) { window.alert('Não consegui ler esse PDF.'); return; }
+      const now = new Date().toISOString();
+      const pages = [];
+      for (const pg of result.pages) {
+        const background = await store.addAsset(shell.id, pg.data);
+        pages.push({ ...createPage('liso', now, undefined, 'branco'), background });
+      }
+      store.save({ ...shell, pages, updatedAt: now });
+      if (result.truncated) window.alert(`O PDF tem ${result.total} páginas; importei as ${PDF_PAGE_LIMIT} primeiras.`);
+      onOpen(shell.id);
+    } catch {
+      window.alert('Não consegui ler esse PDF. Se ele tiver senha, remova a proteção e tente de novo.');
+    } finally {
+      setImporting(null);
+    }
   };
   const groups = useMemo(() => {
     const out = new Map<PaperGroup, typeof PAPERS>();
@@ -100,10 +159,17 @@ function Library({ store, onOpen }: { store: ReturnType<typeof useNotebooks>; on
               <button type="button" role="menuitem" onClick={quickNote}>
                 <PenLine size={18} aria-hidden="true" /> Nota rápida
               </button>
+              <button type="button" role="menuitem" onClick={() => pdfInput.current?.click()}>
+                <FileUp size={18} aria-hidden="true" /> Importar PDF
+              </button>
             </div>
           )}
+          <input ref={pdfInput} type="file" accept="application/pdf,.pdf" hidden aria-label="Escolher PDF"
+            onChange={(e) => { const f = e.target.files?.[0]; e.target.value = ''; if (f) void importPdf(f); }} />
         </div>
       </header>
+
+      {importing && <p className="cadernos-busy" role="status">{importing}</p>}
 
       {creating && (
         <div className="cadernos-backdrop" onClick={(e) => { if (e.target === e.currentTarget) setCreating(false); }}>
@@ -221,7 +287,7 @@ function Library({ store, onOpen }: { store: ReturnType<typeof useNotebooks>; on
                 <li key={nb.id} className="cadernos-card">
                   <button type="button" className={`cadernos-cover${nb.hasCover ? '' : ' is-bare'}`} style={{ ['--cover' as string]: nb.cover }} onClick={() => onOpen(nb.id)} aria-label={`Abrir ${nb.title}`}>
                     {nb.hasCover && <span className="cadernos-cover-label">{nb.title}</span>}
-                    <PageThumb page={nb.pages[0]} />
+                    <PageThumb page={nb.pages[0]} nbId={nb.id} load={store.loadAsset} />
                   </button>
                   {renaming === nb.id ? (
                     <form onSubmit={(e) => { e.preventDefault(); const v = new FormData(e.currentTarget).get('t'); if (typeof v === 'string' && v.trim()) store.save({ ...nb, title: v.trim(), updatedAt: new Date().toISOString() }, []); setRenaming(null); }}>
@@ -320,19 +386,22 @@ function Texts({ texts }: { texts: TextBox[] }) {
   );
 }
 
-function PageThumb({ page }: { page: NotebookPage }) {
+function PageThumb({ page, nbId, load }: { page: NotebookPage; nbId: string; load?: AssetLoader }) {
   return (
     <svg className="cadernos-thumb" viewBox={`0 0 ${PAGE_WIDTH} ${PAGE_HEIGHT}`} aria-hidden="true">
-      <Paper kind={page.paper} tone={page.tone} /><Ink strokes={page.strokes} /><Texts texts={page.texts} />
+      <Paper kind={page.paper} tone={page.tone} /><Media page={page} nbId={nbId} load={load} /><Ink strokes={page.strokes} /><Texts texts={page.texts} />
     </svg>
   );
 }
 
 // ---------------- Editor ----------------
 
-type Snapshot = { strokes: Stroke[]; texts: TextBox[] };
+type Snapshot = { strokes: Stroke[]; texts: TextBox[]; images?: ImageItem[] };
 
-function NotebookEditor({ notebook, onSave, onClose }: { notebook: Notebook; onSave: (nb: Notebook, pages?: string[]) => void; onClose: () => void }) {
+function NotebookEditor({ notebook, onSave, onClose, addAsset, loadAsset }: {
+  notebook: Notebook; onSave: (nb: Notebook, pages?: string[]) => void; onClose: () => void;
+  addAsset: (nbId: string, data: string) => Promise<string>; loadAsset: AssetLoader;
+}) {
   const [pageIndex, setPageIndex] = useState(0);
   const page = notebook.pages[Math.min(pageIndex, notebook.pages.length - 1)];
   const [tool, setTool] = useState<Tool>('pen');
@@ -348,13 +417,17 @@ function NotebookEditor({ notebook, onSave, onClose }: { notebook: Notebook; onS
   const history = useRef(new Map<string, { undo: Snapshot[]; redo: Snapshot[] }>());
   const [, bump] = useState(0);
   const svgRef = useRef<SVGSVGElement>(null);
-  const live = useRef<{ kind: Tool; points: number[]; pointerId: number; start?: [number, number]; base?: Snapshot; moved?: boolean } | null>(null);
+  const live = useRef<{ kind: Tool; points: number[]; pointerId: number; start?: [number, number]; base?: Snapshot; moved?: boolean; imageMode?: 'move' | 'resize' } | null>(null);
   const [liveStroke, setLiveStroke] = useState<Stroke | null>(null);
   const [lassoPath, setLassoPath] = useState<number[] | null>(null);
   const [draft, setDraft] = useState<Snapshot | null>(null);
-  const shown: Snapshot = draft ?? { strokes: page.strokes, texts: page.texts };
+  const shown: Snapshot = draft ?? { strokes: page.strokes, texts: page.texts, images: page.images };
+  const shownImages = shown.images ?? page.images;
+  const [pickedImage, setPickedImage] = useState<string | null>(null);
+  const [busy, setBusy] = useState<string | null>(null);
+  const imageInput = useRef<HTMLInputElement>(null);
 
-  useEffect(() => { setSelection(new Set()); setActiveText(null); setDraft(null); }, [page.id]);
+  useEffect(() => { setSelection(new Set()); setActiveText(null); setDraft(null); setPickedImage(null); }, [page.id]);
 
   const stack = () => {
     let h = history.current.get(page.id);
@@ -362,7 +435,7 @@ function NotebookEditor({ notebook, onSave, onClose }: { notebook: Notebook; onS
     return h;
   };
 
-  const commit = useCallback((next: Snapshot, before: Snapshot = { strokes: page.strokes, texts: page.texts }) => {
+  const commit = useCallback((next: Snapshot, before: Snapshot = { strokes: page.strokes, texts: page.texts, images: page.images }) => {
     const h = stack();
     h.undo.push(before); if (h.undo.length > 80) h.undo.shift();
     h.redo = [];
@@ -372,11 +445,16 @@ function NotebookEditor({ notebook, onSave, onClose }: { notebook: Notebook; onS
     bump((v) => v + 1);
   }, [notebook, page, onSave]);
 
+  const commitRef = useRef(commit);
+  commitRef.current = commit;
+  const pageRef = useRef(page);
+  pageRef.current = page;
+
   const restore = (from: 'undo' | 'redo') => {
     const h = stack();
     const snap = h[from].pop();
     if (!snap) return;
-    h[from === 'undo' ? 'redo' : 'undo'].push({ strokes: page.strokes, texts: page.texts });
+    h[from === 'undo' ? 'redo' : 'undo'].push({ strokes: page.strokes, texts: page.texts, images: page.images });
     const now = new Date().toISOString();
     onSave({ ...notebook, pages: notebook.pages.map((p) => (p.id === page.id ? { ...p, ...snap, updatedAt: now } : p)), updatedAt: now }, [page.id]);
     setSelection(new Set());
@@ -387,6 +465,9 @@ function NotebookEditor({ notebook, onSave, onClose }: { notebook: Notebook; onS
     const onKey = (e: KeyboardEvent) => {
       if ((e.target as HTMLElement)?.closest?.('input, textarea, select')) return;
       if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'z') { e.preventDefault(); restore(e.shiftKey ? 'redo' : 'undo'); }
+      if ((e.key === 'Delete' || e.key === 'Backspace') && pickedImage) {
+        e.preventDefault(); removePicked(); return;
+      }
       if ((e.key === 'Delete' || e.key === 'Backspace') && selection.size) {
         e.preventDefault();
         commit({ strokes: page.strokes.filter((s) => !selection.has(s.id)), texts: page.texts });
@@ -420,7 +501,23 @@ function NotebookEditor({ notebook, onSave, onClose }: { notebook: Notebook; onS
     if (e.button !== 0 && e.pointerType === 'mouse') return;
     const [x, y] = toPage(e);
     e.currentTarget.setPointerCapture?.(e.pointerId);
-    const base = { strokes: page.strokes, texts: page.texts };
+    const base = { strokes: page.strokes, texts: page.texts, images: page.images };
+    if (tool === 'lasso') {
+      // Alça de redimensionar da imagem escolhida, depois a própria imagem.
+      const cur = page.images.find((m) => m.id === pickedImage);
+      if (cur && Math.hypot(x - (cur.x + cur.w), y - (cur.y + cur.h)) < 28) {
+        live.current = { kind: 'lasso', points: [], pointerId: e.pointerId, start: [x, y], base, imageMode: 'resize' };
+        return;
+      }
+      const inStrokes = selectionBox && x >= selectionBox.minX && x <= selectionBox.maxX && y >= selectionBox.minY && y <= selectionBox.maxY;
+      const hitImage = !inStrokes ? imageHit(page.images, x, y) : null;
+      if (hitImage) {
+        setSelection(new Set()); setPickedImage(hitImage.id);
+        live.current = { kind: 'lasso', points: [], pointerId: e.pointerId, start: [x, y], base, imageMode: 'move' };
+        return;
+      }
+      setPickedImage(null);
+    }
     if (tool === 'text') {
       const hit = [...page.texts].reverse().find((t) => x >= t.x - 6 && x <= t.x + Math.max(60, t.text.length * t.size * 0.55) && y >= t.y - t.size && y <= t.y + t.size * 1.3 * t.text.split('\n').length);
       if (hit) { setActiveText(hit.id); return; }
@@ -455,7 +552,18 @@ function NotebookEditor({ notebook, onSave, onClose }: { notebook: Notebook; onS
     const events = (e.nativeEvent as PointerEvent).getCoalescedEvents?.() ?? [e.nativeEvent];
     for (const ev of events.length ? events : [e.nativeEvent]) {
       const [x, y] = toPage(ev as unknown as React.PointerEvent);
-      if (cur.kind === 'lasso' && cur.start) {
+      if (cur.imageMode && cur.start) {
+        const dx = x - cur.start[0], dy = y - cur.start[1];
+        const images = (cur.base!.images ?? []).map((m) => {
+          if (m.id !== pickedImage) return m;
+          if (cur.imageMode === 'move') return { ...m, x: Math.round(m.x + dx), y: Math.round(m.y + dy) };
+          // Redimensiona pela largura e mantém a proporção: imagem esticada
+          // em uma direção só deforma gráfico e foto de lousa.
+          const w = Math.max(40, Math.round(m.w + dx));
+          return { ...m, w, h: Math.round((w * m.h) / m.w) };
+        });
+        setDraft({ strokes: cur.base!.strokes, texts: cur.base!.texts, images });
+      } else if (cur.kind === 'lasso' && cur.start) {
         const dx = x - cur.start[0], dy = y - cur.start[1];
         setDraft({ strokes: translateStrokes(cur.base!.strokes, selection, dx, dy), texts: cur.base!.texts });
       } else if (cur.kind === 'lasso') {
@@ -489,6 +597,9 @@ function NotebookEditor({ notebook, onSave, onClose }: { notebook: Notebook; onS
       commit({ strokes: [...page.strokes, { ...(liveStroke ?? makeStroke(cur.kind, pts)), points: pts }], texts: page.texts });
       setLiveStroke(null);
     } else if (cur.kind === 'eraser') {
+      if (draft) commit(draft, cur.base);
+      setDraft(null);
+    } else if (cur.imageMode) {
       if (draft) commit(draft, cur.base);
       setDraft(null);
     } else if (cur.kind === 'lasso' && cur.start) {
@@ -525,6 +636,30 @@ function NotebookEditor({ notebook, onSave, onClose }: { notebook: Notebook; onS
   };
   const changeTone = (tone: PaperTone) => updatePages(notebook.pages.map((p) => (p.id === page.id ? { ...p, tone } : p)), [page.id], pageIndex);
   const changePaper = (kind: PaperKind) => updatePages(notebook.pages.map((p) => (p.id === page.id ? { ...p, paper: kind } : p)), [page.id], pageIndex);
+
+  const removePicked = () => {
+    commit({ strokes: page.strokes, texts: page.texts, images: page.images.filter((m) => m.id !== pickedImage) });
+    setPickedImage(null);
+  };
+  const insertImage = async (file: File) => {
+    setBusy('Preparando a imagem…');
+    try {
+      const out = await imageFileToAsset(file);
+      if (!out) { window.alert('Não consegui abrir essa imagem. Tente um arquivo JPG, PNG ou WebP.'); return; }
+      const asset = await addAsset(notebook.id, out.data);
+      const size = fitInto(out.w, out.h, PAGE_WIDTH * 0.7, PAGE_HEIGHT * 0.5);
+      const item: ImageItem = { id: newId('im'), asset, x: Math.round((PAGE_WIDTH - size.w) / 2), y: Math.round((PAGE_HEIGHT - size.h) / 3), ...size };
+      // Decodificar e guardar a imagem leva tempo, e a escrita continua
+      // liberada enquanto isso: o commit e a página capturados antes dos
+      // awaits refariam o caderno a partir de uma cópia antiga e apagariam o
+      // que foi feito no meio. Por isso a inserção usa o estado mais recente.
+      const cur = pageRef.current;
+      commitRef.current({ strokes: cur.strokes, texts: cur.texts, images: [...cur.images, item] });
+      setTool('lasso'); setSelection(new Set()); setPickedImage(item.id);
+    } finally {
+      setBusy(null);
+    }
+  };
 
   const exportPng = async () => {
     const svg = svgRef.current;
@@ -580,6 +715,11 @@ function NotebookEditor({ notebook, onSave, onClose }: { notebook: Notebook; onS
           {toolButton('lasso', 'Laço', Lasso)}
           {toolButton('text', 'Texto', Type)}
           {toolButton('hand', 'Rolar', Hand)}
+          <button type="button" className="cadernos-tool" onClick={() => imageInput.current?.click()} disabled={Boolean(busy)} title="Inserir imagem">
+            <ImagePlus size={18} aria-hidden="true" /><span>Imagem</span>
+          </button>
+          <input ref={imageInput} type="file" accept="image/*" hidden aria-label="Escolher imagem"
+            onChange={(e) => { const f = e.target.files?.[0]; e.target.value = ''; if (f) void insertImage(f); }} />
         </div>
         {(tool === 'pen' || tool === 'highlighter' || tool === 'text' || (tool === 'lasso' && selection.size > 0)) && (
           <div className="cadernos-group" role="group" aria-label="Cor">
@@ -609,6 +749,11 @@ function NotebookEditor({ notebook, onSave, onClose }: { notebook: Notebook; onS
         <div className="cadernos-group">
           <button type="button" className="cadernos-tool" onClick={() => restore('undo')} disabled={!h.undo.length} title="Desfazer"><Undo2 size={18} aria-hidden="true" /><span>Desfazer</span></button>
           <button type="button" className="cadernos-tool" onClick={() => restore('redo')} disabled={!h.redo.length} title="Refazer"><Redo2 size={18} aria-hidden="true" /><span>Refazer</span></button>
+          {pickedImage && (
+            <button type="button" className="cadernos-tool" onClick={removePicked}>
+              <Trash2 size={18} aria-hidden="true" /><span>Apagar imagem</span>
+            </button>
+          )}
           {selection.size > 0 && (
             <button type="button" className="cadernos-tool" onClick={() => { commit({ strokes: page.strokes.filter((s) => !selection.has(s.id)), texts: page.texts }); setSelection(new Set()); }}>
               <Trash2 size={18} aria-hidden="true" /><span>Apagar seleção</span>
@@ -622,6 +767,8 @@ function NotebookEditor({ notebook, onSave, onClose }: { notebook: Notebook; onS
           <label className="cadernos-check"><input type="checkbox" checked={penOnly} onChange={(e) => setPenOnly(e.target.checked)} /> Só caneta</label>
         </div>
       </div>
+
+      {busy && <p className="cadernos-busy" role="status">{busy}</p>}
 
       {text && tool === 'text' && (
         <div className="ni-panel cadernos-textedit">
@@ -646,7 +793,7 @@ function NotebookEditor({ notebook, onSave, onClose }: { notebook: Notebook; onS
             {notebook.pages.map((p, i) => (
               <li key={p.id}>
                 <button type="button" className={i === pageIndex ? 'is-active' : undefined} aria-current={i === pageIndex ? 'page' : undefined} onClick={() => setPageIndex(i)} aria-label={`Página ${i + 1}`}>
-                  <PageThumb page={p} /><span>{i + 1}</span>
+                  <PageThumb page={p} nbId={notebook.id} load={loadAsset} /><span>{i + 1}</span>
                 </button>
               </li>
             ))}
@@ -681,12 +828,22 @@ function NotebookEditor({ notebook, onSave, onClose }: { notebook: Notebook; onS
             onPointerDown={onDown} onPointerMove={onMove} onPointerUp={onUp} onPointerCancel={onUp}
           >
             <Paper kind={page.paper} tone={page.tone} />
+            <Media page={{ ...page, images: shownImages }} nbId={notebook.id} load={loadAsset} />
             <Ink strokes={shown.strokes} selected={selection} />
             <Texts texts={shown.texts} />
             {liveStroke && <Ink strokes={[liveStroke]} />}
             <g className="cadernos-overlay">
               {lassoPath && lassoPath.length >= 4 && <polyline points={lassoPath.join(' ')} fill="rgba(44,74,122,0.06)" stroke="#2c4a7a" strokeDasharray="6 5" strokeWidth={1.5} />}
               {selectionBox && tool === 'lasso' && <rect x={selectionBox.minX} y={selectionBox.minY} width={selectionBox.maxX - selectionBox.minX} height={selectionBox.maxY - selectionBox.minY} fill="none" stroke="#2c4a7a" strokeDasharray="4 4" strokeWidth={1.2} />}
+              {pickedImage && (() => {
+                const m = shownImages.find((i) => i.id === pickedImage);
+                return m && (
+                  <g>
+                    <rect x={m.x} y={m.y} width={m.w} height={m.h} fill="none" stroke="#2c4a7a" strokeDasharray="5 4" strokeWidth={1.6} />
+                    <circle cx={m.x + m.w} cy={m.y + m.h} r={11} fill="#fff" stroke="#2c4a7a" strokeWidth={2} />
+                  </g>
+                );
+              })()}
               {text && <rect x={text.x - 6} y={text.y - text.size} width={Math.max(60, text.text.split('\n').reduce((m, l) => Math.max(m, l.length), 0) * text.size * 0.55) + 12} height={text.size * 1.3 * Math.max(1, text.text.split('\n').length) + 8} fill="none" stroke="#2c4a7a" strokeDasharray="4 4" />}
             </g>
           </svg>

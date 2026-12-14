@@ -168,3 +168,5 @@
   .cadernos-fields > label { grid-template-columns: 90px 1fr; }
   .cadernos-tones legend { width: 100%; float: none; }
 }
+
+.cadernos-busy { padding: .5rem .8rem; border-radius: 10px; background: var(--surface-secondary, rgba(0,0,0,.04)); font-size: .9rem; }
