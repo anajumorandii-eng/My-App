@@ -126,3 +126,7 @@ Habilidades de vídeo instaladas na conta podem orientar um trabalho específico
 Integração de motor de vídeo ou dependência nova ao app exige uma necessidade
 da tarefa. Para validar uma cena interativa, exercite seus controles, estados
 e comportamento no celular na página real.
+
+## Continuidade
+
+Antes de começar, leia `docs/RELATORIO-CONTINUIDADE-CODEX-2026-12-14.md`: estado em 14/12/2026 e próximos passos de conteúdo.
