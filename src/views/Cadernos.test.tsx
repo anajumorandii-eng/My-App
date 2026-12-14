@@ -3,6 +3,7 @@ import { fireEvent, render, screen, waitFor, within } from '@testing-library/rea
 import Cadernos from './Cadernos';
 import { NOTEBOOKS_KEY } from '../hooks/useNotebooks';
 import { parseNotebooks } from '../lib/notebooks';
+import { imageFileToAsset } from '../lib/notebookMedia';
 
 vi.mock('../context/AuthContext', () => ({ useAuth: () => ({ user: null }) }));
 vi.mock('../lib/firestore', () => ({ db: {} }));
@@ -136,4 +137,19 @@ it('insere imagem, move com o laço e apaga', async () => {
   expect(stored()[0].pages[0].images).toHaveLength(0);
   fireEvent.click(screen.getByRole('button', { name: 'Desfazer' }));
   expect(stored()[0].pages[0].images).toHaveLength(1);
+});
+
+it('o que se escreve enquanto a imagem é preparada não se perde na inserção', async () => {
+  let finish: (v: { data: string; w: number; h: number }) => void = () => {};
+  vi.mocked(imageFileToAsset).mockImplementationOnce(() => new Promise((r) => { finish = r; }));
+  render(<Cadernos />);
+  openNew();
+  fireEvent.click(screen.getByRole('button', { name: 'Criar e abrir' }));
+  fireEvent.change(screen.getByLabelText('Escolher imagem'), { target: { files: [new File(['x'], 'lousa.jpg', { type: 'image/jpeg' })] } });
+  await waitFor(() => expect(screen.getByRole('status')).toBeTruthy());
+  draw(screen.getByRole('img', { name: /Página 1/ }), [[100, 100], [150, 120], [200, 140]]);
+  expect(stored()[0].pages[0].strokes).toHaveLength(1);
+  finish({ data: 'data:image/webp;base64,AAAA', w: 1600, h: 900 });
+  await waitFor(() => expect(stored()[0].pages[0].images).toHaveLength(1));
+  expect(stored()[0].pages[0].strokes).toHaveLength(1);
 });

@@ -445,6 +445,11 @@ function NotebookEditor({ notebook, onSave, onClose, addAsset, loadAsset }: {
     bump((v) => v + 1);
   }, [notebook, page, onSave]);
 
+  const commitRef = useRef(commit);
+  commitRef.current = commit;
+  const pageRef = useRef(page);
+  pageRef.current = page;
+
   const restore = (from: 'undo' | 'redo') => {
     const h = stack();
     const snap = h[from].pop();
@@ -644,7 +649,12 @@ function NotebookEditor({ notebook, onSave, onClose, addAsset, loadAsset }: {
       const asset = await addAsset(notebook.id, out.data);
       const size = fitInto(out.w, out.h, PAGE_WIDTH * 0.7, PAGE_HEIGHT * 0.5);
       const item: ImageItem = { id: newId('im'), asset, x: Math.round((PAGE_WIDTH - size.w) / 2), y: Math.round((PAGE_HEIGHT - size.h) / 3), ...size };
-      commit({ strokes: page.strokes, texts: page.texts, images: [...page.images, item] });
+      // Decodificar e guardar a imagem leva tempo, e a escrita continua
+      // liberada enquanto isso: o commit e a página capturados antes dos
+      // awaits refariam o caderno a partir de uma cópia antiga e apagariam o
+      // que foi feito no meio. Por isso a inserção usa o estado mais recente.
+      const cur = pageRef.current;
+      commitRef.current({ strokes: cur.strokes, texts: cur.texts, images: [...cur.images, item] });
       setTool('lasso'); setSelection(new Set()); setPickedImage(item.id);
     } finally {
       setBusy(null);

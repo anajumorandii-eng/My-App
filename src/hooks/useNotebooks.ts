@@ -93,6 +93,11 @@ export function useNotebooks() {
             nb, pageIds: ids, metaChanged: true,
             removed: new Set((other?.pages ?? []).map((p) => p.id).filter((id) => !ids.has(id))),
           });
+          // A fila de imagens vive só na memória: se a sessão anterior fechou
+          // antes de enviá-las, as páginas recuperadas subiriam apontando para
+          // imagens que a nuvem não tem. O flush pula o que não estiver no
+          // aparelho, e reenviar uma que já subiu só a regrava.
+          for (const id of assetsInUse(nb)) pendingAssets.current.set(`${nb.id}/${id}`, { nbId: nb.id, id });
           stale = true;
         }
       }
