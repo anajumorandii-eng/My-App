@@ -359,6 +359,8 @@ export function buildAiPrompt(task: AiTask, payload: Payload): string {
         DETAILED_REVIEW_GUIDANCE,
         ['strategy', 'literary-strategy', 'combined-strategy'].includes(String(payload.guideMode)) ? STUDY_MATERIAL_QUALITY : '',
       ].join('\n');
+    case 'notebook-assist':
+      return notebookAssistPrompt(payload, c.audience);
     case 'method-example':
       return [
         `Você é o CRIVO, um tutor especialista em técnicas de estudo para ${c.audience}.`,
@@ -370,3 +372,44 @@ export function buildAiPrompt(task: AiTask, payload: Payload): string {
   }
 }
 
+
+/**
+ * Geradores do caderno à mão livre. A imagem anexa é a página da estudante;
+ * a resposta é JSON, lido no cliente por um parser tolerante
+ * (src/lib/notebookAi.ts), que descarta o que vier fora do formato.
+ */
+function notebookAssistPrompt(payload: Payload, audience: string): string {
+  const mode = text(payload, 'mode');
+  const context = [
+    payload.title ? `Caderno: ${text(payload, 'title')}` : '',
+    payload.subject ? `Matéria: ${text(payload, 'subject')}` : '',
+    payload.typedText ? `Texto digitado na página (caixas de texto):\n${text(payload, 'typedText')}` : '',
+  ].filter(Boolean).join('\n');
+  const base = [
+    `Você é o CRIVO, tutor de ${audience}. A imagem anexa é uma página do caderno da estudante, escrita à mão.`,
+    'Leia a letra com cuidado. Trabalhe só com o que está na página; não invente conteúdo que ela não tem. Onde a letra estiver ilegível, ignore o trecho em vez de adivinhar.',
+    'Se a página estiver em branco ou ilegível, responda exatamente {"empty": true}.',
+    context,
+  ];
+  const json = 'Responda somente com JSON válido, sem markdown nem texto fora do JSON, em português do Brasil.';
+  switch (mode) {
+    case 'flashcards':
+      return [...base,
+        'Crie de 4 a 10 flashcards de recuperação ativa sobre o conteúdo da página. A frente é uma pergunta que exige lembrar (não reconhecer); o verso responde em até 3 frases, com o porquê quando couber.',
+        'Formato: {"cards":[{"front":"...","back":"..."}]}', json].join('\n');
+    case 'quiz':
+      return [...base,
+        'Crie de 3 a 6 questões de múltipla escolha, estilo vestibular, sobre o conteúdo da página. Cada uma com 4 alternativas plausíveis, uma correta, e explicação curta de por que a correta está certa e a pegadinha está errada.',
+        'Formato: {"questions":[{"prompt":"...","options":["...","...","...","..."],"correct":0,"explanation":"..."}]} — "correct" é o índice da alternativa correta, de 0 a 3.', json].join('\n');
+    case 'notes':
+      return [...base,
+        'Reorganize o conteúdo da página em notas de estudo limpas: título, seções com tópicos curtos e, no fim, uma linha com o que revisar. Corrija erros conceituais evidentes, marcando a correção com "(corrigido: ...)".',
+        'Formato: {"title":"...","sections":[{"heading":"...","points":["...","..."]}],"review":"..."}', json].join('\n');
+    case 'capture':
+    default:
+      return [...base,
+        'A imagem é um recorte que a estudante circulou. Explique o que está ali como tutor: o conceito, o mecanismo e um exemplo curto. Se houver erro no que ela escreveu, aponte e corrija. Até 6 frases.',
+        'Depois, proponha um flashcard sobre o recorte.',
+        'Formato: {"explanation":"...","card":{"front":"...","back":"..."}}', json].join('\n');
+  }
+}

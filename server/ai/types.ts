@@ -11,7 +11,8 @@ export type AiTask =
   | 'podcast-script'
   | 'progress-insight'
   | 'review-tip'
-  | 'method-example';
+  | 'method-example'
+  | 'notebook-assist';
 
 export interface AiGenerationRequest {
   task: AiTask;

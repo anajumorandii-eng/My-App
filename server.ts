@@ -86,6 +86,9 @@ if (process.env.LITERARY_WORKS_ENABLED === 'true') {
   app.use('/api/admin/literary', ...jsonBodyAfter('50mb', adminAuthMiddleware(), requireAdmin), createLiteraryAdminRouter(getFirestore(getFirebaseAdminApp())));
 }
 
+// A página do caderno vai como imagem para a IA ler a letra: passa dos 64kb
+// do parser global. Parser próprio, só nesta rota e só depois do login.
+app.use('/api/ai/notebook-assist', ...jsonBodyAfter('2mb', firebaseAuthMiddleware()));
 app.use(express.json({ limit: '64kb' }));
 app.use(cookieParser());
 

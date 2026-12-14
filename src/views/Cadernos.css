@@ -193,3 +193,34 @@
 .cadernos-kit-pen { padding: .2rem; border-radius: 8px; background: var(--surface-default, #fff); }
 .cadernos-kit-pen .cadernos-swatch { width: 96px; height: 40px; }
 .cadernos-laser polyline { filter: drop-shadow(0 0 4px rgba(255, 45, 85, .8)); }
+
+/* CRIVO no caderno */
+.cadernos-workspace.with-crivo { grid-template-columns: 132px 1fr 320px; }
+.cadernos-crivo { display: grid; gap: .6rem; padding: .9rem; align-content: start; max-height: calc(100vh - 9rem); overflow-y: auto; }
+.cadernos-crivo-head { display: flex; align-items: center; justify-content: space-between; }
+.cadernos-crivo-head h2 { display: inline-flex; align-items: center; gap: .35rem; font-size: 1rem; margin: 0; }
+.cadernos-crivo-actions { display: grid; gap: .4rem; }
+.cadernos-crivo-actions .cadernos-ghost { justify-content: flex-start; }
+.cadernos-crivo-list { display: grid; gap: .5rem; margin: 0; padding: 0; list-style: none; }
+.cadernos-crivo-card { display: flex; gap: .5rem; align-items: flex-start; padding: .5rem; border: 1px solid var(--line, rgba(0,0,0,.1)); border-radius: 10px; font-size: .88rem; }
+.cadernos-quiz { padding: .55rem; border: 1px solid var(--line, rgba(0,0,0,.1)); border-radius: 10px; font-size: .88rem; }
+.cadernos-quiz p { margin: 0 0 .4rem; }
+.cadernos-quiz-option { display: block; width: 100%; text-align: left; padding: .35rem .5rem; margin-top: .25rem; border-radius: 8px; border: 1px solid var(--line, rgba(0,0,0,.12)); background: transparent; color: inherit; }
+.cadernos-quiz-option.is-right { border-color: #2f7a4f; background: color-mix(in srgb, #2f7a4f 14%, transparent); }
+.cadernos-quiz-option.is-wrong { border-color: #b3261e; background: color-mix(in srgb, #b3261e 12%, transparent); }
+.cadernos-crivo-explain { white-space: pre-wrap; font-size: .92rem; line-height: 1.5; }
+.cadernos-study { width: min(760px, 100%); max-height: 92vh; overflow-y: auto; padding: 1rem; }
+.cadernos-page.tool-capture { cursor: cell; }
+@media (max-width: 1180px) {
+  .cadernos-workspace.with-crivo { grid-template-columns: 132px 1fr; }
+  .cadernos-workspace.with-crivo .cadernos-crivo { grid-column: 1 / -1; max-height: none; }
+}
+@media (max-width: 900px) { .cadernos-workspace.with-crivo { grid-template-columns: 1fr; } }
+.cadernos-crivo-tools { display: grid; gap: .45rem; border-top: 1px solid var(--line, rgba(0,0,0,.1)); padding-top: .6rem; }
+.cadernos-crivo-tools h3 { font-size: .9rem; margin: 0; }
+.cadernos-tool-row { display: flex; align-items: center; gap: .4rem; flex-wrap: wrap; }
+.cadernos-timer { font-variant-numeric: tabular-nums; font-weight: 600; font-size: 1.05rem; }
+.cadernos-calc input { flex: 1; min-width: 0; padding: .35rem .5rem; border-radius: 8px; border: 1px solid var(--line, rgba(0,0,0,.15)); background: var(--surface-default, #fff); color: inherit; }
+.cadernos-calc output { font-variant-numeric: tabular-nums; font-weight: 600; }
+.cadernos-tool-links { display: grid; gap: .3rem; }
+.cadernos-tool-links .cadernos-ghost { justify-content: flex-start; text-decoration: none; }

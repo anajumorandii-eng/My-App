@@ -1,7 +1,7 @@
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import {
   ArrowLeft, BookPlus, Download, Eraser, Hand, Lasso, Minus, NotebookTabs, PenLine, Plus, Redo2, Search,
-  Trash2, Type, Undo2, ZoomIn, ZoomOut, Check, X, FileUp, ImagePlus, Wand2, Settings2,
+  Trash2, Type, Undo2, ZoomIn, ZoomOut, Check, X, FileUp, ImagePlus, Wand2, Settings2, Sparkles, ScanSearch,
 } from 'lucide-react';
 import { mockTopics } from '../data/mockData';
 import { useAuth } from '../context/AuthContext';
@@ -13,16 +13,18 @@ import { peekAsset } from '../lib/notebookAssets';
 import { PDF_PAGE_LIMIT, imageFileToAsset, pdfFileToAssets } from '../lib/notebookMedia';
 import {
   COVERS, PAGE_HEIGHT, PAGE_WIDTH, PAPERS, TONES, createNotebook, fitInto, imageHit, createPage, eraseAt, lassoSelect, newId, notebookStats,
-  recolorStrokes, simplifyPoints, strokeBounds, translateStrokes,
+  recolorStrokes, simplifyPoints, strokeBounds, translateStrokes, NOTEBOOK_CARD_LIMIT,
   type ImageItem, type Notebook, type NotebookPage, type PaperKind, type PaperGroup, type PaperTone, type Stroke, type TextBox,
   TEXT_LIMIT,
 } from '../lib/notebooks';
 import {
   DEFAULT_KIT_IDS, PEN_KIT, parseKit, presetById, strokePieces, styleOf, touchMayDraw, type PenPreset, type PenStyle,
 } from '../lib/notebookPens';
+import CadernosCrivo, { type CaptureRequest } from './CadernosCrivo';
+import { notesToLines, type NotebookCardDraft, type NotebookNotes } from '../lib/notebookAi';
 import './Cadernos.css';
 
-type Tool = 'pen' | 'highlighter' | 'eraser' | 'lasso' | 'text' | 'hand' | 'laser';
+type Tool = 'pen' | 'highlighter' | 'eraser' | 'lasso' | 'text' | 'hand' | 'laser' | 'capture';
 const KIT_KEY = 'crivo-pen-kit-v1';
 type AssetLoader = (nbId: string, id: string) => Promise<string | null>;
 
@@ -580,6 +582,8 @@ function NotebookEditor({ notebook, onSave, onClose, addAsset, loadAsset }: {
   const [penSeen, setPenSeen] = useState(false);
   const penDown = useRef(false);
   const [laser, setLaser] = useState<number[][]>([]);
+  const [crivoOpen, setCrivoOpen] = useState(false);
+  const [capture, setCapture] = useState<CaptureRequest | null>(null);
   const laserTimer = useRef<number | undefined>(undefined);
   const [selection, setSelection] = useState<Set<string>>(new Set());
   const [activeText, setActiveText] = useState<string | null>(null);
@@ -707,7 +711,7 @@ function NotebookEditor({ notebook, onSave, onClose, addAsset, loadAsset }: {
       live.current = { kind: 'lasso', points: [], pointerId: e.pointerId, start: [x, y], base, moved: true };
       return;
     }
-    if (tool === 'lasso') { setSelection(new Set()); setLassoPath([x, y]); }
+    if (tool === 'lasso' || tool === 'capture') { setSelection(new Set()); setLassoPath([x, y]); }
     live.current = { kind: tool, points: [x, y, pressureOf(e)], pointerId: e.pointerId, base, pointerType: e.pointerType };
     if (tool === 'laser') {
       window.clearTimeout(laserTimer.current);
@@ -755,7 +759,7 @@ function NotebookEditor({ notebook, onSave, onClose, addAsset, loadAsset }: {
         setDraft({ strokes: translateStrokes(cur.base!.strokes, selection, dx, dy), texts: cur.base!.texts });
       } else if (cur.kind === 'laser') {
         setLaser((l) => { const next = l.slice(); next[next.length - 1] = [...(next[next.length - 1] ?? []), x, y]; return next; });
-      } else if (cur.kind === 'lasso') {
+      } else if (cur.kind === 'lasso' || cur.kind === 'capture') {
         cur.points.push(x, y, 0); setLassoPath((p) => [...(p ?? []), x, y]);
       } else if (cur.kind === 'eraser') {
         setDraft((d) => {
@@ -776,6 +780,19 @@ function NotebookEditor({ notebook, onSave, onClose, addAsset, loadAsset }: {
     const cur = live.current;
     if (!cur || cur.pointerId !== e.pointerId) return;
     live.current = null;
+    if (cur.kind === 'capture') {
+      setLassoPath(null);
+      const xs = cur.points.filter((_, i) => i % 3 === 0), ys = cur.points.filter((_, i) => i % 3 === 1);
+      const box = { x: Math.min(...xs) - 12, y: Math.min(...ys) - 12, w: Math.max(...xs) - Math.min(...xs) + 24, h: Math.max(...ys) - Math.min(...ys) + 24 };
+      // Toque sem arrasto não é recorte: um quadrado de 24 px não tem o que ler.
+      if (box.w < 40 || box.h < 30) return;
+      void pageImage(box).then((image) => {
+        if (!image) return;
+        setCrivoOpen(true);
+        setCapture({ image, nonce: Date.now() });
+      });
+      return;
+    }
     if (cur.kind === 'laser') {
       // A caneta laser aponta, não escreve: o rastro some e nada é salvo.
       window.clearTimeout(laserTimer.current);
@@ -857,6 +874,64 @@ function NotebookEditor({ notebook, onSave, onClose, addAsset, loadAsset }: {
     }
   };
 
+  /**
+   * Foto da página (ou de um recorte) em JPEG para o CRIVO ler. Mesmo
+   * caminho da exportação PNG, sem as marcas de seleção, em escala 1: a letra
+   * fica legível e o pedido cabe no limite da rota (2 MB).
+   */
+  const pageImage = (region?: { x: number; y: number; w: number; h: number }) => new Promise<string | null>((resolve) => {
+    const svg = svgRef.current;
+    if (!svg) { resolve(null); return; }
+    const clone = svg.cloneNode(true) as SVGSVGElement;
+    clone.setAttribute('width', String(PAGE_WIDTH)); clone.setAttribute('height', String(PAGE_HEIGHT));
+    clone.querySelectorAll('.cadernos-overlay').forEach((n) => n.remove());
+    const url = URL.createObjectURL(new Blob([new XMLSerializer().serializeToString(clone)], { type: 'image/svg+xml' }));
+    const img = new Image();
+    img.onload = () => {
+      const r = region
+        ? { x: Math.max(0, region.x), y: Math.max(0, region.y), w: Math.min(PAGE_WIDTH, region.w), h: Math.min(PAGE_HEIGHT, region.h) }
+        : { x: 0, y: 0, w: PAGE_WIDTH, h: PAGE_HEIGHT };
+      // Recorte pequeno é ampliado: a IA lê melhor letra grande.
+      const scale = region ? Math.min(3, Math.max(1, 600 / Math.max(r.w, r.h))) : 1;
+      const canvas = document.createElement('canvas');
+      canvas.width = Math.round(r.w * scale); canvas.height = Math.round(r.h * scale);
+      const ctx = canvas.getContext('2d');
+      if (!ctx) { URL.revokeObjectURL(url); resolve(null); return; }
+      ctx.fillStyle = '#ffffff'; ctx.fillRect(0, 0, canvas.width, canvas.height);
+      ctx.drawImage(img, r.x, r.y, r.w, r.h, 0, 0, canvas.width, canvas.height);
+      URL.revokeObjectURL(url);
+      resolve(canvas.toDataURL('image/jpeg', 0.78));
+    };
+    img.onerror = () => { URL.revokeObjectURL(url); resolve(null); };
+    img.src = url;
+  });
+
+  const addCards = (drafts: NotebookCardDraft[]) => {
+    const now = new Date().toISOString();
+    const fresh = drafts.map((d) => ({ id: newId('nbc'), front: d.front, back: d.back, pageId: page.id, createdAt: now }));
+    const cards = [...(notebook.cards ?? []), ...fresh].slice(-NOTEBOOK_CARD_LIMIT);
+    onSave({ ...notebook, cards, updatedAt: now }, []);
+  };
+
+  /** Notas do CRIVO numa página nova (ou mais, se não couberem numa). */
+  const insertNotes = (notes: NotebookNotes) => {
+    const style = { title: { size: 28, gap: 46 }, heading: { size: 22, gap: 38 }, point: { size: 18, gap: 30 }, review: { size: 18, gap: 30 } } as const;
+    const ink = page.tone === 'escuro' ? '#f2f2f2' : '#1f1f1f';
+    const accent = page.tone === 'escuro' ? '#9ad0ff' : '#2c4a7a';
+    const fresh: NotebookPage[] = [];
+    let cur = createPage(page.paper, undefined, undefined, page.tone), y = 90;
+    for (const line of notesToLines(notes)) {
+      const st = style[line.kind];
+      const rows = line.text.split('\n').length;
+      if (y + st.gap * rows > PAGE_HEIGHT - 60 && cur.texts.length) { fresh.push(cur); cur = createPage(page.paper, undefined, undefined, page.tone); y = 90; }
+      cur.texts.push({ id: newId('tx'), x: 70, y, text: line.text, color: line.kind === 'title' || line.kind === 'heading' ? accent : ink, size: st.size });
+      y += st.gap * rows + (line.kind === 'title' ? 12 : 0);
+    }
+    fresh.push(cur);
+    const pages = [...notebook.pages]; pages.splice(pageIndex + 1, 0, ...fresh);
+    updatePages(pages, fresh.map((p) => p.id), pageIndex + 1);
+  };
+
   const exportPng = async () => {
     const svg = svgRef.current;
     if (!svg) return;
@@ -935,6 +1010,10 @@ function NotebookEditor({ notebook, onSave, onClose, addAsset, loadAsset }: {
           {toolButton('text', 'Texto', Type)}
           {toolButton('hand', 'Rolar', Hand)}
           {toolButton('laser', 'Laser', Wand2)}
+          {toolButton('capture', 'Captura IA', ScanSearch)}
+          <button type="button" className={`cadernos-tool${crivoOpen ? ' is-active' : ''}`} aria-pressed={crivoOpen} onClick={() => setCrivoOpen((v) => !v)} title="CRIVO no caderno">
+            <Sparkles size={18} aria-hidden="true" /><span>CRIVO</span>
+          </button>
           <button type="button" className="cadernos-tool" onClick={() => imageInput.current?.click()} disabled={Boolean(busy)} title="Inserir imagem">
             <ImagePlus size={18} aria-hidden="true" /><span>Imagem</span>
           </button>
@@ -1045,7 +1124,7 @@ function NotebookEditor({ notebook, onSave, onClose, addAsset, loadAsset }: {
         </div>
       )}
 
-      <div className="cadernos-workspace">
+      <div className={`cadernos-workspace${crivoOpen ? ' with-crivo' : ''}`}>
         <nav className="cadernos-pages" aria-label="Páginas">
           <ol>
             {notebook.pages.map((p, i) => (
@@ -1099,7 +1178,9 @@ function NotebookEditor({ notebook, onSave, onClose, addAsset, loadAsset }: {
               </g>
             )}
             <g className="cadernos-overlay">
-              {lassoPath && lassoPath.length >= 4 && <polyline points={lassoPath.join(' ')} fill="rgba(44,74,122,0.06)" stroke="#2c4a7a" strokeDasharray="6 5" strokeWidth={1.5} />}
+              {lassoPath && lassoPath.length >= 4 && (tool === 'capture'
+                ? <polyline points={lassoPath.join(' ')} fill="rgba(122,46,59,0.07)" stroke="#7a2e3b" strokeDasharray="6 5" strokeWidth={2} />
+                : <polyline points={lassoPath.join(' ')} fill="rgba(44,74,122,0.06)" stroke="#2c4a7a" strokeDasharray="6 5" strokeWidth={1.5} />)}
               {selectionBox && tool === 'lasso' && <rect x={selectionBox.minX} y={selectionBox.minY} width={selectionBox.maxX - selectionBox.minX} height={selectionBox.maxY - selectionBox.minY} fill="none" stroke="#2c4a7a" strokeDasharray="4 4" strokeWidth={1.2} />}
               {pickedImage && (() => {
                 const m = shownImages.find((i) => i.id === pickedImage);
@@ -1114,6 +1195,11 @@ function NotebookEditor({ notebook, onSave, onClose, addAsset, loadAsset }: {
             </g>
           </svg>
         </div>
+        {crivoOpen && (
+          <CadernosCrivo notebook={notebook} pageImage={() => pageImage()} capture={capture}
+            typedText={page.texts.map((t) => t.text).filter((t) => t.trim()).join('\n')}
+            onAddCards={addCards} onInsertNotes={insertNotes} onClose={() => setCrivoOpen(false)} />
+        )}
       </div>
     </div>
   );

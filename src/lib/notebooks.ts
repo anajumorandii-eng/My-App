@@ -99,11 +99,37 @@ export interface Notebook {
   hasCover: boolean;
   /** Ilustração da capa, gerada pelo mesmo serviço das capas de PDF. */
   coverArt?: string;
+  /** Flashcards gerados das páginas pelo CRIVO e guardados pela estudante. */
+  cards?: NotebookCard[];
   paper: PaperKind;
   tone: PaperTone;
   createdAt: string;
   updatedAt: string;
   pages: NotebookPage[];
+}
+
+export interface NotebookCard {
+  id: string;
+  front: string;
+  back: string;
+  /** Página de onde o cartão saiu, para voltar a ela. */
+  pageId?: string;
+  createdAt: string;
+}
+
+/** Teto de cartões por caderno: o documento de metadados não pode crescer sem fim. */
+export const NOTEBOOK_CARD_LIMIT = 300;
+const CARD_ID = /^nbc_[0-9a-z]+$/;
+
+export function parseNotebookCard(raw: unknown): NotebookCard | null {
+  if (!raw || typeof raw !== 'object') return null;
+  const r = raw as Record<string, unknown>;
+  if (!isStr(r.id) || !CARD_ID.test(r.id) || !isStr(r.front) || !isStr(r.back) || !r.front.trim() || !r.back.trim()) return null;
+  return {
+    id: r.id, front: r.front.slice(0, 600), back: r.back.slice(0, 600),
+    ...(isStr(r.pageId) ? { pageId: r.pageId } : {}),
+    createdAt: isStr(r.createdAt) ? r.createdAt : new Date(0).toISOString(),
+  };
 }
 
 export function newId(prefix: string, random: () => number = Math.random): string {
@@ -349,6 +375,7 @@ export function parseNotebook(raw: unknown): Notebook | null {
     id: r.id, title: r.title, subject: isStr(r.subject) ? r.subject : '',
     cover: isStr(r.cover) && COLOR.test(r.cover) ? r.cover : COVERS[0], hasCover: r.hasCover !== false, paper, tone,
     ...(isStr(r.coverArt) && ASSET_ID.test(r.coverArt) ? { coverArt: r.coverArt } : {}),
+    ...(Array.isArray(r.cards) ? { cards: r.cards.map(parseNotebookCard).filter((c): c is NotebookCard => c !== null).slice(0, NOTEBOOK_CARD_LIMIT) } : {}),
     createdAt: isStr(r.createdAt) ? r.createdAt : new Date(0).toISOString(),
     updatedAt: isStr(r.updatedAt) ? r.updatedAt : new Date(0).toISOString(),
     // Caderno sem página não abre no editor; recebe uma em branco.
