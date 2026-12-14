@@ -2,14 +2,16 @@
   "schema_version": 1,
   "repository": "anajumorandii-eng/My-App",
   "branch": "main",
-  "source_commit": "5127db99cfcc6386ecb7e85df8813ef9c359f5b6",
-  "generated_at_utc": "2026-12-14T01:38:17Z",
+  "source_commit": "97629706d0e97080820585c306a45d8b5b69a71b",
+  "generated_at_utc": "2026-12-14T02:13:55Z",
   "changed_files": [
-    "CLAUDE.md",
-    "src/features/availability/routineDay.test.ts",
-    "src/features/availability/routineDay.ts",
-    "src/views/Revisoes.rotina.test.tsx",
-    "src/views/Revisoes.tsx"
+    "docs/RELATORIO-CONTINUIDADE-CODEX-2026-12-14.md",
+    "public/flashcards/obras.json",
+    "src/lib/obraFlashcardCycles.test.ts",
+    "src/lib/obraFlashcardCycles.ts",
+    "src/types.ts",
+    "src/views/ObrasObrigatorias.cycle.test.tsx",
+    "src/views/ObrasObrigatorias.tsx"
   ],
   "next_session": {
     "mode": "delta-only",
