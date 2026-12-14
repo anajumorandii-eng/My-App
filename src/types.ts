@@ -417,5 +417,5 @@ export interface WorkFlashcard {
   front: string;
   back: string;
   tags: string[];
-  source: 'lembre_se' | 'obras_fuvest';
+  source: 'lembre_se' | 'obras_fuvest' | 'crivo_autoral';
 }
