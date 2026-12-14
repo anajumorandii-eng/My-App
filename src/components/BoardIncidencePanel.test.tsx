@@ -25,6 +25,23 @@ it('não estima percentuais quando a fonte de dados falha',async()=>{
  spy.mockRestore();
 });
 
+it('abre uma resolução por matéria da UNIFESP com o enunciado oficial', () => {
+ const spy=vi.spyOn(research,'loadBoardCorpus').mockReturnValue(new Promise(() => {}));
+ try {
+  render(<BoardIncidencePanel board="UNIFESP" subject="Física"/>);
+  const subject=screen.getByText('Física', {selector:'summary'});
+  fireEvent.click(subject);
+  const lesson=subject.closest('details')!;
+  const solution=Array.from(lesson.querySelectorAll('summary')).find(item=>item.textContent==='Ver resolução comentada')!;
+  fireEvent.click(solution);
+  expect(solution.closest('details')).toHaveAttribute('open');
+  expect(screen.getByText(/b\) 2,27 × 10⁻⁴ °C⁻¹/)).toBeVisible();
+  expect(lesson.querySelector('a')).toHaveAttribute('href',expect.stringContaining('#page=14'));
+ } finally {
+  spy.mockRestore();
+ }
+});
+
 it('explicita anos adiados e permite consultar ausência de cobertura sem percentual',async()=>{
  const spy=vi.spyOn(research,'loadBoardCorpus').mockResolvedValue({...fixture,plannedYears:[2025,2026]});
  render(<BoardIncidencePanel board="FAMERP" subject="Biologia"/>);
