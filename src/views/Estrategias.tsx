@@ -10,6 +10,8 @@ import { Compass, ChevronDown, Lightbulb, AlertTriangle } from 'lucide-react';
 import { Panel } from '../components/ui/Panel';
 import { PALETTES, PALETTE_INK } from '../prototypes/NucleoInstrumentalPrototype';
 import { SUBJECT_ICONS } from './Dashboard';
+import { UnifespExamGuide } from '../components/UnifespExamGuide';
+import { UnifespSubjectGuide } from '../components/UnifespSubjectGuide';
 
 const WorkStrategiesExplorer = lazy(() => import('../components/WorkStrategiesExplorer'));
 const StrategyExplorer = lazy(() => import('../components/StrategyExplorer'));
@@ -179,6 +181,7 @@ export default function Estrategias() {
                 <Lightbulb className="w-4 h-4 subject-text shrink-0 mt-0.5" />
                 <p className="leading-relaxed">{b.examStrategy}</p>
               </div>
+              {b.board === 'Unifesp' && <><UnifespSubjectGuide /><UnifespExamGuide /></>}
             </Panel>
           ))}
         </section>

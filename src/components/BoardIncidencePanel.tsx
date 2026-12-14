@@ -1,6 +1,8 @@
 import {useEffect,useMemo,useState} from 'react';
 import {boardIncidenceRows,boardInterdisciplinaryPairs,boardPool,loadBoardCorpus,type BoardCorpus,type ResearchBoard} from '../lib/boardIncidence';
 import {normalizeIncidenceSubject} from '../lib/fuvestIncidence';
+import { UnifespExamGuide } from './UnifespExamGuide';
+import { UnifespSubjectGuide } from './UnifespSubjectGuide';
 const percent=(value:number)=>(100*value).toLocaleString('pt-BR',{maximumFractionDigits:1})+'%';
 export function BoardIncidencePanel({board,subject}:{board:ResearchBoard;subject:string}){
  const [corpus,setCorpus]=useState<BoardCorpus|null>(null),[error,setError]=useState(false),[attempt,setAttempt]=useState(0);
@@ -38,6 +40,7 @@ export function BoardIncidencePanel({board,subject}:{board:ResearchBoard;subject
  return <section className="ni-panel p-5 space-y-4" aria-labelledby="board-incidence-title">
   <header><p className="text-xs font-mono text-[var(--dim)]">LEITURA DAS PROVAS · {board}</p><h2 id="board-incidence-title" className="font-display text-xl mt-1">Incidência por questão, assunto e formato</h2><p className="text-sm mt-2 text-[var(--dim)]">Cada percentual pertence a esta banca, matéria e grupo de provas. As classificações são editoriais e não estimam a chance de cair nem a dificuldade.</p></header>
   {!corpus&&!error&&<p role="status">Carregando as provas de {board}…</p>}
+  {board === 'UNIFESP' && <><UnifespSubjectGuide /><UnifespExamGuide /></>}
   {error&&<div role="alert"><p>Não foi possível carregar esta análise. Nenhum percentual foi estimado.</p><button className="ni-button" onClick={()=>setAttempt(value=>value+1)}>Tentar novamente</button></div>}
   {corpus&&view&&<>
    <div className="grid sm:grid-cols-3 gap-3 text-sm"><p><b>{corpus.questions.length}</b> registros na banca<br/>Questões e propostas de redação</p><p>{view.papers.length?<><b>{view.pool.length}/{view.scheduled.length}</b> válidos neste filtro<br/>Anuladas excluídas da frequência</>:<><b>Sem cobertura neste filtro</b><br/>Sem denominador disponível</>}</p><p><b>{view.papers.length?view.uncertain:'Não avaliado'}</b> {view.papers.length?'classificações com ressalva':'neste filtro'}<br/>Confiança editorial média ou baixa</p></div>
