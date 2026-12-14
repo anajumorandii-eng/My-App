@@ -2,16 +2,12 @@
   "schema_version": 1,
   "repository": "anajumorandii-eng/My-App",
   "branch": "main",
-  "source_commit": "97629706d0e97080820585c306a45d8b5b69a71b",
-  "generated_at_utc": "2026-12-14T02:13:55Z",
+  "source_commit": "1ecfa0aca1464c3aea8585a21dde509bb7f07dbb",
+  "generated_at_utc": "2026-12-14T03:02:33Z",
   "changed_files": [
     "docs/RELATORIO-CONTINUIDADE-CODEX-2026-12-14.md",
     "public/flashcards/obras.json",
-    "src/lib/obraFlashcardCycles.test.ts",
-    "src/lib/obraFlashcardCycles.ts",
-    "src/types.ts",
-    "src/views/ObrasObrigatorias.cycle.test.tsx",
-    "src/views/ObrasObrigatorias.tsx"
+    "src/lib/obraFlashcardCycles.ts"
   ],
   "next_session": {
     "mode": "delta-only",
