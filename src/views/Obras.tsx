@@ -6,6 +6,8 @@ import { LiteraryWork, ExamBoard, ExamRequirement } from '../types/literaryWorks
 import { getLiteraryWorks, getAllExamRequirements } from '../lib/literaryCatalog';
 import { Panel } from '../components/ui/Panel';
 import { SUBJECT_ICONS } from './Dashboard';
+import { useUserProfile } from '../hooks/useUserProfile';
+import { KNOWN_EXAM_CYCLES, ExamCycle, resolveExamCycle } from '../lib/examCycle';
 
 type BoardFilter = 'todas' | ExamBoard;
 
@@ -16,6 +18,12 @@ export default function Obras() {
   const [loadError, setLoadError] = useState<string | null>(null);
   const [boardFilter, setBoardFilter] = useState<BoardFilter>('todas');
   const [search, setSearch] = useState('');
+  const { profile } = useUserProfile();
+  const profileCycle = resolveExamCycle(profile.targetExamYear);
+  // Trocar o ano aqui é consulta (ver a lista do ano seguinte), não muda o
+  // Perfil; sem escolha local, acompanha o Perfil.
+  const [cycleChoice, setCycleChoice] = useState<ExamCycle | null>(null);
+  const cycle = cycleChoice ?? profileCycle;
 
   useEffect(() => {
     getLiteraryWorks()
@@ -35,12 +43,13 @@ export default function Obras() {
     if (!works) return [];
     const term = search.trim().toLowerCase();
     return works.filter((w) => {
-      const reqs = requirementsByWork[w.id] ?? [];
-      const boardMatch = boardFilter === 'todas' || reqs.some((r) => r.board === boardFilter && r.active);
+      const reqs = (requirementsByWork[w.id] ?? []).filter((r) => r.active && r.examCycle === cycle);
+      if (reqs.length === 0) return false;
+      const boardMatch = boardFilter === 'todas' || reqs.some((r) => r.board === boardFilter);
       const searchMatch = !term || w.title.toLowerCase().includes(term) || w.author.toLowerCase().includes(term);
       return boardMatch && searchMatch;
     });
-  }, [works, requirementsByWork, boardFilter, search]);
+  }, [works, requirementsByWork, boardFilter, search, cycle]);
 
   const LitIcon = SUBJECT_ICONS['Literatura'] ?? BookOpen;
 
@@ -63,17 +72,32 @@ export default function Obras() {
       {/* Main Title */}
       <div className="ni-title">
         <div>
-          <h1>Dossiê literário do ciclo 2027.</h1>
+          <h1>Dossiê literário do ciclo {cycle}.</h1>
           <p>Leitura guiada, análise analítica e treino de prova para FUVEST e Unicamp/Comvest.</p>
         </div>
         <div className="ni-state">
-          <i /> {works === null ? (loadError ? 'catálogo indisponível' : 'carregando catálogo') : `${works.length} ${works.length === 1 ? 'obra' : 'obras'} no catálogo`}
+          <i /> {works === null ? (loadError ? 'catálogo indisponível' : 'carregando catálogo') : `${filtered.length} ${filtered.length === 1 ? 'obra' : 'obras'} no ciclo ${cycle}`}
         </div>
       </div>
 
       <LiteraryStudyMethod />
 
       {/* Filters */}
+      <div className="ni-subjects" role="group" aria-label="Ano do vestibular">
+        {KNOWN_EXAM_CYCLES.map((y) => {
+          const active = cycle === y;
+          return (
+            <button
+              key={y}
+              aria-pressed={active}
+              onClick={() => setCycleChoice(y)}
+              style={active ? { backgroundColor: 'color-mix(in srgb, var(--primary) 18%, transparent)', color: 'var(--text)', borderRadius: '4px', padding: '2px 8px' } : { display: 'inline-flex', alignItems: 'center' }}
+            >
+              Vestibular {y}{y === profileCycle ? ' · seu ano' : ''}
+            </button>
+          );
+        })}
+      </div>
       <div className="ni-subjects">
         <div className="relative flex-1 min-w-[180px]">
           <Search className="w-3.5 h-3.5 absolute left-2.5 top-1/2 -translate-y-1/2 text-[var(--dim)]" />
@@ -119,7 +143,7 @@ export default function Obras() {
         <div className="text-center py-16 text-[var(--dim)]">
           {/* Com o catálogo vazio, culpar o filtro mandava a estudante mexer num
               filtro que não tinha nada a ver com o problema. */}
-          {works.length === 0 ? 'O catálogo de obras ainda está vazio.' : 'Nenhuma obra encontrada com esse filtro.'}
+          {works.length === 0 ? 'O catálogo de obras ainda está vazio.' : search.trim() === '' && boardFilter === 'todas' ? `O catálogo ainda não tem as obras do Vestibular ${cycle}.` : 'Nenhuma obra encontrada com esse filtro.'}
         </div>
       )}
 
@@ -127,7 +151,7 @@ export default function Obras() {
       {works && filtered.length > 0 && (
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 mt-2">
           {filtered.map((w) => {
-            const reqs = (requirementsByWork[w.id] ?? []).filter((r) => r.active);
+            const reqs = (requirementsByWork[w.id] ?? []).filter((r) => r.active && r.examCycle === cycle);
             return (
               <Link key={w.id} to={`/obras/${w.slug}`} className="block h-full">
                 <Panel

@@ -39,6 +39,9 @@ export interface UserProfile {
   targetCourse: string;
   targetUniversities: string[];
   targetExams: string[];
+  // Ano do vestibular que vai prestar ('2028'). Ausente: derivado da data em
+  // src/lib/examCycle.ts. Decide a lista de obras exibida.
+  targetExamYear?: string | null;
   availableHoursPerWeek: number;
   currentEnergyLevel: 'low' | 'medium' | 'high';
   autonomyIndex: number; // 0 to 100

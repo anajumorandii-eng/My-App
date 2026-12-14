@@ -4,7 +4,7 @@ import { Firestore } from 'firebase-admin/firestore';
 import { LiteraryWork, WorkEdition, ExamRequirement, WorkUnit, AuditStatus } from '../../src/types/literaryWorks';
 import { uploadWorkEditionSource, computeFileHash, getSignedReadUrl, downloadWorkEditionSource } from './literaryStorage';
 import { extractPagesText, segmentIntoUnits } from './literarySegmenter';
-import { SEED_WORKS, SEED_EXAM_REQUIREMENTS } from './seedCatalog';
+import { ALL_SEED_WORKS, SEED_EXAM_REQUIREMENTS } from './seedCatalog';
 
 // A obra declara o gênero em texto livre (LiteraryWork.genre, ex.: "poesia",
 // "romance", "canção/poesia musicada") — o segmentador só precisa saber se
@@ -47,7 +47,7 @@ function asyncRoute(handler: (req: Request, res: Response) => Promise<unknown>) 
 export function createLiteraryAdminRouter(db: Firestore): Router {
   const router = Router();
 
-  // Semeia de uma vez as 18 LiteraryWork + 18 ExamRequirement já curadas na
+  // Semeia de uma vez as obras e as exigências dos ciclos 2027 a 2029 curadas a partir da
   // Fase 0 (ver seedCatalog.ts e AUDITORIA_FASE0.md) — poupa preencher os
   // ~180 campos manualmente pelo formulário. Idempotente: usa os ids fixos
   // do seed (.set() sem merge sobrescreve com o mesmo valor, então rodar de
@@ -55,14 +55,14 @@ export function createLiteraryAdminRouter(db: Firestore): Router {
   // precisa ser enviado por edição, pra manter o hash/proveniência reais.
   router.post('/seed', asyncRoute(async (_req, res) => {
     const batch = db.batch();
-    for (const work of SEED_WORKS) {
+    for (const work of ALL_SEED_WORKS) {
       batch.set(db.collection('literaryWorks').doc(work.id), work);
     }
     for (const requirement of SEED_EXAM_REQUIREMENTS) {
       batch.set(db.collection('literaryWorks').doc(requirement.workId).collection('examRequirements').doc(requirement.id), requirement);
     }
     await batch.commit();
-    res.json({ works: SEED_WORKS.length, examRequirements: SEED_EXAM_REQUIREMENTS.length });
+    res.json({ works: ALL_SEED_WORKS.length, examRequirements: SEED_EXAM_REQUIREMENTS.length });
   }));
 
   router.post('/works', asyncRoute(async (req, res) => {

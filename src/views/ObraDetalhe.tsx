@@ -1,4 +1,5 @@
 import { WorkStudyContent } from '../components/WorkStudyContent';
+import { formatCycles } from '../lib/examCycle';
 import { LiteraryStudyWorkshop } from '../components/LiteraryStudyWorkshop';
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { Link, useParams, useSearchParams } from 'react-router-dom';
@@ -236,7 +237,7 @@ export default function ObraDetalhe() {
         </div>
         <div className="ni-state">
           <i />
-          {requirements.map((r) => r.board).join(' · ')} · ciclo 2027
+          {[...new Set(requirements.map((r) => r.board))].join(' · ')} · {formatCycles(requirements.map((r) => r.examCycle))}
         </div>
       </div>
 

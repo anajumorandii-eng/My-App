@@ -200,11 +200,12 @@ export default function AdminObras() {
       {works.length > 0 && (
         <p className="text-sm text-zinc-500 mb-4">{Object.keys(editionCounts).length} de {works.length} obras com PDF/edição enviada.</p>
       )}
-      {works.length === 0 && (
-        <button disabled={busy} onClick={handleSeed} className="mb-4 bg-action-primary text-text-inverse rounded-lg px-3 py-1.5 text-sm disabled:opacity-50">
-          Semear as 18 obras do ciclo 2027 (Fase 0)
-        </button>
-      )}
+      {/* A semeadura é idempotente (ids fixos). Antes o botão só aparecia com o
+          catálogo vazio, e um catálogo já semeado com 2027 não tinha como
+          receber as listas de 2028 e 2029. */}
+      <button disabled={busy} onClick={handleSeed} className="mb-4 bg-action-primary text-text-inverse rounded-lg px-3 py-1.5 text-sm disabled:opacity-50">
+        {works.length === 0 ? 'Semear as obras dos ciclos 2027 a 2029' : 'Atualizar catálogo com as listas oficiais (2027 a 2029)'}
+      </button>
       <div className="flex flex-wrap gap-2 mb-4">
         {works.map((w) => (
           <button key={w.id} onClick={() => setSelectedWorkId(w.id)}
