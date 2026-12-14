@@ -94,6 +94,8 @@ export interface Notebook {
   cover: string;
   /** Sem capa, a biblioteca mostra a primeira folha. */
   hasCover: boolean;
+  /** Ilustração da capa, gerada pelo mesmo serviço das capas de PDF. */
+  coverArt?: string;
   paper: PaperKind;
   tone: PaperTone;
   createdAt: string;
@@ -309,6 +311,7 @@ export function assetsInUse(nb: Notebook): Set<string> {
     if (p.background) out.add(p.background);
     for (const m of p.images) out.add(m.asset);
   }
+  if (nb.coverArt) out.add(nb.coverArt);
   return out;
 }
 
@@ -338,6 +341,7 @@ export function parseNotebook(raw: unknown): Notebook | null {
   return {
     id: r.id, title: r.title, subject: isStr(r.subject) ? r.subject : '',
     cover: isStr(r.cover) && COLOR.test(r.cover) ? r.cover : COVERS[0], hasCover: r.hasCover !== false, paper, tone,
+    ...(isStr(r.coverArt) && ASSET_ID.test(r.coverArt) ? { coverArt: r.coverArt } : {}),
     createdAt: isStr(r.createdAt) ? r.createdAt : new Date(0).toISOString(),
     updatedAt: isStr(r.updatedAt) ? r.updatedAt : new Date(0).toISOString(),
     // Caderno sem página não abre no editor; recebe uma em branco.
