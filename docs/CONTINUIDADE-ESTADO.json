@@ -2,11 +2,21 @@
   "schema_version": 1,
   "repository": "anajumorandii-eng/My-App",
   "branch": "main",
-  "source_commit": "0b09cb2092882cb50fa846dda46f60e000d785d8",
-  "generated_at_utc": "2026-12-14T01:29:03Z",
+  "source_commit": "d661b8bbb876ea96187a5f64ef698e9186bd742f",
+  "generated_at_utc": "2026-12-14T01:32:09Z",
   "changed_files": [
-    "AGENTS.md",
-    "docs/RELATORIO-CONTINUIDADE-CODEX-2026-12-14.md"
+    "server/literary/literaryAdminRoutes.test.ts",
+    "server/literary/literaryAdminRoutes.ts",
+    "server/literary/seedCatalog.test.ts",
+    "server/literary/seedCatalog.ts",
+    "src/lib/examCycle.test.ts",
+    "src/lib/examCycle.ts",
+    "src/types.ts",
+    "src/views/AdminObras.tsx",
+    "src/views/ObraDetalhe.tsx",
+    "src/views/Obras.cycle.test.tsx",
+    "src/views/Obras.tsx",
+    "src/views/Perfil.tsx"
   ],
   "next_session": {
     "mode": "delta-only",
