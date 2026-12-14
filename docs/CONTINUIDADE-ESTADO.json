@@ -2,16 +2,16 @@
   "schema_version": 1,
   "repository": "anajumorandii-eng/My-App",
   "branch": "main",
-  "source_commit": "2399981842fdd9473d275eccadb045e39359d10d",
-  "generated_at_utc": "2026-12-14T19:03:12Z",
+  "source_commit": "f29878eb4afcff25d8504565770aea12fd976925",
+  "generated_at_utc": "2026-12-14T19:18:49Z",
   "changed_files": [
-    "src/hooks/useNotebooks.ts",
-    "src/lib/notebookCover.ts",
-    "src/lib/notebooks.test.ts",
-    "src/lib/notebooks.ts",
-    "src/views/Cadernos.css",
-    "src/views/Cadernos.tsx",
-    "src/views/CadernosCapa.test.tsx"
+    "src/components/BoardIncidencePanel.test.tsx",
+    "src/components/BoardIncidencePanel.tsx",
+    "src/components/UnifespExamGuide.tsx",
+    "src/components/UnifespSubjectGuide.tsx",
+    "src/data/studyProtocols.ts",
+    "src/data/unifespWorkedExamples.ts",
+    "src/views/Estrategias.tsx"
   ],
   "next_session": {
     "mode": "delta-only",
