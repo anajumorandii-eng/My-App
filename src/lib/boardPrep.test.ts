@@ -62,20 +62,19 @@ describe('provas do banco', () => {
   });
 
   it('com 4 anos os cortes ficam em 3 e 4, e com menos de 3 anos não há trilha', () => {
-    // A Unesp 2019 completa daria o quinto ano; sem ela restam 2023-2026.
-    const semUnesp2019 = bank.filter((q) => !(q.examSource?.board === 'UNESP' && q.examSource.year === 2019));
-    const unesp = boardPriorities(semUnesp2019, 'UNESP');
+    // As Unesp 2019 e 2020 completas dariam seis anos; sem elas restam 2023-2026.
+    const semUnesp1920 = bank.filter((q) => !(q.examSource?.board === 'UNESP' && (q.examSource.year === 2019 || q.examSource.year === 2020)));
+    const unesp = boardPriorities(semUnesp1920, 'UNESP');
     assert.equal(unesp.years.length, 4);
     assert.equal(unesp.oneStar, 3);
     assert.equal(unesp.twoStars, 4);
     assert.deepEqual(boardPriorities(bank, 'Unicamp').chapters, []);
   });
 
-  it('conta a Unesp 2019, prova inteira, mas não a 2020, que só tem duas questões religadas', () => {
+  it('conta as Unesp 2019 e 2020, provas inteiras importadas', () => {
     const years = boardPriorities(bank, 'UNESP').years;
     assert.ok(years.includes(2019));
-    assert.ok(bank.some((q) => q.examSource?.board === 'UNESP' && q.examSource.year === 2020));
-    assert.ok(!years.includes(2020));
+    assert.ok(years.includes(2020));
   });
 });
 
