@@ -20,6 +20,8 @@ export const OBRA_DECK_CYCLES: Record<string, readonly ExamCycle[]> = {
   'Dom Casmurro': ['2029'],
   'Incidente em Antares': ['2029'],
   'Nós Matamos o Cão Tinhoso!': ['2029'],
+  'Conselhos à Minha Filha': ['2028', '2029'],
+  'João Miguel': ['2028', '2029'],
   // Unicamp/Comvest
   'Memórias Póstumas de Brás Cubas': ['2027', '2028', '2029'],
   'O Quinze': ['2028', '2029'],
@@ -27,6 +29,11 @@ export const OBRA_DECK_CYCLES: Record<string, readonly ExamCycle[]> = {
   'Os Funerais da Mamãe Grande': ['2027', '2028', '2029'],
   'No Seu Pescoço': ['2027', '2028'],
   'Broquéis': ['2029'],
+  'Canções Escolhidas (14 letras)': ['2027', '2028', '2029'],
+  'Prosas Seguidas de Odes Mínimas': ['2027', '2028'],
+  'Vida e Morte de M.J. Gonzaga de Sá': ['2027', '2028'],
+  'Quarenta Dias': ['2028', '2029'],
+  'Lésbia': ['2029'],
 };
 
 /** Obras do baralho cobradas no ciclo; as de listas antigas ficam de fora. */
