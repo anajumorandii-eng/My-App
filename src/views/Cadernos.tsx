@@ -4,6 +4,10 @@ import {
   Trash2, Type, Undo2, ZoomIn, ZoomOut, Check, X, FileUp, ImagePlus,
 } from 'lucide-react';
 import { mockTopics } from '../data/mockData';
+import { useAuth } from '../context/AuthContext';
+import { authHeaders } from '../lib/auth';
+import { apiUrl } from '../lib/apiBase';
+import { COVER_PNG, notebookCoverContext, standardNotebookCover } from '../lib/notebookCover';
 import { useNotebooks } from '../hooks/useNotebooks';
 import { peekAsset } from '../lib/notebookAssets';
 import { PDF_PAGE_LIMIT, imageFileToAsset, pdfFileToAssets } from '../lib/notebookMedia';
@@ -59,6 +63,8 @@ const SUBJECTS = [...new Set(mockTopics.map((t) => t.subject))].sort((a, b) => a
 
 export default function Cadernos() {
   const store = useNotebooks();
+  // Fica na raiz: a capa é gerada depois que o caderno já abriu no editor.
+  const cover = useCoverIllustration(store);
   const [openId, setOpenId] = useState<string | null>(null);
   const open = store.notebooks.find((n) => n.id === openId) ?? null;
 
@@ -67,18 +73,18 @@ export default function Cadernos() {
       {store.warning && <p className="cadernos-warning" role="status">{store.warning}</p>}
       {open
         ? <NotebookEditor notebook={open} onSave={store.save} addAsset={store.addAsset} loadAsset={store.loadAsset} onClose={() => { void store.flush(); setOpenId(null); }} />
-        : <Library store={store} onOpen={setOpenId} />}
+        : <Library store={store} onOpen={setOpenId} cover={cover} />}
     </main>
   );
 }
 
 // ---------------- Biblioteca ----------------
 
-function Library({ store, onOpen }: { store: ReturnType<typeof useNotebooks>; onOpen: (id: string) => void }) {
+function Library({ store, onOpen, cover }: { store: ReturnType<typeof useNotebooks>; onOpen: (id: string) => void; cover: ReturnType<typeof useCoverIllustration> }) {
   const [creating, setCreating] = useState(false);
   const [title, setTitle] = useState('');
   const [subject, setSubject] = useState('');
-  const [cover, setCover] = useState<string>(COVERS[0]);
+  const [coverColor, setCover] = useState<string>(COVERS[0]);
   const [paper, setPaper] = useState<PaperKind>('pautado');
   const [tone, setTone] = useState<PaperTone>('creme');
   const [hasCover, setHasCover] = useState(true);
@@ -89,6 +95,7 @@ function Library({ store, onOpen }: { store: ReturnType<typeof useNotebooks>; on
   const [queryText, setQueryText] = useState('');
   const [filter, setFilter] = useState('');
   const [renaming, setRenaming] = useState<string | null>(null);
+  const [illustrated, setIllustrated] = useState(true);
 
   const visible = useMemo(() => store.notebooks
     .filter((n) => !filter || n.subject === filter)
@@ -98,9 +105,12 @@ function Library({ store, onOpen }: { store: ReturnType<typeof useNotebooks>; on
 
   const submit = (e: React.FormEvent) => {
     e.preventDefault();
-    const nb = createNotebook({ title, subject, cover, hasCover, paper, tone });
+    const nb = createNotebook({ title, subject, cover: coverColor, hasCover, paper, tone });
     store.save(nb);
     setCreating(false); setTitle('');
+    // A ilustração demora até dois minutos: o caderno abre já, e a capa
+    // chega à biblioteca quando ficar pronta.
+    if (hasCover && subject && illustrated && cover.enabled) void cover.draw(nb);
     onOpen(nb.id);
   };
   // Nota rápida: abre direto numa folha pautada, sem passar pelo formulário.
@@ -170,6 +180,7 @@ function Library({ store, onOpen }: { store: ReturnType<typeof useNotebooks>; on
       </header>
 
       {importing && <p className="cadernos-busy" role="status">{importing}</p>}
+      {cover.error && <p className="cadernos-busy" role="alert">{cover.error}</p>}
 
       {creating && (
         <div className="cadernos-backdrop" onClick={(e) => { if (e.target === e.currentTarget) setCreating(false); }}>
@@ -186,7 +197,10 @@ function Library({ store, onOpen }: { store: ReturnType<typeof useNotebooks>; on
                 <button type="button" role="tab" aria-selected={pane === 'capa'} className="cadernos-preview" onClick={() => setPane('capa')}>
                   <span className="cadernos-preview-kicker">Capa</span>
                   {hasCover
-                    ? <span className="cadernos-preview-cover" style={{ ['--cover' as string]: cover }}><span>{title.trim() || 'Caderno sem título'}</span></span>
+                    ? <span className="cadernos-preview-cover" style={{ ['--cover' as string]: coverColor }}>
+                        {subject && <img className="cadernos-cover-art" src={standardNotebookCover({ id: '', title, subject }) ?? undefined} alt="" />}
+                        <span>{title.trim() || 'Caderno sem título'}</span>
+                      </span>
                     : <span className="cadernos-preview-none">Sem capa</span>}
                 </button>
                 <button type="button" role="tab" aria-selected={pane === 'papel'} className="cadernos-preview" onClick={() => setPane('papel')}>
@@ -224,19 +238,31 @@ function Library({ store, onOpen }: { store: ReturnType<typeof useNotebooks>; on
             </div>
 
             <div className="cadernos-dialog-body">
-              {pane === 'capa' ? (
+              {pane === 'capa' ? (<>
                 <fieldset className="cadernos-section">
-                  <legend>Capas</legend>
+                  <legend>Ilustração</legend>
+                  {!subject ? <p className="cadernos-note">Escolha a matéria para a capa ganhar ilustração, como nas capas dos PDFs.</p>
+                    : cover.enabled ? (
+                      <label className="cadernos-switch">
+                        <span>Gerar ilustração para “{title.trim() || subject}”</span>
+                        <input type="checkbox" role="switch" checked={illustrated} onChange={(e) => setIllustrated(e.target.checked)} />
+                        <span className="cadernos-switch-track" aria-hidden="true" />
+                      </label>
+                    ) : <p className="cadernos-note">O serviço de ilustração não está disponível agora; a capa usa a arte padrão de {subject}.</p>}
+                </fieldset>
+                <fieldset className="cadernos-section">
+                  <legend>Cor da lombada</legend>
                   <div className="cadernos-cover-grid">
                     {COVERS.map((c) => (
                       <label key={c} className="cadernos-cover-option">
-                        <input type="radio" name="capa" value={c} checked={hasCover && cover === c} onChange={() => { setCover(c); setHasCover(true); }} />
+                        <input type="radio" name="capa" value={c} checked={hasCover && coverColor === c} onChange={() => { setCover(c); setHasCover(true); }} />
                         <span className="cadernos-preview-cover" style={{ ['--cover' as string]: c }} />
                         <span className="sr-only">Capa {INK_NAMES[c] ?? c}</span>
                       </label>
                     ))}
                   </div>
                 </fieldset>
+                </>
               ) : groups.map(([group, items]) => (
                 <fieldset key={group} className="cadernos-section">
                   <legend>{group}</legend>
@@ -286,8 +312,10 @@ function Library({ store, onOpen }: { store: ReturnType<typeof useNotebooks>; on
               return (
                 <li key={nb.id} className="cadernos-card">
                   <button type="button" className={`cadernos-cover${nb.hasCover ? '' : ' is-bare'}`} style={{ ['--cover' as string]: nb.cover }} onClick={() => onOpen(nb.id)} aria-label={`Abrir ${nb.title}`}>
+                    {nb.hasCover && <CoverArt nb={nb} load={store.loadAsset} />}
                     {nb.hasCover && <span className="cadernos-cover-label">{nb.title}</span>}
-                    <PageThumb page={nb.pages[0]} nbId={nb.id} load={store.loadAsset} />
+                    {!(nb.hasCover && (nb.coverArt || nb.subject)) && <PageThumb page={nb.pages[0]} nbId={nb.id} load={store.loadAsset} />}
+                    {cover.drawing.has(nb.id) && <span className="cadernos-cover-busy" role="status">Desenhando a capa…</span>}
                   </button>
                   {renaming === nb.id ? (
                     <form onSubmit={(e) => { e.preventDefault(); const v = new FormData(e.currentTarget).get('t'); if (typeof v === 'string' && v.trim()) store.save({ ...nb, title: v.trim(), updatedAt: new Date().toISOString() }, []); setRenaming(null); }}>
@@ -300,6 +328,11 @@ function Library({ store, onOpen }: { store: ReturnType<typeof useNotebooks>; on
                   <p className="cadernos-card-meta">{nb.subject || 'Sem matéria'} · {stats.pages} {stats.pages === 1 ? 'página' : 'páginas'}</p>
                   <div className="cadernos-card-actions">
                     <button type="button" className="cadernos-ghost" onClick={() => setRenaming(nb.id)}>Renomear</button>
+                    {cover.enabled && nb.hasCover && nb.subject && (
+                      <button type="button" className="cadernos-ghost" disabled={cover.drawing.has(nb.id)} onClick={() => void cover.draw(nb)}>
+                        {nb.coverArt ? 'Nova capa' : 'Ilustrar capa'}
+                      </button>
+                    )}
                     <button type="button" className="cadernos-ghost" onClick={() => { if (window.confirm(`Excluir “${nb.title}”? Isso não pode ser desfeito.`)) void store.remove(nb.id); }}>Excluir</button>
                   </div>
                 </li>
@@ -310,6 +343,71 @@ function Library({ store, onOpen }: { store: ReturnType<typeof useNotebooks>; on
         )}
     </>
   );
+}
+
+// ---------------- Capa ilustrada ----------------
+
+/**
+ * Mesmo serviço e mesmo contrato das capas de PDF (DeepeningPdf): a rota
+ * responde se está habilitada no GET e devolve um PNG em data URL no POST.
+ * O PNG de 1024×1536 passa de 2 MB; recomprimido como as fotos coladas, cabe
+ * num documento do Firestore e sincroniza como qualquer outro asset.
+ */
+function useCoverIllustration(store: ReturnType<typeof useNotebooks>) {
+  const { user } = useAuth();
+  const [enabled, setEnabled] = useState(false);
+  const [drawing, setDrawing] = useState<Set<string>>(() => new Set());
+  const [error, setError] = useState('');
+  const latest = useRef(store);
+  latest.current = store;
+  useEffect(() => {
+    setEnabled(false);
+    if (!user) return;
+    const controller = new AbortController();
+    void (async () => {
+      try {
+        const response = await fetch(apiUrl('/api/cover-illustrations'), { headers: await authHeaders(), signal: controller.signal });
+        const data = response.ok ? await response.json() : {};
+        if (!controller.signal.aborted) setEnabled(data.enabled === true);
+      } catch { /* Sem o serviço, a capa fica com a arte padrão da matéria. */ }
+    })();
+    return () => controller.abort();
+  }, [user?.uid]);
+  const draw = useCallback(async (nb: Notebook) => {
+    setDrawing((d) => new Set(d).add(nb.id));
+    setError('');
+    try {
+      const response = await fetch(apiUrl('/api/cover-illustrations'), {
+        method: 'POST', headers: { ...(await authHeaders()), 'Content-Type': 'application/json' },
+        body: JSON.stringify(notebookCoverContext(nb)), signal: AbortSignal.timeout(160_000),
+      });
+      const data = await response.json().catch(() => ({}));
+      if (!response.ok) throw new Error(response.status === 429 ? 'O limite de capas foi atingido. Tente de novo em alguns minutos.' : 'O serviço de ilustração falhou.');
+      if (typeof data.dataUrl !== 'string' || data.dataUrl.length > 8_388_640 || !COVER_PNG.test(data.dataUrl)) throw new Error('A ilustração recebida é inválida.');
+      const blob = await (await fetch(data.dataUrl)).blob();
+      const asset = await imageFileToAsset(new File([blob], 'capa.png', { type: 'image/png' }), 1100);
+      if (!asset) throw new Error('Não consegui guardar a ilustração.');
+      const id = await latest.current.addAsset(nb.id, asset.data);
+      latest.current.setCoverArt(nb.id, id);
+    } catch (failure) {
+      setError(`Capa de “${nb.title}”: ${failure instanceof Error && failure.name === 'Error' ? failure.message : 'a ilustração não ficou pronta a tempo.'} A capa segue com a arte padrão da matéria.`);
+    } finally {
+      setDrawing((d) => { const next = new Set(d); next.delete(nb.id); return next; });
+    }
+  }, []);
+  return { enabled, drawing, error, draw };
+}
+
+function CoverArt({ nb, load }: { nb: Notebook; load: AssetLoader }) {
+  const [art, setArt] = useState<string | null>(null);
+  useEffect(() => {
+    let live = true;
+    setArt(null);
+    if (nb.coverArt) void load(nb.id, nb.coverArt).then((d) => { if (live) setArt(d); });
+    return () => { live = false; };
+  }, [nb.id, nb.coverArt, load]);
+  const src = art ?? standardNotebookCover(nb);
+  return src ? <img className="cadernos-cover-art" src={src} alt="" /> : null;
 }
 
 // ---------------- Papel e página ----------------

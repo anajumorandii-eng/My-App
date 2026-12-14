@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {
-  createNotebook, decodePoints, encodePage, encodePoints, eraseAt, lassoSelect, parseNotebook, parseNotebooks,
+  assetsInUse, createNotebook, decodePoints, encodePage, encodePoints, eraseAt, lassoSelect, parseNotebook, parseNotebooks,
   simplifyPoints, strokeHit, strokeOutline, translateStrokes, type Stroke,
 } from './notebooks';
 
@@ -90,4 +90,12 @@ test('imagem: leitura tolerante, encaixe sem ampliar e acerto pelo ponto', async
   assert.equal(imageHit(imgs, 300, 300), null);
   const nb = pn({ id: 'n', title: 't', pages: [{ id: 'p', background: 'as_9', images: imgs }] })!;
   assert.deepEqual([...assetsInUse(nb)].sort(), ['as_1', 'as_2', 'as_9']);
+});
+
+test('a ilustração da capa é guardada como asset e sobrevive à leitura', () => {
+  const nb = { ...createNotebook({ title: 'Genética', subject: 'Biologia' }), coverArt: 'as_capa1' };
+  assert.equal(parseNotebook(JSON.parse(JSON.stringify(nb)))?.coverArt, 'as_capa1');
+  assert.ok(assetsInUse(nb).has('as_capa1'), 'sem isso a capa não sobe para a nuvem e é apagada com o caderno');
+  // Valor que não é id de asset não pode virar caminho de leitura.
+  assert.equal(parseNotebook({ ...nb, coverArt: '../x' })?.coverArt, undefined);
 });

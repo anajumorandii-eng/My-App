@@ -37,6 +37,8 @@ function writeLocal(uid: string | null, notebooks: Notebook[]): boolean {
 
 const meta = (nb: Notebook) => ({
   id: nb.id, title: nb.title, subject: nb.subject, cover: nb.cover, hasCover: nb.hasCover, paper: nb.paper, tone: nb.tone,
+  // Firestore recusa campo undefined; sem ilustração o campo some.
+  ...(nb.coverArt ? { coverArt: nb.coverArt } : {}),
   createdAt: nb.createdAt, updatedAt: nb.updatedAt, pageIds: nb.pages.map((p) => p.id),
 });
 
@@ -184,6 +186,16 @@ export function useNotebooks() {
     schedule();
   }, [uid, schedule]);
 
+  /**
+   * Põe a ilustração na capa lendo o caderno no momento da gravação: a
+   * geração leva até dois minutos, e gravar a cópia de quando ela começou
+   * apagaria o que a estudante escreveu nesse meio tempo.
+   */
+  const setCoverArt = useCallback((nbId: string, asset: string) => {
+    const current = latest.current.find((n) => n.id === nbId);
+    if (current) save({ ...current, coverArt: asset, updatedAt: new Date().toISOString() }, []);
+  }, [save]);
+
   /** Guarda o conteúdo de uma imagem e devolve o id que a página referencia. */
   const addAsset = useCallback(async (nbId: string, data: string) => {
     const id = newId('as');
@@ -226,6 +238,6 @@ export function useNotebooks() {
     }
   }, [uid]);
 
-  return { notebooks, loading, warning, save, remove, flush, addAsset, loadAsset, signedIn: Boolean(uid) };
+  return { notebooks, loading, warning, save, remove, flush, addAsset, loadAsset, setCoverArt, signedIn: Boolean(uid) };
 }
 

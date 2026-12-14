@@ -123,7 +123,7 @@
 .cadernos-preview[aria-selected="true"] { background: var(--surface-default, #fff); border-bottom-color: var(--action-primary); }
 .cadernos-preview-kicker { font-size: .7rem; letter-spacing: .08em; text-transform: uppercase; color: var(--text-muted); }
 .cadernos-preview-cover { display: block; width: 76px; aspect-ratio: 820 / 1160; border-radius: 3px 9px 9px 3px; background: var(--cover);
-  box-shadow: inset 7px 0 0 rgba(0,0,0,.18), 0 4px 10px rgba(0,0,0,.15); position: relative; }
+  box-shadow: inset 7px 0 0 rgba(0,0,0,.18), 0 4px 10px rgba(0,0,0,.15); position: relative; overflow: hidden; }
 .cadernos-preview-cover > span { position: absolute; top: 10%; left: 18%; right: 6%; color: #fff; font-size: .6rem; font-weight: 600; text-align: left;
   overflow: hidden; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; }
 .cadernos-preview-none { width: 76px; aspect-ratio: 820 / 1160; display: grid; place-items: center; border: 1.5px dashed var(--line); border-radius: 8px; font-size: .72rem; color: var(--text-muted); }
@@ -170,3 +170,10 @@
 }
 
 .cadernos-busy { padding: .5rem .8rem; border-radius: 10px; background: var(--surface-secondary, rgba(0,0,0,.04)); font-size: .9rem; }
+
+/* Capa ilustrada: a arte ocupa a capa e a cor escolhida vira a lombada. */
+.cadernos-cover-art { position: absolute; inset: 0 0 0 9%; width: 91%; height: 100%; object-fit: cover; }
+.cadernos-cover:has(.cadernos-cover-art) .cadernos-cover-label,
+.cadernos-preview-cover:has(.cadernos-cover-art) > span { z-index: 1; background: color-mix(in srgb, var(--cover) 88%, transparent); padding: .3rem .45rem; border-radius: 3px; }
+.cadernos-cover-busy { position: absolute; left: 12%; right: 4%; bottom: 5%; z-index: 1; background: rgba(0,0,0,.62); color: #fff; font-size: .72rem; padding: .25rem .4rem; border-radius: 4px; }
+.cadernos-note { font-size: .85rem; margin: 0; }
