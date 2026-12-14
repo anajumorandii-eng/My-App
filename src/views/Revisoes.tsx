@@ -1,4 +1,4 @@
-import {useEffect,useRef} from 'react';
+import {useEffect,useRef,useState} from 'react';
 import { useAuth } from '../context/AuthContext';
 import { ReviewWorkspace } from '../components/ReviewWorkspace';
 import { ReviewSessionGuide } from '../components/ReviewSessionGuide';
@@ -20,7 +20,11 @@ export default function Revisoes() {
  // Sem cronograma importado, o dia vem da semana recorrente da Agenda, que é
  // onde a estudante marca aulas, deslocamento, sono e janelas de estudo.
  // Antes essa rotina só aparecia dentro do roteiro recolhido.
- const today=todayInSaoPaulo();
+ // A data é estado, conferida a cada minuto: com a aba aberta na virada da
+ // meia-noite, StudyPlanToday já pedia o dia novo a um plano que só tinha o
+ // anterior, e a rotina sumia.
+ const [today,setToday]=useState(()=>todayInSaoPaulo());
+ useEffect(()=>{const timer=setInterval(()=>setToday(todayInSaoPaulo()),60_000);return ()=>clearInterval(timer);},[]);
  const routine=useDailyStudyAvailability(today);
  const routinePlan=!plan && routine.schedule ? routineStudyPlan(routine.schedule,today,routine.exception) : null;
  // Com cronograma importado, o dia dele é a primeira coisa da tela e fica

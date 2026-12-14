@@ -23,3 +23,16 @@ describe('Revisões sem cronograma importado', () => {
     expect(screen.getByRole('link', { name: /ajustar minha semana na Agenda/ })).toHaveAttribute('href', '/agenda');
   });
 });
+
+describe('Revisões na virada do dia', () => {
+  it('passa para o dia seguinte da rotina sem recarregar a página', async () => {
+    vi.useFakeTimers({ toFake: ['setInterval', 'clearInterval', 'Date'] });
+    vi.setSystemTime(new Date('2026-12-15T02:59:30Z')); // segunda, 23h59 em São Paulo
+    render(<MemoryRouter><Revisoes /></MemoryRouter>);
+    expect(screen.getByRole('heading', { level: 2, name: /Segunda-feira/ })).toBeInTheDocument();
+    const { act } = await import('@testing-library/react');
+    act(() => { vi.advanceTimersByTime(61_000); });
+    expect(screen.getByRole('heading', { level: 2, name: /Terça-feira/ })).toBeInTheDocument();
+    vi.useRealTimers();
+  });
+});
