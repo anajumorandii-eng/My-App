@@ -1,7 +1,7 @@
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import {
   ArrowLeft, BookPlus, Download, Eraser, Hand, Lasso, Minus, NotebookTabs, PenLine, Plus, Redo2, Search,
-  Trash2, Type, Undo2, ZoomIn, ZoomOut, Check, X, FileUp, ImagePlus, Wand2, Settings2, Sparkles, ScanSearch,
+  Trash2, Type, Undo2, ZoomIn, ZoomOut, Check, X, FileUp, ImagePlus, Wand2, Settings2, Sparkles, ScanSearch, MoreHorizontal,
 } from 'lucide-react';
 import { mockTopics } from '../data/mockData';
 import { useAuth } from '../context/AuthContext';
@@ -515,6 +515,39 @@ function InkDefs() {
   );
 }
 
+/**
+ * Caneta em pé, como no estojo do Notas+: corpo claro, anel e ponta na cor
+ * da tinta. O formato da ponta diz o tipo (bico, grafite, chanfro).
+ */
+function PenNib({ preset }: { preset: Pick<PenPreset, 'tool' | 'style' | 'color'> }) {
+  const c = preset.color;
+  const style = preset.style;
+  const marker = preset.tool === 'highlighter';
+  const pencil = style === 'pencil' || style === 'crayon';
+  const brush = style === 'brush' || style === 'watercolor';
+  const tip = marker
+    ? <path d="M7 15 L17 15 L17 6 L9 3 L7 6 Z" fill={c} />
+    : pencil
+      ? <><path d="M7 15 L17 15 L12 3 Z" fill="#e8c9a0" /><path d="M10.4 7 L13.6 7 L12 3 Z" fill={c} /></>
+      : brush
+        ? <path d="M8 15 Q12 -2 16 15 Z" fill={c} />
+        : style === 'fountain' || style === 'calligraphy'
+          ? <><path d="M7.5 15 L16.5 15 L12 2 Z" fill="#c9ccd1" /><path d="M11.3 6 L12.7 6 L12 2 Z" fill={c} /><circle cx={12} cy={10.5} r={1} fill={c} /></>
+          : <><path d="M8 15 L16 15 L13 5 L11 5 Z" fill="#d7dade" /><rect x={11} y={2.5} width={2} height={3} rx={1} fill={c} /></>;
+  const pattern = style === 'dashed' ? '2 2' : style === 'dotted' ? '0.1 2.2' : undefined;
+  return (
+    <svg className="cad-nib" viewBox="0 0 24 56" aria-hidden="true">
+      {tip}
+      <rect x={6.5} y={15} width={11} height={40} rx={3} fill="var(--cad-pen-body, #f4f2ee)" stroke="rgba(0,0,0,.14)" />
+      <rect x={6.5} y={17} width={11} height={marker ? 10 : 5} fill={c} opacity={marker ? 0.85 : 1} />
+      {(pattern || style === 'wavy' || style === 'double' || style === 'triple') && (
+        <path d={style === 'wavy' ? 'M8 36 q2 -3 4 0 t4 0' : style === 'double' ? 'M8 34 H16 M8 38 H16' : style === 'triple' ? 'M8 32 H16 M8 36 H16 M8 40 H16' : 'M8 36 H16'}
+          stroke={c} strokeWidth={1.4} fill="none" strokeDasharray={pattern} strokeLinecap="round" />
+      )}
+    </svg>
+  );
+}
+
 /** Desenho miniatura da ponta, para a barra e a caixa de canetas. */
 function PenSwatch({ preset }: { preset: Pick<PenPreset, 'tool' | 'style' | 'color' | 'width'> }) {
   const pts: number[] = [];
@@ -574,6 +607,9 @@ function NotebookEditor({ notebook, onSave, onClose, addAsset, loadAsset }: {
     try { return parseKit(JSON.parse(localStorage.getItem(KIT_KEY) ?? 'null')); } catch { return [...DEFAULT_KIT_IDS]; }
   });
   const [kitOpen, setKitOpen] = useState(false);
+  const [menuOpen, setMenuOpen] = useState(false);
+  const [moreOpen, setMoreOpen] = useState(false);
+  const [penHintSeen, setPenHintSeen] = useState(false);
   const kitOpener = useRef<HTMLButtonElement>(null);
   const [zoom, setZoom] = useState(1);
   const [penOnly, setPenOnly] = useState(false);
@@ -966,11 +1002,6 @@ function NotebookEditor({ notebook, onSave, onClose, addAsset, loadAsset }: {
     onSave({ ...notebook, pages: notebook.pages.map((p) => (p.id === page.id ? { ...p, texts, updatedAt: now } : p)), updatedAt: now }, [page.id]);
   };
   const h = stack();
-  const toolButton = (id: Tool, label: string, Icon: typeof PenLine) => (
-    <button type="button" className={`cadernos-tool${tool === id ? ' is-active' : ''}`} aria-pressed={tool === id} onClick={() => { setTool(id); if (id !== 'lasso') setSelection(new Set()); if (id !== 'text') setActiveText(null); }} title={label}>
-      <Icon size={18} aria-hidden="true" /><span>{label}</span>
-    </button>
-  );
   const choosePreset = (p: PenPreset) => {
     setTool(p.tool); setSelection(new Set()); setActiveText(null); setActivePreset(p.id);
     // Na folha escura, a ponta preta do kit vira branca pelo mesmo motivo
@@ -984,95 +1015,75 @@ function NotebookEditor({ notebook, onSave, onClose, addAsset, loadAsset }: {
     setKitIds(next);
     try { localStorage.setItem(KIT_KEY, JSON.stringify(next)); } catch { /* sem espaço: vale só nesta sessão */ }
   };
-  const colors = tool === 'highlighter' ? HIGHLIGHTS : INKS;
   const currentColor = tool === 'highlighter' ? hlColor : inkColor;
+
+  const pens = kitIds.map((id) => presetById(id)).filter((p): p is PenPreset => Boolean(p));
+  const inkTool = tool === 'pen' || tool === 'highlighter';
+  const baseWidth = presetById(activePreset ?? '')?.width ?? (tool === 'highlighter' ? 18 : 2.6);
+  const widths = tool === 'highlighter' ? [baseWidth * 0.7, baseWidth, baseWidth * 1.5] : [baseWidth * 0.6, baseWidth, baseWidth * 1.8];
+  const currentWidth = tool === 'pen' ? penWidth : hlWidth;
+  const showColors = inkTool || tool === 'text' || (tool === 'lasso' && selection.size > 0);
+  const iconTool = (id: Tool, label: string, Icon: typeof PenLine) => (
+    <button type="button" className={`cad-icon${tool === id ? ' is-on' : ''}`} aria-pressed={tool === id} aria-label={label} title={label}
+      onClick={() => { setTool(id); setMoreOpen(false); if (id !== 'lasso') setSelection(new Set()); if (id !== 'text') setActiveText(null); }}>
+      <Icon size={20} strokeWidth={1.7} aria-hidden="true" />
+    </button>
+  );
 
   return (
     <div className="cadernos-editor">
-      <div className="cadernos-topbar">
-        <button type="button" className="cadernos-ghost" onClick={onClose}><ArrowLeft size={16} aria-hidden="true" /> Cadernos</button>
-        <h1 id="cadernos-title" className="cadernos-editor-title">{notebook.title}</h1>
-        <span className="cadernos-pagecount">Página {pageIndex + 1} de {notebook.pages.length}</span>
-      </div>
-
-      <div className="cadernos-toolbar ni-panel" role="toolbar" aria-label="Ferramentas de escrita">
-        <div className="cadernos-group">
-          {kitIds.map((id) => presetById(id)).filter((p): p is PenPreset => Boolean(p)).map((p) => {
-            const on = activePreset === p.id && tool === p.tool;
-            return (
-              <button key={p.id} type="button" className={`cadernos-tool cadernos-pen${on ? ' is-active' : ''}`} aria-pressed={on} title={p.label} aria-label={p.label}
-                onClick={() => choosePreset(p)}>
-                <PenSwatch preset={on ? { ...p, color: p.tool === 'pen' ? inkColor : hlColor } : p} />
-              </button>
-            );
-          })}
-          <button ref={kitOpener} type="button" className="cadernos-tool" onClick={() => setKitOpen(true)} title="Caixa de canetas" aria-label="Caixa de canetas">
-            <Settings2 size={18} aria-hidden="true" /><span>Canetas</span>
-          </button>
-          {toolButton('eraser', 'Borracha', Eraser)}
-          {toolButton('lasso', 'Laço', Lasso)}
-          {toolButton('text', 'Texto', Type)}
-          {toolButton('hand', 'Rolar', Hand)}
-          {toolButton('laser', 'Laser', Wand2)}
-          {toolButton('capture', 'Captura IA', ScanSearch)}
-          <button type="button" className={`cadernos-tool${crivoOpen ? ' is-active' : ''}`} aria-pressed={crivoOpen} onClick={() => setCrivoOpen((v) => !v)} title="CRIVO no caderno">
-            <Sparkles size={18} aria-hidden="true" /><span>CRIVO</span>
-          </button>
-          <button type="button" className="cadernos-tool" onClick={() => imageInput.current?.click()} disabled={Boolean(busy)} title="Inserir imagem">
-            <ImagePlus size={18} aria-hidden="true" /><span>Imagem</span>
-          </button>
-          <input ref={imageInput} type="file" accept="image/*" hidden aria-label="Escolher imagem"
-            onChange={(e) => { const f = e.target.files?.[0]; e.target.value = ''; if (f) void insertImage(f); }} />
+      <header className="cad-top">
+        <button type="button" className="cad-icon" onClick={onClose} aria-label="Voltar aos cadernos" title="Cadernos"><ArrowLeft size={20} strokeWidth={1.7} aria-hidden="true" /></button>
+        <div className="cad-title">
+          <h1 id="cadernos-title" className="cadernos-editor-title">{notebook.title}</h1>
+          <span className="cadernos-pagecount" title={`Página ${pageIndex + 1} de ${notebook.pages.length}`}>{pageIndex + 1} / {notebook.pages.length}</span>
         </div>
-        {(tool === 'pen' || tool === 'highlighter' || tool === 'text' || (tool === 'lasso' && selection.size > 0)) && (
-          <div className="cadernos-group" role="group" aria-label="Cor">
-            {colors.map((c) => (
-              <button key={c} type="button" className={`cadernos-color${currentColor === c ? ' is-active' : ''}`} style={{ background: c }} aria-pressed={currentColor === c} aria-label={INK_NAMES[c] ?? c}
-                onClick={() => {
-                  if (tool === 'highlighter') setHlColor(c); else setInkColor(c);
-                  if (tool === 'lasso') commit({ strokes: recolorStrokes(page.strokes, selection, c), texts: page.texts });
-                  if (tool === 'text' && text) setText({ color: c });
-                }} />
-            ))}
-          </div>
-        )}
-        {(tool === 'pen' || tool === 'highlighter') && (
-          <div className="cadernos-group" role="group" aria-label="Cor própria e espessura">
-            <label className="cadernos-custom-color" title="Outra cor">
-              <input type="color" value={currentColor.length === 7 ? currentColor : '#1f1f1f'} aria-label="Escolher outra cor"
-                onChange={(e) => (tool === 'highlighter' ? setHlColor(e.target.value) : setInkColor(e.target.value))} />
-            </label>
-            <label className="cadernos-range">Espessura
-              <input type="range" min={WIDTH_RANGE[tool][0]} max={WIDTH_RANGE[tool][1]} step={0.2}
-                value={tool === 'pen' ? penWidth : hlWidth}
-                onChange={(e) => (tool === 'pen' ? setPenWidth(Number(e.target.value)) : setHlWidth(Number(e.target.value)))} />
-            </label>
-          </div>
-        )}
-        <div className="cadernos-group">
-          <button type="button" className="cadernos-tool" onClick={() => restore('undo')} disabled={!h.undo.length} title="Desfazer"><Undo2 size={18} aria-hidden="true" /><span>Desfazer</span></button>
-          <button type="button" className="cadernos-tool" onClick={() => restore('redo')} disabled={!h.redo.length} title="Refazer"><Redo2 size={18} aria-hidden="true" /><span>Refazer</span></button>
-          {pickedImage && (
-            <button type="button" className="cadernos-tool" onClick={removePicked}>
-              <Trash2 size={18} aria-hidden="true" /><span>Apagar imagem</span>
-            </button>
-          )}
-          {selection.size > 0 && (
-            <button type="button" className="cadernos-tool" onClick={() => { commit({ strokes: page.strokes.filter((s) => !selection.has(s.id)), texts: page.texts }); setSelection(new Set()); }}>
-              <Trash2 size={18} aria-hidden="true" /><span>Apagar seleção</span>
-            </button>
+        <button type="button" className="cad-icon" onClick={() => restore('undo')} disabled={!h.undo.length} aria-label="Desfazer" title="Desfazer"><Undo2 size={20} strokeWidth={1.7} aria-hidden="true" /></button>
+        <button type="button" className="cad-icon" onClick={() => restore('redo')} disabled={!h.redo.length} aria-label="Refazer" title="Refazer"><Redo2 size={20} strokeWidth={1.7} aria-hidden="true" /></button>
+        <button type="button" className={`cad-crivo${crivoOpen ? ' is-on' : ''}`} aria-pressed={crivoOpen} onClick={() => setCrivoOpen((v) => !v)} title="CRIVO no caderno">
+          <Sparkles size={16} aria-hidden="true" /> CRIVO
+        </button>
+        <div className="cad-menu-wrap">
+          <button type="button" className={`cad-icon${menuOpen ? ' is-on' : ''}`} aria-expanded={menuOpen} aria-label="Mais opções" title="Mais opções" onClick={() => setMenuOpen((v) => !v)}>
+            <MoreHorizontal size={20} strokeWidth={1.7} aria-hidden="true" />
+          </button>
+          {menuOpen && (
+            <div className="cad-menu ni-panel" role="group" aria-label="Opções do caderno">
+              <div className="cad-menu-row">
+                <span>Zoom</span>
+                <button type="button" className="cad-icon" onClick={() => setZoom((z) => Math.max(0.5, +(z - 0.25).toFixed(2)))} aria-label="Diminuir zoom"><ZoomOut size={18} aria-hidden="true" /></button>
+                <span className="cadernos-zoom" aria-live="polite">{Math.round(zoom * 100)}%</span>
+                <button type="button" className="cad-icon" onClick={() => setZoom((z) => Math.min(3, +(z + 0.25).toFixed(2)))} aria-label="Aumentar zoom"><ZoomIn size={18} aria-hidden="true" /></button>
+              </div>
+              <label className="cad-menu-row cad-switch"><span>Só caneta (o dedo só rola)</span><input type="checkbox" checked={penOnly} onChange={(e) => setPenOnly(e.target.checked)} aria-label="Só caneta" /></label>
+              <label className="cad-menu-row"><span>Papel</span>
+                <select value={page.paper} onChange={(e) => changePaper(e.target.value as PaperKind)}>
+                  {PAPERS.map((p) => <option key={p.id} value={p.id}>{p.label}</option>)}
+                </select>
+              </label>
+              <label className="cad-menu-row"><span>Cor da folha</span>
+                <select value={page.tone} onChange={(e) => changeTone(e.target.value as PaperTone)}>
+                  {TONES.map((t) => <option key={t.id} value={t.id}>{t.label}</option>)}
+                </select>
+              </label>
+              <div className="cad-menu-row">
+                <span>Página</span>
+                <button type="button" className="cad-icon" onClick={() => movePage(-1)} disabled={pageIndex === 0} aria-label="Mover página para cima">↑</button>
+                <button type="button" className="cad-icon" onClick={() => movePage(1)} disabled={pageIndex === notebook.pages.length - 1} aria-label="Mover página para baixo">↓</button>
+                <button type="button" className="cad-icon" onClick={deletePage} aria-label={notebook.pages.length === 1 ? 'Limpar página' : 'Excluir página'}><Trash2 size={17} aria-hidden="true" /></button>
+              </div>
+              <button type="button" className="cad-menu-item" onClick={() => { setMenuOpen(false); void exportPng(); }}><Download size={16} aria-hidden="true" /> Exportar PNG</button>
+            </div>
           )}
         </div>
-        <div className="cadernos-group">
-          <button type="button" className="cadernos-tool" onClick={() => setZoom((z) => Math.max(0.5, +(z - 0.25).toFixed(2)))} aria-label="Diminuir zoom"><ZoomOut size={18} aria-hidden="true" /></button>
-          <span className="cadernos-zoom" aria-live="polite">{Math.round(zoom * 100)}%</span>
-          <button type="button" className="cadernos-tool" onClick={() => setZoom((z) => Math.min(3, +(z + 0.25).toFixed(2)))} aria-label="Aumentar zoom"><ZoomIn size={18} aria-hidden="true" /></button>
-          <label className="cadernos-check"><input type="checkbox" checked={penOnly} onChange={(e) => setPenOnly(e.target.checked)} /> Só caneta</label>
-        </div>
-      </div>
+      </header>
 
       {busy && <p className="cadernos-busy" role="status">{busy}</p>}
-      {penSeen && !penOnly && <p className="cadernos-note" role="status">Caneta detectada: agora o dedo só rola e dá zoom, e a mão apoiada não risca.</p>}
+      {penSeen && !penOnly && !penHintSeen && (
+        <p className="cad-toast" role="status">Caneta detectada: o dedo agora só rola, e a mão apoiada não risca.
+          <button type="button" className="cad-icon" onClick={() => setPenHintSeen(true)} aria-label="Fechar aviso"><X size={14} aria-hidden="true" /></button>
+        </p>
+      )}
 
       {kitOpen && (
         <div className="cadernos-backdrop" role="presentation" onClick={(e) => { if (e.target === e.currentTarget) setKitOpen(false); }}>
@@ -1149,23 +1160,7 @@ function NotebookEditor({ notebook, onSave, onClose, addAsset, loadAsset }: {
               </li>
             ))}
           </ol>
-          <button type="button" className="cadernos-ghost" onClick={addPage}><Plus size={16} aria-hidden="true" /> Página</button>
-          <div className="cadernos-pagetools">
-            <button type="button" className="cadernos-ghost" onClick={() => movePage(-1)} disabled={pageIndex === 0} aria-label="Mover página para cima">↑</button>
-            <button type="button" className="cadernos-ghost" onClick={() => movePage(1)} disabled={pageIndex === notebook.pages.length - 1} aria-label="Mover página para baixo">↓</button>
-            <button type="button" className="cadernos-ghost" onClick={deletePage} aria-label={notebook.pages.length === 1 ? 'Limpar página' : 'Excluir página'}><Minus size={16} aria-hidden="true" /></button>
-          </div>
-          <label className="cadernos-paper">Papel
-            <select value={page.paper} onChange={(e) => changePaper(e.target.value as PaperKind)}>
-              {PAPERS.map((p) => <option key={p.id} value={p.id}>{p.label}</option>)}
-            </select>
-          </label>
-          <label className="cadernos-paper">Cor da folha
-            <select value={page.tone} onChange={(e) => changeTone(e.target.value as PaperTone)}>
-              {TONES.map((t) => <option key={t.id} value={t.id}>{t.label}</option>)}
-            </select>
-          </label>
-          <button type="button" className="cadernos-ghost" onClick={() => void exportPng()}><Download size={16} aria-hidden="true" /> Exportar PNG</button>
+          <button type="button" className="cad-addpage" onClick={addPage} aria-label="Nova página" title="Nova página"><Plus size={18} aria-hidden="true" /></button>
         </nav>
 
         <div className="cadernos-canvas-wrap">
@@ -1214,6 +1209,79 @@ function NotebookEditor({ notebook, onSave, onClose, addAsset, loadAsset }: {
             typedText={page.texts.map((t) => t.text).filter((t) => t.trim()).join('\n')}
             onAddCards={addCards} onInsertNotes={insertNotes} onClose={() => setCrivoOpen(false)} />
         )}
+      </div>
+
+      <div className="cad-dock-wrap">
+        {(showColors || pickedImage || selection.size > 0) && (
+          <div className="cad-strip ni-panel" role="group" aria-label="Cor e espessura">
+            {showColors && (tool === 'highlighter' ? HIGHLIGHTS : INKS.slice(0, 8)).map((c) => (
+              <button key={c} type="button" className={`cad-dot${currentColor === c ? ' is-on' : ''}`} style={{ background: c }} aria-pressed={currentColor === c} aria-label={INK_NAMES[c] ?? c}
+                onClick={() => {
+                  if (tool === 'highlighter') setHlColor(c); else setInkColor(c);
+                  if (tool === 'lasso') commit({ strokes: recolorStrokes(page.strokes, selection, c), texts: page.texts });
+                  if (tool === 'text' && text) setText({ color: c });
+                }} />
+            ))}
+            {inkTool && (
+              <>
+                <label className="cad-dot cad-dot-custom" title="Outra cor">
+                  <input type="color" value={currentColor.length === 7 ? currentColor : '#1f1f1f'} aria-label="Escolher outra cor"
+                    onChange={(e) => (tool === 'highlighter' ? setHlColor(e.target.value) : setInkColor(e.target.value))} />
+                </label>
+                <span className="cad-sep" aria-hidden="true" />
+                {widths.map((w, i) => {
+                  const on = Math.abs(currentWidth - w) < 0.05;
+                  return (
+                    <button key={i} type="button" className={`cad-width${on ? ' is-on' : ''}`} aria-pressed={on} aria-label={['Fina', 'Média', 'Grossa'][i]}
+                      onClick={() => (tool === 'pen' ? setPenWidth(w) : setHlWidth(w))}>
+                      <span style={{ width: 6 + i * 5, height: 6 + i * 5, background: currentColor }} />
+                    </button>
+                  );
+                })}
+              </>
+            )}
+            {pickedImage && <button type="button" className="cad-chip" onClick={removePicked}><Trash2 size={15} aria-hidden="true" /> Apagar imagem</button>}
+            {selection.size > 0 && (
+              <button type="button" className="cad-chip" onClick={() => { commit({ strokes: page.strokes.filter((st) => !selection.has(st.id)), texts: page.texts }); setSelection(new Set()); }}>
+                <Trash2 size={15} aria-hidden="true" /> Apagar seleção
+              </button>
+            )}
+          </div>
+        )}
+        <div className="cad-dock ni-panel" role="toolbar" aria-label="Ferramentas de escrita">
+          <div className="cad-pens">
+            {pens.map((p) => {
+              const on = activePreset === p.id && tool === p.tool;
+              return (
+                <button key={p.id} type="button" className={`cad-pen${on ? ' is-on' : ''}`} aria-pressed={on} aria-label={p.label} title={p.label} onClick={() => choosePreset(p)}>
+                  <PenNib preset={on ? { ...p, color: p.tool === 'pen' ? inkColor : hlColor } : p} />
+                </button>
+              );
+            })}
+          </div>
+          <span className="cad-sep" aria-hidden="true" />
+          {iconTool('eraser', 'Borracha', Eraser)}
+          {iconTool('lasso', 'Laço', Lasso)}
+          {iconTool('text', 'Texto', Type)}
+          {iconTool('capture', 'Captura IA', ScanSearch)}
+          <button type="button" className="cad-icon" onClick={() => imageInput.current?.click()} disabled={Boolean(busy)} aria-label="Inserir imagem" title="Inserir imagem">
+            <ImagePlus size={20} strokeWidth={1.7} aria-hidden="true" />
+          </button>
+          <input ref={imageInput} type="file" accept="image/*" hidden aria-label="Escolher imagem"
+            onChange={(e) => { const f = e.target.files?.[0]; e.target.value = ''; if (f) void insertImage(f); }} />
+          <div className="cad-menu-wrap">
+            <button type="button" className={`cad-icon${moreOpen || tool === 'hand' || tool === 'laser' ? ' is-on' : ''}`} aria-expanded={moreOpen} aria-label="Mais ferramentas" title="Mais ferramentas" onClick={() => setMoreOpen((v) => !v)}>
+              <MoreHorizontal size={20} strokeWidth={1.7} aria-hidden="true" />
+            </button>
+            {moreOpen && (
+              <div className="cad-menu cad-menu-up ni-panel" role="group" aria-label="Mais ferramentas">
+                <button type="button" className="cad-menu-item" aria-pressed={tool === 'hand'} onClick={() => { setTool('hand'); setMoreOpen(false); }}><Hand size={16} aria-hidden="true" /> Rolar</button>
+                <button type="button" className="cad-menu-item" aria-pressed={tool === 'laser'} onClick={() => { setTool('laser'); setMoreOpen(false); }}><Wand2 size={16} aria-hidden="true" /> Caneta laser</button>
+                <button ref={kitOpener} type="button" className="cad-menu-item" onClick={() => { setMoreOpen(false); setKitOpen(true); }} aria-label="Caixa de canetas"><Settings2 size={16} aria-hidden="true" /> Caixa de canetas</button>
+              </div>
+            )}
+          </div>
+        </div>
       </div>
     </div>
   );

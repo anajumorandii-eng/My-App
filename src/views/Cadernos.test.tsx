@@ -62,7 +62,7 @@ it('com "Só caneta" o dedo não risca, e a caneta risca', () => {
   render(<Cadernos />);
   openNew();
   fireEvent.click(screen.getByRole('button', { name: 'Criar e abrir' }));
-  fireEvent.click(screen.getByLabelText('Só caneta'));
+  fireEvent.click((fireEvent.click(screen.getByRole('button', { name: 'Mais opções' })), screen.getByLabelText('Só caneta')));
   const page = screen.getByRole('img', { name: /Página 1/ });
   draw(page, [[100, 100], [200, 200]], 'touch');
   expect(screen.getByRole('img', { name: /0 traços/ })).toBeTruthy();
@@ -75,11 +75,12 @@ it('adiciona página, troca o papel e volta à biblioteca com o caderno listado'
   openNew();
   fireEvent.change(screen.getByLabelText('Título'), { target: { value: 'Física' } });
   fireEvent.click(screen.getByRole('button', { name: 'Criar e abrir' }));
-  fireEvent.click(screen.getByRole('button', { name: /Página$/ }));
-  expect(screen.getByText('Página 2 de 2')).toBeTruthy();
+  fireEvent.click(screen.getByRole('button', { name: 'Nova página' }));
+  expect(screen.getByTitle('Página 2 de 2')).toBeTruthy();
+  fireEvent.click(screen.getByRole('button', { name: 'Mais opções' }));
   fireEvent.change(screen.getByLabelText('Papel'), { target: { value: 'quadriculado' } });
   expect(stored()[0].pages[1].paper).toBe('quadriculado');
-  fireEvent.click(screen.getByRole('button', { name: /Cadernos/ }));
+  fireEvent.click(screen.getByRole('button', { name: 'Voltar aos cadernos' }));
   const list = screen.getByRole('list', { name: 'Seus cadernos' });
   expect(within(list).getByRole('button', { name: 'Abrir Física' })).toBeTruthy();
   expect(within(list).getByText(/2 páginas/)).toBeTruthy();
@@ -170,7 +171,7 @@ it('a ponta escolhida na caixa de canetas fica gravada no traço', () => {
   render(<Cadernos />);
   openNew();
   fireEvent.click(screen.getByRole('button', { name: 'Criar e abrir' }));
-  fireEvent.click(screen.getByRole('button', { name: 'Caixa de canetas' }));
+  fireEvent.click((fireEvent.click(screen.getByRole('button', { name: 'Mais ferramentas' })), screen.getByRole('button', { name: 'Caixa de canetas' })));
   fireEvent.click(screen.getByRole('button', { name: 'Usar Linha dupla' }));
   draw(screen.getByRole('img', { name: /Página 1/ }), [[100, 100], [200, 200]]);
   expect(stored()[0].pages[0].strokes[0].style).toBe('double');
@@ -181,7 +182,7 @@ it('com a caixa de canetas aberta, Ctrl+Z não mexe na página por trás', () =>
   openNew();
   fireEvent.click(screen.getByRole('button', { name: 'Criar e abrir' }));
   draw(screen.getByRole('img', { name: /Página 1/ }), [[100, 100], [200, 200]]);
-  fireEvent.click(screen.getByRole('button', { name: 'Caixa de canetas' }));
+  fireEvent.click((fireEvent.click(screen.getByRole('button', { name: 'Mais ferramentas' })), screen.getByRole('button', { name: 'Caixa de canetas' })));
   expect(screen.getByRole('dialog', { name: 'Caixa de canetas' }).contains(document.activeElement)).toBe(true);
   fireEvent.keyDown(window, { key: 'z', ctrlKey: true });
   expect(stored()[0].pages[0].strokes).toHaveLength(1);

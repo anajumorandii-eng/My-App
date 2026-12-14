@@ -49,16 +49,6 @@
 .cadernos-editor-title { font-size: 1.25rem; font-weight: 600; flex: 1; min-width: 0; overflow-wrap: anywhere; }
 .cadernos-pagecount { color: var(--text-muted); font-size: .9rem; }
 
-.cadernos-toolbar { position: sticky; top: .5rem; z-index: 5; display: flex; flex-wrap: wrap; gap: .4rem 1rem; padding: .45rem .6rem; }
-.cadernos-group { display: flex; align-items: center; gap: .25rem; flex-wrap: wrap; }
-.cadernos-tool { display: inline-flex; align-items: center; gap: .3rem; padding: .4rem .55rem; border-radius: 8px; color: inherit; background: transparent; font-size: .85rem; }
-.cadernos-tool.is-active { background: var(--action-primary); color: var(--text-inverse); }
-.cadernos-color { width: 26px; height: 26px; border-radius: 50%; border: 2px solid rgba(0,0,0,.15); }
-.cadernos-color.is-active { box-shadow: 0 0 0 2px var(--surface-default, #fff), 0 0 0 4px var(--action-primary); }
-.cadernos-width { width: 34px; height: 30px; display: grid; place-items: center; border-radius: 8px; }
-.cadernos-width span { display: block; width: 20px; border-radius: 4px; background: currentColor; }
-.cadernos-width.is-active { outline: 2px solid var(--action-primary); }
-.cadernos-zoom { min-width: 3.2rem; text-align: center; font-variant-numeric: tabular-nums; font-size: .85rem; }
 .cadernos-check { display: inline-flex; align-items: center; gap: .3rem; font-size: .85rem; margin-left: .3rem; }
 
 .cadernos-textedit { display: flex; flex-direction: column; gap: .4rem; padding: .7rem; }
@@ -71,7 +61,6 @@
 .cadernos-pages li button { display: flex; flex-direction: column; align-items: center; gap: .15rem; width: 100%; padding: .25rem; border-radius: 8px; border: 2px solid transparent; font-size: .78rem; color: inherit; }
 .cadernos-pages li button.is-active { border-color: var(--action-primary); }
 .cadernos-pages .cadernos-thumb { width: 100%; height: auto; box-shadow: 0 1px 4px rgba(0,0,0,.15); }
-.cadernos-pagetools { display: flex; gap: .25rem; }
 .cadernos-paper { display: flex; flex-direction: column; gap: .2rem; font-size: .82rem; }
 
 .cadernos-canvas-wrap { overflow: auto; max-height: calc(100vh - 9rem); padding: .5rem; border-radius: 12px; background: var(--surface-secondary, rgba(0,0,0,.04)); }
@@ -87,7 +76,6 @@
   .cadernos-pages { position: static; max-height: none; flex-direction: row; flex-wrap: wrap; align-items: end; }
   .cadernos-pages ol { flex-direction: row; overflow-x: auto; max-width: 100%; }
   .cadernos-pages li button { width: 64px; }
-  .cadernos-tool span { display: none; }
   .cadernos-canvas-wrap { max-height: none; }
 }
 
@@ -179,12 +167,7 @@
 .cadernos-note { font-size: .85rem; margin: 0; }
 
 /* Kit de canetas */
-.cadernos-pen { padding: .2rem .3rem; }
 .cadernos-swatch { width: 44px; height: 22px; display: block; }
-.cadernos-pen.is-active { background: color-mix(in srgb, var(--action-primary) 14%, transparent); color: inherit; outline: 2px solid var(--action-primary); }
-.cadernos-custom-color input { width: 30px; height: 30px; padding: 0; border: 2px solid rgba(0,0,0,.15); border-radius: 50%; background: none; cursor: pointer; }
-.cadernos-range { display: inline-flex; align-items: center; gap: .4rem; font-size: .82rem; }
-.cadernos-range input { width: 110px; }
 .cadernos-kit { overflow-y: auto; padding: .8rem 1rem 1.2rem; display: grid; gap: .8rem; }
 .cadernos-kit-group { border: 0; padding: 0; margin: 0; }
 .cadernos-kit-group legend { font-weight: 600; margin-bottom: .4rem; }
@@ -224,3 +207,71 @@
 .cadernos-calc output { font-variant-numeric: tabular-nums; font-weight: 600; }
 .cadernos-tool-links { display: grid; gap: .3rem; }
 .cadernos-tool-links .cadernos-ghost { justify-content: flex-start; text-decoration: none; }
+
+/* ---- Editor enxuto (14/12/2026): a barra cheia de rótulos foi achada
+   "pesada, confusa, bagunçada". Agora: topo fino, ferramentas num dock
+   flutuante só de ícones, cor e espessura numa faixa que só aparece com a
+   caneta na mão, e o resto no menu ⋯. ---- */
+.cadernos-editor { gap: .5rem; }
+.cad-top { position: sticky; top: .4rem; z-index: 8; display: flex; align-items: center; gap: .25rem; padding: .3rem .4rem;
+  border-radius: 14px; background: color-mix(in srgb, var(--surface-default, #fff) 88%, transparent); backdrop-filter: blur(8px); }
+.cad-title { flex: 1; min-width: 0; display: flex; align-items: baseline; gap: .6rem; padding-left: .3rem; }
+.cad-title .cadernos-editor-title { font-size: 1.05rem; flex: 0 1 auto; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.cad-title .cadernos-pagecount { font-size: .8rem; font-variant-numeric: tabular-nums; }
+.cad-icon { display: inline-grid; place-items: center; min-width: 38px; height: 38px; padding: 0 .35rem; border-radius: 10px; border: 0; background: transparent; color: inherit; cursor: pointer; }
+.cad-icon:hover:not(:disabled) { background: color-mix(in srgb, currentColor 8%, transparent); }
+.cad-icon:disabled { opacity: .3; cursor: default; }
+.cad-icon.is-on { background: color-mix(in srgb, var(--action-primary) 14%, transparent); color: var(--action-primary); }
+.cad-crivo { display: inline-flex; align-items: center; gap: .35rem; height: 34px; padding: 0 .8rem; margin: 0 .2rem; border-radius: 999px; border: 1px solid color-mix(in srgb, var(--action-primary) 35%, transparent);
+  background: transparent; color: var(--action-primary); font-size: .85rem; font-weight: 600; cursor: pointer; }
+.cad-crivo.is-on { background: var(--action-primary); color: var(--text-inverse); }
+
+.cad-menu-wrap { position: relative; }
+.cad-menu { position: absolute; right: 0; top: calc(100% + 6px); z-index: 20; min-width: 250px; display: grid; gap: .15rem; padding: .45rem; border-radius: 14px; box-shadow: 0 12px 32px rgba(0,0,0,.16); }
+.cad-menu-up { top: auto; bottom: calc(100% + 10px); }
+.cad-menu-row { display: flex; align-items: center; gap: .3rem; padding: .25rem .4rem; font-size: .86rem; }
+.cad-menu-row > span:first-child { flex: 1; }
+.cad-menu-row select { max-width: 140px; padding: .25rem .4rem; border-radius: 8px; border: 1px solid var(--line, rgba(0,0,0,.15)); background: transparent; color: inherit; }
+.cad-switch input { width: 18px; height: 18px; accent-color: var(--action-primary); }
+.cad-menu-item { display: flex; align-items: center; gap: .5rem; width: 100%; padding: .5rem .55rem; border-radius: 9px; border: 0; background: transparent; color: inherit; font-size: .88rem; text-align: left; cursor: pointer; }
+.cad-menu-item:hover, .cad-menu-item[aria-pressed="true"] { background: color-mix(in srgb, currentColor 8%, transparent); }
+
+.cad-toast { display: flex; align-items: center; gap: .4rem; align-self: center; margin: 0; padding: .3rem .4rem .3rem .9rem; border-radius: 999px; font-size: .82rem;
+  background: color-mix(in srgb, var(--action-primary) 10%, var(--surface-default, #fff)); }
+
+/* Coluna de páginas: só as miniaturas. */
+.cadernos-workspace { grid-template-columns: 92px 1fr; }
+.cadernos-workspace.with-crivo { grid-template-columns: 92px 1fr 320px; }
+.cadernos-pages { gap: .4rem; }
+.cadernos-pages li button { padding: .15rem; font-size: .72rem; color: var(--text-muted); }
+.cad-addpage { display: grid; place-items: center; height: 40px; border-radius: 10px; border: 1.5px dashed var(--line, rgba(0,0,0,.2)); background: transparent; color: var(--text-muted); cursor: pointer; }
+.cadernos-canvas-wrap { background: transparent; padding-bottom: 7rem; max-height: none; }
+
+/* Dock flutuante, como no Notas+. */
+.cad-dock-wrap { position: sticky; bottom: max(1rem, env(safe-area-inset-bottom)); z-index: 9; display: flex; flex-direction: column; align-items: center; gap: .45rem; pointer-events: none; margin-top: -6rem; }
+.cad-dock-wrap > * { pointer-events: auto; }
+.cad-dock { display: flex; align-items: center; gap: .1rem; padding: .25rem .5rem; border-radius: 22px; max-width: 100%; overflow-x: auto;
+  box-shadow: 0 10px 30px rgba(0,0,0,.14), 0 1px 3px rgba(0,0,0,.08); }
+.cad-pens { display: flex; align-items: flex-end; gap: .05rem; height: 52px; padding: 0 .2rem; overflow: hidden; }
+.cad-pen { display: block; width: 30px; height: 64px; padding: 0; border: 0; background: transparent; cursor: pointer; transform: translateY(18px); transition: transform .16s ease; }
+.cad-pen:hover { transform: translateY(12px); }
+.cad-pen.is-on { transform: translateY(2px); }
+.cad-nib { width: 30px; height: 64px; display: block; filter: drop-shadow(0 1px 1px rgba(0,0,0,.12)); }
+.cad-sep { width: 1px; height: 26px; margin: 0 .35rem; background: var(--line, rgba(0,0,0,.14)); flex: none; }
+
+.cad-strip { display: flex; align-items: center; gap: .35rem; padding: .35rem .6rem; border-radius: 999px; box-shadow: 0 6px 20px rgba(0,0,0,.12); max-width: 100%; overflow-x: auto; }
+.cad-dot { width: 24px; height: 24px; flex: none; border-radius: 50%; border: 1.5px solid rgba(0,0,0,.14); cursor: pointer; padding: 0; }
+.cad-dot.is-on { box-shadow: 0 0 0 2px var(--surface-default, #fff), 0 0 0 3.5px var(--action-primary); }
+.cad-dot-custom { position: relative; overflow: hidden; background: conic-gradient(#e94b4b, #f2c94c, #6fcf97, #56ccf2, #9b51e0, #e94b4b); }
+.cad-dot-custom input { position: absolute; inset: 0; opacity: 0; cursor: pointer; }
+.cad-width { display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; border: 0; background: transparent; cursor: pointer; }
+.cad-width span { display: block; border-radius: 50%; }
+.cad-width.is-on { background: color-mix(in srgb, var(--action-primary) 14%, transparent); }
+.cad-chip { display: inline-flex; align-items: center; gap: .3rem; padding: .3rem .7rem; border-radius: 999px; border: 0; background: color-mix(in srgb, #b3261e 10%, transparent); color: #9b1f19; font-size: .82rem; cursor: pointer; }
+
+@media (max-width: 900px) {
+  .cadernos-workspace, .cadernos-workspace.with-crivo { grid-template-columns: 1fr; }
+  .cad-title .cadernos-pagecount { display: none; }
+  .cad-dock-wrap { bottom: calc(var(--ni-bottom-bar, 64px) + .6rem + env(safe-area-inset-bottom)); }
+}
+.cadernos-zoom { min-width: 3rem; text-align: center; font-variant-numeric: tabular-nums; font-size: .85rem; }
