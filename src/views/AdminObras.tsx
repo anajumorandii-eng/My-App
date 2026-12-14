@@ -202,7 +202,7 @@ export default function AdminObras() {
       )}
       {works.length === 0 && (
         <button disabled={busy} onClick={handleSeed} className="mb-4 bg-action-primary text-text-inverse rounded-lg px-3 py-1.5 text-sm disabled:opacity-50">
-          Semear as 18 obras do ciclo 2027 (Fase 0)
+          Semear as obras dos ciclos 2027 a 2029
         </button>
       )}
       <div className="flex flex-wrap gap-2 mb-4">

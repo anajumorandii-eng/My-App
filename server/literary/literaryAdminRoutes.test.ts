@@ -3,7 +3,7 @@ import test from 'node:test';
 import { FakeFirestore } from '../testing/fakeFirestore';
 import { withApp, sendJson } from '../testing/httpTestServer';
 import { createLiteraryAdminRouter } from './literaryAdminRoutes';
-import { SEED_EXAM_REQUIREMENTS, SEED_WORKS } from './seedCatalog';
+import { SEED_EXAM_REQUIREMENTS, ALL_SEED_WORKS } from './seedCatalog';
 
 const BASE = '/api/admin/literary';
 
@@ -40,12 +40,12 @@ test('o seed grava as obras e as exigências do catálogo em um único lote', as
   const db = new FakeFirestore();
   await withLiterary(db, async (baseUrl) => {
     const res = await sendJson(baseUrl, 'POST', `${BASE}/seed`);
-    assert.deepEqual(await res.json(), { works: SEED_WORKS.length, examRequirements: SEED_EXAM_REQUIREMENTS.length });
+    assert.deepEqual(await res.json(), { works: ALL_SEED_WORKS.length, examRequirements: SEED_EXAM_REQUIREMENTS.length });
     assert.equal(db.commits, 1);
-    assert.equal(db.store.size, SEED_WORKS.length + SEED_EXAM_REQUIREMENTS.length);
+    assert.equal(db.store.size, ALL_SEED_WORKS.length + SEED_EXAM_REQUIREMENTS.length);
 
     await sendJson(baseUrl, 'POST', `${BASE}/seed`);
-    assert.equal(db.store.size, SEED_WORKS.length + SEED_EXAM_REQUIREMENTS.length, 'rodar de novo não duplica');
+    assert.equal(db.store.size, ALL_SEED_WORKS.length + SEED_EXAM_REQUIREMENTS.length, 'rodar de novo não duplica');
   });
 });
 

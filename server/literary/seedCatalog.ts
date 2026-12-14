@@ -16,6 +16,8 @@ import { LiteraryWork, WorkEdition, ExamRequirement } from '../../src/types/lite
 const FUVEST_OFFICIAL_LIST_URL = 'https://www.fuvest.br/fuvest-renova-sua-lista-de-leituras-obrigatorias-para-o-vestibular-2026-2029/';
 const UNICAMP_OFFICIAL_LIST_URL = 'https://www.unicamp.br/noticias/2025/03/25/comvest-divulga-listas-de-livros-para-os-vestibulares-2027-2028-e-2029/';
 const VERIFIED_AT = '2026-08-22';
+// Listas 2028 e 2029 conferidas nas mesmas páginas oficiais.
+const NEXT_CYCLES_VERIFIED_AT = '2026-12-14';
 
 export const SEED_WORKS: LiteraryWork[] = [
   // --- Fuvest 2027 ---
@@ -44,7 +46,23 @@ export const SEED_WORKS: LiteraryWork[] = [
 // Os 2 materiais que bloqueavam a Fase 0 (seção 3.3 do roteiro) foram
 // enviados pela Ana Júlia em 22/08/2026 — ver as edições correspondentes
 // logo abaixo. Nenhuma obra segue sem material-fonte.
-export const PENDING_MATERIAL_WORKS: LiteraryWork[] = [];
+// Obras que entram nas listas 2028 e 2029 e ainda não têm edição auditada.
+// Elas existem no catálogo (com a exigência oficial de cada ciclo) para a
+// estudante do ciclo seguinte ver a lista completa; o material-fonte chega
+// pelo painel de ingestão, como nas 18 do ciclo 2027.
+export const PENDING_MATERIAL_WORKS: LiteraryWork[] = [
+  { id: 'conselhos-a-minha-filha', slug: 'conselhos-a-minha-filha', title: 'Conselhos à Minha Filha', author: 'Nísia Floresta', originalYear: 1842, genre: 'ensaio/conselhos', language: 'pt-BR' },
+  { id: 'joao-miguel', slug: 'joao-miguel', title: 'João Miguel', author: 'Rachel de Queiroz', originalYear: 1932, genre: 'romance', language: 'pt-BR' },
+  { id: 'dom-casmurro', slug: 'dom-casmurro', title: 'Dom Casmurro', author: 'Machado de Assis', originalYear: 1899, genre: 'romance', language: 'pt-BR' },
+  { id: 'nos-matamos-o-cao-tinhoso', slug: 'nos-matamos-o-cao-tinhoso', title: 'Nós Matamos o Cão Tinhoso!', author: 'Luís Bernardo Honwana', originalYear: 1964, genre: 'conto', language: 'pt-BR' },
+  { id: 'incidente-em-antares', slug: 'incidente-em-antares', title: 'Incidente em Antares', author: 'Erico Verissimo', originalYear: 1971, genre: 'romance', language: 'pt-BR' },
+  { id: 'direito-a-literatura', slug: 'direito-a-literatura', title: 'O Direito à Literatura', author: 'Antonio Candido', originalYear: 1988, genre: 'ensaio', language: 'pt-BR' },
+  { id: 'o-quinze', slug: 'o-quinze', title: 'O Quinze', author: 'Rachel de Queiroz', originalYear: 1930, genre: 'romance', language: 'pt-BR' },
+  { id: 'quarenta-dias', slug: 'quarenta-dias', title: 'Quarenta Dias', author: 'Maria Valéria Rezende', originalYear: 2014, genre: 'romance', language: 'pt-BR' },
+  { id: 'broqueis', slug: 'broqueis', title: 'Broquéis', author: 'Cruz e Sousa', originalYear: 1893, genre: 'poesia', language: 'pt-BR' },
+  { id: 'lesbia', slug: 'lesbia', title: 'Lésbia', author: 'Maria Benedita Bormann (Délia)', originalYear: 1890, genre: 'romance', language: 'pt-BR' },
+  { id: 'cha-do-principe', slug: 'cha-do-principe', title: 'Chá do Príncipe', author: 'Olinda Beja', genre: 'conto', language: 'pt-BR' },
+];
 
 export const SEED_EDITIONS: WorkEdition[] = [
   {
@@ -217,4 +235,51 @@ export const SEED_EXAM_REQUIREMENTS: ExamRequirement[] = [
   { id: 'bras-cubas-unicamp-2027', workId: 'bras-cubas', board: 'UNICAMP', examCycle: '2027', officialListUrl: UNICAMP_OFFICIAL_LIST_URL, officiallyVerifiedAt: VERIFIED_AT, requiredScope: 'obra completa', active: true },
   { id: 'funerais-da-mamae-grande-unicamp-2027', workId: 'funerais-da-mamae-grande', board: 'UNICAMP', examCycle: '2027', officialListUrl: UNICAMP_OFFICIAL_LIST_URL, officiallyVerifiedAt: VERIFIED_AT, requiredScope: '8 contos (obra completa; mapeamento de cada conto pendente na Fase 1)', active: true },
   { id: 'cancoes-escolhidas-14-letras-unicamp-2027', workId: 'cancoes-escolhidas-14-letras', board: 'UNICAMP', examCycle: '2027', officialListUrl: UNICAMP_OFFICIAL_LIST_URL, officiallyVerifiedAt: VERIFIED_AT, requiredScope: '14 letras: Viagem, Canto das Três Raças, Estrela da Terra, Mordaça, Na Volta que o Mundo Dá, Pesadelo, Vento Bravo, Evangelho, Cordilheira, Desenredo, Navio Fantasma, O Dia em que o Morro Descer e Não For Carnaval, Velho Arvoredo e Vontade de Chorar', active: true },
+  // --- Fuvest 2028 ---
+  { id: 'conselhos-a-minha-filha-fuvest-2028', workId: 'conselhos-a-minha-filha', board: 'FUVEST', examCycle: '2028', officialListUrl: FUVEST_OFFICIAL_LIST_URL, officiallyVerifiedAt: NEXT_CYCLES_VERIFIED_AT, requiredScope: 'obra completa', active: true },
+  { id: 'nebulosas-fuvest-2028', workId: 'nebulosas', board: 'FUVEST', examCycle: '2028', officialListUrl: FUVEST_OFFICIAL_LIST_URL, officiallyVerifiedAt: NEXT_CYCLES_VERIFIED_AT, requiredScope: 'obra completa', active: true },
+  { id: 'memorias-de-martha-fuvest-2028', workId: 'memorias-de-martha', board: 'FUVEST', examCycle: '2028', officialListUrl: FUVEST_OFFICIAL_LIST_URL, officiallyVerifiedAt: NEXT_CYCLES_VERIFIED_AT, requiredScope: 'obra completa', active: true },
+  { id: 'joao-miguel-fuvest-2028', workId: 'joao-miguel', board: 'FUVEST', examCycle: '2028', officialListUrl: FUVEST_OFFICIAL_LIST_URL, officiallyVerifiedAt: NEXT_CYCLES_VERIFIED_AT, requiredScope: 'obra completa', active: true },
+  { id: 'paixao-segundo-gh-fuvest-2028', workId: 'paixao-segundo-gh', board: 'FUVEST', examCycle: '2028', officialListUrl: FUVEST_OFFICIAL_LIST_URL, officiallyVerifiedAt: NEXT_CYCLES_VERIFIED_AT, requiredScope: 'obra completa', active: true },
+  { id: 'geografia-fuvest-2028', workId: 'geografia', board: 'FUVEST', examCycle: '2028', officialListUrl: FUVEST_OFFICIAL_LIST_URL, officiallyVerifiedAt: NEXT_CYCLES_VERIFIED_AT, requiredScope: 'obra completa', active: true },
+  { id: 'balada-de-amor-ao-vento-fuvest-2028', workId: 'balada-de-amor-ao-vento', board: 'FUVEST', examCycle: '2028', officialListUrl: FUVEST_OFFICIAL_LIST_URL, officiallyVerifiedAt: NEXT_CYCLES_VERIFIED_AT, requiredScope: 'obra completa', active: true },
+  { id: 'cancao-para-ninar-menino-grande-fuvest-2028', workId: 'cancao-para-ninar-menino-grande', board: 'FUVEST', examCycle: '2028', officialListUrl: FUVEST_OFFICIAL_LIST_URL, officiallyVerifiedAt: NEXT_CYCLES_VERIFIED_AT, requiredScope: 'obra completa', active: true },
+  { id: 'visao-das-plantas-fuvest-2028', workId: 'visao-das-plantas', board: 'FUVEST', examCycle: '2028', officialListUrl: FUVEST_OFFICIAL_LIST_URL, officiallyVerifiedAt: NEXT_CYCLES_VERIFIED_AT, requiredScope: 'obra completa', active: true },
+
+  // --- Unicamp/Comvest 2028 ---
+  { id: 'prosas-seguidas-de-odes-minimas-unicamp-2028', workId: 'prosas-seguidas-de-odes-minimas', board: 'UNICAMP', examCycle: '2028', officialListUrl: UNICAMP_OFFICIAL_LIST_URL, officiallyVerifiedAt: NEXT_CYCLES_VERIFIED_AT, requiredScope: 'obra completa', active: true },
+  { id: 'gonzaga-de-sa-unicamp-2028', workId: 'gonzaga-de-sa', board: 'UNICAMP', examCycle: '2028', officialListUrl: UNICAMP_OFFICIAL_LIST_URL, officiallyVerifiedAt: NEXT_CYCLES_VERIFIED_AT, requiredScope: 'obra completa', active: true },
+  { id: 'no-seu-pescoco-unicamp-2028', workId: 'no-seu-pescoco', board: 'UNICAMP', examCycle: '2028', officialListUrl: UNICAMP_OFFICIAL_LIST_URL, officiallyVerifiedAt: NEXT_CYCLES_VERIFIED_AT, requiredScope: 'obra completa', active: true },
+  { id: 'bras-cubas-unicamp-2028', workId: 'bras-cubas', board: 'UNICAMP', examCycle: '2028', officialListUrl: UNICAMP_OFFICIAL_LIST_URL, officiallyVerifiedAt: NEXT_CYCLES_VERIFIED_AT, requiredScope: 'obra completa', active: true },
+  { id: 'cancoes-escolhidas-14-letras-unicamp-2028', workId: 'cancoes-escolhidas-14-letras', board: 'UNICAMP', examCycle: '2028', officialListUrl: UNICAMP_OFFICIAL_LIST_URL, officiallyVerifiedAt: NEXT_CYCLES_VERIFIED_AT, requiredScope: '14 letras: Viagem, Canto das Três Raças, Estrela da Terra, Mordaça, Na Volta que o Mundo Dá, Pesadelo, Vento Bravo, Evangelho, Cordilheira, Desenredo, Navio Fantasma, O Dia em que o Morro Descer e Não For Carnaval, Velho Arvoredo e Vontade de Chorar', active: true },
+  { id: 'funerais-da-mamae-grande-unicamp-2028', workId: 'funerais-da-mamae-grande', board: 'UNICAMP', examCycle: '2028', officialListUrl: UNICAMP_OFFICIAL_LIST_URL, officiallyVerifiedAt: NEXT_CYCLES_VERIFIED_AT, requiredScope: '8 contos (obra completa; mapeamento de cada conto pendente na Fase 1)', active: true },
+  { id: 'direito-a-literatura-unicamp-2028', workId: 'direito-a-literatura', board: 'UNICAMP', examCycle: '2028', officialListUrl: UNICAMP_OFFICIAL_LIST_URL, officiallyVerifiedAt: NEXT_CYCLES_VERIFIED_AT, requiredScope: 'ensaio "O direito à literatura", do livro Vários Escritos', active: true },
+  { id: 'o-quinze-unicamp-2028', workId: 'o-quinze', board: 'UNICAMP', examCycle: '2028', officialListUrl: UNICAMP_OFFICIAL_LIST_URL, officiallyVerifiedAt: NEXT_CYCLES_VERIFIED_AT, requiredScope: 'obra completa', active: true },
+  { id: 'quarenta-dias-unicamp-2028', workId: 'quarenta-dias', board: 'UNICAMP', examCycle: '2028', officialListUrl: UNICAMP_OFFICIAL_LIST_URL, officiallyVerifiedAt: NEXT_CYCLES_VERIFIED_AT, requiredScope: 'obra completa', active: true },
+
+  // --- Fuvest 2029 ---
+  { id: 'conselhos-a-minha-filha-fuvest-2029', workId: 'conselhos-a-minha-filha', board: 'FUVEST', examCycle: '2029', officialListUrl: FUVEST_OFFICIAL_LIST_URL, officiallyVerifiedAt: NEXT_CYCLES_VERIFIED_AT, requiredScope: 'obra completa', active: true },
+  { id: 'nebulosas-fuvest-2029', workId: 'nebulosas', board: 'FUVEST', examCycle: '2029', officialListUrl: FUVEST_OFFICIAL_LIST_URL, officiallyVerifiedAt: NEXT_CYCLES_VERIFIED_AT, requiredScope: 'obra completa', active: true },
+  { id: 'dom-casmurro-fuvest-2029', workId: 'dom-casmurro', board: 'FUVEST', examCycle: '2029', officialListUrl: FUVEST_OFFICIAL_LIST_URL, officiallyVerifiedAt: NEXT_CYCLES_VERIFIED_AT, requiredScope: 'obra completa', active: true },
+  { id: 'joao-miguel-fuvest-2029', workId: 'joao-miguel', board: 'FUVEST', examCycle: '2029', officialListUrl: FUVEST_OFFICIAL_LIST_URL, officiallyVerifiedAt: NEXT_CYCLES_VERIFIED_AT, requiredScope: 'obra completa', active: true },
+  { id: 'nos-matamos-o-cao-tinhoso-fuvest-2029', workId: 'nos-matamos-o-cao-tinhoso', board: 'FUVEST', examCycle: '2029', officialListUrl: FUVEST_OFFICIAL_LIST_URL, officiallyVerifiedAt: NEXT_CYCLES_VERIFIED_AT, requiredScope: 'obra completa', active: true },
+  { id: 'geografia-fuvest-2029', workId: 'geografia', board: 'FUVEST', examCycle: '2029', officialListUrl: FUVEST_OFFICIAL_LIST_URL, officiallyVerifiedAt: NEXT_CYCLES_VERIFIED_AT, requiredScope: 'obra completa', active: true },
+  { id: 'incidente-em-antares-fuvest-2029', workId: 'incidente-em-antares', board: 'FUVEST', examCycle: '2029', officialListUrl: FUVEST_OFFICIAL_LIST_URL, officiallyVerifiedAt: NEXT_CYCLES_VERIFIED_AT, requiredScope: 'obra completa', active: true },
+  { id: 'cancao-para-ninar-menino-grande-fuvest-2029', workId: 'cancao-para-ninar-menino-grande', board: 'FUVEST', examCycle: '2029', officialListUrl: FUVEST_OFFICIAL_LIST_URL, officiallyVerifiedAt: NEXT_CYCLES_VERIFIED_AT, requiredScope: 'obra completa', active: true },
+  { id: 'visao-das-plantas-fuvest-2029', workId: 'visao-das-plantas', board: 'FUVEST', examCycle: '2029', officialListUrl: FUVEST_OFFICIAL_LIST_URL, officiallyVerifiedAt: NEXT_CYCLES_VERIFIED_AT, requiredScope: 'obra completa', active: true },
+
+  // --- Unicamp/Comvest 2029 ---
+  { id: 'bras-cubas-unicamp-2029', workId: 'bras-cubas', board: 'UNICAMP', examCycle: '2029', officialListUrl: UNICAMP_OFFICIAL_LIST_URL, officiallyVerifiedAt: NEXT_CYCLES_VERIFIED_AT, requiredScope: 'obra completa', active: true },
+  { id: 'cancoes-escolhidas-14-letras-unicamp-2029', workId: 'cancoes-escolhidas-14-letras', board: 'UNICAMP', examCycle: '2029', officialListUrl: UNICAMP_OFFICIAL_LIST_URL, officiallyVerifiedAt: NEXT_CYCLES_VERIFIED_AT, requiredScope: '14 letras: Viagem, Canto das Três Raças, Estrela da Terra, Mordaça, Na Volta que o Mundo Dá, Pesadelo, Vento Bravo, Evangelho, Cordilheira, Desenredo, Navio Fantasma, O Dia em que o Morro Descer e Não For Carnaval, Velho Arvoredo e Vontade de Chorar', active: true },
+  { id: 'funerais-da-mamae-grande-unicamp-2029', workId: 'funerais-da-mamae-grande', board: 'UNICAMP', examCycle: '2029', officialListUrl: UNICAMP_OFFICIAL_LIST_URL, officiallyVerifiedAt: NEXT_CYCLES_VERIFIED_AT, requiredScope: '8 contos (obra completa; mapeamento de cada conto pendente na Fase 1)', active: true },
+  { id: 'direito-a-literatura-unicamp-2029', workId: 'direito-a-literatura', board: 'UNICAMP', examCycle: '2029', officialListUrl: UNICAMP_OFFICIAL_LIST_URL, officiallyVerifiedAt: NEXT_CYCLES_VERIFIED_AT, requiredScope: 'ensaio "O direito à literatura", do livro Vários Escritos', active: true },
+  { id: 'o-quinze-unicamp-2029', workId: 'o-quinze', board: 'UNICAMP', examCycle: '2029', officialListUrl: UNICAMP_OFFICIAL_LIST_URL, officiallyVerifiedAt: NEXT_CYCLES_VERIFIED_AT, requiredScope: 'obra completa', active: true },
+  { id: 'quarenta-dias-unicamp-2029', workId: 'quarenta-dias', board: 'UNICAMP', examCycle: '2029', officialListUrl: UNICAMP_OFFICIAL_LIST_URL, officiallyVerifiedAt: NEXT_CYCLES_VERIFIED_AT, requiredScope: 'obra completa', active: true },
+  { id: 'broqueis-unicamp-2029', workId: 'broqueis', board: 'UNICAMP', examCycle: '2029', officialListUrl: UNICAMP_OFFICIAL_LIST_URL, officiallyVerifiedAt: NEXT_CYCLES_VERIFIED_AT, requiredScope: 'obra completa', active: true },
+  { id: 'lesbia-unicamp-2029', workId: 'lesbia', board: 'UNICAMP', examCycle: '2029', officialListUrl: UNICAMP_OFFICIAL_LIST_URL, officiallyVerifiedAt: NEXT_CYCLES_VERIFIED_AT, requiredScope: 'obra completa', active: true },
+  { id: 'cha-do-principe-unicamp-2029', workId: 'cha-do-principe', board: 'UNICAMP', examCycle: '2029', officialListUrl: UNICAMP_OFFICIAL_LIST_URL, officiallyVerifiedAt: NEXT_CYCLES_VERIFIED_AT, requiredScope: 'obra completa', active: true },
 ];
+
+// O que a rota de semeadura grava: as obras com edição auditada e as que
+// só entram nos ciclos 2028/2029, ainda sem material.
+export const ALL_SEED_WORKS: LiteraryWork[] = [...SEED_WORKS, ...PENDING_MATERIAL_WORKS];

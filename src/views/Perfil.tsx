@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { useUserProfile } from '../hooks/useUserProfile';
+import { KNOWN_EXAM_CYCLES, resolveExamCycle } from '../lib/examCycle';
 import { useStudentGoals } from '../hooks/useStudentGoals';
 import { useAuth } from '../context/AuthContext';
 import { disableReviewReminders, enableReviewReminders, getCurrentPushSubscription, isPushSupported, needsIosHomeScreenInstall } from '../lib/push';
@@ -118,6 +119,12 @@ export default function Perfil() {
     }
   };
 
+  const chooseExamYear = (year: string) => {
+    void flashSaved(updateProfile((prev) => ({ ...prev, targetExamYear: year })));
+  };
+
+  const currentExamYear = resolveExamCycle(profile.targetExamYear);
+
   const toggleExam = (exam: string) => {
     void flashSaved(updateProfile((prev) => ({ ...prev, targetExams: toggleItem(prev.targetExams, exam) })));
   };
@@ -227,6 +234,27 @@ export default function Perfil() {
             })}
           </div>
           <p className="text-xs text-[var(--dim)] mt-1">Muda as bancas em destaque, os pesos da UFMS e o foco das respostas do CRIVO.</p>
+        </div>
+
+        <div>
+          <p className="text-xs font-semibold text-[var(--text)] mb-1.5">Ano do vestibular</p>
+          <div className="flex flex-wrap gap-1.5">
+            {KNOWN_EXAM_CYCLES.map((year) => {
+              const active = currentExamYear === year;
+              return (
+                <button
+                  key={year}
+                  aria-pressed={active}
+                  onClick={() => chooseExamYear(year)}
+                  className="px-3 py-1 rounded-full text-xs font-semibold border border-[var(--line)] bg-[var(--surface2)] text-[var(--text)] transition-colors"
+                  style={active ? { backgroundColor: 'var(--action-primary)', color: 'var(--text-inverse)', borderColor: 'var(--action-primary)' } : undefined}
+                >
+                  {year}
+                </button>
+              );
+            })}
+          </div>
+          <p className="text-xs text-[var(--dim)] mt-1">Define a lista de obras obrigatórias da Fuvest e da Unicamp que aparece para você.</p>
         </div>
 
         <div>
