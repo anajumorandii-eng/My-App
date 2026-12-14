@@ -34,6 +34,7 @@ export const OBRA_DECK_CYCLES: Record<string, readonly ExamCycle[]> = {
   'Vida e Morte de M.J. Gonzaga de Sá': ['2027', '2028'],
   'Quarenta Dias': ['2028', '2029'],
   'Lésbia': ['2029'],
+  'Chá do Príncipe': ['2029'],
 };
 
 /** Obras do baralho cobradas no ciclo; as de listas antigas ficam de fora. */

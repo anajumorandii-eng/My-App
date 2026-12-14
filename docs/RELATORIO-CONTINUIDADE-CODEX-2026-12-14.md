@@ -76,8 +76,8 @@ seguidas de odes mínimas e Gonzaga de Sá (a partir dos dossiês do app), mais
 Conselhos à minha filha, Lésbia, Quarenta dias e João Miguel (a partir de
 artigos acadêmicos sobre as obras), 20 cada. Os de Conselhos à minha filha foram
 reescritos depois a partir do texto integral (edição gratuita da Câmara dos
-Deputados, 2026, Coleção Vozes Femininas). Falta Chá do príncipe: as fontes
-abertas não trazem os títulos nem o enredo dos contos. Faça com o livro em mãos. Confira cada fato na obra: não escreva cartão de obra que não leu.
+Deputados, 2026, Coleção Vozes Femininas). Chá do príncipe ganhou 20 cartões escritos a partir da leitura
+do livro (edição Ímã, 2021). Todas as oito obras novas foram conferidas no texto. Confira cada fato na obra: não escreva cartão de obra que não leu.
 
 - **Onde estão:** os flashcards de obras vêm de `public/flashcards/obras.json`
   (`loadObraFlashcards`, em `src/lib/flashcardContent.ts`). Formato de cada
