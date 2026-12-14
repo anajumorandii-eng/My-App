@@ -1,8 +1,9 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { collection, deleteDoc, doc, getDocs, writeBatch } from 'firebase/firestore';
+import { collection, deleteDoc, doc, getDoc, getDocs, setDoc, writeBatch } from 'firebase/firestore';
 import { useAuth } from '../context/AuthContext';
 import { db } from '../lib/firestore';
-import { encodePage, parseNotebook, parseNotebooks, parsePage, type Notebook } from '../lib/notebooks';
+import { assetsInUse, encodePage, newId, parseNotebook, parseNotebooks, parsePage, type Notebook } from '../lib/notebooks';
+import { deleteLocalAsset, getLocalAsset, putLocalAsset } from '../lib/notebookAssets';
 
 // O caderno vive primeiro no navegador: escrever à mão não pode esperar a
 // rede a cada traço. Com conta, cada página também vai para
@@ -62,6 +63,9 @@ export function useNotebooks() {
   const [loading, setLoading] = useState(Boolean(uid));
   const [warning, setWarning] = useState<string | null>(null);
   const pending = useRef(new Map<string, Job>());
+  // Imagens ainda não enviadas: { nbId, id }. Vão antes das páginas no flush,
+  // para nenhuma página na nuvem apontar para um asset que lá não existe.
+  const pendingAssets = useRef(new Map<string, { nbId: string; id: string }>());
   const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
   const latest = useRef(notebooks);
   latest.current = notebooks;
@@ -104,10 +108,24 @@ export function useNotebooks() {
 
   const flush = useCallback(async () => {
     timer.current = null;
-    if (!uid) { pending.current.clear(); return; }
+    if (!uid) { pending.current.clear(); pendingAssets.current.clear(); return; }
+    let failed = false;
+    for (const [k, a] of [...pendingAssets.current]) {
+      const data = await getLocalAsset(uid, a.id);
+      if (!data) { pendingAssets.current.delete(k); continue; }
+      try {
+        await setDoc(doc(db, 'users', uid, 'notebooks', a.nbId, 'assets', a.id), { data });
+        pendingAssets.current.delete(k);
+      } catch { failed = true; }
+    }
+    // Sem as imagens na nuvem, as páginas esperam: subir só a página deixaria
+    // outro aparelho com um quadro vazio no lugar da imagem.
+    if (failed) {
+      setWarning('Não consegui enviar a última alteração para a nuvem; ela continua salva neste aparelho e será reenviada.');
+      return;
+    }
     const jobs = [...pending.current.values()];
     pending.current.clear();
-    let failed = false;
     for (const job of jobs) {
       try {
         const base = doc(db, 'users', uid, 'notebooks', job.nb.id);
@@ -161,8 +179,32 @@ export function useNotebooks() {
     schedule();
   }, [uid, schedule]);
 
+  /** Guarda o conteúdo de uma imagem e devolve o id que a página referencia. */
+  const addAsset = useCallback(async (nbId: string, data: string) => {
+    const id = newId('as');
+    const ok = await putLocalAsset(uid, id, data);
+    if (!ok && !uid) setWarning('Este navegador não deixou guardar a imagem. Entre na sua conta para guardá-la na nuvem.');
+    if (uid) { pendingAssets.current.set(`${nbId}/${id}`, { nbId, id }); schedule(); }
+    return id;
+  }, [uid, schedule]);
+
+  const loadAsset = useCallback(async (nbId: string, id: string) => {
+    const local = await getLocalAsset(uid, id);
+    if (local || !uid) return local;
+    try {
+      const snap = await getDoc(doc(db, 'users', uid, 'notebooks', nbId, 'assets', id));
+      const data = snap.data()?.data;
+      if (typeof data !== 'string') return null;
+      await putLocalAsset(uid, id, data);
+      return data;
+    } catch {
+      return null;
+    }
+  }, [uid]);
+
   const remove = useCallback(async (id: string) => {
     const target = latest.current.find((n) => n.id === id);
+    if (target) for (const a of assetsInUse(target)) { void deleteLocalAsset(uid, a); pendingAssets.current.delete(`${id}/${a}`); }
     const next = latest.current.filter((n) => n.id !== id);
     setNotebooks(next);
     writeLocal(uid, next);
@@ -171,12 +213,14 @@ export function useNotebooks() {
     try {
       const base = doc(db, 'users', uid, 'notebooks', id);
       await Promise.all(target.pages.map((p) => deleteDoc(doc(base, 'pages', p.id))));
+      const assets = await getDocs(collection(base, 'assets'));
+      await Promise.all(assets.docs.map((a) => deleteDoc(a.ref)));
       await deleteDoc(base);
     } catch {
       setWarning('Não consegui apagar o caderno na nuvem agora.');
     }
   }, [uid]);
 
-  return { notebooks, loading, warning, save, remove, flush, signedIn: Boolean(uid) };
+  return { notebooks, loading, warning, save, remove, flush, addAsset, loadAsset, signedIn: Boolean(uid) };
 }
 

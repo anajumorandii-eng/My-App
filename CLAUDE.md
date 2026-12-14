@@ -526,6 +526,13 @@ módulo puro em `node:test`.
 - A criação segue o fluxo pedido pela Ana Júlia a partir do GoodNotes: menu
   Novo (caderno ou nota rápida) e diálogo com prévia de capa e papel. Na folha
   escura a caneta começa branca, porque preto sobre escuro não aparece.
+- **Importar PDF e inserir imagem.** Cada folha do PDF vira uma página com a
+  imagem por baixo da tinta (`background`); imagem colada é `images[]`, movida
+  e redimensionada pelo laço. O conteúdo fica fora da página: IndexedDB
+  (`crivo-notebook-assets`) no aparelho e `notebooks/{id}/assets/{assetId}`
+  na nuvem, comprimido até caber em 900 mil caracteres. No localStorage um PDF
+  de vinte folhas já estouraria os ~5 MB. O envio sobe os assets antes das
+  páginas, para nenhuma página na nuvem apontar para imagem que lá não existe.
 - Local primeiro: `crivo-notebooks-v1:<uid|local>` no `localStorage`. A chave
   leva o uid para quem troca de conta não abrir cadernos alheios.
 
