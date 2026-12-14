@@ -2,21 +2,14 @@
   "schema_version": 1,
   "repository": "anajumorandii-eng/My-App",
   "branch": "main",
-  "source_commit": "d661b8bbb876ea96187a5f64ef698e9186bd742f",
-  "generated_at_utc": "2026-12-14T01:32:09Z",
+  "source_commit": "5127db99cfcc6386ecb7e85df8813ef9c359f5b6",
+  "generated_at_utc": "2026-12-14T01:38:17Z",
   "changed_files": [
-    "server/literary/literaryAdminRoutes.test.ts",
-    "server/literary/literaryAdminRoutes.ts",
-    "server/literary/seedCatalog.test.ts",
-    "server/literary/seedCatalog.ts",
-    "src/lib/examCycle.test.ts",
-    "src/lib/examCycle.ts",
-    "src/types.ts",
-    "src/views/AdminObras.tsx",
-    "src/views/ObraDetalhe.tsx",
-    "src/views/Obras.cycle.test.tsx",
-    "src/views/Obras.tsx",
-    "src/views/Perfil.tsx"
+    "CLAUDE.md",
+    "src/features/availability/routineDay.test.ts",
+    "src/features/availability/routineDay.ts",
+    "src/views/Revisoes.rotina.test.tsx",
+    "src/views/Revisoes.tsx"
   ],
   "next_session": {
     "mode": "delta-only",
