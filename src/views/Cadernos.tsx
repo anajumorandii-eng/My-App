@@ -379,7 +379,9 @@ function useCoverIllustration(store: ReturnType<typeof useNotebooks>) {
     try {
       const response = await fetch(apiUrl('/api/cover-illustrations'), {
         method: 'POST', headers: { ...(await authHeaders()), 'Content-Type': 'application/json' },
-        body: JSON.stringify(notebookCoverContext(nb)), signal: AbortSignal.timeout(160_000),
+        // Edição nova a cada pedido: o servidor exige UUID (o id nb_… dava 400)
+        // e "Nova capa" precisa de outra cena, não da mesma.
+        body: JSON.stringify({ ...notebookCoverContext(nb), edition: crypto.randomUUID() }), signal: AbortSignal.timeout(160_000),
       });
       const data = await response.json().catch(() => ({}));
       if (!response.ok) throw new Error(response.status === 429 ? 'O limite de capas foi atingido. Tente de novo em alguns minutos.' : 'O serviço de ilustração falhou.');

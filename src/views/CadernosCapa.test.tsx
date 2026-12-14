@@ -41,6 +41,9 @@ it('a capa do caderno é ilustrada pelo serviço das capas de PDF, com matéria 
   fireEvent.click(screen.getByRole('button', { name: 'Criar e abrir' }));
   await waitFor(() => expect(posts).toHaveLength(1));
   expect(posts[0]).toMatchObject({ subject: 'Biologia', topic: 'Genética mendeliana' });
+  // O servidor só aceita edição em formato UUID (validateCoverContext); o id
+  // do caderno (nb_…) dava 400 em toda capa pedida.
+  expect((posts[0] as { edition?: string }).edition).toMatch(/^[a-f0-9]{8}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{12}$/i);
   await waitFor(() => {
     const nb = parseNotebooks(JSON.parse(localStorage.getItem(`${NOTEBOOKS_KEY}:u1`) ?? '[]'))[0];
     expect(nb?.coverArt).toMatch(/^as_/);
