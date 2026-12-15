@@ -267,3 +267,22 @@ export function touchMayDraw(state: { penOnly: boolean; penSeen: boolean; penDow
   if (state.penOnly || state.penSeen || state.penDown) return false;
   return !looksLikePalm(contact);
 }
+
+/** Janela depois de a ponta subir em que a mão ainda está apoiada na folha. */
+export const PEN_REST_MS = 600;
+
+/**
+ * Decide se um toque que não risca pode rolar a folha. A rolagem nativa
+ * (`touch-action: pan`) foi descartada: a palma apoiada rolava a página
+ * debaixo da caneta, e o navegador não deixa cancelar uma rolagem já
+ * iniciada. Aqui só rola um dedo sozinho, fino, sem caneta na folha nem
+ * logo depois dela.
+ */
+export function touchMayScroll(
+  state: { penDown: boolean; msSincePen: number; otherTouches: number },
+  contact: { pointerType: string; width?: number; height?: number },
+): boolean {
+  if (contact.pointerType !== 'touch') return false;
+  if (state.penDown || state.msSincePen < PEN_REST_MS || state.otherTouches > 0) return false;
+  return !looksLikePalm(contact);
+}
