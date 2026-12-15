@@ -41,7 +41,7 @@ Célula somática humana: $2n = 46$ (44 autossomos + XX ou XY). Na **meiose I** 
       { tex: md`P(A \text{ e } B) = P(A)\cdot P(B)`, meaning: md`Eventos independentes: um gene e outro, ou um gene e o sexo.` },
     ],
     applications: [
-      md`**Heredogramas de doenças**: AME (2026), hipercolesterolemia familiar (2025), anemia falciforme (2024) usam a mesma leitura de homozigoto recessivo.`,
+      md`**Heredogramas de doenças**: AME (2026) e anemia falciforme (2024) são autossômicas recessivas (só o homozigoto $aa$ é afetado); a hipercolesterolemia familiar (2025) é autossômica **dominante**: o heterozigoto já tem metade dos receptores de LDL e é afetado, e o homozigoto tem a forma grave.`,
       md`**Biotecnologia**: identificar parentesco por Y ou DNA mitocondrial.`,
       md`**Matemática do 2º dia**: a probabilidade é a mesma regra do produto das questões 16 a 20.`,
       md`**Evolução**: frequência de alelo que dá vantagem (falciforme e malária).`,
