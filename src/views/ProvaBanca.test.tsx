@@ -66,11 +66,11 @@ const renderAt = (path: string) => render(
 it('lista as bancas com a de estratégia completa primeiro', () => {
   renderAt('/provas');
   const links = screen.getAllByRole('link', { name: /^Abrir / });
-  // Fuvest, UFMS e Famerp têm estratégia; entre elas, vem antes a prova mais próxima.
-  expect(links.slice(0, 3).map((l) => l.getAttribute('aria-label') ?? l.textContent)).toEqual(
-    expect.arrayContaining([expect.stringContaining('Fuvest'), expect.stringContaining('UFMS'), expect.stringContaining('Famerp')]),
+  // Unifesp, Fuvest, UFMS e Famerp têm estratégia; entre elas, vem antes a prova mais próxima.
+  expect(links.slice(0, 4).map((l) => l.getAttribute('aria-label') ?? l.textContent)).toEqual(
+    expect.arrayContaining([expect.stringContaining('Unifesp'), expect.stringContaining('Fuvest'), expect.stringContaining('UFMS'), expect.stringContaining('Famerp')]),
   );
-  for (const link of links.slice(0, 3)) expect(within(link).getByText('Estratégia completa')).toBeInTheDocument();
+  for (const link of links.slice(0, 4)) expect(within(link).getByText('Estratégia completa')).toBeInTheDocument();
   const famerp = screen.getByRole('link', { name: 'Abrir Famerp' });
   expect(within(famerp).getByText('3 provas para simulado')).toBeInTheDocument();
 });

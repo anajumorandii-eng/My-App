@@ -649,7 +649,172 @@ const fuvest: ExamPlaybook = {
   ],
 };
 
-export const examPlaybooks: ExamPlaybook[] = [famerp, ufms, fuvest];
+// Unifesp: escrita a partir das objetivas do 1º dia no banco (2022–2026, 125
+// questões de Português e Inglês) e das 120 discursivas do 2º dia lidas nas
+// provas de 2021 a 2026 (ver src/data/examTheory/unifesp/provas.ts).
+const unifesp: ExamPlaybook = {
+  board: 'Unifesp',
+  thesis: 'Na Unifesp a prova de Medicina é decidida no 2º dia: 20 discursivas de Biologia, Química, Física e Matemática, cinco de cada, em ordem fixa. O 1º dia (Português, Inglês e redação) é de leitura fina: quem lê com método não perde ponto ali.',
+  structure: [
+    '1º dia: 25 objetivas (15 de Português, com Literatura, e 10 de Inglês) e a redação dissertativo-argumentativa.',
+    '2º dia: 20 discursivas em ordem fixa — 1 a 5 Biologia, 6 a 10 Química, 11 a 15 Física, 16 a 20 Matemática —, em 4 horas.',
+    'Nas discursivas, a resolução precisa estar no espaço de resposta: resultado sem conta não recebe nota cheia.',
+    'Português vem em blocos: um poema, crônica ou ensaio sustenta 4 a 6 questões de leitura, figura de linguagem, pronome e formação de palavras.',
+  ],
+  examDays: [
+    {
+      label: '1º dia — Português, Inglês e redação',
+      plan: [
+        { title: 'Perguntas antes do texto', text: 'Cada texto vale várias questões. Leia as perguntas, marque o trecho citado e só então leia o texto: a Unifesp sempre indica a linha ou o verso.' },
+        { title: 'Use a definição do enunciado', text: 'Expletiva, derivação imprópria, paradoxo: a banca costuma definir o termo no próprio enunciado. Aplique a definição alternativa por alternativa.' },
+        { title: 'Inglês em ordem de parágrafo', text: 'As 10 questões seguem a ordem do texto. Para vocabulário e conectivo, substitua no trecho; para propósito, escolha o que cobre o texto inteiro.' },
+        { title: 'Redação com tempo reservado', text: 'Com só 25 objetivas, sobra tempo: reserve pelo menos 1h30 para rascunho e passar a limpo.' },
+      ],
+    },
+    {
+      label: '2º dia — 20 discursivas',
+      plan: [
+        { title: '12 minutos por questão', text: 'Quatro horas para vinte questões dá 12 minutos cada. Comece pela matéria em que você é mais rápida, mas responda na folha certa: a ordem é fixa.' },
+        { title: 'Conta completa no espaço', text: 'Fórmula, substituição com unidades e resultado com unidade. O espaço é limitado: rascunhe antes, passe só o essencial.' },
+        { title: 'Termo técnico e porquê', text: 'Em Biologia e Química, nomeie o processo e diga o mecanismo em uma frase. Nomear sem explicar vale metade.' },
+        { title: 'Nenhum item em branco', text: 'A nota é por item. O item (a) costuma ser conceitual e rápido: garanta-o antes de travar no (b).' },
+      ],
+    },
+  ],
+  subjects: [
+    {
+      subject: 'Português',
+      howItCharges: [
+        'Figuras de linguagem é o capítulo campeão: paradoxo, hipérbole, personificação e expressão expletiva em sonetos de Camões, Bocage e Machado.',
+        'Formação de palavras cai todo ano: sentido de prefixo, sufixo afetivo e derivação imprópria.',
+        'Pronomes (referência de lhe, se, que), orações adverbiais (concessão, causa, condição) e tipos de discurso completam a gramática.',
+        'Literatura vem pelo texto: Machado de Assis (crônica e poema), Camões, poesia árcade.',
+      ],
+      method: [
+        { title: 'Teste de substituição', text: 'Pronome: troque pelo referente. Conjunção: troque por "embora", "porque", "se". Expletiva: retire e veja se a frase continua.' },
+        { title: 'Separe autor e personagem', text: 'Na crônica e no poema, pergunte quem fala e com que ironia.' },
+      ],
+      traps: [
+        { trap: 'Marcar antítese quando se pede paradoxo.', fix: 'Paradoxo é contradição no mesmo referente.' },
+        { trap: '"Posto que" sempre concessivo.', fix: 'A Unifesp já cobrou com sentido de causa: decida pelo contexto.' },
+      ],
+    },
+    {
+      subject: 'Inglês',
+      howItCharges: [
+        'Dois textos de imprensa (BBC, The Economist, The Conversation) com 10 questões: propósito, informação, vocabulário em contexto, conectivo e referência.',
+        'Cartuns em inglês aparecem também nas questões de Português.',
+      ],
+      method: [
+        { title: 'Conectivos de cor', text: 'yet = no entanto; though = embora; despite = apesar de; as = porque (às vezes); unless = a menos que.' },
+        { title: 'Gráfico com o dedo no eixo', text: 'Leia os dois pontos que a alternativa compara antes de decidir.' },
+      ],
+      traps: [
+        { trap: 'Propósito que descreve só um parágrafo.', fix: 'O propósito cobre o texto todo.' },
+        { trap: 'Falsos cognatos (actually, eventually).', fix: 'Na verdade; por fim.' },
+      ],
+    },
+    {
+      subject: 'Biologia',
+      howItCharges: [
+        'Cinco discursivas abrindo o 2º dia, sempre a partir de caso real: vírus oncolítico, javaporco, splicing na AME, vitamina D.',
+        'Genética e biologia molecular, ecologia, fisiologia humana e saúde se revezam; plantas e evolução aparecem quase todo ano.',
+      ],
+      method: [
+        { title: 'Processo, estrutura, consequência', text: 'Diga qual processo explica o caso, onde ocorre e o que muda no organismo.' },
+        { title: 'Genética com letras', text: 'Monte genótipos e cruzamento antes de qualquer probabilidade.' },
+      ],
+      traps: [
+        { trap: 'Resposta lamarckista em evolução.', fix: 'A variação existia antes e foi selecionada.' },
+        { trap: 'Soro estimula anticorpos.', fix: 'Soro é anticorpo pronto; vacina estimula memória.' },
+      ],
+      discursive: {
+        recurring: ['Genética e biologia molecular', 'Ecologia', 'Citologia', 'Fisiologia humana', 'Saúde e parasitoses', 'Plantas e evolução'],
+        checklist: ['Nomeou o processo?', 'Explicou o mecanismo em uma frase?', 'Fechou com a consequência?'],
+      },
+    },
+    {
+      subject: 'Química',
+      howItCharges: [
+        'Equilíbrio e termoquímica, equilíbrio iônico (pH, Kps), estequiometria e orgânica (funções, isomeria, reações) caem todo ano.',
+        'Soluções, eletroquímica e radioatividade se revezam; estrutura e ligações aparecem como item (a).',
+      ],
+      method: [
+        { title: 'Equação balanceada primeiro', text: 'Toda conta parte dela.' },
+        { title: 'Le Chatelier com o porquê', text: 'Diga para onde desloca e qual perturbação o equilíbrio compensa.' },
+      ],
+      traps: [
+        { trap: 'Esquecer o expoente do coeficiente no Kps e no Kc.', fix: 'Cada concentração é elevada ao seu coeficiente.' },
+        { trap: 'Isomeria sem justificar.', fix: 'Aponte o carbono quiral ou a dupla com ligantes diferentes.' },
+      ],
+      discursive: {
+        recurring: ['Equilíbrio e termoquímica', 'Equilíbrio iônico', 'Estequiometria', 'Orgânica', 'Soluções', 'Eletroquímica e radioatividade'],
+        checklist: ['Equação balanceada?', 'Unidades em cada passo?', 'Justificou deslocamento ou isomeria?'],
+      },
+    },
+    {
+      subject: 'Física',
+      howItCharges: [
+        'Mecânica (cinemática, dinâmica, energia) cai todo ano; estática, hidrostática, gases, calor, ondas, óptica e eletricidade se revezam.',
+        'Os itens são contas curtas com contexto do cotidiano ou médico.',
+      ],
+      method: [
+        { title: 'Desenho e forças', text: 'Faça o diagrama de corpo livre antes de escrever a equação.' },
+        { title: 'Fórmula antes do número', text: 'Escreva a lei, substitua com unidade, confira a ordem de grandeza.' },
+      ],
+      traps: [
+        { trap: 'Temperatura em °C nas leis dos gases.', fix: 'Use kelvin.' },
+        { trap: 'Resistores em paralelo somados direto.', fix: 'Some os inversos.' },
+      ],
+      discursive: {
+        recurring: ['Mecânica', 'Estática e hidrostática', 'Gases', 'Calorimetria', 'Ondas', 'Óptica', 'Eletricidade'],
+        checklist: ['Desenhou?', 'Unidade no SI?', 'Resultado com unidade?'],
+      },
+    },
+    {
+      subject: 'Matemática',
+      howItCharges: [
+        'Fecha o 2º dia com 5 discursivas: probabilidade e contagem, geometria plana e espacial, analítica, funções e aritmética (porcentagem, progressões).',
+        'Cada questão tem dois itens; o (a) costuma ser direto.',
+      ],
+      method: [
+        { title: 'Mostre o raciocínio', text: 'Em contagem, diga o que cada fator conta; em geometria, faça a figura com as medidas.' },
+        { title: 'Confira com caso pequeno', text: 'Teste a fórmula com números simples antes de aplicar.' },
+      ],
+      traps: [
+        { trap: 'Contar ordem quando ela não importa.', fix: 'Pergunte se trocar dois elementos gera outro caso.' },
+        { trap: 'Porcentagens sucessivas somadas.', fix: 'Multiplique os fatores.' },
+      ],
+      discursive: {
+        recurring: ['Probabilidade e contagem', 'Geometria plana', 'Geometria espacial', 'Geometria analítica', 'Funções', 'Aritmética'],
+        checklist: ['Resolução no espaço?', 'Cada fator explicado?', 'Resposta final destacada?'],
+      },
+    },
+  ],
+  discursive: {
+    scoring: 'Cada discursiva é corrigida por item. Resultado sem resolução não recebe nota cheia, e a resolução precisa estar no espaço de resposta.',
+    protocol: [
+      { title: 'Sublinhe o verbo de comando', text: 'Cite, explique, justifique, calcule: cada um pede uma coisa diferente.' },
+      { title: 'Item por item', text: 'Escreva "a)" e "b)" separados e responda tudo o que cada item pede.' },
+      { title: 'Conta completa', text: 'Fórmula, substituição com unidade, resultado com unidade.' },
+      { title: 'Termo técnico e porquê', text: 'Nomear sem justificar vale metade.' },
+    ],
+    lostPoints: [
+      'Resposta só com o número final.',
+      'Item em branco.',
+      'Resolução fora do espaço.',
+      'Equação sem balancear e resultado sem unidade.',
+    ],
+  },
+  essay: [
+    'Temas em forma de pergunta ou dilema ("Derrubar monumentos?", "É possível conciliar mérito e bem comum?"): a tese responde.',
+    'Quatro parágrafos: introdução com tese, dois desenvolvimentos com razões diferentes, conclusão.',
+    'Coletânea como apoio, sem cópia; proposta de intervenção não é exigida.',
+    'Repertório explicado, não só citado.',
+  ],
+};
+
+export const examPlaybooks: ExamPlaybook[] = [famerp, unifesp, ufms, fuvest];
 
 export function playbookFor(board: string): ExamPlaybook | undefined {
   return examPlaybooks.find((p) => p.board.toLowerCase() === board.toLowerCase());
