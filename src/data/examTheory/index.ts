@@ -3,6 +3,7 @@ import { famerpDiscursiveThemes, famerpTheory } from './famerp';
 import { famerpEssayModels } from './famerp/redacao';
 import { fuvestDiscursiveThemes } from './fuvest/discursivas';
 import { ufmsTheory } from './ufms';
+import { unifespDiscursiveThemes, unifespEssayModels, unifespTheory } from './unifesp';
 import { ufmsAdditionalTheory } from './ufms/complementar';
 import { ufmsEssayModels } from './ufms/redacao';
 
@@ -24,6 +25,7 @@ const theoryByBoard: Record<string, BoardTheory> = {
   // Fuvest: só a 2ª fase do caderno de Direito; a objetiva da 1ª fase ainda
   // não tem teoria por capítulo, e a aba mostra só as discursivas.
   fuvest: { chapters: {}, discursive: fuvestDiscursiveThemes },
+  unifesp: { chapters: unifespTheory, discursive: unifespDiscursiveThemes, essays: unifespEssayModels },
   ufms: { chapters: ufmsTheory, additionalChapters: ufmsAdditionalTheory, discursive: [], essays: ufmsEssayModels },
 };
 
