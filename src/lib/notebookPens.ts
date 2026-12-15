@@ -48,15 +48,15 @@ const P = (id: string, label: string, group: PenPreset['group'], tool: InkTool, 
 
 /** Caixa de canetas. Cor e espessura são o ponto de partida: mudam na barra. */
 export const PEN_KIT: readonly PenPreset[] = [
-  P('fonte-1', 'Tinteiro preta', 'Canetas', 'pen', 'fountain', '#1f1f1f', 2.6),
-  P('fonte-2', 'Tinteiro azul', 'Canetas', 'pen', 'fountain', '#2c4a7a', 2.6),
-  P('fonte-3', 'Tinteiro vinho', 'Canetas', 'pen', 'fountain', '#7a2e3b', 2.6),
-  P('fonte-4', 'Tinteiro verde', 'Canetas', 'pen', 'fountain', '#2f5d50', 2.6),
-  P('esfero-1', 'Esferográfica preta', 'Canetas', 'pen', 'ballpoint', '#1f1f1f', 2),
-  P('esfero-2', 'Esferográfica azul', 'Canetas', 'pen', 'ballpoint', '#1d4fa8', 2),
-  P('esfero-3', 'Esferográfica vermelha', 'Canetas', 'pen', 'ballpoint', '#b3261e', 2),
-  P('mono-1', 'Monolinha preta', 'Canetas', 'pen', 'monoline', '#1f1f1f', 2.4),
-  P('mono-2', 'Monolinha roxa', 'Canetas', 'pen', 'monoline', '#5b3f7a', 2.4),
+  P('fonte-1', 'Tinteiro preta', 'Canetas', 'pen', 'fountain', '#1f1f1f', 3.4),
+  P('fonte-2', 'Tinteiro azul', 'Canetas', 'pen', 'fountain', '#2c4a7a', 3.4),
+  P('fonte-3', 'Tinteiro vinho', 'Canetas', 'pen', 'fountain', '#7a2e3b', 3.4),
+  P('fonte-4', 'Tinteiro verde', 'Canetas', 'pen', 'fountain', '#2f5d50', 3.4),
+  P('esfero-1', 'Esferográfica preta', 'Canetas', 'pen', 'ballpoint', '#1f1f1f', 1.4),
+  P('esfero-2', 'Esferográfica azul', 'Canetas', 'pen', 'ballpoint', '#1d4fa8', 1.4),
+  P('esfero-3', 'Esferográfica vermelha', 'Canetas', 'pen', 'ballpoint', '#b3261e', 1.4),
+  P('mono-1', 'Monolinha preta', 'Canetas', 'pen', 'monoline', '#1f1f1f', 3.6),
+  P('mono-2', 'Monolinha roxa', 'Canetas', 'pen', 'monoline', '#5b3f7a', 3.6),
   P('caligrafia', 'Caligrafia', 'Canetas', 'pen', 'calligraphy', '#1f1f1f', 5),
   P('lapis-1', 'Lápis grafite', 'Lápis', 'pen', 'pencil', '#4a4a4a', 2.2),
   P('lapis-2', 'Lápis azul', 'Lápis', 'pen', 'pencil', '#2c4a7a', 2.2),
@@ -179,7 +179,12 @@ export function strokePieces(stroke: Pick<Stroke, 'points' | 'width' | 'tool' | 
   const pressure = (i: number) => clamp01(p[i * 3 + 2]);
   switch (styleOf(stroke)) {
     case 'fountain':
-      return [{ d: outline(p, (i) => (w / 2) * (0.45 + 1.1 * pressure(i))), mode: 'fill', opacity: 1 }];
+    {
+      // Tinteiro: pressão, velocidade e pontas afinadas. Antes só a pressão
+      // mudava a largura, e as canetas do kit pareciam todas a mesma.
+      const n = p.length / 3;
+      return [{ d: outline(p, (i) => (w / 2) * (0.3 + 1.3 * pressure(i)) * speed(p, i) * taper(i, n, 0.3)), mode: 'fill', opacity: 1 }];
+    }
     case 'ballpoint':
       // Esferográfica quase não responde à pressão: a esfera rola igual.
       return [{ d: outline(p, (i) => (w / 2) * (0.85 + 0.3 * pressure(i))), mode: 'fill', opacity: 0.94 }];
@@ -187,7 +192,7 @@ export function strokePieces(stroke: Pick<Stroke, 'points' | 'width' | 'tool' | 
       return [{ d: outline(p, () => w / 2), mode: 'fill', opacity: 1 }];
     case 'brush':
       // Pincel vai do fio à mancha: a pressão manda quase toda a largura.
-      return [{ d: outline(p, (i) => (w / 2) * (0.12 + 1.6 * pressure(i) ** 1.4)), mode: 'fill', opacity: 0.96 }];
+      return [{ d: outline(p, (i) => (w / 2) * (0.12 + 1.6 * pressure(i) ** 1.4) * taper(i, p.length / 3, 0.1)), mode: 'fill', opacity: 0.96 }];
     case 'calligraphy': {
       // Bico chato a 45°: largo quando o gesto cruza o bico, fino ao longo dele.
       const nx = Math.SQRT1_2, ny = -Math.SQRT1_2;
@@ -225,6 +230,21 @@ export function strokePieces(stroke: Pick<Stroke, 'points' | 'width' | 'tool' | 
     default:
       return [{ d: outline(p, () => w / 2), mode: 'fill', opacity: 0.45, blend: 'multiply' }];
   }
+}
+
+/** Pontas afinando no começo e no fim, como a tinta que encosta e sai. */
+function taper(i: number, n: number, floor: number): number {
+  if (n < 4) return 1;
+  const t = Math.min(i, n - 1 - i) / Math.min(6, (n - 1) / 2);
+  return floor + (1 - floor) * Math.min(1, t);
+}
+
+/** Gesto rápido deixa menos tinta: sem isso, com o dedo (pressão fixa) a
+ *  tinteiro saía idêntica à monolinha. */
+function speed(p: number[], i: number): number {
+  const n = p.length / 3, a = Math.max(0, i - 1), b = Math.min(n - 1, i + 1);
+  const d = Math.hypot(p[b * 3] - p[a * 3], p[b * 3 + 1] - p[a * 3 + 1]) / Math.max(1, b - a);
+  return Math.min(1.25, Math.max(0.55, 1.3 - d / 22));
 }
 
 function avgPressure(p: number[]): number {
