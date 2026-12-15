@@ -325,3 +325,9 @@
 .cad-penmenu .cad-width.is-on small { color: #fff; }
 .cad-penmenu .cad-dot { width: 28px; height: 28px; }
 .cad-penmenu .cad-dot.is-on { box-shadow: 0 0 0 2px #fff, 0 0 0 4px #1f1f22; }
+/* A mesa do caderno é clara nos dois temas, como a folha. No tema escuro o
+   texto herdava cores claras (título #f3eee5, --text-muted #b5afa4) e sumia
+   sobre as superfícies claras: as cores de frente vão junto com o fundo. */
+.cadernos-editor { color: #1f1f22; --text-muted: #6b6b72; }
+.cadernos-editor .cad-top, .cadernos-editor .cadernos-editor-title, .cadernos-editor .cadernos-pages { color: #1f1f22; }
+.cadernos-editor .cadernos-pagecount, .cadernos-editor .cadernos-pages li button, .cadernos-editor .cad-addpage { color: #6b6b72; }
