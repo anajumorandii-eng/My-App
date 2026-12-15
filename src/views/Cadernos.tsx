@@ -665,6 +665,15 @@ function NotebookEditor({ notebook, onSave, onClose, addAsset, loadAsset }: {
     return () => w.removeEventListener('wheel', onWheel);
   });
   const saveDock = (next: DockPlace) => { setDock(next); try { localStorage.setItem(DOCK_KEY, JSON.stringify(next)); } catch { /* só nesta sessão */ } };
+  // Posição flutuante gravada num aparelho girado ou numa janela maior pode
+  // cair fora da tela, levando junto a alça de arrastar: a tela grampeia ao
+  // mostrar e de novo a cada mudança de tamanho, sem perder o lugar escolhido.
+  const [viewport, setViewport] = useState(() => ({ w: window.innerWidth, h: window.innerHeight }));
+  useEffect(() => {
+    const onResize = () => setViewport({ w: window.innerWidth, h: window.innerHeight });
+    window.addEventListener('resize', onResize);
+    return () => window.removeEventListener('resize', onResize);
+  }, []);
   const dockDrag = useRef<{ id: number; dx: number; dy: number; w: number; h: number } | null>(null);
   const [menuOpen, setMenuOpen] = useState(false);
   const [moreOpen, setMoreOpen] = useState(false);
@@ -1337,7 +1346,7 @@ function NotebookEditor({ notebook, onSave, onClose, addAsset, loadAsset }: {
         )}
       </div>
 
-      <div className={`cad-dock-wrap dock-${dock.pos}`} style={dock.pos === 'float' ? { left: dock.x, top: dock.y } : undefined}>
+      <div className={`cad-dock-wrap dock-${dock.pos}`} style={dock.pos === 'float' ? { left: Math.max(0, Math.min(dock.x, viewport.w - 120)), top: Math.max(0, Math.min(dock.y, viewport.h - 80)) } : undefined}>
         {(showColors || pickedImage || selection.size > 0) && (
           <div className={`cad-strip ni-panel${inkTool && penMenu ? ' cad-penmenu' : ''}`} role="group" aria-label="Cor e espessura">
             {inkTool && penMenu && <p className="cad-penmenu-title">{presetById(activePreset ?? '')?.label ?? 'Caneta'}</p>}

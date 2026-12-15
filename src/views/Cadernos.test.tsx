@@ -215,3 +215,13 @@ it('o lugar das ferramentas fica gravado no aparelho', () => {
   expect(JSON.parse(localStorage.getItem('crivo-dock-v1') ?? '{}').pos).toBe('left');
   expect(document.querySelector('.cad-dock-wrap.dock-left')).toBeTruthy();
 });
+
+it('ferramentas flutuantes gravadas fora da tela voltam para dentro', () => {
+  localStorage.setItem('crivo-dock-v1', JSON.stringify({ pos: 'float', x: 5000, y: 5000 }));
+  render(<Cadernos />);
+  openNew();
+  fireEvent.click(screen.getByRole('button', { name: 'Criar e abrir' }));
+  const wrap = document.querySelector('.cad-dock-wrap.dock-float') as HTMLElement;
+  expect(parseFloat(wrap.style.left)).toBeLessThanOrEqual(window.innerWidth - 120);
+  expect(parseFloat(wrap.style.top)).toBeLessThanOrEqual(window.innerHeight - 80);
+});
