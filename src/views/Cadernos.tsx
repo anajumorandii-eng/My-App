@@ -19,6 +19,7 @@ import {
 } from '../lib/notebooks';
 import {
   DEFAULT_KIT_IDS, PEN_KIT, parseKit, presetById, strokePieces, styleOf, touchMayDraw, type PenPreset, type PenStyle,
+  touchMayScroll,
 } from '../lib/notebookPens';
 import CadernosCrivo, { type CaptureRequest } from './CadernosCrivo';
 import { notesToLines, type NotebookCardDraft, type NotebookNotes } from '../lib/notebookAi';
@@ -618,6 +619,16 @@ function NotebookEditor({ notebook, onSave, onClose, addAsset, loadAsset }: {
   // não ligava escrevia com o rabisco da mão apoiada junto.
   const [penSeen, setPenSeen] = useState(false);
   const penDown = useRef(false);
+  const penAt = useRef(0);
+  const touches = useRef(new Set<number>());
+  const finger = useRef<{ id: number; x: number; y: number } | null>(null);
+  const wrapRef = useRef<HTMLDivElement>(null);
+  // Rolagem pelo dedo feita aqui, não pelo navegador: veja touchMayScroll.
+  const scrollBy = (dx: number, dy: number) => {
+    const w = wrapRef.current;
+    if (w && w.scrollHeight > w.clientHeight + 1) w.scrollBy(dx, dy);
+    else window.scrollBy(dx, dy);
+  };
   const [laser, setLaser] = useState<number[][]>([]);
   const [crivoOpen, setCrivoOpen] = useState(false);
   const [capture, setCapture] = useState<CaptureRequest | null>(null);
@@ -709,16 +720,26 @@ function NotebookEditor({ notebook, onSave, onClose, addAsset, loadAsset }: {
 
   const onDown = (e: React.PointerEvent<SVGSVGElement>) => {
     if (tool === 'hand') return;
+    if (e.pointerType === 'touch') touches.current.add(e.pointerId);
     if (e.pointerType === 'pen') {
       if (!penSeen) setPenSeen(true);
       penDown.current = true;
+      penAt.current = Date.now();
+      finger.current = null;
       // A palma costuma encostar um instante antes da ponta: o traço que ela
       // começou é descartado quando a caneta chega.
       if (live.current && live.current.pointerType === 'touch') {
         live.current = null; setLiveStroke(null); setDraft(null); setLassoPath(null);
       }
     }
-    if (!touchMayDraw({ penOnly, penSeen: penSeen || e.pointerType === 'pen', penDown: penDown.current }, e.nativeEvent)) return;
+    if (!touchMayDraw({ penOnly, penSeen: penSeen || e.pointerType === 'pen', penDown: penDown.current }, e.nativeEvent)) {
+      const others = touches.current.size - 1;
+      if (others > 0) finger.current = null;
+      else if (touchMayScroll({ penDown: penDown.current, msSincePen: Date.now() - penAt.current, otherTouches: others }, e.nativeEvent)) {
+        finger.current = { id: e.pointerId, x: e.clientX, y: e.clientY };
+      }
+      return;
+    }
     if (e.button !== 0 && e.pointerType === 'mouse') return;
     const [x, y] = toPage(e);
     e.currentTarget.setPointerCapture?.(e.pointerId);
@@ -776,6 +797,14 @@ function NotebookEditor({ notebook, onSave, onClose, addAsset, loadAsset }: {
   };
 
   const onMove = (e: React.PointerEvent<SVGSVGElement>) => {
+    if (e.pointerType === 'pen') penAt.current = Date.now();
+    const f = finger.current;
+    if (f && f.id === e.pointerId) {
+      if (penDown.current) { finger.current = null; return; }
+      scrollBy(f.x - e.clientX, f.y - e.clientY);
+      finger.current = { id: f.id, x: e.clientX, y: e.clientY };
+      return;
+    }
     const cur = live.current;
     if (!cur || cur.pointerId !== e.pointerId) return;
     // Eventos agrupados: a caneta do iPad entrega 240 Hz, e só o último ponto
@@ -816,7 +845,9 @@ function NotebookEditor({ notebook, onSave, onClose, addAsset, loadAsset }: {
   };
 
   const onUp = (e: React.PointerEvent<SVGSVGElement>) => {
-    if (e.pointerType === 'pen') penDown.current = false;
+    if (e.pointerType === 'pen') { penDown.current = false; penAt.current = Date.now(); }
+    touches.current.delete(e.pointerId);
+    if (finger.current?.id === e.pointerId) finger.current = null;
     const cur = live.current;
     if (!cur || cur.pointerId !== e.pointerId) return;
     live.current = null;
@@ -1163,7 +1194,7 @@ function NotebookEditor({ notebook, onSave, onClose, addAsset, loadAsset }: {
           <button type="button" className="cad-addpage" onClick={addPage} aria-label="Nova página" title="Nova página"><Plus size={18} aria-hidden="true" /></button>
         </nav>
 
-        <div className="cadernos-canvas-wrap">
+        <div className="cadernos-canvas-wrap" ref={wrapRef}>
           <svg
             ref={svgRef}
             className={`cadernos-page tool-${tool}${penOnly || penSeen ? ' pen-only' : ''}`}

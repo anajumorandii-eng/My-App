@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import {
-  DEFAULT_KIT_IDS, PEN_KIT, PEN_STYLES, looksLikePalm, parseKit, resample, strokePieces, strokeReach, styleFits, styleOf, touchMayDraw,
+  DEFAULT_KIT_IDS, PEN_KIT, PEN_STYLES, looksLikePalm, parseKit, resample, strokePieces, strokeReach, styleFits, styleOf, touchMayDraw, touchMayScroll,
 } from './notebookPens';
 import { parseStroke, strokeHit } from './notebooks';
 
@@ -78,4 +78,15 @@ test('kit guardado: id desconhecido some, vazio volta ao padrão', () => {
   assert.deepEqual(parseKit(['lapis-1', 'xyz', 'lapis-1']), ['lapis-1']);
   assert.deepEqual(parseKit([]), [...DEFAULT_KIT_IDS]);
   assert.deepEqual(parseKit('lixo'), [...DEFAULT_KIT_IDS]);
+});
+
+test('a palma não rola a folha enquanto a caneta escreve', () => {
+  const finger = { pointerType: 'touch', width: 12, height: 12 };
+  const calm = { penDown: false, msSincePen: 10_000, otherTouches: 0 };
+  assert.equal(touchMayScroll(calm, finger), true);
+  assert.equal(touchMayScroll({ ...calm, penDown: true }, finger), false);
+  assert.equal(touchMayScroll({ ...calm, msSincePen: 200 }, finger), false);
+  assert.equal(touchMayScroll({ ...calm, otherTouches: 1 }, finger), false);
+  assert.equal(touchMayScroll(calm, { pointerType: 'touch', width: 60, height: 45 }), false);
+  assert.equal(touchMayScroll(calm, { pointerType: 'pen' }), false);
 });
