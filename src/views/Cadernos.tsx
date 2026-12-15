@@ -1,6 +1,7 @@
+import type { ReactNode } from 'react';
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import {
-  ArrowLeft, BookPlus, Download, Eraser, Hand, Lasso, Minus, NotebookTabs, PenLine, Plus, Redo2, Search,
+  ArrowLeft, GripVertical, BookPlus, Download, Eraser, Hand, Lasso, Minus, NotebookTabs, PenLine, Plus, Redo2, Search,
   Trash2, Type, Undo2, ZoomIn, ZoomOut, Check, X, FileUp, ImagePlus, Wand2, Settings2, Sparkles, ScanSearch, MoreHorizontal,
 } from 'lucide-react';
 import { mockTopics } from '../data/mockData';
@@ -520,31 +521,67 @@ function InkDefs() {
  * Caneta em pé, como no estojo do Notas+: corpo claro, anel e ponta na cor
  * da tinta. O formato da ponta diz o tipo (bico, grafite, chanfro).
  */
+type DockPos = 'bottom' | 'top' | 'left' | 'right' | 'float';
+interface DockPlace { pos: DockPos; x: number; y: number }
+const DOCK_KEY = 'crivo-dock-v1';
+const DOCK_LABELS: Record<DockPos, string> = { bottom: 'Embaixo', top: 'Em cima', left: 'À esquerda', right: 'À direita', float: 'Flutuando (arraste)' };
+function readDock(): DockPlace {
+  try {
+    const v = JSON.parse(localStorage.getItem(DOCK_KEY) ?? 'null') as Partial<DockPlace> | null;
+    if (v && typeof v.pos === 'string' && v.pos in DOCK_LABELS) return { pos: v.pos as DockPos, x: Number(v.x) || 40, y: Number(v.y) || 120 };
+  } catch { /* valor estragado: volta ao padrão */ }
+  return { pos: 'bottom', x: 40, y: 120 };
+}
+
 function PenNib({ preset }: { preset: Pick<PenPreset, 'tool' | 'style' | 'color'> }) {
+  // Desenhada a partir do dock do Notas+ que a estudante gravou: corpo branco
+  // cilíndrico (degradê nas bordas), ponta própria de cada tipo e uma faixa
+  // na cor da tinta. O pé fica cortado pela borda do dock, como lá.
   const c = preset.color;
   const style = preset.style;
   const marker = preset.tool === 'highlighter';
-  const pencil = style === 'pencil' || style === 'crayon';
-  const brush = style === 'brush' || style === 'watercolor';
-  const tip = marker
-    ? <path d="M7 15 L17 15 L17 6 L9 3 L7 6 Z" fill={c} />
-    : pencil
-      ? <><path d="M7 15 L17 15 L12 3 Z" fill="#e8c9a0" /><path d="M10.4 7 L13.6 7 L12 3 Z" fill={c} /></>
-      : brush
-        ? <path d="M8 15 Q12 -2 16 15 Z" fill={c} />
-        : style === 'fountain' || style === 'calligraphy'
-          ? <><path d="M7.5 15 L16.5 15 L12 2 Z" fill="#c9ccd1" /><path d="M11.3 6 L12.7 6 L12 2 Z" fill={c} /><circle cx={12} cy={10.5} r={1} fill={c} /></>
-          : <><path d="M8 15 L16 15 L13 5 L11 5 Z" fill="#d7dade" /><rect x={11} y={2.5} width={2} height={3} rx={1} fill={c} /></>;
-  const pattern = style === 'dashed' ? '2 2' : style === 'dotted' ? '0.1 2.2' : undefined;
+  const metal = 'url(#cad-nib-metal)';
+  const body = marker ? c : 'url(#cad-nib-body)';
+  let tip: ReactNode;
+  let mark: ReactNode = null;
+  if (marker) {
+    tip = <><path d="M7 26 L7 15 L12 7 L21 9 L21 26 Z" fill={c} /><path d="M7 15 L12 7 L21 9 L21 13 Z" fill="#fff" opacity={0.35} /></>;
+  } else if (style === 'fountain' || style === 'calligraphy') {
+    tip = <><path d="M7 26 Q7 14 14 3 Q21 14 21 26 Z" fill={metal} /><path d="M14 5 L14 17" stroke="#222" strokeWidth={0.9} /><circle cx={14} cy={18} r={1.3} fill="#222" /></>;
+    if (style === 'calligraphy') mark = <text x={14} y={47} textAnchor="middle" fontSize={8} fontFamily="Inter, sans-serif" fill="#666">A</text>;
+  } else if (style === 'pencil' || style === 'crayon') {
+    tip = <><path d="M7 26 L14 5 L21 26 Z" fill="url(#cad-nib-body)" stroke="rgba(0,0,0,.08)" strokeWidth={0.5} /><path d="M11.6 12 L14 5 L16.4 12 Z" fill={c} /></>;
+  } else if (style === 'monoline' || style === 'dotted') {
+    tip = <><rect x={13.4} y={2} width={1.2} height={9} fill="#333" /><path d="M10 26 L10 14 L12 11 L16 11 L18 14 L18 26 Z" fill={metal} /><rect x={7} y={22} width={14} height={4} fill="url(#cad-nib-body)" /></>;
+  } else if (style === 'brush' || style === 'watercolor') {
+    tip = <><path d="M8 26 Q9 12 14 3 Q19 12 20 26 Z" fill={c} /><path d="M7 26 L21 26 L20 22 L8 22 Z" fill={metal} /></>;
+  } else if (style === 'dashed' || style === 'wavy' || style === 'double' || style === 'triple') {
+    tip = <path d="M7 26 L7 14 Q7 8 10 6 L18 6 Q21 8 21 14 L21 26 Z" fill={c} />;
+  } else {
+    tip = <><path d="M7 26 Q8 16 14 6 Q20 16 21 26 Z" fill="url(#cad-nib-body)" stroke="rgba(0,0,0,.08)" strokeWidth={0.5} /><path d="M12 10 L14 4 L16 10 Z" fill="#222" /></>;
+  }
+  if (style === 'wavy') mark = <path d="M9 44 q2.5 -3 5 0 t5 0" stroke="#222" strokeWidth={1.1} fill="none" />;
+  if (style === 'dashed') mark = <path d="M9 44 H19" stroke={c} strokeWidth={1.3} strokeDasharray="2.2 1.6" />;
+  if (style === 'double' || style === 'triple') mark = <path d="M9 42 H19 M9 45 H19" stroke={c} strokeWidth={1} />;
+  if (style === 'dotted') mark = <path d="M9 44 H19" stroke={c} strokeWidth={1.6} strokeDasharray="0.1 2.4" strokeLinecap="round" />;
   return (
-    <svg className="cad-nib" viewBox="0 0 24 56" aria-hidden="true">
+    <svg className="cad-nib" viewBox="0 0 28 64" aria-hidden="true">
+      <defs>
+        <linearGradient id="cad-nib-body" x1="0" x2="1">
+          <stop offset="0" stopColor="#d9d9dc" /><stop offset=".28" stopColor="#ffffff" /><stop offset=".7" stopColor="#f6f6f7" /><stop offset="1" stopColor="#cfcfd3" />
+        </linearGradient>
+        <linearGradient id="cad-nib-metal" x1="0" x2="1">
+          <stop offset="0" stopColor="#8d8f94" /><stop offset=".35" stopColor="#e9eaec" /><stop offset=".65" stopColor="#b9bbbf" /><stop offset="1" stopColor="#77797e" />
+        </linearGradient>
+        <linearGradient id="cad-nib-shade" x1="0" x2="1">
+          <stop offset="0" stopColor="#000" stopOpacity=".16" /><stop offset=".3" stopColor="#000" stopOpacity="0" /><stop offset=".75" stopColor="#000" stopOpacity="0" /><stop offset="1" stopColor="#000" stopOpacity=".18" />
+        </linearGradient>
+      </defs>
+      <rect x={7} y={25} width={14} height={39} fill={body} />
+      {marker && <rect x={7} y={25} width={14} height={39} fill="url(#cad-nib-shade)" />}
       {tip}
-      <rect x={6.5} y={15} width={11} height={40} rx={3} fill="var(--cad-pen-body, #f4f2ee)" stroke="rgba(0,0,0,.14)" />
-      <rect x={6.5} y={17} width={11} height={marker ? 10 : 5} fill={c} opacity={marker ? 0.85 : 1} />
-      {(pattern || style === 'wavy' || style === 'double' || style === 'triple') && (
-        <path d={style === 'wavy' ? 'M8 36 q2 -3 4 0 t4 0' : style === 'double' ? 'M8 34 H16 M8 38 H16' : style === 'triple' ? 'M8 32 H16 M8 36 H16 M8 40 H16' : 'M8 36 H16'}
-          stroke={c} strokeWidth={1.4} fill="none" strokeDasharray={pattern} strokeLinecap="round" />
-      )}
+      {!marker && <rect x={7} y={32} width={14} height={3.2} fill={c} />}
+      {mark}
     </svg>
   );
 }
@@ -611,6 +648,24 @@ function NotebookEditor({ notebook, onSave, onClose, addAsset, loadAsset }: {
   // Como no Notas+: tocar de novo na caneta ativa abre cor e espessura; a
   // faixa fixa por cima do dock foi achada poluída.
   const [penMenu, setPenMenu] = useState(false);
+  // Lugar das ferramentas, como no Notas+: preso a uma borda ou flutuando
+  // onde a estudante arrastar. Guardado no aparelho, vale para todo caderno.
+  const [dock, setDock] = useState<DockPlace>(() => readDock());
+  // Pinça do trackpad chega como roda com Ctrl. O onWheel do React é passivo
+  // e não deixa cancelar o zoom da página inteira, por isso o ouvinte nativo.
+  useEffect(() => {
+    const w = wrapRef.current;
+    if (!w) return;
+    const onWheel = (e: WheelEvent) => {
+      if (!e.ctrlKey) return;
+      e.preventDefault();
+      setZoom((z) => Math.min(4, Math.max(0.5, +(z * Math.exp(-e.deltaY / 300)).toFixed(3))));
+    };
+    w.addEventListener('wheel', onWheel, { passive: false });
+    return () => w.removeEventListener('wheel', onWheel);
+  });
+  const saveDock = (next: DockPlace) => { setDock(next); try { localStorage.setItem(DOCK_KEY, JSON.stringify(next)); } catch { /* só nesta sessão */ } };
+  const dockDrag = useRef<{ id: number; dx: number; dy: number; w: number; h: number } | null>(null);
   const [menuOpen, setMenuOpen] = useState(false);
   const [moreOpen, setMoreOpen] = useState(false);
   const [penHintSeen, setPenHintSeen] = useState(false);
@@ -625,6 +680,10 @@ function NotebookEditor({ notebook, onSave, onClose, addAsset, loadAsset }: {
   const penAt = useRef(0);
   const touches = useRef(new Set<number>());
   const finger = useRef<{ id: number; x: number; y: number } | null>(null);
+  // Pinça de dois dedos. A folha usa touch-action: none (senão a palma rolava
+  // a página), e isso desliga também o zoom nativo: a pinça é feita aqui.
+  const tpos = useRef(new Map<number, { x: number; y: number }>());
+  const pinch = useRef<{ d0: number; z0: number; mx: number; my: number } | null>(null);
   const wrapRef = useRef<HTMLDivElement>(null);
   // Rolagem pelo dedo feita aqui, não pelo navegador: veja touchMayScroll.
   const scrollBy = (dx: number, dy: number) => {
@@ -724,7 +783,20 @@ function NotebookEditor({ notebook, onSave, onClose, addAsset, loadAsset }: {
   const onDown = (e: React.PointerEvent<SVGSVGElement>) => {
     if (tool === 'hand') return;
     if (penMenu) setPenMenu(false);
-    if (e.pointerType === 'touch') touches.current.add(e.pointerId);
+    if (e.pointerType === 'touch') {
+      touches.current.add(e.pointerId);
+      tpos.current.set(e.pointerId, { x: e.clientX, y: e.clientY });
+      if (tpos.current.size === 2 && !penDown.current) {
+        const [a, b] = [...tpos.current.values()];
+        pinch.current = { d0: Math.hypot(a.x - b.x, a.y - b.y) || 1, z0: zoom, mx: (a.x + b.x) / 2, my: (a.y + b.y) / 2 };
+        finger.current = null;
+        // O primeiro dedo pode ter começado um traço: a pinça o desfaz.
+        if (live.current?.pointerId !== undefined && live.current.pointerId !== e.pointerId && touches.current.has(live.current.pointerId)) {
+          live.current = null; setLiveStroke(null); setDraft(null); setLassoPath(null);
+        }
+        return;
+      }
+    }
     if (e.pointerType === 'pen') {
       if (!penSeen) setPenSeen(true);
       penDown.current = true;
@@ -802,6 +874,19 @@ function NotebookEditor({ notebook, onSave, onClose, addAsset, loadAsset }: {
 
   const onMove = (e: React.PointerEvent<SVGSVGElement>) => {
     if (e.pointerType === 'pen') penAt.current = Date.now();
+    if (e.pointerType === 'touch' && tpos.current.has(e.pointerId)) {
+      tpos.current.set(e.pointerId, { x: e.clientX, y: e.clientY });
+      const pc = pinch.current;
+      if (pc && tpos.current.size >= 2) {
+        const [a, b] = [...tpos.current.values()];
+        const d = Math.hypot(a.x - b.x, a.y - b.y);
+        setZoom(Math.min(4, Math.max(0.5, +(pc.z0 * (d / pc.d0)).toFixed(3))));
+        const mx = (a.x + b.x) / 2, my = (a.y + b.y) / 2;
+        scrollBy(pc.mx - mx, pc.my - my);
+        pinch.current = { ...pc, mx, my };
+        return;
+      }
+    }
     const f = finger.current;
     if (f && f.id === e.pointerId) {
       if (penDown.current) { finger.current = null; return; }
@@ -851,6 +936,8 @@ function NotebookEditor({ notebook, onSave, onClose, addAsset, loadAsset }: {
   const onUp = (e: React.PointerEvent<SVGSVGElement>) => {
     if (e.pointerType === 'pen') { penDown.current = false; penAt.current = Date.now(); }
     touches.current.delete(e.pointerId);
+    tpos.current.delete(e.pointerId);
+    if (tpos.current.size < 2) pinch.current = null;
     if (finger.current?.id === e.pointerId) finger.current = null;
     const cur = live.current;
     if (!cur || cur.pointerId !== e.pointerId) return;
@@ -1074,8 +1161,6 @@ function NotebookEditor({ notebook, onSave, onClose, addAsset, loadAsset }: {
           <h1 id="cadernos-title" className="cadernos-editor-title">{notebook.title}</h1>
           <span className="cadernos-pagecount" title={`Página ${pageIndex + 1} de ${notebook.pages.length}`}>{pageIndex + 1} / {notebook.pages.length}</span>
         </div>
-        <button type="button" className="cad-icon" onClick={() => restore('undo')} disabled={!h.undo.length} aria-label="Desfazer" title="Desfazer"><Undo2 size={20} strokeWidth={1.7} aria-hidden="true" /></button>
-        <button type="button" className="cad-icon" onClick={() => restore('redo')} disabled={!h.redo.length} aria-label="Refazer" title="Refazer"><Redo2 size={20} strokeWidth={1.7} aria-hidden="true" /></button>
         <button type="button" className={`cad-crivo${crivoOpen ? ' is-on' : ''}`} aria-pressed={crivoOpen} onClick={() => setCrivoOpen((v) => !v)} title="CRIVO no caderno">
           <Sparkles size={16} aria-hidden="true" /> CRIVO
         </button>
@@ -1089,8 +1174,13 @@ function NotebookEditor({ notebook, onSave, onClose, addAsset, loadAsset }: {
                 <span>Zoom</span>
                 <button type="button" className="cad-icon" onClick={() => setZoom((z) => Math.max(0.5, +(z - 0.25).toFixed(2)))} aria-label="Diminuir zoom"><ZoomOut size={18} aria-hidden="true" /></button>
                 <span className="cadernos-zoom" aria-live="polite">{Math.round(zoom * 100)}%</span>
-                <button type="button" className="cad-icon" onClick={() => setZoom((z) => Math.min(3, +(z + 0.25).toFixed(2)))} aria-label="Aumentar zoom"><ZoomIn size={18} aria-hidden="true" /></button>
+                <button type="button" className="cad-icon" onClick={() => setZoom((z) => Math.min(4, +(z + 0.25).toFixed(2)))} aria-label="Aumentar zoom"><ZoomIn size={18} aria-hidden="true" /></button>
               </div>
+              <label className="cad-menu-row"><span>Ferramentas</span>
+                <select value={dock.pos} onChange={(e) => saveDock({ ...dock, pos: e.target.value as DockPos })} aria-label="Lugar das ferramentas">
+                  {(Object.keys(DOCK_LABELS) as DockPos[]).map((k) => <option key={k} value={k}>{DOCK_LABELS[k]}</option>)}
+                </select>
+              </label>
               <label className="cad-menu-row cad-switch"><span>Só caneta (o dedo só rola)</span><input type="checkbox" checked={penOnly} onChange={(e) => setPenOnly(e.target.checked)} aria-label="Só caneta" /></label>
               <label className="cad-menu-row"><span>Papel</span>
                 <select value={page.paper} onChange={(e) => changePaper(e.target.value as PaperKind)}>
@@ -1247,7 +1337,7 @@ function NotebookEditor({ notebook, onSave, onClose, addAsset, loadAsset }: {
         )}
       </div>
 
-      <div className="cad-dock-wrap">
+      <div className={`cad-dock-wrap dock-${dock.pos}`} style={dock.pos === 'float' ? { left: dock.x, top: dock.y } : undefined}>
         {(showColors || pickedImage || selection.size > 0) && (
           <div className={`cad-strip ni-panel${inkTool && penMenu ? ' cad-penmenu' : ''}`} role="group" aria-label="Cor e espessura">
             {inkTool && penMenu && <p className="cad-penmenu-title">{presetById(activePreset ?? '')?.label ?? 'Caneta'}</p>}
@@ -1289,6 +1379,24 @@ function NotebookEditor({ notebook, onSave, onClose, addAsset, loadAsset }: {
           </div>
         )}
         <div className="cad-dock ni-panel" role="toolbar" aria-label="Ferramentas de escrita">
+          {dock.pos === 'float' && (
+            <span className="cad-grip" aria-label="Arrastar ferramentas" role="separator" title="Arraste para mudar de lugar"
+              onPointerDown={(e) => {
+                const r = (e.currentTarget.closest('.cad-dock-wrap') as HTMLElement).getBoundingClientRect();
+                dockDrag.current = { id: e.pointerId, dx: e.clientX - r.left, dy: e.clientY - r.top, w: r.width, h: r.height };
+                e.currentTarget.setPointerCapture?.(e.pointerId);
+              }}
+              onPointerMove={(e) => {
+                const d = dockDrag.current;
+                if (!d || d.id !== e.pointerId) return;
+                setDock((v) => ({ ...v, x: Math.max(0, Math.min(window.innerWidth - d.w, e.clientX - d.dx)), y: Math.max(0, Math.min(window.innerHeight - d.h, e.clientY - d.dy)) }));
+              }}
+              onPointerUp={() => { dockDrag.current = null; saveDock(dock); }}>
+              <GripVertical size={16} aria-hidden="true" />
+            </span>
+          )}
+          <button type="button" className="cad-icon cad-round" onClick={() => restore('undo')} disabled={!h.undo.length} aria-label="Desfazer" title="Desfazer"><Undo2 size={18} strokeWidth={1.8} aria-hidden="true" /></button>
+          <button type="button" className="cad-icon cad-round" onClick={() => restore('redo')} disabled={!h.redo.length} aria-label="Refazer" title="Refazer"><Redo2 size={18} strokeWidth={1.8} aria-hidden="true" /></button>
           <div className="cad-pens">
             {pens.map((p) => {
               const on = activePreset === p.id && tool === p.tool;
