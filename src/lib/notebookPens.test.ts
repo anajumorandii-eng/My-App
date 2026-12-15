@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import {
-  DEFAULT_KIT_IDS, PEN_KIT, PEN_STYLES, looksLikePalm, parseKit, resample, strokePieces, strokeReach, styleFits, styleOf, touchMayDraw, touchMayScroll,
+  DEFAULT_KIT_IDS, PEN_KIT, PEN_STYLES, looksLikePalm, parseKit, resample, strokePieces, strokeReach, styleFits, styleOf, touchMayDraw, touchMayScroll, inkPressure,
 } from './notebookPens';
 import { parseStroke, strokeHit } from './notebooks';
 
@@ -62,7 +62,9 @@ test('a borracha alcança a onda e a linha dupla, que saem da linha de centro', 
 });
 
 test('rejeição da palma: contato largo não risca, e depois da caneta o dedo não risca', () => {
-  assert.equal(looksLikePalm({ pointerType: 'touch', width: 60, height: 45 }), true);
+  assert.equal(looksLikePalm({ pointerType: 'touch', width: 95, height: 80 }), true);
+  // Dedo no iPad: o Safari informa 40 a 60 px, e isso não é palma.
+  assert.equal(looksLikePalm({ pointerType: 'touch', width: 52, height: 48 }), false);
   assert.equal(looksLikePalm({ pointerType: 'touch', width: 18, height: 18 }), false);
   assert.equal(looksLikePalm({ pointerType: 'pen', width: 80, height: 80 }), false);
   const idle = { penOnly: false, penSeen: false, penDown: false };
@@ -87,7 +89,7 @@ test('a palma não rola a folha enquanto a caneta escreve', () => {
   assert.equal(touchMayScroll({ ...calm, penDown: true }, finger), false);
   assert.equal(touchMayScroll({ ...calm, msSincePen: 200 }, finger), false);
   assert.equal(touchMayScroll({ ...calm, otherTouches: 1 }, finger), false);
-  assert.equal(touchMayScroll(calm, { pointerType: 'touch', width: 60, height: 45 }), false);
+  assert.equal(touchMayScroll(calm, { pointerType: 'touch', width: 95, height: 80 }), false);
   assert.equal(touchMayScroll(calm, { pointerType: 'pen' }), false);
 });
 
@@ -102,4 +104,17 @@ test('tinteiro e pincel não mudam de forma quando o traço é simplificado ao s
     assert.ok(Math.abs(span(a[0].d) - span(b[0].d)) < 0.2, style);
     assert.ok(a[0].d.length > 200 && b[0].d.length > 200, 'as duas versões afinam nas pontas');
   }
+});
+
+test('na pressão de escrita comum as pontas saem com larguras diferentes', () => {
+  const p = inkPressure('pen', 0.3);
+  const pts: number[] = [];
+  for (let i = 0; i < 40; i++) pts.push(i * 4, 50 + Math.sin(i / 4) * 10, p);
+  const area = (style: 'fountain' | 'ballpoint') => {
+    const kit = PEN_KIT.find((k) => k.style === style)!;
+    return strokePieces({ points: pts, width: kit.width, tool: 'pen', style })[0].d.length;
+  };
+  assert.ok(p > 0.5, 'a pressão normal da caneta chega ao meio da escala');
+  assert.equal(inkPressure('touch', 0.3), 0.5);
+  assert.ok(area('fountain') > 0 && area('ballpoint') > 0);
 });
