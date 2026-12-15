@@ -608,6 +608,9 @@ function NotebookEditor({ notebook, onSave, onClose, addAsset, loadAsset }: {
     try { return parseKit(JSON.parse(localStorage.getItem(KIT_KEY) ?? 'null')); } catch { return [...DEFAULT_KIT_IDS]; }
   });
   const [kitOpen, setKitOpen] = useState(false);
+  // Como no Notas+: tocar de novo na caneta ativa abre cor e espessura; a
+  // faixa fixa por cima do dock foi achada poluída.
+  const [penMenu, setPenMenu] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
   const [moreOpen, setMoreOpen] = useState(false);
   const [penHintSeen, setPenHintSeen] = useState(false);
@@ -720,6 +723,7 @@ function NotebookEditor({ notebook, onSave, onClose, addAsset, loadAsset }: {
 
   const onDown = (e: React.PointerEvent<SVGSVGElement>) => {
     if (tool === 'hand') return;
+    if (penMenu) setPenMenu(false);
     if (e.pointerType === 'touch') touches.current.add(e.pointerId);
     if (e.pointerType === 'pen') {
       if (!penSeen) setPenSeen(true);
@@ -1051,12 +1055,13 @@ function NotebookEditor({ notebook, onSave, onClose, addAsset, loadAsset }: {
   const pens = kitIds.map((id) => presetById(id)).filter((p): p is PenPreset => Boolean(p));
   const inkTool = tool === 'pen' || tool === 'highlighter';
   const baseWidth = presetById(activePreset ?? '')?.width ?? (tool === 'highlighter' ? 18 : 2.6);
-  const widths = tool === 'highlighter' ? [baseWidth * 0.7, baseWidth, baseWidth * 1.5] : [baseWidth * 0.6, baseWidth, baseWidth * 1.8];
+  const widths = tool === 'highlighter' ? [8, 12, 16, 20, 26, 32] : [0.8, 1.4, 2, 2.8, 3.6, 4.6, 6, 8, 10, 13, 16, 20];
+  void baseWidth;
   const currentWidth = tool === 'pen' ? penWidth : hlWidth;
-  const showColors = inkTool || tool === 'text' || (tool === 'lasso' && selection.size > 0);
+  const showColors = (inkTool && penMenu) || tool === 'text' || (tool === 'lasso' && selection.size > 0);
   const iconTool = (id: Tool, label: string, Icon: typeof PenLine) => (
     <button type="button" className={`cad-icon${tool === id ? ' is-on' : ''}`} aria-pressed={tool === id} aria-label={label} title={label}
-      onClick={() => { setTool(id); setMoreOpen(false); if (id !== 'lasso') setSelection(new Set()); if (id !== 'text') setActiveText(null); }}>
+      onClick={() => { setTool(id); setMoreOpen(false); setPenMenu(false); if (id !== 'lasso') setSelection(new Set()); if (id !== 'text') setActiveText(null); }}>
       <Icon size={20} strokeWidth={1.7} aria-hidden="true" />
     </button>
   );
@@ -1244,7 +1249,8 @@ function NotebookEditor({ notebook, onSave, onClose, addAsset, loadAsset }: {
 
       <div className="cad-dock-wrap">
         {(showColors || pickedImage || selection.size > 0) && (
-          <div className="cad-strip ni-panel" role="group" aria-label="Cor e espessura">
+          <div className={`cad-strip ni-panel${inkTool && penMenu ? ' cad-penmenu' : ''}`} role="group" aria-label="Cor e espessura">
+            {inkTool && penMenu && <p className="cad-penmenu-title">{presetById(activePreset ?? '')?.label ?? 'Caneta'}</p>}
             {showColors && (tool === 'highlighter' ? HIGHLIGHTS : INKS.slice(0, 8)).map((c) => (
               <button key={c} type="button" className={`cad-dot${currentColor === c ? ' is-on' : ''}`} style={{ background: c }} aria-pressed={currentColor === c} aria-label={INK_NAMES[c] ?? c}
                 onClick={() => {
@@ -1259,16 +1265,19 @@ function NotebookEditor({ notebook, onSave, onClose, addAsset, loadAsset }: {
                   <input type="color" value={currentColor.length === 7 ? currentColor : '#1f1f1f'} aria-label="Escolher outra cor"
                     onChange={(e) => (tool === 'highlighter' ? setHlColor(e.target.value) : setInkColor(e.target.value))} />
                 </label>
-                <span className="cad-sep" aria-hidden="true" />
-                {widths.map((w, i) => {
-                  const on = Math.abs(currentWidth - w) < 0.05;
-                  return (
-                    <button key={i} type="button" className={`cad-width${on ? ' is-on' : ''}`} aria-pressed={on} aria-label={['Fina', 'Média', 'Grossa'][i]}
-                      onClick={() => (tool === 'pen' ? setPenWidth(w) : setHlWidth(w))}>
-                      <span style={{ width: 6 + i * 5, height: 6 + i * 5, background: currentColor }} />
-                    </button>
-                  );
-                })}
+                <div className="cad-widths" role="group" aria-label="Espessura">
+                  {widths.map((w) => {
+                    const on = Math.abs(currentWidth - w) < 0.05;
+                    const dot = Math.max(2, Math.min(18, tool === 'highlighter' ? w / 2 : w * 1.1));
+                    return (
+                      <button key={w} type="button" className={`cad-width${on ? ' is-on' : ''}`} aria-pressed={on} aria-label={`Espessura ${w}`}
+                        onClick={() => (tool === 'pen' ? setPenWidth(w) : setHlWidth(w))}>
+                        <span style={{ width: dot, height: dot, background: currentColor }} />
+                        <small>{w}</small>
+                      </button>
+                    );
+                  })}
+                </div>
               </>
             )}
             {pickedImage && <button type="button" className="cad-chip" onClick={removePicked}><Trash2 size={15} aria-hidden="true" /> Apagar imagem</button>}
@@ -1284,7 +1293,7 @@ function NotebookEditor({ notebook, onSave, onClose, addAsset, loadAsset }: {
             {pens.map((p) => {
               const on = activePreset === p.id && tool === p.tool;
               return (
-                <button key={p.id} type="button" className={`cad-pen${on ? ' is-on' : ''}`} aria-pressed={on} aria-label={p.label} title={p.label} onClick={() => choosePreset(p)}>
+                <button key={p.id} type="button" className={`cad-pen${on ? ' is-on' : ''}`} aria-pressed={on} aria-label={p.label} title={p.label} onClick={() => { if (on) setPenMenu((v) => !v); else { setPenMenu(false); choosePreset(p); } }}>
                   <PenNib preset={on ? { ...p, color: p.tool === 'pen' ? inkColor : hlColor } : p} />
                 </button>
               );

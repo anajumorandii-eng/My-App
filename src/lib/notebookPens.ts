@@ -48,10 +48,10 @@ const P = (id: string, label: string, group: PenPreset['group'], tool: InkTool, 
 
 /** Caixa de canetas. Cor e espessura são o ponto de partida: mudam na barra. */
 export const PEN_KIT: readonly PenPreset[] = [
-  P('fonte-1', 'Tinteiro preta', 'Canetas', 'pen', 'fountain', '#1f1f1f', 3.4),
-  P('fonte-2', 'Tinteiro azul', 'Canetas', 'pen', 'fountain', '#2c4a7a', 3.4),
-  P('fonte-3', 'Tinteiro vinho', 'Canetas', 'pen', 'fountain', '#7a2e3b', 3.4),
-  P('fonte-4', 'Tinteiro verde', 'Canetas', 'pen', 'fountain', '#2f5d50', 3.4),
+  P('fonte-1', 'Tinteiro preta', 'Canetas', 'pen', 'fountain', '#1f1f1f', 3.6),
+  P('fonte-2', 'Tinteiro azul', 'Canetas', 'pen', 'fountain', '#2c4a7a', 3.6),
+  P('fonte-3', 'Tinteiro vinho', 'Canetas', 'pen', 'fountain', '#7a2e3b', 3.6),
+  P('fonte-4', 'Tinteiro verde', 'Canetas', 'pen', 'fountain', '#2f5d50', 3.6),
   P('esfero-1', 'Esferográfica preta', 'Canetas', 'pen', 'ballpoint', '#1f1f1f', 1.4),
   P('esfero-2', 'Esferográfica azul', 'Canetas', 'pen', 'ballpoint', '#1d4fa8', 1.4),
   P('esfero-3', 'Esferográfica vermelha', 'Canetas', 'pen', 'ballpoint', '#b3261e', 1.4),
@@ -185,7 +185,7 @@ export function strokePieces(stroke: Pick<Stroke, 'points' | 'width' | 'tool' | 
       // Reamostrado em passo fixo: ao soltar, o traço é simplificado e perde
       // pontos, e a ponta afinada (contada em pontos) sumia do traço gravado.
       const q = resample(p, 3), t = tapers(q, 0.3);
-      return [{ d: outline(q, (i) => (w / 2) * (0.3 + 1.3 * clamp01(q[i * 3 + 2])) * t[i]), mode: 'fill', opacity: 1 }];
+      return [{ d: outline(q, (i) => (w / 2) * (0.15 + 2.1 * clamp01(q[i * 3 + 2]) ** 1.3) * t[i]), mode: 'fill', opacity: 1 }];
     }
     case 'ballpoint':
       // Esferográfica quase não responde à pressão: a esfera rola igual.
