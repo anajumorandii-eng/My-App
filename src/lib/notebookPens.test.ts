@@ -90,3 +90,16 @@ test('a palma não rola a folha enquanto a caneta escreve', () => {
   assert.equal(touchMayScroll(calm, { pointerType: 'touch', width: 60, height: 45 }), false);
   assert.equal(touchMayScroll(calm, { pointerType: 'pen' }), false);
 });
+
+test('tinteiro e pincel não mudam de forma quando o traço é simplificado ao soltar', () => {
+  const full: number[] = [];
+  for (let i = 0; i <= 20; i++) full.push(10 + i * 5, 50, 0.5);
+  const simple = [10, 50, 0.5, 110, 50, 0.5];
+  for (const style of ['fountain', 'brush'] as const) {
+    const a = strokePieces({ tool: 'pen', style, width: 3.4, points: full });
+    const b = strokePieces({ tool: 'pen', style, width: 3.4, points: simple });
+    const span = (d: string) => { const ys = [...d.matchAll(/-?\d+(?:\.\d+)?/g)].map(Number).filter((_, i) => i % 2 === 1); return Math.max(...ys) - Math.min(...ys); };
+    assert.ok(Math.abs(span(a[0].d) - span(b[0].d)) < 0.2, style);
+    assert.ok(a[0].d.length > 200 && b[0].d.length > 200, 'as duas versões afinam nas pontas');
+  }
+});

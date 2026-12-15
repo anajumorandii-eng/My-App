@@ -48,15 +48,15 @@ const P = (id: string, label: string, group: PenPreset['group'], tool: InkTool, 
 
 /** Caixa de canetas. Cor e espessura são o ponto de partida: mudam na barra. */
 export const PEN_KIT: readonly PenPreset[] = [
-  P('fonte-1', 'Tinteiro preta', 'Canetas', 'pen', 'fountain', '#1f1f1f', 2.6),
-  P('fonte-2', 'Tinteiro azul', 'Canetas', 'pen', 'fountain', '#2c4a7a', 2.6),
-  P('fonte-3', 'Tinteiro vinho', 'Canetas', 'pen', 'fountain', '#7a2e3b', 2.6),
-  P('fonte-4', 'Tinteiro verde', 'Canetas', 'pen', 'fountain', '#2f5d50', 2.6),
-  P('esfero-1', 'Esferográfica preta', 'Canetas', 'pen', 'ballpoint', '#1f1f1f', 2),
-  P('esfero-2', 'Esferográfica azul', 'Canetas', 'pen', 'ballpoint', '#1d4fa8', 2),
-  P('esfero-3', 'Esferográfica vermelha', 'Canetas', 'pen', 'ballpoint', '#b3261e', 2),
-  P('mono-1', 'Monolinha preta', 'Canetas', 'pen', 'monoline', '#1f1f1f', 2.4),
-  P('mono-2', 'Monolinha roxa', 'Canetas', 'pen', 'monoline', '#5b3f7a', 2.4),
+  P('fonte-1', 'Tinteiro preta', 'Canetas', 'pen', 'fountain', '#1f1f1f', 3.4),
+  P('fonte-2', 'Tinteiro azul', 'Canetas', 'pen', 'fountain', '#2c4a7a', 3.4),
+  P('fonte-3', 'Tinteiro vinho', 'Canetas', 'pen', 'fountain', '#7a2e3b', 3.4),
+  P('fonte-4', 'Tinteiro verde', 'Canetas', 'pen', 'fountain', '#2f5d50', 3.4),
+  P('esfero-1', 'Esferográfica preta', 'Canetas', 'pen', 'ballpoint', '#1f1f1f', 1.4),
+  P('esfero-2', 'Esferográfica azul', 'Canetas', 'pen', 'ballpoint', '#1d4fa8', 1.4),
+  P('esfero-3', 'Esferográfica vermelha', 'Canetas', 'pen', 'ballpoint', '#b3261e', 1.4),
+  P('mono-1', 'Monolinha preta', 'Canetas', 'pen', 'monoline', '#1f1f1f', 3.6),
+  P('mono-2', 'Monolinha roxa', 'Canetas', 'pen', 'monoline', '#5b3f7a', 3.6),
   P('caligrafia', 'Caligrafia', 'Canetas', 'pen', 'calligraphy', '#1f1f1f', 5),
   P('lapis-1', 'Lápis grafite', 'Lápis', 'pen', 'pencil', '#4a4a4a', 2.2),
   P('lapis-2', 'Lápis azul', 'Lápis', 'pen', 'pencil', '#2c4a7a', 2.2),
@@ -179,7 +179,14 @@ export function strokePieces(stroke: Pick<Stroke, 'points' | 'width' | 'tool' | 
   const pressure = (i: number) => clamp01(p[i * 3 + 2]);
   switch (styleOf(stroke)) {
     case 'fountain':
-      return [{ d: outline(p, (i) => (w / 2) * (0.45 + 1.1 * pressure(i))), mode: 'fill', opacity: 1 }];
+    {
+      // Tinteiro: pressão e pontas afinadas. Antes só a pressão
+      // mudava a largura, e as canetas do kit pareciam todas a mesma.
+      // Reamostrado em passo fixo: ao soltar, o traço é simplificado e perde
+      // pontos, e a ponta afinada (contada em pontos) sumia do traço gravado.
+      const q = resample(p, 3), t = tapers(q, 0.3);
+      return [{ d: outline(q, (i) => (w / 2) * (0.3 + 1.3 * clamp01(q[i * 3 + 2])) * t[i]), mode: 'fill', opacity: 1 }];
+    }
     case 'ballpoint':
       // Esferográfica quase não responde à pressão: a esfera rola igual.
       return [{ d: outline(p, (i) => (w / 2) * (0.85 + 0.3 * pressure(i))), mode: 'fill', opacity: 0.94 }];
@@ -187,7 +194,10 @@ export function strokePieces(stroke: Pick<Stroke, 'points' | 'width' | 'tool' | 
       return [{ d: outline(p, () => w / 2), mode: 'fill', opacity: 1 }];
     case 'brush':
       // Pincel vai do fio à mancha: a pressão manda quase toda a largura.
-      return [{ d: outline(p, (i) => (w / 2) * (0.12 + 1.6 * pressure(i) ** 1.4)), mode: 'fill', opacity: 0.96 }];
+    {
+      const q = resample(p, 3), t = tapers(q, 0.1);
+      return [{ d: outline(q, (i) => (w / 2) * (0.12 + 1.6 * clamp01(q[i * 3 + 2]) ** 1.4) * t[i]), mode: 'fill', opacity: 0.96 }];
+    }
     case 'calligraphy': {
       // Bico chato a 45°: largo quando o gesto cruza o bico, fino ao longo dele.
       const nx = Math.SQRT1_2, ny = -Math.SQRT1_2;
@@ -225,6 +235,16 @@ export function strokePieces(stroke: Pick<Stroke, 'points' | 'width' | 'tool' | 
     default:
       return [{ d: outline(p, () => w / 2), mode: 'fill', opacity: 0.45, blend: 'multiply' }];
   }
+}
+
+/** Pontas afinando no começo e no fim, medidas em distância percorrida (e
+ *  não em pontos), para o traço simplificado ao soltar afinar igual. */
+function tapers(q: number[], floor: number): number[] {
+  const n = q.length / 3, along = [0];
+  for (let i = 1; i < n; i++) along.push(along[i - 1] + Math.hypot(q[i * 3] - q[i * 3 - 3], q[i * 3 + 1] - q[i * 3 - 2]));
+  const total = along[n - 1], reach = Math.min(18, total / 2);
+  if (reach < 1) return along.map(() => 1);
+  return along.map((d) => floor + (1 - floor) * Math.min(1, Math.min(d, total - d) / reach));
 }
 
 function avgPressure(p: number[]): number {
