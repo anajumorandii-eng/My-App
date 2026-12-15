@@ -2,21 +2,11 @@
   "schema_version": 1,
   "repository": "anajumorandii-eng/My-App",
   "branch": "main",
-  "source_commit": "d32c369c07a44e57041faab96722585c3033f5a7",
-  "generated_at_utc": "2026-12-15T20:30:54Z",
+  "source_commit": "bc0b42436996c6445e6fbc83a2728e8efcc5575e",
+  "generated_at_utc": "2026-12-15T23:08:58Z",
   "changed_files": [
-    "src/data/examPlaybooks.ts",
-    "src/data/examTheory/index.ts",
-    "src/data/examTheory/unifesp/discursivas-biologia.ts",
-    "src/data/examTheory/unifesp/discursivas-fisica.ts",
-    "src/data/examTheory/unifesp/discursivas-matematica.ts",
-    "src/data/examTheory/unifesp/discursivas-quimica.ts",
-    "src/data/examTheory/unifesp/index.ts",
-    "src/data/examTheory/unifesp/linguagens.ts",
-    "src/data/examTheory/unifesp/provas.ts",
-    "src/data/examTheory/unifesp/redacao.ts",
-    "src/lib/examTheoryUnifesp.test.ts",
-    "src/views/ProvaBanca.test.tsx"
+    "docs/ROTEIRO-ANTIGRAVITY-2026-12-15.md",
+    "src/data/examTheory/unifesp/discursivas-biologia.ts"
   ],
   "next_session": {
     "mode": "delta-only",
