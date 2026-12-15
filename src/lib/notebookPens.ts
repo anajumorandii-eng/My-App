@@ -180,10 +180,12 @@ export function strokePieces(stroke: Pick<Stroke, 'points' | 'width' | 'tool' | 
   switch (styleOf(stroke)) {
     case 'fountain':
     {
-      // Tinteiro: pressão, velocidade e pontas afinadas. Antes só a pressão
+      // Tinteiro: pressão e pontas afinadas. Antes só a pressão
       // mudava a largura, e as canetas do kit pareciam todas a mesma.
-      const n = p.length / 3;
-      return [{ d: outline(p, (i) => (w / 2) * (0.3 + 1.3 * pressure(i)) * speed(p, i) * taper(i, n, 0.3)), mode: 'fill', opacity: 1 }];
+      // Reamostrado em passo fixo: ao soltar, o traço é simplificado e perde
+      // pontos, e a ponta afinada (contada em pontos) sumia do traço gravado.
+      const q = resample(p, 3), t = tapers(q, 0.3);
+      return [{ d: outline(q, (i) => (w / 2) * (0.3 + 1.3 * clamp01(q[i * 3 + 2])) * t[i]), mode: 'fill', opacity: 1 }];
     }
     case 'ballpoint':
       // Esferográfica quase não responde à pressão: a esfera rola igual.
@@ -192,7 +194,10 @@ export function strokePieces(stroke: Pick<Stroke, 'points' | 'width' | 'tool' | 
       return [{ d: outline(p, () => w / 2), mode: 'fill', opacity: 1 }];
     case 'brush':
       // Pincel vai do fio à mancha: a pressão manda quase toda a largura.
-      return [{ d: outline(p, (i) => (w / 2) * (0.12 + 1.6 * pressure(i) ** 1.4) * taper(i, p.length / 3, 0.1)), mode: 'fill', opacity: 0.96 }];
+    {
+      const q = resample(p, 3), t = tapers(q, 0.1);
+      return [{ d: outline(q, (i) => (w / 2) * (0.12 + 1.6 * clamp01(q[i * 3 + 2]) ** 1.4) * t[i]), mode: 'fill', opacity: 0.96 }];
+    }
     case 'calligraphy': {
       // Bico chato a 45°: largo quando o gesto cruza o bico, fino ao longo dele.
       const nx = Math.SQRT1_2, ny = -Math.SQRT1_2;
@@ -232,19 +237,14 @@ export function strokePieces(stroke: Pick<Stroke, 'points' | 'width' | 'tool' | 
   }
 }
 
-/** Pontas afinando no começo e no fim, como a tinta que encosta e sai. */
-function taper(i: number, n: number, floor: number): number {
-  if (n < 4) return 1;
-  const t = Math.min(i, n - 1 - i) / Math.min(6, (n - 1) / 2);
-  return floor + (1 - floor) * Math.min(1, t);
-}
-
-/** Gesto rápido deixa menos tinta: sem isso, com o dedo (pressão fixa) a
- *  tinteiro saía idêntica à monolinha. */
-function speed(p: number[], i: number): number {
-  const n = p.length / 3, a = Math.max(0, i - 1), b = Math.min(n - 1, i + 1);
-  const d = Math.hypot(p[b * 3] - p[a * 3], p[b * 3 + 1] - p[a * 3 + 1]) / Math.max(1, b - a);
-  return Math.min(1.25, Math.max(0.55, 1.3 - d / 22));
+/** Pontas afinando no começo e no fim, medidas em distância percorrida (e
+ *  não em pontos), para o traço simplificado ao soltar afinar igual. */
+function tapers(q: number[], floor: number): number[] {
+  const n = q.length / 3, along = [0];
+  for (let i = 1; i < n; i++) along.push(along[i - 1] + Math.hypot(q[i * 3] - q[i * 3 - 3], q[i * 3 + 1] - q[i * 3 - 2]));
+  const total = along[n - 1], reach = Math.min(18, total / 2);
+  if (reach < 1) return along.map(() => 1);
+  return along.map((d) => floor + (1 - floor) * Math.min(1, Math.min(d, total - d) / reach));
 }
 
 function avgPressure(p: number[]): number {
