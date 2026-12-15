@@ -20,7 +20,7 @@ import {
 } from '../lib/notebooks';
 import {
   DEFAULT_KIT_IDS, PEN_KIT, parseKit, presetById, strokePieces, styleOf, touchMayDraw, type PenPreset, type PenStyle,
-  touchMayScroll,
+  touchMayScroll, inkPressure,
 } from '../lib/notebookPens';
 import CadernosCrivo, { type CaptureRequest } from './CadernosCrivo';
 import { notesToLines, type NotebookCardDraft, type NotebookNotes } from '../lib/notebookAi';
@@ -780,7 +780,7 @@ function NotebookEditor({ notebook, onSave, onClose, addAsset, loadAsset }: {
   };
   // Pressão real só vem da caneta; mouse informa 0 ou 0,5 fixo, e o toque
   // às vezes 1. Nesses casos a largura fica constante.
-  const pressureOf = (e: React.PointerEvent) => (e.pointerType === 'pen' && e.pressure > 0 ? e.pressure : 0.5);
+  const pressureOf = (e: React.PointerEvent) => inkPressure(e.pointerType, e.pressure);
 
   const selectionBox = useMemo(() => {
     const chosen = shown.strokes.filter((s) => selection.has(s.id));
@@ -936,7 +936,7 @@ function NotebookEditor({ notebook, onSave, onClose, addAsset, loadAsset }: {
         });
       } else {
         const ev2 = ev as PointerEvent;
-        cur.points.push(x, y, ev2.pointerType === 'pen' && ev2.pressure > 0 ? ev2.pressure : 0.5);
+        cur.points.push(x, y, inkPressure(ev2.pointerType, ev2.pressure));
       }
     }
     if (cur.kind === 'pen' || cur.kind === 'highlighter') setLiveStroke((s) => (s ? { ...s, points: cur.points.slice() } : s));

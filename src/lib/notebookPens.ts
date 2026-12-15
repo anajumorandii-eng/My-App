@@ -269,12 +269,16 @@ export function strokeReach(stroke: Pick<Stroke, 'width' | 'tool' | 'style'>): n
 
 /**
  * Toque de palma: área de contato larga. O iPad informa width/height do
- * toque em pixels CSS; ponta de dedo fica entre 10 e 25, a lateral da mão
- * passa de 40. Navegador que não informa (0 ou 1) não é tratado como palma.
+ * toque em pixels CSS. O limite era 40, tirado de medida de mouse e
+ * simulação: no iPad o Safari dá ao dedo 40 a 60, e todo dedo virava palma
+ * — a folha não rolava e o dedo não riscava. A lateral da mão passa de 70.
+ * Navegador que não informa (0 ou 1) não é tratado como palma.
  */
+export const PALM_MIN_PX = 70;
+
 export function looksLikePalm(contact: { pointerType: string; width?: number; height?: number }): boolean {
   if (contact.pointerType !== 'touch') return false;
-  return Math.max(contact.width ?? 0, contact.height ?? 0) >= 40;
+  return Math.max(contact.width ?? 0, contact.height ?? 0) >= PALM_MIN_PX;
 }
 
 /**
@@ -305,4 +309,16 @@ export function touchMayScroll(
   if (contact.pointerType !== 'touch') return false;
   if (state.penDown || state.msSincePen < PEN_REST_MS || state.otherTouches > 0) return false;
   return !looksLikePalm(contact);
+}
+
+/**
+ * Pressão da caneta já na escala em que as pontas foram desenhadas. A Apple
+ * Pencil escrevendo normalmente fica entre 0,15 e 0,45; as fórmulas das
+ * pontas só se separam acima de 0,5, então na letra de todo dia tinteiro,
+ * esferográfica e lápis saíam quase da mesma largura. Sem pressão (dedo,
+ * mouse) fica no meio da escala.
+ */
+export function inkPressure(pointerType: string, raw: number): number {
+  if (pointerType !== 'pen' || !(raw > 0)) return 0.5;
+  return Math.min(1, raw * 1.8);
 }
