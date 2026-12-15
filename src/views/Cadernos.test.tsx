@@ -189,3 +189,39 @@ it('com a caixa de canetas aberta, Ctrl+Z não mexe na página por trás', () =>
   fireEvent.keyDown(screen.getByRole('dialog'), { key: 'Escape' });
   expect(screen.queryByRole('dialog')).toBeNull();
 });
+
+it('pinça de dois dedos amplia a folha sem riscar', () => {
+  render(<Cadernos />);
+  openNew();
+  fireEvent.change(screen.getByLabelText('Título'), { target: { value: 'Zoom' } });
+  fireEvent.click(screen.getByRole('button', { name: 'Criar e abrir' }));
+  const page = screen.getByRole('img', { name: /Página 1 de Zoom/ });
+  fireEvent.pointerDown(page, { pointerId: 11, pointerType: 'touch', clientX: 100, clientY: 100, width: 10, height: 10 });
+  fireEvent.pointerDown(page, { pointerId: 12, pointerType: 'touch', clientX: 200, clientY: 100, width: 10, height: 10 });
+  fireEvent.pointerMove(page, { pointerId: 12, pointerType: 'touch', clientX: 300, clientY: 100 });
+  fireEvent.pointerUp(page, { pointerId: 12, pointerType: 'touch' });
+  fireEvent.pointerUp(page, { pointerId: 11, pointerType: 'touch' });
+  expect(screen.getByRole('img', { name: /0 traços/ })).toBeTruthy();
+  fireEvent.click(screen.getByRole('button', { name: 'Mais opções' }));
+  expect(screen.getByText('200%')).toBeTruthy();
+});
+
+it('o lugar das ferramentas fica gravado no aparelho', () => {
+  render(<Cadernos />);
+  openNew();
+  fireEvent.click(screen.getByRole('button', { name: 'Criar e abrir' }));
+  fireEvent.click(screen.getByRole('button', { name: 'Mais opções' }));
+  fireEvent.change(screen.getByLabelText('Lugar das ferramentas'), { target: { value: 'left' } });
+  expect(JSON.parse(localStorage.getItem('crivo-dock-v1') ?? '{}').pos).toBe('left');
+  expect(document.querySelector('.cad-dock-wrap.dock-left')).toBeTruthy();
+});
+
+it('ferramentas flutuantes gravadas fora da tela voltam para dentro', () => {
+  localStorage.setItem('crivo-dock-v1', JSON.stringify({ pos: 'float', x: 5000, y: 5000 }));
+  render(<Cadernos />);
+  openNew();
+  fireEvent.click(screen.getByRole('button', { name: 'Criar e abrir' }));
+  const wrap = document.querySelector('.cad-dock-wrap.dock-float') as HTMLElement;
+  expect(parseFloat(wrap.style.left)).toBeLessThanOrEqual(window.innerWidth - 120);
+  expect(parseFloat(wrap.style.top)).toBeLessThanOrEqual(window.innerHeight - 80);
+});

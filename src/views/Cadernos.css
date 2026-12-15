@@ -331,3 +331,37 @@
 .cadernos-editor { color: #1f1f22; --text-muted: #6b6b72; }
 .cadernos-editor .cad-top, .cadernos-editor .cadernos-editor-title, .cadernos-editor .cadernos-pages { color: #1f1f22; }
 .cadernos-editor .cadernos-pagecount, .cadernos-editor .cadernos-pages li button, .cadernos-editor .cad-addpage { color: #6b6b72; }
+
+/* ---- Dock como no Notas+ (15/12/2026): canetas brancas maiores, desfazer e
+   refazer em círculos à esquerda, e o lugar escolhido pela estudante. ---- */
+.cadernos-editor .cad-dock { border-radius: 26px; padding: .15rem .7rem .15rem .5rem; gap: .25rem; }
+.cadernos-editor .cad-pens { height: 58px; gap: .35rem; padding: 0 .5rem; }
+.cadernos-editor .cad-pen { width: 28px; height: 64px; transform: translateY(14px); }
+.cadernos-editor .cad-pen:hover { transform: translateY(9px); }
+.cadernos-editor .cad-pen.is-on { transform: translateY(0); }
+.cadernos-editor .cad-nib { width: 28px; height: 64px; filter: drop-shadow(0 1px 1.2px rgba(0,0,0,.22)); }
+.cad-round { width: 36px; min-width: 36px; height: 36px; border-radius: 50%; background: #ececee; }
+.cad-round:disabled { opacity: .55; }
+.cad-grip { display: grid; place-items: center; width: 22px; height: 40px; color: #9a9aa0; cursor: grab; touch-action: none; }
+
+.cadernos-editor .cad-dock-wrap.dock-top { top: calc(64px + env(safe-area-inset-top)); bottom: auto; }
+.cadernos-editor .cad-dock-wrap.dock-top .cad-strip { order: 2; }
+.cadernos-editor .cad-dock-wrap.dock-float { transform: none; bottom: auto; right: auto; align-items: flex-start; }
+.cadernos-editor .cad-dock-wrap.dock-left, .cadernos-editor .cad-dock-wrap.dock-right {
+  top: 50%; bottom: auto; transform: translateY(-50%); flex-direction: row; max-width: none; max-height: calc(100vh - 6rem); }
+.cadernos-editor .cad-dock-wrap.dock-left { left: .7rem; }
+.cadernos-editor .cad-dock-wrap.dock-right { left: auto; right: .7rem; flex-direction: row-reverse; }
+.dock-left .cad-dock, .dock-right .cad-dock { flex-direction: column; padding: .5rem .15rem; overflow-y: auto; overflow-x: hidden; }
+.dock-left .cad-pens, .dock-right .cad-pens { flex-direction: column; height: auto; width: 64px; padding: .4rem 0; gap: .2rem; }
+.dock-left .cad-pen, .dock-right .cad-pen { position: relative; width: 64px; height: 30px; overflow: visible; }
+.dock-left .cad-pen .cad-nib, .dock-right .cad-pen .cad-nib { position: absolute; left: 18px; top: -17px; }
+.dock-left .cad-pen .cad-nib { transform: rotate(90deg); }
+.dock-right .cad-pen .cad-nib { transform: rotate(-90deg); }
+.dock-left .cad-pen { transform: translateX(-14px); } .dock-left .cad-pen.is-on { transform: none; }
+.dock-right .cad-pen { transform: translateX(14px); } .dock-right .cad-pen.is-on { transform: none; }
+.dock-left .cad-round, .dock-right .cad-round { margin: 0 auto; }
+@media (min-width: 901px) { .cadernos-editor .cad-dock-wrap.dock-left { left: calc(92px + .7rem); } }
+.dock-left .cad-sep, .dock-right .cad-sep { width: 26px; height: 1px; margin: .3rem 0; }
+.dock-left .cad-menu-up, .dock-right .cad-menu-up { bottom: 0; top: auto; }
+.dock-left .cad-menu-up { left: calc(100% + 10px); right: auto; }
+.dock-right .cad-menu-up { right: calc(100% + 10px); }
