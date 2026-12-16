@@ -2,6 +2,8 @@ import { EssayReviewAudit, type EssayAudit } from '../components/EssayReviewAudi
 import { EssayWorkshop } from '../components/EssayWorkshop';
 import { MedicineEssayGuide } from '../components/MedicineEssayGuide';
 import { EnemEssayAxesPanel } from '../components/EnemEssayAxesPanel';
+import { RepertoireBank } from '../components/RepertoireBank';
+import { REPERTOIRE_BOARDS, type RepertoireBoard } from '../data/essayRepertoire';
 import { emptyEssayPlan, type EssayPlan } from '../data/essayWorkshop';
 import { medicineEssayGuides, type MedicineEssayBoard } from '../data/vunespMedicineEssayGuide';
 import { readEssayCurrent, readEssayVersions, essayCorrectionQuestion, type EssayVersion } from '../lib/essayWorkspace';
@@ -28,10 +30,11 @@ import { addUserErrorLog } from '../lib/userData';
 import { medicineErrorsPath } from '../lib/medicinePreparation';
 import { SUBJECT_ICONS } from './Dashboard';
 
-type Tab = 'enem2026' | 'famerpUnifesp' | 'pratica' | 'estrutura' | 'bancas' | 'erros' | 'checklist';
+type Tab = 'repertorios' | 'enem2026' | 'famerpUnifesp' | 'pratica' | 'estrutura' | 'bancas' | 'erros' | 'checklist';
 
 const TABS: { id: Tab; label: string }[] = [
   { id: 'pratica', label: 'Escrever e Reescrever' },
+  { id: 'repertorios', label: 'Repertórios' },
   { id: 'enem2026', label: 'ENEM 2026: eixos e repertório' },
   { id: 'estrutura', label: 'Guia de Estrutura' },
   { id: 'bancas', label: 'Por Vestibular' },
@@ -115,10 +118,14 @@ export default function Redacao() {
   const practiceBoard = (Object.keys(medicineEssayGuides) as MedicineEssayBoard[]).find(item => item.toLowerCase() === requestedBoard);
   const account = user?.uid ?? 'demo';
   const scope = practiceBoard ? `${account}:${practiceBoard}` : account;
-  const initialTab = practiceBoard && params.get('guia') === '1' ? 'famerpUnifesp' : 'pratica';
-  return <EssayEditor key={`${scope}:${initialTab}`} scope={scope} uid={user?.uid} practiceBoard={practiceBoard} initialTab={initialTab} />;
+  // ?repertorio=<banca> vem de Provas e bancas e abre direto o banco de repertórios daquela banca.
+  const requestedRepertoire = params.get('repertorio')?.trim().toLowerCase();
+  const repertoireBoard = REPERTOIRE_BOARDS.find(item => item.toLowerCase() === requestedRepertoire)
+    ?? (requestedRepertoire !== undefined ? practiceBoard : undefined);
+  const initialTab: Tab = requestedRepertoire !== undefined ? 'repertorios' : practiceBoard && params.get('guia') === '1' ? 'famerpUnifesp' : 'pratica';
+  return <EssayEditor key={`${scope}:${initialTab}`} scope={scope} uid={user?.uid} practiceBoard={practiceBoard} initialTab={initialTab} repertoireBoard={repertoireBoard ?? practiceBoard} />;
 }
-function EssayEditor({ scope, uid, practiceBoard, initialTab }: { scope: string; uid?: string; practiceBoard?: MedicineEssayBoard; initialTab: Tab }) {
+function EssayEditor({ scope, uid, practiceBoard, initialTab, repertoireBoard }: { scope: string; uid?: string; practiceBoard?: MedicineEssayBoard; initialTab: Tab; repertoireBoard?: RepertoireBoard }) {
   const currentKey = `crivo_essay_current_v1:${scope}`;
   const [savedWorkspace] = useState(() => readEssayCurrent(scope, practiceBoard));
   const versionsKey = `crivo_essay_versions_v1:${scope}`;
@@ -254,6 +261,8 @@ function EssayEditor({ scope, uid, practiceBoard, initialTab }: { scope: string;
           );
         })}
       </div>
+
+      {tab === 'repertorios' && <RepertoireBank initialBoard={repertoireBoard} />}
 
       {tab === 'enem2026' && <EnemEssayAxesPanel onPractice={nextTheme => {
         // Guarda o texto aberto como versão antes de trocar de proposta, como a

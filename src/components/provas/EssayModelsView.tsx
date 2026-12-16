@@ -28,6 +28,7 @@ export function EssayModelsView({ boardName, essays }: { boardName: string; essa
             <p className="text-sm">Cada modelo foi escrito pelo CRIVO no padrão de nota máxima da grade da Vunesp (Tema, Estrutura, Língua e Coesão), em quatro parágrafos e cerca de 28 linhas. Ao lado de cada parágrafo está o que ele garante na correção.</p>
             <p className="text-sm flex items-start gap-1.5"><AlertTriangle className="w-4 h-4 shrink-0 mt-0.5" aria-hidden /><span>Use os modelos para estudar decisões, não para decorar: o edital zera a redação idêntica ou muito semelhante a um modelo.</span></p>
             <Link className={LINK} to="/redacao">Critérios do edital, o que zera e exercícios: aba Redação</Link>
+            <Link className={LINK} to={`/redacao?repertorio=${encodeURIComponent(boardName)}`}>Repertórios e modelos coringa: {boardName}</Link>
           </>
         )}
       </Panel>
@@ -37,15 +38,16 @@ export function EssayModelsView({ boardName, essays }: { boardName: string; essa
   );
 }
 
-function EssayModelCard({ boardName, essay: e }: { boardName: string; essay: EssayModel }) {
+/** Também mostra os modelos coringa do banco de repertórios, que não têm ano. */
+export function EssayModelCard({ boardName, essay: e, label }: { boardName: string; essay: Omit<EssayModel, 'year'> & { year?: number }; label?: string }) {
   const body = useRef<HTMLDivElement>(null);
   return (
         <details className="ni-panel p-4 space-y-3">
           <summary className="cursor-pointer flex flex-wrap items-baseline gap-2">
-            <span className="text-xs">{e.year}</span>
+            <span className="text-xs">{label ?? e.year}</span>
             <span className="font-semibold">{e.theme}</span>
           </summary>
-          <StudyReaderButton title={`Redação-modelo — ${e.year} — ${boardName}`} getContent={() => body.current} />
+          <StudyReaderButton title={`Redação-modelo — ${label ?? e.year} — ${boardName}`} getContent={() => body.current} />
           <div ref={body} className="space-y-3" data-print-subject="Redação" data-print-subtopic={e.theme} data-print-board={boardName} data-print-purpose="Redação-modelo comentada">
 
           <section className="space-y-1">
