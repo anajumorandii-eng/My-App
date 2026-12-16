@@ -31,8 +31,8 @@ export interface DailyStudyAvailabilityState {
   loading: boolean;
   syncError: string | null;
   saveSchedule: (schedule: WeeklySchedule) => Promise<boolean>;
-  saveException: (exception: ScheduleException) => Promise<void>;
-  deleteException: () => Promise<void>;
+  saveException: (exception: ScheduleException) => Promise<boolean>;
+  deleteException: () => Promise<boolean>;
 }
 
 export function useDailyStudyAvailability(localDate: string): DailyStudyAvailabilityState {
@@ -144,8 +144,10 @@ export function useDailyStudyAvailability(localDate: string): DailyStudyAvailabi
       if (user) await saveStoredException(user.uid, nextException);
       if (scheduleRef.current) updateResolvedState(scheduleRef.current, nextException);
       setSyncError(calendarRef.current.status === 'failed' ? calendarRef.current.warning : null);
+      return true;
     } catch {
       setSyncError(SAVE_WARNING);
+      return false;
     }
   }, [updateResolvedState, user]);
 
@@ -154,8 +156,10 @@ export function useDailyStudyAvailability(localDate: string): DailyStudyAvailabi
       if (user) await deleteStoredException(user.uid, localDate);
       if (scheduleRef.current) updateResolvedState(scheduleRef.current, undefined);
       setSyncError(calendarRef.current.status === 'failed' ? calendarRef.current.warning : null);
+      return true;
     } catch {
       setSyncError(SAVE_WARNING);
+      return false;
     }
   }, [localDate, updateResolvedState, user]);
 

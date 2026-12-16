@@ -6,6 +6,7 @@ import { createCourseRoutine } from './courseRoutine';
 import { entriesAreSafe } from './scheduleSafety';
 import { AgendaPlanner } from './AgendaPlanner';
 import { useStudyPlan } from '../../hooks/useStudyPlan';
+import { BUSINESS_DAYS, copyDayToBusinessDays, formatDurationPt, summarizeWeeklyStudy } from './weeklyRoutineTools';
 import './agenda.css';
 import {
   SAO_PAULO_TIME_ZONE,
@@ -67,6 +68,8 @@ export default function AgendaView() {
   const [draftSchedule, setDraftSchedule] = useState<WeeklySchedule>();
   const [editedEntryIds, setEditedEntryIds] = useState<Set<string>>(new Set());
   const [scheduleSaveError, setScheduleSaveError] = useState<string | null>(null);
+  const [scheduleStatus, setScheduleStatus] = useState<string | null>(null);
+  const [exceptionStatus, setExceptionStatus] = useState<string | null>(null);
   const [exceptionForm, setExceptionForm] = useState<ExceptionForm>(() => newExceptionForm(localDate));
 
   useEffect(() => {
@@ -76,10 +79,14 @@ export default function AgendaView() {
 
   useEffect(() => {
     setExceptionForm(newExceptionForm(localDate, exception));
+    setExceptionStatus(null);
   }, [exception, localDate]);
+
+  const weeklySummary = draftSchedule ? summarizeWeeklyStudy(draftSchedule) : null;
 
   const updateStudyWindow = (day: Weekday, entryId: string, field: 'start' | 'end' | 'label' | 'kind' | 'purpose', value: string) => {
     setScheduleSaveError(null);
+    setScheduleStatus(null);
     setDraftSchedule((current) => current && {
       ...current,
       days: {
@@ -90,18 +97,45 @@ export default function AgendaView() {
     setEditedEntryIds((current) => new Set(current).add(entryId));
   };
 
-  const addStudyWindow = (day: Weekday) => setDraftSchedule((current) => current && ({
-    ...current,
-    days: { ...current.days, [day]: [...current.days[day], { id: `${day}-study-${Date.now()}-${Math.random().toString(36).slice(2, 7)}`, label: 'Estudo autônomo', kind: 'study_window', start: '14:40', end: day === 'sunday' ? '15:30' : '20:30' }] },
-  }));
+  const addStudyWindow = (day: Weekday) => {
+    setScheduleSaveError(null);
+    setScheduleStatus(null);
+    setDraftSchedule((current) => current && ({
+      ...current,
+      days: { ...current.days, [day]: [...current.days[day], { id: `${day}-study-${Date.now()}-${Math.random().toString(36).slice(2, 7)}`, label: 'Estudo autônomo', kind: 'study_window', start: '14:40', end: day === 'sunday' ? '15:30' : '20:30' }] },
+    }));
+  };
 
-  const removeStudyWindow = (day: Weekday, entryId: string) => setDraftSchedule((current) => current && ({
-    ...current,
-    days: { ...current.days, [day]: current.days[day].filter((entry) => entry.id !== entryId) },
-  }));
+  const removeStudyWindow = (day: Weekday, entryId: string) => {
+    setScheduleSaveError(null);
+    setScheduleStatus(null);
+    setDraftSchedule((current) => current && ({
+      ...current,
+      days: { ...current.days, [day]: current.days[day].filter((entry) => entry.id !== entryId) },
+    }));
+  };
+
+  const copyDayToWeekdays = (sourceDay: Weekday, label: string) => {
+    if (!draftSchedule) return;
+    const copied = copyDayToBusinessDays(draftSchedule, sourceDay);
+    const sourceEntries = draftSchedule.days[sourceDay];
+    const nextEdited = new Set(editedEntryIds);
+    for (const day of BUSINESS_DAYS) {
+      if (day === sourceDay) continue;
+      copied.days[day].forEach((entry, index) => {
+        const origin = sourceEntries[index];
+        if (origin && editedEntryIds.has(origin.id)) nextEdited.add(entry.id);
+      });
+    }
+    setDraftSchedule(copied);
+    setEditedEntryIds(nextEdited);
+    setScheduleSaveError(null);
+    setScheduleStatus(`Horários de ${label.toLowerCase()} copiados para segunda a sexta no rascunho. Clique em Salvar semana para aplicar.`);
+  };
 
   const saveWeeklySchedule = async () => {
     if (!draftSchedule) return;
+    setScheduleStatus(null);
     const invalidWindow = WEEKDAYS
       .flatMap(({ key }) => draftSchedule.days[key])
       .find((entry) => entry.kind === 'study_window' && entry.end <= entry.start);
@@ -127,6 +161,7 @@ export default function AgendaView() {
       return;
     }
     setScheduleSaveError(null);
+    setScheduleStatus('Semana recorrente salva.');
     setDraftSchedule(confirmedSchedule);
     setEditedEntryIds(new Set());
   };
@@ -143,11 +178,20 @@ export default function AgendaView() {
         : {}),
       updatedAt: new Date().toISOString(),
     };
-    await saveException(nextException);
+    const saved = await saveException(nextException);
+    if (saved) setExceptionStatus(`Exceção salva para ${exceptionForm.localDate}.`);
+    else setExceptionStatus(null);
+  };
+
+  const removeDateException = async () => {
+    const removed = await deleteException();
+    if (removed) setExceptionStatus(`Exceção removida de ${exceptionForm.localDate}.`);
+    else setExceptionStatus(null);
   };
 
   const updateException = <Field extends keyof ExceptionForm>(field: Field, value: ExceptionForm[Field]) => {
     if (field === 'localDate' && !/^\d{4}-\d{2}-\d{2}$/.test(value as string)) return;
+    setExceptionStatus(null);
     setExceptionForm((current) => ({ ...current, [field]: value }));
     if (field === 'localDate') setLocalDate(value as string);
   };
@@ -179,11 +223,19 @@ export default function AgendaView() {
         <div>
           <h2 id="semana-recorrente" className="text-xl font-semibold">Semana recorrente</h2>
           <p className="text-sm text-zinc-600 dark:text-zinc-400">Edite aulas, refeições, deslocamentos, descanso e janelas de estudo. Confirme as estimativas antes de salvar.</p>
+          {weeklySummary && (
+            <p className="text-xs text-[var(--dim)] mt-1">
+              Resumo do rascunho: <strong>{formatDurationPt(weeklySummary.totalMinutes)}</strong> de estudo na semana
+              {weeklySummary.reviewMinutes > 0
+                ? ` (${formatDurationPt(weeklySummary.studyMinutes)} de estudo + ${formatDurationPt(weeklySummary.reviewMinutes)} de revisão)`
+                : ''} · {weeklySummary.daysWithStudy} {weeklySummary.daysWithStudy === 1 ? 'dia' : 'dias'} com estudo.
+            </p>
+          )}
         </div>
         <div className="rounded-xl border border-[var(--line)] p-4 space-y-2">
           <h3 className="font-semibold">Rotina com cursinho e revisão noturna</h3>
           <p className="text-sm text-[var(--dim)]">Modelo do cronograma: aulas até 13h45, Obras quinta 15h50–16h40, pausas de 15 minutos e revisão 20h30–21h. Horários e deslocamentos aguardam sua conferência. Carregar altera o rascunho; use Salvar semana para aplicar.</p>
-          <button type="button" className="text-sm underline" onClick={() => { setDraftSchedule(createCourseRoutine(new Date().toISOString())); setEditedEntryIds(new Set()); setScheduleSaveError(null); }}>Carregar rotina do cronograma</button>
+          <button type="button" className="text-sm underline" onClick={() => { setDraftSchedule(createCourseRoutine(new Date().toISOString())); setEditedEntryIds(new Set()); setScheduleSaveError(null); setScheduleStatus('Modelo carregado no rascunho. Revise os horários e clique em Salvar semana para aplicar.'); }}>Carregar rotina do cronograma</button>
         </div>
         <div className="grid gap-3 md:grid-cols-2 xl:grid-cols-3">
           {WEEKDAYS.map(({ key, label }) => (
@@ -191,6 +243,8 @@ export default function AgendaView() {
               <WeekdayCard
                 label={label}
                 entries={draftSchedule?.days[key] ?? []}
+                canCopyToBusinessDays={BUSINESS_DAYS.includes(key) && (draftSchedule?.days[key].length ?? 0) > 0}
+                onCopyToBusinessDays={() => copyDayToWeekdays(key, label)}
                 onChange={(entryId, field, value) => updateStudyWindow(key, entryId, field, value)}
                 onAdd={() => addStudyWindow(key)}
                 onRemove={(entryId) => removeStudyWindow(key, entryId)}
@@ -198,9 +252,12 @@ export default function AgendaView() {
             </div>
           ))}
         </div>
-        <button type="button" onClick={() => void saveWeeklySchedule()} disabled={!draftSchedule} className="agenda-save inline-flex items-center px-4 py-2 rounded-lg text-sm font-medium disabled:opacity-50">
-          <Save className="w-4 h-4 mr-2" /> Salvar semana
-        </button>
+        <div className="flex flex-wrap items-center gap-3">
+          <button type="button" onClick={() => void saveWeeklySchedule()} disabled={!draftSchedule} className="agenda-save inline-flex items-center px-4 py-2 rounded-lg text-sm font-medium disabled:opacity-50">
+            <Save className="w-4 h-4 mr-2" /> Salvar semana
+          </button>
+          {scheduleStatus && <p role="status" className="text-sm text-[var(--dim)]">{scheduleStatus}</p>}
+        </div>
         {scheduleSaveError && <p role="alert" className="text-sm text-red-700 dark:text-red-300">{scheduleSaveError}</p>}
       </section>
 
@@ -227,9 +284,10 @@ export default function AgendaView() {
             <Field label="Fim do intervalo"><input aria-label="Fim do intervalo" type="time" value={exceptionForm.end} onChange={(event) => updateException('end', event.target.value)} className="field" /></Field>
           </>}
         </div>
-        <div className="flex gap-3">
+        <div className="flex flex-wrap items-center gap-3">
           <button type="button" onClick={() => void saveDateException()} className="agenda-save inline-flex items-center px-4 py-2 rounded-lg text-sm font-medium">Salvar exceção</button>
-          {exception && <button type="button" onClick={() => void deleteException()} className="px-4 py-2 rounded-lg border border-zinc-300 dark:border-zinc-700 text-sm font-medium">Remover exceção</button>}
+          {exception && <button type="button" onClick={() => void removeDateException()} className="px-4 py-2 rounded-lg border border-zinc-300 dark:border-zinc-700 text-sm font-medium">Remover exceção</button>}
+          {exceptionStatus && <p role="status" className="text-sm text-[var(--dim)]">{exceptionStatus}</p>}
         </div>
       </section>
 
@@ -246,7 +304,15 @@ function Field({ label, children }: { label: string; children: React.ReactNode }
   return <label className="block text-sm font-medium text-zinc-700 dark:text-zinc-300">{label}<span className="mt-1 block">{children}</span></label>;
 }
 
-function WeekdayCard({ label, entries, onChange, onAdd, onRemove }: { label: string; entries: ScheduleEntry[]; onChange: (entryId: string, field: 'start' | 'end' | 'label' | 'kind' | 'purpose', value: string) => void; onAdd: () => void; onRemove: (entryId: string) => void }) {
+function WeekdayCard({ label, entries, canCopyToBusinessDays, onCopyToBusinessDays, onChange, onAdd, onRemove }: {
+  label: string;
+  entries: ScheduleEntry[];
+  canCopyToBusinessDays: boolean;
+  onCopyToBusinessDays: () => void;
+  onChange: (entryId: string, field: 'start' | 'end' | 'label' | 'kind' | 'purpose', value: string) => void;
+  onAdd: () => void;
+  onRemove: (entryId: string) => void;
+}) {
   return <article className="rounded-xl border border-[var(--line)] bg-[var(--surface)] p-3 space-y-3">
     <h3 className="font-semibold">{label}</h3>
     {entries.map((entry, index) => <details key={entry.id} className="border-t border-[var(--line)] pt-2">
@@ -260,6 +326,18 @@ function WeekdayCard({ label, entries, onChange, onAdd, onRemove }: { label: str
         <button type="button" onClick={() => onRemove(entry.id)} className="text-sm text-red-700 dark:text-red-400">Remover {entry.kind === 'study_window' ? 'janela' : 'atividade'}</button>
       </div>
     </details>)}
-    <button type="button" onClick={onAdd} className="text-sm underline">Adicionar janela ou compromisso</button>
+    <div className="flex flex-wrap items-center justify-between gap-2">
+      <button type="button" onClick={onAdd} className="text-sm underline">Adicionar janela ou compromisso</button>
+      {canCopyToBusinessDays && (
+        <button
+          type="button"
+          onClick={onCopyToBusinessDays}
+          aria-label={`Copiar horários de ${label.toLowerCase()} para segunda a sexta`}
+          className="text-xs underline text-[var(--dim)] hover:text-[var(--text)]"
+        >
+          Copiar para seg–sex
+        </button>
+      )}
+    </div>
   </article>;
 }

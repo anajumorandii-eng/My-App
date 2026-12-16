@@ -36,7 +36,7 @@ vi.mock('./useDailyStudyAvailability', () => ({
     syncError: null,
     saveSchedule: availabilityState.saveSchedule,
     saveException: availabilityState.saveException,
-    deleteException: vi.fn(),
+    deleteException: vi.fn().mockResolvedValue(true),
     });
   },
 }));
@@ -58,7 +58,7 @@ describe('AgendaView', () => {
     vi.setSystemTime(new Date('2026-08-24T15:00:00.000Z'));
     availabilityState.schedule = createInitialWeeklySchedule('2026-08-24T15:00:00.000Z');
     availabilityState.saveSchedule.mockReset().mockResolvedValue(true);
-    availabilityState.saveException.mockReset().mockResolvedValue(undefined);
+    availabilityState.saveException.mockReset().mockResolvedValue(true);
     availabilityState.requestedDates = [];
   });
 
@@ -232,4 +232,27 @@ it('carrega rotina como rascunho sem persistir nem substituir a agenda salva', (
   expect(screen.getAllByText(/20:30–21:00/).length).toBe(6);
   expect(screen.getByText(/Aula de Obras: 15:50–16:40/)).toBeInTheDocument();
   expect(availabilityState.schedule.days.thursday[0].end).toBe('17:35');
+  expect(screen.getByText(/Modelo carregado no rascunho/i)).toBeInTheDocument();
+});
+
+it('copia um dia útil para segunda a sexta no rascunho e confirma quando salva', async () => {
+  availabilityState.schedule = createInitialWeeklySchedule('2026-10-13T12:00:00Z');
+  availabilityState.saveSchedule.mockResolvedValue(true);
+  render(<AgendaView />);
+
+  fireEvent.change(screen.getByLabelText('Início de segunda-feira'), { target: { value: '15:00' } });
+  fireEvent.click(screen.getByRole('button', { name: 'Copiar horários de segunda-feira para segunda a sexta' }));
+
+  expect(availabilityState.saveSchedule).not.toHaveBeenCalled();
+  expect(screen.getByText(/Horários de segunda-feira copiados para segunda a sexta/i)).toBeInTheDocument();
+  expect(screen.getByLabelText('Início de quinta-feira')).toHaveValue('15:00');
+
+  await act(async () => {
+    fireEvent.click(screen.getByRole('button', { name: 'Salvar semana' }));
+  });
+
+  expect(screen.getByText('Semana recorrente salva.')).toBeInTheDocument();
+  const saved = availabilityState.saveSchedule.mock.calls[0][0] as WeeklySchedule;
+  expect(saved.days.thursday.find((entry) => entry.kind === 'study_window')?.start).toBe('15:00');
+  expect(saved.days.thursday.find((entry) => entry.kind === 'study_window')).not.toHaveProperty('isEstimate');
 });
