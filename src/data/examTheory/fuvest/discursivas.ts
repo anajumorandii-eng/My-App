@@ -30,8 +30,8 @@ A pergunta não é "o que acontece no livro", e sim **como a obra conversa com o
 2. **Comparar duas obras** pelo mesmo eixo (a memória, a violência, o amor), apontando semelhança **e** diferença.
 3. **Ler um elemento do trecho à luz do enredo inteiro**: a miopia de Miguilim que só se explica no fim de "Campo Geral", a loucura de Rubião que termina em Barbacena, a velhice de Celestino que repete o porão do navio.
 
-### A lista do ciclo 2027
-*Opúsculo humanitário* (Nísia Floresta), *Nebulosas* (Narcisa Amália), *Memórias de Martha* (Júlia Lopes de Almeida), *Caminho de pedras* (Rachel de Queiroz), *A paixão segundo G. H.* (Clarice Lispector), *Geografia* (Sophia de Mello Breyner Andresen), *Balada de amor ao vento* (Paulina Chiziane), *Canção para ninar menino grande* (Conceição Evaristo) e *A visão das plantas* (Djaimilia Pereira de Almeida). A prova de 2026 já usou cinco delas.
+### As listas dos ciclos 2027 a 2029
+**Ciclo 2027:** *Opúsculo Humanitário* (Nísia Floresta), *Nebulosas* (Narcisa Amália), *Memórias de Martha* (Júlia Lopes de Almeida), *Caminho de Pedras* (Rachel de Queiroz), *A Paixão Segundo G.H.* (Clarice Lispector), *Geografia* (Sophia de Mello Breyner Andresen), *Balada de Amor ao Vento* (Paulina Chiziane), *Canção para Ninar Menino Grande* (Conceição Evaristo) e *A Visão das Plantas* (Djaimilia Pereira de Almeida). A prova de 2026 já usou cinco delas. **Ciclo 2028:** saem *Opúsculo Humanitário* e *Caminho de Pedras*; entram *Conselhos à Minha Filha* (Nísia Floresta) e *João Miguel* (Rachel de Queiroz). **Ciclo 2029:** saem *Memórias de Martha*, *A Paixão Segundo G.H.* e *Balada de Amor ao Vento*; entram *Dom Casmurro* (Machado de Assis), *Nós Matamos o Cão Tinhoso!* (Luís Bernardo Honwana) e *Incidente em Antares* (Erico Verissimo).
 
 ### Como escrever
 Uma tese curta que responde à pergunta ("Não: em *Memórias de Martha* o cortiço é passagem"), a prova no trecho (com aspas) e um dado da obra que o trecho não mostra. Quem só parafraseia o trecho fica no meio da nota.`,
