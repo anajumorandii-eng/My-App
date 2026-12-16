@@ -1,29 +1,29 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { Ban, BookMarked, Shuffle, Target } from 'lucide-react';
 import { Panel } from './ui/Panel';
 import { Button } from './ui/Button';
 import { EssayModelCard } from './provas/EssayModelsView';
-import { medicineEssayGuides } from '../data/vunespMedicineEssayGuide';
 import { examBoards } from '../data/examBoards';
 import {
-  REPERTOIRE_BOARDS, jokerEssays, pocketRepertoire, repertoireForTheme, repertoires,
+  REAL_ESSAY_THEMES, REPERTOIRE_BOARDS, jokerEssays, pocketRepertoire, repertoireForTheme, repertoires,
   type Repertoire, type RepertoireBoard,
 } from '../data/essayRepertoire';
 
 const LINK = 'text-sm underline underline-offset-2 hover:text-[var(--action-primary)]';
 
-/** Temas reais conhecidos por banca: os guias de Famerp e Unifesp, mais 2021 da Unifesp. */
-function realThemes(board: RepertoireBoard): { year: number; theme: string }[] {
-  const guide = board === 'Unifesp' || board === 'Famerp' ? medicineEssayGuides[board].themes.map((t) => ({ year: t.year, theme: t.theme })) : [];
-  if (board === 'Unifesp') guide.push({ year: 2021, theme: 'A engenharia genética ameaça a dignidade humana?' });
-  return guide.sort((a, b) => b.year - a.year);
+function boardOf(board: RepertoireBoard): string {
+  return board === 'ENEM' ? 'do ENEM' : `da ${board}`;
 }
 
 export function RepertoireBank({ initialBoard }: { initialBoard?: RepertoireBoard }) {
   const [board, setBoard] = useState<RepertoireBoard>(initialBoard ?? 'Unifesp');
+  useEffect(() => {
+    if (initialBoard) setBoard(initialBoard);
+  }, [initialBoard]);
+
   const slug = examBoards.find((b) => b.name === board)?.slug;
-  const themes = realThemes(board);
+  const themes = REAL_ESSAY_THEMES[board];
   const jokers = repertoires.filter((r) => r.kind === 'coringa' && r.fits.some((f) => f.board === board));
   const pertinent = repertoires.filter((r) => r.kind === 'pertinente' && r.fits.some((f) => f.board === board));
   const models = jokerEssays.filter((e) => e.board === board);
@@ -43,7 +43,7 @@ export function RepertoireBank({ initialBoard }: { initialBoard?: RepertoireBoar
 
       {themes.length > 0 && (
         <Panel className="p-5 space-y-3">
-          <h3 className="font-semibold flex items-center gap-2"><Target className="w-4 h-4" aria-hidden />Temas reais da {board} e o repertório que encaixa</h3>
+          <h3 className="font-semibold flex items-center gap-2"><Target className="w-4 h-4" aria-hidden />Temas reais {boardOf(board)} e o repertório que encaixa</h3>
           {themes.map((t) => {
             const fit = repertoireForTheme(board, t.year);
             return (
@@ -57,7 +57,7 @@ export function RepertoireBank({ initialBoard }: { initialBoard?: RepertoireBoar
               </div>
             );
           })}
-          {slug && (board === 'Unifesp' || board === 'Famerp') && <Link className={LINK} to={`/provas/${slug}/teoria?parte=redacao`}>Redações-modelo dos temas reais da {board}</Link>}
+          {slug && (board === 'Unifesp' || board === 'Famerp') && <Link className={LINK} to={`/provas/${slug}/teoria?parte=redacao`}>Redações-modelo dos temas reais {boardOf(board)}</Link>}
         </Panel>
       )}
 
