@@ -640,13 +640,13 @@ export const repertoires: Repertoire[] = [
     title: 'Comissão da Verdade e Reconciliação da África do Sul (1996–1998)',
     kind: 'pertinente',
     area: 'História',
-    what: 'Criada em 1995 após o fim do Apartheid e presidida pelo arcebispo Desmond Tutu, realizou audiências públicas entre 1996 e 1998. A anistia por crimes políticos era condicionada à confissão pública e completa dos atos (de cerca de 7 mil pedidos, apenas cerca de 1,5 mil foram aprovados); mesmo assim, décadas depois, organizações de vítimas ainda cobram indenizações pendentes.',
+    what: 'Criada em 1995 após o fim do Apartheid e presidida pelo arcebispo Desmond Tutu, realizou audiências públicas entre 1996 e 1998. A anistia por crimes políticos era condicionada à confissão pública e completa dos atos (segundo o balanço do Departamento de Justiça sul-africano, dos 7.112 pedidos, apenas 849 foram concedidos); mesmo assim, décadas depois, organizações de vítimas ainda cobram indenizações pendentes.',
     proves: 'que o perdão na esfera pública não é incondicional nem se confunde com esquecimento: exige verdade, responsabilização e reparação efetiva.',
     fits: [
       { board: 'Fuvest', year: 2026, theme: FUV26, use: 'Exemplo histórico direto de perdão condicionado: sem confissão pública nem reparação às vítimas, a reconciliação nacional fica incompleta.' },
       { board: 'UFMS', year: 2023, theme: UFMS23, use: 'Mostra como a construção de uma cultura de paz após conflitos graves depende de justiça restaurativa e reconhecimento das vítimas.' },
     ],
-    excerpt: 'Na África do Sul pós-Apartheid, a Comissão da Verdade e Reconciliação (1996–1998) recusou o perdão automático: a anistia exigia confissão pública completa, e apenas cerca de 1,5 mil dos 7 mil pedidos foram aceitos. O caso mostra que, quando há violência grave, o perdão só se sustenta sob condições de verdade e reparação.',
+    excerpt: 'Na África do Sul pós-Apartheid, a Comissão da Verdade e Reconciliação (1996–1998) recusou o perdão automático: a anistia exigia confissão pública completa, e apenas 849 dos 7.112 pedidos foram concedidos. O caso mostra que, quando há violência grave, o perdão só se sustenta sob condições de verdade e reparação.',
     misuse: 'Citar Nelson Mandela de forma genérica como símbolo de paz, sem mencionar o critério condicional da comissão e os limites da reparação.',
   },
   {
