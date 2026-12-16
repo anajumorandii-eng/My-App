@@ -45,17 +45,117 @@ export interface Repertoire {
   misuse: string;
 }
 
+export interface RealEssayTheme {
+  year: number;
+  theme: string;
+}
+
 const U26 = 'Luto contemporâneo: entre a espetacularização da morte e a manutenção da lembrança coletiva';
 const U25 = 'Ser imigrante: entre desafios e oportunidades';
 const U24 = 'O fim do anonimato digital reduziria danos causados pelo discurso de ódio?';
 const U23 = 'É possível conciliar mérito e bem comum?';
 const U22 = 'Derrubar monumentos? Os dilemas entre relembrar e apagar o passado';
 const U21 = 'A engenharia genética ameaça a dignidade humana?';
+
 const F26 = 'Indústria da moda: entre os benefícios do fast fashion e a responsabilidade socioambiental';
 const F25 = 'Proibição de livros na escola: censura ou proteção da infância e da juventude?';
 const F24 = 'Racismo ambiental no Brasil: é possível proteger as populações mais vulneráveis?';
 const F23 = 'Sobrepeso e obesidade infantil: entre as responsabilidades da família e do Estado';
 const F22 = 'Os impactos da inteligência artificial nas relações de trabalho contemporâneas';
+
+const FUV27 = 'O ser humano é mortal, mas suas criações, nem sempre';
+const FUV26 = 'O perdão é um ato que pode ser condicionado ou limitado';
+const FUV25 = 'As relações sociais por meio da solidariedade';
+const FUV24 = 'Educação básica e formação profissional: entre a multitarefa e a reflexão';
+const FUV23 = 'Refugiados ambientais e vulnerabilidade social';
+const FUV22 = 'As diferentes faces do riso';
+
+const UNI27 = 'Terras raras e soberania nacional (parecer técnico) ou impacto da universidade pública na trajetória dos estudantes (crônica)';
+const UNI26 = 'Comunidades virtuais de ódio contra mulheres (depoimento) ou importância histórica da CLT (nota de esclarecimento)';
+const UNI25 = 'Igualdade de gênero na política (projeto de lei) ou jogos de azar on-line entre crianças e adolescentes (comunicado escolar)';
+const UNI24 = 'Direitos das trabalhadoras domésticas (carta-denúncia) ou acolhimento a refugiados (discurso)';
+const UNI23 = 'Racismo escolar (depoimento) ou violência por armas de fogo e clubes de tiro (texto de convocação)';
+const UNI22 = 'Superexposição de crianças e adolescentes nas redes (postagem) ou corte de verbas na ciência brasileira (manifesto)';
+
+const UNE27 = 'Precisamos viver o extraordinário? A desvalorização da vida comum em tempos de culto ao extraordinário';
+const UNE26 = 'Vivemos hoje uma epidemia da solidão?';
+const UNE25 = 'Medicalização da vida: a quem interessa?';
+const UNE24 = 'É possível um futuro off-line?';
+const UNE23 = 'A "lógica do condomínio": o espaço público está em declínio?';
+const UNE22 = '"Tudo bem não estar bem"?: a tristeza em tempos de felicidade compulsória';
+
+const UFMS27 = 'Dilemas éticos envolvidos na utilização de ferramentas de inteligência artificial pelas pessoas em tarefas cotidianas';
+const UFMS26 = 'Os impactos da conectividade na convivência social';
+const UFMS25 = 'Ações individuais no combate às mudanças climáticas: obrigação moral ou solução ineficiente?';
+const UFMS24 = 'O direito às artes como direito à condição humana';
+const UFMS23 = 'A cultura da paz e da não-violência como alicerce para o verdadeiro desenvolvimento';
+const UFMS22 = 'A importância do episódio do "grito" de D. Pedro I para o Brasil ao longo dos séculos';
+
+const EN26 = 'A valorização do Sistema Único de Saúde (SUS) como direito universal';
+const EN25 = 'Perspectivas acerca do envelhecimento na sociedade brasileira';
+const EN24 = 'Desafios para a valorização da herança africana no Brasil';
+const EN23 = 'Desafios para o enfrentamento da invisibilidade do trabalho de cuidado realizado pela mulher no Brasil';
+const EN22 = 'Desafios para a valorização de comunidades e povos tradicionais no Brasil';
+const EN21 = 'Invisibilidade e registro civil: garantia de acesso à cidadania no Brasil';
+
+/** Lista canônica de temas reais por banca, em ordem decrescente de edição. */
+export const REAL_ESSAY_THEMES: Record<RepertoireBoard, readonly RealEssayTheme[]> = {
+  Unifesp: [
+    { year: 2026, theme: U26 },
+    { year: 2025, theme: U25 },
+    { year: 2024, theme: U24 },
+    { year: 2023, theme: U23 },
+    { year: 2022, theme: U22 },
+    { year: 2021, theme: U21 },
+  ],
+  Famerp: [
+    { year: 2026, theme: F26 },
+    { year: 2025, theme: F25 },
+    { year: 2024, theme: F24 },
+    { year: 2023, theme: F23 },
+    { year: 2022, theme: F22 },
+  ],
+  Fuvest: [
+    { year: 2027, theme: FUV27 },
+    { year: 2026, theme: FUV26 },
+    { year: 2025, theme: FUV25 },
+    { year: 2024, theme: FUV24 },
+    { year: 2023, theme: FUV23 },
+    { year: 2022, theme: FUV22 },
+  ],
+  Unicamp: [
+    { year: 2027, theme: UNI27 },
+    { year: 2026, theme: UNI26 },
+    { year: 2025, theme: UNI25 },
+    { year: 2024, theme: UNI24 },
+    { year: 2023, theme: UNI23 },
+    { year: 2022, theme: UNI22 },
+  ],
+  Unesp: [
+    { year: 2027, theme: UNE27 },
+    { year: 2026, theme: UNE26 },
+    { year: 2025, theme: UNE25 },
+    { year: 2024, theme: UNE24 },
+    { year: 2023, theme: UNE23 },
+    { year: 2022, theme: UNE22 },
+  ],
+  UFMS: [
+    { year: 2027, theme: UFMS27 },
+    { year: 2026, theme: UFMS26 },
+    { year: 2025, theme: UFMS25 },
+    { year: 2024, theme: UFMS24 },
+    { year: 2023, theme: UFMS23 },
+    { year: 2022, theme: UFMS22 },
+  ],
+  ENEM: [
+    { year: 2026, theme: EN26 },
+    { year: 2025, theme: EN25 },
+    { year: 2024, theme: EN24 },
+    { year: 2023, theme: EN23 },
+    { year: 2022, theme: EN22 },
+    { year: 2021, theme: EN21 },
+  ],
+};
 
 // Temas dos modelos coringa (inéditos), citados nos encaixes.
 export const JOKER_THEMES = {
@@ -81,6 +181,7 @@ export const repertoires: Repertoire[] = [
     proves: 'que o luto mudou de forma historicamente, e que a exposição atual nas redes reage a um século de silêncio sobre a morte.',
     fits: [
       { board: 'Unifesp', year: 2026, theme: U26, use: 'Explica por que a morte voltou ao público pelas redes: depois da “morte interdita” descrita por Ariès, a tela virou o rito que a sociedade havia retirado.' },
+      { board: 'Unesp', year: 2022, theme: UNE22, use: 'Mostra que o banimento da tristeza e do luto não é recente: a sociedade contemporânea trata a dor como desvio a ser escondido depressa.' },
       { board: 'ENEM', theme: JOKER_THEMES.enem, use: 'Mostra que a velhice e a morte saíram da casa para a instituição, e com elas o cuidado familiar.' },
     ],
     excerpt: 'Segundo o historiador Philippe Ariès, o século XX transformou a morte em tabu: retirada de casa para o hospital, ela deixou de ter ritos coletivos. As homenagens nas redes sociais podem ser lidas como resposta a esse silêncio, mas uma resposta ambígua, porque devolvem a morte ao público sem devolver o tempo do luto.',
@@ -96,6 +197,7 @@ export const repertoires: Repertoire[] = [
     fits: [
       { board: 'Unifesp', year: 2026, theme: U26, use: 'É o polo da “lembrança coletiva”: o contrário da espetacularização, porque individualiza.' },
       { board: 'Unifesp', year: 2022, theme: U22, use: 'Exemplo de monumento novo, sem pedra, que lembra quem a história oficial apagaria.' },
+      { board: 'Fuvest', year: 2027, theme: FUV27, use: 'Mostra como a criação coletiva de um memorial preserva a memória de pessoas comuns além da finitude biológica.' },
     ],
     excerpt: 'Projetos como o Inumeráveis, que registrou em uma frase a história de cada vítima da covid-19, mostram que tornar a morte pública não é, em si, espetáculo: ao trocar o número pelo nome, a exposição sustenta a memória.',
     misuse: 'Usar só como “houve muitas mortes na pandemia”: o argumento está na troca do número pelo nome.',
@@ -110,6 +212,7 @@ export const repertoires: Repertoire[] = [
     fits: [
       { board: 'Unifesp', year: 2022, theme: U22, use: 'Prova central da tese de ressignificação.' },
       { board: 'Unifesp', year: 2026, theme: U26, use: 'Memória coletiva também é decidir o que a cidade deixa de celebrar.' },
+      { board: 'UFMS', year: 2022, theme: UFMS22, use: 'Mostra como símbolos nacionais e monumentos são revisitados conforme cada geração revisa o que escolhe celebrar.' },
     ],
     excerpt: 'Em Bristol, a estátua do traficante de escravizados Edward Colston, derrubada em 2020, foi exposta deitada num museu, ao lado dos cartazes do protesto. A peça deixou de homenagear e passou a ensinar, o que mostra que a escolha não precisa ser entre preservar e apagar.',
     misuse: 'Citar só a derrubada, sem o destino no museu, e usar como prova de que derrubar é bom.',
@@ -123,6 +226,7 @@ export const repertoires: Repertoire[] = [
     proves: 'que lugares de violência podem virar lugares de memória crítica sem serem apagados nem celebrados.',
     fits: [
       { board: 'Unifesp', year: 2022, theme: U22, use: 'Exemplo brasileiro de ressignificação de um espaço do passado violento.' },
+      { board: 'Fuvest', year: 2026, theme: FUV26, use: 'Prova que reconciliação sem memória é esquecimento imposto: preservar o antigo DOPS mostra que o perdão coletivo tem limite na verdade histórica.' },
       { board: 'Fuvest', theme: JOKER_THEMES.fuvest, use: 'Mostra quem a memória oficial costuma deixar de fora.' },
     ],
     excerpt: 'O antigo prédio do DOPS, em São Paulo, onde opositores da ditadura foram presos, é hoje o Memorial da Resistência. A transformação preservou as celas não para honrar a repressão, mas para que ela não fosse esquecida.',
@@ -137,6 +241,8 @@ export const repertoires: Repertoire[] = [
     proves: 'que o mérito, sem correção, deixa de servir ao bem comum e corrói a solidariedade.',
     fits: [
       { board: 'Unifesp', year: 2023, theme: U23, use: 'Repertório que já formula o problema do tema: mérito × bem comum.' },
+      { board: 'Fuvest', year: 2025, theme: FUV25, use: 'Explica por que a meritocracia sem freio corrói a solidariedade: quem acha que deve tudo só ao próprio esforço deixa de se reconhecer em dívida com o coletivo.' },
+      { board: 'Unesp', year: 2027, theme: UNE27, use: 'A “dignidade do trabalho” desmonta o culto ao extraordinário ao valorizar tarefas cotidianas que mantêm a sociedade de pé.' },
       { board: 'Fuvest', theme: JOKER_THEMES.fuvest, use: 'A “dignidade do trabalho” prova o valor do trabalho que não dá prestígio.' },
     ],
     excerpt: 'Para Michael Sandel, a crença de que cada um tem o que merece faz os vencedores esquecerem a sorte e o apoio que receberam. Quando o mérito vira justificativa da desigualdade, ele deixa de ser virtude e passa a dividir a sociedade.',
@@ -152,6 +258,8 @@ export const repertoires: Repertoire[] = [
     fits: [
       { board: 'Unifesp', year: 2023, theme: U23, use: 'Mostra como mérito e bem comum se conciliam por uma regra concreta.' },
       { board: 'Famerp', year: 2024, theme: F24, use: 'Exemplo de política que reconhece desigualdade por cor e renda, a mesma lógica pedida contra o racismo ambiental.' },
+      { board: 'Unicamp', year: 2027, theme: UNI27, use: 'Na crônica sobre universidade pública, concretiza como o acesso ampliado transforma trajetórias de estudantes de escola pública.' },
+      { board: 'Unicamp', year: 2023, theme: UNI23, use: 'No depoimento sobre racismo escolar, lembra que a permanência e o combate ao preconceito na educação básica definem quem chega ao ensino superior.' },
     ],
     excerpt: 'A Lei de Cotas, de 2012, não aboliu o vestibular: passou a comparar estudantes de origem semelhante. É assim que o mérito continua sendo medido, mas sem premiar a vantagem de quem largou na frente.',
     misuse: 'Citar a lei sem dizer o que ela faz (reserva de vagas por escola pública, renda e cor).',
@@ -165,6 +273,7 @@ export const repertoires: Repertoire[] = [
     proves: 'que o Brasil mudou a lei do “estrangeiro perigoso” para o “migrante com direitos”, mas a prática (documentos, xenofobia) ainda não acompanhou.',
     fits: [
       { board: 'Unifesp', year: 2025, theme: U25, use: 'Mostra que o desafio do imigrante não está mais na lei, e sim na efetivação dela.' },
+      { board: 'Unicamp', year: 2024, theme: UNI24, use: 'No discurso diplomático da simulação da ONU, sustenta com base legal brasileira a defesa do acolhimento humanitário de refugiados.' },
     ],
     excerpt: 'Desde 2017, a Lei de Migração trata a mobilidade como direito e proíbe criminalizar o migrante por estar irregular, superando o Estatuto do Estrangeiro da ditadura. A distância entre essa lei e a fila por documentos mostra que o obstáculo hoje é de execução, não de princípio.',
     misuse: 'Citar a lei como prova de que “o Brasil acolhe bem”, ignorando a distância entre a norma e a prática.',
@@ -178,6 +287,7 @@ export const repertoires: Repertoire[] = [
     proves: 'que a oportunidade da imigração depende de política pública que leve o migrante para onde há trabalho.',
     fits: [
       { board: 'Unifesp', year: 2025, theme: U25, use: 'Exemplo de desafio (fronteira sobrecarregada) convertido em oportunidade (emprego).' },
+      { board: 'Unicamp', year: 2024, theme: UNI24, use: 'No discurso sobre refugiados, rebate o argumento xenófobo com um exemplo concreto de acolhimento com inserção produtiva.' },
     ],
     excerpt: 'A Operação Acolhida, ao interiorizar venezuelanos que chegavam a Roraima, transformou uma crise de fronteira em inserção no mercado de trabalho. O caso mostra que o mesmo fluxo migratório pode ser problema ou oportunidade, conforme o Estado o organize.',
     misuse: 'Citar só como “o Brasil recebe venezuelanos”: o argumento é a interiorização.',
@@ -191,6 +301,7 @@ export const repertoires: Repertoire[] = [
     proves: 'que o caminho escolhido no Brasil para reduzir danos foi responsabilizar quem lucra com a circulação, e não acabar com o anonimato.',
     fits: [
       { board: 'Unifesp', year: 2024, theme: U24, use: 'Mostra a alternativa ao fim do anonimato: dever das plataformas.' },
+      { board: 'Unicamp', year: 2026, theme: UNI26, use: 'No depoimento sobre comunidades virtuais de ódio contra mulheres, aponta a responsabilidade das plataformas que hospedam e amplificam misoginia.' },
       { board: 'Unesp', theme: JOKER_THEMES.unesp, use: 'Responsabilidade das plataformas pela desinformação que circula nelas.' },
     ],
     excerpt: 'Ao ampliar, em 2025, a responsabilidade das plataformas por conteúdos de ódio, o STF indicou que o dano depende menos de quem escreve escondido e mais de quem amplifica a mensagem para milhões.',
@@ -222,6 +333,7 @@ export const repertoires: Repertoire[] = [
     fits: [
       { board: 'Unifesp', theme: JOKER_THEMES.unifespSaude, use: 'Limitar liberdade em nome da saúde exige legitimidade, não só autoridade.' },
       { board: 'Unesp', theme: JOKER_THEMES.unesp, use: 'Desconfiança no Estado alimenta resistência a vacinas há mais de um século.' },
+      { board: 'ENEM', year: 2026, theme: EN26, use: 'Mostra por contraste o avanço do SUS: antes de 1988, a saúde estatal era autoritária e excludente; valorizar o SUS exige participação e confiança social.' },
       { board: 'Famerp', year: 2024, theme: F24, use: 'A reforma que demoliu cortiços empurrou os pobres para os morros: o risco urbano foi distribuído por classe.' },
       { board: 'Unifesp', year: 2025, theme: U25, use: 'Políticas impostas a grupos vulneráveis sem diálogo geram rejeição.' },
     ],
@@ -255,6 +367,8 @@ export const repertoires: Repertoire[] = [
       { board: 'Famerp', year: 2024, theme: F24, use: 'Comunidades ribeirinhas e pobres absorvem o risco ambiental.' },
       { board: 'Famerp', year: 2026, theme: F26, use: 'Responsabilidade socioambiental de grandes empresas.' },
       { board: 'Unifesp', year: 2026, theme: U26, use: 'Famílias de Brumadinho chamam as vítimas de “joias” e lutam por memorial: luto coletivo contra o esquecimento.' },
+      { board: 'Fuvest', year: 2023, theme: FUV23, use: 'Distritos inteiros como Bento Rodrigues foram submersos pela lama, deslocando famílias vulneráveis dentro do próprio país.' },
+      { board: 'UFMS', year: 2025, theme: UFMS25, use: 'Prova o limite da ação individual diante de danos em escala industrial: sem fiscalização e regulação corporativa, o esforço do cidadão não contém desastres.' },
       { board: 'UFMS', theme: JOKER_THEMES.ufms, use: 'Desenvolvimento que ignora alerta técnico produz desastre.' },
     ],
     excerpt: 'Em Brumadinho, a maior parte dos 272 mortos trabalhava para a própria mineradora, que já conhecia os riscos da barragem. O desastre mostra que o custo do lucro mal regulado não é distribuído ao acaso: recai sobre quem está mais perto e tem menos poder de escolha.',
@@ -273,6 +387,11 @@ export const repertoires: Repertoire[] = [
       { board: 'Unifesp', year: 2024, theme: U24, use: 'Quem amplifica o ódio lucra com ele: responsabilidade é da plataforma.' },
       { board: 'Unifesp', year: 2026, theme: U26, use: 'A lógica do engajamento favorece a morte como espetáculo.' },
       { board: 'Famerp', year: 2023, theme: F23, use: 'Imagem corporal e publicidade digital para crianças e adolescentes.' },
+      { board: 'Unicamp', year: 2022, theme: UNI22, use: 'Na postagem sobre superexposição infantil nas redes, comprova que o dano à autoestima jovem é conhecido pelas plataformas.' },
+      { board: 'Unesp', year: 2024, theme: UNE24, use: 'Explica por que desconectar não depende só de força de vontade: as plataformas são desenhadas para reter atenção mesmo causando dano.' },
+      { board: 'Unesp', year: 2026, theme: UNE26, use: 'Mostra como a hiperconexão voltada à comparação agrava a sensação de inadequação e isolamento.' },
+      { board: 'Unesp', year: 2027, theme: UNE27, use: 'Vitrine permanente de vidas editadas alimenta o culto ao extraordinário e a desvalorização da rotina comum.' },
+      { board: 'UFMS', year: 2027, theme: UFMS27, use: 'Ilustra que algoritmos otimizados apenas para engajamento colocam o lucro acima da ética quando não há transparência nem regulação.' },
     ],
     excerpt: 'Documentos internos revelados em 2021 mostraram que a própria Meta sabia que o Instagram piorava a imagem corporal de parte das adolescentes, e manteve o modelo. Quando o dano é conhecido e lucrativo, cobrar apenas o usuário é deslocar a responsabilidade.',
     misuse: 'Usar como “as redes sociais fazem mal”: o argumento é que a empresa sabia.',
@@ -286,6 +405,7 @@ export const repertoires: Repertoire[] = [
     proves: 'que o poder de definir o que é normal ou doente, quando não tem limite nem controle social, vira autoritarismo com aparência de ciência.',
     fits: [
       { board: 'Famerp', theme: JOKER_THEMES.famerp, use: 'Risco da medicalização: transformar sofrimento comum em diagnóstico.' },
+      { board: 'Unesp', year: 2025, theme: UNE25, use: 'Sátira direta da medicalização da vida: quando qualquer variação do comportamento vira patologia, o critério científico serve ao controle.' },
       { board: 'Unifesp', theme: JOKER_THEMES.unifespSaude, use: 'Autoridade sanitária sem limite vira tutela da vida alheia.' },
       { board: 'Unifesp', year: 2021, theme: U21, use: 'Quem decide o que é “defeito” a ser corrigido nos genes?' },
       { board: 'Famerp', year: 2025, theme: F25, use: 'Quem decide o que é “inadequado” para os jovens tem o poder de Bacamarte.' },
@@ -304,6 +424,8 @@ export const repertoires: Repertoire[] = [
       { board: 'Unifesp', year: 2025, theme: U25, use: 'O idioma como barreira do imigrante: quem não fala não se defende.' },
       { board: 'Unifesp', year: 2023, theme: U23, use: 'O mérito pressupõe condições, como a linguagem, que Fabiano nunca teve.' },
       { board: 'Famerp', year: 2024, theme: F24, use: 'A seca expulsa primeiro os mais pobres: vulnerabilidade ambiental e social juntas.' },
+      { board: 'Fuvest', year: 2023, theme: FUV23, use: 'Retrato literário clássico do deslocamento forçado pelo clima somado à ausência do Estado.' },
+      { board: 'ENEM', year: 2021, theme: EN21, use: 'Fabiano e seus filhos, sequer nomeados no romance, concretizam o que é existir sem registro pleno diante do poder público.' },
     ],
     excerpt: 'Em Vidas secas, Fabiano é preso pelo soldado amarelo e não encontra palavras para se defender. Graciliano mostra que a exclusão do migrante começa pela linguagem: sem dominar o idioma do poder, ele não consegue reclamar nem os direitos que tem.',
     misuse: 'Usar só como “retrato da seca”: o argumento está na linguagem e na autoridade.',
@@ -320,6 +442,10 @@ export const repertoires: Repertoire[] = [
       { board: 'Famerp', year: 2023, theme: F23, use: 'Fome e acesso a alimento como questão de renda, não de escolha da família.' },
       { board: 'Famerp', year: 2024, theme: F24, use: 'A favela como “quarto de despejo”: periferia como depósito do risco urbano.' },
       { board: 'Unifesp', year: 2023, theme: U23, use: 'O talento de Carolina não a tirou da pobreza: mérito sem condições não basta.' },
+      { board: 'Fuvest', year: 2027, theme: FUV27, use: 'Os cadernos achados no lixo sobreviveram à autora e seguem denunciando a desigualdade décadas após sua morte.' },
+      { board: 'Unesp', year: 2023, theme: UNE23, use: 'O contraste entre a “sala de visitas” (centro) e o “quarto de despejo” antecipa a segregação espacial aprofundada pelos condomínios fechados.' },
+      { board: 'UFMS', year: 2024, theme: UFMS24, use: 'Prova que a escrita literária não é privilégio de elite, mas instrumento de dignidade para quem a cidade tenta silenciar.' },
+      { board: 'ENEM', year: 2024, theme: EN24, use: 'Escritora negra que rompeu o cânone branco e só décadas depois passou a figurar entre as leituras obrigatórias dos grandes vestibulares.' },
     ],
     excerpt: 'Carolina Maria de Jesus chamou a favela do Canindé de “quarto de despejo” da cidade: o lugar para onde se empurra o que não se quer ver. A imagem, escrita por quem vivia ali, mostra que o risco urbano não é distribuído ao acaso.',
     misuse: 'Citar Carolina só como “exemplo de superação”: ela morreu pobre, e isso é parte do argumento.',
@@ -334,6 +460,7 @@ export const repertoires: Repertoire[] = [
     fits: [
       { board: 'Unesp', theme: JOKER_THEMES.unesp, use: 'O retorno do sarampo como custo mensurável da desinformação.' },
       { board: 'Unifesp', theme: JOKER_THEMES.unifespSaude, use: 'Vacina protege o coletivo: a recusa individual tem efeito sobre os outros.' },
+      { board: 'ENEM', year: 2026, theme: EN26, use: 'Exemplo concreto do alcance universal do SUS: vacinas gratuitas em todo o país que erradicaram doenças e exigem proteção contínua contra cortes e desinformação.' },
       { board: 'ENEM', theme: JOKER_THEMES.enem, use: 'Política pública contínua (vacinação de idosos) como base do envelhecimento saudável.' },
       { board: 'Unicamp', theme: JOKER_THEMES.unicamp, use: 'Na carta, sustenta o pedido de participação: política pública dá certo quando é explicada à comunidade.' },
     ],
@@ -348,6 +475,8 @@ export const repertoires: Repertoire[] = [
     what: 'Segundo o IBGE, as mulheres dedicam cerca de 21 horas semanais a afazeres domésticos e cuidado de pessoas, quase o dobro dos homens (cerca de 11 horas). Esse trabalho não entra no PIB nem gera aposentadoria.',
     proves: 'que há uma economia invisível sustentando a outra, concentrada nas mulheres, e que ela pesa mais quando a população envelhece.',
     fits: [
+      { board: 'ENEM', year: 2023, theme: EN23, use: 'Dado central do tema: quantifica a desigualdade de gênero no cuidado e o fato de ele ficar fora do PIB e da previdência.' },
+      { board: 'ENEM', year: 2025, theme: EN25, use: 'Mostra sobre quem recai hoje o cuidado da população idosa sem rede pública suficiente.' },
       { board: 'Fuvest', theme: JOKER_THEMES.fuvest, use: 'O dado central do trabalho que ninguém vê.' },
       { board: 'ENEM', theme: JOKER_THEMES.enem, use: 'Quem cuida dos idosos hoje, e sem apoio.' },
       { board: 'Unifesp', theme: JOKER_THEMES.unifespLongevidade, use: 'Viver mais exige cuidado, que hoje recai sobre filhas e esposas.' },
@@ -364,6 +493,7 @@ export const repertoires: Repertoire[] = [
     what: 'O Censo 2022 registrou 32 milhões de pessoas com 60 anos ou mais (15,6% da população), contra 10,8% em 2010. Contando só quem tem 65 anos ou mais, o índice de envelhecimento passou de 30,7 para 55,2 idosos para cada 100 crianças de até 14 anos.',
     proves: 'que a velhice deixou de ser exceção e virou questão de política pública: saúde, previdência e cuidado.',
     fits: [
+      { board: 'ENEM', year: 2025, theme: EN25, use: 'Dado de abertura do tema real: comprova a velocidade da transição demográfica brasileira entre 2010 e 2022.' },
       { board: 'ENEM', theme: JOKER_THEMES.enem, use: 'Dado de abertura: mostra a escala do problema que a proposta precisa enfrentar.' },
       { board: 'Unifesp', theme: JOKER_THEMES.unifespLongevidade, use: 'Viver mais é fato; viver melhor é o desafio.' },
       { board: 'Unifesp', year: 2025, theme: U25, use: 'Sociedades que envelhecem precisam de trabalhadores: oportunidade da imigração.' },
@@ -381,6 +511,8 @@ export const repertoires: Repertoire[] = [
     what: 'No livro de 2019, o líder indígena critica a ideia de “humanidade” como um clube que se separa da Terra e trata rios e montanhas como recurso. Lembra que o rio Doce, morto pela lama de Mariana, era para os Krenak o avô Watu.',
     proves: 'que a separação entre sociedade e natureza autoriza a destruição, e que os povos indígenas pagam primeiro por ela.',
     fits: [
+      { board: 'ENEM', year: 2022, theme: EN22, use: 'Mostra que valorizar povos tradicionais significa reconhecer outro modo de relação com o território, e não folclorizá-los.' },
+      { board: 'UFMS', year: 2025, theme: UFMS25, use: 'Questiona a ideia de que hábitos isolados bastam quando o modelo econômico inteiro trata biomas como mercadoria descartável.' },
       { board: 'UFMS', theme: JOKER_THEMES.ufms, use: 'O Pantanal visto como recurso, e não como território de quem vive nele.' },
       { board: 'Famerp', year: 2026, theme: F26, use: 'A cadeia do fast fashion trata o ambiente como depósito.' },
       { board: 'Famerp', year: 2024, theme: F24, use: 'Povos indígenas e ribeirinhos como os mais expostos ao dano ambiental.' },
@@ -396,6 +528,10 @@ export const repertoires: Repertoire[] = [
     what: 'O Reino Unido criou uma pasta ministerial para a solidão depois que uma comissão estimou que mais de 9 milhões de britânicos se sentiam sempre ou frequentemente sós. Estudos associam isolamento social a risco de mortalidade comparável ao do tabagismo.',
     proves: 'que a solidão deixou de ser vista como problema íntimo e passou a ser tratada como questão de saúde pública.',
     fits: [
+      { board: 'Unesp', year: 2026, theme: UNE26, use: 'Responde diretamente à pergunta da banca com evidência de Estado: a solidão atingiu escala de problema de saúde pública.' },
+      { board: 'Unesp', year: 2022, theme: UNE22, use: 'Mostra que o sofrimento emocional e o isolamento são fenômenos sociais que a exigência de positividade constante só agrava.' },
+      { board: 'UFMS', year: 2026, theme: UFMS26, use: 'Comprova o paradoxo da conectividade: países altamente conectados enfrentam isolamento crônico com impacto na saúde.' },
+      { board: 'ENEM', year: 2025, theme: EN25, use: 'Sustenta a urgência de centros de convivência para idosos, que formam um dos grupos mais expostos ao isolamento.' },
       { board: 'Unifesp', theme: JOKER_THEMES.unifespSolidao, use: 'Prova de que o problema é coletivo, a ponto de ter ministério.' },
       { board: 'Unifesp', theme: JOKER_THEMES.unifespLongevidade, use: 'Idosos isolados vivem mais anos, mas pior.' },
       { board: 'Famerp', theme: JOKER_THEMES.famerp, use: 'Isolamento como causa social do sofrimento psíquico.' },
@@ -404,6 +540,305 @@ export const repertoires: Repertoire[] = [
     ],
     excerpt: 'Em 2018, o Reino Unido criou um ministério para a solidão, depois de estimar que milhões de britânicos se sentiam frequentemente sós. Quando um governo trata o isolamento como questão de Estado, fica claro que ele não é falha de caráter, mas efeito do modo como se vive.',
     misuse: 'Citar o ministério como curiosidade, sem o dado e a associação com mortalidade.',
+  },
+
+  // ---------- Novos repertórios para Fuvest, Unicamp, Unesp, UFMS e ENEM ----------
+  {
+    id: 'sus-1988-pns',
+    title: 'SUS: 8ª Conferência Nacional de Saúde (1986), Lei 8.080/1990 e PNS 2019 (IBGE)',
+    kind: 'coringa',
+    area: 'Ciência e saúde',
+    what: 'Antes de 1988, o atendimento público era restrito a quem contribuía para a Previdência (INAMPS). A partir da 8ª Conferência Nacional de Saúde (1986), a Constituição de 1988 criou o SUS e a Lei 8.080/1990 o regulamentou como universal e gratuito; segundo a Pesquisa Nacional de Saúde de 2019 (IBGE), 71,5% da população brasileira não tinha plano privado e dependia exclusivamente da rede pública.',
+    proves: 'que o SUS não é favor assistencial nem serviço só para pobres, mas a infraestrutura universal que sustenta o atendimento de sete em cada dez brasileiros — além de vacinas e vigilância sanitária para todos.',
+    fits: [
+      { board: 'ENEM', year: 2026, theme: EN26, use: 'Dá lastro histórico e estatístico ao recorte “direito universal”, comparando o antigo INAMPS contributivo com a cobertura atual de 71,5% sem plano privado.' },
+      { board: 'Unesp', year: 2025, theme: UNE25, use: 'Contrasta o cuidado integral previsto no SUS (atenção primária e RAPS) com a lógica mercantil que reduz qualquer mal-estar à venda de remédios.' },
+      { board: 'Fuvest', year: 2025, theme: FUV25, use: 'Exemplo institucional de solidariedade social: o financiamento coletivo garante atendimento a quem não poderia pagar por um tratamento complexo.' },
+    ],
+    excerpt: 'Antes da Constituição de 1988, o atendimento médico público excluía quem não tinha carteira assinada. Ao tornar a saúde universal, o SUS passou a sustentar os 71,5% da população que, segundo a PNS 2019 do IBGE, não possuem plano privado; subfinanciá-lo é esvaziar o pacto solidário que o fundou.',
+    misuse: 'Escrever só “a Constituição garante saúde” ou confundir a criação do SUS (1988) com sua regulamentação (Lei 8.080/1990), sem o dado do IBGE.',
+  },
+  {
+    id: 'lei-10639-geledes',
+    title: 'Lei 10.639/2003 (história afro-brasileira) e pesquisa Geledés/Instituto Alana (2023)',
+    kind: 'coringa',
+    area: 'Lei e dados',
+    what: 'A Lei 10.639/2003 tornou obrigatório o ensino de história e cultura afro-brasileira na educação básica (ampliada aos povos indígenas pela Lei 11.645/2008). Vinte anos depois, levantamento de 2023 do Instituto Alana e do Geledés com 1.187 secretarias municipais de educação revelou que 71% realizavam pouca ou nenhuma ação para implementá-la.',
+    proves: 'que o apagamento das matrizes africana e indígena não decorre de falta de lei, mas da distância entre a norma e a prática escolar cotidiana.',
+    fits: [
+      { board: 'ENEM', year: 2024, theme: EN24, use: 'Prova o principal obstáculo institucional à valorização da herança africana: duas décadas após a lei, 71% das redes municipais ainda não a efetivam.' },
+      { board: 'Unicamp', year: 2023, theme: UNI23, use: 'No depoimento sobre racismo escolar, demonstra que reduzir a cultura negra a datas pontuais descumpre uma obrigação legal de 2003.' },
+      { board: 'ENEM', year: 2022, theme: EN22, use: 'Com a Lei 11.645/2008, evidencia como a escola falha em ensinar a história dos povos indígenas e tradicionais fora do estereótipo.' },
+    ],
+    excerpt: 'Embora a Lei 10.639 torne obrigatório desde 2003 o ensino de história e cultura afro-brasileira, uma pesquisa de 2023 do Instituto Alana e do Geledés apontou que 71% das secretarias municipais de educação pouco ou nada fazem para cumpri-la. O dado mostra que o silenciamento da herança africana persiste por omissão institucional, não por falta de previsão legal.',
+    misuse: 'Citar a Lei 10.639/2003 como se ela já estivesse resolvida na escola, sem trazer o dado do descumprimento.',
+  },
+  {
+    id: 'pec-domesticas',
+    title: 'PEC das Domésticas (EC 72/2013), LC 150/2015 e dados do DIEESE (2023)',
+    kind: 'pertinente',
+    area: 'Lei e dados',
+    what: 'A Emenda Constitucional 72/2013 (regulamentada pela Lei Complementar 150/2015) estendeu às trabalhadoras domésticas direitos como jornada de 8 horas, hora extra e FGTS. Ainda assim, estudo do DIEESE de 2023 mostrou que cerca de 75% da categoria permanecia sem carteira assinada (80% entre as trabalhadoras negras), com avanço da contratação como diarista (de 37,5% em 2013 para 46,2% em 2022).',
+    proves: 'que a herança escravista do trabalho doméstico resiste à equiparação legal por meio da informalidade e da falsa ideia de ser “quase da família”.',
+    fits: [
+      { board: 'Unicamp', year: 2024, theme: UNI24, use: 'Na carta-denúncia, fundamenta juridicamente que jornadas sem limite sob o rótulo de “parte da família” violam direitos previstos desde 2013.' },
+      { board: 'Unicamp', year: 2026, theme: UNI26, use: 'Na nota sobre a CLT, mostra o que ocorre historicamente com uma categoria que passou décadas fora da proteção trabalhista.' },
+      { board: 'ENEM', year: 2023, theme: EN23, use: 'Liga o trabalho de cuidado não remunerado ao trabalho doméstico mal remunerado e informal, ambos concentrados em mulheres negras.' },
+    ],
+    excerpt: 'Dez anos após a PEC das Domésticas de 2013 equiparar direitos como limite de jornada e FGTS, levantamento do DIEESE (2023) mostrou que cerca de 75% das trabalhadoras domésticas seguiam sem carteira assinada. A persistência da informalidade revela que tratar o trabalho doméstico como favor ou laço afetivo serve para negar direitos básicos.',
+    misuse: 'Dizer apenas “existe a PEC das Domésticas” sem mencionar que três em cada quatro trabalhadoras seguem informais.',
+  },
+  {
+    id: 'clt-plataformas',
+    title: 'CLT (Decreto-Lei 5.452/1943) e a precarização no trabalho por aplicativo',
+    kind: 'coringa',
+    area: 'Lei e dados',
+    what: 'Promulgada em 1º de maio de 1943, a Consolidação das Leis do Trabalho sistematizou direitos básicos no Brasil, como salário mínimo, limite de 8 horas diárias, descanso semanal, férias remuneradas e acesso à previdência. Com a expansão do trabalho mediado por aplicativos e da “pejotização”, milhões passaram a cumprir jornadas longas sob controle algorítmico sem vínculo nem proteção previdenciária.',
+    proves: 'que a crítica simplista à carteira assinada confunde autonomia com ausência de direitos, deixando o trabalhador desamparado em doença ou velhice.',
+    fits: [
+      { board: 'Unicamp', year: 2026, theme: UNI26, use: 'Na nota de esclarecimento sobre a CLT, desmonta o estigma de “virar CLT” mostrando quais proteções concretas existem desde 1943.' },
+      { board: 'Famerp', year: 2022, theme: F22, use: 'Mostra como algoritmos gerenciam metas e punições no trabalho contemporâneo enquanto as empresas negam o vínculo trabalhista.' },
+      { board: 'Fuvest', year: 2024, theme: FUV24, use: 'Relaciona a formação profissional focada em tarefas rápidas à precarização de funções que dispensam reflexão e estabilidade.' },
+    ],
+    excerpt: 'Desde 1943, a CLT garantiu pisos civilizatórios como férias remuneradas, limite de oito horas diárias e cobertura previdenciária. Quando o discurso do empreendedorismo informal ridiculariza a carteira assinada, esconde que a suposta flexibilidade dos aplicativos frequentemente significa trabalhar sob controle algorítmico sem amparo em caso de acidente.',
+    misuse: 'Citar a CLT apenas como “lei de Vargas” sem apontar que garantias concretas ela estabelece e o que se perde fora dela.',
+  },
+  {
+    id: 'antonio-candido-literatura',
+    title: 'Antonio Candido, “O direito à literatura” (1988)',
+    kind: 'coringa',
+    area: 'Literatura',
+    what: 'Na palestra proferida em 1988 (reunida em Vários escritos), o crítico literário distingue bens compressíveis — supérfluos que podem ser reduzidos — de bens incompressíveis, essenciais à dignidade, como alimentação, moradia, saúde e arte. Afirma que ninguém passa um dia sem fabular e que negar literatura e arte aos mais pobres é violar um direito humano.',
+    proves: 'que a arte não é luxo de quem já tem tudo resolvido, mas necessidade constitutiva da experiência humana e da formação crítica.',
+    fits: [
+      { board: 'UFMS', year: 2024, theme: UFMS24, use: 'Base conceitual exata do tema: a distinção entre bens compressíveis e incompressíveis sustenta a arte como direito à condição humana.' },
+      { board: 'Famerp', year: 2025, theme: F25, use: 'Argumenta contra a proibição escolar de livros: privar estudantes do contato com conflitos literários empobrece sua formação humana.' },
+      { board: 'Fuvest', year: 2027, theme: FUV27, use: 'Explica por que criações artísticas atravessam séculos: a literatura organiza experiências humanas que continuam falando a novas gerações.' },
+      { board: 'Fuvest', year: 2022, theme: FUV22, use: 'Mostra como a criação estética — inclusive a sátira e a comédia — elabora contradições sociais e humaniza o olhar.' },
+    ],
+    excerpt: 'Em “O direito à literatura” (1988), Antonio Candido classifica a arte entre os bens incompressíveis — aqueles cuja ausência fere a dignidade, ao lado da moradia e da saúde. Sob essa ótica, tratar a cultura como supérflua ou censurá-la na escola significa negar a parte da população o direito de elaborar sua própria experiência.',
+    misuse: 'Citar “Antonio Candido disse que a literatura humaniza” sem explicar a diferença entre bens compressíveis e incompressíveis.',
+  },
+  {
+    id: 'byung-chul-han-cansaco',
+    title: 'Byung-Chul Han, Sociedade do cansaço (2010)',
+    kind: 'coringa',
+    area: 'Pensamento',
+    what: 'Publicado originalmente em 2010, o ensaio do filósofo sul-coreano radicado na Alemanha analisa a passagem da sociedade disciplinar (regida pelo “não pode”) para a sociedade do desempenho (regida pelo “tudo pode”). Nesse regime, o sujeito explora a si mesmo em busca de performance constante, transformando o fracasso e a tristeza em culpa individual e alimentando o esgotamento psíquico.',
+    proves: 'que a pressão por produtividade, felicidade permanente e vida extraordinária não liberta o indivíduo: produz autoexploração e adoecimento.',
+    fits: [
+      { board: 'Unesp', year: 2027, theme: UNE27, use: 'Explica o culto ao extraordinário: na sociedade do desempenho, uma vida comum passa a ser lida como fracasso pessoal.' },
+      { board: 'Unesp', year: 2022, theme: UNE22, use: 'Sustenta a crítica à felicidade compulsória: a positividade excessiva interdita a tristeza e converte sofrimento legítimo em sentimento de inadequação.' },
+      { board: 'Unesp', year: 2025, theme: UNE25, use: 'Mostra a quem interessa a medicalização da vida: medicar o esgotamento mantém o indivíduo produzindo sem questionar o ritmo que o adoece.' },
+      { board: 'Fuvest', year: 2024, theme: FUV24, use: 'No livro, Han associa a hiperatenção da multitarefa à perda da contemplação profunda necessária ao pensamento crítico.' },
+    ],
+    excerpt: 'Para Byung-Chul Han, em Sociedade do cansaço (2010), a obrigação de superar limites sem pausa substituiu o chefe externo pela autoexploração. Quando cada dia comum precisa parecer extraordinário e produtivo, a tristeza deixa de ser parte da experiência humana e passa a ser tratada como defeito a ser escondido ou medicado.',
+    misuse: 'Usar “sociedade do cansaço” como sinônimo vago de “estresse moderno”, sem explicar a passagem da disciplina para a autoexploração pelo desempenho.',
+  },
+  {
+    id: 'cvr-africa-do-sul',
+    title: 'Comissão da Verdade e Reconciliação da África do Sul (1996–1998)',
+    kind: 'pertinente',
+    area: 'História',
+    what: 'Criada em 1995 após o fim do Apartheid e presidida pelo arcebispo Desmond Tutu, realizou audiências públicas entre 1996 e 1998. A anistia por crimes políticos era condicionada à confissão pública e completa dos atos (segundo o balanço do Departamento de Justiça sul-africano, dos 7.112 pedidos, apenas 849 foram concedidos); mesmo assim, décadas depois, organizações de vítimas ainda cobram indenizações pendentes.',
+    proves: 'que o perdão na esfera pública não é incondicional nem se confunde com esquecimento: exige verdade, responsabilização e reparação efetiva.',
+    fits: [
+      { board: 'Fuvest', year: 2026, theme: FUV26, use: 'Exemplo histórico direto de perdão condicionado: sem confissão pública nem reparação às vítimas, a reconciliação nacional fica incompleta.' },
+      { board: 'UFMS', year: 2023, theme: UFMS23, use: 'Mostra como a construção de uma cultura de paz após conflitos graves depende de justiça restaurativa e reconhecimento das vítimas.' },
+    ],
+    excerpt: 'Na África do Sul pós-Apartheid, a Comissão da Verdade e Reconciliação (1996–1998) recusou o perdão automático: a anistia exigia confissão pública completa, e apenas 849 dos 7.112 pedidos foram concedidos. O caso mostra que, quando há violência grave, o perdão só se sustenta sob condições de verdade e reparação.',
+    misuse: 'Citar Nelson Mandela de forma genérica como símbolo de paz, sem mencionar o critério condicional da comissão e os limites da reparação.',
+  },
+  {
+    id: 'enchentes-rs-2024',
+    title: 'Enchentes no Rio Grande do Sul (maio de 2024)',
+    kind: 'coringa',
+    area: 'História',
+    what: 'As chuvas extremas de abril e maio de 2024 atingiram 478 dos 497 municípios gaúchos (96% do estado), deixaram mais de 180 mortos e colocaram mais de 600 mil pessoas fora de casa no pico da emergência, segundo balanços da Defesa Civil do RS. Falhas de manutenção em diques e casas de bombas e a ocupação de áreas alagáveis ampliaram a destruição.',
+    proves: 'que o deslocamento ambiental já é realidade no Brasil e que eventos climáticos extremos dependem de prevenção pública e planejamento urbano, não só de gestos individuais.',
+    fits: [
+      { board: 'Fuvest', year: 2023, theme: FUV23, use: 'Atualiza o conceito de refugiados ambientais no território brasileiro: centenas de milhares perderam moradia e renda, com impacto maior em bairros periféricos.' },
+      { board: 'UFMS', year: 2025, theme: UFMS25, use: 'Mostra por que ações individuais não bastam diante da crise climática: sem drenagem mantida, planos de contenção e redução estrutural de emissões, cidades inteiras submergem.' },
+      { board: 'Famerp', year: 2024, theme: F24, use: 'A água permaneceu por semanas justamente nos bairros mais pobres e de baixa cota, evidenciando desigualdade socioambiental.' },
+    ],
+    excerpt: 'Em maio de 2024, as enchentes atingiram 478 dos 497 municípios do Rio Grande do Sul, deixando mais de 180 mortos e mais de 600 mil pessoas fora de casa no auge da crise. A tragédia, agravada por falhas de manutenção nos sistemas de proteção contra cheias, prova que enfrentar as mudanças climáticas exige ação estrutural do Estado e não apenas escolhas individuais de consumo.',
+    misuse: 'Mencionar “as chuvas no Sul” como fatalidade natural, sem os dados de alcance e sem o papel da infraestrutura e do planejamento urbano.',
+  },
+  {
+    id: 'lei-15100-celulares',
+    title: 'Lei 15.100/2025 (celulares nas escolas) e Relatório GEM da UNESCO (2023)',
+    kind: 'coringa',
+    area: 'Lei e dados',
+    what: 'Sancionada em janeiro de 2025, a Lei 15.100 restringiu o uso pessoal de celulares nas escolas de educação básica em todo o Brasil, inclusive no recreio. A medida segue tendência registrada no Relatório de Monitoramento Global da Educação (GEM 2023) da UNESCO, que mostrou que um em cada quatro países já adotava restrições semelhantes para proteger a aprendizagem e o convívio.',
+    proves: 'que criar espaços protegidos da tela exige regra coletiva e institucional, porque a economia da atenção vence o autocontrole isolado de crianças e jovens.',
+    fits: [
+      { board: 'Unesp', year: 2024, theme: UNE24, use: 'Responde à pergunta “é possível um futuro off-line?” com saída realista: não se trata de abandonar a rede, mas de instituir zonas coletivas livres de tela.' },
+      { board: 'Fuvest', year: 2024, theme: FUV24, use: 'Mostra a educação básica criando condições concretas para trocar a multitarefa fragmentada pela atenção reflexiva.' },
+      { board: 'UFMS', year: 2026, theme: UFMS26, use: 'Ao alcançar também o intervalo escolar, a lei reconhece que a conectividade constante corroía a convivência presencial entre pares.' },
+      { board: 'Unicamp', year: 2022, theme: UNI22, use: 'Na postagem sobre superexposição infantil, aponta limites institucionais necessários diante da captura precoce da atenção.' },
+    ],
+    excerpt: 'Ao restringir o uso pessoal de celulares nas escolas de educação básica em 2025, a Lei 15.100 alinhou o Brasil à tendência apontada pela UNESCO em 2023, quando um em cada quatro países já limitava os aparelhos em sala. A regra reconhece que proteger o foco e a convivência presencial exige pactos coletivos, e não apenas exigir disciplina individual dos alunos.',
+    misuse: 'Citar a lei apenas como “proibição do celular na aula” sem a justificativa pedagógica (foco e convívio) nem o dado da UNESCO.',
+  },
+  {
+    id: 'apostas-bc-2024',
+    title: 'Apostas on-line: Lei 14.790/2023 e levantamento do Banco Central (2024)',
+    kind: 'coringa',
+    area: 'Lei e dados',
+    what: 'Após a regulamentação das apostas de quota fixa pela Lei 14.790/2023, levantamento do Banco Central divulgado em setembro de 2024 estimou cerca de R$ 20 bilhões por mês enviados via Pix a sites de apostas no Brasil — incluindo R$ 3 bilhões transferidos em agosto de 2024 por cerca de 5 milhões de pessoas de famílias beneficiárias do Bolsa Família (mediana de R$ 100 por pessoa).',
+    proves: 'que aplicativos desenhados para estimular recompensa imediata transformam vulnerabilidade econômica e hiperconexão em endividamento em massa.',
+    fits: [
+      { board: 'Unicamp', year: 2025, theme: UNI25, use: 'No comunicado escolar sobre jogos de azar on-line entre jovens, dá dimensão nacional ao risco financeiro e comportamental das plataformas de aposta.' },
+      { board: 'Unesp', year: 2024, theme: UNE24, use: 'Mostra o custo concreto de viver permanentemente conectado a aplicativos que monetizam impulsos 24 horas por dia.' },
+      { board: 'UFMS', year: 2027, theme: UFMS27, use: 'Exemplifica o dilema ético de algoritmos cotidianos que personalizam estímulos para maximizar tempo e gasto do usuário.' },
+    ],
+    excerpt: 'Segundo levantamento do Banco Central divulgado em 2024, os brasileiros transferiram cerca de R$ 20 bilhões por mês via Pix para sites de apostas, incluindo R$ 3 bilhões enviados em agosto por beneficiários do Bolsa Família. O dado mostra que plataformas desenhadas para capturar impulsos transformam o celular em vetor de endividamento e vulnerabilidade familiar.',
+    misuse: 'Falar genericamente que “o jogo vicia” sem os dados do Banco Central nem a responsabilidade de publicidade e desenho dos aplicativos.',
+  },
+  {
+    id: 'censo-2022-povos-registro',
+    title: 'Censo 2022 e Estatísticas do Registro Civil (IBGE): povos tradicionais e sub-registro',
+    kind: 'pertinente',
+    area: 'Lei e dados',
+    what: 'O Censo 2022 do IBGE contabilizou 1,69 milhão de indígenas (63,25% vivendo fora de terras delimitadas) e 1,33 milhão de quilombolas (mais de 87% fora de territórios oficialmente titulados). Paralelamente, as Estatísticas do Registro Civil do IBGE registraram queda do sub-registro de nascimentos para 1,31% em 2022 e 1,05% em 2023, mas com persistência de bolsões de invisibilidade na Região Norte e em áreas remotas.',
+    proves: 'que contar e documentar populações vulneráveis é condição prévia para que direitos territoriais, saúde e educação deixem de existir apenas no papel.',
+    fits: [
+      { board: 'ENEM', year: 2022, theme: EN22, use: 'Prova o tamanho real dos povos indígenas e quilombolas e a distância entre sua existência e a titulação de seus territórios.' },
+      { board: 'ENEM', year: 2021, theme: EN21, use: 'Comprova que, embora o sub-registro médio tenha caído no país, a falta de certidão ainda se concentra em populações isoladas e vulneráveis.' },
+    ],
+    excerpt: 'O Censo de 2022 contabilizou 1,69 milhão de indígenas e 1,33 milhão de quilombolas no Brasil, mas revelou que mais de 87% dos quilombolas ainda vivem fora de territórios oficialmente titulados. Somado aos bolsões persistentes de sub-registro civil na Região Norte, o dado demonstra que sem reconhecimento documental e territorial o Estado segue invisibilizando grupos inteiros.',
+    misuse: 'Dizer apenas “existem povos tradicionais sem direitos” sem os números do Censo 2022 ou a diferença entre existir e ter território titulado.',
+  },
+  {
+    id: 'teresa-caldeira-muros',
+    title: 'Teresa Caldeira, Cidade de muros (2000)',
+    kind: 'coringa',
+    area: 'Pensamento',
+    what: 'No livro publicado em 2000, a antropóloga analisa a expansão dos “enclaves fortificados” — condomínios fechados, edifícios monitorados e shoppings — em São Paulo desde a década de 1980. Mostra como a resposta privada ao medo da violência esvaziou ruas e praças, aprofundou a segregação social e substituiu o convívio entre diferentes pela vigilância.',
+    proves: 'que a privatização da segurança e do lazer destrói o espaço público democrático e produz cidades mais isoladas e desiguais.',
+    fits: [
+      { board: 'Unesp', year: 2023, theme: UNE23, use: 'Repertório que origina o próprio conceito do tema: os “enclaves fortificados” explicam o declínio do espaço público.' },
+      { board: 'Unesp', year: 2026, theme: UNE26, use: 'Mostra a dimensão urbana da epidemia de solidão: quando praças e ruas são abandonadas em favor de muros, o encontro cotidiano desaparece.' },
+      { board: 'UFMS', year: 2026, theme: UFMS26, use: 'Conecta o fechamento físico das cidades ao refúgio nas telas, reduzindo a convivência social com quem é diferente.' },
+      { board: 'UFMS', year: 2023, theme: UFMS23, use: 'Demonstra que responder à violência erguendo muros não constrói cultura de paz, apenas aprofunda a desconfiança social.' },
+    ],
+    excerpt: 'Em Cidade de muros (2000), Teresa Caldeira mostra como a proliferação de condomínios fechados e shoppings em São Paulo desde os anos 1980 transformou o medo em arquitetura. Ao transferir o convívio para enclaves privados e homogêneos, a cidade esvazia ruas e praças e enfraquece a experiência democrática do encontro entre diferentes.',
+    misuse: 'Citar “cidade de muros” apenas como metáfora genérica de desigualdade, sem o conceito de enclaves fortificados e o esvaziamento da rua.',
+  },
+  {
+    id: 'eu-ai-act',
+    title: 'Regulamento Europeu de Inteligência Artificial — AI Act (2024)',
+    kind: 'coringa',
+    area: 'Lei e dados',
+    what: 'Em vigor desde 1º de agosto de 2024, o Regulamento (UE) 2024/1689 é o primeiro marco legal abrangente de inteligência artificial do mundo. Classifica os sistemas em quatro níveis de risco, proíbe práticas de risco inaceitável — como pontuação social e manipulação comportamental — e exige transparência e supervisão humana em aplicações de alto risco, como seleção de emprego, crédito, saúde e educação.',
+    proves: 'que regular a inteligência artificial não impede a inovação: define limites éticos proporcionais ao dano e impede que decisões sobre vidas humanas fiquem sem supervisão.',
+    fits: [
+      { board: 'UFMS', year: 2027, theme: UFMS27, use: 'Oferece critério concreto para os dilemas éticos da IA no cotidiano: transparência quando se interage com máquina e supervisão humana em decisões sensíveis.' },
+      { board: 'Famerp', year: 2022, theme: F22, use: 'Classificar recrutamento e gestão de trabalhadores como “alto risco” reconhece que a IA pode reproduzir discriminação no trabalho se operar sem auditoria.' },
+      { board: 'Unifesp', year: 2024, theme: U24, use: 'Mostra que o controle de danos digitais passa por regulação técnica por nível de risco, e não por soluções simplistas.' },
+    ],
+    excerpt: 'Em vigor desde agosto de 2024, o Regulamento Europeu de Inteligência Artificial (AI Act) dividiu os sistemas por grau de risco, proibiu a pontuação social e exigiu supervisão humana em áreas como emprego, saúde e educação. O marco legal mostra que o dilema ético da IA não se resolve proibindo a ferramenta, mas impondo transparência e responsabilidade proporcionais ao risco.',
+    misuse: 'Dizer apenas “a Europa regulou a IA” sem explicar a lógica de níveis de risco e a exigência de supervisão humana.',
+  },
+  {
+    id: 'bergson-riso',
+    title: 'Henri Bergson, O riso (1900)',
+    kind: 'pertinente',
+    area: 'Pensamento',
+    what: 'No ensaio publicado em 1900, o filósofo francês sustenta que o cômico é um fenômeno estritamente humano e social: rimos quando algo vivo se comporta com rigidez mecânica. Para Bergson, o riso funciona como correção social dos desvios, mas exige uma “anestesia momentânea do coração” — suspender a empatia por um instante.',
+    proves: 'que o riso tem dupla face: pode desmascarar a rigidez dos poderosos, mas, quando se dirige a grupos vulneráveis, converte falta de empatia em humilhação.',
+    fits: [
+      { board: 'Fuvest', year: 2022, theme: FUV22, use: 'Dá estrutura filosófica exata às “diferentes faces do riso”: crítica social de um lado, exclusão pela suspensão da empatia de outro.' },
+      { board: 'Unifesp', year: 2024, theme: U24, use: 'Ajuda a distinguir crítica humorística de discurso de ódio disfarçado de piada quando a “anestesia do coração” mira minorias.' },
+    ],
+    excerpt: 'Em O riso (1900), Henri Bergson observa que o humor exige uma “anestesia momentânea do coração” para funcionar como correção social. É essa ambivalência que explica as diferentes faces do riso: voltado contra a arrogância do poder, ele liberta e critica; voltado contra quem já é vulnerável, transforma insensibilidade em estigma.',
+    misuse: 'Citar “Bergson estudou o riso” sem a ideia da anestesia momentânea do coração e da função social corretiva.',
+  },
+  {
+    id: 'museu-nacional-2018',
+    title: 'Incêndio do Museu Nacional do Rio de Janeiro (2018)',
+    kind: 'coringa',
+    area: 'História',
+    what: 'Em 2 de setembro de 2018, um incêndio destruiu grande parte do acervo de cerca de 20 milhões de itens do Museu Nacional da UFRJ, fundado em 1818 e mais antiga instituição científica do Brasil — incluindo registros de línguas indígenas já extintas e fósseis únicos. O prédio sofria havia anos com cortes orçamentários e falta de manutenção preventiva básica.',
+    proves: 'que ciência, arte e memória coletiva só sobrevivem ao tempo quando há investimento público contínuo; cortes orçamentários causam perdas irreversíveis.',
+    fits: [
+      { board: 'Unicamp', year: 2022, theme: UNI22, use: 'No manifesto contra o corte de verbas na ciência, concretiza o custo irreparável de tratar pesquisa e manutenção científica como gasto dispensável.' },
+      { board: 'Fuvest', year: 2027, theme: FUV27, use: 'Mostra a condição da permanência: as criações humanas podem sobreviver a seus autores, mas só duram se a sociedade escolher preservá-las.' },
+      { board: 'UFMS', year: 2024, theme: UFMS24, use: 'Evidencia que o direito às artes e ao patrimônio depende de financiamento estatal contínuo, não só de boas intenções.' },
+      { board: 'Unicamp', year: 2027, theme: UNI27, use: 'Lembra que universidades públicas (como a UFRJ) guardam ciência, memória e soberania tecnológica que nenhuma iniciativa isolada substitui.' },
+    ],
+    excerpt: 'O incêndio que em setembro de 2018 devastou grande parte dos 20 milhões de itens do Museu Nacional, fundado em 1818, não foi fatalidade imprevisível, mas desfecho de anos de cortes na manutenção da ciência pública. Perderam-se registros de línguas indígenas e peças únicas, provando que as criações humanas só resistem ao tempo quando há compromisso coletivo com sua preservação.',
+    misuse: 'Citar o incêndio apenas como “tragédia cultural”, sem ligar o episódio ao histórico de cortes orçamentários na ciência.',
+  },
+  {
+    id: 'independencia-bahia-pedro-americo',
+    title: 'Independência na Bahia (2 de julho de 1823) e a tela Independência ou Morte (1888)',
+    kind: 'pertinente',
+    area: 'História',
+    what: 'O quadro Independência ou Morte, pintado por Pedro Américo em 1888 (66 anos após 1822), construiu a imagem solene do grito do Ipiranga com cavalos e guarda de honra, embora a comitiva real viajasse em mulas. Na realidade histórica, a ruptura com Portugal exigiu combates armados com participação popular, negra e indígena, consolidados na Bahia em 2 de julho de 1823.',
+    proves: 'que símbolos nacionais são construções políticas posteriores: resumir a independência a um único grito apaga a participação popular e negra na formação do país.',
+    fits: [
+      { board: 'UFMS', year: 2022, theme: UFMS22, use: 'Enfrenta diretamente o recorte do “grito” de D. Pedro I ao separar o símbolo construído em 1888 do processo histórico mais amplo.' },
+      { board: 'ENEM', year: 2024, theme: EN24, use: 'Mostra como a narrativa oficial da nação apagou o protagonismo de negros e indígenas que lutaram pela independência na Bahia.' },
+    ],
+    excerpt: 'Pintada por Pedro Américo em 1888 — sessenta e seis anos depois do 7 de setembro —, a tela Independência ou Morte fixou no imaginário brasileiro um gesto solitário e aristocrático. Confrontá-la com o 2 de julho de 1823 na Bahia, onde negros, indígenas e mulheres como Maria Quitéria lutaram pela ruptura colonial, revela que os símbolos nacionais tanto constroem identidade quanto silenciam sujeitos históricos.',
+    misuse: 'Falar apenas “o quadro não é fiel à realidade” sem explicar o efeito político: apagar a participação popular na independência.',
+  },
+  {
+    id: 'terras-raras-brasil',
+    title: 'Reservas brasileiras de terras raras (SGB / USGS, 2025) e o gargalo do refino',
+    kind: 'pertinente',
+    area: 'Lei e dados',
+    what: 'Segundo estimativas do Serviço Geológico do Brasil e do U.S. Geological Survey (USGS) de 2025, o Brasil detém cerca de 21 milhões de toneladas de reservas de terras raras — a segunda maior do mundo, atrás apenas da China (44 milhões) —, mas responde por menos de 1% da produção e do refino global desses minerais essenciais a turbinas eólicas, carros elétricos e eletrônicos.',
+    proves: 'que possuir recursos estratégicos no subsolo não garante soberania: sem ciência, universidades públicas e indústria de refino, o país repete o papel de exportador de minério bruto.',
+    fits: [
+      { board: 'Unicamp', year: 2027, theme: UNI27, use: 'No parecer técnico sobre terras raras, fundamenta com números oficiais a defesa de uma cadeia nacional de pesquisa e beneficiamento.' },
+      { board: 'UFMS', year: 2025, theme: UFMS25, use: 'Mostra que a transição energética global depende de cadeias industriais estratégicas e decisões geopolíticas, muito além de gestos individuais.' },
+    ],
+    excerpt: 'Segundo estimativas de 2025 do Serviço Geológico do Brasil e do USGS, o país concentra cerca de 21 milhões de toneladas em reservas de terras raras — a segunda maior do planeta —, mas responde por menos de 1% da produção mundial. Sem investir em pesquisa e refino nacional, o Brasil corre o risco de exportar minério bruto para depois importar, mais caros, os ímãs e tecnologias da transição energética.',
+    misuse: 'Dizer apenas “o Brasil é rico em recursos naturais” sem o contraste entre tamanho da reserva (21 milhões de toneladas) e falta de refino (<1%).',
+  },
+  {
+    id: 'subrepresentacao-feminina',
+    title: 'Cota eleitoral de candidaturas (Lei 9.504/1997) e bancada feminina na Câmara (TSE, 2022)',
+    kind: 'pertinente',
+    area: 'Lei e dados',
+    what: 'Embora a Lei das Eleições (9.504/1997, tornada obrigatória na reforma de 2009) exija o mínimo de 30% de candidaturas de cada sexo e as mulheres representem mais de 52% do eleitorado brasileiro, nas eleições de 2022 elas conquistaram apenas 91 das 513 cadeiras da Câmara dos Deputados (17,7%), abaixo da média mundial.',
+    proves: 'que exigir cota apenas na inscrição de candidaturas não basta para garantir igualdade política quando faltam financiamento proporcional, espaço partidário e proteção contra violência de gênero.',
+    fits: [
+      { board: 'Unicamp', year: 2025, theme: UNI25, use: 'Na apresentação do projeto de lei sobre igualdade de gênero na política, prova com dados do TSE por que a cota atual de candidaturas é insuficiente.' },
+      { board: 'Unicamp', year: 2026, theme: UNI26, use: 'Contextualiza a violência digital contra mulheres como barreira que também afasta lideranças femininas da vida pública.' },
+    ],
+    excerpt: 'Embora a legislação eleitoral obrigue os partidos a lançar ao menos 30% de candidaturas de cada sexo e as mulheres sejam mais de 52% do eleitorado, nas eleições de 2022 elas ocuparam apenas 91 das 513 cadeiras da Câmara dos Deputados (17,7%). O descompasso demonstra que a igualdade de representação exige mecanismos sobre financiamento, cadeiras e combate à violência política.',
+    misuse: 'Afirmar apenas “há poucas mulheres na política” sem o contraste entre o piso de 30% de candidaturas e os 17,7% de cadeiras eleitas.',
+  },
+  {
+    id: 'estatuto-desarmamento',
+    title: 'Estatuto do Desarmamento (Lei 10.826/2003) e Atlas da Violência (Ipea/FBSP)',
+    kind: 'pertinente',
+    area: 'Lei e dados',
+    what: 'Sancionada em dezembro de 2003, a Lei 10.826 restringiu o porte civil de armas de fogo e endureceu regras de registro e circulação, interrompendo a curva de forte aceleração dos homicídios registrada nos anos 1990. Segundo o Atlas da Violência (Ipea e Fórum Brasileiro de Segurança Pública), cerca de 71% dos homicídios no Brasil são praticados com armas de fogo.',
+    proves: 'que ampliar a circulação civil de armas eleva a letalidade de conflitos cotidianos, enquanto políticas de controle e prevenção são indispensáveis para a segurança pública.',
+    fits: [
+      { board: 'Unicamp', year: 2023, theme: UNI23, use: 'No texto de convocação contra a abertura de um clube de tiro no bairro, sustenta com dados do Ipea a crítica ao armamento civil.' },
+      { board: 'UFMS', year: 2023, theme: UFMS23, use: 'Comprova que desenvolvimento sustentável e cultura de paz dependem de controle de armas e políticas preventivas, não de justiça privada.' },
+    ],
+    excerpt: 'Segundo o Atlas da Violência, cerca de 71% dos homicídios no Brasil envolvem armas de fogo, e o crescimento acelerado dessas mortes só foi freado após o Estatuto do Desarmamento, em 2003. Os dados desmontam a tese de que armar civis produz segurança: mais armas em circulação aumentam a letalidade de brigas cotidianas e corroem a convivência comunitária.',
+    misuse: 'Citar a lei apenas pelo nome sem os dados de letalidade por arma de fogo nem a distinção entre segurança pública e armamento individual.',
+  },
+  {
+    id: 'acao-cidadania-cozinhas',
+    title: 'Ação da Cidadania (1993) e Programa Cozinha Solidária (Lei 14.628/2023)',
+    kind: 'pertinente',
+    area: 'História',
+    what: 'Em 1993, o sociólogo Herbert de Souza (Betinho) lançou a Ação da Cidadania contra a Fome em resposta ao Mapa da Fome do Ipea, mobilizando milhares de comitês locais. Trinta anos depois, a Lei 14.628/2023 (regulamentada em 2024) transformou a experiência popular das cozinhas comunitárias em política pública nacional, com mais de 2 mil cozinhas solidárias cadastradas.',
+    proves: 'que a solidariedade social não precisa substituir o Estado nem virar caridade pontual: quando organizada, ela pressiona e origina políticas públicas permanentes.',
+    fits: [
+      { board: 'Fuvest', year: 2025, theme: FUV25, use: 'Responde ao tema mostrando a ponte entre solidariedade civil (comitês de 1993 e cozinhas comunitárias) e garantia estatal de direitos (Lei 14.628/2023).' },
+      { board: 'ENEM', year: 2026, theme: EN26, use: 'Mostra como mobilizações sociais fortalecem redes públicas universais de proteção à vida e à saúde.' },
+    ],
+    excerpt: 'A trajetória que vai da Ação da Cidadania, lançada por Betinho em 1993, à institucionalização do Programa Cozinha Solidária pela Lei 14.628/2023 mostra que solidariedade e responsabilidade estatal não se excluem. Quando sai do gesto caritativo isolado e se articula com políticas públicas, o laço solidário converte urgência social em direito permanente.',
+    misuse: 'Usar a campanha apenas como elogio sentimental à doação de alimentos, sem mostrar a passagem para a política pública.',
   },
 ];
 
