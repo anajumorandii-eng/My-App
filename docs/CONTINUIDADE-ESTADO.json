@@ -2,16 +2,14 @@
   "schema_version": 1,
   "repository": "anajumorandii-eng/My-App",
   "branch": "main",
-  "source_commit": "6a243562acee512c0e723a86c0e1d1bb89852756",
-  "generated_at_utc": "2026-12-16T21:13:58Z",
+  "source_commit": "3ce52594c77a87c35ca9f153da13324417fa8354",
+  "generated_at_utc": "2026-12-16T23:48:10Z",
   "changed_files": [
-    "src/components/FuvestCurrentRules.tsx",
-    "src/data/examPlaybooks.ts",
-    "src/data/examTheory/fuvest/discursivas.ts",
-    "src/data/literaryWorks.ts",
-    "src/lib/literaryWorks.test.ts",
-    "src/views/Prioridades.test.tsx",
-    "src/views/Prioridades.tsx"
+    "src/features/availability/AgendaView.test.tsx",
+    "src/features/availability/AgendaView.tsx",
+    "src/features/availability/useDailyStudyAvailability.ts",
+    "src/features/availability/weeklyRoutineTools.test.ts",
+    "src/features/availability/weeklyRoutineTools.ts"
   ],
   "next_session": {
     "mode": "delta-only",
