@@ -79,8 +79,14 @@ export default function AgendaView() {
 
   useEffect(() => {
     setExceptionForm(newExceptionForm(localDate, exception));
-    setExceptionStatus(null);
   }, [exception, localDate]);
+
+  // A confirmação some quando a data muda (ou numa edição, em updateException),
+  // e não quando `exception` muda: salvar ou remover atualiza `exception` antes
+  // de devolver sucesso, e limpar aqui apagava a mensagem que acabara de aparecer.
+  useEffect(() => {
+    setExceptionStatus(null);
+  }, [localDate]);
 
   const weeklySummary = draftSchedule ? summarizeWeeklyStudy(draftSchedule) : null;
 
@@ -122,6 +128,11 @@ export default function AgendaView() {
     const nextEdited = new Set(editedEntryIds);
     for (const day of BUSINESS_DAYS) {
       if (day === sourceDay) continue;
+      // Os ids da cópia se repetem a cada cópia (`<dia>-copy-<i>-<tipo>`). Sem
+      // tirar os ids substituídos, uma edição feita num destino antes de outra
+      // cópia confirmava sozinha a estimativa que a nova cópia trouxe.
+      for (const entry of draftSchedule.days[day]) nextEdited.delete(entry.id);
+      for (const entry of copied.days[day]) nextEdited.delete(entry.id);
       copied.days[day].forEach((entry, index) => {
         const origin = sourceEntries[index];
         if (origin && editedEntryIds.has(origin.id)) nextEdited.add(entry.id);

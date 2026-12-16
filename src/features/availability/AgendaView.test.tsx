@@ -256,3 +256,24 @@ it('copia um dia útil para segunda a sexta no rascunho e confirma quando salva'
   expect(saved.days.thursday.find((entry) => entry.kind === 'study_window')?.start).toBe('15:00');
   expect(saved.days.thursday.find((entry) => entry.kind === 'study_window')).not.toHaveProperty('isEstimate');
 });
+
+it('nova cópia devolve a estimativa ao destino editado antes', async () => {
+  const schedule = createInitialWeeklySchedule('2026-10-13T12:00:00Z');
+  schedule.days.monday = schedule.days.monday.map((entry) =>
+    entry.kind === 'study_window' ? { ...entry, isEstimate: true } : entry);
+  availabilityState.schedule = schedule;
+  render(<AgendaView />);
+  const copy = () => fireEvent.click(screen.getByRole('button', { name: 'Copiar horários de segunda-feira para segunda a sexta' }));
+
+  copy();
+  fireEvent.change(screen.getByLabelText('Início de quinta-feira'), { target: { value: '16:00' } });
+  copy();
+
+  await act(async () => {
+    fireEvent.click(screen.getByRole('button', { name: 'Salvar semana' }));
+  });
+  const saved = availabilityState.saveSchedule.mock.calls[0][0] as WeeklySchedule;
+  const thursday = saved.days.thursday.find((entry) => entry.kind === 'study_window');
+  expect(thursday?.start).not.toBe('16:00');
+  expect(thursday).toHaveProperty('isEstimate', true);
+});
