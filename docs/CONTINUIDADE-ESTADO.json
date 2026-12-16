@@ -2,11 +2,17 @@
   "schema_version": 1,
   "repository": "anajumorandii-eng/My-App",
   "branch": "main",
-  "source_commit": "bc0b42436996c6445e6fbc83a2728e8efcc5575e",
-  "generated_at_utc": "2026-12-15T23:08:58Z",
+  "source_commit": "47cbab7cfd0d7b36caf8e4b693081b7d7b1ccd4d",
+  "generated_at_utc": "2026-12-16T00:27:35Z",
   "changed_files": [
     "docs/ROTEIRO-ANTIGRAVITY-2026-12-15.md",
-    "src/data/examTheory/unifesp/discursivas-biologia.ts"
+    "src/components/RepertoireBank.tsx",
+    "src/components/provas/EssayModelsView.tsx",
+    "src/data/essayRepertoire.ts",
+    "src/lib/essayRepertoire.test.ts",
+    "src/views/ProvaBanca.tsx",
+    "src/views/Redacao.test.tsx",
+    "src/views/Redacao.tsx"
   ],
   "next_session": {
     "mode": "delta-only",
