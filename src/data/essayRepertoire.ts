@@ -313,7 +313,7 @@ export const repertoires: Repertoire[] = [
     title: 'Carolina Maria de Jesus, Quarto de despejo (1960)',
     kind: 'coringa',
     area: 'Literatura',
-    what: 'Diário de uma catadora de papel da favela do Canindé, em São Paulo, que descreve a fome dia a dia (“a fome é amarela”) e chama a favela de “quarto de despejo” da cidade. Vendeu mais de 100 mil exemplares no lançamento e foi traduzido em mais de 10 línguas.',
+    what: 'Diário de uma catadora de papel da favela do Canindé, em São Paulo, que descreve a fome dia a dia (“a fome é amarela”) e chama a favela de “quarto de despejo” da cidade. Vendeu mais de 100 mil exemplares no primeiro ano e foi traduzido em mais de 10 línguas.',
     proves: 'que quem vive a exclusão pode ser autor da própria história, e que a cidade empurra os pobres para os espaços de descarte.',
     fits: [
       { board: 'Unifesp', year: 2022, theme: U22, use: 'Quem tem direito à memória pública: Carolina como voz que a história oficial não registrava.' },
@@ -329,7 +329,7 @@ export const repertoires: Repertoire[] = [
     title: 'Programa Nacional de Imunizações (1973) e o Zé Gotinha',
     kind: 'coringa',
     area: 'Ciência e saúde',
-    what: 'O PNI erradicou a varíola, eliminou a pólio (último caso em 1989) e chegou a ter coberturas acima de 95%. A queda da cobertura a partir de 2016, com o sarampo voltando em 2018 e o país perdendo o certificado de eliminação em 2019, mostra como desinformação e descuido desfazem conquistas.',
+    what: 'Criado em 1973 na esteira da erradicação da varíola no país (último caso em 1971), o PNI eliminou a poliomielite (último caso em 1989) e chegou a ter coberturas acima de 95%. A queda da cobertura a partir de 2016, com o sarampo voltando em 2018 e o país perdendo em 2019 o certificado de eliminação (só recuperado em 2024), mostra como desinformação e descuido desfazem conquistas.',
     proves: 'que a saúde coletiva é uma conquista frágil, que depende de confiança e comunicação contínuas.',
     fits: [
       { board: 'Unesp', theme: JOKER_THEMES.unesp, use: 'O retorno do sarampo como custo mensurável da desinformação.' },
@@ -658,7 +658,7 @@ export const jokerEssays: JokerEssay[] = [
     theme: JOKER_THEMES.enem,
     why: 'O ENEM escolhe temas de política social brasileira (“desafios para…”), e o Censo 2022 tornou o envelhecimento pauta.',
     shape: '“Desafios para…”: dois desafios, cada um com causa, e proposta de intervenção completa.',
-    thesis: 'O envelhecimento digno no Brasil é dificultado pela sobrecarga do cuidado familiar e pelo isolamento dos idosos, o que exige uma política nacional de cuidado.',
+    thesis: 'O envelhecimento digno no Brasil é dificultado pela sobrecarga do cuidado familiar e pelo isolamento dos idosos, o que exige efetivar uma rede pública de cuidado.',
     recorteTraps: [
       'Não fazer proposta de intervenção: no ENEM ela vale a competência V.',
       'Falar só de previdência: o tema é dignidade.',
@@ -668,7 +668,7 @@ export const jokerEssays: JokerEssay[] = [
       { role: 'Introdução', text: 'O Censo de 2022 registrou que as pessoas com 60 anos ou mais já são 15,6% da população brasileira, contra 10,8% em 2010. Esse envelhecimento rápido não foi acompanhado de uma estrutura de cuidado: a sobrecarga das famílias e o isolamento dos idosos são hoje os principais desafios para que viver mais signifique viver com dignidade.', doesWhat: ['Dado e dois desafios anunciados.'] },
       { role: 'Desenvolvimento 1', text: 'Em primeiro lugar, o cuidado recai quase inteiro sobre as famílias, sobretudo sobre as mulheres. Segundo o IBGE, elas dedicam quase o dobro das horas dos homens aos afazeres domésticos e ao cuidado de pessoas, sem remuneração. Assim, filhas reduzem a jornada ou deixam o emprego, e o idoso depende da disponibilidade de alguém, e não de um direito.', doesWhat: ['Primeiro desafio com causa e dado.'] },
       { role: 'Desenvolvimento 2', text: 'Além disso, o isolamento adoece. Em 2018, o Reino Unido criou um ministério para a solidão, reconhecendo que o isolamento social tem efeitos sobre a mortalidade comparáveis aos do tabagismo. No Brasil, idosos que moram sozinhos ou perderam a mobilidade ficam sem convivência, o que agrava depressão e doenças crônicas.', doesWhat: ['Segundo desafio com repertório.'] },
-      { role: 'Conclusão', text: 'Portanto, cabe ao Ministério do Desenvolvimento Social, em parceria com os municípios, implantar uma Política Nacional de Cuidados, por meio de centros-dia e de visitas regulares de cuidadores formados, a fim de dividir com o Estado a tarefa hoje imposta às famílias. Além disso, as prefeituras devem criar programas de convivência nos bairros, para que envelhecer deixe de significar ficar só.', doesWhat: ['Proposta com agente, ação, meio, finalidade e detalhamento.'] },
+      { role: 'Conclusão', text: 'Portanto, cabe ao Ministério do Desenvolvimento Social, em parceria com os municípios, efetivar a Política Nacional de Cuidados (Lei 15.069/2024), por meio de centros-dia e de visitas regulares de cuidadores formados, a fim de dividir com o Estado a tarefa hoje imposta às famílias. Além disso, as prefeituras devem criar programas de convivência nos bairros, para que envelhecer deixe de significar ficar só.', doesWhat: ['Proposta com agente, ação, meio, finalidade e detalhamento.'] },
     ],
     repertoire: [
       { item: 'Censo 2022', proves: 'a escala do envelhecimento' },

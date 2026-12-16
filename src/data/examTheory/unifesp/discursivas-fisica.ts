@@ -494,7 +494,7 @@ Só do meio **mais** refringente para o **menos**, com ângulo maior que o limit
 ### Lentes (Gauss)
 $$\frac{1}{f} = \frac{1}{p} + \frac{1}{p'} \qquad A = \frac{i}{o} = -\frac{p'}{p}$$
 Convergente: $f > 0$. **Imagem projetável** (num anteparo) é **real**: $p' > 0$, invertida.
-Exemplo: $f = 40$ cm, slide a 120 cm: $\frac{1}{p'} = \frac{1}{40} - \frac{1}{120} = \frac{2}{120}$ ⇒ $p' = 60$ cm; $A = -0{,}5$ ⇒ imagem de 2,5 cm, invertida.
+Exemplo: $f = 40$ cm, slide de 5 cm a 120 cm: $\frac{1}{p'} = \frac{1}{40} - \frac{1}{120} = \frac{2}{120}$ ⇒ $p' = 60$ cm; $A = -0{,}5$ ⇒ imagem de 2,5 cm, invertida.
 Imagem **duas vezes maior e real**: $p' = 2p$; $\frac{1}{40} = \frac{1}{p} + \frac{1}{2p} = \frac{3}{2p}$ ⇒ $p = 60$, $p' = 120$; distância slide–anteparo = 180 cm.`,
     formulas: [
       { tex: md`n_1\sin\theta_1 = n_2\sin\theta_2`, meaning: md`Lei de Snell.` },
