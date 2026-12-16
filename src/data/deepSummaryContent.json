@@ -29270,23 +29270,23 @@
     "sections": [
       {
         "title": "O que são argumentos quase-lógicos",
-        "content": "São argumentos que emprestam a aparência do raciocínio formal sem serem demonstrações lógicas: definição, comparação, relação de causa, reciprocidade, regra de justiça, transitividade. Produzem forte efeito de verdade porque parecem seguir necessariamente, mas dependem de premissas discutíveis."
+        "content": "Argumentos quase-lógicos imitam a forma de uma demonstração sem sê-la. A expressão vem de Perelman e Olbrechts-Tyteca, no Tratado da argumentação (1958): eles observaram que boa parte da persuasão cotidiana empresta a aparência da matemática e da lógica formal para parecer necessária. Os tipos mais frequentes são a definição (“educação é investimento, logo deve ter retorno”), a comparação, a relação de causa, a reciprocidade (tratar do mesmo modo os dois lados de uma relação), a regra de justiça (casos iguais, tratamento igual) e a transitividade (se A leva a B e B leva a C, então A leva a C).\n\nO efeito de verdade nasce justamente dessa aparência: o leitor sente que a conclusão decorre sozinha das premissas. Mas, diferentemente de um teorema, a premissa de um argumento quase-lógico é sempre discutível. Dizer que dois casos são iguais já é uma escolha sobre quais diferenças importam. Reconhecer isso é o que separa o argumento forte da falácia que só parece forte."
       },
       {
         "title": "Exemplos",
-        "content": "Se dois casos são semelhantes, devem receber o mesmo tratamento, aplicando a regra de justiça. Se a política A causou o efeito B em outro país, causará aqui, aplicando causalidade por analogia. Ambos são persuasivos, e ambos podem ser contestados apontando diferenças relevantes entre as situações."
+        "content": "Veja três exemplos autorais. Regra de justiça: “Se o Estado garante transporte gratuito ao estudante da capital, deve garanti-lo ao estudante da zona rural, cuja situação é a mesma: precisa chegar à escola”. O argumento convence porque pede coerência; seria contestado mostrando uma diferença relevante, como custo ou distância, que justificasse tratar os casos de modo distinto.\n\nCausalidade por analogia: “A Finlândia reduziu a evasão escolar com tutoria individual; o Brasil reduziria do mesmo modo”. Persuasivo, mas a transposição supõe que escolas brasileiras tenham o mesmo número de alunos por professor, a mesma formação docente e o mesmo financiamento. Transitividade: “A desinformação reduz a confiança nas vacinas; menos confiança reduz a cobertura; logo, a desinformação reduz a cobertura vacinal”. Aqui cada elo tem evidência própria — a queda da cobertura de sarampo no Brasil a partir de 2016 é registrada pelo Ministério da Saúde —, e a cadeia fica forte porque nenhum elo depende só da forma."
       },
       {
         "title": "Uso responsável",
-        "content": "O bom uso desses argumentos exige explicitar a premissa e reconhecer seus limites. Comparar países, por exemplo, é legítimo desde que se considerem diferenças de contexto. Argumentar assim aumenta a força persuasiva sem incorrer em falácia, e demonstra domínio do raciocínio argumentativo ao avaliador."
+        "content": "Usar esses argumentos com responsabilidade exige três gestos. O primeiro é explicitar a premissa: em vez de afirmar que o Brasil reduziria a evasão como a Finlândia, diga em que aspecto os dois casos se parecem (“como lá, a evasão aqui se concentra em alunos com defasagem idade-série”). O segundo é reconhecer o limite: uma oração concessiva curta (“embora o financiamento seja menor”) mostra que você viu a diferença e mesmo assim sustenta a comparação. O terceiro é dar a cada elo de uma cadeia causal uma evidência própria, dado, fato ou mecanismo.\n\nAplique a um trecho fraco: “Se a lei funcionou em Portugal, funcionará no Brasil”. Reescrita: “A descriminalização do porte para uso pessoal em Portugal (2001) veio acompanhada de rede de tratamento; adotá-la aqui sem essa rede repetiria a forma e perderia o mecanismo”. O avaliador lê domínio do raciocínio, e não apenas confiança na conclusão — é isso que a competência de argumentação pontua."
       },
       {
         "title": "Pegadinhas frequentes",
-        "content": "Tratar analogia como prova é a falha típica: a semelhança sugere, não demonstra. Outro deslize é generalizar a partir de um caso único. E usar relação de causa sem evidência, afirmando que um fenômeno causa outro apenas porque ocorrem juntos, o que confunde correlação com causalidade."
+        "content": "1. “Analogia prova”: a semelhança sugere; a prova exige mostrar que o aspecto comparado é o que produz o efeito.\n2. “Um caso basta para generalizar”: um exemplo ilustra; generalização pede dado ou série de casos.\n3. “Correlação é causa”: dois fenômenos que crescem juntos podem ter uma terceira causa; explique o mecanismo que liga um ao outro.\n4. “Definir resolve a discussão”: a definição escolhida já carrega a tese; se o leitor não aceitar a definição, o argumento cai. Defina pelo uso consensual, não pela conveniência.\n5. “Regra de justiça dispensa diferenças”: ela só vale para casos essencialmente semelhantes; antes de aplicá-la, verifique se não há diferença relevante.\n6. “Cadeia longa é mais convincente”: cada elo acrescenta uma chance de falha; três elos com evidência valem mais que seis apenas encadeados pela forma. Prefira a cadeia curta em que cada passo pode ser conferido."
       },
       {
         "title": "Pratique e confira",
-        "content": "Por que a analogia entre países precisa de cuidado? Responda antes de conferir: a semelhança em um aspecto não garante semelhança nos demais, e diferenças de contexto econômico, institucional e cultural podem inviabilizar a transposição da política comparada. Agora explique a regra de justiça: casos essencialmente semelhantes devem receber tratamento semelhante."
+        "content": "Problema 1. Por que comparar países exige cuidado? Explique a regra de justiça. Resolução: a semelhança em um aspecto não garante semelhança nos demais; diferenças de contexto econômico, institucional e cultural podem inviabilizar a transposição de uma política. Por isso a comparação precisa dizer em que os casos se parecem e reconhecer o que os separa. A regra de justiça afirma que casos essencialmente semelhantes devem receber tratamento semelhante; ela convence porque cobra coerência, e é refutada quando se mostra uma diferença relevante.\n\nProblema 2. Diagnostique e reescreva: “Toda tecnologia nova assusta no início. A imprensa assustou, e hoje ninguém a teme. Logo, a inteligência artificial também deixará de ser um problema”. Resolução: o trecho generaliza a partir de um caso e trata analogia como prova; ignora que a IA gera conteúdo em escala e automatiza decisões, o que a imprensa não fazia. Reescrita: “Como a imprensa, a IA provoca temor inicial; diferentemente dela, porém, produz textos sem autor identificável, o que exige regras de transparência que a analogia sozinha não oferece”."
       }
     ],
     "recall": {
@@ -29317,7 +29317,8 @@
           ]
         ]
       ]
-    }
+    },
+    "rev": 2
   },
   {
     "subject": "Redação",
@@ -29325,23 +29326,23 @@
     "sections": [
       {
         "title": "O que é coerência externa",
-        "content": "Coerência externa é a compatibilidade entre o que o texto afirma e o conhecimento de mundo compartilhado. Erros factuais, dados inventados, atribuições incorretas e afirmações historicamente falsas comprometem a credibilidade do argumento, ainda que a estrutura interna do raciocínio esteja correta."
+        "content": "Coerência externa é a compatibilidade entre o que o texto afirma e o mundo que o leitor conhece: fatos, datas, leis, dados e o funcionamento real das instituições. Ela é diferente da coerência interna, que trata da relação das ideias entre si. Um texto pode ser internamente impecável — cada parágrafo decorre do anterior — e ainda assim afirmar que o SUS foi criado em 1950, o que o desacredita perante qualquer avaliador informado.\n\nNo Enem, a coerência externa pesa na competência 2, que avalia o repertório e sua pertinência, e na competência 3, que avalia a seleção e a organização de informações e fatos em defesa de um ponto de vista. A cartilha do participante distingue repertório legitimado, que é verificável, de repertório não legitimado, como opinião apresentada como fato. Nos vestibulares paulistas, o efeito é o mesmo: um erro factual faz o corretor desconfiar de todo o restante, porque o texto revela que o autor afirma sem conferir."
       },
       {
         "title": "Precisão de repertório",
-        "content": "Atribuir uma obra ao autor errado, citar uma lei inexistente ou apresentar dado sem base compromete a competência que avalia a aplicação de conhecimento. Na dúvida, é preferível formular de modo mais geral e correto do que arriscar precisão falsa, que a banca identifica com facilidade."
+        "content": "Precisão de repertório significa citar só o que você sabe com segurança, no grau de detalhe que você domina. Se lembra que a Lei Maria da Penha é de 2006, cite o ano; se não lembra, diga “a Lei Maria da Penha” sem ano. Se sabe que a Constituição garante saúde como direito de todos e dever do Estado, mas não lembra o artigo (é o 196), descreva o conteúdo e omita o número. O detalhe inventado é a pior escolha: ele não acrescenta força e transforma um acerto em erro.\n\nCom dados, vale a mesma regra. “Segundo o IBGE, a população com 65 anos ou mais passou de 7,4% em 2010 para 10,9% em 2022” só deve aparecer se você tiver esses números. Caso contrário, “o Censo de 2022 confirmou o envelhecimento acelerado da população” é verdadeiro e suficiente. Dado inventado tem um risco adicional: o corretor costuma conhecer as estatísticas mais citadas, e uma porcentagem fora da realidade é percebida na hora."
       },
       {
         "title": "Plausibilidade da proposta",
-        "content": "A intervenção também é avaliada por sua plausibilidade: propor ação fora da competência do agente indicado, ou medida inviável em qualquer cenário realista, reduz a nota. Conhecer minimamente quem faz o quê no Estado brasileiro é, portanto, parte da preparação para a redação."
+        "content": "A coerência externa vale também para a proposta de intervenção. Ela precisa ser plausível no mundo real: o agente deve ter competência legal para agir, o meio deve existir e o efeito deve ser alcançável. “O Ministério da Educação deve proibir celulares em todas as escolas particulares” esbarra no limite de atuação do ministério; “as secretarias estaduais de Educação devem regular o uso de celulares nas redes que administram” respeita a divisão de competências. Em 2025, a Lei 15.100 restringiu o uso de celulares nas escolas, o que mostra que a medida é viável quando proposta pelo agente certo.\n\nOutro teste é o da escala. “O governo deve acabar com a fome em um ano” é implausível; “ampliar a cobertura do Programa Nacional de Alimentação Escolar nas férias” tem agente, meio e efeito verificáveis. A proposta plausível mostra que o autor sabe como o problema é enfrentado de fato, e por isso convence mais que a promessa grandiosa."
       },
       {
         "title": "Pegadinhas frequentes",
-        "content": "Inventar dados percentuais para dar aparência de rigor é o erro mais arriscado. Outro deslize é atribuir a um autor uma frase que ele não escreveu. E propor que um agente municipal legisle sobre matéria federal, o que revela desconhecimento da estrutura institucional."
+        "content": "1. “Número dá autoridade”: número inventado tira autoridade; use só o que você domina ou descreva a tendência sem cifra.\n2. “Errar o ano é detalhe”: o corretor lê o erro como sinal de que o resto também pode estar errado; na dúvida, omita o ano.\n3. “Qualquer órgão pode tudo”: o Ministério da Saúde não legisla, o Congresso não executa programas, a escola não muda o Código Penal; confira a competência do agente.\n4. “Atribuir a frase a um pensador famoso fortalece”: atribuição errada é erro factual. Se não tem certeza da autoria, apresente a ideia sem o nome.\n5. “Coerência externa é só repertório”: a proposta também precisa ser compatível com o funcionamento real das instituições.\n6. “Exagero retórico é estilo”: “todos os jovens”, “nunca houve”, “a maioria absoluta” são afirmações factuais falsas; prefira quantificadores verdadeiros, como “parcela expressiva”. Precisão, aqui, é dizer exatamente o que se sabe."
       },
       {
         "title": "Pratique e confira",
-        "content": "Por que é melhor citar sem número do que inventar um percentual? Responda antes de conferir: o dado falso compromete a credibilidade e pode ser identificado, enquanto a formulação geral e correta preserva o argumento sem risco factual. Agora explique por que a competência do agente importa: propor ação fora de suas atribuições torna a intervenção inviável."
+        "content": "Problema 1. Por que evitar dados inventados? Por que a competência do agente importa na intervenção? Resolução: dado inventado compromete a credibilidade do texto inteiro, porque o avaliador pode conhecer a estatística real e passa a desconfiar das demais afirmações; descrever a tendência sem número é verdadeiro e suficiente. A competência do agente importa porque a proposta precisa ser viável no mundo real: se o agente não tem poder legal para executar a ação, a intervenção perde plausibilidade e enfraquece a conclusão.\n\nProblema 2. Corrija a coerência externa: “Desde a Constituição de 1988, que criou o Bolsa Família, o Ministério da Educação deve multar as famílias que tiram os filhos da escola”. Resolução: o Bolsa Família foi criado em 2003, não pela Constituição, e multar famílias não é atribuição do MEC. Reescrita: “Programas de transferência de renda, como o Bolsa Família, condicionam o benefício à frequência escolar; fortalecer o acompanhamento dessa condicionalidade pelas secretarias municipais permitiria identificar a evasão antes que ela se consolide”."
       }
     ],
     "recall": {
@@ -29372,7 +29373,8 @@
           ]
         ]
       ]
-    }
+    },
+    "rev": 2
   },
   {
     "subject": "Redação",
@@ -29380,23 +29382,23 @@
     "sections": [
       {
         "title": "O que é coerência interna",
-        "content": "Coerência interna é a ausência de contradição entre as partes do próprio texto. Se a tese afirma que o problema é estrutural, os argumentos não podem tratá-lo como falha individual, e a conclusão não pode propor solução que ignore a estrutura apontada. O texto precisa sustentar uma linha única."
+        "content": "Coerência interna é a não contradição entre as partes do texto e a progressão lógica entre elas. O texto coerente mantém a mesma tese do início ao fim, faz cada parágrafo sustentar essa tese e chega a uma conclusão que decorre do que foi argumentado. Ela é diferente da coesão: coesão são as marcas linguísticas que ligam frases, como conectivos e pronomes; coerência é o sentido que essas ligações sustentam. Um texto pode ter conectivos em toda parte e continuar incoerente, se “portanto” liga uma premissa a uma conclusão que dela não decorre.\n\nNo Enem, a coerência interna aparece sobretudo na competência 3, que avalia se o texto tem projeto, isto é, se as informações foram selecionadas e organizadas para defender um ponto de vista. Nos vestibulares, o critério de coerência costuma ser explícito na grade da banca. Em ambos, o avaliador procura a mesma coisa: um raciocínio que não se desdiz e que avança, em vez de repetir a tese com outras palavras."
       },
       {
         "title": "Onde a incoerência aparece",
-        "content": "Os pontos mais frequentes são a relação entre argumentos e tese, a relação entre desenvolvimento e proposta de intervenção, e a compatibilidade entre agentes e ações propostas. Uma proposta que atribui a solução ao indivíduo depois de argumentar sobre causas institucionais é o caso clássico."
+        "content": "A incoerência costuma aparecer em quatro pontos. O primeiro é a contradição direta: a introdução afirma que a tecnologia democratiza o acesso à informação, e o terceiro parágrafo afirma que ela apenas concentra poder, sem nenhuma articulação entre as duas ideias. O segundo é a premissa que não sustenta a conclusão: “a evasão é causada pela pobreza; portanto, é preciso reformar o currículo”. A conclusão pode até ser defensável, mas não decorre da causa apresentada.\n\nO terceiro ponto é a conclusão desconectada. O desenvolvimento trata da falta de saneamento e a proposta sugere campanhas de conscientização sobre higiene — o problema era infraestrutura, e a solução ataca comportamento. O quarto é a circularidade: o argumento repete a tese como prova (“a leitura é importante porque ler tem grande importância”). Nos quatro casos, as frases isoladas parecem razoáveis; o defeito só aparece quando se compara uma parte com a outra."
       },
       {
         "title": "Como controlar",
-        "content": "Ao terminar o texto, reler perguntando se cada parágrafo sustenta a mesma posição, se a conclusão decorre do que foi argumentado e se não há afirmação que contradiga outra. Esse controle final custa poucos minutos e evita perdas expressivas nas competências de argumentação e de intervenção."
+        "content": "Controle a coerência com um teste simples, feito no rascunho. Escreva a tese numa linha. Depois, extraia o tópico frasal de cada parágrafo de desenvolvimento e pergunte: esse tópico é uma razão para a tese ser verdadeira? Por fim, leia a proposta de intervenção e pergunte: ela ataca a causa que os parágrafos apontaram? Se a resposta a alguma pergunta for não, o problema está no projeto, e não na redação das frases.\n\nAplique a um plano autoral. Tese: “a permanência dos jovens no ensino médio depende de conciliar estudo e renda”. Tópicos: “o trabalho precoce disputa o horário escolar” e “o currículo pouco articulado ao mundo do trabalho reduz o sentido da escola”. Proposta: “bolsas de permanência condicionadas à frequência, financiadas pelo governo federal e geridas pelas redes estaduais”. As três partes falam da mesma causa — renda e sentido da escola — e a proposta a enfrenta. Se a proposta fosse “campanhas sobre a importância de estudar”, o plano quebraria: o jovem não abandona a escola por desconhecer sua importância."
       },
       {
         "title": "Pegadinhas frequentes",
-        "content": "Mudar de posição no meio do texto ao apresentar o argumento contrário, sem refutá-lo, gera contradição. Outro deslize é usar repertório que sustenta o oposto da tese. E propor intervenção que resolveria outro problema, distinto do que foi analisado nos parágrafos de desenvolvimento."
+        "content": "1. “Conectivo garante coerência”: “portanto” não cria relação de consequência; se a conclusão não decorre da premissa, o conectivo só evidencia a falha.\n2. “Mostrar os dois lados é contradição”: não é, desde que o texto articule as posições com concessão (“embora”) e mantenha a tese.\n3. “Proposta genérica é segura”: proposta que não ataca a causa discutida quebra a coerência com o desenvolvimento, e a competência 5 cobra essa articulação.\n4. “Reafirmar a tese é argumentar”: repetir a tese com outras palavras é circularidade; o argumento precisa de razão, mecanismo ou evidência.\n5. “Mudar de ideia no meio mostra reflexão”: a redação dissertativa defende um ponto de vista; mudar a tese na conclusão é incoerência, não maturidade.\n6. “Coerência se corrige na revisão de frases”: o defeito costuma estar no plano; revise primeiro tese, tópicos e proposta. Depois, ajuste conectivos e vocabulário."
       },
       {
         "title": "Pratique e confira",
-        "content": "Como testar a coerência interna do seu texto? Responda antes de conferir: verifique se cada parágrafo sustenta a mesma tese, se a proposta decorre das causas apontadas e se nenhum trecho afirma o contrário de outro. Agora identifique a incoerência típica: argumentar causas estruturais e concluir com apelo à conscientização individual."
+        "content": "Problema 1. Como testar a coerência interna? Qual a incoerência típica entre desenvolvimento e conclusão? Resolução: compare cada parte com a tese — os tópicos frasais devem ser razões para ela, e a conclusão deve decorrer do que foi argumentado, sem contradição. A incoerência típica é a proposta de intervenção que não ataca a causa discutida no desenvolvimento, por exemplo uma campanha de conscientização para um problema que o texto atribuiu à falta de infraestrutura.\n\nProblema 2. Diagnostique: “Tese: o excesso de telas prejudica o sono dos adolescentes. D1: a luz azul atrasa a liberação de melatonina. D2: as redes sociais são importantes para a socialização. Proposta: proibir celulares nas escolas”. Resolução: D2 não sustenta a tese, e a proposta não ataca o uso noturno, que é a causa do D1. Correção: substituir D2 por “o modelo de rolagem infinita prolonga o uso até a madrugada” e propor que as escolas, com apoio das secretarias de Saúde, orientem famílias sobre horários de uso antes de dormir."
       }
     ],
     "recall": {
@@ -29427,7 +29429,8 @@
           ]
         ]
       ]
-    }
+    },
+    "rev": 2
   },
   {
     "subject": "Redação",
@@ -29435,23 +29438,23 @@
     "sections": [
       {
         "title": "A noção de auditório",
-        "content": "Perelman distingue o auditório particular, formado por um grupo com valores compartilhados específicos, do auditório universal, composto por todos os seres racionais dispostos a examinar argumentos. Escrever para o auditório universal significa buscar razões que qualquer leitor razoável possa aceitar."
+        "content": "Auditório é o conjunto de pessoas que o argumentador quer convencer. O conceito também vem de Perelman e Olbrechts-Tyteca (1958): toda argumentação se ajusta a quem a recebe, porque só se parte do que o ouvinte já aceita. O auditório particular é um grupo definido, com valores e informações próprios — os moradores de um bairro, os leitores de um jornal, os membros de um conselho. O auditório universal é uma construção do argumentador: o conjunto de pessoas razoáveis e informadas, sem pertencimento a um grupo específico.\n\nA redação de vestibular se dirige ao auditório universal. O corretor lê como leitor qualificado, mas não compartilha necessariamente suas crenças, sua religião, seu partido ou sua experiência de vida. Por isso, o argumento que só convence quem já pensa como você — porque supõe valores particulares — não funciona ali. O que funciona é aquilo que qualquer pessoa razoável aceitaria: dados, mecanismos, princípios constitucionais e consequências verificáveis."
       },
       {
         "title": "Efeitos na escrita",
-        "content": "Argumentar para o auditório universal implica evitar premissas que só um grupo aceita, explicitar o raciocínio em vez de supor consenso, e apoiar-se em dados verificáveis e valores amplamente compartilhados, como dignidade, igualdade e justiça. É o modo de argumentar esperado na redação de vestibular."
+        "content": "Escrever para o auditório universal tem três efeitos práticos. Primeiro, é preciso explicitar premissas. Para um grupo de professores, “o número de alunos por sala é alto” basta; para o auditório universal, convém dizer por que isso importa (“reduz o tempo de atenção individual a cada estudante”). Segundo, apelos a valores particulares perdem força: “como mandam os bons costumes” pressupõe acordo sobre o que são bons costumes; “como garante o artigo 227 da Constituição, que assegura prioridade absoluta à criança” apoia-se num valor compartilhado e verificável.\n\nTerceiro, o tom muda. Auditório universal pede registro formal, impessoal, sem ironia que dependa de referência de grupo e sem gíria. Compare: “todo mundo sabe que o transporte é péssimo” supõe a experiência do leitor; “o tempo médio de deslocamento nas regiões metropolitanas reduz as horas disponíveis para estudo” constrói o acordo a partir de algo que se pode verificar. O segundo texto convence também quem nunca andou de ônibus."
       },
       {
         "title": "Adaptação ao gênero",
-        "content": "Quando a proposta define um interlocutor específico, como uma carta a uma autoridade, o auditório é particular, e a argumentação deve considerar seus valores, competências e possibilidades de ação. Reconhecer quem lê é parte da adequação ao gênero, e não concessão à retórica vazia."
+        "content": "Alguns vestibulares pedem gêneros com auditório particular, e então a adaptação inverte o movimento. A Unicamp, por exemplo, propõe com frequência cartas, falas e artigos com interlocutor definido. Numa carta ao prefeito, você escreve para quem conhece a cidade e tem poder de decisão: pode citar o bairro, a linha de ônibus, a escola, e deve terminar com um pedido dentro da competência municipal. Num manifesto de estudantes, pode supor valores do grupo, mas ainda deve explicar o que propõe.\n\nO procedimento é sempre identificar, no enunciado, quem lê e o que essa pessoa já sabe e já valoriza. A partir daí, decida o que explicar e o que supor. Um teste útil: para cada afirmação central, pergunte “meu leitor aceitaria isso sem prova?”. Se não, a afirmação precisa de sustentação. Na dissertação do Enem, a resposta quase sempre exige prova, porque o leitor é o universal; na carta da Unicamp, algumas coisas o destinatário já sabe, e repeti-las soaria condescendente."
       },
       {
         "title": "Pegadinhas frequentes",
-        "content": "Supor que o leitor compartilha sua premissa sem enunciá-la é a falha argumentativa mais comum. Outro deslize é apelar a valores de grupo restrito como se fossem universais. E confundir adaptação ao auditório com abandono da própria posição, quando se trata de escolher as razões mais aceitáveis."
+        "content": "1. “Auditório universal é todo mundo”: é a figura do leitor razoável e informado; não significa escrever de modo vago para agradar a todos.\n2. “Valor pessoal convence”: crença religiosa ou partidária vale só para quem a compartilha; use princípios compartilhados, como os constitucionais.\n3. “Explicitar premissa é subestimar o leitor”: para o auditório universal, a premissa explícita é o que permite a adesão de quem pensa diferente.\n4. “Carta é só dissertação com vocativo”: o gênero com auditório particular pede referências concretas ao destinatário e pedido dentro de sua competência.\n5. “Ironia mostra inteligência”: ironia depende de referências compartilhadas e pode ser lida literalmente pelo corretor.\n6. “Primeira pessoa é proibida”: é questão de gênero; na carta e no artigo de opinião, ela pode ser adequada, desde que o registro siga formal. O que define a escolha é o gênero pedido no enunciado."
       },
       {
         "title": "Pratique e confira",
-        "content": "Por que argumentar para o auditório universal exige explicitar premissas? Responda antes de conferir: sem compartilhar previamente os valores do autor, o leitor precisa acompanhar cada passo do raciocínio, o que obriga a enunciar aquilo que se está pressupondo. Agora diga quando o auditório é particular: quando a proposta define interlocutor específico, como em carta a uma autoridade."
+        "content": "Problema 1. Por que o auditório universal exige explicitar premissas? Quando o auditório é particular? Resolução: o auditório universal é composto por leitores razoáveis que não compartilham necessariamente os valores do autor; por isso o argumento precisa expor suas premissas e apoiar-se em dados, mecanismos e princípios aceitáveis por qualquer pessoa razoável. O auditório é particular quando o texto se dirige a um grupo definido, como numa carta a uma autoridade ou num texto para os leitores de uma comunidade específica.\n\nProblema 2. Reescreva para o auditório universal: “Como cristãos, não podemos aceitar que idosos sejam abandonados pelas famílias”. Resolução: o apelo restringe a adesão a quem compartilha a fé. Reescrita: “O Estatuto da Pessoa Idosa (2003) atribui à família, à sociedade e ao Estado o dever de amparar o idoso; o abandono, além de violar esse dever, transfere ao sistema de saúde um cuidado que poderia ser preventivo”. O valor agora é compartilhado e a consequência, verificável."
       }
     ],
     "recall": {
@@ -29482,7 +29485,8 @@
           ]
         ]
       ]
-    }
+    },
+    "rev": 2
   },
   {
     "subject": "Redação",
@@ -29490,23 +29494,23 @@
     "sections": [
       {
         "title": "Problemas frequentes",
-        "content": "Os defeitos de coesão mais comuns são a repetição excessiva de termos, o uso de pronome sem referente claro, o conectivo inadequado à relação, a ausência de articulação entre parágrafos e o encadeamento de frases curtas sem ligação, que produz texto entrecortado."
+        "content": "Os problemas de coesão mais frequentes na redação de vestibular cabem em cinco grupos. Repetição: o mesmo substantivo em frases seguidas (“a violência… a violência… a violência”). Referência ambígua: um pronome que pode retomar dois antecedentes (“o governo e a escola devem agir, mas ele não tem recursos”). Conectivo inadequado: a palavra de ligação indica uma relação que o conteúdo não tem, como “portanto” entre duas ideias sem consequência. Ausência de transição: um parágrafo começa sem nenhum elo com o anterior, como se fosse outro texto. Fragmentação: frases curtas justapostas, sem relação explicitada.\n\nNo Enem, a competência 4 avalia os mecanismos linguísticos de articulação, e a cartilha menciona inadequações nos elementos coesivos e repetições como fatores que rebaixam o nível. O defeito tem um efeito que vai além da forma: obriga o leitor a reconstruir sozinho a relação entre as ideias, e cada reconstrução é uma chance de ele entender algo diferente do que você quis dizer."
       },
       {
         "title": "Diagnóstico",
-        "content": "Um teste eficiente é ler apenas a primeira frase de cada parágrafo: se elas não se articulam, falta coesão entre parágrafos. Outro é procurar todos os pronomes e verificar seus referentes. E um terceiro é contar quantas vezes o mesmo conectivo aparece, sinal de pobreza de recursos."
+        "content": "Para diagnosticar, leia o texto procurando cada tipo de defeito, um de cada vez, e não tudo junto. Primeiro, sublinhe as palavras-chave do tema e veja quantas vezes cada uma aparece por parágrafo; três ocorrências em frases seguidas pedem variação. Segundo, circule todos os pronomes (ele, isso, este, o qual) e trace uma seta até o antecedente; se a seta pode ir para dois lugares, há ambiguidade. Terceiro, sublinhe cada conectivo e diga em voz baixa a relação que ele indica — adição, oposição, causa, consequência, conclusão — e confira se o conteúdo tem essa relação.\n\nQuarto, leia apenas a última frase de um parágrafo e a primeira do seguinte. Se nada as liga — nem conectivo, nem retomada de termo, nem palavra que resuma o parágrafo anterior —, falta transição. Esse teste é o mais revelador, porque o defeito entre parágrafos não aparece na leitura linear, em que a memória do leitor preenche o vazio. Lidas isoladamente, as duas frases mostram se o texto avança ou salta."
       },
       {
         "title": "Correção",
-        "content": "A correção passa por substituir repetições por sinônimos ou expressões nominais, ajustar conectivos à relação real, acrescentar articulação no início dos parágrafos e unir frases curtas por subordinação quando elas expressam relação lógica que a justaposição não deixa clara."
+        "content": "Cada defeito tem uma correção própria. Repetição se corrige com sinônimo preciso, hiperônimo (“a violência” → “esse fenômeno”) ou elipse, quando o sujeito já está claro. Ambiguidade se corrige repetindo o substantivo ou usando expressão que o identifique (“o poder público, porém, não tem recursos”). Conectivo inadequado se corrige trocando-o pelo que expressa a relação real — e às vezes retirando-o, se as frases não têm relação lógica a explicitar.\n\nA transição entre parágrafos costuma ser resolvida com uma retomada que resume o anterior e abre o próximo. Veja: parágrafo 1 trata da falta de vagas em creches; o parágrafo 2 começa com “Além da falta de vagas, a distância entre a creche e o trabalho das mães também limita o acesso”. A expressão “além da falta de vagas” retoma o parágrafo anterior e anuncia o acréscimo. A fragmentação se corrige subordinando: “A creche é cara. Muitas mães não trabalham.” vira “Como a creche particular é cara, muitas mães deixam o emprego”."
       },
       {
         "title": "Pegadinhas frequentes",
-        "content": "Acrescentar conectivos aleatoriamente para parecer coeso produz relações falsas e piora o texto. Outro deslize é substituir termos por sinônimos imprecisos, alterando o sentido. E confundir coesão com quantidade de conectivos, quando o critério é adequação e variedade em relação ao que o texto articula."
+        "content": "1. “Mais conectivos, mais coesão”: conectivo errado é pior que nenhum, porque afirma uma relação falsa entre as ideias.\n2. “Pronome sempre evita repetição”: se ele pode retomar dois termos, cria ambiguidade; repetir o substantivo às vezes é a escolha correta.\n3. “Sinônimo qualquer resolve”: “a criança” não pode virar “o jovem” sem mudar o referente; o sinônimo precisa manter o mesmo objeto.\n4. “Iniciar parágrafo com ‘além disso’ resolve a transição”: só funciona se o parágrafo de fato acrescenta uma razão na mesma direção; se ele contrapõe, pede “no entanto”.\n5. “Frases curtas são mais claras”: frases curtas sem relação explícita deixam ao leitor a tarefa de ligá-las; subordine quando houver causa, condição ou concessão.\n6. “Coesão é só entre frases”: a articulação entre parágrafos também é avaliada e costuma ser o ponto mais frágil. Confira cada passagem com o teste da última e da primeira frase."
       },
       {
         "title": "Pratique e confira",
-        "content": "Como diagnosticar falta de coesão entre parágrafos? Responda antes de conferir: leia apenas a primeira frase de cada parágrafo em sequência e verifique se elas formam um encadeamento compreensível; se parecerem independentes, falta articulação. Agora diga por que acrescentar conectivos ao acaso piora o texto: cria relações lógicas que não correspondem ao conteúdo."
+        "content": "Problema 1. Como diagnosticar falta de coesão entre parágrafos? Por que acrescentar conectivos ao acaso piora o texto? Resolução: leia a última frase de um parágrafo e a primeira do seguinte, isoladamente; se não há conectivo, retomada de termo ou expressão que resuma o anterior, falta transição. Acrescentar conectivos ao acaso piora porque cada conectivo afirma uma relação lógica — causa, oposição, conclusão —, e afirmar uma relação que o conteúdo não tem cria incoerência que antes não existia.\n\nProblema 2. Diagnostique e reescreva: “O desmatamento cresceu. O desmatamento afeta as chuvas. Portanto, o agronegócio é importante para a economia”. Resolução: há repetição, fragmentação e conectivo inadequado — a importância econômica do agronegócio não decorre das frases anteriores. Reescrita: “O avanço do desmatamento reduz a umidade que a floresta transporta para o Centro-Sul; paradoxalmente, portanto, ele ameaça as chuvas de que o próprio agronegócio depende”. Agora o “portanto” liga uma causa demonstrada à consequência."
       }
     ],
     "recall": {
@@ -29537,7 +29541,8 @@
           ]
         ]
       ]
-    }
+    },
+    "rev": 2
   },
   {
     "subject": "Redação",
@@ -30273,23 +30278,23 @@
     "sections": [
       {
         "title": "Para que serve a coletânea",
-        "content": "Os textos motivadores delimitam o recorte, oferecem dados e apresentam pontos de vista sobre o tema. Servem para orientar a compreensão, não para serem copiados. A leitura deve identificar o que cada texto afirma, sob que perspectiva e qual aspecto do problema ele ilumina."
+        "content": "A coletânea é o conjunto de textos motivadores que acompanha a proposta. Ela tem três funções. Delimita o tema, mostrando o recorte que a banca quer discutido: se todos os textos falam de permanência escolar, o tema não é educação em geral. Oferece informações de partida, como dados, conceitos e fatos. E sugere tensões, porque os textos raramente dizem a mesma coisa: um pode apontar a causa econômica e outro, a cultural.\n\nO que a coletânea não faz é substituir o seu repertório nem servir como fonte de frases prontas. No Enem, a cartilha do participante avisa que trechos copiados dos textos motivadores são desconsiderados na contagem de linhas, e um texto que só reproduz a coletânea fica sem conteúdo próprio para avaliar. Na Fuvest e na Unicamp, os textos são frequentemente mais longos e literários, e a proposta pede que o candidato os leia como interlocutores. Em qualquer banca, ler a coletânea com atenção é a primeira etapa do projeto de texto, não um passo que se pula para ganhar tempo."
       },
       {
         "title": "Leitura ativa",
-        "content": "O procedimento eficiente é ler cada texto perguntando: qual é o assunto, qual a posição do autor, que dado ou conceito ele traz e como se relaciona com os demais textos. Anotar palavras-chave à margem cria um repertório imediato e evita que a leitura seja apenas passiva."
+        "content": "Leitura ativa é ler cada texto motivador com perguntas, e não apenas para “entender”. Para cada um, responda no rascunho: qual é a tese ou a informação central? Quem fala, e de que lugar — um órgão oficial, um pesquisador, um jornal, uma personagem? Que palavra ou dado do texto se liga diretamente ao enunciado? O que esse texto deixa de fora? A última pergunta é a mais útil, porque o que falta na coletânea é justamente o espaço onde o seu repertório entra.\n\nVeja um exemplo autoral. Tema: “os desafios da permanência de jovens no ensino médio”. Texto I, gráfico: taxa de abandono maior no 1º ano. Texto II, depoimento: jovem que deixou a escola para trabalhar. Texto III, artigo: currículo distante da vida do aluno. Anotações: I informa onde o problema se concentra; II mostra a causa econômica; III, a causa pedagógica; nenhum fala de transporte nem de gravidez na adolescência. Em dois minutos, você tem o recorte, duas causas para os parágrafos e uma lacuna para o repertório."
       },
       {
         "title": "Convergência e divergência",
-        "content": "Os textos raramente dizem a mesma coisa. Identificar convergências ajuda a delimitar o consenso; identificar divergências revela o ponto em disputa, que costuma ser justamente onde a tese pode se posicionar. Perceber essa tensão é o que transforma a coletânea em ferramenta argumentativa."
+        "content": "Depois de ler cada texto, compare-os. Convergência é o ponto em que eles concordam: se três textos mostram que a evasão se concentra em jovens de baixa renda, essa é uma base segura para a sua tese. Divergência é o ponto em que se opõem ou enfatizam coisas diferentes: um texto atribui a evasão ao trabalho precoce, outro ao currículo. A divergência é produtiva, porque oferece uma tensão que você pode resolver na sua tese — por exemplo, mostrando que as duas causas se reforçam.\n\nO erro comum é ler a coletânea como se ela tivesse uma única mensagem e reproduzi-la na tese. Quem escreve “como mostram os textos, a evasão é um problema grave” não tomou posição: apenas resumiu. Quem escreve “a evasão no ensino médio resulta da combinação entre a necessidade de renda e um currículo que não dá sentido imediato ao estudo” articulou dois textos numa tese própria. A coletânea forneceu o material; a relação entre as partes é a sua contribuição autoral."
       },
       {
         "title": "Pegadinhas frequentes",
-        "content": "Copiar trechos da coletânea é penalizado como cópia e reduz o texto autoral. Outro deslize é ignorar completamente os textos e escrever a partir de conhecimento prévio, perdendo a delimitação do recorte. E supor que a coletânea contém a tese que a banca espera, quando ela apresenta perspectivas."
+        "content": "1. “Basta ler o enunciado”: a coletânea delimita o recorte; ignorá-la aumenta o risco de tangenciar. Quem só lê o tema escreve sobre o eixo, não sobre a pergunta.\n2. “Usar todos os textos mostra leitura”: não é preciso citar cada um; use os que sustentam sua tese e articule-os.\n3. “Copiar trecho com aspas é citação válida”: no Enem, cópia da coletânea não conta como linha escrita; reformule e comente.\n4. “A coletânea tem a resposta”: ela oferece pontos de partida; a tese é sua e precisa ir além do que os textos dizem.\n5. “Gráfico é ilustração”: o gráfico costuma trazer o dado mais preciso da proposta; leia eixos, unidades e período antes de usá-lo.\n6. “Texto que diverge deve ser ignorado”: a divergência é o melhor material para uma tese que articula causas ou responde a uma objeção; trazê-la para o texto mostra leitura crítica e prepara a concessão."
       },
       {
         "title": "Pratique e confira",
-        "content": "Que perguntas fazer diante de cada texto motivador? Responda antes de conferir: qual é o assunto, qual a posição, que dado ou conceito traz e como dialoga com os outros textos. Agora explique por que copiar a coletânea prejudica: trechos copiados são desconsiderados e revelam ausência de elaboração autoral."
+        "content": "Problema 1. Que perguntas fazer diante de cada texto motivador? Por que copiar a coletânea prejudica? Resolução: diante de cada texto, pergunte qual é a ideia central, quem fala e de onde, que elemento se liga ao enunciado e o que o texto deixa de fora. Copiar prejudica porque trechos copiados são desconsiderados na avaliação e não demonstram autoria: o texto passa a ter menos conteúdo próprio e perde nas competências que avaliam argumentação e repertório.\n\nProblema 2. Tema autoral: “os efeitos do trabalho por aplicativo sobre a saúde dos trabalhadores”. Texto I: pesquisa sobre jornadas longas de entregadores. Texto II: reportagem sobre a flexibilidade de horário valorizada pelos trabalhadores. Texto III: dado sobre acidentes de moto. Identifique convergência, divergência e lacuna. Resolução: I e III convergem no risco físico; II diverge ao apontar a flexibilidade como benefício; nenhum trata da saúde mental nem da ausência de cobertura previdenciária, lacuna que pode receber repertório próprio."
       }
     ],
     "recall": {
@@ -30320,7 +30325,8 @@
           ]
         ]
       ]
-    }
+    },
+    "rev": 2
   },
   {
     "subject": "Redação",
@@ -30328,23 +30334,23 @@
     "sections": [
       {
         "title": "Textos não verbais na coletânea",
-        "content": "Gráficos, tabelas, charges e fotografias exigem leitura específica. No gráfico, identifique o que está em cada eixo, a unidade, o período e a tendência. Na charge, o alvo da crítica e o recurso de humor. Na fotografia, o enquadramento e o que ele destaca ou omite."
+        "content": "Coletâneas trazem com frequência textos não verbais: gráficos, tabelas, infográficos, charges, cartuns, fotografias e anúncios. Cada tipo pede uma leitura própria. O gráfico pede atenção a eixos, unidades, período e fonte. A tabela pede comparação entre linhas e colunas. A charge pede a identificação da crítica, quase sempre construída por contraste entre a imagem e a legenda, ou por exagero de um traço. A fotografia pede atenção ao recorte: o que está no quadro e o que foi deixado fora.\n\nO candidato que pula o texto não verbal perde, em geral, a informação mais precisa da proposta. Uma charge sobre crianças que olham o celular enquanto a mãe fala com elas resume em uma imagem a tese de um artigo inteiro. Um gráfico de evolução da cobertura vacinal mostra em segundos uma tendência que um texto levaria um parágrafo para descrever. Leia esses textos como leria um texto escrito: qual é a ideia central, e que relação ela tem com o tema proposto."
       },
       {
         "title": "Dados sem distorção",
-        "content": "Ao usar um dado da coletânea, cite a grandeza correta e a base de comparação. Confundir porcentagem com número absoluto, ou tomar variação como valor total, produz erro factual dentro do argumento. Também é preciso indicar a fonte de forma breve, sem transcrever o texto motivador integralmente."
+        "content": "Usar um dado da coletânea sem distorção exige quatro cuidados. Primeiro, leia a unidade: 30% de abandono não é o mesmo que 30 mil alunos. Segundo, leia o período: um gráfico de 2015 a 2019 não autoriza afirmar a tendência atual. Terceiro, distinga números absolutos de proporções: o número de idosos pode crescer porque a população cresceu, sem que a proporção mude tanto. Quarto, não amplie o alcance: um dado sobre a região Nordeste não vale para o Brasil inteiro.\n\nExemplo autoral. O gráfico mostra que a cobertura da primeira dose da vacina contra o sarampo caiu de cerca de 96% em 2015 para menos de 80% em 2021, segundo dados do Ministério da Saúde. Uso correto: “a queda da cobertura vacinal infantil, que ficou abaixo de 80% em 2021, rompeu a barreira de proteção coletiva”. Uso distorcido: “quatro em cada cinco crianças não se vacinam” — o dado diz o oposto: cerca de quatro em cada cinco se vacinaram. A distorção vem de ler pressa onde havia número."
       },
       {
         "title": "Da coletânea ao argumento",
-        "content": "A coletânea fornece matéria-prima; o argumento é seu. O caminho é extrair o dado ou a ideia, formulá-lo com palavras próprias e explicitar o que ele demonstra em relação à tese. Assim o texto usa a coletânea sem depender dela nem se limitar ao que ela já diz."
+        "content": "O dado sozinho não é argumento: ele precisa de interpretação. O movimento completo tem três passos. Apresente o dado com a fonte (“segundo a coletânea”, ou o órgão de origem, se ele estiver indicado). Interprete: diga o que ele revela sobre o tema (“essa queda rompe a proteção coletiva, que exige cobertura acima de 95% para o sarampo”). Relacione à tese: mostre por que isso sustenta seu ponto de vista (“por isso a hesitação vacinal deixou de ser escolha individual e se tornou problema de saúde pública”).\n\nAplique o mesmo movimento a uma charge. Charge autoral: uma pessoa afogada em uma pilha de notificações. Apresentação: “a coletânea representa o usuário soterrado por alertas”. Interpretação: “a imagem sugere que a atenção se fragmentou em interrupções constantes”. Relação com a tese: “essa fragmentação compromete o estudo, que exige concentração prolongada”. Sem o segundo e o terceiro passos, o dado ou a imagem ficam na redação como enfeite: o leitor vê a referência, mas não o raciocínio que a torna prova."
       },
       {
         "title": "Pegadinhas frequentes",
-        "content": "Ler o gráfico apenas pelo título, sem observar eixos e período, leva a afirmações erradas. Outro deslize é interpretar charge como se fosse a posição da banca. E parafrasear a coletânea inteira, transformando a redação em resumo dos textos motivadores em vez de argumentação própria."
+        "content": "1. “Ler só o título do gráfico”: o título indica o tema, mas a informação está nos eixos e nos valores; leia os dois. Releia o dado depois de escrever a frase que o usa.\n2. “Percentual e número absoluto dizem o mesmo”: não dizem; 10% de uma população pequena pode ser menos gente que 2% de uma grande.\n3. “Charge é só humor”: a charge argumenta por contraste ou exagero; identifique a crítica antes de usá-la.\n4. “Dado da coletânea dispensa interpretação”: o corretor já leu o dado; o que ele quer ver é o que você conclui dele.\n5. “Dado antigo vale para hoje”: respeite o período; se o gráfico termina em 2019, diga “até 2019”.\n6. “Arredondar é distorcer”: arredondar com honestidade (“cerca de três quartos”) é aceitável; inverter o sentido, transformar parte em todo ou trocar a região do dado não é — e o corretor, que tem a coletânea em mãos, confere."
       },
       {
         "title": "Pratique e confira",
-        "content": "Como usar corretamente um dado da coletânea? Responda antes de conferir: reformule com palavras próprias, mantenha a grandeza e a base de comparação corretas, indique brevemente a fonte e explique o que aquele dado demonstra em relação ao seu argumento. Agora diga o que observar num gráfico: eixos, unidade, período e tendência."
+        "content": "Problema 1. Como usar corretamente um dado da coletânea? O que observar num gráfico? Resolução: o dado deve ser apresentado com a fonte, interpretado — dizendo o que ele revela sobre o tema — e relacionado à tese, sem ampliar seu alcance. Num gráfico, observe eixos, unidades, período e fonte, e distinga números absolutos de proporções antes de afirmar qualquer tendência.\n\nProblema 2. Tabela autoral: proporção de domicílios com acesso à internet — área urbana 88%, área rural 74% (valores ilustrativos). Um candidato escreveu: “um quarto dos brasileiros não tem internet, o que prova que o país não investe em tecnologia”. Diagnostique e reescreva. Resolução: o candidato transformou o dado rural em dado nacional, trocou domicílios por pessoas e tirou uma conclusão sobre investimento que a tabela não sustenta. Reescrita: “a diferença de quatorze pontos entre domicílios urbanos e rurais conectados mostra que a exclusão digital tem endereço, e políticas de conectividade precisam priorizar o campo”."
       }
     ],
     "recall": {
@@ -30375,7 +30381,8 @@
           ]
         ]
       ]
-    }
+    },
+    "rev": 2
   },
   {
     "subject": "Redação",
@@ -30383,23 +30390,23 @@
     "sections": [
       {
         "title": "O limite entre uso e cópia",
-        "content": "Usar a coletânea é reformular ideias e dados, integrando-os ao próprio raciocínio. Copiar é transcrever trechos, ainda que com pequenas alterações. A avaliação desconta os trechos copiados na contagem do texto e penaliza a competência de compreensão, além de reduzir o espaço da argumentação própria."
+        "content": "Usar a coletânea é tomar dela uma informação ou uma ideia e transformá-la em material do seu argumento. Copiar é transcrever frases ou trechos dos textos motivadores, com ou sem aspas, como se fossem parte do seu texto. O limite não está nas palavras isoladas: repetir termos do tema, como “evasão escolar” ou “trabalho por aplicativo”, é necessário e esperado. O limite está na reprodução de sequências de frases e na estrutura de ideias do texto-fonte sem nenhuma transformação.\n\nA cartilha do Enem estabelece que as linhas com cópia dos textos motivadores são desconsideradas na contagem de linhas mínimas. Como textos com até sete linhas recebem nota zero, uma redação que copia muito pode, na prática, ser zerada mesmo tendo trinta linhas escritas. Nos vestibulares paulistas não há essa regra de contagem, mas o critério de autoria é cobrado nas grades de correção: texto que reproduz a coletânea perde por falta de reflexão própria e por demonstrar leitura passiva da proposta."
       },
       {
         "title": "Como reformular",
-        "content": "Reformular exige compreender antes de escrever: leia, feche o texto e escreva a ideia com suas palavras, mudando a estrutura da frase e não apenas os sinônimos. Se a formulação original for imprescindível, use aspas e atribua a fonte, mas com parcimônia e sempre acompanhada de comentário próprio."
+        "content": "Reformular é dizer a mesma informação com outra estrutura e outro vocabulário, mantendo o sentido. Três técnicas funcionam bem. A primeira é mudar a classe de palavras: “os jovens abandonam a escola” vira “o abandono escolar entre jovens”. A segunda é inverter a ordem lógica: em vez de “o trabalho precoce provoca evasão”, escreva “a evasão tem uma de suas causas no trabalho precoce”. A terceira, a mais útil, é integrar a informação a uma frase sua, em que ela vira premissa de um raciocínio.\n\nVeja um trecho autoral de coletânea: “Muitos estudantes do ensino médio deixam a escola porque precisam contribuir com a renda familiar”. Cópia disfarçada: “Vários alunos do ensino médio saem da escola porque precisam ajudar na renda da família”. Reformulação com autoria: “Quando a renda familiar depende do trabalho do filho adolescente, a escola sem horário flexível impõe uma escolha que quase sempre se resolve contra o estudo”. A informação é a mesma; a frase agora tem mecanismo, consequência e ponto de vista próprio."
       },
       {
         "title": "Autoria e posicionamento",
-        "content": "Texto autoral não significa opinião sem base: significa que a seleção, a organização e a interpretação são do candidato. A autoria aparece na tese assumida, na escolha dos argumentos, na articulação entre repertório e problema, e no modo como o texto conduz o leitor de um ponto a outro."
+        "content": "A autoria não está apenas em não copiar. Ela aparece em quatro lugares do texto dissertativo. Na tese, quando o candidato toma posição clara sobre o tema, e não apenas o descreve. Na seleção de argumentos, quando escolhe quais causas ou consequências priorizar e por quê. No repertório, quando traz informação legítima que vai além da coletânea. E na proposta de intervenção, quando ela é coerente com os argumentos e detalhada com agente, meio e finalidade.\n\nUm teste simples: se o texto continuaria fazendo sentido caso o leitor não conhecesse a coletânea, há autoria. Se ele depende da coletânea para ser compreendido — “como mostra o texto II”, sem dizer o que o texto II mostra —, há dependência. Diga sempre o conteúdo da referência: em vez de “conforme o gráfico”, escreva “a queda da cobertura vacinal registrada no gráfico da proposta”. O avaliador conhece a coletânea, mas o texto precisa sustentar-se sozinho, como uma dissertação lida por quem não recebeu a prova."
       },
       {
         "title": "Pegadinhas frequentes",
-        "content": "Trocar apenas algumas palavras do texto motivador continua sendo cópia. Outro deslize é escrever texto inteiramente genérico para evitar a coletânea, o que enfraquece a adequação ao recorte. E confundir autoria com informalidade ou com uso de primeira pessoa, que são questões de registro."
+        "content": "1. “Trocar palavras por sinônimos é reformular”: manter a estrutura e só trocar vocábulos é cópia disfarçada; mude a estrutura e acrescente raciocínio. A frase autoral acrescenta o porquê.\n2. “Repetir palavras do tema é cópia”: termos do tema são necessários; a cópia é de sequências de frases.\n3. “Aspas legitimam a cópia da coletânea”: no Enem, a linha copiada não conta, mesmo entre aspas; prefira a paráfrase comentada.\n4. “Citar ‘o texto I’ é referência suficiente”: o leitor precisa saber o conteúdo; diga o que o texto mostra.\n5. “Autoria é usar primeira pessoa”: autoria é posicionamento e seleção de argumentos; o texto impessoal pode ser plenamente autoral.\n6. “Repertório externo dispensa a coletânea”: a coletânea delimita o recorte; ignorá-la por completo aumenta o risco de tangenciar o tema, porque é nela que a banca mostra qual pedaço do assunto quer ver discutido."
       },
       {
         "title": "Pratique e confira",
-        "content": "Como saber se você reformulou ou copiou? Responda antes de conferir: se a estrutura da frase original permanece e apenas palavras foram trocadas, é cópia; a reformulação parte da compreensão e reconstrói a formulação. Agora explique onde aparece a autoria num texto dissertativo: na tese, na seleção dos argumentos e na articulação entre eles."
+        "content": "Problema 1. Como distinguir reformulação de cópia? Onde aparece a autoria num texto dissertativo? Resolução: na cópia, a estrutura e a sequência de ideias do texto-fonte permanecem, mesmo que algumas palavras mudem; na reformulação, a informação é reconstruída com outra estrutura e integrada a um raciocínio próprio. A autoria aparece na tese, na seleção e organização dos argumentos, no repertório que vai além da coletânea e na proposta de intervenção articulada ao desenvolvimento.\n\nProblema 2. Trecho autoral de coletânea: “O uso excessivo de redes sociais está associado ao aumento de sintomas de ansiedade entre adolescentes”. Um candidato escreveu: “O uso exagerado das redes sociais está ligado ao crescimento de sintomas de ansiedade nos adolescentes”. Diagnostique e reescreva. Resolução: é cópia disfarçada, com troca de sinônimos e mesma estrutura. Reescrita: “Plataformas que medem o valor de cada publicação em curtidas transformam a autoestima do adolescente num placar diário, e é esse mecanismo de comparação constante que ajuda a explicar a ansiedade associada ao uso excessivo”."
       }
     ],
     "recall": {
@@ -30430,7 +30437,8 @@
           ]
         ]
       ]
-    }
+    },
+    "rev": 2
   },
   {
     "subject": "Redação",
@@ -30438,23 +30446,23 @@
     "sections": [
       {
         "title": "Diálogo crítico com a coletânea",
-        "content": "Um texto maduro não apenas usa a coletânea: dialoga com ela. É possível concordar com um texto motivador e apontar seu limite, contrapor dois deles, ou usar um dado para sustentar leitura diferente da sugerida. Esse movimento demonstra compreensão e produz autoria evidente."
+        "content": "Dialogar criticamente com a coletânea é tratar os textos motivadores como interlocutores, e não como autoridades a serem repetidas. Há três movimentos possíveis. Concordar e aprofundar: aceitar a ideia de um texto e acrescentar a causa ou a consequência que ele não explicou. Concordar em parte: aceitar a ideia, mas mostrar seu limite (“o texto atribui a evasão ao trabalho precoce, mas a evasão também atinge jovens que não trabalham”). Discordar: apresentar razões para rejeitar a posição de um texto, o que é legítimo desde que seja argumentado.\n\nEsse diálogo é especialmente valorizado na Fuvest e na Unicamp, cujas coletâneas costumam trazer textos de posições contrastantes — um ensaio de um filósofo, um trecho literário, uma reportagem. A banca espera que o candidato tome posição diante deles. Mesmo no Enem, em que a coletânea é mais informativa, o diálogo aparece quando o candidato usa um dado da proposta e o interpreta numa direção própria, em vez de apenas reproduzi-lo."
       },
       {
         "title": "Repertório externo",
-        "content": "A coletânea não esgota o que pode ser mobilizado. Trazer repertório externo pertinente, de outras áreas do conhecimento, amplia a análise e é valorizado. O cuidado é que o repertório externo se articule ao recorte, e não substitua a discussão do tema por exposição de conteúdo."
+        "content": "Repertório externo é qualquer informação legítima que não está na coletânea: dados de órgãos oficiais, leis, fatos históricos, conceitos de áreas do conhecimento, obras literárias, filmes. A competência 2 do Enem pontua o repertório sociocultural produtivo, que é aquele legitimado (verificável), pertinente ao tema e usado de modo produtivo, isto é, articulado à discussão. Um repertório que só aparece, sem ligação com o argumento, recebe nota menor que um repertório comum bem usado.\n\nO cuidado com o repertório externo é de pertinência. Citar a Revolução Industrial num texto sobre trabalho por aplicativo pode ser produtivo se você mostrar a analogia — a passagem do trabalho artesanal ao fabril também reorganizou jornadas e direitos —; pode ser apenas decorativo se aparecer como frase de abertura sem consequência. Pergunte, antes de usar: o que esse repertório prova sobre o meu tema? Se a resposta for “nada específico”, ele é de bolso, e o avaliador percebe."
       },
       {
         "title": "Equilíbrio",
-        "content": "O texto ideal combina compreensão da proposta, uso pertinente da coletânea e repertório próprio, sem depender exclusivamente de nenhum deles. Na prática, isso significa que cada parágrafo de desenvolvimento tenha ao menos um elemento externo bem explicado e mantenha o vínculo com o recorte proposto."
+        "content": "O equilíbrio entre coletânea e repertório externo é o que mostra leitura e conhecimento ao mesmo tempo. Um desequilíbrio para o lado da coletânea produz um texto que só reorganiza o que a banca já deu; para o lado do repertório, produz um texto que parece ter sido escrito antes da prova, para qualquer tema. O ponto ideal é usar a coletânea para delimitar o recorte e obter um ou dois dados, e o repertório externo para aprofundar a análise.\n\nUma distribuição que funciona: no primeiro parágrafo de desenvolvimento, partir de uma informação da coletânea, reformulada, e interpretá-la; no segundo, trazer um repertório externo que explique uma causa que a coletânea não explorou. Exemplo autoral para o tema da hesitação vacinal: D1 usa o dado da coletânea sobre a queda da cobertura; D2 traz a Revolta da Vacina (1904) para mostrar que a desconfiança cresce quando a vacinação é imposta sem informação, o que sustenta a proposta de comunicação pública."
       },
       {
         "title": "Pegadinhas frequentes",
-        "content": "Contrapor textos motivadores sem compreendê-los gera contradição interna. Outro deslize é usar repertório externo de área distante sem construir a ponte com o tema. E acreditar que quantidade de repertório equivale a qualidade, quando a explicação da relação é o que efetivamente pontua."
+        "content": "1. “Discordar da coletânea é arriscado”: discordar com argumentos é diálogo crítico e pode ser valorizado; o risco está em discordar sem fundamentação. O diálogo começa em “o texto afirma; porém”.\n2. “Repertório famoso vale mais”: vale mais o pertinente; um dado do IBGE bem interpretado supera uma citação célebre desconectada.\n3. “Quanto mais repertório, melhor”: um ou dois repertórios bem articulados por parágrafo bastam; acumular gera lista sem análise.\n4. “Repertório decorado serve para todo tema”: o de bolso é percebido como genérico; adapte ao recorte ou não use.\n5. “Coletânea e repertório devem ficar em parágrafos separados”: podem conviver no mesmo parágrafo, desde que articulados pela mesma ideia.\n6. “Repertório externo não precisa de explicação”: o avaliador pode conhecer a referência, mas quer ver por que ela prova o seu ponto; dedique uma frase a essa ligação, que é a parte do repertório que mais pontua."
       },
       {
         "title": "Pratique e confira",
-        "content": "Como dialogar criticamente com a coletânea? Responda antes de conferir: apresente a ideia do texto motivador, aponte seu alcance ou limite e mostre como sua tese se posiciona diante dela, em vez de apenas reproduzir a informação. Agora explique o cuidado com repertório externo: ele precisa ser articulado ao recorte, e não exposto isoladamente."
+        "content": "Problema 1. Como dialogar criticamente com a coletânea? Qual o cuidado com repertório externo? Resolução: o diálogo crítico trata os textos como interlocutores: concordar e aprofundar, concordar em parte mostrando o limite, ou discordar com razões. O repertório externo precisa ser legítimo, pertinente ao tema e articulado ao argumento; o candidato deve dizer o que ele prova sobre o recorte, e não apenas citá-lo.\n\nProblema 2. Tema autoral: “o desafio de reduzir o desperdício de alimentos no Brasil”. A coletânea traz dado sobre perdas na colheita e no transporte. Um candidato escreveu: “Como já dizia Aristóteles, a virtude está no meio-termo. Assim, devemos desperdiçar menos”. Diagnostique e reescreva. Resolução: o repertório é de bolso e não se liga ao mecanismo do problema; ignora a coletânea. Reescrita: “As perdas concentradas na colheita e no transporte, apontadas na coletânea, indicam que o desperdício começa antes da mesa: estradas precárias e falta de armazenamento refrigerado fazem o alimento estragar no caminho, o que desloca a solução do consumo individual para a logística”."
       }
     ],
     "recall": {
@@ -30485,7 +30493,8 @@
           ]
         ]
       ]
-    }
+    },
+    "rev": 2
   },
   {
     "subject": "Redação",
@@ -30605,23 +30614,23 @@
     "sections": [
       {
         "title": "O que são",
-        "content": "Os direitos de primeira geração são os civis e políticos, afirmados sobretudo a partir das revoluções liberais dos séculos XVIII e XIX. Incluem vida, liberdade, propriedade, igualdade perante a lei, liberdade de expressão, de religião, de reunião, devido processo legal e participação política."
+        "content": "Direitos de primeira geração são os direitos civis e políticos: vida, liberdade, propriedade, igualdade perante a lei, liberdade de expressão, de crença, de locomoção, de associação, direito ao voto e ao devido processo legal. A classificação em gerações foi proposta por Karel Vasak em 1979, associando cada geração a um lema da Revolução Francesa: a primeira corresponde à liberdade. Historicamente, esses direitos se consolidaram nas revoluções liberais do século XVIII, com a Declaração de Direitos da Virgínia (1776) e a Declaração dos Direitos do Homem e do Cidadão (1789).\n\nO contexto explica o conteúdo. A burguesia em ascensão queria limitar o poder absoluto do rei, que podia prender sem julgamento, confiscar bens e censurar. Por isso, os primeiros direitos são proteções do indivíduo contra o Estado. Na Constituição de 1988, eles estão sobretudo no artigo 5º, que abre o título dos direitos e garantias fundamentais e assegura, entre outros, a inviolabilidade do direito à vida, à liberdade, à igualdade, à segurança e à propriedade."
       },
       {
         "title": "Caráter negativo",
-        "content": "São chamados de direitos de defesa porque exigem sobretudo abstenção do Estado: não prender arbitrariamente, não censurar, não interferir na consciência. Isso não significa que sejam gratuitos: garantir devido processo e eleições exige estrutura, orçamento e instituições funcionando."
+        "content": "Esses direitos são chamados negativos porque exigem, principalmente, uma abstenção do Estado: para que exista liberdade de expressão, basta que o Estado não censure; para que exista liberdade de locomoção, basta que não prenda arbitrariamente. O direito se realiza pelo não fazer. Isso os distingue dos direitos de segunda geração, como saúde e educação, que exigem prestações positivas — hospitais, escolas, servidores.\n\nA classificação, porém, é uma simplificação útil, e não uma divisão perfeita. Para garantir o devido processo legal, o Estado precisa manter tribunais e defensoria pública; para garantir o voto, precisa organizar eleições. Ou seja, mesmo os direitos negativos têm custo e exigem estrutura. Essa nuance rende bom argumento: dizer que a liberdade de expressão “não custa nada” ao Estado ignora que ela depende de um Judiciário independente para ser protegida. O candidato que percebe isso mostra domínio do conceito, e não apenas memória da definição."
       },
       {
         "title": "Uso em redação",
-        "content": "Servem para fundamentar argumentos sobre liberdade de expressão, privacidade, censura, prisões, direito de manifestação e igualdade formal. Também sustentam a crítica a propostas de intervenção que violem garantias individuais, ponto essencial para não perder a competência da proposta."
+        "content": "Na redação, os direitos de primeira geração servem como fundamento em temas de liberdade de expressão, desinformação, privacidade de dados, liberdade religiosa, violência policial, encarceramento e participação política. O uso produtivo liga o direito ao mecanismo do problema. Exemplo autoral para um tema sobre a coleta de dados pessoais: “A Constituição protege a intimidade e a vida privada no artigo 5º; quando aplicativos coletam a localização do usuário sem consentimento claro, a ameaça a esse direito não vem mais do Estado, mas de empresas, o que exige estender a proteção — tarefa assumida pela Lei Geral de Proteção de Dados, de 2018”.\n\nO trecho mostra o direito, o fato que o ameaça e uma consequência para a proposta. Outro uso produtivo é na tensão entre direitos: liberdade de expressão e proteção contra discursos de ódio. Reconhecer que um direito de primeira geração tem limites quando colide com outro direito fundamental demonstra maturidade argumentativa e prepara a concessão."
       },
       {
         "title": "Pegadinhas frequentes",
-        "content": "Tratar direitos de primeira geração como absolutos e ilimitados ignora que eles se limitam mutuamente, como liberdade de expressão e dignidade. Outro deslize é confundi-los com os sociais. E supor que direitos de defesa não custam nada ao Estado, quando sua garantia exige instituições."
+        "content": "1. “Negativo significa ruim”: negativo indica a abstenção exigida do Estado, não um juízo de valor. Diga qual direito, de quem e contra qual ameaça.\n2. “Gerações substituem umas às outras”: as gerações se acumulam; a segunda não revoga a primeira. Por isso alguns autores preferem “dimensões”.\n3. “Direito de primeira geração é absoluto”: a liberdade de expressão não protege calúnia nem discurso de ódio; direitos fundamentais se limitam mutuamente.\n4. “Direito negativo não custa”: tribunais, defensoria e eleições têm custo; a classificação simplifica.\n5. “Citar o artigo 5º basta”: diga qual direito e como ele se liga ao problema; a citação solta é decorativa.\n6. “Só o Estado ameaça esses direitos”: hoje empresas de tecnologia também afetam a privacidade e a expressão, o que justifica leis como a LGPD e amplia o alcance do argumento para além da relação clássica entre cidadão e governo."
       },
       {
         "title": "Pratique e confira",
-        "content": "Por que os direitos de primeira geração são chamados de negativos? Responda antes de conferir: porque exigem principalmente que o Estado se abstenha de agir contra o indivíduo, garantindo liberdades por não interferência, embora sua efetivação demande instituições e recursos. Agora cite três exemplos: liberdade de expressão, devido processo legal e liberdade de religião."
+        "content": "Problema 1. Por que os direitos de primeira geração são chamados de negativos? Cite três exemplos. Resolução: são chamados negativos porque se realizam principalmente pela abstenção do Estado, que deve não interferir na esfera individual — não censurar, não prender arbitrariamente, não confiscar. Exemplos: liberdade de expressão, liberdade de locomoção e direito à propriedade; também valem o direito ao voto e o devido processo legal.\n\nProblema 2. Tema autoral: “os limites da liberdade de expressão nas redes sociais”. Um candidato escreveu: “A liberdade de expressão é um direito absoluto garantido pela Constituição, por isso nenhuma publicação pode ser removida”. Diagnostique e reescreva. Resolução: o trecho trata o direito como absoluto, o que é erro conceitual. Reescrita: “A liberdade de expressão, direito de primeira geração protegido pelo artigo 5º, convive com outros direitos fundamentais, como a honra e a dignidade; por isso, a remoção de conteúdo criminoso não a anula, mas delimita seu exercício”."
       }
     ],
     "recall": {
@@ -30652,7 +30661,8 @@
           ]
         ]
       ]
-    }
+    },
+    "rev": 2
   },
   {
     "subject": "Redação",
@@ -30660,23 +30670,23 @@
     "sections": [
       {
         "title": "Segunda geração",
-        "content": "São os direitos sociais, econômicos e culturais, afirmados a partir do século XX com as constituições mexicana de 1917 e de Weimar de 1919. Incluem educação, saúde, trabalho, moradia, previdência e cultura, e exigem prestação positiva do Estado, com políticas públicas e orçamento."
+        "content": "Os direitos de segunda geração são os direitos sociais, econômicos e culturais: educação, saúde, trabalho digno, previdência, moradia, alimentação, lazer. Correspondem, na associação de Karel Vasak, ao lema da igualdade. Surgiram como resposta às condições do trabalho industrial no século XIX, quando a igualdade formal perante a lei convivia com jornadas de quatorze horas, trabalho infantil e ausência de proteção em caso de doença ou velhice. A Constituição mexicana de 1917 e a de Weimar, de 1919, foram as primeiras a inscrevê-los.\n\nDiferentemente dos direitos de primeira geração, eles exigem prestação positiva do Estado: não basta não interferir, é preciso construir escolas, manter hospitais, pagar aposentadorias. Na Constituição de 1988, o artigo 6º lista os direitos sociais — educação, saúde, alimentação, trabalho, moradia, transporte, lazer, segurança, previdência, proteção à maternidade e à infância e assistência aos desamparados. Alimentação foi incluída em 2010 e transporte em 2015, por emendas constitucionais."
       },
       {
         "title": "Terceira geração",
-        "content": "São os direitos coletivos e difusos, cujo titular não é o indivíduo isolado, mas a coletividade: meio ambiente equilibrado, paz, desenvolvimento, autodeterminação dos povos e patrimônio comum da humanidade. Sua defesa exige instrumentos coletivos, como ação civil pública e políticas internacionais."
+        "content": "Os direitos de terceira geração correspondem ao lema da fraternidade, ou solidariedade. São direitos cujo titular não é um indivíduo isolado, mas coletividades ou a humanidade inteira: meio ambiente ecologicamente equilibrado, paz, desenvolvimento, autodeterminação dos povos, proteção do patrimônio histórico e cultural, direitos do consumidor. Ganharam força depois da Segunda Guerra Mundial e da descolonização, quando ficou claro que certos bens só podem ser protegidos coletivamente.\n\nO direito brasileiro distingue direitos coletivos, cujos titulares formam um grupo determinável ligado por uma relação jurídica — como os trabalhadores de uma categoria —, e direitos difusos, cujos titulares são indeterminados e ligados apenas por uma circunstância de fato — como todos os que respiram o ar de uma cidade. O exemplo clássico de direito difuso é o meio ambiente: o artigo 225 da Constituição o define como bem de uso comum do povo, cuja proteção cabe ao poder público e à coletividade, para as presentes e futuras gerações."
       },
       {
         "title": "Uso em redação",
-        "content": "Direitos de segunda geração fundamentam argumentos e propostas sobre acesso a serviços públicos; os de terceira, sobre meio ambiente, patrimônio e questões globais. Invocá-los com precisão, indicando o marco constitucional correspondente, fortalece a fundamentação e a plausibilidade da intervenção proposta."
+        "content": "Na redação, o direito de segunda geração é fundamento natural para temas de saúde, educação, trabalho, moradia e assistência social. O uso produtivo mostra a distância entre a garantia formal e a realidade: “o artigo 6º assegura a moradia como direito social, mas o déficit habitacional, estimado em cerca de seis milhões de domicílios pela Fundação João Pinheiro, mostra que a prestação estatal não acompanhou a promessa constitucional”. Esse movimento — norma, realidade, lacuna — sustenta naturalmente uma proposta de intervenção.\n\nO direito de terceira geração rende em temas ambientais, de patrimônio cultural, de povos indígenas e de consumo. Ele tem uma vantagem argumentativa: como pertence também às futuras gerações, permite argumentar que a omissão de hoje viola direitos de quem ainda não pode reclamar. Exemplo: “o desmatamento compromete um bem difuso, e seus custos recairão sobre gerações que não participaram da decisão”. Use a classificação para explicar o problema, nunca apenas para exibir a nomenclatura."
       },
       {
         "title": "Pegadinhas frequentes",
-        "content": "Confundir as gerações é o erro mais frequente: saúde e educação são de segunda, meio ambiente é de terceira. Outro deslize é apresentar as gerações como substituições sucessivas, quando são acumulativas. E tratar direitos sociais como favores do Estado, quando são obrigações constitucionais."
+        "content": "1. “Segunda geração substitui a primeira”: as gerações se somam; o direito à saúde convive com a liberdade individual. Por isso há quem prefira falar em dimensões.\n2. “Direito social é favor do governo”: é direito fundamental, exigível; programas sociais são meios de cumpri-lo, não concessões.\n3. “Meio ambiente é direito individual”: é difuso, de titularidade indeterminada; classificá-lo como individual é erro conceitual frequente em questões.\n4. “Coletivo e difuso são sinônimos”: nos coletivos o grupo é determinável; nos difusos, os titulares são indeterminados.\n5. “Citar o artigo 6º garante o argumento”: a norma sozinha não argumenta; mostre a distância entre a garantia e a realidade, com dado ou mecanismo.\n6. “Terceira geração é recente demais para a prova”: meio ambiente, patrimônio e consumidor aparecem com frequência em temas de vestibular, e o artigo 225 é um dos fundamentos mais úteis da Constituição para propostas que envolvem o poder público e a coletividade ao mesmo tempo."
       },
       {
         "title": "Pratique e confira",
-        "content": "Diferencie as três gerações pelo tipo de exigência que fazem ao Estado. Responda antes de conferir: a primeira exige abstenção, a segunda exige prestação positiva por meio de políticas públicas, e a terceira exige ação coletiva e cooperação, com titularidade difusa. Agora classifique o direito ao meio ambiente equilibrado: terceira geração."
+        "content": "Problema 1. Diferencie as três gerações de direitos e classifique o direito ao meio ambiente equilibrado. Resolução: a primeira geração reúne os direitos civis e políticos, que exigem sobretudo abstenção do Estado, como liberdade e propriedade; a segunda reúne os direitos sociais, econômicos e culturais, que exigem prestação positiva, como saúde e educação; a terceira reúne os direitos de solidariedade, de titularidade coletiva ou difusa. O meio ambiente equilibrado é direito de terceira geração, de natureza difusa, previsto no artigo 225 da Constituição.\n\nProblema 2. Tema autoral: “a persistência da insegurança alimentar no Brasil”. Um candidato escreveu: “A alimentação é importante para todos, e o governo precisa fazer algo”. Reescreva o trecho usando a classificação de forma produtiva. Resolução: “Incluída entre os direitos sociais do artigo 6º em 2010, a alimentação exige prestação positiva do Estado; a persistência da fome, mesmo com produção agrícola recorde, indica que o problema não é de oferta, mas de acesso, o que aponta para políticas de renda e de abastecimento”."
       }
     ],
     "recall": {
@@ -30707,7 +30717,8 @@
           ]
         ]
       ]
-    }
+    },
+    "rev": 2
   },
   {
     "subject": "Redação",
@@ -30883,23 +30894,23 @@
     "sections": [
       {
         "title": "Quem pode agir",
-        "content": "Os agentes possíveis incluem o poder público em suas esferas e órgãos, o setor privado, a escola, a mídia, organizações da sociedade civil, universidades, conselhos profissionais e a própria família. A escolha deve ser compatível com a ação proposta e com as competências reais do agente."
+        "content": "O agente é quem executa a ação proposta. No Enem, a competência 5 avalia a proposta pelos elementos que ela apresenta — agente, ação, modo ou meio, finalidade e detalhamento —, e o agente precisa ser compatível com a ação. Compatível significa ter competência legal e capacidade prática para executá-la. O governo federal é o agente mais lembrado, mas raramente o mais adequado para tudo: a gestão da educação básica cabe sobretudo a estados e municípios, a atenção primária à saúde é municipal, e muitas ações de comunicação cabem à imprensa, às escolas ou às organizações da sociedade civil.\n\nOs atores possíveis incluem: União, estados e municípios, e seus órgãos (ministérios, secretarias); Poder Legislativo; Poder Judiciário e Ministério Público; escolas e universidades; mídia; empresas e plataformas digitais; organizações não governamentais; família; e os próprios cidadãos, organizados em conselhos, associações e movimentos. Escolher bem o agente é parte do argumento: mostra que você sabe como o problema é enfrentado de fato."
       },
       {
         "title": "Compatibilidade",
-        "content": "Um município não legisla sobre matéria federal; uma escola não fiscaliza empresas; a mídia não executa política pública. Verificar essa compatibilidade evita o erro mais comum de plausibilidade e demonstra conhecimento sobre o funcionamento das instituições, o que é valorizado na avaliação."
+        "content": "Para verificar a compatibilidade, faça duas perguntas. Esse agente tem poder legal para executar essa ação? Esse agente tem os meios práticos — orçamento, estrutura, alcance — para executá-la? “As escolas devem criar leis sobre o uso de celular” falha na primeira pergunta: escolas não legislam. “O Congresso Nacional deve oferecer cursos de educação financeira nos bairros” falha na segunda: o Legislativo não executa programas. “As escolas devem incluir educação financeira em projetos interdisciplinares, com apoio das secretarias de Educação” passa nas duas.\n\nUm segundo cuidado é a divisão federativa. Saneamento básico é serviço de titularidade municipal, mas o financiamento costuma envolver a União; segurança pública ostensiva cabe às polícias militares, estaduais. Proposta que atribui ao município o policiamento das ruas ou à União a gestão de uma escola estadual revela desconhecimento. Na dúvida, escolha o agente pelo tipo de ação: legislar cabe ao Legislativo; executar política pública, ao Executivo do nível adequado; informar, à mídia e à escola."
       },
       {
         "title": "Cidadania e corresponsabilidade",
-        "content": "Propostas mais consistentes costumam articular mais de um agente, mostrando divisão de responsabilidades: o poder público regula e financia, a escola forma, a mídia informa, a sociedade civil fiscaliza e participa. Essa articulação evita a solução isolada e reflete melhor a complexidade do problema."
+        "content": "Cidadania e corresponsabilidade ampliam o repertório de agentes. Nem todo problema se resolve apenas com ação estatal: temas como desinformação, consumo, preconceito e cuidado com idosos dependem também de mudanças em famílias, empresas e grupos sociais. A Constituição reforça essa ideia em vários artigos: o 205 diz que a educação é dever do Estado e da família, promovida e incentivada com a colaboração da sociedade; o 225 atribui a defesa do meio ambiente ao poder público e à coletividade.\n\nUma proposta que combina agentes mostra compreensão da complexidade do problema. Exemplo autoral para o tema da desinformação em saúde: “o Ministério da Saúde deve manter um canal público de checagem de boatos sobre vacinas, divulgado por plataformas digitais por meio de rótulos que remetam a ele, enquanto as escolas trabalham, nas aulas de Ciências, a leitura crítica de notícias, para que os jovens aprendam a verificar a fonte antes de compartilhar”. Cada agente faz o que lhe cabe, e as ações se complementam."
       },
       {
         "title": "Pegadinhas frequentes",
-        "content": "Indicar a sociedade de forma genérica, sem especificar quem faz o quê, produz proposta vaga. Outro deslize é atribuir tudo ao governo, sem detalhar órgão nem instrumento. E escolher agente incompatível com a ação, o que compromete a plausibilidade mesmo com boa redação."
+        "content": "1. “Governo resolve tudo”: o governo federal não executa a maior parte da educação básica nem da atenção primária; escolha o nível certo.\n2. “Mais agentes, nota maior”: a competência 5 valoriza a proposta completa e articulada; listar agentes sem ação definida para cada um não acrescenta.\n3. “Sociedade é um agente”: “a sociedade” sozinha é vaga; especifique famílias, associações de moradores, empresas ou ONGs.\n4. “Escola pode legislar”: escolas definem regras internas, mas não criam leis; quem legisla é o Legislativo.\n5. “Mídia é só vilã”: a mídia também é agente possível de campanhas e de informação de qualidade, e muitas vezes é o agente mais compatível para ações de conscientização.\n6. “Cidadão não é agente legítimo”: cidadãos organizados em conselhos e associações participam das políticas públicas; o que não funciona é atribuir ao indivíduo isolado a solução de um problema estrutural, como se a evasão escolar dependesse só da força de vontade do aluno."
       },
       {
         "title": "Pratique e confira",
-        "content": "Como verificar se o agente escolhido é compatível? Responda antes de conferir: pergunte se aquele órgão ou grupo tem, na prática, competência legal e capacidade operacional para executar a ação proposta, e ajuste o agente ou a ação em caso negativo. Agora cite três agentes possíveis além do governo federal: escolas, organizações da sociedade civil e conselhos profissionais."
+        "content": "Problema 1. Como verificar a compatibilidade do agente? Cite agentes possíveis além do governo federal. Resolução: pergunte se o agente tem poder legal para executar a ação e se tem meios práticos — orçamento, estrutura, alcance — para realizá-la; considere também a divisão de competências entre União, estados e municípios. Agentes possíveis: secretarias estaduais e municipais, Poder Legislativo, Ministério Público, escolas, universidades, mídia, empresas, ONGs, famílias e cidadãos organizados.\n\nProblema 2. Diagnostique e reescreva: “Para combater o abandono de animais, o Ministério da Educação deve multar os donos que abandonam seus pets”. Resolução: o MEC não tem competência de fiscalização ambiental nem aplica multas a cidadãos. Reescrita: “Os municípios, por meio de seus centros de controle de zoonoses, devem ampliar programas de castração gratuita e identificação por microchip, enquanto as escolas tratam da guarda responsável, para reduzir o número de animais abandonados e permitir identificar os responsáveis”."
       }
     ],
     "recall": {
@@ -30930,7 +30941,8 @@
           ]
         ]
       ]
-    }
+    },
+    "rev": 2
   },
   {
     "subject": "Redação",
@@ -30938,23 +30950,23 @@
     "sections": [
       {
         "title": "Ligação com o desenvolvimento",
-        "content": "A proposta deve resolver o problema que os argumentos identificaram. Se o texto apontou causas estruturais, a intervenção precisa atuar sobre estruturas; se apontou desinformação, deve atuar sobre informação e educação. Essa correspondência é avaliada e distingue propostas fortes de propostas genéricas."
+        "content": "A proposta de intervenção precisa nascer do desenvolvimento. Se os parágrafos apontaram que o problema decorre de uma causa, a proposta deve atacar essa causa. No Enem, a competência 5 avalia a proposta em si — completude e detalhamento —, mas também se ela está articulada à discussão desenvolvida no texto. Uma proposta perfeita em forma, que ataca uma causa jamais mencionada, perde força e revela que o candidato decorou uma estrutura em vez de construir um raciocínio.\n\nA ligação funciona em duas direções. De trás para frente, o desenvolvimento prepara a proposta: ao explicar o mecanismo do problema, ele já indica onde intervir. De frente para trás, a proposta confirma o diagnóstico: quem lê a solução entende qual causa o autor considerou decisiva. Num tema sobre evasão escolar, se o texto atribuiu o abandono à necessidade de renda, uma bolsa de permanência é coerente; uma campanha publicitária sobre a importância de estudar não é, porque supõe que o jovem desconhece o valor da escola, hipótese que o texto não defendeu."
       },
       {
         "title": "Como garantir",
-        "content": "Ao terminar os parágrafos de desenvolvimento, escreva mentalmente o problema central em uma frase e formule a proposta como resposta direta a ele. Se a proposta poderia encerrar qualquer redação sobre qualquer tema, ela não está articulada ao que o texto argumentou."
+        "content": "Para garantir a coerência, use o plano como roteiro. Ao escrever cada parágrafo de desenvolvimento, anote no rascunho a causa ou o efeito que ele demonstra. Antes de escrever a conclusão, releia essas anotações e formule uma ação para cada uma, ou ao menos para a principal. A finalidade da proposta deve retomar o problema que o parágrafo mostrou: se o D1 tratou da jornada exaustiva dos entregadores por aplicativo, a finalidade pode ser “reduzir os acidentes associados à pressa por entregas”.\n\nUm recurso linguístico ajuda o avaliador a ver a articulação: retomar na proposta termos do desenvolvimento. Se o D2 usou a expressão “algoritmo de recompensa por velocidade”, a proposta pode dizer “as plataformas devem rever o algoritmo de recompensa por velocidade, sob regulação do Ministério do Trabalho”. A repetição intencional de uma expressão-chave não é falha de coesão: é a marca que mostra ao leitor que a solução responde exatamente ao mecanismo descrito, e não a outro."
       },
       {
         "title": "Mais de uma proposta",
-        "content": "É possível apresentar duas propostas, uma para cada causa apontada, desde que ambas sejam completas. O risco é sacrificar o detalhamento pela quantidade. Em geral, uma proposta completa e bem detalhada pontua mais que duas incompletas, e o critério de decisão é o espaço disponível."
+        "content": "O Enem não exige mais de uma proposta, e a cartilha deixa claro que a nota máxima na competência 5 depende de uma proposta completa e detalhada, não da quantidade. Duas propostas incompletas — uma sem agente, outra sem meio — valem menos que uma única completa. Por isso, a estratégia mais segura é escrever primeiro uma proposta com todos os elementos (agente, ação, meio, finalidade e detalhamento) e só depois, se houver espaço, acrescentar uma segunda.\n\nQuando houver duas, cada uma deve responder a um parágrafo do desenvolvimento, e as duas precisam ser compatíveis. Exemplo autoral para o tema do trabalho por aplicativo: proposta 1, ligada ao D1 sobre acidentes, “o Ministério do Trabalho deve regulamentar limites de jornada, por meio de registro obrigatório de horas conectadas, para reduzir a exaustão”; proposta 2, ligada ao D2 sobre previdência, “o INSS deve criar modalidade de contribuição simplificada descontada por corrida, para garantir proteção em caso de acidente”. Duas causas, duas ações, nenhuma solta."
       },
       {
         "title": "Pegadinhas frequentes",
-        "content": "Apresentar proposta que ignora os argumentos é a incoerência mais penalizada. Outro deslize é propor solução para causa não discutida no texto. E encerrar com proposta genérica após desenvolvimento consistente, o que desperdiça a base construída nos parágrafos anteriores."
+        "content": "1. “A proposta é um parágrafo independente”: ela é a resposta ao problema analisado; precisa atacar a causa discutida.\n2. “Quanto mais propostas, maior a nota”: uma completa vale mais que várias incompletas.\n3. “Campanha de conscientização serve para tudo”: só é coerente se o desenvolvimento mostrou que o problema decorre de desinformação.\n4. “A finalidade pode ser genérica”: “para melhorar a sociedade” não retoma nada; a finalidade deve dizer qual efeito do problema será reduzido.\n5. “Repetir termos do desenvolvimento é falha de coesão”: retomar a expressão-chave na proposta é intencional e mostra a articulação.\n6. “Proposta nova na conclusão mostra criatividade”: ação que responde a uma causa não discutida no texto parece improvisada; se a ideia é boa, ela precisa ter sido preparada pelo desenvolvimento, senão o leitor não entende por que ela resolveria o problema apresentado."
       },
       {
         "title": "Pratique e confira",
-        "content": "Como testar se a proposta está articulada ao texto? Responda antes de conferir: formule o problema central em uma frase e verifique se a proposta responde diretamente a ele; se ela serviria a qualquer redação, falta articulação. Agora decida entre uma proposta completa e duas incompletas: a completa e detalhada pontua mais."
+        "content": "Problema 1. Como testar a articulação entre proposta e argumentos? Uma proposta completa ou duas incompletas? Resolução: compare a proposta com as causas apontadas no desenvolvimento — ela deve atacar ao menos a causa principal, e a finalidade deve retomar o efeito discutido. Uma proposta completa, com agente, ação, meio, finalidade e detalhamento, vale mais que duas incompletas, porque a competência 5 avalia completude, não quantidade.\n\nProblema 2. Plano autoral: D1 — a obsolescência programada encurta a vida útil de eletrônicos; D2 — a falta de pontos de coleta faz o lixo eletrônico ir para aterros. Proposta: “a mídia deve conscientizar a população sobre a importância da reciclagem”. Diagnostique e reescreva. Resolução: a proposta ignora a obsolescência e trata a falta de pontos de coleta como falta de consciência. Reescrita: “Os fabricantes, cumprindo a logística reversa prevista na Política Nacional de Resíduos Sólidos (2010), devem instalar pontos de coleta em lojas e assistências técnicas, sob fiscalização dos órgãos ambientais estaduais, para que o descarte deixe de terminar em aterros”."
       }
     ],
     "recall": {
@@ -30985,7 +30997,8 @@
           ]
         ]
       ]
-    }
+    },
+    "rev": 2
   },
   {
     "subject": "Redação",
@@ -30993,23 +31006,23 @@
     "sections": [
       {
         "title": "O critério",
-        "content": "A competência que avalia a intervenção exige respeito aos direitos humanos. Propostas que violem dignidade, igualdade, liberdade, integridade física ou que promovam discriminação são desconsideradas, ainda que estruturalmente completas. Esse critério é explícito e não admite exceções na correção."
+        "content": "Até 2016, o Enem atribuía nota zero à redação que desrespeitasse os direitos humanos; desde a edição de 2017, por decisão judicial mantida pelo STF, o desrespeito deixou de zerar o texto inteiro e passou a ser penalizado na competência 5. Em qualquer caso, o critério continua valendo: a proposta de intervenção não pode violar os direitos humanos. A cartilha do participante dá exemplos do que configura desrespeito: defender tortura, pena de morte, mutilação, execução sumária, “justiça com as próprias mãos”, ou incitar violência e discriminação contra grupos.\n\nO fundamento são os valores da Declaração Universal dos Direitos Humanos (1948) e da Constituição de 1988: dignidade da pessoa humana, igualdade, vedação a penas cruéis, devido processo legal. O critério não pune opinião política, nem propostas firmes de punição pela via legal. Pune a proposta que suprime a dignidade de alguém como meio para resolver o problema. Por isso a pergunta-chave não é “a medida é dura?”, mas “ela respeita a dignidade e os direitos de todas as pessoas envolvidas, inclusive de quem cometeu o erro?”."
       },
       {
         "title": "O que costuma violar",
-        "content": "Entram nessa categoria propostas de punição sem processo legal, castigos físicos, restrição de direitos de grupos específicos, esterilização compulsória, internação forçada indiscriminada, censura ampla, e qualquer medida que trate um grupo social como problema a ser eliminado em vez de sujeito de direitos."
+        "content": "As violações mais comuns em redações não vêm de candidatos que defendem tortura abertamente, mas de propostas que parecem razoáveis à primeira vista. Exemplos: “castrar quimicamente agressores sexuais” (pena corporal, vedada pela Constituição); “expulsar do país imigrantes que cometem crimes” sem processo; “internar compulsoriamente todos os usuários de drogas” (a internação involuntária existe na lei, mas é medida individual, com avaliação médica, não política coletiva); “proibir pessoas em situação de rua de circular em áreas centrais”; “expor publicamente o rosto de suspeitos”.\n\nEm todos esses casos, a boa intenção — proteger vítimas, reduzir o crime, cuidar da cidade — não protege a proposta, porque o meio escolhido suprime direitos fundamentais de alguém. O critério avalia o que a medida faz, e não o que o candidato pretendia. Um texto sobre segurança pública que propõe “abater suspeitos armados” viola direitos mesmo que o candidato acredite estar defendendo a população."
       },
       {
         "title": "Como formular com segurança",
-        "content": "O caminho seguro é propor medidas que ampliem acesso, informação, atendimento, fiscalização de agentes com poder, participação e responsabilização institucional. Quando a proposta envolve punição, ela deve respeitar o devido processo legal e ser proporcional, sem exclusão de direitos fundamentais."
+        "content": "Para formular com segurança, use três filtros. Primeiro, a medida atua pela via legal e institucional? Ampliar a fiscalização, aplicar a lei existente, garantir julgamento célere são ações seguras. Segundo, a medida trata todos os envolvidos como sujeitos de direitos? Propostas de reinserção, tratamento, educação e acolhimento passam nesse filtro. Terceiro, a medida respeita a igualdade, sem atingir um grupo por sua origem, religião, raça, gênero ou orientação sexual?\n\nReescrita autoral de proposta problemática. Versão violadora: “o governo deve retirar à força os moradores de rua do centro das cidades”. Versão segura: “as prefeituras, por meio dos Centros POP previstos na política de assistência social, devem ampliar vagas de acolhimento e programas de moradia primeiro, que oferecem habitação antes de exigir tratamento, para que a saída das ruas seja permanente”. A segunda é mais forte também como argumento: ataca a causa, a falta de moradia, em vez de deslocar o problema de um bairro para outro."
       },
       {
         "title": "Pegadinhas frequentes",
-        "content": "Propor solução punitiva radical com boa intenção é a violação mais comum. Outro deslize é generalizar restrições sobre um grupo inteiro por conta de comportamentos individuais. E confundir firmeza argumentativa com proposta autoritária, quando a força do texto vem da consistência, não da severidade."
+        "content": "1. “Boa intenção protege a proposta”: o critério avalia a medida, não o propósito; um meio que suprime direitos viola o critério mesmo com finalidade nobre.\n2. “Propor punição é violar direitos humanos”: punir pela via legal, com devido processo, é legítimo; o problema é a pena cruel ou a supressão de garantias.\n3. “Só tortura conta como violação”: discriminação, exposição pública e remoção forçada de grupos também desrespeitam a dignidade.\n4. “Medida existente na lei é sempre segura”: a internação involuntária existe, mas aplicada como política coletiva vira violação; respeite os limites da lei.\n5. “O critério censura opinião”: ele não pune posicionamento político, mas propostas que atentem contra a dignidade humana.\n6. “Direitos humanos protegem só vítimas”: protegem todas as pessoas, inclusive quem cometeu crime; reconhecer isso é a base de propostas de ressocialização, que costumam ser também as mais eficazes para reduzir a reincidência."
       },
       {
         "title": "Pratique e confira",
-        "content": "Por que a boa intenção não protege uma proposta que viola direitos? Responda antes de conferir: o critério avalia o conteúdo da medida, e não a intenção declarada, de modo que qualquer proposta que restrinja direitos fundamentais é desconsiderada. Agora cite três tipos de medida seguros: ampliação de acesso, formação e fiscalização institucional."
+        "content": "Problema 1. Por que a boa intenção não protege uma proposta que viola direitos? Cite medidas seguras. Resolução: porque o critério avalia o meio proposto, e não a intenção do autor; se a medida suprime a dignidade ou os direitos de alguém, ela desrespeita os direitos humanos mesmo que vise proteger a sociedade. Medidas seguras atuam pela via legal e institucional: ampliar a fiscalização, aplicar leis existentes, educar, oferecer tratamento e acolhimento, promover ressocialização.\n\nProblema 2. Diagnostique e reescreva: “Para reduzir os ataques a escolas, os alunos com comportamento estranho devem ser expulsos e fichados pela polícia”. Resolução: a proposta discrimina, presume culpa sem processo e exclui adolescentes da escola, violando o direito à educação. Reescrita: “As secretarias de Educação devem incluir psicólogos nas equipes escolares, como prevê a Lei 13.935/2019, e criar protocolos de acolhimento para alunos em sofrimento, em parceria com os Centros de Atenção Psicossocial, para identificar sinais de risco cedo e acompanhá-los”."
       }
     ],
     "recall": {
@@ -31040,7 +31053,8 @@
           ]
         ]
       ]
-    }
+    },
+    "rev": 2
   },
   {
     "subject": "Redação",
@@ -31048,23 +31062,23 @@
     "sections": [
       {
         "title": "Os cinco elementos",
-        "content": "A proposta completa apresenta agente, quem executa; ação, o que será feito; meio ou modo, como será feito; finalidade, para que; e detalhamento, que aprofunda um desses elementos com informação concreta, como periodicidade, público-alvo, recurso, critério ou indicador de resultado."
+        "content": "A proposta de intervenção completa, no Enem, tem cinco elementos. Agente: quem executa. Ação: o que será feito. Modo ou meio: como será feito. Finalidade ou efeito: para que será feito. Detalhamento: uma informação a mais sobre qualquer um dos outros elementos — explicar o agente, especificar o meio, dar um exemplo da ação. A cartilha do participante usa exatamente esses elementos para atribuir os níveis da competência 5: a nota máxima, 200, exige proposta completa, detalhada e articulada à discussão.\n\nExemplo autoral completo para o tema do envelhecimento populacional: “O Ministério da Saúde (agente) deve ampliar a formação de cuidadores de idosos (ação) por meio de cursos gratuitos oferecidos nas unidades básicas de saúde (meio), com prioridade para familiares que já cuidam de parentes idosos (detalhamento), a fim de reduzir as internações evitáveis causadas por quedas e por erros na medicação (finalidade)”. Cada elemento está presente, e o detalhamento mostra que o autor pensou em quem mais precisa da medida."
       },
       {
         "title": "Viabilidade",
-        "content": "Uma proposta viável considera recursos, competências e prazo. Isso não exige realismo orçamentário detalhado, mas afasta soluções impossíveis. Medidas já existentes podem ser propostas desde que se indique o que precisa mudar: ampliação, fiscalização, financiamento ou revisão de critérios."
+        "content": "Bom detalhamento é aquele que acrescenta informação útil, e não apenas palavras. Detalhar o agente pode ser explicar seu papel: “o Ministério Público, responsável pela fiscalização dos direitos coletivos”. Detalhar o meio pode ser dizer como ele funcionaria na prática: “campanhas veiculadas nos intervalos de programas infantis e em redes sociais usadas por adolescentes”. Detalhar a ação pode ser dar um exemplo concreto: “oficinas de checagem de notícias, como a busca reversa de imagens”.\n\nA viabilidade é o teste de realismo. A proposta viável usa agente com competência, meio que existe ou pode existir com recursos razoáveis e finalidade alcançável. “Acabar com a corrupção” não é viável como finalidade; “aumentar a transparência dos gastos municipais por meio de portais de dados abertos” é. Viabilidade não significa timidez: significa que o leitor consegue imaginar a medida acontecendo, com quem, onde e como. Quanto mais o leitor visualiza a execução, mais a proposta convence."
       },
       {
         "title": "Inovação",
-        "content": "Inovar não significa inventar solução inédita, e sim propor arranjo específico e bem pensado para o recorte. Combinar agentes, indicar meio pouco óbvio ou detalhar um mecanismo de acompanhamento costuma diferenciar propostas em relação às fórmulas genéricas mais repetidas nas correções."
+        "content": "Inovar não é inventar algo que nunca existiu, e propor medida que já existe não é erro, desde que você mostre o que muda. Muitas leis e programas brasileiros existem no papel e funcionam mal; propor ampliar, fiscalizar, integrar ou adaptar o que já existe é inovação realista. Exemplo: a Lei 10.639/2003 tornou obrigatório o ensino de história e cultura afro-brasileira, mas sua aplicação é desigual. Proposta: “as secretarias de Educação devem incluir a lei nos critérios de avaliação dos materiais didáticos e oferecer formação continuada aos professores, para que o conteúdo deixe de depender da iniciativa individual do docente”.\n\nO que não funciona é propor como novidade o que já existe, sem saber que existe — por exemplo, “criar um sistema público de saúde gratuito”, quando o SUS existe desde 1988. Isso revela desconhecimento. A fórmula segura é citar a medida existente e dizer qual é a lacuna: falta de alcance, de fiscalização, de integração ou de financiamento. A inovação está em atacar essa lacuna específica."
       },
       {
         "title": "Pegadinhas frequentes",
-        "content": "Deixar o detalhamento de fora é a falha mais frequente e custa nível na competência. Outro deslize é detalhar elemento diferente do que se pretendia, sem clareza. E propor campanha de conscientização como único meio, fórmula tão repetida que raramente demonstra elaboração própria."
+        "content": "1. “Detalhamento é escrever mais”: é acrescentar informação útil sobre agente, meio ou ação; palavras genéricas não contam como detalhe.\n2. “Proposta ambiciosa impressiona”: proposta inviável enfraquece o texto; prefira a medida que o leitor consegue imaginar acontecendo.\n3. “Propor o que já existe é erro”: é estratégia válida, desde que se diga o que muda — ampliação, fiscalização, integração.\n4. “Criar lei resolve”: muitos problemas já têm lei; a lacuna costuma estar na aplicação, e a proposta precisa atacá-la.\n5. “Finalidade é repetir a ação”: “criar campanhas para conscientizar” tem ação e finalidade iguais; a finalidade deve dizer o efeito sobre o problema.\n6. “Os cinco elementos podem ficar espalhados pelo texto”: podem até aparecer em mais de uma frase, mas precisam estar na proposta e ligados entre si; um meio mencionado no desenvolvimento e esquecido na conclusão não é lido como parte da intervenção."
       },
       {
         "title": "Pratique e confira",
-        "content": "O que caracteriza um bom detalhamento? Responda antes de conferir: acrescentar informação concreta a um dos elementos, como periodicidade, público-alvo, recurso, critério de seleção ou forma de acompanhamento, e não apenas repetir a ação com outras palavras. Agora diga como propor medida já existente sem parecer redundante: indicando o que deve ser ampliado, fiscalizado ou revisto."
+        "content": "Problema 1. O que caracteriza um bom detalhamento? Como propor medida já existente? Resolução: um bom detalhamento acrescenta informação útil sobre um elemento da proposta — explica o papel do agente, especifica como o meio funcionaria ou dá um exemplo concreto da ação. Para propor medida já existente, cite-a e indique a lacuna que impede seu funcionamento — alcance, fiscalização, integração ou financiamento — e proponha atacar essa lacuna.\n\nProblema 2. Avalie e reescreva: “O governo deve criar campanhas para conscientizar a população sobre a importância da doação de sangue”. Resolução: há agente vago, ação e meio confundidos, finalidade que repete a ação e nenhum detalhamento. Reescrita: “Os hemocentros estaduais (agente) devem firmar parcerias com universidades e empresas (ação) para realizar coletas itinerantes nos próprios campi e locais de trabalho (meio), com agendamento por aplicativo e liberação do dia de trabalho previsto em lei (detalhamento), a fim de manter os estoques nos períodos de férias, quando as doações caem (finalidade)”."
       }
     ],
     "recall": {
@@ -31095,7 +31109,8 @@
           ]
         ]
       ]
-    }
+    },
+    "rev": 2
   },
   {
     "subject": "Redação",
@@ -31159,23 +31174,23 @@
     "sections": [
       {
         "title": "Quando o dado funciona",
-        "content": "Um dado numérico fortalece o argumento quando dimensiona o problema, contrasta situações ou comprova uma tendência. Para funcionar, precisa vir com fonte identificada, ainda que de forma breve, com a grandeza correta e, sobretudo, com uma frase que explique o que ele demonstra no contexto do argumento."
+        "content": "O dado numérico funciona quando cumpre três condições: é verdadeiro e de fonte reconhecível, é pertinente ao recorte do tema e é interpretado no texto. A primeira condição exclui o número inventado ou aproximado sem base. A segunda exclui o dado correto, mas sobre outro assunto: num tema sobre evasão no ensino médio, a taxa de analfabetismo adulto pode ser verdadeira e não provar nada. A terceira é a mais esquecida: o número não fala sozinho, e o leitor precisa saber o que ele revela.\n\nO dado tem uma força particular: transforma uma impressão em fato mensurável. “Muitos idosos vivem sozinhos” é uma afirmação; “o Censo de 2022 contou cerca de 32 milhões de pessoas com 60 anos ou mais, 15,6% da população” é uma evidência que mostra a escala do problema. Mas essa força tem um custo: um único número errado compromete a credibilidade do texto. Por isso a regra é usar só o que se domina com segurança. Na dúvida, a tendência descrita sem número (“a população envelhece rapidamente”) é verdadeira e mais segura que um percentual inventado."
       },
       {
         "title": "Exemplos concretos",
-        "content": "Exemplos aproximam o argumento da experiência do leitor e tornam visível o processo descrito. Podem ser casos públicos, situações cotidianas ou episódios históricos. O risco é o exemplo substituir o argumento: ele ilustra, mas não prova sozinho, e por isso precisa ser seguido de generalização controlada."
+        "content": "O exemplo concreto é um caso particular que torna visível o mecanismo do argumento. Pode ser um fato histórico, uma política pública, um acontecimento recente ou um caso hipotético declarado como tal. Sua força está em mostrar como algo acontece, enquanto o dado mostra quanto acontece. Os dois se complementam: o dado dá a escala, o exemplo dá o mecanismo.\n\nExemplo autoral para o tema da desinformação em saúde: “Em 1904, a Revolta da Vacina mostrou que a vacinação obrigatória, imposta sem explicação à população pobre do Rio de Janeiro, produziu resistência em vez de adesão”. O caso ilustra um mecanismo — imposição sem comunicação gera desconfiança — que pode ser aplicado ao presente. Mas o exemplo tem um limite claro: ele ilustra e torna plausível, não prova uma generalização. Um único caso não demonstra que sempre será assim. Para generalizar, o exemplo precisa ser acompanhado de dado, de série de casos ou de explicação do mecanismo que o torna representativo."
       },
       {
         "title": "Articulação",
-        "content": "A sequência mais eficiente é afirmar a ideia, apresentar o dado ou exemplo, e explicar o que ele demonstra em relação à tese. Inverter essa ordem, começando pelo exemplo sem enunciar a ideia, costuma produzir parágrafos narrativos que perdem a força argumentativa esperada no gênero dissertativo."
+        "content": "A articulação do dado ou do exemplo segue uma sequência de três passos dentro do parágrafo. Primeiro, o tópico frasal apresenta a ideia que será sustentada. Segundo, o dado ou exemplo entra como prova, com a fonte quando possível. Terceiro, a interpretação diz o que a prova revela e liga de volta à tese. Sem o terceiro passo, o parágrafo fica com um número solto; sem o primeiro, o leitor não sabe o que o número deveria provar.\n\nVeja um parágrafo autoral completo: “O envelhecimento da população brasileira avança mais rápido que a preparação do sistema de cuidado. Segundo o Censo de 2022, as pessoas com 60 anos ou mais já são 15,6% da população, contra 10,8% em 2010. Esse salto em pouco mais de uma década significa que famílias menores, com mulheres cada vez mais inseridas no mercado de trabalho, passarão a cuidar de mais idosos, o que torna urgente uma política pública de cuidado que não dependa apenas da família”. Tópico, prova e interpretação estão encadeados."
       },
       {
         "title": "Pegadinhas frequentes",
-        "content": "Apresentar dado sem explicá-lo é o erro mais comum: o número não fala por si. Outro deslize é generalizar a partir de um único exemplo. E usar exemplo pessoal sem transformá-lo em análise, o que costuma soar como relato e não como argumento em texto dissertativo."
+        "content": "1. “Número impressiona sozinho”: sem interpretação, o dado é ornamento; diga o que ele revela sobre o problema. A interpretação é a frase que transforma o número em argumento.\n2. “Dado aproximado é melhor que nenhum”: dado inventado ou incerto compromete a credibilidade; descreva a tendência sem número.\n3. “Um exemplo prova a regra”: o exemplo ilustra e torna plausível; generalizar exige dado ou explicação do mecanismo.\n4. “Caso hipotético é proibido”: é permitido, desde que declarado como hipotético e verossímil.\n5. “Fonte é dispensável”: quando você sabe a fonte, cite-a, porque ela torna o dado verificável; quando não sabe, não invente uma.\n6. “Vários números reforçam o argumento”: três estatísticas num parágrafo viram lista; uma bem interpretada rende mais, e a segunda só entra se acrescentar uma dimensão nova, como a comparação entre regiões ou entre dois momentos."
       },
       {
         "title": "Pratique e confira",
-        "content": "Qual a sequência recomendada num parágrafo com dado? Responda antes de conferir: enunciar a ideia central, apresentar o dado com fonte e grandeza corretas, e explicar o que ele demonstra em relação à tese. Agora diga o limite do exemplo: ele ilustra e concretiza, mas não prova sozinho, exigindo generalização controlada."
+        "content": "Problema 1. Qual a sequência de um parágrafo com dado numérico? Qual o limite do exemplo? Resolução: o parágrafo apresenta a ideia no tópico frasal, insere o dado como prova, preferencialmente com fonte, e interpreta-o, ligando-o de volta à tese. O limite do exemplo é que ele ilustra um mecanismo e torna a ideia plausível, mas não prova uma generalização: um caso particular não demonstra que o fenômeno ocorre sempre.\n\nProblema 2. Diagnostique e reescreva: “Segundo pesquisas, 90% dos jovens são viciados em celular. Meu primo, por exemplo, passa o dia no telefone. Isso mostra que a tecnologia é ruim”. Resolução: o dado é vago e provavelmente inventado, o exemplo pessoal é generalizado e a conclusão não decorre. Reescrita: “O uso intenso de celular entre adolescentes preocupa porque o modelo de rolagem infinita estimula sessões longas, sem um ponto natural de parada; quando esse uso avança sobre a madrugada, reduz as horas de sono, de que o cérebro adolescente depende para consolidar o aprendizado”."
       }
     ],
     "recall": {
@@ -31206,7 +31221,8 @@
           ]
         ]
       ]
-    }
+    },
+    "rev": 2
   },
   {
     "subject": "Redação",
@@ -31214,23 +31230,23 @@
     "sections": [
       {
         "title": "Atualidade como repertório",
-        "content": "Fatos recentes conferem concretude e demonstram atenção ao mundo. Funcionam melhor quando ilustram um processo, e não quando aparecem como notícia isolada. O ideal é conectar o fato a um conceito, mostrando que ele é caso particular de um fenômeno mais amplo já reconhecido."
+        "content": "Fato da atualidade é um acontecimento recente, verificável e relevante para o tema: uma lei aprovada, uma decisão judicial, uma catástrofe ambiental, uma pesquisa publicada, uma política pública implantada. Ele é repertório produtivo porque mostra que o problema discutido é concreto e presente, e não uma abstração. A competência 2 do Enem valoriza o repertório legitimado e pertinente, e o fato atual, quando bem escolhido, é ambos.\n\nO uso produtivo liga o fato ao mecanismo do problema. Não basta mencioná-lo: é preciso dizer o que ele revela. Exemplo autoral para o tema das mudanças climáticas nas cidades: “As enchentes que atingiram o Rio Grande do Sul em 2024 mostraram que a infraestrutura urbana foi dimensionada para um regime de chuvas que já não existe: diques e sistemas de bombeamento projetados décadas atrás falharam diante de volumes extremos”. O fato vira prova de uma tese — a adaptação climática é urgente — porque o texto explica o que ele demonstra, em vez de apenas lembrá-lo."
       },
       {
         "title": "Precisão",
-        "content": "Fatos exigem exatidão de data, local, atores e desfecho. Como as provas ocorrem meses após os acontecimentos, é prudente usar formulações que não dependam de detalhes voláteis: descrever o processo em vez do desdobramento mais recente, que pode ter mudado entre o estudo e a prova."
+        "content": "Precisão, com fatos atuais, tem uma dificuldade extra: a memória dos detalhes é recente e pouco consolidada, e as informações divulgadas no calor do acontecimento às vezes são revistas depois. Números de vítimas, valores de prejuízo e datas exatas são os pontos mais arriscados. A estratégia segura é descrever o processo e o significado do fato, que você entende com segurança, em vez de detalhes numéricos que você talvez lembre errado.\n\nCompare. Versão arriscada: “nas enchentes de maio de 2024, 183 pessoas morreram e o prejuízo foi de 88 bilhões de reais”. Se um desses números estiver errado, o erro aparece. Versão segura: “as enchentes de 2024 no Rio Grande do Sul deixaram centenas de milhares de desabrigados e paralisaram por meses o aeroporto de Porto Alegre”. Tudo isso é verdadeiro e suficiente para o argumento. Descrever o processo — o que aconteceu, por que, com que consequência — é mais seguro e, além disso, mais argumentativo, porque é no processo que está a explicação."
       },
       {
         "title": "Como se manter atualizado",
-        "content": "Acompanhar poucos veículos de forma regular, com atenção a análises e não apenas a manchetes, produz repertório mais sólido do que consumir grande volume de informação fragmentada. Anotar, para cada tema, o fato, o conceito associado e o argumento possível organiza o material para uso na prova."
+        "content": "Manter-se atualizado para o vestibular não exige ler tudo. Uma rotina eficiente tem três partes. Primeiro, acompanhar semanalmente um resumo de notícias de fonte confiável, separando os acontecimentos por eixos temáticos: saúde, educação, meio ambiente, tecnologia, trabalho, direitos. Segundo, para cada fato relevante, anotar em um caderno de repertório três coisas: o que aconteceu, quando aproximadamente, e que mecanismo ou problema ele ilustra. Terceiro, revisar esse caderno antes das provas, testando a ligação de cada fato com temas possíveis.\n\nO cuidado é não transformar o fato atual em repertório de bolso. Um acontecimento só serve ao tema com que se relaciona de verdade. As enchentes de 2024 servem a temas de clima, urbanização, desigualdade e defesa civil; não servem, sem esforço artificial, a um tema sobre leitura entre jovens. Se você precisa de mais de uma frase de ponte para justificar a ligação, provavelmente o fato não pertence àquele texto."
       },
       {
         "title": "Pegadinhas frequentes",
-        "content": "Usar fato atual sem conectá-lo a conceito produz repertório meramente ilustrativo. Outro deslize é errar dados do acontecimento, o que compromete a credibilidade. E depender de um único fato recente para sustentar todo o texto, o que fragiliza a argumentação caso a relação não fique clara."
+        "content": "1. “Fato recente é sempre bom repertório”: só se for pertinente ao recorte; fato desconectado é repertório de bolso. Se a ligação exige malabarismo, troque de repertório.\n2. “Detalhe numérico prova domínio”: número errado compromete o texto; descreva o processo, que é mais seguro.\n3. “Citar o fato basta”: o avaliador quer ver o que o fato revela sobre o problema; interprete.\n4. “Fato muito conhecido é clichê”: pode ser usado se a interpretação for própria; o clichê está na leitura óbvia, não no fato.\n5. “Notícia de rede social é fonte”: confira em veículos ou órgãos confiáveis antes de levar o fato à redação.\n6. “Atualidade dispensa contexto histórico”: o fato atual ganha força quando mostrado como parte de um processo mais longo, como a sequência de eventos climáticos extremos, que transforma um acontecimento isolado em tendência e sustenta melhor a proposta."
       },
       {
         "title": "Pratique e confira",
-        "content": "Como usar um fato da atualidade de modo produtivo? Responda antes de conferir: apresente o fato com precisão, conecte-o a um conceito que explique o processo do qual ele é caso e mostre como isso sustenta a tese. Agora explique por que descrever o processo é mais seguro que o desdobramento recente: detalhes podem mudar entre o estudo e a prova."
+        "content": "Problema 1. Como usar um fato da atualidade produtivamente? Por que descrever o processo é mais seguro? Resolução: o fato deve ser pertinente ao recorte e interpretado, ou seja, o texto precisa dizer o que ele revela sobre o problema e ligá-lo à tese. Descrever o processo é mais seguro porque o candidato entende com segurança o que aconteceu e por quê, enquanto detalhes numéricos recentes são fáceis de lembrar errado, e um número incorreto compromete a credibilidade do texto.\n\nProblema 2. Tema autoral: “os desafios da regulação da inteligência artificial no Brasil”. Um candidato escreveu: “Em 2023, o ChatGPT teve 500 milhões de usuários em um mês, o que prova que a tecnologia é perigosa”. Diagnostique e reescreva. Resolução: o número é incerto e a conclusão não decorre — popularidade não prova perigo. Reescrita: “A rápida popularização de ferramentas de IA generativa a partir de 2023 levou a tecnologia a escolas e empresas antes que existissem regras sobre transparência e responsabilidade, o que explica por que a regulação chega depois dos danos”."
       }
     ],
     "recall": {
@@ -31261,7 +31277,8 @@
           ]
         ]
       ]
-    }
+    },
+    "rev": 2
   },
   {
     "subject": "Redação",
@@ -31269,23 +31286,23 @@
     "sections": [
       {
         "title": "Dialogar com outros textos",
-        "content": "Mobilizar obras literárias, filmes, músicas, séries e obras de arte enriquece o argumento quando a referência ilumina o problema. O critério é o mesmo do repertório em geral: apresentar a referência, explicitar o aspecto relevante e mostrar como ele sustenta o ponto defendido no parágrafo."
+        "content": "Dialogar com outros textos é trazer para a redação obras, autores, conceitos ou discursos que ajudem a explicar o tema. O diálogo pode acontecer de dois modos. A intertextualidade é a relação explícita com um texto específico: citar um verso de Drummond, parafrasear um trecho de Machado, mencionar um filme pelo nome. A interdiscursividade é a relação com um discurso, isto é, com um modo de ver o mundo ou um campo de ideias, sem necessariamente citar um texto preciso: o discurso jurídico dos direitos humanos, o discurso científico sobre o clima, o discurso econômico liberal.\n\nOs dois são repertório quando transformados em argumento. A referência cultural, sozinha, apenas mostra que o candidato conhece uma obra; articulada ao tema, mostra que ele entende o problema por meio dela. A competência 2 do Enem pontua a diferença: o repertório produtivo é aquele que se liga à discussão e avança a argumentação, enquanto o repertório apenas mencionado, ainda que legítimo, recebe nota menor."
       },
       {
         "title": "Interdiscursividade",
-        "content": "Além de citar textos específicos, é possível mobilizar discursos socialmente circulantes: o discurso jurídico, ao invocar princípios constitucionais; o científico, ao recorrer a evidências; o dos direitos humanos, ao apoiar-se em valores compartilhados. Esses discursos emprestam autoridade sem exigir citação nominal."
+        "content": "A interdiscursividade é o recurso mais flexível, porque não exige memorizar trechos. Ela aparece quando o texto incorpora a lógica de um campo de saber para analisar o tema. Num texto sobre o desperdício de alimentos, adotar o discurso da economia — “o alimento perdido é recurso produzido e não consumido, com custo de terra, água e energia já pago” — mostra o problema sob nova luz. Num texto sobre saúde mental, incorporar o discurso da saúde pública — “o sofrimento psíquico tratado como problema individual deixa de receber resposta coletiva” — desloca a análise do indivíduo para a política.\n\nA intertextualidade exige mais precisão, porque a referência é verificável. Citar Vidas secas (1938), de Graciliano Ramos, num tema sobre a linguagem como instrumento de poder é produtivo se o texto explicar: Fabiano não consegue nomear a injustiça que sofre, e por isso não consegue contestá-la. A referência vira argumento porque mostra, numa situação concreta, o mecanismo que a tese afirma."
       },
       {
         "title": "Uso econômico",
-        "content": "Uma referência bem explorada vale mais que três mencionadas. Em geral, uma por parágrafo de desenvolvimento é suficiente, com duas ou três linhas de explicação. O excesso transforma a redação em vitrine de repertório e reduz o espaço da análise, que é o que efetivamente sustenta a nota."
+        "content": "O uso econômico é o que separa repertório de exibição. Uma boa referência por parágrafo, bem explicada, vale mais que três mencionadas de passagem. O procedimento tem três passos: apresentar a referência em uma oração, explicar em uma ou duas frases o que nela se relaciona com o tema, e ligar essa explicação à tese. Se a explicação exige mais de duas frases para fazer sentido, provavelmente a referência está longe demais do recorte.\n\nCompare. Uso decorativo: “Como diria Drummond, ‘no meio do caminho tinha uma pedra’; assim, a evasão escolar é um obstáculo”. O verso foi forçado e não explica nada sobre a evasão. Uso produtivo: “Em Quarto de despejo (1960), Carolina Maria de Jesus registra que a fome a obrigava a escolher entre catar papel e escrever; o diário mostra, de dentro, como a urgência da sobrevivência consome o tempo que o estudo exigiria”. Aqui a obra ilumina o mecanismo — a pobreza disputa o tempo da formação —, que é exatamente o argumento sobre evasão."
       },
       {
         "title": "Pegadinhas frequentes",
-        "content": "Citar obra que não se conhece bem gera erro factual. Outro deslize é usar referência apenas para abrir o parágrafo, sem retomá-la. E escolher referências pelo prestígio, e não pela pertinência, o que produz relação forçada entre a obra citada e o recorte discutido."
+        "content": "1. “Citar obra famosa garante nota”: a nota depende da articulação; a referência apenas mencionada pontua pouco. A pergunta é sempre: o que a obra mostra sobre este recorte?\n2. “Intertextualidade e interdiscursividade são iguais”: a primeira dialoga com um texto específico; a segunda, com um discurso ou campo de ideias.\n3. “Verso decorado serve para qualquer tema”: a citação forçada é percebida como repertório de bolso.\n4. “É preciso citar literalmente”: a paráfrase fiel costuma ser mais segura que uma citação literal lembrada com erro.\n5. “Muitas referências mostram cultura”: acumular referências sem explicar cada uma transforma o parágrafo em lista.\n6. “Referência literária só serve em tema de cultura”: obras literárias iluminam temas sociais — fome, trabalho, desigualdade, linguagem — desde que o candidato explique o mecanismo que a obra mostra, e não apenas o enredo ou o nome do autor."
       },
       {
         "title": "Pratique e confira",
-        "content": "Como transformar uma referência cultural em argumento? Responda antes de conferir: apresente o aspecto específico da obra que interessa, relacione-o ao problema discutido e explique o que essa relação demonstra sobre a tese. Agora explique a diferença entre citar um texto e mobilizar um discurso: o primeiro é intertextualidade, o segundo é interdiscursividade."
+        "content": "Problema 1. Como transformar referência cultural em argumento? Diferencie intertextualidade de interdiscursividade. Resolução: apresente a referência, explique o que nela se relaciona com o tema e ligue essa explicação à tese, de modo que a obra ilumine o mecanismo do problema. Intertextualidade é o diálogo explícito com um texto específico, como uma obra, um verso ou um filme; interdiscursividade é o diálogo com um discurso ou campo de ideias, como o discurso jurídico ou científico, sem necessidade de citar um texto preciso.\n\nProblema 2. Tema autoral: “o impacto das redes sociais na formação da opinião pública”. Um candidato escreveu: “George Orwell escreveu 1984. Portanto, as redes sociais são perigosas”. Reescreva. Resolução: “Em 1984 (1949), George Orwell imaginou um Estado que reescrevia o passado para controlar o presente; nas redes, o controle não vem de um ministério, mas de algoritmos que selecionam o que cada usuário vê, o que fragmenta a percepção comum dos fatos de que o debate público depende”."
       }
     ],
     "recall": {
@@ -31316,7 +31333,8 @@
           ]
         ]
       ]
-    }
+    },
+    "rev": 2
   },
   {
     "subject": "Redação",
@@ -31324,23 +31342,23 @@
     "sections": [
       {
         "title": "Interdisciplinaridade",
-        "content": "A competência que avalia o uso de conhecimento valoriza a articulação entre áreas: um argumento sobre desigualdade pode combinar dado demográfico, conceito sociológico e princípio constitucional. Essa combinação demonstra repertório organizado e evita a repetição de referências de um único campo."
+        "content": "Interdisciplinaridade, na redação, é analisar o tema com conhecimentos de mais de uma área: História, Geografia, Sociologia, Filosofia, Biologia, Economia, Direito, Literatura. A competência 2 do Enem menciona explicitamente a aplicação de conceitos de várias áreas do conhecimento para desenvolver o tema. O motivo é simples: os problemas reais são complexos e não pertencem a uma única disciplina. A evasão escolar é ao mesmo tempo um fenômeno econômico, pedagógico, social e de saúde.\n\nA interdisciplinaridade produtiva não é a soma de referências de áreas diferentes, mas a combinação delas para explicar melhor o problema. Cada área ilumina um aspecto: a História mostra a origem, a Geografia mostra a distribuição no território, a Sociologia mostra os grupos afetados, a Biologia ou a Economia mostram o mecanismo. Um texto que usa duas áreas para explicar duas dimensões diferentes do mesmo problema demonstra mais domínio que um texto com cinco referências de áreas variadas que não conversam entre si."
       },
       {
         "title": "Como combinar",
-        "content": "O mais eficiente é atribuir um domínio distinto a cada parágrafo de desenvolvimento: no primeiro, um conceito das ciências humanas; no segundo, um dado quantitativo ou uma referência legal. Assim o texto mostra amplitude sem sobrecarregar nenhum parágrafo com excesso de informação."
+        "content": "Combinar áreas exige que cada uma responda a uma pergunta diferente sobre o tema. Um método prático é fazer, no rascunho, três perguntas: de onde vem o problema (História), onde e em quem ele se concentra (Geografia e Sociologia), e como ele funciona (Biologia, Economia, Direito, conforme o tema). Cada resposta pode virar um parágrafo ou parte de um parágrafo.\n\nExemplo autoral para o tema da insegurança alimentar. História: a concentração fundiária herdada do período colonial e da Lei de Terras de 1850 dificultou o acesso dos pobres à terra. Geografia: a fome se concentra em regiões e periferias com menor renda, mesmo num país que é grande exportador de alimentos. Biologia: a deficiência de nutrientes na primeira infância compromete o desenvolvimento cognitivo de modo duradouro, o que perpetua a desigualdade na geração seguinte. As três áreas explicam aspectos diferentes e se encadeiam: origem, distribuição e consequência."
       },
       {
         "title": "Áreas que rendem",
-        "content": "Sociologia e filosofia fornecem conceitos; história fornece processos; geografia fornece dados territoriais e ambientais; biologia e química, base para temas de saúde e ambiente; matemática, leitura de dados; literatura e artes, referências culturais; direito, marcos legais e princípios constitucionais."
+        "content": "Algumas áreas rendem mais em temas recorrentes. Direito: Constituição, estatutos e leis específicas fundamentam temas sociais e a proposta de intervenção. Geografia: urbanização, distribuição desigual de serviços e migração explicam onde os problemas se concentram. História: processos de longa duração, como a escravidão e a abolição sem integração, explicam desigualdades atuais. Biologia e saúde: mecanismos fisiológicos sustentam temas de saúde, alimentação, sono e meio ambiente. Sociologia: conceitos de desigualdade, estigma e instituições sociais explicam comportamentos coletivos.\n\nA Filosofia rende quando o conceito é preciso e pertinente, e não quando vira frase de abertura genérica. Hannah Arendt e a banalidade do mal (Eichmann em Jerusalém, 1963) é produtiva num tema sobre violência burocrática ou obediência a ordens, porque descreve um mecanismo específico: o mal cometido por quem cumpre funções sem refletir sobre elas. Usada num tema sobre lixo eletrônico, seria apenas decoração."
       },
       {
         "title": "Pegadinhas frequentes",
-        "content": "Empilhar referências de áreas diferentes num único parágrafo produz acúmulo sem análise. Outro deslize é usar conceito de área que não se domina, com definição imprecisa. E supor que interdisciplinaridade significa citar muitas áreas, quando significa articulá-las em função do argumento."
+        "content": "1. “Mais áreas, mais nota”: a nota depende da articulação; duas áreas bem combinadas valem mais que cinco soltas.\n2. “Toda área serve para todo tema”: cada área precisa explicar um aspecto real do problema, senão vira repertório de bolso.\n3. “Filosofia sempre impressiona”: conceito filosófico genérico na introdução é clichê; use-o quando ele descreve o mecanismo do tema.\n4. “Interdisciplinaridade exige parágrafos separados por área”: as áreas podem conviver no mesmo parágrafo, desde que expliquem a mesma ideia.\n5. “Conhecimento escolar não é repertório”: conteúdos de Biologia, Geografia e História estudados para a prova são repertório legítimo e muitas vezes mais preciso que citações.\n6. “Repertório de uma área só é falha”: não é falha, mas reduz a análise; quando possível, mostre o problema por pelo menos duas perspectivas, por exemplo a causa histórica e o mecanismo biológico ou econômico."
       },
       {
         "title": "Pratique e confira",
-        "content": "Como distribuir repertório de áreas distintas? Responda antes de conferir: atribua um domínio principal a cada parágrafo de desenvolvimento, explicando bem uma referência por parágrafo, em vez de acumular várias em um só. Agora explique o que é interdisciplinaridade produtiva: articular conhecimentos de áreas distintas em função do argumento, e não apenas mencioná-las."
+        "content": "Problema 1. Como distribuir repertório de áreas distintas? O que é interdisciplinaridade produtiva? Resolução: cada área deve responder a uma pergunta diferente sobre o tema — de onde vem o problema, onde e em quem se concentra, como funciona — e as respostas devem se encadear na argumentação. Interdisciplinaridade produtiva é a combinação de conhecimentos de áreas diferentes para explicar dimensões distintas do mesmo problema, e não a simples soma de referências.\n\nProblema 2. Tema autoral: “os desafios do combate ao trabalho análogo à escravidão no Brasil”. Monte um plano com duas áreas. Resolução: História — a abolição de 1888 não foi acompanhada de acesso à terra, educação ou trabalho formal para os libertos, o que deixou uma população vulnerável à exploração. Geografia — os resgates se concentram em atividades rurais e cadeias produtivas de fronteira agrícola, onde a fiscalização é mais difícil. Proposta coerente: ampliar os grupos móveis de fiscalização do Ministério do Trabalho nas regiões de maior incidência."
       }
     ],
     "recall": {
@@ -31371,7 +31389,8 @@
           ]
         ]
       ]
-    }
+    },
+    "rev": 2
   },
   {
     "subject": "Redação",
@@ -31379,23 +31398,23 @@
     "sections": [
       {
         "title": "Aproveitar o já estudado",
-        "content": "Temas anteriores de vestibular são fonte valiosa: cada um deixa um conjunto de conceitos, dados e estruturas argumentativas que podem ser reaproveitados em recortes próximos. Estudar propostas passadas não é decorar respostas, e sim acumular repertório organizado e treinar a leitura de enunciados."
+        "content": "Estudar temas já cobrados por Enem, Fuvest, Unicamp, Unesp e Unifesp é uma das formas mais eficientes de preparar repertório e estrutura. O motivo é que as bancas trabalham com eixos recorrentes — educação, saúde, trabalho, meio ambiente, tecnologia, cidadania, cultura —, e cada tema analisado ensina como esses eixos são recortados. O Enem 2019 pediu “democratização do acesso ao cinema no Brasil”; o de 2023, “desafios para o enfrentamento da invisibilidade do trabalho de cuidado realizado pela mulher no Brasil”. Os dois têm o mesmo formato: um problema concreto, um recorte específico e a pergunta implícita sobre como enfrentá-lo.\n\nAproveitar o que já foi estudado não é decorar redações prontas, mas reconhecer padrões. Ao analisar uma proposta antiga, pergunte: qual era o recorte? Que causas a coletânea sugeria? Que repertórios seriam pertinentes? Que agentes seriam compatíveis? Essas respostas formam um banco de raciocínios que você reaproveita em temas novos, adaptando-os em vez de copiá-los."
       },
       {
         "title": "Transferência entre temas",
-        "content": "Um conceito estudado para um tema de educação frequentemente serve para um de trabalho; um dado ambiental pode sustentar argumento sobre saúde. Reconhecer essas pontes multiplica o repertório disponível sem exigir novo estudo, e é o que permite responder bem a recortes inesperados."
+        "content": "Transferência entre temas é aplicar a um tema novo um raciocínio, um repertório ou uma estrutura desenvolvidos para outro tema do mesmo eixo. Ela funciona porque muitos problemas compartilham mecanismos. A invisibilidade do trabalho de cuidado (2023) e o envelhecimento populacional compartilham o mecanismo da sobrecarga das mulheres na família. A democratização do cinema (2019) e o acesso à leitura compartilham o mecanismo da concentração dos equipamentos culturais nas regiões centrais das cidades.\n\nA transferência exige adaptação ao recorte. Um repertório útil em um tema precisa ser reinterpretado para o outro. Exemplo: a Pesquisa Nacional por Amostra de Domicílios sobre o tempo dedicado a afazeres domésticos, usada no tema do trabalho de cuidado para mostrar a desigualdade de gênero, pode entrar num tema sobre envelhecimento para mostrar quem vai cuidar dos idosos. O dado é o mesmo; a pergunta que ele responde mudou. Sem essa reinterpretação, o repertório vira de bolso, porque responde à pergunta antiga e não à nova."
       },
       {
         "title": "Treino com propostas reais",
-        "content": "O exercício mais produtivo é escrever com tempo cronometrado a partir de propostas reais, seguido de correção pelos critérios oficiais. Reescrever o mesmo texto após a correção consolida mais aprendizado do que produzir muitos textos sem retorno, porque força a identificar e corrigir padrões de erro."
+        "content": "O treino mais eficiente com propostas reais segue um ciclo: escrever, receber correção, reescrever. Escrever muitas redações sem reescrever nenhuma repete os mesmos erros, porque o candidato não chega a praticar a correção. A reescrita, por outro lado, obriga a enfrentar exatamente o defeito apontado: se a correção indicou proposta incompleta, reescrever a conclusão com os cinco elementos fixa o padrão de um modo que uma redação nova não fixaria.\n\nUma rotina possível para as semanas finais: uma redação por semana sobre tema real de uma das bancas-alvo, com tempo cronometrado; correção por competência ou por critério da banca; reescrita no dia seguinte, focada nos dois defeitos mais graves. Entre uma redação e outra, analise sem escrever duas ou três propostas antigas, anotando recorte, causas e repertórios possíveis. Esse planejamento rápido, de cerca de quinze minutos, treina justamente a etapa em que mais candidatos falham: a leitura do recorte e a escolha da tese."
       },
       {
         "title": "Pegadinhas frequentes",
-        "content": "Memorizar textos prontos para adaptar é arriscado: a adaptação forçada tangencia o recorte. Outro deslize é estudar apenas o tema, sem analisar a estrutura das redações bem avaliadas. E treinar sem cronômetro, o que deixa o candidato despreparado para a gestão do tempo real da prova."
+        "content": "1. “Decorar redação nota mil resolve”: texto decorado não se adapta ao recorte e tende a tangenciar; aprenda o raciocínio, não o texto. Guarde o raciocínio, não as frases.\n2. “Escrever muito é treinar”: sem correção e reescrita, os mesmos erros se repetem.\n3. “Repertório de um tema serve igual em outro”: é preciso reinterpretá-lo para a nova pergunta, senão vira repertório de bolso.\n4. “Temas antigos não voltam”: o tema exato raramente se repete, mas os eixos e os mecanismos voltam com frequência.\n5. “Só o Enem importa”: cada banca tem um formato; a Unicamp pede gêneros variados e a Fuvest, dissertação com coletânea mais filosófica — treine o formato da sua banca.\n6. “Analisar sem escrever é perda de tempo”: planejar várias propostas rapidamente treina a leitura do recorte e a escolha da tese, que são as etapas em que mais se perde nota, e custa muito menos tempo que escrever o texto inteiro."
       },
       {
         "title": "Pratique e confira",
-        "content": "Por que reescrever após correção vale mais que escrever muitos textos? Responda antes de conferir: a reescrita força a identificar o padrão de erro e a construir a alternativa correta, consolidando aprendizado que a simples repetição não produz. Agora explique a transferência entre temas: conceitos e dados de um eixo frequentemente sustentam argumentos em outro."
+        "content": "Problema 1. Por que reescrever após correção vale mais que escrever muito? O que é transferência entre temas? Resolução: reescrever obriga o candidato a enfrentar exatamente os defeitos apontados na correção, fixando o padrão correto; escrever textos novos sem reescrever tende a repetir os mesmos erros. Transferência entre temas é aplicar a um tema novo um raciocínio, repertório ou estrutura desenvolvidos para outro do mesmo eixo, adaptando-os ao novo recorte.\n\nProblema 2. Um candidato estudou o tema “invisibilidade do trabalho de cuidado realizado pela mulher” (Enem 2023). Na prova, cai o tema autoral “os desafios do cuidado com a população idosa no Brasil”. Que raciocínio ele pode transferir, e como adaptá-lo? Resolução: o mecanismo da sobrecarga feminina no cuidado familiar transfere bem. A adaptação é mudar o foco: em vez de mostrar a invisibilidade do trabalho da mulher, mostrar que o envelhecimento aumenta a demanda por cuidado numa família menor, e que, sem política pública, esse cuidado continuará recaindo sobre as mulheres."
       }
     ],
     "recall": {
@@ -31426,7 +31445,8 @@
           ]
         ]
       ]
-    }
+    },
+    "rev": 2
   },
   {
     "subject": "Redação",
@@ -31434,23 +31454,23 @@
     "sections": [
       {
         "title": "Argumento de autoridade",
-        "content": "Consiste em apoiar-se em quem tem competência reconhecida no assunto: pesquisadores, instituições, órgãos oficiais, autores clássicos. Sua força depende de dois fatores: a pertinência da autoridade em relação ao tema e a explicação de como aquela contribuição sustenta o argumento defendido."
+        "content": "O argumento de autoridade usa a palavra de alguém reconhecido num campo — um cientista, um filósofo, um jurista, um órgão técnico — para sustentar uma afirmação. Ele funciona porque transfere ao argumento a credibilidade de quem o formulou: se a Organização Mundial da Saúde afirma que a cobertura vacinal precisa passar de 95% para interromper a circulação do sarampo, o leitor aceita o número sem que o candidato precise demonstrá-lo. A voz prestigiada economiza demonstração.\n\nMas essa economia tem condições. A autoridade precisa ser reconhecida no campo do que afirma: um médico tem autoridade sobre epidemiologia, não necessariamente sobre política fiscal. A afirmação atribuída precisa ser verdadeira, porque atribuir a alguém o que ele não disse é erro factual. E a citação precisa estar ligada ao argumento, porque a autoridade sustenta uma premissa, mas a conclusão continua sendo responsabilidade do autor. Sem essas condições, o argumento de autoridade vira a falácia de apelo à autoridade: aceitar algo apenas porque alguém famoso disse."
       },
       {
         "title": "Uso adequado",
-        "content": "Cite o autor ou instituição, apresente a ideia de forma reformulada e explique sua relação com o ponto em discussão. Duas linhas costumam bastar. Não é necessário citação literal, e frequentemente a paráfrase precisa é mais segura, evitando erros de atribuição e transcrição em prova sem consulta."
+        "content": "Usar uma autoridade de forma produtiva exige três passos. Primeiro, apresentar a voz com o mínimo de contexto que justifique sua autoridade: “a socióloga Heleieth Saffioti, que estudou a violência de gênero no Brasil”. Segundo, apresentar a ideia, preferencialmente por paráfrase. Terceiro, mostrar como essa ideia se aplica ao tema e sustenta a tese. O terceiro passo é o que transforma a citação em argumento.\n\nExemplo autoral para um tema sobre trabalho por aplicativo: “O sociólogo Ricardo Antunes descreve, em O privilégio da servidão (2018), a expansão de um trabalho intermitente e sem direitos, apresentado como autonomia. A descrição se aplica aos entregadores por aplicativo: a liberdade de escolher o horário convive com a necessidade de ficar conectado por longas jornadas para alcançar uma renda mínima, o que torna a autonomia mais aparente que real”. A autoridade fornece o conceito; o candidato faz a aplicação. Se a última frase fosse retirada, sobraria uma informação sobre um livro, e não um argumento sobre o tema."
       },
       {
         "title": "Limites",
-        "content": "A autoridade não substitui o raciocínio: mesmo com respaldo, é preciso mostrar por que aquela contribuição se aplica ao caso. Também é preciso escolher autoridades pertinentes: um filósofo pode iluminar um conceito, mas não substitui um dado sobre saúde pública, e vice-versa."
+        "content": "A paráfrase costuma ser mais segura que a citação literal por três razões. Primeiro, a memória de frases exatas falha, e uma citação literal com palavras trocadas é um erro visível. Segundo, a paráfrase obriga o candidato a mostrar que entendeu a ideia, o que demonstra mais domínio que a reprodução. Terceiro, ela permite adaptar a ideia ao recorte do tema, enquanto a citação literal mantém o contexto original. A citação literal só vale a pena quando a frase é curta, conhecida com certeza e tem força expressiva própria.\n\nO limite do argumento de autoridade é que ele não substitui o raciocínio. Uma redação construída só de citações vira mosaico de vozes alheias, sem autoria. Outro limite é a pertinência: autoridades famosas usadas fora de seu campo, ou frases genéricas atribuídas a filósofos para abrir qualquer texto, são percebidas como repertório de bolso. Uma voz por parágrafo, bem escolhida e bem aplicada, é o suficiente para dar ao argumento o peso de quem estudou o problema."
       },
       {
         "title": "Pegadinhas frequentes",
-        "content": "Citar autoridade fora de sua área compromete a pertinência. Outro deslize é atribuir frase inventada, erro grave e facilmente percebido. E usar a citação como abertura decorativa do parágrafo, sem retomá-la ao longo do desenvolvimento, o que a torna repertório não produtivo."
+        "content": "1. “Nome famoso fortalece qualquer argumento”: a autoridade só vale no seu campo e quando ligada ao tema. Um sanitarista sobre economia é só um nome.\n2. “Citação literal mostra mais conhecimento”: a paráfrase fiel mostra compreensão e evita erros de memória.\n3. “A autoridade prova a conclusão”: ela sustenta uma premissa; a conclusão é responsabilidade do autor.\n4. “Atribuir frase de efeito a um pensador conhecido é seguro”: atribuição errada é erro factual; na dúvida, apresente a ideia sem o nome.\n5. “Órgão técnico não é voz prestigiada”: OMS, IBGE, Ipea e Fiocruz são autoridades fortes e verificáveis, muitas vezes melhores que filósofos citados de passagem.\n6. “Mais vozes, mais autoridade”: várias citações num parágrafo diluem a análise e escondem a voz do autor; uma voz bem aplicada rende mais, porque o avaliador quer ver o seu raciocínio, apoiado pela autoridade, e não substituído por ela."
       },
       {
         "title": "Pratique e confira",
-        "content": "Como usar uma autoridade de forma produtiva? Responda antes de conferir: apresente a ideia reformulada, identifique brevemente o autor ou a instituição e escreva uma frase mostrando como aquilo sustenta seu argumento no recorte discutido. Agora diga por que a paráfrase precisa costuma ser mais segura que a citação literal em prova."
+        "content": "Problema 1. Como usar uma autoridade de forma produtiva? Por que a paráfrase costuma ser mais segura? Resolução: a autoridade deve ser apresentada com o contexto que justifica sua competência no assunto, sua ideia deve ser exposta e, sobretudo, aplicada ao tema, de modo que sustente a tese. A paráfrase é mais segura porque evita erros de memória em citações literais, demonstra compreensão da ideia e permite adaptá-la ao recorte da proposta.\n\nProblema 2. Diagnostique e reescreva: “Como disse Einstein, ‘a imaginação é mais importante que o conhecimento’. Por isso, o Brasil precisa combater a evasão escolar”. Resolução: a citação não tem relação com o mecanismo da evasão, a conclusão não decorre e a atribuição de frases a Einstein é frequentemente imprecisa. Reescrita: “O Instituto Brasileiro de Geografia e Estatística aponta, na PNAD Educação, a necessidade de trabalhar como principal motivo para jovens deixarem a escola; essa informação desloca o combate à evasão da conscientização para a renda, o que justifica bolsas de permanência”."
       }
     ],
     "recall": {
@@ -31481,7 +31501,8 @@
           ]
         ]
       ]
-    }
+    },
+    "rev": 2
   },
   {
     "subject": "Redação",
@@ -31489,23 +31510,23 @@
     "sections": [
       {
         "title": "Norma-padrão",
-        "content": "A primeira competência avalia o domínio da modalidade escrita formal: ortografia, acentuação, pontuação, concordância, regência, colocação e crase. Erros isolados não impedem nota alta, mas desvios recorrentes ou que prejudicam a compreensão reduzem o nível, sobretudo quando afetam a clareza do argumento."
+        "content": "A norma-padrão é a variedade da língua usada em textos formais e descrita pelas gramáticas normativas. Na redação de vestibular, ela é exigida porque o gênero dissertativo-argumentativo pertence à esfera formal, e o candidato precisa demonstrar domínio dessa variedade. No Enem, a competência 1 avalia esse domínio: convenções de escrita (acentuação, ortografia, uso de hífen, maiúsculas e minúsculas, separação silábica), gramática (concordância, regência, colocação pronominal, pontuação) e escolha de registro.\n\nOs desvios mais frequentes nas redações são poucos e previsíveis: concordância verbal com sujeito posposto ou distante (“faltam recursos”, e não “falta recursos”), crase antes de palavras femininas regidas pela preposição a, vírgula separando sujeito e verbo, regência de verbos como assistir, visar e implicar, e uso de “onde” para retomar o que não é lugar. Conhecer essa lista permite revisar de modo dirigido: em vez de reler o texto inteiro procurando “erros”, procure especificamente esses cinco tipos de desvio."
       },
       {
         "title": "Clareza",
-        "content": "Períodos muito longos, com subordinações encaixadas, dificultam a leitura. Alternar períodos curtos e médios, colocar o sujeito perto do verbo, evitar acúmulo de orações intercaladas e preferir a ordem direta quando não houver razão para inverter melhoram a compreensão sem empobrecer o texto."
+        "content": "Clareza é a propriedade do texto que o leitor entende na primeira leitura, sem precisar reconstruir o sentido. Ela depende de três fatores. Períodos de tamanho controlado: frases com mais de quatro linhas e várias orações subordinadas encaixadas obrigam o leitor a guardar muita informação antes de chegar ao verbo principal. Ordem direta, sempre que possível: sujeito, verbo e complementos, com os deslocamentos usados por razão expressiva, e não por hábito. Referência inequívoca: cada pronome deve retomar um único antecedente.\n\nVeja um período autoral pouco claro: “A questão da evasão escolar, que, apesar dos programas que o governo, que tem responsabilidade constitucional, criou, persiste, é grave”. Reescrita clara: “A evasão escolar persiste apesar dos programas criados pelo governo, que tem responsabilidade constitucional sobre a educação. O problema é grave porque…”. Dividir o período e restaurar a ordem direta resolve sem perder informação. A clareza é o critério que mais beneficia o próprio candidato: o corretor que entende de primeira avalia a argumentação, e não a decifração."
       },
       {
         "title": "Expressividade sem rebuscamento",
-        "content": "Vocabulário preciso vale mais que vocabulário raro. Usar palavra difícil com sentido impreciso é pior que usar palavra comum com precisão. A expressividade vem de construções bem articuladas, escolhas lexicais exatas e ritmo, e não de arcaísmos ou de conectivos pouco usuais empregados fora de contexto."
+        "content": "Expressividade é o uso de recursos que tornam o texto mais preciso e mais marcante, sem sacrificar a clareza. O principal deles é o vocabulário preciso, que vale mais que o vocabulário raro. “O desemprego atinge os jovens” é correto; “o desemprego atinge desproporcionalmente os jovens de 18 a 24 anos” é preciso. O advérbio e o recorte dizem mais que um sinônimo pomposo de “atinge”. O vocabulário raro, usado para impressionar, costuma gerar inadequação: “hodiernamente” e “outrossim” soam artificiais e, às vezes, são empregados com sentido errado.\n\nOutros recursos expressivos legítimos: a metáfora explicativa, quando ilumina um mecanismo (“a escola funciona como um filtro que retém primeiro os mais pobres”); a enumeração crescente, quando organiza consequências; a pergunta retórica, usada com moderação. O critério é sempre funcional: o recurso explica melhor ou só enfeita? Se a frase ficaria igualmente clara e mais precisa sem ele, retire-o."
       },
       {
         "title": "Pegadinhas frequentes",
-        "content": "Usar termos como outrossim e destarte sem domínio do sentido produz efeito contrário ao pretendido. Outro deslize é escrever períodos de cinco linhas sem pontuação adequada. E confundir formalidade com impessoalidade absoluta, evitando qualquer marca de posicionamento, o que enfraquece a argumentação."
+        "content": "1. “Vocabulário raro impressiona o corretor”: impressiona a precisão; palavras raras mal empregadas são desvio de registro ou de sentido. Na dúvida sobre o sentido, prefira a palavra comum.\n2. “Período longo mostra sofisticação”: período longo com orações encaixadas prejudica a clareza; divida-o.\n3. “Vírgula marca pausa de respiração”: a vírgula segue a estrutura sintática; nunca separe sujeito e verbo.\n4. “Onde serve para qualquer retomada”: “onde” retoma lugar; para outras ideias, use “em que” ou “no qual”.\n5. “Linguagem formal é linguagem difícil”: formal é a linguagem adequada à esfera pública, impessoal e precisa, não rebuscada.\n6. “Expressividade é proibida na dissertação”: metáfora explicativa e enumeração bem construída são recursos válidos, desde que sirvam à clareza do argumento; o problema é o enfeite que não explica nada e alonga a frase sem acrescentar informação ao leitor."
       },
       {
         "title": "Pratique e confira",
-        "content": "Por que vocabulário preciso vale mais que vocabulário raro? Responda antes de conferir: a palavra rara usada com sentido impreciso gera erro perceptível e prejudica a clareza, enquanto o termo comum bem empregado sustenta o argumento sem risco. Agora cite duas estratégias de clareza: alternar a extensão dos períodos e manter o sujeito próximo do verbo."
+        "content": "Problema 1. Por que vocabulário preciso vale mais que raro? Cite estratégias de clareza. Resolução: o vocabulário preciso diz exatamente o que o autor quer dizer, enquanto o raro, usado para impressionar, costuma soar artificial e frequentemente é empregado com sentido inadequado. Estratégias de clareza: controlar o tamanho dos períodos, preferir a ordem direta, garantir que cada pronome retome um único antecedente e dividir frases com muitas orações encaixadas.\n\nProblema 2. Corrija e torne claro: “Hodiernamente, a problemática da violência contra a mulher, onde as estatísticas, que são alarmantes, mostra que a cada dia aumenta, se faz presente na sociedade”. Resolução: há vocabulário artificial, uso inadequado de “onde”, erro de concordância (as estatísticas mostra), período confuso e ideia vaga. Reescrita: “A violência contra a mulher continua crescendo no Brasil, como mostram as estatísticas de registros policiais. Esse aumento revela que a proteção prevista na Lei Maria da Penha (2006) ainda não chega a todas as vítimas”."
       }
     ],
     "recall": {
@@ -31536,7 +31557,8 @@
           ]
         ]
       ]
-    }
+    },
+    "rev": 2
   },
   {
     "subject": "Redação",
@@ -31544,23 +31566,23 @@
     "sections": [
       {
         "title": "O que é coesão referencial",
-        "content": "É a retomada de elementos já mencionados por meio de pronomes, sinônimos, hiperônimos, elipses e expressões nominais. Ela evita repetição e mantém a unidade do texto, e sua ausência produz parágrafos que parecem começar do zero, prejudicando a percepção de continuidade pelo avaliador."
+        "content": "A coesão referencial é o conjunto de mecanismos que permitem retomar ou antecipar elementos do texto, de modo que o leitor saiba sempre de que se está falando. Quando um termo é mencionado e depois retomado, forma-se uma cadeia referencial: “o trabalho por aplicativo… essa modalidade… ela… o fenômeno”. Cada elo da cadeia remete ao mesmo referente, e o texto avança sem repetir mecanicamente a mesma palavra.\n\nA retomada pode ser anafórica, quando se refere a algo já dito (“os entregadores… eles”), ou catafórica, quando antecipa algo que ainda será dito (“o problema é este: a ausência de proteção previdenciária”). Na redação dissertativa, a anáfora é muito mais frequente. No Enem, a competência 4 avalia os recursos coesivos, e a cartilha menciona repetições e retomadas inadequadas como fatores que rebaixam o nível. O objetivo da coesão referencial é duplo: evitar a repetição que cansa e evitar a ambiguidade que confunde. Os dois defeitos são opostos, e corrigir um costuma produzir o outro, se o candidato não tiver critério."
       },
       {
         "title": "Recursos disponíveis",
-        "content": "Além dos pronomes, funcionam bem as substituições lexicais: trocar desmatamento por o processo de supressão vegetal, ou trocar a lei por a norma, o dispositivo. Hiperônimos permitem retomar por categoria, como o fenômeno ou a prática, e expressões nominais podem retomar avaliando, como esse equívoco."
+        "content": "Os recursos de retomada são variados. Pronomes pessoais, demonstrativos e relativos: ele, este, esse, aquele, o qual, cujo. Sinônimos e quase-sinônimos: “evasão” e “abandono escolar”. Hiperônimos, que retomam por uma categoria mais ampla: “o sarampo” retomado por “a doença”. Hipônimos, menos comuns, que especificam: “as doenças” retomadas por “o sarampo, por exemplo”. Nominalizações, que transformam uma ação em substantivo: “o governo cortou verbas; esse corte…”. Expressões avaliativas, que retomam e qualificam ao mesmo tempo: “esse descaso”, “tal retrocesso”. E a elipse, que omite um termo recuperável pelo contexto.\n\nA retomada avaliativa é a mais argumentativa, porque introduz o ponto de vista do autor dentro da própria coesão. Compare: “o governo reduziu a verba das universidades; essa redução afetou a pesquisa” e “o governo reduziu a verba das universidades; esse retrocesso afetou a pesquisa”. A segunda já opina enquanto retoma. Use-a quando o juízo for sustentado pelo argumento, e não como adjetivação gratuita."
       },
       {
         "title": "Clareza da referência",
-        "content": "Toda retomada precisa ter referente identificável. Pronomes ambíguos, com dois antecedentes possíveis, geram falha de coesão. Quando o período é longo ou há dois substantivos do mesmo gênero, é mais seguro repetir o termo ou usar expressão nominal específica em vez do pronome."
+        "content": "A clareza da referência depende de que cada retomada aponte para um único antecedente. A ambiguidade surge quando há dois candidatos possíveis: “o professor conversou com o aluno sobre suas notas” — as notas de quem? Na redação, os casos mais comuns envolvem dois agentes na mesma frase: “o Estado e as famílias devem agir, mas eles nem sempre têm recursos”. Correção: repetir o termo ou usar expressão que o identifique (“o poder público, porém, nem sempre tem recursos”).\n\nOutro cuidado é o uso dos demonstrativos. Pela convenção da norma-padrão, “este” anuncia o que vem a seguir ou se refere ao último elemento citado; “esse” retoma o que já foi dito. Em “a escola e a família influenciam a formação; esta pela convivência, aquela pela instrução”, “esta” retoma família (o mais próximo) e “aquela”, escola (o mais distante). A regra é útil, mas a construção é arriscada e pouco natural; quando houver dúvida, repetir os substantivos é mais claro que acertar a regra e confundir o leitor."
       },
       {
         "title": "Pegadinhas frequentes",
-        "content": "Usar o mesmo pronome para referentes diferentes ao longo do parágrafo é a falha mais comum. Outro deslize é repetir o substantivo em todas as frases, o que empobrece. E usar sinônimo impreciso na retomada, alterando o sentido do que se pretendia retomar."
+        "content": "1. “Pronome sempre evita repetição de forma correta”: se ele puder retomar dois termos, cria ambiguidade; às vezes repetir é melhor.\n2. “Qualquer sinônimo serve”: o sinônimo precisa manter o mesmo referente; “criança” não pode virar “jovem”.\n3. “Este e esse são intercambiáveis”: na norma-padrão, esse retoma o que já foi dito e este anuncia ou retoma o mais próximo.\n4. “Repetir é sempre erro”: repetir uma palavra-chave do tema em pontos estratégicos é coesão, não falha; o problema é a repetição em frases seguidas.\n5. “Retomada avaliativa é opinião solta”: ela é legítima quando o juízo foi sustentado pelo argumento; sem sustentação, vira adjetivação gratuita.\n6. “Elipse deixa o texto incompleto”: omitir um termo recuperável é recurso coesivo legítimo e elegante, desde que o leitor identifique sem esforço o que foi omitido; se a frase pode ser lida com dois sujeitos diferentes, repita o termo."
       },
       {
         "title": "Pratique e confira",
-        "content": "Como retomar sem repetir e sem gerar ambiguidade? Responda antes de conferir: alterne pronomes, sinônimos precisos e expressões nominais, e verifique se cada retomada tem apenas um antecedente possível, preferindo repetir o termo quando houver risco de ambiguidade. Agora cite um recurso de retomada que também avalia: a expressão nominal do tipo esse equívoco ou tal medida."
+        "content": "Problema 1. Como retomar sem repetir nem gerar ambiguidade? Cite um recurso que retoma avaliando. Resolução: varie os recursos de retomada — pronomes, sinônimos, hiperônimos, nominalizações e elipse —, garantindo que cada retomada aponte para um único antecedente; quando houver dois candidatos possíveis, repita o substantivo ou use expressão que o identifique. A retomada por expressão avaliativa, como “esse descaso” ou “tal retrocesso”, retoma o referente e qualifica-o ao mesmo tempo.\n\nProblema 2. Reescreva eliminando repetição e ambiguidade: “O Ministério da Saúde e as prefeituras lançaram uma campanha. A campanha foi lançada porque a campanha anterior não funcionou. Eles disseram que ela vai atingir mais pessoas”. Resolução: “O Ministério da Saúde e as prefeituras lançaram uma nova campanha de vacinação, motivada pelo fracasso da iniciativa anterior. Segundo o ministério, a ação deve alcançar mais pessoas”. A repetição foi substituída por nominalização e hiperônimo, e o “eles” ambíguo deu lugar ao agente identificado."
       }
     ],
     "recall": {
@@ -31591,7 +31613,8 @@
           ]
         ]
       ]
-    }
+    },
+    "rev": 2
   },
   {
     "subject": "Redação",
@@ -31599,23 +31622,23 @@
     "sections": [
       {
         "title": "Conectivos e relações",
-        "content": "A coesão sequencial articula ideias por meio de conectivos que expressam relações lógicas: adição, oposição, causa, consequência, conclusão, condição, concessão, finalidade, comparação e exemplificação. Usar o conectivo correto é o que torna explícita a relação que o autor pretende estabelecer."
+        "content": "A coesão sequencial é o conjunto de recursos que fazem o texto progredir, ligando orações, períodos e parágrafos e indicando a relação lógica entre eles. Os conectivos — conjunções, advérbios e locuções — são os principais desses recursos. Cada conectivo expressa uma relação: adição (além disso, também, ademais), oposição (mas, porém, no entanto, contudo), concessão (embora, ainda que, apesar de), causa (porque, visto que, já que), consequência (portanto, logo, por isso, de modo que), conclusão (assim, dessa forma, em suma), condição (se, caso, desde que), finalidade (para que, a fim de que), explicação (pois, uma vez que) e comparação (como, assim como).\n\nO ponto central é que o conectivo afirma uma relação lógica. “Portanto” diz que o que vem depois é consequência do que veio antes; se não for, o texto fica incoerente, mesmo com aparência coesa. Por isso, a escolha do conectivo começa pelo conteúdo: primeiro identifique a relação entre as ideias, depois escolha a palavra que a expressa."
       },
       {
         "title": "Variedade",
-        "content": "A competência que avalia coesão observa a diversidade de recursos. Repetir além disso e portanto ao longo de todo o texto limita a nota. Vale ter à disposição alternativas para cada relação: ademais, outrossim, por conseguinte, logo, dessarte, conquanto, à medida que, uma vez que, com o intuito de."
+        "content": "Variar conectivos é desejável porque a repetição do mesmo “além disso” no início de todos os parágrafos empobrece o texto e indica que o candidato tem um repertório limitado. Mas a variação não pode ser forçada. Trocar “mas” por “não obstante” só porque soa mais formal, sem domínio do uso, costuma produzir erro. A variação natural vem de conhecer bem três ou quatro conectivos de cada relação e escolher o que melhor se encaixa na construção da frase.\n\nAlgumas diferenças importam. “Embora” exige subjuntivo (“embora o governo invista”), enquanto “apesar de” pede infinitivo ou substantivo (“apesar do investimento”). “Porém” e “contudo” podem se deslocar na frase (“o governo, porém, não investe”), o que permite variar a posição sem trocar a palavra. Conectivos de conclusão, como “dessa forma” e “em suma”, devem aparecer na conclusão ou no fechamento de um parágrafo, e não no meio de um raciocínio que ainda não terminou. Conhecer essas restrições é mais útil que decorar listas longas de sinônimos."
       },
       {
         "title": "Posição e pontuação",
-        "content": "Conectivos podem abrir o parágrafo, articulando-o ao anterior, ou operar dentro do período. A pontuação acompanha: conclusivos costumam vir entre vírgulas ou após ponto e vírgula, e conjunções subordinativas antepostas exigem vírgula. Erros de pontuação com conectivos afetam tanto coesão quanto norma."
+        "content": "A posição e a pontuação dos conectivos seguem regras que afetam a clareza. Conectivos deslocados para o meio da oração ficam entre vírgulas: “a medida, entretanto, não foi suficiente”. No início de período, conectivos como “no entanto”, “além disso” e “portanto” costumam ser seguidos de vírgula. “Mas” e “porém” pedem vírgula antes quando ligam orações. “Pois”, explicativo, vem precedido de vírgula. Errar a pontuação do conectivo não impede a compreensão, mas é desvio cobrado na competência 1 do Enem.\n\nA transição entre parágrafos é o lugar onde a coesão sequencial mais pesa. Cada parágrafo de desenvolvimento deve começar com um elemento que o ligue ao anterior. O conectivo sozinho é uma opção; combiná-lo com uma retomada do conteúdo é melhor. Compare “Além disso, a desinformação…” com “Além da falta de acesso à informação de qualidade, a desinformação ativa também…”. A segunda transição retoma o parágrafo anterior e anuncia o novo, mostrando ao leitor exatamente como os dois argumentos se somam."
       },
       {
         "title": "Pegadinhas frequentes",
-        "content": "Usar conectivo que não corresponde à relação estabelecida, como portanto onde há oposição, é erro grave de coesão. Outro deslize é iniciar todos os parágrafos com conectivo, criando artificialidade. E acumular conectivos na mesma frase, o que produz encadeamento confuso."
+        "content": "1. “Mais conectivos tornam o texto mais coeso”: conectivo com relação errada cria incoerência; use-o só quando a relação existe.\n2. “Variar é trocar por sinônimos raros”: variar é escolher entre conectivos que você domina, respeitando a construção da frase.\n3. “Embora e apesar de são iguais”: embora pede verbo no subjuntivo; apesar de pede infinitivo ou substantivo.\n4. “Portanto serve para qualquer conclusão”: portanto indica consequência; se o que vem depois não decorre do que veio antes, o conectivo está errado.\n5. “A transição entre parágrafos é só ‘além disso’”: combinar conectivo e retomada do conteúdo mostra a articulação com mais clareza.\n6. “Pontuação de conectivo é detalhe”: vírgulas em torno de conectivos deslocados e antes de mas e pois são cobradas pela norma; o erro conta na competência de domínio da escrita formal, além de prejudicar a leitura."
       },
       {
         "title": "Pratique e confira",
-        "content": "Como aumentar a variedade sem forçar? Responda antes de conferir: mapeie as relações que seu texto estabelece e escolha, para cada uma, um conectivo diferente dos já usados, verificando se ele expressa exatamente aquela relação. Agora identifique o erro em: o problema é grave, portanto poucas medidas foram tomadas. O correto seria uma conjunção adversativa, como no entanto."
+        "content": "Problema 1. Como variar conectivos sem forçar? Corrija: “o problema é grave, portanto poucas medidas foram tomadas”. Resolução: varie escolhendo, entre conectivos que você domina, o que expressa a relação correta e se encaixa na construção da frase, respeitando suas restrições de uso, em vez de buscar sinônimos raros. Na frase dada, “portanto” indica consequência, mas o fato de poucas medidas terem sido tomadas não decorre da gravidade — é uma oposição. Correção: “o problema é grave; no entanto, poucas medidas foram tomadas”, ou “embora o problema seja grave, poucas medidas foram tomadas”.\n\nProblema 2. Corrija os conectivos: “O desmatamento cresceu, portanto a fiscalização foi ampliada. Embora a fiscalização aumentou, os crimes continuaram. Além disso, a punição é rara”. Resolução: “portanto” está invertido (a ampliação não decorre automaticamente do aumento, mas pode ser reação a ele) e “embora” exige subjuntivo. Reescrita: “O desmatamento cresceu, e, por isso, a fiscalização foi ampliada. Embora a fiscalização tenha aumentado, os crimes continuaram, sobretudo porque a punição é rara”."
       }
     ],
     "recall": {
@@ -31646,7 +31669,8 @@
           ]
         ]
       ]
-    }
+    },
+    "rev": 2
   },
   {
     "subject": "Redação",
@@ -31710,23 +31734,23 @@
     "sections": [
       {
         "title": "Ler comentários de correção",
-        "content": "Análises de redações publicadas por bancas e veículos mostram o raciocínio dos avaliadores: por que um trecho tangencia, onde falta detalhamento, que tipo de repertório conta. Acompanhar essas leituras treina o olhar crítico sobre o próprio texto e antecipa os critérios da correção."
+        "content": "Todos os anos, redações nota mil do Enem e redações bem avaliadas de vestibulares são publicadas por jornais, cursinhos e pelo próprio Inep, que divulga textos exemplares na cartilha do participante. Esses textos são úteis, mas a maneira como são lidos determina se ajudam ou atrapalham. Lê-los como modelos para copiar estruturas e frases leva a textos artificiais. Lê-los acompanhados dos comentários de correção — que explicam por que cada competência recebeu nota máxima — ensina os critérios.\n\nAo ler um comentário de correção, procure três coisas: como o texto apresentou e manteve o recorte do tema, como o repertório foi articulado a cada argumento e como a proposta retomou o desenvolvimento. Esses três pontos explicam a maior parte da diferença entre um texto bom e um texto excelente. Note também o que os comentários aceitam: textos nota mil têm, às vezes, pequenos desvios gramaticais, porque a competência 1 tolera falhas pontuais. O que eles nunca têm é recorte perdido, argumento sem interpretação ou proposta solta."
       },
       {
         "title": "Autoavaliação",
-        "content": "Depois de escrever, corrija com a grade oficial em mãos, atribuindo nota a cada competência e justificando. Esse exercício obriga a converter impressões em critérios e revela padrões pessoais de erro, que costumam se repetir e podem ser corrigidos com treino dirigido a cada competência."
+        "content": "Autoavaliação é revisar o próprio texto com os critérios da banca, e não pela impressão geral de que “ficou bom”. Uma forma eficiente é usar uma lista de verificação por competência. Competência 1: concordância, regência, crase, vírgula entre sujeito e verbo. Competência 2: o recorte aparece em todos os parágrafos? Há repertório legitimado e articulado? Competência 3: cada parágrafo tem tópico, prova e interpretação? Competência 4: há transição entre parágrafos? Algum conectivo indica relação errada? Competência 5: a proposta tem agente, ação, meio, finalidade e detalhamento, e ataca a causa discutida?\n\nA autoavaliação funciona melhor com distância. Reler o texto logo depois de escrevê-lo faz a memória completar o que falta. Esperar algumas horas, ou ler em voz alta, revela frases ambíguas e saltos entre parágrafos. Comparar a autoavaliação com a correção externa também ensina: se você deu nota alta numa competência em que o corretor deu nota baixa, é exatamente nela que seu olhar precisa ser treinado."
       },
       {
         "title": "Rotina de treino",
-        "content": "Uma rotina eficiente combina uma redação semanal cronometrada, correção com a grade, reescrita do mesmo texto e leitura de análises. Somar isso ao acúmulo organizado de repertório por eixo temático produz progresso mais consistente do que escrever muitos textos sem retorno e sem revisão."
+        "content": "A rotina de treino mais eficiente combina escrita, correção e reescrita em ciclos curtos. Escrever uma redação por semana, com tempo cronometrado, receber correção por competência e reescrever o texto focando os dois defeitos mais graves produz mais evolução que escrever três textos por semana sem reescrever nenhum. A reescrita é onde a correção vira aprendizagem: o candidato pratica a solução, e não só toma conhecimento do problema.\n\nUm erro comum é corrigir apenas a gramática. Ela é uma competência entre cinco, e os desvios gramaticais costumam ser os mais fáceis de reduzir com uma lista de revisão. A evolução de verdade está nas competências de argumentação: recorte, articulação do repertório, interpretação dos dados, coerência da proposta. Um texto gramaticalmente impecável e argumentativamente raso fica longe da nota máxima. Por isso, ao reescrever, comece pelo projeto de texto — tese, tópicos e proposta — e só depois revise a forma."
       },
       {
         "title": "Pegadinhas frequentes",
-        "content": "Corrigir apenas gramática ao reler é o hábito que mais limita evolução. Outro deslize é escrever sem cronômetro, o que deixa a gestão do tempo despreparada. E acumular textos sem reescrever, perdendo justamente a etapa em que o aprendizado se consolida."
+        "content": "1. “Copiar a estrutura de uma redação nota mil garante nota alta”: a estrutura decorada não se adapta ao recorte; aprenda os critérios que os comentários explicam.\n2. “Nota mil significa texto perfeito”: textos nota mil podem ter desvios pontuais; o que eles não têm é recorte perdido ou proposta solta.\n3. “Autoavaliação é reler o texto”: é revisar com critérios por competência, de preferência com distância de algumas horas.\n4. “Escrever muito é o melhor treino”: sem correção e reescrita, os mesmos erros se repetem.\n5. “Corrigir a gramática resolve”: a gramática é uma competência entre cinco; a maior evolução está na argumentação.\n6. “Comentário de correção é só para quem tirou nota baixa”: ler a correção de textos excelentes mostra o que cada critério valoriza na prática e ajuda a calibrar a própria autoavaliação, que é a habilidade que acompanha o candidato no dia da prova."
       },
       {
         "title": "Pratique e confira",
-        "content": "Qual rotina de treino é mais eficiente? Responda antes de conferir: uma redação semanal cronometrada, corrigida pela grade oficial, seguida de reescrita do mesmo texto e leitura de análises de correção. Agora explique por que corrigir apenas gramática limita a evolução: as competências de argumentação, coesão e intervenção respondem pela maior parte da nota."
+        "content": "Problema 1. Qual rotina de treino é mais eficiente? Por que corrigir apenas gramática limita a evolução? Resolução: a rotina mais eficiente combina escrita cronometrada, correção por competência e reescrita focada nos defeitos mais graves, em ciclos regulares. Corrigir apenas gramática limita a evolução porque a gramática é uma competência entre cinco; recorte, repertório articulado, interpretação, coesão entre parágrafos e proposta coerente concentram a maior parte da diferença entre um texto mediano e um texto excelente.\n\nProblema 2. Um candidato recebeu esta correção: competência 2 — repertório não articulado; competência 5 — proposta sem meio e sem detalhamento. Ele decide escrever uma redação nova sobre outro tema. Avalie a decisão e proponha a rotina adequada. Resolução: a decisão desperdiça a correção. O adequado é reescrever o mesmo texto: em cada parágrafo, acrescentar a frase que liga o repertório à tese; na conclusão, acrescentar meio e detalhamento à proposta. Só depois, no próximo ciclo, escrever sobre novo tema, conferindo esses dois pontos."
       }
     ],
     "recall": {
@@ -31757,7 +31781,8 @@
           ]
         ]
       ]
-    }
+    },
+    "rev": 2
   },
   {
     "subject": "Redação",
@@ -31765,23 +31790,23 @@
     "sections": [
       {
         "title": "O que é refutar",
-        "content": "Refutar é mostrar por que o argumento contrário não se sustenta. Diferente da concessão, que reconhece parte de sua validade, a refutação aponta erro de premissa, insuficiência de evidência, generalização indevida ou consequência inaceitável da posição adversária, sempre com fundamentação explícita."
+        "content": "Refutar é apresentar uma posição contrária à sua tese e mostrar, com razões, por que ela não se sustenta ou não se aplica ao caso. A refutação fortalece a argumentação por dois motivos. Primeiro, antecipa a objeção que o leitor poderia fazer, e o argumento que já respondeu à objeção convence mais que aquele que a ignorou. Segundo, demonstra que o autor conhece o debate e escolheu sua posição depois de considerar as alternativas, o que dá à tese um peso de reflexão, e não de opinião.\n\nNa redação, a refutação costuma ocupar um parágrafo de desenvolvimento ou parte dele. A estrutura básica tem três tempos: apresentar a posição contrária de forma justa, mostrar o problema dela e retomar a própria tese. Exemplo autoral: “Há quem defenda que o trabalho por aplicativo dispensa regulação porque oferece flexibilidade. A flexibilidade, porém, não elimina os riscos: o entregador continua exposto a acidentes e sem cobertura previdenciária. Regular, portanto, não é eliminar a flexibilidade, mas garantir proteção mínima a quem a exerce”."
       },
       {
         "title": "Estratégias",
-        "content": "As mais úteis são atacar a premissa, mostrando que ela é falsa ou discutível; atacar a inferência, mostrando que a conclusão não decorre; apresentar contraexemplo; ou mostrar que a posição contrária, levada às últimas consequências, produz resultado que seus próprios defensores rejeitariam."
+        "content": "Há várias estratégias válidas de refutação. Mostrar uma premissa falsa: a posição contrária parte de um dado ou fato incorreto. Mostrar uma consequência indesejável: se a posição for aceita, ela leva a um resultado que nem seus defensores aceitariam. Mostrar um contraexemplo: um caso que contradiz a generalização. Mostrar que a posição confunde correlação com causa. E mostrar que ela ignora um fator relevante, como contexto, escala ou grupo afetado.\n\nExemplo autoral de refutação por fator ignorado, no tema da redução da maioridade penal: “Defende-se a redução da maioridade penal como forma de diminuir a violência. A proposta ignora, contudo, que adolescentes respondem por uma parcela pequena dos crimes violentos e que o sistema prisional, com altas taxas de reincidência, tende a aprofundar o envolvimento com o crime, em vez de interrompê-lo. A medida atingiria o elo mais frágil da cadeia sem alterar suas causas”. A refutação não desqualifica quem defende a posição; mostra por que o argumento falha."
       },
       {
         "title": "Como incorporar",
-        "content": "A refutação pode ocupar parte de um parágrafo de desenvolvimento ou um parágrafo próprio, quando o debate for central. Deve ser apresentada com precisão: reconstruir corretamente o argumento contrário antes de refutá-lo é condição para que a refutação seja legítima e convincente."
+        "content": "O argumento espantalho é a falácia de distorcer a posição contrária, apresentando uma versão exagerada ou caricata dela, para refutá-la com facilidade. Exemplo: “os defensores da regulação das redes sociais querem censurar a internet”. A maioria dos defensores da regulação não propõe censura, mas regras de transparência e responsabilidade; refutar a caricatura não refuta a posição real. O leitor atento percebe a distorção e passa a desconfiar do autor.\n\nPara incorporar a refutação de forma honesta, apresente a posição contrária na sua melhor versão — aquela que um defensor inteligente sustentaria. Se a sua tese vence a melhor versão do argumento oposto, ela é forte. Também evite o ataque pessoal (“quem defende isso não entende do assunto”), que é outra falácia: a refutação deve ser dirigida ao argumento, nunca a quem o sustenta. Por fim, dose a refutação: um parágrafo, ou parte dele, basta. Um texto que dedica mais espaço à posição contrária que à própria tese corre o risco de convencer o leitor do lado errado."
       },
       {
         "title": "Pegadinhas frequentes",
-        "content": "Refutar uma versão caricata do argumento contrário, o chamado espantalho, invalida o movimento. Outro deslize é refutar sem fundamentar, apenas declarando que a posição está errada. E dedicar tanto espaço à refutação que o texto deixa de desenvolver a própria tese."
+        "content": "1. “Refutar é desqualificar o adversário”: a refutação ataca o argumento, não quem o defende; ataque pessoal é falácia. Quem argumenta contra a pessoa admite que não tem resposta para o argumento.\n2. “Apresentar a posição contrária enfraquece a tese”: apresentada e refutada, ela fortalece a tese.\n3. “Basta dizer que a posição contrária está errada”: é preciso mostrar por que, com premissa falsa, contraexemplo, consequência ou fator ignorado.\n4. “Exagerar o argumento oposto facilita a refutação”: isso é espantalho; refute a melhor versão do argumento.\n5. “Refutação ocupa o texto inteiro”: um parágrafo ou parte dele basta; a tese própria precisa continuar dominante.\n6. “Toda posição contrária deve ser refutada”: algumas objeções merecem concessão, e não refutação; reconhecer o que há de válido numa crítica, antes de mostrar seu limite, costuma convencer mais que negar tudo e mostra ao corretor um raciocínio equilibrado."
       },
       {
         "title": "Pratique e confira",
-        "content": "O que é o argumento espantalho? Responda antes de conferir: é a falácia de atribuir ao adversário uma versão enfraquecida ou distorcida de sua posição para refutá-la com facilidade, o que não constitui refutação legítima. Agora cite duas estratégias válidas: atacar a premissa e apresentar contraexemplo."
+        "content": "Problema 1. O que é o argumento espantalho? Cite estratégias válidas de refutação. Resolução: o argumento espantalho é a falácia de distorcer a posição contrária, apresentando uma versão exagerada ou caricata dela, para refutá-la com facilidade; refutar a caricatura não refuta a posição real. Estratégias válidas: mostrar que a posição parte de premissa falsa, que leva a consequência indesejável, que um contraexemplo a contradiz, que confunde correlação com causa ou que ignora um fator relevante.\n\nProblema 2. Diagnostique e reescreva: “Quem é contra a proibição de celulares nas escolas quer que os alunos passem o dia nas redes sociais e não aprendam nada”. Resolução: é um espantalho, porque os críticos da proibição costumam defender o uso pedagógico orientado, e não o uso livre. Reescrita: “Os críticos da restrição argumentam que o celular pode ser ferramenta pedagógica; o argumento é válido para atividades planejadas, mas não para o uso livre nos intervalos, que reduz a convivência e a atenção. Por isso, a restrição com exceções pedagógicas atende às duas preocupações”."
       }
     ],
     "recall": {
@@ -31812,7 +31837,8 @@
           ]
         ]
       ]
-    }
+    },
+    "rev": 2
   },
   {
     "subject": "Redação",
@@ -31876,23 +31902,23 @@
     "sections": [
       {
         "title": "Concessão",
-        "content": "Reconhecer parte da razão do ponto de vista contrário fortalece o texto: demonstra compreensão do debate e evita a impressão de simplificação. A estrutura típica usa conjunções concessivas, como embora, ainda que e apesar de, seguidas da reafirmação da própria tese, que permanece intacta."
+        "content": "Ressalvar, ou conceder, é reconhecer que a posição contrária tem algum fundamento antes de reafirmar a própria tese. A concessão é diferente da refutação: na refutação, mostra-se que o argumento oposto falha; na concessão, admite-se que ele é parcialmente válido, mas insuficiente para mudar a conclusão. O movimento é: “é verdade que X; no entanto, Y, e por isso a tese se mantém”.\n\nOs conectivos concessivos são os marcadores típicos: embora, ainda que, mesmo que, apesar de, conquanto, por mais que. Eles introduzem a ideia admitida em oração subordinada, enquanto a tese fica na oração principal — e essa hierarquia sintática já comunica a hierarquia de importância. Também se pode conceder com dois períodos: “É inegável que as redes sociais ampliaram o acesso à informação. Essa ampliação, contudo, veio acompanhada da circulação acelerada de desinformação”. Nos dois formatos, o leitor percebe que o autor considerou o outro lado e, mesmo assim, manteve sua posição por razões que vai apresentar."
       },
       {
         "title": "Como fazer sem enfraquecer",
-        "content": "O movimento tem duas partes obrigatórias: a concessão, breve, e a reafirmação, mais desenvolvida. Se a concessão ocupar mais espaço que a tese ou vier sem contraponto, o leitor perde a posição do autor. A ordem importa: concede-se primeiro, afirma-se depois, deixando a própria posição em destaque."
+        "content": "Conceder sem enfraquecer exige três cuidados. Primeiro, admitir o ponto mais forte da posição contrária, e não um ponto irrelevante: conceder algo trivial parece manobra. Segundo, limitar o alcance da concessão: dizer exatamente em que a posição contrária está certa e onde ela deixa de valer. Terceiro, deixar a tese na posição de destaque: em oração principal, depois da concessão, e com a razão que a sustenta.\n\nExemplo autoral para o tema da inteligência artificial na educação: “Embora ferramentas de inteligência artificial possam personalizar o estudo e oferecer explicações a qualquer hora, seu uso sem orientação tende a substituir o esforço de elaboração que consolida o aprendizado. A tecnologia, portanto, só melhora a educação quando a escola ensina a usá-la como apoio, e não como atalho”. A concessão admite um benefício real, a personalização, mas o delimita — sem orientação, o benefício se perde —, e a tese aparece reforçada, já incorporando a ressalva."
       },
       {
         "title": "Efeito argumentativo",
-        "content": "A concessão antecipa a objeção do leitor e a neutraliza antes que ela se forme, além de projetar imagem de quem examina o problema com honestidade. É recurso valorizado por bancas que avaliam a capacidade de lidar com a complexidade em vez de reduzir o debate a uma única perspectiva."
+        "content": "O efeito argumentativo da concessão é aumentar a credibilidade do autor. Um texto que só apresenta argumentos favoráveis à própria tese parece unilateral, como se o autor ignorasse objeções óbvias. Um texto que reconhece o ponto forte do outro lado e mostra por que ele não basta transmite equilíbrio e domínio do debate. Para o auditório universal, que reúne leitores razoáveis com opiniões diversas, essa postura é especialmente persuasiva.\n\nO risco é conceder demais. Se o texto admite muitos pontos da posição contrária, ou se dedica mais espaço a eles que à tese, o leitor pode concluir que a posição oposta é mais forte. Também é arriscado conceder um ponto que contradiz a própria tese: “embora a evasão escolar não seja causada pela pobreza, a renda é sua principal causa” é contradição, e não concessão. A medida segura é uma concessão por texto, ou no máximo uma por parágrafo, sempre seguida da razão que mantém a tese de pé."
       },
       {
         "title": "Pegadinhas frequentes",
-        "content": "Conceder sem retomar a própria tese deixa o texto ambíguo quanto à posição defendida. Outro deslize é usar mas em vez de embora, transformando concessão em simples adversidade coordenada. E conceder pontos centrais da própria tese, o que a esvazia em vez de fortalecê-la."
+        "content": "1. “Concessão é mudar de ideia”: concessão é admitir parte da posição contrária sem abandonar a tese.\n2. “Conceder qualquer ponto mostra equilíbrio”: conceda o ponto mais forte da posição oposta; conceder algo trivial parece manobra.\n3. “Embora aceita indicativo”: embora exige subjuntivo — “embora a tecnologia ajude”, e não “embora a tecnologia ajuda”.\n4. “Tese pode ficar na oração subordinada”: a tese deve ficar em destaque, na oração principal, depois da concessão.\n5. “Quanto mais concessões, mais maduro o texto”: o excesso de concessões dilui a tese e pode convencer o leitor do lado oposto.\n6. “Concessão e refutação são a mesma coisa”: a refutação mostra que o argumento contrário falha; a concessão admite que ele tem parte de razão, mas não o bastante para mudar a conclusão — por isso a concessão é a escolha certa quando a objeção é real e não pode ser simplesmente negada."
       },
       {
         "title": "Pratique e confira",
-        "content": "Qual a estrutura de uma boa concessão? Responda antes de conferir: reconhecer brevemente o que há de válido na posição contrária, com conjunção concessiva, e reafirmar a própria tese em seguida, com desenvolvimento maior. Agora diga o risco de conceder demais: o texto perde a posição e passa a parecer indeciso."
+        "content": "Problema 1. Qual a estrutura de uma boa concessão? Qual o risco de conceder demais? Resolução: uma boa concessão admite o ponto mais forte da posição contrária, delimita seu alcance e, em seguida, reafirma a tese com a razão que a sustenta, geralmente com a ideia admitida em oração subordinada concessiva e a tese na oração principal. O risco de conceder demais é diluir a tese: se o texto admite muitos pontos ou dá mais espaço à posição contrária, o leitor pode concluir que ela é mais forte.\n\nProblema 2. Reescreva com uma concessão adequada: “O ensino a distância é ruim e não deve ser usado na educação básica”. Resolução: a frase é absoluta e ignora o benefício mais evidente do ensino a distância. Reescrita: “Embora o ensino a distância amplie o acesso em regiões sem professores especializados, ele exige autonomia e conexão estável que a maioria dos alunos da educação básica ainda não tem; por isso, deve complementar o ensino presencial, e não substituí-lo”."
       }
     ],
     "recall": {
@@ -31923,7 +31949,8 @@
           ]
         ]
       ]
-    }
+    },
+    "rev": 2
   },
   {
     "subject": "Redação",
