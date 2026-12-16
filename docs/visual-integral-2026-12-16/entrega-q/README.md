@@ -12,7 +12,7 @@ refutação e concessão. Não promove aprovação editorial.
 ## Texto
 
 Os 27 estavam em revisão 1, com cerca de 300 caracteres por seção. Agora são
-135 seções de 800 a 1.110 caracteres, em `rev: 2`, aplicadas por
+135 seções de 900 a 1.100 caracteres (o padrão que a oficina confere), em `rev: 2`, aplicadas por
 `scripts/aprofundar-resumo.py`. Cada capítulo explica o mecanismo com trechos
 autorais declarados como tais, traz seis armadilhas com a correção junto e dois
 problemas resolvidos. O primeiro problema continua respondendo à pergunta de
