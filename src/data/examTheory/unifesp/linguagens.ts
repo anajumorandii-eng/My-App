@@ -211,7 +211,7 @@ Este/esse/aquele também retomam: "este" (o mais próximo), "aquele" (o mais dis
     explanation: md`### Relação de sentido
 | Conjunção | Relação |
 |---|---|
-| porque, já que, visto que, **posto que** (uso clássico), como (no início) | causa |
+| porque, já que, visto que, **posto que** (uso corrente), como (no início) | causa |
 | embora, ainda que, mesmo que, conquanto, **sem que** (às vezes) | concessão |
 | se, caso, desde que, contanto que | condição |
 | para que, a fim de que | finalidade |

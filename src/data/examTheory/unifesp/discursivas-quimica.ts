@@ -148,7 +148,7 @@ mg/L → g/L: ÷ 1 000. g/L → mol/L: ÷ massa molar. Ex.: 5 mg/L de Ba²⁺ = 
       {
         title: 'Kps de sal 1:2',
         prompt: md`$K_{ps}(\mathrm{CaF_2}) = 4\cdot10^{-11}$. Qual a solubilidade?`,
-        steps: [md`$K_{ps} = s\cdot(2s)^2 = 4s^3$.`, md`$s^3 = 10^{-11}$... use $s = \sqrt[3]{10^{-11}} \approx 2{,}2\cdot10^{-4}$ mol/L.`],
+        steps: [md`$K_{ps} = s\cdot(2s)^2 = 4s^3$.`, md`$s^3 = 10^{-11} = 10\cdot10^{-12} \Rightarrow s = \sqrt[3]{10\cdot10^{-12}} \approx 2{,}2\cdot10^{-4}$ mol/L.`],
       },
     ],
     discursive: {
@@ -602,8 +602,8 @@ $$Q = i\cdot t \qquad n_{e^-} = \frac{Q}{96\,500}$$
 - **Metálica**: cátions num "mar" de **elétrons livres** (deslocalizados), que explicam a condução elétrica e térmica.
 
 ### Lewis e geometria (VSEPR)
-Conte os pares ao redor do átomo central (ligações e pares livres):
-| Pares no central | Pares livres | Geometria | Exemplo |
+Conte os domínios (nuvens eletrônicas) ao redor do átomo central — ligação simples, dupla ou tripla conta como 1 domínio, e cada par livre conta como 1:
+| Domínios no central | Pares livres | Geometria | Exemplo |
 |---|---|---|---|
 | 2 | 0 | linear | CO₂, C₂H₂ |
 | 3 | 0 | trigonal plana | BF₃ |

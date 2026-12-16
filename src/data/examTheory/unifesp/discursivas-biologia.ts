@@ -23,7 +23,7 @@ Cada indivíduo tem dois alelos de cada gene autossômico, um de cada genitor. N
 ### 2ª lei: dois genes em cromossomos diferentes
 Se os genes estão em **cromossomos não homólogos**, segregam de forma independente: o diíbrido $AaBb$ forma $2^2 = 4$ gametas ($AB, Ab, aB, ab$), cada um com $1/4$. Regra geral: número de gametas $= 2^n$, com $n$ = número de genes em heterozigose. $AaBB$ forma só **2** gametas.
 
-Para probabilidade com dois genes, **calcule cada gene separado e multiplique**: em $AaBb \times AaBb$, $P(\text{marrom e liso}) = P(A\_) \cdot P(LL) = \tfrac{3}{4}\cdot\tfrac{1}{4}$. Se o enunciado também pede o sexo, multiplique por $1/2$.
+Para probabilidade com dois genes, **calcule cada gene separado e multiplique**: em $AaLB \times AaLB$ (marrom $A\_$, liso $LL$), $P(\text{marrom e liso}) = P(A\_) \cdot P(LL) = \tfrac{3}{4}\cdot\tfrac{1}{4}$. Se o enunciado também pede o sexo, multiplique por $1/2$.
 
 ### Genes ligados
 Se os dois dominantes estão no **mesmo cromossomo** ($AB/ab$), sem crossing-over o indivíduo forma só $AB$ e $ab$, e as proporções da 2ª lei desaparecem. É o item "e se estivessem no mesmo cromossomo?" de 2022.
@@ -353,7 +353,7 @@ Produzida na **medula óssea vermelha** do adulto (ossos chatos), a partir do er
     explanation: md`### Digestão
 - **Boca**: amilase salivar (amido).
 - **Estômago**: pepsina (proteínas) em pH ácido.
-- **Intestino delgado**: suco pancreático (amilase, lipase, tripsina), bile (emulsiona gorduras) e enzimas da mucosa (lactase, sacarase, peptidases). É o órgão em que **todas as enzimas atuam juntas** e onde ocorre quase toda a absorção.
+- **Intestino delgado**: suco pancreático (amilase, lipase, tripsina), bile (emulsiona gorduras) e enzimas da mucosa (lactase, sacarase, peptidases). É o órgão em que **todas as classes de nutrientes são digeridas juntas** (carboidratos, proteínas e lipídios) e onde ocorre quase toda a absorção.
 - A lactase cai após o desmame em muitos mamíferos, enquanto enzimas para amido e proteína vegetal sobem com a ração.
 
 ### Parede do intestino
@@ -412,7 +412,7 @@ A pele produz o precursor da vitamina D com **radiação UV**; fígado e rim a a
         asks: md`Gráfico de concentração de enzimas com a idade ou figura das camadas do intestino, e uma doença ou mudança de dieta que altera a digestão.`,
         solve: [
           md`Identifique a enzima pelo substrato e use um dado do gráfico como justificativa.`,
-          md`Intestino delgado: órgão onde todas atuam juntas.`,
+          md`Intestino delgado: órgão onde as enzimas digestivas do gráfico atuam juntas (e onde carboidratos, proteínas e lipídios são digeridos).`,
           md`Camadas: mucosa (microvilosidades), músculo circular e longitudinal.`,
           md`Doença celíaca: glúten, vilosidades achatadas, menor absorção.`,
         ],
@@ -446,7 +446,7 @@ Acelular: material genético (DNA ou RNA) dentro de cápsula proteica. Não tem 
 A dengue é transmitida pela fêmea do *Aedes aegypti*. A doença chega a regiões novas quando o **vetor** chega e encontra **temperatura e chuva** adequadas — aquecimento global e viagens explicam a dengue nos Estados Unidos. Sem o mosquito, o doente que viaja não inicia transmissão.
 
 ### Parasitas que caem
-- **Ameba** (*Entamoeba histolytica*): protozoário de água doce; ingerida como **cisto** em água ou alimento contaminado. Em água do mar ela **perde água por osmose** (meio hipertônico) e morre.
+- **Ameba** (*Entamoeba histolytica*): protozoário parasita intestinal; ingerida como **cisto** em água ou alimento contaminado. Em água do mar (meio hipertônico), a célula **perde água por osmose** e morre.
 - **Filariose** (*Wuchereria bancrofti*): verme transmitido pelo mosquito *Culex*; o ser humano é o **hospedeiro definitivo**. O verme depende de uma bactéria endossimbionte (*Wolbachia*): o antibiótico que mata a bactéria enfraquece o verme.
 - **Hospedeiro definitivo** abriga a forma adulta/sexuada; o **intermediário**, as larvas.
 
@@ -537,10 +537,10 @@ Doenças de veiculação hídrica (amebíase, cólera, hepatite A) caem com águ
 - **Vantagem do heterozigoto**: o portador ($HbA\,HbS$) é mais resistente à malária, porque o plasmódio se reproduz mal em suas hemácias. Onde há malária, a seleção natural mantém o alelo $S$ frequente.
 
 ### Splicing e terapia
-Na AME, o gene $SMN1$ não funciona. O $SMN2$ difere em uma base, que faz o splicing **excluir o éxon 7** e gera proteína truncada. O **antissenso** é uma fita curta de nucleotídeos complementar ao RNAm: ao se ligar a ele, impede a exclusão do éxon 7, e mais proteína funcional é produzida. Não muda o DNA: age no RNA.
+Na AME, o gene $SMN1$ não funciona. O $SMN2$ difere em uma base, que faz o splicing **excluir o éxon 7** e gera proteína truncada. O **antissenso** é uma fita curta de nucleotídeos complementar ao pré-RNAm: ao se ligar a ele, impede a exclusão do éxon 7, e mais proteína funcional é produzida. Não muda o DNA: age no RNA.
 
 ### Complementaridade
-DNA: A–T, C–G. RNA: A–U, C–G. O antissenso pareia com o RNAm pela mesma regra.`,
+DNA: A–T, C–G. RNA: A–U, C–G. O antissenso pareia com o pré-RNAm pela mesma regra.`,
     applications: [
       md`**Genética**: alelos recessivos de doenças.`,
       md`**Evolução**: seleção que mantém um alelo prejudicial.`,
@@ -569,7 +569,7 @@ DNA: A–T, C–G. RNA: A–U, C–G. O antissenso pareia com o RNAm pela mesma 
       ],
     },
     traps: [
-      { trap: md`Dizer que o antissenso "corrige o gene".`, fix: md`Ele age no RNAm; o DNA continua mutado.` },
+      { trap: md`Dizer que o antissenso "corrige o gene".`, fix: md`Ele age no pré-RNAm (durante o splicing); o DNA continua mutado.` },
       { trap: md`Dizer que o portador da falciforme tem malária menos grave por "ter mais hemácias".`, fix: md`É o plasmódio que se desenvolve mal em hemácias com HbS.` },
     ],
     patterns: [
