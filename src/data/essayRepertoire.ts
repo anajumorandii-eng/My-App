@@ -361,7 +361,7 @@ export const repertoires: Repertoire[] = [
     title: 'Censo 2022: envelhecimento da população',
     kind: 'coringa',
     area: 'Lei e dados',
-    what: 'O Censo 2022 registrou 32 milhões de pessoas com 60 anos ou mais (15,6% da população), contra 10,8% em 2010; o índice de envelhecimento passou de 30,7 para 55,2 idosos para cada 100 crianças de até 14 anos.',
+    what: 'O Censo 2022 registrou 32 milhões de pessoas com 60 anos ou mais (15,6% da população), contra 10,8% em 2010. Contando só quem tem 65 anos ou mais, o índice de envelhecimento passou de 30,7 para 55,2 idosos para cada 100 crianças de até 14 anos.',
     proves: 'que a velhice deixou de ser exceção e virou questão de política pública: saúde, previdência e cuidado.',
     fits: [
       { board: 'ENEM', theme: JOKER_THEMES.enem, use: 'Dado de abertura: mostra a escala do problema que a proposta precisa enfrentar.' },
