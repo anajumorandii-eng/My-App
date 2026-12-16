@@ -48,7 +48,12 @@ it('modelos coringa: todas as bancas, foco na Unifesp, quatro parágrafos e exte
     assert.deepEqual(e.paragraphs.map((p) => p.role), ['Introdução', 'Desenvolvimento 1', 'Desenvolvimento 2', 'Conclusão'], e.theme);
     const words = e.paragraphs.map((p) => p.text).join(' ').split(/\s+/).length;
     assert.ok(words >= 200 && words <= 360, `${e.theme}: ${words} palavras`);
-    for (const id of e.repertoireIds) assert.ok(ids.has(id), `${e.theme}: ${id}`);
+    // O modelo só ensina se o repertório aparece no banco da mesma banca, com o
+    // encaixe naquele tema: a Unicamp abria vazia porque faltava esse vínculo.
+    for (const id of e.repertoireIds) {
+      assert.ok(ids.has(id), `${e.theme}: ${id}`);
+      assert.ok(repertoires.find((r) => r.id === id)!.fits.some((f) => f.board === e.board && f.theme === e.theme), `${e.board}: ${id} sem encaixe no modelo`);
+    }
     assert.ok(e.transpose.length >= 1 && e.recorteTraps.length >= 2);
   }
 });
