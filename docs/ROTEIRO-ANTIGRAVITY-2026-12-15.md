@@ -38,6 +38,7 @@ repetir trabalho.
 | Área | Estado |
 | --- | --- |
 | Unifesp em Provas e bancas | Integrada na PR #625: estratégia, teoria do 1º dia, 27 temas de discursiva (120 questões de 2021 a 2026) e 5 redações-modelo. A revisão automática achou um erro (hipercolesterolemia familiar estava como recessiva) e ele foi corrigido junto com este roteiro. |
+| Repertórios (`/redacao`, aba Repertórios) | PR #627: 20 repertórios (pertinentes e coringas) com fato, função, encaixe em temas reais e trecho; nove modelos coringa (um por banca, três da Unifesp); lista do repertório de bolso proibido. Dados em `src/data/essayRepertoire.ts`, tela em `src/components/RepertoireBank.tsx`, teste em `src/lib/essayRepertoire.test.ts`. `/redacao?repertorio=<banca>` abre a aba na banca. |
 | Cadernos (`/cadernos`) | PRs #619–#624: estilo Notas+, rejeição da palma (`PALM_MIN_PX = 70`), pressão das canetas (`inkPressure`), zoom por pinça e posição da barra. |
 | Resumos | R3 de Redação (27 capítulos) e A1 (1) pendentes. Ver `docs/PLANO-GERAL-CRIVO-2026-10-03.md`. |
 
@@ -60,7 +61,13 @@ repetir trabalho.
    questão real tem um tipo de cobrança e todas as fórmulas compilam. Se
    mexer num tema, rode esse teste.
 
-### 4.2 Cadernos: canetas iguais às do Notas+
+### 4.2 Repertórios
+
+- **Regra da Ana Júlia:** nada de repertório de bolso (Utopia, Bauman, "animal político", Constituição sem dado, Kant, Black Mirror, Durkheim). O teste recusa esses nomes.
+- Todo repertório novo precisa de fato verificável (data ou número), do que ele prova, de encaixe em tema real com a frase de uso, de trecho de exemplo e de como ele vira de bolso. Um coringa precisa encaixar em pelo menos 3 temas diferentes.
+- Próximos passos: temas reais de Fuvest, Unicamp, Unesp, UFMS e ENEM (hoje só Unifesp e Famerp têm a lista de temas no banco) e mais repertórios para eles. Confira cada fato antes de publicar: o Codex já achou um erro de conteúdo neste projeto.
+
+### 4.3 Cadernos: canetas iguais às do Notas+
 
 - Esperando capturas da Ana Júlia, Notas+ e Crivo lado a lado, uma por caneta.
 - Com as capturas em mãos, ajustar em `src/lib/notebooks.ts` e
@@ -70,7 +77,7 @@ repetir trabalho.
   entrada são `PALM_MIN_PX` e o `onPointerDown` de `Cadernos.tsx`. Os testes
   estão em `src/lib/notebooks.test.ts`.
 
-### 4.3 Pendências antigas
+### 4.4 Pendências antigas
 
 - **Obras:** ciclos 2027–2029 e o ano escolhido no Perfil (`src/lib/courses.ts`
   e lista de obras).

@@ -190,3 +190,17 @@ it('envia apenas o ponto de redação escolhido pela estudante ao Caderno e abre
     expect(saved).toHaveAttribute('href', `/erros?banca=Famerp&registro=${mocks.addError.mock.calls[0][1].id}`);
   } finally { vi.unstubAllGlobals(); }
 });
+
+describe('banco de repertórios', () => {
+  it('abre pela banca vinda de Provas e bancas, com temas reais, coringas e o que não usar', () => {
+    render(<MemoryRouter initialEntries={['/redacao?repertorio=Unifesp']}><Redacao /></MemoryRouter>);
+    expect(screen.getByRole('heading', { name: 'Repertórios que provam, não que enfeitam' })).toBeTruthy();
+    expect(screen.getByRole('button', { name: 'Unifesp' })).toHaveAttribute('aria-pressed', 'true');
+    expect(screen.getAllByText(medicineEssayGuides.Unifesp.themes[0].theme).length).toBeGreaterThan(0);
+    expect(screen.getByRole('heading', { name: 'Modelos coringa: Unifesp' })).toBeTruthy();
+    expect(screen.getByText('Thomas More, Utopia.')).toBeTruthy();
+    expect(screen.getByRole('link', { name: 'Ver Unifesp em Provas e bancas' })).toHaveAttribute('href', '/provas/unifesp');
+    fireEvent.click(screen.getByRole('button', { name: 'ENEM' }));
+    expect(screen.getByRole('heading', { name: 'Modelos coringa: ENEM' })).toBeTruthy();
+  });
+});

@@ -8,6 +8,7 @@ import { ExamSimulator } from '../components/provas/ExamSimulator';
 import { examBoardBySlug, type ExamBoardEntry } from '../data/examBoards';
 import { daysUntil, examsForBoard } from '../data/examCalendar';
 import { boardExamStructure, discursiveQuestions } from '../data/discursiveQuestions';
+import { REPERTOIRE_BOARDS } from '../data/essayRepertoire';
 import { playbookFor, type ExamPlaybook, type PlaybookStep } from '../data/examPlaybooks';
 import { studyBoardProfiles } from '../data/studyProtocols';
 import { secondPhaseProtocols } from '../data/resolutionStrategies';
@@ -425,6 +426,7 @@ function SegundaFase({ board, data }: { board: ExamBoardEntry; data: BoardData }
           <div className="flex flex-wrap gap-4">
             {data.theory?.essays?.length ? <Link className={LINK} to={`/provas/${board.slug}/teoria?parte=redacao`}>Ver redações-modelo</Link> : null}
             <Link className={LINK} to={essayBoard ? `/redacao?banca=${essayBoard}` : '/redacao'}>Abrir o ateliê de redação</Link>
+            {(REPERTOIRE_BOARDS as string[]).includes(board.name) && <Link className={LINK} to={`/redacao?repertorio=${encodeURIComponent(board.name)}`}>Repertórios e modelos coringa: {board.name}</Link>}
           </div>
         </Panel>
       )}
