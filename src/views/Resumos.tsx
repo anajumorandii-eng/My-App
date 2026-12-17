@@ -15,9 +15,7 @@ import { getSubjectProfile } from '../design-system/crivoSubjects';
 import { useStudyDraft } from '../hooks/useStudyDraft';
 import { StudyDraftNotice } from '../components/StudyDraftNotice';
 import { StudyReflectionPanel } from '../components/StudyReflectionPanel';
-import { StudyJourneyLinks } from '../components/StudyJourneyLinks';
-import { mockTopics } from '../data/mockData';
-import { prioritySummarySubject } from '../lib/actionablePriorities';
+import { StudyJourneyLinks, curriculumTopicForSummary } from '../components/StudyJourneyLinks';
 import type { StudyStatus, SummaryDepth } from '../types/summary';
 import { SUBJECT_ICONS } from './Dashboard';
 
@@ -80,7 +78,7 @@ export default function Resumos() {
     const visibleSections = summary.sections.filter((section) => mode === 'aprofundamento' ? true : section.depth === mode || (mode === 'prova' && section.stage === 'exercicio'));
     const markRead = (id: string) => update(summary.id, (current) => ({ ...current, readSectionIds: [...new Set([...current.readSectionIds, id])], status: current.status === 'nao-iniciado' ? 'em-revisao' : current.status, lastOpenedAt: new Date().toISOString() }));
     const subjectProfile = getSubjectProfile(summary.subject);
-    const curriculumTopic = mockTopics.find(topic => [topic.subject, prioritySummarySubject(topic)].includes(summary.subject) && (topic.name === summary.topic || topic.chapters?.includes(summary.topic)));
+    const curriculumTopic = curriculumTopicForSummary(summary);
     return (
       <SubjectAtmosphere subject={summary.subject} focus={0.4}>
         {/* Sem .ni-main o capítulo encostava na lateral e na borda direita, como o
@@ -91,7 +89,7 @@ export default function Resumos() {
       {requestedQuestionId && !summary.retrieval.some((item) => item.id === requestedQuestionId) && <div role="alert" className="rounded-xl border border-amber-200 bg-amber-50 dark:border-amber-900 dark:bg-amber-950/20 p-3 text-sm text-amber-900 dark:text-amber-200">A pergunta indicada não está mais disponível. O restante do resumo continua acessível.</div>}
       <StudyExportButton title={summary.title} getReadingContent={() => summaryReadingContent(summary)} />
       <StudyDraftNotice statuses={[draftsStatus]} />
-      {curriculumTopic && <><details><summary className="cursor-pointer font-semibold text-sm">Antes de ler: o que consigo explicar?</summary><StudyReflectionPanel topicId={curriculumTopic.id} topicName={summary.title} subject={summary.subject} /></details><StudyJourneyLinks topicId={curriculumTopic.id} chapter={summary.topic} /></>}
+      {curriculumTopic && <><details><summary className="cursor-pointer font-semibold text-sm">Antes de ler: o que consigo explicar?</summary><StudyReflectionPanel topicId={curriculumTopic.id} topicName={summary.title} subject={summary.subject} /></details><StudyJourneyLinks topicId={curriculumTopic.id} chapter={summary.topic} current="resumos" /></>}
       <header className="crivo-hero-capitulo rounded-3xl bg-zinc-950 text-white p-6 sm:p-8">
         <div className="flex flex-wrap gap-2 mb-4"><span className="rounded-full bg-action-primary px-3 py-1 text-xs font-bold text-text-inverse">Prioridade editorial: {summary.priority}</span><span className="rounded-full bg-white/10 px-3 py-1 text-xs">{summary.subject} · {summary.topic}</span>{summary.currentAffairs && <span className="rounded-full bg-emerald-500/20 px-3 py-1 text-xs text-emerald-200">Verificado até {summary.currentAffairs.verifiedAt.split('-').reverse().join('/')}</span>}</div>
         <p className="mb-2 text-sm">{summary.contentStatus === 'aprofundado' ? 'Capítulo aprofundado · exemplos resolvidos e prática' : summary.contentStatus === 'roteiro' ? 'Roteiro inicial · aprofundamento pendente' : 'Material de estudo'}</p><h1 className="text-2xl sm:text-4xl font-bold tracking-tight">{summary.title}</h1><p className="mt-3 max-w-3xl text-zinc-300">{summary.overview}</p>
