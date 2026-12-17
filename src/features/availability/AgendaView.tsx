@@ -3,10 +3,10 @@ import { useEffect, useState } from 'react';
 import { Clock3, Save } from 'lucide-react';
 import { useDailyStudyAvailability } from './useDailyStudyAvailability';
 import { createCourseRoutine } from './courseRoutine';
-import { entriesAreSafe } from './scheduleSafety';
+import { ceilingForDay } from './scheduleSafety';
 import { AgendaPlanner } from './AgendaPlanner';
 import { useStudyPlan } from '../../hooks/useStudyPlan';
-import { BUSINESS_DAYS, copyDayToBusinessDays, formatDurationPt, summarizeWeeklyStudy } from './weeklyRoutineTools';
+import { BUSINESS_DAYS, copyDayToBusinessDays, dayStudyMinutes, findScheduleProblem, formatDurationPt, nextSlotForDay, scheduleDiffers, summarizeWeeklyStudy } from './weeklyRoutineTools';
 import './agenda.css';
 import {
   SAO_PAULO_TIME_ZONE,
@@ -89,6 +89,8 @@ export default function AgendaView() {
   }, [localDate]);
 
   const weeklySummary = draftSchedule ? summarizeWeeklyStudy(draftSchedule) : null;
+  const hasUnsavedChanges = scheduleDiffers(draftSchedule, schedule);
+  const dayLabel = (day: Weekday) => WEEKDAYS.find(({ key }) => key === day)!.label;
 
   const updateStudyWindow = (day: Weekday, entryId: string, field: 'start' | 'end' | 'label' | 'kind' | 'purpose', value: string) => {
     setScheduleSaveError(null);
@@ -106,10 +108,14 @@ export default function AgendaView() {
   const addStudyWindow = (day: Weekday) => {
     setScheduleSaveError(null);
     setScheduleStatus(null);
-    setDraftSchedule((current) => current && ({
-      ...current,
-      days: { ...current.days, [day]: [...current.days[day], { id: `${day}-study-${Date.now()}-${Math.random().toString(36).slice(2, 7)}`, label: 'Estudo autônomo', kind: 'study_window', start: '14:40', end: day === 'sunday' ? '15:30' : '20:30' }] },
-    }));
+    setDraftSchedule((current) => {
+      if (!current) return current;
+      const slot = nextSlotForDay(current.days[day], { start: '14:40', end: day === 'sunday' ? '15:30' : '20:30' }, ceilingForDay(day), current.blockPolicy.allowShortStudyBlocks ? 25 : 50);
+      return {
+        ...current,
+        days: { ...current.days, [day]: [...current.days[day], { id: `${day}-study-${Date.now()}-${Math.random().toString(36).slice(2, 7)}`, label: 'Estudo autônomo', kind: 'study_window', ...slot }] },
+      };
+    });
   };
 
   const removeStudyWindow = (day: Weekday, entryId: string) => {
@@ -147,15 +153,9 @@ export default function AgendaView() {
   const saveWeeklySchedule = async () => {
     if (!draftSchedule) return;
     setScheduleStatus(null);
-    const invalidWindow = WEEKDAYS
-      .flatMap(({ key }) => draftSchedule.days[key])
-      .find((entry) => entry.kind === 'study_window' && entry.end <= entry.start);
-    if (invalidWindow) {
-      setScheduleSaveError('O fim precisa ser posterior ao início da janela de estudo.');
-      return;
-    }
-    if (WEEKDAYS.some(({ key }) => !entriesAreSafe(key, draftSchedule.days[key]))) {
-      setScheduleSaveError('Janelas não podem sobrepor compromissos. Estudo termina até 20:30 e revisão até 21:00 de segunda a sábado.');
+    const problem = findScheduleProblem(draftSchedule, dayLabel, ceilingForDay);
+    if (problem) {
+      setScheduleSaveError(problem);
       return;
     }
     const confirmedSchedule: WeeklySchedule = {
@@ -267,6 +267,8 @@ export default function AgendaView() {
           <button type="button" onClick={() => void saveWeeklySchedule()} disabled={!draftSchedule} className="agenda-save inline-flex items-center px-4 py-2 rounded-lg text-sm font-medium disabled:opacity-50">
             <Save className="w-4 h-4 mr-2" /> Salvar semana
           </button>
+          {hasUnsavedChanges && <button type="button" onClick={() => { setDraftSchedule(schedule); setEditedEntryIds(new Set()); setScheduleSaveError(null); setScheduleStatus('Alterações descartadas; voltou a semana salva.'); }} className="px-4 py-2 rounded-lg border border-[var(--line)] text-sm font-medium">Descartar alterações</button>}
+          {hasUnsavedChanges && !scheduleStatus && <p role="status" className="text-sm text-amber-700 dark:text-amber-300">Há alterações não salvas no rascunho.</p>}
           {scheduleStatus && <p role="status" className="text-sm text-[var(--dim)]">{scheduleStatus}</p>}
         </div>
         {scheduleSaveError && <p role="alert" className="text-sm text-red-700 dark:text-red-300">{scheduleSaveError}</p>}
@@ -325,7 +327,10 @@ function WeekdayCard({ label, entries, canCopyToBusinessDays, onCopyToBusinessDa
   onRemove: (entryId: string) => void;
 }) {
   return <article className="rounded-xl border border-[var(--line)] bg-[var(--surface)] p-3 space-y-3">
-    <h3 className="font-semibold">{label}</h3>
+    <div className="flex items-baseline justify-between gap-2">
+      <h3 className="font-semibold">{label}</h3>
+      <span className="text-xs text-[var(--dim)]">{dayStudyMinutes(entries) > 0 ? `${formatDurationPt(dayStudyMinutes(entries))} de estudo` : 'sem estudo'}</span>
+    </div>
     {entries.map((entry, index) => <details key={entry.id} className="border-t border-[var(--line)] pt-2">
       <summary className="cursor-pointer text-sm">{entry.label}: {entry.start}–{entry.end}{entry.isEstimate && <span className="ml-2 text-xs text-amber-700 dark:text-amber-300">Estimativa editável</span>}</summary>
       <div className="grid grid-cols-2 gap-2 mt-2">
