@@ -2,12 +2,12 @@
   "dateUTC": "2026-10-05",
   "mainCommit": "683a573204f92adc247d1493caaa08ad9de9b799",
   "sourceAudit": "docs/visual-integral-2026-10-02/capitulos.json",
-  "method": "Reconciliação por ID com a auditoria histórica e o delta de main; Entregas A, B, C e D validadas em build local para 25, 29, 24 e 21 IDs. Os achados restantes exigem revalidação; nenhuma nova certificação integral dos 613 capítulos. Entrega E: 26 capítulos LG1/Gramática e seus textos revalidados, com evidências de produção. Entrega F: oito fundamentos de LG3/Literatura, 40 seções e suas operações autorais revalidadas em build local; integrada na PR #262. Entrega G: oito capítulos LG3 do século XIX, 40 seções e operações autorais revalidadas em build local; integrada na PR #263. Entrega H: Machado e Modernismo até a geração de 30, oito capítulos LG3 revalidados em build local; integrada na PR #264. Entrega I: Graciliano, Cabral, Clarice, Rosa, Poesia Concreta e 1960-1980, sete capítulos LG3 revalidados em build local; integrada na PR #266. Entrega J: os seis capítulos LG3 finais (contemporâneos, lusófonos, artes, teatro e canção) revalidados em build local; integrada na PR #267; LG3 sem pendências. Entrega K: os sete capítulos de Sociologia do H3, com texto e operação autoral, revalidados em build local. Entrega L: os dezenove capítulos de Filosofia (oito do H3 e onze do H2), com oficina de argumento ancorada no texto rev 2, revalidados em build local. Entrega N: os doze capítulos de Sociologia do H2, com texto rev 2 e oficina autoral, revalidados em build local; Humanas sem pendências. Entrega O: os dezesseis capítulos R1 de Redação (repertório e análise de tema), com texto rev 2 e oficina própria, revalidados em build local.",
+  "method": "Reconciliação por ID com a auditoria histórica e o delta de main; Entregas A, B, C e D validadas em build local para 25, 29, 24 e 21 IDs. Os achados restantes exigem revalidação; nenhuma nova certificação integral dos 613 capítulos. Entrega E: 26 capítulos LG1/Gramática e seus textos revalidados, com evidências de produção. Entrega F: oito fundamentos de LG3/Literatura, 40 seções e suas operações autorais revalidadas em build local; integrada na PR #262. Entrega G: oito capítulos LG3 do século XIX, 40 seções e operações autorais revalidadas em build local; integrada na PR #263. Entrega H: Machado e Modernismo até a geração de 30, oito capítulos LG3 revalidados em build local; integrada na PR #264. Entrega I: Graciliano, Cabral, Clarice, Rosa, Poesia Concreta e 1960-1980, sete capítulos LG3 revalidados em build local; integrada na PR #266. Entrega J: os seis capítulos LG3 finais (contemporâneos, lusófonos, artes, teatro e canção) revalidados em build local; integrada na PR #267; LG3 sem pendências. Entrega K: os sete capítulos de Sociologia do H3, com texto e operação autoral, revalidados em build local. Entrega L: os dezenove capítulos de Filosofia (oito do H3 e onze do H2), com oficina de argumento ancorada no texto rev 2, revalidados em build local. Entrega N: os doze capítulos de Sociologia do H2, com texto rev 2 e oficina autoral, revalidados em build local; Humanas sem pendências. Entrega O: os dezesseis capítulos R1 de Redação (repertório e análise de tema), com texto rev 2 e oficina própria, revalidados em build local. Entrega Q: os 27 capítulos R3 de Redação, com texto rev 2 e oficina própria, conferidos em Chromium; fila restante: A1.",
   "editorialApproval": "Não promovida; manter e achado tratado não certificam capítulo completo.",
   "counts": {
-    "achado_tratado": 270,
+    "achado_tratado": 297,
     "preservar_mecanismo": 315,
-    "fila_a_revalidar": 28
+    "fila_a_revalidar": 1
   },
   "subjects": {
     "Física": {
@@ -55,8 +55,8 @@
     "Redação": {
       "total": 58,
       "preservar_mecanismo": 0,
-      "achado_tratado": 31,
-      "fila_a_revalidar": 27
+      "achado_tratado": 58,
+      "fila_a_revalidar": 0
     },
     "Filosofia": {
       "total": 35,
@@ -96,8 +96,7 @@
     }
   },
   "batchCounts": {
-    "A1": 1,
-    "R3": 27
+    "A1": 1
   },
   "chapters": [
     {
@@ -6117,19 +6116,24 @@
       "subject": "Redação",
       "artifact": "coletanea-sentidos-i",
       "auditVerdict": "redesenhar",
-      "status": "fila_a_revalidar",
-      "batch": "R3",
+      "status": "achado_tratado",
+      "batch": null,
       "sourceFiles": [
-        "src/lib/writingInstrumentLab.ts",
-        "src/views/visual-instruments/WritingInstrument.tsx",
-        "src/views/visual-instruments/WritingMechanismScenes.tsx"
+        "src/views/visual-instruments/WritingOperations.tsx",
+        "src/views/visual-instruments/LiteratureFoundations.tsx",
+        "src/data/deepSummaryContent.json"
       ],
       "findings": [
         {
           "code": "DECISAO_TEXTUAL",
           "description": "O conteúdo pede comparação de convergência/divergência entre textos da coletânea; fonte A → leitura → texto omite uma segunda fonte e seus sentidos. O desenho deve mostrar o efeito da decisão sobre um exemplo textual concreto."
         }
-      ]
+      ],
+      "resolution": {
+        "delivery": "entrega-q",
+        "evidence": "docs/visual-integral-2026-12-16/entrega-q/README.md",
+        "description": "Redação R3: texto rev 2 com trechos autorais, e oficina com o efeito de cada decisão sobre o trecho (versões, conferência item a item, sequência com parte retirada, notas por competência, corte). Conferência Chromium em 412 configurações a 390 e 1366 px. Aprovação editorial formal não promovida."
+      }
     },
     {
       "id": "summary-redacao-lendo-a-coletanea-a-apreensao-de-sentidos-ii",
@@ -6137,19 +6141,24 @@
       "subject": "Redação",
       "artifact": "coletanea-sentidos-ii",
       "auditVerdict": "redesenhar",
-      "status": "fila_a_revalidar",
-      "batch": "R3",
+      "status": "achado_tratado",
+      "batch": null,
       "sourceFiles": [
-        "src/lib/writingInstrumentLab.ts",
-        "src/views/visual-instruments/WritingInstrument.tsx",
-        "src/views/visual-instruments/WritingMechanismScenes.tsx"
+        "src/views/visual-instruments/WritingOperations.tsx",
+        "src/views/visual-instruments/LiteratureFoundations.tsx",
+        "src/data/deepSummaryContent.json"
       ],
       "findings": [
         {
           "code": "DECISAO_TEXTUAL",
           "description": "O conteúdo pede leitura de gráfico/imagem com fonte, eixo, escala e inferência; três folhas fonte A/leitura/texto não mostram o material não verbal nem distorções de dados. O desenho deve mostrar o efeito da decisão sobre um exemplo textual concreto."
         }
-      ]
+      ],
+      "resolution": {
+        "delivery": "entrega-q",
+        "evidence": "docs/visual-integral-2026-12-16/entrega-q/README.md",
+        "description": "Redação R3: texto rev 2 com trechos autorais, e oficina com o efeito de cada decisão sobre o trecho (versões, conferência item a item, sequência com parte retirada, notas por competência, corte). Conferência Chromium em 412 configurações a 390 e 1366 px. Aprovação editorial formal não promovida."
+      }
     },
     {
       "id": "summary-redacao-lendo-a-coletanea-a-compreensao-e-o-texto-autoral-i",
@@ -6157,19 +6166,24 @@
       "subject": "Redação",
       "artifact": "coletanea-autoria-i",
       "auditVerdict": "redesenhar",
-      "status": "fila_a_revalidar",
-      "batch": "R3",
+      "status": "achado_tratado",
+      "batch": null,
       "sourceFiles": [
-        "src/lib/writingInstrumentLab.ts",
-        "src/views/visual-instruments/WritingInstrument.tsx",
-        "src/views/visual-instruments/WritingMechanismScenes.tsx"
+        "src/views/visual-instruments/WritingOperations.tsx",
+        "src/views/visual-instruments/LiteratureFoundations.tsx",
+        "src/data/deepSummaryContent.json"
       ],
       "findings": [
         {
           "code": "DECISAO_TEXTUAL",
           "description": "O conteúdo pede diferença observável entre copiar, reformular e construir argumento próprio; as três folhas contêm linhas sem palavras a comparar. O desenho deve mostrar o efeito da decisão sobre um exemplo textual concreto."
         }
-      ]
+      ],
+      "resolution": {
+        "delivery": "entrega-q",
+        "evidence": "docs/visual-integral-2026-12-16/entrega-q/README.md",
+        "description": "Redação R3: texto rev 2 com trechos autorais, e oficina com o efeito de cada decisão sobre o trecho (versões, conferência item a item, sequência com parte retirada, notas por competência, corte). Conferência Chromium em 412 configurações a 390 e 1366 px. Aprovação editorial formal não promovida."
+      }
     },
     {
       "id": "summary-redacao-lendo-a-coletanea-a-compreensao-e-o-texto-autoral-ii",
@@ -6177,19 +6191,24 @@
       "subject": "Redação",
       "artifact": "coletanea-autoria-ii",
       "auditVerdict": "redesenhar",
-      "status": "fila_a_revalidar",
-      "batch": "R3",
+      "status": "achado_tratado",
+      "batch": null,
       "sourceFiles": [
-        "src/lib/writingInstrumentLab.ts",
-        "src/views/visual-instruments/WritingInstrument.tsx",
-        "src/views/visual-instruments/WritingMechanismScenes.tsx"
+        "src/views/visual-instruments/WritingOperations.tsx",
+        "src/views/visual-instruments/LiteratureFoundations.tsx",
+        "src/data/deepSummaryContent.json"
       ],
       "findings": [
         {
           "code": "DECISAO_TEXTUAL",
           "description": "O conteúdo pede concordância crítica, ressalva e repertório externo aplicados a trecho real; fonte A/leitura/texto não mostra esse diálogo. O desenho deve mostrar o efeito da decisão sobre um exemplo textual concreto."
         }
-      ]
+      ],
+      "resolution": {
+        "delivery": "entrega-q",
+        "evidence": "docs/visual-integral-2026-12-16/entrega-q/README.md",
+        "description": "Redação R3: texto rev 2 com trechos autorais, e oficina com o efeito de cada decisão sobre o trecho (versões, conferência item a item, sequência com parte retirada, notas por competência, corte). Conferência Chromium em 412 configurações a 390 e 1366 px. Aprovação editorial formal não promovida."
+      }
     },
     {
       "id": "summary-redacao-incrementando-o-repertorio-meio-ambiente",
@@ -6647,19 +6666,24 @@
       "subject": "Redação",
       "artifact": "auditorio",
       "auditVerdict": "redesenhar",
-      "status": "fila_a_revalidar",
-      "batch": "R3",
+      "status": "achado_tratado",
+      "batch": null,
       "sourceFiles": [
-        "src/lib/writingInstrumentLab.ts",
-        "src/views/visual-instruments/WritingInstrument.tsx",
-        "src/views/visual-instruments/WritingMechanismScenes.tsx"
+        "src/views/visual-instruments/WritingOperations.tsx",
+        "src/views/visual-instruments/LiteratureFoundations.tsx",
+        "src/data/deepSummaryContent.json"
       ],
       "findings": [
         {
           "code": "DECISAO_TEXTUAL",
           "description": "O conteúdo pede mudança das razões e pressupostos conforme o auditório; LENTE/conceito → TESE/explicada não representa interlocutor ou adesão. O desenho deve mostrar o efeito da decisão sobre um exemplo textual concreto."
         }
-      ]
+      ],
+      "resolution": {
+        "delivery": "entrega-q",
+        "evidence": "docs/visual-integral-2026-12-16/entrega-q/README.md",
+        "description": "Redação R3: texto rev 2 com trechos autorais, e oficina com o efeito de cada decisão sobre o trecho (versões, conferência item a item, sequência com parte retirada, notas por competência, corte). Conferência Chromium em 412 configurações a 390 e 1366 px. Aprovação editorial formal não promovida."
+      }
     },
     {
       "id": "summary-redacao-argumentacao-quase-logica-e-efeito-de-verdade",
@@ -6667,19 +6691,24 @@
       "subject": "Redação",
       "artifact": "quase-logica",
       "auditVerdict": "ajustar",
-      "status": "fila_a_revalidar",
-      "batch": "R3",
+      "status": "achado_tratado",
+      "batch": null,
       "sourceFiles": [
-        "src/lib/writingInstrumentLab.ts",
-        "src/views/visual-instruments/WritingInstrument.tsx",
-        "src/views/visual-instruments/WritingMechanismScenes.tsx"
+        "src/views/visual-instruments/WritingOperations.tsx",
+        "src/views/visual-instruments/LiteratureFoundations.tsx",
+        "src/data/deepSummaryContent.json"
       ],
       "findings": [
         {
           "code": "DECISAO_TEXTUAL",
           "description": "A cena compara caso A/caso B e diferença de condição decisiva, mecanismo pertinente à falsa equivalência. Falta nomear situações reais e contemplar o efeito de verdade por contradição, transitividade ou comparação indicado na fonte; a equivalência gráfica corrigida não prova igualdade absoluta."
         }
-      ]
+      ],
+      "resolution": {
+        "delivery": "entrega-q",
+        "evidence": "docs/visual-integral-2026-12-16/entrega-q/README.md",
+        "description": "Redação R3: texto rev 2 com trechos autorais, e oficina com o efeito de cada decisão sobre o trecho (versões, conferência item a item, sequência com parte retirada, notas por competência, corte). Conferência Chromium em 412 configurações a 390 e 1366 px. Aprovação editorial formal não promovida."
+      }
     },
     {
       "id": "summary-redacao-argumentacao-e-coerencia-interna",
@@ -6687,19 +6716,24 @@
       "subject": "Redação",
       "artifact": "coerencia-interna",
       "auditVerdict": "ajustar",
-      "status": "fila_a_revalidar",
-      "batch": "R3",
+      "status": "achado_tratado",
+      "batch": null,
       "sourceFiles": [
-        "src/lib/writingInstrumentLab.ts",
-        "src/views/visual-instruments/WritingInstrument.tsx",
-        "src/views/visual-instruments/WritingMechanismScenes.tsx"
+        "src/views/visual-instruments/WritingOperations.tsx",
+        "src/views/visual-instruments/LiteratureFoundations.tsx",
+        "src/data/deepSummaryContent.json"
       ],
       "findings": [
         {
           "code": "DECISAO_TEXTUAL",
           "description": "A cena específica causa/consequência/resposta mostra consequência ausente, salto e solução desconectada, representando uma falha real de coerência interna. A fonte define estados corrigidos com elos. Preservar o mecanismo e acrescentar o trecho completo antes/depois que confirme ausência de contradição e derivação da solução."
         }
-      ]
+      ],
+      "resolution": {
+        "delivery": "entrega-q",
+        "evidence": "docs/visual-integral-2026-12-16/entrega-q/README.md",
+        "description": "Redação R3: texto rev 2 com trechos autorais, e oficina com o efeito de cada decisão sobre o trecho (versões, conferência item a item, sequência com parte retirada, notas por competência, corte). Conferência Chromium em 412 configurações a 390 e 1366 px. Aprovação editorial formal não promovida."
+      }
     },
     {
       "id": "summary-redacao-argumentacao-e-coerencia-externa",
@@ -6707,19 +6741,24 @@
       "subject": "Redação",
       "artifact": "coerencia-externa",
       "auditVerdict": "redesenhar",
-      "status": "fila_a_revalidar",
-      "batch": "R3",
+      "status": "achado_tratado",
+      "batch": null,
       "sourceFiles": [
-        "src/lib/writingInstrumentLab.ts",
-        "src/views/visual-instruments/WritingInstrument.tsx",
-        "src/views/visual-instruments/WritingMechanismScenes.tsx"
+        "src/views/visual-instruments/WritingOperations.tsx",
+        "src/views/visual-instruments/LiteratureFoundations.tsx",
+        "src/data/deepSummaryContent.json"
       ],
       "findings": [
         {
           "code": "DECISAO_TEXTUAL",
           "description": "O conteúdo pede checagem de afirmação factual/repertório/proposta contra realidade e fonte; fonte A/leitura/texto não desenha confronto entre afirmação e evidência externa. O desenho deve mostrar o efeito da decisão sobre um exemplo textual concreto."
         }
-      ]
+      ],
+      "resolution": {
+        "delivery": "entrega-q",
+        "evidence": "docs/visual-integral-2026-12-16/entrega-q/README.md",
+        "description": "Redação R3: texto rev 2 com trechos autorais, e oficina com o efeito de cada decisão sobre o trecho (versões, conferência item a item, sequência com parte retirada, notas por competência, corte). Conferência Chromium em 412 configurações a 390 e 1366 px. Aprovação editorial formal não promovida."
+      }
     },
     {
       "id": "summary-redacao-recursos-argumentativos-dados-numericos-e-exemplos",
@@ -6727,19 +6766,24 @@
       "subject": "Redação",
       "artifact": "dados-exemplos",
       "auditVerdict": "redesenhar",
-      "status": "fila_a_revalidar",
-      "batch": "R3",
+      "status": "achado_tratado",
+      "batch": null,
       "sourceFiles": [
-        "src/lib/writingInstrumentLab.ts",
-        "src/views/visual-instruments/WritingInstrument.tsx",
-        "src/views/visual-instruments/WritingMechanismScenes.tsx"
+        "src/views/visual-instruments/WritingOperations.tsx",
+        "src/views/visual-instruments/LiteratureFoundations.tsx",
+        "src/data/deepSummaryContent.json"
       ],
       "findings": [
         {
           "code": "DECISAO_TEXTUAL",
           "description": "O conteúdo pede dado com fonte/unidade/contexto → leitura → sustentação da tese; fonte A/leitura/texto com linhas não permite observar a estatística nem sua análise. O desenho deve mostrar o efeito da decisão sobre um exemplo textual concreto."
         }
-      ]
+      ],
+      "resolution": {
+        "delivery": "entrega-q",
+        "evidence": "docs/visual-integral-2026-12-16/entrega-q/README.md",
+        "description": "Redação R3: texto rev 2 com trechos autorais, e oficina com o efeito de cada decisão sobre o trecho (versões, conferência item a item, sequência com parte retirada, notas por competência, corte). Conferência Chromium em 412 configurações a 390 e 1366 px. Aprovação editorial formal não promovida."
+      }
     },
     {
       "id": "summary-redacao-recursos-argumentativos-vozes-prestigiadas",
@@ -6747,19 +6791,24 @@
       "subject": "Redação",
       "artifact": "vozes-prestigiadas",
       "auditVerdict": "redesenhar",
-      "status": "fila_a_revalidar",
-      "batch": "R3",
+      "status": "achado_tratado",
+      "batch": null,
       "sourceFiles": [
-        "src/lib/writingInstrumentLab.ts",
-        "src/views/visual-instruments/WritingInstrument.tsx",
-        "src/views/visual-instruments/WritingMechanismScenes.tsx"
+        "src/views/visual-instruments/WritingOperations.tsx",
+        "src/views/visual-instruments/LiteratureFoundations.tsx",
+        "src/data/deepSummaryContent.json"
       ],
       "findings": [
         {
           "code": "DECISAO_TEXTUAL",
           "description": "O conteúdo pede citação de autoridade pertinente seguida de explicação; LENTE→TESE não traz autor/ideia/argumento que demonstre o uso adequado. O desenho deve mostrar o efeito da decisão sobre um exemplo textual concreto."
         }
-      ]
+      ],
+      "resolution": {
+        "delivery": "entrega-q",
+        "evidence": "docs/visual-integral-2026-12-16/entrega-q/README.md",
+        "description": "Redação R3: texto rev 2 com trechos autorais, e oficina com o efeito de cada decisão sobre o trecho (versões, conferência item a item, sequência com parte retirada, notas por competência, corte). Conferência Chromium em 412 configurações a 390 e 1366 px. Aprovação editorial formal não promovida."
+      }
     },
     {
       "id": "summary-redacao-ressalvando-o-ponto-de-vista-contrario",
@@ -6767,19 +6816,24 @@
       "subject": "Redação",
       "artifact": "ressalva",
       "auditVerdict": "ajustar",
-      "status": "fila_a_revalidar",
-      "batch": "R3",
+      "status": "achado_tratado",
+      "batch": null,
       "sourceFiles": [
-        "src/lib/writingInstrumentLab.ts",
-        "src/views/visual-instruments/WritingInstrument.tsx",
-        "src/views/visual-instruments/WritingMechanismScenes.tsx"
+        "src/views/visual-instruments/WritingOperations.tsx",
+        "src/views/visual-instruments/LiteratureFoundations.tsx",
+        "src/data/deepSummaryContent.json"
       ],
       "findings": [
         {
           "code": "DECISAO_TEXTUAL",
           "description": "A gangorra mostra a concessão “embora haja avanços” sem retorno à tese, e a fonte prevê “mas a barreira continua” como contrapeso. A metáfora distingue concessão de abandono da tese. Preservar e acrescentar período completo antes/depois para verificar a precisão da ressalva."
         }
-      ]
+      ],
+      "resolution": {
+        "delivery": "entrega-q",
+        "evidence": "docs/visual-integral-2026-12-16/entrega-q/README.md",
+        "description": "Redação R3: texto rev 2 com trechos autorais, e oficina com o efeito de cada decisão sobre o trecho (versões, conferência item a item, sequência com parte retirada, notas por competência, corte). Conferência Chromium em 412 configurações a 390 e 1366 px. Aprovação editorial formal não promovida."
+      }
     },
     {
       "id": "summary-redacao-refutando-o-ponto-contrario",
@@ -6787,19 +6841,24 @@
       "subject": "Redação",
       "artifact": "refutacao",
       "auditVerdict": "ajustar",
-      "status": "fila_a_revalidar",
-      "batch": "R3",
+      "status": "achado_tratado",
+      "batch": null,
       "sourceFiles": [
-        "src/lib/writingInstrumentLab.ts",
-        "src/views/visual-instruments/WritingInstrument.tsx",
-        "src/views/visual-instruments/WritingMechanismScenes.tsx"
+        "src/views/visual-instruments/WritingOperations.tsx",
+        "src/views/visual-instruments/LiteratureFoundations.tsx",
+        "src/data/deepSummaryContent.json"
       ],
       "findings": [
         {
           "code": "DECISAO_TEXTUAL",
           "description": "Contraponto→premissa e carimbo “está errado” distinguem discordância de razão demonstrada; a fonte prevê critério que rompe a premissa. Preservar este mecanismo específico e mostrar os enunciados completos da objeção e refutação com evidência."
         }
-      ]
+      ],
+      "resolution": {
+        "delivery": "entrega-q",
+        "evidence": "docs/visual-integral-2026-12-16/entrega-q/README.md",
+        "description": "Redação R3: texto rev 2 com trechos autorais, e oficina com o efeito de cada decisão sobre o trecho (versões, conferência item a item, sequência com parte retirada, notas por competência, corte). Conferência Chromium em 412 configurações a 390 e 1366 px. Aprovação editorial formal não promovida."
+      }
     },
     {
       "id": "summary-redacao-recursos-argumentativos-interdiscursividade-e-intertextualidade",
@@ -6807,19 +6866,24 @@
       "subject": "Redação",
       "artifact": "interdiscursividade",
       "auditVerdict": "redesenhar",
-      "status": "fila_a_revalidar",
-      "batch": "R3",
+      "status": "achado_tratado",
+      "batch": null,
       "sourceFiles": [
-        "src/lib/writingInstrumentLab.ts",
-        "src/views/visual-instruments/WritingInstrument.tsx",
-        "src/views/visual-instruments/WritingMechanismScenes.tsx"
+        "src/views/visual-instruments/WritingOperations.tsx",
+        "src/views/visual-instruments/LiteratureFoundations.tsx",
+        "src/data/deepSummaryContent.json"
       ],
       "findings": [
         {
           "code": "DECISAO_TEXTUAL",
           "description": "O conteúdo pede trechos ou discursos retomados e transformação do sentido; as folhas genéricas fonte A/leitura/texto não contêm enunciados reconhecíveis. O desenho deve mostrar o efeito da decisão sobre um exemplo textual concreto."
         }
-      ]
+      ],
+      "resolution": {
+        "delivery": "entrega-q",
+        "evidence": "docs/visual-integral-2026-12-16/entrega-q/README.md",
+        "description": "Redação R3: texto rev 2 com trechos autorais, e oficina com o efeito de cada decisão sobre o trecho (versões, conferência item a item, sequência com parte retirada, notas por competência, corte). Conferência Chromium em 412 configurações a 390 e 1366 px. Aprovação editorial formal não promovida."
+      }
     },
     {
       "id": "summary-redacao-recursos-argumentativos-temas-de-redacao-ja-analisados",
@@ -6827,19 +6891,24 @@
       "subject": "Redação",
       "artifact": "temas-analisados",
       "auditVerdict": "redesenhar",
-      "status": "fila_a_revalidar",
-      "batch": "R3",
+      "status": "achado_tratado",
+      "batch": null,
       "sourceFiles": [
-        "src/lib/writingInstrumentLab.ts",
-        "src/views/visual-instruments/WritingInstrument.tsx",
-        "src/views/visual-instruments/WritingMechanismScenes.tsx"
+        "src/views/visual-instruments/WritingOperations.tsx",
+        "src/views/visual-instruments/LiteratureFoundations.tsx",
+        "src/data/deepSummaryContent.json"
       ],
       "findings": [
         {
           "code": "DECISAO_TEXTUAL",
           "description": "O conteúdo pede transposição com ajuste entre duas propostas; LENTE→TESE não representa os dois temas nem a diferença de recorte. O desenho deve mostrar o efeito da decisão sobre um exemplo textual concreto."
         }
-      ]
+      ],
+      "resolution": {
+        "delivery": "entrega-q",
+        "evidence": "docs/visual-integral-2026-12-16/entrega-q/README.md",
+        "description": "Redação R3: texto rev 2 com trechos autorais, e oficina com o efeito de cada decisão sobre o trecho (versões, conferência item a item, sequência com parte retirada, notas por competência, corte). Conferência Chromium em 412 configurações a 390 e 1366 px. Aprovação editorial formal não promovida."
+      }
     },
     {
       "id": "summary-redacao-recursos-argumentativos-fatos-da-atualidade",
@@ -6847,19 +6916,24 @@
       "subject": "Redação",
       "artifact": "fatos-atualidade",
       "auditVerdict": "redesenhar",
-      "status": "fila_a_revalidar",
-      "batch": "R3",
+      "status": "achado_tratado",
+      "batch": null,
       "sourceFiles": [
-        "src/lib/writingInstrumentLab.ts",
-        "src/views/visual-instruments/WritingInstrument.tsx",
-        "src/views/visual-instruments/WritingMechanismScenes.tsx"
+        "src/views/visual-instruments/WritingOperations.tsx",
+        "src/views/visual-instruments/LiteratureFoundations.tsx",
+        "src/data/deepSummaryContent.json"
       ],
       "findings": [
         {
           "code": "DECISAO_TEXTUAL",
           "description": "O conteúdo pede evento datado, fonte verificada e relação com tese; fonte A/leitura/texto não desenha o evento ou a checagem. O desenho deve mostrar o efeito da decisão sobre um exemplo textual concreto."
         }
-      ]
+      ],
+      "resolution": {
+        "delivery": "entrega-q",
+        "evidence": "docs/visual-integral-2026-12-16/entrega-q/README.md",
+        "description": "Redação R3: texto rev 2 com trechos autorais, e oficina com o efeito de cada decisão sobre o trecho (versões, conferência item a item, sequência com parte retirada, notas por competência, corte). Conferência Chromium em 412 configurações a 390 e 1366 px. Aprovação editorial formal não promovida."
+      }
     },
     {
       "id": "summary-redacao-recursos-argumentativos-multiplos-dominios-do-saber",
@@ -6867,19 +6941,24 @@
       "subject": "Redação",
       "artifact": "multiplos-dominios",
       "auditVerdict": "redesenhar",
-      "status": "fila_a_revalidar",
-      "batch": "R3",
+      "status": "achado_tratado",
+      "batch": null,
       "sourceFiles": [
-        "src/lib/writingInstrumentLab.ts",
-        "src/views/visual-instruments/WritingInstrument.tsx",
-        "src/views/visual-instruments/WritingMechanismScenes.tsx"
+        "src/views/visual-instruments/WritingOperations.tsx",
+        "src/views/visual-instruments/LiteratureFoundations.tsx",
+        "src/data/deepSummaryContent.json"
       ],
       "findings": [
         {
           "code": "DECISAO_TEXTUAL",
           "description": "O conteúdo pede articulação de duas áreas em uma explicação comum; LENTE→TESE única não mostra domínios ou vínculo entre eles. O desenho deve mostrar o efeito da decisão sobre um exemplo textual concreto."
         }
-      ]
+      ],
+      "resolution": {
+        "delivery": "entrega-q",
+        "evidence": "docs/visual-integral-2026-12-16/entrega-q/README.md",
+        "description": "Redação R3: texto rev 2 com trechos autorais, e oficina com o efeito de cada decisão sobre o trecho (versões, conferência item a item, sequência com parte retirada, notas por competência, corte). Conferência Chromium em 412 configurações a 390 e 1366 px. Aprovação editorial formal não promovida."
+      }
     },
     {
       "id": "summary-redacao-conclusao-por-sintese-ou-retomada-da-tese",
@@ -6937,19 +7016,24 @@
       "subject": "Redação",
       "artifact": "intervencao-atores",
       "auditVerdict": "ajustar",
-      "status": "fila_a_revalidar",
-      "batch": "R3",
+      "status": "achado_tratado",
+      "batch": null,
       "sourceFiles": [
-        "src/lib/writingInstrumentLab.ts",
-        "src/views/visual-instruments/WritingInstrument.tsx",
-        "src/views/visual-instruments/WritingMechanismScenes.tsx"
+        "src/views/visual-instruments/WritingOperations.tsx",
+        "src/views/visual-instruments/LiteratureFoundations.tsx",
+        "src/data/deepSummaryContent.json"
       ],
       "findings": [
         {
           "code": "DECISAO_TEXTUAL",
           "description": "A cadeia agente/ação/meio/finalidade evidencia “a sociedade” como agente vago e prevê escola+rede local como agente capaz. Preservar a distinção e explicitar competência institucional/corresponsabilidade em exemplo completo, incluindo detalhamento quando aplicável."
         }
-      ]
+      ],
+      "resolution": {
+        "delivery": "entrega-q",
+        "evidence": "docs/visual-integral-2026-12-16/entrega-q/README.md",
+        "description": "Redação R3: texto rev 2 com trechos autorais, e oficina com o efeito de cada decisão sobre o trecho (versões, conferência item a item, sequência com parte retirada, notas por competência, corte). Conferência Chromium em 412 configurações a 390 e 1366 px. Aprovação editorial formal não promovida."
+      }
     },
     {
       "id": "summary-redacao-proposta-de-intervencao-viabilizacao-e-inovacao",
@@ -6957,19 +7041,24 @@
       "subject": "Redação",
       "artifact": "intervencao-viabilidade",
       "auditVerdict": "ajustar",
-      "status": "fila_a_revalidar",
-      "batch": "R3",
+      "status": "achado_tratado",
+      "batch": null,
       "sourceFiles": [
-        "src/lib/writingInstrumentLab.ts",
-        "src/views/visual-instruments/WritingInstrument.tsx",
-        "src/views/visual-instruments/WritingMechanismScenes.tsx"
+        "src/views/visual-instruments/WritingOperations.tsx",
+        "src/views/visual-instruments/LiteratureFoundations.tsx",
+        "src/data/deepSummaryContent.json"
       ],
       "findings": [
         {
           "code": "DECISAO_TEXTUAL",
           "description": "A cena mostra agente/ação/meio/finalidade e meio ausente; o capítulo e o laboratório exigem cinco elementos incluindo detalhamento. Completar o quinto elemento e tornar recursos e capacidade de execução observáveis."
         }
-      ]
+      ],
+      "resolution": {
+        "delivery": "entrega-q",
+        "evidence": "docs/visual-integral-2026-12-16/entrega-q/README.md",
+        "description": "Redação R3: texto rev 2 com trechos autorais, e oficina com o efeito de cada decisão sobre o trecho (versões, conferência item a item, sequência com parte retirada, notas por competência, corte). Conferência Chromium em 412 configurações a 390 e 1366 px. Aprovação editorial formal não promovida."
+      }
     },
     {
       "id": "summary-redacao-proposta-de-intervencao-coerencia-argumentativa",
@@ -6977,19 +7066,24 @@
       "subject": "Redação",
       "artifact": "intervencao-coerencia",
       "auditVerdict": "ajustar",
-      "status": "fila_a_revalidar",
-      "batch": "R3",
+      "status": "achado_tratado",
+      "batch": null,
       "sourceFiles": [
-        "src/lib/writingInstrumentLab.ts",
-        "src/views/visual-instruments/WritingInstrument.tsx",
-        "src/views/visual-instruments/WritingMechanismScenes.tsx"
+        "src/views/visual-instruments/WritingOperations.tsx",
+        "src/views/visual-instruments/LiteratureFoundations.tsx",
+        "src/data/deepSummaryContent.json"
       ],
       "findings": [
         {
           "code": "DECISAO_TEXTUAL",
           "description": "A causa “falta de acesso” é ligada a uma cadeia com ação “campanha”, tornando observável o desvio entre problema e solução; a fonte prevê mudança para remover a barreira. Preservar e acrescentar exemplo textual onde a ação enfrenta precisamente a causa argumentada."
         }
-      ]
+      ],
+      "resolution": {
+        "delivery": "entrega-q",
+        "evidence": "docs/visual-integral-2026-12-16/entrega-q/README.md",
+        "description": "Redação R3: texto rev 2 com trechos autorais, e oficina com o efeito de cada decisão sobre o trecho (versões, conferência item a item, sequência com parte retirada, notas por competência, corte). Conferência Chromium em 412 configurações a 390 e 1366 px. Aprovação editorial formal não promovida."
+      }
     },
     {
       "id": "summary-redacao-proposta-de-intervencao-respeito-aos-direitos-humanos",
@@ -6997,19 +7091,24 @@
       "subject": "Redação",
       "artifact": "intervencao-direitos",
       "auditVerdict": "ajustar",
-      "status": "fila_a_revalidar",
-      "batch": "R3",
+      "status": "achado_tratado",
+      "batch": null,
       "sourceFiles": [
-        "src/lib/writingInstrumentLab.ts",
-        "src/views/visual-instruments/WritingInstrument.tsx",
-        "src/views/visual-instruments/WritingMechanismScenes.tsx"
+        "src/views/visual-instruments/WritingOperations.tsx",
+        "src/views/visual-instruments/LiteratureFoundations.tsx",
+        "src/data/deepSummaryContent.json"
       ],
       "findings": [
         {
           "code": "DECISAO_TEXTUAL",
           "description": "A linha de dignidade/liberdade e o meio que sai dela (“restringe um grupo”) tornam a violação observável. A fonte prevê meio inclusivo dentro do limite. Preservar o mecanismo e acrescentar caso concreto com titulares e direitos afetados, para a decisão não depender apenas de caixas abstratas."
         }
-      ]
+      ],
+      "resolution": {
+        "delivery": "entrega-q",
+        "evidence": "docs/visual-integral-2026-12-16/entrega-q/README.md",
+        "description": "Redação R3: texto rev 2 com trechos autorais, e oficina com o efeito de cada decisão sobre o trecho (versões, conferência item a item, sequência com parte retirada, notas por competência, corte). Conferência Chromium em 412 configurações a 390 e 1366 px. Aprovação editorial formal não promovida."
+      }
     },
     {
       "id": "summary-redacao-recursos-de-coesao-referencial-no-texto-dissertativo",
@@ -7017,19 +7116,24 @@
       "subject": "Redação",
       "artifact": "coesao-referencial",
       "auditVerdict": "redesenhar",
-      "status": "fila_a_revalidar",
-      "batch": "R3",
+      "status": "achado_tratado",
+      "batch": null,
       "sourceFiles": [
-        "src/lib/writingInstrumentLab.ts",
-        "src/views/visual-instruments/WritingInstrument.tsx",
-        "src/views/visual-instruments/WritingMechanismScenes.tsx"
+        "src/views/visual-instruments/WritingOperations.tsx",
+        "src/views/visual-instruments/LiteratureFoundations.tsx",
+        "src/data/deepSummaryContent.json"
       ],
       "findings": [
         {
           "code": "DECISAO_TEXTUAL",
           "description": "O conteúdo pede antecedente ligado a pronome/sinônimo/elipse e ambiguidade resolvida; fonte A/leitura/texto não mostra nenhum antecedente ou elo referencial. O desenho deve mostrar o efeito da decisão sobre um exemplo textual concreto."
         }
-      ]
+      ],
+      "resolution": {
+        "delivery": "entrega-q",
+        "evidence": "docs/visual-integral-2026-12-16/entrega-q/README.md",
+        "description": "Redação R3: texto rev 2 com trechos autorais, e oficina com o efeito de cada decisão sobre o trecho (versões, conferência item a item, sequência com parte retirada, notas por competência, corte). Conferência Chromium em 412 configurações a 390 e 1366 px. Aprovação editorial formal não promovida."
+      }
     },
     {
       "id": "summary-redacao-recursos-de-coesao-sequencial-no-texto-dissertativo",
@@ -7037,19 +7141,24 @@
       "subject": "Redação",
       "artifact": "coesao-sequencial",
       "auditVerdict": "redesenhar",
-      "status": "fila_a_revalidar",
-      "batch": "R3",
+      "status": "achado_tratado",
+      "batch": null,
       "sourceFiles": [
-        "src/lib/writingInstrumentLab.ts",
-        "src/views/visual-instruments/WritingInstrument.tsx",
-        "src/views/visual-instruments/WritingMechanismScenes.tsx"
+        "src/views/visual-instruments/WritingOperations.tsx",
+        "src/views/visual-instruments/LiteratureFoundations.tsx",
+        "src/data/deepSummaryContent.json"
       ],
       "findings": [
         {
           "code": "DECISAO_TEXTUAL",
           "description": "O conteúdo pede troca de conectivo alterando causa/consequência/contraste no período; fonte A/leitura/texto não mostra conectivo ou duas proposições ligadas. O desenho deve mostrar o efeito da decisão sobre um exemplo textual concreto."
         }
-      ]
+      ],
+      "resolution": {
+        "delivery": "entrega-q",
+        "evidence": "docs/visual-integral-2026-12-16/entrega-q/README.md",
+        "description": "Redação R3: texto rev 2 com trechos autorais, e oficina com o efeito de cada decisão sobre o trecho (versões, conferência item a item, sequência com parte retirada, notas por competência, corte). Conferência Chromium em 412 configurações a 390 e 1366 px. Aprovação editorial formal não promovida."
+      }
     },
     {
       "id": "summary-redacao-coesao-no-texto-dissertativo-analise-de-problemas",
@@ -7057,19 +7166,24 @@
       "subject": "Redação",
       "artifact": "coesao-problemas",
       "auditVerdict": "redesenhar",
-      "status": "fila_a_revalidar",
-      "batch": "R3",
+      "status": "achado_tratado",
+      "batch": null,
       "sourceFiles": [
-        "src/lib/writingInstrumentLab.ts",
-        "src/views/visual-instruments/WritingInstrument.tsx",
-        "src/views/visual-instruments/WritingMechanismScenes.tsx"
+        "src/views/visual-instruments/WritingOperations.tsx",
+        "src/views/visual-instruments/LiteratureFoundations.tsx",
+        "src/data/deepSummaryContent.json"
       ],
       "findings": [
         {
           "code": "DECISAO_TEXTUAL",
           "description": "O conteúdo pede diagnóstico e correção de referência ambígua ou relação lógica inadequada; fonte A/leitura/texto não torna o problema textual observável. O desenho deve mostrar o efeito da decisão sobre um exemplo textual concreto."
         }
-      ]
+      ],
+      "resolution": {
+        "delivery": "entrega-q",
+        "evidence": "docs/visual-integral-2026-12-16/entrega-q/README.md",
+        "description": "Redação R3: texto rev 2 com trechos autorais, e oficina com o efeito de cada decisão sobre o trecho (versões, conferência item a item, sequência com parte retirada, notas por competência, corte). Conferência Chromium em 412 configurações a 390 e 1366 px. Aprovação editorial formal não promovida."
+      }
     },
     {
       "id": "summary-redacao-recursos-linguisticos-norma-clareza-e-expressividade",
@@ -7077,19 +7191,24 @@
       "subject": "Redação",
       "artifact": "linguagem-clareza",
       "auditVerdict": "ajustar",
-      "status": "fila_a_revalidar",
-      "batch": "R3",
+      "status": "achado_tratado",
+      "batch": null,
       "sourceFiles": [
-        "src/lib/writingInstrumentLab.ts",
-        "src/views/visual-instruments/WritingInstrument.tsx",
-        "src/views/visual-instruments/WritingMechanismScenes.tsx"
+        "src/views/visual-instruments/WritingOperations.tsx",
+        "src/views/visual-instruments/LiteratureFoundations.tsx",
+        "src/data/deepSummaryContent.json"
       ],
       "findings": [
         {
           "code": "DECISAO_TEXTUAL",
           "description": "Caixas encaixadas tornam a complexidade visível e a fonte prevê duas unidades com sujeito/relação/complemento. Falta exibir o período original e reescrito para verificar norma, clareza e expressividade, pois trocar caixas não demonstra a alteração do sentido textual."
         }
-      ]
+      ],
+      "resolution": {
+        "delivery": "entrega-q",
+        "evidence": "docs/visual-integral-2026-12-16/entrega-q/README.md",
+        "description": "Redação R3: texto rev 2 com trechos autorais, e oficina com o efeito de cada decisão sobre o trecho (versões, conferência item a item, sequência com parte retirada, notas por competência, corte). Conferência Chromium em 412 configurações a 390 e 1366 px. Aprovação editorial formal não promovida."
+      }
     },
     {
       "id": "summary-redacao-os-direitos-humanos-de-1-geracao-direitos-individuais",
@@ -7097,19 +7216,24 @@
       "subject": "Redação",
       "artifact": "direitos-1",
       "auditVerdict": "ajustar",
-      "status": "fila_a_revalidar",
-      "batch": "R3",
+      "status": "achado_tratado",
+      "batch": null,
       "sourceFiles": [
-        "src/lib/writingInstrumentLab.ts",
-        "src/views/visual-instruments/WritingInstrument.tsx",
-        "src/views/visual-instruments/WritingMechanismScenes.tsx"
+        "src/views/visual-instruments/WritingOperations.tsx",
+        "src/views/visual-instruments/LiteratureFoundations.tsx",
+        "src/data/deepSummaryContent.json"
       ],
       "findings": [
         {
           "code": "DECISAO_TEXTUAL",
           "description": "A cena específica organiza titular/garantia ou poder público/participação/grupo, correspondendo a O que são; Caráter negativo; Uso em redação; porém o estado inicial só apresenta a lacuna. Expandir com caso concreto e distinguir as gerações e seus titulares/obrigações em comparação visual, sem resumir saúde e ambiente no mesmo grupo."
         }
-      ]
+      ],
+      "resolution": {
+        "delivery": "entrega-q",
+        "evidence": "docs/visual-integral-2026-12-16/entrega-q/README.md",
+        "description": "Redação R3: texto rev 2 com trechos autorais, e oficina com o efeito de cada decisão sobre o trecho (versões, conferência item a item, sequência com parte retirada, notas por competência, corte). Conferência Chromium em 412 configurações a 390 e 1366 px. Aprovação editorial formal não promovida."
+      }
     },
     {
       "id": "summary-redacao-os-direitos-humanos-de-2-e-3-geracao-direitos-sociais-coletivos-e-difusos",
@@ -7117,19 +7241,24 @@
       "subject": "Redação",
       "artifact": "direitos-23",
       "auditVerdict": "ajustar",
-      "status": "fila_a_revalidar",
-      "batch": "R3",
+      "status": "achado_tratado",
+      "batch": null,
       "sourceFiles": [
-        "src/lib/writingInstrumentLab.ts",
-        "src/views/visual-instruments/WritingInstrument.tsx",
-        "src/views/visual-instruments/WritingMechanismScenes.tsx"
+        "src/views/visual-instruments/WritingOperations.tsx",
+        "src/views/visual-instruments/LiteratureFoundations.tsx",
+        "src/data/deepSummaryContent.json"
       ],
       "findings": [
         {
           "code": "DECISAO_TEXTUAL",
           "description": "A cena específica organiza titular/garantia ou poder público/participação/grupo, correspondendo a Segunda geração; Terceira geração; Uso em redação; porém o estado inicial só apresenta a lacuna. Expandir com caso concreto e distinguir as gerações e seus titulares/obrigações em comparação visual, sem resumir saúde e ambiente no mesmo grupo."
         }
-      ]
+      ],
+      "resolution": {
+        "delivery": "entrega-q",
+        "evidence": "docs/visual-integral-2026-12-16/entrega-q/README.md",
+        "description": "Redação R3: texto rev 2 com trechos autorais, e oficina com o efeito de cada decisão sobre o trecho (versões, conferência item a item, sequência com parte retirada, notas por competência, corte). Conferência Chromium em 412 configurações a 390 e 1366 px. Aprovação editorial formal não promovida."
+      }
     },
     {
       "id": "summary-redacao-redacoes-nota-1000-trunfos-a-inspirar",
@@ -7162,19 +7291,24 @@
       "subject": "Redação",
       "artifact": "redacao-midia",
       "auditVerdict": "redesenhar",
-      "status": "fila_a_revalidar",
-      "batch": "R3",
+      "status": "achado_tratado",
+      "batch": null,
       "sourceFiles": [
-        "src/lib/writingInstrumentLab.ts",
-        "src/views/visual-instruments/WritingInstrument.tsx",
-        "src/views/visual-instruments/WritingMechanismScenes.tsx"
+        "src/views/visual-instruments/WritingOperations.tsx",
+        "src/views/visual-instruments/LiteratureFoundations.tsx",
+        "src/data/deepSummaryContent.json"
       ],
       "findings": [
         {
           "code": "DECISAO_TEXTUAL",
           "description": "O conteúdo pede trecho original, comentário de correção e versão revista; fonte A/leitura/texto não mostra edição ou ganho de sentido. O desenho deve mostrar o efeito da decisão sobre um exemplo textual concreto."
         }
-      ]
+      ],
+      "resolution": {
+        "delivery": "entrega-q",
+        "evidence": "docs/visual-integral-2026-12-16/entrega-q/README.md",
+        "description": "Redação R3: texto rev 2 com trechos autorais, e oficina com o efeito de cada decisão sobre o trecho (versões, conferência item a item, sequência com parte retirada, notas por competência, corte). Conferência Chromium em 412 configurações a 390 e 1366 px. Aprovação editorial formal não promovida."
+      }
     },
     {
       "id": "summary-filosofia-o-nascimento-da-filosofia-do-mito-ao-logos",
@@ -11115,175 +11249,10 @@
   "editorial": {
     "source": "src/data/deepSummaryContent.json",
     "total": 612,
-    "revision2": 504,
-    "pending": 27,
-    "counts": {
-      "Redação": 27
-    },
-    "chapters": [
-      {
-        "subject": "Redação",
-        "topic": "Argumentação Quase-Lógica e Efeito de Verdade",
-        "id": "summary-redacao-argumentacao-quase-logica-e-efeito-de-verdade",
-        "batch": "R3"
-      },
-      {
-        "subject": "Redação",
-        "topic": "Argumentação e Coerência Externa",
-        "id": "summary-redacao-argumentacao-e-coerencia-externa",
-        "batch": "R3"
-      },
-      {
-        "subject": "Redação",
-        "topic": "Argumentação e Coerência Interna",
-        "id": "summary-redacao-argumentacao-e-coerencia-interna",
-        "batch": "R3"
-      },
-      {
-        "subject": "Redação",
-        "topic": "Argumentação: Auditório Particular e Universal",
-        "id": "summary-redacao-argumentacao-auditorio-particular-e-universal",
-        "batch": "R3"
-      },
-      {
-        "subject": "Redação",
-        "topic": "Coesão no Texto Dissertativo: Análise de Problemas",
-        "id": "summary-redacao-coesao-no-texto-dissertativo-analise-de-problemas",
-        "batch": "R3"
-      },
-      {
-        "subject": "Redação",
-        "topic": "Lendo a Coletânea: a Apreensão de Sentidos I",
-        "id": "summary-redacao-lendo-a-coletanea-a-apreensao-de-sentidos-i",
-        "batch": "R3"
-      },
-      {
-        "subject": "Redação",
-        "topic": "Lendo a Coletânea: a Apreensão de Sentidos II",
-        "id": "summary-redacao-lendo-a-coletanea-a-apreensao-de-sentidos-ii",
-        "batch": "R3"
-      },
-      {
-        "subject": "Redação",
-        "topic": "Lendo a Coletânea: a Compreensão e o Texto Autoral I",
-        "id": "summary-redacao-lendo-a-coletanea-a-compreensao-e-o-texto-autoral-i",
-        "batch": "R3"
-      },
-      {
-        "subject": "Redação",
-        "topic": "Lendo a Coletânea: a Compreensão e o Texto Autoral II",
-        "id": "summary-redacao-lendo-a-coletanea-a-compreensao-e-o-texto-autoral-ii",
-        "batch": "R3"
-      },
-      {
-        "subject": "Redação",
-        "topic": "Os Direitos Humanos de 1ª Geração: Direitos Individuais",
-        "id": "summary-redacao-os-direitos-humanos-de-1-geracao-direitos-individuais",
-        "batch": "R3"
-      },
-      {
-        "subject": "Redação",
-        "topic": "Os Direitos Humanos de 2ª e 3ª Geração: Direitos Sociais, Coletivos e Difusos",
-        "id": "summary-redacao-os-direitos-humanos-de-2-e-3-geracao-direitos-sociais-coletivos-e-difusos",
-        "batch": "R3"
-      },
-      {
-        "subject": "Redação",
-        "topic": "Proposta de Intervenção: Atores Sociais e Cidadania",
-        "id": "summary-redacao-proposta-de-intervencao-atores-sociais-e-cidadania",
-        "batch": "R3"
-      },
-      {
-        "subject": "Redação",
-        "topic": "Proposta de Intervenção: Coerência Argumentativa",
-        "id": "summary-redacao-proposta-de-intervencao-coerencia-argumentativa",
-        "batch": "R3"
-      },
-      {
-        "subject": "Redação",
-        "topic": "Proposta de Intervenção: Respeito aos Direitos Humanos",
-        "id": "summary-redacao-proposta-de-intervencao-respeito-aos-direitos-humanos",
-        "batch": "R3"
-      },
-      {
-        "subject": "Redação",
-        "topic": "Proposta de Intervenção: Viabilização e Inovação",
-        "id": "summary-redacao-proposta-de-intervencao-viabilizacao-e-inovacao",
-        "batch": "R3"
-      },
-      {
-        "subject": "Redação",
-        "topic": "Recursos Argumentativos: Dados Numéricos e Exemplos",
-        "id": "summary-redacao-recursos-argumentativos-dados-numericos-e-exemplos",
-        "batch": "R3"
-      },
-      {
-        "subject": "Redação",
-        "topic": "Recursos Argumentativos: Fatos da Atualidade",
-        "id": "summary-redacao-recursos-argumentativos-fatos-da-atualidade",
-        "batch": "R3"
-      },
-      {
-        "subject": "Redação",
-        "topic": "Recursos Argumentativos: Interdiscursividade e Intertextualidade",
-        "id": "summary-redacao-recursos-argumentativos-interdiscursividade-e-intertextualidade",
-        "batch": "R3"
-      },
-      {
-        "subject": "Redação",
-        "topic": "Recursos Argumentativos: Múltiplos Domínios do Saber",
-        "id": "summary-redacao-recursos-argumentativos-multiplos-dominios-do-saber",
-        "batch": "R3"
-      },
-      {
-        "subject": "Redação",
-        "topic": "Recursos Argumentativos: Temas de Redação já Analisados",
-        "id": "summary-redacao-recursos-argumentativos-temas-de-redacao-ja-analisados",
-        "batch": "R3"
-      },
-      {
-        "subject": "Redação",
-        "topic": "Recursos Argumentativos: Vozes Prestigiadas",
-        "id": "summary-redacao-recursos-argumentativos-vozes-prestigiadas",
-        "batch": "R3"
-      },
-      {
-        "subject": "Redação",
-        "topic": "Recursos Linguísticos: Norma, Clareza e Expressividade",
-        "id": "summary-redacao-recursos-linguisticos-norma-clareza-e-expressividade",
-        "batch": "R3"
-      },
-      {
-        "subject": "Redação",
-        "topic": "Recursos de Coesão Referencial no Texto Dissertativo",
-        "id": "summary-redacao-recursos-de-coesao-referencial-no-texto-dissertativo",
-        "batch": "R3"
-      },
-      {
-        "subject": "Redação",
-        "topic": "Recursos de Coesão Sequencial no Texto Dissertativo",
-        "id": "summary-redacao-recursos-de-coesao-sequencial-no-texto-dissertativo",
-        "batch": "R3"
-      },
-      {
-        "subject": "Redação",
-        "topic": "Redações na Mídia: como Aprimorar",
-        "id": "summary-redacao-redacoes-na-midia-como-aprimorar",
-        "batch": "R3"
-      },
-      {
-        "subject": "Redação",
-        "topic": "Refutando o Ponto Contrário",
-        "id": "summary-redacao-refutando-o-ponto-contrario",
-        "batch": "R3"
-      },
-      {
-        "subject": "Redação",
-        "topic": "Ressalvando o Ponto de Vista Contrário",
-        "id": "summary-redacao-ressalvando-o-ponto-de-vista-contrario",
-        "batch": "R3"
-      }
-    ],
+    "revision2": 531,
+    "pending": 0,
+    "counts": {},
+    "chapters": [],
     "revision3": 78,
     "revision4": 3,
     "reconciledAt": "2026-10-10",

@@ -48,8 +48,40 @@ Subir o `rev` muda os IDs de seção. Foram regenerados a matriz
 (`npm run visual:matrix`, sem mudança), o inventário de qualidade (sem
 mudança) e `docs/refinamento-visual-613-desafio/challenge-links.json`.
 
-## O que falta
+## Representação
 
-A cena. Os 27 seguem em `writingInstrumentLab.ts`, e a fila pede que mostrem
-o efeito de uma decisão num trecho concreto, como a oficina do R1 e do R2
-(`WritingOperations.tsx`). Isso é a próxima entrega.
+Os 27 saíram de `writingInstrumentLab.ts`, cujas cenas nomeavam fatores ou
+acendiam cartões, e entraram na oficina do R1 e do R2
+(`src/views/visual-instruments/WritingOperations.tsx`). Cada capítulo tem três
+estados, e cada estado cita uma frase literal de uma seção do resumo (o teste
+confere a âncora). As cenas usam os trechos autorais do próprio texto:
+
+- **versões:** o mesmo trecho antes e depois da decisão — analogia como prova e
+  com premissa explícita; ano inventado e omitido; espantalho e melhor versão
+  do argumento contrário; concessão contraditória e concessão que mantém a tese.
+- **conferência:** o trecho checado item a item — o plano das telas e do sono,
+  a proposta que expõe suspeitos, a revisão dirigida da norma.
+- **sequência com parte retirada:** sem a interpretação, o dado fica solto; sem
+  a aplicação, a voz prestigiada vira informação sobre um livro; sem a falha
+  mostrada, a refutação deixa o argumento oposto de pé.
+- **notas por competência** e **corte:** a proposta incompleta pesa só na
+  competência 5; o critério risca a lacuna da coletânea e o fato sem ponte.
+
+A função `redacao()` do registro ficou sem uso e saiu. O laboratório antigo e
+seu teste continuam no código, mas nenhum capítulo o alcança. Matriz e
+inventário não mudaram (o tipo segue instrumento).
+
+## Conferência no navegador
+
+Servidor de desenvolvimento, Chromium, 390 e 1366 px. Em cada capítulo, os
+três estados e todos os controles internos de cada cena foram acionados e
+medidos: 412 configurações. A primeira rodada achou dois motivos de corte
+vazando do SVG (Coletânea I e Múltiplos Domínios), encurtados. Na segunda:
+nenhum texto fora do SVG ou da própria caixa, nenhuma sobreposição de textos,
+nenhuma rolagem horizontal e nenhum erro de página (`browser-evidence.json`).
+
+## Fila
+
+Os 27 passam a `achado_tratado` com evidência nesta pasta. A fila fica com um
+pendente (A1); `node scripts/validar-fila-visual.mjs`
+confere JSON, CSV e o vínculo com os resumos.
