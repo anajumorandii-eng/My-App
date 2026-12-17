@@ -332,3 +332,11 @@ it('criação aponta para a biblioteca separada e mantém o acesso rápido fecha
  expect(screen.getByRole('link', { name: /Abrir biblioteca/ })).toHaveAttribute('href', '/meus-resumos-revisao');
  expect(screen.getByText('Abrir revisão salva nesta tela').closest('details')).not.toHaveAttribute('open');
 });
+
+it('é título de página sozinha e subtítulo dentro de Revisões', () => {
+ const { unmount } = render(<MemoryRouter><ReviewSummaries standalone /></MemoryRouter>);
+ expect(screen.getByRole('heading', { level: 1, name: 'Criar e abrir revisões' })).toBeInTheDocument();
+ unmount();
+ render(<MemoryRouter><ReviewSummaries /></MemoryRouter>);
+ expect(screen.getByRole('heading', { level: 2, name: 'Criar e abrir revisões' })).toBeInTheDocument();
+});
