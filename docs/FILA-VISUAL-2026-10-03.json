@@ -5,9 +5,9 @@
   "method": "Reconciliação por ID com a auditoria histórica e o delta de main; Entregas A, B, C e D validadas em build local para 25, 29, 24 e 21 IDs. Os achados restantes exigem revalidação; nenhuma nova certificação integral dos 613 capítulos. Entrega E: 26 capítulos LG1/Gramática e seus textos revalidados, com evidências de produção. Entrega F: oito fundamentos de LG3/Literatura, 40 seções e suas operações autorais revalidadas em build local; integrada na PR #262. Entrega G: oito capítulos LG3 do século XIX, 40 seções e operações autorais revalidadas em build local; integrada na PR #263. Entrega H: Machado e Modernismo até a geração de 30, oito capítulos LG3 revalidados em build local; integrada na PR #264. Entrega I: Graciliano, Cabral, Clarice, Rosa, Poesia Concreta e 1960-1980, sete capítulos LG3 revalidados em build local; integrada na PR #266. Entrega J: os seis capítulos LG3 finais (contemporâneos, lusófonos, artes, teatro e canção) revalidados em build local; integrada na PR #267; LG3 sem pendências. Entrega K: os sete capítulos de Sociologia do H3, com texto e operação autoral, revalidados em build local. Entrega L: os dezenove capítulos de Filosofia (oito do H3 e onze do H2), com oficina de argumento ancorada no texto rev 2, revalidados em build local. Entrega N: os doze capítulos de Sociologia do H2, com texto rev 2 e oficina autoral, revalidados em build local; Humanas sem pendências. Entrega O: os dezesseis capítulos R1 de Redação (repertório e análise de tema), com texto rev 2 e oficina própria, revalidados em build local. Entrega Q: os 27 capítulos R3 de Redação, com texto rev 2 e oficina própria, conferidos em Chromium; fila restante: A1.",
   "editorialApproval": "Não promovida; manter e achado tratado não certificam capítulo completo.",
   "counts": {
-    "achado_tratado": 297,
+    "achado_tratado": 298,
     "preservar_mecanismo": 315,
-    "fila_a_revalidar": 1
+    "fila_a_revalidar": 0
   },
   "subjects": {
     "Física": {
@@ -49,8 +49,8 @@
     "Atualidades": {
       "total": 1,
       "preservar_mecanismo": 0,
-      "achado_tratado": 0,
-      "fila_a_revalidar": 1
+      "achado_tratado": 1,
+      "fila_a_revalidar": 0
     },
     "Redação": {
       "total": 58,
@@ -95,9 +95,7 @@
       "fila_a_revalidar": 0
     }
   },
-  "batchCounts": {
-    "A1": 1
-  },
+  "batchCounts": {},
   "chapters": [
     {
       "id": "fis-termologia-calor",
@@ -5844,8 +5842,8 @@
       "subject": "Atualidades",
       "artifact": "cop30-belem",
       "auditVerdict": "redesenhar",
-      "status": "fila_a_revalidar",
-      "batch": "A1",
+      "status": "achado_tratado",
+      "batch": null,
       "sourceFiles": [
         "src/views/visual-instruments/CurrentAffairsDossier.tsx"
       ],
@@ -5854,7 +5852,12 @@
           "code": "REPRESENTACAO_ESPECIFICA",
           "description": "O dossiê separa registro/contexto/avaliação, distinção útil à leitura da COP30. A imagem central contém somente três folhas com linhas, sem Belém, atores, decisões, limites ou vínculos entre eles. Inserir evidências datadas e relações do caso; não basta renomear folhas genéricas."
         }
-      ]
+      ],
+      "resolution": {
+        "delivery": "a1",
+        "evidence": "docs/visual-integral-2026-12-17/a1/README.md",
+        "description": "O dossiê já mostra Belém no território, linha do tempo datada, Pacote Político de Belém, a ausência da rota para os fósseis, as coalizões ligadas por consenso e a avaliação separada do registro. Conferência Chromium em 390 e 1366 sem vazamento nem sobreposição. Aprovação editorial formal não promovida."
+      }
     },
     {
       "id": "summary-redacao-a-dissertacao-no-vestibular-mitos-e-verdades",

@@ -36,12 +36,13 @@ as filas históricas da continuidade não são tarefas novas.
 - 612 resumos profundos: 531 em revisão 2, 78 em revisão 3 e três em revisão 4.
   O texto do R3 (27 de Redação) foi aprofundado na Entrega Q
   (`docs/visual-integral-2026-12-16/entrega-q/README.md`).
-- Fila: 297 achados tratados, 1 pendente (A1), 315 mecanismos preservados.
+- Fila: 298 achados tratados, nenhum pendente, 315 mecanismos preservados. O A1
+  (COP30) foi o último (`docs/visual-integral-2026-12-17/a1/README.md`).
 - Inventário formal (634 linhas): 553 não revisados, 81 em validação, zero
   aprovações registradas. Não promover aprovação por contagem ou teste
   automático.
 - Humanas (H1, H2, H3) sem pendências na proposta. R1 tratado na Entrega O e R2
-  na Entrega P (#499). R3 tratado na Entrega Q (texto e oficina). Resta A1. Defeitos confirmados de persistência/acessibilidade podem
+  na Entrega P (#499). R3 tratado na Entrega Q (texto e oficina) e A1 tratado; a fila está vazia. Defeitos confirmados de persistência/acessibilidade podem
   receber prioridade, conforme o plano geral.
 - A personalização visual vigente abrange **todas as matérias**. O escopo antigo
   limitado a Ciências foi substituído; seus números abaixo são históricos.
