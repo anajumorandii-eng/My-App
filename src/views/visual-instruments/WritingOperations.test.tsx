@@ -93,6 +93,14 @@ describe('Redação R1 e R2: oficina com o caso do próprio capítulo', () => {
     expect(visualCandidates(project)[0].kind).toBe('instrument');
   });
 
+  it('o R3 inteiro saiu do laboratório de fatores para a oficina', () => {
+    // A fila registrava que as cenas do R3 nomeavam fatores ou acendiam
+    // cartões, sem mostrar o efeito de uma decisão sobre um trecho.
+    const r3 = ['quasi-logic', 'external-coherence', 'internal-coherence', 'audience', 'cohesion-diagnosis', 'source-sense', 'source-visual', 'source-authorship', 'source-dialogue', 'rights-generations', 'rights-social', 'intervention-agents', 'intervention-coherence', 'intervention-rights', 'intervention-feasibility', 'data-examples', 'current-affairs', 'intertextuality', 'domains', 'repertoire-bank', 'prestigious-voices', 'language-clarity', 'reference-cohesion', 'sequential-cohesion', 'media-revision', 'refutation', 'concession'] as const;
+    expect(r3.filter(id => id in WRITING_OPERATIONS)).toHaveLength(27);
+    for (const id of r3) expect(visualCandidates(summaryOf(id))[0].kind).toBe('instrument');
+  });
+
   it('autor citado sem aplicação não conta como repertório cumprido', () => {
     // A revisão automática da PR apontou que a cena marcava a competência 2
     // como cumprida só pela citação, contra a pegadinha do próprio capítulo.
