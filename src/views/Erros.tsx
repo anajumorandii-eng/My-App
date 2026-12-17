@@ -1,3 +1,4 @@
+import { StudyJourneyLinks } from '../components/StudyJourneyLinks';
 import { useStudyDataRevision } from '../hooks/useStudyDataRevision';
 import { Link, useSearchParams } from 'react-router-dom';
 import React, { useEffect, useMemo, useState } from 'react';
@@ -352,6 +353,7 @@ export default function Erros() {
       {selectedRecord && (
         <div className="ni-panel p-3 mb-3 text-sm">
           <p>Registro selecionado pela revisita</p>
+          {(() => { const log = logs.find(item => item.id === selectedRecord); return log && mockTopics.some(t => t.id === log.topicId) ? <div className="my-2"><StudyJourneyLinks topicId={log.topicId} /></div> : null; })()}
           <button type="button" className="ni-link min-h-11" onClick={() => setSearchParams(previous => {
             const next = new URLSearchParams(previous);
             next.delete('registro');

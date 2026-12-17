@@ -1,3 +1,4 @@
+import { StudyJourneyLinks } from '../components/StudyJourneyLinks';
 import { useQuestionTimer } from '../hooks/useQuestionTimer';
 import { QuestionTimer } from '../components/QuestionTimer';
 import { suggestedQuestionSeconds } from '../lib/questionTiming';
@@ -729,6 +730,7 @@ export default function Questoes() {
             </div>}
             {answered && question.status !== 'annulled' && (
               <div className="mt-6 flex flex-col gap-4">
+                {localLocation && <StudyJourneyLinks topicId={question.topicId} chapter={question.chapter} current="questoes" />}
                 {/* Explanation & Diagnosis */}
                 <div className="p-4 rounded-xl border border-[var(--line)] bg-[var(--surface2)]/40 text-left space-y-3">
                   <div className="flex items-center justify-between">
