@@ -33,15 +33,16 @@ as filas históricas da continuidade não são tarefas novas.
   a mais são capítulos de Atualidades (`atu-*`) sem artefato próprio, que
   recebem o aviso como lacuna honesta. Isso mede presença, não aprovação
   editorial.
-- 612 resumos profundos: 504 em revisão 2, 78 em revisão 3, três em revisão 4
-  e 27 em revisão 1 (todos de Redação, lote R3).
+- 612 resumos profundos: 531 em revisão 2, 78 em revisão 3 e três em revisão 4.
+  O texto do R3 (27 de Redação) foi aprofundado na Entrega Q
+  (`docs/visual-integral-2026-12-16/entrega-q/README.md`).
 - Fila: 270 achados tratados, 28 pendentes (R3 com 27 e A1 com 1), 315
   mecanismos preservados.
 - Inventário formal (634 linhas): 553 não revisados, 81 em validação, zero
   aprovações registradas. Não promover aprovação por contagem ou teste
   automático.
 - Humanas (H1, H2, H3) sem pendências na proposta. R1 tratado na Entrega O e R2
-  na Entrega P (#499). Próxima entrega editorial/visual: R3 (Redação, 27), com A1
+  na Entrega P (#499). Próxima entrega: a cena dos 27 do R3 (o texto já foi tratado na Entrega Q), com A1
   integrada. Defeitos confirmados de persistência/acessibilidade podem
   receber prioridade, conforme o plano geral.
 - A personalização visual vigente abrange **todas as matérias**. O escopo antigo
@@ -211,9 +212,9 @@ revisão no id das seções (`-editorial-v${rev}-`). **É isso que impede o
 progresso de leitura dos 612 capítulos de zerar** a cada mudança de texto: só o
 capítulo que mudou volta a pedir leitura. Ao reescrever, sempre suba o `rev`.
 
-Estado após a Entrega P (#499): 585 de 612 com aprofundamento (504 em revisão 2, 78 em
-revisão 3 e três em revisão 4). Resta Redação R3 (27), depois dos 16 de R1 e
-dos 15 de R2; Literatura (37), Filosofia (35) e Sociologia (27) foram tratadas. Executar
+Estado após a Entrega Q: os 612 têm aprofundamento (531 em revisão 2, 78 em
+revisão 3 e três em revisão 4). O R3 de Redação (27) foi o último, depois dos
+16 de R1 e dos 15 de R2; Literatura (37), Filosofia (35) e Sociologia (27) foram tratadas. Executar
 junto à fila visual por ID; LG3 continua; fundamentos (F, #262), século XIX
 (G, #263) Machado/Modernismo até 30 (H, #264), 45-1980 (I, #266) e os finais (J, #267) já foram tratados. Reconciliar a integração de K antes de repetir os capítulos. Não repetir Gramática.
 
