@@ -2,14 +2,13 @@
   "schema_version": 1,
   "repository": "anajumorandii-eng/My-App",
   "branch": "main",
-  "source_commit": "3ce52594c77a87c35ca9f153da13324417fa8354",
-  "generated_at_utc": "2026-12-16T23:48:10Z",
+  "source_commit": "96cf7dc599926cd96e7022ae3cf5ab98f3632d80",
+  "generated_at_utc": "2026-12-17T00:25:13Z",
   "changed_files": [
-    "src/features/availability/AgendaView.test.tsx",
-    "src/features/availability/AgendaView.tsx",
-    "src/features/availability/useDailyStudyAvailability.ts",
-    "src/features/availability/weeklyRoutineTools.test.ts",
-    "src/features/availability/weeklyRoutineTools.ts"
+    "CLAUDE.md",
+    "docs/refinamento-visual-613-desafio/challenge-links.json",
+    "docs/visual-integral-2026-12-16/entrega-q/README.md",
+    "src/data/deepSummaryContent.json"
   ],
   "next_session": {
     "mode": "delta-only",
