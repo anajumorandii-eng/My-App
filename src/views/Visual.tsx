@@ -1,3 +1,4 @@
+import { StudyJourneyLinks, curriculumTopicForSummary } from '../components/StudyJourneyLinks';
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { AnimatePresence, motion, useReducedMotion } from 'motion/react';
 import { useNavigate, useSearchParams } from 'react-router-dom';
@@ -464,6 +465,7 @@ export default function Visual() {
     setFeedback({ matched: evaluation.matchedElements, missing: evaluation.firstMissingElement });
   };
 
+  const journeyTopic = curriculumTopicForSummary(summary);
   return (
     <MolduraTecnologicaContext.Provider value={false}>
     {/* ni-main dá as margens que toda tela tem: sem ele o Visual encostava na
@@ -836,6 +838,7 @@ export default function Visual() {
           </aside>
         ) : null}
       </div>
+      {journeyTopic && <StudyJourneyLinks topicId={journeyTopic.id} chapter={summary.topic} current="visual" />}
     </div>
     </MolduraTecnologicaContext.Provider>
   );
