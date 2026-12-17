@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-17",
+  "viewports": [
+    390,
+    1366
+  ],
+  "chapters": 27,
+  "configurations": 412,
+  "firstRun": [
+    "source-sense: motivo de corte fora do SVG",
+    "domains: motivo de corte fora do SVG"
+  ],
+  "secondRun": {
+    "outsideSvg": 0,
+    "outsideBox": 0,
+    "textOverlap": 0,
+    "horizontalScroll": 0,
+    "pageErrors": 0
+  }
+}

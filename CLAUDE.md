@@ -36,14 +36,12 @@ as filas históricas da continuidade não são tarefas novas.
 - 612 resumos profundos: 531 em revisão 2, 78 em revisão 3 e três em revisão 4.
   O texto do R3 (27 de Redação) foi aprofundado na Entrega Q
   (`docs/visual-integral-2026-12-16/entrega-q/README.md`).
-- Fila: 270 achados tratados, 28 pendentes (R3 com 27 e A1 com 1), 315
-  mecanismos preservados.
+- Fila: 297 achados tratados, 1 pendente (A1), 315 mecanismos preservados.
 - Inventário formal (634 linhas): 553 não revisados, 81 em validação, zero
   aprovações registradas. Não promover aprovação por contagem ou teste
   automático.
 - Humanas (H1, H2, H3) sem pendências na proposta. R1 tratado na Entrega O e R2
-  na Entrega P (#499). Próxima entrega: a cena dos 27 do R3 (o texto já foi tratado na Entrega Q), com A1
-  integrada. Defeitos confirmados de persistência/acessibilidade podem
+  na Entrega P (#499). R3 tratado na Entrega Q (texto e oficina). Resta A1. Defeitos confirmados de persistência/acessibilidade podem
   receber prioridade, conforme o plano geral.
 - A personalização visual vigente abrange **todas as matérias**. O escopo antigo
   limitado a Ciências foi substituído; seus números abaixo são históricos.
@@ -328,13 +326,14 @@ voltar.
 
 ### Oficina de redação
 
-`src/views/visual-instruments/WritingOperations.tsx` atende R1 e R2 (31
+`src/views/visual-instruments/WritingOperations.tsx` atende R1, R2 e R3 (58
 capítulos). Cada estado cita literalmente uma seção do resumo
 (`WritingOperations.test.tsx` confere a âncora), e a cena mostra o efeito de
 uma decisão sobre um trecho: versões do mesmo trecho, notas por competência,
 corte do mapa de ideias, proporção da introdução, marcas da redação-modelo.
 Cena que só nomeia fatores ("quem lê / voz / função / efeito") foi o achado
-que tirou esses capítulos de `writingInstrumentLab.ts`; o R3 ainda está lá.
+que tirou esses capítulos de `writingInstrumentLab.ts`; o R3 saiu na Entrega Q,
+e o laboratório não é mais alcançado pelo registro.
 
 - **A cena é remontada a cada estado** (`key={state}`). Dois estados seguidos
   com versões reaproveitavam o índice escolhido, e o índice 2 num estado de

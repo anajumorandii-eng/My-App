@@ -550,7 +550,7 @@ export const WRITING_OPERATIONS = {
     ],
     scenes: [
       { kind: 'pick', case: 'permanência no ensino médio', options: [['Texto I', 'gráfico: abandono maior no 1º ano'], ['Texto II', 'depoimento: saiu para trabalhar'], ['Texto III', 'artigo: currículo distante']] },
-      { kind: 'cut', items: [['onde: 1º ano', null], ['causa econômica: trabalho', null], ['causa pedagógica: currículo', null], ['transporte', 'lacuna: repertório próprio'], ['gravidez na adolescência', 'lacuna: repertório próprio']] },
+      { kind: 'cut', items: [['onde: 1º ano', null], ['causa econômica: trabalho', null], ['causa pedagógica: currículo', null], ['transporte', 'lacuna: repertório'], ['gravidez na adolescência', 'lacuna: repertório']] },
       { kind: 'versions', context: 'tese a partir dos três textos', options: [['Resumo', 'como mostram os textos, é grave', 'repete a coletânea'], ['Articulação', 'renda e currículo se reforçam', 'tese própria com dois textos']] },
     ],
   },
@@ -732,7 +732,7 @@ export const WRITING_OPERATIONS = {
     ],
     scenes: [
       { kind: 'sequence', items: [['História', 'Lei de Terras (1850)'], ['Geografia', 'fome nas periferias e regiões pobres'], ['Biologia', 'desnutrição na primeira infância']] },
-      { kind: 'cut', items: [['origem: concentração fundiária', null], ['onde: periferias e regiões', null], ['como: desenvolvimento cognitivo', null], ['frase de filósofo na abertura', 'não explica o mecanismo'], ['cinco áreas citadas de passagem', 'soma sem articulação']] },
+      { kind: 'cut', items: [['origem: concentração fundiária', null], ['onde: periferias e regiões', null], ['como: desenvolvimento cognitivo', null], ['frase de filósofo na abertura', 'só enfeita'], ['cinco áreas citadas de passagem', 'soma sem articulação']] },
       { kind: 'versions', context: 'Arendt: banalidade do mal (1963)', options: [['Pertinente', 'violência burocrática', 'descreve o mecanismo'], ['Decorativa', 'lixo eletrônico', 'não descreve nada do tema']] },
     ],
   },
