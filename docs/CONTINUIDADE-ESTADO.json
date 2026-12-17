@@ -2,15 +2,17 @@
   "schema_version": 1,
   "repository": "anajumorandii-eng/My-App",
   "branch": "main",
-  "source_commit": "8dcdf930f0a403a6430ccf38f924fcb17ea06c74",
-  "generated_at_utc": "2026-12-17T02:38:20Z",
+  "source_commit": "713521000b150a780551cccefed1a9a340c7864f",
+  "generated_at_utc": "2026-12-17T02:52:00Z",
   "changed_files": [
+    "docs/inspecao-2026-12-17/README.md",
     "src/components/StudyJourneyLinks.test.tsx",
     "src/components/StudyJourneyLinks.tsx",
-    "src/views/Erros.tsx",
-    "src/views/Questoes.tsx",
-    "src/views/Resumos.tsx",
-    "src/views/Visual.tsx"
+    "src/hooks/useQuestions.ts",
+    "src/views/Evolucao.tsx",
+    "src/views/ObraDetalhe.progress.test.tsx",
+    "src/views/ObraDetalhe.tsx",
+    "src/views/ProvaBanca.tsx"
   ],
   "next_session": {
     "mode": "delta-only",
