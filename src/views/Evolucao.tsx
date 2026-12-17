@@ -132,7 +132,7 @@ export default function Evolucao() {
           <p>Métricas de consistência, velocidade e domínio por matéria conectadas ao motor de eficiência.</p>
         </div>
         <div className="ni-state">
-          <i /> domínio geral: {overallAverage}%
+          <i /> {isPersisted ? `domínio geral: ${overallAverage}%` : 'domínio geral: sem dados ainda'}
         </div>
       </div>
 

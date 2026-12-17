@@ -128,7 +128,9 @@ export default function ObraDetalhe() {
       .catch((error) => {
         if (cancelled) return;
         console.error('Failed to load obra detail:', error);
-        setLoadError('Não foi possível carregar essa obra. Tente recarregar a página.');
+        // Mesma causa e mesma explicação da lista de obras: sem conta o Firestore
+        // recusa a leitura, e "recarregue a página" não resolve nada.
+        setLoadError(/permission/i.test(String(error)) ? 'Esta obra mora no catálogo da sua conta: entre pelo botão do topo para abri-la. Os cartões das obras obrigatórias estão em Flashcards de Obras.' : 'Não foi possível carregar essa obra. Tente recarregar a página.');
       });
     return () => { cancelled = true; };
   }, [workSlug, uid]);

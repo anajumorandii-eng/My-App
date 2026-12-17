@@ -53,10 +53,10 @@ it('recarrega o catálogo após entrar na conta sem remontar a tela', async () =
   mocks.work.mockRejectedValueOnce(new Error('permission-denied'));
   vi.spyOn(console, 'error').mockImplementation(() => {});
   const view = mount();
-  expect(await screen.findByText(/Não foi possível carregar essa obra/)).toBeInTheDocument();
+  expect(await screen.findByText(/entre pelo botão do topo/)).toBeInTheDocument();
   mocks.user = { uid: 'ana' };
   view.rerender(<MemoryRouter initialEntries={['/obras/a']}><App /></MemoryRouter>);
   expect(await screen.findByRole('heading', { name: 'a' })).toBeInTheDocument();
-  expect(screen.queryByText(/Não foi possível carregar essa obra/)).toBeNull();
+  expect(screen.queryByText(/entre pelo botão do topo/)).toBeNull();
   expect(mocks.work).toHaveBeenCalledTimes(2);
 });

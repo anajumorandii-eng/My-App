@@ -20,9 +20,13 @@ export function StudyJourneyLinks({ topicId, chapter, current }: { topicId: stri
   const summary = topic && interactiveSummaries.find(item => item.subject === prioritySummarySubject(topic) && (item.topic === topic.name || topic.chapters?.includes(item.topic)) && (!chapter || item.topic === chapter));
   const links: Array<{ place?: JourneyPlace; label: string; href: string }> = [
     ...(summary ? [{ place: 'resumos' as const, label: 'Ler o capítulo', href: `/resumos?summary=${encodeURIComponent(summary.id)}` }, { place: 'visual' as const, label: 'Explorar o visual', href: `/visual?summary=${encodeURIComponent(summary.id)}` }] : []),
-    { place: 'tutor' as const, label: 'Explicar ao tutor', href: `/tutor?${query}` },
-    { label: 'Aprofundar a estratégia', href: `/estrategias?${query}` },
-    { label: 'Ouvir e discutir', href: `/podcast?${query}` },
+    // Tutor, Estratégias e Podcast só resolvem tópicos do currículo; um tópico
+    // suplementar de questão (q_fil_helenistica) caía no primeiro da lista.
+    ...(topic ? [
+      { place: 'tutor' as const, label: 'Explicar ao tutor', href: `/tutor?${query}` },
+      { label: 'Aprofundar a estratégia', href: `/estrategias?${query}` },
+      { label: 'Ouvir e discutir', href: `/podcast?${query}` },
+    ] : []),
     { place: 'questoes' as const, label: 'Conferir com questões', href: `/questoes?${query}` },
     { label: 'Ver meus erros', href: '/erros' },
   ].filter(link => !current || link.place !== current);

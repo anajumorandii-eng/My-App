@@ -111,7 +111,7 @@ export default function ProvaBanca() {
           <p className="text-sm flex flex-wrap items-center gap-x-3 gap-y-1">
             <CalendarClock className="w-4 h-4" aria-hidden />
             {data.upcoming.map((exam) => (
-              <span key={exam.id}>{exam.label.replace(/^[^—]*—\s*/, '')}: {formatExamDate(exam.date)} ({daysLabel(daysUntil(exam.date))}){exam.confidence === 'baixa' ? ', a confirmar' : ''}</span>
+              <span key={exam.id}>{exam.label.replace(/^[^—]*—\s*/, '')}: {formatExamDate(exam.date)} ({daysLabel(daysUntil(exam.date))}){exam.confidence === 'baixa' && !/a confirmar/i.test(exam.label) ? ', a confirmar' : ''}</span>
             ))}
           </p>
         )}
