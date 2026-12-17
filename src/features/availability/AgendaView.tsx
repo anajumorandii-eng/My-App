@@ -110,7 +110,7 @@ export default function AgendaView() {
     setScheduleStatus(null);
     setDraftSchedule((current) => {
       if (!current) return current;
-      const slot = nextSlotForDay(current.days[day], { start: '14:40', end: day === 'sunday' ? '15:30' : '20:30' }, ceilingForDay(day));
+      const slot = nextSlotForDay(current.days[day], { start: '14:40', end: day === 'sunday' ? '15:30' : '20:30' }, ceilingForDay(day), current.blockPolicy.allowShortStudyBlocks ? 25 : 50);
       return {
         ...current,
         days: { ...current.days, [day]: [...current.days[day], { id: `${day}-study-${Date.now()}-${Math.random().toString(36).slice(2, 7)}`, label: 'Estudo autônomo', kind: 'study_window', ...slot }] },

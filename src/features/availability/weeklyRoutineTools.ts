@@ -131,13 +131,15 @@ function fromMinutes(total: number): string {
  * (14:40) caía em cima da aula ou do almoço já cadastrados e fazia o salvar
  * recusar a semana na primeira tentativa.
  */
-export function nextSlotForDay(entries: ScheduleEntry[], fallback: { start: string; end: string }, ceiling?: string): { start: string; end: string } {
+export function nextSlotForDay(entries: ScheduleEntry[], fallback: { start: string; end: string }, ceiling?: string, minMinutes = 50): { start: string; end: string } {
   const ends = entries.map((entry) => toMinutes(entry.end)).filter((value): value is number => value !== null);
   if (ends.length === 0) return fallback;
   const start = Math.max(...ends);
   const limit = toMinutes(ceiling ?? '23:59') ?? 23 * 60 + 59;
-  if (start + 15 > limit) return fallback;
-  return { start: fromMinutes(start), end: fromMinutes(Math.min(start + 60, limit)) };
+  // Abaixo do mínimo do bloco o agendador não tira bloco nenhum da janela:
+  // ela contaria tempo no resumo e daria zero de disponibilidade.
+  if (start + minMinutes > limit) return fallback;
+  return { start: fromMinutes(start), end: fromMinutes(Math.min(start + Math.max(60, minMinutes), limit)) };
 }
 
 /** O rascunho difere da semana salva? Compara só o que a estudante edita. */

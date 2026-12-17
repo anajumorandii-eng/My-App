@@ -64,8 +64,10 @@ describe('refino da montagem da rotina', () => {
     const fallback = { start: '14:40', end: '20:30' };
     expect(nextSlotForDay([], fallback, '20:30')).toEqual(fallback);
     expect(nextSlotForDay([e('a', 'class', '07:00', '13:45')], fallback, '20:30')).toEqual({ start: '13:45', end: '14:45' });
-    expect(nextSlotForDay([e('a', 'study_window', '19:00', '20:10')], fallback, '20:30')).toEqual({ start: '20:10', end: '20:30' });
-    expect(nextSlotForDay([e('a', 'study_window', '19:00', '20:25')], fallback, '20:30')).toEqual(fallback);
+    expect(nextSlotForDay([e('a', 'class', '07:00', '19:40')], fallback, '20:30')).toEqual({ start: '19:40', end: '20:30' });
+    // 20 min sobrando não comportam um bloco de 50 (nem de 25): não sugere janela inútil.
+    expect(nextSlotForDay([e('a', 'class', '07:00', '20:10')], fallback, '20:30')).toEqual(fallback);
+    expect(nextSlotForDay([e('a', 'class', '07:00', '20:00')], fallback, '20:30', 25)).toEqual({ start: '20:00', end: '20:30' });
   });
 
   it('soma o estudo do dia e detecta rascunho alterado', () => {
