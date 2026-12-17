@@ -550,7 +550,7 @@ export const WRITING_OPERATIONS = {
     ],
     scenes: [
       { kind: 'pick', case: 'permanência no ensino médio', options: [['Texto I', 'gráfico: abandono maior no 1º ano'], ['Texto II', 'depoimento: saiu para trabalhar'], ['Texto III', 'artigo: currículo distante']] },
-      { kind: 'cut', items: [['onde: 1º ano', null], ['causa econômica: trabalho', null], ['causa pedagógica: currículo', null], ['transporte', 'lacuna: repertório'], ['gravidez na adolescência', 'lacuna: repertório']] },
+      { kind: 'cut', items: [['onde: 1º ano', null], ['causa econômica: trabalho', null], ['causa pedagógica: currículo', null], ['educação em geral', 'outro recorte'], ['evasão no ensino superior', 'outro nível']] },
       { kind: 'versions', context: 'tese a partir dos três textos', options: [['Resumo', 'como mostram os textos, é grave', 'repete a coletânea'], ['Articulação', 'renda e currículo se reforçam', 'tese própria com dois textos']] },
     ],
   },
@@ -759,7 +759,7 @@ export const WRITING_OPERATIONS = {
       { label: 'Paráfrase', section: 'Limites', anchor: 'A citação literal só vale a pena quando a frase é curta, conhecida com certeza e tem força expressiva própria', observation: 'Paráfrase mostra compreensão e evita erro de memória.', conclusion: 'Uma voz por parágrafo, bem aplicada.' },
     ],
     scenes: [
-      { kind: 'check', text: 'OMS: cobertura acima de 95% (sarampo)', items: [['Campo certo', true, 'epidemiologia'], ['Afirmação verdadeira', true, 'meta conhecida'], ['Ligada ao tema', true, 'se o texto aplicar']] },
+      { kind: 'check', text: 'OMS: cobertura acima de 95% (sarampo)', items: [['Campo certo', true, 'epidemiologia'], ['Afirmação verdadeira', true, 'meta conhecida'], ['Ligada ao tema', false, 'falta a aplicação']] },
       { kind: 'sequence', items: [['Voz', 'Antunes, O privilégio da servidão'], ['Ideia', 'trabalho intermitente vendido como autonomia'], ['Aplicação', 'entregador: liberdade aparente']], drop: { index: 2, label: 'Retirar a aplicação', without: 'Sobra uma informação sobre um livro, e não um argumento sobre o tema.', with: 'A descrição do autor explica o caso dos entregadores.' } },
       { kind: 'versions', context: 'evasão escolar', options: [['Frase célebre', 'Einstein e a imaginação', 'não toca o mecanismo'], ['Órgão técnico', 'PNAD: necessidade de trabalhar', 'desloca a solução para a renda']] },
     ],
