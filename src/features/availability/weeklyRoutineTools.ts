@@ -77,3 +77,72 @@ export function copyDayToBusinessDays(schedule: WeeklySchedule, sourceDay: Weekd
 
   return { ...schedule, days: nextDays };
 }
+
+const KIND_LABEL: Record<ScheduleEntry['kind'], string> = {
+  class: 'aula', transport: 'deslocamento', meal: 'refeição', rest: 'descanso', study_window: 'estudo', unavailable: 'compromisso',
+};
+
+function describe(entry: ScheduleEntry): string {
+  const name = entry.label.trim() || KIND_LABEL[entry.kind];
+  return `"${name}" (${entry.start}–${entry.end})`;
+}
+
+/**
+ * Primeiro problema que impede salvar a semana, já dizendo o dia e o bloco.
+ * Antes a tela só dizia "janelas não podem sobrepor compromissos", e numa
+ * semana de quarenta blocos a estudante tinha de abrir dia por dia para achar
+ * qual dos dois horários estava em conflito.
+ */
+export function findScheduleProblem(
+  schedule: WeeklySchedule,
+  dayLabel: (day: Weekday) => string,
+  ceiling: (day: Weekday) => string | undefined,
+): string | null {
+  for (const day of ALL_WEEKDAYS) {
+    const entries = schedule.days[day];
+    const name = dayLabel(day);
+    const inverted = entries.find((entry) => entryDurationMinutes(entry) <= 0);
+    if (inverted) return `${name}: ${describe(inverted)} termina antes de começar. O fim precisa ser posterior ao início.`;
+    const limit = ceiling(day);
+    if (limit) {
+      const late = entries.find((entry) => entry.kind === 'study_window' && entry.end > (entry.purpose === 'review' ? '21:00' : limit));
+      if (late) return `${name}: ${describe(late)} passa do limite. Estudo termina até ${limit} e revisão até 21:00 de segunda a sábado.`;
+    }
+    const sorted = [...entries].sort((a, b) => a.start.localeCompare(b.start));
+    for (let i = 1; i < sorted.length; i++) {
+      if (sorted[i - 1].end > sorted[i].start) return `${name}: ${describe(sorted[i - 1])} se sobrepõe a ${describe(sorted[i])}. Ajuste um dos horários.`;
+    }
+  }
+  return null;
+}
+
+/** Minutos de estudo e revisão de um dia, para o cabeçalho do cartão. */
+export function dayStudyMinutes(entries: ScheduleEntry[]): number {
+  return entries.reduce((total, entry) => total + (entry.kind === 'study_window' ? entryDurationMinutes(entry) : 0), 0);
+}
+
+function fromMinutes(total: number): string {
+  return `${String(Math.floor(total / 60)).padStart(2, '0')}:${String(total % 60).padStart(2, '0')}`;
+}
+
+/**
+ * Horário sugerido para um bloco novo: logo depois do último bloco do dia,
+ * com uma hora de duração e sem passar do teto. O valor fixo de antes
+ * (14:40) caía em cima da aula ou do almoço já cadastrados e fazia o salvar
+ * recusar a semana na primeira tentativa.
+ */
+export function nextSlotForDay(entries: ScheduleEntry[], fallback: { start: string; end: string }, ceiling?: string): { start: string; end: string } {
+  const ends = entries.map((entry) => toMinutes(entry.end)).filter((value): value is number => value !== null);
+  if (ends.length === 0) return fallback;
+  const start = Math.max(...ends);
+  const limit = toMinutes(ceiling ?? '23:59') ?? 23 * 60 + 59;
+  if (start + 15 > limit) return fallback;
+  return { start: fromMinutes(start), end: fromMinutes(Math.min(start + 60, limit)) };
+}
+
+/** O rascunho difere da semana salva? Compara só o que a estudante edita. */
+export function scheduleDiffers(a: WeeklySchedule | undefined, b: WeeklySchedule | undefined): boolean {
+  if (!a || !b) return false;
+  const strip = (schedule: WeeklySchedule) => ALL_WEEKDAYS.map((day) => schedule.days[day].map(({ label, kind, start, end, purpose }) => [label, kind, start, end, purpose ?? '']));
+  return JSON.stringify(strip(a)) !== JSON.stringify(strip(b));
+}

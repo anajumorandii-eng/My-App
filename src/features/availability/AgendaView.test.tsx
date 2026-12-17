@@ -146,6 +146,17 @@ describe('AgendaView', () => {
     expect(within(thursdayCard).queryByText(/Estimativa edit\u00e1vel/i)).not.toBeInTheDocument();
   });
 
+  it('nomeia o dia do bloco que passa do limite e permite descartar o rascunho', async () => {
+    render(<AgendaView />);
+    fireEvent.change(screen.getByLabelText('Fim de segunda-feira'), { target: { value: '21:00' } });
+    expect(screen.getByText('Há alterações não salvas no rascunho.')).toBeInTheDocument();
+    await act(async () => fireEvent.click(screen.getByRole('button', { name: 'Salvar semana' })));
+    expect(screen.getByRole('alert')).toHaveTextContent(/^Segunda-feira: .*passa do limite/);
+    fireEvent.click(screen.getByRole('button', { name: 'Descartar alterações' }));
+    expect(screen.getByLabelText('Fim de segunda-feira')).not.toHaveValue('21:00');
+    expect(screen.queryByRole('alert')).not.toBeInTheDocument();
+  });
+
   it('saves a date-only early departure without changing the weekly schedule', () => {
     render(<AgendaView />);
 
