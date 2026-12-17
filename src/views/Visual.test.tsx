@@ -122,6 +122,7 @@ it('substitui mapa e leitura ao trocar de capítulo, sem deixar cópias anterior
   const { container } = render(<MemoryRouter initialEntries={[rota]}><Link to={'/visual?summary=' + next.id}>Trocar capítulo</Link><Visual /></MemoryRouter>);
   fireEvent.click(screen.getByRole('link', { name: 'Trocar capítulo' }));
   await waitFor(() => expect(container.querySelector('.vs-map-root strong')).toHaveTextContent(next.title));
+  expect(screen.getByRole('heading', { level: 1, name: next.title })).toBeInTheDocument();
   expect(container.querySelectorAll('.vs-branch-map')).toHaveLength(1);
   expect(container.querySelectorAll('.vs-journey')).toHaveLength(1);
   expect(container.querySelectorAll('.vs-map-branches .vs-chain-link')).toHaveLength(next.sections.length);

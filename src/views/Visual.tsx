@@ -477,7 +477,9 @@ export default function Visual() {
         </button>
         <div className="vs-topic-identity">
           <span>{summary.subject}{summary.topic !== summary.title ? ` / ${summary.topic}` : ''}</span>
-          <strong>{summary.title}</strong>
+          {/* Título da página para leitor de tela; o <strong> fica porque o CSS
+              do cabeçalho (três temas) mira nele. */}
+          <strong role="heading" aria-level={1}>{summary.title}</strong>
         </div>
         <button
           type="button"

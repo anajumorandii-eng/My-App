@@ -34,11 +34,14 @@ const WORKS_OPTION = '__obras__';
 // os fatos a ela. Sem fonte, a revisão completaria fatos de memória.
 const CURRENT_OPTION = '__atualidades__';
 
-export default function ReviewSummaries() {
+// Sozinha em /resumos-revisao a tela não tinha h1; dentro de Revisões o h1 já
+// é "Revisões", então ali o título continua h2.
+export default function ReviewSummaries({ standalone = false }: { standalone?: boolean }) {
   const { user } = useAuth();
-  return <div className="ni-main"><ReviewSummariesContent key={user?.uid ?? 'guest'} uid={user?.uid ?? null} /></div>;
+  return <div className="ni-main"><ReviewSummariesContent key={user?.uid ?? 'guest'} uid={user?.uid ?? null} standalone={standalone} /></div>;
 }
-function ReviewSummariesContent({ uid }: { uid: string | null }) {
+function ReviewSummariesContent({ uid, standalone }: { uid: string | null; standalone: boolean }) {
+  const Heading = standalone ? 'h1' : 'h2';
   const [params] = useSearchParams();
   const [recoveredSelection] = useState(() => readReviewReloadSelection(uid));
   const [showRecoveryNotice, setShowRecoveryNotice] = useState(Boolean(recoveredSelection));
@@ -188,7 +191,7 @@ function ReviewSummariesContent({ uid }: { uid: string | null }) {
   const title = `Revisão · ${current?.chapter || current?.topicName || (combined ? focusName : chapter || topic?.name || options.sourceTitle)}`;
   return <section className="grid min-w-0 grid-cols-1 gap-5 [&_.field]:min-h-11 [&_summary]:min-h-11" aria-labelledby="review-summary-title">
     <div className="flex flex-wrap items-center justify-between gap-3">
-      <h2 id="review-summary-title" className="font-display text-2xl">Criar e abrir revisões</h2>
+      <Heading id="review-summary-title" className="font-display text-2xl">Criar e abrir revisões</Heading>
       <div className="flex flex-wrap items-center gap-4 text-sm"><Link className="underline" to="/meus-resumos-revisao">Meus resumos de revisão ({allSaved.length}) · Abrir biblioteca</Link>
         {current && <button type="button" disabled={working} className="underline disabled:opacity-50" onClick={() => setConfigurationOpen(true)}>Configurar nova revisão</button>}
       </div>

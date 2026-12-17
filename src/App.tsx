@@ -111,7 +111,7 @@ export default function App() {
                 <Route path="resumos" element={<Resumos />} />
                 <Route path="visual" element={<Visual />} />
                 <Route path="revisoes" element={<Revisoes />} />
-                <Route path="resumos-revisao" element={<ReviewSummaries />} />
+                <Route path="resumos-revisao" element={<ReviewSummaries standalone />} />
                 <Route path="erros" element={<Erros />} />
                 <Route path="podcast" element={<Podcast />} />
                 <Route path="tutor" element={<Tutor />} />
