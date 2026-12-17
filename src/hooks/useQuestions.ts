@@ -28,13 +28,16 @@ export function useQuestions(includeAnnulled = false, enabled = true): UseQuesti
       setLoading(merged.size === 0 && settled < 2);
       setSyncError(failures.size === 2 ? 'Não foi possível carregar o banco de questões.'
         : failures.has('remote') ? 'Não foi possível atualizar o banco compartilhado. Mostrando o banco local.'
-        : failures.has('local') ? 'Não foi possível carregar o banco local. Mostrando o banco compartilhado.' : null);
+        : failures.has('local') ? 'Não foi possível carregar o banco local. Mostrando o banco compartilhado.'
+        // Sem conta a leitura é recusada por regra, não por falha: o banco local
+        // é o banco inteiro do app, e o aviso vermelho fazia parecer defeito.
+        : null);
     };
     getLocalQuestionBank(includeAnnulled).then(data => { local = data; })
       .catch(() => { failures.add('local'); })
       .finally(() => { settled++; publish(); });
     getQuestions().then(data => { remote = data; })
-      .catch(() => { failures.add('remote'); })
+      .catch((error) => { failures.add(/permission/i.test(String(error)) ? 'remote-auth' : 'remote'); })
       .finally(() => { settled++; publish(); });
     return () => { cancelled = true; };
   }, [includeAnnulled, enabled]);
