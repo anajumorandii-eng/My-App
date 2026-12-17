@@ -26,3 +26,9 @@ describe('StudyJourneyLinks', () => {
     expect(curriculumTopicForSummary({ subject: 'Biologia', topic: chapter })?.id).toBe(topic.id);
   });
 });
+
+it('não oferece destinos que não resolvem um tópico suplementar de questão', () => {
+  render(<MemoryRouter><StudyJourneyLinks topicId="q_fil_helenistica" /></MemoryRouter>);
+  expect(screen.queryByRole('link', { name: 'Explicar ao tutor' })).toBeNull();
+  expect(screen.getByRole('link', { name: 'Conferir com questões' })).toBeInTheDocument();
+});
