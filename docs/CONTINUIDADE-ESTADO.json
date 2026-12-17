@@ -2,17 +2,14 @@
   "schema_version": 1,
   "repository": "anajumorandii-eng/My-App",
   "branch": "main",
-  "source_commit": "713521000b150a780551cccefed1a9a340c7864f",
-  "generated_at_utc": "2026-12-17T02:52:00Z",
+  "source_commit": "b63af2711fd41ccab587100a1ba4c9ebc801bb64",
+  "generated_at_utc": "2026-12-17T03:46:02Z",
   "changed_files": [
-    "docs/inspecao-2026-12-17/README.md",
-    "src/components/StudyJourneyLinks.test.tsx",
-    "src/components/StudyJourneyLinks.tsx",
-    "src/hooks/useQuestions.ts",
-    "src/views/Evolucao.tsx",
-    "src/views/ObraDetalhe.progress.test.tsx",
-    "src/views/ObraDetalhe.tsx",
-    "src/views/ProvaBanca.tsx"
+    "src/App.tsx",
+    "src/views/ReviewSummaries.test.tsx",
+    "src/views/ReviewSummaries.tsx",
+    "src/views/Visual.test.tsx",
+    "src/views/Visual.tsx"
   ],
   "next_session": {
     "mode": "delta-only",
