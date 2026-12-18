@@ -35,6 +35,9 @@ export const OBRA_DECK_CYCLES: Record<string, readonly ExamCycle[]> = {
   'Quarenta Dias': ['2028', '2029'],
   'Lésbia': ['2029'],
   'Chá do Príncipe': ['2029'],
+  'A Vida Não É Útil': ['2027'],
+  'Morangos Mofados': ['2027'],
+  "Olhos d'Água": ['2027'],
 };
 
 /** Obras do baralho cobradas no ciclo; as de listas antigas ficam de fora. */
