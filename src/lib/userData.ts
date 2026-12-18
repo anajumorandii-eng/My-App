@@ -26,6 +26,8 @@ export interface QuestionAttempt {
   questionId: string;
   topicId: string;
   correct: boolean;
+  // Marcado antes de responder. Ausente nas tentativas anteriores ao recurso.
+  guessed?: boolean;
   date: string;
 }
 

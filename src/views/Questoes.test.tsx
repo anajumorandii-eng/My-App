@@ -125,6 +125,41 @@ describe('Questoes — banca, ano e fontes oficiais', () => {
     emit('Comentário da tentativa A');finish({text:'Comentário da tentativa A'});
     await waitFor(()=>expect(screen.queryByText('Comentário da tentativa A')).not.toBeInTheDocument());
   });
+  it('acerto no chute declarado antes conta como chute e pode ir ao Caderno', async () => {
+    const updateMastery = vi.fn();
+    masteryHook.mockReturnValue({ mastery: [], updateMastery, isPersisted: true, syncError: null });
+    const user = userEvent.setup();
+    render(<Questoes />);
+    await startIfReady(user);
+    await user.click(screen.getByRole('checkbox', { name: /Vou chutar esta/ }));
+    await user.click(screen.getByRole('button', { name: /Citoplasma/ }));
+    expect(screen.getByRole('checkbox', { name: /Vou chutar esta/ })).toBeDisabled();
+    expect(addUserAttemptMock).toHaveBeenCalledWith('user-1', expect.objectContaining({ correct: true, guessed: true }));
+    const [updater] = updateMastery.mock.calls[0];
+    const [updated] = updater([]);
+    expect(updated.level).toBeLessThan(50);
+    expect(screen.getByText(/Acerto no chute não conta como domínio/)).toBeInTheDocument();
+    await user.click(screen.getByRole('button', { name: 'Adicionar ao Caderno de Erros' }));
+    expect(addUserErrorLogMock).toHaveBeenCalledWith('user-1', expect.objectContaining({ type: 'unknown', confidence: 'baixa', notes: expect.stringContaining('Acerto no chute') }));
+    expect(requestAiTextMock).not.toHaveBeenCalled();
+  });
+
+  it('filtra por dificuldade e ordena do fácil ao difícil', async () => {
+    questionsHook.mockReturnValue({ questions: [
+      { ...QUESTION, id: 'dificil', prompt: 'Questão difícil', difficulty: 'hard' },
+      { ...QUESTION, id: 'facil', prompt: 'Questão fácil', difficulty: 'easy' },
+    ], syncError: null });
+    const user = userEvent.setup();
+    render(<Questoes />);
+    await startIfReady(user);
+    expect(screen.getByText('Questão difícil')).toBeInTheDocument();
+    await user.selectOptions(screen.getByRole('combobox', { name: 'Ordem' }), 'progressiva');
+    expect(screen.getByText('Questão fácil')).toBeInTheDocument();
+    await user.selectOptions(screen.getByRole('combobox', { name: 'Dificuldade' }), 'hard');
+    expect(screen.getByText('Questão difícil')).toBeInTheDocument();
+    expect(screen.queryByText('Questão fácil')).not.toBeInTheDocument();
+  });
+
   it('busca no enunciado sem acentos, preserva os filtros e limpa a resposta anterior', async () => {
     questionsHook.mockReturnValue({ questions: [
       { ...QUESTION, id: 'unicamp', examSource: { board: 'UNICAMP', year: 2026 } },
