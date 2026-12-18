@@ -2,11 +2,14 @@
   "schema_version": 1,
   "repository": "anajumorandii-eng/My-App",
   "branch": "main",
-  "source_commit": "af40bcd20f3fed18ec1d5180bc6f89f227b4a0fd",
-  "generated_at_utc": "2026-12-18T21:21:39Z",
+  "source_commit": "fbee2007ad1e52b3fa409524a7c230ca5620865a",
+  "generated_at_utc": "2026-12-18T21:53:51Z",
   "changed_files": [
-    "public/flashcards/obras.json",
-    "src/lib/obraFlashcardCycles.ts"
+    "src/lib/questionPractice.test.ts",
+    "src/lib/questionPractice.ts",
+    "src/lib/userData.ts",
+    "src/views/Questoes.test.tsx",
+    "src/views/Questoes.tsx"
   ],
   "next_session": {
     "mode": "delta-only",
