@@ -26,7 +26,12 @@ transbordo horizontal e botões sem nome acessível.
 
 - As datas da Unifesp em `src/data/examCalendar.ts` estão com confiança
   baixa. Não foram trocadas: confirmar no edital antes.
-- Visual e `/resumos-revisao` não têm `h1`; vale um título de página para
-  leitor de tela.
-- Jornada de estudo (Resumo → Visual → Questões → Erros) foi ligada na PR
-  #636; conferir com conta real os números que dependem do Firestore.
+- Conferir com conta real os números que dependem do Firestore.
+
+## Percurso de estudo (18/12, sem conta, 390 e 1366 px)
+
+Questões → buscar → responder → painel "Continue com o mesmo assunto" →
+Resumo, Visual, Tutor e Erros. Todos os destinos abriram no capítulo da
+questão, com título de página, sem erro e sem transbordo. Único defeito: o
+Tutor oferecia o próprio Tutor no painel; corrigido. Títulos de Visual e
+Resumos de revisão foram corrigidos na PR #638.

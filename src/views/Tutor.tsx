@@ -699,7 +699,7 @@ export default function Tutor() {
       </div>
 
       <details className="mb-4"><summary className="cursor-pointer text-sm font-semibold">Registrar o que lembro e como estou entendendo</summary><StudyReflectionPanel topicId={picker.topicId} topicName={picker.topic.name} subject={picker.topic.subject} /></details>
-      <div className="mb-4"><StudyJourneyLinks topicId={picker.topicId} chapter={picker.subtopic || undefined} /></div>
+      <div className="mb-4"><StudyJourneyLinks topicId={picker.topicId} chapter={picker.subtopic || undefined} current="tutor" /></div>
       {/* Panel container */}
       <Panel subject={picker.topic.subject} className="ni-panel flex flex-col min-h-[560px] max-h-[85vh] overflow-hidden">
         {mode === 'duvida' && <DuvidaPanel key={`${user?.uid ?? 'guest'}:${picker.topicId}:${picker.subtopic}`} {...picker} />}
