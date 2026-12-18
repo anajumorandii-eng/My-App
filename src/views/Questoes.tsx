@@ -25,7 +25,8 @@ const ERROR_TYPE_ORDER: ErrorLog['type'][] = [
 import { Skeleton } from '../components/ui/Skeleton';
 import { AiText } from '../components/AiText';
 import { TopicMastery, ErrorLog, Question } from '../types';
-import { applyReviewOutcome, qualityFromAnswerCorrectness } from '../lib/spacedRepetition';
+import { applyReviewOutcome } from '../lib/spacedRepetition';
+import { DIFFICULTY_LABELS, matchesDifficulty, orderForPractice, qualityFromAttempt, type DifficultyFilter, type PracticeOrder } from '../lib/questionPractice';
 import { motion, AnimatePresence } from 'motion/react';
 import {
   CheckCircle2,
@@ -79,6 +80,11 @@ export default function Questoes() {
   const [boardFilters, setBoardFilters] = useState<string[]>(requestedBoard !== 'all' ? [requestedBoard] : []);
   const [yearFilter, setYearFilter] = useState('all');
   const [searchQuery, setSearchQuery] = useState('');
+  const [difficultyFilter, setDifficultyFilter] = useState<DifficultyFilter>('all');
+  const [practiceOrder, setPracticeOrder] = useState<PracticeOrder>('banco');
+  // Declarado antes de responder, por questão: depois do gabarito a marca
+  // de chute deixaria de ser evidência.
+  const [guesses, setGuesses] = useState<Record<string, boolean>>({});
   const [filtersOpen, setFiltersOpen] = useState(true);
   const questionHeading = useRef<HTMLHeadingElement>(null);
   const examBoards = useMemo(() => [...new Set([...(requestedBoard !== 'all' ? [requestedBoard] : []), ...mockQuestions.flatMap(q => q.examSource ? [canonicalExamBoard(q.examSource.board)] : [])])].sort(), [mockQuestions, requestedBoard]);
@@ -132,9 +138,9 @@ export default function Questoes() {
   // de tópico e subtópico reflitam o que o filtro vai realmente entregar. Se
   // fosse depois, um tópico apareceria com 40 questões e abriria com zero.
   const scoped = useMemo(() => {
-    const base = mockQuestions.filter(q => (!onlyRealExams || q.examSource) && matchesSelectedExams(q, boardFilters, yearFilter) && matchesQuestionSearch(q, searchQuery));
+    const base = mockQuestions.filter(q => (!onlyRealExams || q.examSource) && matchesSelectedExams(q, boardFilters, yearFilter) && matchesQuestionSearch(q, searchQuery) && matchesDifficulty(q, difficultyFilter));
     return subjectFilter === 'Todas' ? base : base.filter((q) => q.subject === subjectFilter);
-  }, [mockQuestions, subjectFilter, onlyRealExams, boardFilters, yearFilter, searchQuery]);
+  }, [mockQuestions, subjectFilter, onlyRealExams, boardFilters, yearFilter, searchQuery, difficultyFilter]);
 
   // Quantas questões reais existem na matéria selecionada. Vai no rótulo do
   // botão porque, sem o número, um banco desatualizado e um filtro quebrado
@@ -183,24 +189,26 @@ export default function Questoes() {
 
   const pool = useMemo(() => {
     if (requestedQuestionId) return mockQuestions.filter(q => q.id === requestedQuestionId);
-    if (!topicFilters.length) return scoped;
+    if (!topicFilters.length) return orderForPractice(scoped, practiceOrder);
     const selected = new Set(topicFilters.flatMap(topicId =>
       filterByHierarchy(scoped, { topicId, subtopicId: subtopicFilter }, questionTopics).map(q => q.id)));
-    return scoped.filter(q => selected.has(q.id));
-  }, [mockQuestions, requestedQuestionId, scoped, topicFilters, subtopicFilter]);
+    return orderForPractice(scoped.filter(q => selected.has(q.id)), practiceOrder);
+  }, [mockQuestions, requestedQuestionId, scoped, topicFilters, subtopicFilter, practiceOrder]);
 
   const question = pool.length > 0 ? pool[index % pool.length] : null;
   const selectedOptionId = question ? answers[question.id] ?? null : null;
   const timer = useQuestionTimer(`${user?.uid ?? 'guest'}:${question?.id ?? 'empty'}`, Boolean(useTimer && question && question.status !== 'annulled'));
   const [expectedOverride, setExpectedOverride] = useState<number | null>(null);
   const expectedSeconds = expectedOverride ?? suggestedQuestionSeconds(question?.difficulty);
-  useEffect(() => { setHistory([]); setAnswers({}); submittedQuestions.current.clear(); setExpectedOverride(null); }, [user?.uid]);
+  useEffect(() => { setHistory([]); setAnswers({}); setGuesses({}); submittedQuestions.current.clear(); setExpectedOverride(null); }, [user?.uid]);
   useEffect(() => {
     invalidateQuestionAi();
     resetDiagnosisState();
   }, [question?.id, user?.uid]);
   const answered = selectedOptionId !== null;
   const isCorrect = answered && question !== null && selectedOptionId === question.correctOptionId;
+  const guessed = question ? Boolean(guesses[question.id]) : false;
+  const guessedRight = isCorrect && guessed;
   const correctCount = history.filter((h) => h.correct).length;
 
   const resetDiagnosisState = () => {
@@ -242,6 +250,7 @@ export default function Questoes() {
         delete next[requestedQuestionId];
         return next;
       });
+      setGuesses(previous => ({ ...previous, [requestedQuestionId]: false }));
     }
     resetQuestionState();
   }, [requestScope.get('topic'), requestScope.get('chapter'), requestScope.get('board'), requestedQuestionId, requestedTimer]);
@@ -306,7 +315,7 @@ export default function Questoes() {
         errorSignals: 0,
       };
 
-      const outcome = applyReviewOutcome(existing, qualityFromAnswerCorrectness(correct));
+      const outcome = applyReviewOutcome(existing, qualityFromAttempt(correct, Boolean(guesses[question.id])));
       const updated: TopicMastery = {
         ...existing,
         ...outcome,
@@ -324,6 +333,7 @@ export default function Questoes() {
         questionId: question.id,
         topicId: question.topicId,
         correct,
+        ...(guesses[question.id] ? { guessed: true } : {}),
         date: new Date().toISOString(),
       }).catch((error) => console.error('Failed to save attempt:', error));
     }
@@ -349,6 +359,7 @@ export default function Questoes() {
     setIndex(0);
     setHistory([]);
     setAnswers({});
+    setGuesses({});
     submittedQuestions.current.clear();
     setDeepExplanation(null);
     setErrorType('unknown');
@@ -429,7 +440,9 @@ export default function Questoes() {
       date: new Date().toISOString(),
       type: errorType,
       notes: [
-        `Erro registrado a partir de uma questão de prática (${origem}).`,
+        guessedRight
+          ? 'Acerto no chute: ela marcou antes de responder que estava chutando. O acerto não conta como domínio.'
+          : `Erro registrado a partir de uma questão de prática (${origem}).`,
         errorType === 'unknown' ? 'Ela não soube identificar o motivo — o caderno guardou assim em vez de chutar uma categoria.' : '',
         studentAccount.trim() ? `O que ela lembra ter pensado: ${studentAccount.trim()}` : '',
         `Resposta marcada: ${selectedOption?.text ?? ''}. Gabarito: ${correctOption?.text ?? ''}.`,
@@ -624,6 +637,20 @@ export default function Questoes() {
             {examYears.hasUnknown && <option value="unknown">Ano não identificado</option>}
           </select>
         </label>
+        <label className="crivo-topic-filter">
+          <span>Dificuldade</span>
+          <select value={difficultyFilter} onChange={e => { setDifficultyFilter(e.target.value as DifficultyFilter); resetQuestionState(); }}>
+            <option value="all">Todas as dificuldades</option>
+            {(Object.keys(DIFFICULTY_LABELS) as Exclude<DifficultyFilter, 'all'>[]).map(level => <option key={level} value={level}>{DIFFICULTY_LABELS[level]}</option>)}
+          </select>
+        </label>
+        <label className="crivo-topic-filter">
+          <span>Ordem</span>
+          <select value={practiceOrder} onChange={e => { setPracticeOrder(e.target.value as PracticeOrder); resetQuestionState(); }}>
+            <option value="banco">Como no banco</option>
+            <option value="progressiva">Do fácil ao difícil</option>
+          </select>
+        </label>
         <StudyMultiFilter label="Tópicos" allLabel={`Todos os tópicos (${scoped.length})`} selected={topicFilters}
           groups={topicGroups.map(group => ({ label: group.subject, options: group.nodes.map(node => ({ id: node.id, label: `${node.label} (${node.count})` })) }))}
           onChange={changeTopics} />
@@ -696,6 +723,13 @@ export default function Questoes() {
 
             <div className="ni-question min-w-0" style={{ maxWidth: 'none' }}><QuestionStatement question={question} /></div>
 
+            {question.status !== 'annulled' && (
+              <label className="flex min-h-11 items-center gap-2 text-sm">
+                <input type="checkbox" checked={guessed} disabled={answered}
+                  onChange={e => setGuesses(previous => ({ ...previous, [question.id]: e.target.checked }))} />
+                Vou chutar esta: marque antes de responder
+              </label>
+            )}
             <div className="ni-options" style={{ gridTemplateColumns: '1fr' }}>
               {question.options.map((option) => {
                 const isSelected = selectedOptionId === option.id;
@@ -756,7 +790,10 @@ export default function Questoes() {
 
                   {/* Bloco de erro. Aparece sempre que a resposta está errada —
                       o registro no caderno não depende de a IA ter respondido. */}
-                  {answered && !isCorrect && (
+                  {guessedRight && (
+                    <p className="mt-3 text-xs" role="status">Acerto no chute não conta como domínio: o tópico volta antes na revisão. Guarde no Caderno para estudar o que faltou.</p>
+                  )}
+                  {answered && (!isCorrect || guessedRight) && (
                     <div className="mt-3 p-3 rounded-lg border border-amber-500/30 bg-amber-500/10 text-xs text-amber-200 space-y-2">
                       {diagnosing && (
                         <div className="flex items-center gap-2 text-amber-300">
@@ -844,7 +881,10 @@ export default function Questoes() {
                               uma categoria no chute, abre o caminho de descobrir
                               — e o relato dela e o que torna o diagnostico
                               especifico em vez de generico. */}
-                          {errorType === 'unknown' && !diagnosing && (
+                          {/* No acerto no chute não há erro para diagnosticar: o prompt pede para
+                              reconstruir um raciocínio errado a partir da alternativa marcada, que
+                              aqui é o gabarito. Guardar no Caderno basta. */}
+                          {errorType === 'unknown' && !diagnosing && !guessedRight && (
                             <div className="space-y-1.5 rounded-lg border border-amber-500/30 bg-amber-500/5 p-2">
                               <label className="block text-[11px] text-amber-200/80" htmlFor="relato-erro">
                                 Se lembrar, escreva o que passou pela sua cabeça ao resolver. É opcional, mas é o que
