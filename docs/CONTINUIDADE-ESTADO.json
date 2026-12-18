@@ -2,11 +2,11 @@
   "schema_version": 1,
   "repository": "anajumorandii-eng/My-App",
   "branch": "main",
-  "source_commit": "a1e45921848fe1579b2cd3825337f240669a352e",
-  "generated_at_utc": "2026-12-18T20:50:25Z",
+  "source_commit": "af40bcd20f3fed18ec1d5180bc6f89f227b4a0fd",
+  "generated_at_utc": "2026-12-18T21:21:39Z",
   "changed_files": [
-    "docs/inspecao-2026-12-17/README.md",
-    "src/views/Tutor.tsx"
+    "public/flashcards/obras.json",
+    "src/lib/obraFlashcardCycles.ts"
   ],
   "next_session": {
     "mode": "delta-only",
