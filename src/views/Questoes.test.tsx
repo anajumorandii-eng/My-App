@@ -168,6 +168,10 @@ describe('Questoes — banca, ano e fontes oficiais', () => {
     expect(addUserErrorLogMock).toHaveBeenCalledTimes(2);
     expect(addUserErrorLogMock).toHaveBeenCalledWith('user-1', expect.objectContaining({ type: 'unknown', confidence: 'baixa' }), { onlyIfMissing: true });
     expect(requestAiTextMock).not.toHaveBeenCalled();
+    await user.click(screen.getAllByRole('link', { name: /topic-1|Fisiologia|.+/ }).find(l => l.getAttribute('href')?.startsWith('/questoes?topic='))!);
+    expect(screen.queryByText('Resultado do simulado')).not.toBeInTheDocument();
+    await user.click(screen.getByRole('button', { name: 'Voltar ao resultado do simulado' }));
+    expect(screen.getByText('Resultado do simulado')).toBeInTheDocument();
   });
 
   it('filtra por dificuldade e ordena do fácil ao difícil', async () => {

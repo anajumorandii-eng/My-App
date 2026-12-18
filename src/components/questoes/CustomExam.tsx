@@ -195,8 +195,12 @@ export function CustomExam({ bank, state, onChange, onExit }: {
         <legend className="sr-only">Alternativas</legend>
         {question.options.map(option => (
           <button key={option.id} type="button" aria-pressed={state.answers[question.id] === option.id}
-            onClick={() => setAnswer(option.id)} className="text-xs" style={{ textAlign: 'left', display: 'flex', gap: 10 }}>
+            onClick={() => setAnswer(option.id)} className="text-xs"
+            // Sem gabarito na prova, a marca é só "esta foi a escolhida", e precisa
+            // aparecer ao voltar à questão; foco e hover não guardam isso.
+            style={{ textAlign: 'left', display: 'flex', gap: 10, ...(state.answers[question.id] === option.id ? { outline: '2px solid var(--action-primary)', outlineOffset: -2, fontWeight: 600 } : {}) }}>
             <b>{option.id.toUpperCase()}</b><span>{option.text}</span>
+            {state.answers[question.id] === option.id && <span className="ml-auto">· marcada</span>}
           </button>
         ))}
       </fieldset>

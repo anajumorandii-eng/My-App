@@ -65,7 +65,13 @@ export default function Questoes() {
   const { updateMastery, isPersisted, syncError } = useUserMastery();
   const [customExam, setCustomExamState] = useState<CustomExamState | null>(() => readCustomExam(user?.uid));
   const [examSize, setExamSize] = useState<number>(CUSTOM_EXAM_SIZES[0]);
-  const setCustomExam = (next: CustomExamState | null) => { setCustomExamState(next); writeCustomExam(user?.uid, next); };
+  // A navegação explícita para treino (link do relatório, revisita vinda do
+  // Caderno) suspende o simulado em vez de ficar escondida atrás dele.
+  const [examSuspended, setExamSuspended] = useState(false);
+  const setCustomExam = (next: CustomExamState | null) => { setCustomExamState(next); setExamSuspended(false); writeCustomExam(user?.uid, next); };
+  // A autenticação chega depois da montagem: sem isto o simulado lido seria o
+  // do aparelho sem conta, e o da conta nunca voltaria.
+  useEffect(() => { setCustomExamState(readCustomExam(user?.uid)); }, [user?.uid]);
   const { questions: mockQuestions, loading: questionsLoading, syncError: questionsSyncError } = useQuestions(true);
   const subjects = useMemo(() => ['Todas', ...new Set(mockQuestions.map((q) => q.subject))], [mockQuestions]);
   const localLocation = useContext(UNSAFE_LocationContext);
@@ -258,6 +264,7 @@ export default function Questoes() {
       setGuesses(previous => ({ ...previous, [requestedQuestionId]: false }));
     }
     resetQuestionState();
+    if (requestScope.get('topic') || requestedQuestionId) setExamSuspended(true);
   }, [requestScope.get('topic'), requestScope.get('chapter'), requestScope.get('board'), requestedQuestionId, requestedTimer]);
 
   const changeSubject = (subject: string) => {
@@ -696,14 +703,19 @@ export default function Questoes() {
               onClick={() => setCustomExam({ questionIds: pickCustomExam(pool, examSize, Date.now()), answers: {}, guesses: {}, startedAt: new Date().toISOString() })}>
               Montar simulado com estes filtros
             </Button>
+            {customExam && examSuspended && (
+              <Button type="button" variant="ghost" onClick={() => setExamSuspended(false)}>
+                {customExam.finishedAt ? 'Voltar ao resultado do simulado' : 'Retomar simulado'}
+              </Button>
+            )}
           </span>
           <p className="text-xs text-[var(--dim)]">Os filtros ficam recolhidos após a busca. O cronômetro é opcional; você pode responder diretamente.</p>
         </div>
         </form>
       </section>}
 
-      {customExam ? (
-        <CustomExam bank={mockQuestions} state={customExam} onChange={setCustomExam} onExit={() => setCustomExam(null)} />
+      {customExam && !examSuspended ? (
+        <CustomExam key={customExam.startedAt} bank={mockQuestions} state={customExam} onChange={setCustomExam} onExit={() => setCustomExam(null)} />
       ) : question ? (
         <section className="grid grid-cols-1">
           {/* Left Workspace Panel */}
