@@ -200,7 +200,7 @@ export default function Questoes() {
   const timer = useQuestionTimer(`${user?.uid ?? 'guest'}:${question?.id ?? 'empty'}`, Boolean(useTimer && question && question.status !== 'annulled'));
   const [expectedOverride, setExpectedOverride] = useState<number | null>(null);
   const expectedSeconds = expectedOverride ?? suggestedQuestionSeconds(question?.difficulty);
-  useEffect(() => { setHistory([]); setAnswers({}); submittedQuestions.current.clear(); setExpectedOverride(null); }, [user?.uid]);
+  useEffect(() => { setHistory([]); setAnswers({}); setGuesses({}); submittedQuestions.current.clear(); setExpectedOverride(null); }, [user?.uid]);
   useEffect(() => {
     invalidateQuestionAi();
     resetDiagnosisState();
@@ -250,6 +250,7 @@ export default function Questoes() {
         delete next[requestedQuestionId];
         return next;
       });
+      setGuesses(previous => ({ ...previous, [requestedQuestionId]: false }));
     }
     resetQuestionState();
   }, [requestScope.get('topic'), requestScope.get('chapter'), requestScope.get('board'), requestedQuestionId, requestedTimer]);
@@ -358,6 +359,7 @@ export default function Questoes() {
     setIndex(0);
     setHistory([]);
     setAnswers({});
+    setGuesses({});
     submittedQuestions.current.clear();
     setDeepExplanation(null);
     setErrorType('unknown');
@@ -879,7 +881,10 @@ export default function Questoes() {
                               uma categoria no chute, abre o caminho de descobrir
                               — e o relato dela e o que torna o diagnostico
                               especifico em vez de generico. */}
-                          {errorType === 'unknown' && !diagnosing && (
+                          {/* No acerto no chute não há erro para diagnosticar: o prompt pede para
+                              reconstruir um raciocínio errado a partir da alternativa marcada, que
+                              aqui é o gabarito. Guardar no Caderno basta. */}
+                          {errorType === 'unknown' && !diagnosing && !guessedRight && (
                             <div className="space-y-1.5 rounded-lg border border-amber-500/30 bg-amber-500/5 p-2">
                               <label className="block text-[11px] text-amber-200/80" htmlFor="relato-erro">
                                 Se lembrar, escreva o que passou pela sua cabeça ao resolver. É opcional, mas é o que

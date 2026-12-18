@@ -139,6 +139,7 @@ describe('Questoes — banca, ano e fontes oficiais', () => {
     const [updated] = updater([]);
     expect(updated.level).toBeLessThan(50);
     expect(screen.getByText(/Acerto no chute não conta como domínio/)).toBeInTheDocument();
+    expect(screen.queryByRole('button', { name: /Descobrir o motivo/ })).not.toBeInTheDocument();
     await user.click(screen.getByRole('button', { name: 'Adicionar ao Caderno de Erros' }));
     expect(addUserErrorLogMock).toHaveBeenCalledWith('user-1', expect.objectContaining({ type: 'unknown', confidence: 'baixa', notes: expect.stringContaining('Acerto no chute') }));
     expect(requestAiTextMock).not.toHaveBeenCalled();
