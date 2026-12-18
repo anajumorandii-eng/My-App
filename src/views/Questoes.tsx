@@ -28,6 +28,8 @@ import { TopicMastery, ErrorLog, Question } from '../types';
 import { applyReviewOutcome } from '../lib/spacedRepetition';
 import { DIFFICULTY_LABELS, matchesDifficulty, orderForPractice, qualityFromAttempt, type DifficultyFilter, type PracticeOrder } from '../lib/questionPractice';
 import { motion, AnimatePresence } from 'motion/react';
+import { CustomExam, readCustomExam, writeCustomExam } from '../components/questoes/CustomExam';
+import { CUSTOM_EXAM_SIZES, pickCustomExam, type CustomExamState } from '../lib/customExam';
 import {
   CheckCircle2,
   XCircle,
@@ -61,6 +63,9 @@ function examSourceLabel(source: Question['examSource'] | string | undefined, st
 export default function Questoes() {
   const { user } = useAuth();
   const { updateMastery, isPersisted, syncError } = useUserMastery();
+  const [customExam, setCustomExamState] = useState<CustomExamState | null>(() => readCustomExam(user?.uid));
+  const [examSize, setExamSize] = useState<number>(CUSTOM_EXAM_SIZES[0]);
+  const setCustomExam = (next: CustomExamState | null) => { setCustomExamState(next); writeCustomExam(user?.uid, next); };
   const { questions: mockQuestions, loading: questionsLoading, syncError: questionsSyncError } = useQuestions(true);
   const subjects = useMemo(() => ['Todas', ...new Set(mockQuestions.map((q) => q.subject))], [mockQuestions]);
   const localLocation = useContext(UNSAFE_LocationContext);
@@ -682,12 +687,24 @@ export default function Questoes() {
 
         <div className="flex flex-wrap items-center gap-3">
           <Button type="submit" disabled={questionsLoading || !pool.length}>Buscar questões</Button>
+          <span className="flex flex-wrap items-center gap-2">
+            <label className="text-xs" htmlFor="custom-exam-size">Simulado com</label>
+            <select id="custom-exam-size" className="ni-field" value={examSize} onChange={e => setExamSize(Number(e.target.value))}>
+              {CUSTOM_EXAM_SIZES.map(size => <option key={size} value={size}>{size} questões</option>)}
+            </select>
+            <Button type="button" variant="ghost" disabled={questionsLoading || !pool.length}
+              onClick={() => setCustomExam({ questionIds: pickCustomExam(pool, examSize, Date.now()), answers: {}, guesses: {}, startedAt: new Date().toISOString() })}>
+              Montar simulado com estes filtros
+            </Button>
+          </span>
           <p className="text-xs text-[var(--dim)]">Os filtros ficam recolhidos após a busca. O cronômetro é opcional; você pode responder diretamente.</p>
         </div>
         </form>
       </section>}
 
-      {question ? (
+      {customExam ? (
+        <CustomExam bank={mockQuestions} state={customExam} onChange={setCustomExam} onExit={() => setCustomExam(null)} />
+      ) : question ? (
         <section className="grid grid-cols-1">
           {/* Left Workspace Panel */}
           <Panel subject={question.subject} interactive className="ni-panel ni-workspace">

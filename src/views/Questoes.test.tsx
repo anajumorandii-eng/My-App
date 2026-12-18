@@ -38,6 +38,7 @@ const QUESTION: Question = {
 
 beforeEach(() => {
   vi.clearAllMocks();
+  localStorage.clear();
   authHook.mockReturnValue({ user: { uid: 'user-1' } });
   masteryHook.mockReturnValue({ mastery: [], updateMastery: vi.fn(), isPersisted: true, syncError: null });
   questionsHook.mockReturnValue({ questions: [QUESTION], syncError: null });
@@ -142,6 +143,30 @@ describe('Questoes — banca, ano e fontes oficiais', () => {
     expect(screen.queryByRole('button', { name: /Descobrir o motivo/ })).not.toBeInTheDocument();
     await user.click(screen.getByRole('button', { name: 'Adicionar ao Caderno de Erros' }));
     expect(addUserErrorLogMock).toHaveBeenCalledWith('user-1', expect.objectContaining({ type: 'unknown', confidence: 'baixa', notes: expect.stringContaining('Acerto no chute') }));
+    expect(requestAiTextMock).not.toHaveBeenCalled();
+  });
+
+  it('simulado: sem gabarito durante a prova, relatório por tópico e chute fora do acerto firme', async () => {
+    localStorage.clear();
+    const updateMastery = vi.fn();
+    masteryHook.mockReturnValue({ mastery: [], updateMastery, isPersisted: true, syncError: null });
+    questionsHook.mockReturnValue({ questions: [QUESTION, { ...QUESTION, id: 'q2', prompt: 'Segunda questão' }], syncError: null });
+    const user = userEvent.setup();
+    render(<MemoryRouter><Questoes /></MemoryRouter>);
+    await user.click(screen.getByRole('button', { name: 'Montar simulado com estes filtros' }));
+    expect(screen.getByText(/questão 1 de 2/)).toBeInTheDocument();
+    await user.click(screen.getByRole('checkbox', { name: 'Estou chutando esta' }));
+    await user.click(screen.getByRole('button', { name: /Citoplasma/ }));
+    expect(screen.queryByText(/Gabarito/)).not.toBeInTheDocument();
+    await user.click(screen.getByRole('button', { name: 'Próxima' }));
+    await user.click(screen.getByRole('button', { name: /Mitocôndria/ }));
+    await user.click(screen.getByRole('button', { name: 'Entregar simulado' }));
+    expect(screen.getByText(/0 de 2 com acerto firme · 1 no chute · 1 erro/)).toBeInTheDocument();
+    expect(updateMastery).toHaveBeenCalledTimes(2);
+    expect(addUserAttemptMock).toHaveBeenCalledWith('user-1', expect.objectContaining({ questionId: expect.any(String), correct: true, guessed: true }));
+    await user.click(screen.getByRole('button', { name: /Guardar 2 questões no Caderno/ }));
+    expect(addUserErrorLogMock).toHaveBeenCalledTimes(2);
+    expect(addUserErrorLogMock).toHaveBeenCalledWith('user-1', expect.objectContaining({ type: 'unknown', confidence: 'baixa' }), { onlyIfMissing: true });
     expect(requestAiTextMock).not.toHaveBeenCalled();
   });
 
