@@ -1,0 +1,111 @@
+{
+  "board": "UNICAMP",
+  "year": 2024,
+  "phase": "1ª fase",
+  "version": "Q/Y",
+  "examUrl": "https://www.comvest.unicamp.br/vest2024/F1/f12024Q_Y.pdf",
+  "answerKeyUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2023/10/Q_Y.pdf",
+  "examSha256": "f6c8212438d9f603c3847e0dc33c4c812c7ec5efc402a06ba6ca2382bb1cf288",
+  "answerKeySha256": "6253a17b84ac9f2b39bd927d88c360c8aba6c71c783f62ad4e17d68a6356062f",
+  "answerKeyTextSha256": "62cf4f93f46022578ef69c7b1e0a43ed2344c8d2eafd895c717f6cbf3e0c5515",
+  "itemsFile": "scripts/data/unicamp-2024-qy.json",
+  "answerKeyTextFile": "gabaritos/UNICAMP/UNICAMP-2024_Provas_Q_e_Y.txt",
+  "verifiedOn": "2026-12-19",
+  "media": [
+    {
+      "page": 3,
+      "url": "/question-media/oficiais/unicamp-2024-qy/p03.webp",
+      "sha256": "7fdd6a87deca3b69cdadb012f444147ea39c9908fc3c3c87a4d94c8078addb68"
+    },
+    {
+      "page": 4,
+      "url": "/question-media/oficiais/unicamp-2024-qy/p04.webp",
+      "sha256": "919a22a337a39c565d37cd3e8fe4baf64282eff05c39eca8bee23b80eea1adeb"
+    },
+    {
+      "page": 5,
+      "url": "/question-media/oficiais/unicamp-2024-qy/p05.webp",
+      "sha256": "cf67f2eb98c303f43222439765b0d01ad0ce97c8494fb5bd5632cfba193af93c"
+    },
+    {
+      "page": 6,
+      "url": "/question-media/oficiais/unicamp-2024-qy/p06.webp",
+      "sha256": "332259019c88e3d6a47fde015143e4606e0ed4435cba838b38b818f3724d5f47"
+    },
+    {
+      "page": 7,
+      "url": "/question-media/oficiais/unicamp-2024-qy/p07.webp",
+      "sha256": "9c093e770c8901c149ab8eb59c72a9950a87af307b77e5e26bfc825961e0a5bf"
+    },
+    {
+      "page": 8,
+      "url": "/question-media/oficiais/unicamp-2024-qy/p08.webp",
+      "sha256": "75c8633e2be3b063de1e4ab3ca60b8ac4d8425cebba8761ae7e303f42e819286"
+    },
+    {
+      "page": 9,
+      "url": "/question-media/oficiais/unicamp-2024-qy/p09.webp",
+      "sha256": "55cdf4e7602b5786e28abb8f35c4afd07c1bd87509623537d387db7aaf187b9c"
+    },
+    {
+      "page": 10,
+      "url": "/question-media/oficiais/unicamp-2024-qy/p10.webp",
+      "sha256": "7f92f7dfee2f7f30fb4877bdf2849bfbae9a0f39c7c665bef3b046e657b0a462"
+    },
+    {
+      "page": 11,
+      "url": "/question-media/oficiais/unicamp-2024-qy/p11.webp",
+      "sha256": "6e0484f9105a5078d0b6c9930562626edb5a9bd1160648d298337cd8d4f5f844"
+    },
+    {
+      "page": 12,
+      "url": "/question-media/oficiais/unicamp-2024-qy/p12.webp",
+      "sha256": "c8bfc4e20943887cc2c4bd7f5ac45ade27f849acf3d05d9198942ed039cb51e5"
+    },
+    {
+      "page": 13,
+      "url": "/question-media/oficiais/unicamp-2024-qy/p13.webp",
+      "sha256": "ecc4d78a54f776a97c911b255b11eac1cf67ae1a03c3d86215d60146c540685c"
+    },
+    {
+      "page": 14,
+      "url": "/question-media/oficiais/unicamp-2024-qy/p14.webp",
+      "sha256": "fe6265fdf73035d28a7a1d29c2b8b92092fb905ff5b69511e05640009e86a24f"
+    },
+    {
+      "page": 15,
+      "url": "/question-media/oficiais/unicamp-2024-qy/p15.webp",
+      "sha256": "0c958bb883931a953fc9d762c16a650b12ef5517e36af75504c6f684bea8adf0"
+    },
+    {
+      "page": 16,
+      "url": "/question-media/oficiais/unicamp-2024-qy/p16.webp",
+      "sha256": "58ed37aeac5b0f1c8b023b37a117c9b81ccd8b5eed08b04760963e4a03cf5ee8"
+    },
+    {
+      "page": 17,
+      "url": "/question-media/oficiais/unicamp-2024-qy/p17.webp",
+      "sha256": "3cb002e44efcb4b21236190745d9ab52568ad99ab93175781fe4ade367ef835c"
+    },
+    {
+      "page": 18,
+      "url": "/question-media/oficiais/unicamp-2024-qy/p18.webp",
+      "sha256": "ead7f2ef798f67ffb2e51017755d09c7f401802dbeb839f7545c677e5db3ff01"
+    },
+    {
+      "page": 19,
+      "url": "/question-media/oficiais/unicamp-2024-qy/p19.webp",
+      "sha256": "b55b6fb0b989015a4fb92cdbdf0ae6eb1ff65597187ff6390854ae84b2364c07"
+    },
+    {
+      "page": 20,
+      "url": "/question-media/oficiais/unicamp-2024-qy/p20.webp",
+      "sha256": "29ee41a504ffa1f444da0a07b533fb83492b6cfb6d0ce9f9e319f4e4e0ccee53"
+    },
+    {
+      "page": 21,
+      "url": "/question-media/oficiais/unicamp-2024-qy/p21.webp",
+      "sha256": "93a06b079cf0af567c0aff3e71e4deea618043c84b6561966af7bcdb58fc0b2e"
+    }
+  ]
+}
