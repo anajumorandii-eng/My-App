@@ -1,0 +1,129 @@
+{
+  "board": "UNICAMP",
+  "year": 2023,
+  "phase": "1ª fase",
+  "version": "Q/Z",
+  "examUrl": "https://www.comvest.unicamp.br/vest2023/F1/f12023Q_Z.pdf",
+  "answerKeyUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2022/11/Gabarito_F1_VEST2023_V2.pdf",
+  "examSha256": "520cf58ec2d0b431991188ab0d36c9227e234dcee3dbab6eb47e4f0a2af6a816",
+  "answerKeySha256": "be77271c63a7d1439f6ab2ffe6468ab5451b75d5a48fed5b0468afdfae9808da",
+  "answerKeyTextSha256": "2292f9ebf47e0e85c13f8f3daca2d82e544b77e23497bbfdd8d89cde8bd7c9d6",
+  "itemsFile": "scripts/data/unicamp-2023-qz.json",
+  "answerKeyTextFile": "gabaritos/UNICAMP/UNICAMP-2023_Provas_Q_e_Z.txt",
+  "verifiedOn": "2026-12-20",
+  "excludedNumbers": [
+    23
+  ],
+  "media": [
+    {
+      "page": 3,
+      "url": "/question-media/oficiais/unicamp-2023-qz/p03.webp",
+      "sha256": "4dfdbf3bbf3a0c4ca8ac0f4e3d0ec97d154fafe74e1cc33d5aaec73640d2cfd0"
+    },
+    {
+      "page": 4,
+      "url": "/question-media/oficiais/unicamp-2023-qz/p04.webp",
+      "sha256": "382cf17e1ee12492a8a0e9f8b4bcbfe60d38f9183c1375a22afb9be06d4d8356"
+    },
+    {
+      "page": 5,
+      "url": "/question-media/oficiais/unicamp-2023-qz/p05.webp",
+      "sha256": "9d856bb89747ef31e526096d8e53a9ac79b8ab500874054b0a0e4332d1210ea3"
+    },
+    {
+      "page": 6,
+      "url": "/question-media/oficiais/unicamp-2023-qz/p06.webp",
+      "sha256": "b3d19be8f0117dc28ec87e7b22ca9cd3bedaf5110396ac57c64844026a3366b7"
+    },
+    {
+      "page": 7,
+      "url": "/question-media/oficiais/unicamp-2023-qz/p07.webp",
+      "sha256": "b706540f683bd614a55e198901c5ec7e08ad94a7cf1578c44dcde380c94039d8"
+    },
+    {
+      "page": 8,
+      "url": "/question-media/oficiais/unicamp-2023-qz/p08.webp",
+      "sha256": "51329c5e2c59cbff26bc29028d20233dfe8c69ad3ada18f97d477383c2ede3f0"
+    },
+    {
+      "page": 9,
+      "url": "/question-media/oficiais/unicamp-2023-qz/p09.webp",
+      "sha256": "c241b69ef46d3a98951927c0e3a169e5bd3e255a6e33caa6077a18e419a6aa84"
+    },
+    {
+      "page": 10,
+      "url": "/question-media/oficiais/unicamp-2023-qz/p10.webp",
+      "sha256": "b370dde27639ee8f73debdd9fca5dfd3cf44f14f63a41383eb2213a214148e4a"
+    },
+    {
+      "page": 11,
+      "url": "/question-media/oficiais/unicamp-2023-qz/p11.webp",
+      "sha256": "1b6cfc3c4168ab880dd76a3900371eef6f261fb8329061cf5a0d6e15dded0bd7"
+    },
+    {
+      "page": 12,
+      "url": "/question-media/oficiais/unicamp-2023-qz/p12.webp",
+      "sha256": "7f1b62c9a79c41733f06d6d311712fde9928867554d4b57869a096bbc1395d3b"
+    },
+    {
+      "page": 13,
+      "url": "/question-media/oficiais/unicamp-2023-qz/p13.webp",
+      "sha256": "2ab8649f5da02b27e376ba9230b9aae7c68f457c706799871e44b5c94c9e760a"
+    },
+    {
+      "page": 14,
+      "url": "/question-media/oficiais/unicamp-2023-qz/p14.webp",
+      "sha256": "e250d9a26dbb5a43c04b5b3cfae50b2c037cc859d3b18734dc6d8c37ec889999"
+    },
+    {
+      "page": 15,
+      "url": "/question-media/oficiais/unicamp-2023-qz/p15.webp",
+      "sha256": "92823aba92b5179b4cf2e263efad96dfc94369a308e1118ad2670d5977076a88"
+    },
+    {
+      "page": 16,
+      "url": "/question-media/oficiais/unicamp-2023-qz/p16.webp",
+      "sha256": "8ac57eed61c336c72dd889f54917af4242865f17e8c160465f71522daddff664"
+    },
+    {
+      "page": 17,
+      "url": "/question-media/oficiais/unicamp-2023-qz/p17.webp",
+      "sha256": "72fc61c531a102103b59ab805f6d55f204856c1a270b8c0b6cfc01699a454cc3"
+    },
+    {
+      "page": 18,
+      "url": "/question-media/oficiais/unicamp-2023-qz/p18.webp",
+      "sha256": "2135d17f6ca5829e7a1f33b785f82a4123e2d5c2b5c5ca78c40382dddee81214"
+    },
+    {
+      "page": 19,
+      "url": "/question-media/oficiais/unicamp-2023-qz/p19.webp",
+      "sha256": "e471f9514a597f5ed6e97fb26bdae4371ea5ab0b9b15ce4ec469f03e74a2d024"
+    },
+    {
+      "page": 20,
+      "url": "/question-media/oficiais/unicamp-2023-qz/p20.webp",
+      "sha256": "b2bacd189a632d526a53e28ffdb62cde337e7ed2b892878028b32f308d0cea0a"
+    },
+    {
+      "page": 21,
+      "url": "/question-media/oficiais/unicamp-2023-qz/p21.webp",
+      "sha256": "e869d181ae6c29782537a90234cc4bea3746d89890fcbbcc2139db3595ce10b4"
+    },
+    {
+      "page": 22,
+      "url": "/question-media/oficiais/unicamp-2023-qz/p22.webp",
+      "sha256": "22ca77cd198c1ffff6b0ac8f63647ba15f9b9d8eb7a54813c32bf8b879931490"
+    },
+    {
+      "page": 23,
+      "url": "/question-media/oficiais/unicamp-2023-qz/p23.webp",
+      "sha256": "34e938626613d10cd07e6fcfb298d2bfbbff5c609cc3bf44323b856b7aa13f03"
+    },
+    {
+      "page": 24,
+      "url": "/question-media/oficiais/unicamp-2023-qz/p24.webp",
+      "sha256": "3bf9364c5e796b38adbadf63f82166e453ab2228ba3c34f2901c6ffec5db4f9a"
+    }
+  ]
+}
