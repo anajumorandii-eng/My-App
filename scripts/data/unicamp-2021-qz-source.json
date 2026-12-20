@@ -1,0 +1,114 @@
+{
+  "board": "UNICAMP",
+  "year": 2021,
+  "phase": "1ª fase",
+  "version": "Q/Z",
+  "examUrl": "https://www.comvest.unicamp.br/vest2021/F1/f12021Q_Z.pdf",
+  "answerKeyUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2021/01/DIA2_gabarito_2020.pdf",
+  "examSha256": "29ce2931e0bd4def89f3302d74815cb07672da5bfd67b0d40f542be14c78a23f",
+  "answerKeySha256": "689ef965aea544a50f56624f925acbcfcbeafe557fce16bb0f8b5f81e6c0ffa3",
+  "answerKeyTextSha256": "09f9532719eae9e49a639cc6fed87a769115c575a91aa45fffa03193fa15d398",
+  "itemsFile": "scripts/data/unicamp-2021-qz.json",
+  "answerKeyTextFile": "gabaritos/UNICAMP/UNICAMP-2021_Provas_Q_e_Z.txt",
+  "verifiedOn": "2026-12-20",
+  "excludedNumbers": [
+    48
+  ],
+  "media": [
+    {
+      "page": 3,
+      "url": "/question-media/oficiais/unicamp-2021-qz/p03.webp",
+      "sha256": "ed826b88298d8c65c31476a7540dfc6784c87d9eb141a188e181ced34a008fd3"
+    },
+    {
+      "page": 4,
+      "url": "/question-media/oficiais/unicamp-2021-qz/p04.webp",
+      "sha256": "b95ebc24077d98ab9c236c0372e88853eb2cdbef87a1a68f533b2be579981540"
+    },
+    {
+      "page": 5,
+      "url": "/question-media/oficiais/unicamp-2021-qz/p05.webp",
+      "sha256": "0d362cb49211c2b7f93d070d4929bd4259706147e771832f8c17cf8e74dca695"
+    },
+    {
+      "page": 6,
+      "url": "/question-media/oficiais/unicamp-2021-qz/p06.webp",
+      "sha256": "7c3aee130ee19b28468eeedf592d076c5a485f18811f34599d616720d2a662fa"
+    },
+    {
+      "page": 7,
+      "url": "/question-media/oficiais/unicamp-2021-qz/p07.webp",
+      "sha256": "74e55b7bb703709dca3243451233c552542f0b3cf5800a2844b6700ad13e2d7f"
+    },
+    {
+      "page": 8,
+      "url": "/question-media/oficiais/unicamp-2021-qz/p08.webp",
+      "sha256": "948b23613fb8893af27c4cfd28c201deba3c40a60a7b536e30397d0e5531c917"
+    },
+    {
+      "page": 9,
+      "url": "/question-media/oficiais/unicamp-2021-qz/p09.webp",
+      "sha256": "b588d1bd44ad1be7cb672bcfd9cd4ea6fdbf22c9431414cedfe575d6c33d636d"
+    },
+    {
+      "page": 10,
+      "url": "/question-media/oficiais/unicamp-2021-qz/p10.webp",
+      "sha256": "db855db6448b2c9d625671a0978859068890baa86bb83e82aa3448833b39684d"
+    },
+    {
+      "page": 11,
+      "url": "/question-media/oficiais/unicamp-2021-qz/p11.webp",
+      "sha256": "da8b91ea099416924819d2cfc4637178cbc2f7ad1c2be48d509872e45ea054bc"
+    },
+    {
+      "page": 12,
+      "url": "/question-media/oficiais/unicamp-2021-qz/p12.webp",
+      "sha256": "c6387d65488c9f31f1da06042c9864fb8ee369cec1f475632ecb8fcaee1b40c2"
+    },
+    {
+      "page": 13,
+      "url": "/question-media/oficiais/unicamp-2021-qz/p13.webp",
+      "sha256": "c08bb274075eb410cd3f24903e4996f8bdc34c2ab5d57ef516f932728f236362"
+    },
+    {
+      "page": 14,
+      "url": "/question-media/oficiais/unicamp-2021-qz/p14.webp",
+      "sha256": "8d9486672dc4f3f4b4caa3e5d8045d086225729584cfebb0355922683499c4b0"
+    },
+    {
+      "page": 15,
+      "url": "/question-media/oficiais/unicamp-2021-qz/p15.webp",
+      "sha256": "d92e966145e3a0e698950eab51a1385d7fb88a3bf75b5d4da9d646a8a4ed202e"
+    },
+    {
+      "page": 16,
+      "url": "/question-media/oficiais/unicamp-2021-qz/p16.webp",
+      "sha256": "757212c5f487ccefc419c79fbf00b8b881e2c0d629041aa2e3d667b250daff55"
+    },
+    {
+      "page": 17,
+      "url": "/question-media/oficiais/unicamp-2021-qz/p17.webp",
+      "sha256": "9d1043b71b8ded9ad789ae9ff72c6bd5c2fdee6de6a2d7d94a283fe9795bb7b1"
+    },
+    {
+      "page": 18,
+      "url": "/question-media/oficiais/unicamp-2021-qz/p18.webp",
+      "sha256": "c628c6c5bae185ee4ee8f7eb5e8ae96d356a5a9c7fbcac2d33d04a68b169f423"
+    },
+    {
+      "page": 19,
+      "url": "/question-media/oficiais/unicamp-2021-qz/p19.webp",
+      "sha256": "86259f1a834daabe8480e80b8954ee4bc2e888e7fbb3d1ef2086e963a31999f5"
+    },
+    {
+      "page": 20,
+      "url": "/question-media/oficiais/unicamp-2021-qz/p20.webp",
+      "sha256": "f6599bf7cdc68bb53fd0baaca396ea74ae75d6235a56157b49adff2c2c352bad"
+    },
+    {
+      "page": 21,
+      "url": "/question-media/oficiais/unicamp-2021-qz/p21.webp",
+      "sha256": "75cb2f59ad464c9bfb18a45ab5b01633b0d1d9fd429c6743be2ea99f0d247c83"
+    }
+  ]
+}
