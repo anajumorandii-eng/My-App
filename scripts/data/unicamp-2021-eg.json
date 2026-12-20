@@ -1,0 +1,3536 @@
+[
+  {
+    "number": 1,
+    "topicId": "por_lit_contemporanea",
+    "subject": "Português",
+    "chapter": "Cancioneiro Popular Brasileiro",
+    "title": "Rap, Duchamp e apropriação",
+    "concept": "Apropriação artística: rap e vanguardas.",
+    "steps": [
+      "Shusterman compara os procedimentos do rap (montagem, mixagem, scratching, trechos de outras obras) às apropriações das 'artes maiores', como a Mona Lisa de bigode de Duchamp.",
+      "Nos dois casos, toma-se algo já existente e se lhe dá novo sentido, com imaginação e crítica.",
+      "B transpõe isso para os Racionais MC's: incorporar referências culturais é comparável ao bigode na Mona Lisa.",
+      "A nega a comparação que o texto faz; C e D negam valor artístico ou crítica social, o contrário do excerto.",
+      "Confira B."
+    ],
+    "trap": "Escolher D porque o rap mistura cultura erudita e de massa; a alternativa termina dizendo que as obras são 'destituídas de crítica social', o que é falso.",
+    "retrieval": [
+      "Que procedimentos do rap o texto lista?",
+      "O que o bigode de Duchamp faz com a Mona Lisa?"
+    ],
+    "transfer": "Exercício autoral: dê outro exemplo de apropriação crítica na arte.",
+    "criteria": [
+      "As latas de sopa de Warhol, o sample na música, a paródia literária.",
+      "Todos reaproveitam material pronto para produzir novo sentido."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "Os elementos poéticos do rap não podem ser comparados aos procedimentos das artes maiores, pois sua preocupação é mais política do que artística."
+      },
+      {
+        "id": "b",
+        "text": "A incorporação das referências culturais nas canções dos Racionais Mc’s é comparável ao gesto de Marcel Duchamp ao pintar um bigode na Mona Lisa, de Leonardo da Vinci. Ambos são apropriações imaginativas e críticas."
+      },
+      {
+        "id": "c",
+        "text": "O modernismo de Marcel Duchamp, os quadros do pintor norte-americano Andy Wahrol e as canções de rap não têm valor artístico, pois expressam a degradação e o ecletismo de uma sociedade de massas."
+      },
+      {
+        "id": "d",
+        "text": "O rap dos Racionais Mc’s e as artes modernas não fazem distinção entre a cultura erudita e a de massa, misturam os seus elementos e produzem obras destituídas de crítica social."
+      }
+    ],
+    "pages": [
+      3
+    ],
+    "statement": "Esses artifícios de montagem, mixagem e scratching dão ao rap uma variedade de formas de apropriação que parecem tão volúveis e imaginativas quanto as das artes maiores – como, digamos, as exemplificadas na “Mona Lisa de bigode” de Duchamp e nas múltiplas reduplicações de imagens comerciais pré-fabricadas de Andy Warhol. O rap também apresenta uma variedade de conteúdos. Não apenas utiliza trechos de canções populares, como também absorve ecleticamente elementos da música clássica, de apresentações de TV, de jingles de publicidade e da música eletrônica de videogames. Ele se apropria até mesmo de conteúdos não musicais, como reportagens de jornais na TV e fragmentos de discursos de Malcom X e Martin Luther King.\n(Richard Shusterman, Vivendo a arte. São Paulo: Editora 34, 1998, p.149.)\n\n[Imagem: reprodução da Mona Lisa com bigode e cavanhaque desenhados sobre o rosto — Marcel Duchamp, “Mona Lisa de Bigode”, 1919.]\n\nA emergência e a consolidação do rap como linguagem artística foram cercadas de polêmicas de natureza ética, política e cultural. Com base no excerto acima e no quadro de Marcel Duchamp, assinale a alternativa correta.",
+    "statementComplete": true
+  },
+  {
+    "number": 2,
+    "topicId": "por_lit_modernismo",
+    "subject": "Português",
+    "chapter": "Fernando Pessoa",
+    "title": "O marinheiro em Camões e Pessoa",
+    "concept": "Imagem nuclear da cultura portuguesa: o mar.",
+    "steps": [
+      "Em Os Lusíadas, o navegante encarna a epopeia coletiva da travessia, do risco e da descoberta.",
+      "Em Mensagem e na poesia de Pessoa, o mar e o marinheiro simbolizam busca, perda e identidade, individual e nacional.",
+      "O elemento permanente é essa identidade construída sob o signo da mudança, do risco e da travessia: B.",
+      "A, C e D reduzem a imagem a moral católica, cobiça e desejo, ou ideais econômicos, que não são o núcleo comum.",
+      "Confira B."
+    ],
+    "trap": "Escolher D por associar navegações a riqueza; o enunciado pede o que é permanente nas duas obras, que é simbólico, não econômico.",
+    "retrieval": [
+      "Que sentido o mar tem em Os Lusíadas?",
+      "E em Mensagem?"
+    ],
+    "transfer": "Exercício autoral: cite um verso de Mensagem sobre o preço da travessia.",
+    "criteria": [
+      "'Ó mar salgado, quanto do teu sal / São lágrimas de Portugal!'",
+      "O risco e o sofrimento fazem parte da identidade."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "no realismo moral do povo português, resultado da era das grandes navegações e da expansão do catolicismo."
+      },
+      {
+        "id": "b",
+        "text": "na representação de uma identidade coletiva e individual sob o signo da mudança, do risco e da travessia."
+      },
+      {
+        "id": "c",
+        "text": "na alegoria da degradação moral dos amantes e dos aventureiros, movidos pelo desejo sexual e pela cobiça material."
+      },
+      {
+        "id": "d",
+        "text": "na simbolização dos ideais econômicos de Portugal, com reflexos na vida espiritual."
+      }
+    ],
+    "pages": [
+      3
+    ],
+    "statement": "Certas imagens literárias podem tornar-se nucleares para uma cultura. Assim, por exemplo, a figura do marinheiro em Portugal. Ela adquire significados diferentes em períodos históricos distintos, mas conserva um elemento permanente. A semelhança entre a imagem do marinheiro em Camões e em Fernando Pessoa reside",
+    "statementComplete": true
+  },
+  {
+    "number": 3,
+    "topicId": "por_lit_classica_barroca",
+    "subject": "Português",
+    "chapter": "Renascimento e Camões",
+    "title": "Soneto da mudança",
+    "concept": "Lírica camoniana: o desconcerto e a mudança.",
+    "steps": [
+      "As quadras afirmam que tudo muda: tempos, vontades, ser, confiança; das mudanças ficam mágoas e saudades.",
+      "No primeiro terceto, a natureza muda para melhor (neve vira verde manto), mas o poeta muda para pior (canto vira choro).",
+      "O último terceto traz a 'mudança de mor espanto': a própria mudança já não se faz como costumava. Muda o modo de mudar.",
+      "Logo, alteram-se o estado do poeta e sua experiência da mudança: D. A e B atribuem esperança ou imunidade ao poeta; C diz que as esperanças acolhem as mágoas.",
+      "Confira D."
+    ],
+    "trap": "Ler o soneto como celebração renascentista otimista (A); a mudança aqui é desconcerto, e a esperança é negada.",
+    "retrieval": [
+      "Que contraste há entre a natureza e o poeta no 1º terceto?",
+      "Qual é a 'mudança de mor espanto'?"
+    ],
+    "transfer": "Exercício autoral: explique 'que não se muda já como soía'.",
+    "criteria": [
+      "Soía = costumava.",
+      "Até a mudança perdeu sua regularidade, o que agrava o desconcerto."
+    ],
+    "difficulty": "hard",
+    "options": [
+      {
+        "id": "a",
+        "text": "O poema retoma o tema renascentista da mudança das coisas, que o poeta sente como motivo de esperança e de fé na vida."
+      },
+      {
+        "id": "b",
+        "text": "A ideia de transformação refere-se às coisas do mundo, mas não afeta o estado de espírito do poeta, em razão de sua crença amorosa."
+      },
+      {
+        "id": "c",
+        "text": "Tudo sempre se renova, diferentemente das esperanças do poeta, que acolhem suas mágoas e saudades."
+      },
+      {
+        "id": "d",
+        "text": "Não apenas o estado de espírito do poeta se altera, mas também a experiência que ele tem da própria mudança."
+      }
+    ],
+    "pages": [
+      3
+    ],
+    "statement": "Mudam-se os tempos, mudam-se as vontades,\nMuda-se o ser, muda-se a confiança:\nTodo o mundo é composto de mudança,\nTomando sempre novas qualidades.\n\nContinuamente vemos novidades,\nDiferentes em tudo da esperança:\nDo mal ficam as mágoas na lembrança,\nE do bem (se algum houve) as saudades.\n\nO tempo cobre o chão de verde manto,\nQue já coberto foi de neve fria,\nE em mim converte em choro o doce canto.\n\nE afora este mudar-se cada dia,\nOutra mudança faz de mor espanto,\nQue não se muda já como soía*.\n(Luís Vaz de Camões)\n*soía: terceira pessoa do pretérito imperfeito do indicativo do verbo “soer” (costumar, ser de costume).\n(Luís de Camões, 20 sonetos. Campinas: Editora da Unicamp, p.91.)\n\nIndique a afirmação que se aplica ao soneto escrito por Camões.",
+    "statementComplete": true
+  },
+  {
+    "number": 4,
+    "topicId": "por_lit_romantismo_realismo",
+    "subject": "Português",
+    "chapter": "Machado de Assis",
+    "title": "Jacobina fala aos cavalheiros",
+    "concept": "Narrador encaixado e marcas de interlocução.",
+    "steps": [
+      "Em 'O espelho', Jacobina narra sua história aos quatro cavalheiros reunidos.",
+      "A interlocução aparece quando o narrador se dirige aos ouvintes, com verbo no imperativo e na 2ª pessoa do plural.",
+      "'Imaginai um homem que...' é um apelo direto a eles: C.",
+      "A, B e D são trechos narrativos ou descritivos, sem chamar os ouvintes.",
+      "Confira C."
+    ],
+    "trap": "Marcar B pela exclamação 'Ah! pérfidos!'; ela é dirigida aos personagens da história, não aos cavalheiros presentes.",
+    "retrieval": [
+      "Que forma verbal marca a fala aos ouvintes?",
+      "Quem são os 'pérfidos' de B?"
+    ],
+    "transfer": "Exercício autoral: qual é a tese de Jacobina sobre a alma?",
+    "criteria": [
+      "Todo homem tem duas almas, uma exterior e outra interior.",
+      "Para ele, a farda de alferes era a alma exterior."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "“Lembra-me de alguns rapazes que se davam comigo, e passaram a olhar-me de revés, durante algum tempo.”"
+      },
+      {
+        "id": "b",
+        "text": "“Ah! pérfidos! Mal podia eu suspeitar a intenção secreta dos malvados.”"
+      },
+      {
+        "id": "c",
+        "text": "“Imaginai um homem que, pouco a pouco, emerge de um letargo, abre os olhos sem ver, depois começa a ver.”"
+      },
+      {
+        "id": "d",
+        "text": "“O espelho estava naturalmente muito velho; mas via-se-lhe ainda o ouro, comido em parte pelo tempo.”"
+      }
+    ],
+    "pages": [
+      4
+    ],
+    "statement": "No conto “O espelho”, de Machado de Assis, uma personagem assume a palavra e narra uma história. Assinale a alternativa que explicita sua interlocução com os cavalheiros presentes.\n(Machado de Assis, O espelho. Campinas: Editora da Unicamp, 2019.)",
+    "statementComplete": true
+  },
+  {
+    "number": 5,
+    "topicId": "por_lit_romantismo_realismo",
+    "subject": "Português",
+    "chapter": "Naturalismo",
+    "title": "Nina e o espelho quebrado",
+    "concept": "Leitura de personagem em A Falência.",
+    "steps": [
+      "Noca liga o espelho quebrado a 'morte ou ruína'; Nina responde 'Morte! Se fosse a minha...'.",
+      "A fala exprime desejo de morrer, não medo: isso exclui B e C.",
+      "Em A Falência, Nina vive uma paixão não correspondida (por Mário); a morte aparece como alívio para essa frustração amorosa: A.",
+      "D fala em catástrofe do casamento, mas Nina não é casada; a crise conjugal é de Camila e Francisco Teodoro.",
+      "Confira A."
+    ],
+    "trap": "Marcar B por associar o romance à ruína financeira; a fala de Nina deseja a morte em vez de temê-la.",
+    "retrieval": [
+      "A fala de Nina exprime medo ou desejo?",
+      "Qual é o conflito pessoal de Nina?"
+    ],
+    "transfer": "Exercício autoral: como o título A Falência se aplica além do dinheiro?",
+    "criteria": [
+      "Falem também afetos, casamentos e ilusões.",
+      "A ruína econômica ecoa nas vidas íntimas."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "A destruição do espelho a leva a desejar a morte, pois sugere o alívio para a frustração amorosa."
+      },
+      {
+        "id": "b",
+        "text": "A quebra do espelho lhe provoca o temor da morte, uma vez que antecipa a ruína financeira."
+      },
+      {
+        "id": "c",
+        "text": "A destruição do espelho traz a certeza da morte, pois sinaliza o suicídio do ser amado."
+      },
+      {
+        "id": "d",
+        "text": "A quebra do espelho a faz desejar a morte, pois sugere a catástrofe amorosa do casamento."
+      }
+    ],
+    "pages": [
+      4
+    ],
+    "statement": "“Era Noca, que vinha toda alterada.\n─ Nossa Senhora! Quebrou-se o espelho grande do salão!\n─ Quem foi que o quebrou? Perguntou Nina, para dizer alguma coisa.\n─ Ninguém sabe. Veja só, que desgraça estará para acontecer! Espelho quebrado: morte ou ruína.\n─ Morte! Se fosse a minha...”\n(Júlia Lopes de Almeida, A Falência. Campinas: Editora da Unicamp, 2018, p. 257.)\n\nO diálogo apresenta a reação das personagens femininas ao incidente doméstico com o objeto de decoração no palacete de Botafogo. Assinale a alternativa que justifica a fala final de Nina.",
+    "statementComplete": true
+  },
+  {
+    "number": 6,
+    "topicId": "por_lit_classica_barroca",
+    "subject": "Português",
+    "chapter": "A Estética Barroca",
+    "title": "As anáforas de Vieira",
+    "concept": "Sermão barroco: anáfora e desengano.",
+    "steps": [
+      "A anáfora repete 'em' (idades, anos, meses, dias, horas) e 'nem ... tão' (idade tão florente, saúde tão robusta, vida tão bem regrada).",
+      "A primeira série fragmenta o tempo em unidades cada vez menores; a segunda nega segurança a cada uma delas.",
+      "O efeito é fazer o fiel sentir que nenhum momento é garantido: o desengano diante da passagem do tempo, tema barroco do memento mori. É A.",
+      "B fala em temor de vida longa; C em valor de cada etapa; D em insegurança da vida cristã. Nenhum é o efeito.",
+      "Confira A."
+    ],
+    "trap": "Marcar D porque o texto fala de insegurança; a insegurança é de toda vida, não especificamente da vida cristã.",
+    "retrieval": [
+      "Que palavras se repetem?",
+      "Que ideia barroca o sermão de Cinzas reforça?"
+    ],
+    "transfer": "Exercício autoral: o que é memento mori?",
+    "criteria": [
+      "'Lembra-te de que morrerás.'",
+      "Lembrança da morte para orientar a vida."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "A repetição busca sensibilizar os fiéis para o desengano da passagem do tempo."
+      },
+      {
+        "id": "b",
+        "text": "A repetição busca demonstrar aos fiéis o temor de uma vida longeva."
+      },
+      {
+        "id": "c",
+        "text": "A repetição busca sensibilizar os fiéis para o valor de cada etapa da vida."
+      },
+      {
+        "id": "d",
+        "text": "A repetição busca demonstrar aos fiéis a insegurança de uma vida cristã."
+      }
+    ],
+    "pages": [
+      4
+    ],
+    "statement": "“Repartimos a vida em idades, em anos, em meses, em dias, em horas, mas todas estas partes são tão duvidosas, e tão incertas, que não há idade tão florente, nem saúde tão robusta, nem vida tão bem regrada, que tenha um só momento seguro.”\n(Antonio Vieira, “Sermão de Quarta-feira de Cinza – ano de 1673”, em A arte de morrer. São Paulo: Nova Alexandria, 1994, p. 79.)\n\nNesta passagem de um sermão proferido em 1673, Antônio Vieira retomou os argumentos da pregação que fizera no ano anterior e acrescentou novas características à morte. Para comover os ouvintes, recorreu ao uso de anáforas.\nAssinale a alternativa que corresponde ao efeito produzido pelas repetições no sermão.",
+    "statementComplete": true
+  },
+  {
+    "number": 7,
+    "topicId": "por_lit_contemporanea",
+    "subject": "Português",
+    "chapter": "Guimarães Rosa",
+    "title": "O sertão como ausência de lei",
+    "concept": "Sentido político de 'sertão'.",
+    "steps": [
+      "Starling destaca o sertão como realidade política: inexistência de limites, ausência de leis, precariedade de direitos, liberdade e barbárie.",
+      "O trecho de Rosa define o sertão como lugar sem cercas ('fechos'), de léguas sem morador, onde o criminoso vive 'arredado do arrocho de autoridade'.",
+      "É a ideia de território sem lei e sem limites: C.",
+      "Alencar e Euclides descrevem paisagem (seca ou fértil); Machado usa sertão como isolamento monótono.",
+      "Confira C."
+    ],
+    "trap": "Marcar D (Euclides) por 'pomar sem dono', que sugere vazio; o trecho é descrição de paisagem, sem a dimensão de ausência de autoridade.",
+    "retrieval": [
+      "Que dimensão do sertão a autora destaca?",
+      "Qual trecho menciona a autoridade?"
+    ],
+    "transfer": "Exercício autoral: em Grande Sertão, qual frase resume essa ambiguidade?",
+    "criteria": [
+      "'O sertão está em toda parte.'",
+      "O sertão é também espaço interior e moral."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "“Se achardes no Sertão muito sertão, lembrai-vos que ele é infinito, e a vida ali não tem esta variedade que não nos faz ver que as casas são as mesmas, e os homens não são outros.” (Machado de Assis)"
+      },
+      {
+        "id": "b",
+        "text": "“Nessa época o sertão parece a terra combusta do profeta; dir-se-ia que por aí passou o fogo e consumiu toda a verdura, que é o sorriso dos campos e a gala das árvores, ou o seu manto, como chamavam poeticamente os indígenas.” (José de Alencar)"
+      },
+      {
+        "id": "c",
+        "text": "“Lugar sertão se divulga: é onde os pastos carecem de fechos; onde um pode torar dez, quinze léguas, sem topar com casa de morador; e onde criminoso vive seu cristo-jesus, arredado do arrocho de autoridade.” (Guimarães Rosa)"
+      },
+      {
+        "id": "d",
+        "text": "“Dilatam-se os horizontes. O firmamento, sem o azul carregado dos desertos, alteia-se, mais profundo, ante o expandir revivescente da terra. E o sertão é um vale fértil. É um pomar vastíssimo, sem dono.” (Euclides da Cunha)"
+      }
+    ],
+    "pages": [
+      4
+    ],
+    "statement": "De acordo com Heloísa Starling, “Sertão é uma palavra carregada de ambiguidade. Sertão pode indicar a formação de um espaço interno, a fronteira aberta, ou um pedaço da geografia brasileira onde a terra se torna mais árida, o clima é seco, a vegetação escassa. Mas a palavra é igualmente utilizada para apontar uma realidade política: a inexistência de limites, o território do vazio, a ausência de leis, a precariedade dos direitos. Sertão é, paradoxalmente, o potencial de liberdade e o risco da barbárie – além de ser também uma paisagem fadada a desaparecer.\n(Adaptado de Heloisa Murgel Starling, A palavra “sertão” e uma história pouco edificante sobre o Brasil. Suplemento Pernambuco. Acessado em 06/08/2020.)\n\nAssinale o excerto que corresponde à ideia de sertão desenvolvida pela autora.\n(José de Alencar, O sertanejo. São Paulo: Ática, 1995, p.15; Machado de Assis, Obra completa. Rio de Janeiro: Nova Aguilar, v. 3, p. 765; Euclides da Cunha, Os sertões. São Paulo: Ateliê, 2001, p. 135; João Guimarães Rosa, Grande sertão: veredas. Rio de Janeiro: José Olympio, 1956, p. 8.)",
+    "statementComplete": true
+  },
+  {
+    "number": 8,
+    "topicId": "por_texto",
+    "subject": "Português",
+    "chapter": "Figuras de Linguagem",
+    "title": "Paradoxo em Gilberto Gil",
+    "concept": "Paradoxo: afirmação aparentemente contraditória que faz sentido.",
+    "steps": [
+      "Paradoxo une ideias que se excluem numa mesma afirmação, produzindo verdade mais profunda.",
+      "'Toda saudade é presença / da ausência de alguém': a ausência está presente, contradição aparente que define a saudade. É D.",
+      "A é jogo de palavras com 'viramundo/virado/mundo' (poliptoto); B tem 'luta da vida pra não morrer', sem contradição interna.",
+      "C traz antítese (dia/noite) sem fundir opostos numa só afirmação.",
+      "Confira D."
+    ],
+    "trap": "Confundir antítese (C) com paradoxo: na antítese os opostos ficam lado a lado; no paradoxo, um é atribuído ao outro.",
+    "retrieval": [
+      "Qual a diferença entre antítese e paradoxo?",
+      "Como a ausência pode ser presença?"
+    ],
+    "transfer": "Exercício autoral: classifique 'É dor que desatina sem doer'.",
+    "criteria": [
+      "A dor que não dói é contraditória.",
+      "Paradoxo."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "“Sou viramundo virado / pelo mundo do sertão.”"
+      },
+      {
+        "id": "b",
+        "text": "“Louvo a luta repetida / da vida pra não morrer.”"
+      },
+      {
+        "id": "c",
+        "text": "“De dia, Diadorim, / de noite, estrela sem fim.”"
+      },
+      {
+        "id": "d",
+        "text": "“Toda saudade é presença / da ausência de alguém.”"
+      }
+    ],
+    "pages": [
+      5
+    ],
+    "statement": "Entre os versos de Gilberto Gil transcritos a seguir, podemos identificar uma relação paradoxal em:",
+    "statementComplete": true
+  },
+  {
+    "number": 9,
+    "topicId": "por_texto",
+    "subject": "Português",
+    "chapter": "Gêneros não Verbais: Fundamentos de Leitura",
+    "title": "A caneta desromantizadora",
+    "concept": "Leitura crítica de discursos sobre maternidade.",
+    "steps": [
+      "As frases riscadas romantizam a maternidade: o 'trabalho mais difícil do mundo', o 'padecer no paraíso', o amor 'natural, profundo e eterno'.",
+      "As reescritas mostram o trabalho concreto e desigual ('não remunerado e muito explorado'), o direito da mãe ao próprio prazer e o amor como construção social, que admite outras formas de maternidade.",
+      "C diz isso.",
+      "A e D repetem a visão romantizada (sofrimento como vocação; heroica e instintiva); B fala em herança familiar e remuneração, sem relação com a proposta.",
+      "Confira C."
+    ],
+    "trap": "Marcar D porque começa com 'difícil, trabalhosa'; o final 'heroica e instintiva' é justamente o mito corrigido.",
+    "retrieval": [
+      "O que significa romantizar a maternidade?",
+      "Que realidade a correção expõe?"
+    ],
+    "transfer": "Exercício autoral: reescreva 'Mãe é quem dá a vida pelos filhos' sem romantizar.",
+    "criteria": [
+      "Ex.: 'Cuidar de filhos é trabalho que precisa ser dividido.'",
+      "A frase troca sacrifício por responsabilidade compartilhada."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "o sofrimento como condição para a vocação materna e para a realização feminina ."
+      },
+      {
+        "id": "b",
+        "text": "o amor materno como herança familiar, mesmo quando ele é remunerado."
+      },
+      {
+        "id": "c",
+        "text": "a sobrecarga das mães na criação dos filhos, considerando também outras formas de maternidade."
+      },
+      {
+        "id": "d",
+        "text": "a maternidade como sendo difícil, trabalhosa e, ainda assim, heroica e instintiva."
+      }
+    ],
+    "pages": [
+      5
+    ],
+    "statement": "A Equipe AzMina fez um experimento buscando no Google “frases para o Dia das Mães”. E o resultado foi um festival de frases que romantizam a maternidade. Ativaram, então, “sua caneta desromantizadora” para “corrigir” essas frases que estamos tão acostumados a ouvir, e muitas vezes reproduzir.\n\n[Três cartões ilustrados com flores. Em cada um, uma frase de Dia das Mães aparece riscada e, abaixo, a versão reescrita pela equipe:\n1. Riscada: “Mãe, o trabalho mais difícil do mundo”. Reescrita: “Mãe, um trabalho não remunerado e muito explorado”.\n2. Riscada: “Ser mãe é padecer no paraíso”. Reescrita: “Mãe também quer curtir o paraíso”.\n3. Riscada: “Natural, profundo e eterno só existe o amor materno”. Reescrita: “Construído e social, bora desconstruir o amor maternal”.]\n(Adaptado de Equipe AzMina, Caneta desromantizadora de mensagens de dia das mães. Disponível em https://azmina.com.br/. Acessado em 09/05/2020.)\n\nAs frases são “desromantizadas” porque a Equipe AzMina reconhece",
+    "statementComplete": true
+  },
+  {
+    "number": 10,
+    "topicId": "por_texto",
+    "subject": "Português",
+    "chapter": "Figuras de Linguagem",
+    "title": "Recursos da crônica de Xico Sá",
+    "concept": "Figuras de linguagem: onomatopeia, eufemismo, alusão, ambiguidade.",
+    "steps": [
+      "O gabarito oficial indica A: a desigualdade 'escrita' na linha do trem e os versos repetidos de Solano Trindade ('tem gente com fome', que imitam o ritmo do trem) formam a onomatopeia.",
+      "O verso de Solano Trindade reproduz o som do trem pela repetição sonora: recurso onomatopaico.",
+      "B não é eufemismo: o texto nomeia a desigualdade sem suavizar. C não é alusão: a diferença de expectativa de vida é dita de forma direta.",
+      "D não descreve ambiguidade: o autor contrapõe claramente números da bolsa e a ideia de país.",
+      "Confira A."
+    ],
+    "trap": "Marcar C por haver referência a bairros; alusão é referência indireta, e o autor afirma o dado abertamente.",
+    "retrieval": [
+      "Que som o verso de Solano Trindade imita?",
+      "Por que não há eufemismo no texto?"
+    ],
+    "transfer": "Exercício autoral: dê um exemplo de onomatopeia na poesia.",
+    "criteria": [
+      "'Café com pão, café com pão' (Bandeira, 'Trem de ferro').",
+      "A repetição imita o ritmo da locomotiva."
+    ],
+    "difficulty": "hard",
+    "options": [
+      {
+        "id": "a",
+        "text": "A desigualdade está escrita nas linhas de trens e ressoa nos versos de Solano Trindade: onomatopeia."
+      },
+      {
+        "id": "b",
+        "text": "No destino dos transportes coletivos no sentido centro subúrbio é possível viver a desigualdade: eufemismo."
+      },
+      {
+        "id": "c",
+        "text": "A desigualdade se mostra na expectativa de vida dos moradores de bairros bem situados e periferias: alusão."
+      },
+      {
+        "id": "d",
+        "text": "Na cobertura da imprensa, números da desigualdade perdem para pontos da bolsa de valores: ambiguidade."
+      }
+    ],
+    "pages": [
+      5
+    ],
+    "statement": "Entre todas as palavras do momento, a mais flamejante talvez seja desigualdade. E nem é uma boa palavra, incomoda. Começa com des. Des de desalento, des de desespero, des de desesperança. Des, definitivamente, não é um bom prefixo.\nDesigualdade. A palavra do ano, talvez da década, não importa em que dicionário. Doravante ouviremos falar muito nela.\nDe-si-gual-da-de. Há quem não veja nem soletre, mas está escrita no destino de todos os busões da cidade, sentido centro/subúrbio, na linha reta de um trem. Solano Trindade, no sinal fechado, fez seu primeiro rap, “tem gente com fome, tem gente com fome, tem gente com fome”, somente com esses substantivos. Você ainda não conhece o Solano? Corra, dá tempo. Dá tempo para você entender que vivemos essa desigualdade. Pegue um busão da Avenida Paulista para a Cidade Tiradentes, passe o vale-transporte na catraca e simbora – mais de 30 quilômetros. O patrão jardinesco vive 23 anos a mais, em média, do que um humaníssimo habitante da Cidade Tiradentes, por todas as razões sociais que a gente bem conhece.\nEvitei as estatísticas nessa crônica. Podia matar de desesperança os leitores, os números rendem manchete, mas carecem de rostos humanos. Pega a visão, imprensa, só há uma possibilidade de fazer a grande cobertura: mire-se na desigualdade, talvez não haja mais jeito de achar que os pontos da bolsa de valores signifiquem a ideia de fazer um país.\n(Adaptado de Xico Sá, A vidinha sururu da desigualdade brasileira. Em El País, 28/10/2019.)\n\nA crônica instiga o leitor a ficar atento à desigualdade na cidade de São Paulo. Assinale a alternativa que identifica corretamente os recursos expressivos (estilísticos e literários) de que se vale o autor.",
+    "statementComplete": true
+  },
+  {
+    "number": 11,
+    "topicId": "por_texto",
+    "subject": "Português",
+    "chapter": "Gêneros Textuais",
+    "title": "Linguagem da crônica de Xico Sá",
+    "concept": "Marcas de oralidade e subjetividade na crônica.",
+    "steps": [
+      "O texto tem oralidade: 'busões', 'simbora', 'Pega a visão', 'Corra, dá tempo'.",
+      "Usa recursos ortográficos expressivos: a separação 'De-si-gual-da-de' e o destaque do prefixo 'des'.",
+      "E é subjetivo: 'Evitei as estatísticas', opinião explícita do autor. Tudo isso está em C.",
+      "A diz 'texto impessoal'; B, 'linguagem objetiva'; D, 'linguagem neutra'. Nenhum se aplica.",
+      "Confira C."
+    ],
+    "trap": "Marcar B, que começa com coloquialidade e 1ª pessoa, sem notar 'linguagem objetiva' no fim.",
+    "retrieval": [
+      "Que palavras marcam oralidade?",
+      "Qual é o recurso ortográfico usado com 'desigualdade'?"
+    ],
+    "transfer": "Exercício autoral: por que a crônica admite a 1ª pessoa?",
+    "criteria": [
+      "É gênero de opinião e observação pessoal do cotidiano.",
+      "O autor se coloca como testemunha."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "Uso de verbos no imperativo, linguagem informal, texto impessoal."
+      },
+      {
+        "id": "b",
+        "text": "Marcas de coloquialidade, uso de primeira pessoa, linguagem objetiva."
+      },
+      {
+        "id": "c",
+        "text": "Marcas de oralidade, uso expressivo de recursos ortográficos, subjetividade do autor."
+      },
+      {
+        "id": "d",
+        "text": "Uso de variação linguística, linguagem neutra, apelo ao tom coloquial."
+      }
+    ],
+    "pages": [
+      5
+    ],
+    "statement": "Entre todas as palavras do momento, a mais flamejante talvez seja desigualdade. E nem é uma boa palavra, incomoda. Começa com des. Des de desalento, des de desespero, des de desesperança. Des, definitivamente, não é um bom prefixo.\nDesigualdade. A palavra do ano, talvez da década, não importa em que dicionário. Doravante ouviremos falar muito nela.\nDe-si-gual-da-de. Há quem não veja nem soletre, mas está escrita no destino de todos os busões da cidade, sentido centro/subúrbio, na linha reta de um trem. Solano Trindade, no sinal fechado, fez seu primeiro rap, “tem gente com fome, tem gente com fome, tem gente com fome”, somente com esses substantivos. Você ainda não conhece o Solano? Corra, dá tempo. Dá tempo para você entender que vivemos essa desigualdade. Pegue um busão da Avenida Paulista para a Cidade Tiradentes, passe o vale-transporte na catraca e simbora – mais de 30 quilômetros. O patrão jardinesco vive 23 anos a mais, em média, do que um humaníssimo habitante da Cidade Tiradentes, por todas as razões sociais que a gente bem conhece.\nEvitei as estatísticas nessa crônica. Podia matar de desesperança os leitores, os números rendem manchete, mas carecem de rostos humanos. Pega a visão, imprensa, só há uma possibilidade de fazer a grande cobertura: mire-se na desigualdade, talvez não haja mais jeito de achar que os pontos da bolsa de valores signifiquem a ideia de fazer um país.\n(Adaptado de Xico Sá, A vidinha sururu da desigualdade brasileira. Em El País, 28/10/2019.)\n\nAssinale a alternativa que identifica corretamente recursos linguísticos explorados pelo autor nessa crônica.",
+    "statementComplete": true
+  },
+  {
+    "number": 12,
+    "topicId": "por_texto",
+    "subject": "Português",
+    "chapter": "Gêneros não Verbais: Fundamentos de Leitura",
+    "title": "ACAPA: terra plana à vista",
+    "concept": "Humor por duplo sentido verbal e visual.",
+    "steps": [
+      "A capa usa a pintura da Primeira Missa no Brasil com o título 'Terra plana à vista' e o subtítulo 'No país cujo destino foi desenhado por ventos e velas há 520 anos hoje abundam birutas'.",
+      "No topo há uma biruta, o aparelho que indica a direção do vento: liga-se aos ventos que trouxeram Cabral.",
+      "'Birutas' também significa, informalmente, pessoas desajuizadas, como os terraplanistas de 2020. O humor vem da imagem da biruta somada a esse segundo sentido: D.",
+      "B erra ao ligar 'birutas' aos povos originários; A e C não explicam o efeito humorístico.",
+      "Confira D."
+    ],
+    "trap": "Marcar B por a pintura mostrar indígenas; 'birutas' se refere aos contemporâneos que creem em terra plana.",
+    "retrieval": [
+      "Quais são os dois sentidos de 'biruta'?",
+      "Onde está a biruta na capa?"
+    ],
+    "transfer": "Exercício autoral: dê outro exemplo de humor por duplo sentido em manchete.",
+    "criteria": [
+      "Qualquer manchete que use palavra com sentido literal e figurado.",
+      "O efeito vem da sobreposição dos dois sentidos."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "da expressão “terra à vista”, que remete à época em que a terra ainda era plana."
+      },
+      {
+        "id": "b",
+        "text": "da expressão “abundam birutas”, em referência aos povos originários do Brasil."
+      },
+      {
+        "id": "c",
+        "text": "do pronome relativo “cujo” para indicar o destino traçado para a terra plana há 520 anos."
+      },
+      {
+        "id": "d",
+        "text": "da imagem de uma biruta mostrando a direção do vento, aliada à referência a “birutas” atuais."
+      }
+    ],
+    "pages": [
+      6
+    ],
+    "statement": "“Se Cabral tivesse uma vaga noção d’ACAPA de hoje, véspera do 22 de abril de 2020, provavelmente teria desviado o curso de suas caravelas rumo a outras terras.”\n\n[Imagem: capa fictícia da página ACAPA (Brasil, 21 de abril de 2020, edição nº 451) sobre a pintura da Primeira Missa no Brasil, com padre diante de uma cruz e indígenas em primeiro plano. No alto, uma biruta amarela. Título: “TERRA PLANA À VISTA”. Subtítulo: “No país cujo destino foi desenhado por ventos e velas há 520 anos hoje abundam birutas”. Rodapé: “A primeira página que você não vê no jornal que você lê”.]\n(ACAPA. Disponível em https://www.facebook.com/acapabr/. Acessado em 30/04/2020.)\n\nACAPA é um perfil de Facebook, que publica capas possíveis de revista. O efeito humorístico na leitura dessa edição de ACAPA decorre mais precisamente do uso",
+    "statementComplete": true
+  },
+  {
+    "number": 13,
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Taxonomy and Terminology",
+    "title": "Papai Noel e o pedido de Sally",
+    "concept": "Leitura de tirinha em inglês.",
+    "steps": [
+      "Papai Noel pergunta o que Sally quer de Natal. Ela pede 'a future free of sexism and crippling student loan debt'.",
+      "Ele reformula: 'No, seriously, what do you want?', com expressão de espanto.",
+      "Ao pedir que ela fale 'sério', ele trata o pedido como impossível de atender: questiona sua viabilidade. É B.",
+      "A erra: a reformulação é mais informal. C e D atribuem a Papai Noel crítica ou sátira que é da tirinha, não do personagem.",
+      "Confira B."
+    ],
+    "trap": "Marcar D porque a tirinha satiriza dívida estudantil e sexismo; a pergunta é sobre o que Papai Noel faz ao reformular, e ele só duvida da viabilidade.",
+    "retrieval": [
+      "O que Sally pede?",
+      "O que 'No, seriously' indica?"
+    ],
+    "transfer": "Exercício autoral: traduza 'crippling student loan debt'.",
+    "criteria": [
+      "'Dívida estudantil incapacitante/esmagadora'.",
+      "Crippling = que paralisa."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "confere maior formalidade à sua indagação."
+      },
+      {
+        "id": "b",
+        "text": "questiona a viabilidade do pedido feito por Sally."
+      },
+      {
+        "id": "c",
+        "text": "critica posicionamentos sexistas presentes no pedido de Sally."
+      },
+      {
+        "id": "d",
+        "text": "satiriza as problemáticas da dívida estudantil e do machismo."
+      }
+    ],
+    "pages": [
+      6
+    ],
+    "statement": "[Tirinha em três quadros. 1: Papai Noel, com Sally no colo, pergunta: “What would you like for Christmas, little Sally?”. 2: Sally responde: “A future free of sexism and crippling student loan debt.”. 3: Papai Noel, com expressão de espanto, pergunta: “No, seriously, what do you want?”.]\n(Disponível em https://toonhole.com/comic/what-would-you-like-for-christmas. Acessado em 30/07/2020.)\n\nAo reformular a sua pergunta, o Papai Noel",
+    "statementComplete": true
+  },
+  {
+    "number": 14,
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Taxonomy and Terminology",
+    "title": "Greengo Dictionary: little lecture",
+    "concept": "Leitura de verbete humorístico em inglês.",
+    "steps": [
+      "O verbete traduz 'palestrinha' como 'little lecture' e dá duas acepções.",
+      "1: 'a person who talks excessively, not letting others have their turn to speak'. 2: 'a Brazilian term for “mansplaining” and “manterrupting”'.",
+      "A expressão engloba os dois sentidos ingleses e situa o uso no Brasil ('a Brazilian term'): A.",
+      "B, C e D falam em contraste, uso formal ou modificação de sentido, o que o verbete não indica.",
+      "Confira A."
+    ],
+    "trap": "Marcar D por o verbete comparar inglês e português; ele aproxima os sentidos, não os modifica.",
+    "retrieval": [
+      "Quais as duas acepções do verbete?",
+      "O que significam mansplaining e manterrupting?"
+    ],
+    "transfer": "Exercício autoral: defina mansplaining em português.",
+    "criteria": [
+      "Homem explicando à mulher, de modo condescendente, algo que ela já sabe.",
+      "Manterrupting: homem interrompendo a mulher."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "abrange os sentidos das palavras “mansplaining” e “manterrupting”, contextualizando o uso da expressão no Brasil."
+      },
+      {
+        "id": "b",
+        "text": "contrasta com os sentidos das palavras “mansplaining” e “manterrupting”, contemplando aspectos culturais específicos do Brasil."
+      },
+      {
+        "id": "c",
+        "text": "expande os sentidos das palavras “mansplaining” e “manterrupting”, indicando um uso em contextos mais formais."
+      },
+      {
+        "id": "d",
+        "text": "modifica os sentidos das palavras “mansplaining” e “manterrupting”, destacando diferenças culturais entre o inglês e o português."
+      }
+    ],
+    "pages": [
+      6
+    ],
+    "statement": "A página Greengo Dictionary apresenta, em inglês, interpretações bem-humoradas de expressões do português do Brasil.\n\n[Verbete: “little lecture — /palestrinha/ (n.) 1 defines a person who talks excessively, not letting others have their turn to speak. 2 a Brazilian term for “mansplaining” and “manterrupting”.”]\n(Disponível em https://www.instagram.com/greengodictionary. Acessado em 26/05/2020.)\n\nPode-se dizer que a expressão “little lecture”",
+    "statementComplete": true
+  },
+  {
+    "number": 15,
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Novels/Short Stories",
+    "title": "Cercas altas na Nigéria",
+    "concept": "Leitura de entrevista em inglês.",
+    "steps": [
+      "A autora conta que, nos anos 1980 e 1990, com a turbulência e a insegurança, quem podia pagar erguia cercas mais altas que a casa.",
+      "'One of the ways the people who could afford to insulate themselves ... was to build higher fences, to use money as a shield.'",
+      "A cerca mostra o poder aquisitivo da classe média e o esforço de se isolar da realidade política: A.",
+      "B fala de impacto da desigualdade sobre a turbulência; C, de tentativa de influir na política; D, de corrupção. O texto diz o oposto: isolar-se.",
+      "Confira A."
+    ],
+    "trap": "Marcar C ao ler 'insulate' como 'influir'; insulate significa isolar, proteger.",
+    "retrieval": [
+      "O que significa 'insulate themselves'?",
+      "O que a cerca alta simboliza?"
+    ],
+    "transfer": "Exercício autoral: traduza 'to use money as a shield'.",
+    "criteria": [
+      "'Usar o dinheiro como escudo'.",
+      "O dinheiro protege do caos externo."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "o poder aquisitivo da classe média e sua tentativa de se distanciar da realidade política."
+      },
+      {
+        "id": "b",
+        "text": "a desigualdade social e seus impactos para a turbulência política enfatizada no romance."
+      },
+      {
+        "id": "c",
+        "text": "a tentativa da classe média de exercer um impacto na realidade política nos anos 1980 e 1990."
+      },
+      {
+        "id": "d",
+        "text": "a violência e a corrupção dos anos 1980 e 1990 e seus impactos nos personagens do romance."
+      }
+    ],
+    "pages": [
+      7
+    ],
+    "statement": "Em uma entrevista, a escritora nigeriana Ayobami Adebayo refletiu sobre os personagens principais (Yejide e Akin) e o contexto sociopolítico de seu romance Stay With Me.\n\nWhile writing, I also started thinking about the middle class in Nigeria. When Yejide visits her mother-in-law, there’s a very low fence in front of their house. It’s barely a fence. When Yejide and Akin build their own house in the early nineties, they erect a fence that’s higher than the house. You can’t see inside. That was something I observed about architecture in Nigeria—that at some point, probably in the eighties and nineties, when things became quite turbulent and there was all of this insecurity, one of the ways the people who could afford to insulate themselves against what was going on did was to build higher fences, to use money as a shield in a sense. I wanted that political turbulence to play in the background.\n(Adaptado de https://www.theparisreview.org/blog/2017/08/08/great-expectations-interview-ayobami-adebayo/. Acessado em 21/07/2020.)\n\nSegundo a autora, as casas e as cercas na Nigéria representam",
+    "statementComplete": true
+  },
+  {
+    "number": 16,
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Taxonomy and Terminology",
+    "title": "Is burnout real?",
+    "concept": "Identificação de ponto de discordância em texto argumentativo.",
+    "steps": [
+      "Friedman acha a definição de burnout tão ampla que arrisca medicalizar o estresse cotidiano: 'If almost everyone suffers from burnout, then no one does'.",
+      "Anna B. concede que a geração dele também teve estresse, mas diz que hoje não há 'light at the end of the tunnel'.",
+      "Ela afirma que o burnout atual é 'psychological and existential as much as it is physical': discorda quanto à gravidade nas condições atuais. É A.",
+      "B é concessão dela, não discordância; C é argumento dela, não ponto de divergência; D é o que ambos aceitam.",
+      "Confira A."
+    ],
+    "trap": "Marcar C porque ela fala de economia; a economia é o argumento, e a divergência é sobre quão grave o burnout é hoje.",
+    "retrieval": [
+      "Qual a tese do autor?",
+      "Que palavra marca a concessão da leitora?"
+    ],
+    "transfer": "Exercício autoral: traduza 'medicalizing everyday distress'.",
+    "criteria": [
+      "'Medicalizar o sofrimento cotidiano'.",
+      "Tratar como doença o que é mal-estar comum."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "gravidade de burnout nas condições atuais."
+      },
+      {
+        "id": "b",
+        "text": "existência de burnout em gerações passadas."
+      },
+      {
+        "id": "c",
+        "text": "influência da economia no avanço de burnout."
+      },
+      {
+        "id": "d",
+        "text": "prevalência de burnout no ambiente de trabalho."
+      }
+    ],
+    "pages": [
+      7
+    ],
+    "statement": "Apresenta-se, a seguir, um artigo de opinião, seguido da resposta de uma leitora.\n\nIS BURNOUT REAL?\nLast week, the World Health Organization upgraded burnout from a “state” of exhaustion to “a syndrome” resulting from “chronic workplace stress” in its International Disease Classification. That is such a broad definition that it could well apply to most people at some point in their working lives. When a disorder is reportedly so widespread, it makes me wonder whether we are at risk of medicalizing everyday distress. If almost everyone suffers from burnout, then no one does, and the concept loses all credibility.\nBy Richard A. Friedman\n\nI'm sure the author's generation also experienced workplace stress. However, his generation also experienced real economic stability and socioeconomic gains. There was a light at the end of the tunnel. Currently, we are working tirelessly towards what ends? There doesn't seem to be a light at the end of the tunnel. The burnout is psychological and existential as much as it is physical.\nAnna B. – New York, June 4, 2019\n(Adaptado de https://www.nytimes.com/2019/06/03/opinion/burnout-stress.html. Acessado em 16/09/2020.)\n\nEm seu comentário, a leitora Anna B. discorda do autor do texto quanto à",
+    "statementComplete": true
+  },
+  {
+    "number": 17,
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Taxonomy and Terminology",
+    "title": "O cruzeiro da Terra plana",
+    "concept": "Ironia em notícia em inglês.",
+    "steps": [
+      "Terraplanistas organizam um cruzeiro para celebrar a Terra plana.",
+      "O texto lembra que a navegação dos navios depende de a Terra ser redonda: cartas náuticas e os 24 satélites de GPS.",
+      "Usar instrumentos que só funcionam numa Terra esférica para celebrar a Terra plana é uma contradição: A.",
+      "Não há confirmação da crença (B), erro da ciência (C) nem inversão de valores (D).",
+      "Confira A."
+    ],
+    "trap": "Marcar B ao ler as explicações do capitão como confirmação; elas confirmam a Terra redonda, contra os passageiros.",
+    "retrieval": [
+      "Do que depende a navegação moderna?",
+      "Por que três satélites bastariam numa Terra plana?"
+    ],
+    "transfer": "Exercício autoral: traduza 'just don't tell them about nautical navigation'.",
+    "criteria": [
+      "'Só não contem a eles sobre a navegação náutica'.",
+      "O título já anuncia a ironia."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "uma contradição."
+      },
+      {
+        "id": "b",
+        "text": "uma confirmação."
+      },
+      {
+        "id": "c",
+        "text": "um equívoco da ciência."
+      },
+      {
+        "id": "d",
+        "text": "uma inversão de valores."
+      }
+    ],
+    "pages": [
+      7
+    ],
+    "statement": "All aboard the flat earth cruise – just don’t tell them about nautical navigation\n\nA group of people who believe the Earth is flat have announced their “boldest adventure yet”: a Flat Earth cruise scheduled for 2020. Flat earthers will enjoy swimming pools and perhaps even an artificial surf wave. There’s just one problem for those celebrating the flatness of the Earth. The navigational systems cruise ships, and other vessels, use rely on the fact that the Earth is not flat. “Nautical charts are designed with that in mind: that the Earth is round. GPS relies on 24 main satellites which orbit the Earth to provide positional and navigational information. The reason why 24 satellites were used is because of the curvature of the Earth,” said Henk Keijer, a former cruise ship captain who sailed all over the globe during a 23-year career. “At least three satellites are required to determine a position. But someone located on the other side of the Earth would also like to know their position, so they also require a certain number of satellites. Had the Earth been flat, a total of three satellites would have been enough to provide this information to everyone on Earth. But it is not enough, because the Earth is round.”\n(Adaptado de https://www.theguardian.com/science/2019/jan/09/flat-earth-cruise-nautical-navigation. Acessado em 20/08/2020.)\n\nA respeito do fato noticiado, o autor do texto ressalta",
+    "statementComplete": true
+  },
+  {
+    "number": 18,
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Taxonomy and Terminology",
+    "title": "Cartaz da OMS na pandemia",
+    "concept": "Leitura de infográfico em inglês.",
+    "steps": [
+      "Título: 'Governments can help protect women and their children from violence during COVID-19'.",
+      "'Include violence against women essential services in COVID-19 emergency preparedness and response plans' e 'Support hotlines, shelters and other specialized services'.",
+      "O foco é a violência contra mulheres e crianças, agravada pelo contexto da doença: B.",
+      "A, C e D tratam de sintomas ou tratamento da doença, quando o cartaz trata da violência.",
+      "Confira B."
+    ],
+    "trap": "Marcar D por 'serviços de suporte'; o suporte é para vítimas de violência, não para quem foi afetado diretamente pela doença.",
+    "retrieval": [
+      "De que o cartaz quer proteger mulheres e crianças?",
+      "O que são 'hotlines' e 'shelters'?"
+    ],
+    "transfer": "Exercício autoral: por que o isolamento agravou a violência doméstica?",
+    "criteria": [
+      "Vítimas passaram mais tempo com agressores.",
+      "E tiveram menos acesso a redes de apoio."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "oferecer medidas de proteção e prevenção a mulheres e crianças, mais vulneráveis aos sintomas da doença."
+      },
+      {
+        "id": "b",
+        "text": "dar apoio a mulheres e crianças vitimas de situações domésticas inseguras agravadas pela doença."
+      },
+      {
+        "id": "c",
+        "text": "incluir mulheres e crianças entre aqueles que merecem prioridade em tratamentos de emergência da doença."
+      },
+      {
+        "id": "d",
+        "text": "preparar serviços de suporte para atender mulheres e crianças diretamente afetadas pela doença."
+      }
+    ],
+    "pages": [
+      7,
+      8
+    ],
+    "statement": "[Cartaz da Organização Mundial da Saúde. Título: “Governments can help protect women and their children from violence during COVID-19”. À esquerda: “Include violence against women essential services in COVID-19 emergency preparedness and response plans”. À direita: “Support hotlines, shelters and other specialized services to provide services in the context of COVID-19 prevention measures”. No centro, uma mulher num púlpito com a placa “COVID-19 Policy”; ícones de documento e de casa com telefone.]\n(Disponível em https://www.who.int/reproductivehealth/publications/covid-19-vaw-infographics/en/. Acessado em 01/08/2020.)\n\nO cartaz anterior, divulgado pela Organização Mundial da Saúde no contexto da atual pandemia, destaca o papel dos governos em",
+    "statementComplete": true
+  },
+  {
+    "number": 19,
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Songs and Poems",
+    "title": "Carta de Keats a Fanny",
+    "concept": "Leitura de carta em inglês.",
+    "steps": [
+      "Keats diz: 'Even if you did not love me I could not help an entire devotion to you'.",
+      "Isto é, mesmo sem ser correspondido, não deixaria de se devotar a ela: D.",
+      "A erra: ele afirma que ela o ama ('knowing you love me'). B erra: a mente inquieta só repousa nela.",
+      "C erra: ele nega amar só a beleza dela ('Have I nothing else then to love in you but that?').",
+      "Confira D."
+    ],
+    "trap": "Marcar C porque Keats admira Fanny; ele rejeita justamente a ideia de amá-la só pela beleza.",
+    "retrieval": [
+      "O que significa 'could not help'?",
+      "De que Fanny se queixou?"
+    ],
+    "transfer": "Exercício autoral: traduza 'my thoughts never fly out of window'.",
+    "criteria": [
+      "'Meus pensamentos nunca voam pela janela'.",
+      "Ou seja, nunca se dispersam."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "lamenta o fato de que a mulher que ele adora não o ama da mesma forma."
+      },
+      {
+        "id": "b",
+        "text": "revela que o amor por essa mulher lhe trouxe intranquilidade e pensamentos negativos."
+      },
+      {
+        "id": "c",
+        "text": "mostra sua admiração por uma mulher que, para ele, encarna a beleza em sua essência."
+      },
+      {
+        "id": "d",
+        "text": "afirma que seus sentimentos pela mulher não mudariam mesmo se não fosse correspondido."
+      }
+    ],
+    "pages": [
+      8
+    ],
+    "statement": "Reproduz-se abaixo uma carta do poeta inglês John Keats a sua amada Fanny Brawne.\n\nSweetest Fanny,\nWhen you passed my window home yesterday, I was filled with as much admiration as if I had then seen you for the first time. You uttered a half complaint once that I only loved your Beauty. Have I nothing else then to love in you but that? Do not I see your heart? Nothing has been able to turn your thoughts a moment from me. Even if you did not love me I could not help an entire devotion to you: how much more deeply then must I feel for you knowing you love me. My Mind has been the most discontented and restless one that ever was put into a body too small for it. I never felt my Mind repose upon anything with complete and undistracted enjoyment – upon no person but you. When you are in the room my thoughts never fly out of window: you always concentrate my whole senses.\nYour affectionate,\nJ. Keats\n(Adaptado de http://www.john-keats.com/briefe/. Acessado em 25/08/20.)\n\nO autor da carta",
+    "statementComplete": true
+  },
+  {
+    "number": 20,
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Taxonomy and Terminology",
+    "title": "Equidade nas ilustrações de Tony Ruth",
+    "concept": "Equidade versus igualdade.",
+    "steps": [
+      "O texto define equity: dar a cada um o que precisa, proporcional à sua circunstância, para que todos tenham as mesmas oportunidades.",
+      "Na figura c, as escadas têm alturas diferentes, ajustadas a cada criança, e as duas alcançam as maçãs: 'ferramentas específicas que identificam e lidam com a desigualdade'.",
+      "b mostra igualdade (escadas iguais, uma criança não alcança); a mostra acesso desigual; d vai além, corrigindo o próprio sistema (justiça).",
+      "O texto diz que equity não é o mesmo que equality nem social justice: fica c.",
+      "Confira C."
+    ],
+    "trap": "Marcar d porque ambas as crianças alcançam; d é a correção do sistema (justiça social), que o texto distingue de equity.",
+    "retrieval": [
+      "O que diferencia b de c?",
+      "Por que d não é equidade?"
+    ],
+    "transfer": "Exercício autoral: dê um exemplo escolar de equidade.",
+    "criteria": [
+      "Tempo extra de prova para estudante com dislexia.",
+      "O apoio é proporcional à necessidade."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "Figura: árvore com maçãs; uma criança vê uma maçã cair para o seu lado e a outra fica sem nenhuma, com um ponto de interrogação. Legenda: “Acesso desigual a oportunidades”."
+      },
+      {
+        "id": "b",
+        "text": "Figura: as duas crianças sobre escadas de mesma altura; a do lado em que a árvore se inclina alcança as maçãs, a outra não alcança e aparece um ponto de exclamação. Legenda: “Ferramentas distribuídas igualmente”."
+      },
+      {
+        "id": "c",
+        "text": "Figura: escadas de alturas diferentes, a mais alta para a criança do lado com menos galhos; as duas colhem maçãs. Legenda: “Ferramentas específicas que identificam e lidam com a desigualdade”."
+      },
+      {
+        "id": "d",
+        "text": "Figura: o tronco da árvore é escorado por uma escada e a copa fica centralizada; as duas crianças, sobre escadas, colhem maçãs. Legenda: “Corrigir o sistema para oferecer acesso igual a ferramentas e oportunidades”."
+      }
+    ],
+    "pages": [
+      8
+    ],
+    "statement": "Equity is about giving people what they need, in order to make things fair. This is not the same as equality, social justice, nor is it the same as inequality. It is giving more to those who need it, which is proportionate to their own circumstances, in order to ensure that everyone has the same opportunities; for example providing more support to a disadvantaged student so they can reach their full potential.\n(Adaptado de https://social-change.co.uk/blog/2019-03-29-equality-and-equity; https://cx.report/2020/06/02/equity/. Acessado em 22/07/2020.)\n\nSabemos que esses conceitos são complexos. Diante disso, o designer Tony Ruth os representou graficamente, como ilustram as figuras a seguir. Assinale a alternativa que mais se aproxima do conceito destacado no trecho anterior.\n\n[As alternativas são ilustrações descritas no texto de cada opção.]",
+    "statementComplete": true
+  },
+  {
+    "number": 21,
+    "topicId": "mat_combinatoria",
+    "subject": "Matemática",
+    "chapter": "O Problema da Fila",
+    "title": "Anagramas de REFLORESTAMENTO",
+    "concept": "Permutação com repetição.",
+    "steps": [
+      "REFLORESTAMENTO tem 15 letras. Fixando FLORES no início, sobram R, E, T, A, M, E, N, T, O.",
+      "São 9 letras com E repetido duas vezes e T repetido duas vezes.",
+      "Permutações: 9!/(2!·2!).",
+      "O R e o O restantes aparecem uma vez cada, pois o outro R e o outro O já estão em FLORES.",
+      "Confira C."
+    ],
+    "trap": "Contar o R e o O como repetidos (D, 9!/(2!2!2!)) esquecendo que uma cópia de cada já foi usada em FLORES.",
+    "retrieval": [
+      "Quais letras sobram após FLORES?",
+      "Quais delas se repetem?"
+    ],
+    "transfer": "Exercício autoral: quantos anagramas tem ARARA?",
+    "criteria": [
+      "5 letras, A×3, R×2.",
+      "5!/(3!2!) = 10."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "9!."
+      },
+      {
+        "id": "b",
+        "text": "9!/2!."
+      },
+      {
+        "id": "c",
+        "text": "9!/(2!·2!)."
+      },
+      {
+        "id": "d",
+        "text": "9!/(2!·2!·2!)."
+      }
+    ],
+    "pages": [
+      9
+    ],
+    "statement": "O número de anagramas da palavra REFLORESTAMENTO que começam com a sequência FLORES é",
+    "statementComplete": true
+  },
+  {
+    "number": 22,
+    "topicId": "mat_equacoes",
+    "subject": "Matemática",
+    "chapter": "Equações do 2º Grau",
+    "title": "Equação com frações compostas",
+    "concept": "Equação racional reduzida a 2º grau; soma das raízes.",
+    "steps": [
+      "Numerador: 1/2 + 1/3 = 5/6. Denominador: x/4 + 1/x = (x² + 4)/(4x).",
+      "A equação vira (5/6)·4x/(x² + 4) = 1/2, isto é, 40x = 6x² + 24.",
+      "3x² − 20x + 12 = 0, com Δ = 400 − 144 > 0 e raízes positivas (6 e 2/3), que não anulam denominadores.",
+      "Soma das raízes: 20/3.",
+      "Confira D."
+    ],
+    "trap": "Errar a inversão da fração do denominador e obter outra quadrática; ou somar só uma raiz.",
+    "retrieval": [
+      "Como simplificar x/4 + 1/x?",
+      "Qual relação de Girard dá a soma?"
+    ],
+    "transfer": "Exercício autoral: resolva 1/(x + 1/x) = 2/5.",
+    "criteria": [
+      "x/(x² + 1) = 2/5 → 2x² − 5x + 2 = 0.",
+      "x = 2 ou x = 1/2."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "14/3."
+      },
+      {
+        "id": "b",
+        "text": "16/3."
+      },
+      {
+        "id": "c",
+        "text": "18/3."
+      },
+      {
+        "id": "d",
+        "text": "20/3."
+      }
+    ],
+    "pages": [
+      9
+    ],
+    "statement": "A soma dos valores de x que resolvem a equação\n\n(1/2 + 1/3) / (x/4 + 1/x) = 1/2\n\né igual a",
+    "statementComplete": true
+  },
+  {
+    "number": 23,
+    "topicId": "mat_funcoes",
+    "subject": "Matemática",
+    "chapter": "Função Quadrática",
+    "title": "Diferença de dois polinômios de grau 2",
+    "concept": "Raízes e sinal de um polinômio.",
+    "steps": [
+      "f = p − q tem grau no máximo 2 e f(1) = f(−1) = 0: f(x) = k(x² − 1).",
+      "f(0) = −k = p(0) − q(0) < 0, logo k > 0.",
+      "f é uma parábola de concavidade para cima, com raízes −1 e 1 e valor negativo em x = 0: gráfico a.",
+      "c não é gráfico de polinômio (tem bico em x = 0); b tem concavidade para baixo; d é cúbica.",
+      "Confira A."
+    ],
+    "trap": "Escolher c porque também cruza −1 e 1 e é negativo em 0; um polinômio não tem bico.",
+    "retrieval": [
+      "Que raízes f tem?",
+      "Qual o sinal de k?"
+    ],
+    "transfer": "Exercício autoral: se f(2) = f(3) = 0 e f(0) = 12 para f de grau 2, quem é f?",
+    "criteria": [
+      "f = k(x − 2)(x − 3), f(0) = 6k = 12.",
+      "f = 2(x − 2)(x − 3)."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "Parábola de concavidade para cima com raízes em −1 e 1 e vértice abaixo do eixo x, sobre o eixo y."
+      },
+      {
+        "id": "b",
+        "text": "Parábola de concavidade para baixo com raízes em −1 e 1 e vértice acima do eixo x."
+      },
+      {
+        "id": "c",
+        "text": "Gráfico em forma de V, com bico em x = 0 abaixo do eixo x, cruzando o eixo em −1 e 1."
+      },
+      {
+        "id": "d",
+        "text": "Curva que cresce, cruza o eixo em −1, passa por um máximo, cruza o eixo em 1 e desce até um mínimo à direita (formato de cúbica)."
+      }
+    ],
+    "pages": [
+      9
+    ],
+    "statement": "Sejam p(x) e q(x) polinômios de grau 2 tais que p(0) < q(0). Sabendo que p(1) = q(1) e p(−1) = q(−1), o gráfico de f(x) = p(x) − q(x) pode ser representado por\n\n[As alternativas são gráficos de y = f(x), descritos no texto de cada opção.]",
+    "statementComplete": true
+  },
+  {
+    "number": 24,
+    "topicId": "mat_aritmetica_proporcionalidade",
+    "subject": "Matemática",
+    "chapter": "Porcentagem",
+    "title": "Desmatamento de 2019",
+    "concept": "Aumento percentual e equação.",
+    "steps": [
+      "Seja A a área de 2019. Então 2018 = A/1,35 e 2017 = A/1,45.",
+      "A + A/1,35 + A/1,45 = 24.600 → A(1 + 0,7407 + 0,6897) ≈ 2,4304A = 24.600.",
+      "A ≈ 10.122 km².",
+      "Está entre 8.801 e 10.400 km².",
+      "Confira C."
+    ],
+    "trap": "Calcular 2018 como 65% de 2019 (A·0,65), aplicando a porcentagem sobre o ano errado.",
+    "retrieval": [
+      "Se 2019 é 35% maior que 2018, como escrever 2018?",
+      "Qual a equação da soma?"
+    ],
+    "transfer": "Exercício autoral: um preço subiu 25% e ficou R$ 100. Qual era o original?",
+    "criteria": [
+      "P·1,25 = 100.",
+      "R$ 80."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "8.601 km² e 9.200 km²."
+      },
+      {
+        "id": "b",
+        "text": "9.201 km² e 9.800 km²."
+      },
+      {
+        "id": "c",
+        "text": "8.801 km² e 10.400 km²."
+      },
+      {
+        "id": "d",
+        "text": "10.401 km² e 11.200 km²."
+      }
+    ],
+    "pages": [
+      9
+    ],
+    "statement": "O texto abaixo será utilizado nas questões 24 e 25.\nO projeto PRODES – Monitoramento do desmatamento das formações florestais na Amazônia Legal -, do INPE (Instituto Nacional de Pesquisas Espaciais), monitora as áreas desmatadas da Amazônia legal e mantém um registro da área desmatada por ano. Um levantamento sobre esses dados a partir de 2016 mostrou que em 2019 houve um acréscimo de 35% da área desmatada em relação a 2018, de 45% em relação a 2017 e de 28% em relação a 2016.\n(Fonte: http://terrabrasilis.dpi.inpe.br. Acessado em 12/12/2020.)\n\nSabendo que a soma das áreas desmatadas nos anos de 2017, 2018 e 2019 foi de 24.600 km², a área desmatada no ano de 2019 está entre",
+    "statementComplete": true
+  },
+  {
+    "number": 25,
+    "topicId": "mat_aritmetica_proporcionalidade",
+    "subject": "Matemática",
+    "chapter": "Porcentagem",
+    "title": "Comparação entre os anos",
+    "concept": "Comparação de bases percentuais.",
+    "steps": [
+      "Com A = área de 2019: 2018 = A/1,35 ≈ 0,741A; 2017 = A/1,45 ≈ 0,690A; 2016 = A/1,28 ≈ 0,781A.",
+      "Ordem: 2017 < 2018 < 2016 < 2019. O menor ano é 2017, então A erra.",
+      "D: 2018 (0,741A) é menor que 2016 (0,781A). Correta.",
+      "B: 2017 + 2018 ≈ 1,431A, e 80% disso é 1,145A ≠ A. C: 2018 é ≈ 25,9% menor que 2019, não 35%.",
+      "Confira D."
+    ],
+    "trap": "Marcar C: 35% maior a partir de 2018 não é 35% menor a partir de 2019; as bases são diferentes.",
+    "retrieval": [
+      "Por que um aumento de 35% não corresponde a uma queda de 35%?",
+      "Qual ano teve menor área?"
+    ],
+    "transfer": "Exercício autoral: se B é 25% maior que A, A é quantos por cento menor que B?",
+    "criteria": [
+      "A = B/1,25 = 0,8B.",
+      "20% menor."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "O ano que teve a menor área desmatada foi 2016."
+      },
+      {
+        "id": "b",
+        "text": "A área desmatada em 2019 corresponde a 80% da área total desmatada no período de 2017 a 2018."
+      },
+      {
+        "id": "c",
+        "text": "A área desmatada em 2018 foi 35% menor do que em 2019."
+      },
+      {
+        "id": "d",
+        "text": "A área desmatada em 2018 foi menor que a área desmatada em 2016."
+      }
+    ],
+    "pages": [
+      9
+    ],
+    "statement": "O texto abaixo será utilizado nas questões 24 e 25.\nO projeto PRODES – Monitoramento do desmatamento das formações florestais na Amazônia Legal -, do INPE (Instituto Nacional de Pesquisas Espaciais), monitora as áreas desmatadas da Amazônia legal e mantém um registro da área desmatada por ano. Um levantamento sobre esses dados a partir de 2016 mostrou que em 2019 houve um acréscimo de 35% da área desmatada em relação a 2018, de 45% em relação a 2017 e de 28% em relação a 2016.\n(Fonte: http://terrabrasilis.dpi.inpe.br. Acessado em 12/12/2020.)\n\nConsiderando os dados apresentados, relativos ao período analisado, é correto afirmar:",
+    "statementComplete": true
+  },
+  {
+    "number": 26,
+    "topicId": "mat_log_exponenciais",
+    "subject": "Matemática",
+    "chapter": "Introdução aos Logaritmos",
+    "title": "Soma de logaritmos",
+    "concept": "Propriedade do produto.",
+    "steps": [
+      "log(1/x) + log(100x) = log[(1/x)·100x].",
+      "O produto vale 100.",
+      "log₁₀ 100 = 2.",
+      "O resultado não depende de x > 0.",
+      "Confira B."
+    ],
+    "trap": "Calcular log(1/x) como 1/log x.",
+    "retrieval": [
+      "Que propriedade transforma soma de logs?",
+      "Quanto vale (1/x)·100x?"
+    ],
+    "transfer": "Exercício autoral: calcule log 25 + log 4.",
+    "criteria": [
+      "log 100.",
+      "2."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "1."
+      },
+      {
+        "id": "b",
+        "text": "2."
+      },
+      {
+        "id": "c",
+        "text": "3."
+      },
+      {
+        "id": "d",
+        "text": "4."
+      }
+    ],
+    "pages": [
+      9
+    ],
+    "statement": "Se f(x) = log₁₀(x) e x > 0, então f(1/x) + f(100x) é igual a",
+    "statementComplete": true
+  },
+  {
+    "number": 27,
+    "topicId": "mat_trigonometria",
+    "subject": "Matemática",
+    "chapter": "Relações Trigonométricas em Polígonos",
+    "title": "Ângulos em PA e lei dos cossenos",
+    "concept": "Lei dos cossenos.",
+    "steps": [
+      "Ângulos em PA: x − r, x, x + r com soma 180° → x = 60°.",
+      "O ângulo médio é oposto ao lado médio, b (pois a < b < c).",
+      "Lei dos cossenos: b² = a² + c² − 2ac·cos 60° = a² + c² − ac.",
+      "Logo b² + ac = a² + c².",
+      "Confira A."
+    ],
+    "trap": "Colocar o ângulo de 60° oposto a a ou c; o maior ângulo fica oposto ao maior lado, e o médio, ao lado médio.",
+    "retrieval": [
+      "Por que o termo médio da PA é 60°?",
+      "A que lado ele se opõe?"
+    ],
+    "transfer": "Exercício autoral: lados 5 e 8 formam 60°. Quanto mede o terceiro lado?",
+    "criteria": [
+      "25 + 64 − 40 = 49.",
+      "7."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "b² + ac = a² + c²."
+      },
+      {
+        "id": "b",
+        "text": "a² + bc = b² + c²."
+      },
+      {
+        "id": "c",
+        "text": "a² − bc = b² + c²."
+      },
+      {
+        "id": "d",
+        "text": "b² − ac = a² + c²."
+      }
+    ],
+    "pages": [
+      9
+    ],
+    "statement": "Considere que os ângulos internos de um triângulo formam uma progressão aritmética. Dado que a, b, c são as medidas dos lados do triângulo, sendo a < b < c, é correto afirmar que",
+    "statementComplete": true
+  },
+  {
+    "number": 28,
+    "topicId": "mat_geometria_analitica",
+    "subject": "Matemática",
+    "chapter": "Posições Relativas entre Duas Retas",
+    "title": "Ângulos no quadrado",
+    "concept": "Inclinação de retas e tangente do ângulo entre elas.",
+    "steps": [
+      "Coordenadas com lado 2: A(0,0), B(2,0), C(2,2), D(0,2), M(1,2). α fica em M, entre MC e MB; θ, entre as diagonais AC e BM.",
+      "MB vai de M(1,2) a B(2,0): desce 2 para avançar 1, então tg α = 2.",
+      "Inclinações: AC tem m = 1 e BM tem m = −2. tg θ = |(−2 − 1)/(1 + (−2)(1))| = 3.",
+      "tg θ + tg α = 3 + 2 = 5.",
+      "Confira C."
+    ],
+    "trap": "Usar tg α = 1/2 (cateto trocado). α é medido a partir de MC, horizontal; o cateto oposto é a queda vertical, 2.",
+    "retrieval": [
+      "Qual a inclinação de BM?",
+      "Como calcular a tangente do ângulo entre duas retas?"
+    ],
+    "transfer": "Exercício autoral: qual o ângulo entre y = x e y = −x?",
+    "criteria": [
+      "tg = |(−1 − 1)/(1 − 1)|, denominador zero.",
+      "90°."
+    ],
+    "difficulty": "hard",
+    "options": [
+      {
+        "id": "a",
+        "text": "7."
+      },
+      {
+        "id": "b",
+        "text": "6."
+      },
+      {
+        "id": "c",
+        "text": "5."
+      },
+      {
+        "id": "d",
+        "text": "4."
+      }
+    ],
+    "pages": [
+      10
+    ],
+    "statement": "A figura abaixo exibe um quadrado ABCD em que M é o ponto médio do lado CD.\n\n[Figura: quadrado ABCD com A e B embaixo (A à esquerda) e D e C em cima (D à esquerda); M no meio de DC. Traçam-se a diagonal AC e o segmento MB, que se cruzam. O ângulo α está em M, entre MC e MB; o ângulo θ está no cruzamento, entre AC e MB, voltado para cima.]\n\nCom base na figura, tg(θ) + tg(α) é igual a",
+    "statementComplete": true
+  },
+  {
+    "number": 29,
+    "topicId": "mat_sequencias_matrizes",
+    "subject": "Matemática",
+    "chapter": "Determinantes",
+    "title": "Determinante com termos em PA",
+    "concept": "Determinante 2×2 e PA.",
+    "steps": [
+      "b = a + r, c = a + 2r, d = a + 3r.",
+      "D = ad − bc = a(a + 3r) − (a + r)(a + 2r).",
+      "= a² + 3ar − (a² + 3ar + 2r²) = −2r².",
+      "D/r² = −2.",
+      "Confira B."
+    ],
+    "trap": "Esquecer que c é o terceiro termo (a + 2r) e usar c = a + r.",
+    "retrieval": [
+      "Escreva b, c, d em função de a e r.",
+      "Que termos se cancelam?"
+    ],
+    "transfer": "Exercício autoral: com 2, 5, 8, 11 em [[a, b], [c, d]], confira.",
+    "criteria": [
+      "22 − 40 = −18.",
+      "−18/9 = −2."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "−1."
+      },
+      {
+        "id": "b",
+        "text": "−2."
+      },
+      {
+        "id": "c",
+        "text": "−3."
+      },
+      {
+        "id": "d",
+        "text": "−4."
+      }
+    ],
+    "pages": [
+      10
+    ],
+    "statement": "Considere a, b, c, d termos consecutivos de uma progressão aritmética de números reais com razão r ≠ 0. Denote por D o determinante da matriz\n[ a  b ; c  d ].\nÉ correto afirmar que D/r² vale",
+    "statementComplete": true
+  },
+  {
+    "number": 30,
+    "topicId": "mat_sequencias_matrizes",
+    "subject": "Matemática",
+    "chapter": "Progressão Geométrica",
+    "title": "PG infinita 1, 2x, −3x + 1",
+    "concept": "Média geométrica e soma de PG infinita.",
+    "steps": [
+      "Na PG, (2x)² = 1·(−3x + 1) → 4x² + 3x − 1 = 0 → x = 1/4 ou x = −1.",
+      "Termos positivos exigem x > 0: x = 1/4, e a PG é 1, 1/2, 1/4, ...",
+      "Razão 1/2, com |q| < 1: a soma converge.",
+      "S = 1/(1 − 1/2) = 2.",
+      "Confira B."
+    ],
+    "trap": "Aceitar x = −1, que dá 1, −2, 4, ..., de razão −2: termos negativos e soma divergente.",
+    "retrieval": [
+      "Qual a condição de três termos em PG?",
+      "Por que descartar x = −1?"
+    ],
+    "transfer": "Exercício autoral: some 3 + 1 + 1/3 + ...",
+    "criteria": [
+      "q = 1/3.",
+      "S = 3/(2/3) = 9/2."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "3/2."
+      },
+      {
+        "id": "b",
+        "text": "2."
+      },
+      {
+        "id": "c",
+        "text": "5/2."
+      },
+      {
+        "id": "d",
+        "text": "3."
+      }
+    ],
+    "pages": [
+      10
+    ],
+    "statement": "Seja x um número real tal que os primeiros três termos de uma progressão geométrica infinita são 1, 2x, −3x + 1, nesta ordem. Sabendo que todos os termos da progressão são positivos, a soma de todos eles é igual a",
+    "statementComplete": true
+  },
+  {
+    "number": 31,
+    "topicId": "mat_geometria_analitica",
+    "subject": "Matemática",
+    "chapter": "Estudo Analítico da Reta",
+    "title": "Mediatriz de AB",
+    "concept": "Mediatriz: ponto médio e perpendicular.",
+    "steps": [
+      "Interseções de x + 2y = 4: A(4, 0) e B(0, 2).",
+      "Ponto médio: (2, 1). Inclinação de AB: −1/2; a perpendicular tem inclinação 2.",
+      "Reta: y − 1 = 2(x − 2) → 2x − y = 3.",
+      "Conferência: (2,1) satisfaz 4 − 1 = 3.",
+      "Confira A."
+    ],
+    "trap": "Usar a inclinação de AB sem inverter, obtendo 2x + y = ... (C ou D).",
+    "retrieval": [
+      "Onde a reta corta os eixos?",
+      "Qual a inclinação perpendicular a −1/2?"
+    ],
+    "transfer": "Exercício autoral: mediatriz de (0,0) e (2,2).",
+    "criteria": [
+      "Ponto médio (1,1), inclinação −1.",
+      "x + y = 2."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "2x − y = 3."
+      },
+      {
+        "id": "b",
+        "text": "2x − y = 5."
+      },
+      {
+        "id": "c",
+        "text": "2x + y = 3."
+      },
+      {
+        "id": "d",
+        "text": "2x + y = 5."
+      }
+    ],
+    "pages": [
+      10
+    ],
+    "statement": "No plano cartesiano, considere a reta de equação x + 2y = 4, sendo A, B os pontos de interseção dessa reta com os eixos coordenados. A equação da reta mediatriz do segmento de reta AB é dada por",
+    "statementComplete": true
+  },
+  {
+    "number": 32,
+    "topicId": "mat_geometria_espacial",
+    "subject": "Matemática",
+    "chapter": "Sólidos de Revolução",
+    "title": "Frasco de álcool em gel",
+    "concept": "Volume do cilindro.",
+    "steps": [
+      "Raio 3 cm; área da base = π·3² = 27 cm² (π = 3).",
+      "Consumo diário: 27·5 = 135 cm³.",
+      "16/3: sobram 365; 17/3: 230; 18/3: 95; os 95 restantes acabam no dia 19.",
+      "500/135 ≈ 3,7 dias, ou seja, durante o 4º dia de uso, 19 de março.",
+      "Confira C."
+    ],
+    "trap": "Usar o diâmetro como raio (área 108), o que esvaziaria o frasco no primeiro dia.",
+    "retrieval": [
+      "Qual o volume consumido por dia?",
+      "Em que dia o saldo fica menor que o consumo?"
+    ],
+    "transfer": "Exercício autoral: com 1 L e consumo de 300 mL/dia, em que dia de uso acaba?",
+    "criteria": [
+      "1000/300 ≈ 3,3.",
+      "No 4º dia."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "17 de março."
+      },
+      {
+        "id": "b",
+        "text": "18 de março."
+      },
+      {
+        "id": "c",
+        "text": "19 de março."
+      },
+      {
+        "id": "d",
+        "text": "20 de março."
+      }
+    ],
+    "pages": [
+      10
+    ],
+    "statement": "No início do expediente do dia 16 de março de 2020, uma farmácia colocou à disposição dos clientes um frasco cilíndrico de 500 ml (500 cm³) de álcool em gel para higienização das mãos. No final do expediente, a coluna de álcool havia baixado 5 cm. Sabendo que a base do cilindro tem diâmetro de 6 cm e admitindo o mesmo consumo de álcool em gel nos dias seguintes, calcula-se que o frasco ficou vazio no dia",
+    "statementComplete": true
+  },
+  {
+    "number": 33,
+    "topicId": "fis_cinematica",
+    "subject": "Física",
+    "chapter": "O Movimento Circular",
+    "title": "Bobina da fita cassete",
+    "concept": "Velocidade linear e período.",
+    "steps": [
+      "Uma volta corresponde ao perímetro: πd = 3·0,060 = 0,18 m.",
+      "A fita se move a 0,045 m/s.",
+      "t = 0,18/0,045 = 4,0 s.",
+      "Conferência: 0,045·4 = 0,18.",
+      "Confira C."
+    ],
+    "trap": "Usar o raio no lugar do diâmetro (0,09 m → 2,0 s), ou esquecer de converter cm em m.",
+    "retrieval": [
+      "Qual o comprimento de uma volta?",
+      "Como v se relaciona com o período?"
+    ],
+    "transfer": "Exercício autoral: roda de 0,5 m de diâmetro a 3 m/s. Período?",
+    "criteria": [
+      "Perímetro 1,5 m (π = 3).",
+      "0,5 s."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "0,65 s."
+      },
+      {
+        "id": "b",
+        "text": "1,3 s."
+      },
+      {
+        "id": "c",
+        "text": "4,0 s."
+      },
+      {
+        "id": "d",
+        "text": "0,27 s."
+      }
+    ],
+    "pages": [
+      10
+    ],
+    "statement": "Nas questões de 33 a 40, sempre que necessário, use π = 3 e g = 10 m/s².\n\nAo passar pelo sensor magnético, a velocidade linear de um ponto de uma fita cassete é v = 0,045 m/s. Depois de passar pelo sensor, a fita é enrolada em uma bobina circular de diâmetro d = 6,0 cm. Em quanto tempo a bobina completa uma volta?",
+    "statementComplete": true
+  },
+  {
+    "number": 34,
+    "topicId": "fis_estatica",
+    "subject": "Física",
+    "chapter": "Estática",
+    "title": "Contrapeso do toca-discos",
+    "concept": "Equilíbrio de torques.",
+    "steps": [
+      "A normal atua em O: torque nulo.",
+      "P_B (0,3 N) a 12 cm à esquerda de O tende a girar no sentido anti-horário: −0,3·12.",
+      "P_C (1,5 N) à distância D à direita tende a girar no horário: +1,5·D.",
+      "Equilíbrio: 1,5D = 3,6 → D = 2,4 cm.",
+      "Confira B."
+    ],
+    "trap": "Incluir o torque da normal, que passa por O e tem braço nulo.",
+    "retrieval": [
+      "Qual força tem torque nulo?",
+      "Que sentido cada peso produz?"
+    ],
+    "transfer": "Exercício autoral: gangorra com 40 kg a 1,5 m. Onde senta alguém de 60 kg?",
+    "criteria": [
+      "40·1,5 = 60·d.",
+      "d = 1 m."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "2,0 cm."
+      },
+      {
+        "id": "b",
+        "text": "2,4 cm."
+      },
+      {
+        "id": "c",
+        "text": "3,6 cm."
+      },
+      {
+        "id": "d",
+        "text": "6,0 cm."
+      }
+    ],
+    "pages": [
+      10
+    ],
+    "statement": "Nas questões de 33 a 40, sempre que necessário, use π = 3 e g = 10 m/s².\n\nA figura abaixo mostra o braço de um toca-discos de vinil. Nela são indicadas, nos seus respectivos pontos de atuação, as seguintes forças: peso do braço (P_B), peso do contrapeso (P_C) e força normal aplicada pelo suporte do braço (N). Para que o braço fique em equilíbrio, é necessário que a soma dos torques seja igual a zero. No caso do braço da figura, o módulo do torque de cada força em relação ao ponto O (suporte do braço) é igual ao produto do módulo da força pela distância do ponto de aplicação da força até O. Adote torque positivo para forças que tendem a acelerar o braço no sentido horário e torque negativo para o sentido anti-horário. Sendo |P_C| = 1,5 N, |P_B| = 0,3 N e |N| = 1,8 N, qual deve ser a distância D do contrapeso ao ponto O para que o braço fique em equilíbrio?\n\n[Figura: braço de toca-discos. A normal N aponta para cima no suporte O. O peso do braço P_B aponta para baixo 12 cm à esquerda de O; o peso do contrapeso P_C aponta para baixo à distância D à direita de O.]",
+    "statementComplete": true
+  },
+  {
+    "number": 35,
+    "topicId": "fis_estatica",
+    "subject": "Física",
+    "chapter": "Hidrostática: Densidade e Pressão",
+    "title": "Pressão da agulha no disco",
+    "concept": "Pressão = força/área e conversão de unidades.",
+    "steps": [
+      "Área: 1,6×10⁻³ mm² = 1,6×10⁻³×10⁻⁶ m² = 1,6×10⁻⁹ m².",
+      "p = F/A = 2,0×10⁻² / 1,6×10⁻⁹ = 1,25×10⁷ N/m².",
+      "Em atm: 1,25×10⁷ / 10⁵ = 1,25×10² atm.",
+      "Uma força pequena numa área minúscula gera pressão enorme.",
+      "Confira D."
+    ],
+    "trap": "Converter mm² em m² multiplicando por 10⁻³ (como se fosse mm → m), obtendo 1,25×10⁻¹ ... fora da escala certa.",
+    "retrieval": [
+      "Quanto vale 1 mm² em m²?",
+      "Como passar de N/m² para atm?"
+    ],
+    "transfer": "Exercício autoral: 100 N sobre 2 cm². Pressão em Pa?",
+    "criteria": [
+      "2 cm² = 2×10⁻⁴ m².",
+      "5×10⁵ Pa."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "1,25×10⁻⁴ atm."
+      },
+      {
+        "id": "b",
+        "text": "3,20×10⁻³ atm."
+      },
+      {
+        "id": "c",
+        "text": "3,20×10¹ atm."
+      },
+      {
+        "id": "d",
+        "text": "1,25×10² atm."
+      }
+    ],
+    "pages": [
+      11
+    ],
+    "statement": "Nas questões de 33 a 40, sempre que necessário, use π = 3 e g = 10 m/s².\n\nA força normal aplicada pela agulha de um toca-discos sobre o disco tem módulo igual a |N| = 2,0×10⁻² N. A área de contato entre a agulha e o disco é igual a 1,6×10⁻³ mm². Qual é a pressão exercida pela agulha sobre o disco?\nDado: 1,0 atm = 1,0×10⁵ N/m².",
+    "statementComplete": true
+  },
+  {
+    "number": 36,
+    "topicId": "fis_leis_newton",
+    "subject": "Física",
+    "chapter": "Força e seus Tipos",
+    "title": "Atrito da agulha",
+    "concept": "Coeficiente de atrito cinético.",
+    "steps": [
+      "F_at = μ_c·N.",
+      "μ_c = 8,0×10⁻³ / 2,0×10⁻².",
+      "μ_c = 0,40 = 4,0×10⁻¹.",
+      "Adimensional e menor que 1, valor plausível.",
+      "Confira C."
+    ],
+    "trap": "Inverter a razão (N/F_at = 2,5, D).",
+    "retrieval": [
+      "Qual a relação entre atrito cinético e normal?",
+      "Por que μ não tem unidade?"
+    ],
+    "transfer": "Exercício autoral: bloco de 10 N com μ = 0,3. Atrito cinético?",
+    "criteria": [
+      "F = 0,3·10.",
+      "3 N."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "1,6×10⁻⁵."
+      },
+      {
+        "id": "b",
+        "text": "5,0×10⁻²."
+      },
+      {
+        "id": "c",
+        "text": "4,0×10⁻¹."
+      },
+      {
+        "id": "d",
+        "text": "2,5×10⁰."
+      }
+    ],
+    "pages": [
+      11
+    ],
+    "statement": "Nas questões de 33 a 40, sempre que necessário, use π = 3 e g = 10 m/s².\n\nA força de atrito cinético entre a agulha e um disco de vinil tem módulo |F_at| = 8,0×10⁻³ N. Sendo o módulo da força normal |N| = 2,0×10⁻² N, o coeficiente de atrito cinético, μ_c, entre a agulha e o disco é igual a",
+    "statementComplete": true
+  },
+  {
+    "number": 37,
+    "topicId": "fis_energia",
+    "subject": "Física",
+    "chapter": "Trabalho e Energia: Teorema da Energia Cinética",
+    "title": "Energia cinética de uma revoada",
+    "concept": "Energia cinética de um conjunto; volume do cilindro.",
+    "steps": [
+      "Volume: πR²h = 3·(1,45×10⁵)²·100 ≈ 3·2,1×10¹⁰·10² ≈ 6,3×10¹² m³.",
+      "Número de pássaros: 6,3×10¹²·6,0×10⁻⁷ ≈ 3,8×10⁶.",
+      "Cada pássaro: ½·0,5·20² = 100 J.",
+      "Total: 3,8×10⁶·100 = 3,8×10⁸ J.",
+      "Confira A."
+    ],
+    "trap": "Esquecer de elevar o raio ao quadrado, o que reduz o resultado em cinco ordens de grandeza.",
+    "retrieval": [
+      "Quantos pássaros há na nuvem?",
+      "Qual a energia de cada um?"
+    ],
+    "transfer": "Exercício autoral: 1000 bolas de 0,1 kg a 10 m/s. Energia total?",
+    "criteria": [
+      "5 J cada.",
+      "5000 J."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "3,8×10⁸ J."
+      },
+      {
+        "id": "b",
+        "text": "1,9×10⁷ J."
+      },
+      {
+        "id": "c",
+        "text": "5,2×10³ J."
+      },
+      {
+        "id": "d",
+        "text": "1,3×10¹ J."
+      }
+    ],
+    "pages": [
+      11
+    ],
+    "statement": "Nas questões de 33 a 40, sempre que necessário, use π = 3 e g = 10 m/s².\n\nEm fevereiro de 2020, a estação meteorológica de Key West, na Flórida (EUA), registrou uma revoada de pássaros migrantes que se assemelhava a uma grande tempestade. Considere uma nuvem de pássaros de forma cilíndrica, de raio R₀ = 145000 m e altura h = 100 m, e densidade de pássaros d_p = 6,0×10⁻⁷ pássaros/m³. Suponha ainda que cada pássaro tenha massa m_p = 0,5 kg e velocidade v₀ = 20 m/s, todos voando na mesma direção e sentido. Assim, a energia cinética da revoada de pássaros é igual a",
+    "statementComplete": true
+  },
+  {
+    "number": 38,
+    "topicId": "fis_calorimetria",
+    "subject": "Física",
+    "chapter": "Calor Sensível e Calor Latente",
+    "title": "Aquecimento do microchip",
+    "concept": "Calor sensível Q = mcΔT.",
+    "steps": [
+      "m = 2,0×10⁻⁶ g = 2,0×10⁻⁹ kg; Q = 0,96 mJ = 9,6×10⁻⁴ J.",
+      "ΔT = Q/(mc) = 9,6×10⁻⁴ / (2,0×10⁻⁹·800).",
+      "mc = 1,6×10⁻⁶ J/°C; ΔT = 6,0×10² °C.",
+      "A massa minúscula explica o aquecimento enorme sem dissipação.",
+      "Confira C."
+    ],
+    "trap": "Deixar a massa em gramas (2,0×10⁻⁶), obtendo 0,6 °C, fora das opções.",
+    "retrieval": [
+      "Converta a massa para kg.",
+      "Converta mJ para J."
+    ],
+    "transfer": "Exercício autoral: 500 J aquecem 0,1 kg de água (c = 4200). ΔT?",
+    "criteria": [
+      "500/420.",
+      "≈ 1,2 °C."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "4,8×10¹ °C."
+      },
+      {
+        "id": "b",
+        "text": "1,6×10² °C."
+      },
+      {
+        "id": "c",
+        "text": "6,0×10² °C."
+      },
+      {
+        "id": "d",
+        "text": "1,2×10³ °C."
+      }
+    ],
+    "pages": [
+      11
+    ],
+    "statement": "Nas questões de 33 a 40, sempre que necessário, use π = 3 e g = 10 m/s².\n\nUm microchip de massa m = 2,0×10⁻⁶ g é composto majoritariamente de silício. Durante um minuto de funcionamento, o circuito elétrico do dispositivo dissipa, na forma térmica, uma quantidade de energia Q = 0,96 mJ. Considere que o calor específico do silício é c_Si = 800 J/kg°C. Caso não houvesse nenhum mecanismo de escoamento de calor para fora do dispositivo, em quanto sua temperatura aumentaria após esse tempo de funcionamento?",
+    "statementComplete": true
+  },
+  {
+    "number": 39,
+    "topicId": "fis_circuitos",
+    "subject": "Física",
+    "chapter": "Resistores",
+    "title": "Ramos em paralelo",
+    "concept": "Lei de Ohm e associação em série.",
+    "steps": [
+      "Os ramos A e B estão sob a mesma tensão U = 12 V.",
+      "i_A = 12/24 = 0,5 A; i_B = 3·0,5 = 1,5 A.",
+      "R_B = 12/1,5 = 8,0 Ω = R_B1 + R_B2 = 6,0 + R_B2.",
+      "R_B2 = 2,0 Ω.",
+      "Confira A."
+    ],
+    "trap": "Supor que a resistência é proporcional à corrente (R_B = 3·24), quando é inversamente proporcional sob a mesma tensão.",
+    "retrieval": [
+      "Que grandeza é comum aos ramos em paralelo?",
+      "Quanto vale R_B?"
+    ],
+    "transfer": "Exercício autoral: dois ramos em 10 V, um de 5 Ω. Que resistência dá o dobro da corrente?",
+    "criteria": [
+      "i = 2 A; o outro tem 4 A.",
+      "2,5 Ω."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "2,0 Ω."
+      },
+      {
+        "id": "b",
+        "text": "14 Ω."
+      },
+      {
+        "id": "c",
+        "text": "18 Ω."
+      },
+      {
+        "id": "d",
+        "text": "66 Ω."
+      }
+    ],
+    "pages": [
+      11
+    ],
+    "statement": "Nas questões de 33 a 40, sempre que necessário, use π = 3 e g = 10 m/s².\n\nA diferença de potencial elétrico, U, é proporcional à corrente elétrica, i, em um trecho de um circuito elétrico resistivo, com constante de proporcionalidade dada pela resistência equivalente, R_eq, no trecho do circuito. Além disso, no caso de resistores dispostos em série, a resistência equivalente é dada pela soma das resistências (R_eq = R₁ + R₂ + ...). A corrente elétrica, i_B, no trecho B do circuito abaixo é três vezes maior que a corrente elétrica no trecho A, ou seja, i_B/i_A = 3. Quanto vale a resistência R_B2?\n\n[Circuito: dois ramos em paralelo sob U = 12 V. Ramo A (corrente i_A): resistor R_A = 24 Ω. Ramo B (corrente i_B): resistores R_B1 = 6,0 Ω e R_B2 em série.]",
+    "statementComplete": true
+  },
+  {
+    "number": 40,
+    "topicId": "fis_ondulatoria",
+    "subject": "Física",
+    "chapter": "Ondulatória: Ondas Eletromagnéticas",
+    "title": "Laser do Blu-Ray",
+    "concept": "Comprimento de onda e frequência.",
+    "steps": [
+      "Da figura, d_BR = 480 nm, e d_BR ≈ 1,2λ_BR.",
+      "λ_BR = 480/1,2 = 400 nm = 4,0×10⁻⁷ m.",
+      "f = c/λ = 3,0×10⁸ / 4,0×10⁻⁷ = 7,5×10¹⁴ Hz.",
+      "Coerente com luz azul-violeta, de frequência alta.",
+      "Confira D."
+    ],
+    "trap": "Usar d = 480 nm diretamente como λ (6,25×10¹⁴ Hz, perto de C).",
+    "retrieval": [
+      "Como obter λ a partir de d?",
+      "Qual a relação entre c, λ e f?"
+    ],
+    "transfer": "Exercício autoral: frequência do laser de CD (λ ≈ 780 nm)?",
+    "criteria": [
+      "3×10⁸/7,8×10⁻⁷.",
+      "≈ 3,8×10¹⁴ Hz."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "3,2×10¹⁴ Hz."
+      },
+      {
+        "id": "b",
+        "text": "5,2×10¹⁴ Hz."
+      },
+      {
+        "id": "c",
+        "text": "6,2×10¹⁴ Hz."
+      },
+      {
+        "id": "d",
+        "text": "7,5×10¹⁴ Hz."
+      }
+    ],
+    "pages": [
+      11
+    ],
+    "statement": "Nas questões de 33 a 40, sempre que necessário, use π = 3 e g = 10 m/s².\n\nUm dos fatores que determinam a capacidade de armazenamento de dados nos discos laser é o comprimento de onda do laser usado para gravação e leitura (ver figura abaixo). Isto porque o diâmetro d do feixe laser no ponto de leitura no disco é diretamente proporcional ao comprimento de onda, λ. No caso do Blu-Ray, usa-se um comprimento de onda na faixa azul (daí o nome, em inglês), que é menor que o do CD e o do DVD. As lentes usadas no leitor de Blu-Ray são tais que vale a relação d_BR ≈ 1,2λ_BR.\n\n[Figura: superfícies de CD, DVD e Blu-Ray com o diâmetro do feixe em cada: d_CD = 1600 nm, d_DVD = 1100 nm, d_BR = 480 nm; abaixo, ondas indicando λ_CD > λ_DVD > λ_BR.]\n\nA partir das informações da figura, conclui-se que a frequência do laser usado no leitor Blu-Ray é",
+    "statementComplete": true
+  },
+  {
+    "number": 41,
+    "topicId": "qui_termoquimica",
+    "subject": "Química",
+    "chapter": "Termoquímica I",
+    "title": "Triângulo do fogo",
+    "concept": "Combustão: combustível, comburente e calor.",
+    "steps": [
+      "A: os bombeiros retiram a palha com forcados, eliminando o combustível.",
+      "B: cobrem a panela em chamas com um pano, abafando e eliminando o comburente (oxigênio).",
+      "C: jogam água no fogo, resfriando e eliminando o calor.",
+      "Na ordem A, B, C, faltam combustível, comburente e calor, o que só ocorre em d.",
+      "Confira D."
+    ],
+    "trap": "Achar que a água em C elimina o comburente; seu efeito principal é absorver calor ao vaporizar.",
+    "retrieval": [
+      "O que é retirado em cada ação?",
+      "Que lado falta em cada triângulo?"
+    ],
+    "transfer": "Exercício autoral: por que não se joga água em óleo quente?",
+    "criteria": [
+      "A água vaporiza bruscamente e espalha o óleo em chamas.",
+      "O correto é abafar (retirar o comburente)."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "Triângulos sem: combustível; calor; comburente."
+      },
+      {
+        "id": "b",
+        "text": "Triângulos sem: calor; combustível; comburente."
+      },
+      {
+        "id": "c",
+        "text": "Triângulos sem: calor; comburente; combustível."
+      },
+      {
+        "id": "d",
+        "text": "Triângulos sem: combustível; comburente; calor."
+      }
+    ],
+    "pages": [
+      12
+    ],
+    "statement": "O Brasil ardeu em chamas em 2020. Muitas soluções foram propostas, incluindo o uso do “boi bombeiro”, porém nem todas eliminam de fato um dos três componentes que mantêm o fogo: calor, combustível e comburente. A figura a seguir representa três ações de bombeiros para extinguir o fogo.\n\n[Figura: A — bombeiros retiram com forcados a palha em chamas; B — bombeiro cobre com um pano uma panela pegando fogo num fogão; C — bombeiros jogam água com mangueira sobre a vegetação em chamas.]\n\nNas alternativas a seguir, o componente ausente no triângulo representa o componente eliminado pela ação dos bombeiros para a extinção do fogo. Assinale a alternativa que apresenta a correlação adequada entre as ações A, B e C e o componente eliminado do triângulo do fogo em cada ação, respectivamente.\n\n[Nas alternativas, cada triângulo do fogo traz dois rótulos; o texto de cada opção indica o lado ausente.]",
+    "statementComplete": true
+  },
+  {
+    "number": 42,
+    "topicId": "qui_solucoes",
+    "subject": "Química",
+    "chapter": "Dispersões",
+    "title": "Custo do princípio ativo",
+    "concept": "Concentração em massa e custo por grama.",
+    "steps": [
+      "Aproximando a densidade a 1 kg/L: A tem 0,45%·1000 g = 4,5 g; B, 0,17%·500 g = 0,85 g; C, 0,33%·2000 g = 6,6 g de princípio ativo.",
+      "Custo por grama: A = 11,90/4,5 ≈ R$ 2,64; B = 2,49/0,85 ≈ R$ 2,93; C = 5,19/6,6 ≈ R$ 0,79.",
+      "Do melhor para o pior custo-benefício: C, A, B.",
+      "O preço por litro engana; o que interessa é o preço por grama de ativo.",
+      "Confira B."
+    ],
+    "trap": "Comparar só preço por litro (B parece barato) ou só concentração (A parece melhor).",
+    "retrieval": [
+      "Quantos gramas de ativo há em cada embalagem?",
+      "Qual o preço por grama?"
+    ],
+    "transfer": "Exercício autoral: qual compensa, 1 L a 1% por R$ 5 ou 2 L a 0,4% por R$ 4?",
+    "criteria": [
+      "10 g por R$ 5 (0,50/g) × 8 g por R$ 4 (0,50/g).",
+      "Empate."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "A, B, C."
+      },
+      {
+        "id": "b",
+        "text": "C, A, B."
+      },
+      {
+        "id": "c",
+        "text": "C, B, A."
+      },
+      {
+        "id": "d",
+        "text": "B, C, A."
+      }
+    ],
+    "pages": [
+      12
+    ],
+    "statement": "É comum encontrarmos, nos supermercados, produtos semelhantes em suas finalidades, porém em quantidades, concentrações de ingredientes e preços bem variados. Imagine três produtos com propriedades desinfetantes, com o mesmo princípio ativo. Os produtos têm as seguintes características:\nProduto A: 0,45% (massa/massa) do princípio ativo, conteúdo de 1 L, valor R$ 11,90;\nProduto B: 0,17% (massa/massa) do princípio ativo, conteúdo de 0,5 L, valor R$ 2,49;\nProduto C: 0,33% (massa/massa) do princípio ativo, conteúdo de 2 L, valor R$ 5,19.\nOs produtos que oferecem a melhor relação custo/benefício seriam, em ordem crescente,",
+    "statementComplete": true
+  },
+  {
+    "number": 43,
+    "topicId": "qui_equilibrio",
+    "subject": "Química",
+    "chapter": "Equilíbrios Iônicos II",
+    "title": "Calagem e pH do solo",
+    "concept": "Correção de acidez do solo.",
+    "steps": [
+      "Calcário (CaCO₃) é básico: CO₃²⁻ consome H⁺ e eleva o pH. Por isso a calagem atua em solos ácidos, descartando B e C.",
+      "O texto diz que a calagem diminui Al e Mn (tóxicos) e aumenta N, P e K (essenciais).",
+      "No gráfico, a curva B cresce com o pH entre 5,0 e cerca de 6,5 e se mantém alta: comportamento de elemento essencial.",
+      "A curva D cai continuamente com o pH, e a C despenca: perfil de elementos tóxicos como Al. Fica D.",
+      "Confira D."
+    ],
+    "trap": "Marcar A: D é ácido e eleva o pH, mas a curva D cai com o aumento de pH, típica do tóxico.",
+    "retrieval": [
+      "Por que o calcário eleva o pH?",
+      "Qual curva aumenta com o pH?"
+    ],
+    "transfer": "Exercício autoral: escreva a reação do carbonato com ácido.",
+    "criteria": [
+      "CaCO₃ + 2H⁺ → Ca²⁺ + H₂O + CO₂.",
+      "O H⁺ é consumido, o pH sobe."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "ácidos, aumentando o seu pH; a curva D corresponderia a um elemento essencial."
+      },
+      {
+        "id": "b",
+        "text": "básicos, diminuindo o seu pH; a curva A corresponderia a um elemento tóxico."
+      },
+      {
+        "id": "c",
+        "text": "básicos, diminuindo o seu pH; a curva C corresponderia a um elemento tóxico."
+      },
+      {
+        "id": "d",
+        "text": "ácidos, aumentando o seu pH; a curva B corresponderia a um elemento essencial."
+      }
+    ],
+    "pages": [
+      12
+    ],
+    "statement": "A calagem é uma prática de manejo do solo que consiste na utilização de calcário para proporcionar às plantas um ambiente de crescimento radicular adequado. Isso diminui a atividade de elementos potencialmente tóxicos em elevadas concentrações (Al e Mn) e favorece a disponibilidade de elementos essenciais (N, P e K) no solo. O gráfico a seguir apresenta o grau de disponibilidade de diversos elementos de acordo com o pH do solo.\n\n[Gráfico: grau de disponibilidade × pH (5,0 a 8,5). Curva D: reta que cai continuamente do pH 5,0 ao 8,5. Curva C: alta em pH 5,0, despenca até cerca de 6,0 e fica baixa. Curva B: sobe de pH 5,0 até cerca de 6,5 e se mantém alta, caindo levemente perto de 7,5. Curva A: sobe de pH 5,0 até cerca de 6,5, mantém-se e cai perto de 7,5.]\n\nConsiderando essas informações e os conhecimentos de química, é correto afirmar que a calagem atua em solos",
+    "statementComplete": true
+  },
+  {
+    "number": 44,
+    "topicId": "qui_solucoes",
+    "subject": "Química",
+    "chapter": "Efeitos Coligativos",
+    "title": "Dietilenoglicol na cervejaria",
+    "concept": "Crioscopia: soluto não volátil baixa o ponto de congelamento.",
+    "steps": [
+      "Etilenoglicóis dissolvidos em água servem de anticongelante: a solução fica líquida abaixo de 0 °C e circula no resfriamento. Isso descarta B e D.",
+      "O efeito é coligativo: depende do número de partículas dissolvidas, não da natureza do soluto.",
+      "Sal de cozinha dissolvido (NaCl → Na⁺ + Cl⁻) também abaixa o ponto de congelamento: salmouras são fluidos refrigerantes clássicos. Logo, o sal poderia substituir o glicol: C.",
+      "A erra ao negar o sal; o etanol também abaixaria o ponto de congelamento, mas a alternativa exclui justamente o sal.",
+      "Confira C."
+    ],
+    "trap": "Achar que só substâncias orgânicas parecidas (etanol) servem; para efeito coligativo, qualquer soluto dissolvido serve, e o sal é até mais eficiente por se dissociar.",
+    "retrieval": [
+      "Para que serve o glicol na água do resfriamento?",
+      "Por que o sal tem o mesmo efeito?"
+    ],
+    "transfer": "Exercício autoral: por que se joga sal em estradas com neve?",
+    "criteria": [
+      "O sal dissolvido baixa o ponto de fusão da água.",
+      "O gelo derrete mesmo abaixo de 0 °C."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "resfriamento na linha de produção de cerveja, esse material poderia ser substituído por etanol, mas não por sal de cozinha."
+      },
+      {
+        "id": "b",
+        "text": "aquecimento na linha de produção de cerveja, esse material poderia ser substituído por etanol."
+      },
+      {
+        "id": "c",
+        "text": "resfriamento na linha de produção de cerveja, esse material poderia ser substituído por sal de cozinha."
+      },
+      {
+        "id": "d",
+        "text": "aquecimento na linha de produção de cerveja, esse material poderia ser substituído por etanol, mas não por sal de cozinha."
+      }
+    ],
+    "pages": [
+      13
+    ],
+    "statement": "Em 2020, o Brasil foi impactado com a notícia de que muitas pessoas haviam se contaminado ao ingerir cerveja. Como se apurou mais tarde, a bebida havia sido contaminada por dietilenoglicol. O fabricante argumentou que havia comprado monoetilenoglicol, e que o dietilenoglicol chegou ao produto por contaminação ou por engano. A respeito desse episódio, pode-se afirmar que, se o dietilenoglicol, que estava dissolvido em água, fosse utilizado no sistema de",
+    "statementComplete": true
+  },
+  {
+    "number": 45,
+    "topicId": "qui_oxirreducao",
+    "subject": "Química",
+    "chapter": "Química Ambiental",
+    "title": "Fertilizante por hectare e por tonelada",
+    "concept": "Leitura de gráfico com dois eixos.",
+    "steps": [
+      "Linha azul (eixo esquerdo): NPK por hectare sobe de cerca de 120 para 172 kg/ha entre 2004 e 2009.",
+      "Linha vermelha (eixo direito): NPK por tonelada de grão cai de cerca de 39 para 28 kg/t.",
+      "Produtividade = (kg/ha)/(kg/t) = t/ha: de 120/39 ≈ 3,1 para 172/28 ≈ 6,1 t/ha. Mais grão por hectare.",
+      "Cada tonelada de grão exige menos fertilizante: o uso ficou mais eficiente, influência positiva. É A.",
+      "Confira A."
+    ],
+    "trap": "Ver a linha vermelha caindo e concluir que a produtividade caiu (B ou C); ela mede fertilizante por tonelada, e cair é bom.",
+    "retrieval": [
+      "O que mede cada eixo?",
+      "Como obter t/ha a partir das duas curvas?"
+    ],
+    "transfer": "Exercício autoral: uso de 100 kg/ha e 20 kg/t. Produtividade?",
+    "criteria": [
+      "100/20.",
+      "5 t/ha."
+    ],
+    "difficulty": "hard",
+    "options": [
+      {
+        "id": "a",
+        "text": "positivamente o uso dos fertilizantes, aumentando a produtividade de grãos por hectare."
+      },
+      {
+        "id": "b",
+        "text": "negativamente o uso dos fertilizantes, diminuindo a produtividade de grãos por hectare."
+      },
+      {
+        "id": "c",
+        "text": "positivamente o uso dos fertilizantes, diminuindo a produtividade de grãos por hectare."
+      },
+      {
+        "id": "d",
+        "text": "negativamente o uso dos fertilizantes, aumentando a produtividade de grãos por hectare."
+      }
+    ],
+    "pages": [
+      13
+    ],
+    "statement": "A figura a seguir mostra uma das formas de se contabilizar as tendências no uso de fertilizantes por hectare e por tonelada de grão em uma fazenda no Brasil em determinado período. A partir desse tipo de informação pode-se saber, por exemplo, como a prática agrícola de um sistema de cultivo está influenciando o uso de nutrientes e a produtividade do solo para o cultivo.\n\n[Gráfico de 2004 a 2009 com dois eixos. Linha azul (eixo esquerdo, fertilizante NPK em kg/ha, de 80 a 180): sobe de cerca de 120 em 2004 para cerca de 172 em 2009. Linha vermelha (eixo direito, fertilizante NPK em kg/t de grão, de 20 a 40): cai de cerca de 39 em 2004 para cerca de 28 em 2009.]\n\nConsiderando o caso representado pela figura, pode-se concluir que o sistema de cultivo adotado está influenciando",
+    "statementComplete": true
+  },
+  {
+    "number": 46,
+    "topicId": "qui_estequiometria",
+    "subject": "Química",
+    "chapter": "Cálculos Estequiométricos",
+    "title": "Esponja de óxido de ferro",
+    "concept": "Estequiometria massa-massa.",
+    "steps": [
+      "Fe₂O₃: 2·56 + 3·16 = 160 g/mol. 1,00 kg = 6,25 mol.",
+      "Pela equação, 1 mol de Fe₂O₃ reage com 3 mol de H₂S (34 g/mol): 6,25·3·34 = 637,5 g ≈ 0,64 kg de H₂S no máximo.",
+      "O estudo relata remoção máxima de 0,716 kg, acima de 0,6375 kg.",
+      "Logo, removeu-se mais H₂S do que a estequiometria prevê (a regeneração da esponja ou outros processos explicam): C.",
+      "Confira C."
+    ],
+    "trap": "Comparar 0,716 com 1,00 kg e achar que sobrou óxido (A ou B), sem converter em mols.",
+    "retrieval": [
+      "Quantos mols de Fe₂O₃ há em 1 kg?",
+      "Qual a massa máxima de H₂S prevista?"
+    ],
+    "transfer": "Exercício autoral: quanto H₂S reage com 320 g de Fe₂O₃?",
+    "criteria": [
+      "2 mol de Fe₂O₃ → 6 mol de H₂S.",
+      "204 g."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "restaram cerca de 33% de óxido de ferro para reagir, tomando por base a estequiometria da equação química fornecida."
+      },
+      {
+        "id": "b",
+        "text": "restaram cerca de 67% de óxido de ferro para reagir, tomando por base a estequiometria da equação química fornecida."
+      },
+      {
+        "id": "c",
+        "text": "foi removida uma quantidade maior de H₂S que a prevista pela estequiometria da equação química fornecida."
+      },
+      {
+        "id": "d",
+        "text": "as quantidades reagiram na proporção estequiométrica da equação química fornecida."
+      }
+    ],
+    "pages": [
+      13
+    ],
+    "statement": "A remoção de sulfeto de hidrogênio presente em amostras de biogás é essencial, já que ele é altamente corrosivo para tubulações metálicas. A queima desse H₂S também é muito prejudicial ao meio ambiente, pois leva à formação de dióxido de enxofre. Um estudo de 2014 sugere que a remoção do H₂S pode ser realizada pelo uso de esponjas de óxido de ferro, que reage com esse gás, mas pode ser regenerado. Segundo o estudo, no dispositivo utilizado, 1,00 kg de óxido de ferro foi capaz de remover entre 0,200 e 0,716 kg de sulfeto de hidrogênio. Considere que apenas a reação abaixo equacionada esteja ocorrendo nessa remoção.\n\nFe₂O₃(s) + 3 H₂S(g) → Fe₂S₃(s) + 3 H₂O(l)\n\nA partir desses dados, pode-se afirmar que, na condição de remoção máxima de sulfeto de hidrogênio relatada no estudo,\n\nMassas molares (g mol⁻¹): Fe = 56, H = 1, O = 16 e S = 32.",
+    "statementComplete": true
+  },
+  {
+    "number": 47,
+    "topicId": "qui_gases",
+    "subject": "Química",
+    "chapter": "O Estado Gasoso",
+    "title": "Cilindro de oxigênio",
+    "concept": "Lei de Boyle e vazão.",
+    "steps": [
+      "A 1 atm, o cilindro fornece cerca de 10 m³ = 10.000 L de O₂.",
+      "A vazão máxima é 10 L/min: 10.000/10 = 1.000 min ≈ 16,7 h ≈ 17 h.",
+      "O gás só sai enquanto a pressão interna supera a externa. Quando chega a 1 atm, o fluxo para, e ainda restam 50 L de gás (o volume interno) a 1 atm.",
+      "Volume e pressão nunca chegam a zero: um cilindro não fica 'vazio' de gás. É A.",
+      "Confira A."
+    ],
+    "trap": "Usar a vazão mínima (5 L/min, 33 h) ou supor pressão final zero.",
+    "retrieval": [
+      "Quantos litros a 1 atm cabem no cilindro?",
+      "Por que o gás para de sair a 1 atm?"
+    ],
+    "transfer": "Exercício autoral: 40 L a 150 atm. Quantos litros a 1 atm?",
+    "criteria": [
+      "P₁V₁ = P₂V₂.",
+      "6.000 L."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "17 horas de uso, sendo o volume de gás restante no cilindro igual a 50 L e a pressão 1 atm."
+      },
+      {
+        "id": "b",
+        "text": "33 horas de uso, sendo o volume de gás restante no cilindro igual a 50 L e a pressão 0 atm."
+      },
+      {
+        "id": "c",
+        "text": "33 horas de uso, sendo o volume de gás restante no cilindro igual a 0 L e a pressão 0 atm."
+      },
+      {
+        "id": "d",
+        "text": "17 horas de uso, sendo o volume de gás restante no cilindro igual a 0 L e a pressão 1 atm."
+      }
+    ],
+    "pages": [
+      13
+    ],
+    "statement": "“Hospital Municipal de Juruti (PA) recebe mais de 70 cilindros de oxigênio para tratar pacientes com Covid-19” (site G1, 01/06/2020). A oxigenoterapia é indicada para todos os pacientes graves, inicialmente variando de 5 a 10 L de O₂/min. Para uma vazão constante e máxima na faixa considerada, o cilindro de cada paciente deverá, necessariamente, ser trocado após aproximadamente\n\nDados: volume interno do cilindro = 50 L; volume aproximado do gás a 1 atm de pressão em cada cilindro = 10 m³; pressão inicial no cilindro = ~200 atm.",
+    "statementComplete": true
+  },
+  {
+    "number": 48,
+    "topicId": "qui_oxirreducao",
+    "subject": "Química",
+    "chapter": "Química Ambiental",
+    "title": "Concreto que absorve CO₂",
+    "concept": "Balanço de emissões e leitura de gráfico.",
+    "steps": [
+      "Concreto convencional: emissão de 439 kg CO₂/m³.",
+      "Novo concreto: emite 182 e absorve 195 no endurecimento: saldo de −13 kg/m³.",
+      "Diferença: 439 − (−13) = 452 kg/m³.",
+      "Os testes com NOx e SOx fazem sentido porque o gás de endurecimento seria capturado de usinas térmicas, cujos gases contêm esses óxidos: B.",
+      "Confira B."
+    ],
+    "trap": "Calcular 439 − 182 = 257 (C ou D), esquecendo a absorção.",
+    "retrieval": [
+      "Qual o saldo do novo concreto?",
+      "De onde viria o gás usado no endurecimento?"
+    ],
+    "transfer": "Exercício autoral: se a absorção fosse 100 kg, qual seria a diferença?",
+    "criteria": [
+      "Saldo 182 − 100 = 82.",
+      "439 − 82 = 357 kg/m³."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "452 kg por metro cúbico de concreto. Testes com NOx e SOx foram realizados, pois esses gases podem compor o gás utilizado na produção do cimento."
+      },
+      {
+        "id": "b",
+        "text": "452 kg por metro cúbico de concreto. Testes com NOx e SOx foram realizados, pois esses gases podem compor o gás utilizado no processo de endurecimento."
+      },
+      {
+        "id": "c",
+        "text": "257 kg por metro cúbico de concreto. Testes com NOx e SOx foram realizados, pois esses gases podem compor o gás utilizado no processo de endurecimento."
+      },
+      {
+        "id": "d",
+        "text": "257 kg por metro cúbico de concreto. Testes com NOx e SOx foram realizados, pois esses gases podem compor o gás utilizado na produção do cimento."
+      }
+    ],
+    "pages": [
+      14
+    ],
+    "statement": "Um estudo científico desenvolveu um novo concreto ecológico capaz de alcançar uma emissão de CO₂ a um nível abaixo de zero. Esse material é composto de uma mistura especial à base de um silicato duplo de cálcio, em vez de cimento. Além de sua produção apresentar baixa emissão de CO₂, o endurecimento do concreto ocorre pela absorção de CO₂. Esse processo de endurecimento, apesar de lento quando realizado na atmosfera, pode ser acelerado ao se capturar o gás numa usina térmica de energia, por exemplo. Também observou-se que a absorção de NOx e SOx pode diminuir a absorção de CO₂.\n\n[Gráfico de barras, emissão de CO₂ (kg CO₂/m³). Concreto convencional: 439. Novo concreto ecológico: emissão de 182 (acima de zero) e absorção de CO₂ de −195 (abaixo de zero).]\n(Adaptado de I. Yoshioka e outros. Energy Procedia 37, 2013, 6018-6025.)\n\nDe acordo com o estudo, comparando-se o balanço final de CO₂ entre o concreto comum e o novo concreto ecológico, após o processo de cura haveria uma diferença no CO₂ de cerca de",
+    "statementComplete": true
+  },
+  {
+    "number": 49,
+    "topicId": "bio_genetica",
+    "subject": "Biologia",
+    "chapter": "Introdução à Genética",
+    "title": "Heredograma da doença de Huntington",
+    "concept": "Análise de heredograma.",
+    "steps": [
+      "Na 1ª geração, pai afetado × mãe normal. Na 2ª, há filhos e filhas afetados, e cada afetado tem um genitor afetado: a doença não pula gerações.",
+      "Na 3ª geração, filhas de mulher afetada com homem normal saem afetadas e normais, e filhos de pai afetado também: ambos os sexos transmitem e são afetados.",
+      "Herança ligada ao Y exigiria só homens afetados; ligada ao X dominante faria todas as filhas de pai afetado afetadas, e há filha normal de pai afetado.",
+      "Recessiva fica excluída por um cruzamento: a segunda filha afetada, casada com homem afetado, tem filhos normais. Pais afetados recessivos seriam aa × aa e só teriam filhos aa, todos afetados. Resta autossômica dominante (Aa × Aa pode gerar aa normal): A.",
+      "Confira A."
+    ],
+    "trap": "Escolher recessiva porque a doença é rara. O teste decisivo é o casal de afetados com filhos normais, impossível na herança recessiva; 'não pular gerações', sozinho, não prova dominância.",
+    "retrieval": [
+      "A doença pula gerações?",
+      "Pais afetados têm filhas normais?"
+    ],
+    "transfer": "Exercício autoral: qual a chance de filho de Aa × aa ser afetado numa dominante?",
+    "criteria": [
+      "Aa × aa → 1/2 Aa.",
+      "50%."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "é herdada de forma autossômica dominante."
+      },
+      {
+        "id": "b",
+        "text": "é herdada de forma autossômica recessiva."
+      },
+      {
+        "id": "c",
+        "text": "apresenta herança ligada ao cromossomo X."
+      },
+      {
+        "id": "d",
+        "text": "apresenta herança ligada ao cromossomo Y."
+      }
+    ],
+    "pages": [
+      14
+    ],
+    "statement": "A doença de Huntington, que é progressiva e degenerativa do sistema nervoso central, compromete significativamente a capacidade motora e cognitiva.\nO heredograma a seguir representa o padrão de herança entre os indivíduos, sendo os indivíduos doentes representados em preto, e os indivíduos não doentes, em branco. Homens são representados pelos quadrados e mulheres, pelos círculos.\n\n[Heredograma. Geração I: homem afetado casado com mulher normal. Geração II (filhos do casal): mulher afetada (casada com homem normal de fora da família), homem afetado, homem normal e mulher afetada (casada com homem afetado de fora da família). Geração III: filhos da primeira filha afetada — homem afetado, mulher normal, mulher normal; filhos da segunda filha afetada — homem afetado, mulher normal, homem normal, mulher afetada, mulher afetada.]\n\nConsiderando as informações apresentadas, é correto afirmar que a doença de Huntington",
+    "statementComplete": true
+  },
+  {
+    "number": 50,
+    "topicId": "bio_botanica",
+    "subject": "Biologia",
+    "chapter": "Plantas Terrestres II: Gimnospermas e Angiospermas",
+    "title": "Dupla fecundação",
+    "concept": "Origem e ploidia das estruturas da semente.",
+    "steps": [
+      "No saco embrionário, um núcleo espermático (n) fecunda a oosfera (n): zigoto 2n.",
+      "O outro núcleo espermático (n) une-se aos dois núcleos polares (n + n): núcleo triploide 3n, que origina o endosperma. Isso é A.",
+      "B erra: o zigoto vem da oosfera e de um núcleo espermático, não dos núcleos polares.",
+      "C erra: o ovário vira fruto; cotilédones são parte do embrião. D erra: o endosperma não forma os cotilédones.",
+      "Confira A."
+    ],
+    "trap": "Marcar D por associar endosperma a cotilédone; o cotilédone é folha embrionária, 2n, e pode absorver o endosperma, mas não vem dele.",
+    "retrieval": [
+      "Que núcleos formam o zigoto?",
+      "E o núcleo triploide?"
+    ],
+    "transfer": "Exercício autoral: qual a ploidia do tegumento da semente?",
+    "criteria": [
+      "Vem dos tegumentos do óvulo, tecido materno.",
+      "2n."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "O núcleo triploide (3n) é formado pela junção dos núcleos polares com o núcleo espermático."
+      },
+      {
+        "id": "b",
+        "text": "O zigoto (2n) é formado a partir dos núcleos polares e da oosfera, oriundos dos sacos embrionário e polínico."
+      },
+      {
+        "id": "c",
+        "text": "Os carpelos originam o ovário, que se transforma nos cotilédones (2n) e na casca da semente."
+      },
+      {
+        "id": "d",
+        "text": "O endosperma (3n) origina-se do núcleo triploide, formando posteriormente os cotilédones da semente."
+      }
+    ],
+    "pages": [
+      14
+    ],
+    "statement": "A dupla fecundação é um processo característico em angiospermas, resultando na formação do zigoto e do núcleo triploide. As sementes com cotilédones, embrião, endosperma e casca são formadas e protegidas no interior dos frutos. Considerando a origem e a ploidia das estruturas citadas, assinale a alternativa correta.",
+    "statementComplete": true
+  },
+  {
+    "number": 51,
+    "topicId": "bio_biotecnologia",
+    "subject": "Biologia",
+    "chapter": "Biotecnologia",
+    "title": "Salmões resistentes à NPi",
+    "concept": "Melhoramento genético assistido por marcadores.",
+    "steps": [
+      "A resistência era hereditária; criadores implementaram seleção familiar e, desde 2009, identificam portadores do alelo por marcadores.",
+      "Selecionar e cruzar os portadores aumenta a frequência do alelo na criação: melhoramento genético (seleção artificial). É B.",
+      "A erra: não houve inserção de gene (transgenia); o alelo já existia na população.",
+      "C erra: a seleção foi conduzida pelos criadores, não natural; D inventa mutações e isolamento.",
+      "Confira B."
+    ],
+    "trap": "Marcar C por haver 'seleção'; quem escolhe os reprodutores é o criador, então é seleção artificial.",
+    "retrieval": [
+      "O alelo foi introduzido ou já existia?",
+      "Quem escolheu os reprodutores?"
+    ],
+    "transfer": "Exercício autoral: diferencie melhoramento clássico de transgenia.",
+    "criteria": [
+      "Melhoramento seleciona alelos já presentes na espécie.",
+      "Transgenia insere gene de outra origem."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "Por meio da transgenia, o alelo de resistência foi inserido no cromossomo 26 em salmões, sendo gerados organismos geneticamente modificados e mais resistentes."
+      },
+      {
+        "id": "b",
+        "text": "Por meio do melhoramento genético, os salmões portadores do alelo de resistência foram selecionados e cruzados entre si, gerando maior proporção de indivíduos resistentes."
+      },
+      {
+        "id": "c",
+        "text": "Por meio da seleção natural, os salmões com alelo de resistência foram os mais adaptados a transferir o gene às gerações seguintes por reprodução diferencial."
+      },
+      {
+        "id": "d",
+        "text": "Por meio das mutações randômicas, o alelo de resistência foi selecionado por isolamento entre a população de salmão de água doce e de água salgada ao longo do tempo."
+      }
+    ],
+    "pages": [
+      14,
+      15
+    ],
+    "statement": "A necrose pancreática infecciosa (NPi) é uma doença viral que causa elevada mortalidade em salmões de água doce e água salgada. Em 2007, descobriu-se que a resistência à doença era hereditária, e as empresas de criação começaram a implementar a seleção familiar. Em 2008, estudos genéticos identificaram um único locus no cromossomo 26 que poderia explicar de 80 a 100% da variação na resistência ao vírus da NPi. Desde 2009, a resistência à NPi do salmão pode ser avaliada por marcadores do alelo de resistência. O número de mortes dos salmões em decorrência dos surtos de NPi diminuiu significativamente de 2009 a 2015. O potencial da produção de peixes para alimentar uma crescente população global pode ser aumentado por avanços na genética e na biotecnologia.\n(R. D. Houston e outros. Nature Reviews Genetics, Londres, v. 21, p. 381-409, abr. 2020.)\n\nConsiderando as informações apresentadas no texto, assinale a alternativa que justifica corretamente a diminuição na mortalidade dos salmões.",
+    "statementComplete": true
+  },
+  {
+    "number": 52,
+    "topicId": "bio_microbiologia",
+    "subject": "Biologia",
+    "chapter": "Vírus",
+    "title": "Arboviroses",
+    "concept": "Vetores e profilaxia de dengue, zika, chikungunya e febre amarela.",
+    "steps": [
+      "Dengue, zika e chikungunya são transmitidas no Brasil urbano pelo Aedes aegypti; a febre amarela urbana também, e a silvestre por Haemagogus e Sabethes.",
+      "Eliminar o vetor e os criadouros de larvas (água parada) é a profilaxia central: B.",
+      "A e D atribuem a transmissão ao Culex, vetor da filariose e de outros vírus, não dessas doenças. A também nega a vacina da febre amarela, que existe.",
+      "C erra ao dizer que há vacina para chikungunya no Brasil e que controlar o vetor não é profilático.",
+      "Confira B."
+    ],
+    "trap": "Marcar C por lembrar da vacina da febre amarela; a alternativa erra sobre chikungunya e sobre o controle do vetor.",
+    "retrieval": [
+      "Qual o vetor urbano da dengue e da zika?",
+      "Que doença dessas tem vacina no SUS?"
+    ],
+    "transfer": "Exercício autoral: por que água parada favorece o Aedes?",
+    "criteria": [
+      "É onde a fêmea põe ovos e as larvas se desenvolvem.",
+      "Eliminá-la quebra o ciclo."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "O vírus da febre amarela e o zika vírus podem ser transmitidos pela picada do mosquito Culex. Para ambos os casos não existe vacina, sendo considerada profilática a erradicação do inseto vetor e de suas larvas."
+      },
+      {
+        "id": "b",
+        "text": "O vírus da dengue e o zika vírus podem ser transmitidos pela picada do mosquito Aedes aegypti. A eliminação do inseto vetor e a eliminação dos focos de criação das larvas são medidas profiláticas."
+      },
+      {
+        "id": "c",
+        "text": "O vírus da febre amarela e o da chikungunya podem ser transmitidos pela picada do mosquito Aedes aegypti. Para ambos os casos, foram desenvolvidas vacinas e o controle do inseto vetor não é considerado uma medida profilática."
+      },
+      {
+        "id": "d",
+        "text": "O vírus da chikungunya e o da dengue podem ser transmitidos pela picada do mosquito Culex. A erradicação do inseto vetor e a eliminação das larvas são consideradas medidas profiláticas."
+      }
+    ],
+    "pages": [
+      15
+    ],
+    "statement": "Arbovírus são assim designados porque parte de seu ciclo de replicação ocorre nos insetos; esses vírus podem ser transmitidos aos seres humanos. O Ministério da Saúde alertou para o controle das arboviroses e o risco de epidemias sazonais no Brasil em 2020.\nAssinale a alternativa correta.",
+    "statementComplete": true
+  },
+  {
+    "number": 53,
+    "topicId": "bio_estrutura_fisio_celular",
+    "subject": "Biologia",
+    "chapter": "Citoplasma: Estrutura e Componentes I",
+    "title": "A célula caliciforme",
+    "concept": "Via secretora: RE granular e complexo de Golgi.",
+    "steps": [
+      "O muco é rico em mucinas, glicoproteínas: proteína com muitos açúcares.",
+      "Na figura, (i) é a rede de membranas com ribossomos junto ao núcleo: retículo endoplasmático granular, onde a proteína é sintetizada.",
+      "(ii) são as cisternas empilhadas de onde saem vesículas: complexo de Golgi, que adiciona açúcares (glicosilação) e empacota os grânulos de muco.",
+      "Logo: (i) RE granular, (ii) Golgi, (iii) síntese proteica, (iv) adição de açúcares: D.",
+      "Confira D."
+    ],
+    "trap": "Marcar B, que tem as organelas certas em ordem trocada; a figura mostra o RE junto ao núcleo, como (i).",
+    "retrieval": [
+      "Qual é a natureza química do muco?",
+      "Qual organela está junto ao núcleo na figura?"
+    ],
+    "transfer": "Exercício autoral: que organela é desenvolvida em célula que produz hormônio esteroide?",
+    "criteria": [
+      "Esteroides são lipídios.",
+      "Retículo endoplasmático agranular (liso)."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "(i) mitocôndria; (ii) retículo endoplasmático agranular; (iii) síntese de ATP; (iv) detoxificação."
+      },
+      {
+        "id": "b",
+        "text": "(i) complexo de Golgi; (ii) retículo endoplasmático granular; (iii) adição de açúcares; (iv) síntese proteica."
+      },
+      {
+        "id": "c",
+        "text": "(i) retículo endoplasmático agranular; (ii) mitocôndria; (iii) detoxificação; (iv) síntese de ATP."
+      },
+      {
+        "id": "d",
+        "text": "(i) retículo endoplasmático granular; (ii) complexo de Golgi; (iii) síntese proteica; (iv) adição de açúcares."
+      }
+    ],
+    "pages": [
+      15
+    ],
+    "statement": "O epitélio nasal e o bronquial apresentam receptores às proteínas virais do novo coronavírus (SARS-CoV-2). A secreção mucosa liberada pelas células das vias respiratórias é importante para a formação de um gel viscoso e lubrificante com grande quantidade de água, que funciona como uma barreira adesiva para muitas partículas e patógenos. Entretanto, há vírus capazes de penetrar essa barreira formada pelo muco.\n(W. Sungnak e outros. Nature Medicine, Londres, v. 26, p. 681-687, abr. 2020.)\n\nUtilize a figura abaixo e seus conhecimentos de biologia celular para assinalar a alternativa que preenche corretamente as lacunas na frase a seguir.\n\n[Figura: à esquerda, o núcleo; junto a ele, a organela (i), uma rede de membranas pontilhada de grânulos (ribossomos). No centro, a organela (ii), um conjunto de cisternas achatadas e empilhadas, de onde brotam vesículas. À direita, vesículas maiores (grânulos de muco) se fundem com a membrana plasmática e liberam seu conteúdo para fora da célula.]\n(Adaptado de A. Pompa e outros. International Journal of Molecular Sciences, Basel, v. 18, p. 703, mar. 2017.)\n\nPresente na cavidade nasal, na traqueia e nos brônquios, a célula caliciforme apresenta as organelas (i) __________ e (ii) __________ bem desenvolvidas, as quais são responsáveis pela (iii) __________ e (iv) __________, respectivamente, necessárias para a produção do muco.",
+    "statementComplete": true
+  },
+  {
+    "number": 54,
+    "topicId": "bio_zoologia",
+    "subject": "Biologia",
+    "chapter": "Equinodermos",
+    "title": "Dois fósseis dos Campos Gerais",
+    "concept": "Características diagnósticas de filos.",
+    "steps": [
+      "Fóssil 1: simetria radiada, esqueleto com espinhos e sulco ambulacral (do sistema ambulacrário): equinodermo.",
+      "Fóssil 2: simetria bilateral, esqueleto (exoesqueleto) e dois pares de antenas: crustáceo, filo dos artrópodes.",
+      "Estrela-do-mar (equinodermo) e caranguejo (crustáceo): C.",
+      "Ouriço é equinodermo, mas mexilhão é molusco; hidra é cnidário; lampreia é cordado e caramujo, molusco.",
+      "Confira C."
+    ],
+    "trap": "Marcar A pelo ouriço, sem conferir o segundo: mexilhão não tem antenas.",
+    "retrieval": [
+      "Que estrutura exclusiva indica equinodermo?",
+      "Que grupo de artrópodes tem dois pares de antenas?"
+    ],
+    "transfer": "Exercício autoral: quantos pares de antenas tem um inseto?",
+    "criteria": [
+      "Um par.",
+      "Crustáceos têm dois; aracnídeos, nenhum."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ouriço-do-mar e mexilhão."
+      },
+      {
+        "id": "b",
+        "text": "Hidra e camarão."
+      },
+      {
+        "id": "c",
+        "text": "Estrela-do-mar e caranguejo."
+      },
+      {
+        "id": "d",
+        "text": "Lampreia e caramujo."
+      }
+    ],
+    "pages": [
+      16
+    ],
+    "statement": "Na análise de dois fósseis de animais adultos coletados na região dos Campos Gerais (Paraná), destacaram-se as seguintes características:\nFóssil 1: Simetria radiada, esqueleto com espinhos e sulco ambulacral.\nFóssil 2: Simetria bilateral, esqueleto e dois pares de antena.\nConsiderando as características descritas, assinale a alternativa que indica animais dos mesmos filos dos fósseis 1 e 2, respectivamente.",
+    "statementComplete": true
+  },
+  {
+    "number": 55,
+    "topicId": "bio_ecologia",
+    "subject": "Biologia",
+    "chapter": "Introdução à Ecologia",
+    "title": "Caça na Amazônia (1904-1969)",
+    "concept": "Papel ecológico de grandes mamíferos.",
+    "steps": [
+      "A figura mostra milhões de caititus, veados e queixadas abatidos, além de felinos.",
+      "Grandes herbívoros e frugívoros, como queixadas, caititus e antas, dispersam sementes grandes que animais pequenos não conseguem engolir ou carregar.",
+      "Sem eles, a renovação da floresta muda: D.",
+      "A subestima o efeito de remover predadores de topo; B e C supõem compensação e estabilidade sem base.",
+      "Confira D."
+    ],
+    "trap": "Marcar A pelos números menores de felinos; remover poucos predadores de topo pode ter efeito grande na teia.",
+    "retrieval": [
+      "Que papel queixadas e caititus têm na floresta?",
+      "Por que pequenos animais não os substituem?"
+    ],
+    "transfer": "Exercício autoral: o que é defaunação?",
+    "criteria": [
+      "Perda de fauna, sobretudo de grandes animais.",
+      "Altera processos como dispersão e predação de sementes."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "o impacto da caça dos mamíferos carnívoros na teia alimentar é menor que o da caça dos mamíferos herbívoros."
+      },
+      {
+        "id": "b",
+        "text": "a função ecológica dos grandes mamíferos caçados é substituída pela de animais endêmicos de pequeno porte, mantendo-se o equilíbrio do ecossistema."
+      },
+      {
+        "id": "c",
+        "text": "a caça proporcional dos mamíferos herbívoros e carnívoros mantém o fluxo de energia estável na teia alimentar."
+      },
+      {
+        "id": "d",
+        "text": "a caça dos grandes mamíferos altera a renovação da floresta, pois eles desempenham um papel fundamental na dispersão de sementes grandes."
+      }
+    ],
+    "pages": [
+      16
+    ],
+    "statement": "A caça, que passou a ser proibida no país a partir de 1967, reduziu a população de várias espécies de animais e contribuiu para o risco de desequilíbrio ambiental. Entre 1904 e 1969, estima-se que foram mortos pelo menos 20 milhões de animais silvestres nos Estados de Rondônia, Acre, Roraima e Amazonas. A caça ilegal de animais silvestres e a falta de fiscalização efetiva em áreas de proteção ambiental alertam para a necessidade de conservação das espécies.\n(Adaptado de A. Julião e R. Zorzetto. Pesquisa Fapesp, São Paulo, v. 249, p. 46-51, nov. 2016.)\n\nA figura a seguir indica o número total de animais terrestres mortos no período de 1904 a 1969.\n\n[Figura com ilustrações e números: caititu, 5,45 milhões; veado-mateiro, 4,15 milhões; queixada, 3,11 milhões; jaguatirica e gato maracajá, 800 mil; onça-pintada, 180 mil.]\n(Adaptado de A. P. Antunes e outros. Science Advances, Washington, v. 2, p. 1-14, out. 2016.)\n\nConsiderando os conhecimentos sobre biologia e as informações fornecidas, é possível concluir que",
+    "statementComplete": true
+  },
+  {
+    "number": 56,
+    "topicId": "bio_zoologia",
+    "subject": "Biologia",
+    "chapter": "Poríferos e Cnidários",
+    "title": "Corais",
+    "concept": "Organização corporal dos cnidários.",
+    "steps": [
+      "Corais são cnidários diblásticos: epiderme externa e gastroderme revestindo a cavidade gastrovascular, com a mesogleia entre elas: D.",
+      "C erra: cnidários não são triblásticos.",
+      "B erra: cnidoblastos (cnidócitos) são células urticantes de defesa e captura, não flageladas para filtração.",
+      "A inverte os papéis: nos cnidários com alternância, o pólipo costuma reproduzir-se assexuadamente e a medusa, sexuadamente; corais, aliás, vivem só como pólipos.",
+      "Confira D."
+    ],
+    "trap": "Marcar A por lembrar da alternância pólipo/medusa; os papéis reprodutivos estão trocados.",
+    "retrieval": [
+      "Quantos folhetos embrionários têm os cnidários?",
+      "O que é a mesogleia?"
+    ],
+    "transfer": "Exercício autoral: por que o branqueamento ameaça os corais?",
+    "criteria": [
+      "O calor expulsa as algas simbiontes (zooxantelas).",
+      "Sem a fotossíntese delas, o coral perde nutrição."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "com organização corporal polipoide são animais fixos ao substrato, com reprodução sexuada, e os com organização medusoide correspondem aos animais móveis, com reprodução assexuada."
+      },
+      {
+        "id": "b",
+        "text": "têm vários tentáculos junto à boca, compostos por cnidoblastos, os quais são células dotadas de flagelos que auxiliam na movimentação da água para favorecer a filtração do alimento e trocas gasosas."
+      },
+      {
+        "id": "c",
+        "text": "são animais triblásticos, pois em sua fase embrionária distinguem-se três folhetos embrionários (endoderme, mesoderme e ectoderme), com ausência do celoma e presença de disco basal."
+      },
+      {
+        "id": "d",
+        "text": "têm duas superfícies epiteliais, a epiderme, que reveste externamente o animal, e a gastroderme, que delimita a cavidade gastrovascular; entre elas, encontram-se células pertencentes à mesogleia."
+      }
+    ],
+    "pages": [
+      16
+    ],
+    "statement": "Os recifes de coral constituem importantes ecossistemas do planeta, oferecendo abrigo, áreas de desova e proteção contra predadores, e são o habitat de organismos na base das cadeias alimentares oceânicas.\nConsiderando os conhecimentos de biologia, é correto afirmar que os corais",
+    "statementComplete": true
+  },
+  {
+    "number": 57,
+    "topicId": "his_idade_antiga",
+    "subject": "História",
+    "chapter": "Antiguidade Clássica: o Mundo Grego",
+    "title": "Safo e a beleza",
+    "concept": "Lírica grega: a voz individual contra o ideal coletivo e guerreiro.",
+    "steps": [
+      "O poema lista o que 'uns' e 'outros' julgam mais belo: cavalaria, infantaria, frota. São gostos diferentes, não um padrão único.",
+      "Depois vem a virada: 'mas eu digo ser aquilo que se ama'. A beleza passa a depender do afeto de quem olha.",
+      "Isso derruba A (beleza universal e independente do amor) e B (beleza inerente às conquistas militares, que Safo apenas cita para contrastar).",
+      "D inverte a relação: Safo não define o amor como inerente às conquistas; ela opõe o amor ao gosto guerreiro.",
+      "Confira C."
+    ],
+    "trap": "Tomar a enumeração militar como a tese do poema; ela é o que a poeta recusa.",
+    "retrieval": [
+      "Que exemplos de beleza Safo atribui aos outros?",
+      "Qual é o critério que ela própria propõe?"
+    ],
+    "transfer": "Exercício autoral: como a lírica de Safo difere da épica homérica na escolha do tema?",
+    "criteria": [
+      "A épica canta feitos coletivos e guerreiros.",
+      "A lírica de Safo fala da experiência e do afeto individuais."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "Safo reconhece a beleza como conceito universal e destaca a sua independência em relação ao amor."
+      },
+      {
+        "id": "b",
+        "text": "Safo exemplifica o conceito de belo e o define como inerente às conquistas militares e territoriais."
+      },
+      {
+        "id": "c",
+        "text": "Safo constata a diversidade dos gostos humanos e evidencia o valor do amor para o conceito de beleza."
+      },
+      {
+        "id": "d",
+        "text": "Safo exemplifica os gostos humanos a partir do conceito de amor e o define como inerente às conquistas militares."
+      }
+    ],
+    "pages": [
+      17
+    ],
+    "statement": "Leia o trecho do poema da poetisa grega Safo acerca da beleza de uma jovem chamada Anactória.\n\nuns dizem que é uma hoste de cavalaria, outros de infantaria;\noutros dizem ser uma frota de naus, na terra negra,\na coisa mais bela: mas eu digo ser aquilo\nque se ama.\n\n(Adaptado de Luísa de Nazaré Ferreira, “Turismo e património na antiguidade clássica: o texto atribuído a Fílon de Bizâncio sobre as Sete Maravilhas”, em Espaços e Paisagens: Antiguidade Clássica e heranças contemporâneas. 2012. V. 1. Coimbra: Imprensa da Universidade de Coimbra e Annablume, p. 73.)\n\nA partir da leitura do poema, assinale a alternativa correta sobre o conceito de beleza na Grécia Antiga.",
+    "statementComplete": true
+  },
+  {
+    "number": 58,
+    "topicId": "his_moderna_iluminismo",
+    "subject": "História",
+    "chapter": "América Espanhola",
+    "title": "Monarquia católica e projeto planetário",
+    "concept": "Império ibérico: justificação teológico-jurídica, governo a distância e trabalho compulsório.",
+    "steps": [
+      "Gruzinski fala da monarquia católica espanhola (e, na União Ibérica, também portuguesa), com possessões em quatro continentes e juristas que justificavam sua pretensão universal.",
+      "Esse império se sustentava em argumentos teológicos (missão evangelizadora, bulas papais), numa burocracia que governava de longe (Conselho das Índias, vice-reis) e em trabalho compulsório (encomienda, mita, escravidão africana).",
+      "A erra duas vezes: a Inglaterra protestante não fazia parte da monarquia católica, e o trabalho indígena não era assalariado.",
+      "B atribui a Roma um império em quatro continentes; D transplanta as capitanias hereditárias, criação portuguesa para o Brasil, para África e Ásia, e chama o projeto de feudal.",
+      "Confira C."
+    ],
+    "trap": "Confundir 'monarquia católica' com qualquer monarquia europeia de religião cristã; o termo designa os reinos sob os Habsburgo espanhóis.",
+    "retrieval": [
+      "Que formas de trabalho compulsório havia na América espanhola?",
+      "Que órgão governava as Índias a partir da metrópole?"
+    ],
+    "transfer": "Exercício autoral: por que a União Ibérica (1580-1640) reforça a ideia de um império em quatro continentes?",
+    "criteria": [
+      "Com a união das coroas, as possessões portuguesas na África e na Ásia somaram-se às espanholas.",
+      "Um só rei governava domínios na Europa, América, África e Ásia."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "A noção de monarquia católica inclui Portugal, Espanha e Inglaterra, que colocaram em marcha um processo de expansão marítima planetário, calcado no trabalho assalariado dos indígenas."
+      },
+      {
+        "id": "b",
+        "text": "O projeto planetário da monarquia católica calcava-se na memória do Império Romano, sendo que Roma ambicionou estabelecer seu aparato burocrático ágil e repressivo nos quatro continentes."
+      },
+      {
+        "id": "c",
+        "text": "O projeto planetário da monarquia católica fundava-se em um corpo jurídico criado com argumentos teológicos, em uma burocracia exercida a distância e no trabalho compulsório."
+      },
+      {
+        "id": "d",
+        "text": "A monarquia católica expandiu seu projeto comercial baseado em estamentos feudais nos moldes das capitanias hereditárias implementadas na América, na África e na Ásia."
+      }
+    ],
+    "pages": [
+      17
+    ],
+    "statement": "Segundos os historiadores, pela primeira vez, uma potência europeia desenvolveu um projeto planetário que abrangia quatro continentes, a fim de assentar as pretensões universais da monarquia. Para isso, os juristas espanhóis invocaram a noção de extensão geográfica sem precedentes de suas possessões. Com a monarquia católica surgiram a primeira economia mundial e um regime capitalista e comercial intercontinental.\n\n(Adaptado de Serge Gruzinski, “Babel no século XVI. A mundialização e Globalização das Línguas”, em Eddy Stols, Iris Kantor, Werner Thomas e Júnia Furtado (orgs.), Um Mundo sobre Papel. São Paulo/Belo Horizonte: EDUSP/Editora UFMG, 2014, p. 385.)\n\nCom base no texto do historiador Serge Gruzinski sobre as monarquias católicas, assinale a alternativa correta.",
+    "statementComplete": true
+  },
+  {
+    "number": 59,
+    "topicId": "his_moderna_iluminismo",
+    "subject": "História",
+    "chapter": "Revolução Francesa",
+    "title": "Mulheres na Revolução Francesa",
+    "concept": "Participação feminina ativa, cidadania política negada e repressão a partir de 1793.",
+    "steps": [
+      "O texto mostra mulheres nas jornadas de 1792, nas festas cívicas e até no exército; o clube das Republicanas Revolucionárias apoiou e depois enfrentou os montanheses.",
+      "Essa visibilidade inquietou o governo sobre os direitos femininos, mas a resposta foi repressão: em outubro de 1793 os clubes femininos foram fechados, e em 1795 veio a proibição definitiva.",
+      "As constituições revolucionárias não deram voto às mulheres (Olympe de Gouges, autora da Declaração dos Direitos da Mulher, foi guilhotinada em 1793). Isso descarta B e D.",
+      "C contradiz o texto, que registra elogios públicos à atuação delas; o problema não foi irrelevância, e sim o temor de sua presença política.",
+      "Confira A."
+    ],
+    "trap": "Marcar D por associar a Revolução à igualdade; a Declaração de 1789 é dos Direitos do Homem e do Cidadão, e a 'Universal dos Direitos Humanos' é da ONU, de 1948.",
+    "retrieval": [
+      "O que aconteceu com os clubes femininos em outubro de 1793?",
+      "As mulheres ganharam o voto na Revolução?"
+    ],
+    "transfer": "Exercício autoral: o que reivindicava a Declaração dos Direitos da Mulher e da Cidadã (1791)?",
+    "criteria": [
+      "Igualdade de direitos civis e políticos entre mulheres e homens.",
+      "Ela expôs que a cidadania de 1789 excluía as mulheres."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "A Revolução Francesa não garantiu o direito de voto às mulheres, mas a participação delas no movimento fez com que sua exclusão da vida pública ganhasse visibilidade e fosse debatida."
+      },
+      {
+        "id": "b",
+        "text": "Os ideais de igualdade, liberdade e fraternidade da Revolução consolidaram os direitos civis e políticos das mulheres, igualando-os aos direitos dos homens de forma inédita na história da França e da Europa."
+      },
+      {
+        "id": "c",
+        "text": "Os revolucionários consideravam que as tarefas desempenhadas pelas mulheres na Revolução eram irrelevantes e restritas às atividades domésticas, por isso elas não conquistaram os mesmos direitos civis que os homens."
+      },
+      {
+        "id": "d",
+        "text": "A Revolução Francesa aboliu a desigualdade de gênero em todos os âmbitos da vida pública por meio da Declaração Universal dos Direitos Humanos, que estabelecia a igualdade e a cidadania."
+      }
+    ],
+    "pages": [
+      17
+    ],
+    "statement": "Seguindo a trajetória das ativistas, vemos que lutaram ao lado dos homens no movimento popular urbano e participaram de várias jornadas populares, como as de 9 de abril, 20 de junho e 10 de agosto de 1792, as quais resultaram na queda da monarquia. Abraçaram a Revolução, queriam armar-se para defender a nação dos inimigos internos, e tomaram parte nas festas cívicas. Algumas se alistaram no exército e foram lutar nas fronteiras. No caso das Republicanas Revolucionárias, durante certo tempo contaram com o apoio dos deputados da Montanha e os ajudaram a derrubar os Girondinos. Nessa ocasião, mereceram elogios públicos. Depois se aliaram aos radicais e fizeram oposição aos Montanheses. As militantes adquiriram uma visibilidade nunca imaginada para mulheres do povo, despertando o interesse e a inquietação de integrantes do governo acerca da questão dos direitos civis e políticos femininos. Sua presença na cena política foi tolerada e até incentivada no início da Revolução Francesa, porém reprimida em outubro de 1793, e depois de forma definitiva em 1795.\n\n(Adaptado de Tania Machado Morin, Virtuosas e perigosas: as mulheres na Revolução Francesa. São Paulo: Alameda, 2013, p. 4-6.)\n\nCom base no excerto e em seus conhecimentos sobre a Revolução Francesa, assinale a alternativa correta.",
+    "statementComplete": true
+  },
+  {
+    "number": 60,
+    "topicId": "his_brasil_imperio",
+    "subject": "História",
+    "chapter": "Brasil Império: Segundo Reinado (1840-1889)",
+    "title": "Palacetes do café e crise da escravidão",
+    "concept": "Capital simbólico da classe senhorial diante do fim do tráfico e da questão da mão de obra.",
+    "steps": [
+      "O texto data os palacetes de 1870 em diante e diz que a pintura de paisagem foi uma resposta da classe senhorial do Vale do Paraíba à crise da escravidão.",
+      "Após o fim do tráfico (Lei Eusébio de Queirós, 1850) e a Lei do Ventre Livre (1871), obter escravizados ficou difícil e caro, e a imigração passou a ser disputada como solução de mão de obra. Os cafeicultores reafirmaram seu prestígio em casas e quadros: C.",
+      "A recua o investimento à chegada da corte (1808), contra a data do texto; B diz que o tráfico africano foi alavancado nos anos 1870, quando já estava proibido havia duas décadas.",
+      "D erra sobre a Lei de Terras de 1850: ela não fez reforma agrária; ao exigir compra para obter terra, dificultou o acesso de pobres e libertos.",
+      "Confira C."
+    ],
+    "trap": "Ler a Lei de Terras como redistribuição; ela fez o contrário, consolidando a grande propriedade.",
+    "retrieval": [
+      "Que lei encerrou o tráfico atlântico em 1850?",
+      "O que a Lei de Terras estabeleceu?"
+    ],
+    "transfer": "Exercício autoral: por que o Oeste Paulista adotou a mão de obra imigrante mais cedo que o Vale do Paraíba?",
+    "criteria": [
+      "Era uma fronteira cafeeira nova, com menos capital imobilizado em escravizados.",
+      "Cafeicultores paulistas financiaram e defenderam a imigração subvencionada."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "Os senhores do café incrementaram um sistema de produção cafeeiro moderno que atendia o mercado internacional. Desde a instalação da corte joanina no Brasil, eles investiram nas formas de morar como capital simbólico."
+      },
+      {
+        "id": "b",
+        "text": "Na crise capitalista da década de 1870, os produtores de café no Brasil alavancaram o tráfico de escravizados vindos de África e investiram na riqueza simbólica de suas propriedades."
+      },
+      {
+        "id": "c",
+        "text": "No Segundo Reinado, com a intensa crise na obtenção de escravizados para as plantações de café e a acirrada disputa na definição das políticas migratórias, os cafeicultores redefiniram seu capital simbólico."
+      },
+      {
+        "id": "d",
+        "text": "O investimento nas casas de fazenda e na pintura de paisagem reafirmava a importância social da classe senhorial. Era uma reação política contra a reforma agrária estabelecida na Lei de Terras de 1850."
+      }
+    ],
+    "pages": [
+      17,
+      18
+    ],
+    "statement": "A casa de morar nas fazendas ou o palacete foram em geral construídos a partir de 1870. Representavam o poderio econômico e político do proprietário, assim como o gênero da pintura de paisagem que, segundo o historiador Rafael Marquese, foi mobilizado pela classe senhorial do Vale do Paraíba como uma resposta direta à crise da escravidão negra no Império do Brasil.\n\n(Adaptado de Ana Luiza Martins, “Representações da economia cafeeira: dos barões aos ‘Reis do café’, em Wilma Peres Costa e Ana Betraiz Demarchi Barel (orgs.), Cultura e Poder entre o Império e a República. São Paulo: Alameda, 2018, p. 195.)\n\nA partir do texto acima, é correto afirmar:",
+    "statementComplete": true
+  },
+  {
+    "number": 61,
+    "topicId": "his_imperialismo_guerras",
+    "subject": "História",
+    "chapter": "Grandes Revoluções do Século XX",
+    "title": "O Bolchevique, de Kustodiev",
+    "concept": "Revolução Russa e arte como afirmação ideológica do novo regime.",
+    "steps": [
+      "O quadro mostra um homem gigantesco, de barba e casaco, caminhando sobre uma multidão nas ruas de uma cidade com igreja de cúpulas em bulbo e segurando uma longa bandeira que cobre o céu. A figura agigantada exalta a força do proletário.",
+      "Em 1917 a monarquia czarista caiu (fevereiro) e os bolcheviques tomaram o poder (outubro). A Rússia saiu da guerra em 1918, mas mergulhou em guerra civil e crise econômica: A está errada.",
+      "B chama o regime de democrático, mas os bolcheviques dissolveram a Assembleia Constituinte e instauraram um partido único; o país, além disso, era pouco industrializado.",
+      "C é anacrônica: o quadro é de 1920, quando o czar já havia sido executado (1918). A obra foi acolhida pelo governo soviético como celebração revolucionária.",
+      "Confira D."
+    ],
+    "trap": "Ler a figura gigantesca como isolamento (pouca adesão); a escala serve para exaltar o proletário e a massa que o segue.",
+    "retrieval": [
+      "Quando o czar abdicou e quando os bolcheviques assumiram?",
+      "Por que B não serve para descrever o regime?"
+    ],
+    "transfer": "Exercício autoral: o que foi a Nova Política Econômica (NEP) de 1921?",
+    "criteria": [
+      "Um recuo parcial ao mercado após o comunismo de guerra.",
+      "Permitiu pequeno comércio e venda de excedentes agrícolas."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "A movimentação social de 1917 resultou na saída da Rússia da Primeira Guerra Mundial e resolveu os problemas econômicos do país. O quadro retrata a pouca adesão popular ao movimento bolchevique."
+      },
+      {
+        "id": "b",
+        "text": "A Rússia recém-industrializada foi palco do movimento bolchevique, que culminou na ascensão de um regime democrático ao poder. O quadro retrata o amplo apoio popular à bandeira bolchevique."
+      },
+      {
+        "id": "c",
+        "text": "A nobreza russa tinha amplo apoio da monarquia e dos operários durante o processo de industrialização do país. O quadro foi recebido pelo czar como uma afirmação da lealdade popular."
+      },
+      {
+        "id": "d",
+        "text": "A Revolução Russa foi responsável pela queda da monarquia e ascensão do Partido Bolchevique ao poder. O quadro foi visto pelo governo revolucionário soviético como afirmação de sua ideologia."
+      }
+    ],
+    "pages": [
+      18
+    ],
+    "statement": "[Reprodução em preto e branco do quadro: um homem gigantesco, de barba, gorro e cachecol, caminha por cima das ruas cobertas de neve de uma cidade, entre prédios e uma igreja de cúpulas em bulbo, segurando uma bandeira longa que se estende pelo céu; abaixo dele, uma multidão ocupa as ruas.]\nO bolchevique, Boris Kustodiev, 1920. Disponível em Galeria Tretyakov. Moscou.\n\nO quadro O Bolchevique foi pintado pelo artista russo Boris Kustodiev (1878-1927). Ele faz referências à Revolução de 1917 e tem em seu centro a figura de um proletário segurando uma bandeira pintada na cor vermelha. A partir da leitura do quadro (aqui reproduzido em preto e branco) e do seu contexto histórico, assinale a alternativa correta.",
+    "statementComplete": true
+  },
+  {
+    "number": 62,
+    "topicId": "his_primeira_republica_vargas",
+    "subject": "História",
+    "chapter": "A Era Vargas",
+    "title": "Asiáticos em São Paulo nos anos 1930",
+    "concept": "Imigração em São Paulo: estereótipos, assimilação e preconceito.",
+    "steps": [
+      "Boris Fausto descreve imagens contraditórias dos asiáticos: 'impassíveis, teimosos', mas também 'delicadeza, gueixa e cerejeiras'. São estereótipos, que convivem com a presença real desses imigrantes na cidade.",
+      "A cidade reunia portugueses, sírios, libaneses, judeus, espanhóis, chineses e japoneses: convivência entre grupos, com assimilação e preconceito. Isso é A.",
+      "B ignora a posição social subalterna da população negra no pós-abolição; não há igualdade entre os grupos.",
+      "C exagera a greve de 1917, movimento sobretudo de operários urbanos; D adota o mito da 'democracia racial', justamente o que o estereótipo do texto desmente.",
+      "Confira A."
+    ],
+    "trap": "Aceitar 'democracia racial' como descrição; o termo é um mito criticado pela historiografia.",
+    "retrieval": [
+      "Que estereótipos o texto atribui aos asiáticos?",
+      "Por que D é problemática?"
+    ],
+    "transfer": "Exercício autoral: que restrições à imigração japonesa surgiram na Constituição de 1934?",
+    "criteria": [
+      "Cotas de entrada por nacionalidade.",
+      "Elas refletiam teses eugenistas da época."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "A história do Brasil registra a convivência de imigrantes europeus e asiáticos, marcada por dinâmicas de assimilação e preconceito."
+      },
+      {
+        "id": "b",
+        "text": "Imigrantes europeus gozaram da mesma posição social que a população negra e ambos os grupos se adaptaram bem à vida urbana."
+      },
+      {
+        "id": "c",
+        "text": "As atividades da greve de 1917 unificaram os interesses de imigrantes asiáticos e europeus no campo e na cidade."
+      },
+      {
+        "id": "d",
+        "text": "Imigrantes asiáticos e europeus compuseram, junto com a população negra, o novo cenário cultural da democracia racial da Era Vargas."
+      }
+    ],
+    "pages": [
+      18
+    ],
+    "statement": "No plano da imaginação, os asiáticos, fossem chineses ou japoneses, geravam associações contraditórias: impassíveis, teimosos, irredutíveis no preço que fixavam nas feiras livres ou em suas casas comerciais, rompendo com o estilo de barganhas e pechinchas incorporado ao dia a dia dos portugueses, sírios, libaneses, judeus, espanhóis. Ao mesmo tempo, eram associados às imagens de delicadeza, de gueixa e cerejeiras em flor, que as estampas dos calendários, os cartazes de certas peças de teatro e das óperas encarregavam de divulgar.\n\n(Adaptado de Boris Fausto, O Crime do Restaurante Chinês: carnaval, futebol e justiça na São Paulo dos anos 30. São Paulo: Companhia das Letras, 2009: posição 220 edição Kindle.)\n\nO texto do historiador Boris Fausto traz informações sobre São Paulo dos anos 1930. A partir do fragmento, assinale a alternativa correta.",
+    "statementComplete": true
+  },
+  {
+    "number": 63,
+    "topicId": "his_republica_liberal_atual",
+    "subject": "História",
+    "chapter": "República Liberal (1945-1964): Desenvolvimentismo e Populismo",
+    "title": "Lei Afonso Arinos e 'boa aparência'",
+    "concept": "Racismo estrutural: a lei proíbe, a prática se disfarça em eufemismo.",
+    "steps": [
+      "Abdias do Nascimento conta que, antes de 1951, os anúncios diziam abertamente 'não se aceitam pessoas de cor'.",
+      "Depois da Lei Afonso Arinos, que tornou contravenção a discriminação racial, os anúncios passaram a pedir 'boa aparência', que, segundo o autor, significa 'branco'. O racismo continuou camuflado: A.",
+      "B e C leem 'boa aparência' como critério de moda ou de asseio; o texto diz que é eufemismo racial.",
+      "D afirma que o racismo foi eliminado na década de 1990; o texto e a realidade mostram sua persistência, e 'democracia racial' é um mito.",
+      "Confira A."
+    ],
+    "trap": "Tomar 'boa aparência' ao pé da letra; o autor manda substituí-la por 'branco'.",
+    "retrieval": [
+      "O que a Lei Afonso Arinos proibiu?",
+      "Que eufemismo surgiu depois dela?"
+    ],
+    "transfer": "Exercício autoral: o que mudou com a Constituição de 1988 quanto ao racismo?",
+    "criteria": [
+      "Tornou o racismo crime inafiançável e imprescritível.",
+      "A Lei 7.716/1989 tipificou os crimes de preconceito de raça ou cor."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "Apesar da Lei Afonso Arinos de 1951, o racismo que existia há muitos anos no mercado de trabalho brasileiro permaneceu por meio de estratégias camufladas."
+      },
+      {
+        "id": "b",
+        "text": "A Lei Afonso Arinos de 1951 possibilitou a eliminação do racismo no mercado de trabalho do mundo da moda, que exigia a boa aparência das pessoas brancas."
+      },
+      {
+        "id": "c",
+        "text": "Em 1951, o conceito de “pessoas de boa aparência”, ditado pelo mundo da moda e reproduzido nos anúncios de vagas de trabalho, privilegiava o asseio no vestir."
+      },
+      {
+        "id": "d",
+        "text": "O racismo foi eliminado das relações sociais brasileiras somente na década de 1990, com a consolidação do conjunto de leis da democracia racial."
+      }
+    ],
+    "pages": [
+      18
+    ],
+    "statement": "As feridas da discriminação racial se exibem ao mais superficial olhar sobre a realidade social do país. Até 1950, a discriminação em empregos era uma prática corrente, sancionada pelas práticas sociais do país. Em geral, os anúncios de vagas de trabalho eram publicados com a explícita advertência: “não se aceitam pessoas de cor.” Mesmo após a Lei Afonso Arinos, de 1951, proibindo categoricamente a discriminação racial, tudo continuou na mesma. Depois da lei, os anúncios se tornaram mais sofisticados que antes, e passaram a requerer: “pessoas de boa aparência”. Basta substituir “pessoas de boa aparência” por “branco” para se obter a verdadeira significação do eufemismo.\n\n(Adaptado de Abdias do Nascimento, O genocídio do negro brasileiro: processo de um racismo mascarado. São Paulo: Perspectiva, 2018, p. 97.)\n\nA partir do excerto, é correto afirmar:",
+    "statementComplete": true
+  },
+  {
+    "number": 64,
+    "topicId": "his_republica_liberal_atual",
+    "subject": "História",
+    "chapter": "O Brasil Atual",
+    "title": "Estátua de Colombo derrubada",
+    "concept": "Monumentos como lugares de memória em disputa.",
+    "steps": [
+      "A foto mostra a estátua de Colombo tombada no chão, diante de uma fileira de policiais armados e de um prédio de cúpula ao fundo. O monumento virou objeto de conflito.",
+      "Monumentos não são neutros: escolher quem homenagear expressa uma memória. Para povos indígenas e movimentos antirracistas, Colombo simboliza a conquista e a violência colonial.",
+      "Por isso C e D, que tratam os monumentos como alheios à ideologia ou neutros, estão erradas.",
+      "A erra ao falar em 'progresso histórico' que esvazia os significados; o significado não se perde, ele é disputado. Isso é B.",
+      "Confira B."
+    ],
+    "trap": "Escolher D por defesa do patrimônio; a questão não pede juízo sobre a derrubada, pede o caráter político do monumento.",
+    "retrieval": [
+      "O que a derrubada revela sobre os monumentos?",
+      "Por que Colombo é contestado?"
+    ],
+    "transfer": "Exercício autoral: dê um exemplo brasileiro de monumento contestado.",
+    "criteria": [
+      "A estátua de Borba Gato, em São Paulo, incendiada em 2021.",
+      "Os bandeirantes são lembrados também pela escravização indígena."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "O progresso histórico demonstra que as estátuas do passado perdem os seus significados no presente, justificando sua derrubada dos espaços públicos."
+      },
+      {
+        "id": "b",
+        "text": "As estátuas e os monumentos medeiam formas de lembrar o passado e de compreender o presente, e seus significados são sempre suscetíveis a disputas políticas e sociais."
+      },
+      {
+        "id": "c",
+        "text": "As estátuas e os monumentos testemunham modos de viver e conceber o mundo no passado, portanto são alheios à ideologia e às disputas políticas."
+      },
+      {
+        "id": "d",
+        "text": "As estátuas e os monumentos do passado são veículos neutros em termos ideológicos e políticos, por isso devem ser preservados e protegidos de vandalismo."
+      }
+    ],
+    "pages": [
+      18,
+      19
+    ],
+    "statement": "[Fotografia: a estátua de Cristóvão Colombo jaz tombada no chão, em primeiro plano; atrás dela, uma fileira de policiais com capacetes e coletes; ao fundo, um edifício com cúpula.]\nEstátua de Cristóvão Colombo é derrubada em protestos em Saint Paul, Minnesota, Estados Unidos. Policiais armados isolam a estátua.\n(Pablo Guimón, Estátuas são o novo alvo do movimento revisionista nos EUA. El Pais, 12/06/2020.)\n\nA partir do registro fotográfico da derrubada da estátua de Cristóvão Colombo em Saint Paul, Minnesota, Estados Unidos, em junho de 2020, e de seus conhecimentos sobre as relações entre presente e passado, assinale a alternativa correta.",
+    "statementComplete": true
+  },
+  {
+    "number": 65,
+    "topicId": "geo_globalizacao_economica",
+    "subject": "Geografia",
+    "chapter": "Produção Agrícola Mundial",
+    "title": "Importadores e exportadores agrícolas",
+    "concept": "Leitura de gráficos de comércio agrícola: China importadora, Brasil exportador.",
+    "steps": [
+      "No gráfico de importadores, a União Europeia lidera (cerca de 39%), seguida de EUA (~10%) e China (~8%). No de exportadores, a UE também lidera (~41%), seguida de EUA (~11%) e Brasil (~5,7%).",
+      "A UE aparece nos dois gráficos com fatias grandes: ela depende muito do mercado mundial. A está errada; equilíbrio entre exportar e importar não significa independência.",
+      "B erra: 5,7% do comércio agrícola mundial deixam o Brasil como terceiro exportador, e as commodities agrícolas pesam muito na pauta brasileira. D erra: o Japão aparece entre os importadores, não entre os exportadores.",
+      "A China, com população enorme e pouca terra arável por habitante, importa muito (soja, carnes), e o Brasil é seu grande fornecedor: C.",
+      "Confira C."
+    ],
+    "trap": "Ler 5,7% como pouco; num mercado mundial, é a terceira maior fatia.",
+    "retrieval": [
+      "Quem aparece entre os três maiores importadores?",
+      "Que posição o Brasil ocupa entre os exportadores?"
+    ],
+    "transfer": "Exercício autoral: por que a soja brasileira se liga à demanda chinesa?",
+    "criteria": [
+      "A China usa soja como ração para sua grande criação de suínos e aves.",
+      "O Brasil é o maior exportador mundial de soja em grão."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "A União Europeia não depende do mercado mundial de mercadorias, porque o valor total de suas exportações é aproximadamente igual ao valor total de suas importações."
+      },
+      {
+        "id": "b",
+        "text": "A economia brasileira não tem nas commodities agrícolas importante ponto de sua pauta de exportação, porque 5,7% das exportações mundiais representam uma cifra muito pequena."
+      },
+      {
+        "id": "c",
+        "text": "A economia chinesa é, em grande parte, dependente das importações de commodities agrícolas, sendo o Brasil importante parceiro comercial de suas importações."
+      },
+      {
+        "id": "d",
+        "text": "Apesar de sua extensão territorial relativamente pequena, o Japão é um dos maiores produtores de commodities agrícolas, destacando-se a produção voltada para o mercado latino-americano."
+      }
+    ],
+    "pages": [
+      19
+    ],
+    "statement": "[Dois gráficos de barras, eixo de 0 a 50.\nMaiores importadores de produtos agrícolas (em % do valor total mundial), ano de 2016: União Europeia (cerca de 39), EUA (cerca de 10), China (cerca de 8), Japão (cerca de 4), Canadá, México, Hong Kong, Coreia do Sul, Índia e Rússia (cerca de 2 cada), Outros países (cerca de 26).\nMaiores exportadores de produtos agrícolas (em % do valor total mundial), ano de 2016: União Europeia (cerca de 41), EUA (cerca de 11), Brasil (cerca de 6), China (cerca de 4), Canadá (cerca de 3), Argentina, Austrália, Indonésia, México e Índia (cerca de 2 cada), Outros países (cerca de 22).]\n(The state of agricultural commodity markets. Agricultural trade, climate change and foot security. Roma: FAO, 2018. Disponível em http://www.fao.org/3/I954 2EN/i9542en.pdf.)\n\nMuitos autores anunciam o fim da globalização econômica e indicam que parte do comércio global de mercadorias pode estar com seus dias contados depois da pandemia da Covid19. Contudo, o comércio internacional de mercadorias, especialmente agrícolas, é ainda hoje relevante para o abastecimento de muitos mercados nacionais.\nCom base nos gráficos acima e em seus conhecimentos, assinale a alternativa correta.",
+    "statementComplete": true
+  },
+  {
+    "number": 66,
+    "topicId": "geo_globalizacao_economica",
+    "subject": "Geografia",
+    "chapter": "Desigualdades Globais",
+    "title": "O 1% mais rico",
+    "concept": "Concentração de renda: parcela da renda nacional apropriada pelo topo.",
+    "steps": [
+      "O gráfico mede quanto da renda total o 1% mais rico captura. No Brasil, 28,3%, o segundo maior valor da lista, acima da média mundial (20,6%).",
+      "Isso significa que uma pequena parcela da população fica com uma fatia enorme do que é produzido: D.",
+      "A erra porque o Chile também está na lista (3º) e porque a população não explica o ranking. B confunde concentração com distribuição: concentrar é o oposto de distribuir entre todas as camadas.",
+      "C inverte a lógica: a Índia aparece com 21,3%, acima da média mundial; população grande não implica renda bem distribuída.",
+      "Confira D."
+    ],
+    "trap": "Ler o gráfico como riqueza do país; ele mede como a renda é repartida, não quanto é gerado.",
+    "retrieval": [
+      "Que posição o Brasil ocupa e com que valor?",
+      "Que outro país latino-americano aparece?"
+    ],
+    "transfer": "Exercício autoral: o que mede o índice de Gini?",
+    "criteria": [
+      "A desigualdade da distribuição de renda, de 0 a 1.",
+      "Quanto mais perto de 1, mais concentrada a renda."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "O Brasil é o segundo país no ranking e único país latino-americano entre os dez primeiros, fato explicado por ter a maior população entre esses dez países."
+      },
+      {
+        "id": "b",
+        "text": "A concentração da renda indica a capacidade de geração de riqueza em um país e sua distribuição entre todas as camadas de renda."
+      },
+      {
+        "id": "c",
+        "text": "A Índia apresenta alta concentração de renda, contudo, por ter a segunda maior população absoluta do mundo, a renda é bem distribuída."
+      },
+      {
+        "id": "d",
+        "text": "A concentração da renda indica que uma pequena parcela da população de um país absorve a maior parte daquilo que é socialmente produzido."
+      }
+    ],
+    "pages": [
+      19
+    ],
+    "statement": "[Gráfico de barras horizontais] Concentração de Renda. Participação do 1% mais rico na renda total do país e do mundo (em %):\n1º Qatar: 29,0\n2º Brasil: 28,3\n3º Chile: 23,7\n4º Líbano: 23,4\n5º Emirados Árabes: 23,1\n6º Iraque: 22,0\n7º Turquia: 21,5\n8º Índia: 21,3\n9º Rússia: 20,2\n10º Kwait: 19,9\nMundo: 20,6\n\nDados do World Inequality Database, atualizados de 2015. Acessado em 10/04/2019.\n(Disponível em https://temas.folha.uol.com.br/desigualdade-global/brasil/super-ricos-no-brasil-lideram-concentracao-de-renda-global.shtml).\n\nO gráfico anterior apresenta a concentração de renda no topo da pirâmide social. No Brasil, o 1% de super-ricos (aproximadamente 1,4 milhão de adultos) captura 28,3% dos rendimentos brutos totais do país, e recebe individualmente, em média, R$ 106,3 mil por mês pelo conjunto de todas suas rendas (dados de 2015).\nCom base no gráfico e em seus conhecimentos, assinale a alternativa correta.",
+    "statementComplete": true
+  },
+  {
+    "number": 67,
+    "topicId": "geo_populacao_urbana_brasil",
+    "subject": "Geografia",
+    "chapter": "O Espaço Urbano I",
+    "title": "Cidades e infraestrutura invisível",
+    "concept": "Redes técnicas urbanas ficam ocultas até falharem.",
+    "steps": [
+      "Graham diz que a vida urbana depende de sistemas vastos de infraestrutura que 'passam despercebidos — pelo menos quando funcionam'.",
+      "A ressalva implica o contrário: quando o sistema falha (apagão, falta d'água, queda de rede), os bastidores aparecem. Isso é C.",
+      "A nega a interdependência que o texto afirma; B diz que a cidade depende cada vez menos do trabalho social, ideia ausente do texto e falsa, pois as redes exigem operação e manutenção.",
+      "D restringe a dependência às cidades high-tech; o texto fala da vida urbana moderna em geral.",
+      "Confira C."
+    ],
+    "trap": "Passar pela ressalva entre travessões, que é a chave da resposta.",
+    "retrieval": [
+      "Quando a infraestrutura 'passa despercebida'?",
+      "Dê um exemplo de interrupção que torna visível a rede."
+    ],
+    "transfer": "Exercício autoral: o que são 'fixos' e 'fluxos' para Milton Santos?",
+    "criteria": [
+      "Fixos são objetos instalados (estradas, cabos, usinas).",
+      "Fluxos são o movimento que eles permitem (pessoas, energia, informação)."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "a vida na cidade é composta por um conjunto de individualidades autossuficientes, sem a necessidade de interconexões e solidariedades."
+      },
+      {
+        "id": "b",
+        "text": "as cidades contemporâneas são dependentes de sistemas técnicos infraestruturais, mas cada vez menos dependentes do trabalho técnico e social."
+      },
+      {
+        "id": "c",
+        "text": "os bastidores infraestruturais e sociais da vida urbana cotidiana, em geral ocultos, tornam-se claros e palpáveis em momentos de interrupções sistêmicas."
+      },
+      {
+        "id": "d",
+        "text": "a dependência das infraestruturas em rede existe apenas em cidades modernas e tecnologicamente avançadas, as chamadas cidades hight-tech."
+      }
+    ],
+    "pages": [
+      19,
+      20
+    ],
+    "statement": "Em nosso planeta em rápida urbanização, a vida cotidiana da crescente população de urbanoides é cada vez mais sustentada por sistemas vastos e incrivelmente complexos de infraestrutura e tecnologia. Ainda que muitas vezes passem despercebidos – pelo menos quando funcionam –, esses sistemas permitem que a vida urbana moderna exista. Seus encanamentos, dutos, servidores, fios e túneis sustentam os fluxos, as conexões e os metabolismos que são intrínsecos às cidades contemporâneas.\n\n(Adaptado de Stephen Graham, Cidades sitiadas. O novo urbanismo militar. São Paulo: Editora Boitempo, 2016, p. 345.)\n\nDepreende-se do texto que",
+    "statementComplete": true
+  },
+  {
+    "number": 68,
+    "topicId": "geo_economica_brasil",
+    "subject": "Geografia",
+    "chapter": "O Espaço Agrário Brasileiro",
+    "title": "Mandioca, trigo e laranja no mapa",
+    "concept": "Distribuição espacial de culturas temporárias pelo clima e pelo mercado.",
+    "steps": [
+      "Mapa 1: pontos espalhados por todo o país, com concentrações no Pará/Maranhão, no Paraná e no Nordeste. Cultura difundida e adaptada a vários climas, típica da mandioca.",
+      "Mapa 2: só dois pontos, no Paraná e em São Paulo, e escala pequena (até 109 toneladas). É uma cultura quase ausente do país, que não pode ser nem a mandioca, difundida, nem a laranja, de produção maciça. Das três, sobra o trigo, de clima temperado e produção nacional pequena.",
+      "Mapa 3: forte concentração no interior de São Paulo e no Triângulo Mineiro, com toneladas na casa de centenas de milhares. É o cinturão citrícola: laranja.",
+      "Com o mapa 1 como mandioca e o 3 como laranja, só A fecha a sequência (mandioca, trigo, laranja).",
+      "Confira A."
+    ],
+    "trap": "Achar que o trigo ocupa todo o Sul; no recorte do mapa, a escala é minúscula. Resolva pelas pontas: mandioca espalhada e laranja paulista.",
+    "retrieval": [
+      "Por que a mandioca aparece em todo o país?",
+      "Onde se concentra a citricultura brasileira?"
+    ],
+    "transfer": "Exercício autoral: por que o Brasil importa trigo?",
+    "criteria": [
+      "O trigo prefere clima temperado e a produção nacional, concentrada no Sul, não cobre o consumo.",
+      "A Argentina é a principal fornecedora."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "mandioca, trigo e laranja."
+      },
+      {
+        "id": "b",
+        "text": "trigo, laranja e mandioca."
+      },
+      {
+        "id": "c",
+        "text": "laranja, mandioca e trigo."
+      },
+      {
+        "id": "d",
+        "text": "mandioca, laranja, trigo."
+      }
+    ],
+    "pages": [
+      20
+    ],
+    "statement": "Brasil – Produção Agrícola Municipal – 2016\n[Três mapas do Brasil com divisão por unidades da federação e símbolos proporcionais por município.\nMapa 1: pontos distribuídos por quase todo o território, com concentração de círculos grandes no Pará e no Maranhão, no Paraná, no Acre e em pontos do Nordeste. Legenda: de 1.000 a 10.000 toneladas; de 10.001 a 30.000 toneladas; de 30.001 a 88.472 toneladas.\nMapa 2: apenas dois pontos, um no Paraná e um em São Paulo. Legenda: de 11 a 50 toneladas; de 51 a 109 toneladas.\nMapa 3: forte concentração no interior de São Paulo e no Triângulo Mineiro, com pontos menores no Paraná, no Sul, na Bahia e em Sergipe. Legenda: de 100 a 1.000 toneladas; de 1.001 a 100.000 toneladas; de 100.001 a 382.091 toneladas.]\n(Atlas Escolar do IBGE. Disponível em https://mapas.ibge.gov.br/escolares/ensino-medio/brasil.html.) Acessado em 17/09/2020.)\n\nOs mapas anteriores apresentam três culturas temporárias de extrema importância para os mercados interno e externo. Com base na sua espacialização, podemos afirmar que os mapas 1, 2, e 3 representam, respectivamente, as culturas de",
+    "statementComplete": true
+  },
+  {
+    "number": 69,
+    "topicId": "geo_geopolitica_regional",
+    "subject": "Geografia",
+    "chapter": "Geografia do Oriente Médio",
+    "title": "O que é um golfo",
+    "concept": "Formas do litoral: golfo, península, recife, estuário.",
+    "steps": [
+      "Golfo é uma reentrância do mar na costa: o mar avança sobre o continente, formando uma porção ampla e aberta para o oceano. É o caso do Golfo Pérsico, entre a Península Arábica e o Irã. Isso é A.",
+      "B define península: terra que avança sobre a água, cercada por água em quase todos os lados (a Arábica, o Catar).",
+      "C define recife: barreira de rocha ou coral perto da costa.",
+      "D descreve estuário ou delta, onde rios encontram o mar e depositam sedimentos.",
+      "Confira A."
+    ],
+    "trap": "Trocar golfo por península: uma é água entrando na terra, a outra é terra entrando na água.",
+    "retrieval": [
+      "Qual a diferença entre golfo e baía?",
+      "O Catar é golfo ou península?"
+    ],
+    "transfer": "Exercício autoral: por que o Estreito de Ormuz é estratégico?",
+    "criteria": [
+      "É a saída do Golfo Pérsico para o oceano.",
+      "Por ele passa grande parte do petróleo exportado da região."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "Reentrância do mar sobre o continente, possuindo grandes dimensões e com uma forma mais aberta para o mar."
+      },
+      {
+        "id": "b",
+        "text": "Parte do continente que avança para o oceano, com grandes extensões e cercada de água por quase todos os lados."
+      },
+      {
+        "id": "c",
+        "text": "Barreira formada no mar e localizada próxima da praia, podendo ser formada por rochas, corais e restos de animais marinhos."
+      },
+      {
+        "id": "d",
+        "text": "Canais que ligam rios com o mar, onde ocorre muita sedimentação, com a formação de bancos de areia e a deposição de detritos."
+      }
+    ],
+    "pages": [
+      20
+    ],
+    "statement": "A região denominada Golfo Pérsico abrange, além do próprio golfo, os países que se situam inteira ou parcialmente no seu litoral, a saber: Kuwait, Bahrein, Qatar, Emirados Árabes Unidos e Omã. A Arábia Saudita também é considerada parte da região, pois, embora a maior parte de seu território seja continentalizada e as principais cidades se situem no interior ou próximas ao Mar Vermelho, ela tem mais de 600 quilômetros de litoral voltado para o Golfo, com algumas cidades costeiras (Ad-Dammam, Al-Jubail) e complexas ligações viárias com Qatar, Bahrein e Kuwait.\n\n(L. A. B. Venturi, Água no Oriente Médio: o fluxo da paz. São Paulo: Editora Sarandi, 2015, p. 93.)\n\nLitoral é uma faixa de terra emersa, banhada pelo mar, que pode apresentar diferentes configurações. Para os países mencionados no texto, a presença do litoral em formato de Golfo é fundamental para o escoamento por via marítima do petróleo, a principal commodity do Oriente Médio.\n\nAssinale a alternativa que define corretamente “Golfo”.",
+    "statementComplete": true
+  },
+  {
+    "number": 70,
+    "topicId": "geo_fisica_brasil",
+    "subject": "Geografia",
+    "chapter": "Climatologia do Brasil",
+    "title": "Meses secos no Nordeste",
+    "concept": "Semiárido, chuvas orográficas e brejos de altitude.",
+    "steps": [
+      "O mapa mostra uma faixa litorânea leste sem seca, o oeste (Maranhão e oeste da Bahia) com estiagem moderada e o miolo do sertão com 6 a 11 meses secos.",
+      "No centro da Bahia aparece uma mancha com apenas 1 a 3 meses secos, cercada de áreas mais secas. É a Chapada Diamantina: o relevo força a subida do ar úmido, que se resfria e condensa, gerando chuva orográfica. Isso é B.",
+      "A generaliza: a zona de convergência intertropical atua sobretudo no norte da região (Maranhão, Ceará); o litoral leste úmido recebe chuva dos alísios de sudeste e das perturbações vindas do Atlântico.",
+      "C cria um calendário de estiagem que o mapa não mostra; D põe cerrado em 6 a 8 meses secos, onde o mapa e o domínio são de caatinga.",
+      "Confira B."
+    ],
+    "trap": "Esquecer o efeito do relevo: uma ilha úmida no meio do semiárido costuma ser serra ou chapada.",
+    "retrieval": [
+      "Por que a Chapada Diamantina chove mais que o entorno?",
+      "Que vegetação domina as áreas com mais de 6 meses secos?"
+    ],
+    "transfer": "Exercício autoral: o que são brejos de altitude?",
+    "criteria": [
+      "Áreas serranas úmidas dentro do semiárido.",
+      "A umidade vem da chuva orográfica."
+    ],
+    "difficulty": "hard",
+    "options": [
+      {
+        "id": "a",
+        "text": "Todas as áreas sem seca ou subsecas recebem umidade da zona de convergência intertropical, além do incremento de vapor d’água do processo de evapotranspiração das florestas tropicais."
+      },
+      {
+        "id": "b",
+        "text": "No centro do Estado da Bahia localiza-se a principal área no interior da região Nordeste com 1 a 3 meses secos, devido ao efeito orográfico da Chapada Diamantina na formação de chuvas."
+      },
+      {
+        "id": "c",
+        "text": "O período de estiagem das áreas com 4 a 5 meses secos ocorre no verão, enquanto o das áreas com 6 a 8 meses secos ocorre no outono e inverno na Bahia, e na primavera e verão nos demais Estados."
+      },
+      {
+        "id": "d",
+        "text": "A distribuição da umidade na região Nordeste tem estreita relação com o tipo de vegetação: nas áreas com 9 a 11 meses secos ocorre a vegetação de caatinga; nas áreas com 6 a 8 meses secos, a vegetação de cerrado."
+      }
+    ],
+    "pages": [
+      20,
+      21
+    ],
+    "statement": "A região Nordeste brasileira é marcada por contrastes climáticos: áreas úmidas e áreas com longos períodos de estiagem. O mapa a seguir mostra a variação da umidade por meses em relação à distribuição das chuvas.\n\n[Mapa da região Nordeste, entre 48° O e 36° O e entre 3° S e 18° S, com legenda 'Variação da umidade': sem seca e subseca; 1 a 3 meses secos; 4 a 5 meses secos; 6 a 8 meses secos; 9 a 11 meses secos. Uma faixa estreita do litoral leste aparece sem seca; o oeste da região tem 4 a 5 meses secos; o interior semiárido aparece com 6 a 8 e com 9 a 11 meses secos; no centro da Bahia há uma área isolada com 1 a 3 meses secos.]\n(Adaptado de Mapa de Clima do Brasil. Coordenação De Recursos Naturais e Estudos Ambientais – CREN. Diretoria de Geociências – DGC. IBGE. Rio de Janeiro. 2006.)\n\nSobre as características climáticas e a distribuição das chuvas na região Nordeste, é correto afirmar:",
+    "statementComplete": true
+  },
+  {
+    "number": 71,
+    "topicId": "geo_cartografia",
+    "subject": "Geografia",
+    "chapter": "Representações Gráficas e Cartográficas",
+    "title": "Casos e taxa de Covid-19 no mapa",
+    "concept": "Dado absoluto versus dado relativo nos mapas temáticos.",
+    "steps": [
+      "O mapa 1 mostra o número de casos confirmados por estado (de menos de 25.000 a mais de 100.000): é dado absoluto, quantitativo.",
+      "O mapa 2 mostra a taxa de incidência por milhão de habitantes: é dado relativo, proporcional à população. Isso é C.",
+      "A erra porque os dois mapas são quantitativos; a taxa é uma quantidade relativa, não uma qualidade. B chama de 'qualitativos' dados numéricos.",
+      "D erra porque o mapa 1 é absoluto e porque não há impedimento a mapear dados de saúde com exatidão.",
+      "Confira C."
+    ],
+    "trap": "Achar que mapa de taxa é qualitativo; qualitativo seria classificar tipos (como 'tipo de vegetação'), sem ordem numérica.",
+    "retrieval": [
+      "Por que um estado populoso pode ter muitos casos e taxa baixa?",
+      "Qual mapa compara melhor o risco entre estados?"
+    ],
+    "transfer": "Exercício autoral: qual variável visual convém para dados qualitativos?",
+    "criteria": [
+      "A cor (matiz) ou a forma, sem ideia de ordem.",
+      "Para dados ordenados, usa-se a variação de valor (claro a escuro)."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "O objetivo do mapa 1 é apresentar os dados de forma quantitativa, enquanto o mapa 2 prioriza uma apresentação qualitativa dos dados."
+      },
+      {
+        "id": "b",
+        "text": "Os mapas 1 e 2 apresentam dados absolutos qualitativos referentes à Covid19 obtidos em órgãos oficiais do governo federal."
+      },
+      {
+        "id": "c",
+        "text": "O mapa 1 apresenta os dados absolutos dos casos confirmados de Covid19, enquanto o mapa 2 apresenta a proporção de casos por milhão de habitantes."
+      },
+      {
+        "id": "d",
+        "text": "Os mapas 1 e 2 apresentam dados proporcionais referentes à Covid19, pois não é possível apresentar com exatidão dados da área de saúde."
+      }
+    ],
+    "pages": [
+      21
+    ],
+    "statement": "Os mapas temáticos são elaborados com a utilização de técnicas que objetivam a melhor visualização e comunicação, distinguindo-se essencialmente dos topográficos, que representam fenômenos de qualquer natureza, geograficamente distribuídos sobre a superfície terrestre. O nível de organização dos dados, qualitativos, ordenados ou quantitativos, de um mapa está diretamente relacionado ao método de mapeamento e à utilização de variáveis visuais adequadas à sua representação.\n\n(Rosely Sampaio Archela e Hervé Théry, Orientação metodológica para construção e leitura de mapas temáticos. Revista Confins. n.3. 2008, p. 1-36.)\n\n[MAPA 1 – Casos confirmados de COVID-19 por Estado brasileiro em 07/07/2020. Mapa do Brasil com hachuras por estado; legenda 'Número de casos notificados': < 25.000 casos; 25.001 - 50.000 casos; 50.001 - 75.000 casos; 75.001 - 100.000 casos; 100.001 casos.]\n[MAPA 2 – Taxa de Incidência de COVID-19 por estado brasileiro em 07/07/2020. Mapa do Brasil com hachuras por estado; legenda 'Taxa de incidência de COVID-19': < 500 por 1 milhão de hab.; 500,1 - 1000 por 1 milhão de hab.; 1000,11 - 1500 por 1 milhão de hab.; 1500,1 - 2000 por 1 milhão de hab.; > 2000,1 por 1 milhão de hab.]\n(Disponível em https://covid.saude.gov.br/) (Acessado em 08/07/2020)\n\nOs mapas temáticos anteriores mostram o cenário brasileiro da pandemia em 7 de julho de 2020. O mapa 1 apresenta o número de casos confirmados de Covid19 por ente federativo e o mapa 2, a taxa de incidência da Covid19 por Estado brasileiro. No que se refere à análise dos dados representados nos mapas, é correto afirmar:",
+    "statementComplete": true
+  },
+  {
+    "number": 72,
+    "topicId": "geo_populacao_urbana_brasil",
+    "subject": "Geografia",
+    "chapter": "O Espaço Urbano II",
+    "title": "Confinamento e 'casa burguesa'",
+    "concept": "Habitação como expressão de desigualdade de classe.",
+    "steps": [
+      "Esmili observa que, na periferia de Paris, as pessoas continuam na rua durante o confinamento, porque confinar-se 'implica possuir uma casa burguesa na qual se retirar'.",
+      "A moradia adequada (espaço, conforto, privacidade) é privilégio de classe; quem vive em casas pequenas e lotadas não consegue cumprir o isolamento da mesma forma. A habitação expressa poder: D.",
+      "A restringe à França um problema que aparece em toda periferia urbana, inclusive no Brasil; B separa classe e moradia, quando o texto as une.",
+      "C inverte a geografia: as habitações burguesas se concentram em áreas centrais valorizadas, e são sinal de prestígio.",
+      "Confira D."
+    ],
+    "trap": "Ler o texto como queixa local; a ideia de que a habitação expressa classe é geral.",
+    "retrieval": [
+      "Por que o confinamento é 'burguês' para Esmili?",
+      "Onde se concentram as moradias de alto padrão nas metrópoles?"
+    ],
+    "transfer": "Exercício autoral: o que é segregação socioespacial?",
+    "criteria": [
+      "A separação de grupos sociais no espaço urbano pela renda.",
+      "Ela se expressa no preço da terra e no acesso a serviços."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "se trata de um conceito e de uma situação aplicados apenas à França."
+      },
+      {
+        "id": "b",
+        "text": "o conceito de burguesia aplica-se apenas às classes sociais e não às habitações."
+      },
+      {
+        "id": "c",
+        "text": "as habitações burguesas normalmente localizam-se nas periferias e não são sinal de prestígio."
+      },
+      {
+        "id": "d",
+        "text": "a habitação é uma das expressões de poder entre as classes sociais."
+      }
+    ],
+    "pages": [
+      21
+    ],
+    "statement": "Como a maior parte dos franceses, Hamza Esmili, professor de sociologia em uma Universidade parisiense, tem doravante muito tempo para olhar por sua janela. Habitando em Seine-Saint-Denis, periferia de Paris, ele observa a atividade da rua abaixo: o movimento de pessoas é grande e não se respeitam as medidas de confinamento geral impostas pelo governo para combater a pandemia da Covid19. “Há menos gente que habitualmente, mas a rua permanece muito movimentada”, constata Esmili. “O confinamento é um conceito burguês, explica o sociólogo. Ele implica possuir uma casa burguesa na qual se retirar. Isso não corresponde de forma alguma à realidade daqui.”\n\n(Adaptado de https://www.courrierinternational.com/article/vu-dallemagne-les-banlieues-francaises-grandes-oubliees-du-confinement. Acessado em 02/04/2020.)\n\nSobre a “casa burguesa” referida no texto, podemos concluir que",
+    "statementComplete": true
+  }
+]

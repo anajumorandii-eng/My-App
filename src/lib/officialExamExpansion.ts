@@ -32,6 +32,9 @@ export interface OfficialExamSource {
   answerKeyUrl: string;
   /** Presente quando a chave não é o PDF oficial; aparece no comentário da questão. */
   answerKeyNote?: string;
+  /** Unicamp 2021 aplicou duas provas diferentes, uma por dia; o sufixo separa os ids
+   * da segunda (`unicamp_2021_dia1_q01`), que colidiriam com os da outra versão. */
+  idSuffix?: string;
   media: { page: number; url: string; sha256: string }[];
 }
 
@@ -118,7 +121,7 @@ export function buildReviewedExamQuestions(
   const excluded = new Set(source.excludedNumbers ?? []);
   if (items.length !== 72 - excluded.size) throw new Error(`A expansão deve conter ${72 - excluded.size} fichas revisadas.`);
   return buildReviewedOfficialQuestions(items, answers, {
-    ...source, idPrefix: `unicamp_${source.year}`, sourceFile: `UNICAMP_${source.year}_1a_fase_${source.version.replace('/', '_')}.pdf`,
+    ...source, idPrefix: `unicamp_${source.year}${source.idSuffix ? `_${source.idSuffix}` : ''}`, sourceFile: `UNICAMP_${source.year}_1a_fase_${source.version.replace('/', '_')}.pdf`,
     totalQuestions: 72, firstNumber: 1, optionIds: 'abcd',
     selectedNumbers: Array.from({length:72}, (_, i) => i + 1).filter(n => !excluded.has(n)),
   }, topics);
