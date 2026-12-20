@@ -68,8 +68,8 @@ describe('provas do banco', () => {
     assert.equal(unesp.years.length, 4);
     assert.equal(unesp.oneStar, 3);
     assert.equal(unesp.twoStars, 4);
-    // Unicamp tem 2022 a 2026; sem a 2022, a 2023 e a 2024 restam dois anos e não há trilha.
-    const semUnicamp2024 = bank.filter((q) => !(q.examSource?.board === 'UNICAMP' && [2022, 2023, 2024].includes(q.examSource.year)));
+    // Unicamp tem 2021 a 2026; sem a 2021, a 2022, a 2023 e a 2024 restam dois anos e não há trilha.
+    const semUnicamp2024 = bank.filter((q) => !(q.examSource?.board === 'UNICAMP' && [2021, 2022, 2023, 2024].includes(q.examSource.year)));
     assert.deepEqual(boardPriorities(semUnicamp2024, 'Unicamp').chapters, []);
     assert.ok(boardPriorities(bank, 'Unicamp').chapters.length > 0);
   });
