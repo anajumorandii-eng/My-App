@@ -45,7 +45,8 @@ async function main() {
     }
     const conflict = bank.find(item => item.id !== question.id &&
       ['UNICAMP', 'COMVEST'].includes(item.examSource?.board.toUpperCase() ?? '') &&
-      item.examSource?.year === source.year && item.examSource?.questionNumber === question.examSource?.questionNumber);
+      item.examSource?.year === source.year && item.examSource?.version === source.version &&
+      item.examSource?.questionNumber === question.examSource?.questionNumber);
     if (conflict) throw new Error(`Possível questão duplicada: ${conflict.id}. Confira a versão antes de importar.`);
   }
   const fresh = additions.filter(question => !ids.has(question.id));
