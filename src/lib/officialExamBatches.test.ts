@@ -91,7 +91,7 @@ test('preserva os registros anteriores fora da correção conferida de G6PD, sem
   assert.equal(hash(JSON.stringify(preserved.map(beforeRelink).map(({ statementComplete: _complete, ...q }) =>
     q.id === 'ap_hisbra_unesp_003' ? { ...q, prompt: q.prompt.replace(/\s+/g, ' ') } : q))), '7dca5c26bac9342c1b33fb72ad47c375d67ad813e96ebb84cb457e010fc75d1e');
   // Questões autorais (crivo_*) têm teste próprio; aqui só conta o que veio de prova.
-  assert.equal(bank.filter(q=>!q.id.startsWith('crivo_')).length,6381);
+  assert.equal(bank.filter(q=>!q.id.startsWith('crivo_')).length,6471);
   const additions = batches.flatMap(([slug])=>{
     const {source,items,answers}=load(slug);
     return buildReviewedOfficialQuestions(items,answers,source,mockTopics);

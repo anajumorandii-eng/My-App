@@ -36,3 +36,15 @@ test('nova edição mantém identidade própria e exige exclusão explícita da 
   assert.throws(()=>buildReviewedExamQuestions(items,answers,source,mockTopics),/fichas/);
   assert.throws(()=>buildReviewedExamQuestions(items,oldAnswers,{...source,excludedNumbers:[53]},mockTopics),/anulada/);
 });
+test('gabarito de 2020: 90 questões em cinco colunas, e 90 exige total declarado',()=>{
+  // Até 2020 a 1ª fase tinha 90 questões. O total precisa vir da fonte: com o
+  // padrão de 72, a tabela de 2020 é recusada em vez de cortada em 72.
+  const key2020 = readFileSync('gabaritos/UNICAMP/UNICAMP-2020_Provas_Q_e_X.txt','utf8');
+  const answers = expansion.readComvestAnswerKey(key2020,'Q/X',90);
+  assert.equal(answers.size,90);
+  assert.equal(answers.get(55),'b');
+  assert.equal(answers.get(73),'b');
+  assert.equal(answers.get(90),'b');
+  assert.throws(()=>expansion.readComvestAnswerKey(key2020,'Q/X'),/incompleto/);
+  assert.throws(()=>expansion.readComvestAnswerKey(key2020,'Q/X',80),/Total/);
+});

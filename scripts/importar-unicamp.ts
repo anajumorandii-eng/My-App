@@ -32,7 +32,7 @@ async function main() {
   if (sha256(keyText) !== source.answerKeyTextSha256) {
     throw new Error('Texto do gabarito difere da extração conferida contra o PDF oficial.');
   }
-  const answers = readComvestAnswerKey(keyText.toString('utf8'), source.version);
+  const answers = readComvestAnswerKey(keyText.toString('utf8'), source.version, source.totalQuestions ?? 72);
   const items = JSON.parse(await readFile(source.itemsFile, 'utf8')) as ReviewedExamItem[];
   const additions = buildReviewedExamQuestions(items, answers, source, mockTopics);
   const bank = JSON.parse(await readFile('public/questions.json', 'utf8')) as Question[];
