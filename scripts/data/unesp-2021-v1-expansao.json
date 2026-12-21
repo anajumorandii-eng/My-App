@@ -3179,7 +3179,7 @@
   "pages": [
    20
   ],
-  "statement": "De acordo com o texto, a filosofia",
+  "statement": "A filosofia não é mais um porto seguro, mas não é, tampouco, um continente de ideias esquecidas que merece ser visitado apenas por curiosidade. Muitas pessoas supõem que a ciência e a tecnologia, especialmente a física e a neurociência, engolirão a filosofia nas próximas décadas, sem saberem que, ao defender esse ponto de vista, estão implicitamente apoiando uma posição filosófica discutível. Certamente, muitas questões da filosofia contemporânea passaram a ser discutidas pelas ciências. Mas há outras, no campo da ética, da política e da religião, cuja discussão ainda engatinha e para as quais a ciência não tem, até agora, fornecido nenhuma solução.\n(João de Fernandes Teixeira. Por que estudar filosofia?, 2016.)\n\nDe acordo com o texto, a filosofia",
   "statementComplete": true
  },
  {
@@ -3740,23 +3740,23 @@
   "options": [
    {
     "id": "a",
-    "text": "1 × 10 – 2 mol."
+    "text": "1 × 10⁻² mol."
    },
    {
     "id": "b",
-    "text": "4 × 10 – 3 mol."
+    "text": "4 × 10⁻³ mol."
    },
    {
     "id": "c",
-    "text": "3 × 10 – 5 mol."
+    "text": "3 × 10⁻⁵ mol."
    },
    {
     "id": "d",
-    "text": "3 × 10 – 6 mol."
+    "text": "3 × 10⁻⁶ mol."
    },
    {
     "id": "e",
-    "text": "4 × 10 – 4 mol."
+    "text": "4 × 10⁻⁴ mol."
    }
   ],
   "pages": [
