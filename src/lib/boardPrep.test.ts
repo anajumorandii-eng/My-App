@@ -62,8 +62,8 @@ describe('provas do banco', () => {
   });
 
   it('com 4 anos os cortes ficam em 3 e 4, e com menos de 3 anos não há trilha', () => {
-    // As Unesp 2019 e 2020 completas dariam seis anos; sem elas restam 2023-2026.
-    const semUnesp1920 = bank.filter((q) => !(q.examSource?.board === 'UNESP' && (q.examSource.year === 2019 || q.examSource.year === 2020)));
+    // As Unesp 2019, 2020 e 2022 completas dariam sete anos; sem elas restam 2023-2026.
+    const semUnesp1920 = bank.filter((q) => !(q.examSource?.board === 'UNESP' && [2019, 2020, 2022].includes(q.examSource.year)));
     const unesp = boardPriorities(semUnesp1920, 'UNESP');
     assert.equal(unesp.years.length, 4);
     assert.equal(unesp.oneStar, 3);
