@@ -1758,7 +1758,7 @@
   "steps": [
    "Ordene a ≤ b ≤ c ≤ d ≤ e. Mediana: c = 23. Média: soma 115. Amplitude: e = a + 23. Moda 23: o 23 precisa aparecer mais que qualquer outro valor.",
    "Com b = 23 ou d = 23 (23 duas vezes), os outros não podem repetir. Caso b = 23: a + d + (a + 23) = 69 → d = 46 − 2a, com 23 < d < a + 23 → a ∈ {8, 9, 10, 11}.",
-   "Caso d = 23 (b < 23): a + b + (a + 23) = 69 → b = 46 − 2a, com a < b < 23 → a ∈ {12, 13, 14, 15}. Três 23 forçariam e = 46 e a = 23, contradição.",
+   "Caso d = 23 (b < 23): a + b + (a + 23) = 69 → b = 46 − 2a, com a < b < 23 → a ∈ {12, 13, 14, 15}. Três 23 não servem: com b = c = d = 23, a + e = 46 e e − a = 23 dariam a = 11,5, que não é inteiro; com a = 23 ou e = 23 entre eles, a amplitude não fecha.",
    "São 8 listas, de (8, 23, 23, 30, 31) a (15, 16, 23, 23, 38) (A).",
    "Alternativa A."
   ],
