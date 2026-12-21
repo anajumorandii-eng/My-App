@@ -35,6 +35,8 @@ export interface OfficialExamSource {
   /** Unicamp 2021 aplicou duas provas diferentes, uma por dia; o sufixo separa os ids
    * da segunda (`unicamp_2021_dia1_q01`), que colidiriam com os da outra versão. */
   idSuffix?: string;
+  /** 90 até 2020; ausente vale 72. */
+  totalQuestions?: number;
   media: { page: number; url: string; sha256: string }[];
 }
 
@@ -48,7 +50,10 @@ export interface ReviewedOfficialSource extends OfficialExamSource {
 }
 
 /** Comvest's numbered column pairs belong to one version, not four versions. */
-export function readComvestAnswerKey(text: string, version: string): Map<number, string> {
+/** Até 2020 a 1ª fase tinha 90 questões, e o gabarito vinha em cinco colunas;
+ * de 2021 em diante são 72 em quatro. */
+export function readComvestAnswerKey(text: string, version: string, total = 72): Map<number, string> {
+  if (total !== 72 && total !== 90) throw new Error('Total de questões Comvest inválido.');
   if (!/^[A-Z]\/[A-Z]$/.test(version)) throw new Error('Versão da prova inválida.');
   const [first, second] = version.split('/');
   if (!new RegExp(`PROVAS\\s+${first}\\s+(?:e|E)\\s+${second}\\b`).test(text)) {
@@ -56,15 +61,15 @@ export function readComvestAnswerKey(text: string, version: string): Map<number,
   }
   const answers = new Map<number, string>();
   for (const line of text.split('\n')) {
-    if (!/^\s*\d{2}\s+[A-D*](?:\s+\d{2}\s+[A-D*]){3}\s*$/.test(line)) continue;
+    if (!/^\s*\d{2}\s+[A-D*](?:\s+\d{2}\s+[A-D*]){3,4}\s*$/.test(line)) continue;
     for (const pair of line.matchAll(/(\d{2})\s+([A-D*])/g)) {
       const number = Number(pair[1]);
       if (answers.has(number)) throw new Error(`Número repetido no gabarito: ${number}.`);
       answers.set(number, pair[2].toLowerCase());
     }
   }
-  if (answers.size !== 72 || Array.from({ length: 72 }, (_, i) => i + 1).some(n => !answers.has(n))) {
-    throw new Error(`Gabarito ${version} incompleto: esperadas as 72 questões numeradas.`);
+  if (answers.size !== total || Array.from({ length: total }, (_, i) => i + 1).some(n => !answers.has(n))) {
+    throw new Error(`Gabarito ${version} incompleto: esperadas as ${total} questões numeradas.`);
   }
   return answers;
 }
@@ -118,12 +123,14 @@ export function buildReviewedExamQuestions(
 ): Question[] {
   if (!Number.isInteger(source.year) || !/^[A-Z]\/[A-Z]$/.test(source.version) ||
       !['UNICAMP','COMVEST'].includes(source.board.toUpperCase())) throw new Error('Identidade da fonte Unicamp inválida.');
+  const total = source.totalQuestions ?? 72;
+  if (total !== 72 && total !== 90) throw new Error('Total de questões Unicamp inválido.');
   const excluded = new Set(source.excludedNumbers ?? []);
-  if (items.length !== 72 - excluded.size) throw new Error(`A expansão deve conter ${72 - excluded.size} fichas revisadas.`);
+  if (items.length !== total - excluded.size) throw new Error(`A expansão deve conter ${total - excluded.size} fichas revisadas.`);
   return buildReviewedOfficialQuestions(items, answers, {
     ...source, idPrefix: `unicamp_${source.year}${source.idSuffix ? `_${source.idSuffix}` : ''}`, sourceFile: `UNICAMP_${source.year}_1a_fase_${source.version.replace('/', '_')}.pdf`,
-    totalQuestions: 72, firstNumber: 1, optionIds: 'abcd',
-    selectedNumbers: Array.from({length:72}, (_, i) => i + 1).filter(n => !excluded.has(n)),
+    totalQuestions: total, firstNumber: 1, optionIds: 'abcd',
+    selectedNumbers: Array.from({length:total}, (_, i) => i + 1).filter(n => !excluded.has(n)),
   }, topics);
 }
 

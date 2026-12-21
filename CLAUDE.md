@@ -149,7 +149,7 @@ retrato é 834×1112, em paisagem 1366×900.
 
 ## Banco de questões
 
-`public/questions.json` guarda 8.231 questões e é mesclado por id com o
+`public/questions.json` guarda 8.321 questões e é mesclado por id com o
 Firestore em `src/hooks/useQuestions.ts`. Questões vindas de apostila carregam
 `originalPages: {url, page}[]`, apontando para recortes WebP em
 `public/question-media/apostilas/<colecao>/<id>-p<N>.webp`.
