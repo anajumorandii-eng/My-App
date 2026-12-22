@@ -22,6 +22,9 @@ for (const ano of [2027, 2026, 2025, 2024, 2023, 2022, 2021]) describe(`discursi
       assert.equal(q.modelAnswer.length, itens, q.id);
       assert.equal(expectedChecks[q.id]?.length, itens, q.id);
       for (const item of expectedChecks[q.id]) assert.ok(item.length > 0 && item.every((c) => c.trim().length > 2), q.id);
+      // Cada critério pontua sozinho: uma alternativa em critério próprio
+      // tiraria ponto de quem respondeu certo pelo outro caminho.
+      assert.doesNotMatch(expectedChecks[q.id].flat().join('\n'), /^Também vale/m, q.id);
       assert.ok(topicos.has(q.topicId), `${q.id}: tópico ${q.topicId} não existe`);
       assert.ok(q.sourceUrl?.startsWith('https://www2.ufjf.br/'), q.id);
       // A tela mostra texto puro: marcação sairia como asterisco.
