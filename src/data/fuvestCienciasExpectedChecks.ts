@@ -97,4 +97,97 @@ export const fuvestCienciasExpectedChecks: Record<string, string[][]> = {
     ['Partes que interagem com o óleo: as cadeias carbônicas das pontas.', 'Eficiência menor com C₃H₇.', 'Justificativa: forças de London mais fracas na cadeia menor.'],
     ['Em água, ligações de hidrogênio com a água mantêm a molécula dissolvida.', 'No óleo, as ligações de hidrogênio passam a ser entre os gelificantes, formando o gel.'],
   ],
+  // 2025 — Biologia
+  disc_fuvest_2025_b01: [
+    ['Uma forma de prevenção (evitar contato com lesões ou infectados, vacina, isolamento, higiene, máscara, não compartilhar objetos).'],
+    ['Proteínas (ou glicoproteínas).', 'Justificativa: são antígenos reconhecidos pelos anticorpos ou linfócitos.'],
+    ['Mutações (alteração do material genético).', 'Justificativa: variantes com vantagem são selecionadas e se espalham.'],
+  ],
+  disc_fuvest_bio_2025_cerrado: [
+    ['Caatinga.', 'Mata Atlântica.', 'Pantanal.'],
+    ['Clima sazonal.', 'Verão chuvoso e inverno seco.'],
+    ['Clima → savanização: menos chuva, seca mais longa ou mais calor.', 'Savanização → clima: menos captura de CO₂ ou perda da regulação do clima.'],
+  ],
+  disc_fuvest_2025_b03: [
+    ['50%.'],
+    ['Continua 50%.', 'O transplante não altera as células germinativas.'],
+    ['O vírus leva o gene normal para a célula hepática.', 'A célula transcreve e traduz o gene, produzindo o fator IX.'],
+  ],
+  disc_fuvest_2025_b04: [
+    ['Actina e miosina.'],
+    ['Tecido nervoso.', 'Tecido muscular.'],
+    ['Sem ATP o músculo não relaxa.', 'Mecanismo: a miosina não se solta da actina ou o Ca²⁺ não volta ao retículo.'],
+  ],
+  disc_fuvest_2025_b05: [
+    ['Um filo (moluscos).'],
+    ['São filtradores.', 'Acumulam no corpo as microalgas ou suas toxinas.'],
+    ['Causa: eutrofização, calor, luz intensa, água parada ou menos predadores.', 'Consequência: hipóxia, morte de organismos, toxinas ou alteração da cadeia alimentar.'],
+  ],
+  disc_fuvest_bio_2025_clorofila: [
+    ['Capta (absorve) a energia da luz.'],
+    ['Vem do solo, absorvido pelas raízes.', 'Chega à folha pelo xilema.'],
+    ['Não.', 'O O₂ sai primeiro, na fotólise da água (fase clara).', 'O açúcar se forma depois, na fixação do CO₂.'],
+  ],
+  // 2025 — Física
+  disc_fuvest_2025_f01: [
+    ['Velocidade constante: tração igual ao peso.', '50 N.'],
+    ['Trabalho do peso: 25 J.', 'Variação da energia potencial: −25 J.'],
+    ['ΔT = 3,5 × 10⁻³ K.', 'Conclusão: não consegue medir, pois é menor que 0,1 K.'],
+  ],
+  disc_fuvest_2025_f02: [
+    ['Menor.', 'Justificativa: a resultante centrípeta aponta para baixo (P − N).'],
+    ['Arco de 180 m e velocidade de 20 m/s.', '9 s.'],
+    ['Condição de limite: N = 0 e peso igual à força centrípeta.', '30 m/s.'],
+  ],
+  disc_fuvest_2025_f03: [
+    ['Raio de 10⁻⁵ m.', 'Volume de 4 × 10⁻¹⁵ m³.'],
+    ['Q = σ·A = 8,4 × 10⁻¹³ C.'],
+    ['C = Q/V.', '10⁻¹² F.'],
+  ],
+  disc_fuvest_2025_f04: [
+    ['Pascal, ou kg/(m·s²).'],
+    ['A frequência não muda na interface.', '1000 m.'],
+    ['Lei de Snell: v₂ = 1400 m/s.', 'Arenito.'],
+  ],
+  disc_fuvest_2025_f05: [
+    ['Módulo em B: 25 km/s.', 'Aumento de 5 km/s.'],
+    ['Componente x: −13 500 kg·km/s.', 'Componente y: −12 000 kg·km/s.', 'Tangente: 8/9.'],
+    ['A energia ganha pela sonda é perdida pelo planeta.', 'Cerca de −2,3 × 10⁻²⁴ (−2,7 × 10⁻²⁴ também é aceito).'],
+  ],
+  disc_fuvest_2025_f06: [
+    ['Negativa.', 'Justificativa: a luz arranca elétrons, que estavam em excesso.'],
+    ['Energia do fóton: 2,4 eV.', 'Somente o potássio.'],
+    ['Energia do fóton: 3 eV.', 'Energia cinética: 0,5 eV.'],
+  ],
+  // 2025 — Química
+  disc_fuvest_2025_q01: [
+    ['Cu: 292,8 g.', 'Sn: 144,2 g.'],
+    ['Au(NO₃)₃ com a medalha de ouro e AgNO₃ com a de prata.', 'Ouro se deposita na medalha de ouro.'],
+    ['750 kg de sedimento.', '10,8 g de Hg chegam à água: 1,8 × 10⁻⁶ g/L.', 'Conclusão: imprópria para consumo.'],
+  ],
+  disc_fuvest_2025_q02: [
+    ['Na₃PO₄ (fosfato de sódio ou íon fosfato).'],
+    ['O Mg²⁺ sai primeiro.', 'Precipitados: Mg(OH)₂ e CaCO₃.'],
+    ['Retirar 800 g, ou 20 mol, de Ca²⁺.', '2,12 kg de Na₂CO₃.'],
+  ],
+  disc_fuvest_2025_q03: [
+    ['Desenho com fundo chato, corpo cônico e pescoço cilíndrico.'],
+    ['Lewis do eteno, C₂H₄, com dois pares entre os carbonos.', 'Lewis do etino, C₂H₂, com três pares entre os carbonos.'],
+    ['Cetona: (CH₃)₂CH–CO–R.', 'Aldeído: (CH₃)₂CH–CHO.'],
+  ],
+  disc_fuvest_2025_q04: [
+    ['70 mol de O₂.', '2,24 kg.'],
+    ['Pressão total de 2,98 atm.', 'Profundidade de 19,8 m.', '47% de O₂ e 53% de N₂.'],
+    ['0,01 L do cilindro por inspiração.', 'Bolha de 1,5 L na superfície.'],
+  ],
+  disc_fuvest_2025_q05: [
+    ['Não há risco.', 'O aço é mais denso que o alumínio, que já barra a radiação beta.'],
+    ['Curva do ⁶³Ni: queda exponencial.', 'Curva do ⁶³Cu: parte de zero e cresce até estabilizar.'],
+    ['Duas meias-vidas: 200 anos.', 'A massa se mantém.'],
+  ],
+  disc_fuvest_2025_q06: [
+    ['Amina.'],
+    ['Reduzido.', 'Protonada, a molécula fica mais polar e menos lipossolúvel.'],
+    ['Bupivacaína.', 'Justificativa: parte apolar (cadeia carbônica) maior.'],
+  ],
 };

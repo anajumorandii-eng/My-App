@@ -6,6 +6,7 @@ import { fuvest2025Discursive, FUVEST_2025_DIREITO_IDS } from '../data/discursiv
 import { fuvest2024Discursive, FUVEST_2024_DIREITO_IDS } from '../data/discursiveFuvest2024.ts';
 import { fuvest2023Discursive, FUVEST_2023_DIREITO_IDS } from '../data/discursiveFuvest2023.ts';
 import { discursiveQuestions } from '../data/discursiveQuestions.ts';
+import { fuvestCiencias2025Discursive, FUVEST_2025_CIENCIAS_IDS } from '../data/discursiveFuvestCiencias2025.ts';
 import { fuvestCiencias2026Discursive, FUVEST_2026_CIENCIAS_IDS } from '../data/discursiveFuvestCiencias2026.ts';
 import { fuvestCienciasExpectedChecks } from '../data/fuvestCienciasExpectedChecks.ts';
 import { fuvestExpectedChecks } from '../data/fuvestExpectedChecks.ts';
@@ -55,6 +56,7 @@ describe(`discursivas Fuvest ${ano} — caderno de Direito`, () => {
 });
 
 const ciencias = [
+  [2025, FUVEST_2025_CIENCIAS_IDS, fuvestCiencias2025Discursive],
   [2026, FUVEST_2026_CIENCIAS_IDS, fuvestCiencias2026Discursive],
 ] as const;
 
