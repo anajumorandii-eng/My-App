@@ -1,0 +1,200 @@
+{
+  "board": "FAMERP",
+  "year": 2020,
+  "phase": "1ª fase",
+  "version": "V1",
+  "examUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/famerp/2020/1dia/famerp2020_1dia_prova.pdf",
+  "answerKeyUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/famerp/2020/1dia/famerp2020_1dia_gabarito.pdf",
+  "excludedNumbers": [],
+  "media": [
+    {
+      "page": 3,
+      "url": "/question-media/oficiais/famerp-2020-v1/p03.webp",
+      "sha256": "1b269e8605edbd44b600282fd793cb74f9a9b629e6a246463a20a82ecabd6d51"
+    },
+    {
+      "page": 4,
+      "url": "/question-media/oficiais/famerp-2020-v1/p04.webp",
+      "sha256": "48a04789cbdc66eaf1780b8513b1373ae93d364480bed5869a6e3e45162985aa"
+    },
+    {
+      "page": 5,
+      "url": "/question-media/oficiais/famerp-2020-v1/p05.webp",
+      "sha256": "261eff6c8d2663dc9de550ab4f60def0a8840cad55a66c1c7b1edfeb473e204a"
+    },
+    {
+      "page": 6,
+      "url": "/question-media/oficiais/famerp-2020-v1/p06.webp",
+      "sha256": "cc059a0855aab41ff5090b41e30701caca6d9b8aab33bbe11ccec4f8266f5afc"
+    },
+    {
+      "page": 7,
+      "url": "/question-media/oficiais/famerp-2020-v1/p07.webp",
+      "sha256": "1aa0ed0cf79ffe4926dc43909146d1a62bb9cb19b446f57106b12c333a493770"
+    },
+    {
+      "page": 8,
+      "url": "/question-media/oficiais/famerp-2020-v1/p08.webp",
+      "sha256": "81db7883aed0a9658f62a1471b47c09a47f1c657fad753ac768536976b617afb"
+    },
+    {
+      "page": 9,
+      "url": "/question-media/oficiais/famerp-2020-v1/p09.webp",
+      "sha256": "f59e2e6e8a3e862b4993eff981f123bc15a0f1a68359a4d2fc7dabfb05af3aa4"
+    },
+    {
+      "page": 10,
+      "url": "/question-media/oficiais/famerp-2020-v1/p10.webp",
+      "sha256": "4bb68ec2cb55f4aeb12dbf939557d1f71f9ff4ccd6ca81642cdea897b173ff30"
+    },
+    {
+      "page": 11,
+      "url": "/question-media/oficiais/famerp-2020-v1/p11.webp",
+      "sha256": "6618df7eb45dd25da0b3111c328b46d9c9b6bdc988069bb30754ee2691635f21"
+    },
+    {
+      "page": 12,
+      "url": "/question-media/oficiais/famerp-2020-v1/p12.webp",
+      "sha256": "c1aa1258167654f3215b0759363a3204a7d6e79222176b149d32a430bebf1130"
+    },
+    {
+      "page": 13,
+      "url": "/question-media/oficiais/famerp-2020-v1/p13.webp",
+      "sha256": "56075dbb9944e68e1261419b96dd21e80924f59c70b587b1b607b599ada008cd"
+    },
+    {
+      "page": 14,
+      "url": "/question-media/oficiais/famerp-2020-v1/p14.webp",
+      "sha256": "ae7c8eb9338e619f3b4f53dcfa8113b466c6fd80beff10794ffe129522d86233"
+    },
+    {
+      "page": 15,
+      "url": "/question-media/oficiais/famerp-2020-v1/p15.webp",
+      "sha256": "78f959926092e2effc3d0b04a6ed35fea6a93c9a131ae451f37c2bcb621ba708"
+    },
+    {
+      "page": 16,
+      "url": "/question-media/oficiais/famerp-2020-v1/p16.webp",
+      "sha256": "3fd5e506abf1001acf30fd0cd8461b8fdbaada232483f26834fc0cd985577483"
+    },
+    {
+      "page": 17,
+      "url": "/question-media/oficiais/famerp-2020-v1/p17.webp",
+      "sha256": "f2353cad727fafdc921ada2e9b61d659c886882bf9453dd99f8d65432056c70f"
+    },
+    {
+      "page": 18,
+      "url": "/question-media/oficiais/famerp-2020-v1/p18.webp",
+      "sha256": "547c6afc901e79828f5781f804fa2ccde3ef84c54c0c78d1df7e364cdd3a9077"
+    },
+    {
+      "page": 19,
+      "url": "/question-media/oficiais/famerp-2020-v1/p19.webp",
+      "sha256": "dd198ea6c3afe314e8767d821a41f14ca10eccf2ab33b5f44415f080cd5d8635"
+    },
+    {
+      "page": 20,
+      "url": "/question-media/oficiais/famerp-2020-v1/p20.webp",
+      "sha256": "10605561ddd7f1bad78c2bc2d4dae5e77b69fe5e402df1571521fcffb82387cf"
+    },
+    {
+      "page": 21,
+      "url": "/question-media/oficiais/famerp-2020-v1/p21.webp",
+      "sha256": "760dbfdb61dccff218600d57a0c85352c9358a5ac073ee1fdfb78a67bf60e1f7"
+    }
+  ],
+  "idPrefix": "famerp_2020_v1",
+  "sourceFile": "famerp2020_1dia_prova.pdf",
+  "totalQuestions": 80,
+  "firstNumber": 1,
+  "optionIds": "abcde",
+  "selectedNumbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80
+  ],
+  "answerKeyFormat": "vunesp",
+  "keyMarker": "FMRP1901",
+  "examSha256": "cd4805b2eb2bff5108ae352c24f6c7d526c1dbae86cff3d94ab04379e6a1046c",
+  "answerKeySha256": "81c97bee726d545e963b8a9866b125b597bdfb067eb60179496cca9654e3aa87",
+  "answerKeyTextSha256": "5b785b0e380b84a2afd3b22f13ed3c4b5d19cffbddf378147ee4b3bac94ea9db",
+  "answerKeyTextFile": "gabaritos/FAMERP/famerp-2020-v1.txt",
+  "itemsFile": "scripts/data/famerp-2020-v1-expansao.json"
+}
