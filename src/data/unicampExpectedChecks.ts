@@ -234,4 +234,128 @@ export const unicampExpectedChecks: Record<string, string[][]> = {
     ['Hipocalcemia.', 'Os três efeitos aumentam o cálcio no sangue.'],
     ['Proteína anormal desloca o equilíbrio Ca-proteína.', 'Acidose aumenta e alcalose diminui o Ca²⁺ livre, pelos ânions.'],
   ],
+
+  // 2025, 1º dia (comum)
+  disc_unicamp_2025_d1_q01: [
+    ['Avesso: identidade interior, que não se reduz à cor da pele.', 'Liga a elementos da capa ou da legenda, como a grade e o ácido.'],
+    ['Charge que critica a censura ao livro e aponta racismo.', 'Marca verbal (título) e não verbal (figura da KKK ou bandeira).'],
+  ],
+  disc_unicamp_2025_d1_q02: [
+    ['Vocativo, com exemplo.', 'Função: mostrar o tratamento desigual entre os trabalhadores.'],
+    ['Contrasta trabalho precário e emprego confortável.', 'Três elementos: diminutivos, balões, “colaborador” ou diálogo.'],
+  ],
+  disc_unicamp_2025_d1_q03: [
+    ['D. Antônia: classe senhorial, com posses e influência.', 'Lalau: agregada livre e pobre, dependente de favores.'],
+    ['Calúnia da paternidade e como foi desfeita, com os envolvidos.', 'Distância social entre o herdeiro e a agregada.'],
+  ],
+  disc_unicamp_2025_d1_q04: [
+    ['Paes: exílio voluntário, sem desejo de volta, com elemento do texto.', '“Sabiá”: desejo de voltar, com elemento do texto.'],
+    ['Em Paes, negação como ruptura ou indiferença.', 'Em “Sabiá”, negação como perda do lugar que mudou.'],
+  ],
+  disc_unicamp_2025_d1_q05: [
+    ['Identifica a rede X e o Estado brasileiro (ou o STF).', 'Vitória do O como símbolo da soberania nacional.'],
+    ['Oposição à dominação estrangeira.', 'Prefixo com sentido de negação ou ruptura.'],
+  ],
+  disc_unicamp_2025_d1_q06: [
+    ['Mancada ou supimpa como marca de idade, com justificativa.', 'Tankar como marca de grupo, com justificativa.'],
+    ['Analogia: nascem, envelhecem e morrem.', 'Quem usa gíria antiga é discriminado como ultrapassado.'],
+  ],
+  disc_unicamp_2025_d1_q07: [
+    ['Bioluminescência: luz por reação química no ser vivo.', 'Vaga-lume atrai parceiros; água-viva afasta predadores.'],
+    ['Mutualismo entre bactérias e peixes ou lulas.', 'Predação das presas atraídas pela luz.'],
+  ],
+  disc_unicamp_2025_d1_q08: [
+    ['Corpo físico e pensamento.', 'Pensamento é o essencial: “Penso, logo existo”.'],
+    ['Linguagem como fator do pensamento.', 'Requisito: usar a linguagem de forma autônoma.'],
+  ],
+  disc_unicamp_2025_d1_q09: [
+    ['Conservação da quantidade de movimento e da energia.', 'A quantidade de movimento se conserva; a energia mecânica, não, por ser inelástica.'],
+    ['Cretáceo: grandes répteis, como dinossauros.', 'Paleógeno: expansão dos mamíferos.'],
+  ],
+  disc_unicamp_2025_d1_q10: [
+    ['Identifica a UVA como a que chega à derme.', 'Faixa de 7,5 × 10¹⁴ a 9,4 × 10¹⁴ Hz.'],
+    ['Cita um impacto em organismos marinhos.', 'Descreve o mecanismo, como estresse oxidativo e menos fotossíntese.'],
+  ],
+
+  // 2025, Ciências Biológicas / Saúde
+  disc_unicamp_2025_bio_q01: [
+    ['Trabalho escravizado na economia açucareira do Nordeste.', 'Formação de quilombos como resistência, em áreas afastadas.'],
+    ['Primeiro desafio, como a demora na titulação.', 'Segundo desafio, como conflitos por terra ou racismo.'],
+  ],
+  disc_unicamp_2025_bio_q02: [
+    ['Lévy: cooperação e descentralização do poder.', 'Graham: monitoramento financeiro e rastreamento de pessoas.'],
+    ['1998: início da internet, visão otimista.', '2016: vigilância após o 11 de setembro, visão crítica.'],
+  ],
+  disc_unicamp_2025_bio_q03: [
+    ['Permutação de 4 fotos.', '24 maneiras.'],
+    ['Distância entre as paralelas: 1,5 km, por Pitágoras.', 'Caminho por B, E, F, N e C: 7,4 km.'],
+  ],
+  disc_unicamp_2025_bio_q04: [
+    ['Diferença igual a k² + 2k.', '−2 < k < 0, com c real qualquer.'],
+    ['c = 1/4 e g⁻¹(x) = x − k.', 'Soluções k e k − 1, logo k = 1013.'],
+  ],
+  disc_unicamp_2025_bio_q05: [
+    ['Resolve o sistema.', 'Senha (6, 3, 0).'],
+    ['y = 4 e x + z = 2.', '(0, 4, 2), (1, 4, 1) e (2, 4, 0).'],
+  ],
+  disc_unicamp_2025_bio_q06: [
+    ['Usa o ângulo de 60º com a altura de 110 cm.', 'DB = 220√3/3 cm.'],
+    ['Equação da parábola com vértice em H.', 'Altura máxima de 289 cm.'],
+  ],
+  disc_unicamp_2025_bio_q07: [
+    ['Fêmea precisa de sangue para maturar os ovos.', 'Calor e chuva.'],
+    ['Queda das plaquetas.', 'Plaquetas atuam na coagulação; com poucas, há risco de hemorragia.'],
+  ],
+  disc_unicamp_2025_bio_q08: [
+    ['Predadores já reconhecem e evitam aquele padrão.', 'Padrão novo exigiria novo aprendizado; a semelhança aumenta a sobrevivência.'],
+    ['Ciclo curto, com resposta rápida ao ambiente.', 'Outra razão, como ser colorida, diurna e fácil de amostrar.'],
+  ],
+  disc_unicamp_2025_bio_q09: [
+    ['Mais giberelina e menos ácido abscísico.', 'Outra resposta de cada hormônio.'],
+    ['Endosperma (ou cotilédones) e amido.', 'Quebra em açúcares usados na respiração e no crescimento.'],
+  ],
+  disc_unicamp_2025_bio_q10: [
+    ['Alterações de longo prazo em temperatura e chuva, em escala global.', 'Duas evidências das manchetes.'],
+    ['Queima de combustíveis fósseis libera CO₂.', 'Mais efeito estufa, com retenção de calor.'],
+  ],
+  disc_unicamp_2025_bio_q11: [
+    ['Respiração cutânea insuficiente, pela relação superfície/volume.', 'Falta de esqueleto que sustente e mova tanta massa.'],
+    ['Reduz a contagem de ovos.', 'Não reduz o número de vermes, logo não elimina a infecção.'],
+  ],
+  disc_unicamp_2025_bio_q12: [
+    ['Coluna vertebral e crânio.', 'Nadar faz a água passar pelas brânquias, onde há troca gasosa.'],
+    ['Predador de topo: presas sem controle e teia alterada.', 'Segundo impacto, como menos retirada de doentes ou invasoras.'],
+  ],
+  disc_unicamp_2025_bio_q13: [
+    ['Fase S: duplicação do DNA.', 'CSC reteve as células em S, com base nos dados do gráfico.'],
+    ['Primeira função da placenta, explicada.', 'Segunda função da placenta, explicada.'],
+  ],
+  disc_unicamp_2025_bio_q14: [
+    ['Vetor viral leva o gene funcional do fator de coagulação.', 'Curativo: o corpo passa a produzir o fator.'],
+    ['Filha portadora, XᴴXʰ.', 'Probabilidade de 50%, com o cruzamento.'],
+  ],
+  disc_unicamp_2025_bio_q15: [
+    ['Curva exponencial, com metade a cada 110 min.', '330 min = 3 meias-vidas: 12,5%.'],
+    ['Concorda parcialmente: a radiação precisa sair do corpo.', 'Certo que o dano aos tecidos deve ser mínimo.'],
+  ],
+  disc_unicamp_2025_bio_q16: [
+    ['Fibrocimento: calcário, silicatos e fibras; sanduíche: bauxita e petróleo.', 'Energia, CO₂ e extração agravam o efeito estufa.'],
+    ['Parâmetros: zinco por m², vida útil e ambiente.', 'Mais zinco, mais vida útil; ambiente agressivo, menos.'],
+  ],
+  disc_unicamp_2025_bio_q17: [
+    ['(NH₂)₂CO + 3/2 O₂ → CO₂ + N₂ + 2 H₂O.', '6 mol de elétrons por mol de ureia.'],
+    ['46 g de ureia por dia e 2 NH₄⁺ por ureia.', '27,6 g de NH₄⁺.'],
+  ],
+  disc_unicamp_2025_bio_q18: [
+    ['Sem irrigação com alta lotação.', 'Saldo positivo de carbono e maior produção entre as duas opções.'],
+    ['CH₄.', 'Compara a variação dos PAG: 6,75 para CH₄ e −45 para N₂O.'],
+  ],
+  disc_unicamp_2025_bio_q19: [
+    ['Razão estequiométrica H₂/CO₂ igual a 2.', 'Cerca de 4 h, com as velocidades lidas.'],
+    ['Endotérmica: a temperatura tende a diminuir.', '−3430/12 ≈ −286 kJ/mol.'],
+  ],
+  disc_unicamp_2025_bio_q20: [
+    ['Captar água do ar é mais uma interferência no ciclo.', 'Pode suprir a falta de água onde o céu é seco.'],
+    ['Atribui 1, 2 e 3 a três círculos de forma coerente.', 'Química no tratamento ou na prevenção da poluição, com exemplo.'],
+  ],
 };
