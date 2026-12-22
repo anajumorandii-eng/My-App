@@ -65,7 +65,7 @@ export const boardExamStructure: Record<string, string> = {
   'Unesp / Vunesp': '2ª fase em 2 dias, 36 questões discursivas + redação, 5h por dia (dia 1: Humanas + Natureza/Matemática; dia 2: Linguagens + redação).',
   Famerp: '2º dia: 20 questões discursivas (8 de Biologia, 6 de Química, 6 de Física) e a redação, em 4h. Cada questão vale de 0 a 4 pontos.',
   Unifesp: 'Prova II (dia 2) com 20 questões discursivas, 5 de cada: Biologia, Química, Física e Matemática, em 4h.',
-  'UFJF / PISM': 'Avaliação seriada em três módulos anuais: o Módulo III só vale para quem já fez os dois primeiros. São 2 dias, 4h por dia, cada um com 20 objetivas e 10 discursivas. Medicina faz o caderno de Saúde: 5 discursivas de Português e 5 de Biologia no 1º dia, 5 de Física e 5 de Química no 2º. Direito faz o caderno de Humanas, que ainda não está aqui. Cada discursiva vale de 0 a 5.',
+  'UFJF / PISM': 'Avaliação seriada em três módulos anuais: o Módulo III só vale para quem já fez os dois primeiros. São 2 dias, 4h por dia, cada um com 20 objetivas e 10 discursivas. Medicina faz o caderno de Saúde: 5 discursivas de Português e 5 de Biologia no 1º dia, 5 de Física e 5 de Química no 2º. Direito faz o caderno de Humanas: 4 discursivas de Português, 4 de Literatura e 2 de Sociologia no 1º dia, 4 de Geografia, 4 de História e 2 de Filosofia no 2º. As de Português são as mesmas quatro primeiras do caderno de Saúde. Cada discursiva vale de 0 a 5.',
 };
 
 export const discursiveQuestions: DiscursiveQuestion[] = [
