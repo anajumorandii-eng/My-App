@@ -25,6 +25,7 @@ import { unifesp2020Discursive } from './discursiveUnifesp2020';
 import { unifesp2019Discursive } from './discursiveUnifesp2019';
 import { unesp2026Discursive } from './discursiveUnesp2026';
 import { unesp2025Discursive } from './discursiveUnesp2025';
+import { unesp2024Discursive } from './discursiveUnesp2024';
 import { fuvest2026Discursive } from './discursiveFuvest2026';
 import { fuvest2025Discursive } from './discursiveFuvest2025';
 import { fuvest2024Discursive } from './discursiveFuvest2024';
@@ -153,42 +154,6 @@ export const discursiveQuestions: DiscursiveQuestion[] = [
     suggestedMinutes: 10,
     uncertain: true,
     note: 'Um segundo item desta questão original dependia da leitura de um gráfico de concentração de citrato e foi omitido — mantido apenas o item conceitual, verificado com boa confiança.',
-  },
-  {
-    id: 'disc_unesp_geo_2024',
-    topicId: 'geo_populacao_urbana_brasil',
-    board: 'Unesp / Vunesp',
-    year: 2024,
-    subject: 'Geografia',
-    topic: 'Demografia — crescimento populacional e bônus demográfico',
-    prompt: 'A Organização das Nações Unidas (ONU) confirmou que a Índia ultrapassou a China em tamanho de população em abril de 2023, tornando-se o país mais populoso do planeta pela primeira vez desde 1950.',
-    subItems: [
-      { letter: 'a', prompt: 'Identifique dois conceitos que tratam do crescimento de uma população, aplicáveis a esse contexto.' },
-      { letter: 'b', prompt: 'Considerando o perfil demográfico indiano, explique o que é "bônus demográfico" e cite um desafio socioeconômico que a Índia precisa administrar diante dessa condição.' },
-    ],
-    modelAnswer: [
-      'Item a: crescimento vegetativo (natalidade menos mortalidade) e bônus demográfico.',
-      'Item b: bônus demográfico é a fase da transição demográfica em que a proporção de população em idade ativa é maior que a de dependentes (crianças e idosos), reduzindo a razão de dependência e abrindo uma "janela de oportunidade" para crescimento econômico — desde que haja investimento em educação e geração de emprego. Desafio: gerar postos de trabalho suficientes para essa força de trabalho, ou preparar a estrutura previdenciária para o envelhecimento populacional futuro.',
-    ],
-    suggestedMinutes: 12,
-  },
-  {
-    id: 'disc_unesp_fis_2024',
-    topicId: 'fis_eletrostatica',
-    board: 'Unesp / Vunesp',
-    year: 2024,
-    subject: 'Física',
-    topic: 'Eletrostática e modelo atômico',
-    prompt: 'Devido ao atrito com o ar, insetos voadores podem acumular carga elétrica positiva em seu corpo enquanto voam. Uma abelha acumulou uma carga elétrica de 3,2×10⁻¹¹ C ao voar (dado: carga elementar e = 1,6×10⁻¹⁹ C).',
-    subItems: [
-      { letter: 'a', prompt: 'Calcule a diferença entre o número de prótons e de elétrons na abelha.' },
-      { letter: 'b', prompt: 'Explique, em termos do modelo atômico, por que a abelha acumula carga positiva por perda de elétrons (e não por ganho de prótons).' },
-    ],
-    modelAnswer: [
-      'Item a: n = q/e = 3,2×10⁻¹¹ / 1,6×10⁻¹⁹ ≈ 2×10⁸ prótons em excesso (elétrons a menos).',
-      'Item b: os elétrons de valência estão fracamente ligados ao átomo (mais afastados do núcleo) e podem ser removidos por atrito com relativa facilidade; os prótons estão presos no núcleo pela força nuclear forte, muito mais intensa, permanecendo estáveis e não sendo transferidos por atrito.',
-    ],
-    suggestedMinutes: 15,
   },
   {
     id: 'disc_famerp_bio_2015',
@@ -1027,6 +992,7 @@ export const discursiveQuestions: DiscursiveQuestion[] = [
   ...unifesp2019Discursive,
   ...unesp2026Discursive,
   ...unesp2025Discursive,
+  ...unesp2024Discursive,
   ...fuvest2026Discursive,
   ...fuvest2025Discursive,
   ...fuvest2024Discursive,
