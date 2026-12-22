@@ -1,0 +1,130 @@
+{
+  "board": "UNIFESP",
+  "year": 2019,
+  "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+  "version": "V1",
+  "examUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2019/1dia/unifesp2019_1dia_prova.pdf",
+  "answerKeyUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2019/1dia/unifesp2019_1dia_gabarito.pdf",
+  "excludedNumbers": [],
+  "media": [
+    {
+      "page": 2,
+      "url": "/question-media/oficiais/unifesp-2019-v1/p02.webp",
+      "sha256": "76a77ac9b26262f30777bf7a0a63553298cbe17254ed7b4d0db345ce3fcb08a5"
+    },
+    {
+      "page": 3,
+      "url": "/question-media/oficiais/unifesp-2019-v1/p03.webp",
+      "sha256": "9fccfe7c5d6ad1ff5ab3cef756744ae3e3c577c5357ea0282af699aace093328"
+    },
+    {
+      "page": 4,
+      "url": "/question-media/oficiais/unifesp-2019-v1/p04.webp",
+      "sha256": "26d0527cb7cfd6e2d6fd0efc5f2c16f17169f7bf761a5f40a7d549494194f37a"
+    },
+    {
+      "page": 5,
+      "url": "/question-media/oficiais/unifesp-2019-v1/p05.webp",
+      "sha256": "1755265915c9023e568e458d5bb8568d75100583fb156efa08e5ae3952fc44a4"
+    },
+    {
+      "page": 6,
+      "url": "/question-media/oficiais/unifesp-2019-v1/p06.webp",
+      "sha256": "54d5c01feecc1ed8a9e66df5ca73c11ac38abe2993f363e8765a3704ac7143d4"
+    },
+    {
+      "page": 7,
+      "url": "/question-media/oficiais/unifesp-2019-v1/p07.webp",
+      "sha256": "790af02c5501cbfd31817c865efc46a2abba32dca21894778001abedb76ea9c4"
+    },
+    {
+      "page": 8,
+      "url": "/question-media/oficiais/unifesp-2019-v1/p08.webp",
+      "sha256": "bcdaa552958c50fc758ee00b3626bb2b6ea3697be94801824e90dd47b8e72379"
+    },
+    {
+      "page": 9,
+      "url": "/question-media/oficiais/unifesp-2019-v1/p09.webp",
+      "sha256": "c14371f56266209e80b33a6a79809d2452902985679d6307340ceba642fe0b97"
+    },
+    {
+      "page": 10,
+      "url": "/question-media/oficiais/unifesp-2019-v1/p10.webp",
+      "sha256": "ea419de8d69b189c4b635bb9a630c0fe94d90707e57ea22b4afd88435856bb57"
+    },
+    {
+      "page": 11,
+      "url": "/question-media/oficiais/unifesp-2019-v1/p11.webp",
+      "sha256": "3719ae96124f0b80a7dbf53b79a06786328f03d7acda445913e23ad5b444a814"
+    },
+    {
+      "page": 12,
+      "url": "/question-media/oficiais/unifesp-2019-v1/p12.webp",
+      "sha256": "141ccb9a981b4c2697b62fc8df841143a62e7148a8e1d7f5e260c0f384b07326"
+    },
+    {
+      "page": 13,
+      "url": "/question-media/oficiais/unifesp-2019-v1/p13.webp",
+      "sha256": "b5f4990a0658ee763df63c786247435c1658dbcf9126931abf7f87c800024d15"
+    }
+  ],
+  "idPrefix": "unifesp_2019_v1",
+  "sourceFile": "unifesp2019_1dia_prova.pdf",
+  "totalQuestions": 45,
+  "firstNumber": 1,
+  "optionIds": "abcde",
+  "selectedNumbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45
+  ],
+  "answerKeyFormat": "vunesp",
+  "keyMarker": "UFSP1801",
+  "examSha256": "e51fe09fedd697fdbed32ef73bbb74fbda4c91526ed6babf6dce4ddfc5b883b3",
+  "answerKeySha256": "bf4390dc9319acabd0f1cf453b4e0c8e1448a1a91a44350a2d5e806fd2220fa0",
+  "answerKeyTextSha256": "32bea47aab836ea359e2d83bbd1eb283dfc54b5aca8e9ddb860cb2d6f5b87bd7",
+  "answerKeyTextFile": "gabaritos/UNIFESP/unifesp-2019-v1.txt",
+  "itemsFile": "scripts/data/unifesp-2019-v1-expansao.json"
+}
