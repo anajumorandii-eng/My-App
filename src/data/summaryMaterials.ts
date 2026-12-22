@@ -35,7 +35,7 @@ export const summaryMaterials: SummaryMaterial[] = [
   { id: 'disc_fuvest_fis_2024', subject: 'Física', topic: 'Termologia', format: 'questao-discursiva', sourceFile: 'src/data/discursiveFuvestCiencias2024.ts', board: 'Fuvest', phase: 'segunda' },
   { id: 'disc_unifesp_bio_2020', subject: 'Biologia', topic: 'Ecologia', format: 'questao-discursiva', sourceFile: 'src/data/discursiveQuestions.ts', board: 'Unifesp', phase: 'segunda', uncertain: true },
   { id: 'disc_fuvest_qui_2024', subject: 'Química', topic: 'Equilíbrio químico', format: 'questao-discursiva', sourceFile: 'src/data/discursiveFuvestCiencias2024.ts', board: 'Fuvest', phase: 'segunda' },
-  { id: 'disc_fuvest_mat_2022', subject: 'Matemática', topic: 'Probabilidade', format: 'questao-discursiva', sourceFile: 'src/data/discursiveQuestions.ts', board: 'Fuvest', phase: 'segunda', uncertain: true },
+  { id: 'disc_fuvest_mat_2022', subject: 'Matemática', topic: 'Probabilidade', format: 'questao-discursiva', sourceFile: 'src/data/discursiveFuvest2022.ts', board: 'Fuvest', phase: 'segunda' },
   { id: 'disc_unesp_geo_2024', subject: 'Geografia', topic: 'Geografia do Brasil', format: 'questao-discursiva', sourceFile: 'src/data/discursiveQuestions.ts', board: 'Unesp/Vunesp', phase: 'segunda' },
   { id: 'disc_fuvest_bio_2024', subject: 'Biologia', topic: 'Fisiologia Animal e Humana', format: 'questao-discursiva', sourceFile: 'src/data/discursiveFuvestCiencias2024.ts', board: 'Fuvest', phase: 'segunda' },
   { id: 'disc_comvest_bio_2020', subject: 'Biologia', topic: 'Evolução', format: 'questao-discursiva', sourceFile: 'src/data/discursiveQuestions.ts', board: 'Unicamp / Comvest', phase: 'segunda', uncertain: true },

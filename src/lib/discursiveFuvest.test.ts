@@ -11,6 +11,8 @@ import { fuvestCiencias2023Discursive, FUVEST_2023_CIENCIAS_IDS } from '../data/
 import { fuvestCiencias2024Discursive, FUVEST_2024_CIENCIAS_IDS } from '../data/discursiveFuvestCiencias2024.ts';
 import { fuvestCiencias2025Discursive, FUVEST_2025_CIENCIAS_IDS } from '../data/discursiveFuvestCiencias2025.ts';
 import { fuvestCiencias2026Discursive, FUVEST_2026_CIENCIAS_IDS } from '../data/discursiveFuvestCiencias2026.ts';
+import { fuvest2022Discursive, FUVEST_2022_GERAL_IDS } from '../data/discursiveFuvest2022.ts';
+import { fuvestGeralExpectedChecks } from '../data/fuvestGeralExpectedChecks.ts';
 import { fuvestCienciasExpectedChecks } from '../data/fuvestCienciasExpectedChecks.ts';
 import { fuvestExpectedChecks } from '../data/fuvestExpectedChecks.ts';
 import { discursiveMaxScore } from './discursiveScale.ts';
@@ -114,4 +116,39 @@ it('escala da nota por banca: Famerp e Unicamp 4, Fuvest 5, e nenhuma inventada 
   assert.equal(discursiveMaxScore('Fuvest'), 5);
   assert.equal(discursiveMaxScore('Unicamp / Comvest'), 4);
   assert.equal(discursiveMaxScore('Unesp / Vunesp'), null);
+});
+
+// Anos que entraram com a prova inteira: Português e as três matérias do 2º
+// dia que não estão no arquivo de Ciências.
+const gerais = [
+  [2022, FUVEST_2022_GERAL_IDS, fuvest2022Discursive],
+] as const;
+
+for (const [ano, ids, lista] of gerais)
+describe(`discursivas Fuvest ${ano} — Português, Matemática, Geografia e História`, () => {
+  const byId = new Map(discursiveQuestions.map((q) => [q.id, q]));
+
+  it('traz 10 de Português e 6 de cada uma das outras, todas no banco', () => {
+    assert.equal(new Set(ids).size, 28);
+    const n = (s: string) => ids.filter((id) => byId.get(id)?.subject === s && byId.get(id)?.year === ano).length;
+    assert.deepEqual([n('Português'), n('Matemática'), n('Geografia'), n('História')], [10, 6, 6, 6]);
+  });
+
+  it('cada item tem resposta-modelo e critérios, e as figuras existem com descrição', () => {
+    for (const q of lista) {
+      assert.equal(q.modelAnswer.length, q.subItems?.length, q.id);
+      const checks = fuvestGeralExpectedChecks[q.id];
+      assert.equal(checks?.length, q.subItems?.length, q.id);
+      for (const item of checks) assert.ok(item.length > 0 && item.every((c) => c.trim().length > 1), q.id);
+      for (const f of q.figures ?? []) {
+        assert.ok(existsSync(new URL(`../../public${new URL(f.url, 'http://x').pathname}`, import.meta.url)), f.url);
+        assert.ok(f.alt.length > 40, q.id);
+      }
+      if (/não foi reproduzid|não foram reproduzid/.test(q.note ?? '')) assert.match(q.prompt, /\[/, q.id);
+    }
+  });
+});
+
+it('os critérios das provas completas cobrem exatamente as questões delas', () => {
+  assert.deepEqual(Object.keys(fuvestGeralExpectedChecks).sort(), gerais.flatMap(([, ids]) => [...ids]).sort());
 });

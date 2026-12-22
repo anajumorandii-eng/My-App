@@ -491,6 +491,15 @@ function DiscursiveTraining() {
                 <p>{question.note}</p>
               </div>
             )}
+            {/* Recolhida: a nota diz de onde vieram enunciado e resposta, e às
+                vezes comenta a resolução. Antes só aparecia em questão incerta,
+                e o aviso de resposta sem conferência com a banca se perdia. */}
+            {!question.uncertain && question.note && (
+              <details key={question.id} className="mt-3 text-xs text-[var(--dim)]">
+                <summary className="cursor-pointer w-fit underline underline-offset-2 focus-visible:outline focus-visible:outline-2">Sobre esta questão</summary>
+                <p className="mt-1.5 leading-relaxed">{question.note}</p>
+              </details>
+            )}
             {question.sourceUrl && <p className="mt-3 text-xs text-[var(--dim)]">
               <a className="underline underline-offset-2 focus-visible:outline focus-visible:outline-2" href={question.sourceUrl} target="_blank" rel="noreferrer">Consultar fonte da questão</a>
             </p>}

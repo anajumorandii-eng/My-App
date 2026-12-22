@@ -48,6 +48,7 @@ import { fuvestCiencias2025Discursive } from './discursiveFuvestCiencias2025';
 import { fuvestCiencias2026Discursive } from './discursiveFuvestCiencias2026';
 import { fuvest2025Discursive } from './discursiveFuvest2025';
 import { fuvest2024Discursive } from './discursiveFuvest2024';
+import { fuvest2022Discursive } from './discursiveFuvest2022';
 import { fuvest2023Discursive } from './discursiveFuvest2023';
 
 export const boardExamStructure: Record<string, string> = {
@@ -59,26 +60,6 @@ export const boardExamStructure: Record<string, string> = {
 };
 
 export const discursiveQuestions: DiscursiveQuestion[] = [
-  {
-    id: 'disc_fuvest_mat_2022',
-    topicId: 'mat_dados_probabilidade',
-    board: 'Fuvest',
-    year: 2022,
-    subject: 'Matemática',
-    topic: 'Conjuntos, probabilidade e análise combinatória',
-    prompt: 'Considere o conjunto C de pontos do plano cartesiano da forma (m, n), com m e n pertencentes a {3, 4, 5, 6, 7, 8, 9}.',
-    subItems: [
-      { letter: 'a', prompt: 'Apresente todos os pontos (m, n) de C para os quais o produto m·n é maior do que 60.' },
-      { letter: 'b', prompt: 'Sorteando-se um ponto (m, n) de C, com iguais probabilidades para todos os pontos, qual é a probabilidade de que a fração m/n seja redutível (m e n possuem divisor comum além de 1)?' },
-    ],
-    modelAnswer: [
-      'Item a: os pares com produto maior que 60 são (7,9), (8,8), (8,9), (9,7), (9,8) e (9,9).',
-      'Item b: |C| = 7×7 = 49 pontos totais. É preciso contar sistematicamente os pares (m,n) com mdc(m,n) > 1 (múltiplos comuns dentro de {3,...,9}) e dividir essa contagem por 49.',
-    ],
-    suggestedMinutes: 20,
-    uncertain: true,
-    note: 'Um terceiro item desta questão original foi omitido por conflito entre fontes sobre seu enunciado exato.',
-  },
   {
     id: 'disc_comvest_bio_2020',
     topicId: 'bio_evolucao',
@@ -934,5 +915,6 @@ export const discursiveQuestions: DiscursiveQuestion[] = [
   ...fuvestCiencias2026Discursive,
   ...fuvest2025Discursive,
   ...fuvest2024Discursive,
+  ...fuvest2022Discursive,
   ...fuvest2023Discursive,
 ];

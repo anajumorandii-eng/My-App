@@ -6,8 +6,9 @@
 import { famerpExpectedChecks } from './famerpExpectedChecks';
 import { fuvestExpectedChecks } from './fuvestExpectedChecks';
 import { fuvestCienciasExpectedChecks } from './fuvestCienciasExpectedChecks';
+import { fuvestGeralExpectedChecks } from './fuvestGeralExpectedChecks';
 import { unicampExpectedChecks } from './unicampExpectedChecks';
 import { unespExpectedChecks } from './unespExpectedChecks';
 import { unifespExpectedChecks } from './unifespExpectedChecks';
 
-export const expectedChecks: Record<string, string[][]> = { ...famerpExpectedChecks, ...fuvestExpectedChecks, ...fuvestCienciasExpectedChecks, ...unifespExpectedChecks, ...unespExpectedChecks, ...unicampExpectedChecks };
+export const expectedChecks: Record<string, string[][]> = { ...famerpExpectedChecks, ...fuvestExpectedChecks, ...fuvestCienciasExpectedChecks, ...fuvestGeralExpectedChecks, ...unifespExpectedChecks, ...unespExpectedChecks, ...unicampExpectedChecks };
