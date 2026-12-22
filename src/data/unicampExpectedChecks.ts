@@ -870,4 +870,136 @@ export const unicampExpectedChecks: Record<string, string[][]> = {
     ['Curva B.', 'Capacidade e reversibilidade.'],
     ['222 kg, cerca de 22% da massa do carro.', 'Conclui que o problema é a massa.'],
   ],
+
+  // 2020, 1º dia (comum)
+  disc_unicamp_2020_d1_q01: [
+    ['Repetição de sons consonantais.', 'Exemplo do poema, como “t”.'],
+    ['“Enfie” e “cante”.', 'Livro como trabalho artístico, não ato mecânico.'],
+  ],
+  disc_unicamp_2020_d1_q02: [
+    ['Um recurso explicado, como personificação.', 'Outro recurso explicado, como rima.'],
+    ['Romantismo: infância feliz, idealizada.', 'Diário: infância marcada pela pobreza.'],
+  ],
+  disc_unicamp_2020_d1_q03: [
+    ['Duas características, como imigrante e pobre na origem.', 'Mais duas, como comerciante rico e burguês.'],
+    ['Terceira pessoa que conhece os pensamentos.', 'Discurso direto e indireto livre, com função.'],
+  ],
+  disc_unicamp_2020_d1_q04: [
+    ['Gênero: gramática e identidade.', 'Coletivos: substantivo e grupo político.'],
+    ['Ironia (ou elipse, bem justificada).', 'Explica a quebra de expectativa.'],
+  ],
+  disc_unicamp_2020_d1_q05: [
+    ['Indisciplinada: foge às regras.', 'Criativa: inventa novas funções.'],
+    ['Relaciona gambiarra às táticas.', 'Dois exemplos do texto.'],
+  ],
+  disc_unicamp_2020_d1_q06: [
+    ['Mostra a importância das culturas bantas.', 'Difunde conhecimento.'],
+    ['Critica começar pela escravidão.', 'Propõe visão descolonizada.'],
+  ],
+  disc_unicamp_2020_d1_q07: [
+    ['“Seja”: desejo.', '“É”: constatação.'],
+    ['Semelhança: miséria e racismo.', 'Diferença entre os países ou recusa.'],
+  ],
+  disc_unicamp_2020_d1_q08: [
+    ['Palavra nova.', 'Derivação sufixal com -izar.'],
+    ['Frase com a acepção 1.', 'Frase com a acepção 2.'],
+  ],
+  disc_unicamp_2020_d1_q09: [
+    ['Diversidade genética ou nitrogênio e fósforo.', 'Liga à atividade humana.'],
+    ['Termorregulação.', 'Importância para enzimas ou metabolismo.'],
+  ],
+  disc_unicamp_2020_d1_q10: [
+    ['Homenagem aos mortos nos ataques.', 'Passagem do texto, em português.'],
+    ['Impacto, como a guerra ao terror.', 'País, como o Iraque.'],
+  ],
+
+  // 2020, Ciências Biológicas / Saúde
+  disc_unicamp_2020_bio_q01: [
+    ['De sudeste para noroeste.', 'Impulsiona os navios a vela até o Brasil.'],
+    ['Exemplo de relação, como o tráfico.', 'Explica o exemplo.'],
+  ],
+  disc_unicamp_2020_bio_q02: [
+    ['CLT, de 1943.', 'Trabalho fragmentado enfraquece a organização.'],
+    ['Desindustrialização.', 'Avanço de serviços ou commodities.'],
+  ],
+  disc_unicamp_2020_bio_q03: [
+    ['Mineração.', 'Extração e separação do minério, com rejeito.'],
+    ['Desequilíbrio da teia alimentar.', 'Explica o efeito entre níveis tróficos.'],
+  ],
+  disc_unicamp_2020_bio_q04: [
+    ['Soja ou verduras.', 'Compensa a lisina e a treonina do arroz.'],
+    ['Amido vira glicose.', 'Insulina insuficiente ou ineficaz eleva a glicemia.'],
+  ],
+  disc_unicamp_2020_bio_q05: [
+    ['60/80.', '75%.'],
+    ['12,5% e 11,1%.', 'Exame 2.'],
+  ],
+  disc_unicamp_2020_bio_q06: [
+    ['sen θ = 4/5.', '10 cm².'],
+    ['Relaciona a base ou o centro ao raio.', '5√5/4 cm.'],
+  ],
+  disc_unicamp_2020_bio_q07: [
+    ['Monta a matriz C.', 'Linhas (1, −1) e (2, −2).'],
+    ['y = 2, pela PA.', '(5, 2, −1).'],
+  ],
+  disc_unicamp_2020_bio_q08: [
+    ['Critério de alinhamento correto.', 'Conclui a prova.'],
+    ['Iguala as distâncias.', 'a = 4/3.'],
+  ],
+  disc_unicamp_2020_bio_q09: [
+    ['Calcula os quatro valores.', '2 = 2.'],
+    ['Equação em sen θ.', '0 e 4/5, conferidos.'],
+  ],
+  disc_unicamp_2020_bio_q10: [
+    ['9 vértices.', '16 arestas.'],
+    ['Altura da pirâmide: 12 cm.', '2 000 cm³.'],
+  ],
+  disc_unicamp_2020_bio_q11: [
+    ['Síndrome causada pelo HIV.', 'Aumento nos homens até 29 anos, com a média em queda.'],
+    ['Produção na medula e maturação no timo.', 'Impede a integração do DNA viral.'],
+  ],
+  disc_unicamp_2020_bio_q12: [
+    ['Fuso não se forma.', 'Cromátides não se separam; DNA duplicado.'],
+    ['20.', 'Uma duplicação e duas divisões.'],
+  ],
+  disc_unicamp_2020_bio_q13: [
+    ['RNA transcrito do DNA.', 'Não informa as proteínas produzidas.'],
+    ['A no espaço, B na Terra.', 'Gravitropismo positivo da raiz.'],
+  ],
+  disc_unicamp_2020_bio_q14: [
+    ['Ingestão de alimento contaminado.', 'Medidas, como higiene e pasteurização.'],
+    ['Fezes sem o parasita.', 'Menos ovos, menos vetores.'],
+  ],
+  disc_unicamp_2020_bio_q15: [
+    ['Define evolução divergente.', 'Pata e nadadeira homólogas.'],
+    ['Uma adaptação explicada.', 'Outra adaptação explicada.'],
+  ],
+  disc_unicamp_2020_bio_q16: [
+    ['1–X e 2–Y.', 'Mais floresta, mais espécies.'],
+    ['Um serviço de regulação explicado.', 'Outro serviço de regulação explicado.'],
+  ],
+  disc_unicamp_2020_bio_q17: [
+    ['Efervescência.', 'Equação com liberação de CO₂.'],
+    ['Composto A.', 'Carboxilato e interação íon-dipolo.'],
+  ],
+  disc_unicamp_2020_bio_q18: [
+    ['Íons fosfato.', 'Íon comum desloca o equilíbrio, com equação.'],
+    ['Oxidante, como Cl₂, O₂ ou H⁺.', 'Equação e oxidação do ferro.'],
+  ],
+  disc_unicamp_2020_bio_q19: [
+    ['Preta Q1, cinza Q2.', 'Justifica pela mudança no vidro ou na pilha.'],
+    ['Pilhas: separar componentes tóxicos.', 'Plásticos: separar tipos ou perda de propriedades.'],
+  ],
+  disc_unicamp_2020_bio_q20: [
+    ['Lipídios, com exemplo.', 'Amido, com exemplo.'],
+    ['Lavagem a frio com mesmo desempenho.', 'Redução de cerca de 300 g de CO₂.'],
+  ],
+  disc_unicamp_2020_bio_q21: [
+    ['Alternativa, como o etanol.', 'Uma vantagem e uma desvantagem.'],
+    ['Uma vantagem do saco plástico.', 'Uma desvantagem.'],
+  ],
+  disc_unicamp_2020_bio_q22: [
+    ['Três processos corretos.', 'Todos os seis corretos.'],
+    ['Evaporação e dissolução.', 'Justifica pelas interações intermoleculares.'],
+  ],
 };

@@ -6,7 +6,7 @@ import { unicampExpectedChecks } from '../data/unicampExpectedChecks.ts';
 
 // A Unicamp divide a 2ª fase em cadernos: o 1º dia é comum e o 2º depende da
 // área. O id leva o caderno porque a numeração recomeça em cada um.
-const cadernos: [string, number][] = [['2027_d1', 10], ['2027_bio', 18], ['2026_d1', 10], ['2026_bio', 18], ['2025_d1', 10], ['2025_bio', 20], ['2024_d1', 10], ['2024_bio', 20], ['2023_d1', 10], ['2023_bio', 20], ['2022_d1', 10], ['2022_bio', 22], ['2021_d1', 10], ['2021_bio', 22]];
+const cadernos: [string, number][] = [['2027_d1', 10], ['2027_bio', 18], ['2026_d1', 10], ['2026_bio', 18], ['2025_d1', 10], ['2025_bio', 20], ['2024_d1', 10], ['2024_bio', 20], ['2023_d1', 10], ['2023_bio', 20], ['2022_d1', 10], ['2022_bio', 22], ['2021_d1', 10], ['2021_bio', 22], ['2020_d1', 10], ['2020_bio', 22]];
 
 for (const [caderno, total] of cadernos) describe(`discursivas Unicamp ${caderno}`, () => {
   const banco = discursiveQuestions.filter((q) => q.id.startsWith(`disc_unicamp_${caderno}_q`));
