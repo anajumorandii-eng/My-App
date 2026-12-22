@@ -28,6 +28,7 @@ import { unesp2025Discursive } from './discursiveUnesp2025';
 import { unesp2024Discursive } from './discursiveUnesp2024';
 import { unesp2020Discursive } from './discursiveUnesp2020';
 import { unesp2019Discursive } from './discursiveUnesp2019';
+import { unicamp2027Discursive } from './discursiveUnicamp2027';
 import { fuvest2026Discursive } from './discursiveFuvest2026';
 import { fuvest2025Discursive } from './discursiveFuvest2025';
 import { fuvest2024Discursive } from './discursiveFuvest2024';
@@ -35,7 +36,7 @@ import { fuvest2023Discursive } from './discursiveFuvest2023';
 
 export const boardExamStructure: Record<string, string> = {
   Fuvest: '2ª fase em 2 dias, até 4h cada. Dia 1: 10 questões de Português + Redação. Dia 2: 12 questões das disciplinas da carreira — Medicina faz Biologia, Física e Química (4 de cada); Direito faz Geografia, História e Matemática (4 de cada). Cada questão vale de 0 a 5.',
-  'Unicamp / Comvest': '2ª fase em 2 dias consecutivos, ~28 questões dissertativas + redação, até 5h por dia.',
+  'Unicamp / Comvest': '2ª fase em 2 dias, 5h por dia. Dia 1, comum: redação + 10 questões. Dia 2, por área: 18 questões — Medicina faz Ciências Biológicas / Saúde (Humanas, Matemática, Biologia e Química). Cada questão vale de 0 a 4, 2 pontos por item.',
   'Unesp / Vunesp': '2ª fase em 2 dias, 36 questões discursivas + redação, 5h por dia (dia 1: Humanas + Natureza/Matemática; dia 2: Linguagens + redação).',
   Famerp: '2º dia: 20 questões discursivas (8 de Biologia, 6 de Química, 6 de Física) e a redação, em 4h. Cada questão vale de 0 a 4 pontos.',
   Unifesp: 'Prova II (dia 2) com 20 questões discursivas, 5 de cada: Biologia, Química, Física e Matemática, em 4h.',
@@ -997,6 +998,7 @@ export const discursiveQuestions: DiscursiveQuestion[] = [
   ...unesp2024Discursive,
   ...unesp2020Discursive,
   ...unesp2019Discursive,
+  ...unicamp2027Discursive,
   ...fuvest2026Discursive,
   ...fuvest2025Discursive,
   ...fuvest2024Discursive,
