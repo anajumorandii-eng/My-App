@@ -27,6 +27,7 @@ import { unesp2026Discursive } from './discursiveUnesp2026';
 import { unesp2025Discursive } from './discursiveUnesp2025';
 import { unesp2024Discursive } from './discursiveUnesp2024';
 import { unesp2020Discursive } from './discursiveUnesp2020';
+import { unesp2019Discursive } from './discursiveUnesp2019';
 import { fuvest2026Discursive } from './discursiveFuvest2026';
 import { fuvest2025Discursive } from './discursiveFuvest2025';
 import { fuvest2024Discursive } from './discursiveFuvest2024';
@@ -995,6 +996,7 @@ export const discursiveQuestions: DiscursiveQuestion[] = [
   ...unesp2025Discursive,
   ...unesp2024Discursive,
   ...unesp2020Discursive,
+  ...unesp2019Discursive,
   ...fuvest2026Discursive,
   ...fuvest2025Discursive,
   ...fuvest2024Discursive,
