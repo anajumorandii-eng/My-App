@@ -190,4 +190,97 @@ export const fuvestCienciasExpectedChecks: Record<string, string[][]> = {
     ['Reduzido.', 'Protonada, a molécula fica mais polar e menos lipossolúvel.'],
     ['Bupivacaína.', 'Justificativa: parte apolar (cadeia carbônica) maior.'],
   ],
+  // 2024 — Biologia
+  disc_fuvest_2024_b01: [
+    ['Relação inversa: menos grãos, mais mortalidade (e vice-versa).'],
+    ['Pardais: queda a partir de 1958 e aumento depois de 1960.', 'Gafanhotos: aumento a partir de 1958 e queda depois de 1960.'],
+    ['Setas dos grãos para pardais, gafanhotos e humanos.', 'Seta dos gafanhotos para os pardais.'],
+  ],
+  disc_fuvest_2024_b02: [
+    ['Seleção natural.'],
+    ['Predação.', 'Justificativa: as claras perderam a camuflagem no fundo escurecido.'],
+    ['Curva com o pico deslocado para os fenótipos mais escuros.'],
+  ],
+  disc_fuvest_bio_2024: [
+    ['Eritrócitos, hemoglobina e hematócrito dentro da referência.'],
+    ['Leucócitos e neutrófilos acima do normal.', 'Eosinófilos, basófilos, linfócitos e monócitos abaixo do normal.'],
+    ['Toxoplasma.', 'Um sintoma da toxoplasmose (febre, dores, fadiga, gânglios inchados, alteração visual, convulsões).'],
+  ],
+  disc_fuvest_2024_b04: [
+    ['Característica dos insetos: três pares de pernas, corpo em cabeça, tórax e abdômen, ou um par de antenas.'],
+    ['Autossômica dominante.', 'Justificativa: só o homozigoto para a mutação não sente o cheiro.'],
+    ['No DNA.', 'Adenina trocada por guanina (U por C no RNAm).'],
+  ],
+  disc_fuvest_2024_b05: [
+    ['Temperada (ou subtropical).'],
+    ['Duas alterações: produção antecipada, folhas verdes por mais tempo, queda antecipada ou queda mais longa.'],
+    ['Reduz o carbono atmosférico (mais sequestro).', 'Justificativa: folhas verdes por mais tempo fazem mais fotossíntese.'],
+  ],
+  disc_fuvest_2024_b06: [
+    ['Raízes adventícias ou caule rastejante (estolonífero).'],
+    ['O feijão-da-praia é mais tolerante.', 'Justificativa: a 3% cresce bem, enquanto o maracujá quase não cresce.'],
+    ['Curva crescente do mar para o interior.'],
+  ],
+  // 2024 — Física
+  disc_fuvest_fis_2024: [
+    ['Conversão das unidades e m = d·V.', '5,5 × 10¹⁵ kg.'],
+    ['Espessura = volume ÷ área.', '0,4 m.'],
+    ['Aquecimento até 0 °C: 4 × 10⁷ J.', 'Fusão: 3 × 10⁸ J.', 'Total: 3,4 × 10⁸ J.'],
+  ],
+  disc_fuvest_2024_f02: [
+    ['Área de 1,2 × 10⁻³ m².', '120 N.'],
+    ['h = 27 m.', 'Diferença de pressão: 270 kPa.'],
+    ['Vazão de 4,8 × 10⁻⁵ m³/s.', '4 m/s.'],
+  ],
+  disc_fuvest_2024_f03: [
+    ['Não é correta.', 'Justificativa: superposição de duas ondas que se propagam em sentidos opostos.'],
+    ['L é meio comprimento de onda.', '120 cm.'],
+    ['Mesma velocidade nos dois diagramas.', '330 Hz.'],
+  ],
+  disc_fuvest_2024_f04: [
+    ['8,4 g.'],
+    ['Energia interna proporcional à temperatura: 10 000 J a 400 K.', '2500 J.'],
+    ['Primeira lei: ΔU = 9000 J.', 'Δm = 10⁻¹³ kg.'],
+  ],
+  disc_fuvest_2024_f05: [
+    ['Forças de atração, na linha dos centros e de sentidos opostos.', 'Mesmo módulo.'],
+    ['Quantidade de movimento nula: v_e/V_p = 1800.', 'Razão 1/1800.'],
+    ['Força elétrica igual à centrípeta.', 'K = k₀·e²/(2D).'],
+  ],
+  disc_fuvest_2024_f06: [
+    ['v = √(2K/m).', '2 × 10⁷ m/s.'],
+    ['F = q·v·B.', '2,56 × 10⁻¹⁷ N.'],
+    ['E = h·c/λ.', '3,6 × 10⁻¹⁹ J.'],
+  ],
+  // 2024 — Química
+  disc_fuvest_2024_q01: [
+    ['Teores: 18% na rocha e 44% no óxido.', 'Maior no P₄O₁₀.'],
+    ['P₄ + 5 O₂ + 6 H₂O → 4 H₃PO₄.', 'Número de oxidação: 0 e +5.'],
+    ['Refrigerante com 1,0 g/L, pela diluição de cinco vezes.', 'Limite de 0,7 g/L: fora do permitido.'],
+  ],
+  disc_fuvest_2024_q02: [
+    ['Curva que parte do mesmo ponto e quase não sobe.'],
+    ['Formação de 2,0 g de galactose e, portanto, 2,0 g de glicose.', '2,3 g no total.'],
+    ['Anel da glicose e anel da frutose unidos por um átomo de oxigênio.'],
+  ],
+  disc_fuvest_2024_q03: [
+    ['0,06%.'],
+    ['Menor.', 'Justificativa: a solução se dilata e a quantidade de NaCl não muda.'],
+    ['pH inicial 13.', 'pH final 12.', 'Diferença de 1 unidade.'],
+  ],
+  disc_fuvest_2024_q04: [
+    ['Ligação N–H···O.', 'Ligação N–H···N.'],
+    ['Menor que 1.', 'Justificativa: há menos produto (Hoogsteen) que reagente.'],
+    ['A adenina consome mais.', 'Justificativa: tem grupos amina; a timina só tem amidas.'],
+  ],
+  disc_fuvest_2024_q05: [
+    ['Mais O₂ desloca o equilíbrio para a direita.', 'O CO se solta da hemoglobina.'],
+    ['Não.', 'Justificativa: o sal é consumido (reduzido) na reação.'],
+    ['Volume de 48 000 L e 480 g de CO.', '2,4 h.'],
+  ],
+  disc_fuvest_qui_2024: [
+    ['Olivina.', 'Justificativa: menor razão Si:O e consumo de 4 mol de H⁺ por mol.'],
+    ['Sim.', 'O consumo de H⁺ desloca o equilíbrio para a direita e dissolve mais CO₂.'],
+    ['Anortita, olivina e albita, nessa ordem.', 'Justificativa: do maior para o menor ponto de fusão.'],
+  ],
 };
