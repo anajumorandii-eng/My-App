@@ -166,4 +166,247 @@ export const unifespExpectedChecks: Record<string, string[][]> = {
     ['Usa cos²θ = 1 – sen²θ.', 'Chega a sen θ + 1/sen θ.'],
     ['Mínimo em θ = 90°.', 'Valor 2.'],
   ],
+  // 2024
+  disc_unifesp_2024_q01: [
+    ['Produtores (autótrofos).', 'A energia vira calor, dissipa-se e não é reaproveitada.'],
+    ['PPL = 8.833 kcal/m²/ano.', 'Energia que sobra após a respiração dos produtores.', 'Fica armazenada na biomassa, disponível ao nível seguinte.'],
+  ],
+  disc_unifesp_2024_q02: [
+    ['Vírus.', 'Sem metabolismo próprio: depende da célula hospedeira para se reproduzir.'],
+    ['Transmissão pela picada da fêmea do Aedes infectada.', 'Vetor instalado em novas áreas.', 'Pessoas infectadas levam o vírus até onde há mosquito.'],
+  ],
+  disc_unifesp_2024_q03: [
+    ['Um códon.', 'Um códon determina um aminoácido, e só um aminoácido mudou.'],
+    ['Heterozigotos são mais resistentes à malária.', 'Seleção natural mantém o alelo: eles sobrevivem e se reproduzem mais.'],
+  ],
+  disc_unifesp_2024_q04: [
+    ['4 tipos de gametas.', '2ª lei de Mendel (segregação independente).'],
+    ['Giulia: AaDd.', 'Heitor: Aadd.', '3/16, incluindo a probabilidade de ser menina.'],
+  ],
+  disc_unifesp_2024_q05: [
+    ['Duas funções além do voo, como isolamento térmico e impermeabilização.'],
+    ['Só o fenótipo.', 'A dieta não altera o DNA; faltam os carotenoides que dão a cor.'],
+  ],
+  disc_unifesp_2024_q06: [
+    ['Nox +6.', 'Etapa 3.'],
+    ['CaWO₄ + 2 HCl → H₂WO₄ + CaCl₂.', '108 kg com rendimento total.', '144 kg com 75%.'],
+  ],
+  disc_unifesp_2024_q07: [
+    ['Dipolo induzido (forças de London).', 'Linear.'],
+    ['2 × 10⁻³ mol de CaCO₃.', '0,05 g de impurezas.'],
+  ],
+  disc_unifesp_2024_q08: [
+    ['C₆H₅COONa → C₆H₅COO⁻ + Na⁺.', 'O H⁺ consome OH⁻ e desloca o equilíbrio para a direita.', 'A concentração de ácido benzoico aumenta.'],
+    ['[OH⁻] = 1,0 × 10⁻⁵ mol/L.', 'pOH = 5.', 'pH = 9.'],
+  ],
+  disc_unifesp_2024_q09: [
+    ['Partícula beta.', '³⁵₁₆S → ³⁵₁₇Cl + ⁰₋₁β.'],
+    ['Isóbaros.', '4 meias-vidas.', '160 MBq.'],
+  ],
+  disc_unifesp_2024_q10: [
+    ['Éter.', '2 carbonos terciários.'],
+    ['16 pares.', 'Carbono assimétrico: o CH ligado ao oxigênio.'],
+  ],
+  disc_unifesp_2024_q11: [
+    ['40 N sobre a caixa.', 'Momentos em relação a O com T·sen 45º.', 'T = 100√2 N (cerca de 141 N).'],
+    ['40 N.', 'A força da barra (normal com atrito) equilibra o peso.'],
+  ],
+  disc_unifesp_2024_q12: [
+    ['7,5 × 10⁻⁵ m³/s.', '40 s.'],
+    ['Água cede 54.000 cal.', 'Cada cubo recebe 5.400 cal, com as três etapas.', '10 cubos.'],
+  ],
+  disc_unifesp_2024_q13: [
+    ['v = 2,0 × 10⁸ m/s.', 'i = 30º.'],
+    ['sen L = 2/3.', 'Incidência de 30º na face lateral.', 'sen r = 0,75.'],
+  ],
+  disc_unifesp_2024_q14: [
+    ['f₁ = 2 Hz.', 'y/x = 4.'],
+    ['f₂ = 2 Hz: a frequência não muda.', 'v₁/v₂ = √3.'],
+  ],
+  disc_unifesp_2024_q15: [
+    ['R_eq = 2R_B.', 'i = U/(2R_B).'],
+    ['Tórax: R_B/6.', 'Pernas em paralelo: R_B/4.', 'R_eq = 17R_B/12.'],
+  ],
+  disc_unifesp_2024_q16: [
+    ['15 m para 4 palmeiras.', '30 m para 5 palmeiras.'],
+    ['300 intervalos, sem volta no último grupo: 30 min.', '11 enchimentos: 11 min.', '41 min.'],
+  ],
+  disc_unifesp_2024_q17: [
+    ['V = (2, –2).'],
+    ['Iguala as distâncias e eleva ao quadrado.', 'x² + 2xy + y² – 16x + 16y + 64 = 0.'],
+  ],
+  disc_unifesp_2024_q18: [
+    ['VH = 3·tg θ.', 'V = 16·tg θ cm³.'],
+    ['Planificação com o quadrado e quatro triângulos.', 'Alturas das faces por Pitágoras.', 'Soma das cinco áreas em função de θ.'],
+  ],
+  disc_unifesp_2024_q19: [
+    ['Leia(12233) = 112223.', '213213.'],
+    ['resp = 3122.', 'respx = 433.', 'resultado = 1423.'],
+  ],
+  disc_unifesp_2024_q20: [
+    ['1.000 turistas.', '18%.'],
+    ['650 não italianos.', '28/65.'],
+  ],
+  // 2023
+  disc_unifesp_2023_q01: [
+    ['Fosfolipídios.', 'Caudas hidrofóbicas barram a passagem da água.'],
+    ['Fluidez da membrana.', 'Receptores que se ligam à acetilcolina.'],
+  ],
+  disc_unifesp_2023_q02: [
+    ['Solo alagado e pobre em oxigênio.', 'Captam O₂ do ar para a respiração das raízes.'],
+    ['Não têm associação com bactérias fixadoras de nitrogênio.', 'Vacúolo mais concentrado que o ambiente: a água entra por osmose.'],
+  ],
+  disc_unifesp_2023_q03: [
+    ['Sistema cardiovascular.', 'Colesterol.'],
+    ['Gráfico 2.', 'Retroalimentação negativa reduz FSH e LH.', 'Sem esses hormônios, cai a produção de espermatozoides.'],
+  ],
+  disc_unifesp_2023_q04: [
+    ['Cromossomo Y.', '46 cromossomos.'],
+    ['DNA mitocondrial.', 'Pais Aa.', '1/8 e 3/8, nas duas ordens possíveis.', '3/32.'],
+  ],
+  disc_unifesp_2023_q05: [
+    ['Competição por alimento, com queda das populações nativas.', '4º nível trófico (consumidor terciário).'],
+    ['O DNA codificante é transcrito e traduzido na proteína fluorescente.', '100%, pois todas as células vêm do zigoto por mitose.'],
+  ],
+  disc_unifesp_2023_q06: [
+    ['CO₂ com duas ligações duplas e dois pares não ligantes em cada O.', 'Linear.'],
+    ['Gás: moléculas afastadas e desordenadas.', 'Sólido: moléculas próximas e em arranjo regular.', '9 moléculas nos dois desenhos.'],
+  ],
+  disc_unifesp_2023_q07: [
+    ['HO–CH₂–CH₂–OH.', 'Álcool (diálcool).'],
+    ['440 kg com rendimento total.', 'Cerca de 489 kg com 90%.'],
+  ],
+  disc_unifesp_2023_q08: [
+    ['5,0 × 10⁻³ g/L.', 'Cerca de 3,6 × 10⁻⁵ mol/L.'],
+    ['Kps = [Ba²⁺]·[SO₄²⁻].', '1 × 10⁻⁵ mol/L.'],
+  ],
+  disc_unifesp_2023_q09: [
+    ['Cu → Cu²⁺ + 2 e⁻.', 'Elétrons do cobre para a prata.'],
+    ['–0,46 V.', 'A tensão não muda: 0,00 – (–0,46) = 0,46 V.'],
+  ],
+  disc_unifesp_2023_q10: [
+    ['Fenol.', 'Éter.'],
+    ['NaCl.', 'NH₄Cl.'],
+  ],
+  disc_unifesp_2023_q11: [
+    ['80 J após o chute.', '140 J em C.'],
+    ['Componente vertical de 10 m/s.', 'h = 5 m.', '3 s.'],
+  ],
+  disc_unifesp_2023_q12: [
+    ['Zero em AB.', '–1.200 J em CA.'],
+    ['0,25 mol.', 'P_B = 6 × 10⁵ N/m².'],
+  ],
+  disc_unifesp_2023_q13: [
+    ['700 N da pessoa.', 'Momentos em relação à borda do tanque.', '1.400 N do pino.'],
+    ['θ = 30º.', 'Imagem 0,6 m abaixo da superfície.', '2,7 m.'],
+  ],
+  disc_unifesp_2023_q14: [
+    ['v = 2 m/s.', 'λ = 8 m.', 'f = 0,25 Hz.'],
+    ['Velocidade média de 1/3 m/s.', 'Velocidade máxima de 1,5 m/s.'],
+  ],
+  disc_unifesp_2023_q15: [
+    ['110 C.', 'R₁ = 240 Ω.'],
+    ['300 W.', '2,0 A no ramo das L₂.', 'R₂ = 40 Ω.'],
+  ],
+  disc_unifesp_2023_q16: [
+    ['3,7 g de massa corporal.', '92,5 mg.'],
+    ['Iguala os totais de batimentos.', '58 anos.'],
+  ],
+  disc_unifesp_2023_q17: [
+    ['PR = 5 cm.', 'QS = 37,5 mm.'],
+    ['Catetos de 6,25 cm e 3 cm para a diagonal.', 'Área = metade do quadrado da diagonal.', 'Cerca de 24,03 cm².'],
+  ],
+  disc_unifesp_2023_q18: [
+    ['m = 1.', 'n = π/10.'],
+    ['Cristas a 4 m.', 'Comprimento de onda de 4 m.'],
+  ],
+  disc_unifesp_2023_q19: [
+    ['xy = 136,80.', '(x + 4)(y – 0,35) = 136,50.'],
+    ['Elimina y.', '7x² + 22x – 10.944 = 0.'],
+  ],
+  disc_unifesp_2023_q20: [
+    ['Caio e David: 2 modos.', '4 combinações.'],
+    ['24 combinações.', '500%.'],
+  ],
+  // 2022
+  disc_unifesp_2022_q01: [
+    ['Ser humano.', 'Picada do mosquito Culex infectado.'],
+    ['Mutualismo.', 'Sem as bactérias, o verme não se desenvolve nem se reproduz.'],
+  ],
+  disc_unifesp_2022_q02: [
+    ['Gráfico 3.', 'A lactase cai após o desmame ou a amilase sobe com o amido da ração.'],
+    ['Intestino delgado.', 'Amilase (amido em maltose).'],
+  ],
+  disc_unifesp_2022_q03: [
+    ['Testículos.', 'Anáfase I.'],
+    ['O espermatócito II ainda tem cromossomos duplicados: falta a meiose II.', 'Triploidia (euploidia), com 69 cromossomos.'],
+  ],
+  disc_unifesp_2022_q04: [
+    ['Aabb.', '2ª lei de Mendel.'],
+    ['1/2 redondos e vermelhos e 1/2 alongados e brancos.', 'Recombinantes: redondos e brancos, alongados e vermelhos.'],
+  ],
+  disc_unifesp_2022_q05: [
+    ['Referendam.', 'Grupo experimental produz mais taninos que o controle, ambos sem danos.'],
+    ['Ambos os fatores.', 'Genes permitem a produção, e o ambiente altera a quantidade.'],
+  ],
+  disc_unifesp_2022_q06: [
+    ['Etanol anidro.', 'Salmoura.'],
+    ['Tira com salmoura.', 'Menor pressão de vapor, reduzida ainda mais pelo sal.'],
+  ],
+  disc_unifesp_2022_q07: [
+    ['NH₃.', 'Nitrogênio passa de –3 a +5.'],
+    ['1,0 × 10⁵ mol de HNO₃.', '5 × 10⁶ L de O₂.', '4,34 × 10⁷ kJ liberados.'],
+  ],
+  disc_unifesp_2022_q08: [
+    ['Frasco 1: amônia.', 'Frasco 2: metano.', 'Frasco 3: dióxido de carbono.'],
+    ['O=C=O.', 'Amônia.'],
+  ],
+  disc_unifesp_2022_q09: [
+    ['2.000 g/L.', 'Cerca de 5,8 mol/kg.'],
+    ['Grupos –OH fazem ligações de hidrogênio com a água.', 'Composto molecular: não forma íons em solução.'],
+  ],
+  disc_unifesp_2022_q10: [
+    ['Amina.', 'Ácido carboxílico.'],
+    ['Etanol com todas as ligações.', 'H₂O.'],
+  ],
+  disc_unifesp_2022_q11: [
+    ['15 m/s.', '22,5 m.'],
+    ['1,2 × 10⁵ N.', '3,6 × 10⁵ N·s.'],
+  ],
+  disc_unifesp_2022_q12: [
+    ['Energia cinética de 2,0 × 10⁹ J.', 'Energia mecânica de 5,0 × 10⁹ J.'],
+    ['Trabalho do peso: –1,2 × 10⁹ J.', 'Forças de resistência: –4,2 × 10⁹ J.'],
+  ],
+  disc_unifesp_2022_q13: [
+    ['252 g.', '7.560 cal.'],
+    ['Aumento de 5,0 cm³.', '45,3 cm³ livres.'],
+  ],
+  disc_unifesp_2022_q14: [
+    ['λ = 2,0 m.', 'L = λ/4 = 0,50 m.'],
+    ['I = 10⁻⁶ W/m².', '6,0 × 10⁻¹¹ J.'],
+  ],
+  disc_unifesp_2022_q15: [
+    ['10 V.', '0,20 A.'],
+    ['0,4 Ω.', '0,025 W.'],
+  ],
+  disc_unifesp_2022_q16: [
+    ['r = 5 cm.', '25π cm².'],
+    ['Pitágoras com d e 4 – d.', 'd = 9/8 cm.', 'r = √1105/8 cm.'],
+  ],
+  disc_unifesp_2022_q17: [
+    ['Coeficiente angular 1/3.', 'x – 3y + 10 = 0.'],
+    ['Tangente da soma de α e 30º.', 'n = (40 – 10√3)/13.'],
+  ],
+  disc_unifesp_2022_q18: [
+    ['X = 1,032.', 'Y = 11,4.'],
+    ['R$ 3,81 por litro.', 'Dois casos para as moedas de R$ 1 e de 50 centavos.', '10 formas.'],
+  ],
+  disc_unifesp_2022_q19: [
+    ['N(t) = 100.000 × 0,96ᵗ.', '96.000 fios.'],
+    ['log 0,96 = –0,02.', 't = 15 anos.', '45 anos.'],
+  ],
+  disc_unifesp_2022_q20: [
+    ['Bases equiláteras.', '72√3 cm².'],
+    ['Triângulo BQM retângulo em Q.', 'BQ = 2√73 cm.', '72√73 cm².'],
+  ],
 };
