@@ -1,0 +1,240 @@
+{
+  "board": "FUVEST",
+  "year": 2021,
+  "phase": "1ª fase",
+  "version": "V",
+  "examUrl": "https://www.fuvest.br/wp-content/uploads/fuvest_2021_primeira_fase.pdf",
+  "answerKeyUrl": "https://www.fuvest.br/wp-content/uploads/fuvest_2021_primeira_fase_gabarito_v2.pdf",
+  "excludedNumbers": [],
+  "media": [
+    {
+      "page": 2,
+      "url": "/question-media/oficiais/fuvest-2021-v/p02.webp",
+      "sha256": "c6dfd744717685e3856ddb5cad6680ee4e0085ec1dd5035a63038bb80e4eef26"
+    },
+    {
+      "page": 3,
+      "url": "/question-media/oficiais/fuvest-2021-v/p03.webp",
+      "sha256": "61875fe92e1e8e69c1f5b18f349c6724933f484b3e352c012873102c52921724"
+    },
+    {
+      "page": 4,
+      "url": "/question-media/oficiais/fuvest-2021-v/p04.webp",
+      "sha256": "2b3266e14a372fcb3b1eb054da1a31668e755f54d6071b6733721a62750ab93b"
+    },
+    {
+      "page": 5,
+      "url": "/question-media/oficiais/fuvest-2021-v/p05.webp",
+      "sha256": "16dd0e2eae78531df5ee5b2da014ac6cf64fe5fbe7c2b919f8dd474d442481f1"
+    },
+    {
+      "page": 6,
+      "url": "/question-media/oficiais/fuvest-2021-v/p06.webp",
+      "sha256": "8a0e6327351a46358458a58522cd05d09ebf6bfaf968fc16a5187729e42b22be"
+    },
+    {
+      "page": 7,
+      "url": "/question-media/oficiais/fuvest-2021-v/p07.webp",
+      "sha256": "e5fd22ae91d98f4016e6b6a394f7d749bcac18b5b6ebd3fc13e4fc89e12c8d5e"
+    },
+    {
+      "page": 8,
+      "url": "/question-media/oficiais/fuvest-2021-v/p08.webp",
+      "sha256": "12c748989dfa2dc432b5d70815296e6d8224e7c7d87df99b7eabcb25c628e391"
+    },
+    {
+      "page": 9,
+      "url": "/question-media/oficiais/fuvest-2021-v/p09.webp",
+      "sha256": "67278e553c2e155cfaf5089705d50d2aeb3c15437f0bd527aeee6915fd044b20"
+    },
+    {
+      "page": 10,
+      "url": "/question-media/oficiais/fuvest-2021-v/p10.webp",
+      "sha256": "8a4c903b10c587750592a02b671cb2c2d20ca1674ec75626ff1c443f70e3edf7"
+    },
+    {
+      "page": 11,
+      "url": "/question-media/oficiais/fuvest-2021-v/p11.webp",
+      "sha256": "64e13a8c2af1e413f6157642a235b37e84199768558ac356cfb7fd1de128620b"
+    },
+    {
+      "page": 12,
+      "url": "/question-media/oficiais/fuvest-2021-v/p12.webp",
+      "sha256": "02d1f3a614d4ca3979bc5da4e9c58e4c3c63c192d5ec48fbe788a9f8a280a56e"
+    },
+    {
+      "page": 13,
+      "url": "/question-media/oficiais/fuvest-2021-v/p13.webp",
+      "sha256": "35d24d13ea59ff8758bd23ea1480401a9f0f05b988a95e227cdf16e94f0163f0"
+    },
+    {
+      "page": 14,
+      "url": "/question-media/oficiais/fuvest-2021-v/p14.webp",
+      "sha256": "cec9922b0d8cc27bdfe5e849760ab789c25dd9f2c97cb425b019e01c530053c5"
+    },
+    {
+      "page": 15,
+      "url": "/question-media/oficiais/fuvest-2021-v/p15.webp",
+      "sha256": "a15f8fc9ec90f25445911bbbab1173208e88188649169b2f6de13fbcd455e5ac"
+    },
+    {
+      "page": 16,
+      "url": "/question-media/oficiais/fuvest-2021-v/p16.webp",
+      "sha256": "4dabe768ad10973af64b32b99bd13d41fe63adab77c6de29e4bcbd946851c17a"
+    },
+    {
+      "page": 17,
+      "url": "/question-media/oficiais/fuvest-2021-v/p17.webp",
+      "sha256": "c695ea4185a87608bd699cadffd990ca205b5d83c1dfbb0887fe35d4b3520da0"
+    },
+    {
+      "page": 18,
+      "url": "/question-media/oficiais/fuvest-2021-v/p18.webp",
+      "sha256": "3185b48a3c794f4128db52c25bc6d4efb3dc2b99c52dc57a0f581c52f201b5c6"
+    },
+    {
+      "page": 19,
+      "url": "/question-media/oficiais/fuvest-2021-v/p19.webp",
+      "sha256": "56808eed16fd4ca4d35f7056a4d7fc5544240995d844053832a372b0844c99ad"
+    },
+    {
+      "page": 20,
+      "url": "/question-media/oficiais/fuvest-2021-v/p20.webp",
+      "sha256": "179f0814142d18ac2164e8236446fbd6a112d5d9db2fbbcaca37f1344a0ba6af"
+    },
+    {
+      "page": 21,
+      "url": "/question-media/oficiais/fuvest-2021-v/p21.webp",
+      "sha256": "e49103b205619da96bce48b81b42689f2915dca797dfdddd39c77104d6d2fb75"
+    },
+    {
+      "page": 22,
+      "url": "/question-media/oficiais/fuvest-2021-v/p22.webp",
+      "sha256": "198883584ec1dfd1d4bc3f542b0ad17aec9e63338885f85dc72892b613395af3"
+    },
+    {
+      "page": 23,
+      "url": "/question-media/oficiais/fuvest-2021-v/p23.webp",
+      "sha256": "94d149ba0466e6ee1e45d871893c317fcbdd48699c4b2c44fae41e4f4e23d95b"
+    },
+    {
+      "page": 24,
+      "url": "/question-media/oficiais/fuvest-2021-v/p24.webp",
+      "sha256": "2cb53db5c9f6b329fd4036b5a0c6f8da8bcd0c60ef58ce6c38a8cb85fa861d5a"
+    },
+    {
+      "page": 25,
+      "url": "/question-media/oficiais/fuvest-2021-v/p25.webp",
+      "sha256": "3294fd65ce41b765308aa0fd81a826904d54ac9f71a7e15a695984aa87587721"
+    },
+    {
+      "page": 26,
+      "url": "/question-media/oficiais/fuvest-2021-v/p26.webp",
+      "sha256": "1539d979a89549ffbf003b4f517ac9da4522f4c409d1c90841f2be1b315391d5"
+    }
+  ],
+  "idPrefix": "fuvest_2021_v",
+  "sourceFile": "fuvest_2021_primeira_fase.pdf",
+  "totalQuestions": 90,
+  "firstNumber": 1,
+  "optionIds": "abcde",
+  "selectedNumbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90
+  ],
+  "answerKeyFormat": "fuvest",
+  "keyMarker": "1ª FASE - 10/01/2021",
+  "examSha256": "c263cea2fb60468c6085a84473429a967e21c8bc37f200d6d0fff68722f7d8c3",
+  "answerKeySha256": "316b8834ad412e619f38c37d43dec4103ef4e71c87eaaaa7c600b9e849aea577",
+  "answerKeyTextSha256": "92442c6c3b3f7fbd2cf5668cdf1545361b2aa6b0e395670e75aec02d0afef06e",
+  "answerKeyTextFile": "gabaritos/FUVEST/fuvest-2021-v.txt",
+  "itemsFile": "scripts/data/fuvest-2021-v-expansao.json"
+}
