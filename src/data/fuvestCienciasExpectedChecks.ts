@@ -283,4 +283,97 @@ export const fuvestCienciasExpectedChecks: Record<string, string[][]> = {
     ['Sim.', 'O consumo de H⁺ desloca o equilíbrio para a direita e dissolve mais CO₂.'],
     ['Anortita, olivina e albita, nessa ordem.', 'Justificativa: do maior para o menor ponto de fusão.'],
   ],
+  // 2023 — Biologia
+  disc_fuvest_2023_b01: [
+    ['Mata Atlântica.'],
+    ['Característica abiótica da Amazônia (chuva, umidade ou temperatura altas, solo pobre).', 'Consequência para a biodiversidade (perda de habitat, extinção, menos diversidade genética).'],
+    ['Rondônia e Pará.', 'Ocupação desde o período colonial, a partir do litoral (madeira, cana, café, urbanização).'],
+  ],
+  disc_fuvest_2023_b02: [
+    ['O volume diminui.'],
+    ['Segmento 1.', 'Justificativa: microvilosidades aumentam a superfície de absorção.'],
+    ['Rato canguru: urina concentrada e maior proporção (alto, à direita).', 'Castor: urina diluída e menor proporção (embaixo, à esquerda).'],
+  ],
+  disc_fuvest_2023_b03: [
+    ['Uma infecção sexualmente transmissível (sífilis, gonorreia, HPV, herpes, entre outras).'],
+    ['Sangue colhido após o transplante.', 'Justificativa: os glóbulos brancos vêm da medula do doador, com a mutação.'],
+    ['Éxon (região codificadora).', 'Justificativa: a proteína fica alterada, menor e não funcional.'],
+  ],
+  disc_fuvest_2023_b04: [
+    ['Célula muscular ou célula nervosa.'],
+    ['Gráfico I: crescente, de 0% a 100% em 5 s.', 'Gráfico II: decrescente, de 100% a 0% em 12 min.'],
+    ['Processo citado: fotossíntese, respiração celular ou defesa contra herbivoria.', 'Justificativa ligada ao ganho ou ao gasto de energia.'],
+  ],
+  disc_fuvest_2023_b05: [
+    ['Frutas.'],
+    ['Amido na África Subsaariana (IV).', 'Consequência: obesidade, alteração da glicemia ou diabetes.'],
+    ['Primeiro grupo: produto e impacto ambiental.', 'Segundo grupo: produto e impacto ambiental.'],
+  ],
+  disc_fuvest_2023_b06: [
+    ['Corpo mole (manto ou massa visceral).'],
+    ['Fator biótico com causa: competição pela espécie invasora ou predação excessiva pela pesca.', 'Fator abiótico com causa: menor salinidade pelas chuvas ou sedimentos trazidos pelo rio.'],
+    ['Risco: ingerir contaminantes acumulados pela filtração.', 'Prevenção: cozimento, depuração, monitoramento ou saneamento.'],
+  ],
+  // 2023 — Física
+  disc_fuvest_2023_f01: [
+    ['Potência das TVs: 4,5 × 10⁸ W.', '3%.'],
+    ['Conservação de energia: v = √(2gh).', '20 m/s.'],
+    ['Leitura do pico: 180 V.', '4,5 A.'],
+  ],
+  disc_fuvest_2023_f02: [
+    ['Raio 1 refletido passa pelo foco.', 'Raio 2 refletido segue paralelo ao eixo.'],
+    ['Equação dos espelhos: D_I = D·d/(D − d).', 'A = d/(D − d).'],
+    ['Aumento do James Webb: 2d/(D − 2d).', 'Razão: 2(D − d)/(D − 2d).'],
+  ],
+  disc_fuvest_2023_f03: [
+    ['Afunda.', 'Justificativa: densidade do conjunto de 1,125 kg/L, maior que a da água.'],
+    ['p = p₀ + ρgh.', '10 m.'],
+    ['Temperaturas em kelvin: 280 K e 300 K.', 'Razão 3,0.'],
+  ],
+  disc_fuvest_2023_f04: [
+    ['Mesma tensão: P inversamente proporcional a R.', 'P₁/P₂ = ρ₂/ρ₁.'],
+    ['I₁ = I·ρ₂/(ρ₁ + ρ₂).', 'I₂ = I·ρ₁/(ρ₁ + ρ₂).'],
+    ['I₁ = I/5 e I₂ = 4I/5, com campos opostos em C.', 'B = 3μ₀I/(5πd).'],
+  ],
+  disc_fuvest_2023_f05: [
+    ['3 × 10⁻³ m.'],
+    ['Observador se aproxima: fator (300 + 30)/300.', '1,1 × 10⁵ Hz.'],
+    ['Duas etapas: carro como observador e depois como fonte.', '60 m/s.'],
+  ],
+  disc_fuvest_2023_f06: [
+    ['T_máx = D/v.', '1 s.'],
+    ['Colidem os carros de 1 a 5.', '100 m.'],
+    ['T_máx entre T₄ = 1,0 s e T₃ = 1,6 s.', 'De 12,5 m/s a 20 m/s.'],
+  ],
+  // 2023 — Química
+  disc_fuvest_2023_q01: [
+    ['Clara: hidrogênio; escura: carbono.'],
+    ['Lewis do etino, com ligação tripla.', 'Não apresenta isomeria.'],
+    ['Molécula B.', 'Três halogênios.'],
+  ],
+  disc_fuvest_2023_q02: [
+    ['Menor.'],
+    ['Menor.', 'Justificativa: o grafite é menos denso, com menos massa no mesmo volume.'],
+    ['11 g de gelo seco.', '6,15 atm.'],
+  ],
+  disc_fuvest_2023_q03: [
+    ['Ureia com dois anéis cicloexila: C₆H₁₁–NH–CO–NH–C₆H₁₁.'],
+    ['EDC: íon-dipolo.', 'DCC: dipolo-dipolo e London.'],
+    ['2 × 10⁻⁴ mol de peptídeo e 7 × 10⁻³ mol de N.', '3,5 × 10⁻³ mol de sulfato de amônio.'],
+  ],
+  disc_fuvest_2023_q04: [
+    ['Metano.'],
+    ['2 H₂O → 2 H₂ + O₂.', 'Argumento: não usa combustível fóssil, usa energia solar.'],
+    ['Proporção de 1 metano para 1 ureia: 1,6 × 10⁶ t de metano.', '3,2 × 10⁶ t de gás natural.'],
+  ],
+  disc_fuvest_2023_q05: [
+    ['0 antes e +1 depois.'],
+    ['2 Al + 3 Ag₂S → 2 Al³⁺ + 6 Ag + 3 S²⁻.', '+0,97 V.'],
+    ['Não contribui.', 'Potencial de −3,56 V: reação não espontânea.'],
+  ],
+  disc_fuvest_2023_q06: [
+    ['Curva decrescente.'],
+    ['Maior.', 'Justificativa: menos proteína consome menos Cu²⁺.'],
+    ['2,5 × 10⁻⁴ mol de Cu²⁺.', '0,025 mol/L.'],
+  ],
 };
