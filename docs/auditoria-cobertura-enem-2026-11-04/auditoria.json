@@ -10,7 +10,7 @@
   "inputs": {
     "bank": {
       "path": "public/questions.json",
-      "sha256": "fcf88655015cee79aa7a76f13f3cbe99ee9f40f886911ee948e335542815d842"
+      "sha256": "140d7337c00264e58acd20b7474ec7dd168286851ee544bbeb82c787b60c52cc"
     },
     "manifest": {
       "path": "scripts/data/enem-completo-2018-2025/manifest.json",
