@@ -482,4 +482,128 @@ export const unicampExpectedChecks: Record<string, string[][]> = {
     ['Material seco inflama e propaga o fogo com facilidade.', 'Combustível, comburente e calor, com os papéis.'],
     ['Fermentação é a causa; combustão, a consequência.', 'Função dos sensores de umidade, CO₂ e temperatura.'],
   ],
+
+  // 2023, 1º dia (comum)
+  disc_unicamp_2023_d1_q01: [
+    ['Conserva elementos do quadro e altera outros.', 'Cita elementos, como celulares no lugar das espadas.'],
+    ['Transcreve “Daí pra frente não consigo pensar no quadro...”.', 'Tecnologia que desorienta reaparece nos celulares.'],
+  ],
+  disc_unicamp_2023_d1_q02: [
+    ['Bordão: frase repetida em muitos contextos.', '“Isso” pode retomar qualquer situação.'],
+    ['Visão positiva (conforta) e negativa (esconde sentimentos).', 'O “não” entre parênteses no título antecipa as duas.'],
+  ],
+  disc_unicamp_2023_d1_q03: [
+    ['Esplendor x sepultura e amor x língua rude e dolorosa.', 'Língua ambivalente, com vida e perda.'],
+    ['Identifica um elo, como “flor do Lácio” ou Camões.', 'Explica a mudança de sentido, do solene ao popular.'],
+  ],
+  disc_unicamp_2023_d1_q04: [
+    ['Enumeração.', 'Acúmulo de objetos destruídos cria a ruína total.'],
+    ['Incêndio do colégio.', 'Fim de uma educação autoritária, ligada à ordem do Império.'],
+  ],
+  disc_unicamp_2023_d1_q05: [
+    ['Imagem 1: arquitetura, com barras que impedem deitar.', 'Imagem 2: discurso que culpa quem doa.'],
+    ['Primeira pessoa, na voz do catador, com situação de preconceito.', 'De 40 a 50 palavras, sem copiar a matéria.'],
+  ],
+  disc_unicamp_2023_d1_q06: [
+    ['Termo politicamente correto imposto sem consulta.', 'Problemas e preconceito continuaram.'],
+    ['Concorda com a autora e relata uma situação de preconceito.', 'De 40 a 50 palavras, sem copiar o texto.'],
+  ],
+  disc_unicamp_2023_d1_q07: [
+    ['Futuro sustentável e sociedade mais justa.', 'Não libera substâncias nem altera a vacina.'],
+    ['Diferença de 3,5 kW.', 'Consumo menor com material reciclado.'],
+  ],
+  disc_unicamp_2023_d1_q08: [
+    ['Elevação do nível do mar; furacões.', 'Placa nega a mudança climática, mas está submersa por ela.'],
+    ['Baixa pressão e água do mar quente.', 'Uma medida individual e uma coletiva do texto.'],
+  ],
+  disc_unicamp_2023_d1_q09: [
+    ['Exame de sangue (perfil lipídico); fígado.', 'HDL retira colesterol; LDL leva aos tecidos.'],
+    ['Menos gordura e açúcar.', 'LDL acima do limite e IMC de obesidade grau I.'],
+  ],
+  disc_unicamp_2023_d1_q10: [
+    ['Local A.', 'Potência varia com o cubo da velocidade.'],
+    ['Ordem: mortalidade, perda de habitat, poluição sonora.', 'Explica o impacto de cada uma.'],
+  ],
+
+  // 2023, Ciências Biológicas / Saúde
+  disc_unicamp_2023_bio_q01: [
+    ['Área lateral de 3 m².', 'R$ 60,00.'],
+    ['Planifica o cilindro e usa a diagonal.', '√10 m.'],
+  ],
+  disc_unicamp_2023_bio_q02: [
+    ['Substitui p = q = 1.', '(3/2, −1/2, 2).'],
+    ['Reduz a duas equações equivalentes.', 'p = 1/3 e q = 10/9.'],
+  ],
+  disc_unicamp_2023_bio_q03: [
+    ['Substitui π/4.', '−√2.'],
+    ['Chega a uma equação do 2º grau em sen x e descarta −3/2.', 'π/6 e 5π/6.'],
+  ],
+  disc_unicamp_2023_bio_q04: [
+    ['Coeficientes angulares diferentes.', '5/6.'],
+    ['Iguala as duas equações.', '(−1, 1).'],
+  ],
+  disc_unicamp_2023_bio_q05: [
+    ['b = 1/10 (ou reduz a 1/10 duas vezes).', '50 000 bactérias.'],
+    ['10^(−3t) = 1/2.', '0,1 minuto (6 s).'],
+  ],
+  disc_unicamp_2023_bio_q06: [
+    ['Soma 9 e soma dos quadrados 49.', '8 cm².'],
+    ['Separa os casos a > 1, a < 1 e a = 1.', '(√5 − 1)/2 < a < (1 + √5)/2.'],
+  ],
+  disc_unicamp_2023_bio_q07: [
+    ['Aspecto econômico comum.', 'Aspecto cultural comum.'],
+    ['Sul no alto: afirma a América Latina diante do Norte.', 'Releitura destaca povos indígenas e diversidade.'],
+  ],
+  disc_unicamp_2023_bio_q08: [
+    ['Fome incomoda governos e o orgulho nacional.', 'Questão moral e política, com base nos textos.'],
+    ['Um aspecto histórico e um social.', 'Queda até 2013 e aumento até 2020.'],
+  ],
+  disc_unicamp_2023_bio_q09: [
+    ['Exibição para reprodução ou regulação térmica.', 'Liga a estrutura à sobrevivência ou à reprodução.'],
+    ['Continentes unidos que se separaram.', 'Mesmos fósseis no Araripe e na África.'],
+  ],
+  disc_unicamp_2023_bio_q10: [
+    ['Dois termos, como epiderme e suor.', 'Justifica a relação de cada um com a pele.'],
+    ['Vitamina D aumenta a absorção de cálcio.', 'Raquitismo ou osteoporose.'],
+  ],
+  disc_unicamp_2023_bio_q11: [
+    ['Impermeabilização protege solo e água do chorume.', 'Cobertura do lixo reduz vetores de doenças.'],
+    ['Metano, usado para gerar energia.', 'Decomposição anaeróbia.'],
+  ],
+  disc_unicamp_2023_bio_q12: [
+    ['I anfíbio e III réptil.', 'II mamífero e IV ave.'],
+    ['Não há mistura de sangue: mais O₂ para os tecidos.', 'Metabolismo alto e endotermia.'],
+  ],
+  disc_unicamp_2023_bio_q13: [
+    ['Fototropismo positivo, com auxina no lado sombreado.', 'Sem ápice, falta auxina e a raiz cresce menos.'],
+    ['Fim da dominância apical.', 'Menor razão auxina/citocinina nas gemas laterais.'],
+  ],
+  disc_unicamp_2023_bio_q14: [
+    ['Desnaturação separa as fitas; primers se ligam no anelamento.', 'A polimerase forma as novas fitas na extensão.'],
+    ['EEV, por entrar mais rápido e em maior proporção.', 'IMV por lise; EEV por exocitose.'],
+  ],
+  disc_unicamp_2023_bio_q15: [
+    ['CaO + H₂O → Ca(OH)₂ e Ca(OH)₂ + CO₂ → CaCO₃ + H₂O.', 'Carbonato de cálcio, pouco solúvel.'],
+    ['Três equilíbrios com carbonato, fosfato e sulfato.', 'Ácido do carbonato com maior pKa, por ser o mais fraco.'],
+  ],
+  disc_unicamp_2023_bio_q16: [
+    ['Transformar plástico em combustível.', 'Quebra catalítica das cadeias, com Ru, em solvente.'],
+    ['20 bar (ou 30).', 'Sem fração pesada e com mais de 80% de leves.'],
+  ],
+  disc_unicamp_2023_bio_q17: [
+    ['Concorda parcialmente.', 'Compara proteína e cálcio, muito menores no soro.'],
+    ['Usa a média ponderada 60/40.', 'Erros em proteína, gordura e cálcio.'],
+  ],
+  disc_unicamp_2023_bio_q18: [
+    ['Benefício de cada uma das três ações.', 'Propõe e justifica uma nova ação.'],
+    ['Queimadas e desmatamento como fogo e machado.', 'Associa atividades a CO₂, CH₄ e NO₂.'],
+  ],
+  disc_unicamp_2023_bio_q19: [
+    ['Só Van der Waals em N501; também ligação de hidrogênio em Y501.', 'Interação mais forte com o receptor, mais contágio.'],
+    ['Ligação peptídica, com representação.', 'Ligação de hidrogênio ou Van der Waals com a lisina, com representação.'],
+  ],
+  disc_unicamp_2023_bio_q20: [
+    ['Maior massa molar: menor Kp e reaplicação mais tardia.', 'Mais hidrofóbico: maior Kp e reaplicação mais cedo.'],
+    ['Absorção direta por olhos, vias aéreas e boca.', 'Descarte contamina a água, que é ingerida.'],
+  ],
 };
