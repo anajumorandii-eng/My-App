@@ -118,4 +118,120 @@ export const unicampExpectedChecks: Record<string, string[][]> = {
     ['Etanol 3, biodiesel 4, biogás 2, calor 1 e gás de síntese 5.'],
     ['Cana, com 6,57 t contra 2,2 t de etanol por hectare.', 'O milho tem 71% de amido, que vira açúcar fermentável.'],
   ],
+
+  // 2026, 1º dia (comum)
+  disc_unicamp_2026_d1_q01: [
+    ['Composição: dois nomes simples ligados por de/do, com exemplo e tradução.', 'Sentido figurado do composto, que esconde o significado de quem é de fora.'],
+    ['Primeira característica do português, com exemplo da frase.', 'Segunda característica, com exemplo da frase.'],
+  ],
+  disc_unicamp_2026_d1_q02: [
+    ['Momento de medo e momento de alívio, com o reconhecimento de outra mulher.', 'Recursos não verbais (postura, olhar, vulto) e verbais (balão e legenda).'],
+    ['Decompõe gine- + necro- + política e dá o sentido.', 'Liga ao medo da violência masculina nos dois textos.'],
+  ],
+  disc_unicamp_2026_d1_q03: [
+    ['Gonzaga: família tradicional e de prestígio, pelos retratos condecorados.', 'Machado: homem negro, descendente de escravizados, pelo medo do açoite.'],
+    ['Percepção de Gonzaga (apego ao passado ou conciliação), com episódio.', 'Percepção de Machado (crítica ou pessimismo), com episódio.'],
+  ],
+  disc_unicamp_2026_d1_q04: [
+    ['Reconta um episódio concreto do conto.', 'Reconta um segundo episódio e liga os dois à vivência da mulher negra.'],
+    ['Ponto de vista de Ana, com trecho sobre o que ela percebe.', 'Ponto de vista de quem a rodeia, com trecho sobre o olhar deles.'],
+  ],
+  disc_unicamp_2026_d1_q05: [
+    ['Cita duas características, como brabeza, raiva ou garras.', 'Explica que são traços de pessoa ou ser vivo dados ao rio.'],
+    ['Contrasta o tom literário do I com o informativo do II.', 'Liga clareza e objetividade à função da notícia.'],
+  ],
+  disc_unicamp_2026_d1_q06: [
+    ['Dois-pontos.', 'Relação de especificação ou detalhamento de “empreendedora”.'],
+    ['Orações coordenadas enumeram ações independentes.', 'O acúmulo dá ritmo acelerado, como o “corre”.'],
+  ],
+  disc_unicamp_2026_d1_q07: [
+    ['Professores: classificaram os alunos com base em notas estimadas.', 'Algoritmo: atribuiu as notas finais.'],
+    ['Viés que vê a solução computacional como superior ou neutra.', 'Autoridades confiaram mais no algoritmo do que nos professores.'],
+  ],
+  disc_unicamp_2026_d1_q08: [
+    ['Massa de 6 000 kg a partir dos 10 m.', 'Empuxo igual ao peso: 6 × 10⁴ N.'],
+    ['Mal-estar por saber pouco e liberdade de ser iniciante.', 'Metáfora da pequena cidade flutuante, explicada.'],
+  ],
+  disc_unicamp_2026_d1_q09: [
+    ['Primeira forma de degradação, explicada.', 'Segunda forma de degradação, explicada.'],
+    ['Positivo: mais jovens chegam ao mar e podem se reproduzir.', 'Negativo: altera teias alimentares ou outras populações.'],
+  ],
+  disc_unicamp_2026_d1_q10: [
+    ['Saturada só com ligações simples; insaturada com dupla C=C.', 'Estrutura genérica de cada uma, com o grupo éster ou a cadeia.'],
+    ['“Alto em” é concentração, e a dieta tem outras fontes de gordura.', 'Duas funções da gordura no organismo.'],
+  ],
+
+  // 2026, Ciências Biológicas / Saúde
+  disc_unicamp_2026_bio_q01: [
+    ['A Potosí, B Madri, C Istambul, D Calicute e E Manila.', 'Manila liga América e Ásia sem passar pela Europa, com exemplo da mudança.'],
+    ['Metais da América financiaram Europa e Oriente, com exploração.', 'Primeira rede de trocas entre os continentes.'],
+  ],
+  disc_unicamp_2026_bio_q02: [
+    ['Primeiro sofrimento psíquico, explicado no contexto escolar.', 'Segundo sofrimento psíquico, explicado no contexto escolar.'],
+    ['Descreve alta até 2019, queda em 2020–2021 e recorde depois de 2022.', 'Relaciona a polarização e discursos de ódio, pandemia e volta às aulas.'],
+  ],
+  disc_unicamp_2026_bio_q03: [
+    ['Retorno de 8/3 na ComBet e de 3/2 na BetCamp.', 'Conclui que a ComBet paga mais.'],
+    ['Retorno total de R$ 990 para R$ 1.000 apostados.', 'Prejuízo de R$ 10.'],
+  ],
+  disc_unicamp_2026_bio_q04: [
+    ['PQ = x²/4 + 1.', 'PA² = (x²/4 + 1)², logo PA = PQ.'],
+    ['Impõe AQ = PQ, ou usa o ângulo de 60º.', 'P = (±2√3, 3).'],
+  ],
+  disc_unicamp_2026_bio_q05: [
+    ['Raio menor 65 m e dois triângulos equiláteros.', 'Área 4 225√3/2 m².'],
+    ['Raio maior 130 m e arcos de 60º e 120º.', 'Perímetro 520π/3 m.'],
+  ],
+  disc_unicamp_2026_bio_q06: [
+    ['Calcula os logaritmos e monta x + y/2 = 1 e x + 2y = 0.', 'x = 4/3 e y = −2/3.'],
+    ['Determinante nulo, com mudança de base.', 'b = d ou b = 1/d.'],
+  ],
+  disc_unicamp_2026_bio_q07: [
+    ['Dendritos recebem e axônio conduz o impulso.', 'Estrutural: forma e ramos; funcional: reorganização das sinapses.'],
+    ['Primeira função da saliva, explicada.', 'Segunda função da saliva, explicada.'],
+  ],
+  disc_unicamp_2026_bio_q08: [
+    ['1 evaporação, 2 transpiração, 3 condensação e 4 precipitação.'],
+    ['Raízes absorvem e folhas liberam vapor pela transpiração.', 'Estômato.'],
+  ],
+  disc_unicamp_2026_bio_q09: [
+    ['Nitrogênio reduz a submersa; Lemna reduz as algas e favorece a submersa.', 'Explica pela disputa por luz.'],
+    ['Cita dois organismos e a competição por luz.', 'Classifica como interespecífica e desarmônica.'],
+  ],
+  disc_unicamp_2026_bio_q10: [
+    ['Facultativas no delgado e obrigatórias no grosso.', 'Justifica com respiração aeróbia, anaeróbia e fermentação.'],
+    ['Suco pancreático e sua função.', 'Bile e a emulsificação das gorduras.'],
+  ],
+  disc_unicamp_2026_bio_q11: [
+    ['Macho: atrai fêmeas, mas fica exposto a predadores.', 'Fêmea: camuflagem no cuidado com ovos e filhotes.'],
+    ['Discorda e dá a primeira justificativa (sem meta, acaso ou deriva).', 'Segunda justificativa, como a dependência do ambiente.'],
+  ],
+  disc_unicamp_2026_bio_q12: [
+    ['Aumento do ferro no endosperma, a parte consumida.', 'DNA recombinante e Agrobacterium como vetor do gene.'],
+    ['Hemácia.', 'Transporte de O₂ e de parte do CO₂.'],
+  ],
+  disc_unicamp_2026_bio_q13: [
+    ['Tradução interrompida e proteína não funcional.', 'Pais heterozigotos, com um alelo normal suficiente.'],
+    ['Degradação de aminoácidos e proteínas.', 'Vira ureia no fígado e sai na urina pelos rins.'],
+  ],
+  disc_unicamp_2026_bio_q14: [
+    ['Equação balanceada: 9 mol de gases por mol de RDX.', 'V ≈ 1 100 m³.'],
+    ['Duas razões para o dano antes do uso.', 'Duas razões para a insegurança alimentar.'],
+  ],
+  disc_unicamp_2026_bio_q15: [
+    ['Nonanal oxidado a ácido nonanoico, com equação.', 'Aldeído reposto e consumido; ácido se acumula.'],
+    ['(i) Odores levam o mosquito ao alvo; só calor não basta.', '(ii) Mais odores, maior atração.'],
+  ],
+  disc_unicamp_2026_bio_q16: [
+    ['Equações balanceadas das duas combustões.', 'Compara 12,5 e 3 (ou 3,5 e 2,1) e indica o octano.'],
+    ['54 L da nova gasolina e 6 L sem etanol.', 'Mais 8,57 L tratados: total de cerca de 62,6 L.'],
+  ],
+  disc_unicamp_2026_bio_q17: [
+    ['Descontaminar a água por método eletroquímico, com produtos simples.', 'Nomeia PFOA e PFOS.'],
+    ['Carvão positivo: ponta aniônica na superfície, interação eletrostática.', 'Carvão neutro: cadeia fluorada na superfície, van der Waals.'],
+  ],
+  disc_unicamp_2026_bio_q18: [
+    ['Hipocalcemia.', 'Os três efeitos aumentam o cálcio no sangue.'],
+    ['Proteína anormal desloca o equilíbrio Ca-proteína.', 'Acidose aumenta e alcalose diminui o Ca²⁺ livre, pelos ânions.'],
+  ],
 };
