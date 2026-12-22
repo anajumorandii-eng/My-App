@@ -1,0 +1,85 @@
+{
+  "board": "UNIFESP",
+  "year": 2021,
+  "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+  "version": "V1",
+  "examUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2021/1dia/unifesp2021_1dia_prova.pdf",
+  "answerKeyUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2021/1dia/unifesp2021_1dia_gabarito.pdf",
+  "excludedNumbers": [],
+  "media": [
+    {
+      "page": 3,
+      "url": "/question-media/oficiais/unifesp-2021-v1/p03.webp",
+      "sha256": "747623170204720232274d2518de734ac7a654ec410bab4bc42f42091ebc9fbb"
+    },
+    {
+      "page": 4,
+      "url": "/question-media/oficiais/unifesp-2021-v1/p04.webp",
+      "sha256": "1c603a45253b2bf4d9c7854940e0a99678ae59b6ce8bd1cf4f7137e06b73493a"
+    },
+    {
+      "page": 5,
+      "url": "/question-media/oficiais/unifesp-2021-v1/p05.webp",
+      "sha256": "8c06898ae73a6335719dcc1786eb66ac8c92d2d6b5490bf15388302721ade71f"
+    },
+    {
+      "page": 6,
+      "url": "/question-media/oficiais/unifesp-2021-v1/p06.webp",
+      "sha256": "0c6089470f30d32baa66904ec5bb867a1a51beca6b6da2e2c47ae304d311bd22"
+    },
+    {
+      "page": 7,
+      "url": "/question-media/oficiais/unifesp-2021-v1/p07.webp",
+      "sha256": "4186ed0dfc4572ad1d32c8dde3f9d644c8560caabcff957c3aecbc5675807bae"
+    },
+    {
+      "page": 8,
+      "url": "/question-media/oficiais/unifesp-2021-v1/p08.webp",
+      "sha256": "7f187593e8ce8cefc403ebf1a9f2ebc3dbb1ce7c9fc5d089bd7692a6712509ec"
+    },
+    {
+      "page": 9,
+      "url": "/question-media/oficiais/unifesp-2021-v1/p09.webp",
+      "sha256": "42d333be783873905a1a861abdec37e92577d87e67c233f1ffae6a0d8099d8e7"
+    }
+  ],
+  "idPrefix": "unifesp_2021_v1",
+  "sourceFile": "unifesp2021_1dia_prova.pdf",
+  "totalQuestions": 25,
+  "firstNumber": 1,
+  "optionIds": "abcde",
+  "selectedNumbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25
+  ],
+  "answerKeyFormat": "vunesp",
+  "keyMarker": "UFSP2001",
+  "examSha256": "c323ccd3af863527fa1ed005422015d39f318b4165ef52309818dc895c426915",
+  "answerKeySha256": "3ff984248c9b6237f5e7e157ce51d827ff94a809e475b6f8887c26e2e2154a86",
+  "answerKeyTextSha256": "771b40c47eb7c53f4a8ee22c90b8347300734ca197f84a63f355d393d8b2c549",
+  "answerKeyTextFile": "gabaritos/UNIFESP/unifesp-2021-v1.txt",
+  "itemsFile": "scripts/data/unifesp-2021-v1-expansao.json"
+}

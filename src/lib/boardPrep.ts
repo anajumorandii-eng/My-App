@@ -148,7 +148,7 @@ export interface PriorityChapter extends ChapterOccurrence {
 }
 
 export interface BoardPriorities {
-  /** Anos considerados na trilha (na Famerp, só os cinco mais recentes), do mais recente ao mais antigo. */
+  /** Anos considerados na trilha (na Famerp e na Unifesp, só os cinco mais recentes), do mais recente ao mais antigo. */
   years: number[];
   /** Mínimo de anos para ★ e ★★ nessa banca. */
   oneStar: number;
@@ -195,10 +195,12 @@ export function boardChapterOccurrences(questions: Question[], board: string): {
 // Bancas cuja trilha olha só as provas mais recentes. A teoria da Famerp foi
 // escrita para os capítulos que as provas de 2022 a 2026 destacam: importar a
 // 2021 como sexto ano subia o corte para 4 de 6 e tirava 12 capítulos da
-// trilha, deixando teoria escrita sem capítulo. Unesp e UFMS não entram: a
-// trilha delas, e a teoria da UFMS, já foram feitas com todos os anos.
+// trilha, deixando teoria escrita sem capítulo. A Unifesp tem o mesmo caso:
+// com a 2021, "Machado de Assis" saía da trilha e a teoria escrita ficava
+// órfã. Unesp e UFMS não entram: a trilha delas, e a teoria da UFMS, já foram
+// feitas com todos os anos.
 // As questões antigas continuam no banco, no treino e nos simulados.
-const PRIORITY_WINDOW: Partial<Record<string, number>> = { FAMERP: 5 };
+const PRIORITY_WINDOW: Partial<Record<string, number>> = { FAMERP: 5, UNIFESP: 5 };
 
 export function boardPriorities(questions: Question[], board: string): BoardPriorities {
   const window = PRIORITY_WINDOW[canonicalExamBoard(board)];

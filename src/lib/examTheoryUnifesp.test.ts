@@ -10,7 +10,9 @@ import type { ChapterTheory } from '../data/examTheory/types.ts';
 import { medicineEssayGuides } from '../data/vunespMedicineEssayGuide.ts';
 
 const bank = JSON.parse(readFileSync(new URL('../../public/questions.json', import.meta.url), 'utf8')) as Question[];
-const priorityKeys = boardPriorities(bank, 'UNIFESP').chapters.map((c) => `${c.topicId}::${c.chapter}`);
+const priority = boardPriorities(bank, 'UNIFESP');
+// A trilha olha só os cinco anos mais recentes (PRIORITY_WINDOW); a teoria cita as questões desses anos.
+const priorityKeys = priority.chapters.map((c) => `${c.topicId}::${c.chapter}`);
 
 function mathOf(text: string): string[] {
   return [...text.matchAll(/\$\$([\s\S]+?)\$\$|\$([^$\n]+?)\$/g)].map((m) => m[1] ?? m[2]);
@@ -47,7 +49,7 @@ describe('teoria da Unifesp: 1º dia', () => {
   it('os tipos de cobrança citam questões reais do capítulo e cobrem todas', () => {
     for (const [key, patterns] of Object.entries(unifespPatterns)) {
       const [topicId, chapter] = key.split('::');
-      const real = bank.filter((q) => q.examSource?.board === 'UNIFESP' && q.topicId === topicId && q.chapter === chapter && q.examSource.questionNumber)
+      const real = bank.filter((q) => q.examSource?.board === 'UNIFESP' && q.topicId === topicId && q.chapter === chapter && q.examSource.questionNumber && priority.years.includes(q.examSource.year!))
         .map((q) => `${q.examSource!.year} q${q.examSource!.questionNumber}`);
       const cited = patterns.flatMap((p) => p.questions);
       for (const c of cited) assert.ok(real.includes(c), `${key}: ${c} não é questão deste capítulo`);

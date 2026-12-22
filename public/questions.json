@@ -392321,5 +392321,1334 @@
       "questionNumber": 80
     },
     "explanation": "Gabarito oficial: E · FAMERP 2019 · V1 · questão 80.\n\nConceito e pré-requisitos\nInversa de matriz diagonal.\n\nResolução por etapas\n1. Identificar dados: M = [[−1, 0], [0, 2]] é diagonal: a inversa é a diagonal dos inversos, [[−1, 0], [0, 1/2]].\n2. Escolher a estratégia: Logo x = −1, y = 0, z = 0 e w = 1/2: x + y + z + w = −1/2 (E).\n3. Aplicar o conceito: Confere: M·M⁻¹ = [[1, 0], [0, 1]].\n4. Justificar: D (1/2) esquece o sinal do −1; B e C trocam elementos.\n5. Conferir: Alternativa E.\n\nPadrão de cobrança e pegadinha\nInverter o sinal em vez do valor, tomando −1/2 em w.\n\nRevisão ativa — responda sem consultar\n1. Como se inverte uma matriz diagonal?\n2. Qual é o inverso de −1?\n\nTransferência — Exercício autoral: calcule det M e det M⁻¹.\nCritérios de resposta:\n• det M = −2; det M⁻¹ = −1/2.\n• São inversos."
+  },
+  {
+    "id": "unifesp_2021_v1_q01",
+    "topicId": "por_texto",
+    "subject": "Português",
+    "chapter": "Leitura de Textos Cômicos",
+    "prompt": "Examine o cartum de Caitlin Cass, publicado no Instagram da revista The New Yorker em 10.03.2019.\n\n[Cartum: numa casa antiga, uma mulher de vestido longo segura uma vela acesa, já baixa, diante de uma jovem que entra pela porta.]\n“You said you’d be home at half a candle.”\n\nDepreende-se do cartum que a moça",
+    "options": [
+      {
+        "id": "a",
+        "text": "saiu escondida, deixando uma vela acesa no quarto para fingir que estava estudando."
+      },
+      {
+        "id": "b",
+        "text": "chegou tarde em casa, descumprindo o horário que havia combinado com a mãe."
+      },
+      {
+        "id": "c",
+        "text": "voltou para casa, pois havia esquecido a vela do seu quarto acesa."
+      },
+      {
+        "id": "d",
+        "text": "pretendia sair de casa sem levar uma vela, desrespeitando a recomendação da mãe."
+      },
+      {
+        "id": "e",
+        "text": "disse à mãe que ia sair só para comprar lâmpadas, mas acabou voltando para casa sem elas."
+      }
+    ],
+    "correctOptionId": "b",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 3,
+        "url": "/question-media/oficiais/unifesp-2021-v1/p03.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "unifesp2021_1dia_prova.pdf",
+      "page": 3,
+      "questionNumber": 1
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2021,
+      "sourceUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2021/1dia/unifesp2021_1dia_prova.pdf",
+      "answerKeyUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2021/1dia/unifesp2021_1dia_gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 1
+    },
+    "explanation": "Gabarito oficial: B · UNIFESP 2021 · V1 · questão 1.\n\nConceito e pré-requisitos\nInferência em cartum.\n\nResolução por etapas\n1. Identificar dados: A legenda “You said you’d be home at half a candle” (“Você disse que estaria em casa em meia vela”) troca a hora do relógio pela medida de uma vela que queima.\n2. Escolher a estratégia: Na época retratada, sem relógio à mão, o tempo se media pelo quanto a vela consumia. A mãe segura a vela já gasta e cobra a filha que chega: ela voltou depois do combinado (B).\n3. Aplicar o conceito: A, C, D e E inventam fatos que o cartum não mostra (fuga, vela esquecida, saída sem vela, compra de lâmpadas).\n4. Justificar: O humor está em transpor a bronca moderna do “você disse que voltaria às dez” para uma unidade de tempo antiga.\n5. Conferir: Alternativa B.\n\nPadrão de cobrança e pegadinha\nLer a vela como objeto da história, e não como medida de tempo.\n\nRevisão ativa — responda sem consultar\n1. Que unidade de tempo a legenda usa?\n2. Quem segura a vela e por quê?\n\nTransferência — Exercício autoral: que outro instrumento antigo poderia gerar o mesmo efeito?\nCritérios de resposta:\n• A ampulheta: “você disse que voltaria em duas ampulhetas”.\n• Medida de tempo física."
+  },
+  {
+    "id": "unifesp_2021_v1_q02",
+    "topicId": "por_lit_modernismo",
+    "subject": "Português",
+    "chapter": "Carlos Drummond de Andrade",
+    "prompt": "Leia o conto de Carlos Drummond de Andrade para responder às questões de 02 a 06.\n\nO entendimento dos contos\n\n— Agora você vai me contar uma história de amor — disse o rapaz à moça. — Quero ouvir uma história de amor em que entrem caravelas, pedras preciosas e satélites artificiais.\n\n— Pois não — respondeu a moça, que acabara de concluir o mestrado de contador de histórias, e estava com a imaginação na ponta da língua. — Era uma vez um país onde só havia água, eram águas e mais águas, e o governo como tudo mais se fazia em embarcações atracadas ou em movimento, conforme o tempo. Osmundo mantinha uma grande indústria de barcos, mas não era feliz, porque Sertória, objeto dos seus sonhos, se recusava a casar com ele. Osmundo ofereceu-lhe um belo navio embandeirado, que ela recusou. Só aceitaria uma frota de dez caravelas, para si e para seus familiares.\n\nOra, ninguém sabia fazer caravelas, era um tipo de embarcação há muito fora de uso. Osmundo apresentou um mau produto, que Sertória não aceitou, enumerando os defeitos, a começar pelas velas latinas, que de latinas não tinham um centavo. Osmundo, desesperado, pensou em afogar-se, o que fez sem êxito, pois desceu no fundo das águas e lá encontrou um cofre cheio de esmeraldas, topázios, rubis, diamantes e o mais que você imagina. Voltou à tona para oferecê-lo à rígida Sertória, que virou o rosto. Nada a fazer, pensou Osmundo; vou transformar-me em satélite artificial. Mas os satélites artificiais ainda não tinham sido inventados. Continuou humilde satélite de Sertória, que ultimamente passeava de uma lancha para outra, levando-o preso a um cordão de seda, com a inscrição “Amor imortal”. Acabou.\n\n— Mas que significa isso? — perguntou o moço, insatisfeito. — Não entendi nada.\n\n— Nem eu — respondeu a moça —, mas os contos devem ser contados, e não entendidos; exatamente como a vida.\n(Contos plausíveis, 2012.)\n\nNo texto, a moça",
+    "options": [
+      {
+        "id": "a",
+        "text": "finge não entender o próprio conto para perturbar o rapaz."
+      },
+      {
+        "id": "b",
+        "text": "sugere que a vida, como a maioria dos contos, dificilmente termina bem."
+      },
+      {
+        "id": "c",
+        "text": "sugere que dificilmente o sentido da vida possa caber em um conto."
+      },
+      {
+        "id": "d",
+        "text": "acredita que a vida precisa ser decifrada, como a maioria dos contos."
+      },
+      {
+        "id": "e",
+        "text": "acredita que os contos, como a vida, prescindem de explicação."
+      }
+    ],
+    "correctOptionId": "e",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 3,
+        "url": "/question-media/oficiais/unifesp-2021-v1/p03.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "unifesp2021_1dia_prova.pdf",
+      "page": 3,
+      "questionNumber": 2
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2021,
+      "sourceUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2021/1dia/unifesp2021_1dia_prova.pdf",
+      "answerKeyUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2021/1dia/unifesp2021_1dia_gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 2
+    },
+    "explanation": "Gabarito oficial: E · UNIFESP 2021 · V1 · questão 2.\n\nConceito e pré-requisitos\nInterpretação do desfecho.\n\nResolução por etapas\n1. Identificar dados: O rapaz não entende a história; a moça confessa que também não, e conclui: “os contos devem ser contados, e não entendidos; exatamente como a vida”.\n2. Escolher a estratégia: Ela iguala contos e vida: nenhum dos dois precisa de explicação para valer. Alternativa E (“prescindem de explicação”).\n3. Aplicar o conceito: A: ela não finge, admite. B: não fala de final feliz. C e D invertem a ideia, sugerindo que a vida precisaria de decifração ou não caberia num conto.\n4. Justificar: “Prescindir” é dispensar.\n5. Conferir: Alternativa E.\n\nPadrão de cobrança e pegadinha\nConfundir “prescindir” (dispensar) com “precisar”.\n\nRevisão ativa — responda sem consultar\n1. O que a moça diz sobre os contos?\n2. Qual é a comparação com a vida?\n\nTransferência — Exercício autoral: que efeito o desfecho tem sobre o leitor?\nCritérios de resposta:\n• Frustra a expectativa de sentido e transforma a falta dele em tema.\n• Metalinguagem irônica."
+  },
+  {
+    "id": "unifesp_2021_v1_q03",
+    "topicId": "por_lit_modernismo",
+    "subject": "Português",
+    "chapter": "Carlos Drummond de Andrade",
+    "prompt": "Leia o conto de Carlos Drummond de Andrade para responder às questões de 02 a 06.\n\nO entendimento dos contos\n\n— Agora você vai me contar uma história de amor — disse o rapaz à moça. — Quero ouvir uma história de amor em que entrem caravelas, pedras preciosas e satélites artificiais.\n\n— Pois não — respondeu a moça, que acabara de concluir o mestrado de contador de histórias, e estava com a imaginação na ponta da língua. — Era uma vez um país onde só havia água, eram águas e mais águas, e o governo como tudo mais se fazia em embarcações atracadas ou em movimento, conforme o tempo. Osmundo mantinha uma grande indústria de barcos, mas não era feliz, porque Sertória, objeto dos seus sonhos, se recusava a casar com ele. Osmundo ofereceu-lhe um belo navio embandeirado, que ela recusou. Só aceitaria uma frota de dez caravelas, para si e para seus familiares.\n\nOra, ninguém sabia fazer caravelas, era um tipo de embarcação há muito fora de uso. Osmundo apresentou um mau produto, que Sertória não aceitou, enumerando os defeitos, a começar pelas velas latinas, que de latinas não tinham um centavo. Osmundo, desesperado, pensou em afogar-se, o que fez sem êxito, pois desceu no fundo das águas e lá encontrou um cofre cheio de esmeraldas, topázios, rubis, diamantes e o mais que você imagina. Voltou à tona para oferecê-lo à rígida Sertória, que virou o rosto. Nada a fazer, pensou Osmundo; vou transformar-me em satélite artificial. Mas os satélites artificiais ainda não tinham sido inventados. Continuou humilde satélite de Sertória, que ultimamente passeava de uma lancha para outra, levando-o preso a um cordão de seda, com a inscrição “Amor imortal”. Acabou.\n\n— Mas que significa isso? — perguntou o moço, insatisfeito. — Não entendi nada.\n\n— Nem eu — respondeu a moça —, mas os contos devem ser contados, e não entendidos; exatamente como a vida.\n(Contos plausíveis, 2012.)\n\nEm sua história, a moça incorre em contradição ao tratar",
+    "options": [
+      {
+        "id": "a",
+        "text": "das caravelas."
+      },
+      {
+        "id": "b",
+        "text": "da recusa de Sertória em se casar."
+      },
+      {
+        "id": "c",
+        "text": "da tentativa de suicídio de Osmundo."
+      },
+      {
+        "id": "d",
+        "text": "dos satélites artificiais."
+      },
+      {
+        "id": "e",
+        "text": "das pedras preciosas."
+      }
+    ],
+    "correctOptionId": "d",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 3,
+        "url": "/question-media/oficiais/unifesp-2021-v1/p03.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "unifesp2021_1dia_prova.pdf",
+      "page": 3,
+      "questionNumber": 3
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2021,
+      "sourceUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2021/1dia/unifesp2021_1dia_prova.pdf",
+      "answerKeyUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2021/1dia/unifesp2021_1dia_gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 3
+    },
+    "explanation": "Gabarito oficial: D · UNIFESP 2021 · V1 · questão 3.\n\nConceito e pré-requisitos\nCoerência interna da narrativa.\n\nResolução por etapas\n1. Identificar dados: Osmundo decide virar satélite artificial, mas o texto diz que “os satélites artificiais ainda não tinham sido inventados”.\n2. Escolher a estratégia: Mesmo assim, ele “continuou humilde satélite de Sertória”: a história usa e nega o elemento ao mesmo tempo. A contradição está nos satélites (D).\n3. Aplicar o conceito: As caravelas existiam, apenas fora de uso; a recusa, o afogamento e as pedras seguem a lógica fantástica sem se negar.\n4. Justificar: “Satélite de Sertória” passa a ser figurado: ele gira em volta dela.\n5. Conferir: Alternativa D.\n\nPadrão de cobrança e pegadinha\nVer contradição nas caravelas, que só estavam em desuso.\n\nRevisão ativa — responda sem consultar\n1. O que se diz sobre os satélites?\n2. Como Osmundo termina?\n\nTransferência — Exercício autoral: que sentido figurado tem “satélite” no final?\nCritérios de resposta:\n• Quem vive em torno de outra pessoa, dependente dela.\n• Ele vira acompanhante preso a um cordão."
+  },
+  {
+    "id": "unifesp_2021_v1_q04",
+    "topicId": "por_lit_modernismo",
+    "subject": "Português",
+    "chapter": "Carlos Drummond de Andrade",
+    "prompt": "Leia o conto de Carlos Drummond de Andrade para responder às questões de 02 a 06.\n\nO entendimento dos contos\n\n— Agora você vai me contar uma história de amor — disse o rapaz à moça. — Quero ouvir uma história de amor em que entrem caravelas, pedras preciosas e satélites artificiais.\n\n— Pois não — respondeu a moça, que acabara de concluir o mestrado de contador de histórias, e estava com a imaginação na ponta da língua. — Era uma vez um país onde só havia água, eram águas e mais águas, e o governo como tudo mais se fazia em embarcações atracadas ou em movimento, conforme o tempo. Osmundo mantinha uma grande indústria de barcos, mas não era feliz, porque Sertória, objeto dos seus sonhos, se recusava a casar com ele. Osmundo ofereceu-lhe um belo navio embandeirado, que ela recusou. Só aceitaria uma frota de dez caravelas, para si e para seus familiares.\n\nOra, ninguém sabia fazer caravelas, era um tipo de embarcação há muito fora de uso. Osmundo apresentou um mau produto, que Sertória não aceitou, enumerando os defeitos, a começar pelas velas latinas, que de latinas não tinham um centavo. Osmundo, desesperado, pensou em afogar-se, o que fez sem êxito, pois desceu no fundo das águas e lá encontrou um cofre cheio de esmeraldas, topázios, rubis, diamantes e o mais que você imagina. Voltou à tona para oferecê-lo à rígida Sertória, que virou o rosto. Nada a fazer, pensou Osmundo; vou transformar-me em satélite artificial. Mas os satélites artificiais ainda não tinham sido inventados. Continuou humilde satélite de Sertória, que ultimamente passeava de uma lancha para outra, levando-o preso a um cordão de seda, com a inscrição “Amor imortal”. Acabou.\n\n— Mas que significa isso? — perguntou o moço, insatisfeito. — Não entendi nada.\n\n— Nem eu — respondeu a moça —, mas os contos devem ser contados, e não entendidos; exatamente como a vida.\n(Contos plausíveis, 2012.)\n\nO título do conto antecipa seu caráter",
+    "options": [
+      {
+        "id": "a",
+        "text": "melancólico."
+      },
+      {
+        "id": "b",
+        "text": "fantástico."
+      },
+      {
+        "id": "c",
+        "text": "ambíguo."
+      },
+      {
+        "id": "d",
+        "text": "satírico."
+      },
+      {
+        "id": "e",
+        "text": "metalinguístico."
+      }
+    ],
+    "correctOptionId": "e",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 3,
+        "url": "/question-media/oficiais/unifesp-2021-v1/p03.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "unifesp2021_1dia_prova.pdf",
+      "page": 3,
+      "questionNumber": 4
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2021,
+      "sourceUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2021/1dia/unifesp2021_1dia_prova.pdf",
+      "answerKeyUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2021/1dia/unifesp2021_1dia_gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 4
+    },
+    "explanation": "Gabarito oficial: E · UNIFESP 2021 · V1 · questão 4.\n\nConceito e pré-requisitos\nMetalinguagem.\n\nResolução por etapas\n1. Identificar dados: “O entendimento dos contos” anuncia uma reflexão sobre os próprios contos, e não sobre um fato narrado.\n2. Escolher a estratégia: É o que o texto faz: uma moça formada em “contar histórias” narra um conto, e a conversa final discute se contos devem ser entendidos. Linguagem que fala de si: metalinguístico (E).\n3. Aplicar o conceito: Há elementos fantásticos e ironia, mas o título antecipa o tema do texto sobre o texto, não o tom melancólico, fantástico, ambíguo ou satírico.\n4. Justificar: O conto inteiro é emoldurado por um diálogo sobre narrar.\n5. Conferir: Alternativa E.\n\nPadrão de cobrança e pegadinha\nMarcar “fantástico” pelos acontecimentos do conto interno.\n\nRevisão ativa — responda sem consultar\n1. De que trata o título?\n2. Sobre o que conversam os personagens no fim?\n\nTransferência — Exercício autoral: dê outro exemplo de metalinguagem literária.\nCritérios de resposta:\n• Um poema que fala sobre escrever poemas, como “Procura da poesia”, de Drummond.\n• O código falando do código."
+  },
+  {
+    "id": "unifesp_2021_v1_q05",
+    "topicId": "por_norma_culta",
+    "subject": "Português",
+    "chapter": "Variação Linguística",
+    "prompt": "Leia o conto de Carlos Drummond de Andrade para responder às questões de 02 a 06.\n\nO entendimento dos contos\n\n— Agora você vai me contar uma história de amor — disse o rapaz à moça. — Quero ouvir uma história de amor em que entrem caravelas, pedras preciosas e satélites artificiais.\n\n— Pois não — respondeu a moça, que acabara de concluir o mestrado de contador de histórias, e estava com a imaginação na ponta da língua. — Era uma vez um país onde só havia água, eram águas e mais águas, e o governo como tudo mais se fazia em embarcações atracadas ou em movimento, conforme o tempo. Osmundo mantinha uma grande indústria de barcos, mas não era feliz, porque Sertória, objeto dos seus sonhos, se recusava a casar com ele. Osmundo ofereceu-lhe um belo navio embandeirado, que ela recusou. Só aceitaria uma frota de dez caravelas, para si e para seus familiares.\n\nOra, ninguém sabia fazer caravelas, era um tipo de embarcação há muito fora de uso. Osmundo apresentou um mau produto, que Sertória não aceitou, enumerando os defeitos, a começar pelas velas latinas, que de latinas não tinham um centavo. Osmundo, desesperado, pensou em afogar-se, o que fez sem êxito, pois desceu no fundo das águas e lá encontrou um cofre cheio de esmeraldas, topázios, rubis, diamantes e o mais que você imagina. Voltou à tona para oferecê-lo à rígida Sertória, que virou o rosto. Nada a fazer, pensou Osmundo; vou transformar-me em satélite artificial. Mas os satélites artificiais ainda não tinham sido inventados. Continuou humilde satélite de Sertória, que ultimamente passeava de uma lancha para outra, levando-o preso a um cordão de seda, com a inscrição “Amor imortal”. Acabou.\n\n— Mas que significa isso? — perguntou o moço, insatisfeito. — Não entendi nada.\n\n— Nem eu — respondeu a moça —, mas os contos devem ser contados, e não entendidos; exatamente como a vida.\n(Contos plausíveis, 2012.)\n\nObserva-se o emprego de expressão própria da linguagem coloquial no trecho",
+    "options": [
+      {
+        "id": "a",
+        "text": "“Só aceitaria uma frota de dez caravelas, para si e para seus familiares” (2º parágrafo)."
+      },
+      {
+        "id": "b",
+        "text": "“Sertória não aceitou, enumerando os defeitos, a começar pelas velas latinas, que de latinas não tinham um centavo” (3º parágrafo)."
+      },
+      {
+        "id": "c",
+        "text": "“Era uma vez um país onde só havia água, eram águas e mais águas” (2º parágrafo)."
+      },
+      {
+        "id": "d",
+        "text": "“Osmundo mantinha uma grande indústria de barcos, mas não era feliz, porque Sertória, objeto dos seus sonhos, se recusava a casar com ele” (2º parágrafo)."
+      },
+      {
+        "id": "e",
+        "text": "“Osmundo, desesperado, pensou em afogar-se, o que fez sem êxito” (3º parágrafo)."
+      }
+    ],
+    "correctOptionId": "b",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 4,
+        "url": "/question-media/oficiais/unifesp-2021-v1/p04.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "unifesp2021_1dia_prova.pdf",
+      "page": 4,
+      "questionNumber": 5
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2021,
+      "sourceUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2021/1dia/unifesp2021_1dia_prova.pdf",
+      "answerKeyUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2021/1dia/unifesp2021_1dia_gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 5
+    },
+    "explanation": "Gabarito oficial: B · UNIFESP 2021 · V1 · questão 5.\n\nConceito e pré-requisitos\nLinguagem coloquial.\n\nResolução por etapas\n1. Identificar dados: “Não ter um centavo de” é expressão do uso informal, que significa não ter nada de algo.\n2. Escolher a estratégia: Em “velas latinas, que de latinas não tinham um centavo”, a moça diz que as velas não tinham nada de latinas, com a expressão popular (B).\n3. Aplicar o conceito: As outras alternativas usam construções da língua padrão: “era uma vez” é fórmula de conto, não coloquialismo; “sem êxito” é formal.\n4. Justificar: O coloquialismo ajuda no tom de conversa da narradora.\n5. Conferir: Alternativa B.\n\nPadrão de cobrança e pegadinha\nMarcar C por achar “era uma vez” coloquial.\n\nRevisão ativa — responda sem consultar\n1. Que expressão vem do falar cotidiano?\n2. O que ela significa?\n\nTransferência — Exercício autoral: reescreva o trecho em registro formal.\nCritérios de resposta:\n• “velas latinas, que nada tinham de latinas”.\n• Sem a expressão popular."
+  },
+  {
+    "id": "unifesp_2021_v1_q06",
+    "topicId": "por_norma_culta",
+    "subject": "Português",
+    "chapter": "Tipos de Discurso",
+    "prompt": "Leia o conto de Carlos Drummond de Andrade para responder às questões de 02 a 06.\n\nO entendimento dos contos\n\n— Agora você vai me contar uma história de amor — disse o rapaz à moça. — Quero ouvir uma história de amor em que entrem caravelas, pedras preciosas e satélites artificiais.\n\n— Pois não — respondeu a moça, que acabara de concluir o mestrado de contador de histórias, e estava com a imaginação na ponta da língua. — Era uma vez um país onde só havia água, eram águas e mais águas, e o governo como tudo mais se fazia em embarcações atracadas ou em movimento, conforme o tempo. Osmundo mantinha uma grande indústria de barcos, mas não era feliz, porque Sertória, objeto dos seus sonhos, se recusava a casar com ele. Osmundo ofereceu-lhe um belo navio embandeirado, que ela recusou. Só aceitaria uma frota de dez caravelas, para si e para seus familiares.\n\nOra, ninguém sabia fazer caravelas, era um tipo de embarcação há muito fora de uso. Osmundo apresentou um mau produto, que Sertória não aceitou, enumerando os defeitos, a começar pelas velas latinas, que de latinas não tinham um centavo. Osmundo, desesperado, pensou em afogar-se, o que fez sem êxito, pois desceu no fundo das águas e lá encontrou um cofre cheio de esmeraldas, topázios, rubis, diamantes e o mais que você imagina. Voltou à tona para oferecê-lo à rígida Sertória, que virou o rosto. Nada a fazer, pensou Osmundo; vou transformar-me em satélite artificial. Mas os satélites artificiais ainda não tinham sido inventados. Continuou humilde satélite de Sertória, que ultimamente passeava de uma lancha para outra, levando-o preso a um cordão de seda, com a inscrição “Amor imortal”. Acabou.\n\n— Mas que significa isso? — perguntou o moço, insatisfeito. — Não entendi nada.\n\n— Nem eu — respondeu a moça —, mas os contos devem ser contados, e não entendidos; exatamente como a vida.\n(Contos plausíveis, 2012.)\n\n“— Agora você vai me contar uma história de amor — disse o rapaz à moça. — Quero ouvir uma história de amor em que entrem caravelas, pedras preciosas e satélites artificiais.” (1º parágrafo)\n[Palavras sublinhadas: Quero; entrem.]\n\nAo se transpor esse trecho para o discurso indireto, os termos sublinhados assumem, respectivamente, as seguintes formas:",
+    "options": [
+      {
+        "id": "a",
+        "text": "“quis” e “entravam”."
+      },
+      {
+        "id": "b",
+        "text": "“queria” e “entravam”."
+      },
+      {
+        "id": "c",
+        "text": "“quis” e “entrassem”."
+      },
+      {
+        "id": "d",
+        "text": "“queria” e “entrassem”."
+      },
+      {
+        "id": "e",
+        "text": "“quisera” e “entraram”."
+      }
+    ],
+    "correctOptionId": "d",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 4,
+        "url": "/question-media/oficiais/unifesp-2021-v1/p04.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "unifesp2021_1dia_prova.pdf",
+      "page": 4,
+      "questionNumber": 6
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2021,
+      "sourceUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2021/1dia/unifesp2021_1dia_prova.pdf",
+      "answerKeyUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2021/1dia/unifesp2021_1dia_gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 6
+    },
+    "explanation": "Gabarito oficial: D · UNIFESP 2021 · V1 · questão 6.\n\nConceito e pré-requisitos\nCorrelação de tempos.\n\nResolução por etapas\n1. Identificar dados: No discurso indireto, a fala passa a ser relatada pelo narrador no passado: “o rapaz disse que...”.\n2. Escolher a estratégia: O presente do indicativo “quero” recua para o pretérito imperfeito: “queria”. O presente do subjuntivo “entrem” recua para o imperfeito do subjuntivo: “entrassem”. Fica: disse que queria ouvir uma história em que entrassem caravelas (D).\n3. Aplicar o conceito: “Quis” (A, C) é pretérito perfeito, que muda o aspecto; “entravam” (A, B) sai do subjuntivo; E usa mais-que-perfeito.\n4. Justificar: O subjuntivo se mantém porque a oração exprime desejo, não fato.\n5. Conferir: Alternativa D.\n\nPadrão de cobrança e pegadinha\nPassar o subjuntivo para o indicativo.\n\nRevisão ativa — responda sem consultar\n1. Para que tempo vai o presente do indicativo?\n2. E o presente do subjuntivo?\n\nTransferência — Exercício autoral: transponha “Quero que venhas”.\nCritérios de resposta:\n• Disse que queria que viesse.\n• Mesmo recuo."
+  },
+  {
+    "id": "unifesp_2021_v1_q07",
+    "topicId": "por_texto",
+    "subject": "Português",
+    "chapter": "Os Dois Níveis da Leitura",
+    "prompt": "Para responder às questões de 07 a 10, leia o trecho do livro O oráculo da noite, do neurocientista Sidarta Ribeiro.\n\nA palavra sonho, do latim somnium, significa muitas coisas diferentes, todas vivenciadas durante a vigília, e não durante o sono. Realizei “o sonho da minha vida”, “meu sonho de consumo” são frases usadas cotidianamente pelas pessoas para dizer que pretendem ou conseguiram alcançar algo. Todo mundo tem um sonho, no sentido de plano futuro. Todo mundo deseja algo que não tem. Por que será que o sonho, fenômeno normalmente noturno que tanto pode evocar o prazer quanto o medo, é justamente a palavra usada para designar tudo aquilo que se quer ter?\n\nO repertório publicitário contemporâneo não tem dúvidas de que o sonho é a força motriz de nossos comportamentos. Desejo é o sinônimo mais preciso da palavra “sonho”. [...] Na área de desembarque de um aeroporto nos Estados Unidos, uma foto enorme de um casal belo e sorridente, velejando num mar caribenho em dia ensolarado, sob a frase enigmática: “Aonde seus sonhos o levarão?”, embaixo o logotipo da empresa de cartão de crédito. Deduz‑se do anúncio que os sonhos são como veleiros, capazes de levar‑nos a lugares idílicos, perfeitos, altamente… desejáveis. As equações “sonho é igual a desejo que é igual a dinheiro” têm como variável oculta a liberdade de ir, ser e principalmente ter, liberdade que até os mais miseráveis podem experimentar no mundo de regras frouxas do sonho noturno, mas que no sonho diurno é privilégio apenas dos detentores de um mágico cartão plástico.\n\nA rotina do trabalho diário e a falta de tempo para dormir e sonhar, que acometem a maioria dos trabalhadores, são cruciais para o mal‑estar da civilização contemporânea. É gritante o contraste entre a relevância motivacional do sonho e sua banalização no mundo industrial globalizado. [...] A indústria da saúde do sono, um setor que cresce aceleradamente, tem valor estimado entre 30 bilhões e 40 bilhões de dólares. Mesmo assim a insônia impera. Se o tempo é sempre escasso, se despertamos diariamente com o toque insistente do despertador, ainda sonolentos e já atrasados para cumprir compromissos que se renovam ao infinito, se tão poucos se lembram que sonham pela simples falta de oportunidade de contemplar a vida interior, quando a insônia grassa e o bocejo se impõe, chega‑se a duvidar da sobrevivência do sonho.\n\nE, no entanto, sonha‑se. Sonha‑se muito e a granel, sonha‑se sofregamente apesar das luzes e dos ruídos da cidade, da incessante faina da vida e da tristeza das perspectivas. Dirá a formiga cética que quem sonha assim tão livre é o artista, cigarra de fábula que vive de brisa. [...] Na peça teatral A vida é sonho, o espanhol Pedro Calderón de la Barca dramatizou a liberdade de construir o próprio destino. O sonho é a imaginação sem freio nem controle, solta para temer, criar, perder e achar.\n(O oráculo da noite: a história e a ciência do sonho, 2019.)\n\nDe acordo com o texto,",
+    "options": [
+      {
+        "id": "a",
+        "text": "o mal-estar que acomete a civilização contemporânea está intimamente ligado à extinção do sonho no mundo industrial."
+      },
+      {
+        "id": "b",
+        "text": "o entendimento da dinâmica do mundo industrial atual implica a compreensão de que a natureza dos sonhos também se transforma historicamente."
+      },
+      {
+        "id": "c",
+        "text": "a banalização do sonho mostra-se intimamente relacionada à dinâmica acelerada do mundo industrial contemporâneo."
+      },
+      {
+        "id": "d",
+        "text": "o ritmo acelerado do mundo industrial contemporâneo impossibilita a contemplação da vida interior pela via do sonho."
+      },
+      {
+        "id": "e",
+        "text": "a interrupção da dinâmica perversa do mundo globalizado implica o reconhecimento de que os sonhos acabaram por se tornar irrelevantes."
+      }
+    ],
+    "correctOptionId": "c",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 4,
+        "url": "/question-media/oficiais/unifesp-2021-v1/p04.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "unifesp2021_1dia_prova.pdf",
+      "page": 4,
+      "questionNumber": 7
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2021,
+      "sourceUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2021/1dia/unifesp2021_1dia_prova.pdf",
+      "answerKeyUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2021/1dia/unifesp2021_1dia_gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 7
+    },
+    "explanation": "Gabarito oficial: C · UNIFESP 2021 · V1 · questão 7.\n\nConceito e pré-requisitos\nCompreensão global.\n\nResolução por etapas\n1. Identificar dados: O texto opõe a relevância do sonho, força motriz do desejo, à sua banalização no mundo industrial globalizado, marcado pela rotina, falta de sono e pressa.\n2. Escolher a estratégia: Ele relaciona essa banalização à dinâmica acelerada do trabalho contemporâneo: C.\n3. Aplicar o conceito: A e E falam em extinção ou irrelevância, mas o texto afirma “E, no entanto, sonha-se”. D diz “impossibilita”, exagero: o texto diz que poucos se lembram de sonhar. B fala em transformação histórica da natureza dos sonhos, que o texto não discute.\n4. Justificar: O último parágrafo mostra o sonho resistindo apesar de tudo.\n5. Conferir: Alternativa C.\n\nPadrão de cobrança e pegadinha\nMarcar A, ignorando a virada “E, no entanto, sonha-se”.\n\nRevisão ativa — responda sem consultar\n1. O texto diz que o sonho acabou?\n2. A que ele liga a banalização?\n\nTransferência — Exercício autoral: que dado o texto usa para mostrar o contraste?\nCritérios de resposta:\n• A indústria do sono vale 30 a 40 bilhões de dólares, e mesmo assim a insônia impera.\n• Oposição dado × realidade."
+  },
+  {
+    "id": "unifesp_2021_v1_q08",
+    "topicId": "por_sintaxe",
+    "subject": "Português",
+    "chapter": "Orações Coordenadas",
+    "prompt": "Para responder às questões de 07 a 10, leia o trecho do livro O oráculo da noite, do neurocientista Sidarta Ribeiro.\n\nA palavra sonho, do latim somnium, significa muitas coisas diferentes, todas vivenciadas durante a vigília, e não durante o sono. Realizei “o sonho da minha vida”, “meu sonho de consumo” são frases usadas cotidianamente pelas pessoas para dizer que pretendem ou conseguiram alcançar algo. Todo mundo tem um sonho, no sentido de plano futuro. Todo mundo deseja algo que não tem. Por que será que o sonho, fenômeno normalmente noturno que tanto pode evocar o prazer quanto o medo, é justamente a palavra usada para designar tudo aquilo que se quer ter?\n\nO repertório publicitário contemporâneo não tem dúvidas de que o sonho é a força motriz de nossos comportamentos. Desejo é o sinônimo mais preciso da palavra “sonho”. [...] Na área de desembarque de um aeroporto nos Estados Unidos, uma foto enorme de um casal belo e sorridente, velejando num mar caribenho em dia ensolarado, sob a frase enigmática: “Aonde seus sonhos o levarão?”, embaixo o logotipo da empresa de cartão de crédito. Deduz‑se do anúncio que os sonhos são como veleiros, capazes de levar‑nos a lugares idílicos, perfeitos, altamente… desejáveis. As equações “sonho é igual a desejo que é igual a dinheiro” têm como variável oculta a liberdade de ir, ser e principalmente ter, liberdade que até os mais miseráveis podem experimentar no mundo de regras frouxas do sonho noturno, mas que no sonho diurno é privilégio apenas dos detentores de um mágico cartão plástico.\n\nA rotina do trabalho diário e a falta de tempo para dormir e sonhar, que acometem a maioria dos trabalhadores, são cruciais para o mal‑estar da civilização contemporânea. É gritante o contraste entre a relevância motivacional do sonho e sua banalização no mundo industrial globalizado. [...] A indústria da saúde do sono, um setor que cresce aceleradamente, tem valor estimado entre 30 bilhões e 40 bilhões de dólares. Mesmo assim a insônia impera. Se o tempo é sempre escasso, se despertamos diariamente com o toque insistente do despertador, ainda sonolentos e já atrasados para cumprir compromissos que se renovam ao infinito, se tão poucos se lembram que sonham pela simples falta de oportunidade de contemplar a vida interior, quando a insônia grassa e o bocejo se impõe, chega‑se a duvidar da sobrevivência do sonho.\n\nE, no entanto, sonha‑se. Sonha‑se muito e a granel, sonha‑se sofregamente apesar das luzes e dos ruídos da cidade, da incessante faina da vida e da tristeza das perspectivas. Dirá a formiga cética que quem sonha assim tão livre é o artista, cigarra de fábula que vive de brisa. [...] Na peça teatral A vida é sonho, o espanhol Pedro Calderón de la Barca dramatizou a liberdade de construir o próprio destino. O sonho é a imaginação sem freio nem controle, solta para temer, criar, perder e achar.\n(O oráculo da noite: a história e a ciência do sonho, 2019.)\n\n“Mesmo assim a insônia impera.” (3º parágrafo)\n[Expressão sublinhada: Mesmo assim.]\n\nNo contexto em que se encontra, a expressão sublinhada exprime ideia de",
+    "options": [
+      {
+        "id": "a",
+        "text": "causa."
+      },
+      {
+        "id": "b",
+        "text": "condição."
+      },
+      {
+        "id": "c",
+        "text": "oposição."
+      },
+      {
+        "id": "d",
+        "text": "conclusão."
+      },
+      {
+        "id": "e",
+        "text": "consequência."
+      }
+    ],
+    "correctOptionId": "c",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 5,
+        "url": "/question-media/oficiais/unifesp-2021-v1/p05.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "unifesp2021_1dia_prova.pdf",
+      "page": 5,
+      "questionNumber": 8
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2021,
+      "sourceUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2021/1dia/unifesp2021_1dia_prova.pdf",
+      "answerKeyUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2021/1dia/unifesp2021_1dia_gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 8
+    },
+    "explanation": "Gabarito oficial: C · UNIFESP 2021 · V1 · questão 8.\n\nConceito e pré-requisitos\nValor semântico de conectivo.\n\nResolução por etapas\n1. Identificar dados: A frase anterior diz que a indústria do sono cresce e vale bilhões; a seguinte, que “a insônia impera”.\n2. Escolher a estratégia: O esperado seria a insônia diminuir; “mesmo assim” introduz o fato contrário à expectativa: oposição (C), como “apesar disso”.\n3. Aplicar o conceito: Não há causa, condição, conclusão nem consequência: o fato contraria o anterior.\n4. Justificar: Equivale a “ainda assim”, “no entanto”.\n5. Conferir: Alternativa C.\n\nPadrão de cobrança e pegadinha\nLer “assim” como conclusivo.\n\nRevisão ativa — responda sem consultar\n1. O que a frase anterior faz esperar?\n2. O que a seguinte afirma?\n\nTransferência — Exercício autoral: substitua “mesmo assim” por outro conectivo.\nCritérios de resposta:\n• “Ainda assim” ou “No entanto”.\n• Mantém a oposição."
+  },
+  {
+    "id": "unifesp_2021_v1_q09",
+    "topicId": "por_sintaxe",
+    "subject": "Português",
+    "chapter": "Orações Adverbiais",
+    "prompt": "Para responder às questões de 07 a 10, leia o trecho do livro O oráculo da noite, do neurocientista Sidarta Ribeiro.\n\nA palavra sonho, do latim somnium, significa muitas coisas diferentes, todas vivenciadas durante a vigília, e não durante o sono. Realizei “o sonho da minha vida”, “meu sonho de consumo” são frases usadas cotidianamente pelas pessoas para dizer que pretendem ou conseguiram alcançar algo. Todo mundo tem um sonho, no sentido de plano futuro. Todo mundo deseja algo que não tem. Por que será que o sonho, fenômeno normalmente noturno que tanto pode evocar o prazer quanto o medo, é justamente a palavra usada para designar tudo aquilo que se quer ter?\n\nO repertório publicitário contemporâneo não tem dúvidas de que o sonho é a força motriz de nossos comportamentos. Desejo é o sinônimo mais preciso da palavra “sonho”. [...] Na área de desembarque de um aeroporto nos Estados Unidos, uma foto enorme de um casal belo e sorridente, velejando num mar caribenho em dia ensolarado, sob a frase enigmática: “Aonde seus sonhos o levarão?”, embaixo o logotipo da empresa de cartão de crédito. Deduz‑se do anúncio que os sonhos são como veleiros, capazes de levar‑nos a lugares idílicos, perfeitos, altamente… desejáveis. As equações “sonho é igual a desejo que é igual a dinheiro” têm como variável oculta a liberdade de ir, ser e principalmente ter, liberdade que até os mais miseráveis podem experimentar no mundo de regras frouxas do sonho noturno, mas que no sonho diurno é privilégio apenas dos detentores de um mágico cartão plástico.\n\nA rotina do trabalho diário e a falta de tempo para dormir e sonhar, que acometem a maioria dos trabalhadores, são cruciais para o mal‑estar da civilização contemporânea. É gritante o contraste entre a relevância motivacional do sonho e sua banalização no mundo industrial globalizado. [...] A indústria da saúde do sono, um setor que cresce aceleradamente, tem valor estimado entre 30 bilhões e 40 bilhões de dólares. Mesmo assim a insônia impera. Se o tempo é sempre escasso, se despertamos diariamente com o toque insistente do despertador, ainda sonolentos e já atrasados para cumprir compromissos que se renovam ao infinito, se tão poucos se lembram que sonham pela simples falta de oportunidade de contemplar a vida interior, quando a insônia grassa e o bocejo se impõe, chega‑se a duvidar da sobrevivência do sonho.\n\nE, no entanto, sonha‑se. Sonha‑se muito e a granel, sonha‑se sofregamente apesar das luzes e dos ruídos da cidade, da incessante faina da vida e da tristeza das perspectivas. Dirá a formiga cética que quem sonha assim tão livre é o artista, cigarra de fábula que vive de brisa. [...] Na peça teatral A vida é sonho, o espanhol Pedro Calderón de la Barca dramatizou a liberdade de construir o próprio destino. O sonho é a imaginação sem freio nem controle, solta para temer, criar, perder e achar.\n(O oráculo da noite: a história e a ciência do sonho, 2019.)\n\nA palavra sublinhada em “Se o tempo é sempre escasso, se despertamos diariamente” (3º parágrafo) pertence à mesma classe gramatical da palavra sublinhada em\n[Palavra sublinhada no enunciado: o segundo “se” (se despertamos). Nas alternativas, está sublinhado o “se” destacado em cada trecho: em B, o primeiro “se”.]",
+    "options": [
+      {
+        "id": "a",
+        "text": "“sonha‑se sofregamente apesar das luzes e dos ruídos da cidade” (4º parágrafo)."
+      },
+      {
+        "id": "b",
+        "text": "“se tão poucos se lembram que sonham” (3º parágrafo)."
+      },
+      {
+        "id": "c",
+        "text": "“quando a insônia grassa e o bocejo se impõe” (3º parágrafo)."
+      },
+      {
+        "id": "d",
+        "text": "“chega‑se a duvidar da sobrevivência do sonho” (3º parágrafo)."
+      },
+      {
+        "id": "e",
+        "text": "“compromissos que se renovam ao infinito” (3º parágrafo)."
+      }
+    ],
+    "correctOptionId": "b",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 5,
+        "url": "/question-media/oficiais/unifesp-2021-v1/p05.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "unifesp2021_1dia_prova.pdf",
+      "page": 5,
+      "questionNumber": 9
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2021,
+      "sourceUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2021/1dia/unifesp2021_1dia_prova.pdf",
+      "answerKeyUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2021/1dia/unifesp2021_1dia_gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 9
+    },
+    "explanation": "Gabarito oficial: B · UNIFESP 2021 · V1 · questão 9.\n\nConceito e pré-requisitos\nConjunção condicional.\n\nResolução por etapas\n1. Identificar dados: Em “Se o tempo é sempre escasso, se despertamos diariamente”, o “se” introduz hipóteses: é conjunção subordinativa condicional.\n2. Escolher a estratégia: Em “se tão poucos se lembram que sonham”, o primeiro “se” (o sublinhado) continua a série de condições: também conjunção (B).\n3. Aplicar o conceito: Nas outras, “se” é pronome: índice de indeterminação em “sonha-se” e “chega-se”; parte de verbo pronominal em “se impõe” e “se renovam”.\n4. Justificar: Teste: dá para trocar por “caso”? Então é conjunção.\n5. Conferir: Alternativa B.\n\nPadrão de cobrança e pegadinha\nAchar que todo “se” é igual.\n\nRevisão ativa — responda sem consultar\n1. O “se” sublinhado introduz uma hipótese?\n2. O “se” de “sonha-se” é conjunção?\n\nTransferência — Exercício autoral: classifique o “se” de “Vendem-se casas”.\nCritérios de resposta:\n• Pronome apassivador.\n• Voz passiva sintética."
+  },
+  {
+    "id": "unifesp_2021_v1_q10",
+    "topicId": "por_sintaxe",
+    "subject": "Português",
+    "chapter": "Vozes Verbais",
+    "prompt": "Para responder às questões de 07 a 10, leia o trecho do livro O oráculo da noite, do neurocientista Sidarta Ribeiro.\n\nA palavra sonho, do latim somnium, significa muitas coisas diferentes, todas vivenciadas durante a vigília, e não durante o sono. Realizei “o sonho da minha vida”, “meu sonho de consumo” são frases usadas cotidianamente pelas pessoas para dizer que pretendem ou conseguiram alcançar algo. Todo mundo tem um sonho, no sentido de plano futuro. Todo mundo deseja algo que não tem. Por que será que o sonho, fenômeno normalmente noturno que tanto pode evocar o prazer quanto o medo, é justamente a palavra usada para designar tudo aquilo que se quer ter?\n\nO repertório publicitário contemporâneo não tem dúvidas de que o sonho é a força motriz de nossos comportamentos. Desejo é o sinônimo mais preciso da palavra “sonho”. [...] Na área de desembarque de um aeroporto nos Estados Unidos, uma foto enorme de um casal belo e sorridente, velejando num mar caribenho em dia ensolarado, sob a frase enigmática: “Aonde seus sonhos o levarão?”, embaixo o logotipo da empresa de cartão de crédito. Deduz‑se do anúncio que os sonhos são como veleiros, capazes de levar‑nos a lugares idílicos, perfeitos, altamente… desejáveis. As equações “sonho é igual a desejo que é igual a dinheiro” têm como variável oculta a liberdade de ir, ser e principalmente ter, liberdade que até os mais miseráveis podem experimentar no mundo de regras frouxas do sonho noturno, mas que no sonho diurno é privilégio apenas dos detentores de um mágico cartão plástico.\n\nA rotina do trabalho diário e a falta de tempo para dormir e sonhar, que acometem a maioria dos trabalhadores, são cruciais para o mal‑estar da civilização contemporânea. É gritante o contraste entre a relevância motivacional do sonho e sua banalização no mundo industrial globalizado. [...] A indústria da saúde do sono, um setor que cresce aceleradamente, tem valor estimado entre 30 bilhões e 40 bilhões de dólares. Mesmo assim a insônia impera. Se o tempo é sempre escasso, se despertamos diariamente com o toque insistente do despertador, ainda sonolentos e já atrasados para cumprir compromissos que se renovam ao infinito, se tão poucos se lembram que sonham pela simples falta de oportunidade de contemplar a vida interior, quando a insônia grassa e o bocejo se impõe, chega‑se a duvidar da sobrevivência do sonho.\n\nE, no entanto, sonha‑se. Sonha‑se muito e a granel, sonha‑se sofregamente apesar das luzes e dos ruídos da cidade, da incessante faina da vida e da tristeza das perspectivas. Dirá a formiga cética que quem sonha assim tão livre é o artista, cigarra de fábula que vive de brisa. [...] Na peça teatral A vida é sonho, o espanhol Pedro Calderón de la Barca dramatizou a liberdade de construir o próprio destino. O sonho é a imaginação sem freio nem controle, solta para temer, criar, perder e achar.\n(O oráculo da noite: a história e a ciência do sonho, 2019.)\n\nPode ser reescrito na voz passiva o seguinte trecho do texto:",
+    "options": [
+      {
+        "id": "a",
+        "text": "“Pedro Calderón de la Barca dramatizou a liberdade de construir o próprio destino” (4º parágrafo)."
+      },
+      {
+        "id": "b",
+        "text": "“É gritante o contraste entre a relevância motivacional do sonho e sua banalização no mundo industrial globalizado” (3º parágrafo)."
+      },
+      {
+        "id": "c",
+        "text": "“O sonho é a imaginação sem freio nem controle, solta para temer, criar, perder e achar” (4º parágrafo)."
+      },
+      {
+        "id": "d",
+        "text": "“Mesmo assim a insônia impera” (3º parágrafo)."
+      },
+      {
+        "id": "e",
+        "text": "“Desejo é o sinônimo mais preciso da palavra ‘sonho’” (2º parágrafo)."
+      }
+    ],
+    "correctOptionId": "a",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 5,
+        "url": "/question-media/oficiais/unifesp-2021-v1/p05.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "unifesp2021_1dia_prova.pdf",
+      "page": 5,
+      "questionNumber": 10
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2021,
+      "sourceUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2021/1dia/unifesp2021_1dia_prova.pdf",
+      "answerKeyUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2021/1dia/unifesp2021_1dia_gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 10
+    },
+    "explanation": "Gabarito oficial: A · UNIFESP 2021 · V1 · questão 10.\n\nConceito e pré-requisitos\nVoz passiva.\n\nResolução por etapas\n1. Identificar dados: Só verbo transitivo direto passa para a voz passiva analítica: o objeto direto vira sujeito.\n2. Escolher a estratégia: “Pedro Calderón de la Barca dramatizou a liberdade...”: “dramatizou” tem objeto direto. Na passiva: “A liberdade de construir o próprio destino foi dramatizada por Calderón” (A).\n3. Aplicar o conceito: B, C e E têm o verbo de ligação “ser”; D tem “imperar”, intransitivo. Nenhum admite passiva.\n4. Justificar: Sujeito ativo vira agente da passiva.\n5. Conferir: Alternativa A.\n\nPadrão de cobrança e pegadinha\nAchar que “é” já indica passiva.\n\nRevisão ativa — responda sem consultar\n1. Qual verbo tem objeto direto?\n2. Verbo de ligação vai para a passiva?\n\nTransferência — Exercício autoral: passe para a ativa “O texto foi escrito por Sidarta”.\nCritérios de resposta:\n• “Sidarta escreveu o texto.”\n• Agente vira sujeito."
+  },
+  {
+    "id": "unifesp_2021_v1_q11",
+    "topicId": "por_texto",
+    "subject": "Português",
+    "chapter": "Leitura de Textos Cômicos",
+    "prompt": "Examine o cartum de Quino.\n\n[Cartum: um homem idoso, hesitante, diante de uma porta fechada com a placa “DIRETOR GERAL” e o aviso “FECHE A PORTA ANTES DE ENTRAR”.]\n(Cada um no seu lugar, 2005.)\n\nContribui para o efeito de humor do cartum o recurso",
+    "options": [
+      {
+        "id": "a",
+        "text": "à antítese."
+      },
+      {
+        "id": "b",
+        "text": "ao eufemismo."
+      },
+      {
+        "id": "c",
+        "text": "à personificação."
+      },
+      {
+        "id": "d",
+        "text": "à hipérbole."
+      },
+      {
+        "id": "e",
+        "text": "ao paradoxo."
+      }
+    ],
+    "correctOptionId": "e",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 5,
+        "url": "/question-media/oficiais/unifesp-2021-v1/p05.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "unifesp2021_1dia_prova.pdf",
+      "page": 5,
+      "questionNumber": 11
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2021,
+      "sourceUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2021/1dia/unifesp2021_1dia_prova.pdf",
+      "answerKeyUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2021/1dia/unifesp2021_1dia_gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 11
+    },
+    "explanation": "Gabarito oficial: E · UNIFESP 2021 · V1 · questão 11.\n\nConceito e pré-requisitos\nParadoxo.\n\nResolução por etapas\n1. Identificar dados: A placa na porta do diretor geral manda “Feche a porta antes de entrar”, ordem impossível de cumprir: para entrar é preciso a porta aberta.\n2. Escolher a estratégia: Duas ideias que se excluem numa mesma afirmação formam o paradoxo (E). O homem hesitante diante da porta mostra o absurdo da ordem.\n3. Aplicar o conceito: Antítese (A) só aproxima opostos sem contradição lógica; eufemismo, personificação e hipérbole não estão no aviso.\n4. Justificar: O humor critica a burocracia que cria obstáculos sem sentido.\n5. Conferir: Alternativa E.\n\nPadrão de cobrança e pegadinha\nConfundir paradoxo com antítese.\n\nRevisão ativa — responda sem consultar\n1. A ordem pode ser cumprida?\n2. Qual a diferença entre antítese e paradoxo?\n\nTransferência — Exercício autoral: dê um exemplo literário de paradoxo.\nCritérios de resposta:\n• “Amor é fogo que arde sem se ver” (Camões).\n• Contradição aparente."
+  },
+  {
+    "id": "unifesp_2021_v1_q12",
+    "topicId": "por_lit_modernismo",
+    "subject": "Português",
+    "chapter": "Fernando Pessoa",
+    "prompt": "Leia o poema de Fernando Pessoa para responder às questões de 12 a 14.\n\nCruz na porta da tabacaria!\nQuem morreu? O próprio Alves? Dou\nAo diabo o bem-’star que trazia.\nDesde ontem a cidade mudou.\n\nQuem era? Ora, era quem eu via.\nTodos os dias o via. Estou\nAgora sem essa monotonia.\nDesde ontem a cidade mudou.\n\nEle era o dono da tabacaria.\nUm ponto de referência de quem sou.\nEu passava ali de noite e de dia.\nDesde ontem a cidade mudou.\n\nMeu coração tem pouca alegria,\nE isto diz que é morte aquilo onde estou.\nHorror fechado da tabacaria!\nDesde ontem a cidade mudou.\n\nMas ao menos a ele alguém o via,\nEle era fixo, eu, o que vou,\nSe morrer, não falto, e ninguém diria:\nDesde ontem a cidade mudou.\n(Obra poética, 1997.)\n\nNo poema, o eu lírico sente-se",
+    "options": [
+      {
+        "id": "a",
+        "text": "desorientado e melancólico."
+      },
+      {
+        "id": "b",
+        "text": "desamparado e entediado."
+      },
+      {
+        "id": "c",
+        "text": "nostálgico e orgulhoso."
+      },
+      {
+        "id": "d",
+        "text": "perplexo e eufórico."
+      },
+      {
+        "id": "e",
+        "text": "aliviado e resignado."
+      }
+    ],
+    "correctOptionId": "a",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 6,
+        "url": "/question-media/oficiais/unifesp-2021-v1/p06.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "unifesp2021_1dia_prova.pdf",
+      "page": 6,
+      "questionNumber": 12
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2021,
+      "sourceUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2021/1dia/unifesp2021_1dia_prova.pdf",
+      "answerKeyUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2021/1dia/unifesp2021_1dia_gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 12
+    },
+    "explanation": "Gabarito oficial: A · UNIFESP 2021 · V1 · questão 12.\n\nConceito e pré-requisitos\nInterpretação de poema.\n\nResolução por etapas\n1. Identificar dados: A morte do dono da tabacaria, referência fixa da rotina, faz o eu lírico sentir que “desde ontem a cidade mudou”: perdeu o ponto de referência “de quem sou”.\n2. Escolher a estratégia: Ele está desorientado (sem referência) e melancólico (“Meu coração tem pouca alegria”, “é morte aquilo onde estou”, e a certeza de que ninguém sentiria sua própria falta). Alternativa A.\n3. Aplicar o conceito: Não há orgulho, euforia nem alívio; o tédio (B) é o que ele perdeu (“sem essa monotonia”), não o que sente.\n4. Justificar: O refrão marca a ruptura na percepção da cidade.\n5. Conferir: Alternativa A.\n\nPadrão de cobrança e pegadinha\nMarcar B por ler “monotonia” como tédio atual.\n\nRevisão ativa — responda sem consultar\n1. O que o dono representava?\n2. Que versos mostram tristeza?\n\nTransferência — Exercício autoral: qual o contraste da última estrofe?\nCritérios de resposta:\n• O dono era “fixo” e notado; o eu lírico, que “vai”, não faria falta.\n• Ser visto × ser ninguém."
+  },
+  {
+    "id": "unifesp_2021_v1_q13",
+    "topicId": "por_sintaxe",
+    "subject": "Português",
+    "chapter": "Funções Sintáticas Nominais e Vocativo",
+    "prompt": "Leia o poema de Fernando Pessoa para responder às questões de 12 a 14.\n\nCruz na porta da tabacaria!\nQuem morreu? O próprio Alves? Dou\nAo diabo o bem-’star que trazia.\nDesde ontem a cidade mudou.\n\nQuem era? Ora, era quem eu via.\nTodos os dias o via. Estou\nAgora sem essa monotonia.\nDesde ontem a cidade mudou.\n\nEle era o dono da tabacaria.\nUm ponto de referência de quem sou.\nEu passava ali de noite e de dia.\nDesde ontem a cidade mudou.\n\nMeu coração tem pouca alegria,\nE isto diz que é morte aquilo onde estou.\nHorror fechado da tabacaria!\nDesde ontem a cidade mudou.\n\nMas ao menos a ele alguém o via,\nEle era fixo, eu, o que vou,\nSe morrer, não falto, e ninguém diria:\nDesde ontem a cidade mudou.\n(Obra poética, 1997.)\n\nSempre que haja necessidade expressiva de reforço, de ênfase, pode o objeto direto vir repetido. Essa reiteração recebe o nome de objeto direto pleonástico.\n(Adriano da Gama Kury. Novas lições de análise sintática, 1997. Adaptado.)\n\nO eu lírico lança mão desse recurso expressivo no verso",
+    "options": [
+      {
+        "id": "a",
+        "text": "“Todos os dias o via. Estou” (2ª estrofe)"
+      },
+      {
+        "id": "b",
+        "text": "“E isto diz que é morte aquilo onde estou.” (4ª estrofe)"
+      },
+      {
+        "id": "c",
+        "text": "“Ele era fixo, eu, o que vou,” (5ª estrofe)"
+      },
+      {
+        "id": "d",
+        "text": "“Mas ao menos a ele alguém o via,” (5ª estrofe)"
+      },
+      {
+        "id": "e",
+        "text": "“Ao diabo o bem-’star que trazia.” (1ª estrofe)"
+      }
+    ],
+    "correctOptionId": "d",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 6,
+        "url": "/question-media/oficiais/unifesp-2021-v1/p06.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "unifesp2021_1dia_prova.pdf",
+      "page": 6,
+      "questionNumber": 13
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2021,
+      "sourceUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2021/1dia/unifesp2021_1dia_prova.pdf",
+      "answerKeyUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2021/1dia/unifesp2021_1dia_gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 13
+    },
+    "explanation": "Gabarito oficial: D · UNIFESP 2021 · V1 · questão 13.\n\nConceito e pré-requisitos\nPleonasmo sintático.\n\nResolução por etapas\n1. Identificar dados: O objeto direto pleonástico repete o objeto: um termo antecipado e um pronome oblíquo retomando-o.\n2. Escolher a estratégia: Em “Mas ao menos a ele alguém o via”, o objeto de “via” aparece duas vezes: “a ele” (objeto direto preposicionado, antecipado) e “o”. Alternativa D.\n3. Aplicar o conceito: A tem um só objeto (“o”); B, C e E não repetem objeto.\n4. Justificar: O reforço ressalta o contraste: a ele alguém via, a mim ninguém.\n5. Conferir: Alternativa D.\n\nPadrão de cobrança e pegadinha\nMarcar A por ver o pronome “o”.\n\nRevisão ativa — responda sem consultar\n1. Quantas vezes o objeto de “via” aparece em D?\n2. E em A?\n\nTransferência — Exercício autoral: crie um exemplo de objeto direto pleonástico.\nCritérios de resposta:\n• “O livro, eu o li ontem.”\n• Termo + pronome."
+  },
+  {
+    "id": "unifesp_2021_v1_q14",
+    "topicId": "por_norma_culta",
+    "subject": "Português",
+    "chapter": "Pontuação II: Vírgula entre Orações e Outros Sinais de Pontuação",
+    "prompt": "Leia o poema de Fernando Pessoa para responder às questões de 12 a 14.\n\nCruz na porta da tabacaria!\nQuem morreu? O próprio Alves? Dou\nAo diabo o bem-’star que trazia.\nDesde ontem a cidade mudou.\n\nQuem era? Ora, era quem eu via.\nTodos os dias o via. Estou\nAgora sem essa monotonia.\nDesde ontem a cidade mudou.\n\nEle era o dono da tabacaria.\nUm ponto de referência de quem sou.\nEu passava ali de noite e de dia.\nDesde ontem a cidade mudou.\n\nMeu coração tem pouca alegria,\nE isto diz que é morte aquilo onde estou.\nHorror fechado da tabacaria!\nDesde ontem a cidade mudou.\n\nMas ao menos a ele alguém o via,\nEle era fixo, eu, o que vou,\nSe morrer, não falto, e ninguém diria:\nDesde ontem a cidade mudou.\n(Obra poética, 1997.)\n\nO eu lírico recorre a um sinal de pontuação para indicar a supressão de um verbo em",
+    "options": [
+      {
+        "id": "a",
+        "text": "“Ao diabo o bem-’star que trazia.” (1ª estrofe)"
+      },
+      {
+        "id": "b",
+        "text": "“Todos os dias o via. Estou” (2ª estrofe)"
+      },
+      {
+        "id": "c",
+        "text": "“Quem era? Ora, era quem eu via.” (2ª estrofe)"
+      },
+      {
+        "id": "d",
+        "text": "“Se morrer, não falto, e ninguém diria:” (5ª estrofe)"
+      },
+      {
+        "id": "e",
+        "text": "“Ele era fixo, eu, o que vou,” (5ª estrofe)"
+      }
+    ],
+    "correctOptionId": "e",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 6,
+        "url": "/question-media/oficiais/unifesp-2021-v1/p06.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "unifesp2021_1dia_prova.pdf",
+      "page": 6,
+      "questionNumber": 14
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2021,
+      "sourceUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2021/1dia/unifesp2021_1dia_prova.pdf",
+      "answerKeyUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2021/1dia/unifesp2021_1dia_gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 14
+    },
+    "explanation": "Gabarito oficial: E · UNIFESP 2021 · V1 · questão 14.\n\nConceito e pré-requisitos\nZeugma.\n\nResolução por etapas\n1. Identificar dados: Em “Ele era fixo, eu, o que vou,”, a segunda oração seria “eu [sou] o que vou”.\n2. Escolher a estratégia: A vírgula depois de “eu” marca a omissão do verbo já entendido pelo contexto (zeugma). Alternativa E.\n3. Aplicar o conceito: Em A, a apóstrofe de “bem-’star” suprime letra, não verbo; em B, C e D a pontuação não substitui verbo.\n4. Justificar: Recurso comum: “Eu gosto de mar; ela, de montanha.”\n5. Conferir: Alternativa E.\n\nPadrão de cobrança e pegadinha\nMarcar A pelo apóstrofo, que suprime letras.\n\nRevisão ativa — responda sem consultar\n1. Que verbo falta depois de “eu”?\n2. O apóstrofo suprime o quê?\n\nTransferência — Exercício autoral: pontue “João estuda Medicina e Pedro Direito”.\nCritérios de resposta:\n• João estuda Medicina; Pedro, Direito.\n• Vírgula marcando omissão."
+  },
+  {
+    "id": "unifesp_2021_v1_q15",
+    "topicId": "por_lit_romantismo_realismo",
+    "subject": "Português",
+    "chapter": "A Estética Romântica: Poesia",
+    "prompt": "Este movimento surge como momento de negação profunda e revolucionária, porque visava a redefinir não só a atitude poética, mas o próprio lugar do homem no mundo e na sociedade. Concebe de maneira nova o papel do artista e o sentido da obra de arte, pretendendo liquidar a convenção universalista dos herdeiros de Grécia e Roma em benefício de um sentimento novo, embebido de inspirações locais, procurando o único em lugar do perene.\n(Antonio Candido. Formação da literatura brasileira, 2013. Adaptado.)\n\nO texto refere-se ao movimento",
+    "options": [
+      {
+        "id": "a",
+        "text": "realista."
+      },
+      {
+        "id": "b",
+        "text": "romântico."
+      },
+      {
+        "id": "c",
+        "text": "árcade."
+      },
+      {
+        "id": "d",
+        "text": "naturalista."
+      },
+      {
+        "id": "e",
+        "text": "parnasiano."
+      }
+    ],
+    "correctOptionId": "b",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 6,
+        "url": "/question-media/oficiais/unifesp-2021-v1/p06.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "unifesp2021_1dia_prova.pdf",
+      "page": 6,
+      "questionNumber": 15
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2021,
+      "sourceUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2021/1dia/unifesp2021_1dia_prova.pdf",
+      "answerKeyUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2021/1dia/unifesp2021_1dia_gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 15
+    },
+    "explanation": "Gabarito oficial: B · UNIFESP 2021 · V1 · questão 15.\n\nConceito e pré-requisitos\nCaracterísticas do Romantismo.\n\nResolução por etapas\n1. Identificar dados: O movimento descrito rompe com a “convenção universalista dos herdeiros de Grécia e Roma”, isto é, com o Classicismo e o Arcadismo.\n2. Escolher a estratégia: Busca “um sentimento novo, embebido de inspirações locais”, o “único” no lugar do “perene”: individualismo, cor local e nacionalismo. É o Romantismo (B).\n3. Aplicar o conceito: O Arcadismo é justamente o herdeiro greco-romano; Realismo, Naturalismo e Parnasianismo vêm depois e não se definem por essa ruptura com o clássico.\n4. Justificar: Candido trata do Romantismo como momento de formação da literatura nacional.\n5. Conferir: Alternativa B.\n\nPadrão de cobrança e pegadinha\nMarcar C, que é o alvo da ruptura.\n\nRevisão ativa — responda sem consultar\n1. Que convenção o movimento nega?\n2. O que significa buscar o “único”?\n\nTransferência — Exercício autoral: cite um traço romântico ligado à “inspiração local”.\nCritérios de resposta:\n• O indianismo de Gonçalves Dias e Alencar.\n• Cor local."
+  },
+  {
+    "id": "unifesp_2021_v1_q16",
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Taxonomy and Terminology",
+    "prompt": "Leia o texto para responder às questões de 16 a 25.\n\nRemember the good old days, when you could have a heated-yet-enjoyable debate with your friends about things that didn’t matter that much — times when you could be a true fan of the Manchester United soccer team when you didn’t come from the city of Manchester?\n\nHow things have changed.\n\nNow disagreements feel deadly serious. Like when your colleague pronounces that wearing a face mask in public is a threat to his liberty. Or when you see that one of your friends has just tweeted that, actually, all lives matter. Before you know it, you’re feeling angry and forming harsh new judgments about your colleagues and friends. Let’s take a collective pause and breathe: there are some ways we can all try to have more civil disagreements in this febrile age of culture wars.\n\n1. ‘Coupling’ and ‘decoupling’\n\nThe first is to consider how inclined people are to ‘couple’ or ‘decouple’ topics involving wider political and social factors. Swedish data analyst John Nerst has used the terms to describe the contrasting ways in which people approach contentious issues. Those of us more inclined to ‘couple’ see them as inextricably related to a broader matrix of factors, whereas those more predisposed to ‘decouple’ prefer to consider an issue in isolation. To take a crude example, a decoupler might consider in isolation the question of whether a vaccine provides a degree of immunity to a virus; a coupler, by contrast, would immediately see the issue as inextricably entangled in a mesh of factors, such as pharmaceutical industry power and parental choice.\n\n2. ______\n\nMost of us are deeply committed to our beliefs, especially concerning moral and social issues, such that when we’re presented with facts that contradict our beliefs, we often choose to dismiss those facts, rather than update our beliefs.\n\nA study at Arizona State University, U.S., analysed more than 100,000 comments on a forum where users post their views on an issue and invite others to persuade them to change their mind. The researchers found that regardless of the kind of topic, people were more likely to change their mind when confronted with more evidence-based arguments. “Our work may suggest that while attitude change is hard-won, providing facts, statistics and citations for one’s arguments can convince people to change their minds,” they concluded.\n\n3. Just be nicer?\n\nFinally, it’s easier said than done, but let’s all try to be more respectful of and attentive to each other’s positions. We should do this not just for virtuous reasons, but because the more we create that kind of a climate, the more open-minded and intellectually flexible we will all be inclined to be. And then hopefully, collectively, we can start having more constructive disagreements — even in our present very difficult times.\n(Christian Jarrett. www.bbc.com, 14.10.2020. Adaptado.)\n\nThe first and second paragraphs mainly illustrate",
+    "options": [
+      {
+        "id": "a",
+        "text": "the fact that life in the old days tended to be far easier and more amusing than it is in the current turbulent times."
+      },
+      {
+        "id": "b",
+        "text": "the level of importance given, in the good old days, to debates about one’s favorite soccer team."
+      },
+      {
+        "id": "c",
+        "text": "the ways in which rather unimportant divergences are handled today if compared to previous times."
+      },
+      {
+        "id": "d",
+        "text": "the manner conflicts between friends can be dealt with, from an aggressive or a more easy-going perspective."
+      },
+      {
+        "id": "e",
+        "text": "the contrasts between supporting a soccer team today, and in years past."
+      }
+    ],
+    "correctOptionId": "c",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 7,
+        "url": "/question-media/oficiais/unifesp-2021-v1/p07.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "unifesp2021_1dia_prova.pdf",
+      "page": 7,
+      "questionNumber": 16
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2021,
+      "sourceUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2021/1dia/unifesp2021_1dia_prova.pdf",
+      "answerKeyUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2021/1dia/unifesp2021_1dia_gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 16
+    },
+    "explanation": "Gabarito oficial: C · UNIFESP 2021 · V1 · questão 16.\n\nConceito e pré-requisitos\nIdeia central dos parágrafos.\n\nResolução por etapas\n1. Identificar dados: O 1º parágrafo lembra debates “heated-yet-enjoyable” sobre coisas “that didn’t matter that much”, como torcer pelo Manchester United sem ser de Manchester. O 2º diz: “How things have changed.”\n2. Escolher a estratégia: Os dois mostram o contraste entre como divergências pouco importantes eram tratadas antes e como são tratadas hoje (C), preparando o 3º parágrafo: “Now disagreements feel deadly serious.”\n3. Aplicar o conceito: A generaliza para a vida inteira; B e E reduzem o exemplo do futebol ao tema; D fala em modos de lidar com conflitos, assunto das dicas seguintes.\n4. Justificar: O futebol é só exemplo de divergência banal.\n5. Conferir: Alternativa C.\n\nPadrão de cobrança e pegadinha\nTomar o exemplo (futebol) pelo tema.\n\nRevisão ativa — responda sem consultar\n1. O que “didn’t matter that much” indica?\n2. Qual é a função de “How things have changed”?\n\nTransferência — Exercício autoral: traduza “heated-yet-enjoyable”.\nCritérios de resposta:\n• “Acalorado, porém agradável”.\n• Yet = porém."
+  },
+  {
+    "id": "unifesp_2021_v1_q17",
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Taxonomy and Terminology",
+    "prompt": "Leia o texto para responder às questões de 16 a 25.\n\nRemember the good old days, when you could have a heated-yet-enjoyable debate with your friends about things that didn’t matter that much — times when you could be a true fan of the Manchester United soccer team when you didn’t come from the city of Manchester?\n\nHow things have changed.\n\nNow disagreements feel deadly serious. Like when your colleague pronounces that wearing a face mask in public is a threat to his liberty. Or when you see that one of your friends has just tweeted that, actually, all lives matter. Before you know it, you’re feeling angry and forming harsh new judgments about your colleagues and friends. Let’s take a collective pause and breathe: there are some ways we can all try to have more civil disagreements in this febrile age of culture wars.\n\n1. ‘Coupling’ and ‘decoupling’\n\nThe first is to consider how inclined people are to ‘couple’ or ‘decouple’ topics involving wider political and social factors. Swedish data analyst John Nerst has used the terms to describe the contrasting ways in which people approach contentious issues. Those of us more inclined to ‘couple’ see them as inextricably related to a broader matrix of factors, whereas those more predisposed to ‘decouple’ prefer to consider an issue in isolation. To take a crude example, a decoupler might consider in isolation the question of whether a vaccine provides a degree of immunity to a virus; a coupler, by contrast, would immediately see the issue as inextricably entangled in a mesh of factors, such as pharmaceutical industry power and parental choice.\n\n2. ______\n\nMost of us are deeply committed to our beliefs, especially concerning moral and social issues, such that when we’re presented with facts that contradict our beliefs, we often choose to dismiss those facts, rather than update our beliefs.\n\nA study at Arizona State University, U.S., analysed more than 100,000 comments on a forum where users post their views on an issue and invite others to persuade them to change their mind. The researchers found that regardless of the kind of topic, people were more likely to change their mind when confronted with more evidence-based arguments. “Our work may suggest that while attitude change is hard-won, providing facts, statistics and citations for one’s arguments can convince people to change their minds,” they concluded.\n\n3. Just be nicer?\n\nFinally, it’s easier said than done, but let’s all try to be more respectful of and attentive to each other’s positions. We should do this not just for virtuous reasons, but because the more we create that kind of a climate, the more open-minded and intellectually flexible we will all be inclined to be. And then hopefully, collectively, we can start having more constructive disagreements — even in our present very difficult times.\n(Christian Jarrett. www.bbc.com, 14.10.2020. Adaptado.)\n\nOs trechos “when your colleague pronounces that wearing a face mask in public is a threat to his liberty” e “when you see that one of your friends has just tweeted that, actually, all lives matter”, no terceiro parágrafo,",
+    "options": [
+      {
+        "id": "a",
+        "text": "comparam comportamentos diversos frente a temas que são, por natureza, instigantes e contraditórios."
+      },
+      {
+        "id": "b",
+        "text": "discutem os temas culturais que mais provocavam embates no momento de publicação do texto."
+      },
+      {
+        "id": "c",
+        "text": "apresentam extremos de polarização que ultimamente têm gerado surpresa no autor do texto."
+      },
+      {
+        "id": "d",
+        "text": "exemplificam a facilidade com que diferenças de opinião têm-se transformado em discórdia grave."
+      },
+      {
+        "id": "e",
+        "text": "apontam para o perigo iminente de uma guerra cultural ou de uma convulsão social generalizada."
+      }
+    ],
+    "correctOptionId": "d",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 7,
+        "url": "/question-media/oficiais/unifesp-2021-v1/p07.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "unifesp2021_1dia_prova.pdf",
+      "page": 7,
+      "questionNumber": 17
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2021,
+      "sourceUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2021/1dia/unifesp2021_1dia_prova.pdf",
+      "answerKeyUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2021/1dia/unifesp2021_1dia_gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 17
+    },
+    "explanation": "Gabarito oficial: D · UNIFESP 2021 · V1 · questão 17.\n\nConceito e pré-requisitos\nFunção de exemplos.\n\nResolução por etapas\n1. Identificar dados: Os trechos vêm logo depois de “Now disagreements feel deadly serious”: são exemplos dessa afirmação.\n2. Escolher a estratégia: Uma opinião do colega sobre máscara ou um tuíte já bastam para que fiquemos “angry” e façamos “harsh new judgments”. Eles exemplificam a facilidade com que diferenças de opinião viram discórdia grave (D).\n3. Aplicar o conceito: A e B falam em comparar ou discutir temas; C fala em surpresa do autor; E exagera para guerra cultural iminente.\n4. Justificar: “Before you know it” reforça a rapidez.\n5. Conferir: Alternativa D.\n\nPadrão de cobrança e pegadinha\nMarcar E por causa da expressão “culture wars”.\n\nRevisão ativa — responda sem consultar\n1. Que frase os exemplos ilustram?\n2. O que acontece “before you know it”?\n\nTransferência — Exercício autoral: o que significa “febrile age”?\nCritérios de resposta:\n• Época febril, agitada.\n• Febrile = febril."
+  },
+  {
+    "id": "unifesp_2021_v1_q18",
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Taxonomy and Terminology",
+    "prompt": "Leia o texto para responder às questões de 16 a 25.\n\nRemember the good old days, when you could have a heated-yet-enjoyable debate with your friends about things that didn’t matter that much — times when you could be a true fan of the Manchester United soccer team when you didn’t come from the city of Manchester?\n\nHow things have changed.\n\nNow disagreements feel deadly serious. Like when your colleague pronounces that wearing a face mask in public is a threat to his liberty. Or when you see that one of your friends has just tweeted that, actually, all lives matter. Before you know it, you’re feeling angry and forming harsh new judgments about your colleagues and friends. Let’s take a collective pause and breathe: there are some ways we can all try to have more civil disagreements in this febrile age of culture wars.\n\n1. ‘Coupling’ and ‘decoupling’\n\nThe first is to consider how inclined people are to ‘couple’ or ‘decouple’ topics involving wider political and social factors. Swedish data analyst John Nerst has used the terms to describe the contrasting ways in which people approach contentious issues. Those of us more inclined to ‘couple’ see them as inextricably related to a broader matrix of factors, whereas those more predisposed to ‘decouple’ prefer to consider an issue in isolation. To take a crude example, a decoupler might consider in isolation the question of whether a vaccine provides a degree of immunity to a virus; a coupler, by contrast, would immediately see the issue as inextricably entangled in a mesh of factors, such as pharmaceutical industry power and parental choice.\n\n2. ______\n\nMost of us are deeply committed to our beliefs, especially concerning moral and social issues, such that when we’re presented with facts that contradict our beliefs, we often choose to dismiss those facts, rather than update our beliefs.\n\nA study at Arizona State University, U.S., analysed more than 100,000 comments on a forum where users post their views on an issue and invite others to persuade them to change their mind. The researchers found that regardless of the kind of topic, people were more likely to change their mind when confronted with more evidence-based arguments. “Our work may suggest that while attitude change is hard-won, providing facts, statistics and citations for one’s arguments can convince people to change their minds,” they concluded.\n\n3. Just be nicer?\n\nFinally, it’s easier said than done, but let’s all try to be more respectful of and attentive to each other’s positions. We should do this not just for virtuous reasons, but because the more we create that kind of a climate, the more open-minded and intellectually flexible we will all be inclined to be. And then hopefully, collectively, we can start having more constructive disagreements — even in our present very difficult times.\n(Christian Jarrett. www.bbc.com, 14.10.2020. Adaptado.)\n\nIn the fragment from the third paragraph “when you see that one of your friends has just tweeted that, actually, all lives matter”, the underlined word can be replaced, with no change in meaning, by\n[Palavra sublinhada: actually.]",
+    "options": [
+      {
+        "id": "a",
+        "text": "indeed."
+      },
+      {
+        "id": "b",
+        "text": "lately."
+      },
+      {
+        "id": "c",
+        "text": "fortunately."
+      },
+      {
+        "id": "d",
+        "text": "in the present times."
+      },
+      {
+        "id": "e",
+        "text": "most possibly."
+      }
+    ],
+    "correctOptionId": "a",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 7,
+        "url": "/question-media/oficiais/unifesp-2021-v1/p07.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "unifesp2021_1dia_prova.pdf",
+      "page": 7,
+      "questionNumber": 18
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2021,
+      "sourceUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2021/1dia/unifesp2021_1dia_prova.pdf",
+      "answerKeyUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2021/1dia/unifesp2021_1dia_gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 18
+    },
+    "explanation": "Gabarito oficial: A · UNIFESP 2021 · V1 · questão 18.\n\nConceito e pré-requisitos\nFalso cognato.\n\nResolução por etapas\n1. Identificar dados: “Actually” não é “atualmente”: significa “na verdade, de fato”.\n2. Escolher a estratégia: O amigo tuíta que, “na verdade”, todas as vidas importam, contestando outra posição. O equivalente é “indeed” (A).\n3. Aplicar o conceito: “Lately” e “in the present times” caem no falso cognato; “fortunately” e “most possibly” mudam o sentido.\n4. Justificar: “Atualmente” em inglês é “currently” ou “nowadays”.\n5. Conferir: Alternativa A.\n\nPadrão de cobrança e pegadinha\nTraduzir actually por atualmente.\n\nRevisão ativa — responda sem consultar\n1. O que “actually” significa?\n2. Como se diz “atualmente” em inglês?\n\nTransferência — Exercício autoral: dê outro falso cognato comum.\nCritérios de resposta:\n• “Pretend” = fingir, não pretender.\n• Cuidado com a semelhança."
+  },
+  {
+    "id": "unifesp_2021_v1_q19",
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Taxonomy and Terminology",
+    "prompt": "Leia o texto para responder às questões de 16 a 25.\n\nRemember the good old days, when you could have a heated-yet-enjoyable debate with your friends about things that didn’t matter that much — times when you could be a true fan of the Manchester United soccer team when you didn’t come from the city of Manchester?\n\nHow things have changed.\n\nNow disagreements feel deadly serious. Like when your colleague pronounces that wearing a face mask in public is a threat to his liberty. Or when you see that one of your friends has just tweeted that, actually, all lives matter. Before you know it, you’re feeling angry and forming harsh new judgments about your colleagues and friends. Let’s take a collective pause and breathe: there are some ways we can all try to have more civil disagreements in this febrile age of culture wars.\n\n1. ‘Coupling’ and ‘decoupling’\n\nThe first is to consider how inclined people are to ‘couple’ or ‘decouple’ topics involving wider political and social factors. Swedish data analyst John Nerst has used the terms to describe the contrasting ways in which people approach contentious issues. Those of us more inclined to ‘couple’ see them as inextricably related to a broader matrix of factors, whereas those more predisposed to ‘decouple’ prefer to consider an issue in isolation. To take a crude example, a decoupler might consider in isolation the question of whether a vaccine provides a degree of immunity to a virus; a coupler, by contrast, would immediately see the issue as inextricably entangled in a mesh of factors, such as pharmaceutical industry power and parental choice.\n\n2. ______\n\nMost of us are deeply committed to our beliefs, especially concerning moral and social issues, such that when we’re presented with facts that contradict our beliefs, we often choose to dismiss those facts, rather than update our beliefs.\n\nA study at Arizona State University, U.S., analysed more than 100,000 comments on a forum where users post their views on an issue and invite others to persuade them to change their mind. The researchers found that regardless of the kind of topic, people were more likely to change their mind when confronted with more evidence-based arguments. “Our work may suggest that while attitude change is hard-won, providing facts, statistics and citations for one’s arguments can convince people to change their minds,” they concluded.\n\n3. Just be nicer?\n\nFinally, it’s easier said than done, but let’s all try to be more respectful of and attentive to each other’s positions. We should do this not just for virtuous reasons, but because the more we create that kind of a climate, the more open-minded and intellectually flexible we will all be inclined to be. And then hopefully, collectively, we can start having more constructive disagreements — even in our present very difficult times.\n(Christian Jarrett. www.bbc.com, 14.10.2020. Adaptado.)\n\nThe expression “Before you know it” (3rd paragraph) can be correctly interpreted as",
+    "options": [
+      {
+        "id": "a",
+        "text": "before you are told about it."
+      },
+      {
+        "id": "b",
+        "text": "as soon as you get to know it."
+      },
+      {
+        "id": "c",
+        "text": "before you learn about it."
+      },
+      {
+        "id": "d",
+        "text": "earlier than you realize it."
+      },
+      {
+        "id": "e",
+        "text": "as long as you understand it."
+      }
+    ],
+    "correctOptionId": "d",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 7,
+        "url": "/question-media/oficiais/unifesp-2021-v1/p07.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "unifesp2021_1dia_prova.pdf",
+      "page": 7,
+      "questionNumber": 19
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2021,
+      "sourceUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2021/1dia/unifesp2021_1dia_prova.pdf",
+      "answerKeyUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2021/1dia/unifesp2021_1dia_gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 19
+    },
+    "explanation": "Gabarito oficial: D · UNIFESP 2021 · V1 · questão 19.\n\nConceito e pré-requisitos\nExpressão idiomática.\n\nResolução por etapas\n1. Identificar dados: “Before you know it” é idiomática: algo acontece tão rápido que você nem percebe.\n2. Escolher a estratégia: No texto: antes que você se dê conta, já está bravo e julgando os amigos. Equivale a “earlier than you realize it” (D).\n3. Aplicar o conceito: A, B, C e E leem “know” literalmente (ser informado, conhecer, aprender, entender).\n4. Justificar: Sinônimos: “in no time”, “all of a sudden”.\n5. Conferir: Alternativa D.\n\nPadrão de cobrança e pegadinha\nTraduzir “know” ao pé da letra.\n\nRevisão ativa — responda sem consultar\n1. A expressão indica rapidez ou conhecimento?\n2. O que acontece logo depois?\n\nTransferência — Exercício autoral: use a expressão em uma frase.\nCritérios de resposta:\n• “Summer will be over before you know it.”\n• O verão acaba num piscar de olhos."
+  },
+  {
+    "id": "unifesp_2021_v1_q20",
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Taxonomy and Terminology",
+    "prompt": "Leia o texto para responder às questões de 16 a 25.\n\nRemember the good old days, when you could have a heated-yet-enjoyable debate with your friends about things that didn’t matter that much — times when you could be a true fan of the Manchester United soccer team when you didn’t come from the city of Manchester?\n\nHow things have changed.\n\nNow disagreements feel deadly serious. Like when your colleague pronounces that wearing a face mask in public is a threat to his liberty. Or when you see that one of your friends has just tweeted that, actually, all lives matter. Before you know it, you’re feeling angry and forming harsh new judgments about your colleagues and friends. Let’s take a collective pause and breathe: there are some ways we can all try to have more civil disagreements in this febrile age of culture wars.\n\n1. ‘Coupling’ and ‘decoupling’\n\nThe first is to consider how inclined people are to ‘couple’ or ‘decouple’ topics involving wider political and social factors. Swedish data analyst John Nerst has used the terms to describe the contrasting ways in which people approach contentious issues. Those of us more inclined to ‘couple’ see them as inextricably related to a broader matrix of factors, whereas those more predisposed to ‘decouple’ prefer to consider an issue in isolation. To take a crude example, a decoupler might consider in isolation the question of whether a vaccine provides a degree of immunity to a virus; a coupler, by contrast, would immediately see the issue as inextricably entangled in a mesh of factors, such as pharmaceutical industry power and parental choice.\n\n2. ______\n\nMost of us are deeply committed to our beliefs, especially concerning moral and social issues, such that when we’re presented with facts that contradict our beliefs, we often choose to dismiss those facts, rather than update our beliefs.\n\nA study at Arizona State University, U.S., analysed more than 100,000 comments on a forum where users post their views on an issue and invite others to persuade them to change their mind. The researchers found that regardless of the kind of topic, people were more likely to change their mind when confronted with more evidence-based arguments. “Our work may suggest that while attitude change is hard-won, providing facts, statistics and citations for one’s arguments can convince people to change their minds,” they concluded.\n\n3. Just be nicer?\n\nFinally, it’s easier said than done, but let’s all try to be more respectful of and attentive to each other’s positions. We should do this not just for virtuous reasons, but because the more we create that kind of a climate, the more open-minded and intellectually flexible we will all be inclined to be. And then hopefully, collectively, we can start having more constructive disagreements — even in our present very difficult times.\n(Christian Jarrett. www.bbc.com, 14.10.2020. Adaptado.)\n\nIn the fragment from the fourth paragraph “Those of us more inclined to ‘couple’ see them as inextricably related to a broader matrix of factors”, the underlined term refers most specifically to\n[Palavra sublinhada: them.]",
+    "options": [
+      {
+        "id": "a",
+        "text": "contrasting ways."
+      },
+      {
+        "id": "b",
+        "text": "wider political and social factors."
+      },
+      {
+        "id": "c",
+        "text": "topics."
+      },
+      {
+        "id": "d",
+        "text": "terms."
+      },
+      {
+        "id": "e",
+        "text": "contentious issues."
+      }
+    ],
+    "correctOptionId": "e",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 7,
+        "url": "/question-media/oficiais/unifesp-2021-v1/p07.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "unifesp2021_1dia_prova.pdf",
+      "page": 7,
+      "questionNumber": 20
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2021,
+      "sourceUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2021/1dia/unifesp2021_1dia_prova.pdf",
+      "answerKeyUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2021/1dia/unifesp2021_1dia_gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 20
+    },
+    "explanation": "Gabarito oficial: E · UNIFESP 2021 · V1 · questão 20.\n\nConceito e pré-requisitos\nReferência pronominal.\n\nResolução por etapas\n1. Identificar dados: A frase anterior fala de “the contrasting ways in which people approach contentious issues”.\n2. Escolher a estratégia: “Those of us more inclined to ‘couple’ see them as inextricably related to a broader matrix of factors”: o que se vê relacionado a outros fatores são as questões polêmicas, “contentious issues” (E).\n3. Aplicar o conceito: “Factors” (B) é aquilo a que elas se ligam; “ways” e “terms” não fazem sentido como coisas acopladas.\n4. Justificar: Teste substituindo: “see contentious issues as related...”.\n5. Conferir: Alternativa E.\n\nPadrão de cobrança e pegadinha\nMarcar B, termo mais próximo no trecho.\n\nRevisão ativa — responda sem consultar\n1. Que plural vem antes?\n2. O que é ligado a fatores?\n\nTransferência — Exercício autoral: a que se refere “the issue” na frase do coupler?\nCritérios de resposta:\n• À questão da vacina.\n• Mesmo exemplo."
+  },
+  {
+    "id": "unifesp_2021_v1_q21",
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Taxonomy and Terminology",
+    "prompt": "Leia o texto para responder às questões de 16 a 25.\n\nRemember the good old days, when you could have a heated-yet-enjoyable debate with your friends about things that didn’t matter that much — times when you could be a true fan of the Manchester United soccer team when you didn’t come from the city of Manchester?\n\nHow things have changed.\n\nNow disagreements feel deadly serious. Like when your colleague pronounces that wearing a face mask in public is a threat to his liberty. Or when you see that one of your friends has just tweeted that, actually, all lives matter. Before you know it, you’re feeling angry and forming harsh new judgments about your colleagues and friends. Let’s take a collective pause and breathe: there are some ways we can all try to have more civil disagreements in this febrile age of culture wars.\n\n1. ‘Coupling’ and ‘decoupling’\n\nThe first is to consider how inclined people are to ‘couple’ or ‘decouple’ topics involving wider political and social factors. Swedish data analyst John Nerst has used the terms to describe the contrasting ways in which people approach contentious issues. Those of us more inclined to ‘couple’ see them as inextricably related to a broader matrix of factors, whereas those more predisposed to ‘decouple’ prefer to consider an issue in isolation. To take a crude example, a decoupler might consider in isolation the question of whether a vaccine provides a degree of immunity to a virus; a coupler, by contrast, would immediately see the issue as inextricably entangled in a mesh of factors, such as pharmaceutical industry power and parental choice.\n\n2. ______\n\nMost of us are deeply committed to our beliefs, especially concerning moral and social issues, such that when we’re presented with facts that contradict our beliefs, we often choose to dismiss those facts, rather than update our beliefs.\n\nA study at Arizona State University, U.S., analysed more than 100,000 comments on a forum where users post their views on an issue and invite others to persuade them to change their mind. The researchers found that regardless of the kind of topic, people were more likely to change their mind when confronted with more evidence-based arguments. “Our work may suggest that while attitude change is hard-won, providing facts, statistics and citations for one’s arguments can convince people to change their minds,” they concluded.\n\n3. Just be nicer?\n\nFinally, it’s easier said than done, but let’s all try to be more respectful of and attentive to each other’s positions. We should do this not just for virtuous reasons, but because the more we create that kind of a climate, the more open-minded and intellectually flexible we will all be inclined to be. And then hopefully, collectively, we can start having more constructive disagreements — even in our present very difficult times.\n(Christian Jarrett. www.bbc.com, 14.10.2020. Adaptado.)\n\nNo trecho do quarto parágrafo “whereas those more predisposed to ‘decouple’ prefer to consider an issue in isolation”, o termo sublinhado introduz\n[Palavra sublinhada: whereas.]",
+    "options": [
+      {
+        "id": "a",
+        "text": "uma explicação."
+      },
+      {
+        "id": "b",
+        "text": "um exemplo."
+      },
+      {
+        "id": "c",
+        "text": "um contraste."
+      },
+      {
+        "id": "d",
+        "text": "uma condição."
+      },
+      {
+        "id": "e",
+        "text": "uma consequência."
+      }
+    ],
+    "correctOptionId": "c",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 7,
+        "url": "/question-media/oficiais/unifesp-2021-v1/p07.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "unifesp2021_1dia_prova.pdf",
+      "page": 7,
+      "questionNumber": 21
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2021,
+      "sourceUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2021/1dia/unifesp2021_1dia_prova.pdf",
+      "answerKeyUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2021/1dia/unifesp2021_1dia_gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 21
+    },
+    "explanation": "Gabarito oficial: C · UNIFESP 2021 · V1 · questão 21.\n\nConceito e pré-requisitos\nConectivo de contraste.\n\nResolução por etapas\n1. Identificar dados: “Whereas” equivale a “enquanto (por outro lado)”, “ao passo que”.\n2. Escolher a estratégia: Ele opõe dois grupos: os que acoplam o tema a outros fatores e os que preferem considerá-lo isolado. Introduz contraste (C).\n3. Aplicar o conceito: Não explica, não exemplifica (o exemplo vem depois: “To take a crude example”), não impõe condição nem consequência.\n4. Justificar: Sinônimos: “while”, “on the other hand”.\n5. Conferir: Alternativa C.\n\nPadrão de cobrança e pegadinha\nLer “whereas” como “where”, de lugar.\n\nRevisão ativa — responda sem consultar\n1. Que grupos são comparados?\n2. Onde começa o exemplo?\n\nTransferência — Exercício autoral: reescreva com “while”.\nCritérios de resposta:\n• “..., while those more predisposed to decouple...”.\n• Mesmo contraste."
+  },
+  {
+    "id": "unifesp_2021_v1_q22",
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Taxonomy and Terminology",
+    "prompt": "Leia o texto para responder às questões de 16 a 25.\n\nRemember the good old days, when you could have a heated-yet-enjoyable debate with your friends about things that didn’t matter that much — times when you could be a true fan of the Manchester United soccer team when you didn’t come from the city of Manchester?\n\nHow things have changed.\n\nNow disagreements feel deadly serious. Like when your colleague pronounces that wearing a face mask in public is a threat to his liberty. Or when you see that one of your friends has just tweeted that, actually, all lives matter. Before you know it, you’re feeling angry and forming harsh new judgments about your colleagues and friends. Let’s take a collective pause and breathe: there are some ways we can all try to have more civil disagreements in this febrile age of culture wars.\n\n1. ‘Coupling’ and ‘decoupling’\n\nThe first is to consider how inclined people are to ‘couple’ or ‘decouple’ topics involving wider political and social factors. Swedish data analyst John Nerst has used the terms to describe the contrasting ways in which people approach contentious issues. Those of us more inclined to ‘couple’ see them as inextricably related to a broader matrix of factors, whereas those more predisposed to ‘decouple’ prefer to consider an issue in isolation. To take a crude example, a decoupler might consider in isolation the question of whether a vaccine provides a degree of immunity to a virus; a coupler, by contrast, would immediately see the issue as inextricably entangled in a mesh of factors, such as pharmaceutical industry power and parental choice.\n\n2. ______\n\nMost of us are deeply committed to our beliefs, especially concerning moral and social issues, such that when we’re presented with facts that contradict our beliefs, we often choose to dismiss those facts, rather than update our beliefs.\n\nA study at Arizona State University, U.S., analysed more than 100,000 comments on a forum where users post their views on an issue and invite others to persuade them to change their mind. The researchers found that regardless of the kind of topic, people were more likely to change their mind when confronted with more evidence-based arguments. “Our work may suggest that while attitude change is hard-won, providing facts, statistics and citations for one’s arguments can convince people to change their minds,” they concluded.\n\n3. Just be nicer?\n\nFinally, it’s easier said than done, but let’s all try to be more respectful of and attentive to each other’s positions. We should do this not just for virtuous reasons, but because the more we create that kind of a climate, the more open-minded and intellectually flexible we will all be inclined to be. And then hopefully, collectively, we can start having more constructive disagreements — even in our present very difficult times.\n(Christian Jarrett. www.bbc.com, 14.10.2020. Adaptado.)\n\nThe subtitle that most closely represents the content of the fifth and sixth paragraphs is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Debating moral and social issues"
+      },
+      {
+        "id": "b",
+        "text": "The role of facts in disputes"
+      },
+      {
+        "id": "c",
+        "text": "Dealing with contradictory beliefs"
+      },
+      {
+        "id": "d",
+        "text": "Differences between facts and beliefs"
+      },
+      {
+        "id": "e",
+        "text": "Attaining attitude change"
+      }
+    ],
+    "correctOptionId": "b",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 7,
+        "url": "/question-media/oficiais/unifesp-2021-v1/p07.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "unifesp2021_1dia_prova.pdf",
+      "page": 7,
+      "questionNumber": 22
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2021,
+      "sourceUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2021/1dia/unifesp2021_1dia_prova.pdf",
+      "answerKeyUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2021/1dia/unifesp2021_1dia_gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 22
+    },
+    "explanation": "Gabarito oficial: B · UNIFESP 2021 · V1 · questão 22.\n\nConceito e pré-requisitos\nIdeia principal.\n\nResolução por etapas\n1. Identificar dados: A seção 2 está sem subtítulo. Ela diz que rejeitamos fatos que contrariam nossas crenças, mas um estudo mostra que argumentos baseados em evidência mudam opiniões.\n2. Escolher a estratégia: O fio comum é o papel dos fatos nas discussões: “The role of facts in disputes” (B).\n3. Aplicar o conceito: A é amplo demais; C e D tocam só a primeira parte; E (“mudança de atitude”) é a consequência, não o tema.\n4. Justificar: A conclusão do estudo reforça: “providing facts, statistics and citations... can convince people”.\n5. Conferir: Alternativa B.\n\nPadrão de cobrança e pegadinha\nMarcar E pela frase “attitude change is hard-won”.\n\nRevisão ativa — responda sem consultar\n1. O que as duas partes têm em comum?\n2. O que convence as pessoas segundo o estudo?\n\nTransferência — Exercício autoral: o que significa “hard-won”?\nCritérios de resposta:\n• Conquistado com dificuldade.\n• Won = ganho."
+  },
+  {
+    "id": "unifesp_2021_v1_q23",
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Taxonomy and Terminology",
+    "prompt": "Leia o texto para responder às questões de 16 a 25.\n\nRemember the good old days, when you could have a heated-yet-enjoyable debate with your friends about things that didn’t matter that much — times when you could be a true fan of the Manchester United soccer team when you didn’t come from the city of Manchester?\n\nHow things have changed.\n\nNow disagreements feel deadly serious. Like when your colleague pronounces that wearing a face mask in public is a threat to his liberty. Or when you see that one of your friends has just tweeted that, actually, all lives matter. Before you know it, you’re feeling angry and forming harsh new judgments about your colleagues and friends. Let’s take a collective pause and breathe: there are some ways we can all try to have more civil disagreements in this febrile age of culture wars.\n\n1. ‘Coupling’ and ‘decoupling’\n\nThe first is to consider how inclined people are to ‘couple’ or ‘decouple’ topics involving wider political and social factors. Swedish data analyst John Nerst has used the terms to describe the contrasting ways in which people approach contentious issues. Those of us more inclined to ‘couple’ see them as inextricably related to a broader matrix of factors, whereas those more predisposed to ‘decouple’ prefer to consider an issue in isolation. To take a crude example, a decoupler might consider in isolation the question of whether a vaccine provides a degree of immunity to a virus; a coupler, by contrast, would immediately see the issue as inextricably entangled in a mesh of factors, such as pharmaceutical industry power and parental choice.\n\n2. ______\n\nMost of us are deeply committed to our beliefs, especially concerning moral and social issues, such that when we’re presented with facts that contradict our beliefs, we often choose to dismiss those facts, rather than update our beliefs.\n\nA study at Arizona State University, U.S., analysed more than 100,000 comments on a forum where users post their views on an issue and invite others to persuade them to change their mind. The researchers found that regardless of the kind of topic, people were more likely to change their mind when confronted with more evidence-based arguments. “Our work may suggest that while attitude change is hard-won, providing facts, statistics and citations for one’s arguments can convince people to change their minds,” they concluded.\n\n3. Just be nicer?\n\nFinally, it’s easier said than done, but let’s all try to be more respectful of and attentive to each other’s positions. We should do this not just for virtuous reasons, but because the more we create that kind of a climate, the more open-minded and intellectually flexible we will all be inclined to be. And then hopefully, collectively, we can start having more constructive disagreements — even in our present very difficult times.\n(Christian Jarrett. www.bbc.com, 14.10.2020. Adaptado.)\n\nNo trecho do último parágrafo “we will all be inclined to be”, o termo sublinhado indica uma\n[Palavra sublinhada: will.]",
+    "options": [
+      {
+        "id": "a",
+        "text": "decisão."
+      },
+      {
+        "id": "b",
+        "text": "necessidade."
+      },
+      {
+        "id": "c",
+        "text": "certeza."
+      },
+      {
+        "id": "d",
+        "text": "possibilidade."
+      },
+      {
+        "id": "e",
+        "text": "sugestão."
+      }
+    ],
+    "correctOptionId": "d",
+    "difficulty": "hard",
+    "originalPages": [
+      {
+        "page": 7,
+        "url": "/question-media/oficiais/unifesp-2021-v1/p07.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "unifesp2021_1dia_prova.pdf",
+      "page": 7,
+      "questionNumber": 23
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2021,
+      "sourceUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2021/1dia/unifesp2021_1dia_prova.pdf",
+      "answerKeyUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2021/1dia/unifesp2021_1dia_gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 23
+    },
+    "explanation": "Gabarito oficial: D · UNIFESP 2021 · V1 · questão 23.\n\nConceito e pré-requisitos\nModalidade.\n\nResolução por etapas\n1. Identificar dados: “The more we create that kind of a climate, the more open-minded... we will all be inclined to be” é uma estrutura comparativa progressiva: um resultado depende de outra condição.\n2. Escolher a estratégia: O “will” projeta uma consequência que só ocorre se o clima for criado; somado a “inclined to be” e a “hopefully” na frase seguinte, o autor apresenta uma possibilidade, não uma certeza. A banca considera D.\n3. Aplicar o conceito: Não há decisão, necessidade nem sugestão no verbo; a sugestão está em “let’s all try”, antes.\n4. Justificar: C (certeza) é a leitura isolada de “will”; o contexto relativiza.\n5. Conferir: Alternativa D.\n\nPadrão de cobrança e pegadinha\nLer “will” sempre como certeza.\n\nRevisão ativa — responda sem consultar\n1. O resultado depende de quê?\n2. Que palavras atenuam a afirmação?\n\nTransferência — Exercício autoral: traduza “the more..., the more...”.\nCritérios de resposta:\n• “Quanto mais..., mais...”.\n• Comparativo progressivo."
+  },
+  {
+    "id": "unifesp_2021_v1_q24",
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Taxonomy and Terminology",
+    "prompt": "Leia o texto para responder às questões de 16 a 25.\n\nRemember the good old days, when you could have a heated-yet-enjoyable debate with your friends about things that didn’t matter that much — times when you could be a true fan of the Manchester United soccer team when you didn’t come from the city of Manchester?\n\nHow things have changed.\n\nNow disagreements feel deadly serious. Like when your colleague pronounces that wearing a face mask in public is a threat to his liberty. Or when you see that one of your friends has just tweeted that, actually, all lives matter. Before you know it, you’re feeling angry and forming harsh new judgments about your colleagues and friends. Let’s take a collective pause and breathe: there are some ways we can all try to have more civil disagreements in this febrile age of culture wars.\n\n1. ‘Coupling’ and ‘decoupling’\n\nThe first is to consider how inclined people are to ‘couple’ or ‘decouple’ topics involving wider political and social factors. Swedish data analyst John Nerst has used the terms to describe the contrasting ways in which people approach contentious issues. Those of us more inclined to ‘couple’ see them as inextricably related to a broader matrix of factors, whereas those more predisposed to ‘decouple’ prefer to consider an issue in isolation. To take a crude example, a decoupler might consider in isolation the question of whether a vaccine provides a degree of immunity to a virus; a coupler, by contrast, would immediately see the issue as inextricably entangled in a mesh of factors, such as pharmaceutical industry power and parental choice.\n\n2. ______\n\nMost of us are deeply committed to our beliefs, especially concerning moral and social issues, such that when we’re presented with facts that contradict our beliefs, we often choose to dismiss those facts, rather than update our beliefs.\n\nA study at Arizona State University, U.S., analysed more than 100,000 comments on a forum where users post their views on an issue and invite others to persuade them to change their mind. The researchers found that regardless of the kind of topic, people were more likely to change their mind when confronted with more evidence-based arguments. “Our work may suggest that while attitude change is hard-won, providing facts, statistics and citations for one’s arguments can convince people to change their minds,” they concluded.\n\n3. Just be nicer?\n\nFinally, it’s easier said than done, but let’s all try to be more respectful of and attentive to each other’s positions. We should do this not just for virtuous reasons, but because the more we create that kind of a climate, the more open-minded and intellectually flexible we will all be inclined to be. And then hopefully, collectively, we can start having more constructive disagreements — even in our present very difficult times.\n(Christian Jarrett. www.bbc.com, 14.10.2020. Adaptado.)\n\nIt is an explicit opinion by the author of the text:",
+    "options": [
+      {
+        "id": "a",
+        "text": "“Decoupling” is better than “coupling” because more factors in a situation are considered."
+      },
+      {
+        "id": "b",
+        "text": "Wider political and social factors have a decisive role in personal relationships."
+      },
+      {
+        "id": "c",
+        "text": "Respect and understanding is what can save us from all the difficulties we everyday face."
+      },
+      {
+        "id": "d",
+        "text": "Life has changed to the worse, as people have become more and more rancorous."
+      },
+      {
+        "id": "e",
+        "text": "People’s convictions tend to exert considerable influence on their appreciation of an issue."
+      }
+    ],
+    "correctOptionId": "e",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 7,
+        "url": "/question-media/oficiais/unifesp-2021-v1/p07.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "unifesp2021_1dia_prova.pdf",
+      "page": 7,
+      "questionNumber": 24
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2021,
+      "sourceUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2021/1dia/unifesp2021_1dia_prova.pdf",
+      "answerKeyUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2021/1dia/unifesp2021_1dia_gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 24
+    },
+    "explanation": "Gabarito oficial: E · UNIFESP 2021 · V1 · questão 24.\n\nConceito e pré-requisitos\nOpinião × informação.\n\nResolução por etapas\n1. Identificar dados: É preciso achar o que o autor afirma com voz própria.\n2. Escolher a estratégia: Na seção 2 ele afirma: “Most of us are deeply committed to our beliefs..., we often choose to dismiss those facts”. Nossas convicções influenciam como avaliamos um tema (E).\n3. Aplicar o conceito: A compara coupling e decoupling, o que o texto não faz; B atribui papel decisivo a fatores; C exagera (“save us from all difficulties”); D (“life has changed to the worse”) não é afirmado.\n4. Justificar: Opinião explícita = dita, não inferida.\n5. Conferir: Alternativa E.\n\nPadrão de cobrança e pegadinha\nMarcar D a partir de “How things have changed”.\n\nRevisão ativa — responda sem consultar\n1. Onde o autor fala de convicções?\n2. O texto prefere decoupling?\n\nTransferência — Exercício autoral: “appreciation” em E significa?\nCritérios de resposta:\n• Avaliação, apreciação de um tema.\n• Não “gratidão”."
+  },
+  {
+    "id": "unifesp_2021_v1_q25",
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Taxonomy and Terminology",
+    "prompt": "Leia o texto para responder às questões de 16 a 25.\n\nRemember the good old days, when you could have a heated-yet-enjoyable debate with your friends about things that didn’t matter that much — times when you could be a true fan of the Manchester United soccer team when you didn’t come from the city of Manchester?\n\nHow things have changed.\n\nNow disagreements feel deadly serious. Like when your colleague pronounces that wearing a face mask in public is a threat to his liberty. Or when you see that one of your friends has just tweeted that, actually, all lives matter. Before you know it, you’re feeling angry and forming harsh new judgments about your colleagues and friends. Let’s take a collective pause and breathe: there are some ways we can all try to have more civil disagreements in this febrile age of culture wars.\n\n1. ‘Coupling’ and ‘decoupling’\n\nThe first is to consider how inclined people are to ‘couple’ or ‘decouple’ topics involving wider political and social factors. Swedish data analyst John Nerst has used the terms to describe the contrasting ways in which people approach contentious issues. Those of us more inclined to ‘couple’ see them as inextricably related to a broader matrix of factors, whereas those more predisposed to ‘decouple’ prefer to consider an issue in isolation. To take a crude example, a decoupler might consider in isolation the question of whether a vaccine provides a degree of immunity to a virus; a coupler, by contrast, would immediately see the issue as inextricably entangled in a mesh of factors, such as pharmaceutical industry power and parental choice.\n\n2. ______\n\nMost of us are deeply committed to our beliefs, especially concerning moral and social issues, such that when we’re presented with facts that contradict our beliefs, we often choose to dismiss those facts, rather than update our beliefs.\n\nA study at Arizona State University, U.S., analysed more than 100,000 comments on a forum where users post their views on an issue and invite others to persuade them to change their mind. The researchers found that regardless of the kind of topic, people were more likely to change their mind when confronted with more evidence-based arguments. “Our work may suggest that while attitude change is hard-won, providing facts, statistics and citations for one’s arguments can convince people to change their minds,” they concluded.\n\n3. Just be nicer?\n\nFinally, it’s easier said than done, but let’s all try to be more respectful of and attentive to each other’s positions. We should do this not just for virtuous reasons, but because the more we create that kind of a climate, the more open-minded and intellectually flexible we will all be inclined to be. And then hopefully, collectively, we can start having more constructive disagreements — even in our present very difficult times.\n(Christian Jarrett. www.bbc.com, 14.10.2020. Adaptado.)\n\n[Cartaz “Let’s Work it Out!” com o acróstico RESOLVE: Reach Out — come together with the person you are having conflict with; Engage in a Conversation — remain calm and make sure to talk one at a time; Seek to Solve the Problem — agree to come up with sensible solutions you both can accept; Open Up — calmly communicate your side of the story to explain how you feel; Listen Intently — listen to the other person so that you understand their point of view; Voice Solutions — brainstorm solutions to resolve your conflict together; End on a Good Note — agree to the solutions; give a compliment and shake hands.]\n(pinterest.com)\n\nA afirmação da figura que melhor dialoga com o conteúdo do último parágrafo do texto de Christian Jarrett é:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Listen to the other person so that you understand their point of view."
+      },
+      {
+        "id": "b",
+        "text": "Remain calm and make sure to talk one at a time."
+      },
+      {
+        "id": "c",
+        "text": "Come together with the person you are having conflict with."
+      },
+      {
+        "id": "d",
+        "text": "Agree to come up with sensible solutions you both can accept."
+      },
+      {
+        "id": "e",
+        "text": "Brainstorm solutions to resolve your conflict together."
+      }
+    ],
+    "correctOptionId": "a",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 7,
+        "url": "/question-media/oficiais/unifesp-2021-v1/p07.webp"
+      },
+      {
+        "page": 9,
+        "url": "/question-media/oficiais/unifesp-2021-v1/p09.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "unifesp2021_1dia_prova.pdf",
+      "page": 7,
+      "questionNumber": 25
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2021,
+      "sourceUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2021/1dia/unifesp2021_1dia_prova.pdf",
+      "answerKeyUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2021/1dia/unifesp2021_1dia_gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 25
+    },
+    "explanation": "Gabarito oficial: A · UNIFESP 2021 · V1 · questão 25.\n\nConceito e pré-requisitos\nRelação entre textos.\n\nResolução por etapas\n1. Identificar dados: O último parágrafo pede que sejamos “more respectful of and attentive to each other’s positions”.\n2. Escolher a estratégia: Ser atento à posição do outro corresponde a “Listen to the other person so that you understand their point of view” (A).\n3. Aplicar o conceito: B fala de turnos de fala; C, de aproximação; D e E, de soluções conjuntas: passos de resolução, não atenção à posição alheia.\n4. Justificar: O cartaz traz o acróstico RESOLVE, com sete passos.\n5. Conferir: Alternativa A.\n\nPadrão de cobrança e pegadinha\nMarcar E por “together”.\n\nRevisão ativa — responda sem consultar\n1. O que o último parágrafo pede?\n2. Qual passo trata do ponto de vista do outro?\n\nTransferência — Exercício autoral: qual passo do cartaz fala de você mesmo?\nCritérios de resposta:\n• “Open Up”: comunicar com calma seu lado da história.\n• Expressão de si."
   }
 ]
