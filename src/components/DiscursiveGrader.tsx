@@ -1,5 +1,6 @@
 import { useMemo, useState } from 'react';
 import { CheckCircle2, CircleDashed, XCircle } from 'lucide-react';
+import { formatEstimate, gradingScale } from '../lib/discursiveScale';
 import { estimateScore, gradingProblems, MISS_LABELS, type CheckVerdict, type DiscursiveGrading, type ItemGrade, type MissWhere, type SuggestedVerdicts } from '../lib/discursiveGrading';
 
 const VERDICTS: { value: CheckVerdict; label: string; icon: typeof CheckCircle2; color: string }[] = [
@@ -15,8 +16,8 @@ const VERDICTS: { value: CheckVerdict; label: string; icon: typeof CheckCircle2;
  */
 export function DiscursiveGrader({ checks, letters, ids, suggested, disabled, toNotebook, onToNotebookChange, onSave, maxScore = 4 }: {
   checks: string[][];
-  /** Nota máxima da questão na banca (discursiveMaxScore): 4 na Famerp, 5 na Fuvest. */
-  maxScore?: number;
+  /** Nota máxima da questão na banca (discursiveMaxScore): 4 na Famerp, 5 na Fuvest, null sem escala publicada. */
+  maxScore?: number | null;
   letters: string[];
   /** Identificadores dos critérios ("a1"…), na mesma forma de checks. */
   ids?: string[][];
@@ -50,7 +51,7 @@ export function DiscursiveGrader({ checks, letters, ids, suggested, disabled, to
 
   const answered = checks.every((item, i) => item.every((_, j) => verdicts[key(i, j)]));
   const problems = gradingProblems(items);
-  const score = estimateScore(items, maxScore);
+  const score = estimateScore(items, gradingScale(maxScore));
 
   return (
     <section aria-labelledby="grader-title" className="rounded-xl border border-[var(--line)] p-4 space-y-4 text-xs">
@@ -101,8 +102,8 @@ export function DiscursiveGrader({ checks, letters, ids, suggested, disabled, to
       ))}
 
       <div className="rounded-lg p-3 space-y-2" style={{ background: 'color-mix(in srgb, var(--action-primary) 8%, transparent)' }}>
-        <p className="text-sm text-[var(--text)]" aria-live="polite">{answered ? <>Nota estimada: <b>{score.toLocaleString('pt-BR')} de {maxScore}</b></> : 'Marque todos os critérios para ver a nota estimada.'}</p>
-        <p className="text-[11px] text-[var(--dim)]">Estimativa: cada item pesa igual e cada critério dentro dele também. A banca não publica a divisão interna dos {maxScore} pontos.</p>
+        <p className="text-sm text-[var(--text)]" aria-live="polite">{answered ? <>Nota estimada: <b>{formatEstimate(score, maxScore)}</b></> : 'Marque todos os critérios para ver a nota estimada.'}</p>
+        <p className="text-[11px] text-[var(--dim)]">Estimativa: cada item pesa igual e cada critério dentro dele também. {maxScore === null ? 'A banca não publica quanto vale cada item, por isso a nota sai em porcentagem.' : `A banca não publica a divisão interna dos ${maxScore} pontos.`}</p>
         <label className="flex items-center gap-2">
           <input type="checkbox" checked={toNotebook} disabled={disabled} onChange={(e) => onToNotebookChange(e.target.checked)} />
           Mandar cada ponto perdido para o Caderno de Erros

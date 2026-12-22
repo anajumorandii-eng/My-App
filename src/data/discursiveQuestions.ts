@@ -9,11 +9,13 @@
 // em vez de adivinhados.
 
 import { DiscursiveQuestion } from '../types';
+import { mediaUrl } from '../lib/mediaBase';
 import { famerp2026Discursive } from './discursiveFamerp2026';
 import { famerp2025Discursive } from './discursiveFamerp2025';
 import { famerp2024Discursive } from './discursiveFamerp2024';
 import { famerp2023Discursive } from './discursiveFamerp2023';
 import { famerp2022Discursive } from './discursiveFamerp2022';
+import { unifesp2026Discursive } from './discursiveUnifesp2026';
 import { fuvest2026Discursive } from './discursiveFuvest2026';
 import { fuvest2025Discursive } from './discursiveFuvest2025';
 import { fuvest2024Discursive } from './discursiveFuvest2024';
@@ -24,7 +26,7 @@ export const boardExamStructure: Record<string, string> = {
   'Unicamp / Comvest': '2ª fase em 2 dias consecutivos, ~28 questões dissertativas + redação, até 5h por dia.',
   'Unesp / Vunesp': '2ª fase em 2 dias, 36 questões discursivas + redação, 5h por dia (dia 1: Humanas + Natureza/Matemática; dia 2: Linguagens + redação).',
   Famerp: '2º dia: 20 questões discursivas (8 de Biologia, 6 de Química, 6 de Física) e a redação, em 4h. Cada questão vale de 0 a 4 pontos.',
-  Unifesp: 'Prova II (dia 2) com 20 questões discursivas, aprox. 5 de cada: Biologia, Química, Física e Matemática, em 4h.',
+  Unifesp: 'Prova II (dia 2) com 20 questões discursivas, 5 de cada: Biologia, Química, Física e Matemática, em 4h.',
 };
 
 export const discursiveQuestions: DiscursiveQuestion[] = [
@@ -990,6 +992,7 @@ export const discursiveQuestions: DiscursiveQuestion[] = [
     subject: 'Biologia',
     topic: 'Splicing, splicing alternativo e duplicação gênica — Atrofia Muscular Espinhal 5q',
     prompt: 'A Atrofia Muscular Espinhal (AME) 5q é uma doença neuromuscular hereditária autossômica recessiva, causada por mutações no gene SMN1. Isso impede a produção da proteína SMN funcional, vital para os neurônios motores. O gene SMN2, quase idêntico ao SMN1, difere apenas de uma base nucleotídica (C por T) que gera a exclusão do éxon 7 e proteínas truncadas ou instáveis. Apesar disso, o gene SMN2 também ocasiona uma pequena produção de proteínas SMN funcionais. O medicamento Nusinersena é um oligonucleotídeo antissenso (ASO) que se liga ao RNAm do gene SMN2, impede a exclusão do éxon 7 durante o splicing e promove maior produção de proteína SMN funcional, melhorando as manifestações clínicas.',
+    figures: [{ url: mediaUrl('/question-media/discursivas/unifesp-2026/q05.webp'), alt: 'Genes SMN1 e SMN2 em indivíduo saudável e em indivíduo com AME 5q tratado com Nusinersena' }],
     subItems: [
       { letter: 'a', prompt: 'Considere que os alelos M1 e m1 representam, respectivamente, as formas funcional e mutante do gene SMN1, enquanto o alelo M2 representa o gene SMN2. Qual o genótipo de uma pessoa com AME 5q homozigota para o gene SMN2? Que tipo de mutação estrutural possibilita aumentar o número de cópias do gene SMN2 em um mesmo cromossomo?' },
       { letter: 'b', prompt: 'Em que consiste o splicing em uma molécula de pré-RNAm? Por que o medicamento Nusinersena, ao impedir a exclusão do éxon 7, pode ser considerado um indutor de splicing alternativo?' },
@@ -1027,6 +1030,7 @@ export const discursiveQuestions: DiscursiveQuestion[] = [
   ...famerp2024Discursive,
   ...famerp2023Discursive,
   ...famerp2022Discursive,
+  ...unifesp2026Discursive,
   ...fuvest2026Discursive,
   ...fuvest2025Discursive,
   ...fuvest2024Discursive,

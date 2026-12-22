@@ -2,7 +2,7 @@ import React, { useContext, useEffect, useMemo, useRef, useState } from 'react';
 import { Link, UNSAFE_LocationContext } from 'react-router-dom';
 import { discursiveQuestions, boardExamStructure } from '../data/discursiveQuestions';
 import { expectedChecks } from '../data/expectedChecks';
-import { discursiveMaxScore } from '../lib/discursiveScale';
+import { discursiveMaxScore, formatEstimate, gradingScale } from '../lib/discursiveScale';
 import { DiscursiveGrader, HowToGradeGuide } from '../components/DiscursiveGrader';
 import { criterionIds, errorLogsFromGrading, missSummary, MISS_LABELS, parseAiScore, parseCriteriaVerdicts, ratingFromScore, splitIdealAnswer, stripCriteriaBlock, type DiscursiveGrading } from '../lib/discursiveGrading';
 import { addUserErrorLog } from '../lib/userData';
@@ -247,7 +247,7 @@ function DiscursiveTraining() {
   const saveGrading = async (grading: DiscursiveGrading, toNotebook: boolean) => {
     if (!question || rating || savingRating) return;
     const epoch = feedbackEpoch.current;
-    const value = ratingFromScore(grading.score, maxScore ?? 4);
+    const value = ratingFromScore(grading.score, gradingScale(maxScore));
     const date = new Date().toISOString();
     setSavingRating(true); setFeedbackError(null);
     // A gravação (tentativa, Caderno, domínio) vai até o fim mesmo se ela
@@ -679,11 +679,11 @@ function DiscursiveTraining() {
 
               {checks ? (gradingResult ? (
                 <div role="status" className="rounded-xl border border-[var(--line)] p-3 text-xs text-[var(--text)]">
-                  <p className="font-semibold">Correção salva: nota estimada {gradingResult.score.toLocaleString('pt-BR')} de {maxScore ?? 4}.</p>
+                  <p className="font-semibold">Correção salva: nota estimada {formatEstimate(gradingResult.score, maxScore)}.</p>
                   <p className="text-[var(--dim)] mt-1">{gradingResult.logged > 0 ? `${gradingResult.logged} ${gradingResult.logged === 1 ? 'ponto perdido foi' : 'pontos perdidos foram'} para o Caderno de Erros.` : 'Nenhum ponto foi para o Caderno de Erros.'} Agora reescreva só o item que perdeu ponto, em até três linhas.</p>
                 </div>
               ) : (
-                <DiscursiveGrader key={`${question.id}:${aiSuggestionKey}`} maxScore={maxScore ?? 4} checks={checks} letters={checkLetters} ids={checkIds} suggested={aiSuggested} disabled={savingRating} toNotebook={toNotebook} onToNotebookChange={setToNotebook} onSave={(g, n) => void saveGrading(g, n)} />
+                <DiscursiveGrader key={`${question.id}:${aiSuggestionKey}`} maxScore={maxScore} checks={checks} letters={checkLetters} ids={checkIds} suggested={aiSuggested} disabled={savingRating} toNotebook={toNotebook} onToNotebookChange={setToNotebook} onSave={(g, n) => void saveGrading(g, n)} />
               )) : (
               <div>
                 <div className="flex items-center justify-between mb-2">
