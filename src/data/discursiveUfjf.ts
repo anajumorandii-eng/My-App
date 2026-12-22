@@ -45,9 +45,6 @@ export interface Entrada {
 // fase de recursos. Em 2024 e 2026 as versões finais tiveram correções.
 const PRELIMINAR = 'Conferida com a resposta esperada preliminar da banca, publicada antes dos recursos.';
 
-// Não há resposta esperada das discursivas de 2021 no site da Copese.
-const SEM_GABARITO = 'A banca não publicou a resposta esperada desta edição: a resolução é do CRIVO e não pôde ser comparada com a oficial.';
-
 const SEM_FIGURA = 'A imagem original não foi reproduzida; a descrição entre colchetes traz o que é preciso para responder.';
 
 const y2027: Entrada[] = [
@@ -843,7 +840,7 @@ function montar(ano: number, e: Entrada): DiscursiveQuestion {
     suggestedMinutes: 15,
     sourceUrl: UPLOADS + CADERNOS[ano][dia],
     ...(e.figures ? { figures: e.figures.map(([nome, alt]) => ({ url: mediaUrl(`/question-media/discursivas/ufjf-pism-${ano}/${nome}.webp`), alt })) } : {}),
-    note: [origem, e.note, ano === 2027 ? PRELIMINAR : '', ano === 2021 ? SEM_GABARITO : ''].filter(Boolean).join(' '),
+    note: [origem, e.note, ano === 2027 ? PRELIMINAR : ''].filter(Boolean).join(' '),
   };
 }
 
