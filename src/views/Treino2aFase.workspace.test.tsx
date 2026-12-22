@@ -9,6 +9,14 @@ vi.mock('../context/AuthContext', () => ({ useAuth: () => ({ user: { uid: 'stude
 vi.mock('../hooks/useDiscursiveAttempts', () => ({ useDiscursiveAttempts: () => ({ attempts: [], addAttempt: mocks.save, isPersisted: true }) }));
 vi.mock('../hooks/useUserMastery', () => ({ useUserMastery: () => ({ updateMastery: mocks.mastery }) }));
 vi.mock('../lib/aiClient', () => ({ requestAiTextStream: mocks.stream, aiErrorMessage: () => 'Sem conexão com a IA.' }));
+// Estes testes cobrem a autoavaliação de questão ainda sem critérios de
+// correção. Toda questão da Unifesp tende a ganhar os seus, então a lista é
+// esvaziada só para o id usado aqui, em vez de depender de um que falte.
+vi.mock('../data/expectedChecks', async (original) => {
+  const { expectedChecks } = await original<typeof import('../data/expectedChecks')>();
+  const { disc_unifesp_bio_2026_javaporco: _semCriterios, ...rest } = expectedChecks;
+  return { expectedChecks: rest };
+});
 beforeEach(() => { localStorage.clear(); vi.clearAllMocks(); mocks.save.mockResolvedValue(true); mocks.mastery.mockResolvedValue(true); mocks.errorLog.mockResolvedValue(undefined); });
 const open = () => render(<MemoryRouter><Treino2aFase /></MemoryRouter>);
 

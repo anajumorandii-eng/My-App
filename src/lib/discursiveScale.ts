@@ -13,3 +13,12 @@ export function discursiveMaxScore(board: string | undefined): number | null {
   if (b.includes('fuvest')) return 5;
   return null;
 }
+
+/** Escala interna da correção guiada: a da banca ou, sem ela, 0 a 100. */
+export const gradingScale = (max: number | null): number => max ?? 100;
+
+/** "3,5 de 4" onde a banca publica a escala; "88%" onde não publica. A tela
+ * completava com 4 e atribuiria à Unifesp uma nota que ela não divulga. */
+export function formatEstimate(score: number, max: number | null): string {
+  return max === null ? `${Math.round(score)}%` : `${score.toLocaleString('pt-BR')} de ${max}`;
+}
