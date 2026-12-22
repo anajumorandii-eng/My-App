@@ -247,4 +247,85 @@ export const unifespExpectedChecks: Record<string, string[][]> = {
     ['1.000 turistas.', '18%.'],
     ['650 não italianos.', '28/65.'],
   ],
+  // 2023
+  disc_unifesp_2023_q01: [
+    ['Fosfolipídios.', 'Caudas hidrofóbicas barram a passagem da água.'],
+    ['Fluidez da membrana.', 'Receptores que se ligam à acetilcolina.'],
+  ],
+  disc_unifesp_2023_q02: [
+    ['Solo alagado e pobre em oxigênio.', 'Captam O₂ do ar para a respiração das raízes.'],
+    ['Não têm associação com bactérias fixadoras de nitrogênio.', 'Vacúolo mais concentrado que o ambiente: a água entra por osmose.'],
+  ],
+  disc_unifesp_2023_q03: [
+    ['Sistema cardiovascular.', 'Colesterol.'],
+    ['Gráfico 2.', 'Retroalimentação negativa reduz FSH e LH.', 'Sem esses hormônios, cai a produção de espermatozoides.'],
+  ],
+  disc_unifesp_2023_q04: [
+    ['Cromossomo Y.', '46 cromossomos.'],
+    ['DNA mitocondrial.', 'Pais Aa.', '1/8 e 3/8, nas duas ordens possíveis.', '3/32.'],
+  ],
+  disc_unifesp_2023_q05: [
+    ['Competição por alimento, com queda das populações nativas.', '4º nível trófico (consumidor terciário).'],
+    ['O DNA codificante é transcrito e traduzido na proteína fluorescente.', '100%, pois todas as células vêm do zigoto por mitose.'],
+  ],
+  disc_unifesp_2023_q06: [
+    ['CO₂ com duas ligações duplas e dois pares não ligantes em cada O.', 'Linear.'],
+    ['Gás: moléculas afastadas e desordenadas.', 'Sólido: moléculas próximas e em arranjo regular.', '9 moléculas nos dois desenhos.'],
+  ],
+  disc_unifesp_2023_q07: [
+    ['HO–CH₂–CH₂–OH.', 'Álcool (diálcool).'],
+    ['440 kg com rendimento total.', 'Cerca de 489 kg com 90%.'],
+  ],
+  disc_unifesp_2023_q08: [
+    ['5,0 × 10⁻³ g/L.', 'Cerca de 3,6 × 10⁻⁵ mol/L.'],
+    ['Kps = [Ba²⁺]·[SO₄²⁻].', '1 × 10⁻⁵ mol/L.'],
+  ],
+  disc_unifesp_2023_q09: [
+    ['Cu → Cu²⁺ + 2 e⁻.', 'Elétrons do cobre para a prata.'],
+    ['–0,46 V.', 'A tensão não muda: 0,00 – (–0,46) = 0,46 V.'],
+  ],
+  disc_unifesp_2023_q10: [
+    ['Fenol.', 'Éter.'],
+    ['NaCl.', 'NH₄Cl.'],
+  ],
+  disc_unifesp_2023_q11: [
+    ['80 J após o chute.', '140 J em C.'],
+    ['Componente vertical de 10 m/s.', 'h = 5 m.', '3 s.'],
+  ],
+  disc_unifesp_2023_q12: [
+    ['Zero em AB.', '–1.200 J em CA.'],
+    ['0,25 mol.', 'P_B = 6 × 10⁵ N/m².'],
+  ],
+  disc_unifesp_2023_q13: [
+    ['700 N da pessoa.', 'Momentos em relação à borda do tanque.', '1.400 N do pino.'],
+    ['θ = 30º.', 'Imagem 0,6 m abaixo da superfície.', '2,7 m.'],
+  ],
+  disc_unifesp_2023_q14: [
+    ['v = 2 m/s.', 'λ = 8 m.', 'f = 0,25 Hz.'],
+    ['Velocidade média de 1/3 m/s.', 'Velocidade máxima de 1,5 m/s.'],
+  ],
+  disc_unifesp_2023_q15: [
+    ['110 C.', 'R₁ = 240 Ω.'],
+    ['300 W.', '2,0 A no ramo das L₂.', 'R₂ = 40 Ω.'],
+  ],
+  disc_unifesp_2023_q16: [
+    ['3,7 g de massa corporal.', '92,5 mg.'],
+    ['Iguala os totais de batimentos.', '58 anos.'],
+  ],
+  disc_unifesp_2023_q17: [
+    ['PR = 5 cm.', 'QS = 37,5 mm.'],
+    ['Catetos de 6,25 cm e 3 cm para a diagonal.', 'Área = metade do quadrado da diagonal.', 'Cerca de 24,03 cm².'],
+  ],
+  disc_unifesp_2023_q18: [
+    ['m = 1.', 'n = π/10.'],
+    ['Cristas a 4 m.', 'Comprimento de onda de 4 m.'],
+  ],
+  disc_unifesp_2023_q19: [
+    ['xy = 136,80.', '(x + 4)(y – 0,35) = 136,50.'],
+    ['Elimina y.', '7x² + 22x – 10.944 = 0.'],
+  ],
+  disc_unifesp_2023_q20: [
+    ['Caio e David: 2 modos.', '4 combinações.'],
+    ['24 combinações.', '500%.'],
+  ],
 };
