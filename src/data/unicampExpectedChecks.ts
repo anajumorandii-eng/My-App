@@ -606,4 +606,136 @@ export const unicampExpectedChecks: Record<string, string[][]> = {
     ['Maior massa molar: menor Kp e reaplicação mais tardia.', 'Mais hidrofóbico: maior Kp e reaplicação mais cedo.'],
     ['Absorção direta por olhos, vias aéreas e boca.', 'Descarte contamina a água, que é ingerida.'],
   ],
+
+  // 2022, 1º dia (comum)
+  disc_unicamp_2022_d1_q01: [
+    ['Ruído que se revela invasão de ratos no seminário contra ratos.', 'Dois elementos, como isolamento da casa e luxo do evento.'],
+    ['Os ratos que invadem a reunião das autoridades.', 'Liga a alegoria à ditadura militar (1977).'],
+  ],
+  disc_unicamp_2022_d1_q02: [
+    ['Quatro pares de opostos.', 'Pares ligados ao tempo ou ao amor, como claro/escuro.'],
+    ['Tese: o tempo vence tudo, menos a tristeza do eu lírico.', 'Explica as duas partes e o papel do “Mas”.'],
+  ],
+  disc_unicamp_2022_d1_q03: [
+    ['Aspecto econômico, como a busca do ouro.', 'Aspecto religioso, como a conversão.'],
+    ['A fala indígena não é escutada nas duas cenas.', 'Relaciona ao desrespeito atual a direitos e terras.'],
+  ],
+  disc_unicamp_2022_d1_q04: [
+    ['Duas semelhanças, como mesma história e elementos narrativos.', 'Duas diferenças, como extensão e público.'],
+    ['Seleciona dois trechos.', 'Explica o humor pela metalinguagem ou quebra de expectativa.'],
+  ],
+  disc_unicamp_2022_d1_q05: [
+    ['Conversa vazia, repetida.', 'Critica o discurso que romantiza a precariedade.'],
+    ['Pincel x vassoura: arte x trabalho braçal.', 'Liga à falta de referências de artistas negros e periféricos.'],
+  ],
+  disc_unicamp_2022_d1_q06: [
+    ['Proposta com registro sonoro, como podcast.', 'Justifica pela oralidade.'],
+    ['Dois ganhos da escuta: integração, sustentabilidade.', 'Duas perdas da visão: isolamento, dominação.'],
+  ],
+  disc_unicamp_2022_d1_q07: [
+    ['“Paraibada” liga o povo paraibano a ato ruim.', 'Reescreve sem marcar origem.'],
+    ['Inversão de “força de expressão” para “expressão de força”.', 'Paraíba como povo forte e resistente.'],
+  ],
+  disc_unicamp_2022_d1_q08: [
+    ['Pessoas negras, sobretudo da periferia.', 'Transcreve dois versos do rap.'],
+    ['Duas semelhanças: desejo de voar e queda.', 'Duas diferenças, como a causa da queda.'],
+  ],
+  disc_unicamp_2022_d1_q09: [
+    ['Limite de 14 dias para cultivar embriões humanos.', 'Regra flexibilizada; estudo de perdas e doenças congênitas.'],
+    ['Cerca de uma semana, no útero.', 'Gastrulação forma os três folhetos.'],
+  ],
+  disc_unicamp_2022_d1_q10: [
+    ['Compromisso de não repetir as atrocidades da guerra.', 'Holocausto, com explicação.'],
+    ['Outro ato do Artigo II.', 'Ruanda ou Srebrenica, com contexto.'],
+  ],
+
+  // 2022, Ciências Biológicas / Saúde
+  disc_unicamp_2022_bio_q01: [
+    ['Um elemento para cada conceito.', 'Sem repetir, com elementos visíveis no quadro.'],
+    ['Europa: ruptura com o passado.', 'Brasil: convivência de tradição e novidade, com apoio no quadro.'],
+  ],
+  disc_unicamp_2022_bio_q02: [
+    ['Exibir indígenas como exóticos e inferiores.', 'Crítica ao etnocentrismo ou ao racismo científico.'],
+    ['Indígena na cena 1; diretor e público na cena 2.', 'Já viviam em contato com brancos, no aldeamento.'],
+  ],
+  disc_unicamp_2022_bio_q03: [
+    ['Reconhece a inclinação como 6D.', 'D entre 0,06 e 0,07 μm²/s, com unidade.'],
+    ['Difusão facilitada por proteínas, a favor do gradiente.', 'Contra o gradiente, gasto de energia.'],
+  ],
+  disc_unicamp_2022_bio_q04: [
+    ['Calor específico.', 'Define: calor por massa e por variação de temperatura.'],
+    ['Menos água reduz a transpiração.', 'Menos calor retirado pela vaporização.'],
+  ],
+  disc_unicamp_2022_bio_q05: [
+    ['Áreas da lateral, base e tampa.', 'R$ 21,00.'],
+    ['3 cm × 3 cm × 12 cm.', 'R$ 18,90.'],
+  ],
+  disc_unicamp_2022_bio_q06: [
+    ['24 s por volta.', '500 m.'],
+    ['Triângulo de lados 100/π, 100/π e 100/π + 10.', '(10 + π)/20.'],
+  ],
+  disc_unicamp_2022_bio_q07: [
+    ['Não é possível.', '189 tem fator 7.'],
+    ['3 azuis, 2 verdes e 1 rosa, em 60 ordens.', 'Cerca de 5,8%.'],
+  ],
+  disc_unicamp_2022_bio_q08: [
+    ['Isola x com log₂.', 'Domínio 0 < y < L.'],
+    ['x₀ = 2.', 'k = 1.'],
+  ],
+  disc_unicamp_2022_bio_q09: [
+    ['Fatora como (x + 1)(x² + ax + 2).', '−2√2 < a < 2√2.'],
+    ['Raízes inteiras de produto 2.', 'a = 3 ou a = −3.'],
+  ],
+  disc_unicamp_2022_bio_q10: [
+    ['V = (5/3, 0).', 'Área 19/6.'],
+    ['Máximo 4.', 'Justifica, com o ponto (1, 2).'],
+  ],
+  disc_unicamp_2022_bio_q11: [
+    ['Duas formações do Cerrado.', 'Abertura de pastagem ou lavoura.'],
+    ['Mata Atlântica.', 'Aves dispersam sementes.'],
+  ],
+  disc_unicamp_2022_bio_q12: [
+    ['Duas estruturas entre o nariz e os alvéolos.', 'Mutação, perda de controle do ciclo e proliferação.'],
+    ['Minhoca cutânea; caranguejo branquial.', 'Beija-flor e baleia pulmonar.'],
+  ],
+  disc_unicamp_2022_bio_q13: [
+    ['Linfócito B ou plasmócito.', 'Resposta celular com linfócito T.'],
+    ['Características semelhantes sob mesma pressão seletiva.', 'Mutações vantajosas são selecionadas.'],
+  ],
+  disc_unicamp_2022_bio_q14: [
+    ['Homólogos emparelhados e menos condensados no paquíteno.', 'Aumento da variabilidade genética.'],
+    ['F–G: 5 unidades; G–H: 15 unidades.', 'Genes ligados não se separam de forma independente.'],
+  ],
+  disc_unicamp_2022_bio_q15: [
+    ['Espécie 1.', 'Maior fotossíntese com pouco CO₂.'],
+    ['Regulam trocas gasosas.', 'Espécie 2: 5 contra 2,5.'],
+  ],
+  disc_unicamp_2022_bio_q16: [
+    ['Controle biológico.', 'Duas vantagens, como menos inseticida.'],
+    ['Chuva e água parada favorecem o mosquito.', 'Asas permitem a dispersão.'],
+  ],
+  disc_unicamp_2022_bio_q17: [
+    ['Matéria-prima e fonte de energia.', 'Destino do CO₂.'],
+    ['Verde: dependência hidráulica, crise hídrica e expansão de renováveis.', 'Azul: custo da captura e dos combustíveis fósseis.'],
+  ],
+  disc_unicamp_2022_bio_q18: [
+    ['Fermentação dos açúcares produz ácidos.', 'Menos saliva, menos tampão.'],
+    ['NH₄Cl acidifica; NaCl não altera o pH.', 'Carbonato e hidrogenocarbonato consomem H⁺.'],
+  ],
+  disc_unicamp_2022_bio_q19: [
+    ['Base + HCl ⇌ cloridrato, com identificação.', 'Explica por íon-dipolo e por forças fracas.'],
+    ['Cloridrato.', 'Compara as faixas de pureza.'],
+  ],
+  disc_unicamp_2022_bio_q20: [
+    ['Oxigênio puro: CO₂ sem N₂.', 'Aumentar a pressão e baixar a temperatura.'],
+    ['Fóssil neutro e biocombustível negativo.', 'Justifica pela origem e pelo destino do carbono.'],
+  ],
+  disc_unicamp_2022_bio_q21: [
+    ['A: reduzir, com exemplo.', 'B: reutilizar, com exemplo.'],
+    ['E; C, F; A, D.', '4, B e 3.'],
+  ],
+  disc_unicamp_2022_bio_q22: [
+    ['5 × 10⁻³ mol/L, 1/4 da solução.', 'Reta horizontal em 20 μA.'],
+    ['Carga de 0,81 C.', '4,2 × 10⁻⁶ mol, com 2 elétrons por glicose.'],
+  ],
 };
