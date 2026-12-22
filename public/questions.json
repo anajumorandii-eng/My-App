@@ -393650,5 +393650,1330 @@
       "questionNumber": 25
     },
     "explanation": "Gabarito oficial: A · UNIFESP 2021 · V1 · questão 25.\n\nConceito e pré-requisitos\nRelação entre textos.\n\nResolução por etapas\n1. Identificar dados: O último parágrafo pede que sejamos “more respectful of and attentive to each other’s positions”.\n2. Escolher a estratégia: Ser atento à posição do outro corresponde a “Listen to the other person so that you understand their point of view” (A).\n3. Aplicar o conceito: B fala de turnos de fala; C, de aproximação; D e E, de soluções conjuntas: passos de resolução, não atenção à posição alheia.\n4. Justificar: O cartaz traz o acróstico RESOLVE, com sete passos.\n5. Conferir: Alternativa A.\n\nPadrão de cobrança e pegadinha\nMarcar E por “together”.\n\nRevisão ativa — responda sem consultar\n1. O que o último parágrafo pede?\n2. Qual passo trata do ponto de vista do outro?\n\nTransferência — Exercício autoral: qual passo do cartaz fala de você mesmo?\nCritérios de resposta:\n• “Open Up”: comunicar com calma seu lado da história.\n• Expressão de si."
+  },
+  {
+    "id": "unifesp_2020_v1_q01",
+    "topicId": "por_texto",
+    "subject": "Português",
+    "chapter": "Gêneros não Verbais: Fundamentos de Leitura",
+    "prompt": "Examine o cartum de Liana Finck, publicado em sua conta no Instagram em 13.08.2019.\n\n[Cartum em traço simples: uma casa com chaminé; à porta, uma pequena figura segura algo como uma arma, de guarda. Legenda manuscrita: “Guarding my alone time & personal space.”]\n\nNo cartum, a casa pode ser vista como uma metáfora da",
+    "options": [
+      {
+        "id": "a",
+        "text": "intimidação."
+      },
+      {
+        "id": "b",
+        "text": "segurança."
+      },
+      {
+        "id": "c",
+        "text": "violência."
+      },
+      {
+        "id": "d",
+        "text": "privacidade."
+      },
+      {
+        "id": "e",
+        "text": "hospitalidade."
+      }
+    ],
+    "correctOptionId": "d",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 2,
+        "url": "/question-media/oficiais/unifesp-2020-v1/p02.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "unifesp2020_1dia_prova.pdf",
+      "page": 2,
+      "questionNumber": 1
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2020,
+      "sourceUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2020/1dia/unifesp2020_1dia_prova.pdf",
+      "answerKeyUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2020/1dia/unifesp2020_1dia_gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 1
+    },
+    "explanation": "Gabarito oficial: D · UNIFESP 2020 · V1 · questão 1.\n\nConceito e pré-requisitos\nMetáfora visual.\n\nResolução por etapas\n1. Identificar dados: No cartum, uma figura armada fica na porta de uma casa, e a legenda diz “Guarding my alone time & personal space” (“Guardando meu tempo sozinha e meu espaço pessoal”).\n2. Escolher a estratégia: A casa representa o tempo e o espaço pessoais que a personagem defende: é metáfora da privacidade (D).\n3. Aplicar o conceito: Há uma arma, mas ela serve à defesa, não à intimidação ou violência como tema (A, C); segurança (B) é o meio, não o que a casa simboliza; hospitalidade (E) é o oposto.\n4. Justificar: A legenda identifica o que está sendo guardado.\n5. Conferir: Alternativa D.\n\nPadrão de cobrança e pegadinha\nMarcar B pela figura de guarda.\n\nRevisão ativa — responda sem consultar\n1. O que a legenda diz que está sendo guardado?\n2. A casa é o fim ou o meio?\n\nTransferência — Exercício autoral: que outra imagem poderia expressar a mesma ideia?\nCritérios de resposta:\n• Uma porta trancada com a placa “Não perturbe”.\n• Limite do espaço pessoal."
+  },
+  {
+    "id": "unifesp_2020_v1_q02",
+    "topicId": "por_texto",
+    "subject": "Português",
+    "chapter": "Os Dois Níveis da Leitura",
+    "prompt": "Para responder às questões de 02 a 05, leia o trecho do livro O homem cordial, de Sérgio Buarque de Holanda.\n\nJá se disse, numa expressão feliz, que a contribuição brasileira para a civilização será de cordialidade — daremos ao mundo o “homem cordial”. A lhaneza¹ no trato, a hospitalidade, a generosidade, virtudes tão gabadas por estrangeiros que nos visitam, representam, com efeito, um traço definido do caráter brasileiro, na medida, ao menos, em que permanece ativa e fecunda a influência ancestral dos padrões de convívio humano, informados no meio rural e patriarcal. Seria engano supor que essas virtudes possam significar “boas maneiras”, civilidade. São antes de tudo expressões legítimas de um fundo emotivo extremamente rico e transbordante. Na civilidade há qualquer coisa de coercitivo — ela pode exprimir-se em mandamentos e em sentenças. Entre os japoneses, onde, como se sabe, a polidez envolve os aspectos mais ordinários do convívio social, chega a ponto de confundir-se, por vezes, com a reverência religiosa. Já houve quem notasse este fato significativo, de que as formas exteriores de veneração à divindade, no cerimonial xintoísta, não diferem essencialmente das maneiras sociais de demonstrar respeito.\n\nNenhum povo está mais distante dessa noção ritualista da vida do que o brasileiro. Nossa forma ordinária de convívio social é, no fundo, justamente o contrário da polidez. Ela pode iludir na aparência — e isso se explica pelo fato de a atitude polida consistir precisamente em uma espécie de mímica deliberada de manifestações que são espontâneas no “homem cordial”: é a forma natural e viva que se converteu em fórmula. Além disso a polidez é, de algum modo, organização de defesa ante a sociedade. Detém-se na parte exterior, epidérmica do indivíduo, podendo mesmo servir, quando necessário, de peça de resistência. Equivale a um disfarce que permitirá a cada qual preservar intatas sua sensibilidade e suas emoções. ##### P2 C1\n\nPor meio de semelhante padronização das formas exteriores da cordialidade, que não precisam ser legítimas para se manifestarem, revela-se um decisivo triunfo do espírito sobre a vida. Armado dessa máscara, o indivíduo consegue manter sua supremacia ante o social. E, efetivamente, a polidez implica uma presença contínua e soberana do indivíduo.\n\nNo “homem cordial”, a vida em sociedade é, de certo modo, uma verdadeira libertação do pavor que ele sente em viver consigo mesmo, em apoiar-se sobre si próprio em todas as circunstâncias da existência. Sua maneira de expansão para com os outros reduz o indivíduo, cada vez mais, à parcela social, periférica, que no brasileiro — como bom americano — tende a ser a que mais importa. Ela é antes um viver nos outros.\n\n¹ lhaneza: afabilidade.\n(O homem cordial, 2012.)\n\nDe acordo com o autor,",
+    "options": [
+      {
+        "id": "a",
+        "text": "a lhaneza no trato, a hospitalidade e a generosidade são traços constitutivos da civilidade do brasileiro."
+      },
+      {
+        "id": "b",
+        "text": "a polidez constitui uma espécie de máscara com a qual os brasileiros continuamente se defendem da sociedade."
+      },
+      {
+        "id": "c",
+        "text": "a polidez observada no convívio social entre brasileiros chega quase a se confundir com a veneração religiosa."
+      },
+      {
+        "id": "d",
+        "text": "a lhaneza no trato, a hospitalidade e a generosidade constituem quase mandamentos impostos pela sociedade brasileira."
+      },
+      {
+        "id": "e",
+        "text": "a polidez constitui uma qualidade íntima dos brasileiros a se manifestar continuamente no convívio social."
+      }
+    ],
+    "correctOptionId": "b",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 2,
+        "url": "/question-media/oficiais/unifesp-2020-v1/p02.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "unifesp2020_1dia_prova.pdf",
+      "page": 2,
+      "questionNumber": 2
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2020,
+      "sourceUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2020/1dia/unifesp2020_1dia_prova.pdf",
+      "answerKeyUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2020/1dia/unifesp2020_1dia_gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 2
+    },
+    "explanation": "Gabarito oficial: B · UNIFESP 2020 · V1 · questão 2.\n\nConceito e pré-requisitos\nCompreensão de texto argumentativo.\n\nResolução por etapas\n1. Identificar dados: O autor separa cordialidade (expressão espontânea de um fundo emotivo) de polidez (fórmula, ritual, “mímica deliberada”).\n2. Escolher a estratégia: Sobre a polidez, ele diz que é “organização de defesa ante a sociedade”, “um disfarce” que preserva as emoções, e fala do indivíduo “armado dessa máscara”. Alternativa B.\n3. Aplicar o conceito: A e D erram: lhaneza e hospitalidade não são civilidade nem mandamentos; são espontâneas. C atribui ao brasileiro a polidez dos japoneses. E inverte: a polidez é exterior, “epidérmica”.\n4. Justificar: O texto atribui a polidez a outros povos, não aos brasileiros; a banca lê B como a definição geral da polidez apresentada pelo autor.\n5. Conferir: Alternativa B.\n\nPadrão de cobrança e pegadinha\nConfundir cordialidade com polidez.\n\nRevisão ativa — responda sem consultar\n1. O que o autor diz que a polidez é?\n2. A cordialidade é espontânea ou imposta?\n\nTransferência — Exercício autoral: “cordial” vem de que palavra latina?\nCritérios de resposta:\n• Cor, cordis: coração.\n• Por isso ligado à emoção, não à boa educação."
+  },
+  {
+    "id": "unifesp_2020_v1_q03",
+    "topicId": "por_texto",
+    "subject": "Português",
+    "chapter": "Intertextualidade e Interdiscursividade",
+    "prompt": "Para responder às questões de 02 a 05, leia o trecho do livro O homem cordial, de Sérgio Buarque de Holanda.\n\nJá se disse, numa expressão feliz, que a contribuição brasileira para a civilização será de cordialidade — daremos ao mundo o “homem cordial”. A lhaneza¹ no trato, a hospitalidade, a generosidade, virtudes tão gabadas por estrangeiros que nos visitam, representam, com efeito, um traço definido do caráter brasileiro, na medida, ao menos, em que permanece ativa e fecunda a influência ancestral dos padrões de convívio humano, informados no meio rural e patriarcal. Seria engano supor que essas virtudes possam significar “boas maneiras”, civilidade. São antes de tudo expressões legítimas de um fundo emotivo extremamente rico e transbordante. Na civilidade há qualquer coisa de coercitivo — ela pode exprimir-se em mandamentos e em sentenças. Entre os japoneses, onde, como se sabe, a polidez envolve os aspectos mais ordinários do convívio social, chega a ponto de confundir-se, por vezes, com a reverência religiosa. Já houve quem notasse este fato significativo, de que as formas exteriores de veneração à divindade, no cerimonial xintoísta, não diferem essencialmente das maneiras sociais de demonstrar respeito.\n\nNenhum povo está mais distante dessa noção ritualista da vida do que o brasileiro. Nossa forma ordinária de convívio social é, no fundo, justamente o contrário da polidez. Ela pode iludir na aparência — e isso se explica pelo fato de a atitude polida consistir precisamente em uma espécie de mímica deliberada de manifestações que são espontâneas no “homem cordial”: é a forma natural e viva que se converteu em fórmula. Além disso a polidez é, de algum modo, organização de defesa ante a sociedade. Detém-se na parte exterior, epidérmica do indivíduo, podendo mesmo servir, quando necessário, de peça de resistência. Equivale a um disfarce que permitirá a cada qual preservar intatas sua sensibilidade e suas emoções. ##### P2 C1\n\nPor meio de semelhante padronização das formas exteriores da cordialidade, que não precisam ser legítimas para se manifestarem, revela-se um decisivo triunfo do espírito sobre a vida. Armado dessa máscara, o indivíduo consegue manter sua supremacia ante o social. E, efetivamente, a polidez implica uma presença contínua e soberana do indivíduo.\n\nNo “homem cordial”, a vida em sociedade é, de certo modo, uma verdadeira libertação do pavor que ele sente em viver consigo mesmo, em apoiar-se sobre si próprio em todas as circunstâncias da existência. Sua maneira de expansão para com os outros reduz o indivíduo, cada vez mais, à parcela social, periférica, que no brasileiro — como bom americano — tende a ser a que mais importa. Ela é antes um viver nos outros.\n\n¹ lhaneza: afabilidade.\n(O homem cordial, 2012.)\n\nAproxima-se do argumento exposto no último parágrafo do texto a seguinte citação do filósofo Friedrich Nietzsche:",
+    "options": [
+      {
+        "id": "a",
+        "text": "“O amor a um único ser é uma barbaridade: pois é praticado às expensas de todos os outros.”"
+      },
+      {
+        "id": "b",
+        "text": "“Não há no mundo amor e bondade bastantes para que ainda possamos dá-los a seres imaginários.”"
+      },
+      {
+        "id": "c",
+        "text": "“Vosso mau amor por vós mesmos vos faz do isolamento um cativeiro.”"
+      },
+      {
+        "id": "d",
+        "text": "“O amor perdoa ao ser amado até o desejo.”"
+      },
+      {
+        "id": "e",
+        "text": "“O medo promoveu mais a compreensão geral dos homens que o amor.”"
+      }
+    ],
+    "correctOptionId": "c",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 2,
+        "url": "/question-media/oficiais/unifesp-2020-v1/p02.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "unifesp2020_1dia_prova.pdf",
+      "page": 2,
+      "questionNumber": 3
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2020,
+      "sourceUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2020/1dia/unifesp2020_1dia_prova.pdf",
+      "answerKeyUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2020/1dia/unifesp2020_1dia_gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 3
+    },
+    "explanation": "Gabarito oficial: C · UNIFESP 2020 · V1 · questão 3.\n\nConceito e pré-requisitos\nRelação entre ideias.\n\nResolução por etapas\n1. Identificar dados: O último parágrafo diz que, para o homem cordial, a vida social é “libertação do pavor que ele sente em viver consigo mesmo”: ele vive “nos outros” porque não suporta apoiar-se em si.\n2. Escolher a estratégia: A citação C diz que o mau amor por si mesmo faz do isolamento um cativeiro: quem não se ama não suporta ficar só. É a mesma ideia (C).\n3. Aplicar o conceito: A, B e D tratam do amor aos outros ou do perdão; E opõe medo e amor na compreensão humana, sem relação com a fuga de si.\n4. Justificar: O ponto de contato é a incapacidade de estar consigo.\n5. Conferir: Alternativa C.\n\nPadrão de cobrança e pegadinha\nMarcar E por causa da palavra “medo”, que lembra “pavor”.\n\nRevisão ativa — responda sem consultar\n1. Do que o homem cordial foge?\n2. Qual citação fala da relação consigo mesmo?\n\nTransferência — Exercício autoral: resuma o último parágrafo numa frase.\nCritérios de resposta:\n• O brasileiro cordial busca os outros para fugir de si.\n• “Um viver nos outros”."
+  },
+  {
+    "id": "unifesp_2020_v1_q04",
+    "topicId": "por_norma_culta",
+    "subject": "Português",
+    "chapter": "O Léxico em Contexto: Variadas Possibilidades Semânticas",
+    "prompt": "Para responder às questões de 02 a 05, leia o trecho do livro O homem cordial, de Sérgio Buarque de Holanda.\n\nJá se disse, numa expressão feliz, que a contribuição brasileira para a civilização será de cordialidade — daremos ao mundo o “homem cordial”. A lhaneza¹ no trato, a hospitalidade, a generosidade, virtudes tão gabadas por estrangeiros que nos visitam, representam, com efeito, um traço definido do caráter brasileiro, na medida, ao menos, em que permanece ativa e fecunda a influência ancestral dos padrões de convívio humano, informados no meio rural e patriarcal. Seria engano supor que essas virtudes possam significar “boas maneiras”, civilidade. São antes de tudo expressões legítimas de um fundo emotivo extremamente rico e transbordante. Na civilidade há qualquer coisa de coercitivo — ela pode exprimir-se em mandamentos e em sentenças. Entre os japoneses, onde, como se sabe, a polidez envolve os aspectos mais ordinários do convívio social, chega a ponto de confundir-se, por vezes, com a reverência religiosa. Já houve quem notasse este fato significativo, de que as formas exteriores de veneração à divindade, no cerimonial xintoísta, não diferem essencialmente das maneiras sociais de demonstrar respeito.\n\nNenhum povo está mais distante dessa noção ritualista da vida do que o brasileiro. Nossa forma ordinária de convívio social é, no fundo, justamente o contrário da polidez. Ela pode iludir na aparência — e isso se explica pelo fato de a atitude polida consistir precisamente em uma espécie de mímica deliberada de manifestações que são espontâneas no “homem cordial”: é a forma natural e viva que se converteu em fórmula. Além disso a polidez é, de algum modo, organização de defesa ante a sociedade. Detém-se na parte exterior, epidérmica do indivíduo, podendo mesmo servir, quando necessário, de peça de resistência. Equivale a um disfarce que permitirá a cada qual preservar intatas sua sensibilidade e suas emoções. ##### P2 C1\n\nPor meio de semelhante padronização das formas exteriores da cordialidade, que não precisam ser legítimas para se manifestarem, revela-se um decisivo triunfo do espírito sobre a vida. Armado dessa máscara, o indivíduo consegue manter sua supremacia ante o social. E, efetivamente, a polidez implica uma presença contínua e soberana do indivíduo.\n\nNo “homem cordial”, a vida em sociedade é, de certo modo, uma verdadeira libertação do pavor que ele sente em viver consigo mesmo, em apoiar-se sobre si próprio em todas as circunstâncias da existência. Sua maneira de expansão para com os outros reduz o indivíduo, cada vez mais, à parcela social, periférica, que no brasileiro — como bom americano — tende a ser a que mais importa. Ela é antes um viver nos outros.\n\n¹ lhaneza: afabilidade.\n(O homem cordial, 2012.)\n\nDentre os seguintes termos empregados no primeiro parágrafo, considerados no contexto, o que tem sentido mais genérico é:",
+    "options": [
+      {
+        "id": "a",
+        "text": "veneração."
+      },
+      {
+        "id": "b",
+        "text": "lhaneza."
+      },
+      {
+        "id": "c",
+        "text": "polidez."
+      },
+      {
+        "id": "d",
+        "text": "civilidade."
+      },
+      {
+        "id": "e",
+        "text": "caráter."
+      }
+    ],
+    "correctOptionId": "e",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 3,
+        "url": "/question-media/oficiais/unifesp-2020-v1/p03.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "unifesp2020_1dia_prova.pdf",
+      "page": 3,
+      "questionNumber": 4
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2020,
+      "sourceUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2020/1dia/unifesp2020_1dia_prova.pdf",
+      "answerKeyUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2020/1dia/unifesp2020_1dia_gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 4
+    },
+    "explanation": "Gabarito oficial: E · UNIFESP 2020 · V1 · questão 4.\n\nConceito e pré-requisitos\nHiperonímia.\n\nResolução por etapas\n1. Identificar dados: Um termo genérico (hiperônimo) abrange outros mais específicos.\n2. Escolher a estratégia: “Caráter” é o conjunto de traços de um povo ou pessoa; lhaneza, polidez, civilidade e até a veneração são manifestações ou traços particulares dentro dele. O mais genérico é caráter (E).\n3. Aplicar o conceito: Lhaneza é afabilidade; polidez e civilidade, formas de trato; veneração, respeito religioso: todos são específicos.\n4. Justificar: O texto diz que essas virtudes são “um traço definido do caráter brasileiro”: o traço está contido no caráter.\n5. Conferir: Alternativa E.\n\nPadrão de cobrança e pegadinha\nMarcar D, por civilidade parecer ampla.\n\nRevisão ativa — responda sem consultar\n1. O que o texto diz que as virtudes representam?\n2. Quem contém quem?\n\nTransferência — Exercício autoral: dê um hiperônimo para “cordialidade, honestidade, coragem”.\nCritérios de resposta:\n• Virtudes.\n• Termo que abrange."
+  },
+  {
+    "id": "unifesp_2020_v1_q05",
+    "topicId": "por_texto",
+    "subject": "Português",
+    "chapter": "Figuras de Linguagem",
+    "prompt": "Para responder às questões de 02 a 05, leia o trecho do livro O homem cordial, de Sérgio Buarque de Holanda.\n\nJá se disse, numa expressão feliz, que a contribuição brasileira para a civilização será de cordialidade — daremos ao mundo o “homem cordial”. A lhaneza¹ no trato, a hospitalidade, a generosidade, virtudes tão gabadas por estrangeiros que nos visitam, representam, com efeito, um traço definido do caráter brasileiro, na medida, ao menos, em que permanece ativa e fecunda a influência ancestral dos padrões de convívio humano, informados no meio rural e patriarcal. Seria engano supor que essas virtudes possam significar “boas maneiras”, civilidade. São antes de tudo expressões legítimas de um fundo emotivo extremamente rico e transbordante. Na civilidade há qualquer coisa de coercitivo — ela pode exprimir-se em mandamentos e em sentenças. Entre os japoneses, onde, como se sabe, a polidez envolve os aspectos mais ordinários do convívio social, chega a ponto de confundir-se, por vezes, com a reverência religiosa. Já houve quem notasse este fato significativo, de que as formas exteriores de veneração à divindade, no cerimonial xintoísta, não diferem essencialmente das maneiras sociais de demonstrar respeito.\n\nNenhum povo está mais distante dessa noção ritualista da vida do que o brasileiro. Nossa forma ordinária de convívio social é, no fundo, justamente o contrário da polidez. Ela pode iludir na aparência — e isso se explica pelo fato de a atitude polida consistir precisamente em uma espécie de mímica deliberada de manifestações que são espontâneas no “homem cordial”: é a forma natural e viva que se converteu em fórmula. Além disso a polidez é, de algum modo, organização de defesa ante a sociedade. Detém-se na parte exterior, epidérmica do indivíduo, podendo mesmo servir, quando necessário, de peça de resistência. Equivale a um disfarce que permitirá a cada qual preservar intatas sua sensibilidade e suas emoções. ##### P2 C1\n\nPor meio de semelhante padronização das formas exteriores da cordialidade, que não precisam ser legítimas para se manifestarem, revela-se um decisivo triunfo do espírito sobre a vida. Armado dessa máscara, o indivíduo consegue manter sua supremacia ante o social. E, efetivamente, a polidez implica uma presença contínua e soberana do indivíduo.\n\nNo “homem cordial”, a vida em sociedade é, de certo modo, uma verdadeira libertação do pavor que ele sente em viver consigo mesmo, em apoiar-se sobre si próprio em todas as circunstâncias da existência. Sua maneira de expansão para com os outros reduz o indivíduo, cada vez mais, à parcela social, periférica, que no brasileiro — como bom americano — tende a ser a que mais importa. Ela é antes um viver nos outros.\n\n¹ lhaneza: afabilidade.\n(O homem cordial, 2012.)\n\nEstá empregado em sentido figurado o termo sublinhado em:\n[Termos sublinhados, na ordem das alternativas: epidérmica; ordinários; legítimas; ritualista; coercitivo.]",
+    "options": [
+      {
+        "id": "a",
+        "text": "“Detém-se na parte exterior, epidérmica do indivíduo, podendo mesmo servir, quando necessário, de peça de resistência.” (2º parágrafo)"
+      },
+      {
+        "id": "b",
+        "text": "“Entre os japoneses, onde, como se sabe, a polidez envolve os aspectos mais ordinários do convívio social” (1º parágrafo)"
+      },
+      {
+        "id": "c",
+        "text": "“São antes de tudo expressões legítimas de um fundo emotivo extremamente rico e transbordante.” (1º parágrafo)"
+      },
+      {
+        "id": "d",
+        "text": "“Nenhum povo está mais distante dessa noção ritualista da vida do que o brasileiro.” (2º parágrafo)"
+      },
+      {
+        "id": "e",
+        "text": "“Na civilidade há qualquer coisa de coercitivo — ela pode exprimir-se em mandamentos e em sentenças.” (1º parágrafo)"
+      }
+    ],
+    "correctOptionId": "a",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 3,
+        "url": "/question-media/oficiais/unifesp-2020-v1/p03.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "unifesp2020_1dia_prova.pdf",
+      "page": 3,
+      "questionNumber": 5
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2020,
+      "sourceUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2020/1dia/unifesp2020_1dia_prova.pdf",
+      "answerKeyUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2020/1dia/unifesp2020_1dia_gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 5
+    },
+    "explanation": "Gabarito oficial: A · UNIFESP 2020 · V1 · questão 5.\n\nConceito e pré-requisitos\nSentido figurado.\n\nResolução por etapas\n1. Identificar dados: “Epidérmica” vem de epiderme, a camada externa da pele.\n2. Escolher a estratégia: Ao dizer que a polidez se detém na parte “epidérmica do indivíduo”, o autor não fala de pele: quer dizer superficial, exterior. Sentido figurado (A).\n3. Aplicar o conceito: Ordinários (comuns), legítimas (autênticas), ritualista e coercitivo estão em sentido próprio.\n4. Justificar: É metáfora: transfere uma noção física (superfície do corpo) para o comportamento.\n5. Conferir: Alternativa A.\n\nPadrão de cobrança e pegadinha\nMarcar D, achando “ritualista” figurado.\n\nRevisão ativa — responda sem consultar\n1. O que é epiderme?\n2. A polidez está na pele?\n\nTransferência — Exercício autoral: use “epidérmico” em sentido figurado.\nCritérios de resposta:\n• “Foi um interesse epidérmico pelo assunto.”\n• Superficial."
+  },
+  {
+    "id": "unifesp_2020_v1_q06",
+    "topicId": "por_lit_classica_barroca",
+    "subject": "Português",
+    "chapter": "A Estética Neoclássica",
+    "prompt": "O lema do carpe diem sintetiza expressivamente o motivo de se aproveitar o presente, já que o futuro é incerto. Tal lema manifesta-se mais explicitamente nos seguintes versos de Tomás Antônio Gonzaga:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ah! socorre, Amor, socorre\nAo mais grato empenho meu!\nVoa sobre os Astros, voa,\nTraze-me as tintas do Céu."
+      },
+      {
+        "id": "b",
+        "text": "Depois que represento\nPor largo espaço a imagem de um defunto,\nMovo os membros, suspiro,\nE onde estou pergunto."
+      },
+      {
+        "id": "c",
+        "text": "É bom, minha Marília, é bom ser dono\nDe um rebanho, que cubra monte e prado;\nPorém, gentil pastora, o teu agrado\nVale mais que um rebanho, e mais que um trono."
+      },
+      {
+        "id": "d",
+        "text": "Se algum dia me vires desta sorte,\nVê que assim me não pôs a mão dos anos:\nOs trabalhos, Marília, os sentimentos\nFazem os mesmos danos."
+      },
+      {
+        "id": "e",
+        "text": "Ah! enquanto os Destinos impiedosos\nNão voltam contra nós a face irada,\nFaçamos, sim, façamos, doce amada,\nOs nossos breves dias mais ditosos."
+      }
+    ],
+    "correctOptionId": "e",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 3,
+        "url": "/question-media/oficiais/unifesp-2020-v1/p03.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "unifesp2020_1dia_prova.pdf",
+      "page": 3,
+      "questionNumber": 6
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2020,
+      "sourceUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2020/1dia/unifesp2020_1dia_prova.pdf",
+      "answerKeyUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2020/1dia/unifesp2020_1dia_gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 6
+    },
+    "explanation": "Gabarito oficial: E · UNIFESP 2020 · V1 · questão 6.\n\nConceito e pré-requisitos\nTópicos árcades.\n\nResolução por etapas\n1. Identificar dados: Carpe diem (“aproveita o dia”) é o convite a gozar o presente diante da brevidade da vida e da incerteza do futuro.\n2. Escolher a estratégia: Em E: “enquanto os Destinos impiedosos / Não voltam contra nós a face irada, / Façamos [...] / Os nossos breves dias mais ditosos”. Há a ameaça futura, a vida breve e o convite a aproveitá-la (E).\n3. Aplicar o conceito: A invoca o Amor para pintar a amada; B fala de desmaio; C valoriza o afeto acima da riqueza (aurea mediocritas); D fala do sofrimento que envelhece.\n4. Justificar: O imperativo “Façamos” é a marca do convite.\n5. Conferir: Alternativa E.\n\nPadrão de cobrança e pegadinha\nMarcar D, que também fala de tempo, mas como desgaste, sem convite.\n\nRevisão ativa — responda sem consultar\n1. Qual estrofe convida a aproveitar o presente?\n2. Onde aparece a ameaça do futuro?\n\nTransferência — Exercício autoral: cite outro tópico árcade presente em C.\nCritérios de resposta:\n• Aurea mediocritas ou o bucolismo do pastor.\n• O afeto vale mais que o rebanho."
+  },
+  {
+    "id": "unifesp_2020_v1_q07",
+    "topicId": "por_texto",
+    "subject": "Português",
+    "chapter": "Os Dois Níveis da Leitura",
+    "prompt": "Leia a crônica “Inconfiáveis cupins”, de Moacyr Scliar, para responder às questões de 07 a 12.\n\nHavia um homem que odiava Van Gogh. Pintor desconhecido, pobre, atribuía todas suas frustrações ao artista holandês. Enquanto existirem no mundo aqueles horríveis girassóis, aquelas estrelas tumultuadas, aqueles ciprestes deformados, dizia, não poderei jamais dar vazão ao meu instinto criador.\n\nDecidiu mover uma guerra implacável, sem quartel, às telas de Van Gogh, onde quer que estivessem. Começaria pelas mais próximas, as do Museu de Arte Moderna de São Paulo.\n\nSeu plano era de uma simplicidade diabólica. Não faria como outros destruidores de telas que entram num museu armados de facas e atiram-se às obras, tentando destruí-las; tais insanos não apenas não conseguem seu intento, como acabam na cadeia. Não, usaria um método científico, recorrendo a aliados absolutamente insuspeitados: os cupins.\n\nDeu-lhe muito trabalho, aquilo. Em primeiro lugar, era necessário treinar os cupins para que atacassem as telas de Van Gogh. Para isso, recorreu a uma técnica pavloviana. Reproduções das telas do artista, em tamanho natural, eram recobertas com uma solução açucarada. Dessa forma, os insetos aprenderam a diferenciar tais obras de outras.\n\nMediante cruzamentos sucessivos, obteve um tipo de cupim que só queria comer Van Gogh. Para ele era repulsivo, mas para os insetos era agradável, e isso era o que importava.\n\nConseguiu introduzir os cupins no museu e ficou à espera do que aconteceria. Sua decepção, contudo, foi enorme. Em vez de atacar as obras de arte, os cupins preferiram as vigas de sustentação do prédio, feitas de madeira absolutamente vulgar. E por isso foram detectados.\n\nO homem ficou furioso. Nem nos cupins se pode confiar, foi a sua desconsolada conclusão. É verdade que alguns insetos foram encontrados próximos a telas de Van Gogh. Mas isso não lhe serviu de consolo. Suspeitava que os sádicos cupins estivessem querendo apenas debochar dele. Cupins e Van Gogh, era tudo a mesma coisa.\n(O imaginário cotidiano, 2002.)\n\nNo trecho “Enquanto existirem no mundo aqueles horríveis girassóis, aquelas estrelas tumultuadas, aqueles ciprestes deformados, dizia, não poderei jamais dar vazão ao meu instinto criador” (1º parágrafo), a sensação explicitada pelo pintor, em relação à obra de Van Gogh, é de",
+    "options": [
+      {
+        "id": "a",
+        "text": "temor."
+      },
+      {
+        "id": "b",
+        "text": "devoção."
+      },
+      {
+        "id": "c",
+        "text": "indiferença."
+      },
+      {
+        "id": "d",
+        "text": "inibição."
+      },
+      {
+        "id": "e",
+        "text": "submissão."
+      }
+    ],
+    "correctOptionId": "d",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 3,
+        "url": "/question-media/oficiais/unifesp-2020-v1/p03.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "unifesp2020_1dia_prova.pdf",
+      "page": 3,
+      "questionNumber": 7
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2020,
+      "sourceUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2020/1dia/unifesp2020_1dia_prova.pdf",
+      "answerKeyUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2020/1dia/unifesp2020_1dia_gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 7
+    },
+    "explanation": "Gabarito oficial: D · UNIFESP 2020 · V1 · questão 7.\n\nConceito e pré-requisitos\nInferência.\n\nResolução por etapas\n1. Identificar dados: O pintor diz que, enquanto existirem as obras de Van Gogh, ele não poderá “jamais dar vazão ao meu instinto criador”.\n2. Escolher a estratégia: Ele se sente bloqueado, impedido de criar pela presença das telas: inibição (D).\n3. Aplicar o conceito: Não é temor nem submissão; muito menos devoção ou indiferença, já que ele odeia o artista.\n4. Justificar: “Dar vazão” é deixar sair: a obra alheia o trava.\n5. Conferir: Alternativa D.\n\nPadrão de cobrança e pegadinha\nMarcar A, confundindo ódio com medo.\n\nRevisão ativa — responda sem consultar\n1. O que as telas o impedem de fazer?\n2. Ele admira Van Gogh?\n\nTransferência — Exercício autoral: que sentimento motiva o plano do personagem?\nCritérios de resposta:\n• Inveja e frustração.\n• Ele atribui ao artista suas próprias frustrações."
+  },
+  {
+    "id": "unifesp_2020_v1_q08",
+    "topicId": "por_texto",
+    "subject": "Português",
+    "chapter": "Figuras de Linguagem",
+    "prompt": "Leia a crônica “Inconfiáveis cupins”, de Moacyr Scliar, para responder às questões de 07 a 12.\n\nHavia um homem que odiava Van Gogh. Pintor desconhecido, pobre, atribuía todas suas frustrações ao artista holandês. Enquanto existirem no mundo aqueles horríveis girassóis, aquelas estrelas tumultuadas, aqueles ciprestes deformados, dizia, não poderei jamais dar vazão ao meu instinto criador.\n\nDecidiu mover uma guerra implacável, sem quartel, às telas de Van Gogh, onde quer que estivessem. Começaria pelas mais próximas, as do Museu de Arte Moderna de São Paulo.\n\nSeu plano era de uma simplicidade diabólica. Não faria como outros destruidores de telas que entram num museu armados de facas e atiram-se às obras, tentando destruí-las; tais insanos não apenas não conseguem seu intento, como acabam na cadeia. Não, usaria um método científico, recorrendo a aliados absolutamente insuspeitados: os cupins.\n\nDeu-lhe muito trabalho, aquilo. Em primeiro lugar, era necessário treinar os cupins para que atacassem as telas de Van Gogh. Para isso, recorreu a uma técnica pavloviana. Reproduções das telas do artista, em tamanho natural, eram recobertas com uma solução açucarada. Dessa forma, os insetos aprenderam a diferenciar tais obras de outras.\n\nMediante cruzamentos sucessivos, obteve um tipo de cupim que só queria comer Van Gogh. Para ele era repulsivo, mas para os insetos era agradável, e isso era o que importava.\n\nConseguiu introduzir os cupins no museu e ficou à espera do que aconteceria. Sua decepção, contudo, foi enorme. Em vez de atacar as obras de arte, os cupins preferiram as vigas de sustentação do prédio, feitas de madeira absolutamente vulgar. E por isso foram detectados.\n\nO homem ficou furioso. Nem nos cupins se pode confiar, foi a sua desconsolada conclusão. É verdade que alguns insetos foram encontrados próximos a telas de Van Gogh. Mas isso não lhe serviu de consolo. Suspeitava que os sádicos cupins estivessem querendo apenas debochar dele. Cupins e Van Gogh, era tudo a mesma coisa.\n(O imaginário cotidiano, 2002.)\n\nEm “Mediante cruzamentos sucessivos, obteve um tipo de cupim que só queria comer Van Gogh” (5º parágrafo), o cronista recorre à figura de linguagem denominada:",
+    "options": [
+      {
+        "id": "a",
+        "text": "metonímia."
+      },
+      {
+        "id": "b",
+        "text": "hipérbole."
+      },
+      {
+        "id": "c",
+        "text": "eufemismo."
+      },
+      {
+        "id": "d",
+        "text": "personificação."
+      },
+      {
+        "id": "e",
+        "text": "pleonasmo."
+      }
+    ],
+    "correctOptionId": "a",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 4,
+        "url": "/question-media/oficiais/unifesp-2020-v1/p04.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "unifesp2020_1dia_prova.pdf",
+      "page": 4,
+      "questionNumber": 8
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2020,
+      "sourceUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2020/1dia/unifesp2020_1dia_prova.pdf",
+      "answerKeyUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2020/1dia/unifesp2020_1dia_gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 8
+    },
+    "explanation": "Gabarito oficial: A · UNIFESP 2020 · V1 · questão 8.\n\nConceito e pré-requisitos\nMetonímia.\n\nResolução por etapas\n1. Identificar dados: O cupim não come o pintor, e sim suas telas.\n2. Escolher a estratégia: Trocar a obra pelo nome do autor é metonímia (A), como em “ler Machado”.\n3. Aplicar o conceito: Não há exagero (hipérbole), atenuação (eufemismo), atribuição humana (personificação) nem repetição (pleonasmo).\n4. Justificar: A metonímia troca termos com relação real (autor/obra, continente/conteúdo).\n5. Conferir: Alternativa A.\n\nPadrão de cobrança e pegadinha\nMarcar D pelo cupim que “queria”.\n\nRevisão ativa — responda sem consultar\n1. O cupim come o quê, de fato?\n2. Que figura troca autor por obra?\n\nTransferência — Exercício autoral: dê outra metonímia autor/obra.\nCritérios de resposta:\n• “Comprei um Portinari.”\n• Autor pela obra."
+  },
+  {
+    "id": "unifesp_2020_v1_q09",
+    "topicId": "por_norma_culta",
+    "subject": "Português",
+    "chapter": "Tipos de Discurso",
+    "prompt": "Leia a crônica “Inconfiáveis cupins”, de Moacyr Scliar, para responder às questões de 07 a 12.\n\nHavia um homem que odiava Van Gogh. Pintor desconhecido, pobre, atribuía todas suas frustrações ao artista holandês. Enquanto existirem no mundo aqueles horríveis girassóis, aquelas estrelas tumultuadas, aqueles ciprestes deformados, dizia, não poderei jamais dar vazão ao meu instinto criador.\n\nDecidiu mover uma guerra implacável, sem quartel, às telas de Van Gogh, onde quer que estivessem. Começaria pelas mais próximas, as do Museu de Arte Moderna de São Paulo.\n\nSeu plano era de uma simplicidade diabólica. Não faria como outros destruidores de telas que entram num museu armados de facas e atiram-se às obras, tentando destruí-las; tais insanos não apenas não conseguem seu intento, como acabam na cadeia. Não, usaria um método científico, recorrendo a aliados absolutamente insuspeitados: os cupins.\n\nDeu-lhe muito trabalho, aquilo. Em primeiro lugar, era necessário treinar os cupins para que atacassem as telas de Van Gogh. Para isso, recorreu a uma técnica pavloviana. Reproduções das telas do artista, em tamanho natural, eram recobertas com uma solução açucarada. Dessa forma, os insetos aprenderam a diferenciar tais obras de outras.\n\nMediante cruzamentos sucessivos, obteve um tipo de cupim que só queria comer Van Gogh. Para ele era repulsivo, mas para os insetos era agradável, e isso era o que importava.\n\nConseguiu introduzir os cupins no museu e ficou à espera do que aconteceria. Sua decepção, contudo, foi enorme. Em vez de atacar as obras de arte, os cupins preferiram as vigas de sustentação do prédio, feitas de madeira absolutamente vulgar. E por isso foram detectados.\n\nO homem ficou furioso. Nem nos cupins se pode confiar, foi a sua desconsolada conclusão. É verdade que alguns insetos foram encontrados próximos a telas de Van Gogh. Mas isso não lhe serviu de consolo. Suspeitava que os sádicos cupins estivessem querendo apenas debochar dele. Cupins e Van Gogh, era tudo a mesma coisa.\n(O imaginário cotidiano, 2002.)\n\n“Enquanto existirem no mundo aqueles horríveis girassóis, aquelas estrelas tumultuadas, aqueles ciprestes deformados, dizia, não poderei jamais dar vazão ao meu instinto criador.” (1º parágrafo)\n[Termos sublinhados: existirem; poderei; meu.]\n\nAo se transpor o trecho para o discurso indireto, os termos sublinhados assumem a seguinte redação:",
+    "options": [
+      {
+        "id": "a",
+        "text": "existirem, pode, meu."
+      },
+      {
+        "id": "b",
+        "text": "existissem, poderia, seu."
+      },
+      {
+        "id": "c",
+        "text": "existiam, puderem, meu."
+      },
+      {
+        "id": "d",
+        "text": "existem, poderei, dele."
+      },
+      {
+        "id": "e",
+        "text": "tenham existido, terá podido, seu."
+      }
+    ],
+    "correctOptionId": "b",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 4,
+        "url": "/question-media/oficiais/unifesp-2020-v1/p04.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "unifesp2020_1dia_prova.pdf",
+      "page": 4,
+      "questionNumber": 9
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2020,
+      "sourceUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2020/1dia/unifesp2020_1dia_prova.pdf",
+      "answerKeyUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2020/1dia/unifesp2020_1dia_gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 9
+    },
+    "explanation": "Gabarito oficial: B · UNIFESP 2020 · V1 · questão 9.\n\nConceito e pré-requisitos\nDiscurso indireto.\n\nResolução por etapas\n1. Identificar dados: No indireto, a fala vira relato: “dizia que, enquanto...”. Os tempos recuam e a 1ª pessoa passa à 3ª.\n2. Escolher a estratégia: Futuro do subjuntivo “existirem” → imperfeito do subjuntivo “existissem”; futuro do presente “poderei” → futuro do pretérito “poderia”; “meu” → “seu”. Alternativa B.\n3. Aplicar o conceito: A, C e D mantêm “meu” ou tempos sem recuo; E usa tempos compostos que mudam o sentido.\n4. Justificar: Dizia que, enquanto existissem aqueles girassóis, não poderia jamais dar vazão ao seu instinto.\n5. Conferir: Alternativa B.\n\nPadrão de cobrança e pegadinha\nEsquecer de trocar a pessoa do possessivo.\n\nRevisão ativa — responda sem consultar\n1. Para onde vai o futuro do presente?\n2. “Meu” vira o quê?\n\nTransferência — Exercício autoral: transponha “Amanhã eu viajarei”.\nCritérios de resposta:\n• Disse que no dia seguinte viajaria.\n• Advérbio também muda."
+  },
+  {
+    "id": "unifesp_2020_v1_q10",
+    "topicId": "por_texto",
+    "subject": "Português",
+    "chapter": "Figuras de Linguagem",
+    "prompt": "Leia a crônica “Inconfiáveis cupins”, de Moacyr Scliar, para responder às questões de 07 a 12.\n\nHavia um homem que odiava Van Gogh. Pintor desconhecido, pobre, atribuía todas suas frustrações ao artista holandês. Enquanto existirem no mundo aqueles horríveis girassóis, aquelas estrelas tumultuadas, aqueles ciprestes deformados, dizia, não poderei jamais dar vazão ao meu instinto criador.\n\nDecidiu mover uma guerra implacável, sem quartel, às telas de Van Gogh, onde quer que estivessem. Começaria pelas mais próximas, as do Museu de Arte Moderna de São Paulo.\n\nSeu plano era de uma simplicidade diabólica. Não faria como outros destruidores de telas que entram num museu armados de facas e atiram-se às obras, tentando destruí-las; tais insanos não apenas não conseguem seu intento, como acabam na cadeia. Não, usaria um método científico, recorrendo a aliados absolutamente insuspeitados: os cupins.\n\nDeu-lhe muito trabalho, aquilo. Em primeiro lugar, era necessário treinar os cupins para que atacassem as telas de Van Gogh. Para isso, recorreu a uma técnica pavloviana. Reproduções das telas do artista, em tamanho natural, eram recobertas com uma solução açucarada. Dessa forma, os insetos aprenderam a diferenciar tais obras de outras.\n\nMediante cruzamentos sucessivos, obteve um tipo de cupim que só queria comer Van Gogh. Para ele era repulsivo, mas para os insetos era agradável, e isso era o que importava.\n\nConseguiu introduzir os cupins no museu e ficou à espera do que aconteceria. Sua decepção, contudo, foi enorme. Em vez de atacar as obras de arte, os cupins preferiram as vigas de sustentação do prédio, feitas de madeira absolutamente vulgar. E por isso foram detectados.\n\nO homem ficou furioso. Nem nos cupins se pode confiar, foi a sua desconsolada conclusão. É verdade que alguns insetos foram encontrados próximos a telas de Van Gogh. Mas isso não lhe serviu de consolo. Suspeitava que os sádicos cupins estivessem querendo apenas debochar dele. Cupins e Van Gogh, era tudo a mesma coisa.\n(O imaginário cotidiano, 2002.)\n\nObserva-se a elipse de um substantivo no trecho:",
+    "options": [
+      {
+        "id": "a",
+        "text": "“Para ele era repulsivo, mas para os insetos era agradável, e isso era o que importava” (5º parágrafo)"
+      },
+      {
+        "id": "b",
+        "text": "“Começaria pelas mais próximas, as do Museu de Arte Moderna de São Paulo” (2º parágrafo)"
+      },
+      {
+        "id": "c",
+        "text": "“Decidiu mover uma guerra implacável, sem quartel, às telas de Van Gogh” (2º parágrafo)"
+      },
+      {
+        "id": "d",
+        "text": "“Seu plano era de uma simplicidade diabólica” (3º parágrafo)"
+      },
+      {
+        "id": "e",
+        "text": "“Reproduções das telas do artista, em tamanho natural, eram recobertas com uma solução açucarada” (4º parágrafo)"
+      }
+    ],
+    "correctOptionId": "b",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 4,
+        "url": "/question-media/oficiais/unifesp-2020-v1/p04.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "unifesp2020_1dia_prova.pdf",
+      "page": 4,
+      "questionNumber": 10
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2020,
+      "sourceUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2020/1dia/unifesp2020_1dia_prova.pdf",
+      "answerKeyUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2020/1dia/unifesp2020_1dia_gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 10
+    },
+    "explanation": "Gabarito oficial: B · UNIFESP 2020 · V1 · questão 10.\n\nConceito e pré-requisitos\nElipse.\n\nResolução por etapas\n1. Identificar dados: Elipse é a omissão de um termo que o contexto permite recuperar.\n2. Escolher a estratégia: Em “Começaria pelas mais próximas, as do Museu de Arte Moderna”, falta o substantivo “telas”: pelas [telas] mais próximas, as [telas] do Museu. Alternativa B.\n3. Aplicar o conceito: Nas outras, os substantivos estão expressos ou falta outra classe: em A, o sujeito omitido é pronome (“isso”), não substantivo.\n4. Justificar: O artigo “as” sozinho sinaliza o nome subentendido.\n5. Conferir: Alternativa B.\n\nPadrão de cobrança e pegadinha\nMarcar A pela estrutura “para ele era repulsivo”.\n\nRevisão ativa — responda sem consultar\n1. Que palavra se subentende em “as do Museu”?\n2. Em A falta um substantivo?\n\nTransferência — Exercício autoral: crie uma frase com elipse de substantivo.\nCritérios de resposta:\n• “Prefiro a camisa azul à verde.”\n• “À [camisa] verde”."
+  },
+  {
+    "id": "unifesp_2020_v1_q11",
+    "topicId": "por_norma_culta",
+    "subject": "Português",
+    "chapter": "Processos de Formação de Palavras",
+    "prompt": "Leia a crônica “Inconfiáveis cupins”, de Moacyr Scliar, para responder às questões de 07 a 12.\n\nHavia um homem que odiava Van Gogh. Pintor desconhecido, pobre, atribuía todas suas frustrações ao artista holandês. Enquanto existirem no mundo aqueles horríveis girassóis, aquelas estrelas tumultuadas, aqueles ciprestes deformados, dizia, não poderei jamais dar vazão ao meu instinto criador.\n\nDecidiu mover uma guerra implacável, sem quartel, às telas de Van Gogh, onde quer que estivessem. Começaria pelas mais próximas, as do Museu de Arte Moderna de São Paulo.\n\nSeu plano era de uma simplicidade diabólica. Não faria como outros destruidores de telas que entram num museu armados de facas e atiram-se às obras, tentando destruí-las; tais insanos não apenas não conseguem seu intento, como acabam na cadeia. Não, usaria um método científico, recorrendo a aliados absolutamente insuspeitados: os cupins.\n\nDeu-lhe muito trabalho, aquilo. Em primeiro lugar, era necessário treinar os cupins para que atacassem as telas de Van Gogh. Para isso, recorreu a uma técnica pavloviana. Reproduções das telas do artista, em tamanho natural, eram recobertas com uma solução açucarada. Dessa forma, os insetos aprenderam a diferenciar tais obras de outras.\n\nMediante cruzamentos sucessivos, obteve um tipo de cupim que só queria comer Van Gogh. Para ele era repulsivo, mas para os insetos era agradável, e isso era o que importava.\n\nConseguiu introduzir os cupins no museu e ficou à espera do que aconteceria. Sua decepção, contudo, foi enorme. Em vez de atacar as obras de arte, os cupins preferiram as vigas de sustentação do prédio, feitas de madeira absolutamente vulgar. E por isso foram detectados.\n\nO homem ficou furioso. Nem nos cupins se pode confiar, foi a sua desconsolada conclusão. É verdade que alguns insetos foram encontrados próximos a telas de Van Gogh. Mas isso não lhe serviu de consolo. Suspeitava que os sádicos cupins estivessem querendo apenas debochar dele. Cupins e Van Gogh, era tudo a mesma coisa.\n(O imaginário cotidiano, 2002.)\n\nExpressam ideia de negação e ideia de repetição, respectivamente, os prefixos das palavras",
+    "options": [
+      {
+        "id": "a",
+        "text": "“deformados” e “repulsivo”."
+      },
+      {
+        "id": "b",
+        "text": "“insuspeitados” e “repulsivo”."
+      },
+      {
+        "id": "c",
+        "text": "“deformados” e “recobertas”."
+      },
+      {
+        "id": "d",
+        "text": "“repulsivo” e “recobertas”."
+      },
+      {
+        "id": "e",
+        "text": "“insuspeitados” e “deformados”."
+      }
+    ],
+    "correctOptionId": "c",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 4,
+        "url": "/question-media/oficiais/unifesp-2020-v1/p04.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "unifesp2020_1dia_prova.pdf",
+      "page": 4,
+      "questionNumber": 11
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2020,
+      "sourceUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2020/1dia/unifesp2020_1dia_prova.pdf",
+      "answerKeyUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2020/1dia/unifesp2020_1dia_gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 11
+    },
+    "explanation": "Gabarito oficial: C · UNIFESP 2020 · V1 · questão 11.\n\nConceito e pré-requisitos\nPrefixação.\n\nResolução por etapas\n1. Identificar dados: Em “deformados”, o prefixo de- indica privação, negação da forma: sem a forma original.\n2. Escolher a estratégia: Em “recobertas”, re- indica repetição ou reforço: cobertas de novo, por cima. Negação e repetição: C.\n3. Aplicar o conceito: “Repulsivo” não tem re- de repetição: vem do latim repellere, “empurrar para trás”. “Insuspeitados” tem in- de negação, mas B e E o combinam com palavras sem prefixo de repetição.\n4. Justificar: Atenção à ordem pedida: negação primeiro, repetição depois.\n5. Conferir: Alternativa C.\n\nPadrão de cobrança e pegadinha\nTomar o re- de “repulsivo” como repetição.\n\nRevisão ativa — responda sem consultar\n1. O re- de “repulsivo” indica repetição?\n2. Que prefixo nega em “deformados”?\n\nTransferência — Exercício autoral: dê outra palavra com re- de repetição.\nCritérios de resposta:\n• Reler, refazer.\n• Fazer de novo."
+  },
+  {
+    "id": "unifesp_2020_v1_q12",
+    "topicId": "por_norma_culta",
+    "subject": "Português",
+    "chapter": "Pontuação I: Princípios para o Uso da Vírgula",
+    "prompt": "Leia a crônica “Inconfiáveis cupins”, de Moacyr Scliar, para responder às questões de 07 a 12.\n\nHavia um homem que odiava Van Gogh. Pintor desconhecido, pobre, atribuía todas suas frustrações ao artista holandês. Enquanto existirem no mundo aqueles horríveis girassóis, aquelas estrelas tumultuadas, aqueles ciprestes deformados, dizia, não poderei jamais dar vazão ao meu instinto criador.\n\nDecidiu mover uma guerra implacável, sem quartel, às telas de Van Gogh, onde quer que estivessem. Começaria pelas mais próximas, as do Museu de Arte Moderna de São Paulo.\n\nSeu plano era de uma simplicidade diabólica. Não faria como outros destruidores de telas que entram num museu armados de facas e atiram-se às obras, tentando destruí-las; tais insanos não apenas não conseguem seu intento, como acabam na cadeia. Não, usaria um método científico, recorrendo a aliados absolutamente insuspeitados: os cupins.\n\nDeu-lhe muito trabalho, aquilo. Em primeiro lugar, era necessário treinar os cupins para que atacassem as telas de Van Gogh. Para isso, recorreu a uma técnica pavloviana. Reproduções das telas do artista, em tamanho natural, eram recobertas com uma solução açucarada. Dessa forma, os insetos aprenderam a diferenciar tais obras de outras.\n\nMediante cruzamentos sucessivos, obteve um tipo de cupim que só queria comer Van Gogh. Para ele era repulsivo, mas para os insetos era agradável, e isso era o que importava.\n\nConseguiu introduzir os cupins no museu e ficou à espera do que aconteceria. Sua decepção, contudo, foi enorme. Em vez de atacar as obras de arte, os cupins preferiram as vigas de sustentação do prédio, feitas de madeira absolutamente vulgar. E por isso foram detectados.\n\nO homem ficou furioso. Nem nos cupins se pode confiar, foi a sua desconsolada conclusão. É verdade que alguns insetos foram encontrados próximos a telas de Van Gogh. Mas isso não lhe serviu de consolo. Suspeitava que os sádicos cupins estivessem querendo apenas debochar dele. Cupins e Van Gogh, era tudo a mesma coisa.\n(O imaginário cotidiano, 2002.)\n\nTendo em vista a ordem inversa da frase, verifica-se o emprego de vírgula para separar um termo que exerce a função de sujeito em:",
+    "options": [
+      {
+        "id": "a",
+        "text": "“Deu-lhe muito trabalho, aquilo.” (4º parágrafo)"
+      },
+      {
+        "id": "b",
+        "text": "“Em vez de atacar as obras de arte, os cupins preferiram as vigas de sustentação do prédio, feitas de madeira absolutamente vulgar.” (6º parágrafo)"
+      },
+      {
+        "id": "c",
+        "text": "“Para ele era repulsivo, mas para os insetos era agradável, e isso era o que importava.” (5º parágrafo)"
+      },
+      {
+        "id": "d",
+        "text": "“Não, usaria um método científico, recorrendo a aliados absolutamente insuspeitados: os cupins.” (3º parágrafo)"
+      },
+      {
+        "id": "e",
+        "text": "“Para isso, recorreu a uma técnica pavloviana.” (4º parágrafo)"
+      }
+    ],
+    "correctOptionId": "a",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 4,
+        "url": "/question-media/oficiais/unifesp-2020-v1/p04.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "unifesp2020_1dia_prova.pdf",
+      "page": 4,
+      "questionNumber": 12
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2020,
+      "sourceUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2020/1dia/unifesp2020_1dia_prova.pdf",
+      "answerKeyUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2020/1dia/unifesp2020_1dia_gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 12
+    },
+    "explanation": "Gabarito oficial: A · UNIFESP 2020 · V1 · questão 12.\n\nConceito e pré-requisitos\nSujeito posposto.\n\nResolução por etapas\n1. Identificar dados: Em ordem direta: “Aquilo deu-lhe muito trabalho”. O sujeito “aquilo” foi deslocado para o fim.\n2. Escolher a estratégia: A vírgula separa o sujeito posposto, que funciona como retomada enfática: A.\n3. Aplicar o conceito: Em B, a vírgula separa uma oração adverbial; em C, orações coordenadas; em D, a interjeição “Não” e o aposto “os cupins”; em E, adjunto adverbial antecipado.\n4. Justificar: Normalmente não se separa sujeito de verbo, mas o deslocamento enfático ao fim da frase admite a vírgula.\n5. Conferir: Alternativa A.\n\nPadrão de cobrança e pegadinha\nMarcar D, achando que “os cupins” é sujeito.\n\nRevisão ativa — responda sem consultar\n1. Qual é a ordem direta de A?\n2. “Os cupins” em D tem que função?\n\nTransferência — Exercício autoral: qual a função de “os cupins” em D?\nCritérios de resposta:\n• Aposto de “aliados”.\n• Explica o termo anterior."
+  },
+  {
+    "id": "unifesp_2020_v1_q13",
+    "topicId": "por_lit_modernismo",
+    "subject": "Português",
+    "chapter": "Parnasianismo",
+    "prompt": "Leia o trecho do poema “Os sapos”, de Manuel Bandeira.\n\nO sapo-tanoeiro\n[...]\nDiz: — “Meu cancioneiro\nÉ bem martelado.\n\nVede como primo\nEm comer os hiatos!\nQue arte! E nunca rimo\nOs termos cognatos.\n\nO meu verso é bom\nFrumento sem joio.\nFaço rimas com\nConsoantes de apoio.\n\nVai por cinquenta anos\nQue lhes dei a norma:\nReduzi sem danos\nA formas a forma.\n\nClame a saparia\nEm críticas céticas:\nNão há mais poesia\nMas há artes poéticas...”\n(Estrela da vida inteira, 1993.)\n\nNo trecho, o “sapo-tanoeiro” representa uma sátira aos",
+    "options": [
+      {
+        "id": "a",
+        "text": "modernistas."
+      },
+      {
+        "id": "b",
+        "text": "românticos."
+      },
+      {
+        "id": "c",
+        "text": "naturalistas."
+      },
+      {
+        "id": "d",
+        "text": "parnasianos."
+      },
+      {
+        "id": "e",
+        "text": "árcades."
+      }
+    ],
+    "correctOptionId": "d",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 4,
+        "url": "/question-media/oficiais/unifesp-2020-v1/p04.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "unifesp2020_1dia_prova.pdf",
+      "page": 4,
+      "questionNumber": 13
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2020,
+      "sourceUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2020/1dia/unifesp2020_1dia_prova.pdf",
+      "answerKeyUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2020/1dia/unifesp2020_1dia_gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 13
+    },
+    "explanation": "Gabarito oficial: D · UNIFESP 2020 · V1 · questão 13.\n\nConceito e pré-requisitos\nSátira ao Parnasianismo.\n\nResolução por etapas\n1. Identificar dados: O sapo-tanoeiro se gaba de verso “bem martelado”, de “comer os hiatos”, de não rimar cognatos, de usar consoantes de apoio e de ter reduzido “a formas a forma”.\n2. Escolher a estratégia: São os preceitos parnasianos: culto da forma, rima rica, métrica rígida. Bandeira, lido na Semana de 22, satiriza os parnasianos (D): “Não há mais poesia / Mas há artes poéticas”.\n3. Aplicar o conceito: Modernistas são os autores da sátira; românticos, naturalistas e árcades não se definiam por essas regras formais.\n4. Justificar: “Tanoeiro” é quem faz tonéis a marteladas: o poeta-artesão do verso.\n5. Conferir: Alternativa D.\n\nPadrão de cobrança e pegadinha\nMarcar A, por saber que o poema é modernista.\n\nRevisão ativa — responda sem consultar\n1. Que regras o sapo segue?\n2. Quem escreveu e quando?\n\nTransferência — Exercício autoral: o que é rima rica?\nCritérios de resposta:\n• Rima entre palavras de classes gramaticais diferentes.\n• Preferida pelos parnasianos."
+  },
+  {
+    "id": "unifesp_2020_v1_q14",
+    "topicId": "por_texto",
+    "subject": "Português",
+    "chapter": "Figuras de Linguagem",
+    "prompt": "Para responder às questões 14 e 15, leia o trecho de uma carta de Charles Darwin ao biólogo Joseph Hooker em 11.01.1844.\n\nAlém de um interesse geral pelas terras meridionais, desde que retornei tenho me dedicado a um trabalho muito ambicioso que nenhum indivíduo que conheço deixaria de considerar muito bobo. Fiquei tão impressionado com a distribuição dos organismos nas Galápagos e com a natureza dos fósseis de mamíferos americanos, que resolvi recolher todo tipo de coisa que pudesse ter alguma relação com alguma espécie. Li montanhas de livros sobre agricultura e horticultura e não paro de coletar informações. Por fim surgiu uma luz, e estou quase convencido (ao contrário do que achava inicialmente) de que as espécies (é como confessar um homicídio) não são imutáveis. Deus me livre das bobagens de Lamarck como “tendência ao progresso”, “adaptações a partir do esforço dos animais”, — porém minhas conclusões não diferem muito das dele — embora a forma da mudança difira inteiramente — creio que descobri (que presunção!) a maneira simples pela qual as espécies se adaptam a várias finalidades.\n(Shaun Usher (org.). Cartas extraordinárias, 2014.)\n\nEm termos figurados, a dimensão transgressora de sua teoria é reforçada por Darwin no seguinte trecho",
+    "options": [
+      {
+        "id": "a",
+        "text": "“Deus me livre das bobagens de Lamarck”."
+      },
+      {
+        "id": "b",
+        "text": "“um trabalho muito ambicioso”."
+      },
+      {
+        "id": "c",
+        "text": "“é como confessar um homicídio”."
+      },
+      {
+        "id": "d",
+        "text": "“nenhum indivíduo que conheço deixaria de considerar muito bobo”."
+      },
+      {
+        "id": "e",
+        "text": "“ao contrário do que achava inicialmente”."
+      }
+    ],
+    "correctOptionId": "c",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 5,
+        "url": "/question-media/oficiais/unifesp-2020-v1/p05.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "unifesp2020_1dia_prova.pdf",
+      "page": 5,
+      "questionNumber": 14
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2020,
+      "sourceUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2020/1dia/unifesp2020_1dia_prova.pdf",
+      "answerKeyUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2020/1dia/unifesp2020_1dia_gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 14
+    },
+    "explanation": "Gabarito oficial: C · UNIFESP 2020 · V1 · questão 14.\n\nConceito e pré-requisitos\nComparação.\n\nResolução por etapas\n1. Identificar dados: Darwin diz estar quase convencido de que as espécies não são imutáveis, e acrescenta entre parênteses: “é como confessar um homicídio”.\n2. Escolher a estratégia: A comparação figurada mostra quanto a ideia era transgressora para a época, uma espécie de crime contra a visão fixista dominante (C).\n3. Aplicar o conceito: A, B, D e E falam de Lamarck, da ambição do trabalho ou da mudança de opinião, mas não figuram a transgressão.\n4. Justificar: “Em termos figurados” pede uma imagem, e a do homicídio é a única.\n5. Conferir: Alternativa C.\n\nPadrão de cobrança e pegadinha\nMarcar D, que fala da reação alheia, mas sem figura.\n\nRevisão ativa — responda sem consultar\n1. Que trecho é uma comparação?\n2. Por que a ideia seria um “crime”?\n\nTransferência — Exercício autoral: qual era a visão dominante que Darwin contrariava?\nCritérios de resposta:\n• O fixismo: espécies criadas imutáveis.\n• Contestá-lo afrontava a religião."
+  },
+  {
+    "id": "unifesp_2020_v1_q15",
+    "topicId": "por_sintaxe",
+    "subject": "Português",
+    "chapter": "Orações Adverbiais",
+    "prompt": "Para responder às questões 14 e 15, leia o trecho de uma carta de Charles Darwin ao biólogo Joseph Hooker em 11.01.1844.\n\nAlém de um interesse geral pelas terras meridionais, desde que retornei tenho me dedicado a um trabalho muito ambicioso que nenhum indivíduo que conheço deixaria de considerar muito bobo. Fiquei tão impressionado com a distribuição dos organismos nas Galápagos e com a natureza dos fósseis de mamíferos americanos, que resolvi recolher todo tipo de coisa que pudesse ter alguma relação com alguma espécie. Li montanhas de livros sobre agricultura e horticultura e não paro de coletar informações. Por fim surgiu uma luz, e estou quase convencido (ao contrário do que achava inicialmente) de que as espécies (é como confessar um homicídio) não são imutáveis. Deus me livre das bobagens de Lamarck como “tendência ao progresso”, “adaptações a partir do esforço dos animais”, — porém minhas conclusões não diferem muito das dele — embora a forma da mudança difira inteiramente — creio que descobri (que presunção!) a maneira simples pela qual as espécies se adaptam a várias finalidades.\n(Shaun Usher (org.). Cartas extraordinárias, 2014.)\n\n“Deus me livre das bobagens de Lamarck como ‘tendência ao progresso’, ‘adaptações a partir do esforço dos animais’, — porém minhas conclusões não diferem muito das dele — embora a forma da mudança difira inteiramente — creio que descobri (que presunção!) a maneira simples pela qual as espécies se adaptam a várias finalidades.”\n[Trecho sublinhado: embora a forma da mudança difira inteiramente.]\n\nNo contexto em que se insere, o trecho sublinhado expressa ideia de",
+    "options": [
+      {
+        "id": "a",
+        "text": "comparação."
+      },
+      {
+        "id": "b",
+        "text": "causa."
+      },
+      {
+        "id": "c",
+        "text": "conclusão."
+      },
+      {
+        "id": "d",
+        "text": "consequência."
+      },
+      {
+        "id": "e",
+        "text": "concessão."
+      }
+    ],
+    "correctOptionId": "e",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 5,
+        "url": "/question-media/oficiais/unifesp-2020-v1/p05.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "unifesp2020_1dia_prova.pdf",
+      "page": 5,
+      "questionNumber": 15
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2020,
+      "sourceUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2020/1dia/unifesp2020_1dia_prova.pdf",
+      "answerKeyUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2020/1dia/unifesp2020_1dia_gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 15
+    },
+    "explanation": "Gabarito oficial: E · UNIFESP 2020 · V1 · questão 15.\n\nConceito e pré-requisitos\nConcessão.\n\nResolução por etapas\n1. Identificar dados: “Embora” introduz oração subordinada adverbial concessiva: um fato contrário que não impede o principal.\n2. Escolher a estratégia: As conclusões não diferem muito das de Lamarck, embora o mecanismo de mudança difira inteiramente: concessão (E).\n3. Aplicar o conceito: Não há comparação, causa, conclusão nem consequência.\n4. Justificar: Equivale a “ainda que”, “mesmo que”.\n5. Conferir: Alternativa E.\n\nPadrão de cobrança e pegadinha\nVer comparação por haver duas teorias.\n\nRevisão ativa — responda sem consultar\n1. Que conjunção abre o trecho?\n2. O fato impede o principal?\n\nTransferência — Exercício autoral: reescreva com “apesar de”.\nCritérios de resposta:\n• “apesar de a forma da mudança diferir inteiramente”.\n• Mesma ideia."
+  },
+  {
+    "id": "unifesp_2020_v1_q16",
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Digital Technology",
+    "prompt": "Examine o quadrinho de Peter Steiner para responder às questões 16 e 17.\n\n[Cartum: um cachorro escuro, sentado numa cadeira diante de um computador, fala com um cachorro malhado, sentado no chão.]\n“On the Internet, nobody knows you’re a dog.”\n(https://condenaststore.com)\n\nThe cartoon means that",
+    "options": [
+      {
+        "id": "a",
+        "text": "both dogs are trying to imitate the way human beings behave."
+      },
+      {
+        "id": "b",
+        "text": "internet users may communicate without revealing their identity."
+      },
+      {
+        "id": "c",
+        "text": "the dark dog is surprised with what it saw on the internet about humans."
+      },
+      {
+        "id": "d",
+        "text": "people communicate with their pets no matter the media."
+      },
+      {
+        "id": "e",
+        "text": "the spotted dog assures it has never used the internet before."
+      }
+    ],
+    "correctOptionId": "b",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 5,
+        "url": "/question-media/oficiais/unifesp-2020-v1/p05.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "unifesp2020_1dia_prova.pdf",
+      "page": 5,
+      "questionNumber": 16
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2020,
+      "sourceUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2020/1dia/unifesp2020_1dia_prova.pdf",
+      "answerKeyUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2020/1dia/unifesp2020_1dia_gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 16
+    },
+    "explanation": "Gabarito oficial: B · UNIFESP 2020 · V1 · questão 16.\n\nConceito e pré-requisitos\nHumor e sentido.\n\nResolução por etapas\n1. Identificar dados: O cachorro no computador explica ao outro: “Na internet, ninguém sabe que você é um cachorro.”\n2. Escolher a estratégia: A piada é que na rede qualquer um pode se passar por outro, porque a identidade não aparece. Alternativa B.\n3. Aplicar o conceito: A fala em imitar humanos; C, surpresa; D, comunicação com animais; E, afirmação do malhado, que não fala.\n4. Justificar: O cartum de 1993 virou símbolo do anonimato on-line.\n5. Conferir: Alternativa B.\n\nPadrão de cobrança e pegadinha\nLer o cartum ao pé da letra, como cães imitando pessoas.\n\nRevisão ativa — responda sem consultar\n1. Quem fala e o que diz?\n2. Por que ninguém saberia?\n\nTransferência — Exercício autoral: traduza a legenda.\nCritérios de resposta:\n• “Na internet, ninguém sabe que você é um cachorro.”\n• Anonimato."
+  },
+  {
+    "id": "unifesp_2020_v1_q17",
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Digital Technology",
+    "prompt": "Examine o quadrinho de Peter Steiner para responder às questões 16 e 17.\n\n[Cartum: um cachorro escuro, sentado numa cadeira diante de um computador, fala com um cachorro malhado, sentado no chão.]\n“On the Internet, nobody knows you’re a dog.”\n(https://condenaststore.com)\n\nIt can be inferred from the phrase “On the Internet, nobody knows you’re a dog” that the dark dog is",
+    "options": [
+      {
+        "id": "a",
+        "text": "making an apology."
+      },
+      {
+        "id": "b",
+        "text": "giving an order."
+      },
+      {
+        "id": "c",
+        "text": "doing a report."
+      },
+      {
+        "id": "d",
+        "text": "providing a justification."
+      },
+      {
+        "id": "e",
+        "text": "using a quotation."
+      }
+    ],
+    "correctOptionId": "d",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 5,
+        "url": "/question-media/oficiais/unifesp-2020-v1/p05.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "unifesp2020_1dia_prova.pdf",
+      "page": 5,
+      "questionNumber": 17
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2020,
+      "sourceUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2020/1dia/unifesp2020_1dia_prova.pdf",
+      "answerKeyUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2020/1dia/unifesp2020_1dia_gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 17
+    },
+    "explanation": "Gabarito oficial: D · UNIFESP 2020 · V1 · questão 17.\n\nConceito e pré-requisitos\nFunção do enunciado.\n\nResolução por etapas\n1. Identificar dados: O cachorro escuro está usando o computador, e o outro o observa.\n2. Escolher a estratégia: A frase explica por que ele pode estar ali: na internet, ninguém sabe que é um cachorro. Ele dá uma justificativa (D).\n3. Aplicar o conceito: Não se desculpa (A), não ordena (B), não relata um fato (C), nem cita alguém (E).\n4. Justificar: É a resposta implícita a “o que você está fazendo aí?”.\n5. Conferir: Alternativa D.\n\nPadrão de cobrança e pegadinha\nMarcar C, “report”.\n\nRevisão ativa — responda sem consultar\n1. A frase explica ou relata?\n2. A que pergunta ela responderia?\n\nTransferência — Exercício autoral: “justification” em português?\nCritérios de resposta:\n• Justificativa.\n• Razão para uma ação."
+  },
+  {
+    "id": "unifesp_2020_v1_q18",
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Digital Technology",
+    "prompt": "Leia o texto para responder às questões de 18 a 25.\n\nAmerica’s social-media addiction is getting worse\nLogging on: United States, social-media usage, by site\n\n[Graph 1 – Share of adults who use site, %, de 2012 a 2019. Valores aproximados: Facebook sobe de cerca de 54% (2012) para 69% (2019), sempre a curva mais alta das que vêm desde 2012; YouTube aparece só em 2018 e 2019, em cerca de 73%, acima do Facebook; Instagram sobe de cerca de 9% (2012) para 37% (2019); Pinterest, de cerca de 10% para 28%; Twitter, de cerca de 14% para 22%; Snapchat aparece em 2018 (cerca de 27%) e 2019 (cerca de 24%). Em 2012, Instagram e Pinterest estão juntos, abaixo de 10%.]\n[Graph 2 – Average time spent on site per day (among adult users), minutes, de 2014 a 2019. Facebook sobe de cerca de 35 para 42 minutos; Snapchat, de cerca de 16 para 28; Instagram, de cerca de 18 para 27. Em 2015 Instagram e Snapchat se cruzam, perto de 20 minutos.]\n(Sources: Pew Research Centre; e Marketer)\n\nA survey in January and February 2019 from the Pew Research Centre, a think tank, found that 69% of American adults use Facebook; of these users, more than half visit the site “several times a day”. YouTube is even more popular, with 73% of adults saying they watch videos on the platform. For those aged 18 to 24, the figure is 90%. Instagram, a photo-sharing app, is used by 37% of adults. When Pew first conducted the survey in 2012, only a slim majority of Americans used Facebook. Fewer than one in ten had an Instagram account.\n\nAmericans are also spending more time than ever on social-media sites like Facebook. There is evidence that limiting such services might yield health benefits. A paper published last year by Melissa Hunt, Rachel Marx, Courtney Lipson and Jordyn Young, all of the University of Pennsylvania, found that limiting social-media usage to 10 minutes a day led to reductions in loneliness, depression, anxiety and fear. Another paper from 2014 identified a link between heavy social-media usage and depression, largely due to a “social comparison” phenomenon, whereby users compare themselves to others and come away with lower evaluations of themselves.\n(www.economist.com, 08.08.2019. Adaptado.)\n\nAccording to the first paragraph and the graphic images, nowadays the most popular social-media platform among American adults is",
+    "options": [
+      {
+        "id": "a",
+        "text": "Snapchat."
+      },
+      {
+        "id": "b",
+        "text": "Instagram."
+      },
+      {
+        "id": "c",
+        "text": "Twitter."
+      },
+      {
+        "id": "d",
+        "text": "YouTube."
+      },
+      {
+        "id": "e",
+        "text": "Facebook."
+      }
+    ],
+    "correctOptionId": "d",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 6,
+        "url": "/question-media/oficiais/unifesp-2020-v1/p06.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "unifesp2020_1dia_prova.pdf",
+      "page": 6,
+      "questionNumber": 18
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2020,
+      "sourceUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2020/1dia/unifesp2020_1dia_prova.pdf",
+      "answerKeyUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2020/1dia/unifesp2020_1dia_gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 18
+    },
+    "explanation": "Gabarito oficial: D · UNIFESP 2020 · V1 · questão 18.\n\nConceito e pré-requisitos\nLeitura de texto e gráfico.\n\nResolução por etapas\n1. Identificar dados: O texto diz: 69% dos adultos usam o Facebook, e “YouTube is even more popular, with 73% of adults”.\n2. Escolher a estratégia: No gráfico 1, a linha do YouTube, em 2018 e 2019, fica acima da do Facebook. Hoje, a mais popular é o YouTube (D).\n3. Aplicar o conceito: Facebook (E) é o segundo; Instagram, Snapchat e Twitter ficam bem abaixo.\n4. Justificar: “Even more popular” = ainda mais popular.\n5. Conferir: Alternativa D.\n\nPadrão de cobrança e pegadinha\nMarcar E, a única citada com “several times a day”.\n\nRevisão ativa — responda sem consultar\n1. Qual percentual tem o YouTube?\n2. E o Facebook?\n\nTransferência — Exercício autoral: qual o percentual do YouTube entre 18 e 24 anos?\nCritérios de resposta:\n• 90%.\n• “For those aged 18 to 24”."
+  },
+  {
+    "id": "unifesp_2020_v1_q19",
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Digital Technology",
+    "prompt": "Leia o texto para responder às questões de 18 a 25.\n\nAmerica’s social-media addiction is getting worse\nLogging on: United States, social-media usage, by site\n\n[Graph 1 – Share of adults who use site, %, de 2012 a 2019. Valores aproximados: Facebook sobe de cerca de 54% (2012) para 69% (2019), sempre a curva mais alta das que vêm desde 2012; YouTube aparece só em 2018 e 2019, em cerca de 73%, acima do Facebook; Instagram sobe de cerca de 9% (2012) para 37% (2019); Pinterest, de cerca de 10% para 28%; Twitter, de cerca de 14% para 22%; Snapchat aparece em 2018 (cerca de 27%) e 2019 (cerca de 24%). Em 2012, Instagram e Pinterest estão juntos, abaixo de 10%.]\n[Graph 2 – Average time spent on site per day (among adult users), minutes, de 2014 a 2019. Facebook sobe de cerca de 35 para 42 minutos; Snapchat, de cerca de 16 para 28; Instagram, de cerca de 18 para 27. Em 2015 Instagram e Snapchat se cruzam, perto de 20 minutos.]\n(Sources: Pew Research Centre; e Marketer)\n\nA survey in January and February 2019 from the Pew Research Centre, a think tank, found that 69% of American adults use Facebook; of these users, more than half visit the site “several times a day”. YouTube is even more popular, with 73% of adults saying they watch videos on the platform. For those aged 18 to 24, the figure is 90%. Instagram, a photo-sharing app, is used by 37% of adults. When Pew first conducted the survey in 2012, only a slim majority of Americans used Facebook. Fewer than one in ten had an Instagram account.\n\nAmericans are also spending more time than ever on social-media sites like Facebook. There is evidence that limiting such services might yield health benefits. A paper published last year by Melissa Hunt, Rachel Marx, Courtney Lipson and Jordyn Young, all of the University of Pennsylvania, found that limiting social-media usage to 10 minutes a day led to reductions in loneliness, depression, anxiety and fear. Another paper from 2014 identified a link between heavy social-media usage and depression, largely due to a “social comparison” phenomenon, whereby users compare themselves to others and come away with lower evaluations of themselves.\n(www.economist.com, 08.08.2019. Adaptado.)\n\nNo trecho do primeiro parágrafo “of these users, more than half”, a expressão sublinhada refere-se\n[Expressão sublinhada: these users.]",
+    "options": [
+      {
+        "id": "a",
+        "text": "a 69% dos estadunidenses adultos."
+      },
+      {
+        "id": "b",
+        "text": "a cerca de 50% dos estadunidenses."
+      },
+      {
+        "id": "c",
+        "text": "aos estadunidenses entre 18 e 24 anos de idade."
+      },
+      {
+        "id": "d",
+        "text": "à metade dos usuários do Facebook."
+      },
+      {
+        "id": "e",
+        "text": "aos estadunidenses que usam Facebook todos os dias."
+      }
+    ],
+    "correctOptionId": "a",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 6,
+        "url": "/question-media/oficiais/unifesp-2020-v1/p06.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "unifesp2020_1dia_prova.pdf",
+      "page": 6,
+      "questionNumber": 19
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2020,
+      "sourceUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2020/1dia/unifesp2020_1dia_prova.pdf",
+      "answerKeyUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2020/1dia/unifesp2020_1dia_gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 19
+    },
+    "explanation": "Gabarito oficial: A · UNIFESP 2020 · V1 · questão 19.\n\nConceito e pré-requisitos\nReferência.\n\nResolução por etapas\n1. Identificar dados: “69% of American adults use Facebook; of these users, more than half visit the site several times a day.”\n2. Escolher a estratégia: “These users” retoma os usuários do Facebook citados antes: os 69% dos adultos americanos (A).\n3. Aplicar o conceito: B, C e E inventam grupos; D confunde o referente com o que vem depois (“more than half”).\n4. Justificar: Pronome demonstrativo plural retoma o grupo anterior.\n5. Conferir: Alternativa A.\n\nPadrão de cobrança e pegadinha\nMarcar D, misturando o referente com “more than half”.\n\nRevisão ativa — responda sem consultar\n1. Que grupo foi citado antes?\n2. “More than half” é de quem?\n\nTransferência — Exercício autoral: quantos adultos visitam várias vezes ao dia?\nCritérios de resposta:\n• Mais da metade de 69%, ou seja, mais de 34% dos adultos.\n• Metade de 69."
+  },
+  {
+    "id": "unifesp_2020_v1_q20",
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Digital Technology",
+    "prompt": "Leia o texto para responder às questões de 18 a 25.\n\nAmerica’s social-media addiction is getting worse\nLogging on: United States, social-media usage, by site\n\n[Graph 1 – Share of adults who use site, %, de 2012 a 2019. Valores aproximados: Facebook sobe de cerca de 54% (2012) para 69% (2019), sempre a curva mais alta das que vêm desde 2012; YouTube aparece só em 2018 e 2019, em cerca de 73%, acima do Facebook; Instagram sobe de cerca de 9% (2012) para 37% (2019); Pinterest, de cerca de 10% para 28%; Twitter, de cerca de 14% para 22%; Snapchat aparece em 2018 (cerca de 27%) e 2019 (cerca de 24%). Em 2012, Instagram e Pinterest estão juntos, abaixo de 10%.]\n[Graph 2 – Average time spent on site per day (among adult users), minutes, de 2014 a 2019. Facebook sobe de cerca de 35 para 42 minutos; Snapchat, de cerca de 16 para 28; Instagram, de cerca de 18 para 27. Em 2015 Instagram e Snapchat se cruzam, perto de 20 minutos.]\n(Sources: Pew Research Centre; e Marketer)\n\nA survey in January and February 2019 from the Pew Research Centre, a think tank, found that 69% of American adults use Facebook; of these users, more than half visit the site “several times a day”. YouTube is even more popular, with 73% of adults saying they watch videos on the platform. For those aged 18 to 24, the figure is 90%. Instagram, a photo-sharing app, is used by 37% of adults. When Pew first conducted the survey in 2012, only a slim majority of Americans used Facebook. Fewer than one in ten had an Instagram account.\n\nAmericans are also spending more time than ever on social-media sites like Facebook. There is evidence that limiting such services might yield health benefits. A paper published last year by Melissa Hunt, Rachel Marx, Courtney Lipson and Jordyn Young, all of the University of Pennsylvania, found that limiting social-media usage to 10 minutes a day led to reductions in loneliness, depression, anxiety and fear. Another paper from 2014 identified a link between heavy social-media usage and depression, largely due to a “social comparison” phenomenon, whereby users compare themselves to others and come away with lower evaluations of themselves.\n(www.economist.com, 08.08.2019. Adaptado.)\n\nO trecho do primeiro parágrafo “Fewer than one in ten had an Instagram account” está ilustrado pela curva correspondente ao Instagram",
+    "options": [
+      {
+        "id": "a",
+        "text": "no gráfico 2, no ano de 2015, quando empata com o Snapchat."
+      },
+      {
+        "id": "b",
+        "text": "no gráfico 1, no ano de 2012, junto à curva correspondente ao Pinterest."
+      },
+      {
+        "id": "c",
+        "text": "no gráfico 1, no ano de 2018, quando se destaca das demais mídias sociais."
+      },
+      {
+        "id": "d",
+        "text": "no gráfico 2, no ano de 2014, quando a pesquisa do Pew Research Centre começou."
+      },
+      {
+        "id": "e",
+        "text": "no gráfico 1, no ano de 2014, quando há quase um empate com a curva correspondente ao Pinterest e ao Twitter."
+      }
+    ],
+    "correctOptionId": "b",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 6,
+        "url": "/question-media/oficiais/unifesp-2020-v1/p06.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "unifesp2020_1dia_prova.pdf",
+      "page": 6,
+      "questionNumber": 20
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2020,
+      "sourceUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2020/1dia/unifesp2020_1dia_prova.pdf",
+      "answerKeyUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2020/1dia/unifesp2020_1dia_gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 20
+    },
+    "explanation": "Gabarito oficial: B · UNIFESP 2020 · V1 · questão 20.\n\nConceito e pré-requisitos\nGráfico e texto.\n\nResolução por etapas\n1. Identificar dados: A frase se refere a 2012, primeira pesquisa do Pew: menos de um em cada dez adultos (menos de 10%) tinha Instagram.\n2. Escolher a estratégia: No gráfico 1 (percentual de adultos), em 2012 a curva do Instagram está abaixo de 10%, junto à do Pinterest (B).\n3. Aplicar o conceito: O gráfico 2 mede minutos por dia, não percentual de usuários, e começa em 2014 (A, D); C e E usam anos em que o Instagram já passava de 20%.\n4. Justificar: “Fewer than one in ten” = menos de 10%.\n5. Conferir: Alternativa B.\n\nPadrão de cobrança e pegadinha\nUsar o gráfico 2, que mede tempo.\n\nRevisão ativa — responda sem consultar\n1. Que ano a frase indica?\n2. Qual gráfico mostra porcentagem de usuários?\n\nTransferência — Exercício autoral: quanto o Instagram chegou em 2019?\nCritérios de resposta:\n• 37% dos adultos.\n• Dado do texto."
+  },
+  {
+    "id": "unifesp_2020_v1_q21",
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Digital Technology",
+    "prompt": "Leia o texto para responder às questões de 18 a 25.\n\nAmerica’s social-media addiction is getting worse\nLogging on: United States, social-media usage, by site\n\n[Graph 1 – Share of adults who use site, %, de 2012 a 2019. Valores aproximados: Facebook sobe de cerca de 54% (2012) para 69% (2019), sempre a curva mais alta das que vêm desde 2012; YouTube aparece só em 2018 e 2019, em cerca de 73%, acima do Facebook; Instagram sobe de cerca de 9% (2012) para 37% (2019); Pinterest, de cerca de 10% para 28%; Twitter, de cerca de 14% para 22%; Snapchat aparece em 2018 (cerca de 27%) e 2019 (cerca de 24%). Em 2012, Instagram e Pinterest estão juntos, abaixo de 10%.]\n[Graph 2 – Average time spent on site per day (among adult users), minutes, de 2014 a 2019. Facebook sobe de cerca de 35 para 42 minutos; Snapchat, de cerca de 16 para 28; Instagram, de cerca de 18 para 27. Em 2015 Instagram e Snapchat se cruzam, perto de 20 minutos.]\n(Sources: Pew Research Centre; e Marketer)\n\nA survey in January and February 2019 from the Pew Research Centre, a think tank, found that 69% of American adults use Facebook; of these users, more than half visit the site “several times a day”. YouTube is even more popular, with 73% of adults saying they watch videos on the platform. For those aged 18 to 24, the figure is 90%. Instagram, a photo-sharing app, is used by 37% of adults. When Pew first conducted the survey in 2012, only a slim majority of Americans used Facebook. Fewer than one in ten had an Instagram account.\n\nAmericans are also spending more time than ever on social-media sites like Facebook. There is evidence that limiting such services might yield health benefits. A paper published last year by Melissa Hunt, Rachel Marx, Courtney Lipson and Jordyn Young, all of the University of Pennsylvania, found that limiting social-media usage to 10 minutes a day led to reductions in loneliness, depression, anxiety and fear. Another paper from 2014 identified a link between heavy social-media usage and depression, largely due to a “social comparison” phenomenon, whereby users compare themselves to others and come away with lower evaluations of themselves.\n(www.economist.com, 08.08.2019. Adaptado.)\n\nAccording to the second paragraph, the excessive use of social-media raises questions about",
+    "options": [
+      {
+        "id": "a",
+        "text": "fake identities."
+      },
+      {
+        "id": "b",
+        "text": "privacy."
+      },
+      {
+        "id": "c",
+        "text": "loss of reality."
+      },
+      {
+        "id": "d",
+        "text": "procrastination."
+      },
+      {
+        "id": "e",
+        "text": "mental health."
+      }
+    ],
+    "correctOptionId": "e",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 6,
+        "url": "/question-media/oficiais/unifesp-2020-v1/p06.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "unifesp2020_1dia_prova.pdf",
+      "page": 6,
+      "questionNumber": 21
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2020,
+      "sourceUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2020/1dia/unifesp2020_1dia_prova.pdf",
+      "answerKeyUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2020/1dia/unifesp2020_1dia_gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 21
+    },
+    "explanation": "Gabarito oficial: E · UNIFESP 2020 · V1 · questão 21.\n\nConceito e pré-requisitos\nTema do parágrafo.\n\nResolução por etapas\n1. Identificar dados: O 2º parágrafo cita pesquisas: limitar o uso reduz solidão, depressão, ansiedade e medo; o uso intenso se liga à depressão.\n2. Escolher a estratégia: A questão levantada é a da saúde mental (E).\n3. Aplicar o conceito: Identidade falsa, privacidade, perda da realidade e procrastinação não aparecem.\n4. Justificar: Todos os sintomas citados são psicológicos.\n5. Conferir: Alternativa E.\n\nPadrão de cobrança e pegadinha\nMarcar B, tema comum sobre redes sociais, mas ausente do texto.\n\nRevisão ativa — responda sem consultar\n1. Que sintomas o texto lista?\n2. Que área eles envolvem?\n\nTransferência — Exercício autoral: o que é “social comparison”?\nCritérios de resposta:\n• Comparar-se aos outros e sair com autoavaliação pior.\n• Mecanismo ligado à depressão."
+  },
+  {
+    "id": "unifesp_2020_v1_q22",
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Digital Technology",
+    "prompt": "Leia o texto para responder às questões de 18 a 25.\n\nAmerica’s social-media addiction is getting worse\nLogging on: United States, social-media usage, by site\n\n[Graph 1 – Share of adults who use site, %, de 2012 a 2019. Valores aproximados: Facebook sobe de cerca de 54% (2012) para 69% (2019), sempre a curva mais alta das que vêm desde 2012; YouTube aparece só em 2018 e 2019, em cerca de 73%, acima do Facebook; Instagram sobe de cerca de 9% (2012) para 37% (2019); Pinterest, de cerca de 10% para 28%; Twitter, de cerca de 14% para 22%; Snapchat aparece em 2018 (cerca de 27%) e 2019 (cerca de 24%). Em 2012, Instagram e Pinterest estão juntos, abaixo de 10%.]\n[Graph 2 – Average time spent on site per day (among adult users), minutes, de 2014 a 2019. Facebook sobe de cerca de 35 para 42 minutos; Snapchat, de cerca de 16 para 28; Instagram, de cerca de 18 para 27. Em 2015 Instagram e Snapchat se cruzam, perto de 20 minutos.]\n(Sources: Pew Research Centre; e Marketer)\n\nA survey in January and February 2019 from the Pew Research Centre, a think tank, found that 69% of American adults use Facebook; of these users, more than half visit the site “several times a day”. YouTube is even more popular, with 73% of adults saying they watch videos on the platform. For those aged 18 to 24, the figure is 90%. Instagram, a photo-sharing app, is used by 37% of adults. When Pew first conducted the survey in 2012, only a slim majority of Americans used Facebook. Fewer than one in ten had an Instagram account.\n\nAmericans are also spending more time than ever on social-media sites like Facebook. There is evidence that limiting such services might yield health benefits. A paper published last year by Melissa Hunt, Rachel Marx, Courtney Lipson and Jordyn Young, all of the University of Pennsylvania, found that limiting social-media usage to 10 minutes a day led to reductions in loneliness, depression, anxiety and fear. Another paper from 2014 identified a link between heavy social-media usage and depression, largely due to a “social comparison” phenomenon, whereby users compare themselves to others and come away with lower evaluations of themselves.\n(www.economist.com, 08.08.2019. Adaptado.)\n\nAccording to the second paragraph, the paper published by researchers of the University of Pennsylvania showed that",
+    "options": [
+      {
+        "id": "a",
+        "text": "people who interrupt the social-media addiction can feel lonely or anxious, among other symptoms."
+      },
+      {
+        "id": "b",
+        "text": "the self-image people present in social-media does not match reality and generates stress."
+      },
+      {
+        "id": "c",
+        "text": "a reduction of the period of time people use social-media improves their health."
+      },
+      {
+        "id": "d",
+        "text": "a previous study published in 2014 had a misconception related to depression in heavy social-media users."
+      },
+      {
+        "id": "e",
+        "text": "youngsters should be allowed at the most 10 minutes social-media use per day."
+      }
+    ],
+    "correctOptionId": "c",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 7,
+        "url": "/question-media/oficiais/unifesp-2020-v1/p07.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "unifesp2020_1dia_prova.pdf",
+      "page": 7,
+      "questionNumber": 22
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2020,
+      "sourceUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2020/1dia/unifesp2020_1dia_prova.pdf",
+      "answerKeyUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2020/1dia/unifesp2020_1dia_gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 22
+    },
+    "explanation": "Gabarito oficial: C · UNIFESP 2020 · V1 · questão 22.\n\nConceito e pré-requisitos\nCompreensão de detalhe.\n\nResolução por etapas\n1. Identificar dados: A pesquisa da Universidade da Pensilvânia viu que “limiting social-media usage to 10 minutes a day led to reductions in loneliness, depression, anxiety and fear”.\n2. Escolher a estratégia: Reduzir o tempo de uso melhora a saúde: C.\n3. Aplicar o conceito: A inverte (os sintomas diminuem); B e D não constam; E transforma o resultado em regra para jovens.\n4. Justificar: O estudo de 2014 é outro e não é contestado.\n5. Conferir: Alternativa C.\n\nPadrão de cobrança e pegadinha\nMarcar A, lendo a lista de sintomas sem o “reductions in”.\n\nRevisão ativa — responda sem consultar\n1. O que diminuiu com a limitação?\n2. O texto recomenda limite para jovens?\n\nTransferência — Exercício autoral: “led to” significa?\nCritérios de resposta:\n• Levou a, resultou em.\n• Relação de causa."
+  },
+  {
+    "id": "unifesp_2020_v1_q23",
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Digital Technology",
+    "prompt": "Leia o texto para responder às questões de 18 a 25.\n\nAmerica’s social-media addiction is getting worse\nLogging on: United States, social-media usage, by site\n\n[Graph 1 – Share of adults who use site, %, de 2012 a 2019. Valores aproximados: Facebook sobe de cerca de 54% (2012) para 69% (2019), sempre a curva mais alta das que vêm desde 2012; YouTube aparece só em 2018 e 2019, em cerca de 73%, acima do Facebook; Instagram sobe de cerca de 9% (2012) para 37% (2019); Pinterest, de cerca de 10% para 28%; Twitter, de cerca de 14% para 22%; Snapchat aparece em 2018 (cerca de 27%) e 2019 (cerca de 24%). Em 2012, Instagram e Pinterest estão juntos, abaixo de 10%.]\n[Graph 2 – Average time spent on site per day (among adult users), minutes, de 2014 a 2019. Facebook sobe de cerca de 35 para 42 minutos; Snapchat, de cerca de 16 para 28; Instagram, de cerca de 18 para 27. Em 2015 Instagram e Snapchat se cruzam, perto de 20 minutos.]\n(Sources: Pew Research Centre; e Marketer)\n\nA survey in January and February 2019 from the Pew Research Centre, a think tank, found that 69% of American adults use Facebook; of these users, more than half visit the site “several times a day”. YouTube is even more popular, with 73% of adults saying they watch videos on the platform. For those aged 18 to 24, the figure is 90%. Instagram, a photo-sharing app, is used by 37% of adults. When Pew first conducted the survey in 2012, only a slim majority of Americans used Facebook. Fewer than one in ten had an Instagram account.\n\nAmericans are also spending more time than ever on social-media sites like Facebook. There is evidence that limiting such services might yield health benefits. A paper published last year by Melissa Hunt, Rachel Marx, Courtney Lipson and Jordyn Young, all of the University of Pennsylvania, found that limiting social-media usage to 10 minutes a day led to reductions in loneliness, depression, anxiety and fear. Another paper from 2014 identified a link between heavy social-media usage and depression, largely due to a “social comparison” phenomenon, whereby users compare themselves to others and come away with lower evaluations of themselves.\n(www.economist.com, 08.08.2019. Adaptado.)\n\nIn the excerpt from the second paragraph “limiting such services might yield health benefits”, the underlined expression may be replaced, without meaning change, by\n[Expressão sublinhada: might yield.]",
+    "options": [
+      {
+        "id": "a",
+        "text": "should impair."
+      },
+      {
+        "id": "b",
+        "text": "can damage."
+      },
+      {
+        "id": "c",
+        "text": "must deliver."
+      },
+      {
+        "id": "d",
+        "text": "could produce."
+      },
+      {
+        "id": "e",
+        "text": "will bring."
+      }
+    ],
+    "correctOptionId": "d",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 7,
+        "url": "/question-media/oficiais/unifesp-2020-v1/p07.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "unifesp2020_1dia_prova.pdf",
+      "page": 7,
+      "questionNumber": 23
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2020,
+      "sourceUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2020/1dia/unifesp2020_1dia_prova.pdf",
+      "answerKeyUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2020/1dia/unifesp2020_1dia_gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 23
+    },
+    "explanation": "Gabarito oficial: D · UNIFESP 2020 · V1 · questão 23.\n\nConceito e pré-requisitos\nModal e vocabulário.\n\nResolução por etapas\n1. Identificar dados: “Might” indica possibilidade; “yield”, nesse contexto, é produzir, render.\n2. Escolher a estratégia: “Limiting such services might yield health benefits” = poderia produzir benefícios: “could produce” (D).\n3. Aplicar o conceito: “Should impair” e “can damage” têm sentido de prejudicar; “must deliver” e “will bring” trocam a possibilidade por obrigação ou certeza.\n4. Justificar: “Yield” também é “ceder” no trânsito; o contexto decide.\n5. Conferir: Alternativa D.\n\nPadrão de cobrança e pegadinha\nMarcar E, perdendo a nuance de possibilidade.\n\nRevisão ativa — responda sem consultar\n1. Que ideia “might” exprime?\n2. O que “yield” significa aqui?\n\nTransferência — Exercício autoral: traduza “the crops yield little”.\nCritérios de resposta:\n• “A safra rende pouco.”\n• Yield = render."
+  },
+  {
+    "id": "unifesp_2020_v1_q24",
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Digital Technology",
+    "prompt": "Leia o texto para responder às questões de 18 a 25.\n\nAmerica’s social-media addiction is getting worse\nLogging on: United States, social-media usage, by site\n\n[Graph 1 – Share of adults who use site, %, de 2012 a 2019. Valores aproximados: Facebook sobe de cerca de 54% (2012) para 69% (2019), sempre a curva mais alta das que vêm desde 2012; YouTube aparece só em 2018 e 2019, em cerca de 73%, acima do Facebook; Instagram sobe de cerca de 9% (2012) para 37% (2019); Pinterest, de cerca de 10% para 28%; Twitter, de cerca de 14% para 22%; Snapchat aparece em 2018 (cerca de 27%) e 2019 (cerca de 24%). Em 2012, Instagram e Pinterest estão juntos, abaixo de 10%.]\n[Graph 2 – Average time spent on site per day (among adult users), minutes, de 2014 a 2019. Facebook sobe de cerca de 35 para 42 minutos; Snapchat, de cerca de 16 para 28; Instagram, de cerca de 18 para 27. Em 2015 Instagram e Snapchat se cruzam, perto de 20 minutos.]\n(Sources: Pew Research Centre; e Marketer)\n\nA survey in January and February 2019 from the Pew Research Centre, a think tank, found that 69% of American adults use Facebook; of these users, more than half visit the site “several times a day”. YouTube is even more popular, with 73% of adults saying they watch videos on the platform. For those aged 18 to 24, the figure is 90%. Instagram, a photo-sharing app, is used by 37% of adults. When Pew first conducted the survey in 2012, only a slim majority of Americans used Facebook. Fewer than one in ten had an Instagram account.\n\nAmericans are also spending more time than ever on social-media sites like Facebook. There is evidence that limiting such services might yield health benefits. A paper published last year by Melissa Hunt, Rachel Marx, Courtney Lipson and Jordyn Young, all of the University of Pennsylvania, found that limiting social-media usage to 10 minutes a day led to reductions in loneliness, depression, anxiety and fear. Another paper from 2014 identified a link between heavy social-media usage and depression, largely due to a “social comparison” phenomenon, whereby users compare themselves to others and come away with lower evaluations of themselves.\n(www.economist.com, 08.08.2019. Adaptado.)\n\nNo trecho do segundo parágrafo “largely due to a ‘social comparison’ phenomenon”, a expressão sublinhada pode ser substituída, sem alteração de sentido, por\n[Expressão sublinhada: due to.]",
+    "options": [
+      {
+        "id": "a",
+        "text": "in spite of."
+      },
+      {
+        "id": "b",
+        "text": "as a result of."
+      },
+      {
+        "id": "c",
+        "text": "apart from."
+      },
+      {
+        "id": "d",
+        "text": "instead of."
+      },
+      {
+        "id": "e",
+        "text": "in order to."
+      }
+    ],
+    "correctOptionId": "b",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 7,
+        "url": "/question-media/oficiais/unifesp-2020-v1/p07.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "unifesp2020_1dia_prova.pdf",
+      "page": 7,
+      "questionNumber": 24
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2020,
+      "sourceUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2020/1dia/unifesp2020_1dia_prova.pdf",
+      "answerKeyUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2020/1dia/unifesp2020_1dia_gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 24
+    },
+    "explanation": "Gabarito oficial: B · UNIFESP 2020 · V1 · questão 24.\n\nConceito e pré-requisitos\nConectivo de causa.\n\nResolução por etapas\n1. Identificar dados: “Due to” = devido a, por causa de.\n2. Escolher a estratégia: A ligação entre uso intenso e depressão se deve, em grande parte, à “comparação social”: “as a result of” (B).\n3. Aplicar o conceito: “In spite of” é concessão; “apart from”, exceção; “instead of”, substituição; “in order to”, finalidade.\n4. Justificar: “Largely” = em grande parte.\n5. Conferir: Alternativa B.\n\nPadrão de cobrança e pegadinha\nMarcar E por causa do “to”.\n\nRevisão ativa — responda sem consultar\n1. Que ideia “due to” exprime?\n2. Qual alternativa é causal?\n\nTransferência — Exercício autoral: use “due to” numa frase.\nCritérios de resposta:\n• “The flight was delayed due to the storm.”\n• Causa."
+  },
+  {
+    "id": "unifesp_2020_v1_q25",
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Digital Technology",
+    "prompt": "Leia o texto para responder às questões de 18 a 25.\n\nAmerica’s social-media addiction is getting worse\nLogging on: United States, social-media usage, by site\n\n[Graph 1 – Share of adults who use site, %, de 2012 a 2019. Valores aproximados: Facebook sobe de cerca de 54% (2012) para 69% (2019), sempre a curva mais alta das que vêm desde 2012; YouTube aparece só em 2018 e 2019, em cerca de 73%, acima do Facebook; Instagram sobe de cerca de 9% (2012) para 37% (2019); Pinterest, de cerca de 10% para 28%; Twitter, de cerca de 14% para 22%; Snapchat aparece em 2018 (cerca de 27%) e 2019 (cerca de 24%). Em 2012, Instagram e Pinterest estão juntos, abaixo de 10%.]\n[Graph 2 – Average time spent on site per day (among adult users), minutes, de 2014 a 2019. Facebook sobe de cerca de 35 para 42 minutos; Snapchat, de cerca de 16 para 28; Instagram, de cerca de 18 para 27. Em 2015 Instagram e Snapchat se cruzam, perto de 20 minutos.]\n(Sources: Pew Research Centre; e Marketer)\n\nA survey in January and February 2019 from the Pew Research Centre, a think tank, found that 69% of American adults use Facebook; of these users, more than half visit the site “several times a day”. YouTube is even more popular, with 73% of adults saying they watch videos on the platform. For those aged 18 to 24, the figure is 90%. Instagram, a photo-sharing app, is used by 37% of adults. When Pew first conducted the survey in 2012, only a slim majority of Americans used Facebook. Fewer than one in ten had an Instagram account.\n\nAmericans are also spending more time than ever on social-media sites like Facebook. There is evidence that limiting such services might yield health benefits. A paper published last year by Melissa Hunt, Rachel Marx, Courtney Lipson and Jordyn Young, all of the University of Pennsylvania, found that limiting social-media usage to 10 minutes a day led to reductions in loneliness, depression, anxiety and fear. Another paper from 2014 identified a link between heavy social-media usage and depression, largely due to a “social comparison” phenomenon, whereby users compare themselves to others and come away with lower evaluations of themselves.\n(www.economist.com, 08.08.2019. Adaptado.)\n\nNo trecho do segundo parágrafo “a ‘social comparison’ phenomenon, whereby users compare themselves to others and come away with lower evaluations of themselves”, a parte sublinhada tem função, no texto, de\n[Parte sublinhada: whereby users compare themselves to others and come away with lower evaluations of themselves.]",
+    "options": [
+      {
+        "id": "a",
+        "text": "elucidação."
+      },
+      {
+        "id": "b",
+        "text": "avaliação."
+      },
+      {
+        "id": "c",
+        "text": "suposição."
+      },
+      {
+        "id": "d",
+        "text": "opinião."
+      },
+      {
+        "id": "e",
+        "text": "síntese."
+      }
+    ],
+    "correctOptionId": "a",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 7,
+        "url": "/question-media/oficiais/unifesp-2020-v1/p07.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "unifesp2020_1dia_prova.pdf",
+      "page": 7,
+      "questionNumber": 25
+    },
+    "examSource": {
+      "board": "UNIFESP",
+      "year": 2020,
+      "sourceUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2020/1dia/unifesp2020_1dia_prova.pdf",
+      "answerKeyUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2020/1dia/unifesp2020_1dia_gabarito.pdf",
+      "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+      "version": "V1",
+      "questionNumber": 25
+    },
+    "explanation": "Gabarito oficial: A · UNIFESP 2020 · V1 · questão 25.\n\nConceito e pré-requisitos\nFunção de trecho explicativo.\n\nResolução por etapas\n1. Identificar dados: “Whereby” = pelo qual, por meio do qual.\n2. Escolher a estratégia: O trecho “whereby users compare themselves to others and come away with lower evaluations of themselves” explica o que é o fenômeno da “comparação social”: elucidação (A).\n3. Aplicar o conceito: Não avalia, não supõe, não opina nem resume: define.\n4. Justificar: É uma oração adjetiva explicativa do termo técnico.\n5. Conferir: Alternativa A.\n\nPadrão de cobrança e pegadinha\nMarcar D, achando que o trecho é opinião.\n\nRevisão ativa — responda sem consultar\n1. O trecho define ou avalia?\n2. A que termo ele se refere?\n\nTransferência — Exercício autoral: traduza “whereby”.\nCritérios de resposta:\n• “Pelo qual” / “por meio do qual”.\n• Pronome relativo formal."
   }
 ]
