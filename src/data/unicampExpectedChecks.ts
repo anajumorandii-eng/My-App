@@ -738,4 +738,136 @@ export const unicampExpectedChecks: Record<string, string[][]> = {
     ['5 × 10⁻³ mol/L, 1/4 da solução.', 'Reta horizontal em 20 μA.'],
     ['Carga de 0,81 C.', '4,2 × 10⁻⁶ mol, com 2 elétrons por glicose.'],
   ],
+
+  // 2021, 1º dia (comum)
+  disc_unicamp_2021_d1_q01: [
+    ['“Campo minado” x “descanse o seu gatilho”.', 'O rap como caminho para a paz.'],
+    ['Argumento ético: ouvir a experiência do outro.', 'Argumento estético: linguagem e beleza próprias do rap.'],
+  ],
+  disc_unicamp_2021_d1_q02: [
+    ['Chamado aos mortos, com explicação.', 'Exclamações repetidas, com explicação.'],
+    ['Medo ou aflição diante da morte.', 'Mudar de vida em busca da salvação.'],
+  ],
+  disc_unicamp_2021_d1_q03: [
+    ['Corpo ou carne x alma ou sopro.', 'Repulsa e compaixão em conflito moral.'],
+    ['Empatia de Ruth ligada à ideia de Compagnon.', 'Trabalho doméstico negro sem direitos após a abolição.'],
+  ],
+  disc_unicamp_2021_d1_q04: [
+    ['“Mas” opõe beleza e surdez: capacitismo.', '“E” soma as características: anticapacitismo.'],
+    ['Capacitista.', 'Supõe incapacidade e exclui a pessoa da conversa.'],
+  ],
+  disc_unicamp_2021_d1_q05: [
+    ['Empresários.', 'Protagonistas.'],
+    ['Ferramenta de integração usada para lucro.', 'Relaciona rede e pescador à charge.'],
+  ],
+  disc_unicamp_2021_d1_q06: [
+    ['Uma restrição, como só homens.', 'Outra restrição, como possuir terras.'],
+    ['“Parça”: o povo ateniense.', '“Mano”: o político atual.'],
+  ],
+  disc_unicamp_2021_d1_q07: [
+    ['“Traça”: planejar, construir.', '“Traças”: insetos que destroem.'],
+    ['Trama do tecido.', 'Trama como ardil.'],
+  ],
+  disc_unicamp_2021_d1_q08: [
+    ['Menino e milímetros.', 'Transcreve os versos da última estrofe.'],
+    ['“Reforço” e “reforçam”.', 'Falta de apoio leva ao tráfico.'],
+  ],
+  disc_unicamp_2021_d1_q09: [
+    ['Liberação de substâncias químicas na água.', 'Temperatura maior acelera ou aumenta a dissolução.'],
+    ['Posição coerente com os textos.', 'Atua na lavagem, não em outras fontes.'],
+  ],
+  disc_unicamp_2021_d1_q10: [
+    ['Recusa em ceder o lugar no ônibus.', 'Consequência no movimento por direitos civis.'],
+    ['Museu como lugar de memória e reflexão.', 'Papel de uma mulher na história.'],
+  ],
+
+  // 2021, Ciências Biológicas / Saúde
+  disc_unicamp_2021_bio_q01: [
+    ['Itens coloniais ausentes na Europa.', 'Europa como padrão; o outro como fonte de riqueza.'],
+    ['Uma semelhança, como o tráfico de escravizados.', 'Uma diferença, como religião ou comércio.'],
+  ],
+  disc_unicamp_2021_bio_q02: [
+    ['Presente como sinal de prestígio e aliança.', 'Liga ao tráfico de escravizados.'],
+    ['Perda para a memória do Brasil.', 'Perda para a memória do Benim.'],
+  ],
+  disc_unicamp_2021_bio_q03: [
+    ['Cozimento mais rápido.', 'Pressão maior, ebulição mais quente, reações mais rápidas.'],
+    ['A–3, B–2, C–1.', 'Justifica pela pressão e pelas perdas de calor.'],
+  ],
+  disc_unicamp_2021_bio_q04: [
+    ['Fogo mais lento, e tempo maior, na Amazônia.', 'Justifica pelo acesso ao oxigênio.'],
+    ['H como inclinação da reta.', 'Cerca de 1,3 × 10⁴ kJ/kg.'],
+  ],
+  disc_unicamp_2021_bio_q05: [
+    ['Usa os dias 15 a 18.', '28.'],
+    ['Monta equações com as médias.', '24, 34 e 34.'],
+  ],
+  disc_unicamp_2021_bio_q06: [
+    ['30 turmas, 22 favoráveis.', '11/15.'],
+    ['90 canhotos.', '3/32.'],
+  ],
+  disc_unicamp_2021_bio_q07: [
+    ['Calcula o determinante.', '−1, diferente de zero.'],
+    ['sen 2t = −1.', 't = 3π/4 e t = 7π/4.'],
+  ],
+  disc_unicamp_2021_bio_q08: [
+    ['Perímetro 2(a + b).', '4 044 lados.'],
+    ['Soma 1 + 2 + … + n.', '(n + 1)/n.'],
+  ],
+  disc_unicamp_2021_bio_q09: [
+    ['Decompõe a área, igual a 63.', 'h = 17.'],
+    ['y = 10.', 'x = 8 + 8√2, no oceano.'],
+  ],
+  disc_unicamp_2021_bio_q10: [
+    ['a = 1 ou a = −1.', '(1, 0) e (−1, 2).'],
+    ['Reta y = 10x − 15.', '(2, 5) e (−4, −55).'],
+  ],
+  disc_unicamp_2021_bio_q11: [
+    ['Doença disseminada pelo mundo.', '3: liberação do RNA; 4: tradução.'],
+    ['Antígeno sem causar a doença.', 'Anticorpos e células de memória.'],
+  ],
+  disc_unicamp_2021_bio_q12: [
+    ['Gradiente de O₂ e nutrientes por difusão.', 'Vasos sanguíneos.'],
+    ['Microvilosidades: absorção.', 'Células justapostas: barreira.'],
+  ],
+  disc_unicamp_2021_bio_q13: [
+    ['Combustão incompleta.', 'Etanol renovável ou menos poluente.'],
+    ['NO₂ forma HNO₃.', 'Dano explicado, como na reprodução.'],
+  ],
+  disc_unicamp_2021_bio_q14: [
+    ['Planta saudável.', 'Mais clorofila, menos vermelho refletido.'],
+    ['ATP e NADPH usados na fixação de CO₂.', 'Mais clorofila, mais fotossíntese e vigor.'],
+  ],
+  disc_unicamp_2021_bio_q15: [
+    ['Ectoderma.', 'Microtúbulos.'],
+    ['Mimetismo da falsa coral; camuflagem do camaleão.', 'Diferença reprodutiva, como ovo com casca.'],
+  ],
+  disc_unicamp_2021_bio_q16: [
+    ['Dois alelos iguais.', '87,5%.'],
+    ['Retirar os estames antes da autopolinização.', 'Polinizar com pólen de outra planta.'],
+  ],
+  disc_unicamp_2021_bio_q17: [
+    ['Fetal.', 'Maior saturação na mesma pressão.'],
+    ['Tracejada.', 'CO₂ gera H⁺ e baixa o pH.'],
+  ],
+  disc_unicamp_2021_bio_q18: [
+    ['Melhor Uthmaniyah, pior Uch.', 'Calcula a energia por volume.'],
+    ['Melhor Uch, pior Laeq.', 'H₂S gera SO₂ e chuva ácida.'],
+  ],
+  disc_unicamp_2021_bio_q19: [
+    ['Farinha de penas.', 'Mais biodiesel com menor teor de óleo.'],
+    ['Aspecto positivo comentado.', 'Aspecto negativo comentado.'],
+  ],
+  disc_unicamp_2021_bio_q20: [
+    ['Sal 2.', 'Menor Fator-E e maior EMR, com valores.'],
+    ['Sal 1.', 'Haleto menos tóxico e persistente.'],
+  ],
+  disc_unicamp_2021_bio_q21: [
+    ['1 acelerado, 2 normal, 3 lento.', 'Justifica pela janela terapêutica.'],
+    ['Lento: dose menor ou intervalo maior.', 'Acelerado: dose maior ou intervalo menor.'],
+  ],
+  disc_unicamp_2021_bio_q22: [
+    ['Curva B.', 'Capacidade e reversibilidade.'],
+    ['222 kg, cerca de 22% da massa do carro.', 'Conclui que o problema é a massa.'],
+  ],
 };
