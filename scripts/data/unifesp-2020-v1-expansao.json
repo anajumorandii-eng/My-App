@@ -1,0 +1,1327 @@
+[
+  {
+    "number": 1,
+    "topicId": "por_texto",
+    "subject": "Português",
+    "chapter": "Gêneros não Verbais: Fundamentos de Leitura",
+    "title": "A casa guardada",
+    "concept": "Metáfora visual.",
+    "steps": [
+      "No cartum, uma figura armada fica na porta de uma casa, e a legenda diz “Guarding my alone time & personal space” (“Guardando meu tempo sozinha e meu espaço pessoal”).",
+      "A casa representa o tempo e o espaço pessoais que a personagem defende: é metáfora da privacidade (D).",
+      "Há uma arma, mas ela serve à defesa, não à intimidação ou violência como tema (A, C); segurança (B) é o meio, não o que a casa simboliza; hospitalidade (E) é o oposto.",
+      "A legenda identifica o que está sendo guardado.",
+      "Alternativa D."
+    ],
+    "trap": "Marcar B pela figura de guarda.",
+    "retrieval": [
+      "O que a legenda diz que está sendo guardado?",
+      "A casa é o fim ou o meio?"
+    ],
+    "transfer": "Exercício autoral: que outra imagem poderia expressar a mesma ideia?",
+    "criteria": [
+      "Uma porta trancada com a placa “Não perturbe”.",
+      "Limite do espaço pessoal."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "intimidação."
+      },
+      {
+        "id": "b",
+        "text": "segurança."
+      },
+      {
+        "id": "c",
+        "text": "violência."
+      },
+      {
+        "id": "d",
+        "text": "privacidade."
+      },
+      {
+        "id": "e",
+        "text": "hospitalidade."
+      }
+    ],
+    "pages": [
+      2
+    ],
+    "statement": "Examine o cartum de Liana Finck, publicado em sua conta no Instagram em 13.08.2019.\n\n[Cartum em traço simples: uma casa com chaminé; à porta, uma pequena figura segura algo como uma arma, de guarda. Legenda manuscrita: “Guarding my alone time & personal space.”]\n\nNo cartum, a casa pode ser vista como uma metáfora da",
+    "statementComplete": true
+  },
+  {
+    "number": 2,
+    "topicId": "por_texto",
+    "subject": "Português",
+    "chapter": "Os Dois Níveis da Leitura",
+    "title": "Cordialidade e polidez",
+    "concept": "Compreensão de texto argumentativo.",
+    "steps": [
+      "O autor separa cordialidade (expressão espontânea de um fundo emotivo) de polidez (fórmula, ritual, “mímica deliberada”).",
+      "Sobre a polidez, ele diz que é “organização de defesa ante a sociedade”, “um disfarce” que preserva as emoções, e fala do indivíduo “armado dessa máscara”. Alternativa B.",
+      "A e D erram: lhaneza e hospitalidade não são civilidade nem mandamentos; são espontâneas. C atribui ao brasileiro a polidez dos japoneses. E inverte: a polidez é exterior, “epidérmica”.",
+      "O texto atribui a polidez a outros povos, não aos brasileiros; a banca lê B como a definição geral da polidez apresentada pelo autor.",
+      "Alternativa B."
+    ],
+    "trap": "Confundir cordialidade com polidez.",
+    "retrieval": [
+      "O que o autor diz que a polidez é?",
+      "A cordialidade é espontânea ou imposta?"
+    ],
+    "transfer": "Exercício autoral: “cordial” vem de que palavra latina?",
+    "criteria": [
+      "Cor, cordis: coração.",
+      "Por isso ligado à emoção, não à boa educação."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "a lhaneza no trato, a hospitalidade e a generosidade são traços constitutivos da civilidade do brasileiro."
+      },
+      {
+        "id": "b",
+        "text": "a polidez constitui uma espécie de máscara com a qual os brasileiros continuamente se defendem da sociedade."
+      },
+      {
+        "id": "c",
+        "text": "a polidez observada no convívio social entre brasileiros chega quase a se confundir com a veneração religiosa."
+      },
+      {
+        "id": "d",
+        "text": "a lhaneza no trato, a hospitalidade e a generosidade constituem quase mandamentos impostos pela sociedade brasileira."
+      },
+      {
+        "id": "e",
+        "text": "a polidez constitui uma qualidade íntima dos brasileiros a se manifestar continuamente no convívio social."
+      }
+    ],
+    "pages": [
+      2
+    ],
+    "statement": "Para responder às questões de 02 a 05, leia o trecho do livro O homem cordial, de Sérgio Buarque de Holanda.\n\nJá se disse, numa expressão feliz, que a contribuição brasileira para a civilização será de cordialidade — daremos ao mundo o “homem cordial”. A lhaneza¹ no trato, a hospitalidade, a generosidade, virtudes tão gabadas por estrangeiros que nos visitam, representam, com efeito, um traço definido do caráter brasileiro, na medida, ao menos, em que permanece ativa e fecunda a influência ancestral dos padrões de convívio humano, informados no meio rural e patriarcal. Seria engano supor que essas virtudes possam significar “boas maneiras”, civilidade. São antes de tudo expressões legítimas de um fundo emotivo extremamente rico e transbordante. Na civilidade há qualquer coisa de coercitivo — ela pode exprimir-se em mandamentos e em sentenças. Entre os japoneses, onde, como se sabe, a polidez envolve os aspectos mais ordinários do convívio social, chega a ponto de confundir-se, por vezes, com a reverência religiosa. Já houve quem notasse este fato significativo, de que as formas exteriores de veneração à divindade, no cerimonial xintoísta, não diferem essencialmente das maneiras sociais de demonstrar respeito.\n\nNenhum povo está mais distante dessa noção ritualista da vida do que o brasileiro. Nossa forma ordinária de convívio social é, no fundo, justamente o contrário da polidez. Ela pode iludir na aparência — e isso se explica pelo fato de a atitude polida consistir precisamente em uma espécie de mímica deliberada de manifestações que são espontâneas no “homem cordial”: é a forma natural e viva que se converteu em fórmula. Além disso a polidez é, de algum modo, organização de defesa ante a sociedade. Detém-se na parte exterior, epidérmica do indivíduo, podendo mesmo servir, quando necessário, de peça de resistência. Equivale a um disfarce que permitirá a cada qual preservar intatas sua sensibilidade e suas emoções. ##### P2 C1\n\nPor meio de semelhante padronização das formas exteriores da cordialidade, que não precisam ser legítimas para se manifestarem, revela-se um decisivo triunfo do espírito sobre a vida. Armado dessa máscara, o indivíduo consegue manter sua supremacia ante o social. E, efetivamente, a polidez implica uma presença contínua e soberana do indivíduo.\n\nNo “homem cordial”, a vida em sociedade é, de certo modo, uma verdadeira libertação do pavor que ele sente em viver consigo mesmo, em apoiar-se sobre si próprio em todas as circunstâncias da existência. Sua maneira de expansão para com os outros reduz o indivíduo, cada vez mais, à parcela social, periférica, que no brasileiro — como bom americano — tende a ser a que mais importa. Ela é antes um viver nos outros.\n\n¹ lhaneza: afabilidade.\n(O homem cordial, 2012.)\n\nDe acordo com o autor,",
+    "statementComplete": true
+  },
+  {
+    "number": 3,
+    "topicId": "por_texto",
+    "subject": "Português",
+    "chapter": "Intertextualidade e Interdiscursividade",
+    "title": "Nietzsche e o homem cordial",
+    "concept": "Relação entre ideias.",
+    "steps": [
+      "O último parágrafo diz que, para o homem cordial, a vida social é “libertação do pavor que ele sente em viver consigo mesmo”: ele vive “nos outros” porque não suporta apoiar-se em si.",
+      "A citação C diz que o mau amor por si mesmo faz do isolamento um cativeiro: quem não se ama não suporta ficar só. É a mesma ideia (C).",
+      "A, B e D tratam do amor aos outros ou do perdão; E opõe medo e amor na compreensão humana, sem relação com a fuga de si.",
+      "O ponto de contato é a incapacidade de estar consigo.",
+      "Alternativa C."
+    ],
+    "trap": "Marcar E por causa da palavra “medo”, que lembra “pavor”.",
+    "retrieval": [
+      "Do que o homem cordial foge?",
+      "Qual citação fala da relação consigo mesmo?"
+    ],
+    "transfer": "Exercício autoral: resuma o último parágrafo numa frase.",
+    "criteria": [
+      "O brasileiro cordial busca os outros para fugir de si.",
+      "“Um viver nos outros”."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "“O amor a um único ser é uma barbaridade: pois é praticado às expensas de todos os outros.”"
+      },
+      {
+        "id": "b",
+        "text": "“Não há no mundo amor e bondade bastantes para que ainda possamos dá-los a seres imaginários.”"
+      },
+      {
+        "id": "c",
+        "text": "“Vosso mau amor por vós mesmos vos faz do isolamento um cativeiro.”"
+      },
+      {
+        "id": "d",
+        "text": "“O amor perdoa ao ser amado até o desejo.”"
+      },
+      {
+        "id": "e",
+        "text": "“O medo promoveu mais a compreensão geral dos homens que o amor.”"
+      }
+    ],
+    "pages": [
+      2
+    ],
+    "statement": "Para responder às questões de 02 a 05, leia o trecho do livro O homem cordial, de Sérgio Buarque de Holanda.\n\nJá se disse, numa expressão feliz, que a contribuição brasileira para a civilização será de cordialidade — daremos ao mundo o “homem cordial”. A lhaneza¹ no trato, a hospitalidade, a generosidade, virtudes tão gabadas por estrangeiros que nos visitam, representam, com efeito, um traço definido do caráter brasileiro, na medida, ao menos, em que permanece ativa e fecunda a influência ancestral dos padrões de convívio humano, informados no meio rural e patriarcal. Seria engano supor que essas virtudes possam significar “boas maneiras”, civilidade. São antes de tudo expressões legítimas de um fundo emotivo extremamente rico e transbordante. Na civilidade há qualquer coisa de coercitivo — ela pode exprimir-se em mandamentos e em sentenças. Entre os japoneses, onde, como se sabe, a polidez envolve os aspectos mais ordinários do convívio social, chega a ponto de confundir-se, por vezes, com a reverência religiosa. Já houve quem notasse este fato significativo, de que as formas exteriores de veneração à divindade, no cerimonial xintoísta, não diferem essencialmente das maneiras sociais de demonstrar respeito.\n\nNenhum povo está mais distante dessa noção ritualista da vida do que o brasileiro. Nossa forma ordinária de convívio social é, no fundo, justamente o contrário da polidez. Ela pode iludir na aparência — e isso se explica pelo fato de a atitude polida consistir precisamente em uma espécie de mímica deliberada de manifestações que são espontâneas no “homem cordial”: é a forma natural e viva que se converteu em fórmula. Além disso a polidez é, de algum modo, organização de defesa ante a sociedade. Detém-se na parte exterior, epidérmica do indivíduo, podendo mesmo servir, quando necessário, de peça de resistência. Equivale a um disfarce que permitirá a cada qual preservar intatas sua sensibilidade e suas emoções. ##### P2 C1\n\nPor meio de semelhante padronização das formas exteriores da cordialidade, que não precisam ser legítimas para se manifestarem, revela-se um decisivo triunfo do espírito sobre a vida. Armado dessa máscara, o indivíduo consegue manter sua supremacia ante o social. E, efetivamente, a polidez implica uma presença contínua e soberana do indivíduo.\n\nNo “homem cordial”, a vida em sociedade é, de certo modo, uma verdadeira libertação do pavor que ele sente em viver consigo mesmo, em apoiar-se sobre si próprio em todas as circunstâncias da existência. Sua maneira de expansão para com os outros reduz o indivíduo, cada vez mais, à parcela social, periférica, que no brasileiro — como bom americano — tende a ser a que mais importa. Ela é antes um viver nos outros.\n\n¹ lhaneza: afabilidade.\n(O homem cordial, 2012.)\n\nAproxima-se do argumento exposto no último parágrafo do texto a seguinte citação do filósofo Friedrich Nietzsche:",
+    "statementComplete": true
+  },
+  {
+    "number": 4,
+    "topicId": "por_norma_culta",
+    "subject": "Português",
+    "chapter": "O Léxico em Contexto: Variadas Possibilidades Semânticas",
+    "title": "O termo mais genérico",
+    "concept": "Hiperonímia.",
+    "steps": [
+      "Um termo genérico (hiperônimo) abrange outros mais específicos.",
+      "“Caráter” é o conjunto de traços de um povo ou pessoa; lhaneza, polidez, civilidade e até a veneração são manifestações ou traços particulares dentro dele. O mais genérico é caráter (E).",
+      "Lhaneza é afabilidade; polidez e civilidade, formas de trato; veneração, respeito religioso: todos são específicos.",
+      "O texto diz que essas virtudes são “um traço definido do caráter brasileiro”: o traço está contido no caráter.",
+      "Alternativa E."
+    ],
+    "trap": "Marcar D, por civilidade parecer ampla.",
+    "retrieval": [
+      "O que o texto diz que as virtudes representam?",
+      "Quem contém quem?"
+    ],
+    "transfer": "Exercício autoral: dê um hiperônimo para “cordialidade, honestidade, coragem”.",
+    "criteria": [
+      "Virtudes.",
+      "Termo que abrange."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "veneração."
+      },
+      {
+        "id": "b",
+        "text": "lhaneza."
+      },
+      {
+        "id": "c",
+        "text": "polidez."
+      },
+      {
+        "id": "d",
+        "text": "civilidade."
+      },
+      {
+        "id": "e",
+        "text": "caráter."
+      }
+    ],
+    "pages": [
+      3
+    ],
+    "statement": "Para responder às questões de 02 a 05, leia o trecho do livro O homem cordial, de Sérgio Buarque de Holanda.\n\nJá se disse, numa expressão feliz, que a contribuição brasileira para a civilização será de cordialidade — daremos ao mundo o “homem cordial”. A lhaneza¹ no trato, a hospitalidade, a generosidade, virtudes tão gabadas por estrangeiros que nos visitam, representam, com efeito, um traço definido do caráter brasileiro, na medida, ao menos, em que permanece ativa e fecunda a influência ancestral dos padrões de convívio humano, informados no meio rural e patriarcal. Seria engano supor que essas virtudes possam significar “boas maneiras”, civilidade. São antes de tudo expressões legítimas de um fundo emotivo extremamente rico e transbordante. Na civilidade há qualquer coisa de coercitivo — ela pode exprimir-se em mandamentos e em sentenças. Entre os japoneses, onde, como se sabe, a polidez envolve os aspectos mais ordinários do convívio social, chega a ponto de confundir-se, por vezes, com a reverência religiosa. Já houve quem notasse este fato significativo, de que as formas exteriores de veneração à divindade, no cerimonial xintoísta, não diferem essencialmente das maneiras sociais de demonstrar respeito.\n\nNenhum povo está mais distante dessa noção ritualista da vida do que o brasileiro. Nossa forma ordinária de convívio social é, no fundo, justamente o contrário da polidez. Ela pode iludir na aparência — e isso se explica pelo fato de a atitude polida consistir precisamente em uma espécie de mímica deliberada de manifestações que são espontâneas no “homem cordial”: é a forma natural e viva que se converteu em fórmula. Além disso a polidez é, de algum modo, organização de defesa ante a sociedade. Detém-se na parte exterior, epidérmica do indivíduo, podendo mesmo servir, quando necessário, de peça de resistência. Equivale a um disfarce que permitirá a cada qual preservar intatas sua sensibilidade e suas emoções. ##### P2 C1\n\nPor meio de semelhante padronização das formas exteriores da cordialidade, que não precisam ser legítimas para se manifestarem, revela-se um decisivo triunfo do espírito sobre a vida. Armado dessa máscara, o indivíduo consegue manter sua supremacia ante o social. E, efetivamente, a polidez implica uma presença contínua e soberana do indivíduo.\n\nNo “homem cordial”, a vida em sociedade é, de certo modo, uma verdadeira libertação do pavor que ele sente em viver consigo mesmo, em apoiar-se sobre si próprio em todas as circunstâncias da existência. Sua maneira de expansão para com os outros reduz o indivíduo, cada vez mais, à parcela social, periférica, que no brasileiro — como bom americano — tende a ser a que mais importa. Ela é antes um viver nos outros.\n\n¹ lhaneza: afabilidade.\n(O homem cordial, 2012.)\n\nDentre os seguintes termos empregados no primeiro parágrafo, considerados no contexto, o que tem sentido mais genérico é:",
+    "statementComplete": true
+  },
+  {
+    "number": 5,
+    "topicId": "por_texto",
+    "subject": "Português",
+    "chapter": "Figuras de Linguagem",
+    "title": "Epidérmica",
+    "concept": "Sentido figurado.",
+    "steps": [
+      "“Epidérmica” vem de epiderme, a camada externa da pele.",
+      "Ao dizer que a polidez se detém na parte “epidérmica do indivíduo”, o autor não fala de pele: quer dizer superficial, exterior. Sentido figurado (A).",
+      "Ordinários (comuns), legítimas (autênticas), ritualista e coercitivo estão em sentido próprio.",
+      "É metáfora: transfere uma noção física (superfície do corpo) para o comportamento.",
+      "Alternativa A."
+    ],
+    "trap": "Marcar D, achando “ritualista” figurado.",
+    "retrieval": [
+      "O que é epiderme?",
+      "A polidez está na pele?"
+    ],
+    "transfer": "Exercício autoral: use “epidérmico” em sentido figurado.",
+    "criteria": [
+      "“Foi um interesse epidérmico pelo assunto.”",
+      "Superficial."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "“Detém-se na parte exterior, epidérmica do indivíduo, podendo mesmo servir, quando necessário, de peça de resistência.” (2º parágrafo)"
+      },
+      {
+        "id": "b",
+        "text": "“Entre os japoneses, onde, como se sabe, a polidez envolve os aspectos mais ordinários do convívio social” (1º parágrafo)"
+      },
+      {
+        "id": "c",
+        "text": "“São antes de tudo expressões legítimas de um fundo emotivo extremamente rico e transbordante.” (1º parágrafo)"
+      },
+      {
+        "id": "d",
+        "text": "“Nenhum povo está mais distante dessa noção ritualista da vida do que o brasileiro.” (2º parágrafo)"
+      },
+      {
+        "id": "e",
+        "text": "“Na civilidade há qualquer coisa de coercitivo — ela pode exprimir-se em mandamentos e em sentenças.” (1º parágrafo)"
+      }
+    ],
+    "pages": [
+      3
+    ],
+    "statement": "Para responder às questões de 02 a 05, leia o trecho do livro O homem cordial, de Sérgio Buarque de Holanda.\n\nJá se disse, numa expressão feliz, que a contribuição brasileira para a civilização será de cordialidade — daremos ao mundo o “homem cordial”. A lhaneza¹ no trato, a hospitalidade, a generosidade, virtudes tão gabadas por estrangeiros que nos visitam, representam, com efeito, um traço definido do caráter brasileiro, na medida, ao menos, em que permanece ativa e fecunda a influência ancestral dos padrões de convívio humano, informados no meio rural e patriarcal. Seria engano supor que essas virtudes possam significar “boas maneiras”, civilidade. São antes de tudo expressões legítimas de um fundo emotivo extremamente rico e transbordante. Na civilidade há qualquer coisa de coercitivo — ela pode exprimir-se em mandamentos e em sentenças. Entre os japoneses, onde, como se sabe, a polidez envolve os aspectos mais ordinários do convívio social, chega a ponto de confundir-se, por vezes, com a reverência religiosa. Já houve quem notasse este fato significativo, de que as formas exteriores de veneração à divindade, no cerimonial xintoísta, não diferem essencialmente das maneiras sociais de demonstrar respeito.\n\nNenhum povo está mais distante dessa noção ritualista da vida do que o brasileiro. Nossa forma ordinária de convívio social é, no fundo, justamente o contrário da polidez. Ela pode iludir na aparência — e isso se explica pelo fato de a atitude polida consistir precisamente em uma espécie de mímica deliberada de manifestações que são espontâneas no “homem cordial”: é a forma natural e viva que se converteu em fórmula. Além disso a polidez é, de algum modo, organização de defesa ante a sociedade. Detém-se na parte exterior, epidérmica do indivíduo, podendo mesmo servir, quando necessário, de peça de resistência. Equivale a um disfarce que permitirá a cada qual preservar intatas sua sensibilidade e suas emoções. ##### P2 C1\n\nPor meio de semelhante padronização das formas exteriores da cordialidade, que não precisam ser legítimas para se manifestarem, revela-se um decisivo triunfo do espírito sobre a vida. Armado dessa máscara, o indivíduo consegue manter sua supremacia ante o social. E, efetivamente, a polidez implica uma presença contínua e soberana do indivíduo.\n\nNo “homem cordial”, a vida em sociedade é, de certo modo, uma verdadeira libertação do pavor que ele sente em viver consigo mesmo, em apoiar-se sobre si próprio em todas as circunstâncias da existência. Sua maneira de expansão para com os outros reduz o indivíduo, cada vez mais, à parcela social, periférica, que no brasileiro — como bom americano — tende a ser a que mais importa. Ela é antes um viver nos outros.\n\n¹ lhaneza: afabilidade.\n(O homem cordial, 2012.)\n\nEstá empregado em sentido figurado o termo sublinhado em:\n[Termos sublinhados, na ordem das alternativas: epidérmica; ordinários; legítimas; ritualista; coercitivo.]",
+    "statementComplete": true
+  },
+  {
+    "number": 6,
+    "topicId": "por_lit_classica_barroca",
+    "subject": "Português",
+    "chapter": "A Estética Neoclássica",
+    "title": "Carpe diem em Gonzaga",
+    "concept": "Tópicos árcades.",
+    "steps": [
+      "Carpe diem (“aproveita o dia”) é o convite a gozar o presente diante da brevidade da vida e da incerteza do futuro.",
+      "Em E: “enquanto os Destinos impiedosos / Não voltam contra nós a face irada, / Façamos [...] / Os nossos breves dias mais ditosos”. Há a ameaça futura, a vida breve e o convite a aproveitá-la (E).",
+      "A invoca o Amor para pintar a amada; B fala de desmaio; C valoriza o afeto acima da riqueza (aurea mediocritas); D fala do sofrimento que envelhece.",
+      "O imperativo “Façamos” é a marca do convite.",
+      "Alternativa E."
+    ],
+    "trap": "Marcar D, que também fala de tempo, mas como desgaste, sem convite.",
+    "retrieval": [
+      "Qual estrofe convida a aproveitar o presente?",
+      "Onde aparece a ameaça do futuro?"
+    ],
+    "transfer": "Exercício autoral: cite outro tópico árcade presente em C.",
+    "criteria": [
+      "Aurea mediocritas ou o bucolismo do pastor.",
+      "O afeto vale mais que o rebanho."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ah! socorre, Amor, socorre\nAo mais grato empenho meu!\nVoa sobre os Astros, voa,\nTraze-me as tintas do Céu."
+      },
+      {
+        "id": "b",
+        "text": "Depois que represento\nPor largo espaço a imagem de um defunto,\nMovo os membros, suspiro,\nE onde estou pergunto."
+      },
+      {
+        "id": "c",
+        "text": "É bom, minha Marília, é bom ser dono\nDe um rebanho, que cubra monte e prado;\nPorém, gentil pastora, o teu agrado\nVale mais que um rebanho, e mais que um trono."
+      },
+      {
+        "id": "d",
+        "text": "Se algum dia me vires desta sorte,\nVê que assim me não pôs a mão dos anos:\nOs trabalhos, Marília, os sentimentos\nFazem os mesmos danos."
+      },
+      {
+        "id": "e",
+        "text": "Ah! enquanto os Destinos impiedosos\nNão voltam contra nós a face irada,\nFaçamos, sim, façamos, doce amada,\nOs nossos breves dias mais ditosos."
+      }
+    ],
+    "pages": [
+      3
+    ],
+    "statement": "O lema do carpe diem sintetiza expressivamente o motivo de se aproveitar o presente, já que o futuro é incerto. Tal lema manifesta-se mais explicitamente nos seguintes versos de Tomás Antônio Gonzaga:",
+    "statementComplete": true
+  },
+  {
+    "number": 7,
+    "topicId": "por_texto",
+    "subject": "Português",
+    "chapter": "Os Dois Níveis da Leitura",
+    "title": "O pintor e Van Gogh",
+    "concept": "Inferência.",
+    "steps": [
+      "O pintor diz que, enquanto existirem as obras de Van Gogh, ele não poderá “jamais dar vazão ao meu instinto criador”.",
+      "Ele se sente bloqueado, impedido de criar pela presença das telas: inibição (D).",
+      "Não é temor nem submissão; muito menos devoção ou indiferença, já que ele odeia o artista.",
+      "“Dar vazão” é deixar sair: a obra alheia o trava.",
+      "Alternativa D."
+    ],
+    "trap": "Marcar A, confundindo ódio com medo.",
+    "retrieval": [
+      "O que as telas o impedem de fazer?",
+      "Ele admira Van Gogh?"
+    ],
+    "transfer": "Exercício autoral: que sentimento motiva o plano do personagem?",
+    "criteria": [
+      "Inveja e frustração.",
+      "Ele atribui ao artista suas próprias frustrações."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "temor."
+      },
+      {
+        "id": "b",
+        "text": "devoção."
+      },
+      {
+        "id": "c",
+        "text": "indiferença."
+      },
+      {
+        "id": "d",
+        "text": "inibição."
+      },
+      {
+        "id": "e",
+        "text": "submissão."
+      }
+    ],
+    "pages": [
+      3
+    ],
+    "statement": "Leia a crônica “Inconfiáveis cupins”, de Moacyr Scliar, para responder às questões de 07 a 12.\n\nHavia um homem que odiava Van Gogh. Pintor desconhecido, pobre, atribuía todas suas frustrações ao artista holandês. Enquanto existirem no mundo aqueles horríveis girassóis, aquelas estrelas tumultuadas, aqueles ciprestes deformados, dizia, não poderei jamais dar vazão ao meu instinto criador.\n\nDecidiu mover uma guerra implacável, sem quartel, às telas de Van Gogh, onde quer que estivessem. Começaria pelas mais próximas, as do Museu de Arte Moderna de São Paulo.\n\nSeu plano era de uma simplicidade diabólica. Não faria como outros destruidores de telas que entram num museu armados de facas e atiram-se às obras, tentando destruí-las; tais insanos não apenas não conseguem seu intento, como acabam na cadeia. Não, usaria um método científico, recorrendo a aliados absolutamente insuspeitados: os cupins.\n\nDeu-lhe muito trabalho, aquilo. Em primeiro lugar, era necessário treinar os cupins para que atacassem as telas de Van Gogh. Para isso, recorreu a uma técnica pavloviana. Reproduções das telas do artista, em tamanho natural, eram recobertas com uma solução açucarada. Dessa forma, os insetos aprenderam a diferenciar tais obras de outras.\n\nMediante cruzamentos sucessivos, obteve um tipo de cupim que só queria comer Van Gogh. Para ele era repulsivo, mas para os insetos era agradável, e isso era o que importava.\n\nConseguiu introduzir os cupins no museu e ficou à espera do que aconteceria. Sua decepção, contudo, foi enorme. Em vez de atacar as obras de arte, os cupins preferiram as vigas de sustentação do prédio, feitas de madeira absolutamente vulgar. E por isso foram detectados.\n\nO homem ficou furioso. Nem nos cupins se pode confiar, foi a sua desconsolada conclusão. É verdade que alguns insetos foram encontrados próximos a telas de Van Gogh. Mas isso não lhe serviu de consolo. Suspeitava que os sádicos cupins estivessem querendo apenas debochar dele. Cupins e Van Gogh, era tudo a mesma coisa.\n(O imaginário cotidiano, 2002.)\n\nNo trecho “Enquanto existirem no mundo aqueles horríveis girassóis, aquelas estrelas tumultuadas, aqueles ciprestes deformados, dizia, não poderei jamais dar vazão ao meu instinto criador” (1º parágrafo), a sensação explicitada pelo pintor, em relação à obra de Van Gogh, é de",
+    "statementComplete": true
+  },
+  {
+    "number": 8,
+    "topicId": "por_texto",
+    "subject": "Português",
+    "chapter": "Figuras de Linguagem",
+    "title": "Comer Van Gogh",
+    "concept": "Metonímia.",
+    "steps": [
+      "O cupim não come o pintor, e sim suas telas.",
+      "Trocar a obra pelo nome do autor é metonímia (A), como em “ler Machado”.",
+      "Não há exagero (hipérbole), atenuação (eufemismo), atribuição humana (personificação) nem repetição (pleonasmo).",
+      "A metonímia troca termos com relação real (autor/obra, continente/conteúdo).",
+      "Alternativa A."
+    ],
+    "trap": "Marcar D pelo cupim que “queria”.",
+    "retrieval": [
+      "O cupim come o quê, de fato?",
+      "Que figura troca autor por obra?"
+    ],
+    "transfer": "Exercício autoral: dê outra metonímia autor/obra.",
+    "criteria": [
+      "“Comprei um Portinari.”",
+      "Autor pela obra."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "metonímia."
+      },
+      {
+        "id": "b",
+        "text": "hipérbole."
+      },
+      {
+        "id": "c",
+        "text": "eufemismo."
+      },
+      {
+        "id": "d",
+        "text": "personificação."
+      },
+      {
+        "id": "e",
+        "text": "pleonasmo."
+      }
+    ],
+    "pages": [
+      4
+    ],
+    "statement": "Leia a crônica “Inconfiáveis cupins”, de Moacyr Scliar, para responder às questões de 07 a 12.\n\nHavia um homem que odiava Van Gogh. Pintor desconhecido, pobre, atribuía todas suas frustrações ao artista holandês. Enquanto existirem no mundo aqueles horríveis girassóis, aquelas estrelas tumultuadas, aqueles ciprestes deformados, dizia, não poderei jamais dar vazão ao meu instinto criador.\n\nDecidiu mover uma guerra implacável, sem quartel, às telas de Van Gogh, onde quer que estivessem. Começaria pelas mais próximas, as do Museu de Arte Moderna de São Paulo.\n\nSeu plano era de uma simplicidade diabólica. Não faria como outros destruidores de telas que entram num museu armados de facas e atiram-se às obras, tentando destruí-las; tais insanos não apenas não conseguem seu intento, como acabam na cadeia. Não, usaria um método científico, recorrendo a aliados absolutamente insuspeitados: os cupins.\n\nDeu-lhe muito trabalho, aquilo. Em primeiro lugar, era necessário treinar os cupins para que atacassem as telas de Van Gogh. Para isso, recorreu a uma técnica pavloviana. Reproduções das telas do artista, em tamanho natural, eram recobertas com uma solução açucarada. Dessa forma, os insetos aprenderam a diferenciar tais obras de outras.\n\nMediante cruzamentos sucessivos, obteve um tipo de cupim que só queria comer Van Gogh. Para ele era repulsivo, mas para os insetos era agradável, e isso era o que importava.\n\nConseguiu introduzir os cupins no museu e ficou à espera do que aconteceria. Sua decepção, contudo, foi enorme. Em vez de atacar as obras de arte, os cupins preferiram as vigas de sustentação do prédio, feitas de madeira absolutamente vulgar. E por isso foram detectados.\n\nO homem ficou furioso. Nem nos cupins se pode confiar, foi a sua desconsolada conclusão. É verdade que alguns insetos foram encontrados próximos a telas de Van Gogh. Mas isso não lhe serviu de consolo. Suspeitava que os sádicos cupins estivessem querendo apenas debochar dele. Cupins e Van Gogh, era tudo a mesma coisa.\n(O imaginário cotidiano, 2002.)\n\nEm “Mediante cruzamentos sucessivos, obteve um tipo de cupim que só queria comer Van Gogh” (5º parágrafo), o cronista recorre à figura de linguagem denominada:",
+    "statementComplete": true
+  },
+  {
+    "number": 9,
+    "topicId": "por_norma_culta",
+    "subject": "Português",
+    "chapter": "Tipos de Discurso",
+    "title": "Existirem, poderei, meu",
+    "concept": "Discurso indireto.",
+    "steps": [
+      "No indireto, a fala vira relato: “dizia que, enquanto...”. Os tempos recuam e a 1ª pessoa passa à 3ª.",
+      "Futuro do subjuntivo “existirem” → imperfeito do subjuntivo “existissem”; futuro do presente “poderei” → futuro do pretérito “poderia”; “meu” → “seu”. Alternativa B.",
+      "A, C e D mantêm “meu” ou tempos sem recuo; E usa tempos compostos que mudam o sentido.",
+      "Dizia que, enquanto existissem aqueles girassóis, não poderia jamais dar vazão ao seu instinto.",
+      "Alternativa B."
+    ],
+    "trap": "Esquecer de trocar a pessoa do possessivo.",
+    "retrieval": [
+      "Para onde vai o futuro do presente?",
+      "“Meu” vira o quê?"
+    ],
+    "transfer": "Exercício autoral: transponha “Amanhã eu viajarei”.",
+    "criteria": [
+      "Disse que no dia seguinte viajaria.",
+      "Advérbio também muda."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "existirem, pode, meu."
+      },
+      {
+        "id": "b",
+        "text": "existissem, poderia, seu."
+      },
+      {
+        "id": "c",
+        "text": "existiam, puderem, meu."
+      },
+      {
+        "id": "d",
+        "text": "existem, poderei, dele."
+      },
+      {
+        "id": "e",
+        "text": "tenham existido, terá podido, seu."
+      }
+    ],
+    "pages": [
+      4
+    ],
+    "statement": "Leia a crônica “Inconfiáveis cupins”, de Moacyr Scliar, para responder às questões de 07 a 12.\n\nHavia um homem que odiava Van Gogh. Pintor desconhecido, pobre, atribuía todas suas frustrações ao artista holandês. Enquanto existirem no mundo aqueles horríveis girassóis, aquelas estrelas tumultuadas, aqueles ciprestes deformados, dizia, não poderei jamais dar vazão ao meu instinto criador.\n\nDecidiu mover uma guerra implacável, sem quartel, às telas de Van Gogh, onde quer que estivessem. Começaria pelas mais próximas, as do Museu de Arte Moderna de São Paulo.\n\nSeu plano era de uma simplicidade diabólica. Não faria como outros destruidores de telas que entram num museu armados de facas e atiram-se às obras, tentando destruí-las; tais insanos não apenas não conseguem seu intento, como acabam na cadeia. Não, usaria um método científico, recorrendo a aliados absolutamente insuspeitados: os cupins.\n\nDeu-lhe muito trabalho, aquilo. Em primeiro lugar, era necessário treinar os cupins para que atacassem as telas de Van Gogh. Para isso, recorreu a uma técnica pavloviana. Reproduções das telas do artista, em tamanho natural, eram recobertas com uma solução açucarada. Dessa forma, os insetos aprenderam a diferenciar tais obras de outras.\n\nMediante cruzamentos sucessivos, obteve um tipo de cupim que só queria comer Van Gogh. Para ele era repulsivo, mas para os insetos era agradável, e isso era o que importava.\n\nConseguiu introduzir os cupins no museu e ficou à espera do que aconteceria. Sua decepção, contudo, foi enorme. Em vez de atacar as obras de arte, os cupins preferiram as vigas de sustentação do prédio, feitas de madeira absolutamente vulgar. E por isso foram detectados.\n\nO homem ficou furioso. Nem nos cupins se pode confiar, foi a sua desconsolada conclusão. É verdade que alguns insetos foram encontrados próximos a telas de Van Gogh. Mas isso não lhe serviu de consolo. Suspeitava que os sádicos cupins estivessem querendo apenas debochar dele. Cupins e Van Gogh, era tudo a mesma coisa.\n(O imaginário cotidiano, 2002.)\n\n“Enquanto existirem no mundo aqueles horríveis girassóis, aquelas estrelas tumultuadas, aqueles ciprestes deformados, dizia, não poderei jamais dar vazão ao meu instinto criador.” (1º parágrafo)\n[Termos sublinhados: existirem; poderei; meu.]\n\nAo se transpor o trecho para o discurso indireto, os termos sublinhados assumem a seguinte redação:",
+    "statementComplete": true
+  },
+  {
+    "number": 10,
+    "topicId": "por_texto",
+    "subject": "Português",
+    "chapter": "Figuras de Linguagem",
+    "title": "As do Museu",
+    "concept": "Elipse.",
+    "steps": [
+      "Elipse é a omissão de um termo que o contexto permite recuperar.",
+      "Em “Começaria pelas mais próximas, as do Museu de Arte Moderna”, falta o substantivo “telas”: pelas [telas] mais próximas, as [telas] do Museu. Alternativa B.",
+      "Nas outras, os substantivos estão expressos ou falta outra classe: em A, o sujeito omitido é pronome (“isso”), não substantivo.",
+      "O artigo “as” sozinho sinaliza o nome subentendido.",
+      "Alternativa B."
+    ],
+    "trap": "Marcar A pela estrutura “para ele era repulsivo”.",
+    "retrieval": [
+      "Que palavra se subentende em “as do Museu”?",
+      "Em A falta um substantivo?"
+    ],
+    "transfer": "Exercício autoral: crie uma frase com elipse de substantivo.",
+    "criteria": [
+      "“Prefiro a camisa azul à verde.”",
+      "“À [camisa] verde”."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "“Para ele era repulsivo, mas para os insetos era agradável, e isso era o que importava” (5º parágrafo)"
+      },
+      {
+        "id": "b",
+        "text": "“Começaria pelas mais próximas, as do Museu de Arte Moderna de São Paulo” (2º parágrafo)"
+      },
+      {
+        "id": "c",
+        "text": "“Decidiu mover uma guerra implacável, sem quartel, às telas de Van Gogh” (2º parágrafo)"
+      },
+      {
+        "id": "d",
+        "text": "“Seu plano era de uma simplicidade diabólica” (3º parágrafo)"
+      },
+      {
+        "id": "e",
+        "text": "“Reproduções das telas do artista, em tamanho natural, eram recobertas com uma solução açucarada” (4º parágrafo)"
+      }
+    ],
+    "pages": [
+      4
+    ],
+    "statement": "Leia a crônica “Inconfiáveis cupins”, de Moacyr Scliar, para responder às questões de 07 a 12.\n\nHavia um homem que odiava Van Gogh. Pintor desconhecido, pobre, atribuía todas suas frustrações ao artista holandês. Enquanto existirem no mundo aqueles horríveis girassóis, aquelas estrelas tumultuadas, aqueles ciprestes deformados, dizia, não poderei jamais dar vazão ao meu instinto criador.\n\nDecidiu mover uma guerra implacável, sem quartel, às telas de Van Gogh, onde quer que estivessem. Começaria pelas mais próximas, as do Museu de Arte Moderna de São Paulo.\n\nSeu plano era de uma simplicidade diabólica. Não faria como outros destruidores de telas que entram num museu armados de facas e atiram-se às obras, tentando destruí-las; tais insanos não apenas não conseguem seu intento, como acabam na cadeia. Não, usaria um método científico, recorrendo a aliados absolutamente insuspeitados: os cupins.\n\nDeu-lhe muito trabalho, aquilo. Em primeiro lugar, era necessário treinar os cupins para que atacassem as telas de Van Gogh. Para isso, recorreu a uma técnica pavloviana. Reproduções das telas do artista, em tamanho natural, eram recobertas com uma solução açucarada. Dessa forma, os insetos aprenderam a diferenciar tais obras de outras.\n\nMediante cruzamentos sucessivos, obteve um tipo de cupim que só queria comer Van Gogh. Para ele era repulsivo, mas para os insetos era agradável, e isso era o que importava.\n\nConseguiu introduzir os cupins no museu e ficou à espera do que aconteceria. Sua decepção, contudo, foi enorme. Em vez de atacar as obras de arte, os cupins preferiram as vigas de sustentação do prédio, feitas de madeira absolutamente vulgar. E por isso foram detectados.\n\nO homem ficou furioso. Nem nos cupins se pode confiar, foi a sua desconsolada conclusão. É verdade que alguns insetos foram encontrados próximos a telas de Van Gogh. Mas isso não lhe serviu de consolo. Suspeitava que os sádicos cupins estivessem querendo apenas debochar dele. Cupins e Van Gogh, era tudo a mesma coisa.\n(O imaginário cotidiano, 2002.)\n\nObserva-se a elipse de um substantivo no trecho:",
+    "statementComplete": true
+  },
+  {
+    "number": 11,
+    "topicId": "por_norma_culta",
+    "subject": "Português",
+    "chapter": "Processos de Formação de Palavras",
+    "title": "Prefixos de negação e repetição",
+    "concept": "Prefixação.",
+    "steps": [
+      "Em “deformados”, o prefixo de- indica privação, negação da forma: sem a forma original.",
+      "Em “recobertas”, re- indica repetição ou reforço: cobertas de novo, por cima. Negação e repetição: C.",
+      "“Repulsivo” não tem re- de repetição: vem do latim repellere, “empurrar para trás”. “Insuspeitados” tem in- de negação, mas B e E o combinam com palavras sem prefixo de repetição.",
+      "Atenção à ordem pedida: negação primeiro, repetição depois.",
+      "Alternativa C."
+    ],
+    "trap": "Tomar o re- de “repulsivo” como repetição.",
+    "retrieval": [
+      "O re- de “repulsivo” indica repetição?",
+      "Que prefixo nega em “deformados”?"
+    ],
+    "transfer": "Exercício autoral: dê outra palavra com re- de repetição.",
+    "criteria": [
+      "Reler, refazer.",
+      "Fazer de novo."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "“deformados” e “repulsivo”."
+      },
+      {
+        "id": "b",
+        "text": "“insuspeitados” e “repulsivo”."
+      },
+      {
+        "id": "c",
+        "text": "“deformados” e “recobertas”."
+      },
+      {
+        "id": "d",
+        "text": "“repulsivo” e “recobertas”."
+      },
+      {
+        "id": "e",
+        "text": "“insuspeitados” e “deformados”."
+      }
+    ],
+    "pages": [
+      4
+    ],
+    "statement": "Leia a crônica “Inconfiáveis cupins”, de Moacyr Scliar, para responder às questões de 07 a 12.\n\nHavia um homem que odiava Van Gogh. Pintor desconhecido, pobre, atribuía todas suas frustrações ao artista holandês. Enquanto existirem no mundo aqueles horríveis girassóis, aquelas estrelas tumultuadas, aqueles ciprestes deformados, dizia, não poderei jamais dar vazão ao meu instinto criador.\n\nDecidiu mover uma guerra implacável, sem quartel, às telas de Van Gogh, onde quer que estivessem. Começaria pelas mais próximas, as do Museu de Arte Moderna de São Paulo.\n\nSeu plano era de uma simplicidade diabólica. Não faria como outros destruidores de telas que entram num museu armados de facas e atiram-se às obras, tentando destruí-las; tais insanos não apenas não conseguem seu intento, como acabam na cadeia. Não, usaria um método científico, recorrendo a aliados absolutamente insuspeitados: os cupins.\n\nDeu-lhe muito trabalho, aquilo. Em primeiro lugar, era necessário treinar os cupins para que atacassem as telas de Van Gogh. Para isso, recorreu a uma técnica pavloviana. Reproduções das telas do artista, em tamanho natural, eram recobertas com uma solução açucarada. Dessa forma, os insetos aprenderam a diferenciar tais obras de outras.\n\nMediante cruzamentos sucessivos, obteve um tipo de cupim que só queria comer Van Gogh. Para ele era repulsivo, mas para os insetos era agradável, e isso era o que importava.\n\nConseguiu introduzir os cupins no museu e ficou à espera do que aconteceria. Sua decepção, contudo, foi enorme. Em vez de atacar as obras de arte, os cupins preferiram as vigas de sustentação do prédio, feitas de madeira absolutamente vulgar. E por isso foram detectados.\n\nO homem ficou furioso. Nem nos cupins se pode confiar, foi a sua desconsolada conclusão. É verdade que alguns insetos foram encontrados próximos a telas de Van Gogh. Mas isso não lhe serviu de consolo. Suspeitava que os sádicos cupins estivessem querendo apenas debochar dele. Cupins e Van Gogh, era tudo a mesma coisa.\n(O imaginário cotidiano, 2002.)\n\nExpressam ideia de negação e ideia de repetição, respectivamente, os prefixos das palavras",
+    "statementComplete": true
+  },
+  {
+    "number": 12,
+    "topicId": "por_norma_culta",
+    "subject": "Português",
+    "chapter": "Pontuação I: Princípios para o Uso da Vírgula",
+    "title": "Deu-lhe muito trabalho, aquilo",
+    "concept": "Sujeito posposto.",
+    "steps": [
+      "Em ordem direta: “Aquilo deu-lhe muito trabalho”. O sujeito “aquilo” foi deslocado para o fim.",
+      "A vírgula separa o sujeito posposto, que funciona como retomada enfática: A.",
+      "Em B, a vírgula separa uma oração adverbial; em C, orações coordenadas; em D, a interjeição “Não” e o aposto “os cupins”; em E, adjunto adverbial antecipado.",
+      "Normalmente não se separa sujeito de verbo, mas o deslocamento enfático ao fim da frase admite a vírgula.",
+      "Alternativa A."
+    ],
+    "trap": "Marcar D, achando que “os cupins” é sujeito.",
+    "retrieval": [
+      "Qual é a ordem direta de A?",
+      "“Os cupins” em D tem que função?"
+    ],
+    "transfer": "Exercício autoral: qual a função de “os cupins” em D?",
+    "criteria": [
+      "Aposto de “aliados”.",
+      "Explica o termo anterior."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "“Deu-lhe muito trabalho, aquilo.” (4º parágrafo)"
+      },
+      {
+        "id": "b",
+        "text": "“Em vez de atacar as obras de arte, os cupins preferiram as vigas de sustentação do prédio, feitas de madeira absolutamente vulgar.” (6º parágrafo)"
+      },
+      {
+        "id": "c",
+        "text": "“Para ele era repulsivo, mas para os insetos era agradável, e isso era o que importava.” (5º parágrafo)"
+      },
+      {
+        "id": "d",
+        "text": "“Não, usaria um método científico, recorrendo a aliados absolutamente insuspeitados: os cupins.” (3º parágrafo)"
+      },
+      {
+        "id": "e",
+        "text": "“Para isso, recorreu a uma técnica pavloviana.” (4º parágrafo)"
+      }
+    ],
+    "pages": [
+      4
+    ],
+    "statement": "Leia a crônica “Inconfiáveis cupins”, de Moacyr Scliar, para responder às questões de 07 a 12.\n\nHavia um homem que odiava Van Gogh. Pintor desconhecido, pobre, atribuía todas suas frustrações ao artista holandês. Enquanto existirem no mundo aqueles horríveis girassóis, aquelas estrelas tumultuadas, aqueles ciprestes deformados, dizia, não poderei jamais dar vazão ao meu instinto criador.\n\nDecidiu mover uma guerra implacável, sem quartel, às telas de Van Gogh, onde quer que estivessem. Começaria pelas mais próximas, as do Museu de Arte Moderna de São Paulo.\n\nSeu plano era de uma simplicidade diabólica. Não faria como outros destruidores de telas que entram num museu armados de facas e atiram-se às obras, tentando destruí-las; tais insanos não apenas não conseguem seu intento, como acabam na cadeia. Não, usaria um método científico, recorrendo a aliados absolutamente insuspeitados: os cupins.\n\nDeu-lhe muito trabalho, aquilo. Em primeiro lugar, era necessário treinar os cupins para que atacassem as telas de Van Gogh. Para isso, recorreu a uma técnica pavloviana. Reproduções das telas do artista, em tamanho natural, eram recobertas com uma solução açucarada. Dessa forma, os insetos aprenderam a diferenciar tais obras de outras.\n\nMediante cruzamentos sucessivos, obteve um tipo de cupim que só queria comer Van Gogh. Para ele era repulsivo, mas para os insetos era agradável, e isso era o que importava.\n\nConseguiu introduzir os cupins no museu e ficou à espera do que aconteceria. Sua decepção, contudo, foi enorme. Em vez de atacar as obras de arte, os cupins preferiram as vigas de sustentação do prédio, feitas de madeira absolutamente vulgar. E por isso foram detectados.\n\nO homem ficou furioso. Nem nos cupins se pode confiar, foi a sua desconsolada conclusão. É verdade que alguns insetos foram encontrados próximos a telas de Van Gogh. Mas isso não lhe serviu de consolo. Suspeitava que os sádicos cupins estivessem querendo apenas debochar dele. Cupins e Van Gogh, era tudo a mesma coisa.\n(O imaginário cotidiano, 2002.)\n\nTendo em vista a ordem inversa da frase, verifica-se o emprego de vírgula para separar um termo que exerce a função de sujeito em:",
+    "statementComplete": true
+  },
+  {
+    "number": 13,
+    "topicId": "por_lit_modernismo",
+    "subject": "Português",
+    "chapter": "Parnasianismo",
+    "title": "O sapo-tanoeiro",
+    "concept": "Sátira ao Parnasianismo.",
+    "steps": [
+      "O sapo-tanoeiro se gaba de verso “bem martelado”, de “comer os hiatos”, de não rimar cognatos, de usar consoantes de apoio e de ter reduzido “a formas a forma”.",
+      "São os preceitos parnasianos: culto da forma, rima rica, métrica rígida. Bandeira, lido na Semana de 22, satiriza os parnasianos (D): “Não há mais poesia / Mas há artes poéticas”.",
+      "Modernistas são os autores da sátira; românticos, naturalistas e árcades não se definiam por essas regras formais.",
+      "“Tanoeiro” é quem faz tonéis a marteladas: o poeta-artesão do verso.",
+      "Alternativa D."
+    ],
+    "trap": "Marcar A, por saber que o poema é modernista.",
+    "retrieval": [
+      "Que regras o sapo segue?",
+      "Quem escreveu e quando?"
+    ],
+    "transfer": "Exercício autoral: o que é rima rica?",
+    "criteria": [
+      "Rima entre palavras de classes gramaticais diferentes.",
+      "Preferida pelos parnasianos."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "modernistas."
+      },
+      {
+        "id": "b",
+        "text": "românticos."
+      },
+      {
+        "id": "c",
+        "text": "naturalistas."
+      },
+      {
+        "id": "d",
+        "text": "parnasianos."
+      },
+      {
+        "id": "e",
+        "text": "árcades."
+      }
+    ],
+    "pages": [
+      4
+    ],
+    "statement": "Leia o trecho do poema “Os sapos”, de Manuel Bandeira.\n\nO sapo-tanoeiro\n[...]\nDiz: — “Meu cancioneiro\nÉ bem martelado.\n\nVede como primo\nEm comer os hiatos!\nQue arte! E nunca rimo\nOs termos cognatos.\n\nO meu verso é bom\nFrumento sem joio.\nFaço rimas com\nConsoantes de apoio.\n\nVai por cinquenta anos\nQue lhes dei a norma:\nReduzi sem danos\nA formas a forma.\n\nClame a saparia\nEm críticas céticas:\nNão há mais poesia\nMas há artes poéticas...”\n(Estrela da vida inteira, 1993.)\n\nNo trecho, o “sapo-tanoeiro” representa uma sátira aos",
+    "statementComplete": true
+  },
+  {
+    "number": 14,
+    "topicId": "por_texto",
+    "subject": "Português",
+    "chapter": "Figuras de Linguagem",
+    "title": "Confessar um homicídio",
+    "concept": "Comparação.",
+    "steps": [
+      "Darwin diz estar quase convencido de que as espécies não são imutáveis, e acrescenta entre parênteses: “é como confessar um homicídio”.",
+      "A comparação figurada mostra quanto a ideia era transgressora para a época, uma espécie de crime contra a visão fixista dominante (C).",
+      "A, B, D e E falam de Lamarck, da ambição do trabalho ou da mudança de opinião, mas não figuram a transgressão.",
+      "“Em termos figurados” pede uma imagem, e a do homicídio é a única.",
+      "Alternativa C."
+    ],
+    "trap": "Marcar D, que fala da reação alheia, mas sem figura.",
+    "retrieval": [
+      "Que trecho é uma comparação?",
+      "Por que a ideia seria um “crime”?"
+    ],
+    "transfer": "Exercício autoral: qual era a visão dominante que Darwin contrariava?",
+    "criteria": [
+      "O fixismo: espécies criadas imutáveis.",
+      "Contestá-lo afrontava a religião."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "“Deus me livre das bobagens de Lamarck”."
+      },
+      {
+        "id": "b",
+        "text": "“um trabalho muito ambicioso”."
+      },
+      {
+        "id": "c",
+        "text": "“é como confessar um homicídio”."
+      },
+      {
+        "id": "d",
+        "text": "“nenhum indivíduo que conheço deixaria de considerar muito bobo”."
+      },
+      {
+        "id": "e",
+        "text": "“ao contrário do que achava inicialmente”."
+      }
+    ],
+    "pages": [
+      5
+    ],
+    "statement": "Para responder às questões 14 e 15, leia o trecho de uma carta de Charles Darwin ao biólogo Joseph Hooker em 11.01.1844.\n\nAlém de um interesse geral pelas terras meridionais, desde que retornei tenho me dedicado a um trabalho muito ambicioso que nenhum indivíduo que conheço deixaria de considerar muito bobo. Fiquei tão impressionado com a distribuição dos organismos nas Galápagos e com a natureza dos fósseis de mamíferos americanos, que resolvi recolher todo tipo de coisa que pudesse ter alguma relação com alguma espécie. Li montanhas de livros sobre agricultura e horticultura e não paro de coletar informações. Por fim surgiu uma luz, e estou quase convencido (ao contrário do que achava inicialmente) de que as espécies (é como confessar um homicídio) não são imutáveis. Deus me livre das bobagens de Lamarck como “tendência ao progresso”, “adaptações a partir do esforço dos animais”, — porém minhas conclusões não diferem muito das dele — embora a forma da mudança difira inteiramente — creio que descobri (que presunção!) a maneira simples pela qual as espécies se adaptam a várias finalidades.\n(Shaun Usher (org.). Cartas extraordinárias, 2014.)\n\nEm termos figurados, a dimensão transgressora de sua teoria é reforçada por Darwin no seguinte trecho",
+    "statementComplete": true
+  },
+  {
+    "number": 15,
+    "topicId": "por_sintaxe",
+    "subject": "Português",
+    "chapter": "Orações Adverbiais",
+    "title": "Embora a forma difira",
+    "concept": "Concessão.",
+    "steps": [
+      "“Embora” introduz oração subordinada adverbial concessiva: um fato contrário que não impede o principal.",
+      "As conclusões não diferem muito das de Lamarck, embora o mecanismo de mudança difira inteiramente: concessão (E).",
+      "Não há comparação, causa, conclusão nem consequência.",
+      "Equivale a “ainda que”, “mesmo que”.",
+      "Alternativa E."
+    ],
+    "trap": "Ver comparação por haver duas teorias.",
+    "retrieval": [
+      "Que conjunção abre o trecho?",
+      "O fato impede o principal?"
+    ],
+    "transfer": "Exercício autoral: reescreva com “apesar de”.",
+    "criteria": [
+      "“apesar de a forma da mudança diferir inteiramente”.",
+      "Mesma ideia."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "comparação."
+      },
+      {
+        "id": "b",
+        "text": "causa."
+      },
+      {
+        "id": "c",
+        "text": "conclusão."
+      },
+      {
+        "id": "d",
+        "text": "consequência."
+      },
+      {
+        "id": "e",
+        "text": "concessão."
+      }
+    ],
+    "pages": [
+      5
+    ],
+    "statement": "Para responder às questões 14 e 15, leia o trecho de uma carta de Charles Darwin ao biólogo Joseph Hooker em 11.01.1844.\n\nAlém de um interesse geral pelas terras meridionais, desde que retornei tenho me dedicado a um trabalho muito ambicioso que nenhum indivíduo que conheço deixaria de considerar muito bobo. Fiquei tão impressionado com a distribuição dos organismos nas Galápagos e com a natureza dos fósseis de mamíferos americanos, que resolvi recolher todo tipo de coisa que pudesse ter alguma relação com alguma espécie. Li montanhas de livros sobre agricultura e horticultura e não paro de coletar informações. Por fim surgiu uma luz, e estou quase convencido (ao contrário do que achava inicialmente) de que as espécies (é como confessar um homicídio) não são imutáveis. Deus me livre das bobagens de Lamarck como “tendência ao progresso”, “adaptações a partir do esforço dos animais”, — porém minhas conclusões não diferem muito das dele — embora a forma da mudança difira inteiramente — creio que descobri (que presunção!) a maneira simples pela qual as espécies se adaptam a várias finalidades.\n(Shaun Usher (org.). Cartas extraordinárias, 2014.)\n\n“Deus me livre das bobagens de Lamarck como ‘tendência ao progresso’, ‘adaptações a partir do esforço dos animais’, — porém minhas conclusões não diferem muito das dele — embora a forma da mudança difira inteiramente — creio que descobri (que presunção!) a maneira simples pela qual as espécies se adaptam a várias finalidades.”\n[Trecho sublinhado: embora a forma da mudança difira inteiramente.]\n\nNo contexto em que se insere, o trecho sublinhado expressa ideia de",
+    "statementComplete": true
+  },
+  {
+    "number": 16,
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Digital Technology",
+    "title": "Ninguém sabe que você é um cachorro",
+    "concept": "Humor e sentido.",
+    "steps": [
+      "O cachorro no computador explica ao outro: “Na internet, ninguém sabe que você é um cachorro.”",
+      "A piada é que na rede qualquer um pode se passar por outro, porque a identidade não aparece. Alternativa B.",
+      "A fala em imitar humanos; C, surpresa; D, comunicação com animais; E, afirmação do malhado, que não fala.",
+      "O cartum de 1993 virou símbolo do anonimato on-line.",
+      "Alternativa B."
+    ],
+    "trap": "Ler o cartum ao pé da letra, como cães imitando pessoas.",
+    "retrieval": [
+      "Quem fala e o que diz?",
+      "Por que ninguém saberia?"
+    ],
+    "transfer": "Exercício autoral: traduza a legenda.",
+    "criteria": [
+      "“Na internet, ninguém sabe que você é um cachorro.”",
+      "Anonimato."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "both dogs are trying to imitate the way human beings behave."
+      },
+      {
+        "id": "b",
+        "text": "internet users may communicate without revealing their identity."
+      },
+      {
+        "id": "c",
+        "text": "the dark dog is surprised with what it saw on the internet about humans."
+      },
+      {
+        "id": "d",
+        "text": "people communicate with their pets no matter the media."
+      },
+      {
+        "id": "e",
+        "text": "the spotted dog assures it has never used the internet before."
+      }
+    ],
+    "pages": [
+      5
+    ],
+    "statement": "Examine o quadrinho de Peter Steiner para responder às questões 16 e 17.\n\n[Cartum: um cachorro escuro, sentado numa cadeira diante de um computador, fala com um cachorro malhado, sentado no chão.]\n“On the Internet, nobody knows you’re a dog.”\n(https://condenaststore.com)\n\nThe cartoon means that",
+    "statementComplete": true
+  },
+  {
+    "number": 17,
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Digital Technology",
+    "title": "Por que o cachorro usa a internet",
+    "concept": "Função do enunciado.",
+    "steps": [
+      "O cachorro escuro está usando o computador, e o outro o observa.",
+      "A frase explica por que ele pode estar ali: na internet, ninguém sabe que é um cachorro. Ele dá uma justificativa (D).",
+      "Não se desculpa (A), não ordena (B), não relata um fato (C), nem cita alguém (E).",
+      "É a resposta implícita a “o que você está fazendo aí?”.",
+      "Alternativa D."
+    ],
+    "trap": "Marcar C, “report”.",
+    "retrieval": [
+      "A frase explica ou relata?",
+      "A que pergunta ela responderia?"
+    ],
+    "transfer": "Exercício autoral: “justification” em português?",
+    "criteria": [
+      "Justificativa.",
+      "Razão para uma ação."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "making an apology."
+      },
+      {
+        "id": "b",
+        "text": "giving an order."
+      },
+      {
+        "id": "c",
+        "text": "doing a report."
+      },
+      {
+        "id": "d",
+        "text": "providing a justification."
+      },
+      {
+        "id": "e",
+        "text": "using a quotation."
+      }
+    ],
+    "pages": [
+      5
+    ],
+    "statement": "Examine o quadrinho de Peter Steiner para responder às questões 16 e 17.\n\n[Cartum: um cachorro escuro, sentado numa cadeira diante de um computador, fala com um cachorro malhado, sentado no chão.]\n“On the Internet, nobody knows you’re a dog.”\n(https://condenaststore.com)\n\nIt can be inferred from the phrase “On the Internet, nobody knows you’re a dog” that the dark dog is",
+    "statementComplete": true
+  },
+  {
+    "number": 18,
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Digital Technology",
+    "title": "A plataforma mais popular",
+    "concept": "Leitura de texto e gráfico.",
+    "steps": [
+      "O texto diz: 69% dos adultos usam o Facebook, e “YouTube is even more popular, with 73% of adults”.",
+      "No gráfico 1, a linha do YouTube, em 2018 e 2019, fica acima da do Facebook. Hoje, a mais popular é o YouTube (D).",
+      "Facebook (E) é o segundo; Instagram, Snapchat e Twitter ficam bem abaixo.",
+      "“Even more popular” = ainda mais popular.",
+      "Alternativa D."
+    ],
+    "trap": "Marcar E, a única citada com “several times a day”.",
+    "retrieval": [
+      "Qual percentual tem o YouTube?",
+      "E o Facebook?"
+    ],
+    "transfer": "Exercício autoral: qual o percentual do YouTube entre 18 e 24 anos?",
+    "criteria": [
+      "90%.",
+      "“For those aged 18 to 24”."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "Snapchat."
+      },
+      {
+        "id": "b",
+        "text": "Instagram."
+      },
+      {
+        "id": "c",
+        "text": "Twitter."
+      },
+      {
+        "id": "d",
+        "text": "YouTube."
+      },
+      {
+        "id": "e",
+        "text": "Facebook."
+      }
+    ],
+    "pages": [
+      6
+    ],
+    "statement": "Leia o texto para responder às questões de 18 a 25.\n\nAmerica’s social-media addiction is getting worse\nLogging on: United States, social-media usage, by site\n\n[Graph 1 – Share of adults who use site, %, de 2012 a 2019. Valores aproximados: Facebook sobe de cerca de 54% (2012) para 69% (2019), sempre a curva mais alta das que vêm desde 2012; YouTube aparece só em 2018 e 2019, em cerca de 73%, acima do Facebook; Instagram sobe de cerca de 9% (2012) para 37% (2019); Pinterest, de cerca de 10% para 28%; Twitter, de cerca de 14% para 22%; Snapchat aparece em 2018 (cerca de 27%) e 2019 (cerca de 24%). Em 2012, Instagram e Pinterest estão juntos, abaixo de 10%.]\n[Graph 2 – Average time spent on site per day (among adult users), minutes, de 2014 a 2019. Facebook sobe de cerca de 35 para 42 minutos; Snapchat, de cerca de 16 para 28; Instagram, de cerca de 18 para 27. Em 2015 Instagram e Snapchat se cruzam, perto de 20 minutos.]\n(Sources: Pew Research Centre; e Marketer)\n\nA survey in January and February 2019 from the Pew Research Centre, a think tank, found that 69% of American adults use Facebook; of these users, more than half visit the site “several times a day”. YouTube is even more popular, with 73% of adults saying they watch videos on the platform. For those aged 18 to 24, the figure is 90%. Instagram, a photo-sharing app, is used by 37% of adults. When Pew first conducted the survey in 2012, only a slim majority of Americans used Facebook. Fewer than one in ten had an Instagram account.\n\nAmericans are also spending more time than ever on social-media sites like Facebook. There is evidence that limiting such services might yield health benefits. A paper published last year by Melissa Hunt, Rachel Marx, Courtney Lipson and Jordyn Young, all of the University of Pennsylvania, found that limiting social-media usage to 10 minutes a day led to reductions in loneliness, depression, anxiety and fear. Another paper from 2014 identified a link between heavy social-media usage and depression, largely due to a “social comparison” phenomenon, whereby users compare themselves to others and come away with lower evaluations of themselves.\n(www.economist.com, 08.08.2019. Adaptado.)\n\nAccording to the first paragraph and the graphic images, nowadays the most popular social-media platform among American adults is",
+    "statementComplete": true
+  },
+  {
+    "number": 19,
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Digital Technology",
+    "title": "These users",
+    "concept": "Referência.",
+    "steps": [
+      "“69% of American adults use Facebook; of these users, more than half visit the site several times a day.”",
+      "“These users” retoma os usuários do Facebook citados antes: os 69% dos adultos americanos (A).",
+      "B, C e E inventam grupos; D confunde o referente com o que vem depois (“more than half”).",
+      "Pronome demonstrativo plural retoma o grupo anterior.",
+      "Alternativa A."
+    ],
+    "trap": "Marcar D, misturando o referente com “more than half”.",
+    "retrieval": [
+      "Que grupo foi citado antes?",
+      "“More than half” é de quem?"
+    ],
+    "transfer": "Exercício autoral: quantos adultos visitam várias vezes ao dia?",
+    "criteria": [
+      "Mais da metade de 69%, ou seja, mais de 34% dos adultos.",
+      "Metade de 69."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "a 69% dos estadunidenses adultos."
+      },
+      {
+        "id": "b",
+        "text": "a cerca de 50% dos estadunidenses."
+      },
+      {
+        "id": "c",
+        "text": "aos estadunidenses entre 18 e 24 anos de idade."
+      },
+      {
+        "id": "d",
+        "text": "à metade dos usuários do Facebook."
+      },
+      {
+        "id": "e",
+        "text": "aos estadunidenses que usam Facebook todos os dias."
+      }
+    ],
+    "pages": [
+      6
+    ],
+    "statement": "Leia o texto para responder às questões de 18 a 25.\n\nAmerica’s social-media addiction is getting worse\nLogging on: United States, social-media usage, by site\n\n[Graph 1 – Share of adults who use site, %, de 2012 a 2019. Valores aproximados: Facebook sobe de cerca de 54% (2012) para 69% (2019), sempre a curva mais alta das que vêm desde 2012; YouTube aparece só em 2018 e 2019, em cerca de 73%, acima do Facebook; Instagram sobe de cerca de 9% (2012) para 37% (2019); Pinterest, de cerca de 10% para 28%; Twitter, de cerca de 14% para 22%; Snapchat aparece em 2018 (cerca de 27%) e 2019 (cerca de 24%). Em 2012, Instagram e Pinterest estão juntos, abaixo de 10%.]\n[Graph 2 – Average time spent on site per day (among adult users), minutes, de 2014 a 2019. Facebook sobe de cerca de 35 para 42 minutos; Snapchat, de cerca de 16 para 28; Instagram, de cerca de 18 para 27. Em 2015 Instagram e Snapchat se cruzam, perto de 20 minutos.]\n(Sources: Pew Research Centre; e Marketer)\n\nA survey in January and February 2019 from the Pew Research Centre, a think tank, found that 69% of American adults use Facebook; of these users, more than half visit the site “several times a day”. YouTube is even more popular, with 73% of adults saying they watch videos on the platform. For those aged 18 to 24, the figure is 90%. Instagram, a photo-sharing app, is used by 37% of adults. When Pew first conducted the survey in 2012, only a slim majority of Americans used Facebook. Fewer than one in ten had an Instagram account.\n\nAmericans are also spending more time than ever on social-media sites like Facebook. There is evidence that limiting such services might yield health benefits. A paper published last year by Melissa Hunt, Rachel Marx, Courtney Lipson and Jordyn Young, all of the University of Pennsylvania, found that limiting social-media usage to 10 minutes a day led to reductions in loneliness, depression, anxiety and fear. Another paper from 2014 identified a link between heavy social-media usage and depression, largely due to a “social comparison” phenomenon, whereby users compare themselves to others and come away with lower evaluations of themselves.\n(www.economist.com, 08.08.2019. Adaptado.)\n\nNo trecho do primeiro parágrafo “of these users, more than half”, a expressão sublinhada refere-se\n[Expressão sublinhada: these users.]",
+    "statementComplete": true
+  },
+  {
+    "number": 20,
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Digital Technology",
+    "title": "Menos de um em dez",
+    "concept": "Gráfico e texto.",
+    "steps": [
+      "A frase se refere a 2012, primeira pesquisa do Pew: menos de um em cada dez adultos (menos de 10%) tinha Instagram.",
+      "No gráfico 1 (percentual de adultos), em 2012 a curva do Instagram está abaixo de 10%, junto à do Pinterest (B).",
+      "O gráfico 2 mede minutos por dia, não percentual de usuários, e começa em 2014 (A, D); C e E usam anos em que o Instagram já passava de 20%.",
+      "“Fewer than one in ten” = menos de 10%.",
+      "Alternativa B."
+    ],
+    "trap": "Usar o gráfico 2, que mede tempo.",
+    "retrieval": [
+      "Que ano a frase indica?",
+      "Qual gráfico mostra porcentagem de usuários?"
+    ],
+    "transfer": "Exercício autoral: quanto o Instagram chegou em 2019?",
+    "criteria": [
+      "37% dos adultos.",
+      "Dado do texto."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "no gráfico 2, no ano de 2015, quando empata com o Snapchat."
+      },
+      {
+        "id": "b",
+        "text": "no gráfico 1, no ano de 2012, junto à curva correspondente ao Pinterest."
+      },
+      {
+        "id": "c",
+        "text": "no gráfico 1, no ano de 2018, quando se destaca das demais mídias sociais."
+      },
+      {
+        "id": "d",
+        "text": "no gráfico 2, no ano de 2014, quando a pesquisa do Pew Research Centre começou."
+      },
+      {
+        "id": "e",
+        "text": "no gráfico 1, no ano de 2014, quando há quase um empate com a curva correspondente ao Pinterest e ao Twitter."
+      }
+    ],
+    "pages": [
+      6
+    ],
+    "statement": "Leia o texto para responder às questões de 18 a 25.\n\nAmerica’s social-media addiction is getting worse\nLogging on: United States, social-media usage, by site\n\n[Graph 1 – Share of adults who use site, %, de 2012 a 2019. Valores aproximados: Facebook sobe de cerca de 54% (2012) para 69% (2019), sempre a curva mais alta das que vêm desde 2012; YouTube aparece só em 2018 e 2019, em cerca de 73%, acima do Facebook; Instagram sobe de cerca de 9% (2012) para 37% (2019); Pinterest, de cerca de 10% para 28%; Twitter, de cerca de 14% para 22%; Snapchat aparece em 2018 (cerca de 27%) e 2019 (cerca de 24%). Em 2012, Instagram e Pinterest estão juntos, abaixo de 10%.]\n[Graph 2 – Average time spent on site per day (among adult users), minutes, de 2014 a 2019. Facebook sobe de cerca de 35 para 42 minutos; Snapchat, de cerca de 16 para 28; Instagram, de cerca de 18 para 27. Em 2015 Instagram e Snapchat se cruzam, perto de 20 minutos.]\n(Sources: Pew Research Centre; e Marketer)\n\nA survey in January and February 2019 from the Pew Research Centre, a think tank, found that 69% of American adults use Facebook; of these users, more than half visit the site “several times a day”. YouTube is even more popular, with 73% of adults saying they watch videos on the platform. For those aged 18 to 24, the figure is 90%. Instagram, a photo-sharing app, is used by 37% of adults. When Pew first conducted the survey in 2012, only a slim majority of Americans used Facebook. Fewer than one in ten had an Instagram account.\n\nAmericans are also spending more time than ever on social-media sites like Facebook. There is evidence that limiting such services might yield health benefits. A paper published last year by Melissa Hunt, Rachel Marx, Courtney Lipson and Jordyn Young, all of the University of Pennsylvania, found that limiting social-media usage to 10 minutes a day led to reductions in loneliness, depression, anxiety and fear. Another paper from 2014 identified a link between heavy social-media usage and depression, largely due to a “social comparison” phenomenon, whereby users compare themselves to others and come away with lower evaluations of themselves.\n(www.economist.com, 08.08.2019. Adaptado.)\n\nO trecho do primeiro parágrafo “Fewer than one in ten had an Instagram account” está ilustrado pela curva correspondente ao Instagram",
+    "statementComplete": true
+  },
+  {
+    "number": 21,
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Digital Technology",
+    "title": "Uso excessivo e saúde",
+    "concept": "Tema do parágrafo.",
+    "steps": [
+      "O 2º parágrafo cita pesquisas: limitar o uso reduz solidão, depressão, ansiedade e medo; o uso intenso se liga à depressão.",
+      "A questão levantada é a da saúde mental (E).",
+      "Identidade falsa, privacidade, perda da realidade e procrastinação não aparecem.",
+      "Todos os sintomas citados são psicológicos.",
+      "Alternativa E."
+    ],
+    "trap": "Marcar B, tema comum sobre redes sociais, mas ausente do texto.",
+    "retrieval": [
+      "Que sintomas o texto lista?",
+      "Que área eles envolvem?"
+    ],
+    "transfer": "Exercício autoral: o que é “social comparison”?",
+    "criteria": [
+      "Comparar-se aos outros e sair com autoavaliação pior.",
+      "Mecanismo ligado à depressão."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "fake identities."
+      },
+      {
+        "id": "b",
+        "text": "privacy."
+      },
+      {
+        "id": "c",
+        "text": "loss of reality."
+      },
+      {
+        "id": "d",
+        "text": "procrastination."
+      },
+      {
+        "id": "e",
+        "text": "mental health."
+      }
+    ],
+    "pages": [
+      6
+    ],
+    "statement": "Leia o texto para responder às questões de 18 a 25.\n\nAmerica’s social-media addiction is getting worse\nLogging on: United States, social-media usage, by site\n\n[Graph 1 – Share of adults who use site, %, de 2012 a 2019. Valores aproximados: Facebook sobe de cerca de 54% (2012) para 69% (2019), sempre a curva mais alta das que vêm desde 2012; YouTube aparece só em 2018 e 2019, em cerca de 73%, acima do Facebook; Instagram sobe de cerca de 9% (2012) para 37% (2019); Pinterest, de cerca de 10% para 28%; Twitter, de cerca de 14% para 22%; Snapchat aparece em 2018 (cerca de 27%) e 2019 (cerca de 24%). Em 2012, Instagram e Pinterest estão juntos, abaixo de 10%.]\n[Graph 2 – Average time spent on site per day (among adult users), minutes, de 2014 a 2019. Facebook sobe de cerca de 35 para 42 minutos; Snapchat, de cerca de 16 para 28; Instagram, de cerca de 18 para 27. Em 2015 Instagram e Snapchat se cruzam, perto de 20 minutos.]\n(Sources: Pew Research Centre; e Marketer)\n\nA survey in January and February 2019 from the Pew Research Centre, a think tank, found that 69% of American adults use Facebook; of these users, more than half visit the site “several times a day”. YouTube is even more popular, with 73% of adults saying they watch videos on the platform. For those aged 18 to 24, the figure is 90%. Instagram, a photo-sharing app, is used by 37% of adults. When Pew first conducted the survey in 2012, only a slim majority of Americans used Facebook. Fewer than one in ten had an Instagram account.\n\nAmericans are also spending more time than ever on social-media sites like Facebook. There is evidence that limiting such services might yield health benefits. A paper published last year by Melissa Hunt, Rachel Marx, Courtney Lipson and Jordyn Young, all of the University of Pennsylvania, found that limiting social-media usage to 10 minutes a day led to reductions in loneliness, depression, anxiety and fear. Another paper from 2014 identified a link between heavy social-media usage and depression, largely due to a “social comparison” phenomenon, whereby users compare themselves to others and come away with lower evaluations of themselves.\n(www.economist.com, 08.08.2019. Adaptado.)\n\nAccording to the second paragraph, the excessive use of social-media raises questions about",
+    "statementComplete": true
+  },
+  {
+    "number": 22,
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Digital Technology",
+    "title": "Dez minutos por dia",
+    "concept": "Compreensão de detalhe.",
+    "steps": [
+      "A pesquisa da Universidade da Pensilvânia viu que “limiting social-media usage to 10 minutes a day led to reductions in loneliness, depression, anxiety and fear”.",
+      "Reduzir o tempo de uso melhora a saúde: C.",
+      "A inverte (os sintomas diminuem); B e D não constam; E transforma o resultado em regra para jovens.",
+      "O estudo de 2014 é outro e não é contestado.",
+      "Alternativa C."
+    ],
+    "trap": "Marcar A, lendo a lista de sintomas sem o “reductions in”.",
+    "retrieval": [
+      "O que diminuiu com a limitação?",
+      "O texto recomenda limite para jovens?"
+    ],
+    "transfer": "Exercício autoral: “led to” significa?",
+    "criteria": [
+      "Levou a, resultou em.",
+      "Relação de causa."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "people who interrupt the social-media addiction can feel lonely or anxious, among other symptoms."
+      },
+      {
+        "id": "b",
+        "text": "the self-image people present in social-media does not match reality and generates stress."
+      },
+      {
+        "id": "c",
+        "text": "a reduction of the period of time people use social-media improves their health."
+      },
+      {
+        "id": "d",
+        "text": "a previous study published in 2014 had a misconception related to depression in heavy social-media users."
+      },
+      {
+        "id": "e",
+        "text": "youngsters should be allowed at the most 10 minutes social-media use per day."
+      }
+    ],
+    "pages": [
+      7
+    ],
+    "statement": "Leia o texto para responder às questões de 18 a 25.\n\nAmerica’s social-media addiction is getting worse\nLogging on: United States, social-media usage, by site\n\n[Graph 1 – Share of adults who use site, %, de 2012 a 2019. Valores aproximados: Facebook sobe de cerca de 54% (2012) para 69% (2019), sempre a curva mais alta das que vêm desde 2012; YouTube aparece só em 2018 e 2019, em cerca de 73%, acima do Facebook; Instagram sobe de cerca de 9% (2012) para 37% (2019); Pinterest, de cerca de 10% para 28%; Twitter, de cerca de 14% para 22%; Snapchat aparece em 2018 (cerca de 27%) e 2019 (cerca de 24%). Em 2012, Instagram e Pinterest estão juntos, abaixo de 10%.]\n[Graph 2 – Average time spent on site per day (among adult users), minutes, de 2014 a 2019. Facebook sobe de cerca de 35 para 42 minutos; Snapchat, de cerca de 16 para 28; Instagram, de cerca de 18 para 27. Em 2015 Instagram e Snapchat se cruzam, perto de 20 minutos.]\n(Sources: Pew Research Centre; e Marketer)\n\nA survey in January and February 2019 from the Pew Research Centre, a think tank, found that 69% of American adults use Facebook; of these users, more than half visit the site “several times a day”. YouTube is even more popular, with 73% of adults saying they watch videos on the platform. For those aged 18 to 24, the figure is 90%. Instagram, a photo-sharing app, is used by 37% of adults. When Pew first conducted the survey in 2012, only a slim majority of Americans used Facebook. Fewer than one in ten had an Instagram account.\n\nAmericans are also spending more time than ever on social-media sites like Facebook. There is evidence that limiting such services might yield health benefits. A paper published last year by Melissa Hunt, Rachel Marx, Courtney Lipson and Jordyn Young, all of the University of Pennsylvania, found that limiting social-media usage to 10 minutes a day led to reductions in loneliness, depression, anxiety and fear. Another paper from 2014 identified a link between heavy social-media usage and depression, largely due to a “social comparison” phenomenon, whereby users compare themselves to others and come away with lower evaluations of themselves.\n(www.economist.com, 08.08.2019. Adaptado.)\n\nAccording to the second paragraph, the paper published by researchers of the University of Pennsylvania showed that",
+    "statementComplete": true
+  },
+  {
+    "number": 23,
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Digital Technology",
+    "title": "Might yield",
+    "concept": "Modal e vocabulário.",
+    "steps": [
+      "“Might” indica possibilidade; “yield”, nesse contexto, é produzir, render.",
+      "“Limiting such services might yield health benefits” = poderia produzir benefícios: “could produce” (D).",
+      "“Should impair” e “can damage” têm sentido de prejudicar; “must deliver” e “will bring” trocam a possibilidade por obrigação ou certeza.",
+      "“Yield” também é “ceder” no trânsito; o contexto decide.",
+      "Alternativa D."
+    ],
+    "trap": "Marcar E, perdendo a nuance de possibilidade.",
+    "retrieval": [
+      "Que ideia “might” exprime?",
+      "O que “yield” significa aqui?"
+    ],
+    "transfer": "Exercício autoral: traduza “the crops yield little”.",
+    "criteria": [
+      "“A safra rende pouco.”",
+      "Yield = render."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "should impair."
+      },
+      {
+        "id": "b",
+        "text": "can damage."
+      },
+      {
+        "id": "c",
+        "text": "must deliver."
+      },
+      {
+        "id": "d",
+        "text": "could produce."
+      },
+      {
+        "id": "e",
+        "text": "will bring."
+      }
+    ],
+    "pages": [
+      7
+    ],
+    "statement": "Leia o texto para responder às questões de 18 a 25.\n\nAmerica’s social-media addiction is getting worse\nLogging on: United States, social-media usage, by site\n\n[Graph 1 – Share of adults who use site, %, de 2012 a 2019. Valores aproximados: Facebook sobe de cerca de 54% (2012) para 69% (2019), sempre a curva mais alta das que vêm desde 2012; YouTube aparece só em 2018 e 2019, em cerca de 73%, acima do Facebook; Instagram sobe de cerca de 9% (2012) para 37% (2019); Pinterest, de cerca de 10% para 28%; Twitter, de cerca de 14% para 22%; Snapchat aparece em 2018 (cerca de 27%) e 2019 (cerca de 24%). Em 2012, Instagram e Pinterest estão juntos, abaixo de 10%.]\n[Graph 2 – Average time spent on site per day (among adult users), minutes, de 2014 a 2019. Facebook sobe de cerca de 35 para 42 minutos; Snapchat, de cerca de 16 para 28; Instagram, de cerca de 18 para 27. Em 2015 Instagram e Snapchat se cruzam, perto de 20 minutos.]\n(Sources: Pew Research Centre; e Marketer)\n\nA survey in January and February 2019 from the Pew Research Centre, a think tank, found that 69% of American adults use Facebook; of these users, more than half visit the site “several times a day”. YouTube is even more popular, with 73% of adults saying they watch videos on the platform. For those aged 18 to 24, the figure is 90%. Instagram, a photo-sharing app, is used by 37% of adults. When Pew first conducted the survey in 2012, only a slim majority of Americans used Facebook. Fewer than one in ten had an Instagram account.\n\nAmericans are also spending more time than ever on social-media sites like Facebook. There is evidence that limiting such services might yield health benefits. A paper published last year by Melissa Hunt, Rachel Marx, Courtney Lipson and Jordyn Young, all of the University of Pennsylvania, found that limiting social-media usage to 10 minutes a day led to reductions in loneliness, depression, anxiety and fear. Another paper from 2014 identified a link between heavy social-media usage and depression, largely due to a “social comparison” phenomenon, whereby users compare themselves to others and come away with lower evaluations of themselves.\n(www.economist.com, 08.08.2019. Adaptado.)\n\nIn the excerpt from the second paragraph “limiting such services might yield health benefits”, the underlined expression may be replaced, without meaning change, by\n[Expressão sublinhada: might yield.]",
+    "statementComplete": true
+  },
+  {
+    "number": 24,
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Digital Technology",
+    "title": "Due to",
+    "concept": "Conectivo de causa.",
+    "steps": [
+      "“Due to” = devido a, por causa de.",
+      "A ligação entre uso intenso e depressão se deve, em grande parte, à “comparação social”: “as a result of” (B).",
+      "“In spite of” é concessão; “apart from”, exceção; “instead of”, substituição; “in order to”, finalidade.",
+      "“Largely” = em grande parte.",
+      "Alternativa B."
+    ],
+    "trap": "Marcar E por causa do “to”.",
+    "retrieval": [
+      "Que ideia “due to” exprime?",
+      "Qual alternativa é causal?"
+    ],
+    "transfer": "Exercício autoral: use “due to” numa frase.",
+    "criteria": [
+      "“The flight was delayed due to the storm.”",
+      "Causa."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "in spite of."
+      },
+      {
+        "id": "b",
+        "text": "as a result of."
+      },
+      {
+        "id": "c",
+        "text": "apart from."
+      },
+      {
+        "id": "d",
+        "text": "instead of."
+      },
+      {
+        "id": "e",
+        "text": "in order to."
+      }
+    ],
+    "pages": [
+      7
+    ],
+    "statement": "Leia o texto para responder às questões de 18 a 25.\n\nAmerica’s social-media addiction is getting worse\nLogging on: United States, social-media usage, by site\n\n[Graph 1 – Share of adults who use site, %, de 2012 a 2019. Valores aproximados: Facebook sobe de cerca de 54% (2012) para 69% (2019), sempre a curva mais alta das que vêm desde 2012; YouTube aparece só em 2018 e 2019, em cerca de 73%, acima do Facebook; Instagram sobe de cerca de 9% (2012) para 37% (2019); Pinterest, de cerca de 10% para 28%; Twitter, de cerca de 14% para 22%; Snapchat aparece em 2018 (cerca de 27%) e 2019 (cerca de 24%). Em 2012, Instagram e Pinterest estão juntos, abaixo de 10%.]\n[Graph 2 – Average time spent on site per day (among adult users), minutes, de 2014 a 2019. Facebook sobe de cerca de 35 para 42 minutos; Snapchat, de cerca de 16 para 28; Instagram, de cerca de 18 para 27. Em 2015 Instagram e Snapchat se cruzam, perto de 20 minutos.]\n(Sources: Pew Research Centre; e Marketer)\n\nA survey in January and February 2019 from the Pew Research Centre, a think tank, found that 69% of American adults use Facebook; of these users, more than half visit the site “several times a day”. YouTube is even more popular, with 73% of adults saying they watch videos on the platform. For those aged 18 to 24, the figure is 90%. Instagram, a photo-sharing app, is used by 37% of adults. When Pew first conducted the survey in 2012, only a slim majority of Americans used Facebook. Fewer than one in ten had an Instagram account.\n\nAmericans are also spending more time than ever on social-media sites like Facebook. There is evidence that limiting such services might yield health benefits. A paper published last year by Melissa Hunt, Rachel Marx, Courtney Lipson and Jordyn Young, all of the University of Pennsylvania, found that limiting social-media usage to 10 minutes a day led to reductions in loneliness, depression, anxiety and fear. Another paper from 2014 identified a link between heavy social-media usage and depression, largely due to a “social comparison” phenomenon, whereby users compare themselves to others and come away with lower evaluations of themselves.\n(www.economist.com, 08.08.2019. Adaptado.)\n\nNo trecho do segundo parágrafo “largely due to a ‘social comparison’ phenomenon”, a expressão sublinhada pode ser substituída, sem alteração de sentido, por\n[Expressão sublinhada: due to.]",
+    "statementComplete": true
+  },
+  {
+    "number": 25,
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Digital Technology",
+    "title": "Whereby",
+    "concept": "Função de trecho explicativo.",
+    "steps": [
+      "“Whereby” = pelo qual, por meio do qual.",
+      "O trecho “whereby users compare themselves to others and come away with lower evaluations of themselves” explica o que é o fenômeno da “comparação social”: elucidação (A).",
+      "Não avalia, não supõe, não opina nem resume: define.",
+      "É uma oração adjetiva explicativa do termo técnico.",
+      "Alternativa A."
+    ],
+    "trap": "Marcar D, achando que o trecho é opinião.",
+    "retrieval": [
+      "O trecho define ou avalia?",
+      "A que termo ele se refere?"
+    ],
+    "transfer": "Exercício autoral: traduza “whereby”.",
+    "criteria": [
+      "“Pelo qual” / “por meio do qual”.",
+      "Pronome relativo formal."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "elucidação."
+      },
+      {
+        "id": "b",
+        "text": "avaliação."
+      },
+      {
+        "id": "c",
+        "text": "suposição."
+      },
+      {
+        "id": "d",
+        "text": "opinião."
+      },
+      {
+        "id": "e",
+        "text": "síntese."
+      }
+    ],
+    "pages": [
+      7
+    ],
+    "statement": "Leia o texto para responder às questões de 18 a 25.\n\nAmerica’s social-media addiction is getting worse\nLogging on: United States, social-media usage, by site\n\n[Graph 1 – Share of adults who use site, %, de 2012 a 2019. Valores aproximados: Facebook sobe de cerca de 54% (2012) para 69% (2019), sempre a curva mais alta das que vêm desde 2012; YouTube aparece só em 2018 e 2019, em cerca de 73%, acima do Facebook; Instagram sobe de cerca de 9% (2012) para 37% (2019); Pinterest, de cerca de 10% para 28%; Twitter, de cerca de 14% para 22%; Snapchat aparece em 2018 (cerca de 27%) e 2019 (cerca de 24%). Em 2012, Instagram e Pinterest estão juntos, abaixo de 10%.]\n[Graph 2 – Average time spent on site per day (among adult users), minutes, de 2014 a 2019. Facebook sobe de cerca de 35 para 42 minutos; Snapchat, de cerca de 16 para 28; Instagram, de cerca de 18 para 27. Em 2015 Instagram e Snapchat se cruzam, perto de 20 minutos.]\n(Sources: Pew Research Centre; e Marketer)\n\nA survey in January and February 2019 from the Pew Research Centre, a think tank, found that 69% of American adults use Facebook; of these users, more than half visit the site “several times a day”. YouTube is even more popular, with 73% of adults saying they watch videos on the platform. For those aged 18 to 24, the figure is 90%. Instagram, a photo-sharing app, is used by 37% of adults. When Pew first conducted the survey in 2012, only a slim majority of Americans used Facebook. Fewer than one in ten had an Instagram account.\n\nAmericans are also spending more time than ever on social-media sites like Facebook. There is evidence that limiting such services might yield health benefits. A paper published last year by Melissa Hunt, Rachel Marx, Courtney Lipson and Jordyn Young, all of the University of Pennsylvania, found that limiting social-media usage to 10 minutes a day led to reductions in loneliness, depression, anxiety and fear. Another paper from 2014 identified a link between heavy social-media usage and depression, largely due to a “social comparison” phenomenon, whereby users compare themselves to others and come away with lower evaluations of themselves.\n(www.economist.com, 08.08.2019. Adaptado.)\n\nNo trecho do segundo parágrafo “a ‘social comparison’ phenomenon, whereby users compare themselves to others and come away with lower evaluations of themselves”, a parte sublinhada tem função, no texto, de\n[Parte sublinhada: whereby users compare themselves to others and come away with lower evaluations of themselves.]",
+    "statementComplete": true
+  }
+]

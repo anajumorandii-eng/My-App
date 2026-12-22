@@ -1,0 +1,80 @@
+{
+  "board": "UNIFESP",
+  "year": 2020,
+  "phase": "1º dia · Língua Portuguesa e Língua Inglesa",
+  "version": "V1",
+  "examUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2020/1dia/unifesp2020_1dia_prova.pdf",
+  "answerKeyUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2020/1dia/unifesp2020_1dia_gabarito.pdf",
+  "excludedNumbers": [],
+  "media": [
+    {
+      "page": 2,
+      "url": "/question-media/oficiais/unifesp-2020-v1/p02.webp",
+      "sha256": "11619d2d81a0ec0b985409864ecb2c23f66b756a8702b85c8193bf4a70a4e498"
+    },
+    {
+      "page": 3,
+      "url": "/question-media/oficiais/unifesp-2020-v1/p03.webp",
+      "sha256": "9c786d61044300e7c325bb0231d51d94c37f537108178d5c1028a655c8940448"
+    },
+    {
+      "page": 4,
+      "url": "/question-media/oficiais/unifesp-2020-v1/p04.webp",
+      "sha256": "272e7c7d538bc44f309e14dac00403c48231e892176438ab5b0b442127ea3492"
+    },
+    {
+      "page": 5,
+      "url": "/question-media/oficiais/unifesp-2020-v1/p05.webp",
+      "sha256": "be31e700b3c18eae56392bf7a640e4b8a6c942c7356f33bd51f7bb4295eb5f8a"
+    },
+    {
+      "page": 6,
+      "url": "/question-media/oficiais/unifesp-2020-v1/p06.webp",
+      "sha256": "a4a12036a811ddd97515fca96b3891a31aae3f0fa211eb6036b12deaa16688a4"
+    },
+    {
+      "page": 7,
+      "url": "/question-media/oficiais/unifesp-2020-v1/p07.webp",
+      "sha256": "446157b7b1d8d6c0c0a66a821aad6a53cf8fad8a636ffb0e13e0c2d1d559b3f7"
+    }
+  ],
+  "idPrefix": "unifesp_2020_v1",
+  "sourceFile": "unifesp2020_1dia_prova.pdf",
+  "totalQuestions": 25,
+  "firstNumber": 1,
+  "optionIds": "abcde",
+  "selectedNumbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25
+  ],
+  "answerKeyFormat": "vunesp",
+  "keyMarker": "UFSP1901",
+  "examSha256": "00c39895b5a8cea5e4e03a20fd5749ab4e289107edfa29ce30f4c283e8cfd772",
+  "answerKeySha256": "438ed6c28bf5a3b26f44f706eac338a67aac0f25f073940807dc71e5f648640d",
+  "answerKeyTextSha256": "f36f7463bfa1423f119c54809de868cabe3e18610e572613c2db4ac70335127e",
+  "answerKeyTextFile": "gabaritos/UNIFESP/unifesp-2020-v1.txt",
+  "itemsFile": "scripts/data/unifesp-2020-v1-expansao.json"
+}
