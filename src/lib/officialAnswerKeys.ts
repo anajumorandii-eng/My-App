@@ -37,13 +37,18 @@ export function readOfficialAnswerKey(text: string, source: OfficialBatchSource)
   if (source.optionIds !== 'abcde') throw new Error('Banca exige cinco alternativas.');
   switch (source.answerKeyFormat) {
     case 'fuvest': {
-      if (source.board !== 'FUVEST' || !/^V[1-4]$/.test(source.version) || source.firstNumber !== 1 || source.totalQuestions !== 90 ||
-          !new RegExp(`PROVA\\s+${source.version}\\b`).test(text)) throw new Error('Versão Fuvest incompatível.');
-      const column = Number(source.version[1]) - 1;
+      // As versões e a ordem das colunas saem do cabeçalho do próprio
+      // gabarito: a Fuvest 2026 tem V1 a V4; a 2024 tem cinco provas
+      // (V, K, Q, X, Z). Supor quatro colunas fixas leria a prova K como V2.
+      const header = text.split('\n').map(line => [...line.matchAll(/PROVA\s+([A-Z]\d?)\b/g)].map(m => m[1]))
+        .find(versions => versions.length >= 2);
+      const column = header?.indexOf(source.version) ?? -1;
+      if (source.board !== 'FUVEST' || !/^[A-Z]\d?$/.test(source.version) || source.firstNumber !== 1 || source.totalQuestions !== 90 ||
+          !header || column < 0 || new Set(header).size !== header.length) throw new Error('Versão Fuvest incompatível.');
       for (const line of text.split('\n')) {
         if (!/^\s*\d{1,2}\s+[A-E*]\s/.test(line)) continue;
         const pairs = [...line.matchAll(/(\d{1,2})\s+([A-E*])/g)];
-        if (pairs.length !== 8) throw new Error('Linha incompleta do gabarito Fuvest.');
+        if (pairs.length !== header.length * 2) throw new Error('Linha incompleta do gabarito Fuvest.');
         for (const pair of pairs.slice(column * 2, column * 2 + 2)) add(pair[1], pair[2]);
       }
       break;
