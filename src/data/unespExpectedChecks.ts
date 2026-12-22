@@ -438,4 +438,149 @@ export const unespExpectedChecks: Record<string, string[][]> = {
     ['Entre som e silêncio.', 'Oposição.'],
     ['Memórias traumáticas ou reações negativas.', 'Possível efeito na evolução da demência.'],
   ],
+  // 2020
+  disc_unesp_2020_q01: [
+    ['Fóssil como resto ou vestígio preservado de ser vivo do passado.', 'Cultura material como objetos produzidos por um grupo humano.'],
+    ['Uma informação obtida, como traços do rosto ou antiguidade do povoamento.', 'Uma limitação, como restos incompletos e dependência de interpretação.'],
+  ],
+  disc_unesp_2020_q02: [
+    ['Tomada da Bastilha, em 1789.', 'Antigo Regime: absolutismo, privilégios e crise econômica.'],
+    ['Violência popular, vista com ambiguidade.', 'O povo devolve a brutalidade aprendida dos poderosos.'],
+  ],
+  disc_unesp_2020_q03: [
+    ['Estado Novo.', 'Uma característica de 1937, como outorgada ou poder concentrado no Executivo.'],
+    ['Redemocratização, com partidos e eleições.', 'Uma característica de 1946, como promulgada ou volta das liberdades.'],
+  ],
+  disc_unesp_2020_q04: [
+    ['Guerra Fria e divisão da península no paralelo 38.', 'Apoios: EUA e ONU ao Sul; China e URSS ao Norte.'],
+    ['Norte: ditadura, economia planificada e isolamento.', 'Sul: democracia, economia capitalista e abertura com aliança aos EUA.'],
+  ],
+  disc_unesp_2020_q05: [
+    ['Regionalização Norte-Sul, ou desenvolvidos e subdesenvolvidos.', 'Caracterização dos dois grupos.'],
+    ['Norte envia industrializados, tecnologia e capital.', 'Sul envia matérias-primas, produtos de menor valor e lucros.'],
+  ],
+  disc_unesp_2020_q06: [
+    ['Dois grupos, como indígenas, quilombolas, seringueiros ou ribeirinhos.'],
+    ['Dois motivos, como direito reconhecido, subsistência, identidade ou uso sustentável.'],
+  ],
+  disc_unesp_2020_q07: [
+    ['Baixa pressão em 0º.', 'Alta pressão em 30º.'],
+    ['Convergência dos alísios, ascensão do ar úmido e deslocamento sazonal.', 'Uma consequência, como chuvas equatoriais ou no norte do Nordeste.'],
+  ],
+  disc_unesp_2020_q08: [
+    ['Aterro sanitário.', 'Metano, CO₂ ou gás sulfídrico.'],
+    ['Reduzir a emissão de gases do efeito estufa.', 'Outra medida, como energia renovável ou reflorestamento.'],
+  ],
+  disc_unesp_2020_q09: [
+    ['Tempo natural como repetição.', 'Tempo cultural como transformação humana.'],
+    ['Trabalho externo, forçado, em que o trabalhador não se reconhece.', 'O trabalho cria cultura, mas alienado deixa de ser criação livre.'],
+  ],
+  disc_unesp_2020_q10: [
+    ['Desencantamento: fim das explicações míticas.', 'Programa: substituir o mito pelo saber e dar domínio ao ser humano.'],
+    ['Saber usado para dominar a natureza.', 'Exploração sem limites que leva à crise ambiental.'],
+  ],
+  disc_unesp_2020_q11: [
+    ['O belo, a arte e a experiência estética.', 'Origem em aisthesis, percepção pelos sentidos.'],
+    ['Sensibilidade e entendimento.', 'A sensibilidade fornece o conteúdo, sem o qual o pensamento é vazio.'],
+  ],
+  disc_unesp_2020_q12: [
+    ['Teoria das Ideias.', 'Mundo inteligível perfeito e mundo sensível como cópia.'],
+    ['Conciliar verdade revelada e razão, com precedência da fé.', 'O dualismo combinava com a oposição cristã entre espiritual e material.'],
+  ],
+  disc_unesp_2020_q13: [
+    ['O CO₂ do etanol foi fixado há pouco pela fotossíntese; o fóssil adiciona carbono novo.', 'Bioeletricidade diminui: carbono refixado e troca de fontes fósseis.'],
+    ['Fermentação alcoólica.', 'Dióxido de carbono.'],
+  ],
+  disc_unesp_2020_q14: [
+    ['46, 78 e 38, nessa ordem.', 'Cromossomos duplicados ou em condensação máxima.'],
+    ['Mesma forma não significa mesmos genes ou sequências de DNA.', 'Mutações ou regulação gênica diferentes.'],
+  ],
+  disc_unesp_2020_q15: [
+    ['3, 2, 4 e 1, nessa ordem.', 'Doença de Chagas, transmitida pelas fezes do barbeiro.'],
+    ['A é 1; C e D são 2 e 4.', 'Carrapato é aracnídeo; os outros são insetos.'],
+  ],
+  disc_unesp_2020_q16: [
+    ['Condutoras: Mg e Al.', 'Com ligações covalentes: NaHCO₃ e MgCO₃.'],
+    ['Tubo do alumínio.', '1,5 mol de H₂ por mol, contra 1 mol de gás nos outros.'],
+  ],
+  disc_unesp_2020_q17: [
+    ['Separação magnética.', 'Soma das cargas positivas próxima de +3, igual à do fosfato em módulo.'],
+    ['Equação com partícula alfa e rádio-228.', '140 nêutrons.'],
+  ],
+  disc_unesp_2020_q18: [
+    ['Carbono ligado a NH₂, COOH, H e CH₂; amina é o NH₂.', 'Descarboxilação de triptofano a serotonina.'],
+    ['Leitura de cerca de 25 pg/mL e 1,1 × 10⁻¹³ mol.', 'Cerca de 6,5 × 10¹⁰ moléculas.'],
+  ],
+  disc_unesp_2020_q19: [
+    ['Forças: peso da placa, tração e força da articulação.', 'Tração de 200 N.'],
+    ['Tração de 400 N, com componentes 200√3 N e 100 N na articulação.', 'Força de 100√13 N, cerca de 360 N.'],
+  ],
+  disc_unesp_2020_q20: [
+    ['Dois raios notáveis a partir de P, com P’ abaixo do eixo e S’ sobre ele.', 'Real, pelo cruzamento dos raios refletidos.'],
+    ['Imagem de PS a 240 cm e de QR a 160 cm.', 'Distância de 80 cm.'],
+  ],
+  disc_unesp_2020_q21: [
+    ['Corrente de 10 A.', 'Resistência de 22 Ω.'],
+    ['Energia total de 2,06 kWh.', 'Gasto de R$ 1,03.'],
+  ],
+  disc_unesp_2020_q22: [
+    ['Ponto do setor I com y = 4, como (2, 4).', 'Ponto do setor II com x = 7,5, como (7,5; 6).'],
+    ['Lados de 4,5 e 7,5 unidades.', 'Perímetro de 4 800 m.'],
+  ],
+  disc_unesp_2020_q23: [
+    ['(3/4, 99/100, 1).', 'Preto.'],
+    ['Sistema de três equações montado pela multiplicação.', 'α = 0,2, β = 0,3 e γ = 0,1.'],
+  ],
+  disc_unesp_2020_q24: [
+    ['Queda de 1 200 000 a 300 000 UI em 4 semanas e salto para 1 500 000.', 'Queda exponencial até 375 000 UI na semana 8.'],
+    ['3 600 000 UI após a segunda dose.', '50 dias completos.'],
+  ],
+  disc_unesp_2020_q25: [
+    ['Paradoxo.', 'Imagem e palavra divididas em metades opostas e invertidas.'],
+    ['Acaso.', 'Dadaísmo.'],
+  ],
+  disc_unesp_2020_q26: [
+    ['Opinião negativa ou irônica.', 'Avanço técnico sem melhora humana, com apoio no texto.'],
+    ['Primeira Guerra Mundial.', 'Técnica e violência ligadas à desumanização e ao fim da poesia.'],
+  ],
+  disc_unesp_2020_q27: [
+    ['Contradição: declara impossível o poema e termina por escrevê-lo.'],
+    ['Um poema foi escrito por mim.'],
+  ],
+  disc_unesp_2020_q28: [
+    ['Oposição entre complicadas e simples.'],
+    ['Os olhos já souberam chorar e desaprenderam.', 'Perda de sensibilidade ligada à desumanização.'],
+  ],
+  disc_unesp_2020_q29: [
+    ['Viver sem consciência de si, de modo espontâneo, como os animais.'],
+    ['Trechos 2 e 3.', 'Ambos propõem ver ou viver sem pensar.'],
+  ],
+  disc_unesp_2020_q30: [
+    ['Desfazer a conquista da consciência e voltar à inocência.'],
+    ['O: para que vivem. Se: seres.', 'A: a intenção de se livrar da autoconsciência.'],
+  ],
+  disc_unesp_2020_q31: [
+    ['Subúrbio e centro da cidade do Rio de Janeiro.'],
+    ['Campo e cidade.'],
+  ],
+  disc_unesp_2020_q32: [
+    ['Jorrava: metáfora.', 'Honesta pressa: hipálage.'],
+    ['Lembrava-se de que, com a preposição.', 'Ordem direta, com o objeto depois do verbo.'],
+  ],
+  disc_unesp_2020_q33: [
+    ['Chegada de pessoas de renda mais alta a bairro de classe trabalhadora.', 'Aumento de aluguéis e do valor dos imóveis.'],
+    ['Sugere a expulsão da população de baixa renda.', 'Efeitos complexos e contraditórios, com impacto variável.'],
+  ],
+  disc_unesp_2020_q34: [
+    ['Dois aspectos: menos crime, investimento em construções e infraestrutura ou mais atividade econômica.'],
+    ['Os recém-chegados aproveitam os benefícios e os antigos moradores são marginalizados.'],
+  ],
+  disc_unesp_2020_q35: [
+    ['Culture and character.', 'Mudança nas ideias sobre o que é desejável.'],
+    ['Real estate markets, ou Land use justificado.', 'Loja substituída por condomínios de luxo.'],
+  ],
+  disc_unesp_2020_q36: [
+    ['Compra casa deteriorada, reforma e revende a casal de classe média.', 'Atrai outros compradores e aquece o mercado.'],
+    ['Não.', 'Eles só interessam por desvalorizar outros imóveis e manter o ciclo.'],
+  ],
 };
