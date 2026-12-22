@@ -48,6 +48,12 @@ describe('provas do banco', () => {
     assert.deepEqual(examPracticeEditions(incomplete, 'Famerp'), [{ year: 2025, version: 'V1', count: 79, isComplete: false }]);
   });
 
+  it('a trilha da Famerp olha só as cinco provas mais recentes, sem tirar as antigas do treino', () => {
+    const { years } = boardPriorities(bank, 'Famerp');
+    assert.deepEqual(years, [2026, 2025, 2024, 2023, 2022]);
+    assert.ok(examPracticeEditions(bank, 'Famerp').some((e) => e.year === 2021));
+  });
+
   it('a trilha da Famerp só traz o que se repete, com os mais repetidos primeiro', () => {
     const { years, oneStar, twoStars, chapters } = boardPriorities(bank, 'Famerp');
     assert.equal(years.length, 5);

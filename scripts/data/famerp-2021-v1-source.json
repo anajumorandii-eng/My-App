@@ -1,0 +1,225 @@
+{
+  "board": "FAMERP",
+  "year": 2021,
+  "phase": "1ª fase",
+  "version": "V1",
+  "examUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/famerp/2021/1dia/famerp2021_1dia_prova.pdf",
+  "answerKeyUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/famerp/2021/1dia/famerp2021_1dia_gabarito.pdf",
+  "excludedNumbers": [],
+  "media": [
+    {
+      "page": 3,
+      "url": "/question-media/oficiais/famerp-2021-v1/p03.webp",
+      "sha256": "bbac764cbda52f7f252a96c8c47a5c45b02e1e687f7c1bedfe9902a344e91cf3"
+    },
+    {
+      "page": 4,
+      "url": "/question-media/oficiais/famerp-2021-v1/p04.webp",
+      "sha256": "50d26ebdfd51b7dc93f79b473af79022491f839619ed08f2f6e7ac92d76c7037"
+    },
+    {
+      "page": 5,
+      "url": "/question-media/oficiais/famerp-2021-v1/p05.webp",
+      "sha256": "4895a5dd8e2fb7b552e254c5e9fc04b322a4af6ffd13f4a14db2b537c9f87c0c"
+    },
+    {
+      "page": 6,
+      "url": "/question-media/oficiais/famerp-2021-v1/p06.webp",
+      "sha256": "d78982264c363480446b5fcf3367967d1f24e3a5b05ba58e92f29756ee874a08"
+    },
+    {
+      "page": 7,
+      "url": "/question-media/oficiais/famerp-2021-v1/p07.webp",
+      "sha256": "4d9f7f81fcfc7f35cfa8a60ffc7247c94241c26400dd4c3f081176b93a85f6a0"
+    },
+    {
+      "page": 8,
+      "url": "/question-media/oficiais/famerp-2021-v1/p08.webp",
+      "sha256": "552673da9a9bd3021ede97850bb6ab0c386c0f3635accadb6a35d768ba30e763"
+    },
+    {
+      "page": 9,
+      "url": "/question-media/oficiais/famerp-2021-v1/p09.webp",
+      "sha256": "4d69502044869b9acb186bd1514dc4a90d65afae380405778c585026ba3ce75f"
+    },
+    {
+      "page": 10,
+      "url": "/question-media/oficiais/famerp-2021-v1/p10.webp",
+      "sha256": "113a7c779d7f4b80eb285c8198cdb1600083d9cb5c9acfe5391d6f91ae2ac0d2"
+    },
+    {
+      "page": 11,
+      "url": "/question-media/oficiais/famerp-2021-v1/p11.webp",
+      "sha256": "7d51475395f3be16860c6fe18f07ade73e99439593cd176f6de70ca5bb88a3e5"
+    },
+    {
+      "page": 12,
+      "url": "/question-media/oficiais/famerp-2021-v1/p12.webp",
+      "sha256": "8085b0bf7f7350bfbae4fa31ba0c02e6947c4ab8245d3555c3849a0274e6c0b8"
+    },
+    {
+      "page": 13,
+      "url": "/question-media/oficiais/famerp-2021-v1/p13.webp",
+      "sha256": "717294688514981d3f1386f43b8dc5f21476ed6485b5c675157c8071802a914d"
+    },
+    {
+      "page": 14,
+      "url": "/question-media/oficiais/famerp-2021-v1/p14.webp",
+      "sha256": "08d7d444c62474d45818bb46e06887746e60f5496aad21e16e0c90a05c845f02"
+    },
+    {
+      "page": 15,
+      "url": "/question-media/oficiais/famerp-2021-v1/p15.webp",
+      "sha256": "b5f8f90bb2e30395823d56e70a5a56d7f350b99b644692ec5e34094d1e0842a2"
+    },
+    {
+      "page": 16,
+      "url": "/question-media/oficiais/famerp-2021-v1/p16.webp",
+      "sha256": "892401171568b6439dffbd748dea1b095bba16d13fdc43b580312ecfc7b318d3"
+    },
+    {
+      "page": 17,
+      "url": "/question-media/oficiais/famerp-2021-v1/p17.webp",
+      "sha256": "8360e5fbecd19d6eb4b39493afbb78dc6bbf800c6926fcb3e27c0c60e7a084b9"
+    },
+    {
+      "page": 18,
+      "url": "/question-media/oficiais/famerp-2021-v1/p18.webp",
+      "sha256": "54fc044db66d762ae4442ee7aeff94f5d02917d1f2a7cd152a20e8dd0192c09b"
+    },
+    {
+      "page": 19,
+      "url": "/question-media/oficiais/famerp-2021-v1/p19.webp",
+      "sha256": "bfac0dd7f8e5a12d0d7ec6d2e2ba7f68db6194d503e989baece31828483c7b3d"
+    },
+    {
+      "page": 20,
+      "url": "/question-media/oficiais/famerp-2021-v1/p20.webp",
+      "sha256": "905f19afd6e7fd58e69c8b003e4fba9f568672f6050fbbc8504b1b2a640fe14d"
+    },
+    {
+      "page": 21,
+      "url": "/question-media/oficiais/famerp-2021-v1/p21.webp",
+      "sha256": "5a701cae1b6947b521951a579824efdd8032b1e27c0cbe4c0323fbb4326da723"
+    },
+    {
+      "page": 22,
+      "url": "/question-media/oficiais/famerp-2021-v1/p22.webp",
+      "sha256": "2e9317e4e555c562e67f1db40f3f490299279c8abf4ca01ca44cbfac35517cae"
+    },
+    {
+      "page": 23,
+      "url": "/question-media/oficiais/famerp-2021-v1/p23.webp",
+      "sha256": "8e04a1601948bd730492a3e635aaf8ca190ef7ceeb2a4deef382f7dc5f201ed7"
+    },
+    {
+      "page": 24,
+      "url": "/question-media/oficiais/famerp-2021-v1/p24.webp",
+      "sha256": "96fba885aec939593437aa6d5bb1c560724701c607349dae6ab7ef5ce99ff294"
+    },
+    {
+      "page": 25,
+      "url": "/question-media/oficiais/famerp-2021-v1/p25.webp",
+      "sha256": "6a4ae7d607e19e2badd25467cf18c527e9f619e0e03e35b8600bf400ba6ddd26"
+    },
+    {
+      "page": 26,
+      "url": "/question-media/oficiais/famerp-2021-v1/p26.webp",
+      "sha256": "f5b34476e747c4a1cba53e756d1bc0cd3ba5fd62cb9e63f8f0c1dea72de4e5e5"
+    }
+  ],
+  "idPrefix": "famerp_2021_v1",
+  "sourceFile": "famerp2021_1dia_prova.pdf",
+  "totalQuestions": 80,
+  "firstNumber": 1,
+  "optionIds": "abcde",
+  "selectedNumbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80
+  ],
+  "answerKeyFormat": "vunesp",
+  "keyMarker": "FMRP2001",
+  "examSha256": "bebefd858c61fca1fd16436566f26c15b457db4e179bb498ba9b60e18f7d35cc",
+  "answerKeySha256": "e22365b182d2279299e126b9ac9ae719dff0bd0d8bf6aa4bffc35279505aa701",
+  "answerKeyTextSha256": "af57b72a9341c8ef2339329d49a9635d9d7a3b124e7ce8a1e74a09c8d2d5c181",
+  "answerKeyTextFile": "gabaritos/FAMERP/famerp-2021-v1.txt",
+  "itemsFile": "scripts/data/famerp-2021-v1-expansao.json"
+}

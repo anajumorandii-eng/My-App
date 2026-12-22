@@ -10,7 +10,7 @@
   "inputs": {
     "bank": {
       "path": "public/questions.json",
-      "sha256": "e62c5f7b50dd9edc99e3610a413fb8cc0519fade952e738964351ff3bd67324d"
+      "sha256": "c4f624233c645c348754345ee4588b8bde4765c2a3160d1c479378983039b52c"
     },
     "manifest": {
       "path": "scripts/data/enem-completo-2018-2025/manifest.json",
@@ -92,7 +92,7 @@
     }
   },
   "summary": {
-    "bank": 9126,
+    "bank": 9206,
     "positions": 1440,
     "uniqueQuestions": 1440,
     "valid": 1430,

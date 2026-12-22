@@ -148,7 +148,7 @@ export interface PriorityChapter extends ChapterOccurrence {
 }
 
 export interface BoardPriorities {
-  /** Anos de prova identificada no banco, do mais recente ao mais antigo. */
+  /** Anos considerados na trilha (na Famerp, só os cinco mais recentes), do mais recente ao mais antigo. */
   years: number[];
   /** Mínimo de anos para ★ e ★★ nessa banca. */
   oneStar: number;
@@ -192,8 +192,19 @@ export function boardChapterOccurrences(questions: Question[], board: string): {
  * 3 e 4 de 4); com menos de 3 anos não há repetição que signifique algo, e a
  * lista volta vazia em vez de chamar de prioridade o que caiu duas vezes.
  */
+// Bancas cuja trilha olha só as provas mais recentes. A teoria da Famerp foi
+// escrita para os capítulos que as provas de 2022 a 2026 destacam: importar a
+// 2021 como sexto ano subia o corte para 4 de 6 e tirava 12 capítulos da
+// trilha, deixando teoria escrita sem capítulo. Unesp e UFMS não entram: a
+// trilha delas, e a teoria da UFMS, já foram feitas com todos os anos.
+// As questões antigas continuam no banco, no treino e nos simulados.
+const PRIORITY_WINDOW: Partial<Record<string, number>> = { FAMERP: 5 };
+
 export function boardPriorities(questions: Question[], board: string): BoardPriorities {
-  const { years, chapters: occurrences } = boardChapterOccurrences(questions, board);
+  const window = PRIORITY_WINDOW[canonicalExamBoard(board)];
+  const recent = window ? new Set(boardChapterOccurrences(questions, board).years.slice(0, window)) : null;
+  const { years, chapters: occurrences } = boardChapterOccurrences(
+    recent ? questions.filter((q) => !isOfficialExamQuestion(q, board) || recent.has(q.examSource!.year!)) : questions, board);
   const oneStar = Math.ceil(years.length * 0.6);
   const twoStars = Math.ceil(years.length * 0.8);
   if (years.length < 3) return { years, oneStar, twoStars, chapters: [] };
