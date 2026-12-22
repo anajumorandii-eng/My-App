@@ -17,6 +17,7 @@ import { fuvest2020Discursive, FUVEST_2020_GERAL_IDS } from '../data/discursiveF
 import { fuvestCiencias2020Discursive, FUVEST_2020_CIENCIAS_IDS } from '../data/discursiveFuvestCiencias2020.ts';
 import { fuvest2021Discursive, FUVEST_2021_GERAL_IDS } from '../data/discursiveFuvest2021.ts';
 import { fuvestCiencias2021Discursive, FUVEST_2021_CIENCIAS_IDS } from '../data/discursiveFuvestCiencias2021.ts';
+import { fuvestComplementoDiscursive, FUVEST_COMPLEMENTO_IDS } from '../data/discursiveFuvestComplemento.ts';
 import { fuvest2022Discursive, FUVEST_2022_GERAL_IDS } from '../data/discursiveFuvest2022.ts';
 import { fuvestGeralExpectedChecks } from '../data/fuvestGeralExpectedChecks.ts';
 import { fuvestCienciasExpectedChecks } from '../data/fuvestCienciasExpectedChecks.ts';
@@ -162,5 +163,32 @@ describe(`discursivas Fuvest ${ano} — Português, Matemática, Geografia e His
 });
 
 it('os critérios das provas completas cobrem exatamente as questões delas', () => {
-  assert.deepEqual(Object.keys(fuvestGeralExpectedChecks).sort(), gerais.flatMap(([, ids]) => [...ids]).sort());
+  assert.deepEqual(Object.keys(fuvestGeralExpectedChecks).sort(), [...gerais.flatMap(([, ids]) => [...ids]), ...FUVEST_COMPLEMENTO_IDS].sort());
+});
+
+describe('discursivas Fuvest 2023 a 2026 — o que faltava do 2º dia', () => {
+  it('com o complemento, todo ano de 2019 a 2026 tem as 46 questões da prova', () => {
+    assert.equal(new Set(FUVEST_COMPLEMENTO_IDS).size, 23);
+    for (let ano = 2019; ano <= 2026; ano += 1) {
+      const n = (s: string) => discursiveQuestions.filter((q) => q.board === 'Fuvest' && q.year === ano && q.subject === s).length;
+      assert.deepEqual(
+        ['Português', 'Matemática', 'Geografia', 'História', 'Biologia', 'Física', 'Química'].map(n),
+        [10, 6, 6, 6, 6, 6, 6], String(ano),
+      );
+    }
+  });
+
+  it('cada item tem resposta-modelo e critérios, e as figuras existem com descrição', () => {
+    for (const q of fuvestComplementoDiscursive) {
+      assert.equal(q.modelAnswer.length, q.subItems?.length, q.id);
+      const checks = fuvestGeralExpectedChecks[q.id];
+      assert.equal(checks?.length, q.subItems?.length, q.id);
+      for (const item of checks) assert.ok(item.length > 0 && item.every((c) => c.trim().length > 1), q.id);
+      for (const f of q.figures ?? []) {
+        assert.ok(existsSync(new URL(`../../public${new URL(f.url, 'http://x').pathname}`, import.meta.url)), f.url);
+        assert.ok(f.alt.length > 40, q.id);
+      }
+      if (/não foi reproduzid|não foram reproduzid/.test(q.note ?? '')) assert.match(q.prompt, /\[/, q.id);
+    }
+  });
 });
