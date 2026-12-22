@@ -41,6 +41,7 @@ import { unicamp2021Discursive } from './discursiveUnicamp2021';
 import { unicamp2020Discursive } from './discursiveUnicamp2020';
 import { unicamp2019Discursive } from './discursiveUnicamp2019';
 import { fuvest2026Discursive } from './discursiveFuvest2026';
+import { fuvestCiencias2026Discursive } from './discursiveFuvestCiencias2026';
 import { fuvest2025Discursive } from './discursiveFuvest2025';
 import { fuvest2024Discursive } from './discursiveFuvest2024';
 import { fuvest2023Discursive } from './discursiveFuvest2023';
@@ -417,7 +418,7 @@ export const discursiveQuestions: DiscursiveQuestion[] = [
     modelAnswer: [
       'Item a: carbono e hidrogênio.',
       'Item b: por serem apolares, os hidrocarbonetos atravessam com facilidade a bicamada lipídica das membranas celulares, entrando nas células sem depender de transportadores. Como não são hidrossolúveis, também não são prontamente excretados pelos rins e tendem a se acumular nos tecidos ricos em lipídios — tecido adiposo, medula óssea, sistema nervoso —, o que prolonga a exposição e favorece a bioacumulação e, ao longo da cadeia alimentar, a biomagnificação.',
-      'Item c: o retículo endoplasmático liso (REL), que abriga as enzimas do complexo citocromo P450 responsáveis por oxidar compostos lipofílicos e torná-los mais hidrossolúveis, permitindo sua excreção. O principal órgão é o fígado, cujos hepatócitos são especialmente ricos em REL.',
+      'Item c: o retículo endoplasmático liso (REL; a banca também aceita o peroxissomo), que abriga as enzimas do complexo citocromo P450 responsáveis por oxidar compostos lipofílicos e torná-los mais hidrossolúveis, permitindo sua excreção. O principal órgão é o fígado, cujos hepatócitos são especialmente ricos em REL.',
     ],
     suggestedMinutes: 15,
     sourceUrl: 'https://www.fuvest.br/wp-content/uploads/fuvest2026-fase2-dia2-prova.pdf',
@@ -431,17 +432,20 @@ export const discursiveQuestions: DiscursiveQuestion[] = [
     subject: 'Biologia',
     topic: 'Fisiologia do sistema nervoso — neurotransmissores e doença de Parkinson',
     prompt: 'Em 2020, o líder da banda Black Sabath revelou ao público que havia sido diagnosticado com a Doença de Parkinson, que afeta o sistema nervoso central, mais especificamente as células que produzem dopamina, um mediador químico (neurotransmissor).',
+    figures: [{ url: mediaUrl('/question-media/discursivas/fuvest-2026/b05.webp'), alt: 'Esquema de uma sinapse. À esquerda, a terminação de um neurônio contém esferas cheias de grânulos, apontadas pelo número 3. O número 1 marca o espaço estreito entre as duas células; o 2, a membrana da célula da direita; o 4, os grânulos já soltos nesse espaço.' }],
     subItems: [
-      { letter: 'a', prompt: 'Qual tipo celular representa a produção de dopamina?' },
+      { letter: 'a', prompt: 'No esquema a seguir, qual tipo celular representa a produção de dopamina?' },
       { letter: 'b', prompt: 'Qual é a função de um neurotransmissor?' },
+      { letter: 'c', prompt: 'O que está representado no esquema pelos números 1, 2, 3 e 4?' },
     ],
     modelAnswer: [
       'Item a: o neurônio — especificamente os neurônios dopaminérgicos da substância negra, no mesencéfalo, cuja degeneração progressiva caracteriza a doença de Parkinson e explica os sintomas motores (tremor de repouso, rigidez, bradicinesia).',
       'Item b: o neurotransmissor faz a transmissão do sinal na sinapse química. Liberado por exocitose no terminal do neurônio pré-sináptico, ele atravessa a fenda sináptica e se liga a receptores específicos na membrana do neurônio pós-sináptico (ou de uma célula efetora, muscular ou glandular), alterando sua permeabilidade iônica e podendo excitá-la ou inibi-la. É o mecanismo que converte sinal elétrico em químico e de volta em elétrico, propagando a informação entre células sem continuidade citoplasmática.',
+      'Item c: 1, fenda sináptica; 2, membrana pós-sináptica (do neurônio pós-sináptico); 3, vesículas sinápticas, cheias de neurotransmissores; 4, neurotransmissores liberados na fenda.',
     ],
     suggestedMinutes: 12,
     sourceUrl: 'https://www.fuvest.br/wp-content/uploads/fuvest2026-fase2-dia2-prova.pdf',
-    note: 'Questão B05. Enunciado e itens (a) e (b) transcritos do caderno oficial da Fuvest (2ª fase, 2º dia). O item (c) original pede a identificação dos números 1 a 4 em um esquema de sinapse que não pôde ser reproduzido aqui, e por isso foi omitido. A resposta-modelo foi elaborada aqui — não é o gabarito oficial da banca.',
+    note: 'Questão B05. Transcrita do caderno oficial da Fuvest (2ª fase, 2º dia). A resposta-modelo é do CRIVO, conferida com as respostas esperadas publicadas pela banca.',
   },
   {
     id: 'disc_fuvest_fis_2026_homem_aranha',
@@ -472,18 +476,21 @@ export const discursiveQuestions: DiscursiveQuestion[] = [
     year: 2026,
     subject: 'Física',
     topic: 'Lançamento vertical, dissipação e velocidade terminal',
-    prompt: 'Um artigo publicado na Revista Brasileira de Ensino de Física, em 2024, propõe um curioso experimento para medir a força de arrasto do ar em pipocas em movimento vertical. Para isso, os autores prepararam um sistema automatizado que mede a posição vertical y (m) em função do tempo t (s) de pipocas em voo após serem "estouradas" em uma panela aberta. Uma das conclusões do artigo é que a força de arrasto em uma pipoca típica pode ser modelada pela expressão F_arr = −b·v², onde v é o módulo da velocidade da pipoca, o sinal "−" indica que a força é sempre contrária ao movimento e a constante b pode ser estimada pelas medidas do experimento como b ≅ 0,4 g/m para velocidades acima de 2 m/s. Note e adote: aceleração da gravidade g = 10 m/s².',
+    prompt: 'Um artigo publicado na Revista Brasileira de Ensino de Física, em 2024, propõe um curioso experimento para medir a força de arrasto do ar em pipocas em movimento vertical. Para isso, os autores prepararam um sistema automatizado que mede a posição vertical y (m) em função do tempo t (s) de pipocas em voo após serem "estouradas" em uma panela aberta. O gráfico y versus t de um dos "voos" medidos é exibido a seguir. Uma das conclusões do artigo é que a força de arrasto em uma pipoca típica pode ser modelada pela expressão F_arr = −b·v², onde v é o módulo da velocidade da pipoca, o sinal "−" indica que a força é sempre contrária ao movimento e a constante b pode ser estimada pelas medidas do experimento como b ≅ 0,4 g/m para velocidades acima de 2 m/s. Note e adote: aceleração da gravidade g = 10 m/s².',
+    figures: [{ url: mediaUrl('/question-media/discursivas/fuvest-2026/f01.webp'), alt: 'Gráfico da posição vertical y, em metros, pelo tempo t, em segundos. A curva sai de cerca de 0,02 m em t = 0, chega ao máximo de cerca de 0,42 m perto de t = 0,25 s e volta a cerca de 0,01 m em t = 0,56 s.' }],
     subItems: [
+      { letter: 'a', prompt: 'Com base no gráfico y versus t, determine o deslocamento vertical máximo da pipoca nesse "voo".' },
       { letter: 'b', prompt: 'Se a velocidade inicial da pipoca medida pelo experimento é de 3 m/s na vertical, qual seria o deslocamento vertical máximo na ausência de forças de arrasto e outras forças dissipativas?' },
       { letter: 'c', prompt: 'Com base nessa expressão, qual é a velocidade máxima que uma pipoca de massa 0,2 g atinge após começar o seu movimento de queda vertical com velocidade inicial nula?' },
     ],
     modelAnswer: [
+      'Item a: no gráfico, a pipoca sai de y₀ ≈ 0,02 m e chega a y_máx ≈ 0,42 m. Δy = 0,42 − 0,02 ≈ 0,4 m.',
       'Item b: sem forças dissipativas apenas o peso realiza trabalho, e no ponto mais alto a velocidade é nula: m·v₀²/2 = m·g·h, logo h = v₀²/(2g) = 9/20 = 0,45 m (45 cm). O valor medido no experimento real é menor que esse, e a diferença corresponde à energia dissipada pelo arrasto — comparar o caso ideal com o medido é o que a questão pede que você perceba.',
       'Item c: a velocidade máxima na queda é a velocidade terminal, atingida quando a força resultante se anula, isto é, quando o arrasto equilibra o peso: b·v² = m·g. Assim v = √(m·g/b) = √[(0,2 g × 10 m/s²) / (0,4 g/m)] = √5 ≈ 2,2 m/s. As unidades de massa se cancelam entre m e b, então não é preciso converter para kg. Note que o resultado é maior que 2 m/s, faixa em que o valor de b fornecido é válido — a verificação faz parte da resposta.',
     ],
     suggestedMinutes: 15,
     sourceUrl: 'https://www.fuvest.br/wp-content/uploads/fuvest2026-fase2-dia2-prova.pdf',
-    note: 'Questão F01. Enunciado e itens (b) e (c) transcritos do caderno oficial da Fuvest (2ª fase, 2º dia). O item (a) pede a leitura do deslocamento máximo no gráfico y × t, que não pôde ser reproduzido aqui, e por isso foi omitido — daí a numeração começar em (b). A resposta-modelo foi elaborada aqui e os resultados foram recalculados de forma independente.',
+    note: 'Questão F01. Transcrita do caderno oficial da Fuvest (2ª fase, 2º dia). A foto da montagem do experimento não foi reproduzida, por não ser necessária para resolver. A resposta-modelo é do CRIVO, conferida com as respostas esperadas publicadas pela banca.',
   },
   {
     id: 'disc_fuvest_geo_2026_amazonia_legal',
@@ -1022,6 +1029,7 @@ export const discursiveQuestions: DiscursiveQuestion[] = [
   ...unicamp2020Discursive,
   ...unicamp2019Discursive,
   ...fuvest2026Discursive,
+  ...fuvestCiencias2026Discursive,
   ...fuvest2025Discursive,
   ...fuvest2024Discursive,
   ...fuvest2023Discursive,
