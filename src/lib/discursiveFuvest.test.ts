@@ -1,10 +1,13 @@
 import { describe, it } from 'node:test';
 import assert from 'node:assert/strict';
+import { existsSync } from 'node:fs';
 import { fuvest2026Discursive, FUVEST_2026_DIREITO_IDS } from '../data/discursiveFuvest2026.ts';
 import { fuvest2025Discursive, FUVEST_2025_DIREITO_IDS } from '../data/discursiveFuvest2025.ts';
 import { fuvest2024Discursive, FUVEST_2024_DIREITO_IDS } from '../data/discursiveFuvest2024.ts';
 import { fuvest2023Discursive, FUVEST_2023_DIREITO_IDS } from '../data/discursiveFuvest2023.ts';
 import { discursiveQuestions } from '../data/discursiveQuestions.ts';
+import { fuvestCiencias2026Discursive, FUVEST_2026_CIENCIAS_IDS } from '../data/discursiveFuvestCiencias2026.ts';
+import { fuvestCienciasExpectedChecks } from '../data/fuvestCienciasExpectedChecks.ts';
 import { fuvestExpectedChecks } from '../data/fuvestExpectedChecks.ts';
 import { discursiveMaxScore } from './discursiveScale.ts';
 
@@ -49,6 +52,49 @@ describe(`discursivas Fuvest ${ano} — caderno de Direito`, () => {
       if (/não foi reproduzid|não foram reproduzid/.test(q.note ?? '')) assert.match(q.prompt, /\[/, q.id);
     }
   });
+});
+
+const ciencias = [
+  [2026, FUVEST_2026_CIENCIAS_IDS, fuvestCiencias2026Discursive],
+] as const;
+
+for (const [ano, ids, novas] of ciencias)
+describe(`discursivas Fuvest ${ano} — Biologia, Física e Química`, () => {
+  const byId = new Map(discursiveQuestions.map((q) => [q.id, q]));
+  const caderno = ids.map((id) => byId.get(id));
+
+  it('traz as 18 questões, seis de cada disciplina, todas no Treino de 2ª Fase', () => {
+    assert.equal(new Set(ids).size, 18);
+    caderno.forEach((q, i) => assert.ok(q, ids[i]));
+    for (const q of novas) assert.ok((ids as readonly string[]).includes(q.id), q.id);
+    const n = (s: string) => caderno.filter((q) => q?.subject === s).length;
+    assert.deepEqual([n('Biologia'), n('Física'), n('Química')], [6, 6, 6]);
+    for (const q of caderno) assert.deepEqual([q?.board, q?.year], ['Fuvest', ano]);
+  });
+
+  it('cada item tem resposta-modelo na ordem das letras e a lista do corretor', () => {
+    for (const q of caderno) {
+      if (!q) continue;
+      const letras = q.subItems?.map((s) => s.letter) ?? [];
+      assert.deepEqual(letras, ['a', 'b', 'c'].slice(0, letras.length), q.id);
+      assert.equal(q.modelAnswer.length, letras.length, q.id);
+      q.modelAnswer.forEach((m, i) => assert.ok(m.startsWith(`Item ${letras[i]}: `), q.id));
+      const checks = fuvestCienciasExpectedChecks[q.id];
+      assert.equal(checks?.length, letras.length, q.id);
+      for (const item of checks) assert.ok(item.length > 0 && item.every((c) => c.trim().length > 2), q.id);
+    }
+  });
+
+  it('toda figura existe no repositório e tem descrição', () => {
+    for (const q of caderno) for (const f of q?.figures ?? []) {
+      assert.ok(existsSync(`public${f.url.slice(f.url.indexOf('/question-media/'))}`), f.url);
+      assert.ok(f.alt.length > 40, q?.id);
+    }
+  });
+});
+
+it('a lista do corretor de Ciências cobre exatamente os cadernos transcritos', () => {
+  assert.deepEqual(Object.keys(fuvestCienciasExpectedChecks).sort(), ciencias.flatMap(([, ids]) => [...ids]).sort());
 });
 
 it('a lista do corretor da Fuvest cobre exatamente os cadernos transcritos', () => {
