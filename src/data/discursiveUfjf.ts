@@ -3,6 +3,10 @@
 // Química no 2º. Enunciados e respostas esperadas foram conferidos nos PDFs
 // publicados pela Copese; as respostas-modelo são escritas pelo CRIVO.
 //
+// O caderno de Humanas, que é o do Direito, repete as quatro discursivas de
+// Português do de Saúde; dele entram Literatura, Sociologia, Geografia,
+// História e Filosofia, nos arquivos discursiveUfjfHumanas*.ts.
+//
 // Critérios e resposta moram no mesmo item porque a banca tem 140 questões de
 // três itens: em arquivos separados, a ordem dos itens teria de ser mantida à
 // mão em dois lugares.
@@ -10,6 +14,8 @@
 import type { DiscursiveQuestion } from '../types';
 import { mediaUrl } from '../lib/mediaBase';
 import { y2021, y2022, y2023 } from './discursiveUfjf2021a2023';
+import { h2021, h2022, h2023, h2024 } from './discursiveUfjfHumanas2021a2024';
+import { h2025, h2026, h2027 } from './discursiveUfjfHumanas2025a2027';
 
 const BOARD = 'UFJF / PISM';
 const UPLOADS = 'https://www2.ufjf.br/copese/wp-content/uploads/sites/42/';
@@ -25,7 +31,18 @@ const CADERNOS: Record<number, [string, string]> = {
   2021: ['2021/02/PROVA-PISM-2021-DIA_1-M%C3%93DULO_III-SA%C3%9ADE.pdf', '2021/02/PROVA-PISM-2021-DIA_2-M%C3%93DULO_III-SA%C3%9ADE.pdf'],
 };
 
+const CADERNOS_HUMANAS: Record<number, [string, string]> = {
+  2027: ['2026/12/Pism-3-Dia-1-Humanas.pdf', '2026/12/Pism-3-Dia-2-Humanas.pdf'],
+  2026: ['2025/12/Humanas-dia-1.pdf', '2025/12/Humanas-dia-2.pdf'],
+  2025: ['2024/12/Pism-3-Humanas-Dia-1.pdf', '2024/12/Pism-3-Humanas-Dia-2.pdf'],
+  2024: ['2023/12/PROVA-PISM-2024-DIA_1-M%C3%93DULO_III-Humanas.pdf', '2023/12/PROVA-PISM-2024-DIA_2-M%C3%93DULO_III-Humanas.pdf'],
+  2023: ['2022/12/PROVA-PISM-2023-DIA_1-M%C3%93DULO_III-Humanas.pdf', '2022/12/PROVA-PISM-2023-DIA_2-M%C3%93DULO_III-Humanas-1.pdf'],
+  2022: ['2022/02/PROVA-PISM-2022-DIA_1-M%C3%93DULO_III-Humanas.pdf', '2022/02/PROVA-PISM-2022-DIA_2-M%C3%93DULO_III-Humanas.pdf'],
+  2021: ['2021/02/PROVA-PISM-2021-DIA_1-M%C3%93DULO_III-HUMANAS.pdf', '2021/02/PROVA-PISM-2021-DIA_2-M%C3%93DULO_III-HUMANAS.pdf'],
+};
+
 const MATERIAS = { p: 'Língua Portuguesa', b: 'Biologia', f: 'Física', q: 'Química' } as const;
+const MATERIAS_HUMANAS: Record<string, string> = { lit: 'Literatura', soc: 'Sociologia', geo: 'Geografia', his: 'História', fil: 'Filosofia' };
 
 /** Comando do item, resposta-modelo e o que o corretor confere. */
 type Item = [prompt: string, answer: string, checks: string[]];
@@ -818,14 +835,18 @@ const y2024: Entrada[] = [
 ];
 
 const EDICOES: [number, Entrada[]][] = [[2027, y2027], [2026, y2026], [2025, y2025], [2024, y2024], [2023, y2023], [2022, y2022], [2021, y2021]];
+const EDICOES_HUMANAS: [number, Entrada[]][] = [[2027, h2027], [2026, h2026], [2025, h2025], [2024, h2024], [2023, h2023], [2022, h2022], [2021, h2021]];
 
 const LETRAS = ['a', 'b', 'c', 'd'];
 const idDe = (ano: number, code: string) => `disc_ufjf_${ano}_${code}`;
 
-function montar(ano: number, e: Entrada): DiscursiveQuestion {
-  const materia = MATERIAS[e.code[0] as keyof typeof MATERIAS];
-  const dia = e.code[0] === 'p' || e.code[0] === 'b' ? 0 : 1;
-  const origem = `PISM ${ano}, Módulo III, área de Saúde, ${dia + 1}º dia, ${materia}, questão ${Number(e.code.slice(1))}.`;
+function montar(ano: number, e: Entrada, area: 'Saúde' | 'Humanas'): DiscursiveQuestion {
+  const humanas = area === 'Humanas';
+  const [prefixo, numero] = [e.code.slice(0, -2), Number(e.code.slice(-2))];
+  const materia = humanas ? MATERIAS_HUMANAS[prefixo] : MATERIAS[prefixo as keyof typeof MATERIAS];
+  const dia = ['p', 'b', 'lit', 'soc'].includes(prefixo) ? 0 : 1;
+  const pasta = humanas ? `ufjf-pism-humanas-${ano}` : `ufjf-pism-${ano}`;
+  const origem = `PISM ${ano}, Módulo III, área de ${area}, ${dia + 1}º dia, ${materia}, questão ${numero}.`;
   return {
     id: idDe(ano, e.code),
     topicId: e.topicId,
@@ -838,15 +859,18 @@ function montar(ano: number, e: Entrada): DiscursiveQuestion {
     modelAnswer: e.items.map(([, answer], i) => (e.items.length > 1 ? `(${LETRAS[i]}) ${answer}` : answer)),
     // 4 h por dia para 20 objetivas e 10 discursivas: cerca de 15 min cada.
     suggestedMinutes: 15,
-    sourceUrl: UPLOADS + CADERNOS[ano][dia],
-    ...(e.figures ? { figures: e.figures.map(([nome, alt]) => ({ url: mediaUrl(`/question-media/discursivas/ufjf-pism-${ano}/${nome}.webp`), alt })) } : {}),
+    sourceUrl: UPLOADS + (humanas ? CADERNOS_HUMANAS : CADERNOS)[ano][dia],
+    ...(e.figures ? { figures: e.figures.map(([nome, alt]) => ({ url: mediaUrl(`/question-media/discursivas/${pasta}/${nome}.webp`), alt })) } : {}),
     note: [origem, e.note, ano === 2027 ? PRELIMINAR : ''].filter(Boolean).join(' '),
   };
 }
 
-export const ufjfDiscursive: DiscursiveQuestion[] = EDICOES.flatMap(([ano, lista]) => lista.map((e) => montar(ano, e)));
+export const ufjfDiscursive: DiscursiveQuestion[] = [
+  ...EDICOES.flatMap(([ano, lista]) => lista.map((e) => montar(ano, e, 'Saúde'))),
+  ...EDICOES_HUMANAS.flatMap(([ano, lista]) => lista.map((e) => montar(ano, e, 'Humanas'))),
+];
 
 /** O que o corretor confere, por item, na ordem dos subItems. */
 export const ufjfExpectedChecks: Record<string, string[][]> = Object.fromEntries(
-  EDICOES.flatMap(([ano, lista]) => lista.map((e) => [idDe(ano, e.code), e.items.map(([, , checks]) => checks)])),
+  [...EDICOES, ...EDICOES_HUMANAS].flatMap(([ano, lista]) => lista.map((e) => [idDe(ano, e.code), e.items.map(([, , checks]) => checks)])),
 );
