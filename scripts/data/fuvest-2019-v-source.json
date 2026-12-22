@@ -1,0 +1,235 @@
+{
+  "board": "FUVEST",
+  "year": 2019,
+  "phase": "1ª fase",
+  "version": "V",
+  "examUrl": "https://www.fuvest.br/wp-content/uploads/fuvest_2019_primeira_fase.pdf",
+  "answerKeyUrl": "https://www.fuvest.br/wp-content/uploads/fuv2019.gabarito.oficial.pdf",
+  "excludedNumbers": [],
+  "media": [
+    {
+      "page": 2,
+      "url": "/question-media/oficiais/fuvest-2019-v/p02.webp",
+      "sha256": "a4870c4cd5fdd99271484f7a0dff25a6c6fe99224e1e56917032e4afc52e5aed"
+    },
+    {
+      "page": 3,
+      "url": "/question-media/oficiais/fuvest-2019-v/p03.webp",
+      "sha256": "7a22de6935ed57fe034c99a5da21240d9a3b42dd3613a831e0ff7840838bc74e"
+    },
+    {
+      "page": 4,
+      "url": "/question-media/oficiais/fuvest-2019-v/p04.webp",
+      "sha256": "a085caa4136105d14fc6fbd1a70d86deec784271c570cc9ce7e56bf7ab16787a"
+    },
+    {
+      "page": 5,
+      "url": "/question-media/oficiais/fuvest-2019-v/p05.webp",
+      "sha256": "f6ed40fc2b666912972fde5676f09ba8db9c162a8608e5e91824199589c8a928"
+    },
+    {
+      "page": 6,
+      "url": "/question-media/oficiais/fuvest-2019-v/p06.webp",
+      "sha256": "8c5ee4b226b705dad5d1eb0741d0ab9da89daa19eba58fe962e1fed6973b2b12"
+    },
+    {
+      "page": 7,
+      "url": "/question-media/oficiais/fuvest-2019-v/p07.webp",
+      "sha256": "d49ea24c355dccab066e2023ce371c1254d955fed617a2b074042886f5417558"
+    },
+    {
+      "page": 8,
+      "url": "/question-media/oficiais/fuvest-2019-v/p08.webp",
+      "sha256": "2edd6d8ac72ff38e498ab168168f56a1f49f3fddb0c05da8afb3c69de9a7e2d1"
+    },
+    {
+      "page": 9,
+      "url": "/question-media/oficiais/fuvest-2019-v/p09.webp",
+      "sha256": "2781966b7d6a58757f2b40b9b5ded6024be2688610dbfbeb4384ef426b05cca0"
+    },
+    {
+      "page": 10,
+      "url": "/question-media/oficiais/fuvest-2019-v/p10.webp",
+      "sha256": "e2e632f58981b64b84f7d0dc4fe35ad7ced2d2ae8f04b11d2441d074d4a60c43"
+    },
+    {
+      "page": 11,
+      "url": "/question-media/oficiais/fuvest-2019-v/p11.webp",
+      "sha256": "d39684e4d7d94416bd07afcad4a2583996ab3765b2af578290fe44df081abd73"
+    },
+    {
+      "page": 12,
+      "url": "/question-media/oficiais/fuvest-2019-v/p12.webp",
+      "sha256": "2fa615d82c4769fb31bf75f13844f441f46502222e53c4a102cf07fddac2936f"
+    },
+    {
+      "page": 13,
+      "url": "/question-media/oficiais/fuvest-2019-v/p13.webp",
+      "sha256": "fa81b76ca18962e21ec49e3a80a1ee9aaa774775ed72289f08ee6dc8e67516ef"
+    },
+    {
+      "page": 14,
+      "url": "/question-media/oficiais/fuvest-2019-v/p14.webp",
+      "sha256": "7ee0fffe8c80df80a8f57df8955bd2059d8b0a7e01720487f2cb2d314ba85941"
+    },
+    {
+      "page": 15,
+      "url": "/question-media/oficiais/fuvest-2019-v/p15.webp",
+      "sha256": "7cabd28702ecdbd0c866be16f1a3ec555ccbce998c7bbdb5ee6fd8c098741165"
+    },
+    {
+      "page": 16,
+      "url": "/question-media/oficiais/fuvest-2019-v/p16.webp",
+      "sha256": "57045d5c7e4ebd96fb46cd56989061cc23007a0e55930a56f090c1d6788d9250"
+    },
+    {
+      "page": 17,
+      "url": "/question-media/oficiais/fuvest-2019-v/p17.webp",
+      "sha256": "4e476360c57661c19a9d5c7fe80ec3df63f6b55c1a826c2b4332e5be5bb3e724"
+    },
+    {
+      "page": 18,
+      "url": "/question-media/oficiais/fuvest-2019-v/p18.webp",
+      "sha256": "7506d8b2e5b31d29c1e3265ba0501cc6e60e1d656199c621776b78010495e4c6"
+    },
+    {
+      "page": 19,
+      "url": "/question-media/oficiais/fuvest-2019-v/p19.webp",
+      "sha256": "980558476037a6a92ebc9eefc6a766565a7c5a41111b472ee3f1f9a56e0d6b7a"
+    },
+    {
+      "page": 20,
+      "url": "/question-media/oficiais/fuvest-2019-v/p20.webp",
+      "sha256": "dd2fa007d8acd6f9d0e631a5980dc544d5886371623925516344d1a8f77f9a9e"
+    },
+    {
+      "page": 21,
+      "url": "/question-media/oficiais/fuvest-2019-v/p21.webp",
+      "sha256": "7a049814cd34df42239697d06bacb4f06f3464e2b7787d83f63679230589f7ae"
+    },
+    {
+      "page": 22,
+      "url": "/question-media/oficiais/fuvest-2019-v/p22.webp",
+      "sha256": "917b1bfb53af209f79770837cdf8741739bfc953967c77c4d0d3de8e6cac0a78"
+    },
+    {
+      "page": 23,
+      "url": "/question-media/oficiais/fuvest-2019-v/p23.webp",
+      "sha256": "a27f3b4e7f7f29d8d4bea84cebf6c79bd0d16cd180a4b930852c1eeec01f1c1e"
+    },
+    {
+      "page": 24,
+      "url": "/question-media/oficiais/fuvest-2019-v/p24.webp",
+      "sha256": "eb6774b1a55f201f0aedd3cfebf2a938a42515f051789a439dea26644644120e"
+    },
+    {
+      "page": 25,
+      "url": "/question-media/oficiais/fuvest-2019-v/p25.webp",
+      "sha256": "f2ec59ff2daecfd88e01a9b0d16269195358541861de379ac863b758c009a408"
+    }
+  ],
+  "idPrefix": "fuvest_2019_v",
+  "sourceFile": "fuvest_2019_primeira_fase.pdf",
+  "totalQuestions": 90,
+  "firstNumber": 1,
+  "optionIds": "abcde",
+  "selectedNumbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90
+  ],
+  "answerKeyFormat": "fuvest",
+  "keyMarker": "25/11/2018",
+  "examSha256": "b6ff89a26436635f4fed4af7b9480ed5d51b3310c425b16ebde689c789d70728",
+  "answerKeySha256": "a6fff130b2be76877753cb4a8ad086efd4a749ed9f790677b2e2a49ecd8dd91b",
+  "answerKeyTextSha256": "9f3453d7502e29ceeac121b6c44a1962f50f17957bfc004f27cc73a5b72c9479",
+  "answerKeyTextFile": "gabaritos/FUVEST/fuvest-2019-v.txt",
+  "itemsFile": "scripts/data/fuvest-2019-v-expansao.json"
+}
