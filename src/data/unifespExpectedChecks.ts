@@ -409,4 +409,85 @@ export const unifespExpectedChecks: Record<string, string[][]> = {
     ['Bases equiláteras.', '72√3 cm².'],
     ['Triângulo BQM retângulo em Q.', 'BQ = 2√73 cm.', '72√73 cm².'],
   ],
+  // 2021
+  disc_unifesp_2021_q01: [
+    ['Água do mar hipertônica.', 'Perde água por osmose e morre.'],
+    ['Cisto.', 'Trofozoítos lesam a parede do intestino e causam sangramento.'],
+  ],
+  disc_unifesp_2021_q02: [
+    ['Cílios.', 'Flagelo.'],
+    ['Sem os cílios, o embrião não avança e se implanta na tuba.', 'Injeção do espermatozoide no ovócito em fertilização in vitro.'],
+  ],
+  disc_unifesp_2021_q03: [
+    ['Ribossomo.', 'Medula óssea vermelha.'],
+    ['Curva 1.', 'Sem mitocôndrias: ATP por fermentação láctica, sem O₂.'],
+  ],
+  disc_unifesp_2021_q04: [
+    ['Comensalismo.', '2º nível trófico (consumidor primário).'],
+    ['O fogo mata os microrganismos do ciclo do nitrogênio.', 'Menos amônio e nitrato no solo.', 'Menos proteínas e ácidos nucleicos: a planta cresce menos.'],
+  ],
+  disc_unifesp_2021_q05: [
+    ['Iᴮi.', 'Talita é Rh positivo.'],
+    ['O sangue do pai.', 'Aline é A e tem anticorpos anti-B.'],
+  ],
+  disc_unifesp_2021_q06: [
+    ['Ligação iônica.', 'K⁺: 2, 8, 8.'],
+    ['39/74,5 = 52%.', '94/149 = 63%.'],
+  ],
+  disc_unifesp_2021_q07: [
+    ['116 nêutrons.', 'Elétrons livres.'],
+    ['¹⁹²₇₇Ir → ¹⁹²₇₈Pt + ⁰₋₁β.', 'Curva exponencial decrescente.', 'Cai à metade a cada 74 dias.'],
+  ],
+  disc_unifesp_2021_q08: [
+    ['Na⁺.', 'Cerca de 3,4 × 10⁻³ mol/L.'],
+    ['Cerca de 4,9 kg de água.', 'Cerca de –5,8 × 10³ kJ/mol.'],
+  ],
+  disc_unifesp_2021_q09: [
+    ['Kps = [Ca²⁺]·[C₂O₄²⁻].', 'Sulfato de cálcio.'],
+    ['Coeficientes 2, 3, 5, 1, 2, 10, 8.', '0,05 mol de CO₂.', '1,25 L.'],
+  ],
+  disc_unifesp_2021_q10: [
+    ['Ácido L-ascórbico.', 'D-glicose e L-sorbose.'],
+    ['D-glicose.', 'Assimétricos: o CH do anel e o CH–OH vizinho a ele.'],
+  ],
+  disc_unifesp_2021_q11: [
+    ['150 J.', '10 m/s.'],
+    ['0,4 s de subida.', '0,8 s no total.'],
+  ],
+  disc_unifesp_2021_q12: [
+    ['2 m/s².', '1.000 N.'],
+    ['Peso, normal e atrito com direção e sentido corretos.', '15.000 N.'],
+  ],
+  disc_unifesp_2021_q13: [
+    ['3.200 K.', '2.927 ºC.'],
+    ['Variação nula.', '400 J.'],
+  ],
+  disc_unifesp_2021_q14: [
+    ['2 × 10⁸ m/s.', 'n₂ = 2,0.'],
+    ['Menos refringente.', 'n₃/n₂ = 0,6.'],
+  ],
+  disc_unifesp_2021_q15: [
+    ['360 V.', '18 A.'],
+    ['Perpendicular ao plano, saindo dele.', '1,8 × 10⁻⁴ T.'],
+  ],
+  disc_unifesp_2021_q16: [
+    ['R$ 3.098,00.'],
+    ['70 internações.', '42 pacientes deixam a UTI.', 'R$ 869.400,00.'],
+  ],
+  disc_unifesp_2021_q17: [
+    ['CEF: 3.', 'J = (5, 15/8).', 'JIB: 375/128.'],
+    ['Centro (5/2, 1/10).', 'r = √30,26.'],
+  ],
+  disc_unifesp_2021_q18: [
+    ['2√3 – 2 cm.'],
+    ['n = 48 e n = 50.', 'Distância até r: 2/tg(180º/n).', '2/t – 2/x.'],
+  ],
+  disc_unifesp_2021_q19: [
+    ['k = 75.'],
+    ['10^(4,5) = 10⁴·√10.', '31.623.'],
+  ],
+  disc_unifesp_2021_q20: [
+    ['3/5.'],
+    ['C(n – k, m – k)/C(n, m).', 'm!(n – k)!/[n!(m – k)!].', '1 ≤ k ≤ m ≤ n, naturais.'],
+  ],
 };
