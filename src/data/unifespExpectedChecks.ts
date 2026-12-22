@@ -571,4 +571,85 @@ export const unifespExpectedChecks: Record<string, string[][]> = {
     ['α = 60º.', 'β = 30º.', 'ε = 90º.'],
     ['Raio 5.', 'Soma das áreas de ACD e BDE.', '75√3/4.'],
   ],
+  // 2019
+  disc_unifesp_2019_q01: [
+    ['Vetor.', 'Picada do Aedes aegypti (ou da mãe para o feto).'],
+    ['Cita próstata, vesícula seminal ou glândula bulbouretral.', 'Função coerente com a glândula citada.'],
+  ],
+  disc_unifesp_2019_q02: [
+    ['O vírus só se multiplica em células vivas.', 'O embrião fornece essas células.'],
+    ['Vírus inativado, que não se multiplica.', 'Estimula a produção de anticorpos.', 'Forma células de memória.'],
+  ],
+  disc_unifesp_2019_q03: [
+    ['Angiospermas.', 'Fruto.'],
+    ['Uma adaptação morfológica do Cerrado.', 'Relação com a seca ou com o fogo.'],
+  ],
+  disc_unifesp_2019_q04: [
+    ['Estrógeno ou progesterona.', 'Não: não tem ovários.'],
+    ['Prolactina.', 'Sim: a hipófise existe nos dois sexos.'],
+  ],
+  disc_unifesp_2019_q05: [
+    ['Mesma espécie.', 'Os descendentes são férteis.'],
+    ['F1 toda heterozigota, com o mesmo genótipo.', 'Segregação dos alelos e genótipos variados na segunda safra.'],
+  ],
+  disc_unifesp_2019_q06: [
+    ['Ca(OH)₂: base.', 'CaCO₃: sal.'],
+    ['5,0 g de CaCO₃ liberam 2,2 g de CO₂.', '5,0 g de Ca(OH)₂ liberariam cerca de 1,2 g de água.'],
+  ],
+  disc_unifesp_2019_q07: [
+    ['Thomson.', 'Rutherford-Bohr.'],
+    ['I: os três modelos.', 'II: Rutherford-Bohr.'],
+  ],
+  disc_unifesp_2019_q08: [
+    ['Cátion, Na⁺.', 'K = 2, L = 8.', 'Oito elétrons na última camada.'],
+    ['900 g/L no xarope.', '100 g/L no refresco.', 'Cerca de 0,29 mol/L.'],
+  ],
+  disc_unifesp_2019_q09: [
+    ['Lipídios (triglicerídeos).', 'Reserva de energia.'],
+    ['Glicerol.', 'CH₃–(CH₂)₁₀–COO⁻Na⁺.'],
+  ],
+  disc_unifesp_2019_q10: [
+    ['Maior superfície de contato.', 'Enzima como catalisador.'],
+    ['Fenol.', 'Nox do oxigênio de 0 a –2: sofre redução.'],
+  ],
+  disc_unifesp_2019_q11: [
+    ['5 m em 1 s e 45 m em 3 s.', '40 m.'],
+    ['Queda em 3,7 s.', 'O grito é ouvido em 1,2 s.', '2,5 s.'],
+  ],
+  disc_unifesp_2019_q12: [
+    ['Tração como resultante centrípeta.', '8 N.'],
+    ['Velocidade cai à metade.', '2 J.'],
+  ],
+  disc_unifesp_2019_q13: [
+    ['120 s.', '38.400 J.'],
+    ['4,8 kg.', '1.600 J/(kg·ºC).'],
+  ],
+  disc_unifesp_2019_q14: [
+    ['p′ = 3,75 m.', '0,5 m.'],
+    ['Traseira a 21 m, com p′ = 3,5 m.', '0,25 m.'],
+  ],
+  disc_unifesp_2019_q15: [
+    ['S = ρL/R.', '3,5.'],
+    ['7,2 × 10¹⁰ Ω.', '1,125 × 10⁻⁹ W.'],
+  ],
+  disc_unifesp_2019_q16: [
+    ['27,2 cm.', '41.'],
+    ['c de 24,8 a 26,4 cm.', 'h de 1,60 a 1,70 m.', 'Retângulo cheio.'],
+  ],
+  disc_unifesp_2019_q17: [
+    ['Fator 3/4 a cada duas rodadas.', 'R$ 360,00.'],
+    ['1.000·(3/4)¹⁰.', 'log V = 1,75.', 'R$ 56,00.'],
+  ],
+  disc_unifesp_2019_q18: [
+    ['NS = 10 cm.', 'Altura de 14 cm.', '98 cm².'],
+    ['Triângulo de 50 cm².', 'r = 10 – 5√2 cm.', '50 – π(150 – 100√2) cm².'],
+  ],
+  disc_unifesp_2019_q19: [
+    ['Separa os casos B = 2 e B = 6.', '1/3.'],
+    ['AB e AC: 1/3 cada; BC: 0.', '2/9.'],
+  ],
+  disc_unifesp_2019_q20: [
+    ['10/AB = 1/12.', '120 cm.'],
+    ['AB = 200 cm.', '√40.100 = 10√401 cm.'],
+  ],
 };
