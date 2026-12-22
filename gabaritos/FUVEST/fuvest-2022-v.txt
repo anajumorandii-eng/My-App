@@ -1,0 +1,111 @@
+Fonte: https://www.fuvest.br/wp-content/uploads/fuvest_2022_primeira_fase_gabarito_retificado.pdf
+
+        Universidade de São Paulo
+        Brasil
+                                                                           PROVA DE CONHECIMENTOS GERAIS
+                                                                                       1ª FASE - 12/12/2021
+                                                GABARITO
+     PROVA V                 PROVA K            PROVA Q                PROVA X                         PROVA Z
+ 1   C    46   C        1    E    46   B    1   A    46    C    1      A    46        A           1    B    46        B
+ 2   C    47   D        2    C    47   A    2   C    47    D    2      C    47        D           2    B    47        B
+ 3   E    48   C        3    E    48   E    3   D    48    E    3      D    48        E           3    C    48        B
+ 4   B    49   E        4    C    49   D    4   B    49    B    4      A    49        C           4    D    49        A
+ 5   D    50   C        5    D    50   C    5   C    50    D    5      C    50        B           5    E    50        C
+ 6   A    51   B        6    B    51   A    6   D    51    C    6      C    51        A           6    D    51        C
+ 7   B    52   D        7    D    52   C    7   *    52    C    7      A    52        E           7    B    52        D
+ 8   C    53   D        8    C    53   E    8   D    53    A    8      A    53        A           8    A    53        B
+ 9   E    54   *        9    B    54   B    9   D    54    E    9      A    54        D           9    D    54        E
+10   B    55   C        10   D    55   C   10   D    55    D   10      E    55        C          10    A    55        A
+11   A    56   A        11   C    56   D   11   B    56    B   11      A    56        C          11    A    56        E
+12   A    57   D        12   A    57   C   12   B    57    B   12      E    57        E          12    E    57        B
+13   C    58   E        13   A    58   D   13   C    58    B   13      E    58        D          13    D    58        C
+14   B    59   D        14   B    59   E   14   D    59    E   14      C    59        B          14    E    59        D
+15   D    60   C        15   C    60   E   15   A    60    A   15      B    60        B          15    C    60        C
+16   D    61   B        16   A    61   C   16   B    61    D   16      D    61        A          16    E    61        A
+17   E    62   B        17   C    62   B   17   C    62    E   17      E    62        C          17    C    62        D
+18   A    63   A        18   E    63   A   18   D    63    C   18      D    63        C          18    D    63        E
+19   D    64   D        19   D    64   A   19   E    64    A   19      A    64        D          19    B    64        C
+20   D    65   E        20   A    65   B   20   A    65    A   20      A    65        D          20    D    65        E
+21   E    66   D        21   E    66   B   21   E    66    C   21      C    66        E          21    C    66        A
+22   C    67   A        22   E    67   A   22   E    67    D   22      C    67        A          22    E    67        D
+23   E    68   A        23   A    68   D   23   E    68    C   23      D    68        E          23    A    68        E
+24   A    69   B        24   C    69   C   24   C    69    D   24      A    69        B          24    C    69        E
+25   D    70   D        25   D    70   D   25   B    70    C   25      D    70        C          25    D    70        A
+26   C    71   C        26   A    71   C   26   A    71    B   26      B    71        B          26    C    71        D
+27   A    72   D        27   C    72   D   27   A    72    E   27      D    72        E          27    D    72        A
+28   B    73   A        28   C    73   D   28   A    73    A   28      A    73        B          28    A    73        D
+29   B    74   C        29   A    74   E   29   D    74    B   29      A    74        C          29    B    74        B
+30   C    75   B        30   A    75   C   30   E    75    D   30      B    75        E          30    A    75        C
+31   A    76   E        31   A    76   E   31   C    76    E   31      B    76        D          31    B    76        C
+32   C    77   E        32   E    77   B   32   B    77    C   32      C    77        C          32    E    77        A
+33   C    78   A        33   B    78   A   33   D    78    C   33      E    78        A          33    B    78        A
+34   D    79   B        34   A    79   E   34   E    79    A   34      B    79        B          34    C    79        C
+35   B    80   A        35   A    80   D   35   E    80    C   35      D    80        A          35    C    80        E
+36   E    81   D        36   D    81   A   36   C    81    C   36      D    81        B          36    D    81        E
+37   A    82   C        37   D    82   D   37   A    82    A   37      D    82        A          37    C    82        C
+38   E    83   A        38   B    83   D   38   D    83    A   38      *    83        E          38    C    83        D
+39   B    84   C        39   C    84   B   39   C    84    C   39      D    84        B          39    D    84        D
+40   D    85   C        40   E    85   C   40   A    85    D   40      B    85        D          40    A    85        C
+41   D    86   A        41   B    86   C   41   B    86    A   41      C    86        C          41    A    86        D
+42   B    87   A        42   A    87   D   42   A    87    A   42      D    87        E          42    A    87        D
+43   D    88   A        43   A    88   D   43   B    88    B   43      C    88        C          43    A    88        *
+44   C    89   E        44   B    89   D   44   D    89    A   44      A    89        D          44    A    89        B
+45   E    90   A        45   B    90   *   45   E    90    D   45      D    90        C          45    B    90        A
+
+
+                                                                    *Questão anulada. Gabarito retificado em 15/12/2021.
+        Universidade de São Paulo
+        Brasil
+                                                                            PROVA DE CONHECIMENTOS GERAIS
+                                                                                        1ª FASE - 12/12/2021
+                                     GABARITO DE CORRESPONDÊNCIA
+RESPOSTA PROVA V PROVA K PROVA Q PROVA X PROVA Z     RESPOSTA PROVA V PROVA K PROVA Q PROVA X PROVA Z
+   C        1        11        31   14     76           C          46          4           46          88           17
+   C        2        71        66   56     34           D          47          5           47          89           18
+   E        3        21        23   13     80           C          48          2           52          90           15
+   B        4        77        56   50     46           E          49          1           48          83           14
+   D        5        88        75   23     83           C          50          85           2          41           85
+   A        6        20        28   24     72           B          51          84           4          40           89
+   B        7        14        16   30      7           D          52          80           6          42           87
+   C        8        15        17   22     75           D          53          83           3          39           86
+   E        9        18        30   17     81           *          54*        90*          7*         38*          88*
+   B       10         9        32   15     74           C          55          86           5          43           82
+   A       11        12        26   20     77           A          56          81           1          44           90
+   A       12        13        27   19     78           D          57          82           9          35           6
+   C       13        17        24   21     79           E          58          40          19          33           5
+   B       14        44        25   81     33           D          59          37          10          65           4
+   D       15        70        90   45     36           C          60          39          13          32           3
+   D       16        19        29   18     71           B          61          38          11          31           2
+   E       17        79        59   52     69           B          62          41          12          34           1
+   A       18        78        60   53     70           A          63          16          15          29           8
+   D       19        72        55   58     67           D          64          36          14          27           13
+   D       20        73        61   47     62           E          65          22          22          12           12
+   E       21        74        62   48     63           D          66          10          18          25           9
+   C       22        75        63   49     64           A          67          42          20          28           11
+   E       23        76        54   57     65           A          68          43          40          82           28
+   A       24        67        53   51     66           B          69          46          41          79           29
+   D       25        68        67   54     59           D          70          49          38          76           25
+   C       26        69        68   55     60           C          71          50          39          77           26
+   A       27        35        65   46     61           D          72          87           8          36           27
+   B       28        65        57   59     47           A          73          47          42          80           30
+   B       29        66        58   60     48           C          74          52          36          74           24
+   C       30        55        78   70     58           B          75          45          43          73           31
+   A       31        64        79   61     49           E          76          48          34          75           22
+   C       32        61        77   62     50           E          77          53          35          72           32
+   C       33        57        70   63     51           A          78          51          37          78           23
+   D       34        58        69   64     52           B          79          33          88          26           45
+   B       35        62        71   71     53           A          80          34          64           1           10
+   E       36        59        72   66     54           D          81          25          85           3           39
+   A       37        63        73   67     55           C          82          24          84           2           38
+   E       38        60        76   68     56           A          83          26          83           4           40
+   B       39        54        74   69     57           C          84          27          81           5           37
+   D       40        89        44   37     84           C          85          28          80           6           35
+   D       41        56        33   16     73           A          86          29          82           7           41
+   B       42         6        49   84     19           A          87          30          86           8           42
+   D       43         7        50   85     20           A          88          31          89           9           43
+   C       44         8        51   86     21           E          89          32          21          10           68
+   E       45         3        45   87     16           A          90          23          87          11           44
+
+
+                                                                     *Questão anulada. Gabarito retificado em 15/12/2021.
+

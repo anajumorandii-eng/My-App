@@ -1,0 +1,234 @@
+{
+  "board": "FUVEST",
+  "year": 2022,
+  "phase": "1ª fase",
+  "version": "V",
+  "examUrl": "https://www.fuvest.br/wp-content/uploads/fuvest_2022_primeira_fase_tipo_V.pdf",
+  "answerKeyUrl": "https://www.fuvest.br/wp-content/uploads/fuvest_2022_primeira_fase_gabarito_retificado.pdf",
+  "excludedNumbers": [
+    54
+  ],
+  "media": [
+    {
+      "page": 2,
+      "url": "/question-media/oficiais/fuvest-2022-v/p02.webp",
+      "sha256": "e5fa38282f501e3d9a2b36c77e46ac04e3c8b41515bd657a52864bccb8d58949"
+    },
+    {
+      "page": 3,
+      "url": "/question-media/oficiais/fuvest-2022-v/p03.webp",
+      "sha256": "4e76f7258d4143b759a0e777a606b95e9eda2ac45fa2e7a4bb3a19460f19cee4"
+    },
+    {
+      "page": 4,
+      "url": "/question-media/oficiais/fuvest-2022-v/p04.webp",
+      "sha256": "1e48a159f73cbb8f2f98ff40e3d2a92b597df7e96db5fc6932a445493dd16247"
+    },
+    {
+      "page": 5,
+      "url": "/question-media/oficiais/fuvest-2022-v/p05.webp",
+      "sha256": "8c318fa84be6687f7eea6584bd2d5f571c5927f7dc05350f6810341855c92dfe"
+    },
+    {
+      "page": 6,
+      "url": "/question-media/oficiais/fuvest-2022-v/p06.webp",
+      "sha256": "d65573e17b8ff36e4b60f3e73d070ebb7104746b80fe6702b215e13deed85a70"
+    },
+    {
+      "page": 7,
+      "url": "/question-media/oficiais/fuvest-2022-v/p07.webp",
+      "sha256": "c772aed9436d638693d240df9139c07e255bdbcec49bbc062f184259f53f30fa"
+    },
+    {
+      "page": 8,
+      "url": "/question-media/oficiais/fuvest-2022-v/p08.webp",
+      "sha256": "0e4f928fcab43848a4ca47143aa19ea282ab1c42fa0dde8ebfd99cc8222271f0"
+    },
+    {
+      "page": 9,
+      "url": "/question-media/oficiais/fuvest-2022-v/p09.webp",
+      "sha256": "2ca8452b75b3b360ba885afd6fe2ba3a15bd16784956bbb66aa82c6b5b397147"
+    },
+    {
+      "page": 10,
+      "url": "/question-media/oficiais/fuvest-2022-v/p10.webp",
+      "sha256": "b73b99bda4f4d0837d519fa586aa3d9cfe57c34eb462866f757c76c3c105b2fd"
+    },
+    {
+      "page": 11,
+      "url": "/question-media/oficiais/fuvest-2022-v/p11.webp",
+      "sha256": "af68e7a8267b003425c68c4df5f965f4215c607ca180fcd7224bf71b85f901a1"
+    },
+    {
+      "page": 12,
+      "url": "/question-media/oficiais/fuvest-2022-v/p12.webp",
+      "sha256": "c52c6db37f6304c95a2500718511aae59c4dd35f7727717e7e4f7e9e1147c1b9"
+    },
+    {
+      "page": 13,
+      "url": "/question-media/oficiais/fuvest-2022-v/p13.webp",
+      "sha256": "16a4adf12e52c3b214f1758ce04cc61ef8c8d88d6bb40f7bd2fa4299cc5509ed"
+    },
+    {
+      "page": 14,
+      "url": "/question-media/oficiais/fuvest-2022-v/p14.webp",
+      "sha256": "5c85d47496486947b92561ce50c731640a1708db6448bc036f4a2e18af28dd2e"
+    },
+    {
+      "page": 15,
+      "url": "/question-media/oficiais/fuvest-2022-v/p15.webp",
+      "sha256": "74d40b55102811559c7e80d8365d37f0575d7fef1eeda4d025cc68ae7e2d76ad"
+    },
+    {
+      "page": 16,
+      "url": "/question-media/oficiais/fuvest-2022-v/p16.webp",
+      "sha256": "7f471b1bcc2d04e170a872ad06534c36070621ae4826ffc1f040bc0ec317d54f"
+    },
+    {
+      "page": 17,
+      "url": "/question-media/oficiais/fuvest-2022-v/p17.webp",
+      "sha256": "879e31b132b604f9061429562fad1ede393e4606e7757ff4dfc50130011e4f2f"
+    },
+    {
+      "page": 18,
+      "url": "/question-media/oficiais/fuvest-2022-v/p18.webp",
+      "sha256": "44a0ff38b17651f9a987d7e83d9fe706372b5853b978dd579b559aaa632a1a38"
+    },
+    {
+      "page": 19,
+      "url": "/question-media/oficiais/fuvest-2022-v/p19.webp",
+      "sha256": "0db87e128273b545965c482c9b685745dd2f0018eb19105c1429b4e7ccf98939"
+    },
+    {
+      "page": 20,
+      "url": "/question-media/oficiais/fuvest-2022-v/p20.webp",
+      "sha256": "1e67b02e0e721903e250f556545d31120b0d94cef62270bedc3232198afbc4d9"
+    },
+    {
+      "page": 21,
+      "url": "/question-media/oficiais/fuvest-2022-v/p21.webp",
+      "sha256": "e9a0ce0bd192992d09643666d89de6de1443314d189f8bc49d3498aaa8946e28"
+    },
+    {
+      "page": 22,
+      "url": "/question-media/oficiais/fuvest-2022-v/p22.webp",
+      "sha256": "095ab0c326f207f64342e625c4ed165fa728c57e334208087fd54fa5821ce62e"
+    },
+    {
+      "page": 23,
+      "url": "/question-media/oficiais/fuvest-2022-v/p23.webp",
+      "sha256": "fa7d5b4d577918e2808f0ef66902ec3c8f7ed3e12b522e38c17e855e2993f999"
+    },
+    {
+      "page": 24,
+      "url": "/question-media/oficiais/fuvest-2022-v/p24.webp",
+      "sha256": "04f853dd8e73bd6ddbe2224feaa3ec0076eb046e4ae8335c4e8e2d894014377b"
+    },
+    {
+      "page": 25,
+      "url": "/question-media/oficiais/fuvest-2022-v/p25.webp",
+      "sha256": "1c53b57decb8e346656a07532b9ba50fde77223290ad173b09b0bb5d4dbb4285"
+    }
+  ],
+  "idPrefix": "fuvest_2022_v",
+  "sourceFile": "fuvest_2022_primeira_fase_tipo_V.pdf",
+  "totalQuestions": 90,
+  "firstNumber": 1,
+  "optionIds": "abcde",
+  "selectedNumbers": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90
+  ],
+  "answerKeyFormat": "fuvest",
+  "keyMarker": "1ª FASE - 12/12/2021",
+  "examSha256": "adf72b06ef0ec73b522185ce8c142a96895ab5d54405a39b03cffb8ee5120281",
+  "answerKeySha256": "366fdfb78ab349a964cf3dbd9a4df81773f816c696f6725485cc7140b11df64d",
+  "answerKeyTextSha256": "e0bcd708173d4c1a6b81d9a037f33668ec1b37808d454f591e05e611301fc79b",
+  "answerKeyTextFile": "gabaritos/FUVEST/fuvest-2022-v.txt",
+  "itemsFile": "scripts/data/fuvest-2022-v-expansao.json"
+}
