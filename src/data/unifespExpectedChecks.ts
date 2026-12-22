@@ -166,4 +166,85 @@ export const unifespExpectedChecks: Record<string, string[][]> = {
     ['Usa cos²θ = 1 – sen²θ.', 'Chega a sen θ + 1/sen θ.'],
     ['Mínimo em θ = 90°.', 'Valor 2.'],
   ],
+  // 2024
+  disc_unifesp_2024_q01: [
+    ['Produtores (autótrofos).', 'A energia vira calor, dissipa-se e não é reaproveitada.'],
+    ['PPL = 8.833 kcal/m²/ano.', 'Energia que sobra após a respiração dos produtores.', 'Fica armazenada na biomassa, disponível ao nível seguinte.'],
+  ],
+  disc_unifesp_2024_q02: [
+    ['Vírus.', 'Sem metabolismo próprio: depende da célula hospedeira para se reproduzir.'],
+    ['Transmissão pela picada da fêmea do Aedes infectada.', 'Vetor instalado em novas áreas.', 'Pessoas infectadas levam o vírus até onde há mosquito.'],
+  ],
+  disc_unifesp_2024_q03: [
+    ['Um códon.', 'Um códon determina um aminoácido, e só um aminoácido mudou.'],
+    ['Heterozigotos são mais resistentes à malária.', 'Seleção natural mantém o alelo: eles sobrevivem e se reproduzem mais.'],
+  ],
+  disc_unifesp_2024_q04: [
+    ['4 tipos de gametas.', '2ª lei de Mendel (segregação independente).'],
+    ['Giulia: AaDd.', 'Heitor: Aadd.', '3/16, incluindo a probabilidade de ser menina.'],
+  ],
+  disc_unifesp_2024_q05: [
+    ['Duas funções além do voo, como isolamento térmico e impermeabilização.'],
+    ['Só o fenótipo.', 'A dieta não altera o DNA; faltam os carotenoides que dão a cor.'],
+  ],
+  disc_unifesp_2024_q06: [
+    ['Nox +6.', 'Etapa 3.'],
+    ['CaWO₄ + 2 HCl → H₂WO₄ + CaCl₂.', '108 kg com rendimento total.', '144 kg com 75%.'],
+  ],
+  disc_unifesp_2024_q07: [
+    ['Dipolo induzido (forças de London).', 'Linear.'],
+    ['2 × 10⁻³ mol de CaCO₃.', '0,05 g de impurezas.'],
+  ],
+  disc_unifesp_2024_q08: [
+    ['C₆H₅COONa → C₆H₅COO⁻ + Na⁺.', 'O H⁺ consome OH⁻ e desloca o equilíbrio para a direita.', 'A concentração de ácido benzoico aumenta.'],
+    ['[OH⁻] = 1,0 × 10⁻⁵ mol/L.', 'pOH = 5.', 'pH = 9.'],
+  ],
+  disc_unifesp_2024_q09: [
+    ['Partícula beta.', '³⁵₁₆S → ³⁵₁₇Cl + ⁰₋₁β.'],
+    ['Isóbaros.', '4 meias-vidas.', '160 MBq.'],
+  ],
+  disc_unifesp_2024_q10: [
+    ['Éter.', '2 carbonos terciários.'],
+    ['16 pares.', 'Carbono assimétrico: o CH ligado ao oxigênio.'],
+  ],
+  disc_unifesp_2024_q11: [
+    ['40 N sobre a caixa.', 'Momentos em relação a O com T·sen 45º.', 'T = 100√2 N (cerca de 141 N).'],
+    ['40 N.', 'A força da barra (normal com atrito) equilibra o peso.'],
+  ],
+  disc_unifesp_2024_q12: [
+    ['7,5 × 10⁻⁵ m³/s.', '40 s.'],
+    ['Água cede 54.000 cal.', 'Cada cubo recebe 5.400 cal, com as três etapas.', '10 cubos.'],
+  ],
+  disc_unifesp_2024_q13: [
+    ['v = 2,0 × 10⁸ m/s.', 'i = 30º.'],
+    ['sen L = 2/3.', 'Incidência de 30º na face lateral.', 'sen r = 0,75.'],
+  ],
+  disc_unifesp_2024_q14: [
+    ['f₁ = 2 Hz.', 'y/x = 4.'],
+    ['f₂ = 2 Hz: a frequência não muda.', 'v₁/v₂ = √3.'],
+  ],
+  disc_unifesp_2024_q15: [
+    ['R_eq = 2R_B.', 'i = U/(2R_B).'],
+    ['Tórax: R_B/6.', 'Pernas em paralelo: R_B/4.', 'R_eq = 17R_B/12.'],
+  ],
+  disc_unifesp_2024_q16: [
+    ['15 m para 4 palmeiras.', '30 m para 5 palmeiras.'],
+    ['300 intervalos, sem volta no último grupo: 30 min.', '11 enchimentos: 11 min.', '41 min.'],
+  ],
+  disc_unifesp_2024_q17: [
+    ['V = (2, –2).'],
+    ['Iguala as distâncias e eleva ao quadrado.', 'x² + 2xy + y² – 16x + 16y + 64 = 0.'],
+  ],
+  disc_unifesp_2024_q18: [
+    ['VH = 3·tg θ.', 'V = 16·tg θ cm³.'],
+    ['Planificação com o quadrado e quatro triângulos.', 'Alturas das faces por Pitágoras.', 'Soma das cinco áreas em função de θ.'],
+  ],
+  disc_unifesp_2024_q19: [
+    ['Leia(12233) = 112223.', '213213.'],
+    ['resp = 3122.', 'respx = 433.', 'resultado = 1423.'],
+  ],
+  disc_unifesp_2024_q20: [
+    ['1.000 turistas.', '18%.'],
+    ['650 não italianos.', '28/65.'],
+  ],
 };
