@@ -36,7 +36,7 @@ describe('provas do banco', () => {
   });
 
   it('abre as objetivas identificadas da Unifesp como bloco, sem simular as demais etapas', () => {
-    assert.deepEqual(examPracticeEditions(bank, 'Unifesp'), [{ year: 2026, version: 'V1', count: 25, isComplete: false }, { year: 2025, version: 'V1', count: 25, isComplete: false }, { year: 2024, version: 'V1', count: 25, isComplete: false }, { year: 2023, version: 'V1', count: 25, isComplete: false }, { year: 2022, version: 'V1', count: 25, isComplete: false }]);
+    assert.deepEqual(examPracticeEditions(bank, 'Unifesp'), [{ year: 2026, version: 'V1', count: 25, isComplete: false }, { year: 2025, version: 'V1', count: 25, isComplete: false }, { year: 2024, version: 'V1', count: 25, isComplete: false }, { year: 2023, version: 'V1', count: 25, isComplete: false }, { year: 2022, version: 'V1', count: 25, isComplete: false }, { year: 2021, version: 'V1', count: 25, isComplete: false }]);
     const items = buildExam(bank, 'Unifesp', 2025, 'V1');
     assert.deepEqual(items.map((item) => item.examSource!.questionNumber), Array.from({ length: 25 }, (_, i) => i + 1));
     assert.deepEqual([...new Set(items.map((item) => item.subject))], ['Português', 'Inglês']);
