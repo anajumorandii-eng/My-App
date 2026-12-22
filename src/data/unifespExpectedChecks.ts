@@ -409,4 +409,247 @@ export const unifespExpectedChecks: Record<string, string[][]> = {
     ['Bases equiláteras.', '72√3 cm².'],
     ['Triângulo BQM retângulo em Q.', 'BQ = 2√73 cm.', '72√73 cm².'],
   ],
+  // 2021
+  disc_unifesp_2021_q01: [
+    ['Água do mar hipertônica.', 'Perde água por osmose e morre.'],
+    ['Cisto.', 'Trofozoítos lesam a parede do intestino e causam sangramento.'],
+  ],
+  disc_unifesp_2021_q02: [
+    ['Cílios.', 'Flagelo.'],
+    ['Sem os cílios, o embrião não avança e se implanta na tuba.', 'Injeção do espermatozoide no ovócito em fertilização in vitro.'],
+  ],
+  disc_unifesp_2021_q03: [
+    ['Ribossomo.', 'Medula óssea vermelha.'],
+    ['Curva 1.', 'Sem mitocôndrias: ATP por fermentação láctica, sem O₂.'],
+  ],
+  disc_unifesp_2021_q04: [
+    ['Comensalismo.', '2º nível trófico (consumidor primário).'],
+    ['O fogo mata os microrganismos do ciclo do nitrogênio.', 'Menos amônio e nitrato no solo.', 'Menos proteínas e ácidos nucleicos: a planta cresce menos.'],
+  ],
+  disc_unifesp_2021_q05: [
+    ['Iᴮi.', 'Talita é Rh positivo.'],
+    ['O sangue do pai.', 'Aline é A e tem anticorpos anti-B.'],
+  ],
+  disc_unifesp_2021_q06: [
+    ['Ligação iônica.', 'K⁺: 2, 8, 8.'],
+    ['39/74,5 = 52%.', '94/149 = 63%.'],
+  ],
+  disc_unifesp_2021_q07: [
+    ['116 nêutrons.', 'Elétrons livres.'],
+    ['¹⁹²₇₇Ir → ¹⁹²₇₈Pt + ⁰₋₁β.', 'Curva exponencial decrescente.', 'Cai à metade a cada 74 dias.'],
+  ],
+  disc_unifesp_2021_q08: [
+    ['Na⁺.', 'Cerca de 3,4 × 10⁻³ mol/L.'],
+    ['Cerca de 4,9 kg de água.', 'Cerca de –5,8 × 10³ kJ/mol.'],
+  ],
+  disc_unifesp_2021_q09: [
+    ['Kps = [Ca²⁺]·[C₂O₄²⁻].', 'Sulfato de cálcio.'],
+    ['Coeficientes 2, 3, 5, 1, 2, 10, 8.', '0,05 mol de CO₂.', '1,25 L.'],
+  ],
+  disc_unifesp_2021_q10: [
+    ['Ácido L-ascórbico.', 'D-glicose e L-sorbose.'],
+    ['D-glicose.', 'Assimétricos: o CH do anel e o CH–OH vizinho a ele.'],
+  ],
+  disc_unifesp_2021_q11: [
+    ['150 J.', '10 m/s.'],
+    ['0,4 s de subida.', '0,8 s no total.'],
+  ],
+  disc_unifesp_2021_q12: [
+    ['2 m/s².', '1.000 N.'],
+    ['Peso, normal e atrito com direção e sentido corretos.', '15.000 N.'],
+  ],
+  disc_unifesp_2021_q13: [
+    ['3.200 K.', '2.927 ºC.'],
+    ['Variação nula.', '400 J.'],
+  ],
+  disc_unifesp_2021_q14: [
+    ['2 × 10⁸ m/s.', 'n₂ = 2,0.'],
+    ['Menos refringente.', 'n₃/n₂ = 0,6.'],
+  ],
+  disc_unifesp_2021_q15: [
+    ['360 V.', '18 A.'],
+    ['Perpendicular ao plano, saindo dele.', '1,8 × 10⁻⁴ T.'],
+  ],
+  disc_unifesp_2021_q16: [
+    ['R$ 3.098,00.'],
+    ['70 internações.', '42 pacientes deixam a UTI.', 'R$ 869.400,00.'],
+  ],
+  disc_unifesp_2021_q17: [
+    ['CEF: 3.', 'J = (5, 15/8).', 'JIB: 375/128.'],
+    ['Centro (5/2, 1/10).', 'r = √30,26.'],
+  ],
+  disc_unifesp_2021_q18: [
+    ['2√3 – 2 cm.'],
+    ['n = 48 e n = 50.', 'Distância até r: 2/tg(180º/n).', '2/t – 2/x.'],
+  ],
+  disc_unifesp_2021_q19: [
+    ['k = 75.'],
+    ['10^(4,5) = 10⁴·√10.', '31.623.'],
+  ],
+  disc_unifesp_2021_q20: [
+    ['3/5.'],
+    ['C(n – k, m – k)/C(n, m).', 'm!(n – k)!/[n!(m – k)!].', '1 ≤ k ≤ m ≤ n, naturais.'],
+  ],
+  // 2020
+  disc_unifesp_bio_2020: [
+    ['Eutrofização.', 'Base: sargaço; meio: peixe; topo: ave.'],
+    ['Produtividade primária líquida.', 'É o que sobra depois da respiração da alga.'],
+  ],
+  disc_unifesp_2020_q02: [
+    ['GUCA.', 'RNA transportador (ou ribossômico).'],
+    ['Capacidade de originar qualquer tecido do corpo.', 'Células do próprio paciente evitam a rejeição.'],
+  ],
+  disc_unifesp_2020_q03: [
+    ['Fechados.', 'A entrada de CO₂ é interrompida ou reduzida.'],
+    ['Xilema.', 'O toco precisa de matéria orgânica e não faz fotossíntese.'],
+  ],
+  disc_unifesp_2020_q04: [
+    ['Neurônios.', 'Nervos motores (eferentes).'],
+    ['A medula é o centro do arco reflexo.', 'O sinal wireless só vai do cérebro para a perna.', 'A via sensitiva está interrompida pela lesão.'],
+  ],
+  disc_unifesp_2020_q05: [
+    ['Klebsiella.', 'Procarionte, sem carioteca.'],
+    ['Causa doença quando a defesa do organismo está baixa.', 'O antibiótico seleciona as bactérias com biofilme, que se reproduzem mais.'],
+  ],
+  disc_unifesp_2020_q06: [
+    ['Oxigênio.', 'Dióxido de carbono.'],
+    ['1 : 1 : 1 : 1.', '21 : 50.'],
+  ],
+  disc_unifesp_2020_q07: [
+    ['[H–O]⁻ Mg²⁺ [O–H]⁻.', 'Evaporação ou cristalização.'],
+    ['Mg(OH)₂ + H₂SO₄ → MgSO₄ + 2 H₂O.', '0,100 mol.', 'Cerca de 24,6 g.'],
+  ],
+  disc_unifesp_2020_q08: [
+    ['0,08% (m/V).', 'Cerca de 4,5 × 10⁻³ mol/L.'],
+    ['[H⁺] = 10⁻² mol/L.', 'Diluição de 10 vezes.', 'pH = 3.'],
+  ],
+  disc_unifesp_2020_q09: [
+    ['78 nêutrons.', '54 elétrons.'],
+    ['NaI(s) ⇌ Na⁺(aq) + I⁻(aq).', 'Equilíbrio dinâmico: dissolução e precipitação simultâneas.', 'Troca de íons radioativos e não radioativos entre sólido e solução.'],
+  ],
+  disc_unifesp_2020_q10: [
+    ['Álcool.', 'Carbono central, ligado a H, OH, CH₃ e COOH.'],
+    ['Éster e água como produtos.', 'Parte apolar grande dificulta a interação com a água.'],
+  ],
+  disc_unifesp_2020_q11: [
+    ['Δt = 50 s.', '170 m/s.'],
+    ['Conservação da quantidade de movimento.', '5.400 km/h.', '1.500 m/s.'],
+  ],
+  disc_unifesp_2020_q12: [
+    ['Peso para baixo; tração e empuxo para cima.', '0,80 kg.'],
+    ['Empuxo de 0,4 N.', 'Volume de 4 × 10⁻⁵ m³.', '2 × 10⁴ kg/m³.'],
+  ],
+  disc_unifesp_2020_q13: [
+    ['A imagem vai até C.', 'Razão igual a 4.'],
+    ['p′ = 4p.', 'R = 32 cm.', 'f = 16 cm.'],
+  ],
+  disc_unifesp_2020_q14: [
+    ['P para baixo.', 'Q com v = 0.', 'R para cima.', 'S com v = 0.'],
+    ['λ = 3,2 m.', '3,5 comprimentos de onda em 2 s.', '5,6 m/s.'],
+  ],
+  disc_unifesp_2020_q15: [
+    ['200 V.', '1.000 W.'],
+    ['5 A.', 'Força magnética igual ao peso.', '0,4 kg.'],
+  ],
+  disc_unifesp_2020_q16: [
+    ['México: 246.', 'Canadá: 286.', 'Canadá passa o México, e Argentina passa Cuba.'],
+    ['123, 141, 141, 157, 171.', 'Desvio padrão 24.'],
+  ],
+  disc_unifesp_2020_q17: [
+    ['Três segmentos e três arcos de raio 1 m.', '12 + 2π m.'],
+    ['BM = 6 m.', 'BA′ = 1,8 m.', '4,2 m.'],
+  ],
+  disc_unifesp_2020_q18: [
+    ['x·y = 1.591 e x – y = 6.', 'x = 43 e y = 37.'],
+    ['Desconta as 4 bolas dos cantos.', 'Diâmetro de 1/27 m.', 'Aresta de √3/81 m.'],
+  ],
+  disc_unifesp_2020_q19: [
+    ['11 encaixes em 36 pares.', '11/36.'],
+    ['225 sorteios possíveis.', '39 favoráveis.', '13/75.'],
+  ],
+  disc_unifesp_2020_q20: [
+    ['α = 60º.', 'β = 30º.', 'ε = 90º.'],
+    ['Raio 5.', 'Soma das áreas de ACD e BDE.', '75√3/4.'],
+  ],
+  // 2019
+  disc_unifesp_2019_q01: [
+    ['Vetor.', 'Picada do Aedes aegypti (ou da mãe para o feto).'],
+    ['Cita próstata, vesícula seminal ou glândula bulbouretral.', 'Função coerente com a glândula citada.'],
+  ],
+  disc_unifesp_2019_q02: [
+    ['O vírus só se multiplica em células vivas.', 'O embrião fornece essas células.'],
+    ['Vírus inativado, que não se multiplica.', 'Estimula a produção de anticorpos.', 'Forma células de memória.'],
+  ],
+  disc_unifesp_2019_q03: [
+    ['Angiospermas.', 'Fruto.'],
+    ['Uma adaptação morfológica do Cerrado.', 'Relação com a seca ou com o fogo.'],
+  ],
+  disc_unifesp_2019_q04: [
+    ['Estrógeno ou progesterona.', 'Não: não tem ovários.'],
+    ['Prolactina.', 'Sim: a hipófise existe nos dois sexos.'],
+  ],
+  disc_unifesp_2019_q05: [
+    ['Mesma espécie.', 'Os descendentes são férteis.'],
+    ['F1 toda heterozigota, com o mesmo genótipo.', 'Segregação dos alelos e genótipos variados na segunda safra.'],
+  ],
+  disc_unifesp_2019_q06: [
+    ['Ca(OH)₂: base.', 'CaCO₃: sal.'],
+    ['5,0 g de CaCO₃ liberam 2,2 g de CO₂.', '5,0 g de Ca(OH)₂ liberariam cerca de 1,2 g de água.'],
+  ],
+  disc_unifesp_2019_q07: [
+    ['Thomson.', 'Rutherford-Bohr.'],
+    ['I: os três modelos.', 'II: Rutherford-Bohr.'],
+  ],
+  disc_unifesp_2019_q08: [
+    ['Cátion, Na⁺.', 'K = 2, L = 8.', 'Oito elétrons na última camada.'],
+    ['900 g/L no xarope.', '100 g/L no refresco.', 'Cerca de 0,29 mol/L.'],
+  ],
+  disc_unifesp_2019_q09: [
+    ['Lipídios (triglicerídeos).', 'Reserva de energia.'],
+    ['Glicerol.', 'CH₃–(CH₂)₁₀–COO⁻Na⁺.'],
+  ],
+  disc_unifesp_2019_q10: [
+    ['Maior superfície de contato.', 'Enzima como catalisador.'],
+    ['Fenol.', 'Nox do oxigênio de 0 a –2: sofre redução.'],
+  ],
+  disc_unifesp_2019_q11: [
+    ['5 m em 1 s e 45 m em 3 s.', '40 m.'],
+    ['Queda em 3,7 s.', 'O grito é ouvido em 1,2 s.', '2,5 s.'],
+  ],
+  disc_unifesp_2019_q12: [
+    ['Tração como resultante centrípeta.', '8 N.'],
+    ['Velocidade cai à metade.', '2 J.'],
+  ],
+  disc_unifesp_2019_q13: [
+    ['120 s.', '38.400 J.'],
+    ['4,8 kg.', '1.600 J/(kg·ºC).'],
+  ],
+  disc_unifesp_2019_q14: [
+    ['p′ = 3,75 m.', '0,5 m.'],
+    ['Traseira a 21 m, com p′ = 3,5 m.', '0,25 m.'],
+  ],
+  disc_unifesp_2019_q15: [
+    ['S = ρL/R.', '3,5.'],
+    ['7,2 × 10¹⁰ Ω.', '1,125 × 10⁻⁹ W.'],
+  ],
+  disc_unifesp_2019_q16: [
+    ['27,2 cm.', '41.'],
+    ['c de 24,8 a 26,4 cm.', 'h de 1,60 a 1,70 m.', 'Retângulo cheio.'],
+  ],
+  disc_unifesp_2019_q17: [
+    ['Fator 3/4 a cada duas rodadas.', 'R$ 360,00.'],
+    ['1.000·(3/4)¹⁰.', 'log V = 1,75.', 'R$ 56,00.'],
+  ],
+  disc_unifesp_2019_q18: [
+    ['NS = 10 cm.', 'Altura de 14 cm.', '98 cm².'],
+    ['Triângulo de 50 cm².', 'r = 10 – 5√2 cm.', '50 – π(150 – 100√2) cm².'],
+  ],
+  disc_unifesp_2019_q19: [
+    ['Separa os casos B = 2 e B = 6.', '1/3.'],
+    ['AB e AC: 1/3 cada; BC: 0.', '2/9.'],
+  ],
+  disc_unifesp_2019_q20: [
+    ['10/AB = 1/12.', '120 cm.'],
+    ['AB = 200 cm.', '√40.100 = 10√401 cm.'],
+  ],
 };
