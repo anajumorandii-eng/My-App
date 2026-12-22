@@ -363389,7 +363389,7 @@
     "topicId": "fis_circuitos",
     "subject": "Física",
     "chapter": "Resistores",
-    "prompt": "Um componente eletrônico tem curva característica mostrada no gráfico a seguir:\n\n[Gráfico ddp (V) × corrente (A), de 0 a 2 A: a curva começa reta na origem, passando por ≈ 0,3 V em 0,5 A, e depois se curva, chegando a ≈ 0,65 V em 1 A, ≈ 0,8 V em 1,5 A e ≈ 0,92 V em 2 A.]\n\nA resistência elétrica do componente na região em que ele se comporta como um resistor ôhmico vale aproximadamente:",
+    "prompt": "Um componente eletrônico tem curva característica mostrada no gráfico a seguir:\n\n[Gráfico ddp (V) × corrente (A), de 0 a 2 A: a curva começa reta na origem, passando por ≈ 0,2 V em 0,25 A e ≈ 0,4 V em 0,5 A, e depois se curva, chegando a ≈ 0,65 V em 1 A, ≈ 0,8 V em 1,5 A e ≈ 0,92 V em 2 A.]\n\nA resistência elétrica do componente na região em que ele se comporta como um resistor ôhmico vale aproximadamente:",
     "options": [
       {
         "id": "a",
@@ -363435,7 +363435,7 @@
       "version": "V",
       "questionNumber": 55
     },
-    "explanation": "Gabarito oficial: C · FUVEST 2022 · V · questão 55.\n\nConceito e pré-requisitos\nR = U/i na parte reta.\n\nResolução por etapas\n1. Identificar dados: O componente é ôhmico onde a curva é reta: no início, perto da origem.\n2. Escolher a estratégia: Ali, em 0,5 A a ddp vale ≈ 0,3 V.\n3. Aplicar o conceito: R = 0,3/0,5 = 0,6 Ω (B).\n4. Justificar: Ler o ponto já na curva (1 A, 0,65 V) ou inverter a razão dá outras opções.\n5. Conferir: Alternativa B.\n\nPadrão de cobrança e pegadinha\nCalcular i/U em vez de U/i.\n\nRevisão ativa — responda sem consultar\n1. Onde a curva é reta?\n2. Quanto vale U em 0,5 A?\n\nTransferência — Exercício autoral: a resistência aumenta ou diminui acima de 1 A?\nCritérios de resposta:\n• Diminui: U/i em 2 A é ≈ 0,46 Ω.\n• A curva se achata."
+    "explanation": "Gabarito oficial: C · FUVEST 2022 · V · questão 55.\n\nConceito e pré-requisitos\nR = U/i na parte reta.\n\nResolução por etapas\n1. Identificar dados: O componente é ôhmico onde a curva é reta: no início, perto da origem.\n2. Escolher a estratégia: Ali, em 0,25 A a ddp vale ≈ 0,2 V, e em 0,5 A, ≈ 0,4 V.\n3. Aplicar o conceito: R = 0,4/0,5 = 0,8 Ω (C).\n4. Justificar: Ler o ponto já na parte curva (1 A, ≈ 0,65 V) dá ≈ 0,6 Ω; inverter a razão dá 1,25.\n5. Conferir: Alternativa C.\n\nPadrão de cobrança e pegadinha\nCalcular U/i num ponto fora do trecho reto.\n\nRevisão ativa — responda sem consultar\n1. Onde a curva é reta?\n2. Quanto vale U em 0,5 A?\n\nTransferência — Exercício autoral: a resistência aumenta ou diminui acima de 1 A?\nCritérios de resposta:\n• Diminui: U/i em 2 A é ≈ 0,46 Ω.\n• A curva se achata."
   },
   {
     "id": "fuvest_2022_v_q56",
