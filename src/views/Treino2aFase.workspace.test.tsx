@@ -279,3 +279,9 @@ it('abre a questão refeita mesmo com o armazenamento do navegador bloqueado', (
     expect(screen.getByRole('textbox', { name: 'Resposta do item A' })).toHaveValue('');
   } finally { blocked.mockRestore(); }
 });
+
+it('mostra a origem da questão mesmo quando ela não está marcada como incerta', () => {
+  render(<MemoryRouter initialEntries={['/treino-2a-fase?questao=disc_fuvest_2022_g06']}><Treino2aFase /></MemoryRouter>);
+  expect(screen.getByText('Sobre esta questão')).toBeInTheDocument();
+  expect(screen.getByText(/não traz as respostas esperadas pela banca/)).toBeInTheDocument();
+});
