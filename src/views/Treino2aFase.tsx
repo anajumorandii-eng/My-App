@@ -152,7 +152,7 @@ function DiscursiveTraining() {
   const isUnifesp = question?.board === 'Unifesp';
   // A Vunesp também não publica gabarito das discursivas da Unesp: a resposta é
   // do CRIVO, e a tela precisa dizer isso.
-  const respostaDoCrivo = isUnifesp || !!question?.id.startsWith('disc_unesp_2');
+  const respostaDoCrivo = isUnifesp || question?.board === 'Unesp / Vunesp';
   const answerItems = isUnifesp ? question?.subItems ?? [] : [];
   const canAnswerByItem = answerItems.length > 1;
   const answerByItem = canAnswerByItem && (itemDraft.enabled ?? !answer.trim());

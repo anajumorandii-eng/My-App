@@ -293,4 +293,149 @@ export const unespExpectedChecks: Record<string, string[][]> = {
     ['1.500 euros.', 'Chamou especialistas para verificar a origem.'],
     ['Raridade e qualidade.', 'Emprestou o quadro ao Prado.'],
   ],
+  // 2024
+  disc_unesp_2024_q01: [
+    ['Pintura rupestre.', 'Uma característica: pigmentos naturais, silhuetas ou naturalismo.'],
+    ['Pastoreio de bovinos.', 'Grupo que domesticava animais.'],
+  ],
+  disc_unesp_2024_q02: [
+    ['Dois motivos internos, como as revoluções inglesas, a tolerância religiosa ou as inovações agrícolas.'],
+    ['Dois motivos, como os Atos de Navegação, a marinha, o comércio colonial ou a estabilidade política.'],
+  ],
+  disc_unesp_2024_q03: [
+    ['Quarto poder, exclusivo do imperador.', 'Uso para trocar gabinetes, dissolver a Câmara e alternar partidos.'],
+    ['Duas incertezas da primeira década republicana.'],
+  ],
+  disc_unesp_2024_q04: [
+    ['Reaparição, com vida, dos filhos sequestrados.', 'Preconceito, menosprezo ou silêncio.'],
+    ['Ditaduras militares na região.', 'Derrota na Guerra das Malvinas.'],
+  ],
+  disc_unesp_geo_2024: [
+    ['Crescimento vegetativo.', 'Crescimento absoluto, com o saldo migratório.'],
+    ['População ativa proporcionalmente maior que a dependente.', 'Um desafio, como gerar empregos ou qualificar jovens.'],
+  ],
+  disc_unesp_2024_q06: [
+    ['Duas medidas do poder público.'],
+    ['Concentração da propriedade.', 'A valorização dos terrenos empurra os pobres para áreas de risco.'],
+  ],
+  disc_unesp_2024_q07: [
+    ['Duas entre relevo, clima, vegetação, solo e hidrografia.'],
+    ['Morros arredondados ou Mata Atlântica.', 'Uma causa de degradação.'],
+  ],
+  disc_unesp_2024_q08: [
+    ['Elétrica: fontes para gerar eletricidade.', 'Energética: todas as fontes de energia do país.'],
+    ['Rios volumosos em planaltos.', 'Investimento do Estado em grandes usinas.'],
+  ],
+  disc_unesp_2024_q09: [
+    ['Reflexão crítica sobre ideias comuns.', 'Confirmação pela argumentação.'],
+    ['Ética.', 'Agir por argumentos e com imparcialidade.'],
+  ],
+  disc_unesp_2024_q10: [
+    ['Democracia racial: suposta igualdade de oportunidades.', 'Pacto: acordo não declarado que mantém privilégios.'],
+    ['Mito: narrativa aceita sem demonstração racional.', 'Crença falsa que esconde o racismo.'],
+  ],
+  disc_unesp_2024_q11: [
+    ['Crítica à sociedade de consumo.', 'Escola de Frankfurt.'],
+    ['Sente-se livre, mas depende do mercado.', 'A publicidade dita o que é ser feliz.'],
+  ],
+  disc_unesp_2024_q12: [
+    ['Ceticismo: sem critério, suspende o juízo.', 'Empirismo: a experiência é o critério.'],
+    ['Epistemologia.', 'Aristóteles: começa nos sentidos.', 'Platão: Ideias, pela razão.'],
+  ],
+  disc_unesp_2024_q13: [
+    ['Bilateral.', 'Proteção ou outra função correta.'],
+    ['Músculo estriado esquelético.', 'Sem fluxo de íons não há despolarização.'],
+  ],
+  disc_unesp_2024_q14: [
+    ['Glomérulo ou corpúsculo renal.', 'Ureia.'],
+    ['O ADH diminui.', 'Menos reabsorção de água no ducto coletor.', 'A reabsorção de solutos continua.'],
+  ],
+  disc_unesp_2024_q15: [
+    ['Transcrição.', 'RNA mensageiro.'],
+    ['Óvulo.', 'União de ramo ou gema a uma planta enraizada.'],
+  ],
+  disc_unesp_2024_q16: [
+    ['Iônica.', '+5.'],
+    ['Coeficientes 3, 10, 6 e 5.', 'Cerca de 5,04 × 10³ t.'],
+  ],
+  disc_unesp_2024_q17: [
+    ['Vermelha para HNO₃.', 'Amarelo-esverdeada para KNO₃.'],
+    ['[OH⁻] = 10⁻⁴ mol/L.', 'Kb de cerca de 10⁻⁵.'],
+  ],
+  disc_unesp_2024_q18: [
+    ['C₁₀H₈.', 'Fenol.'],
+    ['1-naftilamina.', 'Naftaleno.'],
+  ],
+  disc_unesp_2024_q19: [
+    ['3,2 m.', '224 J.'],
+    ['Impulso da resultante igual a 56 N·s.', '182 N.'],
+  ],
+  disc_unesp_2024_q20: [
+    ['200 m/s.', '80.000 m.'],
+    ['λ = 3.000 m.', 'Não: 4.000 m é maior que 1.500 m.'],
+  ],
+  disc_unesp_fis_2024: [
+    ['2 × 10⁸.', 'Perda de elétrons.', 'Elétrons na eletrosfera e prótons no núcleo.'],
+    ['2,88 × 10⁻¹⁰ N.', '9 N/C.'],
+  ],
+  disc_unesp_2024_q22: [
+    ['Obtuso: 1/3.', 'Agudo: 5/12.'],
+    ['Só 90º e 120º servem.', '119/144.'],
+  ],
+  disc_unesp_2024_q23: [
+    ['x/12 = 6/(x – 1).', 'Raízes 9 e –8, com descarte da negativa.'],
+    ['AB = 2 cm.', 'Base de 66 cm².', '660 cm³.'],
+  ],
+  disc_unesp_2024_q24: [
+    ['(0, –√3).'],
+    ['Q = (5π/18, 2).', 'R = (4π/9, 0).', '–12/π.'],
+  ],
+  disc_unesp_2024_q25: [
+    ['Sentido figurado: desdizer-se.', 'Sentido literal: as palavras engolidas saem pelo corpo.'],
+    ['Minhas próprias palavras tiveram que ser engolidas por mim.'],
+  ],
+  disc_unesp_2024_q26: [
+    ['Inveja ou insatisfação.', 'Cada um vê no outro algo melhor.'],
+    ['Voz do narrador.', 'Um verso narrativo transcrito.'],
+  ],
+  disc_unesp_2024_q27: [
+    ['O desejo volta ao vaga-lume, onde começou.'],
+    ['Imortal, inquieto ou desmedida.', 'Prefixo de negação.'],
+  ],
+  disc_unesp_2024_q28: [
+    ['Parnasianismo.', 'Soneto, versos alexandrinos ou vocabulário raro.'],
+    ['Duas rimas entre palavras de classes diferentes.'],
+  ],
+  disc_unesp_2024_q29: [
+    ['Provérbio sobre pressa ou constância.', 'Contraste entre a lebre e o camaleão.'],
+    ['Respondia que chegaria a seu tempo.'],
+  ],
+  disc_unesp_2024_q30: [
+    ['Fábula.', 'Personificação dos animais.'],
+    ['Os antigos dizem que a lebre e o camaleão.', 'Outros papéis estão reservados à tartaruga.'],
+  ],
+  disc_unesp_2024_q31: [
+    ['Consumir para acompanhar os outros, sem satisfação.', 'Hamsters em esferas rotatórias.'],
+    ['Imagine uma corrida.', 'Imperativo dirigido ao leitor.'],
+  ],
+  disc_unesp_2024_q32: [
+    ['Intrincada: complexa ou equivalente.', 'Anseios: desejos ou equivalente.'],
+    ['A menos que ou equivalente, com o verbo na forma correta.'],
+  ],
+  disc_unesp_2024_q33: [
+    ['Reação de incômodo a figuras quase humanas.', 'Duas sensações citadas no texto.'],
+    ['Filme de animação e videogame.', 'Diferença entre quase humano e totalmente humano.'],
+  ],
+  disc_unesp_2024_q34: [
+    ['Úteis e atraentes.', 'Mal recebidas e menos usadas.'],
+    ['Traços exagerados, como olhos grandes.', 'Antipatia ou aversão por vilões.'],
+  ],
+  disc_unesp_2024_q35: [
+    ['Melhora a cognição e a neuroplasticidade ou retarda o declínio.', 'Evoca memórias e fortalece a identidade.'],
+    ['Sala mais silenciosa do mundo no Guinness.', 'O sistema nervoso se acalmou.'],
+  ],
+  disc_unesp_2024_q36: [
+    ['Entre som e silêncio.', 'Oposição.'],
+    ['Memórias traumáticas ou reações negativas.', 'Possível efeito na evolução da demência.'],
+  ],
 };
