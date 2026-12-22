@@ -376,4 +376,97 @@ export const fuvestCienciasExpectedChecks: Record<string, string[][]> = {
     ['Maior.', 'Justificativa: menos proteína consome menos Cu²⁺.'],
     ['2,5 × 10⁻⁴ mol de Cu²⁺.', '0,025 mol/L.'],
   ],
+  // 2022 — Biologia (critérios nossos: a banca não publicou os dela)
+  disc_fuvest_2022_b01: [
+    ['Seis pontos marcados nas posições corretas.', 'Reta de tendência crescente.'],
+    ['Primeira razão com dado da tabela (uso humano, população ou área protegida).', 'Segunda razão com dado da tabela.'],
+    ['Não é correto.', 'Primeira evidência com uso humano ou população (ex.: Pantanal).', 'Segunda evidência com uso humano ou população (ex.: Mata Atlântica).'],
+  ],
+  disc_fuvest_2022_b02: [
+    ['Núcleo com carioteca, organelas membranosas ou citoesqueleto.'],
+    ['Animais, fungos e plantas: monofiléticos.', 'Bactérias e protistas: não monofiléticos.'],
+    ['Dois pontos entre K, L e P.', 'Característica que depende da multicelularidade (tecidos, órgãos, sistemas).'],
+  ],
+  disc_fuvest_2022_b03: [
+    ['Medida de prevenção: água tratada, higiene, saneamento ou tratamento de infectados.'],
+    ['Parasitismo.', 'Justificativa: a giárdia se beneficia e o mamífero é prejudicado.'],
+    ['A absorção diminui, pela menor superfície de contato.', 'Exemplo do intestino delgado e exemplo do intestino grosso.'],
+  ],
+  disc_fuvest_2022_b04: [
+    ['Vento (anemocoria).'],
+    ['Etapa com células haploides: polinização ou floração.', 'Etapa com células diploides: planta adulta, sementes ou germinação.'],
+    ['Etapa ausente nas samambaias: polinização, frutificação ou sementes.', 'Significado evolutivo: independência da água, proteção ou dispersão do embrião.'],
+  ],
+  disc_fuvest_2022_b05: [
+    ['Detergente, óleo ou matéria orgânica.'],
+    ['Impacto à saúde, como doença respiratória ou cardiovascular.', 'Justificativa ligada aos poluentes do ar.'],
+    ['Medida que reduz a queima de combustíveis.', 'Justificativa: os veículos são a principal fonte de CO₂ no centro.'],
+  ],
+  disc_fuvest_2022_b06: [
+    ['Anelídeos, outro grupo de vertebrados ou cefalópodes.'],
+    ['A e E: coração; C: hemocele.', 'G: capilares das brânquias; I: capilares dos tecidos.'],
+    ['Insetos: traqueias levam o oxigênio direto às células.', 'Moluscos: dependem da hemolinfa, que circula devagar.'],
+  ],
+  // 2022 — Física
+  disc_fuvest_2022_f01: [
+    ['Para o interior da célula.', 'Justificativa: das cargas positivas para as negativas (maior para menor potencial).'],
+    ['E = U₀/d.', '1,25 × 10⁷ V/m.'],
+    ['F_e = 1,6 × 10⁻¹² N e F_g = 10⁻²⁹ N.', '1,6 × 10¹⁷.'],
+  ],
+  disc_fuvest_2022_f02: [
+    ['T = λ/v.', '5/3 s, cerca de 1,7 s.'],
+    ['Volumes deslocados iguais: A·h = (A/10)·d.', 'd = 10h.'],
+    ['Transformação isotérmica: P₀·L = P·(L − h).', 'P = P₀·L/(L − h).'],
+  ],
+  disc_fuvest_2022_f03: [
+    ['Azul.', 'Justificativa: menor comprimento de onda, maior frequência e energia.'],
+    ['Leitura do laranja: cerca de 600 nm.', '5 × 10¹⁴ Hz.'],
+    ['Energia do fóton: 1,5 eV.', '800 nm.'],
+  ],
+  disc_fuvest_2022_f04: [
+    ['Para baixo.', 'Justificativa: a velocidade para baixo ainda aumenta em módulo.'],
+    ['Velocidades de 3 m/s e 2 m/s.', '0,125 J.'],
+    ['Teorema do impulso ou aceleração média de 6 m/s².', '0,2 N.'],
+  ],
+  disc_fuvest_2022_f05: [
+    ['Peso para baixo e tração ao longo do fio.', 'Força elétrica horizontal, para a esquerda.'],
+    ['Força elétrica igual ao peso e distância L√2.', 'q²/m = 2gL²/k.'],
+    ['Deformação de 2 × 10⁻³ m.', '1 × 10⁻⁴ J.'],
+  ],
+  disc_fuvest_2022_f06: [
+    ['Diminui.', 'Justificativa: o volume específico cai entre 1 °C e 3 °C.'],
+    ['Leitura de 1,00016 a 9 °C.', 'Cerca de 11 cm.'],
+    ['Massa de 7 × 10⁸ g por m².', 'Cerca de 5,9 × 10⁹ J/m².'],
+  ],
+  // 2022 — Química
+  disc_fuvest_2022_q01: [
+    ['B e D.'],
+    ['Sim, estão descafeinados.', 'Perderam também os compostos de sabor e aroma.'],
+    ['Maior temperatura, maior eficiência.', 'Justificativa: a solubilidade aumenta com a temperatura.'],
+  ],
+  disc_fuvest_2022_q02: [
+    ['Reta horizontal abaixo da de T₁.'],
+    ['Curva mais lenta, abaixo da curva com Ni.', 'O catalisador diminui a energia de ativação.'],
+    ['CO₂ + 4 H₂ ⇌ CH₄ + 2 H₂O.', 'Pouco CO₂ na atmosfera da Terra: equilíbrio deslocado para os reagentes.'],
+  ],
+  disc_fuvest_2022_q03: [
+    ['Enxofre central com par livre, ligado aos dois oxigênios.'],
+    ['SO₃ + H₂O → H₂SO₄.', 'H₂SO₄ + CaCO₃ → CaSO₄ + H₂O + CO₂.'],
+    ['3,2 × 10⁴ kg de enxofre por dia.', '5,6 × 10⁴ kg de CaO.'],
+  ],
+  disc_fuvest_2022_q04: [
+    ['A cadeia apolar do etanol é menor.'],
+    ['Primeiro álcool isômero correto.', 'Segundo álcool isômero correto.'],
+    ['Éter dietílico: 34,6 °C; 1-butanol: 117 °C.', 'Justificativa: ligações de hidrogênio entre as moléculas do álcool.'],
+  ],
+  disc_fuvest_2022_q05: [
+    ['Cátodo.', 'Justificativa: recebe elétrons e não se oxida.'],
+    ['Zinco.', 'Polo negativo.'],
+    ['Cerca de 4065 mol de gás e 167 mol de etano.', '5 kg.'],
+  ],
+  disc_fuvest_2022_q06: [
+    ['Podem estar abaixo do limite de detecção.'],
+    ['Não.', 'Justificativa: não há ligação dupla entre carbonos.'],
+    ['0,002 g de sódio por g.', 'Não seria detectado: fica abaixo de 0,03 g por g.'],
+  ],
 };
