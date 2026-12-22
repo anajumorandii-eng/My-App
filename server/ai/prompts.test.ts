@@ -296,7 +296,7 @@ test('guia combinado pede conexões, limites por tópico e palavras de comando s
   assert.doesNotMatch(prompt, /Domínio atual estimado/);
 });
 
-test('feedback discursivo pede nota estimada na escala da banca: 0 a 4 na Famerp, 0 a 5 na Fuvest', () => {
+test('feedback discursivo pede nota estimada na escala da banca: 0 a 4 na Famerp e na Unicamp, 0 a 5 na Fuvest', () => {
   const build = (board: string) => buildAiPrompt('discursive-feedback', validateAiPayload('discursive-feedback', {
     board, subject: 'Física', prompt: 'Calcule.', modelAnswer: ['Ponto'], studentAnswer: 'Resposta.',
   }));
@@ -304,14 +304,15 @@ test('feedback discursivo pede nota estimada na escala da banca: 0 a 4 na Famerp
   assert.match(famerp, /vale de 0 a 4 pontos/);
   assert.match(famerp, /nota item por item/);
   assert.match(famerp, /\*\*Nota estimada: X de 4\*\*/);
+  assert.match(build('Unicamp / Comvest'), /vale de 0 a 4 pontos/);
   const fuvest = build('Fuvest');
   assert.match(fuvest, /vale de 0 a 5 pontos/);
   assert.match(fuvest, /\*\*Nota estimada: X de 5\*\*/);
   assert.doesNotMatch(fuvest, /0 a 4 pontos/);
   // Sem escala confirmada, a nota sai em percentual, sem inventar a da banca.
-  const unicamp = build('Unicamp / Comvest');
-  assert.match(unicamp, /percentual dos pontos esperados/);
-  assert.match(unicamp, /\*\*Nota estimada: X%\*\*/);
+  const unesp = build('Unesp / Vunesp');
+  assert.match(unesp, /percentual dos pontos esperados/);
+  assert.match(unesp, /\*\*Nota estimada: X%\*\*/);
 });
 
 test('com a lista do corretor, a correção pede a marcação de cada critério em JSON', () => {

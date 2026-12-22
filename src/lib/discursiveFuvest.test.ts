@@ -55,8 +55,9 @@ it('a lista do corretor da Fuvest cobre exatamente os cadernos transcritos', () 
   assert.deepEqual(Object.keys(fuvestExpectedChecks).sort(), cadernos.flatMap(([, ids]) => [...ids]).sort());
 });
 
-it('escala da nota por banca: Famerp 4, Fuvest 5, e nenhuma inventada para as outras', () => {
+it('escala da nota por banca: Famerp e Unicamp 4, Fuvest 5, e nenhuma inventada para as outras', () => {
   assert.equal(discursiveMaxScore('Famerp'), 4);
   assert.equal(discursiveMaxScore('Fuvest'), 5);
-  assert.equal(discursiveMaxScore('Unicamp / Comvest'), null);
+  assert.equal(discursiveMaxScore('Unicamp / Comvest'), 4);
+  assert.equal(discursiveMaxScore('Unesp / Vunesp'), null);
 });
