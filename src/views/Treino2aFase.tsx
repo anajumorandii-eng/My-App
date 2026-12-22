@@ -150,6 +150,9 @@ function DiscursiveTraining() {
     itemDraftScope(question?.id), { responses: {} }, isItemAnswerDraft,
   );
   const isUnifesp = question?.board === 'Unifesp';
+  // A Vunesp também não publica gabarito das discursivas da Unesp: a resposta é
+  // do CRIVO, e a tela precisa dizer isso.
+  const respostaDoCrivo = isUnifesp || !!question?.id.startsWith('disc_unesp_2');
   const answerItems = isUnifesp ? question?.subItems ?? [] : [];
   const canAnswerByItem = answerItems.length > 1;
   const answerByItem = canAnswerByItem && (itemDraft.enabled ?? !answer.trim());
@@ -488,7 +491,7 @@ function DiscursiveTraining() {
                 <p>{question.note}</p>
               </div>
             )}
-            {isUnifesp && question.sourceUrl && <p className="mt-3 text-xs text-[var(--dim)]">
+            {question.sourceUrl && <p className="mt-3 text-xs text-[var(--dim)]">
               <a className="underline underline-offset-2 focus-visible:outline focus-visible:outline-2" href={question.sourceUrl} target="_blank" rel="noreferrer">Consultar fonte da questão</a>
             </p>}
           </div>
@@ -613,13 +616,13 @@ function DiscursiveTraining() {
               className="w-full flex items-center justify-center py-2.5 border border-[var(--primary)] subject-text rounded-xl text-xs font-semibold hover:bg-[var(--surface2)] transition-colors"
             >
               <Eye className="w-4 h-4 mr-2" />
-              {isUnifesp ? 'Revelar resposta-modelo' : 'Revelar gabarito comentado'}
+              {respostaDoCrivo ? 'Revelar resposta-modelo' : 'Revelar gabarito comentado'}
             </button>
           ) : (
             <div className="space-y-4">
               <div className="p-4 rounded-xl border border-emerald-500/30 bg-emerald-500/10 text-xs leading-relaxed text-[var(--text)]">
-                <p className="font-semibold text-emerald-800 dark:text-emerald-300 mb-2">{isUnifesp ? 'Resposta-modelo do CRIVO' : checks ? 'Resposta esperada' : 'Pontos esperados na resposta'}</p>
-                {isUnifesp && <p className="mb-2 text-[var(--dim)]">Referência de estudo elaborada pelo CRIVO. O gabarito oficial e os critérios da banca são fontes distintas.</p>}
+                <p className="font-semibold text-emerald-800 dark:text-emerald-300 mb-2">{respostaDoCrivo ? 'Resposta-modelo do CRIVO' : checks ? 'Resposta esperada' : 'Pontos esperados na resposta'}</p>
+                {respostaDoCrivo && <p className="mb-2 text-[var(--dim)]">Referência de estudo elaborada pelo CRIVO. O gabarito oficial e os critérios da banca são fontes distintas.</p>}
                 <ul className="space-y-1.5">
                   {question.modelAnswer.map((m, i) => (
                     <li key={i} className="flex items-start">
