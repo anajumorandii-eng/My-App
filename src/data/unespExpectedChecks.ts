@@ -583,4 +583,149 @@ export const unespExpectedChecks: Record<string, string[][]> = {
     ['Compra casa deteriorada, reforma e revende a casal de classe média.', 'Atrai outros compradores e aquece o mercado.'],
     ['Não.', 'Eles só interessam por desvalorizar outros imóveis e manter o ciclo.'],
   ],
+  // 2019
+  disc_unesp_2019_q01: [
+    ['Duas referências, como Helena, sereias ou Penélope.'],
+    ['Duas características, como submissão, função reprodutora ou vida doméstica.', 'Trecho da canção citado para cada uma.'],
+  ],
+  disc_unesp_2019_q02: [
+    ['Início da República, governo Floriano.', 'Uma dificuldade, como Revolução Federalista, Revolta da Armada ou crise do Encilhamento.'],
+    ['Elemento dramático, como corpo esquartejado ou sangue.', 'Elemento de mártir, como semelhança com Cristo ou crucifixo.'],
+  ],
+  disc_unesp_2019_q03: [
+    ['Duas características, como intervenção do Estado, obras públicas ou direitos sociais.'],
+    ['O crescimento econômico também favorece liberdade, tolerância, justiça e democracia.', 'Explicação do vínculo entre melhora de vida e valores democráticos.'],
+  ],
+  disc_unesp_2019_q04: [
+    ['AI-5, de 1968, na ditadura militar.', 'Poderes de exceção, como fechar o Congresso e suspender direitos.'],
+    ['Dois artigos justificados pelo contexto da ditadura.'],
+  ],
+  disc_unesp_2019_q05: [
+    ['Avanço de transportes e comunicações.', 'Encurtamento de distâncias e tempo na produção, no comércio e nas finanças.'],
+    ['Duas críticas ambientais, como esgotamento de recursos, emissões ou lixo.'],
+  ],
+  disc_unesp_2019_q06: [
+    ['Sementes tradicionais, selecionadas por agricultores, sem laboratório.', 'Agricultores familiares, indígenas ou quilombolas.'],
+    ['Dois motivos, como produtividade, resistência ou uniformidade.'],
+  ],
+  disc_unesp_2019_q07: [
+    ['Litosfera: camada externa rígida, dividida em placas.', 'Astenosfera: camada plástica do manto abaixo dela.'],
+    ['Material quente sobe, esfria e desce, em ciclos.', 'Movimento das placas, com terremotos e vulcanismo.'],
+  ],
+  disc_unesp_2019_q08: [
+    ['Uma consequência, como morte de animais ou microplásticos na cadeia alimentar.', 'China.'],
+    ['Correntes marítimas.', 'Ventos.'],
+  ],
+  disc_unesp_2019_q09: [
+    ['Defesa da razão, da tolerância e da justiça contra o fanatismo.', 'Dogma é aceito sem exame nem prova.'],
+    ['Pascal vê na religião verdades necessárias e cura; Voltaire a critica.', 'Reflete sobre Deus e salvação e defende a fé cristã.'],
+  ],
+  disc_unesp_2019_q10: [
+    ['A razão impulsiona o progresso e a melhoria da vida.', 'A ciência melhora a vida e também serve à destruição.'],
+    ['Duas guerras mundiais abalaram a crença no progresso.', 'O avanço acumula ruínas, vítimas e opressão.'],
+  ],
+  disc_unesp_2019_q11: [
+    ['Razão igual em todos os seres humanos.', 'Matemática como modelo de evidência e dedução.'],
+    ['A vontade inconsciente comanda a razão.', 'Descartes: consciência como fundamento; Schopenhauer: só superfície.'],
+  ],
+  disc_unesp_2019_q12: [
+    ['Heliocentrismo.', 'Saber privado do mago contra investigação testável.'],
+    ['Autonomia da ciência em relação à fé.', 'O experimento testa e corrige as teses, sem depender de autoridade.'],
+  ],
+  disc_unesp_2019_q13: [
+    ['Esporulação, por zoósporos.', 'Reservatório que dissemina o fungo sem adoecer.'],
+    ['Umidade.', 'Prejuízo à respiração cutânea e à troca de água e sais.'],
+  ],
+  disc_unesp_2019_q14: [
+    ['Bactérias.', 'Enzimas de restrição.'],
+    ['Transcrição ocorre no núcleo.', 'O RNA é traduzido no antígeno que ativa a defesa.'],
+  ],
+  disc_unesp_2019_q15: [
+    ['Órgãos homólogos.', 'Mesma origem com formas e funções diferentes em ambientes diferentes.'],
+    ['Isolamento geográfico e fim do fluxo gênico.', 'Seleção natural na água doce até o isolamento reprodutivo.'],
+  ],
+  disc_unesp_2019_q16: [
+    ['Um átomo de cada elemento formando a amônia de Dalton.', 'N₂ + 3 H₂ → 2 NH₃.'],
+    ['Razões 4,2 e cerca de 4,67.', 'Diferença de cerca de 10%.'],
+  ],
+  disc_unesp_2019_q17: [
+    ['1,0 × 10⁻³ mg por U.I.', 'Um carbono quiral, como o ligado ao OH.'],
+    ['Álcool.', 'Cadeia carbônica extensa e apolar predomina sobre o OH.'],
+  ],
+  disc_unesp_2019_q18: [
+    ['Diminui com o aumento da temperatura.', 'Diminui com o aumento da altitude.'],
+    ['Concentração de 3,0 × 10⁻⁴ mol/L e pressão parcial de 0,21 atm.', 'K_H de cerca de 1,4 × 10⁻³ mol/(L·atm).'],
+  ],
+  disc_unesp_2019_q19: [
+    ['Tração igual a mg cos 60º.', '3 N.'],
+    ['Altura de 0,20 m e conservação da energia.', '2 m/s.'],
+  ],
+  disc_unesp_2019_q20: [
+    ['Comprimento de onda de 2,4 m e velocidade de 12 m/s.', '5 Hz.'],
+    ['Nova tração de 2 N.', 'Empuxo de 16 N.'],
+  ],
+  disc_unesp_2019_q21: [
+    ['200 N/C.'],
+    ['Velocidade de 4 × 10⁵ m/s.', 'Raio de 0,2 m.'],
+  ],
+  disc_unesp_2019_q22: [
+    ['Lados de 2√3 cm.', 'Perímetro de 8√3 cm.'],
+    ['S = 9/sen α.', 'Área mínima de 9 cm², com α = 90º.'],
+  ],
+  disc_unesp_2019_q23: [
+    ['f(x) = 3·(3/4)ˣ.', 'Ponto (0, 3).'],
+    ['g(x) = −2 − 2·3ˣ.', 'Assíntota y = −2.'],
+  ],
+  disc_unesp_2019_q24: [
+    ['385 tipos.', '50 centavos.'],
+    ['Separação dos casos pelos sabores comuns, morango e framboesa.', '130 tipos.'],
+  ],
+  disc_unesp_2019_q25: [
+    ['Vela, flor ou relógio, com justificativa ligada à passagem do tempo.'],
+    ['Barroco.', 'Brevidade da vida e consciência da morte.'],
+  ],
+  disc_unesp_2019_q26: [
+    ['Falta de subjetividade ou de eu lírico que expresse emoções.'],
+    ['Três elementos, como personagem, espaço, tempo e sequência de ações.'],
+  ],
+  disc_unesp_2019_q27: [
+    ['Pobreza, exclusão ou anonimato da personagem.'],
+    ['Dois elementos, como objetividade, 3ª pessoa ou dados de quem, quando e onde.'],
+  ],
+  disc_unesp_2019_q28: [
+    ['O verso em que ele chegou no bar.', 'Correção: chegou ao bar.'],
+    ['Temática: cotidiano e personagem popular.', 'Formal: versos livres, sem rima ou linguagem coloquial.'],
+  ],
+  disc_unesp_2019_q29: [
+    ['Poeta: a transitoriedade desvaloriza o belo.', 'Freud: a transitoriedade aumenta o valor do belo.'],
+    ['A outra, à rebelião contra o fato constatado.', 'Verbo conduzir (conduz).'],
+  ],
+  disc_unesp_2019_q30: [
+    ['Lhe: o jovem poeta.', 'Lhes: rosto e corpo humanos.'],
+    ['O pensamento de que toda aquela beleza estava condenada à extinção o incomodava.'],
+  ],
+  disc_unesp_2019_q31: [
+    ['Oposição entre proteção familiar e luta no internato.', 'Apoio no texto, como estufa de carinho.'],
+    ['A expressão suaviza um passado que também teve incertezas e decepções.'],
+  ],
+  disc_unesp_2019_q32: [
+    ['Houvesse: a mesma incerteza de hoje.', 'Viesse: a enfiada das decepções que nos ultrajam.'],
+    ['Meu pai disse-me que eu iria (ou ia) encontrar o mundo.'],
+  ],
+  disc_unesp_2019_q33: [
+    ['Monstros fascinavam na Idade Média e fascinam hoje.', 'Explorar o papel social dos monstros medievais.'],
+    ['Grupos marginalizados.', 'Aumento da exclusão desses grupos.'],
+  ],
+  disc_unesp_2019_q34: [
+    ['Função ornamental, de entretenimento ou contemplação.', 'Maravilhamento e admiração.'],
+    ['Wonders, ou Aliens com justificativa.', 'Beleza estranha e assustadora, ou mulher como grupo marginalizado.'],
+  ],
+  disc_unesp_2019_q35: [
+    ['Dois entre Godzilla, zumbis e vampiros.'],
+    ['Repulsa ou nojo.', 'Partes do rosto fora do lugar nos dois monstros.'],
+  ],
+  disc_unesp_2019_q36: [
+    ['Do século IX ao XVI.', 'Cerca de 70 obras.'],
+    ['Grupos da seção Aliens, como judeus e muçulmanos.', 'Vistos como de fora ou fora do padrão da época.'],
+  ],
 };
