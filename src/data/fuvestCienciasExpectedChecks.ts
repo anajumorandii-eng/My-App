@@ -207,7 +207,7 @@ export const fuvestCienciasExpectedChecks: Record<string, string[][]> = {
     ['Toxoplasma.', 'Um sintoma da toxoplasmose (febre, dores, fadiga, gânglios inchados, alteração visual, convulsões).'],
   ],
   disc_fuvest_2024_b04: [
-    ['Característica dos insetos: três pares de pernas, corpo em cabeça, tórax e abdômen, ou um par de antenas.'],
+    ['Característica dos insetos: três pares de pernas, corpo em cabeça, tórax e abdômen, ou asas.'],
     ['Autossômica dominante.', 'Justificativa: só o homozigoto para a mutação não sente o cheiro.'],
     ['No DNA.', 'Adenina trocada por guanina (U por C no RNAm).'],
   ],

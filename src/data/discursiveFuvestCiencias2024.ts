@@ -94,7 +94,7 @@ export const fuvestCiencias2024Discursive: DiscursiveQuestion[] = [
       { letter: 'c', prompt: 'Em que molécula ocorrem as mutações que repercutem em alteração na estrutura de proteínas? Qual foi o nucleotídeo substituído que gerou a mutação?' },
     ],
     modelAnswer: [
-      'Item a: três pares de pernas (seis patas). Entre os artrópodes atuais, também valem para os insetos o corpo dividido em cabeça, tórax e abdômen e o par único de antenas.',
+      'Item a: três pares de pernas (seis patas). Também valem o corpo dividido em cabeça, tórax e abdômen e a presença de asas. Prefira essas: a banca aceitou também "um par de antenas", mas centopeias e piolhos-de-cobra têm um par, então não é exclusivo dos insetos.',
       'Item b: autossômico dominante. O gene fica no cromossomo 6, que é um autossomo, e só perde a habilidade quem tem a mutação nos dois alelos. Basta um alelo normal para sentir o cheiro.',
       'Item c: no DNA. Comparando os códons, muda só a primeira base do RNAm: UC_ (serina) vira CC_ (prolina), isto é, U por C. Na fita molde do DNA, a adenina (A) que correspondia ao U foi substituída por guanina (G).',
     ],
