@@ -10,15 +10,16 @@ const REGROUPED = new Set(['disc_unifesp_qui_2025_trilinoleina', 'disc_unifesp_b
 export const itemDraftScope = (id: string | undefined) =>
   `discursiva:${id}:item-answers${id && REGROUPED.has(id) ? ':caderno' : ''}`;
 
-type DraftStorage = Pick<Storage, 'getItem' | 'setItem'>;
-
 const keyOf = (uid: string, scope: string) =>
   `crivo_study_draft_v1:${encodeURIComponent(uid)}:${encodeURIComponent(scope)}`;
 
 /** O rascunho antigo continua gravado; a migração só acontece uma vez. */
-export function migrateRegroupedDraft(storage: DraftStorage, uid: string, id: string | undefined) {
+export function migrateRegroupedDraft(uid: string, id: string | undefined) {
   if (!id || !REGROUPED.has(id)) return;
   try {
+    // Com o armazenamento bloqueado, só ler `localStorage` já lança: por isso
+    // a leitura fica aqui dentro, e não em quem chama.
+    const storage = localStorage;
     const newKey = keyOf(uid, itemDraftScope(id));
     if (storage.getItem(newKey) !== null) return;
     const old = JSON.parse(storage.getItem(keyOf(uid, `discursiva:${id}:item-answers`)) ?? 'null');

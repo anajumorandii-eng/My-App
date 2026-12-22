@@ -144,7 +144,7 @@ function DiscursiveTraining() {
   useAmbienteDaTela(ambiente);
 
   // Antes dos dois rascunhos, que leem o armazenamento na renderização.
-  useMemo(() => migrateRegroupedDraft(localStorage, user?.uid ?? 'guest', question?.id), [user?.uid, question?.id]);
+  useMemo(() => migrateRegroupedDraft(user?.uid ?? 'guest', question?.id), [user?.uid, question?.id]);
   const [answer, setAnswer, answerStatus] = useStudyDraft(`discursiva:${question?.id}:answer`, '', isText);
   const [itemDraft, setItemDraft, itemDraftStatus] = useStudyDraft<ItemAnswerDraft>(
     itemDraftScope(question?.id), { responses: {} }, isItemAnswerDraft,
