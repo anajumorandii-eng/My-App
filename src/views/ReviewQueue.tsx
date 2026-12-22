@@ -154,7 +154,7 @@ export default function ReviewQueue() {
         Banca da revisão
         <select value={board} onChange={(event) => setBoard(event.target.value)} className="rounded-lg border border-[var(--line)] bg-[var(--surface)] p-2 text-[var(--text)]">
           <option value="">Comparar bancas</option>
-          {['Fuvest', 'Unicamp / Comvest', 'Unesp / Vunesp', 'Famerp', 'Unifesp', 'ENEM / Inep'].map((name) => <option key={name} value={name}>{name}</option>)}
+          {['Fuvest', 'Unicamp / Comvest', 'Unesp / Vunesp', 'Famerp', 'Unifesp', 'UFJF / PISM', 'ENEM / Inep'].map((name) => <option key={name} value={name}>{name}</option>)}
         </select>
       </label>
 
