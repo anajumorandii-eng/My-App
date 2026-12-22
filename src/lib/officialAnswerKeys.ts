@@ -40,7 +40,9 @@ export function readOfficialAnswerKey(text: string, source: OfficialBatchSource)
       // As versões e a ordem das colunas saem do cabeçalho do próprio
       // gabarito: a Fuvest 2026 tem V1 a V4; a 2024 tem cinco provas
       // (V, K, Q, X, Z). Supor quatro colunas fixas leria a prova K como V2.
-      const header = text.split('\n').map(line => [...line.matchAll(/PROVA\s+([A-Z]\d?)\b/g)].map(m => m[1]))
+      // A 2020 escreve "Prova V" em caixa mista; a letra da versão continua
+      // maiúscula, então só a palavra "prova" ignora caixa.
+      const header = text.split('\n').map(line => [...line.matchAll(/\b[Pp][Rr][Oo][Vv][Aa]\s+([A-Z]\d?)\b/g)].map(m => m[1]))
         .find(versions => versions.length >= 2);
       const column = header?.indexOf(source.version) ?? -1;
       if (source.board !== 'FUVEST' || !/^[A-Z]\d?$/.test(source.version) || source.firstNumber !== 1 || source.totalQuestions !== 90 ||
