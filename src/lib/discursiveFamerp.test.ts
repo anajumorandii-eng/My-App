@@ -6,9 +6,12 @@ import { famerp2025Discursive } from '../data/discursiveFamerp2025.ts';
 import { famerp2024Discursive } from '../data/discursiveFamerp2024.ts';
 import { famerp2023Discursive } from '../data/discursiveFamerp2023.ts';
 import { famerp2022Discursive } from '../data/discursiveFamerp2022.ts';
+import { famerp2021Discursive } from '../data/discursiveFamerp2021.ts';
+import { famerp2020Discursive } from '../data/discursiveFamerp2020.ts';
+import { famerp2019Discursive } from '../data/discursiveFamerp2019.ts';
 import { discursiveQuestions } from '../data/discursiveQuestions.ts';
 
-for (const [ano, banco] of [[2026, famerp2026Discursive], [2025, famerp2025Discursive], [2024, famerp2024Discursive], [2023, famerp2023Discursive], [2022, famerp2022Discursive]] as const)
+for (const [ano, banco] of [[2026, famerp2026Discursive], [2025, famerp2025Discursive], [2024, famerp2024Discursive], [2023, famerp2023Discursive], [2022, famerp2022Discursive], [2021, famerp2021Discursive], [2020, famerp2020Discursive], [2019, famerp2019Discursive]] as const)
 describe(`discursivas Famerp ${ano}`, () => {
   const famerp2026Discursive = banco;
   it('traz as 20 questões, numeradas e no banco do Treino de 2ª Fase', () => {
@@ -31,7 +34,7 @@ describe(`discursivas Famerp ${ano}`, () => {
 
 it('cada discursiva da Famerp tem a lista do que o corretor confere, um bloco por item', async () => {
   const { famerpExpectedChecks } = await import('../data/famerpExpectedChecks.ts');
-  const todas = [famerp2026Discursive, famerp2025Discursive, famerp2024Discursive, famerp2023Discursive, famerp2022Discursive].flat();
+  const todas = [famerp2026Discursive, famerp2025Discursive, famerp2024Discursive, famerp2023Discursive, famerp2022Discursive, famerp2021Discursive, famerp2020Discursive, famerp2019Discursive].flat();
   assert.deepEqual(Object.keys(famerpExpectedChecks).sort(), todas.map((q) => q.id).sort());
   for (const q of todas) {
     const checks = famerpExpectedChecks[q.id];

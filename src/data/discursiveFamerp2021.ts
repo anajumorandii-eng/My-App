@@ -1,0 +1,358 @@
+// Famerp 2021, 2º dia: as 20 discursivas do caderno oficial, com respostas-modelo escritas e calculadas do zero. Mesmo critério de discursiveFamerp2026.ts.
+import type { DiscursiveQuestion } from '../types';
+import { mediaUrl } from '../lib/mediaBase';
+
+const SRC = 'https://www.curso-objetivo.br/vestibular/resolucao-comentada/famerp/2021/2dia/famerp2021_2dia_prova.pdf';
+const fig = (n: number, alt: string) => [{ url: mediaUrl(`/question-media/discursivas/famerp-2021/q${String(n).padStart(2, '0')}.webp`), alt }];
+const base = { board: 'Famerp', year: 2021, sourceUrl: SRC } as const;
+
+export const famerp2021Discursive: DiscursiveQuestion[] = [
+  {
+    ...base,
+    id: 'disc_famerp_2021_q01',
+    topicId: 'bio_fisio_animal',
+    subject: 'Biologia',
+    topic: 'Leite materno: imunidade passiva e controle hormonal',
+    prompt: 'Em primeiro de agosto comemora-se o Dia Mundial da Amamentação, data que tem como finalidade promover o aleitamento materno e a criação de bancos de leite. O leite materno contém substâncias que nutrem o bebê e garantem a imunidade passiva, protegendo-o temporariamente contra agentes patogênicos.',
+    subItems: [
+      { letter: 'a', prompt: 'Qual componente mineral presente no leite materno é importante para a formação dos ossos do bebê? Cite o componente proteico que atua na imunidade passiva do bebê.' },
+      { letter: 'b', prompt: 'A produção e a liberação de leite materno dependem da sucção efetuada pelo bebê. Explique como a sucção do mamilo pelo bebê aumenta a produção e a liberação de leite. Cite os hormônios relacionados a esses fenômenos.' },
+    ],
+    modelAnswer: [
+      'Item a: o mineral é o cálcio, que se deposita na matriz óssea na forma de fosfato de cálcio. O componente proteico são os anticorpos (imunoglobulinas, sobretudo a IgA), já prontos no leite: por isso a imunidade é passiva e temporária.',
+      'Item b: a sucção estimula terminações nervosas do mamilo, e os impulsos chegam ao hipotálamo. Em resposta, a adeno-hipófise secreta prolactina, que estimula as glândulas mamárias a produzir leite, e a neuro-hipófise libera ocitocina (fabricada no hipotálamo), que contrai as células em volta dos alvéolos e ejeta o leite. É uma retroalimentação positiva: quanto mais o bebê mama, mais leite se produz e se libera.',
+    ],
+    suggestedMinutes: 8,
+  },
+  {
+    ...base,
+    id: 'disc_famerp_2021_q02',
+    topicId: 'bio_fisio_animal',
+    subject: 'Biologia',
+    topic: 'Hemoglobina, oxímetro e adaptação à altitude',
+    prompt: 'O oxímetro é um aparelho que, quando colocado na ponta do dedo de um paciente, indica o nível de oxigenação do organismo e os batimentos cardíacos. Esse aparelho funciona como uma lanterna que joga luz sobre uma folha de papel e, em seguida, mede quanto dessa luz chega ao outro lado. A folha de papel, no caso, é o dedo do paciente. Quando as hemoglobinas, proteínas que transportam o oxigênio no sangue, estão com mais oxigênio, elas absorvem mais luz infravermelha; quando estão menos oxigenadas, absorvem mais luz vermelha. A intensidade das luzes que chegam ao receptor do outro lado é traduzida em valores digitais. O nível normal é de pelo menos 95%. Em portadores de problemas pulmonares, como enfisema, e em obesos, o índice aceito é um pouco menor, em torno de 92%.\n\n(Giulia Vidale. “Na ponta dos dedos”. Veja, 20.05.2020. Adaptado.)',
+    subItems: [
+      { letter: 'a', prompt: 'Cite o elemento figurado do sangue onde são encontradas as hemoglobinas. Qual processo metabólico utiliza o gás oxigênio na maioria das células humanas?' },
+      { letter: 'b', prompt: 'Suponha que uma pessoa adulta saudável, que mora na cidade de Santos, se mude para La Paz, na Bolívia. Nos primeiros dias, o valor registrado no oxímetro provavelmente será igual, maior ou menor que 95%? Justifique sua resposta com base na adaptação do corpo humano ao ambiente de La Paz.' },
+    ],
+    modelAnswer: [
+      'Item a: as hemoglobinas ficam nas hemácias (glóbulos vermelhos, ou eritrócitos). O processo é a respiração celular aeróbia, em que o O₂ é o aceptor final de elétrons da cadeia respiratória, nas mitocôndrias.',
+      'Item b: menor que 95%. La Paz fica a mais de 3 600 m de altitude; ali a pressão atmosférica e, com ela, a pressão parcial do O₂ são menores, e menos hemoglobina se liga ao oxigênio nos pulmões. Nos primeiros dias o corpo só consegue acelerar a respiração e os batimentos cardíacos. A compensação mais eficiente leva semanas: os rins secretam mais eritropoetina, a medula óssea vermelha produz mais hemácias e o transporte de O₂ melhora.',
+    ],
+    suggestedMinutes: 8,
+  },
+  {
+    ...base,
+    id: 'disc_famerp_2021_q03',
+    topicId: 'bio_ecologia',
+    subject: 'Biologia',
+    topic: 'Espécie exótica, controle populacional e termorrecepção',
+    prompt: 'Em julho de 2020, um estudante de veterinária foi picado por uma naja, uma serpente exótica e uma das mais peçonhentas do mundo. A naja e outras serpentes eram criadas de forma ilegal, o que configurou um caso de tráfico de animais. Assim que aconteceu o acidente, o estudante e um colega contataram uma de suas professoras, integrante do Conselho Regional de Medicina Veterinária, que sugeriu “soltar no mato” as serpentes nativas.\n\n(https://g1.globo.com, 01.08.2020. Adaptado.)',
+    subItems: [
+      { letter: 'a', prompt: 'Animais exóticos podem causar impactos ambientais, caso sejam soltos em um novo ambiente, devido à possível ausência de fatores de controle populacional que existiam no ambiente de origem. Cite dois fatores bióticos do ambiente natural que podem controlar uma população nativa.' },
+      { letter: 'b', prompt: 'A naja, assim como muitas serpentes peçonhentas, apresenta um órgão de função termorreceptora próximo de cada narina. Se a naja estivesse em um ambiente escuro e com temperatura de 23 ºC, diante de um roedor, um lagarto e um filhote de ave, qual deles ela teria mais dificuldade de capturar? Justifique sua resposta citando o órgão termorreceptor.' },
+    ],
+    modelAnswer: [
+      'Item a: dois entre predadores, parasitas (ou agentes de doenças) e competidores. São fatores bióticos porque dependem de outros seres vivos; clima e abrigo físico, por exemplo, seriam abióticos.',
+      'Item b: o lagarto. A fosseta loreal percebe a radiação infravermelha, isto é, a diferença de temperatura entre a presa e o ambiente. O roedor e a ave são endotérmicos e ficam bem mais quentes que os 23 ºC do local. O lagarto é ectotérmico: a temperatura do corpo dele acompanha a do ambiente, e no escuro quase não há contraste térmico para a serpente detectar. Observação: a resposta segue o que o enunciado afirma; na natureza, a fosseta loreal é típica de viperídeos, como jararaca e cascavel, e as najas (elapídeos) não a possuem.',
+    ],
+    suggestedMinutes: 8,
+  },
+  {
+    ...base,
+    id: 'disc_famerp_2021_q04',
+    topicId: 'bio_codigo_genetico_sintese',
+    subject: 'Biologia',
+    topic: 'Enzimas e ribozimas: transcrição e tradução',
+    prompt: 'Antes de 1982, acreditava-se que somente as moléculas de proteínas tinham atividade enzimática. Posteriormente, pesquisadores trabalhando com microrganismos descobriram um tipo específico de RNA, chamado de ribozima. Como as enzimas proteicas, as ribozimas funcionam como catalisadores, têm sítios ativos que se ligam ao substrato e não são consumidas na reação química. As ribozimas cortam o RNA, unem as peças remanescentes e estão envolvidas na síntese de proteínas nos ribossomos.\n\n(Gerard J. Tortora et al. Microbiologia, 2017.)',
+    subItems: [
+      { letter: 'a', prompt: 'Cite dois fatores que influenciam a atividade das enzimas proteicas.' },
+      { letter: 'b', prompt: 'Analisando-se as etapas de síntese de uma enzima e de uma ribozima, conclui-se que uma célula consegue sintetizar mais rapidamente uma ribozima. Justifique essa afirmação citando as etapas de síntese dessas duas substâncias.' },
+    ],
+    modelAnswer: [
+      'Item a: dois entre temperatura, pH, concentração do substrato e presença de inibidores (ou de cofatores). Temperatura e pH fora da faixa ótima alteram a forma da proteína e, com ela, o sítio ativo.',
+      'Item b: a ribozima é um RNA, então basta uma etapa: a transcrição do DNA. A enzima proteica exige duas: a transcrição, que produz o RNA mensageiro, e a tradução, em que os ribossomos ligam os aminoácidos na ordem dos códons. Com uma etapa a menos, a ribozima fica pronta antes.',
+    ],
+    suggestedMinutes: 8,
+  },
+  {
+    ...base,
+    id: 'disc_famerp_2021_q05',
+    topicId: 'bio_estrutura_fisio_celular',
+    subject: 'Biologia',
+    topic: 'Osmose em hemácias e parede celular bacteriana',
+    prompt: 'As figuras ilustram as modificações que ocorreram em três conjuntos de hemácias humanas após serem mergulhadas em três soluções diferentes, 1, 2 e 3.',
+    figures: fig(5, 'Três conjuntos de hemácias. Em 1, células inchadas, e uma seta aponta para uma delas se rompendo e liberando o conteúdo. Em 2, células com a forma normal de disco. Em 3, células murchas, com a superfície enrugada.'),
+    subItems: [
+      { letter: 'a', prompt: 'Qual das três soluções é hipertônica? Como se denomina o tipo de transporte que permite as modificações observadas nas hemácias?' },
+      { letter: 'b', prompt: 'Se, em vez de hemácias, o experimento tivesse utilizado lactobacilos, o fenômeno indicado pela seta, em 1, não aconteceria. Explique o porquê.' },
+    ],
+    modelAnswer: [
+      'Item a: a solução 3. Ela é mais concentrada que o citoplasma, a água sai e as hemácias murcham (crenação). O transporte é a osmose, passagem passiva de água pela membrana, do meio menos concentrado em solutos para o mais concentrado.',
+      'Item b: a seta mostra a lise da hemácia: em meio hipotônico a água entra e a membrana se rompe. Lactobacilos são bactérias e têm parede celular rígida (de peptidoglicano) por fora da membrana. A água também entra, mas a parede resiste à pressão e impede que a célula estoure.',
+    ],
+    suggestedMinutes: 8,
+  },
+  {
+    ...base,
+    id: 'disc_famerp_2021_q06',
+    topicId: 'bio_microbiologia',
+    subject: 'Biologia',
+    topic: 'Malária: transmissão, hemólise e febre intermitente',
+    prompt: 'O gráfico ilustra as variações de temperatura corpórea em pessoas parasitadas pelo Plasmodium vivax, que causou um quadro de febre intermitente.\n\n(https://nethealthbook.com. Adaptado.)',
+    figures: fig(6, 'Gráfico da temperatura corporal, de 36 a 41 °C, ao longo das horas. Há três picos de cerca de 40 °C, separados por períodos de temperatura próxima de 36,5 °C. A seta 1 está junto ao primeiro pico; a seta 2, na marca de 48 horas, no instante em que a temperatura começa a subir de novo; a seta 3, no período sem febre entre o segundo e o terceiro picos.'),
+    subItems: [
+      { letter: 'a', prompt: 'Qual parasitose é causada pelo Plasmodium vivax? Cite a forma mais comum de transmissão desse parasita ao ser humano na natureza.' },
+      { letter: 'b', prompt: 'Em qual dos três momentos (indicados pelas setas 1, 2 e 3) ocorre a hemólise? Justifique sua resposta com base na variação da temperatura corporal apresentada no gráfico.' },
+    ],
+    modelAnswer: [
+      'Item a: a malária. A transmissão mais comum é a picada da fêmea infectada do mosquito do gênero Anopheles, que inocula os esporozoítos com a saliva.',
+      'Item b: no momento 2. É ali que a temperatura, até então normal, começa a subir bruscamente. O parasita se multiplica dentro das hemácias, e o rompimento delas (hemólise) libera no sangue os merozoítos e substâncias tóxicas, que desencadeiam a febre. Em 1 a febre já está instalada, e em 3 a temperatura está próxima do normal, com o parasita se multiplicando no interior de novas hemácias.',
+    ],
+    suggestedMinutes: 8,
+  },
+  {
+    ...base,
+    id: 'disc_famerp_2021_q07',
+    topicId: 'bio_genetica',
+    subject: 'Biologia',
+    topic: 'Ligação gênica e crossing-over no cromossomo X',
+    prompt: 'As figuras ilustram células pertencentes a três indivíduos: uma criança e seus genitores. Em cada célula está representado um par de cromossomos sexuais, com os pares de alelos e seus respectivos locos. A distância entre os locos é de 26 UR.',
+    figures: fig(7, 'Três células com seus cromossomos sexuais. Uma célula XX tem um cromossomo X com os alelos A e M e outro X com a e m. Uma célula XY tem X com A e M. A célula da criança, XY, tem X com a e M.'),
+    subItems: [
+      { letter: 'a', prompt: 'O alelo dominante no genótipo da criança foi herdado de qual dos seus genitores? Qual fenômeno permitiu que a composição genotípica da criança fosse diferente da dos genitores?' },
+      { letter: 'b', prompt: 'Com relação aos genes representados, qual a porcentagem esperada de ovócitos portadores apenas de alelos recessivos gerados pela mulher? Explique por que a localização dos genes representados na célula da mulher não está relacionada à Segunda Lei de Mendel.' },
+    ],
+    modelAnswer: [
+      'Item a: da mãe. A criança é XY, e o único cromossomo X de um menino vem da mãe; é nele que está o alelo M. O fenômeno é a permutação (crossing-over): a mãe tem os cromossomos AM e am, e a troca de segmentos entre eles na meiose produziu o cromossomo recombinante aM.',
+      'Item b: 37%. A distância de 26 UR indica 26% de gametas recombinantes (13% Am e 13% aM). Sobram 74% de gametas parentais, metade AM e metade am: 74% ÷ 2 = 37% de am. A Segunda Lei de Mendel supõe segregação independente, que vale para genes em pares diferentes de cromossomos. Aqui os dois genes estão no mesmo cromossomo (ligação gênica, ou linkage) e tendem a ir juntos para o gameta.',
+    ],
+    suggestedMinutes: 9,
+  },
+  {
+    ...base,
+    id: 'disc_famerp_2021_q08',
+    topicId: 'bio_botanica',
+    subject: 'Biologia',
+    topic: 'Epífitas, hemiparasitas e holoparasitas',
+    prompt: 'Em um experimento, uma árvore foi mantida em interação com outras três plantas: uma orquídea, uma erva-de-passarinho e um cipó-chumbo. Para verificar a interação ecológica entre essas plantas, a árvore recebeu gás carbônico cujo átomo de carbono era marcado radioativamente. As outras três plantas também receberam gás carbônico, mas sem o carbono marcado; e todos os vegetais do experimento foram expostos à luz solar e à mesma temperatura, ambas ideais.',
+    subItems: [
+      { letter: 'a', prompt: 'As três plantas mantidas em interação com a árvore produzem frutos e sementes. Cite a função dos frutos para as plantas que os produzem. No interior da semente, qual estrutura é responsável por originar uma nova planta?' },
+      { letter: 'b', prompt: 'Em qual das três plantas seria encontrado o carbono radioativo? Por que essa planta necessita do composto que tem o carbono radioativo?' },
+    ],
+    modelAnswer: [
+      'Item a: o fruto protege as sementes e ajuda a dispersá-las. A estrutura que origina a nova planta é o embrião.',
+      'Item b: no cipó-chumbo. A árvore fixa o carbono marcado em açúcares, que circulam na seiva elaborada (floema). O cipó-chumbo é holoparasita: praticamente não tem clorofila, não produz o próprio alimento e retira essa seiva da árvore para usar os açúcares na respiração e no crescimento. A erva-de-passarinho é hemiparasita: retira só água e sais do xilema e faz a própria fotossíntese. A orquídea é epífita: apenas se apoia na árvore.',
+    ],
+    suggestedMinutes: 8,
+  },
+  {
+    ...base,
+    id: 'disc_famerp_2021_q09',
+    topicId: 'qui_estequiometria',
+    subject: 'Química',
+    topic: 'Decapagem: funções inorgânicas e estequiometria',
+    prompt: 'Peças metálicas enferrujadas podem ser limpas por um processo conhecido como decapagem, no qual essas peças são imersas em um recipiente contendo ácido clorídrico. O ácido reage com a ferrugem, formando cloreto férrico e água, conforme a equação não balanceada:\n\nFe₂O₃ + HCl → FeCl₃ + H₂O\n\nEm um teste de laboratório, uma peça de ferro oxidada foi submetida a uma decapagem, resultando na produção de 0,65 g de cloreto férrico.\n\n[O caderno traz a Classificação Periódica. Massas molares: Fe = 56 g/mol; Cl = 35,5 g/mol.]',
+    subItems: [
+      { letter: 'a', prompt: 'A que funções inorgânicas pertencem os compostos de ferro que participam do processo de decapagem?' },
+      { letter: 'b', prompt: 'Indique o valor da soma dos menores coeficientes inteiros da equação da reação de decapagem. Calcule o número de mols de HCl consumidos no teste de decapagem realizado no laboratório.' },
+    ],
+    modelAnswer: [
+      'Item a: Fe₂O₃ é um óxido (básico) e FeCl₃ é um sal.',
+      'Item b: a equação balanceada é Fe₂O₃ + 6 HCl → 2 FeCl₃ + 3 H₂O, e a soma dos coeficientes é 1 + 6 + 2 + 3 = 12. Massa molar do FeCl₃: 56 + 3 × 35,5 = 162,5 g/mol, logo n = 0,65 ÷ 162,5 = 0,004 mol. A proporção é de 6 HCl para 2 FeCl₃, isto é, 3 para 1: foram consumidos 3 × 0,004 = 0,012 mol de HCl.',
+    ],
+    suggestedMinutes: 8,
+  },
+  {
+    ...base,
+    id: 'disc_famerp_2021_q10',
+    topicId: 'qui_gases',
+    subject: 'Química',
+    topic: 'Mistura gasosa: difusão e pressão parcial',
+    prompt: 'A figura ilustra uma montagem experimental composta por três recipientes contendo gases puros à mesma temperatura e separados por válvulas.\n\nEm determinado instante as válvulas são abertas, permitindo que as moléculas gasosas possam se difundir pelos recipientes até que seja atingido o equilíbrio. A temperatura permanece constante durante todo o processo.',
+    figures: fig(10, 'Três balões ligados por tubos com válvulas. CO₂: P = 3,00 atm e V = 1,50 L. H₂: P = 0,8 atm e V = 1,00 L. Ar (argônio): P = 1,25 atm e V = 2,50 L.'),
+    subItems: [
+      { letter: 'a', prompt: 'Classifique o sistema quanto ao número de fases após a abertura das válvulas. Considerando que a velocidade de difusão é inversamente proporcional à raiz quadrada da densidade dos gases, qual dos gases deve se difundir com a maior velocidade?' },
+      { letter: 'b', prompt: 'Calcule a pressão parcial do gás carbônico na mistura após o equilíbrio. Organize os gases em ordem crescente de número de moléculas existentes no sistema.' },
+    ],
+    modelAnswer: [
+      'Item a: o sistema é monofásico (homogêneo), como toda mistura de gases. O H₂ se difunde mais depressa: tem a menor massa molar (2 g/mol, contra 40 do argônio e 44 do CO₂) e, nas mesmas condições, a menor densidade.',
+      'Item b: com as válvulas abertas, cada gás ocupa o volume total de 1,50 + 1,00 + 2,50 = 5,00 L. Para o CO₂, a temperatura constante, 3,00 × 1,50 = p × 5,00, logo p = 0,90 atm. Como a temperatura é a mesma, o número de moléculas é proporcional a P × V: H₂ = 0,8; Ar = 1,25 × 2,50 = 3,125; CO₂ = 4,5 (em atm·L). Ordem crescente: H₂ < Ar < CO₂.',
+    ],
+    suggestedMinutes: 9,
+  },
+  {
+    ...base,
+    id: 'disc_famerp_2021_q11',
+    topicId: 'qui_equilibrio',
+    subject: 'Química',
+    topic: 'Solubilização do SO₂ e qualidade do ar',
+    prompt: 'A solubilização do SO₂, gás produzido pela combustão do enxofre presente em combustíveis fósseis e responsável pela presença de ácido sulfuroso (H₂SO₃) na atmosfera, ocorre de acordo com a equação:\n\nSO₂ (g) + H₂O (l) ⇌ SO₂·H₂O (aq)   K = 1,2 × 10⁻⁵ mol · L⁻¹ · Pa⁻¹\n\nEm um local onde a atmosfera está submetida a grandes emissões de SO₂, coletou-se a água da chuva em determinada ocasião. A análise dessa água detectou a presença de 2,4 × 10⁻³ mol/L de SO₂·H₂O. A classificação da qualidade do ar, em relação à presença de dióxido de enxofre na atmosfera, é apresentada na tabela:\n\nQualidade: pressão de SO₂ na atmosfera (pascal)\nBoa: 0 a 160\nModerada: 160 a 330\nRuim: 330 a 3 000\nMuito ruim: 3 000 a 6 700\nPéssima: > 6 700\n\n(www.ecycle.com.br. Adaptado.)',
+    subItems: [
+      { letter: 'a', prompt: 'Qual o nome do fenômeno atmosférico relacionado à presença do H₂SO₃ em grandes concentrações na água da chuva? Qual a massa de SO₂·H₂O (massa molar = 82 g/mol) presente em um litro da água da chuva coletada no experimento descrito?' },
+      { letter: 'b', prompt: 'Utilizando a simbologia [ ] para concentração em mol/L e p( ) para pressão, escreva a expressão da constante de equilíbrio para a reação de solubilização do SO₂. Com base nas informações apresentadas, classifique a qualidade do ar na ocasião da análise.' },
+    ],
+    modelAnswer: [
+      'Item a: chuva ácida. Em um litro há 2,4 × 10⁻³ mol, então m = 2,4 × 10⁻³ × 82 = 0,1968 g, cerca de 0,20 g (ou 197 mg).',
+      'Item b: K = [SO₂·H₂O] / p(SO₂). A água líquida não entra na expressão. Isolando a pressão: p(SO₂) = 2,4 × 10⁻³ ÷ 1,2 × 10⁻⁵ = 200 Pa. O valor está entre 160 e 330 Pa, e a qualidade do ar era moderada.',
+    ],
+    suggestedMinutes: 9,
+  },
+  {
+    ...base,
+    id: 'disc_famerp_2021_q12',
+    topicId: 'qui_eletroquimica',
+    subject: 'Química',
+    topic: 'Eletrofloculação: corrosão do ânodo e hidrólise do Fe²⁺',
+    prompt: 'Eletrofloculação é uma técnica de tratamento de água que consiste em gerar um agente floculante submetendo à corrente elétrica um eletrodo metálico imerso em água. Quando o eletrodo usado é o ferro, formam-se íons Fe²⁺, que hidrolisam, produzindo um hidróxido insolúvel capaz de aglutinar partículas menores de impurezas, que podem ser facilmente removidas por decantação ou flotação.',
+    subItems: [
+      { letter: 'a', prompt: 'Qual o nome dado ao eletrodo que sofre corrosão na eletrólise? Equacione a semirreação de corrosão do ferro metálico, produzindo o íon Fe²⁺.' },
+      { letter: 'b', prompt: 'Equacione a reação de hidrólise do íon Fe²⁺. Indique o caráter (ácido, básico ou neutro) da solução após essa hidrólise.' },
+    ],
+    modelAnswer: [
+      'Item a: ânodo, o eletrodo em que ocorre a oxidação (polo positivo na eletrólise). Semirreação: Fe(s) → Fe²⁺(aq) + 2 e⁻.',
+      'Item b: Fe²⁺(aq) + 2 H₂O(l) ⇌ Fe(OH)₂(s) + 2 H⁺(aq). A hidrólise libera íons H⁺, e a solução fica com caráter ácido.',
+    ],
+    suggestedMinutes: 7,
+  },
+  {
+    ...base,
+    id: 'disc_famerp_2021_q13',
+    topicId: 'qui_equilibrio',
+    subject: 'Química',
+    topic: 'Neutralização de efluente alcalino com CO₂',
+    prompt: 'O pH é um dos parâmetros de controle de efluentes industriais. A presença de compostos como soda cáustica (hidróxido de sódio) e cal virgem (óxido de cálcio) conferem alta alcalinidade à água desses efluentes, exigindo neutralização antes do descarte no meio ambiente. Um método alternativo ao uso de ácidos minerais na neutralização de efluentes consiste no borbulhamento de CO₂, gás que reage com a água produzindo ácido carbônico (H₂CO₃). As equações mostram a formação do ácido carbônico e sua primeira ionização.\n\nCO₂ + H₂O ⇌ H₂CO₃\nH₂CO₃ ⇌ H⁺ + HCO₃⁻',
+    subItems: [
+      { letter: 'a', prompt: 'Escreva a fórmula da soda cáustica. Por que a cal virgem, em contato com a água, produz um efluente alcalino?' },
+      { letter: 'b', prompt: 'Um volume de 200 litros de um efluente de pH = 12 foi neutralizado pelo borbulhamento de CO₂. Considere que o volume molar dos gases seja igual a 25 L/mol nas condições da reação; que a neutralização ocorra pela reação H⁺ + OH⁻ → H₂O, com o H⁺ fornecido pela primeira ionização do ácido carbônico; e que a constante do produto iônico da água (Kw) seja 10⁻¹⁴. Calcule o volume de CO₂ consumido nessa reação de neutralização.' },
+    ],
+    modelAnswer: [
+      'Item a: NaOH. A cal virgem (CaO) é um óxido básico e reage com a água formando uma base: CaO + H₂O → Ca(OH)₂. O hidróxido de cálcio se dissocia e libera íons OH⁻, que tornam o efluente alcalino.',
+      'Item b: pH = 12 significa [H⁺] = 10⁻¹² mol/L, logo [OH⁻] = 10⁻¹⁴ ÷ 10⁻¹² = 10⁻² mol/L. Em 200 L há 200 × 10⁻² = 2 mol de OH⁻, que pedem 2 mol de H⁺. Considerando só a primeira ionização, cada CO₂ fornece um H⁺: são 2 mol de CO₂. Volume: 2 × 25 = 50 L.',
+    ],
+    suggestedMinutes: 9,
+  },
+  {
+    ...base,
+    id: 'disc_famerp_2021_q14',
+    topicId: 'qui_organica_reacoes',
+    subject: 'Química',
+    topic: 'Isobutileno: isomeria de posição e oxidação de alceno',
+    prompt: 'A equação representa a reação de produção do isobutileno, um gás utilizado em sínteses orgânicas.\n\nPara confirmar a formação do produto de interesse, borbulha-se o gás em solução contendo KMnO₄, um meio oxidante de coloração violeta que reage com alcenos, rompendo a ligação dupla e produzindo cetonas (se o carbono da dupla for terciário), ácidos carboxílicos (se o carbono da dupla for secundário) ou CO₂ (se o carbono da dupla for primário). A presença do alceno fará a solução violeta adquirir uma coloração marrom devido à formação de MnO₂.',
+    figures: fig(14, 'Equação: o álcool (CH₃)₃C–OH, com a hidroxila no carbono central ligado a três grupos CH₃, na presença de catalisador, forma o isobutileno, (CH₃)₂C=CH₂, e água.'),
+    subItems: [
+      { letter: 'a', prompt: 'A qual função orgânica pertence o reagente da reação de produção do isobutileno? Escreva a fórmula estrutural de um isômero de posição desse reagente.' },
+      { letter: 'b', prompt: 'Escreva a fórmula estrutural do composto orgânico formado na oxidação do isobutileno provocada pelo KMnO₄. Dê o nome desse composto.' },
+    ],
+    modelAnswer: [
+      'Item a: álcool, pois a hidroxila está ligada a carbono saturado. O isômero de posição mantém a mesma cadeia ramificada e muda o lugar do –OH: é o metilpropan-1-ol, H₃C–CH(CH₃)–CH₂–OH.',
+      'Item b: a dupla de (CH₃)₂C=CH₂ se rompe. O carbono terciário vira cetona, H₃C–CO–CH₃ (a carbonila C=O entre dois grupos CH₃), e o CH₂ da ponta vira CO₂. O composto orgânico é a propanona (acetona).',
+    ],
+    suggestedMinutes: 8,
+  },
+  {
+    ...base,
+    id: 'disc_famerp_2021_q15',
+    topicId: 'fis_cinematica',
+    subject: 'Física',
+    topic: 'Viagem a Marte: velocidade média e período sinódico',
+    prompt: 'Em julho de 2020, Estados Unidos, China e Emirados Árabes lançaram missões espaciais não tripuladas a Marte.',
+    subItems: [
+      { letter: 'a', prompt: 'Para chegar ao planeta, as naves devem percorrer uma distância aproximada de 4,80 × 10⁸ km em cerca de 200 dias terrestres. Quantas horas demorará a viagem das naves da Terra até Marte? Qual é a velocidade média, em km/h, desenvolvida pelas naves nessa viagem?' },
+      { letter: 'b', prompt: 'O período de translação de Marte em torno do Sol é de 1,9 anos terrestres. Considerando as órbitas no mesmo plano e aproximadamente circulares, e que os planetas se movem no mesmo sentido com velocidades angulares constantes, calcule o menor intervalo de tempo, em meses terrestres, entre dois instantes de máxima aproximação entre Marte e Terra.' },
+    ],
+    modelAnswer: [
+      'Item a: Δt = 200 × 24 = 4 800 h. Velocidade média: 4,80 × 10⁸ ÷ 4,80 × 10³ = 1,0 × 10⁵ km/h.',
+      'Item b: há máxima aproximação quando os dois planetas estão alinhados do mesmo lado do Sol. Entre duas dessas situações, a Terra, mais rápida, dá exatamente uma volta a mais que Marte. Com a velocidade angular relativa: 1/T = 1/1,0 − 1/1,9 = 0,9/1,9, logo T = 1,9/0,9 ≈ 2,11 anos. Em meses: 2,11 × 12 ≈ 25,3 meses.',
+    ],
+    suggestedMinutes: 9,
+  },
+  {
+    ...base,
+    id: 'disc_famerp_2021_q16',
+    topicId: 'fis_energia',
+    subject: 'Física',
+    topic: 'Energia cinética e gravidade em Marte',
+    prompt: 'A missão espacial norte-americana a Marte utilizará paraquedas no procedimento de pouso e transportará um pequeno helicóptero que será usado para sobrevoar a superfície do planeta.',
+    subItems: [
+      { letter: 'a', prompt: 'Para auxiliar a reduzir a velocidade da nave durante o procedimento de pouso na superfície de Marte, os paraquedas deverão ser abertos quando a nave, de massa aproximadamente igual a 2 500 kg, estiver com velocidade de 144 km/h. Calcule a energia cinética da nave, em joules, no momento da abertura dos paraquedas.' },
+      { letter: 'b', prompt: 'Considere que o helicóptero utilizado pela missão possui 1,8 kg de massa e que o raio e a massa de Marte são aproximada e respectivamente iguais à metade e a um décimo do raio e da massa da Terra, cuja aceleração gravitacional na superfície é 10 m/s². Calcule a energia potencial gravitacional do helicóptero, em joules e em relação à superfície de Marte, quando ele estiver voando 5,0 metros acima da superfície.' },
+    ],
+    modelAnswer: [
+      'Item a: 144 km/h ÷ 3,6 = 40 m/s. Ec = mv²/2 = 2 500 × 40² ÷ 2 = 2,0 × 10⁶ J.',
+      'Item b: g = GM/R². Com M = M_T/10 e R = R_T/2, g_Marte = g_T × (1/10) ÷ (1/4) = 10 × 0,4 = 4,0 m/s². Ep = mgh = 1,8 × 4,0 × 5,0 = 36 J.',
+    ],
+    suggestedMinutes: 8,
+  },
+  {
+    ...base,
+    id: 'disc_famerp_2021_q17',
+    topicId: 'fis_termodinamica_gases',
+    subject: 'Física',
+    topic: 'Gás ideal e dilatação superficial em Marte',
+    prompt: 'A atmosfera de Marte é composta predominantemente por dióxido de carbono e, nas proximidades da superfície, apresenta temperatura média de –23 ºC e pressão média de 500 Pa.',
+    subItems: [
+      { letter: 'a', prompt: 'Considerando que o dióxido de carbono seja um gás ideal e que a constante dos gases seja igual a 8,3 J/(K · mol), calcule o volume, em m³, ocupado por um mol de dióxido de carbono sujeito às condições atmosféricas próximas à superfície de Marte.' },
+      { letter: 'b', prompt: 'A nave norte-americana enviada a Marte transporta um veículo que se deslocará pela superfície do planeta. Nesse veículo, foi colocada uma placa de alumínio, de dimensões 8,0 cm por 13 cm quando a 27 ºC, com um símbolo em homenagem aos profissionais de saúde que trabalharam no atendimento a pacientes acometidos por covid-19. Sabendo que o coeficiente de dilatação linear do alumínio é 2,2 × 10⁻⁵ ºC⁻¹, calcule de quantos centímetros quadrados diminuirá a área dessa placa na superfície de Marte, tendo como base a sua área na Terra, à temperatura de 27 ºC.' },
+    ],
+    modelAnswer: [
+      'Item a: T = –23 + 273 = 250 K. De PV = nRT, V = 1 × 8,3 × 250 ÷ 500 = 4,15 m³.',
+      'Item b: área inicial 8,0 × 13 = 104 cm². Coeficiente superficial: β = 2α = 4,4 × 10⁻⁵ ºC⁻¹. Variação de temperatura: –23 – 27 = –50 ºC. ΔA = 104 × 4,4 × 10⁻⁵ × (–50) ≈ –0,23 cm². A área diminui cerca de 0,23 cm².',
+    ],
+    suggestedMinutes: 8,
+  },
+  {
+    ...base,
+    id: 'disc_famerp_2021_q18',
+    topicId: 'fis_dinamica_impulsiva',
+    subject: 'Física',
+    topic: 'Atrito e colisão em duas dimensões',
+    prompt: 'Em um local em que a aceleração gravitacional é igual a 10 m/s², uma esfera, A, desliza por uma superfície plana e horizontal ao longo do eixo x de um sistema de referência, no sentido positivo. Em certo instante, ela colide com duas esferas, B e C, inicialmente em repouso. Após a colisão, a esfera A para, e as esferas B e C passam a se mover nas direções indicadas na figura.',
+    figures: fig(18, 'Plano xy visto de cima após a colisão. A esfera A está parada na origem (V_A = 0). A esfera C, acima do eixo x, tem velocidade V_C para a direita e para cima. A esfera B, abaixo do eixo x, tem velocidade V_B para a direita e para baixo, formando o ângulo θ com a direção do eixo x.'),
+    subItems: [
+      { letter: 'a', prompt: 'Sabendo que a esfera A tem massa 0,80 kg e que, devido exclusivamente à ação da força de atrito, antes da colisão ela estava sujeita a uma aceleração de 2,0 m/s², no sentido negativo do eixo x, calcule a intensidade dessa força, em newtons, e o coeficiente de atrito entre a esfera A e a superfície do plano.' },
+      { letter: 'b', prompt: 'Sabendo que a intensidade da quantidade de movimento da esfera A, imediatamente antes da colisão, era 8,0 kg·m/s, que a intensidade da quantidade de movimento da esfera B imediatamente após a colisão era 6,0 kg·m/s, que sen θ = 0,6 e que cos θ = 0,8, calcule o valor das componentes da quantidade de movimento da esfera C nos eixos x e y, em kg·m/s, imediatamente após a colisão.' },
+    ],
+    modelAnswer: [
+      'Item a: o atrito é a força resultante: F = ma = 0,80 × 2,0 = 1,6 N. Em plano horizontal N = mg = 8,0 N, então μ = 1,6 ÷ 8,0 = 0,20.',
+      'Item b: a quantidade de movimento se conserva em cada eixo. No eixo x: 8,0 = 6,0 × 0,8 + Q_Cx, logo Q_Cx = 8,0 – 4,8 = 3,2 kg·m/s. No eixo y a soma inicial é zero: 0 = –6,0 × 0,6 + Q_Cy, logo Q_Cy = +3,6 kg·m/s (sentido positivo de y, oposto ao de B).',
+    ],
+    suggestedMinutes: 9,
+  },
+  {
+    ...base,
+    id: 'disc_famerp_2021_q19',
+    topicId: 'fis_optica_geometrica',
+    subject: 'Física',
+    topic: 'Espelho côncavo: raios notáveis e equação de Gauss',
+    prompt: 'A figura mostra um objeto luminoso colocado sobre o eixo principal de um espelho esférico côncavo, que obedece às condições de Gauss, e dois raios de luz, 1 e 2, que partem do objeto e incidem na superfície refletora do espelho.\n\nConsidere que o raio 1 seja paralelo ao eixo principal do espelho e que os pontos C, F e V correspondam, respectivamente, ao centro de curvatura, ao foco principal e ao vértice do espelho.',
+    figures: fig(19, 'Espelho côncavo à direita, com os pontos C, F e V sobre o eixo principal, nessa ordem da esquerda para a direita. O objeto, uma seta para cima, está à esquerda de C. O raio 1 parte da ponta do objeto paralelo ao eixo; o raio 2 parte da ponta do objeto, passa por C e atinge o espelho abaixo do eixo.'),
+    subItems: [
+      { letter: 'a', prompt: 'Na figura que se encontra no campo de Resolução e Resposta [a mesma reproduzida acima], esboce as trajetórias dos raios 1 e 2 após refletirem no espelho.' },
+      { letter: 'b', prompt: 'Sabendo que a distância focal do espelho é 30 cm, que a distância do objeto ao espelho é 90 cm e que a altura do objeto é 6,0 cm, calcule a distância da imagem ao espelho e a altura da imagem, ambas em centímetros.' },
+    ],
+    modelAnswer: [
+      'Item a: o raio 1 chega paralelo ao eixo e se reflete passando pelo foco F. O raio 2 passa pelo centro de curvatura C, atinge o espelho perpendicularmente e volta sobre si mesmo. Os dois refletidos se cruzam entre C e F, abaixo do eixo: ali se forma a ponta da imagem, real, invertida e menor que o objeto.',
+      'Item b: 1/f = 1/p + 1/p′, então 1/p′ = 1/30 – 1/90 = 2/90 e p′ = 45 cm. Aumento: A = –p′/p = –45/90 = –0,5. Altura: –0,5 × 6,0 = –3,0 cm, isto é, imagem de 3,0 cm, invertida.',
+    ],
+    suggestedMinutes: 9,
+  },
+  {
+    ...base,
+    id: 'disc_famerp_2021_q20',
+    topicId: 'fis_circuitos',
+    subject: 'Física',
+    topic: 'Baterias em série, resistência e resistividade',
+    prompt: 'Quatro baterias ideais e idênticas são associadas em série e ligadas a um condutor de comprimento 2,0 m e área da secção transversal 1,2 × 10⁻⁷ m², enrolado em forma de espiral, como mostra a figura.\n\nNesse circuito, a diferença de potencial que se estabelece entre as extremidades do condutor é de 12 V e a intensidade da corrente elétrica que o atravessa é de 1,5 A.',
+    figures: fig(20, 'Circuito de malha única: quatro baterias em série na parte de cima, ligadas a um condutor enrolado em espiral na parte de baixo. A corrente é de 1,5 A e a tensão entre as extremidades do condutor é de 12 V.'),
+    subItems: [
+      { letter: 'a', prompt: 'Determine a força eletromotriz de cada bateria, em volts, e a intensidade da corrente elétrica que a atravessa, em ampères.' },
+      { letter: 'b', prompt: 'Calcule a resistência elétrica do condutor, em ohms, e a resistividade do material que o constitui, em Ω·m.' },
+    ],
+    modelAnswer: [
+      'Item a: em série as forças eletromotrizes se somam: 4ε = 12, logo ε = 3,0 V. A malha é única, e a mesma corrente de 1,5 A atravessa cada bateria.',
+      'Item b: R = U/i = 12 ÷ 1,5 = 8,0 Ω. Da segunda lei de Ohm, R = ρL/A, então ρ = RA/L = 8,0 × 1,2 × 10⁻⁷ ÷ 2,0 = 4,8 × 10⁻⁷ Ω·m.',
+    ],
+    suggestedMinutes: 8,
+  },
+];

@@ -8,6 +8,8 @@
 // cursinho, não da banca. A conferência achou um erro de leitura de gráfico
 // (2022 q17: o aço iguala o limite, a resposta é o titânio) e quatro critérios
 // incompletos. O texto do Etapa não foi copiado: é resolução de terceiros.
+// As 60 de 2019 a 2021 entraram em 22/12/2026, com as respostas numéricas
+// comparadas com a resolução do Curso Objetivo, também de cursinho.
 //
 // Cada entrada tem uma lista por item, na ordem dos subItems. Não há peso por
 // ponto: o edital diz que cada questão vale de 0 a 4, mas não publica a divisão
@@ -418,5 +420,245 @@ export const famerpExpectedChecks: Record<string, string[][]> = {
   disc_famerp_2022_q20: [
     ['R_eq = 12,5 Ω.', 'i = 0,40 A.'],
     ['V_a = V_b e as duas igualdades de queda de tensão.', 'Divisão que chega a R₁R₄ = R₂R₃.'],
+  ],
+  disc_famerp_2021_q01: [
+    ['Cálcio.', 'Anticorpos (imunoglobulinas, IgA).'],
+    ['Sucção estimula nervos do mamilo e o hipotálamo.', 'Prolactina: produção do leite.', 'Ocitocina: ejeção do leite.'],
+  ],
+  disc_famerp_2021_q02: [
+    ['Hemácias.', 'Respiração celular aeróbia.'],
+    ['Menor que 95%.', 'Menor pressão parcial de O₂ na altitude.', 'Adaptação: mais hemácias só depois de algum tempo.'],
+  ],
+  disc_famerp_2021_q03: [
+    ['Dois entre predadores, parasitas e competidores.'],
+    ['Lagarto.', 'É ectotérmico: temperatura próxima da do ambiente.', 'Fosseta loreal percebe diferença de temperatura.'],
+  ],
+  disc_famerp_2021_q04: [
+    ['Dois entre temperatura, pH, concentração do substrato e inibidores.'],
+    ['Ribozima: só transcrição.', 'Enzima: transcrição e tradução.'],
+  ],
+  disc_famerp_2021_q05: [
+    ['Solução 3.', 'Osmose.'],
+    ['Lactobacilo é bactéria com parede celular.', 'A parede resiste à entrada de água e impede a lise.'],
+  ],
+  disc_famerp_2021_q06: [
+    ['Malária.', 'Picada da fêmea de Anopheles.'],
+    ['Momento 2.', 'Início da subida da temperatura, ligada à ruptura das hemácias e à liberação de toxinas.'],
+  ],
+  disc_famerp_2021_q07: [
+    ['Da mãe.', 'Permutação (crossing-over).'],
+    ['37%.', 'Genes no mesmo cromossomo (ligação gênica), sem segregação independente.'],
+  ],
+  disc_famerp_2021_q08: [
+    ['Proteção e dispersão das sementes.', 'Embrião.'],
+    ['Cipó-chumbo.', 'Holoparasita: não faz fotossíntese e retira açúcares da seiva elaborada.'],
+  ],
+  disc_famerp_2021_q09: [
+    ['Óxido (Fe₂O₃).', 'Sal (FeCl₃).'],
+    ['Soma 12.', '0,004 mol de FeCl₃.', '0,012 mol de HCl.'],
+  ],
+  disc_famerp_2021_q10: [
+    ['Monofásico.', 'H₂.'],
+    ['p(CO₂) = 0,90 atm.', 'H₂ < Ar < CO₂.'],
+  ],
+  disc_famerp_2021_q11: [
+    ['Chuva ácida.', '0,1968 g (cerca de 0,20 g).'],
+    ['K = [SO₂·H₂O]/p(SO₂).', 'p = 200 Pa.', 'Qualidade moderada.'],
+  ],
+  disc_famerp_2021_q12: [
+    ['Ânodo.', 'Fe → Fe²⁺ + 2 e⁻.'],
+    ['Fe²⁺ + 2 H₂O ⇌ Fe(OH)₂ + 2 H⁺.', 'Caráter ácido.'],
+  ],
+  disc_famerp_2021_q13: [
+    ['NaOH.', 'CaO é óxido básico e forma Ca(OH)₂ com a água.'],
+    ['[OH⁻] = 10⁻² mol/L.', '2 mol de OH⁻.', '50 L de CO₂.'],
+  ],
+  disc_famerp_2021_q14: [
+    ['Álcool.', 'Fórmula do metilpropan-1-ol.'],
+    ['Fórmula H₃C–CO–CH₃.', 'Propanona (acetona).'],
+  ],
+  disc_famerp_2021_q15: [
+    ['4 800 h.', '1,0 × 10⁵ km/h.'],
+    ['Velocidade angular relativa: 1/T = 1/1,0 − 1/1,9.', 'Cerca de 25,3 meses.'],
+  ],
+  disc_famerp_2021_q16: [
+    ['40 m/s.', '2,0 × 10⁶ J.'],
+    ['g em Marte = 4,0 m/s².', '36 J.'],
+  ],
+  disc_famerp_2021_q17: [
+    ['T = 250 K.', '4,15 m³.'],
+    ['β = 2α = 4,4 × 10⁻⁵ ºC⁻¹.', 'Diminuição de cerca de 0,23 cm².'],
+  ],
+  disc_famerp_2021_q18: [
+    ['F = 1,6 N.', 'μ = 0,20.'],
+    ['Q_Cx = 3,2 kg·m/s.', 'Q_Cy = 3,6 kg·m/s, no sentido positivo de y.'],
+  ],
+  disc_famerp_2021_q19: [
+    ['Raio 1 refletido passa por F.', 'Raio 2 volta sobre si mesmo.'],
+    ['p′ = 45 cm.', 'Imagem de 3,0 cm, invertida.'],
+  ],
+  disc_famerp_2021_q20: [
+    ['3,0 V.', '1,5 A.'],
+    ['R = 8,0 Ω.', 'ρ = 4,8 × 10⁻⁷ Ω·m.'],
+  ],
+  disc_famerp_2020_q01: [
+    ['Predação.', 'Enzimas digestivas (proteases).'],
+    ['Autótrofas: fazem fotossíntese.', 'Obtêm nitrogênio, escasso no solo em que vivem.'],
+  ],
+  disc_famerp_2020_q02: [
+    ['Pelos absorventes.', 'Epiderme (protoderme).'],
+    ['Há água no solo, mas a planta não consegue absorvê-la.', 'Sal deixa o solo hipertônico e a raiz perde água por osmose.'],
+  ],
+  disc_famerp_2020_q03: [
+    ['Mastigação ou início da deglutição.', 'Defecação (esfíncter anal externo).'],
+    ['Músculo liso.', 'Gastrina secretada pelo estômago estimula o suco gástrico.'],
+  ],
+  disc_famerp_2020_q04: [
+    ['Cromossomo X.', 'Fase G₁.'],
+    ['X condensado não é transcrito.', 'Um só X ativo em cada sexo: quantidades semelhantes de RNA e de proteínas.'],
+  ],
+  disc_famerp_2020_q05: [
+    ['Bruna (AB).', 'Aglutinação com anti-A e anti-B revela os antígenos A e B.'],
+    ['Soro anti-Rh (anti-D) na mãe, até 72 h após o parto.', 'Destrói hemácias Rh+ do feto antes da sensibilização da mãe.'],
+  ],
+  disc_famerp_2020_q06: [
+    ['Planta 2.', 'CO₂ ou temperatura.'],
+    ['Planta 1.', 'Abaixo do ponto de compensação: respira mais do que fotossintetiza.'],
+  ],
+  disc_famerp_2020_q07: [
+    ['Erro: chamá-los de insetos.', 'São aracnídeos.'],
+    ['Óvulo se desenvolve sem fecundação.', 'Zangão.'],
+  ],
+  disc_famerp_2020_q08: [
+    ['Centríolos: formam o corpúsculo basal e organizam os microtúbulos.', 'Mitocôndrias: ATP para o movimento (também aceitável).'],
+    ['Cílios da traqueia não removem o muco.', 'Flagelo do espermatozoide não se move.'],
+  ],
+  disc_famerp_2020_q09: [
+    ['Fase A: água e KMnO₄.', 'Fase B: hexano e I₂.'],
+    ['40 g de butan-1-ol e 65 g de hexano.', 'Cerca de 38% em massa.'],
+  ],
+  disc_famerp_2020_q10: [
+    ['CO₂ + H₂O ⇌ H₂CO₃.', 'NH₄OH.'],
+    ['H₂S é o agente redutor.', '2 H⁺ e 2 OH⁻ se neutralizam.'],
+  ],
+  disc_famerp_2020_q11: [
+    ['CH₄ + 2 O₂ → CO₂ + 2 H₂O.', 'Tetraédrica.'],
+    ['8 mol de biogás.', '4,8 mol de CH₄.', '962,5 kJ/mol.'],
+  ],
+  disc_famerp_2020_q12: [
+    ['Lewis: C com quatro pares ligantes e Br com três pares livres.', 'Aquecer diminui o rendimento (reação exotérmica).'],
+    ['[H⁺] = 10⁻⁴ mol/L.', 'pH = 4.', 'Amarela.'],
+  ],
+  disc_famerp_2020_q13: [
+    ['10 elétrons.', 'Al(OH)₃.'],
+    ['19 300 C, ou 0,2 mol de elétrons.', '1,8 g.'],
+  ],
+  disc_famerp_2020_q14: [
+    ['Amida.', 'H₂C=CH–COOH (ácido propenoico).'],
+    ['Fórmula do copolímero com –COO⁻K⁺ e –CONH₂ laterais.', 'Grupos polares: íon-dipolo e ligações de hidrogênio com a água.'],
+  ],
+  disc_famerp_2020_q15: [
+    ['1,5 m/s².', 's = 10t + 0,75t² (SI).'],
+    ['150 m e 175 m em 10 s.', 'Encontro em t = 15 s.', '300 m.'],
+  ],
+  disc_famerp_2020_q16: [
+    ['3,3 × 10⁻³ kg.', '1,1 kg/m³.'],
+    ['E = 3,9 × 10⁻² N.', 'N = 6,0 × 10⁻³ N.'],
+  ],
+  disc_famerp_2020_q17: [
+    ['h = 80 m.', 'v = 30 m/s.'],
+    ['Perda de 3,0 × 10⁴ J.', 'F = 1,5 × 10³ N.'],
+  ],
+  disc_famerp_2020_q18: [
+    ['160 ºRP.'],
+    ['ΔV = 3,6 × 10⁻³ cm³.', 'd = 3,0 cm.'],
+  ],
+  disc_famerp_2020_q19: [
+    ['Ângulos com a normal: 30° e 45°.', 'n_A = 2,84.'],
+    ['Ângulo limite de 49°.', '60° > 49°: reflexão total.'],
+  ],
+  disc_famerp_2020_q20: [
+    ['Eixo y, sentido positivo.', '5,0 × 10⁴ N/C.'],
+    ['Eixo z, sentido positivo.', '1,0 T.'],
+  ],
+  disc_famerp_2019_q01: [
+    ['Dois gametas.', 'Espermatozoide.'],
+    ['Cinco cordões.', 'Líquido amniótico: proteção contra choques e dessecação.'],
+  ],
+  disc_famerp_2019_q02: [
+    ['Sensorial (aferente).', 'Motor (eferente).'],
+    ['Resposta elaborada na medula espinhal.', 'Sem participação do encéfalo.'],
+  ],
+  disc_famerp_2019_q03: [
+    ['Caramujo (Biomphalaria).', 'Penetração das cercárias pela pele, na água.'],
+    ['Variabilidade prévia: alguns já são resistentes.', 'A droga seleciona os resistentes, que se reproduzem.'],
+  ],
+  disc_famerp_2019_q04: [
+    ['Preta e branca.'],
+    ['Fêmea mmbb e macho MmBb.', '1/4 (25%).'],
+  ],
+  disc_famerp_2019_q05: [
+    ['Curva 3.', 'Antibióticos.'],
+    ['Competição interespecífica.', 'Exclusão competitiva, migração ou separação de nichos.'],
+  ],
+  disc_famerp_2019_q06: [
+    ['Abiogênese (geração espontânea).', 'Vida surge de matéria sem vida.'],
+    ['Fervura esterilizou e a curva do gargalo reteve os micro-organismos.', 'Frasco aberto: contato com o ar, contra o argumento do princípio ativo.'],
+  ],
+  disc_famerp_2019_q07: [
+    ['Briófitas e gimnospermas.'],
+    ['Esporófito (ou zigoto).', 'Dois alelos por gene: célula diploide.'],
+  ],
+  disc_famerp_2019_q08: [
+    ['Fagocitose.', 'Neutrófilo ou macrófago.'],
+    ['Vasodilatação: mais sangue e saída de leucócitos (diapedese).', 'Hipertermia: acelera a defesa e dificulta os micro-organismos.'],
+  ],
+  disc_famerp_2019_q09: [
+    ['2 NaHCO₃ → Na₂CO₃ + H₂O + CO₂.', 'Lewis do CO₂: duas duplas e dois pares livres em cada O.'],
+    ['33,6 g.', '0,4 mol/L.'],
+  ],
+  disc_famerp_2019_q10: [
+    ['4 elementos.', '3 substâncias.'],
+    ['n = 0,06 mol.', '2,64 g.'],
+  ],
+  disc_famerp_2019_q11: [
+    ['Cu: 4º período, grupo 11; Zn: 4º período, grupo 12.', 'Mesmo número de camadas eletrônicas.'],
+    ['0,02 mol de Zn, ou 1,3 g.', '40%.'],
+  ],
+  disc_famerp_2019_q12: [
+    ['Mg²⁺ + 2 e⁻ → Mg.', 'Cátodo.'],
+    ['[H⁺] = 10⁻² mol/L.', '5,0 × 10⁻⁴ mol de Mg(OH)₂.'],
+  ],
+  disc_famerp_2019_q13: [
+    ['Ácido fórmico.', 'Maior Ka: mais íons em solução.'],
+    ['Grau de ionização diminui.', 'Íon comum (acetato) desloca o equilíbrio para a esquerda.'],
+  ],
+  disc_famerp_2019_q14: [
+    ['Aldeído.', 'Álcool.'],
+    ['7 560 kJ.', '2,7 mol.', '486 g.'],
+  ],
+  disc_famerp_2019_q15: [
+    ['20 km.'],
+    ['Trabalho de 1,4 × 10⁶ J.', '1,4 × 10⁵ W.'],
+  ],
+  disc_famerp_2019_q16: [
+    ['2,0 × 10⁵ m/s.', 'Vetor de mesma direção e sentido oposto ao de vₐ.'],
+    ['m = 6,8 × 10⁻²⁷ kg.', '4,76 × 10⁻²⁰ N·s.'],
+  ],
+  disc_famerp_2019_q17: [
+    ['Peso de 240 N.', '8 000 Pa.'],
+    ['Empuxo de 30 N.', '210 N.'],
+  ],
+  disc_famerp_2019_q18: [
+    ['T_B = 600 K.', '300 K.'],
+    ['ΔU = 0 na isoterma.', '3 700 J.'],
+  ],
+  disc_famerp_2019_q19: [
+    ['Semelhança: d/90 = 20/200.', '9,0 cm.'],
+    ['p = 160 cm e p′ = 40 cm.', 'f = 32 cm.'],
+  ],
+  disc_famerp_2019_q20: [
+    ['Q = 3,2 × 10⁻⁸ C.', '8,0 × 10⁻³ A.'],
+    ['80 N/C e 50 N/C em sentidos opostos.', '30 N/C.'],
   ],
 };
