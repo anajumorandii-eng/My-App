@@ -1002,4 +1002,186 @@ export const unicampExpectedChecks: Record<string, string[][]> = {
     ['Três processos corretos.', 'Todos os seis corretos.'],
     ['Evaporação e dissolução.', 'Justifica pelas interações intermoleculares.'],
   ],
+
+  // 2019, Língua Portuguesa e Literaturas
+  disc_unicamp_2019_lp_q01: [
+    ['Cena final: duelo para proteger a família.', 'Relaciona o sacrifício à lição moral.'],
+    ['Surra e marca a ferro, a mando do Major Consilva.', 'De violento a homem penitente e virtuoso.'],
+  ],
+  disc_unicamp_2019_lp_q02: [
+    ['“Vos”: os leitores.', '“Elas”: as meninas sérias.'],
+    ['Ousar: agir, transgredir.', 'Lustrar pecados: desejo contido, com o título.'],
+  ],
+  disc_unicamp_2019_lp_q03: [
+    ['Relação entre história e ficção.', 'Importância para reescrever o cerco.'],
+    ['Deleatur: sinal para apagar.', 'Poder de alterar o texto e a história.'],
+  ],
+  disc_unicamp_2019_lp_q04: [
+    ['Crônica: inimigo com armas e poder.', 'Charge: bala que despedaça a flor.'],
+    ['Charge: a flor renasce e se multiplica.', 'Poema: a flor fura o asfalto.'],
+  ],
+  disc_unicamp_2019_lp_q05: [
+    ['Exige domínio de instrumentos culturais.', 'Esse domínio depende de privilégio social.'],
+    ['Usar a internet exige leitura lenta.', 'Livros e professores ensinam essa leitura.'],
+  ],
+  disc_unicamp_2019_lp_q06: [
+    ['Expressão: o rei está morto.', 'No jogo, o rei não morre.'],
+    ['Grandeza em saber abandonar a partida.', 'Jogo inacabado, que pode recomeçar.'],
+  ],
+
+  // 2019, Matemática
+  disc_unicamp_2019_mat_q01: [
+    ['Lê 15 km/l a 100 km/h.', '4 litros.'],
+    ['Lê o máximo de 20 km/l.', '1 000 km.'],
+  ],
+  disc_unicamp_2019_mat_q02: [
+    ['Somas primas: 2, 3, 5 e 7.', '9 maneiras.'],
+    ['Usa soma das probabilidades igual a 1.', '12/25, 6/25, 4/25 e 3/25.'],
+  ],
+  disc_unicamp_2019_mat_q03: [
+    ['f(−1) = c + 5 e f(1) = c − 1.', 'c = −1 ± √10.'],
+    ['Fatora e divide por p − q ≠ 0.', 'p + q = 3/2 não é inteiro.'],
+  ],
+  disc_unicamp_2019_mat_q04: [
+    ['Reta AB: x + y = 5.', 'Ponto (−4, 9).'],
+    ['Centro (2, 3) e raio √2.', '(x − 2)² + (y − 3)² = 2.'],
+  ],
+  disc_unicamp_2019_mat_q05: [
+    ['Monta e iguala os dois produtos.', 'a = 1 e b qualquer, ou a = −1 e b = 1.'],
+    ['Considera também k = 0.', 'tan θ = −1 ou tan θ = 2.'],
+  ],
+  disc_unicamp_2019_mat_q06: [
+    ['1 litro = 1 000 cm³ e h = 250/π.', '(8π + 1 000) cm².'],
+    ['d² = 16 + h² e h² = 2d.', 'd = (1 + √17) cm.'],
+  ],
+
+  // 2019, História
+  disc_unicamp_2019_his_q01: [
+    ['Questionar ideias preconcebidas.', 'Cosmos perfeito, com a Terra no centro.'],
+    ['Unidade política e religiosa do Império.', 'Explica o papel do cristianismo no poder.'],
+  ],
+  disc_unicamp_2019_his_q02: [
+    ['Alteridade: descreve o outro com suas referências.', 'Circulação mundial de pessoas e notícias.'],
+    ['Ponto de vista indígena.', 'Leitura não eurocêntrica da colonização.'],
+  ],
+  disc_unicamp_2019_his_q03: [
+    ['Segunda Revolução Industrial.', 'Imperialismo ou outra característica.'],
+    ['Crença no avanço pela ciência e técnica.', 'Relação com a guerra ou crise da ideia.'],
+  ],
+  disc_unicamp_2019_his_q04: [
+    ['Pressuposto: convivência racial harmoniosa.', 'Questionada por esconder o racismo.'],
+    ['Movimento identificado.', 'Descrição de suas reivindicações.'],
+  ],
+  disc_unicamp_2019_his_q05: [
+    ['Líder religioso e promessa de salvação.', 'Exclusão social do sertanejo.'],
+    ['Cultura: linguagem própria, contra o padrão comercial.', 'Política: denúncia da desigualdade.'],
+  ],
+  disc_unicamp_2019_his_q06: [
+    ['Pós-Segunda Guerra, com refugiados na Europa.', 'Proteger e assistir refugiados.'],
+    ['Refugiado perde a proteção do seu Estado.', 'Direitos humanos valem para todos.'],
+  ],
+
+  // 2019, Geografia
+  disc_unicamp_2019_geo_q01: [
+    ['Rio Grande do Sul: arroz.', 'Semiárido: fruticultura.'],
+    ['Crédito rural subsidiado.', 'Médias e grandes propriedades.'],
+  ],
+  disc_unicamp_2019_geo_q02: [
+    ['Catalunha.', 'País Basco.'],
+    ['Uma expressão, como a xenofobia.', 'Outra, como o protecionismo.'],
+  ],
+  disc_unicamp_2019_geo_q03: [
+    ['Ar frio avança sobre ar quente.', 'Friagem.'],
+    ['Alísios: origem nos trópicos.', 'Muita chuva na faixa equatorial.'],
+  ],
+  disc_unicamp_2019_geo_q04: [
+    ['Cenário B.', 'Maior inclinação do terreno.'],
+    ['Água transborda e cobre área normalmente seca.', 'Lagos, açudes ou barragens.'],
+  ],
+  disc_unicamp_2019_geo_q05: [
+    ['Desconcentração ou interiorização.', 'Agronegócio.'],
+    ['Cidades articuladas por fluxos.', 'Goiânia: metrópole regional.'],
+  ],
+  disc_unicamp_2019_geo_q06: [
+    ['Terceirização: repassar atividade a outra empresa.', 'Precarização: perda de direitos e condições.'],
+    ['Meio: atividade de apoio.', 'Fim: objetivo da empresa.'],
+  ],
+
+  // 2019, Ciências Biológicas
+  disc_unicamp_2019_bio_q01: [
+    ['Água líquida e sua função.', 'Rochas ou minerais e sua função.'],
+    ['Fator ao acaso, como mutação ou deriva.', 'Mutação gera variabilidade.'],
+  ],
+  disc_unicamp_2019_bio_q02: [
+    ['Extrato degrada o PE sem mastigação.', '100 horas.'],
+    ['Gene de uma espécie no genoma de outra.', 'Gene da PETase.'],
+  ],
+  disc_unicamp_2019_bio_q03: [
+    ['X: moluscos; Y: platelmintos.', 'Espaços preenchidos e exemplos corretos.'],
+    ['Platelmintos à esquerda; moluscos à direita.', 'Cladograma: parentesco evolutivo.'],
+  ],
+  disc_unicamp_2019_bio_q04: [
+    ['Planta com micorriza cresce mais.', 'Mutualismo, positivo para os dois.'],
+    ['Planta cresce com menos fertilizante.', 'Menos N₂O ou mais oxigênio na água.'],
+  ],
+  disc_unicamp_2019_bio_q05: [
+    ['Dois papéis, como fuso e cílios.', 'MAP2.'],
+    ['Axônio conduz o impulso nervoso.', 'Formam e modificam sinapses.'],
+  ],
+  disc_unicamp_2019_bio_q06: [
+    ['CG.', 'Inserção desloca a leitura; deleção perde um pixel.'],
+    ['Duas bases: pixel; três bases: aminoácido.', 'Ribossomo.'],
+  ],
+
+  // 2019, Física
+  disc_unicamp_2019_fis_q01: [
+    ['Usa v² = v₀² + 2ad.', '0,05 m/s².'],
+    ['Reta de 0,4 a 1,2 m/s em 15 s.', 'Área: 12 m.'],
+  ],
+  disc_unicamp_2019_fis_q02: [
+    ['Áreas proporcionais aos tempos.', '68 800 km/h.'],
+    ['Conserva a quantidade de movimento.', 'V_B = (3M − m)v₀/(M + m); razão 2,96.'],
+  ],
+  disc_unicamp_2019_fis_q03: [
+    ['1 a 2 com pressão constante; 2 a 3 isotérmica.', '300 K.'],
+    ['Trabalho é a área do ciclo.', 'Cerca de 0,76(P₄ − P₁)(V₂ − V₁).'],
+  ],
+  disc_unicamp_2019_fis_q04: [
+    ['n = 3 e L ≈ 3,4 cm.', '15 kHz.'],
+    ['Conserva energia: mgd = kd²/2.', '0,5 mm.'],
+  ],
+  disc_unicamp_2019_fis_q05: [
+    ['Lê q ≈ 50 μC.', '2,5 V.'],
+    ['Leis dos nós e das malhas.', '60 μA.'],
+  ],
+  disc_unicamp_2019_fis_q06: [
+    ['Lê λmax = 500 nm.', '6 000 K.'],
+    ['Reflexão no mesmo ângulo para as duas cores.', 'Azul mais perto da normal que o vermelho.'],
+  ],
+
+  // 2019, Química
+  disc_unicamp_2019_qui_q01: [
+    ['x: mel; y: frutas; z: cana.', 'Liga pH baixo e duração ao desgaste.'],
+    ['Fluoroapatita tem Kps menor.', 'Ca²⁺ e PO₄³⁻ comuns às duas equações.'],
+  ],
+  disc_unicamp_2019_qui_q02: [
+    ['Reduzir o teor de NaCl.', 'Trocar NaCl por outros sais.'],
+    ['Conclusão coerente com os dados.', 'Compara os valores de duas formulações.'],
+  ],
+  disc_unicamp_2019_qui_q03: [
+    ['Desvantagem, como uso de combustível fóssil.', '2 C₃H₆O₃ → C₆H₁₀O₅ + H₂O.'],
+    ['Desvantagem, como metano ou lentidão.', 'Equação de decomposição balanceada.'],
+  ],
+  disc_unicamp_2019_qui_q04: [
+    ['Formulação (ou pesticida C).', 'Morte em concentração menor, pelo gráfico.'],
+    ['Testar a formulação completa.', 'Mistura mais tóxica que o princípio ativo.'],
+  ],
+  disc_unicamp_2019_qui_q05: [
+    ['Monta o sistema com os dois frutos.', '≈ 9,4 kJ/g (carboidratos) e ≈ 44,1 kJ/g (lipídios).'],
+    ['Escolhe o lipídio.', 'Equação com 3 NaOH, glicerol e sabão.'],
+  ],
+  disc_unicamp_2019_qui_q06: [
+    ['Cloreto também se oxida, junto com a água.', 'Utilidade, como hidrogênio limpo.'],
+    ['IrOₓ interno e MnOₓ externo.', '2 H₂O → O₂ + 4 H⁺ + 4 e⁻.'],
+  ],
 };
