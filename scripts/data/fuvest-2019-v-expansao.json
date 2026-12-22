@@ -2818,8 +2818,8 @@
   "steps": [
    "Com AB = 1 e BC = 2, o triângulo tem ângulo reto em A, 30° em C e 60° em B.",
    "1ª rotação, em torno de C, até A tocar o solo: CB sai do solo e CA, que fazia 30° com ele do outro lado, vai até o solo: giro de 180° − 30° = 150°. B percorre arco de raio 2: (150/360) × 2π × 2 = 5π/3.",
-   "2ª rotação, em torno de A, até B tocar o solo: giro de 180° − 90° = 90°; B percorre arco de raio 1: π/2. Aí BC volta ao solo.",
-   "Total: 5π/3 + π/2 = 13π/6 (C).",
+   "2ª rotação, em torno de A, até B tocar o solo: giro de 180° − 90° = 90°; B percorre arco de raio 1: π/2. Agora é AB que está no solo.",
+   "3ª rotação, em torno de B, até C tocar o solo: giro de 180° − 60° = 120°, e BC volta ao solo; B é o pivô e não se move. Total: 5π/3 + π/2 + 0 = 13π/6 (C).",
    "Alternativa C."
   ],
   "trap": "Girar 30° na primeira rotação, em vez de 150°.",
@@ -2829,8 +2829,8 @@
   ],
   "transfer": "Exercício autoral: qual o caminho de A nesse movimento?",
   "criteria": [
-   "Na 1ª rotação, arco de raio √3 e 150°: 5√3π/6; na 2ª, A não se move.",
-   "Raio AC = √3."
+   "Na 1ª rotação, arco de raio √3 e 150°: 5√3π/6; na 2ª, A é o pivô; na 3ª, arco de raio 1 e 120°: 2π/3. Total 5√3π/6 + 2π/3.",
+   "Raio AC = √3; raio AB = 1."
   ],
   "difficulty": "hard",
   "options": [
