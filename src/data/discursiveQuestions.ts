@@ -41,6 +41,7 @@ import { unicamp2021Discursive } from './discursiveUnicamp2021';
 import { unicamp2020Discursive } from './discursiveUnicamp2020';
 import { unicamp2019Discursive } from './discursiveUnicamp2019';
 import { fuvest2026Discursive } from './discursiveFuvest2026';
+import { fuvestCiencias2024Discursive } from './discursiveFuvestCiencias2024';
 import { fuvestCiencias2025Discursive } from './discursiveFuvestCiencias2025';
 import { fuvestCiencias2026Discursive } from './discursiveFuvestCiencias2026';
 import { fuvest2025Discursive } from './discursiveFuvest2025';
@@ -56,66 +57,6 @@ export const boardExamStructure: Record<string, string> = {
 };
 
 export const discursiveQuestions: DiscursiveQuestion[] = [
-  {
-    id: 'disc_fuvest_bio_2024',
-    topicId: 'bio_fisio_animal',
-    board: 'Fuvest',
-    year: 2024,
-    subject: 'Biologia',
-    topic: 'Hematologia e imunologia — interpretação de exame de sangue',
-    prompt: 'Um exame de sangue de um paciente adulto apresenta os resultados de vários parâmetros da série vermelha (hemoglobina, hematócrito) e da série branca (leucócitos totais, neutrófilos, entre outros), acompanhados dos respectivos valores de referência.',
-    subItems: [
-      { letter: 'a', prompt: 'Que evidências permitem dizer que essa pessoa não tem um quadro de anemia?' },
-      { letter: 'b', prompt: 'Cite todos os elementos que permitem afirmar que essa pessoa tem um quadro infeccioso e inflamatório.' },
-    ],
-    modelAnswer: [
-      'Item a: os valores da série vermelha (hemoglobina e hematócrito) estão dentro da faixa de referência normal — não há sinal de anemia.',
-      'Item b: leucocitose (contagem de leucócitos totais acima do normal), impulsionada principalmente por neutrófilos elevados — os neutrófilos são células fagocitárias que aumentam rapidamente em processos infecciosos/inflamatórios, especialmente de origem bacteriana.',
-    ],
-    suggestedMinutes: 16,
-    uncertain: true,
-    note: 'O item (c) original desta questão (identificação do patógeno específico a partir da tabela) não pôde ser confirmado com confiança e foi omitido aqui — os itens (a) e (b) têm boa cobertura de fontes.',
-  },
-  {
-    id: 'disc_fuvest_fis_2024',
-    topicId: 'fis_calorimetria',
-    board: 'Fuvest',
-    year: 2024,
-    subject: 'Física',
-    topic: 'Termologia e densidade — degelo do Ártico',
-    prompt: 'Um estudo mostrou que, desde o início do século XXI, o volume de gelo acumulado no oceano Ártico durante o inverno diminuiu em cerca de 6000 km³. Dados: densidade do gelo = 0,92 g/cm³; área do oceano Ártico ≈ 1,5×10⁷ km²; calor específico do gelo = 2×10³ J/(kg·°C); calor latente de fusão do gelo = 3×10⁵ J/kg.',
-    subItems: [
-      { letter: 'a', prompt: 'Estime, em kg, o acréscimo na massa de água no oceano devido ao degelo no Ártico desde o início do século XXI.' },
-      { letter: 'b', prompt: 'Se todo esse gelo perdido formasse uma camada sobre a superfície do oceano Ártico, qual seria a espessura dessa camada?' },
-      { letter: 'c', prompt: 'Estime a mínima quantidade de energia (em joules) para derreter completamente uma tonelada de gelo inicialmente a −20°C.' },
-    ],
-    modelAnswer: [
-      'Item a: V = 6000 km³ = 6×10¹² m³; massa = densidade × V = 0,92×10³ kg/m³ × 6×10¹² m³ ≈ 5,5×10¹⁵ kg.',
-      'Item b: espessura = V / área = 6×10¹² m³ / 1,5×10¹³ m² = 0,4 m (40 cm).',
-      'Item c: Q = m·c·ΔT + m·Lf = (1000×2000×20) + (1000×3×10⁵) = 4×10⁷ + 3×10⁸ = 3,4×10⁸ J.',
-    ],
-    suggestedMinutes: 20,
-  },
-  {
-    id: 'disc_fuvest_qui_2024',
-    topicId: 'qui_equilibrio',
-    board: 'Fuvest',
-    year: 2024,
-    subject: 'Química',
-    topic: 'Equilíbrio químico — intemperismo e acidificação dos oceanos',
-    prompt: 'Alguns minerais alcalinos, em contato com soluções ácidas, sofrem intemperismo químico. Quanto menor a razão Si:O de um mineral, maior sua propensão ao intemperismo (e à neutralização de ácido). A queima de combustíveis fósseis e a emissão de CO₂ resultam na acidificação dos oceanos, pois o CO₂ atmosférico governa o equilíbrio do carbonato na água do mar.',
-    subItems: [
-      { letter: 'a', prompt: 'Entre minerais com razões Si:O diferentes, qual teria maior capacidade de neutralizar uma mesma quantidade de chuva ácida? Justifique.' },
-      { letter: 'b', prompt: 'Seria possível remover CO₂ da atmosfera dispersando grandes quantidades de minerais alcalinos no oceano? Explique com base nos equilíbrios químicos envolvidos.' },
-    ],
-    modelAnswer: [
-      'Item a: o mineral com a menor razão Si:O (ex.: olivina) consome maior quantidade de íons H⁺ por unidade de massa e, portanto, tem maior capacidade de neutralizar chuva ácida.',
-      'Item b: sim — minerais alcalinos consomem H⁺, deslocando o equilíbrio carbonato/bicarbonato no sentido de favorecer a captura de CO₂ dissolvido, reduzindo a acidez oceânica (mecanismo análogo ao "enhanced weathering").',
-    ],
-    suggestedMinutes: 18,
-    uncertain: true,
-    note: 'A tabela original com os valores exatos da razão Si:O de cada mineral não pôde ser recuperada com confiança — a questão é apresentada aqui em versão conceitual, sem os números da tabela.',
-  },
   {
     id: 'disc_fuvest_mat_2022',
     topicId: 'mat_dados_probabilidade',
@@ -984,6 +925,7 @@ export const discursiveQuestions: DiscursiveQuestion[] = [
   ...unicamp2020Discursive,
   ...unicamp2019Discursive,
   ...fuvest2026Discursive,
+  ...fuvestCiencias2024Discursive,
   ...fuvestCiencias2025Discursive,
   ...fuvestCiencias2026Discursive,
   ...fuvest2025Discursive,
