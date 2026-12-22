@@ -56,6 +56,8 @@ import { fuvest2021Discursive } from './discursiveFuvest2021';
 import { fuvestCiencias2021Discursive } from './discursiveFuvestCiencias2021';
 import { fuvest2022Discursive } from './discursiveFuvest2022';
 import { fuvest2023Discursive } from './discursiveFuvest2023';
+import { ufjfDiscursive } from './discursiveUfjf';
+import { fuvestComplementoDiscursive } from './discursiveFuvestComplemento';
 
 export const boardExamStructure: Record<string, string> = {
   Fuvest: '2ª fase em 2 dias, até 4h cada. Dia 1: 10 questões de Português + Redação. Dia 2: 12 questões das disciplinas da carreira — Medicina faz Biologia, Física e Química (4 de cada); Direito faz Geografia, História e Matemática (4 de cada). Cada questão vale de 0 a 5.',
@@ -63,6 +65,7 @@ export const boardExamStructure: Record<string, string> = {
   'Unesp / Vunesp': '2ª fase em 2 dias, 36 questões discursivas + redação, 5h por dia (dia 1: Humanas + Natureza/Matemática; dia 2: Linguagens + redação).',
   Famerp: '2º dia: 20 questões discursivas (8 de Biologia, 6 de Química, 6 de Física) e a redação, em 4h. Cada questão vale de 0 a 4 pontos.',
   Unifesp: 'Prova II (dia 2) com 20 questões discursivas, 5 de cada: Biologia, Química, Física e Matemática, em 4h.',
+  'UFJF / PISM': 'Avaliação seriada em três módulos anuais: o Módulo III só vale para quem já fez os dois primeiros. São 2 dias, 4h por dia, cada um com 20 objetivas e 10 discursivas. Medicina faz o caderno de Saúde: 5 discursivas de Português e 5 de Biologia no 1º dia, 5 de Física e 5 de Química no 2º. Direito faz o caderno de Humanas, que ainda não está aqui. Cada discursiva vale de 0 a 5.',
 };
 
 export const discursiveQuestions: DiscursiveQuestion[] = [
@@ -929,4 +932,6 @@ export const discursiveQuestions: DiscursiveQuestion[] = [
   ...fuvestCiencias2021Discursive,
   ...fuvest2022Discursive,
   ...fuvest2023Discursive,
+  ...fuvestComplementoDiscursive,
+  ...ufjfDiscursive,
 ];
