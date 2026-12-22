@@ -3,12 +3,13 @@
 // Química no 2º. Enunciados e respostas esperadas foram conferidos nos PDFs
 // publicados pela Copese; as respostas-modelo são escritas pelo CRIVO.
 //
-// Critérios e resposta moram no mesmo item porque a banca tem 80 questões de
+// Critérios e resposta moram no mesmo item porque a banca tem 140 questões de
 // três itens: em arquivos separados, a ordem dos itens teria de ser mantida à
 // mão em dois lugares.
 
 import type { DiscursiveQuestion } from '../types';
 import { mediaUrl } from '../lib/mediaBase';
+import { y2021, y2022, y2023 } from './discursiveUfjf2021a2023';
 
 const BOARD = 'UFJF / PISM';
 const UPLOADS = 'https://www2.ufjf.br/copese/wp-content/uploads/sites/42/';
@@ -18,6 +19,10 @@ const CADERNOS: Record<number, [string, string]> = {
   2026: ['2025/12/Saude-dia-1.pdf', '2025/12/Saude-dia-2.pdf'],
   2025: ['2024/12/Pism-3-Saude-Dia-1.pdf', '2024/12/Pism-3-Saude-Dia-2.pdf'],
   2024: ['2023/12/PROVA-PISM-2024-DIA_1-M%C3%93DULO_III-Sa%C3%BAde.pdf', '2023/12/PROVA-PISM-2024-DIA_2-M%C3%93DULO_III-Saude.pdf'],
+  // Em 2023 o caderno que vale é o da errata.
+  2023: ['2022/12/ERRATA-PROVA-PISM-2023-DIA_1-M%C3%93DULO_III-Sa%C3%BAde.pdf', '2022/12/ERRATA-PROVA-PISM-2023-DIA_2-M%C3%93DULO_III-Saude-1.pdf'],
+  2022: ['2022/02/PROVA-PISM-2022-DIA_1-M%C3%93DULO_III-Sa%C3%BAde.pdf', '2022/02/PROVA-PISM-2022-DIA_2-M%C3%93DULO_III-Sa%C3%BAde.pdf'],
+  2021: ['2021/02/PROVA-PISM-2021-DIA_1-M%C3%93DULO_III-SA%C3%9ADE.pdf', '2021/02/PROVA-PISM-2021-DIA_2-M%C3%93DULO_III-SA%C3%9ADE.pdf'],
 };
 
 const MATERIAS = { p: 'Língua Portuguesa', b: 'Biologia', f: 'Física', q: 'Química' } as const;
@@ -26,7 +31,7 @@ const MATERIAS = { p: 'Língua Portuguesa', b: 'Biologia', f: 'Física', q: 'Qu�
 type Item = [prompt: string, answer: string, checks: string[]];
 type Figura = [nome: string, alt: string];
 
-interface Entrada {
+export interface Entrada {
   code: string;
   topicId: string;
   topic: string;
@@ -39,6 +44,9 @@ interface Entrada {
 // O gabarito de 2027 ainda pode mudar: a banca publicou as respostas antes da
 // fase de recursos. Em 2024 e 2026 as versões finais tiveram correções.
 const PRELIMINAR = 'Conferida com a resposta esperada preliminar da banca, publicada antes dos recursos.';
+
+// Não há resposta esperada das discursivas de 2021 no site da Copese.
+const SEM_GABARITO = 'A banca não publicou a resposta esperada desta edição: a resolução é do CRIVO e não pôde ser comparada com a oficial.';
 
 const SEM_FIGURA = 'A imagem original não foi reproduzida; a descrição entre colchetes traz o que é preciso para responder.';
 
@@ -812,7 +820,7 @@ const y2024: Entrada[] = [
   },
 ];
 
-const EDICOES: [number, Entrada[]][] = [[2027, y2027], [2026, y2026], [2025, y2025], [2024, y2024]];
+const EDICOES: [number, Entrada[]][] = [[2027, y2027], [2026, y2026], [2025, y2025], [2024, y2024], [2023, y2023], [2022, y2022], [2021, y2021]];
 
 const LETRAS = ['a', 'b', 'c', 'd'];
 const idDe = (ano: number, code: string) => `disc_ufjf_${ano}_${code}`;
@@ -835,7 +843,7 @@ function montar(ano: number, e: Entrada): DiscursiveQuestion {
     suggestedMinutes: 15,
     sourceUrl: UPLOADS + CADERNOS[ano][dia],
     ...(e.figures ? { figures: e.figures.map(([nome, alt]) => ({ url: mediaUrl(`/question-media/discursivas/ufjf-pism-${ano}/${nome}.webp`), alt })) } : {}),
-    note: [origem, e.note, ano === 2027 ? PRELIMINAR : ''].filter(Boolean).join(' '),
+    note: [origem, e.note, ano === 2027 ? PRELIMINAR : '', ano === 2021 ? SEM_GABARITO : ''].filter(Boolean).join(' '),
   };
 }
 

@@ -9,7 +9,7 @@ import { discursiveMaxScore } from './discursiveScale.ts';
 const banco = discursiveQuestions.filter((q) => q.id.startsWith('disc_ufjf_'));
 const codigos = ['p', 'b', 'f', 'q'].flatMap((m) => [1, 2, 3, 4, 5].map((n) => `${m}0${n}`));
 
-for (const ano of [2027, 2026, 2025, 2024]) describe(`discursivas do PISM ${ano}, Módulo III, Saúde`, () => {
+for (const ano of [2027, 2026, 2025, 2024, 2023, 2022, 2021]) describe(`discursivas do PISM ${ano}, Módulo III, Saúde`, () => {
   const prova = banco.filter((q) => q.year === ano);
   it('traz os dois cadernos inteiros, sem id repetido', () => {
     assert.deepEqual(prova.map((q) => q.id), codigos.map((c) => `disc_ufjf_${ano}_${c}`));
