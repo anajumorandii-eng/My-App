@@ -11,6 +11,8 @@ import { fuvestCiencias2023Discursive, FUVEST_2023_CIENCIAS_IDS } from '../data/
 import { fuvestCiencias2024Discursive, FUVEST_2024_CIENCIAS_IDS } from '../data/discursiveFuvestCiencias2024.ts';
 import { fuvestCiencias2025Discursive, FUVEST_2025_CIENCIAS_IDS } from '../data/discursiveFuvestCiencias2025.ts';
 import { fuvestCiencias2026Discursive, FUVEST_2026_CIENCIAS_IDS } from '../data/discursiveFuvestCiencias2026.ts';
+import { fuvest2021Discursive, FUVEST_2021_GERAL_IDS } from '../data/discursiveFuvest2021.ts';
+import { fuvestCiencias2021Discursive, FUVEST_2021_CIENCIAS_IDS } from '../data/discursiveFuvestCiencias2021.ts';
 import { fuvest2022Discursive, FUVEST_2022_GERAL_IDS } from '../data/discursiveFuvest2022.ts';
 import { fuvestGeralExpectedChecks } from '../data/fuvestGeralExpectedChecks.ts';
 import { fuvestCienciasExpectedChecks } from '../data/fuvestCienciasExpectedChecks.ts';
@@ -61,6 +63,7 @@ describe(`discursivas Fuvest ${ano} — caderno de Direito`, () => {
 });
 
 const ciencias = [
+  [2021, FUVEST_2021_CIENCIAS_IDS, fuvestCiencias2021Discursive],
   [2022, FUVEST_2022_CIENCIAS_IDS, fuvestCiencias2022Discursive],
   [2023, FUVEST_2023_CIENCIAS_IDS, fuvestCiencias2023Discursive],
   [2024, FUVEST_2024_CIENCIAS_IDS, fuvestCiencias2024Discursive],
@@ -121,6 +124,7 @@ it('escala da nota por banca: Famerp e Unicamp 4, Fuvest 5, e nenhuma inventada 
 // Anos que entraram com a prova inteira: Português e as três matérias do 2º
 // dia que não estão no arquivo de Ciências.
 const gerais = [
+  [2021, FUVEST_2021_GERAL_IDS, fuvest2021Discursive],
   [2022, FUVEST_2022_GERAL_IDS, fuvest2022Discursive],
 ] as const;
 
