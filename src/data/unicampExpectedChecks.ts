@@ -358,4 +358,128 @@ export const unicampExpectedChecks: Record<string, string[][]> = {
     ['Captar água do ar é mais uma interferência no ciclo.', 'Pode suprir a falta de água onde o céu é seco.'],
     ['Atribui 1, 2 e 3 a três círculos de forma coerente.', 'Química no tratamento ou na prevenção da poluição, com exemplo.'],
   ],
+
+  // 2024, 1º dia (comum)
+  disc_unicamp_2024_d1_q01: [
+    ['Linguagem neutra: evita marcar masculino ou feminino, para incluir.', 'Estratégia que não marca gênero (e, x, @, ile), justificada.'],
+    ['Terminação -e em “últimes entrades”.', 'Entrada e teatro têm gênero fixo, sem oposição a neutralizar.'],
+  ],
+  disc_unicamp_2024_d1_q02: [
+    ['Transcreve as duas afirmações, sobre a crase e sobre o “da”.', 'Pertencimento em um caso, identidade no outro.'],
+    ['Pergunta em discurso direto, como “Vocês são desta terra?”.', 'Os povos pertencem à terra, e não o contrário.'],
+  ],
+  disc_unicamp_2024_d1_q03: [
+    ['Invasora que não entende as regras e julga os outros.', 'Também criança perdida que busca compreender: contradição.'],
+    ['Episódio da obra, com os personagens envolvidos.', 'Falta de empatia que fere sem intenção.'],
+  ],
+  disc_unicamp_2024_d1_q04: [
+    ['A Mangueira, sujeito coletivo.', 'Vocativo e primeira pessoa do plural como provas.'],
+    ['Religiosidade, com elemento da letra.', 'Cordialidade (ou alegria), com elemento da letra.'],
+  ],
+  disc_unicamp_2024_d1_q05: [
+    ['Paródia, não paráfrase.', 'Mantém a forma, mas troca a saudade por humor.'],
+    ['Discurso direto, de 3 a 5 linhas.', 'Uma característica do Coelho e uma do Chapeleiro.'],
+  ],
+  disc_unicamp_2024_d1_q06: [
+    ['Sororidade não inclui a vivência das mulheres negras.', 'Liga à herança colonial, racista e machista da língua.'],
+    ['Escrita como denúncia e debate sobre o racismo.', 'Lei leva esse debate à escola.'],
+  ],
+  disc_unicamp_2024_d1_q07: [
+    ['IA ajuda só quando o aluno já decompõe o problema; o professor dá a base.', 'Kw varia com a temperatura, logo pH neutro não é sempre 7.'],
+    ['Geometria de compostos de coordenação e codificação de estruturas 3D.', 'Simples x dupla; benzeno aromático x ciclohexano saturado.'],
+  ],
+  disc_unicamp_2024_d1_q08: [
+    ['Opressão: disciplinar; depressão: neoliberal.', 'Uma característica de cada regime.'],
+    ['Disciplinar: pouca liberdade e exploração por outro, com resistência.', 'Neoliberal: liberdade aparente e autoexploração.'],
+  ],
+  disc_unicamp_2024_d1_q09: [
+    ['Duas origens dos microplásticos.', 'Transporte por rios, esgoto ou vento e deposição no fundo ou na praia.'],
+    ['Relaciona calor específico e condutividade à variação de temperatura.', 'Efeito da proporção e da cor do plástico.'],
+  ],
+  disc_unicamp_2024_d1_q10: [
+    ['Sístole em b e d; diástole em a e c.', 'Mais sangue, mais luz absorvida e menos sinal.'],
+    ['Utilidade, como medir a frequência cardíaca.', 'Mudança no intervalo entre os picos.'],
+  ],
+
+  // 2024, Ciências Biológicas / Saúde
+  disc_unicamp_2024_bio_q01: [
+    ['Concentração maior nas rupturas e menor na democracia.', 'Dois exemplos, com períodos.'],
+    ['Duas políticas, como Plano Real e Bolsa Família.', 'Explica como elevam a renda dos mais pobres.'],
+  ],
+  disc_unicamp_2024_bio_q02: [
+    ['Espada quebrada e mulher errante, ou casamento e estudos.', 'Liga aos ideais de masculinidade e feminilidade.'],
+    ['Homens no espaço público e mulheres no privado, nos dois casos.', 'Contestação do papel feminino no século XX.'],
+  ],
+  disc_unicamp_2024_bio_q03: [
+    ['Proposta 1: Chapa 2, com 4,45x contra 3,55x.', 'Proposta 2: Chapa 1, por vencer em B e C; há mudança.'],
+    ['8x = 160.', '60, 20, 20 e 60 alunos.'],
+  ],
+  disc_unicamp_2024_bio_q04: [
+    ['Resolve −1/(2x + 3) = 3/5.', 'x = −7/3.'],
+    ['f(1) = (a − 1)/5 e a² − 3a − 18 = 0.', 'a = 6 ou a = −3.'],
+  ],
+  disc_unicamp_2024_bio_q05: [
+    ['Volume do cubo 1 e da pirâmide 1/3.', '4/3 m³.'],
+    ['Usa Pitágoras com a projeção de A.', '√14/2 m, para a pirâmide regular.'],
+  ],
+  disc_unicamp_2024_bio_q06: [
+    ['AF = 5√2 m.', 'Faltam 5(√2 − 1) m.'],
+    ['Triângulo de 25/2 e setor de 25π/2.', 'Setor de 135º com raio 10 − 5√2; total de cerca de 61,9 m².'],
+  ],
+  disc_unicamp_2024_bio_q07: [
+    ['Assoreamento e desmatamento, com menos pesca e caça.', 'Função das proteínas, explicada.'],
+    ['Bile do fígado emulsifica as gorduras.', 'Ácido graxo.'],
+  ],
+  disc_unicamp_2024_bio_q08: [
+    ['Peixes menores comem só frutos menores.', 'Sementes de frutos grandes deixam de ser dispersas.'],
+    ['Angiospermas, por terem fruto.', 'Epicarpo.'],
+  ],
+  disc_unicamp_2024_bio_q09: [
+    ['Indivíduo 1 é CC e indivíduo 3 é TT.', 'Filhos CT: 100%.'],
+    ['Leite fornece anticorpos.', 'Imunidade passiva, com o sistema imune ainda imaturo.'],
+  ],
+  disc_unicamp_2024_bio_q10: [
+    ['Define promotor e plasmídeo.', 'Permease em 1 e glicoquinase em 4.'],
+    ['Isola genes de enzimas eficientes na síntese de etanol.', 'Insere por vetor em microrganismo de interesse.'],
+  ],
+  disc_unicamp_2024_bio_q11: [
+    ['Matriz: ciclo do ácido tricarboxílico; cristas: cadeia de elétrons.', 'NADH e FADH₂.'],
+    ['Calor e voláteis associados a mais visitas.', 'Polinização para a planta e alimento para o inseto.'],
+  ],
+  disc_unicamp_2024_bio_q12: [
+    ['Não está de acordo.', 'A presa morta não se reproduz; a característica não a beneficia.'],
+    ['Actina e miosina.', 'Acetilcolina se liga ao receptor da fibra muscular.'],
+  ],
+  disc_unicamp_2024_bio_q13: [
+    ['Apoptose.', 'Separa os dedos, o que ajuda a locomoção na terra.'],
+    ['Brânquias dão lugar aos pulmões.', 'Passa a captar o oxigênio do ar.'],
+  ],
+  disc_unicamp_2024_bio_q14: [
+    ['Correspondência entre códons e aminoácidos.', 'Mais de um códon para o mesmo aminoácido.'],
+    ['Proteínas com aminoácidos sintéticos e novas funções.', 'Só há três códons de terminação.'],
+  ],
+  disc_unicamp_2024_bio_q15: [
+    ['Oxirredução: Hg + O₃ → HgO + O₂.', 'Hidrólise: HgO + H₂O → Hg(OH)₂.'],
+    ['Detecção 4, mitigação 1, remediação 2, sem mercúrio 3.', 'Filtros e máscaras reduzem o risco de inalar o vapor.'],
+  ],
+  disc_unicamp_2024_bio_q16: [
+    ['Cerca de 4,6 × 10¹³ toneladas de água.', 'Aumento de cerca de 0,06 K.'],
+    ['Causas: combustíveis fósseis, indústria, cidades e agropecuária.', 'Gases de efeito estufa retêm calor.'],
+  ],
+  disc_unicamp_2024_bio_q17: [
+    ['Água mais quente extrai mais.', 'Moagem fina tem mais superfície de contato.'],
+    ['Substância 1: mais polar, mais solúvel e menor Kow.', 'Justifica pelo tempo de máxima extração.'],
+  ],
+  disc_unicamp_2024_bio_q18: [
+    ['IV e UV mais refletidos; UV não é transmitido.', 'Visível mais absorvido e transmitido, pouco refletido.'],
+    ['Primeira aplicação com benefício, como barrar calor e UV.', 'Segunda aplicação com benefício, como gerar energia.'],
+  ],
+  disc_unicamp_2024_bio_q19: [
+    ['Equação de formação do CaC₂O₄ e K = 1/([Ca²⁺][C₂O₄²⁻]).', 'Supersaturada: soluto acima do previsto no equilíbrio.'],
+    ['Precipitação perto de 1 000 s sem citrato e de 4 000 s com citrato.', 'Citrato reduz o cálcio livre e retarda a formação do sólido.'],
+  ],
+  disc_unicamp_2024_bio_q20: [
+    ['Material seco inflama e propaga o fogo com facilidade.', 'Combustível, comburente e calor, com os papéis.'],
+    ['Fermentação é a causa; combustão, a consequência.', 'Função dos sensores de umidade, CO₂ e temperatura.'],
+  ],
 };
