@@ -16,6 +16,7 @@ import { famerp2024Discursive } from './discursiveFamerp2024';
 import { famerp2023Discursive } from './discursiveFamerp2023';
 import { famerp2022Discursive } from './discursiveFamerp2022';
 import { unifesp2026Discursive } from './discursiveUnifesp2026';
+import { unifesp2025Discursive } from './discursiveUnifesp2025';
 import { fuvest2026Discursive } from './discursiveFuvest2026';
 import { fuvest2025Discursive } from './discursiveFuvest2025';
 import { fuvest2024Discursive } from './discursiveFuvest2024';
@@ -375,22 +376,18 @@ export const discursiveQuestions: DiscursiveQuestion[] = [
     year: 2025,
     subject: 'Química',
     topic: 'Lipídios e reação de hidrogenação — trilinoleína',
-    prompt: 'A trilinoleína, de fórmula molecular C₅₇H₉₈O₆, é o triéster formado entre o glicerol e três moléculas de ácido linoleico, um ácido graxo de 18 carbonos com duas ligações duplas em cada cadeia. Ela é um dos componentes majoritários de vários óleos vegetais usados na alimentação humana.',
+    prompt: 'A nutrição humana requer três tipos de macronutrientes: carboidratos, proteínas e lipídios. Um determinado nutriente contém como componente principal o composto orgânico conhecido como trilinoleína (C₅₇H₉₈O₆), cuja fórmula estrutural é fornecida: três grupos éster ligados ao esqueleto do glicerol, cada um com uma cadeia de 18 carbonos e duas ligações duplas C=C.',
+    figures: [{ url: mediaUrl('/question-media/discursivas/unifesp-2025/q10.webp'), alt: 'Fórmula estrutural da trilinoleína, com três grupos éster e duas ligações duplas em cada cadeia' }],
     subItems: [
-      { letter: 'a', prompt: 'A qual tipo de macronutriente pertence o nutriente que contém a trilinoleína?' },
-      { letter: 'b', prompt: 'Cite a função orgânica oxigenada presente na trilinoleína.' },
-      { letter: 'c', prompt: 'Escreva a equação balanceada da reação de hidrogenação completa da trilinoleína.' },
+      { letter: 'a', prompt: 'Identifique a que tipo de macronutriente pertence o nutriente que contém a trilinoleína. Cite a função orgânica oxigenada presente na trilinoleína.' },
+      { letter: 'b', prompt: 'Utilizando apenas fórmulas moleculares, escreva a equação balanceada da reação de hidrogenação completa da trilinoleína com H₂. Escreva a fórmula molecular do composto X formado na reação de hidrólise da trilinoleína, representada pela equação C₅₇H₉₈O₆ + 3 H₂O → 3 C₁₈H₃₂O₂ + X.' },
     ],
     modelAnswer: [
-      'Item a: lipídio (gordura/óleo). Os três macronutrientes da alimentação humana são carboidratos, proteínas e lipídios, e a trilinoleína é um triacilglicerol — a forma em que os lipídios de reserva e os óleos alimentares se apresentam.',
-      'Item b: éster. A trilinoleína resulta da esterificação dos três grupos hidroxila do glicerol pelos grupos carboxila de três moléculas de ácido linoleico, formando três ligações éster (–COO–).',
-      'Item c: cada cadeia de ácido linoleico tem 2 ligações duplas C=C, e há três cadeias — portanto 6 insaturações a serem hidrogenadas, consumindo 6 mol de H₂ por mol de trilinoleína. A equação é: C₅₇H₉₈O₆ + 6 H₂ → C₅₇H₁₁₀O₆ (na presença de catalisador metálico, como Ni). O produto é a triestearina, o triéster do glicerol com o ácido esteárico, saturado.',
-      'Leitura de prova: é essa reação que converte óleo líquido em gordura sólida na indústria; a hidrogenação parcial é a que gera as gorduras trans, e citar isso costuma valer como aplicação.',
+      'Item a: lipídio (é um triglicerídeo, a forma dos óleos e das gorduras). Função oxigenada: éster (–COO–), presente três vezes.',
+      'Item b: cada uma das três cadeias tem 2 ligações duplas C=C, 6 no total, e cada uma consome 1 H₂: C₅₇H₉₈O₆ + 6 H₂ → C₅₇H₁₁₀O₆. As ligações C=O dos ésteres não são hidrogenadas nessa reação. Para X, conservam-se os átomos: C: 57 – 54 = 3; H: 98 + 6 – 96 = 8; O: 6 + 3 – 6 = 3. X = C₃H₈O₃, o glicerol.',
     ],
     suggestedMinutes: 12,
-    sourceUrl: 'https://www.vunesp.com.br/',
-    uncertain: true,
-    note: 'Itens reconstruídos a partir de resolução de cursinho indexada. As fórmulas e o balanceamento foram verificados de forma independente a partir da estrutura do ácido linoleico (C18:2).',
+    sourceUrl: 'https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2025/2dia/unifesp2025_2dia_prova.pdf',
   },
   {
     id: 'disc_unifesp_bio_2025_digestao',
@@ -398,20 +395,19 @@ export const discursiveQuestions: DiscursiveQuestion[] = [
     board: 'Unifesp',
     year: 2025,
     subject: 'Biologia',
-    topic: 'Fisiologia da digestão — mucosa intestinal e motilidade',
-    prompt: 'A parede do intestino delgado é revestida internamente por uma mucosa especializada na absorção de nutrientes e envolvida externamente por camadas de músculo liso, dispostas em sentido circular e longitudinal, responsáveis pela motilidade do órgão.',
+    topic: 'Intestino delgado e doença celíaca',
+    prompt: 'A figura mostra os principais tecidos que compõem o intestino delgado humano: mucosa, submucosa, músculo circular, músculo longitudinal e serosa, em torno do lúmen. (James Morris et al. Biology: How Life Works, 2013. Adaptado.)',
+    figures: [{ url: mediaUrl('/question-media/discursivas/unifesp-2025/q04.webp'), alt: 'Corte do intestino delgado com mucosa, submucosa, músculos circular e longitudinal, serosa e lúmen' }],
     subItems: [
-      { letter: 'a', prompt: 'Que especialização de membrana as células que compõem a mucosa intestinal apresentam?' },
-      { letter: 'b', prompt: 'O que ocorre com o espaço do lúmen intestinal quando o músculo circular se contrai?' },
+      { letter: 'a', prompt: 'Que especialização de membrana as células que compõem a mucosa intestinal apresentam? O que ocorre com o espaço do lúmen intestinal quando o músculo circular se contrai?' },
+      { letter: 'b', prompt: 'A doença celíaca é uma doença autoimune desencadeada em pessoas sensíveis a um nutriente específico ingerido. Os sintomas mais comuns dessa doença são a perda de peso, o desarranjo intestinal e a anemia. Qual nutriente desencadeia a doença celíaca em uma pessoa sensível que o ingere? Explique por que uma pessoa com doença celíaca não tratada apresenta perda de peso.' },
     ],
     modelAnswer: [
-      'Item a: microvilosidades — projeções digitiformes da membrana plasmática apical dos enterócitos, que em conjunto formam a chamada borda em escova. Elas multiplicam a superfície de absorção e, somadas às vilosidades e às pregas circulares da mucosa, ampliam essa área em centenas de vezes. Nessa membrana estão ancoradas ainda as enzimas da borda em escova (dissacaridases e peptidases), que completam a digestão junto ao sítio de absorção.',
-      'Item b: a contração da musculatura circular reduz o diâmetro do tubo naquele ponto, estreitando o lúmen intestinal (e, por consequência, alongando o segmento). É essa constrição que, propagada ao longo do órgão em coordenação com o relaxamento à frente, produz a peristalse que empurra o bolo alimentar; quando ocorre em pontos alternados sem propagação, produz os movimentos de segmentação, que misturam o quimo com as secreções digestivas e aumentam o contato com a mucosa absortiva. A musculatura longitudinal, ao se contrair, encurta o segmento.',
+      'Item a: microvilosidades, dobras da membrana plasmática que ampliam a superfície de absorção. Quando o músculo circular se contrai, o lúmen se estreita (diminui de diâmetro), o que mistura e empurra o conteúdo intestinal.',
+      'Item b: o glúten, proteína presente no trigo, na cevada e no centeio. Nas pessoas sensíveis, ele desencadeia uma resposta imune que inflama e lesa a mucosa do intestino delgado, atrofiando as vilosidades. A superfície de absorção diminui, menos nutrientes passam ao sangue, e o corpo recorre às próprias reservas: a pessoa emagrece mesmo se alimentando.',
     ],
     suggestedMinutes: 12,
-    sourceUrl: 'https://www.vunesp.com.br/',
-    uncertain: true,
-    note: 'Comandos reconstruídos a partir de resolução de cursinho indexada; o texto de apoio original foi parafraseado. O conteúdo fisiológico da resposta-modelo é padrão e confiável.',
+    sourceUrl: 'https://www.curso-objetivo.br/vestibular/resolucao-comentada/unifesp/2025/2dia/unifesp2025_2dia_prova.pdf',
   },
   {
     id: 'disc_fuvest_bio_2026_oceanos',
@@ -1031,6 +1027,7 @@ export const discursiveQuestions: DiscursiveQuestion[] = [
   ...famerp2023Discursive,
   ...famerp2022Discursive,
   ...unifesp2026Discursive,
+  ...unifesp2025Discursive,
   ...fuvest2026Discursive,
   ...fuvest2025Discursive,
   ...fuvest2024Discursive,

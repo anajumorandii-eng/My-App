@@ -85,4 +85,85 @@ export const unifespExpectedChecks: Record<string, string[][]> = {
     ['tg α é a razão entre os lados de Q₂ e Q₁.', 'tg α = √2.'],
     ['Lados 4√3 cm e 12 cm.', 'Perímetro de 48 + 16√3 cm.'],
   ],
+  // 2025
+  disc_unifesp_2025_q01: [
+    ['Vive sobre outra planta, só como suporte, sem parasitar.', 'Aminoácido, proteína ou outro composto orgânico nitrogenado.'],
+    ['Perereca: amônia, liberada por difusão na água.', 'Ovo amniótico: ácido úrico.', 'Armazenamento no alantoide.'],
+  ],
+  disc_unifesp_2025_q02: [
+    ['Proteína.', 'LDL é uma lipoproteína que transporta o colesterol.'],
+    ['Regula a fluidez e a estabilidade da membrana.', 'LDL acumulado no sangue forma placas de ateroma.', 'Obstrução das coronárias: falta de oxigênio no músculo cardíaco.'],
+  ],
+  disc_unifesp_2025_q03: [
+    ['Profundidade das sementes no fruto da planta introduzida.', 'Ovário.'],
+    ['A média atual difere da média dos espécimes de museu nas duas regiões.', 'Seleção direcional.'],
+  ],
+  disc_unifesp_bio_2025_digestao: [
+    ['Microvilosidades.', 'O lúmen se estreita.'],
+    ['Glúten.', 'Lesão da mucosa e das vilosidades.', 'Menor absorção de nutrientes.'],
+  ],
+  disc_unifesp_2025_q05: [
+    ['Marrom e crespo.', '2 tipos de gametas: AB e aB.'],
+    ['Quatro cromossomos simples, sem duplicação, em dois pares.', 'Um alelo em cada cromossomo: A e a; L e B.', '3/32, incluindo a probabilidade de ser fêmea.'],
+  ],
+  disc_unifesp_2025_q06: [
+    ['La Paz: 0,14 atm.', 'Nível do mar: 0,21 atm.'],
+    ['d ≈ 0,80 g/L.', 'Volume em La Paz cerca de 1,5 vez o do nível do mar.'],
+  ],
+  disc_unifesp_2025_q07: [
+    ['Sal.', 'Ligação covalente.'],
+    ['45,7% de selênio.', 'Cerca de 131 µg.'],
+  ],
+  disc_unifesp_2025_q08: [
+    ['HO–CH₂–CH₂–OH.', 'Ligações de hidrogênio com a água.'],
+    ['m ≈ 3,6 mol/kg.', 'Congela a cerca de –6,6 ºC, com o sinal negativo.'],
+  ],
+  disc_unifesp_2025_q09: [
+    ['Kp = p(CH₃OH)/[p(CO)·p(H₂)²].', 'Desloca para o metanol, lado com menos mol de gás.'],
+    ['ΔH = –90,5 kJ/mol.', 'Reação exotérmica: o rendimento diminui.'],
+  ],
+  disc_unifesp_qui_2025_trilinoleina: [
+    ['Lipídio.', 'Éster.'],
+    ['C₅₇H₉₈O₆ + 6 H₂ → C₅₇H₁₁₀O₆.', 'X = C₃H₈O₃.'],
+  ],
+  disc_unifesp_2025_q11: [
+    ['0,8 s até P.', 'Velocidade mantida após a reflexão: 1,6 s em PQ.'],
+    ['Conservação da energia cinética: velocidade da bola azul de 2,4 m/s.', '0,3 s.'],
+  ],
+  disc_unifesp_2025_q12: [
+    ['T_C = 800 K.', 'ΔU = 0 na isoterma.'],
+    ['Trabalho de 875 J pela área.', 'ΔU = 375 J.'],
+  ],
+  disc_unifesp_2025_q13: [
+    ['p′ = 60 cm.', 'Altura de 2,5 cm.'],
+    ['p′ = 2p, com imagem invertida.', 'Distância de 180 cm.'],
+  ],
+  disc_unifesp_2025_q14: [
+    ['λ = 8 × 10⁻⁷ m.', 'E = 3 × 10⁻⁴ J.'],
+    ['A frequência não muda na refração.', 'λ′ = 6,4 × 10⁻⁷ m.'],
+  ],
+  disc_unifesp_2025_q15: [
+    ['U = 1 × 10⁻² V.', 'R = 3,5 × 10⁻² Ω.'],
+    ['3 × 10⁻⁵ N com AB.', '5 × 10⁻⁶ N com CD.', 'Forças opostas: 2,5 × 10⁻⁵ N.'],
+  ],
+  disc_unifesp_2025_q16: [
+    ['286 + 9n < 16,5n.', 'A partir de 39 filmes no ano.'],
+    ['n² – 9n – 286 < 0.', 'Raízes –13 e 22.', 'Menos de 22 filmes.'],
+  ],
+  disc_unifesp_2025_q17: [
+    ['Projeção de √2 m nos trechos a 45º.', 'SE = 7 m.', 'FE = 6 m.'],
+    ['Área da base de (42 + 12√2) m².', 'Cerca de 16,7 cm.'],
+  ],
+  disc_unifesp_2025_q18: [
+    ['Cerca de 1,86 × 10⁸ reais por dia.'],
+    ['2,376 × 10¹⁰ reais do PIB.', 'Diferença de 4,424 × 10¹⁰ reais.'],
+  ],
+  disc_unifesp_2025_q19: [
+    ['Afirmação correta.', 'Com no máximo 3 por dia, caberiam só 1.098 alunos.'],
+    ['366 × 5 = 1.830 ainda não garante.', '1.831 alunos.'],
+  ],
+  disc_unifesp_2025_q20: [
+    ['Usa cos²θ = 1 – sen²θ.', 'Chega a sen θ + 1/sen θ.'],
+    ['Mínimo em θ = 90°.', 'Valor 2.'],
+  ],
 };

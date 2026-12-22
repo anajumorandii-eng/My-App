@@ -37,6 +37,7 @@ import { ambienteDaMateria } from '../lib/visualAmbiente';
 
 import { useAuth } from '../context/AuthContext';
 import { useStudyDraft, isText } from '../hooks/useStudyDraft';
+import { itemDraftScope, migrateRegroupedDraft } from '../lib/regroupedDrafts';
 import { StudyDraftNotice } from '../components/StudyDraftNotice';
 import { StudyReflectionPanel } from '../components/StudyReflectionPanel';
 import { StudyJourneyLinks } from '../components/StudyJourneyLinks';
@@ -142,9 +143,11 @@ function DiscursiveTraining() {
   const ambiente = useMemo(() => (materiaDoAmbiente ? ambienteDaMateria(materiaDoAmbiente) : null), [materiaDoAmbiente]);
   useAmbienteDaTela(ambiente);
 
+  // Antes dos dois rascunhos, que leem o armazenamento na renderização.
+  useMemo(() => migrateRegroupedDraft(user?.uid ?? 'guest', question?.id), [user?.uid, question?.id]);
   const [answer, setAnswer, answerStatus] = useStudyDraft(`discursiva:${question?.id}:answer`, '', isText);
   const [itemDraft, setItemDraft, itemDraftStatus] = useStudyDraft<ItemAnswerDraft>(
-    `discursiva:${question?.id}:item-answers`, { responses: {} }, isItemAnswerDraft,
+    itemDraftScope(question?.id), { responses: {} }, isItemAnswerDraft,
   );
   const isUnifesp = question?.board === 'Unifesp';
   const answerItems = isUnifesp ? question?.subItems ?? [] : [];
