@@ -48,6 +48,8 @@ import { fuvestCiencias2025Discursive } from './discursiveFuvestCiencias2025';
 import { fuvestCiencias2026Discursive } from './discursiveFuvestCiencias2026';
 import { fuvest2025Discursive } from './discursiveFuvest2025';
 import { fuvest2024Discursive } from './discursiveFuvest2024';
+import { fuvest2021Discursive } from './discursiveFuvest2021';
+import { fuvestCiencias2021Discursive } from './discursiveFuvestCiencias2021';
 import { fuvest2022Discursive } from './discursiveFuvest2022';
 import { fuvest2023Discursive } from './discursiveFuvest2023';
 
@@ -915,6 +917,8 @@ export const discursiveQuestions: DiscursiveQuestion[] = [
   ...fuvestCiencias2026Discursive,
   ...fuvest2025Discursive,
   ...fuvest2024Discursive,
+  ...fuvest2021Discursive,
+  ...fuvestCiencias2021Discursive,
   ...fuvest2022Discursive,
   ...fuvest2023Discursive,
 ];
