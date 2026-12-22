@@ -14,6 +14,9 @@ import { famerp2026Discursive } from '../data/discursiveFamerp2026.ts';
 
 const bank = JSON.parse(readFileSync(new URL('../../public/questions.json', import.meta.url), 'utf8')) as Question[];
 const priorityKeys = boardPriorities(bank, 'FAMERP').chapters.map((c) => `${c.topicId}::${c.chapter}`);
+// A trilha olha as cinco provas mais recentes; questão de ano mais antigo
+// não é citada nos tipos de cobrança.
+const priorityYears = new Set(boardPriorities(bank, 'FAMERP').years);
 const NATUREZA = new Set(['Biologia', 'Química', 'Física']);
 
 // Toda fórmula do texto passa pelo KaTeX em modo estrito de erro: uma barra
@@ -69,7 +72,7 @@ describe('teoria da Famerp: como a prova cobra', () => {
   it('cada questão citada existe no banco e é daquele capítulo; nenhuma questão do capítulo fica de fora', () => {
     for (const [key, patterns] of Object.entries(famerpPatterns)) {
       const [topicId, chapter] = key.split('::');
-      const real = bank.filter((q) => q.examSource?.board === 'FAMERP' && q.topicId === topicId && q.chapter === chapter && q.examSource.questionNumber)
+      const real = bank.filter((q) => q.examSource?.board === 'FAMERP' && priorityYears.has(q.examSource.year!) && q.topicId === topicId && q.chapter === chapter && q.examSource.questionNumber)
         .map((q) => `${q.examSource!.year} q${q.examSource!.questionNumber}`);
       const cited = patterns.flatMap((p) => p.questions);
       for (const c of cited) assert.ok(real.includes(c), `${key}: ${c} não é questão deste capítulo`);

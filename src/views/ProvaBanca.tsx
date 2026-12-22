@@ -347,7 +347,7 @@ function Prioridades({ board, priorities, theory }: { board: ExamBoardEntry; pri
     <div className="space-y-4">
       <Panel className="p-5 space-y-2">
         <h2 className="text-lg font-semibold">O que mais se repete</h2>
-        <p className="text-sm">Capítulos que caíram em {priorities.oneStar} ou mais das {priorities.years.length} provas do banco ({oldest}–{priorities.years[0]}). ★★ = {priorities.twoStars} provas ou mais; ★ = {priorities.oneStar}. A lista sai das próprias provas e se ajusta quando um ano novo é importado.</p>
+        <p className="text-sm">Capítulos que caíram em {priorities.oneStar} ou mais das {priorities.years.length} provas do banco consideradas ({oldest}–{priorities.years[0]}). ★★ = {priorities.twoStars} provas ou mais; ★ = {priorities.oneStar}. A lista sai das próprias provas e se ajusta quando um ano novo é importado.</p>
         <p className="text-sm">Treine com as provas mais antigas e guarde as duas mais recentes para o simulado.</p>
       </Panel>
       <div className="grid gap-4 lg:grid-cols-2">
