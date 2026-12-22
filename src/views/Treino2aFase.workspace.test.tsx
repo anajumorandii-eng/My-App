@@ -247,3 +247,27 @@ it('põe lado a lado a resposta dela e a resposta nota máxima', async () => {
   // A seção não se repete no texto da correção.
   expect(screen.queryByText(/Resposta nota máxima/)).toBeNull();
 });
+
+it('leva o rascunho por item do enunciado anterior para a resposta inteira, sem trocar de comando', () => {
+  const id = 'disc_unifesp_qui_2025_trilinoleina';
+  const key = (scope: string) => `crivo_study_draft_v1:student:${encodeURIComponent(`discursiva:${id}:${scope}`)}`;
+  const old = JSON.stringify({ responses: { a: 'Lipídio.', b: 'Éster.', c: 'Consome 6 H₂.' } });
+  localStorage.setItem(key('item-answers'), old);
+  localStorage.setItem(key('answer'), JSON.stringify('Texto que já estava aqui.'));
+  const openQuestion = () => render(<MemoryRouter initialEntries={[`/treino-2a-fase?questao=${id}`]}><Treino2aFase /></MemoryRouter>);
+  const expected = 'Texto que já estava aqui.\n\nItem a do enunciado anterior: Lipídio.\n\nItem b do enunciado anterior: Éster.\n\nItem c do enunciado anterior: Consome 6 H₂.';
+
+  const first = openQuestion();
+  expect(screen.getByLabelText('Sua resposta (redija com rigor)')).toHaveValue(expected);
+  fireEvent.click(screen.getByRole('button', { name: 'Responder por item' }));
+  expect(screen.getByRole('textbox', { name: 'Resposta do item B' })).toHaveValue('');
+  fireEvent.change(screen.getByRole('textbox', { name: 'Resposta do item B' }), { target: { value: 'Resposta nova.' } });
+  first.unmount();
+
+  // Na volta, o que ela escreveu depois permanece e nada é movido de novo.
+  openQuestion();
+  expect(screen.getByRole('textbox', { name: 'Resposta do item B' })).toHaveValue('Resposta nova.');
+  fireEvent.click(screen.getByRole('button', { name: 'Responder por item' }));
+  expect(screen.getByLabelText('Sua resposta (redija com rigor)')).toHaveValue(expected);
+  expect(localStorage.getItem(key('item-answers'))).toBe(old);
+});
