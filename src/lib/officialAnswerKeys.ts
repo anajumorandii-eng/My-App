@@ -47,9 +47,12 @@ export function readOfficialAnswerKey(text: string, source: OfficialBatchSource)
       const column = header?.indexOf(source.version) ?? -1;
       if (source.board !== 'FUVEST' || !/^[A-Z]\d?$/.test(source.version) || source.firstNumber !== 1 || source.totalQuestions !== 90 ||
           !header || column < 0 || new Set(header).size !== header.length) throw new Error('Versão Fuvest incompatível.');
+      // A 2019 liga número e letra por hífen ("1‐C", com U+2010) em vez de
+      // espaço; sem aceitar o hífen a linha inteira era ignorada e o gabarito
+      // saía vazio.
       for (const line of text.split('\n')) {
-        if (!/^\s*\d{1,2}\s+[A-E*]\s/.test(line)) continue;
-        const pairs = [...line.matchAll(/(\d{1,2})\s+([A-E*])/g)];
+        if (!/^\s*\d{1,2}(?:\s+|\s*[‐-]\s*)[A-E*](?=\s|$)/.test(line)) continue;
+        const pairs = [...line.matchAll(/(\d{1,2})(?:\s+|\s*[‐-]\s*)([A-E*])(?=\s|$)/g)];
         if (pairs.length !== header.length * 2) throw new Error('Linha incompleta do gabarito Fuvest.');
         for (const pair of pairs.slice(column * 2, column * 2 + 2)) add(pair[1], pair[2]);
       }

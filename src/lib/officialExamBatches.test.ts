@@ -10,7 +10,7 @@ import { appendReviewedQuestions } from './officialExamImport';
 
 const batches = [
   ['ufms-2026',59], ['ufms-2025',59], ['ufms-2024',55], ['ufms-2023',55], ['ufms-2022',57], ['ufms-2021',58], ['ufms-2020',55], ['ufms-2019',55], ['unicamp-2025-qz',71], ['fuvest-2026-v1',49], ['unesp-2025-v1',89],
-  ['famerp-2025-v1',80], ['unifesp-2025-v1',25], ['famerp-2026-v1',80], ['enem-2022-d2-cd5',12], ['unesp-2026-v1',89], ['famerp-2024-v1',80], ['unesp-2023-v1',90], ['unesp-2024-v1',90], ['famerp-2023-v1',80], ['famerp-2022-v1',80], ['unesp-2019-v1',83], ['unesp-2020-v1',88], ['unifesp-2022-v1',25], ['unifesp-2023-v1',25], ['unifesp-2024-v1',25], ['unifesp-2026-v1',25], ['fuvest-2024-v',90], ['fuvest-2023-v',89], ['fuvest-2022-v',87], ['fuvest-2021-v',90], ['fuvest-2020-v',90],
+  ['famerp-2025-v1',80], ['unifesp-2025-v1',25], ['famerp-2026-v1',80], ['enem-2022-d2-cd5',12], ['unesp-2026-v1',89], ['famerp-2024-v1',80], ['unesp-2023-v1',90], ['unesp-2024-v1',90], ['famerp-2023-v1',80], ['famerp-2022-v1',80], ['unesp-2019-v1',83], ['unesp-2020-v1',88], ['unifesp-2022-v1',25], ['unifesp-2023-v1',25], ['unifesp-2024-v1',25], ['unifesp-2026-v1',25], ['fuvest-2024-v',90], ['fuvest-2023-v',89], ['fuvest-2022-v',87], ['fuvest-2021-v',90], ['fuvest-2020-v',90], ['fuvest-2019-v',90],
 ] as const;
 const hash = (bytes: Uint8Array | string) => createHash('sha256').update(bytes).digest('hex');
 
@@ -91,7 +91,7 @@ test('preserva os registros anteriores fora da correção conferida de G6PD, sem
   assert.equal(hash(JSON.stringify(preserved.map(beforeRelink).map(({ statementComplete: _complete, ...q }) =>
     q.id === 'ap_hisbra_unesp_003' ? { ...q, prompt: q.prompt.replace(/\s+/g, ' ') } : q))), '7dca5c26bac9342c1b33fb72ad47c375d67ad813e96ebb84cb457e010fc75d1e');
   // Questões autorais (crivo_*) têm teste próprio; aqui só conta o que veio de prova.
-  assert.equal(bank.filter(q=>!q.id.startsWith('crivo_')).length,7186);
+  assert.equal(bank.filter(q=>!q.id.startsWith('crivo_')).length,7276);
   const additions = batches.flatMap(([slug])=>{
     const {source,items,answers}=load(slug);
     return buildReviewedOfficialQuestions(items,answers,source,mockTopics);
@@ -136,6 +136,16 @@ test('Fuvest 2020 lê o cabeçalho "Prova V" em caixa mista', () => {
   assert.equal(answers.size,90);
 });
 
+test('Fuvest 2019 lê pares ligados por hífen ("1‐C")', () => {
+  const {source,text,answers} = load('fuvest-2019-v');
+  assert.equal(answers.get(1),'c');
+  assert.equal(answers.get(46),'c');
+  assert.equal(answers.get(90),'d');
+  assert.equal(answers.size,90);
+  // A prova K tem outra ordem; ler a coluna errada trocaria a letra da 1.
+  assert.equal(readOfficialAnswerKey(text,{...source,version:'K'}).get(1),'d');
+});
+
 test('Fuvest não mistura V1–V4 e importação recusa alternativas ou contexto incompletos', () => {
   const {source,items,text,answers} = load('fuvest-2026-v1');
   assert.equal(answers.get(18),'e');
@@ -163,7 +173,11 @@ test('todas as novas questões possuem enunciado e contexto em texto antes da te
     for (const item of items) {
       const id = `${source.idPrefix}_q${String(item.number).padStart(2, '0')}`;
       const published = bank.find(q => q.id === id)!;
-      assert.ok(item.statement && item.statement.trim().length > 60, id);
+      // O piso de 60 caracteres pega enunciado de marcação ("ver página").
+      // Estes dois são o texto impresso inteiro: na 2 a frase é completada
+      // pelas alternativas, na 53 a equação basta. Esticá-los seria inventar.
+      const curtosNaProva = new Set(['fuvest_2019_v_q02', 'fuvest_2019_v_q53']);
+      assert.ok(item.statement && item.statement.trim().length > (curtosNaProva.has(id) ? 40 : 60), id);
       assert.doesNotMatch(published.prompt, /Leia o enunciado original|nas páginas abaixo/, id);
     }
   }
