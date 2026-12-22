@@ -1,0 +1,244 @@
+{
+  "board": "FUVEST",
+  "year": 2023,
+  "phase": "1ª fase",
+  "version": "V",
+  "examUrl": "https://www.fuvest.br/wp-content/uploads/fuvest2023_primeira_fase_prova_V.pdf",
+  "answerKeyUrl": "https://www.fuvest.br/wp-content/uploads/fuvest2023_gabarito_primeira_fase.pdf",
+  "excludedNumbers": [],
+  "media": [
+    {
+      "page": 2,
+      "url": "/question-media/oficiais/fuvest-2023-v/p02.webp",
+      "sha256": "a30f8f34cc853a427213423171da1f652366a1bb7879b12125bc7128097829c5"
+    },
+    {
+      "page": 3,
+      "url": "/question-media/oficiais/fuvest-2023-v/p03.webp",
+      "sha256": "c7968a6c00b0604ccaa9d89e0cb713b161755dcde7fe10b9e6471babe453550b"
+    },
+    {
+      "page": 4,
+      "url": "/question-media/oficiais/fuvest-2023-v/p04.webp",
+      "sha256": "aef430d382db47130d88a827528aa237b1bff6c9db0271b68b5078a2d839bc89"
+    },
+    {
+      "page": 5,
+      "url": "/question-media/oficiais/fuvest-2023-v/p05.webp",
+      "sha256": "2dc6d17e9ea5f0b9e14e506ad93a30b4e8e5da5ec3ac5ccbac0a99fee9f953e6"
+    },
+    {
+      "page": 6,
+      "url": "/question-media/oficiais/fuvest-2023-v/p06.webp",
+      "sha256": "9b2795505aebfde29c9b6f25e477477561772a2fdbd3fcb8baafc037131eac5c"
+    },
+    {
+      "page": 7,
+      "url": "/question-media/oficiais/fuvest-2023-v/p07.webp",
+      "sha256": "f544d84e761482321b23ffcc36e937dfbf957950e31298e34d2161ad80fa3d2b"
+    },
+    {
+      "page": 8,
+      "url": "/question-media/oficiais/fuvest-2023-v/p08.webp",
+      "sha256": "60cab81004a843d64d54f008bf1c8b7bb17db3e905bd1a7fba66d5da0f2a6370"
+    },
+    {
+      "page": 9,
+      "url": "/question-media/oficiais/fuvest-2023-v/p09.webp",
+      "sha256": "334e923a5e8f9b8c0bda3e735ba30090fba5d10cfd1aa90d72e895ee9c3687a2"
+    },
+    {
+      "page": 10,
+      "url": "/question-media/oficiais/fuvest-2023-v/p10.webp",
+      "sha256": "ac96ed6a6690408ff83b3d64c618b6e9e63ecdf398de9b440a67d8c272d0997a"
+    },
+    {
+      "page": 11,
+      "url": "/question-media/oficiais/fuvest-2023-v/p11.webp",
+      "sha256": "6bf1667543d72d6b27c0dd3e8ce29af22ab7a42034e485bb2026ac1e6df93ef0"
+    },
+    {
+      "page": 12,
+      "url": "/question-media/oficiais/fuvest-2023-v/p12.webp",
+      "sha256": "91856a8c40ba43b1fbda0c4d88c8d83f7f6b3fbe4e3c6d5e92dc49e2f706ff83"
+    },
+    {
+      "page": 13,
+      "url": "/question-media/oficiais/fuvest-2023-v/p13.webp",
+      "sha256": "c80c0635e10293c8f6c7c8fd7c1564151e55884d888a40b90efa2b32f1c8066b"
+    },
+    {
+      "page": 14,
+      "url": "/question-media/oficiais/fuvest-2023-v/p14.webp",
+      "sha256": "c0f7d76a5b334f4f5ccb99b12e9202e0094ddda7f887ff0417be0d62f7e69910"
+    },
+    {
+      "page": 15,
+      "url": "/question-media/oficiais/fuvest-2023-v/p15.webp",
+      "sha256": "6c07973dbb0b44dfc32fc2451e6913ff1788352e65cb2050a168447c87d5e934"
+    },
+    {
+      "page": 16,
+      "url": "/question-media/oficiais/fuvest-2023-v/p16.webp",
+      "sha256": "83a8ce146d9a7817e41fee47c411df13dd546495c681b782b32ee701ad91a71c"
+    },
+    {
+      "page": 17,
+      "url": "/question-media/oficiais/fuvest-2023-v/p17.webp",
+      "sha256": "ce15df754a4f5b4d1ec9d0296771bcb95894164dabf0a182ff45a6d575e2dba0"
+    },
+    {
+      "page": 18,
+      "url": "/question-media/oficiais/fuvest-2023-v/p18.webp",
+      "sha256": "27e609ddcb94d4df7ddf7fb8dcf80652bd9660db3d9e4cf9663fdf46702554ef"
+    },
+    {
+      "page": 19,
+      "url": "/question-media/oficiais/fuvest-2023-v/p19.webp",
+      "sha256": "a8ab5d5d0630e40e7efe3d7daef0335f64ceed304a73884e10b984e5ebac8753"
+    },
+    {
+      "page": 20,
+      "url": "/question-media/oficiais/fuvest-2023-v/p20.webp",
+      "sha256": "4d48c94a605bfdde460f7b40d673792220eb22c32776d63adea51a5bf44c9c3e"
+    },
+    {
+      "page": 21,
+      "url": "/question-media/oficiais/fuvest-2023-v/p21.webp",
+      "sha256": "96b764b35b3cc33d9b029f4967c31e2d1aaf403098605470422cb9601d73d59f"
+    },
+    {
+      "page": 22,
+      "url": "/question-media/oficiais/fuvest-2023-v/p22.webp",
+      "sha256": "0daf9baf33462ad88d309fced2c36f06865b451c8f3d3be67ebbc8fc7991c89c"
+    },
+    {
+      "page": 23,
+      "url": "/question-media/oficiais/fuvest-2023-v/p23.webp",
+      "sha256": "405e18028e58fc777ff6c5d937faa4ab0b83f02a361afb5b9fb841d14b16f6ea"
+    },
+    {
+      "page": 24,
+      "url": "/question-media/oficiais/fuvest-2023-v/p24.webp",
+      "sha256": "e4b67cad5b2c8ea9ea3c7f3ef1cc064c6e4a5627653271888a0fd57914ecddc6"
+    },
+    {
+      "page": 25,
+      "url": "/question-media/oficiais/fuvest-2023-v/p25.webp",
+      "sha256": "f7abc8fad632803dfd53b3fecc7c60f6bbb5707baabd178f0bc6e437f42bf008"
+    },
+    {
+      "page": 26,
+      "url": "/question-media/oficiais/fuvest-2023-v/p26.webp",
+      "sha256": "a62f78b63f418b1b638c8f8d892851a5a9d2ebd247da311c1ba8357f44c95f24"
+    },
+    {
+      "page": 27,
+      "url": "/question-media/oficiais/fuvest-2023-v/p27.webp",
+      "sha256": "2834097f15bc68308e42b2268f276684dcfcd35595acc1d134e344189c7df0cf"
+    }
+  ],
+  "idPrefix": "fuvest_2023_v",
+  "sourceFile": "fuvest2023_primeira_fase_prova_V.pdf",
+  "totalQuestions": 90,
+  "firstNumber": 1,
+  "optionIds": "abcde",
+  "selectedNumbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90
+  ],
+  "answerKeyFormat": "fuvest",
+  "keyMarker": "1ª FASE - 04/12/2022",
+  "examSha256": "8a9941afd99addd61090c6432c8f8c28bbb6f8ed14d50cb2b8d30dfedf4751ac",
+  "answerKeySha256": "34dd073be5c79c6e7f4464dc16399d05abd4605cdbc29a134ce15d69ba7ed86b",
+  "answerKeyTextSha256": "8c215d376d5435213bc315d28e96e10fc35d67421e715150461e84771fa48003",
+  "answerKeyTextFile": "gabaritos/FUVEST/fuvest-2023-v.txt",
+  "itemsFile": "scripts/data/fuvest-2023-v-expansao.json"
+}
