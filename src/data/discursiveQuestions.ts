@@ -41,6 +41,7 @@ import { unicamp2021Discursive } from './discursiveUnicamp2021';
 import { unicamp2020Discursive } from './discursiveUnicamp2020';
 import { unicamp2019Discursive } from './discursiveUnicamp2019';
 import { fuvest2026Discursive } from './discursiveFuvest2026';
+import { fuvestCiencias2025Discursive } from './discursiveFuvestCiencias2025';
 import { fuvestCiencias2026Discursive } from './discursiveFuvestCiencias2026';
 import { fuvest2025Discursive } from './discursiveFuvest2025';
 import { fuvest2024Discursive } from './discursiveFuvest2024';
@@ -209,52 +210,6 @@ export const discursiveQuestions: DiscursiveQuestion[] = [
     suggestedMinutes: 15,
     uncertain: true,
     note: 'Baseada em uma única fonte de resolução (o cálculo foi verificado de forma independente e é internamente consistente).',
-  },
-  {
-    id: 'disc_fuvest_bio_2025_cerrado',
-    topicId: 'bio_ecologia',
-    board: 'Fuvest',
-    year: 2025,
-    subject: 'Biologia',
-    topic: 'Biomas brasileiros — Cerrado e savanização da Amazônia',
-    prompt: 'O Cerrado é o segundo maior bioma brasileiro e faz fronteira com vários outros biomas do país. Estudos sobre mudanças climáticas globais têm discutido o processo de savanização da Amazônia.',
-    subItems: [
-      { letter: 'a', prompt: 'Além da Amazônia, com que outros biomas terrestres brasileiros o Cerrado faz fronteira?' },
-      { letter: 'b', prompt: 'Considerando o período de um ano, como se apresenta o clima nas regiões centrais do Cerrado?' },
-      { letter: 'c', prompt: 'Cite uma forma pela qual as mudanças climáticas globais causam a savanização da Amazônia e uma forma pela qual a savanização desse bioma afeta as mudanças climáticas globais.' },
-    ],
-    modelAnswer: [
-      'Item a: o Cerrado faz fronteira com a Caatinga (a nordeste), a Mata Atlântica (a sudeste) e o Pantanal (a sudoeste), além da Amazônia.',
-      'Item b: clima tropical sazonal, com duas estações bem marcadas — um período quente e chuvoso (verão) e um período de seca acentuada (inverno), com baixa umidade relativa do ar. A vegetação do Cerrado apresenta adaptações a essa sazonalidade e ao fogo, como raízes profundas e cascas grossas.',
-      'Item c: mudanças climáticas → savanização: o aumento da temperatura média e a redução/irregularidade das chuvas diminuem a umidade disponível, favorecendo espécies tolerantes à seca e ao fogo em substituição às espécies florestais, num processo reforçado pela redução da evapotranspiração e dos "rios voadores". Savanização → mudanças climáticas: a substituição da floresta por vegetação savânica reduz o estoque de carbono da biomassa e libera CO₂ para a atmosfera (inclusive por queimadas), intensificando o efeito estufa — a floresta deixa de funcionar como sumidouro e passa a atuar como fonte de carbono.',
-    ],
-    suggestedMinutes: 15,
-    sourceUrl: 'https://www.fuvest.br/wp-content/uploads/fuvest2025_prova_2fase_dia2.pdf',
-    uncertain: true,
-    note: 'Enunciado e itens reconstruídos a partir de resoluções de cursinho indexadas; os biomas limítrofes do item (a) conferem com a resposta esperada divulgada. A redação exata da Fuvest pode diferir em detalhes.',
-  },
-  {
-    id: 'disc_fuvest_bio_2025_clorofila',
-    topicId: 'bio_fisio_vegetal',
-    board: 'Fuvest',
-    year: 2025,
-    subject: 'Biologia',
-    topic: 'Fotossíntese e nutrição mineral — clorofila a e magnésio',
-    prompt: 'A molécula de clorofila a apresenta em sua estrutura um átomo de magnésio no centro de um anel porfirínico.',
-    subItems: [
-      { letter: 'a', prompt: 'De que maneira a clorofila a participa da fotossíntese?' },
-      { letter: 'b', prompt: 'De onde vem o magnésio presente nas moléculas de clorofila das folhas de uma angiosperma e como esse elemento chega até a folha?' },
-      { letter: 'c', prompt: 'No processo fotossintético, a sequência de eventos é a mesma que aparece na descrição simplificada de que "a fotossíntese produz glicose e libera oxigênio"? Justifique.' },
-    ],
-    modelAnswer: [
-      'Item a: a clorofila a absorve energia luminosa (principalmente nas faixas do azul e do vermelho) e é o pigmento dos centros de reação dos fotossistemas. Ao ser excitada, ela cede elétrons de alta energia para a cadeia transportadora de elétrons da membrana do tilacoide, o que possibilita a produção de ATP e NADPH na fase fotoquímica. Os demais pigmentos (clorofila b, carotenoides) atuam como antena, transferindo energia para a clorofila a.',
-      'Item b: o magnésio vem do solo, absorvido pelos pelos absorventes da raiz na forma do íon Mg²⁺ dissolvido na solução do solo. Da raiz, ele é conduzido até a folha pelo xilema, junto com a água e os demais sais minerais, sendo o transporte impulsionado pela transpiração foliar (teoria da tensão-coesão-adesão).',
-      'Item c: não. A descrição simplificada inverte e comprime a ordem real dos eventos. O oxigênio liberado não vem do CO₂ nem da glicose: ele resulta da fotólise da água na fase fotoquímica, que ocorre antes da produção de qualquer açúcar. A glicose, por sua vez, é formada depois, na fase bioquímica (ciclo de Calvin), a partir da fixação do CO₂ usando o ATP e o NADPH gerados na etapa anterior — e o produto imediato do ciclo não é a glicose, e sim trioses fosfato, a partir das quais o açúcar é sintetizado. Portanto, a liberação de O₂ precede a produção de glicose, e as duas pertencem a etapas distintas do processo.',
-    ],
-    suggestedMinutes: 18,
-    sourceUrl: 'https://www.fuvest.br/wp-content/uploads/fuvest2025_prova_2fase_dia2.pdf',
-    uncertain: true,
-    note: 'Itens reconstruídos a partir de resoluções de cursinho indexadas; a estrutura em três itens confere com as fontes consultadas, mas a redação exata pode diferir da prova original.',
   },
   {
     id: 'disc_comvest_his_2024_colonizar',
@@ -1029,6 +984,7 @@ export const discursiveQuestions: DiscursiveQuestion[] = [
   ...unicamp2020Discursive,
   ...unicamp2019Discursive,
   ...fuvest2026Discursive,
+  ...fuvestCiencias2025Discursive,
   ...fuvestCiencias2026Discursive,
   ...fuvest2025Discursive,
   ...fuvest2024Discursive,
