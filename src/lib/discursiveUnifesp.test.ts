@@ -7,7 +7,7 @@ import { estimateScore, ratingFromScore } from './discursiveGrading.ts';
 import { unifespExpectedChecks } from '../data/unifespExpectedChecks.ts';
 
 // Edições completas: a prova tem 20 questões, 5 por matéria.
-for (const ano of [2026]) describe(`discursivas Unifesp ${ano}`, () => {
+for (const ano of [2026, 2025]) describe(`discursivas Unifesp ${ano}`, () => {
   const banco = discursiveQuestions.filter((q) => q.board === 'Unifesp' && q.year === ano);
   it('traz as 20 questões, 5 de cada matéria, sem id repetido', () => {
     assert.equal(new Set(banco.map((q) => q.id)).size, 20);
