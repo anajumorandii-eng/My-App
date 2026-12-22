@@ -5,6 +5,7 @@
 
 import { famerpExpectedChecks } from './famerpExpectedChecks';
 import { fuvestExpectedChecks } from './fuvestExpectedChecks';
+import { unespExpectedChecks } from './unespExpectedChecks';
 import { unifespExpectedChecks } from './unifespExpectedChecks';
 
-export const expectedChecks: Record<string, string[][]> = { ...famerpExpectedChecks, ...fuvestExpectedChecks, ...unifespExpectedChecks };
+export const expectedChecks: Record<string, string[][]> = { ...famerpExpectedChecks, ...fuvestExpectedChecks, ...unifespExpectedChecks, ...unespExpectedChecks };
