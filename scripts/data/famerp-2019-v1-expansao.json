@@ -1600,7 +1600,7 @@
       "Furacões se formam sobre oceanos quentes, com a superfície a cerca de 26–27 °C ou mais: a evaporação intensa fornece o calor latente que alimenta a tempestade. Água fria a 17 °C não sustenta furacão, o que exclui A e E.",
       "Eles também não se formam sobre a linha do equador, porque ali a força de Coriolis é praticamente nula e não há giro: isso exclui D.",
       "Restam B e C. “Furacão” é o nome do ciclone tropical do Atlântico Norte e do Pacífico Nordeste; no Atlântico Sul, as águas mais frias e os ventos de altitude fortes quase nunca permitem sua formação (o Catarina, de 2004, é a exceção conhecida). Logo, C.",
-      "B tem a temperatura certa, mas o hemisfério errado para o fenômeno chamado furacão. No Norte, o giro é anti-horário; no Sul seria horário.",
+      "A própria imagem confirma: as bandas que se abrem no sentido horário a partir do olho indicam giro anti-horário, o do Hemisfério Norte (no Sul, o desenho seria espelhado). B tem a temperatura certa, mas o hemisfério errado.",
       "Alternativa C."
     ],
     "trap": "Escolher D por achar que o equador, mais quente, é o lugar dos furacões.",
@@ -1639,7 +1639,7 @@
     "pages": [
       10
     ],
-    "statement": "[Imagem de satélite de um furacão: nuvens em espiral em torno de um olho central, ]\n(https://earthdata.nasa.gov)\n\nO furacão é um sistema circular que se estende a alturas de 12 km a 14 km formando uma coluna elevada de ar em espiral. Um furacão como o da imagem ocorre",
+    "statement": "[Imagem de satélite de um furacão: nuvens em espiral em torno de um olho central. Partindo do olho para fora, as bandas de nuvens se abrem no sentido horário (sobem pela direita, passam por cima e descem pela esquerda), o desenho de um ciclone que gira no sentido anti-horário.]\n(https://earthdata.nasa.gov)\n\nO furacão é um sistema circular que se estende a alturas de 12 km a 14 km formando uma coluna elevada de ar em espiral. Um furacão como o da imagem ocorre",
     "statementComplete": true
   },
   {
@@ -3771,7 +3771,7 @@
     "concept": "Leitura de gráfico com eixos girados.",
     "steps": [
       "O infográfico tem 20 países e dois eixos inclinados: aproveitamento feminino (de baixo para cima, à esquerda) e masculino (à direita). As linhas de 25, 50 e 75 de cada eixo formam uma malha.",
-      "A condição pede a faixa entre as linhas de 25% do feminino e de 50% do masculino: mais de 25% no feminino e menos de 50% no masculino. Contando os pontos nessa faixa da malha, são 6 países.",
+      "A condição pede mais de 25% no feminino e menos de 50% no masculino. Cumprem as duas: Suécia, Noruega, EUA, Japão, Austrália e Coreia do Norte — 6 países. Dinamarca e Colômbia, por exemplo, ficam abaixo de 25% no feminino; Itália e França passam de 50% no masculino.",
       "Proporção: 6 ÷ 20 = 30% (B).",
       "Os países de alto aproveitamento nos dois (região de cima) e de baixo nos dois (região de baixo) ficam fora da condição.",
       "Alternativa B."
@@ -3812,7 +3812,7 @@
     "pages": [
       23
     ],
-    "statement": "O infográfico indica o desempenho, em termos de aproveitamento percentual dos pontos possíveis, das principais seleções de futebol nas categorias masculino e feminino em Copas do Mundo.\n\n[Infográfico em losango, com o eixo de aproveitamento feminino subindo pela esquerda e o de aproveitamento masculino subindo pela direita, cada um marcado em 0, 25, 50, 75 e 100%. Os 20 países aparecem como pontos: Alemanha, Brasil, Inglaterra, Itália, França, Suécia, Noruega, Rússia, EUA, Japão, Dinamarca, Argentina, Colômbia, Gana, Nigéria, Austrália, México, Coreia do Norte, Coreia do Sul e Nova Zelândia. As regiões são rotuladas: alto aproveitamento masculino e feminino (em cima), baixo nos dois (embaixo), alto masculino e baixo feminino (à esquerda) e baixo masculino e alto feminino (à direita). Legenda: % de pontos obtidos em relação ao total de pontos possíveis, considerando vitórias (3 pontos), empates (1 ponto) e derrotas (0 ponto), exibindo as seleções que já participaram mais de uma vez em ambas as Copas.]\n(www.nexojornal.com.br, 29.06.2018. Adaptado.)\n\nEm relação ao total de países indicados no infográfico, aqueles que obtiveram mais de 25% dos pontos na categoria feminino e menos de 50% dos pontos na categoria masculino em copas do mundo correspondem a",
+    "statement": "O infográfico indica o desempenho, em termos de aproveitamento percentual dos pontos possíveis, das principais seleções de futebol nas categorias masculino e feminino em Copas do Mundo.\n\n[Infográfico em losango, com o eixo de aproveitamento feminino subindo pela esquerda e o de aproveitamento masculino subindo pela direita, cada um marcado em 0, 25, 50, 75 e 100%; as linhas de 50% dos dois eixos dividem o losango em quatro regiões: alto aproveitamento masculino e feminino (em cima), baixo nos dois (embaixo), alto masculino e baixo feminino (à esquerda) e baixo masculino e alto feminino (à direita). Posições aproximadas lidas no gráfico (feminino; masculino): Alemanha (72%; 69%), Brasil (65%; 73%), Inglaterra (60%; 57%), Itália (48%; 64%), França (50%; 56%), Rússia (47%; 54%), Suécia (61%; 46%), Noruega (65%; 39%), EUA (83%; 35%), Japão (48%; 35%), Dinamarca (23%; 55%), Argentina (perto de 0%; 59%), Colômbia (23%; 44%), Gana (15%; 43%), Nigéria (18%; 33%), México (10%; 38%), Austrália (30%; 22%), Coreia do Norte (28%; 19%), Coreia do Sul (14%; 26%) e Nova Zelândia (8%; 21%). Legenda: % de pontos obtidos em relação ao total de pontos possíveis, considerando vitórias (3 pontos), empates (1 ponto) e derrotas (0 ponto), exibindo as seleções que já participaram mais de uma vez em ambas as Copas.]\n(www.nexojornal.com.br, 29.06.2018. Adaptado.)\n\nEm relação ao total de países indicados no infográfico, aqueles que obtiveram mais de 25% dos pontos na categoria feminino e menos de 50% dos pontos na categoria masculino em copas do mundo correspondem a",
     "statementComplete": true
   },
   {
