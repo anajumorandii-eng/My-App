@@ -9,7 +9,7 @@ const porMateria: Record<string, number> = {
   História: 4, Geografia: 4, Filosofia: 4, Biologia: 3, Química: 3, Física: 3, Matemática: 3, Português: 8, Inglês: 4,
 };
 
-for (const ano of [2026, 2025, 2024]) describe(`discursivas Unesp ${ano}`, () => {
+for (const ano of [2026, 2025, 2024, 2020]) describe(`discursivas Unesp ${ano}`, () => {
   const banco = discursiveQuestions.filter((q) => q.board === 'Unesp / Vunesp' && q.year === ano);
   it('traz as 36 questões, na divisão da prova, sem id repetido', () => {
     assert.equal(banco.length, 36);
