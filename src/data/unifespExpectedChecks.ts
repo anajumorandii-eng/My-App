@@ -490,4 +490,85 @@ export const unifespExpectedChecks: Record<string, string[][]> = {
     ['3/5.'],
     ['C(n – k, m – k)/C(n, m).', 'm!(n – k)!/[n!(m – k)!].', '1 ≤ k ≤ m ≤ n, naturais.'],
   ],
+  // 2020
+  disc_unifesp_bio_2020: [
+    ['Eutrofização.', 'Base: sargaço; meio: peixe; topo: ave.'],
+    ['Produtividade primária líquida.', 'É o que sobra depois da respiração da alga.'],
+  ],
+  disc_unifesp_2020_q02: [
+    ['GUCA.', 'RNA transportador (ou ribossômico).'],
+    ['Capacidade de originar qualquer tecido do corpo.', 'Células do próprio paciente evitam a rejeição.'],
+  ],
+  disc_unifesp_2020_q03: [
+    ['Fechados.', 'A entrada de CO₂ é interrompida ou reduzida.'],
+    ['Xilema.', 'O toco precisa de matéria orgânica e não faz fotossíntese.'],
+  ],
+  disc_unifesp_2020_q04: [
+    ['Neurônios.', 'Nervos motores (eferentes).'],
+    ['A medula é o centro do arco reflexo.', 'O sinal wireless só vai do cérebro para a perna.', 'A via sensitiva está interrompida pela lesão.'],
+  ],
+  disc_unifesp_2020_q05: [
+    ['Klebsiella.', 'Procarionte, sem carioteca.'],
+    ['Causa doença quando a defesa do organismo está baixa.', 'O antibiótico seleciona as bactérias com biofilme, que se reproduzem mais.'],
+  ],
+  disc_unifesp_2020_q06: [
+    ['Oxigênio.', 'Dióxido de carbono.'],
+    ['1 : 1 : 1 : 1.', '21 : 50.'],
+  ],
+  disc_unifesp_2020_q07: [
+    ['[H–O]⁻ Mg²⁺ [O–H]⁻.', 'Evaporação ou cristalização.'],
+    ['Mg(OH)₂ + H₂SO₄ → MgSO₄ + 2 H₂O.', '0,100 mol.', 'Cerca de 24,6 g.'],
+  ],
+  disc_unifesp_2020_q08: [
+    ['0,08% (m/V).', 'Cerca de 4,5 × 10⁻³ mol/L.'],
+    ['[H⁺] = 10⁻² mol/L.', 'Diluição de 10 vezes.', 'pH = 3.'],
+  ],
+  disc_unifesp_2020_q09: [
+    ['78 nêutrons.', '54 elétrons.'],
+    ['NaI(s) ⇌ Na⁺(aq) + I⁻(aq).', 'Equilíbrio dinâmico: dissolução e precipitação simultâneas.', 'Troca de íons radioativos e não radioativos entre sólido e solução.'],
+  ],
+  disc_unifesp_2020_q10: [
+    ['Álcool.', 'Carbono central, ligado a H, OH, CH₃ e COOH.'],
+    ['Éster e água como produtos.', 'Parte apolar grande dificulta a interação com a água.'],
+  ],
+  disc_unifesp_2020_q11: [
+    ['Δt = 50 s.', '170 m/s.'],
+    ['Conservação da quantidade de movimento.', '5.400 km/h.', '1.500 m/s.'],
+  ],
+  disc_unifesp_2020_q12: [
+    ['Peso para baixo; tração e empuxo para cima.', '0,80 kg.'],
+    ['Empuxo de 0,4 N.', 'Volume de 4 × 10⁻⁵ m³.', '2 × 10⁴ kg/m³.'],
+  ],
+  disc_unifesp_2020_q13: [
+    ['A imagem vai até C.', 'Razão igual a 4.'],
+    ['p′ = 4p.', 'R = 32 cm.', 'f = 16 cm.'],
+  ],
+  disc_unifesp_2020_q14: [
+    ['P para baixo.', 'Q com v = 0.', 'R para cima.', 'S com v = 0.'],
+    ['λ = 3,2 m.', '3,5 comprimentos de onda em 2 s.', '5,6 m/s.'],
+  ],
+  disc_unifesp_2020_q15: [
+    ['200 V.', '1.000 W.'],
+    ['5 A.', 'Força magnética igual ao peso.', '0,4 kg.'],
+  ],
+  disc_unifesp_2020_q16: [
+    ['México: 246.', 'Canadá: 286.', 'Canadá passa o México, e Argentina passa Cuba.'],
+    ['123, 141, 141, 157, 171.', 'Desvio padrão 24.'],
+  ],
+  disc_unifesp_2020_q17: [
+    ['Três segmentos e três arcos de raio 1 m.', '12 + 2π m.'],
+    ['BM = 6 m.', 'BA′ = 1,8 m.', '4,2 m.'],
+  ],
+  disc_unifesp_2020_q18: [
+    ['x·y = 1.591 e x – y = 6.', 'x = 43 e y = 37.'],
+    ['Desconta as 4 bolas dos cantos.', 'Diâmetro de 1/27 m.', 'Aresta de √3/81 m.'],
+  ],
+  disc_unifesp_2020_q19: [
+    ['11 encaixes em 36 pares.', '11/36.'],
+    ['225 sorteios possíveis.', '39 favoráveis.', '13/75.'],
+  ],
+  disc_unifesp_2020_q20: [
+    ['α = 60º.', 'β = 30º.', 'ε = 90º.'],
+    ['Raio 5.', 'Soma das áreas de ACD e BDE.', '75√3/4.'],
+  ],
 };

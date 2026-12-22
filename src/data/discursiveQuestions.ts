@@ -21,6 +21,7 @@ import { unifesp2024Discursive } from './discursiveUnifesp2024';
 import { unifesp2023Discursive } from './discursiveUnifesp2023';
 import { unifesp2022Discursive } from './discursiveUnifesp2022';
 import { unifesp2021Discursive } from './discursiveUnifesp2021';
+import { unifesp2020Discursive } from './discursiveUnifesp2020';
 import { fuvest2026Discursive } from './discursiveFuvest2026';
 import { fuvest2025Discursive } from './discursiveFuvest2025';
 import { fuvest2024Discursive } from './discursiveFuvest2024';
@@ -225,23 +226,6 @@ export const discursiveQuestions: DiscursiveQuestion[] = [
     suggestedMinutes: 15,
     uncertain: true,
     note: 'Baseada em uma única fonte de resolução (o cálculo foi verificado de forma independente e é internamente consistente).',
-  },
-  {
-    id: 'disc_unifesp_bio_2020',
-    topicId: 'bio_ecologia',
-    board: 'Unifesp',
-    year: 2020,
-    subject: 'Biologia',
-    topic: 'Ecologia — eutrofização e cadeia trófica',
-    prompt: 'As águas límpidas do Caribe foram manchadas por uma invasão de sargaço, alga marrom que forma grandes ilhas flutuantes onde peixes, caranguejos e aves se alimentam. Um dos principais fatores que contribuem para a formação dessas ilhas é o uso de fertilizantes na agricultura na região do rio Amazonas — os fertilizantes são carregados pelas chuvas até o rio e chegam ao oceano Atlântico.',
-    subItems: [
-      { letter: 'a', prompt: 'Como se denomina o fenômeno resultante da liberação de fertilizantes no oceano que contribui para a formação das ilhas de sargaço? Situe, na sua resposta, a cadeia/rede trófica que se forma a partir do sargaço (produtores, peixes e aves).' },
-    ],
-    modelAnswer: [
-      'O fenômeno é a eutrofização: fertilizantes ricos em nutrientes minerais (nitrato, fosfato) chegam à água e promovem crescimento explosivo (bloom) de produtores primários — no caso, o sargaço.',
-      'Esse crescimento sustenta uma cadeia alimentar local: produtores (sargaço) → consumidores primários (peixes que se alimentam da alga ou de organismos associados a ela) → consumidores secundários (aves que se alimentam desses peixes) — ainda que o excesso de nutrientes normalmente também traga riscos de desequilíbrio ecológico (como hipóxia) em outros contextos.',
-    ],
-    suggestedMinutes: 12,
   },
   {
     id: 'disc_fuvest_bio_2025_cerrado',
@@ -1036,6 +1020,7 @@ export const discursiveQuestions: DiscursiveQuestion[] = [
   ...unifesp2023Discursive,
   ...unifesp2022Discursive,
   ...unifesp2021Discursive,
+  ...unifesp2020Discursive,
   ...fuvest2026Discursive,
   ...fuvest2025Discursive,
   ...fuvest2024Discursive,
