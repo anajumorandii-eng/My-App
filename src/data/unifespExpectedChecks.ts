@@ -328,4 +328,85 @@ export const unifespExpectedChecks: Record<string, string[][]> = {
     ['Caio e David: 2 modos.', '4 combinações.'],
     ['24 combinações.', '500%.'],
   ],
+  // 2022
+  disc_unifesp_2022_q01: [
+    ['Ser humano.', 'Picada do mosquito Culex infectado.'],
+    ['Mutualismo.', 'Sem as bactérias, o verme não se desenvolve nem se reproduz.'],
+  ],
+  disc_unifesp_2022_q02: [
+    ['Gráfico 3.', 'A lactase cai após o desmame ou a amilase sobe com o amido da ração.'],
+    ['Intestino delgado.', 'Amilase (amido em maltose).'],
+  ],
+  disc_unifesp_2022_q03: [
+    ['Testículos.', 'Anáfase I.'],
+    ['O espermatócito II ainda tem cromossomos duplicados: falta a meiose II.', 'Triploidia (euploidia), com 69 cromossomos.'],
+  ],
+  disc_unifesp_2022_q04: [
+    ['Aabb.', '2ª lei de Mendel.'],
+    ['1/2 redondos e vermelhos e 1/2 alongados e brancos.', 'Recombinantes: redondos e brancos, alongados e vermelhos.'],
+  ],
+  disc_unifesp_2022_q05: [
+    ['Referendam.', 'Grupo experimental produz mais taninos que o controle, ambos sem danos.'],
+    ['Ambos os fatores.', 'Genes permitem a produção, e o ambiente altera a quantidade.'],
+  ],
+  disc_unifesp_2022_q06: [
+    ['Etanol anidro.', 'Salmoura.'],
+    ['Tira com salmoura.', 'Menor pressão de vapor, reduzida ainda mais pelo sal.'],
+  ],
+  disc_unifesp_2022_q07: [
+    ['NH₃.', 'Nitrogênio passa de –3 a +5.'],
+    ['1,0 × 10⁵ mol de HNO₃.', '5 × 10⁶ L de O₂.', '4,34 × 10⁷ kJ liberados.'],
+  ],
+  disc_unifesp_2022_q08: [
+    ['Frasco 1: amônia.', 'Frasco 2: metano.', 'Frasco 3: dióxido de carbono.'],
+    ['O=C=O.', 'Amônia.'],
+  ],
+  disc_unifesp_2022_q09: [
+    ['2.000 g/L.', 'Cerca de 5,8 mol/kg.'],
+    ['Grupos –OH fazem ligações de hidrogênio com a água.', 'Composto molecular: não forma íons em solução.'],
+  ],
+  disc_unifesp_2022_q10: [
+    ['Amina.', 'Ácido carboxílico.'],
+    ['Etanol com todas as ligações.', 'H₂O.'],
+  ],
+  disc_unifesp_2022_q11: [
+    ['15 m/s.', '22,5 m.'],
+    ['1,2 × 10⁵ N.', '3,6 × 10⁵ N·s.'],
+  ],
+  disc_unifesp_2022_q12: [
+    ['Energia cinética de 2,0 × 10⁹ J.', 'Energia mecânica de 5,0 × 10⁹ J.'],
+    ['Trabalho do peso: –1,2 × 10⁹ J.', 'Forças de resistência: –4,2 × 10⁹ J.'],
+  ],
+  disc_unifesp_2022_q13: [
+    ['252 g.', '7.560 cal.'],
+    ['Aumento de 5,0 cm³.', '45,3 cm³ livres.'],
+  ],
+  disc_unifesp_2022_q14: [
+    ['λ = 2,0 m.', 'L = λ/4 = 0,50 m.'],
+    ['I = 10⁻⁶ W/m².', '6,0 × 10⁻¹¹ J.'],
+  ],
+  disc_unifesp_2022_q15: [
+    ['10 V.', '0,20 A.'],
+    ['0,4 Ω.', '0,025 W.'],
+  ],
+  disc_unifesp_2022_q16: [
+    ['r = 5 cm.', '25π cm².'],
+    ['Pitágoras com d e 4 – d.', 'd = 9/8 cm.', 'r = √1105/8 cm.'],
+  ],
+  disc_unifesp_2022_q17: [
+    ['Coeficiente angular 1/3.', 'x – 3y + 10 = 0.'],
+    ['Tangente da soma de α e 30º.', 'n = (40 – 10√3)/13.'],
+  ],
+  disc_unifesp_2022_q18: [
+    ['X = 1,032.', 'Y = 11,4.'],
+    ['R$ 3,81 por litro.', 'Dois casos para as moedas de R$ 1 e de 50 centavos.', '10 formas.'],
+  ],
+  disc_unifesp_2022_q19: [
+    ['N(t) = 100.000 × 0,96ᵗ.', '96.000 fios.'],
+    ['log 0,96 = –0,02.', 't = 15 anos.', '45 anos.'],
+  ],
+  disc_unifesp_2022_q20: [
+    ['Bases equiláteras.', '72√3 cm².'],
+    ['Triângulo BQM retângulo em Q.', 'BQ = 2√73 cm.', '72√73 cm².'],
+  ],
 };
