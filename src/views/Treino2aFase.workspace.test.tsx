@@ -271,3 +271,11 @@ it('leva o rascunho por item do enunciado anterior para a resposta inteira, sem 
   expect(screen.getByLabelText('Sua resposta (redija com rigor)')).toHaveValue(expected);
   expect(localStorage.getItem(key('item-answers'))).toBe(old);
 });
+
+it('abre a questão refeita mesmo com o armazenamento do navegador bloqueado', () => {
+  const blocked = vi.spyOn(window, 'localStorage', 'get').mockImplementation(() => { throw new DOMException('bloqueado', 'SecurityError'); });
+  try {
+    render(<MemoryRouter initialEntries={['/treino-2a-fase?questao=disc_unifesp_qui_2025_trilinoleina']}><Treino2aFase /></MemoryRouter>);
+    expect(screen.getByRole('textbox', { name: 'Resposta do item A' })).toHaveValue('');
+  } finally { blocked.mockRestore(); }
+});
