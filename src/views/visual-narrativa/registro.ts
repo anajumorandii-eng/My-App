@@ -13,6 +13,7 @@ const colonia = () => import('./narrativas/brasilColonia');
 const imperios = () => import('./narrativas/coloniaEImperios');
 const origens = () => import('./narrativas/origensESecXX');
 const rupturas = () => import('./narrativas/revolucoesEGuerra');
+const recente = () => import('./narrativas/brasilRecente');
 const povos = () => import('./narrativas/povosEEstados');
 const americas = () => import('./narrativas/americas');
 const reformas = () => import('./narrativas/reformaERenascimento');
@@ -69,4 +70,9 @@ export const NARRATIVAS: Record<string, Cena> = {
   'summary-historia-revolucao-francesa': cena(() => rupturas().then(m => m.revolucaoFrancesa)),
   'summary-historia-revolucao-industrial': cena(() => rupturas().then(m => m.revolucaoIndustrial)),
   'summary-historia-segunda-guerra-mundial-1939-1945': cena(() => rupturas().then(m => m.segundaGuerra)),
+  'summary-historia-republica-liberal-1945-1964-democracia-em-tempos-de-guerra-fria': cena(() => recente().then(m => m.democraciaGuerraFria)),
+  'summary-historia-republica-liberal-1945-1964-desenvolvimentismo-e-populismo': cena(() => recente().then(m => m.desenvolvimentismo)),
+  'summary-historia-regime-militar-1964-1985-i': cena(() => recente().then(m => m.regimeMilitarI)),
+  'summary-historia-regime-militar-1964-1985-ii': cena(() => recente().then(m => m.regimeMilitarII)),
+  'summary-historia-o-brasil-atual': cena(() => recente().then(m => m.brasilAtual)),
 };
