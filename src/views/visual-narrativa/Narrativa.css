@@ -6,12 +6,12 @@
 .nv svg{width:18px;height:18px;flex:none}
 .nv-palco{position:relative;height:clamp(460px,70vh,760px);overflow:hidden;background:var(--nv-bg)}
 .nv-palco>canvas{position:absolute;inset:0;display:block}
-.nv-palco::after{content:"";position:absolute;inset:0 0 auto;height:38%;pointer-events:none;background:linear-gradient(color-mix(in srgb,var(--nv-bg) 74%,transparent),color-mix(in srgb,var(--nv-bg) 40%,transparent) 50%,transparent)}
+.nv-palco::after{content:"";position:absolute;inset:0 0 auto;height:210px;pointer-events:none;background:linear-gradient(#0f1d33b8,#0f1d3399 45%,#0f1d334d 74%,#0f1d3300)}
 .nv-nota{position:absolute;z-index:1;left:16px;bottom:10px;margin:0;font-size:12px;color:var(--nv-tinta);background:color-mix(in srgb,var(--nv-painel) 82%,transparent);padding:3px 8px;border-radius:6px}
 .nv-cabeca{position:absolute;z-index:2;left:24px;top:22px;max-width:min(430px,68%);pointer-events:none}
-.nv-lugar{display:flex;flex-wrap:wrap;gap:4px 10px;margin:0 0 8px;font-size:13px;line-height:1.35;color:var(--nv-tinta)}
+.nv-lugar{display:flex;flex-wrap:wrap;gap:4px 10px;margin:0 0 8px;font-size:13px;line-height:1.35;color:#f7efe0}
 .nv-lugar strong{font-weight:700;font-variant-numeric:tabular-nums}
-.nv h2{margin:0;font-size:clamp(27px,5.4cqi,46px);font-weight:500;letter-spacing:-.03em;line-height:1.04;text-wrap:balance;color:var(--nv-tinta)}
+.nv h2{margin:0;font-size:clamp(27px,5.4cqi,46px);font-weight:500;letter-spacing:-.03em;line-height:1.04;text-wrap:balance;color:#fffaf0;text-shadow:0 1px 12px #0007}
 .nv h2 em{font-family:Newsreader,Georgia,serif;font-weight:500}
 .nv-rotulos{position:absolute;inset:0;z-index:1;pointer-events:none;overflow:hidden}
 .nv-rotulo{position:absolute;left:0;top:0;width:max-content;max-width:240px;padding:4px 9px;border-radius:7px;background:color-mix(in srgb,var(--nv-painel) 92%,transparent);color:var(--nv-tinta);font-size:12.5px;font-weight:600;line-height:1.25;box-shadow:0 1px 4px #0003;border:0;pointer-events:auto;text-align:left}
@@ -61,3 +61,7 @@
 }
 .vs-chapter-scene--focus .nv-palco{height:clamp(430px,68vh,900px)}
 @media (prefers-reduced-motion:reduce){.nv-texto p[data-contando] span{animation:none}}
+.nv-creditos{margin-top:14px;font-size:12.5px;line-height:1.5;color:var(--nv-suave)}
+.nv-creditos summary{cursor:pointer;width:max-content;padding:10px 0}
+.nv-creditos p{margin:0}
+.nv-creditos a{color:inherit;text-decoration:underline}

@@ -25,9 +25,9 @@ export const primeiraGuerra: Narrativa = {
       cena: k => {
         k.bloco('#a79a84', [0, .005, 1], [13, .02, 1.7]); k.bloco('#a79a84', [3.4, .006, 0], [1.6, .02, 12]);
         for (let i = 0; i < 5; i++) k.predio([-5 + i * 1.65, 0, -1.2 - (i % 2) * .2], 1.7 + (i % 3) * .5, { w: 1.3, cor: ['#d9c09a', '#c9a583', '#e3d3b2'][i % 3] }); k.predio([5.3, 0, -1.4], 2.3, { w: 1.4, cor: '#cfae88' }); k.igreja([-4.6, 0, -3.6], .9);
-        k.percurso(() => { k.carro('#33383c', 1.5); k.pessoa([-.15, .42, .12], { cor: '#5e7fa8', chapeu: 'quepe', sentada: true, rot: Math.PI / 2 }); k.pessoa([-.15, .42, -.16], { cor: '#f2ead8', sentada: true, rot: Math.PI / 2 }); }, [[-5.6, .02, 1], [.7, .02, 1]], { ate: .5 });
+        k.percurso(() => { k.carroAberto('#3a4038'); k.pessoa([-.5, .4, .17], { cor: '#5e7fa8', pele: '#e0b08a', chapeu: 'quepe', sentada: true, rot: Math.PI / 2 }); k.pessoa([-.5, .4, -.17], { cor: '#f2ead8', pele: '#e0b08a', saia: '#f2ead8', chapeu: 'palha', sentada: true, rot: Math.PI / 2 }); k.pessoa([.12, .36, .17], { cor: '#2f3338', pele: '#e0b08a', chapeu: 'quepe', sentada: true, rot: Math.PI / 2 }); }, [[-5.6, .02, 1], [.7, .02, 1]], { ate: .5 });
         k.multidao(12, [-2.6, 2.5], [5.4, .7], { cores: ['#6d5a49', '#8a6f55', '#50616d'], chapeu: 'cartola', olhar: [0, 1] });
-        k.pessoa([2.4, 0, 2.5], { cor: '#3a3634', braco: 'alto', rot: -2.4, chapeu: 'boina' });
+        k.pessoa([2.4, 0, 2.5], { cor: '#3a3634', pele: '#e0b08a', braco: 'alto', rot: -2.4, chapeu: 'boina' });
         k.vivo(() => { k.luzinha('#ffd27a', [0, 0, 0], .22); }, (g, _t, p) => { const u = Math.sin(trecho(p, .56, .68) * Math.PI); g.position.set(2.15, .72, 2.25); g.scale.setScalar(Math.max(.001, u)); g.visible = u > .01; });
         k.haste([-6, 0, .1], ['#c0392b', '#f4efe2', '#c0392b'], 1.9);
       },
@@ -36,7 +36,7 @@ export const primeiraGuerra: Narrativa = {
       trilho: 'Trincheiras', quando: '1914–1918', onde: 'Frente Ocidental', titulo: ['A guerra', 'que não anda'], luz: 'guerra', chao: 'lama',
       texto: 'Nos primeiros meses a frente para. Os exércitos cavam, e entre as duas linhas sobra a terra de ninguém: arame farpado, lama e metralhadora. Atacar correndo, como antes, custa milhares de vidas por poucos metros. O impasse dura anos.',
       gancho: 'Cada lado busca a arma que rompa o impasse', camera: { ang: 58, alt: 20, dist: 14, alvo: [0, .5, 0] },
-      rotulos: [{ t: 'Terra de ninguém', nota: 'A faixa entre as linhas. Atravessá-la sob metralhadora custava milhares de vidas por poucos metros.', em: [0, 1.4, 0] }, { t: 'Trincheira', nota: 'Lama, frio e espera. A defesa era mais forte que o ataque, e por isso a frente quase não se movia.', em: [-2.4, 1, 3.2] }, { t: 'Trincheira', nota: 'Lama, frio e espera. A defesa era mais forte que o ataque, e por isso a frente quase não se movia.', em: [-2.4, 1, -3.2] }],
+      rotulos: [{ t: 'Terra de ninguém', nota: 'A faixa entre as linhas. Atravessá-la sob metralhadora custava milhares de vidas por poucos metros.', em: [0, 1.4, 0] }, { t: 'Trincheira', nota: 'Lama, frio e espera. A defesa era mais forte que o ataque, e por isso a frente quase não se movia.', em: [-2.4, 1, 3.2] }, { t: 'Linha inimiga', nota: 'Do outro lado, a mesma lama e a mesma espera. Quem saía para atacar ficava exposto no meio do caminho.', em: [-2.4, 1, -3.2] }],
       cena: k => {
         for (const s of [-1, 1]) { k.trincheira(s * 3.2, 10); for (let i = 0; i < 9; i++) k.pessoa([-4.2 + i * 1.05, -.12, s * 3.15], { cor: s > 0 ? '#5b6f86' : '#6b6a55', chapeu: 'capacete', mao: 'fuzil', rot: s > 0 ? Math.PI : 0 }); k.cerca([-5, s * 1.9], [5, s * 1.9]); k.cerca([-4.6, s * 1.6], [4.8, s * 1.7], true, .45); }
         for (let i = 0; i < 7; i++) k.cilindro('#4a3b2c', [k.sorte(-4.4, 4.4), .006, k.sorte(-1.1, 1.1)], k.sorte(.3, .6), .015, k.sorte(.3, .5), 9);
@@ -100,7 +100,7 @@ export const guerraFria: Narrativa = {
       cena: k => {
         for (let i = 0; i < 12; i++) k.em([0, 0, -5.5 + i], () => k.surgir(() => { k.bloco('#b9b3a6', [0, 0, 0], [.22, 1.25, .97]); k.viga('#a59f92', [0, 1.3, -.49], [0, 1.3, .49], .13, 8); }, i * .055, .2 + i * .055));
         for (let i = 0; i < 4; i++) { k.predio([-4.6, 0, -4 + i * 2.1], 2 + (i % 2) * .7, { w: 1.3, d: 1.1, luz: true, cor: '#cdb99a', rot: Math.PI / 2 }); k.predio([4.6, 0, -4 + i * 2.1], 2.2, { w: 1.3, d: 1.1, luz: i % 2 === 0, cor: '#a7a399', rot: -Math.PI / 2 }); }
-        k.cerca([1.5, -5.4], [1.5, 5.4], true, .7); k.torre([2.3, 0, -1.6], 2.1, .26, '#8d8a80', '#5b5f61'); k.torre([2.3, 0, 3.2], 2.1, .26, '#8d8a80', '#5b5f61');
+        k.cerca([1.5, -5.4], [1.5, 5.4], true, .7); k.com('reboco', () => k.torre([2.3, 0, -1.6], 2.1, .26, '#8d8a80', '#5b5f61')); k.com('reboco', () => k.torre([2.3, 0, 3.2], 2.1, .26, '#8d8a80', '#5b5f61'));
         for (const z of [-1.6, 3.2]) k.luzinha('#ffe9a0', [2.05, 2, z], .12);
         k.multidao(6, [-1.7, 1], [1, 3.6], { cores: ['#5b4a3c', '#7a5a4a', '#3f5870'], olhar: [3, 1], braco: 'alto' }); k.multidao(5, [3.1, 1], [.6, 4], { cores: ['#6b6456', '#54585c'], olhar: [-3, 1] }); for (const z of [-3, .2]) k.pessoa([1, 0, z], { cor: '#6d7258', chapeu: 'capacete', mao: 'fuzil', rot: -Math.PI / 2 });
         k.foco = { em: [2, 2.2, .8], forca: 8, cor: '#ffe2a0' };

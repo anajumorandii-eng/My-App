@@ -1,5 +1,7 @@
 import * as THREE from 'three';
 import mundo from './mundo.json';
+import { FEITO, LADO_DA_TRAMA, NO_CHAO, bafo, comFolhas, comOndas, comTrama } from './materia';
+import { BICHO, PARTE, molde, type Molde } from './gente';
 import type { Ponto } from './tipos';
 
 /**
@@ -28,34 +30,38 @@ export const trecho = (p: number, a: number, b: number) => suave((p - a) / (b - 
 
 export const PELE = ['#8a5a3c', '#c08a62', '#e0b08a', '#5e3b28'] as const;
 export const TINTA = {
-  pedra: '#cbbfa6', pedraEscura: '#8d8371', marmore: '#efe7d6', tijolo: '#a8553a', telha: '#b5573a', palha: '#d0a85c', madeira: '#7d5233', madeiraClara: '#a97a4c',
-  folha: '#5f8a4a', folhaEscura: '#3b6440', tronco: '#6b4a31', ferro: '#4a4e54', aco: '#8a939b', ouro: '#d9a441', vinho: '#8c2f3b', azul: '#3f6c94', verde: '#4f7f58',
+  pedra: '#cbbfa6', pedraEscura: '#8d8371', marmore: '#efe7d6', tijolo: '#a8553a', telha: '#a9664c', palha: '#d0a85c', madeira: '#755a43', madeiraClara: '#a3835f',
+  folha: '#5f8a4a', folhaEscura: '#3b6440', tronco: '#6f5d4c', ferro: '#4a4e54', aco: '#8a939b', ouro: '#d9a441', vinho: '#8c2f3b', azul: '#3f6c94', verde: '#4f7f58',
   areia: '#dcc192', terra: '#8b6a48', lama: '#6e5a45', neve: '#eef2f4', agua: '#4d8ba0', papel: '#f3e9d2', preto: '#2c2a2b', branco: '#f7f3ea', cinza: '#9b9a94', reboco: '#e6d6b8',
 } as const;
 
-/**
- * De que a peça é feita. O shader desenha telha, junta de pedra ou veio de tábua
- * no lugar: detalhe que se vê de perto e não custa um triângulo.
- */
-export const FEITO = { liso: 0, telha: 1, pedra: 2, madeira: 3, palha: 4, folha: 5, reboco: 6, pano: 7, calcada: 8, relva: 9, tijolo: 10, areia: 11 } as const;
+export { FEITO };
+/** Cor que já diz o material, para a cena não repetir. */
 const PELA_COR = new Map<string, number>([
-  [TINTA.telha, 1], [TINTA.pedra, 2], [TINTA.pedraEscura, 2], [TINTA.madeira, 3], [TINTA.madeiraClara, 3], [TINTA.tronco, 3], ['#5a3c26', 3], ['#6b4128', 3], ['#6d4d33', 3], ['#7a4f31', 3],
-  [TINTA.palha, 4], [TINTA.folha, 5], [TINTA.folhaEscura, 5], [TINTA.reboco, 6], [TINTA.tijolo, 10], ['#9d5f48', 10], ['#8d6b52', 10], ['#7c5a45', 10],
+  [TINTA.telha, 1], [TINTA.pedra, 2], [TINTA.pedraEscura, 2], [TINTA.madeira, 3], [TINTA.madeiraClara, 3], [TINTA.tronco, 15], ['#5a3c26', 3], ['#6b4128', 3], ['#6d4d33', 3], ['#7a4f31', 3],
+  [TINTA.palha, 4], [TINTA.folha, 5], [TINTA.folhaEscura, 5], [TINTA.reboco, 6], [TINTA.marmore, 16], [TINTA.ferro, 17], [TINTA.aco, 17], [TINTA.ouro, 17], ['#c9a34a', 17], [TINTA.tijolo, 10], ['#9d5f48', 10], ['#8d6b52', 10], ['#7c5a45', 10],
 ]);
 
 interface Balanco { y: number; forca: number; fase: number }
 
+/** Eixos da face: a trama segue a parede para onde ela estiver virada. */
+const _n3 = new THREE.Matrix3(), _n = new THREE.Vector3(), _u = new THREE.Vector3(), _v = new THREE.Vector3(), CIMA = new THREE.Vector3(0, 1, 0);
+
+const CANTOS = [[-1, -1], [1, -1], [1, 1], [-1, -1], [1, 1], [-1, 1]] as const;
 class Lote {
   readonly pos: number[] = [];
   readonly nor: number[] = [];
   readonly cor: number[] = [];
   readonly mov: number[] = [];
+  readonly tela: number[] = [];
   /** `mov` leva ao shader quanto cada vértice balança e em que compasso. */
   add(geo: THREE.BufferGeometry, m: THREE.Matrix4, hex: string, variacao: number, b: Balanco | null = null, tinge?: (x: number, y: number, z: number, c: THREE.Color) => void, feito = 0) {
+    // Antes de separar as faces: depois, cada uma teria a própria normal e o relevo sairia lapidado.
+    if (!geo.attributes.normal) geo.computeVertexNormals();
     const g = geo.index ? geo.toNonIndexed() : geo;
-    g.applyMatrix4(m);
+    this.telas(g, m, feito);
     // Espelhar a peça inverteria as faces; por isso o kit nunca usa escala negativa.
-    g.computeVertexNormals();
+    g.applyMatrix4(m);
     const a = g.attributes.position.array, n = g.attributes.normal.array;
     cor.set(hex); if (variacao) cor.offsetHSL(0, 0, variacao);
     for (let i = 0; i < a.length; i += 3) {
@@ -65,84 +71,87 @@ class Lote {
     }
     g.dispose(); if (g !== geo) geo.dispose();
   }
+  /** Corpo pronto: `tom` dá a cor e o material de cada parte. */
+  corpo(g: Molde, m: THREE.Matrix4, tom: (parte: number) => { c: THREE.Color; feito: number }, b: Balanco | null) {
+    const e = m.elements, esc = Math.hypot(e[0], e[1], e[2]) || 1, tons = new Map<number, { c: THREE.Color; feito: number }>();
+    for (let t = 0; t < g.parte.length; t++) {
+      const parte = g.parte[t]; let q = tons.get(parte); if (!q) tons.set(parte, q = tom(parte));
+      for (let k = 0; k < 3; k++) {
+        const i = g.tri[t * 3 + k], x = g.pos[i * 3], y = g.pos[i * 3 + 1], z = g.pos[i * 3 + 2], nx = g.nor[i * 3], ny = g.nor[i * 3 + 1], nz = g.nor[i * 3 + 2];
+        const py = e[1] * x + e[5] * y + e[9] * z + e[13], luz = .3 + .7 * g.ceu[i];
+        this.pos.push(e[0] * x + e[4] * y + e[8] * z + e[12], py, e[2] * x + e[6] * y + e[10] * z + e[14]);
+        this.nor.push((e[0] * nx + e[4] * ny + e[8] * nz) / esc, (e[1] * nx + e[5] * ny + e[9] * nz) / esc, (e[2] * nx + e[6] * ny + e[10] * nz) / esc);
+        this.cor.push(q.c.r * luz, q.c.g * luz, q.c.b * luz); this.tela.push((x + z) * esc / .1, y * esc / .1);
+        const h = b ? Math.max(0, py - b.y) : 0; this.mov.push(b ? b.forca * h * Math.sqrt(h) : 0, b ? b.fase : 0, q.feito);
+      }
+    }
+  }
+  /** Um ramo em cartão: centro, eixo largo, eixo alto, normal da copa e cela do atlas. */
+  cartao(c: THREE.Vector3, u: THREE.Vector3, v: THREE.Vector3, n: THREE.Vector3, cela: number, tom: THREE.Color, sombra: number, b: Balanco | null) {
+    const x0 = (cela % 4) / 4, y1 = 1 - Math.floor(cela / 4) / 2;
+    for (const [a, d] of CANTOS) {
+      const y = c.y + u.y * a + v.y * d, k = d < 0 ? sombra : 1;
+      this.pos.push(c.x + u.x * a + v.x * d, y, c.z + u.z * a + v.z * d); this.nor.push(n.x, n.y, n.z); this.cor.push(tom.r * k, tom.g * k, tom.b * k);
+      this.tela.push(x0 + (a + 1) / 8, y1 - .5 + (d + 1) / 4);
+      const h = b ? Math.max(0, y - b.y) : 0; this.mov.push(b ? b.forca * h * Math.sqrt(h) : 0, b ? b.fase + a : 0, 0);
+    }
+  }
+  /** Onde a foto cai em cada vértice, no tamanho real da peça e antes do giro dela. */
+  private telas(g: THREE.BufferGeometry, m: THREE.Matrix4, feito: number) {
+    const p = g.attributes.position.array, uv = g.attributes.uv?.array, e = m.elements, l = LADO_DA_TRAMA[feito] ?? 1, par = (g as { parameters?: Record<string, number> }).parameters ?? {};
+    const ex = Math.hypot(e[0], e[1], e[2]) / l, ey = Math.hypot(e[4], e[5], e[6]) / l, ez = Math.hypot(e[8], e[9], e[10]) / l;
+    // Cada peça começa em outro ponto da foto; duas portas iguais lado a lado denunciavam a cópia.
+    const solto = NO_CHAO.has(feito) ? 0 : Math.abs(Math.sin(e[12] * 12.99 + e[13] * 37.7 + e[14] * 78.2)) * 7, madeira = feito === FEITO.madeira;
+    if (g.type === 'CylinderGeometry' && uv && par.height) {
+      const volta = Math.max(1, Math.round(Math.PI * 2 * Math.max(par.radiusTop, par.radiusBottom) * ex * 2)) / 2, alto = par.height * (ey > 0 ? ey : 1);
+      for (let i = 0, j = 0; i < p.length; i += 3, j += 2) { const u = uv[j] * volta + solto, v = uv[j + 1] * alto + solto; this.tela.push(madeira ? v : u, madeira ? u : v); }
+      return;
+    }
+    // Veio de madeira acompanha o lado comprido da tábua.
+    const deitada = madeira && g.type === 'BoxGeometry' && (par.height * ey > Math.max(par.width * ex, par.depth * ez));
+    const funda = madeira && g.type === 'BoxGeometry' && par.depth * ez > par.width * ex;
+    for (let i = 0; i < p.length; i += 9) {
+      _u.set(p[i + 3] - p[i], p[i + 4] - p[i + 1], p[i + 5] - p[i + 2]); _v.set(p[i + 6] - p[i], p[i + 7] - p[i + 1], p[i + 8] - p[i + 2]); _n.crossVectors(_u, _v).normalize();
+      const chato = Math.abs(_n.y) > .96 || NO_CHAO.has(feito);
+      if (chato) { _u.set(1, 0, 0); _v.set(0, 0, 1); } else { _u.crossVectors(CIMA, _n).normalize(); _v.crossVectors(_n, _u); }
+      for (let k = 0; k < 9; k += 3) {
+        const x = p[i + k] * ex, y = p[i + k + 1] * ey, z = p[i + k + 2] * ez, u = x * _u.x + y * _u.y + z * _u.z + solto, v = x * _v.x + y * _v.y + z * _v.z + solto;
+        if (chato ? funda : deitada) this.tela.push(v, u); else this.tela.push(u, v);
+      }
+    }
+  }
   malha(material: THREE.Material, sombra: boolean) {
-    const g = new THREE.BufferGeometry();
+    // Normal em 1 byte e cor em 2: a cena cheia de gente cai para metade da memória no iPad.
+    const g = new THREE.BufferGeometry(), n = this.pos.length / 3, nor = new Int8Array(n * 4), tom = new Uint16Array(n * 4);
+    for (let i = 0; i < n; i++) for (let k = 0; k < 3; k++) { nor[i * 4 + k] = Math.round(this.nor[i * 3 + k] * 127); tom[i * 4 + k] = Math.round(Math.min(1, Math.max(0, this.cor[i * 3 + k])) * 65535); }
+    for (let i = 0; i < n; i++) tom[i * 4 + 3] = 65535;
     g.setAttribute('position', new THREE.Float32BufferAttribute(this.pos, 3));
-    g.setAttribute('normal', new THREE.Float32BufferAttribute(this.nor, 3));
-    g.setAttribute('color', new THREE.Float32BufferAttribute(this.cor, 3));
+    g.setAttribute('normal', new THREE.InterleavedBufferAttribute(new THREE.InterleavedBuffer(nor, 4), 3, 0, true));
+    g.setAttribute('color', new THREE.InterleavedBufferAttribute(new THREE.InterleavedBuffer(tom, 4), 3, 0, true));
     g.setAttribute('mov', new THREE.Float32BufferAttribute(this.mov, 3));
+    g.setAttribute('tela', new THREE.Float32BufferAttribute(this.tela, 2));
     const m = new THREE.Mesh(g, material); m.castShadow = sombra; m.receiveShadow = sombra;
     return m;
   }
 }
 
-export interface MateriaisDoKit { solido: THREE.Material; luz: THREE.Material; agua: THREE.Material; veu: THREE.Material; tempo: { value: number } }
-/**
- * Vento e textura no próprio shader. Gente, árvore e plantação são vértices de
- * uma malha só; mover cada um como objeto custaria centenas de chamadas de
- * desenho por quadro. A textura é ruído calculado no lugar: de perto, a parede
- * lisa denunciava a maquete, e uma imagem pesaria no carregamento.
- */
-function comVida(m: THREE.MeshStandardMaterial, tempo: { value: number }) {
-  m.onBeforeCompile = s => {
-    s.uniforms.uTempo = tempo;
-    s.vertexShader = s.vertexShader.replace('#include <common>', '#include <common>\nattribute vec3 mov; uniform float uTempo; varying vec3 vLugar; varying vec3 vPeca; varying vec3 vFace; varying float vFeito;')
-      .replace('#include <begin_vertex>', `#include <begin_vertex>
-        vLugar = (modelMatrix * vec4(transformed, 1.)).xyz; vFace = normal; vPeca = position; vFeito = mov.z;
-        transformed.x += mov.x * (sin(uTempo * 1.45 + mov.y) + .4 * sin(uTempo * 3.1 + mov.y * 1.7));
-        transformed.z += mov.x * .7 * cos(uTempo * 1.15 + mov.y * 1.3);`);
-    s.fragmentShader = s.fragmentShader.replace('#include <common>', `#include <common>
-        varying vec3 vLugar; varying vec3 vPeca; varying vec3 vFace; varying float vFeito; float nvAlto = 0.;
-        float nvJunta(float x, float l) { float d = abs(fract(x) - .5); return smoothstep(.5 - l, .5, d); }
-        float nvH(vec3 p) { p = fract(p * .3183099 + .1); p *= 17.; return fract(p.x * p.y * p.z * (p.x + p.y + p.z)); }
-        float nvR(vec3 x) { vec3 i = floor(x), f = fract(x); f = f * f * (3. - 2. * f);
-          return mix(mix(mix(nvH(i), nvH(i + vec3(1,0,0)), f.x), mix(nvH(i + vec3(0,1,0)), nvH(i + vec3(1,1,0)), f.x), f.y), mix(mix(nvH(i + vec3(0,0,1)), nvH(i + vec3(1,0,1)), f.x), mix(nvH(i + vec3(0,1,1)), nvH(i + vec3(1,1,1)), f.x), f.y), f.z); }`)
-      .replace('#include <color_fragment>', `#include <color_fragment>
-        // A posição da própria peça, e não a do mundo: quem anda leva a textura junto.
-        float nvG = nvR(vPeca * vec3(9., 15., 9.)) * .6 + nvR(vPeca * 31.) * .4;
-        diffuseColor.rgb *= .9 + .18 * nvG;
-        int nvT = int(floor(vFeito + .5));
-        vec2 nvU = abs(vFace.y) > .8 ? vPeca.xz : vec2(abs(vFace.x) > abs(vFace.z) ? vPeca.z : vPeca.x, vPeca.y);
-        // De longe a trama vira chuvisco: apaga antes de ficar menor que o pixel.
-        float nvPx = max(length(dFdx(nvU)), length(dFdy(nvU)));
-        if (nvT == 1) { float f = 1. - smoothstep(.025, .07, nvPx), l = nvU.y * 13., k = floor(l), u = nvU.x * 11. + mod(k, 2.) * .5, o = .5 + .5 * cos((fract(u) - .5) * 6.283);
-          diffuseColor.rgb *= mix(1., (.74 + .3 * o) * (.78 + .26 * fract(l)) * (.86 + .28 * nvH(vec3(floor(u), k, 3.))), f); nvAlto = f * (.012 * o - .012 * fract(l)); }
-        else if (nvT == 2 || nvT == 10) { vec2 e = nvT == 2 ? vec2(2.9, 5.6) : vec2(6.6, 13.); float f = 1. - smoothstep(.12, .42, nvPx * e.y), k = floor(nvU.y * e.y), u = nvU.x * e.x + mod(k, 2.) * .5, q = max(nvJunta(u + .5, .035 * (e.x / 2.9 + .4)), nvJunta(nvU.y * e.y + .5, .1));
-          diffuseColor.rgb *= mix(1., mix(.84 + .3 * nvH(vec3(floor(u), k, 7.)), nvT == 2 ? .66 : 1.22, q), f); nvAlto = -f * .012 * q; }
-        else if (nvT == 3) { float f = 1. - smoothstep(.02, .07, nvPx), v = nvR(vec3(nvU.x * 5., nvU.y * 34., 1.)) * .55 + nvR(vec3(nvU.x * 34., nvU.y * 5., 2.)) * .45, q = nvJunta(nvU.y * 7., .06);
-          diffuseColor.rgb *= mix(1., (.76 + .46 * v) * (1. - .28 * q), f); nvAlto = f * (.006 * v - .006 * q); }
-        else if (nvT == 4) { float f = 1. - smoothstep(.02, .06, nvPx), v = nvR(vec3(nvU.x * 46., nvU.y * 7., 1.)); diffuseColor.rgb *= mix(1., (.66 + .62 * v) * (.86 + .2 * fract(nvU.y * 6.)), f); nvAlto = f * .012 * v; }
-        else if (nvT == 5) { float f = 1. - smoothstep(.03, .11, nvPx), v = nvR(vPeca * 15.), w = nvR(vPeca * 34. + 4.), q = smoothstep(.46, .6, v * .55 + w * .45); diffuseColor.rgb *= mix(1., mix(.66, 1.2, q), f) ; diffuseColor.r *= 1. + .1 * f * (v - .5); nvAlto = f * .035 * (v * .5 + w * .5); }
-        else if (nvT == 6) { float f = 1. - smoothstep(.02, .06, nvPx), m = nvR(vPeca * 3.1 + 9.), q = smoothstep(.77, .8, m), k = floor(nvU.y * 15.), u = nvU.x * 7.5 + mod(k, 2.) * .5, t = max(nvJunta(u, .07), nvJunta(nvU.y * 15., .12));
-          diffuseColor.rgb *= .88 + .2 * nvR(vPeca * vec3(5., 1.6, 5.)); diffuseColor.rgb = mix(diffuseColor.rgb, mix(vec3(.45, .17, .1), vec3(.62, .5, .38), t), q * .75 * f); nvAlto = f * (-.01 * q + .003 * nvG); }
-        else if (nvT == 7) { float f = 1. - smoothstep(.008, .03, nvPx), a = atan(vFace.x, vFace.z), v = .5 + .5 * sin(a * 7. + nvR(vPeca * 9.) * 5.); diffuseColor.rgb *= mix(1., .82 + .26 * v, .8); diffuseColor.rgb *= mix(1., .93 + .1 * step(.5, fract(nvU.y * 90.)), f); nvAlto = .004 * v; }
-        else if (nvT == 8) { vec2 e = vPeca.xz * vec2(2.7, 3.6); float k = floor(e.y); e.x += mod(k, 2.) * .5 + nvR(vec3(k, 2., 1.)) * .3; float f = 1. - smoothstep(.12, .4, nvPx * 3.6), q = max(nvJunta(e.x + .5, .07), nvJunta(e.y + .5, .09));
-          diffuseColor.rgb *= mix(1., mix(.86 + .24 * nvH(vec3(floor(e.x), k, 5.)), .74, q), f); nvAlto = -f * .014 * q; }
-        else if (nvT == 9) { float f = 1. - smoothstep(.03, .12, nvPx), a = nvR(vPeca * 1.3), v = nvR(vPeca * 7.), w = nvR(vPeca * vec3(40., 8., 40.)); diffuseColor.rgb *= (.86 + .26 * a) * mix(1., .8 + .24 * v + .16 * w, f); diffuseColor.r *= 1. + .14 * (a - .4); nvAlto = f * (.02 * v + .012 * w); }
-        else if (nvT == 11) { float f = 1. - smoothstep(.03, .12, nvPx), v = .5 + .5 * sin(vPeca.z * 11. + nvR(vPeca * 1.6) * 9.); diffuseColor.rgb *= mix(1., .93 + .1 * v, f) * (.93 + .13 * nvR(vPeca * 1.1)); nvAlto = f * .012 * v; }
-        // Sujeira e sombra de contato no pé das paredes: assenta a peça no chão.
-        diffuseColor.rgb *= mix(1., mix(.68, 1., smoothstep(0., .42, vLugar.y)), step(abs(vFace.y), .6));`)
-      // O relevo da trama entra na luz: junta funda e telha curva fazem sombra.
-      .replace('#include <normal_fragment_maps>', `#include <normal_fragment_maps>
-        if (vFeito > .5) { vec3 a = dFdx(-vViewPosition), b = dFdy(-vViewPosition), c = cross(b, normal), d = cross(normal, a); float e = dot(a, c);
-          vec3 g = sign(e) * (clamp(dFdx(nvAlto), -.02, .02) * c + clamp(dFdy(nvAlto), -.02, .02) * d); vec3 n2 = abs(e) * normal - g; if (dot(n2, n2) > 0.) normal = normalize(n2); }`);
-  };
-  m.customProgramCacheKey = () => 'nv-vida-3';
-  return m;
-}
+export interface MateriaisDoKit { solido: THREE.Material; folhagem: THREE.Material; luz: THREE.Material; agua: THREE.Material; veu: THREE.Material; fumo: THREE.Material; chama: THREE.Material; tempo: { value: number }; /** Quanta luz do dia bate na fumaça. */ claro: { value: THREE.Color } }
 export function criarMateriais(): MateriaisDoKit {
-  const tempo = { value: 0 };
+  const tempo = { value: 0 }, claro = { value: new THREE.Color('#fff') };
   return {
     tempo,
-    solido: comVida(new THREE.MeshStandardMaterial({ vertexColors: true, roughness: .88, metalness: 0 }), tempo),
+    solido: comTrama(new THREE.MeshStandardMaterial({ vertexColors: true, roughness: .88, metalness: 0 }), tempo),
+    folhagem: comFolhas(new THREE.MeshStandardMaterial({ vertexColors: true, roughness: .8, side: THREE.DoubleSide, alphaTest: .42 }), tempo),
     luz: new THREE.MeshBasicMaterial({ vertexColors: true, toneMapped: false }),
-    agua: new THREE.MeshStandardMaterial({ vertexColors: true, roughness: .22, metalness: .15, flatShading: true, transparent: true, opacity: .94 }),
+    agua: comOndas(new THREE.MeshStandardMaterial({ vertexColors: true, roughness: .08, metalness: 0, transparent: true, envMapIntensity: 1.6 }), tempo),
+    claro, fumo: bafo(tempo, claro, false), chama: bafo(tempo, claro, true),
     veu: new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 1, transparent: true, opacity: .5, depthWrite: false }),
   };
 }
 
 export interface Pessoa {
   cor?: string; calca?: string; pele?: string; rot?: number; esc?: number;
+  /** A cavalo. */ montado?: boolean; /** Andando. */ andando?: boolean; cabelo?: 'longo'; descalco?: boolean; farda?: boolean;
   chapeu?: 'capacete' | 'cartola' | 'turbante' | 'palha' | 'coroa' | 'elmo' | 'mitra' | 'quepe' | 'boina' | 'capuz' | 'cocar' | 'tricornio' | 'lenco';
   mao?: 'lanca' | 'fuzil' | 'enxada' | 'livro' | 'cruz' | 'cartaz' | 'tocha' | 'espada' | 'mala' | 'saco' | 'martelo' | 'bandeira';
   corMao?: string; tunica?: boolean; /** Saia comprida: cor. */ saia?: string; barba?: boolean; sentada?: boolean; braco?: 'alto' | 'baixo';
@@ -152,6 +161,7 @@ export class KitBase {
   readonly raiz = new THREE.Group();
   protected readonly atualizacoes: Atualizar[] = [];
   protected solido = new Lote();
+  protected folhagem = new Lote();
   protected luminoso = new Lote();
   protected veu = new Lote();
   protected pai: THREE.Object3D = this.raiz;
@@ -180,6 +190,9 @@ export class KitBase {
   com(material: keyof typeof FEITO, fn: () => void) { const antes = this.feito; this.feito = FEITO[material]; try { fn(); } finally { this.feito = antes; } return this; }
   /** No horizonte as peças são simples; o detalhe fino fica para perto da câmera. */
   protected longe = false;
+  /** No meio da multidão cada corpo ocupa poucos pixels: molde simples. */
+  protected turma = false;
+  private inteiros = 0;
   protected get topo() { return this.pilha[this.pilha.length - 1]; }
 
   /** Desenha `fn` num lugar da cena, com giro e tamanho próprios. */
@@ -197,10 +210,35 @@ export class KitBase {
 
   // ---- Formas. `y` é sempre a base da peça, para empilhar sem conta de meio.
   bloco(c: string, [x, y, z]: Trio, [w, h, d]: Trio, rot: Trio = [0, 0, 0]) { return this.por(new THREE.BoxGeometry(w, h, d), c, [x, y + h / 2, z], rot); }
-  cilindro(c: string, [x, y, z]: Trio, r: number, h: number, topo = r, lados = 10, rot: Trio = [0, 0, 0]) { return this.por(new THREE.CylinderGeometry(topo, r, h, lados), c, [x, y + h / 2, z], rot); }
+  cilindro(c: string, [x, y, z]: Trio, r: number, h: number, topo = r, lados = 10, rot: Trio = [0, 0, 0]) { if (lados > 6 && !this.longe) lados = Math.max(lados, r > .25 ? 24 : r > .06 ? 16 : lados); return this.por(new THREE.CylinderGeometry(topo, r, h, lados), c, [x, y + h / 2, z], rot); }
   cone(c: string, p: Trio, r: number, h: number, lados = 8, giro = 0) { return this.cilindro(c, p, r, h, 0, lados, [0, giro, 0]); }
-  esfera(c: string, p: Trio, r: number, esc: Trio = [1, 1, 1], detalhe = 1) { return this.por(new THREE.IcosahedronGeometry(r, detalhe), c, p, [0, 0, 0], esc); }
-  anel(c: string, p: Trio, r: number, tubo: number, rot: Trio = [Math.PI / 2, 0, 0], arco = Math.PI * 2) { return this.por(new THREE.TorusGeometry(r, tubo, 6, 20, arco), c, p, rot); }
+  esfera(c: string, p: Trio, r: number, esc: Trio = [1, 1, 1], detalhe = 1) { if ((this.feito ?? PELA_COR.get(c)) === FEITO.folha && detalhe) return this.copa(c, p, r, esc); return this.por(new THREE.IcosahedronGeometry(r, detalhe && !this.longe ? r > .3 ? 5 : r > .09 ? 3 : 2 : detalhe), c, p, [0, 0, 0], esc); }
+  /** Cela do atlas usada pela copa: folha larga, miúda, de pinheiro... */
+  protected ramo = 0;
+  private acaso = 1;
+  /** Sorteio só da folhagem, para mais folhas não mudarem o resto do cenário de lugar. */
+  private vento(a: number, b: number) { this.acaso = (this.acaso * 48271) % 2147483647; return a + (b - a) * this.acaso / 2147483647; }
+  /** Copa de ramos: cartões virados para fora, mais escuros por dentro e por baixo. */
+  copa(c: string, p: Trio, r: number, esc: Trio = [1, 1, 1], ramo = this.ramo) {
+    const n = Math.round((this.longe ? 9 : 20) * Math.min(2.6, Math.max(.45, r * 3)) * Math.min(2.4, Math.cbrt(esc[0] * esc[1] * esc[2]) ** 2)), t = new THREE.Color(), centro = new THREE.Vector3(), d = new THREE.Vector3(), nn = new THREE.Vector3(), u = new THREE.Vector3(), v = new THREE.Vector3(), m = this.topo, e = Math.hypot(m.elements[0], m.elements[1], m.elements[2]);
+    this.acaso = 1 + Math.floor(Math.abs(Math.sin(m.elements[12] * 91.7 + m.elements[14] * 47.3 + p[0] * 17 + p[1] * 29 + p[2] * 41)) * 2e9);
+    for (let i = 0; i < n; i++) {
+      const y = 1 - 2 * (i + .5) / n, a = i * 2.39996 + this.vento(0, .7), k = Math.sqrt(1 - y * y); d.set(Math.cos(a) * k, y, Math.sin(a) * k);
+      centro.set(p[0] + d.x * r * esc[0] * .68, p[1] + d.y * r * esc[1] * .68, p[2] + d.z * r * esc[2] * .68).applyMatrix4(m);
+      nn.copy(d).applyMatrix3(_n3.setFromMatrix4(m)).normalize(); const s = r * e * this.vento(.5, .74) * (n < 12 ? 1.25 : 1);
+      u.set(this.vento(-1, 1), this.vento(-1, 1), this.vento(-1, 1)).addScaledVector(nn, 1.1).normalize(); v.set(this.vento(-.6, .6), 1, this.vento(-.6, .6)); v.addScaledVector(u, -v.dot(u)).normalize(); u.crossVectors(v, u);
+      nn.y += .35; nn.normalize(); t.set(c).multiplyScalar((.62 + .38 * (d.y * .5 + .5)) * this.vento(.78, 1.12));
+      this.folhagem.cartao(centro, u.multiplyScalar(s), v.multiplyScalar(s), nn, ramo, t, .82, this.balanco);
+    }
+    return this;
+  }
+  /** Planta de pé feita de cartões cruzados: capim, cana, espiga, samambaia. */
+  touca(c: string, [x, y, z]: Trio, w: number, h: number, ramo: number, folhas = 2, base = .5) {
+    const m = this.topo, e = Math.hypot(m.elements[0], m.elements[1], m.elements[2]), t = new THREE.Color(c), p = new THREE.Vector3(x, y, z).applyMatrix4(m), f = Math.abs(Math.sin(p.x * 12.9 + p.z * 78.2)) * 6.28; t.multiplyScalar(.86 + .28 * Math.abs(Math.sin(p.x * 31 + p.z * 17)));
+    for (let i = 0; i < folhas; i++) { const a = f + i * Math.PI / folhas, u = new THREE.Vector3(Math.cos(a) * w * e / 2, 0, Math.sin(a) * w * e / 2), v = new THREE.Vector3(Math.sin(f * 7) * h * .09, h * e / 2, Math.cos(f * 5) * h * .09); this.folhagem.cartao(new THREE.Vector3(p.x, p.y + h * e / 2, p.z), u, v, new THREE.Vector3(Math.sin(f) * .25, .95, Math.cos(f) * .25).normalize(), ramo, t, base, this.balanco); }
+    return this;
+  }
+  anel(c: string, p: Trio, r: number, tubo: number, rot: Trio = [Math.PI / 2, 0, 0], arco = Math.PI * 2) { return this.por(new THREE.TorusGeometry(r, tubo, 8, 28, arco), c, p, rot); }
   /** Telhado de duas águas, com a cumeeira ao longo de x. */
   telhado(c: string, [x, y, z]: Trio, w: number, h: number, d: number, giro = 0) {
     const f = new THREE.Shape([new THREE.Vector2(-d / 2, 0), new THREE.Vector2(d / 2, 0), new THREE.Vector2(0, h)]);
@@ -231,11 +269,11 @@ export class KitBase {
   // ---- Movimento
   /** Grupo que se mexe: `fn` monta em torno da origem, `anima` posiciona a cada quadro. */
   vivo(fn: () => void, anima: (g: THREE.Group, t: number, p: number) => void) {
-    const g = new THREE.Group(), s = [this.solido, this.luminoso, this.veu] as const, pai = this.pai, pilha = this.pilha;
+    const g = new THREE.Group(), s = [this.solido, this.folhagem, this.luminoso, this.veu] as const, pai = this.pai, pilha = this.pilha;
     // O grupo nasce onde a pilha está; dentro dele a pilha recomeça do zero.
     const base = new THREE.Group(); base.applyMatrix4(this.topo); pai.add(base); base.add(g);
-    this.solido = new Lote(); this.luminoso = new Lote(); this.veu = new Lote(); this.pai = g; this.pilha = [new THREE.Matrix4()]; const solto = this.balanco; this.balanco = null;
-    try { fn(); this.fechar(g); } finally { [this.solido, this.luminoso, this.veu] = s; this.pai = pai; this.pilha = pilha; this.balanco = solto; }
+    this.solido = new Lote(); this.folhagem = new Lote(); this.luminoso = new Lote(); this.veu = new Lote(); this.pai = g; this.pilha = [new THREE.Matrix4()]; const solto = this.balanco; this.balanco = null;
+    try { fn(); this.fechar(g); } finally { [this.solido, this.folhagem, this.luminoso, this.veu] = s; this.pai = pai; this.pilha = pilha; this.balanco = solto; }
     this.atualizacoes.push((t, p) => anima(g, t, p));
     return this;
   }
@@ -278,22 +316,28 @@ export class KitBase {
   }
 
   // ---- Atmosfera
+  /** Um rolo de fumaça ou uma labareda, sempre de frente para quem vê. */
+  bafo(c: string, p: Trio, r: number, fogo = false, semente = .5) {
+    const v = new THREE.Vector3(...p).applyMatrix4(this.topo), e = r * Math.hypot(this.topo.elements[0], this.topo.elements[1], this.topo.elements[2]), k = new THREE.Color(c), g = new THREE.BufferGeometry(), pos: number[] = [], canto: number[] = [], tom: number[] = [];
+    for (const [a, b] of CANTOS) { pos.push(v.x, v.y, v.z); canto.push(a, b, e); tom.push(k.r, k.g, k.b, semente); }
+    g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); g.setAttribute('canto', new THREE.Float32BufferAttribute(canto, 3)); g.setAttribute('tom', new THREE.Float32BufferAttribute(tom, 4));
+    const m = new THREE.Mesh(g, fogo ? this.mat.chama : this.mat.fumo); m.frustumCulled = false; m.renderOrder = fogo ? 3 : 4; this.pai.add(m); this.tri += 2; return this;
+  }
   fumaca(pos: Trio, c = '#8f8a83', forca = 1, n = 5) {
-    for (let i = 0; i < n; i++) this.vivo(() => this.por(new THREE.IcosahedronGeometry(.2 * forca, 1), c, [0, 0, 0], [0, 0, 0], [1, 1, 1], this.veu), (g, t) => {
-      const u = (t * .16 + i / n) % 1; g.position.set(pos[0] + u * .8 * forca + Math.sin(i * 3) * .05, pos[1] + u * 1.9 * forca, pos[2] + Math.cos(i * 5) * .08); g.scale.setScalar(Math.max(.01, Math.sin(Math.min(1, u * 1.15) * Math.PI) * (.6 + u)));
+    const q = n + 4;
+    for (let i = 0; i < q; i++) this.vivo(() => this.bafo(c, [0, 0, 0], .5 * forca, false, (i * .37) % 1), (g, t) => {
+      const u = (t * .11 + i / q) % 1; g.position.set(pos[0] + u * u * 1.3 * forca + Math.sin(i * 3) * .05, pos[1] + u * 2.3 * forca, pos[2] + Math.cos(i * 5) * .08); g.scale.setScalar(Math.max(.01, (.3 + u * 1.1) * Math.min(1, u * 9) * Math.min(1, (1 - u) * 3.2)));
     });
     return this;
   }
   fogo(pos: Trio, r = .3, foco = true) {
-    for (let i = 0; i < 4; i++) this.vivo(() => this.por(new THREE.ConeGeometry(r * (.62 - i * .1), r * (2 - i * .25), 5), ['#f0752f', '#f79a3c', '#fcc45a', '#ffe29a'][i], [0, r * (1 - i * .12), 0], [0, i, 0], [1, 1, 1], this.luminoso), (g, t) => {
-      g.position.set(pos[0] + Math.sin(i * 2.1) * r * .28, pos[1], pos[2] + Math.cos(i * 2.1) * r * .28); g.scale.set(1, .82 + .26 * Math.sin(t * 9 + i * 1.9), 1); g.rotation.y = Math.sin(t * 2 + i) * .3;
-    });
+    for (let i = 0; i < 3; i++) this.bafo('#ffffff', [pos[0] + (i - 1) * r * .42, pos[1] + r * (i === 1 ? 1.25 : .9), pos[2] + (i === 1 ? 0 : r * .2)], r * (i === 1 ? 1.35 : .98), true, i * .31 + .1);
     if (foco && !this.foco) this.foco = { em: [pos[0], pos[1] + .7, pos[2]], forca: 9, cor: '#ff9a48' };
     return this;
   }
   /** Clarões de artilharia em pontos fixos, repetidos. */
   explosao(pos: Trio, r = .6, fase = 0, ciclo = 4.2) {
-    this.vivo(() => { this.luzinha('#ffd27a', [0, 0, 0], r * .55); this.luzinha('#f08a3c', [r * .3, r * .2, 0], r * .38); this.por(new THREE.IcosahedronGeometry(r * .5, 1), '#6a5a4c', [-r * .2, r * .5, .1], [0, 0, 0], [1, 1, 1], this.veu); }, (g, t) => {
+    this.vivo(() => { for (const i of [0, 1, 2]) this.bafo('#ffffff', [(i - 1) * r * .4, r * .5, 0], r * 1.1, true, i * .3); for (let i = 0; i < 5; i++) this.bafo(i % 2 ? '#6a5a4c' : '#857566', [Math.cos(i * 1.3) * r * .5, r * (.3 + i * .22), Math.sin(i * 1.3) * r * .4], r * .85, false, i * .19); }, (g, t) => {
       const u = ((t / ciclo + fase) % 1) * 3.2; g.position.set(pos[0], pos[1] + u * r * .5, pos[2]); g.visible = u < 1; g.scale.setScalar(Math.max(.01, Math.sin(Math.min(1, u) * Math.PI)));
     });
     return this;
@@ -331,13 +375,42 @@ export class KitBase {
     });
     return this;
   }
-  morro(c: string, [x, y, z]: Trio, r: number, h: number) { return this.esfera(c, [x, y, z], r, [1, h / r, 1], 1); }
-  montanha([x, y, z]: Trio, r = 1.6, h = 2.4, neve = true, c = '#8c8172') { this.cone(c, [x, y, z], r, h, 7, this.sorte(0, 2)); if (neve) this.cone('#f4f4f0', [x, y + h * .66, z], r * .355, h * .35, 7, 0); return this; }
+  morro(c: string, p: Trio, r: number, h: number) { return this.colina(c, p, r, h); }
+  /** Encosta com vales e manchas de mata; a semiesfera lisa de antes lia como bolha. */
+  colina(c: string, [x, y, z]: Trio, r: number, h: number, feito: number = FEITO.folha) {
+    const n = this.longe ? 30 : 44, voltas = this.longe ? 9 : 13, f = this.sorte(0, 50), g = new THREE.ConeGeometry(r, h, n, voltas, true), p = g.attributes.position as THREE.BufferAttribute;
+    const alto = (a: number, u: number) => .5 * Math.sin(a * 3 + f) + .32 * Math.sin(a * 5 - f * 1.7 + u * 3) + .18 * Math.sin(a * 9 + f * 2.3 - u * 7);
+    for (let i = 0; i < p.count; i++) {
+      const u = p.getY(i) / h + .5, a = Math.round(Math.atan2(p.getZ(i), p.getX(i)) / 6.28318 * n) / n * 6.28318, k = (1 - u) * r, v = alto(a, u), lado = Math.sin(Math.min(1, (1 - u) * 1.7) * Math.PI / 2);
+      const d = 1 + .2 * v * lado, q = Math.min(1, (1 - u)); p.setXYZ(i, Math.cos(a) * k * d, h * (.5 + .5 * Math.cos(q * Math.PI)) * (1 + .16 * v * lado), Math.sin(a) * k * d);
+    }
+    g.deleteAttribute('normal'); g.computeVertexNormals();
+    // A costura do cone tem dois vértices no mesmo lugar: sem somar as normais aparece um risco.
+    const m = g.attributes.normal as THREE.BufferAttribute; for (let j = 0; j <= voltas; j++) { const a = j * (n + 1), b = a + n; _n.set(m.getX(a) + m.getX(b), m.getY(a) + m.getY(b), m.getZ(a) + m.getZ(b)).normalize(); m.setXYZ(a, _n.x, _n.y, _n.z); m.setXYZ(b, _n.x, _n.y, _n.z); }
+    const base = new THREE.Color(c), escuro = new THREE.Color(c).multiplyScalar(.55);
+    _m.compose(_p.set(x, y, z), _q.identity(), _s.set(1, 1, 1)).premultiply(this.topo);
+    this.solido.add(g, _m, c, 0, null, (px, _py, pz, q) => { const t = Math.sin(px * 1.9 + f) * Math.cos(pz * 1.6 - f) + .6 * Math.sin(px * 4.3 - pz * 3.7); q.copy(base).lerp(escuro, feito === FEITO.folha ? suave(t * .5 + .45) : suave(t * .3 + .1) * .5); }, feito);
+    return this;
+  }
+  montanha([x, y, z]: Trio, r = 1.6, h = 2.4, neve = true, c = '#8c8172') { return this.serra([x, y, z], r, h, neve ? '#f4f4f0' : null, c); }
+  /** Monte de rocha com cristas; a neve pega só onde a encosta deixa. */
+  serra([x, y, z]: Trio, r: number, h: number, neve: string | null, c: string) {
+    const n = 26, voltas = 9, f = this.sorte(0, 50), g = new THREE.ConeGeometry(r, h, n, voltas, true), p = g.attributes.position as THREE.BufferAttribute;
+    for (let i = 0; i < p.count; i++) {
+      const u = p.getY(i) / h + .5, a = Math.atan2(p.getZ(i), p.getX(i)), crista = Math.abs(Math.sin(a * 2.5 + f + u * 1.4)) * .3 + Math.abs(Math.sin(a * 5 + f * 2 - u * 3)) * .16 + Math.abs(Math.sin(a * 11 + f + u * 9)) * .07;
+      const k = (1 - u) * (.72 + crista) * r; p.setXYZ(i, Math.cos(a) * k, h * (u - .1 * crista * (1 - u) * 2) , Math.sin(a) * k);
+    }
+    g.deleteAttribute('normal'); g.computeVertexNormals();
+    const base = new THREE.Color(c), alva = neve ? new THREE.Color(neve) : null, verde = new THREE.Color('#6f7d56');
+    _m.compose(_p.set(x, y, z), _q.identity(), _s.set(1, 1, 1)).premultiply(this.topo); const y0 = _m.elements[13], alto = h * Math.hypot(_m.elements[4], _m.elements[5], _m.elements[6]);
+    this.solido.add(g, _m, c, 0, null, (px, py, pz, q) => { const u = (py - y0) / alto; q.copy(base); if (u < .3) q.lerp(verde, (.3 - u) * 2.2); if (alva) q.lerp(alva, suave((u - .5 + .12 * Math.sin(px * 3.1) * Math.cos(pz * 2.7)) / .1)); }, FEITO.rocha);
+    return this;
+  }
 
   // ---- Natureza
   arvore([x, y, z]: Trio, e = 1, c: string = TINTA.folha) {
     return this.em([x, y, z], () => this.solto(.05, () => {
-      const d = this.longe ? 1 : 2, copa = (p: Trio, r: number) => this.com('folha', () => this.esfera(c, p, r, [1, this.sorte(.82, .98), 1], d));
+      const copa = (p: Trio, r: number) => this.copa(c, p, r * 1.18, [1, this.sorte(.8, .95), 1]);
       this.cilindro(TINTA.tronco, [0, 0, 0], .085, .62, .05, this.longe ? 5 : 8); this.viga(TINTA.tronco, [0, .4, 0], [.2, .7, .08], .03, 4, .02);
       copa([0, .88, 0], .4); copa([.25, .7, .1], .27); copa([-.22, .74, -.08], .28); copa([.03, 1.14, -.04], .24);
       if (this.longe) return;
@@ -350,61 +423,104 @@ export class KitBase {
   moita([x, y, z]: Trio, e = 1, c: string = '#6a8f4e', flor?: string) {
     return this.em([x, y, z], () => this.solto(.06, () => { this.com('folha', () => { for (let i = 0; i < 4; i++) this.esfera(c, [Math.cos(i * 1.8) * .16, .11 + (i % 2) * .05, Math.sin(i * 1.8) * .13], .17, [1, .82, 1], 1); }); if (flor) for (let i = 0; i < 7; i++) { const a = i * .9; this.esfera(flor, [Math.cos(a) * .22, .2 + (i % 3) * .05, Math.sin(a) * .19], .028, [1, 1, 1], 0); } }), this.sorte(0, 6), e);
   }
-  pinheiro([x, y, z]: Trio, e = 1, neve = false) { return this.em([x, y, z], () => this.solto(.03, () => { this.cilindro(TINTA.tronco, [0, 0, 0], .06, .3, .05, 5); this.cone('#37583f', [0, .22, 0], .46, .52, 8); this.cone(neve ? '#dfe7e6' : '#3f6447', [0, .5, 0], .37, .5, 8); this.cone(neve ? '#eef3f2' : '#4a7350', [0, .8, 0], .26, .48, 8); }), this.sorte(0, 6), e); }
-  palmeira([x, y, z]: Trio, e = 1) { return this.em([x, y, z], () => this.solto(.05, () => { this.viga('#8a6844', [0, 0, 0], [.05, .5, 0], .07, 6, .055); this.viga('#80603e', [.05, .5, 0], [.16, 1.35, 0], .055, 6, .04); for (let i = 0; i < 9; i++) { const a = i / 9 * Math.PI * 2, c = Math.cos(a), d = Math.sin(a); this.viga(i % 2 ? '#5c8a48' : '#4d7a40', [.16, 1.35, 0], [.16 + c * .34, 1.44, d * .34], .045, 4, .06); this.viga(i % 2 ? '#5c8a48' : '#4d7a40', [.16 + c * .34, 1.44, d * .34], [.16 + c * .68, 1.14, d * .68], .06, 4, .008); } for (const a of [0, 2, 4]) this.esfera('#6b4a2c', [.16 + Math.cos(a) * .07, 1.28, Math.sin(a) * .07], .05, [1, 1, 1], 0); }), this.sorte(0, 6), e); }
+  pinheiro([x, y, z]: Trio, e = 1, neve = false) {
+    return this.em([x, y, z], () => this.solto(.02, () => {
+      this.cilindro(TINTA.tronco, [0, 0, 0], .055, 1.15, .012, 7);
+      const c = new THREE.Vector3(), u = new THREE.Vector3(), v = new THREE.Vector3(), n = new THREE.Vector3(), t = new THREE.Color(), m = this.topo, esc = Math.hypot(m.elements[0], m.elements[1], m.elements[2]), andares = this.longe ? 6 : 10;
+      for (let i = 0; i < andares; i++) { const k = i / (andares - 1), q = this.longe ? 5 : 8, r = .4 * (1 - k * .86); for (let j = 0; j < q; j++) {
+        const a = (j + (i % 2) * .5) / q * 6.283 + i; c.set(Math.cos(a) * r * .55, .24 + k * .93, Math.sin(a) * r * .55).applyMatrix4(m); v.set(Math.cos(a), -.42 + k * .9, Math.sin(a)).normalize(); u.set(-Math.sin(a), 0, Math.cos(a)); n.set(Math.cos(a) * .7, .7, Math.sin(a) * .7).normalize();
+        t.set(neve && (i + j) % 3 ? '#dfe8ea' : '#3f6243').multiplyScalar(.7 + .4 * k); this.folhagem.cartao(c, u.multiplyScalar(r * .62 * esc), v.multiplyScalar(r * .74 * esc), n, 2, t, .6, this.balanco);
+      } }
+    }), this.sorte(0, 6), e);
+  }
+  palmeira([x, y, z]: Trio, e = 1) {
+    return this.em([x, y, z], () => this.solto(.04, () => {
+      for (let i = 0; i < 6; i++) this.viga(i % 2 ? '#8a7458' : '#7c674d', [.16 * (i / 6) ** 1.6, i * .23, 0], [.16 * ((i + 1) / 6) ** 1.6, i * .23 + .235, 0], .05 - i * .004, 8, .062 - i * .005);
+      const c = new THREE.Vector3(), u = new THREE.Vector3(), v = new THREE.Vector3(), n = new THREE.Vector3(), t = new THREE.Color(), m = this.topo, esc = Math.hypot(m.elements[0], m.elements[1], m.elements[2]), q = this.longe ? 9 : 15;
+      // Cada folha dobra em dois lances: sobe e depois cai.
+      for (let i = 0; i < q; i++) { const a = i * 2.39996, sobe = .75 - (i / q) * 1.05, dx = Math.cos(a), dz = Math.sin(a); let px = .16, py = 1.36, pz = 0; for (const [l, inc, cela] of [[.42, sobe, 5], [.42, sobe - .85, 5]] as const) {
+        v.set(dx * Math.cos(inc), Math.sin(inc), dz * Math.cos(inc)); c.set(px + v.x * l / 2, py + v.y * l / 2, pz + v.z * l / 2).applyMatrix4(m); px += v.x * l * .93; py += v.y * l * .93; pz += v.z * l * .93; u.set(-dz, 0, dx); n.set(dx * .3, .95, dz * .3).normalize();
+        t.set(i % 2 ? '#64894a' : '#547c40').multiplyScalar(.8 + .3 * (1 - i / q)); this.folhagem.cartao(c, u.multiplyScalar(.27 * esc), v.multiplyScalar(l * .54 * esc), n, cela, t, .8, this.balanco); } }
+      for (const a of [0, 2, 4]) this.esfera('#6b4a2c', [.16 + Math.cos(a) * .06, 1.3, Math.sin(a) * .06], .045, [1, 1.1, 1], 1);
+    }), this.sorte(0, 6), e);
+  }
   bosque(n: number, [x, z]: readonly [number, number], r: number, tipo: 'arvore' | 'pinheiro' | 'palmeira' = 'arvore') { for (let i = 0; i < n; i++) { const a = this.sorte(0, 6.28), d = Math.sqrt(this.sorte()) * r; this[tipo]([x + Math.cos(a) * d, 0, z + Math.sin(a) * d], this.sorte(.75, 1.25)); } return this; }
   /** Fileiras de plantação: trigo, cana, café, algodão. */
   lavoura(tipo: 'trigo' | 'cana' | 'cafe' | 'algodao' | 'soja', [x, z]: readonly [number, number], colunas: number, linhas: number, passo = .34) {
     const c = { trigo: '#d9b24f', cana: '#7fa04a', cafe: '#3f6a3d', algodao: '#6d8b52', soja: '#86a548' }[tipo];
     for (let i = 0; i < colunas; i++) for (let j = 0; j < linhas; j++) {
       const px = x + (i - (colunas - 1) / 2) * passo, pz = z + (j - (linhas - 1) / 2) * passo;
-      this.solto(.12, () => { if (tipo === 'cafe') { this.esfera(c, [px, .14, pz], .15, [1, 1.15, 1], 0); this.esfera('#a8332c', [px + .09, .2, pz + .09], .035, [1, 1, 1], 0); }
-      else if (tipo === 'algodao') { this.esfera(c, [px, .1, pz], .1, [1, 1, 1], 0); this.esfera('#fbf7ee', [px, .22, pz], .07, [1, 1, 1], 0); }
-      else if (tipo === 'soja') this.esfera(c, [px, .07, pz], .11, [1, .9, 1], 0);
-      else this.cone(c, [px, 0, pz], .06, (tipo === 'cana' ? .62 : .32) * this.sorte(.85, 1.15), 4); });
+      this.solto(.12, () => { if (tipo === 'cafe') { this.copa(c, [px, .16, pz], .19, [1, 1.1, 1]); for (const q of [0, 1, 2]) this.esfera('#a8332c', [px + Math.cos(q * 2.1) * .13, .14 + q * .05, pz + Math.sin(q * 2.1) * .13], .014, [1, 1, 1], 0); }
+      else if (tipo === 'algodao') { this.touca(c, [px, 0, pz], .24, .24, 0, 2); for (const q of [0, 1, 2]) this.esfera('#f3efe4', [px + Math.cos(q * 2.2) * .07, .15 + q * .03, pz + Math.sin(q * 2.2) * .07], .026, [1, .9, 1], 1); }
+      else if (tipo === 'soja') this.touca(c, [px, 0, pz], .3, .22, 0, 2);
+      else if (tipo === 'cana') { const h = this.sorte(.62, .84); this.touca(c, [px, 0, pz], .4, h, 6, 3, .55); for (const q of [-.03, .02]) this.viga('#8a8a4a', [px + q, 0, pz - q], [px + q * 1.6, h * .6, pz], .009, 4); }
+      else this.touca(c, [px, 0, pz], .4, .42 * this.sorte(.85, 1.15), 7, 2, .6); });
     }
     return this;
   }
-  pedras(n: number, [x, z]: readonly [number, number], r: number, c: string = TINTA.pedraEscura) { for (let i = 0; i < n; i++) this.esfera(c, [x + this.sorte(-r, r), .02, z + this.sorte(-r, r)], this.sorte(.07, .2), [1, .7, 1], 0); return this; }
+  pedras(n: number, [x, z]: readonly [number, number], r: number, c: string = TINTA.pedraEscura) { for (let i = 0; i < n; i++) this.pedra(c, [x + this.sorte(-r, r), .02, z + this.sorte(-r, r)], this.sorte(.07, .2)); return this; }
+  /** Pedra solta, irregular: esfera amassada, nunca uma bola. */
+  pedra(c: string, p: Trio, r: number, esc: Trio = [1.1, .7, 1]) {
+    const g = new THREE.IcosahedronGeometry(r, this.longe ? 1 : 2), a = g.attributes.position as THREE.BufferAttribute, f = Math.abs(p[0] * 7.3 + p[2] * 13.1) % 6.28;
+    for (let i = 0; i < a.count; i++) { const x = a.getX(i) / r, y = a.getY(i) / r, z = a.getZ(i) / r, k = 1 + .2 * Math.sin(x * 3.1 + f) * Math.cos(z * 2.7 + f) + .13 * Math.sin(y * 5.3 + x * 4.1 + f * 2); a.setXYZ(i, a.getX(i) * k, a.getY(i) * k, a.getZ(i) * k); }
+    g.computeVertexNormals(); return this.com('rocha', () => this.por(g, c, p, [0, f, 0], esc));
+  }
 
   // ---- Gente
   pessoa([x, y, z]: Trio, o: Pessoa = {}) {
-    const roupa = o.cor ?? TINTA.vinho, pele = o.pele ?? PELE[Math.floor(this.sorte(0, 3.99))], calca = o.calca ?? '#4b4038';
-    const cabelo = ['#2b211b', '#4a3322', '#1d1816', '#6b4a2e'][Math.floor(this.sorte(0, 3.99))];
-    return this.em([x, y, z], () => this.solto(.045, () => {
-      const b = o.sentada ? -.14 : 0, pano = (fn: () => void) => this.com('pano', fn), sapato = '#2e2520';
-      if (o.tunica) { pano(() => { this.cilindro(roupa, [0, .03, 0], .15, .44, .085, 12); this.viga(roupa, [-.07, .43 + b, .06], [.07, .27, .1], .024, 5); }); this.cilindro(calca, [0, .27, 0], .12, .025, .117, 12); for (const q of [-.05, .05]) this.bloco(sapato, [q, 0, .1], [.055, .03, .1]); }
-      else if (o.saia) { const saia = o.saia; pano(() => { this.cilindro(saia, [0, .02, 0], .18, .25, .08, 12); this.cilindro(roupa, [0, .26, 0], .085, .21, .08, 10); }); this.cilindro(roupa, [0, .02, 0], .182, .02, .178, 12); this.com('pano', () => this.bloco('#efe6d2', [0, .08, .118], [.12, .19, .012], [-.36, 0, 0])); }
-      else { if (!o.sentada) { this.bloco(calca, [-.05, 0, 0], [.07, .22, .08]); this.bloco(calca, [.05, 0, 0], [.07, .22, .08]); for (const q of [-.05, .05]) this.bloco('#2e2520', [q, 0, .025], [.075, .04, .13]); } else { this.bloco(calca, [0, .1, .1], [.17, .07, .22]); } pano(() => this.cilindro(roupa, [0, .2 + b, 0], .11, .27, .085, 10)); this.cilindro(sapato, [0, .22 + b, 0], .112, .025, .11, 10); this.bloco('#c9a34a', [0, .222 + b, .105], [.03, .022, .012]); this.bloco('#efe6d2', [0, .36 + b, .078], [.035, .1, .012], [-.12, 0, 0]); for (const k of [.28, .32]) this.esfera('#e6d8b8', [.024, k + b, .1], .008, [1, 1, 1], 0); }
-      this.cilindro(roupa, [0, .445 + b, 0], .058, .03, .046, 8); for (const q of [-.085, .085]) pano(() => this.esfera(roupa, [q, .425 + b, 0], .042, [1, .8, 1], 1));
-      this.cilindro(pele, [0, .44 + b, 0], .035, .07, .035, 7); this.esfera(pele, [0, .56 + b, 0], .09, [1, 1.06, 1], 2); for (const q of [-.09, .09]) this.esfera(pele, [q, .555 + b, 0], .02, [.6, 1.2, 1], 0);
-      this.bloco('#8e4a3c', [0, .516 + b, .083], [.032, .008, .012]); this.esfera(pele, [0, .55 + b, .088], .016, [1, 1.2, 1], 0);
-      for (const q of [-.033, .033]) { this.bloco('#f3ece0', [q, .564 + b, .078], [.024, .018, .012]); this.bloco('#221a16', [q, .564 + b, .082], [.012, .018, .012]); this.bloco(cabelo, [q, .592 + b, .08], [.03, .007, .012]); }
-      if (o.chapeu !== 'capuz' && o.chapeu !== 'lenco') this.esfera(cabelo, [0, .582 + b, -.018], .093, [1, .92, 1], 2);
-      if (o.barba) this.esfera(cabelo, [0, .5 + b, .045], .055, [1, 1.1, .8], 0);
-      const alto = o.braco === 'alto' || o.mao === 'cartaz' || o.mao === 'tocha' || o.mao === 'cruz';
-      pano(() => this.viga(roupa, [-.1, .42 + b, 0], [-.165, .27 + b, .035], .032)); this.esfera(pele, [-.17, .245 + b, .045], .03, [1, 1.1, 1], 0);
-      const m: Trio = alto ? [.18, .62 + b, .06] : [.17, .29 + b, .08];
-      pano(() => this.viga(roupa, [.1, .42 + b, 0], m, .032)); this.esfera(pele, m, .032, [1, 1, 1], 0);
-      const h = .62 + b;
-      switch (o.chapeu) {
-        case 'capacete': this.esfera('#5d6650', [0, h - .02, 0], .105, [1, .75, 1]); break;
-        case 'elmo': this.esfera('#b08a3e', [0, h - .02, 0], .105, [1, .9, 1]); this.bloco('#9c2f2f', [0, h + .04, 0], [.03, .1, .2]); break;
-        case 'cartola': this.cilindro(TINTA.preto, [0, h, 0], .13, .02); this.cilindro(TINTA.preto, [0, h, 0], .075, .15); break;
-        case 'turbante': this.esfera('#efe6d2', [0, h, 0], .105, [1, .65, 1]); break;
-        case 'palha': this.cilindro(TINTA.palha, [0, h - .01, 0], .17, .02); this.cone(TINTA.palha, [0, h, 0], .09, .09); break;
-        case 'coroa': this.cilindro(TINTA.ouro, [0, h - .01, 0], .08, .07, .1, 8); break;
-        case 'mitra': this.cone('#f1e6cd', [0, h - .02, 0], .085, .22, 4); break;
-        case 'quepe': this.cilindro(calca, [0, h - .01, 0], .085, .06, .1, 8); this.bloco(TINTA.preto, [0, h - .01, .09], [.11, .015, .06]); break;
-        case 'boina': this.cilindro(calca, [.02, h, 0], .08, .04, .11, 8); break;
-        case 'capuz': this.cone(roupa, [0, .47 + b, -.01], .12, .26, 7); break;
-        case 'cocar': for (let i = -3; i <= 3; i++) this.viga(i % 2 ? '#c23b2c' : '#e8b83e', [0, h - .04, -.03], [Math.sin(i * .38) * .22, h + Math.cos(i * .38) * .2, -.05], .02, 4, .008); break;
-        case 'tricornio': this.cilindro(TINTA.preto, [0, h - .01, 0], .15, .04, .1, 3); break;
-        case 'lenco': this.esfera(o.corMao ?? '#c9893f', [0, h - .05, -.015], .105, [1, .95, 1]); break;
+    const roupa = o.cor ?? TINTA.vinho, pele = o.pele ?? PELE[Math.floor(this.sorte(0, 3.99))], calca = o.calca ?? '#4b4038', quem = this.sorte();
+    const cabelo = o.pele === '#e0b08a' && quem > .6 ? ['#6b4a2e', '#8a6a45', '#a39b90'][Math.floor(quem * 29) % 3] : ['#1b1512', '#2b1f18', '#14110f', '#3a291d', '#57504a'][Math.floor(quem * 47) % 5];
+    // Estátua: uma cor só, do pé ao cabelo.
+    const estatua = o.pele !== undefined && o.pele === o.cor && o.calca === o.cor, metal = estatua && PELA_COR.get(roupa) === FEITO.metal;
+    const perna = o.montado ? 'montado' : o.sentada ? 'sentado' : o.andando ? 'passo' : 'parado', alto = o.braco === 'alto' || o.mao === 'cartaz' || o.mao === 'tocha' || o.mao === 'cruz' || o.mao === 'bandeira';
+    const segura = o.mao !== undefined && o.mao !== 'mala' && o.mao !== 'saco', traje = o.sentada || o.montado ? 'calca' : o.tunica ? 'tunica' : o.saia ? 'saia' : 'calca';
+    const braco = perna === 'montado' ? (alto ? 'alto' : 'frente') : perna === 'sentado' ? 'frente' : alto && perna !== 'passo' ? 'alto' : segura || (o.braco !== 'baixo' && quem > .8) ? 'frente' : 'baixo';
+    const escura = pele === '#5e3b28' || pele === '#8a5a3c', rosto = o.saia ? 'm' : escura ? 'a' : 'h', simples = this.longe || this.turma || this.topo.elements[14] < -2.6 || this.inteiros++ > 26, corpo = molde(`${traje}-${braco}-${perna}`, simples);
+    const fio = rosto === 'm' ? (quem > .72 ? 'longo' : 'preso') : o.cabelo === 'longo' ? 'longo' : rosto === 'a' ? 'crespo' : quem > .84 ? 'ralo' : 'curto';
+    const nua = roupa === pele && !estatua, H = .62;
+    const tom = (parte: number) => {
+      const c = new THREE.Color(); let feito: number = FEITO.pele;
+      if (estatua) return { c: c.set(roupa), feito: metal ? FEITO.metal : FEITO.liso };
+      switch (parte) {
+        case PARTE.pele: c.set(pele); break;
+        case PARTE.labio: c.set(pele).lerp(cor.set('#8a3a30'), .3); break;
+        case PARTE.cabelo: c.set(cabelo); break;
+        case PARTE.roupa: c.set(roupa); feito = nua ? FEITO.pele : FEITO.pano; break;
+        case PARTE.calca: c.set(o.saia ?? calca); feito = FEITO.pano; break;
+        case PARTE.gola: c.set(nua ? pele : o.farda ? roupa : '#ddd2ba'); feito = nua ? FEITO.pele : FEITO.pano; break;
+        case PARTE.cinto: c.set('#4a3020'); break;
+        case PARTE.sapato: c.set(nua || o.descalco ? pele : '#2a211b'); break;
+        case PARTE.branco: c.set('#d9d3c8'); break;
+        default: c.set('#17110e');
       }
+      return { c, feito };
+    };
+    return this.em([x, y, z], () => this.solto(.03, () => {
+      const b = o.montado ? -.31 : o.sentada ? -.152 : 0;
+      _m.compose(_p.set(0, b, 0), _q.identity(), _s.set(H, H, H)).premultiply(this.topo);
+      const pecas = [corpo, molde(`cabeca-${rosto}`, simples), o.chapeu === 'capuz' || o.chapeu === 'lenco' || o.chapeu === 'turbante' ? undefined : molde(`cabelo-${rosto}-${fio}`, simples), o.barba && rosto !== 'm' ? molde(`barba-${rosto}`, simples) : undefined];
+      for (const g of pecas) if (g) this.solido.corpo(g, _m, tom, this.balanco);
+      const m: Trio = corpo?.direita ? [corpo.direita[0] * H, corpo.direita[1] * H + b, corpo.direita[2] * H] : [-.12, .28 + b, .04];
+      // Chapéus foram medidos numa cabeça de raio .09; a de verdade tem a metade.
+      const h = .62;
+      if (o.chapeu) this.em([0, .328 + b, o.saia ? .006 : 0], () => { switch (o.chapeu) {
+        case 'capacete': this.esfera('#5d6650', [0, h - .03, 0], .112, [1, .78, 1.08], 2); this.cilindro('#5d6650', [0, h - .045, 0], .128, .014, .118, 18); break;
+        case 'elmo': this.esfera('#b08a3e', [0, h - .04, 0], .112, [1, .95, 1.1], 2); this.bloco('#9c2f2f', [0, h + .05, -.02], [.03, .09, .22]); break;
+        case 'cartola': this.cilindro(TINTA.preto, [0, h, 0], .15, .014, .15, 20); this.cilindro(TINTA.preto, [0, h, 0], .092, .17, .1, 20); this.cilindro('#5b2f2a', [0, h + .012, 0], .095, .03, .095, 20); break;
+        case 'turbante': for (let i = 0; i < 4; i++) this.anel('#e6dcc6', [0, h - .035 + i * .03, 0], .092 - i * .012, .03, [Math.PI / 2 + (i % 2 ? .16 : -.16), 0, 0]); break;
+        case 'palha': this.cilindro(TINTA.palha, [0, h - .02, 0], .2, .012, .19, 22); this.cilindro(TINTA.palha, [0, h - .01, 0], .1, .085, .078, 18); this.cilindro('#6b4a31', [0, h - .005, 0], .102, .02, .1, 18); break;
+        case 'coroa': this.cilindro(TINTA.ouro, [0, h - .02, 0], .1, .05, .106, 16); for (let i = 0; i < 8; i++) this.cone(TINTA.ouro, [Math.cos(i * .785) * .1, h + .03, Math.sin(i * .785) * .1], .02, .05, 4); break;
+        case 'mitra': this.cone('#f1e6cd', [0, h - .03, 0], .11, .26, 14); this.bloco(TINTA.ouro, [0, h, .085], [.02, .12, .01], [-.3, 0, 0]); break;
+        case 'quepe': this.cilindro(calca, [0, h - .02, 0], .1, .07, .122, 18); this.cilindro(TINTA.preto, [0, h - .02, 0], .102, .02, .104, 18); this.bloco(TINTA.preto, [0, h - .025, .11], [.13, .01, .07], [.25, 0, 0]); break;
+        case 'boina': this.esfera(calca, [.02, h + .01, 0], .118, [1.05, .4, 1.05], 2); break;
+        case 'capuz': this.esfera(roupa, [0, h - .075, -.022], .125, [1, 1.12, 1], 2); this.esfera('#1d1512', [0, h - .085, .02], .108, [.85, .95, 1], 1); break;
+        case 'cocar': for (let i = -5; i <= 5; i++) this.viga(['#c23b2c', '#e8b83e', '#2f7d5b'][Math.abs(i) % 3], [Math.sin(i * .3) * .085, h - .03, -.03], [Math.sin(i * .3) * .26, h + Math.cos(i * .3) * .22, -.07], .021, 5, .007); this.cilindro('#c23b2c', [0, h - .04, 0], .104, .03, .104, 18); break;
+        case 'tricornio': this.cilindro(TINTA.preto, [0, h - .015, 0], .13, .045, .19, 3); this.esfera(TINTA.preto, [0, h, 0], .1, [1, .7, 1], 2); break;
+        case 'lenco': this.esfera(o.corMao ?? '#c9893f', [0, h - .055, -.018], .112, [1, 1, 1], 2); break;
+      } }, 0, .5);
       switch (o.mao) {
         case 'lanca': this.viga(TINTA.madeira, [m[0], 0, m[2]], [m[0], 1.02, m[2]], .014); this.cone(TINTA.aco, [m[0], 1, m[2]], .035, .13, 4); break;
-        case 'fuzil': this.viga(TINTA.madeira, [m[0] - .03, .2 + b, .1], [m[0] + .02, .78 + b, .02], .02); break;
+        case 'fuzil': this.viga(TINTA.madeira, [m[0], m[1] - .15, m[2] + .02], [m[0], m[1] + .12, m[2] - .01], .011, 6, .017); this.viga(TINTA.ferro, [m[0], m[1] + .1, m[2]], [m[0], m[1] + .42, m[2] - .04], .006, 6); break;
         case 'enxada': this.viga(TINTA.madeiraClara, [m[0], .05, .2], [m[0], .72, -.04], .014); this.bloco(TINTA.ferro, [m[0], .02, .23], [.09, .03, .09]); break;
         case 'livro': this.bloco(o.corMao ?? '#7a2b33', [m[0] - .06, m[1], m[2] + .05], [.15, .03, .11], [.4, 0, 0]); break;
         case 'cruz': this.viga(o.corMao ?? TINTA.madeira, [m[0], .3 + b, m[2]], [m[0], 1.1 + b, m[2]], .018); this.viga(o.corMao ?? TINTA.madeira, [m[0] - .14, .92 + b, m[2]], [m[0] + .14, .92 + b, m[2]], .018); break;
@@ -413,24 +529,25 @@ export class KitBase {
         case 'tocha': this.viga(TINTA.madeira, [m[0], m[1] - .1, m[2]], [m[0], m[1] + .14, m[2]], .018); this.luzinha('#ffb14e', [m[0], m[1] + .2, m[2]], .06, [1, 1.5, 1]); break;
         case 'espada': this.viga(TINTA.aco, m, [m[0] + .06, m[1] + .42, m[2] + .1], .014); break;
         case 'mala': this.bloco('#80583a', [m[0] + .03, .08, m[2]], [.08, .16, .22]); break;
-        case 'saco': this.esfera('#c9b38a', [0, .5 + b, -.15], .13, [1, 1.2, .9]); break;
+        case 'saco': this.esfera('#c9b38a', [0, .46 + b, -.11], .1, [1, 1.25, .85], 2); break;
         case 'martelo': this.viga(TINTA.madeiraClara, m, [m[0], m[1] + .2, m[2]], .014); this.bloco(TINTA.ferro, [m[0], m[1] + .18, m[2]], [.12, .05, .05]); break;
       }
     }), o.rot ?? 0, o.esc ?? 1);
   }
   /** Gente espalhada; cada um olha para `olhar`, se houver. */
   multidao(n: number, [x, z]: readonly [number, number], [lx, lz]: readonly [number, number], o: Pessoa & { cores?: readonly string[]; olhar?: readonly [number, number] } = {}) {
+    const antes = this.turma; this.turma = n > 14;
     const cols = Math.max(1, Math.round(Math.sqrt(n * lx / Math.max(.2, lz))));
     for (let i = 0; i < n; i++) {
       const px = x + ((i % cols + .5) / cols - .5) * lx + this.sorte(-.09, .09), lin = Math.ceil(n / cols), pz = z + ((Math.floor(i / cols) + .5) / lin - .5) * lz + this.sorte(-.08, .08);
       this.pessoa([px, 0, pz], { ...o, cor: o.cores ? o.cores[i % o.cores.length] : o.cor, rot: o.olhar ? Math.atan2(o.olhar[0] - px, o.olhar[1] - pz) : (o.rot ?? 0) + this.sorte(-.35, .35), esc: (o.esc ?? 1) * this.sorte(.93, 1.05) });
     }
-    return this;
+    this.turma = antes; return this;
   }
   /** Fila que avança junta, com o passo marcado. */
   marcha(n: number, a: Trio, b: Trio, o: Pessoa & { de?: number; ate?: number; colunas?: number; passo?: number } = {}) {
     const dir = Math.atan2(b[0] - a[0], b[2] - a[2]), col = o.colunas ?? 2, passo = o.passo ?? .42;
-    return this.vivo(() => { for (let i = 0; i < n; i++) this.pessoa([((i % col) - (col - 1) / 2) * passo, 0, -Math.floor(i / col) * passo], { ...o, rot: 0 }); }, (g, t, p) => {
+    return this.vivo(() => { for (let i = 0; i < n; i++) this.pessoa([((i % col) - (col - 1) / 2) * passo, 0, -Math.floor(i / col) * passo], { andando: true, ...o, rot: 0 }); }, (g, t, p) => {
       const u = trecho(p, o.de ?? 0, o.ate ?? .85); g.position.set(a[0] + (b[0] - a[0]) * u, a[1] + (b[1] - a[1]) * u + (u > .001 && u < .999 ? Math.abs(Math.sin(t * 5)) * .035 : 0), a[2] + (b[2] - a[2]) * u); g.rotation.y = dir;
     });
   }
@@ -523,7 +640,7 @@ export class KitBase {
   }
   forte([x, y, z]: Trio, esc = 1, c = '#cdbb98') { return this.em([x, y, z], () => { for (const [a, b] of [[[-1, -1], [1, -1]], [[1, -1], [1, 1]], [[1, 1], [-1, 1]], [[-1, 1], [-1, -1]]] as const) this.muralha(a, b, .7, c, .34); for (const [i, j] of [[-1, -1], [1, -1], [1, 1], [-1, 1]]) this.cilindro(c, [i, 0, j], .42, .82, .34, 5); this.casa([0, 0, 0], { esc: .8 }); this.canhao([.4, .7, 1], 0, .7); this.canhao([-.4, .7, 1], 0, .7); }, 0, esc); }
   ponte([x, y, z]: Trio, l = 3, rot = 0, c: string = TINTA.pedra) { return this.em([x, y, z], () => { this.bloco(c, [0, .5, 0], [l, .14, .7]); const n = Math.max(2, Math.round(l)); for (let i = 0; i <= n; i++) this.bloco(c, [(i / n - .5) * l, -.1, 0], [.2, .6, .6]); for (const s of [-.32, .32]) this.bloco(c, [0, .64, s], [l, .14, .06]); }, rot); }
-  oca([x, y, z]: Trio, esc = 1) { return this.em([x, y, z], () => { this.esfera('#b08a4e', [0, 0, 0], .7, [1.35, .95, 1], 2); this.bloco('#4a3322', [0, 0, .62], [.24, .38, .16]); }, 0, esc); }
+  oca([x, y, z]: Trio, esc = 1) { return this.em([x, y, z], () => { this.com('palha', () => this.esfera('#b08a4e', [0, 0, 0], .7, [1.35, .95, 1], 3)); this.bloco('#4a3322', [0, 0, .62], [.24, .38, .16]); }, 0, esc); }
   engenho([x, y, z]: Trio, esc = 1) {
     return this.em([x, y, z], () => {
       for (const [i, j] of [[-1, -.6], [1, -.6], [-1, .6], [1, .6], [0, -.6], [0, .6]]) this.cilindro(TINTA.madeira, [i, 0, j], .06, .9); this.telhado(TINTA.telha, [0, .9, 0], 2.4, .55, 1.6);
@@ -548,7 +665,7 @@ export class KitBase {
     return this;
   }
   trincheira(z: number, l = 9, c = '#5a4835') {
-    this.bloco(c, [0, .005, z], [l, .02, .7]); for (const s of [-.45, .45]) for (let i = 0; i < l / .34; i++) this.esfera(s > 0 ? '#a08a63' : '#947e59', [-l / 2 + i * .34 + .17, .1, z + s], .19, [1, .62, .8], 0);
+    this.bloco(c, [0, .005, z], [l, .02, .7]); for (const s of [-.45, .45]) for (const j of [0, 1]) for (let i = 0; i < l / .34; i++) this.com('pano', () => this.esfera(['#8f7d5e', '#9a8867', '#857355'][(i + j) % 3], [-l / 2 + i * .34 + (j ? .34 : .17), .09 + j * .13, z + s], .18, [1.08, .5, .72], 2));
     for (let i = 0; i < l / .5; i++) this.bloco(TINTA.madeira, [-l / 2 + i * .5 + .2, .02, z], [.3, .02, .5]); return this;
   }
   mesa([x, y, z]: Trio, w = 1.8, d = .8, o: { pano?: string; papeis?: number; h?: number } = {}) { const h = o.h ?? .36; this.bloco(o.pano ?? TINTA.madeira, [x, y + h - .06, z], [w, .06, d]); if (o.pano) this.bloco(o.pano, [x, y + .06, z + d / 2 - .02], [w, h - .08, .02]); for (const i of [-1, 1]) for (const j of [-1, 1]) this.bloco(TINTA.madeira, [x + i * (w / 2 - .06), y, z + j * (d / 2 - .06)], [.06, h - .06, .06]); for (let i = 0; i < (o.papeis ?? 2); i++) this.bloco(TINTA.papel, [x + (i - ((o.papeis ?? 2) - 1) / 2) * .42, y + h, z], [.26, .012, .34], [0, this.sorte(-.3, .3), 0]); return this; }
@@ -588,12 +705,16 @@ export class KitBase {
   }
 
   // ---- Transporte. Todos apontam para +x, o sentido de `percurso`.
+  /** Bicho ou navio pronto. A cabeça e a proa olham para +x. */
+  private modelo(nome: string, cores: Partial<Record<number, string>>, materiais: Partial<Record<number, number>> = {}, simples = this.longe || this.turma || this.topo.elements[14] < -3.4) {
+    const g = molde(nome, simples); if (!g) return this;
+    const e = g.direita?.[0] ?? 1; _m.makeScale(e, e, e).premultiply(this.topo);
+    this.solido.corpo(g, _m, p => ({ c: new THREE.Color(cores[p] ?? '#6b4a34'), feito: materiais[p] ?? FEITO.pele }), this.balanco); return this;
+  }
   caravela(esc = 1, cruz: string | null = '#a8332c') {
-    return this.em([0, 0, 0], () => {
-      const casco: [number, number][] = [[-.95, .55], [-.85, .12], [-.55, 0], [.6, 0], [1.02, .5], [.5, .36], [-.4, .36], [-.5, .62]];
-      this.chapa('#6f4629', casco, [0, 0, 0], 0, .5); this.chapa('#8c5d38', [[-.95, .55], [-.5, .62], [-.42, .8], [-.98, .8]], [0, 0, 0], 0, .46); this.bloco('#b98d5c', [0, .34, 0], [1, .03, .42]);
-      for (const [mx, h, w] of [[.42, 1.35, .62], [-.12, 1.6, .74], [-.66, 1.25, .5]] as const) { this.cilindro('#5a3c26', [mx, .3, 0], .028, h, .02, 6); this.em([mx + .05, .62, 0], () => { this.bloco('#f2e6cc', [0, 0, 0], [.03, h * .58, w]); this.bloco('#f2e6cc', [.03, h * .09, 0], [.03, h * .4, w * .84]); if (cruz) { this.bloco(cruz, [.05, h * .1, 0], [.02, h * .38, .07]); this.bloco(cruz, [.05, h * .26, 0], [.02, .07, w * .5]); } }); }
-      this.viga('#5a3c26', [.9, .45, 0], [1.4, .78, 0], .025); this.bloco('#a8332c', [-.12, 1.9, 0], [.02, .09, .2]);
+    return this.em([0, -.12, 0], () => {
+      this.modelo('caravela', { [BICHO.madeira]: '#7a5236', [BICHO.vela]: '#efe6d2', [BICHO.corda]: '#4a3a2c' }, { [BICHO.madeira]: FEITO.madeira, [BICHO.vela]: FEITO.pano, [BICHO.corda]: FEITO.liso });
+      if (cruz) this.com('pano', () => { for (const d of [-.012, .034]) { this.bloco(cruz, [.03 + d, 1.0, 0], [.008, .52, .07], [0, 0, .34]); this.bloco(cruz, [.035 + d, 1.26, 0], [.008, .07, .34], [0, 0, .34]); } });
     }, 0, esc);
   }
   vapor(esc = 1, c = '#3d4348') { return this.em([0, 0, 0], () => { this.chapa(c, [[-1.4, .45], [-1.25, 0], [1.1, 0], [1.5, .5], [-1.4, .5]], [0, 0, 0], 0, .55); this.bloco('#a8332c', [-.05, 0, 0], [2.3, .07, .56]); this.bloco('#e8dcc4', [-.1, .5, 0], [1.6, .22, .42]); this.bloco('#e8dcc4', [.25, .72, 0], [.6, .2, .36]); for (const i of [-.5, -.05]) { this.cilindro('#8c2f3b', [i, .7, 0], .1, .55, .1, 10); this.cilindro(TINTA.preto, [i, 1.2, 0], .105, .08, .105, 10); } this.fumaca([-.5, 1.4, 0], '#7a746e', .7, 4); }, 0, esc); }
@@ -603,11 +724,30 @@ export class KitBase {
   trilhos(a: readonly [number, number], b: readonly [number, number]) { const l = Math.hypot(b[0] - a[0], b[1] - a[1]), n = Math.round(l / .28); return this.em([(a[0] + b[0]) / 2, 0, (a[1] + b[1]) / 2], () => { for (let i = 0; i < n; i++) this.bloco(TINTA.madeira, [(i / (n - 1) - .5) * l, 0, 0], [.09, .03, .52]); for (const s of [-.17, .17]) this.bloco(TINTA.aco, [0, .03, s], [l, .035, .03]); }, Math.atan2(-(b[1] - a[1]), b[0] - a[0])); }
   tanque(esc = 1, c = '#66704f') { return this.em([0, 0, 0], () => { for (const s of [-.3, .3]) { this.bloco('#3e423a', [0, .02, s], [1.3, .24, .2]); for (let i = 0; i < 5; i++) this.cilindro('#5a6054', [-.48 + i * .24, .11, s + Math.sign(s) * .06], .09, .1, .09, 9, [Math.PI / 2, 0, 0]); } this.bloco(c, [0, .2, 0], [1.2, .2, .5]); this.bloco(c, [-.08, .4, 0], [.6, .2, .42]); this.viga(TINTA.ferro, [.2, .5, 0], [.98, .55, 0], .035); }, 0, esc); }
   carro(c = '#7a2b33', esc = 1) { return this.em([0, 0, 0], () => { this.bloco(c, [0, .1, 0], [.9, .18, .4]); this.bloco(c, [-.06, .28, 0], [.46, .18, .36]); this.bloco('#9fb7bd', [-.06, .3, 0], [.38, .12, .375]); for (const i of [-.28, .28]) for (const s of [-.2, .2]) this.cilindro(TINTA.preto, [i, .06, s], .09, .05, .09, 10, [Math.PI / 2, 0, 0]); }, 0, esc); }
+  /** Carro de passeio dos anos 1910, sem capota. */
+  carroAberto(c = '#3a4038', esc = 1) {
+    return this.em([0, 0, 0], () => {
+      const perfil: [number, number][] = [[-.98, .3], [-.9, .24], [.92, .24], [.92, .52], [.42, .58], [.36, .5], [.3, .38], [-.05, .38], [-.1, .6], [-.18, .6], [-.2, .4], [-.72, .4], [-.8, .68], [-.96, .66]];
+      this.com('metal', () => { this.chapa(c, perfil, [0, 0, 0], 0, .62); this.bloco('#8a8f90', [.95, .25, 0], [.04, .3, .4]); });
+      this.bloco('#5a3524', [-.5, .36, 0], [.42, .08, .56]); this.bloco('#5a3524', [-.72, .42, 0], [.08, .26, .56]); this.bloco('#5a3524', [.1, .34, 0], [.3, .08, .56]); this.bloco('#5a3524', [-.07, .42, 0], [.07, .22, .56]);
+      for (const x of [-.62, .66]) for (const s of [-1, 1]) {
+        const z = s * .38; this.anel('#1d1c1b', [x, .21, z], .19, .035, [0, 0, 0]); this.cilindro('#8a7a5c', [x, .21, z], .035, .07, .035, 10, [Math.PI / 2, 0, 0]);
+        for (let i = 0; i < 10; i++) { const a = i * .6283; this.viga('#b3a27c', [x, .21, z], [x + Math.cos(a) * .18, .21 + Math.sin(a) * .18, z], .009, 5); }
+        for (let i = 0; i < 7; i++) { const a = .25 + i * .4, b = a + .42; this.viga(c, [x + Math.cos(a) * .27, .21 + Math.sin(a) * .27, z], [x + Math.cos(b) * .27, .21 + Math.sin(b) * .27, z], .03, 6); }
+      }
+      for (const s of [-1, 1]) { this.bloco('#2a2a28', [.02, .16, s * .37], [.86, .025, .16]); this.esfera(TINTA.ouro, [.98, .5, s * .2], .06, [.8, 1, 1], 2); this.luzinha('#fff0c4', [1.02, .5, s * .2], .035); }
+      this.viga('#2a2a28', [.4, .56, -.28], [.34, .82, -.28], .012); this.viga('#2a2a28', [.4, .56, .28], [.34, .82, .28], .012); this.viga('#2a2a28', [.34, .82, -.28], [.34, .82, .28], .012); this.anel('#2a2a28', [.28, .62, .17], .09, .014, [0, Math.PI / 2, 0]);
+    }, 0, esc);
+  }
   caminhao(c = '#5a6b4a', carga: string = TINTA.madeiraClara, esc = 1) { return this.em([0, 0, 0], () => { this.bloco(c, [.5, .14, 0], [.4, .44, .46]); this.bloco('#9fb7bd', [.68, .36, 0], [.05, .16, .4]); this.bloco('#4c4740', [-.1, .12, 0], [1.1, .06, .46]); this.bloco(carga, [-.2, .18, 0], [.9, .42, .48]); for (const i of [-.45, -.15, .48]) for (const s of [-.24, .24]) this.cilindro(TINTA.preto, [i, .04, s], .1, .06, .1, 10, [Math.PI / 2, 0, 0]); }, 0, esc); }
   carroca(carga = '#c9b38a', esc = 1) { return this.em([0, 0, 0], () => { this.bloco(TINTA.madeiraClara, [-.3, .26, 0], [.9, .07, .5]); for (const s of [-.24, .24]) this.bloco(TINTA.madeira, [-.3, .3, s], [.9, .14, .03]); this.anel(TINTA.madeira, [-.3, .21, .3], .19, .03, [0, 0, 0]); this.anel(TINTA.madeira, [-.3, .21, -.3], .19, .03, [0, 0, 0]); for (let i = 0; i < 4; i++) this.esfera(carga, [-.6 + i * .2, .42, i % 2 ? .1 : -.1], .15, [1, .8, 1], 1); this.em([.55, 0, 0], () => this.cavalo('#7a5638')); }, 0, esc); }
-  cavalo(c = '#6e4a30', cavaleiro?: Pessoa) { this.esfera(c, [0, .42, 0], .19, [1.5, .85, .8]); for (const i of [-.17, .17]) for (const s of [-.07, .07]) this.viga(c, [i, .36, s], [i + .02, 0, s], .03); this.viga(c, [.2, .48, 0], [.37, .74, 0], .075, 6, .06); this.viga(c, [.35, .74, 0], [.53, .66, 0], .055, 6, .04); this.viga('#33251b', [-.28, .48, 0], [-.4, .2, 0], .03); if (cavaleiro) this.pessoa([0, .47, 0], { ...cavaleiro, sentada: true, rot: Math.PI / 2 }); return this; }
-  camelo(c = '#c29a62') { this.esfera(c, [0, .55, 0], .2, [1.45, .85, .8]); this.esfera(c, [0, .74, 0], .12, [1, 1.1, .8]); for (const i of [-.2, .2]) for (const s of [-.07, .07]) this.viga(c, [i, .5, s], [i, 0, s], .027); this.viga(c, [.24, .55, 0], [.44, .9, 0], .05); this.viga(c, [.42, .9, 0], [.58, .87, 0], .045); this.bloco('#a8433a', [0, .6, 0], [.24, .1, .36]); return this; }
-  boi(c = '#e6dccb') { this.esfera(c, [0, .36, 0], .2, [1.55, .9, .85]); for (const i of [-.2, .2]) for (const s of [-.08, .08]) this.viga(c, [i, .3, s], [i, 0, s], .035); this.esfera(c, [.36, .44, 0], .11, [1.2, 1, .9]); for (const s of [-1, 1]) this.viga('#efe7d5', [.36, .52, s * .06], [.42, .64, s * .16], .018); return this; }
+  cavalo(c = '#6e4a30', cavaleiro?: Pessoa) {
+    this.modelo('cavalo', { [BICHO.pelo]: c, [BICHO.crina]: c === '#e6dccb' || c === '#f2ead8' ? '#cfc4b0' : '#1d1613', [BICHO.couro]: '#7a4a28' });
+    if (cavaleiro) this.pessoa([-.03, .485, 0], { ...cavaleiro, montado: true, rot: Math.PI / 2 }); return this;
+  }
+  camelo(c = '#c29a62') { this.modelo('camelo', { [BICHO.pelo]: c }); this.com('pano', () => { this.bloco('#a8433a', [-.13, .78, 0], [.3, .05, .24]); for (const s of [-1, 1]) this.bloco('#8c3a30', [-.13, .52, s * .17], [.26, .24, .08]); }); return this; }
+  boi(c = '#e6dccb') { return this.modelo('boi', { [BICHO.pelo]: c, [BICHO.crina]: '#3a2f28', [BICHO.casco]: '#3a322c', [BICHO.chifre]: '#d8ccb0' }); }
+  ovelha(c = '#efe8d8') { return this.modelo('ovelha', { [BICHO.pelo]: c }); }
   aviao(esc = 1, c = '#8a939b', biplano = false) { return this.em([0, 0, 0], () => { this.viga(c, [-.8, 0, 0], [.7, 0, 0], .07, 8, .13); this.bloco(c, [.15, -.02, 0], [.36, .035, 2]); if (biplano) { this.bloco(c, [.15, .36, 0], [.36, .035, 2]); for (const s of [-.7, .7]) this.viga(TINTA.madeira, [.15, 0, s], [.15, .37, s], .018); } this.bloco(c, [-.72, .02, 0], [.22, .03, .7]); this.bloco(c, [-.74, .02, 0], [.24, .3, .035]); this.girar(() => { this.bloco('#4a3322', [0, -.32, 0], [.02, .64, .07]); }, [.74, 0, 0], 22, 'x'); }, 0, esc); }
   helicoptero(esc = 1, c = '#5f6b4c') { return this.em([0, 0, 0], () => { this.esfera(c, [.1, 0, 0], .26, [1.5, 1, .9]); this.viga(c, [-.2, .05, 0], [-1.1, .14, 0], .07, 6, .03); this.bloco('#9fb7bd', [.36, 0, 0], [.16, .18, .3]); this.girar(() => { this.bloco('#3b3d3a', [0, 0, 0], [2.1, .02, .08]); this.bloco('#3b3d3a', [0, 0, 0], [.08, .02, 2.1]); }, [.05, .32, 0], 18); for (const s of [-.18, .18]) this.viga(TINTA.ferro, [-.25, -.3, s], [.4, -.3, s], .018); }, 0, esc); }
   foguete(esc = 1, listras = '#a8332c') { return this.em([0, 0, 0], () => { this.cilindro('#efe9dc', [0, .25, 0], .24, 1.7, .22, 14); this.cilindro(listras, [0, .8, 0], .245, .14, .24, 14); this.cone(listras, [0, 1.95, 0], .22, .6, 14); for (let i = 0; i < 4; i++) { const a = i / 4 * 6.283; this.bloco(listras, [Math.cos(a) * .28, .1, Math.sin(a) * .28], [.26, .42, .04], [0, -a, 0]); } }, 0, esc); }
@@ -647,9 +787,10 @@ export class KitBase {
 
   private fechar(g: THREE.Object3D) {
     if (this.solido.pos.length) g.add(this.solido.malha(this.mat.solido, true));
+    if (this.folhagem.pos.length) { const m = this.folhagem.malha(this.mat.folhagem, true); m.geometry.setAttribute('uv', m.geometry.attributes.tela); g.add(m); }
     if (this.luminoso.pos.length) g.add(this.luminoso.malha(this.mat.luz, false));
     if (this.veu.pos.length) g.add(this.veu.malha(this.mat.veu, false));
-    this.tri += (this.solido.pos.length + this.luminoso.pos.length + this.veu.pos.length) / 9;
+    this.tri += (this.solido.pos.length + this.folhagem.pos.length + this.luminoso.pos.length + this.veu.pos.length) / 9;
   }
   pronto(): CenaMontada {
     this.fechar(this.raiz);

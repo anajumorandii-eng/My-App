@@ -22,6 +22,14 @@ const frases = (texto: string) => texto.match(/[^.!?]+[.!?]+["”]?\s*|[^.!?]+$/
  * atos seguem sozinhos, com a narração em voz ou no tempo da leitura. Quem
  * prefere conduzir usa a linha do tempo ou o gancho de cada ato.
  */
+/** A licença dos modelos exige o crédito visível onde eles aparecem. */
+const CREDITOS = [
+  ['Human Models Set', 'lzyassoul', '7311fcfdc03e4234900eeced42a1e669'], ['Realistic Human Body', 'fahad_khan', '764ea777dc9a4067a06d8355280f17e4'],
+  ['Head_man_basemesh', 'mono', '0aa8cccf08624039b72a50ff7e2490b6'], ['Head_Woman_basemesh', 'mono', 'f62bfd9c3ad047e08cd932fef6c40dc6'], ['Free_basemesh_head_man', 'mono', '7a8eb467c52d4796919af35b0cc2cef8'],
+  ['Low Poly Horse', 'chi3dmodel', '527c570af430404ba8458d473db8cc20'], ['Bull', 'stealth86', 'd0f2ff31252a4c9cb084b1ac3a2e4d8b'], ['Camel', 'local.yany', '4431e22e592c4cf1a126c11c3771a811'],
+  ['Sheep', 'Odin Branigan', '6d103dd6847b4b0baf0807294b186054'], ['Caravel Ship', 'Ginny Sutton', 'c9819a0e8a57429f888b74978219fb7a'],
+] as const;
+
 export function NarrativaImmersion({ narrativa }: { narrativa: Narrativa }) {
   const { atos } = narrativa;
   const [i, setI] = useState(0);
@@ -130,6 +138,9 @@ export function NarrativaImmersion({ narrativa }: { narrativa: Narrativa }) {
           {!ultimo && <button type="button" className="nv-gancho" onClick={() => escolher(i + 1)}><span>{ato.gancho}</span><ArrowRight aria-hidden="true" /></button>}
         </span>
       </div>
+      <details className="nv-creditos"><summary>Créditos dos modelos 3D</summary>
+        <p>{CREDITOS.map(([nome, autoria, id], n) => <span key={id}>{n ? '; ' : ''}<a href={`https://sketchfab.com/3d-models/${id}`} target="_blank" rel="noreferrer">{nome}</a>, de {autoria}</span>)}. Licença <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noreferrer">CC BY 4.0</a>; todos foram adaptados e simplificados. Fotos de céu, materiais e folhagem: Poly Haven (CC0).</p>
+      </details>
     </div>
   </section>;
 }

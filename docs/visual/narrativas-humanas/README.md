@@ -31,6 +31,43 @@ de Linguagens com zero.
 - Movimento reduzido mostra o estado final de cada ato, sem voo de câmera.
 - Sem WebGL, a história continua no texto e na linha do tempo.
 
+## Realismo
+
+Pedido de 23/12/2026: "mais realista". O motor trocou formas de brinquedo por:
+
+- **Materiais fotográficos** (`materia.ts`): cor e relevo por foto em telha,
+  pedra, madeira, reboco, relva e outros; céu fotográfico, que também ilumina.
+- **Gente** (`gente.ts`): corpo, roupa, rosto e cabelo em malha humana, com
+  poses e dois níveis de detalhe. Pessoa histórica nomeada recebe aparência
+  explícita na cena; só a multidão é sorteada.
+- **Bichos e caravela** em malha própria; copa, capim e lavoura em cartões de
+  folhagem; fumaça e fogo desenhados no shader.
+- `limpo` em um ato tira o mato de escavação, pátio ou roça.
+
+Todo modelo entra pelos `.bin` antes do primeiro ato. Sem eles a cena abre sem
+gente, nunca com o boneco antigo.
+
+### Créditos (CC BY 4.0, com crédito também na tela)
+
+| Modelo | Autoria | Sketchfab |
+| --- | --- | --- |
+| Human Models Set - Male/Female (Rigged) | lzyassoul | 7311fcfdc03e4234900eeced42a1e669 |
+| Realistic Human Body 3D Model | fahad_khan | 764ea777dc9a4067a06d8355280f17e4 |
+| Head_man_basemesh | mono | 0aa8cccf08624039b72a50ff7e2490b6 |
+| Head_Woman_basemesh | mono | f62bfd9c3ad047e08cd932fef6c40dc6 |
+| Free_basemesh_head_man | mono | 7a8eb467c52d4796919af35b0cc2cef8 |
+| Low Poly Horse | chi3dmodel | 527c570af430404ba8458d473db8cc20 |
+| Bull | stealth86 | d0f2ff31252a4c9cb084b1ac3a2e4d8b |
+| Camel | local.yany | 4431e22e592c4cf1a126c11c3771a811 |
+| Sheep | Odin Branigan | 6d103dd6847b4b0baf0807294b186054 |
+| Caravel Ship | Ginny Sutton | c9819a0e8a57429f888b74978219fb7a |
+
+Fotos de materiais, céu e folhagem: Poly Haven (CC0). Geradores em
+`scripts/gerar-*-narrativas*`.
+
 ## Estado
 
-Piloto: O Mundo Grego, Primeira Guerra Mundial e Guerra Fria.
+História: 9 de 49. Além do piloto (O Mundo Grego, Primeira Guerra Mundial e
+Guerra Fria), A História e o Brasil, A Montagem da Colonização, A Interiorização
+da Colonização, A Mineração, A Crise do Antigo Sistema Colonial e A
+Independência do Brasil.

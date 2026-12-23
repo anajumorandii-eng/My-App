@@ -24,7 +24,7 @@ export const mundoGrego: Narrativa = {
       rotulos: [{ t: 'Templo dos deuses comuns', nota: 'As poleis disputavam entre si, mas adoravam os mesmos deuses. A religião era parte do que as unia.', em: [0, 3.1, -3.2] }, { t: 'Atletas de várias poleis', nota: 'Cada cor é uma cidade. Nos jogos, a rivalidade virava disputa esportiva entre quem se reconhecia como grego.', em: [0, 1.5, 1.7] }],
       cena: k => {
         k.templo([0, 0, -3.2], { esc: 1.25, colunas: 7 }); k.bloco('#c89d63', [0, .005, 1.6], [10, .02, 2.2]); for (const z of [.95, 1.6, 2.25]) k.bloco('#efe2c2', [0, .03, z], [10, .012, .04]);
-        ['#3f6c94', '#a8332c', '#5f8a4a', '#d9a441'].forEach((c, i) => k.percurso(() => k.pessoa([0, 0, 0], { cor: c, rot: Math.PI / 2, braco: 'alto' }), [[-4.6, .04, .7 + i * .55], [4.2 - i * .5, .04, .7 + i * .55]], { laco: 6.4 + i * .5, fase: i * .07, balanco: .05 }));
+        ['#3f6c94', '#a8332c', '#5f8a4a', '#d9a441'].forEach((c, i) => k.percurso(() => k.pessoa([0, 0, 0], { cor: c, tunica: true, rot: Math.PI / 2, braco: 'alto' }), [[-4.6, .04, .7 + i * .55], [4.2 - i * .5, .04, .7 + i * .55]], { laco: 6.4 + i * .5, fase: i * .07, balanco: .05 }));
         k.multidao(16, [-3.6, -.9], [3, .9], { tunica: true, cores: ['#f0e6d0', '#d7c6a2', '#c98f5f'], olhar: [0, 1.6] }); k.multidao(16, [3.6, -.9], [3, .9], { tunica: true, cores: ['#f0e6d0', '#d7c6a2', '#8ba06b'], olhar: [0, 1.6] });
         k.fogo([0, .62, -1.1], .2); k.cilindro(TINTA.marmore, [0, 0, -1.1], .28, .62, .2); k.bosque(7, [-5.4, -3.2], 1.2); k.bosque(7, [5.4, -3.2], 1.2);
       },

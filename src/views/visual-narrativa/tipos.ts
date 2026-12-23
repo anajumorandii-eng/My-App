@@ -21,6 +21,8 @@ export interface Ato {
   texto: string;
   /** Pergunta ou deixa que leva ao ato seguinte; é o texto do botão. */
   gancho: string;
+  /** Retângulo sem mato (x, z, meia largura, meia profundidade): escavação, pátio, roça. */
+  limpo?: readonly [number, number, number, number];
   luz: LuzDoAto;
   chao: ChaoDoAto;
   fundo?: FundoDoAto;
