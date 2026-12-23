@@ -1,3 +1,4 @@
+import { NARRATIVAS } from '../visual-narrativa/registro';
 import { OPTICS_LAB_CHAPTERS, type OpticsLabKey } from '../visual-optics/opticsLabChapters';
 import { createElement, lazy, type ComponentType, type LazyExoticComponent } from 'react';
 import type { AnatomyChapter } from './AnatomyImmersion';
@@ -505,6 +506,8 @@ export const IMMERSIVE_SCENES: Record<string, LazyExoticComponent<ComponentType<
   ...motionScenes,
   ...arithmeticScenes,
   ...mathScenes,
+  // Humanas: a cena é uma história em atos, em `visual-narrativa/`.
+  ...NARRATIVAS,
 };
 
 /** Capítulos de óptica: o palco é um laboratório 2D, não uma cena 3D. */

@@ -1,0 +1,564 @@
+import * as THREE from 'three';
+import mundo from './mundo.json';
+import type { ChaoDoAto, Ponto } from './tipos';
+
+/**
+ * Peças de cenário das narrativas em 3D.
+ *
+ * As cenas de Humanas eram esferas e blocos com nomes ("EUA", "Atenas"): davam
+ * o rótulo e não contavam nada. Aqui cada ato monta um lugar em miniatura, com
+ * as peças que aquele momento pede. O ato só diz o que há e onde; o traço, a
+ * cor e a luz são iguais em toda a coleção.
+ *
+ * Tudo o que não se mexe vira uma malha só, com cor por vértice: um ato com
+ * trezentas peças custa uma chamada de desenho, e é isso que deixa a cena
+ * fluida no iPad.
+ */
+export type Trio = readonly [number, number, number];
+type Atualizar = (t: number, p: number) => void;
+
+export interface CenaMontada { grupo: THREE.Group; atualizar: Atualizar; triangulos: number }
+
+const cor = new THREE.Color();
+const _m = new THREE.Matrix4(), _q = new THREE.Quaternion(), _e = new THREE.Euler(), _p = new THREE.Vector3(), _s = new THREE.Vector3();
+export const grau = Math.PI / 180;
+export const suave = (x: number) => { const v = Math.min(1, Math.max(0, x)); return v * v * (3 - 2 * v); };
+/** Parte de `p` entre `a` e `b`, já suavizada. */
+export const trecho = (p: number, a: number, b: number) => suave((p - a) / (b - a));
+
+export const PELE = ['#8a5a3c', '#c08a62', '#e0b08a', '#5e3b28'] as const;
+export const TINTA = {
+  pedra: '#cbbfa6', pedraEscura: '#8d8371', marmore: '#efe7d6', tijolo: '#a8553a', telha: '#b5573a', palha: '#d0a85c', madeira: '#7d5233', madeiraClara: '#a97a4c',
+  folha: '#5f8a4a', folhaEscura: '#3b6440', tronco: '#6b4a31', ferro: '#4a4e54', aco: '#8a939b', ouro: '#d9a441', vinho: '#8c2f3b', azul: '#3f6c94', verde: '#4f7f58',
+  areia: '#dcc192', terra: '#8b6a48', lama: '#6e5a45', neve: '#eef2f4', agua: '#4d8ba0', papel: '#f3e9d2', preto: '#2c2a2b', branco: '#f7f3ea', cinza: '#9b9a94', reboco: '#e6d6b8',
+} as const;
+
+class Lote {
+  readonly pos: number[] = [];
+  readonly nor: number[] = [];
+  readonly cor: number[] = [];
+  add(geo: THREE.BufferGeometry, m: THREE.Matrix4, hex: string, variacao: number) {
+    const g = geo.index ? geo.toNonIndexed() : geo;
+    g.applyMatrix4(m);
+    // Espelhar a peça inverteria as faces; por isso o kit nunca usa escala negativa.
+    g.computeVertexNormals();
+    const a = g.attributes.position.array, n = g.attributes.normal.array;
+    cor.set(hex); if (variacao) cor.offsetHSL(0, 0, variacao);
+    for (let i = 0; i < a.length; i += 3) {
+      this.pos.push(a[i], a[i + 1], a[i + 2]); this.nor.push(n[i], n[i + 1], n[i + 2]); this.cor.push(cor.r, cor.g, cor.b);
+    }
+    g.dispose(); if (g !== geo) geo.dispose();
+  }
+  malha(material: THREE.Material, sombra: boolean) {
+    const g = new THREE.BufferGeometry();
+    g.setAttribute('position', new THREE.Float32BufferAttribute(this.pos, 3));
+    g.setAttribute('normal', new THREE.Float32BufferAttribute(this.nor, 3));
+    g.setAttribute('color', new THREE.Float32BufferAttribute(this.cor, 3));
+    const m = new THREE.Mesh(g, material); m.castShadow = sombra; m.receiveShadow = sombra;
+    return m;
+  }
+}
+
+export interface MateriaisDoKit { solido: THREE.Material; luz: THREE.Material; agua: THREE.Material; veu: THREE.Material }
+export function criarMateriais(): MateriaisDoKit {
+  return {
+    solido: new THREE.MeshStandardMaterial({ vertexColors: true, roughness: .86, metalness: 0 }),
+    luz: new THREE.MeshBasicMaterial({ vertexColors: true, toneMapped: false }),
+    agua: new THREE.MeshStandardMaterial({ vertexColors: true, roughness: .28, metalness: .1, flatShading: true, transparent: true, opacity: .94 }),
+    veu: new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 1, transparent: true, opacity: .5, depthWrite: false }),
+  };
+}
+
+export interface Pessoa {
+  cor?: string; calca?: string; pele?: string; rot?: number; esc?: number;
+  chapeu?: 'capacete' | 'cartola' | 'turbante' | 'palha' | 'coroa' | 'elmo' | 'mitra' | 'quepe' | 'boina' | 'capuz' | 'cocar' | 'tricornio' | 'lenco';
+  mao?: 'lanca' | 'fuzil' | 'enxada' | 'livro' | 'cruz' | 'cartaz' | 'tocha' | 'espada' | 'mala' | 'saco' | 'martelo' | 'bandeira';
+  corMao?: string; tunica?: boolean; sentada?: boolean; braco?: 'alto' | 'baixo';
+}
+
+export class Kit {
+  readonly raiz = new THREE.Group();
+  private readonly atualizacoes: Atualizar[] = [];
+  private solido = new Lote();
+  private luminoso = new Lote();
+  private veu = new Lote();
+  private pai: THREE.Object3D = this.raiz;
+  private pilha: THREE.Matrix4[] = [new THREE.Matrix4()];
+  private semente = 7;
+  private tri = 0;
+  /** Ponto de luz quente do ato (fogueira, explosão, lampião). O palco lê daqui. */
+  foco: { em: Ponto; forca: number; cor: string } | null = null;
+
+  constructor(private readonly mat: MateriaisDoKit, semente = 7) { this.semente = semente; }
+
+  /** Sorteio repetível: o cenário sai igual em toda visita. */
+  sorte(a = 0, b = 1) {
+    this.semente = (this.semente * 16807) % 2147483647;
+    return a + (b - a) * ((this.semente - 1) / 2147483646);
+  }
+  private get topo() { return this.pilha[this.pilha.length - 1]; }
+
+  /** Desenha `fn` num lugar da cena, com giro e tamanho próprios. */
+  em(pos: Trio, fn: () => void, rot = 0, esc = 1) {
+    this.pilha.push(this.topo.clone().multiply(new THREE.Matrix4().compose(new THREE.Vector3(...pos), new THREE.Quaternion().setFromEuler(new THREE.Euler(0, rot, 0)), new THREE.Vector3(esc, esc, esc))));
+    try { fn(); } finally { this.pilha.pop(); }
+    return this;
+  }
+
+  private por(geo: THREE.BufferGeometry, hex: string, pos: Trio, rot: Trio = [0, 0, 0], esc: Trio = [1, 1, 1], lote: Lote = this.solido) {
+    _m.compose(_p.set(...pos), _q.setFromEuler(_e.set(...rot)), _s.set(...esc)).premultiply(this.topo);
+    lote.add(geo, _m, hex, lote === this.solido ? this.sorte(-.018, .018) : 0);
+    return this;
+  }
+
+  // ---- Formas. `y` é sempre a base da peça, para empilhar sem conta de meio.
+  bloco(c: string, [x, y, z]: Trio, [w, h, d]: Trio, rot: Trio = [0, 0, 0]) { return this.por(new THREE.BoxGeometry(w, h, d), c, [x, y + h / 2, z], rot); }
+  cilindro(c: string, [x, y, z]: Trio, r: number, h: number, topo = r, lados = 10, rot: Trio = [0, 0, 0]) { return this.por(new THREE.CylinderGeometry(topo, r, h, lados), c, [x, y + h / 2, z], rot); }
+  cone(c: string, p: Trio, r: number, h: number, lados = 8, giro = 0) { return this.cilindro(c, p, r, h, 0, lados, [0, giro, 0]); }
+  esfera(c: string, p: Trio, r: number, esc: Trio = [1, 1, 1], detalhe = 1) { return this.por(new THREE.IcosahedronGeometry(r, detalhe), c, p, [0, 0, 0], esc); }
+  anel(c: string, p: Trio, r: number, tubo: number, rot: Trio = [Math.PI / 2, 0, 0], arco = Math.PI * 2) { return this.por(new THREE.TorusGeometry(r, tubo, 6, 20, arco), c, p, rot); }
+  /** Telhado de duas águas, com a cumeeira ao longo de x. */
+  telhado(c: string, [x, y, z]: Trio, w: number, h: number, d: number, giro = 0) {
+    const f = new THREE.Shape([new THREE.Vector2(-d / 2, 0), new THREE.Vector2(d / 2, 0), new THREE.Vector2(0, h)]);
+    const g = new THREE.ExtrudeGeometry(f, { depth: w, bevelEnabled: false }); g.translate(0, 0, -w / 2); g.rotateY(Math.PI / 2);
+    return this.por(g, c, [x, y, z], [0, giro, 0]);
+  }
+  /** Peça deitada entre dois pontos: viga, corda, remo, cano de canhão. */
+  viga(c: string, a: Trio, b: Trio, r: number, lados = 5, rb = r) {
+    const va = new THREE.Vector3(...a), vb = new THREE.Vector3(...b), d = vb.clone().sub(va), l = d.length();
+    const g = new THREE.CylinderGeometry(rb, r, l, lados);
+    g.applyQuaternion(new THREE.Quaternion().setFromUnitVectors(new THREE.Vector3(0, 1, 0), d.normalize()));
+    const m = va.add(vb).multiplyScalar(.5);
+    return this.por(g, c, [m.x, m.y, m.z]);
+  }
+  /** Contorno plano com espessura (vela, estandarte, silhueta), de pé. */
+  chapa(c: string, pontos: readonly (readonly [number, number])[], pos: Trio, giro = 0, esp = .04) {
+    const g = new THREE.ExtrudeGeometry(new THREE.Shape(pontos.map(([a, b]) => new THREE.Vector2(a, b))), { depth: esp, bevelEnabled: false });
+    g.translate(0, 0, -esp / 2);
+    return this.por(g, c, pos, [0, giro, 0]);
+  }
+  luzinha(c: string, p: Trio, r: number, esc: Trio = [1, 1, 1]) { return this.por(new THREE.IcosahedronGeometry(r, 0), c, p, [0, 0, 0], esc, this.luminoso); }
+  janela(p: Trio, w = .12, h = .16, giro = 0, c = '#f8cf7a') { return this.por(new THREE.BoxGeometry(w, h, .03), c, [p[0], p[1] + h / 2, p[2]], [0, giro, 0], [1, 1, 1], this.luminoso); }
+  /** Volume translúcido: domo de influência, zona, multidão ausente. */
+  domo(c: string, p: Trio, r: number, achatado = .5) { return this.por(new THREE.SphereGeometry(r, 24, 10, 0, Math.PI * 2, 0, Math.PI / 2), c, p, [0, 0, 0], [1, achatado, 1], this.veu); }
+  parede(c: string, [x, y, z]: Trio, [w, h, d]: Trio, giro = 0) { return this.por(new THREE.BoxGeometry(w, h, d), c, [x, y + h / 2, z], [0, giro, 0], [1, 1, 1], this.veu); }
+
+  // ---- Movimento
+  /** Grupo que se mexe: `fn` monta em torno da origem, `anima` posiciona a cada quadro. */
+  vivo(fn: () => void, anima: (g: THREE.Group, t: number, p: number) => void) {
+    const g = new THREE.Group(), s = [this.solido, this.luminoso, this.veu] as const, pai = this.pai, pilha = this.pilha;
+    // O grupo nasce onde a pilha está; dentro dele a pilha recomeça do zero.
+    const base = new THREE.Group(); base.applyMatrix4(this.topo); pai.add(base); base.add(g);
+    this.solido = new Lote(); this.luminoso = new Lote(); this.veu = new Lote(); this.pai = g; this.pilha = [new THREE.Matrix4()];
+    try { fn(); this.fechar(g); } finally { [this.solido, this.luminoso, this.veu] = s; this.pai = pai; this.pilha = pilha; }
+    this.atualizacoes.push((t, p) => anima(g, t, p));
+    return this;
+  }
+  /** Percorre `pontos` uma vez (`de`–`ate` do ato) ou em ida e volta contínua (`laco`, em segundos). */
+  percurso(fn: () => void, pontos: readonly Trio[], o: { de?: number; ate?: number; laco?: number; fase?: number; balanco?: number; virar?: boolean } = {}) {
+    const curva = pontos.length > 2 ? new THREE.CatmullRomCurve3(pontos.map(p => new THREE.Vector3(...p))) : new THREE.LineCurve3(new THREE.Vector3(...pontos[0]), new THREE.Vector3(...pontos[1]));
+    const a = new THREE.Vector3(), d = new THREE.Vector3();
+    return this.vivo(fn, (g, t, p) => {
+      const u = o.laco ? ((((t / o.laco + (o.fase ?? 0)) % 1) + 1) % 1) : trecho(p, o.de ?? 0, o.ate ?? 1);
+      curva.getPoint(u, a); g.position.copy(a);
+      if (o.virar !== false) { curva.getTangent(Math.min(.999, u), d); g.rotation.y = Math.atan2(-d.z, d.x); }
+      if (o.balanco) { g.position.y += Math.sin(t * 1.7 + (o.fase ?? 0) * 9) * o.balanco; g.rotation.z = Math.sin(t * 1.2) * o.balanco * .8; }
+    });
+  }
+  /** Ergue-se do chão entre `de` e `ate` do ato: obra, muro, cidade que cresce. */
+  surgir(fn: () => void, de = 0, ate = .5) { return this.vivo(fn, (g, _t, p) => { const s = Math.max(.001, trecho(p, de, ate)); g.scale.set(1, s, 1); g.visible = s > .002; }); }
+  /** Aparece crescendo por inteiro. */
+  brotar(fn: () => void, pos: Trio, de = 0, ate = .3) { return this.vivo(fn, (g, _t, p) => { const s = Math.max(.001, trecho(p, de, ate)); g.position.set(...pos); g.scale.setScalar(s); g.visible = s > .002; }); }
+  /** Tomba para o lado: estátua, muro, trono. `eixo` é a direção da queda em graus. */
+  tombar(fn: () => void, pos: Trio, de = .4, ate = .7, eixo = 0, angulo = 86) {
+    return this.vivo(fn, (g, _t, p) => { const u = trecho(p, de, ate); g.position.set(...pos); g.rotation.set(0, 0, 0); g.rotateY(eixo * grau); g.rotateZ(-u * u * angulo * grau); });
+  }
+  /** Desce até sumir no chão: o que acaba, esvazia ou perde força. */
+  afundar(fn: () => void, de = .4, ate = .9, resto = 0) { return this.vivo(fn, (g, _t, p) => { const s = Math.max(.001, 1 - (1 - resto) * trecho(p, de, ate)); g.scale.set(1, s, 1); g.visible = s > .002; }); }
+  girar(fn: () => void, pos: Trio, vel = .5, eixo: 'x' | 'y' | 'z' = 'y') { return this.vivo(fn, (g, t) => { g.position.set(...pos); g.rotation[eixo] = t * vel; }); }
+  /** Caminho que se desenha no ar, com contas correndo: rota, influência, fuga. */
+  rota(c: string, a: Trio, b: Trio, o: { alto?: number; de?: number; ate?: number; r?: number } = {}) {
+    const alto = o.alto ?? 1.2, meio = new THREE.Vector3((a[0] + b[0]) / 2, Math.max(a[1], b[1]) + alto * 2, (a[2] + b[2]) / 2);
+    const curva = new THREE.QuadraticBezierCurve3(new THREE.Vector3(...a), meio, new THREE.Vector3(...b));
+    const n = Math.max(9, Math.round(curva.getLength() * 3.2)), r = o.r ?? .05, v = new THREE.Vector3();
+    for (let i = 0; i <= n; i++) {
+      const u = i / n; curva.getPoint(u, v); const em: Trio = [v.x, v.y, v.z];
+      const ultimo = i === n;
+      this.vivo(() => this.luzinha(c, [0, 0, 0], ultimo ? r * 2.4 : r), (g, t, p) => {
+        const s = trecho(p, (o.de ?? .1) + u * ((o.ate ?? .7) - (o.de ?? .1)), (o.de ?? .1) + u * ((o.ate ?? .7) - (o.de ?? .1)) + .06);
+        g.position.set(...em); g.visible = s > .01; g.scale.setScalar(Math.max(.001, s * (1 + .45 * Math.max(0, Math.sin(t * 3 - u * 9)))));
+      });
+    }
+    return this;
+  }
+
+  // ---- Atmosfera
+  fumaca(pos: Trio, c = '#8f8a83', forca = 1, n = 5) {
+    for (let i = 0; i < n; i++) this.vivo(() => this.por(new THREE.IcosahedronGeometry(.2 * forca, 1), c, [0, 0, 0], [0, 0, 0], [1, 1, 1], this.veu), (g, t) => {
+      const u = (t * .16 + i / n) % 1; g.position.set(pos[0] + u * .8 * forca + Math.sin(i * 3) * .05, pos[1] + u * 1.9 * forca, pos[2] + Math.cos(i * 5) * .08); g.scale.setScalar(Math.max(.01, Math.sin(Math.min(1, u * 1.15) * Math.PI) * (.6 + u)));
+    });
+    return this;
+  }
+  fogo(pos: Trio, r = .3, foco = true) {
+    for (let i = 0; i < 4; i++) this.vivo(() => this.por(new THREE.ConeGeometry(r * (.62 - i * .1), r * (2 - i * .25), 5), ['#f0752f', '#f79a3c', '#fcc45a', '#ffe29a'][i], [0, r * (1 - i * .12), 0], [0, i, 0], [1, 1, 1], this.luminoso), (g, t) => {
+      g.position.set(pos[0] + Math.sin(i * 2.1) * r * .28, pos[1], pos[2] + Math.cos(i * 2.1) * r * .28); g.scale.set(1, .82 + .26 * Math.sin(t * 9 + i * 1.9), 1); g.rotation.y = Math.sin(t * 2 + i) * .3;
+    });
+    if (foco && !this.foco) this.foco = { em: [pos[0], pos[1] + .7, pos[2]], forca: 9, cor: '#ff9a48' };
+    return this;
+  }
+  /** Clarões de artilharia em pontos fixos, repetidos. */
+  explosao(pos: Trio, r = .6, fase = 0, ciclo = 4.2) {
+    this.vivo(() => { this.luzinha('#ffd27a', [0, 0, 0], r * .55); this.luzinha('#f08a3c', [r * .3, r * .2, 0], r * .38); this.por(new THREE.IcosahedronGeometry(r * .5, 1), '#6a5a4c', [-r * .2, r * .5, .1], [0, 0, 0], [1, 1, 1], this.veu); }, (g, t) => {
+      const u = ((t / ciclo + fase) % 1) * 3.2; g.position.set(pos[0], pos[1] + u * r * .5, pos[2]); g.visible = u < 1; g.scale.setScalar(Math.max(.01, Math.sin(Math.min(1, u) * Math.PI)));
+    });
+    return this;
+  }
+  cair(tipo: 'chuva' | 'neve' | 'cinza' | 'papel', n = 70, raio = 6) {
+    const c = { chuva: '#a9c4d6', neve: '#ffffff', cinza: '#7d756b', papel: '#f6ecd6' }[tipo], vel = { chuva: 7, neve: .8, cinza: .6, papel: .9 }[tipo];
+    const pts = Array.from({ length: n }, () => [this.sorte(-raio, raio), this.sorte(0, 6), this.sorte(-raio, raio)] as const);
+    // Um grupo só, com as gotas repetidas em dois andares: a queda é contínua
+    // sem um objeto por gota.
+    return this.vivo(() => { for (const [x, y, z] of pts) for (const s of [0, 6]) this.bloco(c, [x, y + s, z], tipo === 'chuva' ? [.015, .26, .015] : tipo === 'papel' ? [.13, .012, .1] : [.05, .05, .05], [0, x, tipo === 'papel' ? z : 0]); },
+      (g, t) => { g.position.y = -((t * vel) % 6); });
+  }
+
+  // ---- Chão. Bloco de terra cortado, como uma maquete.
+  chao(tipo: ChaoDoAto, raio = 7.2) {
+    if (tipo === 'mapa') return this;
+    const topo = { grama: '#8fa863', areia: TINTA.areia, neve: TINTA.neve, lama: '#75624b', cidade: '#b9ad97', mata: '#5d8050', mar: '#c9b184', palco: '#c8a878' }[tipo];
+    if (tipo === 'mar') return this.agua([0, -.05, 0], raio * 2, raio * 2, true);
+    const n = 40, borda = (k: number) => Array.from({ length: n }, (_, i) => {
+      const a = i / n * Math.PI * 2, r = raio * k * (1 + .035 * Math.sin(a * 3 + 1) + .025 * Math.sin(a * 7)); return new THREE.Vector2(Math.cos(a) * r, Math.sin(a) * r);
+    });
+    const camada = (k: number, h: number, y: number, c: string) => { const g = new THREE.ExtrudeGeometry(new THREE.Shape(borda(k)), { depth: h, bevelEnabled: false }); g.rotateX(-Math.PI / 2); this.por(g, c, [0, y, 0]); };
+    camada(1, .22, -.22, topo); camada(.985, .34, -.56, tipo === 'neve' ? '#b9b2a4' : '#a07b52'); camada(.9, .42, -.98, '#7d5d40'); camada(.72, .5, -1.48, '#64492f');
+    return this;
+  }
+  /** Água com ondas; `solta` é a placa inteira do ato, senão um rio ou lago encaixado. */
+  agua([x, y, z]: Trio, w: number, d: number, solta = false, c: string = '#4d8ba0', giro = 0) {
+    const s = solta ? 26 : 12, g = new THREE.PlaneGeometry(w, d, s, solta ? s : 8); g.rotateX(-Math.PI / 2);
+    if (solta) { // recorta em disco: a placa quadrada aparecia como tabuleiro
+      const a = g.attributes.position as THREE.BufferAttribute;
+      for (let i = 0; i < a.count; i++) { const px = a.getX(i) / (w / 2), pz = a.getZ(i) / (d / 2); a.setX(i, px * Math.sqrt(1 - pz * pz / 2) * w / 2); a.setZ(i, pz * Math.sqrt(1 - px * px / 2) * d / 2); }
+      this.cilindro('#3a6c80', [x, y - 1.05, z], w * .42, .85, w * .497, 40);
+    }
+    const base = (g.attributes.position.array as Float32Array).slice(), cores = new Float32Array(base.length);
+    for (let i = 0; i < base.length; i += 3) { cor.set(c).offsetHSL(0, 0, .035 * Math.sin(base[i] * 2.1 + base[i + 2] * 1.3)); cores[i] = cor.r; cores[i + 1] = cor.g; cores[i + 2] = cor.b; }
+    g.setAttribute('color', new THREE.BufferAttribute(cores, 3));
+    const m = new THREE.Mesh(g, this.mat.agua); m.receiveShadow = true; m.position.set(x, y, z); m.rotation.y = giro;
+    const base3 = new THREE.Group(); base3.applyMatrix4(this.topo); base3.add(m); this.pai.add(base3); this.tri += g.index ? g.index.count / 3 : 0;
+    const amp = solta ? .06 : .025;
+    this.atualizacoes.push(t => {
+      const a = g.attributes.position.array as Float32Array;
+      for (let i = 0; i < a.length; i += 3) a[i + 1] = amp * (Math.sin(base[i] * 1.6 + t * 1.3) + Math.cos(base[i + 2] * 1.9 + t * .9));
+      g.attributes.position.needsUpdate = true;
+    });
+    return this;
+  }
+  morro(c: string, [x, y, z]: Trio, r: number, h: number) { return this.esfera(c, [x, y, z], r, [1, h / r, 1], 1); }
+  montanha([x, y, z]: Trio, r = 1.6, h = 2.4, neve = true, c = '#8c8172') { this.cone(c, [x, y, z], r, h, 7, this.sorte(0, 2)); if (neve) this.cone('#f4f4f0', [x, y + h * .66, z], r * .355, h * .35, 7, 0); return this; }
+
+  // ---- Natureza
+  arvore([x, y, z]: Trio, e = 1, c: string = TINTA.folha) { return this.em([x, y, z], () => { this.cilindro(TINTA.tronco, [0, 0, 0], .07, .5, .05, 5); this.esfera(c, [0, .8, 0], .42); this.esfera(c, [.22, .62, .1], .28); }, this.sorte(0, 6), e); }
+  pinheiro([x, y, z]: Trio, e = 1, neve = false) { return this.em([x, y, z], () => { this.cilindro(TINTA.tronco, [0, 0, 0], .06, .3, .05, 5); this.cone('#3f6447', [0, .25, 0], .42, .6, 7); this.cone(neve ? '#e6ecea' : '#486f4e', [0, .6, 0], .32, .6, 7); }, this.sorte(0, 6), e); }
+  palmeira([x, y, z]: Trio, e = 1) { return this.em([x, y, z], () => { this.viga('#8a6844', [0, 0, 0], [.14, 1.3, 0], .06, 5, .04); for (let i = 0; i < 7; i++) { const a = i / 7 * Math.PI * 2; this.viga('#5c8a48', [.14, 1.3, 0], [.14 + Math.cos(a) * .55, 1.18, Math.sin(a) * .55], .07, 4, .01); } }, this.sorte(0, 6), e); }
+  bosque(n: number, [x, z]: readonly [number, number], r: number, tipo: 'arvore' | 'pinheiro' | 'palmeira' = 'arvore') { for (let i = 0; i < n; i++) { const a = this.sorte(0, 6.28), d = Math.sqrt(this.sorte()) * r; this[tipo]([x + Math.cos(a) * d, 0, z + Math.sin(a) * d], this.sorte(.75, 1.25)); } return this; }
+  /** Fileiras de plantação: trigo, cana, café, algodão. */
+  lavoura(tipo: 'trigo' | 'cana' | 'cafe' | 'algodao' | 'soja', [x, z]: readonly [number, number], colunas: number, linhas: number, passo = .34) {
+    const c = { trigo: '#d9b24f', cana: '#7fa04a', cafe: '#3f6a3d', algodao: '#6d8b52', soja: '#86a548' }[tipo];
+    for (let i = 0; i < colunas; i++) for (let j = 0; j < linhas; j++) {
+      const px = x + (i - (colunas - 1) / 2) * passo, pz = z + (j - (linhas - 1) / 2) * passo;
+      if (tipo === 'cafe') { this.esfera(c, [px, .14, pz], .15, [1, 1.15, 1], 0); this.esfera('#a8332c', [px + .09, .2, pz + .09], .035, [1, 1, 1], 0); }
+      else if (tipo === 'algodao') { this.esfera(c, [px, .1, pz], .1, [1, 1, 1], 0); this.esfera('#fbf7ee', [px, .22, pz], .07, [1, 1, 1], 0); }
+      else if (tipo === 'soja') this.esfera(c, [px, .07, pz], .11, [1, .9, 1], 0);
+      else this.cone(c, [px, 0, pz], .06, (tipo === 'cana' ? .62 : .32) * this.sorte(.85, 1.15), 4);
+    }
+    return this;
+  }
+  pedras(n: number, [x, z]: readonly [number, number], r: number, c: string = TINTA.pedraEscura) { for (let i = 0; i < n; i++) this.esfera(c, [x + this.sorte(-r, r), .02, z + this.sorte(-r, r)], this.sorte(.07, .2), [1, .7, 1], 0); return this; }
+
+  // ---- Gente
+  pessoa([x, y, z]: Trio, o: Pessoa = {}) {
+    const roupa = o.cor ?? TINTA.vinho, pele = o.pele ?? PELE[Math.floor(this.sorte(0, 3.99))], calca = o.calca ?? '#4b4038';
+    return this.em([x, y, z], () => {
+      const b = o.sentada ? -.14 : 0;
+      if (o.tunica) this.cilindro(roupa, [0, 0, 0], .15, .46, .09, 7);
+      else { if (!o.sentada) { this.bloco(calca, [-.05, 0, 0], [.07, .22, .08]); this.bloco(calca, [.05, 0, 0], [.07, .22, .08]); } else { this.bloco(calca, [0, .1, .1], [.17, .07, .22]); } this.cilindro(roupa, [0, .2 + b, 0], .11, .27, .085, 7); }
+      this.esfera(pele, [0, .56 + b, 0], .09);
+      const alto = o.braco === 'alto' || o.mao === 'cartaz' || o.mao === 'tocha' || o.mao === 'cruz';
+      this.viga(roupa, [-.1, .42 + b, 0], [-.17, .25 + b, .04], .03);
+      const m: Trio = alto ? [.18, .62 + b, .06] : [.17, .29 + b, .08];
+      this.viga(roupa, [.1, .42 + b, 0], m, .03); this.esfera(pele, m, .032, [1, 1, 1], 0);
+      const h = .62 + b;
+      switch (o.chapeu) {
+        case 'capacete': this.esfera('#5d6650', [0, h - .02, 0], .105, [1, .75, 1]); break;
+        case 'elmo': this.esfera('#b08a3e', [0, h - .02, 0], .105, [1, .9, 1]); this.bloco('#9c2f2f', [0, h + .04, 0], [.03, .1, .2]); break;
+        case 'cartola': this.cilindro(TINTA.preto, [0, h, 0], .13, .02); this.cilindro(TINTA.preto, [0, h, 0], .075, .15); break;
+        case 'turbante': this.esfera('#efe6d2', [0, h, 0], .105, [1, .65, 1]); break;
+        case 'palha': this.cilindro(TINTA.palha, [0, h - .01, 0], .17, .02); this.cone(TINTA.palha, [0, h, 0], .09, .09); break;
+        case 'coroa': this.cilindro(TINTA.ouro, [0, h - .01, 0], .08, .07, .1, 8); break;
+        case 'mitra': this.cone('#f1e6cd', [0, h - .02, 0], .085, .22, 4); break;
+        case 'quepe': this.cilindro(calca, [0, h - .01, 0], .085, .06, .1, 8); this.bloco(TINTA.preto, [0, h - .01, .09], [.11, .015, .06]); break;
+        case 'boina': this.cilindro(calca, [.02, h, 0], .08, .04, .11, 8); break;
+        case 'capuz': this.cone(roupa, [0, .47 + b, -.01], .12, .26, 7); break;
+        case 'cocar': for (let i = -3; i <= 3; i++) this.viga(i % 2 ? '#c23b2c' : '#e8b83e', [0, h - .04, -.03], [Math.sin(i * .38) * .22, h + Math.cos(i * .38) * .2, -.05], .02, 4, .008); break;
+        case 'tricornio': this.cilindro(TINTA.preto, [0, h - .01, 0], .15, .04, .1, 3); break;
+        case 'lenco': this.esfera(o.corMao ?? '#c9893f', [0, h - .05, -.015], .105, [1, .95, 1]); break;
+      }
+      switch (o.mao) {
+        case 'lanca': this.viga(TINTA.madeira, [m[0], 0, m[2]], [m[0], 1.02, m[2]], .014); this.cone(TINTA.aco, [m[0], 1, m[2]], .035, .13, 4); break;
+        case 'fuzil': this.viga(TINTA.madeira, [m[0] - .03, .2 + b, .1], [m[0] + .02, .78 + b, .02], .02); break;
+        case 'enxada': this.viga(TINTA.madeiraClara, [m[0], .05, .2], [m[0], .72, -.04], .014); this.bloco(TINTA.ferro, [m[0], .02, .23], [.09, .03, .09]); break;
+        case 'livro': this.bloco(o.corMao ?? '#7a2b33', [m[0] - .06, m[1], m[2] + .05], [.15, .03, .11], [.4, 0, 0]); break;
+        case 'cruz': this.viga(o.corMao ?? TINTA.madeira, [m[0], .3 + b, m[2]], [m[0], 1.1 + b, m[2]], .018); this.viga(o.corMao ?? TINTA.madeira, [m[0] - .14, .92 + b, m[2]], [m[0] + .14, .92 + b, m[2]], .018); break;
+        case 'cartaz': this.viga(TINTA.madeiraClara, m, [m[0], 1.05, m[2]], .014); this.bloco(o.corMao ?? TINTA.papel, [m[0], .85, m[2]], [.36, .24, .02]); break;
+        case 'bandeira': this.viga(TINTA.madeiraClara, m, [m[0], 1.2, m[2]], .014); this.bloco(o.corMao ?? TINTA.vinho, [m[0] + .2, .92, m[2]], [.38, .25, .015], [0, .2, 0]); break;
+        case 'tocha': this.viga(TINTA.madeira, [m[0], m[1] - .1, m[2]], [m[0], m[1] + .14, m[2]], .018); this.luzinha('#ffb14e', [m[0], m[1] + .2, m[2]], .06, [1, 1.5, 1]); break;
+        case 'espada': this.viga(TINTA.aco, m, [m[0] + .06, m[1] + .42, m[2] + .1], .014); break;
+        case 'mala': this.bloco('#80583a', [m[0] + .03, .08, m[2]], [.08, .16, .22]); break;
+        case 'saco': this.esfera('#c9b38a', [0, .5 + b, -.15], .13, [1, 1.2, .9]); break;
+        case 'martelo': this.viga(TINTA.madeiraClara, m, [m[0], m[1] + .2, m[2]], .014); this.bloco(TINTA.ferro, [m[0], m[1] + .18, m[2]], [.12, .05, .05]); break;
+      }
+    }, o.rot ?? 0, o.esc ?? 1);
+  }
+  /** Gente espalhada; cada um olha para `olhar`, se houver. */
+  multidao(n: number, [x, z]: readonly [number, number], [lx, lz]: readonly [number, number], o: Pessoa & { cores?: readonly string[]; olhar?: readonly [number, number] } = {}) {
+    const cols = Math.max(1, Math.round(Math.sqrt(n * lx / Math.max(.2, lz))));
+    for (let i = 0; i < n; i++) {
+      const px = x + ((i % cols + .5) / cols - .5) * lx + this.sorte(-.09, .09), lin = Math.ceil(n / cols), pz = z + ((Math.floor(i / cols) + .5) / lin - .5) * lz + this.sorte(-.08, .08);
+      this.pessoa([px, 0, pz], { ...o, cor: o.cores ? o.cores[i % o.cores.length] : o.cor, rot: o.olhar ? Math.atan2(o.olhar[0] - px, o.olhar[1] - pz) : (o.rot ?? 0) + this.sorte(-.35, .35), esc: (o.esc ?? 1) * this.sorte(.93, 1.05) });
+    }
+    return this;
+  }
+  /** Fila que avança junta, com o passo marcado. */
+  marcha(n: number, a: Trio, b: Trio, o: Pessoa & { de?: number; ate?: number; colunas?: number; passo?: number } = {}) {
+    const dir = Math.atan2(b[0] - a[0], b[2] - a[2]), col = o.colunas ?? 2, passo = o.passo ?? .42;
+    return this.vivo(() => { for (let i = 0; i < n; i++) this.pessoa([((i % col) - (col - 1) / 2) * passo, 0, -Math.floor(i / col) * passo], { ...o, rot: 0 }); }, (g, t, p) => {
+      const u = trecho(p, o.de ?? 0, o.ate ?? .85); g.position.set(a[0] + (b[0] - a[0]) * u, a[1] + (b[1] - a[1]) * u + (u > .001 && u < .999 ? Math.abs(Math.sin(t * 5)) * .035 : 0), a[2] + (b[2] - a[2]) * u); g.rotation.y = dir;
+    });
+  }
+
+  // ---- Construções
+  casa([x, y, z]: Trio, o: { rot?: number; esc?: number; parede?: string; teto?: string; luz?: boolean; w?: number; h?: number } = {}) {
+    const w = o.w ?? .8, h = o.h ?? .5;
+    return this.em([x, y, z], () => {
+      this.bloco(o.parede ?? TINTA.reboco, [0, 0, 0], [w, h, .6]); this.telhado(o.teto ?? TINTA.telha, [0, h, 0], w + .14, .34, .78);
+      this.bloco(TINTA.madeira, [0, 0, .3], [.14, .28, .03]);
+      if (o.luz) { this.janela([-w * .3, h * .45, .31]); this.janela([w * .3, h * .45, .31]); } else { this.bloco('#6d5d4d', [-w * .3, h * .45, .3], [.12, .15, .02]); this.bloco('#6d5d4d', [w * .3, h * .45, .3], [.12, .15, .02]); }
+    }, o.rot ?? 0, o.esc ?? 1);
+  }
+  casario(n: number, [x, z]: readonly [number, number], r: number, o: { parede?: string; teto?: string; luz?: boolean; esc?: number } = {}) { for (let i = 0; i < n; i++) { const a = i / n * 6.28 + this.sorte(0, .5), d = r * (.45 + .55 * (i % 3) / 2); this.casa([x + Math.cos(a) * d, 0, z + Math.sin(a) * d], { ...o, rot: this.sorte(-.5, .5), esc: (o.esc ?? 1) * this.sorte(.8, 1.1) }); } return this; }
+  predio([x, y, z]: Trio, h = 2, o: { w?: number; d?: number; cor?: string; luz?: boolean; rot?: number } = {}) {
+    const w = o.w ?? .8, d = o.d ?? .7;
+    return this.em([x, y, z], () => {
+      this.bloco(o.cor ?? '#c7bba4', [0, 0, 0], [w, h, d]); this.bloco('#8d8371', [0, h, 0], [w + .06, .06, d + .06]);
+      const nx = Math.max(2, Math.floor(w / .24)), ny = Math.max(2, Math.floor(h / .32));
+      for (let i = 0; i < nx; i++) for (let j = 0; j < ny; j++) { const p: Trio = [(i - (nx - 1) / 2) * w / nx, .14 + j * (h - .1) / ny, d / 2 + .005]; if (o.luz && this.sorte() > .4) this.janela(p, .1, .15); else this.bloco('#5f6468', p, [.1, .15, .02]); }
+    }, o.rot ?? 0);
+  }
+  templo([x, y, z]: Trio, o: { esc?: number; rot?: number; colunas?: number; cor?: string } = {}) {
+    const n = o.colunas ?? 6, w = n * .36, c = o.cor ?? TINTA.marmore, d = 1.5;
+    return this.em([x, y, z], () => {
+      for (let i = 0; i < 3; i++) this.bloco(c, [0, i * .1, 0], [w + .7 - i * .16, .1, d + .7 - i * .16]);
+      for (let i = 0; i < n; i++) for (const s of [-1, 1]) { const px = (i - (n - 1) / 2) * .36; this.cilindro(c, [px, .3, s * d / 2], .075, .95, .06, 9); this.bloco(c, [px, 1.25, s * d / 2], [.19, .05, .19]); }
+      for (const s of [-1, 1]) for (let j = 1; j < 4; j++) this.cilindro(c, [s * (n - 1) / 2 * .36, .3, -d / 2 + j * d / 4], .075, .95, .06, 9);
+      this.bloco('#d9ccb2', [0, .3, 0], [w - .75, .95, d - .6]); this.bloco(c, [0, 1.3, 0], [w + .16, .16, d + .3]); this.telhado('#c97f55', [0, 1.46, 0], d + .4, .42, w + .26, Math.PI / 2);
+    }, o.rot ?? 0, o.esc ?? 1);
+  }
+  piramide([x, y, z]: Trio, base = 3, h = 2, o: { degraus?: number; cor?: string } = {}) {
+    const n = o.degraus ?? 0, c = o.cor ?? '#d9b878';
+    if (!n) return this.cone(c, [x, y, z], base * .707, h, 4, Math.PI / 4);
+    for (let i = 0; i < n; i++) { const s = base * (1 - i / n * .75); this.bloco(c, [x, y + i * h / n, z], [s, h / n, s]); }
+    return this.bloco(o.cor ? '#a8916a' : '#c39d5f', [x, y, z + base * .36], [base * .2, h, base * .34], [-.32, 0, 0]);
+  }
+  torre([x, y, z]: Trio, h = 2, r = .42, c: string = TINTA.pedra, teto?: string) {
+    this.cilindro(c, [x, y, z], r, h, r * .94, 12);
+    if (teto) this.cone(teto, [x, y + h, z], r * 1.25, r * 1.9, 12); else for (let i = 0; i < 8; i++) { const a = i / 8 * 6.283; this.bloco(c, [x + Math.cos(a) * r * .92, y + h, z + Math.sin(a) * r * .92], [.15, .16, .15], [0, -a, 0]); }
+    return this.bloco('#4d4539', [x, y + h * .6, z + r * .95], [.07, .22, .05]);
+  }
+  muralha(a: readonly [number, number], b: readonly [number, number], h = .9, c: string = TINTA.pedra, esp = .26) {
+    const dx = b[0] - a[0], dz = b[1] - a[1], l = Math.hypot(dx, dz), r = Math.atan2(-dz, dx);
+    return this.em([(a[0] + b[0]) / 2, 0, (a[1] + b[1]) / 2], () => { this.bloco(c, [0, 0, 0], [l, h, esp]); const n = Math.floor(l / .3); for (let i = 0; i < n; i++) this.bloco(c, [(i - (n - 1) / 2) * l / n, h, 0], [.15, .14, esp]); }, r);
+  }
+  castelo([x, y, z]: Trio, esc = 1, c: string = TINTA.pedra, teto: string = '#7f3a36') {
+    return this.em([x, y, z], () => {
+      const s = 1.3; for (const [i, j] of [[-1, -1], [1, -1], [1, 1], [-1, 1]]) this.torre([i * s, 0, j * s], 1.8, .36, c, teto);
+      this.muralha([-s, -s], [s, -s], 1.1, c); this.muralha([-s, -s], [-s, s], 1.1, c); this.muralha([s, -s], [s, s], 1.1, c); this.muralha([-s, s], [-.3, s], 1.1, c); this.muralha([.3, s], [s, s], 1.1, c);
+      this.bloco(c, [0, .8, s], [.64, .5, .3]); this.bloco('#5a3c26', [0, 0, s], [.54, .8, .1]); this.bloco(c, [0, 0, -.25], [1.1, 2.3, 1]); this.telhado(teto, [0, 2.3, -.25], 1.25, .6, 1.15); this.haste([0, 2.8, -.25], [TINTA.vinho], .8);
+    }, 0, esc);
+  }
+  igreja([x, y, z]: Trio, esc = 1, o: { cor?: string; rot?: number; gotica?: boolean } = {}) {
+    const c = o.cor ?? TINTA.branco, teto = o.gotica ? '#5b5f69' : TINTA.telha;
+    return this.em([x, y, z], () => {
+      this.bloco(c, [0, 0, 0], [1, 1, 1.8]); this.telhado(teto, [0, 1, 0], 1.9, .62, 1.14, Math.PI / 2);
+      for (const s of o.gotica ? [-.5, .5] : [0]) { this.bloco(c, [s, 0, 1.05], [.52, 1.8, .5]); this.cone(teto, [s, 1.8, 1.05], .4, o.gotica ? 1.2 : .6, 4, Math.PI / 4); const t = o.gotica ? 3 : 2.4; this.bloco('#6a563c', [s, t - .05, 1.05], [.04, .34, .04]); this.bloco('#6a563c', [s, t + .1, 1.05], [.2, .04, .04]); }
+      this.bloco('#5a3c26', [0, 0, 1.31], [.26, .46, .03]); if (o.gotica) this.por(new THREE.CylinderGeometry(.2, .2, .03, 14), '#e0b25a', [0, 1.15, 1.02], [Math.PI / 2, 0, 0], [1, 1, 1], this.luminoso);
+    }, o.rot ?? 0, esc);
+  }
+  palacio([x, y, z]: Trio, o: { w?: number; cor?: string; teto?: string; luz?: boolean; rot?: number; esc?: number; cupula?: boolean } = {}) {
+    const w = o.w ?? 3.6, c = o.cor ?? '#e8d9b5';
+    return this.em([x, y, z], () => {
+      this.bloco(c, [0, 0, 0], [w, 1.1, .9]); this.bloco(o.teto ?? '#6c7480', [0, 1.1, 0], [w + .1, .18, 1]); this.bloco(c, [0, 0, .2], [1.1, 1.5, .9]); this.telhado(o.teto ?? '#6c7480', [0, 1.5, .2], .95, .36, 1.2, Math.PI / 2);
+      if (o.cupula) { this.cilindro(c, [0, 1.6, .1], .42, .35, .42, 14); this.esfera(o.teto ?? '#6c7480', [0, 1.95, .1], .44, [1, .95, 1]); this.viga(TINTA.ouro, [0, 2.3, .1], [0, 2.65, .1], .02); }
+      for (let i = 0; i < Math.floor(w / .34); i++) { const px = (i - (Math.floor(w / .34) - 1) / 2) * .34; if (Math.abs(px) < .52) continue; for (const j of [.18, .66]) if (o.luz) this.janela([px, j, .46], .12, .24); else this.bloco('#6f7d86', [px, j, .455], [.12, .24, .02]); }
+      for (const s of [-.38, -.13, .13, .38]) this.cilindro(TINTA.branco, [s, .1, .72], .05, 1.1, .045, 8); this.bloco(TINTA.branco, [0, 0, .78], [1.2, .1, .4]);
+    }, o.rot ?? 0, o.esc ?? 1);
+  }
+  fabrica([x, y, z]: Trio, o: { chamines?: number; esc?: number; rot?: number; cor?: string; fumaca?: boolean; luz?: boolean } = {}) {
+    const n = o.chamines ?? 2, c = o.cor ?? TINTA.tijolo;
+    return this.em([x, y, z], () => {
+      this.bloco(c, [0, 0, 0], [2.2, .95, 1.1]); for (let i = 0; i < 4; i++) this.telhado('#6e6a66', [-.82 + i * .55, .95, 0], 1.1, .3, .52, Math.PI / 2);
+      for (let i = 0; i < 6; i++) { const p: Trio = [-.9 + i * .36, .38, .56]; if (o.luz !== false) this.janela(p, .18, .28); else this.bloco('#5e666b', p, [.18, .28, .02]); }
+      for (let i = 0; i < n; i++) { const px = -.7 + i * 1.4 / Math.max(1, n - 1 || 1); this.cilindro('#8f4a35', [px, .9, -.3], .15, 1.7, .1, 9); if (o.fumaca !== false) this.fumaca([px, 2.65, -.3], '#6f6a66', .9, 5); }
+    }, o.rot ?? 0, o.esc ?? 1);
+  }
+  forte([x, y, z]: Trio, esc = 1, c = '#cdbb98') { return this.em([x, y, z], () => { for (const [a, b] of [[[-1, -1], [1, -1]], [[1, -1], [1, 1]], [[1, 1], [-1, 1]], [[-1, 1], [-1, -1]]] as const) this.muralha(a, b, .7, c, .34); for (const [i, j] of [[-1, -1], [1, -1], [1, 1], [-1, 1]]) this.cilindro(c, [i, 0, j], .42, .82, .34, 5); this.casa([0, 0, 0], { esc: .8 }); this.canhao([.4, .7, 1], 0, .7); this.canhao([-.4, .7, 1], 0, .7); }, 0, esc); }
+  ponte([x, y, z]: Trio, l = 3, rot = 0, c: string = TINTA.pedra) { return this.em([x, y, z], () => { this.bloco(c, [0, .5, 0], [l, .14, .7]); const n = Math.max(2, Math.round(l)); for (let i = 0; i <= n; i++) this.bloco(c, [(i / n - .5) * l, -.1, 0], [.2, .6, .6]); for (const s of [-.32, .32]) this.bloco(c, [0, .64, s], [l, .14, .06]); }, rot); }
+  oca([x, y, z]: Trio, esc = 1) { return this.em([x, y, z], () => { this.esfera('#b08a4e', [0, 0, 0], .7, [1.35, .95, 1], 2); this.bloco('#4a3322', [0, 0, .62], [.24, .38, .16]); }, 0, esc); }
+  engenho([x, y, z]: Trio, esc = 1) {
+    return this.em([x, y, z], () => {
+      for (const [i, j] of [[-1, -.6], [1, -.6], [-1, .6], [1, .6], [0, -.6], [0, .6]]) this.cilindro(TINTA.madeira, [i, 0, j], .06, .9); this.telhado(TINTA.telha, [0, .9, 0], 2.4, .55, 1.6);
+      for (const i of [-.2, 0, .2]) this.cilindro(TINTA.madeiraClara, [i, .1, 0], .1, .6); this.girar(() => { this.anel(TINTA.madeira, [0, 0, 0], .72, .05, [0, 0, 0]); for (let i = 0; i < 6; i++) { const a = i / 6 * 6.283; this.viga(TINTA.madeira, [0, 0, 0], [Math.cos(a) * .72, Math.sin(a) * .72, 0], .025); this.bloco(TINTA.madeiraClara, [Math.cos(a) * .72, Math.sin(a) * .72 - .06, 0], [.16, .12, .24], [0, 0, a]); } }, [1.5, .62, .2], -.7, 'z');
+    }, 0, esc);
+  }
+
+  // ---- Coisas
+  haste([x, y, z]: Trio, cores: readonly string[], h = 1.6, w = .62) {
+    this.cilindro('#6b5a45', [x, y, z], .022, h, .018, 6);
+    // A bandeira ondula por fatias: cada uma atrasa um pouco em relação à anterior.
+    for (let i = 0; i < 4; i++) this.vivo(() => { cores.forEach((c, j) => this.bloco(c, [0, -j * .38 / cores.length - .38 / cores.length, 0], [w / 4 + .005, .38 / cores.length, .02])); }, (g, t) => { g.position.set(x + w / 8 + i * w / 4, y + h + Math.sin(t * 3 - i * .9) * .012 * i, z + Math.sin(t * 3 - i * .9) * .035 * i); g.rotation.y = Math.cos(t * 3 - i * .9) * .14 * i; });
+    return this;
+  }
+  estandarte([x, y, z]: Trio, c: string, h = 1.8, simbolo?: string) { this.cilindro(TINTA.madeira, [x, y, z], .03, h); this.viga(TINTA.madeira, [x - .3, y + h - .05, z], [x + .3, y + h - .05, z], .02); this.bloco(c, [x, y + h - .95, z], [.52, .88, .03]); if (simbolo) this.cilindro(simbolo, [x, y + h - .52, z + .02], .13, .03, .13, 12, [Math.PI / 2, 0, 0]); return this; }
+  canhao([x, y, z]: Trio, rot = 0, esc = 1) { return this.em([x, y, z], () => { this.viga(TINTA.ferro, [0, .24, -.2], [0, .36, .48], .09, 9, .065); for (const s of [-.17, .17]) this.anel(TINTA.madeira, [s, .19, 0], .17, .035, [0, Math.PI / 2, 0]); this.bloco(TINTA.madeira, [0, .1, -.16], [.24, .1, .5]); }, rot, esc); }
+  barricada([x, y, z]: Trio, l = 2.4, rot = 0) { return this.em([x, y, z], () => { for (let i = 0; i < l * 5; i++) this.bloco([TINTA.madeira, TINTA.madeiraClara, '#8d8371', '#6e5138'][i % 4], [this.sorte(-l / 2, l / 2), this.sorte(0, .45), this.sorte(-.2, .2)], [this.sorte(.25, .7), this.sorte(.08, .24), this.sorte(.12, .3)], [this.sorte(-.4, .4), this.sorte(-.8, .8), this.sorte(-.5, .5)]); this.anel(TINTA.madeira, [l * .25, .3, .3], .3, .04, [.3, .4, 0]); }, rot); }
+  cerca(a: readonly [number, number], b: readonly [number, number], arame = true, h = .6) {
+    const l = Math.hypot(b[0] - a[0], b[1] - a[1]), n = Math.max(2, Math.round(l / .5)), c = arame ? '#5d5146' : TINTA.madeiraClara;
+    for (let i = 0; i <= n; i++) { const u = i / n; this.cilindro(c, [a[0] + (b[0] - a[0]) * u, 0, a[1] + (b[1] - a[1]) * u], .03, h, .03, 5); }
+    for (const y of arame ? [.2, .38, .55] : [.22, .46]) this.viga(arame ? '#7d7770' : c, [a[0], y * h / .6, a[1]], [b[0], y * h / .6, b[1]], arame ? .012 : .025, 4);
+    return this;
+  }
+  trincheira(z: number, l = 9, c = '#5a4835') {
+    this.bloco(c, [0, .005, z], [l, .02, .7]); for (const s of [-.45, .45]) for (let i = 0; i < l / .34; i++) this.esfera(s > 0 ? '#a08a63' : '#947e59', [-l / 2 + i * .34 + .17, .1, z + s], .19, [1, .62, .8], 0);
+    for (let i = 0; i < l / .5; i++) this.bloco(TINTA.madeira, [-l / 2 + i * .5 + .2, .02, z], [.3, .02, .5]); return this;
+  }
+  mesa([x, y, z]: Trio, w = 1.8, d = .8, o: { pano?: string; papeis?: number; h?: number } = {}) { const h = o.h ?? .36; this.bloco(o.pano ?? TINTA.madeira, [x, y + h - .06, z], [w, .06, d]); if (o.pano) this.bloco(o.pano, [x, y + .06, z + d / 2 - .02], [w, h - .08, .02]); for (const i of [-1, 1]) for (const j of [-1, 1]) this.bloco(TINTA.madeira, [x + i * (w / 2 - .06), y, z + j * (d / 2 - .06)], [.06, h - .06, .06]); for (let i = 0; i < (o.papeis ?? 2); i++) this.bloco(TINTA.papel, [x + (i - ((o.papeis ?? 2) - 1) / 2) * .42, y + h, z], [.26, .012, .34], [0, this.sorte(-.3, .3), 0]); return this; }
+  trono([x, y, z]: Trio, rot = 0, esc = 1, c = '#8c2f3b') { return this.em([x, y, z], () => { this.bloco('#b9a98a', [0, 0, 0], [1.3, .12, 1.1]); this.bloco(TINTA.ouro, [0, .12, 0], [.56, .3, .5]); this.bloco(c, [0, .42, .02], [.44, .05, .42]); this.bloco(TINTA.ouro, [0, .12, -.24], [.6, 1.25, .08]); this.bloco(c, [0, .5, -.19], [.42, .72, .03]); for (const s of [-.27, .27]) { this.bloco(TINTA.ouro, [s, .4, .02], [.06, .22, .44]); this.esfera(TINTA.ouro, [s, 1.42, -.24], .07); } }, rot, esc); }
+  livro([x, y, z]: Trio, esc = 1, c = '#7a2b33', rot = 0) { return this.em([x, y, z], () => { for (const s of [-1, 1]) { this.bloco(c, [s * .62, .05, 0], [1.24, .05, 1.7], [0, 0, s * .1]); this.bloco(TINTA.papel, [s * .58, .1, 0], [1.12, .12, 1.56], [0, 0, s * .1]); for (let i = 0; i < 7; i++) this.bloco('#a08f74', [s * .58, .225, -.55 + i * .18], [.82 - (i % 3) * .12, .006, .035], [0, 0, s * .1]); } }, rot, esc); }
+  prensa([x, y, z]: Trio, esc = 1) { return this.em([x, y, z], () => { for (const s of [-.45, .45]) this.bloco(TINTA.madeira, [s, 0, 0], [.14, 1.7, .22]); this.bloco(TINTA.madeira, [0, 1.6, 0], [1.2, .16, .28]); this.bloco(TINTA.madeiraClara, [0, .5, .1], [.8, .1, 1.3]); this.bloco(TINTA.papel, [0, .6, .35], [.5, .02, .6]); this.vivo(() => { this.cilindro(TINTA.ferro, [0, .12, 0], .07, .8); this.bloco('#4c3524', [0, 0, 0], [.6, .12, .6]); this.viga(TINTA.madeiraClara, [0, .5, 0], [.8, .5, .3], .03); }, (g, t) => { g.position.set(0, .7 + .16 * Math.abs(Math.sin(t * 1.3)), .1); }); }, 0, esc); }
+  estatua([x, y, z]: Trio, c = '#8c9a8c', esc = 1.6, o: Pessoa = {}) { this.bloco('#a79c88', [x, y, z], [.7 * esc / 1.6, .55, .7 * esc / 1.6]); return this.pessoa([x, y + .55, z], { cor: c, calca: c, pele: c, esc, ...o }); }
+  moedas([x, y, z]: Trio, n = 6, c: string = TINTA.ouro, r = .16) { for (let i = 0; i < n; i++) this.cilindro(c, [x + this.sorte(-.015, .015), y + i * .055, z + this.sorte(-.015, .015)], r, .045, r, 12); return this; }
+  caixas(n: number, [x, z]: readonly [number, number], r = .6, c: string = TINTA.madeiraClara) { for (let i = 0; i < n; i++) { const s = this.sorte(.22, .36); this.bloco(c, [x + this.sorte(-r, r), i % 4 === 3 ? .3 : 0, z + this.sorte(-r, r)], [s, s, s], [0, this.sorte(-.5, .5), 0]); } return this; }
+  barris(n: number, [x, z]: readonly [number, number], r = .5) { for (let i = 0; i < n; i++) { const p: Trio = [x + this.sorte(-r, r), 0, z + this.sorte(-r, r)]; this.cilindro(TINTA.madeira, p, .13, .34, .13, 9); this.cilindro(TINTA.ferro, [p[0], .08, p[2]], .137, .03, .137, 9); this.cilindro(TINTA.ferro, [p[0], .24, p[2]], .137, .03, .137, 9); } return this; }
+  sacos(n: number, [x, z]: readonly [number, number], r = .5, c = '#cdb78e') { for (let i = 0; i < n; i++) this.esfera(c, [x + this.sorte(-r, r), .12 + (i % 3 === 2 ? .2 : 0), z + this.sorte(-r, r)], .18, [1.15, .8, .85], 1); return this; }
+  palanque([x, y, z]: Trio, w = 1.8, c: string = TINTA.madeiraClara, pano?: string) { this.bloco(c, [x, y, z], [w, .42, .9]); if (pano) this.bloco(pano, [x, y, z + .46], [w, .42, .02]); this.bloco(TINTA.madeira, [x, y + .42, z + .3], [.3, .34, .16]); return this; }
+  microfone([x, y, z]: Trio, h = .8) { this.cilindro(TINTA.ferro, [x, y, z], .12, .03); this.viga(TINTA.ferro, [x, y, z], [x, y + h, z], .015); this.esfera(TINTA.preto, [x, y + h + .05, z], .06); return this; }
+  radio([x, y, z]: Trio, esc = 1, rot = 0) { return this.em([x, y, z], () => { this.bloco('#8a5a35', [0, 0, 0], [1.1, .8, .45]); this.cilindro('#8a5a35', [0, .58, 0], .55, .45, .55, 20, [Math.PI / 2, 0, 0]); this.cilindro('#d9c08e', [-.18, .3, .22], .24, .04, .24, 16, [Math.PI / 2, 0, 0]); this.janela([.28, .4, .235], .34, .14); for (const i of [.18, .38]) this.cilindro('#3b2c20', [i, .17, .22], .05, .06, .05, 8, [Math.PI / 2, 0, 0]); for (let i = 0; i < 3; i++) this.vivo(() => this.anel('#e3b35f', [0, 0, 0], .32, .018, [0, 0, 0]), (g, t) => { const u = (t * .45 + i / 3) % 1; g.position.set(-.18, .6, .3 + u * 1.1); g.scale.setScalar(.7 + u * 1.6); g.visible = u < .92; }); }, rot, esc); }
+  tv([x, y, z]: Trio, esc = 1, rot = 0) { return this.em([x, y, z], () => { this.bloco('#7d5636', [0, .25, 0], [1.2, .9, .6]); this.janela([-.12, .38, .31], .8, .62, 0, '#9fd0d8'); for (const s of [-.45, .45]) this.viga(TINTA.madeira, [s, .28, 0], [s * 1.15, 0, .1], .03); for (const s of [-1, 1]) this.viga(TINTA.aco, [0, 1.15, 0], [s * .35, 1.75, 0], .014); }, rot, esc); }
+  urna([x, y, z]: Trio, esc = 1, c = '#7d5636') { return this.em([x, y, z], () => { this.bloco(c, [0, 0, 0], [.9, .8, .7]); this.bloco(TINTA.preto, [0, .8, 0], [.42, .015, .05]); this.vivo(() => this.bloco(TINTA.papel, [0, 0, 0], [.34, .3, .015]), (g, t) => { const u = (t * .3) % 1; g.position.set(0, 1.35 - u * .8, 0); g.visible = u < .85; }); }, 0, esc); }
+  balanca([x, y, z]: Trio, peso = .25, esc = 1) { return this.em([x, y, z], () => { this.cilindro(TINTA.ouro, [0, 0, 0], .3, .08); this.cilindro(TINTA.ouro, [0, 0, 0], .04, 1.7); this.vivo(() => { this.viga(TINTA.ouro, [-.9, 0, 0], [.9, 0, 0], .03); }, (g, t, p) => { g.position.y = 1.65; g.rotation.z = -peso * suave(p * 1.4) + Math.sin(t) * .02; }); for (const s of [-1, 1]) this.vivo(() => { this.viga('#9b7a35', [0, 0, 0], [-.22, -.55, 0], .01); this.viga('#9b7a35', [0, 0, 0], [.22, -.55, 0], .01); this.cilindro(TINTA.ouro, [0, -.6, 0], .16, .06, .27, 14); }, (g, t, p) => { const a = -peso * suave(p * 1.4) + Math.sin(t) * .02; g.position.set(s * .9 * Math.cos(a), 1.65 + s * .9 * Math.sin(a), 0); }); }, 0, esc); }
+  engrenagem(c: string, pos: Trio, r = .7, vel = .5, dentes = 10) { return this.girar(() => { this.anel(c, [0, 0, 0], r * .78, r * .14, [0, 0, 0]); for (let i = 0; i < dentes; i++) { const a = i / dentes * 6.283; this.bloco(c, [Math.cos(a) * r, Math.sin(a) * r - r * .1, 0], [r * .22, r * .2, r * .24], [0, 0, a]); } for (let i = 0; i < 3; i++) { const a = i / 3 * 3.1416; this.viga(c, [-Math.cos(a) * r * .75, -Math.sin(a) * r * .75, 0], [Math.cos(a) * r * .75, Math.sin(a) * r * .75, 0], r * .07); } }, pos, vel, 'z'); }
+  globo([x, y, z]: Trio, r = 1, vel = .25) { this.cilindro(TINTA.madeira, [x, y, z], r * .5, .08); this.viga(TINTA.madeira, [x, y, z], [x, y + r * .4, z], .05); this.anel(TINTA.ouro, [x, y + r * 1.4, z], r * 1.1, .03, [0, 0, .4]); return this.girar(() => { this.esfera('#4d8ba0', [0, 0, 0], r, [1, 1, 1], 3); for (const [lon, lat, s] of [[-100, 45, .5], [-60, -15, .42], [15, 5, .46], [20, 50, .32], [90, 45, .6], [135, -25, .3]] as const) { const a = lon * grau, b = lat * grau; this.esfera('#8fa863', [Math.cos(b) * Math.sin(a) * r * .9, Math.sin(b) * r * .9, Math.cos(b) * Math.cos(a) * r * .9], r * s * .62, [1, 1, 1], 1); } }, [x, y + r * 1.4, z], vel); }
+  /** Colunas de um gráfico no chão, que sobem com o ato. Só com número do capítulo. */
+  colunas(c: readonly string[], alturas: readonly number[], [x, z]: readonly [number, number], passo = .8, de = .1) { alturas.forEach((h, i) => this.em([x + (i - (alturas.length - 1) / 2) * passo, 0, z], () => this.surgir(() => this.bloco(c[i % c.length], [0, 0, 0], [passo * .6, h, passo * .6]), de + i * .1, de + .35 + i * .1))); return this; }
+  /** Placa com palavra escrita na própria cena (jornal, lei, data). */
+  placa(texto: string, [x, y, z]: Trio, o: { w?: number; h?: number; rot?: number; fundo?: string; tinta?: string; pes?: boolean; inclinar?: number } = {}) {
+    const w = o.w ?? 1.6, h = o.h ?? .6;
+    this.em([x, y, z], () => {
+      this.bloco(o.fundo ?? TINTA.papel, [0, 0, 0], [w, h, .06], [o.inclinar ?? 0, 0, 0]); if (o.pes) for (const s of [-w * .36, w * .36]) this.cilindro(TINTA.madeira, [s, -y, -.02], .035, y + .05);
+      if (typeof document === 'undefined') return;
+      const cv = document.createElement('canvas'), g = cv.getContext('2d'); if (!g) return;
+      cv.width = 512; cv.height = Math.max(64, Math.round(512 * h / w)); const linhas = texto.split('\n'); let tam = cv.height / linhas.length * .66;
+      const fonte = () => { g.font = `600 ${tam}px Newsreader, Georgia, serif`; }; fonte(); while (tam > 14 && linhas.some(l => g.measureText(l).width > 470)) { tam -= 2; fonte(); }
+      g.fillStyle = o.tinta ?? '#3a2a20'; g.textAlign = 'center'; g.textBaseline = 'middle'; linhas.forEach((l, i) => g.fillText(l, 256, cv.height * (i + .5) / linhas.length));
+      const tx = new THREE.CanvasTexture(cv); tx.colorSpace = THREE.SRGBColorSpace; tx.anisotropy = 4;
+      const m = new THREE.Mesh(new THREE.PlaneGeometry(w, h), new THREE.MeshBasicMaterial({ map: tx, transparent: true })); m.position.set(0, h / 2, .035); m.rotation.x = o.inclinar ?? 0;
+      const b = new THREE.Group(); b.applyMatrix4(this.topo); b.add(m); this.pai.add(b);
+    }, o.rot ?? 0);
+    return this;
+  }
+
+  // ---- Transporte. Todos apontam para +x, o sentido de `percurso`.
+  caravela(esc = 1, cruz: string | null = '#a8332c') {
+    return this.em([0, 0, 0], () => {
+      const casco: [number, number][] = [[-.95, .55], [-.85, .12], [-.55, 0], [.6, 0], [1.02, .5], [.5, .36], [-.4, .36], [-.5, .62]];
+      this.chapa('#6f4629', casco, [0, 0, 0], 0, .5); this.chapa('#8c5d38', [[-.95, .55], [-.5, .62], [-.42, .8], [-.98, .8]], [0, 0, 0], 0, .46); this.bloco('#b98d5c', [0, .34, 0], [1, .03, .42]);
+      for (const [mx, h, w] of [[.42, 1.35, .62], [-.12, 1.6, .74], [-.66, 1.25, .5]] as const) { this.cilindro('#5a3c26', [mx, .3, 0], .028, h, .02, 6); this.em([mx + .05, .62, 0], () => { this.bloco('#f2e6cc', [0, 0, 0], [.03, h * .58, w]); this.bloco('#f2e6cc', [.03, h * .09, 0], [.03, h * .4, w * .84]); if (cruz) { this.bloco(cruz, [.05, h * .1, 0], [.02, h * .38, .07]); this.bloco(cruz, [.05, h * .26, 0], [.02, .07, w * .5]); } }); }
+      this.viga('#5a3c26', [.9, .45, 0], [1.4, .78, 0], .025); this.bloco('#a8332c', [-.12, 1.9, 0], [.02, .09, .2]);
+    }, 0, esc);
+  }
+  vapor(esc = 1, c = '#3d4348') { return this.em([0, 0, 0], () => { this.chapa(c, [[-1.4, .45], [-1.25, 0], [1.1, 0], [1.5, .5], [-1.4, .5]], [0, 0, 0], 0, .55); this.bloco('#a8332c', [-.05, 0, 0], [2.3, .07, .56]); this.bloco('#e8dcc4', [-.1, .5, 0], [1.6, .22, .42]); this.bloco('#e8dcc4', [.25, .72, 0], [.6, .2, .36]); for (const i of [-.5, -.05]) { this.cilindro('#8c2f3b', [i, .7, 0], .1, .55, .1, 10); this.cilindro(TINTA.preto, [i, 1.2, 0], .105, .08, .105, 10); } this.fumaca([-.5, 1.4, 0], '#7a746e', .7, 4); }, 0, esc); }
+  encouracado(esc = 1) { return this.em([0, 0, 0], () => { const c = '#7c868c'; this.chapa('#5e686e', [[-1.7, .34], [-1.55, 0], [1.4, 0], [1.9, .42], [-1.7, .38]], [0, 0, 0], 0, .55); this.bloco(c, [-.1, .38, 0], [1.3, .24, .4]); this.bloco(c, [.1, .62, 0], [.4, .5, .3]); this.cilindro(TINTA.ferro, [-.45, .6, 0], .11, .55); for (const [i, s] of [[1, 1], [-1.15, -1]] as const) { this.cilindro(c, [i, .38, 0], .22, .16); for (const j of [-.07, .07]) this.viga(TINTA.ferro, [i, .5, j], [i + s * .55, .56, j], .028); } }, 0, esc); }
+  canoa(esc = 1, c: string = TINTA.madeira, remadores = 2, o: Pessoa = {}) { return this.em([0, 0, 0], () => { this.chapa(c, [[-.8, .2], [-.6, 0], [.6, 0], [.85, .22], [.6, .13], [-.6, .13]], [0, 0, 0], 0, .26); for (let i = 0; i < remadores; i++) { const x = (i - (remadores - 1) / 2) * .42; this.pessoa([x, .06, 0], { sentada: true, esc: .8, rot: Math.PI / 2, ...o }); this.viga(TINTA.madeiraClara, [x, .4, .1], [x - .1, 0, .34], .014); } }, 0, esc); }
+  trem(vagoes = 3, esc = 1, c = '#33383c', carga?: string) { return this.em([0, 0, 0], () => { this.bloco('#5b2f2a', [0, .12, 0], [1.1, .1, .36]); this.viga(c, [-.3, .38, 0], [.55, .38, 0], .17, 12); this.bloco('#7c2f32', [-.42, .2, 0], [.36, .52, .38]); this.bloco(c, [-.42, .72, 0], [.46, .05, .46]); this.cilindro(c, [.38, .5, 0], .055, .3, .08); this.fumaca([.38, .85, 0], '#cfc7bb', .6, 5); for (let v = 0; v <= vagoes; v++) for (const i of [-.3, .05, .38]) for (const s of [-.17, .17]) this.cilindro(TINTA.ferro, [i - v * 1.05, .1, s], .1, .04, .1, 10, [Math.PI / 2, 0, 0]); for (let v = 1; v <= vagoes; v++) { this.bloco(carga ? '#6e5138' : '#8a5a35', [-v * 1.05, .2, 0], [.92, carga ? .22 : .44, .36]); if (carga) for (let i = 0; i < 4; i++) this.esfera(carga, [-v * 1.05 - .33 + i * .22, .44, 0], .13, [1, .8, 1.1], 1); else { this.bloco('#5a3c26', [-v * 1.05, .64, 0], [.98, .05, .42]); } } }, 0, esc); }
+  trilhos(a: readonly [number, number], b: readonly [number, number]) { const l = Math.hypot(b[0] - a[0], b[1] - a[1]), n = Math.round(l / .28); return this.em([(a[0] + b[0]) / 2, 0, (a[1] + b[1]) / 2], () => { for (let i = 0; i < n; i++) this.bloco(TINTA.madeira, [(i / (n - 1) - .5) * l, 0, 0], [.09, .03, .52]); for (const s of [-.17, .17]) this.bloco(TINTA.aco, [0, .03, s], [l, .035, .03]); }, Math.atan2(-(b[1] - a[1]), b[0] - a[0])); }
+  tanque(esc = 1, c = '#66704f') { return this.em([0, 0, 0], () => { for (const s of [-.3, .3]) { this.bloco('#3e423a', [0, .02, s], [1.3, .24, .2]); for (let i = 0; i < 5; i++) this.cilindro('#5a6054', [-.48 + i * .24, .11, s + Math.sign(s) * .06], .09, .1, .09, 9, [Math.PI / 2, 0, 0]); } this.bloco(c, [0, .2, 0], [1.2, .2, .5]); this.bloco(c, [-.08, .4, 0], [.6, .2, .42]); this.viga(TINTA.ferro, [.2, .5, 0], [.98, .55, 0], .035); }, 0, esc); }
+  carro(c = '#7a2b33', esc = 1) { return this.em([0, 0, 0], () => { this.bloco(c, [0, .1, 0], [.9, .18, .4]); this.bloco(c, [-.06, .28, 0], [.46, .18, .36]); this.bloco('#9fb7bd', [-.06, .3, 0], [.38, .12, .375]); for (const i of [-.28, .28]) for (const s of [-.2, .2]) this.cilindro(TINTA.preto, [i, .06, s], .09, .05, .09, 10, [Math.PI / 2, 0, 0]); }, 0, esc); }
+  caminhao(c = '#5a6b4a', carga: string = TINTA.madeiraClara, esc = 1) { return this.em([0, 0, 0], () => { this.bloco(c, [.5, .14, 0], [.4, .44, .46]); this.bloco('#9fb7bd', [.68, .36, 0], [.05, .16, .4]); this.bloco('#4c4740', [-.1, .12, 0], [1.1, .06, .46]); this.bloco(carga, [-.2, .18, 0], [.9, .42, .48]); for (const i of [-.45, -.15, .48]) for (const s of [-.24, .24]) this.cilindro(TINTA.preto, [i, .04, s], .1, .06, .1, 10, [Math.PI / 2, 0, 0]); }, 0, esc); }
+  carroca(carga = '#c9b38a', esc = 1) { return this.em([0, 0, 0], () => { this.bloco(TINTA.madeiraClara, [-.3, .26, 0], [.9, .07, .5]); for (const s of [-.24, .24]) this.bloco(TINTA.madeira, [-.3, .3, s], [.9, .14, .03]); this.anel(TINTA.madeira, [-.3, .21, .3], .19, .03, [0, 0, 0]); this.anel(TINTA.madeira, [-.3, .21, -.3], .19, .03, [0, 0, 0]); for (let i = 0; i < 4; i++) this.esfera(carga, [-.6 + i * .2, .42, i % 2 ? .1 : -.1], .15, [1, .8, 1], 1); this.em([.55, 0, 0], () => this.cavalo('#7a5638')); }, 0, esc); }
+  cavalo(c = '#6e4a30', cavaleiro?: Pessoa) { this.esfera(c, [0, .42, 0], .19, [1.5, .85, .8]); for (const i of [-.17, .17]) for (const s of [-.07, .07]) this.viga(c, [i, .36, s], [i + .02, 0, s], .03); this.viga(c, [.2, .48, 0], [.37, .74, 0], .075, 6, .06); this.viga(c, [.35, .74, 0], [.53, .66, 0], .055, 6, .04); this.viga('#33251b', [-.28, .48, 0], [-.4, .2, 0], .03); if (cavaleiro) this.pessoa([0, .47, 0], { ...cavaleiro, sentada: true, rot: Math.PI / 2 }); return this; }
+  camelo(c = '#c29a62') { this.esfera(c, [0, .55, 0], .2, [1.45, .85, .8]); this.esfera(c, [0, .74, 0], .12, [1, 1.1, .8]); for (const i of [-.2, .2]) for (const s of [-.07, .07]) this.viga(c, [i, .5, s], [i, 0, s], .027); this.viga(c, [.24, .55, 0], [.44, .9, 0], .05); this.viga(c, [.42, .9, 0], [.58, .87, 0], .045); this.bloco('#a8433a', [0, .6, 0], [.24, .1, .36]); return this; }
+  boi(c = '#e6dccb') { this.esfera(c, [0, .36, 0], .2, [1.55, .9, .85]); for (const i of [-.2, .2]) for (const s of [-.08, .08]) this.viga(c, [i, .3, s], [i, 0, s], .035); this.esfera(c, [.36, .44, 0], .11, [1.2, 1, .9]); for (const s of [-1, 1]) this.viga('#efe7d5', [.36, .52, s * .06], [.42, .64, s * .16], .018); return this; }
+  aviao(esc = 1, c = '#8a939b', biplano = false) { return this.em([0, 0, 0], () => { this.viga(c, [-.8, 0, 0], [.7, 0, 0], .07, 8, .13); this.bloco(c, [.15, -.02, 0], [.36, .035, 2]); if (biplano) { this.bloco(c, [.15, .36, 0], [.36, .035, 2]); for (const s of [-.7, .7]) this.viga(TINTA.madeira, [.15, 0, s], [.15, .37, s], .018); } this.bloco(c, [-.72, .02, 0], [.22, .03, .7]); this.bloco(c, [-.74, .02, 0], [.24, .3, .035]); this.girar(() => { this.bloco('#4a3322', [0, -.32, 0], [.02, .64, .07]); }, [.74, 0, 0], 22, 'x'); }, 0, esc); }
+  helicoptero(esc = 1, c = '#5f6b4c') { return this.em([0, 0, 0], () => { this.esfera(c, [.1, 0, 0], .26, [1.5, 1, .9]); this.viga(c, [-.2, .05, 0], [-1.1, .14, 0], .07, 6, .03); this.bloco('#9fb7bd', [.36, 0, 0], [.16, .18, .3]); this.girar(() => { this.bloco('#3b3d3a', [0, 0, 0], [2.1, .02, .08]); this.bloco('#3b3d3a', [0, 0, 0], [.08, .02, 2.1]); }, [.05, .32, 0], 18); for (const s of [-.18, .18]) this.viga(TINTA.ferro, [-.25, -.3, s], [.4, -.3, s], .018); }, 0, esc); }
+  foguete(esc = 1, listras = '#a8332c') { return this.em([0, 0, 0], () => { this.cilindro('#efe9dc', [0, .25, 0], .24, 1.7, .22, 14); this.cilindro(listras, [0, .8, 0], .245, .14, .24, 14); this.cone(listras, [0, 1.95, 0], .22, .6, 14); for (let i = 0; i < 4; i++) { const a = i / 4 * 6.283; this.bloco(listras, [Math.cos(a) * .28, .1, Math.sin(a) * .28], [.26, .42, .04], [0, -a, 0]); } }, 0, esc); }
+  missil(esc = 1, c = '#6b7352') { return this.em([0, 0, 0], () => { this.cilindro(c, [0, 0, 0], .11, 1.5, .11, 10); this.cone('#b04036', [0, 1.5, 0], .11, .36, 10); for (let i = 0; i < 4; i++) { const a = i / 4 * 6.283; this.bloco(TINTA.ferro, [Math.cos(a) * .15, 0, Math.sin(a) * .15], [.15, .22, .025], [0, -a, 0]); } }, 0, esc); }
+  satelite(esc = 1) { return this.em([0, 0, 0], () => { this.esfera('#cfd5d8', [0, 0, 0], .3, [1, 1, 1], 2); for (const [a, b] of [[1, 1], [1, -1], [-1, 1], [-1, -1]]) this.viga('#aeb6ba', [-.1, a * .1, b * .1], [-1.3, a * .5, b * .5], .014); }, 0, esc); }
+
+  // ---- Mapa em relevo, com a costa real (Natural Earth, domínio público).
+  /** Guarda o recorte do último `mapa` para `geo` converter longitude e latitude. */
+  private recorte = { o: -180, s: -60, fx: 1, fz: 1, cx: 0, cz: 0 };
+  /**
+   * Relevo do recorte pedido. As fronteiras são as de hoje: serve para situar
+   * regiões, não para afirmar limites de outra época. Quando um ato pinta
+   * países, o rótulo dele diz a que se refere.
+   */
+  mapa(o: { oeste: number; leste: number; sul: number; norte: number; largura?: number; terra?: string; destaque?: readonly { paises: readonly string[]; cor: string; alto?: number }[] }) {
+    const L = o.largura ?? 12, cosm = Math.cos((o.sul + o.norte) / 2 * grau), gx = o.leste - o.oeste, gz = o.norte - o.sul;
+    const fx = L / gx, fz = fx / Math.max(.45, cosm); this.recorte = { o: o.oeste, s: o.norte, fx, fz, cx: L / 2, cz: gz * fz / 2 };
+    this.bloco('#6f4d32', [0, -.42, 0], [L + .7, .3, gz * fz + .7]); this.bloco('#3f7488', [0, -.13, 0], [L + .3, .13, gz * fz + .3]);
+    const dados = mundo as Record<string, number[][]>;
+    const onde = new Map<string, { cor: string; alto?: number }>(); for (const d of o.destaque ?? []) for (const p of d.paises) { if (!dados[p]) throw new Error(`País fora do mapa: ${p}`); onde.set(p, d); }
+    for (const [nome, aneis] of Object.entries(dados)) {
+      const d = onde.get(nome);
+      for (const anel of aneis) {
+        const pts: [number, number][] = []; for (let i = 0; i < anel.length; i += 2) pts.push([anel[i], anel[i + 1]]);
+        const corte = recortar(pts, o.oeste, o.leste, o.sul, o.norte); if (corte.length < 3) continue;
+        const g = new THREE.ExtrudeGeometry(new THREE.Shape(corte.map(([a, b]) => { const [x, , z] = this.geo(a, b); return new THREE.Vector2(x, -z); })), { depth: d ? d.alto ?? .22 : .1, bevelEnabled: false });
+        g.rotateX(-Math.PI / 2); this.por(g, d?.cor ?? o.terra ?? '#d6c39a', [0, 0, 0]);
+      }
+    }
+    return this;
+  }
+  /** Ponto da cena para uma longitude e latitude do último `mapa`. */
+  geo(lon: number, lat: number, y = .12): Trio { const r = this.recorte; return [(lon - r.o) * r.fx - r.cx, y, (r.s - lat) * r.fz - r.cz]; }
+  alfinete(lon: number, lat: number, c: string = TINTA.vinho, h = .5) { const [x, , z] = this.geo(lon, lat); this.cilindro('#5a4a3a', [x, .08, z], .018, h, .018, 5); return this.esfera(c, [x, h + .1, z], .1); }
+
+  private fechar(g: THREE.Object3D) {
+    if (this.solido.pos.length) g.add(this.solido.malha(this.mat.solido, true));
+    if (this.luminoso.pos.length) g.add(this.luminoso.malha(this.mat.luz, false));
+    if (this.veu.pos.length) g.add(this.veu.malha(this.mat.veu, false));
+    this.tri += (this.solido.pos.length + this.luminoso.pos.length + this.veu.pos.length) / 9;
+  }
+  pronto(): CenaMontada {
+    this.fechar(this.raiz);
+    const lista = this.atualizacoes;
+    return { grupo: this.raiz, triangulos: this.tri, atualizar: (t, p) => { for (const f of lista) f(t, p); } };
+  }
+}
+
+/** Recorte de polígono pela moldura do mapa (Sutherland–Hodgman). */
+function recortar(pts: [number, number][], o: number, l: number, s: number, n: number) {
+  const lados: [number, number, 1 | -1][] = [[0, o, 1], [0, l, -1], [1, s, 1], [1, n, -1]];
+  let saida = pts;
+  for (const [eixo, lim, sinal] of lados) {
+    const ent = saida; saida = [];
+    for (let i = 0; i < ent.length; i++) {
+      const a = ent[(i + ent.length - 1) % ent.length], b = ent[i], da = (a[eixo] - lim) * sinal, db = (b[eixo] - lim) * sinal;
+      if (da >= 0 !== db >= 0) { const u = da / (da - db); saida.push([a[0] + (b[0] - a[0]) * u, a[1] + (b[1] - a[1]) * u]); }
+      if (db >= 0) saida.push(b);
+    }
+    if (!saida.length) return saida;
+  }
+  return saida;
+}
