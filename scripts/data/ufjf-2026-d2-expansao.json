@@ -1,0 +1,1009 @@
+[
+ {
+  "number": 1,
+  "topicId": "fis_eletromagnetismo",
+  "subject": "Física",
+  "chapter": "Força Magnética e Análise de Lançamentos de Cargas em um Campo Magnético Uniforme",
+  "title": "Próton em hélice na magnetosfera",
+  "concept": "A força magnética só age na parte da velocidade perpendicular ao campo. A parte paralela segue constante. Juntas, as duas fazem uma hélice.",
+  "steps": [
+   "Campo B no sentido de +y. A velocidade faz 30° com y, inclinada para a esquerda.",
+   "Decomponha v: uma parte ao longo de +y e outra no sentido de −x.",
+   "A parte em +y não sofre força e leva o próton para o norte geográfico. A parte em −x produz o giro. Está formada a trajetória “em espiral”, que em Física se chama hélice.",
+   "Sentido inicial, pela mão direita: v para a esquerda e B para cima dão força para dentro da folha. A carga é positiva, então não se inverte.",
+   "Alternativa B."
+  ],
+  "trap": "Marcar círculo (D). Ele só ocorre quando a velocidade é toda perpendicular ao campo. E, se fosse um elétron, o giro inicial seria para fora.",
+  "retrieval": [
+   "Que componente da velocidade não muda?",
+   "O que mudaria com um ângulo de 0° e com um de 90°?"
+  ],
+  "transfer": "Exercício autoral: um próton entra com velocidade paralela a B. Qual é a trajetória?",
+  "criteria": [
+   "A força é nula, pois sen 0° = 0.",
+   "Movimento retilíneo uniforme."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "A partícula incidente não sofrerá mudança em sua trajetória e irá manter seu movimento retilíneo inicial."
+   },
+   {
+    "id": "b",
+    "text": "A trajetória da partícula será em forma de espiral em direção ao polo norte geográfico e, em relação à posição mostrada na figura, a partícula irá girar inicialmente para dentro da folha."
+   },
+   {
+    "id": "c",
+    "text": "A trajetória da partícula será em forma de espiral em direção ao polo norte geográfico e, em relação à posição mostrada na figura, a partícula irá girar inicialmente para fora da folha."
+   },
+   {
+    "id": "d",
+    "text": "A trajetória da partícula será um círculo e, em relação à posição mostrada na figura, a partícula irá girar inicialmente para dentro da folha."
+   },
+   {
+    "id": "e",
+    "text": "A trajetória da partícula será um círculo e, em relação à posição mostrada na figura, a partícula irá girar inicialmente para fora da folha."
+   }
+  ],
+  "pages": [
+   3
+  ],
+  "statement": "Imagine um próton atingindo a magnetosfera com um certo ângulo, como mostrado na figura abaixo. A ampliação da região retangular destacada mostra, de uma forma simplificada, a situação na qual estamos interessados: um campo magnético uniforme, apontando no sentido positivo de y, e o vetor velocidade (v) forma um ângulo de 30° com o eixo y, à sua esquerda.\n\n[Figura: a Terra com o norte geográfico em cima e linhas de campo dos dois lados. Uma partícula vinda de fora chega ao lado direito. No quadro ampliado, as linhas de campo B são verticais, para cima; o eixo y aponta para cima e o x, para a direita. O vetor v aponta para cima e para a esquerda, a 30° da vertical.]\n\nSobre a trajetória da partícula, considerando um campo magnético uniforme, indique a opção CORRETA.",
+  "statementComplete": true
+ },
+ {
+  "number": 2,
+  "topicId": "fis_eletromagnetismo",
+  "subject": "Física",
+  "chapter": "Campo Magnético devido à Corrente em Fio Reto e Espira: Descrição Vetorial e Aplicações",
+  "title": "A bússola embaixo do fio",
+  "concept": "A corrente cria um campo em círculos ao redor do fio. Pela mão direita, polegar na corrente, os dedos mostram o sentido do campo, que é oposto em cima e embaixo do fio.",
+  "steps": [
+   "O fio está acima da bússola e a corrente vai da esquerda para a direita.",
+   "Aponte o polegar direito para a direita e veja para onde vão os dedos por baixo do fio.",
+   "Vistos de cima, os dedos que passam embaixo do fio apontam para o alto da figura, perpendicular ao fio. É a posição 1.",
+   "Como o campo da corrente é muito maior que o da Terra, a agulha se alinha praticamente só com ele.",
+   "Alternativa A."
+  ],
+  "trap": "Usar o sentido de cima do fio, que daria a posição 3. O enunciado diz que o fio está acima, logo a bússola está embaixo.",
+  "retrieval": [
+   "Por que a agulha fica perpendicular ao fio?",
+   "O que ocorreria com a corrente invertida?"
+  ],
+  "transfer": "Exercício autoral: a mesma bússola é colocada sobre o fio, com a mesma corrente. Para onde aponta?",
+  "criteria": [
+   "O campo acima do fio tem sentido contrário.",
+   "Posição 3."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "O ponteiro apontará para a posição 1."
+   },
+   {
+    "id": "b",
+    "text": "O ponteiro apontará para a posição 2."
+   },
+   {
+    "id": "c",
+    "text": "O ponteiro apontará para a posição 3."
+   },
+   {
+    "id": "d",
+    "text": "O ponteiro apontará para a posição 4."
+   },
+   {
+    "id": "e",
+    "text": "O ponteiro permanecerá na mesma posição indicada na figura."
+   }
+  ],
+  "pages": [
+   3
+  ],
+  "statement": "A figura abaixo ilustra um fio condutor posicionado acima de uma bússola, distante de alguns poucos centímetros dela. Em um primeiro momento não existe corrente passando pelo fio e o ponteiro da bússola aponta para uma posição entre os indicadores 1 e 2, como mostrado na figura, em direção ao polo norte geográfico da Terra. Em um segundo momento, uma corrente i é aplicada ao fio, com o sentido da esquerda para a direita.\n\n[Figura: o fio condutor é horizontal e passa por cima de uma bússola circular, com a corrente i para a direita. No mostrador, 1 fica no alto, 2 à direita, 3 embaixo e 4 à esquerda. A agulha aponta para o alto e a direita, entre 1 e 2.]\n\nConsiderando que o campo magnético induzido pela corrente em suas redondezas é muito maior que o campo magnético terrestre, qual será a nova orientação do ponteiro da bússola após o acionamento da corrente elétrica?",
+  "statementComplete": true
+ },
+ {
+  "number": 3,
+  "topicId": "fis_eletromagnetismo",
+  "subject": "Física",
+  "chapter": "Análise de Força Magnética em Fios Percorridos por Correntes Contínuas",
+  "title": "Por que o motor inverte a corrente",
+  "concept": "No motor simples, forças opostas nos dois lados da espira formam um binário. Para o giro não voltar atrás, a corrente é invertida quando a espira fica perpendicular ao campo; quem faz isso é o comutador.",
+  "steps": [
+   "O campo vai de N (esquerda) para S (direita). A corrente entra pelo lado A, subindo.",
+   "Aplique a mão direita no lado A: corrente para cima, campo para a direita.",
+   "A força em A aponta para dentro do papel. Em B a corrente desce, e a força é para fora. A espira começa a girar.",
+   "Depois de um quarto de volta, o plano da espira fica perpendicular ao papel e as forças só a esticam. Passando desse ponto, a mesma corrente freia o giro; por isso ela se inverte ali, a cada meia volta.",
+   "Alternativa C."
+  ],
+  "trap": "Escolher E: o sentido da força está certo, mas o momento da inversão não. Com a espira no plano do papel, o torque é máximo e inverter a corrente trocaria o sentido do giro.",
+  "retrieval": [
+   "Em que posição o torque é máximo e em qual é zero?",
+   "Que peça do motor inverte a corrente?"
+  ],
+  "transfer": "Exercício autoral: se trocarmos os polos do ímã e a corrente ao mesmo tempo, o sentido do giro muda?",
+  "criteria": [
+   "A força depende do produto de corrente e campo.",
+   "Duas inversões se cancelam: o sentido continua o mesmo."
+  ],
+  "difficulty": "hard",
+  "options": [
+   {
+    "id": "a",
+    "text": "A corrente deve ter um sentido único e a seção da espira identificada pela letra A irá se movimentar inicialmente para dentro do plano do papel."
+   },
+   {
+    "id": "b",
+    "text": "A corrente deve ter seu sentido invertido sempre que o plano da espira for perpendicular ao plano do papel e a seção da espira identificada pela letra A irá se movimentar inicialmente para fora do plano do papel."
+   },
+   {
+    "id": "c",
+    "text": "A corrente deve ter seu sentido invertido sempre que o plano da espira for perpendicular ao plano do papel e a seção da espira identificada pela letra A irá se movimentar inicialmente para dentro do plano do papel."
+   },
+   {
+    "id": "d",
+    "text": "A corrente deve ter seu sentido invertido sempre que o plano da espira estiver no plano do papel e a seção da espira identificada pela letra A irá se movimentar inicialmente para fora do plano do papel."
+   },
+   {
+    "id": "e",
+    "text": "A corrente deve ter seu sentido invertido sempre que o plano da espira estiver no plano do papel e a seção da espira identificada pela letra A irá se movimentar inicialmente para dentro do plano do papel."
+   }
+  ],
+  "pages": [
+   4
+  ],
+  "statement": "Recentemente, o carro elétrico foi inserido nos mercados mundo afora. No entanto, o princípio de funcionamento de um motor elétrico existe desde o século XIX a partir da lei de Faraday-Neumann. No Brasil, por exemplo, o primeiro bonde elétrico foi inaugurado em 1892. A figura abaixo ilustra um motor elétrico simples, que consiste em uma espira cuja área está no plano do papel e posicionada entre os polos norte (N) e sul (S) de um imã permanente, e por onde passa uma corrente i. É necessário que a espira fique girando permanentemente na mesma direção.\n\n[Figura: ímã com o polo N à esquerda e o S à direita. Entre eles há uma espira retangular, no plano do papel. O lado esquerdo da espira é o A e o direito, o B. A corrente i entra por baixo, no lado A, e sobe.]\n\nSobre as condições de funcionamento deste motor e o movimento da espira a partir da posição inicial e sentido da corrente mostrados na figura, marque a alternativa CORRETA.",
+  "statementComplete": true
+ },
+ {
+  "number": 4,
+  "topicId": "fis_fisica_moderna",
+  "subject": "Física",
+  "chapter": "Noções Básicas de Física Quântica",
+  "title": "Mais luz, mais elétrons",
+  "concept": "No efeito fotoelétrico, cada fóton interage com um elétron. A frequência decide se o elétron sai e com que energia; a intensidade decide quantos saem.",
+  "steps": [
+   "Energia máxima: E = hf − φ. A intensidade não aparece nessa conta.",
+   "Separe duas grandezas: corrente (número de elétrons) e energia de cada elétron.",
+   "Com luz de frequência suficiente, mais intensidade significa mais fótons por segundo, mais elétrons arrancados e corrente maior.",
+   "A e D põem a intensidade na energia do elétron. B tenta resolver com intensidade o que só a frequência resolve. E inverte: comprimento de onda maior é frequência menor e fóton menos energético.",
+   "Alternativa C."
+  ],
+  "trap": "Achar que luz mais forte dá elétrons mais rápidos. Há ainda um erro no enunciado: o Prêmio Nobel de Einstein foi o de 1921. O ano de 1905 é o do artigo sobre o efeito fotoelétrico.",
+  "retrieval": [
+   "Que grandeza define se o efeito ocorre?",
+   "O que acontece com a corrente se a intensidade dobrar, com a mesma frequência?"
+  ],
+  "transfer": "Exercício autoral: uma luz vermelha intensa não arranca elétrons de um metal, e uma ultravioleta fraca arranca. Explique.",
+  "criteria": [
+   "O fóton vermelho tem energia menor que a função trabalho.",
+   "O fóton ultravioleta tem frequência maior e supera esse valor."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "A energia cinética máxima adquirida pelo elétron emitido é influenciada tanto pela intensidade como pelo comprimento de onda da luz emitida."
+   },
+   {
+    "id": "b",
+    "text": "Em uma situação onde a luz incidente não gera corrente elétrica no sistema, deve-se aumentar a intensidade do feixe de luz para que o efeito fotoelétrico ocorra."
+   },
+   {
+    "id": "c",
+    "text": "Quanto maior a intensidade do feixe de luz incidente, maior a corrente medida."
+   },
+   {
+    "id": "d",
+    "text": "Quanto maior a intensidade do feixe de luz incidente, maior a energia cinética máxima adquirida pelo elétron emitido."
+   },
+   {
+    "id": "e",
+    "text": "Quanto maior o comprimento de onda da luz incidente, maior a energia cinética máxima adquirida pelo elétron emitido."
+   }
+  ],
+  "pages": [
+   4
+  ],
+  "statement": "O efeito fotoelétrico é um fenômeno quântico descoberto acidentalmente pelo físico Heinrich Hertz ao final do século XIX. A investigação deste efeito foi então complementada pelos físicos Philipp Lenard e finalizada por Albert Einstein. Einstein ganhou o Prêmio Nobel de Física em 1905 por este trabalho. Philipp Lenard construiu um sistema com duas placas metálicas submetidas a uma diferença de potencial no interior de uma ampola de vidro mantida no vácuo. Externamente, uma fonte de luz foi direcionada para uma das placas e, com um microamperímetro, a corrente elétrica circulando no sistema foi medida. A figura abaixo ilustra este sistema.\n\n[Figura: “Aparato experimental para o estudo do efeito fotoelétrico”. Em um tubo a vácuo há uma placa emissora e uma placa coletora. O feixe de uma fonte de luz atinge a emissora, e elétrons vão para a coletora. O circuito externo tem um microamperímetro e uma fonte de tensão.]\n\nEm relação ao efeito fotoelétrico, considerando o sistema descrito acima, marque a alternativa CORRETA.",
+  "statementComplete": true
+ },
+ {
+  "number": 5,
+  "topicId": "fis_fisica_moderna",
+  "subject": "Física",
+  "chapter": "Noções Básicas de Física Quântica",
+  "title": "Contração do espaço na relatividade",
+  "concept": "A relatividade restrita tem dois postulados: as leis da Física são as mesmas em todo referencial inercial e a velocidade da luz no vácuo é igual para todos. Deles saem a dilatação do tempo e a contração do comprimento.",
+  "steps": [
+   "Compare cada alternativa com os dois postulados.",
+   "A contraria o primeiro; B contraria o segundo; E ultrapassa o limite da luz.",
+   "Sobram espaço e tempo. Para quem viaja muito rápido, a distância na direção do movimento fica menor: é a contração do comprimento.",
+   "O tempo do viajante, visto por quem está em repouso, passa mais devagar, não mais rápido. D está invertida.",
+   "Alternativa C."
+  ],
+  "trap": "Trocar o sentido da dilatação do tempo. Na história dos gêmeos, quem viaja volta mais jovem, porque para ele passou menos tempo.",
+  "retrieval": [
+   "Quais são os dois postulados?",
+   "Em que direção ocorre a contração do comprimento?"
+  ],
+  "transfer": "Exercício autoral: múons criados no alto da atmosfera chegam ao solo antes de se desintegrar. Explique pelo ponto de vista do múon.",
+  "criteria": [
+   "Para ele, a espessura da atmosfera está contraída.",
+   "A distância menor cabe no seu curto tempo de vida."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "As leis da Física são diferentes em relação a dois referenciais inerciais com velocidades distintas."
+   },
+   {
+    "id": "b",
+    "text": "A velocidade da luz no vácuo varia dependendo da velocidade do observador."
+   },
+   {
+    "id": "c",
+    "text": "O espaço será menor para quem está em movimento com velocidade próxima à velocidade da luz em relação a um observador em repouso."
+   },
+   {
+    "id": "d",
+    "text": "O tempo passa mais rápido para quem está em movimento com velocidade próxima a velocidade da luz em relação a um observador em repouso."
+   },
+   {
+    "id": "e",
+    "text": "Um corpo qualquer pode se movimentar com velocidade acima da velocidade da luz no vácuo."
+   }
+  ],
+  "pages": [
+   5
+  ],
+  "statement": "As leis de Newton (1643-1727) fornecem descrição precisa e útil para situações de corpos que viajam com velocidades relacionadas ao nosso cotidiano, como, por exemplo, em velocidades de meios de transporte terrestre. No entanto, conforme a velocidade de um corpo se aproxima da velocidade da luz, essas leis começam a falhar e necessitamos usar a teoria da relatividade de Einstein (1879-1955).\n\nCom base na teoria da relatividade de Einstein, selecione a alternativa CORRETA.",
+  "statementComplete": true
+ },
+ {
+  "number": 6,
+  "topicId": "qui_cinetica",
+  "subject": "Química",
+  "chapter": "Cinética Química",
+  "title": "O que acelera o comprimido efervescente",
+  "concept": "A reação fica mais rápida quando há mais colisões eficazes por segundo. Temperatura, superfície de contato e concentração aumentam essas colisões.",
+  "steps": [
+   "Os estudantes variaram temperatura, volume de vinagre e forma do comprimido.",
+   "Para cada fator, pergunte o que ele faz com as colisões.",
+   "Mais quente: partículas mais rápidas e mais energéticas. Triturado: mais área exposta. Os dois aumentam as colisões e a velocidade.",
+   "A inverte o efeito da temperatura. C nega o da concentração. D fala de massa total, que muda a quantidade de gás formado, mas não é o fator que explica a rapidez. E troca o comprimido inteiro pelo triturado.",
+   "Alternativa B."
+  ],
+  "trap": "Confundir quanto se forma com quão rápido se forma. Dois comprimidos produzem mais gás, mas isso não é, por si, o que se pergunta.",
+  "retrieval": [
+   "Por que o pó reage mais rápido que o inteiro?",
+   "O que a temperatura muda, além do número de colisões?"
+  ],
+  "transfer": "Exercício autoral: por que lascas de lenha pegam fogo mais depressa que uma tora?",
+  "criteria": [
+   "Têm maior superfície de contato com o oxigênio.",
+   "Há mais colisões por segundo."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "A elevação da temperatura diminuiu a frequência das colisões entre reagentes e diminuiu a velocidade da reação."
+   },
+   {
+    "id": "b",
+    "text": "A elevação da temperatura e da superfície de contato aumentou as colisões e aumentou a velocidade da reação."
+   },
+   {
+    "id": "c",
+    "text": "A variação da concentração do vinagre não afetou a velocidade da reação."
+   },
+   {
+    "id": "d",
+    "text": "O aumento da massa total dos reagentes alterou a velocidade da reação."
+   },
+   {
+    "id": "e",
+    "text": "O uso de comprimido inteiro acelerou a velocidade da reação por aumentar a superfície de contato em comparação com o comprimido triturado."
+   }
+  ],
+  "pages": [
+   5
+  ],
+  "statement": "Durante uma investigação experimental, estudantes compararam a velocidade de reação entre comprimidos efervescentes, água e vinagre. Para isso, repetiram a reação variando o volume de vinagre, a temperatura da água e os comprimidos inteiros e triturados.\n\nQual alternativa descreve CORRETAMENTE os fatores que influenciaram a velocidade da reação observada pelos estudantes?",
+  "statementComplete": true
+ },
+ {
+  "number": 7,
+  "topicId": "qui_oxirreducao",
+  "subject": "Química",
+  "chapter": "Processos de Oxirredução",
+  "title": "Equação redox balanceada",
+  "concept": "Uma equação redox precisa passar por três testes: mesmo número de átomos, mesma carga total e fórmulas que existem. Se há oxidação, há redução.",
+  "steps": [
+   "O metal perde elétrons e vira íon.",
+   "Teste cada alternativa: átomos, cargas e fórmulas.",
+   "C: Fe + Cu²⁺ → Fe²⁺ + Cu. Um átomo de cada lado, carga +2 dos dois lados. O ferro perde 2 elétrons e o cobre ganha 2.",
+   "A: 4 oxigênios à esquerda e 2 à direita. B: 2 ferros viram 6. D: aparece oxigênio só nos produtos. E: 2 cloros viram 1, e o sal correto é ZnCl₂.",
+   "Alternativa C."
+  ],
+  "trap": "Marcar A ou B porque ferrugem lembra oxigênio. A pergunta não é qual equação descreve a ferrugem, e sim qual está balanceada.",
+  "retrieval": [
+   "Quem é o agente oxidante na alternativa C?",
+   "Como a carga ajuda a conferir uma equação iônica?"
+  ],
+  "transfer": "Exercício autoral: balanceie Aℓ + Cu²⁺ → Aℓ³⁺ + Cu.",
+  "criteria": [
+   "O alumínio perde 3 elétrons e o cobre ganha 2; o mínimo comum é 6.",
+   "2 Aℓ + 3 Cu²⁺ → 2 Aℓ³⁺ + 3 Cu."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "Fe(s) + 2 O₂(g) → FeO₂(s)"
+   },
+   {
+    "id": "b",
+    "text": "2 Fe(s) + 3 O₂(g) → 2 Fe₃O₄(s)"
+   },
+   {
+    "id": "c",
+    "text": "Fe(s) + Cu²⁺(aq) → Fe²⁺(aq) + Cu(s)"
+   },
+   {
+    "id": "d",
+    "text": "Cu(s) + 2 H⁺(aq) → Cu²⁺(aq) + H₂O(ℓ)"
+   },
+   {
+    "id": "e",
+    "text": "Zn(s) + Cℓ₂(g) → ZnCℓ(s)"
+   }
+  ],
+  "pages": [
+   5
+  ],
+  "statement": "Durante a manutenção de estruturas metálicas expostas à umidade, uma equipe técnica observou a formação de oxidação em suas superfícies. Esse processo ocorre por uma reação de oxirredução, em que o metal doa elétrons ao reagir com espécies oxidantes, sendo convertido em íons.\n\nQual equação a seguir representa CORRETAMENTE uma reação de oxirredução balanceada?",
+  "statementComplete": true
+ },
+ {
+  "number": 8,
+  "topicId": "qui_equilibrio",
+  "subject": "Química",
+  "chapter": "Deslocamento de Equilíbrio",
+  "title": "Catalisador não desloca equilíbrio",
+  "concept": "O catalisador abre um caminho com energia de ativação menor para a ida e para a volta. O equilíbrio chega antes, mas no mesmo ponto.",
+  "steps": [
+   "A síntese da amônia é reversível e tem ΔH < 0.",
+   "Separe duas perguntas: quão rápido e até onde.",
+   "O catalisador só responde à primeira. Ele acelera as duas reações na mesma proporção, sem mudar a constante de equilíbrio.",
+   "A diz que a inversa é retardada. C diz que o catalisador consome reagentes. D e E prometem mais produto, e isso depende de pressão, temperatura ou concentração.",
+   "Alternativa B."
+  ],
+  "trap": "Pensar que mais rápido significa mais rendimento. Na indústria, o rendimento vem da pressão alta e da retirada da amônia; o ferro só apressa.",
+  "retrieval": [
+   "O que o catalisador muda no gráfico de energia?",
+   "Que mudança de pressão favorece a amônia?"
+  ],
+  "transfer": "Exercício autoral: em N₂ + 3 H₂ ⇌ 2 NH₃, o que faz um aumento de temperatura com o rendimento?",
+  "criteria": [
+   "A reação direta é exotérmica, então o equilíbrio se desloca para os reagentes.",
+   "O rendimento cai, embora a velocidade aumente."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "acelera a reação direta e retarda a reação inversa, favorecendo a formação de produtos."
+   },
+   {
+    "id": "b",
+    "text": "aumenta a velocidade de ambas as reações (direta e inversa), sem alterar a posição do equilíbrio."
+   },
+   {
+    "id": "c",
+    "text": "consome parte dos reagentes, promovendo um novo equilíbrio mais favorável aos produtos."
+   },
+   {
+    "id": "d",
+    "text": "desloca o equilíbrio químico para o lado que libera calor, aumentando o rendimento da reação."
+   },
+   {
+    "id": "e",
+    "text": "diminui a energia dos reagentes e, por isso, aumenta a formação dos produtos."
+   }
+  ],
+  "pages": [
+   6
+  ],
+  "statement": "Durante a síntese da amônia pelo processo de Haber-Bosch, utiliza-se um catalisador metálico para acelerar a reação entre nitrogênio e hidrogênio.\n\nN₂(g) + 3 H₂(g) ⇌ 2 NH₃(g)   ΔH < 0\n\nConsiderando as teorias sobre equilíbrio químico, é CORRETO afirmar que o catalisador",
+  "statementComplete": true
+ },
+ {
+  "number": 9,
+  "topicId": "qui_polaridade_geometria",
+  "subject": "Química",
+  "chapter": "Ligações Químicas e Alotropia",
+  "title": "O boro e a exceção ao octeto",
+  "concept": "O boro tem 3 elétrons de valência. Fazendo três ligações covalentes, fica com 6 elétrons ao redor, não 8. É uma exceção à regra do octeto.",
+  "steps": [
+   "Na fórmula, o B aparece com três pares de elétrons, um com cada F.",
+   "Conte os elétrons ao redor de cada átomo.",
+   "Cada F tem 8: três pares isolados e um compartilhado. O B tem 6. Ele não obedece ao octeto.",
+   "A e E dizem que obedece. C chama a ligação de iônica, mas os elétrons são compartilhados. D esquece a geometria: a molécula é trigonal plana e as três polaridades se anulam.",
+   "Alternativa B."
+  ],
+  "trap": "Concluir que a molécula é polar porque cada ligação B–F é. Polaridade da molécula depende também da simetria.",
+  "retrieval": [
+   "Quantos elétrons há ao redor do boro no BF₃?",
+   "Por que ligações polares podem formar molécula apolar?"
+  ],
+  "transfer": "Exercício autoral: NH₃ e BF₃ têm três ligações. Por que só o NH₃ é polar?",
+  "criteria": [
+   "O nitrogênio tem um par isolado, e a molécula é piramidal.",
+   "No BF₃, plano e simétrico, os vetores se cancelam."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "A fórmula eletrônica do BF₃ mostra que o B e o F alcançam a estabilidade, como os gases nobres, completando a camada de valência."
+   },
+   {
+    "id": "b",
+    "text": "A fórmula eletrônica de Lewis mostra que o boro não obedece à regra do octeto no BF₃."
+   },
+   {
+    "id": "c",
+    "text": "A ligação química, representada na fórmula eletrônica do BF₃, é a iônica, uma vez que o Flúor é o átomo mais eletronegativo."
+   },
+   {
+    "id": "d",
+    "text": "O alto valor de eletronegatividade do flúor gera uma polaridade na molécula BF₃, tornando-a polar."
+   },
+   {
+    "id": "e",
+    "text": "Os átomos de boro e flúor, para se ligarem, seguem a regra do octeto, pois, se não a seguissem, a ligação não se manteria."
+   }
+  ],
+  "pages": [
+   6
+  ],
+  "statement": "Analise a fórmula eletrônica de Lewis do BF₃ e assinale a alternativa CORRETA.\n\n[Fórmula: o B fica no centro. Há um F em cima, um à esquerda e um à direita. Entre o B e cada F há um par de elétrons, e cada F tem ainda três pares ao redor.]",
+  "statementComplete": true
+ },
+ {
+  "number": 10,
+  "topicId": "qui_organica_fundamentos",
+  "subject": "Química",
+  "chapter": "Isomeria",
+  "title": "A luz que vira a molécula do retinal",
+  "concept": "Isômeros geométricos têm os mesmos átomos e as mesmas ligações, mas arranjo espacial diferente em torno de uma dupla, que não gira livremente. Por isso têm propriedades físicas diferentes.",
+  "steps": [
+   "Cis e trans são nomes de posição em relação à dupla ligação.",
+   "Pergunte o que mudou: a fórmula, a posição da dupla ou o lado dos grupos?",
+   "Só mudou o lado dos grupos. É isomeria geométrica, e pontos de fusão e solubilidade, por exemplo, mudam.",
+   "B troca por isomeria óptica, que depende de quiralidade. C diz que a dupla mudou de lugar. D descreve o cis, com grupos do mesmo lado. E nega a mudança espacial, que é justamente o que a luz provoca.",
+   "Alternativa A."
+  ],
+  "trap": "Marcar B pela presença de luz. Óptica, em isomeria, se refere ao desvio da luz polarizada, não a uma reação provocada por luz.",
+  "retrieval": [
+   "Por que a dupla ligação permite cis e trans?",
+   "O que muda no espaço quando o cis vira trans?"
+  ],
+  "transfer": "Exercício autoral: o but-2-eno e o but-1-eno são isômeros geométricos entre si?",
+  "criteria": [
+   "Não: a dupla está em posições diferentes, então são isômeros de posição.",
+   "O but-2-eno sozinho tem as formas cis e trans."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "A substância cis retinal é um isômero geométrico da trans retinal e elas possuem propriedades físicas diferentes."
+   },
+   {
+    "id": "b",
+    "text": "A substância cis retinal é um isômero óptico da trans retinal, já que a luz interfere na posição dos átomos na cadeia."
+   },
+   {
+    "id": "c",
+    "text": "A substância cis retinal se converte em seu isômero trans retinal porque as ligações duplas mudaram de posição na cadeia."
+   },
+   {
+    "id": "d",
+    "text": "A substância trans retinal apresenta o substituinte no mesmo lado do eixo traçado ao longo das ligações duplas."
+   },
+   {
+    "id": "e",
+    "text": "A substância trans retinal é produzida a partir da incidência de luz, sem que haja modificação da posição no espaço dos substituintes presentes nos carbonos da dupla ligação. Geografia - Objetivas"
+   }
+  ],
+  "pages": [
+   6
+  ],
+  "statement": "Na retina, uma camada que fica na parte posterior do olho, existem células fotorreceptoras contendo uma substância chamada cis retinal. Ao incidir a luz ocorre a transformação de cis retinal em trans retinal, gerando um impulso elétrico, que é enviado ao cérebro, possibilitando a interpretação do que é visto.\n\nSobre as substâncias cis-retinal e trans-retinal, assinale a alternativa CORRETA.",
+  "statementComplete": true
+ },
+ {
+  "number": 11,
+  "topicId": "geo_globalizacao_economica",
+  "subject": "Geografia",
+  "chapter": "Unilateralismo e Multilateralismo",
+  "title": "Quem pesa mais nas decisões da ONU",
+  "concept": "Organizações internacionais são formadas por Estados soberanos. Dependem da vontade, do dinheiro e do voto deles, e nem todos têm o mesmo peso.",
+  "steps": [
+   "A charge põe a ONU como um joão-bobo, empurrado por soldados: ela balança, mas não consegue detê-los.",
+   "Procure a alternativa que descreve um desafio real, sem palavras absolutas.",
+   "Alguns países pesam mais nas decisões. No Conselho de Segurança, cinco membros permanentes têm poder de veto. Isso dificulta uma representação justa.",
+   "A e B dão às organizações um poder que elas não têm. C nega a influência das diferenças entre países. D ignora que o orçamento vem das contribuições dos membros.",
+   "Alternativa E."
+  ],
+  "trap": "Imaginar a ONU como um governo mundial. Ela negocia; resoluções obrigatórias dependem do Conselho de Segurança e podem ser vetadas.",
+  "retrieval": [
+   "Quais países têm poder de veto?",
+   "Por que atrasos nas contribuições enfraquecem a ONU?"
+  ],
+  "transfer": "Exercício autoral: dê um argumento a favor e um contra a ampliação do Conselho de Segurança.",
+  "criteria": [
+   "A favor: representaria melhor o mundo atual, com África e América Latina.",
+   "Contra: mais vetos ou interesses poderiam travar as decisões."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "As organizações internacionais têm total autonomia para agir sem precisar negociar com os países membros."
+   },
+   {
+    "id": "b",
+    "text": "As organizações internacionais possuem poder legal e podem impor suas decisões a todos os países membros."
+   },
+   {
+    "id": "c",
+    "text": "As diferenças de prioridades políticas, econômicas e sociais entre os Estados não influenciam a atuação das organizações internacionais."
+   },
+   {
+    "id": "d",
+    "text": "Como as organizações internacionais são totalmente independentes dos países, não enfrentam problemas financeiros para manterem suas atividades."
+   },
+   {
+    "id": "e",
+    "text": "Alguns países-membros têm mais influência do que outros nas decisões tomadas pelas organizações internacionais, dificultando a representação justa de todos."
+   }
+  ],
+  "pages": [
+   7
+  ],
+  "statement": "Observe a charge abaixo.\n\n[Charge: um boneco joão-bobo, daqueles que balançam e voltam ao lugar, traz na barriga o emblema da ONU. De cada lado há um soldado armado e com ar de deboche; um deles o empurra. O boneco balança e sorri sem graça.]\n\nA charge acima utiliza o humor irônico para destacar os desafios enfrentados por organizações internacionais, como a ONU, na promoção da cooperação entre países. No cenário global, essas instituições são formadas por diversos Estados que buscam atuar juntos para enfrentar problemas comuns e influenciar decisões que impactam os países, especialmente em questões que ultrapassam suas fronteiras nacionais.\n\nAssinale a alternativa CORRETA que apresenta um dos principais desafios enfrentados pelas organizações internacionais.",
+  "statementComplete": true
+ },
+ {
+  "number": 12,
+  "topicId": "geo_geopolitica_regional",
+  "subject": "Geografia",
+  "chapter": "Geografia do Oriente Médio",
+  "title": "Por que Ormuz é uma arma",
+  "concept": "Um estreito vira instrumento de poder quando muito comércio depende dele e há poucas rotas alternativas. Ormuz liga o Golfo Pérsico ao Golfo de Omã.",
+  "steps": [
+   "O texto diz que o Irã ameaça fechar o estreito como retaliação.",
+   "Pergunte o que passa por ali que o mundo sentiria falta.",
+   "Passa perto de um quinto do petróleo consumido no mundo, vindo de países como Arábia Saudita, Iraque, Kuwait e Emirados. Fechá-lo elevaria os preços globais.",
+   "A, C e D não explicam o peso econômico. E confunde lugar de passagem com lugar de extração.",
+   "Alternativa B."
+  ],
+  "trap": "Marcar E por lembrar de petróleo. O estreito é rota, não plataforma: a força do Irã está em poder bloquear o caminho.",
+  "retrieval": [
+   "Que dois corpos de água o estreito liga?",
+   "Por que o bloqueio também prejudicaria o próprio Irã?"
+  ],
+  "transfer": "Exercício autoral: cite outra passagem marítima estratégica e o que ela encurta.",
+  "criteria": [
+   "Exemplo: canal de Suez, entre Europa e Ásia, sem contornar a África.",
+   "Também valem Malaca, Panamá ou Bab el-Mandeb, com explicação."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "corresponde à localização ideal para instalação de bases militares."
+   },
+   {
+    "id": "b",
+    "text": "corresponde a uma das principais rotas de exportação de petróleo."
+   },
+   {
+    "id": "c",
+    "text": "corresponde à principal rota logística de comunicação com o Ocidente."
+   },
+   {
+    "id": "d",
+    "text": "corresponde à área privilegiada para exportação de minerais metálicos."
+   },
+   {
+    "id": "e",
+    "text": "corresponde à localização da principal plataforma produtora de petróleo."
+   }
+  ],
+  "pages": [
+   7
+  ],
+  "statement": "Leia o excerto abaixo. Com escassas opções militares à mão, o Irã voltou a ameaçar fechar o estreito de Ormuz neste domingo (22), após ser alvejado diretamente pelos Estados Unidos pela primeira vez nos 46 anos de história como República Islâmica.\n\nNo mês de junho de 2025, Israel e Irã iniciaram uma guerra que foi acirrada com a entrada dos Estados Unidos no conflito. Após o ataque americano, o país do Oriente Médio ameaçou retaliar e fechar o estreito de Ormuz.\n\nO estreito de Ormuz se configura como uma importante arma geopolítica do Irã porque",
+  "statementComplete": true
+ },
+ {
+  "number": 13,
+  "topicId": "geo_globalizacao_economica",
+  "subject": "Geografia",
+  "chapter": "Geografia do Turismo",
+  "title": "Limitar visitantes para preservar",
+  "concept": "Capacidade de carga é o número de visitantes que um lugar suporta sem se degradar. Controlar a entrada busca manter o ambiente e a própria atividade turística.",
+  "steps": [
+   "A manchete informa que Noronha controla o número de visitantes.",
+   "Pergunte para que serve um limite de entrada em uma ilha.",
+   "A ilha é pequena, com pouca água e ecossistema sensível. O limite protege o ambiente e garante que o turismo continue gerando renda.",
+   "A não combina: menos vagas não barateiam a viagem. B e C negam impactos que o controle procura reduzir. D descreve o oposto da medida.",
+   "Alternativa E."
+  ],
+  "trap": "Achar que área protegida não sofre impacto. A proteção existe porque o risco existe.",
+  "retrieval": [
+   "O que é capacidade de carga?",
+   "Que recursos de uma ilha limitam o turismo?"
+  ],
+  "transfer": "Exercício autoral: cite duas medidas, além do limite de visitantes, para um turismo sustentável em ilhas.",
+  "criteria": [
+   "Taxa ambiental, gestão de resíduos ou uso de energia limpa.",
+   "Participação e renda para a comunidade local."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "A limitação do turismo tem como principal objetivo ampliar o acesso da população de baixa renda ao arquipélago."
+   },
+   {
+    "id": "b",
+    "text": "A cultura local não sofre alterações significativas com o turismo, pois os visitantes permanecem isolados das comunidades residentes."
+   },
+   {
+    "id": "c",
+    "text": "A atividade turística em Fernando de Noronha não causa impactos relevantes, pois é praticada em áreas protegidas e com fiscalização constante."
+   },
+   {
+    "id": "d",
+    "text": "O turismo de massa é incentivado no arquipélago como estratégia oficial para aumentar a arrecadação pública, sem considerar limites ambientais."
+   },
+   {
+    "id": "e",
+    "text": "O controle da entrada de turistas em Fernando de Noronha busca equilibrar a preservação ambiental e o desenvolvimento econômico sustentável."
+   }
+  ],
+  "pages": [
+   8
+  ],
+  "statement": "Analise a manchete a seguir.\n\n“Fernando de Noronha passa a controlar número de visitantes com base nos dados de turistas no Parque Nacional Marinho”\n(Ana Clara Marinho. G1, 21.08.2023.)\n\nFernando de Noronha é um destino turístico muito procurado devido às suas belezas naturais e biodiversidade.\n\nCom base na manchete e nos conhecimentos sobre os fluxos turísticos contemporâneos, assinale a alternativa CORRETA.",
+  "statementComplete": true
+ },
+ {
+  "number": 14,
+  "topicId": "geo_cartografia",
+  "subject": "Geografia",
+  "chapter": "Representações Gráficas e Cartográficas",
+  "title": "Brasil deformado pela população",
+  "concept": "Na anamorfose, o tamanho de cada área no mapa é proporcional ao dado, não ao território real. Áreas inchadas têm valor alto; áreas espremidas, valor baixo.",
+  "steps": [
+   "O mapa mostra a densidade demográfica por microrregião.",
+   "Compare com o mapa de referência: o que encolheu?",
+   "O Norte quase some, reduzido a riscos, e o litoral incha. A região amazônica tem baixo contingente e baixa densidade.",
+   "C e D são áreas povoadas desde a colonização. A não é uma região do mapa. E não corresponde a uma área de vazio demográfico destacada.",
+   "Alternativa B."
+  ],
+  "trap": "Ler a anamorfose como mapa comum e pensar que a área pequena é um território pequeno. O Amazonas é o maior estado do país.",
+  "retrieval": [
+   "O que o tamanho representa numa anamorfose?",
+   "Por que o litoral concentra população?"
+  ],
+  "transfer": "Exercício autoral: em uma anamorfose do PIB por estado, qual estado apareceria mais inchado?",
+  "criteria": [
+   "São Paulo, pelo maior PIB do país.",
+   "O tamanho seria proporcional ao PIB, não à área."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "espaço rural."
+   },
+   {
+    "id": "b",
+    "text": "região amazônica."
+   },
+   {
+    "id": "c",
+    "text": "recôncavo baiano."
+   },
+   {
+    "id": "d",
+    "text": "extensão litorânea."
+   },
+   {
+    "id": "e",
+    "text": "planalto setentrional."
+   }
+  ],
+  "pages": [
+   8
+  ],
+  "statement": "Analise a representação a seguir.\n\n[Mapa em anamorfose do Brasil, com a densidade demográfica por microrregião. O litoral e o Sudeste aparecem muito inchados, e o Norte e o interior, reduzidos a áreas mínimas. Ao lado, um mapa pequeno mostra o formato real do país.]\n(Hervé Théry e Neli Aparecida de Mello Théry. Atlas do Brasil, 2018.)\n\nA distribuição da população pelo território brasileiro não é homogênea. Algumas áreas são muito povoadas, enquanto outras possuem baixíssima densidade populacional.\n\nUma importante área de baixo contingente demográfico no Brasil associa-se à (ao)",
+  "statementComplete": true
+ },
+ {
+  "number": 15,
+  "topicId": "geo_geopolitica_regional",
+  "subject": "Geografia",
+  "chapter": "Tensões Geopolíticas na Europa",
+  "title": "Partido anti-imigração e vida de imigrante",
+  "concept": "A ultradireita europeia une nacionalismo, crítica à globalização e rejeição à imigração. Mais cadeiras no parlamento dão força a essas pautas.",
+  "steps": [
+   "A AfD ganha espaço com discurso contrário à imigração.",
+   "O próprio trecho diz que a vida dos brasileiros “pode ficar mais difícil”. Procure a alternativa coerente com isso.",
+   "B liga crescimento do partido, crítica à globalização e aumento da xenofobia, inclusive contra brasileiros.",
+   "A e E negam qualquer efeito, contra o texto. C trata o avanço como sinal de estabilidade e inclusão. D fala em sucesso do multiculturalismo, que o partido combate.",
+   "Alternativa B."
+  ],
+  "trap": "Marcar E por saber que o discurso mira sobretudo muçulmanos e africanos. Regras migratórias mais duras atingem os outros grupos também.",
+  "retrieval": [
+   "Que pautas definem a AfD?",
+   "Como um partido fora do governo pode influenciar as leis?"
+  ],
+  "transfer": "Exercício autoral: por que economias com população idosa precisam de imigrantes, mesmo com partidos anti-imigração em alta?",
+  "criteria": [
+   "Falta mão de obra e há mais aposentados.",
+   "Imigrantes trabalham e contribuem com impostos e previdência."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "A participação da AfD no Budestag não tem impacto sobre as políticas migratórias, pois a Alemanha mantém uma postura neutra e técnica com relação à entrada de estrangeiros."
+   },
+   {
+    "id": "b",
+    "text": "O crescimento da AfD no Parlamento Alemão está associado a uma postura crítica à globalização e tende a intensificar a xenofobia, dificultando a vida dos imigrantes, inclusive brasileiros."
+   },
+   {
+    "id": "c",
+    "text": "A ascensão da AfD indica uma estabilidade democrática, pois expressa a diversidade ideológica e garante a inclusão de perspectivas alternativas ao debate público sobre imigração e identidade nacional."
+   },
+   {
+    "id": "d",
+    "text": "O aumento da representatividade da AfD indica o sucesso da política multicultural alemã, que tem gerado tensões apenas em grupos recém chegados e não afeta a comunidade de imigrantes já estabelecidas."
+   },
+   {
+    "id": "e",
+    "text": "O fortalecimento de partidos como a AfD não representa uma preocupação para imigrantes brasileiros, pois o foco maior das críticas desses políticos recai sobre migrantes do norte da África e do Oriente Médio. História - Objetivas"
+   }
+  ],
+  "pages": [
+   9
+  ],
+  "statement": "Leia o excerto abaixo. A vida dos imigrantes brasileiros pode ficar mais difícil no país com o aumento da participação política da AfD no Bundetag (Câmara Baixa do Parlamento Alemão).\n\nA AfD é um partido que tem ganhado força nas eleições parlamentares da Alemanha, principalmente com discursos contrários à imigração e com pautas nacionalistas.\n\nCom base nesse contexto, marque a alternativa CORRETA.",
+  "statementComplete": true
+ },
+ {
+  "number": 16,
+  "topicId": "his_imperialismo_guerras",
+  "subject": "História",
+  "chapter": "O Período Entreguerras (1918-1939)",
+  "title": "O fascismo sem carrascos de Pasolini",
+  "concept": "Pasolini amplia a palavra fascismo: além do regime político, ele vê uma violência que apaga modos de viver ao impor a todos o padrão da burguesia. É o que chama de genocídio cultural.",
+  "steps": [
+   "O texto fala de supressão “sem carrascos nem execuções em massa”.",
+   "Pergunte qual é o instrumento dessa supressão.",
+   "É a “assimilação (total) ao modo e à qualidade de vida da burguesia”. O fascismo, assim, sobrevive ao regime de Mussolini e se liga ao capitalismo.",
+   "A põe as artes como cúmplices, o que o texto não diz. B prende o fascismo ao período histórico, contra a data de 1974. C dá às artes uma imunidade que não está no texto. E fala em ruptura total.",
+   "Alternativa D."
+  ],
+  "trap": "Responder com o que se sabe do fascismo histórico. A questão pede “com base no texto”, e o conceito ali é outro.",
+  "retrieval": [
+   "Em que ano Pasolini desenvolve o tema?",
+   "O que, para ele, desaparece junto com os modos de vida populares?"
+  ],
+  "transfer": "Exercício autoral: dê um exemplo atual de padronização cultural que serviria ao argumento de Pasolini.",
+  "criteria": [
+   "Cita língua, costume ou modo de vida local que perde espaço.",
+   "Relaciona a perda ao consumo e a um modelo único de vida."
+  ],
+  "difficulty": "hard",
+  "options": [
+   {
+    "id": "a",
+    "text": "ao definir de forma arbitrária a humanidade do humano, as artes se associam ao fascismo na produção do genocídio cultural que permanece no séc. XXI."
+   },
+   {
+    "id": "b",
+    "text": "a resistência ao fascismo por meio das artes só era possível no contexto do fascismo histórico, que se inicia na Itália e se encerra ao fim da Segunda Guerra Mundial."
+   },
+   {
+    "id": "c",
+    "text": "as artes são imunes à violência fascista por mobilizarem linguagens verbais e não verbais impossíveis de serem capturadas de forma objetiva no tempo e no espaço."
+   },
+   {
+    "id": "d",
+    "text": "o genocídio cultural que resulta da permanência hegemônica do modo de vida burguês faz do fascismo um fenômeno de longa duração e atrelado ao capitalismo."
+   },
+   {
+    "id": "e",
+    "text": "os valores fascistas vêm sendo contestados pelas artes desde a segunda metade do século XX, e a cultura do século XXI apresenta total ruptura com esses valores."
+   }
+  ],
+  "pages": [
+   9
+  ],
+  "statement": "Leia o texto abaixo que apresenta uma reflexão sobre modos de manifestação e efeitos do fascismo.\n\nEm 1974, Pasolini desenvolverá amplamente seu tema do “genocídio cultural”. O “verdadeiro fascismo”, diz ele, é aquele que tem por alvo os valores, as almas, as linguagens, os gestos, os corpos do povo”. É aquele que “conduz, sem carrascos nem execuções em massa, à supressão de grandes porções da própria sociedade”, e é por isso que é preciso chamar de genocídio “essa assimilação (total) ao modo e à qualidade de vida da burguesia”. Em 1975, perto de escrever seu texto sobre o desaparecimento dos vaga-lumes, o cineasta dedicar-se-á ao tema – trágico e apocalíptico – de um desaparecimento do humano no coração da sociedade atual.\n(Georges Didi-Huberman. Sobrevivência dos vaga-lumes, 2011.)\n\nSobre as relações entre fascismo, artes e cultura, é CORRETO afirmar, com base no texto, que",
+  "statementComplete": true
+ },
+ {
+  "number": 18,
+  "topicId": "his_guerra_fria_contemporaneo",
+  "subject": "História",
+  "chapter": "Descolonização Afro-Asiática",
+  "title": "Independentes, mas ainda ligados à metrópole",
+  "concept": "Neocolonialismo é a dependência econômica que continua depois da independência política. Acordos preferenciais mantinham a África como fornecedora de produtos primários para a Europa.",
+  "steps": [
+   "Países africanos entraram no mercado europeu sem tarifa. O Brasil vendia os mesmos produtos com tarifa.",
+   "Pergunte quem ganha, quem perde e que relação antiga continua.",
+   "A Europa mantém seus fornecedores, com rastro colonial, e o Brasil perde competitividade. O texto chama isso de “entrave” e “concorrência desleal”.",
+   "B vê reparação e inclui o Brasil entre os beneficiados. C põe o Brasil como colonizador. D diz que os países continuariam colônias e que o Brasil ganhou. E inventa apoio econômico brasileiro às independências.",
+   "Alternativa A."
+  ],
+  "trap": "Ler a tarifa zero como generosidade europeia. O acordo garantia matéria-prima e influência para as antigas metrópoles.",
+  "retrieval": [
+   "O que é regime preferencial de comércio?",
+   "Que produtos brasileiros concorriam com os africanos?"
+  ],
+  "transfer": "Exercício autoral: por que café e cacau africanos ficavam mais baratos que os brasileiros na Europa?",
+  "criteria": [
+   "Entravam sem tarifa aduaneira, por causa da associação ao Mercado Comum.",
+   "O produto brasileiro pagava imposto de entrada."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "pela permanência de relações econômicas com rastros coloniais entre Europa e África, prejudiciais à economia brasileira por dificultar a entrada de produtos brasileiros na Europa e acordos econômicos entre o Brasil e países africanos."
+   },
+   {
+    "id": "b",
+    "text": "como forma de reparação histórica em função das barbáries coloniais empreendidas aos países africanos, já que os países europeus ofereceram vantagens econômicas às suas ex-colônias, incluindo os países sul-americanos, como o Brasil."
+   },
+   {
+    "id": "c",
+    "text": "pela abertura de mercados feita por França, Alemanha Ocidental, Itália, Bélgica, Países Baixos, Luxemburgo e pelo Brasil, uma vez que o país é carente desses produtos e também colonizou países africanos."
+   },
+   {
+    "id": "d",
+    "text": "por benefícios econômicos oferecidos pelos europeus aos países africanos que experimentaram uma expansão agrícola, condicionados a se manterem como colônias, o que favoreceu os produtos brasileiros no mercado europeu."
+   },
+   {
+    "id": "e",
+    "text": "pelo processo de independências de colônias africanas, que contou com o apoio econômico brasileiro, gerando reclamações do Brasil quando esses países priorizaram estabelecer relações comerciais com os ex-colonizadores europeus."
+   }
+  ],
+  "pages": [
+   10
+  ],
+  "statement": "Leia o texto abaixo sobre relações entre países africanos e europeus no pós-independência do século XX.\n\nAliada à expansão agrícola africana, a criação do Mercado Comum Europeu, em 1957, foi outro entrave para as exportações dos produtos primários brasileiros. Sob a liderança francesa, os territórios ultramarinos foram incluídos no sistema fechado de comércio seletivo em que se constituía esse Mercado. Posteriormente, com a independência de algumas colônias, os novos Estados puderam associar-se em um sistema que estabelecia regime preferencial, um fundo de desenvolvimento, a não discriminação entre os Seis (França, Alemanha Ocidental, Itália, Bélgica, Países Baixos e Luxemburgo) e seus associados e um Conselho de Ministros e uma Corte de Justiça próprios. Na prática, a participação de países africanos significou o acesso de seus produtos a esse mercado sem a incidência de tarifas aduaneiras, o que barateava o preço dos mesmos e gerava, por sua vez, uma concorrência desleal para os produtos brasileiros.\n(E. L. de Almeida. “Do outro lado do Atlântico”, 2017.)\n\nOs efeitos das relações econômicas entre a Europa e as recém-independentes nações africanas são caracterizados",
+  "statementComplete": true
+ },
+ {
+  "number": 19,
+  "topicId": "his_guerra_fria_contemporaneo",
+  "subject": "História",
+  "chapter": "América Latina no Século XX",
+  "title": "Futebol e memória das ditaduras",
+  "concept": "Políticas de memória lembram as vítimas, cobram a verdade sobre os desaparecidos e buscam impedir a repetição. Clubes participam disso porque alcançam muita gente.",
+  "steps": [
+   "O Nacional entra em campo por detidos e desaparecidos. Clubes argentinos publicam “Nunca Mais”.",
+   "Procure o que os dois textos têm em comum.",
+   "Os dois apoiam a memória dos perseguidos e a busca por respostas sobre os mortos e desaparecidos das ditaduras do Cone Sul.",
+   "B atribui reparações aos militares. C diz que o Uruguai foi democrático, e houve ditadura lá de 1973 a 1985. D inventa disputa entre clubes. E diz que os militares garantiam liberdade aos times.",
+   "Alternativa A."
+  ],
+  "trap": "Marcar C pela palavra “solidariedade”. O primeiro texto fala da ditadura uruguaia. Há também um descuido na prova: o golpe argentino é de 1976, então os “45 anos” da manchete são de 2021, não de 2025.",
+  "retrieval": [
+   "Em que ano foi o golpe na Argentina?",
+   "O que foi a Operação Condor?"
+  ],
+  "transfer": "Exercício autoral: explique por que a expressão “Nunca Mais” é usada na Argentina.",
+  "criteria": [
+   "É o título do relatório de 1984 da comissão que investigou os desaparecimentos.",
+   "Resume a recusa à volta da ditadura."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "a aproximação dos clubes às pautas dos movimentos políticos de países da América Latina que lutam pela memória dos perseguidos políticos e buscam respostas aos mortos e desaparecidos pelas ditaduras sul-americanas do século XX."
+   },
+   {
+    "id": "b",
+    "text": "a recusa dos clubes de futebol do Uruguai e da Argentina em superar as reparações históricas realizadas durante o contexto de abertura política pelos governos militares sul-americanos, que reconheceram as violações cometidas."
+   },
+   {
+    "id": "c",
+    "text": "a solidariedade do Nacional, clube uruguaio, aos países da América Latina que foram submetidos à repressão de regimes militares, pois o Uruguai foi o único país democrático durante a vigência das ditaduras do Cone Sul no século XX."
+   },
+   {
+    "id": "d",
+    "text": "uma rivalidade esportiva entre os clubes da Argentina e do Uruguai, que se relaciona com suas disputas pelo domínio militar, político e econômico na América Latina desde o contexto de abertura política e de transição democrática."
+   },
+   {
+    "id": "e",
+    "text": "uma tradição dos clubes de futebol da América Latina mantida desde a criação da Operação Condor, quando os governos militares garantiram a liberdade de expressão política aos times de futebol latino-americanos."
+   }
+  ],
+  "pages": [
+   11
+  ],
+  "statement": "Leia os Textos 1 e 2, que foram publicados, respectivamente, no jornal El Pais e no jornal CNN Brasil em 2025.\n\nTexto 1\nEntre a “violação” do estatuto e os antecedentes políticos: águas divididas no Nacional pelos desaparecidos\nOs jogadores do elenco principal assumiram o comando no domingo e, na entrada da partida contra o Defensor Sporting, apareceram vestindo uma camisa com a inscrição “Somos todos família” no peito, em referência à causa que apóia os detidos e desaparecidos durante a ditadura uruguaia.\n(www.elpais.com.uy. Tradução livre.)\n\nTexto 2\nClubes da Argentina recordam aniversário de golpe militar: “Nunca mais”\nGolpe militar completa 45 anos na Argentina e clubes se manifestam contra ditadura\nEm 24 de março é celebrado o Dia da Memória Pela Verdade e Justiça na Argentina, com diversas manifestações em memória às cerca de 30 mil vítimas do regime. Como fazem costumeiramente na data, os principais clubes de futebol argentinos se uniram em manifestações nas redes sociais para lembrar — e condenar — o golpe. Em todas, as equipes usam a expressão “Nunca Mais”.\n(www.cnnbrasil.com.br)\n\nDo ponto de vista histórico, as manifestações realizadas pelo time uruguaio, Nacional, e pelos clubes argentinos neste ano de 2025 indicam",
+  "statementComplete": true
+ },
+ {
+  "number": 20,
+  "topicId": "soc_movimentos_sociais",
+  "subject": "Sociologia",
+  "chapter": "Movimentos Sociais Clássicos e Contemporâneos",
+  "title": "Slam: poesia falada e política",
+  "concept": "O slam é uma competição de poesia falada em que jovens, muitos das periferias, usam a palavra para afirmar identidade e denunciar desigualdades.",
+  "steps": [
+   "O Texto 1 liga a chegada de Cabral à violência atual. O Texto 2 chama o slam de “ferramenta de organização política coletiva”.",
+   "Junte os dois: passado histórico usado para falar do presente, em um movimento coletivo.",
+   "É o que diz D: protagonismo da juventude periférica e temas históricos a serviço da denúncia de hoje.",
+   "A chama a denúncia de desatualizada. B diz que o passado é mal usado e que só importa a rima. C confunde pautas de grupos com individualismo. E desliga o slam do presente.",
+   "Alternativa D."
+  ],
+  "trap": "Marcar C porque o texto fala em “empoderamento individual”. A frase continua: é também organização coletiva, e pautas negras ou indígenas não são interesse individual.",
+  "retrieval": [
+   "Que verso liga o passado colonial ao presente?",
+   "Que expressão do Texto 2 mostra o lado coletivo?"
+  ],
+  "transfer": "Exercício autoral: por que o poema mistura caravela e “erro 404”?",
+  "criteria": [
+   "Une a origem histórica da violência à linguagem digital de hoje.",
+   "“Erro 404” sugere quem o sistema não reconhece ou não encontra."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "uma estratégia de denúncia desatualizada, pois o poder militar, simbolizado pelas armas e fardas, foi destituído no Brasil desde meados da década de 1980, com a redemocratização do país."
+   },
+   {
+    "id": "b",
+    "text": "ilustrativa da criatividade da juventude contemporânea, que faz usos inadequados do passado com a finalidade de elaborar poesias comprometidas apenas com a adequação entre mensagem e rima."
+   },
+   {
+    "id": "c",
+    "text": "incentivadora do individualismo entre a juventude contemporânea, pois trata de temáticas que se relacionam aos interesses de grupos específicos, como a juventude negra, indígena e LGBTQI+."
+   },
+   {
+    "id": "d",
+    "text": "reveladora do protagonismo e organização da juventude das periferias urbanas, que se utiliza de temas históricos para denunciar as discriminações vividas pelos jovens no presente."
+   },
+   {
+    "id": "e",
+    "text": "uma manifestação cultural desligada das pautas da juventude contemporânea, pois suas críticas são dirigidas às experiências históricas de violência do Estado e de segregação social do século XVI. Física - Discursivas Utilize: Constante eletrostática no vácuo = k0 = 9, 0 × 109 Nm2 /C2 Carga elementar q = 1, 6 × 10−19 C Resistividade elétrica do cobre = 1, 7 × 10−8 Ωm Resistividade elétrica do alumínio = 2, 8 × 10−8 Ωm"
+   }
+  ],
+  "pages": [
+   12
+  ],
+  "statement": "Texto 1\n[Slam “De Lá Pra Cá”, de Jow Nogueira (Slam Interescolar, 2021). O poema diz que “o mal veio de caravela”, com sobrenome Cabral, trazendo armas e fardas, convertendo e matando, e que isso “vem acontecendo há mais de 500 anos”. Fala de escravização, de um prefeito que quer trocar merenda por ração e da mídia que manipula. Termina: “somos erro 404 no programa desses vermes”.]\n\nTexto 2\nNo Brasil, o Slam chegou em 2008 [e] o movimento se espalhou pelo Brasil. (...) Essa ferramenta que é o Slam, além de ser uma impulsionadora de empoderamento individual, de superação de barreiras como a timidez ou mesmo a falta de espaço para expor sua poesia, é também uma ferramenta de organização política coletiva. O movimento é hoje um forte aliado das causas sociais, um grande propulsor de visibilidade para as pautas negras, indígenas, LGBTQI+, feministas, pessoas com deficiência, anticapitalista, ambiental, etc.\n(https://jornal.usp.br. Adaptado.)\n\nO Texto 1 é um slam poesia de Jow Nogueira, estudante de 17 anos, enquanto o Texto 2 contextualiza o movimento do Slam.\n\nReconhecido como um fenômeno cultural da juventude contemporânea, o slam poesia caracteriza-se por ser",
+  "statementComplete": true
+ }
+]

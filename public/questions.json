@@ -399630,5 +399630,2143 @@
       "questionNumber": 20
     },
     "explanation": "Gabarito: D · UFJF 2027 · Dia 2 · questão 20 (gabarito publicado pela banca antes da fase de recursos; ainda pode mudar).\n\nConceito e pré-requisitos\nRacismo estrutural é o que se reproduz nas instituições e nos sistemas, mesmo sem intenção declarada. Um algoritmo treinado com dados enviesados repete o viés.\n\nResolução por etapas\n1. Identificar dados: O mesmo aparelho foi lido como arma na mão de um homem negro (88%) e como dispositivo eletrônico na mão de pessoas de origem asiática (68%).\n2. Escolher a estratégia: Pergunte o que produz a diferença: a imagem é quase a mesma, muda a pessoa.\n3. Aplicar o conceito: O sistema aprendeu associações entre pessoas negras e violência. A lógica algorítmica dá nova forma ao racismo estrutural.\n4. Justificar: A, B, C e E trazem temas que o texto não trata: genética, movimentos negros, disputa entre ferramentas e plataformas educacionais.\n5. Conferir: Alternativa D.\n\nPadrão de cobrança e pegadinha\nAchar que a máquina é neutra porque não tem opinião. Ela reproduz os padrões dos dados com que foi treinada.\n\nRevisão ativa — responda sem consultar\n1. O que é aprendizagem de máquina?\n2. Que comparação do texto prova o viés?\n\nTransferência — Exercício autoral: que risco esse erro traz se a ferramenta for usada por uma polícia?\nCritérios de resposta:\n• Pessoas negras seriam mais abordadas ou tratadas como ameaça por engano.\n• O erro pareceria objetivo, por vir de um sistema técnico, e seria mais difícil de contestar."
+  },
+  {
+    "id": "ufjf_2026_d1_q01",
+    "topicId": "por_texto",
+    "subject": "Português",
+    "chapter": "Os Dois Níveis da Leitura",
+    "prompt": "Texto 1 (trechos)\nFerramentas como ChatGPT só existem porque humanos veem sentido a partir de qualquer coisa\nTiago Torrent\n\nFato: ferramentas de inteligência artificial (IA) gerativa estão revolucionando o mundo. Dentre elas, o ChatGPT é a mais popular. Entender o que ele tem de especial passa por dois vieses: o da computação e o da linguística. [...]\n\nEssa IA, que foi treinada e recalibrada para gerar sequências de texto que pareçam fluentes, é usada por humanos cuja cognição evoluiu para construir sentido a partir de qualquer pista. [...] Construir sentido a partir de pistas linguísticas é a base da comunicação humana. Toda língua é composta de símbolos que unem uma forma – por exemplo, trem – a um ou mais significados – meio de transporte ferroviário ou, se você for mineiro, virtualmente qualquer coisa.\n\nQuando conversamos com alguém, nós nos engajamos em um processo de reconstrução do sentido pretendido por esse alguém.\n\nPara usar as palavras de Gilles Fauconnier, linguista cognitivista, “a língua não porta significado, mas o guia”, o que significa dizer que as formas linguísticas, por si só, não são garantidoras da interpretação. É necessário que quem ouve ou lê uma sequência de palavras seja capaz de dar sentido àquele conjunto de pistas, a partir de conhecimento de mundo compartilhado.\n\nHá, ainda, o Princípio da Cooperação, proposto por Paul Grice – filósofo da linguagem responsável por importantes contribuições para o estudo do significado. Segundo Grice, quando nos engajamos em uma conversa, nós pressupomos que nosso interlocutor é cooperativo. Em outras palavras, pressupomos que ele está nos dando toda a informação necessária, que essa informação é verdadeira, relevante e que está sendo apresentada da forma mais adequada possível.\n\nÉ na combinação desses dois aspectos que reside o grande impacto do ChatGPT: quando lemos a sequência de palavras gerada por essa IA, nossa cognição “treinada” para construir significado a partir de qualquer pista e para aderir ao princípio da cooperação vai achar uma maneira de essa sequência fazer sentido. Esse é o principal risco que IAs desse tipo trazem. [...]\n\nÉ como se nós julgássemos que o ChatGPT sabe o que diz. Entretanto, o sentido de uma sequência gerada por uma IA desse tipo só existe porque nós, humanos, o construímos quando lemos o texto. [...]\n(www1.folha.uol.com.br, 07.2023. Adaptado.)\n\nTomando como referência o Texto 1, podemos afirmar que o autor defende que",
+    "options": [
+      {
+        "id": "a",
+        "text": "a inteligência artificial generativa não entende o que diz; nós, humanos, é que projetamos sentido ao que ela gera, a partir do princípio de cooperação e da interpretação de pistas linguísticas."
+      },
+      {
+        "id": "b",
+        "text": "a inteligência artificial generativa, cada vez mais, entende o que é gerado em seus programas, mas é preciso “recalibrar” corretamente as informações para que os textos façam sentido."
+      },
+      {
+        "id": "c",
+        "text": "a partir do viés computacional e linguístico, a IA produz textos que os humanos nem sempre conseguem produzir, pois programas como ChatGPT são treinados e calibrados o tempo todo."
+      },
+      {
+        "id": "d",
+        "text": "as IA que geram textos e imagens, embora saibam o sentido do que produzem, alimentam-se das informações de seus usuários, deixando os programas cada vez melhores."
+      },
+      {
+        "id": "e",
+        "text": "o impacto das inteligências artificiais na humanidade ainda não pode ser calculado, mas as sequências linguísticas produzidas por ChatGPT estão cada vez mais fluentes."
+      }
+    ],
+    "correctOptionId": "a",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 3,
+        "url": "/question-media/oficiais/ufjf-2026-d1/p03.webp"
+      },
+      {
+        "page": 4,
+        "url": "/question-media/oficiais/ufjf-2026-d1/p04.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2026_modulo3_dia_1.pdf",
+      "page": 3,
+      "questionNumber": 1
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2026,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2025/12/Saude-dia-1.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2025/12/GABARITO-PISM-2026-OBJETIVA-D1-P3.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 1
+    },
+    "explanation": "Gabarito oficial: A · UFJF 2026 · Dia 1 · questão 1.\n\nConceito e pré-requisitos\nA tese de um artigo de opinião é a ideia que os demais parágrafos sustentam. Título, retomadas e fecho costumam repeti-la com outras palavras.\n\nResolução por etapas\n1. Identificar dados: O título já diz: a ferramenta só existe porque humanos veem sentido em qualquer coisa.\n2. Escolher a estratégia: Pergunte quem, para o autor, constrói o significado: a máquina ou o leitor?\n3. Aplicar o conceito: O texto responde: o sentido “só existe porque nós, humanos, o construímos”. Isso acontece por duas razões: lemos pistas linguísticas e supomos que o interlocutor coopera.\n4. Justificar: B e D afirmam que a IA entende o que produz, o oposto da tese. C diz que os humanos nem sempre conseguiriam escrever aqueles textos, o que o autor não afirma. E fica na fluência, que é só um passo do argumento.\n5. Conferir: Alternativa A.\n\nPadrão de cobrança e pegadinha\nMarcar E porque a fluência aparece várias vezes. Ela é a causa da ilusão, não a conclusão do autor.\n\nRevisão ativa — responda sem consultar\n1. Que trecho nega que o ChatGPT saiba o que diz?\n2. Quais são os dois mecanismos que fazem o leitor atribuir sentido?\n\nTransferência — Exercício autoral: um papagaio repete “estou com fome” e o dono corre para alimentá-lo. Explique a cena com a tese do texto.\nCritérios de resposta:\n• O sentido foi construído pelo dono, que leu a sequência como uma pista.\n• Ele supôs intenção de comunicar, como manda o princípio da cooperação."
+  },
+  {
+    "id": "ufjf_2026_d1_q02",
+    "topicId": "por_texto",
+    "subject": "Português",
+    "chapter": "Intertextualidade e Interdiscursividade",
+    "prompt": "Texto 1 (trechos)\nFerramentas como ChatGPT só existem porque humanos veem sentido a partir de qualquer coisa\nTiago Torrent\n\nFato: ferramentas de inteligência artificial (IA) gerativa estão revolucionando o mundo. Dentre elas, o ChatGPT é a mais popular. Entender o que ele tem de especial passa por dois vieses: o da computação e o da linguística. [...]\n\nEssa IA, que foi treinada e recalibrada para gerar sequências de texto que pareçam fluentes, é usada por humanos cuja cognição evoluiu para construir sentido a partir de qualquer pista. [...] Construir sentido a partir de pistas linguísticas é a base da comunicação humana. Toda língua é composta de símbolos que unem uma forma – por exemplo, trem – a um ou mais significados – meio de transporte ferroviário ou, se você for mineiro, virtualmente qualquer coisa.\n\nQuando conversamos com alguém, nós nos engajamos em um processo de reconstrução do sentido pretendido por esse alguém.\n\nPara usar as palavras de Gilles Fauconnier, linguista cognitivista, “a língua não porta significado, mas o guia”, o que significa dizer que as formas linguísticas, por si só, não são garantidoras da interpretação. É necessário que quem ouve ou lê uma sequência de palavras seja capaz de dar sentido àquele conjunto de pistas, a partir de conhecimento de mundo compartilhado.\n\nHá, ainda, o Princípio da Cooperação, proposto por Paul Grice – filósofo da linguagem responsável por importantes contribuições para o estudo do significado. Segundo Grice, quando nos engajamos em uma conversa, nós pressupomos que nosso interlocutor é cooperativo. Em outras palavras, pressupomos que ele está nos dando toda a informação necessária, que essa informação é verdadeira, relevante e que está sendo apresentada da forma mais adequada possível.\n\nÉ na combinação desses dois aspectos que reside o grande impacto do ChatGPT: quando lemos a sequência de palavras gerada por essa IA, nossa cognição “treinada” para construir significado a partir de qualquer pista e para aderir ao princípio da cooperação vai achar uma maneira de essa sequência fazer sentido. Esse é o principal risco que IAs desse tipo trazem. [...]\n\nÉ como se nós julgássemos que o ChatGPT sabe o que diz. Entretanto, o sentido de uma sequência gerada por uma IA desse tipo só existe porque nós, humanos, o construímos quando lemos o texto. [...]\n(www1.folha.uol.com.br, 07.2023. Adaptado.)\n\nO uso de duas citações no Texto 1 – de Gilles Fauconnier e Paul Grice – tem como objetivo",
+    "options": [
+      {
+        "id": "a",
+        "text": "defender que a língua não é um conjunto de pistas para interpretação, mas um mecanismo de transmissão direto de sentidos."
+      },
+      {
+        "id": "b",
+        "text": "destacar que a Linguística, como ciência da linguagem, é a área mais importante para a concepção das IA."
+      },
+      {
+        "id": "c",
+        "text": "exemplificar, a partir de duas citações, como a Linguística pode colaborar para o aprimoramento do ChatGPT."
+      },
+      {
+        "id": "d",
+        "text": "fundamentar o ponto de vista acerca da importância dos aspectos linguísticos para a análise sobre o funcionamento das IA."
+      },
+      {
+        "id": "e",
+        "text": "mostrar que não cabem aos seres humanos as interpretações decorrentes dos textos produzidos por IA, citando dois pensadores da área."
+      }
+    ],
+    "correctOptionId": "d",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 3,
+        "url": "/question-media/oficiais/ufjf-2026-d1/p03.webp"
+      },
+      {
+        "page": 4,
+        "url": "/question-media/oficiais/ufjf-2026-d1/p04.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2026_modulo3_dia_1.pdf",
+      "page": 3,
+      "questionNumber": 2
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2026,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2025/12/Saude-dia-1.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2025/12/GABARITO-PISM-2026-OBJETIVA-D1-P3.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 2
+    },
+    "explanation": "Gabarito oficial: D · UFJF 2026 · Dia 1 · questão 2.\n\nConceito e pré-requisitos\nA citação de autoridade traz para o texto a voz de um especialista e dá apoio ao ponto de vista de quem escreve.\n\nResolução por etapas\n1. Identificar dados: Fauconnier é apresentado como linguista cognitivista; Grice, como filósofo da linguagem.\n2. Escolher a estratégia: Veja o que cada um sustenta: a língua guia o sentido; quem conversa supõe cooperação.\n3. Aplicar o conceito: As duas ideias explicam por que o leitor acha sentido no que a IA gera. As citações fundamentam a importância do olhar linguístico na análise dessas ferramentas.\n4. Justificar: A inverte Fauconnier: ele diz que a língua não porta o significado, só o guia. B exagera com “mais importante”. C fala em aprimorar o ChatGPT, e o texto só analisa. E nega a interpretação humana, que é o centro do texto.\n5. Conferir: Alternativa D.\n\nPadrão de cobrança e pegadinha\nAceitar C porque cita a Linguística e o ChatGPT. Explicar como algo funciona não é propor como melhorar.\n\nRevisão ativa — responda sem consultar\n1. O que muda no argumento se as citações forem retiradas?\n2. Que expressão mostra que B é um exagero?\n\nTransferência — Exercício autoral: escreva uma frase que use uma citação de autoridade para defender o sono antes da prova.\nCritérios de resposta:\n• Identifica o especialista ou a instituição.\n• A citação sustenta a tese, em vez de só enfeitar."
+  },
+  {
+    "id": "ufjf_2026_d1_q03",
+    "topicId": "por_texto",
+    "subject": "Português",
+    "chapter": "Fatores de Textualidade",
+    "prompt": "Texto 1 (trechos)\nFerramentas como ChatGPT só existem porque humanos veem sentido a partir de qualquer coisa\nTiago Torrent\n\nFato: ferramentas de inteligência artificial (IA) gerativa estão revolucionando o mundo. Dentre elas, o ChatGPT é a mais popular. Entender o que ele tem de especial passa por dois vieses: o da computação e o da linguística. [...]\n\nEssa IA, que foi treinada e recalibrada para gerar sequências de texto que pareçam fluentes, é usada por humanos cuja cognição evoluiu para construir sentido a partir de qualquer pista. [...] Construir sentido a partir de pistas linguísticas é a base da comunicação humana. Toda língua é composta de símbolos que unem uma forma – por exemplo, trem – a um ou mais significados – meio de transporte ferroviário ou, se você for mineiro, virtualmente qualquer coisa.\n\nQuando conversamos com alguém, nós nos engajamos em um processo de reconstrução do sentido pretendido por esse alguém.\n\nPara usar as palavras de Gilles Fauconnier, linguista cognitivista, “a língua não porta significado, mas o guia”, o que significa dizer que as formas linguísticas, por si só, não são garantidoras da interpretação. É necessário que quem ouve ou lê uma sequência de palavras seja capaz de dar sentido àquele conjunto de pistas, a partir de conhecimento de mundo compartilhado.\n\nHá, ainda, o Princípio da Cooperação, proposto por Paul Grice – filósofo da linguagem responsável por importantes contribuições para o estudo do significado. Segundo Grice, quando nos engajamos em uma conversa, nós pressupomos que nosso interlocutor é cooperativo. Em outras palavras, pressupomos que ele está nos dando toda a informação necessária, que essa informação é verdadeira, relevante e que está sendo apresentada da forma mais adequada possível.\n\nÉ na combinação desses dois aspectos que reside o grande impacto do ChatGPT: quando lemos a sequência de palavras gerada por essa IA, nossa cognição “treinada” para construir significado a partir de qualquer pista e para aderir ao princípio da cooperação vai achar uma maneira de essa sequência fazer sentido. Esse é o principal risco que IAs desse tipo trazem. [...]\n\nÉ como se nós julgássemos que o ChatGPT sabe o que diz. Entretanto, o sentido de uma sequência gerada por uma IA desse tipo só existe porque nós, humanos, o construímos quando lemos o texto. [...]\n(www1.folha.uol.com.br, 07.2023. Adaptado.)\n\nReleia o trecho do nono parágrafo do Texto 1, “Ferramentas como ChatGPT só existem porque humanos veem sentido a partir de qualquer coisa”, de Tiago Torrent. “É na combinação desses dois aspectos que reside o grande impacto do ChatGPT: [...].” A expressão “desses dois aspectos” refere-se",
+    "options": [
+      {
+        "id": "a",
+        "text": "à capacidade humana de interpretação a partir de pistas linguísticas e ao Princípio de Cooperação."
+      },
+      {
+        "id": "b",
+        "text": "à ordem de palavras formadas por IA e à cognição “treinada” para não produzir significado a partir de pistas."
+      },
+      {
+        "id": "c",
+        "text": "à técnica de “Aprendizagem de Reforço por Feedback Humano” e à capacidade de calibragem do ChatGPT."
+      },
+      {
+        "id": "d",
+        "text": "ao viés computacional e ao viés linguístico da criação do ChatGPT e outras IA generativas."
+      },
+      {
+        "id": "e",
+        "text": "aos riscos que as IA podem trazer e ao processo de antropomorfização comunicativa."
+      }
+    ],
+    "correctOptionId": "a",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 3,
+        "url": "/question-media/oficiais/ufjf-2026-d1/p03.webp"
+      },
+      {
+        "page": 4,
+        "url": "/question-media/oficiais/ufjf-2026-d1/p04.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2026_modulo3_dia_1.pdf",
+      "page": 3,
+      "questionNumber": 3
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2026,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2025/12/Saude-dia-1.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2025/12/GABARITO-PISM-2026-OBJETIVA-D1-P3.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 3
+    },
+    "explanation": "Gabarito oficial: A · UFJF 2026 · Dia 1 · questão 3.\n\nConceito e pré-requisitos\n“Desses” é anafórico: retoma algo que já foi dito. O referente costuma estar nos parágrafos logo antes, não no começo do texto.\n\nResolução por etapas\n1. Identificar dados: A expressão é “desses dois aspectos”.\n2. Escolher a estratégia: Volte aos parágrafos imediatamente anteriores e procure duas ideias em paralelo.\n3. Aplicar o conceito: O primeiro trata de dar sentido a um conjunto de pistas linguísticas. O seguinte começa com “Há, ainda, o Princípio da Cooperação”. O “ainda” soma a segunda ideia à primeira.\n4. Justificar: A sequência da frase confirma: cognição treinada para construir significado “a partir de qualquer pista” e para “aderir ao princípio da cooperação”.\n5. Conferir: Alternativa A.\n\nPadrão de cobrança e pegadinha\nMarcar D porque o começo do texto também anuncia um par, os “dois vieses”. Esse par está longe e já foi desenvolvido.\n\nRevisão ativa — responda sem consultar\n1. Que palavra avisa que Grice é o segundo item da soma?\n2. Como o resto da frase confirma o referente?\n\nTransferência — Exercício autoral: “Comprei pão e leite. Encontrei Rita e Davi. Esses dois ainda moram na rua.” Quem são “esses dois”?\nCritérios de resposta:\n• Rita e Davi, o par mais próximo.\n• O verbo morar também exclui pão e leite."
+  },
+  {
+    "id": "ufjf_2026_d1_q04",
+    "topicId": "por_texto",
+    "subject": "Português",
+    "chapter": "Os Dois Níveis da Leitura",
+    "prompt": "Texto 2 (trechos)\nPessoas buscam inteligência artificial para conversar e aliviar sofrimento psíquico\nTecnologia pode ajudar, mas especialistas apontam riscos e afirmam que ferramenta não substitui um terapeuta\n\nTrês anos após a chegada do ChatGPT ao país, os brasileiros recorrem a soluções de inteligência artificial (IA) para diversos fins, seja na escola, na universidade, no trabalho ou na vida pessoal, inclusive para lidar com questões muito humanas, como o sofrimento psíquico.\n\nA OMS (Organização Mundial da Saúde) estima que cerca de 300 milhões de pessoas no mundo sofram com depressão. Somado a isso há o uso excessivo de mídias digitais, fenômeno que reflete a sociedade em que vivemos. “Estamos fragmentados, isolados, não encontramos nas pessoas relações que nos satisfazem. A nossa sociedade não dá conforto para ninguém e vivemos em tensão permanente”, avalia Glauco Arbix, sociólogo e professor titular do Departamento de Sociologia da USP.\n\nÉ nesse cenário que os brasileiros estão recorrendo à tecnologia, mais precisamente à IA, para suprir suas necessidades psicológicas. [...]\n\nAlicie Camargo, publicitária de 27 anos, conta que usa o ChatGPT em momentos de ansiedade. Ela avalia que a interação é, em geral, positiva — por exemplo quando a ferramenta a ajuda a acertar o tom de uma mensagem que deseja enviar a alguém e não sabe como, quando indica exercícios de respiração em momentos de crise e quando aponta algo que ela não enxergaria sozinha em uma situação.\n\n“Mas eu entendo as limitações”, diz ela, citando sugestões oferecidas pela IA que não condizem com a sua personalidade. “Se o problema for cobrar alguém, óbvio que ele [ChatGPT] vai dar a solução de cobrar a atitude, mas emocionalmente eu não estaria pronta para isso. Então o conselho não me serviu de nada”. [...]\n\nUm ambiente digital disponível 24 horas por dia pode oferecer alívio em momentos de solidão, mas pesquisadores alertam para o fato de que essas tecnologias são novas e seus efeitos ainda não são conhecidos. “Se as pessoas podem acessar algo que as fará se sentir menos solitárias porque escutam o que elas têm a dizer, é algo positivo. Mas, a longo prazo, não sabemos ainda se é algo realmente bom”, afirma Christopher Wagstaff, professor na Universidade de Birmingham. [...]\n(www1.folha.uol.com.br, 01.2025. Adaptado.)\n\nSobre o uso de IA para terapia e suporte emocional, o Texto 2, “Pessoas buscam inteligência artificial para conversar e aliviar sofrimento psíquico”, apresenta:",
+    "options": [
+      {
+        "id": "a",
+        "text": "apenas relatos neutros."
+      },
+      {
+        "id": "b",
+        "text": "aspectos positivos e negativos."
+      },
+      {
+        "id": "c",
+        "text": "estritamente uma crítica."
+      },
+      {
+        "id": "d",
+        "text": "exclusivamente uma longa justificativa."
+      },
+      {
+        "id": "e",
+        "text": "somente dados quantitativos negativos."
+      }
+    ],
+    "correctOptionId": "b",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 5,
+        "url": "/question-media/oficiais/ufjf-2026-d1/p05.webp"
+      },
+      {
+        "page": 6,
+        "url": "/question-media/oficiais/ufjf-2026-d1/p06.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2026_modulo3_dia_1.pdf",
+      "page": 5,
+      "questionNumber": 4
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2026,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2025/12/Saude-dia-1.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2025/12/GABARITO-PISM-2026-OBJETIVA-D1-P3.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 4
+    },
+    "explanation": "Gabarito oficial: B · UFJF 2026 · Dia 1 · questão 4.\n\nConceito e pré-requisitos\nPara saber se um texto é equilibrado, separe as vozes e veja o que cada uma avalia. Alternativas com “apenas”, “somente” e “exclusivamente” caem com um único contraexemplo.\n\nResolução por etapas\n1. Identificar dados: A linha fina adianta: “Tecnologia pode ajudar, mas especialistas apontam riscos”.\n2. Escolher a estratégia: Faça duas colunas, ganhos e limites.\n3. Aplicar o conceito: Ganhos: ajuda a acertar o tom de uma mensagem, indica exercícios de respiração, está disponível o dia todo. Limites: conselho que não serviu, efeitos ainda desconhecidos, não substitui o profissional.\n4. Justificar: As outras alternativas usam “apenas”, “estritamente”, “exclusivamente” e “somente”, e o texto desmente todas.\n5. Conferir: Alternativa B.\n\nPadrão de cobrança e pegadinha\nLer só os alertas e concluir que é uma crítica. O “mas” da linha fina liga duas avaliações diferentes.\n\nRevisão ativa — responda sem consultar\n1. Cite um ganho e um limite relatados por Alicie.\n2. Que conectivo da linha fina antecipa a estrutura do texto?\n\nTransferência — Exercício autoral: escreva uma linha fina equilibrada sobre o uso de celular na escola.\nCritérios de resposta:\n• Apresenta um benefício e um risco.\n• Usa conectivo de oposição entre eles."
+  },
+  {
+    "id": "ufjf_2026_d1_q05",
+    "topicId": "por_texto",
+    "subject": "Português",
+    "chapter": "Fatores de Textualidade",
+    "prompt": "Texto 2 (trechos)\nPessoas buscam inteligência artificial para conversar e aliviar sofrimento psíquico\nTecnologia pode ajudar, mas especialistas apontam riscos e afirmam que ferramenta não substitui um terapeuta\n\nTrês anos após a chegada do ChatGPT ao país, os brasileiros recorrem a soluções de inteligência artificial (IA) para diversos fins, seja na escola, na universidade, no trabalho ou na vida pessoal, inclusive para lidar com questões muito humanas, como o sofrimento psíquico.\n\nA OMS (Organização Mundial da Saúde) estima que cerca de 300 milhões de pessoas no mundo sofram com depressão. Somado a isso há o uso excessivo de mídias digitais, fenômeno que reflete a sociedade em que vivemos. “Estamos fragmentados, isolados, não encontramos nas pessoas relações que nos satisfazem. A nossa sociedade não dá conforto para ninguém e vivemos em tensão permanente”, avalia Glauco Arbix, sociólogo e professor titular do Departamento de Sociologia da USP.\n\nÉ nesse cenário que os brasileiros estão recorrendo à tecnologia, mais precisamente à IA, para suprir suas necessidades psicológicas. [...]\n\nAlicie Camargo, publicitária de 27 anos, conta que usa o ChatGPT em momentos de ansiedade. Ela avalia que a interação é, em geral, positiva — por exemplo quando a ferramenta a ajuda a acertar o tom de uma mensagem que deseja enviar a alguém e não sabe como, quando indica exercícios de respiração em momentos de crise e quando aponta algo que ela não enxergaria sozinha em uma situação.\n\n“Mas eu entendo as limitações”, diz ela, citando sugestões oferecidas pela IA que não condizem com a sua personalidade. “Se o problema for cobrar alguém, óbvio que ele [ChatGPT] vai dar a solução de cobrar a atitude, mas emocionalmente eu não estaria pronta para isso. Então o conselho não me serviu de nada”. [...]\n\nUm ambiente digital disponível 24 horas por dia pode oferecer alívio em momentos de solidão, mas pesquisadores alertam para o fato de que essas tecnologias são novas e seus efeitos ainda não são conhecidos. “Se as pessoas podem acessar algo que as fará se sentir menos solitárias porque escutam o que elas têm a dizer, é algo positivo. Mas, a longo prazo, não sabemos ainda se é algo realmente bom”, afirma Christopher Wagstaff, professor na Universidade de Birmingham. [...]\n(www1.folha.uol.com.br, 01.2025. Adaptado.)\n\nEm relação ao primeiro e segundo parágrafos do Texto 2, o terceiro parágrafo – “É nesse cenário que os brasileiros estão recorrendo à tecnologia, mais precisamente à IA, para suprir suas necessidades psicológicas” – estabelece uma relação de:",
+    "options": [
+      {
+        "id": "a",
+        "text": "conclusão parcial."
+      },
+      {
+        "id": "b",
+        "text": "contraposição total."
+      },
+      {
+        "id": "c",
+        "text": "exemplificação pessoal."
+      },
+      {
+        "id": "d",
+        "text": "justificativa subsequente."
+      },
+      {
+        "id": "e",
+        "text": "ressalva comedida."
+      }
+    ],
+    "correctOptionId": "a",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 5,
+        "url": "/question-media/oficiais/ufjf-2026-d1/p05.webp"
+      },
+      {
+        "page": 6,
+        "url": "/question-media/oficiais/ufjf-2026-d1/p06.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2026_modulo3_dia_1.pdf",
+      "page": 5,
+      "questionNumber": 5
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2026,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2025/12/Saude-dia-1.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2025/12/GABARITO-PISM-2026-OBJETIVA-D1-P3.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 5
+    },
+    "explanation": "Gabarito oficial: A · UFJF 2026 · Dia 1 · questão 5.\n\nConceito e pré-requisitos\nUm parágrafo pode retomar os anteriores e tirar deles uma consequência. Se o texto ainda continua, essa conclusão é parcial.\n\nResolução por etapas\n1. Identificar dados: O terceiro parágrafo começa com “É nesse cenário que”.\n2. Escolher a estratégia: Pergunte o que “nesse cenário” resume.\n3. Aplicar o conceito: Ele recolhe os dois parágrafos anteriores (uso crescente de IA, depressão, isolamento, tensão permanente) e fecha com o resultado: as pessoas recorrem à tecnologia.\n4. Justificar: Não há oposição (B) nem ressalva (E). Não é caso individual (C), pois os depoimentos vêm depois. E a justificativa já veio antes, não depois (D).\n5. Conferir: Alternativa A.\n\nPadrão de cobrança e pegadinha\nMarcar D por perceber relação de causa. As causas estão nos dois primeiros parágrafos; o terceiro traz o efeito.\n\nRevisão ativa — responda sem consultar\n1. Que expressão retoma os parágrafos anteriores?\n2. Por que a conclusão é parcial, e não final?\n\nTransferência — Exercício autoral: depois de dois parágrafos sobre calor e falta de sombra, escreva a frase que faria uma conclusão parcial.\nCritérios de resposta:\n• Retoma o que foi dito, com expressão como “diante disso” ou “nesse contexto”.\n• Apresenta uma consequência que o texto ainda pode desenvolver."
+  },
+  {
+    "id": "ufjf_2026_d1_q06",
+    "topicId": "por_lit_contemporanea",
+    "subject": "Português",
+    "chapter": "Cancioneiro Popular Brasileiro",
+    "prompt": "Texto 1\n[Canção “Mar e lua”, de Chico Buarque (1980). Duas mulheres vivem um amor “urgente”, “serenado” e “proibido” em uma cidade distante do mar e sem luar. Todo mundo comenta que uma andava “grávida de lua” e a outra, “ávida de mar”. Elas ficam marcadas, ouvem risadas e olham para o rio cheio de lua, que corre para o mar. No fim, são levadas pela correnteza e vão se transformando em peixes, conchas, seixos e areia, à beira-mar.]\n\nEm relação à canção “Mar e lua” (Texto 1), de Chico Buarque, assinale a alternativa que representa uma interpretação adequada aos versos destacados.",
+    "options": [
+      {
+        "id": "a",
+        "text": "A canção aborda a homoafetividade através das metáforas do rio e do mar, representando as figuras das amantes, conforme indicam os versos “Naquela cidade / Distante do mar / (...) / Que não tem luar”."
+      },
+      {
+        "id": "b",
+        "text": "A canção aborda a homoafetividade apresentando um desfecho feliz para o relacionamento das amantes, conforme indicam os versos “E foram correnteza abaixo / Rolando no leito / Engolindo água”."
+      },
+      {
+        "id": "c",
+        "text": "A canção aborda a homoafetividade e o preconceito social, conforme indicam os versos “E foram ficando marcadas / Ouvindo risadas, sentindo arrepios / Olhando pro rio tão cheio de lua”."
+      },
+      {
+        "id": "d",
+        "text": "A canção aborda a homoafetividade, deixando evidente a traição amorosa de uma das amantes, conforme indicam os versos “Todo mundo conta / Que uma andava tonta / Grávida de lua / (...) / Ávida de mar”."
+      },
+      {
+        "id": "e",
+        "text": "A canção aborda a homoafetividade a partir da construção de elementos validados pela sociedade representada na letra, conforme indicam os versos “Amavam o amor proibido / Pois hoje é sabido/ todo mundo conta”."
+      }
+    ],
+    "correctOptionId": "c",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 6,
+        "url": "/question-media/oficiais/ufjf-2026-d1/p06.webp"
+      },
+      {
+        "page": 7,
+        "url": "/question-media/oficiais/ufjf-2026-d1/p07.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2026_modulo3_dia_1.pdf",
+      "page": 6,
+      "questionNumber": 6
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2026,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2025/12/Saude-dia-1.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2025/12/GABARITO-PISM-2026-OBJETIVA-D1-P3.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 6
+    },
+    "explanation": "Gabarito oficial: C · UFJF 2026 · Dia 1 · questão 6.\n\nConceito e pré-requisitos\nEm alternativas que afirmam algo e citam versos como prova, confira as duas partes: a afirmação precisa ser verdadeira e os versos precisam prová-la.\n\nResolução por etapas\n1. Identificar dados: A canção conta o amor de duas mulheres em uma cidade distante do mar e sem luar.\n2. Escolher a estratégia: Para cada alternativa, pergunte: estes versos mostram isto?\n3. Aplicar o conceito: “Foram ficando marcadas”, “ouvindo risadas” e “sentindo arrepios” mostram o casal apontado e ridicularizado. É o preconceito social.\n4. Justificar: A cita versos sobre a cidade, não sobre as amantes, que são associadas à lua e ao mar. B chama de feliz um afogamento. D vê traição, e “outra” é só a segunda mulher do casal. E fala em aceitação, contra o verso do “amor proibido”.\n5. Conferir: Alternativa C.\n\nPadrão de cobrança e pegadinha\nAceitar A por falar em metáforas. Uma está ligada à lua e a outra ao mar; os versos citados falam do que falta na cidade.\n\nRevisão ativa — responda sem consultar\n1. Quais palavras da canção indicam o julgamento dos outros?\n2. Que imagem final suaviza a morte das duas?\n\nTransferência — Exercício autoral: como o contraste entre a cidade sem mar e o desejo de mar reforça o tema?\nCritérios de resposta:\n• O lugar não oferece aquilo que as amantes desejam.\n• A falta de mar e de lua representa a falta de espaço para esse amor."
+  },
+  {
+    "id": "ufjf_2026_d1_q07",
+    "topicId": "por_lit_contemporanea",
+    "subject": "Português",
+    "chapter": "Poesia Brasileira: 1960-1980",
+    "prompt": "Texto 2\n[Poema em prosa “Arpejos”, de Ana Cristina Cesar (Cenas de abril, 1979), em três partes numeradas, escritas como páginas de diário. Na parte 1, a voz acorda com uma coceira na região íntima, examina o próprio corpo com um espelhinho, passa pomada e desiste do passeio de bicicleta, porque o selim poderia irritar a pele; decide ler. Na parte 2, conta que, numa recepção, virou a cabeça sem querer e escapou do beijo de cumprimento de Antônia. Na saída, as duas se beijam dos dois lados do rosto, e a voz espera uma crise de remorso. Na parte 3, passa o dia lembrando o gesto e ensaiando a cena no espelho; procura decepção nos olhos de Antônia, que continuaria inexorável. Por fim sai para pedalar “de maneira insensata”.]\n\nArpejos são execuções sucessivas de notas que compõem um acorde musical. O acorde, por sua vez, implica a execução simultânea de todas essas notas a comporem uma estrutura harmônica. Tendo em vista esse esclarecimento inicial, nas três partes do poema de Ana Cristina Cesar (Texto 2), o título pode ser justificado a partir da temática",
+    "options": [
+      {
+        "id": "a",
+        "text": "antagônica, já que a atração por Antônia não encontra reciprocidade."
+      },
+      {
+        "id": "b",
+        "text": "conflitante, que aponta para a vergonha feminina diante do próprio corpo."
+      },
+      {
+        "id": "c",
+        "text": "excludente, em que a voz poética se sobrepõe às respostas de Antônia."
+      },
+      {
+        "id": "d",
+        "text": "relacional, em que o esporte é colocado em contraste com a vida amorosa."
+      },
+      {
+        "id": "e",
+        "text": "semelhante, que sugere uma representação do desejo feminino."
+      }
+    ],
+    "correctOptionId": "e",
+    "difficulty": "hard",
+    "originalPages": [
+      {
+        "page": 7,
+        "url": "/question-media/oficiais/ufjf-2026-d1/p07.webp"
+      },
+      {
+        "page": 8,
+        "url": "/question-media/oficiais/ufjf-2026-d1/p08.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2026_modulo3_dia_1.pdf",
+      "page": 7,
+      "questionNumber": 7
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2026,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2025/12/Saude-dia-1.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2025/12/GABARITO-PISM-2026-OBJETIVA-D1-P3.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 7
+    },
+    "explanation": "Gabarito oficial: E · UFJF 2026 · Dia 1 · questão 7.\n\nConceito e pré-requisitos\nO título de um poema pode funcionar como chave de leitura. Aqui o enunciado explica o termo musical, e a resposta precisa usar essa explicação.\n\nResolução por etapas\n1. Identificar dados: Arpejo é a execução de notas uma depois da outra; juntas, elas formam um acorde, isto é, uma harmonia.\n2. Escolher a estratégia: Transporte para o poema: as três partes são as notas. O que elas têm em comum?\n3. Aplicar o conceito: O corpo examinado, o beijo desviado e a cena ensaiada ao espelho tocam o mesmo tema: o desejo de uma mulher por outra. Partes sucessivas e tema semelhante equivalem a notas de um acorde.\n4. Justificar: “Antagônica”, “conflitante” e “excludente” negam a harmonia. D opõe esporte e amor, mas o pedalar final descarrega a mesma tensão.\n5. Conferir: Alternativa E.\n\nPadrão de cobrança e pegadinha\nEscolher A porque Antônia parece indiferente. Pode ser verdade na história, mas não explica o título, que é o que se pede.\n\nRevisão ativa — responda sem consultar\n1. O que cada parte do poema tem em comum com as outras?\n2. Que informação do enunciado elimina “antagônica” e “excludente”?\n\nTransferência — Exercício autoral: um livro de contos chamado Mosaico teria que relação entre as histórias?\nCritérios de resposta:\n• Peças separadas e diferentes.\n• Juntas, formam uma imagem única."
+  },
+  {
+    "id": "ufjf_2026_d1_q08",
+    "topicId": "por_lit_contemporanea",
+    "subject": "Português",
+    "chapter": "Poesia Brasileira: 1960-1980",
+    "prompt": "Texto 2\n[Poema em prosa “Arpejos”, de Ana Cristina Cesar (Cenas de abril, 1979), em três partes numeradas, escritas como páginas de diário. Na parte 1, a voz acorda com uma coceira na região íntima, examina o próprio corpo com um espelhinho, passa pomada e desiste do passeio de bicicleta, porque o selim poderia irritar a pele; decide ler. Na parte 2, conta que, numa recepção, virou a cabeça sem querer e escapou do beijo de cumprimento de Antônia. Na saída, as duas se beijam dos dois lados do rosto, e a voz espera uma crise de remorso. Na parte 3, passa o dia lembrando o gesto e ensaiando a cena no espelho; procura decepção nos olhos de Antônia, que continuaria inexorável. Por fim sai para pedalar “de maneira insensata”.]\n\nAna Cristina Cesar foi uma poeta que esteve associada à poesia marginal dos anos 1970 no Brasil. Conhecida também como Geração Mimeógrafo, muitos de seus poetas divulgavam os projetos literários fora dos parâmetros do mercado editorial. A partir da leitura do poema “Arpejos” (Texto 2), compreende-se que essa vinculação à poesia marginal se dá por",
+    "options": [
+      {
+        "id": "a",
+        "text": "cadência ritmada dos versos e controle dos significados atribuídos ao texto poético."
+      },
+      {
+        "id": "b",
+        "text": "caráter prosaico dos versos e representação do cotidiano da juventude urbana da época."
+      },
+      {
+        "id": "c",
+        "text": "conflito que se faz entre prosa e poesia e ineditismo do tema da homoafetividade."
+      },
+      {
+        "id": "d",
+        "text": "esgotamento das formas fixas no século XX e uso imoderado de figuras de linguagem."
+      },
+      {
+        "id": "e",
+        "text": "recusa de produzir poemas tradicionais e tom moralista que incide sobre a temática."
+      }
+    ],
+    "correctOptionId": "b",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 7,
+        "url": "/question-media/oficiais/ufjf-2026-d1/p07.webp"
+      },
+      {
+        "page": 8,
+        "url": "/question-media/oficiais/ufjf-2026-d1/p08.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2026_modulo3_dia_1.pdf",
+      "page": 7,
+      "questionNumber": 8
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2026,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2025/12/Saude-dia-1.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2025/12/GABARITO-PISM-2026-OBJETIVA-D1-P3.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 8
+    },
+    "explanation": "Gabarito oficial: B · UFJF 2026 · Dia 1 · questão 8.\n\nConceito e pré-requisitos\nA poesia marginal dos anos 1970 circulava em cópias de mimeógrafo e aproximava a poesia da vida: fala coloquial, cenas do dia a dia, tom de diário, humor.\n\nResolução por etapas\n1. Identificar dados: O poema fala de pomada, bicicleta, recepção, espelho.\n2. Escolher a estratégia: Compare forma e assunto com o que você sabe da Geração Mimeógrafo.\n3. Aplicar o conceito: A forma é quase prosa, em tom de diário, e o assunto é o cotidiano de uma jovem na cidade. As duas marcas estão em B.\n4. Justificar: A descreve o oposto: ritmo regular e sentido controlado. C chama de inédito um tema que já existia na literatura. D fala em uso imoderado de figuras, e a linguagem é direta. E vê moralismo onde há liberdade.\n5. Conferir: Alternativa B.\n\nPadrão de cobrança e pegadinha\nMarcar C por reconhecer prosa e homoafetividade. “Conflito” e “ineditismo” são os erros da frase.\n\nRevisão ativa — responda sem consultar\n1. Por que a geração se chamou Mimeógrafo?\n2. Que traços do poema lembram um diário?\n\nTransferência — Exercício autoral: escreva dois versos no espírito marginal sobre esperar o ônibus.\nCritérios de resposta:\n• Usam linguagem coloquial e cena cotidiana.\n• Trazem humor ou surpresa, sem métrica obrigatória."
+  },
+  {
+    "id": "ufjf_2026_d1_q09",
+    "topicId": "por_lit_contemporanea",
+    "subject": "Português",
+    "chapter": "Literatura Lusófona Contemporânea",
+    "prompt": "Texto 3\nO que é a HISTÓRIA DOCINHA\n\nA HISTÓRIA DOCINHA é uma marca de açúcar português. Foi criada com o propósito de adocicar as conversas sobre a colonização portuguesa. Tem o poder de adocicar ou ameigar tudo: genocídio, escravização, casamento forçado, violação, pedofilia, imposição religiosa, linguística e cultural, trabalho forçado, invasão, saque, destruição ambiental ou a suspensão do futuro do Outro. [...]\n\nDesde então os pacotes de HISTÓRIA DOCINHA, que têm um design muito familiar para os portugueses, incluem, à vez, cada uma das 32 figuras do Padrão dos Descobrimentos.\n\nComo usar a HISTÓRIA DOCINHA\n1. Os pacotes HISTÓRIA DOCINHA devem ser apenas usados em situações de grande constrangimento, exaltação ou nervosismo. [...]\n(Patrícia Lino. O kit de sobrevivência do descobridor português no mundo anticolonial, 2020.)\n\nGlossário: Padrão dos Descobrimentos: monumento composto por figuras de homens que participaram das navegações e, consequentemente, do processo de colonização.\n\nPatrícia Lino é uma poeta portuguesa contemporânea cuja obra envolve o diálogo permanente com outras artes e regimes discursivos. No livro “O kit de sobrevivência do descobridor português no mundo anticolonial”, Lino aborda, de modo singular, a história da colonização portuguesa e os seus reflexos no mundo atual. Com base no fragmento lido (Texto 3), é possível afirmar que a crítica da autora",
+    "options": [
+      {
+        "id": "a",
+        "text": "configura um retrato impreciso da colonização portuguesa, uma vez que não há dados históricos suficientes na história que sustentem o texto."
+      },
+      {
+        "id": "b",
+        "text": "direciona o olhar para a permanência do discurso que tende a mascarar as práticas e os efeitos oriundos da expansão colonial portuguesa."
+      },
+      {
+        "id": "c",
+        "text": "elabora um discurso difamatório que depõe contra os méritos incontestáveis dos “descobrimentos” promovidos pela nação portuguesa."
+      },
+      {
+        "id": "d",
+        "text": "seleciona fatos históricos que deixam entrever, no texto, sua postura favorável e condescendente em relação à colonização portuguesa."
+      },
+      {
+        "id": "e",
+        "text": "sinaliza a dissociação entre a marca portuguesa e o período de exploração da colônia brasileira conhecido como ciclo da cana de açúcar."
+      }
+    ],
+    "correctOptionId": "b",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 8,
+        "url": "/question-media/oficiais/ufjf-2026-d1/p08.webp"
+      },
+      {
+        "page": 9,
+        "url": "/question-media/oficiais/ufjf-2026-d1/p09.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2026_modulo3_dia_1.pdf",
+      "page": 8,
+      "questionNumber": 9
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2026,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2025/12/Saude-dia-1.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2025/12/GABARITO-PISM-2026-OBJETIVA-D1-P3.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 9
+    },
+    "explanation": "Gabarito oficial: B · UFJF 2026 · Dia 1 · questão 9.\n\nConceito e pré-requisitos\nNa ironia, o texto finge adotar um discurso para expor o que há de errado nele. A linguagem de publicidade aplicada a “genocídio” é o sinal.\n\nResolução por etapas\n1. Identificar dados: O texto anuncia um açúcar capaz de “adocicar” genocídio, escravização e trabalho forçado.\n2. Escolher a estratégia: Pergunte se a autora elogia o produto ou denuncia quem o usaria.\n3. Aplicar o conceito: Adocicar é suavizar. O alvo é o discurso, ainda vivo em Portugal, que torna a colonização uma história agradável e esconde a violência.\n4. Justificar: A e C defendem o que o texto critica: chamam a denúncia de imprecisa ou de difamação. D lê a ironia ao pé da letra. E fala de dissociação, e o açúcar lembra justamente o ciclo da cana.\n5. Conferir: Alternativa B.\n\nPadrão de cobrança e pegadinha\nMarcar D por levar a propaganda a sério. Ninguém elogia “casamento forçado” em embalagem: o absurdo é a pista.\n\nRevisão ativa — responda sem consultar\n1. Que palavra do texto indica que o discurso ainda permanece?\n2. Por que o produto escolhido é açúcar?\n\nTransferência — Exercício autoral: invente o nome de um produto irônico que critique a demora no atendimento de saúde.\nCritérios de resposta:\n• O nome finge vantagem.\n• O exagero deixa clara a crítica."
+  },
+  {
+    "id": "ufjf_2026_d1_q10",
+    "topicId": "por_lit_contemporanea",
+    "subject": "Português",
+    "chapter": "Literatura Lusófona Contemporânea",
+    "prompt": "Texto 4\nO que é a PORTUGALIDADE\n\nA PORTUGALIDADE é uma sensação produzida por um estímulo externo ou interno sobre um órgão sensorial e transmitida ao cérebro através do sistema nervoso. [...] Mais do que uma ideia e uma forma de estar civilizadora, a PORTUGALIDADE abre-se como uma promissora constelação de Estados, porque o mundo português é uma aliança de povos com um passado partilhado e um futuro em comum. Por esta razão, a necessidade justa e natural de reerguer a família das nações de fala lusa, que só por trágico acaso se desfez, é imperativa.\n(Patrícia Lino. O kit de sobrevivência do descobridor português no mundo anticolonial, 2020.)\n\nA partir da leitura do fragmento do livro “O kit de sobrevivência do descobridor português no mundo anticolonial” (Texto 4), de Patrícia Lino, infere-se que a “Portugalidade”",
+    "options": [
+      {
+        "id": "a",
+        "text": "é um elogio que a autora tece à grandeza do povo português."
+      },
+      {
+        "id": "b",
+        "text": "é um julgamento dirigido àqueles que não veem Portugal como uma constelação de estados."
+      },
+      {
+        "id": "c",
+        "text": "é uma celebração das terras de almas portuguesas, como as ex-colônias de Portugal."
+      },
+      {
+        "id": "d",
+        "text": "é uma crítica que a autora tece ao projeto colonial e civilizatório português."
+      },
+      {
+        "id": "e",
+        "text": "é uma promissora constelação de Estados que englobam as ex-colônias portuguesas."
+      }
+    ],
+    "correctOptionId": "d",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 9,
+        "url": "/question-media/oficiais/ufjf-2026-d1/p09.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2026_modulo3_dia_1.pdf",
+      "page": 9,
+      "questionNumber": 10
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2026,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2025/12/Saude-dia-1.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2025/12/GABARITO-PISM-2026-OBJETIVA-D1-P3.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 10
+    },
+    "explanation": "Gabarito oficial: D · UFJF 2026 · Dia 1 · questão 10.\n\nConceito e pré-requisitos\nA paródia imita um discurso conhecido para criticá-lo. Aqui, o texto imita um verbete científico e a fala do antigo império.\n\nResolução por etapas\n1. Identificar dados: O livro se chama “kit de sobrevivência do descobridor português no mundo anticolonial”.\n2. Escolher a estratégia: Use o título como lente: um kit para quem não aceita que o império acabou.\n3. Aplicar o conceito: Expressões como “forma de estar civilizadora”, “trágico acaso” e “necessidade justa e natural de reerguer a família” repetem, com exagero, a propaganda colonial. O efeito é a crítica ao projeto civilizatório.\n4. Justificar: A e C tomam o elogio como sincero. B inventa um julgamento contra quem discorda. E copia uma frase do texto, mas essa é a voz parodiada.\n5. Conferir: Alternativa D.\n\nPadrão de cobrança e pegadinha\nMarcar E porque está escrito no fragmento. Em texto irônico, a frase literal é a isca.\n\nRevisão ativa — responda sem consultar\n1. Que elemento fora do fragmento avisa que o texto é irônico?\n2. Que palavra apresenta a independência das colônias como azar?\n\nTransferência — Exercício autoral: como saber se “Que ótimo, mais uma prova hoje” é elogio ou ironia?\nCritérios de resposta:\n• O contexto contradiz o sentido literal.\n• A situação incômoda não combina com “ótimo”."
+  },
+  {
+    "id": "ufjf_2026_d1_q11",
+    "topicId": "bio_biotecnologia",
+    "subject": "Biologia",
+    "chapter": "Biotecnologia",
+    "prompt": "Microrganismos, plantas e animais considerados transgênicos são produzidos para expressar genes de interesse de outra espécie, passando a apresentar características que naturalmente não possuem. De forma geral, os transgênicos são utilizados em processos industriais ou para aprimorar práticas agrícolas. A produção de transgênicos está CORRETAMENTE exemplificada no processo de",
+    "options": [
+      {
+        "id": "a",
+        "text": "cruzamentos entre linhagens de uma mesma espécie de milho resultando uma linhagem híbrida que apresenta qualidade superior às de origem."
+      },
+      {
+        "id": "b",
+        "text": "incorporação do gene de uma bactéria que induz a produção de pró-toxina inseticida no genoma de milho, barateando o controle de pragas."
+      },
+      {
+        "id": "c",
+        "text": "introduzir uma combinação de genes (plasmídeo) obtida de bactérias que metabolizam petróleo em bactérias marinhas para limpeza de oceanos."
+      },
+      {
+        "id": "d",
+        "text": "plantar cultivares de trigo com diferentes interações com insetos numa mesma lavoura para garantir maior produtividade em caso de ataque de pragas."
+      },
+      {
+        "id": "e",
+        "text": "produção de raças de cachorros através de cruzamentos para obter indivíduos com características específicas e de interesse comercial."
+      }
+    ],
+    "correctOptionId": "b",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 10,
+        "url": "/question-media/oficiais/ufjf-2026-d1/p10.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2026_modulo3_dia_1.pdf",
+      "page": 10,
+      "questionNumber": 11
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2026,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2025/12/Saude-dia-1.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2025/12/GABARITO-PISM-2026-OBJETIVA-D1-P3.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 11
+    },
+    "explanation": "Gabarito oficial: B · UFJF 2026 · Dia 1 · questão 11.\n\nConceito e pré-requisitos\nTransgênico é o organismo que recebeu e expressa um gene de outra espécie. Cruzar indivíduos da mesma espécie é melhoramento clássico, não transgenia.\n\nResolução por etapas\n1. Identificar dados: O enunciado define: expressar genes de interesse “de outra espécie”.\n2. Escolher a estratégia: Em cada alternativa, procure duas espécies e um gene passando de uma para a outra.\n3. Aplicar o conceito: Em B, o gene de uma bactéria vai para o genoma do milho, que passa a produzir a pró-toxina contra insetos. É o milho Bt, com gene de Bacillus thuringiensis.\n4. Justificar: A e E são cruzamentos dentro da mesma espécie. D é plantio de variedades misturadas. C transfere genes entre bactérias marinhas e as que degradam petróleo, mas não produz o tipo de exemplo esperado; veja a pegadinha.\n5. Conferir: Alternativa B.\n\nPadrão de cobrança e pegadinha\nC confunde de verdade: passar plasmídeo de uma bactéria para outra espécie também é modificação genética. A banca quis o exemplo clássico, com gene de outra espécie incorporado ao genoma para dar ao organismo uma característica nova na agricultura. Entre as duas, B cumpre toda a definição do enunciado.\n\nRevisão ativa — responda sem consultar\n1. Por que o milho híbrido não é transgênico?\n2. Que vantagem o milho Bt traz ao agricultor?\n\nTransferência — Exercício autoral: uma bactéria produz insulina humana. Ela é transgênica? Por quê?\nCritérios de resposta:\n• Sim: expressa um gene de outra espécie, a humana.\n• O produto não existia naturalmente na bactéria."
+  },
+  {
+    "id": "ufjf_2026_d1_q12",
+    "topicId": "bio_evolucao",
+    "subject": "Biologia",
+    "chapter": "Mecanismos da Evolução Biológica",
+    "prompt": "Ao observar diferentes organismos que se alimentam de néctar ou insetos em locais de difícil acesso, é possível notar adaptações morfológicas específicas para essa função. A probóscide de uma borboleta e a língua comprida e pegajosa de um tamanduá servem, cada uma a seu modo, para alcançar o alimento em locais estreitos, como o interior de flores ou cupinzeiros. Apesar de todas essas estruturas serem utilizadas para obter alimento de maneira semelhante, pertencem a organismos de grupos distantemente aparentados na escala evolutiva. O processo biológico responsável pelas adaptações apresentadas acima é a",
+    "options": [
+      {
+        "id": "a",
+        "text": "divergência evolutiva."
+      },
+      {
+        "id": "b",
+        "text": "evolução convergente."
+      },
+      {
+        "id": "c",
+        "text": "homologia."
+      },
+      {
+        "id": "d",
+        "text": "irradiação adaptativa."
+      },
+      {
+        "id": "e",
+        "text": "seleção artificial."
+      }
+    ],
+    "correctOptionId": "b",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 10,
+        "url": "/question-media/oficiais/ufjf-2026-d1/p10.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2026_modulo3_dia_1.pdf",
+      "page": 10,
+      "questionNumber": 12
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2026,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2025/12/Saude-dia-1.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2025/12/GABARITO-PISM-2026-OBJETIVA-D1-P3.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 12
+    },
+    "explanation": "Gabarito oficial: B · UFJF 2026 · Dia 1 · questão 12.\n\nConceito e pré-requisitos\nNa convergência evolutiva, linhagens distantes desenvolvem soluções parecidas porque sofrem pressões seletivas semelhantes. As estruturas são análogas, não homólogas.\n\nResolução por etapas\n1. Identificar dados: A borboleta é inseto e o tamanduá é mamífero.\n2. Escolher a estratégia: Observe duas informações: a função é semelhante e o parentesco é distante.\n3. Aplicar o conceito: A semelhança não veio de um ancestral comum que já tivesse essa língua. Veio do mesmo problema, alcançar alimento em lugar estreito.\n4. Justificar: Homologia (C) exige a mesma origem. Divergência (A) e irradiação (D) partem de um ancestral comum para formas diferentes. Seleção artificial (E) é feita pelo ser humano.\n5. Conferir: Alternativa B.\n\nPadrão de cobrança e pegadinha\nConfundir irradiação com convergência. Na irradiação, um grupo se abre em várias formas; na convergência, grupos diferentes chegam a formas parecidas.\n\nRevisão ativa — responda sem consultar\n1. O que diferencia analogia de homologia?\n2. Que trecho do enunciado descarta ancestral comum recente?\n\nTransferência — Exercício autoral: asa de morcego e braço humano são convergência ou homologia?\nCritérios de resposta:\n• Homologia: mesma origem embrionária e ancestral mamífero comum.\n• As funções diferentes indicam divergência."
+  },
+  {
+    "id": "ufjf_2026_d1_q13",
+    "topicId": "bio_evolucao",
+    "subject": "Biologia",
+    "chapter": "Mecanismos da Evolução Biológica",
+    "prompt": "A diversidade genética entre os indivíduos de uma população é fundamental para o processo de evolução biológica. Esta afirmação está CORRETA porque a diversidade genética",
+    "options": [
+      {
+        "id": "a",
+        "text": "elimina ou impede o surgimento de mutações ao longo das gerações de indivíduos dentro de uma mesma população."
+      },
+      {
+        "id": "b",
+        "text": "faz com que todos os indivíduos dessa população tenham as mesmas chances de sobrevivência, independentemente das condições do ambiente."
+      },
+      {
+        "id": "c",
+        "text": "garante que todos os indivíduos pertencentes a essa população expressem as mesmas características fenotípicas."
+      },
+      {
+        "id": "d",
+        "text": "impede que os indivíduos da população se adaptem a novos ambientes e evita o surgimento de indivíduos não adaptados."
+      },
+      {
+        "id": "e",
+        "text": "permite que alguns indivíduos pertencentes à população tenham características vantajosas em ambientes que mudam ao longo do tempo."
+      }
+    ],
+    "correctOptionId": "e",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 10,
+        "url": "/question-media/oficiais/ufjf-2026-d1/p10.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2026_modulo3_dia_1.pdf",
+      "page": 10,
+      "questionNumber": 13
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2026,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2025/12/Saude-dia-1.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2025/12/GABARITO-PISM-2026-OBJETIVA-D1-P3.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 13
+    },
+    "explanation": "Gabarito oficial: E · UFJF 2026 · Dia 1 · questão 13.\n\nConceito e pré-requisitos\nA seleção natural só atua se houver variação hereditária. Quanto mais diversa a população, maior a chance de alguém já ter a característica que o ambiente novo favorece.\n\nResolução por etapas\n1. Identificar dados: A pergunta liga diversidade genética a evolução.\n2. Escolher a estratégia: Imagine que o ambiente mude: quem sobrevive em uma população de indivíduos iguais?\n3. Aplicar o conceito: Com diversidade, alguns indivíduos podem ter características vantajosas na nova condição e deixam mais descendentes.\n4. Justificar: A é falsa, pois mutações continuam surgindo. B e C descrevem indivíduos iguais, o contrário de diversidade. D diz que ela impediria a adaptação, e é ela que a permite.\n5. Conferir: Alternativa E.\n\nPadrão de cobrança e pegadinha\nPensar que o indivíduo muda para se adaptar. A variação já existe; o ambiente seleciona, e quem muda ao longo do tempo é a população.\n\nRevisão ativa — responda sem consultar\n1. Quais processos geram diversidade genética?\n2. Por que uma população de clones corre mais risco?\n\nTransferência — Exercício autoral: uma praga chega a dois campos, um com uma só variedade de batata e outro com dez. Qual tende a perder mais?\nCritérios de resposta:\n• O campo de variedade única.\n• Se ela for sensível, todas as plantas serão atingidas; no outro, algumas podem resistir."
+  },
+  {
+    "id": "ufjf_2026_d1_q14",
+    "topicId": "bio_genetica",
+    "subject": "Biologia",
+    "chapter": "Segunda Lei de Mendel e Interação Gênica",
+    "prompt": "Pesquisadores estão estudando o desenvolvimento de variedades de certa espécie de feijão em uma região semiárida do Brasil a fim de selecionarem plantas com sementes de coloração escura, com maior resistência à radiação solar e à desidratação. Foi observado que a coloração das sementes dessa espécie era determinada pela interação entre os genes P e I, autossômicos e independentes. O gene P condiciona a síntese de pigmentos escuros, enquanto o seu alelo condiciona a geração de sementes de cor clara. O gene I tem ação inibitória da pigmentação, enquanto o seu alelo permite a manifestação da pigmentação das sementes. Considerando esse padrão de herança genética, qual dos cruzamentos abaixo oferece a maior probabilidade de gerar plantas com sementes pigmentadas, como as procuradas pelos pesquisadores?",
+    "options": [
+      {
+        "id": "a",
+        "text": "IiPp × IiPp"
+      },
+      {
+        "id": "b",
+        "text": "IIPP × iipp"
+      },
+      {
+        "id": "c",
+        "text": "iiPp × iiPp"
+      },
+      {
+        "id": "d",
+        "text": "Iipp × IIPP"
+      },
+      {
+        "id": "e",
+        "text": "IiPP × Iipp"
+      }
+    ],
+    "correctOptionId": "c",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 11,
+        "url": "/question-media/oficiais/ufjf-2026-d1/p11.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2026_modulo3_dia_1.pdf",
+      "page": 11,
+      "questionNumber": 14
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2026,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2025/12/Saude-dia-1.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2025/12/GABARITO-PISM-2026-OBJETIVA-D1-P3.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 14
+    },
+    "explanation": "Gabarito oficial: C · UFJF 2026 · Dia 1 · questão 14.\n\nConceito e pré-requisitos\nNa epistasia dominante, um alelo de um gene impede a ação de outro gene. Aqui, basta um I para a semente não ter pigmento. Só é pigmentada a semente P_ii.\n\nResolução por etapas\n1. Identificar dados: P produz pigmento escuro; I inibe; os genes são independentes.\n2. Escolher a estratégia: Traduza “semente pigmentada”: precisa de pelo menos um P e nenhum I, ou seja, P_ii.\n3. Aplicar o conceito: Calcule cada cruzamento. A: 3/4 de P_ × 1/4 de ii = 3/16. B: todos IiPp, zero. C: ii × ii só dá ii, e Pp × Pp dá 3/4 de P_, total 3/4. D: todos recebem I de IIPP, zero. E: PP × pp dá todos Pp, e Ii × Ii dá 1/4 de ii, total 1/4.\n4. Justificar: A maior probabilidade é 3/4.\n5. Conferir: Alternativa C.\n\nPadrão de cobrança e pegadinha\nEscolher E porque um dos pais é PP. O que limita ali é o I: três em cada quatro descendentes o recebem.\n\nRevisão ativa — responda sem consultar\n1. Qual é o genótipo de toda semente pigmentada?\n2. Por que um único progenitor II zera a chance?\n\nTransferência — Exercício autoral: qual cruzamento garantiria 100% de sementes pigmentadas?\nCritérios de resposta:\n• Pais ii nos dois lados e ao menos um deles PP.\n• Exemplo: iiPP × iipp gera só iiPp."
+  },
+  {
+    "id": "ufjf_2026_d1_q15",
+    "topicId": "geo_economica_brasil",
+    "subject": "Geografia",
+    "chapter": "Matriz Energética",
+    "prompt": "Leia o texto a seguir. As fontes de energia renovável vêm sendo cada vez mais utilizadas em substituição às fontes fósseis. No entanto, sua adoção envolve uma série de fatores econômicos e ambientais.\n\nConsiderando os fatores econômicos e ambientais no texto acima,",
+    "options": [
+      {
+        "id": "a",
+        "text": "a adoção de fontes renováveis reduz a emissão de gases poluentes, mas costuma gerar mais custos de manutenção do que as fontes fósseis."
+      },
+      {
+        "id": "b",
+        "text": "a energia proveniente de fontes renováveis é inviável economicamente, sendo utilizada apenas por países ricos com grande disponibilidade de recursos naturais."
+      },
+      {
+        "id": "c",
+        "text": "as energias renováveis ajudam a reduzir a emissão de gases do efeito estufa e, a longo prazo, podem representar economia, apesar dos altos custos iniciais de instalação."
+      },
+      {
+        "id": "d",
+        "text": "as fontes de energias renováveis são isentas de qualquer impacto ambiental e por isso não exigem planejamento para sua instalação."
+      },
+      {
+        "id": "e",
+        "text": "as fontes renováveis como a solar e a eólica garantem produção constante de energia, independentemente das condições climáticas. Matemática - Objetivas"
+      }
+    ],
+    "correctOptionId": "c",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 11,
+        "url": "/question-media/oficiais/ufjf-2026-d1/p11.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2026_modulo3_dia_1.pdf",
+      "page": 11,
+      "questionNumber": 15
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2026,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2025/12/Saude-dia-1.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2025/12/GABARITO-PISM-2026-OBJETIVA-D1-P3.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 15
+    },
+    "explanation": "Gabarito oficial: C · UFJF 2026 · Dia 1 · questão 15.\n\nConceito e pré-requisitos\nFonte renovável se repõe na escala humana e, no uso, emite pouco. Isso não significa impacto zero nem produção constante.\n\nResolução por etapas\n1. Identificar dados: O texto fala de fatores econômicos e ambientais.\n2. Escolher a estratégia: Desconfie das frases absolutas: “inviável”, “isentas de qualquer impacto”, “constante”.\n3. Aplicar o conceito: C reúne os dois lados: menos gases de efeito estufa e economia a longo prazo, apesar do custo inicial alto.\n4. Justificar: A erra ao dizer que a manutenção costuma sair mais cara: sol e vento não têm custo de combustível. B ignora o uso em muitos países, inclusive o Brasil. D esquece impactos como o alagamento por hidrelétricas. E esquece que sol e vento variam.\n5. Conferir: Alternativa C.\n\nPadrão de cobrança e pegadinha\nTratar renovável como sinônimo de sem impacto. Uma grande barragem usa água, que é renovável, e pode alagar florestas e deslocar pessoas.\n\nRevisão ativa — responda sem consultar\n1. Por que a energia solar é chamada de intermitente?\n2. Qual a diferença entre custo de instalação e custo de operação?\n\nTransferência — Exercício autoral: dê uma vantagem e um cuidado necessário na instalação de um parque eólico.\nCritérios de resposta:\n• Vantagem: gera eletricidade sem queimar combustível.\n• Cuidado: aves e morcegos, ruído, uso da terra ou comunidades vizinhas."
+  },
+  {
+    "id": "ufjf_2026_d1_q16",
+    "topicId": "mat_geometria_analitica",
+    "subject": "Matemática",
+    "chapter": "Estudo Analítico da Reta",
+    "prompt": "No plano cartesiano abaixo estão representados segmentos de três retas: r, s e t.\n\n[Gráfico, no primeiro quadrante: três segmentos que, prolongados para a esquerda, se encontrariam em um mesmo ponto. O de cima é da reta r: −x + y = 2 e sobe para a direita. O do meio é da reta t e sobe com inclinação menor. O de baixo é da reta s: x + 2y = 16 e desce para a direita.]\n\nAs equações das retas r e s estão fornecidas na figura, sendo a equação da reta t da forma y = ax + b. Essas três retas se cruzam num mesmo ponto que está localizado no primeiro quadrante do plano cartesiano. Os valores dos coeficientes a e b da reta t devem ser tais que",
+    "options": [
+      {
+        "id": "a",
+        "text": "−1/2 < a < 1 e 2 < b < 8"
+      },
+      {
+        "id": "b",
+        "text": "−1 < a < 1 e 2 < b < 8"
+      },
+      {
+        "id": "c",
+        "text": "2 < a < 8 e −1/2 < b < 1"
+      },
+      {
+        "id": "d",
+        "text": "2 < a < 8 e −1 < b < 1"
+      },
+      {
+        "id": "e",
+        "text": "−1 < a < 1 e 2 < b < 16"
+      }
+    ],
+    "correctOptionId": "a",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 11,
+        "url": "/question-media/oficiais/ufjf-2026-d1/p11.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2026_modulo3_dia_1.pdf",
+      "page": 11,
+      "questionNumber": 16
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2026,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2025/12/Saude-dia-1.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2025/12/GABARITO-PISM-2026-OBJETIVA-D1-P3.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 16
+    },
+    "explanation": "Gabarito oficial: A · UFJF 2026 · Dia 1 · questão 16.\n\nConceito e pré-requisitos\nRetas que passam pelo mesmo ponto se comparam pela inclinação. À direita do ponto comum, a de maior coeficiente angular fica mais acima; à esquerda, mais abaixo.\n\nResolução por etapas\n1. Identificar dados: r: −x + y = 2, isto é, y = x + 2. s: x + 2y = 16, isto é, y = −x/2 + 8.\n2. Escolher a estratégia: Ache o ponto comum: x + 2 = −x/2 + 8, então x = 4 e y = 6.\n3. Aplicar o conceito: À direita desse ponto, t aparece entre r e s. A inclinação de t fica entre as delas: −1/2 < a < 1.\n4. Justificar: Como t passa por (4, 6), b = 6 − 4a. Para a = 1, b = 2; para a = −1/2, b = 8. Portanto 2 < b < 8.\n5. Conferir: Alternativa A.\n\nPadrão de cobrança e pegadinha\nUsar −1 em vez de −1/2 por ler o coeficiente de x em x + 2y = 16 sem isolar y. É daí que saem as alternativas B e E.\n\nRevisão ativa — responda sem consultar\n1. Por que o b de t também fica entre 2 e 8?\n2. O que aconteceria com t se a fosse igual a 1?\n\nTransferência — Exercício autoral: t passa por (4, 6) e tem a = 1/2. Calcule b e confira o intervalo.\nCritérios de resposta:\n• b = 6 − 4 × 1/2 = 4.\n• 4 está entre 2 e 8, como esperado.",
+    "figures": [
+      {
+        "url": "/question-media/figuras/ufjf_2026_d1_q16-1.webp"
+      }
+    ]
+  },
+  {
+    "id": "ufjf_2026_d1_q17",
+    "topicId": "mat_sequencias_matrizes",
+    "subject": "Matemática",
+    "chapter": "Sistemas de Equações",
+    "prompt": "Quatro amigas compraram bombons em uma doceria. Ana comprou 2 bombons de uva, 1 de morango, 1 de ameixa e pagou 15 reais. Beatriz comprou 1 bombom de uva, 1 de ameixa e pagou 8 reais. Carla comprou 2 bombons de morango, 1 de ameixa e pagou 13 reais. Já Denise comprou 1 bombom de uva, 1 de morango e 2 de ameixa.\n\nQuantos reais Denise pagou pelos bombons que comprou?",
+    "options": [
+      {
+        "id": "a",
+        "text": "12"
+      },
+      {
+        "id": "b",
+        "text": "15"
+      },
+      {
+        "id": "c",
+        "text": "16"
+      },
+      {
+        "id": "d",
+        "text": "17"
+      },
+      {
+        "id": "e",
+        "text": "21"
+      }
+    ],
+    "correctOptionId": "d",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 12,
+        "url": "/question-media/oficiais/ufjf-2026-d1/p12.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2026_modulo3_dia_1.pdf",
+      "page": 12,
+      "questionNumber": 17
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2026,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2025/12/Saude-dia-1.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2025/12/GABARITO-PISM-2026-OBJETIVA-D1-P3.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 17
+    },
+    "explanation": "Gabarito oficial: D · UFJF 2026 · Dia 1 · questão 17.\n\nConceito e pré-requisitos\nCada compra vira uma equação. Com três compras diferentes e três preços desconhecidos, o sistema dá os preços unitários.\n\nResolução por etapas\n1. Identificar dados: Uva u, morango m, ameixa a: 2u + m + a = 15; u + a = 8; 2m + a = 13.\n2. Escolher a estratégia: Use a equação mais simples para trocar uma incógnita: u = 8 − a.\n3. Aplicar o conceito: Na primeira: 16 − 2a + m + a = 15, então m = a − 1. Na terceira: 2a − 2 + a = 13, então a = 5. Daí m = 4 e u = 3.\n4. Justificar: Denise: u + m + 2a = 3 + 4 + 10 = 17. Confira Ana: 6 + 4 + 5 = 15.\n5. Conferir: Alternativa D.\n\nPadrão de cobrança e pegadinha\nParar em 12, a soma de um bombom de cada. Denise levou duas ameixas, e a alternativa A espera quem esquece disso.\n\nRevisão ativa — responda sem consultar\n1. Como conferir os três preços sem refazer a conta?\n2. Que alternativa aparece se você contar só uma ameixa?\n\nTransferência — Exercício autoral: com os mesmos preços, quanto custam 2 de uva e 3 de morango?\nCritérios de resposta:\n• 2 × 3 + 3 × 4 = 18.\n• Resposta: 18 reais."
+  },
+  {
+    "id": "ufjf_2026_d1_q18",
+    "topicId": "mat_log_exponenciais",
+    "subject": "Matemática",
+    "chapter": "Introdução aos Logaritmos",
+    "prompt": "Considere os números x, y e z definidos por\n\nx = 2^(3 + log₂5), y = 3^(2 − log₃5) e z = 6^(log₉4 × log₆3).\n\n(O sinal ^ indica o expoente.)\n\nO valor de x · y · z é",
+    "options": [
+      {
+        "id": "a",
+        "text": "52"
+      },
+      {
+        "id": "b",
+        "text": "72"
+      },
+      {
+        "id": "c",
+        "text": "144"
+      },
+      {
+        "id": "d",
+        "text": "156 · 6^(log₉4)"
+      },
+      {
+        "id": "e",
+        "text": "216 · 6^(log₉4)"
+      }
+    ],
+    "correctOptionId": "c",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 12,
+        "url": "/question-media/oficiais/ufjf-2026-d1/p12.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2026_modulo3_dia_1.pdf",
+      "page": 12,
+      "questionNumber": 18
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2026,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2025/12/Saude-dia-1.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2025/12/GABARITO-PISM-2026-OBJETIVA-D1-P3.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 18
+    },
+    "explanation": "Gabarito oficial: C · UFJF 2026 · Dia 1 · questão 18.\n\nConceito e pré-requisitos\nA chave é: a elevado ao logaritmo de N na base a é N. Antes de usá-la, separe a soma do expoente em produto e a diferença em quociente.\n\nResolução por etapas\n1. Identificar dados: x = 2^(3 + log₂5), y = 3^(2 − log₃5), z = 6^(log₉4 × log₆3).\n2. Escolher a estratégia: Procure em cada expoente um logaritmo com a mesma base da potência.\n3. Aplicar o conceito: x = 2³ × 5 = 40. y = 3² ÷ 5 = 9/5. Em z, 6^(log₆3) = 3, então z = 3^(log₉4). Como 9 = 3², log₉4 = (log₃4)/2 = log₃2, e z = 2.\n4. Justificar: x · y · z = 40 × 9/5 × 2 = 72 × 2 = 144.\n5. Conferir: Alternativa C.\n\nPadrão de cobrança e pegadinha\nParar em 72, que é o produto x · y, ou deixar z sem simplificar, como nas alternativas D e E.\n\nRevisão ativa — responda sem consultar\n1. Por que log₉4 é igual a log₃2?\n2. Qual propriedade transforma 2^(3 + k) em 8 × 2^k?\n\nTransferência — Exercício autoral: calcule 5^(1 + log₅2).\nCritérios de resposta:\n• 5 × 5^(log₅2) = 5 × 2.\n• Resposta: 10."
+  },
+  {
+    "id": "ufjf_2026_d1_q19",
+    "topicId": "mat_combinatoria",
+    "subject": "Matemática",
+    "chapter": "O Problema da Fila",
+    "prompt": "Uma pessoa elaborou uma playlist com 12 músicas diferentes, das quais 2 são do gênero sertanejo, 4 são clássicas e 6 são do gênero rock. Ela programará essa playlist para tocar três blocos de música, sendo que, em cada bloco, serão tocadas todas as músicas de um mesmo gênero musical em ordem aleatória, podendo os três blocos dos diferentes gêneros musicais serem, entre si, reproduzidos em qualquer ordem.\n\nCom essa programação feita, de quantas maneiras diferentes essa playlist poderá ser reproduzida?",
+    "options": [
+      {
+        "id": "a",
+        "text": "12!"
+      },
+      {
+        "id": "b",
+        "text": "3! × 2! × 4! × 6!"
+      },
+      {
+        "id": "c",
+        "text": "3! + 2! + 4! + 6!"
+      },
+      {
+        "id": "d",
+        "text": "3 × 2! × 4! × 6!"
+      },
+      {
+        "id": "e",
+        "text": "12 × 2! × 4! × 6!"
+      }
+    ],
+    "correctOptionId": "b",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 12,
+        "url": "/question-media/oficiais/ufjf-2026-d1/p12.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2026_modulo3_dia_1.pdf",
+      "page": 12,
+      "questionNumber": 19
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2026,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2025/12/Saude-dia-1.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2025/12/GABARITO-PISM-2026-OBJETIVA-D1-P3.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 19
+    },
+    "explanation": "Gabarito oficial: B · UFJF 2026 · Dia 1 · questão 19.\n\nConceito e pré-requisitos\nQuando elementos precisam ficar juntos, trate cada grupo como um bloco: permute os blocos e depois permute dentro de cada um. Etapas sucessivas se multiplicam.\n\nResolução por etapas\n1. Identificar dados: Há 2 sertanejas, 4 clássicas e 6 de rock, cada gênero em um bloco.\n2. Escolher a estratégia: Separe as decisões: a ordem dos blocos e a ordem das músicas dentro deles.\n3. Aplicar o conceito: Blocos: 3!. Dentro: 2!, 4! e 6!.\n4. Justificar: Todas as decisões acontecem juntas, então o total é 3! × 2! × 4! × 6!.\n5. Conferir: Alternativa B.\n\nPadrão de cobrança e pegadinha\nTrocar 3! por 3 (alternativa D). Três é o número de blocos; o número de ordens entre eles é 3 × 2 × 1 = 6. Somar as etapas leva a C.\n\nRevisão ativa — responda sem consultar\n1. Por que 12! contaria ordens proibidas?\n2. Quando se soma em vez de multiplicar?\n\nTransferência — Exercício autoral: 3 livros de Física e 2 de Química na estante, com cada matéria junta. Quantas ordens?\nCritérios de resposta:\n• 2! × 3! × 2! = 2 × 6 × 2.\n• Resposta: 24."
+  },
+  {
+    "id": "ufjf_2026_d1_q20",
+    "topicId": "mat_dados_probabilidade",
+    "subject": "Matemática",
+    "chapter": "Introdução às Probabilidades",
+    "prompt": "Laura pretende jantar em um restaurante com um grupo de doze amigos mais íntimos, dentre os quais há um casal formado por Joana e Pedro, para comemorar seu aniversário. Ao tentar fazer a reserva de uma mesa nesse restaurante para o dia do seu aniversário, foi informada que a única mesa disponível era para seis pessoas e, assim, decidiu sortear, dentre os doze amigos, quais os cinco que jantariam com ela nesse restaurante nessa data.\n\nQual é a probabilidade de o casal Joana e Pedro participarem desse jantar?",
+    "options": [
+      {
+        "id": "a",
+        "text": "1/2"
+      },
+      {
+        "id": "b",
+        "text": "1/11"
+      },
+      {
+        "id": "c",
+        "text": "2/5"
+      },
+      {
+        "id": "d",
+        "text": "5/22"
+      },
+      {
+        "id": "e",
+        "text": "5/33"
+      }
+    ],
+    "correctOptionId": "e",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 12,
+        "url": "/question-media/oficiais/ufjf-2026-d1/p12.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2026_modulo3_dia_1.pdf",
+      "page": 12,
+      "questionNumber": 20
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2026,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2025/12/Saude-dia-1.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2025/12/GABARITO-PISM-2026-OBJETIVA-D1-P3.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 20
+    },
+    "explanation": "Gabarito oficial: E · UFJF 2026 · Dia 1 · questão 20.\n\nConceito e pré-requisitos\nNo sorteio de um grupo, a ordem não importa: use combinações. Se duas pessoas já estão dentro, falta escolher só o resto do grupo.\n\nResolução por etapas\n1. Identificar dados: Laura já tem lugar. Sorteiam-se 5 entre 12 amigos.\n2. Escolher a estratégia: Conte os grupos com Joana e Pedro: os dois estão dentro, e faltam 3 entre os outros 10.\n3. Aplicar o conceito: Favoráveis: C(10,3) = 120. Possíveis: C(12,5) = 792.\n4. Justificar: 120/792 = 5/33. Outro caminho: (5/12) × (4/11) = 20/132 = 5/33.\n5. Conferir: Alternativa E.\n\nPadrão de cobrança e pegadinha\nSortear 6 em vez de 5, contando o lugar de Laura. Isso daria C(10,4)/C(12,6) = 210/924 = 5/22, que é a alternativa D.\n\nRevisão ativa — responda sem consultar\n1. Por que a mesa de seis lugares só tem cinco vagas em disputa?\n2. O que significa cada fator de (5/12) × (4/11)?\n\nTransferência — Exercício autoral: qual é a probabilidade de nenhum dos dois ser sorteado?\nCritérios de resposta:\n• C(10,5)/C(12,5) = 252/792.\n• Resposta: 7/22."
+  },
+  {
+    "id": "ufjf_2026_d2_q01",
+    "topicId": "fis_eletromagnetismo",
+    "subject": "Física",
+    "chapter": "Força Magnética e Análise de Lançamentos de Cargas em um Campo Magnético Uniforme",
+    "prompt": "Imagine um próton atingindo a magnetosfera com um certo ângulo, como mostrado na figura abaixo. A ampliação da região retangular destacada mostra, de uma forma simplificada, a situação na qual estamos interessados: um campo magnético uniforme, apontando no sentido positivo de y, e o vetor velocidade (v) forma um ângulo de 30° com o eixo y, à sua esquerda.\n\n[Figura: a Terra com o norte geográfico em cima e linhas de campo dos dois lados. Uma partícula vinda de fora chega ao lado direito. No quadro ampliado, as linhas de campo B são verticais, para cima; o eixo y aponta para cima e o x, para a direita. O vetor v aponta para cima e para a esquerda, a 30° da vertical.]\n\nSobre a trajetória da partícula, considerando um campo magnético uniforme, indique a opção CORRETA.",
+    "options": [
+      {
+        "id": "a",
+        "text": "A partícula incidente não sofrerá mudança em sua trajetória e irá manter seu movimento retilíneo inicial."
+      },
+      {
+        "id": "b",
+        "text": "A trajetória da partícula será em forma de espiral em direção ao polo norte geográfico e, em relação à posição mostrada na figura, a partícula irá girar inicialmente para dentro da folha."
+      },
+      {
+        "id": "c",
+        "text": "A trajetória da partícula será em forma de espiral em direção ao polo norte geográfico e, em relação à posição mostrada na figura, a partícula irá girar inicialmente para fora da folha."
+      },
+      {
+        "id": "d",
+        "text": "A trajetória da partícula será um círculo e, em relação à posição mostrada na figura, a partícula irá girar inicialmente para dentro da folha."
+      },
+      {
+        "id": "e",
+        "text": "A trajetória da partícula será um círculo e, em relação à posição mostrada na figura, a partícula irá girar inicialmente para fora da folha."
+      }
+    ],
+    "correctOptionId": "b",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 3,
+        "url": "/question-media/oficiais/ufjf-2026-d2/p03.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2026_modulo3_dia_2.pdf",
+      "page": 3,
+      "questionNumber": 1
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2026,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2025/12/Saude-dia-2.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/01/GABARITO-PISM-2026-OBJETIVA-D2-P3_p%C3%B3s-recursos.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 1
+    },
+    "explanation": "Gabarito oficial: B · UFJF 2026 · Dia 2 · questão 1.\n\nConceito e pré-requisitos\nA força magnética só age na parte da velocidade perpendicular ao campo. A parte paralela segue constante. Juntas, as duas fazem uma hélice.\n\nResolução por etapas\n1. Identificar dados: Campo B no sentido de +y. A velocidade faz 30° com y, inclinada para a esquerda.\n2. Escolher a estratégia: Decomponha v: uma parte ao longo de +y e outra no sentido de −x.\n3. Aplicar o conceito: A parte em +y não sofre força e leva o próton para o norte geográfico. A parte em −x produz o giro. Está formada a trajetória “em espiral”, que em Física se chama hélice.\n4. Justificar: Sentido inicial, pela mão direita: v para a esquerda e B para cima dão força para dentro da folha. A carga é positiva, então não se inverte.\n5. Conferir: Alternativa B.\n\nPadrão de cobrança e pegadinha\nMarcar círculo (D). Ele só ocorre quando a velocidade é toda perpendicular ao campo. E, se fosse um elétron, o giro inicial seria para fora.\n\nRevisão ativa — responda sem consultar\n1. Que componente da velocidade não muda?\n2. O que mudaria com um ângulo de 0° e com um de 90°?\n\nTransferência — Exercício autoral: um próton entra com velocidade paralela a B. Qual é a trajetória?\nCritérios de resposta:\n• A força é nula, pois sen 0° = 0.\n• Movimento retilíneo uniforme.",
+    "figures": [
+      {
+        "url": "/question-media/figuras/ufjf_2026_d2_q01-1.webp"
+      }
+    ]
+  },
+  {
+    "id": "ufjf_2026_d2_q02",
+    "topicId": "fis_eletromagnetismo",
+    "subject": "Física",
+    "chapter": "Campo Magnético devido à Corrente em Fio Reto e Espira: Descrição Vetorial e Aplicações",
+    "prompt": "A figura abaixo ilustra um fio condutor posicionado acima de uma bússola, distante de alguns poucos centímetros dela. Em um primeiro momento não existe corrente passando pelo fio e o ponteiro da bússola aponta para uma posição entre os indicadores 1 e 2, como mostrado na figura, em direção ao polo norte geográfico da Terra. Em um segundo momento, uma corrente i é aplicada ao fio, com o sentido da esquerda para a direita.\n\n[Figura: o fio condutor é horizontal e passa por cima de uma bússola circular, com a corrente i para a direita. No mostrador, 1 fica no alto, 2 à direita, 3 embaixo e 4 à esquerda. A agulha aponta para o alto e a direita, entre 1 e 2.]\n\nConsiderando que o campo magnético induzido pela corrente em suas redondezas é muito maior que o campo magnético terrestre, qual será a nova orientação do ponteiro da bússola após o acionamento da corrente elétrica?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O ponteiro apontará para a posição 1."
+      },
+      {
+        "id": "b",
+        "text": "O ponteiro apontará para a posição 2."
+      },
+      {
+        "id": "c",
+        "text": "O ponteiro apontará para a posição 3."
+      },
+      {
+        "id": "d",
+        "text": "O ponteiro apontará para a posição 4."
+      },
+      {
+        "id": "e",
+        "text": "O ponteiro permanecerá na mesma posição indicada na figura."
+      }
+    ],
+    "correctOptionId": "a",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 3,
+        "url": "/question-media/oficiais/ufjf-2026-d2/p03.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2026_modulo3_dia_2.pdf",
+      "page": 3,
+      "questionNumber": 2
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2026,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2025/12/Saude-dia-2.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/01/GABARITO-PISM-2026-OBJETIVA-D2-P3_p%C3%B3s-recursos.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 2
+    },
+    "explanation": "Gabarito oficial: A · UFJF 2026 · Dia 2 · questão 2.\n\nConceito e pré-requisitos\nA corrente cria um campo em círculos ao redor do fio. Pela mão direita, polegar na corrente, os dedos mostram o sentido do campo, que é oposto em cima e embaixo do fio.\n\nResolução por etapas\n1. Identificar dados: O fio está acima da bússola e a corrente vai da esquerda para a direita.\n2. Escolher a estratégia: Aponte o polegar direito para a direita e veja para onde vão os dedos por baixo do fio.\n3. Aplicar o conceito: Vistos de cima, os dedos que passam embaixo do fio apontam para o alto da figura, perpendicular ao fio. É a posição 1.\n4. Justificar: Como o campo da corrente é muito maior que o da Terra, a agulha se alinha praticamente só com ele.\n5. Conferir: Alternativa A.\n\nPadrão de cobrança e pegadinha\nUsar o sentido de cima do fio, que daria a posição 3. O enunciado diz que o fio está acima, logo a bússola está embaixo.\n\nRevisão ativa — responda sem consultar\n1. Por que a agulha fica perpendicular ao fio?\n2. O que ocorreria com a corrente invertida?\n\nTransferência — Exercício autoral: a mesma bússola é colocada sobre o fio, com a mesma corrente. Para onde aponta?\nCritérios de resposta:\n• O campo acima do fio tem sentido contrário.\n• Posição 3.",
+    "figures": [
+      {
+        "url": "/question-media/figuras/ufjf_2026_d2_q02-1.webp"
+      }
+    ]
+  },
+  {
+    "id": "ufjf_2026_d2_q03",
+    "topicId": "fis_eletromagnetismo",
+    "subject": "Física",
+    "chapter": "Análise de Força Magnética em Fios Percorridos por Correntes Contínuas",
+    "prompt": "Recentemente, o carro elétrico foi inserido nos mercados mundo afora. No entanto, o princípio de funcionamento de um motor elétrico existe desde o século XIX a partir da lei de Faraday-Neumann. No Brasil, por exemplo, o primeiro bonde elétrico foi inaugurado em 1892. A figura abaixo ilustra um motor elétrico simples, que consiste em uma espira cuja área está no plano do papel e posicionada entre os polos norte (N) e sul (S) de um imã permanente, e por onde passa uma corrente i. É necessário que a espira fique girando permanentemente na mesma direção.\n\n[Figura: ímã com o polo N à esquerda e o S à direita. Entre eles há uma espira retangular, no plano do papel. O lado esquerdo da espira é o A e o direito, o B. A corrente i entra por baixo, no lado A, e sobe.]\n\nSobre as condições de funcionamento deste motor e o movimento da espira a partir da posição inicial e sentido da corrente mostrados na figura, marque a alternativa CORRETA.",
+    "options": [
+      {
+        "id": "a",
+        "text": "A corrente deve ter um sentido único e a seção da espira identificada pela letra A irá se movimentar inicialmente para dentro do plano do papel."
+      },
+      {
+        "id": "b",
+        "text": "A corrente deve ter seu sentido invertido sempre que o plano da espira for perpendicular ao plano do papel e a seção da espira identificada pela letra A irá se movimentar inicialmente para fora do plano do papel."
+      },
+      {
+        "id": "c",
+        "text": "A corrente deve ter seu sentido invertido sempre que o plano da espira for perpendicular ao plano do papel e a seção da espira identificada pela letra A irá se movimentar inicialmente para dentro do plano do papel."
+      },
+      {
+        "id": "d",
+        "text": "A corrente deve ter seu sentido invertido sempre que o plano da espira estiver no plano do papel e a seção da espira identificada pela letra A irá se movimentar inicialmente para fora do plano do papel."
+      },
+      {
+        "id": "e",
+        "text": "A corrente deve ter seu sentido invertido sempre que o plano da espira estiver no plano do papel e a seção da espira identificada pela letra A irá se movimentar inicialmente para dentro do plano do papel."
+      }
+    ],
+    "correctOptionId": "c",
+    "difficulty": "hard",
+    "originalPages": [
+      {
+        "page": 4,
+        "url": "/question-media/oficiais/ufjf-2026-d2/p04.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2026_modulo3_dia_2.pdf",
+      "page": 4,
+      "questionNumber": 3
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2026,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2025/12/Saude-dia-2.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/01/GABARITO-PISM-2026-OBJETIVA-D2-P3_p%C3%B3s-recursos.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 3
+    },
+    "explanation": "Gabarito oficial: C · UFJF 2026 · Dia 2 · questão 3.\n\nConceito e pré-requisitos\nNo motor simples, forças opostas nos dois lados da espira formam um binário. Para o giro não voltar atrás, a corrente é invertida quando a espira fica perpendicular ao campo; quem faz isso é o comutador.\n\nResolução por etapas\n1. Identificar dados: O campo vai de N (esquerda) para S (direita). A corrente entra pelo lado A, subindo.\n2. Escolher a estratégia: Aplique a mão direita no lado A: corrente para cima, campo para a direita.\n3. Aplicar o conceito: A força em A aponta para dentro do papel. Em B a corrente desce, e a força é para fora. A espira começa a girar.\n4. Justificar: Depois de um quarto de volta, o plano da espira fica perpendicular ao papel e as forças só a esticam. Passando desse ponto, a mesma corrente freia o giro; por isso ela se inverte ali, a cada meia volta.\n5. Conferir: Alternativa C.\n\nPadrão de cobrança e pegadinha\nEscolher E: o sentido da força está certo, mas o momento da inversão não. Com a espira no plano do papel, o torque é máximo e inverter a corrente trocaria o sentido do giro.\n\nRevisão ativa — responda sem consultar\n1. Em que posição o torque é máximo e em qual é zero?\n2. Que peça do motor inverte a corrente?\n\nTransferência — Exercício autoral: se trocarmos os polos do ímã e a corrente ao mesmo tempo, o sentido do giro muda?\nCritérios de resposta:\n• A força depende do produto de corrente e campo.\n• Duas inversões se cancelam: o sentido continua o mesmo.",
+    "figures": [
+      {
+        "url": "/question-media/figuras/ufjf_2026_d2_q03-1.webp"
+      }
+    ]
+  },
+  {
+    "id": "ufjf_2026_d2_q04",
+    "topicId": "fis_fisica_moderna",
+    "subject": "Física",
+    "chapter": "Noções Básicas de Física Quântica",
+    "prompt": "O efeito fotoelétrico é um fenômeno quântico descoberto acidentalmente pelo físico Heinrich Hertz ao final do século XIX. A investigação deste efeito foi então complementada pelos físicos Philipp Lenard e finalizada por Albert Einstein. Einstein ganhou o Prêmio Nobel de Física em 1905 por este trabalho. Philipp Lenard construiu um sistema com duas placas metálicas submetidas a uma diferença de potencial no interior de uma ampola de vidro mantida no vácuo. Externamente, uma fonte de luz foi direcionada para uma das placas e, com um microamperímetro, a corrente elétrica circulando no sistema foi medida. A figura abaixo ilustra este sistema.\n\n[Figura: “Aparato experimental para o estudo do efeito fotoelétrico”. Em um tubo a vácuo há uma placa emissora e uma placa coletora. O feixe de uma fonte de luz atinge a emissora, e elétrons vão para a coletora. O circuito externo tem um microamperímetro e uma fonte de tensão.]\n\nEm relação ao efeito fotoelétrico, considerando o sistema descrito acima, marque a alternativa CORRETA.",
+    "options": [
+      {
+        "id": "a",
+        "text": "A energia cinética máxima adquirida pelo elétron emitido é influenciada tanto pela intensidade como pelo comprimento de onda da luz emitida."
+      },
+      {
+        "id": "b",
+        "text": "Em uma situação onde a luz incidente não gera corrente elétrica no sistema, deve-se aumentar a intensidade do feixe de luz para que o efeito fotoelétrico ocorra."
+      },
+      {
+        "id": "c",
+        "text": "Quanto maior a intensidade do feixe de luz incidente, maior a corrente medida."
+      },
+      {
+        "id": "d",
+        "text": "Quanto maior a intensidade do feixe de luz incidente, maior a energia cinética máxima adquirida pelo elétron emitido."
+      },
+      {
+        "id": "e",
+        "text": "Quanto maior o comprimento de onda da luz incidente, maior a energia cinética máxima adquirida pelo elétron emitido."
+      }
+    ],
+    "correctOptionId": "c",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 4,
+        "url": "/question-media/oficiais/ufjf-2026-d2/p04.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2026_modulo3_dia_2.pdf",
+      "page": 4,
+      "questionNumber": 4
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2026,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2025/12/Saude-dia-2.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/01/GABARITO-PISM-2026-OBJETIVA-D2-P3_p%C3%B3s-recursos.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 4
+    },
+    "explanation": "Gabarito oficial: C · UFJF 2026 · Dia 2 · questão 4.\n\nConceito e pré-requisitos\nNo efeito fotoelétrico, cada fóton interage com um elétron. A frequência decide se o elétron sai e com que energia; a intensidade decide quantos saem.\n\nResolução por etapas\n1. Identificar dados: Energia máxima: E = hf − φ. A intensidade não aparece nessa conta.\n2. Escolher a estratégia: Separe duas grandezas: corrente (número de elétrons) e energia de cada elétron.\n3. Aplicar o conceito: Com luz de frequência suficiente, mais intensidade significa mais fótons por segundo, mais elétrons arrancados e corrente maior.\n4. Justificar: A e D põem a intensidade na energia do elétron. B tenta resolver com intensidade o que só a frequência resolve. E inverte: comprimento de onda maior é frequência menor e fóton menos energético.\n5. Conferir: Alternativa C.\n\nPadrão de cobrança e pegadinha\nAchar que luz mais forte dá elétrons mais rápidos. Há ainda um erro no enunciado: o Prêmio Nobel de Einstein foi o de 1921. O ano de 1905 é o do artigo sobre o efeito fotoelétrico.\n\nRevisão ativa — responda sem consultar\n1. Que grandeza define se o efeito ocorre?\n2. O que acontece com a corrente se a intensidade dobrar, com a mesma frequência?\n\nTransferência — Exercício autoral: uma luz vermelha intensa não arranca elétrons de um metal, e uma ultravioleta fraca arranca. Explique.\nCritérios de resposta:\n• O fóton vermelho tem energia menor que a função trabalho.\n• O fóton ultravioleta tem frequência maior e supera esse valor.",
+    "figures": [
+      {
+        "url": "/question-media/figuras/ufjf_2026_d2_q04-1.webp"
+      }
+    ]
+  },
+  {
+    "id": "ufjf_2026_d2_q05",
+    "topicId": "fis_fisica_moderna",
+    "subject": "Física",
+    "chapter": "Noções Básicas de Física Quântica",
+    "prompt": "As leis de Newton (1643-1727) fornecem descrição precisa e útil para situações de corpos que viajam com velocidades relacionadas ao nosso cotidiano, como, por exemplo, em velocidades de meios de transporte terrestre. No entanto, conforme a velocidade de um corpo se aproxima da velocidade da luz, essas leis começam a falhar e necessitamos usar a teoria da relatividade de Einstein (1879-1955).\n\nCom base na teoria da relatividade de Einstein, selecione a alternativa CORRETA.",
+    "options": [
+      {
+        "id": "a",
+        "text": "As leis da Física são diferentes em relação a dois referenciais inerciais com velocidades distintas."
+      },
+      {
+        "id": "b",
+        "text": "A velocidade da luz no vácuo varia dependendo da velocidade do observador."
+      },
+      {
+        "id": "c",
+        "text": "O espaço será menor para quem está em movimento com velocidade próxima à velocidade da luz em relação a um observador em repouso."
+      },
+      {
+        "id": "d",
+        "text": "O tempo passa mais rápido para quem está em movimento com velocidade próxima a velocidade da luz em relação a um observador em repouso."
+      },
+      {
+        "id": "e",
+        "text": "Um corpo qualquer pode se movimentar com velocidade acima da velocidade da luz no vácuo."
+      }
+    ],
+    "correctOptionId": "c",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 5,
+        "url": "/question-media/oficiais/ufjf-2026-d2/p05.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2026_modulo3_dia_2.pdf",
+      "page": 5,
+      "questionNumber": 5
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2026,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2025/12/Saude-dia-2.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/01/GABARITO-PISM-2026-OBJETIVA-D2-P3_p%C3%B3s-recursos.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 5
+    },
+    "explanation": "Gabarito oficial: C · UFJF 2026 · Dia 2 · questão 5.\n\nConceito e pré-requisitos\nA relatividade restrita tem dois postulados: as leis da Física são as mesmas em todo referencial inercial e a velocidade da luz no vácuo é igual para todos. Deles saem a dilatação do tempo e a contração do comprimento.\n\nResolução por etapas\n1. Identificar dados: Compare cada alternativa com os dois postulados.\n2. Escolher a estratégia: A contraria o primeiro; B contraria o segundo; E ultrapassa o limite da luz.\n3. Aplicar o conceito: Sobram espaço e tempo. Para quem viaja muito rápido, a distância na direção do movimento fica menor: é a contração do comprimento.\n4. Justificar: O tempo do viajante, visto por quem está em repouso, passa mais devagar, não mais rápido. D está invertida.\n5. Conferir: Alternativa C.\n\nPadrão de cobrança e pegadinha\nTrocar o sentido da dilatação do tempo. Na história dos gêmeos, quem viaja volta mais jovem, porque para ele passou menos tempo.\n\nRevisão ativa — responda sem consultar\n1. Quais são os dois postulados?\n2. Em que direção ocorre a contração do comprimento?\n\nTransferência — Exercício autoral: múons criados no alto da atmosfera chegam ao solo antes de se desintegrar. Explique pelo ponto de vista do múon.\nCritérios de resposta:\n• Para ele, a espessura da atmosfera está contraída.\n• A distância menor cabe no seu curto tempo de vida."
+  },
+  {
+    "id": "ufjf_2026_d2_q06",
+    "topicId": "qui_cinetica",
+    "subject": "Química",
+    "chapter": "Cinética Química",
+    "prompt": "Durante uma investigação experimental, estudantes compararam a velocidade de reação entre comprimidos efervescentes, água e vinagre. Para isso, repetiram a reação variando o volume de vinagre, a temperatura da água e os comprimidos inteiros e triturados.\n\nQual alternativa descreve CORRETAMENTE os fatores que influenciaram a velocidade da reação observada pelos estudantes?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A elevação da temperatura diminuiu a frequência das colisões entre reagentes e diminuiu a velocidade da reação."
+      },
+      {
+        "id": "b",
+        "text": "A elevação da temperatura e da superfície de contato aumentou as colisões e aumentou a velocidade da reação."
+      },
+      {
+        "id": "c",
+        "text": "A variação da concentração do vinagre não afetou a velocidade da reação."
+      },
+      {
+        "id": "d",
+        "text": "O aumento da massa total dos reagentes alterou a velocidade da reação."
+      },
+      {
+        "id": "e",
+        "text": "O uso de comprimido inteiro acelerou a velocidade da reação por aumentar a superfície de contato em comparação com o comprimido triturado."
+      }
+    ],
+    "correctOptionId": "b",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 5,
+        "url": "/question-media/oficiais/ufjf-2026-d2/p05.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2026_modulo3_dia_2.pdf",
+      "page": 5,
+      "questionNumber": 6
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2026,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2025/12/Saude-dia-2.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/01/GABARITO-PISM-2026-OBJETIVA-D2-P3_p%C3%B3s-recursos.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 6
+    },
+    "explanation": "Gabarito oficial: B · UFJF 2026 · Dia 2 · questão 6.\n\nConceito e pré-requisitos\nA reação fica mais rápida quando há mais colisões eficazes por segundo. Temperatura, superfície de contato e concentração aumentam essas colisões.\n\nResolução por etapas\n1. Identificar dados: Os estudantes variaram temperatura, volume de vinagre e forma do comprimido.\n2. Escolher a estratégia: Para cada fator, pergunte o que ele faz com as colisões.\n3. Aplicar o conceito: Mais quente: partículas mais rápidas e mais energéticas. Triturado: mais área exposta. Os dois aumentam as colisões e a velocidade.\n4. Justificar: A inverte o efeito da temperatura. C nega o da concentração. D fala de massa total, que muda a quantidade de gás formado, mas não é o fator que explica a rapidez. E troca o comprimido inteiro pelo triturado.\n5. Conferir: Alternativa B.\n\nPadrão de cobrança e pegadinha\nConfundir quanto se forma com quão rápido se forma. Dois comprimidos produzem mais gás, mas isso não é, por si, o que se pergunta.\n\nRevisão ativa — responda sem consultar\n1. Por que o pó reage mais rápido que o inteiro?\n2. O que a temperatura muda, além do número de colisões?\n\nTransferência — Exercício autoral: por que lascas de lenha pegam fogo mais depressa que uma tora?\nCritérios de resposta:\n• Têm maior superfície de contato com o oxigênio.\n• Há mais colisões por segundo."
+  },
+  {
+    "id": "ufjf_2026_d2_q07",
+    "topicId": "qui_oxirreducao",
+    "subject": "Química",
+    "chapter": "Processos de Oxirredução",
+    "prompt": "Durante a manutenção de estruturas metálicas expostas à umidade, uma equipe técnica observou a formação de oxidação em suas superfícies. Esse processo ocorre por uma reação de oxirredução, em que o metal doa elétrons ao reagir com espécies oxidantes, sendo convertido em íons.\n\nQual equação a seguir representa CORRETAMENTE uma reação de oxirredução balanceada?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Fe(s) + 2 O₂(g) → FeO₂(s)"
+      },
+      {
+        "id": "b",
+        "text": "2 Fe(s) + 3 O₂(g) → 2 Fe₃O₄(s)"
+      },
+      {
+        "id": "c",
+        "text": "Fe(s) + Cu²⁺(aq) → Fe²⁺(aq) + Cu(s)"
+      },
+      {
+        "id": "d",
+        "text": "Cu(s) + 2 H⁺(aq) → Cu²⁺(aq) + H₂O(ℓ)"
+      },
+      {
+        "id": "e",
+        "text": "Zn(s) + Cℓ₂(g) → ZnCℓ(s)"
+      }
+    ],
+    "correctOptionId": "c",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 5,
+        "url": "/question-media/oficiais/ufjf-2026-d2/p05.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2026_modulo3_dia_2.pdf",
+      "page": 5,
+      "questionNumber": 7
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2026,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2025/12/Saude-dia-2.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/01/GABARITO-PISM-2026-OBJETIVA-D2-P3_p%C3%B3s-recursos.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 7
+    },
+    "explanation": "Gabarito oficial: C · UFJF 2026 · Dia 2 · questão 7.\n\nConceito e pré-requisitos\nUma equação redox precisa passar por três testes: mesmo número de átomos, mesma carga total e fórmulas que existem. Se há oxidação, há redução.\n\nResolução por etapas\n1. Identificar dados: O metal perde elétrons e vira íon.\n2. Escolher a estratégia: Teste cada alternativa: átomos, cargas e fórmulas.\n3. Aplicar o conceito: C: Fe + Cu²⁺ → Fe²⁺ + Cu. Um átomo de cada lado, carga +2 dos dois lados. O ferro perde 2 elétrons e o cobre ganha 2.\n4. Justificar: A: 4 oxigênios à esquerda e 2 à direita. B: 2 ferros viram 6. D: aparece oxigênio só nos produtos. E: 2 cloros viram 1, e o sal correto é ZnCl₂.\n5. Conferir: Alternativa C.\n\nPadrão de cobrança e pegadinha\nMarcar A ou B porque ferrugem lembra oxigênio. A pergunta não é qual equação descreve a ferrugem, e sim qual está balanceada.\n\nRevisão ativa — responda sem consultar\n1. Quem é o agente oxidante na alternativa C?\n2. Como a carga ajuda a conferir uma equação iônica?\n\nTransferência — Exercício autoral: balanceie Aℓ + Cu²⁺ → Aℓ³⁺ + Cu.\nCritérios de resposta:\n• O alumínio perde 3 elétrons e o cobre ganha 2; o mínimo comum é 6.\n• 2 Aℓ + 3 Cu²⁺ → 2 Aℓ³⁺ + 3 Cu."
+  },
+  {
+    "id": "ufjf_2026_d2_q08",
+    "topicId": "qui_equilibrio",
+    "subject": "Química",
+    "chapter": "Deslocamento de Equilíbrio",
+    "prompt": "Durante a síntese da amônia pelo processo de Haber-Bosch, utiliza-se um catalisador metálico para acelerar a reação entre nitrogênio e hidrogênio.\n\nN₂(g) + 3 H₂(g) ⇌ 2 NH₃(g)   ΔH < 0\n\nConsiderando as teorias sobre equilíbrio químico, é CORRETO afirmar que o catalisador",
+    "options": [
+      {
+        "id": "a",
+        "text": "acelera a reação direta e retarda a reação inversa, favorecendo a formação de produtos."
+      },
+      {
+        "id": "b",
+        "text": "aumenta a velocidade de ambas as reações (direta e inversa), sem alterar a posição do equilíbrio."
+      },
+      {
+        "id": "c",
+        "text": "consome parte dos reagentes, promovendo um novo equilíbrio mais favorável aos produtos."
+      },
+      {
+        "id": "d",
+        "text": "desloca o equilíbrio químico para o lado que libera calor, aumentando o rendimento da reação."
+      },
+      {
+        "id": "e",
+        "text": "diminui a energia dos reagentes e, por isso, aumenta a formação dos produtos."
+      }
+    ],
+    "correctOptionId": "b",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 6,
+        "url": "/question-media/oficiais/ufjf-2026-d2/p06.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2026_modulo3_dia_2.pdf",
+      "page": 6,
+      "questionNumber": 8
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2026,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2025/12/Saude-dia-2.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/01/GABARITO-PISM-2026-OBJETIVA-D2-P3_p%C3%B3s-recursos.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 8
+    },
+    "explanation": "Gabarito oficial: B · UFJF 2026 · Dia 2 · questão 8.\n\nConceito e pré-requisitos\nO catalisador abre um caminho com energia de ativação menor para a ida e para a volta. O equilíbrio chega antes, mas no mesmo ponto.\n\nResolução por etapas\n1. Identificar dados: A síntese da amônia é reversível e tem ΔH < 0.\n2. Escolher a estratégia: Separe duas perguntas: quão rápido e até onde.\n3. Aplicar o conceito: O catalisador só responde à primeira. Ele acelera as duas reações na mesma proporção, sem mudar a constante de equilíbrio.\n4. Justificar: A diz que a inversa é retardada. C diz que o catalisador consome reagentes. D e E prometem mais produto, e isso depende de pressão, temperatura ou concentração.\n5. Conferir: Alternativa B.\n\nPadrão de cobrança e pegadinha\nPensar que mais rápido significa mais rendimento. Na indústria, o rendimento vem da pressão alta e da retirada da amônia; o ferro só apressa.\n\nRevisão ativa — responda sem consultar\n1. O que o catalisador muda no gráfico de energia?\n2. Que mudança de pressão favorece a amônia?\n\nTransferência — Exercício autoral: em N₂ + 3 H₂ ⇌ 2 NH₃, o que faz um aumento de temperatura com o rendimento?\nCritérios de resposta:\n• A reação direta é exotérmica, então o equilíbrio se desloca para os reagentes.\n• O rendimento cai, embora a velocidade aumente."
+  },
+  {
+    "id": "ufjf_2026_d2_q09",
+    "topicId": "qui_polaridade_geometria",
+    "subject": "Química",
+    "chapter": "Ligações Químicas e Alotropia",
+    "prompt": "Analise a fórmula eletrônica de Lewis do BF₃ e assinale a alternativa CORRETA.\n\n[Fórmula: o B fica no centro. Há um F em cima, um à esquerda e um à direita. Entre o B e cada F há um par de elétrons, e cada F tem ainda três pares ao redor.]",
+    "options": [
+      {
+        "id": "a",
+        "text": "A fórmula eletrônica do BF₃ mostra que o B e o F alcançam a estabilidade, como os gases nobres, completando a camada de valência."
+      },
+      {
+        "id": "b",
+        "text": "A fórmula eletrônica de Lewis mostra que o boro não obedece à regra do octeto no BF₃."
+      },
+      {
+        "id": "c",
+        "text": "A ligação química, representada na fórmula eletrônica do BF₃, é a iônica, uma vez que o Flúor é o átomo mais eletronegativo."
+      },
+      {
+        "id": "d",
+        "text": "O alto valor de eletronegatividade do flúor gera uma polaridade na molécula BF₃, tornando-a polar."
+      },
+      {
+        "id": "e",
+        "text": "Os átomos de boro e flúor, para se ligarem, seguem a regra do octeto, pois, se não a seguissem, a ligação não se manteria."
+      }
+    ],
+    "correctOptionId": "b",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 6,
+        "url": "/question-media/oficiais/ufjf-2026-d2/p06.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2026_modulo3_dia_2.pdf",
+      "page": 6,
+      "questionNumber": 9
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2026,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2025/12/Saude-dia-2.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/01/GABARITO-PISM-2026-OBJETIVA-D2-P3_p%C3%B3s-recursos.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 9
+    },
+    "explanation": "Gabarito oficial: B · UFJF 2026 · Dia 2 · questão 9.\n\nConceito e pré-requisitos\nO boro tem 3 elétrons de valência. Fazendo três ligações covalentes, fica com 6 elétrons ao redor, não 8. É uma exceção à regra do octeto.\n\nResolução por etapas\n1. Identificar dados: Na fórmula, o B aparece com três pares de elétrons, um com cada F.\n2. Escolher a estratégia: Conte os elétrons ao redor de cada átomo.\n3. Aplicar o conceito: Cada F tem 8: três pares isolados e um compartilhado. O B tem 6. Ele não obedece ao octeto.\n4. Justificar: A e E dizem que obedece. C chama a ligação de iônica, mas os elétrons são compartilhados. D esquece a geometria: a molécula é trigonal plana e as três polaridades se anulam.\n5. Conferir: Alternativa B.\n\nPadrão de cobrança e pegadinha\nConcluir que a molécula é polar porque cada ligação B–F é. Polaridade da molécula depende também da simetria.\n\nRevisão ativa — responda sem consultar\n1. Quantos elétrons há ao redor do boro no BF₃?\n2. Por que ligações polares podem formar molécula apolar?\n\nTransferência — Exercício autoral: NH₃ e BF₃ têm três ligações. Por que só o NH₃ é polar?\nCritérios de resposta:\n• O nitrogênio tem um par isolado, e a molécula é piramidal.\n• No BF₃, plano e simétrico, os vetores se cancelam.",
+    "figures": [
+      {
+        "url": "/question-media/figuras/ufjf_2026_d2_q09-1.webp"
+      }
+    ]
+  },
+  {
+    "id": "ufjf_2026_d2_q10",
+    "topicId": "qui_organica_fundamentos",
+    "subject": "Química",
+    "chapter": "Isomeria",
+    "prompt": "Na retina, uma camada que fica na parte posterior do olho, existem células fotorreceptoras contendo uma substância chamada cis retinal. Ao incidir a luz ocorre a transformação de cis retinal em trans retinal, gerando um impulso elétrico, que é enviado ao cérebro, possibilitando a interpretação do que é visto.\n\nSobre as substâncias cis-retinal e trans-retinal, assinale a alternativa CORRETA.",
+    "options": [
+      {
+        "id": "a",
+        "text": "A substância cis retinal é um isômero geométrico da trans retinal e elas possuem propriedades físicas diferentes."
+      },
+      {
+        "id": "b",
+        "text": "A substância cis retinal é um isômero óptico da trans retinal, já que a luz interfere na posição dos átomos na cadeia."
+      },
+      {
+        "id": "c",
+        "text": "A substância cis retinal se converte em seu isômero trans retinal porque as ligações duplas mudaram de posição na cadeia."
+      },
+      {
+        "id": "d",
+        "text": "A substância trans retinal apresenta o substituinte no mesmo lado do eixo traçado ao longo das ligações duplas."
+      },
+      {
+        "id": "e",
+        "text": "A substância trans retinal é produzida a partir da incidência de luz, sem que haja modificação da posição no espaço dos substituintes presentes nos carbonos da dupla ligação. Geografia - Objetivas"
+      }
+    ],
+    "correctOptionId": "a",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 6,
+        "url": "/question-media/oficiais/ufjf-2026-d2/p06.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2026_modulo3_dia_2.pdf",
+      "page": 6,
+      "questionNumber": 10
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2026,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2025/12/Saude-dia-2.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/01/GABARITO-PISM-2026-OBJETIVA-D2-P3_p%C3%B3s-recursos.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 10
+    },
+    "explanation": "Gabarito oficial: A · UFJF 2026 · Dia 2 · questão 10.\n\nConceito e pré-requisitos\nIsômeros geométricos têm os mesmos átomos e as mesmas ligações, mas arranjo espacial diferente em torno de uma dupla, que não gira livremente. Por isso têm propriedades físicas diferentes.\n\nResolução por etapas\n1. Identificar dados: Cis e trans são nomes de posição em relação à dupla ligação.\n2. Escolher a estratégia: Pergunte o que mudou: a fórmula, a posição da dupla ou o lado dos grupos?\n3. Aplicar o conceito: Só mudou o lado dos grupos. É isomeria geométrica, e pontos de fusão e solubilidade, por exemplo, mudam.\n4. Justificar: B troca por isomeria óptica, que depende de quiralidade. C diz que a dupla mudou de lugar. D descreve o cis, com grupos do mesmo lado. E nega a mudança espacial, que é justamente o que a luz provoca.\n5. Conferir: Alternativa A.\n\nPadrão de cobrança e pegadinha\nMarcar B pela presença de luz. Óptica, em isomeria, se refere ao desvio da luz polarizada, não a uma reação provocada por luz.\n\nRevisão ativa — responda sem consultar\n1. Por que a dupla ligação permite cis e trans?\n2. O que muda no espaço quando o cis vira trans?\n\nTransferência — Exercício autoral: o but-2-eno e o but-1-eno são isômeros geométricos entre si?\nCritérios de resposta:\n• Não: a dupla está em posições diferentes, então são isômeros de posição.\n• O but-2-eno sozinho tem as formas cis e trans."
+  },
+  {
+    "id": "ufjf_2026_d2_q11",
+    "topicId": "geo_globalizacao_economica",
+    "subject": "Geografia",
+    "chapter": "Unilateralismo e Multilateralismo",
+    "prompt": "Observe a charge abaixo.\n\n[Charge: um boneco joão-bobo, daqueles que balançam e voltam ao lugar, traz na barriga o emblema da ONU. De cada lado há um soldado armado e com ar de deboche; um deles o empurra. O boneco balança e sorri sem graça.]\n\nA charge acima utiliza o humor irônico para destacar os desafios enfrentados por organizações internacionais, como a ONU, na promoção da cooperação entre países. No cenário global, essas instituições são formadas por diversos Estados que buscam atuar juntos para enfrentar problemas comuns e influenciar decisões que impactam os países, especialmente em questões que ultrapassam suas fronteiras nacionais.\n\nAssinale a alternativa CORRETA que apresenta um dos principais desafios enfrentados pelas organizações internacionais.",
+    "options": [
+      {
+        "id": "a",
+        "text": "As organizações internacionais têm total autonomia para agir sem precisar negociar com os países membros."
+      },
+      {
+        "id": "b",
+        "text": "As organizações internacionais possuem poder legal e podem impor suas decisões a todos os países membros."
+      },
+      {
+        "id": "c",
+        "text": "As diferenças de prioridades políticas, econômicas e sociais entre os Estados não influenciam a atuação das organizações internacionais."
+      },
+      {
+        "id": "d",
+        "text": "Como as organizações internacionais são totalmente independentes dos países, não enfrentam problemas financeiros para manterem suas atividades."
+      },
+      {
+        "id": "e",
+        "text": "Alguns países-membros têm mais influência do que outros nas decisões tomadas pelas organizações internacionais, dificultando a representação justa de todos."
+      }
+    ],
+    "correctOptionId": "e",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 7,
+        "url": "/question-media/oficiais/ufjf-2026-d2/p07.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2026_modulo3_dia_2.pdf",
+      "page": 7,
+      "questionNumber": 11
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2026,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2025/12/Saude-dia-2.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/01/GABARITO-PISM-2026-OBJETIVA-D2-P3_p%C3%B3s-recursos.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 11
+    },
+    "explanation": "Gabarito oficial: E · UFJF 2026 · Dia 2 · questão 11.\n\nConceito e pré-requisitos\nOrganizações internacionais são formadas por Estados soberanos. Dependem da vontade, do dinheiro e do voto deles, e nem todos têm o mesmo peso.\n\nResolução por etapas\n1. Identificar dados: A charge põe a ONU como um joão-bobo, empurrado por soldados: ela balança, mas não consegue detê-los.\n2. Escolher a estratégia: Procure a alternativa que descreve um desafio real, sem palavras absolutas.\n3. Aplicar o conceito: Alguns países pesam mais nas decisões. No Conselho de Segurança, cinco membros permanentes têm poder de veto. Isso dificulta uma representação justa.\n4. Justificar: A e B dão às organizações um poder que elas não têm. C nega a influência das diferenças entre países. D ignora que o orçamento vem das contribuições dos membros.\n5. Conferir: Alternativa E.\n\nPadrão de cobrança e pegadinha\nImaginar a ONU como um governo mundial. Ela negocia; resoluções obrigatórias dependem do Conselho de Segurança e podem ser vetadas.\n\nRevisão ativa — responda sem consultar\n1. Quais países têm poder de veto?\n2. Por que atrasos nas contribuições enfraquecem a ONU?\n\nTransferência — Exercício autoral: dê um argumento a favor e um contra a ampliação do Conselho de Segurança.\nCritérios de resposta:\n• A favor: representaria melhor o mundo atual, com África e América Latina.\n• Contra: mais vetos ou interesses poderiam travar as decisões."
+  },
+  {
+    "id": "ufjf_2026_d2_q12",
+    "topicId": "geo_geopolitica_regional",
+    "subject": "Geografia",
+    "chapter": "Geografia do Oriente Médio",
+    "prompt": "Leia o excerto abaixo. Com escassas opções militares à mão, o Irã voltou a ameaçar fechar o estreito de Ormuz neste domingo (22), após ser alvejado diretamente pelos Estados Unidos pela primeira vez nos 46 anos de história como República Islâmica.\n\nNo mês de junho de 2025, Israel e Irã iniciaram uma guerra que foi acirrada com a entrada dos Estados Unidos no conflito. Após o ataque americano, o país do Oriente Médio ameaçou retaliar e fechar o estreito de Ormuz.\n\nO estreito de Ormuz se configura como uma importante arma geopolítica do Irã porque",
+    "options": [
+      {
+        "id": "a",
+        "text": "corresponde à localização ideal para instalação de bases militares."
+      },
+      {
+        "id": "b",
+        "text": "corresponde a uma das principais rotas de exportação de petróleo."
+      },
+      {
+        "id": "c",
+        "text": "corresponde à principal rota logística de comunicação com o Ocidente."
+      },
+      {
+        "id": "d",
+        "text": "corresponde à área privilegiada para exportação de minerais metálicos."
+      },
+      {
+        "id": "e",
+        "text": "corresponde à localização da principal plataforma produtora de petróleo."
+      }
+    ],
+    "correctOptionId": "b",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 7,
+        "url": "/question-media/oficiais/ufjf-2026-d2/p07.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2026_modulo3_dia_2.pdf",
+      "page": 7,
+      "questionNumber": 12
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2026,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2025/12/Saude-dia-2.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/01/GABARITO-PISM-2026-OBJETIVA-D2-P3_p%C3%B3s-recursos.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 12
+    },
+    "explanation": "Gabarito oficial: B · UFJF 2026 · Dia 2 · questão 12.\n\nConceito e pré-requisitos\nUm estreito vira instrumento de poder quando muito comércio depende dele e há poucas rotas alternativas. Ormuz liga o Golfo Pérsico ao Golfo de Omã.\n\nResolução por etapas\n1. Identificar dados: O texto diz que o Irã ameaça fechar o estreito como retaliação.\n2. Escolher a estratégia: Pergunte o que passa por ali que o mundo sentiria falta.\n3. Aplicar o conceito: Passa perto de um quinto do petróleo consumido no mundo, vindo de países como Arábia Saudita, Iraque, Kuwait e Emirados. Fechá-lo elevaria os preços globais.\n4. Justificar: A, C e D não explicam o peso econômico. E confunde lugar de passagem com lugar de extração.\n5. Conferir: Alternativa B.\n\nPadrão de cobrança e pegadinha\nMarcar E por lembrar de petróleo. O estreito é rota, não plataforma: a força do Irã está em poder bloquear o caminho.\n\nRevisão ativa — responda sem consultar\n1. Que dois corpos de água o estreito liga?\n2. Por que o bloqueio também prejudicaria o próprio Irã?\n\nTransferência — Exercício autoral: cite outra passagem marítima estratégica e o que ela encurta.\nCritérios de resposta:\n• Exemplo: canal de Suez, entre Europa e Ásia, sem contornar a África.\n• Também valem Malaca, Panamá ou Bab el-Mandeb, com explicação."
+  },
+  {
+    "id": "ufjf_2026_d2_q13",
+    "topicId": "geo_globalizacao_economica",
+    "subject": "Geografia",
+    "chapter": "Geografia do Turismo",
+    "prompt": "Analise a manchete a seguir.\n\n“Fernando de Noronha passa a controlar número de visitantes com base nos dados de turistas no Parque Nacional Marinho”\n(Ana Clara Marinho. G1, 21.08.2023.)\n\nFernando de Noronha é um destino turístico muito procurado devido às suas belezas naturais e biodiversidade.\n\nCom base na manchete e nos conhecimentos sobre os fluxos turísticos contemporâneos, assinale a alternativa CORRETA.",
+    "options": [
+      {
+        "id": "a",
+        "text": "A limitação do turismo tem como principal objetivo ampliar o acesso da população de baixa renda ao arquipélago."
+      },
+      {
+        "id": "b",
+        "text": "A cultura local não sofre alterações significativas com o turismo, pois os visitantes permanecem isolados das comunidades residentes."
+      },
+      {
+        "id": "c",
+        "text": "A atividade turística em Fernando de Noronha não causa impactos relevantes, pois é praticada em áreas protegidas e com fiscalização constante."
+      },
+      {
+        "id": "d",
+        "text": "O turismo de massa é incentivado no arquipélago como estratégia oficial para aumentar a arrecadação pública, sem considerar limites ambientais."
+      },
+      {
+        "id": "e",
+        "text": "O controle da entrada de turistas em Fernando de Noronha busca equilibrar a preservação ambiental e o desenvolvimento econômico sustentável."
+      }
+    ],
+    "correctOptionId": "e",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 8,
+        "url": "/question-media/oficiais/ufjf-2026-d2/p08.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2026_modulo3_dia_2.pdf",
+      "page": 8,
+      "questionNumber": 13
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2026,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2025/12/Saude-dia-2.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/01/GABARITO-PISM-2026-OBJETIVA-D2-P3_p%C3%B3s-recursos.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 13
+    },
+    "explanation": "Gabarito oficial: E · UFJF 2026 · Dia 2 · questão 13.\n\nConceito e pré-requisitos\nCapacidade de carga é o número de visitantes que um lugar suporta sem se degradar. Controlar a entrada busca manter o ambiente e a própria atividade turística.\n\nResolução por etapas\n1. Identificar dados: A manchete informa que Noronha controla o número de visitantes.\n2. Escolher a estratégia: Pergunte para que serve um limite de entrada em uma ilha.\n3. Aplicar o conceito: A ilha é pequena, com pouca água e ecossistema sensível. O limite protege o ambiente e garante que o turismo continue gerando renda.\n4. Justificar: A não combina: menos vagas não barateiam a viagem. B e C negam impactos que o controle procura reduzir. D descreve o oposto da medida.\n5. Conferir: Alternativa E.\n\nPadrão de cobrança e pegadinha\nAchar que área protegida não sofre impacto. A proteção existe porque o risco existe.\n\nRevisão ativa — responda sem consultar\n1. O que é capacidade de carga?\n2. Que recursos de uma ilha limitam o turismo?\n\nTransferência — Exercício autoral: cite duas medidas, além do limite de visitantes, para um turismo sustentável em ilhas.\nCritérios de resposta:\n• Taxa ambiental, gestão de resíduos ou uso de energia limpa.\n• Participação e renda para a comunidade local."
+  },
+  {
+    "id": "ufjf_2026_d2_q14",
+    "topicId": "geo_cartografia",
+    "subject": "Geografia",
+    "chapter": "Representações Gráficas e Cartográficas",
+    "prompt": "Analise a representação a seguir.\n\n[Mapa em anamorfose do Brasil, com a densidade demográfica por microrregião. O litoral e o Sudeste aparecem muito inchados, e o Norte e o interior, reduzidos a áreas mínimas. Ao lado, um mapa pequeno mostra o formato real do país.]\n(Hervé Théry e Neli Aparecida de Mello Théry. Atlas do Brasil, 2018.)\n\nA distribuição da população pelo território brasileiro não é homogênea. Algumas áreas são muito povoadas, enquanto outras possuem baixíssima densidade populacional.\n\nUma importante área de baixo contingente demográfico no Brasil associa-se à (ao)",
+    "options": [
+      {
+        "id": "a",
+        "text": "espaço rural."
+      },
+      {
+        "id": "b",
+        "text": "região amazônica."
+      },
+      {
+        "id": "c",
+        "text": "recôncavo baiano."
+      },
+      {
+        "id": "d",
+        "text": "extensão litorânea."
+      },
+      {
+        "id": "e",
+        "text": "planalto setentrional."
+      }
+    ],
+    "correctOptionId": "b",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 8,
+        "url": "/question-media/oficiais/ufjf-2026-d2/p08.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2026_modulo3_dia_2.pdf",
+      "page": 8,
+      "questionNumber": 14
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2026,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2025/12/Saude-dia-2.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/01/GABARITO-PISM-2026-OBJETIVA-D2-P3_p%C3%B3s-recursos.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 14
+    },
+    "explanation": "Gabarito oficial: B · UFJF 2026 · Dia 2 · questão 14.\n\nConceito e pré-requisitos\nNa anamorfose, o tamanho de cada área no mapa é proporcional ao dado, não ao território real. Áreas inchadas têm valor alto; áreas espremidas, valor baixo.\n\nResolução por etapas\n1. Identificar dados: O mapa mostra a densidade demográfica por microrregião.\n2. Escolher a estratégia: Compare com o mapa de referência: o que encolheu?\n3. Aplicar o conceito: O Norte quase some, reduzido a riscos, e o litoral incha. A região amazônica tem baixo contingente e baixa densidade.\n4. Justificar: C e D são áreas povoadas desde a colonização. A não é uma região do mapa. E não corresponde a uma área de vazio demográfico destacada.\n5. Conferir: Alternativa B.\n\nPadrão de cobrança e pegadinha\nLer a anamorfose como mapa comum e pensar que a área pequena é um território pequeno. O Amazonas é o maior estado do país.\n\nRevisão ativa — responda sem consultar\n1. O que o tamanho representa numa anamorfose?\n2. Por que o litoral concentra população?\n\nTransferência — Exercício autoral: em uma anamorfose do PIB por estado, qual estado apareceria mais inchado?\nCritérios de resposta:\n• São Paulo, pelo maior PIB do país.\n• O tamanho seria proporcional ao PIB, não à área.",
+    "figures": [
+      {
+        "url": "/question-media/figuras/ufjf_2026_d2_q14-1.webp"
+      }
+    ]
+  },
+  {
+    "id": "ufjf_2026_d2_q15",
+    "topicId": "geo_geopolitica_regional",
+    "subject": "Geografia",
+    "chapter": "Tensões Geopolíticas na Europa",
+    "prompt": "Leia o excerto abaixo. A vida dos imigrantes brasileiros pode ficar mais difícil no país com o aumento da participação política da AfD no Bundetag (Câmara Baixa do Parlamento Alemão).\n\nA AfD é um partido que tem ganhado força nas eleições parlamentares da Alemanha, principalmente com discursos contrários à imigração e com pautas nacionalistas.\n\nCom base nesse contexto, marque a alternativa CORRETA.",
+    "options": [
+      {
+        "id": "a",
+        "text": "A participação da AfD no Budestag não tem impacto sobre as políticas migratórias, pois a Alemanha mantém uma postura neutra e técnica com relação à entrada de estrangeiros."
+      },
+      {
+        "id": "b",
+        "text": "O crescimento da AfD no Parlamento Alemão está associado a uma postura crítica à globalização e tende a intensificar a xenofobia, dificultando a vida dos imigrantes, inclusive brasileiros."
+      },
+      {
+        "id": "c",
+        "text": "A ascensão da AfD indica uma estabilidade democrática, pois expressa a diversidade ideológica e garante a inclusão de perspectivas alternativas ao debate público sobre imigração e identidade nacional."
+      },
+      {
+        "id": "d",
+        "text": "O aumento da representatividade da AfD indica o sucesso da política multicultural alemã, que tem gerado tensões apenas em grupos recém chegados e não afeta a comunidade de imigrantes já estabelecidas."
+      },
+      {
+        "id": "e",
+        "text": "O fortalecimento de partidos como a AfD não representa uma preocupação para imigrantes brasileiros, pois o foco maior das críticas desses políticos recai sobre migrantes do norte da África e do Oriente Médio. História - Objetivas"
+      }
+    ],
+    "correctOptionId": "b",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 9,
+        "url": "/question-media/oficiais/ufjf-2026-d2/p09.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2026_modulo3_dia_2.pdf",
+      "page": 9,
+      "questionNumber": 15
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2026,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2025/12/Saude-dia-2.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/01/GABARITO-PISM-2026-OBJETIVA-D2-P3_p%C3%B3s-recursos.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 15
+    },
+    "explanation": "Gabarito oficial: B · UFJF 2026 · Dia 2 · questão 15.\n\nConceito e pré-requisitos\nA ultradireita europeia une nacionalismo, crítica à globalização e rejeição à imigração. Mais cadeiras no parlamento dão força a essas pautas.\n\nResolução por etapas\n1. Identificar dados: A AfD ganha espaço com discurso contrário à imigração.\n2. Escolher a estratégia: O próprio trecho diz que a vida dos brasileiros “pode ficar mais difícil”. Procure a alternativa coerente com isso.\n3. Aplicar o conceito: B liga crescimento do partido, crítica à globalização e aumento da xenofobia, inclusive contra brasileiros.\n4. Justificar: A e E negam qualquer efeito, contra o texto. C trata o avanço como sinal de estabilidade e inclusão. D fala em sucesso do multiculturalismo, que o partido combate.\n5. Conferir: Alternativa B.\n\nPadrão de cobrança e pegadinha\nMarcar E por saber que o discurso mira sobretudo muçulmanos e africanos. Regras migratórias mais duras atingem os outros grupos também.\n\nRevisão ativa — responda sem consultar\n1. Que pautas definem a AfD?\n2. Como um partido fora do governo pode influenciar as leis?\n\nTransferência — Exercício autoral: por que economias com população idosa precisam de imigrantes, mesmo com partidos anti-imigração em alta?\nCritérios de resposta:\n• Falta mão de obra e há mais aposentados.\n• Imigrantes trabalham e contribuem com impostos e previdência."
+  },
+  {
+    "id": "ufjf_2026_d2_q16",
+    "topicId": "his_imperialismo_guerras",
+    "subject": "História",
+    "chapter": "O Período Entreguerras (1918-1939)",
+    "prompt": "Leia o texto abaixo que apresenta uma reflexão sobre modos de manifestação e efeitos do fascismo.\n\nEm 1974, Pasolini desenvolverá amplamente seu tema do “genocídio cultural”. O “verdadeiro fascismo”, diz ele, é aquele que tem por alvo os valores, as almas, as linguagens, os gestos, os corpos do povo”. É aquele que “conduz, sem carrascos nem execuções em massa, à supressão de grandes porções da própria sociedade”, e é por isso que é preciso chamar de genocídio “essa assimilação (total) ao modo e à qualidade de vida da burguesia”. Em 1975, perto de escrever seu texto sobre o desaparecimento dos vaga-lumes, o cineasta dedicar-se-á ao tema – trágico e apocalíptico – de um desaparecimento do humano no coração da sociedade atual.\n(Georges Didi-Huberman. Sobrevivência dos vaga-lumes, 2011.)\n\nSobre as relações entre fascismo, artes e cultura, é CORRETO afirmar, com base no texto, que",
+    "options": [
+      {
+        "id": "a",
+        "text": "ao definir de forma arbitrária a humanidade do humano, as artes se associam ao fascismo na produção do genocídio cultural que permanece no séc. XXI."
+      },
+      {
+        "id": "b",
+        "text": "a resistência ao fascismo por meio das artes só era possível no contexto do fascismo histórico, que se inicia na Itália e se encerra ao fim da Segunda Guerra Mundial."
+      },
+      {
+        "id": "c",
+        "text": "as artes são imunes à violência fascista por mobilizarem linguagens verbais e não verbais impossíveis de serem capturadas de forma objetiva no tempo e no espaço."
+      },
+      {
+        "id": "d",
+        "text": "o genocídio cultural que resulta da permanência hegemônica do modo de vida burguês faz do fascismo um fenômeno de longa duração e atrelado ao capitalismo."
+      },
+      {
+        "id": "e",
+        "text": "os valores fascistas vêm sendo contestados pelas artes desde a segunda metade do século XX, e a cultura do século XXI apresenta total ruptura com esses valores."
+      }
+    ],
+    "correctOptionId": "d",
+    "difficulty": "hard",
+    "originalPages": [
+      {
+        "page": 9,
+        "url": "/question-media/oficiais/ufjf-2026-d2/p09.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2026_modulo3_dia_2.pdf",
+      "page": 9,
+      "questionNumber": 16
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2026,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2025/12/Saude-dia-2.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/01/GABARITO-PISM-2026-OBJETIVA-D2-P3_p%C3%B3s-recursos.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 16
+    },
+    "explanation": "Gabarito oficial: D · UFJF 2026 · Dia 2 · questão 16.\n\nConceito e pré-requisitos\nPasolini amplia a palavra fascismo: além do regime político, ele vê uma violência que apaga modos de viver ao impor a todos o padrão da burguesia. É o que chama de genocídio cultural.\n\nResolução por etapas\n1. Identificar dados: O texto fala de supressão “sem carrascos nem execuções em massa”.\n2. Escolher a estratégia: Pergunte qual é o instrumento dessa supressão.\n3. Aplicar o conceito: É a “assimilação (total) ao modo e à qualidade de vida da burguesia”. O fascismo, assim, sobrevive ao regime de Mussolini e se liga ao capitalismo.\n4. Justificar: A põe as artes como cúmplices, o que o texto não diz. B prende o fascismo ao período histórico, contra a data de 1974. C dá às artes uma imunidade que não está no texto. E fala em ruptura total.\n5. Conferir: Alternativa D.\n\nPadrão de cobrança e pegadinha\nResponder com o que se sabe do fascismo histórico. A questão pede “com base no texto”, e o conceito ali é outro.\n\nRevisão ativa — responda sem consultar\n1. Em que ano Pasolini desenvolve o tema?\n2. O que, para ele, desaparece junto com os modos de vida populares?\n\nTransferência — Exercício autoral: dê um exemplo atual de padronização cultural que serviria ao argumento de Pasolini.\nCritérios de resposta:\n• Cita língua, costume ou modo de vida local que perde espaço.\n• Relaciona a perda ao consumo e a um modelo único de vida."
+  },
+  {
+    "id": "ufjf_2026_d2_q18",
+    "topicId": "his_guerra_fria_contemporaneo",
+    "subject": "História",
+    "chapter": "Descolonização Afro-Asiática",
+    "prompt": "Leia o texto abaixo sobre relações entre países africanos e europeus no pós-independência do século XX.\n\nAliada à expansão agrícola africana, a criação do Mercado Comum Europeu, em 1957, foi outro entrave para as exportações dos produtos primários brasileiros. Sob a liderança francesa, os territórios ultramarinos foram incluídos no sistema fechado de comércio seletivo em que se constituía esse Mercado. Posteriormente, com a independência de algumas colônias, os novos Estados puderam associar-se em um sistema que estabelecia regime preferencial, um fundo de desenvolvimento, a não discriminação entre os Seis (França, Alemanha Ocidental, Itália, Bélgica, Países Baixos e Luxemburgo) e seus associados e um Conselho de Ministros e uma Corte de Justiça próprios. Na prática, a participação de países africanos significou o acesso de seus produtos a esse mercado sem a incidência de tarifas aduaneiras, o que barateava o preço dos mesmos e gerava, por sua vez, uma concorrência desleal para os produtos brasileiros.\n(E. L. de Almeida. “Do outro lado do Atlântico”, 2017.)\n\nOs efeitos das relações econômicas entre a Europa e as recém-independentes nações africanas são caracterizados",
+    "options": [
+      {
+        "id": "a",
+        "text": "pela permanência de relações econômicas com rastros coloniais entre Europa e África, prejudiciais à economia brasileira por dificultar a entrada de produtos brasileiros na Europa e acordos econômicos entre o Brasil e países africanos."
+      },
+      {
+        "id": "b",
+        "text": "como forma de reparação histórica em função das barbáries coloniais empreendidas aos países africanos, já que os países europeus ofereceram vantagens econômicas às suas ex-colônias, incluindo os países sul-americanos, como o Brasil."
+      },
+      {
+        "id": "c",
+        "text": "pela abertura de mercados feita por França, Alemanha Ocidental, Itália, Bélgica, Países Baixos, Luxemburgo e pelo Brasil, uma vez que o país é carente desses produtos e também colonizou países africanos."
+      },
+      {
+        "id": "d",
+        "text": "por benefícios econômicos oferecidos pelos europeus aos países africanos que experimentaram uma expansão agrícola, condicionados a se manterem como colônias, o que favoreceu os produtos brasileiros no mercado europeu."
+      },
+      {
+        "id": "e",
+        "text": "pelo processo de independências de colônias africanas, que contou com o apoio econômico brasileiro, gerando reclamações do Brasil quando esses países priorizaram estabelecer relações comerciais com os ex-colonizadores europeus."
+      }
+    ],
+    "correctOptionId": "a",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 10,
+        "url": "/question-media/oficiais/ufjf-2026-d2/p10.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2026_modulo3_dia_2.pdf",
+      "page": 10,
+      "questionNumber": 18
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2026,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2025/12/Saude-dia-2.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/01/GABARITO-PISM-2026-OBJETIVA-D2-P3_p%C3%B3s-recursos.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 18
+    },
+    "explanation": "Gabarito oficial: A · UFJF 2026 · Dia 2 · questão 18.\n\nConceito e pré-requisitos\nNeocolonialismo é a dependência econômica que continua depois da independência política. Acordos preferenciais mantinham a África como fornecedora de produtos primários para a Europa.\n\nResolução por etapas\n1. Identificar dados: Países africanos entraram no mercado europeu sem tarifa. O Brasil vendia os mesmos produtos com tarifa.\n2. Escolher a estratégia: Pergunte quem ganha, quem perde e que relação antiga continua.\n3. Aplicar o conceito: A Europa mantém seus fornecedores, com rastro colonial, e o Brasil perde competitividade. O texto chama isso de “entrave” e “concorrência desleal”.\n4. Justificar: B vê reparação e inclui o Brasil entre os beneficiados. C põe o Brasil como colonizador. D diz que os países continuariam colônias e que o Brasil ganhou. E inventa apoio econômico brasileiro às independências.\n5. Conferir: Alternativa A.\n\nPadrão de cobrança e pegadinha\nLer a tarifa zero como generosidade europeia. O acordo garantia matéria-prima e influência para as antigas metrópoles.\n\nRevisão ativa — responda sem consultar\n1. O que é regime preferencial de comércio?\n2. Que produtos brasileiros concorriam com os africanos?\n\nTransferência — Exercício autoral: por que café e cacau africanos ficavam mais baratos que os brasileiros na Europa?\nCritérios de resposta:\n• Entravam sem tarifa aduaneira, por causa da associação ao Mercado Comum.\n• O produto brasileiro pagava imposto de entrada."
+  },
+  {
+    "id": "ufjf_2026_d2_q19",
+    "topicId": "his_guerra_fria_contemporaneo",
+    "subject": "História",
+    "chapter": "América Latina no Século XX",
+    "prompt": "Leia os Textos 1 e 2, que foram publicados, respectivamente, no jornal El Pais e no jornal CNN Brasil em 2025.\n\nTexto 1\nEntre a “violação” do estatuto e os antecedentes políticos: águas divididas no Nacional pelos desaparecidos\nOs jogadores do elenco principal assumiram o comando no domingo e, na entrada da partida contra o Defensor Sporting, apareceram vestindo uma camisa com a inscrição “Somos todos família” no peito, em referência à causa que apóia os detidos e desaparecidos durante a ditadura uruguaia.\n(www.elpais.com.uy. Tradução livre.)\n\nTexto 2\nClubes da Argentina recordam aniversário de golpe militar: “Nunca mais”\nGolpe militar completa 45 anos na Argentina e clubes se manifestam contra ditadura\nEm 24 de março é celebrado o Dia da Memória Pela Verdade e Justiça na Argentina, com diversas manifestações em memória às cerca de 30 mil vítimas do regime. Como fazem costumeiramente na data, os principais clubes de futebol argentinos se uniram em manifestações nas redes sociais para lembrar — e condenar — o golpe. Em todas, as equipes usam a expressão “Nunca Mais”.\n(www.cnnbrasil.com.br)\n\nDo ponto de vista histórico, as manifestações realizadas pelo time uruguaio, Nacional, e pelos clubes argentinos neste ano de 2025 indicam",
+    "options": [
+      {
+        "id": "a",
+        "text": "a aproximação dos clubes às pautas dos movimentos políticos de países da América Latina que lutam pela memória dos perseguidos políticos e buscam respostas aos mortos e desaparecidos pelas ditaduras sul-americanas do século XX."
+      },
+      {
+        "id": "b",
+        "text": "a recusa dos clubes de futebol do Uruguai e da Argentina em superar as reparações históricas realizadas durante o contexto de abertura política pelos governos militares sul-americanos, que reconheceram as violações cometidas."
+      },
+      {
+        "id": "c",
+        "text": "a solidariedade do Nacional, clube uruguaio, aos países da América Latina que foram submetidos à repressão de regimes militares, pois o Uruguai foi o único país democrático durante a vigência das ditaduras do Cone Sul no século XX."
+      },
+      {
+        "id": "d",
+        "text": "uma rivalidade esportiva entre os clubes da Argentina e do Uruguai, que se relaciona com suas disputas pelo domínio militar, político e econômico na América Latina desde o contexto de abertura política e de transição democrática."
+      },
+      {
+        "id": "e",
+        "text": "uma tradição dos clubes de futebol da América Latina mantida desde a criação da Operação Condor, quando os governos militares garantiram a liberdade de expressão política aos times de futebol latino-americanos."
+      }
+    ],
+    "correctOptionId": "a",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 11,
+        "url": "/question-media/oficiais/ufjf-2026-d2/p11.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2026_modulo3_dia_2.pdf",
+      "page": 11,
+      "questionNumber": 19
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2026,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2025/12/Saude-dia-2.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/01/GABARITO-PISM-2026-OBJETIVA-D2-P3_p%C3%B3s-recursos.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 19
+    },
+    "explanation": "Gabarito oficial: A · UFJF 2026 · Dia 2 · questão 19.\n\nConceito e pré-requisitos\nPolíticas de memória lembram as vítimas, cobram a verdade sobre os desaparecidos e buscam impedir a repetição. Clubes participam disso porque alcançam muita gente.\n\nResolução por etapas\n1. Identificar dados: O Nacional entra em campo por detidos e desaparecidos. Clubes argentinos publicam “Nunca Mais”.\n2. Escolher a estratégia: Procure o que os dois textos têm em comum.\n3. Aplicar o conceito: Os dois apoiam a memória dos perseguidos e a busca por respostas sobre os mortos e desaparecidos das ditaduras do Cone Sul.\n4. Justificar: B atribui reparações aos militares. C diz que o Uruguai foi democrático, e houve ditadura lá de 1973 a 1985. D inventa disputa entre clubes. E diz que os militares garantiam liberdade aos times.\n5. Conferir: Alternativa A.\n\nPadrão de cobrança e pegadinha\nMarcar C pela palavra “solidariedade”. O primeiro texto fala da ditadura uruguaia. Há também um descuido na prova: o golpe argentino é de 1976, então os “45 anos” da manchete são de 2021, não de 2025.\n\nRevisão ativa — responda sem consultar\n1. Em que ano foi o golpe na Argentina?\n2. O que foi a Operação Condor?\n\nTransferência — Exercício autoral: explique por que a expressão “Nunca Mais” é usada na Argentina.\nCritérios de resposta:\n• É o título do relatório de 1984 da comissão que investigou os desaparecimentos.\n• Resume a recusa à volta da ditadura."
+  },
+  {
+    "id": "ufjf_2026_d2_q20",
+    "topicId": "soc_movimentos_sociais",
+    "subject": "Sociologia",
+    "chapter": "Movimentos Sociais Clássicos e Contemporâneos",
+    "prompt": "Texto 1\n[Slam “De Lá Pra Cá”, de Jow Nogueira (Slam Interescolar, 2021). O poema diz que “o mal veio de caravela”, com sobrenome Cabral, trazendo armas e fardas, convertendo e matando, e que isso “vem acontecendo há mais de 500 anos”. Fala de escravização, de um prefeito que quer trocar merenda por ração e da mídia que manipula. Termina: “somos erro 404 no programa desses vermes”.]\n\nTexto 2\nNo Brasil, o Slam chegou em 2008 [e] o movimento se espalhou pelo Brasil. (...) Essa ferramenta que é o Slam, além de ser uma impulsionadora de empoderamento individual, de superação de barreiras como a timidez ou mesmo a falta de espaço para expor sua poesia, é também uma ferramenta de organização política coletiva. O movimento é hoje um forte aliado das causas sociais, um grande propulsor de visibilidade para as pautas negras, indígenas, LGBTQI+, feministas, pessoas com deficiência, anticapitalista, ambiental, etc.\n(https://jornal.usp.br. Adaptado.)\n\nO Texto 1 é um slam poesia de Jow Nogueira, estudante de 17 anos, enquanto o Texto 2 contextualiza o movimento do Slam.\n\nReconhecido como um fenômeno cultural da juventude contemporânea, o slam poesia caracteriza-se por ser",
+    "options": [
+      {
+        "id": "a",
+        "text": "uma estratégia de denúncia desatualizada, pois o poder militar, simbolizado pelas armas e fardas, foi destituído no Brasil desde meados da década de 1980, com a redemocratização do país."
+      },
+      {
+        "id": "b",
+        "text": "ilustrativa da criatividade da juventude contemporânea, que faz usos inadequados do passado com a finalidade de elaborar poesias comprometidas apenas com a adequação entre mensagem e rima."
+      },
+      {
+        "id": "c",
+        "text": "incentivadora do individualismo entre a juventude contemporânea, pois trata de temáticas que se relacionam aos interesses de grupos específicos, como a juventude negra, indígena e LGBTQI+."
+      },
+      {
+        "id": "d",
+        "text": "reveladora do protagonismo e organização da juventude das periferias urbanas, que se utiliza de temas históricos para denunciar as discriminações vividas pelos jovens no presente."
+      },
+      {
+        "id": "e",
+        "text": "uma manifestação cultural desligada das pautas da juventude contemporânea, pois suas críticas são dirigidas às experiências históricas de violência do Estado e de segregação social do século XVI. Física - Discursivas Utilize: Constante eletrostática no vácuo = k0 = 9, 0 × 109 Nm2 /C2 Carga elementar q = 1, 6 × 10−19 C Resistividade elétrica do cobre = 1, 7 × 10−8 Ωm Resistividade elétrica do alumínio = 2, 8 × 10−8 Ωm"
+      }
+    ],
+    "correctOptionId": "d",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 12,
+        "url": "/question-media/oficiais/ufjf-2026-d2/p12.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2026_modulo3_dia_2.pdf",
+      "page": 12,
+      "questionNumber": 20
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2026,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2025/12/Saude-dia-2.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/01/GABARITO-PISM-2026-OBJETIVA-D2-P3_p%C3%B3s-recursos.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 20
+    },
+    "explanation": "Gabarito oficial: D · UFJF 2026 · Dia 2 · questão 20.\n\nConceito e pré-requisitos\nO slam é uma competição de poesia falada em que jovens, muitos das periferias, usam a palavra para afirmar identidade e denunciar desigualdades.\n\nResolução por etapas\n1. Identificar dados: O Texto 1 liga a chegada de Cabral à violência atual. O Texto 2 chama o slam de “ferramenta de organização política coletiva”.\n2. Escolher a estratégia: Junte os dois: passado histórico usado para falar do presente, em um movimento coletivo.\n3. Aplicar o conceito: É o que diz D: protagonismo da juventude periférica e temas históricos a serviço da denúncia de hoje.\n4. Justificar: A chama a denúncia de desatualizada. B diz que o passado é mal usado e que só importa a rima. C confunde pautas de grupos com individualismo. E desliga o slam do presente.\n5. Conferir: Alternativa D.\n\nPadrão de cobrança e pegadinha\nMarcar C porque o texto fala em “empoderamento individual”. A frase continua: é também organização coletiva, e pautas negras ou indígenas não são interesse individual.\n\nRevisão ativa — responda sem consultar\n1. Que verso liga o passado colonial ao presente?\n2. Que expressão do Texto 2 mostra o lado coletivo?\n\nTransferência — Exercício autoral: por que o poema mistura caravela e “erro 404”?\nCritérios de resposta:\n• Une a origem histórica da violência à linguagem digital de hoje.\n• “Erro 404” sugere quem o sistema não reconhece ou não encontra."
   }
 ]

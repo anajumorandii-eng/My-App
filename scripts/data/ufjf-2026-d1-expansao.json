@@ -1,0 +1,1071 @@
+[
+ {
+  "number": 1,
+  "topicId": "por_texto",
+  "subject": "Português",
+  "chapter": "Os Dois Níveis da Leitura",
+  "title": "Quem dá sentido ao que a IA escreve",
+  "concept": "A tese de um artigo de opinião é a ideia que os demais parágrafos sustentam. Título, retomadas e fecho costumam repeti-la com outras palavras.",
+  "steps": [
+   "O título já diz: a ferramenta só existe porque humanos veem sentido em qualquer coisa.",
+   "Pergunte quem, para o autor, constrói o significado: a máquina ou o leitor?",
+   "O texto responde: o sentido “só existe porque nós, humanos, o construímos”. Isso acontece por duas razões: lemos pistas linguísticas e supomos que o interlocutor coopera.",
+   "B e D afirmam que a IA entende o que produz, o oposto da tese. C diz que os humanos nem sempre conseguiriam escrever aqueles textos, o que o autor não afirma. E fica na fluência, que é só um passo do argumento.",
+   "Alternativa A."
+  ],
+  "trap": "Marcar E porque a fluência aparece várias vezes. Ela é a causa da ilusão, não a conclusão do autor.",
+  "retrieval": [
+   "Que trecho nega que o ChatGPT saiba o que diz?",
+   "Quais são os dois mecanismos que fazem o leitor atribuir sentido?"
+  ],
+  "transfer": "Exercício autoral: um papagaio repete “estou com fome” e o dono corre para alimentá-lo. Explique a cena com a tese do texto.",
+  "criteria": [
+   "O sentido foi construído pelo dono, que leu a sequência como uma pista.",
+   "Ele supôs intenção de comunicar, como manda o princípio da cooperação."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "a inteligência artificial generativa não entende o que diz; nós, humanos, é que projetamos sentido ao que ela gera, a partir do princípio de cooperação e da interpretação de pistas linguísticas."
+   },
+   {
+    "id": "b",
+    "text": "a inteligência artificial generativa, cada vez mais, entende o que é gerado em seus programas, mas é preciso “recalibrar” corretamente as informações para que os textos façam sentido."
+   },
+   {
+    "id": "c",
+    "text": "a partir do viés computacional e linguístico, a IA produz textos que os humanos nem sempre conseguem produzir, pois programas como ChatGPT são treinados e calibrados o tempo todo."
+   },
+   {
+    "id": "d",
+    "text": "as IA que geram textos e imagens, embora saibam o sentido do que produzem, alimentam-se das informações de seus usuários, deixando os programas cada vez melhores."
+   },
+   {
+    "id": "e",
+    "text": "o impacto das inteligências artificiais na humanidade ainda não pode ser calculado, mas as sequências linguísticas produzidas por ChatGPT estão cada vez mais fluentes."
+   }
+  ],
+  "pages": [
+   3,
+   4
+  ],
+  "statement": "Texto 1 (trechos)\nFerramentas como ChatGPT só existem porque humanos veem sentido a partir de qualquer coisa\nTiago Torrent\n\nFato: ferramentas de inteligência artificial (IA) gerativa estão revolucionando o mundo. Dentre elas, o ChatGPT é a mais popular. Entender o que ele tem de especial passa por dois vieses: o da computação e o da linguística. [...]\n\nEssa IA, que foi treinada e recalibrada para gerar sequências de texto que pareçam fluentes, é usada por humanos cuja cognição evoluiu para construir sentido a partir de qualquer pista. [...] Construir sentido a partir de pistas linguísticas é a base da comunicação humana. Toda língua é composta de símbolos que unem uma forma – por exemplo, trem – a um ou mais significados – meio de transporte ferroviário ou, se você for mineiro, virtualmente qualquer coisa.\n\nQuando conversamos com alguém, nós nos engajamos em um processo de reconstrução do sentido pretendido por esse alguém.\n\nPara usar as palavras de Gilles Fauconnier, linguista cognitivista, “a língua não porta significado, mas o guia”, o que significa dizer que as formas linguísticas, por si só, não são garantidoras da interpretação. É necessário que quem ouve ou lê uma sequência de palavras seja capaz de dar sentido àquele conjunto de pistas, a partir de conhecimento de mundo compartilhado.\n\nHá, ainda, o Princípio da Cooperação, proposto por Paul Grice – filósofo da linguagem responsável por importantes contribuições para o estudo do significado. Segundo Grice, quando nos engajamos em uma conversa, nós pressupomos que nosso interlocutor é cooperativo. Em outras palavras, pressupomos que ele está nos dando toda a informação necessária, que essa informação é verdadeira, relevante e que está sendo apresentada da forma mais adequada possível.\n\nÉ na combinação desses dois aspectos que reside o grande impacto do ChatGPT: quando lemos a sequência de palavras gerada por essa IA, nossa cognição “treinada” para construir significado a partir de qualquer pista e para aderir ao princípio da cooperação vai achar uma maneira de essa sequência fazer sentido. Esse é o principal risco que IAs desse tipo trazem. [...]\n\nÉ como se nós julgássemos que o ChatGPT sabe o que diz. Entretanto, o sentido de uma sequência gerada por uma IA desse tipo só existe porque nós, humanos, o construímos quando lemos o texto. [...]\n(www1.folha.uol.com.br, 07.2023. Adaptado.)\n\nTomando como referência o Texto 1, podemos afirmar que o autor defende que",
+  "statementComplete": true
+ },
+ {
+  "number": 2,
+  "topicId": "por_texto",
+  "subject": "Português",
+  "chapter": "Intertextualidade e Interdiscursividade",
+  "title": "Para que citar dois estudiosos",
+  "concept": "A citação de autoridade traz para o texto a voz de um especialista e dá apoio ao ponto de vista de quem escreve.",
+  "steps": [
+   "Fauconnier é apresentado como linguista cognitivista; Grice, como filósofo da linguagem.",
+   "Veja o que cada um sustenta: a língua guia o sentido; quem conversa supõe cooperação.",
+   "As duas ideias explicam por que o leitor acha sentido no que a IA gera. As citações fundamentam a importância do olhar linguístico na análise dessas ferramentas.",
+   "A inverte Fauconnier: ele diz que a língua não porta o significado, só o guia. B exagera com “mais importante”. C fala em aprimorar o ChatGPT, e o texto só analisa. E nega a interpretação humana, que é o centro do texto.",
+   "Alternativa D."
+  ],
+  "trap": "Aceitar C porque cita a Linguística e o ChatGPT. Explicar como algo funciona não é propor como melhorar.",
+  "retrieval": [
+   "O que muda no argumento se as citações forem retiradas?",
+   "Que expressão mostra que B é um exagero?"
+  ],
+  "transfer": "Exercício autoral: escreva uma frase que use uma citação de autoridade para defender o sono antes da prova.",
+  "criteria": [
+   "Identifica o especialista ou a instituição.",
+   "A citação sustenta a tese, em vez de só enfeitar."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "defender que a língua não é um conjunto de pistas para interpretação, mas um mecanismo de transmissão direto de sentidos."
+   },
+   {
+    "id": "b",
+    "text": "destacar que a Linguística, como ciência da linguagem, é a área mais importante para a concepção das IA."
+   },
+   {
+    "id": "c",
+    "text": "exemplificar, a partir de duas citações, como a Linguística pode colaborar para o aprimoramento do ChatGPT."
+   },
+   {
+    "id": "d",
+    "text": "fundamentar o ponto de vista acerca da importância dos aspectos linguísticos para a análise sobre o funcionamento das IA."
+   },
+   {
+    "id": "e",
+    "text": "mostrar que não cabem aos seres humanos as interpretações decorrentes dos textos produzidos por IA, citando dois pensadores da área."
+   }
+  ],
+  "pages": [
+   3,
+   4
+  ],
+  "statement": "Texto 1 (trechos)\nFerramentas como ChatGPT só existem porque humanos veem sentido a partir de qualquer coisa\nTiago Torrent\n\nFato: ferramentas de inteligência artificial (IA) gerativa estão revolucionando o mundo. Dentre elas, o ChatGPT é a mais popular. Entender o que ele tem de especial passa por dois vieses: o da computação e o da linguística. [...]\n\nEssa IA, que foi treinada e recalibrada para gerar sequências de texto que pareçam fluentes, é usada por humanos cuja cognição evoluiu para construir sentido a partir de qualquer pista. [...] Construir sentido a partir de pistas linguísticas é a base da comunicação humana. Toda língua é composta de símbolos que unem uma forma – por exemplo, trem – a um ou mais significados – meio de transporte ferroviário ou, se você for mineiro, virtualmente qualquer coisa.\n\nQuando conversamos com alguém, nós nos engajamos em um processo de reconstrução do sentido pretendido por esse alguém.\n\nPara usar as palavras de Gilles Fauconnier, linguista cognitivista, “a língua não porta significado, mas o guia”, o que significa dizer que as formas linguísticas, por si só, não são garantidoras da interpretação. É necessário que quem ouve ou lê uma sequência de palavras seja capaz de dar sentido àquele conjunto de pistas, a partir de conhecimento de mundo compartilhado.\n\nHá, ainda, o Princípio da Cooperação, proposto por Paul Grice – filósofo da linguagem responsável por importantes contribuições para o estudo do significado. Segundo Grice, quando nos engajamos em uma conversa, nós pressupomos que nosso interlocutor é cooperativo. Em outras palavras, pressupomos que ele está nos dando toda a informação necessária, que essa informação é verdadeira, relevante e que está sendo apresentada da forma mais adequada possível.\n\nÉ na combinação desses dois aspectos que reside o grande impacto do ChatGPT: quando lemos a sequência de palavras gerada por essa IA, nossa cognição “treinada” para construir significado a partir de qualquer pista e para aderir ao princípio da cooperação vai achar uma maneira de essa sequência fazer sentido. Esse é o principal risco que IAs desse tipo trazem. [...]\n\nÉ como se nós julgássemos que o ChatGPT sabe o que diz. Entretanto, o sentido de uma sequência gerada por uma IA desse tipo só existe porque nós, humanos, o construímos quando lemos o texto. [...]\n(www1.folha.uol.com.br, 07.2023. Adaptado.)\n\nO uso de duas citações no Texto 1 – de Gilles Fauconnier e Paul Grice – tem como objetivo",
+  "statementComplete": true
+ },
+ {
+  "number": 3,
+  "topicId": "por_texto",
+  "subject": "Português",
+  "chapter": "Fatores de Textualidade",
+  "title": "Que aspectos são “esses dois”?",
+  "concept": "“Desses” é anafórico: retoma algo que já foi dito. O referente costuma estar nos parágrafos logo antes, não no começo do texto.",
+  "steps": [
+   "A expressão é “desses dois aspectos”.",
+   "Volte aos parágrafos imediatamente anteriores e procure duas ideias em paralelo.",
+   "O primeiro trata de dar sentido a um conjunto de pistas linguísticas. O seguinte começa com “Há, ainda, o Princípio da Cooperação”. O “ainda” soma a segunda ideia à primeira.",
+   "A sequência da frase confirma: cognição treinada para construir significado “a partir de qualquer pista” e para “aderir ao princípio da cooperação”.",
+   "Alternativa A."
+  ],
+  "trap": "Marcar D porque o começo do texto também anuncia um par, os “dois vieses”. Esse par está longe e já foi desenvolvido.",
+  "retrieval": [
+   "Que palavra avisa que Grice é o segundo item da soma?",
+   "Como o resto da frase confirma o referente?"
+  ],
+  "transfer": "Exercício autoral: “Comprei pão e leite. Encontrei Rita e Davi. Esses dois ainda moram na rua.” Quem são “esses dois”?",
+  "criteria": [
+   "Rita e Davi, o par mais próximo.",
+   "O verbo morar também exclui pão e leite."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "à capacidade humana de interpretação a partir de pistas linguísticas e ao Princípio de Cooperação."
+   },
+   {
+    "id": "b",
+    "text": "à ordem de palavras formadas por IA e à cognição “treinada” para não produzir significado a partir de pistas."
+   },
+   {
+    "id": "c",
+    "text": "à técnica de “Aprendizagem de Reforço por Feedback Humano” e à capacidade de calibragem do ChatGPT."
+   },
+   {
+    "id": "d",
+    "text": "ao viés computacional e ao viés linguístico da criação do ChatGPT e outras IA generativas."
+   },
+   {
+    "id": "e",
+    "text": "aos riscos que as IA podem trazer e ao processo de antropomorfização comunicativa."
+   }
+  ],
+  "pages": [
+   3,
+   4
+  ],
+  "statement": "Texto 1 (trechos)\nFerramentas como ChatGPT só existem porque humanos veem sentido a partir de qualquer coisa\nTiago Torrent\n\nFato: ferramentas de inteligência artificial (IA) gerativa estão revolucionando o mundo. Dentre elas, o ChatGPT é a mais popular. Entender o que ele tem de especial passa por dois vieses: o da computação e o da linguística. [...]\n\nEssa IA, que foi treinada e recalibrada para gerar sequências de texto que pareçam fluentes, é usada por humanos cuja cognição evoluiu para construir sentido a partir de qualquer pista. [...] Construir sentido a partir de pistas linguísticas é a base da comunicação humana. Toda língua é composta de símbolos que unem uma forma – por exemplo, trem – a um ou mais significados – meio de transporte ferroviário ou, se você for mineiro, virtualmente qualquer coisa.\n\nQuando conversamos com alguém, nós nos engajamos em um processo de reconstrução do sentido pretendido por esse alguém.\n\nPara usar as palavras de Gilles Fauconnier, linguista cognitivista, “a língua não porta significado, mas o guia”, o que significa dizer que as formas linguísticas, por si só, não são garantidoras da interpretação. É necessário que quem ouve ou lê uma sequência de palavras seja capaz de dar sentido àquele conjunto de pistas, a partir de conhecimento de mundo compartilhado.\n\nHá, ainda, o Princípio da Cooperação, proposto por Paul Grice – filósofo da linguagem responsável por importantes contribuições para o estudo do significado. Segundo Grice, quando nos engajamos em uma conversa, nós pressupomos que nosso interlocutor é cooperativo. Em outras palavras, pressupomos que ele está nos dando toda a informação necessária, que essa informação é verdadeira, relevante e que está sendo apresentada da forma mais adequada possível.\n\nÉ na combinação desses dois aspectos que reside o grande impacto do ChatGPT: quando lemos a sequência de palavras gerada por essa IA, nossa cognição “treinada” para construir significado a partir de qualquer pista e para aderir ao princípio da cooperação vai achar uma maneira de essa sequência fazer sentido. Esse é o principal risco que IAs desse tipo trazem. [...]\n\nÉ como se nós julgássemos que o ChatGPT sabe o que diz. Entretanto, o sentido de uma sequência gerada por uma IA desse tipo só existe porque nós, humanos, o construímos quando lemos o texto. [...]\n(www1.folha.uol.com.br, 07.2023. Adaptado.)\n\nReleia o trecho do nono parágrafo do Texto 1, “Ferramentas como ChatGPT só existem porque humanos veem sentido a partir de qualquer coisa”, de Tiago Torrent. “É na combinação desses dois aspectos que reside o grande impacto do ChatGPT: [...].” A expressão “desses dois aspectos” refere-se",
+  "statementComplete": true
+ },
+ {
+  "number": 4,
+  "topicId": "por_texto",
+  "subject": "Português",
+  "chapter": "Os Dois Níveis da Leitura",
+  "title": "Reportagem que mostra os dois lados",
+  "concept": "Para saber se um texto é equilibrado, separe as vozes e veja o que cada uma avalia. Alternativas com “apenas”, “somente” e “exclusivamente” caem com um único contraexemplo.",
+  "steps": [
+   "A linha fina adianta: “Tecnologia pode ajudar, mas especialistas apontam riscos”.",
+   "Faça duas colunas, ganhos e limites.",
+   "Ganhos: ajuda a acertar o tom de uma mensagem, indica exercícios de respiração, está disponível o dia todo. Limites: conselho que não serviu, efeitos ainda desconhecidos, não substitui o profissional.",
+   "As outras alternativas usam “apenas”, “estritamente”, “exclusivamente” e “somente”, e o texto desmente todas.",
+   "Alternativa B."
+  ],
+  "trap": "Ler só os alertas e concluir que é uma crítica. O “mas” da linha fina liga duas avaliações diferentes.",
+  "retrieval": [
+   "Cite um ganho e um limite relatados por Alicie.",
+   "Que conectivo da linha fina antecipa a estrutura do texto?"
+  ],
+  "transfer": "Exercício autoral: escreva uma linha fina equilibrada sobre o uso de celular na escola.",
+  "criteria": [
+   "Apresenta um benefício e um risco.",
+   "Usa conectivo de oposição entre eles."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "apenas relatos neutros."
+   },
+   {
+    "id": "b",
+    "text": "aspectos positivos e negativos."
+   },
+   {
+    "id": "c",
+    "text": "estritamente uma crítica."
+   },
+   {
+    "id": "d",
+    "text": "exclusivamente uma longa justificativa."
+   },
+   {
+    "id": "e",
+    "text": "somente dados quantitativos negativos."
+   }
+  ],
+  "pages": [
+   5,
+   6
+  ],
+  "statement": "Texto 2 (trechos)\nPessoas buscam inteligência artificial para conversar e aliviar sofrimento psíquico\nTecnologia pode ajudar, mas especialistas apontam riscos e afirmam que ferramenta não substitui um terapeuta\n\nTrês anos após a chegada do ChatGPT ao país, os brasileiros recorrem a soluções de inteligência artificial (IA) para diversos fins, seja na escola, na universidade, no trabalho ou na vida pessoal, inclusive para lidar com questões muito humanas, como o sofrimento psíquico.\n\nA OMS (Organização Mundial da Saúde) estima que cerca de 300 milhões de pessoas no mundo sofram com depressão. Somado a isso há o uso excessivo de mídias digitais, fenômeno que reflete a sociedade em que vivemos. “Estamos fragmentados, isolados, não encontramos nas pessoas relações que nos satisfazem. A nossa sociedade não dá conforto para ninguém e vivemos em tensão permanente”, avalia Glauco Arbix, sociólogo e professor titular do Departamento de Sociologia da USP.\n\nÉ nesse cenário que os brasileiros estão recorrendo à tecnologia, mais precisamente à IA, para suprir suas necessidades psicológicas. [...]\n\nAlicie Camargo, publicitária de 27 anos, conta que usa o ChatGPT em momentos de ansiedade. Ela avalia que a interação é, em geral, positiva — por exemplo quando a ferramenta a ajuda a acertar o tom de uma mensagem que deseja enviar a alguém e não sabe como, quando indica exercícios de respiração em momentos de crise e quando aponta algo que ela não enxergaria sozinha em uma situação.\n\n“Mas eu entendo as limitações”, diz ela, citando sugestões oferecidas pela IA que não condizem com a sua personalidade. “Se o problema for cobrar alguém, óbvio que ele [ChatGPT] vai dar a solução de cobrar a atitude, mas emocionalmente eu não estaria pronta para isso. Então o conselho não me serviu de nada”. [...]\n\nUm ambiente digital disponível 24 horas por dia pode oferecer alívio em momentos de solidão, mas pesquisadores alertam para o fato de que essas tecnologias são novas e seus efeitos ainda não são conhecidos. “Se as pessoas podem acessar algo que as fará se sentir menos solitárias porque escutam o que elas têm a dizer, é algo positivo. Mas, a longo prazo, não sabemos ainda se é algo realmente bom”, afirma Christopher Wagstaff, professor na Universidade de Birmingham. [...]\n(www1.folha.uol.com.br, 01.2025. Adaptado.)\n\nSobre o uso de IA para terapia e suporte emocional, o Texto 2, “Pessoas buscam inteligência artificial para conversar e aliviar sofrimento psíquico”, apresenta:",
+  "statementComplete": true
+ },
+ {
+  "number": 5,
+  "topicId": "por_texto",
+  "subject": "Português",
+  "chapter": "Fatores de Textualidade",
+  "title": "O parágrafo que amarra os anteriores",
+  "concept": "Um parágrafo pode retomar os anteriores e tirar deles uma consequência. Se o texto ainda continua, essa conclusão é parcial.",
+  "steps": [
+   "O terceiro parágrafo começa com “É nesse cenário que”.",
+   "Pergunte o que “nesse cenário” resume.",
+   "Ele recolhe os dois parágrafos anteriores (uso crescente de IA, depressão, isolamento, tensão permanente) e fecha com o resultado: as pessoas recorrem à tecnologia.",
+   "Não há oposição (B) nem ressalva (E). Não é caso individual (C), pois os depoimentos vêm depois. E a justificativa já veio antes, não depois (D).",
+   "Alternativa A."
+  ],
+  "trap": "Marcar D por perceber relação de causa. As causas estão nos dois primeiros parágrafos; o terceiro traz o efeito.",
+  "retrieval": [
+   "Que expressão retoma os parágrafos anteriores?",
+   "Por que a conclusão é parcial, e não final?"
+  ],
+  "transfer": "Exercício autoral: depois de dois parágrafos sobre calor e falta de sombra, escreva a frase que faria uma conclusão parcial.",
+  "criteria": [
+   "Retoma o que foi dito, com expressão como “diante disso” ou “nesse contexto”.",
+   "Apresenta uma consequência que o texto ainda pode desenvolver."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "conclusão parcial."
+   },
+   {
+    "id": "b",
+    "text": "contraposição total."
+   },
+   {
+    "id": "c",
+    "text": "exemplificação pessoal."
+   },
+   {
+    "id": "d",
+    "text": "justificativa subsequente."
+   },
+   {
+    "id": "e",
+    "text": "ressalva comedida."
+   }
+  ],
+  "pages": [
+   5,
+   6
+  ],
+  "statement": "Texto 2 (trechos)\nPessoas buscam inteligência artificial para conversar e aliviar sofrimento psíquico\nTecnologia pode ajudar, mas especialistas apontam riscos e afirmam que ferramenta não substitui um terapeuta\n\nTrês anos após a chegada do ChatGPT ao país, os brasileiros recorrem a soluções de inteligência artificial (IA) para diversos fins, seja na escola, na universidade, no trabalho ou na vida pessoal, inclusive para lidar com questões muito humanas, como o sofrimento psíquico.\n\nA OMS (Organização Mundial da Saúde) estima que cerca de 300 milhões de pessoas no mundo sofram com depressão. Somado a isso há o uso excessivo de mídias digitais, fenômeno que reflete a sociedade em que vivemos. “Estamos fragmentados, isolados, não encontramos nas pessoas relações que nos satisfazem. A nossa sociedade não dá conforto para ninguém e vivemos em tensão permanente”, avalia Glauco Arbix, sociólogo e professor titular do Departamento de Sociologia da USP.\n\nÉ nesse cenário que os brasileiros estão recorrendo à tecnologia, mais precisamente à IA, para suprir suas necessidades psicológicas. [...]\n\nAlicie Camargo, publicitária de 27 anos, conta que usa o ChatGPT em momentos de ansiedade. Ela avalia que a interação é, em geral, positiva — por exemplo quando a ferramenta a ajuda a acertar o tom de uma mensagem que deseja enviar a alguém e não sabe como, quando indica exercícios de respiração em momentos de crise e quando aponta algo que ela não enxergaria sozinha em uma situação.\n\n“Mas eu entendo as limitações”, diz ela, citando sugestões oferecidas pela IA que não condizem com a sua personalidade. “Se o problema for cobrar alguém, óbvio que ele [ChatGPT] vai dar a solução de cobrar a atitude, mas emocionalmente eu não estaria pronta para isso. Então o conselho não me serviu de nada”. [...]\n\nUm ambiente digital disponível 24 horas por dia pode oferecer alívio em momentos de solidão, mas pesquisadores alertam para o fato de que essas tecnologias são novas e seus efeitos ainda não são conhecidos. “Se as pessoas podem acessar algo que as fará se sentir menos solitárias porque escutam o que elas têm a dizer, é algo positivo. Mas, a longo prazo, não sabemos ainda se é algo realmente bom”, afirma Christopher Wagstaff, professor na Universidade de Birmingham. [...]\n(www1.folha.uol.com.br, 01.2025. Adaptado.)\n\nEm relação ao primeiro e segundo parágrafos do Texto 2, o terceiro parágrafo – “É nesse cenário que os brasileiros estão recorrendo à tecnologia, mais precisamente à IA, para suprir suas necessidades psicológicas” – estabelece uma relação de:",
+  "statementComplete": true
+ },
+ {
+  "number": 6,
+  "topicId": "por_lit_contemporanea",
+  "subject": "Português",
+  "chapter": "Cancioneiro Popular Brasileiro",
+  "title": "Ler a canção pelos versos citados",
+  "concept": "Em alternativas que afirmam algo e citam versos como prova, confira as duas partes: a afirmação precisa ser verdadeira e os versos precisam prová-la.",
+  "steps": [
+   "A canção conta o amor de duas mulheres em uma cidade distante do mar e sem luar.",
+   "Para cada alternativa, pergunte: estes versos mostram isto?",
+   "“Foram ficando marcadas”, “ouvindo risadas” e “sentindo arrepios” mostram o casal apontado e ridicularizado. É o preconceito social.",
+   "A cita versos sobre a cidade, não sobre as amantes, que são associadas à lua e ao mar. B chama de feliz um afogamento. D vê traição, e “outra” é só a segunda mulher do casal. E fala em aceitação, contra o verso do “amor proibido”.",
+   "Alternativa C."
+  ],
+  "trap": "Aceitar A por falar em metáforas. Uma está ligada à lua e a outra ao mar; os versos citados falam do que falta na cidade.",
+  "retrieval": [
+   "Quais palavras da canção indicam o julgamento dos outros?",
+   "Que imagem final suaviza a morte das duas?"
+  ],
+  "transfer": "Exercício autoral: como o contraste entre a cidade sem mar e o desejo de mar reforça o tema?",
+  "criteria": [
+   "O lugar não oferece aquilo que as amantes desejam.",
+   "A falta de mar e de lua representa a falta de espaço para esse amor."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "A canção aborda a homoafetividade através das metáforas do rio e do mar, representando as figuras das amantes, conforme indicam os versos “Naquela cidade / Distante do mar / (...) / Que não tem luar”."
+   },
+   {
+    "id": "b",
+    "text": "A canção aborda a homoafetividade apresentando um desfecho feliz para o relacionamento das amantes, conforme indicam os versos “E foram correnteza abaixo / Rolando no leito / Engolindo água”."
+   },
+   {
+    "id": "c",
+    "text": "A canção aborda a homoafetividade e o preconceito social, conforme indicam os versos “E foram ficando marcadas / Ouvindo risadas, sentindo arrepios / Olhando pro rio tão cheio de lua”."
+   },
+   {
+    "id": "d",
+    "text": "A canção aborda a homoafetividade, deixando evidente a traição amorosa de uma das amantes, conforme indicam os versos “Todo mundo conta / Que uma andava tonta / Grávida de lua / (...) / Ávida de mar”."
+   },
+   {
+    "id": "e",
+    "text": "A canção aborda a homoafetividade a partir da construção de elementos validados pela sociedade representada na letra, conforme indicam os versos “Amavam o amor proibido / Pois hoje é sabido/ todo mundo conta”."
+   }
+  ],
+  "pages": [
+   6,
+   7
+  ],
+  "statement": "Texto 1\n[Canção “Mar e lua”, de Chico Buarque (1980). Duas mulheres vivem um amor “urgente”, “serenado” e “proibido” em uma cidade distante do mar e sem luar. Todo mundo comenta que uma andava “grávida de lua” e a outra, “ávida de mar”. Elas ficam marcadas, ouvem risadas e olham para o rio cheio de lua, que corre para o mar. No fim, são levadas pela correnteza e vão se transformando em peixes, conchas, seixos e areia, à beira-mar.]\n\nEm relação à canção “Mar e lua” (Texto 1), de Chico Buarque, assinale a alternativa que representa uma interpretação adequada aos versos destacados.",
+  "statementComplete": true
+ },
+ {
+  "number": 7,
+  "topicId": "por_lit_contemporanea",
+  "subject": "Português",
+  "chapter": "Poesia Brasileira: 1960-1980",
+  "title": "Por que o poema se chama Arpejos",
+  "concept": "O título de um poema pode funcionar como chave de leitura. Aqui o enunciado explica o termo musical, e a resposta precisa usar essa explicação.",
+  "steps": [
+   "Arpejo é a execução de notas uma depois da outra; juntas, elas formam um acorde, isto é, uma harmonia.",
+   "Transporte para o poema: as três partes são as notas. O que elas têm em comum?",
+   "O corpo examinado, o beijo desviado e a cena ensaiada ao espelho tocam o mesmo tema: o desejo de uma mulher por outra. Partes sucessivas e tema semelhante equivalem a notas de um acorde.",
+   "“Antagônica”, “conflitante” e “excludente” negam a harmonia. D opõe esporte e amor, mas o pedalar final descarrega a mesma tensão.",
+   "Alternativa E."
+  ],
+  "trap": "Escolher A porque Antônia parece indiferente. Pode ser verdade na história, mas não explica o título, que é o que se pede.",
+  "retrieval": [
+   "O que cada parte do poema tem em comum com as outras?",
+   "Que informação do enunciado elimina “antagônica” e “excludente”?"
+  ],
+  "transfer": "Exercício autoral: um livro de contos chamado Mosaico teria que relação entre as histórias?",
+  "criteria": [
+   "Peças separadas e diferentes.",
+   "Juntas, formam uma imagem única."
+  ],
+  "difficulty": "hard",
+  "options": [
+   {
+    "id": "a",
+    "text": "antagônica, já que a atração por Antônia não encontra reciprocidade."
+   },
+   {
+    "id": "b",
+    "text": "conflitante, que aponta para a vergonha feminina diante do próprio corpo."
+   },
+   {
+    "id": "c",
+    "text": "excludente, em que a voz poética se sobrepõe às respostas de Antônia."
+   },
+   {
+    "id": "d",
+    "text": "relacional, em que o esporte é colocado em contraste com a vida amorosa."
+   },
+   {
+    "id": "e",
+    "text": "semelhante, que sugere uma representação do desejo feminino."
+   }
+  ],
+  "pages": [
+   7,
+   8
+  ],
+  "statement": "Texto 2\n[Poema em prosa “Arpejos”, de Ana Cristina Cesar (Cenas de abril, 1979), em três partes numeradas, escritas como páginas de diário. Na parte 1, a voz acorda com uma coceira na região íntima, examina o próprio corpo com um espelhinho, passa pomada e desiste do passeio de bicicleta, porque o selim poderia irritar a pele; decide ler. Na parte 2, conta que, numa recepção, virou a cabeça sem querer e escapou do beijo de cumprimento de Antônia. Na saída, as duas se beijam dos dois lados do rosto, e a voz espera uma crise de remorso. Na parte 3, passa o dia lembrando o gesto e ensaiando a cena no espelho; procura decepção nos olhos de Antônia, que continuaria inexorável. Por fim sai para pedalar “de maneira insensata”.]\n\nArpejos são execuções sucessivas de notas que compõem um acorde musical. O acorde, por sua vez, implica a execução simultânea de todas essas notas a comporem uma estrutura harmônica. Tendo em vista esse esclarecimento inicial, nas três partes do poema de Ana Cristina Cesar (Texto 2), o título pode ser justificado a partir da temática",
+  "statementComplete": true
+ },
+ {
+  "number": 8,
+  "topicId": "por_lit_contemporanea",
+  "subject": "Português",
+  "chapter": "Poesia Brasileira: 1960-1980",
+  "title": "Marcas da poesia marginal",
+  "concept": "A poesia marginal dos anos 1970 circulava em cópias de mimeógrafo e aproximava a poesia da vida: fala coloquial, cenas do dia a dia, tom de diário, humor.",
+  "steps": [
+   "O poema fala de pomada, bicicleta, recepção, espelho.",
+   "Compare forma e assunto com o que você sabe da Geração Mimeógrafo.",
+   "A forma é quase prosa, em tom de diário, e o assunto é o cotidiano de uma jovem na cidade. As duas marcas estão em B.",
+   "A descreve o oposto: ritmo regular e sentido controlado. C chama de inédito um tema que já existia na literatura. D fala em uso imoderado de figuras, e a linguagem é direta. E vê moralismo onde há liberdade.",
+   "Alternativa B."
+  ],
+  "trap": "Marcar C por reconhecer prosa e homoafetividade. “Conflito” e “ineditismo” são os erros da frase.",
+  "retrieval": [
+   "Por que a geração se chamou Mimeógrafo?",
+   "Que traços do poema lembram um diário?"
+  ],
+  "transfer": "Exercício autoral: escreva dois versos no espírito marginal sobre esperar o ônibus.",
+  "criteria": [
+   "Usam linguagem coloquial e cena cotidiana.",
+   "Trazem humor ou surpresa, sem métrica obrigatória."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "cadência ritmada dos versos e controle dos significados atribuídos ao texto poético."
+   },
+   {
+    "id": "b",
+    "text": "caráter prosaico dos versos e representação do cotidiano da juventude urbana da época."
+   },
+   {
+    "id": "c",
+    "text": "conflito que se faz entre prosa e poesia e ineditismo do tema da homoafetividade."
+   },
+   {
+    "id": "d",
+    "text": "esgotamento das formas fixas no século XX e uso imoderado de figuras de linguagem."
+   },
+   {
+    "id": "e",
+    "text": "recusa de produzir poemas tradicionais e tom moralista que incide sobre a temática."
+   }
+  ],
+  "pages": [
+   7,
+   8
+  ],
+  "statement": "Texto 2\n[Poema em prosa “Arpejos”, de Ana Cristina Cesar (Cenas de abril, 1979), em três partes numeradas, escritas como páginas de diário. Na parte 1, a voz acorda com uma coceira na região íntima, examina o próprio corpo com um espelhinho, passa pomada e desiste do passeio de bicicleta, porque o selim poderia irritar a pele; decide ler. Na parte 2, conta que, numa recepção, virou a cabeça sem querer e escapou do beijo de cumprimento de Antônia. Na saída, as duas se beijam dos dois lados do rosto, e a voz espera uma crise de remorso. Na parte 3, passa o dia lembrando o gesto e ensaiando a cena no espelho; procura decepção nos olhos de Antônia, que continuaria inexorável. Por fim sai para pedalar “de maneira insensata”.]\n\nAna Cristina Cesar foi uma poeta que esteve associada à poesia marginal dos anos 1970 no Brasil. Conhecida também como Geração Mimeógrafo, muitos de seus poetas divulgavam os projetos literários fora dos parâmetros do mercado editorial. A partir da leitura do poema “Arpejos” (Texto 2), compreende-se que essa vinculação à poesia marginal se dá por",
+  "statementComplete": true
+ },
+ {
+  "number": 9,
+  "topicId": "por_lit_contemporanea",
+  "subject": "Português",
+  "chapter": "Literatura Lusófona Contemporânea",
+  "title": "O açúcar que esconde a violência",
+  "concept": "Na ironia, o texto finge adotar um discurso para expor o que há de errado nele. A linguagem de publicidade aplicada a “genocídio” é o sinal.",
+  "steps": [
+   "O texto anuncia um açúcar capaz de “adocicar” genocídio, escravização e trabalho forçado.",
+   "Pergunte se a autora elogia o produto ou denuncia quem o usaria.",
+   "Adocicar é suavizar. O alvo é o discurso, ainda vivo em Portugal, que torna a colonização uma história agradável e esconde a violência.",
+   "A e C defendem o que o texto critica: chamam a denúncia de imprecisa ou de difamação. D lê a ironia ao pé da letra. E fala de dissociação, e o açúcar lembra justamente o ciclo da cana.",
+   "Alternativa B."
+  ],
+  "trap": "Marcar D por levar a propaganda a sério. Ninguém elogia “casamento forçado” em embalagem: o absurdo é a pista.",
+  "retrieval": [
+   "Que palavra do texto indica que o discurso ainda permanece?",
+   "Por que o produto escolhido é açúcar?"
+  ],
+  "transfer": "Exercício autoral: invente o nome de um produto irônico que critique a demora no atendimento de saúde.",
+  "criteria": [
+   "O nome finge vantagem.",
+   "O exagero deixa clara a crítica."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "configura um retrato impreciso da colonização portuguesa, uma vez que não há dados históricos suficientes na história que sustentem o texto."
+   },
+   {
+    "id": "b",
+    "text": "direciona o olhar para a permanência do discurso que tende a mascarar as práticas e os efeitos oriundos da expansão colonial portuguesa."
+   },
+   {
+    "id": "c",
+    "text": "elabora um discurso difamatório que depõe contra os méritos incontestáveis dos “descobrimentos” promovidos pela nação portuguesa."
+   },
+   {
+    "id": "d",
+    "text": "seleciona fatos históricos que deixam entrever, no texto, sua postura favorável e condescendente em relação à colonização portuguesa."
+   },
+   {
+    "id": "e",
+    "text": "sinaliza a dissociação entre a marca portuguesa e o período de exploração da colônia brasileira conhecido como ciclo da cana de açúcar."
+   }
+  ],
+  "pages": [
+   8,
+   9
+  ],
+  "statement": "Texto 3\nO que é a HISTÓRIA DOCINHA\n\nA HISTÓRIA DOCINHA é uma marca de açúcar português. Foi criada com o propósito de adocicar as conversas sobre a colonização portuguesa. Tem o poder de adocicar ou ameigar tudo: genocídio, escravização, casamento forçado, violação, pedofilia, imposição religiosa, linguística e cultural, trabalho forçado, invasão, saque, destruição ambiental ou a suspensão do futuro do Outro. [...]\n\nDesde então os pacotes de HISTÓRIA DOCINHA, que têm um design muito familiar para os portugueses, incluem, à vez, cada uma das 32 figuras do Padrão dos Descobrimentos.\n\nComo usar a HISTÓRIA DOCINHA\n1. Os pacotes HISTÓRIA DOCINHA devem ser apenas usados em situações de grande constrangimento, exaltação ou nervosismo. [...]\n(Patrícia Lino. O kit de sobrevivência do descobridor português no mundo anticolonial, 2020.)\n\nGlossário: Padrão dos Descobrimentos: monumento composto por figuras de homens que participaram das navegações e, consequentemente, do processo de colonização.\n\nPatrícia Lino é uma poeta portuguesa contemporânea cuja obra envolve o diálogo permanente com outras artes e regimes discursivos. No livro “O kit de sobrevivência do descobridor português no mundo anticolonial”, Lino aborda, de modo singular, a história da colonização portuguesa e os seus reflexos no mundo atual. Com base no fragmento lido (Texto 3), é possível afirmar que a crítica da autora",
+  "statementComplete": true
+ },
+ {
+  "number": 10,
+  "topicId": "por_lit_contemporanea",
+  "subject": "Português",
+  "chapter": "Literatura Lusófona Contemporânea",
+  "title": "Portugalidade como paródia",
+  "concept": "A paródia imita um discurso conhecido para criticá-lo. Aqui, o texto imita um verbete científico e a fala do antigo império.",
+  "steps": [
+   "O livro se chama “kit de sobrevivência do descobridor português no mundo anticolonial”.",
+   "Use o título como lente: um kit para quem não aceita que o império acabou.",
+   "Expressões como “forma de estar civilizadora”, “trágico acaso” e “necessidade justa e natural de reerguer a família” repetem, com exagero, a propaganda colonial. O efeito é a crítica ao projeto civilizatório.",
+   "A e C tomam o elogio como sincero. B inventa um julgamento contra quem discorda. E copia uma frase do texto, mas essa é a voz parodiada.",
+   "Alternativa D."
+  ],
+  "trap": "Marcar E porque está escrito no fragmento. Em texto irônico, a frase literal é a isca.",
+  "retrieval": [
+   "Que elemento fora do fragmento avisa que o texto é irônico?",
+   "Que palavra apresenta a independência das colônias como azar?"
+  ],
+  "transfer": "Exercício autoral: como saber se “Que ótimo, mais uma prova hoje” é elogio ou ironia?",
+  "criteria": [
+   "O contexto contradiz o sentido literal.",
+   "A situação incômoda não combina com “ótimo”."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "é um elogio que a autora tece à grandeza do povo português."
+   },
+   {
+    "id": "b",
+    "text": "é um julgamento dirigido àqueles que não veem Portugal como uma constelação de estados."
+   },
+   {
+    "id": "c",
+    "text": "é uma celebração das terras de almas portuguesas, como as ex-colônias de Portugal."
+   },
+   {
+    "id": "d",
+    "text": "é uma crítica que a autora tece ao projeto colonial e civilizatório português."
+   },
+   {
+    "id": "e",
+    "text": "é uma promissora constelação de Estados que englobam as ex-colônias portuguesas."
+   }
+  ],
+  "pages": [
+   9
+  ],
+  "statement": "Texto 4\nO que é a PORTUGALIDADE\n\nA PORTUGALIDADE é uma sensação produzida por um estímulo externo ou interno sobre um órgão sensorial e transmitida ao cérebro através do sistema nervoso. [...] Mais do que uma ideia e uma forma de estar civilizadora, a PORTUGALIDADE abre-se como uma promissora constelação de Estados, porque o mundo português é uma aliança de povos com um passado partilhado e um futuro em comum. Por esta razão, a necessidade justa e natural de reerguer a família das nações de fala lusa, que só por trágico acaso se desfez, é imperativa.\n(Patrícia Lino. O kit de sobrevivência do descobridor português no mundo anticolonial, 2020.)\n\nA partir da leitura do fragmento do livro “O kit de sobrevivência do descobridor português no mundo anticolonial” (Texto 4), de Patrícia Lino, infere-se que a “Portugalidade”",
+  "statementComplete": true
+ },
+ {
+  "number": 11,
+  "topicId": "bio_biotecnologia",
+  "subject": "Biologia",
+  "chapter": "Biotecnologia",
+  "title": "O que faz um organismo ser transgênico",
+  "concept": "Transgênico é o organismo que recebeu e expressa um gene de outra espécie. Cruzar indivíduos da mesma espécie é melhoramento clássico, não transgenia.",
+  "steps": [
+   "O enunciado define: expressar genes de interesse “de outra espécie”.",
+   "Em cada alternativa, procure duas espécies e um gene passando de uma para a outra.",
+   "Em B, o gene de uma bactéria vai para o genoma do milho, que passa a produzir a pró-toxina contra insetos. É o milho Bt, com gene de Bacillus thuringiensis.",
+   "A e E são cruzamentos dentro da mesma espécie. D é plantio de variedades misturadas. C transfere genes entre bactérias marinhas e as que degradam petróleo, mas não produz o tipo de exemplo esperado; veja a pegadinha.",
+   "Alternativa B."
+  ],
+  "trap": "C confunde de verdade: passar plasmídeo de uma bactéria para outra espécie também é modificação genética. A banca quis o exemplo clássico, com gene de outra espécie incorporado ao genoma para dar ao organismo uma característica nova na agricultura. Entre as duas, B cumpre toda a definição do enunciado.",
+  "retrieval": [
+   "Por que o milho híbrido não é transgênico?",
+   "Que vantagem o milho Bt traz ao agricultor?"
+  ],
+  "transfer": "Exercício autoral: uma bactéria produz insulina humana. Ela é transgênica? Por quê?",
+  "criteria": [
+   "Sim: expressa um gene de outra espécie, a humana.",
+   "O produto não existia naturalmente na bactéria."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "cruzamentos entre linhagens de uma mesma espécie de milho resultando uma linhagem híbrida que apresenta qualidade superior às de origem."
+   },
+   {
+    "id": "b",
+    "text": "incorporação do gene de uma bactéria que induz a produção de pró-toxina inseticida no genoma de milho, barateando o controle de pragas."
+   },
+   {
+    "id": "c",
+    "text": "introduzir uma combinação de genes (plasmídeo) obtida de bactérias que metabolizam petróleo em bactérias marinhas para limpeza de oceanos."
+   },
+   {
+    "id": "d",
+    "text": "plantar cultivares de trigo com diferentes interações com insetos numa mesma lavoura para garantir maior produtividade em caso de ataque de pragas."
+   },
+   {
+    "id": "e",
+    "text": "produção de raças de cachorros através de cruzamentos para obter indivíduos com características específicas e de interesse comercial."
+   }
+  ],
+  "pages": [
+   10
+  ],
+  "statement": "Microrganismos, plantas e animais considerados transgênicos são produzidos para expressar genes de interesse de outra espécie, passando a apresentar características que naturalmente não possuem. De forma geral, os transgênicos são utilizados em processos industriais ou para aprimorar práticas agrícolas. A produção de transgênicos está CORRETAMENTE exemplificada no processo de",
+  "statementComplete": true
+ },
+ {
+  "number": 12,
+  "topicId": "bio_evolucao",
+  "subject": "Biologia",
+  "chapter": "Mecanismos da Evolução Biológica",
+  "title": "Bocas parecidas, parentesco distante",
+  "concept": "Na convergência evolutiva, linhagens distantes desenvolvem soluções parecidas porque sofrem pressões seletivas semelhantes. As estruturas são análogas, não homólogas.",
+  "steps": [
+   "A borboleta é inseto e o tamanduá é mamífero.",
+   "Observe duas informações: a função é semelhante e o parentesco é distante.",
+   "A semelhança não veio de um ancestral comum que já tivesse essa língua. Veio do mesmo problema, alcançar alimento em lugar estreito.",
+   "Homologia (C) exige a mesma origem. Divergência (A) e irradiação (D) partem de um ancestral comum para formas diferentes. Seleção artificial (E) é feita pelo ser humano.",
+   "Alternativa B."
+  ],
+  "trap": "Confundir irradiação com convergência. Na irradiação, um grupo se abre em várias formas; na convergência, grupos diferentes chegam a formas parecidas.",
+  "retrieval": [
+   "O que diferencia analogia de homologia?",
+   "Que trecho do enunciado descarta ancestral comum recente?"
+  ],
+  "transfer": "Exercício autoral: asa de morcego e braço humano são convergência ou homologia?",
+  "criteria": [
+   "Homologia: mesma origem embrionária e ancestral mamífero comum.",
+   "As funções diferentes indicam divergência."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "divergência evolutiva."
+   },
+   {
+    "id": "b",
+    "text": "evolução convergente."
+   },
+   {
+    "id": "c",
+    "text": "homologia."
+   },
+   {
+    "id": "d",
+    "text": "irradiação adaptativa."
+   },
+   {
+    "id": "e",
+    "text": "seleção artificial."
+   }
+  ],
+  "pages": [
+   10
+  ],
+  "statement": "Ao observar diferentes organismos que se alimentam de néctar ou insetos em locais de difícil acesso, é possível notar adaptações morfológicas específicas para essa função. A probóscide de uma borboleta e a língua comprida e pegajosa de um tamanduá servem, cada uma a seu modo, para alcançar o alimento em locais estreitos, como o interior de flores ou cupinzeiros. Apesar de todas essas estruturas serem utilizadas para obter alimento de maneira semelhante, pertencem a organismos de grupos distantemente aparentados na escala evolutiva. O processo biológico responsável pelas adaptações apresentadas acima é a",
+  "statementComplete": true
+ },
+ {
+  "number": 13,
+  "topicId": "bio_evolucao",
+  "subject": "Biologia",
+  "chapter": "Mecanismos da Evolução Biológica",
+  "title": "Por que a diversidade protege a população",
+  "concept": "A seleção natural só atua se houver variação hereditária. Quanto mais diversa a população, maior a chance de alguém já ter a característica que o ambiente novo favorece.",
+  "steps": [
+   "A pergunta liga diversidade genética a evolução.",
+   "Imagine que o ambiente mude: quem sobrevive em uma população de indivíduos iguais?",
+   "Com diversidade, alguns indivíduos podem ter características vantajosas na nova condição e deixam mais descendentes.",
+   "A é falsa, pois mutações continuam surgindo. B e C descrevem indivíduos iguais, o contrário de diversidade. D diz que ela impediria a adaptação, e é ela que a permite.",
+   "Alternativa E."
+  ],
+  "trap": "Pensar que o indivíduo muda para se adaptar. A variação já existe; o ambiente seleciona, e quem muda ao longo do tempo é a população.",
+  "retrieval": [
+   "Quais processos geram diversidade genética?",
+   "Por que uma população de clones corre mais risco?"
+  ],
+  "transfer": "Exercício autoral: uma praga chega a dois campos, um com uma só variedade de batata e outro com dez. Qual tende a perder mais?",
+  "criteria": [
+   "O campo de variedade única.",
+   "Se ela for sensível, todas as plantas serão atingidas; no outro, algumas podem resistir."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "elimina ou impede o surgimento de mutações ao longo das gerações de indivíduos dentro de uma mesma população."
+   },
+   {
+    "id": "b",
+    "text": "faz com que todos os indivíduos dessa população tenham as mesmas chances de sobrevivência, independentemente das condições do ambiente."
+   },
+   {
+    "id": "c",
+    "text": "garante que todos os indivíduos pertencentes a essa população expressem as mesmas características fenotípicas."
+   },
+   {
+    "id": "d",
+    "text": "impede que os indivíduos da população se adaptem a novos ambientes e evita o surgimento de indivíduos não adaptados."
+   },
+   {
+    "id": "e",
+    "text": "permite que alguns indivíduos pertencentes à população tenham características vantajosas em ambientes que mudam ao longo do tempo."
+   }
+  ],
+  "pages": [
+   10
+  ],
+  "statement": "A diversidade genética entre os indivíduos de uma população é fundamental para o processo de evolução biológica. Esta afirmação está CORRETA porque a diversidade genética",
+  "statementComplete": true
+ },
+ {
+  "number": 14,
+  "topicId": "bio_genetica",
+  "subject": "Biologia",
+  "chapter": "Segunda Lei de Mendel e Interação Gênica",
+  "title": "Um gene pinta, o outro impede",
+  "concept": "Na epistasia dominante, um alelo de um gene impede a ação de outro gene. Aqui, basta um I para a semente não ter pigmento. Só é pigmentada a semente P_ii.",
+  "steps": [
+   "P produz pigmento escuro; I inibe; os genes são independentes.",
+   "Traduza “semente pigmentada”: precisa de pelo menos um P e nenhum I, ou seja, P_ii.",
+   "Calcule cada cruzamento. A: 3/4 de P_ × 1/4 de ii = 3/16. B: todos IiPp, zero. C: ii × ii só dá ii, e Pp × Pp dá 3/4 de P_, total 3/4. D: todos recebem I de IIPP, zero. E: PP × pp dá todos Pp, e Ii × Ii dá 1/4 de ii, total 1/4.",
+   "A maior probabilidade é 3/4.",
+   "Alternativa C."
+  ],
+  "trap": "Escolher E porque um dos pais é PP. O que limita ali é o I: três em cada quatro descendentes o recebem.",
+  "retrieval": [
+   "Qual é o genótipo de toda semente pigmentada?",
+   "Por que um único progenitor II zera a chance?"
+  ],
+  "transfer": "Exercício autoral: qual cruzamento garantiria 100% de sementes pigmentadas?",
+  "criteria": [
+   "Pais ii nos dois lados e ao menos um deles PP.",
+   "Exemplo: iiPP × iipp gera só iiPp."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "IiPp × IiPp"
+   },
+   {
+    "id": "b",
+    "text": "IIPP × iipp"
+   },
+   {
+    "id": "c",
+    "text": "iiPp × iiPp"
+   },
+   {
+    "id": "d",
+    "text": "Iipp × IIPP"
+   },
+   {
+    "id": "e",
+    "text": "IiPP × Iipp"
+   }
+  ],
+  "pages": [
+   11
+  ],
+  "statement": "Pesquisadores estão estudando o desenvolvimento de variedades de certa espécie de feijão em uma região semiárida do Brasil a fim de selecionarem plantas com sementes de coloração escura, com maior resistência à radiação solar e à desidratação. Foi observado que a coloração das sementes dessa espécie era determinada pela interação entre os genes P e I, autossômicos e independentes. O gene P condiciona a síntese de pigmentos escuros, enquanto o seu alelo condiciona a geração de sementes de cor clara. O gene I tem ação inibitória da pigmentação, enquanto o seu alelo permite a manifestação da pigmentação das sementes. Considerando esse padrão de herança genética, qual dos cruzamentos abaixo oferece a maior probabilidade de gerar plantas com sementes pigmentadas, como as procuradas pelos pesquisadores?",
+  "statementComplete": true
+ },
+ {
+  "number": 15,
+  "topicId": "geo_economica_brasil",
+  "subject": "Geografia",
+  "chapter": "Matriz Energética",
+  "title": "Energia renovável sem exagero",
+  "concept": "Fonte renovável se repõe na escala humana e, no uso, emite pouco. Isso não significa impacto zero nem produção constante.",
+  "steps": [
+   "O texto fala de fatores econômicos e ambientais.",
+   "Desconfie das frases absolutas: “inviável”, “isentas de qualquer impacto”, “constante”.",
+   "C reúne os dois lados: menos gases de efeito estufa e economia a longo prazo, apesar do custo inicial alto.",
+   "A erra ao dizer que a manutenção costuma sair mais cara: sol e vento não têm custo de combustível. B ignora o uso em muitos países, inclusive o Brasil. D esquece impactos como o alagamento por hidrelétricas. E esquece que sol e vento variam.",
+   "Alternativa C."
+  ],
+  "trap": "Tratar renovável como sinônimo de sem impacto. Uma grande barragem usa água, que é renovável, e pode alagar florestas e deslocar pessoas.",
+  "retrieval": [
+   "Por que a energia solar é chamada de intermitente?",
+   "Qual a diferença entre custo de instalação e custo de operação?"
+  ],
+  "transfer": "Exercício autoral: dê uma vantagem e um cuidado necessário na instalação de um parque eólico.",
+  "criteria": [
+   "Vantagem: gera eletricidade sem queimar combustível.",
+   "Cuidado: aves e morcegos, ruído, uso da terra ou comunidades vizinhas."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "a adoção de fontes renováveis reduz a emissão de gases poluentes, mas costuma gerar mais custos de manutenção do que as fontes fósseis."
+   },
+   {
+    "id": "b",
+    "text": "a energia proveniente de fontes renováveis é inviável economicamente, sendo utilizada apenas por países ricos com grande disponibilidade de recursos naturais."
+   },
+   {
+    "id": "c",
+    "text": "as energias renováveis ajudam a reduzir a emissão de gases do efeito estufa e, a longo prazo, podem representar economia, apesar dos altos custos iniciais de instalação."
+   },
+   {
+    "id": "d",
+    "text": "as fontes de energias renováveis são isentas de qualquer impacto ambiental e por isso não exigem planejamento para sua instalação."
+   },
+   {
+    "id": "e",
+    "text": "as fontes renováveis como a solar e a eólica garantem produção constante de energia, independentemente das condições climáticas. Matemática - Objetivas"
+   }
+  ],
+  "pages": [
+   11
+  ],
+  "statement": "Leia o texto a seguir. As fontes de energia renovável vêm sendo cada vez mais utilizadas em substituição às fontes fósseis. No entanto, sua adoção envolve uma série de fatores econômicos e ambientais.\n\nConsiderando os fatores econômicos e ambientais no texto acima,",
+  "statementComplete": true
+ },
+ {
+  "number": 16,
+  "topicId": "mat_geometria_analitica",
+  "subject": "Matemática",
+  "chapter": "Estudo Analítico da Reta",
+  "title": "Uma reta presa entre outras duas",
+  "concept": "Retas que passam pelo mesmo ponto se comparam pela inclinação. À direita do ponto comum, a de maior coeficiente angular fica mais acima; à esquerda, mais abaixo.",
+  "steps": [
+   "r: −x + y = 2, isto é, y = x + 2. s: x + 2y = 16, isto é, y = −x/2 + 8.",
+   "Ache o ponto comum: x + 2 = −x/2 + 8, então x = 4 e y = 6.",
+   "À direita desse ponto, t aparece entre r e s. A inclinação de t fica entre as delas: −1/2 < a < 1.",
+   "Como t passa por (4, 6), b = 6 − 4a. Para a = 1, b = 2; para a = −1/2, b = 8. Portanto 2 < b < 8.",
+   "Alternativa A."
+  ],
+  "trap": "Usar −1 em vez de −1/2 por ler o coeficiente de x em x + 2y = 16 sem isolar y. É daí que saem as alternativas B e E.",
+  "retrieval": [
+   "Por que o b de t também fica entre 2 e 8?",
+   "O que aconteceria com t se a fosse igual a 1?"
+  ],
+  "transfer": "Exercício autoral: t passa por (4, 6) e tem a = 1/2. Calcule b e confira o intervalo.",
+  "criteria": [
+   "b = 6 − 4 × 1/2 = 4.",
+   "4 está entre 2 e 8, como esperado."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "−1/2 < a < 1 e 2 < b < 8"
+   },
+   {
+    "id": "b",
+    "text": "−1 < a < 1 e 2 < b < 8"
+   },
+   {
+    "id": "c",
+    "text": "2 < a < 8 e −1/2 < b < 1"
+   },
+   {
+    "id": "d",
+    "text": "2 < a < 8 e −1 < b < 1"
+   },
+   {
+    "id": "e",
+    "text": "−1 < a < 1 e 2 < b < 16"
+   }
+  ],
+  "pages": [
+   11
+  ],
+  "statement": "No plano cartesiano abaixo estão representados segmentos de três retas: r, s e t.\n\n[Gráfico, no primeiro quadrante: três segmentos que, prolongados para a esquerda, se encontrariam em um mesmo ponto. O de cima é da reta r: −x + y = 2 e sobe para a direita. O do meio é da reta t e sobe com inclinação menor. O de baixo é da reta s: x + 2y = 16 e desce para a direita.]\n\nAs equações das retas r e s estão fornecidas na figura, sendo a equação da reta t da forma y = ax + b. Essas três retas se cruzam num mesmo ponto que está localizado no primeiro quadrante do plano cartesiano. Os valores dos coeficientes a e b da reta t devem ser tais que",
+  "statementComplete": true
+ },
+ {
+  "number": 17,
+  "topicId": "mat_sequencias_matrizes",
+  "subject": "Matemática",
+  "chapter": "Sistemas de Equações",
+  "title": "Quanto pagou a quarta amiga",
+  "concept": "Cada compra vira uma equação. Com três compras diferentes e três preços desconhecidos, o sistema dá os preços unitários.",
+  "steps": [
+   "Uva u, morango m, ameixa a: 2u + m + a = 15; u + a = 8; 2m + a = 13.",
+   "Use a equação mais simples para trocar uma incógnita: u = 8 − a.",
+   "Na primeira: 16 − 2a + m + a = 15, então m = a − 1. Na terceira: 2a − 2 + a = 13, então a = 5. Daí m = 4 e u = 3.",
+   "Denise: u + m + 2a = 3 + 4 + 10 = 17. Confira Ana: 6 + 4 + 5 = 15.",
+   "Alternativa D."
+  ],
+  "trap": "Parar em 12, a soma de um bombom de cada. Denise levou duas ameixas, e a alternativa A espera quem esquece disso.",
+  "retrieval": [
+   "Como conferir os três preços sem refazer a conta?",
+   "Que alternativa aparece se você contar só uma ameixa?"
+  ],
+  "transfer": "Exercício autoral: com os mesmos preços, quanto custam 2 de uva e 3 de morango?",
+  "criteria": [
+   "2 × 3 + 3 × 4 = 18.",
+   "Resposta: 18 reais."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "12"
+   },
+   {
+    "id": "b",
+    "text": "15"
+   },
+   {
+    "id": "c",
+    "text": "16"
+   },
+   {
+    "id": "d",
+    "text": "17"
+   },
+   {
+    "id": "e",
+    "text": "21"
+   }
+  ],
+  "pages": [
+   12
+  ],
+  "statement": "Quatro amigas compraram bombons em uma doceria. Ana comprou 2 bombons de uva, 1 de morango, 1 de ameixa e pagou 15 reais. Beatriz comprou 1 bombom de uva, 1 de ameixa e pagou 8 reais. Carla comprou 2 bombons de morango, 1 de ameixa e pagou 13 reais. Já Denise comprou 1 bombom de uva, 1 de morango e 2 de ameixa.\n\nQuantos reais Denise pagou pelos bombons que comprou?",
+  "statementComplete": true
+ },
+ {
+  "number": 18,
+  "topicId": "mat_log_exponenciais",
+  "subject": "Matemática",
+  "chapter": "Introdução aos Logaritmos",
+  "title": "Potência com logaritmo no expoente",
+  "concept": "A chave é: a elevado ao logaritmo de N na base a é N. Antes de usá-la, separe a soma do expoente em produto e a diferença em quociente.",
+  "steps": [
+   "x = 2^(3 + log₂5), y = 3^(2 − log₃5), z = 6^(log₉4 × log₆3).",
+   "Procure em cada expoente um logaritmo com a mesma base da potência.",
+   "x = 2³ × 5 = 40. y = 3² ÷ 5 = 9/5. Em z, 6^(log₆3) = 3, então z = 3^(log₉4). Como 9 = 3², log₉4 = (log₃4)/2 = log₃2, e z = 2.",
+   "x · y · z = 40 × 9/5 × 2 = 72 × 2 = 144.",
+   "Alternativa C."
+  ],
+  "trap": "Parar em 72, que é o produto x · y, ou deixar z sem simplificar, como nas alternativas D e E.",
+  "retrieval": [
+   "Por que log₉4 é igual a log₃2?",
+   "Qual propriedade transforma 2^(3 + k) em 8 × 2^k?"
+  ],
+  "transfer": "Exercício autoral: calcule 5^(1 + log₅2).",
+  "criteria": [
+   "5 × 5^(log₅2) = 5 × 2.",
+   "Resposta: 10."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "52"
+   },
+   {
+    "id": "b",
+    "text": "72"
+   },
+   {
+    "id": "c",
+    "text": "144"
+   },
+   {
+    "id": "d",
+    "text": "156 · 6^(log₉4)"
+   },
+   {
+    "id": "e",
+    "text": "216 · 6^(log₉4)"
+   }
+  ],
+  "pages": [
+   12
+  ],
+  "statement": "Considere os números x, y e z definidos por\n\nx = 2^(3 + log₂5), y = 3^(2 − log₃5) e z = 6^(log₉4 × log₆3).\n\n(O sinal ^ indica o expoente.)\n\nO valor de x · y · z é",
+  "statementComplete": true
+ },
+ {
+  "number": 19,
+  "topicId": "mat_combinatoria",
+  "subject": "Matemática",
+  "chapter": "O Problema da Fila",
+  "title": "Playlist em três blocos",
+  "concept": "Quando elementos precisam ficar juntos, trate cada grupo como um bloco: permute os blocos e depois permute dentro de cada um. Etapas sucessivas se multiplicam.",
+  "steps": [
+   "Há 2 sertanejas, 4 clássicas e 6 de rock, cada gênero em um bloco.",
+   "Separe as decisões: a ordem dos blocos e a ordem das músicas dentro deles.",
+   "Blocos: 3!. Dentro: 2!, 4! e 6!.",
+   "Todas as decisões acontecem juntas, então o total é 3! × 2! × 4! × 6!.",
+   "Alternativa B."
+  ],
+  "trap": "Trocar 3! por 3 (alternativa D). Três é o número de blocos; o número de ordens entre eles é 3 × 2 × 1 = 6. Somar as etapas leva a C.",
+  "retrieval": [
+   "Por que 12! contaria ordens proibidas?",
+   "Quando se soma em vez de multiplicar?"
+  ],
+  "transfer": "Exercício autoral: 3 livros de Física e 2 de Química na estante, com cada matéria junta. Quantas ordens?",
+  "criteria": [
+   "2! × 3! × 2! = 2 × 6 × 2.",
+   "Resposta: 24."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "12!"
+   },
+   {
+    "id": "b",
+    "text": "3! × 2! × 4! × 6!"
+   },
+   {
+    "id": "c",
+    "text": "3! + 2! + 4! + 6!"
+   },
+   {
+    "id": "d",
+    "text": "3 × 2! × 4! × 6!"
+   },
+   {
+    "id": "e",
+    "text": "12 × 2! × 4! × 6!"
+   }
+  ],
+  "pages": [
+   12
+  ],
+  "statement": "Uma pessoa elaborou uma playlist com 12 músicas diferentes, das quais 2 são do gênero sertanejo, 4 são clássicas e 6 são do gênero rock. Ela programará essa playlist para tocar três blocos de música, sendo que, em cada bloco, serão tocadas todas as músicas de um mesmo gênero musical em ordem aleatória, podendo os três blocos dos diferentes gêneros musicais serem, entre si, reproduzidos em qualquer ordem.\n\nCom essa programação feita, de quantas maneiras diferentes essa playlist poderá ser reproduzida?",
+  "statementComplete": true
+ },
+ {
+  "number": 20,
+  "topicId": "mat_dados_probabilidade",
+  "subject": "Matemática",
+  "chapter": "Introdução às Probabilidades",
+  "title": "O casal entre os sorteados",
+  "concept": "No sorteio de um grupo, a ordem não importa: use combinações. Se duas pessoas já estão dentro, falta escolher só o resto do grupo.",
+  "steps": [
+   "Laura já tem lugar. Sorteiam-se 5 entre 12 amigos.",
+   "Conte os grupos com Joana e Pedro: os dois estão dentro, e faltam 3 entre os outros 10.",
+   "Favoráveis: C(10,3) = 120. Possíveis: C(12,5) = 792.",
+   "120/792 = 5/33. Outro caminho: (5/12) × (4/11) = 20/132 = 5/33.",
+   "Alternativa E."
+  ],
+  "trap": "Sortear 6 em vez de 5, contando o lugar de Laura. Isso daria C(10,4)/C(12,6) = 210/924 = 5/22, que é a alternativa D.",
+  "retrieval": [
+   "Por que a mesa de seis lugares só tem cinco vagas em disputa?",
+   "O que significa cada fator de (5/12) × (4/11)?"
+  ],
+  "transfer": "Exercício autoral: qual é a probabilidade de nenhum dos dois ser sorteado?",
+  "criteria": [
+   "C(10,5)/C(12,5) = 252/792.",
+   "Resposta: 7/22."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "1/2"
+   },
+   {
+    "id": "b",
+    "text": "1/11"
+   },
+   {
+    "id": "c",
+    "text": "2/5"
+   },
+   {
+    "id": "d",
+    "text": "5/22"
+   },
+   {
+    "id": "e",
+    "text": "5/33"
+   }
+  ],
+  "pages": [
+   12
+  ],
+  "statement": "Laura pretende jantar em um restaurante com um grupo de doze amigos mais íntimos, dentre os quais há um casal formado por Joana e Pedro, para comemorar seu aniversário. Ao tentar fazer a reserva de uma mesa nesse restaurante para o dia do seu aniversário, foi informada que a única mesa disponível era para seis pessoas e, assim, decidiu sortear, dentre os doze amigos, quais os cinco que jantariam com ela nesse restaurante nessa data.\n\nQual é a probabilidade de o casal Joana e Pedro participarem desse jantar?",
+  "statementComplete": true
+ }
+]
