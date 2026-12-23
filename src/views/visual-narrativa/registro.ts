@@ -10,6 +10,12 @@ const cena = (carregar: () => Promise<Narrativa>): Cena => lazy(async () => {
 
 const antiguidade = () => import('./narrativas/antiguidade');
 const colonia = () => import('./narrativas/brasilColonia');
+const imperios = () => import('./narrativas/coloniaEImperios');
+const origens = () => import('./narrativas/origensESecXX');
+const rupturas = () => import('./narrativas/revolucoesEGuerra');
+const recente = () => import('./narrativas/brasilRecente');
+const povos = () => import('./narrativas/povosEEstados');
+const americas = () => import('./narrativas/americas');
 const reformas = () => import('./narrativas/reformaERenascimento');
 const medieval = () => import('./narrativas/romaEBaixaIdadeMedia');
 const moderna = () => import('./narrativas/idadeModerna');
@@ -48,4 +54,25 @@ export const NARRATIVAS: Record<string, Cena> = {
   'summary-historia-reforma-religiosa': cena(() => reformas().then(m => m.reforma)),
   'summary-historia-vida-urbana-e-renascimento-cultural': cena(() => reformas().then(m => m.renascimento)),
   'summary-historia-grandes-navegacoes-e-conquista-colonial': cena(() => reformas().then(m => m.grandesNavegacoes)),
+  'summary-historia-america-no-seculo-xix': cena(() => americas().then(m => m.americaXIX)),
+  'summary-historia-america-latina-no-seculo-xx': cena(() => americas().then(m => m.americaLatinaXX)),
+  'summary-historia-descolonizacao-afro-asiatica': cena(() => povos().then(m => m.descolonizacao)),
+  'summary-historia-europa-no-seculo-xix': cena(() => povos().then(m => m.europaXIX)),
+  'summary-historia-grandes-revolucoes-do-seculo-xx': cena(() => povos().then(m => m.grandesRevolucoes)),
+  'summary-historia-dinamica-interna-da-colonizacao': cena(() => imperios().then(m => m.dinamicaColonial)),
+  'summary-historia-disputas-europeias-no-brasil-colonial': cena(() => imperios().then(m => m.disputasEuropeias)),
+  'summary-historia-iluminismo': cena(() => imperios().then(m => m.iluminismo)),
+  'summary-historia-imperialismo-e-belle-epoque': cena(() => imperios().then(m => m.imperialismo)),
+  'summary-historia-introducao-a-historia-e-primeiras-civilizacoes': cena(() => origens().then(m => m.introducaoHistoria)),
+  'summary-historia-o-fim-da-guerra-fria': cena(() => origens().then(m => m.fimGuerraFria)),
+  'summary-historia-o-nazismo-na-alemanha': cena(() => origens().then(m => m.nazismo)),
+  'summary-historia-o-periodo-entreguerras-1918-1939': cena(() => origens().then(m => m.entreguerras)),
+  'summary-historia-revolucao-francesa': cena(() => rupturas().then(m => m.revolucaoFrancesa)),
+  'summary-historia-revolucao-industrial': cena(() => rupturas().then(m => m.revolucaoIndustrial)),
+  'summary-historia-segunda-guerra-mundial-1939-1945': cena(() => rupturas().then(m => m.segundaGuerra)),
+  'summary-historia-republica-liberal-1945-1964-democracia-em-tempos-de-guerra-fria': cena(() => recente().then(m => m.democraciaGuerraFria)),
+  'summary-historia-republica-liberal-1945-1964-desenvolvimentismo-e-populismo': cena(() => recente().then(m => m.desenvolvimentismo)),
+  'summary-historia-regime-militar-1964-1985-i': cena(() => recente().then(m => m.regimeMilitarI)),
+  'summary-historia-regime-militar-1964-1985-ii': cena(() => recente().then(m => m.regimeMilitarII)),
+  'summary-historia-o-brasil-atual': cena(() => recente().then(m => m.brasilAtual)),
 };

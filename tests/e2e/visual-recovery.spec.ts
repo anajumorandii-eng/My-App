@@ -1,4 +1,5 @@
 import { expect, test } from '@playwright/test';
+import { temNarrativa } from './fixtures/narrativas';
 
 for (const id of ['summary-gramatica-concordancia', 'summary-filosofia-o-metodo-socratico-e-a-maieutica', 'summary-historia-introducao-a-historia-e-primeiras-civilizacoes']) {
   test(`${id}: cena e leitura completas, sem janelas de rolagem concorrentes`, async ({ page }, info) => {
@@ -10,8 +11,9 @@ for (const id of ['summary-gramatica-concordancia', 'summary-filosofia-o-metodo-
     await expect(reading).toBeAttached({ timeout: 60_000 });
     const scene = page.locator(`[data-chapter-scene="${id}"]`);
     await expect(scene).toBeAttached();
-    // Both chapter representations remain available without replacing a layer.
-    await expect(scene.locator('.vs-chapter-spatial-supplement')).toBeAttached();
+    // Capítulo com narrativa 3D abre a história em atos no lugar do laboratório
+    // espacial; os demais conservam as duas representações, sem trocar camada.
+    await expect(scene.locator(temNarrativa(id) ? '.nv .nv-linha' : '.vs-chapter-spatial-supplement')).toBeAttached({ timeout: 60_000 });
     const steps = reading.getByRole('navigation', { name: 'Etapas do capítulo' }).getByRole('button');
     for (const width of [1440, 834, 390, 360]) {
       await page.setViewportSize({ width, height: 1000 });
