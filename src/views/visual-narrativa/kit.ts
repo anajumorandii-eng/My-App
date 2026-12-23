@@ -446,12 +446,14 @@ export class KitBase {
   }
   bosque(n: number, [x, z]: readonly [number, number], r: number, tipo: 'arvore' | 'pinheiro' | 'palmeira' = 'arvore') { for (let i = 0; i < n; i++) { const a = this.sorte(0, 6.28), d = Math.sqrt(this.sorte()) * r; this[tipo]([x + Math.cos(a) * d, 0, z + Math.sin(a) * d], this.sorte(.75, 1.25)); } return this; }
   /** Fileiras de plantação: trigo, cana, café, algodão. */
-  lavoura(tipo: 'trigo' | 'cana' | 'cafe' | 'algodao' | 'soja', [x, z]: readonly [number, number], colunas: number, linhas: number, passo = .34) {
-    const c = { trigo: '#d9b24f', cana: '#7fa04a', cafe: '#3f6a3d', algodao: '#6d8b52', soja: '#86a548' }[tipo];
+  lavoura(tipo: 'trigo' | 'cana' | 'cafe' | 'algodao' | 'soja' | 'milho' | 'mandioca', [x, z]: readonly [number, number], colunas: number, linhas: number, passo = .34) {
+    const c = { trigo: '#d9b24f', cana: '#7fa04a', cafe: '#3f6a3d', algodao: '#6d8b52', soja: '#86a548', milho: '#6f9a45', mandioca: '#5f9150' }[tipo];
     for (let i = 0; i < colunas; i++) for (let j = 0; j < linhas; j++) {
       const px = x + (i - (colunas - 1) / 2) * passo, pz = z + (j - (linhas - 1) / 2) * passo;
       this.solto(.12, () => { if (tipo === 'cafe') { this.copa(c, [px, .16, pz], .19, [1, 1.1, 1]); for (const q of [0, 1, 2]) this.esfera('#a8332c', [px + Math.cos(q * 2.1) * .13, .14 + q * .05, pz + Math.sin(q * 2.1) * .13], .014, [1, 1, 1], 0); }
       else if (tipo === 'algodao') { this.touca(c, [px, 0, pz], .24, .24, 0, 2); for (const q of [0, 1, 2]) this.esfera('#f3efe4', [px + Math.cos(q * 2.2) * .07, .15 + q * .03, pz + Math.sin(q * 2.2) * .07], .026, [1, .9, 1], 1); }
+      else if (tipo === 'milho') { const h = this.sorte(.58, .76); this.touca(c, [px, 0, pz], .36, h, 5, 2, .8); this.viga('#7f9a4a', [px, 0, pz], [px, h * 1.05, pz], .01, 4); this.esfera('#e3bd4a', [px + .035, h * .55, pz + .02], .028, [1, 2.2, 1], 1); this.esfera('#d8c48a', [px, h * 1.08, pz], .02, [1, 2.4, 1], 0); }
+      else if (tipo === 'mandioca') { const h = this.sorte(.3, .4); for (const q of [0, 2.1, 4.2]) this.viga('#8a6a4a', [px, 0, pz], [px + Math.cos(q) * .07, h, pz + Math.sin(q) * .07], .011, 4); this.copa(c, [px, h + .02, pz], .16, [1.1, .6, 1.1]); }
       else if (tipo === 'soja') this.touca(c, [px, 0, pz], .3, .22, 0, 2);
       else if (tipo === 'cana') { const h = this.sorte(.62, .84); this.touca(c, [px, 0, pz], .4, h, 6, 3, .55); for (const q of [-.03, .02]) this.viga('#8a8a4a', [px + q, 0, pz - q], [px + q * 1.6, h * .6, pz], .009, 4); }
       else this.touca(c, [px, 0, pz], .4, .42 * this.sorte(.85, 1.15), 7, 2, .6); });
@@ -468,6 +470,8 @@ export class KitBase {
 
   // ---- Gente
   pessoa([x, y, z]: Trio, o: Pessoa = {}) {
+    // A pose sentada desce o quadril: rente ao chão a perna afundava. Quem não tem banco ganha um toco.
+    if (o.sentada && y === 0) { const e = o.esc ?? 1; y = .15 * e; this.com('casca', () => this.cilindro('#7a5a3e', [x, 0, z], .12 * e, .17 * e, .11 * e, 10)); }
     const roupa = o.cor ?? TINTA.vinho, pele = o.pele ?? PELE[Math.floor(this.sorte(0, 3.99))], calca = o.calca ?? '#4b4038', quem = this.sorte();
     const cabelo = o.pele === '#e0b08a' && quem > .6 ? ['#6b4a2e', '#8a6a45', '#a39b90'][Math.floor(quem * 29) % 3] : ['#1b1512', '#2b1f18', '#14110f', '#3a291d', '#57504a'][Math.floor(quem * 47) % 5];
     // Estátua é marcada, nunca deduzida pela cor: gente de torso nu também tem uma cor só.

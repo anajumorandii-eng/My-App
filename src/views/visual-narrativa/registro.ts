@@ -10,6 +10,9 @@ const cena = (carregar: () => Promise<Narrativa>): Cena => lazy(async () => {
 
 const antiguidade = () => import('./narrativas/antiguidade');
 const colonia = () => import('./narrativas/brasilColonia');
+const reformas = () => import('./narrativas/reformaERenascimento');
+const medieval = () => import('./narrativas/romaEBaixaIdadeMedia');
+const moderna = () => import('./narrativas/idadeModerna');
 const imperio = () => import('./narrativas/brasilImperio');
 const republica = () => import('./narrativas/primeiraRepublica');
 const vargas = () => import('./narrativas/eraVargas');
@@ -36,4 +39,13 @@ export const NARRATIVAS: Record<string, Cena> = {
   'summary-historia-brasil-imperio-o-periodo-regencial-1831-1840': cena(() => imperio().then(m => m.regencia)),
   'summary-historia-brasil-imperio-segundo-reinado-1840-1889': cena(() => imperio().then(m => m.segundoReinado)),
   'summary-historia-brasil-imperio-o-declinio-do-segundo-reinado': cena(() => imperio().then(m => m.declinioImperio)),
+  'summary-historia-a-primeira-globalizacao': cena(() => moderna().then(m => m.primeiraGlobalizacao)),
+  'summary-historia-absolutismo': cena(() => moderna().then(m => m.absolutismo)),
+  'summary-historia-alta-idade-media-e-feudalismo': cena(() => moderna().then(m => m.feudalismo)),
+  'summary-historia-america-espanhola': cena(() => moderna().then(m => m.americaEspanhola)),
+  'summary-historia-antiguidade-classica-o-mundo-romano': cena(() => medieval().then(m => m.mundoRomano)),
+  'summary-historia-baixa-idade-media': cena(() => medieval().then(m => m.baixaIdadeMedia)),
+  'summary-historia-reforma-religiosa': cena(() => reformas().then(m => m.reforma)),
+  'summary-historia-vida-urbana-e-renascimento-cultural': cena(() => reformas().then(m => m.renascimento)),
+  'summary-historia-grandes-navegacoes-e-conquista-colonial': cena(() => reformas().then(m => m.grandesNavegacoes)),
 };
