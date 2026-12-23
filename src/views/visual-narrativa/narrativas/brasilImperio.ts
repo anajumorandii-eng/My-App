@@ -10,7 +10,7 @@ const ELITE = ['#26282b', '#4b3a2c', '#3c4650', '#4a3a52'];
 
 export const primeiroReinado: Narrativa = {
   id: 'summary-historia-brasil-imperio-formacao-do-estado-nacional-brasileiro', materia: 'historia', nome: 'Um imperador acima de todos',
-  fecho: 'A Constituição de 1824 deu ao imperador um poder acima dos outros. Ele o usou para calar a Constituinte e reprimir Pernambuco, mas ficou só: a derrota na Cisplatina e a sombra de Portugal o levaram à abdicação.',
+  fecho: 'Dom Pedro I dissolveu a Constituinte à força e só depois outorgou a Constituição de 1824, com um poder acima dos outros. Reprimiu Pernambuco, mas ficou só: a derrota na Cisplatina e a sombra de Portugal o levaram à abdicação.',
   atos: [
     {
       trilho: 'A Assembleia', quando: 'Antes de 1824', onde: 'Rio de Janeiro', titulo: ['A Constituinte', 'cercada'], luz: 'noite', chao: 'cidade', fundo: 'casario', som: ['tambor', 'multidao', 'sino'],
