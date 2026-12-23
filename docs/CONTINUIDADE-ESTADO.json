@@ -2,14 +2,15 @@
   "schema_version": 1,
   "repository": "anajumorandii-eng/My-App",
   "branch": "main",
-  "source_commit": "853d2c1fde7c7f815774faa6146252f6c42bda4d",
-  "generated_at_utc": "2026-12-23T21:28:14Z",
+  "source_commit": "aabdc22780414676b475d3ee3088c529cd035bb2",
+  "generated_at_utc": "2026-12-23T22:20:11Z",
   "changed_files": [
     "docs/visual/narrativas-humanas/README.md",
     "src/views/visual-narrativa/cenario.ts",
-    "src/views/visual-narrativa/narrativas/brasilImperio.ts",
-    "src/views/visual-narrativa/narrativas/eraVargas.ts",
-    "src/views/visual-narrativa/narrativas/primeiraRepublica.ts",
+    "src/views/visual-narrativa/kit.ts",
+    "src/views/visual-narrativa/narrativas/idadeModerna.ts",
+    "src/views/visual-narrativa/narrativas/reformaERenascimento.ts",
+    "src/views/visual-narrativa/narrativas/romaEBaixaIdadeMedia.ts",
     "src/views/visual-narrativa/registro.ts"
   ],
   "next_session": {
