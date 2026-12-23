@@ -41,7 +41,7 @@ describe.each(todas.map(n => [n.id, n] as const))('%s', (_id, n) => {
   });
   it('monta cada cenário e o anima sem posição inválida', () => {
     for (const a of n.atos) {
-      const c = montarAto(a); expect(c.triangulos, a.trilho).toBeGreaterThan(300); expect(c.triangulos, a.trilho).toBeLessThan(190000);
+      const c = montarAto(a); expect(c.triangulos, a.trilho).toBeGreaterThan(300); expect(c.triangulos, a.trilho).toBeLessThan(240000);
       for (const [t, p] of [[-.4, 0], [0, 0], [2.2, .4], [40, 1]] as const) {
         c.atualizar(t, p);
         c.grupo.traverse((o: THREE.Object3D) => { for (const v of [...o.position.toArray(), ...o.scale.toArray(), o.rotation.x, o.rotation.y, o.rotation.z]) if (!Number.isFinite(v)) throw new Error(`${a.trilho}: posição inválida`); });
