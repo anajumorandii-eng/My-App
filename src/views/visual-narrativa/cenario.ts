@@ -262,7 +262,20 @@ export class Kit extends KitBase {
     for (let i = 0; i < n; i++) { const pz = z + this.sorte(-lz / 2, lz / 2), vai = i % 2 ? 1 : -1, d = lx / 2, f = this.sorte(), dur = this.sorte(15, 26); this.vivo(() => this.pessoa([0, 0, 0], { ...o, cor: o.cores ? o.cores[i % o.cores.length] : o.cor, rot: vai * Math.PI / 2 }), (g, t) => { const u = (((t / dur + f) % 1) + 1) % 1, b = Math.min(1, Math.min(u, 1 - u) * 14); g.position.set(x + vai * (u * 2 - 1) * d, Math.abs(Math.sin(t * 6 + i)) * .025, pz); g.scale.setScalar(Math.max(.001, b)); }); }
     return this;
   }
-  rebanho(n: number, [x, z]: readonly [number, number], r: number, tipo: 'boi' | 'ovelha' | 'cavalo' | 'lhama' = 'ovelha') { for (let i = 0; i < n; i++) { const a = this.sorte(0, 6.28), d = Math.sqrt(this.sorte()) * r, f = this.sorte(0, 6); this.em([x + Math.cos(a) * d, 0, z + Math.sin(a) * d], () => this.vivo(() => { if (tipo === 'boi') this.boi(['#e6dccb', '#8a5a3c', '#c9b38a'][i % 3]); else if (tipo === 'cavalo') this.cavalo(['#6e4a30', '#3d2c22', '#a97a4c'][i % 3]); else if (tipo === 'ovelha') this.ovelha(['#efe8d8', '#e2d8c4', '#f3eee2'][i % 3]); else { this.esfera('#f1ead9', [0, .24, 0], .15, [1.4, .95, .95]); for (const q of [-.1, .1]) for (const s of [-.05, .05]) this.viga('#4a4038', [q, .16, s], [q, 0, s], .015, 4); if (tipo === 'lhama') this.viga('#f1ead9', [.16, .26, 0], [.22, .58, 0], .05); this.esfera(tipo === 'lhama' ? '#e4d6ba' : '#4a4038', [.24, tipo === 'lhama' ? .6 : .3, 0], .06, [1.4, 1, 1]); } }, (g, t) => { g.rotation.z = Math.max(0, Math.sin(t * .5 + f)) * -.07; g.position.x = Math.sin(t * .17 + f) * .16; }), this.sorte(0, 6.28)); } return this; }
+  /** Pescoço vertical, orelha em pé e manta: sem os três, de longe parecia ganso. */
+  lhama(c = '#f1ead9', manta: string | null = '#a8332c') {
+    this.com('pano', () => {
+      this.esfera(c, [0, .52, 0], .2, [1.5, .95, .95], 3); this.esfera(c, [-.24, .54, 0], .13, [1, 1, 1], 3);
+      for (const x of [-.19, .19]) for (const z of [-.09, .09]) { this.viga(c, [x, .46, z], [x, .2, z], .055, 8); this.viga(c, [x, .22, z], [x, .03, z], .032, 8); }
+      this.viga(c, [.22, .56, 0], [.32, .98, 0], .085, 10); this.esfera(c, [.35, 1.02, 0], .1, [1.15, .95, .85], 3); this.esfera(c, [.45, .99, 0], .058, [1.4, .85, .9], 3);
+      for (const z of [-.05, .05]) this.viga(c, [.31, 1.07, z], [.29, 1.22, z * 1.3], .022, 6);
+      if (manta) { this.esfera(manta, [0, .575, 0], .2, [1.02, .84, 1.06], 3); this.esfera(manta, [.31, .9, 0], .092, [1, .35, 1], 2); }
+    });
+    this.com('liso', () => { this.esfera('#241c18', [.52, 1, 0], .022); for (const z of [-.075, .075]) this.esfera('#1b1512', [.4, 1.05, z], .016); });
+    for (const x of [-.19, .19]) for (const z of [-.09, .09]) this.bloco('#3a302a', [x, 0, z], [.07, .04, .055]);
+    return this;
+  }
+  rebanho(n: number, [x, z]: readonly [number, number], r: number, tipo: 'boi' | 'ovelha' | 'cavalo' | 'lhama' = 'ovelha') { for (let i = 0; i < n; i++) { const a = this.sorte(0, 6.28), d = Math.sqrt(this.sorte()) * r, f = this.sorte(0, 6); this.em([x + Math.cos(a) * d, 0, z + Math.sin(a) * d], () => this.vivo(() => { if (tipo === 'boi') this.boi(['#e6dccb', '#8a5a3c', '#c9b38a'][i % 3]); else if (tipo === 'cavalo') this.cavalo(['#6e4a30', '#3d2c22', '#a97a4c'][i % 3]); else if (tipo === 'ovelha') this.ovelha(['#efe8d8', '#e2d8c4', '#f3eee2'][i % 3]); else this.em([0, 0, 0], () => this.lhama(['#f1ead9', '#a9764c', '#d8c3a0'][i % 3], ['#a8332c', '#3f6c8a', '#c98a2e'][i % 3]), 0, .72); }, (g, t) => { g.rotation.z = Math.max(0, Math.sin(t * .5 + f)) * -.07; g.position.x = Math.sin(t * .17 + f) * .16; }), this.sorte(0, 6.28)); } return this; }
   /** Velas acesas em volta de um ponto. */
   velas(n: number, [x, y, z]: Trio, r = .6) { for (let i = 0; i < n; i++) { const a = i / n * 6.283, p: Trio = [x + Math.cos(a) * r, y, z + Math.sin(a) * r]; this.cilindro('#f4ecd8', p, .028, .16, .028, 6); this.luzinha('#ffd27a', [p[0], y + .2, p[2]], .03, [1, 1.7, 1]); } if (!this.foco) this.foco = { em: [x, y + .8, z], forca: 6, cor: '#ffc06a' }; return this; }
 }
