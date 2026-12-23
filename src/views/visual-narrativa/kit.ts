@@ -468,6 +468,8 @@ export class KitBase {
 
   // ---- Gente
   pessoa([x, y, z]: Trio, o: Pessoa = {}) {
+    // A pose sentada desce o quadril: rente ao chão a perna afundava. Quem não tem banco ganha um toco.
+    if (o.sentada && y === 0) { const e = o.esc ?? 1; y = .15 * e; this.com('casca', () => this.cilindro('#7a5a3e', [x, 0, z], .12 * e, .17 * e, .11 * e, 10)); }
     const roupa = o.cor ?? TINTA.vinho, pele = o.pele ?? PELE[Math.floor(this.sorte(0, 3.99))], calca = o.calca ?? '#4b4038', quem = this.sorte();
     const cabelo = o.pele === '#e0b08a' && quem > .6 ? ['#6b4a2e', '#8a6a45', '#a39b90'][Math.floor(quem * 29) % 3] : ['#1b1512', '#2b1f18', '#14110f', '#3a291d', '#57504a'][Math.floor(quem * 47) % 5];
     // Estátua é marcada, nunca deduzida pela cor: gente de torso nu também tem uma cor só.

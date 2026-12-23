@@ -67,8 +67,10 @@ Fotos de materiais, céu e folhagem: Poly Haven (CC0). Geradores em
 
 ## Estado
 
-História: 19 de 49. A lista por ID está em
+História: 28 de 49. A lista por ID está em
 `src/views/visual-narrativa/registro.ts`. Prontos: o piloto (O Mundo Grego,
 Primeira Guerra Mundial e Guerra Fria), os seis capítulos do Brasil Colônia e
-da Independência, os quatro do Império, os três da Primeira República e os três
-da Era Vargas.
+da Independência, os quatro do Império, os três da Primeira República, os três
+da Era Vargas e nove de Roma à Idade Moderna (Mundo Romano, feudalismo, Baixa
+Idade Média, Renascimento, Reforma, Grandes Navegações, primeira globalização,
+América Espanhola e absolutismo).
