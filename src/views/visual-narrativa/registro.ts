@@ -10,6 +10,9 @@ const cena = (carregar: () => Promise<Narrativa>): Cena => lazy(async () => {
 
 const antiguidade = () => import('./narrativas/antiguidade');
 const colonia = () => import('./narrativas/brasilColonia');
+const imperio = () => import('./narrativas/brasilImperio');
+const republica = () => import('./narrativas/primeiraRepublica');
+const vargas = () => import('./narrativas/eraVargas');
 const contemporaneo = () => import('./narrativas/mundoContemporaneo');
 
 /** Capítulos de Humanas que abrem como história em 3D, pelo ID exato. */
@@ -23,4 +26,14 @@ export const NARRATIVAS: Record<string, Cena> = {
   'summary-historia-a-mineracao-no-brasil-colonial': cena(() => colonia().then(m => m.mineracao)),
   'summary-historia-a-crise-do-antigo-sistema-colonial': cena(() => colonia().then(m => m.criseColonial)),
   'summary-historia-a-independencia-do-brasil': cena(() => colonia().then(m => m.independencia)),
+  'summary-historia-a-republica-da-espada': cena(() => republica().then(m => m.republicaDaEspada)),
+  'summary-historia-ascensao-e-dominio-das-oligarquias': cena(() => republica().then(m => m.oligarquias)),
+  'summary-historia-a-primeira-republica-o-declinio-oligarquico-1889-1930': cena(() => republica().then(m => m.declinioOligarquico)),
+  'summary-historia-a-era-vargas': cena(() => vargas().then(m => m.governoProvisorio)),
+  'summary-historia-a-era-vargas-o-governo-constitucional-1934-1937': cena(() => vargas().then(m => m.governoConstitucional)),
+  'summary-historia-a-era-vargas-o-estado-novo': cena(() => vargas().then(m => m.estadoNovo)),
+  'summary-historia-brasil-imperio-formacao-do-estado-nacional-brasileiro': cena(() => imperio().then(m => m.primeiroReinado)),
+  'summary-historia-brasil-imperio-o-periodo-regencial-1831-1840': cena(() => imperio().then(m => m.regencia)),
+  'summary-historia-brasil-imperio-segundo-reinado-1840-1889': cena(() => imperio().then(m => m.segundoReinado)),
+  'summary-historia-brasil-imperio-o-declinio-do-segundo-reinado': cena(() => imperio().then(m => m.declinioImperio)),
 };
