@@ -146,8 +146,9 @@ function ExplicarPanel({ topicsBySubject, topicId, setTopicId, topic, subtopic, 
   const [loading, setLoading] = useState(false);
   const [explanation, setExplanation, explanationStatus] = useStudyDraft(`tutor:explicar:${topicId}:${subtopic}:explanation`, null, isExplanation);
   const [error, setError] = useState<string | null>(null);
-  // Dois pedidos dividem este aviso; repetir precisa refazer o que falhou.
-  const [retry, setRetry] = useState<(() => void) | null>(null);
+  // Três pedidos dividem este aviso; repetir precisa refazer o que falhou, com
+  // o texto de agora. Por isso guarda qual pedido, e não a função.
+  const [retry, setRetry] = useState<{ action: 'explain' | 'correct' } | { action: 'record'; rating: 'fraco' | 'mediano' | 'forte' } | null>(null);
   const [checkAnswer, setCheckAnswer, checkAnswerStatus] = useStudyDraft(`tutor:explicar:${topicId}:${subtopic}:checkAnswer`, '', isText);
   const [checkLoading, setCheckLoading] = useState(false);
   const [checkCorrection, setCheckCorrection, checkCorrectionStatus] = useStudyDraft(`tutor:explicar:${topicId}:${subtopic}:checkCorrection`, null, isCorrection);
@@ -168,7 +169,7 @@ function ExplicarPanel({ topicsBySubject, topicId, setTopicId, topic, subtopic, 
       setCheckCorrection(null);
       setCheckRecorded(false);
     } catch (err) {
-      setRetry(() => () => void explain());
+      setRetry({ action: 'explain' });
       setError(aiErrorMessage(err));
     } finally {
       setLoading(false);
@@ -188,7 +189,7 @@ function ExplicarPanel({ topicsBySubject, topicId, setTopicId, topic, subtopic, 
       });
       setCheckCorrection(parseAnswerCorrection(data.text));
     } catch (err) {
-      setRetry(() => () => void correctCheck());
+      setRetry({ action: 'correct' });
       setError(aiErrorMessage(err));
     } finally {
       setCheckLoading(false);
@@ -199,13 +200,21 @@ function ExplicarPanel({ topicsBySubject, topicId, setTopicId, topic, subtopic, 
     if (checkRecorded) return;
     const saved = await updateMastery(items => registerStudySelfRating(items, topicId, rating));
     if (!saved) {
-      setRetry(() => () => void recordCheck(rating));
+      setRetry({ action: 'record', rating });
       setError('Não foi possível salvar a checagem.');
       return;
     }
     setError(null);
     setCheckRecorded(true);
   };
+
+  const retryLast = () => {
+    if (retry?.action === 'explain') void explain();
+    else if (retry?.action === 'correct') void correctCheck();
+    else if (retry?.action === 'record') void recordCheck(retry.rating);
+  };
+  // Editar a resposta apaga a correção: a nota antiga não vale mais para ela.
+  const canRetry = retry && (retry.action !== 'record' || checkCorrection);
 
   return (
     <div className="p-5 sm:p-6 space-y-4 overflow-y-auto flex-1">
@@ -230,7 +239,7 @@ function ExplicarPanel({ topicsBySubject, topicId, setTopicId, topic, subtopic, 
       >
         {loading ? 'Explicando...' : 'Explicar'}
       </button>
-      <AiErrorNotice message={error} onRetry={retry ?? undefined} disabled={loading || checkLoading} />
+      <AiErrorNotice message={error} onRetry={canRetry ? retryLast : undefined} disabled={loading || checkLoading} />
 
       {explanation && (
         <div className="space-y-3 pt-2">
@@ -389,7 +398,9 @@ function QuestaoPanel({ topicsBySubject, topicId, setTopicId, topic, subtopic, s
   const [correction, setCorrection, correctionStatus] = useStudyDraft(`tutor:questao:${topicId}:${subtopic}:${isDiscursive}:${board}:correction`, null, isCorrection);
   const [error, setError] = useState<string | null>(null);
   // Dois pedidos dividem este aviso; repetir precisa refazer o que falhou.
-  const [retry, setRetry] = useState<(() => void) | null>(null);
+  // Guarda qual pedido, não a função: a função levava a resposta de antes da
+  // falha e, repetida, descartava o que a estudante editou nesse meio-tempo.
+  const [retry, setRetry] = useState<{ action: 'generate'; transfer: boolean } | { action: 'correct' } | null>(null);
 
   const generate = async (transfer: boolean) => {
     setGenerating(true);
@@ -417,7 +428,7 @@ function QuestaoPanel({ topicsBySubject, topicId, setTopicId, topic, subtopic, s
       setExercise(previous.exercise);
       setAnswer(previous.answer);
       setCorrection(previous.correction);
-      setRetry(() => () => void generate(transfer));
+      setRetry({ action: 'generate', transfer });
       setError(aiErrorMessage(err));
     } finally {
       setGenerating(false);
@@ -438,7 +449,7 @@ function QuestaoPanel({ topicsBySubject, topicId, setTopicId, topic, subtopic, s
       });
       setCorrection(parseAnswerCorrection(data.text));
     } catch (err) {
-      setRetry(() => () => void correct());
+      setRetry({ action: 'correct' });
       setError(aiErrorMessage(err));
     } finally {
       setCorrecting(false);
@@ -476,7 +487,7 @@ function QuestaoPanel({ topicsBySubject, topicId, setTopicId, topic, subtopic, s
       >
         {generating ? 'Gerando...' : 'Gerar questão'}
       </button>
-      <AiErrorNotice message={error} onRetry={retry ?? undefined} disabled={generating || correcting} />
+      <AiErrorNotice message={error} onRetry={retry ? () => void (retry.action === 'generate' ? generate(retry.transfer) : correct()) : undefined} disabled={generating || correcting} />
 
       {exercise && (
         <div className="space-y-3 pt-2">

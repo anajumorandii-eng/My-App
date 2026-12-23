@@ -74,3 +74,31 @@ it('gerar outra questão com a IA fora do ar não apaga a resposta já escrita',
   expect(answer).toHaveValue('Três quartos.');
   expect(screen.getByText('Questão sobre herança.')).toBeInTheDocument();
 });
+
+it('tentar de novo usa a resposta editada depois da falha, não a de antes', async () => {
+  mocks.stream.mockReset();
+  mocks.stream.mockResolvedValueOnce({ text: 'Questão sobre herança.' }).mockRejectedValue(new Error('503'));
+  mocks.text.mockRejectedValue(new Error('503'));
+  open();
+  fireEvent.click(screen.getByRole('button', { name: /Criar questão/ }));
+  fireEvent.click(screen.getByRole('button', { name: 'Gerar questão' }));
+  await screen.findByText('Questão sobre herança.');
+  const answer = screen.getByLabelText('Minha resposta para correção');
+  fireEvent.change(answer, { target: { value: 'Primeira versão.' } });
+  fireEvent.click(screen.getByRole('button', { name: 'Gerar questão' }));
+  const retryButton = await screen.findByRole('button', { name: 'Tentar de novo' });
+  fireEvent.change(answer, { target: { value: 'Versão corrigida.' } });
+  fireEvent.click(retryButton);
+  await waitFor(() => expect(mocks.stream).toHaveBeenCalledTimes(3));
+  await screen.findByRole('button', { name: 'Tentar de novo' });
+  expect(answer).toHaveValue('Versão corrigida.');
+
+  // A aba do Tutor tem o mesmo nome; o botão do painel vem depois dela.
+  fireEvent.click(screen.getAllByRole('button', { name: 'Corrigir resposta' }).at(-1)!);
+  await waitFor(() => expect(mocks.text).toHaveBeenCalledTimes(1));
+  const correctionRetry = await screen.findByRole('button', { name: 'Tentar de novo' });
+  fireEvent.change(answer, { target: { value: 'Terceira versão.' } });
+  fireEvent.click(correctionRetry);
+  await waitFor(() => expect(mocks.text).toHaveBeenCalledTimes(2));
+  expect(mocks.text.mock.calls[1][1].studentAnswer).toBe('Terceira versão.');
+});

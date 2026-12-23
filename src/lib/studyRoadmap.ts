@@ -56,6 +56,7 @@ function milestonesInRange(goals: StudentGoals, start: Date, end: Date): Vestibu
 export function buildRoadmap(goals: StudentGoals, from: Date, until: Date, schedule?: WeeklySchedule): RoadmapWeek[] {
   const weeks: RoadmapWeek[] = [];
   let cursor = startOfWeekMonday(from);
+  const fromMidnight = new Date(from.getFullYear(), from.getMonth(), from.getDate());
   const untilMidnight = new Date(until.getFullYear(), until.getMonth(), until.getDate());
 
   while (cursor <= untilMidnight) {
@@ -77,7 +78,12 @@ export function buildRoadmap(goals: StudentGoals, from: Date, until: Date, sched
     const milestones = milestonesInRange(goals, cursor, weekEnd);
     // Na semana da última prova, a quinta-feira já pode estar depois dela; a
     // semana sairia "Entre ciclos" com a prova dentro.
-    const phaseDate = milestones.length > 0 && nearestActiveExamDays(goals, weekMidpoint) === null ? cursor : weekMidpoint;
+    // Nenhuma das duas datas recua para antes de `from`: com a prova na segunda
+    // e a consulta na quarta, voltar à segunda classificava como "Reta final"
+    // um tempo de estudo que já é todo posterior à prova.
+    const notBeforeFrom = (date: Date) => (date < fromMidnight ? fromMidnight : date);
+    const midpoint = notBeforeFrom(weekMidpoint);
+    const phaseDate = milestones.length > 0 && nearestActiveExamDays(goals, midpoint) === null ? notBeforeFrom(cursor) : midpoint;
     weeks.push({
       weekStart: toIsoDate(cursor),
       weekEnd: toIsoDate(weekEnd),
