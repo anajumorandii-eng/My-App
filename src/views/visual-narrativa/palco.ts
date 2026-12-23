@@ -54,7 +54,7 @@ export function criarPalco(raiz: HTMLElement, narrativa: Narrativa, rotulos: HTM
   const neblina = new THREE.Fog('#ffffff', 28, 74); cena.fog = neblina;
   const { malha: domo, u: ceuNaTela } = criarAbobada(); domo.renderOrder = -2; cena.add(domo);
   const estrelas = new THREE.Points(new THREE.BufferGeometry(), new THREE.PointsMaterial({ color: '#dfe8ff', size: 1.6, sizeAttenuation: false, fog: false, transparent: true, opacity: 0 }));
-  estrelas.geometry.setFromPoints(Array.from({ length: 320 }, (_, i) => { const a = i * 2.399, h = .01 + (i * .618 % 1) * .6; return new THREE.Vector3(Math.cos(a) * Math.cos(h) * 100, Math.sin(h) * 100, Math.sin(a) * Math.cos(h) * 100); })); cena.add(estrelas);
+  estrelas.geometry.setFromPoints(Array.from({ length: 320 }, (_, i) => { const s = (n: number) => { const v = Math.sin(i * n + 3.7) * 43758.5; return v - Math.floor(v); }, a = s(12.99) * 6.283, h = .01 + s(78.23) * .6; return new THREE.Vector3(Math.cos(a) * Math.cos(h) * 100, Math.sin(h) * 100, Math.sin(a) * Math.cos(h) * 100); })); cena.add(estrelas);
   const hemi = new THREE.HemisphereLight('#fff', '#888', 1), sol = new THREE.DirectionalLight('#fff', 2), quente = new THREE.PointLight('#ff9a48', 0, 9, 1.6);
   sol.castShadow = true; sol.shadow.mapSize.set(2048, 2048); sol.shadow.bias = -.0006; sol.shadow.normalBias = .03; sol.shadow.radius = 4;
   Object.assign(sol.shadow.camera, { left: -11, right: 11, top: 11, bottom: -11, near: 1, far: 50 });
@@ -192,7 +192,7 @@ export function criarPalco(raiz: HTMLElement, narrativa: Narrativa, rotulos: HTM
       tela.removeAttribute('aria-hidden');
       // Material não é descartado: o renderizador é compartilhado, e apagar o
       // programa o recompilaria na próxima visita (ver `descartar` em estudio3d).
-      cena.traverse(o => { const m = o as THREE.Mesh; m.geometry?.dispose(); const mt = m.material as THREE.MeshBasicMaterial | undefined; if (mt && !Array.isArray(mt)) mt.map?.dispose(); });
+      cena.traverse(o => { const m = o as THREE.Mesh; m.geometry?.dispose(); const mt = m.material as THREE.MeshBasicMaterial | undefined; if (mt && !Array.isArray(mt)) { mt.map?.dispose(); (mt as unknown as THREE.ShaderMaterial).uniforms?.mapa?.value?.dispose?.(); } });
       sol.dispose(); renderer.renderLists.dispose(); renderer.setClearColor(0x000000, 0); if (tela.parentElement === raiz) tela.remove();
     },
   };

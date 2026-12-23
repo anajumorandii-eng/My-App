@@ -30,6 +30,7 @@ export const CEU: Record<TemaDaNarrativa, Record<LuzDoAto, Ceu>> = {
     noite: { alto: '#1d3357', baixo: '#5f7690', tinge: '#5e6f96', sol: '#a9c2f5', forcaSol: 1.7, ambiente: '#8fa8d6', sombra: '#2c2e3a', forcaAmbiente: .5, estrelas: true },
     guerra: { alto: '#8f8a84', baixo: '#a99c8c', tinge: '#d8c8b6', sol: '#ffcf9f', forcaSol: 2.2, ambiente: '#cfc6bb', sombra: '#5c4c3d', forcaAmbiente: .6, estrelas: false },
     inverno: { alto: '#b9c1c8', baixo: '#ccd3d8', tinge: '#eaf1f8', sol: '#f3f3f5', forcaSol: 1.9, ambiente: '#e3eaf1', sombra: '#8f979d', forcaAmbiente: .72, estrelas: false },
+    espaco: { alto: '#04060f', baixo: '#080d1d', tinge: '#0a1020', sol: '#fff4e0', forcaSol: 3.2, ambiente: '#7d8fb8', sombra: '#10131f', forcaAmbiente: .55, estrelas: true },
   },
   noite: {
     dia: { alto: '#2b4168', baixo: '#5c6b7a', tinge: '#6f84a8', sol: '#ffe2b4', forcaSol: 2.2, ambiente: '#9fb4d2', sombra: '#3b3428', forcaAmbiente: .5, estrelas: false },
@@ -37,5 +38,6 @@ export const CEU: Record<TemaDaNarrativa, Record<LuzDoAto, Ceu>> = {
     noite: { alto: '#0b1526', baixo: '#22314a', tinge: '#26375c', sol: '#9db8f2', forcaSol: 1.15, ambiente: '#6f88ba', sombra: '#14141c', forcaAmbiente: .3, estrelas: true },
     guerra: { alto: '#2a2220', baixo: '#5a4234', tinge: '#6e564a', sol: '#ff9d5e', forcaSol: 1.6, ambiente: '#a5846f', sombra: '#2a1a14', forcaAmbiente: .45, estrelas: false },
     inverno: { alto: '#2c3a4a', baixo: '#5b6873', tinge: '#66788c', sol: '#dbe8ff', forcaSol: 1.4, ambiente: '#a3b5c6', sombra: '#2c343a', forcaAmbiente: .5, estrelas: false },
+    espaco: { alto: '#04060f', baixo: '#080d1d', tinge: '#0a1020', sol: '#fff4e0', forcaSol: 3.2, ambiente: '#7d8fb8', sombra: '#10131f', forcaAmbiente: .55, estrelas: true },
   },
 };

@@ -186,6 +186,7 @@ export class KitBase {
     return this;
   }
   private feito: number | null = null;
+  protected get feitoAtual() { return this.feito ?? 0; }
   /** Tudo o que `fn` desenha é feito desse material, seja qual for a cor. */
   com(material: keyof typeof FEITO, fn: () => void) { const antes = this.feito; this.feito = FEITO[material]; try { fn(); } finally { this.feito = antes; } return this; }
   /** No horizonte as peças são simples; o detalhe fino fica para perto da câmera. */
@@ -202,7 +203,7 @@ export class KitBase {
     return this;
   }
 
-  protected por(geo: THREE.BufferGeometry, hex: string, pos: Trio, rot: Trio = [0, 0, 0], esc: Trio = [1, 1, 1], lote: Lote = this.solido) {
+  por(geo: THREE.BufferGeometry, hex: string, pos: Trio, rot: Trio = [0, 0, 0], esc: Trio = [1, 1, 1], lote: Lote = this.solido) {
     _m.compose(_p.set(...pos), _q.setFromEuler(_e.set(...rot)), _s.set(...esc)).premultiply(this.topo);
     lote.add(geo, _m, hex, lote === this.solido ? this.sorte(-.025, .025) : 0, this.balanco, undefined, this.feito ?? PELA_COR.get(hex) ?? 0);
     return this;

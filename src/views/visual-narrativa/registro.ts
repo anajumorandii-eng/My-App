@@ -13,6 +13,7 @@ const colonia = () => import('./narrativas/brasilColonia');
 const imperios = () => import('./narrativas/coloniaEImperios');
 const origens = () => import('./narrativas/origensESecXX');
 const rupturas = () => import('./narrativas/revolucoesEGuerra');
+const geoTerra = () => import('./narrativas/geoTerra');
 const recente = () => import('./narrativas/brasilRecente');
 const povos = () => import('./narrativas/povosEEstados');
 const americas = () => import('./narrativas/americas');
@@ -75,4 +76,8 @@ export const NARRATIVAS: Record<string, Cena> = {
   'summary-historia-regime-militar-1964-1985-i': cena(() => recente().then(m => m.regimeMilitarI)),
   'summary-historia-regime-militar-1964-1985-ii': cena(() => recente().then(m => m.regimeMilitarII)),
   'summary-historia-o-brasil-atual': cena(() => recente().then(m => m.brasilAtual)),
+  'summary-geografia-movimentos-da-terra': cena(() => geoTerra().then(m => m.movimentosDaTerra)),
+  'summary-geografia-coordenadas-geograficas': cena(() => geoTerra().then(m => m.coordenadas)),
+  'summary-geografia-sistema-de-fusos-horarios': cena(() => geoTerra().then(m => m.fusosHorarios)),
+  'summary-geografia-projecoes-cartograficas': cena(() => geoTerra().then(m => m.projecoes)),
 };
