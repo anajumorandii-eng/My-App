@@ -7,8 +7,8 @@ import type { Ato, Narrativa } from './tipos';
 /** Segundos em que a ação de um ato se completa; depois só o ambiente se move. */
 export const DURACAO_DA_ACAO = 9;
 const VOO = 2.6;
-/** Distância entre os cenários: longe o bastante para um não aparecer no outro. */
-const PASSO = 44;
+/** Distância entre os cenários. Com 44 o meio do voo mostrava só céu vazio. */
+const PASSO = 24;
 
 export function montarAto(ato: Ato, materiais = criarMateriais(), semente = 7): CenaMontada & { foco: Kit['foco'] } {
   const k = new Kit(materiais, semente);
@@ -102,7 +102,7 @@ export function criarPalco(raiz: HTMLElement, narrativa: Narrativa, rotulos: HTM
 
   function desenhar(agora: number) {
     quadro = 0; if (!vivo) return;
-    const d = ultimo ? Math.min(.05, (agora - ultimo) / 1000) : 0; ultimo = agora;
+    const d = ultimo ? Math.min(.05, Math.max(0, agora - ultimo) / 1000) : 0; ultimo = agora;
     const anda = !parado && !pausado;
     if (anda) { tempo += d; desde += d; }
     voo = parado ? 1 : Math.min(1, voo + d / VOO);

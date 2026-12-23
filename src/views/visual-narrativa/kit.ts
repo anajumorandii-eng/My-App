@@ -159,7 +159,7 @@ export class Kit {
     const curva = pontos.length > 2 ? new THREE.CatmullRomCurve3(pontos.map(p => new THREE.Vector3(...p))) : new THREE.LineCurve3(new THREE.Vector3(...pontos[0]), new THREE.Vector3(...pontos[1]));
     const a = new THREE.Vector3(), d = new THREE.Vector3();
     return this.vivo(fn, (g, t, p) => {
-      const u = o.laco ? ((t / o.laco + (o.fase ?? 0)) % 1) : trecho(p, o.de ?? 0, o.ate ?? 1);
+      const u = o.laco ? ((((t / o.laco + (o.fase ?? 0)) % 1) + 1) % 1) : trecho(p, o.de ?? 0, o.ate ?? 1);
       curva.getPoint(u, a); g.position.copy(a);
       if (o.virar !== false) { curva.getTangent(Math.min(.999, u), d); g.rotation.y = Math.atan2(-d.z, d.x); }
       if (o.balanco) { g.position.y += Math.sin(t * 1.7 + (o.fase ?? 0) * 9) * o.balanco; g.rotation.z = Math.sin(t * 1.2) * o.balanco * .8; }
