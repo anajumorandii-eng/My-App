@@ -1,0 +1,1063 @@
+[
+ {
+  "number": 1,
+  "topicId": "fis_calorimetria",
+  "subject": "Física",
+  "chapter": "Temperatura, Calor e seus Mecanismos de Transferência",
+  "title": "O termômetro que lê radiação",
+  "concept": "Todo corpo emite radiação por causa da sua temperatura. O termômetro infravermelho mede a intensidade recebida e, por Stefan-Boltzmann, calcula a temperatura.",
+  "steps": [
+   "O aparelho recebe radiação; não encosta na pele.",
+   "Pergunte o que mais pode mandar radiação para o sensor.",
+   "Um objeto quente ao lado também emite infravermelho. Essa radiação entra na leitura e altera o valor.",
+   "A troca grandezas: intensidade se mede em W/m². B: vidro e plástico comum absorvem boa parte do infravermelho e emitem o deles. C: qualquer corpo emite. D: infravermelho e laser de mira não são ionizantes.",
+   "Alternativa E."
+  ],
+  "trap": "Pensar que transparente à luz visível é transparente ao infravermelho. O vidro deixa passar a luz e barra boa parte do calor radiante. Há também um erro na prova: a constante de Stefan-Boltzmann é 5,7 × 10⁻⁸ W·m⁻²·K⁻⁴, e a potência de dez não foi impressa.",
+  "retrieval": [
+   "Por que o laser não mede a temperatura?",
+   "Em que unidade T entra na equação?"
+  ],
+  "transfer": "Exercício autoral: se a temperatura absoluta de um corpo dobra, por quanto se multiplica a radiação emitida?",
+  "criteria": [
+   "A intensidade é proporcional a T⁴.",
+   "2⁴ = 16 vezes."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "a intensidade da radiação infravermelha pode ser medida em graus Celsius."
+   },
+   {
+    "id": "b",
+    "text": "a temperatura de uma pessoa pode ser medida com este tipo de termômetro, sem perda de precisão, através de materiais transparentes, como vidro e plástico."
+   },
+   {
+    "id": "c",
+    "text": "só é possível medir a medida de temperatura de seres vivos."
+   },
+   {
+    "id": "d",
+    "text": "devido à radiação não podem ser utilizados indiscriminadamente, pois podem provocar câncer."
+   },
+   {
+    "id": "e",
+    "text": "um objeto quente próximo ao ponto de medição pode interferir no valor da temperatura fornecido pelo termômetro."
+   }
+  ],
+  "pages": [
+   3
+  ],
+  "statement": "Termômetros infravermelhos utilizados em hospitais são dispositivos utilizados para medir temperatura de pessoas sem contato direto com elas. Seu funcionamento se baseia no princípio físico de que qualquer material com temperatura da ordem de 36°C emite radiação infravermelha, cuja intensidade total da radiação emitida (Irad (T)) aumenta com a temperatura do objeto, conforme a equação:\n\nI_rad(T) = ε·σ·T⁴\n\nσ = 5,7 W·m⁻²·K⁻⁴ é um valor constante chamado de constante de Stefan-Boltzman e ε é um parâmetro adimensional que pode assumir valores entre 0 e 1, dependendo das características do material, chamada de emissividade. Para a pele humana, por exemplo, ε é da ordem de 0,98. Para o plástico claro, ε é igual a 0,94.\n\nAlguns termômetros de infravermelho possuem uma mira laser para sinalizar o local onde a temperatura será realizada.\n\n(O comando não foi impresso na prova. As alternativas são afirmações sobre esse tipo de termômetro; marque a correta.)",
+  "statementComplete": true
+ },
+ {
+  "number": 2,
+  "topicId": "fis_eletromagnetismo",
+  "subject": "Física",
+  "chapter": "Indução Eletromagnética: Lei de Lenz",
+  "title": "Quem deve esquentar é a panela",
+  "concept": "A corrente alternada da bobina cria um fluxo magnético variável, que induz corrente no fundo da panela. O calor aparece por efeito Joule, onde essa corrente encontra resistência.",
+  "steps": [
+   "Queremos aquecer mais a panela sem aquecer o fogão.",
+   "Veja o que cada mudança faz com o fluxo e com o local do aquecimento.",
+   "A corrente induzida passa pela panela. Com material mais resistivo nela, a dissipação se concentra ali, e não na bobina.",
+   "A reduz o fluxo que chega à panela. E reduz a rapidez da variação do fluxo, e com ela a tensão induzida. C põe na bobina um metal que aqueceria o próprio fogão. B espalha o campo, inclusive para fora da área da panela.",
+   "Alternativa D."
+  ],
+  "trap": "Pensar que resistividade alta sempre reduz o aquecimento. Com a tensão fixa, P = V²/R de fato cairia. No fogão real, a corrente induzida fica em uma camada fina do metal, e materiais como o ferro dissipam bem mais que o cobre ou o alumínio. É esse o sentido do gabarito.",
+  "retrieval": [
+   "Por que a corrente precisa ser alternada?",
+   "Por que o vidro do fogão esquenta pouco?"
+  ],
+  "transfer": "Exercício autoral: por que uma panela de barro não funciona nesse fogão?",
+  "criteria": [
+   "O barro é isolante e não conduz corrente induzida.",
+   "Sem corrente não há efeito Joule."
+  ],
+  "difficulty": "hard",
+  "options": [
+   {
+    "id": "a",
+    "text": "aumentar a distância entre a panela e a bobina."
+   },
+   {
+    "id": "b",
+    "text": "aumentar o diâmetro D da bobina interna do fogão."
+   },
+   {
+    "id": "c",
+    "text": "utilizar apenas metais ferromagnéticos na construção da bobina interna."
+   },
+   {
+    "id": "d",
+    "text": "utilizar metais com maior resistividade na fabricação da panela."
+   },
+   {
+    "id": "e",
+    "text": "reduzir a frequência da fonte de corrente."
+   }
+  ],
+  "pages": [
+   3
+  ],
+  "statement": "Fogões de indução são, uma alternativa ecológica ao fogão a gás convencional, pois funcionam com a indução de corrente elétrica no fundo da panela pela presença de uma bobina dentro do fogão. A bobina fica paralela ao fundo da panela e é ligada a uma fonte de corrente alternada. Entre a bobina e a panela, existe uma placa de vidro, de modo que a bobina não encosta na panela. Por simplicidade, considere que a bobina do fogão é formada por um solenoide de diâmetro D, conforme mostra a figura a seguir. O fundo da panela, neste caso, pode ser considerado como uma espira de uma volta.\n\n[Figura: uma panela apoiada sobre o tampo do fogão. Dentro dele, logo abaixo, há uma bobina enrolada em espiras horizontais, de diâmetro D, ligada a uma fonte de corrente alternada.]\n\nPara melhorar o projeto do conjunto fogão de indução/panela descrito acima, pensando em aumentar a eficiência no aquecimento da panela, sem aquecer o fogão, pode-se",
+  "statementComplete": true
+ },
+ {
+  "number": 3,
+  "topicId": "fis_fisica_moderna",
+  "subject": "Física",
+  "chapter": "Noções Básicas de Física Quântica",
+  "title": "Quem partiu antes chega mais velho",
+  "concept": "Pela relatividade, o relógio de quem viaja mais rápido registra menos tempo. A dilatação do tempo cresce com a velocidade.",
+  "steps": [
+   "Os dois saem do mesmo lugar e chegam juntos ao mesmo planeta. Alice partiu antes.",
+   "Compare as velocidades: mesma distância, tempos de viagem diferentes.",
+   "Alice levou mais tempo, então viajou mais devagar. Bob esperou na Terra e depois precisou ir mais rápido para alcançá-la.",
+   "No mesmo intervalo total, Bob teve o maior atraso no relógio. Alice é mais velha na chegada.",
+   "Alternativa B."
+  ],
+  "trap": "Decidir só pela distância (C). O que conta é o caminho completo no tempo e no espaço: Alice foi em velocidade constante, e Bob ficou parado e depois correu.",
+  "retrieval": [
+   "Por que Bob precisa ser mais rápido?",
+   "Por que se pode comparar as idades ao final?"
+  ],
+  "transfer": "Exercício autoral: o planeta está a 6 anos-luz. Alice viaja a 0,6c. Quanto tempo passa para a Terra e para ela?",
+  "criteria": [
+   "Terra: 6/0,6 = 10 anos.",
+   "Alice: 10 × √(1 − 0,36) = 8 anos."
+  ],
+  "difficulty": "hard",
+  "options": [
+   {
+    "id": "a",
+    "text": "a relatividade especial não permite distinguir qual dos dois será o mais velho ao fim da viagem."
+   },
+   {
+    "id": "b",
+    "text": "pode-se concluir que, ao fim da viagem, Alice será mais velha do que Bob."
+   },
+   {
+    "id": "c",
+    "text": "como ambos percorreram a mesma distância, eles chegarão com a mesma idade."
+   },
+   {
+    "id": "d",
+    "text": "os efeitos de dilatação temporal são detectados apenas no referencial de partida dos irmãos."
+   },
+   {
+    "id": "e",
+    "text": "os tempos gastos por Alice e Bob medidos no referencial da Terra são os mesmos para completar a viagem devido à dilatação temporal."
+   }
+  ],
+  "pages": [
+   4
+  ],
+  "statement": "Um casal de irmãos gêmeos, Alice e Bob, têm à sua disposição duas naves espaciais que os levarão a um planeta distante recém descoberto. Em determinado instante, quando ambos possuíam a mesma idade, Alice parte em direção ao planeta. Bob fica ainda na Terra e só depois de certo tempo, viaja também. Considere as velocidades das naves altas o suficiente (próximas à velocidade da luz), e que ambos chegam juntos ao planeta. Nesse caso,",
+  "statementComplete": true
+ },
+ {
+  "number": 4,
+  "topicId": "fis_ondulatoria",
+  "subject": "Física",
+  "chapter": "Efeito Doppler: Descrição e Estudo Quantitativo",
+  "title": "Galáxia que se afasta fica mais vermelha",
+  "concept": "No efeito Doppler, o afastamento entre fonte e observador aumenta o comprimento de onda percebido. No visível, o maior comprimento de onda é o do vermelho.",
+  "steps": [
+   "O enunciado informa que as galáxias distantes se afastam.",
+   "Afastamento: ondas esticadas, comprimento maior, frequência menor.",
+   "A luz chega deslocada para o vermelho, o chamado redshift.",
+   "A nega o efeito. B: a velocidade da luz no vácuo não muda. C: com frequência menor, o fóton tem menos energia. D: a frequência percebida muda.",
+   "Alternativa E."
+  ],
+  "trap": "Achar que a galáxia fica vermelha. É um deslocamento: cada linha do espectro aparece em um comprimento de onda maior que o de laboratório.",
+  "retrieval": [
+   "O que aconteceria com uma galáxia que se aproxima?",
+   "Como a energia do fóton se liga à frequência?"
+  ],
+  "transfer": "Exercício autoral: uma linha de 500 nm chega com 550 nm. A galáxia se afasta ou se aproxima?",
+  "criteria": [
+   "O comprimento de onda aumentou.",
+   "Afasta-se."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "não experimenta o efeito Doppler, que só é detectável no referencial da galáxia."
+   },
+   {
+    "id": "b",
+    "text": "sofre alteração na sua velocidade, pois há alteração no comprimento de onda."
+   },
+   {
+    "id": "c",
+    "text": "terá a energia dos seus fótons aumentada."
+   },
+   {
+    "id": "d",
+    "text": "não sofre mudança em sua frequência, que é uma grandeza absoluta."
+   },
+   {
+    "id": "e",
+    "text": "sofre um desvio para o vermelho (ou seja, aumento do comprimento de onda)."
+   }
+  ],
+  "pages": [
+   4
+  ],
+  "statement": "O efeito Doppler corresponde à alteração do comprimento de onda detectada por um observador quando uma fonte de ondas sonoras se desloca em relação ao observador. Este efeito não é somente restrito ao som. Ele também ocorre com a luz, sendo utilizado em astronomia e cosmologia observacional para estudar o universo em larga escala. É bem sabido que galáxias distantes estão se afastando de nós. Logo, a luz, no espectro visível, oriunda de uma determinada galáxia distante, ao ser detectada na Terra,",
+  "statementComplete": true
+ },
+ {
+  "number": 5,
+  "topicId": "fis_circuitos",
+  "subject": "Física",
+  "chapter": "Resistores",
+  "title": "Montar 1,5 kΩ com três resistores",
+  "concept": "Em série, as resistências se somam. Em paralelo, a equivalente é menor que a menor delas; para duas, é produto sobre soma.",
+  "steps": [
+   "R₁ = 1 kΩ, R₂ = 2 kΩ, R₃ = 3 kΩ. Meta: 1,5 kΩ.",
+   "Note que 1,5 é metade de 3: dois ramos iguais de 3 kΩ em paralelo resolvem.",
+   "R₁ + R₂ = 3 kΩ. Em paralelo com R₃ = 3 kΩ: 3/2 = 1,5 kΩ.",
+   "Confira as outras: A dá 6; B dá 6/11, cerca de 0,55; D dá 1 + 1,2 = 2,2; E dá (4 × 2)/6, cerca de 1,33.",
+   "Alternativa C."
+  ],
+  "trap": "Fazer a conta de todas antes de olhar os números. Dois ramos iguais em paralelo dão a metade, e isso encurta o caminho.",
+  "retrieval": [
+   "Por que a alternativa B já cai sem conta?",
+   "Quanto valem dois resistores iguais em paralelo?"
+  ],
+  "transfer": "Exercício autoral: com os mesmos três, monte 2,2 kΩ.",
+  "criteria": [
+   "R₂ e R₃ em paralelo: 6/5 = 1,2 kΩ.",
+   "Em série com R₁: 2,2 kΩ."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "pelos três resistores associados em série."
+   },
+   {
+    "id": "b",
+    "text": "pelos três resistores associados em paralelo."
+   },
+   {
+    "id": "c",
+    "text": "por R₁ e R₂ associados em série, ligados em paralelo com R₃."
+   },
+   {
+    "id": "d",
+    "text": "por R₂ e R₃ associados em paralelo, ligados em série com R₁."
+   },
+   {
+    "id": "e",
+    "text": "por R₁ e R₃ associados em série, ligados em paralelo com R₂."
+   }
+  ],
+  "pages": [
+   4
+  ],
+  "statement": "Um reparo de um dispositivo eletrônico demanda de um técnico a substituição de um resistor com resistência dada por 1,5 kΩ. Para fazer a troca, o técnico tem à sua disposição outros três resistores com resistências dadas por R₁ = 1 kΩ, R₂ = 2 kΩ e R₃ = 3 kΩ. A associação entre os três que fornece o valor de resistência necessária ao reparo é dada",
+  "statementComplete": true
+ },
+ {
+  "number": 6,
+  "topicId": "qui_inorganica",
+  "subject": "Química",
+  "chapter": "Química Inorgânica",
+  "title": "O gás que acidifica a água",
+  "concept": "CO₂ é óxido ácido: com água, forma ácido carbônico, que libera H⁺ e diminui o pH. CO é óxido neutro e não faz isso.",
+  "steps": [
+   "Etapa 1 libera CO₂; etapa 2 libera CO.",
+   "Teste cada afirmação nas duas equações.",
+   "CO₂ + H₂O ⇌ H₂CO₃ ⇌ H⁺ + HCO₃⁻. O pH cai. O gás é o da primeira etapa.",
+   "A: a decomposição é endotérmica e mais rápida no calor. B: na etapa 1 nenhum número de oxidação muda. C: a etapa 2 forma CO, monóxido. E: a temperatura e o CO₂ dissolvido também influenciam.",
+   "Alternativa D."
+  ],
+  "trap": "Trocar CO por CO₂ na etapa 2 e marcar C. “Gás carbônico” é só o CO₂.",
+  "retrieval": [
+   "Quais são os números de oxidação do carbono na etapa 2?",
+   "Por que CO é chamado de óxido neutro?"
+  ],
+  "transfer": "Exercício autoral: CaO, que também se forma na etapa 1, aumenta ou diminui o pH da água?",
+  "criteria": [
+   "É óxido básico e forma Ca(OH)₂.",
+   "O pH aumenta."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "a decomposição do carbonato de cálcio é acelerada pela diminuição da temperatura."
+   },
+   {
+    "id": "b",
+    "text": "a primeira e a segunda etapas envolvem reações de oxi-redução."
+   },
+   {
+    "id": "c",
+    "text": "em ambas as etapas, há produção de gás carbônico, que é prejudicial ao meio ambiente."
+   },
+   {
+    "id": "d",
+    "text": "na primeira etapa, há formação de um gás que, ao reagir com água, diminui o pH do meio."
+   },
+   {
+    "id": "e",
+    "text": "o calcário, quando em meio aquoso, tem a sua solubilidade alterada somente pelo pH."
+   }
+  ],
+  "pages": [
+   4
+  ],
+  "statement": "A indústria carboquímica utiliza o carbono para gerar diferentes produtos. Na produção do carbeto de cálcio, CaC2, o carbonato de cálcio (calcário) é decomposto na primeira etapa da reação, como mostra a equação química a seguir:\n\nCaCO₃(s) → CaO(s) + CO₂(g)   ΔH = +177,5 kJ/mol\n\nNa segunda etapa, o óxido de cálcio (cal virgem) reage com a grafita através da reação química:\n\nCaO(s) + 3 C(grafita) → CaC₂(s) + CO(g)\n\nAnalisando as duas equações químicas, pode-se afirmar que",
+  "statementComplete": true
+ },
+ {
+  "number": 7,
+  "topicId": "qui_equilibrio",
+  "subject": "Química",
+  "chapter": "Deslocamento de Equilíbrio",
+  "title": "Saliva básica protege o esmalte",
+  "concept": "Pelo princípio de Le Chatelier, aumentar a concentração de um produto desloca o equilíbrio para os reagentes. Aqui, isso significa refazer o esmalte.",
+  "steps": [
+   "A reação direta dissolve o esmalte e libera Ca²⁺, PO₄³⁻ e OH⁻.",
+   "Preservar é favorecer a inversa. O que faz o equilíbrio voltar?",
+   "Mais OH⁻, isto é, meio mais básico, desloca para a esquerda e favorece a remineralização.",
+   "B e C retiram íons e puxam a dissolução. D se contradiz: neutralizar OH⁻ deixa o meio mais ácido. E é o que acontece com refrigerante e bactérias.",
+   "Alternativa A."
+  ],
+  "trap": "Marcar D ao ler “mais básico” no final. O começo da frase, “neutralização do íon OH⁻”, faz o contrário.",
+  "retrieval": [
+   "Por que o ácido também retira o íon fosfato?",
+   "O que faz a saliva para proteger o dente?"
+  ],
+  "transfer": "Exercício autoral: o que acontece com o equilíbrio se a saliva tiver mais íons cálcio?",
+  "criteria": [
+   "Desloca-se para a esquerda.",
+   "Favorece a remineralização."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "aumento da basicidade do meio em que ocorre a reação."
+   },
+   {
+    "id": "b",
+    "text": "diminuição da concentração de íons Ca²⁺."
+   },
+   {
+    "id": "c",
+    "text": "manutenção do equilíbrio pela retirada contínua dos íons."
+   },
+   {
+    "id": "d",
+    "text": "neutralização do íon OH⁻, tornando o meio mais básico."
+   },
+   {
+    "id": "e",
+    "text": "redução do pH da boca, tornando a saliva mais ácida."
+   }
+  ],
+  "pages": [
+   5
+  ],
+  "statement": "A hidroxiapatita [Ca₅(PO₄)₃(OH)] é uma substância que compõe o esmalte dos dentes. Na boca, ocorrem os processos de desmineralização e remineralização da hidroxiapatita simultaneamente. A equação química, a seguir, apresenta esses processos, sendo a desmineralização representada pela reação direta e a remineralização pela reação inversa.\n\nCa₅(PO₄)₃OH(s) ⇌ 5 Ca²⁺(aq) + 3 PO₄³⁻(aq) + OH⁻(aq)\n\nO esmalte dos dentes será preservado quando houver",
+  "statementComplete": true
+ },
+ {
+  "number": 8,
+  "topicId": "qui_estequiometria",
+  "subject": "Química",
+  "chapter": "Separação de Misturas",
+  "title": "Do caldo de cana ao etanol",
+  "concept": "Leveduras fermentam o açúcar do caldo e formam etanol e gás carbônico. A mistura, chamada vinho, é separada por destilação, pela diferença de pontos de ebulição.",
+  "steps": [
+   "As etapas são: moagem, fermentação e destilação.",
+   "Associe cada alternativa a uma etapa e confira.",
+   "O etanol ferve a cerca de 78 °C e sai antes da água. A separação é por destilação.",
+   "A: no melado ainda há açúcar, não álcool. B: fermentam-se açúcares, não lipídeos. D: a usina produz também açúcar, vinhaça, bagaço e energia. E: milho e beterraba também servem.",
+   "Alternativa C."
+  ],
+  "trap": "Marcar B por reconhecer a fermentação. A palavra “lipídeos” estraga a frase.",
+  "retrieval": [
+   "Qual gás se forma na fermentação?",
+   "O que é etanol de segunda geração?"
+  ],
+  "transfer": "Exercício autoral: por que a destilação simples não dá etanol 100% puro?",
+  "criteria": [
+   "Etanol e água formam mistura azeotrópica, perto de 96%.",
+   "É preciso outro processo para retirar a água restante."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "A produção de álcool ocorre na etapa de produção do melado."
+   },
+   {
+    "id": "b",
+    "text": "Na etapa de fermentação ocorre a transformação dos lipídeos em etanol."
+   },
+   {
+    "id": "c",
+    "text": "O álcool é retirado da mistura bruta através de destilação."
+   },
+   {
+    "id": "d",
+    "text": "Na indústria da cana-de-açúcar o etanol é o único produto gerado."
+   },
+   {
+    "id": "e",
+    "text": "A cana-de-açúcar é a única fonte de produção de etanol."
+   }
+  ],
+  "pages": [
+   5
+  ],
+  "statement": "O etanol combustível (CH3CH2OH), popularmente chamado de “álcool de posto” faz parte da matriz energética brasileira e é considerado um biocombustível. Diferentes processos industriais podem ser utilizados para a obtenção de etanol combustível, mas o mais utilizado é o processo de primeira geração, que utiliza como matéria prima o suco da cana-de-açúcar.\n\nSobre a produção de etanol, indique a alternativa CORRETA.",
+  "statementComplete": true
+ },
+ {
+  "number": 9,
+  "topicId": "qui_organica_fundamentos",
+  "subject": "Química",
+  "chapter": "Reconhecimento de Funções Orgânicas e Algumas de suas Propriedades",
+  "title": "O éster escondido no metilfenidato",
+  "concept": "Éster é o grupo R–COO–R’. Pode ser hidrolisado, isto é, quebrado pela água, e dá ácido carboxílico e álcool.",
+  "steps": [
+   "Na estrutura há um anel aromático, um grupo COOCH₃ e um anel com NH.",
+   "Nomeie as funções antes de olhar as alternativas: éster e amina.",
+   "O éster sofre hidrólise e libera metanol. D está correta.",
+   "A: só há 2 carbonos assimétricos, o que liga os três grupos e o do anel ao lado do N. B: a fórmula é C₁₄H₁₉NO₂. C: o N não está ligado a C=O, logo é amina, não amida. E: entre carbonos há 3 pares pi, os do anel aromático; o quarto está no C=O.",
+   "Alternativa D."
+  ],
+  "trap": "Contar o par pi da carbonila na alternativa E. Ela pede só os que estão entre átomos de carbono.",
+  "retrieval": [
+   "Como diferenciar amina de amida?",
+   "Quais são os produtos da hidrólise desse éster?"
+  ],
+  "transfer": "Exercício autoral: que produtos se formam na hidrólise ácida do acetato de etila?",
+  "criteria": [
+   "Ácido acético (etanoico).",
+   "Etanol."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "três átomos de carbono assimétricos."
+   },
+   {
+    "id": "b",
+    "text": "fórmula molecular C₁₄H₁₈NO₂."
+   },
+   {
+    "id": "c",
+    "text": "as funções orgânicas amida, éster e anel aromático."
+   },
+   {
+    "id": "d",
+    "text": "uma função orgânica que pode ser hidrolisada."
+   },
+   {
+    "id": "e",
+    "text": "quatro pares de elétrons pi ligantes entre átomos de carbono."
+   }
+  ],
+  "pages": [
+   5
+  ],
+  "statement": "O metilfenidato é utilizado como fármaco de primeira escolha no tratamento do transtorno do déficit de atenção e hiperatividade.\n\n[Estrutura do metilfenidato: um carbono central, ligado a um H, está ligado também a um anel benzênico, a um grupo COOCH₃ e a um anel de seis átomos, saturado, que tem um NH ao lado do carbono da ligação.]\n\nO metilfenidato é uma molécula que possui",
+  "statementComplete": true
+ },
+ {
+  "number": 10,
+  "topicId": "qui_cinetica",
+  "subject": "Química",
+  "chapter": "Cinética Química",
+  "title": "A lei de velocidade sai da tabela",
+  "concept": "Os expoentes da lei de velocidade vêm de experimentos, não dos coeficientes. Compare duas linhas em que só um reagente muda.",
+  "steps": [
+   "Experimentos 1 e 2: [NO] fixa, [H₂] dobra, e a velocidade dobra (3 para 6).",
+   "Então o expoente de H₂ é 1.",
+   "Experimentos 1 e 3: [H₂] fixa, [NO] dobra, e a velocidade quadruplica (3 para 12). O expoente de NO é 2.",
+   "v = k · [NO]² · [H₂].",
+   "Alternativa A."
+  ],
+  "trap": "Copiar os coeficientes da equação e marcar C. Isso só vale para reação elementar, de uma etapa.",
+  "retrieval": [
+   "Qual é a ordem global da reação?",
+   "Por que D e E não podem ser leis de velocidade iniciais?"
+  ],
+  "transfer": "Exercício autoral: calcule k com os dados do experimento 1.",
+  "criteria": [
+   "3,0 × 10⁴ = k × 1,0² × 0,5.",
+   "k = 6,0 × 10⁴ L²·mol⁻²·s⁻¹."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "v = k · [NO]² · [H₂]"
+   },
+   {
+    "id": "b",
+    "text": "v = k · 2 · [NO] · [H₂]"
+   },
+   {
+    "id": "c",
+    "text": "v = k · [NO]² · [H₂]²"
+   },
+   {
+    "id": "d",
+    "text": "v = k · [N₂] · [H₂O]²"
+   },
+   {
+    "id": "e",
+    "text": "v = k · ([N₂] · [H₂O]²) / ([NO]² · [H₂]²)"
+   }
+  ],
+  "pages": [
+   5
+  ],
+  "statement": "Foram realizados três experimentos para o estudo da velocidade de reação entre o óxido nítrico (NO) e o gás hidrogênio (H₂) formando o gás nitrogênio (N₂) e água, na temperatura de 1000 K, como mostrado na equação química a seguir.\n\n2 NO(g) + 2 H₂(g) → N₂(g) + 2 H₂O(g)\n\nOs resultados obtidos nos experimentos estão descritos abaixo:\n• Experimento 1: [NO] = 1,0 mol/L; [H₂] = 0,5 mol/L; velocidade inicial = 3,0 × 10⁴ mol/(L·s)\n• Experimento 2: [NO] = 1,0 mol/L; [H₂] = 1,0 mol/L; velocidade inicial = 6,0 × 10⁴ mol/(L·s)\n• Experimento 3: [NO] = 2,0 mol/L; [H₂] = 0,5 mol/L; velocidade inicial = 12,0 × 10⁴ mol/(L·s)\n\nAssinale a alternativa que representa a lei de velocidade (v) para essa reação de acordo com os experimentos é:",
+  "statementComplete": true
+ },
+ {
+  "number": 11,
+  "topicId": "geo_geopolitica_regional",
+  "subject": "Geografia",
+  "chapter": "Questão Palestina",
+  "title": "A cadeira da Palestina na ONU",
+  "concept": "Desde 2012, a Palestina é Estado observador não membro da ONU: participa de debates, mas não vota nas resoluções da Assembleia Geral. A entrada como membro pleno depende do Conselho de Segurança.",
+  "steps": [
+   "O texto trata do reconhecimento por países, um a um.",
+   "Separe duas coisas: ser reconhecida por países e ser membro da ONU.",
+   "Mais de 140 países a reconhecem, e na ONU seu estatuto é de observador não membro. O pedido de adesão plena foi vetado pelos Estados Unidos em abril de 2024.",
+   "A ignora esse estatuto. B é um juízo, não uma situação na ONU. D erra, pois muitos membros a reconhecem. E cita outra organização, sem ligação com a ONU.",
+   "Alternativa C."
+  ],
+  "trap": "Concluir que, se não é membro, não é reconhecida. Há um degrau intermediário, o mesmo do Vaticano.",
+  "retrieval": [
+   "Quem pode vetar a entrada de um novo membro?",
+   "O que um Estado observador não pode fazer?"
+  ],
+  "transfer": "Exercício autoral: qual é o efeito político de novos reconhecimentos, mesmo sem a adesão plena?",
+  "criteria": [
+   "Aumentam o apoio diplomático e o acesso a tratados e organizações.",
+   "Pressionam por negociação de dois Estados."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "não é reconhecida pela ONU."
+   },
+   {
+    "id": "b",
+    "text": "trata-se de um Estado antissemita."
+   },
+   {
+    "id": "c",
+    "text": "trata-se de Estado observador não membro."
+   },
+   {
+    "id": "d",
+    "text": "trata-se de Estado reconhecido apenas por não membros."
+   },
+   {
+    "id": "e",
+    "text": "trata-se de um membro da Organização das Nações e Povos Não Representados."
+   }
+  ],
+  "pages": [
+   6
+  ],
+  "statement": "Leia o excerto a seguir: Nesta quarta-feira (22), Espanha, Noruega e Irlanda anunciaram em conjunto que vão reconhecer a Palestina como Estado na próxima semana. Desde o início da guerra entre Hamas e Israel, já são oito países que deram o status oficial para os palestinos. Os três europeus se somam a Bahamas, Barbados, Jamaica, México e Trinidad e Tobago.\n\nSobre a situação atual da Palestina junto à ONU (Organização das Nações Unidas), é CORRETO afirmar que:",
+  "statementComplete": true
+ },
+ {
+  "number": 12,
+  "topicId": "geo_populacao_urbana_brasil",
+  "subject": "Geografia",
+  "chapter": "Dinâmica Demográfica",
+  "title": "Por que a Índia passou a China",
+  "concept": "A população cresce conforme nascimentos, mortes e migração. A China reduziu os nascimentos por lei: a política do filho único valeu, em linhas gerais, de 1979 a 2015.",
+  "steps": [
+   "O gráfico mostra a curva chinesa perdendo força e a indiana subindo.",
+   "Pergunte o que mudou nos últimos 40 anos em um país e não no outro.",
+   "A China limitou o número de filhos por casal, e o crescimento desacelerou. A Índia também reduziu a fecundidade, mas mais devagar.",
+   "A e D: a migração é pequena perto de populações de 1,4 bilhão. C: a transição indiana não terminou há décadas. E: a Índia fez campanhas para reduzir a natalidade, não para aumentar.",
+   "Alternativa B."
+  ],
+  "trap": "Imaginar que a Índia ultrapassou porque passou a ter mais filhos por mulher. A fecundidade indiana caiu, para perto de 2 filhos por mulher; quem freou antes foi a China.",
+  "retrieval": [
+   "O que é transição demográfica?",
+   "Por que a população indiana ainda cresce com fecundidade perto de 2?"
+  ],
+  "transfer": "Exercício autoral: cite um problema que a China enfrenta hoje por causa da baixa natalidade.",
+  "criteria": [
+   "Envelhecimento da população e pressão sobre a previdência.",
+   "Redução da população em idade de trabalhar."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "a emigração da China por motivos de perseguição política."
+   },
+   {
+    "id": "b",
+    "text": "a política de restrição ao número de filhos permitido por casal na China."
+   },
+   {
+    "id": "c",
+    "text": "a Índia completar o seu processo de transição demográfica há muitas décadas."
+   },
+   {
+    "id": "d",
+    "text": "o papel que a Índia tem ocupado como pólo de atração de imigrantes qualificados."
+   },
+   {
+    "id": "e",
+    "text": "a Índia implantar políticas de natalidade que incentivam o aumento das taxas de fecundidade."
+   }
+  ],
+  "pages": [
+   6
+  ],
+  "statement": "Leia o excerto e analise o gráfico a seguir:\n\nÍndia supera China e se torna o país mais populoso Estimativas foram divulgadas em relatório das Organizações das Nações Unidas (ONU) Com a virada do mês de abril para maio de 2023, a Índia se tornou o país mais populoso do mundo, alcançando um total estimado de 1.428.600.000 pessoas (1,4286 bilhão), segundo o “Relatório sobre a situação da população mundial”, do Fundo de População das Nações Unidas (Unfpa), publicado em 19 de abril. Com isso, a população indiana ultrapassou a da China (1.425.700.000 de pessoas), que mantinha a primeira posição desde o início da publicação do estudo, em 1950.\n\n[Gráfico de linhas: população da China e da Índia de 1950 a 2100, em bilhões. A da China começa mais alta, atinge o pico por volta de 1,4 bilhão e passa a cair. A da Índia cresce mais rápido, cruza a da China na década de 2020 e tem pico mais alto, antes de também cair.]\n\nConsiderando os últimos 40 anos e, levando em conta as dinâmicas populacionais de Índia e China, um fator determinante para a troca de posição entre os dois países na condição de nação mais populosa do mundo foi:",
+  "statementComplete": true
+ },
+ {
+  "number": 13,
+  "topicId": "geo_climatologia_socioambiental",
+  "subject": "Geografia",
+  "chapter": "Desafios Ambientais do Século XXI",
+  "title": "Metas iguais, países desiguais",
+  "concept": "Os 17 Objetivos de Desenvolvimento Sustentável valem para todos os países até 2030. Mas a capacidade de investir e de governar é muito diferente entre eles.",
+  "steps": [
+   "Só 17% das metas estão no rumo certo.",
+   "Procure uma causa, e não uma negação do problema.",
+   "Países emergentes têm menos arrecadação, mais dívida e menos poder de decisão. As metas não levaram essa assimetria em conta.",
+   "A e D negam o problema. B: as metas não são mais rigorosas para a Europa. C: as commodities subiram em boa parte do período, e o preço delas não explica o quadro global.",
+   "Alternativa E."
+  ],
+  "trap": "Marcar C por parecer econômica e específica. Ela depende de um fato que o texto não traz e que não ocorreu dessa forma.",
+  "retrieval": [
+   "O que significa capacidade fiscal?",
+   "Que eventos entre 2020 e 2024 atrasaram as metas?"
+  ],
+  "transfer": "Exercício autoral: sugira uma medida internacional que ajudaria países pobres a cumprir as metas.",
+  "criteria": [
+   "Financiamento com juros baixos ou alívio da dívida.",
+   "Transferência de tecnologia."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "as razões que levaram a elaboração dos ODS em 2015 não são mais um problema atualmente."
+   },
+   {
+    "id": "b",
+    "text": "os países europeus não conseguiram cumprir as metas estabelecidas porque a estes foram impostas medidas mais rigorosas."
+   },
+   {
+    "id": "c",
+    "text": "a desvalorização das commodities agrícolas prejudicou a capacidade dos países em desenvolvimento de tomar medidas em defesa do meio ambiente."
+   },
+   {
+    "id": "d",
+    "text": "o conjunto de medidas adotadas pelas empresas foi suficiente para a resolução dos problemas apontados, tornando desnecessária a ação dos Estados."
+   },
+   {
+    "id": "e",
+    "text": "os ODS subestimaram as assimetrias entre países emergentes e desenvolvidos na capacidade fiscal e política de implementar as medidas recomendadas."
+   }
+  ],
+  "pages": [
+   7
+  ],
+  "statement": "Leia o excerto a seguir: Com menos de um quinto das metas caminhando na direção correta, o mundo não está conseguindo cumprir a promessa dos Objetivos de Desenvolvimento Sustentável, alerta novo relatório da ONU. (...)\nO relatório revela que apenas 17% das metas dos ODS estão atualmente na direção correta para serem cumpridas, sendo que quase metade apresenta progresso mínimo ou moderado e mais de um terço está estagnado ou regredindo.\n\nOs Objetivos de Desenvolvimento Sustentável (ODS) formam um conjunto de metas pactuadas pelos países membros da Organização das Nações Unidas (ONU) em 2015 com a finalidade de serem cumpridas até 2030. No entanto, conforme apontado em relatório de 2024, o cumprimento dos ODS estão aquém do projetado.\n\nSobre as causas deste progresso pouco satisfatório, é CORRETO afirmar que:",
+  "statementComplete": true
+ },
+ {
+  "number": 14,
+  "topicId": "geo_globalizacao_economica",
+  "subject": "Geografia",
+  "chapter": "Unilateralismo e Multilateralismo",
+  "title": "BRICS não é bloco econômico",
+  "concept": "Bloco econômico tem acordo comercial, com tarifas reduzidas ou comuns. O BRICS não tem: é uma articulação política de países emergentes que buscam mais peso nas decisões mundiais.",
+  "steps": [
+   "O texto fala em mudança na ordem controlada pelos europeus.",
+   "Pergunte se há tarifa comum, tratado de livre-comércio ou aliança militar. Não há.",
+   "O que une os membros é a coordenação política para ampliar o poder dos emergentes.",
+   "A, B e D descrevem graus de integração comercial que o grupo não tem. C o transforma em aliança militar.",
+   "Alternativa E."
+  ],
+  "trap": "Marcar B por hábito: muita gente chama o BRICS de bloco econômico. Ele tem um banco de desenvolvimento, mas não integração comercial.",
+  "retrieval": [
+   "Que elemento um bloco como o Mercosul tem e o BRICS não?",
+   "Qual é a função do Novo Banco de Desenvolvimento?"
+  ],
+  "transfer": "Exercício autoral: cite um interesse comum e uma divergência entre membros do BRICS.",
+  "criteria": [
+   "Comum: reformar instituições como o FMI ou a ONU.",
+   "Divergência: disputa de fronteira entre China e Índia, por exemplo."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "União Aduaneira, com o objetivo de zerar as tarifas alfandegárias entre os países membros."
+   },
+   {
+    "id": "b",
+    "text": "bloco econômico, com o objetivo de fortalecer a integração econômica entre os países membros."
+   },
+   {
+    "id": "c",
+    "text": "aliança militar, com o objetivo de contrapor o poder da Organização do Tratado do Atlântico Norte (OTAN)."
+   },
+   {
+    "id": "d",
+    "text": "tratado comercial, com o objetivo de promover o livre-comércio entre os países membros e desses diante dos outros países."
+   },
+   {
+    "id": "e",
+    "text": "organização política entre países emergentes, com o objetivo de ampliar o poder geopolítico desses países no cenário global."
+   }
+  ],
+  "pages": [
+   7
+  ],
+  "statement": "Leia o excerto a seguir: . . . a incorporação dos seis novos membros do BRICS significa uma verdadeira “explosão sistêmica” da ordem internacional construída e controlada pelos europeus e seus descendentes diretos há, pelos menos, três séculos. Mas seus efeitos e consequências mais importantes não serão imediatos, e irão se manifestar na forma de ondas sucessivas, e cada vez mais fortes.\n\nO excerto expressa uma alteração na geopolítica contemporânea a partir do ingresso de Arábia Saudita, Irã, Egito, Emirados Árabes e Etiópia (a Argentina seria o sexto membro, mas, posteriormente, optou pelo não ingresso). Estes países somaram-se a Brasil, Rússia, Índia, China e África do Sul para compor o agora BRICS+.\n\nSobre o BRICS+, é CORRETO afirmar que se trata de um/a:",
+  "statementComplete": true
+ },
+ {
+  "number": 15,
+  "topicId": "geo_globalizacao_economica",
+  "subject": "Geografia",
+  "chapter": "Unilateralismo e Multilateralismo",
+  "title": "Por que China e Rússia barram a reforma",
+  "concept": "Os cinco membros permanentes do Conselho de Segurança têm veto e pouco interesse em dividi-lo, ainda menos com rivais regionais.",
+  "steps": [
+   "O G4 é formado por Brasil, Índia, Alemanha e Japão.",
+   "Procure uma disputa verdadeira entre um dos dois países e um membro do G4.",
+   "A China disputa trechos da fronteira do Himalaia com a Índia. Com o Japão, há a memória da ocupação dos anos 1930 e 1940 e a disputa por ilhas.",
+   "A inventa conflito militar contínuo desde 1945. C não tem base: a Índia não disputa essa liderança. D fala de restrições ambientais inexistentes. E não separa os grupos: os países do G4 têm posições diferentes entre si sobre o conflito.",
+   "Alternativa B."
+  ],
+  "trap": "Escolher E por ser assunto do momento. A resposta precisa explicar a rejeição aos candidatos, e não um tema paralelo.",
+  "retrieval": [
+   "Quais são os cinco membros permanentes?",
+   "Que território China e Índia disputam?"
+  ],
+  "transfer": "Exercício autoral: dê um argumento brasileiro para ocupar uma vaga permanente.",
+  "criteria": [
+   "Representação da América Latina, hoje sem assento permanente.",
+   "Tradição diplomática e participação em missões de paz."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "Rússia têm conflitos militares com a Alemanha desde o final da Segunda Guerra Mundial."
+   },
+   {
+    "id": "b",
+    "text": "China tem litígios fronteiriços com a Índia e uma rivalidade histórica com o Japão."
+   },
+   {
+    "id": "c",
+    "text": "Rússia e China disputam com a Índia a liderança da tecnologia do 5G aplicado à indústria bélica."
+   },
+   {
+    "id": "d",
+    "text": "Rússia e China impõem restrições aos quatro países devido ao não cumprimento de acordos ambientais."
+   },
+   {
+    "id": "e",
+    "text": "Rússia e China discordam dos quatro países devido à posição destes frente ao conflito Palestina-Israel."
+   }
+  ],
+  "pages": [
+   8
+  ],
+  "statement": "Leia o excerto a seguir: O governo brasileiro apresenta, ao lado de seus aliados, um projeto de reforma do Conselho de Segurança, ampliando o atual órgão para que tenha um total de 25 ou 26 membros, onze a mais que o atual formato. O veto, hoje usado para impedir decisões, não seria usado por um período de 15 anos pelos novos membros. Numa reunião nesta quinta-feira, na sede da ONU em Nova Iorque, a proposta foi submetida pelo G4, grupo formado por Brasil, Índia, Alemanha e Japão\n\nO excerto trata da proposta de reforma do Conselho de Segurança da Organização das Nações Unidas (ONU) apresentada por Brasil, Índia, Alemanha e Japão. No entanto, a proposta já foi rechaçada de imediato por Rússia e China.\n\nPode-se afirmar que, dentre as razões desta negativa por parte dos dois países, estão:",
+  "statementComplete": true
+ },
+ {
+  "number": 16,
+  "topicId": "his_imperialismo_guerras",
+  "subject": "História",
+  "chapter": "Grandes Revoluções do Século XX",
+  "title": "As revolucionárias anônimas de Kollontai",
+  "concept": "Fonte histórica não precisa ser neutra nem do dia do fato. O historiador pergunta quem escreveu, quando e com que intenção, e aproveita o que ela revela.",
+  "steps": [
+   "Kollontai participou da revolução e escreve dez anos depois sobre as mulheres.",
+   "Pergunte o que essa fonte mostra que outras calam.",
+   "Ela evidencia a participação feminina em 1917 e amplia o estudo da Revolução Russa.",
+   "A confunde anonimato das mulheres com autoria: a autora é conhecida. B é falsa: operários e camponeses são citados. C descarta a fonte por ser posterior. E a descarta por ser parcial.",
+   "Alternativa D."
+  ],
+  "trap": "Achar que parcialidade tira o valor da fonte. Toda fonte tem um ponto de vista, e ele também é informação.",
+  "retrieval": [
+   "Que greve de mulheres abriu a revolução de fevereiro de 1917?",
+   "Por que a data de 1927 importa?"
+  ],
+  "transfer": "Exercício autoral: que valor histórico teria o diário de uma enfermeira na Segunda Guerra?",
+  "criteria": [
+   "Mostra o cotidiano e a experiência feminina, ausentes nos documentos oficiais.",
+   "Deve ser cruzado com outras fontes."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "uma publicação questionável, pois não se conhece a autoria das centenas de mulheres que participaram do movimento revolucionário russo de 1917."
+   },
+   {
+    "id": "b",
+    "text": "um documento que compromete a verdadeira história da Rússia, ao marginalizar os operários e camponeses no processo revolucionário."
+   },
+   {
+    "id": "c",
+    "text": "um artigo sem valor histórico, pois foi produzido posteriormente à eclosão da Revolução de Outubro, que ocorreu em 1917."
+   },
+   {
+    "id": "d",
+    "text": "uma fonte que amplia os estudos históricos sobre a Revolução Russa, ao evidenciar a participação das mulheres no movimento revolucionário."
+   },
+   {
+    "id": "e",
+    "text": "um discurso que pouco contribui para o estudo da história, pois revela a visão parcial de uma mulher que participou da Revolução de Outubro."
+   }
+  ],
+  "pages": [
+   8
+  ],
+  "statement": "Na Rússia de 1927, a escritora, jornalista e revolucionária russa, Aleksandra Mikháilovna Kollontai, publicava na Revista das Mulheres o artigo “As combatentes no dia do grande Outubro”. O Texto abaixo apresenta fragmentos do referido artigo.\n\nAs combatentes no dia do Grande Outubro\n\nPara a Grande Revolução de Outubro, quem foram elas? Indivíduos? Não, uma massa, dezenas, centenas de milhares de heroínas anônimas que caminharam lado a lado com operários e camponeses em nome da bandeira vermelha, com o lema dos sovietes, através das ruínas do odioso passado religioso e tsarista em direção a um novo futuro...\n\nSe olharmos para o passado, veremos essas massas de heroínas anônimas nos dias de Outubro em cidades famélicas, em vilas destituídas e espoliadas pela guerra. (...) Para onde quer que se olhe, por toda parte há mulheres: nos comícios, reuniões, manifestações... (...) Algum dia os historiadores escreverão sobre o que fizeram essas heroínas anônimas, mortas no front, executadas pelos brancos. (...) E quantas “anônimas”?\n(Graziela Schneider. A Revolução das Mulheres, 2017.)\n\nSobre o valor histórico do artigo, é CORRETO afirmar que se trata de:",
+  "statementComplete": true
+ },
+ {
+  "number": 17,
+  "topicId": "his_primeira_republica_vargas",
+  "subject": "História",
+  "chapter": "A Era Vargas: o Governo Constitucional (1934-1937)",
+  "title": "Integralistas e comunistas nos anos 1930",
+  "concept": "A política brasileira dos anos 1930 refletia a do mundo. A Ação Integralista se inspirava no fascismo; a Aliança Nacional Libertadora reunia comunistas e outros grupos antifascistas.",
+  "steps": [
+   "Um cartaz traz “Anauê!” e o sigma integralista. O outro, do Partido Comunista, fala em pão e trabalho.",
+   "Ligue cada movimento à sua influência externa.",
+   "Integralismo e fascismo; comunismo e União Soviética. É o que diz D.",
+   "A: “Deus, Pátria e Família” é lema só dos integralistas. B: o levante de 1935 fracassou, e Vargas reprimiu a ANL. C: nenhum defendia pauta liberal. E: Vargas não apoiou a pauta comunista e fechou também a AIB, depois do golpe de 1937.",
+   "Alternativa D."
+  ],
+  "trap": "Atribuir a tríade aos dois movimentos. Eles eram adversários e chegaram a se enfrentar nas ruas.",
+  "retrieval": [
+   "O que foi o Plano Cohen?",
+   "O que aconteceu com os partidos em 1937?"
+  ],
+  "transfer": "Exercício autoral: por que o levante de 1935 acabou ajudando Vargas a ficar no poder?",
+  "criteria": [
+   "Serviu de justificativa para repressão e estado de sítio.",
+   "O medo do comunismo preparou o golpe do Estado Novo."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "A trajetória dos dois movimentos foi marcada por grande apoio popular baseado em valores tradicionais, defesa da ordem e da disciplina, representados pela tríade Deus, Pátria e Família."
+   },
+   {
+    "id": "b",
+    "text": "A atuação do Partido Comunista por meio da Aliança Nacional Libertadora foi vitoriosa na Intentona Comunista, conseguindo apoio de Vargas em contraposição às pressões dos Integralistas."
+   },
+   {
+    "id": "c",
+    "text": "Do ponto de vista econômico ambos os movimentos apoiavam pautas liberais, como a modernização econômica e a criação de grandes empresas estatais, bem como políticas intervencionistas e planejadas."
+   },
+   {
+    "id": "d",
+    "text": "Representam dois importantes movimentos políticos do período republicano brasileiro e caracterizavam-se por fortes influências do cenário internacional, tais como o ideário fascista e a expansão socialista da União Soviética."
+   },
+   {
+    "id": "e",
+    "text": "O Partido Comunista Brasileiro que integrou a Aliança Nacional Libertadora e os Integralistas por meio da Ação Integralista Brasileira receberam apoio do governo Vargas para a construção de suas pautas trabalhistas."
+   }
+  ],
+  "pages": [
+   9
+  ],
+  "statement": "Observe as imagens abaixo:\n\n[Cartaz da Ação Integralista Brasileira: a saudação “ANAUÊ!” em letras grandes, sobre o mapa do Brasil e a letra grega sigma (Σ), com um homem na parte de baixo.]\n\n[Cartaz do Partido Comunista: “PÃO OU TRABALHO! Sem trabalho”. Chama os “operários em geral” para manifestações, com a assinatura do Partido Comunista.]\n\nSobre o contexto histórico de atuação dos dois movimentos na Era Vargas, representados pelos cartazes, assinale a alternativa CORRETA:",
+  "statementComplete": true
+ },
+ {
+  "number": 18,
+  "topicId": "his_republica_liberal_atual",
+  "subject": "História",
+  "chapter": "Regime Militar (1964-1985) I",
+  "title": "A ditadura dentro da escola",
+  "concept": "O regime instalado em 1964 vigiou escolas, demitiu e prendeu professores e censurou jornais. A violência servia para punir alguns e assustar os demais.",
+  "steps": [
+   "O relato cita texto cortado, Dops no colégio, encontro disfarçado e desenhos queimados.",
+   "Leve isso para as alternativas: há medo, vigilância e violência.",
+   "B descreve o autoritarismo como tortura e outras violências para controlar, punir e desencorajar os professores.",
+   "A põe a censura nas mãos de professores de cada escola. C fala em liberdade “ilimitada”. D diz que a discussão nas escolas era autorizada. E diz que os militares deviam incentivar a participação sem limites.",
+   "Alternativa B."
+  ],
+  "trap": "Marcar C, que começa certa, com centralização e perseguição. O trecho “respeitavam a autonomia e liberdade ilimitada” a derruba.",
+  "retrieval": [
+   "O que era o Dops?",
+   "O que a edição em branco do jornal denunciava?"
+  ],
+  "transfer": "Exercício autoral: por que um desenho de crianças da África podia parecer suspeito?",
+  "criteria": [
+   "Podia ser lido como apoio às lutas de libertação africanas.",
+   "Mostra como o regime via ameaça em qualquer sinal."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "A censura prévia era organizada por uma equipe de professores qualificados de cada escola que avaliavam o conteúdo dos livros didáticos e outras publicações a serviço do governo."
+   },
+   {
+    "id": "b",
+    "text": "O autoritarismo era marcado pela tortura e outras formas de violências que tinham como objetivo controlar, punir e desencorajar as manifestações dos professores contra o governo."
+   },
+   {
+    "id": "c",
+    "text": "A centralização política era própria dos governos militares que respeitavam a autonomia e liberdade ilimitada dos professores, mas vigiavam e perseguiam as escolas e os jornais estudantis."
+   },
+   {
+    "id": "d",
+    "text": "A supressão dos direitos civis e constitucionais era mantida para evitar a propaganda de novas ideologias, autorizando a discussão nas escolas, mas instalando a desconfiança entre os professores."
+   },
+   {
+    "id": "e",
+    "text": "A tortura era uma prática exercida pelas instituições militares que deviam incentivar a participação dos professores sem limitações, principalmente, aos temas políticos."
+   }
+  ],
+  "pages": [
+   10
+  ],
+  "statement": "O texto abaixo descreve relatos apresentados pelo diretor da Feteerj, Antônio Rodrigues, sobre perseguição, demissões e censura de professores perseguidos pelo regime civil-militar que se instalou após o golpe de 1964.\n\n“ Ah, isso aqui foi seu pai que escreveu”. E cortava o texto. Ela não gostava de temas políticos. Até que os alunos, entre eles (Carlos) Minc e (Alfredo) Sirkis, por exemplo, zangaram-se tanto que um dia publicaram uma edição do jornal em branco, só com uma faixa preta na transversal com a palavra “Censurientação”. “ Não precisava de ditadura lá fora; ela já estava dentro da escola. (...)”\n\n“ Acharam que Regina era da luta armada. Não era ligada a nada! O Dops foi ao colégio, e ela não estava. Liguei para ela e disse para me ver no dia seguinte, mas não falar comigo. Eu andaria atrás dela contando tudo, e a Regina Célia só ouviria. Ela foi se esconder e queimou outros desenhos que poderiam gerar suspeita, como um de crianças da África”.\n(www.sinprominas.org.br)\n\nApós a leitura dos trechos da reportagem sobre as características políticas da ditadura civil-militar, marque a alternativa CORRETA:",
+  "statementComplete": true
+ },
+ {
+  "number": 19,
+  "topicId": "his_guerra_fria_contemporaneo",
+  "subject": "História",
+  "chapter": "América Latina no Século XX",
+  "title": "Cuba entre o embargo e o fim da URSS",
+  "concept": "A crise cubana tem raízes na Guerra Fria: o embargo dos Estados Unidos, iniciado nos anos 1960, e a perda dos subsídios soviéticos depois de 1991.",
+  "steps": [
+   "Padura relata falta de combustível, alimento e remédio.",
+   "Pergunte quem fornecia esses itens e o que mudou.",
+   "A União Soviética vendia petróleo barato e comprava açúcar a preço alto. Com o fim dela, a ilha perdeu esse apoio e seguiu sob embargo.",
+   "A fala em mais negócios de empresas americanas, o contrário do embargo. C inventa ampliação de comércio. D: a embaixada americana reabriu em 2015 e seguia aberta em 2024. E atribui a crise à China.",
+   "Alternativa B."
+  ],
+  "trap": "Marcar D por lembrar das sanções. Elas se endureceram mesmo, mas a embaixada não está fechada.",
+  "retrieval": [
+   "O que foi o Período Especial em Cuba?",
+   "Que fator interno também pesa na crise?"
+  ],
+  "transfer": "Exercício autoral: por que o turismo passou a ser tão importante para Cuba depois de 1991?",
+  "criteria": [
+   "Trazia moeda estrangeira, que antes vinha do comércio com a União Soviética.",
+   "Com a pandemia, essa fonte também caiu."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "fortalecimento do imperialismo norte-americano na Ilha, a partir do incremento dos negócios das empresas favorecendo a internacionalização da economia."
+   },
+   {
+    "id": "b",
+    "text": "tensões entre o governo Cubano e os Estados Unidos, iniciado desde os anos da guerra fria em 1960 e ao fim dos subsídios da União Soviética após o seu colapso."
+   },
+   {
+    "id": "c",
+    "text": "ampliação das relações comerciais com a América Latina e Caribe, que acabaram por gerar descontentamentos entre a maioria da população excluída desses benefícios;"
+   },
+   {
+    "id": "d",
+    "text": "restrições impostas pelo governo dos EUA, aprofundando as sanções comerciais e fechamento da embaixada americana em Havana;"
+   },
+   {
+    "id": "e",
+    "text": "pressões da nova ordem mundial marcada pela expansão tecnológica e liderada pelos interesses chineses na América Latina."
+   }
+  ],
+  "pages": [
+   10
+  ],
+  "statement": "Leonardo Padura, considerado o maior nome da literatura cubana no mundo, disse em reportagem a Jamil Chade no site do UOL\n\n“Nesse momento falta combustível em Cuba, falta alimento, falta remédio. Mas o que mais falta é esperança. E uma sociedade sem esperança é uma sociedade que tem um grande problema de funcionamento.”\n(https://noticias.uol.com.br, 03.03.2024.)\n\nO depoimento do escritor se relaciona ao contexto histórico de:",
+  "statementComplete": true
+ },
+ {
+  "number": 20,
+  "topicId": "his_imperialismo_guerras",
+  "subject": "História",
+  "chapter": "O Período Entreguerras (1918-1939)",
+  "title": "Traços do fascismo em um discurso atual",
+  "concept": "Alguns traços do fascismo reaparecem em discursos atuais: nação e tradição acima de tudo, identidade única e um inimigo que ameaça destruí-la.",
+  "steps": [
+   "O discurso opõe “sim” e “não”: família, cruz e fronteira contra LGBT, islã e imigração.",
+   "Pergunte que ideologia junta nacionalismo, identidade única e rejeição ao estrangeiro.",
+   "É o que descreve A: ultranacionalismo, identidade e rejeição aos imigrantes e a outras culturas.",
+   "B: o liberalismo defende abertura, e ela rejeita as finanças internacionais. C diz que o nazismo favorecia a união dos europeus. D: não há socialização dos meios de produção. E: absolutismo é regime das monarquias modernas.",
+   "Alternativa A."
+  ],
+  "trap": "Concluir que a Itália atual é um regime fascista. A questão fala de traços no discurso; a Itália segue com eleições, partidos e parlamento.",
+  "retrieval": [
+   "Que “inimigos” o discurso aponta?",
+   "Quem são os “burocratas de Bruxelas”?"
+  ],
+  "transfer": "Exercício autoral: por que a repetição de “sim” e “não” é eficaz em um comício?",
+  "criteria": [
+   "Simplifica temas complexos em duas opções.",
+   "Cria um “nós” contra “eles” e é fácil de repetir."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "traços do fascismo, um movimento político ultranacionalista, que defende um Estado forte, uma identidade étnica e a rejeição aos imigrantes e a outras culturas."
+   },
+   {
+    "id": "b",
+    "text": "influências do liberalismo, uma ordem política mundial que valoriza as liberdades individuais, o livre mercado e o fim das fronteiras comerciais."
+   },
+   {
+    "id": "c",
+    "text": "características do nazismo, uma ideologia europeia, imperialista e belicista a favor das grandes empresas internacionais e da união dos europeus."
+   },
+   {
+    "id": "d",
+    "text": "aspectos do socialismo, uma filosofia política, social e econômica que luta pela propriedade social dos meios de produção, de forma coletiva."
+   },
+   {
+    "id": "e",
+    "text": "marcas do absolutismo, uma doutrina secular de centralização do poder que investe na manipulação do sistema político e eleitoral."
+   }
+  ],
+  "pages": [
+   10,
+   11
+  ],
+  "statement": "Leia o fragmento de discurso político da Georgia Meloni, primeira ministra da Itália.\n\n“Ou você diz ‘sim’ ou diz ‘não’. ‘Sim’ à família natural, ‘não’ aos lobistas LGBT. ‘Sim’ à identidade sexual, ‘não’ à ideologia de gênero”. ‘Sim’ à cultura da vida, ‘não’ ao abismo da morte, ‘sim’ à universalidade da cruz, ‘não’ à violência islâmica”. ‘Sim’ à segurança das fronteiras, ‘não’ à imigração em massa. ‘Sim’ ao trabalho de nossos cidadãos, ‘não’ às grandes finanças internacionais. ‘Sim’ à soberania dos povos, ‘não’ aos burocratas de Bruxelas. E ‘sim’ à nossa civilização e ‘não’ aos que querem destruí-la”.\n(www.cnnbrasil.com.br)\n\nPodemos identificar nas frases de Giorgia Meloni, primeira ministra da Itália, que elas se referem a:",
+  "statementComplete": true
+ }
+]
