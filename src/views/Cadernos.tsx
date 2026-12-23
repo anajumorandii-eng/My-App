@@ -310,9 +310,12 @@ function Library({ store, onOpen, cover }: { store: ReturnType<typeof useNoteboo
 
       {store.loading && store.notebooks.length === 0 ? <p>Carregando seus cadernos…</p>
         : store.notebooks.length === 0 ? (
-          <div className="ni-panel cadernos-empty">
+          <div className="ni-panel cadernos-empty flex-wrap">
             <NotebookTabs size={28} aria-hidden="true" />
             <p>Você ainda não tem cadernos. Crie o primeiro para anotar aulas, resolver exercícios à mão ou montar mapas.</p>
+            <button type="button" className="cadernos-primary" onClick={() => setCreating(true)}>
+              <BookPlus size={18} aria-hidden="true" /> Criar caderno
+            </button>
           </div>
         ) : (
           <ul className="cadernos-grid" aria-label="Seus cadernos">

@@ -1,4 +1,5 @@
 import React, { useEffect, useState } from 'react';
+import { DemoNotice } from '../components/DemoNotice';
 import { useUserProfile } from '../hooks/useUserProfile';
 import { KNOWN_EXAM_CYCLES, resolveExamCycle } from '../lib/examCycle';
 import { useStudentGoals } from '../hooks/useStudentGoals';
@@ -7,7 +8,7 @@ import { disableReviewReminders, enableReviewReminders, getCurrentPushSubscripti
 import { BoardWeight } from '../types';
 import {
   UserCircle,
-  CloudOff,
+
   Check,
   Battery,
   BatteryLow,
@@ -196,12 +197,7 @@ export default function Perfil() {
         </div>
       </div>
 
-      {!isPersisted && (
-        <p className="flex items-start text-xs text-[var(--dim)] mb-2">
-          <CloudOff className="w-3.5 h-3.5 mr-1.5 mt-0.5 shrink-0" />
-          Modo demonstração — conecte sua conta Google para sincronizar suas preferências.
-        </p>
-      )}
+      <DemoNotice />
       {savedFlash && (
         <p className="flex items-center text-xs text-emerald-400 font-medium mb-2">
           <Check className="w-3.5 h-3.5 mr-1" />
@@ -338,7 +334,7 @@ export default function Perfil() {
       </Panel>
 
       {/* Target Goals & Board Weights */}
-      <Panel subject="Matemática" className="ni-panel p-6 space-y-5">
+      <Panel subject="Matemática" className="ni-panel mt-5 p-6 space-y-5">
         <div className="flex items-center subject-text">
           <Target className="w-4 h-4 mr-2" />
           <h3 className="font-display font-medium text-xs text-[var(--text)]">Objetivos e prioridade por banca</h3>
@@ -370,7 +366,7 @@ export default function Perfil() {
                 className="flex items-center gap-1.5 pl-2.5 pr-2 py-1 rounded-full text-xs bg-[var(--surface2)] border border-[var(--line)] text-[var(--text)]"
               >
                 {goal}
-                <button onClick={() => removeSecondaryGoal(goal)} aria-label={`Remover objetivo: ${goal}`}>
+                <button type="button" className="grid place-items-center -my-1 -mr-2 h-9 w-9" onClick={() => removeSecondaryGoal(goal)} aria-label={`Remover objetivo: ${goal}`}>
                   <X className="w-3 h-3 text-[var(--dim)] hover:text-rose-400" />
                 </button>
               </span>
@@ -438,7 +434,7 @@ export default function Perfil() {
 
       </fieldset>
       {/* Autonomy Index */}
-      <Panel subject="Matemática" className="ni-panel p-6 space-y-3">
+      <Panel subject="Matemática" className="ni-panel mt-5 p-6 space-y-3">
         <div className="flex items-center text-emerald-400 mb-1">
           <Brain className="w-4 h-4 mr-2" />
           <h3 className="font-display font-medium text-xs text-[var(--text)]">Índice de Autonomia</h3>
@@ -455,7 +451,7 @@ export default function Perfil() {
       </Panel>
 
       {/* Push Notifications */}
-      <Panel subject="Matemática" className="ni-panel p-6 space-y-3">
+      <Panel subject="Matemática" className="ni-panel mt-5 p-6 space-y-3">
         <div className="flex items-center justify-between">
           <div className="flex items-center subject-text">
             {reminderState === 'on' ? <Bell className="w-4 h-4 mr-2" /> : <BellOff className="w-4 h-4 mr-2" />}

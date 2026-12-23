@@ -1,9 +1,19 @@
+import { examsForBoard } from '../data/examCalendar';
+import { formatLocalDate } from '../features/availability/time';
 import { enemC4Rule, enemConnectivesByFunction, enemEssayAxes, enemEssayPattern, enemEssaySkeleton, enemEssayThemes, enemEssayTimedPlan, enemEssayWildcards, enemFormalTraps, enemInterventionPitfalls, enemThemeReading } from '../data/enemEssay2026';
 
+// Com a prova marcada, os rótulos trazem ano e data; aplicada, o conteúdo dos
+// eixos segue útil para a próxima, mas sem apontar para um dia que já passou.
+export function enemEssayTitle(): string {
+  const next = examsForBoard('ENEM').find(({ id }) => id === 'enem-d1');
+  return next ? `ENEM ${next.date.slice(0, 4)}` : 'ENEM';
+}
+
 export function EnemEssayAxesPanel({ onPractice }: { onPractice: (theme: string) => void }) {
+  const essayDay = examsForBoard('ENEM').find(({ id }) => id === 'enem-d1');
   return <div className="space-y-4">
     <section aria-labelledby="enem-essay-history" className="ni-panel p-5 space-y-3">
-      <h2 id="enem-essay-history" className="font-display text-xl">Redação do ENEM 2026: o que os temas mostram</h2>
+      <h2 id="enem-essay-history" className="font-display text-xl">Redação do {enemEssayTitle()}: o que os temas mostram</h2>
       <p className="text-sm text-[var(--dim)]">O tema é sigiloso e não se prevê por frequência. O que se treina é o padrão: recorte brasileiro, grupo ou direito pouco reconhecido, obstáculos concretos e intervenção.</p>
       <ol className="space-y-1 text-sm">{[...enemEssayThemes].reverse().map(item => <li key={item.year}><b>{item.year}</b> · {item.theme} <span className="text-xs text-[var(--dim)]">({item.group})</span></li>)}</ol>
       <ul className="list-disc pl-5 space-y-1 text-sm">{enemEssayPattern.map(line => <li key={line}>{line}</li>)}</ul>
@@ -32,7 +42,7 @@ export function EnemEssayAxesPanel({ onPractice }: { onPractice: (theme: string)
     <section aria-labelledby="enem-essay-wild" className="ni-panel p-5 space-y-3">
       <h2 id="enem-essay-wild" className="font-display text-lg">Se o tema surpreender</h2>
       <ul className="list-disc pl-5 space-y-1 text-sm">{enemEssayWildcards.map(item => <li key={item}>{item}</li>)}</ul>
-      <p className="font-semibold text-sm">No dia 8/11</p>
+      <p className="font-semibold text-sm">{essayDay ? `No dia ${formatLocalDate(essayDay.date).slice(0, 5)}` : 'No dia da prova'}</p>
       <ul className="list-disc pl-5 space-y-1 text-sm">{enemEssayTimedPlan.map(item => <li key={item}>{item}</li>)}</ul>
       <p className="text-xs text-[var(--dim)]">Use repertório só se souber explicar como ele sustenta o argumento. Os dados numéricos vêm da coletânea da prova; não traga número de memória.</p>
     </section>

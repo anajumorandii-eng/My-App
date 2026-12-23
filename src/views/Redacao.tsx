@@ -1,7 +1,7 @@
 import { EssayReviewAudit, type EssayAudit } from '../components/EssayReviewAudit';
 import { EssayWorkshop } from '../components/EssayWorkshop';
 import { MedicineEssayGuide } from '../components/MedicineEssayGuide';
-import { EnemEssayAxesPanel } from '../components/EnemEssayAxesPanel';
+import { EnemEssayAxesPanel, enemEssayTitle } from '../components/EnemEssayAxesPanel';
 import { RepertoireBank } from '../components/RepertoireBank';
 import { REPERTOIRE_BOARDS, type RepertoireBoard } from '../data/essayRepertoire';
 import { emptyEssayPlan, type EssayPlan } from '../data/essayWorkshop';
@@ -35,7 +35,7 @@ type Tab = 'repertorios' | 'enem2026' | 'famerpUnifesp' | 'pratica' | 'estrutura
 const TABS: { id: Tab; label: string }[] = [
   { id: 'pratica', label: 'Escrever e Reescrever' },
   { id: 'repertorios', label: 'Repertórios' },
-  { id: 'enem2026', label: 'ENEM 2026: eixos e repertório' },
+  { id: 'enem2026', label: 'ENEM: eixos e repertório' },
   { id: 'estrutura', label: 'Guia de Estrutura' },
   { id: 'bancas', label: 'Por Vestibular' },
   { id: 'famerpUnifesp', label: 'Famerp e Unifesp' },
@@ -256,7 +256,7 @@ function EssayEditor({ scope, uid, practiceBoard, initialTab, repertoireBoard }:
                   : undefined
               }
             >
-              {practiceBoard && t.id === 'famerpUnifesp' ? `Guia de ${practiceBoard}` : t.label}
+              {practiceBoard && t.id === 'famerpUnifesp' ? `Guia de ${practiceBoard}` : t.id === 'enem2026' ? `${enemEssayTitle()}: eixos e repertório` : t.label}
             </button>
           );
         })}

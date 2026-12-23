@@ -1,3 +1,5 @@
+import { AiErrorNotice } from '../components/AiErrorNotice';
+import { DemoNotice } from '../components/DemoNotice';
 import React, { useContext, useEffect, useMemo, useRef, useState } from 'react';
 import { Link, UNSAFE_LocationContext } from 'react-router-dom';
 import { discursiveQuestions, boardExamStructure } from '../data/discursiveQuestions';
@@ -24,7 +26,6 @@ import {
   Eye,
   Sparkles,
   Check,
-  CloudOff,
   Compass,
   ChevronDown,
 } from 'lucide-react';
@@ -171,6 +172,8 @@ function DiscursiveTraining() {
   const [savedFlash, setSavedFlash] = useState(false);
   const [aiFeedback, setAiFeedback, feedbackStatus] = useStudyDraft(`discursiva:${question?.id}:feedback`, '', isText);
   const [feedbackError, setFeedbackError] = useState<string | null>(null);
+  // O mesmo aviso serve ao salvamento, que não se resolve repetindo o pedido à IA.
+  const [aiFailed, setAiFailed] = useState(false);
   const [savingRating, setSavingRating] = useState(false);
   const [gradingResult, setGradingResult] = useState<{ score: number; logged: number } | null>(null);
   const [toNotebook, setToNotebook] = useState(true);
@@ -229,7 +232,7 @@ function DiscursiveTraining() {
   const rate = async (value: Rating) => {
     if (!question || rating || savingRating) return;
     const epoch = feedbackEpoch.current;
-    setSavingRating(true); setFeedbackError(null);
+    setSavingRating(true); setFeedbackError(null); setAiFailed(false);
     const saved = await addAttempt({
       id: `disc_attempt_${Date.now()}`,
       questionId: question.id,
@@ -255,7 +258,7 @@ function DiscursiveTraining() {
     const epoch = feedbackEpoch.current;
     const value = ratingFromScore(grading.score, gradingScale(maxScore));
     const date = new Date().toISOString();
-    setSavingRating(true); setFeedbackError(null);
+    setSavingRating(true); setFeedbackError(null); setAiFailed(false);
     // A gravação (tentativa, Caderno, domínio) vai até o fim mesmo se ela
     // passar para a próxima questão no meio: a época só decide se a tela
     // ainda mostra o resultado. Antes, avançar durante o salvamento descartava
@@ -293,7 +296,7 @@ function DiscursiveTraining() {
   const fetchAiFeedback = async () => {
     if (!question || !hasAnswer) return;
     const epoch = ++feedbackEpoch.current;
-    setLoadingFeedback(true); setFeedbackError(null);
+    setLoadingFeedback(true); setFeedbackError(null); setAiFailed(false);
     try {
       let acumulado = '';
       const data = await requestAiTextStream('discursive-feedback', {
@@ -312,7 +315,7 @@ function DiscursiveTraining() {
       });
       if (feedbackEpoch.current === epoch) setAiFeedback(data.text);
     } catch (error) {
-      if (feedbackEpoch.current === epoch) setFeedbackError(aiErrorMessage(error));
+      if (feedbackEpoch.current === epoch) { setAiFailed(true); setFeedbackError(aiErrorMessage(error)); }
     } finally {
       if (feedbackEpoch.current === epoch) setLoadingFeedback(false);
     }
@@ -348,12 +351,7 @@ function DiscursiveTraining() {
         </div>
       </div>
 
-      {!isPersisted && (
-        <p className="flex items-start text-xs text-[var(--dim)] mb-2">
-          <CloudOff className="w-3.5 h-3.5 mr-1.5 mt-0.5 shrink-0" />
-          Modo demonstração — conecte sua conta Google em "Conexões" para salvar seu histórico de treino.
-        </p>
-      )}
+      <DemoNotice />
       {(syncError || masterySyncError) && <p className="text-xs text-rose-800 dark:text-rose-300 mb-2">{syncError || masterySyncError}</p>}
 
       {/* Filter bars */}
@@ -568,7 +566,7 @@ function DiscursiveTraining() {
           <StudyDraftNotice statuses={[answerByItem ? itemDraftStatus : answerStatus, feedbackStatus]} />
           <details><summary className="text-sm font-semibold cursor-pointer">Antes da resposta: o que lembro e por que escolho esse caminho?</summary><StudyReflectionPanel topicId={question.topicId} topicName={question.topic} subject={question.subject} /></details>
           <StudyJourneyLinks topicId={question.topicId} />
-          {feedbackError && <p role="alert" className="text-sm text-status-error">{feedbackError}</p>}
+          {!aiFailed && <AiErrorNotice className="text-sm" message={feedbackError} />}
           {/* Answer textarea */}
           {canAnswerByItem && <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
             <Button type="button" size="sm" variant="secondary" className="min-h-11" aria-pressed={answerByItem} disabled={savingRating} onClick={() => {
@@ -664,6 +662,8 @@ function DiscursiveTraining() {
                   {loadingFeedback ? 'Corrigindo com IA...' : hasAnswer ? 'Corrigir minha resposta com IA' : 'Escreva sua resposta para pedir correção'}
                 </button>
               )}
+              {/* Junto do botão: acima do gabarito, a falha ficava fora da tela. */}
+              {aiFailed && <AiErrorNotice message={feedbackError} onRetry={() => void fetchAiFeedback()} disabled={loadingFeedback} />}
 
               {aiFeedback && (
                 <div className="p-4 rounded-xl text-xs leading-relaxed border border-[var(--primary)]/30 bg-[var(--primary)]/10 text-[var(--text)]">

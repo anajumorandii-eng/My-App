@@ -1,5 +1,6 @@
+import { DemoNotice } from '../components/DemoNotice';
 import React, { useEffect, useMemo, useReducer, useRef, useState } from 'react';
-import { ArrowLeft, CloudOff, Layers, Loader2 } from 'lucide-react';
+import { ArrowLeft, Layers, Loader2 } from 'lucide-react';
 import { Flashcard, FlashcardPriority, FlashcardTrainingType } from '../types';
 import { mockTopics } from '../data/mockData';
 import { loadFlashcardsForSubject } from '../lib/flashcardContent';
@@ -343,12 +344,7 @@ export default function Flashcards() {
         {/* O selo dizia "baralhos integrados · Crivo": nome interno, sem dado nenhum por trás. */}
       </div>
 
-      {!isPersisted && (
-        <p className="flex items-start text-xs text-[var(--dim)] mb-2">
-          <CloudOff className="w-3.5 h-3.5 mr-1.5 mt-0.5 shrink-0" />
-          Modo demonstração — conecte sua conta Google em "Conexões" para salvar seu progresso de verdade.
-        </p>
-      )}
+      <DemoNotice />
       {syncError && <p className="text-xs text-rose-500 mb-2">{syncError}</p>}
 
       {dueNavigationBlocked && (!studyOwnerMatches || hydrationStatus !== 'error') && (

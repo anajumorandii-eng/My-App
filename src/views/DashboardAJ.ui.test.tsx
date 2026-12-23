@@ -78,6 +78,18 @@ describe('AJ Hoje', () => {
     expect(screen.getAllByText('Lacuna de aprendizagem')[0]).toBeInTheDocument();
   });
 
+  it('não inventa domínio em matéria sem registro, mesmo com conta', async () => {
+    const user = userEvent.setup();
+    render(<MemoryRouter><Dashboard /></MemoryRouter>);
+    await user.click(screen.getByRole('button', { name: 'Literatura' }));
+
+    const signals = screen.getByLabelText('Sinais da decisão');
+    expect(signals).toHaveTextContent('Domínio—');
+    expect(signals).toHaveTextContent('Confiança—');
+    expect(signals).not.toHaveTextContent('%');
+    expect(screen.getByText(/Ainda não há registro seu aqui/)).toBeInTheDocument();
+  });
+
   it('persists structured disagreement through the existing feedback seam', async () => {
     const user = userEvent.setup();
     render(<MemoryRouter><Dashboard /></MemoryRouter>);

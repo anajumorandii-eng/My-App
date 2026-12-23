@@ -6,7 +6,8 @@ import { Panel } from '../components/ui/Panel';
 import { boardOffersCourse, examBoards } from '../data/examBoards';
 import { useUserProfile } from '../hooks/useUserProfile';
 import { courseFromText, courseInfo } from '../lib/courses';
-import { examsForBoard, daysUntil } from '../data/examCalendar';
+import { examsForBoard, daysUntil, finishedCycleDate, lastPastExam } from '../data/examCalendar';
+import { formatLocalDate } from '../features/availability/time';
 import { discursiveQuestions } from '../data/discursiveQuestions';
 import { playbookFor } from '../data/examPlaybooks';
 import { examEditions } from '../lib/boardPrep';
@@ -23,21 +24,20 @@ export function daysLabel(days: number): string {
   return `faltam ${days} dias`;
 }
 
-export function formatExamDate(iso: string): string {
-  const [y, m, d] = iso.split('-');
-  return `${d}/${m}/${y}`;
-}
+export const formatExamDate = formatLocalDate;
 
 export default function Provas() {
   const { questions } = useQuestions(true);
   const { profile } = useUserProfile();
   const course = courseFromText(profile.targetCourse);
+  const finishedOn = finishedCycleDate();
 
   const cards = useMemo(() => examBoards.map((board) => {
     const upcoming = board.calendarBoard ? examsForBoard(board.calendarBoard) : [];
     const editions = board.questionBoard ? examEditions(questions, board.questionBoard) : [];
     const discursive = board.discursiveBoard ? discursiveQuestions.filter((q) => q.board === board.discursiveBoard).length : 0;
-    return { board, next: upcoming[0], editions, discursive, playbook: Boolean(playbookFor(board.name)) };
+    const past = board.calendarBoard ? lastPastExam(board.calendarBoard) : undefined;
+    return { board, next: upcoming[0], past, editions, discursive, playbook: Boolean(playbookFor(board.name)) };
   })
     // Banca com estratégia completa primeiro; depois, a prova mais próxima.
     // Banca sem prova futura vai para o fim: ela continua útil para treino,
@@ -52,7 +52,7 @@ export default function Provas() {
   const others = cards.filter(({ board }) => !boardOffersCourse(board, course));
   const renderGrid = (list: typeof cards) => (
     <div className="grid gap-4 md:grid-cols-2">
-        {list.map(({ board, next, editions, discursive, playbook }) => {
+        {list.map(({ board, next, past, editions, discursive, playbook }) => {
           const days = next ? daysUntil(next.date) : null;
           return (
             <Link key={board.slug} to={`/provas/${board.slug}`} className="block" aria-label={`Abrir ${board.name}`}>
@@ -66,7 +66,11 @@ export default function Provas() {
                     <CalendarClock className="w-4 h-4 shrink-0" aria-hidden />
                     <span>{formatExamDate(next.date)} · {daysLabel(days!)}{next.confidence === 'baixa' ? ' · data a confirmar' : ''}</span>
                   </p>
-                ) : <p className="text-sm">Sem prova marcada no calendário.</p>}
+                ) : past ? (
+                  // Data de confiança baixa não teve o edital conferido: dizer
+                  // "última prova" afirmaria uma aplicação que não foi verificada.
+                  <p className="text-sm">{past.confidence === 'baixa' ? 'Última data prevista' : 'Última prova'}: {formatExamDate(past.date)}</p>
+                ) : <p className="text-sm">Datas desta banca ainda não estão no Crivo.</p>}
                 <ul className="flex flex-wrap gap-2 text-xs">
                   {playbook && <li className={CHIP} style={{ borderColor: 'var(--action-primary)' }}>Estratégia completa</li>}
                   {editions.length > 0 && <li className={CHIP}>{editions.length} {editions.length === 1 ? 'prova' : 'provas'} para simulado</li>}
@@ -85,6 +89,16 @@ export default function Provas() {
         <h1 className="text-2xl font-semibold">Provas e bancas</h1>
         <p className="text-sm">Cada banca cobra de um jeito. Aqui ficam o formato da prova, a estratégia para o dia, como cada matéria é cobrada, o que mais se repete e as provas reais para simulado. Mostrando as bancas de {courseInfo(course).label}; o curso muda no Perfil.</p>
       </div>
+      {/* Um aviso só: repetido nos onze cartões, o fim do ciclo parecia defeito. */}
+      {finishedOn && (
+        <Panel className="p-5 flex gap-3">
+          <CalendarClock className="w-5 h-5 shrink-0" aria-hidden />
+          <div className="space-y-1">
+            <h2 className="text-lg font-semibold">As provas deste ciclo já passaram</h2>
+            <p className="text-sm">A última data do calendário foi {formatExamDate(finishedOn)}. As próximas entram aqui quando os editais saírem. Até lá, as provas anteriores, a estratégia e a teoria seguem abertas para treino.</p>
+          </div>
+        </Panel>
+      )}
       {renderGrid(mine)}
       {others.length > 0 && (
         <details className="space-y-3">

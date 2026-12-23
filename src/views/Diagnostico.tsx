@@ -1,5 +1,8 @@
 import { sampleAcrossSubtopics } from '../lib/diagnosticSample';
 import { QuestionStatement } from '../components/QuestionStatement';
+import { DemoNotice, ExampleBadge } from '../components/DemoNotice';
+import { ConnectLink } from '../components/ConnectLink';
+import { isExampleMastery } from '../lib/exampleData';
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { mockTopics } from '../data/mockData';
 import { mockTopicDiscursivePrompts } from '../data/topicDiscursivePrompts';
@@ -13,7 +16,6 @@ import {
   Stethoscope,
   CheckCircle2,
   XCircle,
-  CloudOff,
   RotateCcw,
   ArrowRight,
   Clock,
@@ -25,7 +27,7 @@ import { EmptyState } from '../components/ui/EmptyState';
 import { Skeleton } from '../components/ui/Skeleton';
 import { MasteryMeter } from '../features/daily-plan/components/MasteryMeter';
 import { CrivoCore, CrivoCoreState } from '../components/CrivoCore';
-import { PALETTES, PALETTE_INK } from '../prototypes/NucleoInstrumentalPrototype';
+import { PALETTES } from '../prototypes/NucleoInstrumentalPrototype';
 import { SUBJECT_ICONS } from './Dashboard';
 import { cn } from '../lib/cn';
 import { useAmbienteDaTela } from './visual-boards/ambiente';
@@ -176,7 +178,7 @@ export default function Diagnostico() {
 
 function DiagnosticoContent({ mockQuestions, questionsSyncError }: { mockQuestions: Question[]; questionsSyncError: string | null }) {
   const { user } = useAuth();
-  const { mastery, updateMastery, isPersisted, syncError, loading: masteryLoading } = useUserMastery();
+  const { mastery, updateMastery, syncError, loading: masteryLoading } = useUserMastery();
 
   const draftKey = `${DIAGNOSTICO_DRAFT_KEY_PREFIX}${user?.uid ?? 'demo'}`;
 
@@ -476,12 +478,7 @@ function DiagnosticoContent({ mockQuestions, questionsSyncError }: { mockQuestio
         </div>
       </div>
 
-      {!isPersisted && (
-        <p className="flex items-start text-xs text-[var(--dim)] mb-2">
-          <CloudOff className="w-3.5 h-3.5 mr-1.5 shrink-0" />
-          Modo demonstração — conecte sua conta Google em "Conexões" para salvar seu diagnóstico permanentemente.
-        </p>
-      )}
+      <DemoNotice example="O domínio mostrado em cada tópico é um exemplo." />
       {(syncError || questionsSyncError) && <p className="text-xs text-rose-500 mb-2">{syncError || questionsSyncError}</p>}
 
       {phase === 'pick' && (
@@ -495,14 +492,12 @@ function DiagnosticoContent({ mockQuestions, questionsSyncError }: { mockQuestio
                 <button
                   key={s}
                   type="button"
+                  className={active ? 'active' : undefined}
+                  aria-pressed={active}
                   onClick={() => setSubjectFilter(s)}
-                  style={
-                    active
-                      ? { backgroundColor: subPal.primary, color: PALETTE_INK, borderRadius: '4px', padding: '2px 8px', display: 'inline-flex', alignItems: 'center', gap: '5px' }
-                      : { display: 'inline-flex', alignItems: 'center', gap: '5px' }
-                  }
+                  style={{ display: 'inline-flex', alignItems: 'center', gap: '5px' }}
                 >
-                  <Icon className="w-3 h-3" style={{ color: active ? PALETTE_INK : subPal.primary }} />
+                  <Icon className="w-3 h-3" style={{ color: active ? undefined : subPal.primary }} />
                   <span>{s}</span>
                 </button>
               );
@@ -531,7 +526,12 @@ function DiagnosticoContent({ mockQuestions, questionsSyncError }: { mockQuestio
                       <Skeleton className="h-3 w-36 mt-1.5" />
                     ) : (
                       <p className="text-[11px] text-[var(--dim)] mt-1 flex items-center flex-wrap gap-x-2 font-mono">
-                        {m ? (
+                        {m && isExampleMastery(m) ? (
+                          <span className="flex items-center gap-1.5">
+                            <ExampleBadge />
+                            {m.level}% domínio · há {daysAgo(m.lastReviewed)} dias
+                          </span>
+                        ) : m ? (
                           <span className="flex items-center">
                             <Clock className="w-3 h-3 mr-1" />
                             Diagnosticado há {daysAgo(m.lastReviewed)} dias · {m.level}% domínio
@@ -800,7 +800,8 @@ function DiagnosticoContent({ mockQuestions, questionsSyncError }: { mockQuestio
           {savedFlash ? (
             <div className="flex items-center justify-center py-3 bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 rounded-xl font-semibold text-xs">
               <CheckCircle2 className="w-4 h-4 mr-2" />
-              Diagnóstico salvo — atualizado em Hoje, Plano e Evolução
+              {/* Sem conta nada é gravado, e as outras telas seguem no exemplo. */}
+              {user ? 'Diagnóstico salvo — atualizado em Hoje, Plano e Evolução' : <span>Diagnóstico pronto. <ConnectLink className="underline">Conecte sua conta</ConnectLink> para guardá-lo.</span>}
             </div>
           ) : (
             <div className="space-y-2">

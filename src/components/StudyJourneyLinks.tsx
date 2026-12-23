@@ -32,6 +32,6 @@ export function StudyJourneyLinks({ topicId, chapter, current }: { topicId: stri
   ].filter(link => !current || link.place !== current);
   return <nav aria-label="Continuar estudando este assunto" className="rounded-xl border border-[var(--line)] bg-[var(--surface)] p-4 text-left">
     <p className="text-sm font-semibold mb-2">Continue com o mesmo assunto</p>
-    <div className="flex flex-wrap gap-x-4 gap-y-2">{links.map(link => <Link key={link.label} to={link.href} className="ni-link text-sm">{link.label}</Link>)}</div>
+    <div className="flex flex-wrap gap-x-5 gap-y-0 lg:gap-y-2">{links.map(link => <Link key={link.label} to={link.href} className="ni-link text-sm">{link.label}</Link>)}</div>
   </nav>;
 }

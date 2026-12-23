@@ -2,7 +2,7 @@ import { useDailyStudyAvailability } from '../features/availability/useDailyStud
 import { todayInSaoPaulo } from '../features/availability/time';
 import React, { useMemo } from 'react';
 import { useStudentGoals } from '../hooks/useStudentGoals';
-import { buildRoadmap, upcomingMilestones } from '../lib/studyRoadmap';
+import { buildRoadmap, roadmapEnd, upcomingMilestones } from '../lib/studyRoadmap';
 import { daysUntil } from '../data/examCalendar';
 import { Flag, CalendarClock, Clock } from 'lucide-react';
 import { Panel } from '../components/ui/Panel';
@@ -23,16 +23,13 @@ export default function RetaFinal() {
   const { schedule, loading: scheduleLoading, syncError: scheduleError } = useDailyStudyAvailability(todayInSaoPaulo());
 
   const milestones = useMemo(() => upcomingMilestones(goals), [goals]);
-  const horizon = useMemo(() => {
-    if (milestones.length === 0) return null;
-    return new Date(`${milestones[milestones.length - 1].date}T00:00:00`);
-  }, [milestones]);
+  const hasBoards = goals.boardWeights.some(({ weight }) => weight > 0);
+  const hasExam = milestones.length > 0;
 
   const weeks = useMemo(() => {
     const from = new Date();
-    const until = horizon ?? new Date(from.getFullYear(), from.getMonth() + 4, from.getDate());
-    return schedule ? buildRoadmap(goals, from, until, schedule) : [];
-  }, [goals, horizon, schedule]);
+    return schedule ? buildRoadmap(goals, from, roadmapEnd(goals, from), schedule) : [];
+  }, [goals, schedule]);
 
   const totalNetHours = useMemo(
     () => Math.round(weeks.reduce((sum, w) => sum + w.netStudyMinutes, 0) / 60),
@@ -58,15 +55,19 @@ export default function RetaFinal() {
       {/* Main Title */}
       <div className="ni-title">
         <div>
-          <h1>Os últimos dias decidem.</h1>
-          <p>Roteiro semana a semana até seus vestibulares — integrando novos tópicos e revisão estratégica.</p>
+          <h1>{hasExam ? 'Os últimos dias decidem.' : 'Sem prova marcada por enquanto.'}</h1>
+          <p>{hasExam
+            ? 'Roteiro semana a semana até seus vestibulares — integrando novos tópicos e revisão estratégica.'
+            : hasBoards
+              ? 'As provas das suas bancas neste ciclo já passaram. A contagem volta quando os próximos editais saírem; até lá, veja quanto tempo de estudo cabe nas próximas semanas.'
+              : 'Ative suas bancas no Perfil para ver a contagem até as provas. Abaixo, o tempo de estudo das próximas semanas.'}</p>
         </div>
         <div className="ni-state">
           <i /> {totalNetHours}h líquidas estimadas
         </div>
       </div>
 
-      <p className="text-xs text-[var(--dim)] mb-4">Capacidade estimada pela rotina salva, com restrições de prova e véspera. Calendar e exceções futuras ainda precisam ser conferidos. Segunda fase depende de convocação.</p>
+      <p className="text-xs text-[var(--dim)] mb-4">Capacidade estimada pela rotina salva{hasExam ? ', ' : '. '}{hasExam && 'com restrições de prova e véspera. '}Calendar e exceções futuras ainda precisam ser conferidos.{hasExam && ' Segunda fase depende de convocação.'}</p>
       {scheduleLoading && <p role="status">Carregando sua rotina para calcular o horizonte...</p>}
       {scheduleError && <p role="alert">{scheduleError}</p>}
       {/* Milestone countdown cards */}
@@ -132,16 +133,16 @@ export default function RetaFinal() {
                   ))}
                 </div>
                 <p className="text-[11px] text-[var(--dim)] font-mono">
-                  ≈{hours}h líquidas · {Math.round(week.phase.reviewRatio * 100)}% revisão / {Math.round((1 - week.phase.reviewRatio) * 100)}% conteúdo novo
+                  ≈{hours.toLocaleString('pt-BR')}h líquidas · {Math.round(week.phase.reviewRatio * 100)}% revisão / {Math.round((1 - week.phase.reviewRatio) * 100)}% conteúdo novo
                 </p>
               </div>
             </Panel>
           );
         })}
 
-        {weeks.length === 0 && (
+        {weeks.length === 0 && !scheduleLoading && (
           <div className="text-center py-12 border border-dashed border-[var(--line)] rounded-xl text-xs text-[var(--dim)]">
-            Nenhuma banca ativa em "Perfil" — selecione a Fuvest e suas demais prioridades para ver o roteiro.
+            Nenhuma rotina salva. Monte sua semana na Agenda para ver o roteiro.
           </div>
         )}
       </div>

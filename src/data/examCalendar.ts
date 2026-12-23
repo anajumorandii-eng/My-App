@@ -146,3 +146,21 @@ export function examsForBoard(
     .filter((exam) => daysUntil(exam.date, from) >= 0)
     .sort((a, b) => a.date.localeCompare(b.date));
 }
+
+// Última data já passada de uma banca. Existe porque, terminado o ciclo,
+// `examsForBoard` devolve lista vazia e as telas não sabiam distinguir "a prova
+// já foi" de "nunca houve data cadastrada": as duas viravam "sem prova marcada".
+export function lastPastExam(board: string, from: Date = new Date()): VestibularExam | undefined {
+  return vestibularCalendar2026
+    .filter((exam) => sameBoard(exam.board, board) && daysUntil(exam.date, from) < 0)
+    .sort((a, b) => b.date.localeCompare(a.date))[0];
+}
+
+/**
+ * Última data do calendário quando ele inteiro já passou; `undefined` enquanto
+ * ainda houver prova futura.
+ */
+export function finishedCycleDate(from: Date = new Date()): string | undefined {
+  if (nextExams(from, 1).length > 0) return undefined;
+  return vestibularCalendar2026.map((exam) => exam.date).sort().at(-1);
+}

@@ -2,6 +2,9 @@ import { StudyJourneyLinks } from '../components/StudyJourneyLinks';
 import { useQuestionTimer } from '../hooks/useQuestionTimer';
 import { QuestionTimer } from '../components/QuestionTimer';
 import { suggestedQuestionSeconds } from '../lib/questionTiming';
+import { AiErrorNotice } from '../components/AiErrorNotice';
+import { ConnectLink } from '../components/ConnectLink';
+import { DemoNotice } from '../components/DemoNotice';
 import React, { useContext, useEffect, useMemo, useRef, useState } from 'react';
 import { Link, UNSAFE_LocationContext } from 'react-router-dom';
 import { useAmbienteDaTela } from './visual-boards/ambiente';
@@ -37,7 +40,6 @@ import {
   Sparkles,
   Stethoscope,
   BookOpen,
-  CloudOff,
 } from 'lucide-react';
 import { Panel } from '../components/ui/Panel';
 import { Button } from '../components/ui/Button';
@@ -62,7 +64,7 @@ function examSourceLabel(source: Question['examSource'] | string | undefined, st
 
 export default function Questoes() {
   const { user } = useAuth();
-  const { updateMastery, isPersisted, syncError } = useUserMastery();
+  const { updateMastery, syncError } = useUserMastery();
   const [customExam, setCustomExamState] = useState<CustomExamState | null>(() => readCustomExam(user?.uid));
   const [examSize, setExamSize] = useState<number>(CUSTOM_EXAM_SIZES[0]);
   // A navegação explícita para treino (link do relatório, revisita vinda do
@@ -573,12 +575,7 @@ export default function Questoes() {
         </div>
       </div>
 
-      {!isPersisted && (
-        <p className="flex items-start text-xs text-[var(--dim)] mb-2">
-          <CloudOff className="w-3.5 h-3.5 mr-1.5 mt-0.5 shrink-0" />
-          Modo demonstração — conecte sua conta Google em "Conexões" para salvar seu progresso de verdade.
-        </p>
-      )}
+      <DemoNotice />
       {syncError && <p className="text-xs text-rose-500 mb-2">{syncError}</p>}
       {questionsSyncError && <p className="text-xs text-rose-500 mb-2">{questionsSyncError}</p>}
 
@@ -600,7 +597,7 @@ export default function Questoes() {
               onlyRealExams ? 'Só questões reais' : '',
               searchQuery ? `Busca: “${searchQuery}”` : '',
             ].filter(Boolean).join(' · ')}</p>}
-            <p role="status" className="mt-1 text-xs text-[var(--dim)]">{questionsLoading ? 'Carregando questões…' : `${pool.length} ${pool.length === 1 ? 'questão encontrada' : 'questões encontradas'}`}</p>
+            <p role="status" className="mt-1 text-xs text-[var(--dim)]">{questionsLoading ? 'Carregando questões…' : `${pool.length.toLocaleString('pt-BR')} ${pool.length === 1 ? 'questão encontrada' : 'questões encontradas'}`}</p>
           </div>
           <button type="button" aria-expanded={filtersOpen} aria-controls="question-filters" onClick={() => {
             if (!filtersOpen && timer.running) timer.togglePause();
@@ -622,7 +619,7 @@ export default function Questoes() {
             </select>
           </label>
           <button type="button" onClick={toggleRealExams} aria-pressed={onlyRealExams} className="min-h-11 rounded-lg border border-[var(--line)] px-3 py-2 text-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2">
-            Só Questões Reais ({realExamCount}){onlyRealExams ? ' · selecionado' : ''}
+            Só Questões Reais ({realExamCount.toLocaleString('pt-BR')}){onlyRealExams ? ' · selecionado' : ''}
           </button>
         </div>
       <div className="mb-4 space-y-2">
@@ -810,7 +807,7 @@ export default function Questoes() {
                   {question.examSource?.sourceUrl && <a href={question.examSource.sourceUrl} target="_blank" rel="noreferrer" className="ni-link text-xs">{question.examSource.answerKeyUrl ? 'Conferir prova original' : 'Conferir fonte e gabarito'}</a>}
                   {question.examSource?.answerKeyUrl && <a href={question.examSource.answerKeyUrl} target="_blank" rel="noreferrer" className="ni-link text-xs ml-3">Conferir gabarito oficial</a>}
 
-                  {deepExplanationError && <p role="alert" className="text-xs text-status-error">{deepExplanationError}</p>}
+                  <AiErrorNotice message={deepExplanationError} onRetry={() => void fetchDeepExplanation()} disabled={loadingDeepExplanation} />
                   {deepExplanation && (
                     <div className="mt-3 p-3 rounded-lg border border-[var(--primary)]/30 bg-[var(--primary)]/10 text-xs">
                       <AiText text={deepExplanation} />
@@ -861,16 +858,19 @@ export default function Questoes() {
 
                       {diagnosisFailed && !diagnosis && (
                         <div className="flex items-center gap-2 flex-wrap text-amber-200/80">
-                          <span>Não consegui diagnosticar agora.</span>
-                          <button
-                            onClick={() => selectedOptionId && fetchDiagnosis(selectedOptionId)}
-                            className="underline text-amber-200"
-                          >
-                            Tentar de novo
-                          </button>
-                          <span className="text-amber-200/60">
-                            Você ainda pode registrar o erro abaixo.
-                          </span>
+                          {/* Sem conta, repetir falha sempre: a saída é conectar. */}
+                          {user ? <>
+                            <span>Não consegui diagnosticar agora.</span>
+                            <button
+                              onClick={() => selectedOptionId && fetchDiagnosis(selectedOptionId, studentAccount)}
+                              className="underline text-amber-200"
+                            >
+                              Tentar de novo
+                            </button>
+                            <span className="text-amber-200/60">
+                              Você ainda pode registrar o erro abaixo.
+                            </span>
+                          </> : <span><ConnectLink className="underline text-amber-200">Conecte sua conta</ConnectLink> para o CRIVO diagnosticar este erro.</span>}
                         </div>
                       )}
 

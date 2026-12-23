@@ -2,6 +2,7 @@ import AdaptiveStudyDay from '../../components/AdaptiveStudyDay';
 import { useEffect, useState } from 'react';
 import { Clock3, Save } from 'lucide-react';
 import { useDailyStudyAvailability } from './useDailyStudyAvailability';
+import { formatLocalDate } from './time';
 import { createCourseRoutine } from './courseRoutine';
 import { ceilingForDay } from './scheduleSafety';
 import { AgendaPlanner } from './AgendaPlanner';
@@ -190,13 +191,13 @@ export default function AgendaView() {
       updatedAt: new Date().toISOString(),
     };
     const saved = await saveException(nextException);
-    if (saved) setExceptionStatus(`Exceção salva para ${exceptionForm.localDate}.`);
+    if (saved) setExceptionStatus(`Exceção salva para ${formatLocalDate(exceptionForm.localDate)}.`);
     else setExceptionStatus(null);
   };
 
   const removeDateException = async () => {
     const removed = await deleteException();
-    if (removed) setExceptionStatus(`Exceção removida de ${exceptionForm.localDate}.`);
+    if (removed) setExceptionStatus(`Exceção removida de ${formatLocalDate(exceptionForm.localDate)}.`);
     else setExceptionStatus(null);
   };
 
@@ -220,7 +221,7 @@ export default function AgendaView() {
 
       <section aria-labelledby="disponibilidade-efetiva" className="agenda-paper agenda-capacity p-4 space-y-3">
         <div className="flex items-center justify-between gap-4">
-          <div><h2 id="disponibilidade-efetiva" className="text-xl font-semibold">Capacidade da rotina antes das restrições de prova</h2><p className="text-sm text-zinc-600 dark:text-zinc-400">Para {localDate}. O plano acima aplica prova e véspera a estas janelas.</p></div>
+          <div><h2 id="disponibilidade-efetiva" className="text-xl font-semibold">Capacidade da rotina antes das restrições de prova</h2><p className="text-sm text-zinc-600 dark:text-zinc-400">Para {formatLocalDate(localDate)}. O plano acima aplica prova e véspera a estas janelas.</p></div>
           <strong className="agenda-capacity-value">{loading ? '…' : `${availability?.totalMinutes ?? 0} min`}</strong>
         </div>
         <p role="status" className="text-sm text-zinc-600 dark:text-zinc-400">Calendar: {availability?.warnings.some(({ code }) => code === 'calendar-disconnected') ? 'desconectado' : availability?.warnings.some(({ code }) => code === 'calendar-failed') ? 'falha na consulta' : availability?.status === 'ready' ? 'exceções aplicadas' : 'indisponível'}</p>

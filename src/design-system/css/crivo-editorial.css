@@ -81,7 +81,7 @@
 .ni-production-app.crivo-editorial .crivo-nav-group { display: grid; gap: 2px; }
 :root[data-ambiente="tecnologico"] .ni-production-app.crivo-editorial .crivo-nav-group-label {
   margin: 0 0 8px; padding-inline: 12px; color: var(--editorial-muted);
-  font: 500 10px/1.4 Inter, sans-serif; letter-spacing: .12em; text-transform: uppercase;
+  font: 500 11px/1.4 Inter, sans-serif; letter-spacing: .12em; text-transform: uppercase;
 }
 :root[data-ambiente="tecnologico"] .ni-production-app.crivo-editorial .ni-rail-scroll a,
 :root[data-ambiente="tecnologico"] .ni-production-app.crivo-editorial .ni-rail.is-expanded .ni-rail-scroll a {
@@ -104,7 +104,7 @@
 }
 :root[data-ambiente="tecnologico"] .ni-production-app.crivo-editorial .ni-rail .ni-icon-depth svg { width: 18px; height: 18px; }
 :root[data-ambiente="tecnologico"] .ni-production-app.crivo-editorial .ni-route {
-  font: 500 10px/1.5 Inter, sans-serif; letter-spacing: .08em; text-transform: uppercase;
+  font: 500 11px/1.5 Inter, sans-serif; letter-spacing: .08em; text-transform: uppercase;
   color: var(--editorial-muted); gap: 8px;
 }
 :root[data-ambiente="tecnologico"] .ni-production-app.crivo-editorial .ni-route i { width: 3px; height: 3px; box-shadow: none; background: var(--editorial-muted); }
@@ -118,7 +118,7 @@
   margin: 0 0 9px; font: 500 11px/1.4 Inter, sans-serif;
 }
 :root[data-ambiente="tecnologico"] .ni-production-app.crivo-editorial .ni-state {
-  font: 500 10px/1.5 Inter, sans-serif; white-space: normal; max-width: 230px;
+  font: 500 11px/1.5 Inter, sans-serif; white-space: normal; max-width: 230px;
   padding: 9px 13px; color: var(--editorial-muted);
 }
 :root[data-ambiente="tecnologico"] .ni-production-app.crivo-editorial .ni-state i { box-shadow: none; background: #488468; }
@@ -132,7 +132,7 @@
   color: var(--editorial-ink); box-shadow: inset 0 -2px 0 var(--action-primary); border-bottom-color: transparent;
 }
 :root[data-ambiente="tecnologico"] .ni-production-app.crivo-editorial .ni-kicker {
-  color: var(--editorial-muted); font: 500 10px/1.5 Inter, sans-serif;
+  color: var(--editorial-muted); font: 500 11px/1.5 Inter, sans-serif;
   letter-spacing: .08em; text-transform: uppercase;
 }
 .ni-production-app.crivo-editorial .crivo-focus-dot { width: 6px; height: 6px; border-radius: 50%; background: #488468; }
@@ -165,7 +165,7 @@
 }
 :root[data-ambiente="tecnologico"] .ni-production-app.crivo-editorial .ni-metric { border-color: var(--editorial-line); padding-top: 14px; }
 :root[data-ambiente="tecnologico"] .ni-production-app.crivo-editorial .ni-metric small {
-  font: 500 9px/1.5 Inter, sans-serif; letter-spacing: .08em; color: var(--editorial-muted);
+  font: 500 11px/1.5 Inter, sans-serif; letter-spacing: .08em; color: var(--editorial-muted);
 }
 :root[data-ambiente="tecnologico"] .ni-production-app.crivo-editorial .ni-metric b { color: var(--editorial-ink); font: 400 22px/1.4 Newsreader, Georgia, serif; }
 :root[data-ambiente="tecnologico"] .ni-production-app.crivo-editorial .ni-metric b.warn { color: var(--status-warning); }
@@ -273,3 +273,68 @@
 :root[data-ambiente="tecnologico"]:is([data-fundo="caderno"], [data-fundo="papel"]) { --font-display: Newsreader, Georgia, serif; }
 :root[data-ambiente="tecnologico"] .ni-production-app.crivo-editorial h1,
 :root[data-ambiente="tecnologico"] .ni-production-app.crivo-editorial .font-display { font-family: Newsreader, Georgia, serif; }
+
+/* --- Ritmo do cabeçalho ----------------------------------------------------
+   `.ni-title` zera a própria margem de baixo fora das camadas do Tailwind, e
+   isso vencia o `space-y-*` das telas: em Revisões, Ajuda, Provas e Podcast o
+   subtítulo encostava no primeiro cartão. A margem colapsa com a de
+   `.ni-subjects`, então as telas com abas não ganham espaço dobrado. */
+:root[data-ambiente="tecnologico"] .ni-production-app.crivo-editorial .ni-title { margin-bottom: 22px; }
+/* O aviso de modo demonstração vem solto logo depois do cabeçalho. */
+.ni-production-app.crivo-editorial .ni-title + p { margin-bottom: 18px; }
+/* As filas da Recuperação são seções irmãs sem contêiner de espaçamento:
+   "Fila B" caía em cima do cartão da "Fila A". */
+.ni-production-app.crivo-editorial .ni-main > section + section { margin-top: 28px; }
+
+/* O esqueleto de carregamento fica fora do `.ni-main` da tela e encostava na
+   barra de cima e nas laterais, um salto visível quando o conteúdo chegava. */
+.ni-production-app.crivo-editorial .ni-production-view > [aria-busy="true"] { max-width: 1360px; margin-inline: auto; padding: 34px 40px 0; }
+@media (max-width: 900px) {
+  .ni-production-app.crivo-editorial .ni-production-view > [aria-busy="true"] { padding: 24px 18px 0; }
+}
+
+/* --- Aba ativa ---------------------------------------------------------------
+   Prioridades e Diagnóstico pintavam a aba ativa com o pastel cheio da matéria
+   (verde em Biologia) por estilo inline, e outras telas com um bloco bege. A
+   marca é uma só: sublinhado a tinta, como em `.active`. O `!important` existe
+   só porque o estilo é inline; aba inativa nunca recebe cor de fundo. */
+.ni-production-app.crivo-editorial .ni-subjects button[style*="background-color"] {
+  padding: 2px 12px !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  color: var(--editorial-ink) !important;
+  box-shadow: inset 0 -2px 0 var(--action-primary);
+}
+:root.dark .ni-production-app.crivo-editorial .ni-subjects button:is(.active, [style*="background-color"]) {
+  /* O vinho da ação some no papel escuro (menos de 2:1); a marca usa a tinta. */
+  box-shadow: inset 0 -2px 0 var(--editorial-ink);
+}
+.ni-production-app.crivo-editorial .ni-subjects button[style*="background-color"] svg { color: inherit !important; }
+
+/* --- Legibilidade ------------------------------------------------------------
+   Selos e metadados das telas pedem 9 ou 10px por utilitário; 11px é o piso. */
+.ni-production-app.crivo-editorial :is(.text-\[8px\], .text-\[9px\], .text-\[10px\]) { font-size: 11px; }
+
+/* `.ni-link` nasceu ao lado de um botão no protótipo: 10px e 13px de recuo.
+   Em lista, o recuo desalinhava os links e `text-sm` não tinha efeito. */
+.ni-production-app.crivo-editorial .ni-link {
+  margin-left: 0; font-size: 13px; line-height: 1.45; color: var(--editorial-ink);
+  border-bottom: 0; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px;
+}
+.ni-production-app.crivo-editorial .ni-link:hover { text-decoration-thickness: 2px; }
+.ni-production-app.crivo-editorial .ni-link.ml-3 { margin-left: 12px; }
+
+:root.dark .ni-production-app.crivo-editorial { color-scheme: dark; }
+
+/* O ícone do Podcast é decorativo e fica à direita do título; com o cabeçalho
+   empilhado ele caía sozinho numa linha, colado no primeiro cartão. */
+@media (max-width: 900px) {
+  .ni-production-app.crivo-editorial .ni-title > svg { display: none; }
+}
+@media (max-width: 560px) {
+  /* Quatro sinais numa fileira de 310px: com o rótulo em 11px, "Confiança"
+     encostava em "Urgência" e "45 min" quebrava em duas linhas. */
+  :root[data-ambiente="tecnologico"] .ni-production-app.crivo-editorial .ni-metrics { gap: 10px; }
+  :root[data-ambiente="tecnologico"] .ni-production-app.crivo-editorial .ni-metric small { letter-spacing: 0; }
+  :root[data-ambiente="tecnologico"] .ni-production-app.crivo-editorial .ni-metric b { font-size: 19px; white-space: nowrap; }
+}

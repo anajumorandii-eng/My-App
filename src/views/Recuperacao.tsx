@@ -1,3 +1,6 @@
+import { AiErrorNotice } from '../components/AiErrorNotice';
+import { DemoNotice, ExampleBadge } from '../components/DemoNotice';
+import { isExampleBacklogItem } from '../lib/exampleData';
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { mockTopics } from '../data/mockData';
 import { useUserBacklog } from '../hooks/useUserBacklog';
@@ -29,7 +32,6 @@ import {
   Plus,
   ChevronDown,
   Sparkles,
-  CloudOff,
   Trash2,
   CheckCircle2,
   AlertTriangle,
@@ -157,6 +159,8 @@ function SupportLevelContent({
       setAiExerciseText(data.text);
     } catch (error) {
       console.error('Failed to fetch backlog exercise:', error);
+      // Um trecho parcial passaria por exercício pronto e esconderia o erro.
+      setAiExerciseText(null);
       setExerciseError(aiErrorMessage(error));
     } finally {
       setLoadingExercise(false);
@@ -182,6 +186,8 @@ function SupportLevelContent({
       setCorrection(data.text);
     } catch (error) {
       console.error('Failed to fetch backlog correction:', error);
+      // Correção pela metade travava a resposta e abria a autoavaliação.
+      setCorrection(null);
       setCorrectionError(aiErrorMessage(error));
     } finally {
       setLoadingCorrection(false);
@@ -199,7 +205,7 @@ function SupportLevelContent({
           <Sparkles className={`w-3.5 h-3.5 mr-1.5 ${loadingExercise ? 'animate-pulse' : ''}`} />
           {loadingExercise ? 'Gerando exercício com IA...' : 'Gerar exercício com IA'}
         </button>
-        {exerciseError && <p className="text-xs text-rose-500">{exerciseError}</p>}
+        <AiErrorNotice message={exerciseError} onRetry={() => void fetchExercise()} disabled={loadingExercise} />
       </div>
     );
   }
@@ -233,7 +239,7 @@ function SupportLevelContent({
             <Sparkles className={`w-3.5 h-3.5 mr-1.5 ${loadingCorrection ? 'animate-pulse' : ''}`} />
             {loadingCorrection ? 'Corrigindo com IA...' : 'Corrigir com IA'}
           </button>
-          {correctionError && <p className="text-xs text-rose-500">{correctionError}</p>}
+          <AiErrorNotice message={correctionError} onRetry={() => void fetchCorrection()} disabled={loadingCorrection} />
         </div>
       ) : (
         <>
@@ -327,7 +333,7 @@ export default function Recuperacao() {
   const { user } = useAuth();
   const activeRecoveryUid = useRef<string | null>(user?.uid ?? null);
   activeRecoveryUid.current = user?.uid ?? null;
-  const { backlog, updateBacklog, acceptCommittedBacklog, isPersisted, syncError } = useUserBacklog();
+  const { backlog, updateBacklog, acceptCommittedBacklog, syncError } = useUserBacklog();
   const { mastery, updateMastery, acceptCommittedMastery, syncError: masterySyncError } = useUserMastery();
   const [recoverySyncError, setRecoverySyncError] = useState<string | null>(null);
   const [showAddForm, setShowAddForm] = useState(false);
@@ -495,12 +501,7 @@ export default function Recuperacao() {
         </div>
       </div>
 
-      {!isPersisted && (
-        <p className="flex items-start text-xs text-[var(--dim)] mb-2">
-          <CloudOff className="w-3.5 h-3.5 mr-1.5 mt-0.5 shrink-0" />
-          Modo demonstração — conecte sua conta Google em "Conexões" para salvar sua fila permanentemente.
-        </p>
-      )}
+      <DemoNotice example={activeItems.some(isExampleBacklogItem) ? 'A fila abaixo é um exemplo.' : undefined} />
       {(recoverySyncError || syncError || masterySyncError) && (
         <p className="text-xs text-rose-500 mb-2">{recoverySyncError || syncError || masterySyncError}</p>
       )}
@@ -687,7 +688,7 @@ export default function Recuperacao() {
                           </span>
                           <div className="min-w-0">
                             <p className="font-display font-medium text-xs text-[var(--text)] truncate">{topic.name}{item.subtopic ? ` — ${item.subtopic}` : ''}</p>
-                            <p className="text-[11px] text-[var(--dim)] font-mono">{topic.subject} • {STATE_LABELS[item.state]} • score {priorityScore(item).toFixed(1)}</p>
+                            <p className="text-[11px] text-[var(--dim)] font-mono">{isExampleBacklogItem(item) && <ExampleBadge className="mr-1.5" />}{topic.subject} • {STATE_LABELS[item.state]} • prioridade {priorityScore(item).toLocaleString('pt-BR', { maximumFractionDigits: 1 })}</p>
                           </div>
                         </div>
                         <div className="flex items-center gap-2 shrink-0 ml-3">

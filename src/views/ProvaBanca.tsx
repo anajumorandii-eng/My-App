@@ -6,7 +6,7 @@ import { Panel } from '../components/ui/Panel';
 import { Button } from '../components/ui/Button';
 import { ExamSimulator } from '../components/provas/ExamSimulator';
 import { examBoardBySlug, type ExamBoardEntry } from '../data/examBoards';
-import { daysUntil, examsForBoard } from '../data/examCalendar';
+import { daysUntil, examsForBoard, lastPastExam } from '../data/examCalendar';
 import { boardExamStructure, discursiveQuestions } from '../data/discursiveQuestions';
 import { REPERTOIRE_BOARDS } from '../data/essayRepertoire';
 import { playbookFor, type ExamPlaybook, type PlaybookStep } from '../data/examPlaybooks';
@@ -66,12 +66,13 @@ export default function ProvaBanca() {
     const protocols = board.protocolBoard ? secondPhaseProtocols.filter((p) => p.board === board.protocolBoard) : [];
     const profile = board.profileBoard ? studyBoardProfiles.find((p) => p.board === board.profileBoard) : undefined;
     const upcoming = board.calendarBoard ? examsForBoard(board.calendarBoard) : [];
+    const past = board.calendarBoard ? lastPastExam(board.calendarBoard) : undefined;
     const theory = theoryFor(board.slug);
     const additionalTheory = theory?.additionalChapters;
     const additionalChapters = board.questionBoard && additionalTheory
       ? boardChapterOccurrences(questions, board.questionBoard).chapters.filter((chapter) => additionalTheory[theoryKey(chapter.topicId, chapter.chapter)])
       : [];
-    return { theory, additionalChapters, playbook, editions, priorities, discursive, protocols, profile, upcoming };
+    return { theory, additionalChapters, playbook, editions, priorities, discursive, protocols, profile, upcoming, past };
   }, [board, questions]);
 
   if (!board || !data) return <Navigate to="/provas" replace />;
@@ -115,6 +116,9 @@ export default function ProvaBanca() {
             ))}
           </p>
         )}
+        {data.upcoming.length === 0 && data.past && (
+          <p className="text-sm">A prova deste ciclo já passou ({data.past.confidence === 'baixa' ? 'última data prevista' : 'última data'}: {formatExamDate(data.past.date)}). A próxima entra aqui quando o edital sair.</p>
+        )}
       </div>
 
       <div role="tablist" aria-label={`Preparação ${board.name}`} className="flex flex-wrap gap-2">
@@ -145,6 +149,7 @@ type BoardData = {
   protocols: typeof secondPhaseProtocols;
   profile?: (typeof studyBoardProfiles)[number];
   upcoming: ReturnType<typeof examsForBoard>;
+  past: ReturnType<typeof lastPastExam>;
 };
 
 function Steps({ steps }: { steps: PlaybookStep[] }) {
@@ -184,6 +189,7 @@ function VisaoGeral({ board, data, go, tabs }: { board: ExamBoardEntry; data: Bo
           {structure.length > 0
             ? <ul className="text-sm space-y-2 list-disc pl-5">{structure.map((item) => <li key={item}>{item}</li>)}</ul>
             : <p className="text-sm">O formato desta banca ainda não foi conferido no edital vigente.</p>}
+          {data.upcoming.length === 0 && data.past && structure.length > 0 && <p className="text-xs">Este é o formato do ciclo que terminou. Confira o próximo edital: as regras podem mudar.</p>}
           {data.profile && (
             <p className="text-xs">
               {data.profile.confirmed ? 'Conferido no edital' : 'Ainda não confirmado no edital vigente'}: <a className={LINK} href={data.profile.source} target="_blank" rel="noreferrer">fonte oficial</a>.

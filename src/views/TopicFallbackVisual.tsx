@@ -30,7 +30,7 @@ export function TopicFallbackVisual({ summary, activeIndex, onSelectStep }: Topi
         <div className="vs-topic-fallback__identity">
           <span>{summary.subject}</span>
           <h3>{summary.topic}</h3>
-          <p>{summary.title}</p>
+          {summary.title !== summary.topic && <p>{summary.title}</p>}
         </div>
       </div>
 
@@ -53,8 +53,7 @@ export function TopicFallbackVisual({ summary, activeIndex, onSelectStep }: Topi
       </div>
 
       <p className="vs-topic-fallback__note">
-        Este capítulo ainda não possui uma prancha autoral dedicada. A estrutura acima mantém identidade visual,
-        navegação e interação sem atribuir ao conteúdo uma ilustração que não foi validada para ele.
+        Este capítulo ainda não tem cena própria. Toque em uma etapa para abrir a leitura dela.
       </p>
     </section>
   );

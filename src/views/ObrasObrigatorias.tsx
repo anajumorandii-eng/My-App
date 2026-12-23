@@ -1,5 +1,6 @@
 import React, { useEffect, useMemo, useState } from 'react';
-import { BookOpen, CloudOff, Loader2 } from 'lucide-react';
+import { DemoNotice } from '../components/DemoNotice';
+import { BookOpen, Loader2 } from 'lucide-react';
 import { WorkFlashcard } from '../types';
 import { loadObraFlashcards } from '../lib/flashcardContent';
 import { useFlashcardReviews } from '../hooks/useFlashcardReviews';
@@ -28,7 +29,6 @@ export default function ObrasObrigatorias() {
     currentOwnerUid,
     isReadyForStudy,
     retryHydration,
-    isPersisted,
     syncError,
   } = useFlashcardReviews();
   const [allCards, setAllCards] = useState<WorkFlashcard[] | null>(null);
@@ -120,12 +120,7 @@ export default function ObrasObrigatorias() {
         </div>
       </div>
 
-      {!isPersisted && (
-        <p className="flex items-start text-xs text-[var(--dim)] mb-2">
-          <CloudOff className="w-3.5 h-3.5 mr-1.5 mt-0.5 shrink-0" />
-          Modo demonstração — conecte sua conta Google para salvar seu progresso de verdade.
-        </p>
-      )}
+      <DemoNotice />
       {syncError && <p className="text-xs text-rose-500 mb-2">{syncError}</p>}
 
       {loading && reviewAccess.canStudy && (

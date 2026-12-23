@@ -8,7 +8,7 @@ export interface HorizonDay { date: string; minutes: number; reviewMinutes: numb
 export interface HorizonWeek { start: string; end: string; minutes: number; days: HorizonDay[]; }
 
 /** Capacidade da rotina salva; não presume Calendar/exceções futuras. */
-export function buildStudyHorizon(schedule: WeeklySchedule, goals: StudentGoals, from: string, until = '2026-12-18'): HorizonWeek[] {
+export function buildStudyHorizon(schedule: WeeklySchedule, goals: StudentGoals, from: string, until: string): HorizonWeek[] {
   localDateTimeToDate(from, '12:00'); localDateTimeToDate(until, '12:00');
   if (from > until) return [];
   const cursor = new Date(`${from}T12:00:00Z`); const end = new Date(`${until}T12:00:00Z`);

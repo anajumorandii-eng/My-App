@@ -32,6 +32,11 @@ export function todayInSaoPaulo(now: Date = new Date()): string {
   return isoToLocalDate(now.toISOString());
 }
 
+/** Data local (aaaa-mm-dd) como a estudante lê: dd/mm/aaaa. */
+export function formatLocalDate(localDate: string): string {
+  return localDate.split('-').reverse().join('/');
+}
+
 export function formatIsoTimeInSaoPaulo(iso: string): string {
   const date = new TZDate(iso, SAO_PAULO_TIME_ZONE);
   return `${String(date.getHours()).padStart(2, '0')}:${String(date.getMinutes()).padStart(2, '0')}`;

@@ -3,6 +3,7 @@ import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { STATE_LABELS } from '../lib/backlogEngine';
 import type { Question } from '../types';
 import Diagnostico from './Diagnostico';
+import { mockMastery } from '../data/mockData';
 
 const authHook = vi.hoisted(() => vi.fn());
 const masteryHook = vi.hoisted(() => vi.fn());
@@ -29,6 +30,9 @@ vi.mock('../data/mockData', () => ({
     { id: 'topic-mc', name: 'Tópico MC', subject: 'Matemática', prerequisites: [] },
     { id: 'topic-disc', name: 'Tópico Discursivo', subject: 'Matemática', prerequisites: [] },
   ],
+  mockMastery: [{ topicId: 'topic-mc', level: 85, uncertainty: 0.1, lastReviewed: new Date().toISOString(), errorSignals: 0 }],
+  mockBacklog: [],
+  mockErrorLogs: [],
 }));
 
 vi.mock('../data/topicDiscursivePrompts', () => ({
@@ -372,4 +376,16 @@ describe('Diagnostico', () => {
       expect(screen.getByRole('img')).toBeInTheDocument();
     });
   });
+});
+
+it('sem conta, marca como exemplo só o domínio que veio do conjunto de demonstração', () => {
+  authHook.mockReturnValue({ user: null, loading: false });
+  questionsHook.mockReturnValue({ questions: [], loading: false, syncError: null });
+  const own = { ...mockMastery[0], topicId: 'topic-disc', level: 50 };
+  masteryHook.mockReturnValue({ mastery: [mockMastery[0], own], updateMastery: vi.fn(), loading: false, syncError: null, isPersisted: false });
+  render(<Diagnostico />);
+  expect(screen.getAllByText('Exemplo')).toHaveLength(1);
+  expect(screen.getByText(/85% domínio/)).not.toHaveTextContent('Diagnosticado');
+  expect(screen.getByText(/Diagnosticado há 0 dias · 50% domínio/)).toBeInTheDocument();
+  expect(screen.getByRole('link', { name: 'Conecte sua conta Google' })).toHaveAttribute('href', '/conexoes');
 });

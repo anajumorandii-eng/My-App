@@ -23,7 +23,7 @@ registerHooks({
   },
 });
 
-const { requestAiTextStream, AiRequestError } = await import('./aiClient.ts');
+const { requestAiText, requestAiTextStream, AiRequestError } = await import('./aiClient.ts');
 
 // requestAiTextStream usa window.setTimeout/clearTimeout para o relógio de
 // silêncio entre pedaços; fora do navegador basta apontar pros globais.
@@ -140,4 +140,26 @@ test('texto sem confirmação final é interrupção, não resposta vazia', asyn
 test('fluxo realmente vazio mantém identificação própria', async () => {
   await assert.rejects(() => comFetch(sse([]), () => requestAiTextStream('review-tip', {}, () => {})),
     (error: unknown) => error instanceof AiRequestError && error.code === 'AI_EMPTY_RESPONSE');
+});
+
+const FORA_DO_AR = 'A IA está fora do ar agora. Tente de novo em alguns minutos.';
+const respostasForaDoAr: [string, () => Response][] = [
+  ['HTML do balanceador', () => new Response('<html><h1>503 Service Unavailable</h1></html>', { status: 503, headers: { 'Content-Type': 'text/html' } })],
+  // error como objeto virava "[object Object]" na tela.
+  ['JSON da infraestrutura', () => new Response(JSON.stringify({ error: { code: 503, message: 'Service Unavailable' } }), { status: 503 })],
+  ['falha que cita o provedor', () => new Response(JSON.stringify({ error: 'Provedor retornou JSON inválido.', code: 'AI_GENERATION_FAILED' }), { status: 502 })],
+];
+for (const [nome, resposta] of respostasForaDoAr) {
+  test(`serviço fora do ar vira aviso claro nos dois caminhos: ${nome}`, async () => {
+    const claro = (error: unknown) => error instanceof AiRequestError && error.message === FORA_DO_AR;
+    await assert.rejects(() => comFetch(resposta, () => requestAiText('socratic', {})), claro);
+    await assert.rejects(() => comFetch(resposta, () => requestAiTextStream('socratic', {}, () => {})), claro);
+  });
+}
+
+test('queda de rede fala da internet, sem o texto do navegador', async () => {
+  await assert.rejects(
+    () => comFetch(() => { throw new TypeError('Failed to fetch'); }, () => requestAiTextStream('socratic', {}, () => {})),
+    (error: unknown) => error instanceof AiRequestError && /Confira sua internet/.test(error.message),
+  );
 });

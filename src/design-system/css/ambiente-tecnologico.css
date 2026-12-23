@@ -163,7 +163,7 @@
   border: 1px solid var(--amb-linha, var(--vs-line));
   border-radius: 6px;
   color: var(--amb-dim, var(--vs-dim));
-  font: 600 .66rem/1.2 "JetBrains Mono", ui-monospace, monospace;
+  font: 600 .69rem/1.2 "JetBrains Mono", ui-monospace, monospace;
 }
 @media (max-width: 620px) {
   .vs-acao-topo span, .vs-acao-topo kbd { display: none; }
@@ -208,7 +208,7 @@
 .vs-personalizar-fechar { display: grid; place-items: center; width: 30px; height: 30px; border: 0; border-radius: 8px; background: transparent; color: var(--amb-dim, var(--vs-dim)); cursor: pointer; }
 .vs-personalizar-fechar svg { width: 16px; height: 16px; }
 .vs-personalizar-painel fieldset { margin: 0; padding: 0; border: 0; display: grid; gap: 8px; }
-.vs-personalizar-painel legend { margin-bottom: 8px; color: var(--amb-a, var(--vs-burgundy)); font: 700 .64rem/1 "JetBrains Mono", ui-monospace, monospace; letter-spacing: .18em; text-transform: uppercase; }
+.vs-personalizar-painel legend { margin-bottom: 8px; color: var(--amb-a, var(--vs-burgundy)); font: 700 .69rem/1 "JetBrains Mono", ui-monospace, monospace; letter-spacing: .18em; text-transform: uppercase; }
 .vs-personalizar-cores,
 .vs-personalizar-opcoes { display: grid; gap: 6px; }
 .vs-personalizar-cores { grid-template-columns: 1fr 1fr; }
@@ -294,10 +294,10 @@
 .vs-busca li[aria-selected="true"] { background: color-mix(in srgb, var(--amb-a, #22d3ee) 12%, transparent); box-shadow: inset 2px 0 var(--amb-a, #22d3ee); }
 .vs-busca-ponto { flex: none; width: 10px; height: 10px; border-radius: 50%; }
 .vs-busca-texto { flex: 1; min-width: 0; display: grid; }
-.vs-busca-texto small { color: var(--amb-dim, #93a0b8); font: 600 .62rem/1.3 "JetBrains Mono", ui-monospace, monospace; letter-spacing: .14em; text-transform: uppercase; }
+.vs-busca-texto small { color: var(--amb-dim, #93a0b8); font: 600 .69rem/1.3 "JetBrains Mono", ui-monospace, monospace; letter-spacing: .14em; text-transform: uppercase; }
 .vs-busca-texto b { overflow: hidden; font: 600 .96rem/1.3 "Space Grotesk", Inter, sans-serif; text-overflow: ellipsis; white-space: nowrap; }
 .vs-busca-enter { width: 16px; height: 16px; color: var(--amb-a, #22d3ee); }
-.vs-busca-grupo { display: flex; align-items: center; gap: 6px; margin: 10px 18px 0; color: var(--amb-dim, #93a0b8); font: 700 .62rem/1 "JetBrains Mono", ui-monospace, monospace; letter-spacing: .16em; text-transform: uppercase; }
+.vs-busca-grupo { display: flex; align-items: center; gap: 6px; margin: 10px 18px 0; color: var(--amb-dim, #93a0b8); font: 700 .69rem/1 "JetBrains Mono", ui-monospace, monospace; letter-spacing: .16em; text-transform: uppercase; }
 .vs-busca-grupo svg { width: 12px; height: 12px; }
 .vs-busca-vazio { margin: 0; padding: 22px 18px; color: var(--amb-dim, #93a0b8); font-size: .88rem; }
 .vs-busca-rodape { display: flex; align-items: center; gap: 6px; margin: 0; padding: 10px 18px; border-top: 1px solid var(--amb-linha, rgba(148, 163, 184, .2)); color: var(--amb-dim, #93a0b8); font-size: .72rem; }
@@ -842,4 +842,12 @@
   opacity: .32;
   -webkit-mask-image: linear-gradient(90deg, #000 0%, rgba(0,0,0,.55) 14%, rgba(0,0,0,.12) 30%, rgba(0,0,0,.12) 70%, rgba(0,0,0,.55) 86%, #000 100%);
   mask-image: linear-gradient(90deg, #000 0%, rgba(0,0,0,.55) 14%, rgba(0,0,0,.12) 30%, rgba(0,0,0,.12) 70%, rgba(0,0,0,.55) 86%, #000 100%);
+}
+/* Sem margem lateral a faixa forte da esquerda caía sob o título: no iPad o
+   "01" do mapa aparecia colado à primeira palavra. Só a borda direita fica. */
+@media (max-width: 1180px) {
+  .crivo-caderno--mapa {
+    -webkit-mask-image: linear-gradient(90deg, rgba(0,0,0,.1) 0 72%, rgba(0,0,0,.6) 100%);
+    mask-image: linear-gradient(90deg, rgba(0,0,0,.1) 0 72%, rgba(0,0,0,.6) 100%);
+  }
 }

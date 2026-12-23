@@ -4,6 +4,7 @@ import { describeStudySelection, normalizeTopicCuts } from '../lib/topicCuts';
 import { AdditionalStudyTopics } from '../components/AdditionalStudyTopics';
 import { readAdditionalSelections, combineStudyReflections } from '../lib/strategySelection';
 import { lazy, Suspense, useEffect, useRef, useState } from 'react';
+import { AiErrorNotice } from '../components/AiErrorNotice';
 import { Link, useSearchParams } from 'react-router-dom';
 import { ReviewSummaryText } from '../components/ReviewSummaryText';
 import { DeleteStudyMaterial } from '../components/DeleteStudyMaterial';
@@ -272,7 +273,7 @@ function ReviewSummariesContent({ uid, standalone }: { uid: string | null; stand
         {pdfBusy ? 'Preparando capa e PDF…' : generating ? 'Preparando resumo…' : current ? 'Gerar nova versão do resumo' : 'Gerar resumo de revisão'}
       </button>
       {generating && <p role="status" className="text-sm">Preparando {reviewDepths[options.depth].toLowerCase()} · {reviewSelectionLabel(options)}…</p>}
-      {problem && <p role="alert" className="text-sm">{problem}</p>}
+      <AiErrorNotice className="text-sm" message={problem} onRetry={() => void generate()} disabled={working || !canGenerate} />
       {saveMessage && <p role="status" className="text-sm">{saveMessage}</p>}
       </div>
     </details>

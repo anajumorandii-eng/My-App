@@ -192,7 +192,7 @@ function SimulatorSession({ questions, board, boardName, defaultMinutes, initial
         {exam.map((q, i) => (
           <button key={q.id} type="button" onClick={() => setIndex(i)} aria-current={i === index ? 'true' : undefined}
             aria-label={`Questão ${i + 1}${state.answers[q.id] ? ', respondida' : ''}`}
-            className={`text-xs rounded border border-[var(--line)] ${state.questionIds ? 'w-11 h-11' : 'w-8 h-8'}`}
+            className={`text-xs rounded border border-[var(--line)] ${state.questionIds ? 'w-11 h-11' : 'w-10 h-10 lg:w-8 lg:h-8'}`}
             // Fundo opaco do token: sem ele a decoração da tela aparecia por trás dos números.
             style={i === index ? { background: 'var(--action-primary)', color: 'var(--text-inverse)' } : { background: 'var(--surface-default)', ...(state.answers[q.id] ? { fontWeight: 700, borderColor: 'var(--action-primary)' } : {}) }}>
             {i + 1}

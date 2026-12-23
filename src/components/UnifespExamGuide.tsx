@@ -1,3 +1,5 @@
+import { examsForBoard, lastPastExam } from '../data/examCalendar';
+import { formatLocalDate } from '../features/availability/time';
 import { studyBoardProfiles } from '../data/studyProtocols';
 
 const stages = [
@@ -20,11 +22,13 @@ const stages = [
 
 export function UnifespExamGuide() {
   const source = studyBoardProfiles.find((profile) => profile.board === 'Unifesp')!.source;
+  const past = examsForBoard('Unifesp').length === 0 ? lastPastExam('Unifesp') : undefined;
 
   return (
     <details className="border-y border-[var(--line)] py-3">
       <summary className="cursor-pointer text-sm font-semibold">Guia aprofundado · Medicina UNIFESP 2027</summary>
       <div className="mt-4 space-y-4 text-sm leading-relaxed">
+        {past && <p className="font-semibold">As datas deste ciclo já passaram (última prevista: {formatLocalDate(past.date)}). Use as regras como referência de treino e confira o próximo edital, porque elas podem mudar.</p>}
         {stages.map((stage) => (
           <section key={stage.title} className="space-y-2">
             <h4 className="font-semibold">{stage.title}</h4>

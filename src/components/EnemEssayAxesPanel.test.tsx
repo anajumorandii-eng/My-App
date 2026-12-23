@@ -3,10 +3,10 @@ import { expect, it, vi } from 'vitest';
 import { EnemEssayAxesPanel } from './EnemEssayAxesPanel';
 import { enemEssayAxes, enemEssayThemes } from '../data/enemEssay2026';
 
-it('mostra os oito temas e entrega a proposta do eixo ao treino', () => {
+it('mostra os temas oficiais e entrega a proposta do eixo ao treino', () => {
   const onPractice = vi.fn();
   render(<EnemEssayAxesPanel onPractice={onPractice} />);
-  expect(enemEssayThemes.map(t => t.year)).toEqual([2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025]);
+  expect(enemEssayThemes.map(t => t.year)).toEqual([2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026]);
   expect(screen.getByText(/Perspectivas acerca do envelhecimento/)).toBeInTheDocument();
   fireEvent.click(screen.getAllByRole('button', { name: 'Treinar esta proposta' })[0]);
   expect(onPractice).toHaveBeenCalledWith(enemEssayAxes[0].practice);
