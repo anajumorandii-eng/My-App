@@ -12,6 +12,7 @@ const antiguidade = () => import('./narrativas/antiguidade');
 const colonia = () => import('./narrativas/brasilColonia');
 const imperios = () => import('./narrativas/coloniaEImperios');
 const origens = () => import('./narrativas/origensESecXX');
+const rupturas = () => import('./narrativas/revolucoesEGuerra');
 const povos = () => import('./narrativas/povosEEstados');
 const americas = () => import('./narrativas/americas');
 const reformas = () => import('./narrativas/reformaERenascimento');
@@ -65,4 +66,7 @@ export const NARRATIVAS: Record<string, Cena> = {
   'summary-historia-o-fim-da-guerra-fria': cena(() => origens().then(m => m.fimGuerraFria)),
   'summary-historia-o-nazismo-na-alemanha': cena(() => origens().then(m => m.nazismo)),
   'summary-historia-o-periodo-entreguerras-1918-1939': cena(() => origens().then(m => m.entreguerras)),
+  'summary-historia-revolucao-francesa': cena(() => rupturas().then(m => m.revolucaoFrancesa)),
+  'summary-historia-revolucao-industrial': cena(() => rupturas().then(m => m.revolucaoIndustrial)),
+  'summary-historia-segunda-guerra-mundial-1939-1945': cena(() => rupturas().then(m => m.segundaGuerra)),
 };

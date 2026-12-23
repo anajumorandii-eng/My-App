@@ -18,6 +18,7 @@ const SALAS: Partial<Record<FundoDoAto, { parede: string; friso: string; rodape:
   palacio: { parede: '#d8c6a0', friso: '#c79a45', rodape: '#a88a5a', piso: ['#e6dac1', '#a9977b'], janela: '#f7ecc8' },
   nave: { parede: '#b3a58c', friso: '#8f8169', rodape: '#7a6d58', piso: ['#a89a82', '#94866f'], janela: '#8fb4c9' },
   moderno: { parede: '#cfd3d0', friso: '#9aa5a6', rodape: '#6f7a7c', piso: ['#c4c7c2', '#b2b7b3'], janela: '#dcecf2' },
+  galpao: { parede: '#8f5844', friso: '#5b4a42', rodape: '#4f4541', piso: ['#8a7358', '#7a654c'], janela: '#cfdde0' },
   pedra: { parede: '#8b7f6c', friso: '#6f6453', rodape: '#5b5144', piso: ['#97896f', '#85785f'], janela: '#f0b765' },
 };
 
@@ -148,13 +149,15 @@ export class Kit extends KitBase {
   private sala(f: FundoDoAto) {
     const s = SALAS[f]!, R = 11, H = f === 'nave' ? 9 : 6.2, n = 28;
     const g = new THREE.CircleGeometry(R + .2, 48); g.rotateX(-Math.PI / 2); g.translate(0, -.012, 0); this.solido.add(g, new THREE.Matrix4(), s.piso[1], 0);
-    for (let i = -11; i <= 11; i++) for (let j = -11; j <= 11; j++) { if ((i + j) & 1 || Math.hypot(i, j) > 10.4) continue; if (f === 'gabinete') this.bloco(s.piso[0], [i, -.012, j], [1.9, .012, .46]); else this.bloco(s.piso[0], [i, -.012, j], [.98, .012, .98]); }
-    const face = (c: string, a: number, w: number, h: number, y: number, r: number, luz = false) => { const p = new THREE.PlaneGeometry(w, h), m = new THREE.Matrix4().compose(new THREE.Vector3(Math.sin(a) * r, y + h / 2, Math.cos(a) * r), new THREE.Quaternion().setFromEuler(new THREE.Euler(0, a + Math.PI, 0)), new THREE.Vector3(1, 1, 1)); (luz ? this.luminoso : this.solido).add(p, m, c, luz ? 0 : this.sorte(-.015, .015)); };
+    for (let i = -11; i <= 11; i++) for (let j = -11; j <= 11; j++) { if ((i + j) & 1 || Math.hypot(i, j) > 10.4) continue; if (f === 'gabinete' || f === 'galpao') this.bloco(s.piso[0], [i, -.012, j], [1.9, .012, .46]); else this.bloco(s.piso[0], [i, -.012, j], [.98, .012, .98]); }
+    const face = (c: string, a: number, w: number, h: number, y: number, r: number, luz = false) => { const p = new THREE.PlaneGeometry(w, h), m = new THREE.Matrix4().compose(new THREE.Vector3(Math.sin(a) * r, y + h / 2, Math.cos(a) * r), new THREE.Quaternion().setFromEuler(new THREE.Euler(0, a + Math.PI, 0)), new THREE.Vector3(1, 1, 1)); if (f === 'galpao' && c === s.parede) this.solido.add(p, m, c, 0, null, undefined, FEITO.tijolo); else (luz ? this.luminoso : this.solido).add(p, m, c, luz ? 0 : this.sorte(-.015, .015)); };
     const w = 2 * R * Math.tan(Math.PI / n) + .02;
     for (let i = 0; i < n; i++) {
       const a = i / n * Math.PI * 2; face(s.parede, a, w, H, 0, R); face(s.rodape, a, w, .55, 0, R - .03); face(s.friso, a, w, .14, .55, R - .04); face(s.friso, a, w, .3, H - .5, R - .05);
       if (i % 2) { face(s.friso, a, .34, H - .6, .3, R - .08); continue; }
       const q = i / 2;
+      // Fábrica não tem cortina nem estante: tijolo aparente e janelão de caixilho em toda a volta.
+      if (f === 'galpao') { face('#4a4d50', a, 1.9, 3.3, 1.5, R - .05); face(s.janela, a, 1.74, 3.14, 1.58, R - .07, true); for (let k = 1; k < 5; k++) face('#4a4d50', a, 1.74, .05, 1.58 + k * .628, R - .08); for (const d of [-.052, 0, .052]) face('#4a4d50', a + d, .05, 3.14, 1.58, R - .08); continue; }
       if (f === 'nave' || q % 2 === 0) {
         const alt = f === 'nave' ? 5.2 : 3; face(s.friso, a, 1.24, alt + .24, 1.18, R - .05); face(s.janela, a, 1, alt, 1.3, R - .07, true); for (const k of [1, 2, 3]) face(s.friso, a, 1, .06, 1.3 + k * alt / 4, R - .08); face(s.friso, a, .06, alt, 1.3, R - .08);
         if (f === 'nave') ['#b2473c', '#d9a441', '#3f6c94', '#4f7f58'].forEach((c, k) => face(c, a + (k % 2 ? .02 : -.02), .4, .6, 1.8 + k * 1.1, R - .085, true));
@@ -167,7 +170,8 @@ export class Kit extends KitBase {
     // Junto da parede, o que toda sala tem e ninguém repara até chegar perto.
     if (f === 'palacio' || f === 'gabinete') { const [a, b] = f === 'palacio' ? ['#8c2f3b', '#c79a45'] : ['#5b3a34', '#a8804c']; this.com('pano', () => { this.bloco(b, [0, .001, .2], [7.6, .008, 5.4]); this.bloco(a, [0, .003, .2], [7.2, .01, 5]); this.bloco(b, [0, .005, .2], [6.3, .011, 4.1]); this.bloco(a, [0, .007, .2], [6.15, .012, 3.95]); }); for (let i = 0; i < 30; i++) for (const s of [-1, 1]) this.bloco('#efe0bd', [s * 3.85, .002, -2.4 + i * .18], [.12, .006, .03]); }
     this.gomos(1, 9.3, 9.6, () => { const q = this.sorte();
-      if (f === 'moderno') { if (q > .5) { this.cilindro('#8f8a80', [0, 0, 0], .2, .34, .26, 12); this.moita([0, .32, 0], 1.3, '#4f8a4f'); this.moita([0, .6, 0], .9, '#5f9a58'); } else { this.bloco('#5f7f94', [0, .28, 0], [1, .1, .45]); this.bloco('#5f7f94', [0, .38, -.2], [1, .4, .06]); for (const s of [-.42, .42]) this.bloco('#3b3f45', [s, 0, 0], [.06, .3, .4]); } }
+      if (f === 'galpao') { if (q > .6) this.barris(2, [0, 0], .35); else this.com('madeira', () => { for (let i = 0; i < 3; i++) this.bloco(['#8a6a44', '#7a5c3a'][i % 2], [(i % 2) * .5 - .25, Math.floor(i / 2) * .46, 0], [.48, .46, .48], [0, i * .3, 0]); }); }
+      else if (f === 'moderno') { if (q > .5) { this.cilindro('#8f8a80', [0, 0, 0], .2, .34, .26, 12); this.moita([0, .32, 0], 1.3, '#4f8a4f'); this.moita([0, .6, 0], .9, '#5f9a58'); } else { this.bloco('#5f7f94', [0, .28, 0], [1, .1, .45]); this.bloco('#5f7f94', [0, .38, -.2], [1, .4, .06]); for (const s of [-.42, .42]) this.bloco('#3b3f45', [s, 0, 0], [.06, .3, .4]); } }
       else if (f === 'nave' || f === 'pedra') { if (q > .5) { this.cilindro('#6d5a3a', [0, 0, 0], .16, .06, .16, 10); this.cilindro('#8a7040', [0, .06, 0], .03, 1.1, .03, 8); for (let i = 0; i < 3; i++) { this.cilindro('#f3ead2', [(i - 1) * .13, 1.16, 0], .025, .16, .025, 6); this.luzinha('#ffcf6a', [(i - 1) * .13, 1.38, 0], .035, [1, 1.7, 1]); } this.bloco('#8a7040', [0, 1.13, 0], [.34, .03, .05]); } else this.bancos(1, [0, 0], 1.1, .5); }
       else if (q > .62) { this.com('madeira', () => { this.bloco('#5a3c26', [0, .5, 0], [1, .06, .4]); for (const s of [-.44, .44]) for (const d of [-.15, .15]) this.bloco('#5a3c26', [s, 0, d], [.05, .5, .05]); }); this.jarro([-.2, .56, 0], .8, f === 'palacio' ? '#3f6c94' : '#a5613c'); this.moita([-.2, .85, 0], .6, '#5f8a4a', '#d9766a'); this.livro([.26, .56, 0], .24); }
       else if (q > .3) { this.com('pano', () => { this.bloco('#8c2f3b', [0, .26, 0], [.5, .08, .46]); this.bloco('#8c2f3b', [0, .34, -.2], [.46, .55, .06]); }); for (const s of [-.21, .21]) for (const d of [-.19, .19]) this.bloco('#7a5a2c', [s, 0, d], [.04, .27, .04]); }
