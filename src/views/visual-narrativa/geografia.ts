@@ -113,11 +113,11 @@ export class KitGeo extends KitBase {
    * `vel` gira de oeste para leste. `sol` é um ponto da cena: sem ele, a luz
    * vem do lado e a Terra inteira fica legível. `dentro` desenha preso ao globo.
    */
-  terra([x, y, z]: Trio, r: number, o: PinturaDaTerra & { frente?: number; vel?: number; eixo?: number; sol?: Trio; noite?: number; haste?: boolean; dentro?: () => void } = {}) {
-    const { frente = -40, vel = 0, eixo = 0, sol, noite, haste, dentro, ...pintura } = o, cv = pintar(pintura);
+  terra([x, y, z]: Trio, r: number, o: PinturaDaTerra & { frente?: number; vel?: number; eixo?: number; sol?: Trio; noite?: number; haste?: boolean; corteDe?: number; dentro?: () => void } = {}) {
+    const { frente = -40, vel = 0, eixo = 0, sol, noite, haste, corteDe, dentro, ...pintura } = o, cv = pintar(pintura);
     const tx = cv ? new THREE.CanvasTexture(cv) : null; if (tx) { tx.colorSpace = THREE.SRGBColorSpace; tx.anisotropy = 8; tx.wrapS = THREE.RepeatWrapping; }
     const mat = materialDaTerra(tx); if (noite !== undefined) mat.uniforms.noite.value = noite;
-    const aqui = new THREE.Vector3(), chao = new THREE.Vector3(), malha = new THREE.Mesh(new THREE.SphereGeometry(r, 72, 48), mat);
+    const aqui = new THREE.Vector3(), chao = new THREE.Vector3(), malha = new THREE.Mesh(corteDe === undefined ? new THREE.SphereGeometry(r, 72, 48) : new THREE.SphereGeometry(r, 72, 48, corteDe, Math.PI * 1.5), mat);
     return this.vivo(() => {
       this.vivo(() => {
         this.pai.add(malha); dentro?.();
@@ -268,5 +268,14 @@ export class KitGeo extends KitBase {
     const P = (a: number, b: number) => { const f = b * grau, d = (a - lon0) * grau, k = Math.sqrt(2 / Math.max(.02, 1 + Math.sin(lat0) * Math.sin(f) + Math.cos(lat0) * Math.cos(f) * Math.cos(d))); return new THREE.Vector2(R * k * Math.cos(f) * Math.sin(d), R * k * (Math.cos(lat0) * Math.sin(f) - Math.sin(lat0) * Math.cos(f) * Math.cos(d))); };
     const base = Math.min(...lista.flatMap(l => l.map(([a, b]) => P(a, b).y)));
     return this.em([x, y, z], () => { for (const l of lista) if (l.length > 3) this.por(new THREE.ExtrudeGeometry(new THREE.Shape(l.map(([a, b]) => P(a, b))), { depth: .1, bevelEnabled: false }), c, [0, -base, 0]); this.viga('#7a5232', [0, -y, 0], [0, .1, 0], .035, 8); }, rot);
+  }
+  /** Terra com uma fatia aberta: crosta, manto, núcleo externo e interno à mostra. A crosta vai engrossada, senão sumiria na escala. */
+  terraAberta([x, y, z]: Trio, r: number, frente = -45) {
+    const camadas = [[1, .965, '#7a5a42'], [.965, .55, '#d9662c'], [.55, .22, '#f0a23a'], [.22, 0, '#fff0b0']] as const, meio = (frente + 180) * grau, a = meio - Math.PI / 4;
+    this.terra([x, y, z], r, { frente, noite: .5, nuvens: true, corteDe: a + Math.PI / 2, dentro: () => {
+      for (const f of [a, a + Math.PI / 2]) for (const [fora, dentro, c] of camadas) for (const s of [0, 1]) { const g = new THREE.RingGeometry(Math.max(.001, r * dentro), r * fora, 48, 1, -Math.PI / 2, Math.PI); if (s) { const q = g.index!; for (let i = 0; i < q.count; i += 3) { const t = q.getX(i); q.setX(i, q.getX(i + 1)); q.setX(i + 1, t); } } this.por(g, c, [0, 0, 0], [0, f + Math.PI, 0], [1, 1, 1], this.luminoso); }
+      this.por(new THREE.SphereGeometry(r * .22, 30, 20), '#fff6cf', [0, 0, 0], [0, 0, 0], [1, 1, 1], this.luminoso);
+    } });
+    return this;
   }
 }

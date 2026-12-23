@@ -14,6 +14,7 @@ const imperios = () => import('./narrativas/coloniaEImperios');
 const origens = () => import('./narrativas/origensESecXX');
 const rupturas = () => import('./narrativas/revolucoesEGuerra');
 const geoTerra = () => import('./narrativas/geoTerra');
+const geoRelevo = () => import('./narrativas/geoRelevo');
 const recente = () => import('./narrativas/brasilRecente');
 const povos = () => import('./narrativas/povosEEstados');
 const americas = () => import('./narrativas/americas');
@@ -80,4 +81,8 @@ export const NARRATIVAS: Record<string, Cena> = {
   'summary-geografia-coordenadas-geograficas': cena(() => geoTerra().then(m => m.coordenadas)),
   'summary-geografia-sistema-de-fusos-horarios': cena(() => geoTerra().then(m => m.fusosHorarios)),
   'summary-geografia-projecoes-cartograficas': cena(() => geoTerra().then(m => m.projecoes)),
+  'summary-geografia-geologia-e-geomorfologia': cena(() => geoRelevo().then(m => m.geologia)),
+  'summary-geografia-geomorfologia-mundial': cena(() => geoRelevo().then(m => m.geomorfologiaMundial)),
+  'summary-geografia-relevo-brasileiro': cena(() => geoRelevo().then(m => m.relevoBrasileiro)),
+  'summary-geografia-pedologia': cena(() => geoRelevo().then(m => m.pedologia)),
 };
