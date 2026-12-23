@@ -777,8 +777,9 @@ export class KitBase {
     for (const [nome, aneis] of Object.entries(dados)) {
       const d = onde.get(nome);
       for (const anel of aneis) {
-        const pts: [number, number][] = []; for (let i = 0; i < anel.length; i += 2) pts.push([anel[i], anel[i + 1]]);
-        if (pts.some(([a], i) => i > 0 && Math.abs(a - pts[i - 1][0]) > 180)) continue; // Fiji cruza o antimeridiano e virava uma faixa atravessando o mapa.
+        // Rússia e Fiji cruzam o antimeridiano: desenrola a longitude em vez de pular o anel, que deixava a Rússia como mar em todo mapa.
+        const pts: [number, number][] = []; let volta = 0; for (let i = 0; i < anel.length; i += 2) { if (i) { const salto = anel[i] - anel[i - 2]; if (salto > 180) volta -= 360; else if (salto < -180) volta += 360; } pts.push([anel[i] + volta, anel[i + 1]]); }
+        const meio = pts.reduce((t, p) => t + p[0], 0) / pts.length, giro = Math.round(meio / 360) * -360; if (giro) for (const p of pts) p[0] += giro;
         const corte = recortar(pts, o.oeste, o.leste, o.sul, o.norte); if (corte.length < 3) continue;
         const g = new THREE.ExtrudeGeometry(new THREE.Shape(corte.map(([a, b]) => { const [x, , z] = this.geo(a, b); return new THREE.Vector2(x, -z); })), { depth: d ? d.alto ?? .22 : .1, bevelEnabled: false });
         g.rotateX(-Math.PI / 2); this.por(g, d?.cor ?? o.terra ?? '#d6c39a', [0, 0, 0]);
