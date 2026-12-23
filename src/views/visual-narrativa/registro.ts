@@ -10,6 +10,7 @@ const cena = (carregar: () => Promise<Narrativa>): Cena => lazy(async () => {
 
 const antiguidade = () => import('./narrativas/antiguidade');
 const colonia = () => import('./narrativas/brasilColonia');
+const imperios = () => import('./narrativas/coloniaEImperios');
 const povos = () => import('./narrativas/povosEEstados');
 const americas = () => import('./narrativas/americas');
 const reformas = () => import('./narrativas/reformaERenascimento');
@@ -55,4 +56,8 @@ export const NARRATIVAS: Record<string, Cena> = {
   'summary-historia-descolonizacao-afro-asiatica': cena(() => povos().then(m => m.descolonizacao)),
   'summary-historia-europa-no-seculo-xix': cena(() => povos().then(m => m.europaXIX)),
   'summary-historia-grandes-revolucoes-do-seculo-xx': cena(() => povos().then(m => m.grandesRevolucoes)),
+  'summary-historia-dinamica-interna-da-colonizacao': cena(() => imperios().then(m => m.dinamicaColonial)),
+  'summary-historia-disputas-europeias-no-brasil-colonial': cena(() => imperios().then(m => m.disputasEuropeias)),
+  'summary-historia-iluminismo': cena(() => imperios().then(m => m.iluminismo)),
+  'summary-historia-imperialismo-e-belle-epoque': cena(() => imperios().then(m => m.imperialismo)),
 };
