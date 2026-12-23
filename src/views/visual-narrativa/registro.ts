@@ -10,6 +10,7 @@ const cena = (carregar: () => Promise<Narrativa>): Cena => lazy(async () => {
 
 const antiguidade = () => import('./narrativas/antiguidade');
 const colonia = () => import('./narrativas/brasilColonia');
+const imperio = () => import('./narrativas/brasilImperio');
 const republica = () => import('./narrativas/primeiraRepublica');
 const vargas = () => import('./narrativas/eraVargas');
 const contemporaneo = () => import('./narrativas/mundoContemporaneo');
@@ -31,4 +32,8 @@ export const NARRATIVAS: Record<string, Cena> = {
   'summary-historia-a-era-vargas': cena(() => vargas().then(m => m.governoProvisorio)),
   'summary-historia-a-era-vargas-o-governo-constitucional-1934-1937': cena(() => vargas().then(m => m.governoConstitucional)),
   'summary-historia-a-era-vargas-o-estado-novo': cena(() => vargas().then(m => m.estadoNovo)),
+  'summary-historia-brasil-imperio-formacao-do-estado-nacional-brasileiro': cena(() => imperio().then(m => m.primeiroReinado)),
+  'summary-historia-brasil-imperio-o-periodo-regencial-1831-1840': cena(() => imperio().then(m => m.regencia)),
+  'summary-historia-brasil-imperio-segundo-reinado-1840-1889': cena(() => imperio().then(m => m.segundoReinado)),
+  'summary-historia-brasil-imperio-o-declinio-do-segundo-reinado': cena(() => imperio().then(m => m.declinioImperio)),
 };

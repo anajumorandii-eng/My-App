@@ -67,7 +67,8 @@ Fotos de materiais, céu e folhagem: Poly Haven (CC0). Geradores em
 
 ## Estado
 
-História: 9 de 49. Além do piloto (O Mundo Grego, Primeira Guerra Mundial e
-Guerra Fria), A História e o Brasil, A Montagem da Colonização, A Interiorização
-da Colonização, A Mineração, A Crise do Antigo Sistema Colonial e A
-Independência do Brasil.
+História: 19 de 49. A lista por ID está em
+`src/views/visual-narrativa/registro.ts`. Prontos: o piloto (O Mundo Grego,
+Primeira Guerra Mundial e Guerra Fria), os seis capítulos do Brasil Colônia e
+da Independência, os quatro do Império, os três da Primeira República e os três
+da Era Vargas.
