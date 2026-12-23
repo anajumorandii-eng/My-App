@@ -1,6 +1,6 @@
 import * as THREE from 'three';
 import mundo from './mundo.json';
-import type { ChaoDoAto, Ponto } from './tipos';
+import type { Ponto } from './tipos';
 
 /**
  * Peças de cenário das narrativas em 3D.
@@ -33,11 +33,15 @@ export const TINTA = {
   areia: '#dcc192', terra: '#8b6a48', lama: '#6e5a45', neve: '#eef2f4', agua: '#4d8ba0', papel: '#f3e9d2', preto: '#2c2a2b', branco: '#f7f3ea', cinza: '#9b9a94', reboco: '#e6d6b8',
 } as const;
 
+interface Balanco { y: number; forca: number; fase: number }
+
 class Lote {
   readonly pos: number[] = [];
   readonly nor: number[] = [];
   readonly cor: number[] = [];
-  add(geo: THREE.BufferGeometry, m: THREE.Matrix4, hex: string, variacao: number) {
+  readonly mov: number[] = [];
+  /** `mov` leva ao shader quanto cada vértice balança e em que compasso. */
+  add(geo: THREE.BufferGeometry, m: THREE.Matrix4, hex: string, variacao: number, b: Balanco | null = null, tinge?: (x: number, y: number, z: number, c: THREE.Color) => void) {
     const g = geo.index ? geo.toNonIndexed() : geo;
     g.applyMatrix4(m);
     // Espelhar a peça inverteria as faces; por isso o kit nunca usa escala negativa.
@@ -45,7 +49,9 @@ class Lote {
     const a = g.attributes.position.array, n = g.attributes.normal.array;
     cor.set(hex); if (variacao) cor.offsetHSL(0, 0, variacao);
     for (let i = 0; i < a.length; i += 3) {
+      if (tinge) { cor.set(hex); tinge(a[i], a[i + 1], a[i + 2], cor); }
       this.pos.push(a[i], a[i + 1], a[i + 2]); this.nor.push(n[i], n[i + 1], n[i + 2]); this.cor.push(cor.r, cor.g, cor.b);
+      const h = b ? Math.max(0, a[i + 1] - b.y) : 0; this.mov.push(b ? b.forca * h * Math.sqrt(h) : 0, b ? b.fase : 0);
     }
     g.dispose(); if (g !== geo) geo.dispose();
   }
@@ -54,17 +60,48 @@ class Lote {
     g.setAttribute('position', new THREE.Float32BufferAttribute(this.pos, 3));
     g.setAttribute('normal', new THREE.Float32BufferAttribute(this.nor, 3));
     g.setAttribute('color', new THREE.Float32BufferAttribute(this.cor, 3));
+    g.setAttribute('mov', new THREE.Float32BufferAttribute(this.mov, 2));
     const m = new THREE.Mesh(g, material); m.castShadow = sombra; m.receiveShadow = sombra;
     return m;
   }
 }
 
-export interface MateriaisDoKit { solido: THREE.Material; luz: THREE.Material; agua: THREE.Material; veu: THREE.Material }
+export interface MateriaisDoKit { solido: THREE.Material; luz: THREE.Material; agua: THREE.Material; veu: THREE.Material; tempo: { value: number } }
+/**
+ * Vento e textura no próprio shader. Gente, árvore e plantação são vértices de
+ * uma malha só; mover cada um como objeto custaria centenas de chamadas de
+ * desenho por quadro. A textura é ruído calculado no lugar: de perto, a parede
+ * lisa denunciava a maquete, e uma imagem pesaria no carregamento.
+ */
+function comVida(m: THREE.MeshStandardMaterial, tempo: { value: number }) {
+  m.onBeforeCompile = s => {
+    s.uniforms.uTempo = tempo;
+    s.vertexShader = s.vertexShader.replace('#include <common>', '#include <common>\nattribute vec2 mov; uniform float uTempo; varying vec3 vLugar; varying vec3 vFace;')
+      .replace('#include <begin_vertex>', `#include <begin_vertex>
+        vLugar = (modelMatrix * vec4(transformed, 1.)).xyz; vFace = normalize(mat3(modelMatrix) * normal);
+        transformed.x += mov.x * (sin(uTempo * 1.45 + mov.y) + .4 * sin(uTempo * 3.1 + mov.y * 1.7));
+        transformed.z += mov.x * .7 * cos(uTempo * 1.15 + mov.y * 1.3);`);
+    s.fragmentShader = s.fragmentShader.replace('#include <common>', `#include <common>
+        varying vec3 vLugar; varying vec3 vFace;
+        float nvH(vec3 p) { p = fract(p * .3183099 + .1); p *= 17.; return fract(p.x * p.y * p.z * (p.x + p.y + p.z)); }
+        float nvR(vec3 x) { vec3 i = floor(x), f = fract(x); f = f * f * (3. - 2. * f);
+          return mix(mix(mix(nvH(i), nvH(i + vec3(1,0,0)), f.x), mix(nvH(i + vec3(0,1,0)), nvH(i + vec3(1,1,0)), f.x), f.y), mix(mix(nvH(i + vec3(0,0,1)), nvH(i + vec3(1,0,1)), f.x), mix(nvH(i + vec3(0,1,1)), nvH(i + vec3(1,1,1)), f.x), f.y), f.z); }`)
+      .replace('#include <color_fragment>', `#include <color_fragment>
+        float nvG = nvR(vLugar * vec3(9., 15., 9.)) * .6 + nvR(vLugar * 31.) * .4;
+        diffuseColor.rgb *= .9 + .18 * nvG;
+        // Sujeira e sombra de contato no pé das paredes: assenta a peça no chão.
+        diffuseColor.rgb *= mix(1., mix(.68, 1., smoothstep(0., .42, vLugar.y)), step(abs(vFace.y), .6));`);
+  };
+  m.customProgramCacheKey = () => 'nv-vida-2';
+  return m;
+}
 export function criarMateriais(): MateriaisDoKit {
+  const tempo = { value: 0 };
   return {
-    solido: new THREE.MeshStandardMaterial({ vertexColors: true, roughness: .86, metalness: 0 }),
+    tempo,
+    solido: comVida(new THREE.MeshStandardMaterial({ vertexColors: true, roughness: .88, metalness: 0 }), tempo),
     luz: new THREE.MeshBasicMaterial({ vertexColors: true, toneMapped: false }),
-    agua: new THREE.MeshStandardMaterial({ vertexColors: true, roughness: .28, metalness: .1, flatShading: true, transparent: true, opacity: .94 }),
+    agua: new THREE.MeshStandardMaterial({ vertexColors: true, roughness: .22, metalness: .15, flatShading: true, transparent: true, opacity: .94 }),
     veu: new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 1, transparent: true, opacity: .5, depthWrite: false }),
   };
 }
@@ -73,30 +110,37 @@ export interface Pessoa {
   cor?: string; calca?: string; pele?: string; rot?: number; esc?: number;
   chapeu?: 'capacete' | 'cartola' | 'turbante' | 'palha' | 'coroa' | 'elmo' | 'mitra' | 'quepe' | 'boina' | 'capuz' | 'cocar' | 'tricornio' | 'lenco';
   mao?: 'lanca' | 'fuzil' | 'enxada' | 'livro' | 'cruz' | 'cartaz' | 'tocha' | 'espada' | 'mala' | 'saco' | 'martelo' | 'bandeira';
-  corMao?: string; tunica?: boolean; sentada?: boolean; braco?: 'alto' | 'baixo';
+  corMao?: string; tunica?: boolean; /** Saia comprida: cor. */ saia?: string; barba?: boolean; sentada?: boolean; braco?: 'alto' | 'baixo';
 }
 
-export class Kit {
+export class KitBase {
   readonly raiz = new THREE.Group();
-  private readonly atualizacoes: Atualizar[] = [];
-  private solido = new Lote();
-  private luminoso = new Lote();
-  private veu = new Lote();
-  private pai: THREE.Object3D = this.raiz;
-  private pilha: THREE.Matrix4[] = [new THREE.Matrix4()];
+  protected readonly atualizacoes: Atualizar[] = [];
+  protected solido = new Lote();
+  protected luminoso = new Lote();
+  protected veu = new Lote();
+  protected pai: THREE.Object3D = this.raiz;
+  protected pilha: THREE.Matrix4[] = [new THREE.Matrix4()];
   private semente = 7;
   private tri = 0;
   /** Ponto de luz quente do ato (fogueira, explosão, lampião). O palco lê daqui. */
   foco: { em: Ponto; forca: number; cor: string } | null = null;
 
-  constructor(private readonly mat: MateriaisDoKit, semente = 7) { this.semente = semente; }
+  constructor(protected readonly mat: MateriaisDoKit, semente = 7) { this.semente = semente; }
 
   /** Sorteio repetível: o cenário sai igual em toda visita. */
   sorte(a = 0, b = 1) {
     this.semente = (this.semente * 16807) % 2147483647;
     return a + (b - a) * ((this.semente - 1) / 2147483646);
   }
-  private get topo() { return this.pilha[this.pilha.length - 1]; }
+  protected balanco: Balanco | null = null;
+  /** Tudo o que `fn` desenha balança a partir do chão: copa, seara, corpo. */
+  protected solto(forca: number, fn: () => void) {
+    const antes = this.balanco; this.balanco = antes ?? { y: this.topo.elements[13], forca, fase: this.sorte(0, 6.28) };
+    try { fn(); } finally { this.balanco = antes; }
+    return this;
+  }
+  protected get topo() { return this.pilha[this.pilha.length - 1]; }
 
   /** Desenha `fn` num lugar da cena, com giro e tamanho próprios. */
   em(pos: Trio, fn: () => void, rot = 0, esc = 1) {
@@ -105,9 +149,9 @@ export class Kit {
     return this;
   }
 
-  private por(geo: THREE.BufferGeometry, hex: string, pos: Trio, rot: Trio = [0, 0, 0], esc: Trio = [1, 1, 1], lote: Lote = this.solido) {
+  protected por(geo: THREE.BufferGeometry, hex: string, pos: Trio, rot: Trio = [0, 0, 0], esc: Trio = [1, 1, 1], lote: Lote = this.solido) {
     _m.compose(_p.set(...pos), _q.setFromEuler(_e.set(...rot)), _s.set(...esc)).premultiply(this.topo);
-    lote.add(geo, _m, hex, lote === this.solido ? this.sorte(-.018, .018) : 0);
+    lote.add(geo, _m, hex, lote === this.solido ? this.sorte(-.025, .025) : 0, this.balanco);
     return this;
   }
 
@@ -149,8 +193,8 @@ export class Kit {
     const g = new THREE.Group(), s = [this.solido, this.luminoso, this.veu] as const, pai = this.pai, pilha = this.pilha;
     // O grupo nasce onde a pilha está; dentro dele a pilha recomeça do zero.
     const base = new THREE.Group(); base.applyMatrix4(this.topo); pai.add(base); base.add(g);
-    this.solido = new Lote(); this.luminoso = new Lote(); this.veu = new Lote(); this.pai = g; this.pilha = [new THREE.Matrix4()];
-    try { fn(); this.fechar(g); } finally { [this.solido, this.luminoso, this.veu] = s; this.pai = pai; this.pilha = pilha; }
+    this.solido = new Lote(); this.luminoso = new Lote(); this.veu = new Lote(); this.pai = g; this.pilha = [new THREE.Matrix4()]; const solto = this.balanco; this.balanco = null;
+    try { fn(); this.fechar(g); } finally { [this.solido, this.luminoso, this.veu] = s; this.pai = pai; this.pilha = pilha; this.balanco = solto; }
     this.atualizacoes.push((t, p) => anima(g, t, p));
     return this;
   }
@@ -222,25 +266,16 @@ export class Kit {
       (g, t) => { g.position.y = -((t * vel) % 6); });
   }
 
-  // ---- Chão. Bloco de terra cortado, como uma maquete.
-  chao(tipo: ChaoDoAto, raio = 7.2) {
-    if (tipo === 'mapa') return this;
-    const topo = { grama: '#8fa863', areia: TINTA.areia, neve: TINTA.neve, lama: '#75624b', cidade: '#b9ad97', mata: '#5d8050', mar: '#c9b184', palco: '#c8a878' }[tipo];
-    if (tipo === 'mar') return this.agua([0, -.05, 0], raio * 2, raio * 2, true);
-    const n = 40, borda = (k: number) => Array.from({ length: n }, (_, i) => {
-      const a = i / n * Math.PI * 2, r = raio * k * (1 + .035 * Math.sin(a * 3 + 1) + .025 * Math.sin(a * 7)); return new THREE.Vector2(Math.cos(a) * r, Math.sin(a) * r);
-    });
-    const camada = (k: number, h: number, y: number, c: string) => { const g = new THREE.ExtrudeGeometry(new THREE.Shape(borda(k)), { depth: h, bevelEnabled: false }); g.rotateX(-Math.PI / 2); this.por(g, c, [0, y, 0]); };
-    camada(1, .22, -.22, topo); camada(.985, .34, -.56, tipo === 'neve' ? '#b9b2a4' : '#a07b52'); camada(.9, .42, -.98, '#7d5d40'); camada(.72, .5, -1.48, '#64492f');
-    return this;
-  }
+  // ---- Água e relevo. O chão do ato mora em `cenario.ts`.
+  /** Rios que cruzam a cena: o terreno se abaixa para eles seguirem até o horizonte. */
+  protected readonly leitos: { x: number; z: number; giro: number; meia: number }[] = [];
   /** Água com ondas; `solta` é a placa inteira do ato, senão um rio ou lago encaixado. */
   agua([x, y, z]: Trio, w: number, d: number, solta = false, c: string = '#4d8ba0', giro = 0) {
-    const s = solta ? 26 : 12, g = new THREE.PlaneGeometry(w, d, s, solta ? s : 8); g.rotateX(-Math.PI / 2);
+    if (!solta && this.pilha.length === 1 && Math.max(w, d) >= 11) { this.leitos.push({ x, z, giro: w >= d ? giro : giro + Math.PI / 2, meia: Math.min(w, d) / 2 }); if (w >= d) w = 64; else d = 64; }
+    const s = solta ? 44 : 12, g = new THREE.PlaneGeometry(w, d, w > 60 && !solta ? 60 : s, solta ? s : d > 60 ? 60 : 8); g.rotateX(-Math.PI / 2);
     if (solta) { // recorta em disco: a placa quadrada aparecia como tabuleiro
       const a = g.attributes.position as THREE.BufferAttribute;
       for (let i = 0; i < a.count; i++) { const px = a.getX(i) / (w / 2), pz = a.getZ(i) / (d / 2); a.setX(i, px * Math.sqrt(1 - pz * pz / 2) * w / 2); a.setZ(i, pz * Math.sqrt(1 - px * px / 2) * d / 2); }
-      this.cilindro('#3a6c80', [x, y - 1.05, z], w * .42, .85, w * .497, 40);
     }
     const base = (g.attributes.position.array as Float32Array).slice(), cores = new Float32Array(base.length);
     for (let i = 0; i < base.length; i += 3) { cor.set(c).offsetHSL(0, 0, .035 * Math.sin(base[i] * 2.1 + base[i + 2] * 1.3)); cores[i] = cor.r; cores[i + 1] = cor.g; cores[i + 2] = cor.b; }
@@ -259,19 +294,19 @@ export class Kit {
   montanha([x, y, z]: Trio, r = 1.6, h = 2.4, neve = true, c = '#8c8172') { this.cone(c, [x, y, z], r, h, 7, this.sorte(0, 2)); if (neve) this.cone('#f4f4f0', [x, y + h * .66, z], r * .355, h * .35, 7, 0); return this; }
 
   // ---- Natureza
-  arvore([x, y, z]: Trio, e = 1, c: string = TINTA.folha) { return this.em([x, y, z], () => { this.cilindro(TINTA.tronco, [0, 0, 0], .07, .5, .05, 5); this.esfera(c, [0, .8, 0], .42); this.esfera(c, [.22, .62, .1], .28); }, this.sorte(0, 6), e); }
-  pinheiro([x, y, z]: Trio, e = 1, neve = false) { return this.em([x, y, z], () => { this.cilindro(TINTA.tronco, [0, 0, 0], .06, .3, .05, 5); this.cone('#3f6447', [0, .25, 0], .42, .6, 7); this.cone(neve ? '#e6ecea' : '#486f4e', [0, .6, 0], .32, .6, 7); }, this.sorte(0, 6), e); }
-  palmeira([x, y, z]: Trio, e = 1) { return this.em([x, y, z], () => { this.viga('#8a6844', [0, 0, 0], [.14, 1.3, 0], .06, 5, .04); for (let i = 0; i < 7; i++) { const a = i / 7 * Math.PI * 2; this.viga('#5c8a48', [.14, 1.3, 0], [.14 + Math.cos(a) * .55, 1.18, Math.sin(a) * .55], .07, 4, .01); } }, this.sorte(0, 6), e); }
+  arvore([x, y, z]: Trio, e = 1, c: string = TINTA.folha) { return this.em([x, y, z], () => this.solto(.05, () => { this.cilindro(TINTA.tronco, [0, 0, 0], .08, .6, .05, 6); this.viga(TINTA.tronco, [0, .4, 0], [.2, .7, .08], .03, 4, .02); this.esfera(c, [0, .88, 0], .4); this.esfera(c, [.25, .7, .1], .27); this.esfera(c, [-.22, .74, -.08], .28); this.esfera(c, [.03, 1.14, -.04], .24); }), this.sorte(0, 6), e); }
+  pinheiro([x, y, z]: Trio, e = 1, neve = false) { return this.em([x, y, z], () => this.solto(.03, () => { this.cilindro(TINTA.tronco, [0, 0, 0], .06, .3, .05, 5); this.cone('#37583f', [0, .22, 0], .46, .52, 8); this.cone(neve ? '#dfe7e6' : '#3f6447', [0, .5, 0], .37, .5, 8); this.cone(neve ? '#eef3f2' : '#4a7350', [0, .8, 0], .26, .48, 8); }), this.sorte(0, 6), e); }
+  palmeira([x, y, z]: Trio, e = 1) { return this.em([x, y, z], () => this.solto(.05, () => { this.viga('#8a6844', [0, 0, 0], [.05, .5, 0], .07, 6, .055); this.viga('#80603e', [.05, .5, 0], [.16, 1.35, 0], .055, 6, .04); for (let i = 0; i < 9; i++) { const a = i / 9 * Math.PI * 2, c = Math.cos(a), d = Math.sin(a); this.viga(i % 2 ? '#5c8a48' : '#4d7a40', [.16, 1.35, 0], [.16 + c * .34, 1.44, d * .34], .045, 4, .06); this.viga(i % 2 ? '#5c8a48' : '#4d7a40', [.16 + c * .34, 1.44, d * .34], [.16 + c * .68, 1.14, d * .68], .06, 4, .008); } for (const a of [0, 2, 4]) this.esfera('#6b4a2c', [.16 + Math.cos(a) * .07, 1.28, Math.sin(a) * .07], .05, [1, 1, 1], 0); }), this.sorte(0, 6), e); }
   bosque(n: number, [x, z]: readonly [number, number], r: number, tipo: 'arvore' | 'pinheiro' | 'palmeira' = 'arvore') { for (let i = 0; i < n; i++) { const a = this.sorte(0, 6.28), d = Math.sqrt(this.sorte()) * r; this[tipo]([x + Math.cos(a) * d, 0, z + Math.sin(a) * d], this.sorte(.75, 1.25)); } return this; }
   /** Fileiras de plantação: trigo, cana, café, algodão. */
   lavoura(tipo: 'trigo' | 'cana' | 'cafe' | 'algodao' | 'soja', [x, z]: readonly [number, number], colunas: number, linhas: number, passo = .34) {
     const c = { trigo: '#d9b24f', cana: '#7fa04a', cafe: '#3f6a3d', algodao: '#6d8b52', soja: '#86a548' }[tipo];
     for (let i = 0; i < colunas; i++) for (let j = 0; j < linhas; j++) {
       const px = x + (i - (colunas - 1) / 2) * passo, pz = z + (j - (linhas - 1) / 2) * passo;
-      if (tipo === 'cafe') { this.esfera(c, [px, .14, pz], .15, [1, 1.15, 1], 0); this.esfera('#a8332c', [px + .09, .2, pz + .09], .035, [1, 1, 1], 0); }
+      this.solto(.12, () => { if (tipo === 'cafe') { this.esfera(c, [px, .14, pz], .15, [1, 1.15, 1], 0); this.esfera('#a8332c', [px + .09, .2, pz + .09], .035, [1, 1, 1], 0); }
       else if (tipo === 'algodao') { this.esfera(c, [px, .1, pz], .1, [1, 1, 1], 0); this.esfera('#fbf7ee', [px, .22, pz], .07, [1, 1, 1], 0); }
       else if (tipo === 'soja') this.esfera(c, [px, .07, pz], .11, [1, .9, 1], 0);
-      else this.cone(c, [px, 0, pz], .06, (tipo === 'cana' ? .62 : .32) * this.sorte(.85, 1.15), 4);
+      else this.cone(c, [px, 0, pz], .06, (tipo === 'cana' ? .62 : .32) * this.sorte(.85, 1.15), 4); });
     }
     return this;
   }
@@ -280,11 +315,16 @@ export class Kit {
   // ---- Gente
   pessoa([x, y, z]: Trio, o: Pessoa = {}) {
     const roupa = o.cor ?? TINTA.vinho, pele = o.pele ?? PELE[Math.floor(this.sorte(0, 3.99))], calca = o.calca ?? '#4b4038';
-    return this.em([x, y, z], () => {
+    const cabelo = ['#2b211b', '#4a3322', '#1d1816', '#6b4a2e'][Math.floor(this.sorte(0, 3.99))];
+    return this.em([x, y, z], () => this.solto(.045, () => {
       const b = o.sentada ? -.14 : 0;
-      if (o.tunica) this.cilindro(roupa, [0, 0, 0], .15, .46, .09, 7);
-      else { if (!o.sentada) { this.bloco(calca, [-.05, 0, 0], [.07, .22, .08]); this.bloco(calca, [.05, 0, 0], [.07, .22, .08]); } else { this.bloco(calca, [0, .1, .1], [.17, .07, .22]); } this.cilindro(roupa, [0, .2 + b, 0], .11, .27, .085, 7); }
-      this.esfera(pele, [0, .56 + b, 0], .09);
+      if (o.tunica) { this.cilindro(roupa, [0, .02, 0], .15, .45, .085, 9); this.cilindro(calca, [0, .27, 0], .118, .03, .115, 9); }
+      else if (o.saia) { this.cilindro(o.saia, [0, .01, 0], .17, .26, .08, 9); this.cilindro(roupa, [0, .26, 0], .085, .21, .08, 8); }
+      else { if (!o.sentada) { this.bloco(calca, [-.05, 0, 0], [.07, .22, .08]); this.bloco(calca, [.05, 0, 0], [.07, .22, .08]); for (const q of [-.05, .05]) this.bloco('#2e2520', [q, 0, .025], [.075, .04, .13]); } else { this.bloco(calca, [0, .1, .1], [.17, .07, .22]); } this.cilindro(roupa, [0, .2 + b, 0], .11, .27, .085, 8); this.cilindro('#2e2520', [0, .22 + b, 0], .112, .025, .11, 8); }
+      this.cilindro(pele, [0, .44 + b, 0], .035, .07, .035, 6); this.esfera(pele, [0, .56 + b, 0], .09); this.esfera(pele, [0, .55 + b, .088], .016, [1, 1.2, 1], 0);
+      for (const q of [-.033, .033]) this.bloco('#221a16', [q, .565 + b, .08], [.014, .018, .012]);
+      if (o.chapeu !== 'capuz' && o.chapeu !== 'lenco') this.esfera(cabelo, [0, .582 + b, -.018], .093, [1, .92, 1]);
+      if (o.barba) this.esfera(cabelo, [0, .5 + b, .045], .055, [1, 1.1, .8], 0);
       const alto = o.braco === 'alto' || o.mao === 'cartaz' || o.mao === 'tocha' || o.mao === 'cruz';
       this.viga(roupa, [-.1, .42 + b, 0], [-.17, .25 + b, .04], .03);
       const m: Trio = alto ? [.18, .62 + b, .06] : [.17, .29 + b, .08];
@@ -319,7 +359,7 @@ export class Kit {
         case 'saco': this.esfera('#c9b38a', [0, .5 + b, -.15], .13, [1, 1.2, .9]); break;
         case 'martelo': this.viga(TINTA.madeiraClara, m, [m[0], m[1] + .2, m[2]], .014); this.bloco(TINTA.ferro, [m[0], m[1] + .18, m[2]], [.12, .05, .05]); break;
       }
-    }, o.rot ?? 0, o.esc ?? 1);
+    }), o.rot ?? 0, o.esc ?? 1);
   }
   /** Gente espalhada; cada um olha para `olhar`, se houver. */
   multidao(n: number, [x, z]: readonly [number, number], [lx, lz]: readonly [number, number], o: Pessoa & { cores?: readonly string[]; olhar?: readonly [number, number] } = {}) {
@@ -342,9 +382,11 @@ export class Kit {
   casa([x, y, z]: Trio, o: { rot?: number; esc?: number; parede?: string; teto?: string; luz?: boolean; w?: number; h?: number } = {}) {
     const w = o.w ?? .8, h = o.h ?? .5;
     return this.em([x, y, z], () => {
-      this.bloco(o.parede ?? TINTA.reboco, [0, 0, 0], [w, h, .6]); this.telhado(o.teto ?? TINTA.telha, [0, h, 0], w + .14, .34, .78);
-      this.bloco(TINTA.madeira, [0, 0, .3], [.14, .28, .03]);
-      if (o.luz) { this.janela([-w * .3, h * .45, .31]); this.janela([w * .3, h * .45, .31]); } else { this.bloco('#6d5d4d', [-w * .3, h * .45, .3], [.12, .15, .02]); this.bloco('#6d5d4d', [w * .3, h * .45, .3], [.12, .15, .02]); }
+      const pa = o.parede ?? TINTA.reboco, te = o.teto ?? TINTA.telha;
+      this.bloco('#8d8371', [0, 0, 0], [w + .05, .06, .65]); this.bloco(pa, [0, 0, 0], [w, h, .6]); this.telhado(pa, [0, h, 0], w, .3, .6); this.telhado(te, [0, h + .03, 0], w + .16, .34, .8);
+      for (const s of [-1, 1]) for (let i = 0; i < 3; i++) this.bloco(te, [0, h + .02 + i * .1, s * (.4 - i * .115)], [w + .18, .03, .05]);
+      this.bloco('#8a5a48', [w * .28, h + .1, -.12], [.11, .38, .11]); this.bloco(TINTA.madeira, [0, 0, .3], [.15, .3, .03]); this.bloco('#5a3c26', [0, .3, .305], [.2, .03, .04]);
+      for (const s of [-1, 1]) { const jx = s * w * .31, jy = h * .4; if (o.luz) this.janela([jx, jy, .31]); else this.bloco('#54616a', [jx, jy, .3], [.12, .15, .02]); this.bloco('#5a3c26', [jx, jy - .02, .31], [.18, .02, .04]); for (const q of [-.09, .09]) this.bloco(te, [jx + q, jy, .31], [.045, .16, .02]); }
     }, o.rot ?? 0, o.esc ?? 1);
   }
   casario(n: number, [x, z]: readonly [number, number], r: number, o: { parede?: string; teto?: string; luz?: boolean; esc?: number } = {}) { for (let i = 0; i < n; i++) { const a = i / n * 6.28 + this.sorte(0, .5), d = r * (.45 + .55 * (i % 3) / 2); this.casa([x + Math.cos(a) * d, 0, z + Math.sin(a) * d], { ...o, rot: this.sorte(-.5, .5), esc: (o.esc ?? 1) * this.sorte(.8, 1.1) }); } return this; }
@@ -353,6 +395,8 @@ export class Kit {
     return this.em([x, y, z], () => {
       this.bloco(o.cor ?? '#c7bba4', [0, 0, 0], [w, h, d]); this.bloco('#8d8371', [0, h, 0], [w + .06, .06, d + .06]);
       const nx = Math.max(2, Math.floor(w / .24)), ny = Math.max(2, Math.floor(h / .32));
+      // Fundo e lateral: a câmera dá a volta e um bloco cego denuncia a maquete.
+      for (let j = 0; j < ny; j++) { const y1 = .14 + j * (h - .1) / ny; this.bloco('#5f6468', [0, y1, -d / 2 - .005], [w * .78, .13, .02]); for (const s of [-1, 1]) this.bloco(o.luz && this.sorte() > .6 ? '#e8c77a' : '#5f6468', [s * (w / 2 + .005), y1, 0], [.02, .13, d * .66]); }
       for (let i = 0; i < nx; i++) for (let j = 0; j < ny; j++) { const p: Trio = [(i - (nx - 1) / 2) * w / nx, .14 + j * (h - .1) / ny, d / 2 + .005]; if (o.luz && this.sorte() > .4) this.janela(p, .1, .15); else this.bloco('#5f6468', p, [.1, .15, .02]); }
     }, o.rot ?? 0);
   }
@@ -513,16 +557,18 @@ export class Kit {
    * regiões, não para afirmar limites de outra época. Quando um ato pinta
    * países, o rótulo dele diz a que se refere.
    */
+  protected medidaDoMapa: [number, number] | null = null;
   mapa(o: { oeste: number; leste: number; sul: number; norte: number; largura?: number; terra?: string; destaque?: readonly { paises: readonly string[]; cor: string; alto?: number }[] }) {
     const L = o.largura ?? 12, cosm = Math.cos((o.sul + o.norte) / 2 * grau), gx = o.leste - o.oeste, gz = o.norte - o.sul;
     const fx = L / gx, fz = fx / Math.max(.45, cosm); this.recorte = { o: o.oeste, s: o.norte, fx, fz, cx: L / 2, cz: gz * fz / 2 };
-    this.bloco('#6f4d32', [0, -.42, 0], [L + .7, .3, gz * fz + .7]); this.bloco('#3f7488', [0, -.13, 0], [L + .3, .13, gz * fz + .3]);
+    this.medidaDoMapa = [L, gz * fz]; this.bloco('#6f4d32', [0, -.42, 0], [L + .7, .3, gz * fz + .7]); this.bloco('#3f7488', [0, -.13, 0], [L + .3, .13, gz * fz + .3]);
     const dados = mundo as Record<string, number[][]>;
     const onde = new Map<string, { cor: string; alto?: number }>(); for (const d of o.destaque ?? []) for (const p of d.paises) { if (!dados[p]) throw new Error(`País fora do mapa: ${p}`); onde.set(p, d); }
     for (const [nome, aneis] of Object.entries(dados)) {
       const d = onde.get(nome);
       for (const anel of aneis) {
         const pts: [number, number][] = []; for (let i = 0; i < anel.length; i += 2) pts.push([anel[i], anel[i + 1]]);
+        if (pts.some(([a], i) => i > 0 && Math.abs(a - pts[i - 1][0]) > 180)) continue; // Fiji cruza o antimeridiano e virava uma faixa atravessando o mapa.
         const corte = recortar(pts, o.oeste, o.leste, o.sul, o.norte); if (corte.length < 3) continue;
         const g = new THREE.ExtrudeGeometry(new THREE.Shape(corte.map(([a, b]) => { const [x, , z] = this.geo(a, b); return new THREE.Vector2(x, -z); })), { depth: d ? d.alto ?? .22 : .1, bevelEnabled: false });
         g.rotateX(-Math.PI / 2); this.por(g, d?.cor ?? o.terra ?? '#d6c39a', [0, 0, 0]);

@@ -1,8 +1,13 @@
-import type { Kit } from './kit';
+import type { Kit } from './cenario';
 
 /** Hora e clima do ato. Muda céu, neblina, luz e cor da cena. */
 export type LuzDoAto = 'dia' | 'tarde' | 'noite' | 'guerra' | 'inverno';
-export type ChaoDoAto = 'grama' | 'areia' | 'neve' | 'lama' | 'cidade' | 'mata' | 'mar' | 'palco' | 'mapa';
+export type ChaoDoAto = 'grama' | 'areia' | 'neve' | 'lama' | 'cidade' | 'mata' | 'mar' | 'palco' | 'mapa' | 'pedra';
+/** O que se vê além da ação. Em `palco`, é a sala em volta. */
+export type FundoDoAto = 'colinas' | 'campos' | 'dunas' | 'montanhas' | 'serra' | 'sertao' | 'andes' | 'floresta' | 'devastado' | 'casario' | 'metropole' | 'fabricas' | 'antiga' | 'mar' | 'costa' | 'nada' | 'gabinete' | 'palacio' | 'nave' | 'moderno' | 'pedra';
+export type SomDoAto = 'vento' | 'mar' | 'passaros' | 'grilos' | 'multidao' | 'fogo' | 'artilharia' | 'chuva' | 'sino' | 'maquinas' | 'trem' | 'tambor' | 'mata';
+/** Um ponto da cena que a câmera visita e que se toca para saber mais. */
+export interface Detalhe { t: string; em: Ponto; /** O que olhar ali e o que aquilo significa no capítulo. */ nota: string; /** Distância da câmera no plano fechado. */ d?: number }
 export type Ponto = readonly [number, number, number];
 
 /** Um lugar e um momento da história, montado como cenário em miniatura. */
@@ -18,10 +23,13 @@ export interface Ato {
   gancho: string;
   luz: LuzDoAto;
   chao: ChaoDoAto;
+  fundo?: FundoDoAto;
+  /** Sons do lugar; sem isto, saem do chão e da luz. */
+  som?: readonly SomDoAto[];
   /** `ang` em graus, 0 olhando de frente (sul); `alt` é a elevação em graus. */
   camera?: { ang?: number; alt?: number; dist?: number; alvo?: Ponto };
   /** Nomes na cena. No máximo quatro: acima disso eles disputam o espaço. */
-  rotulos?: readonly { t: string; em: Ponto }[];
+  rotulos?: readonly Detalhe[];
   cena: (k: Kit) => void;
 }
 

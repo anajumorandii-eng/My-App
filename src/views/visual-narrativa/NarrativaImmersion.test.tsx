@@ -1,9 +1,9 @@
 import { act, cleanup, fireEvent, render, screen } from '@testing-library/react';
 import { afterEach, beforeEach, expect, it, vi } from 'vitest';
 
-const irPara = vi.fn(), destruir = vi.fn();
+const irPara = vi.fn(), focar = vi.fn(), destruir = vi.fn();
 let falha = false;
-vi.mock('./palco', () => ({ criarPalco: () => { if (falha) throw new Error('sem WebGL'); return { irPara, destruir, configurar: vi.fn(), girar: vi.fn(), aproximar: vi.fn() }; } }));
+vi.mock('./palco', () => ({ criarPalco: () => { if (falha) throw new Error('sem WebGL'); return { irPara, destruir, configurar: vi.fn(), girar: vi.fn(), focar, aproximar: vi.fn() }; } }));
 import { NarrativaImmersion, tempoDeLeitura } from './NarrativaImmersion';
 import { guerraFria } from './narrativas/mundoContemporaneo';
 
