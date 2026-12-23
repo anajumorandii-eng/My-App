@@ -151,7 +151,7 @@ export function criarMateriais(): MateriaisDoKit {
 
 export interface Pessoa {
   cor?: string; calca?: string; pele?: string; rot?: number; esc?: number;
-  /** A cavalo. */ montado?: boolean; /** Andando. */ andando?: boolean; cabelo?: 'longo'; descalco?: boolean; farda?: boolean;
+  /** A cavalo. */ montado?: boolean; /** Andando. */ andando?: boolean; cabelo?: 'longo'; descalco?: boolean; farda?: boolean; /** Uma cor só, do pé ao cabelo. */ estatua?: boolean;
   chapeu?: 'capacete' | 'cartola' | 'turbante' | 'palha' | 'coroa' | 'elmo' | 'mitra' | 'quepe' | 'boina' | 'capuz' | 'cocar' | 'tricornio' | 'lenco';
   mao?: 'lanca' | 'fuzil' | 'enxada' | 'livro' | 'cruz' | 'cartaz' | 'tocha' | 'espada' | 'mala' | 'saco' | 'martelo' | 'bandeira';
   corMao?: string; tunica?: boolean; /** Saia comprida: cor. */ saia?: string; barba?: boolean; sentada?: boolean; braco?: 'alto' | 'baixo';
@@ -470,8 +470,8 @@ export class KitBase {
   pessoa([x, y, z]: Trio, o: Pessoa = {}) {
     const roupa = o.cor ?? TINTA.vinho, pele = o.pele ?? PELE[Math.floor(this.sorte(0, 3.99))], calca = o.calca ?? '#4b4038', quem = this.sorte();
     const cabelo = o.pele === '#e0b08a' && quem > .6 ? ['#6b4a2e', '#8a6a45', '#a39b90'][Math.floor(quem * 29) % 3] : ['#1b1512', '#2b1f18', '#14110f', '#3a291d', '#57504a'][Math.floor(quem * 47) % 5];
-    // Estátua: uma cor só, do pé ao cabelo.
-    const estatua = o.pele !== undefined && o.pele === o.cor && o.calca === o.cor, metal = estatua && PELA_COR.get(roupa) === FEITO.metal;
+    // Estátua é marcada, nunca deduzida pela cor: gente de torso nu também tem uma cor só.
+    const estatua = o.estatua === true, metal = estatua && PELA_COR.get(roupa) === FEITO.metal;
     const perna = o.montado ? 'montado' : o.sentada ? 'sentado' : o.andando ? 'passo' : 'parado', alto = o.braco === 'alto' || o.mao === 'cartaz' || o.mao === 'tocha' || o.mao === 'cruz' || o.mao === 'bandeira';
     const segura = o.mao !== undefined && o.mao !== 'mala' && o.mao !== 'saco', traje = o.sentada || o.montado ? 'calca' : o.tunica ? 'tunica' : o.saia ? 'saia' : 'calca';
     const braco = perna === 'montado' ? (alto ? 'alto' : 'frente') : perna === 'sentado' ? 'frente' : alto && perna !== 'passo' ? 'alto' : segura || (o.braco !== 'baixo' && quem > .8) ? 'frente' : 'baixo';
@@ -486,7 +486,7 @@ export class KitBase {
         case PARTE.labio: c.set(pele).lerp(cor.set('#8a3a30'), .3); break;
         case PARTE.cabelo: c.set(cabelo); break;
         case PARTE.roupa: c.set(roupa); feito = nua ? FEITO.pele : FEITO.pano; break;
-        case PARTE.calca: c.set(o.saia ?? calca); feito = FEITO.pano; break;
+        case PARTE.calca: c.set(o.saia ?? calca); feito = nua && calca === pele ? FEITO.pele : FEITO.pano; break;
         case PARTE.gola: c.set(nua ? pele : o.farda ? roupa : '#ddd2ba'); feito = nua ? FEITO.pele : FEITO.pano; break;
         case PARTE.cinto: c.set('#4a3020'); break;
         case PARTE.sapato: c.set(nua || o.descalco ? pele : '#2a211b'); break;
@@ -497,6 +497,7 @@ export class KitBase {
     };
     return this.em([x, y, z], () => this.solto(.03, () => {
       const b = o.montado ? -.31 : o.sentada ? -.152 : 0;
+      if (nua && calca === pele && perna !== 'sentado' && perna !== 'montado') this.com('palha', () => this.cilindro('#a8834c', [0, .235, .004], .088, .1, .066, 12));
       _m.compose(_p.set(0, b, 0), _q.identity(), _s.set(H, H, H)).premultiply(this.topo);
       const pecas = [corpo, molde(`cabeca-${rosto}`, simples), o.chapeu === 'capuz' || o.chapeu === 'lenco' || o.chapeu === 'turbante' ? undefined : molde(`cabelo-${rosto}-${fio}`, simples), o.barba && rosto !== 'm' ? molde(`barba-${rosto}`, simples) : undefined];
       for (const g of pecas) if (g) this.solido.corpo(g, _m, tom, this.balanco);
@@ -672,7 +673,7 @@ export class KitBase {
   trono([x, y, z]: Trio, rot = 0, esc = 1, c = '#8c2f3b') { return this.em([x, y, z], () => { this.bloco('#b9a98a', [0, 0, 0], [1.3, .12, 1.1]); this.bloco(TINTA.ouro, [0, .12, 0], [.56, .3, .5]); this.bloco(c, [0, .42, .02], [.44, .05, .42]); this.bloco(TINTA.ouro, [0, .12, -.24], [.6, 1.25, .08]); this.bloco(c, [0, .5, -.19], [.42, .72, .03]); for (const s of [-.27, .27]) { this.bloco(TINTA.ouro, [s, .4, .02], [.06, .22, .44]); this.esfera(TINTA.ouro, [s, 1.42, -.24], .07); } }, rot, esc); }
   livro([x, y, z]: Trio, esc = 1, c = '#7a2b33', rot = 0) { return this.em([x, y, z], () => { for (const s of [-1, 1]) { this.bloco(c, [s * .62, .05, 0], [1.24, .05, 1.7], [0, 0, s * .1]); this.bloco(TINTA.papel, [s * .58, .1, 0], [1.12, .12, 1.56], [0, 0, s * .1]); for (let i = 0; i < 7; i++) this.bloco('#a08f74', [s * .58, .225, -.55 + i * .18], [.82 - (i % 3) * .12, .006, .035], [0, 0, s * .1]); } }, rot, esc); }
   prensa([x, y, z]: Trio, esc = 1) { return this.em([x, y, z], () => { for (const s of [-.45, .45]) this.bloco(TINTA.madeira, [s, 0, 0], [.14, 1.7, .22]); this.bloco(TINTA.madeira, [0, 1.6, 0], [1.2, .16, .28]); this.bloco(TINTA.madeiraClara, [0, .5, .1], [.8, .1, 1.3]); this.bloco(TINTA.papel, [0, .6, .35], [.5, .02, .6]); this.vivo(() => { this.cilindro(TINTA.ferro, [0, .12, 0], .07, .8); this.bloco('#4c3524', [0, 0, 0], [.6, .12, .6]); this.viga(TINTA.madeiraClara, [0, .5, 0], [.8, .5, .3], .03); }, (g, t) => { g.position.set(0, .7 + .16 * Math.abs(Math.sin(t * 1.3)), .1); }); }, 0, esc); }
-  estatua([x, y, z]: Trio, c = '#8c9a8c', esc = 1.6, o: Pessoa = {}) { this.bloco('#a79c88', [x, y, z], [.7 * esc / 1.6, .55, .7 * esc / 1.6]); return this.pessoa([x, y + .55, z], { cor: c, calca: c, pele: c, esc, ...o }); }
+  estatua([x, y, z]: Trio, c = '#8c9a8c', esc = 1.6, o: Pessoa = {}) { this.bloco('#a79c88', [x, y, z], [.7 * esc / 1.6, .55, .7 * esc / 1.6]); return this.pessoa([x, y + .55, z], { estatua: true, cor: c, calca: c, pele: c, esc, ...o }); }
   moedas([x, y, z]: Trio, n = 6, c: string = TINTA.ouro, r = .16) { for (let i = 0; i < n; i++) this.cilindro(c, [x + this.sorte(-.015, .015), y + i * .055, z + this.sorte(-.015, .015)], r, .045, r, 12); return this; }
   caixas(n: number, [x, z]: readonly [number, number], r = .6, c: string = TINTA.madeiraClara) { for (let i = 0; i < n; i++) { const s = this.sorte(.22, .36); this.bloco(c, [x + this.sorte(-r, r), i % 4 === 3 ? .3 : 0, z + this.sorte(-r, r)], [s, s, s], [0, this.sorte(-.5, .5), 0]); } return this; }
   barris(n: number, [x, z]: readonly [number, number], r = .5) { for (let i = 0; i < n; i++) { const p: Trio = [x + this.sorte(-r, r), 0, z + this.sorte(-r, r)]; this.cilindro(TINTA.madeira, p, .13, .34, .13, 9); this.cilindro(TINTA.ferro, [p[0], .08, p[2]], .137, .03, .137, 9); this.cilindro(TINTA.ferro, [p[0], .24, p[2]], .137, .03, .137, 9); } return this; }

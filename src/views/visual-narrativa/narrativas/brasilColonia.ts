@@ -127,7 +127,7 @@ export const montagem: Narrativa = {
     },
     {
       trilho: 'Trabalho forçado', quando: 'Séculos XVI a XIX', onde: 'Porto do Atlântico', titulo: ['Gente tratada', 'como carga'], luz: 'guerra', chao: 'areia', fundo: 'costa', som: ['mar', 'vento'],
-      texto: 'Primeiro, a escravização indígena: fugas, mortes por doença e a oposição dos jesuítas limitam o avanço. Depois, em escala muito maior, o tráfico atlântico arranca africanos de suas terras e os vende aqui. O tráfico também dava lucro a comerciantes e à Coroa. O engenho funciona sobre essa violência.',
+      texto: 'A escravização indígena e a africana convivem. No Nordeste do açúcar, o tráfico atlântico traz cada vez mais africanos, arrancados de suas terras e vendidos aqui. Em São Vicente, o cativeiro indígena segue intenso no século XVII, apesar das fugas, revoltas e epidemias. O tráfico também dava lucro a comerciantes e à Coroa. O engenho funciona sobre essa violência.',
       gancho: 'E a Igreja, onde entra nesse projeto?', camera: { ang: -14, alt: 22, dist: 16 },
       rotulos: [{ t: 'Navio do tráfico', em: [2.6, 2.5, 3.6], nota: 'A travessia, em porões superlotados, matava parte das pessoas embarcadas. Era um negócio organizado e lucrativo.' }, { t: 'Desembarque', em: [0, 1.2, 1.2], nota: 'Separadas de família, língua e nome, as pessoas eram vendidas. Ainda assim, resistiam desde a chegada.' }, { t: 'Quem lucra', em: [-3.6, 1.6, .2], nota: 'Comerciantes e Coroa ganham com o próprio tráfico, e não só com o açúcar que ele ajuda a produzir.' }],
       cena: k => {
