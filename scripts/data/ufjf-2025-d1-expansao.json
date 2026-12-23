@@ -1,0 +1,967 @@
+[
+ {
+  "number": 1,
+  "topicId": "por_texto",
+  "subject": "Português",
+  "chapter": "Gêneros Narrativos e Níveis de Compreensão",
+  "title": "O caminho do argumento na crônica",
+  "concept": "Uma narrativa também argumenta: a ordem dos fatos conduz o leitor a uma conclusão. Para achar o percurso, resuma cada bloco do texto em poucas palavras.",
+  "steps": [
+   "Blocos: entrega na chuva; promessas da empresa; burocracia do cadastro; dias de trabalho.",
+   "Confira se cada alternativa mantém essa ordem e o tom crítico até o fim.",
+   "O texto abre com o relato de uma entrega, expõe o discurso da empresa, critica o labirinto burocrático e mostra dias que desmentem a promessa de liberdade.",
+   "A atribui os casos a outros entregadores, mas o autor viveu tudo. B fala em dificuldade superada. C diz que a experiência confirma as vantagens. E afirma que ele não se tornou entregador.",
+   "Alternativa D."
+  ],
+  "trap": "Ler só o começo de cada alternativa, que costuma estar certo. O erro delas está na última parte.",
+  "retrieval": [
+   "Que promessas da empresa a narrativa desmente?",
+   "Quem viveu os fatos contados?"
+  ],
+  "transfer": "Exercício autoral: em que ordem você contaria uma viagem de ônibus para criticar o transporte da cidade?",
+  "criteria": [
+   "Um episódio concreto, a promessa do serviço e os fatos que a desmentem.",
+   "A ordem serve à crítica, e não só à cronologia."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "descrição da empresa de aplicativos, bem como de seus argumentos para angariar novos funcionários, seguido do processo de como se cadastrar e iniciar o trabalho; término com exemplificação de casos práticos do dia a dia de acordo com o que ouviu de outros entregadores a serviço."
+   },
+   {
+    "id": "b",
+    "text": "dissertação dos argumentos da empresa que justificam se tornar um entregador por aplicativo; seguida da contra-argumentação a partir de exemplos práticos do dia a dia de um rappintendero; finalização com relatos que comprovam que a dificuldade inicial foi superada devido à experiência com entregas."
+   },
+   {
+    "id": "c",
+    "text": "narração de fatos que passou como rappintendero; descrição da empresa e dos motivos para se tornar um entregador por aplicativo; exemplificação do dia a dia de trabalho para essa empresa, a qual confirma as vantagens apresentadas de se tornar um funcionário dela apresentadas no início do texto."
+   },
+   {
+    "id": "d",
+    "text": "relato de um dia de trabalho como entregador de aplicativo; exposição dos argumentos da empresa para alcançar novos funcionários, bem como do processo para iniciar esse serviço, criticando a burocracia; exemplificações do dia a dia como rappintendero, as quais desconstroem os argumentos da empresa."
+   },
+   {
+    "id": "e",
+    "text": "relato do dia a dia de um entregador de aplicativo; descrição da empresa e das vantagens de ser um funcionário dela; narração de eventos que entregadores passaram nas ruas da Argentina; e finalização indicando que, diante da burocracia, não se tornará um rappintendero."
+   }
+  ],
+  "pages": [
+   3,
+   4
+  ],
+  "statement": "Texto I (trechos)\nEmiliano Gullo foi trabalhar no Rappi por dez dias: ganhava 2300 pesos. Da ansiedade das primeiras ordens ao ódio a um emprego que paga mal e que mostra o pior do capitalismo: a exploração com cara boa. Entre GPS e algoritmos, uma crônica em primeira pessoa da aplicação mais selvagem da economia de plataformas.\n\nEspero que você seja pego por um feroz. Esperançosamente. Esperançosamente. Esperançosamente. Repito o desejo silencioso como um mantra de suportar a chuva e a raiva enquanto vejo como o cliente da rua Boulogne Sur Mer retorna ao elevador com seu nhoque estilo bolonhesa. Volta rápido e seco. Dou um passo em direção à calçada e fico encharcado de novo. As gotas chocalham muito na minha jaqueta de borracha. Ainda não tenho o piloto laranja. Isso vai acontecer em poucos dias, quando eu cumprir os 15 pedidos entregues. Agora fecho a caixa-mochila de telgopor e o último suspiro quente que a massa deixou antes de sair escapa. Quente e pontual. Em algumas semanas, o Rappi vai me pagar 50 pesos por essa remessa. O cliente não me deixou um centavo na ponta. No Rappi não há tempo para fúria. Ou sim: na bicicleta. [...] Antes da chuva, diante das ordens e das pedaladas frenéticas, as promessas de um emprego livre, sem patrões ou horários, de ganhos imediatos, me levam a um escritório [...]\n\nHoje já são mais de 12 mil sem assistência social, sem ART, nem férias, nem seguro, nem benefícios de qualquer natureza. [...] O diretor-presidente local da Rappi, Matías Casoy, diz que os rappintenderos não são trabalhadores formais, mas “microempreendedores porque têm seu tempo”. [...]\n\nAs conversas na porta de Castillo giram em torno do labirinto burocrático. O segundo passo é a monotaxa. O Rappi dá 15 dias para que eles apresentem. Durante esse tempo, você pode trabalhar e acumular dinheiro para pedidos. Mas se o trabalhador não conseguir, a empresa bloqueia o usuário e não pode recolher seus ganhos. [...]\n\nViviana projeta um powerpoint. Ela promete que não pedalaremos mais do que 3 quilômetros, explica o comportamento do bom rappitendero, nos mostra os possíveis ganhos e, acima de tudo, vai nos empolgar com os principais benefícios. Trabalhar sem patrões, o número de horas que queremos e, como se não bastasse, temos os “benefícios de ser monotributista”. [...]\n\nA única oportunidade em que o véu da falsa liberdade será transparente será quando Viviana falar da “taxa de aceitabilidade”. Assim que o pedido aparecer no aplicativo SoyRappi, são 30 segundos para decidir se aceita ou não a corrida. Quanto menos pedidos forem aceitos, menor será a taxa de aceitabilidade. E, quanto menor a taxa, menos pedidos aparecerão. [...]\n\nSou controlado por satélites, sou designado e não atribuído tarefas de um telefone, sou suspenso ou disparado de um tablet, mas pedalo uma bicicleta para o trabalho. Os novos modos de exploração parecem evoluir de forma bastante singular. O século 21 nas mãos das empresas, trabalhadores ancorados no século 19. O capital viaja no tempo. Pode ser o último filme de “De Volta para o Futuro”. O mais sinistro. O capitalismo moderno se move com tração de sangue. Economia de plataforma, dizem economistas e sociólogos. [...]\n(Emiliano Gullo. www.revistaanfibia.com. Adaptado.)\n\nGlossário: monotributista: na Argentina, trabalhador independente que paga impostos de forma simplificada e de baixo custo.\n\nO texto lido apresenta uma série de críticas ao trabalho de entregas por aplicativos. Para tanto, por meio da narrativa, o autor elaborou o seguinte percurso argumentativo:",
+  "statementComplete": true
+ },
+ {
+  "number": 2,
+  "topicId": "por_texto",
+  "subject": "Português",
+  "chapter": "Figuras de Linguagem",
+  "title": "“Microempreendedor” como eufemismo",
+  "concept": "Eufemismo é trocar uma expressão dura por outra mais suave. Aqui, ele serve para disfarçar a falta de direitos.",
+  "steps": [
+   "O enunciado define: atenuar algo que tem intensidade maior.",
+   "Procure o trecho em que alguém dá um nome bonito a uma situação ruim.",
+   "O diretor chama de “microempreendedores” pessoas sem férias, seguro nem vínculo. O nome sugere autonomia e esconde a exploração.",
+   "A traz a frieza do número de cadastro. B e C são relato e descrição. D é ironia do narrador, que não suaviza nada.",
+   "Alternativa E."
+  ],
+  "trap": "Marcar A porque ser um número incomoda. O trecho expõe a impessoalidade, não a atenua.",
+  "retrieval": [
+   "Quem é a voz do trecho E: o autor ou a empresa?",
+   "Que palavra mais dura o eufemismo substitui?"
+  ],
+  "transfer": "Exercício autoral: qual é o eufemismo em “A empresa fará um ajuste de quadro” e o que ele esconde?",
+  "criteria": [
+   "“Ajuste de quadro”.",
+   "Esconde demissões."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "“A etapa final é a ativação do usuário. Eu sou Id 9133”. (Parágrafo 13º)"
+   },
+   {
+    "id": "b",
+    "text": "“Ainda não tenho o piloto laranja. Isso vai acontecer em poucos dias”. (Parágrafo 3º)"
+   },
+   {
+    "id": "c",
+    "text": "“As gotas chocalham muito na minha jaqueta de borracha”. (Parágrafo 3º)"
+   },
+   {
+    "id": "d",
+    "text": "“No Rappi não há tempo para fúria. Ou sim: na bicicleta”. (Parágrafo 5º)"
+   },
+   {
+    "id": "e",
+    "text": "“[...] Os rappintenderos [...] são [...] microempreendedores porque têm seu tempo”. (Parágrafo 6º)"
+   }
+  ],
+  "pages": [
+   3,
+   4,
+   5
+  ],
+  "statement": "Texto I (trechos)\nEmiliano Gullo foi trabalhar no Rappi por dez dias: ganhava 2300 pesos. Da ansiedade das primeiras ordens ao ódio a um emprego que paga mal e que mostra o pior do capitalismo: a exploração com cara boa. Entre GPS e algoritmos, uma crônica em primeira pessoa da aplicação mais selvagem da economia de plataformas.\n\nEspero que você seja pego por um feroz. Esperançosamente. Esperançosamente. Esperançosamente. Repito o desejo silencioso como um mantra de suportar a chuva e a raiva enquanto vejo como o cliente da rua Boulogne Sur Mer retorna ao elevador com seu nhoque estilo bolonhesa. Volta rápido e seco. Dou um passo em direção à calçada e fico encharcado de novo. As gotas chocalham muito na minha jaqueta de borracha. Ainda não tenho o piloto laranja. Isso vai acontecer em poucos dias, quando eu cumprir os 15 pedidos entregues. Agora fecho a caixa-mochila de telgopor e o último suspiro quente que a massa deixou antes de sair escapa. Quente e pontual. Em algumas semanas, o Rappi vai me pagar 50 pesos por essa remessa. O cliente não me deixou um centavo na ponta. No Rappi não há tempo para fúria. Ou sim: na bicicleta. [...] Antes da chuva, diante das ordens e das pedaladas frenéticas, as promessas de um emprego livre, sem patrões ou horários, de ganhos imediatos, me levam a um escritório [...]\n\nHoje já são mais de 12 mil sem assistência social, sem ART, nem férias, nem seguro, nem benefícios de qualquer natureza. [...] O diretor-presidente local da Rappi, Matías Casoy, diz que os rappintenderos não são trabalhadores formais, mas “microempreendedores porque têm seu tempo”. [...]\n\nAs conversas na porta de Castillo giram em torno do labirinto burocrático. O segundo passo é a monotaxa. O Rappi dá 15 dias para que eles apresentem. Durante esse tempo, você pode trabalhar e acumular dinheiro para pedidos. Mas se o trabalhador não conseguir, a empresa bloqueia o usuário e não pode recolher seus ganhos. [...]\n\nViviana projeta um powerpoint. Ela promete que não pedalaremos mais do que 3 quilômetros, explica o comportamento do bom rappitendero, nos mostra os possíveis ganhos e, acima de tudo, vai nos empolgar com os principais benefícios. Trabalhar sem patrões, o número de horas que queremos e, como se não bastasse, temos os “benefícios de ser monotributista”. [...]\n\nA única oportunidade em que o véu da falsa liberdade será transparente será quando Viviana falar da “taxa de aceitabilidade”. Assim que o pedido aparecer no aplicativo SoyRappi, são 30 segundos para decidir se aceita ou não a corrida. Quanto menos pedidos forem aceitos, menor será a taxa de aceitabilidade. E, quanto menor a taxa, menos pedidos aparecerão. [...]\n\nSou controlado por satélites, sou designado e não atribuído tarefas de um telefone, sou suspenso ou disparado de um tablet, mas pedalo uma bicicleta para o trabalho. Os novos modos de exploração parecem evoluir de forma bastante singular. O século 21 nas mãos das empresas, trabalhadores ancorados no século 19. O capital viaja no tempo. Pode ser o último filme de “De Volta para o Futuro”. O mais sinistro. O capitalismo moderno se move com tração de sangue. Economia de plataforma, dizem economistas e sociólogos. [...]\n(Emiliano Gullo. www.revistaanfibia.com. Adaptado.)\n\nGlossário: monotributista: na Argentina, trabalhador independente que paga impostos de forma simplificada e de baixo custo.\n\nDe acordo com o linguista José Luiz Fiorin (2010, p. 194): “Quando se atenua aquilo que de fato teria uma intensidade maior, ocorre um eufemismo”. Sabendo disso, responda: Em qual trecho do texto foi utilizado um eufemismo com a intenção discursiva de atenuar “o pior do capitalismo: a exploração com cara boa”?",
+  "statementComplete": true
+ },
+ {
+  "number": 3,
+  "topicId": "por_texto",
+  "subject": "Português",
+  "chapter": "Figuras de Linguagem",
+  "title": "Dois séculos na mesma frase",
+  "concept": "A antítese aproxima ideias opostas para criar contraste. Na frase, “século 21” está com as empresas e “século 19”, com os trabalhadores.",
+  "steps": [
+   "Um lado tem satélite, telefone e algoritmo; o outro pedala uma bicicleta.",
+   "Pergunte o que o contraste denuncia.",
+   "A tecnologia nova fica com a empresa, que controla e lucra, e o trabalhador vive exploração parecida com a de antigamente. É uma crítica.",
+   "B culpa o trabalhador por falta de preparo. C muda o assunto para investimento na sociedade como um todo. D fala em uso pouco consciente da tecnologia. E é relato de treinamento, fora da frase.",
+   "Alternativa A."
+  ],
+  "trap": "Escolher C, que cita os dois séculos e a exploração. O texto não discute se as empresas investem na sociedade; discute quem controla e quem é controlado.",
+  "retrieval": [
+   "Que elementos do parágrafo representam cada século?",
+   "Que verbo do enunciado de A mostra a posição do autor?"
+  ],
+  "transfer": "Exercício autoral: escreva uma antítese que critique uma escola com computadores novos e telhado com goteiras.",
+  "criteria": [
+   "Opõe os dois elementos na mesma frase.",
+   "O contraste transmite a crítica sem precisar explicá-la."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "critica o uso de tecnologia e equipamentos atuais centrado nas empresas, enquanto o trabalhador executa sua atividade com meios do século 19, mantendo a exploração como em épocas passadas."
+   },
+   {
+    "id": "b",
+    "text": "defende que, devido à falta de profissionalização, os trabalhadores não apresentam boas condições de ocupar cargos que demandam uso de tecnologia, por isso estão ancorados no século 19."
+   },
+   {
+    "id": "c",
+    "text": "expõe que as empresas monopolizam o investimento em tecnologias do século 21 apenas nos seus equipamentos de trabalho e não na sociedade como um todo, excluindo os trabalhadores, explorados como no século 19."
+   },
+   {
+    "id": "d",
+    "text": "narra o percurso de trabalhadores na atualidade, os quais trabalham para empresas que investem em tecnologia avançada, mas não apresentam recursos para utilizá-la de forma consciente, levando, por isso, à exploração."
+   },
+   {
+    "id": "e",
+    "text": "relata o dia a dia de um rappintendero que trabalha em uma empresa moderna, com recursos do século 21 para explorá-lo, mas o obriga a fazer um treinamento com horário previamente agendado."
+   }
+  ],
+  "pages": [
+   3,
+   4,
+   5
+  ],
+  "statement": "Texto I (trechos)\nEmiliano Gullo foi trabalhar no Rappi por dez dias: ganhava 2300 pesos. Da ansiedade das primeiras ordens ao ódio a um emprego que paga mal e que mostra o pior do capitalismo: a exploração com cara boa. Entre GPS e algoritmos, uma crônica em primeira pessoa da aplicação mais selvagem da economia de plataformas.\n\nEspero que você seja pego por um feroz. Esperançosamente. Esperançosamente. Esperançosamente. Repito o desejo silencioso como um mantra de suportar a chuva e a raiva enquanto vejo como o cliente da rua Boulogne Sur Mer retorna ao elevador com seu nhoque estilo bolonhesa. Volta rápido e seco. Dou um passo em direção à calçada e fico encharcado de novo. As gotas chocalham muito na minha jaqueta de borracha. Ainda não tenho o piloto laranja. Isso vai acontecer em poucos dias, quando eu cumprir os 15 pedidos entregues. Agora fecho a caixa-mochila de telgopor e o último suspiro quente que a massa deixou antes de sair escapa. Quente e pontual. Em algumas semanas, o Rappi vai me pagar 50 pesos por essa remessa. O cliente não me deixou um centavo na ponta. No Rappi não há tempo para fúria. Ou sim: na bicicleta. [...] Antes da chuva, diante das ordens e das pedaladas frenéticas, as promessas de um emprego livre, sem patrões ou horários, de ganhos imediatos, me levam a um escritório [...]\n\nHoje já são mais de 12 mil sem assistência social, sem ART, nem férias, nem seguro, nem benefícios de qualquer natureza. [...] O diretor-presidente local da Rappi, Matías Casoy, diz que os rappintenderos não são trabalhadores formais, mas “microempreendedores porque têm seu tempo”. [...]\n\nAs conversas na porta de Castillo giram em torno do labirinto burocrático. O segundo passo é a monotaxa. O Rappi dá 15 dias para que eles apresentem. Durante esse tempo, você pode trabalhar e acumular dinheiro para pedidos. Mas se o trabalhador não conseguir, a empresa bloqueia o usuário e não pode recolher seus ganhos. [...]\n\nViviana projeta um powerpoint. Ela promete que não pedalaremos mais do que 3 quilômetros, explica o comportamento do bom rappitendero, nos mostra os possíveis ganhos e, acima de tudo, vai nos empolgar com os principais benefícios. Trabalhar sem patrões, o número de horas que queremos e, como se não bastasse, temos os “benefícios de ser monotributista”. [...]\n\nA única oportunidade em que o véu da falsa liberdade será transparente será quando Viviana falar da “taxa de aceitabilidade”. Assim que o pedido aparecer no aplicativo SoyRappi, são 30 segundos para decidir se aceita ou não a corrida. Quanto menos pedidos forem aceitos, menor será a taxa de aceitabilidade. E, quanto menor a taxa, menos pedidos aparecerão. [...]\n\nSou controlado por satélites, sou designado e não atribuído tarefas de um telefone, sou suspenso ou disparado de um tablet, mas pedalo uma bicicleta para o trabalho. Os novos modos de exploração parecem evoluir de forma bastante singular. O século 21 nas mãos das empresas, trabalhadores ancorados no século 19. O capital viaja no tempo. Pode ser o último filme de “De Volta para o Futuro”. O mais sinistro. O capitalismo moderno se move com tração de sangue. Economia de plataforma, dizem economistas e sociólogos. [...]\n(Emiliano Gullo. www.revistaanfibia.com. Adaptado.)\n\nGlossário: monotributista: na Argentina, trabalhador independente que paga impostos de forma simplificada e de baixo custo.\n\nCom a afirmação “O século 21 nas mãos das empresas, trabalhadores ancorados no século 19”, parágrafo 17º, o autor",
+  "statementComplete": true
+ },
+ {
+  "number": 4,
+  "topicId": "por_texto",
+  "subject": "Português",
+  "chapter": "Os Dois Níveis da Leitura",
+  "title": "Onde está a tese",
+  "concept": "Tese é a ideia que o texto inteiro defende. Dados, exemplos e ironias são apoio: servem a ela.",
+  "steps": [
+   "O título anuncia: “total desumanização das relações trabalhistas”.",
+   "Teste cada trecho: o resto do texto serve para prová-lo?",
+   "B define o uberismo como forma recente de hiperexploração por plataformas. Estudo, mortes e greves sustentam essa afirmação.",
+   "A é a abertura, que prepara a definição. C descreve um efeito. D é dado de pesquisa. E é ironia: repete o discurso das plataformas para criticá-lo.",
+   "Alternativa B."
+  ],
+  "trap": "Marcar E como se fosse opinião do autor. Logo depois ele diz que “o discurso da meritocracia mata”.",
+  "retrieval": [
+   "Qual a função do dado de 58,9% no texto?",
+   "Como se percebe a ironia do trecho E?"
+  ],
+  "transfer": "Exercício autoral: em um artigo contra o uso de copos plásticos, dê um exemplo de tese e um de argumento.",
+  "criteria": [
+   "Tese: a cantina deve abolir os descartáveis.",
+   "Argumento: um dado sobre a quantidade de lixo gerada."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "“Há palavras cuja sonoridade é aparentemente inócua, cuja grafia parece inocente, insuspeita, mas basta ir um pouco além da fisionomia ortográfica para entender os infernos que escondem”. (Parágrafo 1)"
+   },
+   {
+    "id": "b",
+    "text": "“Uberismo seria uma das mais recentes formas de exploração da forma de trabalho, consistente numa hiperexploração dos trabalhadores por meio de plataformas”. (Parágrafo 1)"
+   },
+   {
+    "id": "c",
+    "text": "“O contato com o ‘cliente’ resume-se, muitas vezes, a uma entrega rápida e insensível, [...], que no momento estão a centímetros de distância, mas cujas mãos apenas se tocam e cujas vidas se tocam menos ainda”. (Parágrafo 1)"
+   },
+   {
+    "id": "d",
+    "text": "“O estudo ‘Condições de Trabalho de Entregadores Via Plataforma Digital Durante a Covid-19” identificou as jornadas de trabalho maiores e a queda nos rendimentos de 58,9% dos entregadores’. (Parágrafo 3)"
+   },
+   {
+    "id": "e",
+    "text": "“O entregador é microempresário, empreendedor. Não é pobreza, é um processo de sucesso individual. Os entregadores não são trabalhadores, são ‘parceiros’ das plataformas”. (Parágrafo 3)"
+   }
+  ],
+  "pages": [
+   5,
+   6
+  ],
+  "statement": "Texto II (trechos)\nUberismo é a total desumanização das relações trabalhistas\n\nHá palavras cuja sonoridade é aparentemente inócua, cuja grafia parece inocente, insuspeita, mas basta ir um pouco além da fisionomia ortográfica para entender os infernos que escondem. Uberismo seria uma das mais recentes formas de exploração da forma de trabalho, consistente numa hiperexploração dos trabalhadores por meio de plataformas. Um emaranhado algorítmico pensado para arrancar direitos trabalhistas na forma de startup jovem, de sucesso, vibrante, lucrativa. [...]\n\nÉ a total desumanização das relações trabalhistas. Não há um patrão de carne e osso, não existe um departamento de recursos humanos, muitos sindicatos rejeitam representar essas categorias. O contato com o “cliente” resume-se, muitas vezes, a uma entrega rápida e insensível, com um portão com grades no meio de dois indivíduos, que no momento estão a centímetros de distância, mas cujas mãos apenas se tocam e cujas vidas se tocam menos ainda. [...]\n\nO estudo “Condições de Trabalho de Entregadores Via Plataforma Digital Durante a Covid-19” identificou as jornadas de trabalho maiores e a queda nos rendimentos de 58,9% dos entregadores. [...] Não se preocupe. O entregador é microempresário, empreendedor. Não é pobreza, é um processo de sucesso individual. Os entregadores não são trabalhadores, são “parceiros” das plataformas. Os jovens que se endividam para comprar uma moto investem no seu futuro. Num país como Brasil, o discurso da meritocracia mata, assim como matam as motos dos entregadores cansados de trabalhar durante mais de dez horas por dia. [...]\n\nMas a exploração tem seus limites. Os explorados também explodem. Os invisíveis se cansam da invisibilidade. As greves de entregadores e a formação dos “Entregadores Antifascistas” são focos de luz nas trevas. [...]\n(www.cartacapital.com.br. Adaptado.)\n\nO texto lido é um artigo de opinião, gênero que tem a característica da defesa de um ponto de vista. Qual das alternativas a seguir apresenta a tese central do autor do texto?",
+  "statementComplete": true
+ },
+ {
+  "number": 5,
+  "topicId": "por_texto",
+  "subject": "Português",
+  "chapter": "Intertextualidade e Interdiscursividade",
+  "title": "Três gêneros, uma crítica",
+  "concept": "Textos de gêneros diferentes podem ter o mesmo tema e a mesma posição. Compare duas coisas em separado: a forma e o ponto de vista.",
+  "steps": [
+   "Texto I: crônica jornalística. Texto II: artigo de opinião. Texto III: poema narrativo.",
+   "Pergunte de cada um: há crítica à exploração do trabalho?",
+   "Os três criticam: o entregador controlado, o uberismo e o operário que aprende a dizer “não”.",
+   "A nega a crítica do texto II. B e C negam a do poema ou a da narrativa. E nega a do texto I.",
+   "Alternativa D."
+  ],
+  "trap": "Achar que só o artigo de opinião critica. Narrativa e poema também tomam posição, pelo que mostram.",
+  "retrieval": [
+   "Que gesto do operário representa a crítica no poema?",
+   "Que alternativa erra o gênero do texto I?"
+  ],
+  "transfer": "Exercício autoral: uma charge e uma notícia sobre enchentes podem fazer a mesma crítica? Como?",
+  "criteria": [
+   "Sim: a charge pela imagem e pelo humor.",
+   "A notícia, pela escolha de fatos, dados e entrevistados."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "os textos I e III se aproximam por ambos relatarem o dia a dia de um trabalhador. No entanto, o I é a autobiografia de um entregador na cidade da Argentina e o III um poema sobre um operário. O texto II se distancia dos demais por não haver uma crítica sobre exploração dos trabalhadores."
+   },
+   {
+    "id": "b",
+    "text": "o texto III é um poema, por isso não apresenta uma crítica, mas uma sequência de ações. Diferentemente dos textos I e II, um editorial e um artigo de opinião respectivamente, já que ambos defendem um ponto de vista – exploração do trabalhador por aplicativo."
+   },
+   {
+    "id": "c",
+    "text": "o texto II é um artigo de opinião, por isso apresenta a defesa de um ponto de vista. Como os textos I e III são da tipologia narrativa – autobiografia e poema, respectivamente – não há argumentos ou críticas, mas sim relato pessoal."
+   },
+   {
+    "id": "d",
+    "text": "o texto I é uma crônica jornalística, o texto II um artigo de opinião e o texto III um poema narrativo. Embora de gêneros de texto distintos, todos eles tratam da relação patrão-empregado, apresentando uma visão crítica à exploração feita pelo primeiro ao segundo."
+   },
+   {
+    "id": "e",
+    "text": "o texto I é um relato pessoal que se diferencia dos textos II e III, artigo de opinião e poema narrativo respectivamente. Isso porque, no primeiro, não há crítica ao processo de exploração, visto que o trabalhador encontra-se passivo diante da situação."
+   }
+  ],
+  "pages": [
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "statement": "Texto I (trechos)\nEmiliano Gullo foi trabalhar no Rappi por dez dias: ganhava 2300 pesos. Da ansiedade das primeiras ordens ao ódio a um emprego que paga mal e que mostra o pior do capitalismo: a exploração com cara boa. Entre GPS e algoritmos, uma crônica em primeira pessoa da aplicação mais selvagem da economia de plataformas.\n\nEspero que você seja pego por um feroz. Esperançosamente. Esperançosamente. Esperançosamente. Repito o desejo silencioso como um mantra de suportar a chuva e a raiva enquanto vejo como o cliente da rua Boulogne Sur Mer retorna ao elevador com seu nhoque estilo bolonhesa. Volta rápido e seco. Dou um passo em direção à calçada e fico encharcado de novo. As gotas chocalham muito na minha jaqueta de borracha. Ainda não tenho o piloto laranja. Isso vai acontecer em poucos dias, quando eu cumprir os 15 pedidos entregues. Agora fecho a caixa-mochila de telgopor e o último suspiro quente que a massa deixou antes de sair escapa. Quente e pontual. Em algumas semanas, o Rappi vai me pagar 50 pesos por essa remessa. O cliente não me deixou um centavo na ponta. No Rappi não há tempo para fúria. Ou sim: na bicicleta. [...] Antes da chuva, diante das ordens e das pedaladas frenéticas, as promessas de um emprego livre, sem patrões ou horários, de ganhos imediatos, me levam a um escritório [...]\n\nHoje já são mais de 12 mil sem assistência social, sem ART, nem férias, nem seguro, nem benefícios de qualquer natureza. [...] O diretor-presidente local da Rappi, Matías Casoy, diz que os rappintenderos não são trabalhadores formais, mas “microempreendedores porque têm seu tempo”. [...]\n\nAs conversas na porta de Castillo giram em torno do labirinto burocrático. O segundo passo é a monotaxa. O Rappi dá 15 dias para que eles apresentem. Durante esse tempo, você pode trabalhar e acumular dinheiro para pedidos. Mas se o trabalhador não conseguir, a empresa bloqueia o usuário e não pode recolher seus ganhos. [...]\n\nViviana projeta um powerpoint. Ela promete que não pedalaremos mais do que 3 quilômetros, explica o comportamento do bom rappitendero, nos mostra os possíveis ganhos e, acima de tudo, vai nos empolgar com os principais benefícios. Trabalhar sem patrões, o número de horas que queremos e, como se não bastasse, temos os “benefícios de ser monotributista”. [...]\n\nA única oportunidade em que o véu da falsa liberdade será transparente será quando Viviana falar da “taxa de aceitabilidade”. Assim que o pedido aparecer no aplicativo SoyRappi, são 30 segundos para decidir se aceita ou não a corrida. Quanto menos pedidos forem aceitos, menor será a taxa de aceitabilidade. E, quanto menor a taxa, menos pedidos aparecerão. [...]\n\nSou controlado por satélites, sou designado e não atribuído tarefas de um telefone, sou suspenso ou disparado de um tablet, mas pedalo uma bicicleta para o trabalho. Os novos modos de exploração parecem evoluir de forma bastante singular. O século 21 nas mãos das empresas, trabalhadores ancorados no século 19. O capital viaja no tempo. Pode ser o último filme de “De Volta para o Futuro”. O mais sinistro. O capitalismo moderno se move com tração de sangue. Economia de plataforma, dizem economistas e sociólogos. [...]\n(Emiliano Gullo. www.revistaanfibia.com. Adaptado.)\n\nGlossário: monotributista: na Argentina, trabalhador independente que paga impostos de forma simplificada e de baixo custo.\n\nTexto II (trechos)\nUberismo é a total desumanização das relações trabalhistas\n\nHá palavras cuja sonoridade é aparentemente inócua, cuja grafia parece inocente, insuspeita, mas basta ir um pouco além da fisionomia ortográfica para entender os infernos que escondem. Uberismo seria uma das mais recentes formas de exploração da forma de trabalho, consistente numa hiperexploração dos trabalhadores por meio de plataformas. Um emaranhado algorítmico pensado para arrancar direitos trabalhistas na forma de startup jovem, de sucesso, vibrante, lucrativa. [...]\n\nÉ a total desumanização das relações trabalhistas. Não há um patrão de carne e osso, não existe um departamento de recursos humanos, muitos sindicatos rejeitam representar essas categorias. O contato com o “cliente” resume-se, muitas vezes, a uma entrega rápida e insensível, com um portão com grades no meio de dois indivíduos, que no momento estão a centímetros de distância, mas cujas mãos apenas se tocam e cujas vidas se tocam menos ainda. [...]\n\nO estudo “Condições de Trabalho de Entregadores Via Plataforma Digital Durante a Covid-19” identificou as jornadas de trabalho maiores e a queda nos rendimentos de 58,9% dos entregadores. [...] Não se preocupe. O entregador é microempresário, empreendedor. Não é pobreza, é um processo de sucesso individual. Os entregadores não são trabalhadores, são “parceiros” das plataformas. Os jovens que se endividam para comprar uma moto investem no seu futuro. Num país como Brasil, o discurso da meritocracia mata, assim como matam as motos dos entregadores cansados de trabalhar durante mais de dez horas por dia. [...]\n\nMas a exploração tem seus limites. Os explorados também explodem. Os invisíveis se cansam da invisibilidade. As greves de entregadores e a formação dos “Entregadores Antifascistas” são focos de luz nas trevas. [...]\n(www.cartacapital.com.br. Adaptado.)\n\nTexto III\n[Poema narrativo “O operário em construção”, de Vinicius de Moraes. Um operário ergue casas sem perceber o valor do próprio trabalho. Um dia, à mesa, descobre que tudo ali foi feito por gente como ele. Passa a comparar o que tem com o que o patrão tem, e a dizer “não”. É delatado e agredido, e continua dizendo “não”. O patrão o leva ao alto da obra e lhe oferece tudo o que se vê; o operário responde que ele não pode lhe dar o que já é seu.]\n\nEmbora os textos I, II e III sejam de gêneros de texto diferentes, eles relacionam-se quanto à temática e à crítica presentes. Por isso, ao comparar os textos I, II e III, pode-se afirmar que",
+  "statementComplete": true
+ },
+ {
+  "number": 6,
+  "topicId": "por_lit_classica_barroca",
+  "subject": "Português",
+  "chapter": "Renascimento e Camões",
+  "title": "Lírica ou épica em Camões",
+  "concept": "Camões tem duas faces: a lírica, com sonetos e redondilhas sobre amor e desconcerto do mundo, e a épica, com Os Lusíadas, sobre feitos heroicos.",
+  "steps": [
+   "São 14 versos, em dois quartetos e dois tercetos. Pede-se a alternativa incorreta.",
+   "Verifique cada afirmação no poema.",
+   "O tema é o amor de Jacó por Raquel, em soneto: é poesia lírica. Chamar de épica está errado.",
+   "A: “Se-te-an-nos-de-pas-tor-Ja-có-ser-vi(a)” tem dez sílabas. C: a história está no Gênesis. D: a forma é de soneto. E: “longo amor” se opõe a “curta a vida”.",
+   "Alternativa B."
+  ],
+  "trap": "Esquecer que a questão pede a INCORRETA e marcar a primeira verdade que aparece.",
+  "retrieval": [
+   "Que traço de forma prova que é soneto?",
+   "Qual é a diferença entre lírica e épica?"
+  ],
+  "transfer": "Exercício autoral: um poema de Camões canta a viagem de Vasco da Gama. É lírico ou épico?",
+  "criteria": [
+   "Épico: narra feitos heroicos de um povo.",
+   "É o assunto de Os Lusíadas."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "O poema apresenta versos decassílabos."
+   },
+   {
+    "id": "b",
+    "text": "O poema em questão compõe a poesia épica de Camões."
+   },
+   {
+    "id": "c",
+    "text": "O poema faz uma intertextualidade com uma história bíblica."
+   },
+   {
+    "id": "d",
+    "text": "O poema pode ser classificado como um soneto."
+   },
+   {
+    "id": "e",
+    "text": "O último verso do poema apresenta uma antítese entre “longo amor” e “curta vida”."
+   }
+  ],
+  "pages": [
+   8
+  ],
+  "statement": "Texto I\nSete annos de pastor Jacob servia\nLuís Vaz de Camões\n\nSete annos de pastor Jacob servia\nLabão, pae de Raquel, serrana bella:\nMas não servia ao pae, servia a ella,\nQue a ella só por premio pertendia.\n\nOs dias na esperança de hum só dia\nPassava, contentando-se com vella:\nPorém o pae, usando de cautella,\nEm lugar de Raquel lhe deo a Lia.\n\nVendo o triste Pastor que com enganos\nAssi lhe era negada a sua Pastora,\nComo se a não tivera merecida;\n\nComeçou a servir outros sete annos,\nDizendo: Mais servíra, senão fôra\nPara tão longo amor tão curta a vida.\n\nAssinale a única alternativa INCORRETA sobre o poema de Camões.",
+  "statementComplete": true
+ },
+ {
+  "number": 7,
+  "topicId": "por_lit_classica_barroca",
+  "subject": "Português",
+  "chapter": "A Estética Barroca",
+  "title": "Gregório ri de Camões",
+  "concept": "Paródia é a imitação que muda o sentido, em geral com humor. O “Boca do Inferno” usa o molde nobre de Camões para satirizar interesses e casamentos na Bahia.",
+  "steps": [
+   "O primeiro verso repete “Sete anos”; o último troca “tão curta a vida” por “tão suja noiva”. Pede-se a incorreta.",
+   "Conte as sílabas de um verso.",
+   "“Se-te a-nos-a-no-bre-za-da-Ba-hi(a)”: dez sílabas poéticas. A alternativa B diz sete, e está errada.",
+   "A: a paródia é evidente. C: jogo de contrastes, como “limpo amor” e “suja noiva”, é marca barroca. D e E: os pretendentes querem a riqueza da Índia, não a mulher.",
+   "Alternativa B."
+  ],
+  "trap": "Aceitar a coincidência entre “sete anos” e sete sílabas. O tema não define a métrica: é preciso contar.",
+  "retrieval": [
+   "O que os nobres queriam de fato, segundo o verso 3?",
+   "Como se chama o verso de dez sílabas?"
+  ],
+  "transfer": "Exercício autoral: troque uma palavra em “Amor é fogo que arde sem se ver” para criar uma paródia sobre internet lenta.",
+  "criteria": [
+   "Mantém o ritmo e a estrutura reconhecíveis.",
+   "Muda o sentido com humor."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "Trata-se de uma paródia, dialogando com o poema de Camões (texto 1)."
+   },
+   {
+    "id": "b",
+    "text": "Os versos do poema são compostos em sete sílabas métricas, combinando com os “sete anos” mencionados no verso inicial."
+   },
+   {
+    "id": "c",
+    "text": "O poema de Gregório de Matos apresenta características da poesia barroca."
+   },
+   {
+    "id": "d",
+    "text": "O poema apresenta uma crítica à sociedade da época."
+   },
+   {
+    "id": "e",
+    "text": "Compõe a poesia satírica de Gregório de Matos."
+   }
+  ],
+  "pages": [
+   8
+  ],
+  "statement": "Texto I\nSete annos de pastor Jacob servia\nLuís Vaz de Camões\n\nSete annos de pastor Jacob servia\nLabão, pae de Raquel, serrana bella:\nMas não servia ao pae, servia a ella,\nQue a ella só por premio pertendia.\n\nOs dias na esperança de hum só dia\nPassava, contentando-se com vella:\nPorém o pae, usando de cautella,\nEm lugar de Raquel lhe deo a Lia.\n\nVendo o triste Pastor que com enganos\nAssi lhe era negada a sua Pastora,\nComo se a não tivera merecida;\n\nComeçou a servir outros sete annos,\nDizendo: Mais servíra, senão fôra\nPara tão longo amor tão curta a vida.\n\nTexto II\nAo casamento de Pedro Álvares da Neiva\nGregório de Matos\n\nSete anos a nobreza da Bahia\nServia a uma pastora Indiana bela,\nPorém servia a Índia e não a ela,\nQue a Índia só por prêmio pretendia.\n\nMil dias na esperança de um só dia\nPassava, contentando-se com vê-la,\nMas frei Tomás usando de cautela,\ndeu-lhe o vilão, quitou-lhe a fidalguia.\n\nVendo o Brasil, que por tão sujos modos\nSe lhe usurpara a sua Dona Elvira,\nQuase a golpes de um maço e de uma goiva:\n\nLogo, se arrependeram de amar todos,\nE qualquer mais amara, se não vira\nPara tão limpo amor tão suja noiva.\n\nAssinale a única alternativa INCORRETA sobre o poema de Gregório de Matos:",
+  "statementComplete": true
+ },
+ {
+  "number": 8,
+  "topicId": "por_lit_classica_barroca",
+  "subject": "Português",
+  "chapter": "A Estética Barroca",
+  "title": "Rosa, planta e nau: tudo passa",
+  "concept": "O Barroco insiste na brevidade da vida e na vaidade das coisas. O soneto usa três metáforas de beleza e, no fim, mostra o que destrói cada uma.",
+  "steps": [
+   "A vaidade é comparada a rosa, planta e nau.",
+   "Vá ao último terceto: ali está a conclusão.",
+   "“De que importa, se aguarda sem defesa / Penha a nau, ferro a planta, tarde a rosa?” O rochedo quebra a nau, o ferro corta a planta, a tarde murcha a rosa. Tudo é passageiro.",
+   "A e C usam mal a Fênix, que aparece só como presunção da nau. B fala em aproveitar o dia, e o soneto é advertência. E diz que a vaidade justifica a vida, o contrário do poema.",
+   "Alternativa D."
+  ],
+  "trap": "Marcar B porque Carpe diem também parte da brevidade da vida. A diferença está no conselho: aqui ninguém é convidado a aproveitar.",
+  "retrieval": [
+   "O que cada elemento do verso final destrói?",
+   "O que “sem defesa” acrescenta à ideia?"
+  ],
+  "transfer": "Exercício autoral: qual a diferença entre “a vida é curta, aproveite” e “a vida é curta, não se envaideça”?",
+  "criteria": [
+   "A primeira é Carpe diem.",
+   "A segunda é a advertência barroca contra a vaidade."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "No poema, o eu lírico afirma que a vaidade na vida humana é mera ilusão, como se afigura na imagem de Fênix."
+   },
+   {
+    "id": "b",
+    "text": "No poema, o eu lírico faz referência ao Carpe diem, motivo fundamental da estética barroca."
+   },
+   {
+    "id": "c",
+    "text": "O tema do poema é a capacidade do homem de renascer das cinzas, que se afigura na imagem de Fênix."
+   },
+   {
+    "id": "d",
+    "text": "O tema do poema é a transitoriedade das coisas no mundo, tema fundamental da estética barroca."
+   },
+   {
+    "id": "e",
+    "text": "O tema do poema é a vida humana que se justifica pela vaidade, tema recorrente na estética barroca."
+   }
+  ],
+  "pages": [
+   8,
+   9
+  ],
+  "statement": "Texto III\nDesenganos da vida humana, metaforicamente\nGregório de Matos\n\nÉ a vaidade, Fábio, nesta vida,\nRosa, que da manhã lisonjeada,\nPúrpuras mil, com ambição dourada,\nAirosa rompe, arrasta presumida.\n\nÉ planta, que de abril favorecida,\nPor mares de soberba desatada,\nFlorida galeota empavesada,\nSulca ufana, navega destemida.\n\nÉ nau enfim, que em breve ligeireza\nCom presunção de Fênix generosa,\nGalhardias apresta, alentos preza:\n\nMas ser planta, ser rosa, nau vistosa\nDe que importa, se aguarda sem defesa\nPenha a nau, ferro a planta, tarde a rosa?\n\nGlossário: airosa: graciosa; galeota: pequena embarcação a remo; presumida: vaidosa; empavesada: enfeitada; ufana: orgulhosa; Fênix: ave que renascia das cinzas; galhardias: elegâncias; aprestar: preparar; alento: sopro; penha: rochedo.\n\nConsiderando o soneto “Desenganos da vida humana, metaforicamente”, texto III, assinale a alternativa CORRETA:",
+  "statementComplete": true
+ },
+ {
+  "number": 9,
+  "topicId": "por_lit_classica_barroca",
+  "subject": "Português",
+  "chapter": "A Estética Barroca",
+  "title": "Vanitas: caveiras ao lado de joias",
+  "concept": "Vanitas é o tipo de pintura que põe objetos de poder e riqueza ao lado de sinais da morte, para lembrar que tudo acaba.",
+  "steps": [
+   "No quadro há joias, moedas, armas e um globo, junto de caveiras, relógio e vela.",
+   "Pergunte o que dizem os dois grupos quando ficam juntos.",
+   "Riqueza e poder não resistem ao tempo. A vida terrena é passageira e a vaidade dura pouco.",
+   "A troca a advertência pelo convite a aproveitar. B cita o tema certo, Memento mori, mas inventa uma Fênix: a figura alada é um anjo. C reduz tudo à guerra. E diz que a vida se justifica pela vaidade.",
+   "Alternativa D."
+  ],
+  "trap": "Marcar B por reconhecer Memento mori, “lembra-te da morte”. A justificativa está errada, e basta isso para a alternativa cair.",
+  "retrieval": [
+   "O que simbolizam a vela e o relógio?",
+   "Em que o quadro se parece com o soneto de Gregório de Matos?"
+  ],
+  "transfer": "Exercício autoral: monte uma Vanitas com três objetos atuais.",
+  "criteria": [
+   "Um ou dois sinais de status, como celular ou troféu.",
+   "Um sinal de passagem do tempo ou de morte."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "A alegoria representada no quadro faz referência ao Carpe diem, tema do barroco, como é possível observar nas figuras das caveiras e no excesso de objetos sobre a mesa."
+   },
+   {
+    "id": "b",
+    "text": "A alegoria representada no quadro faz referência ao tema barroco do Memento mori, como se pode observar na imagem da Fênix, simbolizada pela figura de uma mulher com asas."
+   },
+   {
+    "id": "c",
+    "text": "A alegoria representada no quadro faz referência ao tema da guerra, como se pode observar através da presença de armas e crânios humanos sobre a mesa."
+   },
+   {
+    "id": "d",
+    "text": "A alegoria representada no quadro pode ser compreendida como uma alusão à temática barroca da insignificância da vida terrena e da efemeridade da vaidade."
+   },
+   {
+    "id": "e",
+    "text": "A alegoria representada no quadro refere-se ao tema barroco da vida humana que se justifica pela vaidade ou “Vanitas”, de acordo com a historiografia da arte."
+   }
+  ],
+  "pages": [
+   9
+  ],
+  "statement": "[Figura I: Alegoria da Vaidade, de Antônio de Pereda (1634), óleo sobre tela. Uma figura feminina com asas segura um pequeno retrato e aponta para um globo. Na mesa ao lado há joias, moedas, retratos, um castiçal e uma torre dourada com relógio. À frente, em outra mesa, estão caveiras, livros e peças de armadura.]\n\nPor volta de 1650 difundiu-se na Europa ocidental um gênero de representação pictórica bastante popular na era barroca. A historiografia da arte o denominou de Vanitas, interpretado como “vaidade”. Nesse sentido, considerando a FIGURA I, é possível afirmar que:",
+  "statementComplete": true
+ },
+ {
+  "number": 10,
+  "topicId": "por_lit_classica_barroca",
+  "subject": "Português",
+  "chapter": "A Estética Barroca",
+  "title": "Prosopopeia, o elogio que abre o Barroco",
+  "concept": "Prosopopeia (1601), de Bento Teixeira, é o marco convencional do Barroco no Brasil. É um poema épico curto de louvor ao donatário de Pernambuco.",
+  "steps": [
+   "Bosi chama a intenção do poema de “encomiástica”, isto é, elogiosa.",
+   "Procure o traço ligado ao Barroco, não só presente no texto.",
+   "O louvor a um poderoso, com linguagem elevada e hipérbole, é apontado pela banca como característica recorrente do Barroco colonial.",
+   "B lê mal: o poeta deixa aos outros o canto de Roma. C, D e E tratam de lira grega, mitologia e imitação de Camões, que são heranças clássicas.",
+   "Alternativa A."
+  ],
+  "trap": "Marcar D ou E porque são verdadeiras sobre o poema. A pergunta pede o que o aproxima do Barroco, e esses traços o aproximam do Classicismo.",
+  "retrieval": [
+   "Quem é o homenageado?",
+   "Que versos mostram o exagero do elogio?"
+  ],
+  "transfer": "Exercício autoral: por que um poeta da colônia escreveria para louvar um donatário?",
+  "criteria": [
+   "Buscava proteção ou favor de quem tinha poder.",
+   "A literatura dependia de mecenas, pois quase não havia público leitor."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "Apresenta um tom encomiástico, característica recorrente no barroco."
+   },
+   {
+    "id": "b",
+    "text": "Canta, em tom elogioso, o “Poder romano”."
+   },
+   {
+    "id": "c",
+    "text": "Faz referência direta à “Grega lira”."
+   },
+   {
+    "id": "d",
+    "text": "Faz referência direta à mitologia Greco-romana."
+   },
+   {
+    "id": "e",
+    "text": "Imita, na forma, o poema clássico de Camões intitulado “Os lusíadas”."
+   }
+  ],
+  "pages": [
+   10
+  ],
+  "statement": "Texto IV\nProsopopéia\nBento Teixeira\n\nI\nCantem Poetas o Poder Romano,\nSobmetendo Nações ao jugo duro;\nO Mantuano pinte o Rei Troiano,\nDescendo à confusão do Reino escuro;\nQue eu canto um Albuquerque soberano,\nDa Fé, da cara Pátria firme muro,\nCujo valor e ser, que o Ceo lhe inspira,\nPode estancar a Lácia e Grega lira.\n\nII\nAs Délficas irmãs chamar não quero,\nque tal invocação é vão estudo;\nAquele chamo só, de quem espero\nA vida que se espera em fim de tudo.\nEle fará meu Verso tão sincero,\nQuanto fora sem ele tosco e rudo,\nQue per rezão negar não deve o menos\nQuem deu o mais a míseros terrenos.\n\nGlossário: Délficas: musas, irmãs de Apolo; Lácia: referente ao Lácio, na Itália.\n\nTexto V\nNas palavras do crítico literário Alfredo Bosi, a intenção do poeta Bento Teixeira, ao escrever o poema épico “Prosopopeia”, é “encomiástica, e o objeto do louvor Jorge de Albuquerque Coelho, donatário da capitania de Pernambuco, que encetava a sua carreira de prosperidade graças à cana-de-açúcar. A imitação de Os Lusíadas é assídua, desde a estrutura até o uso dos chavões da mitologia e dos torneios sintáticos. [...]\n(Alfredo Bosi. História concisa da literatura, 2015.)\n\nGlossário: encomiástico: elogioso.\n\nConsiderando os dois textos (IV e V), é possível afirmar que “Prosopopeia”, de Bento Teixeira, pode ser considerado o marco inicial, no Brasil, do movimento barroco, uma vez que, dentre outras características:",
+  "statementComplete": true
+ },
+ {
+  "number": 12,
+  "topicId": "bio_ecologia",
+  "subject": "Biologia",
+  "chapter": "Introdução à Ecologia",
+  "title": "Nicho não é endereço",
+  "concept": "Habitat é onde a espécie vive. Nicho ecológico é como ela vive: o que come, quando age, que condições suporta e com quem interage.",
+  "steps": [
+   "O texto fala de espécies que se deslocam e de interações que mudam.",
+   "Pergunte o que decide se a espécie consegue viver no lugar novo.",
+   "Chegando lá, ela encontra outras presas, predadores e competidores. As interações fazem parte do nicho e podem determinar a sobrevivência.",
+   "B erra: mutações ocorrem ao acaso, a qualquer momento. C dá a definição de habitat. D troca vantajosas por neutras. E exagera: nem todas as espécies do mesmo habitat competem.",
+   "Alternativa A."
+  ],
+  "trap": "Marcar C, que traz a troca clássica de nicho por habitat. “Local onde ela ocorre” é habitat.",
+  "retrieval": [
+   "Como diferenciar habitat de nicho em uma frase?",
+   "Por que mutação neutra não é mantida por seleção natural?"
+  ],
+  "transfer": "Exercício autoral: duas espécies de aves comem na mesma árvore, uma no topo e outra na base. Têm o mesmo nicho?",
+  "criteria": [
+   "Têm o mesmo habitat, mas nichos diferentes.",
+   "Isso reduz a competição entre elas."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "as interações ecológicas correspondem a uma parte importante do nicho ecológico e podem determinar a sobrevivência de uma espécie em uma nova localidade."
+   },
+   {
+    "id": "b",
+    "text": "as mutações no DNA, relacionadas aos processos adaptativos, somente ocorrerem quando uma espécie enfrenta mudanças nos fatores físicos e biológicos do ambiente, como os provocados pelas mudanças climáticas."
+   },
+   {
+    "id": "c",
+    "text": "o nicho ecológico de uma espécie constitui o local onde ela ocorre, como por exemplo uma floresta, um riacho ou um lago, e a alteração dos fatores físicos nesses ambientes pode provocar a extinção dessa espécie."
+   },
+   {
+    "id": "d",
+    "text": "a adaptação às novas condições ambientais ocorre devido às mutações neutras, as quais são mantidas por seleção natural."
+   },
+   {
+    "id": "e",
+    "text": "todas as espécies que ocorrem em um mesmo habitat competem por recursos e podem levar à extinção competidores mais fracos."
+   }
+  ],
+  "pages": [
+   11
+  ],
+  "statement": "Leia o texto a seguir. “Diante de uma alteração no ambiente, os indivíduos podem deixar o local, morrer ou novos mutantes adaptados se estabelecerem. Por causa do aumento nas temperaturas globais, muitas espécies estão deslocando seu habitat em direção aos pólos mais frios, bem como para localidades de maior altitude. Porém, se não houver possibilidade de adaptação ou de se deslocarem para ambientes mais propícios, populações inteiras podem ser extintas no limite superior de sua tolerância térmica. [...] As interações entre as espécies também serão afetadas por causa desses deslocamentos, das alterações relacionadas às adaptações e das mortes de animais e plantas, o que, inevitavelmente, alterará as complexas inter-relações dentro dos habitats, dos ecossistemas e até mesmo dos biomas.”\n(C. Salisbury. Mongabay, 2017. Adaptado.)\n\nA partir dos conceitos presentes no texto acima, pode-se dizer que",
+  "statementComplete": true
+ },
+ {
+  "number": 13,
+  "topicId": "bio_ecologia",
+  "subject": "Biologia",
+  "chapter": "Biomagnificação",
+  "title": "Mercúrio sobe a cadeia alimentar",
+  "concept": "Biomagnificação é o aumento da concentração de uma substância não biodegradável a cada nível trófico. Ela entra com o alimento e quase não é eliminada.",
+  "steps": [
+   "O mercúrio é não biodegradável e chega à água pelo garimpo.",
+   "Siga o caminho: alga, peixe pequeno, peixe grande, ser humano.",
+   "Cada animal come muitos do nível anterior e acumula o mercúrio de todos. O topo da cadeia fica com a maior concentração.",
+   "A, B e E colocam o máximo na base ou no meio. C diz que não muda.",
+   "Alternativa D."
+  ],
+  "trap": "Confundir com a energia, que diminui ao longo da cadeia. A substância persistente faz o caminho oposto: concentra-se.",
+  "retrieval": [
+   "Por que o topo da cadeia acumula mais?",
+   "Como o garimpo atinge quem não trabalha nele?"
+  ],
+  "transfer": "Exercício autoral: para reduzir o risco, uma comunidade deve preferir peixes carnívoros ou herbívoros?",
+  "criteria": [
+   "Herbívoros, que estão em nível trófico mais baixo.",
+   "Eles tendem a ter menor concentração de mercúrio."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "os consumidores primários irão apresentar o maior nível de concentração das substâncias não biodegradáveis."
+   },
+   {
+    "id": "b",
+    "text": "os organismos produtores irão apresentar o maior nível de concentração das substâncias não biodegradáveis."
+   },
+   {
+    "id": "c",
+    "text": "os níveis de concentração das substâncias não biodegradáveis permanecem constantes ao longo da cadeia alimentar."
+   },
+   {
+    "id": "d",
+    "text": "os predadores de topo de cadeia irão apresentar o maior nível de concentração das substâncias não biodegradáveis."
+   },
+   {
+    "id": "e",
+    "text": "as substâncias não biodegradáveis apresentam maior concentração nos níveis intermediários da cadeia alimentar."
+   }
+  ],
+  "pages": [
+   12
+  ],
+  "statement": "“Uma pesquisa realizada com indígenas do povo Yanomami, do subgrupo Ninam, de nove aldeias localizadas em Roraima, mostrou que todos os participantes estão contaminados por mercúrio. Os maiores níveis de exposição foram detectados em indígenas que vivem nas aldeias localizadas mais próximas aos garimpos ilegais de ouro. [...] Os pesquisadores destacam que indígenas com níveis mais elevados de mercúrio apresentaram déficits cognitivos e danos em nervos nas extremidades, como mãos, braços, pés e pernas, com mais frequência.”\n(https://portal.fiocruz.br, 04.2024.)\n\nAtividades de mineração que despejam mercúrio (uma substância não biodegradável) em corpos d’água podem contaminar comunidades biológicas inteiras através da cadeia alimentar.\n\nSobre o processo conhecido como biomagnificação, sabe-se que",
+  "statementComplete": true
+ },
+ {
+  "number": 14,
+  "topicId": "bio_fisio_animal",
+  "subject": "Biologia",
+  "chapter": "Sangue e Imunologia",
+  "title": "O que faz a vacina de RNA mensageiro",
+  "concept": "A vacina de RNAm leva a receita de uma proteína do vírus. Os ribossomos das nossas células a produzem, o sistema imune a reconhece como antígeno e forma anticorpos e memória.",
+  "steps": [
+   "O RNAm é a molécula lida pelos ribossomos.",
+   "Siga o caminho: RNAm, proteína, resposta imune.",
+   "Ele entra no citoplasma, a célula produz a proteína antigênica e o corpo se imuniza. É a única alternativa nessa ordem.",
+   "B inventa integração ao DNA: o RNAm não entra no núcleo nem vira DNA. C, D e E fazem o RNAm agir direto no vírus.",
+   "Alternativa A."
+  ],
+  "trap": "Levar a palavra “sintetiza” ao pé da letra. Quem fabrica a proteína é o ribossomo; o RNAm é o molde. E a proteína usada é a spike, da superfície do vírus, embora a prova diga “da cápsula”.",
+  "retrieval": [
+   "Por que a vacina de RNAm não altera o DNA?",
+   "O que é um antígeno?"
+  ],
+  "transfer": "Exercício autoral: por que a vacina de RNAm não pode causar covid-19?",
+  "criteria": [
+   "Ela só tem a informação de uma proteína, não o vírus completo.",
+   "O RNAm é degradado pela célula em pouco tempo."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "O RNAm entra nas células e sintetiza a proteína antigênica induzindo a imunização."
+   },
+   {
+    "id": "b",
+    "text": "O RNAm produz o DNAc (complementar) que se integra-se no ADN hospedeiro produzindo a proteína."
+   },
+   {
+    "id": "c",
+    "text": "A proteína viral interage com o RNAm e atenua o vírus SARSCOV2 diminuindo os sintomas."
+   },
+   {
+    "id": "d",
+    "text": "A proteína viral induz os anticorpos que, em contato com o RNAm, degrada o vírus."
+   },
+   {
+    "id": "e",
+    "text": "O RNAm, por ser sintético, pode ser ativado por ondas eletromagnéticas degradando o vírus."
+   }
+  ],
+  "pages": [
+   12
+  ],
+  "statement": "A pandemia de covid-19 foi um problema de saúde mundial e, embora tratamentos exóticos como uso de antiparasitários tenham sido preconizados, a solução para o problema veio por meio do uso de vacinas. Uma dessas vacinas usava RNAm que é capaz de sintetizar a proteína da cápsula viral.\n\nIndique qual o mecanismo apresenta o funcionamento dessa vacina.",
+  "statementComplete": true
+ },
+ {
+  "number": 16,
+  "topicId": "mat_geometria_analitica",
+  "subject": "Matemática",
+  "chapter": "Posições Relativas entre Duas Retas",
+  "title": "Triângulo entre duas retas e o eixo x",
+  "concept": "Retas paralelas têm o mesmo coeficiente angular. Com ele e um ponto se escreve a equação; os vértices do triângulo saem das interseções.",
+  "steps": [
+   "r é paralela a y = −2x + 4 e passa por (4, 4). s é x = 1.",
+   "Equação de r: y − 4 = −2(x − 4), isto é, y = −2x + 12.",
+   "A é o ponto de r no eixo x: 0 = −2x + 12, x = 6. B = (1, 0). C é r com x = 1: y = 10.",
+   "Base AB = 5 e altura BC = 10, pois s é vertical. Área = 5 × 10 / 2 = 25.",
+   "Alternativa A."
+  ],
+  "trap": "Esquecer de dividir por 2 e marcar 50, que está lá à espera.",
+  "retrieval": [
+   "Por que BC é a altura do triângulo?",
+   "O que mudaria se s fosse x = 2?"
+  ],
+  "transfer": "Exercício autoral: com s: x = 2, calcule a nova área.",
+  "criteria": [
+   "Base 4 e altura −4 + 12 = 8.",
+   "Área = 16."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "25"
+   },
+   {
+    "id": "b",
+    "text": "30"
+   },
+   {
+    "id": "c",
+    "text": "36"
+   },
+   {
+    "id": "d",
+    "text": "50"
+   },
+   {
+    "id": "e",
+    "text": "60"
+   }
+  ],
+  "pages": [
+   13
+  ],
+  "statement": "Considere, no plano cartesiano, a reta s : x = 1 e a reta r que passa pelo ponto (4, 4), e é paralela à reta y = −2x+4. Sejam A e B os pontos em que as retas r e s intersectam o eixo das abscissas, respectivamente, e C o ponto de interseção de r e s.\n\nA medida da área do triângulo ABC é igual a",
+  "statementComplete": true
+ },
+ {
+  "number": 17,
+  "topicId": "mat_combinatoria",
+  "subject": "Matemática",
+  "chapter": "O Problema da Fila",
+  "title": "Casais em cadeiras com lugares vazios",
+  "concept": "Quem deve ficar junto vira um bloco. As cadeiras vazias também ocupam posição na fila, mas são iguais entre si.",
+  "steps": [
+   "São 20 cadeiras e 8 casais, ou seja, 16 pessoas. Sobram 4 cadeiras vazias.",
+   "Monte a fila com 8 blocos (casais) e 4 vazias: 12 posições.",
+   "Escolha onde ficam as vazias: 12!/(4! 8!). Distribua os 8 casais nas posições restantes: 8!.",
+   "Em cada casal, os dois podem trocar de lado: 2 opções por casal, 2⁸ no total. Resultado: 2⁸ · 12!/(4! 8!) · 8!.",
+   "Alternativa B."
+  ],
+  "trap": "Permutar as cadeiras vazias como se fossem diferentes. Isso daria 12! · 2⁸ e contaria a mesma cena 4! vezes.",
+  "retrieval": [
+   "Por que a fila tem 12 posições, e não 20?",
+   "O que representa o fator 2⁸?"
+  ],
+  "transfer": "Exercício autoral: 2 casais em 5 cadeiras, cada casal junto. Quantas maneiras?",
+  "criteria": [
+   "3 posições (2 blocos e 1 vazia): 3!/(1! 2!) = 3; casais: 2!; lados: 2².",
+   "3 × 2 × 4 = 24."
+  ],
+  "difficulty": "hard",
+  "options": [
+   {
+    "id": "a",
+    "text": "2²⁰ · 18! · 4!"
+   },
+   {
+    "id": "b",
+    "text": "2⁸ · [12!/(4! 8!)] · 8!"
+   },
+   {
+    "id": "c",
+    "text": "2⁴ · [20!/12!] · [8!/(2! 6!)]"
+   },
+   {
+    "id": "d",
+    "text": "2²⁰ · [16!/(2! 2!)] · 8!"
+   },
+   {
+    "id": "e",
+    "text": "(1/2) · [16!/(2! 2!)] · 4!"
+   }
+  ],
+  "pages": [
+   13
+  ],
+  "statement": "Em um casamento coletivo, foram dispostas vinte cadeiras em fila. No dia da cerimônia, compareceram oito casais de noivos, que devem aguardar sentados o início da celebração.\n\nDe quantas maneiras esses 8 casais podem ser dispostos nessas cadeiras de forma que cada noivo e respectiva noiva fiquem juntos, ou seja, em cadeiras adjacentes?",
+  "statementComplete": true
+ },
+ {
+  "number": 18,
+  "topicId": "mat_complexos_polinomios",
+  "subject": "Matemática",
+  "chapter": "Equações Polinomiais",
+  "title": "O resto também se anula em 1",
+  "concept": "Na divisão, F(x) = Q(x) · q(x) + R(x). Se F e Q se anulam em x = 1, R também se anula em 1.",
+  "steps": [
+   "R(x) = x³ − x² + ax − 9. F e Q são divisíveis por x − 1.",
+   "Faça x = 1: F(1) = 0 e Q(1) = 0, então R(1) = 0.",
+   "1 − 1 + a − 9 = 0, logo a = 9.",
+   "R(x) = x³ − x² + 9x − 9 = x²(x − 1) + 9(x − 1) = (x − 1)(x² + 9). Raízes: 1 e ±3i.",
+   "Alternativa C."
+  ],
+  "trap": "Resolver x² = −9 como ±9i, que leva a D. A raiz quadrada de 9 é 3.",
+  "retrieval": [
+   "Por que R(1) = 0 mesmo sem conhecer q(x)?",
+   "Como agrupar x³ − x² + 9x − 9?"
+  ],
+  "transfer": "Exercício autoral: se R(x) = x² + bx − 6 nas mesmas condições, qual é a outra raiz?",
+  "criteria": [
+   "R(1) = 0 dá b = 5.",
+   "x² + 5x − 6 = (x − 1)(x + 6): a outra raiz é −6."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "{−3, −1, 3}"
+   },
+   {
+    "id": "b",
+    "text": "{−i, 3, i}"
+   },
+   {
+    "id": "c",
+    "text": "{−3i, 1, 3i}"
+   },
+   {
+    "id": "d",
+    "text": "{−9i, −1, 9i}"
+   },
+   {
+    "id": "e",
+    "text": "{−√3 i, 1, √3 i}"
+   }
+  ],
+  "pages": [
+   13
+  ],
+  "statement": "Dados os polinômios F(x) e Q(x), ao dividir F(x) por Q(x) encontra-se como resto o polinômio R(x) = x³ − x² + ax − 9. Sabe-se que F(x) e Q(x) são divisíveis pelo binômio x − 1.\n\nO conjunto que contém todas as raízes do polinômio R(x) é",
+  "statementComplete": true
+ },
+ {
+  "number": 19,
+  "topicId": "mat_sequencias_matrizes",
+  "subject": "Matemática",
+  "chapter": "Discussão de Sistemas Lineares",
+  "title": "Quando o sistema tem uma só solução",
+  "concept": "Um sistema 2 × 2 é possível e determinado quando o determinante dos coeficientes é diferente de zero. Se for zero, compare as equações: ou são a mesma, ou se contradizem.",
+  "steps": [
+   "Sistema: 3x + ky = 2 e x − y = 1.",
+   "Determinante: 3 · (−1) − k · 1 = −3 − k.",
+   "É diferente de zero quando k ≠ −3: solução única.",
+   "Se k = −3, a primeira vira 3x − 3y = 2, mas a segunda, vezes 3, dá 3x − 3y = 3. Impossível.",
+   "Alternativa E."
+  ],
+  "trap": "Marcar C, que inverte a condição: o sistema é impossível só quando k = −3.",
+  "retrieval": [
+   "O que acontece com as retas quando k = −3?",
+   "Que valor no lugar do 2 tornaria o sistema indeterminado com k = −3?"
+  ],
+  "transfer": "Exercício autoral: classifique 2x + my = 4 e x + 3y = 2 para m = 6.",
+  "criteria": [
+   "A primeira equação é o dobro da segunda.",
+   "Possível e indeterminado."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "possível e determinado para qualquer k ∈ ℝ"
+   },
+   {
+    "id": "b",
+    "text": "possível e indeterminado para qualquer k ∈ ℝ"
+   },
+   {
+    "id": "c",
+    "text": "impossível se k ≠ −3"
+   },
+   {
+    "id": "d",
+    "text": "possível e indeterminado se k = 3"
+   },
+   {
+    "id": "e",
+    "text": "possível e determinado se k ≠ −3"
+   }
+  ],
+  "pages": [
+   13
+  ],
+  "statement": "Considere k ∈ ℝ e o sistema de equações lineares cujas incógnitas reais são representadas por x e y:\n\n3x + ky = 2\nx − y = 1\n\nDe acordo com o número de soluções, o sistema linear dado é classificado como",
+  "statementComplete": true
+ },
+ {
+  "number": 20,
+  "topicId": "mat_geometria_analitica",
+  "subject": "Matemática",
+  "chapter": "Estudo Analítico da Reta",
+  "title": "Ponto médio entrega a reta",
+  "concept": "As coordenadas do ponto médio são as médias das coordenadas das extremidades. Com um ponto em cada reta, isso dá duas equações.",
+  "steps": [
+   "A está em y = 3x: A = (a, 3a). B está em y = −x/5: B = (b, −b/5). M = (3, 1).",
+   "Escreva as médias: a + b = 6 e 3a − b/5 = 2.",
+   "Da segunda, 15a − b = 10. Somando com a primeira: 16a = 16, a = 1 e b = 5. Então A = (1, 3) e B = (5, −1).",
+   "Inclinação: (−1 − 3)/(5 − 1) = −1. Por A: y = −x + 4. No eixo y, x = 0 e y = 4.",
+   "Alternativa C."
+  ],
+  "trap": "Igualar a soma das ordenadas a 1, sem multiplicar por 2. A média é 1; a soma é 2.",
+  "retrieval": [
+   "Por que usar uma incógnita só para cada ponto?",
+   "Como conferir que M está na reta encontrada?"
+  ],
+  "transfer": "Exercício autoral: qual é o ponto em que essa reta corta o eixo x?",
+  "criteria": [
+   "0 = −x + 4.",
+   "(4, 0)."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "(0, −2)"
+   },
+   {
+    "id": "b",
+    "text": "(0, 2)"
+   },
+   {
+    "id": "c",
+    "text": "(0, 4)"
+   },
+   {
+    "id": "d",
+    "text": "(0, 5)"
+   },
+   {
+    "id": "e",
+    "text": "(0, 8)"
+   }
+  ],
+  "pages": [
+   13
+  ],
+  "statement": "Sejam r a reta de equação y = mx + b, A e B os pontos em que essa reta intersecta as retas s₁: y = 3x e s₂: y = −x/5, respectivamente. O ponto M = (3, 1) é o ponto médio do segmento AB.\n\nAs coordenadas do ponto em que a reta r intersecta o eixo das ordenadas é",
+  "statementComplete": true
+ }
+]
