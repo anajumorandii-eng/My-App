@@ -1,0 +1,101 @@
+{
+ "board": "UFJF",
+ "year": 2027,
+ "phase": "PISM Módulo III · 2º dia",
+ "version": "Dia 2",
+ "examUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/12/Pism-3-Dia-2-Saude.pdf",
+ "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/12/PISM-3-Dia-2.pdf",
+ "answerKeyNote": "gabarito publicado pela banca antes da fase de recursos; ainda pode mudar",
+ "excludedNumbers": [],
+ "idPrefix": "ufjf_2027_d2",
+ "sourceFile": "UFJF_PISM_2027_modulo3_dia_2.pdf",
+ "totalQuestions": 20,
+ "firstNumber": 1,
+ "optionIds": "abcde",
+ "selectedNumbers": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "answerKeyFormat": "ufjf",
+ "keyMarker": "MÓDULO 3 – DIA 2",
+ "examSha256": "bb1a746bd54b1a53d2dcaf274859bb500824f58ee2ab45d43919eeae2445686a",
+ "answerKeySha256": "cc0f0db593c50cdc2fd96b79af6de788592e91e143b34c1c451f18e0d586b1a3",
+ "answerKeyTextSha256": "6f64273e0214d3112abad798a10bc8eb0662904f80ead71a5783d6f4a6eaa376",
+ "answerKeyTextFile": "gabaritos/UFJF/ufjf-2027-d2.txt",
+ "itemsFile": "scripts/data/ufjf-2027-d2-expansao.json",
+ "media": [
+  {
+   "page": 3,
+   "url": "/question-media/oficiais/ufjf-2027-d2/p03.webp",
+   "sha256": "7fea4577984ba0468101c9bf83f72173af6b695d3b23cb6b889bf12236c45b2c"
+  },
+  {
+   "page": 4,
+   "url": "/question-media/oficiais/ufjf-2027-d2/p04.webp",
+   "sha256": "8fd54f8be26dd16b48927c01fa0360b03d127f101b61458c400cd8ea783428ad"
+  },
+  {
+   "page": 5,
+   "url": "/question-media/oficiais/ufjf-2027-d2/p05.webp",
+   "sha256": "75bb4afcb89648d0158a30b6e0c945bf3ec2cf3332304f9356592b871f127f92"
+  },
+  {
+   "page": 6,
+   "url": "/question-media/oficiais/ufjf-2027-d2/p06.webp",
+   "sha256": "3e711aa0bb859106b17dc1a58747e8c05b4e584673f642798d2447b7fa868282"
+  },
+  {
+   "page": 7,
+   "url": "/question-media/oficiais/ufjf-2027-d2/p07.webp",
+   "sha256": "72eb7fd5edaf464dc05d139f8e48d249ee4ba2f4d52df492ad4fc02baf07a36c"
+  },
+  {
+   "page": 8,
+   "url": "/question-media/oficiais/ufjf-2027-d2/p08.webp",
+   "sha256": "ca80d663b96483ac0d0133e5055357ade56b32edd3b19548fcadcbf98d6b5db2"
+  },
+  {
+   "page": 9,
+   "url": "/question-media/oficiais/ufjf-2027-d2/p09.webp",
+   "sha256": "f2f72d0c617415a4c36e74af04cbed51d49cf2f07408657f8e77221a7cd4e93a"
+  },
+  {
+   "page": 10,
+   "url": "/question-media/oficiais/ufjf-2027-d2/p10.webp",
+   "sha256": "21feb5d745bc3db76e5990ae6a419a7908a604ff524cd2840fc0e2dfa7a842bc"
+  },
+  {
+   "page": 11,
+   "url": "/question-media/oficiais/ufjf-2027-d2/p11.webp",
+   "sha256": "9bed579127756f9ebd3d29616180aa34ccd85fda966aecc940b663aee842b456"
+  },
+  {
+   "page": 12,
+   "url": "/question-media/oficiais/ufjf-2027-d2/p12.webp",
+   "sha256": "7a8b8f461a04415958cbc930bd2f3ed1c342f4a75423986febe0215d531284da"
+  },
+  {
+   "page": 13,
+   "url": "/question-media/oficiais/ufjf-2027-d2/p13.webp",
+   "sha256": "4c79c79cb540e4a25e9a330757f6b3cff3c5c42b04cf3b1b7eb7f9a43aa889f7"
+  }
+ ]
+}

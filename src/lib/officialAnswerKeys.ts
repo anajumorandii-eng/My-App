@@ -1,7 +1,7 @@
 import { readComvestAnswerKey, readUfmsAnswerKey, type ReviewedOfficialSource } from './officialExamExpansion';
 
 export interface OfficialBatchSource extends ReviewedOfficialSource {
-  answerKeyFormat: 'comvest' | 'fuvest' | 'vunesp' | 'vunesp-transcrito' | 'enem' | 'ufms';
+  answerKeyFormat: 'comvest' | 'fuvest' | 'vunesp' | 'vunesp-transcrito' | 'enem' | 'ufms' | 'ufjf';
   keyMarker: string;
   examSha256: string;
   answerKeySha256: string;
@@ -86,6 +86,24 @@ export function readOfficialAnswerKey(text: string, source: OfficialBatchSource)
         if (pairs.length !== 2) throw new Error('Linha incompleta do gabarito ENEM.');
         for (const pair of pairs) add(pair[1], pair[2]);
       }
+      break;
+    }
+    case 'ufjf': {
+      // O PISM recomeça a numeração em 1 a cada dia, então a "versão" é o dia:
+      // sem ela as questões do 2º dia passariam por repetidas. Depois dos
+      // recursos a banca às vezes aceita duas letras ("B/D", "C ou E"); o banco
+      // só guarda uma resposta certa, e a questão é excluída como as anuladas.
+      const day = source.version.match(/^Dia ([12])$/)?.[1];
+      if (source.board !== 'UFJF' || !day || source.firstNumber !== 1 || source.totalQuestions !== 20 ||
+          !new RegExp(`MÓDULO 3 – DIA ${day}\\b`).test(text)) throw new Error('Dia do PISM incompatível.');
+      const lines = text.split('\n').filter(line => line.trim());
+      lines.forEach((line, i) => {
+        const numbers = line.match(/(?:^|\s)((?:\d{2}\s+)*\d{2})\s*$/)?.[1].split(/\s+/);
+        if (!numbers || numbers.length < 5) return;
+        const letters = [...(lines[i + 1] ?? '').matchAll(/ANULADA|[A-E](?:\s*(?:\/|ou)\s*[A-E])?(?=\s|$)/g)].map(m => m[0]);
+        if (letters.length !== numbers.length) throw new Error('Linha incompleta do gabarito UFJF.');
+        numbers.forEach((n, k) => add(n, /^[A-E]$/.test(letters[k]) ? letters[k] : 'anulada'));
+      });
       break;
     }
     default: throw new Error('Formato de gabarito desconhecido.');

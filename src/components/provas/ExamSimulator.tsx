@@ -236,7 +236,7 @@ function SimulatorSetup({ questions, board, boardName, defaultMinutes, initialFo
   const [requestedCount, setRequestedCount] = useState<number | null>(null);
   const [customMinutes, setCustomMinutes] = useState<string | null>(null);
   const canonical = canonicalExamBoard(board);
-  const supportsBlocks = canonical === 'FAMERP' || canonical === 'UNIFESP';
+  const supportsBlocks = canonical === 'FAMERP' || canonical === 'UNIFESP' || canonical === 'UFJF';
   // Começa pela edição completa mais antiga para reservar as mais recentes.
   const chosen = editions.find((item) => editionIdentifier(item) === editionKey)
     ?? (initialFormat ? editions.at(0) : editions.filter((item) => item.isComplete).at(-1)) ?? editions.at(-1);

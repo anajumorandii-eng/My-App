@@ -1,0 +1,1064 @@
+[
+ {
+  "number": 1,
+  "topicId": "fis_circuitos",
+  "subject": "Física",
+  "chapter": "Medidores Elétricos",
+  "title": "Medir sem atrapalhar",
+  "concept": "O amperímetro entra em série, com resistência interna muito baixa. O voltímetro entra em paralelo, com resistência interna muito alta.",
+  "steps": [
+   "As alternativas falam de resistência interna e de posição no circuito.",
+   "Pergunte o que cada medidor faria com a corrente se tivesse a resistência errada.",
+   "Em série, um amperímetro de resistência alta reduziria a corrente que quer medir. Por isso ela deve ser baixa.",
+   "Voltímetro de resistência baixa desviaria corrente (A); C e D trocam série e paralelo; em série a corrente é a mesma em todos os pontos (E).",
+   "Alternativa B."
+  ],
+  "trap": "Inverter os dois aparelhos. Lembre: amperímetro ideal é um fio (R = 0); voltímetro ideal é um circuito aberto (R infinita).",
+  "retrieval": [
+   "O que acontece se um amperímetro for ligado em paralelo com uma lâmpada?",
+   "Qual a resistência do voltímetro ideal?"
+  ],
+  "transfer": "Exercício autoral: um amperímetro de 1 Ω é posto em série com um resistor de 9 Ω e fonte de 10 V. Que corrente ele marca, e qual seria sem ele?",
+  "criteria": [
+   "Com o aparelho: 10/10 = 1 A.",
+   "Sem ele: 10/9 ≈ 1,1 A, então o medidor alterou a leitura."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "A resistência elétrica interna do voltímetro deve ser baixa para que este equipamento interfira pouco na medida."
+   },
+   {
+    "id": "b",
+    "text": "A resistência elétrica interna do amperímetro deve ser baixa para que este equipamento interfira pouco na medida."
+   },
+   {
+    "id": "c",
+    "text": "O amperímetro deve ser colocado em paralelo com elemento do circuito onde se quer medir a corrente."
+   },
+   {
+    "id": "d",
+    "text": "O voltímetro deve ser colocado em série com trecho do circuito onde se quer medir a diferença de potencial (ddp)."
+   },
+   {
+    "id": "e",
+    "text": "A medida da corrente num amperímetro, em um circuito em série, muda dependendo da distância deste aparelho à fonte de tensão."
+   }
+  ],
+  "pages": [
+   3
+  ],
+  "statement": "Em relação à qualidade e configuração de medida de um voltímetro e de um amperímetro, assinale a alternativa CORRETA.",
+  "statementComplete": true
+ },
+ {
+  "number": 2,
+  "topicId": "fis_eletrostatica",
+  "subject": "Física",
+  "chapter": "Força Elétrica: Lei de Coulomb",
+  "title": "Duas esferas em equilíbrio",
+  "concept": "No equilíbrio, a soma das forças é zero. Com o fio inclinado, a tração se divide em uma parte vertical (equilibra o peso) e uma horizontal (equilibra a força elétrica).",
+  "steps": [
+   "m = 0,3 kg, g = 10 m/s², θ = 60° com a vertical. Peso: P = 3 N.",
+   "Decomponha a tração de uma esfera.",
+   "Vertical: T·cos 60° = 3, então T = 6 N. Horizontal: F = T·sen 60° = 6 · √3/2 = 3√3 N.",
+   "Com √3 ≈ 1,73, F ≈ 5,2 N. É o mesmo que F = P·tan 60°.",
+   "Alternativa E."
+  ],
+  "trap": "Medir o ângulo a partir da horizontal: daria F = 3 · tan 30° ≈ 1,7 N (B). O ângulo dado é com a vertical.",
+  "retrieval": [
+   "Que componente da tração equilibra o peso?",
+   "Por que não foi preciso usar a lei de Coulomb?"
+  ],
+  "transfer": "Exercício autoral: qual seria a força elétrica se o ângulo fosse 45°?",
+  "criteria": [
+   "F = P · tan 45°.",
+   "F = 3 N."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "0,6 N"
+   },
+   {
+    "id": "b",
+    "text": "1,7 N"
+   },
+   {
+    "id": "c",
+    "text": "2,6 N"
+   },
+   {
+    "id": "d",
+    "text": "3,0 N"
+   },
+   {
+    "id": "e",
+    "text": "5,2 N"
+   }
+  ],
+  "pages": [
+   3
+  ],
+  "statement": "Num laboratório, duas esferas condutoras idênticas e muito pequenas, de massa 0,3 Kg cada, estão suspensas por dois fios ideais presos em um mesmo ponto de suspensão O, dentro de um recipiente com vácuo onde cada fio forma um ângulo de θ = 60° com a vertical. Considere g = 10 m/s², sen 60° = √3/2 e cos 60° = 1/2.\n\n[Figura: do ponto O partem dois fios, um para cada lado, cada um formando ângulo θ com a vertical. Na ponta de cada fio há uma esfera, as duas na mesma altura.]\n\nQual o módulo da força elétrica entre as cargas?",
+  "statementComplete": true
+ },
+ {
+  "number": 3,
+  "topicId": "fis_fisica_moderna",
+  "subject": "Física",
+  "chapter": "Noções Básicas de Física Quântica",
+  "title": "Efeito fotoelétrico",
+  "concept": "A energia do fóton paga a função trabalho e o que sobra vira energia cinética: hf = φ + Ec.",
+  "steps": [
+   "Ec máxima = 3,6 eV e φ = 4,7 eV.",
+   "Some para achar a energia do fóton e só então converta para joule.",
+   "E = 8,3 eV = 8,3 · 1,6 × 10⁻¹⁹ ≈ 1,33 × 10⁻¹⁸ J.",
+   "f = E/h = 1,33 × 10⁻¹⁸ / 6,63 × 10⁻³⁴ ≈ 2,0 × 10¹⁵ Hz.",
+   "Alternativa D. É ultravioleta, faixa coerente com arrancar elétrons da prata."
+  ],
+  "trap": "Subtrair em vez de somar: 4,7 − 3,6 = 1,1 eV. Outro erro é parar na energia em joule (13,3 × 10⁻¹⁹) e marcar B.",
+  "retrieval": [
+   "O que é a função trabalho?",
+   "Qual seria a frequência mínima para arrancar elétrons da prata?"
+  ],
+  "transfer": "Exercício autoral: com luz de fótons de 4,0 eV, sairiam elétrons dessa prata?",
+  "criteria": [
+   "Não, porque 4,0 eV é menor que 4,7 eV.",
+   "Aumentar a intensidade não muda isso: a energia de cada fóton é a mesma."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "1,8 × 10⁻¹⁹ Hz"
+   },
+   {
+    "id": "b",
+    "text": "13,3 × 10⁻¹⁹ Hz"
+   },
+   {
+    "id": "c",
+    "text": "5,0 × 10⁻¹⁶ Hz"
+   },
+   {
+    "id": "d",
+    "text": "2,0 × 10¹⁵ Hz"
+   },
+   {
+    "id": "e",
+    "text": "2,7 × 10¹⁶ Hz"
+   }
+  ],
+  "pages": [
+   3
+  ],
+  "statement": "Um experimento realizado no laboratório de Física Moderna mostrou que fotoelétrons são ejetados com energia cinética máxima de 3,6 eV de uma superfície de prata, cuja função trabalho é φ = 4,7 eV.\n\nDados: h = 6,63 × 10⁻³⁴ J·s, 1 eV = 1,6 × 10⁻¹⁹ J.\n\nCalcule a frequência da radiação eletromagnética incidente utilizada para remover elétrons desta superfície.",
+  "statementComplete": true
+ },
+ {
+  "number": 4,
+  "topicId": "fis_circuitos",
+  "subject": "Física",
+  "chapter": "Corrente Elétrica",
+  "title": "O ramo apagado do pisca-pisca",
+  "concept": "Em série, uma interrupção corta a corrente de todo o ramo. Em paralelo, cada ramo tem a mesma tensão e funciona sozinho.",
+  "steps": [
+   "São 220 lâmpadas e só 10 apagaram, todas do mesmo ramo.",
+   "Compare o que cada ligação preveria.",
+   "Se o ramo estivesse em série com o resto, tudo apagaria. Como o resto continuou aceso, ele está em paralelo.",
+   "A corrente total cai quando um ramo se abre, então D é falsa.",
+   "Alternativa E. Dentro do ramo, as 10 estão em série entre si."
+  ],
+  "trap": "Confundir a ligação dentro do ramo (série) com a do ramo em relação ao circuito (paralelo), que é a perguntada.",
+  "retrieval": [
+   "O que ocorre com a corrente total quando um ramo se abre?",
+   "Como estão ligadas as 10 lâmpadas entre si?"
+  ],
+  "transfer": "Exercício autoral: em 220 V, com ramos de 10 lâmpadas iguais em série, qual a tensão em cada lâmpada?",
+  "criteria": [
+   "A tensão do ramo se divide por 10.",
+   "22 V em cada uma."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "série com o restante do circuito, pois as demais lâmpadas, dos outros ramos, permanecem acesas."
+   },
+   {
+    "id": "b",
+    "text": "série com o restante do circuito, pois a diferença de potencial é a mesma para todas as lâmpadas."
+   },
+   {
+    "id": "c",
+    "text": "série com o restante do circuito, pois o circuito se interrompe quando ao menos uma lâmpada queima."
+   },
+   {
+    "id": "d",
+    "text": "paralelo com o restante do circuito, e a corrente total permanece a mesma, independente do número de lâmpadas acesas."
+   },
+   {
+    "id": "e",
+    "text": "paralelo com o restante do circuito, pois a queima de uma lâmpada do ramo não impede o funcionamento dos demais ramos."
+   }
+  ],
+  "pages": [
+   4
+  ],
+  "statement": "João decidiu enfeitar sua pequena árvore de Natal com um pisca-pisca contendo 220 lâmpadas. Ao ligar o pisca-pisca a uma tomada, ele percebeu que 10 lâmpadas estavam apagadas. Considere que as 10 lâmpadas apagadas pertencem a um mesmo ramo do circuito.\n\nDe acordo com essas observações, pode-se afirmar que o ramo das lâmpadas queimadas do pisca-pisca está associado em",
+  "statementComplete": true
+ },
+ {
+  "number": 5,
+  "topicId": "fis_eletromagnetismo",
+  "subject": "Física",
+  "chapter": "Indução Eletromagnética: Lei de Lenz",
+  "title": "O ímã se aproxima",
+  "concept": "Lei de Lenz: a corrente induzida cria um campo que se opõe à variação do fluxo. Se um polo norte chega, a face voltada para ele vira norte.",
+  "steps": [
+   "O polo norte aponta para a espira, e o ímã está à direita dela. O observador também está à direita.",
+   "Decida que polo a espira precisa mostrar ao ímã e aplique a mão direita.",
+   "Ao aproximar, o fluxo aumenta. A face direita vira norte para repelir o ímã. Quem vê uma face norte de frente enxerga corrente anti-horária.",
+   "Ímã parado não varia o fluxo, então não há corrente (C, D e E).",
+   "Alternativa A."
+  ],
+  "trap": "Copiar o sentido desenhado na figura. O enunciado avisa que ele é arbitrário.",
+  "retrieval": [
+   "Que condição é necessária para haver corrente induzida?",
+   "O que muda se o ímã se afastar?"
+  ],
+  "transfer": "Exercício autoral: qual o sentido da corrente, para o mesmo observador, se o polo sul se aproximar?",
+  "criteria": [
+   "A face direita precisa virar sul.",
+   "Corrente no sentido horário."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "Ao fazer o ímã se aproximar da espira, o sentido da corrente induzida será anti-horário."
+   },
+   {
+    "id": "b",
+    "text": "Ao fazer o ímã se aproximar da espira, o sentido da corrente induzida será horário."
+   },
+   {
+    "id": "c",
+    "text": "Para gerar uma corrente, o ímã deve estar parado em algum lugar no interior da espira."
+   },
+   {
+    "id": "d",
+    "text": "Quando o ímã está parado em relação à espira na posição mostrada na figura, uma corrente flui no sentido anti-horário."
+   },
+   {
+    "id": "e",
+    "text": "Quando o ímã está parado em relação à espira na posição mostrada na figura, uma corrente flui no sentido horário."
+   }
+  ],
+  "pages": [
+   4
+  ],
+  "statement": "Considere um ímã posicionado próximo e à direita de uma espira, como mostra a figura. O ímã está alinhado ao eixo central perpendicular ao plano da espira, com seu polo norte apontado para a espira. Note que, como um exemplo, a figura define arbitrariamente uma possível corrente induzida (i) que percorre a espira.\n\n[Figura: uma espira vertical, com uma seta i marcada como “sentido horário da corrente”. À direita dela, no eixo, um ímã em barra com o polo N do lado da espira e o S do outro lado. Uma seta dupla indica que o ímã pode se mover ao longo do eixo.]\n\nConsiderando um observador posicionado ao lado do ímã, ou seja, à direita da espira, marque a opção CORRETA.",
+  "statementComplete": true
+ },
+ {
+  "number": 6,
+  "topicId": "qui_modelos_atomicos",
+  "subject": "Química",
+  "chapter": "Evolução dos Modelos Atômicos",
+  "title": "O que Bohr postulou",
+  "concept": "No modelo de Bohr, o elétron ocupa órbitas de energia fixa e não emite nelas. Só há troca de energia quando ele salta de uma para outra.",
+  "steps": [
+   "A cor dos fogos vem de elétrons que receberam calor.",
+   "Lembre os dois sentidos do salto: para fora absorve, para dentro emite.",
+   "Ao voltar para uma órbita de menor energia, o elétron libera a diferença como luz, de cor própria de cada elemento.",
+   "Perto do núcleo a energia é menor (A) e fixa (B); em órbita permitida não há emissão nem espiral (C); ir para longe absorve (E).",
+   "Alternativa D."
+  ],
+  "trap": "Trocar energia com distância: a órbita mais interna é a de menor energia.",
+  "retrieval": [
+   "Quando o elétron absorve energia?",
+   "Por que cada elemento tem cores próprias?"
+  ],
+  "transfer": "Exercício autoral: um elétron salta de −3,4 eV para −13,6 eV. Ele emite ou absorve, e quanto?",
+  "criteria": [
+   "Emite, porque vai para um nível de menor energia.",
+   "A diferença: 10,2 eV."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "Um elétron em determinada órbita possui energia constante e, quanto mais perto do núcleo estiver, maior sua energia."
+   },
+   {
+    "id": "b",
+    "text": "Um elétron na órbita mais próxima do núcleo possui energia variável e está em um estado excitado."
+   },
+   {
+    "id": "c",
+    "text": "Um elétron na primeira órbita emitirá energia e, portanto, se moverá em forma espiral em direção ao núcleo."
+   },
+   {
+    "id": "d",
+    "text": "Um elétron perde parte de sua energia na forma de luz quando ele passa para uma órbita de menor energia."
+   },
+   {
+    "id": "e",
+    "text": "Um elétron que passa para uma órbita mais distante do núcleo emite energia na forma de radiação eletromagnética."
+   }
+  ],
+  "pages": [
+   5
+  ],
+  "statement": "A emissão de luz colorida pelos fogos de artifício ocorre quando os íons metálicos que compõem o material recebem energia na forma de calor, o que provoca uma movimentação de elétrons entre as camadas da eletrosfera. Em 1913, o físico dinamarquês Niels Bohr (1885-1962) propôs um modelo atômico por meio do qual tentou explicar a emissão de luz com coloração característica de cada elemento químico, observada nos espectros de linhas de emissão.\n\nDentre as afirmativas a seguir, selecione a que compreende um dos postulados de Bohr.",
+  "statementComplete": true
+ },
+ {
+  "number": 7,
+  "topicId": "qui_organica_reacoes",
+  "subject": "Química",
+  "chapter": "Polímeros",
+  "title": "Borracha e elasticidade",
+  "concept": "Polímeros são macromoléculas de muitas unidades. Elastômeros são os que esticam e voltam à forma, naturais ou sintéticos.",
+  "steps": [
+   "O texto compara a borracha natural, do látex, com a sintética.",
+   "Teste cada definição em um exemplo conhecido, como o polietileno.",
+   "A borracha sintética é um elastômero, com elasticidade marcante.",
+   "Termoplástico amolece com calor e pode ser remodelado (A); são centenas ou milhares de monômeros (B); plástico é sólido no uso (C); monômeros diferentes só existem em copolímeros, e o polietileno tem um só (D).",
+   "Alternativa E. A redação é ampla: a elasticidade acentuada vale para os elastômeros, não para todo polímero sintético."
+  ],
+  "trap": "Marcar D. Ela descreve copolímeros; muitos polímeros sintéticos repetem um único monômero.",
+  "retrieval": [
+   "O que distingue termoplástico de termofixo?",
+   "O que é um copolímero?"
+  ],
+  "transfer": "Exercício autoral: o que a vulcanização muda na borracha?",
+  "criteria": [
+   "Cria pontes de enxofre entre as cadeias.",
+   "Ela fica mais resistente e volta melhor à forma."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "classificam-se como termoplásticos quando, ao serem submetidos ao calor, perdem suas propriedades."
+   },
+   {
+    "id": "b",
+    "text": "compõem-se por até dez monômeros, sendo essa limitação determinada pela sua estrutura tridimensional."
+   },
+   {
+    "id": "c",
+    "text": "são denominados como plásticos quando possuem resistência à tração mecânica e estão no estado líquido."
+   },
+   {
+    "id": "d",
+    "text": "são formados por monômeros diferentes, que se repetem ao longo da cadeia, formando uma macromolécula."
+   },
+   {
+    "id": "e",
+    "text": "possuem propriedade elástica mais acentuada, sendo a borracha sintética classificada como elastômero."
+   }
+  ],
+  "pages": [
+   5
+  ],
+  "statement": "O látex é composto por partículas muito pequenas de borracha natural, sendo, portanto, um polímero natural. Entretanto, também existem as borrachas fabricadas, classificadas como polímeros sintéticos. Esses dois tipos de polímeros possuem características que os assemelham e outras que os diferenciam.\n\nOs polímeros sintéticos",
+  "statementComplete": true
+ },
+ {
+  "number": 8,
+  "topicId": "qui_eletroquimica",
+  "subject": "Química",
+  "chapter": "Introdução ao Estudo das Pilhas e Baterias",
+  "title": "Quem dá e quem recebe elétrons",
+  "concept": "Na pilha, elétrons saem de quem se oxida (ânodo) e chegam a quem se reduz (cátodo). Prótons não participam.",
+  "steps": [
+   "Zn(s) vira Zn²⁺ e Cu²⁺ vira Cu(s).",
+   "Compare as cargas antes e depois.",
+   "O zinco vai de 0 a +2: perdeu 2 elétrons. O cobre vai de +2 a 0: ganhou os 2.",
+   "D e E falam de prótons, que ficam no núcleo; A e B põem o cobre metálico, que é produto, como doador.",
+   "Alternativa C."
+  ],
+  "trap": "Ler a equação de trás para a frente e pôr o cobre metálico como doador.",
+  "retrieval": [
+   "Quem é o agente redutor?",
+   "Em que eletrodo ocorre a oxidação?"
+  ],
+  "transfer": "Exercício autoral: escreva as duas semirreações.",
+  "criteria": [
+   "Zn → Zn²⁺ + 2 e⁻.",
+   "Cu²⁺ + 2 e⁻ → Cu."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "elétrons dos átomos de cobre, Cu, para os íons de cobre, Cu²⁺."
+   },
+   {
+    "id": "b",
+    "text": "elétrons dos átomos de cobre, Cu, para os íons de zinco, Zn²⁺."
+   },
+   {
+    "id": "c",
+    "text": "elétrons dos átomos de zinco, Zn, para os íons de cobre, Cu²⁺."
+   },
+   {
+    "id": "d",
+    "text": "prótons dos átomos de zinco, Zn, para os íons de cobre, Cu²⁺."
+   },
+   {
+    "id": "e",
+    "text": "prótons dos átomos de zinco, Zn, para os átomos de cobre, Cu."
+   }
+  ],
+  "pages": [
+   6
+  ],
+  "statement": "As pilhas e baterias são objetos comuns em nossas vidas. Estão em nossos computadores, celulares, tablets, relógios, entre outros equipamentos. Historicamente, muitos pesquisadores contribuíram para que tenhamos essas fontes de energia, como, por exemplo, John Frederic Daniell (1790-1845), responsável pela conhecida pilha de Daniell, que possui como equação química global:\n\nZn(s) + Cu²⁺(aq) ⇄ Cu(s) + Zn²⁺(aq)\n\nNa equação química global da pilha de Daniell, está representada a transferência de",
+  "statementComplete": true
+ },
+ {
+  "number": 9,
+  "topicId": "qui_organica_reacoes",
+  "subject": "Química",
+  "chapter": "Álcoois",
+  "title": "Do álcool ao ácido",
+  "concept": "Álcool primário oxida a aldeído e depois a ácido carboxílico. Álcool secundário para na cetona.",
+  "steps": [
+   "O álcool tem 3 carbonos (C₃H₈O) e o produto tem um O a mais e dois H a menos (C₃H₆O₂).",
+   "Dois oxigênios em um produto de oxidação de álcool apontam para ácido carboxílico.",
+   "Com 3 carbonos: CH₃CH₂COOH, ácido propanoico. O álcool de partida é o propan-1-ol.",
+   "Propanal e propanona são C₃H₆O, com um oxigênio só; 1-butanol e ácido butanoico têm 4 carbonos.",
+   "Alternativa C."
+  ],
+  "trap": "Parar na primeira etapa e marcar propanal. A fórmula C₃H₆O₂ mostra que a oxidação seguiu até o ácido.",
+  "retrieval": [
+   "Por que o propan-2-ol não serve como ponto de partida?",
+   "Qual a fórmula molecular do propanal?"
+  ],
+  "transfer": "Exercício autoral: que produto o propan-2-ol daria na oxidação?",
+  "criteria": [
+   "Propanona (acetona).",
+   "C₃H₆O, que resiste a nova oxidação em condições brandas."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "1-Butanol"
+   },
+   {
+    "id": "b",
+    "text": "Ácido butanoico"
+   },
+   {
+    "id": "c",
+    "text": "Ácido propanoico"
+   },
+   {
+    "id": "d",
+    "text": "Propanal"
+   },
+   {
+    "id": "e",
+    "text": "Propanona"
+   }
+  ],
+  "pages": [
+   6
+  ],
+  "statement": "Um álcool de fórmula molecular C₃H₈O é oxidado a um composto de fórmula C₃H₆O₂.\n\nQual o nome desse composto obtido?",
+  "statementComplete": true
+ },
+ {
+  "number": 10,
+  "topicId": "qui_organica_fundamentos",
+  "subject": "Química",
+  "chapter": "Isomeria",
+  "title": "Carbonos quirais do ácido chiquímico",
+  "concept": "Carbono quiral tem quatro ligantes diferentes. Carbono de dupla ligação ou de carbonila não pode ser.",
+  "steps": [
+   "O anel tem seis carbonos: uma dupla C=C, um deles ligado ao COOH, três com OH e um CH₂.",
+   "Risque os que não podem: os dois da dupla, o CH₂ e o carbono do COOH.",
+   "Sobram os três C–OH. Cada um tem H, OH e dois caminhos do anel diferentes entre si.",
+   "Os caminhos diferem porque o anel não é simétrico: de um lado há a dupla com COOH, do outro o CH₂.",
+   "Alternativa C: 3 carbonos quirais."
+  ],
+  "trap": "Contar o carbono ligado ao COOH. Ele faz a dupla do anel, tem só três ligantes e não é quiral.",
+  "retrieval": [
+   "Por que o CH₂ não é quiral?",
+   "Quantos estereoisômeros, no máximo, 3 carbonos quirais permitem?"
+  ],
+  "transfer": "Exercício autoral: se a dupla do anel fosse hidrogenada, quantos carbonos quirais haveria?",
+  "criteria": [
+   "O carbono ligado ao COOH passaria a ter quatro ligantes diferentes.",
+   "Seriam 4."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "1"
+   },
+   {
+    "id": "b",
+    "text": "2"
+   },
+   {
+    "id": "c",
+    "text": "3"
+   },
+   {
+    "id": "d",
+    "text": "4"
+   },
+   {
+    "id": "e",
+    "text": "5"
+   }
+  ],
+  "pages": [
+   6
+  ],
+  "statement": "O ácido chiquímico, cuja estrutura é mostrada abaixo, está presente em plantas como o anis estrelado, sendo um precursor do fármaco Tamiflu, o qual é usado como antiviral.\n\n[Estrutura: anel de seis carbonos com uma dupla ligação. Um dos carbonos da dupla está ligado a um grupo COOH. Indo pelo anel a partir do outro carbono da dupla, há três carbonos seguidos, cada um com um grupo OH, e depois um carbono CH₂, que fecha o anel no carbono do COOH.]\n\nAnalisando sua estrutura, quantos átomos de carbono assimétrico (carbonos quirais) essa substância possui?",
+  "statementComplete": true
+ },
+ {
+  "number": 11,
+  "topicId": "geo_geopolitica_regional",
+  "subject": "Geografia",
+  "chapter": "Geografia do Oriente Médio",
+  "title": "Irã, Hezbollah e Ormuz",
+  "concept": "O Irã projeta poder por meio de aliados armados, como o Hezbollah no Líbano. EUA e Israel tentam cortar esse apoio e conter o programa nuclear iraniano.",
+  "steps": [
+   "O enunciado trata dos ataques de EUA e Israel ao Irã em fevereiro de 2026.",
+   "Procure exageros nas alternativas: “consolidando”, “grande maioria”, “radical e imediata”, “mobilização imediata”.",
+   "A C descreve uma motivação conhecida, sem exagero: reduzir o apoio financeiro iraniano a grupos como o Hezbollah.",
+   "Arábia Saudita e Catar são parceiros dos EUA (A); refugiados tendem a ir antes para países vizinhos (B); a matriz energética não muda de imediato (D); Japão e Alemanha não são aliados militares do Irã (E).",
+   "Alternativa C."
+  ],
+  "trap": "Marcar D porque a primeira metade é correta: o fechamento de Ormuz encarece o petróleo. O erro está na “radical e imediata mudança na matriz energética”.",
+  "retrieval": [
+   "Por que o estreito de Ormuz é estratégico?",
+   "Que relação há entre Irã e Hezbollah?"
+  ],
+  "transfer": "Exercício autoral: explique em duas frases como um bloqueio em Ormuz chega ao preço do combustível no Brasil.",
+  "criteria": [
+   "Cai a oferta que sai do Golfo Pérsico e o preço internacional sobe.",
+   "O preço interno acompanha a cotação e o dólar, mesmo com produção nacional."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "Os ataques ao território do Irã levaram à reconfiguração das alianças militares no Oriente Médio, consolidando o apoio dos países da região, como Arábia Saudita e Qatar, aos iranianos, e afastando-os da histórica cooperação militar com os EUA."
+   },
+   {
+    "id": "b",
+    "text": "Um dos desdobramentos do conflito consiste no aumento consubstancial do fluxo de refugiados do Irã, que se direcionaram, em grande maioria, para os países da União Europeia."
+   },
+   {
+    "id": "c",
+    "text": "Dentre as motivações dos ataques americanos e israelenses, destaca-se a tentativa de erodir o apoio financeiro do Irã a grupos considerados terroristas pelo Ocidente, como é o caso do Hezbollah no Líbano."
+   },
+   {
+    "id": "d",
+    "text": "O fechamento do estreito de Ormuz pelo Irã trouxe implicações significativas para a economia global, como o aumento do preço do petróleo, que levou à radical e imediata mudança na matriz energética global."
+   },
+   {
+    "id": "e",
+    "text": "Os ataques ao território iraniano levaram à mobilização imediata da ajuda militar e financeira ao país por parte de grandes potências, como China, Rússia, Japão e Alemanha."
+   }
+  ],
+  "pages": [
+   7
+  ],
+  "statement": "A geopolítica global contemporânea é caracterizada pela existência simultânea de uma multiplicidade de acontecimentos que transformam e balizam os destinos da comunidade internacional, como a conflagração de diversos conflitos entre os Estados. Dentre eles, destacam-se os ataques lançados pelos Estados Unidos e por Israel ao território do Irã em fevereiro de 2026, os quais tiveram repercussões na geopolítica da região do Oriente Médio e no mundo.\n\nDiante dessa realidade, assinale a alternativa CORRETA sobre as características e condicionantes deste conflito.",
+  "statementComplete": true
+ },
+ {
+  "number": 12,
+  "topicId": "geo_globalizacao_economica",
+  "subject": "Geografia",
+  "chapter": "Blocos Econômicos",
+  "title": "Quem integra o quê",
+  "concept": "Cada organização regional tem membros, data e finalidade próprios. A prova troca um desses três elementos.",
+  "steps": [
+   "São cinco organizações: UE, UNASUL, União Africana, ASEAN e Organização de Xangai.",
+   "Teste membros, data e função de cada uma.",
+   "A União Africana foi lançada em 2002, no lugar da OUA, reúne os 55 países do continente e tem corte e comissão de direitos humanos.",
+   "Nenhum país entrou na UE depois do Brexit (A); a UNASUL se esvaziou e não substituiu o Mercosul (B); China, Japão e Coreia do Sul não são da ASEAN (D); a Organização de Xangai não tem defesa coletiva como a da OTAN (E).",
+   "Alternativa C."
+  ],
+  "trap": "Confundir ASEAN com ASEAN+3. Os três gigantes do Leste Asiático dialogam com o bloco, mas não são membros.",
+  "retrieval": [
+   "Que organização a União Africana substituiu?",
+   "Cite três membros da ASEAN."
+  ],
+  "transfer": "Exercício autoral: diferencie bloco econômico de aliança militar, com um exemplo de cada.",
+  "criteria": [
+   "Bloco reduz barreiras ao comércio, como o Mercosul.",
+   "Aliança prevê defesa mútua, como a OTAN."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "A União Europeia vem expandindo consideravelmente o número de países membros desde a saída do Reino Unido do bloco, com a inclusão de oito novos membros, todos eles da ex-Iugoslávia."
+   },
+   {
+    "id": "b",
+    "text": "A UNASUL (União das Nações Sul-Americanas) constitui atualmente o principal mecanismo de integração regional na América do Sul, substituindo outros blocos regionais, como o MERCOSUL."
+   },
+   {
+    "id": "c",
+    "text": "A União Africana foi formada no ano de 2002 e abriga todos os países do continente africano. A instituição é voltada para a cooperação nas esferas política, econômica, cultural e securitária, e possui um avançado sistema regional de direitos humanos."
+   },
+   {
+    "id": "d",
+    "text": "A ASEAN (Associação das Nações do Sudeste Asiático) foi criada ainda na época da Guerra Fria. Entre seus principais membros, destacam-se países como China, Japão e Coreia do Sul."
+   },
+   {
+    "id": "e",
+    "text": "A Organização de Cooperação de Xangai, organização regional da Ásia Central, funciona como um mecanismo de defesa regional semelhante à OTAN (Organização do Tratado do Atlântico Norte) para defesa da região."
+   }
+  ],
+  "pages": [
+   7
+  ],
+  "statement": "A partir do período pós-Guerra Fria, na esteira da globalização econômica, os países inauguraram ou consolidaram diversas iniciativas de cooperação em escala regional, como a criação de blocos econômicos.\n\nA respeito da emergência dos blocos econômicos, assinale a alternativa CORRETA.",
+  "statementComplete": true
+ },
+ {
+  "number": 13,
+  "topicId": "geo_globalizacao_economica",
+  "subject": "Geografia",
+  "chapter": "Unilateralismo e Multilateralismo",
+  "title": "A disputa com a China",
+  "concept": "Unilateralismo é agir sem negociar em organismos coletivos. Tarifas, controle de tecnologia e pressão sobre aliados são instrumentos dele.",
+  "steps": [
+   "O texto fala em ganhos imediatos, tarifas amplas e perda de prestígio.",
+   "Elimine o que contradiz o próprio texto e fatos conhecidos.",
+   "A disputa com a China organiza a política externa: guerra comercial, corrida tecnológica e influência sobre outros países.",
+   "A União Europeia também foi tarifada (B); não houve invasão da Groenlândia (C); não há jazidas petrolíferas importantes na Faixa de Gaza, e o conflito tem raízes territoriais e nacionais (D); as tropas continuam no Japão e na Coreia do Sul (E).",
+   "Alternativa A."
+  ],
+  "trap": "Aceitar C porque Trump falou em controlar a Groenlândia. Declaração não é invasão.",
+  "retrieval": [
+   "O que o texto quer dizer com “a atração deu lugar à negociação”?",
+   "Que medida citada no texto é unilateral?"
+  ],
+  "transfer": "Exercício autoral: como uma tarifa dos EUA sobre produtos chineses pode afetar o Brasil?",
+  "criteria": [
+   "Pode abrir espaço para exportações brasileiras, como a soja para a China.",
+   "Pode desviar produtos chineses para cá e pressionar a indústria."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "A competição estratégica entre China e Estados Unidos é um dos marcos da política internacional atual, o que motiva diversas medidas por parte de Donald Trump, como guerras comerciais, corrida tecnológica e disputas por influência sobre os países."
+   },
+   {
+    "id": "b",
+    "text": "A política trumpista de impor tarifas comerciais a diversos Estados teve como notória exceção os membros da União Europeia, em razão do objetivo dos Estados Unidos de fortalecer econômica e militarmente a região do Atlântico-Norte."
+   },
+   {
+    "id": "c",
+    "text": "Um dos pilares da atual política externa estadunidense consiste em manter o continente americano sob o controle militar direto dos Estados Unidos, como ilustra a recente invasão do território da Groelândia pelas forças armadas do país."
+   },
+   {
+    "id": "d",
+    "text": "No Oriente Médio, as tensões envolvendo Israel, Líbano, Palestina e Irã têm como motivação histórica a dependência de petróleo da região para a economia dos Estados Unidos, sobretudo as jazidas petrolíferas da Faixa de Gaza."
+   },
+   {
+    "id": "e",
+    "text": "No continente asiático, a recente retirada de todas as tropas militares e dos equipamentos armados de países como Japão, Coreia do Sul e Taiwan sinalizam um desinteresse de Donald Trump pela região."
+   }
+  ],
+  "pages": [
+   8
+  ],
+  "statement": "Texto 1\nA mudança americana: com Donald Trump, os EUA abriram mão de um dos pilares de sua política externa\nEm vez de investir hoje para construir influência amanhã, a nova política externa da Casa Branca privilegia ganhos imediatos; a atração deu lugar à negociação.\n(Fábio Gallo. www.estadao.com.br, 07.08.2026.)\n\nA partir do ano de 2025, a crescente percepção da comunidade internacional em torno de um relativo declínio da hegemonia dos Estados Unidos passou a ganhar força com os movimentos erráticos do novo presidente do país, Donald Trump. A adoção de medidas unilaterais, como a imposição de tarifas sobre a maioria esmagadora dos países e a conflagração de conflitos com países rivais, tem levado ao enfraquecimento do prestígio dos Estados Unidos em escala global.\n\nAssinale a alternativa CORRETA sobre a atuação política e internacional dos Estados Unidos no novo mandato do presidente Donald Trump.",
+  "statementComplete": true
+ },
+ {
+  "number": 14,
+  "topicId": "geo_globalizacao_economica",
+  "subject": "Geografia",
+  "chapter": "Blocos Econômicos",
+  "title": "União Europeia além do comércio",
+  "concept": "Os blocos têm graus: zona de livre comércio, união aduaneira, mercado comum e união econômica e monetária. A UE foi mais longe e criou também políticas comuns.",
+  "steps": [
+   "As alternativas citam CECA, NAFTA/USMCA, UE, Mercosul e Conselho de Cooperação do Golfo.",
+   "Confira data, membros e grau de integração.",
+   "O tratado de Maastricht, assinado em 1992, criou a UE, que cuida de mercado comum e também de migração, política externa e segurança.",
+   "A CECA é de 1951 e tinha seis países (A); o USMCA tem só três membros (B); o Mercosul busca o mercado comum, não uma união monetária (D); Turquia e Irã não são do Conselho do Golfo (E).",
+   "Alternativa C."
+  ],
+  "trap": "Marcar D porque a meta do Mercosul parece mesmo distante. O objetivo do Tratado de Assunção é o mercado comum.",
+  "retrieval": [
+   "Qual a diferença entre zona de livre comércio e união aduaneira?",
+   "Quais eram os seis países da CECA?"
+  ],
+  "transfer": "Exercício autoral: em que grau de integração estão, na prática, o USMCA e o Mercosul?",
+  "criteria": [
+   "USMCA: zona de livre comércio.",
+   "Mercosul: união aduaneira imperfeita, com exceções à tarifa externa comum."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "Criada em 1957, a Comunidade Europeia do Carvão e do Aço, envolvendo todos os atuais membros da União Europeia (UE), foi o embrião deste bloco econômico."
+   },
+   {
+    "id": "b",
+    "text": "O Acordo de Livre Comércio da América do Norte (NAFTA), hoje chamado USMCA (Acordo EUA-México-Canadá), foi criado para eliminar barreiras alfandegárias na América do Norte, passando a abrigar os países da América Central e do Caribe."
+   },
+   {
+    "id": "c",
+    "text": "A União Europeia, criada em 1992, não apenas estabelece um mercado comum, mas também gere domínios inerentes dos Estados que compõem este bloco, tais como assuntos relacionados a migração, política externa e segurança."
+   },
+   {
+    "id": "d",
+    "text": "O MERCOSUL, criado em 1991, tem como objetivo primordial o estabelecimento de uma união econômica e monetária entre seus membros, porém essa meta ainda se mostra distante de ser alcançada."
+   },
+   {
+    "id": "e",
+    "text": "O Conselho de Cooperação do Golfo foi formado no início da década de 1980 e tem como finalidade a criação de uma união aduaneira entre as principais economias da região, em particular Arábia Saudita, Turquia e Irã."
+   }
+  ],
+  "pages": [
+   9
+  ],
+  "statement": "Assinale a alternativa CORRETA sobre o processo de integração regional, a criação de blocos econômicos e a emergência de órgãos multilaterais após a Segunda Guerra Mundial.",
+  "statementComplete": true
+ },
+ {
+  "number": 15,
+  "topicId": "geo_populacao_urbana_brasil",
+  "subject": "Geografia",
+  "chapter": "Estrutura Étnica e Fluxos Migratórios",
+  "title": "Venezuelanos no Brasil",
+  "concept": "O fluxo recente para o Brasil é sobretudo Sul-Sul: vem de países latino-americanos, com destaque para a Venezuela em crise.",
+  "steps": [
+   "O texto dá dois dados: 1 milhão de imigrantes em 2022 e 72% latino-americanos.",
+   "Use os 72% para eliminar e o censo para confirmar.",
+   "Os venezuelanos são o maior grupo, com cerca de 270 mil pessoas em 2022.",
+   "A e B contrariam a maioria latino-americana; os portugueses formam o segundo grupo. O forte fluxo do Oriente Médio é do começo do século XX (D). A década de 1980 foi de crise, a “década perdida” (E).",
+   "Alternativa C."
+  ],
+  "trap": "Aceitar E por causa da queda da imigração. Ela ocorreu, mas a causa dada, “forte crescimento econômico”, é falsa.",
+  "retrieval": [
+   "Por onde entra a maior parte dos venezuelanos?",
+   "O que é migração Sul-Sul?"
+  ],
+  "transfer": "Exercício autoral: calcule que parte do total de imigrantes os venezuelanos representavam em 2022.",
+  "criteria": [
+   "270 mil em 1 milhão.",
+   "Cerca de 27%, mais de um quarto."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "Ao longo da década de 2010, os europeus foram os principais imigrantes internacionais no Brasil, em razão da crise econômica europeia de 2012."
+   },
+   {
+    "id": "b",
+    "text": "O censo de 2022 revelou que o segundo maior contingente dos imigrantes internacionais que residem no Brasil tem origem no continente africano."
+   },
+   {
+    "id": "c",
+    "text": "Dos cerca de um milhão de imigrantes internacionais que vivem no Brasil, aproximadamente 270 mil são venezuelanos, segundo os dados do censo de 2022."
+   },
+   {
+    "id": "d",
+    "text": "Na década de 1960 houve importante crescimento no número de imigrantes internacionais no Brasil, vindos sobretudo do Oriente Médio."
+   },
+   {
+    "id": "e",
+    "text": "Apesar do forte crescimento econômico do Brasil na década de 1980, o fluxo de imigrantes internacionais mostrou-se em declínio, em razão das rígidas políticas migratórias instauradas no período da redemocratização do país."
+   }
+  ],
+  "pages": [
+   9
+  ],
+  "statement": "Texto 2\nImigrantes no Brasil: 72% são latino-americanos\nDe 2010 a 2022, o número de imigrantes no Brasil cresceu de 592 mil para 1 milhão, um aumento de 70,3%\n(https://jornal.usp.br, 05.02.2026.)\n\nCom base nos seus conhecimentos sobre os fluxos migratórios internacionais e o papel do Brasil nessa dinâmica, assinale a alternativa CORRETA.",
+  "statementComplete": true
+ },
+ {
+  "number": 16,
+  "topicId": "his_primeira_republica_vargas",
+  "subject": "História",
+  "chapter": "A Era Vargas: o Governo Constitucional (1934-1937)",
+  "title": "Direitos de 1934 e informalidade",
+  "concept": "A Constituição de 1934 elevou direitos trabalhistas ao texto constitucional. Eles dependem de vínculo formal, que o trabalhador informal não tem.",
+  "steps": [
+   "Texto 1: salário mínimo, oito horas, férias, indenização. Texto 2: 37,5% de informais, 38,5 milhões de pessoas.",
+   "Pergunte o que acontece com o primeiro texto quando o segundo é verdade.",
+   "Sem registro, a pessoa não alcança férias, limite de jornada nem indenização: a informalidade enfraquece conquistas históricas.",
+   "O texto é da Constituição, não da CLT, que é de 1943 (A); C e E celebram a perda de direitos; os aplicativos em geral não reconhecem vínculo (D).",
+   "Alternativa B."
+  ],
+  "trap": "Marcar A por associar Vargas à CLT. A fonte do Texto 1 indica a Constituição de 1934.",
+  "retrieval": [
+   "Que ano separa a Constituição de 1934 da CLT?",
+   "Que direito do Texto 1 um entregador informal não tem?"
+  ],
+  "transfer": "Exercício autoral: a taxa de informalidade caiu. Isso resolve o problema apontado na alternativa B?",
+  "criteria": [
+   "Não: 37,5% ainda são 38,5 milhões de pessoas.",
+   "A queda melhora o quadro, mas o acesso a direitos segue desigual."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "o primeiro texto é um recorte da CLT (Consolidação das Leis do Trabalho), que foi introduzida no governo de Getúlio Vargas e não representa mais a dinâmica atual do trabalho."
+   },
+   {
+    "id": "b",
+    "text": "o trabalho informal enfraquece conquistas históricas da cidadania trabalhista no Brasil introduzidas pela Constituição de 1934, limitando o acesso a direitos e meios institucionais de proteção."
+   },
+   {
+    "id": "c",
+    "text": "as leis trabalhistas de 1934 foram reformadas com o passar do tempo, de modo que, hoje, entende-se que não há mais necessidade de sua existência, dado o progresso econômico brasileiro."
+   },
+   {
+    "id": "d",
+    "text": "as novas formas de trabalho do século XXI exercidas por meio de aplicativos internacionais permanecem amparando trabalhadores e trabalhadoras com direitos trabalhistas históricos."
+   },
+   {
+    "id": "e",
+    "text": "a informalidade é fruto de um processo de expansão econômica e que representa um novo momento de conquista de direitos dos trabalhadores e das trabalhadoras, livres de rotinas impostas pelos patrões."
+   }
+  ],
+  "pages": [
+   10
+  ],
+  "statement": "Texto 1\n[...]\nArt. 121. A lei promoverá o amparo da produção e estabelecerá as condições do trabalho, na cidade e nos campos, tendo em vista a proteção social do trabalhador e os interesses econômicos do país. § 1º A legislação do trabalho observará os seguintes preceitos, além de outros que colimem melhorar as condições do trabalhador:\na) Proibição de diferença de salário para um mesmo trabalho, por motivo de idade, sexo, nacionalidade ou estado civil;\nb) Salário mínimo, capaz de satisfazer, conforme as condições de cada região, as necessidades normais do trabalhador;\nc) Trabalho diário não excedente de oito horas, reduzíveis, mas só prorrogáveis nos casos previstos em lei;\nd) Proibição do trabalho a menores de 14 anos; de trabalho noturno a menores de 16; e em indústrias insalubres, a menores de 18 anos e a mulheres;\ne) Repouso hebdomadário, de preferência aos domingos;\nf) Férias anuais remuneradas;\ng) Indenização do trabalhador dispensado sem justa causa;\n[...]\n(www.planalto.gov.br. Constituição de 1934. Adaptado.)\n\nTexto 2\nA taxa de informalidade atingiu, no trimestre de novembro de 2025 a janeiro de 2026, o menor patamar desde o trimestre encerrado em julho de 2020, registrando 37,5%, o que representa 38,5 milhões de trabalhadores informais. No trimestre móvel anterior, tinha registrado 37,8%, e, no mesmo trimestre de 2024, 38,4%.\n(https://agenciabrasil.ebc.com.br. Adaptado.)\n\nConsiderando os elementos introduzidos pela Constituição de 1934 (Texto 1) e os desafios contemporâneos do trabalho informal no Brasil (Texto 2), nota-se que",
+  "statementComplete": true
+ },
+ {
+  "number": 17,
+  "topicId": "his_primeira_republica_vargas",
+  "subject": "História",
+  "chapter": "A Era Vargas: o Estado Novo",
+  "title": "Lazer sob tutela do Estado",
+  "concept": "O Estado Novo (1937-1945) usou cultura e comunicação para formar o trabalhador que queria: rádio, DIP, censura, festas cívicas.",
+  "steps": [
+   "O texto fala em investimento na comunicação “como forma de controle ideológico”.",
+   "Busque a alternativa em que o Estado participa e dirige, sem proibir tudo.",
+   "A forte presença estatal na produção cultural junta os três adjetivos: paternalista (concede), autoritário (controla) e populista (fala às massas).",
+   "O texto cita o setor privado como produtor de cultura, o que derruba B e C; não houve proibição geral do lazer operário (A) nem autonomia comunitária (D).",
+   "Alternativa E."
+  ],
+  "trap": "Imaginar que controle é o mesmo que monopólio (C). O próprio texto menciona o “surgimento do setor privado como produtor de cultura”.",
+  "retrieval": [
+   "O que foi o DIP?",
+   "Que trecho do texto afasta a ideia de monopólio?"
+  ],
+  "transfer": "Exercício autoral: como o rádio serviu a esse projeto?",
+  "criteria": [
+   "Levou a mensagem do governo a quem não lia, com a Hora do Brasil.",
+   "Uniu lazer, como música e futebol, à imagem de Vargas."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "da proibição de que a classe operária desenvolvesse formas de lazer associadas a seus pertencimentos culturais."
+   },
+   {
+    "id": "b",
+    "text": "do impedimento da atuação de setores privados no desenvolvimento de atividades de lazer para a classe operária."
+   },
+   {
+    "id": "c",
+    "text": "da criação de empresas estatais que possuíam o monopólio da produção artística e esportiva voltada para todos os segmentos sociais."
+   },
+   {
+    "id": "d",
+    "text": "do incentivo estatal a processos de organização comunitária para a produção de atividades de lazer autorreguladas."
+   },
+   {
+    "id": "e",
+    "text": "da formulação de políticas do lazer caracterizadas pela forte presença do Estado Brasileiro na produção cultural."
+   }
+  ],
+  "pages": [
+   11
+  ],
+  "statement": "Texto 3\nOutro ponto que foi fundamental para o desenvolvimento do lazer foi a formação de uma classe urbana, conjuntamente com o desenvolvimento tecnológico promovido pela política econômica de Vargas. Este foi um caminho trilhado para a consolidação das bases políticas e sociais do desenvolvimento do lazer brasileiro. O lazer começou, portanto, a ser delineado a partir do desenvolvimento urbano, com o surgimento de classes sociais; do tempo livre e, também, de grupos sociais que exigiam atividades de lazer. A urbanização promovida por Vargas e ao mesmo tempo seu investimento na comunicação, como forma de controle ideológico, foram os passos necessários para a consolidação do lazer como prática dos operários, classe média e burguesia ou como forma de investimento econômico, isto é, surgimento do setor privado como produtor de cultura e a cultura como objeto de alienação.\n(Marco Antonio Bettine de Almeida. “Lazer no Estado Novo e os usos do tempo livre”, 2006.)\n\nEm relação à cultura, o modo paternalista, autoritário e populista de atuação de Getúlio Vargas no contexto do Estado Novo (1937-1945) é justificado por meio",
+  "statementComplete": true
+ },
+ {
+  "number": 18,
+  "topicId": "his_republica_liberal_atual",
+  "subject": "História",
+  "chapter": "República Liberal (1945-1964): Democracia em Tempos de Guerra Fria",
+  "title": "Romper a lei para defendê-la",
+  "concept": "Em novembro de 1955, o general Lott depôs o presidente interino para garantir a posse de JK. A Constituição foi defendida por um ato de força.",
+  "steps": [
+   "Texto 4: o movimento “abriu exceção” para novas fraturas. Texto 5: o embate “perdurou até abril de 1964”.",
+   "Os dois autores ligam 1955 ao que veio depois. Procure a alternativa que faz essa ligação.",
+   "Romper a ordem para salvá-la criou precedente e manteve os militares como árbitros da política.",
+   "B e D veem fortalecimento da legalidade, contra o Texto 4; C e E negam o padrão duradouro, contra os dois.",
+   "Alternativa A."
+  ],
+  "trap": "Marcar D: a posse de JK foi mesmo garantida. A segunda parte, que o episódio enfraqueceu soluções extralegais, contradiz os textos e 1964.",
+  "retrieval": [
+   "Quem era Lott e o que ele fez em 1955?",
+   "O que significa “abriu exceção”, no Texto 4?"
+  ],
+  "transfer": "Exercício autoral: por que o episódio é chamado de “contragolpe preventivo”?",
+  "criteria": [
+   "Foi um ato de força contra um golpe que se preparava para impedir a posse de JK.",
+   "O fim era legalista, mas o meio foi militar."
+  ],
+  "difficulty": "hard",
+  "options": [
+   {
+    "id": "a",
+    "text": "a crise de 1955 evidencia a permanência de uma cultura política em que a ruptura da ordem constitucional pode ser mobilizada como instrumento de sua própria defesa, indicando a recorrência do intervencionismo militar como mecanismo de arbitragem das disputas políticas no Brasil."
+   },
+   {
+    "id": "b",
+    "text": "o episódio de 1955 expressa um esforço de reacomodação institucional que, embora marcado por tensões, contribuiu para o fortalecimento progressivo dos mecanismos de controle civil sobre as Forças Armadas nas décadas seguintes."
+   },
+   {
+    "id": "c",
+    "text": "a atuação militar na crise sucessória de 1955 deve ser interpretada como resultado de disputas políticas específicas daquele contexto, sem que isso implique a existência de uma tradição mais ampla de intervenção militar na política brasileira."
+   },
+   {
+    "id": "d",
+    "text": "a defesa da posse de Juscelino Kubitschek representou um momento de afirmação da legalidade constitucional que reduziu significativamente a legitimidade de soluções extralegais no interior do sistema político brasileiro."
+   },
+   {
+    "id": "e",
+    "text": "a convergência entre diferentes setores militares em 1955 expressa a formação circunstancial de alianças internas às Forças Armadas, sem implicar, contudo, a consolidação de um padrão duradouro de intervenção na política brasileira."
+   }
+  ],
+  "pages": [
+   11,
+   12
+  ],
+  "statement": "Texto 4\nPara evitar que a Constituição fosse violada, o próprio movimento a estiolou e abriu exceção para posteriores fraturas do texto constitucional. [...] O manejo especioso das leis serviu para justificar a ruptura da legalidade constitucional ou judicializar soluções autoritárias.\n(Carlos Fico. Utopia autoritária brasileira, 2025.)\n\nTexto 5\nMas o embate extrapolou o campo legal. As ideias de rompimento institucional ganharam força nas vozes não só de Lacerda e dos militares alinhados com a ideia de intervenção. [...] Este bloco deu continuidade às suas atuações, cada vez mais radicalizadas, contra a crescente participação dos setores populares no cenário político nacional [...] O embate perdurou até abril de 1964.\n(Karla Carloni. Marechal Henrique Teixeira Lott: a opção das esquerdas, 2014.)\n\nA partir dos Textos 4 e 5, sobre o tema acerca da crise político-militar de 1955, bem como de suas implicações para a relação entre legalidade e intervenção na política brasileira, pode-se afirmar que",
+  "statementComplete": true
+ },
+ {
+  "number": 19,
+  "topicId": "his_republica_liberal_atual",
+  "subject": "História",
+  "chapter": "O Brasil Atual",
+  "title": "Privatização, lama e papel do Estado",
+  "concept": "Os governos FHC privatizaram e criaram agências reguladoras. Os governos Lula ampliaram políticas sociais e o papel do Estado, sem abandonar o mercado nem o equilíbrio fiscal.",
+  "steps": [
+   "A charge liga 1997, ano da venda da Vale, a 2015, com lama saindo do balde da privatização.",
+   "Procure a alternativa que aceita o efeito de longo prazo e descreve o governo Lula sem “tudo” ou “nada”.",
+   "A C fala em inflexão com continuidade: mais regulação e política social, mantida a lógica de mercado.",
+   "A diz que nada mudou; B, que houve ruptura completa; D contradiz a charge; E nega a relação que a imagem afirma.",
+   "Alternativa C. Atenção a um erro do enunciado: o rompimento de 2015 foi o da barragem de Fundão, em Mariana. O de Brumadinho foi em janeiro de 2019."
+  ],
+  "trap": "Escolher um extremo. Em questões que comparam governos, continuidade total e ruptura total costumam ser as falsas.",
+  "retrieval": [
+   "Em que ano a Vale do Rio Doce foi privatizada?",
+   "Qual a diferença entre os desastres de Mariana e Brumadinho?"
+  ],
+  "transfer": "Exercício autoral: cite uma continuidade e uma mudança entre os governos FHC e Lula.",
+  "criteria": [
+   "Continuidade: metas de inflação, câmbio flutuante e superávit primário.",
+   "Mudança: ampliação das transferências de renda e do papel dos bancos públicos."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "A crítica presente na charge perde consistência quando comparada ao governo Lula, pois a manutenção das diretrizes macroeconômicas demonstra que não houve alteração significativa no papel do Estado, sendo os dois governos expressão de um mesmo projeto econômico."
+   },
+   {
+    "id": "b",
+    "text": "A charge indica que os impactos negativos associados às privatizações foram revertidos no governo Lula, o que demonstra uma ruptura completa com o modelo neoliberal e a retomada integral do nacional-desenvolvimentismo, marcado pela substituição da lógica de mercado pelo planejamento estatal."
+   },
+   {
+    "id": "c",
+    "text": "A charge sugere que as privatizações do governo FHC, ao reduzirem a intervenção estatal em setores estratégicos, podem gerar efeitos estruturais de longo prazo; nesse contexto, o governo Lula promoveu uma inflexão ao ampliar o papel regulador e social do Estado, sem eliminar totalmente a lógica de mercado."
+   },
+   {
+    "id": "d",
+    "text": "A imagem sugere que as privatizações fortaleceram a capacidade do Estado de regular setores estratégicos, o que explica a ausência de problemas estruturais posteriores, reforçando a ideia de que o modelo neoliberal ampliou a eficiência e a estabilidade econômica do país."
+   },
+   {
+    "id": "e",
+    "text": "A associação entre políticas econômicas e efeitos de longa duração, implícita na charge, é inadequada, pois tais medidas devem ser compreendidas como respostas conjunturais, sem relação com processos estruturais ou com as mudanças observadas nos governos posteriores."
+   }
+  ],
+  "pages": [
+   12,
+   13
+  ],
+  "statement": "Imagem 1\n[Charge de Bira e Sergio Olivier (2015), em duas partes. À esquerda, com a data 1997, uma caricatura de Fernando Henrique Cardoso, sorridente, despeja um balde em que se lê “privatização”. À direita, com a data 2015, a lama que sai do balde cobre o logotipo e o nome da Vale do Rio Doce.]\n\nA charge relaciona as privatizações dos anos 1990 ao desastre de Brumadinho de 2015, sugerindo que decisões político-econômicas geram efeitos de longo prazo na sociedade e problematizando o papel do Estado e do mercado nesse processo.\n\nA partir dessa leitura e do debate sobre neoliberalismo, assinale a alternativa que interpreta CORRETAMENTE a imagem, ao compará-la aos governos de Fernando Henrique Cardoso (FHC) (1995-2002) e Luiz Inácio Lula da Silva (2003-2010).",
+  "statementComplete": true
+ },
+ {
+  "number": 20,
+  "topicId": "soc_estratificacao_desigualdade",
+  "subject": "Sociologia",
+  "chapter": "Desigualdade Racial no Brasil",
+  "title": "Quando o algoritmo repete o racismo",
+  "concept": "Racismo estrutural é o que se reproduz nas instituições e nos sistemas, mesmo sem intenção declarada. Um algoritmo treinado com dados enviesados repete o viés.",
+  "steps": [
+   "O mesmo aparelho foi lido como arma na mão de um homem negro (88%) e como dispositivo eletrônico na mão de pessoas de origem asiática (68%).",
+   "Pergunte o que produz a diferença: a imagem é quase a mesma, muda a pessoa.",
+   "O sistema aprendeu associações entre pessoas negras e violência. A lógica algorítmica dá nova forma ao racismo estrutural.",
+   "A, B, C e E trazem temas que o texto não trata: genética, movimentos negros, disputa entre ferramentas e plataformas educacionais.",
+   "Alternativa D."
+  ],
+  "trap": "Achar que a máquina é neutra porque não tem opinião. Ela reproduz os padrões dos dados com que foi treinada.",
+  "retrieval": [
+   "O que é aprendizagem de máquina?",
+   "Que comparação do texto prova o viés?"
+  ],
+  "transfer": "Exercício autoral: que risco esse erro traz se a ferramenta for usada por uma polícia?",
+  "criteria": [
+   "Pessoas negras seriam mais abordadas ou tratadas como ameaça por engano.",
+   "O erro pareceria objetivo, por vir de um sistema técnico, e seria mais difícil de contestar."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "pela produção de novos paradigmas científicos nas áreas da Genética e da Sociologia que subsidiam a tentativa de acabar com políticas públicas de ações afirmativas para pessoas negras."
+   },
+   {
+    "id": "b",
+    "text": "pelo uso das redes sociais, por parte dos movimentos negros, como mecanismos de difusão de dados estatísticos que confirmam o caráter inapropriado de políticas de reparação histórica para a população negra."
+   },
+   {
+    "id": "c",
+    "text": "pela disputa entre diversas ferramentas de Inteligência Artificial Generativa em torno da apropriação oficial das perspectivas produzidas por pesquisas situadas nos estudos críticos da branquitude."
+   },
+   {
+    "id": "d",
+    "text": "pela lógica algorítmica, que rege dispositivos computacionais de subjetivação, como um sistema que potencializa e dá materialidade à subjetividade emergente das dinâmicas do racismo estrutural."
+   },
+   {
+    "id": "e",
+    "text": "por disputas de narrativas em torno do conteúdo validado por plataformas digitais educacionais sobre o real efeito do tráfico transatlântico de pessoas escravizadas para a situação da população negra atual."
+   }
+  ],
+  "pages": [
+   13
+  ],
+  "statement": "Texto 6\nA Google Cloud é uma plataforma para a chamada ‘computação em nuvens’, como um serviço com uma série de ferramentas que rodam nos servidores do Google. Entre essas ferramentas está o aplicativo Cloud Vision, uma das aplicações de inteligência artificial da plataforma que tem como principal propósito analisar imagens com base em técnicas de machine learning (aprendizagem de máquina). Ou seja, trata-se de uma ferramenta online usada para produção de análise de imagens com base em técnicas automatizadas de inteligência artificial. Em abril de 2020, o jornalista Nicolas Kayser-Bril publicou em seu perfil no Twitter uma análise que realizou, usando o aplicativo Cloud Vision, de uma imagem em que um homem negro mede a temperatura de outra pessoa com um termômetro infravermelho. Na análise, o aplicativo marcou a probabilidade de 88% da ferramenta que aparece na mão do homem ser uma arma de fogo. Já em uma imagem bastante semelhante, mas com personagens humanos de origem asiática, o aplicativo Cloud Vision destaca como mais provável (68%) que a ferramenta na imagem seja algo tecnológico, como um dispositivo eletrônico.\n(Mozart Linhares da Silva e Willian Fernandes Araújo. “Biopolítica, racismo estrutural-algorítmico e subjetividade”, 2020. Adaptado.)\n\nO texto evidencia que os processos históricos de marginalização e violência contra a população negra vêm, na contemporaneidade, assumindo novos modos de atuação, caracterizados",
+  "statementComplete": true
+ }
+]
