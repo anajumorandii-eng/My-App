@@ -157,6 +157,8 @@ export function criarPalco(raiz: HTMLElement, narrativa: Narrativa, rotulos: HTM
       vivo = false; cancelAnimationFrame(quadro); window.clearTimeout(ocio); tamanho.disconnect(); janela?.disconnect(); document.removeEventListener('visibilitychange', aba);
       tela.removeEventListener('pointerdown', desce); tela.removeEventListener('pointermove', move); tela.removeEventListener('pointerup', sobe); tela.removeEventListener('pointercancel', sobe);
       tela.removeAttribute('aria-hidden'); rotulos.replaceChildren();
+      // Material não é descartado: o renderizador é compartilhado, e apagar o
+      // programa o recompilaria na próxima visita (ver `descartar` em estudio3d).
       cena.traverse(o => { const m = o as THREE.Mesh; m.geometry?.dispose(); const mt = m.material as THREE.MeshBasicMaterial | undefined; if (mt && !Array.isArray(mt)) mt.map?.dispose(); });
       sol.dispose(); renderer.renderLists.dispose(); renderer.setClearColor(0x000000, 0); if (tela.parentElement === raiz) tela.remove();
     },
