@@ -267,7 +267,7 @@ export interface Estudio {
  */
 let compartilhado: { renderer: THREE.WebGLRenderer; ambiente: THREE.Texture } | null = null;
 
-function rendererCompartilhado() {
+export function rendererCompartilhado() {
   if (compartilhado) return compartilhado;
   // Canvas transparente: o cartão aparece por trás da cena, e a borda se
   // dissolve por máscara no CSS em vez de terminar num retângulo.

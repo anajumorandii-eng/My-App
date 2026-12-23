@@ -1,0 +1,112 @@
+import React, { useCallback, useEffect, useRef, useState } from 'react';
+import { ArrowLeft, ArrowRight, Moon, Pause, Play, RotateCcw, RotateCw, Sun, Volume2, VolumeX, ZoomIn, ZoomOut } from 'lucide-react';
+import { useLiveReducedMotion } from '../../hooks/useLiveReducedMotion';
+import { criarPalco, type Palco } from './palco';
+import { variaveis, type TemaDaNarrativa } from './tinta';
+import type { Narrativa } from './tipos';
+import './Narrativa.css';
+
+const temaDoApp = (): TemaDaNarrativa => document.documentElement.classList.contains('dark') ? 'noite' : 'caderno';
+const temVoz = () => typeof window !== 'undefined' && 'speechSynthesis' in window && typeof SpeechSynthesisUtterance !== 'undefined';
+/** Tempo de leitura silenciosa: cerca de 180 palavras por minuto, com folga para olhar a cena. */
+export const tempoDeLeitura = (texto: string) => Math.max(9000, texto.length * 62 + 2500);
+const frases = (texto: string) => texto.match(/[^.!?]+[.!?]+["”]?\s*|[^.!?]+$/g) ?? [texto];
+
+/**
+ * A história do capítulo, contada em atos.
+ *
+ * A Ana Júlia pediu que a imersão de Humanas contasse a história, e não só
+ * mostrasse objetos. Por isso o controle principal é "Contar a história": os
+ * atos seguem sozinhos, com a narração em voz ou no tempo da leitura. Quem
+ * prefere conduzir usa a linha do tempo ou o gancho de cada ato.
+ */
+export function NarrativaImmersion({ narrativa }: { narrativa: Narrativa }) {
+  const { atos } = narrativa;
+  const [i, setI] = useState(0);
+  const [contando, setContando] = useState(false);
+  const [pausado, setPausado] = useState(false);
+  const [voz, setVoz] = useState(true);
+  const [perto, setPerto] = useState(false);
+  const [semCena, setSemCena] = useState(false);
+  const [escolhido, setEscolhido] = useState<TemaDaNarrativa | null>(null);
+  const [doApp, setDoApp] = useState(temaDoApp);
+  const parado = useLiveReducedMotion();
+  const tema = escolhido ?? doApp, ato = atos[i], ultimo = i === atos.length - 1;
+  const raiz = useRef<HTMLDivElement>(null), rotulos = useRef<HTMLDivElement>(null), palco = useRef<Palco | null>(null);
+
+  useEffect(() => { const o = new MutationObserver(() => setDoApp(temaDoApp())); o.observe(document.documentElement, { attributes: true, attributeFilter: ['class'] }); return () => o.disconnect(); }, []);
+  useEffect(() => {
+    if (!raiz.current || !rotulos.current) return;
+    // Sem WebGL a história continua inteira no texto e na linha do tempo.
+    try { palco.current = criarPalco(raiz.current, narrativa, rotulos.current, { tema: temaDoApp(), parado, pausado: false, ato: 0 }); }
+    catch (erro) { console.warn('Cena 3D indisponível', erro); setSemCena(true); }
+    return () => { palco.current?.destruir(); palco.current = null; };
+    // O palco nasce uma vez por capítulo; tema, pausa e ato chegam pelos efeitos abaixo.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [narrativa]);
+  useEffect(() => { palco.current?.configurar({ tema, parado, pausado }); }, [tema, parado, pausado]);
+
+  const ir = useCallback((n: number) => { setI(n); setPerto(false); palco.current?.irPara(n); }, []);
+  const parar = useCallback(() => { setContando(false); if (temVoz()) window.speechSynthesis.cancel(); }, []);
+  const escolher = (n: number) => { setPausado(false); ir(n); };
+
+  useEffect(() => {
+    if (!contando) return;
+    let vivo = true; const relogios: number[] = [];
+    const seguir = () => { if (!vivo) return; vivo = false; if (i < atos.length - 1) ir(i + 1); else setContando(false); };
+    const depois = (ms: number) => relogios.push(window.setTimeout(seguir, ms));
+    if (voz && temVoz()) {
+      const fala = new SpeechSynthesisUtterance(`${ato.titulo.join(' ')}. ${ato.texto}${ultimo ? ` ${narrativa.fecho}` : ''}`);
+      fala.lang = 'pt-BR'; fala.rate = .98;
+      const br = window.speechSynthesis.getVoices().find(v => v.lang.replace('_', '-').toLowerCase() === 'pt-br'); if (br) fala.voice = br;
+      fala.onend = () => { if (vivo) depois(1100); };
+      // Aparelho sem voz instalada dispara erro na hora: segue no tempo da leitura.
+      fala.onerror = () => { if (vivo) depois(tempoDeLeitura(ato.texto)); };
+      relogios.push(window.setTimeout(() => { if (vivo) window.speechSynthesis.speak(fala); }, i ? 1500 : 500));
+      // Há navegador que nunca avisa o fim da fala; sem este limite a história parava ali.
+      depois(tempoDeLeitura(ato.texto) * 2 + 6000);
+    } else depois(tempoDeLeitura(ato.texto));
+    return () => { vivo = false; relogios.forEach(r => window.clearTimeout(r)); if (temVoz()) window.speechSynthesis.cancel(); };
+  }, [contando, i, voz, ato, atos.length, ir, narrativa.fecho, ultimo]);
+
+  const alternar = () => {
+    if (contando) { parar(); setPausado(true); return; }
+    setPausado(false); if (ultimo) ir(0); setContando(true);
+  };
+
+  return <section className="nv" data-tema={tema} data-narrativa={narrativa.id} aria-label={`História em cena: ${narrativa.nome}`} style={variaveis(narrativa.materia, tema) as React.CSSProperties}>
+    <div className="nv-palco" ref={raiz} role="group" aria-label={`Cenário em miniatura: ${ato.onde}, ${ato.quando}`} data-sem-cena={semCena || undefined}>
+      <div className="nv-cabeca" data-nv-obstaculo="">
+        <p className="nv-lugar"><strong>{ato.quando}</strong><span>{ato.onde}</span></p>
+        <h2>{ato.titulo[0]} <em>{ato.titulo[1]}</em></h2>
+      </div>
+      <div className="nv-rotulos" ref={rotulos} aria-hidden="true" />
+      {ato.chao === 'mapa' && !semCena && <p className="nv-nota" data-nv-obstaculo="">Fronteiras de hoje, para situar</p>}
+      {semCena ? <p className="nv-aviso" role="status">Este aparelho não abriu a cena em 3D. A história continua completa no texto abaixo.</p>
+        : <div className="nv-camera" role="group" aria-label="Câmera" data-nv-obstaculo="">
+          <button type="button" aria-label="Girar cenário para a esquerda" onClick={() => palco.current?.girar(-28)}><RotateCcw aria-hidden="true" /></button>
+          <button type="button" aria-label="Girar cenário para a direita" onClick={() => palco.current?.girar(28)}><RotateCw aria-hidden="true" /></button>
+          <button type="button" aria-label={perto ? 'Afastar câmera' : 'Aproximar câmera'} aria-pressed={perto} onClick={() => { palco.current?.aproximar(!perto); setPerto(!perto); }}>{perto ? <ZoomOut aria-hidden="true" /> : <ZoomIn aria-hidden="true" />}</button>
+          <button type="button" aria-label={tema === 'noite' ? 'Ver cena clara' : 'Ver cena noturna'} onClick={() => setEscolhido(tema === 'noite' ? 'caderno' : 'noite')}>{tema === 'noite' ? <Sun aria-hidden="true" /> : <Moon aria-hidden="true" />}</button>
+          {!parado && !contando && <button type="button" aria-label={pausado ? 'Retomar movimento' : 'Pausar movimento'} aria-pressed={pausado} onClick={() => setPausado(!pausado)}>{pausado ? <Play aria-hidden="true" /> : <Pause aria-hidden="true" />}</button>}
+        </div>}
+    </div>
+    <nav className="nv-linha" aria-label="Linha do tempo da história"><ol>
+      {atos.map((a, n) => <li key={a.trilho}><button type="button" aria-current={n === i ? 'step' : undefined} data-passado={n < i || undefined} onClick={() => escolher(n)}><i aria-hidden="true" /><small>{a.quando}</small><span>{a.trilho}</span></button></li>)}
+    </ol></nav>
+    <div className="nv-conto">
+      <div className="nv-texto" aria-live={contando && voz ? 'off' : 'polite'}>
+        <p key={i} data-contando={(contando && !parado) || undefined}>{frases(ato.texto).map((f, n) => <span key={n} style={{ animationDelay: `${n * 1.5}s` }}>{f}</span>)}</p>
+        {ultimo && <p className="nv-fecho"><strong>O que fica</strong>{narrativa.fecho}</p>}
+      </div>
+      <div className="nv-acoes">
+        <button type="button" className="nv-contar" onClick={alternar}>{contando ? <Pause aria-hidden="true" /> : <Play aria-hidden="true" />}{contando ? 'Pausar a história' : ultimo ? 'Contar de novo' : i ? 'Contar daqui' : 'Contar a história'}</button>
+        {temVoz() && <button type="button" className="nv-voz" aria-pressed={voz} onClick={() => setVoz(!voz)}>{voz ? <Volume2 aria-hidden="true" /> : <VolumeX aria-hidden="true" />}{voz ? 'Com voz' : 'Sem voz'}</button>}
+        <span className="nv-passos">
+          <button type="button" className="nv-voltar" disabled={!i} aria-label="Ato anterior" onClick={() => escolher(i - 1)}><ArrowLeft aria-hidden="true" /></button>
+          {!ultimo && <button type="button" className="nv-gancho" onClick={() => escolher(i + 1)}><span>{ato.gancho}</span><ArrowRight aria-hidden="true" /></button>}
+        </span>
+      </div>
+    </div>
+  </section>;
+}
