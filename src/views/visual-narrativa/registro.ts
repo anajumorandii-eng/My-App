@@ -10,6 +10,8 @@ const cena = (carregar: () => Promise<Narrativa>): Cena => lazy(async () => {
 
 const antiguidade = () => import('./narrativas/antiguidade');
 const colonia = () => import('./narrativas/brasilColonia');
+const povos = () => import('./narrativas/povosEEstados');
+const americas = () => import('./narrativas/americas');
 const reformas = () => import('./narrativas/reformaERenascimento');
 const medieval = () => import('./narrativas/romaEBaixaIdadeMedia');
 const moderna = () => import('./narrativas/idadeModerna');
@@ -48,4 +50,9 @@ export const NARRATIVAS: Record<string, Cena> = {
   'summary-historia-reforma-religiosa': cena(() => reformas().then(m => m.reforma)),
   'summary-historia-vida-urbana-e-renascimento-cultural': cena(() => reformas().then(m => m.renascimento)),
   'summary-historia-grandes-navegacoes-e-conquista-colonial': cena(() => reformas().then(m => m.grandesNavegacoes)),
+  'summary-historia-america-no-seculo-xix': cena(() => americas().then(m => m.americaXIX)),
+  'summary-historia-america-latina-no-seculo-xx': cena(() => americas().then(m => m.americaLatinaXX)),
+  'summary-historia-descolonizacao-afro-asiatica': cena(() => povos().then(m => m.descolonizacao)),
+  'summary-historia-europa-no-seculo-xix': cena(() => povos().then(m => m.europaXIX)),
+  'summary-historia-grandes-revolucoes-do-seculo-xx': cena(() => povos().then(m => m.grandesRevolucoes)),
 };
