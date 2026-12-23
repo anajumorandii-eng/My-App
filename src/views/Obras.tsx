@@ -1,6 +1,9 @@
 import { LiteraryStudyMethod } from '../components/LiteraryStudyMethod';
 import React, { useEffect, useMemo, useState } from 'react';
-import { Link } from 'react-router-dom';
+import { Link, useNavigate } from 'react-router-dom';
+import { useAuth } from '../context/AuthContext';
+import { Button } from '../components/ui/Button';
+import { EmptyState } from '../components/ui/EmptyState';
 import { BookOpen, Loader2, Search } from 'lucide-react';
 import { LiteraryWork, ExamBoard, ExamRequirement } from '../types/literaryWorks';
 import { getLiteraryWorks, getAllExamRequirements } from '../lib/literaryCatalog';
@@ -13,6 +16,10 @@ type BoardFilter = 'todas' | ExamBoard;
 
 
 export default function Obras() {
+  const { user, loading: authLoading } = useAuth();
+  const navigate = useNavigate();
+  const uid = user?.uid ?? null;
+  const signedOut = !uid && !authLoading;
   const [works, setWorks] = useState<LiteraryWork[] | null>(null);
   const [requirementsByWork, setRequirementsByWork] = useState<Record<string, ExamRequirement[]>>({});
   const [loadError, setLoadError] = useState<string | null>(null);
@@ -26,18 +33,27 @@ export default function Obras() {
   const cycle = cycleChoice ?? profileCycle;
 
   useEffect(() => {
+    setWorks(null);
+    setLoadError(null);
+    // O catálogo mora no Firestore, que recusa a leitura sem conta. Esperar o uid
+    // também cobre quem tem conta: a consulta saía antes de a sessão ser
+    // restaurada, era recusada e o erro ficava na tela.
+    if (!uid) return;
+    let cancelled = false;
     getLiteraryWorks()
       .then(async (ws) => {
+        const requirements = await getAllExamRequirements(ws.map((w) => w.id));
+        if (cancelled) return;
+        setRequirementsByWork(requirements);
         setWorks(ws);
-        setRequirementsByWork(await getAllExamRequirements(ws.map((w) => w.id)));
       })
       .catch((error) => {
+        if (cancelled) return;
         console.error('Failed to load literary catalog:', error);
-        // O catálogo mora no Firestore: sem conta (ou sem permissão) a leitura é
-        // recusada. Dizer isso é mais útil que "recarregue a página", que não resolve.
-        setLoadError(/permission/i.test(String(error)) ? 'O catálogo de obras precisa da sua conta: entre pelo botão do topo para carregá-lo. As obras obrigatórias também estão em Flashcards de Obras.' : 'Não foi possível carregar o catálogo de obras. Tente recarregar a página.');
+        setLoadError('Não foi possível carregar o catálogo de obras. Tente recarregar a página.');
       });
-  }, []);
+    return () => { cancelled = true; };
+  }, [uid]);
 
   const filtered = useMemo(() => {
     if (!works) return [];
@@ -76,13 +92,29 @@ export default function Obras() {
           <p>Leitura guiada, análise analítica e treino de prova para FUVEST e Unicamp/Comvest.</p>
         </div>
         <div className="ni-state">
-          <i /> {works === null ? (loadError ? 'catálogo indisponível' : 'carregando catálogo') : `${filtered.length} ${filtered.length === 1 ? 'obra' : 'obras'} no ciclo ${cycle}`}
+          <i /> {signedOut ? 'catálogo disponível com a conta' : works === null ? (loadError ? 'catálogo indisponível' : 'carregando catálogo') : `${filtered.length} ${filtered.length === 1 ? 'obra' : 'obras'} no ciclo ${cycle}`}
         </div>
       </div>
 
       <LiteraryStudyMethod />
 
-      {/* Filters */}
+      {signedOut && (
+        <EmptyState
+          className="mt-4"
+          icon={BookOpen}
+          title="As obras do seu vestibular, uma a uma"
+          description="Com a conta conectada, cada obra da Fuvest e da Unicamp abre um dossiê com leitura guiada, análise e treino de prova."
+          action={
+            <div className="flex flex-wrap justify-center gap-3">
+              <Button onClick={() => navigate('/conexoes')}>Conectar conta</Button>
+              <Button variant="secondary" onClick={() => navigate('/obras-obrigatorias')}>Ver obras obrigatórias</Button>
+            </div>
+          }
+        />
+      )}
+
+      {/* Sem catálogo não há o que filtrar. */}
+      {!signedOut && <>
       <div className="ni-subjects" role="group" aria-label="Ano do vestibular">
         {KNOWN_EXAM_CYCLES.map((y) => {
           const active = cycle === y;
@@ -126,13 +158,15 @@ export default function Obras() {
         })}
       </div>
 
+      </>}
+
       {/* Error */}
       {loadError && (
         <div role="alert" className="ni-panel rounded-xl p-4 text-sm">{loadError}</div>
       )}
 
       {/* Loading */}
-      {!works && !loadError && (
+      {!signedOut && !works && !loadError && (
         <div className="flex items-center justify-center py-16 text-[var(--dim)]">
           <Loader2 className="w-6 h-6 animate-spin mr-2" /> Carregando catálogo...
         </div>

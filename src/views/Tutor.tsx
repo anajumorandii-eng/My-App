@@ -16,6 +16,7 @@ import { ambienteDaMateria } from '../lib/visualAmbiente';
 import { useAuth } from '../context/AuthContext';
 import { useStudyDraft, isText, isBoolean } from '../hooks/useStudyDraft';
 import { StudyDraftNotice } from '../components/StudyDraftNotice';
+import { AiErrorNotice } from '../components/AiErrorNotice';
 import { StudyJourneyLinks } from '../components/StudyJourneyLinks';
 import { StudyReflectionPanel } from '../components/StudyReflectionPanel';
 import { isExplanation, isCorrection, isTutorMessages, conversationHistory, type TutorMessage } from '../lib/tutorWorkspace';
@@ -74,12 +75,12 @@ function TopicSelect({
   setSubtopic: (s: string) => void;
 }) {
   return (
-    <div className="flex items-center gap-2 flex-wrap">
+    <div className="flex min-w-0 max-w-full items-center gap-2 flex-wrap">
       <select
         aria-label="Tópico para o tutor"
         value={topicId}
         onChange={(e) => onChange(e.target.value)}
-        className="bg-[var(--surface2)] border border-[var(--line)] text-[var(--text)] rounded-lg px-2.5 py-1 text-xs outline-none focus:border-[var(--primary)]"
+        className="min-w-0 max-w-full bg-[var(--surface2)] border border-[var(--line)] text-[var(--text)] rounded-lg px-2.5 py-1 text-xs outline-none focus:border-[var(--primary)]"
       >
         {Object.entries(topicsBySubject).map(([subject, ids]) => (
           <optgroup key={subject} label={subject} className="bg-zinc-50 dark:bg-zinc-900 text-zinc-900 dark:text-zinc-100">
@@ -95,7 +96,7 @@ function TopicSelect({
           aria-label={`Capítulo específico de ${topic.name} (opcional)`}
           value={subtopic}
           onChange={(e) => setSubtopic(e.target.value)}
-          className="bg-[var(--surface2)] border border-[var(--line)] text-[var(--text)] rounded-lg px-2.5 py-1 text-xs outline-none focus:border-[var(--primary)]"
+          className="min-w-0 max-w-full bg-[var(--surface2)] border border-[var(--line)] text-[var(--text)] rounded-lg px-2.5 py-1 text-xs outline-none focus:border-[var(--primary)]"
         >
           <option value="" className="bg-zinc-50 dark:bg-zinc-900 text-zinc-900 dark:text-zinc-100">Capítulo específico (opcional)</option>
           {topic.chapters.map((chapter) => (
@@ -145,6 +146,9 @@ function ExplicarPanel({ topicsBySubject, topicId, setTopicId, topic, subtopic, 
   const [loading, setLoading] = useState(false);
   const [explanation, setExplanation, explanationStatus] = useStudyDraft(`tutor:explicar:${topicId}:${subtopic}:explanation`, null, isExplanation);
   const [error, setError] = useState<string | null>(null);
+  // Três pedidos dividem este aviso; repetir precisa refazer o que falhou, com
+  // o texto de agora. Por isso guarda qual pedido, e não a função.
+  const [retry, setRetry] = useState<{ action: 'explain' | 'correct' } | { action: 'record'; rating: 'fraco' | 'mediano' | 'forte' } | null>(null);
   const [checkAnswer, setCheckAnswer, checkAnswerStatus] = useStudyDraft(`tutor:explicar:${topicId}:${subtopic}:checkAnswer`, '', isText);
   const [checkLoading, setCheckLoading] = useState(false);
   const [checkCorrection, setCheckCorrection, checkCorrectionStatus] = useStudyDraft(`tutor:explicar:${topicId}:${subtopic}:checkCorrection`, null, isCorrection);
@@ -165,6 +169,7 @@ function ExplicarPanel({ topicsBySubject, topicId, setTopicId, topic, subtopic, 
       setCheckCorrection(null);
       setCheckRecorded(false);
     } catch (err) {
+      setRetry({ action: 'explain' });
       setError(aiErrorMessage(err));
     } finally {
       setLoading(false);
@@ -184,6 +189,7 @@ function ExplicarPanel({ topicsBySubject, topicId, setTopicId, topic, subtopic, 
       });
       setCheckCorrection(parseAnswerCorrection(data.text));
     } catch (err) {
+      setRetry({ action: 'correct' });
       setError(aiErrorMessage(err));
     } finally {
       setCheckLoading(false);
@@ -194,11 +200,21 @@ function ExplicarPanel({ topicsBySubject, topicId, setTopicId, topic, subtopic, 
     if (checkRecorded) return;
     const saved = await updateMastery(items => registerStudySelfRating(items, topicId, rating));
     if (!saved) {
-      setError('Não foi possível salvar a checagem. Tente novamente.');
+      setRetry({ action: 'record', rating });
+      setError('Não foi possível salvar a checagem.');
       return;
     }
+    setError(null);
     setCheckRecorded(true);
   };
+
+  const retryLast = () => {
+    if (retry?.action === 'explain') void explain();
+    else if (retry?.action === 'correct') void correctCheck();
+    else if (retry?.action === 'record') void recordCheck(retry.rating);
+  };
+  // Editar a resposta apaga a correção: a nota antiga não vale mais para ela.
+  const canRetry = retry && (retry.action !== 'record' || checkCorrection);
 
   return (
     <div className="p-5 sm:p-6 space-y-4 overflow-y-auto flex-1">
@@ -223,7 +239,7 @@ function ExplicarPanel({ topicsBySubject, topicId, setTopicId, topic, subtopic, 
       >
         {loading ? 'Explicando...' : 'Explicar'}
       </button>
-      {error && <p className="text-xs text-rose-800 dark:text-rose-300">{error}</p>}
+      <AiErrorNotice message={error} onRetry={canRetry ? retryLast : undefined} disabled={loading || checkLoading} />
 
       {explanation && (
         <div className="space-y-3 pt-2">
@@ -366,7 +382,7 @@ function CorrigirPanel({ topicsBySubject, topicId, setTopicId, topic, subtopic, 
       >
         {loading ? 'Corrigindo...' : 'Corrigir resposta'}
       </button>
-      {error && <p className="text-xs text-rose-800 dark:text-rose-300">{error}</p>}
+      <AiErrorNotice message={error} onRetry={() => void correct()} disabled={loading} />
       {correction && <div className="pt-2"><CorrectionCard correction={correction} /></div>}
     </div>
   );
@@ -381,12 +397,15 @@ function QuestaoPanel({ topicsBySubject, topicId, setTopicId, topic, subtopic, s
   const [correcting, setCorrecting] = useState(false);
   const [correction, setCorrection, correctionStatus] = useStudyDraft(`tutor:questao:${topicId}:${subtopic}:${isDiscursive}:${board}:correction`, null, isCorrection);
   const [error, setError] = useState<string | null>(null);
+  // Dois pedidos dividem este aviso; repetir precisa refazer o que falhou.
+  // Guarda qual pedido, não a função: a função levava a resposta de antes da
+  // falha e, repetida, descartava o que a estudante editou nesse meio-tempo.
+  const [retry, setRetry] = useState<{ action: 'generate'; transfer: boolean } | { action: 'correct' } | null>(null);
 
   const generate = async (transfer: boolean) => {
     setGenerating(true);
     setError(null);
-    setCorrection(null);
-    setAnswer('');
+    const previous = { exercise, answer, correction };
     try {
       let acumulado = '';
       const data = await requestAiTextStream('backlog-exercise', {
@@ -396,11 +415,20 @@ function QuestaoPanel({ topicsBySubject, topicId, setTopicId, topic, subtopic, s
         board: isDiscursive ? board : undefined,
         transfer,
       }, (delta) => {
+        // Só o primeiro trecho da questão nova substitui a anterior: limpar
+        // antes apagava a resposta escrita mesmo com a IA fora do ar.
+        if (!acumulado) { setCorrection(null); setAnswer(''); }
         acumulado += delta;
         setExercise(acumulado);
       });
+      setCorrection(null);
+      setAnswer('');
       setExercise(data.text);
     } catch (err) {
+      setExercise(previous.exercise);
+      setAnswer(previous.answer);
+      setCorrection(previous.correction);
+      setRetry({ action: 'generate', transfer });
       setError(aiErrorMessage(err));
     } finally {
       setGenerating(false);
@@ -421,6 +449,7 @@ function QuestaoPanel({ topicsBySubject, topicId, setTopicId, topic, subtopic, s
       });
       setCorrection(parseAnswerCorrection(data.text));
     } catch (err) {
+      setRetry({ action: 'correct' });
       setError(aiErrorMessage(err));
     } finally {
       setCorrecting(false);
@@ -458,7 +487,7 @@ function QuestaoPanel({ topicsBySubject, topicId, setTopicId, topic, subtopic, s
       >
         {generating ? 'Gerando...' : 'Gerar questão'}
       </button>
-      {error && <p className="text-xs text-rose-800 dark:text-rose-300">{error}</p>}
+      <AiErrorNotice message={error} onRetry={retry ? () => void (retry.action === 'generate' ? generate(retry.transfer) : correct()) : undefined} disabled={generating || correcting} />
 
       {exercise && (
         <div className="space-y-3 pt-2">
@@ -533,16 +562,28 @@ function DuvidaPanel({ topicsBySubject, topicId, setTopicId, topic, subtopic, se
     if (scrollRef.current) scrollRef.current.scrollTop = scrollRef.current.scrollHeight;
   }, [messages, isLoading]);
 
-  const handleSend = async (e: React.FormEvent) => {
+  const handleSend = (e: React.FormEvent) => {
     e.preventDefault();
     if (!input.trim() || isLoading) return;
-    const userMessage: TutorMessage = { id: Date.now().toString(), sender: 'user', text: input };
+    setInput('');
+    void ask(input, messages);
+  };
+
+  // A pergunta que ficou sem resposta sai da conversa e é refeita, em vez de
+  // aparecer duas vezes.
+  const lastMessage = messages.at(-1);
+  const unanswered = messages.at(-2);
+  const retryLast = !isLoading && lastMessage?.sender === 'ai' && (lastMessage.state === 'error' || lastMessage.state === 'pending') && unanswered?.sender === 'user'
+    ? () => { const before = messages.slice(0, -2); setMessages(before); void ask(unanswered.text, before); }
+    : undefined;
+
+  const ask = async (text: string, before: TutorMessage[]) => {
+    const userMessage: TutorMessage = { id: Date.now().toString(), sender: 'user', text };
     // A bolha da resposta nasce vazia e vai sendo preenchida conforme o texto
     // chega — antes eram até dois minutos e meio de espera antes de a aluna
     // ver qualquer coisa.
     const respostaId = `${Date.now()}-ai`;
     setMessages((prev) => [...prev, userMessage, { id: respostaId, sender: 'ai', text: '', state: 'pending' }]);
-    setInput('');
     setIsLoading(true);
 
     const escreverNaBolha = (texto: string, state: TutorMessage['state'] = 'pending') =>
@@ -550,7 +591,7 @@ function DuvidaPanel({ topicsBySubject, topicId, setTopicId, topic, subtopic, se
 
     try {
       let acumulado = '';
-      const data = await requestAiTextStream('socratic', { question: userMessage.text, topic: effectiveTopic, history: conversationHistory(messages) }, (delta) => {
+      const data = await requestAiTextStream('socratic', { question: userMessage.text, topic: effectiveTopic, history: conversationHistory(before) }, (delta) => {
         acumulado += delta;
         escreverNaBolha(acumulado);
       });
@@ -592,7 +633,7 @@ function DuvidaPanel({ topicsBySubject, topicId, setTopicId, topic, subtopic, se
                   ? 'bg-[var(--action-primary)] text-[var(--text-inverse)]'
                   : 'bg-[var(--surface2)] text-[var(--text)] border border-[var(--line)]'
               }`}>
-                {msg.sender === 'user' ? <p className="whitespace-pre-wrap">{msg.text}</p> : <><AiText text={msg.text} />{msg.state === 'pending' && !isLoading && <p className="mt-2 text-status-warning">Resposta interrompida. Envie uma mensagem para retomar a conversa.</p>}</>}
+                {msg.sender === 'user' ? <p className="whitespace-pre-wrap">{msg.text}</p> : msg.state === 'error' ? <AiErrorNotice message={msg.text} onRetry={msg === lastMessage ? retryLast : undefined} /> : <><AiText text={msg.text} />{msg.state === 'pending' && !isLoading && <AiErrorNotice className="mt-2" message="Resposta interrompida." onRetry={msg === lastMessage ? retryLast : undefined} />}</>}
               </div>
             </div>
           </div>

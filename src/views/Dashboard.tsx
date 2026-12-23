@@ -5,7 +5,7 @@ import { useAmbienteDaTela } from './visual-boards/ambiente';
 import { ambienteDaMateria } from '../lib/visualAmbiente';
 import { useNavigate } from 'react-router-dom';
 import { motion, useReducedMotion } from 'motion/react';
-import { BookOpen, CalendarClock, CheckCircle2, CloudOff, History, Stethoscope, WifiOff } from 'lucide-react';
+import { BookOpen, CalendarClock, CheckCircle2, History, Stethoscope, WifiOff } from 'lucide-react';
 import { useDailyPlan } from '../hooks/useDailyPlan';
 import { MedicineDailyPreparation } from '../components/MedicinePreparation';
 import { useAuth } from '../context/AuthContext';
@@ -15,6 +15,7 @@ import { computeBoardSignals, examFocusFor } from '../lib/efficiencyEngine';
 import { examsForBoard, daysUntil, sameBoard, VestibularExam } from '../data/examCalendar';
 import { inDays, todayLabel } from '../lib/dayLabels';
 import { mockTopics } from '../data/mockData';
+import { DemoNotice } from '../components/DemoNotice';
 import { addPlanFeedback } from '../lib/userData';
 import { deriveMasteryOrigin } from '../lib/masteryOrigin';
 import { StudyAction, AllocatedStudyAction, RecommendationReason, DisagreeReason, PlanFeedback, RecommendationFactorKind, StudentGoals } from '../types';
@@ -101,7 +102,8 @@ function causalExamsFor(action: StudyAction, goals: StudentGoals): VestibularExa
 
 export default function Dashboard() {
   const navigate = useNavigate();
-  const { user } = useAuth();
+  const { user, loading: authLoading } = useAuth();
+  const isExample = !user && !authLoading;
   const {
     availability,
     mastery = [],
@@ -149,24 +151,25 @@ export default function Dashboard() {
   };
 
   const fallbackActionForSubject = (subj: string): StudyAction => {
-    const topic = mockTopics.find((t) => t.subject.toLowerCase() === subj.toLowerCase()) ?? mockTopics[0];
+    const topic = mockTopics.find((t) => t.subject.toLowerCase() === subj.toLowerCase());
+    const topicId = topic?.id ?? `preview_${subj.toLowerCase()}`;
+    // Este atalho gravava domínio 42% e confiança 75% fixos, e a tela os exibia
+    // como medida da estudante, inclusive com conta. Só entra o que há registrado.
+    const record = mastery.find((entry) => entry.topicId === topicId);
     return {
-      id: `preview_${topic.id}`,
-      topicId: topic.subject.toLowerCase() === subj.toLowerCase() ? topic.id : `preview_${subj.toLowerCase()}`,
-      topicName: topic.subject.toLowerCase() === subj.toLowerCase() ? topic.name : (FALLBACK_TOPICS[subj] ?? topic.name),
+      id: `preview_${topicId}`,
+      topicId,
+      topicName: topic?.name ?? FALLBACK_TOPICS[subj] ?? subj,
       subject: subj,
       type: 'practice',
       estimatedMinutes: 35,
-      priorityScore: 85,
-      reasons: ['dominio_insuficiente'],
-      factors: [
-        { kind: 'learning_gap', rawValue: 40, contribution: 0.42 },
-        { kind: 'exam_relevance', rawValue: 1.25, contribution: 0.35 },
-      ],
+      priorityScore: 0,
+      reasons: [],
+      factors: [],
       snapshot: {
         calculatedAt: new Date().toISOString(),
-        masteryLevel: 42,
-        uncertainty: 0.25,
+        masteryLevel: record?.level ?? 0,
+        uncertainty: record?.uncertainty ?? 1,
       },
     };
   };
@@ -183,6 +186,10 @@ export default function Dashboard() {
       intervalEnd: (candidateAction as any).intervalEnd ?? new Date(Date.now() + 35 * 60000).toISOString(),
     };
   }, [candidateAction]);
+
+  // Sem registro não há medida: o cartão mostra "—", nunca um número de partida.
+  const withoutRecord = !isExample && !hasEvidence
+    || (primary.id.startsWith('preview_') && !mastery.some((entry) => entry.topicId === primary.topicId));
 
   // A tela veste a cor da matéria da decisão em destaque (ou da aba escolhida):
   // o Hoje também é "adaptável pela matéria e pelo conteúdo".
@@ -307,11 +314,15 @@ export default function Dashboard() {
 
         {primary ? (
           <>
+            {/* Acima do cartão: o aviso ficava depois dele, e o domínio de
+                exemplo era lido como se fosse da pessoa. */}
+            <DemoNotice example="O domínio, a confiança e a urgência deste plano são um exemplo." />
             <TodayFocus
               key={primary.id}
               action={primary}
+              withoutRecord={withoutRecord}
               actionLabel={ACTION_LABELS[primary.type]}
-              mainReason={mainReasonFor(primary)}
+              mainReason={withoutRecord ? 'Ainda não há registro seu aqui. Comece por este tópico para criar o primeiro.' : isExample ? `Exemplo: ${mainReasonFor(primary).replace(/^./, (letter) => letter.toLowerCase())}` : mainReasonFor(primary)}
               onStart={() => startAction(primary.topicId)}
               showAdaptiveUpdate={rankingChanged}
               previousSubject={previousSubject}
@@ -357,14 +368,8 @@ export default function Dashboard() {
               </details>
             )}
 
-            {(!isPersisted || failureWarnings.length > 0) && (
+            {failureWarnings.length > 0 && (
               <aside className="crivo-today-notices" aria-label="Estado dos dados do plano">
-                {!isPersisted && (
-                  <p>
-                    <CloudOff aria-hidden="true" />
-                    Modo demonstração — conecte sua conta Google em "Conexões" para salvar seu progresso de verdade.
-                  </p>
-                )}
                 {failureWarnings.map((warning) => (
                   <p key={warning.code} className="text-status-warning">
                     <WifiOff aria-hidden="true" />

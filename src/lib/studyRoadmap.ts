@@ -56,6 +56,7 @@ function milestonesInRange(goals: StudentGoals, start: Date, end: Date): Vestibu
 export function buildRoadmap(goals: StudentGoals, from: Date, until: Date, schedule?: WeeklySchedule): RoadmapWeek[] {
   const weeks: RoadmapWeek[] = [];
   let cursor = startOfWeekMonday(from);
+  const fromMidnight = new Date(from.getFullYear(), from.getMonth(), from.getDate());
   const untilMidnight = new Date(until.getFullYear(), until.getMonth(), until.getDate());
 
   while (cursor <= untilMidnight) {
@@ -74,19 +75,41 @@ export function buildRoadmap(goals: StudentGoals, from: Date, until: Date, sched
       }
     }
 
+    const milestones = milestonesInRange(goals, cursor, weekEnd);
+    // Na semana da última prova, a quinta-feira já pode estar depois dela; a
+    // semana sairia "Entre ciclos" com a prova dentro.
+    // Nenhuma das duas datas recua para antes de `from`: com a prova na segunda
+    // e a consulta na quarta, voltar à segunda classificava como "Reta final"
+    // um tempo de estudo que já é todo posterior à prova.
+    const notBeforeFrom = (date: Date) => (date < fromMidnight ? fromMidnight : date);
+    const midpoint = notBeforeFrom(weekMidpoint);
+    const phaseDate = milestones.length > 0 && nearestActiveExamDays(goals, midpoint) === null ? notBeforeFrom(cursor) : midpoint;
     weeks.push({
       weekStart: toIsoDate(cursor),
       weekEnd: toIsoDate(weekEnd),
-      phase: currentStudyPhase(goals, weekMidpoint),
-      daysToNearestExam: nearestActiveExamDays(goals, weekMidpoint),
+      phase: currentStudyPhase(goals, phaseDate),
+      daysToNearestExam: nearestActiveExamDays(goals, phaseDate),
       netStudyMinutes,
-      milestones: milestonesInRange(goals, cursor, weekEnd),
+      milestones,
     });
 
     cursor = addDays(cursor, 7);
   }
 
   return weeks;
+}
+
+const WEEKS_WITHOUT_EXAM = 4;
+
+/**
+ * Fim do roteiro: a última prova futura das bancas ativas. Sem prova marcada,
+ * quatro semanas. O valor anterior, quatro meses, listava dezoito semanas
+ * iguais sob o título de reta final, sem prova nenhuma no fim delas.
+ */
+export function roadmapEnd(goals: StudentGoals, from: Date = new Date()): Date {
+  const last = upcomingMilestones(goals, from).at(-1);
+  if (last) return new Date(`${last.date}T00:00:00`);
+  return addDays(startOfWeekMonday(from), WEEKS_WITHOUT_EXAM * 7 - 1);
 }
 
 /** Dias restantes até a prova mais próxima entre as bancas ativas, a partir de hoje — atalho para a UI. */

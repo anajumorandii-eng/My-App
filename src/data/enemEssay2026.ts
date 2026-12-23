@@ -21,13 +21,15 @@ export const enemEssayThemes: EnemEssayTheme[] = [
   { year: 2023, theme: 'Desafios para o enfrentamento da invisibilidade do trabalho de cuidado realizado pela mulher no Brasil', group: 'Grupo invisibilizado' },
   { year: 2024, theme: 'Desafios para a valorização da herança africana no Brasil', group: 'Grupo invisibilizado' },
   { year: 2025, theme: 'Perspectivas acerca do envelhecimento na sociedade brasileira', group: 'Grupo invisibilizado' },
+  // Inep, 08/11/2026: agenciagov.ebc.com.br/noticias/202611 (tema da redação do Enem 2026).
+  { year: 2026, theme: 'A valorização do Sistema Único de Saúde (SUS) como direito universal', group: 'Saúde e direito social' },
 ];
 
 export const enemEssayPattern: string[] = [
-  'Recorte nacional nas oito provas: "no Brasil" ou "na sociedade brasileira". Desenvolva com causas e agentes brasileiros; exemplo estrangeiro só como comparação.',
-  'Cinco dos oito temas, e todos desde 2021, tratam de um grupo cuja existência ou cujo trabalho é pouco reconhecido: pessoas sem registro civil, povos tradicionais, mulheres cuidadoras, herança africana, pessoas idosas.',
-  'Quatro dos oito começam por "Desafios para…": a tese precisa nomear obstáculos concretos, não só afirmar que o assunto é importante.',
-  'Grupos dos últimos três anos (mulheres cuidadoras, herança africana, envelhecimento) têm menor chance de voltar já: o Inep não costuma repetir o grupo em sequência.',
+  'Recorte brasileiro nas nove provas, quase sempre com "no Brasil" ou "na sociedade brasileira" no enunciado. Desenvolva com causas e agentes brasileiros; exemplo estrangeiro só como comparação.',
+  'Cinco dos nove temas, todos entre 2021 e 2025, tratam de um grupo cuja existência ou cujo trabalho é pouco reconhecido: pessoas sem registro civil, povos tradicionais, mulheres cuidadoras, herança africana, pessoas idosas. O de 2026 saiu desse padrão e cobrou um direito social, a saúde pública.',
+  'Três dos nove começam por "Desafios para…": a tese precisa nomear obstáculos concretos, não só afirmar que o assunto é importante.',
+  'Os assuntos dos últimos três anos (herança africana, envelhecimento, SUS) têm menor chance de voltar já: o Inep não costuma repetir o assunto em sequência.',
   'O tema chega com coletânea de dados oficiais. Use esses dados e explique o mecanismo; não traga número de memória que você não consegue garantir.',
 ];
 

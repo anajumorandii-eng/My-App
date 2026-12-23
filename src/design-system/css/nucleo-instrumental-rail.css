@@ -86,7 +86,7 @@
   top: -14px;
   left: 9px;
   color: rgba(178, 202, 188, .48);
-  font: 8px ui-monospace, SFMono-Regular, monospace;
+  font: 11px ui-monospace, SFMono-Regular, monospace;
   letter-spacing: .12em;
 }
 
@@ -117,4 +117,4 @@
 .ni-rail .ni-icon-depth { width: 25px; height: 25px; border-radius: 7px; border-color: color-mix(in srgb, var(--rail-tint, #cce4d5) 20%, transparent); background: linear-gradient(145deg, color-mix(in srgb, var(--rail-tint, #cce4d5) 22%, rgba(235, 255, 244, .14)), rgba(8, 19, 14, .16)); box-shadow: inset 0 1px rgba(255, 255, 255, .18), 0 4px 10px rgba(0, 0, 0, .17); }
 .ni-rail .ni-icon-depth svg { width: 13px; height: 13px; stroke-width: 1.55; }
 .ni-rail.is-expanded .ni-rail-scroll button { width: 210px; min-height: 33px; padding: 4px 9px; }
-.ni-rail.is-expanded .ni-rail-scroll b { color: rgba(234, 244, 238, .78); font-size: 10.5px; font-weight: 520; }
+.ni-rail.is-expanded .ni-rail-scroll b { color: rgba(234, 244, 238, .78); font-size: 11px; font-weight: 520; }

@@ -1,4 +1,5 @@
 import { ManualReviewsPanel } from '../components/ManualReviewsPanel';
+import { DemoNotice } from '../components/DemoNotice';
 import { ActiveTopicReview } from '../components/ActiveTopicReview';
 import { useQuestions } from '../hooks/useQuestions';
 import ReviewDayContext from '../components/ReviewDayContext';
@@ -13,7 +14,7 @@ import { requestAiTextStream } from '../lib/aiClient';
 import { AiText } from '../components/AiText';
 import { urgencyOf } from '../lib/reviewUrgency';
 import { applyReviewOutcome, qualityFromSelfRating } from '../lib/spacedRepetition';
-import { Repeat, CloudOff, Sparkles } from 'lucide-react';
+import { Repeat, Sparkles } from 'lucide-react';
 import { useSummaryProgress } from '../hooks/useSummaryProgress';
 import { interactiveSummaries } from '../data/interactiveSummaries';
 import SummaryReviewsPanel from '../components/SummaryReviewsPanel';
@@ -110,12 +111,7 @@ export default function ReviewQueue() {
   return (
     <div className="ni-main">
       <div className="space-y-2 mb-4"><h2 className="font-display text-2xl">Minha fila</h2><p className="text-sm text-[var(--dim)]">Retome um tópico, responda sem consulta e confira os critérios antes de registrar a revisão.</p></div>
-      {!isPersisted && (
-        <p className="flex items-start text-xs text-[var(--dim)] mb-2">
-          <CloudOff className="w-3.5 h-3.5 mr-1.5 mt-0.5 shrink-0" />
-          Modo demonstração — conecte sua conta Google em "Conexões" para sincronização em nuvem.
-        </p>
-      )}
+      <DemoNotice />
       {syncError && <p className="text-xs text-rose-500 mb-2">{syncError}</p>}
 
       <details className="border-b border-[var(--line)] py-3"><summary className="cursor-pointer py-2 text-sm font-semibold">Agendar ou registrar uma revisão</summary><ManualReviewsPanel questions={questions} loading={questionsLoading} onReview={rateReview} onCommitted={acceptCommittedMastery} /></details>

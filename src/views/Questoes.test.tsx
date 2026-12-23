@@ -291,7 +291,8 @@ describe('Questoes — banca, ano e fontes oficiais', () => {
 });
 
 describe('Questoes — estados de persistência (regressão da migração instrumental)', () => {
-  it('mostra o aviso de modo demonstração quando o domínio não está sendo persistido', () => {
+  it('mostra o aviso de modo demonstração para quem navega sem conta', () => {
+    authHook.mockReturnValue({ user: null });
     masteryHook.mockReturnValue({ mastery: [], updateMastery: vi.fn(), isPersisted: false, syncError: null });
     render(<Questoes />);
     expect(screen.getByText(/Modo demonstração/i)).toBeInTheDocument();

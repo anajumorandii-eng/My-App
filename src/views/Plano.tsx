@@ -1,5 +1,6 @@
 import React, { useMemo, useState } from 'react';
-import { AlertTriangle, CalendarClock, Clock, CloudOff, Flag, Map } from 'lucide-react';
+import { DemoNotice } from '../components/DemoNotice';
+import { AlertTriangle, CalendarClock, Clock, Flag, Map } from 'lucide-react';
 import { formatIsoTimeInSaoPaulo, todayInSaoPaulo } from '../features/availability/time';
 import { useDailyPlan } from '../hooks/useDailyPlan';
 import { useStudentGoals } from '../hooks/useStudentGoals';
@@ -17,6 +18,11 @@ function formatDatePtBr(iso: string): string {
   return `${day}/${month}`;
 }
 
+function inDays(days: number): string {
+  if (days === 0) return 'é hoje';
+  return days === 1 ? 'é amanhã' : `em ${days} dias`;
+}
+
 // A fila chegava a mais de cem itens numa lista só, e a tela virava rolagem
 // sem fim abaixo do plano do dia. Os primeiros já dizem o que vem a seguir;
 // o resto fica a um toque.
@@ -32,7 +38,6 @@ export default function Plano() {
     allocatedActions,
     loading,
     warnings,
-    isPersisted,
   } = useDailyPlan(todayInSaoPaulo());
 
   const allocatedIds = new Set(allocatedActions.map(({ id }) => id));
@@ -75,12 +80,7 @@ export default function Plano() {
         </div>
       </div>
 
-      {!isPersisted && (
-        <p className="flex items-start text-xs text-[var(--dim)] mb-2">
-          <CloudOff className="w-3.5 h-3.5 mr-1.5 mt-0.5 shrink-0" />
-          Modo demonstração — conecte sua conta Google em "Conexões" para salvar seu progresso.
-        </p>
-      )}
+      <DemoNotice />
 
       {/* Phase banner */}
       <Panel className="ni-panel p-5 mb-4">
@@ -91,7 +91,7 @@ export default function Plano() {
               Fase atual: <b>{phase.label}</b>
               {nextMilestone && (
                 <span className="font-normal text-[var(--dim)] ml-2">
-                  {'— '}{nextMilestone.board} em {daysUntil(nextMilestone.date)} dias ({formatDatePtBr(nextMilestone.date)})
+                  {'— '}{nextMilestone.board} {inDays(daysUntil(nextMilestone.date))} ({formatDatePtBr(nextMilestone.date)})
                 </span>
               )}
             </p>

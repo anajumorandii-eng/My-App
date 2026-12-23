@@ -1,6 +1,7 @@
 import { getFirebaseIdToken } from './auth';
 import type { CourseId } from './courses';
 import { apiUrl } from './apiBase';
+import { AI_AUTH_REQUIRED, AI_OFFLINE, AI_UNAVAILABLE, aiFailureMessage } from './aiMessages';
 
 // O curso do perfil vai em toda chamada à IA para o servidor adaptar o
 // prompt (server/ai/course.ts). Fica num registro do módulo, preenchido por
@@ -28,7 +29,8 @@ export interface AiTextResponse {
 }
 
 interface AiErrorBody {
-  error?: string;
+  /** Só é texto quando quem responde é o nosso servidor. */
+  error?: unknown;
   code?: string;
   requestId?: string;
 }
@@ -59,7 +61,7 @@ export async function requestAiText(
   try {
     const idToken = await getFirebaseIdToken();
     if (!idToken) {
-      throw new AiRequestError('Entre na sua conta para usar a IA.', 401, 'AUTH_REQUIRED');
+      throw new AiRequestError(AI_AUTH_REQUIRED, 401, 'AUTH_REQUIRED');
     }
     const response = await fetch(apiUrl(`/api/ai/${endpoint}`), {
       method: 'POST',
@@ -72,7 +74,7 @@ export async function requestAiText(
     if (body.evaluationCapture === 'failed') window.dispatchEvent?.(new Event('crivo-evaluation-capture-failed'));
     if (!response.ok) {
       throw new AiRequestError(
-        body.error || 'Não foi possível obter uma resposta da IA.',
+        aiFailureMessage(response.status, body.error, body.code),
         response.status,
         body.code,
         body.requestId,
@@ -87,7 +89,7 @@ export async function requestAiText(
     if (error instanceof DOMException && error.name === 'AbortError') {
       throw new AiRequestError('A resposta demorou mais do que o esperado. Tente novamente.', 504, 'AI_CLIENT_TIMEOUT');
     }
-    throw new AiRequestError('Não foi possível conectar ao serviço de IA.');
+    throw new AiRequestError(AI_OFFLINE);
   } finally {
     window.clearTimeout(timeout);
   }
@@ -127,7 +129,7 @@ export async function requestAiTextStream(
 
   try {
     const idToken = await getFirebaseIdToken();
-    if (!idToken) throw new AiRequestError('Entre na sua conta para usar a IA.', 401, 'AUTH_REQUIRED');
+    if (!idToken) throw new AiRequestError(AI_AUTH_REQUIRED, 401, 'AUTH_REQUIRED');
 
     rearmar();
     const response = await fetch(apiUrl(`/api/ai/${endpoint}`), {
@@ -144,7 +146,7 @@ export async function requestAiTextStream(
 
     if (!response.ok) {
       const body = await response.json().catch(() => ({})) as AiErrorBody;
-      throw new AiRequestError(body.error || 'Não foi possível obter uma resposta da IA.', response.status, body.code, body.requestId);
+      throw new AiRequestError(aiFailureMessage(response.status, body.error, body.code), response.status, body.code, body.requestId);
     }
     if (!response.body) throw new AiRequestError('A resposta da IA veio vazia.');
 
@@ -158,7 +160,7 @@ export async function requestAiTextStream(
       if (!data.trim() || data.trim() === '[DONE]') return;
       const frame = JSON.parse(data) as StreamFrame;
       if ((frame as AiTextResponse).evaluationCapture === 'failed') window.dispatchEvent?.(new Event('crivo-evaluation-capture-failed'));
-      if (frame.error) throw new AiRequestError(frame.error, 502, frame.code, frame.requestId);
+      if (frame.error) throw new AiRequestError(aiFailureMessage(502, frame.error, frame.code), 502, frame.code, frame.requestId);
       if (frame.delta) {
         receivedText ||= Boolean(frame.delta.trim());
         onDelta(frame.delta);
@@ -200,12 +202,12 @@ export async function requestAiTextStream(
     if (error instanceof DOMException && error.name === 'AbortError') {
       throw new AiRequestError('A resposta parou de chegar. Tente novamente.', 504, 'AI_CLIENT_TIMEOUT');
     }
-    throw new AiRequestError('Não foi possível conectar ao serviço de IA.');
+    throw new AiRequestError(AI_OFFLINE);
   } finally {
     window.clearTimeout(timeout);
   }
 }
 
 export function aiErrorMessage(error: unknown): string {
-  return error instanceof AiRequestError ? error.message : 'Não foi possível processar a solicitação de IA.';
+  return error instanceof AiRequestError ? error.message : AI_UNAVAILABLE;
 }

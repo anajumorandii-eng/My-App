@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import { buildRoadmap, upcomingMilestones } from './studyRoadmap';
+import { currentStudyPhase } from './studyPhase';
 import { StudentGoals, BoardWeight } from '../types';
 
 function goalsWith(boardWeights: BoardWeight[]): StudentGoals {
@@ -83,4 +84,12 @@ test('marcos respeitam o foco de primeira fase sem incluir segunda fase inativa'
   const exams = upcomingMilestones(goalsWith([{ board: 'UNICAMP', weight: 1, phaseFocus: '1a-fase' }]), new Date('2026-10-13T12:00:00'));
   assert.equal(exams.length, 1);
   assert.equal(exams[0].phase, '1a-fase');
+});
+
+test('buildRoadmap não chama de reta final o resto da semana depois da última prova', () => {
+  // Quarta-feira; a última prova da Fuvest foi na segunda da mesma semana.
+  const from = new Date('2026-12-09T00:00:00');
+  const goals = goalsWith([{ board: 'FUVEST', weight: 1, phaseFocus: 'ambas' }]);
+  assert.equal(buildRoadmap(goals, from, from)[0].phase.id, currentStudyPhase(goals, from).id);
+  assert.notEqual(buildRoadmap(goals, from, from)[0].phase.id, 'reta_final');
 });

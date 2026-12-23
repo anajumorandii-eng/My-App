@@ -5,7 +5,7 @@ import { useQuestions } from '../hooks/useQuestions';
 import { formatIsoTimeInSaoPaulo, todayInSaoPaulo } from '../features/availability/time';
 import { AllocatedStudyAction, Question } from '../types';
 import { StudySessionRecord, StudyVerification } from '../types';
-import { PlayCircle, Pause, RotateCcw, CheckCircle2, XCircle, CloudOff } from 'lucide-react';
+import { PlayCircle, Pause, RotateCcw, CheckCircle2, XCircle } from 'lucide-react';
 import { useSearchParams } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
 import { addUserAttempt, getUserStudySessionsForDate, saveUserStudySession } from '../lib/userData';
@@ -23,6 +23,7 @@ import { ambienteDaMateria } from '../lib/visualAmbiente';
 import { STUDY_ACTION_TYPE_LABELS } from '../lib/studyActionLabels';
 import { QuestionStatement } from '../components/QuestionStatement';
 import { StudyReflectionPanel } from '../components/StudyReflectionPanel';
+import { DemoNotice } from '../components/DemoNotice';
 import { StudyJourneyLinks } from '../components/StudyJourneyLinks';
 
 function formatTime(totalSeconds: number) {
@@ -62,7 +63,7 @@ const SUBJECT_OPTIONS = [
 export default function Sessao() {
   const [searchParams] = useSearchParams();
   const reducedMotion = useReducedMotion();
-  const { mastery, updateMastery, isPersisted } = useUserMastery();
+  const { mastery, updateMastery } = useUserMastery();
   const { user } = useAuth();
   const activeUid = user?.uid ?? null;
   const localDate = todayInSaoPaulo();
@@ -408,12 +409,7 @@ export default function Sessao() {
         {showTopicFallbackWarning && (
           <p className="text-status-warning">{TOPIC_FALLBACK_WARNING}</p>
         )}
-        {!isPersisted && (
-          <p>
-            <CloudOff className="w-3.5 h-3.5 mr-1.5" />
-            Modo demonstração — conecte sua conta Google em "Conexões" para salvar seu progresso de verdade.
-          </p>
-        )}
+        <DemoNotice className="!items-start" example="Os blocos abaixo saem de um histórico de exemplo." />
       </div>
 
       {sessionReconciliationLoading ? (

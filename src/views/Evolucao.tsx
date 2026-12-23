@@ -1,3 +1,9 @@
+import { AiErrorNotice } from '../components/AiErrorNotice';
+import { DemoNotice } from '../components/DemoNotice';
+import { Button } from '../components/ui/Button';
+import { EmptyState } from '../components/ui/EmptyState';
+import { useAuth } from '../context/AuthContext';
+import { useNavigate } from 'react-router-dom';
 import React, { useMemo, useState } from 'react';
 import {
   BarChart,
@@ -16,9 +22,9 @@ import {
 } from 'recharts';
 import { mockTopics } from '../data/mockData';
 import { useUserMastery } from '../hooks/useUserMastery';
-import { requestAiTextStream } from '../lib/aiClient';
+import { aiErrorMessage, requestAiTextStream } from '../lib/aiClient';
 import { AiText } from '../components/AiText';
-import { TrendingUp, Trophy, AlertCircle, Gauge, CloudOff, Sparkles, ChevronDown } from 'lucide-react';
+import { TrendingUp, Trophy, AlertCircle, Gauge, Sparkles, ChevronDown } from 'lucide-react';
 import { useSummaryProgress } from '../hooks/useSummaryProgress';
 import { interactiveSummaries } from '../data/interactiveSummaries';
 import { buildSummaryProgressDashboard } from '../lib/summaryProgressDashboard';
@@ -42,10 +48,13 @@ function ChartTooltip({ active, payload }: any) {
 }
 
 export default function Evolucao() {
-  const { mastery: masteryData, isPersisted } = useUserMastery();
+  const { user } = useAuth();
+  const navigate = useNavigate();
+  const { mastery: masteryData, isPersisted, syncError: masteryError } = useUserMastery();
   const { progress: summaryProgress, loading: summaryLoading, syncError: summaryError } = useSummaryProgress();
   const { profile } = useUserProfile();
   const [insight, setInsight] = useState<string | null>(null);
+  const [insightError, setInsightError] = useState<string | null>(null);
   const [loadingInsight, setLoadingInsight] = useState(false);
   const [expandedTopicId, setExpandedTopicId] = useState<string | null>(null);
   const summaryDashboard = useMemo(
@@ -90,6 +99,7 @@ export default function Evolucao() {
   const fetchInsight = async () => {
     if (!strongest || !weakest) return;
     setLoadingInsight(true);
+    setInsightError(null);
     try {
       let acumulado = '';
       const data = await requestAiTextStream('progress-insight', {
@@ -104,6 +114,9 @@ export default function Evolucao() {
       setInsight(data.text);
     } catch (error) {
       console.error('Failed to fetch progress insight:', error);
+      // A falha era silenciosa: o botão voltava ao normal sem explicação.
+      setInsight(null);
+      setInsightError(aiErrorMessage(error));
     } finally {
       setLoadingInsight(false);
     }
@@ -136,12 +149,7 @@ export default function Evolucao() {
         </div>
       </div>
 
-      {!isPersisted && (
-        <p className="flex items-start text-xs text-[var(--dim)] mb-2">
-          <CloudOff className="w-3.5 h-3.5 mr-1.5 mt-0.5 shrink-0" />
-          Sem dados de domínio sincronizados — conecte sua conta Google para acompanhar esse histórico.
-        </p>
-      )}
+      <DemoNotice />
 
       <SummaryProgressDashboard model={summaryDashboard} loading={summaryLoading} error={summaryError} courseLabel={courseInfo(courseFromText(profile.targetCourse)).label} />
 
@@ -174,6 +182,7 @@ export default function Evolucao() {
                 Peça uma análise personalizada do seu progresso e das suas prioridades para os próximos dias.
               </p>
             )}
+            <AiErrorNotice className="mt-2" message={insightError} onRetry={() => void fetchInsight()} disabled={loadingInsight} />
           </Panel>
 
           {/* Key Stat Cards */}
@@ -302,9 +311,25 @@ export default function Evolucao() {
           </Panel>
         </>
       ) : (
-        <div className="rounded-2xl border border-dashed border-[var(--line)] p-6 text-xs text-[var(--dim)] text-center">
-          O domínio por tópicos aparecerá quando houver dados sincronizados.
-        </div>
+        // Com conta, só se chega aqui enquanto o domínio carrega ou se a leitura falhou.
+        user ? (
+          <p role="status" className="rounded-2xl border border-dashed border-[var(--line)] p-6 mt-4 text-xs text-[var(--dim)] text-center">
+            {masteryError ?? 'Carregando seu domínio por tópico…'}
+          </p>
+        ) : (
+          <EmptyState
+            className="mt-4"
+            icon={Gauge}
+            title="Domínio por tópico"
+            description="Os gráficos por matéria nascem do seu diagnóstico e das questões que você responde com a conta conectada."
+            action={
+              <div className="flex flex-wrap justify-center gap-3">
+                <Button onClick={() => navigate('/conexoes')}>Conectar conta</Button>
+                <Button variant="secondary" onClick={() => navigate('/diagnostico')}>Ver o diagnóstico</Button>
+              </div>
+            }
+          />
+        )
       )}
     </div>
   );

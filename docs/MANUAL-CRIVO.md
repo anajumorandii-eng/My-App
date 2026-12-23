@@ -4,8 +4,9 @@ Guia de uso do app, tela por tela. Ele explica o que cada área faz, quando
 usá-la e o que acontece com seus dados quando você responde, avalia ou salva
 alguma coisa.
 
-O CRIVO é um app de estudo para vestibulares de Medicina: Fuvest, Unicamp,
-Unesp, Famerp, Unifesp e ENEM. O assistente de IA do app também se chama
+O CRIVO é um app de estudo para vestibulares de **Medicina** e de **Direito**:
+Fuvest, Unicamp, Unesp, Famerp, Unifesp, UFMS, UFJF e ENEM. O curso-alvo sai do
+*Perfil* e define as bancas em destaque. O assistente de IA do app também se chama
 **CRIVO**.
 
 > **A ideia central.** O CRIVO não dá pontos nem sequências de dias. Ele
@@ -21,11 +22,11 @@ Unesp, Famerp, Unifesp e ENEM. O assistente de IA do app também se chama
 1. [Primeiros passos](#1-primeiros-passos)
 2. [Como navegar](#2-como-navegar)
 3. [Conceitos que valem para o app inteiro](#3-conceitos-que-valem-para-o-app-inteiro)
-4. [Planejar](#4-planejar): Hoje, Plano, Reta Final, Recuperação
-5. [Praticar](#5-praticar): Sessão, Questões, Revisões, Flashcards, Flashcards de Obras, Treino de 2ª Fase, Redação
+4. [Planejar](#4-planejar): Hoje, Plano, Reta Final, Recuperação, Provas e bancas
+5. [Praticar](#5-praticar): Sessão, Questões, Revisões, Flashcards, Cadernos, Flashcards de Obras, Treino de 2ª Fase, Redação
 6. [Explorar](#6-explorar): Resumos, Visual, Dossiês de Obras, Podcast, Tutor, Laboratório, Estratégias, Meus resumos de revisão, Meus aprofundamentos
 7. [Acompanhar](#7-acompanhar): Diagnóstico, Caderno de Erros, Evolução, Prioridades
-8. [Minha conta](#8-minha-conta): Agenda, Conexões, Perfil
+8. [Minha conta](#8-minha-conta): Agenda, Conexões, Perfil, Ajuda
 9. [Materiais para imprimir (PDF e livretos)](#9-materiais-para-imprimir-pdf-e-livretos)
 10. [Um roteiro de uso para o dia a dia](#10-um-roteiro-de-uso-para-o-dia-a-dia)
 11. [Área administrativa](#11-área-administrativa)
@@ -70,11 +71,11 @@ As telas ficam agrupadas por intenção:
 
 | Grupo | Telas |
 | --- | --- |
-| **Planejar** | Hoje, Plano, Reta Final, Recuperação |
-| **Praticar** | Sessão de Estudo, Questões, Revisões, Flashcards, Flashcards de Obras, Treino de 2ª Fase, Redação |
+| **Planejar** | Hoje, Plano, Reta Final, Recuperação, Provas e bancas |
+| **Praticar** | Sessão de Estudo, Questões, Revisões, Flashcards, Cadernos, Flashcards de Obras, Treino de 2ª Fase, Redação |
 | **Explorar** | Resumos, Visual, Dossiês de Obras, Podcast CRIVO, Tutor Socrático, Laboratório, Estratégias, Meus resumos de revisão, Meus aprofundamentos |
 | **Acompanhar** | Diagnóstico, Caderno de Erros, Evolução, Prioridades |
-| **Minha conta** | Agenda, Conexões, Perfil |
+| **Minha conta** | Agenda, Conexões, Perfil, Ajuda |
 | **Administrar** | Avaliação de IA, Administração, Admin Obras, Admin Conteúdo |
 
 O botão no pé da barra a recolhe ou expande, e o app lembra da escolha.
@@ -206,6 +207,10 @@ de prova e de véspera. Para ver o roteiro, é preciso ter bancas ativas no
 *Perfil* (a tela avisa quando não houver). A segunda fase só entra no
 roteiro como possibilidade, porque depende de convocação.
 
+Quando todas as provas das suas bancas já passaram, a tela avisa e mostra só o
+tempo de estudo das próximas quatro semanas. A contagem volta quando as datas
+do próximo ciclo entrarem no calendário.
+
 ### Recuperação (`/recuperacao`)
 
 Para conteúdo que ficou para trás. Os atrasos entram na **fila PONTE**, que
@@ -226,6 +231,25 @@ Distribuição sugerida para a semana: **55–65 %** no conteúdo atual,
 
 Se o currículo mudar e um tópico da fila deixar de existir, seus parâmetros
 continuam salvos. A tela pede para reatribuir a outro tópico ou remover.
+
+### Provas e bancas (`/provas`)
+
+Um cartão por banca, com a próxima data (ou a última, se o ciclo já terminou)
+e o que há para treinar. As bancas que oferecem o curso do seu *Perfil* vêm
+primeiro; as outras ficam recolhidas logo abaixo.
+
+Dentro de cada banca aparecem só as abas que têm conteúdo:
+
+- **Visão geral:** formato da prova e, com prova marcada, o plano até a data.
+- **Estratégia de prova** e **Como cada matéria cobra**, com método e
+  armadilhas.
+- **Teoria do que mais cai** e **O que mais cai**, a partir das provas reais.
+- **Simulado:** prova real com cronômetro. Em algumas bancas são blocos
+  cronometrados.
+- **Discursivas e redação**, quando a banca cobra.
+
+As datas só entram depois de publicadas. Data ainda não confirmada no edital
+aparece como *a confirmar*.
 
 ---
 
@@ -248,7 +272,7 @@ Ao registrar a checagem, o plano é recalculado na hora.
 
 ### Questões (`/questoes`)
 
-O banco de questões reais (mais de 6.400), com filtros por matéria, tópico,
+O banco de questões de provas e apostilas (mais de 9.500), com filtros por matéria, tópico,
 banca e ano, e busca por texto que ignora acentos.
 
 - **Buscar questões** aplica os filtros e recolhe o painel. O cronômetro só
@@ -338,6 +362,17 @@ Repetição espaçada por cartão.
 Se o progresso não carregar, a tela pede **Tentar novamente** antes de
 estudar, para não gravar por cima de dados que ainda não chegaram.
 
+### Cadernos (`/cadernos`)
+
+Caderno à mão livre, para escrever com caneta ou com o dedo.
+
+- **Novo:** caderno, com capa e modelo de papel, ou nota rápida.
+- **Ferramentas:** caneta, marca-texto, borracha, laço (mover, recolorir e
+  apagar) e caixa de texto.
+- **Importar PDF e inserir imagem:** cada folha do PDF vira uma página para
+  você escrever por cima.
+- **Só caneta:** o dedo rola a página e não risca.
+
 ### Flashcards de Obras (`/obras-obrigatorias`)
 
 Flashcards temáticos das obras exigidas pela Fuvest e pela Unicamp, com a
@@ -372,7 +407,7 @@ Ateliê de escrita para a redação de cada vestibular.
   quiser manter no texto aberto.
 - **Guias de apoio:** estrutura dissertativa, *Repertório Sociocultural
   Produtivo* (produtivo × não produtivo), conectivos e frases de ligação, e o
-  painel dos eixos do ENEM.
+  painel **ENEM: eixos e repertório**.
 
 Para carta, nota, crônica e outros gêneros, planeje a situação comunicativa
 pedida pela proposta, sem um esquema fixo de parágrafos.
@@ -448,7 +483,7 @@ trocado.
 
 ### Dossiês de Obras (`/obras` e `/obras/<obra>`)
 
-Dossiê literário das obras do ciclo 2027 para Fuvest e Unicamp/Comvest.
+Dossiê literário das obras dos ciclos 2027 a 2029 para Fuvest e Unicamp/Comvest.
 
 - **Catálogo** com filtros. Cada obra abre um **dossiê em abas**: leitura
   guiada, análise, recorte exigido pela banca e treino de prova.
@@ -591,7 +626,9 @@ Sem conta conectada, os gráficos ficam vazios: não há histórico sincronizado
 
 O que as bancas cobraram nas provas.
 
-- **Peso por vestibular** e **incidência por matéria e assunto**, com fases e
+- **O que mais rende no ENEM:** cruza a frequência histórica de cada assunto
+  com o seu domínio registrado.
+- **Incidência por matéria e assunto**, com fases e
   questões oficiais.
 - Como resolver e quais conceitos precisam se conectar.
 - **Obras de leitura obrigatória** da Fuvest e da Unicamp, que pesam na nota de
@@ -634,7 +671,7 @@ Login com Google e integração com **Google Calendar** e **Google Drive**.
 Parâmetros que calibram o motor de recomendação. As alterações são **salvas
 automaticamente**.
 
-- Curso-alvo, **vestibulares que vai prestar** e universidades-alvo.
+- Curso-alvo (Medicina ou Direito), **vestibulares que vai prestar** e universidades-alvo.
 - **Horas disponíveis por semana:** padrão da carga semanal; cada dia pode ser
   refinado na Agenda.
 - **Objetivos e prioridade por banca:** objetivo principal, objetivos
@@ -643,7 +680,11 @@ automaticamente**.
   das evidências de resolução independente.
 - **Lembretes de revisão**.
 
-As bancas ativas aqui definem o que aparece na *Reta Final* e nas *Prioridades*.
+As bancas ativas aqui definem o que aparece na *Reta Final* e no *Plano*.
+
+### Ajuda (`/ajuda`)
+
+Este manual, com a opção de lê-lo na Leitura Crivo.
 
 ---
 
@@ -768,5 +809,6 @@ diagnóstico continuam funcionando mesmo sem a cena.
 Provavelmente não há janela de estudo para hoje na Agenda, ou há uma exceção
 que indisponibilizou o dia. Ajuste em *Agenda*.
 
-**A Reta Final está vazia.**
-Ative as bancas no *Perfil*.
+**A Reta Final não mostra contagem para nenhuma prova.**
+Ou não há banca ativa no *Perfil*, ou as provas das suas bancas neste ciclo já
+passaram. As próximas datas entram quando os editais saírem.

@@ -24,6 +24,8 @@ export interface TodayFocusProps {
   action: AllocatedStudyAction;
   actionLabel: string;
   mainReason: string;
+  /** Nenhum registro da estudante neste tópico: as medidas viram "—". */
+  withoutRecord?: boolean;
   onStart: () => void;
   showAdaptiveUpdate: boolean;
   /** The matéria of yesterday's primary recommendation, only when it genuinely differs from today's — drives the Núcleo's metamorphosis instead of an instant recolor. */
@@ -47,7 +49,7 @@ function formatarMinutos(total: number) {
   return h ? `${h}h${m ? String(m).padStart(2, '0') : ''}` : `${m} min`;
 }
 
-export function TodayFocus({ action, actionLabel, mainReason, onStart, showAdaptiveUpdate, previousSubject, userId, feedbackStatus, onDisagree, onOpenQuestions, onOpenReview, availableMinutes = 0, plannedCount = 0, waitingCount = 0 }: TodayFocusProps) {
+export function TodayFocus({ action, actionLabel, mainReason, withoutRecord = false, onStart, showAdaptiveUpdate, previousSubject, userId, feedbackStatus, onDisagree, onOpenQuestions, onOpenReview, availableMinutes = 0, plannedCount = 0, waitingCount = 0 }: TodayFocusProps) {
   const [disagreeOpen, setDisagreeOpen] = useState(false);
   const [explanationOpen, setExplanationOpen] = useState(false);
   const [isMaximized, setIsMaximized] = useState(false);
@@ -104,7 +106,7 @@ export function TodayFocus({ action, actionLabel, mainReason, onStart, showAdapt
             <PlayCircle className="w-4 h-4" aria-hidden="true" />
             {actionLabel}
           </Button>
-          <div className="crivo-observatorio-explanation">
+          {!withoutRecord && <div className="crivo-observatorio-explanation">
             <DecisionExplanation
               mainReason=""
               factors={action.factors}
@@ -114,7 +116,7 @@ export function TodayFocus({ action, actionLabel, mainReason, onStart, showAdapt
               onDisagree={() => setDisagreeOpen(true)}
               className="crivo-decision-explanation"
             />
-          </div>
+          </div>}
         </div>
         {/* Antes das métricas: no celular a cena vem logo depois dos botões. */}
         <div className={cn('crivo-observatorio-visual-support', explanationOpen && 'crivo-observatorio-visual-support--explaining', temCena(action.subject) && 'crivo-observatorio-visual-support--cena')}>
@@ -124,22 +126,22 @@ export function TodayFocus({ action, actionLabel, mainReason, onStart, showAdapt
             // A reserva antiga recolocava o núcleo animado no Hoje, inclusive em Inglês.
             reserva={null}
           />
-          <DecisionFactorField factors={action.factors} phase={phase} />
+          {!withoutRecord && <DecisionFactorField factors={action.factors} phase={phase} />}
         </div>
         <div className="ni-metrics" aria-label="Sinais da decisão">
-          <div className="ni-metric"><small>Domínio</small><b>{masteryPercent}%</b><i><span style={{ width: `${masteryPercent}%` }} /></i></div>
-          <div className="ni-metric"><small>Confiança</small><b>{confidencePercent}%</b></div>
-          <div className="ni-metric"><small>Urgência</small><b className="warn">{Math.round(reviewUrgency)}%</b></div>
+          <div className="ni-metric"><small>Domínio</small><b>{withoutRecord ? '—' : `${masteryPercent}%`}</b><i><span style={{ width: withoutRecord ? 0 : `${masteryPercent}%` }} /></i></div>
+          <div className="ni-metric"><small>Confiança</small><b>{withoutRecord ? '—' : `${confidencePercent}%`}</b></div>
+          <div className="ni-metric"><small>Urgência</small><b className={withoutRecord ? undefined : 'warn'}>{withoutRecord ? '—' : `${Math.round(reviewUrgency)}%`}</b></div>
           <div className="ni-metric"><small>Tempo</small><b>{action.allocatedMinutes} min</b></div>
         </div>
-        <div className="sr-only">
+        {!withoutRecord && <div className="sr-only">
           <DecisionSignalStrip
             mastery={masteryPercent}
             uncertainty={uncertaintyValue <= 1 ? uncertaintyValue : uncertaintyValue / 100}
             urgency={Math.round(reviewUrgency)}
             minutes={action.allocatedMinutes}
           />
-        </div>
+        </div>}
         <AnimatePresence initial={false}>{showAdaptiveUpdate && <AdaptiveUpdate key={action.id} className="crivo-adaptive-update" />}</AnimatePresence>
         {disagreeOpen && (
           <DisagreeControl

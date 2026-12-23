@@ -43,6 +43,8 @@ it('mostra falha de geração sem disponibilizar roteiro incompleto', async () =
   fireEvent.change(screen.getByLabelText('Título do episódio'), { target: { value: 'Teste' } });
   fireEvent.click(screen.getByRole('button', { name: 'Gerar meu podcast' }));
   expect(await screen.findByRole('alert')).toHaveTextContent('Serviço indisponível');
+  expect(screen.getByLabelText('Título do episódio')).toHaveValue('Teste');
+  expect(screen.getByRole('button', { name: 'Tentar de novo' })).toBeEnabled();
   expect(screen.queryByRole('button', { name: 'Reproduzir episódio Teste' })).not.toBeInTheDocument();
 });
 it('uma pessoa oculta a segunda voz e vozes iguais impedem gerar diálogo', () => {

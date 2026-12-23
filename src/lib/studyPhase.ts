@@ -35,6 +35,15 @@ export const RETA_FINAL: StudyPhase = {
   description: 'Últimos dias antes da prova — quase todo o tempo vai para revisão, simulados e redação.',
 };
 
+// Mesmo ritmo e mesmo id da consolidação, para que os cálculos continuem
+// iguais. Só o texto muda: "ainda dá tempo" pressupõe uma prova à frente, e
+// depois da última prova do ciclo a frase ficava falsa.
+export const ENTRE_CICLOS: StudyPhase = {
+  ...CONSOLIDACAO,
+  label: 'Entre ciclos',
+  description: 'Sem prova marcada para as suas bancas. Bom momento para fechar lacunas e firmar a base até os próximos editais.',
+};
+
 export const STUDY_PHASES: StudyPhase[] = [CONSOLIDACAO, REVISAO_ATIVA, RETA_FINAL];
 
 const REVISAO_ATIVA_THRESHOLD_DAYS = 60;
@@ -68,6 +77,6 @@ export function nearestActiveExamDays(goals: StudentGoals, now: Date = new Date(
 // sem uma data real se aproximando.
 export function currentStudyPhase(goals: StudentGoals, now: Date = new Date()): StudyPhase {
   const days = nearestActiveExamDays(goals, now);
-  if (days === null) return CONSOLIDACAO;
+  if (days === null) return ENTRE_CICLOS;
   return phaseForDaysRemaining(days);
 }

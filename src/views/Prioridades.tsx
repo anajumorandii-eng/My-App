@@ -8,7 +8,7 @@ import { ExamEvidencePanel } from '../components/ExamEvidencePanel';
 import { literaryWorksByCycle } from '../data/literaryWorks';
 import { Target, ChevronDown, BookOpen, AlertTriangle } from 'lucide-react';
 import { Panel } from '../components/ui/Panel';
-import { PALETTES, PALETTE_INK } from '../prototypes/NucleoInstrumentalPrototype';
+import { PALETTES } from '../prototypes/NucleoInstrumentalPrototype';
 import { SUBJECT_ICONS } from './Dashboard';
 import { useAmbienteDaTela } from './visual-boards/ambiente';
 import { ambienteDaMateria } from '../lib/visualAmbiente';
@@ -72,14 +72,13 @@ export default function Prioridades() {
           return (
             <button
               key={subject}
+              type="button"
+              className={active ? 'active' : undefined}
+              aria-pressed={active}
               onClick={() => setActiveSubject(subject)}
-              style={
-                active
-                  ? { backgroundColor: subPal.primary, color: PALETTE_INK, borderRadius: '4px', padding: '2px 8px', display: 'inline-flex', alignItems: 'center', gap: '6px' }
-                  : { display: 'inline-flex', alignItems: 'center', gap: '6px' }
-              }
+              style={{ display: 'inline-flex', alignItems: 'center', gap: '6px' }}
             >
-              <Icon className="w-3 h-3" style={{ color: active ? PALETTE_INK : subPal.primary }} />
+              <Icon className="w-3 h-3" style={{ color: active ? undefined : subPal.primary }} />
               <span>{subject}</span>
             </button>
           );

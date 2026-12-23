@@ -1,15 +1,19 @@
 import { StudyJourneyLinks } from '../components/StudyJourneyLinks';
 import { useStudyDataRevision } from '../hooks/useStudyDataRevision';
-import { Link, useSearchParams } from 'react-router-dom';
+import { Link, useNavigate, useSearchParams } from 'react-router-dom';
+import { AiErrorNotice } from '../components/AiErrorNotice';
+import { DemoNotice, ExampleBadge } from '../components/DemoNotice';
+import { Button } from '../components/ui/Button';
+import { isExampleErrorLog } from '../lib/exampleData';
 import React, { useEffect, useMemo, useState } from 'react';
 import { mockErrorLogs, mockTopics } from '../data/mockData';
 import { ErrorLog } from '../types';
 import { useAuth } from '../context/AuthContext';
 import { getUserErrorLogs, addUserErrorLog } from '../lib/userData';
-import { requestAiTextStream } from '../lib/aiClient';
+import { aiErrorMessage, requestAiTextStream } from '../lib/aiClient';
 import { ERROR_TYPE_LABELS as TYPE_LABELS, INTERVENTION_LABELS, CONFIDENCE_LABELS } from '../lib/errorLabels';
 import { AiText } from '../components/AiText';
-import { BookX, Plus, Sparkles, CloudOff, Stethoscope, ChevronDown } from 'lucide-react';
+import { BookX, Plus, Sparkles, Stethoscope, ChevronDown } from 'lucide-react';
 import { ErrorDetail } from '../components/ErrorDetail';
 import { useSummaryProgress } from '../hooks/useSummaryProgress';
 import { useQuestions } from '../hooks/useQuestions';
@@ -34,10 +38,11 @@ const EMPTY_LOGS: ErrorLog[] = [];
 const discursiveById = new Map(discursiveQuestions.map(question => [question.id, question]));
 
 export default function Erros() {
-  const { user, isConnected } = useAuth();
+  const { user } = useAuth();
   const userId = user?.uid ?? null;
   const dataRevision = useStudyDataRevision(user?.uid, 'errors');
   const [searchParams, setSearchParams] = useSearchParams();
+  const navigate = useNavigate();
   const selectedRecord = searchParams.get('registro');
   const scopeBoard = BOARD_FILTERS.find(board => canonicalExamBoard(board) === canonicalExamBoard(searchParams.get('banca') ?? ''));
   const { progress: summaryProgress } = useSummaryProgress();
@@ -45,9 +50,11 @@ export default function Erros() {
   const logs = snapshot.userId === userId ? snapshot.logs : userId ? EMPTY_LOGS : mockErrorLogs;
   const [typeFilter, setTypeFilter] = useState<ErrorLog['type'] | 'all'>('all');
   const [showForm, setShowForm] = useState(false);
-  const [form, setForm] = useState({ topicId: mockTopics[0].id, type: 'conceptual' as ErrorLog['type'], notes: '' });
+  const [form, setForm] = useState({ topicId: mockTopics[0].id, type: 'unknown' as ErrorLog['type'], notes: '' });
   const [syncError, setSyncError] = useState<string | null>(null);
   const [generatingHypothesisFor, setGeneratingHypothesisFor] = useState<string | null>(null);
+  // Fica no cartão do erro: no topo da página a falha passava sem ser vista.
+  const [explainError, setExplainError] = useState<{ log: ErrorLog; message: string } | null>(null);
   const [openId, setOpenId] = useState<string | null>(selectedRecord);
   const [showResolved, setShowResolved] = useState(false);
   // Registros novos já trazem a banca. O banco integral só é necessário
@@ -121,9 +128,11 @@ export default function Erros() {
       date: new Date().toISOString(),
       type: form.type,
       notes: form.notes.trim(),
+      // Registrar sem saber o motivo é dado honesto: segue pedindo diagnóstico.
+      ...(form.type === 'unknown' ? { confidence: 'baixa' as const } : {}),
     };
     setLogs((prev) => [newLog, ...prev]);
-    setForm({ topicId: mockTopics[0].id, type: 'conceptual', notes: '' });
+    setForm({ topicId: mockTopics[0].id, type: 'unknown', notes: '' });
     setShowForm(false);
 
     if (user) {
@@ -134,6 +143,7 @@ export default function Erros() {
     }
 
     setGeneratingHypothesisFor(newLog.id);
+    setExplainError(null);
     try {
       let acumulado = '';
       const data = await requestAiTextStream('error-hypothesis', {
@@ -154,6 +164,8 @@ export default function Erros() {
       }
     } catch (error) {
       console.error('Failed to generate AI hypothesis:', error);
+      setLogs((prev) => prev.map((l) => (l.id === newLog.id ? { ...l, aiHypothesis: undefined } : l)));
+      setExplainError({ log: newLog, message: aiErrorMessage(error) });
     } finally {
       setGeneratingHypothesisFor(null);
     }
@@ -174,6 +186,7 @@ export default function Erros() {
   const explainLog = async (log: ErrorLog) => {
     const topic = mockTopics.find((t) => t.id === log.topicId);
     setGeneratingHypothesisFor(log.id);
+    setExplainError(null);
     try {
       let acumulado = '';
       const notes = [log.breakPoint && `Critério perdido: ${log.breakPoint}`, log.notes, log.evidence && `Resposta da estudante: ${log.evidence}`, log.reflection && `Relato da estudante: ${log.reflection}`].filter(Boolean).join('\n');
@@ -181,9 +194,9 @@ export default function Erros() {
         topic: topic?.name ?? 'Tópico desconhecido', subject: topic?.subject ?? 'Matéria desconhecida', errorType: TYPE_LABELS[log.type], notes,
       }, (delta) => { acumulado += delta; setLogs((prev) => prev.map((l) => (l.id === log.id ? { ...l, aiHypothesis: acumulado } : l))); });
       updateLog({ ...log, aiHypothesis: data.text });
-    } catch {
+    } catch (error) {
       setLogs((prev) => prev.map((l) => (l.id === log.id ? { ...l, aiHypothesis: undefined } : l)));
-      setSyncError('Não foi possível gerar a explicação agora. Tente de novo.');
+      setExplainError({ log, message: aiErrorMessage(error) });
     } finally {
       setGeneratingHypothesisFor(null);
     }
@@ -222,12 +235,7 @@ export default function Erros() {
         </div>
       </div>
 
-      {!isConnected && (
-        <p className="flex items-start text-xs text-[var(--dim)] mb-2">
-          <CloudOff className="w-3.5 h-3.5 mr-1.5 mt-0.5 shrink-0" />
-          Modo demonstração — conecte sua conta Google para salvar seus erros em nuvem.
-        </p>
-      )}
+      <DemoNotice example={scopeLogs.some(isExampleErrorLog) ? 'O registro marcado como exemplo não é seu.' : undefined} />
       {syncError && <p className="text-xs text-rose-500 mb-2">{syncError}</p>}
 
       {/* Actions & Filters */}
@@ -383,8 +391,9 @@ export default function Erros() {
               className="ni-panel p-5 transition-colors"
             >
               <button type="button" aria-expanded={openId === log.id} onClick={() => setOpenId(openId === log.id ? null : log.id)}
-                className="w-full text-left flex items-center justify-between mb-2 gap-2">
+                className="w-full text-left flex flex-wrap sm:flex-nowrap items-center justify-between mb-2 gap-2">
                 <div className="flex items-center gap-2.5 min-w-0 flex-wrap">
+                  {isExampleErrorLog(log) && <ExampleBadge />}
                   <span
                     className="text-[10px] font-mono font-semibold px-2 py-0.5 rounded-full flex items-center gap-1"
                     style={{ backgroundColor: subPalette.primary, color: PALETTE_INK }}
@@ -429,6 +438,11 @@ export default function Erros() {
                   <Sparkles className="w-3.5 h-3.5 mr-2 animate-pulse subject-text" />
                   Gerando hipótese analítica com IA...
                 </div>
+              )}
+
+              {explainError?.log.id === log.id && (
+                <AiErrorNotice className="mt-3" message={explainError.message}
+                  onRetry={() => void explainLog({ ...log, reflection: explainError.log.reflection ?? log.reflection })} />
               )}
 
               {log.proposedIntervention && (
@@ -490,8 +504,15 @@ export default function Erros() {
                 : selectedRecord ? 'O registro desta revisita não foi encontrado.'
                 : scopeBoard && !userId ? `Entre na sua conta para ver seus registros de ${scopeBoard}.`
                 : showResolved ? 'Nenhum erro superado ainda. Quando refizer e acertar, marque o erro como superado.'
+                : logs.length === 0 ? 'Seu Caderno está vazio. Resolva questões e guarde aqui o que errar, ou registre um erro de uma prova ou lista.'
                 : 'Nenhum erro ativo nessa categoria.'}
             </p>
+            {logs.length === 0 && !loading && !syncError && !selectedRecord && !scopeBoard && (
+              <div className="mt-4 flex flex-wrap justify-center gap-3">
+                <Button onClick={() => navigate('/questoes')}>Resolver questões</Button>
+                <Button variant="secondary" onClick={() => setShowForm(true)}>Registrar erro</Button>
+              </div>
+            )}
             {scopeBoard && !loading && !selectedRecord && (
               <Link to={`/questoes?board=${canonicalExamBoard(scopeBoard)}`} className="ni-link inline-flex min-h-11 items-center text-sm">Treinar questões de {scopeBoard}</Link>
             )}

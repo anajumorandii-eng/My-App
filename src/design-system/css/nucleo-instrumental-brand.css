@@ -270,7 +270,7 @@
 
 /* Session keeps the real timer flow inside the same instrumental grid. */
 .ni-session-production .ni-subjects { display: flex; flex-wrap: wrap; gap: 7px; }
-.ni-session-production .ni-subjects button { display: inline-flex; align-items: center; gap: 5px; padding: 7px 9px; border: 1px solid var(--line); border-radius: 999px; background: transparent; color: var(--dim); cursor: pointer; font: 9px ui-monospace, SFMono-Regular, monospace; transition: border-color .16s ease, background .16s ease, color .16s ease; }
+.ni-session-production .ni-subjects button { display: inline-flex; align-items: center; gap: 5px; padding: 7px 9px; border: 1px solid var(--line); border-radius: 999px; background: transparent; color: var(--dim); cursor: pointer; font: 11px ui-monospace, SFMono-Regular, monospace; transition: border-color .16s ease, background .16s ease, color .16s ease; }
 .ni-session-production .ni-subjects button svg { width: 12px; height: 12px; stroke-width: 1.55; }
 .ni-session-production .ni-subjects button:hover { border-color: color-mix(in srgb, var(--primary) 66%, var(--line)); color: var(--text); }
 .ni-session-production .ni-subjects button.active { border-color: var(--primary); background: color-mix(in srgb, var(--primary) 15%, transparent); color: var(--text); }
@@ -325,7 +325,7 @@
   .crivo-mobile-toolbar__item.is-active { color: var(--text); }
   .crivo-mobile-toolbar__glyph { position: relative; display: flex; min-height: 49px; width: 100%; flex-direction: column; align-items: center; justify-content: center; gap: 4px; overflow: hidden; }
   .crivo-mobile-toolbar__glyph svg { position: relative; z-index: 1; width: 20px; height: 20px; stroke-width: 1.8; }
-  .crivo-mobile-toolbar__glyph > span { position: relative; z-index: 1; max-width: 100%; font: 9px ui-monospace, SFMono-Regular, monospace; letter-spacing: .035em; }
+  .crivo-mobile-toolbar__glyph > span { position: relative; z-index: 1; max-width: 100%; font: 11px ui-monospace, SFMono-Regular, monospace; letter-spacing: .035em; }
   .crivo-mobile-toolbar__glyph i { position: absolute; inset: 5px 8px; border: 1px solid color-mix(in srgb, var(--secondary) 72%, var(--line)); border-radius: 9px; background: color-mix(in srgb, var(--primary) 10%, transparent); }
   .ni-production-app .crivo-observatorio-home { padding-top: 27px; }
   /* A tira rola na horizontal, mas terminava cortando a matéria no meio sem
@@ -399,13 +399,13 @@
 .ni-trilho-lead h2, .ni-foco-stage h2 { max-width: 550px; margin: 14px 0 10px; font: 600 italic clamp(35px, 4vw, 57px)/.96 Newsreader, Georgia, serif; letter-spacing: -.04em; }
 .ni-trilho-lead p { max-width: 450px; color: var(--dim); font-size: 13px; line-height: 1.58; }
 .ni-trilho-lead .ni-artifact { right: 72px; top: 77px; transform: scale(1.28); transform-origin: top right; }
-.ni-trilho-signal { position: absolute; right: 26px; bottom: 24px; left: 26px; display: flex; align-items: center; gap: 9px; color: var(--faint); font: 9px ui-monospace, SFMono-Regular, monospace; text-transform: uppercase; letter-spacing: .08em; }
+.ni-trilho-signal { position: absolute; right: 26px; bottom: 24px; left: 26px; display: flex; align-items: center; gap: 9px; color: var(--faint); font: 11px ui-monospace, SFMono-Regular, monospace; text-transform: uppercase; letter-spacing: .08em; }
 .ni-trilho-signal i { height: 1px; flex: 1; background: linear-gradient(90deg, var(--primary), rgba(233,208,157,.08)); }
 .ni-trilho-evidence { padding: 22px; display: flex; flex-direction: column; gap: 12px; }
 .ni-trilho-evidence > div { display: grid; grid-template-columns: 27px 1fr 74px 45px; align-items: center; gap: 8px; padding: 10px 0; border-bottom: 1px solid var(--line); color: var(--dim); font-size: 11px; }
-.ni-trilho-evidence span { color: var(--primary); font: 9px ui-monospace, SFMono-Regular, monospace; }
+.ni-trilho-evidence span { color: var(--primary); font: 11px ui-monospace, SFMono-Regular, monospace; }
 .ni-trilho-evidence i { height: 3px; width: var(--size); border-radius: 9px; background: linear-gradient(90deg, var(--primary), var(--secondary)); }
-.ni-trilho-evidence em { color: var(--secondary); font: 9px ui-monospace, SFMono-Regular, monospace; font-style: normal; text-align: right; }
+.ni-trilho-evidence em { color: var(--secondary); font: 11px ui-monospace, SFMono-Regular, monospace; font-style: normal; text-align: right; }
 .ni-trilho-trajectory { grid-column: 1 / -1; padding: 19px 22px; }
 .ni-trilho-trajectory h3 { margin: 6px 0 15px; font: 500 24px Newsreader, Georgia, serif; }
 .ni-track { height: 66px; position: relative; display: flex; align-items: center; gap: 0; border-bottom: 1px solid var(--line); }
@@ -423,7 +423,7 @@
 .ni-foco-stage .ni-primary { position: relative; z-index: 1; }.ni-foco-stage .ni-link { position: relative; z-index: 1; }
 .ni-foco-support { display: grid; gap: 16px; }.ni-foco-support > article { min-height: 242px; padding: 21px; }.ni-foco-support h3 { margin: 7px 0; font: 500 24px Newsreader, Georgia, serif; }.ni-foco-support p { color: var(--dim); font-size: 11px; line-height: 1.45; }
 .ni-foco-orbit { position: relative; height: 86px; margin: 11px 0; border: 1px solid color-mix(in srgb, var(--primary) 42%, transparent); border-radius: 50%; transform: rotate(-9deg); }.ni-foco-orbit:before, .ni-foco-orbit:after { content: ''; position: absolute; inset: 22px 10px; border: 1px solid color-mix(in srgb, var(--secondary) 55%, transparent); border-radius: 50%; }.ni-foco-orbit:after { inset: 34px 22px; }.ni-foco-orbit i, .ni-foco-orbit b { position: absolute; z-index: 1; height: 10px; width: 10px; border-radius: 50%; background: var(--primary); box-shadow: 0 0 14px var(--primary); }.ni-foco-orbit i { left: 18%; top: 24%; }.ni-foco-orbit b { right: 21%; bottom: 22%; background: var(--secondary); box-shadow: 0 0 14px var(--secondary); }
-.ni-foco-support button { width: 100%; display: flex; align-items: center; gap: 9px; padding: 11px 0; border: 0; border-bottom: 1px solid var(--line); background: transparent; color: var(--dim); text-align: left; font-size: 11px; }.ni-foco-support button b { color: var(--primary); font: 9px ui-monospace, SFMono-Regular, monospace; }.ni-foco-support button svg { width: 14px; margin-left: auto; color: var(--secondary); }
+.ni-foco-support button { width: 100%; display: flex; align-items: center; gap: 9px; padding: 11px 0; border: 0; border-bottom: 1px solid var(--line); background: transparent; color: var(--dim); text-align: left; font-size: 11px; }.ni-foco-support button b { color: var(--primary); font: 11px ui-monospace, SFMono-Regular, monospace; }.ni-foco-support button svg { width: 14px; margin-left: auto; color: var(--secondary); }
 .ni-foco-evidence { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1fr; gap: 0 18px; padding: 20px 23px; }.ni-foco-evidence > .ni-kicker { grid-column: 1 / -1; margin-bottom: 8px; }.ni-foco-evidence > div { display: flex; justify-content: space-between; padding: 11px 0; border-bottom: 1px solid var(--line); color: var(--dim); font-size: 11px; }.ni-foco-evidence b { color: var(--secondary); font: 11px ui-monospace, SFMono-Regular, monospace; }
 
 @media (max-width: 900px) { .ni-foundation--trilho, .ni-foundation--foco { grid-template-columns: 1fr; }.ni-trilho-lead .ni-artifact { right: 45px; transform: scale(.9); opacity: .68; }.ni-trilho-trajectory, .ni-foco-evidence { grid-column: auto; } }
@@ -434,7 +434,7 @@
    todas as matérias e transbordavam a tela no retrato. */
 .crivo-topic-filters { display: flex; flex-wrap: wrap; gap: 10px; margin: 8px 0 17px; }
 .crivo-topic-filter { display: flex; min-width: 0; flex: 1 1 260px; flex-direction: column; gap: 5px; }
-.crivo-topic-filter > span { color: var(--faint); font: 9px ui-monospace, SFMono-Regular, monospace; letter-spacing: .14em; text-transform: uppercase; }
+.crivo-topic-filter > span { color: var(--faint); font: 11px ui-monospace, SFMono-Regular, monospace; letter-spacing: .14em; text-transform: uppercase; }
 .crivo-topic-filter select {
   width: 100%; min-height: 42px; padding: 9px 11px;
   border: 1px solid var(--line); border-radius: 10px;
@@ -447,7 +447,7 @@
 
 /* Question filters use native checkboxes for multiple selections on touch and keyboard. */
 .crivo-question-multi { margin: 0; padding: 0; border: 0; }
-.crivo-question-multi legend { padding: 0 0 5px; color: var(--faint); font: 9px ui-monospace, SFMono-Regular, monospace; letter-spacing: .14em; text-transform: uppercase; }
+.crivo-question-multi legend { padding: 0 0 5px; color: var(--faint); font: 11px ui-monospace, SFMono-Regular, monospace; letter-spacing: .14em; text-transform: uppercase; }
 .crivo-question-multi-options { max-height: 190px; overflow-y: auto; border: 1px solid var(--line); border-radius: 10px; background: color-mix(in srgb, var(--surface) 82%, transparent); padding: 4px; }
 .crivo-question-multi-choice { display: flex; align-items: center; gap: 9px; min-height: 44px; padding: 6px; color: var(--text); font-size: 12px; cursor: pointer; }
 .crivo-question-multi-choice input { width: 17px; height: 17px; flex-shrink: 0; accent-color: var(--primary); }

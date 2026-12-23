@@ -13,7 +13,7 @@ vi.mock('../hooks/useSummaryProgress', () => ({ useSummaryProgress: () => ({ pro
 vi.mock('../hooks/useQuestions', () => ({ useQuestions: () => ({ questions: mocks.questions, loading: false }) }));
 vi.mock('../components/SummaryErrorsPanel', () => ({ default: () => null }));
 vi.mock('../lib/userData', () => ({ getUserErrorLogs: () => Promise.resolve(mocks.logs), addUserErrorLog: mocks.save }));
-vi.mock('../lib/aiClient', () => ({ requestAiTextStream: mocks.stream }));
+vi.mock('../lib/aiClient', () => ({ requestAiTextStream: mocks.stream, aiErrorMessage: () => 'IA fora do ar' }));
 
 const chagas: ErrorLog = {
   id: 'e1', topicId: 'bio_zoologia', questionId: 'disc_famerp_2023_q02', date: '2026-11-26T12:00:00.000Z', type: 'insufficient_justification', confidence: 'media',
@@ -113,4 +113,22 @@ it('retoma o editor da banca de uma redação registrada sem ID de questão', as
   render(<MemoryRouter initialEntries={['/erros?banca=Famerp&registro=essay-famerp-1']}><Erros /></MemoryRouter>);
   expect(await screen.findByRole('link', { name: 'Retomar redação' })).toHaveAttribute('href', '/redacao?banca=Famerp');
   expect(screen.queryByRole('link', { name: 'Refazer esta questão' })).not.toBeInTheDocument();
+});
+
+it('registra sem saber o motivo e mantém o texto quando a IA falha', async () => {
+  mocks.logs = [];
+  mocks.save.mockClear();
+  mocks.stream.mockReset();
+  mocks.stream.mockRejectedValue(new Error('503'));
+  render(<MemoryRouter><Erros /></MemoryRouter>);
+  // Caderno vazio: o próximo passo está no próprio aviso.
+  expect(await screen.findByRole('button', { name: 'Resolver questões' })).toBeInTheDocument();
+  fireEvent.click(screen.getAllByRole('button', { name: 'Registrar erro' }).at(-1)!);
+  fireEvent.change(screen.getByPlaceholderText(/Descreva o passo/), { target: { value: 'Troquei o sinal.' } });
+  fireEvent.click(screen.getByRole('button', { name: 'Salvar Registro' }));
+  expect(await screen.findByText('IA fora do ar')).toBeInTheDocument();
+  expect(screen.getByText('Troquei o sinal.')).toBeInTheDocument();
+  expect(mocks.save.mock.calls[0][1]).toMatchObject({ type: 'unknown', confidence: 'baixa' });
+  fireEvent.click(screen.getByRole('button', { name: 'Tentar de novo' }));
+  await waitFor(() => expect(mocks.stream).toHaveBeenCalledTimes(2));
 });

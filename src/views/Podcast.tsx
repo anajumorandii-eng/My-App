@@ -16,6 +16,9 @@ import { flushSync } from 'react-dom';
 import { preparePodcastPlayback } from '../lib/podcastPlayback';
 import { Headphones, Sparkles, Play, Square, Loader2, BookOpen, X } from 'lucide-react';
 import { requestAiTextStream } from '../lib/aiClient';
+import { AI_OFFLINE, isNetworkErrorText } from '../lib/aiMessages';
+import { ConnectLink } from '../components/ConnectLink';
+import { AiErrorNotice } from '../components/AiErrorNotice';
 import { synthesizePodcastAudio, podcastAudioErrorMessage } from '../lib/podcastAudio';
 import { useUserProfile } from '../hooks/useUserProfile';
 import { usePodcastEpisodes } from '../hooks/usePodcastEpisodes';
@@ -66,6 +69,8 @@ export default function Podcast() {
   const [generating, setGenerating] = useState(false);
   const [draft, setDraft] = useState('');
   const [error, setError] = useState<string | null>(null);
+  // Separado do erro de áudio: aparece junto do botão de gerar, que fica longe do topo.
+  const [generationError, setGenerationError] = useState<string | null>(null);
   const [active, setActive] = useState<PodcastEpisode | null>(null);
   const [playingId, setPlayingId] = useState<string | null>(null);
   const [loadingId, setLoadingId] = useState<string | null>(null);
@@ -91,7 +96,7 @@ export default function Podcast() {
   }, []);
   useEffect(() => {
     audioTask.current++; generationTask.current++; controller.current?.abort(); audioRef.current?.pause();
-    setActive(null); setAudioUrl(null); setAudioCues([]); setPlayingId(null); setLoadingId(null); setGenerating(false); setDraft(''); setError(null);
+    setActive(null); setAudioUrl(null); setAudioCues([]); setPlayingId(null); setLoadingId(null); setGenerating(false); setDraft(''); setError(null); setGenerationError(null);
     setFollowRequest(0); setPlaybackNotice(null); setTitle(''); setFocus(''); setSourceText(''); setSelected([]);
     cache.current.forEach(url => URL.revokeObjectURL(url.url)); cache.current.clear();
   }, [user?.uid]);
@@ -117,7 +122,7 @@ export default function Podcast() {
     const sourceIds = [...selected];
     const inputTitle = title.trim(); const inputFocus = focus.trim(); const inputSubject = subject;
     audioTask.current++; controller.current?.abort(); audioRef.current?.pause(); setLoadingId(null); setProgress(''); setPlayingId(null);
-    setGenerating(true); setError(null); setDraft('');
+    setGenerating(true); setError(null); setGenerationError(null); setDraft('');
     try {
       const sources: string[] = []; const labels: string[] = [];
       if (studyTopic && !studyPacket) throw new Error('Aguarde o carregamento das fontes do estudo.');
@@ -145,7 +150,7 @@ export default function Podcast() {
       saveEpisode(episode);
       if (task === generationTask.current) { setActive(episode); setAudioUrl(null); setAudioCues([]); audioRef.current?.pause(); setPlayingId(null); }
     } catch (e) {
-      if (task === generationTask.current) setError(e instanceof Error ? e.message : 'Não foi possível criar o episódio. Tente novamente.');
+      if (task === generationTask.current) setGenerationError(e instanceof Error ? e.message : 'Não foi possível criar o episódio. Tente novamente.');
     } finally { if (task === generationTask.current) { setGenerating(false); setDraft(''); } }
   };
 
@@ -178,7 +183,11 @@ export default function Podcast() {
     } catch (e) {
       if (task === audioTask.current) {
         if (e instanceof DOMException && e.name === 'NotAllowedError' && cache.current.has(key)) setPlaybackNotice('Áudio pronto. Toque no play para ouvir.');
-        else setError(podcastAudioErrorMessage(e));
+        else {
+          // Queda de rede chega como texto do navegador, em inglês.
+          const message = podcastAudioErrorMessage(e);
+          setError(isNetworkErrorText(message) ? AI_OFFLINE : message);
+        }
       }
     }
     finally { if (task === audioTask.current) { setLoadingId(null); setProgress(''); } }
@@ -232,10 +241,11 @@ export default function Podcast() {
       <section className="ni-panel p-5 sm:p-6"><fieldset disabled={generating || preferencesBlocked} className="min-w-0"><legend className="text-base font-semibold mb-5">2. Monte sua experiência</legend><PodcastSettingsPanel settings={settings} change={change} voiceOptions={panelVoices} onPreview={previewVoice} previewLoading={Boolean(loadingId)} /></fieldset>
         {preferencesBlocked && <p className="text-xs text-[var(--dim)] mt-4">{profileLoading ? 'Carregando suas preferências…' : 'As preferências precisam ser carregadas antes de criar o episódio. Reabra a aba para tentar novamente.'}</p>}
         {voicesLoading && <p role="status" className="text-xs text-[var(--dim)] mt-4">Consultando vozes em português…</p>}
-        {voicesError && <p role="alert" className="text-xs mt-4">{voicesError} <button type="button" onClick={retryVoices} className="underline">Tentar consultar novamente</button></p>}
-        {!user && !voices.length && <p className="text-xs text-[var(--dim)] mt-4">Conecte sua conta para consultar e experimentar as vozes disponíveis.</p>}
+        {voicesError && <p role="alert" className="text-xs mt-4">{isNetworkErrorText(voicesError) ? 'Não foi possível consultar as vozes. Confira sua internet.' : voicesError} <button type="button" onClick={retryVoices} className="underline">Tentar consultar novamente</button></p>}
+        {!user && !voices.length && <p className="text-xs text-[var(--dim)] mt-4"><ConnectLink>Conecte sua conta Google</ConnectLink> para escolher as vozes e gerar o episódio.</p>}
         {sameVoice && <p className="text-sm text-rose-500 mt-4">Escolha vozes diferentes para as duas pessoas.</p>}
         <button type="button" disabled={generating || preferencesBlocked || voicesBlocked || !title.trim() || sameVoice || Boolean(studyTopic && !studyPacket)} onClick={generate} className="w-full flex justify-center items-center gap-2 mt-6 rounded-xl bg-[var(--action-primary)] text-[var(--text-inverse)] px-4 py-3.5 font-semibold text-sm disabled:opacity-50">{generating ? <Loader2 size={17} className="animate-spin" /> : <Sparkles size={17} />}{generating ? 'Criando seu roteiro…' : 'Gerar meu podcast'}</button>
+        <AiErrorNotice className="mt-3 text-sm" message={generationError} onRetry={() => void generate()} disabled={generating} />
         <p className="text-xs text-[var(--dim)] mt-3">Primeiro criamos o roteiro; ao reproduzir, geramos o áudio com as vozes escolhidas. Suas preferências ficam no perfil quando você está conectada.</p>
       </section>
     </div>
