@@ -112,7 +112,8 @@ class Lote {
     const funda = madeira && g.type === 'BoxGeometry' && par.depth * ez > par.width * ex;
     for (let i = 0; i < p.length; i += 9) {
       _u.set(p[i + 3] - p[i], p[i + 4] - p[i + 1], p[i + 5] - p[i + 2]); _v.set(p[i + 6] - p[i], p[i + 7] - p[i + 1], p[i + 8] - p[i + 2]); _n.crossVectors(_u, _v).normalize();
-      const chato = Math.abs(_n.y) > .96 || NO_CHAO.has(feito);
+      // Terra num barranco em pé: projetada de cima, a foto esticava em listras de madeira.
+      const chato = Math.abs(_n.y) > (NO_CHAO.has(feito) ? .3 : .96);
       if (chato) { _u.set(1, 0, 0); _v.set(0, 0, 1); } else { _u.crossVectors(CIMA, _n).normalize(); _v.crossVectors(_n, _u); }
       for (let k = 0; k < 9; k += 3) {
         const x = p[i + k] * ex, y = p[i + k + 1] * ey, z = p[i + k + 2] * ez, u = x * _u.x + y * _u.y + z * _u.z + solto, v = x * _v.x + y * _v.y + z * _v.z + solto;

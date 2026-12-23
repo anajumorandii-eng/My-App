@@ -43,7 +43,16 @@ function pintar(o: PinturaDaTerra): HTMLCanvasElement | null {
   let s = 11; const r = () => (s = s * 16807 % 2147483647) / 2147483647;
   for (let i = 0; i < 5200; i++) { const y = r() * ALTURA, l = 3 + r() * 16; g.fillStyle = r() > .5 ? '#ffffff0d' : '#1d2a180f'; g.beginPath(); g.ellipse(r() * LARGURA, y, l / Math.max(.25, Math.sin(y / ALTURA * Math.PI)), l * .5, r() * 3, 0, 7); g.fill(); }
   // Nuvens pintadas: em volume, na escala do globo, liam como discos soltos.
-  if (o.nuvens) { g.filter = 'blur(5px)'; for (let i = 0; i < 74; i++) { const lat = [0, 4, -4, 48, 55, -48, -56, 42, -42][i % 9] + (r() - .5) * 16, x0 = r() * LARGURA, comp = 60 + r() * 190, sobe = (r() - .5) * 46; for (let j = 0; j < 16; j++) { const u = j / 15; g.fillStyle = `rgba(255,255,255,${.16 + r() * .3})`; g.beginPath(); g.ellipse((x0 + u * comp) % LARGURA, Y(lat) + Math.sin(u * 3) * sobe + (r() - .5) * 16, 8 + r() * 24, 3 + r() * 9, (r() - .5) * .8, 0, 7); g.fill(); } } g.filter = 'none'; }
+  if (o.nuvens) {
+    // Carimbo macio: `filter: blur` refazia a folha inteira a cada pincelada (27 s sem placa de vídeo) e o Safari o ignora.
+    const floco = document.createElement('canvas'); floco.width = floco.height = 64; const l = floco.getContext('2d')!, m = l.createRadialGradient(32, 32, 0, 32, 32, 32);
+    m.addColorStop(0, 'rgba(255,255,255,1)'); m.addColorStop(.45, 'rgba(255,255,255,.55)'); m.addColorStop(1, 'rgba(255,255,255,0)'); l.fillStyle = m; l.fillRect(0, 0, 64, 64);
+    for (let i = 0; i < 74; i++) {
+      const lat = [0, 4, -4, 48, 55, -48, -56, 42, -42][i % 9] + (r() - .5) * 16, x0 = r() * LARGURA, comp = 60 + r() * 190, sobe = (r() - .5) * 46;
+      for (let j = 0; j < 16; j++) { const u = j / 15, w = 34 + r() * 60, h = 16 + r() * 22; g.globalAlpha = .16 + r() * .3; g.drawImage(floco, (x0 + u * comp) % LARGURA - w / 2, Y(lat) + Math.sin(u * 3) * sobe + (r() - .5) * 16 - h / 2, w, h); }
+    }
+    g.globalAlpha = 1;
+  }
   for (const [a, b, c] of o.faixas ?? []) { g.globalAlpha = .5; g.fillStyle = c; g.fillRect(0, Y(b), LARGURA, Y(a) - Y(b)); g.globalAlpha = 1; }
   const paralelo = (lat: number, c: string, e: number, traco: number[] = []) => { g.strokeStyle = c; g.lineWidth = e; g.setLineDash(traco); g.beginPath(); g.moveTo(0, Y(lat)); g.lineTo(LARGURA, Y(lat)); g.stroke(); g.setLineDash([]); };
   const meridiano = (lon: number, c: string, e: number) => { g.strokeStyle = c; g.lineWidth = e; g.beginPath(); g.moveTo(X(lon), 0); g.lineTo(X(lon), ALTURA); g.stroke(); };
@@ -105,6 +114,13 @@ const coroa = () => new THREE.ShaderMaterial({ transparent: true, depthWrite: fa
   vertexShader: 'varying float vF; void main(){ vec4 w = modelMatrix * vec4(position, 1.); vF = max(dot(normalize(mat3(modelMatrix) * normal), normalize(cameraPosition - w.xyz)), 0.); gl_Position = projectionMatrix * viewMatrix * w; }',
   fragmentShader: 'varying float vF; void main(){ gl_FragColor = vec4(vec3(1., .62, .24) * pow(vF, 5.) * .95, 1.); }' });
 
+/** Pedaço de esfera que conserva a foto no lugar: a do three.js espreme o mapa inteiro no pedaço. */
+function casca(r: number, f0 = 0, fl = Math.PI * 2, t0 = 0, tl = Math.PI) {
+  const g = new THREE.SphereGeometry(r, 72, 48, f0, fl, t0, tl), uv = g.attributes.uv;
+  for (let i = 0; i < uv.count; i++) uv.setXY(i, (f0 + uv.getX(i) * fl) / (Math.PI * 2), 1 - (t0 + (1 - uv.getY(i)) * tl) / Math.PI);
+  return g;
+}
+
 export class KitGeo extends KitBase {
   /** Ponto na superfície de um globo de raio `r` sem giro, para pôr alfinetes dentro dele. */
   naTerra(lon: number, lat: number, r: number): Trio { const f = (lon + 180) * grau, t = (90 - lat) * grau; return [-Math.cos(f) * Math.sin(t) * r, Math.cos(t) * r, Math.sin(f) * Math.sin(t) * r]; }
@@ -117,10 +133,10 @@ export class KitGeo extends KitBase {
     const { frente = -40, vel = 0, eixo = 0, sol, noite, haste, corteDe, dentro, ...pintura } = o, cv = pintar(pintura);
     const tx = cv ? new THREE.CanvasTexture(cv) : null; if (tx) { tx.colorSpace = THREE.SRGBColorSpace; tx.anisotropy = 8; tx.wrapS = THREE.RepeatWrapping; }
     const mat = materialDaTerra(tx); if (noite !== undefined) mat.uniforms.noite.value = noite;
-    const aqui = new THREE.Vector3(), chao = new THREE.Vector3(), malha = new THREE.Mesh(corteDe === undefined ? new THREE.SphereGeometry(r, 72, 48) : new THREE.SphereGeometry(r, 72, 48, corteDe, Math.PI * 1.5), mat);
+    const aqui = new THREE.Vector3(), chao = new THREE.Vector3(), cascas = corteDe === undefined ? [casca(r)] : [casca(r, corteDe, Math.PI * 1.5, 0, Math.PI / 2), casca(r, 0, Math.PI * 2, Math.PI / 2, Math.PI / 2)];
     return this.vivo(() => {
       this.vivo(() => {
-        this.pai.add(malha); dentro?.();
+        for (const c of cascas) this.pai.add(new THREE.Mesh(c, mat)); dentro?.();
         if (haste) { this.viga('#e8d9a8', [0, -r * 1.35, 0], [0, -r, 0], r * .015, 8); this.viga('#e8d9a8', [0, r, 0], [0, r * 1.35, 0], r * .015, 8); }
       }, (g, t) => { g.rotation.y = -(frente + 90) * grau + t * vel; });
     }, g => {
@@ -269,11 +285,29 @@ export class KitGeo extends KitBase {
     const base = Math.min(...lista.flatMap(l => l.map(([a, b]) => P(a, b).y)));
     return this.em([x, y, z], () => { for (const l of lista) if (l.length > 3) this.por(new THREE.ExtrudeGeometry(new THREE.Shape(l.map(([a, b]) => P(a, b))), { depth: .1, bevelEnabled: false }), c, [0, -base, 0]); this.viga('#7a5232', [0, -y, 0], [0, .1, 0], .035, 8); }, rot);
   }
+  // ---- Plantas e bichos do Brasil
+  /** Araucária: tronco limpo e copa em taça, no alto. */
+  araucaria([x, y, z]: Trio, h = 2.3) { return this.em([x, y, z], () => { this.com('casca', () => this.cilindro('#5a4636', [0, 0, 0], .05 * h, h, .03 * h, 9)); for (const [q, r, n] of [[.8, .3, 8], [.95, .34, 9]] as const) for (let i = 0; i < n; i++) { const a = i / n * 6.283 + q * 5, d = r * h; this.viga('#4f5a3a', [0, h * q, 0], [Math.cos(a) * d, h * (q + .06), Math.sin(a) * d], .012 * h, 5); this.copa('#41633c', [Math.cos(a) * d * .82, h * (q + .06), Math.sin(a) * d * .82], .1 * h, [1.15, .62, 1.15]); } }); }
+  /** Árvore de galhos à mostra: seca de estiagem, queimada, ou torta de Cerrado quando leva copa. */
+  arvoreSeca([x, y, z]: Trio, e = 1, o: { copa?: string; cor?: string } = {}) { return this.em([x, y, z], () => { const c = o.cor ?? '#5a4030', t = this.sorte(-.16, .16) * e; this.com('casca', () => { this.viga(c, [0, 0, 0], [t, .42 * e, .04 * e], .07 * e, 8, .055 * e); this.viga(c, [t, .42 * e, .04 * e], [-t * .4, .86 * e, -.03 * e], .055 * e, 7, .035 * e); for (let i = 0; i < 6; i++) { const a = i * 1.05 + t * 9, w = (.95 + (i % 3) * .16) * e, r = .4 * e; this.viga(c, [t * (i % 2), (.5 + (i % 3) * .12) * e, 0], [Math.cos(a) * r, w, Math.sin(a) * r], .024 * e, 5, .009 * e); if (o.copa) this.copa(o.copa, [Math.cos(a) * r, w + .03 * e, Math.sin(a) * r], .2 * e, [1.2, .6, 1.2]); } }); }); }
+  /** Ave pernalta de alagado. */
+  garca([x, y, z]: Trio, rot = 0, tuiuiu = false) { return this.em([x, y, z], () => { const b = '#f6f2ea', n = '#2b2723'; for (const s of [-.03, .03]) this.viga('#3a2f28', [0, 0, s], [0, .34, s], .008); this.esfera(b, [0, .42, 0], .1, [1.7, .85, .85]); this.viga(b, [-.12, .43, 0], [-.26, .38, 0], .035, 6, .01); this.viga(tuiuiu ? n : b, [.12, .46, 0], [.18, .66, 0], .022); if (tuiuiu) this.viga('#c9412c', [.12, .46, 0], [.14, .52, 0], .027); this.esfera(tuiuiu ? n : b, [.19, .68, 0], .038); this.viga(tuiuiu ? n : '#d9a03a', [.21, .68, 0], [.34, .64, 0], .012, 5, .003); }, rot); }
+  /** Mangue: raízes de escora, em arco, saindo da lama. */
+  mangue([x, y, z]: Trio, e = 1) { return this.em([x, y, z], () => { this.com('casca', () => { for (let i = 0; i < 8; i++) { const a = i * .785, r = (.3 + (i % 2) * .12) * e; this.viga('#6b4c38', [0, (.42 + (i % 3) * .06) * e, 0], [Math.cos(a) * r * .75, .3 * e, Math.sin(a) * r * .75], .022 * e, 6); this.viga('#6b4c38', [Math.cos(a) * r * .75, .3 * e, Math.sin(a) * r * .75], [Math.cos(a) * r, -.05, Math.sin(a) * r], .022 * e, 6); } this.viga('#6b4c38', [0, .4 * e, 0], [.04 * e, .95 * e, 0], .045 * e, 7); }); for (let i = 0; i < 7; i++) { const a = i * .9; this.copa('#4f7a3f', [Math.cos(a) * .26 * e, (.95 + (i % 3) * .1) * e, Math.sin(a) * .26 * e], .22 * e, [1.1, .8, 1.1]); } }); }
+  /** Peixe que nada no lugar em que foi posto. */
+  peixe(p: Trio, e = 1, c = '#c98a4a', rot = 0) { return this.em(p, () => { this.esfera(c, [0, 0, 0], .1 * e, [1.7, .8, .45]); this.por(new THREE.ConeGeometry(.07 * e, .12 * e, 4), c, [-.19 * e, 0, 0], [0, 0, -Math.PI / 2], [1, 1, .3]); this.esfera('#1f1c1a', [.11 * e, .02 * e, .035 * e], .013 * e); }, rot); }
+
   /** Terra com uma fatia aberta: crosta, manto, núcleo externo e interno à mostra. A crosta vai engrossada, senão sumiria na escala. */
   terraAberta([x, y, z]: Trio, r: number, frente = -45) {
     const camadas = [[1, .965, '#7a5a42'], [.965, .55, '#d9662c'], [.55, .22, '#f0a23a'], [.22, 0, '#fff0b0']] as const, meio = (frente + 180) * grau, a = meio - Math.PI / 4;
+    const tom = (c: string, k: number) => `#${new THREE.Color(c).multiplyScalar(k).getHexString()}`;
     this.terra([x, y, z], r, { frente, noite: .5, nuvens: true, corteDe: a + Math.PI / 2, dentro: () => {
-      for (const f of [a, a + Math.PI / 2]) for (const [fora, dentro, c] of camadas) for (const s of [0, 1]) { const g = new THREE.RingGeometry(Math.max(.001, r * dentro), r * fora, 48, 1, -Math.PI / 2, Math.PI); if (s) { const q = g.index!; for (let i = 0; i < q.count; i += 3) { const t = q.getX(i); q.setX(i, q.getX(i + 1)); q.setX(i + 1, t); } } this.por(g, c, [0, 0, 0], [0, f + Math.PI, 0], [1, 1, 1], this.luminoso); }
+      for (const [fora, dentro, c] of camadas) {
+        const anel = (de: number) => new THREE.RingGeometry(Math.max(.001, r * dentro), r * fora, 40, 1, de, Math.PI / 2);
+        // Cada parede num tom: iguais, a quina do corte sumia e a Terra parecia amassada.
+        for (const [f, k] of [[a, .74], [a + Math.PI / 2, .88]] as const) for (const lado of [0, 1]) { const g = anel(0); if (lado) { const q = g.index!; for (let i = 0; i < q.count; i += 3) { const t = q.getX(i); q.setX(i, q.getX(i + 1)); q.setX(i + 1, t); } } this.por(g, tom(c, k), [0, 0, 0], [0, f + Math.PI, 0], [1, 1, 1], this.luminoso); }
+        this.por(anel(a + Math.PI).rotateX(-Math.PI / 2), c, [0, 0, 0], [0, 0, 0], [1, 1, 1], this.luminoso);
+      }
       this.por(new THREE.SphereGeometry(r * .22, 30, 20), '#fff6cf', [0, 0, 0], [0, 0, 0], [1, 1, 1], this.luminoso);
     } });
     return this;

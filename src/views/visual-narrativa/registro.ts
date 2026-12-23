@@ -15,6 +15,9 @@ const origens = () => import('./narrativas/origensESecXX');
 const rupturas = () => import('./narrativas/revolucoesEGuerra');
 const geoTerra = () => import('./narrativas/geoTerra');
 const geoRelevo = () => import('./narrativas/geoRelevo');
+const geoClima = () => import('./narrativas/geoClima');
+const geoAguas = () => import('./narrativas/geoAguas');
+const geoBiomas = () => import('./narrativas/geoBiomas');
 const recente = () => import('./narrativas/brasilRecente');
 const povos = () => import('./narrativas/povosEEstados');
 const americas = () => import('./narrativas/americas');
@@ -85,4 +88,15 @@ export const NARRATIVAS: Record<string, Cena> = {
   'summary-geografia-geomorfologia-mundial': cena(() => geoRelevo().then(m => m.geomorfologiaMundial)),
   'summary-geografia-relevo-brasileiro': cena(() => geoRelevo().then(m => m.relevoBrasileiro)),
   'summary-geografia-pedologia': cena(() => geoRelevo().then(m => m.pedologia)),
+  'summary-geografia-dinamica-climatica': cena(() => geoClima().then(m => m.dinamicaClimatica)),
+  'summary-geografia-clima-mundial': cena(() => geoClima().then(m => m.climaMundial)),
+  'summary-geografia-climatologia-do-brasil': cena(() => geoClima().then(m => m.climatologiaBrasil)),
+  'summary-geografia-agua-na-superficie-terrestre': cena(() => geoAguas().then(m => m.agua)),
+  'summary-geografia-hidrogeografia-mundial': cena(() => geoAguas().then(m => m.hidroMundial)),
+  'summary-geografia-hidrogeografia-do-brasil': cena(() => geoAguas().then(m => m.hidroBrasil)),
+  'summary-geografia-geopolitica-dos-recursos-hidricos': cena(() => geoAguas().then(m => m.recursosHidricos)),
+  'summary-geografia-biogeografia-mundial': cena(() => geoBiomas().then(m => m.biogeoMundial)),
+  'summary-geografia-biogeografia-do-brasil-i': cena(() => geoBiomas().then(m => m.biogeoBrasilI)),
+  'summary-geografia-biogeografia-do-brasil-ii': cena(() => geoBiomas().then(m => m.biogeoBrasilII)),
+  'summary-geografia-dominios-morfoclimaticos': cena(() => geoBiomas().then(m => m.dominios)),
 };
