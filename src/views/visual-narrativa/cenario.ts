@@ -253,9 +253,9 @@ export class Kit extends KitBase {
     }, 0); }, lado === 1 ? 0 : Math.PI);
   }
   /** Assembleia em arquibancada curva, voltada para o centro. */
-  plenario([x, y, z]: Trio, o: { filas?: number; r?: number; cores?: readonly string[]; pessoa?: Pessoa; cor?: string; abertura?: number } = {}) {
+  plenario([x, y, z]: Trio, o: { filas?: number; r?: number; cores?: readonly string[]; pessoa?: Pessoa; cor?: string; abertura?: number; /** Só as cadeiras. */ vazio?: boolean } = {}) {
     const n = o.filas ?? 4, r = o.r ?? 2.2, ab = (o.abertura ?? 170) * grau;
-    return this.em([x, y, z], () => { for (let i = 0; i < n; i++) { const ri = r + i * .58, q = Math.round(ri * ab / .5); for (let j = 0; j < q; j++) { const u = j / (q - 1), a = Math.PI + (u - .5) * ab, px = Math.sin(a) * ri, pz = Math.cos(a) * ri; this.bloco(o.cor ?? '#7d5233', [px, 0, pz], [ab * ri / (q - 1) + .02, .18 * (i + 1), .58], [0, a, 0]); const cs = o.cores ?? ['#2f3338']; this.pessoa([px, .18 * (i + 1), pz], { cor: cs[Math.min(cs.length - 1, Math.floor(u * cs.length))], sentada: true, rot: a + Math.PI, ...o.pessoa }); } } });
+    return this.em([x, y, z], () => { for (let i = 0; i < n; i++) { const ri = r + i * .58, q = Math.round(ri * ab / .5); for (let j = 0; j < q; j++) { const u = j / (q - 1), a = Math.PI + (u - .5) * ab, px = Math.sin(a) * ri, pz = Math.cos(a) * ri; this.bloco(o.cor ?? '#7d5233', [px, 0, pz], [ab * ri / (q - 1) + .02, .18 * (i + 1), .58], [0, a, 0]); if (o.vazio) continue; const cs = o.cores ?? ['#2f3338']; this.pessoa([px, .18 * (i + 1), pz], { cor: cs[Math.min(cs.length - 1, Math.floor(u * cs.length))], sentada: true, rot: a + Math.PI, ...o.pessoa }); } } });
   }
   /** Pessoas que andam para lá e para cá: rua, feira, convés. */
   passantes(n: number, [x, z]: readonly [number, number], [lx, lz]: readonly [number, number], o: Pessoa & { cores?: readonly string[] } = {}) {
