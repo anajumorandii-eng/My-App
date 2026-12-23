@@ -1,0 +1,1071 @@
+[
+ {
+  "number": 1,
+  "topicId": "por_texto",
+  "subject": "Português",
+  "chapter": "Gêneros Textuais",
+  "title": "Reportagem, notícia ou editorial?",
+  "concept": "O gênero se reconhece pelo propósito e pelos recursos: a reportagem aprofunda um tema com dados, contexto e vozes de especialistas; a notícia relata um fato recente; o editorial dá a opinião do veículo, sem assinatura individual.",
+  "steps": [
+   "O texto tem duas autoras, uma pesquisa em 29 países, percentuais e a fala de uma psicanalista.",
+   "Pergunte o que ele quer fazer: aprofundar um tema de interesse social, não só avisar que algo ocorreu.",
+   "Dados estatísticos somados a depoimento de especialista e contextualização são marcas da reportagem.",
+   "Editorial não é assinado por repórteres; relato de experiência parte da vivência de quem escreve; a crônica parte do cotidiano com olhar pessoal; a notícia seria curta e centrada no fato.",
+   "Alternativa E."
+  ],
+  "trap": "Ver um dado recente e marcar “notícia”. A palavra “objetiva e imparcial” também não combina com um texto que chama os discursos de “atraso” e “aberração”.",
+  "retrieval": [
+   "Que dois recursos do texto são típicos da reportagem?",
+   "Por que a assinatura das autoras afasta o editorial?"
+  ],
+  "transfer": "Exercício autoral: um jornal publica três linhas dizendo que a pesquisa foi divulgada ontem, em Londres. Qual é o gênero e o que faltaria para virar reportagem?",
+  "criteria": [
+   "Notícia: relata um fato recente, de forma breve.",
+   "Faltariam aprofundamento, contexto e vozes de especialistas ou envolvidos."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "um editorial, pois é um texto assinado por duas jornalistas e tem como objetivo comunicacional informar que jovens de até 30 anos estão mais conservadores que outras gerações."
+   },
+   {
+    "id": "b",
+    "text": "um relato de experiência, pois defende uma tese (o conservadorismo da geração Z e suas consequências), apresentando argumentos de autoridade e relatos contundentes."
+   },
+   {
+    "id": "c",
+    "text": "uma crônica jornalística, pois seu objetivo é discutir, de forma mais aprofundada, uma recente pesquisa sobre a geração Z, a partir de diversas perspectivas e depoimentos."
+   },
+   {
+    "id": "d",
+    "text": "uma notícia, pois tem como propósito comunicativo reflexão sobre fatos recentes, apresentados de forma objetiva e imparcial, com linguagem predominantemente informal."
+   },
+   {
+    "id": "e",
+    "text": "uma reportagem, pois tem como propósito apresentação de informações relevantes socialmente fundamentadas com dados estatísticos e depoimento de especialistas."
+   }
+  ],
+  "pages": [
+   3,
+   4,
+   5
+  ],
+  "statement": "Texto 1 (trechos)\nA juventude do atraso: geração Z surpreende ao abraçar ideias machistas, diz pesquisa\nPor Duda Monteiro de Barros e Sara Salbert\n\nA geração Z, de jovens com até 30 anos, que nasceu e cresceu em um mundo que pulsa ao ritmo das redes, vem dissolvendo tabus, agitando bandeiras em prol da diversidade e sublinhando no glossário moderno a ideia de que ambição é bom, desde que não se sobreponha ao bem-estar. [...]\n\nSegundo o levantamento, feito pelo King’s College de Londres em parceria com o Instituto Ipsos, que investigou o tópico em 29 países, o Brasil incluído, 31% concordam, veja só, que a esposa deve “sempre obedecer ao marido”, quinhão incrivelmente elevado e superior ao das demais faixas etárias, na casa dos 20%. Na mesma antiquada toada, em tom inaceitável, 24% dizem que as mulheres devem “evitar parecer independentes” e 59% afirmam haver “cobrança excessiva” para que os homens apoiem a igualdade de gêneros, um grupo que, entre brasileiros, dispara para 72% (veja no quadro). Para eles, os esforços em prol da equidade “foram longe demais”. [...]\n\nA conquista de terreno, hoje tão evidente entre jovens mulheres, traz à banda masculina insegurança em uma fase da existência em que valores e autoestima estão sendo cimentados. Na hora de estabelecer elo afetivo, as dúvidas por parte deles afloram em uma gradação diferente de antes. “Muitos relatam não saber como abordar as meninas, que estão muito mais donas de si, e correm atrás de manuais de respostas prontas para questões profundas, daí o perigo”, diz a psicanalista Carolina Delboni, especialista em adolescência. [...]\n\n[Sobre um influenciador que teve a conta suspensa:] A humanidade foi, ao menos por ora, poupada de “aprender” sobre os atributos de um “macho alfa”. Ainda ativo no grupo “soldados”, do Telegram, porém, Gabriel diz a que veio. “O homem que deixa a mulher trabalhar não tem que usar cueca, mas calcinha”, fala. [...]\n\n(https://veja.abril.com.br. Adaptado.)\n\n[Quadro “Medida do retrocesso”, ao final do texto: “Os representantes da jovem geração Z são os que mais dão mostras de machismo dentre todas as faixas etárias da população masculina de 29 países, incluindo o Brasil”. Três gráficos de rosca: 24% dizem que mulheres devem evitar parecer muito independentes; 31% acreditam que a esposa deve sempre obedecer ao marido; 59% afirmam que há cobrança demais para que os homens apoiem a igualdade de gênero.]\n\nEm relação ao seu gênero, o Texto 1 é",
+  "statementComplete": true
+ },
+ {
+  "number": 2,
+  "topicId": "por_norma_culta",
+  "subject": "Português",
+  "chapter": "Pontuação II: Vírgula entre Orações e Outros Sinais de Pontuação",
+  "title": "Dois usos das aspas",
+  "concept": "Aspas podem isolar a fala de outra pessoa (discurso direto) ou marcar distância em relação a uma palavra, o que produz ironia.",
+  "steps": [
+   "São dois trechos: “aprender”, em uma palavra solta, e a frase inteira atribuída a Gabriel.",
+   "Troque cada par de aspas pelo que ele faz: é citação de alguém ou é a autora se afastando da palavra?",
+   "Ninguém “aprende” nada com aquela conta: a palavra vale pelo contrário, então é ironia. A frase longa vem com o verbo “fala”, que introduz a voz do influenciador: discurso direto.",
+   "No discurso indireto a fala viria sem aspas, com conjunção: Gabriel diz que o homem que deixa...",
+   "Alternativa D."
+  ],
+  "trap": "Chamar o primeiro caso de destaque. As aspas até destacam, mas o efeito é negar o sentido literal; e a ordem “respectivamente” derruba quem inverte ironia e discurso direto.",
+  "retrieval": [
+   "Que verbo do trecho comprova o discurso direto?",
+   "O que a autora quer dizer com “aprender” entre aspas?"
+  ],
+  "transfer": "Exercício autoral: explique as aspas em: O “especialista” garantiu: “Nunca li sobre o assunto”.",
+  "criteria": [
+   "As primeiras são irônicas: põem em dúvida que ele seja especialista.",
+   "As segundas marcam discurso direto, anunciado por “garantiu”."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "destaque e discurso direto."
+   },
+   {
+    "id": "b",
+    "text": "destaque e ironia."
+   },
+   {
+    "id": "c",
+    "text": "discurso direto e ironia."
+   },
+   {
+    "id": "d",
+    "text": "ironia e discurso direto."
+   },
+   {
+    "id": "e",
+    "text": "ironia e discurso indireto."
+   }
+  ],
+  "pages": [
+   5
+  ],
+  "statement": "Releia o seguinte trecho do Texto 1, sobre a conta de um influenciador suspensa por uma rede social.\n\nA humanidade foi, ao menos por ora, poupada de [“aprender”] sobre os atributos de um macho alfa. Ainda ativo no grupo Soldados, do Telegram, porém, Gabriel diz a que veio. [“O homem que deixa a mulher trabalhar não tem que usar cueca, mas calcinha”], fala.\n\n(Os trechos entre colchetes aparecem destacados na prova.)\n\nNos trechos em destaque, o uso das aspas responde a duas finalidades, respectivamente,",
+  "statementComplete": true
+ },
+ {
+  "number": 3,
+  "topicId": "por_texto",
+  "subject": "Português",
+  "chapter": "Gêneros não Verbais: Fundamentos de Leitura",
+  "title": "Para que serve o quadro",
+  "concept": "Em textos multimodais, imagem e gráfico podem repetir, completar ou contrariar o texto verbal. Para decidir, compare a informação de um com a do outro.",
+  "steps": [
+   "O quadro traz 24%, 31% e 59%.",
+   "Procure os três números no corpo do texto.",
+   "Todos estão lá: 31% (obediência ao marido), 24% (evitar parecer independente) e 59% (cobrança excessiva). O quadro repete dados.",
+   "Como os números sustentam a ideia do “atraso” masculino, a repetição reafirma a tese. Nada é refutado nem é novo.",
+   "Alternativa B."
+  ],
+  "trap": "Marcar E por causa da palavra “multimodal”. O quadro é multimodal, mas as informações não são novas.",
+  "retrieval": [
+   "Quais percentuais aparecem nos dois lugares?",
+   "O que o quadro precisaria ter para a alternativa E ser correta?"
+  ],
+  "transfer": "Exercício autoral: se o quadro mostrasse a resposta dos avós a cada pergunta, que função ele teria?",
+  "criteria": [
+   "Acrescentaria informação que o texto não detalha.",
+   "Ainda apoiaria a tese, por permitir comparar gerações."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "Apresentar dados que são refutados pelas autoras."
+   },
+   {
+    "id": "b",
+    "text": "Repetir dados do texto, reafirmando a tese discutida."
+   },
+   {
+    "id": "c",
+    "text": "Reforçar um discurso enviesado, com parte dos dados."
+   },
+   {
+    "id": "d",
+    "text": "Justificar com dados o posicionamento da geração Z."
+   },
+   {
+    "id": "e",
+    "text": "Apresentar novas informações de forma multimodal."
+   }
+  ],
+  "pages": [
+   4,
+   5
+  ],
+  "statement": "Texto 1 (trechos)\nA juventude do atraso: geração Z surpreende ao abraçar ideias machistas, diz pesquisa\nPor Duda Monteiro de Barros e Sara Salbert\n\nA geração Z, de jovens com até 30 anos, que nasceu e cresceu em um mundo que pulsa ao ritmo das redes, vem dissolvendo tabus, agitando bandeiras em prol da diversidade e sublinhando no glossário moderno a ideia de que ambição é bom, desde que não se sobreponha ao bem-estar. [...]\n\nSegundo o levantamento, feito pelo King’s College de Londres em parceria com o Instituto Ipsos, que investigou o tópico em 29 países, o Brasil incluído, 31% concordam, veja só, que a esposa deve “sempre obedecer ao marido”, quinhão incrivelmente elevado e superior ao das demais faixas etárias, na casa dos 20%. Na mesma antiquada toada, em tom inaceitável, 24% dizem que as mulheres devem “evitar parecer independentes” e 59% afirmam haver “cobrança excessiva” para que os homens apoiem a igualdade de gêneros, um grupo que, entre brasileiros, dispara para 72% (veja no quadro). Para eles, os esforços em prol da equidade “foram longe demais”. [...]\n\nA conquista de terreno, hoje tão evidente entre jovens mulheres, traz à banda masculina insegurança em uma fase da existência em que valores e autoestima estão sendo cimentados. Na hora de estabelecer elo afetivo, as dúvidas por parte deles afloram em uma gradação diferente de antes. “Muitos relatam não saber como abordar as meninas, que estão muito mais donas de si, e correm atrás de manuais de respostas prontas para questões profundas, daí o perigo”, diz a psicanalista Carolina Delboni, especialista em adolescência. [...]\n\n[Sobre um influenciador que teve a conta suspensa:] A humanidade foi, ao menos por ora, poupada de “aprender” sobre os atributos de um “macho alfa”. Ainda ativo no grupo “soldados”, do Telegram, porém, Gabriel diz a que veio. “O homem que deixa a mulher trabalhar não tem que usar cueca, mas calcinha”, fala. [...]\n\n(https://veja.abril.com.br. Adaptado.)\n\n[Quadro “Medida do retrocesso”, ao final do texto: “Os representantes da jovem geração Z são os que mais dão mostras de machismo dentre todas as faixas etárias da população masculina de 29 países, incluindo o Brasil”. Três gráficos de rosca: 24% dizem que mulheres devem evitar parecer muito independentes; 31% acreditam que a esposa deve sempre obedecer ao marido; 59% afirmam que há cobrança demais para que os homens apoiem a igualdade de gênero.]\n\nQual a função comunicativa do quadro apresentado ao final do Texto 1?",
+  "statementComplete": true
+ },
+ {
+  "number": 4,
+  "topicId": "por_texto",
+  "subject": "Português",
+  "chapter": "Gêneros não Verbais: Fundamentos de Leitura",
+  "title": "Algemas em forma de símbolo",
+  "concept": "A charge critica por condensação: um objeto recebe outro sentido por causa da forma ou da legenda.",
+  "steps": [
+   "Há punhos presos, uma algema cujas argolas formam o símbolo ♂ e a legenda “Direitos das mulheres”.",
+   "Junte os três signos: quem prende, o que é preso e com qual instrumento.",
+   "A algema é masculina e recebe o nome dos direitos das mulheres: esses direitos estão sendo controlados por estruturas dominadas por homens, e o efeito é a perda de autonomia.",
+   "A charge não relativiza (A), não comemora conquista (C) nem se queixa por homens (E). A D restringe tudo aos sistemas jurídicos com um “apenas” que a imagem não autoriza.",
+   "Alternativa B."
+  ],
+  "trap": "Ler a legenda sem o símbolo e concluir que as mulheres estariam presas aos próprios direitos (C). As setas nas argolas é que dizem de onde vem a prisão.",
+  "retrieval": [
+   "Que detalhe transforma uma algema comum em crítica de gênero?",
+   "Que palavra invalida a alternativa D?"
+  ],
+  "transfer": "Exercício autoral: o que mudaria na leitura se as argolas tivessem o símbolo ♀ e os punhos fossem de homens?",
+  "criteria": [
+   "A relação de controle se inverteria.",
+   "A legenda deixaria de denunciar a tutela masculina sobre os direitos das mulheres."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "critica a masculinidade tradicional, mas mostra que há nuances a serem consideradas entre os direitos de homens e de mulheres."
+   },
+   {
+    "id": "b",
+    "text": "denuncia que os direitos das mulheres estão sendo definidos por estruturas dominadas por homens, comprometendo sua emancipação."
+   },
+   {
+    "id": "c",
+    "text": "evidencia que igualdade e justiça social são valores que as mulheres já conquistaram e agora estão “presas” aos seus direitos."
+   },
+   {
+    "id": "d",
+    "text": "mostra que os homens dominam os direitos das mulheres e que as relações de gênero são atadas apenas por sistemas jurídicos."
+   },
+   {
+    "id": "e",
+    "text": "revela que os homens estão perdendo espaço na sociedade e seus direitos estão sendo ameaçados por falsas denúncias de mulheres."
+   }
+  ],
+  "pages": [
+   6
+  ],
+  "statement": "Leia a charge.\n\nTexto 2\n[Charge de Marilia Marz. Dois punhos cerrados, vistos de frente, estão presos por algemas. Cada argola da algema termina em uma seta, formando o símbolo do masculino (♂). Acima da corrente, a legenda: “Direitos das mulheres”.]\n(Folha de S.Paulo, 02.05.2026.)\n\nA charge de Marilia Marz",
+  "statementComplete": true
+ },
+ {
+  "number": 5,
+  "topicId": "por_texto",
+  "subject": "Português",
+  "chapter": "Intertextualidade e Interdiscursividade",
+  "title": "Texto e charge na mesma direção",
+  "concept": "Comparar textos é achar a relação entre as teses: reforço, contraste, ampliação ou refutação.",
+  "steps": [
+   "Texto 1: jovens homens defendem ideias machistas, como a obediência da esposa. Texto 2: os direitos das mulheres aparecem algemados por símbolos masculinos.",
+   "Resuma cada tese em uma frase e compare.",
+   "Os dois denunciam a vontade masculina de controlar as mulheres; a charge dá imagem ao que os números mostram.",
+   "Os dados não defendem aumento de direitos (B): mostram resistência a ele. Também não há contra-argumento (C), refutação (D) nem ambiguidade (E).",
+   "Alternativa A."
+  ],
+  "trap": "Confundir a posição das autoras com a dos entrevistados. Quem resiste à igualdade são os jovens citados; o texto e a charge criticam essa resistência.",
+  "retrieval": [
+   "Qual dado do Texto 1 a algema ilustra melhor?",
+   "Os dois textos têm a mesma tese ou teses opostas?"
+  ],
+  "transfer": "Exercício autoral: que tipo de charge seria um contra-argumento ao Texto 1?",
+  "criteria": [
+   "Uma que mostrasse jovens homens apoiando a igualdade.",
+   "Ela negaria a tendência que os dados do texto apontam."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "o Texto 2 reforça a tese do Texto 1, ao expressar o anseio masculino de domínio sobre as mulheres."
+   },
+   {
+    "id": "b",
+    "text": "os dados do Texto 1 convergem com a tese do Texto 2 na defesa do aumento dos direitos das mulheres."
+   },
+   {
+    "id": "c",
+    "text": "o Texto 2 pode ser considerado um contra-argumento em forma de imagem dos dados do Texto 1."
+   },
+   {
+    "id": "d",
+    "text": "os depoimentos reportados no Texto 1 refutam o efeito produzido pela imagem do Texto 2."
+   },
+   {
+    "id": "e",
+    "text": "os dois textos podem ser considerados ambíguos quanto aos efeitos de sentido provocados."
+   }
+  ],
+  "pages": [
+   4,
+   6
+  ],
+  "statement": "Texto 1 (trechos)\nA juventude do atraso: geração Z surpreende ao abraçar ideias machistas, diz pesquisa\nPor Duda Monteiro de Barros e Sara Salbert\n\nA geração Z, de jovens com até 30 anos, que nasceu e cresceu em um mundo que pulsa ao ritmo das redes, vem dissolvendo tabus, agitando bandeiras em prol da diversidade e sublinhando no glossário moderno a ideia de que ambição é bom, desde que não se sobreponha ao bem-estar. [...]\n\nSegundo o levantamento, feito pelo King’s College de Londres em parceria com o Instituto Ipsos, que investigou o tópico em 29 países, o Brasil incluído, 31% concordam, veja só, que a esposa deve “sempre obedecer ao marido”, quinhão incrivelmente elevado e superior ao das demais faixas etárias, na casa dos 20%. Na mesma antiquada toada, em tom inaceitável, 24% dizem que as mulheres devem “evitar parecer independentes” e 59% afirmam haver “cobrança excessiva” para que os homens apoiem a igualdade de gêneros, um grupo que, entre brasileiros, dispara para 72% (veja no quadro). Para eles, os esforços em prol da equidade “foram longe demais”. [...]\n\nA conquista de terreno, hoje tão evidente entre jovens mulheres, traz à banda masculina insegurança em uma fase da existência em que valores e autoestima estão sendo cimentados. Na hora de estabelecer elo afetivo, as dúvidas por parte deles afloram em uma gradação diferente de antes. “Muitos relatam não saber como abordar as meninas, que estão muito mais donas de si, e correm atrás de manuais de respostas prontas para questões profundas, daí o perigo”, diz a psicanalista Carolina Delboni, especialista em adolescência. [...]\n\n[Sobre um influenciador que teve a conta suspensa:] A humanidade foi, ao menos por ora, poupada de “aprender” sobre os atributos de um “macho alfa”. Ainda ativo no grupo “soldados”, do Telegram, porém, Gabriel diz a que veio. “O homem que deixa a mulher trabalhar não tem que usar cueca, mas calcinha”, fala. [...]\n\n(https://veja.abril.com.br. Adaptado.)\n\n[Quadro “Medida do retrocesso”, ao final do texto: “Os representantes da jovem geração Z são os que mais dão mostras de machismo dentre todas as faixas etárias da população masculina de 29 países, incluindo o Brasil”. Três gráficos de rosca: 24% dizem que mulheres devem evitar parecer muito independentes; 31% acreditam que a esposa deve sempre obedecer ao marido; 59% afirmam que há cobrança demais para que os homens apoiem a igualdade de gênero.]\n\nTexto 2\n[Charge de Marilia Marz. Dois punhos cerrados, vistos de frente, estão presos por algemas. Cada argola da algema termina em uma seta, formando o símbolo do masculino (♂). Acima da corrente, a legenda: “Direitos das mulheres”.]\n(Folha de S.Paulo, 02.05.2026.)\n\nA partir dos argumentos do Texto 1 e dos efeitos estéticos e de sentido produzidos pela charge de Marília Marz (Texto 2), conclui-se que",
+  "statementComplete": true
+ },
+ {
+  "number": 6,
+  "topicId": "por_lit_classica_barroca",
+  "subject": "Português",
+  "chapter": "A Estética Neoclássica",
+  "title": "O eu lírico árcade e o e-mail",
+  "concept": "No Arcadismo o poeta fala por uma máscara, o pastor Dirceu, e segue convenções: louvor contido, natureza, mitologia. O romance contemporâneo pode imitar a escrita casual.",
+  "steps": [
+   "Texto 1: e-mail entre amigos, frases curtas, comentário cru. Texto 2: versos regulares, comparação com jasmins e rosas, menção a Jove.",
+   "Compare a situação em que cada voz masculina fala: para quem e com que regras.",
+   "No e-mail privado não há preocupação de beleza literária; na lira, o elogio passa pela convenção pastoril do amor árcade.",
+   "B erra ao negar as convenções do poema; C troca os estilos de época; D chama de exagerado um estilo que busca equilíbrio; E atribui ao narrador um ideal romântico que ele não tem.",
+   "Alternativa A."
+  ],
+  "trap": "Achar que o e-mail é “não literário” em si. Ele faz parte de um romance: a falta de cuidado é da personagem, escolhida pelo autor.",
+  "retrieval": [
+   "O que é a máscara pastoril no Arcadismo?",
+   "Que elemento da lira vem da mitologia clássica?"
+  ],
+  "transfer": "Exercício autoral: reescreva em uma frase de mensagem de celular a ideia “Noto os teus olhos belos” e diga o que se perdeu.",
+  "criteria": [
+   "A mensagem perde o ritmo e a repetição de “noto”.",
+   "Some a convenção do elogio; fica só a informação."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "contexto privado da mensagem de e-mail no Texto 1 não exigir uma preocupação estética e literária, e o Texto 2 ser controlado pela máscara convencional do lirismo amoroso árcade."
+   },
+   {
+    "id": "b",
+    "text": "e-mail encontrado por Teca apresentar uma linguagem direta e com intenções estilísticas, e o poema integrar um estilo de época no qual as convenções formais não são respeitadas."
+   },
+   {
+    "id": "c",
+    "text": "estilo formal do Texto 1 ter como objetivo a manutenção dos padrões estéticos do romantismo, e o Texto 2 apresentar distanciamento da estética árcade e aproximação aos realistas."
+   },
+   {
+    "id": "d",
+    "text": "filtro neoclassicista imprimir um tom rebuscado e exagerado ao poema de Tomás Antônio Gonzaga, e o contexto digital do romance de Michel Laub não permitir o uso de versos ou rimas."
+   },
+   {
+    "id": "e",
+    "text": "poema de Gonzaga voltar-se para a problematização da idealização amorosa, e o narrador de Michel Laub preocupar-se em resgatar a tradição literária de um certo ideal romântico."
+   }
+  ],
+  "pages": [
+   6,
+   7
+  ],
+  "statement": "Texto 1\nO tribunal da quinta-feira, de Michel Laub (trechos)\n\nSilêncio no tribunal, a sessão vai começar. (...) Basta uma dúzia de termos ofensivos registrados no presente eterno das caixas virtuais, e algo escrito há anos e em outro contexto equivale a uma ofensa cara a cara dita hoje. [...] e entre as senhas está a da conta de e-mail que tenho até hoje (...), e está fazendo quatro dias do domingo em que Teca resolveu entrar nessa conta e encontrou ali, em Arial corpo 11, zoom de 135%, tela de 18 polegadas, o réu José Victor (...)\nRemetente: eu. Destinatário: Walter. Data: 10/1/2016. Trecho: Conheci ontem uma possível vítima. É uma redatora-júnior da agência. Pela pele, parece ter uns vinte anos. O nome dela é Danielle.\n(O tribunal da quinta-feira, 2016.)\n\nTexto 2\nMarília de Dirceu – Lira VI, de Tomás Antônio Gonzaga\n\nEnquanto pois, Marília, a vária gente\nSe deixa conduzir do próprio gosto,\nPasso as horas contente,\nNotando as graças do teu lindo rosto.\nSem cansar-me a saber se o sol se move;\nOu se a terra volteia, assim conheço\nAonde chega a mão do grande Jove.\n\nNoto, gentil Marília, os teus cabelos.\nE noto as faces de jasmins e rosas;\nNoto os teus olhos belos,\nOs brancos dentes, e as feições mimosas;\nQuem faz uma obra tão perfeita e linda,\nMinha bela Marília, também pode\nFazer os céus e mais, se há mais ainda.\n\nGlossário: Jove: Júpiter, Zeus.\n\nO romance O tribunal da quinta-feira, de Michel Laub, tem como premissa a cultura do cancelamento e a exposição na internet de conversas íntimas responsáveis pelo divórcio de um casal. Comparando o fragmento apresentado no Texto 1 ao fragmento da Lira VI, de Tomás Antônio Gonzaga (Texto 2), é possível perceber o contraste entre os enunciadores masculinos, que se justifica pelo fato de o",
+  "statementComplete": true
+ },
+ {
+  "number": 7,
+  "topicId": "por_lit_classica_barroca",
+  "subject": "Português",
+  "chapter": "A Estética Neoclássica",
+  "title": "Obra, biografia e releitura",
+  "concept": "Uma obra é lida de novo a cada época. O que o registro escrito guarda pode ser julgado depois, com outros valores.",
+  "steps": [
+   "Candido elogia a obra e trata a diferença de idade como “acaso feliz”. Em Laub, “presente eterno” é o que fica gravado e pode ser relido como se fosse dito hoje.",
+   "Una as duas ideias: o comentário de ontem soa problemático agora, mas de onde veio a fama do poema?",
+   "A própria crítica destaca o “amoroso refinado, capaz de sentir poesia”: o valor que manteve Marília de Dirceu lida é literário, e a biografia é um dado secundário.",
+   "A e E são absolutas e falsas; C é exagerada, porque o crítico elogia; D pede do poema uma informação (as idades) que ele não traz.",
+   "Alternativa B."
+  ],
+  "trap": "Concluir que, se a biografia incomoda, a obra perde valor (C). A questão separa os dois planos.",
+  "retrieval": [
+   "O que significa “presente eterno” no romance?",
+   "Por que o Texto 2, sozinho, não revela o problema moral?"
+  ],
+  "transfer": "Exercício autoral: dê um exemplo de obra antiga que continua lida, mas cujo contexto é hoje criticado, e separe os dois planos.",
+  "criteria": [
+   "Deve citar uma obra e o motivo literário de sua permanência.",
+   "Deve apontar à parte o que se critica no contexto ou no autor."
+  ],
+  "difficulty": "hard",
+  "options": [
+   {
+    "id": "a",
+    "text": "A literatura colonial brasileira e a contemporânea tratam a representação da figura feminina em relacionamentos amorosos da mesma forma."
+   },
+   {
+    "id": "b",
+    "text": "A poesia do árcade Tomás Antônio Gonzaga foi perpetuada principalmente devido a sua relevância literária, e não por sua biografia."
+   },
+   {
+    "id": "c",
+    "text": "O fragmento de Antonio Candido contribui severamente para o enfraquecimento da relevância literária dos versos de Marília de Dirceu."
+   },
+   {
+    "id": "d",
+    "text": "O fragmento (Texto 2) dos versos de Tomás Antônio Gonzaga, sozinho, já explicita o problema moral que envolve o autor e a sua musa."
+   },
+   {
+    "id": "e",
+    "text": "Os registros da crítica especializada são incapazes de fornecer qualquer indício de relação entre os autores e suas respectivas obras."
+   }
+  ],
+  "pages": [
+   6,
+   7,
+   8
+  ],
+  "statement": "Texto 1\nO tribunal da quinta-feira, de Michel Laub (trechos)\n\nSilêncio no tribunal, a sessão vai começar. (...) Basta uma dúzia de termos ofensivos registrados no presente eterno das caixas virtuais, e algo escrito há anos e em outro contexto equivale a uma ofensa cara a cara dita hoje. [...] e entre as senhas está a da conta de e-mail que tenho até hoje (...), e está fazendo quatro dias do domingo em que Teca resolveu entrar nessa conta e encontrou ali, em Arial corpo 11, zoom de 135%, tela de 18 polegadas, o réu José Victor (...)\nRemetente: eu. Destinatário: Walter. Data: 10/1/2016. Trecho: Conheci ontem uma possível vítima. É uma redatora-júnior da agência. Pela pele, parece ter uns vinte anos. O nome dela é Danielle.\n(O tribunal da quinta-feira, 2016.)\n\nTexto 2\nMarília de Dirceu – Lira VI, de Tomás Antônio Gonzaga\n\nEnquanto pois, Marília, a vária gente\nSe deixa conduzir do próprio gosto,\nPasso as horas contente,\nNotando as graças do teu lindo rosto.\nSem cansar-me a saber se o sol se move;\nOu se a terra volteia, assim conheço\nAonde chega a mão do grande Jove.\n\nNoto, gentil Marília, os teus cabelos.\nE noto as faces de jasmins e rosas;\nNoto os teus olhos belos,\nOs brancos dentes, e as feições mimosas;\nQuem faz uma obra tão perfeita e linda,\nMinha bela Marília, também pode\nFazer os céus e mais, se há mais ainda.\n\nGlossário: Jove: Júpiter, Zeus.\n\nEm Formação da literatura brasileira, o crítico Antonio Candido, sobre Marília de Dirceu, recorre a uma informação biográfica a partir das correspondências de Tomás Antônio Gonzaga (Dirceu) e Dorotéia de Seixas (Marília). Ao elogiar a obra, o crítico deixa entrever, em sua opinião, algo que soa problemático aos ouvidos contemporâneos: “Foi um acaso feliz para a nossa literatura esta conjunção de um poeta de meia idade com a menina de dezessete anos. O quarentão é o amoroso refinado, capaz de sentir poesia onde o adolescente só vê o embaraçoso quotidiano”.\n(Formação da literatura brasileira, 2017.)\n\nA partir da citação acima e do sentido que a expressão “presente eterno” assume no Texto 1, indique a alternativa CORRETA.",
+  "statementComplete": true
+ },
+ {
+  "number": 8,
+  "topicId": "por_lit_classica_barroca",
+  "subject": "Português",
+  "chapter": "Renascimento e Camões",
+  "title": "A máquina do mundo repensada",
+  "concept": "Em Camões, a máquina do mundo é um cosmos fechado, com a Terra no centro e feito por Deus. Haroldo de Campos retoma a imagem com o vocabulário da física moderna.",
+  "steps": [
+   "Texto 3: “fabricada / Assim foi do Saber, alto e profundo”. Texto 4: “não mais o orbe de cristal polido”, “vácuo que curva a luz”, “big-bang”.",
+   "Marque o que o segundo nega e o que põe no lugar.",
+   "Nega as esferas de cristal do modelo antigo; põe a luz curvada (relatividade) e o big-bang (expansão). É uma revisão, já anunciada em “repensada”.",
+   "A lê “vácuo” como ausência de tudo, mas ele curva a luz; B e C negam o vocabulário científico; E data essa ciência no século XVI.",
+   "Alternativa D."
+  ],
+  "trap": "Ver “vácuo” e marcar A. No verso, o vácuo age: curva a luz.",
+  "retrieval": [
+   "Que expressão nega o modelo geocêntrico?",
+   "Que teoria física explica a luz que se curva?"
+  ],
+  "transfer": "Exercício autoral: que título de Drummond também dialoga com essa imagem de Camões, e que tipo de relação é essa?",
+  "criteria": [
+   "“A máquina do mundo”, de Claro enigma.",
+   "É intertextualidade: um texto retoma e transforma outro."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "afirmando a importância da Máquina do Mundo, a partir da ideia de que o universo é um vazio sem nenhuma forma de energia ou matéria."
+   },
+   {
+    "id": "b",
+    "text": "construindo uma imagem da Máquina do Mundo a partir de pressupostos místicos, sob a égide dos preceitos românticos."
+   },
+   {
+    "id": "c",
+    "text": "referindo-se à ignorância humana diante dos mistérios da natureza, apelando para um padrão de pensamento tipicamente medieval."
+   },
+   {
+    "id": "d",
+    "text": "revisando a compreensão de um universo divinamente construído e ordenado por uma perspectiva física de expansão e relatividade."
+   },
+   {
+    "id": "e",
+    "text": "utilizando uma linguagem científica do século XVI para descrever o cosmos, recorrendo à mitologia latina para explicar a origem do universo."
+   }
+  ],
+  "pages": [
+   8
+  ],
+  "statement": "Texto 3\nVês aqui a grande Máquina do Mundo,\nEtérea e elemental, que fabricada\nAssim foi do Saber, alto e profundo,\nQue é sem princípio e meta limitada.\n(Luís de Camões. Os Lusíadas, 2001.)\n\nTexto 4\nvês aqui a máquina do mundo repensada\nnão mais o orbe de cristal polido\nmas o vácuo que curva a luz...\no big-bang o estrondo do silêncio\n(Haroldo de Campos. A máquina do mundo repensada, 2000.)\n\nA concepção de Máquina do Mundo, no poema épico Os Lusíadas, de Camões, fundamenta-se na teoria geocêntrica, ou seja, da terra como centro do universo. A partir dessa informação, e comparando os dois fragmentos, é correto afirmar que o texto 4 estabelece um diálogo com o texto 3,",
+  "statementComplete": true
+ },
+ {
+  "number": 9,
+  "topicId": "por_lit_contemporanea",
+  "subject": "Português",
+  "chapter": "Poesia Brasileira Contemporânea",
+  "title": "Palavras partidas",
+  "concept": "Na poesia visual, a posição e o corte das palavras significam. Separar uma letra cria duas leituras ao mesmo tempo.",
+  "steps": [
+   "As palavras “quanto”, “pobre”, “negro”, “alvo” e “morto” têm a primeira letra afastada do resto e se somam com o sinal +.",
+   "Leia em sequência: quanto + pobre + negro, quanto + negro + alvo, quanto + alvo + morto.",
+   "A soma liga pobreza, cor da pele e morte. “Alvo” vale por branco e por mira de tiro: quem é negro vira alvo. Forma e denúncia andam juntas.",
+   "A nega a crítica; B inventa um ataque ao concretismo, com o qual o poema dialoga; C e E negam o que se vê na página.",
+   "Alternativa D."
+  ],
+  "trap": "Tratar o corte das palavras como brincadeira gráfica (A). A ambiguidade de “alvo” depende dele e carrega a denúncia.",
+  "retrieval": [
+   "Quais são os dois sentidos de “alvo”?",
+   "O que o sinal + sugere entre as palavras?"
+  ],
+  "transfer": "Exercício autoral: explique por que a palavra “ronda”, no título, combina com a leitura de violência.",
+  "criteria": [
+   "Ronda lembra patrulha, vigilância policial à noite.",
+   "Junto de “alvo” e “morto”, sugere perseguição ao homem negro e pobre."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "apresenta um olhar neutro sobre as relações sociais e raciais, limitando-se a experimentações gráficas e formais."
+   },
+   {
+    "id": "b",
+    "text": "critica o movimento concretista brasileiro por não abordar a questão racial em sua poética vanguardista."
+   },
+   {
+    "id": "c",
+    "text": "defende a separação entre palavra, imagem e sentido, recusando recursos característicos da poesia concreta."
+   },
+   {
+    "id": "d",
+    "text": "utiliza jogos visuais e fragmentação vocabular para discutir tensões identitárias, raciais e violência simbólica."
+   },
+   {
+    "id": "e",
+    "text": "valoriza a organização modernista do verso e a musicalidade regular como forma principal de expressão poética."
+   }
+  ],
+  "pages": [
+   9
+  ],
+  "statement": "Texto 5\n[Poema visual “Rondó da ronda noturna”, de Ricardo Aleixo (Trívio, 2002). Em uma coluna, a primeira letra de cada palavra fica afastada do resto, e quase todas as linhas terminam com o sinal +: “q uanto +”, “p obre +”, “n egro”; depois a série recomeça com “quanto”, “negro” e “alvo”, em seguida com “quanto”, “alvo” e “morto”, e termina com “quanto”, “morto” e “um”.]\n\nO poeta mineiro contemporâneo Ricardo Aleixo tem um consolidado trabalho poético que dialoga, no seu processo criativo, com música, performance e experimentação. No poema “Rondó da ronda noturna”, a disposição gráfica o aproxima das experiências da poesia concreta e visual.\n\nO poema explora a fragmentação das palavras “quanto”, “negro”, “alvo” e “morto”, organizadas visualmente de modo a produzir múltiplas leituras. Considerando a relação entre linguagem verbal e não verbal e crítica social, o poema",
+  "statementComplete": true
+ },
+ {
+  "number": 10,
+  "topicId": "por_lit_contemporanea",
+  "subject": "Português",
+  "chapter": "Poesia Concreta",
+  "title": "Luxo escreve lixo",
+  "concept": "A poesia concreta faz da página parte do sentido: o desenho das palavras diz algo que cada palavra sozinha não diz.",
+  "steps": [
+   "O poema repete “luxo” até desenhar “LIXO”. A canção repete que não quer “luxo nem lixo”.",
+   "Veja o que os dois fazem com o mesmo par de palavras.",
+   "A troca de uma vogal liga o consumo de luxo ao descarte; a canção recusa os dois polos. São usos inventivos da língua que expõem a contradição da sociedade de consumo.",
+   "A nega o cotidiano; o “exclusivamente” derruba B; C nega a crítica; D inventa uma volta à poesia clássica.",
+   "Alternativa E."
+  ],
+  "trap": "Marcar B, que está quase certa. O advérbio “exclusivamente” reduz a crítica ao luxo, e os textos tratam também do lixo e das ambiguidades.",
+  "retrieval": [
+   "Que palavra aparece de longe no poema de Augusto de Campos?",
+   "Que advérbio torna a alternativa B falsa?"
+  ],
+  "transfer": "Exercício autoral: crie um par de palavras que mude só uma letra e exponha uma contradição social. Explique.",
+  "criteria": [
+   "O par precisa diferir em uma letra, como “muro” e “mudo”.",
+   "A explicação deve ligar os dois sentidos a uma crítica."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "abandonam referências ao cotidiano brasileiro, substituindo-as por temas ligados a características experimentais e metafóricas."
+   },
+   {
+    "id": "b",
+    "text": "criticam exclusivamente a valorização do luxo material como forma de ascensão social e felicidade individual da sociedade moderna."
+   },
+   {
+    "id": "c",
+    "text": "exploram jogos sonoros e visuais, mas não estabelecem relações críticas mais agudas com relação ao consumismo da sociedade."
+   },
+   {
+    "id": "d",
+    "text": "rejeitam a cultura urbana contemporânea ao recuperar modelos tradicionais da poesia clássica brasileira e da Música popular."
+   },
+   {
+    "id": "e",
+    "text": "utilizam a linguagem verbal de modo experimental e metafórico para criticar os contrastes e ambiguidades da sociedade de consumo."
+   }
+  ],
+  "pages": [
+   9,
+   10
+  ],
+  "statement": "Texto 6\n[Poema visual “Luxo”, de Augusto de Campos: a palavra LUXO, em letras ornamentadas, é repetida muitas vezes. As repetições são arrumadas de modo que, vistas de longe, desenham a palavra LIXO.]\n\nTexto 7\n[Canção “Nem Luxo, Nem Lixo”, de Rita Lee e Roberto de Carvalho (1980). A voz se apresenta como “uma pessoa comum” que rema “contra a maré” e repete no refrão que não quer “luxo nem lixo”: quer ser imortal e ter saúde.]\n\nA letra da canção “Nem Luxo, Nem Lixo”, de Rita Lee e Roberto de Carvalho, e o poema visual LUXO, de Augusto de Campos, evidenciam procedimentos artísticos ligados à experimentação estética e à reflexão sobre a cultura brasileira.\n\nA aproximação entre eles permite perceber que os textos",
+  "statementComplete": true
+ },
+ {
+  "number": 11,
+  "topicId": "bio_ecologia",
+  "subject": "Biologia",
+  "chapter": "Introdução à Ecologia",
+  "title": "Sem produtores, menos energia",
+  "concept": "A energia entra no ecossistema pela fotossíntese, passa de um nível trófico a outro e se perde como calor. Ela flui em um sentido só; quem circula é a matéria.",
+  "steps": [
+   "A encosta perdeu a cobertura vegetal.",
+   "Localize as plantas na cadeia: são produtores, a porta de entrada da energia luminosa.",
+   "Menos produtores significa menos energia química fixada, e todos os níveis acima recebem menos.",
+   "Solo não acumula energia que substitua a luz (A); a competição não cria energia (C); decompositores consomem, não produzem (D); energia não é cíclica (E).",
+   "Alternativa B."
+  ],
+  "trap": "Dizer que a energia circula de forma cíclica (E). Isso vale para carbono e nitrogênio, não para energia.",
+  "retrieval": [
+   "Por que decompositores não compensam a perda das plantas?",
+   "O que é cíclico no ecossistema: matéria ou energia?"
+  ],
+  "transfer": "Exercício autoral: se os produtores fixam 10.000 kcal e cerca de 10% passa a cada nível, quanto chega aos consumidores secundários?",
+  "criteria": [
+   "Primários: 1.000 kcal.",
+   "Secundários: 100 kcal."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "A energia acumulada no solo substituiu a energia luminosa como principal fonte energética do ecossistema."
+   },
+   {
+    "id": "b",
+    "text": "A perda de produtores primários diminuiu a entrada de energia no ecossistema, afetando todos os níveis tróficos subsequentes."
+   },
+   {
+    "id": "c",
+    "text": "A retirada da vegetação aumentou a quantidade de energia disponível nos níveis tróficos superiores, pois reduziu a competição entre consumidores."
+   },
+   {
+    "id": "d",
+    "text": "Com a exposição do solo, os decompositores passam a produzir mais energia, compensando a perda dos produtores."
+   },
+   {
+    "id": "e",
+    "text": "O desmoronamento não interferiu no fluxo de energia, pois a energia circula de forma cíclica entre os níveis tróficos."
+   }
+  ],
+  "pages": [
+   11
+  ],
+  "statement": "Após um período de chuvas intensas, houve um desmoronamento de encosta coberta por vegetação nativa. A retirada da cobertura vegetal expôs o solo, reduziu a biodiversidade local e alterou a dinâmica do ecossistema. Considerando os conceitos referentes ao fluxo de energia no ecossistema, marque a alternativa CORRETA.",
+  "statementComplete": true
+ },
+ {
+  "number": 12,
+  "topicId": "bio_evolucao",
+  "subject": "Biologia",
+  "chapter": "Mecanismos da Evolução Biológica",
+  "title": "Elefantes isolados",
+  "concept": "População pequena e sem fluxo gênico perde diversidade por deriva e passa a ter mais cruzamentos entre parentes. Isso aumenta a homozigose e expõe alelos recessivos nocivos.",
+  "steps": [
+   "Os elefantes perderam a capacidade de se mover e se misturar.",
+   "Traduza para genética: acabou a migração entre populações, isto é, o fluxo gênico.",
+   "Restam parceiros aparentados. O endocruzamento junta alelos recessivos deletérios em homozigose: é a depressão endogâmica.",
+   "Mobilidade não impede gestação (A); misturar-se aumenta a variabilidade (B); a seleção natural continua agindo (C); isolamento não favorece dominantes (E).",
+   "Alternativa D."
+  ],
+  "trap": "Ler B depressa. Ela diz que a capacidade de se misturar reduz a variabilidade, o contrário do que ocorre.",
+  "retrieval": [
+   "O que é fluxo gênico?",
+   "Por que o cruzamento entre parentes expõe alelos recessivos?"
+  ],
+  "transfer": "Exercício autoral: que medida de conservação reduziria o problema e por quê?",
+  "criteria": [
+   "Corredores ecológicos ou transferência de animais entre populações.",
+   "Restabelecem o fluxo gênico e aumentam a heterozigose."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "a mobilidade alterada impede os elefantes fêmeas de gerarem filhotes."
+   },
+   {
+    "id": "b",
+    "text": "a capacidade de se misturar reduz a variabilidade genética."
+   },
+   {
+    "id": "c",
+    "text": "favorece os elefantes menos adaptados, eliminando a seleção natural."
+   },
+   {
+    "id": "d",
+    "text": "favorece o aumento de cruzamentos consanguíneos deletérios."
+   },
+   {
+    "id": "e",
+    "text": "favorece aos alelos dominantes, já que suas frequências aumentam."
+   }
+  ],
+  "pages": [
+   11
+  ],
+  "statement": "Publicado na última semana na revista \"Nature Communications\", o maior mapeamento genômico de elefantes africanos já realizado analisou 232 genomas completos de animais coletados em 17 países africanos. Os resultados revelam um retrato preocupante: onde os elefantes perderam a capacidade de se mover e se misturar, os sinais de isolamento genético já aparecem — e, em alguns casos, de forma severa. O caso relatado acima é preocupante, pois",
+  "statementComplete": true
+ },
+ {
+  "number": 13,
+  "topicId": "bio_biotecnologia",
+  "subject": "Biologia",
+  "chapter": "Biotecnologia",
+  "title": "O núcleo que faz o clone",
+  "concept": "A clonagem reprodutiva transfere o núcleo de uma célula somática para um óvulo sem núcleo. O embrião fica com o genoma nuclear do doador.",
+  "steps": [
+   "O enunciado fala em clonagem de um porco.",
+   "Separe clonagem (cópia de um genoma) de transgenia (entrada de genes de outra espécie).",
+   "Só a alternativa E descreve transferência de núcleo de uma célula do próprio porco.",
+   "A, B e C falam de genes humanos e mistura, que é edição ou transgenia. D fala de transplante de células humanas.",
+   "Alternativa E. Cuidado com o termo da prova: o núcleo vai para um óvulo sem núcleo, e não para um zigoto; a célula passa a se comportar como zigoto depois disso."
+  ],
+  "trap": "Marcar A porque a pesquisa quer órgãos para humanos. Os porcos para xenotransplante são também modificados, mas a pergunta é sobre a clonagem.",
+  "retrieval": [
+   "De onde vem o DNA nuclear do clone?",
+   "De onde vem o DNA mitocondrial dele?"
+  ],
+  "transfer": "Exercício autoral: o clone será idêntico em tudo ao doador?",
+  "criteria": [
+   "O DNA nuclear é praticamente igual, mas o mitocondrial vem do óvulo.",
+   "O ambiente e a expressão gênica geram diferenças."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "introdução de genes humanos nas células dos porcos a fim de gerar órgãos."
+   },
+   {
+    "id": "b",
+    "text": "introdução de genes de porcos em células humanas e reintrodução no porco."
+   },
+   {
+    "id": "c",
+    "text": "mistura de genes de porcos e humanos para que fiquem mais próximos."
+   },
+   {
+    "id": "d",
+    "text": "utilização de células humanas transplantadas para a porca, produzindo órgãos."
+   },
+   {
+    "id": "e",
+    "text": "utilização de núcleo de células do próprio porco e transferência para uma célula zigótica."
+   }
+  ],
+  "pages": [
+   11
+  ],
+  "statement": "Pesquisadores da USP comemoram a primeira clonagem de um porco no Brasil. Esse porco faz parte de uma pesquisa que vai ajudar a salvar 48 mil brasileiros que precisam e podem fazer uso de transplantes de órgãos de outra espécie (xenotransplante). O processo que gerou o porco descrito acima é caracterizado pela",
+  "statementComplete": true
+ },
+ {
+  "number": 14,
+  "topicId": "bio_codigo_genetico_sintese",
+  "subject": "Biologia",
+  "chapter": "Mutações Cromossômicas e Gametogênese",
+  "title": "O que a radiação faz ao DNA",
+  "concept": "Radiação ionizante arranca elétrons e quebra as fitas do DNA. O reparo pode falhar e deixar perdas, trocas ou fusões entre cromossomos.",
+  "steps": [
+   "A bomba emite radiação penetrante, que atinge o material genético.",
+   "Procure o dano que atinge o DNA de forma direta e duradoura.",
+   "A quebra das duas fitas parte cromossomos. Em embriões e gametas, isso pode causar malformações.",
+   "RNAm é renovado o tempo todo, então não é o alvo do efeito hereditário (A e C); cromossomos se quebram, não somem (D); mutações aumentam (E).",
+   "Alternativa B."
+  ],
+  "trap": "Escolher D pela palavra “infertilidade”, que pode mesmo ocorrer. A causa indicada, a eliminação dos cromossomos, é falsa.",
+  "retrieval": [
+   "O que é radiação ionizante?",
+   "Por que o dano no RNAm não passa às próximas gerações?"
+  ],
+  "transfer": "Exercício autoral: por que tecidos que se dividem muito, como a medula óssea, sofrem primeiro com a radiação?",
+  "criteria": [
+   "A divisão revela os cromossomos quebrados e dá pouco tempo para o reparo.",
+   "As células morrem ou param de se dividir, e faltam células do sangue."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "o aumento nas modificações do RNAm, produzindo proteínas defeituosas."
+   },
+   {
+    "id": "b",
+    "text": "o aumento das quebras de cromossomos, levando a mal formações."
+   },
+   {
+    "id": "c",
+    "text": "a eliminação do RNAm, impedindo o desenvolvimento normal dos seres vivos."
+   },
+   {
+    "id": "d",
+    "text": "a eliminação dos cromossomos, levando à infertilidade e abortos."
+   },
+   {
+    "id": "e",
+    "text": "a eliminação das mutações, reduzindo a variabilidade genética."
+   }
+  ],
+  "pages": [
+   12
+  ],
+  "statement": "Em 2026, o mundo vem testemunhando uma nova ameaça de guerra nuclear a partir de ofensivas na região do Golfo Pérsico. A bomba, uma ameaça nuclear iminente, tem um poder devastador, pois provoca queimaduras de imediato e mortes. Todavia, seus efeitos se estendem ao longo dos anos pela emissão contínua de raios penetrantes, que causam danos no material genético dos seres vivos. Dentre esses danos, verifica-se",
+  "statementComplete": true
+ },
+ {
+  "number": 15,
+  "topicId": "bio_fisio_animal",
+  "subject": "Biologia",
+  "chapter": "Reprodução Humana e Métodos Contraceptivos",
+  "title": "Como cada método age",
+  "concept": "Cada contraceptivo atua em um ponto: ovulação, encontro dos gametas ou caminho dos espermatozoides.",
+  "steps": [
+   "São cinco métodos com um mecanismo atribuído a cada um.",
+   "Confira o mecanismo antes do nome do método.",
+   "A tabelinha estima o período fértil e conta com a sobrevivência dos gametas: até cerca de 5 dias para os espermatozoides e cerca de 1 dia para o óvulo.",
+   "A pílula combinada impede o pico de LH (A); a vasectomia corta os ductos deferentes, sem parar a espermatogênese nem a testosterona (C); o anel inibe sobretudo a ovulação (D); o DIU de cobre não inibe a ovulação (E).",
+   "Alternativa B. Ela descreve a lógica do método, que tem falha alta e depende de ciclos regulares."
+  ],
+  "trap": "Trocar o DIU de cobre pelo hormonal. O de cobre age sobre os espermatozoides, por reação local no útero.",
+  "retrieval": [
+   "Que pico hormonal a pílula combinada impede?",
+   "O que a vasectomia interrompe?"
+  ],
+  "transfer": "Exercício autoral: em um ciclo de 28 dias com ovulação no 14º dia, quais dias a tabelinha evitaria, no mínimo?",
+  "criteria": [
+   "Aproximadamente do 9º ao 15º dia, somando a vida dos espermatozoides e a do óvulo.",
+   "Na prática usa-se margem maior, porque a ovulação varia."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "A pílula anticoncepcional combinada atua no eixo hipotálamo-hipófise, estimulando o pico do hormônio LH."
+   },
+   {
+    "id": "b",
+    "text": "A tabelinha leva em consideração o tempo de sobrevivência dos gametas no sistema reprodutor feminino."
+   },
+   {
+    "id": "c",
+    "text": "A vasectomia inibe a espermatogênese, afetando a produção de testosterona e a libido."
+   },
+   {
+    "id": "d",
+    "text": "O anel vaginal é um método hormonal combinado, que tem como objetivo primário o de inibir o processo de nidação."
+   },
+   {
+    "id": "e",
+    "text": "O DIU de cobre atua principalmente inibindo a ovulação e a sobrevivência dos espermatozoides nas tubas uterinas."
+   }
+  ],
+  "pages": [
+   12
+  ],
+  "statement": "A autonomia corporal refere-se ao direito de cada pessoa decidir sobre o próprio corpo, especialmente em questões relacionadas à saúde, à sexualidade e à reprodução. Nesse contexto, o acesso à informação e a recursos, como os métodos contraceptivos, contribui para que essas decisões sejam feitas de forma consciente. Levando em consideração seus conhecimentos a respeito dos métodos contraceptivos, assinale a alternativa CORRETA.",
+  "statementComplete": true
+ },
+ {
+  "number": 16,
+  "topicId": "mat_log_exponenciais",
+  "subject": "Matemática",
+  "chapter": "Equações e Funções Logarítmicas",
+  "title": "Área que vira produto",
+  "concept": "Soma de logaritmos de mesma base é o logaritmo do produto: log a + log c = log(ac).",
+  "steps": [
+   "Pelo gráfico, f(3) = 1, então o logaritmo de 3 na base b é 1, e b = 3. Cada retângulo tem base 1 cm.",
+   "Some as alturas, lidas no vértice que toca a curva, sempre o da esquerda.",
+   "Alturas: log₃2, log₃3, log₃4 e log₃5. A área é log₃(2·3·4·5) = log₃120.",
+   "120 = 3 · 40, então log₃120 = log₃3 + log₃40 = 1 + log₃40.",
+   "Alternativa C. Estimativa: 0,63 + 1 + 1,26 + 1,46 ≈ 4,36, e 1 + log₃40 ≈ 4,36."
+  ],
+  "trap": "Somar os números em vez de multiplicar: 2 + 3 + 4 + 5 = 14 leva a log₃14 (A).",
+  "retrieval": [
+   "Que ponto do gráfico revela a base?",
+   "Por que a soma das alturas vira um produto?"
+  ],
+  "transfer": "Exercício autoral: calcule a área se houvesse um quinto retângulo, de x = 6 a x = 7, com altura f(6).",
+  "criteria": [
+   "log₃120 + log₃6 = log₃720.",
+   "720 = 9 · 80, então a área é 2 + log₃80."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "log₃ 14"
+   },
+   {
+    "id": "b",
+    "text": "log₁₀ 14"
+   },
+   {
+    "id": "c",
+    "text": "1 + log₃ 40"
+   },
+   {
+    "id": "d",
+    "text": "1 + log₃ 240"
+   },
+   {
+    "id": "e",
+    "text": "1 + log₁₀ 12"
+   }
+  ],
+  "pages": [
+   12,
+   13
+  ],
+  "statement": "No plano cartesiano a seguir, cujos eixos coordenados estão graduados em centímetro, está representado o gráfico de uma função f: ℝ₊* → ℝ definida por f(x) = logaritmo de x na base b, sendo b um número natural.\n\n[Gráfico: a curva passa por (1, 0) e (3, 1). Quatro retângulos cinza, de base 1, ficam sobre o eixo x, de 2 a 3, de 3 a 4, de 4 a 5 e de 5 a 6. O vértice superior esquerdo de cada um está sobre a curva.]\n\nObserve a região poligonal de cor cinza, formada pela justaposição de quatro retângulos cujas bases estão sobre o eixo das abscissas e que têm um de seus vértices sobre o gráfico da função f.\n\nA medida da área dessa região poligonal de cor cinza, em centímetro quadrado, é",
+  "statementComplete": true
+ },
+ {
+  "number": 17,
+  "topicId": "mat_combinatoria",
+  "subject": "Matemática",
+  "chapter": "Introdução às Técnicas de Contagem",
+  "title": "Contar caminhos",
+  "concept": "Etapas seguidas se multiplicam; caminhos alternativos, que não ocorrem juntos, se somam.",
+  "steps": [
+   "De P saem: um caminho por cima, um por baixo e dois até o cruzamento central. Do cruzamento central saem três até R.",
+   "Separe em casos: por cima, por baixo ou pelo centro.",
+   "Pelo centro: 2 · 3 = 6 maneiras.",
+   "Some os casos: 1 + 1 + 6 = 8.",
+   "Alternativa D."
+  ],
+  "trap": "Parar no 6 (B) e esquecer as duas ruas externas, que ligam P a R sem passar pelo centro.",
+  "retrieval": [
+   "Quando se multiplica e quando se soma?",
+   "Quantos caminhos existem do cruzamento central até R?"
+  ],
+  "transfer": "Exercício autoral: se abrissem mais uma rua de P até o cruzamento central, quantos caminhos haveria?",
+  "criteria": [
+   "Pelo centro: 3 · 3 = 9.",
+   "Total: 9 + 2 = 11."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "2"
+   },
+   {
+    "id": "b",
+    "text": "6"
+   },
+   {
+    "id": "c",
+    "text": "7"
+   },
+   {
+    "id": "d",
+    "text": "8"
+   },
+   {
+    "id": "e",
+    "text": "12"
+   }
+  ],
+  "pages": [
+   13
+  ],
+  "statement": "Paulo sairá de sua casa, de carro, para ir à casa de sua namorada Renata. No esquema a seguir, os pontos P e R representam as casas de Paulo e de Renata, respectivamente, e as ruas, com seus sentidos de tráfego, que possibilitam a Paulo fazer o deslocamento desejado.\n\n[Esquema com sentidos indicados por setas. De P sai uma rua que sobe e segue por cima até R, e outra que desce e segue por baixo até R. De P saem ainda duas ruas que se encontram em um cruzamento central. Desse cruzamento saem três ruas até R.]\n\nDe quantas maneiras diferentes é possível Paulo se deslocar de sua casa até a casa de Renata?",
+  "statementComplete": true
+ },
+ {
+  "number": 18,
+  "topicId": "mat_dados_probabilidade",
+  "subject": "Matemática",
+  "chapter": "Eventos Disjuntos e Eventos Independentes",
+  "title": "A caneta que muda de estojo",
+  "concept": "Se o segundo sorteio depende do primeiro, separe os casos, multiplique as probabilidades em cada ramo e some.",
+  "steps": [
+   "Madeira: 7 canetas, 3 azuis. Tecido: 6 canetas, 2 azuis. Uma passa da madeira para o tecido, que fica com 7.",
+   "Monte dois ramos: a caneta transferida é azul ou não é.",
+   "Transferida azul: 3/7 · 3/7 = 9/49. Transferida não azul: 4/7 · 2/7 = 8/49.",
+   "Os ramos não ocorrem juntos, então somam: 9/49 + 8/49 = 17/49.",
+   "Alternativa E."
+  ],
+  "trap": "Parar no primeiro ramo e marcar 9/49 (D). A segunda caneta pode ser azul também quando a transferida não é.",
+  "retrieval": [
+   "Quantas canetas há no estojo de tecido no segundo sorteio?",
+   "Por que os dois ramos são somados?"
+  ],
+  "transfer": "Exercício autoral: sabendo que a caneta retirada do tecido é azul, qual a chance de a transferida ter sido azul?",
+  "criteria": [
+   "P = (9/49) ÷ (17/49).",
+   "Resultado: 9/17."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "5/7"
+   },
+   {
+    "id": "b",
+    "text": "6/7"
+   },
+   {
+    "id": "c",
+    "text": "6/42"
+   },
+   {
+    "id": "d",
+    "text": "9/49"
+   },
+   {
+    "id": "e",
+    "text": "17/49"
+   }
+  ],
+  "pages": [
+   13
+  ],
+  "statement": "Carla possui dois estojos: um de madeira e um de tecido. O estojo de madeira contém 7 canetas, das quais 3 são azuis, e o estojo de tecido contém 6 canetas, das quais 2 são azuis. Carla retira, aleatoriamente, uma caneta do estojo de madeira e a coloca no estojo de tecido. Em seguida, ela retira, aleatoriamente, uma caneta do estojo de tecido. A probabilidade de que a caneta retirada do estojo de tecido seja azul é",
+  "statementComplete": true
+ },
+ {
+  "number": 19,
+  "topicId": "mat_geometria_analitica",
+  "subject": "Matemática",
+  "chapter": "Estudo Analítico da Reta",
+  "title": "Ler m e n no gráfico",
+  "concept": "Em y = mx + n, n é onde a reta corta o eixo y e m é a inclinação. O ponto comum a duas retas satisfaz as duas equações.",
+  "steps": [
+   "r: y = −x + 2 corta y em 2 e x em 2. A reta t corta o eixo x no mesmo ponto e o eixo y entre 0 e 2.",
+   "Use o ponto comum (2, 0) na equação de t.",
+   "0 = 2m + n, então m = −n/2.",
+   "Como 0 < n < 2, temos −1 < m < 0: t desce, mas é menos inclinada que r.",
+   "Alternativa E."
+  ],
+  "trap": "Achar que a reta menos inclinada tem m menor. Entre negativos, menos inclinada quer dizer mais perto de zero, portanto maior.",
+  "retrieval": [
+   "Que ponto as duas retas têm em comum?",
+   "Que relação liga m e n?"
+  ],
+  "transfer": "Exercício autoral: se t corta o eixo y em 1, qual é a equação de t?",
+  "criteria": [
+   "m = −1/2.",
+   "y = −x/2 + 1."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "m < −1 e n < 2."
+   },
+   {
+    "id": "b",
+    "text": "m < −1 e n = 2."
+   },
+   {
+    "id": "c",
+    "text": "m = −1 e n < 2."
+   },
+   {
+    "id": "d",
+    "text": "−1 < m < 0 e n = 2."
+   },
+   {
+    "id": "e",
+    "text": "−1 < m < 0 e 0 < n < 2."
+   }
+  ],
+  "pages": [
+   14
+  ],
+  "statement": "No plano cartesiano abaixo, estão representadas a reta r, de equação y = −x + 2, e a reta t, de equação da forma y = mx + n, sendo m e n números reais.\n\n[Gráfico: as duas retas são decrescentes e se cruzam em um ponto do eixo x, à direita da origem. A reta r corta o eixo y mais acima; a reta t corta o eixo y em um ponto entre a origem e o ponto de r, e é menos inclinada.]\n\nOs valores dos coeficientes m e n da reta t são tais que",
+  "statementComplete": true
+ },
+ {
+  "number": 20,
+  "topicId": "mat_sequencias_matrizes",
+  "subject": "Matemática",
+  "chapter": "Discussão de Sistemas Lineares",
+  "title": "Quatro informações, nenhuma solução",
+  "concept": "Um sistema com mais equações que incógnitas pode ter solução ou não. Resolva com parte delas e teste nas restantes.",
+  "steps": [
+   "V + A + R = 140; V = A + 15; A + R = 80; 2V + R = 160.",
+   "Use as três primeiras para achar V, A e R e teste na quarta.",
+   "Da primeira e da terceira, V = 60. Então A = 45 e R = 35.",
+   "Na quarta: 2 · 60 + 35 = 155, e não 160. As informações se contradizem.",
+   "Alternativa B: não é possível, porque são incompatíveis."
+  ],
+  "trap": "Marcar E: as três primeiras bastam para achar valores, mas o enunciado exige atender às quatro ao mesmo tempo. Também não é o número de equações (A) que impede a solução.",
+  "retrieval": [
+   "O que é um sistema impossível?",
+   "Por que ter mais equações que incógnitas não decide o caso?"
+  ],
+  "transfer": "Exercício autoral: que valor no lugar de 160 tornaria o sistema possível?",
+  "criteria": [
+   "155, porque 2 · 60 + 35 = 155.",
+   "A solução única seria 60 verdes, 45 azuis e 35 rosas."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "Não, pois existem quatro informações relacionando as quantidades de três cores de pulseiras distribuídas."
+   },
+   {
+    "id": "b",
+    "text": "Não, pois as quatro informações que relacionam as quantidades das três cores de pulseiras distribuídas são incompatíveis."
+   },
+   {
+    "id": "c",
+    "text": "Sim, pois as quatro informações que relacionam as quantidades das três cores de pulseiras distribuídas conduzem a uma única solução."
+   },
+   {
+    "id": "d",
+    "text": "Sim, pois existem três cores de pulseiras e quatro informações que relacionam suas quantidades, permitindo mais de uma solução possível."
+   },
+   {
+    "id": "e",
+    "text": "Sim, pois as três primeiras informações que relacionam as quantidades das três cores de pulseiras distribuídas são suficientes para determiná-las."
+   }
+  ],
+  "pages": [
+   14
+  ],
+  "statement": "Em um evento cultural, foram distribuídas pulseiras de identificação em três cores: verde, para participantes com acesso total; azul, para participantes com acesso parcial, e rosa, para membros da equipe de apoio. Ao final, os organizadores desse evento registraram as seguintes informações:\n• a quantidade total de pessoas identificadas foi 140;\n• a quantidade de pulseiras verdes distribuídas foi 15 unidades maior do que a de pulseiras azuis;\n• o total de pulseiras azuis e rosas distribuídas foi 80 unidades;\n• o dobro da quantidade de pulseiras verdes, somado à quantidade de pulseiras rosas, resultou em 160 unidades.\n\nAtendendo simultaneamente a todas as informações registradas, é possível determinar quantas pulseiras de cada cor foram distribuídas nesse evento?",
+  "statementComplete": true
+ }
+]

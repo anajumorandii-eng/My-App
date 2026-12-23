@@ -65,7 +65,9 @@ export function examPracticeEditions(questions: Question[], board: string): Exam
   return groupedEditions(questions, board).flatMap(({ year, version, numbers }) => {
     const isComplete = completeObjectiveExam(canonical, numbers, 40);
     const count = numbers.size;
-    const hasBlock = (canonical === 'FAMERP' || canonical === 'UNIFESP') && count >= 5;
+    // O PISM entra por dia: são 20 objetivas, e as discursivas do mesmo dia têm
+    // treino próprio. Por isso é bloco, nunca prova completa.
+    const hasBlock = (canonical === 'FAMERP' || canonical === 'UNIFESP' || canonical === 'UFJF') && count >= 5;
     return isComplete || hasBlock ? [{ year, version, count, isComplete }] : [];
   });
 }

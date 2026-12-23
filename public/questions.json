@@ -397436,5 +397436,2199 @@
       "questionNumber": 45
     },
     "explanation": "Gabarito oficial: B · UNIFESP 2019 · V1 · questão 45.\n\nConceito e pré-requisitos\nCartum e texto.\n\nResolução por etapas\n1. Identificar dados: No cartum, uma enfermeira diz: “The Doctor has just finished his rounds. I’d better go soothe the patients’ psyches.”\n2. Escolher a estratégia: O médico é homem (“his”) e a enfermeira é mulher, cuidando do lado emocional depois dele: o cartum confirma o estereótipo da enfermeira mulher e ajudante (B), que o texto discute.\n3. Aplicar o conceito: Não encoraja ninguém (A); não diz que médicos são heróis (C), melhores (D) ou aflitos (E): são os pacientes que precisam de calma.\n4. Justificar: Compare com o mito do 3º parágrafo.\n5. Conferir: Alternativa B.\n\nPadrão de cobrança e pegadinha\nMarcar E, achando que “psyches” se refere ao médico.\n\nRevisão ativa — responda sem consultar\n1. Quem precisa ser acalmado?\n2. Que papéis cada gênero tem?\n\nTransferência — Exercício autoral: traduza a fala.\nCritérios de resposta:\n• “O médico acabou de fazer a ronda. É melhor eu ir acalmar a cabeça dos pacientes.”\n• Soothe = acalmar."
+  },
+  {
+    "id": "ufjf_2027_d1_q01",
+    "topicId": "por_texto",
+    "subject": "Português",
+    "chapter": "Gêneros Textuais",
+    "prompt": "Texto 1 (trechos)\nA juventude do atraso: geração Z surpreende ao abraçar ideias machistas, diz pesquisa\nPor Duda Monteiro de Barros e Sara Salbert\n\nA geração Z, de jovens com até 30 anos, que nasceu e cresceu em um mundo que pulsa ao ritmo das redes, vem dissolvendo tabus, agitando bandeiras em prol da diversidade e sublinhando no glossário moderno a ideia de que ambição é bom, desde que não se sobreponha ao bem-estar. [...]\n\nSegundo o levantamento, feito pelo King’s College de Londres em parceria com o Instituto Ipsos, que investigou o tópico em 29 países, o Brasil incluído, 31% concordam, veja só, que a esposa deve “sempre obedecer ao marido”, quinhão incrivelmente elevado e superior ao das demais faixas etárias, na casa dos 20%. Na mesma antiquada toada, em tom inaceitável, 24% dizem que as mulheres devem “evitar parecer independentes” e 59% afirmam haver “cobrança excessiva” para que os homens apoiem a igualdade de gêneros, um grupo que, entre brasileiros, dispara para 72% (veja no quadro). Para eles, os esforços em prol da equidade “foram longe demais”. [...]\n\nA conquista de terreno, hoje tão evidente entre jovens mulheres, traz à banda masculina insegurança em uma fase da existência em que valores e autoestima estão sendo cimentados. Na hora de estabelecer elo afetivo, as dúvidas por parte deles afloram em uma gradação diferente de antes. “Muitos relatam não saber como abordar as meninas, que estão muito mais donas de si, e correm atrás de manuais de respostas prontas para questões profundas, daí o perigo”, diz a psicanalista Carolina Delboni, especialista em adolescência. [...]\n\n[Sobre um influenciador que teve a conta suspensa:] A humanidade foi, ao menos por ora, poupada de “aprender” sobre os atributos de um “macho alfa”. Ainda ativo no grupo “soldados”, do Telegram, porém, Gabriel diz a que veio. “O homem que deixa a mulher trabalhar não tem que usar cueca, mas calcinha”, fala. [...]\n\n(https://veja.abril.com.br. Adaptado.)\n\n[Quadro “Medida do retrocesso”, ao final do texto: “Os representantes da jovem geração Z são os que mais dão mostras de machismo dentre todas as faixas etárias da população masculina de 29 países, incluindo o Brasil”. Três gráficos de rosca: 24% dizem que mulheres devem evitar parecer muito independentes; 31% acreditam que a esposa deve sempre obedecer ao marido; 59% afirmam que há cobrança demais para que os homens apoiem a igualdade de gênero.]\n\nEm relação ao seu gênero, o Texto 1 é",
+    "options": [
+      {
+        "id": "a",
+        "text": "um editorial, pois é um texto assinado por duas jornalistas e tem como objetivo comunicacional informar que jovens de até 30 anos estão mais conservadores que outras gerações."
+      },
+      {
+        "id": "b",
+        "text": "um relato de experiência, pois defende uma tese (o conservadorismo da geração Z e suas consequências), apresentando argumentos de autoridade e relatos contundentes."
+      },
+      {
+        "id": "c",
+        "text": "uma crônica jornalística, pois seu objetivo é discutir, de forma mais aprofundada, uma recente pesquisa sobre a geração Z, a partir de diversas perspectivas e depoimentos."
+      },
+      {
+        "id": "d",
+        "text": "uma notícia, pois tem como propósito comunicativo reflexão sobre fatos recentes, apresentados de forma objetiva e imparcial, com linguagem predominantemente informal."
+      },
+      {
+        "id": "e",
+        "text": "uma reportagem, pois tem como propósito apresentação de informações relevantes socialmente fundamentadas com dados estatísticos e depoimento de especialistas."
+      }
+    ],
+    "correctOptionId": "e",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 3,
+        "url": "/question-media/oficiais/ufjf-2027-d1/p03.webp"
+      },
+      {
+        "page": 4,
+        "url": "/question-media/oficiais/ufjf-2027-d1/p04.webp"
+      },
+      {
+        "page": 5,
+        "url": "/question-media/oficiais/ufjf-2027-d1/p05.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2027_modulo3_dia_1.pdf",
+      "page": 3,
+      "questionNumber": 1
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2027,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/12/Pism-3-Dia-1-Sa%C3%BAde.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/12/PISM-3-Dia-1.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 1
+    },
+    "explanation": "Gabarito: E · UFJF 2027 · Dia 1 · questão 1 (gabarito publicado pela banca antes da fase de recursos; ainda pode mudar).\n\nConceito e pré-requisitos\nO gênero se reconhece pelo propósito e pelos recursos: a reportagem aprofunda um tema com dados, contexto e vozes de especialistas; a notícia relata um fato recente; o editorial dá a opinião do veículo, sem assinatura individual.\n\nResolução por etapas\n1. Identificar dados: O texto tem duas autoras, uma pesquisa em 29 países, percentuais e a fala de uma psicanalista.\n2. Escolher a estratégia: Pergunte o que ele quer fazer: aprofundar um tema de interesse social, não só avisar que algo ocorreu.\n3. Aplicar o conceito: Dados estatísticos somados a depoimento de especialista e contextualização são marcas da reportagem.\n4. Justificar: Editorial não é assinado por repórteres; relato de experiência parte da vivência de quem escreve; a crônica parte do cotidiano com olhar pessoal; a notícia seria curta e centrada no fato.\n5. Conferir: Alternativa E.\n\nPadrão de cobrança e pegadinha\nVer um dado recente e marcar “notícia”. A palavra “objetiva e imparcial” também não combina com um texto que chama os discursos de “atraso” e “aberração”.\n\nRevisão ativa — responda sem consultar\n1. Que dois recursos do texto são típicos da reportagem?\n2. Por que a assinatura das autoras afasta o editorial?\n\nTransferência — Exercício autoral: um jornal publica três linhas dizendo que a pesquisa foi divulgada ontem, em Londres. Qual é o gênero e o que faltaria para virar reportagem?\nCritérios de resposta:\n• Notícia: relata um fato recente, de forma breve.\n• Faltariam aprofundamento, contexto e vozes de especialistas ou envolvidos."
+  },
+  {
+    "id": "ufjf_2027_d1_q02",
+    "topicId": "por_norma_culta",
+    "subject": "Português",
+    "chapter": "Pontuação II: Vírgula entre Orações e Outros Sinais de Pontuação",
+    "prompt": "Releia o seguinte trecho do Texto 1, sobre a conta de um influenciador suspensa por uma rede social.\n\nA humanidade foi, ao menos por ora, poupada de [“aprender”] sobre os atributos de um macho alfa. Ainda ativo no grupo Soldados, do Telegram, porém, Gabriel diz a que veio. [“O homem que deixa a mulher trabalhar não tem que usar cueca, mas calcinha”], fala.\n\n(Os trechos entre colchetes aparecem destacados na prova.)\n\nNos trechos em destaque, o uso das aspas responde a duas finalidades, respectivamente,",
+    "options": [
+      {
+        "id": "a",
+        "text": "destaque e discurso direto."
+      },
+      {
+        "id": "b",
+        "text": "destaque e ironia."
+      },
+      {
+        "id": "c",
+        "text": "discurso direto e ironia."
+      },
+      {
+        "id": "d",
+        "text": "ironia e discurso direto."
+      },
+      {
+        "id": "e",
+        "text": "ironia e discurso indireto."
+      }
+    ],
+    "correctOptionId": "d",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 5,
+        "url": "/question-media/oficiais/ufjf-2027-d1/p05.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2027_modulo3_dia_1.pdf",
+      "page": 5,
+      "questionNumber": 2
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2027,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/12/Pism-3-Dia-1-Sa%C3%BAde.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/12/PISM-3-Dia-1.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 2
+    },
+    "explanation": "Gabarito: D · UFJF 2027 · Dia 1 · questão 2 (gabarito publicado pela banca antes da fase de recursos; ainda pode mudar).\n\nConceito e pré-requisitos\nAspas podem isolar a fala de outra pessoa (discurso direto) ou marcar distância em relação a uma palavra, o que produz ironia.\n\nResolução por etapas\n1. Identificar dados: São dois trechos: “aprender”, em uma palavra solta, e a frase inteira atribuída a Gabriel.\n2. Escolher a estratégia: Troque cada par de aspas pelo que ele faz: é citação de alguém ou é a autora se afastando da palavra?\n3. Aplicar o conceito: Ninguém “aprende” nada com aquela conta: a palavra vale pelo contrário, então é ironia. A frase longa vem com o verbo “fala”, que introduz a voz do influenciador: discurso direto.\n4. Justificar: No discurso indireto a fala viria sem aspas, com conjunção: Gabriel diz que o homem que deixa...\n5. Conferir: Alternativa D.\n\nPadrão de cobrança e pegadinha\nChamar o primeiro caso de destaque. As aspas até destacam, mas o efeito é negar o sentido literal; e a ordem “respectivamente” derruba quem inverte ironia e discurso direto.\n\nRevisão ativa — responda sem consultar\n1. Que verbo do trecho comprova o discurso direto?\n2. O que a autora quer dizer com “aprender” entre aspas?\n\nTransferência — Exercício autoral: explique as aspas em: O “especialista” garantiu: “Nunca li sobre o assunto”.\nCritérios de resposta:\n• As primeiras são irônicas: põem em dúvida que ele seja especialista.\n• As segundas marcam discurso direto, anunciado por “garantiu”."
+  },
+  {
+    "id": "ufjf_2027_d1_q03",
+    "topicId": "por_texto",
+    "subject": "Português",
+    "chapter": "Gêneros não Verbais: Fundamentos de Leitura",
+    "prompt": "Texto 1 (trechos)\nA juventude do atraso: geração Z surpreende ao abraçar ideias machistas, diz pesquisa\nPor Duda Monteiro de Barros e Sara Salbert\n\nA geração Z, de jovens com até 30 anos, que nasceu e cresceu em um mundo que pulsa ao ritmo das redes, vem dissolvendo tabus, agitando bandeiras em prol da diversidade e sublinhando no glossário moderno a ideia de que ambição é bom, desde que não se sobreponha ao bem-estar. [...]\n\nSegundo o levantamento, feito pelo King’s College de Londres em parceria com o Instituto Ipsos, que investigou o tópico em 29 países, o Brasil incluído, 31% concordam, veja só, que a esposa deve “sempre obedecer ao marido”, quinhão incrivelmente elevado e superior ao das demais faixas etárias, na casa dos 20%. Na mesma antiquada toada, em tom inaceitável, 24% dizem que as mulheres devem “evitar parecer independentes” e 59% afirmam haver “cobrança excessiva” para que os homens apoiem a igualdade de gêneros, um grupo que, entre brasileiros, dispara para 72% (veja no quadro). Para eles, os esforços em prol da equidade “foram longe demais”. [...]\n\nA conquista de terreno, hoje tão evidente entre jovens mulheres, traz à banda masculina insegurança em uma fase da existência em que valores e autoestima estão sendo cimentados. Na hora de estabelecer elo afetivo, as dúvidas por parte deles afloram em uma gradação diferente de antes. “Muitos relatam não saber como abordar as meninas, que estão muito mais donas de si, e correm atrás de manuais de respostas prontas para questões profundas, daí o perigo”, diz a psicanalista Carolina Delboni, especialista em adolescência. [...]\n\n[Sobre um influenciador que teve a conta suspensa:] A humanidade foi, ao menos por ora, poupada de “aprender” sobre os atributos de um “macho alfa”. Ainda ativo no grupo “soldados”, do Telegram, porém, Gabriel diz a que veio. “O homem que deixa a mulher trabalhar não tem que usar cueca, mas calcinha”, fala. [...]\n\n(https://veja.abril.com.br. Adaptado.)\n\n[Quadro “Medida do retrocesso”, ao final do texto: “Os representantes da jovem geração Z são os que mais dão mostras de machismo dentre todas as faixas etárias da população masculina de 29 países, incluindo o Brasil”. Três gráficos de rosca: 24% dizem que mulheres devem evitar parecer muito independentes; 31% acreditam que a esposa deve sempre obedecer ao marido; 59% afirmam que há cobrança demais para que os homens apoiem a igualdade de gênero.]\n\nQual a função comunicativa do quadro apresentado ao final do Texto 1?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Apresentar dados que são refutados pelas autoras."
+      },
+      {
+        "id": "b",
+        "text": "Repetir dados do texto, reafirmando a tese discutida."
+      },
+      {
+        "id": "c",
+        "text": "Reforçar um discurso enviesado, com parte dos dados."
+      },
+      {
+        "id": "d",
+        "text": "Justificar com dados o posicionamento da geração Z."
+      },
+      {
+        "id": "e",
+        "text": "Apresentar novas informações de forma multimodal."
+      }
+    ],
+    "correctOptionId": "b",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 4,
+        "url": "/question-media/oficiais/ufjf-2027-d1/p04.webp"
+      },
+      {
+        "page": 5,
+        "url": "/question-media/oficiais/ufjf-2027-d1/p05.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2027_modulo3_dia_1.pdf",
+      "page": 4,
+      "questionNumber": 3
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2027,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/12/Pism-3-Dia-1-Sa%C3%BAde.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/12/PISM-3-Dia-1.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 3
+    },
+    "explanation": "Gabarito: B · UFJF 2027 · Dia 1 · questão 3 (gabarito publicado pela banca antes da fase de recursos; ainda pode mudar).\n\nConceito e pré-requisitos\nEm textos multimodais, imagem e gráfico podem repetir, completar ou contrariar o texto verbal. Para decidir, compare a informação de um com a do outro.\n\nResolução por etapas\n1. Identificar dados: O quadro traz 24%, 31% e 59%.\n2. Escolher a estratégia: Procure os três números no corpo do texto.\n3. Aplicar o conceito: Todos estão lá: 31% (obediência ao marido), 24% (evitar parecer independente) e 59% (cobrança excessiva). O quadro repete dados.\n4. Justificar: Como os números sustentam a ideia do “atraso” masculino, a repetição reafirma a tese. Nada é refutado nem é novo.\n5. Conferir: Alternativa B.\n\nPadrão de cobrança e pegadinha\nMarcar E por causa da palavra “multimodal”. O quadro é multimodal, mas as informações não são novas.\n\nRevisão ativa — responda sem consultar\n1. Quais percentuais aparecem nos dois lugares?\n2. O que o quadro precisaria ter para a alternativa E ser correta?\n\nTransferência — Exercício autoral: se o quadro mostrasse a resposta dos avós a cada pergunta, que função ele teria?\nCritérios de resposta:\n• Acrescentaria informação que o texto não detalha.\n• Ainda apoiaria a tese, por permitir comparar gerações."
+  },
+  {
+    "id": "ufjf_2027_d1_q04",
+    "topicId": "por_texto",
+    "subject": "Português",
+    "chapter": "Gêneros não Verbais: Fundamentos de Leitura",
+    "prompt": "Leia a charge.\n\nTexto 2\n[Charge de Marilia Marz. Dois punhos cerrados, vistos de frente, estão presos por algemas. Cada argola da algema termina em uma seta, formando o símbolo do masculino (♂). Acima da corrente, a legenda: “Direitos das mulheres”.]\n(Folha de S.Paulo, 02.05.2026.)\n\nA charge de Marilia Marz",
+    "options": [
+      {
+        "id": "a",
+        "text": "critica a masculinidade tradicional, mas mostra que há nuances a serem consideradas entre os direitos de homens e de mulheres."
+      },
+      {
+        "id": "b",
+        "text": "denuncia que os direitos das mulheres estão sendo definidos por estruturas dominadas por homens, comprometendo sua emancipação."
+      },
+      {
+        "id": "c",
+        "text": "evidencia que igualdade e justiça social são valores que as mulheres já conquistaram e agora estão “presas” aos seus direitos."
+      },
+      {
+        "id": "d",
+        "text": "mostra que os homens dominam os direitos das mulheres e que as relações de gênero são atadas apenas por sistemas jurídicos."
+      },
+      {
+        "id": "e",
+        "text": "revela que os homens estão perdendo espaço na sociedade e seus direitos estão sendo ameaçados por falsas denúncias de mulheres."
+      }
+    ],
+    "correctOptionId": "b",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 6,
+        "url": "/question-media/oficiais/ufjf-2027-d1/p06.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2027_modulo3_dia_1.pdf",
+      "page": 6,
+      "questionNumber": 4
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2027,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/12/Pism-3-Dia-1-Sa%C3%BAde.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/12/PISM-3-Dia-1.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 4
+    },
+    "explanation": "Gabarito: B · UFJF 2027 · Dia 1 · questão 4 (gabarito publicado pela banca antes da fase de recursos; ainda pode mudar).\n\nConceito e pré-requisitos\nA charge critica por condensação: um objeto recebe outro sentido por causa da forma ou da legenda.\n\nResolução por etapas\n1. Identificar dados: Há punhos presos, uma algema cujas argolas formam o símbolo ♂ e a legenda “Direitos das mulheres”.\n2. Escolher a estratégia: Junte os três signos: quem prende, o que é preso e com qual instrumento.\n3. Aplicar o conceito: A algema é masculina e recebe o nome dos direitos das mulheres: esses direitos estão sendo controlados por estruturas dominadas por homens, e o efeito é a perda de autonomia.\n4. Justificar: A charge não relativiza (A), não comemora conquista (C) nem se queixa por homens (E). A D restringe tudo aos sistemas jurídicos com um “apenas” que a imagem não autoriza.\n5. Conferir: Alternativa B.\n\nPadrão de cobrança e pegadinha\nLer a legenda sem o símbolo e concluir que as mulheres estariam presas aos próprios direitos (C). As setas nas argolas é que dizem de onde vem a prisão.\n\nRevisão ativa — responda sem consultar\n1. Que detalhe transforma uma algema comum em crítica de gênero?\n2. Que palavra invalida a alternativa D?\n\nTransferência — Exercício autoral: o que mudaria na leitura se as argolas tivessem o símbolo ♀ e os punhos fossem de homens?\nCritérios de resposta:\n• A relação de controle se inverteria.\n• A legenda deixaria de denunciar a tutela masculina sobre os direitos das mulheres."
+  },
+  {
+    "id": "ufjf_2027_d1_q05",
+    "topicId": "por_texto",
+    "subject": "Português",
+    "chapter": "Intertextualidade e Interdiscursividade",
+    "prompt": "Texto 1 (trechos)\nA juventude do atraso: geração Z surpreende ao abraçar ideias machistas, diz pesquisa\nPor Duda Monteiro de Barros e Sara Salbert\n\nA geração Z, de jovens com até 30 anos, que nasceu e cresceu em um mundo que pulsa ao ritmo das redes, vem dissolvendo tabus, agitando bandeiras em prol da diversidade e sublinhando no glossário moderno a ideia de que ambição é bom, desde que não se sobreponha ao bem-estar. [...]\n\nSegundo o levantamento, feito pelo King’s College de Londres em parceria com o Instituto Ipsos, que investigou o tópico em 29 países, o Brasil incluído, 31% concordam, veja só, que a esposa deve “sempre obedecer ao marido”, quinhão incrivelmente elevado e superior ao das demais faixas etárias, na casa dos 20%. Na mesma antiquada toada, em tom inaceitável, 24% dizem que as mulheres devem “evitar parecer independentes” e 59% afirmam haver “cobrança excessiva” para que os homens apoiem a igualdade de gêneros, um grupo que, entre brasileiros, dispara para 72% (veja no quadro). Para eles, os esforços em prol da equidade “foram longe demais”. [...]\n\nA conquista de terreno, hoje tão evidente entre jovens mulheres, traz à banda masculina insegurança em uma fase da existência em que valores e autoestima estão sendo cimentados. Na hora de estabelecer elo afetivo, as dúvidas por parte deles afloram em uma gradação diferente de antes. “Muitos relatam não saber como abordar as meninas, que estão muito mais donas de si, e correm atrás de manuais de respostas prontas para questões profundas, daí o perigo”, diz a psicanalista Carolina Delboni, especialista em adolescência. [...]\n\n[Sobre um influenciador que teve a conta suspensa:] A humanidade foi, ao menos por ora, poupada de “aprender” sobre os atributos de um “macho alfa”. Ainda ativo no grupo “soldados”, do Telegram, porém, Gabriel diz a que veio. “O homem que deixa a mulher trabalhar não tem que usar cueca, mas calcinha”, fala. [...]\n\n(https://veja.abril.com.br. Adaptado.)\n\n[Quadro “Medida do retrocesso”, ao final do texto: “Os representantes da jovem geração Z são os que mais dão mostras de machismo dentre todas as faixas etárias da população masculina de 29 países, incluindo o Brasil”. Três gráficos de rosca: 24% dizem que mulheres devem evitar parecer muito independentes; 31% acreditam que a esposa deve sempre obedecer ao marido; 59% afirmam que há cobrança demais para que os homens apoiem a igualdade de gênero.]\n\nTexto 2\n[Charge de Marilia Marz. Dois punhos cerrados, vistos de frente, estão presos por algemas. Cada argola da algema termina em uma seta, formando o símbolo do masculino (♂). Acima da corrente, a legenda: “Direitos das mulheres”.]\n(Folha de S.Paulo, 02.05.2026.)\n\nA partir dos argumentos do Texto 1 e dos efeitos estéticos e de sentido produzidos pela charge de Marília Marz (Texto 2), conclui-se que",
+    "options": [
+      {
+        "id": "a",
+        "text": "o Texto 2 reforça a tese do Texto 1, ao expressar o anseio masculino de domínio sobre as mulheres."
+      },
+      {
+        "id": "b",
+        "text": "os dados do Texto 1 convergem com a tese do Texto 2 na defesa do aumento dos direitos das mulheres."
+      },
+      {
+        "id": "c",
+        "text": "o Texto 2 pode ser considerado um contra-argumento em forma de imagem dos dados do Texto 1."
+      },
+      {
+        "id": "d",
+        "text": "os depoimentos reportados no Texto 1 refutam o efeito produzido pela imagem do Texto 2."
+      },
+      {
+        "id": "e",
+        "text": "os dois textos podem ser considerados ambíguos quanto aos efeitos de sentido provocados."
+      }
+    ],
+    "correctOptionId": "a",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 4,
+        "url": "/question-media/oficiais/ufjf-2027-d1/p04.webp"
+      },
+      {
+        "page": 6,
+        "url": "/question-media/oficiais/ufjf-2027-d1/p06.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2027_modulo3_dia_1.pdf",
+      "page": 4,
+      "questionNumber": 5
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2027,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/12/Pism-3-Dia-1-Sa%C3%BAde.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/12/PISM-3-Dia-1.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 5
+    },
+    "explanation": "Gabarito: A · UFJF 2027 · Dia 1 · questão 5 (gabarito publicado pela banca antes da fase de recursos; ainda pode mudar).\n\nConceito e pré-requisitos\nComparar textos é achar a relação entre as teses: reforço, contraste, ampliação ou refutação.\n\nResolução por etapas\n1. Identificar dados: Texto 1: jovens homens defendem ideias machistas, como a obediência da esposa. Texto 2: os direitos das mulheres aparecem algemados por símbolos masculinos.\n2. Escolher a estratégia: Resuma cada tese em uma frase e compare.\n3. Aplicar o conceito: Os dois denunciam a vontade masculina de controlar as mulheres; a charge dá imagem ao que os números mostram.\n4. Justificar: Os dados não defendem aumento de direitos (B): mostram resistência a ele. Também não há contra-argumento (C), refutação (D) nem ambiguidade (E).\n5. Conferir: Alternativa A.\n\nPadrão de cobrança e pegadinha\nConfundir a posição das autoras com a dos entrevistados. Quem resiste à igualdade são os jovens citados; o texto e a charge criticam essa resistência.\n\nRevisão ativa — responda sem consultar\n1. Qual dado do Texto 1 a algema ilustra melhor?\n2. Os dois textos têm a mesma tese ou teses opostas?\n\nTransferência — Exercício autoral: que tipo de charge seria um contra-argumento ao Texto 1?\nCritérios de resposta:\n• Uma que mostrasse jovens homens apoiando a igualdade.\n• Ela negaria a tendência que os dados do texto apontam."
+  },
+  {
+    "id": "ufjf_2027_d1_q06",
+    "topicId": "por_lit_classica_barroca",
+    "subject": "Português",
+    "chapter": "A Estética Neoclássica",
+    "prompt": "Texto 1\nO tribunal da quinta-feira, de Michel Laub (trechos)\n\nSilêncio no tribunal, a sessão vai começar. (...) Basta uma dúzia de termos ofensivos registrados no presente eterno das caixas virtuais, e algo escrito há anos e em outro contexto equivale a uma ofensa cara a cara dita hoje. [...] e entre as senhas está a da conta de e-mail que tenho até hoje (...), e está fazendo quatro dias do domingo em que Teca resolveu entrar nessa conta e encontrou ali, em Arial corpo 11, zoom de 135%, tela de 18 polegadas, o réu José Victor (...)\nRemetente: eu. Destinatário: Walter. Data: 10/1/2016. Trecho: Conheci ontem uma possível vítima. É uma redatora-júnior da agência. Pela pele, parece ter uns vinte anos. O nome dela é Danielle.\n(O tribunal da quinta-feira, 2016.)\n\nTexto 2\nMarília de Dirceu – Lira VI, de Tomás Antônio Gonzaga\n\nEnquanto pois, Marília, a vária gente\nSe deixa conduzir do próprio gosto,\nPasso as horas contente,\nNotando as graças do teu lindo rosto.\nSem cansar-me a saber se o sol se move;\nOu se a terra volteia, assim conheço\nAonde chega a mão do grande Jove.\n\nNoto, gentil Marília, os teus cabelos.\nE noto as faces de jasmins e rosas;\nNoto os teus olhos belos,\nOs brancos dentes, e as feições mimosas;\nQuem faz uma obra tão perfeita e linda,\nMinha bela Marília, também pode\nFazer os céus e mais, se há mais ainda.\n\nGlossário: Jove: Júpiter, Zeus.\n\nO romance O tribunal da quinta-feira, de Michel Laub, tem como premissa a cultura do cancelamento e a exposição na internet de conversas íntimas responsáveis pelo divórcio de um casal. Comparando o fragmento apresentado no Texto 1 ao fragmento da Lira VI, de Tomás Antônio Gonzaga (Texto 2), é possível perceber o contraste entre os enunciadores masculinos, que se justifica pelo fato de o",
+    "options": [
+      {
+        "id": "a",
+        "text": "contexto privado da mensagem de e-mail no Texto 1 não exigir uma preocupação estética e literária, e o Texto 2 ser controlado pela máscara convencional do lirismo amoroso árcade."
+      },
+      {
+        "id": "b",
+        "text": "e-mail encontrado por Teca apresentar uma linguagem direta e com intenções estilísticas, e o poema integrar um estilo de época no qual as convenções formais não são respeitadas."
+      },
+      {
+        "id": "c",
+        "text": "estilo formal do Texto 1 ter como objetivo a manutenção dos padrões estéticos do romantismo, e o Texto 2 apresentar distanciamento da estética árcade e aproximação aos realistas."
+      },
+      {
+        "id": "d",
+        "text": "filtro neoclassicista imprimir um tom rebuscado e exagerado ao poema de Tomás Antônio Gonzaga, e o contexto digital do romance de Michel Laub não permitir o uso de versos ou rimas."
+      },
+      {
+        "id": "e",
+        "text": "poema de Gonzaga voltar-se para a problematização da idealização amorosa, e o narrador de Michel Laub preocupar-se em resgatar a tradição literária de um certo ideal romântico."
+      }
+    ],
+    "correctOptionId": "a",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 6,
+        "url": "/question-media/oficiais/ufjf-2027-d1/p06.webp"
+      },
+      {
+        "page": 7,
+        "url": "/question-media/oficiais/ufjf-2027-d1/p07.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2027_modulo3_dia_1.pdf",
+      "page": 6,
+      "questionNumber": 6
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2027,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/12/Pism-3-Dia-1-Sa%C3%BAde.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/12/PISM-3-Dia-1.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 6
+    },
+    "explanation": "Gabarito: A · UFJF 2027 · Dia 1 · questão 6 (gabarito publicado pela banca antes da fase de recursos; ainda pode mudar).\n\nConceito e pré-requisitos\nNo Arcadismo o poeta fala por uma máscara, o pastor Dirceu, e segue convenções: louvor contido, natureza, mitologia. O romance contemporâneo pode imitar a escrita casual.\n\nResolução por etapas\n1. Identificar dados: Texto 1: e-mail entre amigos, frases curtas, comentário cru. Texto 2: versos regulares, comparação com jasmins e rosas, menção a Jove.\n2. Escolher a estratégia: Compare a situação em que cada voz masculina fala: para quem e com que regras.\n3. Aplicar o conceito: No e-mail privado não há preocupação de beleza literária; na lira, o elogio passa pela convenção pastoril do amor árcade.\n4. Justificar: B erra ao negar as convenções do poema; C troca os estilos de época; D chama de exagerado um estilo que busca equilíbrio; E atribui ao narrador um ideal romântico que ele não tem.\n5. Conferir: Alternativa A.\n\nPadrão de cobrança e pegadinha\nAchar que o e-mail é “não literário” em si. Ele faz parte de um romance: a falta de cuidado é da personagem, escolhida pelo autor.\n\nRevisão ativa — responda sem consultar\n1. O que é a máscara pastoril no Arcadismo?\n2. Que elemento da lira vem da mitologia clássica?\n\nTransferência — Exercício autoral: reescreva em uma frase de mensagem de celular a ideia “Noto os teus olhos belos” e diga o que se perdeu.\nCritérios de resposta:\n• A mensagem perde o ritmo e a repetição de “noto”.\n• Some a convenção do elogio; fica só a informação."
+  },
+  {
+    "id": "ufjf_2027_d1_q07",
+    "topicId": "por_lit_classica_barroca",
+    "subject": "Português",
+    "chapter": "A Estética Neoclássica",
+    "prompt": "Texto 1\nO tribunal da quinta-feira, de Michel Laub (trechos)\n\nSilêncio no tribunal, a sessão vai começar. (...) Basta uma dúzia de termos ofensivos registrados no presente eterno das caixas virtuais, e algo escrito há anos e em outro contexto equivale a uma ofensa cara a cara dita hoje. [...] e entre as senhas está a da conta de e-mail que tenho até hoje (...), e está fazendo quatro dias do domingo em que Teca resolveu entrar nessa conta e encontrou ali, em Arial corpo 11, zoom de 135%, tela de 18 polegadas, o réu José Victor (...)\nRemetente: eu. Destinatário: Walter. Data: 10/1/2016. Trecho: Conheci ontem uma possível vítima. É uma redatora-júnior da agência. Pela pele, parece ter uns vinte anos. O nome dela é Danielle.\n(O tribunal da quinta-feira, 2016.)\n\nTexto 2\nMarília de Dirceu – Lira VI, de Tomás Antônio Gonzaga\n\nEnquanto pois, Marília, a vária gente\nSe deixa conduzir do próprio gosto,\nPasso as horas contente,\nNotando as graças do teu lindo rosto.\nSem cansar-me a saber se o sol se move;\nOu se a terra volteia, assim conheço\nAonde chega a mão do grande Jove.\n\nNoto, gentil Marília, os teus cabelos.\nE noto as faces de jasmins e rosas;\nNoto os teus olhos belos,\nOs brancos dentes, e as feições mimosas;\nQuem faz uma obra tão perfeita e linda,\nMinha bela Marília, também pode\nFazer os céus e mais, se há mais ainda.\n\nGlossário: Jove: Júpiter, Zeus.\n\nEm Formação da literatura brasileira, o crítico Antonio Candido, sobre Marília de Dirceu, recorre a uma informação biográfica a partir das correspondências de Tomás Antônio Gonzaga (Dirceu) e Dorotéia de Seixas (Marília). Ao elogiar a obra, o crítico deixa entrever, em sua opinião, algo que soa problemático aos ouvidos contemporâneos: “Foi um acaso feliz para a nossa literatura esta conjunção de um poeta de meia idade com a menina de dezessete anos. O quarentão é o amoroso refinado, capaz de sentir poesia onde o adolescente só vê o embaraçoso quotidiano”.\n(Formação da literatura brasileira, 2017.)\n\nA partir da citação acima e do sentido que a expressão “presente eterno” assume no Texto 1, indique a alternativa CORRETA.",
+    "options": [
+      {
+        "id": "a",
+        "text": "A literatura colonial brasileira e a contemporânea tratam a representação da figura feminina em relacionamentos amorosos da mesma forma."
+      },
+      {
+        "id": "b",
+        "text": "A poesia do árcade Tomás Antônio Gonzaga foi perpetuada principalmente devido a sua relevância literária, e não por sua biografia."
+      },
+      {
+        "id": "c",
+        "text": "O fragmento de Antonio Candido contribui severamente para o enfraquecimento da relevância literária dos versos de Marília de Dirceu."
+      },
+      {
+        "id": "d",
+        "text": "O fragmento (Texto 2) dos versos de Tomás Antônio Gonzaga, sozinho, já explicita o problema moral que envolve o autor e a sua musa."
+      },
+      {
+        "id": "e",
+        "text": "Os registros da crítica especializada são incapazes de fornecer qualquer indício de relação entre os autores e suas respectivas obras."
+      }
+    ],
+    "correctOptionId": "b",
+    "difficulty": "hard",
+    "originalPages": [
+      {
+        "page": 6,
+        "url": "/question-media/oficiais/ufjf-2027-d1/p06.webp"
+      },
+      {
+        "page": 7,
+        "url": "/question-media/oficiais/ufjf-2027-d1/p07.webp"
+      },
+      {
+        "page": 8,
+        "url": "/question-media/oficiais/ufjf-2027-d1/p08.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2027_modulo3_dia_1.pdf",
+      "page": 6,
+      "questionNumber": 7
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2027,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/12/Pism-3-Dia-1-Sa%C3%BAde.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/12/PISM-3-Dia-1.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 7
+    },
+    "explanation": "Gabarito: B · UFJF 2027 · Dia 1 · questão 7 (gabarito publicado pela banca antes da fase de recursos; ainda pode mudar).\n\nConceito e pré-requisitos\nUma obra é lida de novo a cada época. O que o registro escrito guarda pode ser julgado depois, com outros valores.\n\nResolução por etapas\n1. Identificar dados: Candido elogia a obra e trata a diferença de idade como “acaso feliz”. Em Laub, “presente eterno” é o que fica gravado e pode ser relido como se fosse dito hoje.\n2. Escolher a estratégia: Una as duas ideias: o comentário de ontem soa problemático agora, mas de onde veio a fama do poema?\n3. Aplicar o conceito: A própria crítica destaca o “amoroso refinado, capaz de sentir poesia”: o valor que manteve Marília de Dirceu lida é literário, e a biografia é um dado secundário.\n4. Justificar: A e E são absolutas e falsas; C é exagerada, porque o crítico elogia; D pede do poema uma informação (as idades) que ele não traz.\n5. Conferir: Alternativa B.\n\nPadrão de cobrança e pegadinha\nConcluir que, se a biografia incomoda, a obra perde valor (C). A questão separa os dois planos.\n\nRevisão ativa — responda sem consultar\n1. O que significa “presente eterno” no romance?\n2. Por que o Texto 2, sozinho, não revela o problema moral?\n\nTransferência — Exercício autoral: dê um exemplo de obra antiga que continua lida, mas cujo contexto é hoje criticado, e separe os dois planos.\nCritérios de resposta:\n• Deve citar uma obra e o motivo literário de sua permanência.\n• Deve apontar à parte o que se critica no contexto ou no autor."
+  },
+  {
+    "id": "ufjf_2027_d1_q08",
+    "topicId": "por_lit_classica_barroca",
+    "subject": "Português",
+    "chapter": "Renascimento e Camões",
+    "prompt": "Texto 3\nVês aqui a grande Máquina do Mundo,\nEtérea e elemental, que fabricada\nAssim foi do Saber, alto e profundo,\nQue é sem princípio e meta limitada.\n(Luís de Camões. Os Lusíadas, 2001.)\n\nTexto 4\nvês aqui a máquina do mundo repensada\nnão mais o orbe de cristal polido\nmas o vácuo que curva a luz...\no big-bang o estrondo do silêncio\n(Haroldo de Campos. A máquina do mundo repensada, 2000.)\n\nA concepção de Máquina do Mundo, no poema épico Os Lusíadas, de Camões, fundamenta-se na teoria geocêntrica, ou seja, da terra como centro do universo. A partir dessa informação, e comparando os dois fragmentos, é correto afirmar que o texto 4 estabelece um diálogo com o texto 3,",
+    "options": [
+      {
+        "id": "a",
+        "text": "afirmando a importância da Máquina do Mundo, a partir da ideia de que o universo é um vazio sem nenhuma forma de energia ou matéria."
+      },
+      {
+        "id": "b",
+        "text": "construindo uma imagem da Máquina do Mundo a partir de pressupostos místicos, sob a égide dos preceitos românticos."
+      },
+      {
+        "id": "c",
+        "text": "referindo-se à ignorância humana diante dos mistérios da natureza, apelando para um padrão de pensamento tipicamente medieval."
+      },
+      {
+        "id": "d",
+        "text": "revisando a compreensão de um universo divinamente construído e ordenado por uma perspectiva física de expansão e relatividade."
+      },
+      {
+        "id": "e",
+        "text": "utilizando uma linguagem científica do século XVI para descrever o cosmos, recorrendo à mitologia latina para explicar a origem do universo."
+      }
+    ],
+    "correctOptionId": "d",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 8,
+        "url": "/question-media/oficiais/ufjf-2027-d1/p08.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2027_modulo3_dia_1.pdf",
+      "page": 8,
+      "questionNumber": 8
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2027,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/12/Pism-3-Dia-1-Sa%C3%BAde.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/12/PISM-3-Dia-1.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 8
+    },
+    "explanation": "Gabarito: D · UFJF 2027 · Dia 1 · questão 8 (gabarito publicado pela banca antes da fase de recursos; ainda pode mudar).\n\nConceito e pré-requisitos\nEm Camões, a máquina do mundo é um cosmos fechado, com a Terra no centro e feito por Deus. Haroldo de Campos retoma a imagem com o vocabulário da física moderna.\n\nResolução por etapas\n1. Identificar dados: Texto 3: “fabricada / Assim foi do Saber, alto e profundo”. Texto 4: “não mais o orbe de cristal polido”, “vácuo que curva a luz”, “big-bang”.\n2. Escolher a estratégia: Marque o que o segundo nega e o que põe no lugar.\n3. Aplicar o conceito: Nega as esferas de cristal do modelo antigo; põe a luz curvada (relatividade) e o big-bang (expansão). É uma revisão, já anunciada em “repensada”.\n4. Justificar: A lê “vácuo” como ausência de tudo, mas ele curva a luz; B e C negam o vocabulário científico; E data essa ciência no século XVI.\n5. Conferir: Alternativa D.\n\nPadrão de cobrança e pegadinha\nVer “vácuo” e marcar A. No verso, o vácuo age: curva a luz.\n\nRevisão ativa — responda sem consultar\n1. Que expressão nega o modelo geocêntrico?\n2. Que teoria física explica a luz que se curva?\n\nTransferência — Exercício autoral: que título de Drummond também dialoga com essa imagem de Camões, e que tipo de relação é essa?\nCritérios de resposta:\n• “A máquina do mundo”, de Claro enigma.\n• É intertextualidade: um texto retoma e transforma outro."
+  },
+  {
+    "id": "ufjf_2027_d1_q09",
+    "topicId": "por_lit_contemporanea",
+    "subject": "Português",
+    "chapter": "Poesia Brasileira Contemporânea",
+    "prompt": "Texto 5\n[Poema visual “Rondó da ronda noturna”, de Ricardo Aleixo (Trívio, 2002). Em uma coluna, a primeira letra de cada palavra fica afastada do resto, e quase todas as linhas terminam com o sinal +: “q uanto +”, “p obre +”, “n egro”; depois a série recomeça com “quanto”, “negro” e “alvo”, em seguida com “quanto”, “alvo” e “morto”, e termina com “quanto”, “morto” e “um”.]\n\nO poeta mineiro contemporâneo Ricardo Aleixo tem um consolidado trabalho poético que dialoga, no seu processo criativo, com música, performance e experimentação. No poema “Rondó da ronda noturna”, a disposição gráfica o aproxima das experiências da poesia concreta e visual.\n\nO poema explora a fragmentação das palavras “quanto”, “negro”, “alvo” e “morto”, organizadas visualmente de modo a produzir múltiplas leituras. Considerando a relação entre linguagem verbal e não verbal e crítica social, o poema",
+    "options": [
+      {
+        "id": "a",
+        "text": "apresenta um olhar neutro sobre as relações sociais e raciais, limitando-se a experimentações gráficas e formais."
+      },
+      {
+        "id": "b",
+        "text": "critica o movimento concretista brasileiro por não abordar a questão racial em sua poética vanguardista."
+      },
+      {
+        "id": "c",
+        "text": "defende a separação entre palavra, imagem e sentido, recusando recursos característicos da poesia concreta."
+      },
+      {
+        "id": "d",
+        "text": "utiliza jogos visuais e fragmentação vocabular para discutir tensões identitárias, raciais e violência simbólica."
+      },
+      {
+        "id": "e",
+        "text": "valoriza a organização modernista do verso e a musicalidade regular como forma principal de expressão poética."
+      }
+    ],
+    "correctOptionId": "d",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 9,
+        "url": "/question-media/oficiais/ufjf-2027-d1/p09.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2027_modulo3_dia_1.pdf",
+      "page": 9,
+      "questionNumber": 9
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2027,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/12/Pism-3-Dia-1-Sa%C3%BAde.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/12/PISM-3-Dia-1.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 9
+    },
+    "explanation": "Gabarito: D · UFJF 2027 · Dia 1 · questão 9 (gabarito publicado pela banca antes da fase de recursos; ainda pode mudar).\n\nConceito e pré-requisitos\nNa poesia visual, a posição e o corte das palavras significam. Separar uma letra cria duas leituras ao mesmo tempo.\n\nResolução por etapas\n1. Identificar dados: As palavras “quanto”, “pobre”, “negro”, “alvo” e “morto” têm a primeira letra afastada do resto e se somam com o sinal +.\n2. Escolher a estratégia: Leia em sequência: quanto + pobre + negro, quanto + negro + alvo, quanto + alvo + morto.\n3. Aplicar o conceito: A soma liga pobreza, cor da pele e morte. “Alvo” vale por branco e por mira de tiro: quem é negro vira alvo. Forma e denúncia andam juntas.\n4. Justificar: A nega a crítica; B inventa um ataque ao concretismo, com o qual o poema dialoga; C e E negam o que se vê na página.\n5. Conferir: Alternativa D.\n\nPadrão de cobrança e pegadinha\nTratar o corte das palavras como brincadeira gráfica (A). A ambiguidade de “alvo” depende dele e carrega a denúncia.\n\nRevisão ativa — responda sem consultar\n1. Quais são os dois sentidos de “alvo”?\n2. O que o sinal + sugere entre as palavras?\n\nTransferência — Exercício autoral: explique por que a palavra “ronda”, no título, combina com a leitura de violência.\nCritérios de resposta:\n• Ronda lembra patrulha, vigilância policial à noite.\n• Junto de “alvo” e “morto”, sugere perseguição ao homem negro e pobre."
+  },
+  {
+    "id": "ufjf_2027_d1_q10",
+    "topicId": "por_lit_contemporanea",
+    "subject": "Português",
+    "chapter": "Poesia Concreta",
+    "prompt": "Texto 6\n[Poema visual “Luxo”, de Augusto de Campos: a palavra LUXO, em letras ornamentadas, é repetida muitas vezes. As repetições são arrumadas de modo que, vistas de longe, desenham a palavra LIXO.]\n\nTexto 7\n[Canção “Nem Luxo, Nem Lixo”, de Rita Lee e Roberto de Carvalho (1980). A voz se apresenta como “uma pessoa comum” que rema “contra a maré” e repete no refrão que não quer “luxo nem lixo”: quer ser imortal e ter saúde.]\n\nA letra da canção “Nem Luxo, Nem Lixo”, de Rita Lee e Roberto de Carvalho, e o poema visual LUXO, de Augusto de Campos, evidenciam procedimentos artísticos ligados à experimentação estética e à reflexão sobre a cultura brasileira.\n\nA aproximação entre eles permite perceber que os textos",
+    "options": [
+      {
+        "id": "a",
+        "text": "abandonam referências ao cotidiano brasileiro, substituindo-as por temas ligados a características experimentais e metafóricas."
+      },
+      {
+        "id": "b",
+        "text": "criticam exclusivamente a valorização do luxo material como forma de ascensão social e felicidade individual da sociedade moderna."
+      },
+      {
+        "id": "c",
+        "text": "exploram jogos sonoros e visuais, mas não estabelecem relações críticas mais agudas com relação ao consumismo da sociedade."
+      },
+      {
+        "id": "d",
+        "text": "rejeitam a cultura urbana contemporânea ao recuperar modelos tradicionais da poesia clássica brasileira e da Música popular."
+      },
+      {
+        "id": "e",
+        "text": "utilizam a linguagem verbal de modo experimental e metafórico para criticar os contrastes e ambiguidades da sociedade de consumo."
+      }
+    ],
+    "correctOptionId": "e",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 9,
+        "url": "/question-media/oficiais/ufjf-2027-d1/p09.webp"
+      },
+      {
+        "page": 10,
+        "url": "/question-media/oficiais/ufjf-2027-d1/p10.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2027_modulo3_dia_1.pdf",
+      "page": 9,
+      "questionNumber": 10
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2027,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/12/Pism-3-Dia-1-Sa%C3%BAde.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/12/PISM-3-Dia-1.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 10
+    },
+    "explanation": "Gabarito: E · UFJF 2027 · Dia 1 · questão 10 (gabarito publicado pela banca antes da fase de recursos; ainda pode mudar).\n\nConceito e pré-requisitos\nA poesia concreta faz da página parte do sentido: o desenho das palavras diz algo que cada palavra sozinha não diz.\n\nResolução por etapas\n1. Identificar dados: O poema repete “luxo” até desenhar “LIXO”. A canção repete que não quer “luxo nem lixo”.\n2. Escolher a estratégia: Veja o que os dois fazem com o mesmo par de palavras.\n3. Aplicar o conceito: A troca de uma vogal liga o consumo de luxo ao descarte; a canção recusa os dois polos. São usos inventivos da língua que expõem a contradição da sociedade de consumo.\n4. Justificar: A nega o cotidiano; o “exclusivamente” derruba B; C nega a crítica; D inventa uma volta à poesia clássica.\n5. Conferir: Alternativa E.\n\nPadrão de cobrança e pegadinha\nMarcar B, que está quase certa. O advérbio “exclusivamente” reduz a crítica ao luxo, e os textos tratam também do lixo e das ambiguidades.\n\nRevisão ativa — responda sem consultar\n1. Que palavra aparece de longe no poema de Augusto de Campos?\n2. Que advérbio torna a alternativa B falsa?\n\nTransferência — Exercício autoral: crie um par de palavras que mude só uma letra e exponha uma contradição social. Explique.\nCritérios de resposta:\n• O par precisa diferir em uma letra, como “muro” e “mudo”.\n• A explicação deve ligar os dois sentidos a uma crítica."
+  },
+  {
+    "id": "ufjf_2027_d1_q11",
+    "topicId": "bio_ecologia",
+    "subject": "Biologia",
+    "chapter": "Introdução à Ecologia",
+    "prompt": "Após um período de chuvas intensas, houve um desmoronamento de encosta coberta por vegetação nativa. A retirada da cobertura vegetal expôs o solo, reduziu a biodiversidade local e alterou a dinâmica do ecossistema. Considerando os conceitos referentes ao fluxo de energia no ecossistema, marque a alternativa CORRETA.",
+    "options": [
+      {
+        "id": "a",
+        "text": "A energia acumulada no solo substituiu a energia luminosa como principal fonte energética do ecossistema."
+      },
+      {
+        "id": "b",
+        "text": "A perda de produtores primários diminuiu a entrada de energia no ecossistema, afetando todos os níveis tróficos subsequentes."
+      },
+      {
+        "id": "c",
+        "text": "A retirada da vegetação aumentou a quantidade de energia disponível nos níveis tróficos superiores, pois reduziu a competição entre consumidores."
+      },
+      {
+        "id": "d",
+        "text": "Com a exposição do solo, os decompositores passam a produzir mais energia, compensando a perda dos produtores."
+      },
+      {
+        "id": "e",
+        "text": "O desmoronamento não interferiu no fluxo de energia, pois a energia circula de forma cíclica entre os níveis tróficos."
+      }
+    ],
+    "correctOptionId": "b",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 11,
+        "url": "/question-media/oficiais/ufjf-2027-d1/p11.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2027_modulo3_dia_1.pdf",
+      "page": 11,
+      "questionNumber": 11
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2027,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/12/Pism-3-Dia-1-Sa%C3%BAde.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/12/PISM-3-Dia-1.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 11
+    },
+    "explanation": "Gabarito: B · UFJF 2027 · Dia 1 · questão 11 (gabarito publicado pela banca antes da fase de recursos; ainda pode mudar).\n\nConceito e pré-requisitos\nA energia entra no ecossistema pela fotossíntese, passa de um nível trófico a outro e se perde como calor. Ela flui em um sentido só; quem circula é a matéria.\n\nResolução por etapas\n1. Identificar dados: A encosta perdeu a cobertura vegetal.\n2. Escolher a estratégia: Localize as plantas na cadeia: são produtores, a porta de entrada da energia luminosa.\n3. Aplicar o conceito: Menos produtores significa menos energia química fixada, e todos os níveis acima recebem menos.\n4. Justificar: Solo não acumula energia que substitua a luz (A); a competição não cria energia (C); decompositores consomem, não produzem (D); energia não é cíclica (E).\n5. Conferir: Alternativa B.\n\nPadrão de cobrança e pegadinha\nDizer que a energia circula de forma cíclica (E). Isso vale para carbono e nitrogênio, não para energia.\n\nRevisão ativa — responda sem consultar\n1. Por que decompositores não compensam a perda das plantas?\n2. O que é cíclico no ecossistema: matéria ou energia?\n\nTransferência — Exercício autoral: se os produtores fixam 10.000 kcal e cerca de 10% passa a cada nível, quanto chega aos consumidores secundários?\nCritérios de resposta:\n• Primários: 1.000 kcal.\n• Secundários: 100 kcal."
+  },
+  {
+    "id": "ufjf_2027_d1_q12",
+    "topicId": "bio_evolucao",
+    "subject": "Biologia",
+    "chapter": "Mecanismos da Evolução Biológica",
+    "prompt": "Publicado na última semana na revista \"Nature Communications\", o maior mapeamento genômico de elefantes africanos já realizado analisou 232 genomas completos de animais coletados em 17 países africanos. Os resultados revelam um retrato preocupante: onde os elefantes perderam a capacidade de se mover e se misturar, os sinais de isolamento genético já aparecem — e, em alguns casos, de forma severa. O caso relatado acima é preocupante, pois",
+    "options": [
+      {
+        "id": "a",
+        "text": "a mobilidade alterada impede os elefantes fêmeas de gerarem filhotes."
+      },
+      {
+        "id": "b",
+        "text": "a capacidade de se misturar reduz a variabilidade genética."
+      },
+      {
+        "id": "c",
+        "text": "favorece os elefantes menos adaptados, eliminando a seleção natural."
+      },
+      {
+        "id": "d",
+        "text": "favorece o aumento de cruzamentos consanguíneos deletérios."
+      },
+      {
+        "id": "e",
+        "text": "favorece aos alelos dominantes, já que suas frequências aumentam."
+      }
+    ],
+    "correctOptionId": "d",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 11,
+        "url": "/question-media/oficiais/ufjf-2027-d1/p11.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2027_modulo3_dia_1.pdf",
+      "page": 11,
+      "questionNumber": 12
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2027,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/12/Pism-3-Dia-1-Sa%C3%BAde.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/12/PISM-3-Dia-1.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 12
+    },
+    "explanation": "Gabarito: D · UFJF 2027 · Dia 1 · questão 12 (gabarito publicado pela banca antes da fase de recursos; ainda pode mudar).\n\nConceito e pré-requisitos\nPopulação pequena e sem fluxo gênico perde diversidade por deriva e passa a ter mais cruzamentos entre parentes. Isso aumenta a homozigose e expõe alelos recessivos nocivos.\n\nResolução por etapas\n1. Identificar dados: Os elefantes perderam a capacidade de se mover e se misturar.\n2. Escolher a estratégia: Traduza para genética: acabou a migração entre populações, isto é, o fluxo gênico.\n3. Aplicar o conceito: Restam parceiros aparentados. O endocruzamento junta alelos recessivos deletérios em homozigose: é a depressão endogâmica.\n4. Justificar: Mobilidade não impede gestação (A); misturar-se aumenta a variabilidade (B); a seleção natural continua agindo (C); isolamento não favorece dominantes (E).\n5. Conferir: Alternativa D.\n\nPadrão de cobrança e pegadinha\nLer B depressa. Ela diz que a capacidade de se misturar reduz a variabilidade, o contrário do que ocorre.\n\nRevisão ativa — responda sem consultar\n1. O que é fluxo gênico?\n2. Por que o cruzamento entre parentes expõe alelos recessivos?\n\nTransferência — Exercício autoral: que medida de conservação reduziria o problema e por quê?\nCritérios de resposta:\n• Corredores ecológicos ou transferência de animais entre populações.\n• Restabelecem o fluxo gênico e aumentam a heterozigose."
+  },
+  {
+    "id": "ufjf_2027_d1_q13",
+    "topicId": "bio_biotecnologia",
+    "subject": "Biologia",
+    "chapter": "Biotecnologia",
+    "prompt": "Pesquisadores da USP comemoram a primeira clonagem de um porco no Brasil. Esse porco faz parte de uma pesquisa que vai ajudar a salvar 48 mil brasileiros que precisam e podem fazer uso de transplantes de órgãos de outra espécie (xenotransplante). O processo que gerou o porco descrito acima é caracterizado pela",
+    "options": [
+      {
+        "id": "a",
+        "text": "introdução de genes humanos nas células dos porcos a fim de gerar órgãos."
+      },
+      {
+        "id": "b",
+        "text": "introdução de genes de porcos em células humanas e reintrodução no porco."
+      },
+      {
+        "id": "c",
+        "text": "mistura de genes de porcos e humanos para que fiquem mais próximos."
+      },
+      {
+        "id": "d",
+        "text": "utilização de células humanas transplantadas para a porca, produzindo órgãos."
+      },
+      {
+        "id": "e",
+        "text": "utilização de núcleo de células do próprio porco e transferência para uma célula zigótica."
+      }
+    ],
+    "correctOptionId": "e",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 11,
+        "url": "/question-media/oficiais/ufjf-2027-d1/p11.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2027_modulo3_dia_1.pdf",
+      "page": 11,
+      "questionNumber": 13
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2027,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/12/Pism-3-Dia-1-Sa%C3%BAde.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/12/PISM-3-Dia-1.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 13
+    },
+    "explanation": "Gabarito: E · UFJF 2027 · Dia 1 · questão 13 (gabarito publicado pela banca antes da fase de recursos; ainda pode mudar).\n\nConceito e pré-requisitos\nA clonagem reprodutiva transfere o núcleo de uma célula somática para um óvulo sem núcleo. O embrião fica com o genoma nuclear do doador.\n\nResolução por etapas\n1. Identificar dados: O enunciado fala em clonagem de um porco.\n2. Escolher a estratégia: Separe clonagem (cópia de um genoma) de transgenia (entrada de genes de outra espécie).\n3. Aplicar o conceito: Só a alternativa E descreve transferência de núcleo de uma célula do próprio porco.\n4. Justificar: A, B e C falam de genes humanos e mistura, que é edição ou transgenia. D fala de transplante de células humanas.\n5. Conferir: Alternativa E. Cuidado com o termo da prova: o núcleo vai para um óvulo sem núcleo, e não para um zigoto; a célula passa a se comportar como zigoto depois disso.\n\nPadrão de cobrança e pegadinha\nMarcar A porque a pesquisa quer órgãos para humanos. Os porcos para xenotransplante são também modificados, mas a pergunta é sobre a clonagem.\n\nRevisão ativa — responda sem consultar\n1. De onde vem o DNA nuclear do clone?\n2. De onde vem o DNA mitocondrial dele?\n\nTransferência — Exercício autoral: o clone será idêntico em tudo ao doador?\nCritérios de resposta:\n• O DNA nuclear é praticamente igual, mas o mitocondrial vem do óvulo.\n• O ambiente e a expressão gênica geram diferenças."
+  },
+  {
+    "id": "ufjf_2027_d1_q14",
+    "topicId": "bio_codigo_genetico_sintese",
+    "subject": "Biologia",
+    "chapter": "Mutações Cromossômicas e Gametogênese",
+    "prompt": "Em 2026, o mundo vem testemunhando uma nova ameaça de guerra nuclear a partir de ofensivas na região do Golfo Pérsico. A bomba, uma ameaça nuclear iminente, tem um poder devastador, pois provoca queimaduras de imediato e mortes. Todavia, seus efeitos se estendem ao longo dos anos pela emissão contínua de raios penetrantes, que causam danos no material genético dos seres vivos. Dentre esses danos, verifica-se",
+    "options": [
+      {
+        "id": "a",
+        "text": "o aumento nas modificações do RNAm, produzindo proteínas defeituosas."
+      },
+      {
+        "id": "b",
+        "text": "o aumento das quebras de cromossomos, levando a mal formações."
+      },
+      {
+        "id": "c",
+        "text": "a eliminação do RNAm, impedindo o desenvolvimento normal dos seres vivos."
+      },
+      {
+        "id": "d",
+        "text": "a eliminação dos cromossomos, levando à infertilidade e abortos."
+      },
+      {
+        "id": "e",
+        "text": "a eliminação das mutações, reduzindo a variabilidade genética."
+      }
+    ],
+    "correctOptionId": "b",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 12,
+        "url": "/question-media/oficiais/ufjf-2027-d1/p12.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2027_modulo3_dia_1.pdf",
+      "page": 12,
+      "questionNumber": 14
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2027,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/12/Pism-3-Dia-1-Sa%C3%BAde.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/12/PISM-3-Dia-1.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 14
+    },
+    "explanation": "Gabarito: B · UFJF 2027 · Dia 1 · questão 14 (gabarito publicado pela banca antes da fase de recursos; ainda pode mudar).\n\nConceito e pré-requisitos\nRadiação ionizante arranca elétrons e quebra as fitas do DNA. O reparo pode falhar e deixar perdas, trocas ou fusões entre cromossomos.\n\nResolução por etapas\n1. Identificar dados: A bomba emite radiação penetrante, que atinge o material genético.\n2. Escolher a estratégia: Procure o dano que atinge o DNA de forma direta e duradoura.\n3. Aplicar o conceito: A quebra das duas fitas parte cromossomos. Em embriões e gametas, isso pode causar malformações.\n4. Justificar: RNAm é renovado o tempo todo, então não é o alvo do efeito hereditário (A e C); cromossomos se quebram, não somem (D); mutações aumentam (E).\n5. Conferir: Alternativa B.\n\nPadrão de cobrança e pegadinha\nEscolher D pela palavra “infertilidade”, que pode mesmo ocorrer. A causa indicada, a eliminação dos cromossomos, é falsa.\n\nRevisão ativa — responda sem consultar\n1. O que é radiação ionizante?\n2. Por que o dano no RNAm não passa às próximas gerações?\n\nTransferência — Exercício autoral: por que tecidos que se dividem muito, como a medula óssea, sofrem primeiro com a radiação?\nCritérios de resposta:\n• A divisão revela os cromossomos quebrados e dá pouco tempo para o reparo.\n• As células morrem ou param de se dividir, e faltam células do sangue."
+  },
+  {
+    "id": "ufjf_2027_d1_q15",
+    "topicId": "bio_fisio_animal",
+    "subject": "Biologia",
+    "chapter": "Reprodução Humana e Métodos Contraceptivos",
+    "prompt": "A autonomia corporal refere-se ao direito de cada pessoa decidir sobre o próprio corpo, especialmente em questões relacionadas à saúde, à sexualidade e à reprodução. Nesse contexto, o acesso à informação e a recursos, como os métodos contraceptivos, contribui para que essas decisões sejam feitas de forma consciente. Levando em consideração seus conhecimentos a respeito dos métodos contraceptivos, assinale a alternativa CORRETA.",
+    "options": [
+      {
+        "id": "a",
+        "text": "A pílula anticoncepcional combinada atua no eixo hipotálamo-hipófise, estimulando o pico do hormônio LH."
+      },
+      {
+        "id": "b",
+        "text": "A tabelinha leva em consideração o tempo de sobrevivência dos gametas no sistema reprodutor feminino."
+      },
+      {
+        "id": "c",
+        "text": "A vasectomia inibe a espermatogênese, afetando a produção de testosterona e a libido."
+      },
+      {
+        "id": "d",
+        "text": "O anel vaginal é um método hormonal combinado, que tem como objetivo primário o de inibir o processo de nidação."
+      },
+      {
+        "id": "e",
+        "text": "O DIU de cobre atua principalmente inibindo a ovulação e a sobrevivência dos espermatozoides nas tubas uterinas."
+      }
+    ],
+    "correctOptionId": "b",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 12,
+        "url": "/question-media/oficiais/ufjf-2027-d1/p12.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2027_modulo3_dia_1.pdf",
+      "page": 12,
+      "questionNumber": 15
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2027,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/12/Pism-3-Dia-1-Sa%C3%BAde.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/12/PISM-3-Dia-1.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 15
+    },
+    "explanation": "Gabarito: B · UFJF 2027 · Dia 1 · questão 15 (gabarito publicado pela banca antes da fase de recursos; ainda pode mudar).\n\nConceito e pré-requisitos\nCada contraceptivo atua em um ponto: ovulação, encontro dos gametas ou caminho dos espermatozoides.\n\nResolução por etapas\n1. Identificar dados: São cinco métodos com um mecanismo atribuído a cada um.\n2. Escolher a estratégia: Confira o mecanismo antes do nome do método.\n3. Aplicar o conceito: A tabelinha estima o período fértil e conta com a sobrevivência dos gametas: até cerca de 5 dias para os espermatozoides e cerca de 1 dia para o óvulo.\n4. Justificar: A pílula combinada impede o pico de LH (A); a vasectomia corta os ductos deferentes, sem parar a espermatogênese nem a testosterona (C); o anel inibe sobretudo a ovulação (D); o DIU de cobre não inibe a ovulação (E).\n5. Conferir: Alternativa B. Ela descreve a lógica do método, que tem falha alta e depende de ciclos regulares.\n\nPadrão de cobrança e pegadinha\nTrocar o DIU de cobre pelo hormonal. O de cobre age sobre os espermatozoides, por reação local no útero.\n\nRevisão ativa — responda sem consultar\n1. Que pico hormonal a pílula combinada impede?\n2. O que a vasectomia interrompe?\n\nTransferência — Exercício autoral: em um ciclo de 28 dias com ovulação no 14º dia, quais dias a tabelinha evitaria, no mínimo?\nCritérios de resposta:\n• Aproximadamente do 9º ao 15º dia, somando a vida dos espermatozoides e a do óvulo.\n• Na prática usa-se margem maior, porque a ovulação varia."
+  },
+  {
+    "id": "ufjf_2027_d1_q16",
+    "topicId": "mat_log_exponenciais",
+    "subject": "Matemática",
+    "chapter": "Equações e Funções Logarítmicas",
+    "prompt": "No plano cartesiano a seguir, cujos eixos coordenados estão graduados em centímetro, está representado o gráfico de uma função f: ℝ₊* → ℝ definida por f(x) = logaritmo de x na base b, sendo b um número natural.\n\n[Gráfico: a curva passa por (1, 0) e (3, 1). Quatro retângulos cinza, de base 1, ficam sobre o eixo x, de 2 a 3, de 3 a 4, de 4 a 5 e de 5 a 6. O vértice superior esquerdo de cada um está sobre a curva.]\n\nObserve a região poligonal de cor cinza, formada pela justaposição de quatro retângulos cujas bases estão sobre o eixo das abscissas e que têm um de seus vértices sobre o gráfico da função f.\n\nA medida da área dessa região poligonal de cor cinza, em centímetro quadrado, é",
+    "options": [
+      {
+        "id": "a",
+        "text": "log₃ 14"
+      },
+      {
+        "id": "b",
+        "text": "log₁₀ 14"
+      },
+      {
+        "id": "c",
+        "text": "1 + log₃ 40"
+      },
+      {
+        "id": "d",
+        "text": "1 + log₃ 240"
+      },
+      {
+        "id": "e",
+        "text": "1 + log₁₀ 12"
+      }
+    ],
+    "correctOptionId": "c",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 12,
+        "url": "/question-media/oficiais/ufjf-2027-d1/p12.webp"
+      },
+      {
+        "page": 13,
+        "url": "/question-media/oficiais/ufjf-2027-d1/p13.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2027_modulo3_dia_1.pdf",
+      "page": 12,
+      "questionNumber": 16
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2027,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/12/Pism-3-Dia-1-Sa%C3%BAde.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/12/PISM-3-Dia-1.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 16
+    },
+    "explanation": "Gabarito: C · UFJF 2027 · Dia 1 · questão 16 (gabarito publicado pela banca antes da fase de recursos; ainda pode mudar).\n\nConceito e pré-requisitos\nSoma de logaritmos de mesma base é o logaritmo do produto: log a + log c = log(ac).\n\nResolução por etapas\n1. Identificar dados: Pelo gráfico, f(3) = 1, então o logaritmo de 3 na base b é 1, e b = 3. Cada retângulo tem base 1 cm.\n2. Escolher a estratégia: Some as alturas, lidas no vértice que toca a curva, sempre o da esquerda.\n3. Aplicar o conceito: Alturas: log₃2, log₃3, log₃4 e log₃5. A área é log₃(2·3·4·5) = log₃120.\n4. Justificar: 120 = 3 · 40, então log₃120 = log₃3 + log₃40 = 1 + log₃40.\n5. Conferir: Alternativa C. Estimativa: 0,63 + 1 + 1,26 + 1,46 ≈ 4,36, e 1 + log₃40 ≈ 4,36.\n\nPadrão de cobrança e pegadinha\nSomar os números em vez de multiplicar: 2 + 3 + 4 + 5 = 14 leva a log₃14 (A).\n\nRevisão ativa — responda sem consultar\n1. Que ponto do gráfico revela a base?\n2. Por que a soma das alturas vira um produto?\n\nTransferência — Exercício autoral: calcule a área se houvesse um quinto retângulo, de x = 6 a x = 7, com altura f(6).\nCritérios de resposta:\n• log₃120 + log₃6 = log₃720.\n• 720 = 9 · 80, então a área é 2 + log₃80.",
+    "figures": [
+      {
+        "url": "/question-media/figuras/ufjf_2027_d1_q16-1.webp"
+      }
+    ]
+  },
+  {
+    "id": "ufjf_2027_d1_q17",
+    "topicId": "mat_combinatoria",
+    "subject": "Matemática",
+    "chapter": "Introdução às Técnicas de Contagem",
+    "prompt": "Paulo sairá de sua casa, de carro, para ir à casa de sua namorada Renata. No esquema a seguir, os pontos P e R representam as casas de Paulo e de Renata, respectivamente, e as ruas, com seus sentidos de tráfego, que possibilitam a Paulo fazer o deslocamento desejado.\n\n[Esquema com sentidos indicados por setas. De P sai uma rua que sobe e segue por cima até R, e outra que desce e segue por baixo até R. De P saem ainda duas ruas que se encontram em um cruzamento central. Desse cruzamento saem três ruas até R.]\n\nDe quantas maneiras diferentes é possível Paulo se deslocar de sua casa até a casa de Renata?",
+    "options": [
+      {
+        "id": "a",
+        "text": "2"
+      },
+      {
+        "id": "b",
+        "text": "6"
+      },
+      {
+        "id": "c",
+        "text": "7"
+      },
+      {
+        "id": "d",
+        "text": "8"
+      },
+      {
+        "id": "e",
+        "text": "12"
+      }
+    ],
+    "correctOptionId": "d",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 13,
+        "url": "/question-media/oficiais/ufjf-2027-d1/p13.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2027_modulo3_dia_1.pdf",
+      "page": 13,
+      "questionNumber": 17
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2027,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/12/Pism-3-Dia-1-Sa%C3%BAde.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/12/PISM-3-Dia-1.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 17
+    },
+    "explanation": "Gabarito: D · UFJF 2027 · Dia 1 · questão 17 (gabarito publicado pela banca antes da fase de recursos; ainda pode mudar).\n\nConceito e pré-requisitos\nEtapas seguidas se multiplicam; caminhos alternativos, que não ocorrem juntos, se somam.\n\nResolução por etapas\n1. Identificar dados: De P saem: um caminho por cima, um por baixo e dois até o cruzamento central. Do cruzamento central saem três até R.\n2. Escolher a estratégia: Separe em casos: por cima, por baixo ou pelo centro.\n3. Aplicar o conceito: Pelo centro: 2 · 3 = 6 maneiras.\n4. Justificar: Some os casos: 1 + 1 + 6 = 8.\n5. Conferir: Alternativa D.\n\nPadrão de cobrança e pegadinha\nParar no 6 (B) e esquecer as duas ruas externas, que ligam P a R sem passar pelo centro.\n\nRevisão ativa — responda sem consultar\n1. Quando se multiplica e quando se soma?\n2. Quantos caminhos existem do cruzamento central até R?\n\nTransferência — Exercício autoral: se abrissem mais uma rua de P até o cruzamento central, quantos caminhos haveria?\nCritérios de resposta:\n• Pelo centro: 3 · 3 = 9.\n• Total: 9 + 2 = 11.",
+    "figures": [
+      {
+        "url": "/question-media/figuras/ufjf_2027_d1_q17-1.webp"
+      }
+    ]
+  },
+  {
+    "id": "ufjf_2027_d1_q18",
+    "topicId": "mat_dados_probabilidade",
+    "subject": "Matemática",
+    "chapter": "Eventos Disjuntos e Eventos Independentes",
+    "prompt": "Carla possui dois estojos: um de madeira e um de tecido. O estojo de madeira contém 7 canetas, das quais 3 são azuis, e o estojo de tecido contém 6 canetas, das quais 2 são azuis. Carla retira, aleatoriamente, uma caneta do estojo de madeira e a coloca no estojo de tecido. Em seguida, ela retira, aleatoriamente, uma caneta do estojo de tecido. A probabilidade de que a caneta retirada do estojo de tecido seja azul é",
+    "options": [
+      {
+        "id": "a",
+        "text": "5/7"
+      },
+      {
+        "id": "b",
+        "text": "6/7"
+      },
+      {
+        "id": "c",
+        "text": "6/42"
+      },
+      {
+        "id": "d",
+        "text": "9/49"
+      },
+      {
+        "id": "e",
+        "text": "17/49"
+      }
+    ],
+    "correctOptionId": "e",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 13,
+        "url": "/question-media/oficiais/ufjf-2027-d1/p13.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2027_modulo3_dia_1.pdf",
+      "page": 13,
+      "questionNumber": 18
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2027,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/12/Pism-3-Dia-1-Sa%C3%BAde.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/12/PISM-3-Dia-1.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 18
+    },
+    "explanation": "Gabarito: E · UFJF 2027 · Dia 1 · questão 18 (gabarito publicado pela banca antes da fase de recursos; ainda pode mudar).\n\nConceito e pré-requisitos\nSe o segundo sorteio depende do primeiro, separe os casos, multiplique as probabilidades em cada ramo e some.\n\nResolução por etapas\n1. Identificar dados: Madeira: 7 canetas, 3 azuis. Tecido: 6 canetas, 2 azuis. Uma passa da madeira para o tecido, que fica com 7.\n2. Escolher a estratégia: Monte dois ramos: a caneta transferida é azul ou não é.\n3. Aplicar o conceito: Transferida azul: 3/7 · 3/7 = 9/49. Transferida não azul: 4/7 · 2/7 = 8/49.\n4. Justificar: Os ramos não ocorrem juntos, então somam: 9/49 + 8/49 = 17/49.\n5. Conferir: Alternativa E.\n\nPadrão de cobrança e pegadinha\nParar no primeiro ramo e marcar 9/49 (D). A segunda caneta pode ser azul também quando a transferida não é.\n\nRevisão ativa — responda sem consultar\n1. Quantas canetas há no estojo de tecido no segundo sorteio?\n2. Por que os dois ramos são somados?\n\nTransferência — Exercício autoral: sabendo que a caneta retirada do tecido é azul, qual a chance de a transferida ter sido azul?\nCritérios de resposta:\n• P = (9/49) ÷ (17/49).\n• Resultado: 9/17."
+  },
+  {
+    "id": "ufjf_2027_d1_q19",
+    "topicId": "mat_geometria_analitica",
+    "subject": "Matemática",
+    "chapter": "Estudo Analítico da Reta",
+    "prompt": "No plano cartesiano abaixo, estão representadas a reta r, de equação y = −x + 2, e a reta t, de equação da forma y = mx + n, sendo m e n números reais.\n\n[Gráfico: as duas retas são decrescentes e se cruzam em um ponto do eixo x, à direita da origem. A reta r corta o eixo y mais acima; a reta t corta o eixo y em um ponto entre a origem e o ponto de r, e é menos inclinada.]\n\nOs valores dos coeficientes m e n da reta t são tais que",
+    "options": [
+      {
+        "id": "a",
+        "text": "m < −1 e n < 2."
+      },
+      {
+        "id": "b",
+        "text": "m < −1 e n = 2."
+      },
+      {
+        "id": "c",
+        "text": "m = −1 e n < 2."
+      },
+      {
+        "id": "d",
+        "text": "−1 < m < 0 e n = 2."
+      },
+      {
+        "id": "e",
+        "text": "−1 < m < 0 e 0 < n < 2."
+      }
+    ],
+    "correctOptionId": "e",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 14,
+        "url": "/question-media/oficiais/ufjf-2027-d1/p14.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2027_modulo3_dia_1.pdf",
+      "page": 14,
+      "questionNumber": 19
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2027,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/12/Pism-3-Dia-1-Sa%C3%BAde.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/12/PISM-3-Dia-1.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 19
+    },
+    "explanation": "Gabarito: E · UFJF 2027 · Dia 1 · questão 19 (gabarito publicado pela banca antes da fase de recursos; ainda pode mudar).\n\nConceito e pré-requisitos\nEm y = mx + n, n é onde a reta corta o eixo y e m é a inclinação. O ponto comum a duas retas satisfaz as duas equações.\n\nResolução por etapas\n1. Identificar dados: r: y = −x + 2 corta y em 2 e x em 2. A reta t corta o eixo x no mesmo ponto e o eixo y entre 0 e 2.\n2. Escolher a estratégia: Use o ponto comum (2, 0) na equação de t.\n3. Aplicar o conceito: 0 = 2m + n, então m = −n/2.\n4. Justificar: Como 0 < n < 2, temos −1 < m < 0: t desce, mas é menos inclinada que r.\n5. Conferir: Alternativa E.\n\nPadrão de cobrança e pegadinha\nAchar que a reta menos inclinada tem m menor. Entre negativos, menos inclinada quer dizer mais perto de zero, portanto maior.\n\nRevisão ativa — responda sem consultar\n1. Que ponto as duas retas têm em comum?\n2. Que relação liga m e n?\n\nTransferência — Exercício autoral: se t corta o eixo y em 1, qual é a equação de t?\nCritérios de resposta:\n• m = −1/2.\n• y = −x/2 + 1.",
+    "figures": [
+      {
+        "url": "/question-media/figuras/ufjf_2027_d1_q19-1.webp"
+      }
+    ]
+  },
+  {
+    "id": "ufjf_2027_d1_q20",
+    "topicId": "mat_sequencias_matrizes",
+    "subject": "Matemática",
+    "chapter": "Discussão de Sistemas Lineares",
+    "prompt": "Em um evento cultural, foram distribuídas pulseiras de identificação em três cores: verde, para participantes com acesso total; azul, para participantes com acesso parcial, e rosa, para membros da equipe de apoio. Ao final, os organizadores desse evento registraram as seguintes informações:\n• a quantidade total de pessoas identificadas foi 140;\n• a quantidade de pulseiras verdes distribuídas foi 15 unidades maior do que a de pulseiras azuis;\n• o total de pulseiras azuis e rosas distribuídas foi 80 unidades;\n• o dobro da quantidade de pulseiras verdes, somado à quantidade de pulseiras rosas, resultou em 160 unidades.\n\nAtendendo simultaneamente a todas as informações registradas, é possível determinar quantas pulseiras de cada cor foram distribuídas nesse evento?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Não, pois existem quatro informações relacionando as quantidades de três cores de pulseiras distribuídas."
+      },
+      {
+        "id": "b",
+        "text": "Não, pois as quatro informações que relacionam as quantidades das três cores de pulseiras distribuídas são incompatíveis."
+      },
+      {
+        "id": "c",
+        "text": "Sim, pois as quatro informações que relacionam as quantidades das três cores de pulseiras distribuídas conduzem a uma única solução."
+      },
+      {
+        "id": "d",
+        "text": "Sim, pois existem três cores de pulseiras e quatro informações que relacionam suas quantidades, permitindo mais de uma solução possível."
+      },
+      {
+        "id": "e",
+        "text": "Sim, pois as três primeiras informações que relacionam as quantidades das três cores de pulseiras distribuídas são suficientes para determiná-las."
+      }
+    ],
+    "correctOptionId": "b",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 14,
+        "url": "/question-media/oficiais/ufjf-2027-d1/p14.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2027_modulo3_dia_1.pdf",
+      "page": 14,
+      "questionNumber": 20
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2027,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/12/Pism-3-Dia-1-Sa%C3%BAde.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/12/PISM-3-Dia-1.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 20
+    },
+    "explanation": "Gabarito: B · UFJF 2027 · Dia 1 · questão 20 (gabarito publicado pela banca antes da fase de recursos; ainda pode mudar).\n\nConceito e pré-requisitos\nUm sistema com mais equações que incógnitas pode ter solução ou não. Resolva com parte delas e teste nas restantes.\n\nResolução por etapas\n1. Identificar dados: V + A + R = 140; V = A + 15; A + R = 80; 2V + R = 160.\n2. Escolher a estratégia: Use as três primeiras para achar V, A e R e teste na quarta.\n3. Aplicar o conceito: Da primeira e da terceira, V = 60. Então A = 45 e R = 35.\n4. Justificar: Na quarta: 2 · 60 + 35 = 155, e não 160. As informações se contradizem.\n5. Conferir: Alternativa B: não é possível, porque são incompatíveis.\n\nPadrão de cobrança e pegadinha\nMarcar E: as três primeiras bastam para achar valores, mas o enunciado exige atender às quatro ao mesmo tempo. Também não é o número de equações (A) que impede a solução.\n\nRevisão ativa — responda sem consultar\n1. O que é um sistema impossível?\n2. Por que ter mais equações que incógnitas não decide o caso?\n\nTransferência — Exercício autoral: que valor no lugar de 160 tornaria o sistema possível?\nCritérios de resposta:\n• 155, porque 2 · 60 + 35 = 155.\n• A solução única seria 60 verdes, 45 azuis e 35 rosas."
+  },
+  {
+    "id": "ufjf_2027_d2_q01",
+    "topicId": "fis_circuitos",
+    "subject": "Física",
+    "chapter": "Medidores Elétricos",
+    "prompt": "Em relação à qualidade e configuração de medida de um voltímetro e de um amperímetro, assinale a alternativa CORRETA.",
+    "options": [
+      {
+        "id": "a",
+        "text": "A resistência elétrica interna do voltímetro deve ser baixa para que este equipamento interfira pouco na medida."
+      },
+      {
+        "id": "b",
+        "text": "A resistência elétrica interna do amperímetro deve ser baixa para que este equipamento interfira pouco na medida."
+      },
+      {
+        "id": "c",
+        "text": "O amperímetro deve ser colocado em paralelo com elemento do circuito onde se quer medir a corrente."
+      },
+      {
+        "id": "d",
+        "text": "O voltímetro deve ser colocado em série com trecho do circuito onde se quer medir a diferença de potencial (ddp)."
+      },
+      {
+        "id": "e",
+        "text": "A medida da corrente num amperímetro, em um circuito em série, muda dependendo da distância deste aparelho à fonte de tensão."
+      }
+    ],
+    "correctOptionId": "b",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 3,
+        "url": "/question-media/oficiais/ufjf-2027-d2/p03.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2027_modulo3_dia_2.pdf",
+      "page": 3,
+      "questionNumber": 1
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2027,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/12/Pism-3-Dia-2-Saude.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/12/PISM-3-Dia-2.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 1
+    },
+    "explanation": "Gabarito: B · UFJF 2027 · Dia 2 · questão 1 (gabarito publicado pela banca antes da fase de recursos; ainda pode mudar).\n\nConceito e pré-requisitos\nO amperímetro entra em série, com resistência interna muito baixa. O voltímetro entra em paralelo, com resistência interna muito alta.\n\nResolução por etapas\n1. Identificar dados: As alternativas falam de resistência interna e de posição no circuito.\n2. Escolher a estratégia: Pergunte o que cada medidor faria com a corrente se tivesse a resistência errada.\n3. Aplicar o conceito: Em série, um amperímetro de resistência alta reduziria a corrente que quer medir. Por isso ela deve ser baixa.\n4. Justificar: Voltímetro de resistência baixa desviaria corrente (A); C e D trocam série e paralelo; em série a corrente é a mesma em todos os pontos (E).\n5. Conferir: Alternativa B.\n\nPadrão de cobrança e pegadinha\nInverter os dois aparelhos. Lembre: amperímetro ideal é um fio (R = 0); voltímetro ideal é um circuito aberto (R infinita).\n\nRevisão ativa — responda sem consultar\n1. O que acontece se um amperímetro for ligado em paralelo com uma lâmpada?\n2. Qual a resistência do voltímetro ideal?\n\nTransferência — Exercício autoral: um amperímetro de 1 Ω é posto em série com um resistor de 9 Ω e fonte de 10 V. Que corrente ele marca, e qual seria sem ele?\nCritérios de resposta:\n• Com o aparelho: 10/10 = 1 A.\n• Sem ele: 10/9 ≈ 1,1 A, então o medidor alterou a leitura."
+  },
+  {
+    "id": "ufjf_2027_d2_q02",
+    "topicId": "fis_eletrostatica",
+    "subject": "Física",
+    "chapter": "Força Elétrica: Lei de Coulomb",
+    "prompt": "Num laboratório, duas esferas condutoras idênticas e muito pequenas, de massa 0,3 Kg cada, estão suspensas por dois fios ideais presos em um mesmo ponto de suspensão O, dentro de um recipiente com vácuo onde cada fio forma um ângulo de θ = 60° com a vertical. Considere g = 10 m/s², sen 60° = √3/2 e cos 60° = 1/2.\n\n[Figura: do ponto O partem dois fios, um para cada lado, cada um formando ângulo θ com a vertical. Na ponta de cada fio há uma esfera, as duas na mesma altura.]\n\nQual o módulo da força elétrica entre as cargas?",
+    "options": [
+      {
+        "id": "a",
+        "text": "0,6 N"
+      },
+      {
+        "id": "b",
+        "text": "1,7 N"
+      },
+      {
+        "id": "c",
+        "text": "2,6 N"
+      },
+      {
+        "id": "d",
+        "text": "3,0 N"
+      },
+      {
+        "id": "e",
+        "text": "5,2 N"
+      }
+    ],
+    "correctOptionId": "e",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 3,
+        "url": "/question-media/oficiais/ufjf-2027-d2/p03.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2027_modulo3_dia_2.pdf",
+      "page": 3,
+      "questionNumber": 2
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2027,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/12/Pism-3-Dia-2-Saude.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/12/PISM-3-Dia-2.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 2
+    },
+    "explanation": "Gabarito: E · UFJF 2027 · Dia 2 · questão 2 (gabarito publicado pela banca antes da fase de recursos; ainda pode mudar).\n\nConceito e pré-requisitos\nNo equilíbrio, a soma das forças é zero. Com o fio inclinado, a tração se divide em uma parte vertical (equilibra o peso) e uma horizontal (equilibra a força elétrica).\n\nResolução por etapas\n1. Identificar dados: m = 0,3 kg, g = 10 m/s², θ = 60° com a vertical. Peso: P = 3 N.\n2. Escolher a estratégia: Decomponha a tração de uma esfera.\n3. Aplicar o conceito: Vertical: T·cos 60° = 3, então T = 6 N. Horizontal: F = T·sen 60° = 6 · √3/2 = 3√3 N.\n4. Justificar: Com √3 ≈ 1,73, F ≈ 5,2 N. É o mesmo que F = P·tan 60°.\n5. Conferir: Alternativa E.\n\nPadrão de cobrança e pegadinha\nMedir o ângulo a partir da horizontal: daria F = 3 · tan 30° ≈ 1,7 N (B). O ângulo dado é com a vertical.\n\nRevisão ativa — responda sem consultar\n1. Que componente da tração equilibra o peso?\n2. Por que não foi preciso usar a lei de Coulomb?\n\nTransferência — Exercício autoral: qual seria a força elétrica se o ângulo fosse 45°?\nCritérios de resposta:\n• F = P · tan 45°.\n• F = 3 N.",
+    "figures": [
+      {
+        "url": "/question-media/figuras/ufjf_2027_d2_q02-1.webp"
+      }
+    ]
+  },
+  {
+    "id": "ufjf_2027_d2_q03",
+    "topicId": "fis_fisica_moderna",
+    "subject": "Física",
+    "chapter": "Noções Básicas de Física Quântica",
+    "prompt": "Um experimento realizado no laboratório de Física Moderna mostrou que fotoelétrons são ejetados com energia cinética máxima de 3,6 eV de uma superfície de prata, cuja função trabalho é φ = 4,7 eV.\n\nDados: h = 6,63 × 10⁻³⁴ J·s, 1 eV = 1,6 × 10⁻¹⁹ J.\n\nCalcule a frequência da radiação eletromagnética incidente utilizada para remover elétrons desta superfície.",
+    "options": [
+      {
+        "id": "a",
+        "text": "1,8 × 10⁻¹⁹ Hz"
+      },
+      {
+        "id": "b",
+        "text": "13,3 × 10⁻¹⁹ Hz"
+      },
+      {
+        "id": "c",
+        "text": "5,0 × 10⁻¹⁶ Hz"
+      },
+      {
+        "id": "d",
+        "text": "2,0 × 10¹⁵ Hz"
+      },
+      {
+        "id": "e",
+        "text": "2,7 × 10¹⁶ Hz"
+      }
+    ],
+    "correctOptionId": "d",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 3,
+        "url": "/question-media/oficiais/ufjf-2027-d2/p03.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2027_modulo3_dia_2.pdf",
+      "page": 3,
+      "questionNumber": 3
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2027,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/12/Pism-3-Dia-2-Saude.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/12/PISM-3-Dia-2.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 3
+    },
+    "explanation": "Gabarito: D · UFJF 2027 · Dia 2 · questão 3 (gabarito publicado pela banca antes da fase de recursos; ainda pode mudar).\n\nConceito e pré-requisitos\nA energia do fóton paga a função trabalho e o que sobra vira energia cinética: hf = φ + Ec.\n\nResolução por etapas\n1. Identificar dados: Ec máxima = 3,6 eV e φ = 4,7 eV.\n2. Escolher a estratégia: Some para achar a energia do fóton e só então converta para joule.\n3. Aplicar o conceito: E = 8,3 eV = 8,3 · 1,6 × 10⁻¹⁹ ≈ 1,33 × 10⁻¹⁸ J.\n4. Justificar: f = E/h = 1,33 × 10⁻¹⁸ / 6,63 × 10⁻³⁴ ≈ 2,0 × 10¹⁵ Hz.\n5. Conferir: Alternativa D. É ultravioleta, faixa coerente com arrancar elétrons da prata.\n\nPadrão de cobrança e pegadinha\nSubtrair em vez de somar: 4,7 − 3,6 = 1,1 eV. Outro erro é parar na energia em joule (13,3 × 10⁻¹⁹) e marcar B.\n\nRevisão ativa — responda sem consultar\n1. O que é a função trabalho?\n2. Qual seria a frequência mínima para arrancar elétrons da prata?\n\nTransferência — Exercício autoral: com luz de fótons de 4,0 eV, sairiam elétrons dessa prata?\nCritérios de resposta:\n• Não, porque 4,0 eV é menor que 4,7 eV.\n• Aumentar a intensidade não muda isso: a energia de cada fóton é a mesma."
+  },
+  {
+    "id": "ufjf_2027_d2_q04",
+    "topicId": "fis_circuitos",
+    "subject": "Física",
+    "chapter": "Corrente Elétrica",
+    "prompt": "João decidiu enfeitar sua pequena árvore de Natal com um pisca-pisca contendo 220 lâmpadas. Ao ligar o pisca-pisca a uma tomada, ele percebeu que 10 lâmpadas estavam apagadas. Considere que as 10 lâmpadas apagadas pertencem a um mesmo ramo do circuito.\n\nDe acordo com essas observações, pode-se afirmar que o ramo das lâmpadas queimadas do pisca-pisca está associado em",
+    "options": [
+      {
+        "id": "a",
+        "text": "série com o restante do circuito, pois as demais lâmpadas, dos outros ramos, permanecem acesas."
+      },
+      {
+        "id": "b",
+        "text": "série com o restante do circuito, pois a diferença de potencial é a mesma para todas as lâmpadas."
+      },
+      {
+        "id": "c",
+        "text": "série com o restante do circuito, pois o circuito se interrompe quando ao menos uma lâmpada queima."
+      },
+      {
+        "id": "d",
+        "text": "paralelo com o restante do circuito, e a corrente total permanece a mesma, independente do número de lâmpadas acesas."
+      },
+      {
+        "id": "e",
+        "text": "paralelo com o restante do circuito, pois a queima de uma lâmpada do ramo não impede o funcionamento dos demais ramos."
+      }
+    ],
+    "correctOptionId": "e",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 4,
+        "url": "/question-media/oficiais/ufjf-2027-d2/p04.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2027_modulo3_dia_2.pdf",
+      "page": 4,
+      "questionNumber": 4
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2027,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/12/Pism-3-Dia-2-Saude.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/12/PISM-3-Dia-2.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 4
+    },
+    "explanation": "Gabarito: E · UFJF 2027 · Dia 2 · questão 4 (gabarito publicado pela banca antes da fase de recursos; ainda pode mudar).\n\nConceito e pré-requisitos\nEm série, uma interrupção corta a corrente de todo o ramo. Em paralelo, cada ramo tem a mesma tensão e funciona sozinho.\n\nResolução por etapas\n1. Identificar dados: São 220 lâmpadas e só 10 apagaram, todas do mesmo ramo.\n2. Escolher a estratégia: Compare o que cada ligação preveria.\n3. Aplicar o conceito: Se o ramo estivesse em série com o resto, tudo apagaria. Como o resto continuou aceso, ele está em paralelo.\n4. Justificar: A corrente total cai quando um ramo se abre, então D é falsa.\n5. Conferir: Alternativa E. Dentro do ramo, as 10 estão em série entre si.\n\nPadrão de cobrança e pegadinha\nConfundir a ligação dentro do ramo (série) com a do ramo em relação ao circuito (paralelo), que é a perguntada.\n\nRevisão ativa — responda sem consultar\n1. O que ocorre com a corrente total quando um ramo se abre?\n2. Como estão ligadas as 10 lâmpadas entre si?\n\nTransferência — Exercício autoral: em 220 V, com ramos de 10 lâmpadas iguais em série, qual a tensão em cada lâmpada?\nCritérios de resposta:\n• A tensão do ramo se divide por 10.\n• 22 V em cada uma."
+  },
+  {
+    "id": "ufjf_2027_d2_q05",
+    "topicId": "fis_eletromagnetismo",
+    "subject": "Física",
+    "chapter": "Indução Eletromagnética: Lei de Lenz",
+    "prompt": "Considere um ímã posicionado próximo e à direita de uma espira, como mostra a figura. O ímã está alinhado ao eixo central perpendicular ao plano da espira, com seu polo norte apontado para a espira. Note que, como um exemplo, a figura define arbitrariamente uma possível corrente induzida (i) que percorre a espira.\n\n[Figura: uma espira vertical, com uma seta i marcada como “sentido horário da corrente”. À direita dela, no eixo, um ímã em barra com o polo N do lado da espira e o S do outro lado. Uma seta dupla indica que o ímã pode se mover ao longo do eixo.]\n\nConsiderando um observador posicionado ao lado do ímã, ou seja, à direita da espira, marque a opção CORRETA.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ao fazer o ímã se aproximar da espira, o sentido da corrente induzida será anti-horário."
+      },
+      {
+        "id": "b",
+        "text": "Ao fazer o ímã se aproximar da espira, o sentido da corrente induzida será horário."
+      },
+      {
+        "id": "c",
+        "text": "Para gerar uma corrente, o ímã deve estar parado em algum lugar no interior da espira."
+      },
+      {
+        "id": "d",
+        "text": "Quando o ímã está parado em relação à espira na posição mostrada na figura, uma corrente flui no sentido anti-horário."
+      },
+      {
+        "id": "e",
+        "text": "Quando o ímã está parado em relação à espira na posição mostrada na figura, uma corrente flui no sentido horário."
+      }
+    ],
+    "correctOptionId": "a",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 4,
+        "url": "/question-media/oficiais/ufjf-2027-d2/p04.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2027_modulo3_dia_2.pdf",
+      "page": 4,
+      "questionNumber": 5
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2027,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/12/Pism-3-Dia-2-Saude.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/12/PISM-3-Dia-2.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 5
+    },
+    "explanation": "Gabarito: A · UFJF 2027 · Dia 2 · questão 5 (gabarito publicado pela banca antes da fase de recursos; ainda pode mudar).\n\nConceito e pré-requisitos\nLei de Lenz: a corrente induzida cria um campo que se opõe à variação do fluxo. Se um polo norte chega, a face voltada para ele vira norte.\n\nResolução por etapas\n1. Identificar dados: O polo norte aponta para a espira, e o ímã está à direita dela. O observador também está à direita.\n2. Escolher a estratégia: Decida que polo a espira precisa mostrar ao ímã e aplique a mão direita.\n3. Aplicar o conceito: Ao aproximar, o fluxo aumenta. A face direita vira norte para repelir o ímã. Quem vê uma face norte de frente enxerga corrente anti-horária.\n4. Justificar: Ímã parado não varia o fluxo, então não há corrente (C, D e E).\n5. Conferir: Alternativa A.\n\nPadrão de cobrança e pegadinha\nCopiar o sentido desenhado na figura. O enunciado avisa que ele é arbitrário.\n\nRevisão ativa — responda sem consultar\n1. Que condição é necessária para haver corrente induzida?\n2. O que muda se o ímã se afastar?\n\nTransferência — Exercício autoral: qual o sentido da corrente, para o mesmo observador, se o polo sul se aproximar?\nCritérios de resposta:\n• A face direita precisa virar sul.\n• Corrente no sentido horário.",
+    "figures": [
+      {
+        "url": "/question-media/figuras/ufjf_2027_d2_q05-1.webp"
+      }
+    ]
+  },
+  {
+    "id": "ufjf_2027_d2_q06",
+    "topicId": "qui_modelos_atomicos",
+    "subject": "Química",
+    "chapter": "Evolução dos Modelos Atômicos",
+    "prompt": "A emissão de luz colorida pelos fogos de artifício ocorre quando os íons metálicos que compõem o material recebem energia na forma de calor, o que provoca uma movimentação de elétrons entre as camadas da eletrosfera. Em 1913, o físico dinamarquês Niels Bohr (1885-1962) propôs um modelo atômico por meio do qual tentou explicar a emissão de luz com coloração característica de cada elemento químico, observada nos espectros de linhas de emissão.\n\nDentre as afirmativas a seguir, selecione a que compreende um dos postulados de Bohr.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Um elétron em determinada órbita possui energia constante e, quanto mais perto do núcleo estiver, maior sua energia."
+      },
+      {
+        "id": "b",
+        "text": "Um elétron na órbita mais próxima do núcleo possui energia variável e está em um estado excitado."
+      },
+      {
+        "id": "c",
+        "text": "Um elétron na primeira órbita emitirá energia e, portanto, se moverá em forma espiral em direção ao núcleo."
+      },
+      {
+        "id": "d",
+        "text": "Um elétron perde parte de sua energia na forma de luz quando ele passa para uma órbita de menor energia."
+      },
+      {
+        "id": "e",
+        "text": "Um elétron que passa para uma órbita mais distante do núcleo emite energia na forma de radiação eletromagnética."
+      }
+    ],
+    "correctOptionId": "d",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 5,
+        "url": "/question-media/oficiais/ufjf-2027-d2/p05.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2027_modulo3_dia_2.pdf",
+      "page": 5,
+      "questionNumber": 6
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2027,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/12/Pism-3-Dia-2-Saude.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/12/PISM-3-Dia-2.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 6
+    },
+    "explanation": "Gabarito: D · UFJF 2027 · Dia 2 · questão 6 (gabarito publicado pela banca antes da fase de recursos; ainda pode mudar).\n\nConceito e pré-requisitos\nNo modelo de Bohr, o elétron ocupa órbitas de energia fixa e não emite nelas. Só há troca de energia quando ele salta de uma para outra.\n\nResolução por etapas\n1. Identificar dados: A cor dos fogos vem de elétrons que receberam calor.\n2. Escolher a estratégia: Lembre os dois sentidos do salto: para fora absorve, para dentro emite.\n3. Aplicar o conceito: Ao voltar para uma órbita de menor energia, o elétron libera a diferença como luz, de cor própria de cada elemento.\n4. Justificar: Perto do núcleo a energia é menor (A) e fixa (B); em órbita permitida não há emissão nem espiral (C); ir para longe absorve (E).\n5. Conferir: Alternativa D.\n\nPadrão de cobrança e pegadinha\nTrocar energia com distância: a órbita mais interna é a de menor energia.\n\nRevisão ativa — responda sem consultar\n1. Quando o elétron absorve energia?\n2. Por que cada elemento tem cores próprias?\n\nTransferência — Exercício autoral: um elétron salta de −3,4 eV para −13,6 eV. Ele emite ou absorve, e quanto?\nCritérios de resposta:\n• Emite, porque vai para um nível de menor energia.\n• A diferença: 10,2 eV."
+  },
+  {
+    "id": "ufjf_2027_d2_q07",
+    "topicId": "qui_organica_reacoes",
+    "subject": "Química",
+    "chapter": "Polímeros",
+    "prompt": "O látex é composto por partículas muito pequenas de borracha natural, sendo, portanto, um polímero natural. Entretanto, também existem as borrachas fabricadas, classificadas como polímeros sintéticos. Esses dois tipos de polímeros possuem características que os assemelham e outras que os diferenciam.\n\nOs polímeros sintéticos",
+    "options": [
+      {
+        "id": "a",
+        "text": "classificam-se como termoplásticos quando, ao serem submetidos ao calor, perdem suas propriedades."
+      },
+      {
+        "id": "b",
+        "text": "compõem-se por até dez monômeros, sendo essa limitação determinada pela sua estrutura tridimensional."
+      },
+      {
+        "id": "c",
+        "text": "são denominados como plásticos quando possuem resistência à tração mecânica e estão no estado líquido."
+      },
+      {
+        "id": "d",
+        "text": "são formados por monômeros diferentes, que se repetem ao longo da cadeia, formando uma macromolécula."
+      },
+      {
+        "id": "e",
+        "text": "possuem propriedade elástica mais acentuada, sendo a borracha sintética classificada como elastômero."
+      }
+    ],
+    "correctOptionId": "e",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 5,
+        "url": "/question-media/oficiais/ufjf-2027-d2/p05.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2027_modulo3_dia_2.pdf",
+      "page": 5,
+      "questionNumber": 7
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2027,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/12/Pism-3-Dia-2-Saude.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/12/PISM-3-Dia-2.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 7
+    },
+    "explanation": "Gabarito: E · UFJF 2027 · Dia 2 · questão 7 (gabarito publicado pela banca antes da fase de recursos; ainda pode mudar).\n\nConceito e pré-requisitos\nPolímeros são macromoléculas de muitas unidades. Elastômeros são os que esticam e voltam à forma, naturais ou sintéticos.\n\nResolução por etapas\n1. Identificar dados: O texto compara a borracha natural, do látex, com a sintética.\n2. Escolher a estratégia: Teste cada definição em um exemplo conhecido, como o polietileno.\n3. Aplicar o conceito: A borracha sintética é um elastômero, com elasticidade marcante.\n4. Justificar: Termoplástico amolece com calor e pode ser remodelado (A); são centenas ou milhares de monômeros (B); plástico é sólido no uso (C); monômeros diferentes só existem em copolímeros, e o polietileno tem um só (D).\n5. Conferir: Alternativa E. A redação é ampla: a elasticidade acentuada vale para os elastômeros, não para todo polímero sintético.\n\nPadrão de cobrança e pegadinha\nMarcar D. Ela descreve copolímeros; muitos polímeros sintéticos repetem um único monômero.\n\nRevisão ativa — responda sem consultar\n1. O que distingue termoplástico de termofixo?\n2. O que é um copolímero?\n\nTransferência — Exercício autoral: o que a vulcanização muda na borracha?\nCritérios de resposta:\n• Cria pontes de enxofre entre as cadeias.\n• Ela fica mais resistente e volta melhor à forma."
+  },
+  {
+    "id": "ufjf_2027_d2_q08",
+    "topicId": "qui_eletroquimica",
+    "subject": "Química",
+    "chapter": "Introdução ao Estudo das Pilhas e Baterias",
+    "prompt": "As pilhas e baterias são objetos comuns em nossas vidas. Estão em nossos computadores, celulares, tablets, relógios, entre outros equipamentos. Historicamente, muitos pesquisadores contribuíram para que tenhamos essas fontes de energia, como, por exemplo, John Frederic Daniell (1790-1845), responsável pela conhecida pilha de Daniell, que possui como equação química global:\n\nZn(s) + Cu²⁺(aq) ⇄ Cu(s) + Zn²⁺(aq)\n\nNa equação química global da pilha de Daniell, está representada a transferência de",
+    "options": [
+      {
+        "id": "a",
+        "text": "elétrons dos átomos de cobre, Cu, para os íons de cobre, Cu²⁺."
+      },
+      {
+        "id": "b",
+        "text": "elétrons dos átomos de cobre, Cu, para os íons de zinco, Zn²⁺."
+      },
+      {
+        "id": "c",
+        "text": "elétrons dos átomos de zinco, Zn, para os íons de cobre, Cu²⁺."
+      },
+      {
+        "id": "d",
+        "text": "prótons dos átomos de zinco, Zn, para os íons de cobre, Cu²⁺."
+      },
+      {
+        "id": "e",
+        "text": "prótons dos átomos de zinco, Zn, para os átomos de cobre, Cu."
+      }
+    ],
+    "correctOptionId": "c",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 6,
+        "url": "/question-media/oficiais/ufjf-2027-d2/p06.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2027_modulo3_dia_2.pdf",
+      "page": 6,
+      "questionNumber": 8
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2027,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/12/Pism-3-Dia-2-Saude.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/12/PISM-3-Dia-2.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 8
+    },
+    "explanation": "Gabarito: C · UFJF 2027 · Dia 2 · questão 8 (gabarito publicado pela banca antes da fase de recursos; ainda pode mudar).\n\nConceito e pré-requisitos\nNa pilha, elétrons saem de quem se oxida (ânodo) e chegam a quem se reduz (cátodo). Prótons não participam.\n\nResolução por etapas\n1. Identificar dados: Zn(s) vira Zn²⁺ e Cu²⁺ vira Cu(s).\n2. Escolher a estratégia: Compare as cargas antes e depois.\n3. Aplicar o conceito: O zinco vai de 0 a +2: perdeu 2 elétrons. O cobre vai de +2 a 0: ganhou os 2.\n4. Justificar: D e E falam de prótons, que ficam no núcleo; A e B põem o cobre metálico, que é produto, como doador.\n5. Conferir: Alternativa C.\n\nPadrão de cobrança e pegadinha\nLer a equação de trás para a frente e pôr o cobre metálico como doador.\n\nRevisão ativa — responda sem consultar\n1. Quem é o agente redutor?\n2. Em que eletrodo ocorre a oxidação?\n\nTransferência — Exercício autoral: escreva as duas semirreações.\nCritérios de resposta:\n• Zn → Zn²⁺ + 2 e⁻.\n• Cu²⁺ + 2 e⁻ → Cu."
+  },
+  {
+    "id": "ufjf_2027_d2_q09",
+    "topicId": "qui_organica_reacoes",
+    "subject": "Química",
+    "chapter": "Álcoois",
+    "prompt": "Um álcool de fórmula molecular C₃H₈O é oxidado a um composto de fórmula C₃H₆O₂.\n\nQual o nome desse composto obtido?",
+    "options": [
+      {
+        "id": "a",
+        "text": "1-Butanol"
+      },
+      {
+        "id": "b",
+        "text": "Ácido butanoico"
+      },
+      {
+        "id": "c",
+        "text": "Ácido propanoico"
+      },
+      {
+        "id": "d",
+        "text": "Propanal"
+      },
+      {
+        "id": "e",
+        "text": "Propanona"
+      }
+    ],
+    "correctOptionId": "c",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 6,
+        "url": "/question-media/oficiais/ufjf-2027-d2/p06.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2027_modulo3_dia_2.pdf",
+      "page": 6,
+      "questionNumber": 9
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2027,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/12/Pism-3-Dia-2-Saude.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/12/PISM-3-Dia-2.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 9
+    },
+    "explanation": "Gabarito: C · UFJF 2027 · Dia 2 · questão 9 (gabarito publicado pela banca antes da fase de recursos; ainda pode mudar).\n\nConceito e pré-requisitos\nÁlcool primário oxida a aldeído e depois a ácido carboxílico. Álcool secundário para na cetona.\n\nResolução por etapas\n1. Identificar dados: O álcool tem 3 carbonos (C₃H₈O) e o produto tem um O a mais e dois H a menos (C₃H₆O₂).\n2. Escolher a estratégia: Dois oxigênios em um produto de oxidação de álcool apontam para ácido carboxílico.\n3. Aplicar o conceito: Com 3 carbonos: CH₃CH₂COOH, ácido propanoico. O álcool de partida é o propan-1-ol.\n4. Justificar: Propanal e propanona são C₃H₆O, com um oxigênio só; 1-butanol e ácido butanoico têm 4 carbonos.\n5. Conferir: Alternativa C.\n\nPadrão de cobrança e pegadinha\nParar na primeira etapa e marcar propanal. A fórmula C₃H₆O₂ mostra que a oxidação seguiu até o ácido.\n\nRevisão ativa — responda sem consultar\n1. Por que o propan-2-ol não serve como ponto de partida?\n2. Qual a fórmula molecular do propanal?\n\nTransferência — Exercício autoral: que produto o propan-2-ol daria na oxidação?\nCritérios de resposta:\n• Propanona (acetona).\n• C₃H₆O, que resiste a nova oxidação em condições brandas."
+  },
+  {
+    "id": "ufjf_2027_d2_q10",
+    "topicId": "qui_organica_fundamentos",
+    "subject": "Química",
+    "chapter": "Isomeria",
+    "prompt": "O ácido chiquímico, cuja estrutura é mostrada abaixo, está presente em plantas como o anis estrelado, sendo um precursor do fármaco Tamiflu, o qual é usado como antiviral.\n\n[Estrutura: anel de seis carbonos com uma dupla ligação. Um dos carbonos da dupla está ligado a um grupo COOH. Indo pelo anel a partir do outro carbono da dupla, há três carbonos seguidos, cada um com um grupo OH, e depois um carbono CH₂, que fecha o anel no carbono do COOH.]\n\nAnalisando sua estrutura, quantos átomos de carbono assimétrico (carbonos quirais) essa substância possui?",
+    "options": [
+      {
+        "id": "a",
+        "text": "1"
+      },
+      {
+        "id": "b",
+        "text": "2"
+      },
+      {
+        "id": "c",
+        "text": "3"
+      },
+      {
+        "id": "d",
+        "text": "4"
+      },
+      {
+        "id": "e",
+        "text": "5"
+      }
+    ],
+    "correctOptionId": "c",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 6,
+        "url": "/question-media/oficiais/ufjf-2027-d2/p06.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2027_modulo3_dia_2.pdf",
+      "page": 6,
+      "questionNumber": 10
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2027,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/12/Pism-3-Dia-2-Saude.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/12/PISM-3-Dia-2.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 10
+    },
+    "explanation": "Gabarito: C · UFJF 2027 · Dia 2 · questão 10 (gabarito publicado pela banca antes da fase de recursos; ainda pode mudar).\n\nConceito e pré-requisitos\nCarbono quiral tem quatro ligantes diferentes. Carbono de dupla ligação ou de carbonila não pode ser.\n\nResolução por etapas\n1. Identificar dados: O anel tem seis carbonos: uma dupla C=C, um deles ligado ao COOH, três com OH e um CH₂.\n2. Escolher a estratégia: Risque os que não podem: os dois da dupla, o CH₂ e o carbono do COOH.\n3. Aplicar o conceito: Sobram os três C–OH. Cada um tem H, OH e dois caminhos do anel diferentes entre si.\n4. Justificar: Os caminhos diferem porque o anel não é simétrico: de um lado há a dupla com COOH, do outro o CH₂.\n5. Conferir: Alternativa C: 3 carbonos quirais.\n\nPadrão de cobrança e pegadinha\nContar o carbono ligado ao COOH. Ele faz a dupla do anel, tem só três ligantes e não é quiral.\n\nRevisão ativa — responda sem consultar\n1. Por que o CH₂ não é quiral?\n2. Quantos estereoisômeros, no máximo, 3 carbonos quirais permitem?\n\nTransferência — Exercício autoral: se a dupla do anel fosse hidrogenada, quantos carbonos quirais haveria?\nCritérios de resposta:\n• O carbono ligado ao COOH passaria a ter quatro ligantes diferentes.\n• Seriam 4.",
+    "figures": [
+      {
+        "url": "/question-media/figuras/ufjf_2027_d2_q10-1.webp"
+      }
+    ]
+  },
+  {
+    "id": "ufjf_2027_d2_q11",
+    "topicId": "geo_geopolitica_regional",
+    "subject": "Geografia",
+    "chapter": "Geografia do Oriente Médio",
+    "prompt": "A geopolítica global contemporânea é caracterizada pela existência simultânea de uma multiplicidade de acontecimentos que transformam e balizam os destinos da comunidade internacional, como a conflagração de diversos conflitos entre os Estados. Dentre eles, destacam-se os ataques lançados pelos Estados Unidos e por Israel ao território do Irã em fevereiro de 2026, os quais tiveram repercussões na geopolítica da região do Oriente Médio e no mundo.\n\nDiante dessa realidade, assinale a alternativa CORRETA sobre as características e condicionantes deste conflito.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Os ataques ao território do Irã levaram à reconfiguração das alianças militares no Oriente Médio, consolidando o apoio dos países da região, como Arábia Saudita e Qatar, aos iranianos, e afastando-os da histórica cooperação militar com os EUA."
+      },
+      {
+        "id": "b",
+        "text": "Um dos desdobramentos do conflito consiste no aumento consubstancial do fluxo de refugiados do Irã, que se direcionaram, em grande maioria, para os países da União Europeia."
+      },
+      {
+        "id": "c",
+        "text": "Dentre as motivações dos ataques americanos e israelenses, destaca-se a tentativa de erodir o apoio financeiro do Irã a grupos considerados terroristas pelo Ocidente, como é o caso do Hezbollah no Líbano."
+      },
+      {
+        "id": "d",
+        "text": "O fechamento do estreito de Ormuz pelo Irã trouxe implicações significativas para a economia global, como o aumento do preço do petróleo, que levou à radical e imediata mudança na matriz energética global."
+      },
+      {
+        "id": "e",
+        "text": "Os ataques ao território iraniano levaram à mobilização imediata da ajuda militar e financeira ao país por parte de grandes potências, como China, Rússia, Japão e Alemanha."
+      }
+    ],
+    "correctOptionId": "c",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 7,
+        "url": "/question-media/oficiais/ufjf-2027-d2/p07.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2027_modulo3_dia_2.pdf",
+      "page": 7,
+      "questionNumber": 11
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2027,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/12/Pism-3-Dia-2-Saude.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/12/PISM-3-Dia-2.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 11
+    },
+    "explanation": "Gabarito: C · UFJF 2027 · Dia 2 · questão 11 (gabarito publicado pela banca antes da fase de recursos; ainda pode mudar).\n\nConceito e pré-requisitos\nO Irã projeta poder por meio de aliados armados, como o Hezbollah no Líbano. EUA e Israel tentam cortar esse apoio e conter o programa nuclear iraniano.\n\nResolução por etapas\n1. Identificar dados: O enunciado trata dos ataques de EUA e Israel ao Irã em fevereiro de 2026.\n2. Escolher a estratégia: Procure exageros nas alternativas: “consolidando”, “grande maioria”, “radical e imediata”, “mobilização imediata”.\n3. Aplicar o conceito: A C descreve uma motivação conhecida, sem exagero: reduzir o apoio financeiro iraniano a grupos como o Hezbollah.\n4. Justificar: Arábia Saudita e Catar são parceiros dos EUA (A); refugiados tendem a ir antes para países vizinhos (B); a matriz energética não muda de imediato (D); Japão e Alemanha não são aliados militares do Irã (E).\n5. Conferir: Alternativa C.\n\nPadrão de cobrança e pegadinha\nMarcar D porque a primeira metade é correta: o fechamento de Ormuz encarece o petróleo. O erro está na “radical e imediata mudança na matriz energética”.\n\nRevisão ativa — responda sem consultar\n1. Por que o estreito de Ormuz é estratégico?\n2. Que relação há entre Irã e Hezbollah?\n\nTransferência — Exercício autoral: explique em duas frases como um bloqueio em Ormuz chega ao preço do combustível no Brasil.\nCritérios de resposta:\n• Cai a oferta que sai do Golfo Pérsico e o preço internacional sobe.\n• O preço interno acompanha a cotação e o dólar, mesmo com produção nacional."
+  },
+  {
+    "id": "ufjf_2027_d2_q12",
+    "topicId": "geo_globalizacao_economica",
+    "subject": "Geografia",
+    "chapter": "Blocos Econômicos",
+    "prompt": "A partir do período pós-Guerra Fria, na esteira da globalização econômica, os países inauguraram ou consolidaram diversas iniciativas de cooperação em escala regional, como a criação de blocos econômicos.\n\nA respeito da emergência dos blocos econômicos, assinale a alternativa CORRETA.",
+    "options": [
+      {
+        "id": "a",
+        "text": "A União Europeia vem expandindo consideravelmente o número de países membros desde a saída do Reino Unido do bloco, com a inclusão de oito novos membros, todos eles da ex-Iugoslávia."
+      },
+      {
+        "id": "b",
+        "text": "A UNASUL (União das Nações Sul-Americanas) constitui atualmente o principal mecanismo de integração regional na América do Sul, substituindo outros blocos regionais, como o MERCOSUL."
+      },
+      {
+        "id": "c",
+        "text": "A União Africana foi formada no ano de 2002 e abriga todos os países do continente africano. A instituição é voltada para a cooperação nas esferas política, econômica, cultural e securitária, e possui um avançado sistema regional de direitos humanos."
+      },
+      {
+        "id": "d",
+        "text": "A ASEAN (Associação das Nações do Sudeste Asiático) foi criada ainda na época da Guerra Fria. Entre seus principais membros, destacam-se países como China, Japão e Coreia do Sul."
+      },
+      {
+        "id": "e",
+        "text": "A Organização de Cooperação de Xangai, organização regional da Ásia Central, funciona como um mecanismo de defesa regional semelhante à OTAN (Organização do Tratado do Atlântico Norte) para defesa da região."
+      }
+    ],
+    "correctOptionId": "c",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 7,
+        "url": "/question-media/oficiais/ufjf-2027-d2/p07.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2027_modulo3_dia_2.pdf",
+      "page": 7,
+      "questionNumber": 12
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2027,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/12/Pism-3-Dia-2-Saude.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/12/PISM-3-Dia-2.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 12
+    },
+    "explanation": "Gabarito: C · UFJF 2027 · Dia 2 · questão 12 (gabarito publicado pela banca antes da fase de recursos; ainda pode mudar).\n\nConceito e pré-requisitos\nCada organização regional tem membros, data e finalidade próprios. A prova troca um desses três elementos.\n\nResolução por etapas\n1. Identificar dados: São cinco organizações: UE, UNASUL, União Africana, ASEAN e Organização de Xangai.\n2. Escolher a estratégia: Teste membros, data e função de cada uma.\n3. Aplicar o conceito: A União Africana foi lançada em 2002, no lugar da OUA, reúne os 55 países do continente e tem corte e comissão de direitos humanos.\n4. Justificar: Nenhum país entrou na UE depois do Brexit (A); a UNASUL se esvaziou e não substituiu o Mercosul (B); China, Japão e Coreia do Sul não são da ASEAN (D); a Organização de Xangai não tem defesa coletiva como a da OTAN (E).\n5. Conferir: Alternativa C.\n\nPadrão de cobrança e pegadinha\nConfundir ASEAN com ASEAN+3. Os três gigantes do Leste Asiático dialogam com o bloco, mas não são membros.\n\nRevisão ativa — responda sem consultar\n1. Que organização a União Africana substituiu?\n2. Cite três membros da ASEAN.\n\nTransferência — Exercício autoral: diferencie bloco econômico de aliança militar, com um exemplo de cada.\nCritérios de resposta:\n• Bloco reduz barreiras ao comércio, como o Mercosul.\n• Aliança prevê defesa mútua, como a OTAN."
+  },
+  {
+    "id": "ufjf_2027_d2_q13",
+    "topicId": "geo_globalizacao_economica",
+    "subject": "Geografia",
+    "chapter": "Unilateralismo e Multilateralismo",
+    "prompt": "Texto 1\nA mudança americana: com Donald Trump, os EUA abriram mão de um dos pilares de sua política externa\nEm vez de investir hoje para construir influência amanhã, a nova política externa da Casa Branca privilegia ganhos imediatos; a atração deu lugar à negociação.\n(Fábio Gallo. www.estadao.com.br, 07.08.2026.)\n\nA partir do ano de 2025, a crescente percepção da comunidade internacional em torno de um relativo declínio da hegemonia dos Estados Unidos passou a ganhar força com os movimentos erráticos do novo presidente do país, Donald Trump. A adoção de medidas unilaterais, como a imposição de tarifas sobre a maioria esmagadora dos países e a conflagração de conflitos com países rivais, tem levado ao enfraquecimento do prestígio dos Estados Unidos em escala global.\n\nAssinale a alternativa CORRETA sobre a atuação política e internacional dos Estados Unidos no novo mandato do presidente Donald Trump.",
+    "options": [
+      {
+        "id": "a",
+        "text": "A competição estratégica entre China e Estados Unidos é um dos marcos da política internacional atual, o que motiva diversas medidas por parte de Donald Trump, como guerras comerciais, corrida tecnológica e disputas por influência sobre os países."
+      },
+      {
+        "id": "b",
+        "text": "A política trumpista de impor tarifas comerciais a diversos Estados teve como notória exceção os membros da União Europeia, em razão do objetivo dos Estados Unidos de fortalecer econômica e militarmente a região do Atlântico-Norte."
+      },
+      {
+        "id": "c",
+        "text": "Um dos pilares da atual política externa estadunidense consiste em manter o continente americano sob o controle militar direto dos Estados Unidos, como ilustra a recente invasão do território da Groelândia pelas forças armadas do país."
+      },
+      {
+        "id": "d",
+        "text": "No Oriente Médio, as tensões envolvendo Israel, Líbano, Palestina e Irã têm como motivação histórica a dependência de petróleo da região para a economia dos Estados Unidos, sobretudo as jazidas petrolíferas da Faixa de Gaza."
+      },
+      {
+        "id": "e",
+        "text": "No continente asiático, a recente retirada de todas as tropas militares e dos equipamentos armados de países como Japão, Coreia do Sul e Taiwan sinalizam um desinteresse de Donald Trump pela região."
+      }
+    ],
+    "correctOptionId": "a",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 8,
+        "url": "/question-media/oficiais/ufjf-2027-d2/p08.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2027_modulo3_dia_2.pdf",
+      "page": 8,
+      "questionNumber": 13
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2027,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/12/Pism-3-Dia-2-Saude.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/12/PISM-3-Dia-2.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 13
+    },
+    "explanation": "Gabarito: A · UFJF 2027 · Dia 2 · questão 13 (gabarito publicado pela banca antes da fase de recursos; ainda pode mudar).\n\nConceito e pré-requisitos\nUnilateralismo é agir sem negociar em organismos coletivos. Tarifas, controle de tecnologia e pressão sobre aliados são instrumentos dele.\n\nResolução por etapas\n1. Identificar dados: O texto fala em ganhos imediatos, tarifas amplas e perda de prestígio.\n2. Escolher a estratégia: Elimine o que contradiz o próprio texto e fatos conhecidos.\n3. Aplicar o conceito: A disputa com a China organiza a política externa: guerra comercial, corrida tecnológica e influência sobre outros países.\n4. Justificar: A União Europeia também foi tarifada (B); não houve invasão da Groenlândia (C); não há jazidas petrolíferas importantes na Faixa de Gaza, e o conflito tem raízes territoriais e nacionais (D); as tropas continuam no Japão e na Coreia do Sul (E).\n5. Conferir: Alternativa A.\n\nPadrão de cobrança e pegadinha\nAceitar C porque Trump falou em controlar a Groenlândia. Declaração não é invasão.\n\nRevisão ativa — responda sem consultar\n1. O que o texto quer dizer com “a atração deu lugar à negociação”?\n2. Que medida citada no texto é unilateral?\n\nTransferência — Exercício autoral: como uma tarifa dos EUA sobre produtos chineses pode afetar o Brasil?\nCritérios de resposta:\n• Pode abrir espaço para exportações brasileiras, como a soja para a China.\n• Pode desviar produtos chineses para cá e pressionar a indústria."
+  },
+  {
+    "id": "ufjf_2027_d2_q14",
+    "topicId": "geo_globalizacao_economica",
+    "subject": "Geografia",
+    "chapter": "Blocos Econômicos",
+    "prompt": "Assinale a alternativa CORRETA sobre o processo de integração regional, a criação de blocos econômicos e a emergência de órgãos multilaterais após a Segunda Guerra Mundial.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Criada em 1957, a Comunidade Europeia do Carvão e do Aço, envolvendo todos os atuais membros da União Europeia (UE), foi o embrião deste bloco econômico."
+      },
+      {
+        "id": "b",
+        "text": "O Acordo de Livre Comércio da América do Norte (NAFTA), hoje chamado USMCA (Acordo EUA-México-Canadá), foi criado para eliminar barreiras alfandegárias na América do Norte, passando a abrigar os países da América Central e do Caribe."
+      },
+      {
+        "id": "c",
+        "text": "A União Europeia, criada em 1992, não apenas estabelece um mercado comum, mas também gere domínios inerentes dos Estados que compõem este bloco, tais como assuntos relacionados a migração, política externa e segurança."
+      },
+      {
+        "id": "d",
+        "text": "O MERCOSUL, criado em 1991, tem como objetivo primordial o estabelecimento de uma união econômica e monetária entre seus membros, porém essa meta ainda se mostra distante de ser alcançada."
+      },
+      {
+        "id": "e",
+        "text": "O Conselho de Cooperação do Golfo foi formado no início da década de 1980 e tem como finalidade a criação de uma união aduaneira entre as principais economias da região, em particular Arábia Saudita, Turquia e Irã."
+      }
+    ],
+    "correctOptionId": "c",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 9,
+        "url": "/question-media/oficiais/ufjf-2027-d2/p09.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2027_modulo3_dia_2.pdf",
+      "page": 9,
+      "questionNumber": 14
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2027,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/12/Pism-3-Dia-2-Saude.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/12/PISM-3-Dia-2.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 14
+    },
+    "explanation": "Gabarito: C · UFJF 2027 · Dia 2 · questão 14 (gabarito publicado pela banca antes da fase de recursos; ainda pode mudar).\n\nConceito e pré-requisitos\nOs blocos têm graus: zona de livre comércio, união aduaneira, mercado comum e união econômica e monetária. A UE foi mais longe e criou também políticas comuns.\n\nResolução por etapas\n1. Identificar dados: As alternativas citam CECA, NAFTA/USMCA, UE, Mercosul e Conselho de Cooperação do Golfo.\n2. Escolher a estratégia: Confira data, membros e grau de integração.\n3. Aplicar o conceito: O tratado de Maastricht, assinado em 1992, criou a UE, que cuida de mercado comum e também de migração, política externa e segurança.\n4. Justificar: A CECA é de 1951 e tinha seis países (A); o USMCA tem só três membros (B); o Mercosul busca o mercado comum, não uma união monetária (D); Turquia e Irã não são do Conselho do Golfo (E).\n5. Conferir: Alternativa C.\n\nPadrão de cobrança e pegadinha\nMarcar D porque a meta do Mercosul parece mesmo distante. O objetivo do Tratado de Assunção é o mercado comum.\n\nRevisão ativa — responda sem consultar\n1. Qual a diferença entre zona de livre comércio e união aduaneira?\n2. Quais eram os seis países da CECA?\n\nTransferência — Exercício autoral: em que grau de integração estão, na prática, o USMCA e o Mercosul?\nCritérios de resposta:\n• USMCA: zona de livre comércio.\n• Mercosul: união aduaneira imperfeita, com exceções à tarifa externa comum."
+  },
+  {
+    "id": "ufjf_2027_d2_q15",
+    "topicId": "geo_populacao_urbana_brasil",
+    "subject": "Geografia",
+    "chapter": "Estrutura Étnica e Fluxos Migratórios",
+    "prompt": "Texto 2\nImigrantes no Brasil: 72% são latino-americanos\nDe 2010 a 2022, o número de imigrantes no Brasil cresceu de 592 mil para 1 milhão, um aumento de 70,3%\n(https://jornal.usp.br, 05.02.2026.)\n\nCom base nos seus conhecimentos sobre os fluxos migratórios internacionais e o papel do Brasil nessa dinâmica, assinale a alternativa CORRETA.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ao longo da década de 2010, os europeus foram os principais imigrantes internacionais no Brasil, em razão da crise econômica europeia de 2012."
+      },
+      {
+        "id": "b",
+        "text": "O censo de 2022 revelou que o segundo maior contingente dos imigrantes internacionais que residem no Brasil tem origem no continente africano."
+      },
+      {
+        "id": "c",
+        "text": "Dos cerca de um milhão de imigrantes internacionais que vivem no Brasil, aproximadamente 270 mil são venezuelanos, segundo os dados do censo de 2022."
+      },
+      {
+        "id": "d",
+        "text": "Na década de 1960 houve importante crescimento no número de imigrantes internacionais no Brasil, vindos sobretudo do Oriente Médio."
+      },
+      {
+        "id": "e",
+        "text": "Apesar do forte crescimento econômico do Brasil na década de 1980, o fluxo de imigrantes internacionais mostrou-se em declínio, em razão das rígidas políticas migratórias instauradas no período da redemocratização do país."
+      }
+    ],
+    "correctOptionId": "c",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 9,
+        "url": "/question-media/oficiais/ufjf-2027-d2/p09.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2027_modulo3_dia_2.pdf",
+      "page": 9,
+      "questionNumber": 15
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2027,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/12/Pism-3-Dia-2-Saude.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/12/PISM-3-Dia-2.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 15
+    },
+    "explanation": "Gabarito: C · UFJF 2027 · Dia 2 · questão 15 (gabarito publicado pela banca antes da fase de recursos; ainda pode mudar).\n\nConceito e pré-requisitos\nO fluxo recente para o Brasil é sobretudo Sul-Sul: vem de países latino-americanos, com destaque para a Venezuela em crise.\n\nResolução por etapas\n1. Identificar dados: O texto dá dois dados: 1 milhão de imigrantes em 2022 e 72% latino-americanos.\n2. Escolher a estratégia: Use os 72% para eliminar e o censo para confirmar.\n3. Aplicar o conceito: Os venezuelanos são o maior grupo, com cerca de 270 mil pessoas em 2022.\n4. Justificar: A e B contrariam a maioria latino-americana; os portugueses formam o segundo grupo. O forte fluxo do Oriente Médio é do começo do século XX (D). A década de 1980 foi de crise, a “década perdida” (E).\n5. Conferir: Alternativa C.\n\nPadrão de cobrança e pegadinha\nAceitar E por causa da queda da imigração. Ela ocorreu, mas a causa dada, “forte crescimento econômico”, é falsa.\n\nRevisão ativa — responda sem consultar\n1. Por onde entra a maior parte dos venezuelanos?\n2. O que é migração Sul-Sul?\n\nTransferência — Exercício autoral: calcule que parte do total de imigrantes os venezuelanos representavam em 2022.\nCritérios de resposta:\n• 270 mil em 1 milhão.\n• Cerca de 27%, mais de um quarto."
+  },
+  {
+    "id": "ufjf_2027_d2_q16",
+    "topicId": "his_primeira_republica_vargas",
+    "subject": "História",
+    "chapter": "A Era Vargas: o Governo Constitucional (1934-1937)",
+    "prompt": "Texto 1\n[...]\nArt. 121. A lei promoverá o amparo da produção e estabelecerá as condições do trabalho, na cidade e nos campos, tendo em vista a proteção social do trabalhador e os interesses econômicos do país. § 1º A legislação do trabalho observará os seguintes preceitos, além de outros que colimem melhorar as condições do trabalhador:\na) Proibição de diferença de salário para um mesmo trabalho, por motivo de idade, sexo, nacionalidade ou estado civil;\nb) Salário mínimo, capaz de satisfazer, conforme as condições de cada região, as necessidades normais do trabalhador;\nc) Trabalho diário não excedente de oito horas, reduzíveis, mas só prorrogáveis nos casos previstos em lei;\nd) Proibição do trabalho a menores de 14 anos; de trabalho noturno a menores de 16; e em indústrias insalubres, a menores de 18 anos e a mulheres;\ne) Repouso hebdomadário, de preferência aos domingos;\nf) Férias anuais remuneradas;\ng) Indenização do trabalhador dispensado sem justa causa;\n[...]\n(www.planalto.gov.br. Constituição de 1934. Adaptado.)\n\nTexto 2\nA taxa de informalidade atingiu, no trimestre de novembro de 2025 a janeiro de 2026, o menor patamar desde o trimestre encerrado em julho de 2020, registrando 37,5%, o que representa 38,5 milhões de trabalhadores informais. No trimestre móvel anterior, tinha registrado 37,8%, e, no mesmo trimestre de 2024, 38,4%.\n(https://agenciabrasil.ebc.com.br. Adaptado.)\n\nConsiderando os elementos introduzidos pela Constituição de 1934 (Texto 1) e os desafios contemporâneos do trabalho informal no Brasil (Texto 2), nota-se que",
+    "options": [
+      {
+        "id": "a",
+        "text": "o primeiro texto é um recorte da CLT (Consolidação das Leis do Trabalho), que foi introduzida no governo de Getúlio Vargas e não representa mais a dinâmica atual do trabalho."
+      },
+      {
+        "id": "b",
+        "text": "o trabalho informal enfraquece conquistas históricas da cidadania trabalhista no Brasil introduzidas pela Constituição de 1934, limitando o acesso a direitos e meios institucionais de proteção."
+      },
+      {
+        "id": "c",
+        "text": "as leis trabalhistas de 1934 foram reformadas com o passar do tempo, de modo que, hoje, entende-se que não há mais necessidade de sua existência, dado o progresso econômico brasileiro."
+      },
+      {
+        "id": "d",
+        "text": "as novas formas de trabalho do século XXI exercidas por meio de aplicativos internacionais permanecem amparando trabalhadores e trabalhadoras com direitos trabalhistas históricos."
+      },
+      {
+        "id": "e",
+        "text": "a informalidade é fruto de um processo de expansão econômica e que representa um novo momento de conquista de direitos dos trabalhadores e das trabalhadoras, livres de rotinas impostas pelos patrões."
+      }
+    ],
+    "correctOptionId": "b",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 10,
+        "url": "/question-media/oficiais/ufjf-2027-d2/p10.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2027_modulo3_dia_2.pdf",
+      "page": 10,
+      "questionNumber": 16
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2027,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/12/Pism-3-Dia-2-Saude.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/12/PISM-3-Dia-2.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 16
+    },
+    "explanation": "Gabarito: B · UFJF 2027 · Dia 2 · questão 16 (gabarito publicado pela banca antes da fase de recursos; ainda pode mudar).\n\nConceito e pré-requisitos\nA Constituição de 1934 elevou direitos trabalhistas ao texto constitucional. Eles dependem de vínculo formal, que o trabalhador informal não tem.\n\nResolução por etapas\n1. Identificar dados: Texto 1: salário mínimo, oito horas, férias, indenização. Texto 2: 37,5% de informais, 38,5 milhões de pessoas.\n2. Escolher a estratégia: Pergunte o que acontece com o primeiro texto quando o segundo é verdade.\n3. Aplicar o conceito: Sem registro, a pessoa não alcança férias, limite de jornada nem indenização: a informalidade enfraquece conquistas históricas.\n4. Justificar: O texto é da Constituição, não da CLT, que é de 1943 (A); C e E celebram a perda de direitos; os aplicativos em geral não reconhecem vínculo (D).\n5. Conferir: Alternativa B.\n\nPadrão de cobrança e pegadinha\nMarcar A por associar Vargas à CLT. A fonte do Texto 1 indica a Constituição de 1934.\n\nRevisão ativa — responda sem consultar\n1. Que ano separa a Constituição de 1934 da CLT?\n2. Que direito do Texto 1 um entregador informal não tem?\n\nTransferência — Exercício autoral: a taxa de informalidade caiu. Isso resolve o problema apontado na alternativa B?\nCritérios de resposta:\n• Não: 37,5% ainda são 38,5 milhões de pessoas.\n• A queda melhora o quadro, mas o acesso a direitos segue desigual."
+  },
+  {
+    "id": "ufjf_2027_d2_q17",
+    "topicId": "his_primeira_republica_vargas",
+    "subject": "História",
+    "chapter": "A Era Vargas: o Estado Novo",
+    "prompt": "Texto 3\nOutro ponto que foi fundamental para o desenvolvimento do lazer foi a formação de uma classe urbana, conjuntamente com o desenvolvimento tecnológico promovido pela política econômica de Vargas. Este foi um caminho trilhado para a consolidação das bases políticas e sociais do desenvolvimento do lazer brasileiro. O lazer começou, portanto, a ser delineado a partir do desenvolvimento urbano, com o surgimento de classes sociais; do tempo livre e, também, de grupos sociais que exigiam atividades de lazer. A urbanização promovida por Vargas e ao mesmo tempo seu investimento na comunicação, como forma de controle ideológico, foram os passos necessários para a consolidação do lazer como prática dos operários, classe média e burguesia ou como forma de investimento econômico, isto é, surgimento do setor privado como produtor de cultura e a cultura como objeto de alienação.\n(Marco Antonio Bettine de Almeida. “Lazer no Estado Novo e os usos do tempo livre”, 2006.)\n\nEm relação à cultura, o modo paternalista, autoritário e populista de atuação de Getúlio Vargas no contexto do Estado Novo (1937-1945) é justificado por meio",
+    "options": [
+      {
+        "id": "a",
+        "text": "da proibição de que a classe operária desenvolvesse formas de lazer associadas a seus pertencimentos culturais."
+      },
+      {
+        "id": "b",
+        "text": "do impedimento da atuação de setores privados no desenvolvimento de atividades de lazer para a classe operária."
+      },
+      {
+        "id": "c",
+        "text": "da criação de empresas estatais que possuíam o monopólio da produção artística e esportiva voltada para todos os segmentos sociais."
+      },
+      {
+        "id": "d",
+        "text": "do incentivo estatal a processos de organização comunitária para a produção de atividades de lazer autorreguladas."
+      },
+      {
+        "id": "e",
+        "text": "da formulação de políticas do lazer caracterizadas pela forte presença do Estado Brasileiro na produção cultural."
+      }
+    ],
+    "correctOptionId": "e",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 11,
+        "url": "/question-media/oficiais/ufjf-2027-d2/p11.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2027_modulo3_dia_2.pdf",
+      "page": 11,
+      "questionNumber": 17
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2027,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/12/Pism-3-Dia-2-Saude.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/12/PISM-3-Dia-2.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 17
+    },
+    "explanation": "Gabarito: E · UFJF 2027 · Dia 2 · questão 17 (gabarito publicado pela banca antes da fase de recursos; ainda pode mudar).\n\nConceito e pré-requisitos\nO Estado Novo (1937-1945) usou cultura e comunicação para formar o trabalhador que queria: rádio, DIP, censura, festas cívicas.\n\nResolução por etapas\n1. Identificar dados: O texto fala em investimento na comunicação “como forma de controle ideológico”.\n2. Escolher a estratégia: Busque a alternativa em que o Estado participa e dirige, sem proibir tudo.\n3. Aplicar o conceito: A forte presença estatal na produção cultural junta os três adjetivos: paternalista (concede), autoritário (controla) e populista (fala às massas).\n4. Justificar: O texto cita o setor privado como produtor de cultura, o que derruba B e C; não houve proibição geral do lazer operário (A) nem autonomia comunitária (D).\n5. Conferir: Alternativa E.\n\nPadrão de cobrança e pegadinha\nImaginar que controle é o mesmo que monopólio (C). O próprio texto menciona o “surgimento do setor privado como produtor de cultura”.\n\nRevisão ativa — responda sem consultar\n1. O que foi o DIP?\n2. Que trecho do texto afasta a ideia de monopólio?\n\nTransferência — Exercício autoral: como o rádio serviu a esse projeto?\nCritérios de resposta:\n• Levou a mensagem do governo a quem não lia, com a Hora do Brasil.\n• Uniu lazer, como música e futebol, à imagem de Vargas."
+  },
+  {
+    "id": "ufjf_2027_d2_q18",
+    "topicId": "his_republica_liberal_atual",
+    "subject": "História",
+    "chapter": "República Liberal (1945-1964): Democracia em Tempos de Guerra Fria",
+    "prompt": "Texto 4\nPara evitar que a Constituição fosse violada, o próprio movimento a estiolou e abriu exceção para posteriores fraturas do texto constitucional. [...] O manejo especioso das leis serviu para justificar a ruptura da legalidade constitucional ou judicializar soluções autoritárias.\n(Carlos Fico. Utopia autoritária brasileira, 2025.)\n\nTexto 5\nMas o embate extrapolou o campo legal. As ideias de rompimento institucional ganharam força nas vozes não só de Lacerda e dos militares alinhados com a ideia de intervenção. [...] Este bloco deu continuidade às suas atuações, cada vez mais radicalizadas, contra a crescente participação dos setores populares no cenário político nacional [...] O embate perdurou até abril de 1964.\n(Karla Carloni. Marechal Henrique Teixeira Lott: a opção das esquerdas, 2014.)\n\nA partir dos Textos 4 e 5, sobre o tema acerca da crise político-militar de 1955, bem como de suas implicações para a relação entre legalidade e intervenção na política brasileira, pode-se afirmar que",
+    "options": [
+      {
+        "id": "a",
+        "text": "a crise de 1955 evidencia a permanência de uma cultura política em que a ruptura da ordem constitucional pode ser mobilizada como instrumento de sua própria defesa, indicando a recorrência do intervencionismo militar como mecanismo de arbitragem das disputas políticas no Brasil."
+      },
+      {
+        "id": "b",
+        "text": "o episódio de 1955 expressa um esforço de reacomodação institucional que, embora marcado por tensões, contribuiu para o fortalecimento progressivo dos mecanismos de controle civil sobre as Forças Armadas nas décadas seguintes."
+      },
+      {
+        "id": "c",
+        "text": "a atuação militar na crise sucessória de 1955 deve ser interpretada como resultado de disputas políticas específicas daquele contexto, sem que isso implique a existência de uma tradição mais ampla de intervenção militar na política brasileira."
+      },
+      {
+        "id": "d",
+        "text": "a defesa da posse de Juscelino Kubitschek representou um momento de afirmação da legalidade constitucional que reduziu significativamente a legitimidade de soluções extralegais no interior do sistema político brasileiro."
+      },
+      {
+        "id": "e",
+        "text": "a convergência entre diferentes setores militares em 1955 expressa a formação circunstancial de alianças internas às Forças Armadas, sem implicar, contudo, a consolidação de um padrão duradouro de intervenção na política brasileira."
+      }
+    ],
+    "correctOptionId": "a",
+    "difficulty": "hard",
+    "originalPages": [
+      {
+        "page": 11,
+        "url": "/question-media/oficiais/ufjf-2027-d2/p11.webp"
+      },
+      {
+        "page": 12,
+        "url": "/question-media/oficiais/ufjf-2027-d2/p12.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2027_modulo3_dia_2.pdf",
+      "page": 11,
+      "questionNumber": 18
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2027,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/12/Pism-3-Dia-2-Saude.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/12/PISM-3-Dia-2.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 18
+    },
+    "explanation": "Gabarito: A · UFJF 2027 · Dia 2 · questão 18 (gabarito publicado pela banca antes da fase de recursos; ainda pode mudar).\n\nConceito e pré-requisitos\nEm novembro de 1955, o general Lott depôs o presidente interino para garantir a posse de JK. A Constituição foi defendida por um ato de força.\n\nResolução por etapas\n1. Identificar dados: Texto 4: o movimento “abriu exceção” para novas fraturas. Texto 5: o embate “perdurou até abril de 1964”.\n2. Escolher a estratégia: Os dois autores ligam 1955 ao que veio depois. Procure a alternativa que faz essa ligação.\n3. Aplicar o conceito: Romper a ordem para salvá-la criou precedente e manteve os militares como árbitros da política.\n4. Justificar: B e D veem fortalecimento da legalidade, contra o Texto 4; C e E negam o padrão duradouro, contra os dois.\n5. Conferir: Alternativa A.\n\nPadrão de cobrança e pegadinha\nMarcar D: a posse de JK foi mesmo garantida. A segunda parte, que o episódio enfraqueceu soluções extralegais, contradiz os textos e 1964.\n\nRevisão ativa — responda sem consultar\n1. Quem era Lott e o que ele fez em 1955?\n2. O que significa “abriu exceção”, no Texto 4?\n\nTransferência — Exercício autoral: por que o episódio é chamado de “contragolpe preventivo”?\nCritérios de resposta:\n• Foi um ato de força contra um golpe que se preparava para impedir a posse de JK.\n• O fim era legalista, mas o meio foi militar."
+  },
+  {
+    "id": "ufjf_2027_d2_q19",
+    "topicId": "his_republica_liberal_atual",
+    "subject": "História",
+    "chapter": "O Brasil Atual",
+    "prompt": "Imagem 1\n[Charge de Bira e Sergio Olivier (2015), em duas partes. À esquerda, com a data 1997, uma caricatura de Fernando Henrique Cardoso, sorridente, despeja um balde em que se lê “privatização”. À direita, com a data 2015, a lama que sai do balde cobre o logotipo e o nome da Vale do Rio Doce.]\n\nA charge relaciona as privatizações dos anos 1990 ao desastre de Brumadinho de 2015, sugerindo que decisões político-econômicas geram efeitos de longo prazo na sociedade e problematizando o papel do Estado e do mercado nesse processo.\n\nA partir dessa leitura e do debate sobre neoliberalismo, assinale a alternativa que interpreta CORRETAMENTE a imagem, ao compará-la aos governos de Fernando Henrique Cardoso (FHC) (1995-2002) e Luiz Inácio Lula da Silva (2003-2010).",
+    "options": [
+      {
+        "id": "a",
+        "text": "A crítica presente na charge perde consistência quando comparada ao governo Lula, pois a manutenção das diretrizes macroeconômicas demonstra que não houve alteração significativa no papel do Estado, sendo os dois governos expressão de um mesmo projeto econômico."
+      },
+      {
+        "id": "b",
+        "text": "A charge indica que os impactos negativos associados às privatizações foram revertidos no governo Lula, o que demonstra uma ruptura completa com o modelo neoliberal e a retomada integral do nacional-desenvolvimentismo, marcado pela substituição da lógica de mercado pelo planejamento estatal."
+      },
+      {
+        "id": "c",
+        "text": "A charge sugere que as privatizações do governo FHC, ao reduzirem a intervenção estatal em setores estratégicos, podem gerar efeitos estruturais de longo prazo; nesse contexto, o governo Lula promoveu uma inflexão ao ampliar o papel regulador e social do Estado, sem eliminar totalmente a lógica de mercado."
+      },
+      {
+        "id": "d",
+        "text": "A imagem sugere que as privatizações fortaleceram a capacidade do Estado de regular setores estratégicos, o que explica a ausência de problemas estruturais posteriores, reforçando a ideia de que o modelo neoliberal ampliou a eficiência e a estabilidade econômica do país."
+      },
+      {
+        "id": "e",
+        "text": "A associação entre políticas econômicas e efeitos de longa duração, implícita na charge, é inadequada, pois tais medidas devem ser compreendidas como respostas conjunturais, sem relação com processos estruturais ou com as mudanças observadas nos governos posteriores."
+      }
+    ],
+    "correctOptionId": "c",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 12,
+        "url": "/question-media/oficiais/ufjf-2027-d2/p12.webp"
+      },
+      {
+        "page": 13,
+        "url": "/question-media/oficiais/ufjf-2027-d2/p13.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2027_modulo3_dia_2.pdf",
+      "page": 12,
+      "questionNumber": 19
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2027,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/12/Pism-3-Dia-2-Saude.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/12/PISM-3-Dia-2.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 19
+    },
+    "explanation": "Gabarito: C · UFJF 2027 · Dia 2 · questão 19 (gabarito publicado pela banca antes da fase de recursos; ainda pode mudar).\n\nConceito e pré-requisitos\nOs governos FHC privatizaram e criaram agências reguladoras. Os governos Lula ampliaram políticas sociais e o papel do Estado, sem abandonar o mercado nem o equilíbrio fiscal.\n\nResolução por etapas\n1. Identificar dados: A charge liga 1997, ano da venda da Vale, a 2015, com lama saindo do balde da privatização.\n2. Escolher a estratégia: Procure a alternativa que aceita o efeito de longo prazo e descreve o governo Lula sem “tudo” ou “nada”.\n3. Aplicar o conceito: A C fala em inflexão com continuidade: mais regulação e política social, mantida a lógica de mercado.\n4. Justificar: A diz que nada mudou; B, que houve ruptura completa; D contradiz a charge; E nega a relação que a imagem afirma.\n5. Conferir: Alternativa C. Atenção a um erro do enunciado: o rompimento de 2015 foi o da barragem de Fundão, em Mariana. O de Brumadinho foi em janeiro de 2019.\n\nPadrão de cobrança e pegadinha\nEscolher um extremo. Em questões que comparam governos, continuidade total e ruptura total costumam ser as falsas.\n\nRevisão ativa — responda sem consultar\n1. Em que ano a Vale do Rio Doce foi privatizada?\n2. Qual a diferença entre os desastres de Mariana e Brumadinho?\n\nTransferência — Exercício autoral: cite uma continuidade e uma mudança entre os governos FHC e Lula.\nCritérios de resposta:\n• Continuidade: metas de inflação, câmbio flutuante e superávit primário.\n• Mudança: ampliação das transferências de renda e do papel dos bancos públicos."
+  },
+  {
+    "id": "ufjf_2027_d2_q20",
+    "topicId": "soc_estratificacao_desigualdade",
+    "subject": "Sociologia",
+    "chapter": "Desigualdade Racial no Brasil",
+    "prompt": "Texto 6\nA Google Cloud é uma plataforma para a chamada ‘computação em nuvens’, como um serviço com uma série de ferramentas que rodam nos servidores do Google. Entre essas ferramentas está o aplicativo Cloud Vision, uma das aplicações de inteligência artificial da plataforma que tem como principal propósito analisar imagens com base em técnicas de machine learning (aprendizagem de máquina). Ou seja, trata-se de uma ferramenta online usada para produção de análise de imagens com base em técnicas automatizadas de inteligência artificial. Em abril de 2020, o jornalista Nicolas Kayser-Bril publicou em seu perfil no Twitter uma análise que realizou, usando o aplicativo Cloud Vision, de uma imagem em que um homem negro mede a temperatura de outra pessoa com um termômetro infravermelho. Na análise, o aplicativo marcou a probabilidade de 88% da ferramenta que aparece na mão do homem ser uma arma de fogo. Já em uma imagem bastante semelhante, mas com personagens humanos de origem asiática, o aplicativo Cloud Vision destaca como mais provável (68%) que a ferramenta na imagem seja algo tecnológico, como um dispositivo eletrônico.\n(Mozart Linhares da Silva e Willian Fernandes Araújo. “Biopolítica, racismo estrutural-algorítmico e subjetividade”, 2020. Adaptado.)\n\nO texto evidencia que os processos históricos de marginalização e violência contra a população negra vêm, na contemporaneidade, assumindo novos modos de atuação, caracterizados",
+    "options": [
+      {
+        "id": "a",
+        "text": "pela produção de novos paradigmas científicos nas áreas da Genética e da Sociologia que subsidiam a tentativa de acabar com políticas públicas de ações afirmativas para pessoas negras."
+      },
+      {
+        "id": "b",
+        "text": "pelo uso das redes sociais, por parte dos movimentos negros, como mecanismos de difusão de dados estatísticos que confirmam o caráter inapropriado de políticas de reparação histórica para a população negra."
+      },
+      {
+        "id": "c",
+        "text": "pela disputa entre diversas ferramentas de Inteligência Artificial Generativa em torno da apropriação oficial das perspectivas produzidas por pesquisas situadas nos estudos críticos da branquitude."
+      },
+      {
+        "id": "d",
+        "text": "pela lógica algorítmica, que rege dispositivos computacionais de subjetivação, como um sistema que potencializa e dá materialidade à subjetividade emergente das dinâmicas do racismo estrutural."
+      },
+      {
+        "id": "e",
+        "text": "por disputas de narrativas em torno do conteúdo validado por plataformas digitais educacionais sobre o real efeito do tráfico transatlântico de pessoas escravizadas para a situação da população negra atual."
+      }
+    ],
+    "correctOptionId": "d",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 13,
+        "url": "/question-media/oficiais/ufjf-2027-d2/p13.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2027_modulo3_dia_2.pdf",
+      "page": 13,
+      "questionNumber": 20
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2027,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/12/Pism-3-Dia-2-Saude.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2026/12/PISM-3-Dia-2.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 20
+    },
+    "explanation": "Gabarito: D · UFJF 2027 · Dia 2 · questão 20 (gabarito publicado pela banca antes da fase de recursos; ainda pode mudar).\n\nConceito e pré-requisitos\nRacismo estrutural é o que se reproduz nas instituições e nos sistemas, mesmo sem intenção declarada. Um algoritmo treinado com dados enviesados repete o viés.\n\nResolução por etapas\n1. Identificar dados: O mesmo aparelho foi lido como arma na mão de um homem negro (88%) e como dispositivo eletrônico na mão de pessoas de origem asiática (68%).\n2. Escolher a estratégia: Pergunte o que produz a diferença: a imagem é quase a mesma, muda a pessoa.\n3. Aplicar o conceito: O sistema aprendeu associações entre pessoas negras e violência. A lógica algorítmica dá nova forma ao racismo estrutural.\n4. Justificar: A, B, C e E trazem temas que o texto não trata: genética, movimentos negros, disputa entre ferramentas e plataformas educacionais.\n5. Conferir: Alternativa D.\n\nPadrão de cobrança e pegadinha\nAchar que a máquina é neutra porque não tem opinião. Ela reproduz os padrões dos dados com que foi treinada.\n\nRevisão ativa — responda sem consultar\n1. O que é aprendizagem de máquina?\n2. Que comparação do texto prova o viés?\n\nTransferência — Exercício autoral: que risco esse erro traz se a ferramenta for usada por uma polícia?\nCritérios de resposta:\n• Pessoas negras seriam mais abordadas ou tratadas como ameaça por engano.\n• O erro pareceria objetivo, por vir de um sistema técnico, e seria mais difícil de contestar."
   }
 ]
