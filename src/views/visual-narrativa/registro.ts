@@ -39,6 +39,7 @@ const atuPoder = () => import('./narrativas/atuPoder');
 const atuConflitos = () => import('./narrativas/atuConflitos');
 const letOrigens = () => import('./narrativas/letOrigens');
 const letRomantica = () => import('./narrativas/letRomantica');
+const letVirada = () => import('./narrativas/letVirada');
 const recente = () => import('./narrativas/brasilRecente');
 const povos = () => import('./narrativas/povosEEstados');
 const americas = () => import('./narrativas/americas');
@@ -254,4 +255,10 @@ export const NARRATIVAS: Record<string, Cena> = {
   'summary-literatura-machado-de-assis': cena(() => letRomantica().then(m => m.machado)),
   'summary-literatura-naturalismo': cena(() => letRomantica().then(m => m.naturalismo)),
   'summary-literatura-realismo-portugues-eca-de-queiros': cena(() => letRomantica().then(m => m.eca)),
+  'summary-literatura-parnasianismo': cena(() => letVirada().then(m => m.parnasianismo)),
+  'summary-literatura-simbolismo': cena(() => letVirada().then(m => m.simbolismo)),
+  'summary-literatura-pre-modernismo': cena(() => letVirada().then(m => m.preModernismo)),
+  'summary-literatura-vanguardas-artisticas': cena(() => letVirada().then(m => m.vanguardas)),
+  'summary-literatura-fernando-pessoa': cena(() => letVirada().then(m => m.pessoa)),
+  'summary-literatura-semana-de-arte-moderna': cena(() => letVirada().then(m => m.semana22)),
 };
