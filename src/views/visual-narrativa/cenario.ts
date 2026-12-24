@@ -1,5 +1,6 @@
 import * as THREE from 'three';
 import { FEITO, KitBase, TINTA, grau, suave, type MateriaisDoKit, type Pessoa, type Trio } from './kit';
+import { KitGeo } from './geografia';
 import type { Ato, ChaoDoAto, FundoDoAto } from './tipos';
 
 /** Até aqui o chão é plano: é onde a ação acontece. Depois vêm relevo e horizonte. */
@@ -8,11 +9,11 @@ const LONGE = 34;
 /** Relevo barato e repetível; só precisa parecer terreno visto de longe. */
 const onda = (x: number, z: number) => .5 + .22 * Math.sin(x * .31 + 1.3) * Math.cos(z * .27) + .18 * Math.sin(x * .13 - z * .19 + .7) + .1 * Math.sin(x * .7 + z * .53);
 
-const SOLO: Record<Exclude<ChaoDoAto, 'mapa' | 'mar' | 'palco'>, { c: string; b: string; alto: number }> = {
+const SOLO: Record<Exclude<ChaoDoAto, 'mapa' | 'mar' | 'palco' | 'espaco'>, { c: string; b: string; alto: number }> = {
   grama: { c: '#8fa863', b: '#a9ac68', alto: 1.5 }, areia: { c: '#dcc192', b: '#cfae7c', alto: 1.6 }, neve: { c: '#eef2f4', b: '#d5dfe4', alto: 1.7 },
   lama: { c: '#75624b', b: '#5f513f', alto: .8 }, cidade: { c: '#b9ad97', b: '#a79b86', alto: .15 }, mata: { c: '#5d8050', b: '#4b6c43', alto: 1.1 }, pedra: { c: '#cfc4ac', b: '#bdb199', alto: .5 },
 };
-const FUNDO_PADRAO: Record<ChaoDoAto, FundoDoAto> = { grama: 'colinas', areia: 'dunas', neve: 'montanhas', lama: 'devastado', cidade: 'casario', mata: 'floresta', pedra: 'colinas', mar: 'mar', palco: 'gabinete', mapa: 'nada' };
+const FUNDO_PADRAO: Record<ChaoDoAto, FundoDoAto> = { grama: 'colinas', areia: 'dunas', neve: 'montanhas', lama: 'devastado', cidade: 'casario', mata: 'floresta', pedra: 'colinas', mar: 'mar', palco: 'gabinete', mapa: 'nada', espaco: 'nada' };
 const SALAS: Partial<Record<FundoDoAto, { parede: string; friso: string; rodape: string; piso: [string, string]; janela: string }>> = {
   gabinete: { parede: '#8a6a4c', friso: '#6d4d33', rodape: '#543a27', piso: ['#a87b50', '#96693f'], janela: '#f3deaa' },
   palacio: { parede: '#d8c6a0', friso: '#c79a45', rodape: '#a88a5a', piso: ['#e6dac1', '#a9977b'], janela: '#f7ecc8' },
@@ -22,7 +23,7 @@ const SALAS: Partial<Record<FundoDoAto, { parede: string; friso: string; rodape:
   pedra: { parede: '#8b7f6c', friso: '#6f6453', rodape: '#5b5144', piso: ['#97896f', '#85785f'], janela: '#f0b765' },
 };
 
-export class Kit extends KitBase {
+export class Kit extends KitGeo {
   /** Trechos do horizonte. O palco esconde o que ficar entre a câmera e a cena. */
   readonly setores: { grupo: THREE.Object3D; angulo: number }[] = [];
   constructor(mat: MateriaisDoKit, semente = 7) { super(mat, semente); }
@@ -41,6 +42,8 @@ export class Kit extends KitBase {
   ambientar(ato: Ato) {
     const fundo = ato.fundo ?? FUNDO_PADRAO[ato.chao];
     if (ato.chao === 'mapa') { this.mesaDeMapas(); return this; }
+    // Sem chão: estrelas em volta toda, porque a câmera também olha para baixo.
+    if (ato.chao === 'espaco') { for (let i = 0; i < 520; i++) { const v = this.sorte(-1, 1), a = this.sorte(0, 6.283), k = Math.sqrt(1 - v * v) * 58; this.luzinha(i % 7 ? '#dfe8ff' : '#ffe2b4', [Math.cos(a) * k, v * 58, Math.sin(a) * k], .05 + this.sorte() ** 4 * .14); } return this; }
     if (SALAS[fundo]) { this.sala(fundo); return this; }
     if (ato.chao === 'mar') this.agua([0, -.05, 0], LONGE * 2, LONGE * 2, true);
     else this.terreno(SOLO[ato.chao === 'palco' ? 'pedra' : ato.chao], ato.chao, ato.limpo);

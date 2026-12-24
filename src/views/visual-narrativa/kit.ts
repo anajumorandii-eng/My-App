@@ -112,7 +112,8 @@ class Lote {
     const funda = madeira && g.type === 'BoxGeometry' && par.depth * ez > par.width * ex;
     for (let i = 0; i < p.length; i += 9) {
       _u.set(p[i + 3] - p[i], p[i + 4] - p[i + 1], p[i + 5] - p[i + 2]); _v.set(p[i + 6] - p[i], p[i + 7] - p[i + 1], p[i + 8] - p[i + 2]); _n.crossVectors(_u, _v).normalize();
-      const chato = Math.abs(_n.y) > .96 || NO_CHAO.has(feito);
+      // Terra num barranco em pé: projetada de cima, a foto esticava em listras de madeira.
+      const chato = Math.abs(_n.y) > (NO_CHAO.has(feito) ? .3 : .96);
       if (chato) { _u.set(1, 0, 0); _v.set(0, 0, 1); } else { _u.crossVectors(CIMA, _n).normalize(); _v.crossVectors(_n, _u); }
       for (let k = 0; k < 9; k += 3) {
         const x = p[i + k] * ex, y = p[i + k + 1] * ey, z = p[i + k + 2] * ez, u = x * _u.x + y * _u.y + z * _u.z + solto, v = x * _v.x + y * _v.y + z * _v.z + solto;
@@ -186,6 +187,7 @@ export class KitBase {
     return this;
   }
   private feito: number | null = null;
+  protected get feitoAtual() { return this.feito ?? 0; }
   /** Tudo o que `fn` desenha é feito desse material, seja qual for a cor. */
   com(material: keyof typeof FEITO, fn: () => void) { const antes = this.feito; this.feito = FEITO[material]; try { fn(); } finally { this.feito = antes; } return this; }
   /** No horizonte as peças são simples; o detalhe fino fica para perto da câmera. */
@@ -202,7 +204,7 @@ export class KitBase {
     return this;
   }
 
-  protected por(geo: THREE.BufferGeometry, hex: string, pos: Trio, rot: Trio = [0, 0, 0], esc: Trio = [1, 1, 1], lote: Lote = this.solido) {
+  por(geo: THREE.BufferGeometry, hex: string, pos: Trio, rot: Trio = [0, 0, 0], esc: Trio = [1, 1, 1], lote: Lote = this.solido) {
     _m.compose(_p.set(...pos), _q.setFromEuler(_e.set(...rot)), _s.set(...esc)).premultiply(this.topo);
     lote.add(geo, _m, hex, lote === this.solido ? this.sorte(-.025, .025) : 0, this.balanco, undefined, this.feito ?? PELA_COR.get(hex) ?? 0);
     return this;

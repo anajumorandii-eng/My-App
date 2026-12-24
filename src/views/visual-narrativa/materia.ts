@@ -157,6 +157,7 @@ export function comOndas(m: THREE.MeshStandardMaterial, tempo: { value: number }
 const ceus = new Map<LuzDoAto, Promise<{ foto: THREE.Texture; reflexo: THREE.Texture } | null>>();
 /** Foto do céu e a luz que sai dela. O chão do reflexo leva a cor da sombra do ato. */
 export function carregarCeu(luz: LuzDoAto, renderer: THREE.WebGLRenderer, chao: string) {
+  if (luz === 'espaco') return Promise.resolve(null);
   let p = ceus.get(luz);
   if (!p) {
     p = (async () => {

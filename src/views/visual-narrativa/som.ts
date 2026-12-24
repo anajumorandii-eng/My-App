@@ -9,7 +9,7 @@ import type { Ato, SomDoAto } from './tipos';
  */
 export function sonsDoAto(a: Ato): readonly SomDoAto[] {
   if (a.som) return a.som;
-  if (a.chao === 'mapa' || a.chao === 'palco') return ['vento'];
+  if (a.chao === 'mapa' || a.chao === 'espaco' || a.chao === 'palco') return ['vento'];
   const s: SomDoAto[] = a.luz === 'guerra' ? ['artilharia', 'fogo'] : a.luz === 'noite' ? ['grilos', 'vento'] : a.chao === 'mar' ? ['mar'] : a.chao === 'mata' ? ['mata'] : a.chao === 'cidade' ? ['multidao'] : ['vento'];
   if (a.luz === 'dia' && a.chao !== 'neve' && a.chao !== 'areia') s.push('passaros');
   return s;
