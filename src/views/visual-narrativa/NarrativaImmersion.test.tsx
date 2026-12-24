@@ -38,3 +38,21 @@ it('desmonta o palco ao sair do capítulo', () => {
   render(<NarrativaImmersion narrativa={guerraFria} />).unmount();
   expect(destruir).toHaveBeenCalledOnce();
 });
+
+it('recolher o texto deixa a cena livre e mantém o título', () => {
+  render(<NarrativaImmersion narrativa={guerraFria} />);
+  const texto = () => document.querySelector('.nv-texto');
+  expect(texto()).toBeTruthy(); fireEvent.click(screen.getByRole('button', { name: 'Recolher o texto' }));
+  expect(texto()).toBeNull(); expect(document.querySelector('.nv-cabeca h2')).toBeTruthy();
+  fireEvent.click(screen.getByRole('button', { name: 'Abrir o texto' })); expect(texto()).toBeTruthy();
+});
+
+it('Esc fecha o menu antes de sair da tela inteira', () => {
+  render(<NarrativaImmersion narrativa={guerraFria} />);
+  fireEvent.click(screen.getByRole('button', { name: 'Entrar na cena em tela inteira' }));
+  fireEvent.click(screen.getByRole('button', { name: 'Mais opções da cena' }));
+  fireEvent.keyDown(document, { key: 'Escape' });
+  expect(screen.queryByRole('group', { name: 'Opções da cena' })).toBeNull(); expect(screen.getByRole('button', { name: 'Sair da tela inteira' })).toBeTruthy();
+  fireEvent.keyDown(document, { key: 'Escape' });
+  expect(screen.getByRole('button', { name: 'Entrar na cena em tela inteira' })).toBeTruthy();
+});

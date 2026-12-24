@@ -41,3 +41,6 @@ export const CEU: Record<TemaDaNarrativa, Record<LuzDoAto, Ceu>> = {
     espaco: { alto: '#04060f', baixo: '#080d1d', tinge: '#0a1020', sol: '#fff4e0', forcaSol: 3.2, ambiente: '#7d8fb8', sombra: '#10131f', forcaAmbiente: .55, estrelas: true },
   },
 };
+
+/** Cor em que o texto se dissolve: a sombra da própria luz do ato. Todas dão 5:1 ou mais com o texto claro. */
+export const VEU: Record<LuzDoAto, string> = { dia: '#5a5140', tarde: '#7d4f2d', noite: '#18223a', guerra: '#4a3c31', inverno: '#47535f', espaco: '#0c1428' };

@@ -41,6 +41,9 @@ const ACESO: Record<Ato['luz'], number> = { dia: .3, tarde: .75, noite: 1.7, gue
 /** Lâmpada e janela dentro de casa, copa na mata: o pôr do sol chega coado, e puro tingia tudo de laranja. */
 const BRANCO = new THREE.Color('#fff3e4');
 const emSala = (a: Ato) => a.chao !== 'mapa' && ehSala(a);
+/** A cor do ar em cada luz. Mapa, espaço e aula ficam de fora: ali a cor é informação. */
+const AR: Record<Ato['luz'], string> = { dia: '#ffe6bd', tarde: '#ffd9a6', noite: '#6d83ad', guerra: '#cdb79c', inverno: '#dfe6ec', espaco: '#ffffff' };
+const UNE = (a: Ato) => a.chao === 'mapa' || a.chao === 'espaco' ? 0 : emSala(a) ? .55 : a.luz === 'noite' || a.luz === 'dia' ? .72 : 1;
 const lerpHex = (a: string, b: string, u: number) => new THREE.Color(a).lerp(new THREE.Color(b), u);
 
 /**
@@ -100,6 +103,7 @@ export function criarPalco(raiz: HTMLElement, narrativa: Narrativa, rotulos: HTM
   const fotos = new Map<number, FotoDoCeu>();
   const pedirCeu = (i: number) => { const ato = narrativa.atos[i]; if (!ato || fotos.has(i)) return; void carregarCeu(ato.luz, paisagemDo(ato), renderer, CEU.caderno[ato.luz].sombra).then(c => { if (!c || !vivo) return; fotos.set(i, c); ceuPintado = ''; pedir(); }); };
   void carregarTramas().then(() => { if (vivo) pedir(); });
+  const corDoAr = new THREE.Color(), arDoAto = (i: number) => { corDoAr.set(AR[narrativa.atos[i].luz]); if (tema === 'noite') corDoAr.multiplyScalar(.4); return corDoAr; };
   function pintarCeu(u: number) {
     const a = ceuDe(anterior), b = ceuDe(atual), chave = `${tema}${anterior}${atual}${u.toFixed(2)}`; if (chave === ceuPintado) return; ceuPintado = chave;
     const fa = fotos.get(anterior), fb = fotos.get(atual), baixo = lerpHex(a.baixo, b.baixo, u), forca = THREE.MathUtils.lerp(a.forcaAmbiente, b.forcaAmbiente, u);
@@ -165,7 +169,7 @@ export function criarPalco(raiz: HTMLElement, narrativa: Narrativa, rotulos: HTM
     const luzEm = origem(cenaDe), foco = montados.get(cenaDe)?.foco;
     sol.target.position.copy(luzEm); sol.position.set(luzEm.x - 9, 15, luzEm.z + 9);
     if (foco) { quente.position.set(...foco.em).add(luzEm); quente.color.set(foco.cor); quente.intensity = foco.forca * (tema === 'noite' ? 1.7 : .8) * (parado ? 1 : 1 + .12 * Math.sin(tempo * 11)); } else quente.intensity = 0;
-    horizonte.hCentro.value.set(luzEm.x, luzEm.z); renderer.shadowMap.needsUpdate = true; imagem.desenhar(cena, camera, { foco: pos.distanceTo(alvo), dentro: emSala(narrativa.atos[cenaDe]), tempo });
+    horizonte.hCentro.value.set(luzEm.x, luzEm.z); renderer.shadowMap.needsUpdate = true; imagem.desenhar(cena, camera, { foco: pos.distanceTo(alvo), dentro: emSala(narrativa.atos[cenaDe]), tempo, ar: arDoAto(cenaDe), une: UNE(narrativa.atos[cenaDe]) });
     aliviar(d, anda);
     posicionarRotulos(parado ? 1 : suave((voo - .85) / .15));
     const assentando = voo < 1 || Math.abs(giroAlvo - giro) + Math.abs(inclinaAlvo - inclina) + Math.abs(zoomAlvo - zoom) > .002 || agora - mexeu < 3200;
@@ -177,8 +181,8 @@ export function criarPalco(raiz: HTMLElement, narrativa: Narrativa, rotulos: HTM
     largura = raiz.clientWidth; altura = raiz.clientHeight; if (!largura || !altura) return;
     renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2, 1700 / largura) * folga); renderer.setSize(largura, altura, false); tela.style.width = '100%'; tela.style.height = '100%'; { const p = renderer.getPixelRatio(); imagem.medir(largura * p, altura * p); }
     camera.aspect = largura / altura;
-    // A cena desce um pouco no quadro: o título ocupa o alto e cobria os prédios. Em tela inteira sobe, porque a legenda ocupa a base.
-    const legenda = raiz.parentElement?.hasAttribute('data-dentro') ? largura < 760 ? .17 : .03 : -.075; camera.setViewOffset(largura, altura, 0, altura * legenda, largura, altura); camera.updateProjectionMatrix(); pedir();
+    // O texto mora no canto de baixo, à esquerda: a cena vai para a direita e, em tela estreita, para cima.
+    const estreita = largura < 760; camera.setViewOffset(largura, altura, estreita ? 0 : -largura * .13, altura * (estreita ? .19 : .02), largura, altura); camera.updateProjectionMatrix(); pedir();
   }
   const tamanho = new ResizeObserver(medir); tamanho.observe(raiz);
   const janela = typeof IntersectionObserver === 'undefined' ? null : new IntersectionObserver(([e]) => { visivel = e.isIntersecting; ultimo = 0; pedir(); }); janela?.observe(raiz);

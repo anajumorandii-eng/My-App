@@ -65,6 +65,13 @@ casas também, quero todos os detalhes".
 - **Escala de gente:** 1 unidade vale cerca de 2,7 m. Porta, janela, andar e
   veículo seguem essa medida, com telha, caixilho, sacada, roda e degrau
   desenhados um a um.
+- **Texto na cena:** título e narração ficam no canto inferior esquerdo, dissolvidos
+  na cor de sombra da luz do ato (`VEU`, em `tinta.ts`), e podem ser recolhidos.
+  Câmera, tema, voz e som ambiente ficam no menu "⋯". A referência foi
+  enviada pela Ana Júlia em dezembro de 2026.
+- **Uma luz só:** a passada final (`imagem.ts`) põe ar entre a câmera e o fundo
+  e aproxima as cores da luz do ato. Mapa e espaço ficam fora, porque ali a cor
+  é informação.
 - **Entrar na cena:** botão que leva a narrativa à tela inteira, com a narração
   como legenda. Sai pelo mesmo botão ou por Esc. Onde o navegador não oferece
   tela inteira (iPhone), a cena ocupa a janela.

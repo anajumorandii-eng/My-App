@@ -732,13 +732,30 @@ export class KitBase {
     const dx = b[0] - a[0], dz = b[1] - a[1], l = Math.hypot(dx, dz), r = Math.atan2(-dz, dx);
     return this.em([(a[0] + b[0]) / 2, 0, (a[1] + b[1]) / 2], () => { this.bloco(c, [0, 0, 0], [l, h, esp]); const n = Math.floor(l / .3); for (let i = 0; i < n; i++) this.bloco(c, [(i - (n - 1) / 2) * l / n, h, 0], [.15, .14, esp]); }, r);
   }
-  castelo([x, y, z]: Trio, esc = 1, c: string = TINTA.pedra, teto: string = '#7f3a36') {
+  /** Torreão de pedra com muralha ameada. Só ganha cone de telha quem pedir: na Alta Idade Média ele não existia. */
+  castelo([x, y, z]: Trio, esc = 1, c: string = TINTA.pedra, teto?: string) {
     return this.em([x, y, z], () => {
-      const s = 1.3; for (const [i, j] of [[-1, -1], [1, -1], [1, 1], [-1, 1]]) this.torre([i * s, 0, j * s], 1.8, .36, c, teto);
-      this.muralha([-s, -s], [s, -s], 1.1, c); this.muralha([-s, -s], [-s, s], 1.1, c); this.muralha([s, -s], [s, s], 1.1, c); this.muralha([-s, s], [-.3, s], 1.1, c); this.muralha([.3, s], [s, s], 1.1, c);
-      this.bloco(c, [0, .8, s], [.64, .5, .3]); this.bloco('#5a3c26', [0, 0, s], [.54, .8, .1]); this.bloco(c, [0, 0, -.25], [1.1, 2.3, 1]); this.telhado(teto, [0, 2.3, -.25], 1.25, .6, 1.15); this.haste([0, 2.8, -.25], [TINTA.vinho], .8);
+      const s = 1.35, claro = '#cfc4ad', vao = '#1f1914';
+      for (const [i, j] of [[-1, -1], [1, -1], [1, 1], [-1, 1]]) this.torre([i * s, 0, j * s], 1.55, .34, c, teto);
+      for (const [a, b] of [[[-s, -s], [s, -s]], [[-s, -s], [-s, s]], [[s, -s], [s, s]], [[-s, s], [-.36, s]], [[.36, s], [s, s]]] as const) this.muralha(a, b, 1.05, c, .24);
+      this.com('pedra', () => {
+        // Portão: duas torretas, arco de aduelas e passadiço.
+        for (const q of [-1, 1]) { this.bloco(c, [q * .42, 0, s + .06], [.26, 1.42, .4]); this.bloco(claro, [q * .42, 0, s + .06], [.3, .08, .44]); for (const k of [-.07, .07]) this.bloco(c, [q * .42 + k, 1.42, s + .22], [.09, .12, .07]); }
+        this.bloco(c, [0, .82, s + .04], [.6, .42, .3]); for (const k of [-.18, 0, .18]) this.bloco(c, [k, 1.24, s + .16], [.1, .11, .07]);
+        for (let i = 0; i < 9; i++) { const a = Math.PI * (i + .5) / 9; this.bloco(claro, [Math.cos(a) * .3, .56 + Math.sin(a) * .3 - .045, s + .2], [.075, .09, .05], [0, 0, a]); }
+        // Torreão: pé alargado, contrafortes, cordões e ameias.
+        this.bloco(c, [0, 0, -.3], [1.36, .16, 1.26]); this.bloco(c, [0, .16, -.3], [1.2, 2.24, 1.1]); for (const q of [.98, 1.72, 2.32]) this.bloco(claro, [0, q, -.3], [1.25, .045, 1.15]);
+        for (const a of [-1, 0, 1]) for (const b of [-1, 1]) { this.bloco(c, [a * .54, .1, -.3 + b * .56], [.15, 2.1, .09]); if (a) this.bloco(c, [a * .61, .1, -.3 + b * .46], [.09, 2.1, .15]); }
+        for (let i = 0; i < 6; i++) for (const b of [-1, 1]) { const q = -.53 + i * .212; this.bloco(c, [q, 2.4, -.3 + b * .52], [.12, .17, .09]); this.bloco(c, [b * .57, 2.4, -.3 + q * .92], [.09, .17, .11]); }
+        for (const [q, h] of [[-.27, 1.2], [.27, 1.2], [-.27, 1.9], [.27, 1.9]]) { this.bloco(claro, [q, h - .03, .262], [.17, .33, .03]); this.cilindro(claro, [q, h + .285, .262], .085, .03, .085, 14, [Math.PI / 2, 0, 0]); }
+      });
+      this.com('liso', () => { for (const [q, h] of [[-.27, 1.2], [.27, 1.2], [-.27, 1.9], [.27, 1.9]]) { this.bloco(vao, [q, h, .28], [.09, .26, .012]); this.cilindro(vao, [q, h + .25, .28], .045, .02, .045, 12, [Math.PI / 2, 0, 0]); } this.bloco(vao, [0, 0, s + .02], [.56, .6, .3]); this.cilindro(vao, [0, .42, s + .02], .27, .32, .27, 24, [Math.PI / 2, 0, 0]); });
+      // Folhas do portão abertas, com ferragem.
+      for (const q of [-1, 1]) this.em([q * .27, 0, s + .22], () => { this.com('madeira', () => { for (let i = 0; i < 4; i++) this.bloco(i % 2 ? '#5f432d' : '#6b4b33', [0, .02, .035 + i * .068], [.03, .62, .062]); }); this.com('metal', () => { for (const h of [.14, .46]) this.bloco('#2b2a29', [-q * .018, h, .14], [.008, .03, .27]); }); }, q * .35);
+      this.haste([0, 2.4, -.3], [TINTA.vinho], .85, .5);
     }, 0, esc);
   }
+
   igreja([x, y, z]: Trio, esc = 1, o: { cor?: string; rot?: number; gotica?: boolean } = {}) {
     const c = o.cor ?? TINTA.branco, teto = o.gotica ? '#5b5f69' : TINTA.telha; if (this.escala * esc > .6) { const k = Math.max(1, 1.45 / (this.escala * esc)); x -= Math.sin(o.rot ?? 0) * 1.3 * esc * (k - 1); z -= Math.cos(o.rot ?? 0) * 1.3 * esc * (k - 1); esc *= k; }
     return this.em([x, y, z], () => {

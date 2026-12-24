@@ -14,7 +14,7 @@ export const PASTA = '/visual-assets/narrativas/';
 /** Do 0 ao 16, o número é o andar da trama; daí em diante não há foto. */
 export const FEITO = { liso: 0, telha: 1, pedra: 2, madeira: 3, palha: 4, folha: 5, reboco: 6, pano: 7, calcada: 8, relva: 9, tijolo: 10, areia: 11, terra: 12, neve: 13, rocha: 14, casca: 15, marmore: 16, metal: 17, pele: 18, vidro: 19, pintura: 20 } as const;
 /** Lado da foto em unidades da cena (uma pessoa mede .62). */
-export const LADO_DA_TRAMA = [.8, .95, .8, .62, .9, .7, 1.5, .1, 1.15, 1.3, .55, 1.7, 1.5, 2.4, 1.3, .5, 1, 1, 1, 1, 1];
+export const LADO_DA_TRAMA = [.8, .95, 1.25, .62, .9, .7, 1.5, .1, 1.15, 1.3, .55, 1.7, 1.5, 2.4, 1.3, .5, 1, 1, 1, 1, 1];
 export const NO_CHAO = new Set<number>([FEITO.relva, FEITO.areia, FEITO.terra, FEITO.neve, FEITO.calcada]);
 
 const camada1 = (r: number, g: number, b: number) => { const t = new THREE.DataArrayTexture(new Uint8Array([r, g, b, 255]), 1, 1, 1); t.needsUpdate = true; return t; };
@@ -65,6 +65,8 @@ export function comTrama(m: THREE.MeshStandardMaterial, tempo: { value: number }
           nvF = mix(nvF, texture(uTramas, vec3(u, nvA)).rgb, .3 + .35 * k); nvF *= .94 + .12 * nvR(vLugar.xz * .35);
         }
         nvF = pow(nvF, vec3(2.2)) * 2.6; nvF = mix(vec3(dot(nvF, vec3(.3, .55, .15))), nvF, .7);
+        // Cantaria: a foto tem junta funda demais para a escala das torres, e de longe virava escama.
+        if (nvFeito == 2.) { nvF = mix(vec3(.94), nvF, .55); float a = nvR(vTela * .7), b = nvR(vec2(vTela.x * 5., vTela.y * .6)); nvF *= (.84 + .26 * a) * mix(1., .82, smoothstep(.6, .95, b)); }
         if (nvFeito < 16.5) diffuseColor.rgb *= nvF;
         if (nvFeito == 7.) { float a = nvR(vTela * .55), b = nvR(vec2(vTela.x * 1.9, vTela.y * .22)); diffuseColor.rgb *= (.74 + .42 * a) * (.8 + .34 * b); }
         if (nvFeito == 6. && vEmPe > .7) {
@@ -81,13 +83,13 @@ export function comTrama(m: THREE.MeshStandardMaterial, tempo: { value: number }
       .replace('#include <normal_fragment_maps>', `#include <normal_fragment_maps>
         if (nvFeito > .5 && nvFeito < 16.5) { vec3 a = dFdx(-vViewPosition), b = dFdy(-vViewPosition); vec2 c = dFdx(vTela), d = dFdy(vTela); vec3 q1 = cross(b, normal), q0 = cross(normal, a);
           vec3 T = q1 * c.x + q0 * d.x, B = q1 * c.y + q0 * d.y; float e = max(dot(T, T), dot(B, B));
-          if (e > 1e-14) { vec2 r = nvRelevo.xy * 2. - 1.; normal = normalize(normal + (T * r.x + B * r.y) * inversesqrt(e) * 1.1); } }`)
+          if (e > 1e-14) { vec2 r = nvRelevo.xy * 2. - 1.; normal = normalize(normal + (T * r.x + B * r.y) * inversesqrt(e) * (nvFeito == 2. ? .5 : 1.1)); } }`)
       .replace('#include <fog_fragment>', `{ float k = smoothstep(fogNear, fogFar, vFogDepth); 
         // O chão modelado se desfaz no chão fotografado.
         if (nvFeito > 7.5 && nvFeito < 13.5 && vEmPe < .5 && vLugar.y < 1.4) k = max(k, smoothstep(15., 27., length(vLugar.xz - hCentro)));
         if (k > .001) gl_FragColor.rgb = mix(gl_FragColor.rgb, hCeu(normalize(vLugar - cameraPosition)), k); }`);
   };
-  m.customProgramCacheKey = () => 'nv-trama-5';
+  m.customProgramCacheKey = () => 'nv-trama-6';
   return m;
 }
 
