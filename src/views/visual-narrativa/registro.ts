@@ -41,6 +41,8 @@ const letOrigens = () => import('./narrativas/letOrigens');
 const letRomantica = () => import('./narrativas/letRomantica');
 const letVirada = () => import('./narrativas/letVirada');
 const letModerna = () => import('./narrativas/letModerna');
+const letMeio = () => import('./narrativas/letMeio');
+const letHoje = () => import('./narrativas/letHoje');
 const recente = () => import('./narrativas/brasilRecente');
 const povos = () => import('./narrativas/povosEEstados');
 const americas = () => import('./narrativas/americas');
@@ -268,4 +270,15 @@ export const NARRATIVAS: Record<string, Cena> = {
   'summary-literatura-segunda-geracao-modernista-poesia': cena(() => letModerna().then(m => m.poesia30)),
   'summary-literatura-carlos-drummond-de-andrade': cena(() => letModerna().then(m => m.drummond)),
   'summary-literatura-joao-cabral-de-melo-neto': cena(() => letModerna().then(m => m.joaoCabral)),
+  'summary-literatura-poesia-concreta': cena(() => letMeio().then(m => m.concreta)),
+  'summary-literatura-clarice-lispector': cena(() => letMeio().then(m => m.clarice)),
+  'summary-literatura-guimaraes-rosa': cena(() => letMeio().then(m => m.guimaraes)),
+  'summary-literatura-poesia-brasileira-1960-1980': cena(() => letMeio().then(m => m.poesia60)),
+  'summary-literatura-prosa-brasileira-1960-1980': cena(() => letMeio().then(m => m.prosa60)),
+  'summary-literatura-literatura-lusofona-contemporanea': cena(() => letHoje().then(m => m.lusofona)),
+  'summary-literatura-poesia-brasileira-contemporanea': cena(() => letHoje().then(m => m.poesiaHoje)),
+  'summary-literatura-prosa-brasileira-contemporanea': cena(() => letHoje().then(m => m.prosaHoje)),
+  'summary-literatura-artes-plasticas-brasileiras': cena(() => letHoje().then(m => m.artesPlasticas)),
+  'summary-literatura-teatro-brasileiro': cena(() => letHoje().then(m => m.teatroBr)),
+  'summary-literatura-cancioneiro-popular-brasileiro': cena(() => letHoje().then(m => m.cancioneiro)),
 };
