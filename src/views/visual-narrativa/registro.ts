@@ -54,6 +54,9 @@ const redColet = () => import('./narrativas/redColet');
 const redEixos = () => import('./narrativas/redEixos');
 const redPoder = () => import('./narrativas/redPoder');
 const redArgA = () => import('./narrativas/redArgA');
+const redArgB = () => import('./narrativas/redArgB');
+const redFim = () => import('./narrativas/redFim');
+const redLingua = () => import('./narrativas/redLingua');
 const recente = () => import('./narrativas/brasilRecente');
 const povos = () => import('./narrativas/povosEEstados');
 const americas = () => import('./narrativas/americas');
@@ -368,4 +371,24 @@ export const NARRATIVAS: Record<string, Cena> = {
   'summary-redacao-argumentacao-e-coerencia-externa': cena(() => redArgA().then(m => m.externa)),
   'summary-redacao-recursos-argumentativos-dados-numericos-e-exemplos': cena(() => redArgA().then(m => m.dados)),
   'summary-redacao-recursos-argumentativos-vozes-prestigiadas': cena(() => redArgA().then(m => m.vozes)),
+  'summary-redacao-ressalvando-o-ponto-de-vista-contrario': cena(() => redArgB().then(m => m.ressalva)),
+  'summary-redacao-refutando-o-ponto-contrario': cena(() => redArgB().then(m => m.refuta)),
+  'summary-redacao-recursos-argumentativos-interdiscursividade-e-intertextualidade': cena(() => redArgB().then(m => m.intertexto)),
+  'summary-redacao-recursos-argumentativos-temas-de-redacao-ja-analisados': cena(() => redArgB().then(m => m.temasFeitos)),
+  'summary-redacao-recursos-argumentativos-fatos-da-atualidade': cena(() => redArgB().then(m => m.atualidade)),
+  'summary-redacao-recursos-argumentativos-multiplos-dominios-do-saber': cena(() => redArgB().then(m => m.dominios)),
+  'summary-redacao-conclusao-por-sintese-ou-retomada-da-tese': cena(() => redFim().then(m => m.sintese)),
+  'summary-redacao-conclusao-sumarizacao-focalizacao-e-expressividade': cena(() => redFim().then(m => m.sumariza)),
+  'summary-redacao-proposta-de-intervencao-atores-sociais-e-cidadania': cena(() => redFim().then(m => m.atores)),
+  'summary-redacao-proposta-de-intervencao-viabilizacao-e-inovacao': cena(() => redFim().then(m => m.viavel)),
+  'summary-redacao-proposta-de-intervencao-coerencia-argumentativa': cena(() => redFim().then(m => m.coerente)),
+  'summary-redacao-proposta-de-intervencao-respeito-aos-direitos-humanos': cena(() => redFim().then(m => m.dignidade)),
+  'summary-redacao-recursos-de-coesao-referencial-no-texto-dissertativo': cena(() => redLingua().then(m => m.referencial)),
+  'summary-redacao-recursos-de-coesao-sequencial-no-texto-dissertativo': cena(() => redLingua().then(m => m.sequencial)),
+  'summary-redacao-coesao-no-texto-dissertativo-analise-de-problemas': cena(() => redLingua().then(m => m.problemas)),
+  'summary-redacao-recursos-linguisticos-norma-clareza-e-expressividade': cena(() => redLingua().then(m => m.linguisticos)),
+  'summary-redacao-os-direitos-humanos-de-1-geracao-direitos-individuais': cena(() => redLingua().then(m => m.primeira)),
+  'summary-redacao-os-direitos-humanos-de-2-e-3-geracao-direitos-sociais-coletivos-e-difusos': cena(() => redLingua().then(m => m.segundaTerceira)),
+  'summary-redacao-redacoes-nota-1000-trunfos-a-inspirar': cena(() => redLingua().then(m => m.nota1000)),
+  'summary-redacao-redacoes-na-midia-como-aprimorar': cena(() => redLingua().then(m => m.naMidia)),
 };
