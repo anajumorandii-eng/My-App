@@ -45,6 +45,10 @@ const letMeio = () => import('./narrativas/letMeio');
 const letHoje = () => import('./narrativas/letHoje');
 const entTexto = () => import('./narrativas/entTexto');
 const entLeitura = () => import('./narrativas/entLeitura');
+const graBase = () => import('./narrativas/graBase');
+const graFrase = () => import('./narrativas/graFrase');
+const graPonto = () => import('./narrativas/graPonto');
+const graOracao = () => import('./narrativas/graOracao');
 const recente = () => import('./narrativas/brasilRecente');
 const povos = () => import('./narrativas/povosEEstados');
 const americas = () => import('./narrativas/americas');
@@ -295,4 +299,30 @@ export const NARRATIVAS: Record<string, Cena> = {
   'summary-entendimento-de-texto-modelos-de-leitura-e-distorcoes-interpretativas': cena(() => entLeitura().then(m => m.modelos)),
   'summary-entendimento-de-texto-leitura-de-textos-comicos': cena(() => entLeitura().then(m => m.comicos)),
   'summary-entendimento-de-texto-tecnologias-digitais-da-informacao-e-comunicacao-tdic-impactos-sociais': cena(() => entLeitura().then(m => m.tdic)),
+  'summary-gramatica-lingua-um-sistema-complexo': cena(() => graBase().then(m => m.lingua)),
+  'summary-gramatica-variacao-linguistica': cena(() => graBase().then(m => m.variacao)),
+  'summary-gramatica-substantivo-os-nomes-e-a-visao-do-enunciador': cena(() => graBase().then(m => m.substantivo)),
+  'summary-gramatica-tipos-de-texto-explorando-elementos-concretos-e-conceitos-abstratos': cena(() => graBase().then(m => m.tiposTexto)),
+  'summary-gramatica-artigo-numeral-e-adjetivo-no-sintagma-nominal': cena(() => graBase().then(m => m.sintagma)),
+  'summary-gramatica-pronomes': cena(() => graBase().then(m => m.pronomes)),
+  'summary-gramatica-verbo': cena(() => graFrase().then(m => m.verbo)),
+  'summary-gramatica-adverbio-e-locucoes-adverbiais-circunstanciadores': cena(() => graFrase().then(m => m.adverbio)),
+  'summary-gramatica-verbo-e-sintaxe-da-oracao': cena(() => graFrase().then(m => m.sintaxeVerbo)),
+  'summary-gramatica-concordancia': cena(() => graFrase().then(m => m.concordancia)),
+  'summary-gramatica-significados-implicitos': cena(() => graFrase().then(m => m.implicitos)),
+  'summary-gramatica-tipos-de-discurso': cena(() => graFrase().then(m => m.discursos)),
+  'summary-gramatica-pontuacao-i-principios-para-o-uso-da-virgula': cena(() => graPonto().then(m => m.pontuacaoI)),
+  'summary-gramatica-pontuacao-ii-virgula-entre-oracoes-e-outros-sinais-de-pontuacao': cena(() => graPonto().then(m => m.pontuacaoII)),
+  'summary-gramatica-o-lexico-em-contexto-variadas-possibilidades-semanticas': cena(() => graPonto().then(m => m.lexico)),
+  'summary-gramatica-ambiguidade-duplicidade-no-lexico-e-na-sintaxe': cena(() => graPonto().then(m => m.ambiguidade)),
+  'summary-gramatica-mecanismo-de-regencia': cena(() => graPonto().then(m => m.regencia)),
+  'summary-gramatica-crase': cena(() => graPonto().then(m => m.crase)),
+  'summary-gramatica-processos-de-formacao-de-palavras': cena(() => graPonto().then(m => m.formacao)),
+  'summary-gramatica-funcoes-sintaticas-nominais-e-vocativo': cena(() => graOracao().then(m => m.funcoesNominais)),
+  'summary-gramatica-tipos-de-sujeito': cena(() => graOracao().then(m => m.sujeito)),
+  'summary-gramatica-vozes-verbais': cena(() => graOracao().then(m => m.vozes)),
+  'summary-gramatica-oracoes-substantivas': cena(() => graOracao().then(m => m.substantivas)),
+  'summary-gramatica-oracoes-adjetivas': cena(() => graOracao().then(m => m.adjetivas)),
+  'summary-gramatica-oracoes-adverbiais': cena(() => graOracao().then(m => m.adverbiais)),
+  'summary-gramatica-oracoes-coordenadas': cena(() => graOracao().then(m => m.coordenadas)),
 };

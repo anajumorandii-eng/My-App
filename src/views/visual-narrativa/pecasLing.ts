@@ -40,3 +40,18 @@ export const porta = (k: Kit, x: number, z: number, o: { c?: string; rot?: numbe
 export const praca = (k: Kit, z = -1.1) => { k.arvore([-3.3, 0, z], 1.6); k.arvore([3.4, 0, z - .2], 1.7); k.com('pedra', () => { k.cilindro('#c8c0ae', [0, 0, z - .5], 1.05, .22, .98, 36); k.cilindro('#c8c0ae', [0, .22, z - .5], .16, .5, .1, 18); k.cilindro('#c8c0ae', [0, .7, z - .5], .12, .1, .42, 26); }); k.agua([0, .2, z - .5], 1.7, 1.7, false, '#5aa0b0'); for (const s of [-1, 1]) k.bancos(1, [s * 2, z + .1], 1.1); for (let i = 0; i < 9; i++) k.moita([-3.7 + i * .92, 0, z - 1.5], .34, undefined, ['#e85a6a', '#f0c040', '#e8e0f0'][i % 3]); };
 /** Gente comum de hoje, com ajustes por cima. */
 export const eu = (i: number, mais: Partial<Pessoa> = {}): Partial<Pessoa> => ({ ...hoje(i), esc: 1.55, ...mais });
+/** Ponte de arcos sobre a água, vista de frente. */
+export const ponte = (k: Kit, x: number, z: number, w = 2, c = '#b8a888') => k.em([x, 0, z], () => {
+  const n = Math.max(2, Math.round(w / .7)), v = w / n;
+  k.com('pedra', () => { k.bloco(c, [0, .55, 0], [w + .2, .14, .62]); for (const s of [-1, 1]) k.bloco(c, [0, .69, s * .28], [w + .2, .14, .07]); for (let i = 0; i <= n; i++) k.bloco(c, [-w / 2 + i * v, 0, 0], [.16, .56, .58]); for (let i = 0; i < n; i++) for (const s of [-1, 1]) k.anel(c, [-w / 2 + (i + .5) * v, .24, s * .24], v * .42, .06, [0, 0, 0], Math.PI); });
+});
+/** Ônibus urbano, com a frente para +x. */
+export const onibus = (k: Kit, c = '#3f7a9a', esc = 1) => k.em([0, 0, 0], () => {
+  k.com('metal', () => { k.bloco(c, [0, .2, 0], [2.1, .82, .72]); k.bloco('#f0ece0', [0, .98, 0], [2.04, .07, .68]); k.bloco('#2a2e34', [0, .16, 0], [2.12, .08, .74]); });
+  for (const s of [-1, 1]) { for (let i = 0; i < 5; i++) k.bloco('#bfe0ea', [-.8 + i * .36, .6, s * .362], [.29, .3, .012]); k.bloco('#d8eef4', [.93, .28, s * .362], [.18, .66, .012]); for (const a of [-.68, .62]) { k.cilindro('#1c1c1e', [a, .07, s * .3], .17, .12, .17, 26, [Math.PI / 2, 0, 0]); k.cilindro('#a8b0b6', [a, .07, s * .32], .08, .12, .08, 18, [Math.PI / 2, 0, 0]); } }
+  k.bloco('#bfe0ea', [1.052, .52, 0], [.012, .42, .6]); for (const s of [-.24, .24]) k.luzinha('#fff0b0', [1.06, .32, s], .045);
+}, 0, esc);
+/** Ímã em ferradura; as pontas apontam para baixo (rot 0) ou para o lado, conforme o giro. */
+export const ima = (k: Kit, p: Trio, r = .3, giro = 0) => k.em(p, () => k.com('metal', () => { k.anel('#c83a30', [0, 0, 0], r, r * .24, [0, 0, giro], Math.PI); const c = Math.cos(giro), s = Math.sin(giro); for (const l of [-1, 1]) { const a: Trio = [l * r * c, l * r * s, 0]; k.viga('#c83a30', a, [a[0] + s * r * .5, a[1] - c * r * .5, 0], r * .24, 16); k.viga('#dfe4e6', [a[0] + s * r * .5, a[1] - c * r * .5, 0], [a[0] + s * r * .85, a[1] - c * r * .85, 0], r * .25, 16); } }));
+/** Vírgula recortada em madeira pintada, em pé; `e` é a altura aproximada. */
+export const virgula = (k: Kit, p: Trio, e = 1, c = '#a83a30') => k.em(p, () => k.com('pintura', () => k.chapa(c, [[-.16, .02], [.02, .1], [.16, .24], [.25, .42], [.27, .6], [.21, .76], [.08, .85], [-.08, .85], [-.21, .75], [-.25, .6], [-.2, .46], [-.08, .38], [.04, .37], [.02, .26], [-.06, .14]], [0, 0, 0], 0, .16)), 0, e);
