@@ -47,6 +47,7 @@ const entTexto = () => import('./narrativas/entTexto');
 const entLeitura = () => import('./narrativas/entLeitura');
 const graBase = () => import('./narrativas/graBase');
 const graFrase = () => import('./narrativas/graFrase');
+const graPonto = () => import('./narrativas/graPonto');
 const recente = () => import('./narrativas/brasilRecente');
 const povos = () => import('./narrativas/povosEEstados');
 const americas = () => import('./narrativas/americas');
@@ -309,4 +310,11 @@ export const NARRATIVAS: Record<string, Cena> = {
   'summary-gramatica-concordancia': cena(() => graFrase().then(m => m.concordancia)),
   'summary-gramatica-significados-implicitos': cena(() => graFrase().then(m => m.implicitos)),
   'summary-gramatica-tipos-de-discurso': cena(() => graFrase().then(m => m.discursos)),
+  'summary-gramatica-pontuacao-i-principios-para-o-uso-da-virgula': cena(() => graPonto().then(m => m.pontuacaoI)),
+  'summary-gramatica-pontuacao-ii-virgula-entre-oracoes-e-outros-sinais-de-pontuacao': cena(() => graPonto().then(m => m.pontuacaoII)),
+  'summary-gramatica-o-lexico-em-contexto-variadas-possibilidades-semanticas': cena(() => graPonto().then(m => m.lexico)),
+  'summary-gramatica-ambiguidade-duplicidade-no-lexico-e-na-sintaxe': cena(() => graPonto().then(m => m.ambiguidade)),
+  'summary-gramatica-mecanismo-de-regencia': cena(() => graPonto().then(m => m.regencia)),
+  'summary-gramatica-crase': cena(() => graPonto().then(m => m.crase)),
+  'summary-gramatica-processos-de-formacao-de-palavras': cena(() => graPonto().then(m => m.formacao)),
 };
