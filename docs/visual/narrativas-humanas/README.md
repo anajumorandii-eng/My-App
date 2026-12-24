@@ -109,7 +109,11 @@ Sociologia: 27 de 27 (`socBase`, `socTrabalho` e `socMetodo`; peças comuns em
 `pecasSoc.ts`: sala de aula, celular, moto de entrega, posto de trabalho e
 fórum). Atualidades: os 14 que faltavam (`atuPoder` e `atuConflitos`; peças em
 `pecasMundo.ts`, com `noMapa` para o rótulo cair no ponto do mapa); os outros 8
-seguem nas cenas de `visual-immersive`. A lista por ID está em
+seguem nas cenas de `visual-immersive`. Linguagens: Literatura, 37 de 37
+(`letOrigens`, `letRomantica`, `letVirada`, `letModerna`, `letMeio` e
+`letHoje`; peças em `pecasLet.ts`: tela pintada, palco, bonde, violão, máquina
+de escrever e trajes por século). As frases entre aspas dos atos são os
+exemplos autorais do resumo; nenhum verso protegido é transcrito. A lista por ID está em
 `src/views/visual-narrativa/registro.ts`. Prontos: o piloto (O Mundo Grego,
 Primeira Guerra Mundial e Guerra Fria), os seis capítulos do Brasil Colônia e
 da Independência, os quatro do Império, os três da Primeira República, os três

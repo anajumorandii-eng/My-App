@@ -37,6 +37,12 @@ const socTrabalho = () => import('./narrativas/socTrabalho');
 const socMetodo = () => import('./narrativas/socMetodo');
 const atuPoder = () => import('./narrativas/atuPoder');
 const atuConflitos = () => import('./narrativas/atuConflitos');
+const letOrigens = () => import('./narrativas/letOrigens');
+const letRomantica = () => import('./narrativas/letRomantica');
+const letVirada = () => import('./narrativas/letVirada');
+const letModerna = () => import('./narrativas/letModerna');
+const letMeio = () => import('./narrativas/letMeio');
+const letHoje = () => import('./narrativas/letHoje');
 const recente = () => import('./narrativas/brasilRecente');
 const povos = () => import('./narrativas/povosEEstados');
 const americas = () => import('./narrativas/americas');
@@ -238,4 +244,41 @@ export const NARRATIVAS: Record<string, Cena> = {
   'atu-ira': cena(() => atuConflitos().then(m => m.ira)),
   'atu-libano-iemen': cena(() => atuConflitos().then(m => m.libanoIemen)),
   'atu-palestina-israel': cena(() => atuConflitos().then(m => m.palestinaIsrael)),
+  'summary-literatura-a-arte-e-suas-linguagens': cena(() => letOrigens().then(m => m.arteELinguagens)),
+  'summary-literatura-texto-literario-x-texto-nao-literario': cena(() => letOrigens().then(m => m.literarioENao)),
+  'summary-literatura-trovadorismo-e-humanismo': cena(() => letOrigens().then(m => m.trovadorismo)),
+  'summary-literatura-renascimento-e-camoes': cena(() => letOrigens().then(m => m.camoes)),
+  'summary-literatura-brasil-primeiros-registros': cena(() => letOrigens().then(m => m.primeirosRegistros)),
+  'summary-literatura-a-estetica-barroca': cena(() => letOrigens().then(m => m.barroco)),
+  'summary-literatura-a-estetica-neoclassica': cena(() => letOrigens().then(m => m.neoclassico)),
+  'summary-literatura-a-estetica-romantica-poesia': cena(() => letRomantica().then(m => m.romanticaPoesia)),
+  'summary-literatura-elementos-da-narrativa': cena(() => letRomantica().then(m => m.elementosNarrativa)),
+  'summary-literatura-a-estetica-romantica-prosa': cena(() => letRomantica().then(m => m.romanticaProsa)),
+  'summary-literatura-a-estetica-realista': cena(() => letRomantica().then(m => m.realista)),
+  'summary-literatura-machado-de-assis': cena(() => letRomantica().then(m => m.machado)),
+  'summary-literatura-naturalismo': cena(() => letRomantica().then(m => m.naturalismo)),
+  'summary-literatura-realismo-portugues-eca-de-queiros': cena(() => letRomantica().then(m => m.eca)),
+  'summary-literatura-parnasianismo': cena(() => letVirada().then(m => m.parnasianismo)),
+  'summary-literatura-simbolismo': cena(() => letVirada().then(m => m.simbolismo)),
+  'summary-literatura-pre-modernismo': cena(() => letVirada().then(m => m.preModernismo)),
+  'summary-literatura-vanguardas-artisticas': cena(() => letVirada().then(m => m.vanguardas)),
+  'summary-literatura-fernando-pessoa': cena(() => letVirada().then(m => m.pessoa)),
+  'summary-literatura-semana-de-arte-moderna': cena(() => letVirada().then(m => m.semana22)),
+  'summary-literatura-modernismo-no-brasil-primeira-geracao': cena(() => letModerna().then(m => m.primeiraGeracao)),
+  'summary-literatura-segunda-geracao-modernista-prosa': cena(() => letModerna().then(m => m.prosa30)),
+  'summary-literatura-graciliano-ramos': cena(() => letModerna().then(m => m.graciliano)),
+  'summary-literatura-segunda-geracao-modernista-poesia': cena(() => letModerna().then(m => m.poesia30)),
+  'summary-literatura-carlos-drummond-de-andrade': cena(() => letModerna().then(m => m.drummond)),
+  'summary-literatura-joao-cabral-de-melo-neto': cena(() => letModerna().then(m => m.joaoCabral)),
+  'summary-literatura-poesia-concreta': cena(() => letMeio().then(m => m.concreta)),
+  'summary-literatura-clarice-lispector': cena(() => letMeio().then(m => m.clarice)),
+  'summary-literatura-guimaraes-rosa': cena(() => letMeio().then(m => m.guimaraes)),
+  'summary-literatura-poesia-brasileira-1960-1980': cena(() => letMeio().then(m => m.poesia60)),
+  'summary-literatura-prosa-brasileira-1960-1980': cena(() => letMeio().then(m => m.prosa60)),
+  'summary-literatura-literatura-lusofona-contemporanea': cena(() => letHoje().then(m => m.lusofona)),
+  'summary-literatura-poesia-brasileira-contemporanea': cena(() => letHoje().then(m => m.poesiaHoje)),
+  'summary-literatura-prosa-brasileira-contemporanea': cena(() => letHoje().then(m => m.prosaHoje)),
+  'summary-literatura-artes-plasticas-brasileiras': cena(() => letHoje().then(m => m.artesPlasticas)),
+  'summary-literatura-teatro-brasileiro': cena(() => letHoje().then(m => m.teatroBr)),
+  'summary-literatura-cancioneiro-popular-brasileiro': cena(() => letHoje().then(m => m.cancioneiro)),
 };
