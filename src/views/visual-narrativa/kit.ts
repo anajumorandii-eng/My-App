@@ -582,7 +582,7 @@ export class KitBase {
         case 'mitra': this.cone('#f1e6cd', [0, h - .03, 0], .11, .26, 14); this.bloco(TINTA.ouro, [0, h, .085], [.02, .12, .01], [-.3, 0, 0]); break;
         case 'quepe': this.cilindro(calca, [0, h - .02, 0], .1, .07, .122, 18); this.cilindro(TINTA.preto, [0, h - .02, 0], .102, .02, .104, 18); this.bloco(TINTA.preto, [0, h - .025, .11], [.13, .01, .07], [.25, 0, 0]); break;
         case 'boina': this.esfera(calca, [.02, h + .01, 0], .118, [1.05, .4, 1.05], 2); break;
-        case 'capuz': this.esfera(roupa, [0, h - .075, -.022], .125, [1, 1.12, 1], 2); this.esfera('#1d1512', [0, h - .085, .02], .108, [.85, .95, 1], 1); break;
+        case 'capuz': this.com('pano', () => { this.por(new THREE.SphereGeometry(.122, 20, 14, Math.PI / 2 + .62, Math.PI * 2 - 1.24), roupa, [0, h - .06, -.014], [-.1, 0, 0], [1, 1.12, 1.06]); this.cilindro(roupa, [0, h - .235, -.012], .135, .1, .085, 16); }); this.esfera('#1d1512', [0, h - .06, -.036], .112, [1, 1.08, .74], 2); break;
         case 'cocar': for (let i = -5; i <= 5; i++) this.viga(['#c23b2c', '#e8b83e', '#2f7d5b'][Math.abs(i) % 3], [Math.sin(i * .3) * .085, h - .03, -.03], [Math.sin(i * .3) * .26, h + Math.cos(i * .3) * .22, -.07], .021, 5, .007); this.cilindro('#c23b2c', [0, h - .04, 0], .104, .03, .104, 18); break;
         case 'tricornio': this.cilindro(TINTA.preto, [0, h - .015, 0], .13, .045, .19, 3); this.esfera(TINTA.preto, [0, h, 0], .1, [1, .7, 1], 2); break;
         case 'lenco': {
@@ -590,6 +590,8 @@ export class KitBase {
           const c = ['#b98a5a', '#e6dcc6', '#6a7a86', '#8c5a5a', '#5f6f5a', '#a88f9a', '#3f4650'][Math.floor(quem * 6.99)];
           this.com('pano', () => {
             this.por(new THREE.SphereGeometry(.108, 20, 14, Math.PI / 2 + .72, Math.PI * 2 - 1.44), c, [0, h - .052, -.012], [-.12, 0, 0], [1, 1.08, 1.04]);
+            // O avesso da casca não é desenhado: sem este fundo, de frente só sobravam as duas beiradas, como chifres.
+            this.esfera(c, [0, h - .05, -.034], .104, [1, 1.08, .74], 2);
             this.cilindro(c, [0, h - .235, -.012], .135, .1, .08, 16); this.anel(c, [0, h - .15, .004], .078, .026, [Math.PI / 2 + .16, 0, 0]);
           });
           break;

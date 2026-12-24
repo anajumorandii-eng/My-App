@@ -38,6 +38,7 @@ const socMetodo = () => import('./narrativas/socMetodo');
 const atuPoder = () => import('./narrativas/atuPoder');
 const atuConflitos = () => import('./narrativas/atuConflitos');
 const letOrigens = () => import('./narrativas/letOrigens');
+const letRomantica = () => import('./narrativas/letRomantica');
 const recente = () => import('./narrativas/brasilRecente');
 const povos = () => import('./narrativas/povosEEstados');
 const americas = () => import('./narrativas/americas');
@@ -246,4 +247,11 @@ export const NARRATIVAS: Record<string, Cena> = {
   'summary-literatura-brasil-primeiros-registros': cena(() => letOrigens().then(m => m.primeirosRegistros)),
   'summary-literatura-a-estetica-barroca': cena(() => letOrigens().then(m => m.barroco)),
   'summary-literatura-a-estetica-neoclassica': cena(() => letOrigens().then(m => m.neoclassico)),
+  'summary-literatura-a-estetica-romantica-poesia': cena(() => letRomantica().then(m => m.romanticaPoesia)),
+  'summary-literatura-elementos-da-narrativa': cena(() => letRomantica().then(m => m.elementosNarrativa)),
+  'summary-literatura-a-estetica-romantica-prosa': cena(() => letRomantica().then(m => m.romanticaProsa)),
+  'summary-literatura-a-estetica-realista': cena(() => letRomantica().then(m => m.realista)),
+  'summary-literatura-machado-de-assis': cena(() => letRomantica().then(m => m.machado)),
+  'summary-literatura-naturalismo': cena(() => letRomantica().then(m => m.naturalismo)),
+  'summary-literatura-realismo-portugues-eca-de-queiros': cena(() => letRomantica().then(m => m.eca)),
 };
