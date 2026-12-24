@@ -2,16 +2,14 @@
   "schema_version": 1,
   "repository": "anajumorandii-eng/My-App",
   "branch": "main",
-  "source_commit": "09b392a0d4ebcc6e82652986cf178dbed1f616ca",
-  "generated_at_utc": "2026-12-24T19:04:51Z",
+  "source_commit": "a9a03fe57c7c7e2586cb33a07f4a92b1261ba925",
+  "generated_at_utc": "2026-12-24T19:22:59Z",
   "changed_files": [
     "docs/visual/narrativas-humanas/README.md",
-    "src/views/visual-narrativa/narrativas/redBase.ts",
-    "src/views/visual-narrativa/narrativas/redColet.ts",
-    "src/views/visual-narrativa/pecasRed.ts",
-    "src/views/visual-narrativa/registro.ts",
-    "src/views/visual-narrativa/tinta.ts",
-    "src/views/visual-narrativa/tipos.ts"
+    "src/views/visual-narrativa/narrativas/redArgA.ts",
+    "src/views/visual-narrativa/narrativas/redEixos.ts",
+    "src/views/visual-narrativa/narrativas/redPoder.ts",
+    "src/views/visual-narrativa/registro.ts"
   ],
   "next_session": {
     "mode": "delta-only",
