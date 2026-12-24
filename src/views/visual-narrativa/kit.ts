@@ -540,7 +540,8 @@ export class KitBase {
     const perna = o.montado ? 'montado' : o.sentada ? 'sentado' : o.andando ? 'passo' : 'parado', alto = o.braco === 'alto' || o.mao === 'cartaz' || o.mao === 'tocha' || o.mao === 'cruz' || o.mao === 'bandeira';
     const segura = o.mao !== undefined && o.mao !== 'mala' && o.mao !== 'saco', traje = o.sentada || o.montado ? 'calca' : o.tunica ? 'tunica' : o.saia ? 'saia' : 'calca';
     const braco = perna === 'montado' ? (alto ? 'alto' : 'frente') : perna === 'sentado' ? 'frente' : alto && perna !== 'passo' ? 'alto' : segura || (o.braco !== 'baixo' && quem > .8) ? 'frente' : 'baixo';
-    const escura = pele === '#5e3b28' || pele === '#8a5a3c', rosto = o.saia ? 'm' : escura ? 'a' : 'h', simples = this.longe || this.turma || this.topo.elements[14] < -2.6 || this.inteiros++ > 26, corpo = molde(`${traje}-${braco}-${perna}`, simples);
+    const escura = pele === '#5e3b28' || pele === '#8a5a3c', rosto = o.saia ? 'm' : escura ? 'a' : 'h', simples = this.longe || this.turma || this.topo.elements[14] < -2.6 || this.inteiros++ > 26, // Não há molde de saia nem de túnica em passo: sem o molde parado no lugar, quem marchava de saia era só cabeça e mãos.
+      corpo = molde(`${traje}-${braco}-${perna}`, simples) ?? molde(`${traje}-${braco}-parado`, simples);
     const fio = rosto === 'm' ? (quem > .72 ? 'longo' : 'preso') : o.cabelo === 'longo' ? 'longo' : rosto === 'a' ? 'crespo' : quem > .84 ? 'ralo' : 'curto';
     const nua = roupa === pele && !estatua, H = .62;
     const tom = (parte: number) => {
@@ -584,7 +585,15 @@ export class KitBase {
         case 'capuz': this.esfera(roupa, [0, h - .075, -.022], .125, [1, 1.12, 1], 2); this.esfera('#1d1512', [0, h - .085, .02], .108, [.85, .95, 1], 1); break;
         case 'cocar': for (let i = -5; i <= 5; i++) this.viga(['#c23b2c', '#e8b83e', '#2f7d5b'][Math.abs(i) % 3], [Math.sin(i * .3) * .085, h - .03, -.03], [Math.sin(i * .3) * .26, h + Math.cos(i * .3) * .22, -.07], .021, 5, .007); this.cilindro('#c23b2c', [0, h - .04, 0], .104, .03, .104, 18); break;
         case 'tricornio': this.cilindro(TINTA.preto, [0, h - .015, 0], .13, .045, .19, 3); this.esfera(TINTA.preto, [0, h, 0], .1, [1, .7, 1], 2); break;
-        case 'lenco': this.esfera(o.corMao ?? '#c9893f', [0, h - .055, -.018], .112, [1, 1, 1], 2); break;
+        case 'lenco': {
+          // O lenço era uma esfera laranja inteira: cobria o rosto e lia como bola. Aqui ele abre na frente, envolve o pescoço e varia de cor.
+          const c = ['#b98a5a', '#e6dcc6', '#6a7a86', '#8c5a5a', '#5f6f5a', '#a88f9a', '#3f4650'][Math.floor(quem * 6.99)];
+          this.com('pano', () => {
+            this.por(new THREE.SphereGeometry(.108, 20, 14, Math.PI / 2 + .72, Math.PI * 2 - 1.44), c, [0, h - .052, -.012], [-.12, 0, 0], [1, 1.08, 1.04]);
+            this.cilindro(c, [0, h - .235, -.012], .135, .1, .08, 16); this.anel(c, [0, h - .15, .004], .078, .026, [Math.PI / 2 + .16, 0, 0]);
+          });
+          break;
+        }
       } }, 0, .5);
       switch (o.mao) {
         case 'lanca': this.viga(TINTA.madeira, [m[0], 0, m[2]], [m[0], 1.02, m[2]], .014); this.cone(TINTA.aco, [m[0], 1, m[2]], .035, .13, 4); break;

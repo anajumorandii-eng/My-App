@@ -4,7 +4,7 @@ import { readFileSync } from 'node:fs';
 import * as THREE from 'three';
 import { interactiveSummaries } from '../../data/interactiveSummaries';
 import curriculo from '../../data/deepSummaryContent.json';
-import { usarGente } from './gente';
+import { molde, usarGente } from './gente';
 import { montarAto } from './palco';
 import { ACENTO, CASCA, type TemaDaNarrativa } from './tinta';
 import { NARRATIVAS } from './registro';
@@ -59,4 +59,12 @@ describe.each(todas.map(n => [n.id, n] as const))('%s', (_id, n) => {
       }
     }
   });
+});
+
+// Marchar de saia ou túnica pedia um molde que não existe, e a figura saía só com cabeça e mãos.
+it('tem corpo para cada roupa, braço e perna que uma cena pode pedir', () => {
+  const faltam: string[] = [];
+  for (const simples of [true, false]) for (const traje of ['calca', 'saia', 'tunica']) for (const braco of ['baixo', 'frente', 'alto'])
+    for (const perna of braco === 'alto' ? ['parado'] : ['parado', 'passo']) if (!molde(`${traje}-${braco}-${perna}`, simples) && !molde(`${traje}-${braco}-parado`, simples)) faltam.push(`${traje}-${braco}-${perna}`);
+  expect(faltam).toEqual([]);
 });

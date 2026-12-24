@@ -20,6 +20,9 @@ const geoAguas = () => import('./narrativas/geoAguas');
 const geoBiomas = () => import('./narrativas/geoBiomas');
 const geoGente = () => import('./narrativas/geoGente');
 const geoEnergia = () => import('./narrativas/geoEnergia');
+const geoRedes = () => import('./narrativas/geoRedes');
+const geoOriente = () => import('./narrativas/geoOriente');
+const geoOrdem = () => import('./narrativas/geoOrdem');
 const recente = () => import('./narrativas/brasilRecente');
 const povos = () => import('./narrativas/povosEEstados');
 const americas = () => import('./narrativas/americas');
@@ -112,4 +115,15 @@ export const NARRATIVAS: Record<string, Cena> = {
   'summary-geografia-energia-eletrica-no-mundo': cena(() => geoEnergia().then(m => m.energiaMundo)),
   'summary-geografia-matriz-energetica': cena(() => geoEnergia().then(m => m.matriz)),
   'summary-geografia-desafios-ambientais-do-seculo-xxi': cena(() => geoEnergia().then(m => m.desafios)),
+  'summary-geografia-as-redes-de-transportes': cena(() => geoRedes().then(m => m.transportes)),
+  'summary-geografia-geografia-das-redes-mundiais': cena(() => geoRedes().then(m => m.redesMundiais)),
+  'summary-geografia-blocos-economicos': cena(() => geoRedes().then(m => m.blocos)),
+  'summary-geografia-conflitos-no-mundo-arabe': cena(() => geoOriente().then(m => m.mundoArabe)),
+  'summary-geografia-geografia-do-oriente-medio': cena(() => geoOriente().then(m => m.orienteMedio)),
+  'summary-geografia-questao-palestina': cena(() => geoOriente().then(m => m.palestina)),
+  'summary-geografia-terrorismo-internacional': cena(() => geoOriente().then(m => m.terrorismo)),
+  'summary-geografia-do-mundo-bipolar-ao-multipolar': cena(() => geoOrdem().then(m => m.bipolar)),
+  'summary-geografia-gedeconomia-mundial': cena(() => geoOrdem().then(m => m.geoeconomia)),
+  'summary-geografia-unilateralismo-e-multilateralismo': cena(() => geoOrdem().then(m => m.unimulti)),
+  'summary-geografia-uniao-europeia': cena(() => geoOrdem().then(m => m.uniaoEuropeia)),
 };
