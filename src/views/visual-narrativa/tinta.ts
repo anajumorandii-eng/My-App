@@ -11,7 +11,7 @@ export const ACENTO: Record<Materia, Record<TemaDaNarrativa, string>> = {
   sociologia: { noite: '#efc27a', caderno: '#80500f' },
   atualidades: { noite: '#f5868a', caderno: '#a3321c' },
   literatura: { noite: '#eba4c4', caderno: '#8a2d58' },
-  entendimento: { noite: '#9fd8cf', caderno: '#1f6a64' },
+  entendimento: { noite: '#9fd8cf', caderno: '#1f6a64' }, gramatica: { noite: '#e8b98a', caderno: '#8a4a1e' },
 };
 export const CASCA = {
   noite: { bg: '#14110f', painel: '#1e1a17', tinta: '#f6eee2', suave: '#c3b6a6', sobre: '#1d120d', linha: '#f6eee226' },
