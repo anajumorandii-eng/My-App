@@ -117,7 +117,9 @@ exemplos autorais do resumo; nenhum verso protegido é transcrito. Entendimento
 de Texto, 12 de 12 (`entTexto` e `entLeitura`; peças em `pecasLing.ts`: a frase
 em placas sobre trilho, o fio que liga palavras e o balão de fala, feitas para
 servir também a Gramática, Redação e Inglês). Gramática, 26 de 26 (`graBase`,
-`graFrase`, `graPonto` e `graOracao`). A lista por ID está em
+`graFrase`, `graPonto` e `graOracao`). Redação, 16 de 58 (`redBase` e `redColet`;
+peças em `pecasRed.ts`: folha de prova, alvo do recorte, colunas das competências
+e mesa de correção). A lista por ID está em
 `src/views/visual-narrativa/registro.ts`. Prontos: o piloto (O Mundo Grego,
 Primeira Guerra Mundial e Guerra Fria), os seis capítulos do Brasil Colônia e
 da Independência, os quatro do Império, os três da Primeira República, os três
