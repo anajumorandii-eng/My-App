@@ -621,7 +621,7 @@ export class KitBase {
   }
 
   // ---- Construções
-  casa([x, y, z]: Trio, o: { rot?: number; esc?: number; parede?: string; teto?: string; luz?: boolean; w?: number; h?: number } = {}) {
+  casa([x, y, z]: Trio, o: { rot?: number; esc?: number; parede?: string; teto?: string; luz?: boolean; w?: number; h?: number; /** Antes do vidro plano barato: vão aberto com verga, sem veneziana nem chaminé. */ rustica?: boolean } = {}) {
     return this.em([x, y, z], () => {
       const e = this.escala, real = e > .6, pa = o.parede ?? TINTA.reboco, te = o.teto ?? TINTA.telha;
       // Pé-direito e porta no tamanho das pessoas (.62). Antes a porta batia na cintura delas.
@@ -634,18 +634,20 @@ export class KitBase {
       const b = .12 / e; this.telhado(te, [0, h - b * rh / (d / 2) + .012 / e, meio], w + .2 / e, rh * (1 + b / (d / 2)) + .015 / e, d + b * 2);
       const px = this.longe ? 0 : (Math.floor(this.sorte(0, 2.99)) - 1) * w * .27, folha = TINTAS_DA_JANELA[Math.floor(this.sorte(0, TINTAS_DA_JANELA.length - .01))];
       if (this.longe) { this.bloco('#4d3524', [0, 0, fr], [pw, ph, .02]); for (const q of [-1, 1]) { if (o.luz) this.janela([q * w * .3, jy, fr], jw, jh); else this.com('vidro', () => this.bloco('#2a363c', [q * w * .3, jy, fr], [jw, jh, .02])); } return; }
-      this.porta([px, 0, fr], pw, ph, folha);
+      const vao = (p: Trio, vw: number, vh: number, giro = 0) => this.em(p, () => { this.com('liso', () => this.bloco('#1d1612', [0, 0, 0], [vw, vh, .012 / e])); this.com('madeira', () => { this.bloco('#6a4a34', [0, vh, .008 / e], [vw * 1.45, .05 / e, .05 / e]); for (const q of [-1, 1]) this.bloco('#7a5a40', [q * vw * .52, 0, .006 / e], [.025 / e, vh, .035 / e]); }); }, giro);
+      if (o.rustica) { vao([px, 0, fr], pw, ph); this.com('pano', () => this.bloco('#a8845a', [px - pw * .28, .05 / e, fr + .02 / e], [pw * .42, ph - .07 / e, .012 / e])); } else this.porta([px, 0, fr], pw, ph, folha);
       const vaos = [-.32, 0, .32].map(q => q * w).filter(q => Math.abs(q - px) > (pw + jw * 2) / 2 + .02 / e); const n = vaos.length > 1 && w * e < 1.5 && px === 0 ? vaos : vaos.slice(0, 2);
-      for (const q of n) this.caixilho([q, jy, fr], jw, jh, { luz: o.luz, folhas: folha });
-      this.caixilho([-w / 2, jy, meio], jw, jh, { luz: o.luz, giro: -Math.PI / 2 }); this.caixilho([w / 2, jy, meio], jw, jh, { luz: o.luz, giro: Math.PI / 2 }); this.caixilho([0, jy, fr - d], jw, jh, { giro: Math.PI });
+      if (o.rustica) { for (const q of n) vao([q, jy + jh * .2, fr], jw * .75, jh * .62); for (const q of [-1, 1]) vao([q * w / 2, jy + jh * .2, meio], jw * .75, jh * .62, q * Math.PI / 2); }
+      else for (const q of n) this.caixilho([q, jy, fr], jw, jh, { luz: o.luz, folhas: folha });
+      if (!o.rustica) { this.caixilho([-w / 2, jy, meio], jw, jh, { luz: o.luz, giro: -Math.PI / 2 }); this.caixilho([w / 2, jy, meio], jw, jh, { luz: o.luz, giro: Math.PI / 2 }); this.caixilho([0, jy, fr - d], jw, jh, { giro: Math.PI }); }
       this.com('madeira', () => {
         // Cunhais, frechal e as pontas dos caibros sob o beiral.
         for (const q of [-1, 1]) for (const zz of [fr, fr - d]) this.bloco('#7a5f47', [q * (w / 2 - .012 / e), .07 / e, zz], [.05 / e, h - .07 / e, .03 / e]);
         for (const zz of [fr, fr - d]) this.bloco('#6a4a34', [0, h - .05 / e, zz], [w + .02 / e, .05 / e, .035 / e]);
         const nc = Math.max(4, Math.round(w * e / .17)), an = Math.atan2(rh, d / 2); for (let i = 0; i < nc; i++) for (const q of [-1, 1]) this.bloco('#5a4030', [-w / 2 + (i + .5) * w / nc, h - .042 / e, meio + q * (d / 2 + b * .42)], [.028 / e, .03 / e, b * 1.05], [q * an, 0, 0]);
       });
-      const cy = h + rh * .35; this.com('tijolo', () => { this.bloco('#8a5a48', [w * .28, cy, meio - d * .18], [.16 / e, rh * .85 + .1 / e, .16 / e]); this.bloco('#7a4e3e', [w * .28, cy + rh * .85 + .1 / e, meio - d * .18], [.2 / e, .035 / e, .2 / e]); }); this.com('telha', () => this.cilindro('#8f5640', [w * .28, cy + rh * .85 + .13 / e, meio - d * .18], .045 / e, .07 / e, .035 / e, 10));
-      for (const q of n) if (this.sorte() > .5) { const y0 = jy - .1 / e, z0 = fr + .07 / e; this.com('madeira', () => this.bloco('#7a5a40', [q, y0, z0], [jw * 1.05, .055 / e, .07 / e])); this.planta(SAMAMBAIAS, [q, y0 + .03 / e, z0 + .01 / e], .11 / e); for (let i = 0; i < 7; i++) this.esfera(['#c94f45', '#e8c04e', '#efe6f2'][i % 3], [q + (i / 6 - .5) * jw, y0 + (.08 + (i % 3) * .016) / e, z0 + .025 / e], .011 / e, [1, 1, 1], 0); }
+      const cy = h + rh * .35; if (!o.rustica) { this.com('tijolo', () => { this.bloco('#8a5a48', [w * .28, cy, meio - d * .18], [.16 / e, rh * .85 + .1 / e, .16 / e]); this.bloco('#7a4e3e', [w * .28, cy + rh * .85 + .1 / e, meio - d * .18], [.2 / e, .035 / e, .2 / e]); }); this.com('telha', () => this.cilindro('#8f5640', [w * .28, cy + rh * .85 + .13 / e, meio - d * .18], .045 / e, .07 / e, .035 / e, 10)); }
+      for (const q of n) if (!o.rustica && this.sorte() > .5) { const y0 = jy - .1 / e, z0 = fr + .07 / e; this.com('madeira', () => this.bloco('#7a5a40', [q, y0, z0], [jw * 1.05, .055 / e, .07 / e])); this.planta(SAMAMBAIAS, [q, y0 + .03 / e, z0 + .01 / e], .11 / e); for (let i = 0; i < 7; i++) this.esfera(['#c94f45', '#e8c04e', '#efe6f2'][i % 3], [q + (i / 6 - .5) * jw, y0 + (.08 + (i % 3) * .016) / e, z0 + .025 / e], .011 / e, [1, 1, 1], 0); }
       const lx = (px > 0 ? -1 : 1) * w * .44, coisa = this.sorte();
       if (coisa > .72) this.em([lx, 0, fr + .13 / e], () => { this.com('madeira', () => { this.cilindro('#8a6a44', [0, 0, 0], .085 / e, .11 / e, .1 / e, 14); this.cilindro('#8a6a44', [0, .11 / e, 0], .1 / e, .11 / e, .085 / e, 14); }); this.com('metal', () => { for (const q of [.04, .18]) this.anel(TINTA.ferro, [0, q / e, 0], .095 / e, .006 / e); }); this.com('vidro', () => this.cilindro('#26353a', [0, .205 / e, 0], .078 / e, .004 / e, .078 / e, 14)); });
       else if (coisa > .44) this.com('casca', () => { for (let i = 0; i < 14; i++) this.cilindro(i % 3 ? '#8a6a4c' : '#6d523a', [lx + ((i % 5) - 2 + (Math.floor(i / 5) % 2) * .5) * .055 / e, (.027 + Math.floor(i / 5) * .047) / e, fr + .12 / e], .027 / e, .2 / e, .025 / e, 8, [Math.PI / 2, 0, 0]); });
