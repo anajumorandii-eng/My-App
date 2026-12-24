@@ -2,15 +2,15 @@
   "schema_version": 1,
   "repository": "anajumorandii-eng/My-App",
   "branch": "main",
-  "source_commit": "2a6d097de999e23c25d4e85ee05cfd054f203031",
-  "generated_at_utc": "2026-12-24T04:09:05Z",
+  "source_commit": "e10d17360e304e65c2d218fb2b8ac30a20d110b7",
+  "generated_at_utc": "2026-12-24T04:34:36Z",
   "changed_files": [
     "docs/visual/narrativas-humanas/README.md",
-    "src/views/visual-narrativa/narrativas/filMarx.ts",
-    "src/views/visual-narrativa/narrativas/socBase.ts",
-    "src/views/visual-narrativa/narrativas/socMetodo.ts",
-    "src/views/visual-narrativa/narrativas/socTrabalho.ts",
-    "src/views/visual-narrativa/pecasSoc.ts",
+    "src/views/visual-narrativa/narrativas/atuConflitos.ts",
+    "src/views/visual-narrativa/narrativas/atuPoder.ts",
+    "src/views/visual-narrativa/narrativas/geoOrdem.ts",
+    "src/views/visual-narrativa/narrativas/geoOriente.ts",
+    "src/views/visual-narrativa/pecasMundo.ts",
     "src/views/visual-narrativa/registro.ts"
   ],
   "next_session": {
