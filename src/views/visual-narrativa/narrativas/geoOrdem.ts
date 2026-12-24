@@ -1,17 +1,10 @@
 import type { Narrativa } from '../tipos';
 import type { Kit } from '../cenario';
+import { barrisDeOleo, mesaRedonda, missil, terno, wafer } from '../pecasMundo';
 import { gente, lida } from '../turma';
 
 const EUA = ['#c9412c', '#f4f0e6', '#c9412c', '#f4f0e6', '#c9412c'], URSS = ['#b3261e', '#b3261e'], EUROPA = ['#22459a', '#22459a'], ONU = ['#6fa0c8', '#f4f0e6', '#6fa0c8'];
-const terno = (i: number) => ({ ...gente(i), cor: ['#2f3440', '#4a4038', '#38464a', '#54404a'][i % 4], calca: ['#2f3440', '#4a4038', '#38464a', '#2f3440'][i % 4] });
-/** Míssil balístico no lançador, com aletas e faixa. */
-const missil = (k: Kit, x: number, z: number, c: string, h = 2.1) => k.em([x, 0, z], () => { k.com('pedra', () => k.bloco('#7a7a74', [0, 0, 0], [1, .12, 1])); k.com('metal', () => { k.cilindro('#e4e2da', [0, .2, 0], .15, h, .15, 22); k.cone('#e4e2da', [0, .2 + h, 0], .15, .42, 22); for (const s of [.25, .7]) k.cilindro(c, [0, .2 + h * s, 0], .153, .1, .153, 22); for (let i = 0; i < 4; i++) { const a = i * Math.PI / 2; k.bloco('#8a8f90', [Math.cos(a) * .2, .2, Math.sin(a) * .2], [.16, .32, .02], [0, -a, 0]); } for (const s of [-.34, .34]) { k.viga('#8a3f34', [s, .12, -.3], [s, h * .85, -.3], .025); for (let j = 0; j < 5; j++) k.viga('#8a3f34', [-.34, .3 + j * .36, -.3], [.34, .5 + j * .36, -.3], .014); } }); });
-/** Mesa redonda com delegados sentados e microfones; a frente fica aberta para a câmera. */
-const mesaRedonda = (k: Kit, z = 0, r = 1.7, n = 12, vazias: readonly number[] = []) => { k.com('madeira', () => { k.anel('#7a5236', [0, .38, z], r, .1); k.cilindro('#54382a', [0, 0, z], r - .06, .4, r, 44); }); for (let i = 0; i < n; i++) { const a = i / n * Math.PI * 2, x = Math.sin(a) * (r + .75), q = Math.cos(a) * (r + .75) * .8; if (Math.cos(a) > .8) continue; k.cadeira([x, 0, z + q], a + Math.PI); if (!vazias.includes(i)) k.pessoa([x, 0, z + q], { ...terno(i), sentada: true, rot: a + Math.PI, esc: 1.12 }); k.bloco('#f0ead8', [x * .6, .41, z + q * .64], [.2, .01, .14], [0, a, 0]); k.microfone([x * .68, .44, z + q * .72], .16); } };
-/** Placa de silício com os chips gravados. */
-const wafer = (k: Kit, x: number, y: number, z: number, r = .5) => k.em([x, y, z], () => { k.com('metal', () => { k.cilindro('#6a7a94', [0, 0, 0], r, .03, r, 44); for (let i = -4; i <= 4; i++) for (let j = -4; j <= 4; j++) if (Math.hypot(i, j) < 4.3) k.bloco(['#8f6fb0', '#5f8fc0', '#5fa8a0', '#b08f5f'][(i * 3 + j + 24) % 4], [i * r * .21, .03, j * r * .21], [r * .18, .006, r * .18]); }); });
 const cedulas = (k: Kit, x: number, y: number, z: number, n = 5, c = '#7f9f7a', rot = 0) => k.em([x, y, z], () => { for (let i = 0; i < n; i++) { k.bloco(c, [0, i * .075, 0], [.52, .07, .24], [0, (i % 3 - 1) * .05, 0]); k.bloco('#efe6cc', [0, i * .075 + .001, 0], [.09, .071, .245], [0, (i % 3 - 1) * .05, 0]); } }, rot);
-const barrisDeOleo = (k: Kit, x: number, z: number) => k.com('metal', () => { for (const [a, b, y] of [[0, 0, 0], [.36, .05, 0], [.17, -.3, 0], [.18, .02, .46]] as const) { k.cilindro('#2a2e32', [x + a, y, z + b], .17, .44, .17, 20); for (const h of [.13, .3]) k.anel('#a8433a', [x + a, y + h, z + b], .172, .012); } });
 
 export const bipolar: Narrativa = {
   id: 'summary-geografia-do-mundo-bipolar-ao-multipolar', nome: 'Do Mundo Bipolar ao Multipolar', materia: 'geografia',

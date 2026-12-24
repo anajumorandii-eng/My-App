@@ -1,5 +1,6 @@
 import type { Narrativa } from '../tipos';
 import type { Kit } from '../cenario';
+import { petroleiro, ruina } from '../pecasMundo';
 import { gente, lida } from '../turma';
 
 type Trio = readonly [number, number, number];
@@ -13,11 +14,8 @@ const mesquita = (k: Kit, [x, y, z]: Trio, esc = 1) => k.em([x, y, z], () => {
   k.com('telha', () => k.esfera('#5f8f8a', [0, 1.62, 0], .62, [1, 1.05, 1], 4)); k.com('metal', () => { k.cone('#5f8f8a', [1.75, 2.9, .2], .17, .34, 16); k.viga('#d9b14a', [0, 2.25, 0], [0, 2.55, 0], .02); k.anel('#d9b14a', [0, 2.62, 0], .07, .014, [0, 0, .6], 4.8); });
   for (let i = 0; i < 5; i++) { const a = -1.02 + i * .51; k.bloco('#4a3b2c', [a, .02, .805], [.28, .6, .02]); k.cilindro('#4a3b2c', [a, .62, .805], .14, .02, .14, 18, [Math.PI / 2, 0, 0]); k.com('reboco', () => k.anel('#f3e7cb', [a, .62, .82], .16, .025, [0, 0, 0], Math.PI)); }
 }, 0, esc);
-/** Prédio atingido: pavimentos expostos, ferragem e entulho ao pé. */
-const ruina = (k: Kit, x: number, z: number, esc = 1, rot = 0) => k.em([x, 0, z], () => { k.com('reboco', () => { for (let j = 0; j < 3; j++) { k.bloco('#a99c88', [j * .1, j * .62, 0], [1.7 - j * .32, .08, 1.1]); for (const [a, b] of [[-.75, -.45], [-.75, .45], [.1, -.45], [.55 - j * .3, .45]] as const) k.bloco('#968a78', [a + j * .12, j * .62, b], [.1, .62, .1]); k.bloco('#b5a994', [-.72 + j * .12, j * .62 + .08, 0], [.06, .54, .9]); } }); k.com('tijolo', () => { for (let j = 0; j < 3; j++) { const w = 1.6 - j * .42; for (let i = 0; i < 4 - j; i++) k.bloco('#a5866c', [-.78 + j * .12 + i * .46, j * .62 + .08, -.5], [.2, .54, .08]); k.bloco('#a5866c', [-.78 + j * .12 + w / 2 - .1, j * .62 + .08, -.5], [w, .2, .07]); if (j < 2) for (let i = 0; i < 3 - j; i++) k.bloco('#b39a80', [-.6 + i * .5, j * .62 + .08, .48], [.3, .2 + ((i + j) % 3) * .15, .07]); } }); for (let i = 0; i < 6; i++) k.viga('#5a4a40', [.5 + i * .06, 1.3, -.4 + i * .15], [.72 + i * .05, 1.6 + (i % 3) * .12, -.4 + i * .17], .01); k.pedras(16, [.7, .7], .8, '#a09482'); }, rot, esc);
 /** Torre de petróleo com cavalo mecânico em movimento. */
 const cavaloMecanico = (k: Kit, x: number, z: number, fase = 0, c = '#a8433a') => k.em([x, 0, z], () => { k.com('metal', () => { k.bloco('#6a6e70', [0, 0, 0], [1.5, .08, .4]); for (const s of [-.14, .14]) { k.viga(c, [-.22, .08, s], [0, 1, 0], .03); k.viga(c, [.22, .08, s], [0, 1, 0], .03); } k.bloco('#4a5054', [.55, .08, 0], [.3, .3, .3]); k.vivo(() => { k.viga(c, [-.75, 0, 0], [.65, 0, 0], .05); k.bloco(c, [-.82, -.2, 0], [.14, .38, .12]); k.viga('#c8ccce', [-.84, -.2, 0], [-.84, -.75, 0], .012); }, (g, t) => { g.position.y = 1.03; g.rotation.z = Math.sin(t * 1.1 + fase) * .2; }); k.cilindro('#5a5e60', [-.84, 0, 0], .07, .2, .07, 12); }); });
-const petroleiro = (k: Kit, esc = 1, c = '#3f4a52') => k.em([0, 0, 0], () => { k.com('metal', () => { k.casco(c, [[-1.9, -.12, .4, .32, .38], [0, -.14, .38, .36, .4], [1.5, -.12, .42, .26, .34], [2.05, .02, .5, .02, .05]]); k.bloco('#a8433a', [.1, .37, 0], [3.4, .03, .7]); for (const s of [-.08, .08]) k.viga('#d8d4c8', [-1, .45, s], [1.6, .45, s], .025); }); k.bloco('#efeae0', [-1.5, .4, 0], [.44, .6, .64]); k.bloco('#22303a', [-1.27, .78, 0], [.012, .1, .56]); k.cilindro('#c98a2e', [-1.65, 1, 0], .08, .26, .07, 12); }, 0, esc);
 const ORIENTE = { oeste: 24, leste: 62, sul: 12, norte: 42, largura: 8.2 };
 
 export const mundoArabe: Narrativa = {
