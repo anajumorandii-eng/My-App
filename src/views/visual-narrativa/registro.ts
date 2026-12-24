@@ -23,6 +23,8 @@ const geoEnergia = () => import('./narrativas/geoEnergia');
 const geoRedes = () => import('./narrativas/geoRedes');
 const geoOriente = () => import('./narrativas/geoOriente');
 const geoOrdem = () => import('./narrativas/geoOrdem');
+const geoEconomia = () => import('./narrativas/geoEconomia');
+const geoIndustria = () => import('./narrativas/geoIndustria');
 const recente = () => import('./narrativas/brasilRecente');
 const povos = () => import('./narrativas/povosEEstados');
 const americas = () => import('./narrativas/americas');
@@ -126,4 +128,12 @@ export const NARRATIVAS: Record<string, Cena> = {
   'summary-geografia-gedeconomia-mundial': cena(() => geoOrdem().then(m => m.geoeconomia)),
   'summary-geografia-unilateralismo-e-multilateralismo': cena(() => geoOrdem().then(m => m.unimulti)),
   'summary-geografia-uniao-europeia': cena(() => geoOrdem().then(m => m.uniaoEuropeia)),
+  'summary-geografia-desigualdades-globais': cena(() => geoEconomia().then(m => m.desigualdades)),
+  'summary-geografia-geopolitica-e-geoeconomia-da-america-latina': cena(() => geoEconomia().then(m => m.americaLatina)),
+  'summary-geografia-geopolitica-e-geoeconomia-da-asia': cena(() => geoEconomia().then(m => m.asia)),
+  'summary-geografia-globalizacao-e-processos-economicos-atuais': cena(() => geoEconomia().then(m => m.globalizacao)),
+  'summary-geografia-industria-i': cena(() => geoIndustria().then(m => m.industria1)),
+  'summary-geografia-industria-ii': cena(() => geoIndustria().then(m => m.industria2)),
+  'summary-geografia-cartografia-digital': cena(() => geoIndustria().then(m => m.cartografiaDigital)),
+  'summary-geografia-linguagem-cartografica': cena(() => geoIndustria().then(m => m.linguagemCartografica)),
 };
