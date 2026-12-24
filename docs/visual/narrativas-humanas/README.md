@@ -104,7 +104,10 @@ História: 49 de 49. Geografia: 63 de 63 (Terra e cartografia, relevo, clima,
 águas, biomas e domínios, população, energia, redes, blocos, geopolítica,
 economia mundial, indústria, campo, cidade e comércio brasileiros, meio
 ambiente e representações). Filosofia: 35 de 35 (`filGrecia`, `filModerna`,
-`filRazao`, `filMarx` e `filHoje`; peças comuns em `pecasFil.ts`). A lista por ID está em
+`filRazao`, `filMarx` e `filHoje`; peças comuns em `pecasFil.ts`).
+Sociologia: 27 de 27 (`socBase`, `socTrabalho` e `socMetodo`; peças comuns em
+`pecasSoc.ts`: sala de aula, celular, moto de entrega, posto de trabalho e
+fórum). A lista por ID está em
 `src/views/visual-narrativa/registro.ts`. Prontos: o piloto (O Mundo Grego,
 Primeira Guerra Mundial e Guerra Fria), os seis capítulos do Brasil Colônia e
 da Independência, os quatro do Império, os três da Primeira República, os três
