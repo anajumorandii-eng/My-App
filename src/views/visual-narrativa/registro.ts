@@ -27,6 +27,11 @@ const geoEconomia = () => import('./narrativas/geoEconomia');
 const geoIndustria = () => import('./narrativas/geoIndustria');
 const geoBrasil = () => import('./narrativas/geoBrasil');
 const geoMundo = () => import('./narrativas/geoMundo');
+const filGrecia = () => import('./narrativas/filGrecia');
+const filModerna = () => import('./narrativas/filModerna');
+const filRazao = () => import('./narrativas/filRazao');
+const filMarx = () => import('./narrativas/filMarx');
+const filHoje = () => import('./narrativas/filHoje');
 const recente = () => import('./narrativas/brasilRecente');
 const povos = () => import('./narrativas/povosEEstados');
 const americas = () => import('./narrativas/americas');
@@ -152,4 +157,39 @@ export const NARRATIVAS: Record<string, Cena> = {
   'summary-geografia-representacoes-graficas-e-cartograficas': cena(() => geoMundo().then(m => m.representacoes)),
   'summary-geografia-tensoes-geopoliticas-na-europa': cena(() => geoMundo().then(m => m.europa)),
   'summary-geografia-africa-no-mundo-atual': cena(() => geoMundo().then(m => m.africa)),
+  'summary-filosofia-a-alegoria-da-linha-dividida-e-o-conhecimento': cena(() => filGrecia().then(m => m.linhaDividida)),
+  'summary-filosofia-a-teoria-das-ideias-de-platao': cena(() => filGrecia().then(m => m.teoriaIdeias)),
+  'summary-filosofia-heraclito-e-parmenides-o-ser-e-o-devir': cena(() => filGrecia().then(m => m.heraclitoParmenides)),
+  'summary-filosofia-o-mito-da-caverna': cena(() => filGrecia().then(m => m.caverna)),
+  'summary-filosofia-o-metodo-socratico-e-a-maieutica': cena(() => filGrecia().then(m => m.socrates)),
+  'summary-filosofia-o-nascimento-da-filosofia-do-mito-ao-logos': cena(() => filGrecia().then(m => m.mitoAoLogos)),
+  'summary-filosofia-os-filosofos-da-physis-tales-anaximandro-e-anaximenes': cena(() => filGrecia().then(m => m.physis)),
+  'summary-filosofia-os-sofistas-e-a-crise-da-verdade': cena(() => filGrecia().then(m => m.sofistas)),
+  'summary-filosofia-a-etica-a-nicomaco-e-a-doutrina-do-meio-termo': cena(() => filGrecia().then(m => m.nicomaco)),
+  'summary-filosofia-logica-e-metafisica-aristotelicas': cena(() => filGrecia().then(m => m.logicaMetafisica)),
+  'summary-filosofia-politica-aristotelica-o-homem-como-animal-politico': cena(() => filGrecia().then(m => m.politicaAristotelica)),
+  'summary-filosofia-patristica-e-santo-agostinho': cena(() => filModerna().then(m => m.patristica)),
+  'summary-filosofia-escolastica-e-santo-tomas-de-aquino': cena(() => filModerna().then(m => m.escolastica)),
+  'summary-filosofia-a-relacao-entre-fe-e-razao': cena(() => filModerna().then(m => m.feRazao)),
+  'summary-filosofia-descartes-e-o-metodo-a-duvida-hiperbolica': cena(() => filModerna().then(m => m.descartes)),
+  'summary-filosofia-empirismo-britanico-locke-berkeley-e-hume': cena(() => filModerna().then(m => m.empirismo)),
+  'summary-filosofia-a-critica-de-hume-a-causalidade': cena(() => filModerna().then(m => m.humeCausa)),
+  'summary-filosofia-racionalismo-continental-espinosa-e-leibniz': cena(() => filRazao().then(m => m.racionalismo)),
+  'summary-filosofia-hobbes-e-o-estado-de-natureza': cena(() => filRazao().then(m => m.hobbes)),
+  'summary-filosofia-locke-e-os-direitos-naturais': cena(() => filRazao().then(m => m.locke)),
+  'summary-filosofia-rousseau-e-a-vontade-geral': cena(() => filRazao().then(m => m.rousseau)),
+  'summary-filosofia-o-ideal-iluminista-de-razao-e-progresso': cena(() => filRazao().then(m => m.iluminismo)),
+  'summary-filosofia-a-critica-da-razao-pura': cena(() => filRazao().then(m => m.razaoPura)),
+  'summary-filosofia-a-etica-kantiana-e-o-imperativo-categorico': cena(() => filRazao().then(m => m.eticaKant)),
+  'summary-filosofia-hegel-e-a-dialetica': cena(() => filMarx().then(m => m.hegel)),
+  'summary-filosofia-o-materialismo-historico': cena(() => filMarx().then(m => m.materialismo)),
+  'summary-filosofia-a-luta-de-classes-na-filosofia-marxista': cena(() => filMarx().then(m => m.lutaClasses)),
+  'summary-filosofia-alienacao-e-mais-valia': cena(() => filMarx().then(m => m.maisValia)),
+  'summary-filosofia-nietzsche-e-a-critica-aos-valores-morais': cena(() => filMarx().then(m => m.nietzsche)),
+  'summary-filosofia-o-existencialismo-de-sartre': cena(() => filHoje().then(m => m.sartre)),
+  'summary-filosofia-a-escola-de-frankfurt-e-a-industria-cultural': cena(() => filHoje().then(m => m.frankfurt)),
+  'summary-filosofia-foucault-e-as-relacoes-de-poder': cena(() => filHoje().then(m => m.foucault)),
+  'summary-filosofia-filosofia-politica-contemporanea': cena(() => filHoje().then(m => m.politicaContemporanea)),
+  'summary-filosofia-justica-e-direitos-humanos': cena(() => filHoje().then(m => m.justicaDireitos)),
+  'summary-filosofia-etica-aplicada-e-bioetica': cena(() => filHoje().then(m => m.bioetica)),
 };
