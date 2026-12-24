@@ -49,6 +49,8 @@ const graBase = () => import('./narrativas/graBase');
 const graFrase = () => import('./narrativas/graFrase');
 const graPonto = () => import('./narrativas/graPonto');
 const graOracao = () => import('./narrativas/graOracao');
+const redBase = () => import('./narrativas/redBase');
+const redColet = () => import('./narrativas/redColet');
 const recente = () => import('./narrativas/brasilRecente');
 const povos = () => import('./narrativas/povosEEstados');
 const americas = () => import('./narrativas/americas');
@@ -325,4 +327,20 @@ export const NARRATIVAS: Record<string, Cena> = {
   'summary-gramatica-oracoes-adjetivas': cena(() => graOracao().then(m => m.adjetivas)),
   'summary-gramatica-oracoes-adverbiais': cena(() => graOracao().then(m => m.adverbiais)),
   'summary-gramatica-oracoes-coordenadas': cena(() => graOracao().then(m => m.coordenadas)),
+  'summary-redacao-a-dissertacao-no-vestibular-mitos-e-verdades': cena(() => redBase().then(m => m.mitos)),
+  'summary-redacao-o-que-se-avalia-na-dissertacao-competencias-e-habilidades': cena(() => redBase().then(m => m.avalia)),
+  'summary-redacao-organizando-as-ideias-brainstorm-e-mind-maps': cena(() => redBase().then(m => m.organizar)),
+  'summary-redacao-projeto-de-texto-em-favor-da-progressao-textual': cena(() => redBase().then(m => m.projeto)),
+  'summary-redacao-repertorio-o-diferencial-de-redacoes-de-sucesso': cena(() => redBase().then(m => m.repertorio)),
+  'summary-redacao-qual-sera-o-tema-deste-ano-grandes-eixos-tematicos': cena(() => redBase().then(m => m.eixos)),
+  'summary-redacao-diferentes-graus-de-adequacao-a-proposta': cena(() => redBase().then(m => m.adequacao)),
+  'summary-redacao-tangenciamento-e-fuga-a-fronteira-do-tema': cena(() => redBase().then(m => m.tangenciar)),
+  'summary-redacao-generos-e-sua-relacao-com-a-estrutura-do-texto': cena(() => redColet().then(m => m.generos)),
+  'summary-redacao-estrutura-classica-do-texto-dissertativo': cena(() => redColet().then(m => m.estrutura)),
+  'summary-redacao-lendo-a-coletanea-a-apreensao-de-sentidos-i': cena(() => redColet().then(m => m.coletanea1)),
+  'summary-redacao-lendo-a-coletanea-a-apreensao-de-sentidos-ii': cena(() => redColet().then(m => m.coletanea2)),
+  'summary-redacao-lendo-a-coletanea-a-compreensao-e-o-texto-autoral-i': cena(() => redColet().then(m => m.autoral1)),
+  'summary-redacao-lendo-a-coletanea-a-compreensao-e-o-texto-autoral-ii': cena(() => redColet().then(m => m.autoral2)),
+  'summary-redacao-incrementando-o-repertorio-meio-ambiente': cena(() => redColet().then(m => m.ambienteRep)),
+  'summary-redacao-analisando-tema-de-redacao-meio-ambiente': cena(() => redColet().then(m => m.ambienteTema)),
 };
