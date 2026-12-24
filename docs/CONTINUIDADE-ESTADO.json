@@ -2,13 +2,13 @@
   "schema_version": 1,
   "repository": "anajumorandii-eng/My-App",
   "branch": "main",
-  "source_commit": "bbd7b86ffc14c58558e326c1032030b106d51f44",
-  "generated_at_utc": "2026-12-24T19:52:31Z",
+  "source_commit": "aa5f1cde4c0a68c0071f82d8bdf558d6e359303c",
+  "generated_at_utc": "2026-12-24T20:11:04Z",
   "changed_files": [
     "docs/visual/narrativas-humanas/README.md",
-    "src/views/visual-narrativa/narrativas/redArgB.ts",
-    "src/views/visual-narrativa/narrativas/redFim.ts",
-    "src/views/visual-narrativa/narrativas/redLingua.ts",
+    "src/views/visual-narrativa/narrativas/ingTerra.ts",
+    "src/views/visual-narrativa/narrativas/ingVida.ts",
+    "src/views/visual-narrativa/pecasIng.ts",
     "src/views/visual-narrativa/registro.ts"
   ],
   "next_session": {
