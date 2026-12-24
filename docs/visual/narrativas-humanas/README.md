@@ -107,7 +107,9 @@ ambiente e representações). Filosofia: 35 de 35 (`filGrecia`, `filModerna`,
 `filRazao`, `filMarx` e `filHoje`; peças comuns em `pecasFil.ts`).
 Sociologia: 27 de 27 (`socBase`, `socTrabalho` e `socMetodo`; peças comuns em
 `pecasSoc.ts`: sala de aula, celular, moto de entrega, posto de trabalho e
-fórum). A lista por ID está em
+fórum). Atualidades: os 14 que faltavam (`atuPoder` e `atuConflitos`; peças em
+`pecasMundo.ts`, com `noMapa` para o rótulo cair no ponto do mapa); os outros 8
+seguem nas cenas de `visual-immersive`. A lista por ID está em
 `src/views/visual-narrativa/registro.ts`. Prontos: o piloto (O Mundo Grego,
 Primeira Guerra Mundial e Guerra Fria), os seis capítulos do Brasil Colônia e
 da Independência, os quatro do Império, os três da Primeira República, os três

@@ -35,6 +35,8 @@ const filHoje = () => import('./narrativas/filHoje');
 const socBase = () => import('./narrativas/socBase');
 const socTrabalho = () => import('./narrativas/socTrabalho');
 const socMetodo = () => import('./narrativas/socMetodo');
+const atuPoder = () => import('./narrativas/atuPoder');
+const atuConflitos = () => import('./narrativas/atuConflitos');
 const recente = () => import('./narrativas/brasilRecente');
 const povos = () => import('./narrativas/povosEEstados');
 const americas = () => import('./narrativas/americas');
@@ -222,4 +224,18 @@ export const NARRATIVAS: Record<string, Cena> = {
   'summary-sociologia-tipos-de-acao-social': cena(() => socMetodo().then(m => m.acaoSocial)),
   'summary-sociologia-transformacoes-no-mundo-do-trabalho': cena(() => socMetodo().then(m => m.transformacoes)),
   'summary-sociologia-etica-protestante-e-o-espirito-do-capitalismo': cena(() => socMetodo().then(m => m.eticaProtestante)),
+  'atu-onu-poder': cena(() => atuPoder().then(m => m.onu)),
+  'atu-doutrina-trump': cena(() => atuPoder().then(m => m.doutrina)),
+  'atu-china-eua': cena(() => atuPoder().then(m => m.chinaEua)),
+  'atu-tabuleiro-global': cena(() => atuPoder().then(m => m.tabuleiro)),
+  'atu-taiwan-chips': cena(() => atuPoder().then(m => m.taiwan)),
+  'atu-venezuela': cena(() => atuPoder().then(m => m.venezuela)),
+  'atu-sul-global-brics': cena(() => atuPoder().then(m => m.brics)),
+  'atu-copa-geopolitica': cena(() => atuPoder().then(m => m.copa)),
+  'atu-russia-ucrania': cena(() => atuConflitos().then(m => m.ucrania)),
+  'atu-america-latina-seguranca': cena(() => atuConflitos().then(m => m.seguranca)),
+  'atu-sahel-sudao': cena(() => atuConflitos().then(m => m.sahelSudao)),
+  'atu-ira': cena(() => atuConflitos().then(m => m.ira)),
+  'atu-libano-iemen': cena(() => atuConflitos().then(m => m.libanoIemen)),
+  'atu-palestina-israel': cena(() => atuConflitos().then(m => m.palestinaIsrael)),
 };
