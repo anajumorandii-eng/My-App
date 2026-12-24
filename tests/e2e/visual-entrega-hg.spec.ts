@@ -21,6 +21,15 @@ for (const width of [390,834,1366]) for (const theme of ['light','dark']) for (c
       localStorage.setItem('juju_onboarding','true');
       localStorage.setItem('crivo_theme',theme);
     }, {theme});
+    // O assunto aqui é a prancha em SVG. O palco 3D abre antes dela e, animado em
+    // GPU por software, custava 29 s por capítulo no CI e estourava os 15 min da
+    // rodada. As rodadas com movimento reduzido continuam montando o palco real.
+    if (reducedMotion === 'no-preference') await page.addInitScript(() => {
+      const original = HTMLCanvasElement.prototype.getContext;
+      HTMLCanvasElement.prototype.getContext = function (this: HTMLCanvasElement, tipo: string, ...resto: unknown[]) {
+        return tipo.startsWith('webgl') ? null : (original as (...a: unknown[]) => unknown).call(this, tipo, ...resto);
+      } as typeof original;
+    });
     const errors: string[] = [];
     const consoleErrors: string[] = [];
     page.on("console", message => { if(message.type()==="error") consoleErrors.push(message.text()); });
