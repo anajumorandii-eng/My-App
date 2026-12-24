@@ -57,6 +57,8 @@ const redArgA = () => import('./narrativas/redArgA');
 const redArgB = () => import('./narrativas/redArgB');
 const redFim = () => import('./narrativas/redFim');
 const redLingua = () => import('./narrativas/redLingua');
+const ingTerra = () => import('./narrativas/ingTerra');
+const ingVida = () => import('./narrativas/ingVida');
 const recente = () => import('./narrativas/brasilRecente');
 const povos = () => import('./narrativas/povosEEstados');
 const americas = () => import('./narrativas/americas');
@@ -391,4 +393,21 @@ export const NARRATIVAS: Record<string, Cena> = {
   'summary-redacao-os-direitos-humanos-de-2-e-3-geracao-direitos-sociais-coletivos-e-difusos': cena(() => redLingua().then(m => m.segundaTerceira)),
   'summary-redacao-redacoes-nota-1000-trunfos-a-inspirar': cena(() => redLingua().then(m => m.nota1000)),
   'summary-redacao-redacoes-na-midia-como-aprimorar': cena(() => redLingua().then(m => m.naMidia)),
+  'summary-lingua-inglesa-text-comprehension-taxonomy-and-terminology': cena(() => ingTerra().then(m => m.taxonomia)),
+  'summary-lingua-inglesa-text-comprehension-songs-and-poems': cena(() => ingTerra().then(m => m.poemas)),
+  'summary-lingua-inglesa-text-comprehension-calories-and-energy': cena(() => ingTerra().then(m => m.calorias)),
+  'summary-lingua-inglesa-text-comprehension-earthquakes': cena(() => ingTerra().then(m => m.terremotos)),
+  'summary-lingua-inglesa-text-comprehension-hurricanes': cena(() => ingTerra().then(m => m.furacoes)),
+  'summary-lingua-inglesa-text-comprehension-ecology-greenhouse-gases': cena(() => ingTerra().then(m => m.estufa)),
+  'summary-lingua-inglesa-text-comprehension-pollution': cena(() => ingTerra().then(m => m.poluicao)),
+  'summary-lingua-inglesa-text-comprehension-global-warming': cena(() => ingTerra().then(m => m.aquecimento)),
+  'summary-lingua-inglesa-text-comprehension-the-human-brain': cena(() => ingVida().then(m => m.cerebroHumano)),
+  'summary-lingua-inglesa-text-comprehension-novels-short-stories': cena(() => ingVida().then(m => m.contos)),
+  'summary-lingua-inglesa-text-comprehension-bacteria': cena(() => ingVida().then(m => m.bacterias)),
+  'summary-lingua-inglesa-text-comprehension-viruses': cena(() => ingVida().then(m => m.virus)),
+  'summary-lingua-inglesa-text-comprehension-discrimination-against-women': cena(() => ingVida().then(m => m.discriminacao)),
+  'summary-lingua-inglesa-text-comprehension-women-empowerment': cena(() => ingVida().then(m => m.autonomia)),
+  'summary-lingua-inglesa-text-comprehension-digital-technology': cena(() => ingVida().then(m => m.digital)),
+  'summary-lingua-inglesa-text-comprehension-health-probiotics': cena(() => ingVida().then(m => m.probioticos)),
+  'summary-lingua-inglesa-text-comprehension-stem-cells': cena(() => ingVida().then(m => m.celulasTronco)),
 };

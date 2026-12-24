@@ -119,7 +119,8 @@ em placas sobre trilho, o fio que liga palavras e o balão de fala, feitas para
 servir também a Gramática, Redação e Inglês). Gramática, 26 de 26 (`graBase`,
 `graFrase`, `graPonto` e `graOracao`). Redação, 58 de 58 (`redBase`, `redColet`, `redEixos`, `redPoder`, `redArgA`, `redArgB`, `redFim` e `redLingua`;
 peças em `pecasRed.ts`: folha de prova, alvo do recorte, colunas das competências
-e mesa de correção). A lista por ID está em
+e mesa de correção). Inglês, 17 de 17 (`ingTerra` e `ingVida`; peças em
+`pecasIng.ts`: lousa, bactéria, vírus, célula, cérebro e bancada). A lista por ID está em
 `src/views/visual-narrativa/registro.ts`. Prontos: o piloto (O Mundo Grego,
 Primeira Guerra Mundial e Guerra Fria), os seis capítulos do Brasil Colônia e
 da Independência, os quatro do Império, os três da Primeira República, os três
