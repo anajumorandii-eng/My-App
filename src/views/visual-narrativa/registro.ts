@@ -43,6 +43,8 @@ const letVirada = () => import('./narrativas/letVirada');
 const letModerna = () => import('./narrativas/letModerna');
 const letMeio = () => import('./narrativas/letMeio');
 const letHoje = () => import('./narrativas/letHoje');
+const entTexto = () => import('./narrativas/entTexto');
+const entLeitura = () => import('./narrativas/entLeitura');
 const recente = () => import('./narrativas/brasilRecente');
 const povos = () => import('./narrativas/povosEEstados');
 const americas = () => import('./narrativas/americas');
@@ -281,4 +283,16 @@ export const NARRATIVAS: Record<string, Cena> = {
   'summary-literatura-artes-plasticas-brasileiras': cena(() => letHoje().then(m => m.artesPlasticas)),
   'summary-literatura-teatro-brasileiro': cena(() => letHoje().then(m => m.teatroBr)),
   'summary-literatura-cancioneiro-popular-brasileiro': cena(() => letHoje().then(m => m.cancioneiro)),
+  'summary-entendimento-de-texto-fatores-de-textualidade': cena(() => entTexto().then(m => m.textualidade)),
+  'summary-entendimento-de-texto-os-dois-niveis-da-leitura': cena(() => entTexto().then(m => m.doisNiveis)),
+  'summary-entendimento-de-texto-intertextualidade-e-interdiscursividade': cena(() => entTexto().then(m => m.intertexto)),
+  'summary-entendimento-de-texto-generos-textuais': cena(() => entTexto().then(m => m.generos)),
+  'summary-entendimento-de-texto-generos-narrativos-e-niveis-de-compreensao': cena(() => entTexto().then(m => m.generosNarrativos)),
+  'summary-entendimento-de-texto-generos-nao-verbais-fundamentos-de-leitura': cena(() => entTexto().then(m => m.naoVerbais)),
+  'summary-entendimento-de-texto-funcoes-da-linguagem': cena(() => entLeitura().then(m => m.funcoes)),
+  'summary-entendimento-de-texto-funcao-poetica-e-linguagem-literaria': cena(() => entLeitura().then(m => m.poetica)),
+  'summary-entendimento-de-texto-figuras-de-linguagem': cena(() => entLeitura().then(m => m.figuras)),
+  'summary-entendimento-de-texto-modelos-de-leitura-e-distorcoes-interpretativas': cena(() => entLeitura().then(m => m.modelos)),
+  'summary-entendimento-de-texto-leitura-de-textos-comicos': cena(() => entLeitura().then(m => m.comicos)),
+  'summary-entendimento-de-texto-tecnologias-digitais-da-informacao-e-comunicacao-tdic-impactos-sociais': cena(() => entLeitura().then(m => m.tdic)),
 };
