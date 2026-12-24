@@ -65,3 +65,35 @@
 .nv-creditos summary{cursor:pointer;width:max-content;padding:10px 0}
 .nv-creditos p{margin:0}
 .nv-creditos a{color:inherit;text-decoration:underline}
+
+/* Dentro da cena: ela ocupa a tela e a narração vira legenda sobre a imagem. */
+.nv[data-dentro]{position:fixed;inset:0;z-index:2147483000;width:100vw;height:100dvh;max-width:none;margin:0;border-radius:0;display:block;background:#0c1220;color-scheme:dark}
+.nv[data-dentro] .nv-palco{position:absolute;inset:0;height:auto}
+.nv[data-dentro] .nv-linha{position:absolute;z-index:4;left:0;right:0;bottom:env(safe-area-inset-bottom);border:0;padding:0 20px 6px;color:#fff}
+.nv[data-dentro] .nv-linha button{min-height:44px;padding:16px 10px 4px;color:#fffc}
+.nv[data-dentro] .nv-linha small{display:none}
+.nv[data-dentro] .nv-linha span{font-size:12.5px}
+.nv[data-dentro] .nv-linha button::before{background:#fff5}
+.nv[data-dentro] .nv-linha button[data-passado]::before{background:#fffc}
+.nv[data-dentro] .nv-linha i{border-color:#fffc;background:#0c1220}
+.nv[data-dentro] .nv-linha [data-passado] i,.nv[data-dentro] .nv-linha [aria-current=step] i{border-color:#fff;background:#fff}
+.nv[data-dentro] .nv-linha [aria-current=step]{color:#fff}
+.nv[data-dentro] .nv-conto{position:absolute;z-index:3;left:0;right:0;bottom:0;display:flex;align-items:flex-end;gap:28px;padding:90px 24px calc(64px + env(safe-area-inset-bottom));background:linear-gradient(#0a101c00,#0a101cb8 42%,#0a101ce6);color:#fffaf0;pointer-events:none}
+.nv[data-dentro] .nv-conto>*{pointer-events:auto}
+.nv[data-dentro] .nv-texto{flex:1;max-height:34dvh;overflow:auto}
+.nv[data-dentro] .nv-texto p{font-size:18px;line-height:1.5;text-shadow:0 1px 8px #000a}
+.nv[data-dentro] .nv-texto .nv-fecho{border-color:#fff4}
+.nv[data-dentro] .nv-fecho strong{color:#fffc}
+.nv[data-dentro] .nv-acoes{margin:0;justify-content:flex-end;max-width:min(460px,42%)}
+.nv[data-dentro] .nv-passos{margin-left:0}
+.nv[data-dentro] :is(.nv-voz,.nv-voltar,.nv-gancho){border-color:#fff7!important;color:#fffaf0!important;background:#0c122080}
+.nv[data-dentro] .nv-creditos{display:none}
+.nv[data-dentro] .nv-detalhe{bottom:auto;top:50%;left:24px;width:min(340px,calc(100% - 48px))}
+.nv[data-dentro] .nv-nota{bottom:auto;top:130px;left:24px}
+@media (max-width:760px){
+.nv[data-dentro] .nv-conto{flex-direction:column;align-items:stretch;gap:12px;padding:70px 16px calc(58px + env(safe-area-inset-bottom))}
+.nv[data-dentro] .nv-texto{max-height:26dvh}
+.nv[data-dentro] .nv-texto p{font-size:16px}
+.nv[data-dentro] .nv-acoes{max-width:none;justify-content:flex-start}
+.nv[data-dentro] .nv-detalhe{top:auto;bottom:calc(46dvh + 8px);left:16px;width:calc(100% - 32px)}
+}

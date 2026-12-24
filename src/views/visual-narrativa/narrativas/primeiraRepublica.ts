@@ -4,7 +4,7 @@ import { TINTA, trecho } from '../kit';
 /** Retratado conhecido não sorteia aparência. */
 const RETRATO = { pele: '#e0b08a' } as const;
 const SOLDADO = { cor: '#3a4a63', calca: '#7a2b33', chapeu: 'quepe', mao: 'fuzil' } as const;
-const BANDEIRA = ['#2f7a4a', '#e3b83a', '#2f7a4a'];
+const BANDEIRA = ['#2f7a4a', '#e3b83a', '#2f4a8a'];
 const URBANOS = ['#3f3a36', '#5b4a3c', '#6a6258', '#42505c'];
 
 export const republicaDaEspada: Narrativa = {

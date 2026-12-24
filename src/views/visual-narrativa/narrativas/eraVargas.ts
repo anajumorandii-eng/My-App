@@ -4,7 +4,7 @@ import { TINTA, trecho } from '../kit';
 const RETRATO = { pele: '#e0b08a' } as const;
 const VARGAS = { pele: '#e0b08a', cor: '#2b2d31', esc: 1.4 } as const;
 const SOLDADO = { cor: '#7c7350', calca: '#7c7350', chapeu: 'quepe', mao: 'fuzil' } as const;
-const BANDEIRA = ['#2f7a4a', '#e3b83a', '#2f7a4a'];
+const BANDEIRA = ['#2f7a4a', '#e3b83a', '#2f4a8a'];
 const RUA = ['#5b4a3c', '#6a6258', '#42505c', '#c98a9a', '#7a5a3a'];
 
 export const governoProvisorio: Narrativa = {

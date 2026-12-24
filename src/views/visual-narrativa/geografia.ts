@@ -1,5 +1,5 @@
 import * as THREE from 'three';
-import { KitBase, grau, type Trio } from './kit';
+import { KitBase, TINTA, grau, type Trio } from './kit';
 import mundo from './mundo.json';
 
 /**
@@ -145,6 +145,12 @@ export class KitGeo extends KitBase {
       else mat.uniforms.sol.value.set(.45, .4, .8).normalize();
     });
   }
+  /** Globo de mesa: os mesmos continentes da Terra, em suporte torneado. */
+  globo([x, y, z]: Trio, r = 1, vel = .25) {
+    this.com('madeira', () => { this.cilindro(TINTA.madeira, [x, y, z], r * .52, r * .07, r * .46, 32); this.cilindro(TINTA.madeira, [x, y + r * .07, z], r * .2, r * .1, r * .08, 24); this.cilindro(TINTA.madeira, [x, y + r * .17, z], r * .07, r * .16, r * .07, 18); });
+    this.com('metal', () => this.anel(TINTA.ouro, [x, y + r * 1.4, z], r * 1.08, r * .03, [0, 0, .4]));
+    this.terra([x, y + r * 1.4, z], r, { vel, eixo: 23 }); return this;
+  }
   /** Sol de desenho: disco que brilha e coroa difusa. */
   estrela([x, y, z]: Trio, r: number, c = '#ffd873') {
     this.por(new THREE.SphereGeometry(r, 40, 28), c, [x, y, z], [0, 0, 0], [1, 1, 1], this.luminoso);
@@ -170,9 +176,12 @@ export class KitGeo extends KitBase {
   /** Nuvem de massa, com chuva ou neve caindo dela. */
   nuvem([x, y, z]: Trio, esc = 1, o: { cor?: string; chuva?: boolean; neve?: boolean; vai?: number } = {}) {
     const c = o.cor ?? (o.chuva ? '#aeb8c2' : '#f6f9fb');
-    // Miolo maciço e bafo em volta: só bafo sumia contra o céu claro, só bola parecia algodão de maquete.
-    this.vivo(() => this.com('liso', () => { for (let i = 0; i < 9; i++) { const u = i / 8 * 2 - 1; this.por(new THREE.SphereGeometry((.2 + .2 * (1 - u * u)) * esc * this.sorte(.85, 1.2), 20, 14), c, [u * .8 * esc, (1 - u * u) * .2 * esc * this.sorte(.2, 1.2), this.sorte(-.22, .22) * esc], [0, 0, 0], [1.15, .78, 1]); } }), (g, t) => { g.position.set(x + Math.sin(t * .13 + x) * (o.vai ?? .2), y, z); });
-    for (let i = 0; i < 9; i++) { const u = i / 8 * 2 - 1, r = (.42 + .34 * (1 - u * u)) * esc * this.sorte(.85, 1.15), dy = (1 - u * u) * .22 * esc * this.sorte(.3, 1.3), dz = this.sorte(-.3, .3) * esc, f = this.sorte(); this.vivo(() => this.bafo(c, [0, 0, 0], r, false, f), (g, t) => g.position.set(x + u * esc + Math.sin(t * .13 + x) * (o.vai ?? .2), y + dy + Math.sin(t * .4 + i) * .02, z + dz)); }
+    // Só fumo, em três camadas: base escura e larga, corpo, topo claro. O miolo de bolas lisas que havia aqui parecia balão.
+    const base = '#' + new THREE.Color(c).multiplyScalar(o.chuva ? .34 : .6).getHexString(), topo = '#' + new THREE.Color(c).lerp(new THREE.Color('#ffffff'), .5).getHexString();
+    this.vivo(() => { for (let i = 0; i < 34; i++) {
+      const u = this.sorte(-1, 1), cheio = Math.sqrt(1 - u * u * .85), camada = i < 11 ? 0 : i < 24 ? 1 : 2, r = [.4, .46, .34][camada] * (.45 + .55 * cheio) * esc * this.sorte(.8, 1.2);
+      this.bafo([base, c, topo][camada], [u * 1.15 * esc, [-.1, .12, .36][camada] * cheio * esc + this.sorte(-.06, .1) * esc, this.sorte(-.4, .4) * esc], r, false, this.sorte());
+    } }, (g, t) => { g.position.set(x + Math.sin(t * .13 + x) * (o.vai ?? .2), y, z); });
     if (o.chuva || o.neve) this.vivo(() => { for (let k = 0; k < 2; k++) for (let i = 0; i < 34; i++) { const p: Trio = [this.sorte(-1, 1) * esc, -this.sorte(0, 1) * y - k * y + y, this.sorte(-.42, .42) * esc]; if (o.neve) this.luzinha('#ffffff', p, .022); else this.por(new THREE.BoxGeometry(.012, .16, .012), '#9fc6e2', p, [0, 0, 0], [1, 1, 1], this.luminoso); } }, (g, t) => { g.position.set(x, -((t * (o.neve ? .5 : 1.9)) % y), z); });
     return this;
   }
@@ -237,7 +246,7 @@ export class KitGeo extends KitBase {
   resfriamento([x, y, z]: Trio, esc = 1) { this.em([x, y, z], () => { const g = new THREE.LatheGeometry(Array.from({ length: 15 }, (_, i) => { const u = i / 14; return new THREE.Vector2(.62 + .55 * (u - .72) ** 2 * 1.9 - .02, u * 2.1); }), 36); this.por(g, '#d8d6cf', [0, 0, 0]); this.cilindro('#5b6064', [0, 1.98, 0], .6, .03, .6, 30); }, 0, esc); return this.fumaca([x, y + 2.05 * esc, z], '#f2f4f5', esc, 5); }
   /** Barragem com a água represada atrás e o jato na frente. */
   represa([x, y, z]: Trio, w = 6, h = 1.8) {
-    return this.em([x, y, z], () => { this.bloco('#c9c2b4', [0, 0, 0], [w, h, .5]); this.bloco('#b9b2a3', [0, 0, .4], [w, h * .45, .5], [0, 0, 0]); this.bloco('#dbd5c8', [0, h, 0], [w + .1, .1, .62]); for (let i = 0; i < 5; i++) { const px = (i - 2) * w / 5.6; this.bloco('#aaa294', [px - w * .06, 0, .6], [.1, h * .92, .35]); this.bloco('#aaa294', [px + w * .06, 0, .6], [.1, h * .92, .35]); this.vivo(() => { this.bloco('#e6f1f3', [0, 0, 0], [w * .095, h * .72, .1], [-.18, 0, 0]); }, (g, t) => { g.position.set(px, .02, .72 + Math.sin(t * 5 + i) * .015); }); } this.agua([0, h * .84, -2.6], w, 4.8, false); });
+    return this.em([x, y, z], () => { this.bloco('#c9c2b4', [0, 0, 0], [w, h, .5]); this.bloco('#b9b2a3', [0, 0, .4], [w, h * .45, .5], [0, 0, 0]); this.bloco('#dbd5c8', [0, h, 0], [w + .1, .1, .62]); for (let i = 0; i < 5; i++) { const px = (i - 2) * w / 5.6; this.bloco('#aaa294', [px - w * .06, 0, .6], [.1, h * .92, .35]); this.bloco('#aaa294', [px + w * .06, 0, .6], [.1, h * .92, .35]); this.vivo(() => this.com('vidro', () => { for (let k = 0; k < 9; k++) { const q = (k - 4) / 9; this.bloco(['#a9c4cc', '#c6d9dd', '#8fb2bd'][(k * 2 + i) % 3], [q * w * .1, 0, this.sorte(-.03, .03)], [w * .0135, h * this.sorte(.68, .74), .07], [-.18, 0, 0]); } }), (g, t) => { g.position.set(px, .02, .72 + Math.sin(t * 5 + i) * .015); }); this.bafo('#dfe9ec', [px, .16, .98], w * .075, false, i * .21); this.bafo('#dfe9ec', [px + .1, .08, 1.15], w * .06, false, i * .37); } this.agua([0, h * .84, -2.6], w, 4.8, false); });
   }
   plataforma([x, y, z]: Trio, esc = 1) {
     return this.em([x, y, z], () => { for (const [a, b] of [[-.8, -.6], [.8, -.6], [.8, .6], [-.8, .6]] as const) this.cilindro('#c9722e', [a, -1.2, b], .11, 2.3); this.bloco('#5b6064', [0, 1, 0], [2.2, .16, 1.7]); this.bloco('#d9b43a', [0, 1.16, 0], [2.24, .04, 1.74]); this.bloco('#e4e2da', [-.6, 1.2, .1], [.7, .6, .9]); for (let i = 0; i < 3; i++) this.bloco('#5b7f94', [-.6, 1.32 + i * .16, .56], [.6, .07, .02]); this.com('metal', () => { for (const [a, b] of [[-1, -1], [1, -1], [1, 1], [-1, 1]] as const) this.viga('#a8433a', [.45 + a * .28, 1.2, b * .28], [.45 + a * .06, 3, b * .06], .025); for (let i = 0; i < 5; i++) { const p = .28 - i * .044, q = p - .044, h0 = 1.2 + i * .36; for (const s of [-1, 1]) { this.viga('#a8433a', [.45 - p, h0, s * p], [.45 + q, h0 + .36, s * q], .014); this.viga('#a8433a', [.45 + p, h0, s * p], [.45 - q, h0 + .36, s * q], .014); } } this.viga('#5b6064', [1, 1.2, -.5], [1.7, 2.1, -.7], .03); }); this.cilindro('#8a9197', [.45, -1.2, 0], .05, 2.4); this.fogo([1.7, 2.1, -.7], .28, false); }, 0, esc);
@@ -247,9 +256,53 @@ export class KitGeo extends KitBase {
     return this.em([0, 0, 0], () => { this.chapa('#2f4a63', [[-2, 0], [1.75, 0], [2.2, .5], [-2.05, .5]], [0, -.08, 0], 0, .9); this.chapa('#8f3a30', [[-1.98, 0], [1.74, 0], [1.8, .1], [-1.99, .1]], [0, -.1, 0], 0, .92); this.bloco('#e8e4da', [-1.7, .42, 0], [.4, .95, .7]); this.bloco('#5b7f94', [-1.49, 1.12, 0], [.02, .12, .6]); this.cilindro('#c9722e', [-1.85, 1.3, 0], .08, .28); for (let i = 0; i < 7; i++) for (let j = 0; j < 3; j++) for (let k = 0; k < (i === 6 ? 1 : 2 + (i + j) % 2); k++) this.bloco(cores[(i * 3 + j * 2 + k) % cores.length], [-1.2 + i * .43, .42 + k * .19, (j - 1) * .27], [.4, .18, .25]); }, 0, esc);
   }
   conteineres([x, y, z]: Trio, cx: number, cz: number, alto = 3, rot = 0) { const c = ['#a8433a', '#3f6c94', '#c98a2e', '#5b8a5c', '#d8d4c8']; return this.em([x, y, z], () => { for (let i = 0; i < cx; i++) for (let j = 0; j < cz; j++) for (let k = 0; k < Math.max(1, alto - (i * 2 + j) % 3); k++) this.bloco(c[(i + j * 2 + k * 3) % 5], [(i - (cx - 1) / 2) * 1.02, k * .4, (j - (cz - 1) / 2) * .5], [.96, .38, .42]); }, rot); }
-  trator(c = '#3f8a4a', esc = 1) { return this.em([0, 0, 0], () => { this.bloco(c, [.28, .3, 0], [.62, .3, .34]); this.bloco(c, [-.22, .24, 0], [.5, .22, .5]); for (const [a, b] of [[-.42, -.2], [-.42, .2], [-.02, -.2], [-.02, .2]] as const) this.viga('#3a3632', [a, .46, b], [a, .92, b], .018); this.bloco(c, [-.22, .92, 0], [.54, .05, .5]); this.cilindro('#3a3632', [.42, .6, .08], .022, .3); for (const s of [-1, 1]) { this.cilindro('#2b2927', [-.26, .27 - .06, s * .32], .27, .12, .27, 20, [Math.PI / 2, 0, 0]); this.cilindro('#e3b83a', [-.26, .27 - .065, s * .32], .12, .13, .12, 16, [Math.PI / 2, 0, 0]); this.cilindro('#2b2927', [.42, .15 - .05, s * .22], .15, .1, .15, 18, [Math.PI / 2, 0, 0]); } }, 0, esc); }
-  colheitadeira(c = '#c9562c', esc = 1) { return this.em([0, 0, 0], () => { this.bloco(c, [-.1, .34, 0], [1.2, .5, .7]); this.bloco('#cfe0e4', [.42, .84, 0], [.34, .32, .56]); this.bloco(c, [.42, 1.16, 0], [.4, .05, .62]); this.viga(c, [-.5, .8, .3], [-.5, 1.05, .95], .06); this.bloco('#5b6064', [.86, .16, 0], [.24, .2, 1.5]); this.vivo(() => { for (let i = 0; i < 6; i++) { const a = i * Math.PI / 3; this.bloco('#e3b83a', [Math.cos(a) * .2, Math.sin(a) * .2 - .015, 0], [.03, .03, 1.44]); } }, (g, t) => { g.position.set(1.04, .32, 0); g.rotation.z = -t * 3; }); for (const s of [-1, 1]) { this.cilindro('#2b2927', [.3, .28 - .08, s * .42], .28, .16, .28, 20, [Math.PI / 2, 0, 0]); this.cilindro('#2b2927', [-.5, .18 - .06, s * .36], .18, .12, .18, 18, [Math.PI / 2, 0, 0]); } }, 0, esc); }
+  trator(c = '#3f8a4a', esc = 1) {
+    return this.em([0, 0, 0], () => {
+      this.com('pintura', () => {
+        this.casco(c, [[.0, .32, .62, .15, .13], [.2, .3, .61, .15, .13], [.5, .29, .55, .14, .12], [.6, .31, .5, .12, .1]], .42); for (const s of [-1, 1]) { const p: [number, number][] = []; for (let i = 0; i <= 8; i++) { const a = .25 + i / 8 * 2.5; p.push([-.26 + Math.cos(a) * .325, .27 + Math.sin(a) * .325]); } for (let i = 0; i < 8; i++) { const [a, b] = [p[i], p[i + 1]]; this.bloco(c, [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2 - .009, s * .32], [.118, .018, .17], [0, 0, Math.atan2(b[1] - a[1], b[0] - a[0])]); } }
+        this.casco(c, [[-.52, .96, .98, .2, .17], [-.46, .955, 1.01, .25, .22], [.02, .955, 1.01, .25, .22], [.08, .96, .98, .2, .17]], .4);
+      });
+      this.com('metal', () => {
+        this.bloco('#2f3234', [.1, .2, 0], [.95, .13, .16]); this.bloco('#232627', [.602, .33, 0], [.012, .15, .19]); for (let i = 0; i < 5; i++) this.bloco('#5a5f62', [.61, .345 + i * .026, 0], [.008, .008, .18]);
+        this.cilindro('#2a2c2e', [.36, .56, .07], .018, .34, .018, 12); this.cilindro('#3a3d3f', [.36, .66, .07], .03, .14, .03, 12); this.viga('#2f3234', [.42, .15, -.24], [.42, .15, .24], .022, 8); this.viga('#2f3234', [-.26, .27, -.34], [-.26, .27, .34], .04, 10);
+        for (const s of [-1, 1]) { this.viga('#2a2c2e', [-.46, .5, s * .21], [-.44, .97, s * .2], .014, 8); this.viga('#2a2c2e', [.0, .5, s * .2], [.03, .97, s * .2], .014, 8); this.bloco('#3a3d3f', [.04, .22, s * .24], [.16, .015, .12]); this.bloco('#3a3d3f', [.04, .33, s * .22], [.12, .015, .09]); for (let i = 0; i < 5; i++) this.bloco('#26292a', [.32 + i * .035, .4, s * .137], [.014, .1, .008]); this.bloco('#e9e4d4', [.28, .52, s * .134], [.4, .025, .008]); }
+        this.anel('#2a2c2e', [-.1, .64, 0], .075, .009, [0, Math.PI / 2, 0]); this.viga('#2a2c2e', [0, .56, 0], [-.1, .64, 0], .01, 6); this.viga('#4a4f50', [-.5, .24, 0], [-.72, .2, 0], .018, 8);
+      });
+      this.com('vidro', () => { for (const s of [-1, 1]) { this.esfera('#e8ecec', [.6, .47, s * .07], .024, [.5, 1, 1], 2); this.esfera('#e8ecec', [.07, .94, s * .16], .02, [.6, 1, 1], 1); } }); this.com('pano', () => { this.bloco('#26292a', [-.28, .5, 0], [.2, .05, .22]); this.bloco('#26292a', [-.38, .55, 0], [.04, .18, .22], [0, 0, .15]); });
+      for (const s of [-1, 1]) { this.pneu([-.26, .27, s * .32], .27, .15, '#e3b83a'); this.pneu([.42, .15, s * .24], .15, .09, '#e3b83a'); }
+    }, 0, esc);
+  }
+  colheitadeira(c = '#c9562c', esc = 1) {
+    return this.em([0, 0, 0], () => {
+      this.com('pintura', () => {
+        this.casco(c, [[-.78, .4, .72, .24, .22], [-.7, .3, .84, .31, .29], [-.2, .26, .88, .33, .31], [.2, .26, .84, .33, .3], [.34, .32, .7, .3, .27]], .35); this.casco(c, [[-.6, .86, .98, .28, .33], [-.2, .86, 1, .28, .34], [.12, .86, .98, .27, .32]], .3);
+        this.casco(c, [[.24, 1.2, 1.24, .24, .2], [.36, 1.2, 1.28, .3, .26], [.62, 1.2, 1.28, .3, .26], [.74, 1.2, 1.24, .26, .22]], .4); this.casco(c, [[.5, .2, .5, .16, .16], [.9, .1, .26, .2, .2]], .3);
+        this.viga(c, [-.4, .92, .26], [-.62, 1.12, 1.05], .055, 14); this.bloco(c, [.98, .1, 0], [.1, .34, 1.84]); for (const s of [-1, 1]) this.leme2(c, s * .92);
+      });
+      this.com('vidro', () => { this.casco('#2a3a42', [[.3, .74, 1.2, .24, .26], [.42, .74, 1.2, .27, .28], [.66, .76, 1.2, .27, .28], [.76, .84, 1.2, .24, .25]], .3); });
+      this.com('metal', () => { for (const s of [-1, 1]) { for (const x of [.3, .74]) this.viga('#3a3d3f', [x, .74, s * .26], [x, 1.22, s * .27], .013, 6); this.viga('#5a5f62', [.36, .3, s * .36], [.52, .76, s * .4], .01, 6); this.viga('#5a5f62', [.48, .3, s * .36], [.62, .76, s * .4], .01, 6); for (let i = 0; i < 4; i++) this.bloco('#5a5f62', [.41 + i * .035, .36 + i * .1, s * .38], [.1, .012, .06]); for (let i = 0; i < 5; i++) this.bloco('#2f3234', [-.55, .5 + i * .05, s * .318], [.26, .02, .012]); this.bloco('#e9e4d4', [-.02, .56, s * .33], [.42, .05, .006]); } this.cilindro('#2f3234', [-.5, .98, -.14], .024, .26, .024, 10); for (let i = 0; i < 24; i++) this.viga('#8d9496', [1.02, .12, -.88 + i * .0765], [1.2, .11, -.88 + i * .0765], .016, 6, .003); });
+      this.vivo(() => { this.com('metal', () => { for (const s of [-.88, -.3, .3, .88]) this.anel('#b98a22', [0, 0, s], .2, .012, [0, 0, 0]); for (let i = 0; i < 6; i++) { const a = i * Math.PI / 3; this.viga('#d9ab33', [Math.cos(a) * .2, Math.sin(a) * .2, -.9], [Math.cos(a) * .2, Math.sin(a) * .2, .9], .012, 6); for (let k = 0; k < 15; k++) this.viga('#6f7476', [Math.cos(a) * .2, Math.sin(a) * .2, -.86 + k * .123], [Math.cos(a) * .27, Math.sin(a) * .27, -.86 + k * .123], .004, 4); } this.viga('#6f7476', [0, 0, -.94], [0, 0, .94], .02, 8); }); }, (g, t) => { g.position.set(1.12, .36, 0); g.rotation.z = -t * 3; });
+      for (const s of [-1, 1]) { this.pneu([.3, .3, s * .42], .3, .2, '#d9ab33'); this.pneu([-.58, .19, s * .34], .19, .12, '#d9ab33'); }
+    }, 0, esc);
+  }
+  private leme2(c: string, z: number) { return this.casco2(c, [[.94, .08], [1.3, .1], [1.34, .16], [1.02, .46], [.94, .44]], z); }
+  private casco2(c: string, pts: readonly (readonly [number, number])[], z: number) { const f = new THREE.Shape(); pts.forEach(([a, b], i) => i ? f.lineTo(a, b) : f.moveTo(a, b)); const g = new THREE.ExtrudeGeometry(f, { depth: .03, bevelEnabled: false }); return this.por(g, c, [0, 0, z - .015]); }
+  /** Pneu de máquina agrícola: garras em V, que é o que o distingue do pneu de carro. */
+  private pneu([x, y, z]: Trio, r: number, l: number, aro: string) {
+    this.roda([x, y, z], r * .95, l, aro); const s = Math.sign(z) || 1;
+    this.com('liso', () => { for (let i = 0; i < 18; i++) { const a = i / 18 * Math.PI * 2; for (const q of [-1, 1]) this.bloco('#201f1e', [x + Math.cos(a) * r * .985 + Math.sin(a) * .012, y + Math.sin(a) * r * .985 - .012, z - s * l * .02 + q * l * .25], [r * .07, .024, l * .56], [0, q * .5, a]); } }); return this;
+  }
   /** Cone vulcânico com cratera; ativo, solta lava e cinza. */
+  /** Onda que quebra: parede d'água com crista curva. Bolas azuis em fila não liam como onda. */
+  onda([x, y, z]: Trio, larg: number, h: number, c = '#3f7f96') {
+    this.vivo(() => {
+      const f = new THREE.Shape(); f.moveTo(-1.9, 0); f.bezierCurveTo(-1, .05, -.55, .5, -.2, .92); f.bezierCurveTo(0, 1.08, .32, 1.04, .42, .78); f.bezierCurveTo(.25, .9, .08, .82, .06, .55); f.bezierCurveTo(.05, .25, .3, .05, .7, 0); f.lineTo(-1.9, 0);
+      const g = new THREE.ExtrudeGeometry(f, { depth: larg, bevelEnabled: false, steps: 28, curveSegments: 18 }), p = g.getAttribute('position'); for (let i = 0; i < p.count; i++) { const u = p.getZ(i) / larg, alto = .72 + .28 * Math.sin(u * 7 + 1) * Math.sin(u * 3.1); p.setXYZ(i, p.getX(i) * h + Math.sin(u * 9) * .12, p.getY(i) * h * alto, p.getZ(i) - larg / 2); } g.computeVertexNormals();
+      this.com('vidro', () => this.por(g, c, [0, 0, 0], [0, -Math.PI / 2, 0]));
+      for (let i = 0; i < 22; i++) { const u = (i + .5) / 22, alto = .72 + .28 * Math.sin(u * 7 + 1) * Math.sin(u * 3.1); this.bafo('#eef5f6', [-(u - .5) * larg, h * alto * .96, .3 * h + this.sorte(-.08, .08)], h * this.sorte(.13, .22), false, this.sorte()); if (i % 2) this.bafo('#e2edef', [-(u - .5) * larg, .08, .75 * h], h * .2, false, this.sorte()); }
+    }, (g, t) => g.position.set(x, y + Math.sin(t * 1.1) * .06, z + Math.sin(t * .7) * .1));
+    return this;
+  }
   vulcao([x, y, z]: Trio, r = 2, h = 2.6, ativo = true) {
     const g = new THREE.LatheGeometry([[r, 0], [r * .72, h * .2], [r * .46, h * .5], [r * .26, h * .82], [r * .19, h], [r * .13, h * .97], [r * .04, h * .84], [0, h * .82]].map(([a, b]) => new THREE.Vector2(a, b)), 40), p = g.attributes.position as THREE.BufferAttribute;
     for (let i = 0; i < p.count; i++) { const a = Math.atan2(p.getZ(i), p.getX(i)), k = 1 + .09 * Math.sin(a * 7 + p.getY(i) * 1.3) * (1 - p.getY(i) / h); p.setX(i, p.getX(i) * k); p.setZ(i, p.getZ(i) * k); } g.deleteAttribute('normal'); g.computeVertexNormals();
@@ -260,7 +313,7 @@ export class KitGeo extends KitBase {
   iceberg([x, y, z]: Trio, r = 1) { return this.em([x, y, z], () => this.com('neve', () => { this.por(new THREE.IcosahedronGeometry(r, 1), '#eaf4f8', [0, 0, 0], [this.sorte(0, 3), this.sorte(0, 3), 0], [1.3, .75, 1]); this.por(new THREE.IcosahedronGeometry(r * .6, 0), '#d9ecf4', [r * .5, r * .3, 0], [.4, 1, 0], [.8, 1.2, .7]); })); }
   /** Prédio baixo de favela ou periferia, empilhado encosta acima. */
   morroOcupado([x, z]: readonly [number, number], fileiras = 4, cols = 6) { const c = ['#c4704a', '#d8a06a', '#a8c4b8', '#e0c98a', '#b9826a', '#cfc4b0']; return this.em([x, 0, z], () => { for (let i = 0; i < fileiras; i++) { this.com('terra', () => this.bloco('#8a6f4e', [0, 0, -i * .8], [cols * .9 + .4, i * .55 + .02, .82])); for (let j = 0; j < cols; j++) { const px = (j - (cols - 1) / 2) * .88 + this.sorte(-.1, .1), h = this.sorte(.55, .95), k = c[Math.floor(this.sorte(0, 5.99))]; this.em([px, i * .55, -i * .8], () => { this.com(this.sorte() > .45 ? 'tijolo' : 'reboco', () => this.bloco(k, [0, 0, 0], [.78, h, .66])); this.bloco('#8f8a80', [0, h, 0], [.84, .05, .72]); this.bloco('#3a2c22', [-.18, 0, .335], [.16, .36, .02]); this.bloco('#5b7f8c', [.17, .24, .335], [.2, .18, .02]); if (this.sorte() > .5) this.cilindro('#3f6c94', [.2, h + .05, -.1], .13, .2); }); } } }); }
-  carroEletrico(c = '#e4e6e4', esc = 1) { return this.em([0, 0, 0], () => { this.bloco(c, [0, .14, 0], [1.1, .22, .5]); this.bloco('#4a6470', [-.05, .36, 0], [.6, .2, .44]); this.bloco(c, [-.05, .54, 0], [.56, .03, .44]); for (const a of [-.34, .34]) for (const s of [-1, 1]) this.cilindro('#2b2927', [a, .12 - .04, s * .25], .12, .08, .12, 16, [Math.PI / 2, 0, 0]); }, 0, esc); }
+  carroEletrico(c = '#e4e6e4', esc = 1) { return this.carro(c, esc * 1.05); }
 
   /** Quadro com o mundo numa projeção. `w` é a largura; a altura sai da projeção. */
   planisferio([x, y, z]: Trio, w: number, proj: Projecao, o: { circulos?: boolean; centro?: readonly [number, number]; rot?: number; inclinar?: number; destaque?: readonly { paises: readonly string[]; cor: string }[] } = {}) {
@@ -291,7 +344,19 @@ export class KitGeo extends KitBase {
   /** Árvore de galhos à mostra: seca de estiagem, queimada, ou torta de Cerrado quando leva copa. */
   arvoreSeca([x, y, z]: Trio, e = 1, o: { copa?: string; cor?: string } = {}) { return this.em([x, y, z], () => { const c = o.cor ?? '#5a4030', t = this.sorte(-.16, .16) * e; this.com('casca', () => { this.viga(c, [0, 0, 0], [t, .42 * e, .04 * e], .07 * e, 8, .055 * e); this.viga(c, [t, .42 * e, .04 * e], [-t * .4, .86 * e, -.03 * e], .055 * e, 7, .035 * e); for (let i = 0; i < 6; i++) { const a = i * 1.05 + t * 9, w = (.95 + (i % 3) * .16) * e, r = .4 * e; this.viga(c, [t * (i % 2), (.5 + (i % 3) * .12) * e, 0], [Math.cos(a) * r, w, Math.sin(a) * r], .024 * e, 5, .009 * e); if (o.copa) this.copa(o.copa, [Math.cos(a) * r, w + .03 * e, Math.sin(a) * r], .2 * e, [1.2, .6, 1.2]); } }); }); }
   /** Ave pernalta de alagado. */
-  garca([x, y, z]: Trio, rot = 0, tuiuiu = false) { return this.em([x, y, z], () => { const b = '#f6f2ea', n = '#2b2723'; for (const s of [-.03, .03]) this.viga('#3a2f28', [0, 0, s], [0, .34, s], .008); this.esfera(b, [0, .42, 0], .1, [1.7, .85, .85]); this.viga(b, [-.12, .43, 0], [-.26, .38, 0], .035, 6, .01); this.viga(tuiuiu ? n : b, [.12, .46, 0], [.18, .66, 0], .022); if (tuiuiu) this.viga('#c9412c', [.12, .46, 0], [.14, .52, 0], .027); this.esfera(tuiuiu ? n : b, [.19, .68, 0], .038); this.viga(tuiuiu ? n : '#d9a03a', [.21, .68, 0], [.34, .64, 0], .012, 5, .003); }, rot); }
+  garca([x, y, z]: Trio, rot = 0, tuiuiu = false) {
+    return this.em([x, y, z], () => {
+      const b = '#e4dfd4', n = '#2b2723';
+      this.com('liso', () => {
+        for (const s of [-.028, .028]) { this.viga('#3a2f28', [0, 0, s], [-.02, .17, s], .006, 6); this.viga('#3a2f28', [-.02, .17, s], [0, .36, s * .8], .007, 6); for (const a of [-.5, 0, .5]) this.viga('#3a2f28', [0, .004, s], [.055 * Math.cos(a), .004, s + .055 * Math.sin(a)], .004, 4); }
+        this.casco(b, [[-.27, .36, .38, .008, .008], [-.2, .345, .405, .035, .025], [-.08, .34, .475, .07, .05], [.04, .35, .5, .078, .05], [.12, .4, .51, .05, .035], [.17, .46, .52, .02, .02]], .85);
+        for (const s of [-1, 1]) this.casco2('#d6d0c3', [[-.26, .37], [-.1, .36], [.06, .4], [.08, .455], [-.04, .47], [-.16, .43]], s * .066);
+        const g = tuiuiu ? n : b, p: Trio[] = tuiuiu ? [[.14, .48, 0], [.18, .56, 0], [.18, .64, 0], [.2, .71, 0]] : [[.13, .47, 0], [.21, .52, 0], [.2, .59, 0], [.15, .64, 0], [.17, .71, 0]];
+        for (let i = 0; i < p.length - 1; i++) { this.viga(g, p[i], p[i + 1], .024 - i * .003, 10, .021 - i * .003); this.esfera(g, p[i + 1], .021 - i * .003, [1, 1, 1], 2); } if (tuiuiu) this.viga('#c9412c', p[0], p[1], .029, 10, .026);
+        const [hx, hy] = p[p.length - 1]; this.esfera(g, [hx + .012, hy + .004, 0], .027, [1.35, 1, .85], 3); this.viga(tuiuiu ? n : '#d9a03a', [hx + .035, hy, 0], [hx + (tuiuiu ? .2 : .15), hy - .03, 0], tuiuiu ? .015 : .009, 8, .002); for (const s of [-1, 1]) this.esfera('#1a1512', [hx + .025, hy + .009, s * .021], .005, [1, 1, 1], 1);
+      });
+    }, rot);
+  }
   /** Mangue: raízes de escora, em arco, saindo da lama. */
   mangue([x, y, z]: Trio, e = 1) { return this.em([x, y, z], () => { this.com('casca', () => { for (let i = 0; i < 8; i++) { const a = i * .785, r = (.3 + (i % 2) * .12) * e; this.viga('#6b4c38', [0, (.42 + (i % 3) * .06) * e, 0], [Math.cos(a) * r * .75, .3 * e, Math.sin(a) * r * .75], .022 * e, 6); this.viga('#6b4c38', [Math.cos(a) * r * .75, .3 * e, Math.sin(a) * r * .75], [Math.cos(a) * r, -.05, Math.sin(a) * r], .022 * e, 6); } this.viga('#6b4c38', [0, .4 * e, 0], [.04 * e, .95 * e, 0], .045 * e, 7); }); for (let i = 0; i < 7; i++) { const a = i * .9; this.copa('#4f7a3f', [Math.cos(a) * .26 * e, (.95 + (i % 3) * .1) * e, Math.sin(a) * .26 * e], .22 * e, [1.1, .8, 1.1]); } }); }
   /** Peixe que nada no lugar em que foi posto. */

@@ -47,6 +47,32 @@ Pedido de 23/12/2026: "mais realista". O motor trocou formas de brinquedo por:
 Todo modelo entra pelos `.bin` antes do primeiro ato. Sem eles a cena abre sem
 gente, nunca com o boneco antigo.
 
+### Cenário fotografado e tela inteira
+
+Pedidos seguintes: "quero o cenário mais realista, uma imersão mesmo" e "as
+casas também, quero todos os detalhes".
+
+- **Paisagem em 360 graus** (`paisagem-*.webp`, `alto-*.webp`): a foto do lugar
+  fecha o horizonte e ilumina a cena; o chão se dissolve nela entre 15 e 27
+  unidades. Substitui os morros de malha simples. Gerador:
+  `scripts/gerar-paisagens-narrativas.py`.
+- **Plantas fotografadas** (`mata.ts`, `mata.webp`): árvore, arbusto e capim em
+  cartões com relevo. Gerador: `scripts/gerar-mata-narrativas/`.
+- **Imagem de cinema** (`imagem.ts`): sombra de contato, desfoque de
+  profundidade, brilho e curva de filme. Aparelho lento cai sozinho para o modo
+  `leve`, sem esses passos.
+- **Câmera na altura de quem está no lugar.** Mapa segue visto de cima.
+- **Escala de gente:** 1 unidade vale cerca de 2,7 m. Porta, janela, andar e
+  veículo seguem essa medida, com telha, caixilho, sacada, roda e degrau
+  desenhados um a um.
+- **Entrar na cena:** botão que leva a narrativa à tela inteira, com a narração
+  como legenda. Sai pelo mesmo botão ou por Esc. Onde o navegador não oferece
+  tela inteira (iPhone), a cena ocupa a janela.
+
+Armadilhas que custaram retrabalho: normal zerada na malha vira risco branco;
+teto que faz sombra apaga a sala; profundidade lida em meia resolução precisa
+ser alinhada ao texel, senão risca faixas no mapa.
+
 ### Créditos (CC BY 4.0, com crédito também na tela)
 
 | Modelo | Autoria | Sketchfab |
@@ -62,13 +88,13 @@ gente, nunca com o boneco antigo.
 | Sheep | Odin Branigan | 6d103dd6847b4b0baf0807294b186054 |
 | Caravel Ship | Ginny Sutton | c9819a0e8a57429f888b74978219fb7a |
 
-Fotos de materiais, céu e folhagem: Poly Haven (CC0). Geradores em
+Fotos de materiais, céu, paisagens e plantas: Poly Haven (CC0). Geradores em
 `scripts/gerar-*-narrativas*`.
 
 ## Estado
 
-História: 49 de 49. Geografia: 19 de 63 (Terra e cartografia, relevo, clima,
-águas, biomas e domínios). A lista por ID está em
+História: 49 de 49. Geografia: 30 de 63 (Terra e cartografia, relevo, clima,
+águas, biomas e domínios, população e energia). A lista por ID está em
 `src/views/visual-narrativa/registro.ts`. Prontos: o piloto (O Mundo Grego,
 Primeira Guerra Mundial e Guerra Fria), os seis capítulos do Brasil Colônia e
 da Independência, os quatro do Império, os três da Primeira República, os três

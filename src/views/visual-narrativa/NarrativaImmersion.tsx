@@ -1,5 +1,5 @@
 import React, { useCallback, useEffect, useRef, useState } from 'react';
-import { ArrowLeft, ArrowRight, Moon, Pause, Play, RotateCcw, RotateCw, Sun, Volume2, VolumeX, Waves, X, ZoomIn, ZoomOut } from 'lucide-react';
+import { ArrowLeft, ArrowRight, Maximize2, Minimize2, Moon, Pause, Play, RotateCcw, RotateCw, Sun, Volume2, VolumeX, Waves, X, ZoomIn, ZoomOut } from 'lucide-react';
 import { useLiveReducedMotion } from '../../hooks/useLiveReducedMotion';
 import { criarPalco, type Palco } from './palco';
 import { criarAmbiente, sonsDoAto, type Ambiente } from './som';
@@ -42,11 +42,13 @@ export function NarrativaImmersion({ narrativa }: { narrativa: Narrativa }) {
   const [detalhe, setDetalhe] = useState<number | null>(null);
   const [perto, setPerto] = useState(false);
   const [semCena, setSemCena] = useState(false);
+  /** Tela inteira: só a cena, com a narração como legenda. */
+  const [dentro, setDentro] = useState(false);
   const [escolhido, setEscolhido] = useState<TemaDaNarrativa | null>(null);
   const [doApp, setDoApp] = useState(temaDoApp);
   const parado = useLiveReducedMotion();
   const tema = escolhido ?? doApp, ato = atos[i], ultimo = i === atos.length - 1;
-  const raiz = useRef<HTMLDivElement>(null), rotulos = useRef<HTMLDivElement>(null), palco = useRef<Palco | null>(null);
+  const secao = useRef<HTMLElement>(null), botaoDaCena = useRef<HTMLButtonElement>(null), raiz = useRef<HTMLDivElement>(null), rotulos = useRef<HTMLDivElement>(null), palco = useRef<Palco | null>(null);
   const audio = useRef<{ ctx: AudioContext; ambiente: Ambiente } | null>(null);
 
   useEffect(() => { const o = new MutationObserver(() => setDoApp(temaDoApp())); o.observe(document.documentElement, { attributes: true, attributeFilter: ['class'] }); return () => o.disconnect(); }, []);
@@ -68,6 +70,16 @@ export function NarrativaImmersion({ narrativa }: { narrativa: Narrativa }) {
   }, [tocou, som, pausado, ato]);
   useEffect(() => { audio.current?.ambiente.baixar(contando && voz); }, [contando, voz, ato, som, pausado]);
   useEffect(() => () => { audio.current?.ambiente.parar(); void audio.current?.ctx.close(); audio.current = null; }, []);
+
+  const entrar = () => { setDentro(true); setTocou(true); void secao.current?.requestFullscreen?.().catch(() => undefined); };
+  const sair = useCallback(() => { setDentro(false); if (document.fullscreenElement) void document.exitFullscreen().catch(() => undefined); botaoDaCena.current?.focus({ preventScroll: true }); }, []);
+  useEffect(() => {
+    if (!dentro) return;
+    // O iPhone não abre tela cheia para uma página: ali a cena cobre a janela, e Esc e a rolagem precisam ser tratados aqui.
+    const tecla = (e: KeyboardEvent) => { if (e.key === 'Escape') sair(); }, mudou = () => { if (!document.fullscreenElement) setDentro(false); }, antes = document.documentElement.style.overflow;
+    document.documentElement.style.overflow = 'hidden'; window.addEventListener('keydown', tecla); document.addEventListener('fullscreenchange', mudou);
+    return () => { document.documentElement.style.overflow = antes; window.removeEventListener('keydown', tecla); document.removeEventListener('fullscreenchange', mudou); };
+  }, [dentro, sair]);
 
   const ir = useCallback((n: number) => { setI(n); setPerto(false); setDetalhe(null); palco.current?.irPara(n); }, []);
   const parar = useCallback(() => { setContando(false); if (temVoz()) window.speechSynthesis.cancel(); }, []);
@@ -98,7 +110,7 @@ export function NarrativaImmersion({ narrativa }: { narrativa: Narrativa }) {
     setPausado(false); setTocou(true); if (ultimo) ir(0); else if (detalhe !== null) olhar(null); setContando(true);
   };
 
-  return <section className="nv" data-tema={tema} data-narrativa={narrativa.id} aria-label={`História em cena: ${narrativa.nome}`} style={variaveis(narrativa.materia, tema) as React.CSSProperties}>
+  return <section ref={secao} className="nv" data-dentro={dentro || undefined} data-tema={tema} data-narrativa={narrativa.id} aria-label={`História em cena: ${narrativa.nome}`} style={variaveis(narrativa.materia, tema) as React.CSSProperties}>
     <div className="nv-palco" ref={raiz} role="group" aria-label={`Cenário: ${ato.onde}, ${ato.quando}`} data-sem-cena={semCena || undefined}>
       <div className="nv-cabeca" data-nv-obstaculo="">
         <p className="nv-lugar"><strong>{ato.quando}</strong><span>{ato.onde}</span></p>
@@ -114,6 +126,7 @@ export function NarrativaImmersion({ narrativa }: { narrativa: Narrativa }) {
       </aside>}
       {semCena ? <p className="nv-aviso" role="status">Este aparelho não abriu a cena em 3D. A história continua completa no texto abaixo.</p>
         : <div className="nv-camera" role="group" aria-label="Câmera" data-nv-obstaculo="">
+          <button type="button" ref={botaoDaCena} aria-label={dentro ? 'Sair da tela inteira' : 'Entrar na cena em tela inteira'} aria-pressed={dentro} onClick={() => dentro ? sair() : entrar()}>{dentro ? <Minimize2 aria-hidden="true" /> : <Maximize2 aria-hidden="true" />}</button>
           <button type="button" aria-label="Girar cenário para a esquerda" onClick={() => palco.current?.girar(-28)}><RotateCcw aria-hidden="true" /></button>
           <button type="button" aria-label="Girar cenário para a direita" onClick={() => palco.current?.girar(28)}><RotateCw aria-hidden="true" /></button>
           <button type="button" aria-label={perto ? 'Afastar câmera' : 'Aproximar câmera'} aria-pressed={perto} onClick={() => { palco.current?.aproximar(!perto); setPerto(!perto); }}>{perto ? <ZoomOut aria-hidden="true" /> : <ZoomIn aria-hidden="true" />}</button>

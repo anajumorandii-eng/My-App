@@ -18,6 +18,8 @@ const geoRelevo = () => import('./narrativas/geoRelevo');
 const geoClima = () => import('./narrativas/geoClima');
 const geoAguas = () => import('./narrativas/geoAguas');
 const geoBiomas = () => import('./narrativas/geoBiomas');
+const geoGente = () => import('./narrativas/geoGente');
+const geoEnergia = () => import('./narrativas/geoEnergia');
 const recente = () => import('./narrativas/brasilRecente');
 const povos = () => import('./narrativas/povosEEstados');
 const americas = () => import('./narrativas/americas');
@@ -99,4 +101,15 @@ export const NARRATIVAS: Record<string, Cena> = {
   'summary-geografia-biogeografia-do-brasil-i': cena(() => geoBiomas().then(m => m.biogeoBrasilI)),
   'summary-geografia-biogeografia-do-brasil-ii': cena(() => geoBiomas().then(m => m.biogeoBrasilII)),
   'summary-geografia-dominios-morfoclimaticos': cena(() => geoBiomas().then(m => m.dominios)),
+  'summary-geografia-dinamica-demografica': cena(() => geoGente().then(m => m.demografia)),
+  'geo-bonus-demografico': cena(() => geoGente().then(m => m.populacaoAtiva)),
+  'summary-geografia-estrutura-etnica-e-fluxos-migratorios': cena(() => geoGente().then(m => m.etnias)),
+  'summary-geografia-mobilidade-populacional': cena(() => geoGente().then(m => m.mobilidade)),
+  'summary-geografia-geografia-das-religioes': cena(() => geoGente().then(m => m.religioes)),
+  'summary-geografia-geografia-do-turismo': cena(() => geoGente().then(m => m.turismo)),
+  'summary-geografia-combustiveis-fosseis-e-biocombustiveis-no-brasil': cena(() => geoEnergia().then(m => m.combustiveis)),
+  'summary-geografia-energia-eletrica-no-brasil': cena(() => geoEnergia().then(m => m.energiaBrasil)),
+  'summary-geografia-energia-eletrica-no-mundo': cena(() => geoEnergia().then(m => m.energiaMundo)),
+  'summary-geografia-matriz-energetica': cena(() => geoEnergia().then(m => m.matriz)),
+  'summary-geografia-desafios-ambientais-do-seculo-xxi': cena(() => geoEnergia().then(m => m.desafios)),
 };

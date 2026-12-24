@@ -4,7 +4,7 @@ import type { Kit } from './cenario';
 export type LuzDoAto = 'dia' | 'tarde' | 'noite' | 'guerra' | 'inverno' | 'espaco';
 export type ChaoDoAto = 'grama' | 'areia' | 'neve' | 'lama' | 'cidade' | 'mata' | 'mar' | 'palco' | 'mapa' | 'pedra' | 'espaco';
 /** O que se vê além da ação. Em `palco`, é a sala em volta. */
-export type FundoDoAto = 'colinas' | 'campos' | 'dunas' | 'montanhas' | 'serra' | 'sertao' | 'andes' | 'floresta' | 'devastado' | 'casario' | 'metropole' | 'fabricas' | 'antiga' | 'mar' | 'costa' | 'nada' | 'gabinete' | 'palacio' | 'nave' | 'moderno' | 'galpao' | 'pedra';
+export type FundoDoAto = 'colinas' | 'campos' | 'dunas' | 'montanhas' | 'serra' | 'sertao' | 'andes' | 'floresta' | 'devastado' | 'casario' | /** O casario de hoje, sem carroça nem poço. */ 'bairro' | /** Casas de barro e palmeiras do Oriente Médio, sem templo grego. */ 'oriente' | 'metropole' | 'fabricas' | 'antiga' | 'mar' | 'costa' | 'nada' | 'gabinete' | 'palacio' | 'nave' | 'moderno' | 'galpao' | 'pedra';
 export type SomDoAto = 'vento' | 'mar' | 'passaros' | 'grilos' | 'multidao' | 'fogo' | 'artilharia' | 'chuva' | 'sino' | 'maquinas' | 'trem' | 'tambor' | 'mata';
 /** Um ponto da cena que a câmera visita e que se toca para saber mais. */
 export interface Detalhe { t: string; em: Ponto; /** O que olhar ali e o que aquilo significa no capítulo. */ nota: string; /** Distância da câmera no plano fechado. */ d?: number }
