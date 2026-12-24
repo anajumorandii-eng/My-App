@@ -1,14 +1,6 @@
 import type { Narrativa } from '../tipos';
-import type { Kit } from '../cenario';
+import { barco, executivo, operario, rua, torre } from '../pecas';
 import { gente, lida } from '../turma';
-
-const executivo = (i: number) => ({ ...gente(i), cor: ['#2f3440', '#4a4038', '#38464a', '#54404a'][i % 4], calca: '#2f3440' });
-const operario = (i: number) => ({ ...lida(i), cor: ['#3f6c94', '#4a7088', '#35607f'][i % 3], calca: '#35506a', chapeu: 'capacete' as const });
-/** Pista ao longo do eixo x. */
-const rua = (k: Kit, z: number, w = 12, l = 1.4) => { k.com('pedra', () => k.bloco('#4a4a4c', [0, -.02, z], [w, .05, l])); for (let i = 0; i < w / .8; i++) k.bloco('#e8d9a0', [-w / 2 + .4 + i * .8, .032, z], [.42, .006, .035]); };
-/** Torre de vidro, com caixilho por andar. */
-const torre = (k: Kit, x: number, z: number, h: number, w = .7, cor = '#6f93a8') => k.em([x, 0, z], () => { k.com('metal', () => k.bloco(cor, [0, 0, 0], [w, h, w * .8])); for (let j = 0; j < h / .16; j++) k.bloco('#d5dde0', [0, .06 + j * .16, 0], [w + .02, .025, w * .8 + .02]); for (let i = 0; i < 5; i++) k.bloco('#c2ccd0', [-w / 2 + i * w / 4, 0, w * .405], [.018, h, .015]); k.viga('#6a7278', [0, h, 0], [0, h + .5, 0], .014); });
-const barco = (k: Kit, esc = 1, c = '#6a4a34') => k.em([0, 0, 0], () => { k.com('madeira', () => k.casco(c, [[-1, .02, .3, .2, .26], [0, -.05, .28, .24, .3], [.9, .02, .34, .1, .16], [1.15, .1, .4, .01, .03]])); k.bloco('#efe6d2', [-.45, .3, 0], [.5, .4, .36]); k.bloco('#22303a', [-.19, .46, 0], [.012, .12, .28]); k.viga('#6a5a48', [.2, .3, 0], [.2, 1.1, 0], .02); }, 0, esc);
 
 export const desigualdades: Narrativa = {
   id: 'summary-geografia-desigualdades-globais', nome: 'Desigualdades Globais', materia: 'geografia',

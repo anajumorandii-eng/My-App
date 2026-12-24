@@ -25,6 +25,8 @@ const geoOriente = () => import('./narrativas/geoOriente');
 const geoOrdem = () => import('./narrativas/geoOrdem');
 const geoEconomia = () => import('./narrativas/geoEconomia');
 const geoIndustria = () => import('./narrativas/geoIndustria');
+const geoBrasil = () => import('./narrativas/geoBrasil');
+const geoMundo = () => import('./narrativas/geoMundo');
 const recente = () => import('./narrativas/brasilRecente');
 const povos = () => import('./narrativas/povosEEstados');
 const americas = () => import('./narrativas/americas');
@@ -136,4 +138,18 @@ export const NARRATIVAS: Record<string, Cena> = {
   'summary-geografia-industria-ii': cena(() => geoIndustria().then(m => m.industria2)),
   'summary-geografia-cartografia-digital': cena(() => geoIndustria().then(m => m.cartografiaDigital)),
   'summary-geografia-linguagem-cartografica': cena(() => geoIndustria().then(m => m.linguagemCartografica)),
+  'summary-geografia-o-espaco-agrario-brasileiro': cena(() => geoBrasil().then(m => m.agrario)),
+  'summary-geografia-o-espaco-industrial-brasileiro-i': cena(() => geoBrasil().then(m => m.industrialBrasil1)),
+  'summary-geografia-o-espaco-industrial-brasileiro-ii': cena(() => geoBrasil().then(m => m.industrialBrasil2)),
+  'summary-geografia-o-espaco-urbano-i': cena(() => geoBrasil().then(m => m.urbano1)),
+  'summary-geografia-o-espaco-urbano-ii': cena(() => geoBrasil().then(m => m.urbano2)),
+  'summary-geografia-os-fluxos-do-comercio-externo': cena(() => geoBrasil().then(m => m.comercioExterno)),
+  'summary-geografia-paisagem-espaco-geografico-e-ciencia-geografica': cena(() => geoBrasil().then(m => m.paisagem)),
+  'summary-geografia-geopolitica-ambiental': cena(() => geoMundo().then(m => m.geopoliticaAmbiental)),
+  'summary-geografia-politicas-ambientais-brasileiras': cena(() => geoMundo().then(m => m.politicasAmbientais)),
+  'summary-geografia-producao-agricola-mundial': cena(() => geoMundo().then(m => m.agricolaMundial)),
+  'summary-geografia-producao-mineral': cena(() => geoMundo().then(m => m.producaoMineral)),
+  'summary-geografia-representacoes-graficas-e-cartograficas': cena(() => geoMundo().then(m => m.representacoes)),
+  'summary-geografia-tensoes-geopoliticas-na-europa': cena(() => geoMundo().then(m => m.europa)),
+  'summary-geografia-africa-no-mundo-atual': cena(() => geoMundo().then(m => m.africa)),
 };
