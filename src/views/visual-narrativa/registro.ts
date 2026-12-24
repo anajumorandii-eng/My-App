@@ -37,6 +37,7 @@ const socTrabalho = () => import('./narrativas/socTrabalho');
 const socMetodo = () => import('./narrativas/socMetodo');
 const atuPoder = () => import('./narrativas/atuPoder');
 const atuConflitos = () => import('./narrativas/atuConflitos');
+const letOrigens = () => import('./narrativas/letOrigens');
 const recente = () => import('./narrativas/brasilRecente');
 const povos = () => import('./narrativas/povosEEstados');
 const americas = () => import('./narrativas/americas');
@@ -238,4 +239,11 @@ export const NARRATIVAS: Record<string, Cena> = {
   'atu-ira': cena(() => atuConflitos().then(m => m.ira)),
   'atu-libano-iemen': cena(() => atuConflitos().then(m => m.libanoIemen)),
   'atu-palestina-israel': cena(() => atuConflitos().then(m => m.palestinaIsrael)),
+  'summary-literatura-a-arte-e-suas-linguagens': cena(() => letOrigens().then(m => m.arteELinguagens)),
+  'summary-literatura-texto-literario-x-texto-nao-literario': cena(() => letOrigens().then(m => m.literarioENao)),
+  'summary-literatura-trovadorismo-e-humanismo': cena(() => letOrigens().then(m => m.trovadorismo)),
+  'summary-literatura-renascimento-e-camoes': cena(() => letOrigens().then(m => m.camoes)),
+  'summary-literatura-brasil-primeiros-registros': cena(() => letOrigens().then(m => m.primeirosRegistros)),
+  'summary-literatura-a-estetica-barroca': cena(() => letOrigens().then(m => m.barroco)),
+  'summary-literatura-a-estetica-neoclassica': cena(() => letOrigens().then(m => m.neoclassico)),
 };

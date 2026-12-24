@@ -10,6 +10,7 @@ export const ACENTO: Record<Materia, Record<TemaDaNarrativa, string>> = {
   filosofia: { noite: '#c9b4ee', caderno: '#5b3f8c' },
   sociologia: { noite: '#efc27a', caderno: '#80500f' },
   atualidades: { noite: '#f5868a', caderno: '#a3321c' },
+  literatura: { noite: '#eba4c4', caderno: '#8a2d58' },
 };
 export const CASCA = {
   noite: { bg: '#14110f', painel: '#1e1a17', tinta: '#f6eee2', suave: '#c3b6a6', sobre: '#1d120d', linha: '#f6eee226' },

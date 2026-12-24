@@ -37,7 +37,7 @@ export interface Ato {
 
 export interface Narrativa {
   id: string;
-  materia: 'historia' | 'geografia' | 'filosofia' | 'sociologia' | 'atualidades';
+  materia: 'historia' | 'geografia' | 'filosofia' | 'sociologia' | 'atualidades' | 'literatura';
   /** Nome da história, dito no convite para assistir. */
   nome: string;
   atos: readonly Ato[];
