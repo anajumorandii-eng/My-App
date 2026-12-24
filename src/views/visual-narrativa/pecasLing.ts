@@ -53,3 +53,5 @@ export const onibus = (k: Kit, c = '#3f7a9a', esc = 1) => k.em([0, 0, 0], () => 
 }, 0, esc);
 /** Ímã em ferradura; as pontas apontam para baixo (rot 0) ou para o lado, conforme o giro. */
 export const ima = (k: Kit, p: Trio, r = .3, giro = 0) => k.em(p, () => k.com('metal', () => { k.anel('#c83a30', [0, 0, 0], r, r * .24, [0, 0, giro], Math.PI); const c = Math.cos(giro), s = Math.sin(giro); for (const l of [-1, 1]) { const a: Trio = [l * r * c, l * r * s, 0]; k.viga('#c83a30', a, [a[0] + s * r * .5, a[1] - c * r * .5, 0], r * .24, 16); k.viga('#dfe4e6', [a[0] + s * r * .5, a[1] - c * r * .5, 0], [a[0] + s * r * .85, a[1] - c * r * .85, 0], r * .25, 16); } }));
+/** Vírgula recortada em madeira pintada, em pé; `e` é a altura aproximada. */
+export const virgula = (k: Kit, p: Trio, e = 1, c = '#a83a30') => k.em(p, () => k.com('pintura', () => k.chapa(c, [[-.16, .02], [.02, .1], [.16, .24], [.25, .42], [.27, .6], [.21, .76], [.08, .85], [-.08, .85], [-.21, .75], [-.25, .6], [-.2, .46], [-.08, .38], [.04, .37], [.02, .26], [-.06, .14]], [0, 0, 0], 0, .16)), 0, e);

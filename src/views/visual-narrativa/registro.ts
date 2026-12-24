@@ -48,6 +48,7 @@ const entLeitura = () => import('./narrativas/entLeitura');
 const graBase = () => import('./narrativas/graBase');
 const graFrase = () => import('./narrativas/graFrase');
 const graPonto = () => import('./narrativas/graPonto');
+const graOracao = () => import('./narrativas/graOracao');
 const recente = () => import('./narrativas/brasilRecente');
 const povos = () => import('./narrativas/povosEEstados');
 const americas = () => import('./narrativas/americas');
@@ -317,4 +318,11 @@ export const NARRATIVAS: Record<string, Cena> = {
   'summary-gramatica-mecanismo-de-regencia': cena(() => graPonto().then(m => m.regencia)),
   'summary-gramatica-crase': cena(() => graPonto().then(m => m.crase)),
   'summary-gramatica-processos-de-formacao-de-palavras': cena(() => graPonto().then(m => m.formacao)),
+  'summary-gramatica-funcoes-sintaticas-nominais-e-vocativo': cena(() => graOracao().then(m => m.funcoesNominais)),
+  'summary-gramatica-tipos-de-sujeito': cena(() => graOracao().then(m => m.sujeito)),
+  'summary-gramatica-vozes-verbais': cena(() => graOracao().then(m => m.vozes)),
+  'summary-gramatica-oracoes-substantivas': cena(() => graOracao().then(m => m.substantivas)),
+  'summary-gramatica-oracoes-adjetivas': cena(() => graOracao().then(m => m.adjetivas)),
+  'summary-gramatica-oracoes-adverbiais': cena(() => graOracao().then(m => m.adverbiais)),
+  'summary-gramatica-oracoes-coordenadas': cena(() => graOracao().then(m => m.coordenadas)),
 };
