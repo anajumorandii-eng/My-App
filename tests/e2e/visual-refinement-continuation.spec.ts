@@ -101,6 +101,7 @@ for (const [subject, id] of chapters.filter(([, id]) => temNarrativa(id))) {
     expect(await atos.count()).toBeGreaterThanOrEqual(4);
 
     // Mexer na câmera não troca de ato.
+    await historia.getByRole('button', { name: 'Mais opções da cena' }).click();
     await historia.getByRole('button', { name: 'Girar cenário para a direita' }).click();
     await historia.getByRole('button', { name: 'Aproximar câmera' }).click();
     await expect(historia.getByRole('button', { name: 'Afastar câmera' })).toHaveAttribute('aria-pressed', 'true');

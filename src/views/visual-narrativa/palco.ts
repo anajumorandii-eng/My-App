@@ -1,8 +1,11 @@
+import { carregarMata } from './mata';
 import * as THREE from 'three';
 import { rendererCompartilhado } from '../../features/daily-plan/cenas/estudio3d';
 import { Kit } from './cenario';
 import { criarMateriais, grau, suave, type CenaMontada } from './kit';
-import { VAZIA_DO_CEU, carregarCeu, carregarFolhas, carregarTramas, criarAbobada } from './materia';
+import { apontarCeu, carregarCeu, carregarFolhas, carregarTramas, criarAbobada, horizonte, type FotoDoCeu } from './materia';
+import { criarImagem } from './imagem';
+import { ehSala, paisagemDo } from './cenario';
 import { carregarGente } from './gente';
 import { CEU, type Ceu, type TemaDaNarrativa } from './tinta';
 import type { Ato, Narrativa } from './tipos';
@@ -32,6 +35,15 @@ export interface Palco {
   destruir(): void;
 }
 
+/** Revelação da foto conforme a hora do ato: a mesma serra serve ao meio-dia e ao fim da tarde. */
+const REVELA: Partial<Record<Ato['luz'], { tinge: string; cor: number }>> = { dia: { tinge: '#ffffff', cor: 1 }, tarde: { tinge: '#ffd3a0', cor: .92 }, noite: { tinge: '#33456e', cor: .55 }, guerra: { tinge: '#cbbba8', cor: .5 }, inverno: { tinge: '#e6eef6', cor: .6 } };
+const ACESO: Record<Ato['luz'], number> = { dia: .3, tarde: .75, noite: 1.7, guerra: 1.2, inverno: .6, espaco: 1.6 };
+/** Lâmpada e janela dentro de casa, copa na mata: o pôr do sol chega coado, e puro tingia tudo de laranja. */
+const BRANCO = new THREE.Color('#fff3e4');
+const emSala = (a: Ato) => a.chao !== 'mapa' && ehSala(a);
+/** A cor do ar em cada luz. Mapa, espaço e aula ficam de fora: ali a cor é informação. */
+const AR: Record<Ato['luz'], string> = { dia: '#ffe6bd', tarde: '#ffd9a6', noite: '#6d83ad', guerra: '#cdb79c', inverno: '#dfe6ec', espaco: '#ffffff' };
+const UNE = (a: Ato) => a.chao === 'mapa' || a.chao === 'espaco' ? 0 : emSala(a) ? .55 : a.luz === 'noite' || a.luz === 'dia' ? .72 : 1;
 const lerpHex = (a: string, b: string, u: number) => new THREE.Color(a).lerp(new THREE.Color(b), u);
 
 /**
@@ -43,7 +55,7 @@ export function criarPalco(raiz: HTMLElement, narrativa: Narrativa, rotulos: HTM
   const { renderer, ambiente } = rendererCompartilhado();
   const tela = renderer.domElement; tela.style.touchAction = 'pan-y'; tela.style.cursor = 'grab'; tela.setAttribute('aria-hidden', 'true');
   raiz.prepend(tela);
-  const cena = new THREE.Scene(), camera = new THREE.PerspectiveCamera(36, 1, .3, 150);
+  const cena = new THREE.Scene(), camera = new THREE.PerspectiveCamera(40, 1, .3, 150);
   cena.environment = ambiente; cena.environmentIntensity = .22;
   const materiais = criarMateriais();
   let { tema, parado, pausado } = inicial, atual = inicial.ato, anterior = inicial.ato;
@@ -52,7 +64,7 @@ export function criarPalco(raiz: HTMLElement, narrativa: Narrativa, rotulos: HTM
   let voo = 1, tempo = 0, desde = 0, giro = 0, giroAlvo = 0, inclina = 0, inclinaAlvo = 0, zoom = 1, zoomAlvo = 1, vivo = true, visivel = true, quadro = 0, ultimo = 0, largura = 1, altura = 1;
 
   const neblina = new THREE.Fog('#ffffff', 28, 74); cena.fog = neblina;
-  const { malha: domo, u: ceuNaTela } = criarAbobada(); domo.renderOrder = -2; cena.add(domo);
+  const imagem = criarImagem(renderer), domo = criarAbobada(); domo.renderOrder = -2; cena.add(domo);
   const estrelas = new THREE.Points(new THREE.BufferGeometry(), new THREE.PointsMaterial({ color: '#dfe8ff', size: 1.6, sizeAttenuation: false, fog: false, transparent: true, opacity: 0 }));
   estrelas.geometry.setFromPoints(Array.from({ length: 320 }, (_, i) => { const s = (n: number) => { const v = Math.sin(i * n + 3.7) * 43758.5; return v - Math.floor(v); }, a = s(12.99) * 6.283, h = .01 + s(78.23) * .6; return new THREE.Vector3(Math.cos(a) * Math.cos(h) * 100, Math.sin(h) * 100, Math.sin(a) * Math.cos(h) * 100); })); cena.add(estrelas);
   const hemi = new THREE.HemisphereLight('#fff', '#888', 1), sol = new THREE.DirectionalLight('#fff', 2), quente = new THREE.PointLight('#ff9a48', 0, 9, 1.6);
@@ -73,14 +85,14 @@ export function criarPalco(raiz: HTMLElement, narrativa: Narrativa, rotulos: HTM
     const pontos = ato.rotulos ?? [], parada = Math.floor((tAto - VISITA_DE) / VISITA);
     const perto = i !== atual || voo < 1 ? null : focado ?? (passeio && !parado && tAto > VISITA_DE && parada < pontos.length ? parada : null), r = perto === null ? null : pontos[perto];
     // O mapa se lê de cima. O resto se vê da altura de quem está lá, com horizonte.
-    const altura = mapa ? c.alt ?? 44 : THREE.MathUtils.clamp((c.alt ?? 24) * .6, 9, 21);
+    const dentro = emSala(ato), altura = mapa ? c.alt ?? 44 : dentro ? THREE.MathUtils.clamp((c.alt ?? 24) * .5, 8, 15) : THREE.MathUtils.clamp((c.alt ?? 24) * .22, 3.4, 8);
     const quer = r
-      ? { ang: (c.ang ?? 18) + THREE.MathUtils.clamp(r.em[0] * 3, -16, 16), alt: mapa ? 30 : 9, dist: r.d ?? (mapa ? 7 : 6.2), x: r.em[0] * .94, y: Math.max(.35, r.em[1] * .6), z: r.em[2] }
-      : { ang: c.ang ?? 18, alt: altura, dist: (c.dist ?? 17.5) * .8, x: c.alvo?.[0] ?? 0, y: c.alvo?.[1] ?? 1.1, z: c.alvo?.[2] ?? 0 };
+      ? { ang: (c.ang ?? 18) + THREE.MathUtils.clamp(r.em[0] * 3, -16, 16), alt: mapa ? 30 : 6, dist: r.d ?? (mapa ? 7 : 4.6), x: r.em[0] * .94, y: Math.max(.35, r.em[1] * .6), z: r.em[2] }
+      : { ang: c.ang ?? 18, alt: altura, dist: (c.dist ?? 17.5) * (mapa ? .74 : ato.chao === 'espaco' ? .72 : dentro ? .62 : .57), x: c.alvo?.[0] ?? 0, y: (c.alvo?.[1] ?? 1.1) + (mapa || dentro ? 0 : .2), z: c.alvo?.[2] ?? 0 };
     if (i !== atual || voo < 1 || pose.nova || parado) { if (i === atual) { Object.assign(pose, quer); pose.nova = false; } }
     else { const u = 1 - Math.exp(-d * 1.5); for (const q of ['ang', 'alt', 'dist', 'x', 'y', 'z'] as const) pose[q] += (quer[q] - pose[q]) * u; }
     const e = i === atual ? pose : quer;
-    const ang = (e.ang + (parado ? 0 : Math.sin(tAto * .16) * (r ? 2.5 : 5))) * grau + giro, alt = THREE.MathUtils.clamp(e.alt * grau + inclina, 4 * grau, 72 * grau);
+    const ang = (e.ang + (parado ? 0 : Math.sin(tAto * .16) * (r ? 2.5 : 5))) * grau + giro, alt = THREE.MathUtils.clamp(e.alt * grau + inclina, 1.5 * grau, 72 * grau);
     // No celular em pé a cena caberia só pelo meio: a câmera recua pela proporção.
     const dist = e.dist * abertura * THREE.MathUtils.clamp(1.32 / camera.aspect, .84, 1.7) / zoom;
     saidaAlvo.set(e.x, e.y, e.z).add(o);
@@ -88,18 +100,23 @@ export function criarPalco(raiz: HTMLElement, narrativa: Narrativa, rotulos: HTM
   }
   const ceuDe = (i: number): Ceu => CEU[tema][narrativa.atos[i].luz];
   let ceuPintado = ''; const aCor = new THREE.Color();
-  const fotos = new Map<string, { foto: THREE.Texture; reflexo: THREE.Texture }>();
-  const pedirCeu = (i: number) => { const luz = narrativa.atos[i]?.luz; if (!luz || fotos.has(luz)) return; void carregarCeu(luz, renderer, CEU.caderno[luz].sombra).then(c => { if (!c || !vivo) return; fotos.set(luz, c); ceuPintado = ''; pedir(); }); };
+  const fotos = new Map<number, FotoDoCeu>();
+  const pedirCeu = (i: number) => { const ato = narrativa.atos[i]; if (!ato || fotos.has(i)) return; void carregarCeu(ato.luz, paisagemDo(ato), renderer, CEU.caderno[ato.luz].sombra).then(c => { if (!c || !vivo) return; fotos.set(i, c); ceuPintado = ''; pedir(); }); };
   void carregarTramas().then(() => { if (vivo) pedir(); });
+  const corDoAr = new THREE.Color(), arDoAto = (i: number) => { corDoAr.set(AR[narrativa.atos[i].luz]); if (tema === 'noite') corDoAr.multiplyScalar(.4); return corDoAr; };
   function pintarCeu(u: number) {
     const a = ceuDe(anterior), b = ceuDe(atual), chave = `${tema}${anterior}${atual}${u.toFixed(2)}`; if (chave === ceuPintado) return; ceuPintado = chave;
-    const fa = fotos.get(narrativa.atos[anterior].luz), fb = fotos.get(narrativa.atos[atual].luz), baixo = lerpHex(a.baixo, b.baixo, u), forca = THREE.MathUtils.lerp(a.forcaAmbiente, b.forcaAmbiente, u);
-    ceuNaTela.a.value = fa?.foto ?? VAZIA_DO_CEU; ceuNaTela.b.value = fb?.foto ?? VAZIA_DO_CEU; ceuNaTela.temA.value = fa ? 1 : 0; ceuNaTela.temB.value = fb ? 1 : 0; ceuNaTela.u.value = u;
-    ceuNaTela.alto.value.copy(lerpHex(a.alto, b.alto, u)); ceuNaTela.nevoa.value.copy(baixo); ceuNaTela.tinge.value.copy(lerpHex(a.tinge, b.tinge, u));
+    const fa = fotos.get(anterior), fb = fotos.get(atual), baixo = lerpHex(a.baixo, b.baixo, u), forca = THREE.MathUtils.lerp(a.forcaAmbiente, b.forcaAmbiente, u);
+    apontarCeu('A', fa); apontarCeu('B', fb); horizonte.hU.value = u;
+    const tom = (i: number, c: Ceu, f?: FotoDoCeu) => { const l = narrativa.atos[i].luz; return f?.paisagem ? REVELA[l] ?? REVELA.dia : { tinge: c.tinge, cor: 1 }; }, ta = tom(anterior, a, fa), tb = tom(atual, b, fb);
+    horizonte.hCima.value.copy(lerpHex(a.alto, b.alto, u)); horizonte.hNevoa.value.copy(baixo); horizonte.hTinge.value.copy(lerpHex(ta.tinge, tb.tinge, u)); horizonte.hCor.value = THREE.MathUtils.lerp(ta.cor, tb.cor, u);
+    if (tema === 'noite' && (fa?.paisagem || fb?.paisagem)) horizonte.hTinge.value.multiplyScalar(.42);
     neblina.color.copy(baixo); renderer.setClearColor(baixo, 0);
     const reflexo = (u < .5 ? fa : fb)?.reflexo; cena.environment = reflexo ?? ambiente; cena.environmentIntensity = reflexo ? forca : .22 * forca;
-    hemi.color.copy(lerpHex(a.ambiente, b.ambiente, u)); hemi.groundColor.copy(lerpHex(a.sombra, b.sombra, u)); hemi.intensity = forca * (reflexo ? .35 : 1);
-    sol.color.copy(lerpHex(a.sol, b.sol, u)); sol.intensity = THREE.MathUtils.lerp(a.forcaSol, b.forcaSol, u);
+    hemi.color.copy(lerpHex(a.ambiente, b.ambiente, u)); hemi.groundColor.copy(lerpHex(a.sombra, b.sombra, u)); hemi.intensity = forca * (reflexo ? .35 : 1) * (emSala(narrativa.atos[atual]) ? 1.5 : 1);
+    sol.color.copy(lerpHex(a.sol, b.sol, u)); { const q = narrativa.atos[atual], menos = emSala(q) ? .62 : q.chao === 'mata' ? .4 : 0; if (menos) { sol.color.lerp(BRANCO, menos); hemi.color.lerp(BRANCO, menos * .6); } } sol.intensity = THREE.MathUtils.lerp(a.forcaSol, b.forcaSol, u);
+    // Janela acesa ao meio-dia quase não aparece; à noite, manda na cena.
+    (materiais.luz as THREE.MeshBasicMaterial).color.setScalar(THREE.MathUtils.lerp(ACESO[narrativa.atos[anterior].luz], ACESO[narrativa.atos[atual].luz], u));
     materiais.claro.value.copy(sol.color).multiplyScalar(sol.intensity * .2).add(aCor.copy(hemi.color).multiplyScalar(forca * .55));
     (estrelas.material as THREE.PointsMaterial).opacity = THREE.MathUtils.lerp(+a.estrelas, +b.estrelas, u) * .85;
   }
@@ -119,7 +136,12 @@ export function criarPalco(raiz: HTMLElement, narrativa: Narrativa, rotulos: HTM
     });
   }
 
-  let mexeu = -1e9;
+  let mexeu = -1e9, lentos = 0, medidos = 0, folga = 1;
+  /** Aparelho que não acompanha perde primeiro o foco e a sombra de contato, depois a densidade. */
+  function aliviar(d: number, anda: boolean) {
+    if (!anda || voo < 1 || d <= 0) return; medidos++; if (d > .036) lentos++;
+    if (medidos < 50) return; if (lentos > 32) { if (!imagem.leve) imagem.leve = true; else if (folga > .6) { folga -= .2; medir(); } } medidos = lentos = 0;
+  }
   function desenhar(agora: number) {
     quadro = 0; if (!vivo) return;
     const d = ultimo ? Math.min(.05, Math.max(0, agora - ultimo) / 1000) : 0; ultimo = agora;
@@ -133,8 +155,8 @@ export function criarPalco(raiz: HTMLElement, narrativa: Narrativa, rotulos: HTM
       enquadrar(cenaDe, chegou ? 0 : 6, pos, alvo);
       const v = chegou ? suave((1 - voo) * 2) : suave(voo * 2);
       if (chegou) { pos.sub(alvo).multiplyScalar(1 + .55 * v).add(alvo); pos.y += v * 6; } else { pos.lerp(alvo, v * .45); pos.y += v * 3.5; alvo.y += v * 2.5; }
-      neblina.near = THREE.MathUtils.lerp(28, -2, v); neblina.far = THREE.MathUtils.lerp(74, 3.5, v * v * (2 - v)); ceuNaTela.fecha.value = suave(v * 1.3);
-    } else { enquadrar(atual, desde, pos, alvo, d); neblina.near = 28; neblina.far = 74; ceuNaTela.fecha.value = 0; }
+      neblina.near = THREE.MathUtils.lerp(28, -2, v); neblina.far = THREE.MathUtils.lerp(74, 3.5, v * v * (2 - v)); horizonte.hFecha.value = suave(v * 1.3);
+    } else { enquadrar(atual, desde, pos, alvo, d); neblina.near = 28; neblina.far = 74; horizonte.hFecha.value = 0; }
     camera.position.copy(pos); camera.lookAt(alvo); camera.updateMatrixWorld();
     domo.position.copy(pos); estrelas.position.copy(pos); pintarCeu(u); materiais.tempo.value = parado ? 1.4 : tempo;
     const deOnde = Math.atan2(pos.x - alvo.x, pos.z - alvo.z);
@@ -147,7 +169,8 @@ export function criarPalco(raiz: HTMLElement, narrativa: Narrativa, rotulos: HTM
     const luzEm = origem(cenaDe), foco = montados.get(cenaDe)?.foco;
     sol.target.position.copy(luzEm); sol.position.set(luzEm.x - 9, 15, luzEm.z + 9);
     if (foco) { quente.position.set(...foco.em).add(luzEm); quente.color.set(foco.cor); quente.intensity = foco.forca * (tema === 'noite' ? 1.7 : .8) * (parado ? 1 : 1 + .12 * Math.sin(tempo * 11)); } else quente.intensity = 0;
-    renderer.shadowMap.needsUpdate = true; renderer.render(cena, camera);
+    horizonte.hCentro.value.set(luzEm.x, luzEm.z); renderer.shadowMap.needsUpdate = true; imagem.desenhar(cena, camera, { foco: pos.distanceTo(alvo), dentro: emSala(narrativa.atos[cenaDe]), tempo, ar: arDoAto(cenaDe), une: UNE(narrativa.atos[cenaDe]) });
+    aliviar(d, anda);
     posicionarRotulos(parado ? 1 : suave((voo - .85) / .15));
     const assentando = voo < 1 || Math.abs(giroAlvo - giro) + Math.abs(inclinaAlvo - inclina) + Math.abs(zoomAlvo - zoom) > .002 || agora - mexeu < 3200;
     if (anda || assentando) pedir(); else ultimo = 0;
@@ -156,10 +179,10 @@ export function criarPalco(raiz: HTMLElement, narrativa: Narrativa, rotulos: HTM
 
   function medir() {
     largura = raiz.clientWidth; altura = raiz.clientHeight; if (!largura || !altura) return;
-    renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2, 1700 / largura)); renderer.setSize(largura, altura, false); tela.style.width = '100%'; tela.style.height = '100%';
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2, 1700 / largura) * folga); renderer.setSize(largura, altura, false); tela.style.width = '100%'; tela.style.height = '100%'; { const p = renderer.getPixelRatio(); imagem.medir(largura * p, altura * p); }
     camera.aspect = largura / altura;
-    // A cena desce um pouco no quadro: o título ocupa o alto e cobria os prédios.
-    camera.setViewOffset(largura, altura, 0, -altura * .075, largura, altura); camera.updateProjectionMatrix(); pedir();
+    // O texto mora no canto de baixo, à esquerda: a cena vai para a direita e, em tela estreita, para cima.
+    const estreita = largura < 760; camera.setViewOffset(largura, altura, estreita ? 0 : -largura * .13, altura * (estreita ? .19 : .02), largura, altura); camera.updateProjectionMatrix(); pedir();
   }
   const tamanho = new ResizeObserver(medir); tamanho.observe(raiz);
   const janela = typeof IntersectionObserver === 'undefined' ? null : new IntersectionObserver(([e]) => { visivel = e.isIntersecting; ultimo = 0; pedir(); }); janela?.observe(raiz);
@@ -175,7 +198,7 @@ export function criarPalco(raiz: HTMLElement, narrativa: Narrativa, rotulos: HTM
   const adiantar = () => { window.clearTimeout(ocio); if (atual + 1 < narrativa.atos.length && !montados.has(atual + 1)) ocio = window.setTimeout(() => { if (vivo) montar(atual + 1); }, 900); };
   // O céu aparece na hora; o ato entra quando gente e folhagem chegam, para ninguém surgir pela metade.
   let pronto = false; pedirCeu(atual); pedirCeu(atual + 1); medir();
-  void Promise.all([carregarGente(), carregarFolhas()]).then(() => { if (!vivo) return; pronto = true; montar(atual); desde = 0; adiantar(); pedir(); });
+  void Promise.all([carregarGente(), carregarFolhas(), carregarMata()]).then(() => { if (!vivo) return; pronto = true; montar(atual); desde = 0; adiantar(); pedir(); });
 
   return {
     irPara(i, corte = false) {
@@ -193,7 +216,7 @@ export function criarPalco(raiz: HTMLElement, narrativa: Narrativa, rotulos: HTM
       // Material não é descartado: o renderizador é compartilhado, e apagar o
       // programa o recompilaria na próxima visita (ver `descartar` em estudio3d).
       cena.traverse(o => { const m = o as THREE.Mesh; m.geometry?.dispose(); const mt = m.material as THREE.MeshBasicMaterial | undefined; if (mt && !Array.isArray(mt)) { mt.map?.dispose(); (mt as unknown as THREE.ShaderMaterial).uniforms?.mapa?.value?.dispose?.(); } });
-      sol.dispose(); renderer.renderLists.dispose(); renderer.setClearColor(0x000000, 0); if (tela.parentElement === raiz) tela.remove();
+      imagem.destruir(); sol.dispose(); renderer.renderLists.dispose(); renderer.setClearColor(0x000000, 0); if (tela.parentElement === raiz) tela.remove();
     },
   };
 }

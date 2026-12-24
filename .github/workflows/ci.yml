@@ -87,7 +87,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        suite: [navigation, recovery, hg-1, hg-2, hg-3]
+        suite: [navigation, recovery, hg-1, hg-2, hg-3, hg-4, hg-5, hg-6]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -124,7 +124,7 @@ jobs:
               npx playwright test --config=playwright.visual-recovery.config.ts --project=desktop
               ;;
             hg-*)
-              npx playwright test tests/e2e/visual-entrega-hg.spec.ts --project=desktop --fully-parallel --shard="${SUITE#hg-}/3"
+              npx playwright test tests/e2e/visual-entrega-hg.spec.ts --project=desktop --fully-parallel --shard="${SUITE#hg-}/6"
               ;;
             *) exit 1 ;;
           esac

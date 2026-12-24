@@ -65,7 +65,7 @@ export const mundoGrego: Narrativa = {
         k.marcha(18, [-4.6, 0, -1.2], [.6, 0, -1.2], { cor: '#a8332c', chapeu: 'elmo', mao: 'lanca', colunas: 3, ate: .7 });
         k.marcha(6, [-4.8, 0, .7], [-1, 0, .7], { cor: '#c2574a', mao: 'lanca', esc: .72, colunas: 2, ate: .8, passo: .36 });
         k.lavoura('trigo', [.8, 3.7], 20, 5, .33); k.multidao(12, [.8, 3.6], [6, 1.5], { cores: ['#7d6650', '#8a7059'], mao: 'enxada' });
-        k.em([4.4, 0, -2], () => { k.casa([-.6, 0, -.8], { parede: '#e2d2b0' }); k.casa([.7, 0, -.5], { parede: '#d8c39c' }); k.multidao(4, [0, .5], [1.6, .5], { tunica: true, cores: ['#7d95a0', '#8ba06b'], mao: 'martelo' }); });
+        k.em([4.4, 0, -2], () => { k.casa([-.6, 0, -.8], { rustica: true, parede: '#e2d2b0' }); k.casa([.7, 0, -.5], { rustica: true, parede: '#d8c39c' }); k.multidao(4, [0, .5], [1.6, .5], { tunica: true, cores: ['#7d95a0', '#8ba06b'], mao: 'martelo' }); });
         for (const x of [-3.6, .8, 4.6]) k.pessoa([x, 0, 2.3], { cor: '#8c2222', chapeu: 'elmo', mao: 'lanca' });
         k.montanha([-3.4, 0, -4.6], 2.2, 3, true, '#8a7f70'); k.montanha([.2, 0, -5], 2, 2.4, true, '#93887a'); k.haste([-5, 0, -.2], ['#a8332c'], 1.7);
       },

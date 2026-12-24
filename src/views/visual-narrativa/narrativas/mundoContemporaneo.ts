@@ -53,7 +53,7 @@ export const primeiraGuerra: Narrativa = {
       cena: k => {
         for (let i = 0; i < 2; i++) k.percurso(() => k.tanque(1.35), [[4 + i * 1.2, .02, 1.3 - i * 1.9], [-.2 + i * 1.3, .02, 1.3 - i * 1.9]], { ate: .95 });
         for (let i = 0; i < 3; i++) k.canhao([4.4 + (i % 2) * .5, 0, 2.6 + i * .8], -Math.PI / 2, 1.5);
-        for (let i = 0; i < 9; i++) k.vivo(() => k.esfera('#b9b85a', [0, 0, 0], .62, [1.4, .55, 1]), (g, t) => { g.position.set(-5 + (i % 3) * 1.2 + Math.sin(t * .5 + i) * .25, .3 + (i % 2) * .2, -2.4 + Math.floor(i / 3) * 1.2); g.scale.setScalar(.85 + .2 * Math.sin(t * .8 + i * 2)); });
+        for (let i = 0; i < 5; i++) k.fumaca([-5 + (i % 3) * 1.1, .05, -2.4 + Math.floor(i / 2) * 1.1], '#b9b85a', 1.5, 6);
         k.percurso(() => k.aviao(.8, '#8c4a3a', true), [[-6, 4, -3], [0, 3.3, -1.4], [6, 4.2, -3]], { laco: 9 }); k.percurso(() => k.aviao(.8, '#6f7d8a', true), [[6, 4.6, -4], [0, 4, -2.4], [-6, 4.7, -3.6]], { laco: 11, fase: .3 });
         k.trincheira(-3.6, 8); for (let i = 0; i < 6; i++) k.cilindro('#4a3b2c', [k.sorte(-3, 3), .006, k.sorte(-2, 3)], k.sorte(.3, .7), .015, .4, 9);
         k.explosao([-1.8, .1, -.4], .9, .15); k.explosao([-3.4, .1, 2.2], .8, .6); k.foco = { em: [-1.8, 1.2, 0], forca: 6, cor: '#ff8c42' };
@@ -100,7 +100,7 @@ export const guerraFria: Narrativa = {
       cena: k => {
         for (let i = 0; i < 12; i++) k.em([0, 0, -5.5 + i], () => k.surgir(() => { k.bloco('#b9b3a6', [0, 0, 0], [.22, 1.25, .97]); k.viga('#a59f92', [0, 1.3, -.49], [0, 1.3, .49], .13, 8); }, i * .055, .2 + i * .055));
         for (let i = 0; i < 4; i++) { k.predio([-4.6, 0, -4 + i * 2.1], 2 + (i % 2) * .7, { w: 1.3, d: 1.1, luz: true, cor: '#cdb99a', rot: Math.PI / 2 }); k.predio([4.6, 0, -4 + i * 2.1], 2.2, { w: 1.3, d: 1.1, luz: i % 2 === 0, cor: '#a7a399', rot: -Math.PI / 2 }); }
-        k.cerca([1.5, -5.4], [1.5, 5.4], true, .7); k.com('reboco', () => k.torre([2.3, 0, -1.6], 2.1, .26, '#8d8a80', '#5b5f61')); k.com('reboco', () => k.torre([2.3, 0, 3.2], 2.1, .26, '#8d8a80', '#5b5f61'));
+        k.cerca([1.5, -5.4], [1.5, 5.4], true, .7); k.com('reboco', () => k.guarita([2.3, 0, -1.6], 2.1)); k.com('reboco', () => k.guarita([2.3, 0, 3.2], 2.1));
         for (const z of [-1.6, 3.2]) k.luzinha('#ffe9a0', [2.05, 2, z], .12);
         k.multidao(6, [-1.7, 1], [1, 3.6], { cores: ['#5b4a3c', '#7a5a4a', '#3f5870'], olhar: [3, 1], braco: 'alto' }); k.multidao(5, [3.1, 1], [.6, 4], { cores: ['#6b6456', '#54585c'], olhar: [-3, 1] }); for (const z of [-3, .2]) k.pessoa([1, 0, z], { cor: '#6d7258', chapeu: 'capacete', mao: 'fuzil', rot: -Math.PI / 2 });
         k.foco = { em: [2, 2.2, .8], forca: 8, cor: '#ffe2a0' };

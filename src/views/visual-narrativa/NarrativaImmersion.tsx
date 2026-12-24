@@ -1,9 +1,9 @@
 import React, { useCallback, useEffect, useRef, useState } from 'react';
-import { ArrowLeft, ArrowRight, Moon, Pause, Play, RotateCcw, RotateCw, Sun, Volume2, VolumeX, Waves, X, ZoomIn, ZoomOut } from 'lucide-react';
+import { ArrowLeft, ArrowRight, ChevronDown, ChevronsUp, Ellipsis, Maximize2, Moon, Pause, Play, RotateCcw, RotateCw, Sun, Volume2, VolumeX, Waypoints, Waves, X, ZoomIn, ZoomOut } from 'lucide-react';
 import { useLiveReducedMotion } from '../../hooks/useLiveReducedMotion';
 import { criarPalco, type Palco } from './palco';
 import { criarAmbiente, sonsDoAto, type Ambiente } from './som';
-import { variaveis, type TemaDaNarrativa } from './tinta';
+import { VEU, variaveis, type TemaDaNarrativa } from './tinta';
 import type { Narrativa } from './tipos';
 import './Narrativa.css';
 
@@ -42,11 +42,17 @@ export function NarrativaImmersion({ narrativa }: { narrativa: Narrativa }) {
   const [detalhe, setDetalhe] = useState<number | null>(null);
   const [perto, setPerto] = useState(false);
   const [semCena, setSemCena] = useState(false);
+  /** Tela inteira: só a cena, com a narração como legenda. */
+  const [dentro, setDentro] = useState(false);
+  /** Texto recolhido deixa a cena livre. */
+  const [aberto, setAberto] = useState(true);
+  const [menu, setMenu] = useState(false);
+  const [trilha, setTrilha] = useState(false);
   const [escolhido, setEscolhido] = useState<TemaDaNarrativa | null>(null);
   const [doApp, setDoApp] = useState(temaDoApp);
   const parado = useLiveReducedMotion();
   const tema = escolhido ?? doApp, ato = atos[i], ultimo = i === atos.length - 1;
-  const raiz = useRef<HTMLDivElement>(null), rotulos = useRef<HTMLDivElement>(null), palco = useRef<Palco | null>(null);
+  const secao = useRef<HTMLElement>(null), botaoDaCena = useRef<HTMLButtonElement>(null), raiz = useRef<HTMLDivElement>(null), rotulos = useRef<HTMLDivElement>(null), palco = useRef<Palco | null>(null);
   const audio = useRef<{ ctx: AudioContext; ambiente: Ambiente } | null>(null);
 
   useEffect(() => { const o = new MutationObserver(() => setDoApp(temaDoApp())); o.observe(document.documentElement, { attributes: true, attributeFilter: ['class'] }); return () => o.disconnect(); }, []);
@@ -68,6 +74,16 @@ export function NarrativaImmersion({ narrativa }: { narrativa: Narrativa }) {
   }, [tocou, som, pausado, ato]);
   useEffect(() => { audio.current?.ambiente.baixar(contando && voz); }, [contando, voz, ato, som, pausado]);
   useEffect(() => () => { audio.current?.ambiente.parar(); void audio.current?.ctx.close(); audio.current = null; }, []);
+
+  const entrar = () => { setDentro(true); setTocou(true); void secao.current?.requestFullscreen?.().catch(() => undefined); };
+  const sair = useCallback(() => { setDentro(false); if (document.fullscreenElement) void document.exitFullscreen().catch(() => undefined); botaoDaCena.current?.focus({ preventScroll: true }); }, []);
+  useEffect(() => {
+    if (!dentro) return;
+    // O iPhone não abre tela cheia para uma página: ali a cena cobre a janela, e Esc e a rolagem precisam ser tratados aqui.
+    const tecla = (e: KeyboardEvent) => { if (e.key !== 'Escape') return; if (menu) setMenu(false); else sair(); }, mudou = () => { if (!document.fullscreenElement) setDentro(false); }, antes = document.documentElement.style.overflow;
+    document.documentElement.style.overflow = 'hidden'; window.addEventListener('keydown', tecla); document.addEventListener('fullscreenchange', mudou);
+    return () => { document.documentElement.style.overflow = antes; window.removeEventListener('keydown', tecla); document.removeEventListener('fullscreenchange', mudou); };
+  }, [dentro, sair, menu]);
 
   const ir = useCallback((n: number) => { setI(n); setPerto(false); setDetalhe(null); palco.current?.irPara(n); }, []);
   const parar = useCallback(() => { setContando(false); if (temVoz()) window.speechSynthesis.cancel(); }, []);
@@ -98,41 +114,51 @@ export function NarrativaImmersion({ narrativa }: { narrativa: Narrativa }) {
     setPausado(false); setTocou(true); if (ultimo) ir(0); else if (detalhe !== null) olhar(null); setContando(true);
   };
 
-  return <section className="nv" data-tema={tema} data-narrativa={narrativa.id} aria-label={`História em cena: ${narrativa.nome}`} style={variaveis(narrativa.materia, tema) as React.CSSProperties}>
+  return <section ref={secao} className="nv" data-dentro={dentro || undefined} data-trilha={trilha || undefined} data-tema={tema} data-narrativa={narrativa.id} aria-label={`História em cena: ${narrativa.nome}`} style={{ ...variaveis(narrativa.materia, tema), '--nv-veu': VEU[ato.luz] } as React.CSSProperties}>
     <div className="nv-palco" ref={raiz} role="group" aria-label={`Cenário: ${ato.onde}, ${ato.quando}`} data-sem-cena={semCena || undefined}>
-      <div className="nv-cabeca" data-nv-obstaculo="">
-        <p className="nv-lugar"><strong>{ato.quando}</strong><span>{ato.onde}</span></p>
-        <h2>{ato.titulo[0]} <em>{ato.titulo[1]}</em></h2>
-      </div>
       <div className="nv-rotulos" ref={rotulos} role="group" aria-label="Detalhes da cena">
-        {!semCena && (ato.rotulos ?? []).map((r, n) => <button type="button" className="nv-rotulo" key={`${i}-${n}`} aria-pressed={detalhe === n} onClick={() => olhar(detalhe === n ? null : n)}>{r.t}</button>)}
+        {!semCena && (ato.rotulos ?? []).map((r, n) => <button type="button" className="nv-rotulo" key={`${i}-${n}`} aria-pressed={detalhe === n} onClick={() => olhar(detalhe === n ? null : n)}><ChevronsUp aria-hidden="true" />{r.t}</button>)}
       </div>
-      {ato.chao === 'mapa' && !semCena && detalhe === null && <p className="nv-nota" data-nv-obstaculo="">Fronteiras de hoje, para situar</p>}
+      <div className="nv-fala" data-nv-obstaculo="" data-fechada={!aberto || undefined}>
+        <div className="nv-cabeca">
+          <p className="nv-lugar"><strong>{ato.quando}</strong><span>{ato.onde}</span></p>
+          <h2>{ato.titulo[0]} <em>{ato.titulo[1]}</em></h2>
+          <button type="button" className="nv-recolher" aria-label={aberto ? 'Recolher o texto' : 'Abrir o texto'} aria-expanded={aberto} onClick={() => setAberto(!aberto)}><ChevronDown aria-hidden="true" /></button>
+        </div>
+        {aberto && <div className="nv-texto" aria-live={contando && voz ? 'off' : 'polite'}>
+          <p key={i} data-contando={(contando && !parado) || undefined}>{frases(ato.texto).map((f, n) => <span key={n} style={{ animationDelay: `${n * 1.5}s` }}>{f}</span>)}</p>
+          {ultimo && <p className="nv-fecho"><strong>O que fica</strong>{narrativa.fecho}</p>}
+          {ato.chao === 'mapa' && !semCena && <p className="nv-nota">Fronteiras de hoje, para situar</p>}
+        </div>}
+      </div>
       {detalhe !== null && ato.rotulos?.[detalhe] && <aside className="nv-detalhe" data-nv-obstaculo="" aria-live="polite">
         <p><strong>{ato.rotulos[detalhe].t}</strong>{ato.rotulos[detalhe].nota}</p>
         <button type="button" aria-label="Voltar à cena inteira" onClick={() => olhar(null)}><X aria-hidden="true" /></button>
       </aside>}
-      {semCena ? <p className="nv-aviso" role="status">Este aparelho não abriu a cena em 3D. A história continua completa no texto abaixo.</p>
-        : <div className="nv-camera" role="group" aria-label="Câmera" data-nv-obstaculo="">
-          <button type="button" aria-label="Girar cenário para a esquerda" onClick={() => palco.current?.girar(-28)}><RotateCcw aria-hidden="true" /></button>
-          <button type="button" aria-label="Girar cenário para a direita" onClick={() => palco.current?.girar(28)}><RotateCw aria-hidden="true" /></button>
-          <button type="button" aria-label={perto ? 'Afastar câmera' : 'Aproximar câmera'} aria-pressed={perto} onClick={() => { palco.current?.aproximar(!perto); setPerto(!perto); }}>{perto ? <ZoomOut aria-hidden="true" /> : <ZoomIn aria-hidden="true" />}</button>
-          <button type="button" aria-label={tema === 'noite' ? 'Ver cena clara' : 'Ver cena noturna'} onClick={() => setEscolhido(tema === 'noite' ? 'caderno' : 'noite')}>{tema === 'noite' ? <Sun aria-hidden="true" /> : <Moon aria-hidden="true" />}</button>
-          {!parado && !contando && <button type="button" aria-label={pausado ? 'Retomar movimento' : 'Pausar movimento'} aria-pressed={pausado} onClick={() => setPausado(!pausado)}>{pausado ? <Play aria-hidden="true" /> : <Pause aria-hidden="true" />}</button>}
-        </div>}
+      {semCena ? <p className="nv-aviso" role="status">Este aparelho não abriu a cena em 3D. A história continua completa no texto.</p>
+        : <>
+          {dentro && <button type="button" className="nv-atos" aria-label={trilha ? 'Esconder os atos' : 'Mostrar os atos'} aria-pressed={trilha} data-nv-obstaculo="" onClick={() => setTrilha(!trilha)}><Waypoints aria-hidden="true" /></button>}
+          <div className="nv-camera" role="group" aria-label="Câmera" data-nv-obstaculo="">
+            <button type="button" aria-label="Mais opções da cena" aria-expanded={menu} onClick={() => setMenu(!menu)}><Ellipsis aria-hidden="true" /></button>
+            <button type="button" ref={botaoDaCena} className="nv-sair" aria-label={dentro ? 'Sair da tela inteira' : 'Entrar na cena em tela inteira'} onClick={() => dentro ? sair() : entrar()}>{dentro ? 'Sair' : 'Entrar'}{dentro ? <X aria-hidden="true" /> : <Maximize2 aria-hidden="true" />}</button>
+          </div>
+          {menu && <div className="nv-menu" role="group" aria-label="Opções da cena" data-nv-obstaculo="">
+            <button type="button" aria-label="Girar cenário para a esquerda" onClick={() => palco.current?.girar(-28)}><RotateCcw aria-hidden="true" />Girar à esquerda</button>
+            <button type="button" aria-label="Girar cenário para a direita" onClick={() => palco.current?.girar(28)}><RotateCw aria-hidden="true" />Girar à direita</button>
+            <button type="button" aria-label={perto ? 'Afastar câmera' : 'Aproximar câmera'} aria-pressed={perto} onClick={() => { palco.current?.aproximar(!perto); setPerto(!perto); }}>{perto ? <ZoomOut aria-hidden="true" /> : <ZoomIn aria-hidden="true" />}{perto ? 'Afastar' : 'Aproximar'}</button>
+            <button type="button" aria-label={tema === 'noite' ? 'Ver cena clara' : 'Ver cena noturna'} onClick={() => setEscolhido(tema === 'noite' ? 'caderno' : 'noite')}>{tema === 'noite' ? <Sun aria-hidden="true" /> : <Moon aria-hidden="true" />}{tema === 'noite' ? 'Cena clara' : 'Cena noturna'}</button>
+            {!parado && !contando && <button type="button" aria-label={pausado ? 'Retomar movimento' : 'Pausar movimento'} aria-pressed={pausado} onClick={() => setPausado(!pausado)}>{pausado ? <Play aria-hidden="true" /> : <Pause aria-hidden="true" />}{pausado ? 'Retomar movimento' : 'Pausar movimento'}</button>}
+            {temVoz() && <button type="button" aria-pressed={voz} onClick={() => setVoz(!voz)}>{voz ? <Volume2 aria-hidden="true" /> : <VolumeX aria-hidden="true" />}{voz ? 'Com voz' : 'Sem voz'}</button>}
+            {temSom() && <button type="button" aria-pressed={som} onClick={() => { setTocou(true); setSom(!som); }}><Waves aria-hidden="true" />{som ? 'Com ambiente' : 'Sem ambiente'}</button>}
+          </div>}
+        </>}
     </div>
     <nav className="nv-linha" aria-label="Linha do tempo da história"><ol>
       {atos.map((a, n) => <li key={a.trilho}><button type="button" aria-current={n === i ? 'step' : undefined} data-passado={n < i || undefined} onClick={() => escolher(n)}><i aria-hidden="true" /><small>{a.quando}</small><span>{a.trilho}</span></button></li>)}
     </ol></nav>
     <div className="nv-conto">
-      <div className="nv-texto" aria-live={contando && voz ? 'off' : 'polite'}>
-        <p key={i} data-contando={(contando && !parado) || undefined}>{frases(ato.texto).map((f, n) => <span key={n} style={{ animationDelay: `${n * 1.5}s` }}>{f}</span>)}</p>
-        {ultimo && <p className="nv-fecho"><strong>O que fica</strong>{narrativa.fecho}</p>}
-      </div>
       <div className="nv-acoes">
         <button type="button" className="nv-contar" onClick={alternar}>{contando ? <Pause aria-hidden="true" /> : <Play aria-hidden="true" />}{contando ? 'Pausar a história' : ultimo ? 'Contar de novo' : i ? 'Contar daqui' : 'Contar a história'}</button>
-        {temVoz() && <button type="button" className="nv-voz" aria-pressed={voz} onClick={() => setVoz(!voz)}>{voz ? <Volume2 aria-hidden="true" /> : <VolumeX aria-hidden="true" />}{voz ? 'Com voz' : 'Sem voz'}</button>}
-        {temSom() && <button type="button" className="nv-voz" aria-pressed={som} onClick={() => { setTocou(true); setSom(!som); }}><Waves aria-hidden="true" />{som ? 'Com ambiente' : 'Sem ambiente'}</button>}
         <span className="nv-passos">
           <button type="button" className="nv-voltar" disabled={!i} aria-label="Ato anterior" onClick={() => escolher(i - 1)}><ArrowLeft aria-hidden="true" /></button>
           {!ultimo && <button type="button" className="nv-gancho" onClick={() => escolher(i + 1)}><span>{ato.gancho}</span><ArrowRight aria-hidden="true" /></button>}

@@ -2,6 +2,7 @@
 import { describe, expect, it } from 'vitest';
 import { readFileSync } from 'node:fs';
 import * as THREE from 'three';
+import { interactiveSummaries } from '../../data/interactiveSummaries';
 import curriculo from '../../data/deepSummaryContent.json';
 import { usarGente } from './gente';
 import { montarAto } from './palco';
@@ -19,6 +20,12 @@ const contraste = (a: string, b: string) => { const [x, y] = [lum(a), lum(b)].so
 it('toda narrativa escrita está registrada, e vice-versa', () => {
   expect(todas.map(n => n.id).sort()).toEqual(Object.keys(NARRATIVAS).sort());
   expect((curriculo as unknown[]).length).toBeGreaterThan(600);
+});
+
+// O registro aceita qualquer texto como id: um id inventado deixava a cena pronta e nunca exibida.
+it('todo id registrado é de um capítulo que existe', () => {
+  const ids = new Set(interactiveSummaries.map(s => s.id));
+  expect(Object.keys(NARRATIVAS).filter(id => !ids.has(id))).toEqual([]);
 });
 
 it('os acentos têm contraste de texto e de botão nos dois temas', () => {
