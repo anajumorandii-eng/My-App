@@ -194,7 +194,7 @@ export const taiwan: Narrativa = {
       trilho: 'O escudo', quando: 'Hipótese em debate', onde: 'Estreito de Taiwan', titulo: ['O silício protege', 'ou atrai?'], luz: 'tarde', chao: 'mapa', fundo: 'nada', som: ['mar'],
       texto: 'Escudo de silício é a hipótese de que a produção taiwanesa encarece um conflito para o mundo todo. Não é garantia de paz: a mesma concentração leva outros países a estocar chips e abrir fábricas. Fato produtivo, interpretação e cenário militar são três coisas distintas.',
       gancho: '', camera: { ang: 0, alt: 48, dist: 13, alvo: [0, 0, 0] },
-      rotulos: [{ t: 'Taiwan', em: noMapa(ESTREITO, 121, 23.7, 1.2), nota: 'Governo próprio, reconhecimento diplomático limitado.' }, { t: 'China', em: noMapa(ESTREITO, 116.2, 26), nota: 'Pequim reivindica a ilha como parte do seu território.' }, { t: 'O estreito', em: noMapa(ESTREITO, 118.2, 21.7), nota: 'Uma crise aqui afetaria cadeias produtivas do mundo inteiro.' }],
+      rotulos: [{ t: 'Taiwan', em: noMapa(ESTREITO, 121, 23.7, 1.2), nota: 'Governo próprio, reconhecimento diplomático limitado.' }, { t: 'China', em: noMapa(ESTREITO, 116.2, 26), nota: 'Pequim reivindica a ilha como parte do seu território.' }, { t: 'O estreito', em: noMapa(ESTREITO, 118.1, 22.5, .3), nota: 'Uma crise aqui afetaria cadeias produtivas do mundo inteiro.' }],
       cena: k => { k.mapa({ ...ESTREITO, destaque: [{ paises: ['Taiwan'], cor: '#e3b83a', alto: .32 }, { paises: ['China'], cor: '#c97a5a', alto: .2 }] }); const [x, , z] = k.geo(120.9, 24.1); wafer(k, x, .42, z, .34); k.em([-.55, .06, .55], () => k.conteineiro(.26), -.85); },
     },
   ],
