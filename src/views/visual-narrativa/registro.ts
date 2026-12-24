@@ -51,6 +51,9 @@ const graPonto = () => import('./narrativas/graPonto');
 const graOracao = () => import('./narrativas/graOracao');
 const redBase = () => import('./narrativas/redBase');
 const redColet = () => import('./narrativas/redColet');
+const redEixos = () => import('./narrativas/redEixos');
+const redPoder = () => import('./narrativas/redPoder');
+const redArgA = () => import('./narrativas/redArgA');
 const recente = () => import('./narrativas/brasilRecente');
 const povos = () => import('./narrativas/povosEEstados');
 const americas = () => import('./narrativas/americas');
@@ -343,4 +346,26 @@ export const NARRATIVAS: Record<string, Cena> = {
   'summary-redacao-lendo-a-coletanea-a-compreensao-e-o-texto-autoral-ii': cena(() => redColet().then(m => m.autoral2)),
   'summary-redacao-incrementando-o-repertorio-meio-ambiente': cena(() => redColet().then(m => m.ambienteRep)),
   'summary-redacao-analisando-tema-de-redacao-meio-ambiente': cena(() => redColet().then(m => m.ambienteTema)),
+  'summary-redacao-incrementando-o-repertorio-educacao-e-trabalho': cena(() => redEixos().then(m => m.educacaoRep)),
+  'summary-redacao-analisando-tema-de-redacao-educacao-e-trabalho': cena(() => redEixos().then(m => m.educacaoTema)),
+  'summary-redacao-incrementando-o-repertorio-temas-abstratos': cena(() => redEixos().then(m => m.abstratoRep)),
+  'summary-redacao-analisando-tema-abstrato-de-redacao': cena(() => redEixos().then(m => m.abstratoTema)),
+  'summary-redacao-incrementando-o-repertorio-corpo-saude-e-sexualidade': cena(() => redEixos().then(m => m.corpoRep)),
+  'summary-redacao-analisando-tema-de-redacao-corpo-saude-e-sexualidade': cena(() => redEixos().then(m => m.corpoTema)),
+  'summary-redacao-incrementando-o-repertorio-violencia-leis-e-punicao': cena(() => redEixos().then(m => m.violenciaRep)),
+  'summary-redacao-analisando-tema-de-redacao-violencia-leis-e-punicao': cena(() => redEixos().then(m => m.violenciaTema)),
+  'summary-redacao-incrementando-o-repertorio-cidadania-e-poder': cena(() => redPoder().then(m => m.cidadaniaRep)),
+  'summary-redacao-analisando-tema-de-redacao-cidadania-e-poder': cena(() => redPoder().then(m => m.cidadaniaTema)),
+  'summary-redacao-incrementando-o-repertorio-arte-cultura-e-relacoes-sociais': cena(() => redPoder().then(m => m.arteRep)),
+  'summary-redacao-analisando-o-tema-de-redacao-arte-cultura-e-relacoes-sociais': cena(() => redPoder().then(m => m.arteTema)),
+  'summary-redacao-incrementando-o-repertorio-midia-e-sociedade': cena(() => redPoder().then(m => m.midiaRep)),
+  'summary-redacao-analisando-tema-de-redacao-midia-e-sociedade': cena(() => redPoder().then(m => m.midiaTema)),
+  'summary-redacao-paragrafo-de-introducao-delimitando-a-opiniao': cena(() => redPoder().then(m => m.introTese)),
+  'summary-redacao-paragrafo-de-introducao-como-contextualizar': cena(() => redPoder().then(m => m.introContexto)),
+  'summary-redacao-argumentacao-auditorio-particular-e-universal': cena(() => redArgA().then(m => m.auditorio)),
+  'summary-redacao-argumentacao-quase-logica-e-efeito-de-verdade': cena(() => redArgA().then(m => m.quaseLogica)),
+  'summary-redacao-argumentacao-e-coerencia-interna': cena(() => redArgA().then(m => m.interna)),
+  'summary-redacao-argumentacao-e-coerencia-externa': cena(() => redArgA().then(m => m.externa)),
+  'summary-redacao-recursos-argumentativos-dados-numericos-e-exemplos': cena(() => redArgA().then(m => m.dados)),
+  'summary-redacao-recursos-argumentativos-vozes-prestigiadas': cena(() => redArgA().then(m => m.vozes)),
 };
