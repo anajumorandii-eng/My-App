@@ -1,16 +1,12 @@
-import type { Kit } from '../cenario';
 import type { Pessoa } from '../kit';
 import { esteira } from '../pecas';
 import { aldea, burgues, dama, escrivaninha, frade, PELE, pilha } from '../pecasFil';
+import { ponteiros, tear } from '../pecasSoc';
 import type { Narrativa } from '../tipos';
 
 /* De Hegel a Nietzsche: o século XIX, da biblioteca à fábrica e à montanha. */
 const fabril = (i: number): Partial<Pessoa> => ({ pele: PELE[i % 3], cor: ['#6a6258', '#5a5a5e', '#77695a', '#4f5a60'][i % 4], calca: '#3f3a36', chapeu: i % 3 === 2 ? undefined : 'boina', barba: i % 4 === 1 });
 const patrao: Partial<Pessoa> = { pele: PELE[0], cor: '#2a2a30', calca: '#3a3a40', chapeu: 'cartola', barba: true };
-/** Tear mecânico: armação, urdume, tecido e lançadeira em movimento. */
-const tear = (k: Kit, x: number, z: number, c = '#c9b48a') => k.em([x, 0, z], () => { k.com('metal', () => { for (const s of [-1, 1]) { k.bloco('#3f454a', [s * .55, 0, 0], [.09, .95, .6]); k.bloco('#3f454a', [s * .55, .95, -.15], [.09, .35, .1]); } k.viga('#5a6066', [-.55, 1.25, -.15], [.55, 1.25, -.15], .035); }); k.com('pano', () => k.bloco(c, [0, .72, .12], [.98, .03, .4])); for (let i = 0; i < 14; i++) k.viga('#efe6d2', [-.46 + i * .07, .74, -.08], [-.46 + i * .07, 1.22, -.15], .005); k.vivo(() => k.com('madeira', () => k.bloco('#a8703a', [0, .78, -.1], [.18, .05, .07])), (g, t) => { g.position.x = Math.sin(t * 3 + x) * .38; }); });
-/** Relógio de parede com ponteiros. */
-const ponteiros = (k: Kit, x: number, y: number, z: number, r: number, h: number) => { k.com('madeira', () => k.esfera('#5a3a24', [x, y, z - .05 - r * .06], r * 1.14, [1, 1, .1], 4)); k.esfera('#f6f0e0', [x, y, z], r, [1, 1, .06], 4); for (let i = 0; i < 12; i++) { const a = i * Math.PI / 6; k.bloco('#2a2420', [x + Math.sin(a) * r * .82, y + Math.cos(a) * r * .82 - .015, z + r * .07], [.03, .03, .01]); } const a = h * Math.PI / 6; k.viga('#2a2420', [x, y, z + r * .09], [x + Math.sin(a) * r * .5, y + Math.cos(a) * r * .5, z + r * .09], .02); k.viga('#a8332c', [x, y, z + r * .1], [x, y + r * .72, z + r * .1], .012); };
 
 export const hegel: Narrativa = {
   id: 'summary-filosofia-hegel-e-a-dialetica', nome: 'Hegel e a Dialética', materia: 'filosofia',

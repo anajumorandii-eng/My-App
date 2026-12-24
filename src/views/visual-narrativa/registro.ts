@@ -32,6 +32,9 @@ const filModerna = () => import('./narrativas/filModerna');
 const filRazao = () => import('./narrativas/filRazao');
 const filMarx = () => import('./narrativas/filMarx');
 const filHoje = () => import('./narrativas/filHoje');
+const socBase = () => import('./narrativas/socBase');
+const socTrabalho = () => import('./narrativas/socTrabalho');
+const socMetodo = () => import('./narrativas/socMetodo');
 const recente = () => import('./narrativas/brasilRecente');
 const povos = () => import('./narrativas/povosEEstados');
 const americas = () => import('./narrativas/americas');
@@ -192,4 +195,31 @@ export const NARRATIVAS: Record<string, Cena> = {
   'summary-filosofia-filosofia-politica-contemporanea': cena(() => filHoje().then(m => m.politicaContemporanea)),
   'summary-filosofia-justica-e-direitos-humanos': cena(() => filHoje().then(m => m.justicaDireitos)),
   'summary-filosofia-etica-aplicada-e-bioetica': cena(() => filHoje().then(m => m.bioetica)),
+  'summary-sociologia-a-luta-de-classes-na-analise-sociologica': cena(() => socBase().then(m => m.lutaSoc)),
+  'summary-sociologia-a-sociedade-da-informacao': cena(() => socBase().then(m => m.informacao)),
+  'summary-sociologia-anomia-e-coesao-social': cena(() => socBase().then(m => m.anomia)),
+  'summary-sociologia-cidadania-e-direitos': cena(() => socBase().then(m => m.cidadania)),
+  'summary-sociologia-classes-sociais-e-mobilidade-social': cena(() => socBase().then(m => m.mobilidade)),
+  'summary-sociologia-cultura-e-etnocentrismo': cena(() => socBase().then(m => m.cultura)),
+  'summary-sociologia-democracia-e-participacao-politica': cena(() => socBase().then(m => m.democracia)),
+  'summary-sociologia-desigualdade-racial-no-brasil': cena(() => socBase().then(m => m.racial)),
+  'summary-sociologia-desigualdade-de-genero': cena(() => socBase().then(m => m.genero)),
+  'summary-sociologia-divisao-social-do-trabalho': cena(() => socTrabalho().then(m => m.divisao)),
+  'summary-sociologia-dominacao-e-poder-em-weber': cena(() => socTrabalho().then(m => m.dominacao)),
+  'summary-sociologia-educacao-e-socializacao-em-durkheim': cena(() => socTrabalho().then(m => m.educacao)),
+  'summary-sociologia-globalizacao-economica-e-cultural': cena(() => socTrabalho().then(m => m.globalizacao)),
+  'summary-sociologia-identidade-e-diferenca': cena(() => socTrabalho().then(m => m.identidade)),
+  'summary-sociologia-ideologia-e-alienacao': cena(() => socTrabalho().then(m => m.ideologia)),
+  'summary-sociologia-modo-de-producao-e-estrutura-social': cena(() => socTrabalho().then(m => m.modoProducao)),
+  'summary-sociologia-movimentos-sociais-classicos-e-contemporaneos': cena(() => socMetodo().then(m => m.movimentos)),
+  'summary-sociologia-multiculturalismo-e-relativismo-cultural': cena(() => socMetodo().then(m => m.multicultural)),
+  'summary-sociologia-o-contexto-historico-do-surgimento-da-sociologia': cena(() => socMetodo().then(m => m.contexto)),
+  'summary-sociologia-o-estado-nacao-na-era-global': cena(() => socMetodo().then(m => m.estadoNacao)),
+  'summary-sociologia-o-que-e-o-fato-social': cena(() => socMetodo().then(m => m.fatoSocial)),
+  'summary-sociologia-precarizacao-e-uberizacao-do-trabalho': cena(() => socMetodo().then(m => m.precarizacao)),
+  'summary-sociologia-sociologia-e-senso-comum': cena(() => socMetodo().then(m => m.sensoComum)),
+  'summary-sociologia-solidariedade-mecanica-e-solidariedade-organica': cena(() => socMetodo().then(m => m.solidariedade)),
+  'summary-sociologia-tipos-de-acao-social': cena(() => socMetodo().then(m => m.acaoSocial)),
+  'summary-sociologia-transformacoes-no-mundo-do-trabalho': cena(() => socMetodo().then(m => m.transformacoes)),
+  'summary-sociologia-etica-protestante-e-o-espirito-do-capitalismo': cena(() => socMetodo().then(m => m.eticaProtestante)),
 };
