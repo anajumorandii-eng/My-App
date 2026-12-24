@@ -52,7 +52,7 @@ export const ucrania: Narrativa = {
       trilho: 'O mapa', quando: 'De 2014 a 2022', onde: 'Leste da Europa', titulo: ['Crimeia, Donbass', 'e depois o país'], luz: 'dia', chao: 'mapa', fundo: 'nada', som: ['vento'],
       texto: 'Crimeia ao sul, no mar Negro. Donbass a leste, na divisa com a Rússia. Foram os pontos de 2014, oito anos antes da invasão em larga escala. Este mapa marca lugares, não a linha de frente: mapa de avanço militar envelhece depressa e só vale com data.',
       gancho: '', camera: { ang: 0, alt: 49, dist: 13, alvo: [0, 0, 0] },
-      rotulos: [{ t: 'Ucrânia', em: noMapa(LESTE, 30.5, 50), nota: 'Independente desde 1991, defende sua integridade territorial.' }, { t: 'Crimeia', em: noMapa(LESTE, 34.3, 45.2), nota: 'Anexada pela Rússia em 2014.' }, { t: 'Donbass', em: noMapa(LESTE, 38.4, 48.2), nota: 'Região em guerra desde 2014.' }],
+      rotulos: [{ t: 'Ucrânia', em: noMapa(LESTE, 30.5, 50), nota: 'Independente desde 1991, defende sua integridade territorial.' }, { t: 'Crimeia', em: noMapa(LESTE, 34.3, 45.2), nota: 'Anexada pela Rússia em 2014, oito anos antes da invasão em larga escala.' }, { t: 'Donbass', em: noMapa(LESTE, 38.4, 48.2), nota: 'Região em guerra desde 2014, no leste, na divisa com a Rússia.' }],
       cena: k => { k.mapa({ ...LESTE, destaque: [{ paises: ['Ukraine'], cor: '#e3c04a', alto: .28 }, { paises: ['Russia'], cor: '#b08a78', alto: .16 }] }); k.alfinete(34.2, 45.2, '#a8231c', .55); k.alfinete(38, 48.2, '#a8231c', .55); k.alfinete(30.5, 50.4, '#2f62b0', .5); },
     },
   ],
