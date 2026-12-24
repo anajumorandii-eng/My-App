@@ -40,6 +40,7 @@ const atuConflitos = () => import('./narrativas/atuConflitos');
 const letOrigens = () => import('./narrativas/letOrigens');
 const letRomantica = () => import('./narrativas/letRomantica');
 const letVirada = () => import('./narrativas/letVirada');
+const letModerna = () => import('./narrativas/letModerna');
 const recente = () => import('./narrativas/brasilRecente');
 const povos = () => import('./narrativas/povosEEstados');
 const americas = () => import('./narrativas/americas');
@@ -261,4 +262,10 @@ export const NARRATIVAS: Record<string, Cena> = {
   'summary-literatura-vanguardas-artisticas': cena(() => letVirada().then(m => m.vanguardas)),
   'summary-literatura-fernando-pessoa': cena(() => letVirada().then(m => m.pessoa)),
   'summary-literatura-semana-de-arte-moderna': cena(() => letVirada().then(m => m.semana22)),
+  'summary-literatura-modernismo-no-brasil-primeira-geracao': cena(() => letModerna().then(m => m.primeiraGeracao)),
+  'summary-literatura-segunda-geracao-modernista-prosa': cena(() => letModerna().then(m => m.prosa30)),
+  'summary-literatura-graciliano-ramos': cena(() => letModerna().then(m => m.graciliano)),
+  'summary-literatura-segunda-geracao-modernista-poesia': cena(() => letModerna().then(m => m.poesia30)),
+  'summary-literatura-carlos-drummond-de-andrade': cena(() => letModerna().then(m => m.drummond)),
+  'summary-literatura-joao-cabral-de-melo-neto': cena(() => letModerna().then(m => m.joaoCabral)),
 };
