@@ -107,3 +107,5 @@
 .nv[data-dentro] .nv-gancho{min-width:0}
 .nv[data-dentro] .nv-detalhe{right:10px}
 }
+/* No iPad em pé a coluna do texto e os botões dividem a base: o texto sobe para não ficar por baixo deles. */
+@media (min-width:760px) and (max-width:1180px){.nv[data-dentro] .nv-fala{padding-bottom:calc(88px + env(safe-area-inset-bottom))}}

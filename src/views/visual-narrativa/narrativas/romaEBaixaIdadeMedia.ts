@@ -32,13 +32,16 @@ export const mundoRomano: Narrativa = {
       },
     },
     {
-      trilho: 'Augusto', quando: '27 a.C.', onde: 'Roma', titulo: ['A fachada', 'continua de pé'], luz: 'tarde', chao: 'palco', fundo: 'palacio', som: ['multidao'],
+      trilho: 'Augusto', quando: '27 a.C.', onde: 'Roma', titulo: ['A fachada', 'continua de pé'], luz: 'tarde', chao: 'pedra', fundo: 'antiga', som: ['multidao'],
       texto: 'Otávio Augusto, herdeiro político de César, faz o que os outros não conseguiram. Não fecha o Senado nem se diz rei: mantém as instituições republicanas funcionando como fachada. Por trás, junta na própria pessoa a autoridade militar, política e religiosa. Em 27 a.C. começa o Império.',
       gancho: 'Quem sustenta tanta grandeza?', camera: { ang: 0, alt: 23, dist: 13.5, alvo: [0, .9, 0] },
       rotulos: [{ t: 'Augusto', em: [0, 2.4, -1.6], nota: 'Sobrinho-neto e herdeiro de César. Concentra exército, política e religião.' }, { t: 'O Senado', em: [-3, 1.6, .8], nota: 'Continua se reunindo. Mantém a forma da República, mas já não decide o essencial.' }, { t: 'As legiões', em: [3, 1.6, .8], nota: 'A base real do poder imperial. Quem controla o exército controla Roma.' }],
       cena: k => {
-        k.bloco('#7a2b33', [0, .005, .6], [1.6, .02, 5.2]); k.bloco('#e4dcc6', [0, 0, -1.9], [3.2, .4, 1.8]); k.trono([0, .4, -2.3], 0, 1.35, '#7a2b33'); k.pessoa([0, .4, -1.4], { ...RETRATO, tunica: true, cor: '#7a2b4a', chapeu: 'coroa', braco: 'alto', esc: 1.5 }); for (const [x, c] of [[-.45, TINTA.ouro], [0, '#a8332c'], [.45, '#efe6d2']] as const) k.em([x, 2.75, -1.6], () => { k.vivo(() => k.com('metal', () => k.esfera(c, [0, 0, 0], .13, [1, 1, 1], 3)), (g, t) => { g.position.y = Math.sin(t + x * 4) * .06; }); });
-        k.em([-3, 0, .6], () => { for (let l = 0; l < 3; l++) { k.bloco('#e4dcc6', [-l * .7, 0, 0], [.68, .16 + l * .22, 3.4]); for (let i = 0; i < 5; i++) k.pessoa([-l * .7, .16 + l * .22, -1.3 + i * .65], { ...RETRATO, tunica: true, cor: TOGA[(i + l) % 3], sentada: true, rot: Math.PI / 2, esc: 1.15 }); } }); for (let l = 0; l < 3; l++) for (let i = 0; i < 5; i++) k.pessoa([2.6 + l * .65, 0, -.8 + i * .65], { ...LEGIAO, rot: -Math.PI / 2, esc: 1.15 }); for (const x of [-1.9, 1.9]) k.coluna([x, 0, -2.8], 2.7); k.estandarte([2.2, 0, -1.8], '#a8332c', 2.4, TINTA.ouro); k.foco = { em: [0, 2.8, -.4], forca: 9, cor: '#ffd58e' };
+        // Sem trono nem coroa: a cena é a do texto, ele não se diz rei. Cadeira curul, toga e templo no Fórum.
+        k.templo([0, 0, -4.2], { esc: 1.5, cor: '#efe6d2' }); k.com('marmore', () => { for (let l = 0; l < 3; l++) k.bloco('#e4dcc6', [0, l * .13, -1.9], [3.4 - l * .4, .13, 2 - l * .4]); });
+        k.em([0, .39, -2.05], () => { k.com('madeira', () => { for (const z of [-.16, .16]) for (const q of [-1, 1]) k.viga('#7a5230', [q * .24, 0, z], [-q * .24, .42, z], .03); k.bloco('#8a5f38', [0, .42, 0], [.6, .05, .42]); }); k.com('pano', () => k.bloco('#7a2b33', [0, .47, 0], [.5, .05, .36])); });
+        k.pessoa([0, .39, -1.5], { ...RETRATO, tunica: true, cor: '#efe6d2', braco: 'alto', esc: 1.5 }); k.estatua([-1.9, 0, -2.4], '#d8d0bd', 1.3, { tunica: true });
+        k.em([-3, 0, .6], () => { for (let l = 0; l < 3; l++) { k.bloco('#e4dcc6', [-l * .7, 0, 0], [.68, .16 + l * .22, 3.4]); for (let i = 0; i < 5; i++) k.pessoa([-l * .7, .16 + l * .22, -1.3 + i * .65], { ...RETRATO, tunica: true, cor: TOGA[(i + l) % 3], sentada: true, rot: Math.PI / 2, esc: 1.15 }); } }); for (let l = 0; l < 3; l++) for (let i = 0; i < 5; i++) k.pessoa([2.6 + l * .65, 0, -.8 + i * .65], { ...LEGIAO, rot: -Math.PI / 2, esc: 1.15 }); k.estandarte([2.2, 0, -1.8], '#a8332c', 2.4, TINTA.ouro); k.foco = { em: [0, 2.8, -.4], forca: 9, cor: '#ffd58e' };
       },
     },
     {
