@@ -1,0 +1,36 @@
+import painted from './readingChapterArt.data.json';
+
+const PAINTED = new Set<string>(painted);
+
+/**
+ * Capítulos de Biologia abrem com a escultura da própria cena: ela já é a
+ * ilustração do capítulo, e passá-la por aquarela apagaria a textura do tecido.
+ */
+const SCULPTED: Readonly<Record<string, string>> = {
+  'nucleo-celular': 'nucleo',
+  'citoplasma-estrutura-e-componentes-i': 'celula',
+  'citoplasma-estrutura-e-componentes-ii': 'lisossomo',
+  'membranas-celulares': 'membrana',
+  'bioenergetica-fermentacao-e-respiracao': 'mitocondria',
+  'origem-da-vida-e-as-primeiras-celulas': 'protocelula',
+  'composicao-quimica-celular-compostos-inorganicos': 'agua-cation',
+  'composicao-quimica-celular-carboidratos-e-lipidios': 'adiposo',
+  'composicao-quimica-celular-proteinas-e-sua-funcao-estrutural': 'hemoglobina',
+  'proteinas-enzimas': 'enzima-ajustada',
+  'divisao-celular': 'mitose-anafase',
+  'procariotos': 'bacteria',
+  'arquitetura-corporal-dos-animais-e-o-filo-dos-platelmintos-e-dos-nematodeos': 'verme-cilindrico',
+  'traqueofitas-transpiracao-e-reposicao-rapida-de-agua': 'xilema',
+};
+
+/**
+ * Ilustração de abertura do capítulo na Leitura Crivo. Vem do id do resumo, e
+ * não do título: capítulos de nomes parecidos abririam com a arte um do outro.
+ * `readingChapterArt.data.json` lista as aquarelas geradas por `scripts/aquarelas/`.
+ */
+export function readingChapterArt(summaryId: string | undefined): string | undefined {
+  if (!summaryId) return undefined;
+  if (PAINTED.has(summaryId)) return `/reading/aquarelas/${summaryId}.webp`;
+  const sculpture = SCULPTED[summaryId.replace(/^summary-biologia-/, '')];
+  return sculpture && `/visual-assets/cell-atlas/${sculpture}.webp`;
+}

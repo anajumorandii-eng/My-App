@@ -69,7 +69,7 @@ export function prepareStudyReading(source: HTMLElement, prefix: string) {
 /** O capítulo completo vem dos dados; seções recolhidas na tela não podem desaparecer do guia. */
 export function summaryReadingContent(summary: InteractiveSummary) {
   const root = document.createElement('article');
-  root.dataset.printSubject = summary.subject; root.dataset.printTopic = summary.topic; root.dataset.printSubtopic = summary.title; root.dataset.printPurpose = 'Resumo';
+  root.dataset.printChapter = summary.id; root.dataset.printSubject = summary.subject; root.dataset.printTopic = summary.topic; root.dataset.printSubtopic = summary.title; root.dataset.printPurpose = 'Resumo';
   const add = (tag: string, text: string, parent = root) => { const element = document.createElement(tag); element.textContent = text; parent.append(element); return element; };
   add('p', `${summary.subject} · ${summary.topic}`).dataset.readerCoverTitle = '';
   add('p', summary.contentStatus === 'roteiro' ? 'Roteiro inicial · aprofundamento pendente' : summary.contentStatus === 'aprofundado' ? 'Capítulo aprofundado · exemplos resolvidos e prática' : 'Material de estudo').dataset.readerMeta = '';

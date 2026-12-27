@@ -7,6 +7,7 @@ import { readingPreferences, saveReadingPreferences, type ReadingTheme } from '.
 import { addReadingGuidance } from '../lib/readingGuidance';
 import { isBotanicalReading, physiologyEditorial, readingPhysiology } from '../lib/readingPhysiology';
 import { readingIdentity } from '../lib/readingIdentity';
+import { readingChapterArt } from '../lib/readingChapterArt';
 import { readingTopicEditorial, type ReadingEditorial } from '../lib/readingTopicEditorial';
 import './studyReader.css';
 import './studyReaderEditorial.css';
@@ -42,7 +43,8 @@ export default function StudyReader({ title, content, sections, onClose }: { tit
     ? [chapters[0], chapters[Math.floor(chapters.length / 2)], chapters[chapters.length - 1]]
     : chapters;
   const prepared = preparedCoverIllustration(contextRoot);
-  const editorial = design?.art ?? (subject === 'biologia' && isBotanicalReading(context) ? '/reading/editorial/biologia.webp' : undefined);
+  const chapterArt = readingChapterArt(contextRoot.dataset.printChapter);
+  const editorial = design?.art ?? chapterArt ?? (subject === 'biologia' && isBotanicalReading(context) ? '/reading/editorial/biologia.webp' : undefined);
   const usesEditorialCover = !prepared && subject !== 'geral';
   const art = prepared || editorial || '/reading/notebook.png';
   const close = () => { dialog.current?.close(); onClose(); };
@@ -163,7 +165,7 @@ export default function StudyReader({ title, content, sections, onClose }: { tit
             <span className="study-reader-print-title">{displayTitle}</span>
           </> : displayTitle}</h1>
           <p className="study-reader-deck">{design?.deck ?? (isLiterature && /contempor[aâ]nea/i.test(displayTitle) ? 'Vozes, memória e formas de narrar.' : context.purpose && context.purpose.toLocaleLowerCase('pt-BR') !== kind.toLocaleLowerCase('pt-BR') ? context.purpose : identity.deck)}</p>
-          <img className="study-reader-hero-art" src={art} alt="" aria-hidden="true" decoding="async" />
+          <img className="study-reader-hero-art" data-chapter-art={Boolean(chapterArt) && art === chapterArt || undefined} src={art} alt="" aria-hidden="true" decoding="async" />
           <div className="study-reader-hero-bottom"><span><BookOpen aria-hidden="true" />Caderno de leitura · Crivo</span><em>{identity.verbs.join(' · ')}</em></div>
         </header>
         {design && <section className="study-reader-mechanism">
