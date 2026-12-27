@@ -6,7 +6,7 @@ const PAINTED = new Set<string>(painted);
  * Capítulos de Biologia abrem com a escultura da própria cena: ela já é a
  * ilustração do capítulo, e passá-la por aquarela apagaria a textura do tecido.
  */
-const SCULPTED: Readonly<Record<string, string>> = {
+export const SCULPTED: Readonly<Record<string, string>> = {
   'nucleo-celular': 'nucleo',
   'citoplasma-estrutura-e-componentes-i': 'celula',
   'citoplasma-estrutura-e-componentes-ii': 'lisossomo',

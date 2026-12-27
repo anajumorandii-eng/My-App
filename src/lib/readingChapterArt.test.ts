@@ -4,7 +4,7 @@ import { join } from 'node:path';
 import test from 'node:test';
 import { interactiveSummaries } from '../data/interactiveSummaries';
 import painted from './readingChapterArt.data.json';
-import { readingChapterArt } from './readingChapterArt';
+import { readingChapterArt, SCULPTED } from './readingChapterArt';
 
 const publicDir = join(process.cwd(), 'public');
 
@@ -23,8 +23,10 @@ test('a lista e a pasta de aquarelas são a mesma, e cada uma tem capítulo', ()
   assert.deepEqual(painted.filter(id => !ids.has(id)), []);
 });
 
-test('as esculturas de Biologia alcançam capítulos que existem', () => {
-  assert.equal(interactiveSummaries.filter(({ id }) => readingChapterArt(id)?.includes('/cell-atlas/')).length, 14);
+test('cada escultura da lista abre um capítulo de Biologia que existe', () => {
+  // Um id digitado errado não quebra nada: o capítulo só volta à capa da matéria, calado.
+  const ids = new Set(interactiveSummaries.map(summary => summary.id));
+  assert.deepEqual(Object.keys(SCULPTED).filter(id => !ids.has(`summary-biologia-${id}`)), []);
 });
 
 test('capítulo sem arte própria não recebe a de outro', () => {
