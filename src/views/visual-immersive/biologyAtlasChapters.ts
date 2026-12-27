@@ -2238,6 +2238,11 @@ export const arthropodsBiology = anatomyChapter('embriologia', 'Artrópodes: ins
     anchor: [.78, .78], diagram: 'A lagarta avança até a pupa, e a borboleta abre as asas por último.',
     text: 'Na metamorfose completa, a larva se alimenta e cresce, a pupa reorganiza o corpo e o adulto emerge com asas. A borboleta é holometábola.',
     detail: 'Hemimetábolos, como o gafanhoto, têm ninfas parecidas com o adulto e não passam por pupa. Ametábolos não têm metamorfose.',
+    // A larva some dentro da pupa nesta etapa: a etiqueta dela ficaria sem dono.
+    marks: [
+      { text: 'Pupa', at: [.45, .76], to: [.44, 1.04] },
+      { text: 'Adulto', at: [.775, .70], to: [.86, 1.04] },
+    ],
     paint: frame => drawAtlasPieces(frame, 'reset', amount => ({
       caterpillar: { dx: stage(amount, 0, .26, 0, .45), scale: stage(amount, 1, .32, 0, .45), opacity: stage(amount, 1, .56, .25, .45) },
       pupa: { scale: stage(amount, 1, 1.08, .3, .6) },

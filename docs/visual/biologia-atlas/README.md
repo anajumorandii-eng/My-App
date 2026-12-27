@@ -173,3 +173,33 @@ placa a reconstruir.
 Cada órgão destas pinturas é uma mancha separada no fundo transparente, então
 todas as peças foram recortadas por semente (`seed`), sem polígono. Com o lote
 13, o atlas de biologia cobre os 72 capítulos previstos.
+
+## Lote 14: citologia e bioquímica esculpidas
+
+Referência aprovada em 27/12/2026: tecido com textura real, corte em camadas,
+peça que abre e rótulo curto com ponto e linha. Estas ilustrações são esculturas 3D
+escritas em `scripts/blender/`, e o relevo é a distância medida na escultura.
+
+| Capítulo | Esculturas | O que se vê |
+| --- | --- | --- |
+| Núcleo celular | `nucleo`, `cromatina-aberta`, `cromatina-compacta` | Envelope duplo com poros, nucléolo e a cromatina frouxa ou compactada. |
+| Citoplasma I | `celula`, `reticulo`, `ribossomos`, `golgi` | Célula em corte, cisternas do retículo, ribossomos e a rota até o Golgi. |
+| Citoplasma II | `lisossomo`, `peroxissomo` | Digestão dentro da célula e o cristal do peroxissomo. |
+| Membranas | `membrana` | Bicamada, canais e a mesma bomba com e sem ATP. |
+| Respiração | `mitocondria`, `crista` | Membrana interna em cristas e a passagem de H⁺ pela ATP sintase. |
+| Origem da vida | `coacervado`, `protocelula` | Gota sem membrana ao lado de um compartimento com bicamada. |
+| Água e sais | `agua-cation`, `agua-anion`, `osso` | A água vira o oxigênio para o cátion e o hidrogênio para o ânion. |
+| Carboidratos e lipídios | `glicogenio`, `celulose`, `adiposo` | A mesma glicose em ramos ou em feixes; a gota que empurra o núcleo. |
+| Proteínas | `proteina-cadeia`, `proteina-dobrada`, `hemoglobina`, `colageno` | Da sequência às quatro cadeias. |
+| Enzimas | `enzima-aberta`, `enzima-ajustada`, `enzima-produtos`, `enzima-desnaturada` | Encaixe induzido e a perda da forma pelo calor. |
+| Fisiologia da Digestão (absorção) | `vilosidade` | Epitélio, vasos sanguíneos e vaso linfático no corte. Substitui o desenho plano. |
+
+Capturas em 834 px no claro e 390 px no escuro: [lote 14](lote14-esculturas.jpg).
+
+### Rótulos em todas as ilustrações
+
+`atlasLabels.ts` dá a cada ilustração do atlas os nomes das estruturas, com ponto, linha e
+texto de até 24 caracteres. Uma etapa pode trazer os próprios (`marks`), que
+têm precedência. O ponto acompanha a peça móvel (`followPieces`), e a
+etiqueta desvia do número da cena e das outras (`separateMarks`). No
+coração, os nomes saem do modelo 3D e seguem o giro.

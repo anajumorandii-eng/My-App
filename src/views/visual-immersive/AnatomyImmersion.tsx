@@ -7,6 +7,8 @@ import { REST_BEAT, type ReliefLayout } from './atlasRelief';
 import { useAtlasReliefs } from './useAtlasReliefs';
 import { loadAtlasCut, type LoadedCut } from './atlasPieces';
 import type { SistemaAnatomico } from './immersivePalette';
+import { followPieces, paintAtlasMarks, type AtlasMark } from './atlasMarks';
+import { atlasLabels } from './atlasLabels';
 import './AnatomyImmersion.css';
 
 export interface AnatomyFrame {
@@ -27,6 +29,8 @@ export type AnatomyPhase = ImmersivePhase & {
   diagram: string;
   object?: string;
   anchor: AtlasPoint;
+  /** Etiquetas sobre a própria ilustração; somem na aproximação. */
+  marks?: readonly AtlasMark[];
   /** Devolve as peças móveis do quadro, quando há, para o relevo acompanhá-las. */
   paint: (frame: AnatomyFrame) => ReliefLayout | void;
   duration?: number;
@@ -55,6 +59,9 @@ export interface AnatomyChapter {
 function artUrl(art: string) {
   return art.startsWith('/') ? art : `/visual-assets/anatomy-atlas/${art}.webp`;
 }
+
+/** Etiquetas da etapa ou, na falta delas, as que a ilustração já carrega. */
+const marksOf = (item: AnatomyPhase) => item.marks ?? atlasLabels(artUrl(item.art));
 
 export function AnatomyImmersion({ chapter }: { chapter: AnatomyChapter }) {
   const state = useImmersiveState(chapter.phases, undefined, 'biologia', chapter.system);
@@ -122,21 +129,36 @@ export function AnatomyImmersion({ chapter }: { chapter: AnatomyChapter }) {
         pitch: (lift + .07 * Math.sin(frame.elapsed * .31 + 1.3)) * settle,
       };
       const diagram = measureProjectedDiagram(shell, frame.width, 268 + focus * 126, 396 + focus * 168);
+      // Peça etiquetada ocupa também a folga ao lado do número: os nomes já
+      // ficam dentro do palco e a ilustração precisa aparecer grande.
+      if (marksOf(phase) && !frame.mobile) {
+        const gain = frame.width * .05;
+        diagram.x -= gain;
+        diagram.width += gain + 14;
+      }
+      // O número pode ser comprido ("n + 1 / n − 1") e chegar até a arte.
+      const numberNode = shell.querySelector('.cr-temp');
+      const origin = numberNode && shell.getBoundingClientRect();
+      const place = numberNode?.getBoundingClientRect();
+      const numberBox = origin && place && { x: place.left - origin.left, y: place.top - origin.top, width: place.width, height: place.height };
       const paintArt = (item: AnatomyPhase, art: HTMLImageElement, at: number, turn: number, input: number, opacity: number, entryScale = 1) => {
+        const marks = marksOf(item);
         const ratio = art.naturalWidth / art.naturalHeight;
-        const availableWidth = (diagram.width - 20) * (frame.mobile ? .84 + .16 * focus : 1);
+        const availableWidth = (diagram.width - 20) * (frame.mobile ? (marks ? .96 : .84) + (marks ? .04 : .16) * focus : 1);
         const width = Math.min(availableWidth, (diagram.height - 28) * ratio) * entryScale;
         const height = width / ratio;
         const centeredX = (diagram.width - width) / 2;
         const centeredY = (diagram.height - height) / 2;
         const x = diagram.x + centeredX + Math.max(-centeredX + 10, Math.min(centeredX - 10, (.5 - item.anchor[0]) * width * focus));
         const y = diagram.y + centeredY + Math.max(-centeredY + 14, Math.min(centeredY - 14, (.5 - item.anchor[1]) * height * focus));
+        let moved: ReliefLayout | null = null;
         const paint = (ctx: CanvasRenderingContext2D, ox: number, oy: number) => {
           ctx.save();
           ctx.translate(x - ox, y - oy);
           ctx.scale(width, height);
           const layout = item.paint({ ctx, image: art, pieces: cuts.current.get(item.art), progress: at, loop: turn, value: input, still: frame.still, dark: frame.tema === 'noite' });
           ctx.restore();
+          if (layout) moved = layout;
           return layout;
         };
 
@@ -147,6 +169,12 @@ export function AnatomyImmersion({ chapter }: { chapter: AnatomyChapter }) {
         paintAtlasRelief(frame.ctx, box, relief, pose, REST_BEAT, surface =>
           focus > .01 ? paintAtlasFocus(surface, box, focus, paint, item.anchor) : paint(surface, 0, 0));
         frame.ctx.restore();
+        if (marks) paintAtlasMarks(frame.ctx, marks, {
+          box, bounds: diagram, dark: frame.tema === 'noite', opacity: opacity * (1 - focus), mobile: frame.mobile,
+          appear: fixed ? 1 : Math.min(1, age / 1.1),
+          avoid: numberBox ? [numberBox] : [],
+          project: point => atlasReliefPoint(box, relief, pose, REST_BEAT, followPieces(point, moved)),
+        });
         return atlasReliefPoint(box, relief, pose, REST_BEAT, item.anchor);
       };
 
@@ -161,7 +189,7 @@ export function AnatomyImmersion({ chapter }: { chapter: AnatomyChapter }) {
       }
       const anchor = paintArt(phase, image, progress, loop, value, opacity, .88 + .12 * opacity);
       position.current = anchor;
-      connectProjectedLabel(frame.ctx, frame.pal, shell, hotspot.current, diagram, anchor, 12, frame);
+      connectProjectedLabel(frame.ctx, frame.pal, shell, hotspot.current, diagram, anchor, 12, frame, Boolean(marksOf(phase)));
     },
   });
 

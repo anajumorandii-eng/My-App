@@ -4,7 +4,6 @@ import { createElement, lazy, type ComponentType, type LazyExoticComponent } fro
 import type { AnatomyChapter } from './AnatomyImmersion';
 import type { WaveKey } from './waveChapters';
 import type { CurrentAffairsSceneId } from './currentAffairsChapters';
-import type { CellSceneId } from './cellChapters';
 import type { MotionSceneId } from './motionChapters';
 import type { ARITHMETIC_CHAPTERS, ArithmeticKey } from './arithmeticChapters';
 import type { OrganicReactionKey } from './organicReactionModels';
@@ -145,25 +144,6 @@ const currentAffairsScenes = {
   'atu-povos-tradicionais': currentAffairsScene('atu-povos-tradicionais'),
   'atu-trabalho-america-latina': currentAffairsScene('atu-trabalho-america-latina'),
 } satisfies Record<CurrentAffairsSceneId, ReturnType<typeof currentAffairsScene>>;
-function cellScene(id: CellSceneId) {
-  return lazy(async () => {
-    const { default: CellImmersion } = await import('./CellImmersion');
-    return { default: function ChapterCellScene() { return createElement(CellImmersion, { id }); } };
-  });
-}
-
-const cellScenes = {
-  'summary-biologia-origem-da-vida-e-as-primeiras-celulas': cellScene('summary-biologia-origem-da-vida-e-as-primeiras-celulas'),
-  'summary-biologia-composicao-quimica-celular-compostos-inorganicos': cellScene('summary-biologia-composicao-quimica-celular-compostos-inorganicos'),
-  'summary-biologia-composicao-quimica-celular-carboidratos-e-lipidios': cellScene('summary-biologia-composicao-quimica-celular-carboidratos-e-lipidios'),
-  'summary-biologia-composicao-quimica-celular-proteinas-e-sua-funcao-estrutural': cellScene('summary-biologia-composicao-quimica-celular-proteinas-e-sua-funcao-estrutural'),
-  'summary-biologia-citoplasma-estrutura-e-componentes-i': cellScene('summary-biologia-citoplasma-estrutura-e-componentes-i'),
-  'summary-biologia-citoplasma-estrutura-e-componentes-ii': cellScene('summary-biologia-citoplasma-estrutura-e-componentes-ii'),
-  'summary-biologia-nucleo-celular': cellScene('summary-biologia-nucleo-celular'),
-  'summary-biologia-proteinas-enzimas': cellScene('summary-biologia-proteinas-enzimas'),
-  'summary-biologia-bioenergetica-fermentacao-e-respiracao': cellScene('summary-biologia-bioenergetica-fermentacao-e-respiracao'),
-  'summary-biologia-bioenergetica-fotossintese-e-quimiossintese': cellScene('summary-biologia-bioenergetica-fotossintese-e-quimiossintese'),
-} satisfies Record<CellSceneId, ReturnType<typeof cellScene>>;
 
 function motionScene(id: MotionSceneId) {
   return lazy(async () => {
@@ -350,6 +330,16 @@ const biologyAtlasScenes = {
   'summary-biologia-protozoarios-e-protozooses': anatomyScene(() => import('./biologyAtlasChapters').then(m => m.protozoaDiseasesBiology)),
   'summary-biologia-arquitetura-corporal-dos-animais-e-o-filo-dos-platelmintos-e-dos-nematodeos': anatomyScene(() => import('./biologyAtlasChapters').then(m => m.flatwormsNematodesBiology)),
   'summary-biologia-virus': anatomyScene(() => import('./biologyAtlasChapters').then(m => m.virusBiology)),
+  'summary-biologia-citoplasma-estrutura-e-componentes-i': anatomyScene(() => import('./cellAtlasChapters').then(m => m.cytoplasmSynthesisBiology)),
+  'summary-biologia-citoplasma-estrutura-e-componentes-ii': anatomyScene(() => import('./cellAtlasChapters').then(m => m.cytoplasmDegradationBiology)),
+  'summary-biologia-origem-da-vida-e-as-primeiras-celulas': anatomyScene(() => import('./moleculeAtlasChapters').then(m => m.originOfLifeBiology)),
+  'summary-biologia-composicao-quimica-celular-compostos-inorganicos': anatomyScene(() => import('./moleculeAtlasChapters').then(m => m.waterSaltsBiology)),
+  'summary-biologia-composicao-quimica-celular-carboidratos-e-lipidios': anatomyScene(() => import('./moleculeAtlasChapters').then(m => m.energyReservesBiology)),
+  'summary-biologia-composicao-quimica-celular-proteinas-e-sua-funcao-estrutural': anatomyScene(() => import('./moleculeAtlasChapters').then(m => m.proteinStructureBiology)),
+  'summary-biologia-proteinas-enzimas': anatomyScene(() => import('./moleculeAtlasChapters').then(m => m.enzymesBiology)),
+  'summary-biologia-nucleo-celular': anatomyScene(() => import('./cellAtlasChapters').then(m => m.nucleusBiology)),
+  'summary-biologia-bioenergetica-fermentacao-e-respiracao': anatomyScene(() => import('./cellAtlasChapters').then(m => m.respirationBiology)),
+  'summary-biologia-membranas-celulares': anatomyScene(() => import('./cellAtlasChapters').then(m => m.membraneBiology)),
 };
 
 export const hasAnatomyImmersion = (chapterId: string) => Object.hasOwn(anatomyScenes, chapterId);
@@ -490,7 +480,6 @@ export const IMMERSIVE_SCENES: Record<string, LazyExoticComponent<ComponentType<
   'summary-quimica-equilibrios-ionicos': chemistryQ5Scene('ionicos'),
   'summary-quimica-equilibrios-ionicos-ii': chemistryQ5Scene('ionicosII'),
   'qui-equilibrio-acidificacao': chemistryQ5Scene('acidificacao'),
-  'summary-biologia-membranas-celulares': lazy(() => import('./MembraneImmersion')),
   'summary-fisica-ondulatoria-som-e-suas-propriedades': waveScene('som'),
   'summary-fisica-reflexao-eco-reverberacao-e-refracao-de-ondas': waveScene('eco'),
   'summary-fisica-fenomenos-ondulatorios-analise-de-refracao-e-reflexao-em-cordas': waveScene('pulsos'),
@@ -501,7 +490,6 @@ export const IMMERSIVE_SCENES: Record<string, LazyExoticComponent<ComponentType<
   'summary-fisica-efeito-doppler-descricao-e-estudo-quantitativo': waveScene('doppler'),
   ...anatomyScenes,
   ...currentAffairsScenes,
-  ...cellScenes,
   ...biologyAtlasScenes,
   ...motionScenes,
   ...arithmeticScenes,

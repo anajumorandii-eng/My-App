@@ -26,6 +26,12 @@ correlação entre 0,79 e 0,97. Sem o
 mapa, a cena mostra a ilustração como lâmina em perspectiva. Isso funciona, mas
 fica plano.
 
+## Ilustrações esculpidas
+
+As de `cell-atlas/` vêm de cenas 3D em `scripts/blender/`, e o mapa delas é a
+distância real de cada ponto à câmera. `scripts/blender/publicar.py` grava no
+mesmo formato, sem a cúpula na borda: a escultura já é arredondada.
+
 ## Peças móveis
 
 Algumas ilustrações têm peças que se movem sobre o fundo: cromátides,
