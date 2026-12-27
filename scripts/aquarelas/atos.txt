@@ -1,0 +1,323 @@
+summary-historia-antiguidade-classica-o-mundo-grego
+summary-historia-primeira-guerra-mundial-1914-1918
+summary-historia-guerra-fria 1
+summary-historia-a-historia-e-o-brasil
+summary-historia-a-montagem-da-colonizacao
+summary-historia-a-interiorizacao-da-colonizacao
+summary-historia-a-mineracao-no-brasil-colonial
+summary-historia-a-crise-do-antigo-sistema-colonial
+summary-historia-a-independencia-do-brasil
+summary-historia-a-republica-da-espada
+summary-historia-ascensao-e-dominio-das-oligarquias
+summary-historia-a-primeira-republica-o-declinio-oligarquico-1889-1930
+summary-historia-a-era-vargas
+summary-historia-a-era-vargas-o-governo-constitucional-1934-1937
+summary-historia-a-era-vargas-o-estado-novo
+summary-historia-brasil-imperio-formacao-do-estado-nacional-brasileiro
+summary-historia-brasil-imperio-o-periodo-regencial-1831-1840
+summary-historia-brasil-imperio-segundo-reinado-1840-1889
+summary-historia-brasil-imperio-o-declinio-do-segundo-reinado
+summary-historia-a-primeira-globalizacao
+summary-historia-absolutismo
+summary-historia-alta-idade-media-e-feudalismo
+summary-historia-america-espanhola
+summary-historia-antiguidade-classica-o-mundo-romano
+summary-historia-baixa-idade-media
+summary-historia-reforma-religiosa
+summary-historia-vida-urbana-e-renascimento-cultural
+summary-historia-grandes-navegacoes-e-conquista-colonial
+summary-historia-america-no-seculo-xix
+summary-historia-america-latina-no-seculo-xx
+summary-historia-descolonizacao-afro-asiatica
+summary-historia-europa-no-seculo-xix
+summary-historia-grandes-revolucoes-do-seculo-xx
+summary-historia-dinamica-interna-da-colonizacao
+summary-historia-disputas-europeias-no-brasil-colonial
+summary-historia-iluminismo
+summary-historia-imperialismo-e-belle-epoque
+summary-historia-introducao-a-historia-e-primeiras-civilizacoes
+summary-historia-o-fim-da-guerra-fria
+summary-historia-o-nazismo-na-alemanha
+summary-historia-o-periodo-entreguerras-1918-1939
+summary-historia-revolucao-francesa
+summary-historia-revolucao-industrial
+summary-historia-segunda-guerra-mundial-1939-1945
+summary-historia-republica-liberal-1945-1964-democracia-em-tempos-de-guerra-fria
+summary-historia-republica-liberal-1945-1964-desenvolvimentismo-e-populismo
+summary-historia-regime-militar-1964-1985-i
+summary-historia-regime-militar-1964-1985-ii
+summary-historia-o-brasil-atual
+summary-geografia-movimentos-da-terra 2
+summary-geografia-coordenadas-geograficas 1
+summary-geografia-sistema-de-fusos-horarios
+summary-geografia-projecoes-cartograficas
+summary-geografia-geologia-e-geomorfologia
+summary-geografia-geomorfologia-mundial
+summary-geografia-relevo-brasileiro
+summary-geografia-pedologia
+summary-geografia-dinamica-climatica
+summary-geografia-clima-mundial
+summary-geografia-climatologia-do-brasil
+summary-geografia-agua-na-superficie-terrestre
+summary-geografia-hidrogeografia-mundial
+summary-geografia-hidrogeografia-do-brasil
+summary-geografia-geopolitica-dos-recursos-hidricos
+summary-geografia-biogeografia-mundial
+summary-geografia-biogeografia-do-brasil-i
+summary-geografia-biogeografia-do-brasil-ii
+summary-geografia-dominios-morfoclimaticos
+summary-geografia-dinamica-demografica
+summary-geografia-estrutura-etnica-e-fluxos-migratorios
+summary-geografia-mobilidade-populacional 0
+summary-geografia-geografia-das-religioes
+summary-geografia-geografia-do-turismo
+summary-geografia-combustiveis-fosseis-e-biocombustiveis-no-brasil
+summary-geografia-energia-eletrica-no-brasil
+summary-geografia-energia-eletrica-no-mundo
+summary-geografia-matriz-energetica 3
+summary-geografia-desafios-ambientais-do-seculo-xxi
+summary-geografia-as-redes-de-transportes
+summary-geografia-geografia-das-redes-mundiais
+summary-geografia-blocos-economicos
+summary-geografia-conflitos-no-mundo-arabe
+summary-geografia-geografia-do-oriente-medio
+summary-geografia-questao-palestina
+summary-geografia-terrorismo-internacional
+summary-geografia-do-mundo-bipolar-ao-multipolar
+summary-geografia-gedeconomia-mundial
+summary-geografia-unilateralismo-e-multilateralismo
+summary-geografia-uniao-europeia
+summary-geografia-desigualdades-globais
+summary-geografia-geopolitica-e-geoeconomia-da-america-latina
+summary-geografia-geopolitica-e-geoeconomia-da-asia
+summary-geografia-globalizacao-e-processos-economicos-atuais
+summary-geografia-industria-i 1
+summary-geografia-industria-ii
+summary-geografia-cartografia-digital 1
+summary-geografia-linguagem-cartografica
+summary-geografia-o-espaco-agrario-brasileiro
+summary-geografia-o-espaco-industrial-brasileiro-i
+summary-geografia-o-espaco-industrial-brasileiro-ii
+summary-geografia-o-espaco-urbano-i
+summary-geografia-o-espaco-urbano-ii
+summary-geografia-os-fluxos-do-comercio-externo
+summary-geografia-paisagem-espaco-geografico-e-ciencia-geografica
+summary-geografia-geopolitica-ambiental
+summary-geografia-politicas-ambientais-brasileiras
+summary-geografia-producao-agricola-mundial
+summary-geografia-producao-mineral 0
+summary-geografia-representacoes-graficas-e-cartograficas
+summary-geografia-tensoes-geopoliticas-na-europa
+summary-geografia-africa-no-mundo-atual
+summary-filosofia-a-alegoria-da-linha-dividida-e-o-conhecimento
+summary-filosofia-a-teoria-das-ideias-de-platao 1
+summary-filosofia-heraclito-e-parmenides-o-ser-e-o-devir
+summary-filosofia-o-mito-da-caverna
+summary-filosofia-o-metodo-socratico-e-a-maieutica
+summary-filosofia-o-nascimento-da-filosofia-do-mito-ao-logos
+summary-filosofia-os-filosofos-da-physis-tales-anaximandro-e-anaximenes
+summary-filosofia-os-sofistas-e-a-crise-da-verdade
+summary-filosofia-a-etica-a-nicomaco-e-a-doutrina-do-meio-termo
+summary-filosofia-logica-e-metafisica-aristotelicas
+summary-filosofia-politica-aristotelica-o-homem-como-animal-politico
+summary-filosofia-patristica-e-santo-agostinho
+summary-filosofia-escolastica-e-santo-tomas-de-aquino
+summary-filosofia-a-relacao-entre-fe-e-razao
+summary-filosofia-descartes-e-o-metodo-a-duvida-hiperbolica 1
+summary-filosofia-empirismo-britanico-locke-berkeley-e-hume
+summary-filosofia-a-critica-de-hume-a-causalidade
+summary-filosofia-racionalismo-continental-espinosa-e-leibniz
+summary-filosofia-hobbes-e-o-estado-de-natureza
+summary-filosofia-locke-e-os-direitos-naturais
+summary-filosofia-rousseau-e-a-vontade-geral
+summary-filosofia-o-ideal-iluminista-de-razao-e-progresso
+summary-filosofia-a-critica-da-razao-pura
+summary-filosofia-a-etica-kantiana-e-o-imperativo-categorico 0
+summary-filosofia-hegel-e-a-dialetica
+summary-filosofia-o-materialismo-historico
+summary-filosofia-a-luta-de-classes-na-filosofia-marxista
+summary-filosofia-alienacao-e-mais-valia
+summary-filosofia-nietzsche-e-a-critica-aos-valores-morais
+summary-filosofia-o-existencialismo-de-sartre
+summary-filosofia-a-escola-de-frankfurt-e-a-industria-cultural
+summary-filosofia-foucault-e-as-relacoes-de-poder
+summary-filosofia-filosofia-politica-contemporanea
+summary-filosofia-justica-e-direitos-humanos
+summary-filosofia-etica-aplicada-e-bioetica 3
+summary-sociologia-a-luta-de-classes-na-analise-sociologica
+summary-sociologia-a-sociedade-da-informacao
+summary-sociologia-anomia-e-coesao-social
+summary-sociologia-cidadania-e-direitos 1
+summary-sociologia-classes-sociais-e-mobilidade-social
+summary-sociologia-cultura-e-etnocentrismo
+summary-sociologia-democracia-e-participacao-politica 0
+summary-sociologia-desigualdade-racial-no-brasil
+summary-sociologia-desigualdade-de-genero
+summary-sociologia-divisao-social-do-trabalho
+summary-sociologia-dominacao-e-poder-em-weber
+summary-sociologia-educacao-e-socializacao-em-durkheim 0
+summary-sociologia-globalizacao-economica-e-cultural
+summary-sociologia-identidade-e-diferenca 0
+summary-sociologia-ideologia-e-alienacao
+summary-sociologia-modo-de-producao-e-estrutura-social
+summary-sociologia-movimentos-sociais-classicos-e-contemporaneos
+summary-sociologia-multiculturalismo-e-relativismo-cultural
+summary-sociologia-o-contexto-historico-do-surgimento-da-sociologia
+summary-sociologia-o-estado-nacao-na-era-global
+summary-sociologia-o-que-e-o-fato-social
+summary-sociologia-precarizacao-e-uberizacao-do-trabalho
+summary-sociologia-sociologia-e-senso-comum
+summary-sociologia-solidariedade-mecanica-e-solidariedade-organica
+summary-sociologia-tipos-de-acao-social 0
+summary-sociologia-transformacoes-no-mundo-do-trabalho
+summary-sociologia-etica-protestante-e-o-espirito-do-capitalismo
+summary-literatura-a-arte-e-suas-linguagens
+summary-literatura-texto-literario-x-texto-nao-literario
+summary-literatura-trovadorismo-e-humanismo
+summary-literatura-renascimento-e-camoes
+summary-literatura-brasil-primeiros-registros
+summary-literatura-a-estetica-barroca
+summary-literatura-a-estetica-neoclassica
+summary-literatura-a-estetica-romantica-poesia
+summary-literatura-elementos-da-narrativa
+summary-literatura-a-estetica-romantica-prosa
+summary-literatura-a-estetica-realista 3
+summary-literatura-machado-de-assis
+summary-literatura-naturalismo
+summary-literatura-realismo-portugues-eca-de-queiros
+summary-literatura-parnasianismo
+summary-literatura-simbolismo
+summary-literatura-pre-modernismo
+summary-literatura-vanguardas-artisticas
+summary-literatura-fernando-pessoa
+summary-literatura-semana-de-arte-moderna
+summary-literatura-modernismo-no-brasil-primeira-geracao
+summary-literatura-segunda-geracao-modernista-prosa
+summary-literatura-graciliano-ramos
+summary-literatura-segunda-geracao-modernista-poesia
+summary-literatura-carlos-drummond-de-andrade
+summary-literatura-joao-cabral-de-melo-neto
+summary-literatura-poesia-concreta
+summary-literatura-clarice-lispector
+summary-literatura-guimaraes-rosa
+summary-literatura-poesia-brasileira-1960-1980
+summary-literatura-prosa-brasileira-1960-1980
+summary-literatura-literatura-lusofona-contemporanea
+summary-literatura-poesia-brasileira-contemporanea
+summary-literatura-prosa-brasileira-contemporanea
+summary-literatura-artes-plasticas-brasileiras
+summary-literatura-teatro-brasileiro
+summary-literatura-cancioneiro-popular-brasileiro
+summary-entendimento-de-texto-fatores-de-textualidade
+summary-entendimento-de-texto-os-dois-niveis-da-leitura
+summary-entendimento-de-texto-intertextualidade-e-interdiscursividade
+summary-entendimento-de-texto-generos-textuais
+summary-entendimento-de-texto-generos-narrativos-e-niveis-de-compreensao
+summary-entendimento-de-texto-generos-nao-verbais-fundamentos-de-leitura
+summary-entendimento-de-texto-funcoes-da-linguagem
+summary-entendimento-de-texto-funcao-poetica-e-linguagem-literaria
+summary-entendimento-de-texto-figuras-de-linguagem
+summary-entendimento-de-texto-modelos-de-leitura-e-distorcoes-interpretativas
+summary-entendimento-de-texto-leitura-de-textos-comicos
+summary-entendimento-de-texto-tecnologias-digitais-da-informacao-e-comunicacao-tdic-impactos-sociais 1
+summary-gramatica-lingua-um-sistema-complexo
+summary-gramatica-variacao-linguistica
+summary-gramatica-substantivo-os-nomes-e-a-visao-do-enunciador
+summary-gramatica-tipos-de-texto-explorando-elementos-concretos-e-conceitos-abstratos
+summary-gramatica-artigo-numeral-e-adjetivo-no-sintagma-nominal
+summary-gramatica-pronomes
+summary-gramatica-verbo
+summary-gramatica-adverbio-e-locucoes-adverbiais-circunstanciadores
+summary-gramatica-verbo-e-sintaxe-da-oracao
+summary-gramatica-concordancia
+summary-gramatica-significados-implicitos 0
+summary-gramatica-tipos-de-discurso 0
+summary-gramatica-pontuacao-i-principios-para-o-uso-da-virgula
+summary-gramatica-pontuacao-ii-virgula-entre-oracoes-e-outros-sinais-de-pontuacao
+summary-gramatica-o-lexico-em-contexto-variadas-possibilidades-semanticas
+summary-gramatica-ambiguidade-duplicidade-no-lexico-e-na-sintaxe 1
+summary-gramatica-mecanismo-de-regencia
+summary-gramatica-crase
+summary-gramatica-processos-de-formacao-de-palavras
+summary-gramatica-funcoes-sintaticas-nominais-e-vocativo 3
+summary-gramatica-tipos-de-sujeito
+summary-gramatica-vozes-verbais
+summary-gramatica-oracoes-substantivas
+summary-gramatica-oracoes-adjetivas
+summary-gramatica-oracoes-adverbiais
+summary-gramatica-oracoes-coordenadas
+summary-redacao-a-dissertacao-no-vestibular-mitos-e-verdades
+summary-redacao-o-que-se-avalia-na-dissertacao-competencias-e-habilidades 3
+summary-redacao-organizando-as-ideias-brainstorm-e-mind-maps
+summary-redacao-projeto-de-texto-em-favor-da-progressao-textual
+summary-redacao-repertorio-o-diferencial-de-redacoes-de-sucesso
+summary-redacao-qual-sera-o-tema-deste-ano-grandes-eixos-tematicos
+summary-redacao-diferentes-graus-de-adequacao-a-proposta
+summary-redacao-tangenciamento-e-fuga-a-fronteira-do-tema
+summary-redacao-generos-e-sua-relacao-com-a-estrutura-do-texto
+summary-redacao-estrutura-classica-do-texto-dissertativo
+summary-redacao-lendo-a-coletanea-a-apreensao-de-sentidos-i
+summary-redacao-lendo-a-coletanea-a-apreensao-de-sentidos-ii
+summary-redacao-lendo-a-coletanea-a-compreensao-e-o-texto-autoral-i
+summary-redacao-lendo-a-coletanea-a-compreensao-e-o-texto-autoral-ii
+summary-redacao-incrementando-o-repertorio-meio-ambiente
+summary-redacao-analisando-tema-de-redacao-meio-ambiente
+summary-redacao-incrementando-o-repertorio-educacao-e-trabalho
+summary-redacao-analisando-tema-de-redacao-educacao-e-trabalho 1
+summary-redacao-incrementando-o-repertorio-temas-abstratos
+summary-redacao-analisando-tema-abstrato-de-redacao
+summary-redacao-incrementando-o-repertorio-corpo-saude-e-sexualidade
+summary-redacao-analisando-tema-de-redacao-corpo-saude-e-sexualidade 4
+summary-redacao-incrementando-o-repertorio-violencia-leis-e-punicao
+summary-redacao-analisando-tema-de-redacao-violencia-leis-e-punicao
+summary-redacao-incrementando-o-repertorio-cidadania-e-poder
+summary-redacao-analisando-tema-de-redacao-cidadania-e-poder
+summary-redacao-incrementando-o-repertorio-arte-cultura-e-relacoes-sociais
+summary-redacao-analisando-o-tema-de-redacao-arte-cultura-e-relacoes-sociais
+summary-redacao-incrementando-o-repertorio-midia-e-sociedade
+summary-redacao-analisando-tema-de-redacao-midia-e-sociedade
+summary-redacao-paragrafo-de-introducao-delimitando-a-opiniao
+summary-redacao-paragrafo-de-introducao-como-contextualizar
+summary-redacao-argumentacao-auditorio-particular-e-universal 1
+summary-redacao-argumentacao-quase-logica-e-efeito-de-verdade 4
+summary-redacao-argumentacao-e-coerencia-interna
+summary-redacao-argumentacao-e-coerencia-externa
+summary-redacao-recursos-argumentativos-dados-numericos-e-exemplos
+summary-redacao-recursos-argumentativos-vozes-prestigiadas
+summary-redacao-ressalvando-o-ponto-de-vista-contrario
+summary-redacao-refutando-o-ponto-contrario
+summary-redacao-recursos-argumentativos-interdiscursividade-e-intertextualidade
+summary-redacao-recursos-argumentativos-temas-de-redacao-ja-analisados
+summary-redacao-recursos-argumentativos-fatos-da-atualidade 4
+summary-redacao-recursos-argumentativos-multiplos-dominios-do-saber
+summary-redacao-conclusao-por-sintese-ou-retomada-da-tese
+summary-redacao-conclusao-sumarizacao-focalizacao-e-expressividade
+summary-redacao-proposta-de-intervencao-atores-sociais-e-cidadania
+summary-redacao-proposta-de-intervencao-viabilizacao-e-inovacao 0
+summary-redacao-proposta-de-intervencao-coerencia-argumentativa
+summary-redacao-proposta-de-intervencao-respeito-aos-direitos-humanos
+summary-redacao-recursos-de-coesao-referencial-no-texto-dissertativo
+summary-redacao-recursos-de-coesao-sequencial-no-texto-dissertativo
+summary-redacao-coesao-no-texto-dissertativo-analise-de-problemas
+summary-redacao-recursos-linguisticos-norma-clareza-e-expressividade
+summary-redacao-os-direitos-humanos-de-1-geracao-direitos-individuais
+summary-redacao-os-direitos-humanos-de-2-e-3-geracao-direitos-sociais-coletivos-e-difusos
+summary-redacao-redacoes-nota-1000-trunfos-a-inspirar
+summary-redacao-redacoes-na-midia-como-aprimorar
+summary-lingua-inglesa-text-comprehension-taxonomy-and-terminology
+summary-lingua-inglesa-text-comprehension-songs-and-poems
+summary-lingua-inglesa-text-comprehension-calories-and-energy
+summary-lingua-inglesa-text-comprehension-earthquakes
+summary-lingua-inglesa-text-comprehension-hurricanes
+summary-lingua-inglesa-text-comprehension-ecology-greenhouse-gases
+summary-lingua-inglesa-text-comprehension-pollution
+summary-lingua-inglesa-text-comprehension-global-warming
+summary-lingua-inglesa-text-comprehension-the-human-brain
+summary-lingua-inglesa-text-comprehension-novels-short-stories
+summary-lingua-inglesa-text-comprehension-bacteria 4
+summary-lingua-inglesa-text-comprehension-viruses
+summary-lingua-inglesa-text-comprehension-discrimination-against-women 4
+summary-lingua-inglesa-text-comprehension-women-empowerment
+summary-lingua-inglesa-text-comprehension-digital-technology
+summary-lingua-inglesa-text-comprehension-health-probiotics 4
+summary-lingua-inglesa-text-comprehension-stem-cells 3

@@ -215,6 +215,16 @@ it.each([
   expect(within(dialog).getByRole('heading', { name: 'Seção do material' })).toBeVisible();
 });
 
+it('abre com a ilustração do próprio capítulo quando ela existe', async () => {
+  const content = document.createElement('article');
+  Object.assign(content.dataset, { printChapter: 'summary-literatura-simbolismo', printSubject: 'Literatura', printTopic: 'Simbolismo' });
+  content.innerHTML = '<h2>Seção</h2>';
+  render(<StudyReaderButton title="Simbolismo" getContent={() => content} />);
+  fireEvent.click(screen.getByRole('button', { name: 'Leitura Crivo' }));
+  const dialog = await screen.findByRole('dialog');
+  expect(dialog.querySelector('.study-reader-hero-editorial img')).toHaveAttribute('src', '/reading/aquarelas/summary-literatura-simbolismo.webp');
+});
+
 it('a capa preparada para o material continua vencendo a capa da matéria', async () => {
   const content = document.createElement('article');
   Object.assign(content.dataset, { printSubject: 'História', printTopic: 'Revolução Industrial' });
