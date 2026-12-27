@@ -305,13 +305,6 @@ export default function Dashboard() {
             })}
         </div>
 
-        {availableMinutes <= 0 && (
-          <div className="rounded-xl border border-amber-500/30 bg-amber-500/10 px-4 py-2.5 text-xs text-amber-700 dark:text-amber-300 flex items-center justify-between mb-6">
-            <span>Sua agenda semanal não tem janelas configuradas para hoje. Exibindo a prioridade calculada pelo Crivo.</span>
-            <button onClick={() => navigate('/plano')} className="underline font-semibold ml-2 shrink-0">Ajustar agenda</button>
-          </div>
-        )}
-
         {primary ? (
           <>
             {/* Acima do cartão: o aviso ficava depois dele, e o domínio de
@@ -335,6 +328,15 @@ export default function Dashboard() {
               plannedCount={dailyPlan.length}
               waitingCount={canWait.length}
             />
+
+            {/* Depois do cartão: acima dele, em dia sem janela na agenda, o aviso
+                empurrava o "Começar" para trás da barra inferior no celular. */}
+            {availableMinutes <= 0 && (
+              <div className="rounded-xl border border-amber-500/30 bg-amber-500/10 px-4 py-2.5 text-xs text-amber-700 dark:text-amber-300 flex items-center justify-between my-6">
+                <span>Sua agenda semanal não tem janelas configuradas para hoje. Exibindo a prioridade calculada pelo Crivo.</span>
+                <button onClick={() => navigate('/plano')} className="underline font-semibold ml-2 shrink-0">Ajustar agenda</button>
+              </div>
+            )}
 
             {hasDecisionContext && (
               <details className="crivo-day-context">
