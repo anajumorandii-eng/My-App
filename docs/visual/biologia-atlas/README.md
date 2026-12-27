@@ -12,7 +12,6 @@ Capítulos de Biologia em **pranchas autorais em corte com fundo transparente** 
 | Primeira Lei de Mendel | `mendel-cross.webp`: polinização cruzada entre ervilha púrpura e branca gerando F1 uniforme (`100% Aa`). `mendel-f2.webp`: segregação fenotípica `3 : 1` na F2 com destaque no fenótipo recessivo (`aa`). | [Geração F2 3 : 1 (834 px · noite)](mendel-f2-noite-834.jpg) |
 | Ciclo do Nitrogênio | `nitrogen-soil.webp`: leguminosa em perfil de solo com fixação em nódulos de *Rhizobium* (`N₂ → NH₃`) e desnitrificação anaeróbia (`NO₃⁻ → N₂`). `nitrogen-nodule.webp`: corte ampliado de raiz com nódulo simbiótico e rizosfera nitrificante (`NH₄⁺ → NO₃⁻`). | [Fixação nos nódulos (834 px · noite)](nitrogenio-fixacao-noite-834.jpg), [Nitrificação na rizosfera (390 px · noite)](nitrogenio-nitrificacao-noite-390.jpg) |
 | Fotossíntese e Quimiossíntese | `photosynthesis-atlas.webp`: cloroplasto em corte separando fase fotoquímica nos tilacoides (`H₂O → O₂`) e Ciclo de Calvin no estroma (`CO₂ → Glicose`), substituindo o esquema geométrico plano anterior. | [Fase clara (834 px · noite)](foto-clara-noite-834.jpg), [Ciclo de Calvin (834 px · noite)](foto-calvin-noite-834.jpg) |
-| Sistema ABO e Alelos Múltiplos | `abo-codominance.webp`: quatro hemácias destacando os aglutinogênios A, B, codominância AB (`Iᴬ · Iᴮ · i`) e ausência em O. `abo-agglutination.webp`: ponte de anticorpos aglutinando hemácias incompatíveis (`Antígeno + Ig`). | [Codominância ABO (834 px · noite)](abo-codominancia-noite-834.jpg), [Aglutinação (390 px · noite)](abo-aglutinacao-noite-390.jpg) |
 | Ciclo do Carbono | `carbon-biosphere.webp`: ecossistema florestal em corte mostrando captura fotossintética (`CO₂ → Orgânico`) e retorno por respiração/decomposição (`Orgânico → CO₂`). `carbon-ocean-fossil.webp`: absorção oceânica e queima de camadas fósseis (`Fósseis → CO₂`). | [Captura na biomassa (834 px · noite)](carbono-captura-noite-834.jpg), [Oceanos e fósseis (834 px · noite)](carbono-fosseis-noite-834.jpg) |
 | Eutrofização e Fluxo de Energia | `eutrophication-clear.webp`: lago oligotrófico transparente com luz no fundo, macrófitas e O₂ alto. `eutrophication-bloom.webp`: floração densa de algas bloqueando a luz, decomposição bentônica e hipóxia (`DBO ↑ · O₂ ↓`). | [Lago equilibrado (834 px · caderno)](eutrofizacao-limpo-caderno-834.jpg), [Floração e hipóxia (390 px · noite)](eutrofizacao-floracao-noite-390.jpg) |
 | Segunda Lei de Mendel | `mendel2-assortment.webp`: dois pares de cromossomos não homólogos segregando-se independentemente na meiose I (`1 : 1 : 1 : 1`). `mendel2-dihybrid.webp`: matriz botânica 4×4 das 16 combinações di-híbridas (`9 : 3 : 3 : 1`) com destaque no duplo recessivo `vvrr`. | [Meiose I independente (834 px · noite)](mendel2-meiose-noite-834.jpg), [Di-híbrido 9:3:3:1 (834 px · caderno)](mendel2-dihibrido-caderno-834.jpg) |
@@ -38,7 +37,6 @@ cima de um desenho parado:
 | `mitosis.webp` | Cromátides irmãs encostadas na placa equatorial são levadas para polos opostos. | Segura e dissolve |
 | `dna-replication.webp` | A forquilha abre: os dois ramos giram em torno do ponto de abertura. | Segura e dissolve |
 | `mendel-cross.webp` | As duas plantas se inclinam uma para a outra e só depois a vagem da F1 aparece. | Vaivém |
-| `abo-agglutination.webp` | Os anticorpos puxam as hemácias de fora contra a do centro. | Segura e dissolve |
 | `mendel2-assortment.webp` | Os homólogos de cada par vão para polos opostos; a cada volta o par menor troca de lado (`1 : 1 : 1 : 1`). | Segura e dissolve |
 | `sex-linked-xy.webp` | O Y vem parear com o X pelas pontas claras e volta. | Vaivém |
 | `sex-linked-inheritance.webp` | Os espermatozoides nadam em direção ao ovócito e os quatro filhos surgem um a um. | Segura e dissolve |
@@ -109,9 +107,7 @@ script, e os movimentos na função que pinta a cena.
 
 | Capítulo | Prancha | Movimento | Capturas |
 | --- | --- | --- | --- |
-| Mutações cromossômicas e gametogênese | `genetics-nondisjunction.webp` | Um cromossomo muda de polo para explicitar a segregação desigual. Os produtos da gametogênese se aproximam para comparação. | [834 px](lote9-nao-disjuncao-noite-834.jpg) · [390 px](lote9-nao-disjuncao-noite-390.jpg) |
 | Segunda Lei de Mendel e interação gênica | `genetics-epistasis.webp` | As pelagens se afastam para comparar as classes, e a faixa de pigmentação ganha destaque na poligenia. | [834 px](lote9-epistasia-noite-834.jpg) · [390 px](lote9-epistasia-noite-390.jpg) |
-| Mutações gênicas | `genetics-point-frameshift.webp` | Os recortes comparam as hemácias e mostram o deslocamento de sequências usadas para exemplificar o quadro de leitura. | [834 px](lote9-mutacoes-genicas-noite-834.jpg) · [390 px](lote9-mutacoes-genicas-noite-390.jpg) |
 | Evolução biológica: construção histórica | `evolution-darwin-selection.webp` | Mariposas claras e escuras pousam em cascas diferentes para comparar camuflagem. | [834 px](lote9-selecao-natural-noite-834.jpg) · [390 px](lote9-selecao-natural-noite-390.jpg) |
 | Mecanismos da evolução biológica | `evolution-speciation-drift.webp` | Grupos de peixes são destacados como amostras e se afastam em direção a áreas separadas. | [834 px](lote9-deriva-especiacao-noite-834.jpg) · [390 px](lote9-deriva-especiacao-noite-390.jpg) |
 
@@ -164,10 +160,8 @@ placa a reconstruir.
 | --- | --- | --- | --- |
 | Plantas terrestres I: briófitas e pteridófitas | `botany-bryo-pterido.webp` | O musgo e a cápsula se destacam e os esporos saem pelo perístoma. Na etapa das pteridófitas, a seiva sobe pela fronde e o anterozoide nada até a oosfera no protalo. | [834 px](lote13-briofitas-pteridofitas-noite-834.jpg) · [390 px](lote13-briofitas-pteridofitas-noite-390.jpg) |
 | Plantas terrestres II: gimnospermas e angiospermas | `botany-gymno-angio.webp` | As sementes caem de entre as escamas da pinha. Na etapa das angiospermas, o pólen vai das anteras ao estigma, ao lado da maçã em corte. | [834 px](lote13-gimnospermas-angiospermas-noite-834.jpg) · [390 px](lote13-gimnospermas-angiospermas-noite-390.jpg) |
-| Histologia e morfologia vegetal | `botany-plant-histology.webp` | O ápice do caule e a ponta da raiz se alongam a partir dos meristemas. Na etapa do câmbio, o lenho se forma para dentro do anel e o floema para fora. | [834 px](lote13-histologia-vegetal-noite-834.jpg) · [390 px](lote13-histologia-vegetal-noite-390.jpg) |
 | Morfofisiologia vegetal: caules e folhas | `botany-leaf-cross-section.webp` | A luz entra pelo paliçádico e o CO₂ sobe dos estômatos para o lacunoso. Na etapa dos estômatos, a água entra nas células-guarda do estômato aberto. | [834 px](lote13-caules-folhas-noite-834.jpg) · [390 px](lote13-caules-folhas-noite-390.jpg) |
 | Traqueófitas: transpiração e reposição rápida de água | `botany-xylem-cohesion.webp` | O vapor sai pelos estômatos e a água sobe pelos três vasos. Na etapa da raiz, a água atravessa o córtex até o cilindro central. | [834 px](lote13-transpiracao-noite-834.jpg) · [390 px](lote13-transpiracao-noite-390.jpg) |
-| Fisiologia vegetal: transporte no floema | `botany-phloem-munch.webp` | A sacarose corre pelas nervuras da folha-fonte. Na etapa do dreno, o açúcar desce pela casca e para no anel de Malpighi, e chega à raiz tuberosa. | [834 px](lote13-floema-noite-834.jpg) · [390 px](lote13-floema-noite-390.jpg) |
 | Fisiologia vegetal: hormônios vegetais | `botany-plant-hormones.webp` | A luz chega por um lado e a auxina desce pelo lado sombreado da plântula curvada. Na etapa do etileno, o gás passa do fruto maduro ao verde. | [834 px](lote13-hormonios-noite-834.jpg) · [390 px](lote13-hormonios-noite-390.jpg) |
 
 Cada órgão destas pinturas é uma mancha separada no fundo transparente, então
@@ -208,6 +202,18 @@ Capturas em 834 px no claro e 390 px no escuro: [lote 14](lote14-esculturas.jpg)
 
 Na enzima, o substrato agora desce até o sítio e os produtos saem dele. As seis
 pinturas anteriores e seus recortes foram removidos. [Lote 15](lote15-esculturas.jpg).
+
+## Lote 16: mutações, sangue, tronco e floema
+
+| Capítulo | Esculturas | O que se vê |
+| --- | --- | --- |
+| Mutações gênicas | `dna-troca`, `hemacia-falciforme`, `quadro-leitura` | O par de bases sai e outro entra; as fibras de hemoglobina S dentro da foice; a letra a mais empurra as trincas e troca os aminoácidos. |
+| Mutações cromossômicas e gametogênese | `nao-disjuncao`, `gametas` | Um par se separa e o outro vai inteiro para um polo. Gameta feminino em corte ao lado de quatro espermatozoides. |
+| Sistema ABO | `abo-antigenos`, `abo-aglutinacao` | O açúcar da ponta decide o tipo; cada anticorpo segura duas hemácias. |
+| Histologia vegetal | `meristema`, `tronco-aneis` | Ponta do caule célula a célula e o câmbio entre a madeira e a casca. |
+| Transporte no floema | `floema-tubo`, `anelamento` | Tubos crivados com mais açúcar perto da fonte e a casca inchada acima do anel. |
+
+As seis pinturas anteriores e seus recortes foram removidos. [Lote 16](lote16-esculturas.jpg).
 
 ### Rótulos em todas as ilustrações
 

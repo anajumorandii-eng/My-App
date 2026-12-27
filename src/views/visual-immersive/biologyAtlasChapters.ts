@@ -508,87 +508,6 @@ export const photosynthesisBiology = anatomyChapter('bioenergetica', 'Fotossínt
   },
 ], true);
 
-// Genética — Sistema ABO (alelos múltiplos, codominância e aglutinação)
-function paintAboCodominance({ ctx, image, progress, still, dark }: AnatomyFrame) {
-  ctx.drawImage(image, 0, 0, 1, 1);
-  const pulse = .5 + .5 * Math.sin(progress * Math.PI * 2);
-  const aColor = dark ? amber : '#a45d0e';
-  const bColor = dark ? blue : '#1c5a82';
-
-  highlight(ctx, [.24, .24], aColor, .14, .14 + .10 * pulse);
-  highlight(ctx, [.77, .24], bColor, .14, .14 + .10 * pulse);
-  highlight(ctx, [.24, .75], salmon, .16, .20 + .16 * pulse);
-  markFocusRing(ctx, image, [.24, .75], .165, dark ? amber : '#9b4a10', still, pulse);
-}
-
-const antibodyIncoming: AtlasCurve = [[.95, .50], [.89, .50], [.83, .50], [.77, .50]];
-const agglutinationBridges: readonly AtlasPoint[] = [[.29, .34], [.54, .34], [.29, .66], [.54, .66]];
-
-function paintAboAgglutination(frame: AnatomyFrame) {
-  const { ctx, image, progress, still, dark } = frame;
-  // Os anticorpos puxam as hemácias de fora contra a do centro: a junção é a
-  // aglutinação. Os anticorpos andam a metade, porque ficam entre duas células.
-  const toward = (amount: number, dx: number, dy: number, share = 1) =>
-    ({ dx: stage(amount, 0, dx * share), dy: stage(amount, 0, dy * share) });
-  const { layout } = drawAtlasPieces(frame, 'reset', amount => ({
-    top: toward(amount, 0, .04),
-    bottom: toward(amount, 0, -.04),
-    left: toward(amount, .034, 0),
-    right: toward(amount, -.034, 0),
-    abUpperLeft: toward(amount, .017, .02),
-    abUpperRight: toward(amount, -.017, .02),
-    abLowerLeft: toward(amount, .017, -.02),
-    abLowerRight: toward(amount, -.017, -.02),
-  }));
-  const pulse = .5 + .5 * Math.sin(progress * Math.PI * 2);
-  const abColor = dark ? blue : '#1b5a82';
-
-  atlasFlow(ctx, antibodyIncoming, progress, abColor, still ? 1 : 2, still);
-  agglutinationBridges.forEach((pt, idx) => {
-    const wave = .5 + .5 * Math.sin((progress + idx * .25) * Math.PI * 2);
-    highlight(ctx, pt, abColor, .065, .20 + .18 * wave);
-  });
-  markFocusRing(ctx, image, [.54, .34], .075, abColor, still, pulse);
-  return layout;
-}
-
-export const aboBloodGroupsBiology = anatomyChapter('circulatorio', 'Sistema ABO e alelos múltiplos', 'Fenótipo', 'as hemácias e antígenos', [
-  {
-    art: '/visual-assets/biology-atlas/abo-codominance.webp',
-    rail: 'Antígenos',
-    title: ['Codominância', 'na membrana.'],
-    number: 'Iᴬ · Iᴮ · i',
-    unit: 'Três alelos · quatro tipos',
-    label: 'Hemácia AB (IᴬIᴮ)',
-    action: 'Ver aglutinação',
-    diagram: 'Quatro hemácias exibindo os aglutinogênios de superfície dos tipos A, B, AB (com ambos os antígenos) e O (sem antígenos).',
-    text: 'No sistema ABO, três alelos (Iᴬ, Iᴮ e i) determinam os aglutinogênios na membrana das hemácias. Iᴬ e Iᴮ são codominantes entre si (a hemácia AB expressa os dois antígenos) e dominantes sobre i (tipo O, sem antígenos A ou B).',
-    detail: 'O plasma produz naturalmente aglutininas contra os antígenos ausentes na própria hemácia: tipo A tem anti-B; tipo B tem anti-A; tipo AB não produz nenhuma; tipo O possui anti-A e anti-B.',
-    anchor: [.24, .75],
-    paint: paintAboCodominance,
-    predict: {
-      question: 'Por que hemácias do tipo O são usadas como doadoras de emergência no sistema ABO?',
-      options: ['Não têm aglutinogênios A nem B na membrana', 'Não existem anticorpos no plasma de quem recebe'],
-      right: 0,
-      why: 'Sem antígenos A ou B na superfície, as hemácias O não são aglutinadas pelas aglutininas anti-A ou anti-B do plasma do receptor.',
-    },
-  },
-  {
-    art: '/visual-assets/biology-atlas/abo-agglutination.webp',
-    rail: 'Aglutinação',
-    title: ['Aglutinação', 'das hemácias.'],
-    number: 'Antígeno + Ig',
-    unit: 'Ligação cruzada · grumos',
-    label: 'Ponte de anticorpos',
-    action: 'Rever antígenos',
-    diagram: 'Hemácias com antígenos de superfície sendo aglutinadas por anticorpos em forma de Y formando grumos.',
-    text: 'Em uma transfusão incompatível, as aglutininas do receptor ligam-se aos aglutinogênios das hemácias doadas, formando pontes que aglutinam as células em grumos e podem obstruir capilares.',
-    detail: 'No fator Rh, a lógica é diferente: um indivíduo Rh⁻ só produz anti-Rh após sensibilização prévia (transfusão incompatível ou gestação de feto Rh⁺, base da eritroblastose fetal).',
-    anchor: [.54, .34],
-    paint: paintAboAgglutination,
-  },
-], true);
-
 // Ecologia — Ciclo do carbono (captura fotossintética, respiração/decomposição e reservatórios fósseis)
 const co2CaptureLeft: AtlasCurve = [[.18, .05], [.24, .14], [.31, .22], [.39, .29]];
 const co2CaptureRight: AtlasCurve = [[.74, .07], [.67, .15], [.59, .23], [.51, .30]];
@@ -1438,7 +1357,6 @@ export const protozoaDiseasesBiology = anatomyChapter('circulatorio', 'Protozoá
   },
 ], true);
 
-
 // Microbiologia — Vírus (estrutura acelular/adsorção por gp120 e retrovírus RNA → DNA)
 const spikeDockTop: AtlasCurve = [[.95, .36], [.90, .42], [.86, .46], [.83, .49]];
 const spikeDockBottom: AtlasCurve = [[.90, .89], [.85, .85], [.81, .82], [.76, .79]];
@@ -1713,37 +1631,9 @@ export const climateBioremediationBiology = anatomyChapter('ecologia', 'Aquecime
   },
 ], true);
 
-const nondisjunctionArt = '/visual-assets/biology-atlas/genetics-nondisjunction.webp';
 const epistasisArt = '/visual-assets/biology-atlas/genetics-epistasis.webp';
-const geneMutationArt = '/visual-assets/biology-atlas/genetics-point-frameshift.webp';
 const naturalSelectionArt = '/visual-assets/biology-atlas/evolution-darwin-selection.webp';
 const driftSpeciationArt = '/visual-assets/biology-atlas/evolution-speciation-drift.webp';
-
-export const nondisjunctionBiology = anatomyChapter('genetica', 'Mutações cromossômicas e gametogênese', 'Meiose', 'a formação de gametas', [
-  {
-    art: nondisjunctionArt, rail: 'Não disjunção', title: ['Falha na', 'separação'], number: 'n + 1 / n − 1',
-    unit: 'Número de cromossomos', label: 'Cromossomos na meiose', action: 'Comparar os gametas',
-    anchor: [.28, .32], diagram: 'A transferência esquemática de um cromossomo mostra como a segregação desigual deixa uma célula com uma unidade a mais e outra com uma a menos.',
-    text: 'Na meiose I, os cromossomos homólogos normalmente se separam. Na meiose II, separam-se as cromátides-irmãs. Uma falha em qualquer uma das divisões pode produzir gametas com um cromossomo a mais ou a menos.',
-    detail: 'Na não disjunção da meiose I, nenhum dos quatro produtos tem número normal. Se a falha ocorre em uma das células na meiose II, dois dos quatro produtos mantêm o número normal.',
-    paint: frame => drawAtlasPieces(frame, 'reset', amount => ({
-      extraChromosome: { dx: stage(amount, 0, .265), dy: stage(amount, 0, -.105) },
-    })).layout,
-    predict: { question: 'O que deixa de se separar em uma não disjunção da meiose I?', options: ['Os homólogos', 'As cromátides-irmãs'], right: 0, why: 'A separação dos homólogos ocorre na primeira divisão. As cromátides-irmãs se separam na segunda.' },
-  },
-  {
-    art: nondisjunctionArt, rail: 'Gametogênese', title: ['Quatro ou', 'um funcional'], number: '4 × 1',
-    unit: 'Espermatozoides e gameta feminino', label: 'Produtos da gametogênese', action: 'Rever a separação',
-    anchor: [.72, .65], diagram: 'A formação de quatro espermatozoides contrasta com a de um gameta feminino funcional e corpúsculos polares.',
-    text: 'Na espermatogênese, os quatro produtos meióticos podem se diferenciar em espermatozoides. Na ovogênese, a divisão desigual do citoplasma conserva a maior parte dele em uma célula e produz corpúsculos polares.',
-    detail: 'Em humanos, o ovócito secundário completa a meiose II em geral após a fecundação. A fecundação com gametas aneuploides pode gerar alterações como trissomia 21, 45,X ou 47,XXY.',
-    paint: frame => drawAtlasPieces(frame, 'reset', amount => ({
-      sperm: { dx: stage(amount, -.035, .025), dy: stage(amount, -.035, .025) },
-      ovum: { scale: stage(amount, .87, 1) },
-    })).layout,
-    predict: { question: 'Em qual processo a maior parte do citoplasma fica concentrada em uma célula?', options: ['Ovogênese', 'Espermatogênese'], right: 0, why: 'As divisões citoplasmáticas da ovogênese são desiguais.' },
-  },
-], true);
 
 export const epistasisBiology = anatomyChapter('genetica', 'Segunda Lei de Mendel e interação gênica', 'Dois loci', 'a variação da pelagem', [
   {
@@ -1767,31 +1657,6 @@ export const epistasisBiology = anatomyChapter('genetica', 'Segunda Lei de Mende
       pigments: { scale: stage(amount, .91, 1.13), dy: -.03 * amount },
     })).layout,
     predict: { question: 'Por que um caráter poligênico pode apresentar muitos fenótipos?', options: ['Há muitas combinações de variantes contribuindo para ele', 'Cada indivíduo tem apenas um gene para o caráter'], right: 0, why: 'As contribuições de vários loci podem se somar em graus variados.' },
-  },
-], true);
-
-export const geneMutationBiology = anatomyChapter('genetica', 'Mutações gênicas', 'Sequência', 'as alterações na sequência', [
-  {
-    art: geneMutationArt, rail: 'Substituição', title: ['Uma base', 'é trocada'], number: '1 base',
-    unit: 'Sinônima · missense · nonsense', label: 'Sequência e hemácias', action: 'Ver o quadro de leitura',
-    anchor: [.43, .31], diagram: 'Contas coloridas representam uma sequência esquemática junto de duas formas de hemácia.',
-    text: 'Uma substituição pode manter o aminoácido, trocar o aminoácido ou introduzir um sinal de parada. Um exemplo de missense altera a cadeia beta da hemoglobina na anemia falciforme.',
-    detail: 'Uma substituição sinônima pode manter o aminoácido porque mais de um códon pode codificá-lo. A mutação nonsense introduz uma parada prematura.',
-    paint: frame => drawAtlasPieces(frame, 'return', amount => ({
-      strand: { scale: stage(amount, 1, 1.05) }, sickledCell: { dx: .04 * amount, dy: -.035 * amount },
-    })).layout,
-    predict: { question: 'Que alteração introduz um códon de parada prematuro?', options: ['Nonsense', 'Sinônima'], right: 0, why: 'A mutação nonsense pode encerrar a tradução antes do ponto usual.' },
-  },
-  {
-    art: geneMutationArt, rail: 'Quadro de leitura', title: ['Mudança', 'na leitura'], number: '3 em 3',
-    unit: 'Inserções e deleções', label: 'Agrupamento em códons', action: 'Rever as substituições',
-    anchor: [.51, .47], diagram: 'O deslocamento das contas sugere o reagrupamento da sequência em trincas.',
-    text: 'Quando uma inserção ou deleção em uma região codificante altera o comprimento em um valor que não é múltiplo de três, as bases passam a ser agrupadas em outros códons a partir do ponto da mudança.',
-    detail: 'Uma alteração de comprimento em múltiplos de três pode acrescentar ou remover aminoácidos e preservar a leitura das trincas posteriores.',
-    paint: frame => drawAtlasPieces(frame, 'reset', amount => ({
-      strand: { dx: stage(amount, 0, -.07) }, shiftedStrand: { dx: stage(amount, 0, .085) },
-    })).layout,
-    predict: { question: 'Qual deleção preserva o quadro de leitura a jusante?', options: ['Três bases', 'Uma base'], right: 0, why: 'A perda de três bases conserva o agrupamento das trincas posteriores.' },
   },
 ], true);
 
@@ -2356,8 +2221,6 @@ export const lifeCyclesBiology = anatomyChapter('embriologia', 'Ciclos de vida',
 
 const bryoArt = '/visual-assets/biology-atlas/botany-bryo-pterido.webp';
 const seedPlantArt = '/visual-assets/biology-atlas/botany-gymno-angio.webp';
-const histologyArt = '/visual-assets/biology-atlas/botany-plant-histology.webp';
-const phloemArt = '/visual-assets/biology-atlas/botany-phloem-munch.webp';
 const hormoneArt = '/visual-assets/biology-atlas/botany-plant-hormones.webp';
 
 /** Cada fluxo da lista passa com um deslocamento de fase próprio. */
@@ -2436,80 +2299,6 @@ export const seedPlantsBiology = anatomyChapter('embriologia', 'Plantas terrestr
       return layout;
     },
     predict: { question: 'Que parte da flor forma o fruto?', options: ['O ovário', 'As pétalas'], right: 0, why: 'Depois da fecundação, a parede do ovário se desenvolve e envolve as sementes.' },
-  },
-], true);
-
-const TRUNK_CENTER: AtlasPoint = [.79, .495];
-const cambiumFlows: readonly AtlasCurve[] = [0, 1, 2, 3, 4, 5].flatMap(index => {
-  const angle = index * Math.PI / 3 + .3;
-  const at = (r: number): AtlasPoint => [TRUNK_CENTER[0] + Math.cos(angle) * r * .135, TRUNK_CENTER[1] + Math.sin(angle) * r * .32];
-  return [[at(1.02), at(.92), at(.82), at(.72)], [at(1.05), at(1.1), at(1.15), at(1.2)]] as AtlasCurve[];
-});
-
-export const plantHistologyBiology = anatomyChapter('embriologia', 'Histologia e morfologia vegetal', 'Tecidos', 'o ápice, a raiz e o caule', [
-  {
-    art: histologyArt, rail: 'Meristemas', title: ['Pontas', 'que crescem'], number: 'Apical',
-    unit: 'Crescimento em comprimento', label: 'Ápice do caule e da raiz', action: 'Ver o caule em corte',
-    anchor: [.2, .2], diagram: 'O ápice do caule e a ponta da raiz se alongam a partir dos meristemas; o caule em corte recua.',
-    text: 'Meristemas são tecidos de células indiferenciadas que se dividem sem parar. Os apicais, nas pontas do caule e da raiz, fazem a planta crescer em comprimento.',
-    detail: 'Na raiz, a coifa protege o meristema enquanto ele empurra o solo. Os pelos absorventes surgem logo acima, na zona de maturação.',
-    paint: frame => drawAtlasPieces(frame, 'return', amount => ({
-      shoot: { scale: 1 + .05 * amount, pivot: [.17, .95] },
-      root: { scale: 1 + .05 * amount, pivot: [.465, .03] },
-      trunk: { scale: 1 - .04 * amount, opacity: 1 - .36 * amount },
-    })).layout,
-    predict: { question: 'Que tecido faz a raiz crescer em comprimento?', options: ['O meristema apical', 'O súber'], right: 0, why: 'O crescimento em comprimento vem das divisões no ápice, protegido pela coifa.' },
-  },
-  {
-    art: histologyArt, rail: 'Câmbio', title: ['Anéis', 'do câmbio'], number: 'Câmbio',
-    unit: 'Crescimento em espessura', label: 'Caule em corte', action: 'Rever os ápices',
-    anchor: [.79, .2], diagram: 'Do anel do câmbio, o lenho se forma para dentro e o floema para fora.',
-    text: 'O câmbio vascular é um meristema secundário em anel. Para dentro forma xilema, o lenho; para fora, floema. Cada estação deixa um anel no tronco.',
-    detail: 'O felogênio, mais externo, forma a casca de súber. Os raios, que cruzam o lenho, levam substâncias no sentido radial.',
-    paint: frame => {
-      const { layout } = focusPieces(frame, ['shoot', 'root', 'trunk'], ['trunk']);
-      flows(frame, cambiumFlows, sugarOf(frame));
-      return layout;
-    },
-    predict: { question: 'Para que lado o câmbio forma o xilema?', options: ['Para dentro', 'Para fora'], right: 0, why: 'Xilema para dentro, floema para fora: por isso o lenho ocupa quase todo o tronco.' },
-  },
-], true);
-
-const leafSugar: readonly AtlasCurve[] = [
-  [[.21, .08], [.2, .3], [.19, .55], [.185, .78]],
-  [[.1, .45], [.13, .5], [.16, .58], [.185, .66]],
-  [[.29, .4], [.26, .48], [.22, .56], [.19, .64]],
-  [[.185, .78], [.175, .84], [.165, .9], [.155, .96]],
-];
-const stemSugar: readonly AtlasCurve[] = [.483, .508].map(x => [[x, .1], [x, .3], [x, .45], [x, .6]] as const);
-const tuberSugar: AtlasCurve = [[.83, .05], [.83, .2], [.825, .35], [.82, .5]];
-
-export const phloemBiology = anatomyChapter('embriologia', 'Fisiologia vegetal: transporte no floema', 'Fluxo por pressão', 'a folha, o caule e a raiz', [
-  {
-    art: phloemArt, rail: 'Fonte', title: ['Açúcar', 'entra'], number: 'Sacarose',
-    unit: 'Carregada com ATP na fonte', label: 'Folha-fonte', action: 'Ver o dreno',
-    anchor: [.19, .5], diagram: 'A sacarose produzida na folha corre pelas nervuras até o pecíolo.',
-    text: 'Na folha, a fonte, a sacarose é carregada com gasto de ATP para o tubo crivado. O soluto baixa o potencial hídrico, a água entra do xilema e a pressão sobe.',
-    detail: 'É a hipótese de Münch: o floema anda por diferença de pressão entre fonte e dreno, não por gravidade, e pode correr para cima ou para baixo.',
-    paint: frame => {
-      const { layout } = focusPieces(frame, ['leaf', 'stem', 'tuber'], ['leaf']);
-      flows(frame, leafSugar, sugarOf(frame));
-      return layout;
-    },
-    predict: { question: 'Por que a água entra no tubo crivado da folha?', options: ['O açúcar carregado baixa o potencial hídrico', 'A raiz a empurra para cima'], right: 0, why: 'Com sacarose dentro, a água segue por osmose e eleva a pressão na fonte.' },
-  },
-  {
-    art: phloemArt, rail: 'Dreno', title: ['Pressão', 'leva ao dreno'], number: 'Anelamento',
-    unit: 'O açúcar para acima do anel', label: 'Caule anelado e raiz', action: 'Rever a fonte',
-    anchor: [.82, .55], diagram: 'O açúcar desce pela casca do caule e para no anel, onde o caule incha. Na raiz tuberosa, ele chega e é guardado.',
-    text: 'No dreno, a raiz tuberosa, a sacarose sai do floema e a pressão cai. A diferença de pressão empurra a seiva elaborada da fonte para o dreno.',
-    detail: 'O anel de Malpighi remove a casca com o floema: o açúcar se acumula acima do corte e a raiz, sem receber, acaba morrendo. O xilema, mais interno, continua intacto.',
-    paint: frame => {
-      const { layout } = focusPieces(frame, ['leaf', 'stem', 'tuber'], ['stem', 'tuber']);
-      flows(frame, [...stemSugar, tuberSugar], sugarOf(frame));
-      return layout;
-    },
-    predict: { question: 'Por que a casca incha acima de um anel de Malpighi?', options: ['O açúcar do floema para ali', 'A água do xilema vaza ali'], right: 0, why: 'O anel corta o floema, e a seiva elaborada que desce se acumula logo acima.' },
   },
 ], true);
 

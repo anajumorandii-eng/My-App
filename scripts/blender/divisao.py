@@ -59,6 +59,15 @@ else:
             with grupo(G,'esq'): homologo(c,-.40,ve[i],e,1,i*20,az[i])
             with grupo(G,'dir'): homologo(c,.40,az[i],e,-1,i*20+7,ve[i])
         nome='meiose-pares'
+    elif q=='nao':
+        # o par de cima se separa; o de baixo vai inteiro para o mesmo polo
+        for l,m,o in((-1,ve[0],az[0]),(1,az[0],ve[0])):
+            c=Vector((l*1.15,-.05,1.12*.85)); fuso(polo[(l+1)//2],Vector((l*.2,.15,c.z)))
+            with grupo(G,'esq' if l<0 else 'dir'): homologo(c,0,m,.92,-l,l,o,0)
+        for x,m in((.72,az[1]),(1.62,ve[1])):
+            c=Vector((x,-.05,-1.0)); fuso(polo[1],Vector((x,.15,c.z)))
+            with grupo(G,'par'): homologo(c,0,m,.72,1,int(x*20),None,0)
+        nome='nao-disjuncao'
     else:
         for i,(z,e) in enumerate(((1.12,1.0),(-1.18,.78))):
             for l,m,o in((-1,ve[i] if i==0 else az[i],az[i] if i==0 else ve[i]),(1,az[i] if i==0 else ve[i],ve[i] if i==0 else az[i])):

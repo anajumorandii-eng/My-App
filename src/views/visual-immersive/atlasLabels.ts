@@ -57,17 +57,6 @@ export const ATLAS_LABELS: Readonly<Record<string, readonly AtlasMark[]>> = {
     label('Glicose', .91, .6, .94, .38),
     label('O₂', .9, .84, .92, .97),
   ],
-  '/visual-assets/biology-atlas/abo-codominance.webp': [
-    label('Antígeno A', .24, .02, .42, .02),
-    label('Antígeno B', .87, .08, .62, .02),
-    label('Sangue AB', .24, .76, .06, .97),
-    label('Sangue O', .77, .78, .92, .97),
-  ],
-  '/visual-assets/biology-atlas/abo-agglutination.webp': [
-    label('Hemácia', .42, .1, .66, .03),
-    label('Antígeno', .3, .19, .14, .08),
-    label('Anticorpo', .92, .5, .9, .3),
-  ],
   '/visual-assets/biology-atlas/carbon-biosphere.webp': [
     label('Fotossíntese', .45, .2, .84, .04),
     label('Respiração', .75, .56, .92, .4),
@@ -204,21 +193,11 @@ export const ATLAS_LABELS: Readonly<Record<string, readonly AtlasMark[]>> = {
     label('Lençol freático', .5, .86, .56, 1.02),
     label('Microrganismos', .86, .84, .9, 1),
   ],
-  '/visual-assets/biology-atlas/genetics-nondisjunction.webp': [
-    label('Gameta alterado', .1, .3, .1, -.35),
-    label('Ovócito', .63, .4, .62, -.4),
-    label('Espermatozoide', .82, .22, .88, 1.35),
-  ],
   '/visual-assets/biology-atlas/genetics-epistasis.webp': [
     label('Preto', .2, .3, .1, -.18),
     label('Chocolate', .52, .3, .46, -.18),
     label('Amarelo', .86, .3, .86, -.18),
     label('Herança aditiva', .5, .9, .5, 1.2),
-  ],
-  '/visual-assets/biology-atlas/genetics-point-frameshift.webp': [
-    label('Sequência de bases', .24, .13, .18, -.18),
-    label('Hemácia normal', .64, .6, .6, 1.18),
-    label('Hemácia falciforme', .94, .5, .9, -.18),
   ],
   '/visual-assets/biology-atlas/evolution-darwin-selection.webp': [
     label('Mariposa clara', .15, .49, .12, -.1),
@@ -324,19 +303,6 @@ export const ATLAS_LABELS: Readonly<Record<string, readonly AtlasMark[]>> = {
     label('Estróbilo', .13, .3, .12, -.22),
     label('Flor', .52, .3, .5, -.22),
     label('Ovário vira fruto', .84, .5, .84, 1.25),
-  ],
-  '/visual-assets/biology-atlas/botany-plant-histology.webp': [
-    label('Meristema apical', .19, .22, .18, -.16),
-    label('Coifa', .47, .86, .46, 1.16),
-    label('Xilema', .74, .52, .7, 1.16),
-    label('Floema', .67, .5, .66, -.16),
-    label('Periderme', .96, .35, .9, -.16),
-  ],
-  '/visual-assets/biology-atlas/botany-phloem-munch.webp': [
-    label('Folha-fonte', .18, .5, .16, -.22),
-    label('Floema', .45, .15, .5, -.22),
-    label('Anel de Malpighi', .5, .6, .48, 1.22),
-    label('Raiz-dreno', .82, .5, .84, 1.22),
   ],
   '/visual-assets/biology-atlas/botany-plant-hormones.webp': [
     label('Plântula reta', .09, .3, .1, -.28),

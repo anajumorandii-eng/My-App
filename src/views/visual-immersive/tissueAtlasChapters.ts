@@ -237,3 +237,84 @@ export const transpirationBiology = anatomyChapter('embriologia', 'Traqueófitas
     predict: { question: 'Para que servem as estrias de Caspary?', options: ['Obrigar a água a passar pelas células', 'Armazenar amido'], right: 0, why: 'Elas bloqueiam o caminho entre as paredes, e a raiz controla o que entra no cilindro central.' },
   },
 ], true);
+
+export const plantHistologyBiology = anatomyChapter('embriologia', 'Histologia e morfologia vegetal', 'Tecidos', 'o ápice e o tronco em corte', [
+  {
+    art: cellArt('meristema'), rail: 'Meristema', title: ['A ponta', 'que divide.'], number: 'Apical', unit: 'Crescimento em comprimento',
+    label: 'Meristema apical', action: 'Ver o tronco em corte', anchor: [.49, .44],
+    marks: [
+      { at: [.49, .44], to: [.50, .02], text: 'Meristema apical' },
+      { at: [.33, .36], to: [.05, .10], text: 'Primórdio foliar' },
+      { at: [.85, .30], to: [.97, .06], text: 'Folha jovem' },
+      { at: [.42, .58], to: [.06, .76], text: 'Procâmbio' },
+      { at: [.50, .80], to: [.94, .84], text: 'Medula em alongamento' },
+    ],
+    diagram: 'Ponta do caule em corte. No alto, células pequenas e de núcleo grande se dividem. Abaixo, elas se alongam e se especializam.',
+    text: 'O meristema apical é feito de células pequenas, que se dividem sem parar. As que ficam para trás crescem, se especializam e empurram a ponta para cima.',
+    detail: 'As folhas nascem dos primórdios, ao lado do meristema, e o protegem. Na raiz há outro meristema apical, coberto pela coifa, que o defende do atrito com o solo.',
+    paint: plate([{ at: [.49, .46], radius: .12, tone: 'ouro' }]),
+    predict: { question: 'Um prego foi cravado no tronco a 1 m do chão. Anos depois, onde ele está?', options: ['Na mesma altura', 'Bem mais alto'], right: 0, why: 'A árvore cresce em altura pelas pontas. O tronco, naquele ponto, só engrossa.' },
+  },
+  {
+    art: cellArt('tronco-aneis'), rail: 'Câmbio', title: ['Um anel', 'faz a madeira.'], number: '1 anel por ano', unit: 'Onde as estações são marcadas',
+    label: 'Câmbio vascular', anchor: [.86, .47],
+    marks: [
+      { at: [.875, .40], to: [.98, .10], text: 'Câmbio vascular' },
+      { at: [.905, .47], to: [.99, .80], text: 'Floema' },
+      { at: [.20, .74], to: [.06, .97], text: 'Casca' },
+      { at: [.22, .30], to: [.05, .06], text: 'Alburno' },
+      { at: [.42, .31], to: [.44, .00], text: 'Cerne' },
+      { at: [.70, .30], to: [.72, .01], text: 'Raio' },
+    ],
+    diagram: 'Tronco com uma fatia retirada. De dentro para fora: cerne, alburno, o anel verde do câmbio, floema e casca.',
+    text: 'O câmbio é uma camada fina entre a madeira e a casca. Para dentro ele forma xilema, que é a madeira. Para fora, forma floema.',
+    detail: 'O alburno, mais claro, ainda conduz água. O cerne já não conduz e sustenta a árvore. Mais por fora, o felogênio produz o súber da casca.',
+    paint: plate([{ at: [.87, .40], radius: .07, tone: 'ouro' }, { at: [.14, .42], radius: .07, tone: 'ouro' }]),
+    predict: { question: 'Para que lado o câmbio forma o xilema?', options: ['Para dentro', 'Para fora'], right: 0, why: 'O xilema se acumula para dentro. Por isso a madeira ocupa quase todo o tronco.' },
+  },
+], true);
+
+const sugar: readonly AtlasCurve[] = [.44, .83].map(x => [[x, .13], [x, .34], [x, .60], [x, .86]] as const);
+const intoTube: AtlasCurve = [[.22, .20], [.28, .19], [.34, .19], [.40, .22]];
+const sapUp: AtlasCurve = [[.18, .84], [.175, .62], [.17, .40], [.165, .16]];
+
+export const phloemBiology = anatomyChapter('embriologia', 'Fisiologia vegetal: transporte no floema', 'Fluxo por pressão', 'o floema em corte e o anel', [
+  {
+    art: cellArt('floema-tubo'), rail: 'Fluxo', title: ['A pressão', 'leva a seiva.'], number: 'Sacarose', unit: 'Muita na fonte, pouca no dreno',
+    label: 'Tubo crivado', action: 'Ver o anel de Malpighi', anchor: [.44, .30],
+    marks: [
+      { at: [.17, .46], to: [.02, .02], text: 'Água no xilema' },
+      { at: [.44, .22], to: [.38, .00], text: 'Sacarose' },
+      { at: [.45, .36], to: [.30, .99], text: 'Placa crivada' },
+      { at: [.645, .57], to: [.62, .99], text: 'Célula companheira' },
+      { at: [.83, .30], to: [.92, .01], text: 'Tubo crivado' },
+    ],
+    diagram: 'Dois tubos crivados abertos, com a célula companheira entre eles e um vaso de xilema ao lado. Há mais açúcar no alto, perto da fonte.',
+    text: 'Na folha, a sacarose entra no tubo com gasto de ATP. A água do xilema vem atrás, por osmose, e a pressão sobe. A seiva corre para onde o açúcar é retirado.',
+    detail: 'É a hipótese de Münch. O sentido depende da fonte e do dreno, não da gravidade. Na brotação, uma raiz com reserva vira fonte e a seiva sobe. O tubo crivado não tem núcleo: a companheira o mantém vivo.',
+    paint: plate([{ at: [.44, .20], radius: .13, tone: 'ouro' }], [
+      ...sugar.map((path, index) => ({ path, tone: 'ouro' as const, delay: index * .3 })),
+      { path: sapUp, tone: 'agua' as const }, { path: intoTube, tone: 'agua' as const, count: 1, delay: .4 },
+    ]),
+    predict: { question: 'Por que a água entra no tubo crivado da folha?', options: ['O açúcar atrai água por osmose', 'A raiz a empurra até lá'], right: 0, why: 'Com sacarose dentro, o tubo fica mais concentrado, a água entra e a pressão sobe.' },
+  },
+  {
+    art: cellArt('anelamento'), rail: 'Anelamento', title: ['Sem casca,', 'sem açúcar.'], number: 'Malpighi', unit: 'O anel corta só o floema',
+    label: 'Inchaço acima do anel', anchor: [.50, .53],
+    marks: [
+      { at: [.62, .53], to: [.92, .52], text: 'Açúcar acumulado' },
+      { at: [.48, .64], to: [.10, .60], text: 'Xilema intacto' },
+      { at: [.55, .685], to: [.92, .72], text: 'Floema cortado' },
+      { at: [.45, .84], to: [.10, .88], text: 'Casca sem açúcar' },
+      { at: [.18, .30], to: [.06, .08], text: 'Folhas: a fonte' },
+    ],
+    diagram: 'Caule sem um anel de casca. Acima do corte, a casca incha com o açúcar retido. A madeira, por dentro, segue inteira.',
+    text: 'O anel de Malpighi retira a casca e, com ela, o floema. O açúcar que desce das folhas para ali, e a casca acima incha. A água continua subindo pelo xilema.',
+    detail: 'As folhas seguem verdes por um tempo, mas a raiz gasta suas reservas, morre e leva a árvore junto. Num ramo com frutos, o anel tem outro uso: retém o açúcar e deixa os frutos maiores.',
+    paint: plate([{ at: [.50, .53], radius: .10, tone: 'ouro' }], [
+      { path: [[.44, .32], [.42, .40], [.41, .47], [.38, .53]], tone: 'ouro' }, { path: [[.54, .34], [.56, .42], [.58, .48], [.61, .53]], tone: 'ouro', delay: .3 },
+      { path: [[.49, .90], [.49, .78], [.49, .66], [.49, .59]], tone: 'agua' },
+    ]),
+    predict: { question: 'O que morre primeiro numa árvore anelada?', options: ['A raiz', 'As folhas'], right: 0, why: 'As folhas ainda recebem água pelo xilema. A raiz deixa de receber açúcar.' },
+  },
+], true);
