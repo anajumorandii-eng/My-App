@@ -85,14 +85,6 @@
       "apple": [0.695, 0.0275, 0.29, 0.9125]
     }
   },
-  "/visual-assets/biology-atlas/botany-leaf-cross-section.webp": {
-    "plate": null,
-    "pieces": {
-      "leaf": [0.01083, 0.065, 0.73333, 0.8475],
-      "open": [0.77333, 0.01, 0.20917, 0.4875],
-      "closed": [0.77, 0.505, 0.20333, 0.485]
-    }
-  },
   "/visual-assets/biology-atlas/botany-phloem-munch.webp": {
     "plate": "/visual-assets/biology-atlas/pieces/botany-phloem-munch/plate.webp",
     "pieces": {
@@ -117,14 +109,6 @@
       "green": [0.3875, 0.19, 0.15167, 0.61],
       "ripe": [0.57667, 0.1875, 0.15917, 0.61],
       "stoma": [0.75583, 0.17, 0.23667, 0.6625]
-    }
-  },
-  "/visual-assets/biology-atlas/botany-xylem-cohesion.webp": {
-    "plate": "/visual-assets/biology-atlas/pieces/botany-xylem-cohesion/plate.webp",
-    "pieces": {
-      "root": [0.01, 0.0075, 0.39167, 0.9725],
-      "vessels": [0.42417, 0.0175, 0.235, 0.955],
-      "leaf": [0.69, 0.0075, 0.3025, 0.9525]
     }
   },
   "/visual-assets/biology-atlas/dna-replication.webp": {
@@ -237,13 +221,6 @@
       "blue": [0.56167, 0.00659, 0.18583, 0.98681]
     }
   },
-  "/visual-assets/biology-atlas/meiosis.webp": {
-    "plate": "/visual-assets/biology-atlas/pieces/meiosis/plate.webp",
-    "pieces": {
-      "paternal": [0.4425, 0.07364, 0.2, 0.80717],
-      "maternal": [0.36333, 0.07364, 0.20333, 0.8062]
-    }
-  },
   "/visual-assets/biology-atlas/mendel-cross.webp": {
     "plate": null,
     "pieces": {
@@ -291,21 +268,6 @@
       "spore5": [0.54167, 0.10333, 0.05583, 0.07667],
       "mycelium": [0.29333, 0.35, 0.38917, 0.625],
       "root": [0.66833, 0.0, 0.32667, 0.98833]
-    }
-  },
-  "/visual-assets/biology-atlas/micro-prokaryote-cutaway.webp": {
-    "plate": null,
-    "pieces": {
-      "cell": [0.0075, 0.2, 0.39833, 0.665],
-      "daughterA": [0.42, 0.32, 0.25667, 0.365],
-      "daughterB": [0.7675, 0.315, 0.225, 0.35]
-    }
-  },
-  "/visual-assets/biology-atlas/mitosis.webp": {
-    "plate": "/visual-assets/biology-atlas/pieces/mitosis/plate.webp",
-    "pieces": {
-      "left": [0.30833, 0.10152, 0.18083, 0.78934],
-      "right": [0.5125, 0.10279, 0.1775, 0.7868]
     }
   },
   "/visual-assets/biology-atlas/nitrogen-nodule.webp": {
@@ -511,6 +473,41 @@
       "sponge": [0.01833, 0.00733, 0.18917, 0.98533],
       "polyp": [0.27583, 0.022, 0.3875, 0.95355],
       "medusa": [0.6575, 0.00489, 0.3425, 0.98289]
+    }
+  },
+  "/visual-assets/cell-atlas/enzima-aberta.webp": {
+    "plate": "/visual-assets/cell-atlas/pieces/enzima-aberta/plate.webp",
+    "pieces": {
+      "coral": [0.32241, 0.02925, 0.19052, 0.2066],
+      "ouro": [0.47241, 0.02925, 0.18621, 0.20755]
+    }
+  },
+  "/visual-assets/cell-atlas/enzima-produtos.webp": {
+    "plate": "/visual-assets/cell-atlas/pieces/enzima-produtos/plate.webp",
+    "pieces": {
+      "coral": [0.275, 0.09434, 0.17759, 0.19151],
+      "ouro": [0.58448, 0.03019, 0.18017, 0.2]
+    }
+  },
+  "/visual-assets/cell-atlas/meiose-pares.webp": {
+    "plate": "/visual-assets/cell-atlas/pieces/meiose-pares/plate.webp",
+    "pieces": {
+      "dir": [0.44538, 0.15208, 0.13846, 0.68437],
+      "esq": [0.38231, 0.15208, 0.13538, 0.68437]
+    }
+  },
+  "/visual-assets/cell-atlas/meiose-separa.webp": {
+    "plate": "/visual-assets/cell-atlas/pieces/meiose-separa/plate.webp",
+    "pieces": {
+      "dir": [0.57923, 0.18021, 0.10462, 0.63646],
+      "esq": [0.28769, 0.17708, 0.09923, 0.62604]
+    }
+  },
+  "/visual-assets/cell-atlas/mitose-anafase.webp": {
+    "plate": "/visual-assets/cell-atlas/pieces/mitose-anafase/plate.webp",
+    "pieces": {
+      "dir": [0.52615, 0.22708, 0.12, 0.51458],
+      "esq": [0.32154, 0.22604, 0.11692, 0.50521]
     }
   }
 }

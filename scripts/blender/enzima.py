@@ -30,5 +30,7 @@ for p in L:
 z={'aberta':2.35,'ajustada':.62,'produtos':1.9}[q]; ds=.62 if q=='produtos' else 0
 def pedaco(x,m,s,dz=0,gi=0):
     bola(.40,(x,-.35,z+dz),m,(1.05,.95,1.0),.12,1.8,5,s); bola(.22,(x+(.32 if s==2 else -.32),-.45,z+dz-.18),m,ondula=.12,sub=4,semente=s+4); bola(.20,(x*1.05,-.48,z+dz+.34),m,ondula=.12,sub=4,semente=s+8)
-pedaco(-.34-ds*.55,s1,1,.42 if ds else 0); pedaco(.34+ds,s2,2,.72 if ds else 0)
-estudio((1.0,-9,2.8),(0,0,.3),60); rende('enzima-'+q,1160,1060)
+G={}
+with grupo(G,'coral'): pedaco(-.34-ds*.55,s1,1,.42 if ds else 0)
+with grupo(G,'ouro'): pedaco(.34+ds,s2,2,.72 if ds else 0)
+estudio((1.0,-9,2.8),(0,0,.3),60); rende('enzima-'+q,1160,1060,pecas=G if q!='ajustada' else None)

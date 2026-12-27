@@ -63,7 +63,7 @@ das peças no JSON é a ordem de pintura; a de cima vem por último.
 Requer numpy, pillow e opencv-python-headless. Uso:
 
     python3 scripts/recortar-pecas-atlas.py            # todas
-    python3 scripts/recortar-pecas-atlas.py mitosis    # só as que contêm o nome
+    python3 scripts/recortar-pecas-atlas.py mendel     # só as que contêm o nome
 """
 import json
 import re
@@ -376,7 +376,8 @@ def main():
         manifest[entry['art']] = cut(entry)
         print(entry['art'], ', '.join(manifest[entry['art']]['pieces']))
     known = {entry['art'] for entry in config}
-    manifest = {art: manifest[art] for art in sorted(manifest) if art in known}
+    # As peças de `cell-atlas` saem do Blender (scripts/blender/publicar.py), não daqui.
+    manifest = {art: manifest[art] for art in sorted(manifest) if art in known or '/cell-atlas/' in art}
     # Uma caixa por linha: o arquivo é lido em revisão, e quatro números
     # empilhados um por linha escondiam qual peça é qual.
     text = json.dumps(manifest, indent=2, ensure_ascii=False)

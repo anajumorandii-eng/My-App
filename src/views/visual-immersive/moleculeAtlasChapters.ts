@@ -1,4 +1,5 @@
 import { anatomyChapter } from './anatomyChapters';
+import { stage } from './atlasPieces';
 import { cellArt, plate } from './cellAtlasChapters';
 
 /** Bioquímica esculpida: origem da vida, água e sais, reservas, proteínas e enzimas. */
@@ -185,7 +186,10 @@ export const enzymesBiology = anatomyChapter('bioquimica', 'Enzimas', 'Encaixe i
     diagram: 'Enzima feita de aminoácidos, com uma fenda no centro forrada pelos aminoácidos do sítio ativo. O substrato se aproxima por cima.',
     text: 'O substrato entra numa cavidade da enzima, o sítio ativo. Só moléculas de forma compatível se encaixam ali: é a especificidade.',
     detail: 'Quase toda enzima é proteína. Algumas moléculas de RNA também aceleram reações: são as ribozimas.',
-    paint: plate([{ at: [.50, .60], radius: .16, tone: 'ouro' }]),
+    // O substrato desce até a fenda; a etapa seguinte mostra o encaixe.
+    paint: plate([{ at: [.50, .60], radius: .16, tone: 'ouro' }], [], undefined, amount => ({
+      coral: { dy: stage(amount, 0, .20), solid: true }, ouro: { dy: stage(amount, 0, .20), solid: true },
+    })),
     predict: { question: 'O que a enzima diminui?', options: ['A energia de ativação', 'A energia dos produtos'], right: 0, why: 'Ela baixa a barreira para a reação começar. A energia de reagentes e produtos continua a mesma.' },
   },
   {
@@ -201,7 +205,7 @@ export const enzymesBiology = anatomyChapter('bioquimica', 'Enzimas', 'Encaixe i
     paint: plate([{ at: [.50, .42], radius: .13, tone: 'coral' }]),
   },
   {
-    art: cellArt('enzima-produtos'), rail: 'Produtos', title: ['Sai inteira', 'e recomeça.'], number: '×', unit: 'A mesma enzima, muitas vezes',
+    art: cellArt('enzima-produtos'), rail: 'Produtos', title: ['Sai inteira', 'e recomeça.'], number: 'Intacta', unit: 'A mesma enzima, muitas vezes',
     label: 'Enzima livre', action: 'Aquecer demais', anchor: [.50, .60],
     marks: [
       { at: [.33, .19], to: [.10, .04], text: 'Produto' },
@@ -211,7 +215,10 @@ export const enzymesBiology = anatomyChapter('bioquimica', 'Enzimas', 'Encaixe i
     diagram: 'Dois produtos se afastam da enzima, que volta a ficar aberta.',
     text: 'Os produtos saem e a enzima volta à forma aberta, pronta para outro substrato. Ela participa da reação sem ser consumida.',
     detail: 'Por isso pouca enzima processa muito substrato. Quando todos os sítios estão ocupados, pôr mais substrato já não acelera a reação.',
-    paint: plate([{ at: [.50, .55], radius: .12, tone: 'verde' }]),
+    paint: plate([{ at: [.50, .60], radius: .14, tone: 'verde' }], [], undefined, amount => ({
+      coral: { dx: stage(amount, .06, 0), dy: stage(amount, .24, 0), solid: true },
+      ouro: { dx: stage(amount, -.13, 0), dy: stage(amount, .30, 0), solid: true },
+    })),
     predict: { question: 'Por que o calor excessivo para a enzima?', options: ['Ela perde a forma', 'Ela vira substrato'], right: 0, why: 'O calor desfaz as dobras da proteína e destrói o formato do sítio ativo.' },
   },
   {

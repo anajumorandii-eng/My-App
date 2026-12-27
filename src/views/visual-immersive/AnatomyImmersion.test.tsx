@@ -8,15 +8,12 @@ import {
   echinodermsBiology,
   chordatesFishBiology,
   tetrapodsBiology,
-  prokaryotesBiology,
   fungiBiology,
   algaeBiology,
   lifeCyclesBiology,
   bryophytesPteridophytesBiology,
   seedPlantsBiology,
   plantHistologyBiology,
-  stemsLeavesBiology,
-  transpirationBiology,
   phloemBiology,
   plantHormonesBiology,
   phylogeneticSystematicsBiology,
@@ -36,11 +33,9 @@ import {
   populationDynamicsBiology,
   biomagnificationBiology,
   carbonCycleBiology,
-  cellDivisionBiology,
   ecologicalSuccessionBiology,
   embryologyBiology,
   eutrophicationBiology,
-  flatwormsNematodesBiology,
   geneticLinkageBiology,
   mendelFirstLawBiology,
   mendelSecondLawBiology,
@@ -156,17 +151,6 @@ describe('visuais de anatomia humana', () => {
     fireEvent.click(screen.getByRole('button', { name: 'Ver a audição' }));
     expect(screen.getByText('Transdução sonora')).toBeInTheDocument();
     expect(screen.getByRole('button', { name: /Inspecionar cóclea/i })).toBeInTheDocument();
-  });
-
-  it('separa cromátides na mitose e mostra crossing-over na meiose I em Divisão Celular', () => {
-    expect(immersiveSceneFor('summary-biologia-divisao-celular')).not.toBeNull();
-    expect(hasAnatomyImmersion('summary-biologia-divisao-celular')).toBe(false);
-    render(<AnatomyImmersion chapter={cellDivisionBiology} />);
-    expect(screen.getByText('2n → 2n')).toBeInTheDocument();
-    expect(screen.getByRole('button', { name: /Inspecionar cromátides irmãs/i })).toBeInTheDocument();
-    fireEvent.click(screen.getByRole('button', { name: 'Ver meiose I' }));
-    expect(screen.getByText('2n → n')).toBeInTheDocument();
-    expect(screen.getByRole('button', { name: /Inspecionar crossing-over/i })).toBeInTheDocument();
   });
 
   it('mostra blastocele na blástula e folhetos no blastóporo em Embriologia Animal', () => {
@@ -321,16 +305,6 @@ describe('visuais de anatomia humana', () => {
     expect(screen.getByRole('button', { name: /Inspecionar trypanosoma cruzi/i })).toBeInTheDocument();
   });
 
-  it('compara acelomado e pseudocelomado em Platelmintos e Nematódeos', () => {
-    expect(immersiveSceneFor('summary-biologia-arquitetura-corporal-dos-animais-e-o-filo-dos-platelmintos-e-dos-nematodeos')).not.toBeNull();
-    render(<AnatomyImmersion chapter={flatwormsNematodesBiology} />);
-    expect(screen.getByText('Acelomado')).toBeInTheDocument();
-    expect(screen.getByRole('button', { name: /Inspecionar parênquima maciço/i })).toBeInTheDocument();
-    fireEvent.click(screen.getByRole('button', { name: 'Ver nematódeo' }));
-    expect(screen.getByText('Pseudoceloma')).toBeInTheDocument();
-    expect(screen.getByRole('button', { name: /Inspecionar cavidade fluida/i })).toBeInTheDocument();
-  });
-
   it('separa adsorção por gp120 e transcrição reversa em Vírus', () => {
     expect(immersiveSceneFor('summary-biologia-virus')).not.toBeNull();
     render(<AnatomyImmersion chapter={virusBiology} />);
@@ -408,9 +382,8 @@ describe('atlas de Aracnídeos, Equinodermos, Peixes e Tetrápodes do lote 11', 
   });
 });
 
-describe('atlas de Procariotos, Fungos, Algas e Ciclos de vida do lote 12', () => {
+describe('atlas de Fungos, Algas e Ciclos de vida do lote 12', () => {
   it.each([
-    ['summary-biologia-procariotos', prokaryotesBiology, 'Bactéria em corte', 'Ver a bipartição', 'Células-filhas'],
     ['summary-biologia-fungos', fungiBiology, 'Cogumelo e esporos', 'Ver o micélio', 'Micélio e raiz'],
     ['summary-biologia-algas', algaeBiology, 'Diatomáceas e dinoflagelados', 'Ver a alga parda', 'Alga parda'],
     ['summary-biologia-ciclos-de-vida', lifeCyclesBiology, 'Fronde com soros', 'Ver o protalo', 'Protalo e jovem esporófito'],
@@ -428,8 +401,6 @@ describe('atlas de Botânica do lote 13', () => {
     ['summary-biologia-plantas-terrestres-i-briofitas-e-pteridofitas', bryophytesPteridophytesBiology, 'Musgo e cápsula', 'Ver a samambaia', 'Samambaia e protalo'],
     ['summary-biologia-plantas-terrestres-ii-gimnospermas-e-angiospermas', seedPlantsBiology, 'Pinha e sementes', 'Ver a flor', 'Flor e fruto'],
     ['summary-biologia-histologia-e-morfologia-vegetal', plantHistologyBiology, 'Ápice do caule e da raiz', 'Ver o caule em corte', 'Caule em corte'],
-    ['summary-biologia-morfofisiologia-vegetal-caules-e-folhas', stemsLeavesBiology, 'Folha em corte', 'Ver os estômatos', 'Estômato aberto e fechado'],
-    ['summary-biologia-traqueofitas-transpiracao-e-reposicao-rapida-de-agua', transpirationBiology, 'Vasos e folha', 'Ver a raiz', 'Raiz em corte'],
     ['summary-biologia-fisiologia-vegetal-transporte-no-floema', phloemBiology, 'Folha-fonte', 'Ver o dreno', 'Caule anelado e raiz'],
     ['summary-biologia-fisiologia-vegetal-hormonios-vegetais', plantHormonesBiology, 'Plântula curvada', 'Ver o amadurecimento', 'Frutos e estômato'],
   ] as const)('registra e abre as duas etapas de %s', (id, chapter, first, action, second) => {

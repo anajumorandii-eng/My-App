@@ -6,7 +6,9 @@ import { AnatomyImmersion } from './AnatomyImmersion';
 import { ATLAS_LABELS } from './atlasLabels';
 import { followPieces, markEdge, placeMark, separateMarks } from './atlasMarks';
 import * as chapters from './cellAtlasChapters';
+import { ATLAS_CUTS, pieceUrl } from './atlasPieces';
 import * as molecules from './moleculeAtlasChapters';
+import * as tissues from './tissueAtlasChapters';
 import { digestiveAnatomy } from './visceralAnatomy';
 import { immersiveSceneFor } from './registry';
 
@@ -21,6 +23,11 @@ const scenes = [
   ['summary-biologia-composicao-quimica-celular-carboidratos-e-lipidios', molecules.energyReservesBiology],
   ['summary-biologia-composicao-quimica-celular-proteinas-e-sua-funcao-estrutural', molecules.proteinStructureBiology],
   ['summary-biologia-proteinas-enzimas', molecules.enzymesBiology],
+  ['summary-biologia-divisao-celular', tissues.cellDivisionBiology],
+  ['summary-biologia-procariotos', tissues.prokaryotesBiology],
+  ['summary-biologia-arquitetura-corporal-dos-animais-e-o-filo-dos-platelmintos-e-dos-nematodeos', tissues.flatwormsNematodesBiology],
+  ['summary-biologia-morfofisiologia-vegetal-caules-e-folhas', tissues.stemsLeavesBiology],
+  ['summary-biologia-traqueofitas-transpiracao-e-reposicao-rapida-de-agua', tissues.transpirationBiology],
 ] as const;
 const file = (path: string) => readFileSync(join(process.cwd(), 'public', path));
 
@@ -49,6 +56,20 @@ describe('citologia em corte', () => {
         expect(value).toBeGreaterThanOrEqual(0);
         expect(value).toBeLessThanOrEqual(1);
       }
+    }
+  });
+
+  it('as peças que se movem vieram soltas da escultura, com o fundo inteiro atrás', () => {
+    for (const [name, parts] of [
+      ['mitose-anafase', ['dir', 'esq']], ['meiose-pares', ['dir', 'esq']], ['meiose-separa', ['dir', 'esq']],
+      ['enzima-aberta', ['coral', 'ouro']], ['enzima-produtos', ['coral', 'ouro']],
+    ] as const) {
+      const art = chapters.cellArt(name);
+      const cut = ATLAS_CUTS[art];
+      expect(Object.keys(cut.pieces).sort(), name).toEqual(parts);
+      expect(file(cut.plate!).length, name).toBeGreaterThan(20_000);
+      expect(file(pieceUrl(art, 'plate-depth')).length, name).toBeGreaterThan(5_000);
+      for (const part of parts) expect(file(pieceUrl(art, part)).length, part).toBeGreaterThan(2_000);
     }
   });
 

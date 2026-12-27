@@ -8,18 +8,6 @@ import type { AtlasMark } from './atlasMarks';
 const label = (text: string, atX: number, atY: number, toX: number, toY: number): AtlasMark => ({ text, at: [atX, atY], to: [toX, toY] });
 
 export const ATLAS_LABELS: Readonly<Record<string, readonly AtlasMark[]>> = {
-  '/visual-assets/biology-atlas/mitosis.webp': [
-    label('Polo do fuso', .11, .5, .06, .02),
-    label('Centrômero', .34, .21, .3, .02),
-    label('Fibra do fuso', .78, .28, .9, .02),
-    label('Cromátide-irmã', .6, .86, .74, .98),
-  ],
-  '/visual-assets/biology-atlas/meiosis.webp': [
-    label('Bivalente', .5, .16, .5, .01),
-    label('Quiasma', .5, .43, .12, .97),
-    label('Centrossomo', .86, .49, .92, .05),
-    label('Fibra do fuso', .25, .35, .1, .05),
-  ],
   '/visual-assets/biology-atlas/blastula.webp': [
     label('Blastocele', .5, .5, .52, .03),
     label('Blastoderme', .14, .72, .08, .97),
@@ -183,12 +171,6 @@ export const ATLAS_LABELS: Readonly<Record<string, readonly AtlasMark[]>> = {
     label('Flagelo', .9, .33, .92, .1),
     label('Hemácia', .57, .55, .5, .97),
   ],
-  '/visual-assets/biology-atlas/worms-body-plans.webp': [
-    label('Parênquima', .14, .5, .12, -.08),
-    label('Intestino', .3, .5, .28, 1.08),
-    label('Pseudoceloma', .77, .27, .62, -.08),
-    label('Tubo completo', .84, .52, .86, 1.08),
-  ],
   '/visual-assets/biology-atlas/virus-retrovirus.webp': [
     label('Espícula', .75, .1, .88, .03),
     label('Envelope', .16, .62, .08, .95),
@@ -311,12 +293,6 @@ export const ATLAS_LABELS: Readonly<Record<string, readonly AtlasMark[]>> = {
     label('Ventrículo único', .59, .74, .54, 1.18),
     label('Dois ventrículos', .86, .72, .88, 1.18),
   ],
-  '/visual-assets/biology-atlas/micro-prokaryote-cutaway.webp': [
-    label('Nucleoide', .28, .52, .2, -.2),
-    label('Parede celular', .38, .33, .46, -.2),
-    label('Flagelo', .07, .45, .06, 1.25),
-    label('Células-filhas', .66, .47, .74, 1.25),
-  ],
   '/visual-assets/biology-atlas/micro-fungi-mycelium.webp': [
     label('Lamelas', .24, .3, .34, -.12),
     label('Esporos', .52, .18, .56, -.12),
@@ -355,19 +331,6 @@ export const ATLAS_LABELS: Readonly<Record<string, readonly AtlasMark[]>> = {
     label('Xilema', .74, .52, .7, 1.16),
     label('Floema', .67, .5, .66, -.16),
     label('Periderme', .96, .35, .9, -.16),
-  ],
-  '/visual-assets/biology-atlas/botany-leaf-cross-section.webp': [
-    label('Paliçádico', .15, .32, .12, -.24),
-    label('Feixe vascular', .35, .58, .38, -.24),
-    label('Lacunoso', .2, .66, .16, 1.22),
-    label('Estômato aberto', .88, .27, .86, -.24),
-    label('Estômato fechado', .88, .75, .8, 1.22),
-  ],
-  '/visual-assets/biology-atlas/botany-xylem-cohesion.webp': [
-    label('Pelo absorvente', .38, .72, .3, 1.24),
-    label('Xilema na raiz', .26, .5, .22, -.22),
-    label('Vaso de xilema', .52, .45, .54, -.22),
-    label('Estômato', .9, .61, .86, 1.24),
   ],
   '/visual-assets/biology-atlas/botany-phloem-munch.webp': [
     label('Folha-fonte', .18, .5, .16, -.22),

@@ -4,8 +4,11 @@ import { describe, expect, it } from 'vitest';
 import { ATLAS_CUTS, movePiecePoint, pieceLayers, pieceUrl, reliefPiece, unmovePiecePoint } from './atlasPieces';
 import { composeDepth } from './atlasRelief';
 import * as biology from './biologyAtlasChapters';
+import * as cells from './cellAtlasChapters';
 import * as coordinated from './coordinatedAnatomy';
+import * as molecules from './moleculeAtlasChapters';
 import * as respiratory from './respiratoryAnatomy';
+import * as tissues from './tissueAtlasChapters';
 import * as visceral from './visceralAnatomy';
 import type { AnatomyChapter, AnatomyPhase } from './AnatomyImmersion';
 
@@ -15,7 +18,7 @@ const publicDir = join(__dirname, '..', '..', '..', 'public');
  * Etapas de todas as cenas de relevo, com a ilustração no endereço completo:
  * as de anatomia usam só o nome (`alveolus`), como `artUrl` em `AnatomyImmersion`.
  */
-const scenePhases: AnatomyPhase[] = [biology, coordinated, respiratory, visceral]
+const scenePhases: AnatomyPhase[] = [biology, cells, coordinated, molecules, respiratory, tissues, visceral]
   .flatMap(module => Object.values(module))
   .filter((value): value is AnatomyChapter => typeof value === 'object' && value !== null && 'phases' in value)
   .flatMap(chapter => chapter.phases)

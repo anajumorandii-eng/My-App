@@ -70,9 +70,26 @@ def enquadra(w,h,folga=.03):
         xs=np.where(A.any(0))[0]; ys=np.where(A.any(1))[0]; x0,x1,y0,y1=xs[0],xs[-1]+1,ys[0],ys[-1]+1
         e=min((1-2*folga)*W/(x1-x0),(1-2*folga)*H/(y1-y0)); c.lens*=e; c.shift_x=(c.shift_x+((x0+x1)/2-W/2)/M)*e; c.shift_y=(c.shift_y+((y0+y1)/2-H/2)/M)*e
     os.remove(f)
-def rende(nome,w=1200,h=1000,am=64,prof=True):
+class grupo:
+    """`with grupo(G,'nome'):` guarda em G os objetos criados ali: é uma peça que a tela vai mover."""
+    def __init__(s,G,nome): s.G,s.n=G,nome
+    def __enter__(s): s.a=set(bpy.context.scene.collection.all_objects)
+    def __exit__(s,*_): s.G.setdefault(s.n,[]).extend(o for o in bpy.context.scene.collection.all_objects if o not in s.a and o.location.z>-40)
+def rende(nome,w=1200,h=1000,am=64,prof=True,pecas=None):
     enquadra(w,h); s=bpy.context.scene; f=float(os.environ.get('ESC','1')); s.render.resolution_x=int(w*f); s.render.resolution_y=int(h*f); s.cycles.samples=int(os.environ.get('AM',am)); s.cycles.use_denoising=True; s.cycles.denoiser='OPENIMAGEDENOISE'; s.cycles.max_bounces=5; s.cycles.transparent_max_bounces=8
-    s.render.image_settings.file_format='PNG'; s.render.image_settings.color_mode='RGBA'; s.render.filepath=f'{os.environ.get("OUT","../out")}/{nome}.png'; bpy.ops.render.render(write_still=True)
+    s.render.image_settings.file_format='PNG'; s.render.image_settings.color_mode='RGBA'; s.render.filepath=f'{os.environ.get("OUT","../out")}/{nome}.png'; bpy.ops.render.render(write_still=True); final=s.render.filepath
+    if pecas and prof:
+        # o fundo sem as peças e cada peça sozinha, na mesma câmera: nada a recortar nem a remendar
+        todas=[o for l in pecas.values() for o in l]; resto=[o for o in s.collection.all_objects if o not in todas and o.type in('MESH','CURVE')]; os.makedirs(final[:-4],exist_ok=True)
+        for o in todas: o.hide_render=True
+        s.render.filepath=final[:-4]+'/plate.png'; bpy.ops.render.render(write_still=True)
+        for o in resto: o.hide_render=True
+        for n,l in pecas.items():
+            for o in l: o.hide_render=False
+            s.render.filepath=f'{final[:-4]}/{n}.png'; bpy.ops.render.render(write_still=True)
+            for o in l: o.hide_render=True
+        for o in todas+resto: o.hide_render=False
+        s.render.filepath=final
     if os.environ.get('SOCOR') or not prof: return
     # profundidade verdadeira: a mesma vista, com a distância à câmera no lugar da cor
     m=bpy.data.materials.new('z'); m.use_nodes=True; t=m.node_tree; t.nodes.clear(); cd=t.nodes.new('ShaderNodeCameraData'); mr=t.nodes.new('ShaderNodeMapRange'); e=t.nodes.new('ShaderNodeEmission'); o=t.nodes.new('ShaderNodeOutputMaterial')
@@ -80,7 +97,10 @@ def rende(nome,w=1200,h=1000,am=64,prof=True):
     for i in dg.object_instances:
         if i.object.type in('MESH','CURVE') and i.matrix_world.translation.z>-40: zs+= [-(cm@(i.matrix_world@Vector(b))).z for b in i.object.bound_box]
     mr.inputs[1].default_value=max(zs); mr.inputs[2].default_value=max(.01,min(zs)); t.links.new(cd.outputs['View Z Depth'],mr.inputs[0]); t.links.new(mr.outputs[0],e.inputs[0]); t.links.new(e.outputs[0],o.inputs[0])
-    bpy.context.view_layer.material_override=m; s.view_settings.view_transform='Raw'; s.view_settings.look='None'; s.cycles.samples=8; s.cycles.use_denoising=False; s.render.image_settings.color_depth='16'; s.render.filepath=s.render.filepath.replace('.png','-z.png'); bpy.ops.render.render(write_still=True)
+    bpy.context.view_layer.material_override=m; s.view_settings.view_transform='Raw'; s.view_settings.look='None'; s.cycles.samples=8; s.cycles.use_denoising=False; s.render.image_settings.color_depth='16'; s.render.filepath=final.replace('.png','-z.png'); bpy.ops.render.render(write_still=True)
+    if pecas:
+        for o in todas: o.hide_render=True
+        s.render.filepath=final[:-4]+'/plate-z.png'; bpy.ops.render.render(write_still=True)
 def esfera_pts(n,r=1):
     g=math.pi*(3-5**.5); return [Vector((math.cos(i*g)*(1-(y:=1-2*(i+.5)/n)**2)**.5,math.sin(i*g)*(1-y*y)**.5,y))*r for i in range(n)]
 
@@ -160,3 +180,9 @@ def ruido3(X,Y,Z,esc=1,sem=0,oit=3):
     R=np.random.RandomState(sem); g=R.rand(24,24,24); s=0; a=1; t=0
     for k in range(oit): c=np.stack([X,Y,Z]).reshape(3,-1)*esc*2**k+k*3.7; s=s+a*map_coordinates(g,c,order=1,mode='grid-wrap'); t+=a; a*=.5
     return (s/t*2-1).reshape(X.shape)
+def caixa(w,d,h,loc=(0,0,0),m=None,quina=.45,ondula=.05,semente=0,sub=4):
+    """Célula vegetal: bloco de cantos moles, com as faces levemente estufadas."""
+    bpy.ops.mesh.primitive_ico_sphere_add(subdivisions=sub,radius=1); o=bpy.context.object; q=Vector((semente*5.3,semente*2.9,semente*1.7))
+    for v in o.data.vertices:
+        n=v.co.normalized(); s=(abs(n.x)**(2/quina)+abs(n.y)**(2/quina)+abs(n.z)**(2/quina))**(quina/2); k=(1+ondula*noise.noise(n*1.7+q))/s; v.co=(n.x*k*w/2,n.y*k*d/2,n.z*k*h/2)
+    o.location=loc; _liga(o,m); return liso(o)
