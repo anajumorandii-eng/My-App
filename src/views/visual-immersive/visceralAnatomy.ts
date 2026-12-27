@@ -1,4 +1,5 @@
 import { anatomyChapter } from './anatomyChapters';
+import { cellArt, plate } from './cellAtlasChapters';
 import { atlasFlow, pointOnAtlasCurve, type AtlasCurve, type AtlasPoint } from './atlasArtwork';
 import type { AnatomyFrame } from './AnatomyImmersion';
 
@@ -53,51 +54,24 @@ function paintGut(frame: AnatomyFrame, action: 'mix' | 'secretions') {
   }
 }
 
-function paintVillus({ ctx, image, progress, still, dark }: AnatomyFrame) {
-  ctx.save();
-  ctx.globalAlpha *= .14;
-  ctx.drawImage(image, 0, 0, 1, 1);
-  ctx.restore();
+const villusMarks = [
+  { text: 'Epitélio simples', at: [.385, .45], to: [.10, .06] },
+  { text: 'Vaso linfático', at: [.485, .34], to: [.24, -.02] },
+  { text: 'Capilar venoso', at: [.545, .40], to: [.80, .02] },
+  { text: 'Capilar arterial', at: [.425, .55], to: [.06, .60] },
+  { text: 'Célula caliciforme', at: [.595, .45], to: [.94, .10] },
+  { text: 'Submucosa', at: [.80, .74], to: [1.0, .66] },
+  { text: 'Camada muscular', at: [.42, .90], to: [.36, 1.04] },
+] as const;
 
-  const outline = new Path2D('M .24 .87 C .32 .81 .30 .59 .32 .39 C .34 .18 .39 .10 .50 .10 C .61 .10 .66 .20 .67 .39 C .68 .61 .67 .80 .76 .87 Z');
-  const pigment = ctx.createLinearGradient(.29, 0, .70, 0);
-  pigment.addColorStop(0, '#ad554a');
-  pigment.addColorStop(.18, '#e9a894');
-  pigment.addColorStop(.5, '#f6d5b5');
-  pigment.addColorStop(.9, '#d98d78');
-  pigment.addColorStop(1, '#8e493d');
-  ctx.fillStyle = pigment;
-  ctx.fill(outline);
-  ctx.strokeStyle = '#925349';
-  ctx.lineWidth = .007;
-  ctx.stroke(outline);
-
-  ctx.save();
-  ctx.clip(outline);
-  for (let line = 0; line < 58; line++) {
-    const y = .11 + line * .013;
-    ctx.strokeStyle = line % 3 === 0 ? '#844e4234' : '#fff0dc50';
-    ctx.lineWidth = .0017;
-    ctx.beginPath();
-    ctx.moveTo(.28, y);
-    ctx.bezierCurveTo(.39, y - .06, .61, y - .07, .72, y - .024);
-    ctx.stroke();
-  }
-  const vessel = (d: string, color: string, width: number) => {
-    ctx.strokeStyle = color;
-    ctx.lineWidth = width;
-    ctx.lineCap = 'round';
-    ctx.stroke(new Path2D(d));
-  };
-  vessel('M .39 .905 C .425 .73 .397 .57 .405 .42 C .412 .29 .437 .216 .493 .2 C .535 .185 .565 .253 .576 .326', '#b65055', .029);
-  vessel('M .576 .326 C .585 .447 .592 .647 .605 .741 L .637 .905', '#496d91', .031);
-  vessel('M .505 .912 C .509 .748 .507 .584 .503 .493 Q .504 .401 .509 .325', '#798c5c', .043);
-  vessel('M .505 .898 C .509 .748 .507 .584 .503 .493 Q .504 .402 .509 .331', '#c1cc90', .022);
-  ctx.restore();
-
-  atlasFlow(ctx, [[.18, .35], [.287, .36], [.367, .383], [.405, .431]], progress, dark ? '#a8e8ff' : '#1e6177', 5, still);
-  atlasFlow(ctx, [[.81, .46], [.699, .443], [.592, .457], [.505, .489]], progress + .18, dark ? '#e3ef9c' : '#3f642d', 5, still);
-}
+const villusPlate = plate(
+  [{ at: [.485, .36], radius: .1, tone: 'ouro' }],
+  [
+    // Açúcares e aminoácidos: da luz do intestino ao capilar. Lipídios: ao vaso linfático.
+    { path: [[.33, .30], [.37, .30], [.40, .31], [.43, .33]], tone: 'agua' },
+    { path: [[.66, .42], [.60, .42], [.54, .43], [.495, .45]], tone: 'verde' },
+  ],
+);
 
 function urine(frame: AnatomyFrame) {
   const { ctx, image, progress, still, dark } = frame;
@@ -143,12 +117,13 @@ export const digestiveAnatomy = anatomyChapter('digestorio', 'Fisiologia da Dige
     paint: frame => paintGut(frame, 'secretions'),
   },
   {
-    art: 'digestion', rail: 'Absorção', object: 'vilosidade', title: ['Da vilosidade', 'à circulação.'],
+    art: cellArt('vilosidade'), rail: 'Absorção', object: 'vilosidade', title: ['Da vilosidade', 'à circulação.'],
     text: 'A parede do intestino delgado forma vilosidades. As setas azuis mostram açúcares e aminoácidos entrando nos capilares sanguíneos. As verdes mostram o caminho de grande parte dos lipídios para a linfa.',
-    number: '↑', unit: 'Área de absorção', label: 'Vilosidade intestinal', anchor: [.51, .44],
+    number: '↑', unit: 'Área de absorção', label: 'Vilosidade intestinal', anchor: [.485, .36],
     detail: 'A superfície ampliada favorece a absorção. O vaso linfático central recebe quilomícrons produzidos pelas células intestinais.',
-    diagram: 'Vilosidade intestinal ampliada com dois trajetos para nutrientes, pelo sangue e pela linfa.',
-    paint: paintVillus,
+    diagram: 'Vilosidades do intestino delgado sobre a mucosa. A da frente está cortada ao meio e mostra o epitélio de uma camada, a rede de capilares e o vaso linfático central, com dois trajetos para nutrientes, pelo sangue e pela linfa.',
+    marks: villusMarks,
+    paint: villusPlate,
   },
 ], true);
 
@@ -171,7 +146,7 @@ export const urinaryAnatomy = anatomyChapter('urinario', 'Fisiologia da Excreç�
     predict: { question: 'Como uma parte da água filtrada volta ao sangue?', options: ['Por reabsorção', 'Por secreção'], right: 0, why: 'A reabsorção transfere substâncias do túbulo para o sangue.' },
   },
   {
-    art: 'nephron', rail: 'Ajuste', object: 'néfron', title: ['O túbulo', 'ajusta o filtrado.'],
+    art: 'nephron', rail: 'Ajuste', object: 'néfron', title: ['O ajuste', 'do filtrado.'],
     text: 'A seta azul mostra a reabsorção, do túbulo para o sangue. A seta alaranjada mostra a secreção de substâncias como H⁺, do sangue para o túbulo.',
     number: '02', unit: 'Reabsorção e secreção', label: 'Túbulo renal', anchor: [.62, .58],
     detail: 'Na desidratação, o ADH aumenta a permeabilidade do ducto coletor à água. Isso permite reabsorver mais água e reduzir o volume de urina.',

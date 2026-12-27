@@ -7,6 +7,7 @@ import { HEART_WARP } from './atlasRelief';
 import { useAtlasReliefs } from './useAtlasReliefs';
 import { cycleAt, MOMENTS, seekCycle, type MomentId } from './cardiacCycle';
 import { HEART_POINTS, loadHeart3d, type Heart3d, type HeartPointName, type HeartStageBox } from './heartModel3d';
+import { paintAtlasMarks } from './atlasMarks';
 import { paintSelectionHalo, positionImmersiveLabel } from './immersiveLayout';
 import { PLATE_PARTICLES, paintBackdrop } from './immersiveStage';
 import './HeartImmersion.css';
@@ -200,6 +201,22 @@ function connectHeartLabel(
   paintSelectionHalo(ctx, ink.ponto, anchor, hotspot, time);
 }
 
+/** Nome curto e lado de cada estrutura: a etiqueta fica no canto do palco, fora do coração. */
+const HEART_NAMES: Record<HeartView, readonly (readonly [HeartPointName, string, number, number])[]> = {
+  chambers: [
+    ['Átrio direito', 'Átrio direito', .02, .30], ['Ventrículo direito', 'Ventrículo direito', .04, .80],
+    ['Átrio esquerdo', 'Átrio esquerdo', .98, .22], ['Ventrículo esquerdo', 'Ventrículo esquerdo', .98, .84],
+  ],
+  lungs: [['Ventrículo direito', 'Ventrículo direito', .04, .82], ['Átrio esquerdo', 'Átrio esquerdo', .98, .66]],
+  tissues: [['Ventrículo esquerdo', 'Ventrículo esquerdo', .98, .82], ['Átrio direito', 'Átrio direito', .02, .56]],
+  valves: [
+    ['Tricúspide', 'Tricúspide', .02, .72], ['Pulmonar', 'Pulmonar', .02, .20],
+    ['Aórtica', 'Aórtica', .98, .16], ['Mitral', 'Mitral', .98, .42], ['Cordas tendíneas', 'Cordas tendíneas', .98, .80],
+  ],
+  wideBed: [['Ventrículo esquerdo', 'Ventrículo esquerdo', .04, .86], ['Átrio esquerdo', 'Átrio esquerdo', .98, .18]],
+  narrowBed: [['Ventrículo esquerdo', 'Ventrículo esquerdo', .04, .86], ['Átrio esquerdo', 'Átrio esquerdo', .98, .18]],
+};
+
 export default function HeartImmersion() {
   const state = useImmersiveState(chapter.phases, undefined, 'biologia', 'circulatorio');
   const [alternate, setAlternate] = useState(false);
@@ -315,6 +332,19 @@ export default function HeartImmersion() {
         });
         if (result) {
           connectHeartLabel(frame.ctx, frame.pal, shell, hotspot.current, stage, result.label, focus, active.model, frame);
+          // A etiqueta desvia da pílula e dos botões, que ficam por cima do desenho.
+          const origin = shell.getBoundingClientRect();
+          const avoid = [hotspot.current, shell.querySelector<HTMLElement>('.cr-tools')].flatMap(element => {
+            const rect = element?.getBoundingClientRect();
+            return rect?.width ? [{ x: rect.left - origin.left, y: rect.top - origin.top, width: rect.width, height: rect.height }] : [];
+          });
+          paintAtlasMarks(frame.ctx, HEART_NAMES[active.model].map(([name, text, x, y]) => {
+            const point = result.locate(name);
+            return { text, at: [(point.x - stage.x) / stage.width, (point.y - stage.y) / stage.height], to: [x, y] };
+          }), {
+            box: stage, bounds: stage, avoid, dark: frame.tema === 'noite', mobile: frame.mobile, opacity: 1 - focus, appear: 1,
+            project: ([x, y]) => ({ x: stage.x + x * stage.width, y: stage.y + y * stage.height }),
+          });
           mitralBounds.current = result.mitral;
           return;
         }

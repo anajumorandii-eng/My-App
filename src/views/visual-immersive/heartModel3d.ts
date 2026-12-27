@@ -239,6 +239,8 @@ export interface HeartPaintInput {
 export interface Heart3d {
   paint: (ctx: CanvasRenderingContext2D, stage: HeartStageBox, input: HeartPaintInput) => {
     label: { x: number; y: number };
+    /** Onde uma estrutura está na tela agora, já com o giro e a câmera. */
+    locate: (name: HeartPointName) => { x: number; y: number };
     mitral: { x: number; y: number; width: number; height: number };
   } | null;
   dispose: () => void;
@@ -773,6 +775,7 @@ export async function loadHeart3d(signal: AbortSignal): Promise<Heart3d> {
     const reach = stage.height * .055 / Math.max(.45, current.distance);
     return {
       label: project(HEART_POINTS[input.labelPoint]),
+      locate: (name: HeartPointName) => project(HEART_POINTS[name]),
       mitral: { ...mitral, width: reach * 1.65, height: reach * 1.1 },
     };
   };

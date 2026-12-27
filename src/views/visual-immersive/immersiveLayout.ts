@@ -78,11 +78,14 @@ export function connectProjectedLabel(
   anchor: Point,
   labelGap: number,
   time?: SelectionTime,
+  /** Com etiquetas na própria arte, a linha só aparece com o detalhe aberto: sempre visível, ela riscava a ilustração. */
+  quiet = false,
 ) {
   const { x, y, width, height } = diagram;
   const position = positionImmersiveLabel(shell, hotspot, { x: x + width / 2 - 70, y: y + height + labelGap }, [
     { x: x - 4, y: y - 7, width: width + 8, height: height + 14 },
   ], true);
+  if (quiet && hotspot?.getAttribute('aria-expanded') !== 'true') return;
   ctx.strokeStyle = ink.guia;
   ctx.lineWidth = 1;
   ctx.beginPath();
