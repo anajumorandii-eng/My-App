@@ -42,139 +42,6 @@ function markFocusRing(
   ctx.restore();
 }
 
-// Divisão celular — fibras do fuso puxando cromátides irmãs (mitose) e pares homólogos (meiose I)
-const mitosisLeftFibers: readonly AtlasCurve[] = [
-  [[.34, .21], [.26, .24], [.19, .36], [.12, .49]],
-  [[.34, .40], [.26, .42], [.19, .46], [.12, .50]],
-  [[.34, .60], [.26, .58], [.19, .54], [.12, .50]],
-  [[.34, .79], [.26, .76], [.19, .64], [.12, .51]],
-];
-
-const mitosisRightFibers: readonly AtlasCurve[] = [
-  [[.66, .21], [.74, .24], [.81, .36], [.88, .49]],
-  [[.66, .40], [.74, .42], [.81, .46], [.88, .50]],
-  [[.66, .60], [.74, .58], [.81, .54], [.88, .50]],
-  [[.66, .79], [.74, .76], [.81, .64], [.88, .51]],
-];
-
-function paintMitosis(frame: AnatomyFrame) {
-  const { ctx, image, progress, still, dark } = frame;
-  // As cromátides irmãs começam encostadas na placa equatorial e o fuso as
-  // leva para polos opostos. Não voltam a se juntar: o ciclo dissolve para o
-  // começo (ver `pieceLayers`).
-  const { follow, layout } = drawAtlasPieces(frame, 'reset', amount => ({
-    left: { dx: stage(amount, .022, -.04) },
-    right: { dx: stage(amount, -.022, .04) },
-  }));
-  const pulse = .5 + .5 * Math.sin(progress * Math.PI * 2);
-  const pullColor = dark ? amber : '#9b5a14';
-  const lineColor = dark ? blue : '#245d78';
-
-  // Plano equatorial de separação das cromátides irmãs
-  ctx.save();
-  ctx.strokeStyle = lineColor;
-  ctx.lineWidth = .004;
-  ctx.globalAlpha *= dark ? .45 : .38;
-  ctx.setLineDash([.014, .012]);
-  ctx.beginPath();
-  ctx.moveTo(.50, .09);
-  ctx.lineTo(.50, .91);
-  ctx.stroke();
-  ctx.restore();
-
-  mitosisLeftFibers.forEach((curve, index) => {
-    atlasFlow(ctx, curve, (progress + index * .14) % 1, pullColor, still ? 1 : 2, still);
-  });
-  mitosisRightFibers.forEach((curve, index) => {
-    atlasFlow(ctx, curve, (progress + index * .14) % 1, pullColor, still ? 1 : 2, still);
-  });
-
-  highlight(ctx, [.115, .50], amber, .065, .30 + .22 * pulse);
-  highlight(ctx, [.885, .50], amber, .065, .30 + .22 * pulse);
-  markFocusRing(ctx, image, follow('right', [.66, .21]), .038, dark ? salmon : '#8e2d25', still, pulse);
-  return layout;
-}
-
-const meiosisLeftFibers: readonly AtlasCurve[] = [
-  [[.44, .27], [.34, .30], [.24, .39], [.16, .49]],
-  [[.44, .68], [.34, .66], [.24, .59], [.16, .51]],
-];
-
-const meiosisRightFibers: readonly AtlasCurve[] = [
-  [[.57, .27], [.67, .30], [.77, .39], [.85, .49]],
-  [[.57, .68], [.67, .66], [.77, .59], [.85, .51]],
-];
-
-function paintMeiosis(frame: AnatomyFrame) {
-  const { ctx, image, progress, still, dark } = frame;
-  // Anáfase I: os homólogos, que trocaram pedaços no quiasma, se soltam e vão
-  // inteiros para polos opostos. Cada um leva consigo o segmento da outra cor
-  // recebido no crossing-over, que é o que a cena precisa mostrar.
-  const { follow, layout } = drawAtlasPieces(frame, 'reset', amount => ({
-    maternal: { dx: stage(amount, 0, -.07, .1, .9) },
-    paternal: { dx: stage(amount, 0, .07, .1, .9) },
-  }));
-  const pulse = .5 + .5 * Math.sin(progress * Math.PI * 2);
-  const maternalColor = dark ? salmon : '#972b24';
-  const paternalColor = dark ? blue : '#1d567c';
-  const chiasmaColor = dark ? amber : '#9e5d10';
-  // Quanto o homólogo paterno já andou, lido da própria peça: acompanha também
-  // o retorno dissolvido do fim do ciclo.
-  const paired = 1 - Math.min(1, Math.max(0, (follow('paternal', [.5, .5])[0] - .5) / .035));
-
-  meiosisLeftFibers.forEach((curve, index) => {
-    atlasFlow(ctx, curve, (progress + index * .22) % 1, maternalColor, still ? 1 : 2, still);
-  });
-  meiosisRightFibers.forEach((curve, index) => {
-    atlasFlow(ctx, curve, (progress + index * .22) % 1, paternalColor, still ? 1 : 2, still);
-  });
-
-  // O brilho do quiasma só vale enquanto os homólogos estão encostados.
-  highlight(ctx, [.505, .39], amber, .07, (.36 + .28 * pulse) * paired);
-  highlight(ctx, [.505, .79], amber, .06, (.24 + .22 * pulse) * paired);
-  markFocusRing(ctx, image, follow('paternal', [.53, .39]), .048, chiasmaColor, still, pulse);
-  return layout;
-}
-
-export const cellDivisionBiology = anatomyChapter('genetica', 'Divisão celular', 'Ploidia', 'a célula em divisão', [
-  {
-    art: '/visual-assets/biology-atlas/mitosis.webp',
-    rail: 'Mitose',
-    title: ['Separação', 'equacional.'],
-    number: '2n → 2n',
-    unit: 'Duas células idênticas',
-    label: 'Cromátides irmãs',
-    action: 'Ver meiose I',
-    diagram: 'Corte de célula em anáfase mitótica com fibras do fuso puxando cromátides irmãs para polos opostos.',
-    text: 'Na mitose, após a duplicação na fase S, os centrômeros se rompem e as cromátides irmãs migram para polos opostos. Cada célula-filha mantém exatamente a mesma ploidia (2n).',
-    detail: 'Por conservar o conjunto cromossômico, a mitose sustenta o crescimento do organismo, a regeneração de tecidos e a clonagem celular.',
-    anchor: [.66, .21],
-    paint: paintMitosis,
-    predict: {
-      question: 'Na meiose I, o que se separa durante a anáfase I?',
-      options: ['Cromossomos homólogos', 'Cromátides irmãs'],
-      right: 0,
-      why: 'Na anáfase I os centrômeros não se dividem: cada polo recebe um cromossomo inteiro do par homólogo, reduzindo a ploidia (2n → n).',
-    },
-  },
-  {
-    art: '/visual-assets/biology-atlas/meiosis.webp',
-    rail: 'Meiose I',
-    title: ['Troca entre', 'homólogos.'],
-    number: '2n → n',
-    unit: 'Permutação e redução',
-    label: 'Crossing-over',
-    action: 'Rever mitose',
-    diagram: 'Corte de célula em meiose I com pares homólogos em sinapse, quiasmas de crossing-over e fibras puxando cada homólogo para um polo.',
-    text: 'Na meiose I, cromossomos homólogos pareiam e trocam segmentos nos quiasmas (crossing-over). Depois, cada homólogo inteiro segue para um polo, reduzindo o número cromossômico à metade.',
-    detail: 'O crossing-over na prófase I e a segregação independente dos pares na anáfase I são as duas fontes de variabilidade genética nos gametas.',
-    anchor: [.505, .39],
-    // Parada, a cena fica no pareamento: é ali que o quiasma, a âncora da fase, existe.
-    snapshot: 0,
-    paint: paintMeiosis,
-  },
-], true);
-
 // Embriologia animal — clivagem/blastocele (blástula) e invaginação/folhetos (gástrula)
 const blastodermArcs: readonly AtlasCurve[] = [
   [[.24, .24], [.38, .12], [.58, .13], [.72, .25]],
@@ -1571,74 +1438,6 @@ export const protozoaDiseasesBiology = anatomyChapter('circulatorio', 'Protozoá
   },
 ], true);
 
-// Zoologia — Arquitetura Corporal: Platelmintos (acelomado) e Nematódeos (pseudocelomado)
-const flatwormDiffLeft: AtlasCurve = [[.05, .51], [.12, .51], [.19, .51], [.25, .51]];
-const flatwormDiffRight: AtlasCurve = [[.47, .51], [.40, .51], [.33, .51], [.27, .51]];
-
-function paintWormsAcoelomate({ ctx, image, progress, still, dark }: AnatomyFrame) {
-  ctx.drawImage(image, 0, 0, 1, 1);
-  const pulse = .5 + .5 * Math.sin(progress * Math.PI * 2);
-  const mesodermColor = dark ? amber : '#a45d0e';
-
-  atlasFlow(ctx, flatwormDiffLeft, progress, mesodermColor, still ? 1 : 2, still);
-  atlasFlow(ctx, flatwormDiffRight, (progress + .4) % 1, mesodermColor, still ? 1 : 2, still);
-
-  highlight(ctx, [.26, .51], mesodermColor, .16, .22 + .16 * pulse);
-  markFocusRing(ctx, image, [.26, .51], .13, mesodermColor, still, pulse);
-}
-
-const pseudoFlowTop: AtlasCurve = [[.66, .48], [.68, .28], [.86, .28], [.88, .48]];
-const pseudoFlowBottom: AtlasCurve = [[.88, .54], [.86, .74], [.68, .74], [.66, .54]];
-
-function paintWormsPseudocoelomate({ ctx, image, progress, still, dark }: AnatomyFrame) {
-  ctx.drawImage(image, 0, 0, 1, 1);
-  const pulse = .5 + .5 * Math.sin(progress * Math.PI * 2);
-  const cavityColor = dark ? blue : '#1c5a82';
-
-  atlasFlow(ctx, pseudoFlowTop, progress, cavityColor, still ? 1 : 3, still);
-  atlasFlow(ctx, pseudoFlowBottom, (progress + .5) % 1, cavityColor, still ? 1 : 3, still);
-
-  highlight(ctx, [.77, .30], cavityColor, .12, .22 + .18 * pulse);
-  highlight(ctx, [.77, .72], cavityColor, .10, .14 + .12 * pulse);
-  markFocusRing(ctx, image, [.77, .30], .085, cavityColor, still, pulse);
-}
-
-export const flatwormsNematodesBiology = anatomyChapter('embriologia', 'Platelmintos e nematódeos', 'Plano corporal', 'os cortes transversais', [
-  {
-    art: '/visual-assets/biology-atlas/worms-body-plans.webp',
-    rail: 'Platelmintos',
-    title: ['Corpo plano', 'sem celoma.'],
-    number: 'Acelomado',
-    unit: 'Difusão direta · incompleto',
-    label: 'Parênquima maciço',
-    action: 'Ver nematódeo',
-    diagram: 'Corte transversal achatado de platelminto acelomado à esquerda, preenchido por mesoderme maciça, ao lado de corte cilíndrico de nematódeo.',
-    text: 'Platelmintos (planárias, tênias, esquistossomos) são triblásticos acelomados e achatados. Sem sistemas circulatório ou respiratório, o corpo achatado encurta a distância de difusão direta de O₂ e nutrientes até cada célula.',
-    detail: 'O tubo digestório é incompleto (só boca, sem ânus — ou ausente nas tênias) e a excreção usa células-flama (protonefrídios). Na esquistossomose, cercárias de Schistosoma liberadas pelo caramujo Biomphalaria penetram ativamente pela pele.',
-    anchor: [.26, .51],
-    paint: paintWormsAcoelomate,
-    predict: {
-      question: 'Por que o corpo dorsoventralmente achatado é funcionalmente indispensável para os platelmintos?',
-      options: ['Porque não têm sistema circulatório nem respiratório e dependem de difusão direta', 'Porque o achatamento forma um celoma verdadeiro capaz de bombear hemolinfa'],
-      right: 0,
-      why: 'Sem vasos sanguíneos nem órgãos respiratórios, nenhuma célula pode ficar distante da superfície de troca gasosa — razão fisiológica do corpo achatado.',
-    },
-  },
-  {
-    art: '/visual-assets/biology-atlas/worms-body-plans.webp',
-    rail: 'Nematódeos',
-    title: ['Cilíndrico', 'com cavidade.'],
-    number: 'Pseudoceloma',
-    unit: 'Cutícula · boca e ânus',
-    label: 'Cavidade fluida',
-    action: 'Rever acelomado',
-    diagram: 'Corte transversal cilíndrico de nematódeo pseudocelomado à direita com cavidade fluida entre a musculatura mesodérmica externa e o intestino endodérmico.',
-    text: 'Nematódeos (lombriga, ancilóstomo, oxiúro) são cilíndricos, revestidos por cutícula e pseudocelomados: a cavidade fluida fica entre a mesoderme externa e o intestino endodérmico, atuando como esqueleto hidrostático.',
-    detail: 'Trazem o primeiro sistema digestório completo (boca e ânus) na escala evolutiva, permitindo digestão sequencial em sentido único — um marco cobrado com frequência junto às profilaxias de verminoses.',
-    anchor: [.77, .30],
-    paint: paintWormsPseudocoelomate,
-  },
-], true);
 
 // Microbiologia — Vírus (estrutura acelular/adsorção por gp120 e retrovírus RNA → DNA)
 const spikeDockTop: AtlasCurve = [[.95, .36], [.90, .42], [.86, .46], [.83, .49]];
@@ -2435,35 +2234,9 @@ export const tetrapodsBiology = anatomyChapter('embriologia', 'Cordados tetrápo
   },
 ], true);
 
-const prokaryoteArt = '/visual-assets/biology-atlas/micro-prokaryote-cutaway.webp';
 const fungiArt = '/visual-assets/biology-atlas/micro-fungi-mycelium.webp';
 const algaeArt = '/visual-assets/biology-atlas/micro-algae-diversity.webp';
 const lifeCycleArt = '/visual-assets/biology-atlas/biology-life-cycles.webp';
-
-export const prokaryotesBiology = anatomyChapter('embriologia', 'Procariotos', 'Célula sem núcleo', 'a bactéria em corte', [
-  {
-    art: prokaryoteArt, rail: 'Nucleoide', title: ['Sem núcleo,', 'com nucleoide'], number: '1 cromossomo',
-    unit: 'Circular, sem carioteca', label: 'Bactéria em corte', action: 'Ver a bipartição',
-    anchor: [.2, .5], diagram: 'A bactéria em corte se destaca: parede, membrana e o citoplasma com o nucleoide no centro e os ribossomos ao redor.',
-    text: 'Procariotos não têm núcleo nem organelas membranosas. O cromossomo circular fica condensado no nucleoide, solto no citoplasma; plasmídeos são anéis menores de DNA extra.',
-    detail: 'Por fora da membrana há a parede de peptidoglicano, e muitas bactérias têm flagelos e fímbrias. Os ribossomos são 70S, menores que os dos eucariontes.',
-    paint: frame => focusPieces(frame, ['cell', 'daughterA', 'daughterB'], ['cell']).layout,
-    predict: { question: 'Onde fica o DNA de uma bactéria?', options: ['No nucleoide, solto no citoplasma', 'Num núcleo com carioteca'], right: 0, why: 'Não há carioteca: o cromossomo circular ocupa uma região do citoplasma, o nucleoide.' },
-  },
-  {
-    art: prokaryoteArt, rail: 'Bipartição', title: ['Uma célula,', 'duas'], number: '~20 min',
-    unit: 'Por geração, em cultura ideal', label: 'Células-filhas', action: 'Rever a célula',
-    anchor: [.72, .5], diagram: 'As duas células-filhas, ainda encostadas, se afastam depois do septo.',
-    text: 'Na bipartição, a bactéria duplica o cromossomo, cresce e forma um septo no meio. Cada célula-filha leva uma cópia e é geneticamente idêntica à outra.',
-    detail: 'Sem meiose, a variabilidade vem de mutação e de três vias de troca de DNA: transformação, transdução por vírus e conjugação pelo pilus.',
-    paint: frame => drawAtlasPieces(frame, 'reset', amount => ({
-      cell: { opacity: 1 - .3 * stage(amount, 0, 1, 0, .3) },
-      daughterA: { dx: stage(amount, .07, 0, .1, .8), solid: true },
-      daughterB: { dx: stage(amount, -.07, 0, .1, .8), solid: true },
-    })).layout,
-    predict: { question: 'Por que uma cultura de bactérias cresce tão depressa?', options: ['Cada bipartição dobra a população', 'Cada célula libera muitos esporos'], right: 0, why: 'Uma célula vira duas a cada geração, e a população cresce em progressão geométrica.' },
-  },
-], true);
 
 const fungiSpores = piecesNamed(fungiArt, 'spore');
 const hyphaFlows: readonly AtlasCurve[] = [
@@ -2584,8 +2357,6 @@ export const lifeCyclesBiology = anatomyChapter('embriologia', 'Ciclos de vida',
 const bryoArt = '/visual-assets/biology-atlas/botany-bryo-pterido.webp';
 const seedPlantArt = '/visual-assets/biology-atlas/botany-gymno-angio.webp';
 const histologyArt = '/visual-assets/biology-atlas/botany-plant-histology.webp';
-const leafSectionArt = '/visual-assets/biology-atlas/botany-leaf-cross-section.webp';
-const xylemArt = '/visual-assets/biology-atlas/botany-xylem-cohesion.webp';
 const phloemArt = '/visual-assets/biology-atlas/botany-phloem-munch.webp';
 const hormoneArt = '/visual-assets/biology-atlas/botany-plant-hormones.webp';
 
@@ -2701,88 +2472,6 @@ export const plantHistologyBiology = anatomyChapter('embriologia', 'Histologia e
       return layout;
     },
     predict: { question: 'Para que lado o câmbio forma o xilema?', options: ['Para dentro', 'Para fora'], right: 0, why: 'Xilema para dentro, floema para fora: por isso o lenho ocupa quase todo o tronco.' },
-  },
-], true);
-
-const stomataIn: readonly AtlasCurve[] = [
-  [[.135, .92], [.135, .84], [.14, .74], [.16, .62]],
-  [[.49, .92], [.49, .84], [.5, .74], [.52, .62]],
-];
-const sunlight: readonly AtlasCurve[] = [.2, .4, .62].map(x => [[x, .0], [x, .1], [x, .2], [x, .32]] as const);
-const guardWater: readonly AtlasCurve[] = [
-  [[.79, .25], [.81, .24], [.83, .24], [.85, .25]],
-  [[.97, .25], [.95, .24], [.93, .24], [.91, .25]],
-];
-
-export const stemsLeavesBiology = anatomyChapter('embriologia', 'Morfofisiologia vegetal: caules e folhas', 'Folha', 'a folha em corte e os estômatos', [
-  {
-    art: leafSectionArt, rail: 'Mesofilo', title: ['Luz em', 'cima'], number: 'Paliçádico',
-    unit: 'Cloroplastos voltados à luz', label: 'Folha em corte', action: 'Ver os estômatos',
-    anchor: [.3, .32], diagram: 'A luz entra por cima, no paliçádico. O CO₂ entra pelos estômatos de baixo e se espalha pelos espaços do lacunoso.',
-    text: 'O limbo é fino e largo para captar luz. Embaixo da epiderme superior, o parênquima paliçádico concentra cloroplastos; o lacunoso, com espaços de ar, distribui o CO₂.',
-    detail: 'A nervura central leva xilema para cima e floema para baixo. A cutícula reduz a perda de água, e os estômatos ficam mais na face inferior.',
-    paint: frame => {
-      const { layout } = focusPieces(frame, ['leaf', 'open', 'closed'], ['leaf']);
-      flows(frame, sunlight, sugarOf(frame));
-      flows(frame, stomataIn, waterOf(frame));
-      return layout;
-    },
-    predict: { question: 'Por que o paliçádico fica logo abaixo da epiderme superior?', options: ['É onde chega mais luz', 'É onde entra o CO₂'], right: 0, why: 'A luz vem de cima; o CO₂ entra pelos estômatos da face inferior.' },
-  },
-  {
-    art: leafSectionArt, rail: 'Estômatos', title: ['Abre com', 'turgor'], number: 'K⁺ e água',
-    unit: 'Células-guarda túrgidas', label: 'Estômato aberto e fechado', action: 'Rever a folha',
-    anchor: [.88, .5], diagram: 'A água entra nas células-guarda do estômato de cima, que fica aberto. O de baixo, murcho, fica fechado.',
-    text: 'As células-guarda acumulam potássio, a água entra por osmose e elas incham. Como a parede voltada ao ostíolo é mais grossa, elas se curvam e o poro abre.',
-    detail: 'Luz e pouco CO₂ abrem o estômato; falta de água e ácido abscísico o fecham. Abrir para o CO₂ sempre custa água.',
-    paint: frame => {
-      const { layout } = focusPieces(frame, ['leaf', 'open', 'closed'], ['open', 'closed']);
-      flows(frame, guardWater, waterOf(frame));
-      return layout;
-    },
-    predict: { question: 'O que faz as células-guarda incharem?', options: ['Água que entra depois do potássio', 'Gás carbônico que entra no poro'], right: 0, why: 'O potássio entra ativamente e a água segue por osmose, deixando as células túrgidas.' },
-  },
-], true);
-
-const VESSEL_X = [.497, .567, .613];
-const vesselWater: readonly AtlasCurve[] = VESSEL_X.map(x => [[x, .93], [x, .65], [x, .38], [x, .1]] as const);
-const transpiration: readonly AtlasCurve[] = [
-  [[.89, .63], [.88, .55], [.86, .48], [.84, .42]],
-  [[.95, .68], [.96, .6], [.97, .52], [.99, .46]],
-];
-const ROOT_CENTER: AtlasPoint = [.272, .5];
-const rootUptake: readonly AtlasCurve[] = [0, 1, 2, 3, 4].map(index => {
-  const angle = index * Math.PI * 2 / 5 + .4;
-  const at = (r: number): AtlasPoint => [ROOT_CENTER[0] + Math.cos(angle) * r * .11, ROOT_CENTER[1] + Math.sin(angle) * r * .32];
-  return [at(1), at(.75), at(.5), at(.25)];
-});
-
-export const transpirationBiology = anatomyChapter('embriologia', 'Traqueófitas: transpiração e reposição rápida de água', 'Tensão-coesão', 'a raiz, os vasos e a folha', [
-  {
-    art: xylemArt, rail: 'Xilema', title: ['A folha', 'puxa a água'], number: 'Coesão',
-    unit: 'Pontes de hidrogênio na coluna', label: 'Vasos e folha', action: 'Ver a raiz',
-    anchor: [.56, .5], diagram: 'O vapor sai pelos estômatos e a coluna de água sobe pelos três vasos, puxada de cima.',
-    text: 'A transpiração nas folhas cria uma tensão no topo da coluna de água. Como as moléculas se mantêm unidas por coesão, a coluna inteira sobe pelo xilema.',
-    detail: 'Os elementos de vaso são células mortas, ocas, com espessamento de lignina em anel ou espiral, que resiste ao colapso sob tensão. A planta não gasta ATP nesse transporte.',
-    paint: frame => {
-      const { layout } = focusPieces(frame, ['root', 'vessels', 'leaf'], ['vessels', 'leaf']);
-      flows(frame, [...vesselWater, ...transpiration], waterOf(frame));
-      return layout;
-    },
-    predict: { question: 'O que move a seiva bruta numa árvore alta?', options: ['A tensão criada pela transpiração', 'O bombeamento ativo das células do vaso'], right: 0, why: 'Os vasos são células mortas; a força vem da evaporação nas folhas, transmitida pela coesão.' },
-  },
-  {
-    art: xylemArt, rail: 'Raiz', title: ['Água entra', 'pela raiz'], number: 'Endoderme',
-    unit: 'Estrias de Caspary', label: 'Raiz em corte', action: 'Rever os vasos',
-    anchor: [.272, .5], diagram: 'A água entra pelos pelos absorventes e atravessa o córtex até o cilindro central.',
-    text: 'Os pelos absorventes aumentam a superfície de entrada. A água cruza o córtex até a endoderme, cujas estrias de Caspary obrigam tudo a passar pelas células.',
-    detail: 'Essa passagem obrigatória deixa a raiz escolher os íons. Com pouca transpiração, a pressão radicular empurra a coluna e causa a gutação.',
-    paint: frame => {
-      const { layout } = focusPieces(frame, ['root', 'vessels', 'leaf'], ['root']);
-      flows(frame, rootUptake, waterOf(frame));
-      return layout;
-    },
-    predict: { question: 'Para que servem as estrias de Caspary?', options: ['Obrigar a água a passar pelas células', 'Armazenar amido'], right: 0, why: 'Elas bloqueiam o caminho entre as paredes, e a raiz controla o que entra no cilindro central.' },
   },
 ], true);
 

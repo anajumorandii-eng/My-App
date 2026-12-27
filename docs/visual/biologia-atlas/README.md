@@ -196,6 +196,19 @@ escritas em `scripts/blender/`, e o relevo é a distância medida na escultura.
 
 Capturas em 834 px no claro e 390 px no escuro: [lote 14](lote14-esculturas.jpg).
 
+## Lote 15: divisão celular, bactérias, vermes, folha e vasos
+
+| Capítulo | Esculturas | O que se vê |
+| --- | --- | --- |
+| Divisão celular | `mitose-anafase`, `meiose-pares`, `meiose-separa` | Cromátides e homólogos se separam na tela. A meiose I ganhou o pareamento, com o quiasma, antes da separação. |
+| Procariotos | `bacteria`, `bacteria-divisao` | Cápsula, parede e membrana em degraus; nucleoide, plasmídeos e o septo da bipartição. |
+| Platelmintos e nematódeos | `verme-chato`, `verme-cilindrico` | Corpo maciço ao lado do corpo com cavidade. |
+| Caules e folhas | `folha-corte`, `estomato-aberto`, `estomato-fechado` | As camadas da folha e o mesmo estômato nos dois estados. |
+| Transpiração | `xilema`, `raiz-corte` | Coluna de água dentro dos vasos e o caminho até o cilindro central. |
+
+Na enzima, o substrato agora desce até o sítio e os produtos saem dele. As seis
+pinturas anteriores e seus recortes foram removidos. [Lote 15](lote15-esculturas.jpg).
+
 ### Rótulos em todas as ilustrações
 
 `atlasLabels.ts` dá a cada ilustração do atlas os nomes das estruturas, com ponto, linha e

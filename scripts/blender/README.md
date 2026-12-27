@@ -24,6 +24,11 @@ Alguns arquivos fazem mais de uma peça, escolhida pelo argumento:
 | `coacervado.py` | `g` → coacervado; `v` → protocélula |
 | `reservas.py` | `glicogenio`, `celulose` ou `adiposo` |
 | `proteinas.py` | `cadeia`, `dobrada`, `hemoglobina` ou `colageno` |
+| `bacteria.py` | `x` → bactéria; `divisao` → bipartição |
+| `divisao.py` | `mitose`, `pares` ou `separa` (meiose I) |
+| `folha.py` | `corte` → folha; `aberto` ou `fechado` → estômato |
+| `vasos.py` | `xilema` ou `raiz` |
+| `vermes.py` | `chato` ou `cilindrico` |
 | `enzima.py` | `aberta`, `ajustada`, `produtos` ou `desnaturada` |
 
 - `kit.py`: materiais (tecido com veios e brilho úmido), corte, luz e câmera.
@@ -31,3 +36,6 @@ Alguns arquivos fazem mais de uma peça, escolhida pelo argumento:
   dela que sai o relevo, em vez da estimativa usada nas pinturas.
 - O enquadramento é medido na imagem. Ao mudar uma peça, confira na tela as
   etiquetas (`marks`) de `cellAtlasChapters.ts`: elas usam a posição na ilustração.
+- Peça que a tela move é criada dentro de `with grupo(G, 'nome'):` e entregue em
+  `rende(..., pecas=G)`. O Blender grava o fundo sem ela e cada peça sozinha, e
+  `publicar.py` anota as caixas em `atlasPieces.data.json`. Nada é recortado nem remendado.

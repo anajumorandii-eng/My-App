@@ -1,5 +1,6 @@
 import { anatomyChapter } from './anatomyChapters';
 import { atlasFlow, type AtlasCurve, type AtlasPoint } from './atlasArtwork';
+import { drawAtlasPieces, type PieceMoves } from './atlasPieces';
 import type { AnatomyFrame } from './AnatomyImmersion';
 
 /**
@@ -16,10 +17,12 @@ const TONES = {
   ouro: ['#ffd76a', '#8a5200'], agua: ['#9fe9ff', '#0f5a78'], coral: ['#ffab95', '#a3321c'], verde: ['#b4f0a8', '#2b6b2a'],
 } as const;
 
-/** Brilho no que a etapa comenta e o trajeto do que se move. `active` desliga o trajeto quando falta energia. */
-export function plate(glows: readonly Glow[], flows: readonly Flow[] = [], active: (value: number) => boolean = () => true) {
-  return ({ ctx, image, progress, still, dark, value }: AnatomyFrame) => {
-    ctx.drawImage(image, 0, 0, 1, 1);
+/** Brilho no que a etapa comenta e o trajeto do que se move. `active` desliga o trajeto quando falta energia; `moves` leva as peças soltas da escultura. */
+export function plate(glows: readonly Glow[], flows: readonly Flow[] = [], active: (value: number) => boolean = () => true, moves?: (amount: number) => PieceMoves) {
+  return (frame: AnatomyFrame) => {
+    const { ctx, image, progress, still, dark, value } = frame;
+    const layout = moves && drawAtlasPieces(frame, 'reset', moves).layout;
+    if (!moves) ctx.drawImage(image, 0, 0, 1, 1);
     const pulse = still ? .5 : .5 + .5 * Math.sin(progress * Math.PI * 2);
     const ratio = image.naturalHeight ? image.naturalWidth / image.naturalHeight : 1;
     for (const { at: [x, y], radius, tone } of glows) {
@@ -41,6 +44,7 @@ export function plate(glows: readonly Glow[], flows: readonly Flow[] = [], activ
     if (active(value)) for (const { path, tone, count = 2, delay = 0, reverse } of flows) {
       atlasFlow(ctx, path, (progress + delay) % 1, TONES[tone][dark ? 0 : 1], still ? 1 : count, still, reverse);
     }
+    return layout;
   };
 }
 
