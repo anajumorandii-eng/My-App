@@ -7,19 +7,6 @@
       "cell3": [0.67624, 0.78788, 0.14753, 0.11404]
     }
   },
-  "/visual-assets/biology-atlas/abo-agglutination.webp": {
-    "plate": "/visual-assets/biology-atlas/pieces/abo-agglutination/plate.webp",
-    "pieces": {
-      "top": [0.2675, 0.00525, 0.29333, 0.33054],
-      "left": [0.005, 0.35257, 0.26417, 0.30535],
-      "right": [0.56, 0.35152, 0.2675, 0.3022],
-      "bottom": [0.28917, 0.67366, 0.24333, 0.32109],
-      "abUpperLeft": [0.19667, 0.23715, 0.16, 0.20986],
-      "abUpperRight": [0.46917, 0.2361, 0.15833, 0.20672],
-      "abLowerLeft": [0.20083, 0.56768, 0.15917, 0.20986],
-      "abLowerRight": [0.46917, 0.56243, 0.15833, 0.20776]
-    }
-  },
   "/visual-assets/biology-atlas/biology-life-cycles.webp": {
     "plate": null,
     "pieces": {
@@ -83,22 +70,6 @@
       "seedB": [0.2375, 0.8075, 0.0725, 0.13],
       "flower": [0.32083, 0.0175, 0.33417, 0.9575],
       "apple": [0.695, 0.0275, 0.29, 0.9125]
-    }
-  },
-  "/visual-assets/biology-atlas/botany-phloem-munch.webp": {
-    "plate": "/visual-assets/biology-atlas/pieces/botany-phloem-munch/plate.webp",
-    "pieces": {
-      "leaf": [0.06, 0.015, 0.24833, 0.97],
-      "stem": [0.42917, 0.01, 0.1325, 0.9825],
-      "tuber": [0.71917, 0.01, 0.21083, 0.975]
-    }
-  },
-  "/visual-assets/biology-atlas/botany-plant-histology.webp": {
-    "plate": null,
-    "pieces": {
-      "shoot": [0.015, 0.01953, 0.32083, 0.94336],
-      "root": [0.35583, 0.01367, 0.21917, 0.95703],
-      "trunk": [0.59083, 0.01562, 0.3975, 0.95898]
     }
   },
   "/visual-assets/biology-atlas/botany-plant-hormones.webp": {
@@ -196,22 +167,6 @@
       "brownCoat": [0.33417, 0.015, 0.33417, 0.73],
       "paleCoat": [0.66417, 0.015, 0.335, 0.73],
       "pigments": [0.01667, 0.7775, 0.96417, 0.205]
-    }
-  },
-  "/visual-assets/biology-atlas/genetics-nondisjunction.webp": {
-    "plate": "/visual-assets/biology-atlas/pieces/genetics-nondisjunction/plate.webp",
-    "pieces": {
-      "extraChromosome": [0.13917, 0.38, 0.04667, 0.2225],
-      "sperm": [0.76833, 0.135, 0.22833, 0.7375],
-      "ovum": [0.44833, 0.0, 0.32417, 0.9825]
-    }
-  },
-  "/visual-assets/biology-atlas/genetics-point-frameshift.webp": {
-    "plate": "/visual-assets/biology-atlas/pieces/genetics-point-frameshift/plate.webp",
-    "pieces": {
-      "strand": [0.01417, 0.05868, 0.485, 0.15159],
-      "shiftedStrand": [0.01333, 0.29829, 0.4875, 0.15159],
-      "sickledCell": [0.79, 0.11736, 0.19583, 0.74328]
     }
   },
   "/visual-assets/biology-atlas/linkage-coupled.webp": {
@@ -475,6 +430,35 @@
       "medusa": [0.6575, 0.00489, 0.3425, 0.98289]
     }
   },
+  "/visual-assets/cell-atlas/abo-aglutinacao.webp": {
+    "plate": "/visual-assets/cell-atlas/pieces/abo-aglutinacao/plate.webp",
+    "pieces": {
+      "abLowerLeft": [0.2629, 0.59615, 0.16935, 0.19423],
+      "abLowerRight": [0.55968, 0.59423, 0.16613, 0.20096],
+      "abUpperLeft": [0.25403, 0.27404, 0.17258, 0.21058],
+      "abUpperRight": [0.55726, 0.27404, 0.17742, 0.20769],
+      "bottom": [0.33468, 0.68654, 0.31855, 0.28269],
+      "left": [0.03952, 0.36346, 0.32581, 0.32115],
+      "right": [0.62903, 0.36442, 0.32984, 0.32692],
+      "top": [0.32984, 0.02885, 0.33145, 0.36346]
+    }
+  },
+  "/visual-assets/cell-atlas/abo-antigenos.webp": {
+    "plate": "/visual-assets/cell-atlas/pieces/abo-antigenos/plate.webp",
+    "pieces": {
+      "a": [0.02823, 0.05192, 0.46532, 0.46058],
+      "ab": [0.04758, 0.55096, 0.44758, 0.39808],
+      "b": [0.51452, 0.05385, 0.45806, 0.47019],
+      "o": [0.52984, 0.57692, 0.4121, 0.35962]
+    }
+  },
+  "/visual-assets/cell-atlas/dna-troca.webp": {
+    "plate": "/visual-assets/cell-atlas/pieces/dna-troca/plate.webp",
+    "pieces": {
+      "antiga": [0.46894, 0.15581, 0.03258, 0.30349],
+      "nova": [0.46894, 0.47907, 0.03258, 0.2907]
+    }
+  },
   "/visual-assets/cell-atlas/enzima-aberta.webp": {
     "plate": "/visual-assets/cell-atlas/pieces/enzima-aberta/plate.webp",
     "pieces": {
@@ -487,6 +471,21 @@
     "pieces": {
       "coral": [0.275, 0.09434, 0.17759, 0.19151],
       "ouro": [0.58448, 0.03019, 0.18017, 0.2]
+    }
+  },
+  "/visual-assets/cell-atlas/gametas.webp": {
+    "plate": "/visual-assets/cell-atlas/pieces/gametas/plate.webp",
+    "pieces": {
+      "ovum": [0.02857, 0.1, 0.495, 0.79767],
+      "polares": [0.11929, 0.26744, 0.09286, 0.17093],
+      "sperm": [0.52143, 0.12093, 0.44929, 0.7314]
+    }
+  },
+  "/visual-assets/cell-atlas/hemacia-falciforme.webp": {
+    "plate": "/visual-assets/cell-atlas/pieces/hemacia-falciforme/plate.webp",
+    "pieces": {
+      "foice": [0.54254, 0.22683, 0.4291, 0.55854],
+      "normal": [0.0306, 0.21341, 0.39552, 0.55]
     }
   },
   "/visual-assets/cell-atlas/meiose-pares.webp": {
@@ -508,6 +507,21 @@
     "pieces": {
       "dir": [0.52615, 0.22708, 0.12, 0.51458],
       "esq": [0.32154, 0.22604, 0.11692, 0.50521]
+    }
+  },
+  "/visual-assets/cell-atlas/nao-disjuncao.webp": {
+    "plate": "/visual-assets/cell-atlas/pieces/nao-disjuncao/plate.webp",
+    "pieces": {
+      "dir": [0.58077, 0.18021, 0.10308, 0.35521],
+      "esq": [0.28769, 0.17708, 0.09538, 0.34896],
+      "par": [0.52615, 0.55312, 0.20692, 0.27187]
+    }
+  },
+  "/visual-assets/cell-atlas/quadro-leitura.webp": {
+    "plate": "/visual-assets/cell-atlas/pieces/quadro-leitura/plate.webp",
+    "pieces": {
+      "inserida": [0.32537, 0.55111, 0.04851, 0.16889],
+      "resto": [0.38433, 0.55111, 0.58657, 0.16889]
     }
   }
 }

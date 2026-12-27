@@ -6,7 +6,7 @@ const PAINTED = new Set<string>(painted);
  * Capítulos de Biologia abrem com a escultura da própria cena: ela já é a
  * ilustração do capítulo, e passá-la por aquarela apagaria a textura do tecido.
  */
-const SCULPTED: Readonly<Record<string, string>> = {
+export const SCULPTED: Readonly<Record<string, string>> = {
   'nucleo-celular': 'nucleo',
   'citoplasma-estrutura-e-componentes-i': 'celula',
   'citoplasma-estrutura-e-componentes-ii': 'lisossomo',
@@ -20,6 +20,12 @@ const SCULPTED: Readonly<Record<string, string>> = {
   'divisao-celular': 'mitose-anafase',
   'procariotos': 'bacteria',
   'arquitetura-corporal-dos-animais-e-o-filo-dos-platelmintos-e-dos-nematodeos': 'verme-cilindrico',
+  'mutacoes-genicas': 'hemacia-falciforme',
+  'mutacoes-cromossomicas-e-gametogenese': 'nao-disjuncao',
+  'alelos-multiplos-e-heranca-dos-grupos-sanguineos': 'abo-antigenos',
+  'histologia-e-morfologia-vegetal': 'tronco-aneis',
+  'fisiologia-vegetal-transporte-no-floema': 'floema-tubo',
+  'morfofisiologia-vegetal-caules-e-folhas': 'folha-corte',
   'traqueofitas-transpiracao-e-reposicao-rapida-de-agua': 'xilema',
 };
 

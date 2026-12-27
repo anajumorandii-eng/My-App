@@ -2,7 +2,6 @@ import { fireEvent, render, screen, within } from '@testing-library/react';
 import { describe, expect, it } from 'vitest';
 import { AnatomyImmersion } from './AnatomyImmersion';
 import {
-  aboBloodGroupsBiology,
   brazilianBiomesBiology,
   arachnidsBiology,
   echinodermsBiology,
@@ -13,17 +12,13 @@ import {
   lifeCyclesBiology,
   bryophytesPteridophytesBiology,
   seedPlantsBiology,
-  plantHistologyBiology,
-  phloemBiology,
   plantHormonesBiology,
   phylogeneticSystematicsBiology,
   poriferaCnidariaBiology,
   molluscaBiology,
   annelidaBiology,
   arthropodsBiology,
-  nondisjunctionBiology,
   epistasisBiology,
-  geneMutationBiology,
   historicalEvolutionBiology,
   evolutionaryMechanismsBiology,
   airPollutionBiology,
@@ -47,6 +42,8 @@ import {
   virusBiology,
   waterCyclePollutionBiology,
 } from './biologyAtlasChapters';
+import { aboBloodGroupsBiology, geneMutationBiology, nondisjunctionBiology } from './heredityAtlasChapters';
+import { phloemBiology, plantHistologyBiology } from './tissueAtlasChapters';
 import {
   bloodSugarAnatomy,
   endocrineAxisAnatomy,
@@ -336,9 +333,9 @@ describe('atlas de Ecologia do lote 8', () => {
 
 describe('atlas de Genética e Evolução do lote 9', () => {
   it.each([
-    ['summary-biologia-mutacoes-cromossomicas-e-gametogenese', nondisjunctionBiology, 'Cromossomos na meiose', 'Comparar os gametas', 'Produtos da gametogênese'],
+    ['summary-biologia-mutacoes-cromossomicas-e-gametogenese', nondisjunctionBiology, 'Par que ficou junto', 'Comparar os gametas', 'Gameta feminino'],
     ['summary-biologia-segunda-lei-de-mendel-e-interacao-genica', epistasisBiology, 'Pelagens dos labradores', 'Ver o gradiente', 'Amostras de pigmentação'],
-    ['summary-biologia-mutacoes-genicas', geneMutationBiology, 'Sequência e hemácias', 'Ver o quadro de leitura', 'Agrupamento em códons'],
+    ['summary-biologia-mutacoes-genicas', geneMutationBiology, 'Par novo', 'Ver o efeito na hemácia', 'Fibras de hemoglobina S'],
     ['summary-biologia-evolucao-biologica-construcao-historica', historicalEvolutionBiology, 'Mariposas claras e escuras', 'Ver a seleção', 'Contraste com a casca'],
     ['summary-biologia-mecanismos-da-evolucao-biologica', evolutionaryMechanismsBiology, 'Grupos de peixes', 'Ver o isolamento', 'Trechos de água separados'],
   ] as const)('registra e abre as duas etapas de %s', (id, chapter, first, action, second) => {
@@ -400,8 +397,8 @@ describe('atlas de Botânica do lote 13', () => {
   it.each([
     ['summary-biologia-plantas-terrestres-i-briofitas-e-pteridofitas', bryophytesPteridophytesBiology, 'Musgo e cápsula', 'Ver a samambaia', 'Samambaia e protalo'],
     ['summary-biologia-plantas-terrestres-ii-gimnospermas-e-angiospermas', seedPlantsBiology, 'Pinha e sementes', 'Ver a flor', 'Flor e fruto'],
-    ['summary-biologia-histologia-e-morfologia-vegetal', plantHistologyBiology, 'Ápice do caule e da raiz', 'Ver o caule em corte', 'Caule em corte'],
-    ['summary-biologia-fisiologia-vegetal-transporte-no-floema', phloemBiology, 'Folha-fonte', 'Ver o dreno', 'Caule anelado e raiz'],
+    ['summary-biologia-histologia-e-morfologia-vegetal', plantHistologyBiology, 'Meristema apical', 'Ver o tronco em corte', 'Câmbio vascular'],
+    ['summary-biologia-fisiologia-vegetal-transporte-no-floema', phloemBiology, 'Tubo crivado', 'Ver o anel de Malpighi', 'Inchaço acima do anel'],
     ['summary-biologia-fisiologia-vegetal-hormonios-vegetais', plantHormonesBiology, 'Plântula curvada', 'Ver o amadurecimento', 'Frutos e estômato'],
   ] as const)('registra e abre as duas etapas de %s', (id, chapter, first, action, second) => {
     expect(immersiveSceneFor(id)).not.toBeNull();
