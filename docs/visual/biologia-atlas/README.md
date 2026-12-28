@@ -215,6 +215,36 @@ pinturas anteriores e seus recortes foram removidos. [Lote 15](lote15-esculturas
 
 As seis pinturas anteriores e seus recortes foram removidos. [Lote 16](lote16-esculturas.jpg).
 
+## Lote 17: ácidos nucleicos e genética
+
+| Capítulo | Esculturas | O que se vê |
+| --- | --- | --- |
+| Ácidos nucleicos | `dna-replica`, `rna-transcreve` | A helicase abre a fita e as polimerases montam as novas, uma contínua e outra em fragmentos; o RNA sai da bolha com uracila. |
+| Primeira lei de Mendel | `ervilha-cruza`, `ervilha-f2` | O pólen passa de uma flor à outra; três roxas e uma branca na F2. |
+| Segunda lei de Mendel | `pares-livres`, `ervilha-vagens` | As duas orientações dos pares na meiose I e as quatro classes 9:3:3:1. |
+| Ligação gênica | `genes-ligados`, `genes-permutados` | Alelos vizinhos no mesmo cromossomo e as pontas trocadas. |
+| Herança sexual | `par-xy`, `heranca-x` | O tamanho do Y ao lado do X e o alelo passando da mãe aos filhos. |
+| Interação gênica | `pelo-pigmento`, `pele-melanina` | O grão de pigmento dentro do pelo e a gradação da melanina na epiderme. |
+
+## Lote 18: vírus, protozoários e embriologia
+
+| Capítulo | Esculturas | O que se vê |
+| --- | --- | --- |
+| Vírus | `hiv-corte`, `transcriptase` | Envelope, matriz e capsídeo abertos; o RNA virando DNA dentro da enzima. |
+| Protozooses | `malaria-hemacias`, `chagas-coracao` | A hemácia do anel até romper e o ninho de amastigotas na fibra cardíaca. |
+| Embriologia animal | `blastula-corte`, `gastrula-corte`, `neurula-corte` | A cavidade, os três folhetos e o tubo neural, com a mesma cor por folheto. |
+
+Os lotes 17 e 18 removeram as pinturas e os recortes que substituem. Capturas:
+[claro, 834 px](lote17-esculturas.jpg) e [escuro, 390 px](lote17-noite.jpg).
+
+### Ordem e recorte das peças
+
+Cada peça é renderizada sozinha, e a tela as desenhava em ordem alfabética: o
+mesoderma da gástrula cobria o endoderma, que está na frente dele, e a ervilha
+cobria a borda da vagem. `publicar.py` agora compara com a cena inteira e grava
+no manifesto a ordem que a reproduz. O que o fundo cobre sai da peça pela
+distância à câmera, e não pela cor, porque a sombra morderia a própria peça.
+
 ### Rótulos em todas as ilustrações
 
 `atlasLabels.ts` dá a cada ilustração do atlas os nomes das estruturas, com ponto, linha e

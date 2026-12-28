@@ -8,36 +8,6 @@ import type { AtlasMark } from './atlasMarks';
 const label = (text: string, atX: number, atY: number, toX: number, toY: number): AtlasMark => ({ text, at: [atX, atY], to: [toX, toY] });
 
 export const ATLAS_LABELS: Readonly<Record<string, readonly AtlasMark[]>> = {
-  '/visual-assets/biology-atlas/blastula.webp': [
-    label('Blastocele', .5, .5, .52, .03),
-    label('Blastoderme', .14, .72, .08, .97),
-  ],
-  '/visual-assets/biology-atlas/gastrula.webp': [
-    label('Ectoderme', .13, .42, .06, .04),
-    label('Mesoderme', .23, .78, .1, .97),
-    label('Arquêntero', .5, .5, .88, .04),
-    label('Endoderme', .72, .44, .92, .6),
-    label('Blastóporo', .5, .93, .72, .98),
-  ],
-  '/visual-assets/biology-atlas/dna-replication.webp': [
-    label('Fita-molde', .6, .74, .42, .96),
-    label('Forquilha', .5, .5, .42, .12),
-    label('Fita nova', .7, .22, .68, .02),
-  ],
-  '/visual-assets/biology-atlas/rna-transcription.webp': [
-    label('RNA-polimerase', .5, .06, .3, .02),
-    label('DNA', .16, .3, .1, .02),
-    label('RNA mensageiro', .18, .82, .46, .98),
-  ],
-  '/visual-assets/biology-atlas/mendel-cross.webp': [
-    label('Púrpura', .25, .15, .1, .02),
-    label('Branca', .75, .15, .92, .02),
-    label('F1', .5, .86, .16, .94),
-  ],
-  '/visual-assets/biology-atlas/mendel-f2.webp': [
-    label('Púrpura dominante', .24, .15, .5, .02),
-    label('Branca recessiva', .78, .62, .5, .98),
-  ],
   '/visual-assets/biology-atlas/nitrogen-soil.webp': [
     label('Nódulo', .57, .62, .88, .5),
     label('Raiz', .4, .72, .1, .97),
@@ -79,40 +49,6 @@ export const ATLAS_LABELS: Readonly<Record<string, readonly AtlasMark[]>> = {
     label('Água sem luz', .6, .45, .92, .06),
     label('Peixes sem O₂', .6, .74, .84, .97),
   ],
-  '/visual-assets/biology-atlas/mendel2-assortment.webp': [
-    label('Par 1', .36, .15, .1, .04),
-    label('Par 2', .37, .93, .12, .96),
-    label('Fibra do fuso', .85, .38, .92, .14),
-    label('Centrômero', .636, .287, .92, .04),
-  ],
-  '/visual-assets/biology-atlas/mendel2-dihybrid.webp': [
-    label('Amarela lisa', .08, .1, .22, .02),
-    label('Amarela rugosa', .36, .38, .2, .5),
-    label('Verde lisa', .64, .63, .8, .5),
-    label('Verde rugosa', .91, .89, .76, .97),
-  ],
-  '/visual-assets/biology-atlas/sex-linked-xy.webp': [
-    label('Centrômero', .18, .4, .5, .4),
-    label('Gene só no X', .28, .71, .56, .71),
-    label('Cromossomo Y', .86, .3, .84, .5),
-    label('Região comum', .86, .02, .56, .03),
-  ],
-  '/visual-assets/biology-atlas/sex-linked-inheritance.webp': [
-    label('Mãe portadora', .24, .22, .44, .03),
-    label('Alelo ligado ao X', .26, .33, .46, .48),
-    label('Filho afetado', .86, .8, .84, .56),
-    label('Filha portadora', .36, .8, .4, .97),
-  ],
-  '/visual-assets/biology-atlas/linkage-coupled.webp': [
-    label('Cromossomo', .31, .15, .12, .04),
-    label('Centrômero', .355, .365, .5, .2),
-    label('Genes próximos', .38, .7, .14, .84),
-  ],
-  '/visual-assets/biology-atlas/linkage-recombination.webp': [
-    label('Quiasma', .5, .54, .2, .54),
-    label('Trecho trocado', .37, .72, .12, .72),
-    label('Centrômero', .22, .27, .5, .14),
-  ],
   '/visual-assets/biology-atlas/biomagnification-tissue.webp': [
     label('Brânquias', .24, .55, .2, .04),
     label('Gordura', .48, .74, .4, .97),
@@ -148,24 +84,6 @@ export const ATLAS_LABELS: Readonly<Record<string, readonly AtlasMark[]>> = {
     label('Esgoto', .22, .57, .06, .34),
     label('Lençol rebaixado', .8, .66, .88, .9),
   ],
-  '/visual-assets/biology-atlas/protozoa-malaria.webp': [
-    label('Fêmea de Anopheles', .22, .16, .52, .03),
-    label('Parasita na hemácia', .42, .77, .14, .92),
-    label('Merozoítos', .93, .64, .88, .34),
-    label('Hemácia rompida', .7, .82, .88, .96),
-  ],
-  '/visual-assets/biology-atlas/protozoa-chagas.webp': [
-    label('Barbeiro', .18, .36, .1, .74),
-    label('T. cruzi', .72, .53, .66, .1),
-    label('Flagelo', .9, .33, .92, .1),
-    label('Hemácia', .57, .55, .5, .97),
-  ],
-  '/visual-assets/biology-atlas/virus-retrovirus.webp': [
-    label('Espícula', .75, .1, .88, .03),
-    label('Envelope', .16, .62, .08, .95),
-    label('Capsídeo', .4, .48, .1, .1),
-    label('RNA', .57, .5, .92, .92),
-  ],
   '/visual-assets/biology-atlas/ecology-levels-web.webp': [
     label('Produtor', .2, .33, .06, .03),
     label('População', .72, .3, .92, .06),
@@ -192,12 +110,6 @@ export const ATLAS_LABELS: Readonly<Record<string, readonly AtlasMark[]>> = {
     label('Petróleo no solo', .37, .72, .22, .98),
     label('Lençol freático', .5, .86, .56, 1.02),
     label('Microrganismos', .86, .84, .9, 1),
-  ],
-  '/visual-assets/biology-atlas/genetics-epistasis.webp': [
-    label('Preto', .2, .3, .1, -.18),
-    label('Chocolate', .52, .3, .46, -.18),
-    label('Amarelo', .86, .3, .86, -.18),
-    label('Herança aditiva', .5, .9, .5, 1.2),
   ],
   '/visual-assets/biology-atlas/evolution-darwin-selection.webp': [
     label('Mariposa clara', .15, .49, .12, -.1),

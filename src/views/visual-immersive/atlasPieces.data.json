@@ -82,13 +82,6 @@
       "stoma": [0.75583, 0.17, 0.23667, 0.6625]
     }
   },
-  "/visual-assets/biology-atlas/dna-replication.webp": {
-    "plate": "/visual-assets/biology-atlas/pieces/dna-replication/plate.webp",
-    "pieces": {
-      "upper": [0.46833, 0.00513, 0.52833, 0.49551],
-      "lower": [0.46833, 0.49422, 0.50833, 0.50064]
-    }
-  },
   "/visual-assets/biology-atlas/ecology-air-pollution.webp": {
     "plate": "/visual-assets/biology-atlas/pieces/ecology-air-pollution/plate.webp",
     "pieces": {
@@ -158,39 +151,6 @@
     "pieces": {
       "firstFish": [0.02583, 0.0, 0.26667, 0.405],
       "secondFish": [0.68583, 0.0075, 0.2675, 0.4025]
-    }
-  },
-  "/visual-assets/biology-atlas/genetics-epistasis.webp": {
-    "plate": null,
-    "pieces": {
-      "darkCoat": [0.0, 0.015, 0.33833, 0.7275],
-      "brownCoat": [0.33417, 0.015, 0.33417, 0.73],
-      "paleCoat": [0.66417, 0.015, 0.335, 0.73],
-      "pigments": [0.01667, 0.7775, 0.96417, 0.205]
-    }
-  },
-  "/visual-assets/biology-atlas/linkage-coupled.webp": {
-    "plate": "/visual-assets/biology-atlas/pieces/linkage-coupled/plate.webp",
-    "pieces": {
-      "red": [0.25333, 0.00659, 0.18583, 0.98681],
-      "blue": [0.56167, 0.00659, 0.18583, 0.98681]
-    }
-  },
-  "/visual-assets/biology-atlas/mendel-cross.webp": {
-    "plate": null,
-    "pieces": {
-      "purple": [0.00417, 0.01542, 0.47167, 0.78173],
-      "white": [0.49667, 0.00474, 0.5, 0.77699],
-      "pod": [0.2, 0.77224, 0.67917, 0.22301]
-    }
-  },
-  "/visual-assets/biology-atlas/mendel2-assortment.webp": {
-    "plate": "/visual-assets/biology-atlas/pieces/mendel2-assortment/plate.webp",
-    "pieces": {
-      "red": [0.26, 0.00516, 0.20333, 0.59236],
-      "blue": [0.5375, 0.00516, 0.20667, 0.59236],
-      "green": [0.28167, 0.62848, 0.18083, 0.36636],
-      "brown": [0.54, 0.63055, 0.17917, 0.36429]
     }
   },
   "/visual-assets/biology-atlas/micro-algae-diversity.webp": {
@@ -266,47 +226,6 @@
       "nitrato18": [0.96167, 0.54348, 0.02333, 0.02899]
     }
   },
-  "/visual-assets/biology-atlas/protozoa-chagas.webp": {
-    "plate": "/visual-assets/biology-atlas/pieces/protozoa-chagas/plate.webp",
-    "pieces": {
-      "flagellateLeft": [0.21, 0.57235, 0.4625, 0.27322],
-      "flagellateRight": [0.67667, 0.26134, 0.2575, 0.47732]
-    }
-  },
-  "/visual-assets/biology-atlas/protozoa-malaria.webp": {
-    "plate": "/visual-assets/biology-atlas/pieces/protozoa-malaria/plate.webp",
-    "pieces": {
-      "merozoite1": [0.8525, 0.57637, 0.03083, 0.05909],
-      "merozoite2": [0.89833, 0.58417, 0.04, 0.08027],
-      "merozoite3": [0.94583, 0.61093, 0.04, 0.04571],
-      "merozoite4": [0.9, 0.66667, 0.05083, 0.0379],
-      "merozoite5": [0.94833, 0.68673, 0.04667, 0.04013]
-    }
-  },
-  "/visual-assets/biology-atlas/rna-transcription.webp": {
-    "plate": "/visual-assets/biology-atlas/pieces/rna-transcription/plate.webp",
-    "pieces": {
-      "tail": [0.1025, 0.53069, 0.2575, 0.46209]
-    }
-  },
-  "/visual-assets/biology-atlas/sex-linked-inheritance.webp": {
-    "plate": "/visual-assets/biology-atlas/pieces/sex-linked-inheritance/plate.webp",
-    "pieces": {
-      "spermX": [0.54, 0.01391, 0.165, 0.48673],
-      "spermY": [0.74333, 0.01391, 0.16583, 0.48673],
-      "child1": [0.00333, 0.62832, 0.23167, 0.34766],
-      "child2": [0.25, 0.62705, 0.23167, 0.35019],
-      "child3": [0.49583, 0.62832, 0.23167, 0.34766],
-      "child4": [0.73667, 0.59798, 0.26, 0.39697]
-    }
-  },
-  "/visual-assets/biology-atlas/sex-linked-xy.webp": {
-    "plate": null,
-    "pieces": {
-      "x": [0.00868, 0.00917, 0.33623, 0.98333],
-      "y": [0.7256, 0.00667, 0.26464, 0.44417]
-    }
-  },
   "/visual-assets/biology-atlas/succession-climax.webp": {
     "plate": "/visual-assets/biology-atlas/pieces/succession-climax/plate.webp",
     "pieces": {
@@ -336,13 +255,6 @@
       "moss1": [0.45583, 0.38923, 0.17417, 0.0874],
       "moss2": [0.46417, 0.22967, 0.2, 0.1311],
       "moss3": [0.79333, 0.33537, 0.055, 0.05183]
-    }
-  },
-  "/visual-assets/biology-atlas/virus-retrovirus.webp": {
-    "plate": "/visual-assets/biology-atlas/pieces/virus-retrovirus/plate.webp",
-    "pieces": {
-      "enzymeUpper": [0.52477, 0.37583, 0.06633, 0.06667],
-      "enzymeLower": [0.43829, 0.50833, 0.06969, 0.06583]
     }
   },
   "/visual-assets/biology-atlas/water-cycle-forest.webp": {
@@ -452,6 +364,20 @@
       "o": [0.52984, 0.57692, 0.4121, 0.35962]
     }
   },
+  "/visual-assets/cell-atlas/chagas-coracao.webp": {
+    "plate": "/visual-assets/cell-atlas/pieces/chagas-coracao/plate.webp",
+    "pieces": {
+      "ninho": [0.29462, 0.41279, 0.29538, 0.23256],
+      "soltos": [0.06, 0.0593, 0.91231, 0.88372]
+    }
+  },
+  "/visual-assets/cell-atlas/dna-replica.webp": {
+    "plate": "/visual-assets/cell-atlas/pieces/dna-replica/plate.webp",
+    "pieces": {
+      "continua": [0.4806, 0.08837, 0.48881, 0.34651],
+      "pedacos": [0.48358, 0.56512, 0.43507, 0.31628]
+    }
+  },
   "/visual-assets/cell-atlas/dna-troca.webp": {
     "plate": "/visual-assets/cell-atlas/pieces/dna-troca/plate.webp",
     "pieces": {
@@ -473,6 +399,32 @@
       "ouro": [0.58448, 0.03019, 0.18017, 0.2]
     }
   },
+  "/visual-assets/cell-atlas/ervilha-cruza.webp": {
+    "plate": "/visual-assets/cell-atlas/pieces/ervilha-cruza/plate.webp",
+    "pieces": {
+      "branca": [0.51048, 0.12889, 0.45968, 0.74556],
+      "polen": [0.29839, 0.41111, 0.36774, 0.13444],
+      "roxa": [0.02903, 0.13, 0.45161, 0.73667]
+    }
+  },
+  "/visual-assets/cell-atlas/ervilha-f2.webp": {
+    "plate": "/visual-assets/cell-atlas/pieces/ervilha-f2/plate.webp",
+    "pieces": {
+      "f0": [0.07364, 0.03455, 0.38455, 0.46],
+      "f1": [0.53273, 0.03091, 0.39364, 0.46545],
+      "f2": [0.08273, 0.51273, 0.37818, 0.45],
+      "f3": [0.52909, 0.51545, 0.38636, 0.45636]
+    }
+  },
+  "/visual-assets/cell-atlas/ervilha-vagens.webp": {
+    "plate": "/visual-assets/cell-atlas/pieces/ervilha-vagens/plate.webp",
+    "pieces": {
+      "al": [0.16466, 0.1213, 0.69483, 0.7713],
+      "ar": [0.35, 0.33611, 0.50259, 0.55556],
+      "vl": [0.52586, 0.54259, 0.32586, 0.3537],
+      "vr": [0.7069, 0.75185, 0.13879, 0.14167]
+    }
+  },
   "/visual-assets/cell-atlas/gametas.webp": {
     "plate": "/visual-assets/cell-atlas/pieces/gametas/plate.webp",
     "pieces": {
@@ -481,11 +433,52 @@
       "sperm": [0.52143, 0.12093, 0.44929, 0.7314]
     }
   },
+  "/visual-assets/cell-atlas/gastrula-corte.webp": {
+    "plate": "/visual-assets/cell-atlas/pieces/gastrula-corte/plate.webp",
+    "pieces": {
+      "mesoderme": [0.17404, 0.30288, 0.64519, 0.45769],
+      "endoderme": [0.28846, 0.25673, 0.41058, 0.67019]
+    }
+  },
+  "/visual-assets/cell-atlas/genes-ligados.webp": {
+    "plate": "/visual-assets/cell-atlas/pieces/genes-ligados/plate.webp",
+    "pieces": {
+      "materno": [0.166, 0.03051, 0.278, 0.93051],
+      "paterno": [0.548, 0.02881, 0.285, 0.94068]
+    }
+  },
+  "/visual-assets/cell-atlas/genes-permutados.webp": {
+    "plate": "/visual-assets/cell-atlas/pieces/genes-permutados/plate.webp",
+    "pieces": {
+      "ab1": [0.09746, 0.038, 0.12627, 0.91],
+      "ab2": [0.78983, 0.033, 0.11356, 0.937],
+      "rec1": [0.32627, 0.032, 0.11695, 0.923],
+      "rec2": [0.55424, 0.031, 0.12712, 0.931]
+    }
+  },
   "/visual-assets/cell-atlas/hemacia-falciforme.webp": {
     "plate": "/visual-assets/cell-atlas/pieces/hemacia-falciforme/plate.webp",
     "pieces": {
       "foice": [0.54254, 0.22683, 0.4291, 0.55854],
       "normal": [0.0306, 0.21341, 0.39552, 0.55]
+    }
+  },
+  "/visual-assets/cell-atlas/heranca-x.webp": {
+    "plate": "/visual-assets/cell-atlas/pieces/heranca-x/plate.webp",
+    "pieces": {
+      "f0": [0.03071, 0.57561, 0.21571, 0.36463],
+      "f1": [0.27, 0.57805, 0.21429, 0.36707],
+      "f2": [0.50857, 0.57805, 0.21786, 0.36707],
+      "f3": [0.74929, 0.57927, 0.22286, 0.36951]
+    }
+  },
+  "/visual-assets/cell-atlas/malaria-hemacias.webp": {
+    "plate": "/visual-assets/cell-atlas/pieces/malaria-hemacias/plate.webp",
+    "pieces": {
+      "anel": [0.03, 0.20667, 0.29143, 0.60667],
+      "cheia": [0.355, 0.23, 0.25071, 0.57833],
+      "rompe": [0.64857, 0.23667, 0.21857, 0.575],
+      "soltos": [0.73286, 0.18, 0.23714, 0.45667]
     }
   },
   "/visual-assets/cell-atlas/meiose-pares.webp": {
@@ -506,7 +499,7 @@
     "plate": "/visual-assets/cell-atlas/pieces/mitose-anafase/plate.webp",
     "pieces": {
       "dir": [0.52615, 0.22708, 0.12, 0.51458],
-      "esq": [0.32154, 0.22604, 0.11692, 0.50521]
+      "esq": [0.32154, 0.22604, 0.11615, 0.50521]
     }
   },
   "/visual-assets/cell-atlas/nao-disjuncao.webp": {
@@ -517,11 +510,64 @@
       "par": [0.52615, 0.55312, 0.20692, 0.27187]
     }
   },
+  "/visual-assets/cell-atlas/neurula-corte.webp": {
+    "plate": "/visual-assets/cell-atlas/pieces/neurula-corte/plate.webp",
+    "pieces": {
+      "intestino": [0.34273, 0.46471, 0.31, 0.36471],
+      "mesoderme": [0.13455, 0.21569, 0.72364, 0.59118],
+      "tubo": [0.37182, 0.12451, 0.25091, 0.27647]
+    }
+  },
+  "/visual-assets/cell-atlas/par-xy.webp": {
+    "plate": "/visual-assets/cell-atlas/pieces/par-xy/plate.webp",
+    "pieces": {
+      "x": [0.04556, 0.03036, 0.30889, 0.94018],
+      "y": [0.64667, 0.14554, 0.31, 0.43036]
+    }
+  },
+  "/visual-assets/cell-atlas/pares-livres.webp": {
+    "plate": "/visual-assets/cell-atlas/pieces/pares-livres/plate.webp",
+    "pieces": {
+      "dir": [0.275, 0.25263, 0.56929, 0.46053],
+      "esq": [0.14929, 0.25395, 0.56429, 0.45789]
+    }
+  },
+  "/visual-assets/cell-atlas/pele-melanina.webp": {
+    "plate": "/visual-assets/cell-atlas/pieces/pele-melanina/plate.webp",
+    "pieces": {
+      "p0": [0.03071, 0.09688, 0.20714, 0.76719],
+      "p1": [0.21643, 0.10156, 0.18643, 0.77187],
+      "p2": [0.40571, 0.10469, 0.17286, 0.77969],
+      "p3": [0.59214, 0.10938, 0.18071, 0.78594],
+      "p4": [0.76429, 0.1125, 0.20714, 0.79219]
+    }
+  },
+  "/visual-assets/cell-atlas/pelo-pigmento.webp": {
+    "plate": "/visual-assets/cell-atlas/pieces/pelo-pigmento/plate.webp",
+    "pieces": {
+      "amarelo": [0.71371, 0.02885, 0.15726, 0.89808],
+      "chocolate": [0.42419, 0.03077, 0.12742, 0.88173],
+      "preto": [0.14032, 0.03173, 0.12903, 0.86731]
+    }
+  },
   "/visual-assets/cell-atlas/quadro-leitura.webp": {
     "plate": "/visual-assets/cell-atlas/pieces/quadro-leitura/plate.webp",
     "pieces": {
       "inserida": [0.32537, 0.55111, 0.04851, 0.16889],
       "resto": [0.38433, 0.55111, 0.58657, 0.16889]
+    }
+  },
+  "/visual-assets/cell-atlas/rna-transcreve.webp": {
+    "plate": "/visual-assets/cell-atlas/pieces/rna-transcreve/plate.webp",
+    "pieces": {
+      "rna": [0.03134, 0.37, 0.62015, 0.47222]
+    }
+  },
+  "/visual-assets/cell-atlas/transcriptase.webp": {
+    "plate": "/visual-assets/cell-atlas/pieces/transcriptase/plate.webp",
+    "pieces": {
+      "enzima": [0.19773, 0.14028, 0.38106, 0.72083],
+      "dna": [0.34091, 0.5, 0.62273, 0.24306]
     }
   }
 }

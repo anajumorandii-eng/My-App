@@ -18,7 +18,6 @@ import {
   molluscaBiology,
   annelidaBiology,
   arthropodsBiology,
-  epistasisBiology,
   historicalEvolutionBiology,
   evolutionaryMechanismsBiology,
   airPollutionBiology,
@@ -29,20 +28,13 @@ import {
   biomagnificationBiology,
   carbonCycleBiology,
   ecologicalSuccessionBiology,
-  embryologyBiology,
   eutrophicationBiology,
-  geneticLinkageBiology,
-  mendelFirstLawBiology,
-  mendelSecondLawBiology,
   nitrogenCycleBiology,
-  nucleicAcidsBiology,
   photosynthesisBiology,
-  protozoaDiseasesBiology,
-  sexLinkedBiology,
-  virusBiology,
   waterCyclePollutionBiology,
 } from './biologyAtlasChapters';
-import { aboBloodGroupsBiology, geneMutationBiology, nondisjunctionBiology } from './heredityAtlasChapters';
+import { aboBloodGroupsBiology, epistasisBiology, geneMutationBiology, geneticLinkageBiology, mendelFirstLawBiology, mendelSecondLawBiology, nondisjunctionBiology, nucleicAcidsBiology, sexLinkedBiology } from './heredityAtlasChapters';
+import { embryologyBiology, protozoaDiseasesBiology, virusBiology } from './microAtlasChapters';
 import { phloemBiology, plantHistologyBiology } from './tissueAtlasChapters';
 import {
   bloodSugarAnatomy,
@@ -150,15 +142,17 @@ describe('visuais de anatomia humana', () => {
     expect(screen.getByRole('button', { name: /Inspecionar cóclea/i })).toBeInTheDocument();
   });
 
-  it('mostra blastocele na blástula e folhetos no blastóporo em Embriologia Animal', () => {
+  it('mostra blastocele, folhetos e tubo neural em Embriologia Animal', () => {
     expect(immersiveSceneFor('summary-biologia-embriologia-animal')).not.toBeNull();
     expect(hasAnatomyImmersion('summary-biologia-embriologia-animal')).toBe(false);
     render(<AnatomyImmersion chapter={embryologyBiology} />);
-    expect(screen.getByText('Camada única · clivagem')).toBeInTheDocument();
+    expect(screen.getByText('Cavidade cheia de líquido')).toBeInTheDocument();
     expect(screen.getByRole('button', { name: /Inspecionar blastocele/i })).toBeInTheDocument();
     fireEvent.click(screen.getByRole('button', { name: 'Ver gastrulação' }));
     expect(screen.getByText('3 folhetos')).toBeInTheDocument();
     expect(screen.getByRole('button', { name: /Inspecionar blastóporo/i })).toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: 'Ver o tubo neural' }));
+    expect(screen.getByRole('button', { name: /Inspecionar tubo neural/i })).toBeInTheDocument();
   });
 
   it('percorre replicação do DNA e transcrição em RNAm em Ácidos Nucleicos', () => {
@@ -175,7 +169,7 @@ describe('visuais de anatomia humana', () => {
     expect(immersiveSceneFor('summary-biologia-introducao-a-genetica')).not.toBeNull();
     render(<AnatomyImmersion chapter={mendelFirstLawBiology} />);
     expect(screen.getByText('100% Aa')).toBeInTheDocument();
-    expect(screen.getByRole('button', { name: /Inspecionar polinização cruzada/i })).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: /Inspecionar pólen levado à outra flor/i })).toBeInTheDocument();
     fireEvent.click(screen.getByRole('button', { name: 'Ver geração F2' }));
     expect(screen.getByText('3 : 1')).toBeInTheDocument();
     expect(screen.getByRole('button', { name: /Inspecionar fenótipo recessivo/i })).toBeInTheDocument();
@@ -239,27 +233,27 @@ describe('visuais de anatomia humana', () => {
     expect(screen.getByRole('button', { name: /Inspecionar par independente/i })).toBeInTheDocument();
     fireEvent.click(screen.getByRole('button', { name: 'Ver proporção 9:3:3:1' }));
     expect(screen.getByText('9 : 3 : 3 : 1')).toBeInTheDocument();
-    expect(screen.getByRole('button', { name: /Inspecionar duplo recessivo/i })).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: /Inspecionar verde e rugosa/i })).toBeInTheDocument();
   });
 
   it('distingue hemizigose no par XY e transmissão ligada ao X em Herança Sexual', () => {
     expect(immersiveSceneFor('summary-biologia-heranca-sexual')).not.toBeNull();
     render(<AnatomyImmersion chapter={sexLinkedBiology} />);
-    expect(screen.getByText('XY · hemizigoto')).toBeInTheDocument();
+    expect(screen.getByText('XY')).toBeInTheDocument();
     expect(screen.getByRole('button', { name: /Inspecionar região exclusiva do x/i })).toBeInTheDocument();
     fireEvent.click(screen.getByRole('button', { name: 'Ver transmissão' }));
-    expect(screen.getByText('50% dos filhos XY')).toBeInTheDocument();
-    expect(screen.getByRole('button', { name: /Inspecionar filho xy afetado/i })).toBeInTheDocument();
+    expect(screen.getByText('1 em 2')).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: /Inspecionar filho afetado/i })).toBeInTheDocument();
   });
 
   it('compara ligação sem permuta e crossing-over no quiasma em Ligação Gênica', () => {
     expect(immersiveSceneFor('summary-biologia-ligacao-genica')).not.toBeNull();
     render(<AnatomyImmersion chapter={geneticLinkageBiology} />);
     expect(screen.getByText('50% · 50%')).toBeInTheDocument();
-    expect(screen.getByRole('button', { name: /Inspecionar loci próximos/i })).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: /Inspecionar genes próximos/i })).toBeInTheDocument();
     fireEvent.click(screen.getByRole('button', { name: 'Ver crossing-over' }));
-    expect(screen.getByText('UR ≤ 50%')).toBeInTheDocument();
-    expect(screen.getByRole('button', { name: /Inspecionar quiasma/i })).toBeInTheDocument();
+    expect(screen.getByText('Até 50%')).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: /Inspecionar cromátides recombinantes/i })).toBeInTheDocument();
   });
 
   it('distingue bioacumulação no tecido e salto trófico em Biomagnificação', () => {
@@ -296,17 +290,17 @@ describe('visuais de anatomia humana', () => {
     expect(immersiveSceneFor('summary-biologia-protozoarios-e-protozooses')).not.toBeNull();
     render(<AnatomyImmersion chapter={protozoaDiseasesBiology} />);
     expect(screen.getByText('Plasmodium')).toBeInTheDocument();
-    expect(screen.getByRole('button', { name: /Inspecionar lise das hemácias/i })).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: /Inspecionar hemácia rompida/i })).toBeInTheDocument();
     fireEvent.click(screen.getByRole('button', { name: 'Ver Doença de Chagas' }));
     expect(screen.getByText('T. cruzi')).toBeInTheDocument();
-    expect(screen.getByRole('button', { name: /Inspecionar trypanosoma cruzi/i })).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: /Inspecionar ninho de amastigotas/i })).toBeInTheDocument();
   });
 
   it('separa adsorção por gp120 e transcrição reversa em Vírus', () => {
     expect(immersiveSceneFor('summary-biologia-virus')).not.toBeNull();
     render(<AnatomyImmersion chapter={virusBiology} />);
     expect(screen.getByText('Acelular')).toBeInTheDocument();
-    expect(screen.getByRole('button', { name: /Inspecionar espículas gp120/i })).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: /Inspecionar espícula/i })).toBeInTheDocument();
     fireEvent.click(screen.getByRole('button', { name: 'Ver transcriptase reversa' }));
     expect(screen.getByText('RNA → DNA')).toBeInTheDocument();
     expect(screen.getByRole('button', { name: /Inspecionar transcriptase reversa/i })).toBeInTheDocument();
@@ -334,7 +328,7 @@ describe('atlas de Ecologia do lote 8', () => {
 describe('atlas de Genética e Evolução do lote 9', () => {
   it.each([
     ['summary-biologia-mutacoes-cromossomicas-e-gametogenese', nondisjunctionBiology, 'Par que ficou junto', 'Comparar os gametas', 'Gameta feminino'],
-    ['summary-biologia-segunda-lei-de-mendel-e-interacao-genica', epistasisBiology, 'Pelagens dos labradores', 'Ver o gradiente', 'Amostras de pigmentação'],
+    ['summary-biologia-segunda-lei-de-mendel-e-interacao-genica', epistasisBiology, 'Grãos de pigmento', 'Ver a soma de genes', 'Melanina nas células'],
     ['summary-biologia-mutacoes-genicas', geneMutationBiology, 'Par novo', 'Ver o efeito na hemácia', 'Fibras de hemoglobina S'],
     ['summary-biologia-evolucao-biologica-construcao-historica', historicalEvolutionBiology, 'Mariposas claras e escuras', 'Ver a seleção', 'Contraste com a casca'],
     ['summary-biologia-mecanismos-da-evolucao-biologica', evolutionaryMechanismsBiology, 'Grupos de peixes', 'Ver o isolamento', 'Trechos de água separados'],

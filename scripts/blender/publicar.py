@@ -5,6 +5,7 @@ modelo que a estima da pintura. O formato é o de `public/visual-assets/RELEVO.m
 
 Uso: python3 scripts/blender/publicar.py <pasta-dos-renders> <pasta-do-atlas> nome [...]
 """
+import itertools
 import json
 import re
 import sys
@@ -27,6 +28,60 @@ def publica(origem, destino, nome):
         pecas(origem, destino, nome, arte.size, faixa)
 
 
+def sobrepoe(fundo, peca):
+    alfa = peca[..., 3:]
+    return fundo * (1 - alfa) + peca[..., :3] * alfa
+
+
+def encaixa(arte, fundo, soltas, profundidade, profundidade_fundo):
+    """
+    Ordem e recorte que devolvem a cena inteira. Cada peça é renderizada sozinha,
+    então a de trás cobriria a da frente (o mesoderma sobre o endoderma da
+    gástrula) e a ervilha cobriria a borda da vagem. A cena inteira diz quem
+    está na frente: vence a ordem de menor diferença, e some da peça o que lá
+    aparece coberto.
+    """
+    def dados(imagem, tamanho=None):
+        return np.asarray(imagem.resize(tamanho, Image.LANCZOS) if tamanho else imagem).astype(np.float32) / 255
+
+    def distancia(caminho):
+        bruto = cv2.imread(str(caminho), cv2.IMREAD_UNCHANGED).astype(np.float32) / 65535
+        return bruto[..., 0], bruto[..., 3]
+
+    z, alfa = distancia(profundidade)
+    z_fundo, alfa_fundo = distancia(profundidade_fundo)
+
+    pequeno = (240, round(240 * arte.height / arte.width))
+    cinza = np.full((pequeno[1], pequeno[0], 3), .5, np.float32)
+    alvo, base = sobrepoe(cinza, dados(arte, pequeno)), sobrepoe(cinza, dados(fundo, pequeno))
+    minis = {n: dados(i, pequeno) for n, i in soltas.items()}
+
+    def erro(ordem):
+        cena = base
+        for n in ordem:
+            cena = sobrepoe(cena, minis[n])
+        return float((np.abs(cena - alvo).max(-1) > .18).mean())
+
+    ordem = list(soltas)
+    if len(ordem) <= 7:
+        melhor = min(itertools.permutations(ordem), key=erro)
+        if erro(melhor) < erro(ordem) - .0005:
+            ordem = list(melhor)
+
+    # Onde a cena inteira tem a mesma distância do fundo sem peças, é o fundo que
+    # aparece. Comparar cores ali não serve: a sombra morderia a própria peça.
+    na_frente = (alfa > .98) & (alfa_fundo > .98) & (np.abs(z - z_fundo) < .0015)
+    disco = cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (5, 5))
+    na_frente = cv2.morphologyEx(cv2.morphologyEx(na_frente.astype(np.uint8), cv2.MORPH_OPEN, disco), cv2.MORPH_CLOSE, disco)
+    fica = 1 - cv2.GaussianBlur(na_frente.astype(np.float32), (0, 0), .8)
+    prontas = {}
+    for n in ordem:
+        peca = np.asarray(soltas[n]).copy()
+        peca[..., 3] = (peca[..., 3] * fica).round().astype(np.uint8)
+        prontas[n] = Image.fromarray(peca, 'RGBA')
+    return prontas
+
+
 def pecas(origem, destino, nome, tamanho, faixa):
     """Fundo e peças soltas, já renderizados em separado, e a caixa de cada uma no manifesto."""
     pasta = Path(destino) / 'pieces' / nome
@@ -35,13 +90,12 @@ def pecas(origem, destino, nome, tamanho, faixa):
     relevo(f'{origem}/{nome}/plate-z.png', pasta / 'plate-depth.webp', tamanho, faixa)
     largura, altura = tamanho
     caixas = {}
-    for arquivo in sorted(Path(f'{origem}/{nome}').glob('*.png')):
-        if arquivo.stem.startswith('plate'):
-            continue
-        imagem = Image.open(arquivo).convert('RGBA')
+    soltas = {a.stem: Image.open(a).convert('RGBA') for a in sorted(Path(f'{origem}/{nome}').glob('*.png')) if not a.stem.startswith('plate')}
+    soltas = encaixa(Image.open(f'{origem}/{nome}.png').convert('RGBA'), Image.open(f'{origem}/{nome}/plate.png').convert('RGBA'), soltas, f'{origem}/{nome}-z.png', f'{origem}/{nome}/plate-z.png')
+    for peca, imagem in soltas.items():
         x0, y0, x1, y1 = imagem.getchannel('A').point(lambda a: 255 if a > 8 else 0).getbbox()
-        imagem.crop((x0, y0, x1, y1)).save(pasta / f'{arquivo.stem}.webp', quality=90, alpha_quality=100, method=6)
-        caixas[arquivo.stem] = [round(v, 5) for v in (x0 / largura, y0 / altura, (x1 - x0) / largura, (y1 - y0) / altura)]
+        imagem.crop((x0, y0, x1, y1)).save(pasta / f'{peca}.webp', quality=90, alpha_quality=100, method=6)
+        caixas[peca] = [round(v, 5) for v in (x0 / largura, y0 / altura, (x1 - x0) / largura, (y1 - y0) / altura)]
     dados = json.loads(MANIFESTO.read_text())
     base = '/' + str(Path(destino).resolve().relative_to(MANIFESTO.parents[3] / 'public'))
     dados[f'{base}/{nome}.webp'] = {'plate': f'{base}/pieces/{nome}/plate.webp', 'pieces': caixas}
