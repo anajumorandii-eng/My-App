@@ -1,0 +1,3187 @@
+[
+  {
+    "number": 1,
+    "topicId": "por_texto",
+    "subject": "Português",
+    "chapter": "Funções da Linguagem",
+    "title": "Metalinguagem numa tira de André Dahmer",
+    "concept": "Há metalinguagem quando a linguagem se volta para si mesma: o poema fala do poema, o filme mostra a filmagem, a tira comenta a própria tira. O código vira assunto.",
+    "steps": [
+      "O palestrante afirma algo no 1º quadro; no 3º, em resposta a uma pergunta, manda ler “o primeiro quadrinho”.",
+      "Perguntar a que mundo pertence a palavra “quadrinho”: ao da palestra ou ao da folha impressa?",
+      "Dentro da palestra não existem quadrinhos. Ao citá-los, a personagem demonstra saber que está numa história em quadrinhos.",
+      "O humor nasce dessa quebra: a resposta sai da ficção e aponta para a estrutura da tira. Além disso, a frase do 1º quadro ganha segundo sentido: destruir casamentos seria uma das “coisas boas”.",
+      "Alternativa E."
+    ],
+    "trap": "Intertextualidade exige outro texto. Aqui a tira cita a si mesma, e isso é metalinguagem.",
+    "retrieval": [
+      "O que diferencia metalinguagem de intertextualidade?",
+      "Que palavra da tira denuncia o recurso?"
+    ],
+    "transfer": "Exercício autoral: Um romance diz “leitor, volte duas páginas”. Que recurso é esse e qual o efeito?",
+    "criteria": [
+      "Identifica a metalinguagem.",
+      "Explica que o texto expõe a própria construção e quebra a ilusão da história."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "ao pleonasmo."
+      },
+      {
+        "id": "b",
+        "text": "à redundância."
+      },
+      {
+        "id": "c",
+        "text": "ao eufemismo."
+      },
+      {
+        "id": "d",
+        "text": "à intertextualidade."
+      },
+      {
+        "id": "e",
+        "text": "à metalinguagem."
+      }
+    ],
+    "pages": [
+      3
+    ],
+    "statement": "Examine a tira de André Dahmer.\n\n[Tira em três quadros, com o título “palestra sobre os novos tempos”. No 1º, um palestrante calvo diz ao microfone: “A bebida destrói casamentos.” No 2º, ouve-se a pergunta: “A bebida nunca faz coisas boas?” No 3º, o palestrante responde: “Leia o primeiro quadrinho.”]\n(Malvados, 2019.)\n\nContribui para o efeito de humor da tira o recurso",
+    "statementComplete": true
+  },
+  {
+    "number": 2,
+    "topicId": "por_lit_romantismo_realismo",
+    "subject": "Português",
+    "chapter": "Machado de Assis",
+    "title": "O narrador da crônica de 19 de maio de 1888",
+    "concept": "A ironia machadiana costuma entregar a palavra a um narrador que se elogia. O leitor o julga pela distância entre o que ele diz de si e o que ele conta que fez.",
+    "steps": [
+      "O narrador alforria Pancrácio dias antes da lei, dá um banquete, recebe aplausos e planeja candidatar-se a deputado.",
+      "Comparar o discurso público com o tratamento doméstico.",
+      "Em público, “a liberdade era um dom de Deus”. Em casa, salário mínimo, peteleco, pontapés, puxões de orelha e xingamentos.",
+      "A virtude proclamada não corresponde à conduta: ele finge generosidade para colher prestígio. Essa distância entre fala e ato define a hipocrisia.",
+      "Alternativa C."
+    ],
+    "trap": "“Altruísta” e “visionário” são a imagem que o narrador vende. Quem marca uma delas aceitou a voz dele sem perceber a ironia do autor.",
+    "retrieval": [
+      "Que ações desmentem o discurso do narrador?",
+      "Por que ele decide alforriar antes da lei?"
+    ],
+    "transfer": "Exercício autoral: Uma empresa anuncia “cuidamos de gente” e atrasa salários. Que relação com a crônica se pode estabelecer?",
+    "criteria": [
+      "Aponta a contradição entre discurso e prática.",
+      "Explica que o gesto público serve à imagem de quem o faz."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "altruísta."
+      },
+      {
+        "id": "b",
+        "text": "devoto."
+      },
+      {
+        "id": "c",
+        "text": "hipócrita."
+      },
+      {
+        "id": "d",
+        "text": "visionário."
+      },
+      {
+        "id": "e",
+        "text": "impulsivo."
+      }
+    ],
+    "pages": [
+      3
+    ],
+    "statement": "Para responder às questões de 02 a 05, leia a crônica de Machado de Assis, publicada em 19.05.1888.\n\nEu pertenço a uma família de profetas après coup¹, post facto², depois do gato morto, ou como melhor nome tenha em holandês. Por isso digo, e juro se necessário for, que toda a história desta lei de 13 de maio estava por mim prevista, tanto que na segunda-feira, antes mesmo dos debates, tratei de alforriar um molecote que tinha, pessoa dos seus dezoito anos, mais ou menos. Alforriá-lo era nada; entendi que, perdido por mil, perdido por mil e quinhentos, e dei um jantar.\n\nNeste jantar, a que os meus amigos deram o nome de banquete, em falta de outro melhor, reuni umas cinco pessoas, conquanto as notícias dissessem trinta e três (anos de Cristo), no intuito de lhe dar um aspecto simbólico.\n\nNo golpe do meio (coup du milieu³, mas eu prefiro falar a minha língua), levantei-me eu com a taça de champanha e declarei que, acompanhando as ideias pregadas por Cristo, há dezoito séculos, restituía a liberdade ao meu escravo Pancrácio; que entendia que a nação inteira devia acompanhar as mesmas ideias e imitar o meu exemplo; finalmente, que a liberdade era um dom de Deus, que os homens não podiam roubar sem pecado.\n\nPancrácio, que estava à espreita, entrou na sala, como um furacão, e veio a abraçar-me os pés. Um dos meus amigos (creio que é ainda meu sobrinho) pegou de outra taça, e pediu à ilustre assembleia que correspondesse ao ato que eu acabava de publicar, brindando ao primeiro dos cariocas. Ouvi cabisbaixo; fiz outro discurso agradecendo, e entreguei a carta ao molecote. Todos os lenços comovidos apanharam as lágrimas de admiração. Caí na cadeira e não vi mais nada. De noite, recebi muitos cartões. Creio que estão pintando o meu retrato, e suponho que a óleo.\n\nNo dia seguinte, chamei Pancrácio e disse-lhe com rara franqueza:\n\n— Tu és livre, podes ir para onde quiseres. Aqui tens casa amiga, já conhecida e tens mais um ordenado, um ordenado que…\n\n— Oh! meu senhô! fico.\n\n— … Um ordenado pequeno, mas que há de crescer. Tudo cresce neste mundo; tu cresceste imensamente. Quando nasceste, eras um pirralho deste tamanho; hoje estás mais alto que eu. Deixa ver; olha, és mais alto quatro dedos…\n\n— Artura não qué dizê nada, não, senhô…\n\n— Pequeno ordenado, repito, uns seis mil-réis; mas é de grão em grão que a galinha enche o seu papo. Tu vales muito mais que uma galinha.\n\n— Eu vaio um galo, sim, senhô.\n\n— Justamente. Pois seis mil-réis. No fim de um ano, se andares bem, conta com oito. Oito ou sete.\n\nPancrácio aceitou tudo; aceitou até um peteleco que lhe dei no dia seguinte, por me não escovar bem as botas; efeitos da liberdade. Mas eu expliquei-lhe que o peteleco, sendo um impulso natural, não podia anular o direito civil adquirido por um título que lhe dei. Ele continuava livre, eu de mau humor; eram dois estados naturais, quase divinos.\n\nTudo compreendeu o meu bom Pancrácio; daí para cá, tenho-lhe despedido alguns pontapés, um ou outro puxão de orelhas, e chamo-lhe besta quando lhe não chamo filho do diabo; coisas todas que ele recebe humildemente, e (Deus me perdoe!) creio que até alegre.\n\nO meu plano está feito; quero ser deputado, e, na circular que mandarei aos meus eleitores, direi que, antes, muito antes de abolição legal, já eu, em casa, na modéstia da família, libertava um escravo, ato que comoveu a toda a gente que dele teve notícia; que esse escravo tendo aprendido a ler, escrever e contar (simples suposição) é então professor de Filosofia no Rio das Cobras; que os homens puros, grandes e verdadeiramente políticos, não são os que obedecem à lei, mas os que se antecipam a ela, dizendo ao escravo: és livre, antes que o digam os poderes públicos, sempre retardatários, trôpegos e incapazes de restaurar a justiça na terra, para satisfação do céu.\n(Machado de Assis. Crônicas escolhidas, 2013.)\n\n¹ après coup: a posteriori.\n\n² post facto: após o fato.\n\n3 \u0007coup du milieu: bebida, às vezes acompanhada de brindes, que se tomava no meio de um banquete.\n\nO termo que melhor caracteriza o narrador da crônica é",
+    "statementComplete": true
+  },
+  {
+    "number": 3,
+    "topicId": "por_lit_romantismo_realismo",
+    "subject": "Português",
+    "chapter": "Machado de Assis",
+    "title": "Profeta do que já aconteceu",
+    "concept": "Profecia é, por definição, anúncio do futuro. Uma expressão que contradiz esse traço cria paradoxo e, em Machado, ironia.",
+    "steps": [
+      "O narrador diz pertencer a uma família de profetas “après coup, post facto, depois do gato morto”.",
+      "Usar as notas do texto: après coup = a posteriori; post facto = após o fato.",
+      "As três expressões dizem a mesma coisa, em registro culto e popular: depois de ocorrido.",
+      "Prever o que já ocorreu é lidar com fatos consumados. A brincadeira avisa logo de início que a tal “previsão” da Abolição merece desconfiança.",
+      "Alternativa D."
+    ],
+    "trap": "“Imaginários” confunde a falsidade da profecia com a natureza dos fatos. A Abolição ocorreu; falso é o mérito de tê-la previsto.",
+    "retrieval": [
+      "O que “après coup” significa no texto?",
+      "Por que a expressão é irônica?"
+    ],
+    "transfer": "Exercício autoral: Depois do jogo, um comentarista diz: “eu sabia que ia dar nisso”. Que nome a crônica daria a ele?",
+    "criteria": [
+      "Reconhece o “profeta” de fatos consumados.",
+      "Justifica que a previsão só aparece depois do resultado."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "enigmáticos."
+      },
+      {
+        "id": "b",
+        "text": "contestáveis."
+      },
+      {
+        "id": "c",
+        "text": "imaginários."
+      },
+      {
+        "id": "d",
+        "text": "consumados."
+      },
+      {
+        "id": "e",
+        "text": "cotidianos."
+      }
+    ],
+    "pages": [
+      3,
+      4
+    ],
+    "statement": "Para responder às questões de 02 a 05, leia a crônica de Machado de Assis, publicada em 19.05.1888.\n\nEu pertenço a uma família de profetas après coup¹, post facto², depois do gato morto, ou como melhor nome tenha em holandês. Por isso digo, e juro se necessário for, que toda a história desta lei de 13 de maio estava por mim prevista, tanto que na segunda-feira, antes mesmo dos debates, tratei de alforriar um molecote que tinha, pessoa dos seus dezoito anos, mais ou menos. Alforriá-lo era nada; entendi que, perdido por mil, perdido por mil e quinhentos, e dei um jantar.\n\nNeste jantar, a que os meus amigos deram o nome de banquete, em falta de outro melhor, reuni umas cinco pessoas, conquanto as notícias dissessem trinta e três (anos de Cristo), no intuito de lhe dar um aspecto simbólico.\n\nNo golpe do meio (coup du milieu³, mas eu prefiro falar a minha língua), levantei-me eu com a taça de champanha e declarei que, acompanhando as ideias pregadas por Cristo, há dezoito séculos, restituía a liberdade ao meu escravo Pancrácio; que entendia que a nação inteira devia acompanhar as mesmas ideias e imitar o meu exemplo; finalmente, que a liberdade era um dom de Deus, que os homens não podiam roubar sem pecado.\n\nPancrácio, que estava à espreita, entrou na sala, como um furacão, e veio a abraçar-me os pés. Um dos meus amigos (creio que é ainda meu sobrinho) pegou de outra taça, e pediu à ilustre assembleia que correspondesse ao ato que eu acabava de publicar, brindando ao primeiro dos cariocas. Ouvi cabisbaixo; fiz outro discurso agradecendo, e entreguei a carta ao molecote. Todos os lenços comovidos apanharam as lágrimas de admiração. Caí na cadeira e não vi mais nada. De noite, recebi muitos cartões. Creio que estão pintando o meu retrato, e suponho que a óleo.\n\nNo dia seguinte, chamei Pancrácio e disse-lhe com rara franqueza:\n\n— Tu és livre, podes ir para onde quiseres. Aqui tens casa amiga, já conhecida e tens mais um ordenado, um ordenado que…\n\n— Oh! meu senhô! fico.\n\n— … Um ordenado pequeno, mas que há de crescer. Tudo cresce neste mundo; tu cresceste imensamente. Quando nasceste, eras um pirralho deste tamanho; hoje estás mais alto que eu. Deixa ver; olha, és mais alto quatro dedos…\n\n— Artura não qué dizê nada, não, senhô…\n\n— Pequeno ordenado, repito, uns seis mil-réis; mas é de grão em grão que a galinha enche o seu papo. Tu vales muito mais que uma galinha.\n\n— Eu vaio um galo, sim, senhô.\n\n— Justamente. Pois seis mil-réis. No fim de um ano, se andares bem, conta com oito. Oito ou sete.\n\nPancrácio aceitou tudo; aceitou até um peteleco que lhe dei no dia seguinte, por me não escovar bem as botas; efeitos da liberdade. Mas eu expliquei-lhe que o peteleco, sendo um impulso natural, não podia anular o direito civil adquirido por um título que lhe dei. Ele continuava livre, eu de mau humor; eram dois estados naturais, quase divinos.\n\nTudo compreendeu o meu bom Pancrácio; daí para cá, tenho-lhe despedido alguns pontapés, um ou outro puxão de orelhas, e chamo-lhe besta quando lhe não chamo filho do diabo; coisas todas que ele recebe humildemente, e (Deus me perdoe!) creio que até alegre.\n\nO meu plano está feito; quero ser deputado, e, na circular que mandarei aos meus eleitores, direi que, antes, muito antes de abolição legal, já eu, em casa, na modéstia da família, libertava um escravo, ato que comoveu a toda a gente que dele teve notícia; que esse escravo tendo aprendido a ler, escrever e contar (simples suposição) é então professor de Filosofia no Rio das Cobras; que os homens puros, grandes e verdadeiramente políticos, não são os que obedecem à lei, mas os que se antecipam a ela, dizendo ao escravo: és livre, antes que o digam os poderes públicos, sempre retardatários, trôpegos e incapazes de restaurar a justiça na terra, para satisfação do céu.\n(Machado de Assis. Crônicas escolhidas, 2013.)\n\n¹ après coup: a posteriori.\n\n² post facto: após o fato.\n\n3 \u0007coup du milieu: bebida, às vezes acompanhada de brindes, que se tomava no meio de um banquete.\n\nO trecho “profetas après coup, post facto, depois do gato morto” (1º parágrafo) sugere que o narrador se considera um profeta de fatos ou eventos",
+    "statementComplete": true
+  },
+  {
+    "number": 4,
+    "topicId": "por_sintaxe",
+    "subject": "Português",
+    "chapter": "Orações Adverbiais",
+    "title": "Concessão e finalidade",
+    "concept": "“Conquanto” equivale a “embora”: introduz concessão, um fato contrário que não impede o principal. “No intuito de” equivale a “para”: introduz finalidade.",
+    "steps": [
+      "Duas orações destacadas: “conquanto as notícias dissessem trinta e três” e “no intuito de lhe dar um aspecto simbólico”.",
+      "Trocar cada conector por outro de sentido conhecido.",
+      "“Embora as notícias dissessem trinta e três” mantém o sentido; “para lhe dar um aspecto simbólico” também.",
+      "A primeira admite um dado contrário (eram cinco, noticiaram trinta e três); a segunda declara o objetivo. Concessão e finalidade, nessa ordem.",
+      "Alternativa D."
+    ],
+    "trap": "“Conquanto” parece “enquanto” ou “contanto que”, mas não indica tempo nem condição. O verbo no subjuntivo e a ideia contrariada confirmam a concessão.",
+    "retrieval": [
+      "Cite três conectores concessivos além de “embora”.",
+      "Como distinguir finalidade de consequência?"
+    ],
+    "transfer": "Exercício autoral: Reescreva “Saí cedo, conquanto chovesse, no intuito de chegar a tempo” com conectores mais comuns.",
+    "criteria": [
+      "Usa “embora/ainda que” na primeira relação.",
+      "Usa “para/a fim de” na segunda."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "condição e comparação."
+      },
+      {
+        "id": "b",
+        "text": "condição e finalidade."
+      },
+      {
+        "id": "c",
+        "text": "consequência e comparação."
+      },
+      {
+        "id": "d",
+        "text": "concessão e finalidade."
+      },
+      {
+        "id": "e",
+        "text": "concessão e consequência."
+      }
+    ],
+    "pages": [
+      3,
+      4
+    ],
+    "statement": "Para responder às questões de 02 a 05, leia a crônica de Machado de Assis, publicada em 19.05.1888.\n\nEu pertenço a uma família de profetas après coup¹, post facto², depois do gato morto, ou como melhor nome tenha em holandês. Por isso digo, e juro se necessário for, que toda a história desta lei de 13 de maio estava por mim prevista, tanto que na segunda-feira, antes mesmo dos debates, tratei de alforriar um molecote que tinha, pessoa dos seus dezoito anos, mais ou menos. Alforriá-lo era nada; entendi que, perdido por mil, perdido por mil e quinhentos, e dei um jantar.\n\nNeste jantar, a que os meus amigos deram o nome de banquete, em falta de outro melhor, reuni umas cinco pessoas, conquanto as notícias dissessem trinta e três (anos de Cristo), no intuito de lhe dar um aspecto simbólico.\n\nNo golpe do meio (coup du milieu³, mas eu prefiro falar a minha língua), levantei-me eu com a taça de champanha e declarei que, acompanhando as ideias pregadas por Cristo, há dezoito séculos, restituía a liberdade ao meu escravo Pancrácio; que entendia que a nação inteira devia acompanhar as mesmas ideias e imitar o meu exemplo; finalmente, que a liberdade era um dom de Deus, que os homens não podiam roubar sem pecado.\n\nPancrácio, que estava à espreita, entrou na sala, como um furacão, e veio a abraçar-me os pés. Um dos meus amigos (creio que é ainda meu sobrinho) pegou de outra taça, e pediu à ilustre assembleia que correspondesse ao ato que eu acabava de publicar, brindando ao primeiro dos cariocas. Ouvi cabisbaixo; fiz outro discurso agradecendo, e entreguei a carta ao molecote. Todos os lenços comovidos apanharam as lágrimas de admiração. Caí na cadeira e não vi mais nada. De noite, recebi muitos cartões. Creio que estão pintando o meu retrato, e suponho que a óleo.\n\nNo dia seguinte, chamei Pancrácio e disse-lhe com rara franqueza:\n\n— Tu és livre, podes ir para onde quiseres. Aqui tens casa amiga, já conhecida e tens mais um ordenado, um ordenado que…\n\n— Oh! meu senhô! fico.\n\n— … Um ordenado pequeno, mas que há de crescer. Tudo cresce neste mundo; tu cresceste imensamente. Quando nasceste, eras um pirralho deste tamanho; hoje estás mais alto que eu. Deixa ver; olha, és mais alto quatro dedos…\n\n— Artura não qué dizê nada, não, senhô…\n\n— Pequeno ordenado, repito, uns seis mil-réis; mas é de grão em grão que a galinha enche o seu papo. Tu vales muito mais que uma galinha.\n\n— Eu vaio um galo, sim, senhô.\n\n— Justamente. Pois seis mil-réis. No fim de um ano, se andares bem, conta com oito. Oito ou sete.\n\nPancrácio aceitou tudo; aceitou até um peteleco que lhe dei no dia seguinte, por me não escovar bem as botas; efeitos da liberdade. Mas eu expliquei-lhe que o peteleco, sendo um impulso natural, não podia anular o direito civil adquirido por um título que lhe dei. Ele continuava livre, eu de mau humor; eram dois estados naturais, quase divinos.\n\nTudo compreendeu o meu bom Pancrácio; daí para cá, tenho-lhe despedido alguns pontapés, um ou outro puxão de orelhas, e chamo-lhe besta quando lhe não chamo filho do diabo; coisas todas que ele recebe humildemente, e (Deus me perdoe!) creio que até alegre.\n\nO meu plano está feito; quero ser deputado, e, na circular que mandarei aos meus eleitores, direi que, antes, muito antes de abolição legal, já eu, em casa, na modéstia da família, libertava um escravo, ato que comoveu a toda a gente que dele teve notícia; que esse escravo tendo aprendido a ler, escrever e contar (simples suposição) é então professor de Filosofia no Rio das Cobras; que os homens puros, grandes e verdadeiramente políticos, não são os que obedecem à lei, mas os que se antecipam a ela, dizendo ao escravo: és livre, antes que o digam os poderes públicos, sempre retardatários, trôpegos e incapazes de restaurar a justiça na terra, para satisfação do céu.\n(Machado de Assis. Crônicas escolhidas, 2013.)\n\n¹ après coup: a posteriori.\n\n² post facto: após o fato.\n\n3 \u0007coup du milieu: bebida, às vezes acompanhada de brindes, que se tomava no meio de um banquete.\n\n“Neste jantar, a que os meus amigos deram o nome de banquete, em falta de outro melhor, reuni umas cinco pessoas, [conquanto as notícias dissessem trinta e três (anos de Cristo)], [no intuito de lhe dar um aspecto simbólico].” (2º parágrafo)\n\nNo contexto em que se inserem, as orações sublinhadas expressam, respectivamente, ideia de\n\n(No original, os trechos entre colchetes estão sublinhados.)",
+    "statementComplete": true
+  },
+  {
+    "number": 5,
+    "topicId": "por_sintaxe",
+    "subject": "Português",
+    "chapter": "Orações Coordenadas",
+    "title": "Elipse do verbo",
+    "concept": "Elipse é a omissão de um termo que o contexto permite recuperar. Quando o termo omitido já apareceu antes na frase, muitas gramáticas falam em zeugma, um tipo de elipse.",
+    "steps": [
+      "Procura-se a frase em que falta um verbo já mencionado.",
+      "Verificar, em cada oração, se há sujeito sem verbo expresso.",
+      "Em “Ele continuava livre, eu de mau humor”, o sujeito “eu” não tem verbo. Recupera-se: “eu [continuava] de mau humor”.",
+      "Nas demais, cada ação tem seu verbo escrito. A vírgula depois de “livre” separa as duas orações e a segunda depende do verbo da primeira.",
+      "Alternativa E."
+    ],
+    "trap": "Omitir o sujeito (“Ouvi cabisbaixo”) é elipse de pronome, não de verbo. O comando pede o verbo.",
+    "retrieval": [
+      "Que verbo está omitido na frase correta?",
+      "Que diferença há entre elipse e zeugma?"
+    ],
+    "transfer": "Exercício autoral: Em “Ela prefere cinema; o irmão, teatro”, que termo a vírgula substitui?",
+    "criteria": [
+      "Recupera o verbo “prefere”.",
+      "Explica que ele não se repete porque já foi dito."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "“Pancrácio, que estava à espreita, entrou na sala, como um furacão, e veio a abraçar-me os pés.” (4º parágrafo)"
+      },
+      {
+        "id": "b",
+        "text": "“Ouvi cabisbaixo; fiz outro discurso agradecendo, e entreguei a carta ao molecote.” (4º parágrafo)"
+      },
+      {
+        "id": "c",
+        "text": "“Quando nasceste, eras um pirralho deste tamanho; hoje estás mais alto que eu.” (8º parágrafo)"
+      },
+      {
+        "id": "d",
+        "text": "“Pancrácio aceitou tudo; aceitou até um peteleco que lhe dei no dia seguinte, por me não escovar bem as botas; efeitos da liberdade.” (13º parágrafo)"
+      },
+      {
+        "id": "e",
+        "text": "“Ele continuava livre, eu de mau humor; eram dois estados naturais, quase divinos.” (13º parágrafo)"
+      }
+    ],
+    "pages": [
+      3,
+      4
+    ],
+    "statement": "Para responder às questões de 02 a 05, leia a crônica de Machado de Assis, publicada em 19.05.1888.\n\nEu pertenço a uma família de profetas après coup¹, post facto², depois do gato morto, ou como melhor nome tenha em holandês. Por isso digo, e juro se necessário for, que toda a história desta lei de 13 de maio estava por mim prevista, tanto que na segunda-feira, antes mesmo dos debates, tratei de alforriar um molecote que tinha, pessoa dos seus dezoito anos, mais ou menos. Alforriá-lo era nada; entendi que, perdido por mil, perdido por mil e quinhentos, e dei um jantar.\n\nNeste jantar, a que os meus amigos deram o nome de banquete, em falta de outro melhor, reuni umas cinco pessoas, conquanto as notícias dissessem trinta e três (anos de Cristo), no intuito de lhe dar um aspecto simbólico.\n\nNo golpe do meio (coup du milieu³, mas eu prefiro falar a minha língua), levantei-me eu com a taça de champanha e declarei que, acompanhando as ideias pregadas por Cristo, há dezoito séculos, restituía a liberdade ao meu escravo Pancrácio; que entendia que a nação inteira devia acompanhar as mesmas ideias e imitar o meu exemplo; finalmente, que a liberdade era um dom de Deus, que os homens não podiam roubar sem pecado.\n\nPancrácio, que estava à espreita, entrou na sala, como um furacão, e veio a abraçar-me os pés. Um dos meus amigos (creio que é ainda meu sobrinho) pegou de outra taça, e pediu à ilustre assembleia que correspondesse ao ato que eu acabava de publicar, brindando ao primeiro dos cariocas. Ouvi cabisbaixo; fiz outro discurso agradecendo, e entreguei a carta ao molecote. Todos os lenços comovidos apanharam as lágrimas de admiração. Caí na cadeira e não vi mais nada. De noite, recebi muitos cartões. Creio que estão pintando o meu retrato, e suponho que a óleo.\n\nNo dia seguinte, chamei Pancrácio e disse-lhe com rara franqueza:\n\n— Tu és livre, podes ir para onde quiseres. Aqui tens casa amiga, já conhecida e tens mais um ordenado, um ordenado que…\n\n— Oh! meu senhô! fico.\n\n— … Um ordenado pequeno, mas que há de crescer. Tudo cresce neste mundo; tu cresceste imensamente. Quando nasceste, eras um pirralho deste tamanho; hoje estás mais alto que eu. Deixa ver; olha, és mais alto quatro dedos…\n\n— Artura não qué dizê nada, não, senhô…\n\n— Pequeno ordenado, repito, uns seis mil-réis; mas é de grão em grão que a galinha enche o seu papo. Tu vales muito mais que uma galinha.\n\n— Eu vaio um galo, sim, senhô.\n\n— Justamente. Pois seis mil-réis. No fim de um ano, se andares bem, conta com oito. Oito ou sete.\n\nPancrácio aceitou tudo; aceitou até um peteleco que lhe dei no dia seguinte, por me não escovar bem as botas; efeitos da liberdade. Mas eu expliquei-lhe que o peteleco, sendo um impulso natural, não podia anular o direito civil adquirido por um título que lhe dei. Ele continuava livre, eu de mau humor; eram dois estados naturais, quase divinos.\n\nTudo compreendeu o meu bom Pancrácio; daí para cá, tenho-lhe despedido alguns pontapés, um ou outro puxão de orelhas, e chamo-lhe besta quando lhe não chamo filho do diabo; coisas todas que ele recebe humildemente, e (Deus me perdoe!) creio que até alegre.\n\nO meu plano está feito; quero ser deputado, e, na circular que mandarei aos meus eleitores, direi que, antes, muito antes de abolição legal, já eu, em casa, na modéstia da família, libertava um escravo, ato que comoveu a toda a gente que dele teve notícia; que esse escravo tendo aprendido a ler, escrever e contar (simples suposição) é então professor de Filosofia no Rio das Cobras; que os homens puros, grandes e verdadeiramente políticos, não são os que obedecem à lei, mas os que se antecipam a ela, dizendo ao escravo: és livre, antes que o digam os poderes públicos, sempre retardatários, trôpegos e incapazes de restaurar a justiça na terra, para satisfação do céu.\n(Machado de Assis. Crônicas escolhidas, 2013.)\n\n¹ après coup: a posteriori.\n\n² post facto: após o fato.\n\n3 \u0007coup du milieu: bebida, às vezes acompanhada de brindes, que se tomava no meio de um banquete.\n\nPara evitar a repetição de um verbo já mencionado, o narrador recorre à elipse de um verbo na frase",
+    "statementComplete": true
+  },
+  {
+    "number": 6,
+    "topicId": "por_lit_modernismo",
+    "subject": "Português",
+    "chapter": "Carlos Drummond de Andrade",
+    "title": "A ausência incorporada",
+    "concept": "No poema lírico, o sentido costuma avançar por redefinição: uma palavra comum recebe outro valor. Convém marcar o antes e o depois dessa mudança.",
+    "steps": [
+      "Antes: ausência = falta, motivo de lástima. Hoje: “A ausência é um estar em mim”.",
+      "Localizar as palavras que indicam posse e interioridade.",
+      "“Estar em mim”, “aconchegada nos meus braços”, “assimilada”, “ninguém a rouba mais de mim” põem a ausência dentro do eu.",
+      "O que era vazio externo tornou-se presença interna, parte de quem fala. É o que diz a alternativa sobre a ausência incorporada como parte constitutiva do eu lírico.",
+      "Alternativa A."
+    ],
+    "trap": "Falta e ausência não caminham juntas: o poema as separa. Alternativas que transformam uma na outra desfazem essa oposição.",
+    "retrieval": [
+      "Que verso define a ausência?",
+      "O que muda entre “por muito tempo” e “hoje”?"
+    ],
+    "transfer": "Exercício autoral: Alguém escreve: “a saudade mora comigo e já me faz companhia”. Que semelhança há com o poema?",
+    "criteria": [
+      "Reconhece que um sentimento de perda vira presença interior.",
+      "Indica palavras que sustentam a leitura."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "a ausência, uma vez incorporada, torna-se parte constitutiva do eu lírico."
+      },
+      {
+        "id": "b",
+        "text": "a ausência, convertida em falta, passa a suprir uma carência do eu lírico."
+      },
+      {
+        "id": "c",
+        "text": "a falta e a ausência, convertidas em instâncias internas, aliviam a solidão do eu lírico."
+      },
+      {
+        "id": "d",
+        "text": "a falta e a ausência, uma vez personificadas, tornam-se companheiras do eu lírico."
+      },
+      {
+        "id": "e",
+        "text": "a falta, uma vez convertida em ausência, passa a ser verbalizada pelo eu lírico."
+      }
+    ],
+    "pages": [
+      4
+    ],
+    "statement": "Leia o poema “Ausência”, de Carlos Drummond de Andrade, para responder às questões de 06 a 08.\n\n[Poema curto, descrito aqui porque a obra é protegida. O eu lírico conta que por muito tempo confundiu ausência com falta e, “ignorante”, lastimava essa falta. Hoje, afirma: “Hoje não a lastimo.” Declara que não há falta na ausência e que “A ausência é um estar em mim.” Em seguida diz: “E sinto-a, branca, tão pegada, aconchegada nos meus braços”, a ponto de rir, dançar e inventar “exclamações alegres”. Conclui que essa “ausência assimilada, / ninguém a rouba mais de mim.”]\n(Corpo, 2015.)\n\nDepreende-se do poema que",
+    "statementComplete": true
+  },
+  {
+    "number": 7,
+    "topicId": "por_norma_culta",
+    "subject": "Português",
+    "chapter": "Pronomes",
+    "title": "Referentes do pronome “a”",
+    "concept": "O pronome oblíquo átono retoma um nome já dito. Para achar o referente, volte ao texto e teste a substituição, conferindo sentido, gênero e número.",
+    "steps": [
+      "Três ocorrências: “não a lastimo”, “sinto-a” e “ninguém a rouba”.",
+      "Recuperar o antecedente mais coerente de cada uma.",
+      "O verso anterior a “não a lastimo” diz que ele lastimava a falta. Já “sinto-a” vem depois de “A ausência é um estar em mim”. Em “ninguém a rouba”, o verso anterior traz “essa ausência assimilada”.",
+      "Os referentes são, na ordem, falta, ausência e ausência.",
+      "Alternativa D."
+    ],
+    "trap": "O título e o tema levam a responder “ausência” nas três. O primeiro pronome retoma o que era lastimado: a falta.",
+    "retrieval": [
+      "O que o eu lírico lastimava antes?",
+      "Que expressão antecede “ninguém a rouba mais”?"
+    ],
+    "transfer": "Exercício autoral: Em “Comprei a revista e li a matéria; ainda a releio”, a que se refere “a”? Como evitar a dúvida?",
+    "criteria": [
+      "Percebe que há dois antecedentes possíveis e indica o mais próximo.",
+      "Propõe repetir o nome para eliminar a ambiguidade."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "ausência, falta, ausência."
+      },
+      {
+        "id": "b",
+        "text": "ausência, ausência, falta."
+      },
+      {
+        "id": "c",
+        "text": "falta, falta, ausência."
+      },
+      {
+        "id": "d",
+        "text": "falta, ausência, ausência."
+      },
+      {
+        "id": "e",
+        "text": "falta, ausência, falta."
+      }
+    ],
+    "pages": [
+      4
+    ],
+    "statement": "Leia o poema “Ausência”, de Carlos Drummond de Andrade, para responder às questões de 06 a 08.\n\n[Poema curto, descrito aqui porque a obra é protegida. O eu lírico conta que por muito tempo confundiu ausência com falta e, “ignorante”, lastimava essa falta. Hoje, afirma: “Hoje não a lastimo.” Declara que não há falta na ausência e que “A ausência é um estar em mim.” Em seguida diz: “E sinto-a, branca, tão pegada, aconchegada nos meus braços”, a ponto de rir, dançar e inventar “exclamações alegres”. Conclui que essa “ausência assimilada, / ninguém a rouba mais de mim.”]\n(Corpo, 2015.)\n\nOs três pronomes “a” do poema referem-se, respectivamente, a",
+    "statementComplete": true
+  },
+  {
+    "number": 8,
+    "topicId": "por_norma_culta",
+    "subject": "Português",
+    "chapter": "Processos de Formação de Palavras",
+    "title": "Derivação imprópria: o infinitivo substantivado",
+    "concept": "Na derivação imprópria (ou conversão), a palavra troca de classe sem mudar de forma. O artigo é o sinal mais claro: ele substantiva o que o segue.",
+    "steps": [
+      "O texto de apoio define o processo; pede-se um verso que o exemplifique.",
+      "Procurar palavra de outra classe precedida de artigo.",
+      "Em “A ausência é um estar em mim”, “estar” é verbo no infinitivo, mas vem depois de “um” e funciona como substantivo, núcleo do predicativo.",
+      "A forma continua “estar”; só a classe mudou. Os outros versos mantêm as palavras nas classes de origem.",
+      "Alternativa B."
+    ],
+    "trap": "“Falta” e “ausência” são substantivos de origem. O artigo diante deles não muda classe nenhuma.",
+    "retrieval": [
+      "Que palavra indica a substantivação no verso?",
+      "Por que “alegres” não é exemplo?"
+    ],
+    "transfer": "Exercício autoral: Explique a derivação imprópria em “O não dela encerrou a conversa”.",
+    "criteria": [
+      "Diz que “não” passou de advérbio a substantivo.",
+      "Aponta o artigo “o” como marca."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "“Hoje não a lastimo.”"
+      },
+      {
+        "id": "b",
+        "text": "“A ausência é um estar em mim.”"
+      },
+      {
+        "id": "c",
+        "text": "“que rio e danço e invento exclamações alegres,”"
+      },
+      {
+        "id": "d",
+        "text": "“ninguém a rouba mais de mim.”"
+      },
+      {
+        "id": "e",
+        "text": "“Por muito tempo achei que a ausência é falta.”"
+      }
+    ],
+    "pages": [
+      4
+    ],
+    "statement": "Leia o poema “Ausência”, de Carlos Drummond de Andrade, para responder às questões de 06 a 08.\n\n[Poema curto, descrito aqui porque a obra é protegida. O eu lírico conta que por muito tempo confundiu ausência com falta e, “ignorante”, lastimava essa falta. Hoje, afirma: “Hoje não a lastimo.” Declara que não há falta na ausência e que “A ausência é um estar em mim.” Em seguida diz: “E sinto-a, branca, tão pegada, aconchegada nos meus braços”, a ponto de rir, dançar e inventar “exclamações alegres”. Conclui que essa “ausência assimilada, / ninguém a rouba mais de mim.”]\n(Corpo, 2015.)\n\nAs palavras podem mudar de classe gramatical sem sofrer modificação na forma. A este processo de enriquecimento vocabular pela mudança de classe das palavras dá-se o nome de “derivação imprópria”.\n(Celso Cunha. Gramática do português contemporâneo, 2013. Adaptado.)\n\nNo contexto do poema “Ausência”, observa-se um exemplo de derivação imprópria no verso",
+    "statementComplete": true
+  },
+  {
+    "number": 9,
+    "topicId": "por_lit_romantismo_realismo",
+    "subject": "Português",
+    "chapter": "A Estética Romântica: Prosa",
+    "title": "Roberto Schwarz sobre José de Alencar",
+    "concept": "José de Alencar construiu romances urbanos, indianistas, regionalistas e históricos, num projeto de dar feição brasileira à língua e à imaginação literária.",
+    "steps": [
+      "O crítico fala de “mocinhas”, “índios” e “florestas”, e de uma prosa “brasileirizante”.",
+      "Relacionar cada pista a um conjunto de obras.",
+      "Mocinhas: Senhora, Lucíola, Diva. Índios e florestas: O Guarani, Iracema, Ubirajara.",
+      "Só Alencar reúne as três imagens e é referência na defesa de um português brasileiro na prosa. Daí a continuidade com o Modernismo.",
+      "Alternativa C."
+    ],
+    "trap": "Aluísio Azevedo e Raul Pompeia são do fim do século e não fixaram o índio romântico. Manuel Antônio de Almeida retratou o Rio popular, sem indianismo.",
+    "retrieval": [
+      "Que obras de Alencar correspondem aos “índios” e às “florestas”?",
+      "Por que a prosa dele é chamada de brasileirizante?"
+    ],
+    "transfer": "Exercício autoral: Um crítico comenta “a virgem dos lábios de mel e os salões da Corte”. De que autor trata e que fases cita?",
+    "criteria": [
+      "Identifica Alencar.",
+      "Separa a fase indianista (Iracema) da urbana."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "Raul Pompeia."
+      },
+      {
+        "id": "b",
+        "text": "Manuel Antônio de Almeida."
+      },
+      {
+        "id": "c",
+        "text": "José de Alencar."
+      },
+      {
+        "id": "d",
+        "text": "Tomás Antônio Gonzaga."
+      },
+      {
+        "id": "e",
+        "text": "Aluísio Azevedo."
+      }
+    ],
+    "pages": [
+      5
+    ],
+    "statement": "Escritor refletido e cheio de recurso, a sua obra é uma das minas da literatura brasileira, até hoje, e embora não pareça, tem continuidades no Modernismo. Nossa iconografia imaginária, das mocinhas, dos índios, das florestas, deve aos seus livros muito da sua fixação social; de modo mais geral, para não encompridar a lista, a desenvoltura inventiva e brasileirizante da sua prosa ainda agora é capaz de inspirar.\n(Roberto Schwarz. Ao vencedor as batatas, 2000. Adaptado.)\n\nO comentário refere-se ao escritor",
+    "statementComplete": true
+  },
+  {
+    "number": 10,
+    "topicId": "por_texto",
+    "subject": "Português",
+    "chapter": "Modelos de Leitura e Distorções Interpretativas",
+    "title": "Autodeterminação em Pico della Mirandola",
+    "concept": "Num ensaio, é preciso separar a voz citada da voz do autor. A pergunta “de acordo com Pico” restringe a resposta ao que o texto atribui ao filósofo.",
+    "steps": [
+      "O ensaio atribui a Pico: “fomos criados livres e com o poder de escolher o que desejamos ser”; o homem é “autoconstruído”.",
+      "Descartar o que pertence a Bignotto, sobretudo o terceiro parágrafo.",
+      "Poder escolher o que se é e responder por sucessos e fracassos chama-se autodeterminação.",
+      "A alternativa sobre a capacidade de autodeterminação resume essa ideia. Barbárie e progresso são a avaliação do ensaísta sobre o século XX.",
+      "Alternativa A."
+    ],
+    "trap": "As alternativas sobre barbárie usam palavras do texto, mas tiradas do comentário de Bignotto, não do pensamento de Pico.",
+    "retrieval": [
+      "O que Pico entende por liberdade?",
+      "Em que parágrafo a voz do ensaísta domina?"
+    ],
+    "transfer": "Exercício autoral: Um texto diz: “Para Sartre, o homem se faz; mas o século mostrou os limites dessa ideia”. Que parte é de Sartre?",
+    "criteria": [
+      "Atribui a Sartre apenas a primeira oração.",
+      "Reconhece na segunda a avaliação do autor."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "a capacidade de autodeterminação caracteriza os homens."
+      },
+      {
+        "id": "b",
+        "text": "a ideia de livre-arbítrio acabou por se revelar ilusória."
+      },
+      {
+        "id": "c",
+        "text": "o convívio com a barbárie corrompeu a natureza humana."
+      },
+      {
+        "id": "d",
+        "text": "os homens acostumaram-se à condição de bestas."
+      },
+      {
+        "id": "e",
+        "text": "o progresso da humanidade passa invariavelmente pela barbárie."
+      }
+    ],
+    "pages": [
+      5
+    ],
+    "statement": "Leia o trecho do ensaio “As mutações do poder e os limites do humano”, de Newton Bignotto, para responder às questões de 10 a 12.\n\nA modernidade se construiu a partir do Renascimento à luz da famosa asserção do filósofo italiano Pico della Mirandola em seu Discurso sobre a dignidade do homem (1486), segundo o qual fomos criados livres e com o poder de escolher o que desejamos ser. Diferentemente dos outros seres, o homem pode constituir a própria face e transitar pelos caminhos mais elevados, ou degenerar até o nível inferior das bestas.\n\nPara Pico della Mirandola, o homem é um ser autoconstruído, e, por isso, não podemos atribuir a forças transcendentes nem os sucessos nem os fracassos. A liberdade para forjar sua própria natureza é um dom que implica riscos. Se com frequência preferimos olhar apenas para a força de uma vontade, que decidiu explorar o mundo com as ferramentas da razão, desde a era do Barroco sabemos que o real comporta um lado escuro, que não pode ser simplesmente esquecido. Ao lado do racionalismo triunfante, sempre houve um grito de alerta quanto às trevas que rondavam as sociedades modernas.\n\nO século XX viu essas trevas ocuparem o centro da cena mundial e enterrou para sempre a ideia de que o progresso da civilização iria nos livrar de nossas fraquezas e defeitos. O século da técnica e dos avanços espetaculares da ciência foi também o século dos massacres e do aparecimento da morte em escala industrial. Tudo se passa como se a partir de agora não pudéssemos mais esquecer da besta, que Pico della Mirandola via como uma das possibilidades de nossa natureza. O monstro, que rondava a razão, e que por tanto tempo pareceu poder ser por ela derrotado, aproveitou-se de muitas de suas conquistas para criar uma nova identidade, que nos obriga a conviver com a barbárie no seio mesmo de sociedades que tanto contribuíram para criar a imagem iluminada do Ocidente.\n(Adauto Novaes (org.). Mutações, 2008. Adaptado.)\n\nDe acordo com Pico della Mirandola,",
+    "statementComplete": true
+  },
+  {
+    "number": 11,
+    "topicId": "por_norma_culta",
+    "subject": "Português",
+    "chapter": "O Léxico em Contexto: Variadas Possibilidades Semânticas",
+    "title": "Sentido figurado do adjetivo",
+    "concept": "No sentido figurado, a palavra deixa seu significado básico e passa a valer por semelhança. Teste: tomada ao pé da letra, a expressão faz sentido no contexto?",
+    "steps": [
+      "Cinco expressões com substantivo e qualificador.",
+      "Ler cada qualificador literalmente.",
+      "“Lado escuro” do real não é um lugar sem luz: é a dimensão de violência e irracionalidade, reforçada por “trevas”.",
+      "“Modernas”, “industrial”, “famosa” e “transcendentes” conservam o sentido próprio. Só “escuro” é metafórico.",
+      "Alternativa B."
+    ],
+    "trap": "“Escala industrial” impressiona pelo tema, mas “industrial” é literal: morte organizada com meios da indústria.",
+    "retrieval": [
+      "A que “escuro” se refere no ensaio?",
+      "Que outra palavra do parágrafo pertence ao mesmo campo de imagens?"
+    ],
+    "transfer": "Exercício autoral: Em “resposta fria” e “água fria”, onde “fria” é figurado?",
+    "criteria": [
+      "Aponta “resposta fria”.",
+      "Explica que ali significa falta de afeto, não temperatura."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "“sociedades modernas” (2º parágrafo)."
+      },
+      {
+        "id": "b",
+        "text": "“lado escuro” (2º parágrafo)."
+      },
+      {
+        "id": "c",
+        "text": "“escala industrial” (3º parágrafo)."
+      },
+      {
+        "id": "d",
+        "text": "“famosa asserção” (1º parágrafo)."
+      },
+      {
+        "id": "e",
+        "text": "“forças transcendentes” (2º parágrafo)."
+      }
+    ],
+    "pages": [
+      5
+    ],
+    "statement": "Leia o trecho do ensaio “As mutações do poder e os limites do humano”, de Newton Bignotto, para responder às questões de 10 a 12.\n\nA modernidade se construiu a partir do Renascimento à luz da famosa asserção do filósofo italiano Pico della Mirandola em seu Discurso sobre a dignidade do homem (1486), segundo o qual fomos criados livres e com o poder de escolher o que desejamos ser. Diferentemente dos outros seres, o homem pode constituir a própria face e transitar pelos caminhos mais elevados, ou degenerar até o nível inferior das bestas.\n\nPara Pico della Mirandola, o homem é um ser autoconstruído, e, por isso, não podemos atribuir a forças transcendentes nem os sucessos nem os fracassos. A liberdade para forjar sua própria natureza é um dom que implica riscos. Se com frequência preferimos olhar apenas para a força de uma vontade, que decidiu explorar o mundo com as ferramentas da razão, desde a era do Barroco sabemos que o real comporta um lado escuro, que não pode ser simplesmente esquecido. Ao lado do racionalismo triunfante, sempre houve um grito de alerta quanto às trevas que rondavam as sociedades modernas.\n\nO século XX viu essas trevas ocuparem o centro da cena mundial e enterrou para sempre a ideia de que o progresso da civilização iria nos livrar de nossas fraquezas e defeitos. O século da técnica e dos avanços espetaculares da ciência foi também o século dos massacres e do aparecimento da morte em escala industrial. Tudo se passa como se a partir de agora não pudéssemos mais esquecer da besta, que Pico della Mirandola via como uma das possibilidades de nossa natureza. O monstro, que rondava a razão, e que por tanto tempo pareceu poder ser por ela derrotado, aproveitou-se de muitas de suas conquistas para criar uma nova identidade, que nos obriga a conviver com a barbárie no seio mesmo de sociedades que tanto contribuíram para criar a imagem iluminada do Ocidente.\n(Adauto Novaes (org.). Mutações, 2008. Adaptado.)\n\nEstá empregado em sentido figurado o termo que qualifica o substantivo na expressão",
+    "statementComplete": true
+  },
+  {
+    "number": 12,
+    "topicId": "por_texto",
+    "subject": "Português",
+    "chapter": "Fatores de Textualidade",
+    "title": "Dêitico de tempo",
+    "concept": "Dêiticos só se interpretam a partir da situação de enunciação: quem fala, onde e quando. “Agora” significa o momento em que alguém diz “agora”.",
+    "steps": [
+      "O texto de apoio exemplifica com “eu”, “aqui” e “hoje”.",
+      "Buscar pronomes de 1ª pessoa e advérbios de lugar ou tempo ligados ao momento da fala.",
+      "“A partir de agora não pudéssemos mais esquecer” traz “agora”, cujo valor depende do tempo do ensaísta; “pudéssemos” e “nossa” também incluem quem fala.",
+      "Nas outras, as referências são fixas: “século da técnica”, “sociedades modernas”, “o homem”.",
+      "Alternativa E."
+    ],
+    "trap": "“Sempre houve” indica tempo, mas não depende do instante da enunciação. Nem toda marca de tempo é dêitica.",
+    "retrieval": [
+      "Que palavra é o dêitico principal?",
+      "Por que “século XX” não é dêitico?"
+    ],
+    "transfer": "Exercício autoral: Um bilhete sem data diz “volto amanhã”. Por que ele é difícil de interpretar?",
+    "criteria": [
+      "Diz que “amanhã” é dêitico.",
+      "Explica que falta o dia em que foi escrito."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "“O século da técnica e dos avanços espetaculares da ciência foi também o século dos massacres e do aparecimento da morte em escala industrial.” (3º parágrafo)"
+      },
+      {
+        "id": "b",
+        "text": "“Diferentemente dos outros seres, o homem pode constituir a própria face e transitar pelos caminhos mais elevados, ou degenerar até o nível inferior das bestas.” (1º parágrafo)"
+      },
+      {
+        "id": "c",
+        "text": "“A liberdade para forjar sua própria natureza é um dom que implica riscos.” (2º parágrafo)"
+      },
+      {
+        "id": "d",
+        "text": "“Ao lado do racionalismo triunfante, sempre houve um grito de alerta quanto às trevas que rondavam as sociedades modernas.” (2º parágrafo)"
+      },
+      {
+        "id": "e",
+        "text": "“Tudo se passa como se a partir de agora não pudéssemos mais esquecer da besta, que Pico della Mirandola via como uma das possibilidades de nossa natureza.” (3º parágrafo)"
+      }
+    ],
+    "pages": [
+      5
+    ],
+    "statement": "Leia o trecho do ensaio “As mutações do poder e os limites do humano”, de Newton Bignotto, para responder às questões de 10 a 12.\n\nA modernidade se construiu a partir do Renascimento à luz da famosa asserção do filósofo italiano Pico della Mirandola em seu Discurso sobre a dignidade do homem (1486), segundo o qual fomos criados livres e com o poder de escolher o que desejamos ser. Diferentemente dos outros seres, o homem pode constituir a própria face e transitar pelos caminhos mais elevados, ou degenerar até o nível inferior das bestas.\n\nPara Pico della Mirandola, o homem é um ser autoconstruído, e, por isso, não podemos atribuir a forças transcendentes nem os sucessos nem os fracassos. A liberdade para forjar sua própria natureza é um dom que implica riscos. Se com frequência preferimos olhar apenas para a força de uma vontade, que decidiu explorar o mundo com as ferramentas da razão, desde a era do Barroco sabemos que o real comporta um lado escuro, que não pode ser simplesmente esquecido. Ao lado do racionalismo triunfante, sempre houve um grito de alerta quanto às trevas que rondavam as sociedades modernas.\n\nO século XX viu essas trevas ocuparem o centro da cena mundial e enterrou para sempre a ideia de que o progresso da civilização iria nos livrar de nossas fraquezas e defeitos. O século da técnica e dos avanços espetaculares da ciência foi também o século dos massacres e do aparecimento da morte em escala industrial. Tudo se passa como se a partir de agora não pudéssemos mais esquecer da besta, que Pico della Mirandola via como uma das possibilidades de nossa natureza. O monstro, que rondava a razão, e que por tanto tempo pareceu poder ser por ela derrotado, aproveitou-se de muitas de suas conquistas para criar uma nova identidade, que nos obriga a conviver com a barbárie no seio mesmo de sociedades que tanto contribuíram para criar a imagem iluminada do Ocidente.\n(Adauto Novaes (org.). Mutações, 2008. Adaptado.)\n\nDêiticos: expressões linguísticas cuja interpretação depende da pessoa, do lugar e do momento em que são enunciadas. Por exemplo, “eu” designa a pessoa que fala “eu”. Expressões como “aqui”, “hoje” devem ser interpretadas em função de onde e em que momento se encontra o locutor, quando diz “aqui” e “hoje”.\n(Ernani Terra. Leitura do texto literário, 2014. Adaptado.)\n\nVerifica-se a ocorrência de dêitico no seguinte trecho:",
+    "statementComplete": true
+  },
+  {
+    "number": 13,
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Taxonomy and Terminology",
+    "title": "A ideia central do texto sobre o guarani",
+    "concept": "Main idea é o que todos os parágrafos sustentam. Um assunto citado de passagem ou amplo demais não serve.",
+    "steps": [
+      "Título: “Culture is language”; subtítulo: por que uma língua indígena prospera no Paraguai.",
+      "Checar se cada parágrafo desenvolve a mesma tese.",
+      "Herança indígena expressa em guarani, 70% de falantes, resistência ao espanhol e a frase “culture is language”.",
+      "Tudo converge para a força da língua e seu valor para a identidade: strength and importance of Paraguayan Guaraní for cultural identity.",
+      "Alternativa D."
+    ],
+    "trap": "O guarani paraguaio não está ameaçado; ameaçadas são outras línguas do país. Já “South America” amplia demais o tema.",
+    "retrieval": [
+      "Que frase do último parágrafo ecoa o título?",
+      "Que línguas estão em perigo segundo a Unesco?"
+    ],
+    "transfer": "Exercício autoral: Um texto mostra como o galês voltou às escolas e às rádios. Como formular a main idea em inglês?",
+    "criteria": [
+      "Cita a retomada da língua e seu papel na identidade.",
+      "Evita detalhe isolado, como o número de rádios."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "the relevance of indigenous languages in South America."
+      },
+      {
+        "id": "b",
+        "text": "endangered tribal languages such as Paraguayan Guaraní."
+      },
+      {
+        "id": "c",
+        "text": "conflicts between Paraguayan Guaraní and Spanish speaking communities."
+      },
+      {
+        "id": "d",
+        "text": "the strength and importance of Paraguayan Guaraní for cultural identity."
+      },
+      {
+        "id": "e",
+        "text": "the role of tribal indigenous chiefs as leaders in Paraguay."
+      }
+    ],
+    "pages": [
+      6
+    ],
+    "statement": "Leia o texto para responder às questões de 13 a 17.\n\n“Culture is language”: why an indigenous tongue is thriving in Paraguay\n\nParaguayan Guaraní — a language descended from several indigenous tongues — remains one of the main languages of 70% of Paraguay’s population.\n\nOn a hillside monument in Asunción, a statue of the mythologized indigenous chief Lambaré stands alongside other great leaders from Paraguayan history. The other historical heroes on display are of mixed ancestry, but the idea of a noble indigenous heritage is strong in Paraguay, and — uniquely in the Americas — can be expressed by most of the country’s people in an indigenous language: Paraguayan Guaraní. “Guaraní is our culture — it’s where our roots are,” said Tomasa Cabral, a market vendor in the city.\n\nElsewhere in the Americas, European colonial languages are pushing native languages towards extinction, but Paraguayan Guaraní — a language descended from several indigenous tongues — remains one of the main languages of 70% of the country’s population. And unlike other widely spoken native tongues — such as Quechua, Aymara or the Mayan languages — it is overwhelmingly spoken by non-indigenous people.\n\nMiguel Verón, a linguist and member of the Academy of the Guaraní Language, said the language had survived partly because of the landlocked country’s geographic isolation and partly because of the “linguistic loyalty” of its people. “The indigenous people refused to learn Spanish,” he said. “The imperial governors had to learn to speak Guaraní.” But while it remains under pressure from Spanish, Paraguayan Guaraní is itself part of the threat looming over the country’s other indigenous languages. Paraguay’s 19 surviving indigenous groups each have their own tongue, but six of them are listed by Unesco as severely or critically endangered.\n\nThe benefits of speaking the country’s two official languages were clear. Spanish remains the language of government, and Paraguayan Guaraní is widely spoken in rural areas, where it is a key requisite for many jobs. But the value of maintaining other tongues was incalculable, said Alba Eiragi Duarte, a poet from the Ava Guaraní people. “Our culture is transmitted through our own language: culture is language. When we love our language, we love ourselves.”\n(William Costa. www.theguardian.com, 03.09.2020. Adaptado.)\n\nThe text is mainly about",
+    "statementComplete": true
+  },
+  {
+    "number": 14,
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Taxonomy and Terminology",
+    "title": "O que distingue o guarani das outras línguas nativas",
+    "concept": "“Unlike” introduz contraste. O dado que vem depois dele mostra em que o elemento principal é diferente.",
+    "steps": [
+      "O texto afirma que o guarani segue forte enquanto outras línguas nativas recuam.",
+      "Localizar a comparação com quéchua, aimará e línguas maias.",
+      "Diferente delas, o guarani é falado sobretudo por não indígenas e por 70% da população.",
+      "Isso faz a língua se destacar (stand out) diante de outras línguas nativas da América Latina.",
+      "Alternativa D."
+    ],
+    "trap": "“Comparable to Aymara” inverte o texto: a comparação é por contraste, não por semelhança.",
+    "retrieval": [
+      "O que significa “stand out”?",
+      "Quem fala majoritariamente o guarani paraguaio?"
+    ],
+    "transfer": "Exercício autoral: “Unlike its neighbours, the town kept its railway.” O que torna a cidade diferente?",
+    "criteria": [
+      "Diz que ela manteve a ferrovia.",
+      "Conclui que as vizinhas perderam a delas."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "to be likely to replace Spanish, which is the official language in Paraguay."
+      },
+      {
+        "id": "b",
+        "text": "absorb influences from other tribal languages like Quechua, Aymara or Mayan tongues."
+      },
+      {
+        "id": "c",
+        "text": "comparable to Aymara, which is also widely spoken by people of non-indigenous origin."
+      },
+      {
+        "id": "d",
+        "text": "stand out when compared to other native languages in Latin America, such as Quechua."
+      },
+      {
+        "id": "e",
+        "text": "to be pressed towards extinction by Spanish, the European colonial language in Paraguay."
+      }
+    ],
+    "pages": [
+      6
+    ],
+    "statement": "Leia o texto para responder às questões de 13 a 17.\n\n“Culture is language”: why an indigenous tongue is thriving in Paraguay\n\nParaguayan Guaraní — a language descended from several indigenous tongues — remains one of the main languages of 70% of Paraguay’s population.\n\nOn a hillside monument in Asunción, a statue of the mythologized indigenous chief Lambaré stands alongside other great leaders from Paraguayan history. The other historical heroes on display are of mixed ancestry, but the idea of a noble indigenous heritage is strong in Paraguay, and — uniquely in the Americas — can be expressed by most of the country’s people in an indigenous language: Paraguayan Guaraní. “Guaraní is our culture — it’s where our roots are,” said Tomasa Cabral, a market vendor in the city.\n\nElsewhere in the Americas, European colonial languages are pushing native languages towards extinction, but Paraguayan Guaraní — a language descended from several indigenous tongues — remains one of the main languages of 70% of the country’s population. And unlike other widely spoken native tongues — such as Quechua, Aymara or the Mayan languages — it is overwhelmingly spoken by non-indigenous people.\n\nMiguel Verón, a linguist and member of the Academy of the Guaraní Language, said the language had survived partly because of the landlocked country’s geographic isolation and partly because of the “linguistic loyalty” of its people. “The indigenous people refused to learn Spanish,” he said. “The imperial governors had to learn to speak Guaraní.” But while it remains under pressure from Spanish, Paraguayan Guaraní is itself part of the threat looming over the country’s other indigenous languages. Paraguay’s 19 surviving indigenous groups each have their own tongue, but six of them are listed by Unesco as severely or critically endangered.\n\nThe benefits of speaking the country’s two official languages were clear. Spanish remains the language of government, and Paraguayan Guaraní is widely spoken in rural areas, where it is a key requisite for many jobs. But the value of maintaining other tongues was incalculable, said Alba Eiragi Duarte, a poet from the Ava Guaraní people. “Our culture is transmitted through our own language: culture is language. When we love our language, we love ourselves.”\n(William Costa. www.theguardian.com, 03.09.2020. Adaptado.)\n\nAccording to the text, the fact that 70% of Paraguayan population speak Guaraní makes the language",
+    "statementComplete": true
+  },
+  {
+    "number": 15,
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Taxonomy and Terminology",
+    "title": "Unlike: contraste",
+    "concept": "“Like” (como) aproxima; “unlike” (ao contrário de) afasta. O prefixo un- nega a semelhança.",
+    "steps": [
+      "O termo destacado abre “other widely spoken native tongues”.",
+      "Traduzir a frase inteira.",
+      "“E, ao contrário de outras línguas nativas muito faladas, é falada sobretudo por não indígenas.”",
+      "A relação entre o guarani e as demais é de oposição: contraste.",
+      "Alternativa C."
+    ],
+    "trap": "Ver “like” dentro da palavra e marcar equivalência. O prefixo inverte o sentido.",
+    "retrieval": [
+      "Que diferença há entre “like”, “unlike” e “dislike”?",
+      "Que expressão poderia substituir “unlike” aqui?"
+    ],
+    "transfer": "Exercício autoral: Complete: “___ his brother, Tom hates football.” Use a palavra para indicar que o irmão gosta.",
+    "criteria": [
+      "Emprega “Unlike”.",
+      "Justifica pelo contraste entre os irmãos."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "equivalência."
+      },
+      {
+        "id": "b",
+        "text": "conclusão."
+      },
+      {
+        "id": "c",
+        "text": "contraste."
+      },
+      {
+        "id": "d",
+        "text": "motivação."
+      },
+      {
+        "id": "e",
+        "text": "preferência."
+      }
+    ],
+    "pages": [
+      6
+    ],
+    "statement": "Leia o texto para responder às questões de 13 a 17.\n\n“Culture is language”: why an indigenous tongue is thriving in Paraguay\n\nParaguayan Guaraní — a language descended from several indigenous tongues — remains one of the main languages of 70% of Paraguay’s population.\n\nOn a hillside monument in Asunción, a statue of the mythologized indigenous chief Lambaré stands alongside other great leaders from Paraguayan history. The other historical heroes on display are of mixed ancestry, but the idea of a noble indigenous heritage is strong in Paraguay, and — uniquely in the Americas — can be expressed by most of the country’s people in an indigenous language: Paraguayan Guaraní. “Guaraní is our culture — it’s where our roots are,” said Tomasa Cabral, a market vendor in the city.\n\nElsewhere in the Americas, European colonial languages are pushing native languages towards extinction, but Paraguayan Guaraní — a language descended from several indigenous tongues — remains one of the main languages of 70% of the country’s population. And unlike other widely spoken native tongues — such as Quechua, Aymara or the Mayan languages — it is overwhelmingly spoken by non-indigenous people.\n\nMiguel Verón, a linguist and member of the Academy of the Guaraní Language, said the language had survived partly because of the landlocked country’s geographic isolation and partly because of the “linguistic loyalty” of its people. “The indigenous people refused to learn Spanish,” he said. “The imperial governors had to learn to speak Guaraní.” But while it remains under pressure from Spanish, Paraguayan Guaraní is itself part of the threat looming over the country’s other indigenous languages. Paraguay’s 19 surviving indigenous groups each have their own tongue, but six of them are listed by Unesco as severely or critically endangered.\n\nThe benefits of speaking the country’s two official languages were clear. Spanish remains the language of government, and Paraguayan Guaraní is widely spoken in rural areas, where it is a key requisite for many jobs. But the value of maintaining other tongues was incalculable, said Alba Eiragi Duarte, a poet from the Ava Guaraní people. “Our culture is transmitted through our own language: culture is language. When we love our language, we love ourselves.”\n(William Costa. www.theguardian.com, 03.09.2020. Adaptado.)\n\nNo trecho do segundo parágrafo “And [unlike] other widely spoken native tongues”, o termo sublinhado expressa\n\n(No original, o termo entre colchetes está sublinhado.)",
+    "statementComplete": true
+  },
+  {
+    "number": 16,
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Taxonomy and Terminology",
+    "title": "Por que o guarani sobreviveu",
+    "concept": "“Partly because of… and partly because of…” anuncia duas causas parciais. “Landlocked” descreve o país sem litoral.",
+    "steps": [
+      "O linguista Miguel Verón explica a sobrevivência da língua no terceiro parágrafo.",
+      "Separar as causas dadas por ele.",
+      "Primeira: “the landlocked country’s geographic isolation”. Segunda: a “linguistic loyalty” do povo.",
+      "Isolamento geográfico, sem saída para o mar, é a única das duas que aparece entre as alternativas.",
+      "Alternativa A."
+    ],
+    "trap": "O texto diz que os indígenas se recusaram a aprender espanhol, não que tinham dificuldade. E os governadores tiveram de aprender guarani, não escolheram.",
+    "retrieval": [
+      "O que é um país “landlocked”?",
+      "Qual é a segunda causa citada?"
+    ],
+    "transfer": "Exercício autoral: “The dialect survived partly because of the mountains.” Que tipo de causa é essa?",
+    "criteria": [
+      "Identifica o isolamento físico.",
+      "Compara com o caso do Paraguai."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "ao isolamento geográfico do país, uma vez que se localiza no interior do continente, sem saída para o mar."
+      },
+      {
+        "id": "b",
+        "text": "à dificuldade que a população indígena tinha para aprender o espanhol, uma vez que as duas línguas são muito diferentes."
+      },
+      {
+        "id": "c",
+        "text": "à decisão da elite de colonizadores espanhóis em aprender o guarani para melhor controlar seus empregados."
+      },
+      {
+        "id": "d",
+        "text": "à tentativa bem-sucedida da realeza imperial espanhola de querer impor sua língua e religião às colônias."
+      },
+      {
+        "id": "e",
+        "text": "à facilidade de aprendizagem da língua por conta de sua estrutura simples e vocabulário reduzido."
+      }
+    ],
+    "pages": [
+      6,
+      7
+    ],
+    "statement": "Leia o texto para responder às questões de 13 a 17.\n\n“Culture is language”: why an indigenous tongue is thriving in Paraguay\n\nParaguayan Guaraní — a language descended from several indigenous tongues — remains one of the main languages of 70% of Paraguay’s population.\n\nOn a hillside monument in Asunción, a statue of the mythologized indigenous chief Lambaré stands alongside other great leaders from Paraguayan history. The other historical heroes on display are of mixed ancestry, but the idea of a noble indigenous heritage is strong in Paraguay, and — uniquely in the Americas — can be expressed by most of the country’s people in an indigenous language: Paraguayan Guaraní. “Guaraní is our culture — it’s where our roots are,” said Tomasa Cabral, a market vendor in the city.\n\nElsewhere in the Americas, European colonial languages are pushing native languages towards extinction, but Paraguayan Guaraní — a language descended from several indigenous tongues — remains one of the main languages of 70% of the country’s population. And unlike other widely spoken native tongues — such as Quechua, Aymara or the Mayan languages — it is overwhelmingly spoken by non-indigenous people.\n\nMiguel Verón, a linguist and member of the Academy of the Guaraní Language, said the language had survived partly because of the landlocked country’s geographic isolation and partly because of the “linguistic loyalty” of its people. “The indigenous people refused to learn Spanish,” he said. “The imperial governors had to learn to speak Guaraní.” But while it remains under pressure from Spanish, Paraguayan Guaraní is itself part of the threat looming over the country’s other indigenous languages. Paraguay’s 19 surviving indigenous groups each have their own tongue, but six of them are listed by Unesco as severely or critically endangered.\n\nThe benefits of speaking the country’s two official languages were clear. Spanish remains the language of government, and Paraguayan Guaraní is widely spoken in rural areas, where it is a key requisite for many jobs. But the value of maintaining other tongues was incalculable, said Alba Eiragi Duarte, a poet from the Ava Guaraní people. “Our culture is transmitted through our own language: culture is language. When we love our language, we love ourselves.”\n(William Costa. www.theguardian.com, 03.09.2020. Adaptado.)\n\nDe acordo com o texto, um dos motivos da popularidade da língua guarani no Paraguai deve-se",
+    "statementComplete": true
+  },
+  {
+    "number": 17,
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Taxonomy and Terminology",
+    "title": "O guarani como ameaça a outras línguas",
+    "concept": "“Threat looming over” é uma ameaça que paira sobre alguém. Em “itself part of the threat”, o pronome enfatiza: o próprio guarani também ameaça.",
+    "steps": [
+      "A frase tem duas partes: o guarani sofre pressão do espanhol e, por sua vez, pressiona outras línguas.",
+      "Identificar o agente e o alvo da segunda parte.",
+      "Agente: Paraguayan Guaraní. Alvo: “the country’s other indigenous languages”, seis delas em perigo grave.",
+      "A língua mais forte atrai falantes das menores, que podem deixar de usar a sua. É o que afirma a alternativa sobre a pressão exercida pelo guarani.",
+      "Alternativa D."
+    ],
+    "trap": "Parar em “under pressure from Spanish” leva a concluir que o guarani vai desaparecer. O ponto da frase vem depois de “is itself”.",
+    "retrieval": [
+      "Que papel duplo tem o guarani na frase?",
+      "O que “looming” sugere?"
+    ],
+    "transfer": "Exercício autoral: “The supermarket, once threatened by malls, is itself a threat to small shops.” Explique a relação.",
+    "criteria": [
+      "Mostra que o supermercado sofre e exerce pressão.",
+      "Associa ao duplo papel do guarani."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "is part of a complex web of indigenous languages equally spoken in 19 multilingual tribal communities in Latin America."
+      },
+      {
+        "id": "b",
+        "text": "might eventually disappear along with minor indigenous languages in favour of the Spanish language."
+      },
+      {
+        "id": "c",
+        "text": "should become more widespread than Spanish in the southern region of Latin America."
+      },
+      {
+        "id": "d",
+        "text": "exerts pressure on speakers of other indigenous languages, who may end up abandoning their native language to speak Guaraní."
+      },
+      {
+        "id": "e",
+        "text": "might acquire influences of Spanish and other languages and substantially change over time."
+      }
+    ],
+    "pages": [
+      6,
+      7
+    ],
+    "statement": "Leia o texto para responder às questões de 13 a 17.\n\n“Culture is language”: why an indigenous tongue is thriving in Paraguay\n\nParaguayan Guaraní — a language descended from several indigenous tongues — remains one of the main languages of 70% of Paraguay’s population.\n\nOn a hillside monument in Asunción, a statue of the mythologized indigenous chief Lambaré stands alongside other great leaders from Paraguayan history. The other historical heroes on display are of mixed ancestry, but the idea of a noble indigenous heritage is strong in Paraguay, and — uniquely in the Americas — can be expressed by most of the country’s people in an indigenous language: Paraguayan Guaraní. “Guaraní is our culture — it’s where our roots are,” said Tomasa Cabral, a market vendor in the city.\n\nElsewhere in the Americas, European colonial languages are pushing native languages towards extinction, but Paraguayan Guaraní — a language descended from several indigenous tongues — remains one of the main languages of 70% of the country’s population. And unlike other widely spoken native tongues — such as Quechua, Aymara or the Mayan languages — it is overwhelmingly spoken by non-indigenous people.\n\nMiguel Verón, a linguist and member of the Academy of the Guaraní Language, said the language had survived partly because of the landlocked country’s geographic isolation and partly because of the “linguistic loyalty” of its people. “The indigenous people refused to learn Spanish,” he said. “The imperial governors had to learn to speak Guaraní.” But while it remains under pressure from Spanish, Paraguayan Guaraní is itself part of the threat looming over the country’s other indigenous languages. Paraguay’s 19 surviving indigenous groups each have their own tongue, but six of them are listed by Unesco as severely or critically endangered.\n\nThe benefits of speaking the country’s two official languages were clear. Spanish remains the language of government, and Paraguayan Guaraní is widely spoken in rural areas, where it is a key requisite for many jobs. But the value of maintaining other tongues was incalculable, said Alba Eiragi Duarte, a poet from the Ava Guaraní people. “Our culture is transmitted through our own language: culture is language. When we love our language, we love ourselves.”\n(William Costa. www.theguardian.com, 03.09.2020. Adaptado.)\n\nThe excerpt from the third paragraph “But while it remains under pressure from Spanish, Paraguayan Guaraní is itself part of the threat looming over the country’s other indigenous languages” means that Paraguayan Guaraní",
+    "statementComplete": true
+  },
+  {
+    "number": 18,
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Taxonomy and Terminology",
+    "title": "Línguas com um único falante",
+    "concept": "Questão de texto com mapa pede contagem e localização. Leia cada item, anote o país e só depois avalie as alternativas.",
+    "steps": [
+      "Nove línguas estão numeradas no mapa e descritas na legenda.",
+      "Contar por país e localizar as brasileiras.",
+      "Brasil: Apiaka (norte de Mato Grosso), Diahoi (sul do Amazonas) e Kaixana (Amazonas). São três; nenhum outro país aparece mais de uma vez.",
+      "O Brasil concentra o maior número, com predomínio no Norte (Amazonas). Mato Grosso fica no Centro-Oeste, por isso o enunciado diz “predominantemente”. Três de nove é o maior grupo, embora não passe da metade.",
+      "Alternativa E."
+    ],
+    "trap": "“Dezoito línguas extintas” troca “um falante restante” por “nenhum falante”. O texto diz only one remaining speaker.",
+    "retrieval": [
+      "Quais são as três línguas brasileiras citadas?",
+      "Qual delas não fica na região Norte?"
+    ],
+    "transfer": "Exercício autoral: Se uma lista traz 4 rios da Ásia, 3 da África e 2 da Europa, a Ásia tem maioria absoluta?",
+    "criteria": [
+      "Responde que não: 4 de 9 é menos da metade.",
+      "Diferencia maior grupo de mais da metade."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "dezoito línguas foram consideradas extintas por não haver registros de falantes vivos."
+      },
+      {
+        "id": "b",
+        "text": "as línguas ameaçadas de desaparecimento serão recuperadas pela ONU por meio de registros e gravações."
+      },
+      {
+        "id": "c",
+        "text": "as nove línguas identificadas já desapareceram há três décadas."
+      },
+      {
+        "id": "d",
+        "text": "as populações indígenas deixam de usar a sua língua nativa quando migram para centros urbanos."
+      },
+      {
+        "id": "e",
+        "text": "o país que concentra a maioria das nove línguas em extinção é o Brasil, predominantemente localizadas em sua região Norte."
+      }
+    ],
+    "pages": [
+      7
+    ],
+    "statement": "Leia o texto e examine o mapa.\n\nThe UN Atlas of Endangered Languages lists 18 languages with only one remaining speaker in 2010. With about one language disappearing every two weeks, some of these have probably already died off.\n\n[Mapa-múndi “Vanishing languages of the world”, com nove números: 1, 5 e 6 no Brasil; 2 em Camarões; 3 na Argentina; 4 na Indonésia; 7 em Papua-Nova Guiné; 8 nos Estados Unidos; 9 em Taiwan.]\n\n1. Apiaka is spoken by the indigenous people of the same name who live in the northern state of Mato Grosso in Brazil. The critically endangered language belongs to the Tupi language family. As of 2007, there was one remaining speaker.\n\n2. Bikya is spoken in the North-West Region of Cameroon, in western Africa. The last record of a speaker was in 1986, meaning the language could now be extinct.\n\n3. Chana is spoken in Parana, the capital Argentina’s province of Entre Rios. As of 2008, there was only one speaker.\n\n4. Dampal is spoken in Indonesia, near Bangkir. Unesco reported that there was one speaker as of 2000.\n\n5. Diahoi is spoken in Brazil. Those who speak it live on the indigenous lands Diahui, Middle Madeira river, Southern Amazonas State, Municipality of Humaita. As of 2006, there was one speaker left.\n\n6. Kaixana is a language of Brazil. As of 2008, the sole remaining speaker was believed to be a 78-year-old man who lives in Limoeiro in the Japura municipality in the state of Amazonas.\n\n7. Laua is spoken in the Central Province of Papua New Guinea. It is part of the Mailuan language group and is nearly extinct, with one speaker documented in 2000.\n\n8. Patwin is a Native American language spoken in the western US. Descendants live outside San Francisco in Cortina and Colusa, California. There was one fluent speaker documented as of 1997.\n\n9. Pazeh is spoken by Taiwan’s indigenous tribe of the same name. A 95-year-old woman was the sole known speaker as of 2008.\n(www.csmonitor.com. Adaptado.)\n\nDe acordo com o texto e o mapa,",
+    "statementComplete": true
+  },
+  {
+    "number": 19,
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Taxonomy and Terminology",
+    "title": "“Boy, does she know me”",
+    "concept": "Em inglês, “boy” no início da frase pode ser interjeição (“nossa!”). A inversão “does she know me” é enfática: “como ela me conhece!”. Não é pergunta.",
+    "steps": [
+      "Calvin reclama que a água está fervendo; a mãe prevê que, quando ele parar de reclamar e entrar, ela estará perfeita.",
+      "Ler a fala final junto com a imagem de Calvin já dentro da banheira.",
+      "“Boy, does she know me” = “Nossa, como ela me conhece”.",
+      "Ao reconhecer que a mãe o conhece, ele admite que a previsão se cumpriu: a água ficou boa. A mãe estava certa.",
+      "Alternativa D."
+    ],
+    "trap": "Entender “boy” como “menino” e a frase como pergunta impede de ver o reconhecimento. Ele também não entra contrariado: aparece mergulhado.",
+    "retrieval": [
+      "Que função tem “boy” na fala?",
+      "O que a mãe havia previsto?"
+    ],
+    "transfer": "Exercício autoral: Traduza “Boy, was I wrong!” e diga o que o falante admite.",
+    "criteria": [
+      "Traduz como “Nossa, como eu estava errado!”.",
+      "Reconhece a ênfase, não a pergunta."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "ficou com medo da irritação da sua mãe."
+      },
+      {
+        "id": "b",
+        "text": "achou que a água continuava quente demais."
+      },
+      {
+        "id": "c",
+        "text": "não quis mais sair do banho."
+      },
+      {
+        "id": "d",
+        "text": "admitiu que a mãe estava certa."
+      },
+      {
+        "id": "e",
+        "text": "entrou na banheira contra a sua vontade."
+      }
+    ],
+    "pages": [
+      8
+    ],
+    "statement": "Leia a tira “Calvin e Haroldo”, de Bill Watterson.\n\n[Tira em quatro quadros. Nos dois primeiros, Calvin, de roupa, grita diante da banheira que a água está fervendo e que não vai entrar. No 3º, a mãe, à porta, responde que, quando ele parar de reclamar, tirar a roupa e entrar, “the water will be perfect”. No 4º, só se vê a banheira cheia, com Calvin mergulhado, e o balão: “Boy, does she know me.”]\n(https://br.pinterest.com)\n\nNo último quadrinho, a fala de Calvin revela que ele",
+    "statementComplete": true
+  },
+  {
+    "number": 20,
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Taxonomy and Terminology",
+    "title": "Laugh your head off",
+    "concept": "Idiom é uma expressão cujo sentido não sai da soma das palavras. “Laugh your head off” intensifica o riso, sem nada de literal.",
+    "steps": [
+      "Uma personagem anuncia “Get ready to laugh your head off!”; a outra só depois percebe que era linguagem figurada.",
+      "Ligar a imagem literal ao sentido: rir tanto que a cabeça cairia.",
+      "O português também exagera com “morrer de rir”.",
+      "O humor vem de alguém ter tomado a frase ao pé da letra. O equivalente idiomático é morrer de rir.",
+      "Alternativa B."
+    ],
+    "trap": "“Perder a cabeça” traduz as palavras, mas significa descontrolar-se. Tradução palavra por palavra falha em idioms.",
+    "retrieval": [
+      "O que a segunda personagem percebe?",
+      "Que outro exagero o português usa para o riso?"
+    ],
+    "transfer": "Exercício autoral: “I’m so hungry I could eat a horse.” Que equivalente há em português?",
+    "criteria": [
+      "Sugere “estou morrendo de fome” ou “comeria um boi”.",
+      "Explica o exagero compartilhado."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "sorrir amarelo."
+      },
+      {
+        "id": "b",
+        "text": "morrer de rir."
+      },
+      {
+        "id": "c",
+        "text": "contar uma piada."
+      },
+      {
+        "id": "d",
+        "text": "perder a cabeça."
+      },
+      {
+        "id": "e",
+        "text": "ficar feliz da vida."
+      }
+    ],
+    "pages": [
+      8
+    ],
+    "statement": "Leia a tira.\n\n[Tira em dois quadros, num corredor de escola com armários. No 1º, uma personagem de óculos e jaleco diz: “Get ready to laugh your head off!” No 2º, a mesma personagem, espantada, com as mãos junto ao rosto, diz: “Oh! My! That was figurative language!”]\n(http://afullclassroom.blogspot.com)\n\nA expressão “laugh your head off” equivale, em português, a",
+    "statementComplete": true
+  },
+  {
+    "number": 21,
+    "topicId": "his_idade_media",
+    "subject": "História",
+    "chapter": "Baixa Idade Média",
+    "title": "O medo da lepra na Idade Média",
+    "concept": "Na mentalidade cristã medieval, doença do corpo e estado da alma se confundiam. A lepra unia dor, deformação visível e suspeita de pecado.",
+    "steps": [
+      "O texto menciona hospitais próprios e a matraca que anunciava o leproso.",
+      "Perguntar o que esses sinais revelam além do medo do contágio.",
+      "Isolar e obrigar a fazer barulho marca a pessoa em público: é exclusão social.",
+      "Temia-se a morte e o sofrimento, mas também a rejeição e a leitura religiosa da doença como castigo divino.",
+      "Alternativa C."
+    ],
+    "trap": "As outras alternativas trazem erros de fato: a hanseníase não é transmitida por via sexual, e sim por contato próximo e prolongado; a peste negra foi mais mortal e a disenteria não veio da América.",
+    "retrieval": [
+      "Para que servia a matraca?",
+      "Que explicação religiosa se dava à doença?"
+    ],
+    "transfer": "Exercício autoral: Que semelhança há entre o leproso medieval e o estigma sofrido por pessoas com HIV nos anos 1980?",
+    "criteria": [
+      "Aponta a associação entre doença e culpa moral.",
+      "Cita a exclusão social do doente."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "o conhecimento científico era precário, desconhecia-se que a doença era facilmente curável e que só era transmitida pelo contato sexual entre as pessoas."
+      },
+      {
+        "id": "b",
+        "text": "a única cura conhecida da doença dependia de poções e unguentos mágicos, mas a Igreja católica impedia a divulgação desses rituais de feitiçaria."
+      },
+      {
+        "id": "c",
+        "text": "representava, além do risco do sofrimento e da morte, a existência de preconceitos sociais e a crença de que a doença era uma manifestação da vontade e do castigo divinos."
+      },
+      {
+        "id": "d",
+        "text": "foi mais devastadora que a peste negra, que era disseminada pelas pulgas dos ratos e que atingia principalmente os moradores das áreas rurais."
+      },
+      {
+        "id": "e",
+        "text": "era frequentemente confundida com a disenteria, originária da América, que provocou milhões de mortes nas áreas centrais e orientais da Europa, entre a Idade Média e a Idade Moderna."
+      }
+    ],
+    "pages": [
+      8
+    ],
+    "statement": "Até o século XIV, houve uma doença muito disseminada e muito temida: a lepra. Nas cidades, foram construídos hospitais especializados para os leprosos. […] Como se pensava que a lepra era contagiosa, os leprosos que andavam pelas ruas deviam sacudir uma espécie de sineta, a “matraca”.\n(Jacques Le Goff. A Idade Média explicada aos meus filhos, 2007.)\n\nA lepra (ou hanseníase) era temida na Idade Média porque",
+    "statementComplete": true
+  },
+  {
+    "number": 22,
+    "topicId": "his_brasil_colonia",
+    "subject": "História",
+    "chapter": "Grandes Navegações e Conquista Colonial",
+    "title": "O que os documentos de 1500 permitem afirmar",
+    "concept": "O historiador só afirma o que as fontes sustentam. A falta de prova não prova o contrário: ela limita a conclusão.",
+    "steps": [
+      "Texto 1: nenhum documento permite afirmar intenção de descobrir. Texto 2: de outros visitantes “não ficou registro consistente”.",
+      "Juntar os dois limites: intenção e pioneirismo.",
+      "Sobre a intenção, as testemunhas silenciam. Sobre quem chegou antes, falta registro.",
+      "A documentação é insuficiente para certezas nesses dois pontos.",
+      "Alternativa B."
+    ],
+    "trap": "As fontes não mostram “desinteresse em revelar a verdade”; elas apenas não respondem a essas perguntas.",
+    "retrieval": [
+      "Quem são as testemunhas citadas?",
+      "Que pergunta cada texto deixa em aberto?"
+    ],
+    "transfer": "Exercício autoral: Um diário de bordo não menciona tempestade. Isso prova que não houve?",
+    "criteria": [
+      "Responde que não prova.",
+      "Explica o limite do silêncio da fonte."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "capaz de revelar a capacidade técnica que permitiu a navegação oceânica e a superação de barreiras físicas e mentais no processo de conquista e colonização da América e do litoral africano."
+      },
+      {
+        "id": "b",
+        "text": "insuficiente para a compreensão dos objetivos exatos da empreitada e impede afirmações categóricas sobre a intencionalidade e o pioneirismo na conquista das novas terras."
+      },
+      {
+        "id": "c",
+        "text": "insuficiente para o entendimento dos interesses políticos e comerciais da expansão marítima portuguesa, mas explicita o desinteresse das testemunhas e dos narradores em revelar a verdade histórica acerca da empreitada."
+      },
+      {
+        "id": "d",
+        "text": "insuficiente para o conhecimento do que de fato ocorreu durante a viagem, mas confirma o pioneirismo dos ingleses na navegação atlântica e a correlação direta entre os propósitos e os resultados da empreitada."
+      },
+      {
+        "id": "e",
+        "text": "capaz de expor a dinâmica completa da conquista portuguesa do Oceano Atlântico e da abertura e exploração de rotas comerciais regulares da Europa para a África, a América e as Índias."
+      }
+    ],
+    "pages": [
+      9
+    ],
+    "statement": "Leia os textos para responder às questões 22 e 23.\n\nTexto 1\n\nNenhum documento permite afirmar que Pedro Álvares Cabral partira de Lisboa com o propósito de descobrir novas terras. A intencionalidade da descoberta não encontra fundamento em nenhuma das testemunhas, seja Pero Vaz de Caminha, Mestre João ou o piloto anônimo. A armada partiu com destino à Índia, e foi só isso.\n(Joaquim Romero de Magalhães. “Quem descobriu o Brasil?”. In: Luciano Figueiredo. História do Brasil para ocupados, 2013.)\n\nTexto 2\n\nQuando Pedro Álvares Cabral e seus homens chegaram à costa da atual Bahia em 1500, não havia, obviamente, nem Brasil nem brasileiros. Pode ser, como querem muitos historiadores, que outros tenham andado por ali antes, mas disso não ficou registro consistente, e foram Pero Vaz de Caminha e Mestre João os autores das primeiras narrativas sobre a nova terra e seu céu.\n(Laura de Mello e Souza. “O nome Brasil”. In: Luciano Figueiredo. História do Brasil para ocupados, 2013.)\n\nOs dois textos referem-se à expedição de Cabral, que aportou no litoral do futuro território do Brasil em 1500. A documentação citada nos textos é, de acordo com os autores,",
+    "statementComplete": true
+  },
+  {
+    "number": 23,
+    "topicId": "his_brasil_colonia",
+    "subject": "História",
+    "chapter": "A Independência do Brasil",
+    "title": "Nem Brasil nem brasileiros em 1500",
+    "concept": "Nação e nacionalidade são construções históricas. Projetar “brasileiros” em 1500 é anacronismo.",
+    "steps": [
+      "O texto 2 diz que não havia “nem Brasil nem brasileiros”.",
+      "Perguntar quando existe nacionalidade: ela supõe Estado e comunidade política próprios.",
+      "Na colônia, os habitantes eram súditos da Coroa portuguesa. A autonomia veio em 1822.",
+      "A ideia de nacionalidade só se concretiza depois da superação da condição colonial.",
+      "Alternativa E."
+    ],
+    "trap": "A miscigenação explica a formação da população, não a nacionalidade, que é vínculo político.",
+    "retrieval": [
+      "O que é anacronismo?",
+      "Que acontecimento criou o Estado brasileiro?"
+    ],
+    "transfer": "Exercício autoral: Por que é impreciso dizer que Tales de Mileto era “um grego cidadão da Grécia”?",
+    "criteria": [
+      "Lembra que não havia um Estado grego unificado.",
+      "Aponta a projeção do presente sobre o passado."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "os navegadores tratavam os nativos como servos ou escravos e não reconheciam seu direito à cidadania brasileira."
+      },
+      {
+        "id": "b",
+        "text": "os navegadores portugueses pensavam ter alcançado as Índias e não admitiam ter chegado a terras até então desconhecidas."
+      },
+      {
+        "id": "c",
+        "text": "a nacionalidade brasileira se estabeleceu apenas após a miscigenação entre nativos, africanos escravizados e europeus."
+      },
+      {
+        "id": "d",
+        "text": "os navegadores pretendiam impor a nacionalidade portuguesa aos nativos e não permitiam, por parte deles, reivindicações identitárias."
+      },
+      {
+        "id": "e",
+        "text": "a ideia de nacionalidade se concretizou apenas após a conquista da autonomia política e a superação da condição colonial."
+      }
+    ],
+    "pages": [
+      9
+    ],
+    "statement": "Leia os textos para responder às questões 22 e 23.\n\nTexto 1\n\nNenhum documento permite afirmar que Pedro Álvares Cabral partira de Lisboa com o propósito de descobrir novas terras. A intencionalidade da descoberta não encontra fundamento em nenhuma das testemunhas, seja Pero Vaz de Caminha, Mestre João ou o piloto anônimo. A armada partiu com destino à Índia, e foi só isso.\n(Joaquim Romero de Magalhães. “Quem descobriu o Brasil?”. In: Luciano Figueiredo. História do Brasil para ocupados, 2013.)\n\nTexto 2\n\nQuando Pedro Álvares Cabral e seus homens chegaram à costa da atual Bahia em 1500, não havia, obviamente, nem Brasil nem brasileiros. Pode ser, como querem muitos historiadores, que outros tenham andado por ali antes, mas disso não ficou registro consistente, e foram Pero Vaz de Caminha e Mestre João os autores das primeiras narrativas sobre a nova terra e seu céu.\n(Laura de Mello e Souza. “O nome Brasil”. In: Luciano Figueiredo. História do Brasil para ocupados, 2013.)\n\nA afirmação do texto 2 de que “Quando Pedro Álvares Cabral e seus homens chegaram à costa da atual Bahia em 1500, não havia, obviamente, nem Brasil nem brasileiros” é correta, pois",
+    "statementComplete": true
+  },
+  {
+    "number": 24,
+    "topicId": "his_brasil_colonia",
+    "subject": "História",
+    "chapter": "Dinâmica Interna da Colonização",
+    "title": "Quilombos: ruptura e vínculo",
+    "concept": "O quilombo negava a escravidão e, ao mesmo tempo, mantinha trocas com a sociedade em volta. A historiografia recente rejeita a imagem do isolamento total.",
+    "steps": [
+      "O texto traz duas afirmações: alternativa concreta à ordem escravista e “parte da sociedade que o reprimia”.",
+      "Buscar a alternativa que preserve as duas.",
+      "Comércio com vizinhos, redes de informação e laços afetivos são conexões regulares.",
+      "O quilombo resulta da lógica escravista (nasce da fuga) e se articula a comunidades próximas.",
+      "Alternativa C."
+    ],
+    "trap": "“Completo isolamento” é a imagem tradicional e contraria a frase sobre os vínculos.",
+    "retrieval": [
+      "Que vínculos o texto lista?",
+      "Por que as autoridades o temiam?"
+    ],
+    "transfer": "Exercício autoral: Um quilombo vendia farinha a taberneiros. Como isso ajudava sua defesa?",
+    "criteria": [
+      "Cita acesso a mercadorias e a avisos sobre expedições.",
+      "Relaciona comércio e sobrevivência."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "de permanência provisória, a que os fugitivos recorriam até que conseguissem alforria ou pudessem escapar para países vizinhos, onde a escravidão já havia sido abolida."
+      },
+      {
+        "id": "b",
+        "text": "tolerados pelos organismos policiais e repressivos da colônia, pois continham áreas importantes de produção de alimentos, que contribuíam para alimentação dos escravizados."
+      },
+      {
+        "id": "c",
+        "text": "articulados à ordem estabelecida da sociedade colonial, pois resultavam da lógica do escravismo e, ao mesmo tempo, mantinham conexões regulares com comunidades e cidades próximas."
+      },
+      {
+        "id": "d",
+        "text": "de refúgio, que conseguiam sustentar-se e garantir a sobrevivência daqueles que neles se abrigavam, a partir da autossuficiência econômica e do completo isolamento."
+      },
+      {
+        "id": "e",
+        "text": "de extrema violência, cujos moradores sofriam tanto com os ataques sistemáticos de bandeirantes quanto com a tirania dos chefes, que reproduziam internamente a lógica escravista da sociedade."
+      }
+    ],
+    "pages": [
+      9
+    ],
+    "statement": "O quilombo significou uma alternativa concreta à ordem escravista — e, por isso, tornou-se um problema real e bastante amedrontador para a sociedade colonial e para as autoridades, que precisavam combatê-lo de modo sistemático. Mas, ao mesmo tempo, o quilombo era parte da sociedade que o reprimia, em função dos diversos vínculos que tinha com os diferentes setores desta. Tais vínculos, de natureza muito variada, incluíam a criação de toda sorte de relações comerciais com as populações vizinhas, a formação de redes mais ou menos complexas para obtenção de informações e, como não poderia deixar de ser, o cultivo de um sem-número de laços afetivos e amorosos que se entrecruzavam nas periferias urbanas e nas fazendas.\n(Lilia M. Schwarcz e Heloisa M. Starling. Brasil: uma biografia, 2018.)\n\nOs quilombos existentes no Brasil colonial podem ser caracterizados como espaços",
+    "statementComplete": true
+  },
+  {
+    "number": 25,
+    "topicId": "fil_niilismo_existencialismo",
+    "subject": "Filosofia",
+    "chapter": "Foucault e as Relações de Poder",
+    "title": "O panóptico e a vigilância",
+    "concept": "No panóptico, o preso não sabe quando é observado e passa a vigiar a si mesmo. Foucault vê aí o modelo do poder disciplinar: discreto, contínuo e aplicado a cada indivíduo.",
+    "steps": [
+      "Bentham propõe o projeto no fim do século XVIII, para presídios, hospitais, fábricas e escolas.",
+      "Situar a origem no contexto e procurar um equivalente atual.",
+      "Fim do XVIII: Iluminismo, racionalidade, controle eficiente de cada indivíduo separado em sua cela.",
+      "Hoje, as câmeras de segurança repetem o princípio: um olhar que pode estar ativo a qualquer hora e regula condutas.",
+      "Alternativa A."
+    ],
+    "trap": "O absolutismo punia de modo espetacular e centralizado. O texto descreve o contrário: poder sutil, que chega aos corpos e gestos.",
+    "retrieval": [
+      "Por que a luz captura melhor que o escuro da masmorra?",
+      "O que acontece com quem não sabe se é observado?"
+    ],
+    "transfer": "Exercício autoral: Uma empresa avisa que pode ler os e-mails a qualquer momento. Por que isso muda a conduta mesmo sem leitura?",
+    "criteria": [
+      "Aponta a incerteza da vigilância.",
+      "Relaciona à autovigilância do panóptico."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "à lógica do individualismo e da racionalidade difundidos no Iluminismo, e hoje manifesta-se indiretamente no uso sistemático de câmeras de segurança para a vigilância do cotidiano."
+      },
+      {
+        "id": "b",
+        "text": "à defesa do igualitarismo social proposta pelos formuladores das doutrinas socialistas, e hoje manifesta-se nos projetos arquitetônicos de prisões e quartéis desenvolvidos nos países comunistas."
+      },
+      {
+        "id": "c",
+        "text": "ao predomínio da visão sobre os outros sentidos nas sociedades orientais tradicionais, e hoje expressa-se na presença de aparelhos de televisão na maioria das residências e dos estabelecimentos comerciais."
+      },
+      {
+        "id": "d",
+        "text": "ao esforço de centralização do poder no âmbito do absolutismo monárquico e da formação dos Estados modernos, e hoje expressa-se na ação repressiva e controladora dos regimes totalitários."
+      },
+      {
+        "id": "e",
+        "text": "à luta pela democratização nas sociedades ocidentais contemporâneas, e hoje manifesta-se no amplo direito de acesso à informação e à expressão proporcionado pela internet e pelas redes sociais."
+      }
+    ],
+    "pages": [
+      10
+    ],
+    "statement": "Observe as imagens e leia o texto.\n\n[Imagem 1: planta e corte do panóptico, edifício circular com celas em anel e uma torre no centro.]\nProjeto do panóptico, novo modelo de vigilância, proposto por Jeremy Bentham no final do século XVIII, para ser utilizado em presídios e outros espaços que exigissem controle rigoroso.\n\n[Imagem 2: fotografia do interior de um presídio circular abandonado, com fileiras de celas voltadas para uma torre central.]\nPresídio da Ilha de Pinos, em Cuba, construído no final da década de 1920, a partir do modelo do panóptico, e hoje abandonado.\n(https://medium.com)\n\nO princípio é: na periferia, uma construção em anel; no centro, uma torre; esta possui grandes janelas que se abrem para a parte interior do anel. A construção periférica é dividida em celas, cada uma ocupando toda a largura da construção. Estas celas têm duas janelas: uma abrindo-se para o interior, correspondendo às janelas da torre; outra, dando para o exterior, permite que a luz atravesse a cela de um lado a outro. Basta então colocar um vigia na torre central e em cada cela trancafiar um louco, um doente, um condenado, um operário ou um estudante. Devido ao efeito de contraluz, pode-se perceber da torre, recortando-se na luminosidade, as pequenas silhuetas prisioneiras nas celas da periferia. Em suma, inverte-se o princípio da masmorra; a luz e o olhar de um vigia captam melhor que o escuro que, no fundo, protegia. […]\n\nAs mudanças econômicas do século XVIII tornaram necessário fazer circular os efeitos do poder por canais cada vez mais sutis, chegando até os próprios indivíduos, seus corpos, seus gestos, cada um de seus desempenhos cotidianos. Que o poder, mesmo tendo uma multiplicidade de homens a gerir, seja tão eficaz quanto se ele se exercesse sobre um só. […] Bentham […] coloca o problema da visibilidade, mas pensando em uma visibilidade organizada inteiramente em torno de um olhar dominador e vigilante. Ele faz funcionar o projeto de uma visibilidade universal, que agiria em proveito de um poder rigoroso e meticuloso.\n(Michel Foucault. Microfísica do poder, 1979.)\n\nO projeto do panóptico de Bentham associou-se, na origem,",
+    "statementComplete": true
+  },
+  {
+    "number": 26,
+    "topicId": "his_moderna_iluminismo",
+    "subject": "História",
+    "chapter": "Absolutismo",
+    "title": "As revoluções inglesas como revoluções burguesas",
+    "concept": "Chama-se burguesa a revolução que remove obstáculos políticos ao avanço de comerciantes e proprietários. Na Inglaterra, de 1640 a 1689, o Parlamento limitou o rei.",
+    "steps": [
+      "Pergunta-se por que alguns historiadores falam em primeiras revoluções burguesas.",
+      "Listar resultados: Atos de Navegação, fim do poder absoluto, Declaração de Direitos de 1689.",
+      "Com o Parlamento mais forte e o comércio protegido, os interesses mercantis ganharam espaço político e econômico.",
+      "Esse é o sentido de ampliar a atuação política e comercial dos comerciantes.",
+      "Alternativa B."
+    ],
+    "trap": "A república de Cromwell durou pouco; a monarquia voltou em 1660. E a nobreza não perdeu a influência política.",
+    "retrieval": [
+      "O que os Atos de Navegação favoreciam?",
+      "Que forma de governo resultou de 1689?"
+    ],
+    "transfer": "Exercício autoral: Por que a Revolução Francesa de 1789 também é chamada de burguesa?",
+    "criteria": [
+      "Cita o fim dos privilégios de nascimento.",
+      "Relaciona às condições de propriedade e comércio."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "suprimiram a interferência política da nobreza e separaram Estado e Igreja."
+      },
+      {
+        "id": "b",
+        "text": "ampliaram o espaço de atuação política e comercial dos comerciantes britânicos."
+      },
+      {
+        "id": "c",
+        "text": "eliminaram o sistema monárquico e implantaram uma estrutura republicana."
+      },
+      {
+        "id": "d",
+        "text": "proporcionaram o surgimento de legislação trabalhista para a cidade e o campo."
+      },
+      {
+        "id": "e",
+        "text": "impediram a expansão do Estado democrático e da participação política direta."
+      }
+    ],
+    "pages": [
+      11
+    ],
+    "statement": "As revoluções inglesas do século XVII são consideradas, por alguns historiadores, as primeiras revoluções burguesas, pois",
+    "statementComplete": true
+  },
+  {
+    "number": 27,
+    "topicId": "his_imperialismo_guerras",
+    "subject": "História",
+    "chapter": "O Nazismo na Alemanha",
+    "title": "A guerra na ideologia nazista",
+    "concept": "O nazismo combinou nacionalismo militarista e darwinismo social: a luta seria a lei da História e ordenaria pessoas, “raças” e nações.",
+    "steps": [
+      "O autor diz que os nazistas repetem a exaltação militar anterior e veem na guerra o ponto mais alto de uma decisão.",
+      "Avaliar se cada alternativa respeita o texto e a ideologia.",
+      "Glorificar a guerra é celebrar o passado militar alemão e tomar o conflito como prova de superioridade.",
+      "Daí a centralidade do conflito como hierarquizador de pessoas e nações.",
+      "Alternativa D."
+    ],
+    "trap": "A Alemanha venceu a Guerra Franco-Prussiana; as perdas vieram do Tratado de Versalhes. Esse detalhe derruba a alternativa do “soerguimento”.",
+    "retrieval": [
+      "Que tratado alimentava o ressentimento alemão?",
+      "Como o darwinismo social justificava a guerra?"
+    ],
+    "transfer": "Exercício autoral: Por que o culto ao herói morto em combate interessa a um regime militarista?",
+    "criteria": [
+      "Relaciona sacrifício individual e obediência ao Estado.",
+      "Cita a mobilização para novas guerras."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "os nazistas acreditavam que “a guerra era o cume de uma decisão de cuja verdade não se poderia escapar”, pois defendiam, nos seus textos teóricos, que os humanos são, no estado de natureza, bons selvagens."
+      },
+      {
+        "id": "b",
+        "text": "os nazistas reproduziram a “exaltação dos valores militares” da literatura nacionalista, pois identificavam-se aos valores e princípios socialistas dos principais autores alemães do século XIX."
+      },
+      {
+        "id": "c",
+        "text": "o “soerguimento do orgulho nacional” associa-se à necessidade de recuperar os territórios perdidos pela Alemanha na Guerra Franco-Prussiana e ao sucesso da ocupação militar nazista da Polônia e da União Soviética."
+      },
+      {
+        "id": "d",
+        "text": "a “glorificação da guerra” relaciona-se ao enaltecimento das campanhas militares dos alemães na História e à sustentação, pela ideologia nazista, da centralidade do conflito como hierarquizador de pessoas e nações."
+      },
+      {
+        "id": "e",
+        "text": "a “glorificação do heroísmo” relaciona-se à mitificação de ações de guerreiros individuais, que atuam no campo de batalha mesmo em condição de inferioridade numérica e de armamentos."
+      }
+    ],
+    "pages": [
+      11
+    ],
+    "statement": "A glorificação da guerra e do heroísmo já era tema constante na literatura nacionalista […]; os escritores nazistas só vieram repetir os clichês já surrados de exaltação dos valores militares, do sacrifício, da força da guerra como fator de soerguimento do orgulho nacional. […]\n\nPara o nazismo, a guerra era o cume de uma decisão de cuja verdade não se poderia escapar. Sabiam que tudo estava sendo jogado nela.\n(Alcir Lenharo. Nazismo: o triunfo da vontade, 1986.)\n\nNo contexto histórico descrito,",
+    "statementComplete": true
+  },
+  {
+    "number": 28,
+    "topicId": "his_republica_liberal_atual",
+    "subject": "História",
+    "chapter": "Regime Militar (1964-1985) I",
+    "title": "A charge de Ziraldo e o AI-5",
+    "concept": "O AI-5, de 13 de dezembro de 1968, permitiu fechar o Congresso, cassar mandatos, censurar e suspender o habeas corpus em crimes políticos.",
+    "steps": [
+      "Uma cobra avisa o elefante de que a situação pesa para as cobras; ele diz o óbvio, que não é cobra, e ouve: “Prova pra eles”.",
+      "Ler quem são “as cobras” e “eles”.",
+      "“Cobra” é quem o regime chama de inimigo. Nem um elefante, que claramente não é cobra, está livre: “Prova pra eles” inverte o ônus, e o acusado precisa provar inocência.",
+      "Quando qualquer um pode ser suspeito e não há garantias, a sociedade está distante do regime e os direitos se dissolvem.",
+      "Alternativa E."
+    ],
+    "trap": "A charge não mostra uma população alheia nem notícias falsas; mostra medo diante do arbítrio.",
+    "retrieval": [
+      "O que o AI-5 suspendeu em crimes políticos?",
+      "Que princípio jurídico a fala “prova pra eles” viola?"
+    ],
+    "transfer": "Exercício autoral: Explique por que a presunção de inocência depende do habeas corpus.",
+    "criteria": [
+      "Define que a prova cabe a quem acusa.",
+      "Explica que o habeas corpus permite contestar a prisão ilegal."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "a alienação de parte expressiva da sociedade ante o cenário político e a difusão de notícias falsas."
+      },
+      {
+        "id": "b",
+        "text": "a solidez das instituições políticas republicanas e a disseminação do medo por traidores dos interesses nacionais."
+      },
+      {
+        "id": "c",
+        "text": "o contraste entre o esforço militar de corrigir os rumos do país e a desconfiança da sociedade civil."
+      },
+      {
+        "id": "d",
+        "text": "o poder dos grupos sociais e políticos fortes e consolidados e a incerteza entre os setores populares."
+      },
+      {
+        "id": "e",
+        "text": "o distanciamento entre a sociedade e o regime político e a dissolução das garantias e dos direitos democráticos."
+      }
+    ],
+    "pages": [
+      11
+    ],
+    "statement": "Observe a charge de Ziraldo, originalmente publicada em 1968.\n\n[Charge com o título “Aí, o AI-5”. Duas cobras cercam um elefante. Uma avisa: “Te cuida que a barra tá pesando para as cobras.” O elefante responde: “Mas… eu não sou cobra.” A outra cobra retruca: “Prova pra eles…”]\n(Renato Lemos (org.). Uma história do Brasil através da caricatura: 1840-2006, 2006.)\n\nO diálogo entre o elefante e as cobras, associado à decretação do Ato Institucional número 5, sugere",
+    "statementComplete": true
+  },
+  {
+    "number": 29,
+    "topicId": "geo_globalizacao_economica",
+    "subject": "Geografia",
+    "chapter": "Globalização e Processos Econômicos Atuais",
+    "title": "O espaço de consumo e o que ele esconde",
+    "concept": "Lojas e shoppings são espaços planejados para vender. A geografia crítica pergunta que interesses organizam luz, percurso e localização.",
+    "steps": [
+      "O texto fala de “zonas de sombra” e de lugares de troca que refletem luzes e atrapalham a visão.",
+      "Traduzir a metáfora: o que a aparência agradável oculta?",
+      "Oculta a finalidade de vender e acumular, e as estratégias que conduzem o consumidor.",
+      "As intencionalidades se ligam à reprodução do capital e ao controle do mercado.",
+      "Alternativa A."
+    ],
+    "trap": "O geomarketing existe, mas vem acompanhado de “redistribuição de renda”, que não é objetivo desses espaços.",
+    "retrieval": [
+      "Que são as “zonas de sombra” do texto?",
+      "O que significa reprodução do capital?"
+    ],
+    "transfer": "Exercício autoral: Por que supermercados põem o leite no fundo da loja?",
+    "criteria": [
+      "Explica o percurso obrigatório diante de outros produtos.",
+      "Relaciona a organização do espaço ao aumento das vendas."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "a reprodução do capital e as estratégias de controle do mercado."
+      },
+      {
+        "id": "b",
+        "text": "a acumulação de bens de produção e a revolução tecnológica nas indústrias."
+      },
+      {
+        "id": "c",
+        "text": "a redistribuição de renda e a aplicação de técnicas do geomarketing."
+      },
+      {
+        "id": "d",
+        "text": "o artifício da obsolescência programada e a função social da propriedade."
+      },
+      {
+        "id": "e",
+        "text": "o superávit das balanças comerciais e as políticas de compartilhamento de produtos."
+      }
+    ],
+    "pages": [
+      12
+    ],
+    "statement": "Quando se consideram para análise os lugares onde realizamos atividades corriqueiras, banais, do dia a dia, com os quais temos intimidade, as zonas de sombra do objeto não se revelam com facilidade, porque a própria evidência do aparente seduz tanto que obscurece nossa leitura, nosso entendimento do que está oculto, daquilo que é da mais profunda essência do objeto. Na sociedade urbanizada, os lugares onde se realizam as trocas de mercadorias parecem, hoje, especialmente afeitos a refletir luzes que, embora não ceguem, podem impedir-nos de ver com clareza do que realmente se trata.\n(Silvana Maria Pintaudi. “O consumo do espaço de consumo”. In: Márcio Piñon de Oliveira et al (orgs.). O Brasil, a América Latina e o mundo, 2008.)\n\nAs intencionalidades dos objetos e os espaços de consumo tratados no excerto se relacionam, dentre outros fatores, com",
+    "statementComplete": true
+  },
+  {
+    "number": 30,
+    "topicId": "geo_globalizacao_economica",
+    "subject": "Geografia",
+    "chapter": "Unilateralismo e Multilateralismo",
+    "title": "As pautas do Fórum Social Mundial",
+    "concept": "O Fórum Social Mundial nasceu em Porto Alegre, em 2001, em contraponto ao Fórum Econômico Mundial de Davos. Seu lema é “um outro mundo é possível”.",
+    "steps": [
+      "O quadro critica finanças especulativas, desigualdade, guerras, destruição ambiental e limites da democracia representativa.",
+      "Procurar o fórum que nasce da sociedade civil e contesta o modelo vigente.",
+      "O conjunto é uma crítica à globalização neoliberal, com defesa da democracia participativa.",
+      "São pautas do Fórum Social Mundial, que reivindica outro modelo de globalização.",
+      "Alternativa C."
+    ],
+    "trap": "Davos discute problemas parecidos, mas reúne empresas e governos e não contesta o sistema financeiro nesses termos.",
+    "retrieval": [
+      "Onde e quando surgiu o Fórum Social Mundial?",
+      "A que fórum ele se opõe?"
+    ],
+    "transfer": "Exercício autoral: Uma pauta pede taxar transações financeiras especulativas. Em qual dos dois fóruns ela é típica? Por quê?",
+    "criteria": [
+      "Aponta o Fórum Social Mundial.",
+      "Justifica pela crítica às finanças globais."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "do Tribunal de Haia, que é constituído por uma rede de voluntários organizada para fiscalizar os interesses de ONGs globais."
+      },
+      {
+        "id": "b",
+        "text": "da Organização para Cooperação e Desenvolvimento Econômico, que compõe um foro de análises sobre políticas governamentais."
+      },
+      {
+        "id": "c",
+        "text": "do Fórum Social Mundial, cujos fundamentos sociais e políticos consistem em reivindicar outro modelo de globalização."
+      },
+      {
+        "id": "d",
+        "text": "da Organização das Nações Unidas, cujos objetivos englobam a criação de leis internacionais."
+      },
+      {
+        "id": "e",
+        "text": "do Fórum Econômico Mundial, que defende o combate ao subdesenvolvimento por meio de reformas socioambientais amplas."
+      }
+    ],
+    "pages": [
+      12
+    ],
+    "statement": "Analise o quadro, que apresenta assuntos debatidos em determinada organização internacional.\n\nDebates e críticas realizadas\n\n1. \u0007Ao sistema financeiro internacional desregulado e especulativo.\n\n2. \u0007Às desigualdades sociais manifestas em diversas escalas.\n\n3. \u0007Às várias formas de violação dos direitos humanos e sociais nas diferentes regiões do planeta.\n\n4. \u0007Aos limites da democracia representativa, com defesa da democracia participativa.\n\n5. \u0007Às práticas autoritárias e antidemocráticas levadas a cabo por governantes.\n\n6. \u0007Às guerras predatórias com fins econômicos.\n\n7. \u0007À destruição da biodiversidade e dos ecossistemas do planeta.\n\n8. \u0007Ao consumo exagerado e ambientalmente insustentável.\n(Kazuo Nakano e Vanessa Marx. www.diplomatique.org.br, 05.04.2009. Adaptado.)\n\nOs oito itens listados no quadro são pautas históricas",
+    "statementComplete": true
+  },
+  {
+    "number": 31,
+    "topicId": "geo_economica_brasil",
+    "subject": "Geografia",
+    "chapter": "O Espaço Industrial Brasileiro II",
+    "title": "Telecomunicações e desconcentração industrial",
+    "concept": "Com telecomunicações, a empresa separa fábrica e comando: produz onde custa menos e decide onde estão bancos, serviços e poder.",
+    "steps": [
+      "O texto fala do jogo entre “separação material das atividades” e “unificação organizacional dos comandos”.",
+      "Traduzir as duas partes para a indústria brasileira.",
+      "Separação material: fábricas saem da Grande São Paulo para o interior e outros estados. Unificação dos comandos: sedes continuam na capital.",
+      "É a desconcentração industrial paulista com centros corporativos ainda centralizados.",
+      "Alternativa D."
+    ],
+    "trap": "“Uniformizou as possibilidades” ignora que a rede chega de forma desigual ao território.",
+    "retrieval": [
+      "Que função permanece em São Paulo?",
+      "O que são forças centrípetas e centrífugas nesse processo?"
+    ],
+    "transfer": "Exercício autoral: Uma montadora abre fábrica em Goiás e mantém a diretoria em São Paulo. Que parte do texto isso ilustra?",
+    "criteria": [
+      "Associa a fábrica à separação material.",
+      "Associa a diretoria à unificação dos comandos."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "o avanço de indicadores sociais, uma vez que facilitou o contato entre pessoas que habitam regiões remotas."
+      },
+      {
+        "id": "b",
+        "text": "o anonimato em mensagens eletrônicas, ainda que informações pessoais alimentem bancos de dados de empresas privadas."
+      },
+      {
+        "id": "c",
+        "text": "a participação das cidades na globalização, o que uniformizou as possibilidades de apropriação dos espaços pelo capital."
+      },
+      {
+        "id": "d",
+        "text": "a desconcentração industrial paulista, embora os centros corporativos estratégicos tenham permanecido centralizados."
+      },
+      {
+        "id": "e",
+        "text": "o rompimento do paradigma técnico-científico-informacional, o que contribuiu para democratizar a troca de mensagens entre as pessoas."
+      }
+    ],
+    "pages": [
+      13
+    ],
+    "statement": "A revolução das telecomunicações, iniciada no Brasil dos anos 70, foi um marco no processo de reticulação do território. Novos recortes espaciais, estruturados a partir de forças centrípetas e centrífugas, decorriam de uma nova ordem, de uma divisão territorial do trabalho em processo de realização. Do telégrafo ao telefone e ao telex, do fax e do computador ao satélite, à fibra óptica e à internet, o desenvolvimento das telecomunicações participou vigorosamente do jogo entre separação material das atividades e unificação organizacional dos comandos.\n(Milton Santos e María Laura Silveira. O Brasil, 2006.)\n\nNo Brasil, a revolução das telecomunicações possibilitou",
+    "statementComplete": true
+  },
+  {
+    "number": 32,
+    "topicId": "geo_populacao_urbana_brasil",
+    "subject": "Geografia",
+    "chapter": "Estrutura Étnica e Fluxos Migratórios",
+    "title": "Crescimento horizontal da população",
+    "concept": "Crescimento vertical (vegetativo) = nascimentos − mortes. Crescimento horizontal = imigração − emigração, ou saldo migratório.",
+    "steps": [
+      "O enunciado pede a característica do crescimento horizontal na formação brasileira.",
+      "Separar alternativas sobre natalidade e mortalidade das que tratam de migração.",
+      "Só uma fala de saldo positivo de imigrantes, com destaque para portugueses entre os séculos XVI e XX.",
+      "Entrar mais gente do que sair é o crescimento horizontal.",
+      "Alternativa B."
+    ],
+    "trap": "Natalidade, mortalidade e longevidade pertencem ao crescimento vertical. O adjetivo “horizontal” não tem a ver com pirâmide larga.",
+    "retrieval": [
+      "Como se calcula o crescimento vegetativo?",
+      "O que indica um saldo migratório negativo?"
+    ],
+    "transfer": "Exercício autoral: Num ano nasceram 900, morreram 400, chegaram 150 e saíram 250 pessoas. Calcule os dois crescimentos.",
+    "criteria": [
+      "Vertical: +500.",
+      "Horizontal: −100; total +400."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "pela manutenção no território de povos dele originários, especificamente comunidades indígenas estabelecidas antes do século XVI."
+      },
+      {
+        "id": "b",
+        "text": "pelo saldo positivo na participação de imigrantes na população, sobretudo de portugueses entre os séculos XVI e XX."
+      },
+      {
+        "id": "c",
+        "text": "pelo espraiamento na base da pirâmide etária nacional, fato que possibilitou a ocupação e a posse territorial entre os séculos XVI e XVIII."
+      },
+      {
+        "id": "d",
+        "text": "pela ampliação da longevidade, que aumentou em números absolutos a densidade demográfica nacional no século XX."
+      },
+      {
+        "id": "e",
+        "text": "pela disparidade entre as taxas de natalidade e de mortalidade, condição que contribuiu para o bônus demográfico no século XX."
+      }
+    ],
+    "pages": [
+      13
+    ],
+    "statement": "O crescimento horizontal, conceito demográfico importante para a compreensão do processo de formação da população brasileira, caracteriza-se",
+    "statementComplete": true
+  },
+  {
+    "number": 33,
+    "topicId": "geo_fisica_brasil",
+    "subject": "Geografia",
+    "chapter": "Biogeografia do Brasil II",
+    "title": "Campinarana, a vegetação da areia amazônica",
+    "concept": "A campinarana ocorre sobretudo na bacia do Rio Negro, em solos arenosos, encharcados e pobres. O IBGE a divide em florestada, arborizada, arbustiva e gramíneo-lenhosa.",
+    "steps": [
+      "Quatro blocos vão de mata densa e fina a campo com poucos arbustos.",
+      "Observar o conjunto: troncos finos e próximos no bloco 1 e palmeiras no bloco 2.",
+      "A sequência florestada, arborizada, arbustiva e gramíneo-lenhosa é a da campinarana no manual do IBGE.",
+      "A formação é típica da Amazônia.",
+      "Alternativa A."
+    ],
+    "trap": "O cerrado (savana) também vai do fechado ao campo, mas tem árvores tortas e espaçadas, e o IBGE usa ali o termo “parque”. O desenho mostra troncos retos e finos.",
+    "retrieval": [
+      "Que tipo de solo sustenta a campinarana?",
+      "Em que bacia ela é mais comum?"
+    ],
+    "transfer": "Exercício autoral: Por que uma região chuvosa como o Rio Negro pode ter vegetação baixa?",
+    "criteria": [
+      "Cita solo arenoso e pobre, com encharcamento.",
+      "Conclui que a chuva sozinha não determina a vegetação."
+    ],
+    "difficulty": "hard",
+    "options": [
+      {
+        "id": "a",
+        "text": "da campinarana, formação típica da Amazônia."
+      },
+      {
+        "id": "b",
+        "text": "da savana, formação típica da região Centro-Oeste."
+      },
+      {
+        "id": "c",
+        "text": "da caatinga, formação típica do sertão nordestino."
+      },
+      {
+        "id": "d",
+        "text": "da restinga, formação típica das planícies costeiras."
+      },
+      {
+        "id": "e",
+        "text": "da pradaria, formação típica dos pampas gaúchos."
+      }
+    ],
+    "pages": [
+      13
+    ],
+    "statement": "Examine os blocos-diagramas.\n\n[Quatro blocos-diagramas de vegetação. 1 – Florestada: árvores finas, retas e muito próximas. 2 – Arborizada: árvores menores e palmeiras sobre vegetação baixa densa. 3 – Arbustiva: poucas árvores finas e espaçadas sobre estrato baixo. 4 – Gramíneo-lenhosa: campo aberto com raros arbustos.]\n(IBGE. Manual técnico da vegetação brasileira, 2012.)\n\nEsses blocos-diagramas apresentam fisionomias",
+    "statementComplete": true
+  },
+  {
+    "number": 34,
+    "topicId": "geo_fisica_brasil",
+    "subject": "Geografia",
+    "chapter": "Climatologia do Brasil",
+    "title": "Métodos da previsão do tempo",
+    "concept": "Sinótico vem de “visão de conjunto”: cartas com frentes, massas de ar e pressão observadas no mesmo horário. Métodos estatísticos usam séries passadas; os físicos resolvem equações da atmosfera.",
+    "steps": [
+      "Três métodos são citados juntos: sinóticos, estatísticos e físicos.",
+      "Perguntar que atividade usa cartas sinóticas.",
+      "É a meteorologia, na previsão do tempo.",
+      "A precisão cai com o prazo: prever amanhã é mais seguro que prever daqui a quinze dias. A alternativa menciona essa relação.",
+      "Alternativa A."
+    ],
+    "trap": "Modelar relevo também usa estatística, mas não carta sinótica. A palavra-chave é “sinóticos”.",
+    "retrieval": [
+      "O que mostra uma carta sinótica?",
+      "Por que a previsão de longo prazo é menos precisa?"
+    ],
+    "transfer": "Exercício autoral: Diferencie “vai chover amanhã em Santos” de “o verão de Santos é chuvoso”.",
+    "criteria": [
+      "Classifica a primeira como tempo.",
+      "Classifica a segunda como clima."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "realizar a previsão do tempo, cuja precisão relaciona-se com o período de tempo desejado."
+      },
+      {
+        "id": "b",
+        "text": "aprimorar os modelos de intervenção urbanística, cuja intenção social demanda equipamentos públicos específicos."
+      },
+      {
+        "id": "c",
+        "text": "formular o plano diretor, cuja análise demonstra para os gestores as potencialidades de cada espaço."
+      },
+      {
+        "id": "d",
+        "text": "elaborar a modelagem do relevo, cuja análise interessa a setores estratégicos de exploração mineral."
+      },
+      {
+        "id": "e",
+        "text": "propor novas rotas de cabotagem, cujas informações comerciais subsidiam a tomada de decisão entre países parceiros."
+      }
+    ],
+    "pages": [
+      13
+    ],
+    "statement": "Métodos sinóticos, estatísticos e físicos são comumente empregados para",
+    "statementComplete": true
+  },
+  {
+    "number": 35,
+    "topicId": "geo_climatologia_socioambiental",
+    "subject": "Geografia",
+    "chapter": "Geopolítica Ambiental",
+    "title": "Convenção de Basileia e o tráfico de lixo",
+    "concept": "A Convenção de Basileia (1989) controla o transporte de resíduos perigosos entre países e exige consentimento prévio do país que recebe.",
+    "steps": [
+      "O texto trata da exportação ilegal de lixo pelos portos europeus.",
+      "Associar cada acordo ao seu tema.",
+      "Basileia: resíduos perigosos. Cartagena: organismos modificados. Paris: clima. Montreal: camada de ozônio. Genebra: vítimas de guerra.",
+      "A exportação de materiais tóxicos contraria Basileia.",
+      "Alternativa A."
+    ],
+    "trap": "As alternativas acrescentam temas falsos aos acordos certos, como “resíduos” em Cartagena. Decore o assunto principal de cada um.",
+    "retrieval": [
+      "De que trata o Protocolo de Cartagena?",
+      "O que a Convenção de Basileia exige antes do envio?"
+    ],
+    "transfer": "Exercício autoral: Um navio leva pilhas usadas a outro país como “doação”. Que acordo pode estar sendo violado?",
+    "criteria": [
+      "Cita Basileia.",
+      "Justifica pelo resíduo perigoso disfarçado."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "na Convenção de Basileia sobre o controle de movimentos transfronteiriços de resíduos perigosos e seu depósito."
+      },
+      {
+        "id": "b",
+        "text": "na Convenção de Genebra sobre o direito humanitário internacional à recuperação e à proteção do meio ambiente."
+      },
+      {
+        "id": "c",
+        "text": "no Protocolo de Cartagena sobre a biossegurança no campo da transferência, da manipulação e do uso seguro de resíduos."
+      },
+      {
+        "id": "d",
+        "text": "no Acordo de Paris sobre alterações climáticas provocadas pela interferência humana negativa no planeta."
+      },
+      {
+        "id": "e",
+        "text": "no Protocolo de Montreal sobre a substituição de substâncias nocivas ao meio ambiente em bens de consumo não duráveis."
+      }
+    ],
+    "pages": [
+      14
+    ],
+    "statement": "No mundo todo, o trato do lixo aparece como um ramo da nova dark economy, um negócio em que empresas agem em simbiose com o crime organizado, as chamadas ecomáfias. Se levarmos em conta que o comércio mundial faz transitar entre os portos cerca de 500 milhões de contêineres por ano, pode-se ter uma ideia da dificuldade de se deter o aumento do tráfico ilegal de lixo. Estima-se que 16% das exportações de lixo pelo porto de Rotterdam sejam ilegais. E nos outros portos europeus, como os de Antuérpia e Hamburgo, a porcentagem de exportações ilegais de lixo deve ser maior, inclusive porque as multas são baixas.\n(Luiz César Marques Filho. Capitalismo e colapso ambiental, 2018. Adaptado.)\n\nA exportação de materiais potencialmente tóxicos contraria o estabelecido",
+    "statementComplete": true
+  },
+  {
+    "number": 36,
+    "topicId": "geo_hidrogeografia",
+    "subject": "Geografia",
+    "chapter": "Geopolítica dos Recursos Hídricos",
+    "title": "A retração do Mar de Aral",
+    "concept": "O Aral era um lago alimentado pelos rios Amu Daria e Syr Daria. A partir dos anos 1960, a União Soviética desviou essas águas para irrigar algodão.",
+    "steps": [
+      "Mapas de 1960 a 2014 mostram a água encolhendo entre Cazaquistão e Uzbequistão.",
+      "Identificar o corpo de água e depois a causa.",
+      "Fronteira cazaque-uzbeque e rios Syr e Amu Daria: é o Mar de Aral.",
+      "A redução decorre do desvio dos rios para a irrigação de cultivos.",
+      "Alternativa D."
+    ],
+    "trap": "Duas alternativas citam o Aral. Reservatórios existem, mas a causa principal é a irrigação, sobretudo do algodão.",
+    "retrieval": [
+      "Que rios alimentavam o Aral?",
+      "Que cultura foi irrigada com o desvio?"
+    ],
+    "transfer": "Exercício autoral: Cite duas consequências, para os moradores, de um lago que seca e fica salgado.",
+    "criteria": [
+      "Menciona o fim da pesca.",
+      "Menciona poeira salgada e problemas de saúde ou solo."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "Mar Morto, que teve sua capacidade comprometida ao servir, sem custos, os cinturões industriais de seu entorno."
+      },
+      {
+        "id": "b",
+        "text": "Mar Morto, que apresentou balanço hídrico negativo e aumento excessivo na salinidade de suas águas."
+      },
+      {
+        "id": "c",
+        "text": "Mar de Aral, que teve sua extensão reduzida em resposta à criação, a montante, de reservatórios para hidrelétricas."
+      },
+      {
+        "id": "d",
+        "text": "Mar de Aral, que sofreu redução ao longo das últimas décadas pelo desvio de suas águas para a irrigação de cultivos."
+      },
+      {
+        "id": "e",
+        "text": "Mar Morto, que perdeu seu volume ao servir de recarga para o aquífero transfronteiriço de maior extensão no continente asiático."
+      }
+    ],
+    "pages": [
+      14
+    ],
+    "statement": "Examine os mapas e leia o excerto.\n\n[Quatro mapas do mesmo corpo de água, na fronteira entre Cazaquistão e Uzbequistão, alimentado pelos rios Syr Darya e Amu Darya. 1960: bacia toda ocupada pela água. 1987: margens recuadas. 1999: lago dividido, com grande área seca. 2014: restam uma faixa estreita a oeste e uma pequena porção ao norte, separada por barragem.]\n(https://cdn.britannica.com. Adaptado.)\n\nEssa área da Ásia Central é um lembrete forte do impacto que temos no planeta. Na década de 1960, era o quarto maior corpo de água interior da Terra. Apenas algumas décadas depois, ele quase desapareceu: cobria 68 000 quilômetros quadrados em 1960, agora é 85% menor, devido a ações humanas.\n(Joe Myers. www.weforum.org, 21.02.2020. Adaptado.)\n\nO corpo de água representado no mapa e problematizado no excerto corresponde ao",
+    "statementComplete": true
+  },
+  {
+    "number": 37,
+    "topicId": "fil_niilismo_existencialismo",
+    "subject": "Filosofia",
+    "chapter": "A Escola de Frankfurt e a Indústria Cultural",
+    "title": "Marcuse e o homem unidimensional",
+    "concept": "Para Marcuse, a sociedade industrial avançada controla sem força aparente: oferece bens e, com eles, valores e desejos já prontos.",
+    "steps": [
+      "O texto diz que produtos e diversões “trazem consigo atitudes e hábitos prescritos”.",
+      "Achar a palavra que resume o processo: doutrinação que vira estilo de vida.",
+      "Prescrever hábitos e reações é impor cultura ao indivíduo, que a vive como escolha própria.",
+      "A crítica se expressa na imposição cultural de hábitos e atitudes individuais.",
+      "Alternativa E."
+    ],
+    "trap": "A manipulação de “consumidores e produtores” erra o alvo: o texto diz que os produtos prendem os consumidores aos produtores. E a doutrinação “deixa de ser publicidade”.",
+    "retrieval": [
+      "Por que a doutrinação passa despercebida?",
+      "O que quer dizer “unidimensional”?"
+    ],
+    "transfer": "Exercício autoral: Uma pessoa troca de celular todo ano “porque quer”. Como Marcuse questionaria esse querer?",
+    "criteria": [
+      "Fala em necessidade criada pelo sistema.",
+      "Relaciona consumo e conformismo."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "manipulação, pela propaganda, de consumidores e produtores."
+      },
+      {
+        "id": "b",
+        "text": "defesa, pela publicidade, de valores masculinos e patriarcais."
+      },
+      {
+        "id": "c",
+        "text": "substituição da pureza do artesanato pela ganância da fábrica."
+      },
+      {
+        "id": "d",
+        "text": "alienação do trabalhador provocada pelo trabalho fabril."
+      },
+      {
+        "id": "e",
+        "text": "imposição cultural de hábitos e atitudes individuais."
+      }
+    ],
+    "pages": [
+      15
+    ],
+    "statement": "Os meios de transporte e comunicação em massa, as mercadorias, casa, alimento e roupa, a produção irresistível da indústria de diversões e informação trazem consigo atitudes e hábitos prescritos, certas reações intelectuais e emocionais que prendem os consumidores mais ou menos agradavelmente aos produtores e, através destes, ao todo. Os produtos doutrinam e manipulam; […] E, ao ficarem esses produtos benéficos à disposição de maior número de indivíduos e de classes sociais, a doutrinação que eles portam deixa de ser publicidade; torna-se um estilo de vida.\n(Herbert Marcuse. A ideologia da sociedade industrial: o homem unidimensional, 1973.)\n\nMarcuse critica o modelo de produção da sociedade industrial, que, segundo o texto, se expressa na",
+    "statementComplete": true
+  },
+  {
+    "number": 38,
+    "topicId": "fil_socrates_platao",
+    "subject": "Filosofia",
+    "chapter": "O Método Socrático e a Maiêutica",
+    "title": "De Tales a Sócrates: do cosmo ao ser humano",
+    "concept": "Os pré-socráticos buscavam a ordem da natureza (physis). Com Sócrates, a pergunta passa a ser como viver, o que é justiça, o que sabemos: ética e política.",
+    "steps": [
+      "Texto 1: kosmos como ordem natural. Texto 2: Sócrates fez a filosofia “descer do céu à terra”.",
+      "Definir a mudança: de que assunto para que assunto?",
+      "Do mundo natural para “o homem” e “o saber humano”.",
+      "Isso é questionar a vida social e política dos seres humanos.",
+      "Alternativa C."
+    ],
+    "trap": "Princípio da natureza e causalidade são exatamente o que ficou para trás. E Sócrates criticava a democracia ateniense em vários pontos.",
+    "retrieval": [
+      "O que significa “desceu do céu à terra”?",
+      "Qual era a pergunta dos pré-socráticos?"
+    ],
+    "transfer": "Exercício autoral: Classifique: “De que são feitas as coisas?” e “O que é uma vida boa?”",
+    "criteria": [
+      "A primeira é pré-socrática.",
+      "A segunda é socrática."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "na defesa dos princípios participativos da democracia ateniense."
+      },
+      {
+        "id": "b",
+        "text": "na busca pela compreensão do princípio fundamental da natureza."
+      },
+      {
+        "id": "c",
+        "text": "no questionamento da vida social e política dos seres humanos."
+      },
+      {
+        "id": "d",
+        "text": "na crítica aos prazeres humanos como finalidade da vida."
+      },
+      {
+        "id": "e",
+        "text": "no desenvolvimento de uma teoria da causalidade."
+      }
+    ],
+    "pages": [
+      15
+    ],
+    "statement": "Texto 1\n\nO significado do termo kosmos para os gregos pré-socráticos liga-se diretamente às ideias de ordem, harmonia e mesmo beleza. […] O cosmo é assim o mundo natural, bem como o espaço celeste, enquanto realidade ordenada de acordo com certos princípios racionais. A ideia básica de cosmo é, portanto, a de uma ordenação racional, uma ordem hierárquica, em que certos elementos são mais básicos, e que se constitui de forma determinada, tendo a causalidade como lei principal.\n(Danilo Marcondes. Iniciação à história da filosofia, 2010.)\n\nTexto 2\n\nQuando a filosofia, pela mão de Sócrates, “desceu do céu à terra”, na sugestiva expressão de Cícero, o homem passou a ser o centro das indagações dos pensadores gregos. Platão atribui ao mestre a busca obsessiva do ser e do saber humanos.\n(João Pedro Mendes. “Considerações sobre humanismo”. Hvmanitas, vol. XLVII, 1995.)\n\nOs textos caracterizam uma mudança importante na história do pensamento filosófico, trazida pela filosofia de Sócrates e que se expressou",
+    "statementComplete": true
+  },
+  {
+    "number": 39,
+    "topicId": "fil_etica_politica_contemporanea",
+    "subject": "Filosofia",
+    "chapter": "Filosofia Política Contemporânea",
+    "title": "Popper: ciência é o que pode ser refutado",
+    "concept": "Para Popper, nenhuma quantidade de confirmações prova uma teoria, mas um teste contrário pode derrubá-la. Científico é o que se expõe a esse risco: a falseabilidade.",
+    "steps": [
+      "Texto 1: exigir que a teoria possa ser refutada. Texto 2: a ideia de resposta final empobrece o conhecimento.",
+      "Procurar o ponto comum.",
+      "Ambos rejeitam a verdade definitiva e valorizam a busca contínua.",
+      "A ciência deve duvidar e verificar sempre os resultados.",
+      "Alternativa D."
+    ],
+    "trap": "“Sabedoria absoluta” é o que os dois textos recusam. Falseável não quer dizer falso: quer dizer testável.",
+    "retrieval": [
+      "O que é falseabilidade?",
+      "Por que “amanhã pode chover ou não” não é falseável?"
+    ],
+    "transfer": "Exercício autoral: Reescreva “esta dieta funciona para quem acredita” de modo que possa ser testada.",
+    "criteria": [
+      "Propõe grupo, prazo e resultado medido.",
+      "Diz que resultado derrubaria a afirmação."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "valorize os aspectos culturais presentes nos experimentos."
+      },
+      {
+        "id": "b",
+        "text": "divulgue e defenda o conhecimento e a sabedoria absolutos obtidos com a investigação."
+      },
+      {
+        "id": "c",
+        "text": "relacione os dados sensíveis e intuitivos identificados nos experimentos."
+      },
+      {
+        "id": "d",
+        "text": "duvide e verifique continuamente os resultados obtidos."
+      },
+      {
+        "id": "e",
+        "text": "recorra ao senso comum no processo metódico de investigação."
+      }
+    ],
+    "pages": [
+      15
+    ],
+    "statement": "Texto 1\n\nSó reconhecerei um sistema como empírico ou científico se ele for passível de comprovação pela experiência. Essas considerações sugerem que deve ser tomada como critério de demarcação […] a falseabilidade de um sistema. Em outras palavras, não exigirei que um sistema científico seja suscetível de ser dado como válido, de uma vez por todas, em sentido positivo; exigirei, porém, que sua forma lógica seja tal que se torne possível validá-lo por meio de recurso a provas empíricas, em sentido negativo: deve ser possível refutar, pela experiência, um sistema científico empírico.\n(Karl Popper. A lógica da pesquisa científica, 2001.)\n\nTexto 2\n\nImagine um dia em que a humanidade soubesse de tudo. Todos os detalhes do surgimento e da evolução do Universo, da vida e da inteligência fossem conhecidos. E aí, o que fariam os cientistas nesse dia? […] “Essa noção de que existe uma resposta final empobrece o conhecimento em vez de enriquecê-lo”, afirma o físico Marcelo Gleiser. “Porque é justamente o não saber, a ideia de estar sempre buscando, que nutre nossa curiosidade”.\n(Salvador Nogueira. “Não há respostas finais na ciência, diz Marcelo Gleiser”. www.folha.uol.com.br, 11.08.2014.)\n\nDe acordo com os textos, para assegurar a validade do conhecimento produzido, é necessário que a ciência",
+    "statementComplete": true
+  },
+  {
+    "number": 40,
+    "topicId": "fil_etica_politica_contemporanea",
+    "subject": "Filosofia",
+    "chapter": "Filosofia Política Contemporânea",
+    "title": "Hannah Arendt e a banalidade do mal",
+    "concept": "Ao acompanhar o julgamento de Eichmann, Arendt viu um funcionário que cumpria ordens sem pensar no que fazia. Mal banal não é mal pequeno: é mal feito sem reflexão.",
+    "steps": [
+      "O texto diz que o mal banal “caracteriza-se pela ausência do pensamento”.",
+      "Eliminar explicações morais ou religiosas, que o texto recusa.",
+      "O praticante “não se interroga sobre o sentido da sua ação”. Isso é irreflexão.",
+      "Como ocorre num “processo de naturalização da sociedade”, ela se torna parte das instituições: irreflexão institucionalizada.",
+      "Alternativa B."
+    ],
+    "trap": "“Perversidade humana” é a explicação tradicional que o texto nega na primeira frase.",
+    "retrieval": [
+      "O que a ausência de pensamento provoca, segundo o texto?",
+      "Por que “banal” não significa “sem importância”?"
+    ],
+    "transfer": "Exercício autoral: Um funcionário nega atendimento urgente porque “a regra é essa”. Que elemento da análise de Arendt aparece?",
+    "criteria": [
+      "Aponta a obediência sem reflexão.",
+      "Cita a perda de responsabilidade."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "da carência de formação religiosa."
+      },
+      {
+        "id": "b",
+        "text": "da irreflexão institucionalizada."
+      },
+      {
+        "id": "c",
+        "text": "da ausência de pacto regulador."
+      },
+      {
+        "id": "d",
+        "text": "da voracidade dos interesses econômicos."
+      },
+      {
+        "id": "e",
+        "text": "da perversidade humana."
+      }
+    ],
+    "pages": [
+      16
+    ],
+    "statement": "O tema do mal, em Hannah Arendt, não tem como pano de fundo a malignidade, a perversão ou o pecado humano. A novidade da sua reflexão reside justamente em evidenciar que os seres humanos podem realizar ações inimagináveis, do ponto de vista da destruição e da morte, sem qualquer motivação maligna. O pano de fundo do exame da questão, em Arendt, é o processo de naturalização da sociedade ocorrido na contemporaneidade. O mal é abordado, desse modo, na perspectiva ético-política e não na visão moral ou religiosa. O mal banal caracteriza-se pela ausência do pensamento. Essa ausência provoca a privação de responsabilidade. O praticante do mal banal não se interroga sobre o sentido da sua ação ou dos acontecimentos ao seu redor.\n(Odílio Alves Aguiar. “Violência e banalidade do mal”. www.revistacult.uol.com.br, 14.03.2010. Adaptado.)\n\nDepreende-se do texto que a banalidade do mal na contemporaneidade resulta, segundo Hannah Arendt,",
+    "statementComplete": true
+  },
+  {
+    "number": 41,
+    "topicId": "bio_botanica",
+    "subject": "Biologia",
+    "chapter": "Plantas Terrestres II: Gimnospermas e Angiospermas",
+    "title": "O grão de milho é um fruto",
+    "concept": "O grão de milho é uma cariopse: fruto seco com a parede (pericarpo) colada à semente. Dentro da semente há embrião e endosperma, tecido triploide rico em amido.",
+    "steps": [
+      "A casca rígida se rompe e uma parte interna se expande, branca e porosa.",
+      "Decidir a que estrutura pertencem a casca e a parte branca.",
+      "Casca: pericarpo, portanto do fruto. Parte branca: amido do endosperma, que está na semente.",
+      "A pressão do vapor rompe a casca do fruto e o endosperma da semente se expande.",
+      "Alternativa C."
+    ],
+    "trap": "No dia a dia chamamos o grão de semente. Botanicamente, a casca é do fruto; o embrião é pequeno e não forma a pipoca.",
+    "retrieval": [
+      "O que é uma cariopse?",
+      "Qual é a ploidia do endosperma?"
+    ],
+    "transfer": "Exercício autoral: Por que um grão com a casca trincada não estoura?",
+    "criteria": [
+      "Explica que o vapor escapa.",
+      "Conclui que a pressão não sobe o bastante."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "do fruto, para a expansão de sua polpa."
+      },
+      {
+        "id": "b",
+        "text": "do fruto, para a expansão do embrião na semente."
+      },
+      {
+        "id": "c",
+        "text": "do fruto, para a expansão do endosperma da semente."
+      },
+      {
+        "id": "d",
+        "text": "da semente, para a expansão de seu endosperma."
+      },
+      {
+        "id": "e",
+        "text": "da semente, para a expansão do embrião na semente."
+      }
+    ],
+    "pages": [
+      16
+    ],
+    "statement": "A figura mostra uma sequência que representa as fases de transformação do milho em pipoca quando aquecido.\n[Fotografia: da esquerda para a direita, um grão de milho inteiro, grãos que se abrem aos poucos e, por fim, a pipoca branca formada.]\n(www.vivianrauh.com.br)\n\nO fenômeno de transformação do milho em pipoca ocorre pelo aquecimento e vaporização da água em seu interior. A pressão exercida pelo vapor rompe a superfície rígida e selada do milho, e o calor provoca a expansão de parte do seu conteúdo interno, o que origina a parte branca da pipoca, leve, porosa e crocante.\n\nPara que o milho se transforme em pipoca, é necessário que a pressão do vapor d’água rompa a superfície rígida da casca",
+    "statementComplete": true
+  },
+  {
+    "number": 42,
+    "topicId": "bio_metabolismo_energetico",
+    "subject": "Biologia",
+    "chapter": "Bioenergética: Fermentação e Respiração",
+    "title": "Lactato no músculo e novas terminações motoras",
+    "concept": "Sem oxigênio suficiente, a fibra muscular regenera NAD⁺ pela fermentação láctica; o acúmulo de ácido abaixa o pH. Quem comanda o músculo é o neurônio motor, cujo axônio termina na placa motora.",
+    "steps": [
+      "O texto cita sistema anaeróbio ativado, queda do pH e novas ramificações dos neurônios ligados aos músculos.",
+      "Responder às duas partes separadamente.",
+      "Anaeróbio no músculo humano: produção de lactato, sem CO₂. Neurônio ligado ao músculo: motor; a parte que chega à fibra é o axônio.",
+      "Logo, formação de lactato e aumento das terminações axoniais dos neurônios motores.",
+      "Alternativa C."
+    ],
+    "trap": "Gás carbônico também acidifica o sangue, mas vem da via aeróbia. E dendrito recebe sinal; quem o entrega ao músculo é o axônio.",
+    "retrieval": [
+      "Por que a fermentação regenera NAD⁺?",
+      "Qual a diferença entre axônio e dendrito?"
+    ],
+    "transfer": "Exercício autoral: Uma doença destrói axônios motores e poupa os sensitivos. O paciente sente a picada? Move o músculo?",
+    "criteria": [
+      "Sente, pois a via sensitiva está íntegra.",
+      "Tem fraqueza ou paralisia."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "à produção excessiva de gás carbônico e ao aumento das ramificações axoniais dos neurônios motores."
+      },
+      {
+        "id": "b",
+        "text": "à produção excessiva de gás carbônico e ao aumento do número de sinapses entre os neurônios motores."
+      },
+      {
+        "id": "c",
+        "text": "à formação de lactato e ao aumento do número de terminações axoniais dos neurônios motores."
+      },
+      {
+        "id": "d",
+        "text": "à produção excessiva de gás carbônico e ao aumento das ramificações dos dendritos dos neurônios sensitivos."
+      },
+      {
+        "id": "e",
+        "text": "à formação de lactato e ao aumento das ramificações dos dendritos dos neurônios sensitivos."
+      }
+    ],
+    "pages": [
+      16
+    ],
+    "statement": "O succinato é um metabólito que participa do ciclo de Krebs. Quando a demanda energética aumenta muito nas fibras musculares e as mitocôndrias não dão conta de atendê-la, um sistema anaeróbio é ativado, o que reduz o pH e modifica a estrutura química do succinato. Essas alterações lhe permitem passar pela membrana, escapar para o meio extracelular e enviar sinais para a vizinhança, induzindo um processo de remodelamento do tecido muscular. Os neurônios ligados aos músculos criam novas ramificações e as fibras musculares passam a captar mais glicose da circulação para produzir ATP, havendo um ganho de eficiência.\n(www.agencia.fapesp.br, 18.09.2020. Adaptado.)\n\nA redução do pH nas fibras musculares e as novas ramificações dos neurônios ligados aos músculos estão relacionadas, respectivamente,",
+    "statementComplete": true
+  },
+  {
+    "number": 43,
+    "topicId": "bio_fisio_animal",
+    "subject": "Biologia",
+    "chapter": "Coração e Vasos Sanguíneos",
+    "title": "Ventrículo esquerdo e capilares",
+    "concept": "A espessura de cada câmara acompanha a pressão que ela gera. Capilares têm só uma camada de células endoteliais, o que permite trocas.",
+    "steps": [
+      "A “tinta” é matéria: consome mais quem tem a parede mais grossa.",
+      "Comparar câmaras e depois tipos de vaso.",
+      "O ventrículo esquerdo bombeia para o corpo todo, com pressão maior, e tem o miocárdio mais espesso.",
+      "Arteríolas têm músculo liso; capilares são só endotélio. Resposta: ventrículo esquerdo e capilares.",
+      "Alternativa D."
+    ],
+    "trap": "O ventrículo direito parece igual ao esquerdo em volume, mas manda sangue só aos pulmões e tem parede mais fina.",
+    "retrieval": [
+      "Por que o capilar precisa ser fino?",
+      "Que camada a arteríola tem e o capilar não?"
+    ],
+    "transfer": "Exercício autoral: Por que a hipertensão crônica engrossa a parede do ventrículo esquerdo?",
+    "criteria": [
+      "Relaciona à maior resistência a vencer.",
+      "Compara com músculo submetido a mais carga."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "o ventrículo esquerdo e as arteríolas."
+      },
+      {
+        "id": "b",
+        "text": "o átrio direito e as arteríolas."
+      },
+      {
+        "id": "c",
+        "text": "o ventrículo direito e os capilares."
+      },
+      {
+        "id": "d",
+        "text": "o ventrículo esquerdo e os capilares."
+      },
+      {
+        "id": "e",
+        "text": "o átrio esquerdo e as arteríolas."
+      }
+    ],
+    "pages": [
+      17
+    ],
+    "statement": "Pesquisadores “imprimiram” o primeiro coração 3D vascularizado usando células e materiais biológicos. Células de tecido adiposo foram reprogramadas para se tornarem células-tronco pluripotentes, e a matriz extracelular foi processada em um hidrogel personalizado, que serviu como “tinta” para a impressão. Após serem misturadas com o hidrogel, as células foram diferenciadas em células cardíacas ou endoteliais, para criar um coração inteiro.\n[Duas fotografias: uma agulha deposita material num recipiente com gel; uma mão segura um pequeno coração impresso.]\n(https://ciencia.estadao.com.br, 15.04.2020. Adaptado.)\n\nConsiderando-se a anatomia do coração humano, a câmara cardíaca que consumiu maior quantidade de “tinta” para ser impressa e os vasos sanguíneos impressos somente com células endoteliais são, respectivamente,",
+    "statementComplete": true
+  },
+  {
+    "number": 44,
+    "topicId": "bio_zoologia",
+    "subject": "Biologia",
+    "chapter": "Arquitetura Corporal dos Animais e o Filo dos Platelmintos e dos Nematódeos",
+    "title": "O ciclo do esquistossomo num gráfico",
+    "concept": "Ovos nas fezes chegam à água e liberam miracídios, que infectam o caramujo. Nele surgem as cercárias, que voltam à água e penetram na pele humana.",
+    "steps": [
+      "2º período: maior chuva e aumento do parasita na água. 3º: pico nos invertebrados. 4º: pico na água.",
+      "Ler o gráfico na ordem do ciclo.",
+      "A chuva leva fezes ao lago: na água, predominam miracídios. Depois eles entram nos caramujos (3º período).",
+      "Em seguida, os caramujos soltam muitas cercárias: o pico na água no 4º período é da forma que contamina humanos.",
+      "Alternativa A."
+    ],
+    "trap": "O pico do 3º período está nos caramujos, e as cercárias só contaminam quando saem para a água. Além disso, o parasita na água não é sempre a mesma forma.",
+    "retrieval": [
+      "Quem é o hospedeiro intermediário?",
+      "Qual larva infecta o caramujo e qual infecta a pessoa?"
+    ],
+    "transfer": "Exercício autoral: Se todos os caramujos fossem eliminados após o 2º período, o que aconteceria com o pico do 4º?",
+    "criteria": [
+      "Diz que não haveria cercárias.",
+      "Explica que o miracídio não infecta pessoas."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "miracídio e 4º período."
+      },
+      {
+        "id": "b",
+        "text": "cercária e 2º período."
+      },
+      {
+        "id": "c",
+        "text": "cercária e 3º período."
+      },
+      {
+        "id": "d",
+        "text": "cercária e 4º período."
+      },
+      {
+        "id": "e",
+        "text": "miracídio e 3º período."
+      }
+    ],
+    "pages": [
+      17
+    ],
+    "statement": "Em um bairro desprovido de saneamento básico, existem residências próximas a um grande lago, e muitos moradores são portadores do parasita Schistosoma mansoni. O gráfico resulta de um estudo realizado no bairro, que relacionou a precipitação atmosférica ocorrida ao longo de quatro períodos consecutivos com a quantidade das formas do S. mansoni na água e nos invertebrados do lago.\n\n[Gráfico de barras e linha, por período. Precipitação: quase nula no 1º, máxima no 2º, em queda no 3º, mínima no 4º. S. mansoni na água do lago: muito baixo no 1º, médio no 2º, menor no 3º, máximo no 4º. S. mansoni nos invertebrados: quase nulo no 1º, baixo no 2º, máximo no 3º, médio no 4º.]\n\nA forma do S. mansoni predominante na água do lago no período de maior precipitação atmosférica e o período em que houve maior produção das formas que contaminam os humanos são, respectivamente,",
+    "statementComplete": true
+  },
+  {
+    "number": 45,
+    "topicId": "bio_evolucao",
+    "subject": "Biologia",
+    "chapter": "Mecanismos da Evolução Biológica",
+    "title": "Hardy-Weinberg e a β-caseína",
+    "concept": "Em equilíbrio, com frequências alélicas p e q (p + q = 1), os genótipos valem p², 2pq e q². O 2 aparece porque o heterozigoto se forma de dois modos.",
+    "steps": [
+      "q(A2) = 0,30; portanto p(A1) = 0,70.",
+      "Usar 2pq para os heterozigóticos.",
+      "2 × 0,70 × 0,30 = 0,42.",
+      "Conferência: p² + 2pq + q² = 0,49 + 0,42 + 0,09 = 1.",
+      "Alternativa C."
+    ],
+    "trap": "0,21 é pq sem o fator 2; 0,09 e 0,49 são os homozigotos. Todas as distrações são etapas reais da conta.",
+    "retrieval": [
+      "Por que se multiplica pq por 2?",
+      "Que genótipo tem frequência 0,09 no rebanho?"
+    ],
+    "transfer": "Exercício autoral: Se a frequência de A2A2 é 0,16 e há equilíbrio, qual é a de heterozigóticos?",
+    "criteria": [
+      "q = 0,4 e p = 0,6.",
+      "2pq = 0,48."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "0,21."
+      },
+      {
+        "id": "b",
+        "text": "0,09."
+      },
+      {
+        "id": "c",
+        "text": "0,42."
+      },
+      {
+        "id": "d",
+        "text": "0,49."
+      },
+      {
+        "id": "e",
+        "text": "0,18."
+      }
+    ],
+    "pages": [
+      17
+    ],
+    "statement": "Em raças de gado existem três genótipos possíveis para a β-caseína A. O genótipo A1A1 determina que o animal produza apenas a β-caseína A1. Vacas com o genótipo A2A2 produzem somente a β-caseína A2, e vacas com o genótipo A1A2 produzem os dois tipos de β-caseína. Alguns levantamentos mostram que a frequência do alelo A2 na população de animais da raça holandês varia de 24% a 62%.\n(www.revistaleiteintegral.com.br. Adaptado.)\n\nConsidere que em um rebanho da raça holandês esses alelos estejam distribuídos em conformidade com o equilíbrio de Hardy-Weinberg. Admitindo que a frequência do alelo A2 nesse rebanho seja igual a 30%, a frequência de animais heterozigóticos será igual a",
+    "statementComplete": true
+  },
+  {
+    "number": 46,
+    "topicId": "qui_estequiometria",
+    "subject": "Química",
+    "chapter": "Determinação de Fórmulas Químicas",
+    "title": "Fórmula mínima do mineral de cobre",
+    "concept": "Convertidas em mol, as massas dos produtos dão a proporção entre óxido, água e gás carbônico. Somando os átomos, sai a fórmula do sólido original.",
+    "steps": [
+      "1,59 g de CuO, 0,18 g de H₂O e 0,44 g de CO₂.",
+      "Dividir pela massa molar: 79,5; 18; 44 g/mol.",
+      "CuO: 0,02 mol. H₂O: 0,01 mol. CO₂: 0,01 mol. Proporção 2 : 1 : 1.",
+      "Cu: 2; H: 2; C: 1; O: 2 + 1 + 2 = 5. Fórmula Cu₂H₂CO₅, a composição da malaquita.",
+      "Alternativa A."
+    ],
+    "trap": "Esquecer o oxigênio de algum dos produtos muda o índice. Some os três: CuO, H₂O e CO₂.",
+    "retrieval": [
+      "Quantos mols há em 1,59 g de CuO?",
+      "De onde vêm os cinco oxigênios?"
+    ],
+    "transfer": "Exercício autoral: Um sólido libera 0,56 g de CaO e 0,44 g de CO₂. Qual é a fórmula mínima?",
+    "criteria": [
+      "0,01 mol de cada.",
+      "CaCO₃."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cu₂H₂CO₅"
+      },
+      {
+        "id": "b",
+        "text": "Cu₂H₂C₂O₅"
+      },
+      {
+        "id": "c",
+        "text": "CuHCO₂"
+      },
+      {
+        "id": "d",
+        "text": "Cu₂H₂C₂O₃"
+      },
+      {
+        "id": "e",
+        "text": "CuHCO"
+      }
+    ],
+    "pages": [
+      18
+    ],
+    "statement": "A decomposição por aquecimento a seco de uma amostra em pó de certo mineral de cobre produziu 1,59 g de óxido de cobre(II), 0,18 g de vapor de água e 0,44 g de dióxido de carbono gasoso. A fórmula mínima desse mineral é:",
+    "statementComplete": true
+  },
+  {
+    "number": 47,
+    "topicId": "qui_modelos_atomicos",
+    "subject": "Química",
+    "chapter": "Organização da Tabela Periódica dos Elementos",
+    "title": "Propriedades na liga de alumínio 2024",
+    "concept": "Na tabela, densidade e temperatura de fusão tendem a crescer das bordas para o centro. Nos grupos 1, 2 e 13 a 18, a família indica os elétrons de valência.",
+    "steps": [
+      "Elementos: Al (grupo 13, 3º período), Mg (grupo 2, 3º período), Mn (grupo 7, 4º período) e Cu (grupo 11, 4º período).",
+      "Avaliar cada lacuna.",
+      "Menor densidade: Mg, mais à esquerda no 3º período (1,7 g/cm³ contra 2,7 do Al). Maior fusão: Mn, mais ao centro que o Cu (cerca de 1.246 °C contra 1.085 °C). Três elétrons de valência: Al.",
+      "Ordem: magnésio, manganês, alumínio.",
+      "Alternativa D."
+    ],
+    "trap": "Al é conhecido como metal leve, mas o Mg é ainda menos denso. E o Mg tem 2 elétrons de valência, não 3.",
+    "retrieval": [
+      "Qual é a configuração de valência do Al?",
+      "Por que o Mn funde a temperatura maior que o Mg?"
+    ],
+    "transfer": "Exercício autoral: Entre Na, Al e Fe, qual tem menor densidade e qual tem 3 elétrons de valência?",
+    "criteria": [
+      "Menor densidade: Na.",
+      "Três elétrons: Al."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "alumínio – cobre – magnésio."
+      },
+      {
+        "id": "b",
+        "text": "magnésio – cobre – alumínio."
+      },
+      {
+        "id": "c",
+        "text": "magnésio – manganês – cobre."
+      },
+      {
+        "id": "d",
+        "text": "magnésio – manganês – alumínio."
+      },
+      {
+        "id": "e",
+        "text": "alumínio – manganês – magnésio."
+      }
+    ],
+    "pages": [
+      18
+    ],
+    "statement": "Uma das ligas metálicas de mais amplo uso na indústria aeronáutica é a liga de alumínio 2024. Além do alumínio, essa liga contém cobre, manganês e magnésio.\n\nConsiderando a posição dos quatro elementos que compõem essa liga na Classificação Periódica, o ________ é o elemento de menor densidade, o ________ é o que apresenta maior temperatura de fusão e o ________ é o que, no estado fundamental, apresenta 3 elétrons no nível eletrônico de valência.\n\nAs lacunas do texto são preenchidas, respectivamente, por:",
+    "statementComplete": true
+  },
+  {
+    "number": 48,
+    "topicId": "qui_polaridade_geometria",
+    "subject": "Química",
+    "chapter": "Polaridade das Ligações e das Moléculas",
+    "title": "Ligações polares em moléculas apolares",
+    "concept": "A ligação entre átomos diferentes é polar. A molécula só é polar se os vetores dessas ligações não se cancelam, e isso depende da geometria.",
+    "steps": [
+      "NH₃ piramidal, CO₂ linear, SO₂ angular, CCl₄ tetraédrica. Todas têm ligações polares.",
+      "Somar os vetores em cada geometria.",
+      "CO₂: dois vetores opostos se anulam. CCl₄: quatro vetores iguais e simétricos se anulam.",
+      "NH₃ e SO₂ são assimétricas e polares. Ficam CO₂ e CCl₄.",
+      "Alternativa B."
+    ],
+    "trap": "“Tem ligação polar, logo é polar” é o erro cobrado. A simetria decide.",
+    "retrieval": [
+      "Por que o SO₂ é polar e o CO₂ não?",
+      "O que mudaria em CCl₄ se um Cl virasse H?"
+    ],
+    "transfer": "Exercício autoral: Classifique BF₃ e CHCl₃.",
+    "criteria": [
+      "BF₃: apolar, trigonal plana simétrica.",
+      "CHCl₃: polar, simetria quebrada."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "amônia e tetracloreto de carbono."
+      },
+      {
+        "id": "b",
+        "text": "dióxido de carbono e tetracloreto de carbono."
+      },
+      {
+        "id": "c",
+        "text": "dióxido de carbono e dióxido de enxofre."
+      },
+      {
+        "id": "d",
+        "text": "amônia e dióxido de enxofre."
+      },
+      {
+        "id": "e",
+        "text": "dióxido de enxofre e tetracloreto de carbono."
+      }
+    ],
+    "pages": [
+      18
+    ],
+    "statement": "Analise o quadro.\n\n| Substância | Fórmula | Geometria molecular |\n| Amônia | NH₃ | trigonal piramidal |\n| Dióxido de carbono | CO₂ | linear |\n| Dióxido de enxofre | SO₂ | angular |\n| Tetracloreto de carbono | CCl₄ | tetraédrica |\n\nDe acordo com o quadro, as substâncias constituídas por moléculas apolares que apresentam ligações polares são",
+    "statementComplete": true
+  },
+  {
+    "number": 49,
+    "topicId": "qui_radioatividade",
+    "subject": "Química",
+    "chapter": "Radioatividade: o Estudo das Radiações",
+    "title": "Identificar a partícula emitida",
+    "concept": "Numa equação nuclear, conservam-se a soma dos números de massa e a soma das cargas. α = ⁴₂He; β⁻ = elétron (carga −1); pósitron (carga +1).",
+    "steps": [
+      "Co (Z = 27) → Ni (28), massa 60. U (92) → Th (90), massa 238 → 234. F (9) → O (8), massa 18.",
+      "Calcular, em cada caso, a massa e a carga que faltam.",
+      "X: massa 0, carga 27 − 28 = −1: elétron. Y: massa 4, carga 2: α. Z: massa 0, carga 9 − 8 = +1: pósitron.",
+      "Ordem: elétron, partícula α e pósitron.",
+      "Alternativa C."
+    ],
+    "trap": "Se o Z aumenta, saiu carga negativa; se diminui sem mudar a massa, saiu positiva. Nêutron não muda o Z.",
+    "retrieval": [
+      "Que partícula tem massa 4 e carga 2?",
+      "O que acontece com Z na emissão β⁻?"
+    ],
+    "transfer": "Exercício autoral: Carbono-14 (Z = 6) vira nitrogênio-14 (Z = 7). Qual é a partícula?",
+    "criteria": [
+      "Massa 0, carga −1.",
+      "Elétron (β⁻)."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "um elétron, um nêutron e uma partícula α."
+      },
+      {
+        "id": "b",
+        "text": "um nêutron, um pósitron e uma partícula α."
+      },
+      {
+        "id": "c",
+        "text": "um elétron, uma partícula α e um pósitron."
+      },
+      {
+        "id": "d",
+        "text": "um nêutron, um elétron e uma partícula α."
+      },
+      {
+        "id": "e",
+        "text": "um elétron, uma partícula α e um nêutron."
+      }
+    ],
+    "pages": [
+      18
+    ],
+    "statement": "Considere as seguintes emissões radioativas:\n\ncobalto-60 → níquel-60 + partícula X\nurânio-238 → tório-234 + partícula Y\nflúor-18 → oxigênio-18 + partícula Z\n\nAs partículas X, Y e Z são, respectivamente,",
+    "statementComplete": true
+  },
+  {
+    "number": 50,
+    "topicId": "qui_organica_fundamentos",
+    "subject": "Química",
+    "chapter": "Reconhecimento de Funções Orgânicas e Algumas de suas Propriedades",
+    "title": "A vitamina C pela estrutura",
+    "concept": "Muitos grupos OH fazem ligações de hidrogênio com a água e tornam a molécula hidrossolúvel. Cadeias longas de carbono a tornam lipossolúvel. Carbono quiral tem quatro ligantes diferentes.",
+    "steps": [
+      "Quatro pistas: hidrossolúvel, C=C, álcool e carbono quiral.",
+      "Eliminar as lipossolúveis e testar o resto.",
+      "α-tocoferol (E), ácido retinoico e retinol (A) têm cadeias apolares grandes: fora. Restam ácido pantotênico (B5) e ácido ascórbico (C).",
+      "O pantotênico tem álcool e quiral, mas não tem C=C. O ascórbico tem C=C no anel, OH alcoólicos na cadeia lateral e carbonos quirais.",
+      "Alternativa E."
+    ],
+    "trap": "C=O não conta como insaturação entre carbonos. É o que elimina o ácido pantotênico.",
+    "retrieval": [
+      "Que vitaminas são lipossolúveis?",
+      "Onde está a dupla C=C do ácido ascórbico?"
+    ],
+    "transfer": "Exercício autoral: O excesso de vitamina C sai na urina e o de vitamina A se acumula. Explique pela estrutura.",
+    "criteria": [
+      "Relaciona OH e água à eliminação renal.",
+      "Relaciona cadeia apolar ao depósito em gordura."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "α-tocoferol [anel aromático com OH fenólico e três CH₃, ligado a um anel com oxigênio e a longa cadeia carbônica ramificada]"
+      },
+      {
+        "id": "b",
+        "text": "ácido pantotênico [cadeia curta com dois OH de álcool, um deles em carbono quiral, um grupo amida e um ácido carboxílico; sem dupla entre carbonos]"
+      },
+      {
+        "id": "c",
+        "text": "ácido retinoico [anel de seis carbonos com uma dupla, longa cadeia com quatro duplas alternadas e grupo COOH na ponta]"
+      },
+      {
+        "id": "d",
+        "text": "retinol [anel de seis carbonos com uma dupla, longa cadeia com quatro duplas alternadas e grupo OH na ponta]"
+      },
+      {
+        "id": "e",
+        "text": "ácido ascórbico [anel de cinco membros com oxigênio, C=O, dupla C=C com dois OH e cadeia lateral com dois OH de álcool; carbonos quirais indicados]"
+      }
+    ],
+    "pages": [
+      19
+    ],
+    "statement": "Certa vitamina apresenta as seguintes características:\n\n• hidrossolubilidade;\n• insaturação entre átomos de carbono;\n• presença da função álcool;\n• presença de átomo de carbono quiral.\n\nEssa vitamina é:\n\n(No original, cada alternativa traz a fórmula estrutural; aqui, ela vem descrita entre colchetes.)",
+    "statementComplete": true
+  },
+  {
+    "number": 51,
+    "topicId": "fis_dinamica_impulsiva",
+    "subject": "Física",
+    "chapter": "Impulso e Quantidade de Movimento",
+    "title": "Variação da quantidade de movimento numa curva",
+    "concept": "Quantidade de movimento é vetor: ΔQ = m·ΔV, com subtração vetorial. O ângulo que entra na conta é o formado pelos vetores desenhados a partir da mesma origem.",
+    "steps": [
+      "m = 800 kg; velocidades de 90 km/h = 25 m/s. Na figura, os 120° estão entre as retas que ligam o vértice a A e a B.",
+      "Achar o ângulo entre os vetores. Em A, a velocidade aponta para o vértice; em B, aponta para longe dele.",
+      "Levando os dois à mesma origem, o ângulo entre eles é 180° − 120° = 60°. Então ΔV² = 25² + 25² − 2·25·25·cos 60° = 25², e ΔV = 25 m/s.",
+      "ΔQ = 800 × 25 = 20.000 kg·m/s.",
+      "Alternativa E."
+    ],
+    "trap": "Usar 120° entre os vetores daria 20.000√3, que está entre as alternativas. As setas da figura mostram que uma velocidade chega ao vértice e a outra sai dele.",
+    "retrieval": [
+      "Quanto vale 90 km/h em m/s?",
+      "Por que ΔQ não é zero, se a rapidez não muda?"
+    ],
+    "transfer": "Exercício autoral: Uma bola de 0,5 kg a 10 m/s muda a direção em 90° sem mudar a rapidez. Qual é |ΔQ|?",
+    "criteria": [
+      "ΔV = 10√2 m/s.",
+      "|ΔQ| = 5√2 kg·m/s."
+    ],
+    "difficulty": "hard",
+    "options": [
+      {
+        "id": "a",
+        "text": "10 000 kg·m/s"
+      },
+      {
+        "id": "b",
+        "text": "10 000 × √3 kg·m/s"
+      },
+      {
+        "id": "c",
+        "text": "20 000 × √2 kg·m/s"
+      },
+      {
+        "id": "d",
+        "text": "20 000 × √3 kg·m/s"
+      },
+      {
+        "id": "e",
+        "text": "20 000 kg·m/s"
+      }
+    ],
+    "pages": [
+      19
+    ],
+    "statement": "A figura mostra uma visão aérea de uma curva de um autódromo e um mesmo carro de corrida, de massa 800 kg, em duas posições, A e B, com velocidades tangenciais, respectivamente, V⃗A e V⃗B, em direções que fazem entre si um ângulo de 120º.\n\n[Figura: pista em curva. O carro em A, à direita, move-se para a esquerda e para baixo; em B, à esquerda, move-se para a esquerda e para cima. As retas tracejadas que prolongam as duas velocidades se cruzam num vértice abaixo da pista, e o ângulo marcado entre elas, voltado para cima, é de 120º.]\n(br.freepik.com. Adaptado.)\n\nSabendo que VA = VB = 90 km/h, o módulo da variação da quantidade de movimento desse carro, entre as posições A e B, é:",
+    "statementComplete": true
+  },
+  {
+    "number": 52,
+    "topicId": "fis_cinematica",
+    "subject": "Física",
+    "chapter": "O Movimento Circular",
+    "title": "A polia que rola em torno de outra",
+    "concept": "Quando um disco rola sem escorregar por fora de outro, o número de voltas em torno de si é a distância percorrida pelo seu centro dividida pelo seu perímetro.",
+    "steps": [
+      "R₁ = 30 cm (fixa) e R₂ = 20 cm. A seta começa apontada para cima.",
+      "O centro de II descreve um círculo de raio 30 + 20 = 50 cm.",
+      "Voltas = (2π·50)/(2π·20) = 2,5.",
+      "Duas voltas completas repõem a seta; a meia volta restante a inverte: ela termina para baixo.",
+      "Alternativa B."
+    ],
+    "trap": "Dividir só os perímetros (30/20 = 1,5) conta uma volta a menos, a do próprio percurso circular. A posição final coincide, porque a diferença é uma volta inteira, mas o número de voltas estaria errado.",
+    "retrieval": [
+      "Por que o raio da trajetória do centro é 50 cm?",
+      "Que posição teria a seta se os raios fossem iguais?"
+    ],
+    "transfer": "Exercício autoral: Com R₁ = 30 cm e R₂ = 10 cm, quantas voltas a menor dá e como fica a seta?",
+    "criteria": [
+      "Voltas = 40/10 = 4.",
+      "A seta volta à posição inicial."
+    ],
+    "difficulty": "hard",
+    "options": [
+      {
+        "id": "a",
+        "text": "[seta horizontal para a esquerda]"
+      },
+      {
+        "id": "b",
+        "text": "[seta vertical para baixo]"
+      },
+      {
+        "id": "c",
+        "text": "[seta vertical para cima]"
+      },
+      {
+        "id": "d",
+        "text": "[seta inclinada, para a direita e para baixo]"
+      },
+      {
+        "id": "e",
+        "text": "[seta horizontal para a direita]"
+      }
+    ],
+    "pages": [
+      20
+    ],
+    "statement": "Duas polias circulares, I e II, de raios respectivamente iguais a 30 cm e 20 cm estão apoiadas sobre uma mesa horizontal e são acopladas como mostra a figura. Na superfície da polia II está desenhada uma seta vermelha, inicialmente na posição indicada. A polia I é fixa na mesa e não gira, mas a polia II pode girar no sentido horário em torno do seu próprio centro e, simultaneamente, em torno do centro da polia I sem perder contato e sem escorregar em relação a ela. Dessa forma, o centro da polia II percorre a trajetória circular tracejada indicada na figura, que mostra uma visão superior das polias.\n\n[Figura: sobre a mesa quadrada, a polia I, maior, no centro; a polia II, menor, encostada acima dela, com uma seta vermelha apontada para cima. Uma circunferência tracejada, em torno de I, mostra o caminho do centro de II, percorrido no sentido horário.]\n\nQuando a polia II der uma volta completa em torno de I e retornar à posição inicial indicada na figura, a seta em sua superfície estará na posição:",
+    "statementComplete": true
+  },
+  {
+    "number": 53,
+    "topicId": "fis_optica_geometrica",
+    "subject": "Física",
+    "chapter": "Refração: Fundamentos, Leis e Aplicações",
+    "title": "Refração na saída de um semicilindro",
+    "concept": "Lei de Snell: n₁·sen i = n₂·sen r, com ângulos medidos em relação à normal. Numa superfície circular, a normal passa pelo centro.",
+    "steps": [
+      "O raio entra perpendicular em A e não desvia. A distância de A ao centro C é R/2; a saída em B faz 37° com o prolongamento de CB.",
+      "No triângulo CAB, achar o ângulo de incidência em B.",
+      "CB = R é a hipotenusa e CA = R/2 é o cateto oposto ao ângulo em B: sen i = (R/2)/R = 0,5.",
+      "n·0,5 = 1·0,6, logo n = 1,2.",
+      "Alternativa A."
+    ],
+    "trap": "A normal em B é a reta CB, não a vertical. Trocar uma pela outra impede de achar o ângulo de incidência.",
+    "retrieval": [
+      "Por que o raio não desvia em A?",
+      "Quanto vale sen i em função de R?"
+    ],
+    "transfer": "Exercício autoral: Se A estivesse a 0,4R do centro e o ângulo de saída tivesse seno 0,6, qual seria n?",
+    "criteria": [
+      "sen i = 0,4.",
+      "n = 1,5."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "1,2."
+      },
+      {
+        "id": "b",
+        "text": "1,4."
+      },
+      {
+        "id": "c",
+        "text": "1,6."
+      },
+      {
+        "id": "d",
+        "text": "1,8."
+      },
+      {
+        "id": "e",
+        "text": "2,0."
+      }
+    ],
+    "pages": [
+      20
+    ],
+    "statement": "Um semicilindro circular reto de raio R está imerso no ar e é atingido por um raio de luz monocromática que incide perpendicularmente no ponto A de uma de suas faces planas. Após atravessá-lo, esse raio emerge pelo ponto B contido na superfície circular do semicilindro. As figuras indicam as duas situações.\n\n[Figuras: em perspectiva, o semicilindro com a face plana voltada para cima e o raio vertical entrando em A. De perfil, o raio entra em A, a uma distância R/2 do centro C da face plana, segue reto até B, na superfície curva, e sai desviado. O ângulo entre o raio que sai e o prolongamento da reta CB é de 37º.]\n\nConsiderando sen 37º = 0,6 e que o índice de refração absoluto do ar é n(Ar) = 1, o índice de refração absoluto do material de que o semicilindro é feito é",
+    "statementComplete": true
+  },
+  {
+    "number": 54,
+    "topicId": "fis_circuitos",
+    "subject": "Física",
+    "chapter": "Circuitos de Malha Única",
+    "title": "Gerador real e duas lâmpadas em paralelo",
+    "concept": "A resistência da lâmpada vem dos valores nominais: R = U²/P. O gerador real fornece I = E/(r + R equivalente).",
+    "steps": [
+      "E = 50 V, r = 2 Ω, lâmpadas de 60 V – 100 W em paralelo, amperímetro no ramo do gerador.",
+      "Achar R de cada lâmpada e a equivalente.",
+      "R = 60²/100 = 36 Ω. Duas em paralelo: 18 Ω.",
+      "I = 50/(2 + 18) = 2,5 A, a corrente total, que o amperímetro lê.",
+      "Alternativa C."
+    ],
+    "trap": "Usar 100/60 = 1,67 A supõe que as lâmpadas estejam em 60 V, e não estão. A tensão aqui é 50 − 2·2,5 = 45 V.",
+    "retrieval": [
+      "Por que o amperímetro mede a corrente total?",
+      "Qual é a tensão real nas lâmpadas?"
+    ],
+    "transfer": "Exercício autoral: Se uma lâmpada queimar, qual será a nova leitura?",
+    "criteria": [
+      "R = 36 Ω; total 38 Ω.",
+      "I ≈ 1,3 A."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "1,5 A."
+      },
+      {
+        "id": "b",
+        "text": "2,0 A."
+      },
+      {
+        "id": "c",
+        "text": "2,5 A."
+      },
+      {
+        "id": "d",
+        "text": "3,0 A."
+      },
+      {
+        "id": "e",
+        "text": "1,0 A."
+      }
+    ],
+    "pages": [
+      21
+    ],
+    "statement": "Um estudante tinha disponíveis um gerador elétrico de força eletromotriz E = 50 V e resistência interna r = 2 Ω, duas lâmpadas iguais com valores nominais (60 V – 100 W) e um amperímetro ideal, como representado na figura.\n\nCom esses componentes, ele montou o seguinte circuito elétrico:\n\n[Circuito: o gerador (E em série com r) liga-se ao amperímetro, que está no ramo principal; depois dele, as duas lâmpadas L estão em paralelo entre os mesmos fios.]\n\nConsiderando que as resistências dos fios de ligação e dos conectores utilizados sejam desprezíveis, o amperímetro desse circuito indicará o valor de",
+    "statementComplete": true
+  },
+  {
+    "number": 55,
+    "topicId": "fis_fisica_moderna",
+    "subject": "Física",
+    "chapter": "Noções Básicas de Física Quântica",
+    "title": "Efeito fotoelétrico no sódio e no alumínio",
+    "concept": "Cada fóton entrega toda a energia, ε = h·c/λ, a um elétron. Só há emissão se ε for maior que a função trabalho; a sobra vira energia cinética.",
+    "steps": [
+      "λ = 4 × 10⁻⁷ m, h = 6,4 × 10⁻³⁴ J·s, c = 3 × 10⁸ m/s.",
+      "Calcular f = c/λ e depois ε = h·f.",
+      "f = 7,5 × 10¹⁴ Hz; ε = 6,4 × 10⁻³⁴ × 7,5 × 10¹⁴ = 4,8 × 10⁻¹⁹ J.",
+      "No alumínio, 4,8 < 6,5: não emite. No sódio, Ecin = 4,8 − 3,7 = 1,1 × 10⁻¹⁹ J.",
+      "Alternativa D."
+    ],
+    "trap": "Aumentar a intensidade da luz não faria o alumínio emitir: cada fóton continuaria com 4,8 × 10⁻¹⁹ J.",
+    "retrieval": [
+      "Que condição permite a emissão?",
+      "O que muda se a intensidade dobrar?"
+    ],
+    "transfer": "Exercício autoral: Que frequência mínima arranca elétrons do alumínio com esse h?",
+    "criteria": [
+      "f = Φ/h = 6,5 × 10⁻¹⁹/6,4 × 10⁻³⁴.",
+      "Cerca de 1,0 × 10¹⁵ Hz."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "alumínio emitirá fotoelétrons, cada um com 2,0 × 10⁻¹⁹ J de energia cinética."
+      },
+      {
+        "id": "b",
+        "text": "alumínio emitirá fotoelétrons, cada um com 2,4 × 10⁻¹⁹ J de energia cinética."
+      },
+      {
+        "id": "c",
+        "text": "sódio emitirá fotoelétrons, cada um com 2,4 × 10⁻¹⁹ J de energia cinética."
+      },
+      {
+        "id": "d",
+        "text": "sódio emitirá fotoelétrons, cada um com 1,1 × 10⁻¹⁹ J de energia cinética."
+      },
+      {
+        "id": "e",
+        "text": "alumínio emitirá fotoelétrons, cada um com 1,1 × 10⁻¹⁹ J de energia cinética."
+      }
+    ],
+    "pages": [
+      21
+    ],
+    "statement": "O efeito fotoelétrico é um processo em que ocorre a emissão de elétrons por uma placa metálica, chamados fotoelétrons, quando a radiação eletromagnética incide sobre ela com uma quantidade de energia suficiente para removê-los da superfície da placa. A quantidade mínima dessa energia que remove cada elétron é chamada função trabalho do metal (Φ). No estudo desse efeito, considera-se que a energia (ε) associada a um fóton de determinada radiação que se propaga com frequência f é dada pela expressão ε = h × f, em que h é uma constante positiva. Nesse processo, essa energia é totalmente absorvida por um elétron ligado à placa, sendo parte utilizada para removê-lo do metal e o restante transformada em energia cinética desse fotoelétron (Ecin = ε – Φ).\n\n[Figura: ondas de radiação incidem sobre uma superfície metálica, da qual saem fotoelétrons.]\n\nA tabela apresenta as funções trabalho do sódio e do alumínio, expressas em joules.\n\n| Metal | Φ (J) |\n| Sódio | 3,7 × 10⁻¹⁹ |\n| Alumínio | 6,5 × 10⁻¹⁹ |\n\nConsidere que uma radiação ultravioleta de comprimento de onda λ = 4 × 10⁻⁷ m, propagando-se no vácuo, incida sobre duas placas, uma feita de sódio e outra de alumínio. Sendo a velocidade da luz no vácuo c = 3 × 10⁸ m/s e adotando-se h = 6,4 × 10⁻³⁴ J · s, nessa situação somente a placa de",
+    "statementComplete": true
+  },
+  {
+    "number": 56,
+    "topicId": "mat_funcoes",
+    "subject": "Matemática",
+    "chapter": "Função Constante e Função Afim",
+    "title": "Encontro de duas regras para a idade do cão",
+    "concept": "Dois modelos se equivalem quando dão o mesmo y para o mesmo x. Em função por partes, é preciso testar cada trecho e conferir se a solução cabe nele.",
+    "steps": [
+      "y = 7x e y = 12x (até 2) ou y = 24 + 4(x − 2) (depois de 2).",
+      "Igualar em cada trecho.",
+      "Primeiro trecho: 7x = 12x só em x = 0, fora do domínio. Segundo: 7x = 4x + 16, logo x = 16/3.",
+      "16/3 = 5 anos + 1/3 de ano = 5 anos e 4 meses. Cabe em x > 2.",
+      "Alternativa B."
+    ],
+    "trap": "5,333… anos não são 5 anos e 3 meses. A parte decimal se multiplica por 12: 0,333 × 12 = 4.",
+    "retrieval": [
+      "Por que descartar x = 0?",
+      "Como converter 0,25 ano em meses?"
+    ],
+    "transfer": "Exercício autoral: Quando y = 5x encontra y = 10 + 3(x − 1)?",
+    "criteria": [
+      "5x = 3x + 7.",
+      "x = 3,5: 3 anos e 6 meses."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "5 anos e 3 meses."
+      },
+      {
+        "id": "b",
+        "text": "5 anos e 4 meses."
+      },
+      {
+        "id": "c",
+        "text": "2 anos."
+      },
+      {
+        "id": "d",
+        "text": "7 anos e 4 meses."
+      },
+      {
+        "id": "e",
+        "text": "1 ano e 5 meses."
+      }
+    ],
+    "pages": [
+      22
+    ],
+    "statement": "Utilize o texto para responder às questões 56 e 57.\n\nHá uma crença de que cada ano que um cão vive é equivalente a sete anos humanos, em qualquer estágio da vida do animal. Mas novas pesquisas sugerem que a relação não seja tão simples se considerarmos alguns marcos básicos do desenvolvimento canino.\n\nO gráfico apresenta modelos baseados em diferentes regras que estabelecem uma equivalência entre a idade do cachorro e a idade humana aproximada.\n\n[Gráfico da idade humana aproximada em função da idade do cachorro. A regra do fator 7 é uma reta pela origem. A regra padrão refinada tem dois trechos de reta, o primeiro mais inclinado. A regra logarítmica sobe depressa e depois quase se estabiliza. A reta do fator 7 cruza a padrão refinada no segundo trecho desta.]\n(www.bbc.com, 11.01.2020. Adaptado.)\n\nAs regras que definem cada um desses modelos que associam a idade cronológica do cachorro (x), em anos, à idade humana aproximada (y), em anos, estão definidas pelas relações:\n\n• Regra do fator 7: y = 7·x, para 0 < x ≤ 16\n\n• Regra padrão refinada: y = 12·x, se 0 < x ≤ 2; y = 24 + 4·(x − 2), se 2 < x ≤ 16\n\n• Regra logarítmica: y = 31 + 16·ln x, para 0,15 < x ≤ 16\n\nA idade do cachorro para a qual a regra do fator 7 e a regra padrão refinada se equivalem, ou seja, apresentam uma mesma idade humana aproximada, é",
+    "statementComplete": true
+  },
+  {
+    "number": 57,
+    "topicId": "mat_log_exponenciais",
+    "subject": "Matemática",
+    "chapter": "Introdução aos Logaritmos",
+    "title": "Logaritmo de um produto na idade do cão",
+    "concept": "ln(a·b) = ln a + ln b. Essa propriedade permite achar logaritmos fora da tabela a partir dos fatores.",
+    "steps": [
+      "N é o menor inteiro com 7N > 100. A tabela vai só até 10.",
+      "Achar N e decompor em fatores da tabela.",
+      "100/7 ≈ 14,3, logo N = 15. ln 15 = ln 3 + ln 5 = 1,10 + 1,60 = 2,70.",
+      "y = 31 + 16 × 2,70 = 74,2: 74 anos completos.",
+      "Alternativa E."
+    ],
+    "trap": "N = 14 dá 98, que não ultrapassa 100. Com 14, a conta levaria a 73 (ln 2 + ln 7 = 2,65), que está nas alternativas.",
+    "retrieval": [
+      "Por que N não é 14?",
+      "Como obter ln 12 pela tabela?"
+    ],
+    "transfer": "Exercício autoral: Pela regra logarítmica, quantos anos completos correspondem a um cão de 12 anos?",
+    "criteria": [
+      "ln 12 = ln 3 + ln 4 = 2,50.",
+      "31 + 40 = 71 anos."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "79."
+      },
+      {
+        "id": "b",
+        "text": "73."
+      },
+      {
+        "id": "c",
+        "text": "80."
+      },
+      {
+        "id": "d",
+        "text": "81."
+      },
+      {
+        "id": "e",
+        "text": "74."
+      }
+    ],
+    "pages": [
+      22
+    ],
+    "statement": "Utilize o texto para responder às questões 56 e 57.\n\nHá uma crença de que cada ano que um cão vive é equivalente a sete anos humanos, em qualquer estágio da vida do animal. Mas novas pesquisas sugerem que a relação não seja tão simples se considerarmos alguns marcos básicos do desenvolvimento canino.\n\nO gráfico apresenta modelos baseados em diferentes regras que estabelecem uma equivalência entre a idade do cachorro e a idade humana aproximada.\n\n[Gráfico da idade humana aproximada em função da idade do cachorro. A regra do fator 7 é uma reta pela origem. A regra padrão refinada tem dois trechos de reta, o primeiro mais inclinado. A regra logarítmica sobe depressa e depois quase se estabiliza. A reta do fator 7 cruza a padrão refinada no segundo trecho desta.]\n(www.bbc.com, 11.01.2020. Adaptado.)\n\nAs regras que definem cada um desses modelos que associam a idade cronológica do cachorro (x), em anos, à idade humana aproximada (y), em anos, estão definidas pelas relações:\n\n• Regra do fator 7: y = 7·x, para 0 < x ≤ 16\n\n• Regra padrão refinada: y = 12·x, se 0 < x ≤ 2; y = 24 + 4·(x − 2), se 2 < x ≤ 16\n\n• Regra logarítmica: y = 31 + 16·ln x, para 0,15 < x ≤ 16\n\nConsidere a tabela a seguir.\n\n| x | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |\n| ln x | 0,70 | 1,10 | 1,40 | 1,60 | 1,80 | 1,95 | 2,10 | 2,20 | 2,30 |\n\nSeja N o menor número inteiro de anos completos de um cão para que, segundo a regra do fator 7, a idade humana equivalente ultrapasse 100 anos. Ao aplicar N na regra logarítmica, o número de anos completos da idade humana equivalente será igual a",
+    "statementComplete": true
+  },
+  {
+    "number": 58,
+    "topicId": "mat_geometria_espacial",
+    "subject": "Matemática",
+    "chapter": "Sólidos de Revolução",
+    "title": "Raio do pistão no motor de três cilindros",
+    "concept": "Volume do cilindro: π·r²·h. Com altura fixa, o volume varia com o quadrado do raio; por isso o raio varia com a raiz quadrada.",
+    "steps": [
+      "3 cilindros novos de raio R somam o mesmo que 4 antigos de raio r, com a mesma altura.",
+      "Igualar os volumes totais.",
+      "3πR²h = 4πr²h, logo R/r = √(4/3) = 2/√3 ≈ 1,155.",
+      "Aumento de cerca de 15,5%, entre 15% e 18%.",
+      "Alternativa A."
+    ],
+    "trap": "O volume de cada cilindro cresce 33%, não o raio. Usar √3 ≈ 1,7 já dá 1,176; com 1,73, 1,156: as duas ficam na mesma faixa.",
+    "retrieval": [
+      "Por que a altura some da conta?",
+      "Quanto cresce a área da base de cada cilindro?"
+    ],
+    "transfer": "Exercício autoral: Trocando 4 cilindros por 2, com mesma altura e cilindrada, quanto cresce o raio?",
+    "criteria": [
+      "R/r = √2.",
+      "Cerca de 41%."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "entre 15% e 18%."
+      },
+      {
+        "id": "b",
+        "text": "superior a 18%."
+      },
+      {
+        "id": "c",
+        "text": "entre 9% e 12%."
+      },
+      {
+        "id": "d",
+        "text": "entre 12% e 15%."
+      },
+      {
+        "id": "e",
+        "text": "inferior a 9%."
+      }
+    ],
+    "pages": [
+      23
+    ],
+    "statement": "Utilize o texto para responder às questões 58 e 59.\n\nOs motores a combustão utilizados em veículos são identificados pelas numerações 1.0, 1.6 ou 2.0, entre outras, que representam a capacidade volumétrica total da câmara dos pistões, calculada de acordo com o diâmetro e o curso de cada pistão e a quantidade de pistões.\n\nPara o cálculo dessa capacidade, considera-se que cada câmara tem o formato de um cilindro reto cuja altura é o curso do pistão. Desse modo, um motor que possui 4 cilindros que deslocam 350 cm³ de mistura gasosa cada totaliza uma capacidade volumétrica de 1 400 cm³, sendo chamado de um motor 1 400 cilindradas ou, simplesmente, 1.4.\n\nHá alguns anos, muitas montadoras de automóveis passaram a adotar motores 3 cilindros ao invés dos usuais 4 cilindros. Uma delas desenvolveu motores 3 cilindros cujas cilindradas e curso do pistão eram os mesmos do antigo motor 4 cilindros.\n\nMantida a altura dos cilindros, o aumento percentual que o raio de cada cilindro precisou sofrer para que o motor 3 cilindros tivesse as mesmas cilindradas do motor 4 cilindros é um valor",
+    "statementComplete": true
+  },
+  {
+    "number": 59,
+    "topicId": "mat_combinatoria",
+    "subject": "Matemática",
+    "chapter": "O Problema do Grupo",
+    "title": "Configurações de um motor com cilindros diferentes",
+    "concept": "Um conjunto com n elementos tem 2ⁿ subconjuntos, a soma da linha n do triângulo de Pascal. Retira-se o vazio quando ele não faz sentido.",
+    "steps": [
+      "Seis cilindros de capacidades diferentes, cada um ligado ou desligado; ao menos um ligado.",
+      "Conferir o padrão do texto: 3 cilindros dão 7 = 2³ − 1; 4 dão 15 = 2⁴ − 1.",
+      "Para 6: 6 + 15 + 20 + 15 + 6 + 1 = 63 = 2⁶ − 1.",
+      "São 63 opções de escolha dos cilindros ativos, no padrão usado pelo enunciado.",
+      "Alternativa B."
+    ],
+    "trap": "64 inclui o motor com todos os cilindros desligados, que não é opção de motorização.",
+    "retrieval": [
+      "O que cada número da linha 6 do triângulo conta?",
+      "Por que 3 cilindros iguais dão só 3 configurações?"
+    ],
+    "transfer": "Exercício autoral: Quantas saladas com pelo menos um ingrediente se fazem com 5 ingredientes?",
+    "criteria": [
+      "2⁵ − 1.",
+      "31 saladas."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "30."
+      },
+      {
+        "id": "b",
+        "text": "63."
+      },
+      {
+        "id": "c",
+        "text": "64."
+      },
+      {
+        "id": "d",
+        "text": "36."
+      },
+      {
+        "id": "e",
+        "text": "72."
+      }
+    ],
+    "pages": [
+      23
+    ],
+    "statement": "Utilize o texto para responder às questões 58 e 59.\n\nOs motores a combustão utilizados em veículos são identificados pelas numerações 1.0, 1.6 ou 2.0, entre outras, que representam a capacidade volumétrica total da câmara dos pistões, calculada de acordo com o diâmetro e o curso de cada pistão e a quantidade de pistões.\n\nPara o cálculo dessa capacidade, considera-se que cada câmara tem o formato de um cilindro reto cuja altura é o curso do pistão. Desse modo, um motor que possui 4 cilindros que deslocam 350 cm³ de mistura gasosa cada totaliza uma capacidade volumétrica de 1 400 cm³, sendo chamado de um motor 1 400 cilindradas ou, simplesmente, 1.4.\n\nUma montadora registrou a patente de um motor em que cada cilindro tem capacidade cúbica diferente, contrariando o modelo usual. Para um motor com 1 500 cilindradas, ao invés de termos um motor com três cilindros iguais de 500 cilindradas, poderemos ter um motor com três cilindros, mas de 300, 400 e 800 cilindradas, por exemplo. Em teoria, isso daria maior versatilidade e eficiência ao motor, quando combinado com a tecnologia de desativação de cilindros.\n\nNesse novo motor, no lugar de termos apenas a opção de desativação de cilindros de 500 cilindradas, o gerenciamento eletrônico poderá desativar um cilindro de 300 cilindradas, por exemplo, ou fazer a desativação de vários cilindros, conforme a necessidade. Com esta solução, o leque de opções de motorização, baseado nos diferentes ajustes de uso de um ou mais cilindros, passa de 3 configurações possíveis para 7 configurações de cilindradas resultantes. Já para um motor 4 cilindros, as possibilidades sobem de 4 para até 15 configurações diferentes de motorização.\n\nConsidere o triângulo de Pascal.\n\n1\n1 1\n1 2 1\n1 3 3 1\n1 4 6 4 1\n1 5 10 10 5 1\n1 6 15 20 15 6 1\n\nUm motor com 3 800 cilindradas, com cilindros de 200, 250, 300, 400, 800 e 1 850 cilindradas, terá, com a tecnologia de desativação de cilindros, uma quantidade de opções de motorização igual a",
+    "statementComplete": true
+  },
+  {
+    "number": 60,
+    "topicId": "mat_aritmetica_proporcionalidade",
+    "subject": "Matemática",
+    "chapter": "Razão e Proporção",
+    "title": "Fração do café destinada às cápsulas",
+    "concept": "Preço médio é a receita total dividida pela quantidade. Escolher 1 kg de café seco como base simplifica tudo.",
+    "steps": [
+      "Por kg: sacas 510/60 = R$ 8,50; pacotes R$ 20,00; cápsulas 1,05/0,007 = R$ 150,00. A torra rende 0,8 kg por kg.",
+      "Montar a receita de 1 kg colhido: 3/5 em sacas e 2/5 para torrar.",
+      "Sacas: 0,6 × 8,50 = 5,10. Torrado: 0,4 × 0,8 = 0,32 kg, que devem render 16,70 − 5,10 = 11,60.",
+      "Com fração f em cápsulas: 0,32(20 + 130f) = 11,60, então 20 + 130f = 36,25 e f = 0,125 = 1/8.",
+      "Alternativa A."
+    ],
+    "trap": "Esquecer a perda da torra (usar 0,4 kg em vez de 0,32) muda o resultado. A fração pedida é do café torrado, não da colheita.",
+    "retrieval": [
+      "Quanto rende 1 kg de café torrado em cápsulas?",
+      "Por que se divide por 0,32?"
+    ],
+    "transfer": "Exercício autoral: Com os mesmos dados, qual seria o preço médio se todo o torrado virasse pacotes?",
+    "criteria": [
+      "5,10 + 0,32 × 20.",
+      "R$ 11,50."
+    ],
+    "difficulty": "hard",
+    "options": [
+      {
+        "id": "a",
+        "text": "1/8"
+      },
+      {
+        "id": "b",
+        "text": "1/20"
+      },
+      {
+        "id": "c",
+        "text": "1/3"
+      },
+      {
+        "id": "d",
+        "text": "1/50"
+      },
+      {
+        "id": "e",
+        "text": "3/10"
+      }
+    ],
+    "pages": [
+      24
+    ],
+    "statement": "Um apreciador de café decidiu iniciar um pequeno cultivo próprio. Ele pretende vender o café colhido nos seguintes formatos: seco, em sacas de 60 kg, e torrado, nas opções de pacotes de 500 g e de cápsulas de 7 g. Para isso, considerou os seguintes valores:\n\n| Formato | Quantidade | Preço de venda |\n| Seco em sacas | 60 kg / saca | R$ 510,00 / saca |\n| Torrado em pacotes | 500 g / pacote | R$ 10,00 / pacote |\n| Torrado em cápsulas | 7 g / cápsula | R$ 1,05 / cápsula |\n\nEsse potencial produtor pensou inicialmente em investir em um maquinário simples para a realização da torra, o empacotamento e o encapsulamento do café. Com essa estrutura, três quintos do café colhido e seco seriam destinados para a venda em sacas, e o restante torrado, do qual parte seria encapsulada. Dessa forma, estima-se que o preço médio de venda do quilo de café de sua colheita atingiria R$ 16,70, quase o dobro do valor se todo o café colhido e seco fosse vendido unicamente em sacas.\n\nSe, ao torrar 1 kg de café seco, esse produtor obtiver 800 g de café torrado, qual a fração do café torrado que deverá ser destinada à venda no formato de cápsulas para atingir o valor estimado de R$ 16,70?",
+    "statementComplete": true
+  }
+]

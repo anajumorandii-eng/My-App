@@ -45,3 +45,25 @@ it('separa parágrafos e preserva versos sem alterar o texto', () => {
   expect(paragraphs[1].textContent).toBe('(Autoria e fonte.)');
   expect(paragraphs[2].textContent).toBe('O poema apresenta:');
 });
+
+it('desenha as linhas entre barras como tabela, com o texto em volta intacto', () => {
+  const prompt = 'Analise a tabela.\n| Região | Computador |\n|---|---|\n| Norte | 39 |\n| Sul | 56 |\n(Fonte.)';
+  const { container } = render(<QuestionStatement question={{ ...question, prompt }} />);
+  expect(screen.getAllByRole('columnheader').map((cell) => cell.textContent)).toEqual(['Região', 'Computador']);
+  expect(screen.getAllByRole('rowheader').map((cell) => cell.textContent)).toEqual(['Norte', 'Sul']);
+  expect([...container.querySelectorAll('p')].map((p) => p.textContent)).toEqual(['Analise a tabela.', '(Fonte.)']);
+});
+it('não confunde módulo com tabela nem dá cabeçalho a quadro só de números', () => {
+  const { container, rerender } = render(<QuestionStatement question={{ ...question, prompt: '|x| = |y|\n|x + 1| = |y|' }} />);
+  expect(container.querySelector('table')).toBeNull();
+  rerender(<QuestionStatement question={{ ...question, prompt: '| 0 | 1 |\n| 1 | 0 |' }} />);
+  expect(screen.queryByRole('columnheader')).toBeNull();
+  expect(screen.getAllByRole('cell')).toHaveLength(4);
+});
+it('mantém na tabela o subtítulo de grupo e tira os colchetes da descrição', () => {
+  const prompt = '[Gráfico. Valores:\n| Teor | Uso |\nLegislação brasileira:\n| 40 | Mesa |\nRecomendação da FAO:\n| 80 | Trópicos |]\nFonte.';
+  const { container } = render(<QuestionStatement question={{ ...question, prompt }} />);
+  expect(screen.getAllByRole('table')).toHaveLength(1);
+  expect(screen.getByText('Recomendação da FAO:')).toHaveAttribute('colspan', '2');
+  expect([...container.querySelectorAll('p')].map((p) => p.textContent)).toEqual(['Gráfico. Valores:', 'Fonte.']);
+});

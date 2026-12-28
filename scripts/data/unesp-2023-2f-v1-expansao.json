@@ -1,0 +1,3192 @@
+[
+  {
+    "number": 1,
+    "topicId": "por_norma_culta",
+    "subject": "Português",
+    "chapter": "Variação Linguística",
+    "title": "Solenidade e gíria na mesma cena",
+    "concept": "Registro é o grau de formalidade da fala. Pôr dois registros opostos na mesma situação gera humor.",
+    "steps": [
+      "O pai usa “é chegado o momento”, “tua vida exige”, “hás de trilhar”. O filho diz: “Desencanei...”.",
+      "Classificar cada fala.",
+      "A do pai é solene, com segunda pessoa e verbo haver. A do filho é gíria da conversa informal.",
+      "O discurso grandioso é desmontado por uma palavra só. Contraste entre linguagem formal e coloquial.",
+      "Alternativa D."
+    ],
+    "trap": "Hermética ou erudita sugeriria fala difícil de entender. A do pai é clara, apenas formal.",
+    "retrieval": [
+      "Que marcas de formalidade há na fala do pai?",
+      "O que “desencanei” quer dizer?"
+    ],
+    "transfer": "Exercício autoral: Um convite diz “Vossa presença nos honrará” e a resposta é “tô fora”. De onde vem o humor?",
+    "criteria": [
+      "Aponta o choque de registros.",
+      "Relaciona à quebra de expectativa."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "a linguagem hermética do pai e a linguagem pedante do filho."
+      },
+      {
+        "id": "b",
+        "text": "a linguagem coloquial do pai e a linguagem concisa do filho."
+      },
+      {
+        "id": "c",
+        "text": "a linguagem erudita do pai e a linguagem enigmática do filho."
+      },
+      {
+        "id": "d",
+        "text": "a linguagem formal do pai e a linguagem coloquial do filho."
+      },
+      {
+        "id": "e",
+        "text": "a linguagem informal do pai e a linguagem desleixada do filho."
+      }
+    ],
+    "pages": [
+      3
+    ],
+    "statement": "Examine a tirinha da cartunista Laerte para responder às questões 01 e 02.\n\n[Tirinha em três quadros, em um porto antigo. No 1º, um pai se despede do filho, que leva uma trouxa: “Filho, é chegado o momento em que tua vida exige a busca por novos horizontes, novas oportunidades de fortuna — que Deus te proteja e ilumine no caminho que hás de trilhar.” No 2º, sem fala, o filho sobe a rampa do navio. No 3º, ele se volta e diz: “Desencanei...”]\n(Laerte. Manual do Minotauro, 2021. Adaptado.)\n\nContribui para o efeito de humor da tirinha o contraste entre",
+    "statementComplete": true
+  },
+  {
+    "number": 2,
+    "topicId": "por_norma_culta",
+    "subject": "Português",
+    "chapter": "Pronomes",
+    "title": "Nem todo “que” é relativo",
+    "concept": "O pronome relativo retoma um nome anterior e pode ser trocado por “o qual”. O “que” de desejo (“que Deus te proteja”) não retoma nada.",
+    "steps": [
+      "Três ocorrências: “momento em que”, “que Deus te proteja”, “caminho que hás de trilhar”.",
+      "Testar a troca por “o qual”.",
+      "“O momento no qual tua vida exige”; “o caminho o qual hás de trilhar”. Em “que Deus te proteja”, a troca não funciona.",
+      "Os relativos retomam “momento” e “caminho”.",
+      "Alternativa B."
+    ],
+    "trap": "O “que” antes de “Deus” introduz um desejo. Contá-lo como relativo leva às alternativas com “Deus”.",
+    "retrieval": [
+      "Que teste identifica o relativo?",
+      "Que valor tem o “que” de “que Deus te proteja”?"
+    ],
+    "transfer": "Exercício autoral: Em “Espero que leias o livro que te dei”, qual “que” é relativo?",
+    "criteria": [
+      "O segundo, que retoma “livro”.",
+      "O primeiro é conjunção integrante."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "“vida” e “Deus”."
+      },
+      {
+        "id": "b",
+        "text": "“momento” e “caminho”."
+      },
+      {
+        "id": "c",
+        "text": "“Deus” e “caminho”."
+      },
+      {
+        "id": "d",
+        "text": "“momento” e “Deus”."
+      },
+      {
+        "id": "e",
+        "text": "“vida” e “fortuna”."
+      }
+    ],
+    "pages": [
+      3
+    ],
+    "statement": "Examine a tirinha da cartunista Laerte para responder às questões 01 e 02.\n\n[Tirinha em três quadros, em um porto antigo. No 1º, um pai se despede do filho, que leva uma trouxa: “Filho, é chegado o momento em que tua vida exige a busca por novos horizontes, novas oportunidades de fortuna — que Deus te proteja e ilumine no caminho que hás de trilhar.” No 2º, sem fala, o filho sobe a rampa do navio. No 3º, ele se volta e diz: “Desencanei...”]\n(Laerte. Manual do Minotauro, 2021. Adaptado.)\n\nNa fala do pai, os dois pronomes relativos “que” referem-se, respectivamente, a",
+    "statementComplete": true
+  },
+  {
+    "number": 3,
+    "topicId": "por_texto",
+    "subject": "Português",
+    "chapter": "Os Dois Níveis da Leitura",
+    "title": "Os velhos sonhos vindos nas caravelas",
+    "concept": "Em texto opinativo, a tese aparece com verbos de dever: “temos a obrigação”, “chegou a hora”.",
+    "steps": [
+      "“Passamos tempo demais… embrutecidos pelos mesmos velhos sonhos de cobiça e conquista e império vindos nas caravelas.”",
+      "Perguntar o que o autor cobra e de quem.",
+      "Ele cobra dos brasileiros que levem a sério os povos indígenas e deixem os sonhos coloniais.",
+      "É a necessidade urgente de se desvincular dos velhos ideais europeus.",
+      "Alternativa E."
+    ],
+    "trap": "As minorias já resistem ao “liquidificador modernizante”: quem precisa mudar são os brasileiros. A alternativa A troca os papéis.",
+    "retrieval": [
+      "Que expressão mostra urgência?",
+      "O que veio “nas caravelas”?"
+    ],
+    "transfer": "Exercício autoral: “Chegou a hora de ouvir quem sempre viveu aqui.” A quem a frase cobra mudança?",
+    "criteria": [
+      "A quem não ouviu até agora.",
+      "Cita a marca de urgência."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "as minorias extranacionais do planeta precisam tomar consciência das consequências nefastas da modernização levada a cabo pelo Ocidente."
+      },
+      {
+        "id": "b",
+        "text": "os desdobramentos políticos e espirituais de uma obra de caráter eminentemente científico precisariam ser relativizados."
+      },
+      {
+        "id": "c",
+        "text": "os velhos ideais europeus ainda corrompem o próprio imaginário indígena, impossibilitando a organização de uma resistência contra o modo de vida ocidental."
+      },
+      {
+        "id": "d",
+        "text": "os brasileiros precisam recuperar com urgência os verdadeiros valores da cultura europeia no sentido de colaborar com a causa indígena."
+      },
+      {
+        "id": "e",
+        "text": "os brasileiros necessitam o quanto antes desvincular-se dos velhos ideais europeus que ainda influenciam nosso modo de pensar."
+      }
+    ],
+    "pages": [
+      3
+    ],
+    "statement": "Para responder às questões de 03 a 06, leia um trecho do prefácio “O recado da mata”, do antropólogo Eduardo Viveiros de Castro, para o livro A queda do céu: palavras de um xamã yanomami, de Davi Kopenawa e Bruce Albert.\n\nA queda do céu é um acontecimento científico incontestável, que levará, suspeito, alguns anos para ser devidamente assimilado pela comunidade antropológica. Mas espero que todos os seus leitores saibam identificar de imediato o acontecimento político e espiritual muito mais amplo, e de muito grave significação, que ele representa. Chegou a hora, em suma; temos a obrigação de levar absolutamente a sério o que dizem os índios pela voz de Davi Kopenawa — os índios e todos os demais povos “menores” do planeta, as minorias extranacionais que ainda resistem à total dissolução pelo liquidificador modernizante do Ocidente. Para os brasileiros, como para as outras nacionalidades do Novo Mundo criadas às custas do genocídio americano e da escravidão africana, tal obrigação se impõe com força redobrada. Pois passamos tempo demais com o espírito voltado para nós mesmos, embrutecidos pelos mesmos velhos sonhos de cobiça e conquista e império vindos nas caravelas, com a cabeça cada vez mais “cheia de esquecimento”, imersa em um tenebroso vazio existencial, só de raro em raro iluminado, ao longo de nossa pouco gloriosa história, por lampejos de lucidez política e poética. Davi Kopenawa ajuda-nos a pôr no devido lugar as famosas “ideias fora do lugar”, porque o seu é um discurso sobre o lugar, e porque seu enunciador sabe qual é, onde é, o que é o seu lugar. Hora, então, de nos confrontarmos com as ideias desse lugar que tomamos a ferro e a fogo dos indígenas, e declaramos “nosso” sem o menor pudor [...].\n(A queda do céu: palavras de um xamã yanomami, 2015.)\n\nDe acordo com o autor,",
+    "statementComplete": true
+  },
+  {
+    "number": 4,
+    "topicId": "por_texto",
+    "subject": "Português",
+    "chapter": "Os Dois Níveis da Leitura",
+    "title": "Uma obra à frente de seu tempo",
+    "concept": "Se a comunidade científica precisará de anos para assimilar uma obra, é porque a obra trouxe algo novo.",
+    "steps": [
+      "“Levará, suspeito, alguns anos para ser devidamente assimilado pela comunidade antropológica.”",
+      "Perguntar por que a assimilação demoraria.",
+      "Assimilar leva tempo quando a ideia ainda não cabe nos modelos conhecidos.",
+      "O caráter ressaltado é pioneiro.",
+      "Alternativa A."
+    ],
+    "trap": "A demora não é defeito da obra. Ler “levará anos” como atraso inverte o elogio.",
+    "retrieval": [
+      "O que “incontestável” diz sobre a obra?",
+      "Por que a demora indica novidade?"
+    ],
+    "transfer": "Exercício autoral: “O público só entenderia o filme vinte anos depois.” Que qualidade a frase atribui ao filme?",
+    "criteria": [
+      "Ser inovador.",
+      "Justifica pela distância entre obra e público."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "pioneiro."
+      },
+      {
+        "id": "b",
+        "text": "reacionário."
+      },
+      {
+        "id": "c",
+        "text": "introspectivo."
+      },
+      {
+        "id": "d",
+        "text": "antiquado."
+      },
+      {
+        "id": "e",
+        "text": "contraditório."
+      }
+    ],
+    "pages": [
+      3,
+      4
+    ],
+    "statement": "Para responder às questões de 03 a 06, leia um trecho do prefácio “O recado da mata”, do antropólogo Eduardo Viveiros de Castro, para o livro A queda do céu: palavras de um xamã yanomami, de Davi Kopenawa e Bruce Albert.\n\nA queda do céu é um acontecimento científico incontestável, que levará, suspeito, alguns anos para ser devidamente assimilado pela comunidade antropológica. Mas espero que todos os seus leitores saibam identificar de imediato o acontecimento político e espiritual muito mais amplo, e de muito grave significação, que ele representa. Chegou a hora, em suma; temos a obrigação de levar absolutamente a sério o que dizem os índios pela voz de Davi Kopenawa — os índios e todos os demais povos “menores” do planeta, as minorias extranacionais que ainda resistem à total dissolução pelo liquidificador modernizante do Ocidente. Para os brasileiros, como para as outras nacionalidades do Novo Mundo criadas às custas do genocídio americano e da escravidão africana, tal obrigação se impõe com força redobrada. Pois passamos tempo demais com o espírito voltado para nós mesmos, embrutecidos pelos mesmos velhos sonhos de cobiça e conquista e império vindos nas caravelas, com a cabeça cada vez mais “cheia de esquecimento”, imersa em um tenebroso vazio existencial, só de raro em raro iluminado, ao longo de nossa pouco gloriosa história, por lampejos de lucidez política e poética. Davi Kopenawa ajuda-nos a pôr no devido lugar as famosas “ideias fora do lugar”, porque o seu é um discurso sobre o lugar, e porque seu enunciador sabe qual é, onde é, o que é o seu lugar. Hora, então, de nos confrontarmos com as ideias desse lugar que tomamos a ferro e a fogo dos indígenas, e declaramos “nosso” sem o menor pudor [...].\n(A queda do céu: palavras de um xamã yanomami, 2015.)\n\n“A queda do céu é um acontecimento científico incontestável, que levará, suspeito, alguns anos para ser devidamente assimilado pela comunidade antropológica.”\n\nNesse trecho do prefácio, o autor ressalta, em relação à obra A queda do céu, seu caráter",
+    "statementComplete": true
+  },
+  {
+    "number": 5,
+    "topicId": "por_texto",
+    "subject": "Português",
+    "chapter": "Figuras de Linguagem",
+    "title": "Cheia de vazio",
+    "concept": "Paradoxo une, na mesma expressão, ideias que se excluem.",
+    "steps": [
+      "Esquecimento = falta de memória. A expressão é “cheia de esquecimento”.",
+      "Trocar a palavra pela definição.",
+      "“Cheia de falta de memória”: cheia supõe presença; falta supõe ausência.",
+      "As duas ideias se contradizem no mesmo sintagma: paradoxo.",
+      "Alternativa C."
+    ],
+    "trap": "Pleonasmo repete a mesma ideia; aqui as ideias se opõem.",
+    "retrieval": [
+      "Que diferença há entre antítese e paradoxo?",
+      "Que palavra carrega a ideia de ausência?"
+    ],
+    "transfer": "Exercício autoral: “Um silêncio ensurdecedor” é antítese ou paradoxo?",
+    "criteria": [
+      "Paradoxo.",
+      "As ideias se negam no mesmo termo."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "uma sinestesia."
+      },
+      {
+        "id": "b",
+        "text": "um pleonasmo."
+      },
+      {
+        "id": "c",
+        "text": "um paradoxo."
+      },
+      {
+        "id": "d",
+        "text": "um eufemismo."
+      },
+      {
+        "id": "e",
+        "text": "uma personificação."
+      }
+    ],
+    "pages": [
+      3,
+      4
+    ],
+    "statement": "Para responder às questões de 03 a 06, leia um trecho do prefácio “O recado da mata”, do antropólogo Eduardo Viveiros de Castro, para o livro A queda do céu: palavras de um xamã yanomami, de Davi Kopenawa e Bruce Albert.\n\nA queda do céu é um acontecimento científico incontestável, que levará, suspeito, alguns anos para ser devidamente assimilado pela comunidade antropológica. Mas espero que todos os seus leitores saibam identificar de imediato o acontecimento político e espiritual muito mais amplo, e de muito grave significação, que ele representa. Chegou a hora, em suma; temos a obrigação de levar absolutamente a sério o que dizem os índios pela voz de Davi Kopenawa — os índios e todos os demais povos “menores” do planeta, as minorias extranacionais que ainda resistem à total dissolução pelo liquidificador modernizante do Ocidente. Para os brasileiros, como para as outras nacionalidades do Novo Mundo criadas às custas do genocídio americano e da escravidão africana, tal obrigação se impõe com força redobrada. Pois passamos tempo demais com o espírito voltado para nós mesmos, embrutecidos pelos mesmos velhos sonhos de cobiça e conquista e império vindos nas caravelas, com a cabeça cada vez mais “cheia de esquecimento”, imersa em um tenebroso vazio existencial, só de raro em raro iluminado, ao longo de nossa pouco gloriosa história, por lampejos de lucidez política e poética. Davi Kopenawa ajuda-nos a pôr no devido lugar as famosas “ideias fora do lugar”, porque o seu é um discurso sobre o lugar, e porque seu enunciador sabe qual é, onde é, o que é o seu lugar. Hora, então, de nos confrontarmos com as ideias desse lugar que tomamos a ferro e a fogo dos indígenas, e declaramos “nosso” sem o menor pudor [...].\n(A queda do céu: palavras de um xamã yanomami, 2015.)\n\nConsiderando a palavra “esquecimento” na acepção de “falta de memória”, a expressão “cheia de esquecimento” constitui, em si,",
+    "statementComplete": true
+  },
+  {
+    "number": 6,
+    "topicId": "por_sintaxe",
+    "subject": "Português",
+    "chapter": "Funções Sintáticas Nominais e Vocativo",
+    "title": "O substantivo que não se repete",
+    "concept": "Elipse omite um termo recuperável. Um possessivo sozinho, com artigo (“o seu”), costuma esconder um substantivo.",
+    "steps": [
+      "“Porque o seu é um discurso sobre o lugar.”",
+      "Perguntar: o seu o quê?",
+      "“Porque o seu [discurso] é um discurso sobre o lugar.” O nome falta depois de “seu”.",
+      "É a elipse do substantivo “discurso”.",
+      "Alternativa B."
+    ],
+    "trap": "Na alternativa A, o que se omite é o sujeito “nós”, um pronome. O comando pede substantivo.",
+    "retrieval": [
+      "Que palavra se recupera depois de “seu”?",
+      "Por que “passamos” não serve?"
+    ],
+    "transfer": "Exercício autoral: Em “Minha casa é azul; a sua, verde”, que termos foram omitidos?",
+    "criteria": [
+      "O substantivo “casa”.",
+      "O verbo “é”."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "“Pois passamos tempo demais com o espírito voltado para nós mesmos”."
+      },
+      {
+        "id": "b",
+        "text": "“porque o seu é um discurso sobre o lugar”."
+      },
+      {
+        "id": "c",
+        "text": "“temos a obrigação de levar absolutamente a sério o que dizem os índios”."
+      },
+      {
+        "id": "d",
+        "text": "“tal obrigação se impõe com força redobrada”."
+      },
+      {
+        "id": "e",
+        "text": "“Hora, então, de nos confrontarmos com as ideias desse lugar”."
+      }
+    ],
+    "pages": [
+      3,
+      4
+    ],
+    "statement": "Para responder às questões de 03 a 06, leia um trecho do prefácio “O recado da mata”, do antropólogo Eduardo Viveiros de Castro, para o livro A queda do céu: palavras de um xamã yanomami, de Davi Kopenawa e Bruce Albert.\n\nA queda do céu é um acontecimento científico incontestável, que levará, suspeito, alguns anos para ser devidamente assimilado pela comunidade antropológica. Mas espero que todos os seus leitores saibam identificar de imediato o acontecimento político e espiritual muito mais amplo, e de muito grave significação, que ele representa. Chegou a hora, em suma; temos a obrigação de levar absolutamente a sério o que dizem os índios pela voz de Davi Kopenawa — os índios e todos os demais povos “menores” do planeta, as minorias extranacionais que ainda resistem à total dissolução pelo liquidificador modernizante do Ocidente. Para os brasileiros, como para as outras nacionalidades do Novo Mundo criadas às custas do genocídio americano e da escravidão africana, tal obrigação se impõe com força redobrada. Pois passamos tempo demais com o espírito voltado para nós mesmos, embrutecidos pelos mesmos velhos sonhos de cobiça e conquista e império vindos nas caravelas, com a cabeça cada vez mais “cheia de esquecimento”, imersa em um tenebroso vazio existencial, só de raro em raro iluminado, ao longo de nossa pouco gloriosa história, por lampejos de lucidez política e poética. Davi Kopenawa ajuda-nos a pôr no devido lugar as famosas “ideias fora do lugar”, porque o seu é um discurso sobre o lugar, e porque seu enunciador sabe qual é, onde é, o que é o seu lugar. Hora, então, de nos confrontarmos com as ideias desse lugar que tomamos a ferro e a fogo dos indígenas, e declaramos “nosso” sem o menor pudor [...].\n(A queda do céu: palavras de um xamã yanomami, 2015.)\n\nO autor recorre à elipse de um substantivo no trecho:",
+    "statementComplete": true
+  },
+  {
+    "number": 7,
+    "topicId": "por_lit_romantismo_realismo",
+    "subject": "Português",
+    "chapter": "Machado de Assis",
+    "title": "O conto que o padre corrigiu",
+    "concept": "Em Machado, a frase decisiva costuma vir como comentário de passagem. É nela que o narrador corrige a história.",
+    "steps": [
+      "“O padre que me contou isto certamente emendou o texto original; não é preciso estar embriagado para acender um charuto nas misérias alheias.”",
+      "Descobrir o que o padre teria mudado.",
+      "Emendar é corrigir. Se não é preciso estar bêbado, a embriaguez foi o acréscimo do padre.",
+      "No original suposto, o homem estava sóbrio.",
+      "Alternativa A."
+    ],
+    "trap": "Os outros dados (casa em chamas, mulher em prantos, charuto) o narrador não questiona.",
+    "retrieval": [
+      "O que significa “emendou”?",
+      "Por que o padre teria embriagado o personagem?"
+    ],
+    "transfer": "Exercício autoral: Por que a versão com o homem sóbrio é mais cruel?",
+    "criteria": [
+      "Ele age com plena consciência.",
+      "A bebida serviria de desculpa."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "o homem não estava embriagado."
+      },
+      {
+        "id": "b",
+        "text": "a mulher não estava chorando."
+      },
+      {
+        "id": "c",
+        "text": "a mulher não era proprietária da choupana."
+      },
+      {
+        "id": "d",
+        "text": "a choupana não estava em chamas."
+      },
+      {
+        "id": "e",
+        "text": "o homem não fumava charuto."
+      }
+    ],
+    "pages": [
+      4
+    ],
+    "statement": "Para responder às questões de 07 a 10, leia o capítulo CXVII do romance Quincas Borba, de Machado de Assis.\n\nA história do casamento de Maria Benedita é curta; e, posto Sofia a ache vulgar, vale a pena dizê-la. Fique desde já admitido que, se não fosse a epidemia das Alagoas, talvez não chegasse a haver casamento; donde se conclui que as catástrofes são úteis, e até necessárias. Sobejam exemplos; mas basta um contozinho que ouvi em criança, e que aqui lhes dou em duas linhas. Era uma vez uma choupana que ardia na estrada; a dona, — um triste molambo de mulher, — chorava o seu desastre, a poucos passos, sentada no chão. Senão quando, indo a passar um homem ébrio, viu o incêndio, viu a mulher, perguntou-lhe se a casa era dela.\n\n— É minha, sim, meu senhor; é tudo o que eu possuía neste mundo.\n\n— Dá-me então licença que acenda ali o meu charuto?\n\nO padre que me contou isto certamente emendou o texto original; não é preciso estar embriagado para acender um charuto nas misérias alheias. Bom padre Chagas! — Chamava-se Chagas. — Padre mais que bom, que assim me incutiste por muitos anos essa ideia consoladora, de que ninguém, em seu juízo, faz render o mal dos outros; não contando o respeito que aquele bêbado tinha ao princípio da propriedade, — a ponto de não acender o charuto sem pedir licença à dona das ruínas. Tudo ideias consoladoras. Bom padre Chagas!\n(Quincas Borba, 2012.)\n\nPara o narrador, no texto original do “contozinho” relatado no capítulo,",
+    "statementComplete": true
+  },
+  {
+    "number": 8,
+    "topicId": "por_lit_romantismo_realismo",
+    "subject": "Português",
+    "chapter": "Machado de Assis",
+    "title": "Digressão e ironia",
+    "concept": "Digressão é desviar do assunto para comentar outra coisa. Ironia é dizer algo que o contexto desmente.",
+    "steps": [
+      "O capítulo promete o casamento de Maria Benedita e passa a contar uma anedota.",
+      "Observar o caminho do texto e o tom dos elogios.",
+      "Desvio: do casamento ao contozinho e ao padre. Tom: “Tudo ideias consoladoras. Bom padre Chagas!” elogia uma ilusão que o narrador já desfez.",
+      "Estilo digressivo e irônico.",
+      "Alternativa C."
+    ],
+    "trap": "A anedota parece ter moral, mas o narrador não ensina: ele zomba da ideia de que ninguém lucra com o mal alheio.",
+    "retrieval": [
+      "Onde começa a digressão?",
+      "Por que “bom padre” é irônico?"
+    ],
+    "transfer": "Exercício autoral: Um cronista começa falando do trânsito e termina na infância, sem voltar. Que traço é esse?",
+    "criteria": [
+      "Digressão.",
+      "Explica o desvio do assunto."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "sentimental e utópico."
+      },
+      {
+        "id": "b",
+        "text": "hiperbólico e dramático."
+      },
+      {
+        "id": "c",
+        "text": "digressivo e irônico."
+      },
+      {
+        "id": "d",
+        "text": "impessoal e objetivo."
+      },
+      {
+        "id": "e",
+        "text": "subjetivo e moralizante."
+      }
+    ],
+    "pages": [
+      4,
+      5
+    ],
+    "statement": "Para responder às questões de 07 a 10, leia o capítulo CXVII do romance Quincas Borba, de Machado de Assis.\n\nA história do casamento de Maria Benedita é curta; e, posto Sofia a ache vulgar, vale a pena dizê-la. Fique desde já admitido que, se não fosse a epidemia das Alagoas, talvez não chegasse a haver casamento; donde se conclui que as catástrofes são úteis, e até necessárias. Sobejam exemplos; mas basta um contozinho que ouvi em criança, e que aqui lhes dou em duas linhas. Era uma vez uma choupana que ardia na estrada; a dona, — um triste molambo de mulher, — chorava o seu desastre, a poucos passos, sentada no chão. Senão quando, indo a passar um homem ébrio, viu o incêndio, viu a mulher, perguntou-lhe se a casa era dela.\n\n— É minha, sim, meu senhor; é tudo o que eu possuía neste mundo.\n\n— Dá-me então licença que acenda ali o meu charuto?\n\nO padre que me contou isto certamente emendou o texto original; não é preciso estar embriagado para acender um charuto nas misérias alheias. Bom padre Chagas! — Chamava-se Chagas. — Padre mais que bom, que assim me incutiste por muitos anos essa ideia consoladora, de que ninguém, em seu juízo, faz render o mal dos outros; não contando o respeito que aquele bêbado tinha ao princípio da propriedade, — a ponto de não acender o charuto sem pedir licença à dona das ruínas. Tudo ideias consoladoras. Bom padre Chagas!\n(Quincas Borba, 2012.)\n\nNo capítulo, o estilo adotado pelo narrador caracteriza-se como",
+    "statementComplete": true
+  },
+  {
+    "number": 9,
+    "topicId": "por_norma_culta",
+    "subject": "Português",
+    "chapter": "Pronomes",
+    "title": "Onde está o leitor",
+    "concept": "O leitor entra no texto por vocativo, por verbo de segunda pessoa ou por pronome que o represente.",
+    "steps": [
+      "“…um contozinho que ouvi em criança, e que aqui lhes dou em duas linhas.”",
+      "Perguntar: dou a quem?",
+      "“Lhes” = a vocês, leitores. É o objeto indireto de “dou”.",
+      "O pronome “lhes” inclui o leitor.",
+      "Alternativa D."
+    ],
+    "trap": "“Ouvi” e “dou” marcam a primeira pessoa: revelam o narrador, não o leitor.",
+    "retrieval": [
+      "Que função tem “lhes” na frase?",
+      "A quem “ouvi” se refere?"
+    ],
+    "transfer": "Exercício autoral: Em “Conto-te um segredo”, que termo inclui o ouvinte?",
+    "criteria": [
+      "O pronome “te”.",
+      "Explica a função de objeto indireto."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "“basta”."
+      },
+      {
+        "id": "b",
+        "text": "“ouvi”."
+      },
+      {
+        "id": "c",
+        "text": "“aqui”."
+      },
+      {
+        "id": "d",
+        "text": "“lhes”."
+      },
+      {
+        "id": "e",
+        "text": "“dou”."
+      }
+    ],
+    "pages": [
+      4,
+      5
+    ],
+    "statement": "Para responder às questões de 07 a 10, leia o capítulo CXVII do romance Quincas Borba, de Machado de Assis.\n\nA história do casamento de Maria Benedita é curta; e, posto Sofia a ache vulgar, vale a pena dizê-la. Fique desde já admitido que, se não fosse a epidemia das Alagoas, talvez não chegasse a haver casamento; donde se conclui que as catástrofes são úteis, e até necessárias. Sobejam exemplos; mas basta um contozinho que ouvi em criança, e que aqui lhes dou em duas linhas. Era uma vez uma choupana que ardia na estrada; a dona, — um triste molambo de mulher, — chorava o seu desastre, a poucos passos, sentada no chão. Senão quando, indo a passar um homem ébrio, viu o incêndio, viu a mulher, perguntou-lhe se a casa era dela.\n\n— É minha, sim, meu senhor; é tudo o que eu possuía neste mundo.\n\n— Dá-me então licença que acenda ali o meu charuto?\n\nO padre que me contou isto certamente emendou o texto original; não é preciso estar embriagado para acender um charuto nas misérias alheias. Bom padre Chagas! — Chamava-se Chagas. — Padre mais que bom, que assim me incutiste por muitos anos essa ideia consoladora, de que ninguém, em seu juízo, faz render o mal dos outros; não contando o respeito que aquele bêbado tinha ao princípio da propriedade, — a ponto de não acender o charuto sem pedir licença à dona das ruínas. Tudo ideias consoladoras. Bom padre Chagas!\n(Quincas Borba, 2012.)\n\nNo trecho “Sobejam exemplos; mas basta um contozinho que ouvi em criança, e que aqui lhes dou em duas linhas.” (1º parágrafo), a inclusão do leitor na narrativa pode ser constatada pelo termo",
+    "statementComplete": true
+  },
+  {
+    "number": 10,
+    "topicId": "por_sintaxe",
+    "subject": "Português",
+    "chapter": "Orações Adverbiais",
+    "title": "“Posto” com valor de “embora”",
+    "concept": "“Posto” ou “posto que” seguido de subjuntivo, no português clássico, é concessivo.",
+    "steps": [
+      "“Posto Sofia a ache vulgar, vale a pena dizê-la.”",
+      "Trocar “posto” por “embora”.",
+      "“Embora Sofia a ache vulgar, vale a pena contá-la.” O sentido se mantém.",
+      "A opinião de Sofia é um obstáculo que não impede o relato: concessão.",
+      "Alternativa D."
+    ],
+    "trap": "No uso atual, muita gente emprega “posto que” como “porque”. Em Machado, o valor é o de “embora”, e o subjuntivo “ache” confirma.",
+    "retrieval": [
+      "Que conector moderno equivale a “posto”?",
+      "Que modo verbal acompanha a concessão?"
+    ],
+    "transfer": "Exercício autoral: Interprete: “…que não seja imortal, posto que é chama”.",
+    "criteria": [
+      "Reconhece o uso com indicativo, de valor causal.",
+      "Contrasta com o concessivo de Machado."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "finalidade."
+      },
+      {
+        "id": "b",
+        "text": "consequência."
+      },
+      {
+        "id": "c",
+        "text": "condição."
+      },
+      {
+        "id": "d",
+        "text": "concessão."
+      },
+      {
+        "id": "e",
+        "text": "conclusão."
+      }
+    ],
+    "pages": [
+      4,
+      5
+    ],
+    "statement": "Para responder às questões de 07 a 10, leia o capítulo CXVII do romance Quincas Borba, de Machado de Assis.\n\nA história do casamento de Maria Benedita é curta; e, posto Sofia a ache vulgar, vale a pena dizê-la. Fique desde já admitido que, se não fosse a epidemia das Alagoas, talvez não chegasse a haver casamento; donde se conclui que as catástrofes são úteis, e até necessárias. Sobejam exemplos; mas basta um contozinho que ouvi em criança, e que aqui lhes dou em duas linhas. Era uma vez uma choupana que ardia na estrada; a dona, — um triste molambo de mulher, — chorava o seu desastre, a poucos passos, sentada no chão. Senão quando, indo a passar um homem ébrio, viu o incêndio, viu a mulher, perguntou-lhe se a casa era dela.\n\n— É minha, sim, meu senhor; é tudo o que eu possuía neste mundo.\n\n— Dá-me então licença que acenda ali o meu charuto?\n\nO padre que me contou isto certamente emendou o texto original; não é preciso estar embriagado para acender um charuto nas misérias alheias. Bom padre Chagas! — Chamava-se Chagas. — Padre mais que bom, que assim me incutiste por muitos anos essa ideia consoladora, de que ninguém, em seu juízo, faz render o mal dos outros; não contando o respeito que aquele bêbado tinha ao princípio da propriedade, — a ponto de não acender o charuto sem pedir licença à dona das ruínas. Tudo ideias consoladoras. Bom padre Chagas!\n(Quincas Borba, 2012.)\n\n“A história do casamento de Maria Benedita é curta; e, [posto Sofia a ache vulgar], vale a pena dizê-la.” (1º parágrafo)\n\nNo contexto em que se insere, a oração sublinhada expressa ideia de\n\n(No original, o trecho entre colchetes está sublinhado.)",
+    "statementComplete": true
+  },
+  {
+    "number": 11,
+    "topicId": "por_lit_modernismo",
+    "subject": "Português",
+    "chapter": "Vanguardas Artísticas",
+    "title": "Escrever o que o inconsciente grita",
+    "concept": "O Surrealismo, lançado em manifesto por André Breton em 1924, defende a escrita automática: registrar o inconsciente sem controle da razão.",
+    "steps": [
+      "“Quando sinto a impulsão lírica escrevo sem pensar tudo o que meu inconsciente me grita.”",
+      "Associar a ideia-chave à vanguarda.",
+      "Inconsciente e escrita sem pensar são a base do Surrealismo.",
+      "A poética do prefácio, de 1922, antecipa afinidades com a estética surrealista.",
+      "Alternativa E."
+    ],
+    "trap": "O próprio autor diz: “Não sou futurista”. E, ao contrário dos surrealistas, ele revisa depois: são afinidades, não filiação.",
+    "retrieval": [
+      "O que é escrita automática?",
+      "Que passagem mostra que Mário corrige o texto depois?"
+    ],
+    "transfer": "Exercício autoral: Que vanguarda valoriza velocidade e máquina?",
+    "criteria": [
+      "Futurismo.",
+      "Cita Marinetti."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "cubista."
+      },
+      {
+        "id": "b",
+        "text": "futurista."
+      },
+      {
+        "id": "c",
+        "text": "impressionista."
+      },
+      {
+        "id": "d",
+        "text": "expressionista."
+      },
+      {
+        "id": "e",
+        "text": "surrealista."
+      }
+    ],
+    "pages": [
+      5
+    ],
+    "statement": "Para responder às questões 11 e 12, leia alguns trechos do “Prefácio Interessantíssimo” de Pauliceia Desvairada, de Mário de Andrade, obra considerada marco do Modernismo brasileiro e publicada originalmente em julho de 1922.\n\nLeitor:\n\nEstá fundado o Desvairismo.\n\n* * *\n\nEste prefácio, apesar de interessante, inútil.\n\n* * *\n\nQuando sinto a impulsão lírica escrevo sem pensar tudo o que meu inconsciente me grita. Penso depois: não só para corrigir, como para justificar o que escrevi. Daí a razão deste Prefácio Interessantíssimo.\n\n* * *\n\nE desculpe-me por estar tão atrasado dos movimentos artísticos atuais. Sou passadista, confesso. Ninguém pode se libertar duma só vez das teorias-avós que bebeu; e o autor deste livro seria hipócrita se pretendesse representar orientação moderna que ainda não compreende bem.\n\n* * *\n\nNão sou futurista (de Marinetti). Disse e repito-o. Tenho pontos de contato com o futurismo. Oswald de Andrade, chamando-me de futurista, errou. A culpa é minha. Sabia da existência do artigo e deixei que saísse. Tal foi o escândalo, que desejei a morte do mundo. Era vaidoso. Quis sair da obscuridade. Hoje tenho orgulho. Não me pesaria reentrar na obscuridade. Pensei que se discutiriam minhas ideias (que nem são minhas): discutiram minhas intenções.\n\n* * *\n\nUm pouco de teoria?\n\nAcredito que o lirismo, nascido no subconsciente, acrisolado num pensamento claro ou confuso, cria frases que são versos inteiros, sem prejuízo de medir tantas sílabas, com acentuação determinada.\n(Mário de Andrade. Poesias completas, 2013.)\n\nAo enfatizar o papel do inconsciente na atividade criativa, o “Prefácio Interessantíssimo” expõe uma poética que revela afinidades com a estética",
+    "statementComplete": true
+  },
+  {
+    "number": 12,
+    "topicId": "por_texto",
+    "subject": "Português",
+    "chapter": "Funções da Linguagem",
+    "title": "Um prefácio que fala de si",
+    "concept": "Metalinguagem é o texto que comenta o próprio texto.",
+    "steps": [
+      "Procura-se a frase cujo assunto é o próprio escrito.",
+      "Ver o sujeito de cada alternativa.",
+      "“Este prefácio, apesar de interessante, inútil.” O prefácio julga a si mesmo.",
+      "É a única frase voltada para o texto que está sendo lido.",
+      "Alternativa C."
+    ],
+    "trap": "“Está fundado o Desvairismo” fala de um movimento; “deixei que saísse” fala de um artigo de Oswald de Andrade.",
+    "retrieval": [
+      "Que palavra aponta para o próprio texto?",
+      "A que artigo Mário se refere?"
+    ],
+    "transfer": "Exercício autoral: “Este aviso será curto.” Há metalinguagem?",
+    "criteria": [
+      "Sim.",
+      "O aviso fala dele mesmo."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "“Está fundado o Desvairismo.”"
+      },
+      {
+        "id": "b",
+        "text": "“Não me pesaria reentrar na obscuridade.”"
+      },
+      {
+        "id": "c",
+        "text": "“Este prefácio, apesar de interessante, inútil.”"
+      },
+      {
+        "id": "d",
+        "text": "“Sabia da existência do artigo e deixei que saísse.”"
+      },
+      {
+        "id": "e",
+        "text": "“Quis sair da obscuridade.”"
+      }
+    ],
+    "pages": [
+      5
+    ],
+    "statement": "Para responder às questões 11 e 12, leia alguns trechos do “Prefácio Interessantíssimo” de Pauliceia Desvairada, de Mário de Andrade, obra considerada marco do Modernismo brasileiro e publicada originalmente em julho de 1922.\n\nLeitor:\n\nEstá fundado o Desvairismo.\n\n* * *\n\nEste prefácio, apesar de interessante, inútil.\n\n* * *\n\nQuando sinto a impulsão lírica escrevo sem pensar tudo o que meu inconsciente me grita. Penso depois: não só para corrigir, como para justificar o que escrevi. Daí a razão deste Prefácio Interessantíssimo.\n\n* * *\n\nE desculpe-me por estar tão atrasado dos movimentos artísticos atuais. Sou passadista, confesso. Ninguém pode se libertar duma só vez das teorias-avós que bebeu; e o autor deste livro seria hipócrita se pretendesse representar orientação moderna que ainda não compreende bem.\n\n* * *\n\nNão sou futurista (de Marinetti). Disse e repito-o. Tenho pontos de contato com o futurismo. Oswald de Andrade, chamando-me de futurista, errou. A culpa é minha. Sabia da existência do artigo e deixei que saísse. Tal foi o escândalo, que desejei a morte do mundo. Era vaidoso. Quis sair da obscuridade. Hoje tenho orgulho. Não me pesaria reentrar na obscuridade. Pensei que se discutiriam minhas ideias (que nem são minhas): discutiram minhas intenções.\n\n* * *\n\nUm pouco de teoria?\n\nAcredito que o lirismo, nascido no subconsciente, acrisolado num pensamento claro ou confuso, cria frases que são versos inteiros, sem prejuízo de medir tantas sílabas, com acentuação determinada.\n(Mário de Andrade. Poesias completas, 2013.)\n\nMário de Andrade recorre à metalinguagem no seguinte trecho:",
+    "statementComplete": true
+  },
+  {
+    "number": 13,
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Novels/Short Stories",
+    "title": "A finalidade da reportagem",
+    "concept": "“Aim” é objetivo. Título e parágrafos iniciais costumam declará-lo.",
+    "steps": [
+      "Título: Black authors shake up Brazil’s literary scene. O texto apresenta três escritores e fala em “literary boom”.",
+      "Perguntar o que o texto faz com esses autores.",
+      "Ele mostra ao leitor estrangeiro uma geração em destaque e o contexto que a explica.",
+      "Apresentar a literatura negra brasileira em ascensão.",
+      "Alternativa A."
+    ],
+    "trap": "O texto cita três livros, mas não os compara nem os avalia. Citar não é comparar.",
+    "retrieval": [
+      "O que “shake up” sugere?",
+      "Que dado mostra o sucesso de público?"
+    ],
+    "transfer": "Exercício autoral: Uma notícia traz “New chefs change São Paulo’s food scene”. Qual é o provável objetivo?",
+    "criteria": [
+      "Apresentar novos chefs.",
+      "Justifica pelo título."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "present emerging Black Brazilian literature."
+      },
+      {
+        "id": "b",
+        "text": "evaluate the literary quality of some new books."
+      },
+      {
+        "id": "c",
+        "text": "reveal major pay disparities between Black and non-Black authors."
+      },
+      {
+        "id": "d",
+        "text": "advertise new Brazilian commercial authors."
+      },
+      {
+        "id": "e",
+        "text": "compare three books by Black authors in Brazil."
+      }
+    ],
+    "pages": [
+      6
+    ],
+    "statement": "Leia o texto para responder às questões de 13 a 18.\n\nBlack authors shake up Brazil’s literary scene\n\n[Legenda da imagem de Itamar Vieira Junior] Itamar Vieira Junior, an author, says a major reason Black Brazilian writers are making their mark is because of a shift in how race and racism are being discussed in the country today.\n\n[Legenda da imagem de Djamila Ribeiro] “I felt a calling to be generous enough to write in the same accessible way that generous authors before me wrote,” Djamila Ribeiro said, “because otherwise you only legitimize the power spheres of those who are privileged.”\n\nItamar Vieira Junior, whose day job working for the Brazilian government on land reform took him deep into the impoverished countryside, knew next to nothing about the mainstream publishing industry when he put the final touches on a novel he had been writing on and off for decades. On a whim, in April 2018, he sent the manuscript for Torto Arado, which means crooked plow, to a literary contest in Portugal, wondering what the jury would make of the hardscrabble tale of two sisters in a rural district in northeastern Brazil where the legacy of slavery remains palpable.\n\nTo his astonishment, Torto Arado won the 2018 LeYa award, a major Portuguese-language literary prize focused on discovering new voices. The recognition jump-started Mr. Vieira’s career, making him a leading voice among the Black authors who have jolted Brazil’s literary establishment in recent years with imaginative and searing works that have found commercial success and critical acclaim.\n\nTorto Arado was the best-selling book in Brazil in 2021, with more than 300,000 copies sold to date. The previous year, that distinction went to Djamila Ribeiro’s A Little Anti-Racist Handbook (Pequeno Manual Antirracista), a succinct and plainly written dissection of systemic racism in Brazil.\n\nMr. Vieira, a geographer, and Ms. Ribeiro, who studied philosophy, are part of a generation of Black Brazilians who became the first in their families to get a college degree, taking advantage of Federal Government programs. Mr. Vieira managed to use his day job at Brazil’s land reform agency, where he has worked since 2006, to do field research. He studied the politics and power dynamics that shape the lives of rural workers, including some who toil in conditions analogous to modern-day slavery. That experience, he said, made the characters in his novel more layered and their fictional hometown, Água Negra, which means black water, feel authentic.\n\nThe two authors are among the highest profile figures of a literary boom that includes Black contemporary writers and authors who are experiencing a revival. The clearest example is Carolina Maria de Jesus, who died in 1977 and whose memoir, Child of the Dark (Quarto de Despejo), is now a literary sensation, as it was when it was published in 1960. The book, a compilation of diary entries by Ms. Jesus, a single mother of three, offers a raw account of daily life in a São Paulo slum where dwellers picked through garbage for food and slept in shacks patched together with slabs of cardboard.\n(Ernesto Londoño. www.nytimes.com, 12.02.2022. Adaptado.)\n\nThe aim of the text is to",
+    "statementComplete": true
+  },
+  {
+    "number": 14,
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Novels/Short Stories",
+    "title": "O sucesso inesperado de Torto Arado",
+    "concept": "“To his astonishment” = para seu espanto. A expressão revela a reação do autor.",
+    "steps": [
+      "Ele enviou o original “on a whim” e venceu o prêmio LeYa de 2018. As obras tiveram “commercial success and critical acclaim”.",
+      "Unir a reação ao resultado.",
+      "Astonishment → surpresa. Commercial success → leitores. Critical acclaim → crítica.",
+      "O êxito com público e crítica surpreendeu o autor.",
+      "Alternativa B."
+    ],
+    "trap": "O livro foi escrito “on and off for decades”, não em 2018. E Água Negra é fictícia, não a cidade do autor.",
+    "retrieval": [
+      "O que quer dizer “on a whim”?",
+      "Quantos exemplares foram vendidos até a reportagem?"
+    ],
+    "transfer": "Exercício autoral: Traduza: “To her astonishment, she got the job.”",
+    "criteria": [
+      "Usa “para sua surpresa”.",
+      "Mantém o passado."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "was inspired by the land reform that should have happened in Brazil."
+      },
+      {
+        "id": "b",
+        "text": "surprised the author because of the success it achieved both among the readers and the critics."
+      },
+      {
+        "id": "c",
+        "text": "was written in 2018 and won an important prize in Portugal in the same year."
+      },
+      {
+        "id": "d",
+        "text": "became the first best-seller by a Black author since 1977."
+      },
+      {
+        "id": "e",
+        "text": "tells a story located in Água Negra, a village that resembles the author’s hometown."
+      }
+    ],
+    "pages": [
+      6
+    ],
+    "statement": "Leia o texto para responder às questões de 13 a 18.\n\nBlack authors shake up Brazil’s literary scene\n\n[Legenda da imagem de Itamar Vieira Junior] Itamar Vieira Junior, an author, says a major reason Black Brazilian writers are making their mark is because of a shift in how race and racism are being discussed in the country today.\n\n[Legenda da imagem de Djamila Ribeiro] “I felt a calling to be generous enough to write in the same accessible way that generous authors before me wrote,” Djamila Ribeiro said, “because otherwise you only legitimize the power spheres of those who are privileged.”\n\nItamar Vieira Junior, whose day job working for the Brazilian government on land reform took him deep into the impoverished countryside, knew next to nothing about the mainstream publishing industry when he put the final touches on a novel he had been writing on and off for decades. On a whim, in April 2018, he sent the manuscript for Torto Arado, which means crooked plow, to a literary contest in Portugal, wondering what the jury would make of the hardscrabble tale of two sisters in a rural district in northeastern Brazil where the legacy of slavery remains palpable.\n\nTo his astonishment, Torto Arado won the 2018 LeYa award, a major Portuguese-language literary prize focused on discovering new voices. The recognition jump-started Mr. Vieira’s career, making him a leading voice among the Black authors who have jolted Brazil’s literary establishment in recent years with imaginative and searing works that have found commercial success and critical acclaim.\n\nTorto Arado was the best-selling book in Brazil in 2021, with more than 300,000 copies sold to date. The previous year, that distinction went to Djamila Ribeiro’s A Little Anti-Racist Handbook (Pequeno Manual Antirracista), a succinct and plainly written dissection of systemic racism in Brazil.\n\nMr. Vieira, a geographer, and Ms. Ribeiro, who studied philosophy, are part of a generation of Black Brazilians who became the first in their families to get a college degree, taking advantage of Federal Government programs. Mr. Vieira managed to use his day job at Brazil’s land reform agency, where he has worked since 2006, to do field research. He studied the politics and power dynamics that shape the lives of rural workers, including some who toil in conditions analogous to modern-day slavery. That experience, he said, made the characters in his novel more layered and their fictional hometown, Água Negra, which means black water, feel authentic.\n\nThe two authors are among the highest profile figures of a literary boom that includes Black contemporary writers and authors who are experiencing a revival. The clearest example is Carolina Maria de Jesus, who died in 1977 and whose memoir, Child of the Dark (Quarto de Despejo), is now a literary sensation, as it was when it was published in 1960. The book, a compilation of diary entries by Ms. Jesus, a single mother of three, offers a raw account of daily life in a São Paulo slum where dwellers picked through garbage for food and slept in shacks patched together with slabs of cardboard.\n(Ernesto Londoño. www.nytimes.com, 12.02.2022. Adaptado.)\n\nAccording to the text, the novel Torto Arado, by Itamar Vieira Junior,",
+    "statementComplete": true
+  },
+  {
+    "number": 15,
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Novels/Short Stories",
+    "title": "Escrever de forma acessível",
+    "concept": "A legenda de uma foto também é texto e costuma trazer uma citação.",
+    "steps": [
+      "“I felt a calling to be generous enough to write in the same accessible way that generous authors before me wrote.”",
+      "Perguntar o que ela explica com “because”.",
+      "Ela escolheu ser acessível porque, de outro modo, só se legitima o poder dos privilegiados.",
+      "A escritora justifica sua escolha de escrever de forma acessível.",
+      "Alternativa E."
+    ],
+    "trap": "“Generous” qualifica o modo de escrever, não o ato de contar histórias pessoais.",
+    "retrieval": [
+      "O que é “a calling”?",
+      "Que razão ela dá para a escolha?"
+    ],
+    "transfer": "Exercício autoral: “I write simply because everyone deserves to understand.” O que a frase justifica?",
+    "criteria": [
+      "A linguagem simples.",
+      "Identifica a causa após because."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "qualifica-se como privilegiada no cenário literário contemporâneo."
+      },
+      {
+        "id": "b",
+        "text": "percebeu que deveria participar de programas de apoio e incentivo a novos escritores."
+      },
+      {
+        "id": "c",
+        "text": "acabou por fazer parte das esferas de poder que antes rejeitava."
+      },
+      {
+        "id": "d",
+        "text": "considera os autores generosos por compartilharem suas histórias com os leitores."
+      },
+      {
+        "id": "e",
+        "text": "justifica sua escolha de escrever de uma forma acessível."
+      }
+    ],
+    "pages": [
+      6,
+      7
+    ],
+    "statement": "Leia o texto para responder às questões de 13 a 18.\n\nBlack authors shake up Brazil’s literary scene\n\n[Legenda da imagem de Itamar Vieira Junior] Itamar Vieira Junior, an author, says a major reason Black Brazilian writers are making their mark is because of a shift in how race and racism are being discussed in the country today.\n\n[Legenda da imagem de Djamila Ribeiro] “I felt a calling to be generous enough to write in the same accessible way that generous authors before me wrote,” Djamila Ribeiro said, “because otherwise you only legitimize the power spheres of those who are privileged.”\n\nItamar Vieira Junior, whose day job working for the Brazilian government on land reform took him deep into the impoverished countryside, knew next to nothing about the mainstream publishing industry when he put the final touches on a novel he had been writing on and off for decades. On a whim, in April 2018, he sent the manuscript for Torto Arado, which means crooked plow, to a literary contest in Portugal, wondering what the jury would make of the hardscrabble tale of two sisters in a rural district in northeastern Brazil where the legacy of slavery remains palpable.\n\nTo his astonishment, Torto Arado won the 2018 LeYa award, a major Portuguese-language literary prize focused on discovering new voices. The recognition jump-started Mr. Vieira’s career, making him a leading voice among the Black authors who have jolted Brazil’s literary establishment in recent years with imaginative and searing works that have found commercial success and critical acclaim.\n\nTorto Arado was the best-selling book in Brazil in 2021, with more than 300,000 copies sold to date. The previous year, that distinction went to Djamila Ribeiro’s A Little Anti-Racist Handbook (Pequeno Manual Antirracista), a succinct and plainly written dissection of systemic racism in Brazil.\n\nMr. Vieira, a geographer, and Ms. Ribeiro, who studied philosophy, are part of a generation of Black Brazilians who became the first in their families to get a college degree, taking advantage of Federal Government programs. Mr. Vieira managed to use his day job at Brazil’s land reform agency, where he has worked since 2006, to do field research. He studied the politics and power dynamics that shape the lives of rural workers, including some who toil in conditions analogous to modern-day slavery. That experience, he said, made the characters in his novel more layered and their fictional hometown, Água Negra, which means black water, feel authentic.\n\nThe two authors are among the highest profile figures of a literary boom that includes Black contemporary writers and authors who are experiencing a revival. The clearest example is Carolina Maria de Jesus, who died in 1977 and whose memoir, Child of the Dark (Quarto de Despejo), is now a literary sensation, as it was when it was published in 1960. The book, a compilation of diary entries by Ms. Jesus, a single mother of three, offers a raw account of daily life in a São Paulo slum where dwellers picked through garbage for food and slept in shacks patched together with slabs of cardboard.\n(Ernesto Londoño. www.nytimes.com, 12.02.2022. Adaptado.)\n\nDe acordo com a legenda da imagem que retrata Djamila Ribeiro, a escritora",
+    "statementComplete": true
+  },
+  {
+    "number": 16,
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Taxonomy and Terminology",
+    "title": "O sentido de “otherwise”",
+    "concept": "“Otherwise” = do contrário, senão. Indica o que ocorre se a condição anterior não for cumprida.",
+    "steps": [
+      "“Because otherwise you only legitimize the power spheres of those who are privileged.”",
+      "Completar a frase que ficou implícita.",
+      "Escrever de modo acessível; do contrário (se não o fizer), só se legitima quem já tem poder.",
+      "A palavra marca oposição à situação anterior: contrariedade.",
+      "Alternativa D."
+    ],
+    "trap": "Não é finalidade: a frase não diz “para legitimar”. Fala do efeito indesejado da escolha contrária.",
+    "retrieval": [
+      "Que hipótese “otherwise” resume?",
+      "Como traduzir “Hurry, otherwise we’ll be late”?"
+    ],
+    "transfer": "Exercício autoral: Complete: “Save the file; ___ you’ll lose it.”",
+    "criteria": [
+      "otherwise.",
+      "Explica como “senão”."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "finalidade."
+      },
+      {
+        "id": "b",
+        "text": "concordância."
+      },
+      {
+        "id": "c",
+        "text": "ênfase."
+      },
+      {
+        "id": "d",
+        "text": "contrariedade."
+      },
+      {
+        "id": "e",
+        "text": "reiteração."
+      }
+    ],
+    "pages": [
+      6,
+      7
+    ],
+    "statement": "Leia o texto para responder às questões de 13 a 18.\n\nBlack authors shake up Brazil’s literary scene\n\n[Legenda da imagem de Itamar Vieira Junior] Itamar Vieira Junior, an author, says a major reason Black Brazilian writers are making their mark is because of a shift in how race and racism are being discussed in the country today.\n\n[Legenda da imagem de Djamila Ribeiro] “I felt a calling to be generous enough to write in the same accessible way that generous authors before me wrote,” Djamila Ribeiro said, “because otherwise you only legitimize the power spheres of those who are privileged.”\n\nItamar Vieira Junior, whose day job working for the Brazilian government on land reform took him deep into the impoverished countryside, knew next to nothing about the mainstream publishing industry when he put the final touches on a novel he had been writing on and off for decades. On a whim, in April 2018, he sent the manuscript for Torto Arado, which means crooked plow, to a literary contest in Portugal, wondering what the jury would make of the hardscrabble tale of two sisters in a rural district in northeastern Brazil where the legacy of slavery remains palpable.\n\nTo his astonishment, Torto Arado won the 2018 LeYa award, a major Portuguese-language literary prize focused on discovering new voices. The recognition jump-started Mr. Vieira’s career, making him a leading voice among the Black authors who have jolted Brazil’s literary establishment in recent years with imaginative and searing works that have found commercial success and critical acclaim.\n\nTorto Arado was the best-selling book in Brazil in 2021, with more than 300,000 copies sold to date. The previous year, that distinction went to Djamila Ribeiro’s A Little Anti-Racist Handbook (Pequeno Manual Antirracista), a succinct and plainly written dissection of systemic racism in Brazil.\n\nMr. Vieira, a geographer, and Ms. Ribeiro, who studied philosophy, are part of a generation of Black Brazilians who became the first in their families to get a college degree, taking advantage of Federal Government programs. Mr. Vieira managed to use his day job at Brazil’s land reform agency, where he has worked since 2006, to do field research. He studied the politics and power dynamics that shape the lives of rural workers, including some who toil in conditions analogous to modern-day slavery. That experience, he said, made the characters in his novel more layered and their fictional hometown, Água Negra, which means black water, feel authentic.\n\nThe two authors are among the highest profile figures of a literary boom that includes Black contemporary writers and authors who are experiencing a revival. The clearest example is Carolina Maria de Jesus, who died in 1977 and whose memoir, Child of the Dark (Quarto de Despejo), is now a literary sensation, as it was when it was published in 1960. The book, a compilation of diary entries by Ms. Jesus, a single mother of three, offers a raw account of daily life in a São Paulo slum where dwellers picked through garbage for food and slept in shacks patched together with slabs of cardboard.\n(Ernesto Londoño. www.nytimes.com, 12.02.2022. Adaptado.)\n\nNo trecho da legenda da imagem que retrata Djamila Ribeiro “because [otherwise] you only legitimize the power spheres of those who are privileged”, o termo sublinhado expressa\n\n(No original, o trecho entre colchetes está sublinhado.)",
+    "statementComplete": true
+  },
+  {
+    "number": 17,
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Taxonomy and Terminology",
+    "title": "“That experience” retoma o quê?",
+    "concept": "“That + substantivo” retoma, em poucas palavras, o que acabou de ser contado.",
+    "steps": [
+      "Antes da expressão: ele usou o emprego “to do field research” e estudou a vida dos trabalhadores rurais.",
+      "Voltar às frases anteriores.",
+      "A experiência é a pesquisa de campo, feita enquanto trabalhava na agência de reforma agrária.",
+      "É a pesquisa de campo que ele pôde fazer enquanto trabalhava.",
+      "Alternativa C."
+    ],
+    "trap": "O modo de vida dos trabalhadores é o assunto estudado; a experiência é a de quem estudou.",
+    "retrieval": [
+      "O que é “day job”?",
+      "O que “more layered” quer dizer sobre as personagens?"
+    ],
+    "transfer": "Exercício autoral: “She lived in Peru for a year. That experience changed her.” O que “that experience” retoma?",
+    "criteria": [
+      "Morar no Peru por um ano.",
+      "Aponta a frase anterior."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "the rural workers way of life."
+      },
+      {
+        "id": "b",
+        "text": "Itamar Vieira Junior’s degree as geographer."
+      },
+      {
+        "id": "c",
+        "text": "the field research Itamar Vieira Junior could do while working."
+      },
+      {
+        "id": "d",
+        "text": "modern-day slavery."
+      },
+      {
+        "id": "e",
+        "text": "living with Black Brazilians who studied philosophy."
+      }
+    ],
+    "pages": [
+      6,
+      7
+    ],
+    "statement": "Leia o texto para responder às questões de 13 a 18.\n\nBlack authors shake up Brazil’s literary scene\n\n[Legenda da imagem de Itamar Vieira Junior] Itamar Vieira Junior, an author, says a major reason Black Brazilian writers are making their mark is because of a shift in how race and racism are being discussed in the country today.\n\n[Legenda da imagem de Djamila Ribeiro] “I felt a calling to be generous enough to write in the same accessible way that generous authors before me wrote,” Djamila Ribeiro said, “because otherwise you only legitimize the power spheres of those who are privileged.”\n\nItamar Vieira Junior, whose day job working for the Brazilian government on land reform took him deep into the impoverished countryside, knew next to nothing about the mainstream publishing industry when he put the final touches on a novel he had been writing on and off for decades. On a whim, in April 2018, he sent the manuscript for Torto Arado, which means crooked plow, to a literary contest in Portugal, wondering what the jury would make of the hardscrabble tale of two sisters in a rural district in northeastern Brazil where the legacy of slavery remains palpable.\n\nTo his astonishment, Torto Arado won the 2018 LeYa award, a major Portuguese-language literary prize focused on discovering new voices. The recognition jump-started Mr. Vieira’s career, making him a leading voice among the Black authors who have jolted Brazil’s literary establishment in recent years with imaginative and searing works that have found commercial success and critical acclaim.\n\nTorto Arado was the best-selling book in Brazil in 2021, with more than 300,000 copies sold to date. The previous year, that distinction went to Djamila Ribeiro’s A Little Anti-Racist Handbook (Pequeno Manual Antirracista), a succinct and plainly written dissection of systemic racism in Brazil.\n\nMr. Vieira, a geographer, and Ms. Ribeiro, who studied philosophy, are part of a generation of Black Brazilians who became the first in their families to get a college degree, taking advantage of Federal Government programs. Mr. Vieira managed to use his day job at Brazil’s land reform agency, where he has worked since 2006, to do field research. He studied the politics and power dynamics that shape the lives of rural workers, including some who toil in conditions analogous to modern-day slavery. That experience, he said, made the characters in his novel more layered and their fictional hometown, Água Negra, which means black water, feel authentic.\n\nThe two authors are among the highest profile figures of a literary boom that includes Black contemporary writers and authors who are experiencing a revival. The clearest example is Carolina Maria de Jesus, who died in 1977 and whose memoir, Child of the Dark (Quarto de Despejo), is now a literary sensation, as it was when it was published in 1960. The book, a compilation of diary entries by Ms. Jesus, a single mother of three, offers a raw account of daily life in a São Paulo slum where dwellers picked through garbage for food and slept in shacks patched together with slabs of cardboard.\n(Ernesto Londoño. www.nytimes.com, 12.02.2022. Adaptado.)\n\nIn the excerpt from the fourth paragraph “[That experience], he said, made the characters in his novel more layered”, the underlined expression refers to\n\n(No original, o trecho entre colchetes está sublinhado.)",
+    "statementComplete": true
+  },
+  {
+    "number": 18,
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Novels/Short Stories",
+    "title": "O diário de Carolina Maria de Jesus",
+    "concept": "Quarto de Despejo reúne diários em que a autora registra a vida na favela do Canindé, em São Paulo.",
+    "steps": [
+      "“Offers a raw account of daily life in a São Paulo slum.”",
+      "Procurar o sinônimo de cada palavra.",
+      "Account = relato; daily = everyday; slum = shantytown.",
+      "A obra retrata o cotidiano de uma favela da cidade de São Paulo.",
+      "Alternativa E."
+    ],
+    "trap": "O livro saiu em 1960 e ela morreu em 1977: foi publicado em vida.",
+    "retrieval": [
+      "O que significa “raw account”?",
+      "Que datas derrubam a alternativa B?"
+    ],
+    "transfer": "Exercício autoral: Que sinônimos de “slum” aparecem no texto e na questão?",
+    "criteria": [
+      "Shantytown.",
+      "Cita shacks como as moradias."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "was not intended for publishing since it was written as a diary."
+      },
+      {
+        "id": "b",
+        "text": "could only be published after her death."
+      },
+      {
+        "id": "c",
+        "text": "is the first work to blend fiction and reality in a memoir."
+      },
+      {
+        "id": "d",
+        "text": "has been rejected as a literary work."
+      },
+      {
+        "id": "e",
+        "text": "depicts the everyday life in a shantytown located in the city of São Paulo."
+      }
+    ],
+    "pages": [
+      6,
+      7
+    ],
+    "statement": "Leia o texto para responder às questões de 13 a 18.\n\nBlack authors shake up Brazil’s literary scene\n\n[Legenda da imagem de Itamar Vieira Junior] Itamar Vieira Junior, an author, says a major reason Black Brazilian writers are making their mark is because of a shift in how race and racism are being discussed in the country today.\n\n[Legenda da imagem de Djamila Ribeiro] “I felt a calling to be generous enough to write in the same accessible way that generous authors before me wrote,” Djamila Ribeiro said, “because otherwise you only legitimize the power spheres of those who are privileged.”\n\nItamar Vieira Junior, whose day job working for the Brazilian government on land reform took him deep into the impoverished countryside, knew next to nothing about the mainstream publishing industry when he put the final touches on a novel he had been writing on and off for decades. On a whim, in April 2018, he sent the manuscript for Torto Arado, which means crooked plow, to a literary contest in Portugal, wondering what the jury would make of the hardscrabble tale of two sisters in a rural district in northeastern Brazil where the legacy of slavery remains palpable.\n\nTo his astonishment, Torto Arado won the 2018 LeYa award, a major Portuguese-language literary prize focused on discovering new voices. The recognition jump-started Mr. Vieira’s career, making him a leading voice among the Black authors who have jolted Brazil’s literary establishment in recent years with imaginative and searing works that have found commercial success and critical acclaim.\n\nTorto Arado was the best-selling book in Brazil in 2021, with more than 300,000 copies sold to date. The previous year, that distinction went to Djamila Ribeiro’s A Little Anti-Racist Handbook (Pequeno Manual Antirracista), a succinct and plainly written dissection of systemic racism in Brazil.\n\nMr. Vieira, a geographer, and Ms. Ribeiro, who studied philosophy, are part of a generation of Black Brazilians who became the first in their families to get a college degree, taking advantage of Federal Government programs. Mr. Vieira managed to use his day job at Brazil’s land reform agency, where he has worked since 2006, to do field research. He studied the politics and power dynamics that shape the lives of rural workers, including some who toil in conditions analogous to modern-day slavery. That experience, he said, made the characters in his novel more layered and their fictional hometown, Água Negra, which means black water, feel authentic.\n\nThe two authors are among the highest profile figures of a literary boom that includes Black contemporary writers and authors who are experiencing a revival. The clearest example is Carolina Maria de Jesus, who died in 1977 and whose memoir, Child of the Dark (Quarto de Despejo), is now a literary sensation, as it was when it was published in 1960. The book, a compilation of diary entries by Ms. Jesus, a single mother of three, offers a raw account of daily life in a São Paulo slum where dwellers picked through garbage for food and slept in shacks patched together with slabs of cardboard.\n(Ernesto Londoño. www.nytimes.com, 12.02.2022. Adaptado.)\n\nAccording to the fifth paragraph, Child of the Dark, by Carolina Maria de Jesus,",
+    "statementComplete": true
+  },
+  {
+    "number": 19,
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Taxonomy and Terminology",
+    "title": "Construir pontes",
+    "concept": "“To bridge the gap” é reduzir a distância entre duas partes. Bridge = ponte.",
+    "steps": [
+      "“Bridging the gap between cultures is urgent.”",
+      "Partir da imagem: uma ponte sobre um vão.",
+      "A ponte liga dois lados separados.",
+      "A expressão indica aproximação.",
+      "Alternativa B."
+    ],
+    "trap": "“Gap” sozinho é distância ou lacuna. Quem lê só essa palavra pode pensar em delimitação.",
+    "retrieval": [
+      "O que é “gap”?",
+      "Que verbo traduz bem “bridging” aqui?"
+    ],
+    "transfer": "Exercício autoral: “The course bridges the gap between school and work.” O que o curso faz?",
+    "criteria": [
+      "Aproxima escola e trabalho.",
+      "Usa a imagem da ponte."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "substituição."
+      },
+      {
+        "id": "b",
+        "text": "aproximação."
+      },
+      {
+        "id": "c",
+        "text": "avaliação."
+      },
+      {
+        "id": "d",
+        "text": "delimitação."
+      },
+      {
+        "id": "e",
+        "text": "desenvolvimento."
+      }
+    ],
+    "pages": [
+      7
+    ],
+    "statement": "Leia o texto para responder às questões 19 e 20.\n\nWhy does cultural diversity matter?\n\nThree-quarters of the world’s major conflicts have a cultural dimension. Bridging the gap between cultures is urgent and necessary for peace, stability and development.\n\nCultural diversity is a driving force of development, not only with respect to economic growth, but also as a means of leading a more fulfilling intellectual, emotional, moral and spiritual life. Cultural diversity is thus an asset that is indispensable for poverty reduction and the achievement of sustainable development.\n\nAt the same time, acceptance and recognition of cultural diversity — in particular through innovative use of media and Information and Communications Technologies (ICTs) — are conducive to dialogue among civilizations and cultures, respect and mutual understanding.\n(www.un.org. Adaptado.)\n\nNo trecho do primeiro parágrafo “[Bridging the gap] between cultures is urgent”, a expressão sublinhada indica\n\n(No original, o trecho entre colchetes está sublinhado.)",
+    "statementComplete": true
+  },
+  {
+    "number": 20,
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Taxonomy and Terminology",
+    "title": "“Through” indica o meio",
+    "concept": "“Through” responde à pergunta “por meio de quê?”.",
+    "steps": [
+      "O comando pede meios para promover a diversidade.",
+      "Procurar quem indica meio.",
+      "“In particular through innovative use of media and ICTs”: por meio do uso inovador de mídias e tecnologias.",
+      "É o trecho que apresenta os meios.",
+      "Alternativa A."
+    ],
+    "trap": "“A means of leading a more fulfilling life” traz a palavra means, mas ali a diversidade é o meio, não o que se promove.",
+    "retrieval": [
+      "Que palavra introduz o meio?",
+      "O que são ICTs?"
+    ],
+    "transfer": "Exercício autoral: “We learned through practice.” Qual foi o meio?",
+    "criteria": [
+      "A prática.",
+      "Reconhece o valor de through."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "“in particular through innovative use of media and Information and Communications Technologies (ICTs)”."
+      },
+      {
+        "id": "b",
+        "text": "“Cultural diversity is a driving force of development”."
+      },
+      {
+        "id": "c",
+        "text": "“Three-quarters of the world’s major conflicts have a cultural dimension”."
+      },
+      {
+        "id": "d",
+        "text": "“a means of leading a more fulfilling intellectual, emotional, moral and spiritual life”."
+      },
+      {
+        "id": "e",
+        "text": "“are conducive to dialogue among civilizations and cultures, respect and mutual understanding”."
+      }
+    ],
+    "pages": [
+      7
+    ],
+    "statement": "Leia o texto para responder às questões 19 e 20.\n\nWhy does cultural diversity matter?\n\nThree-quarters of the world’s major conflicts have a cultural dimension. Bridging the gap between cultures is urgent and necessary for peace, stability and development.\n\nCultural diversity is a driving force of development, not only with respect to economic growth, but also as a means of leading a more fulfilling intellectual, emotional, moral and spiritual life. Cultural diversity is thus an asset that is indispensable for poverty reduction and the achievement of sustainable development.\n\nAt the same time, acceptance and recognition of cultural diversity — in particular through innovative use of media and Information and Communications Technologies (ICTs) — are conducive to dialogue among civilizations and cultures, respect and mutual understanding.\n(www.un.org. Adaptado.)\n\nO trecho do texto que apresenta meios para a promoção e a valorização da diversidade cultural é",
+    "statementComplete": true
+  },
+  {
+    "number": 21,
+    "topicId": "his_idade_media",
+    "subject": "História",
+    "chapter": "Alta Idade Média e Feudalismo",
+    "title": "Fidelidade diante do altar",
+    "concept": "A vassalagem ligava dois nobres por promessas mútuas. O juramento sobre Bíblia ou relíquias dava à quebra do acordo o peso de pecado.",
+    "steps": [
+      "A cerimônia ocorre na igreja, no altar-mor, com juramento sobre objeto sagrado, mesmo sem clérigos.",
+      "Unir as duas dimensões descritas.",
+      "Compromisso pessoal: entre senhor e vassalo. Compromisso religioso: o juramento sagrado.",
+      "O excerto destaca o vínculo entre os dois.",
+      "Alternativa D."
+    ],
+    "trap": "Vassalo não é servo. A relação é entre nobres, o que afasta a alternativa sobre senhores e trabalhadores.",
+    "retrieval": [
+      "Quem eram senhor e vassalo?",
+      "Por que jurar sobre relíquias?"
+    ],
+    "transfer": "Exercício autoral: Por que quebrar o juramento feudal era mais grave que romper um contrato comum?",
+    "criteria": [
+      "Era ofensa a Deus.",
+      "Cita o objeto sagrado do juramento."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "a submissão dos reis e dos senhores ao poder papal."
+      },
+      {
+        "id": "b",
+        "text": "o mecanismo de relacionamento entre senhores e trabalhadores."
+      },
+      {
+        "id": "c",
+        "text": "a completa descentralização política existente no feudalismo."
+      },
+      {
+        "id": "d",
+        "text": "o vínculo entre compromissos pessoais e compromissos religiosos."
+      },
+      {
+        "id": "e",
+        "text": "o declínio das atividades urbanas durante o período feudal."
+      }
+    ],
+    "pages": [
+      8
+    ],
+    "statement": "O cristianismo aparece em quase todas as fases do ritual feudo-vassálico. Primeiro, a cerimônia (mesmo que nenhum dos intervenientes, nem senhor nem vassalo, sejam clérigos) pode realizar-se numa igreja, lugar privilegiado para a entrada em vassalagem. E até muitas vezes se sublinha que a cerimônia se processa na parte mais sagrada da igreja, o altar-mor.\n\nO juramento que constitui um elemento essencial da fidelidade é, quase sempre, prestado sobre um objeto religioso, e até particularmente sagrado — a Bíblia ou relíquias.\n(Jacques Le Goff. Para um novo conceito de Idade Média: tempo, trabalho e cultura no Ocidente, 1980. Adaptado.)\n\nAo caracterizar um dos rituais principais do feudalismo na Europa do Ocidente medieval, o excerto destaca",
+    "statementComplete": true
+  },
+  {
+    "number": 22,
+    "topicId": "his_brasil_colonia",
+    "subject": "História",
+    "chapter": "Grandes Navegações e Conquista Colonial",
+    "title": "A América que a Europa imaginou",
+    "concept": "Alegoria representa uma ideia por meio de uma figura. As da América misturavam informação de viagem e fantasia.",
+    "steps": [
+      "Uma mulher indígena de cocar e saia de penas, com arco, pisa em cabeça decepada; há anjos no céu, homens trabalhando, animais e batalha ao fundo.",
+      "Separar o real do fabuloso.",
+      "Reais: plumas, fauna, trabalho escravo. Fabulosos: a amazona, os anjos, a cena teatral. Nativos e africanos surgem como guerreiros e escravos.",
+      "A gravura revela a ambiguidade do imaginário europeu.",
+      "Alternativa B."
+    ],
+    "trap": "“Realista” não combina com anjos e amazonas. A imagem diz mais sobre quem desenhou do que sobre a América.",
+    "retrieval": [
+      "O que é uma alegoria?",
+      "Que elementos mostram violência?"
+    ],
+    "transfer": "Exercício autoral: Por que uma gravura fantasiosa ainda é fonte histórica?",
+    "criteria": [
+      "Mostra a mentalidade da época.",
+      "Distingue retrato fiel de representação."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "o desenvolvimento de relações religiosas harmoniosas, obtidas a partir de contratos firmados entre os conquistadores e as lideranças nativas, e o compartilhamento das tarefas cotidianas."
+      },
+      {
+        "id": "b",
+        "text": "a ambiguidade do imaginário europeu sobre a América, expressa na combinação de elementos reais e fabulosos e na percepção de nativos e africanos como escravos e guerreiros."
+      },
+      {
+        "id": "c",
+        "text": "a consolidação da hegemonia europeia na América, manifesta no estabelecimento de padrões de comportamento do Velho Mundo e na erradicação das tradições nativas."
+      },
+      {
+        "id": "d",
+        "text": "o reconhecimento da peculiaridade da fauna e da flora locais, representadas de forma realista e com o intuito de revelar aos europeus as características físicas do Novo Mundo."
+      },
+      {
+        "id": "e",
+        "text": "a presença dos esforços catequizadores na América, caracterizados pela submissão das populações nativas às regras de vestimenta e à ética do trabalho como garantia da salvação eterna."
+      }
+    ],
+    "pages": [
+      8
+    ],
+    "statement": "Observe a gravura “A amazona americana”, incluída no Grande Atlas de Johannes Blaeu, de 1662.\n\n[Gravura colorida: uma mulher indígena com cocar, saia de penas e arco pisa em uma cabeça decepada. No céu, anjos seguram uma faixa com a palavra “America”. Em volta, há um homem que trabalha com um cesto, animais e, ao fundo, uma batalha.]\n(https://cowley.lib.virginia.edu)\n\nEssa gravura, produzida no século XVII, permite identificar",
+    "statementComplete": true
+  },
+  {
+    "number": 23,
+    "topicId": "his_moderna_iluminismo",
+    "subject": "História",
+    "chapter": "América Espanhola",
+    "title": "Gente feita de milho",
+    "concept": "Mitos de origem explicam o ser humano por aquilo que é vital à sociedade que os criou. Entre os maias, o milho era a base da alimentação.",
+    "steps": [
+      "“De milho amarelo e de milho branco se fez sua carne”; animais mostram o caminho; a água vira sangue.",
+      "Definir o tipo de relato e o que ele associa.",
+      "É um mito de criação que une o corpo humano a plantas, animais e água.",
+      "Representação mítica das origens do homem ligada ao mundo natural.",
+      "Alternativa D."
+    ],
+    "trap": "Não é lamento nem sinal de fome: o milho aparece como dádiva. Nada no trecho fala dos europeus.",
+    "retrieval": [
+      "Que papel os animais têm no relato?",
+      "Por que o milho, e não outro alimento?"
+    ],
+    "transfer": "Exercício autoral: Um povo pescador conta que o homem nasceu de um peixe. Que semelhança há?",
+    "criteria": [
+      "Mito ligado ao sustento.",
+      "Relaciona natureza e origem humana."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "uma visão estereotipada da criação humana, que contraria os preceitos básicos do pensamento científico da época."
+      },
+      {
+        "id": "b",
+        "text": "um reconhecimento das limitações alimentares locais e a incorporação de valores e princípios do catolicismo europeu."
+      },
+      {
+        "id": "c",
+        "text": "um lamento dos nativos diante da dominação europeia e a reafirmação dos valores originais da comunidade indígena."
+      },
+      {
+        "id": "d",
+        "text": "uma representação mítica das origens do homem, que associa o processo da criação humana a elementos do mundo natural."
+      },
+      {
+        "id": "e",
+        "text": "uma interpretação mitológica da criação da fauna nativa e a preocupação com a carência alimentar do período."
+      }
+    ],
+    "pages": [
+      9
+    ],
+    "statement": "Leia o excerto, baseado num documento maia do século XVI.\n\nEste é o princípio da concepção dos humanos, de quando se buscou o que devia compor a carne do homem. [...]\n\nDe Paxil (Lugar da Fenda), Cayalá (de Água Amarga), esse é seu nome, vieram as espigas de milho amarelo e as espigas de milho branco.\n\nE estes são os nomes dos animais, dos que trouxeram a comida: Yac (Raposa Cinzenta), Utiú (Coiote), Quel (Periquito) e Hoh (Corvo). Esses quatro animais lhes deram a notícia das espigas de milho amarelo e das espigas de milho branco. [...]\n\nFoi assim que eles encontraram o milho — milho que compôs a carne da gente criada, da gente formada —, e a água, que se tornou o sangue, a linfa do ser humano. [...]\n\nE então puseram em palavras a criação, a formação de nossas primeiras mães, de nossos primeiros pais. De milho amarelo e de milho branco se fez sua carne; apenas de alimento se fizeram os braços e as pernas do ser humano.\n(Popol Vuh, 2019.)\n\nO excerto expõe",
+    "statementComplete": true
+  },
+  {
+    "number": 24,
+    "topicId": "fil_contratualismo_iluminismo",
+    "subject": "Filosofia",
+    "chapter": "Locke e os Direitos Naturais",
+    "title": "Locke e Bakunin sobre o Estado",
+    "concept": "Locke, base do iluminismo político, vê o Estado como pacto para proteger a propriedade. Bakunin, anarquista, vê todo Estado como instrumento de exploração.",
+    "steps": [
+      "1º: a sociedade política preserva a propriedade e nasce da renúncia ao poder natural. 2º: “Exploração e governo… termos inseparáveis”.",
+      "Perguntar como cada um julga o Estado.",
+      "O primeiro o justifica pelo contrato. O segundo o condena em qualquer forma, “até mesmo democráticos”.",
+      "Iluminismo e anarquismo.",
+      "Alternativa C."
+    ],
+    "trap": "Marx também critica o Estado, mas propõe tomá-lo na transição. Rejeitar todo governo desde já é marca anarquista.",
+    "retrieval": [
+      "Quem escreveu Deus e o Estado?",
+      "Para Locke, por que os homens criam o governo?"
+    ],
+    "transfer": "Exercício autoral: “Nenhum governo é bom, nem o eleito.” Que corrente é essa?",
+    "criteria": [
+      "Anarquismo.",
+      "Aponta a rejeição a toda forma de Estado."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "ao socialismo utópico e ao marxismo."
+      },
+      {
+        "id": "b",
+        "text": "ao marxismo e ao iluminismo."
+      },
+      {
+        "id": "c",
+        "text": "ao iluminismo e ao anarquismo."
+      },
+      {
+        "id": "d",
+        "text": "ao leninismo e ao socialismo utópico."
+      },
+      {
+        "id": "e",
+        "text": "ao anarquismo e ao leninismo."
+      }
+    ],
+    "pages": [
+      9
+    ],
+    "statement": "Leia os fragmentos.\n\nMas como nenhuma sociedade política pode existir ou subsistir sem ter em si o poder de preservar a propriedade, e, para isso, punir as ofensas de todos os membros daquela sociedade, só existe uma sociedade política onde cada um dos membros renunciou ao seu poder natural e o depositou nas mãos da comunidade.\n(Segundo tratado sobre o governo civil, 1994.)\n\nExploração e governo, o primeiro dando os meios de governar e constituindo a base necessária assim como o objetivo de todo governo, que por sua vez garante e legaliza o poder de explorar, são os dois termos inseparáveis de tudo que se chama política. Desde o início da história, eles constituíram a vida real dos Estados: teocráticos, monárquicos, aristocráticos e até mesmo democráticos.\n(Deus e o Estado, 2008.)\n\nEsses fragmentos associam-se, respectivamente,",
+    "statementComplete": true
+  },
+  {
+    "number": 25,
+    "topicId": "por_lit_modernismo",
+    "subject": "Português",
+    "chapter": "Modernismo no Brasil: Primeira Geração",
+    "title": "Morro da Favela e o Pau-Brasil",
+    "concept": "O Manifesto da Poesia Pau-Brasil (1924), de Oswald de Andrade, pede arte com temas brasileiros e forma simples, “ver com olhos livres”.",
+    "steps": [
+      "Casas coloridas num morro, crianças, adultos, um cachorro, palmeiras e cactos arredondados.",
+      "Observar tema e forma.",
+      "Tema: gente comum no dia a dia da cidade. Forma: volumes lisos, cores chapadas, poucos detalhes.",
+      "Cena cotidiana urbana com simplificação dos traços.",
+      "Alternativa E."
+    ],
+    "trap": "A tela não denuncia nem é realista: as cores alegres e as formas geométricas afastam a alternativa D. E o cenário é a cidade, não o sertão.",
+    "retrieval": [
+      "Que frase do manifesto combina com a tela?",
+      "Como as plantas são pintadas?"
+    ],
+    "transfer": "Exercício autoral: Que diferença há entre essa tela e uma pintura acadêmica de herói a cavalo?",
+    "criteria": [
+      "Tema popular contra tema grandioso.",
+      "Forma simplificada contra detalhe realista."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "a carnavalização da natureza e a valorização da mestiçagem e da miséria como signos socioculturais predominantes."
+      },
+      {
+        "id": "b",
+        "text": "a celebração do processo de metropolização e o prevalecimento das conquistas tecnológicas sobre o mundo natural."
+      },
+      {
+        "id": "c",
+        "text": "a explicitação da convivência entre elementos civilizados e bárbaros e o reconhecimento do sertão como marca principal da brasilidade."
+      },
+      {
+        "id": "d",
+        "text": "a retomada da disposição etnológica presente nas gravuras dos viajantes europeus e a denúncia realista das diferenças sociais nas grandes cidades."
+      },
+      {
+        "id": "e",
+        "text": "a representação de uma cena cotidiana do meio urbano e a simplificação dos traços dos personagens e dos elementos naturais."
+      }
+    ],
+    "pages": [
+      10
+    ],
+    "statement": "Observe a reprodução da tela Morro de Favela, de Tarsila do Amaral.\n\n[Pintura: casas de cores vivas espalhadas por um morro, com caminhos, uma pequena ponte, adultos e crianças, um cachorro, palmeiras, cactos e arbustos de formas arredondadas e simplificadas.]\n(In: Ana Maria Rodrigues (coord.). Brasil-brasis: cousas notáveis e espantosas (Olhares modernistas), 2000.)\n\nA tela, produzida em 1924, traz elementos coincidentes com as propostas do Manifesto Pau-Brasil, como",
+    "statementComplete": true
+  },
+  {
+    "number": 26,
+    "topicId": "his_republica_liberal_atual",
+    "subject": "História",
+    "chapter": "República Liberal (1945-1964): Desenvolvimentismo e Populismo",
+    "title": "Quem construiu Brasília",
+    "concept": "Os candangos, em grande parte nordestinos, ergueram Brasília entre 1956 e 1960. Sem lugar no Plano Piloto, formaram núcleos que viraram cidades-satélites.",
+    "steps": [
+      "“Essa população que afluiu e aqui está, não quis voltar… e forçou essa inversão”: as cidades-satélites vieram antes do previsto.",
+      "Extrair os dois fatos do depoimento.",
+      "1) Migração de trabalhadores pobres. 2) Mudança do plano: moradia popular antes de a cidade estar pronta.",
+      "Deslocamento de trabalhadores e redefinição do planejamento urbano.",
+      "Alternativa A."
+    ],
+    "trap": "O depoimento fala de “sacrifícios tremendos”, não de boas condições de vida. E a migração começou antes da inauguração.",
+    "retrieval": [
+      "O que eram as cidades-satélites no plano original?",
+      "Por que os trabalhadores ficaram?"
+    ],
+    "transfer": "Exercício autoral: Taguatinga foi fundada em 1958, antes de Brasília. Que trecho do depoimento isso confirma?",
+    "criteria": [
+      "A inversão do planejamento.",
+      "Relaciona à moradia dos trabalhadores."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "o deslocamento de trabalhadores, oriundos principalmente do Nordeste, para o Planalto Central e a redefinição do planejamento urbano original, que precisou incorporar áreas de moradia popular."
+      },
+      {
+        "id": "b",
+        "text": "o compromisso social do governo federal liderado por uma burguesia nacionalista e o desenvolvimento de programas sociais que permitiram a melhoria das condições de vida e trabalho no Planalto Central."
+      },
+      {
+        "id": "c",
+        "text": "o acelerado crescimento populacional, gerado pelas boas condições de vida na nova capital, e as novas oportunidades oferecidas pelo governo federal, que desenvolveu programas de requalificação profissional."
+      },
+      {
+        "id": "d",
+        "text": "o início dos processos de migração internos, provocados após a inauguração da nova capital, e a ampliação da oferta de empregos na indústria, que levou trabalhadores do Sul e do Sudeste para a região central."
+      },
+      {
+        "id": "e",
+        "text": "o nomadismo dos trabalhadores pobres, atraídos pelas raras ofertas de emprego, e as estratégias de assegurar transporte e moradia gratuitos que pudessem atrair mais brasileiros para as indústrias da região central."
+      }
+    ],
+    "pages": [
+      10
+    ],
+    "statement": "Leia o depoimento dado por Lúcio Costa em 1974.\n\nPrimeiro, essa massa sofrida do nosso povo, que constitui o baldrame da Nação e que para cá afluiu, a fim de realizar a obra num prazo exíguo, com sacrifícios tremendos e grande idealismo, apesar de ter sido atraída inicialmente pela necessidade do dia a dia, de conseguir algum dinheiro para suas famílias. Esse lastro, essa população que afluiu e aqui está, não quis voltar, espraiou-se e forçou essa inversão de ordem natural do planejamento que era as cidades-satélites virem depois de a cidade concluída.\n(Apud: Abelardo de Sousa. Arquitetura no Brasil: depoimentos, 1978.)\n\nEsse depoimento refere-se a dois componentes importantes da construção de Brasília:",
+    "statementComplete": true
+  },
+  {
+    "number": 27,
+    "topicId": "his_guerra_fria_contemporaneo",
+    "subject": "História",
+    "chapter": "América Latina no Século XX",
+    "title": "Boric e a memória de Allende",
+    "concept": "Salvador Allende, presidente socialista do Chile, foi deposto e morreu no golpe de 11 de setembro de 1973, que levou Pinochet ao poder.",
+    "steps": [
+      "Boric parafraseia o último discurso de Allende e defende o plebiscito da nova Constituição.",
+      "Perguntar com que passado ele se identifica.",
+      "Allende é símbolo do socialismo chileno. Citá-lo na posse é retomar essa tradição.",
+      "Pretende recuperar parte da tradição histórica de luta dos socialistas chilenos.",
+      "Alternativa E."
+    ],
+    "trap": "A Constituição em vigor vinha da ditadura (1980): Boric apoiava substituí-la, não defendê-la.",
+    "retrieval": [
+      "Quem foi Allende?",
+      "O que o plebiscito decidiria?"
+    ],
+    "transfer": "Exercício autoral: Por que um presidente escolhe com cuidado quem citar na posse?",
+    "criteria": [
+      "A citação mostra filiação política.",
+      "Dá um exemplo do texto."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "defende princípios da Constituição promulgada durante o regime militar chileno."
+      },
+      {
+        "id": "b",
+        "text": "reafirma o mito da relação harmoniosa entre brancos e nativos sul-americanos."
+      },
+      {
+        "id": "c",
+        "text": "endossa a intolerância de parte expressiva da população ao crescimento da imigração no país."
+      },
+      {
+        "id": "d",
+        "text": "associa-se ao recente avanço eleitoral da direita latino-americana."
+      },
+      {
+        "id": "e",
+        "text": "pretende recuperar parte da tradição histórica de luta dos socialistas chilenos."
+      }
+    ],
+    "pages": [
+      11
+    ],
+    "statement": "Boric também disse que será duro com o narcotráfico e com a delinquência, e que dará atenção às regiões que estão em estado de exceção no norte e no sul do país. “Mas nunca nos esqueçamos, por favor, que todos são seres humanos”, referindo-se tanto a imigrantes ilegais que vêm causando conflitos com os moradores locais, no norte, como aos mapuche, “com quem temos dívidas históricas”.\n\nO presidente eleito pediu que o plebiscito que definirá a implementação ou não de uma nova Constituição seja “um grande momento de encontro”. [...]\n\nParafraseou algumas das últimas palavras de Salvador Allende em seu último discurso antes de morrer, afirmando que “seguiremos caminhando pelas grandes alamedas por onde anda o homem livre para construir uma sociedade melhor”.\n(Sylvia Colombo. “Boric toma posse como presidente do Chile e cita Allende em discurso”. Folha de S.Paulo, 11.03.2022.)\n\nA matéria jornalística sobre a posse de Gabriel Boric na presidência do Chile revela que o novo presidente",
+    "statementComplete": true
+  },
+  {
+    "number": 28,
+    "topicId": "geo_geopolitica_regional",
+    "subject": "Geografia",
+    "chapter": "Tensões Geopolíticas na Europa",
+    "title": "Le Pen: forma nova, conteúdo antigo",
+    "concept": "A extrema direita europeia combina nacionalismo, rejeição à imigração e crítica à União Europeia. O partido de Le Pen tem origem na Frente Nacional, de 1972.",
+    "steps": [
+      "“Agendas anti-imigração, anti-União Europeia e anti-islã, bandeiras tradicionais de Le Pen”, agora com linguagem mais suave.",
+      "Separar aparência e conteúdo.",
+      "A forma mudou; os fundamentos, segundo os críticos, não.",
+      "O excerto liga Le Pen a pautas tradicionais do neofascismo francês.",
+      "Alternativa B."
+    ],
+    "trap": "Usar vocabulário feminista ou laico não a torna defensora de direitos civis: o texto trata isso como estratégia.",
+    "retrieval": [
+      "O que seria o “Frexit”?",
+      "Por que ela minimizou a admiração por Putin?"
+    ],
+    "transfer": "Exercício autoral: Um partido troca de nome e mantém o programa. Que frase do texto se aplica?",
+    "criteria": [
+      "“A forma pode ter mudado, mas o conteúdo permanece o mesmo.”",
+      "Distingue discurso e programa."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "Emmanuel Macron a movimentos de oposição ao projeto de unificação europeia."
+      },
+      {
+        "id": "b",
+        "text": "Marine Le Pen a pautas e propostas tradicionais do neofascismo francês."
+      },
+      {
+        "id": "c",
+        "text": "Marine Le Pen à luta pela ampliação dos direitos civis e dos programas sociais."
+      },
+      {
+        "id": "d",
+        "text": "Emmanuel Macron ao ideário católico, em função de sua crítica direta ao islamismo."
+      },
+      {
+        "id": "e",
+        "text": "Marine Le Pen ao ideário socialista, em função de seu vínculo político com a Rússia."
+      }
+    ],
+    "pages": [
+      11
+    ],
+    "statement": "Em 2017, a campanha de [Marine] Le Pen havia focado principalmente no combate à imigração e na defesa de um “Frexit”.\n\nAgora, [...] as agendas anti-imigração, anti-União Europeia e anti-islã, bandeiras tradicionais de Le Pen, passaram a ser abordadas com um vocabulário menos explícito, em alguns casos adotando a linguagem dos defensores do Estado laico e até do feminismo. Com o choque causado pela guerra na Ucrânia, ela ainda tratou de minimizar sua admiração pelo presidente russo, Vladimir Putin, embora seu partido, o Reagrupamento Nacional, tenha por anos cultivado laços próximos com o Kremlin. [...]\n\nCríticos de Le Pen apontam que a forma pode ter mudado, mas o conteúdo permanece o mesmo. “Seus fundamentos não mudaram: é um programa racista que visa dividir a sociedade e é muito brutal. É um programa de saída da Europa, embora ela não o diga claramente”, afirmou [Emmanuel] Macron recentemente.\n(Jean-Philip Struck. “França terá segundo turno entre Macron e Le Pen”. www.dw.com, 11.04.2022.)\n\nAo apresentar as discordâncias entre as duas candidaturas à presidência francesa nas eleições de 2022, o excerto associa a candidatura de",
+    "statementComplete": true
+  },
+  {
+    "number": 29,
+    "topicId": "his_guerra_fria_contemporaneo",
+    "subject": "História",
+    "chapter": "Guerra Fria",
+    "title": "Os “cinco olhos” da espionagem",
+    "concept": "Na Guerra Fria, o bloco capitalista vigiava não só a URSS, mas também movimentos de esquerda no Terceiro Mundo.",
+    "steps": [
+      "EUA, Reino Unido, Canadá, Austrália e Nova Zelândia trocavam sinais interceptados desde 1946.",
+      "Situar a aliança na disputa bipolar.",
+      "São países capitalistas e de língua inglesa. O interesse era descobrir ameaças ao bloco.",
+      "Identificar movimentos anticapitalistas na Ásia, na América Latina e na África.",
+      "Alternativa C."
+    ],
+    "trap": "Escutar comunicações não é controlar fronteira nem barrar armas. O acordo é de inteligência.",
+    "retrieval": [
+      "Que países formam o grupo?",
+      "Por que as datas 1946-1956 importam?"
+    ],
+    "transfer": "Exercício autoral: Por que uma agência dos EUA vigiaria sindicatos na América Latina nos anos 1960?",
+    "criteria": [
+      "Medo da expansão socialista.",
+      "Cita a Revolução Cubana."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "impedir a entrada de armas no Leste Europeu e na China."
+      },
+      {
+        "id": "b",
+        "text": "garantir a execução do Plano Marshall pelos países europeus."
+      },
+      {
+        "id": "c",
+        "text": "identificar movimentos anticapitalistas na Ásia, América Latina e África."
+      },
+      {
+        "id": "d",
+        "text": "controlar as fronteiras dos países pertencentes à União Soviética."
+      },
+      {
+        "id": "e",
+        "text": "auxiliar o expansionismo territorial do povo árabe no Oriente Médio."
+      }
+    ],
+    "pages": [
+      12
+    ],
+    "statement": "Durante muito tempo existiu uma aliança invisível, envolvendo os dirigentes da Austrália, Estados Unidos, Canadá, Reino Unido e Nova Zelândia, intimamente chamada “five eyes” — os cinco gigantes da espionagem. A origem dessa rede remonta à Segunda Guerra Mundial: Washington e Londres trocavam informações, segundo um acordo assinado em 1943 e oficialmente promulgado em 1946. Esse acordo ligava diretamente os sistemas de interceptação de sinais da Agência de Segurança Nacional estadunidense (NSA) aos de seu equivalente britânico, o “Government Communications Headquarters” (GCHQ). O Canadá uniu-se a esses países em 1948 e a Austrália e a Nova Zelândia, em 1956.\n(https://diplomatique.org.br, 03.03.2022. Adaptado.)\n\nConsiderado em seu contexto histórico e geopolítico, o acordo tratado no excerto objetivava",
+    "statementComplete": true
+  },
+  {
+    "number": 30,
+    "topicId": "geo_globalizacao_economica",
+    "subject": "Geografia",
+    "chapter": "Mobilidade Populacional",
+    "title": "As remessas na pandemia",
+    "concept": "Remessas são o dinheiro que migrantes mandam às famílias. Em muitos países pobres, superam o investimento estrangeiro.",
+    "steps": [
+      "Menos crescimento e menos emprego no país anfitrião; moedas de origem desvalorizadas.",
+      "Perguntar o que liga o migrante à família.",
+      "Sem emprego, o migrante ganha menos e manda menos dinheiro para casa.",
+      "Fica difícil o envio de remessas aos países de origem.",
+      "Alternativa C."
+    ],
+    "trap": "“Direcionamento de despesas” parece próximo, mas despesa é gasto. O que vai para a família é renda.",
+    "retrieval": [
+      "O que são remessas?",
+      "Por que a queda do petróleo afeta migrantes no Golfo Pérsico?"
+    ],
+    "transfer": "Exercício autoral: Que efeito a queda das remessas tem num país como Honduras?",
+    "criteria": [
+      "Reduz a renda das famílias.",
+      "Reduz consumo e entrada de dólares."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "a transferência de subsídios privados dos países anfitriões aos migrantes."
+      },
+      {
+        "id": "b",
+        "text": "a doação de fundos de pensão do governo anfitrião aos migrantes."
+      },
+      {
+        "id": "c",
+        "text": "o envio de remessas de dinheiro dos migrantes para seus países de origem."
+      },
+      {
+        "id": "d",
+        "text": "o direcionamento de despesas dos migrantes para seus países de origem."
+      },
+      {
+        "id": "e",
+        "text": "a cessão dos impostos pagos localmente pelos migrantes aos seus países de origem."
+      }
+    ],
+    "pages": [
+      12
+    ],
+    "statement": "Segundo Mamta Murthi, Vice-Presidente para Desenvolvimento Humano e Presidente do Grupo Diretor para Migração do Banco Mundial, “o impacto da covid-19 é generalizado do ponto de vista da migração, pois afeta a relação entre migrantes e suas famílias”. Essa relação é abalada por fatores como o fraco crescimento econômico, os baixos níveis de empregos nos países anfitriões, a queda nos preços do petróleo e a depreciação das moedas nos países de origem em relação ao dólar dos EUA.\n(www.worldbank.org, 29.10.2020. Adaptado.)\n\nOs fatores apresentados no excerto dificultam",
+    "statementComplete": true
+  },
+  {
+    "number": 31,
+    "topicId": "geo_globalizacao_economica",
+    "subject": "Geografia",
+    "chapter": "Geografia das Redes Mundiais",
+    "title": "Internet para muitos, computador para poucos",
+    "concept": "Exclusão digital não é só falta de sinal: inclui o equipamento e a qualidade do acesso.",
+    "steps": [
+      "Computador: Norte 39%, Nordeste 29%, Centro-Oeste 48%, Sudeste 52%, Sul 56%. Internet: 81, 79, 81, 86 e 84%.",
+      "Comparar regiões e comparar as duas medidas.",
+      "Entre Nordeste (29%) e Sul (56%), a posse de computador quase dobra. E, em toda região, há muito mais internet que computador: o acesso é sobretudo pelo celular.",
+      "Há desigualdade no acesso à informação.",
+      "Alternativa C."
+    ],
+    "trap": "As taxas de internet parecem próximas; olhar só para elas leva a “homogeneidade”.",
+    "retrieval": [
+      "Que região tem menos computadores?",
+      "Por que estudar só pelo celular é uma desvantagem?"
+    ],
+    "transfer": "Exercício autoral: Que porcentagem dos domicílios do Sudeste não tem computador?",
+    "criteria": [
+      "48%.",
+      "Relaciona à desigualdade dentro da região."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "homogeneidade no avanço tecnológico."
+      },
+      {
+        "id": "b",
+        "text": "intolerância às mudanças socioeconômicas."
+      },
+      {
+        "id": "c",
+        "text": "desigualdade no acesso à informação."
+      },
+      {
+        "id": "d",
+        "text": "heterogeneidade no setor privado de logística."
+      },
+      {
+        "id": "e",
+        "text": "equidade no setor de telecomunicações."
+      }
+    ],
+    "pages": [
+      12
+    ],
+    "statement": "Examine o mapa.\n\nBrasil: total de domicílios (%) com computador e internet, por região, 2020\n\n| Região | Computador | Internet |\n| Norte | 39 | 81 |\n| Nordeste | 29 | 79 |\n| Centro-Oeste | 48 | 81 |\n| Sudeste | 52 | 86 |\n| Sul | 56 | 84 |\n(https://cetic.br. Adaptado.)\n\nOs dados representados no mapa evidenciam",
+    "statementComplete": true
+  },
+  {
+    "number": 32,
+    "topicId": "geo_economica_brasil",
+    "subject": "Geografia",
+    "chapter": "O Espaço Industrial Brasileiro II",
+    "title": "Camaçari e a desconcentração industrial",
+    "concept": "Desde os anos 1970, incentivos fiscais e planejamento estatal levaram indústrias do Sudeste para outras regiões.",
+    "steps": [
+      "O polo transformou uma economia agrária num grande complexo industrial na região de Salvador.",
+      "Identificar o movimento no espaço.",
+      "Investimento produtivo saiu do eixo mais rico para uma área menos industrializada. O polo foi inaugurado em 1978.",
+      "É a desconcentração industrial.",
+      "Alternativa A."
+    ],
+    "trap": "Zona franca é Manaus. O PAC é de 2007, décadas depois.",
+    "retrieval": [
+      "Que fatores atraem indústrias para fora do Sudeste?",
+      "Desconcentrar é o mesmo que acabar com a concentração?"
+    ],
+    "transfer": "Exercício autoral: Uma montadora se instala em Pernambuco atraída por incentivos. Que processo é esse?",
+    "criteria": [
+      "Desconcentração industrial.",
+      "Cita a guerra fiscal ou os incentivos."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "da desconcentração industrial, com o deslocamento de investimentos produtivos para áreas menos desenvolvidas do país."
+      },
+      {
+        "id": "b",
+        "text": "das zonas francas, com a redução de impostos de importação e exportação para garantir a competição de preços."
+      },
+      {
+        "id": "c",
+        "text": "do Programa de Aceleração do Crescimento, com políticas econômicas focadas em infraestrutura para melhorar as rodovias."
+      },
+      {
+        "id": "d",
+        "text": "da política de substituição de importações, com investimentos na produção de bens de capital à população urbana."
+      },
+      {
+        "id": "e",
+        "text": "da Segunda Revolução Industrial, com investimentos em pesquisa e tecnologia para solucionar a obsolescência programada."
+      }
+    ],
+    "pages": [
+      12
+    ],
+    "statement": "O Polo Industrial de Camaçari (BA) transformou a economia baiana, que antes tinha uma base econômica essencialmente agrária. Localizado na região metropolitana de Salvador, é um dos maiores complexos industriais integrados do Hemisfério Sul e desempenha papel importante no setor produtivo desse estado.\n(https://g1.globo.com, 12.10.2019. Adaptado.)\n\nA implantação do Polo Industrial de Camaçari está inserida no contexto",
+    "statementComplete": true
+  },
+  {
+    "number": 33,
+    "topicId": "geo_hidrogeografia",
+    "subject": "Geografia",
+    "chapter": "Hidrogeografia Mundial",
+    "title": "O rio que perde profundidade",
+    "concept": "Assoreamento é o acúmulo de sedimentos no leito. A retirada da mata ciliar acelera a erosão e agrava o processo.",
+    "steps": [
+      "A chuva lava o solo e os sedimentos “são depositados no fundo das redes de drenagem”.",
+      "Dar nome ao processo e pensar no efeito.",
+      "Sedimento no fundo = assoreamento. O leito fica raso e surgem bancos de areia.",
+      "Assoreamento e obstrução parcial do curso do rio.",
+      "Alternativa E."
+    ],
+    "trap": "Eutrofização vem do excesso de nutrientes e da proliferação de algas; aqui o problema é terra e areia.",
+    "retrieval": [
+      "Que papel tem a mata ciliar?",
+      "Por que o assoreamento favorece enchentes?"
+    ],
+    "transfer": "Exercício autoral: Que medida reduz o assoreamento de um rio agrícola?",
+    "criteria": [
+      "Recompor a mata ciliar.",
+      "Cita curvas de nível."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "calagem e formação de curvas de nível."
+      },
+      {
+        "id": "b",
+        "text": "dessalinização e controle da escassez hídrica."
+      },
+      {
+        "id": "c",
+        "text": "diastrofismo e proliferação de algas no rio."
+      },
+      {
+        "id": "d",
+        "text": "eutrofização e carência de oxigênio no rio."
+      },
+      {
+        "id": "e",
+        "text": "assoreamento e obstrução parcial do curso do rio."
+      }
+    ],
+    "pages": [
+      13
+    ],
+    "statement": "Considere o excerto e a imagem.\n\nCom as chuvas, o solo é lavado, ou seja, sua camada superficial é removida, e os sedimentos (partículas de solo e rochas) são transportados por escoamento em direção aos rios, onde são depositados no fundo das redes de drenagem.\n(https://saae.sp.gov.br. Adaptado.)\n[Fotografia aérea de um rio largo, de água barrenta, com bancos de sedimento e vegetação nas margens.]\n(https://ecoa.org.br)\n\nO processo descrito no excerto e uma de suas consequências são, respectivamente:",
+    "statementComplete": true
+  },
+  {
+    "number": 34,
+    "topicId": "geo_fisica_brasil",
+    "subject": "Geografia",
+    "chapter": "Relevo Brasileiro",
+    "title": "Por que o Monte Roraima ficou de pé",
+    "concept": "Erosão diferencial: rochas mais resistentes se mantêm altas enquanto as mais frágeis são rebaixadas. O que sobra é relevo residual.",
+    "steps": [
+      "O texto fala em “relevos residuais” cercados por uma depressão.",
+      "Explicar altos e baixos vizinhos sob o mesmo clima.",
+      "O mesmo desgaste age sobre rochas diferentes. O arenito e o quartzito do topo resistem; o entorno se rebaixa.",
+      "A causa é a existência de formações rochosas com diferentes constituições.",
+      "Alternativa B."
+    ],
+    "trap": "O Brasil está no interior da placa Sul-Americana, sobre estrutura antiga. Choque de placas não explica esse relevo.",
+    "retrieval": [
+      "O que é relevo residual?",
+      "Por que o topo é plano?"
+    ],
+    "transfer": "Exercício autoral: Um morro de granito no meio de uma planície de rocha macia: como explicar?",
+    "criteria": [
+      "Erosão diferencial.",
+      "O granito resiste mais."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "movimentação horizontal de placas tectônicas com a ruptura do material rochoso."
+      },
+      {
+        "id": "b",
+        "text": "existência de formações rochosas com diferentes constituições."
+      },
+      {
+        "id": "c",
+        "text": "zona de metamorfismo promotora da dissolução das rochas."
+      },
+      {
+        "id": "d",
+        "text": "zona de expansão geradora de fissuras nas rochas."
+      },
+      {
+        "id": "e",
+        "text": "movimentação vertical das zonas de contato entre as placas tectônicas."
+      }
+    ],
+    "pages": [
+      13
+    ],
+    "statement": "Examine a imagem.\n\nMonte Roraima\n[Fotografia de uma montanha de topo plano e paredões verticais, acima de uma área baixa coberta de vegetação.]\n(www.terra.com.br)\n\nO Monte Roraima, localizado no Planalto Norte-Amazônico, é formado por relevos residuais interpenetrados pela depressão marginal norte-amazônica. Essa configuração, de terrenos altos, como montes e serras, e de terrenos baixos, como a depressão, é explicada pela",
+    "statementComplete": true
+  },
+  {
+    "number": 35,
+    "topicId": "geo_climatologia_socioambiental",
+    "subject": "Geografia",
+    "chapter": "Clima Mundial",
+    "title": "A ilha de calor",
+    "concept": "Asfalto e concreto absorvem calor e o devolvem devagar; a falta de vegetação reduz a evapotranspiração. A cidade fica mais quente que o entorno.",
+    "steps": [
+      "Diferença de temperatura maior à noite no ar (7 a 12 ºC) e, na superfície, durante o dia (10 a 15 ºC).",
+      "Dar nome ao fenômeno e buscar o que o reduz.",
+      "É a ilha de calor. Árvores dão sombra e resfriam o ar pela transpiração.",
+      "Criação de parques e preservação de áreas verdes.",
+      "Alternativa E."
+    ],
+    "trap": "Na alternativa A, telhado verde ajuda, mas impermeabilizar o solo piora. Uma ação errada invalida o par.",
+    "retrieval": [
+      "Por que o ar é mais quente à noite na cidade?",
+      "Como a árvore resfria o ambiente?"
+    ],
+    "transfer": "Exercício autoral: Trocar telhados escuros por claros ajuda? Por quê?",
+    "criteria": [
+      "Sim.",
+      "Refletem mais radiação solar."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "impermeabilização dos solos e instalação de telhados verdes."
+      },
+      {
+        "id": "b",
+        "text": "investimento em transporte coletivo e construção de terraços."
+      },
+      {
+        "id": "c",
+        "text": "controle da poluição do ar e utilização de materiais biodegradáveis."
+      },
+      {
+        "id": "d",
+        "text": "criação de legislação de uso do solo e controle da laterização."
+      },
+      {
+        "id": "e",
+        "text": "criação de parques e preservação de áreas verdes."
+      }
+    ],
+    "pages": [
+      14
+    ],
+    "statement": "Analise o quadro que apresenta as características de um fenômeno climático urbano.\n\n| Características | Superfície | Troposfera |\n| Desenvolvimento temporal | Presente em todos os períodos do dia e da noite; com maior intensidade durante o dia e no verão | Pode ser pequeno ou inexistente durante o dia; com maior intensidade à noite ou antes do amanhecer e no inverno |\n| Intensidade de pico (condições mais intensas) | Maior variação na temperatura da superfície, de acordo com sua característica. Dia: 10 a 15 ºC. Noite: 5 a 10 ºC | Menor variação na temperatura do ar, de acordo com a característica da superfície. Dia: –1 a 3 ºC. Noite: 7 a 12 ºC |\n| Método típico de identificação | Medição indireta: sensoriamento remoto | Medição direta: estações meteorológicas fixas |\n| Representação típica | Imagem térmica | Mapa isotérmico; gráfico de temperatura |\n(www.epa.gov. Adaptado.)\n\nSão ações capazes de minimizar os efeitos desse fenômeno:",
+    "statementComplete": true
+  },
+  {
+    "number": 36,
+    "topicId": "geo_climatologia_socioambiental",
+    "subject": "Geografia",
+    "chapter": "Desafios Ambientais do Século XXI",
+    "title": "Boas práticas para quem?",
+    "concept": "Educação ambiental crítica não se limita a bons hábitos: pergunta quem usa os recursos, quem lucra e quem sofre os danos.",
+    "steps": [
+      "A autora questiona: “Do ponto de vista de quem são boas?”",
+      "Testar em cada alternativa se o verbo combina com a ideia.",
+      "O aspecto econômico e o cultural permitem questionar o acesso e o uso de recursos naturais.",
+      "É a alternativa coerente com a visão crítica do texto.",
+      "Alternativa C."
+    ],
+    "trap": "As outras usam verbos que contrariam o texto: regular custo, cessar vínculo, determinar limites.",
+    "retrieval": [
+      "Que crítica o texto faz às “boas práticas”?",
+      "Dê um exemplo de aspecto econômico do uso da água."
+    ],
+    "transfer": "Exercício autoral: Uma campanha pede banho curto, mas ignora a irrigação que gasta muito mais. Que pergunta do texto cabe aqui?",
+    "criteria": [
+      "Quem define a boa prática?",
+      "Relaciona ao uso desigual do recurso."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "natural e ético, que regulariam, por exemplo, o custo de acesso para grupo social aos espaços naturais."
+      },
+      {
+        "id": "b",
+        "text": "físico e cognitivo, que cessariam, por exemplo, o vínculo do indivíduo com o espaço que habita."
+      },
+      {
+        "id": "c",
+        "text": "econômico e cultural, que questionariam, por exemplo, o acesso e o uso de recursos naturais."
+      },
+      {
+        "id": "d",
+        "text": "étnico e cultural, que determinariam, por exemplo, os limites de crescimento para as áreas urbanas."
+      },
+      {
+        "id": "e",
+        "text": "político e social, que problematizariam, por exemplo, a supervalorização de áreas verdes para o lazer."
+      }
+    ],
+    "pages": [
+      14
+    ],
+    "statement": "A expressão “Educação Ambiental” passou a ser usada como termo genérico para algo que se aproximaria de tudo o que pudesse ser acolhido sob o guarda-chuva das “boas práticas ambientais” ou ainda dos “bons comportamentos ambientais”. Mas, mesmo assim, restaria saber: que critérios definiriam as tais boas práticas? Do ponto de vista de quem são boas? […] Com base em que concepção de meio ambiente certas práticas sociais estariam sendo classificadas como ambientalmente adequadas ou inadequadas?\n(Isabel C. de M. Carvalho. Educação ambiental, 2012.)\n\nA expressão “Educação Ambiental” envolve outros aspectos importantes, tais como:",
+    "statementComplete": true
+  },
+  {
+    "number": 37,
+    "topicId": "fil_origem_pre_socraticos",
+    "subject": "Filosofia",
+    "chapter": "O Nascimento da Filosofia: do Mito ao Logos",
+    "title": "A tirania do hábito",
+    "concept": "Para Russell, a filosofia vale mais pelas perguntas do que pelas respostas: ela amplia o que julgamos possível.",
+    "steps": [
+      "Sem filosofia, o mundo é “finito, definido, óbvio”. Com ela, “as coisas mais vulgares levantam problemas”.",
+      "Ver o que muda quando o óbvio vira problema.",
+      "Questionar o costume abre perguntas novas e alarga o pensamento.",
+      "Contribui para a expansão das bases do conhecimento.",
+      "Alternativa D."
+    ],
+    "trap": "“Respostas muito incompletas” não é ceticismo absoluto: Russell não nega que se possa conhecer.",
+    "retrieval": [
+      "O que é senso comum?",
+      "Por que respostas incompletas ainda são valiosas?"
+    ],
+    "transfer": "Exercício autoral: “Sempre foi assim.” Como a filosofia responde a essa frase?",
+    "criteria": [
+      "Pergunta pelas razões.",
+      "Mostra que o hábito não é justificativa."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "o descarte dos fundamentos da cosmogonia."
+      },
+      {
+        "id": "b",
+        "text": "o estabelecimento do ceticismo absoluto."
+      },
+      {
+        "id": "c",
+        "text": "a rejeição dos saberes tradicionais."
+      },
+      {
+        "id": "d",
+        "text": "a expansão das bases do conhecimento."
+      },
+      {
+        "id": "e",
+        "text": "a reprodução do discurso científico."
+      }
+    ],
+    "pages": [
+      14
+    ],
+    "statement": "O homem que não tem a menor noção da filosofia caminha pela vida afora preso a preconceitos derivados do senso comum, das crenças habituais da sua época e do seu país, e das convicções que cresceram na sua mente sem a cooperação ou o consentimento deliberado de sua razão. Para tal homem, o mundo tende a tornar-se finito, definido, óbvio. Ao contrário, quando começamos a filosofar, imediatamente nos damos conta de que mesmo as coisas mais vulgares levantam problemas para os quais só podemos dar respostas muito incompletas. A filosofia livra-nos da tirania do hábito.\n(Bertrand Russell. Os problemas da filosofia, 1972. Adaptado.)\n\nDe acordo com o filósofo Bertrand Russell nesse excerto, o enfrentamento da “tirania do hábito” pela filosofia contribui para",
+    "statementComplete": true
+  },
+  {
+    "number": 38,
+    "topicId": "fil_moderna_racionalismo_empirismo",
+    "subject": "Filosofia",
+    "chapter": "Descartes e o Método: a Dúvida Hiperbólica",
+    "title": "Sonho, realidade virtual e sentidos",
+    "concept": "Descartes duvida dos sentidos porque, no sonho, eles convencem do que não existe. Daí a pergunta: podemos confiar no que sentimos ou só na razão?",
+    "steps": [
+      "Texto 1: não há marcas certas para separar vigília e sono. Texto 2: o cérebro toma a realidade virtual por real.",
+      "Achar o problema comum.",
+      "Nos dois, a sensação engana e é preciso julgá-la com a razão.",
+      "É a relação entre sensação e razão.",
+      "Alternativa A."
+    ],
+    "trap": "O texto 2 fala de tecnologia, mas o 1 é do século XVII. O problema comum não pode ser o progresso.",
+    "retrieval": [
+      "Por que o sonho serve de argumento a Descartes?",
+      "Que certeza sobrevive à dúvida?"
+    ],
+    "transfer": "Exercício autoral: Um graveto parece torto dentro da água. O que esse caso mostra?",
+    "criteria": [
+      "Os sentidos podem enganar.",
+      "A razão corrige a aparência."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "relação entre sensação e razão."
+      },
+      {
+        "id": "b",
+        "text": "evolução das descobertas científicas."
+      },
+      {
+        "id": "c",
+        "text": "estruturação do raciocínio lógico."
+      },
+      {
+        "id": "d",
+        "text": "fundamentação do conhecimento comum."
+      },
+      {
+        "id": "e",
+        "text": "combinação entre progresso e tecnologia."
+      }
+    ],
+    "pages": [
+      15
+    ],
+    "statement": "Texto 1\n\nQuantas vezes ocorreu-me sonhar, durante a noite, que estava neste lugar, que estava vestido, que estava junto ao fogo, embora estivesse inteiramente nu dentro de meu leito? […] Pensando cuidadosamente nisso, lembro-me de ter sido muitas vezes enganado, quando dormia, por semelhantes ilusões. E, detendo-me neste pensamento, vejo tão manifestamente que não há quaisquer indícios concludentes, nem marcas assaz certas por onde se possa distinguir nitidamente a vigília do sono, que me sinto inteiramente pasmado: e meu pasmo é tal que é quase capaz de me persuadir de que estou dormindo.\n(René Descartes. Obra escolhida, 1973.)\n\nTexto 2\n\nO cientista Jeremy Bailenson, diretor-fundador do laboratório que estuda realidade virtual na Universidade Stanford, nos Estados Unidos, disse, em 2018, que o tempo passado com óculos de realidade virtual “é psicologicamente muito mais poderoso do que qualquer mídia já inventada e se prepara para transformar dramaticamente as nossas vidas. Nosso cérebro fica confuso o suficiente para entender esses sinais como realidade? Eu posso te garantir: a realidade virtual influencia. Para algumas pessoas, a ilusão é tão poderosa que o sistema límbico [região do cérebro envolvida com emoções e memória] delas entra em um estado de atividade intensa”.\n(Shin Suzuki. “Vida no metaverso: como a realidade virtual poderá afetar a percepção do mundo ao redor”. www.bbc.com, 28.11.2021. Adaptado.)\n\nNesses dois textos, observa-se a problematização de uma questão clássica em filosofia, a qual corresponde à",
+    "statementComplete": true
+  },
+  {
+    "number": 39,
+    "topicId": "fil_contratualismo_iluminismo",
+    "subject": "Filosofia",
+    "chapter": "Hobbes e o Estado de Natureza",
+    "title": "Do estado de natureza ao Estado moderno",
+    "concept": "Contratualistas explicam o poder político por um acordo entre os homens, que deixam o estado de natureza e criam o Estado.",
+    "steps": [
+      "Grotius imagina “um estado de natureza pacífico” antes da história; o Estado moderno vem depois.",
+      "Reconhecer o esquema.",
+      "Natureza → pacto → Estado é a estrutura do contratualismo.",
+      "Visão contratualista.",
+      "Alternativa E."
+    ],
+    "trap": "Direito divino afirma que o poder vem de Deus. Aqui ele vem da razão humana.",
+    "retrieval": [
+      "O que é estado de natureza?",
+      "Em que Grotius e Hobbes diferem quanto a ele?"
+    ],
+    "transfer": "Exercício autoral: Para Hobbes, como é a vida antes do Estado?",
+    "criteria": [
+      "Guerra de todos contra todos.",
+      "Contrasta com a visão pacífica de Grotius."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "timocrática, na qual os cidadãos mais honrados têm o direito de governar."
+      },
+      {
+        "id": "b",
+        "text": "anárquica, na qual os cidadãos não designam um governante para si."
+      },
+      {
+        "id": "c",
+        "text": "sofocrática, na qual o governo é atribuído aos mais sábios daquela sociedade."
+      },
+      {
+        "id": "d",
+        "text": "despótica, na qual o rei exerce o poder absoluto sob justificativa divina."
+      },
+      {
+        "id": "e",
+        "text": "contratualista, na qual o governo e o povo estabelecem um acordo político."
+      }
+    ],
+    "pages": [
+      15
+    ],
+    "statement": "Ao mostrar que a natureza humana é comum e que a reta razão é compreensível por todos, o jurista holandês Hugo Grotius (1583-1645) defende a hipótese de que o gênero humano nasce provido de direitos e deveres naturais que decorrem da própria capacidade de raciocínio, da própria racionalidade. Para isso, Grotius evoca um estado de natureza pacífico anterior a qualquer história para se opor ao atual estado social dos homens. Se há uma natureza primitiva anterior, o que inaugura a alta civilização é o Estado moderno.\n(Ricardo Monteagudo. Filosofia política, 2012. Adaptado.)\n\nA hipótese mencionada no excerto, sobre a constituição de formas de governos, fundamenta-se em uma visão",
+    "statementComplete": true
+  },
+  {
+    "number": 40,
+    "topicId": "fil_etica_politica_contemporanea",
+    "subject": "Filosofia",
+    "chapter": "Justiça e Direitos Humanos",
+    "title": "O que é o afropessimismo",
+    "concept": "Wilderson parte de Fanon, psiquiatra que estudou os efeitos do racismo na mente. Sua teoria olha para o inconsciente, não para reformas.",
+    "steps": [
+      "“Minha energia está baseada no trabalho do psiquiatra… Frantz Fanon”; “no inconsciente o corpo negro não é considerado um ser humano”.",
+      "Ver em que nível ele analisa o racismo.",
+      "Ele recusa a via “reformista” e trata de ansiedade, discurso consciente e inconsciente, isto é, de processos mentais.",
+      "Das opções, só a relevância dos estudos cognitivos toca esse plano.",
+      "Alternativa A."
+    ],
+    "trap": "“Cognitivos” é termo largo para uma leitura psicanalítica; a resposta sai por eliminação. Moradia e renda são o caminho que ele diz não seguir, e o tom pessimista exclui a renovação social.",
+    "retrieval": [
+      "Quem foi Frantz Fanon?",
+      "O que ele chama de intervenção reformista?"
+    ],
+    "transfer": "Exercício autoral: Por que leis contra o racismo, sozinhas, seriam insuficientes para Wilderson?",
+    "criteria": [
+      "Não alcançam o inconsciente.",
+      "Cita a permanência da dinâmica da escravidão."
+    ],
+    "difficulty": "hard",
+    "options": [
+      {
+        "id": "a",
+        "text": "relevância dos estudos cognitivos."
+      },
+      {
+        "id": "b",
+        "text": "dificuldade de ascenção econômica."
+      },
+      {
+        "id": "c",
+        "text": "retomada da tradição clássica."
+      },
+      {
+        "id": "d",
+        "text": "expansão das relações globais."
+      },
+      {
+        "id": "e",
+        "text": "realização de renovação social."
+      }
+    ],
+    "pages": [
+      15
+    ],
+    "statement": "Leia o trecho da entrevista com Frank B. Wilderson, professor de estudos afro-americanos na Universidade da Califórnia.\n\n— O que é o afropessimismo?\n\n— É uma lente de interpretação ou uma forma de teoria crítica. A maioria dos estudos raciais faz uma intervenção que eu chamo de reformista, que é dizer: como as pessoas na Bahia, por exemplo, podem conseguir casas melhores? Estou muito preocupado com essas perguntas. Mas, como um filósofo, um teórico crítico, não é nisso que emprego minha energia. Minha energia está baseada no trabalho do psiquiatra martinicano Frantz Fanon (1925-1961) e diz que, não importa aonde você vá, a negritude gera uma ansiedade para todos. Essa ansiedade é performada e negociada, e vai ser diferente em Nova Iorque e em Havana. Nós sugerimos que a escravidão é uma dinâmica racial que não terminou. Não importa o que digam no discurso consciente, no inconsciente o corpo negro não é considerado um ser humano, mas um recurso para as pessoas.\n(Ana Luiza Albuquerque. “Negros não são vistos como humanos, mas objetos, diz autor de ‘Afropessimismo’”. www.folha.uol.com.br, 20.06.2021. Adaptado.)\n\nNesse texto, o conceito de afropessimismo, elaborado por Wilderson, expressa a",
+    "statementComplete": true
+  },
+  {
+    "number": 41,
+    "topicId": "bio_metabolismo_energetico",
+    "subject": "Biologia",
+    "chapter": "Bioenergética: Fermentação e Respiração",
+    "title": "Maniçoba e o cianeto",
+    "concept": "A citocromo oxidase entrega elétrons ao oxigênio no fim da cadeia respiratória. Bloqueada, a cadeia para e a célula deixa de produzir a maior parte do ATP.",
+    "steps": [
+      "O cianeto liga-se ao ferro da citocromo oxidase, nas cristas mitocondriais.",
+      "Localizar a etapa que acontece nas cristas.",
+      "Cristas = cadeia respiratória. Sem a enzima, os elétrons não chegam ao O₂.",
+      "Há interrupção da transferência de elétrons na cadeia respiratória.",
+      "Alternativa C."
+    ],
+    "trap": "Glicólise e fermentação ocorrem no citosol e nem usam oxigênio. A célula passa a produzir mais lactato, não menos.",
+    "retrieval": [
+      "Qual o aceptor final de elétrons?",
+      "Por que cozinhar por dias torna o prato seguro?"
+    ],
+    "transfer": "Exercício autoral: Por que a vítima de cianeto morre mesmo com oxigênio no sangue?",
+    "criteria": [
+      "A célula não consegue usar o O₂.",
+      "Cita a citocromo oxidase bloqueada."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "a inibição da formação de ácido pirúvico no processo de glicólise."
+      },
+      {
+        "id": "b",
+        "text": "a inibição da síntese de ATP na fase anaeróbica da respiração celular."
+      },
+      {
+        "id": "c",
+        "text": "a interrupção da transferência de elétrons na cadeia respiratória."
+      },
+      {
+        "id": "d",
+        "text": "o bloqueio da degradação da acetilcoenzima-A no ciclo de Krebs."
+      },
+      {
+        "id": "e",
+        "text": "a inibição da produção de lactato no interior das células musculares."
+      }
+    ],
+    "pages": [
+      16
+    ],
+    "statement": "Considerada uma das comidas tradicionais paraenses, a maniçoba também é um dos pratos principais do almoço do Círio de Nazaré, tradicional festa católica celebrada no segundo domingo de outubro em Belém-PA. Mas o preparo do prato começa antes. São vários dias cozinhando esse almoço especial. É que a maniva, a folha moída da mandioca (Manihot esculenta Crantz), é o principal ingrediente da maniçoba e costuma ser cozida por uma semana, antes de ir para a mesa. Tantas horas de cozimento são fundamentais para eliminar o risco de envenenamento pela planta.\n\nO princípio tóxico dessa planta é o ácido cianídrico (HCN). Sua ingestão ou mesmo inalação representam sério perigo à saúde, podendo ocorrer casos extremos de envenenamento.\n(https://portalamazonia.com. Adaptado.)\n\nO ácido cianídrico contém o grupamento ciano (–C≡N), que tem alta afinidade com íons metálicos. No organismo humano, liga-se ao ferro da enzima citocromo oxidase, nas cristas mitocondriais. Ao bloquear a ação desta enzima, pode levar o organismo à morte. O ácido cianídrico se decompõe durante o cozimento prolongado, o que justifica o longo tempo para o preparo de pratos que têm a maniva como principal ingrediente.\n\nA ingestão desses alimentos, quando preparados de forma incorreta, terá como uma de suas consequências",
+    "statementComplete": true
+  },
+  {
+    "number": 42,
+    "topicId": "bio_estrutura_fisio_celular",
+    "subject": "Biologia",
+    "chapter": "Composição Química Celular: Proteínas e sua Função Estrutural",
+    "title": "Aminoácidos que o corpo não fabrica",
+    "concept": "Fabricar um aminoácido exige uma sequência de reações, cada uma com sua enzima. Sem a enzima, não há via.",
+    "steps": [
+      "Aminoácidos essenciais precisam vir prontos da alimentação.",
+      "Distinguir fabricar o aminoácido e usá-lo na proteína.",
+      "Usamos os essenciais normalmente na tradução. O que falta são as enzimas para produzi-los.",
+      "As células não têm as enzimas e vias biossintéticas.",
+      "Alternativa B."
+    ],
+    "trap": "Genes codificam proteínas, não aminoácidos. As alternativas A e D confundem síntese de aminoácido com síntese proteica.",
+    "retrieval": [
+      "Temos RNAt para aminoácidos essenciais?",
+      "Por que plantas não precisam ingerir proteínas?"
+    ],
+    "transfer": "Exercício autoral: Por que arroz com feijão é boa combinação?",
+    "criteria": [
+      "Um completa os aminoácidos do outro.",
+      "Cita lisina e metionina."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "não possuem RNA-transportadores cujos anticódons sejam complementares aos códons que codificam esses aminoácidos."
+      },
+      {
+        "id": "b",
+        "text": "não possuem enzimas e vias biossintéticas que participam da síntese desses aminoácidos."
+      },
+      {
+        "id": "c",
+        "text": "não metabolizam os grupos orgânicos amina e carboxila que constituem esses aminoácidos."
+      },
+      {
+        "id": "d",
+        "text": "não transcrevem RNA-mensageiros a partir dos genes que codificam esses aminoácidos."
+      },
+      {
+        "id": "e",
+        "text": "não apresentam proteínas de transporte que levem para o ambiente intracelular os precursores orgânicos desses aminoácidos."
+      }
+    ],
+    "pages": [
+      16
+    ],
+    "statement": "Para que uma célula possa produzir suas proteínas, ela precisa de aminoácidos, que podem ser obtidos de duas maneiras: ingeridos em alimentos ricos em proteínas ou produzidos pelas células a partir de outras moléculas orgânicas. Alguns organismos, particularmente os seres autotróficos, são capazes de sintetizar todos os 20 tipos de aminoácidos necessários para a produção de suas proteínas; consequentemente, eles não precisam ingerir proteínas para sobreviver. Outros organismos, entre os quais nossa espécie, não conseguem sintetizar alguns dos aminoácidos e, por isso, precisam recebê-los prontos na alimentação. Os aminoácidos que um organismo não consegue sintetizar são chamados aminoácidos essenciais.\n(José Mariano Amabis e Gilberto Rodrigues Martho. Biologia, 2004. Adaptado.)\n\nO organismo humano não sintetiza alguns aminoácidos, chamados essenciais, porque suas células",
+    "statementComplete": true
+  },
+  {
+    "number": 43,
+    "topicId": "bio_fisio_animal",
+    "subject": "Biologia",
+    "chapter": "Sangue e Imunologia",
+    "title": "Como a linha T aparece",
+    "concept": "Teste de antígeno procura o vírus. Para capturá-lo, a linha T tem anticorpos específicos presos à membrana.",
+    "steps": [
+      "A amostra é muco nasal; o teste detecta o vírus no momento da infecção.",
+      "Perguntar o que se liga ao antígeno viral.",
+      "Antígeno se liga a anticorpo. Se há vírus, ele fica retido na linha T e a cor surge.",
+      "O componente é anticorpo anti-Sars-cov-2.",
+      "Alternativa B."
+    ],
+    "trap": "Se a linha T tivesse antígeno, o teste detectaria anticorpos no sangue: seria outro exame, o sorológico.",
+    "retrieval": [
+      "Para que serve a linha C?",
+      "O que significa só a linha T aparecer?"
+    ],
+    "transfer": "Exercício autoral: Um teste usa sangue e tem antígeno viral na linha T. O que ele detecta?",
+    "criteria": [
+      "Anticorpos da pessoa.",
+      "Indica contato prévio ou vacina."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "enzimas de restrição que cortam o capsídeo do Sars-cov-2."
+      },
+      {
+        "id": "b",
+        "text": "anticorpos anti-Sars-cov-2."
+      },
+      {
+        "id": "c",
+        "text": "enzimas transcriptase reversa do Sars-cov-2."
+      },
+      {
+        "id": "d",
+        "text": "linfócitos B que fagocitam o Sars-cov-2."
+      },
+      {
+        "id": "e",
+        "text": "antígenos do Sars-cov-2."
+      }
+    ],
+    "pages": [
+      17
+    ],
+    "statement": "Anvisa regulamenta a utilização de autotestes para covid-19\n\nCom a aprovação, fica permitida a venda de autotestes diretamente ao consumidor por farmácias e estabelecimentos de saúde licenciados para comercializar dispositivos médicos.\n(www.gov.br/anvisa, 28.01.2022. Adaptado.)\n\nA resolução aprovada pela Agência Nacional de Vigilância Sanitária (Anvisa) permitiu aos cidadãos verificar, em poucos minutos, se são ou não portadores do vírus Sars-cov-2, agente causador da covid-19.\n\nEm linhas gerais, o autoteste consiste em introduzir na narina uma haste com algodão, estéril, chamada swab, que vai recolher uma amostra de muco nasal. O material coletado é transferido para um tubo com solução diluente e gotejado no poço de uma lâmina, chamada dispositivo teste. Essa lâmina apresenta uma membrana de nitrocelulose e, por capilaridade, a amostra é arrastada ao longo da membrana. Caso a pessoa esteja infectada, aparecerão duas linhas coloridas, uma na posição C (linha controle) e outra na posição T (linha teste) do dispositivo. Se aparecer uma linha colorida apenas na posição C, significa que o resultado é negativo e a pessoa não está infectada pelo Sars-cov-2. O esquema mostra as etapas do autoteste.\n(folhabv.com.br. 01.02.2022. Adaptado.)\n\nO aparecimento da linha T, que indica resultado positivo, é consequência de uma reação bioquímica entre o material da amostra e um componente presente nessa posição na membrana do dispositivo. Esse componente na membrana do dispositivo é composto por",
+    "statementComplete": true
+  },
+  {
+    "number": 44,
+    "topicId": "bio_evolucao",
+    "subject": "Biologia",
+    "chapter": "Mecanismos da Evolução Biológica",
+    "title": "Cada ipê na sua vez",
+    "concept": "Isolamento reprodutivo sazonal: espécies que florescem em épocas diferentes não trocam pólen, mesmo no mesmo lugar.",
+    "steps": [
+      "Ipê-roxo e rosa, depois amarelo, por último branco; cada floração dura cerca de uma semana.",
+      "Perguntar o que impede o cruzamento.",
+      "Sem flores abertas ao mesmo tempo, o pólen de uma não chega à outra.",
+      "Isso contribui para o isolamento reprodutivo e evita híbridos.",
+      "Alternativa B."
+    ],
+    "trap": "A alternativa E inverte: fluxo gênico entre espécies é justamente o que o desencontro impede.",
+    "retrieval": [
+      "Que tipo de isolamento é esse: pré ou pós-zigótico?",
+      "Por que evitar híbridos pode ser vantajoso?"
+    ],
+    "transfer": "Exercício autoral: Duas rãs do mesmo lago acasalam em meses diferentes. Que isolamento ocorre?",
+    "criteria": [
+      "Sazonal, pré-zigótico.",
+      "Mantém as espécies separadas."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "atenuam o impacto da ação de insetos fitófagos sobre as flores, o que resulta em maior sucesso reprodutivo e maior produção de sementes."
+      },
+      {
+        "id": "b",
+        "text": "contribuem para o isolamento reprodutivo entre as espécies, o que ajuda a evitar a formação de híbridos."
+      },
+      {
+        "id": "c",
+        "text": "ampliam o período reprodutivo das espécies do gênero Handroanthus, o que assegura a formação de sementes por um maior período ao longo do ano."
+      },
+      {
+        "id": "d",
+        "text": "minimizam a competição interespecífica, o que permite que um maior número de árvores explore o mesmo nicho ecológico."
+      },
+      {
+        "id": "e",
+        "text": "favorecem a constante presença de polinizadores que promovem o fluxo gênico entre as espécies, o que leva ao aumento da variabilidade genética e à adaptação."
+      }
+    ],
+    "pages": [
+      17
+    ],
+    "statement": "Ipê é a denominação de uma grande variedade de espécies do gênero Handroanthus, da família Bignoniaceae. São árvores de grande porte conhecidas por sua beleza, exuberância das flores, ampla distribuição em todas as regiões do Brasil e que gostam de calor e sol pleno. As espécies de ipê diferem na coloração das flores e no período de floração. Florescem entre junho e novembro, quando perdem suas folhas, que são substituídas por cachos de flores de cores intensas, começando pelo ipê-roxo e ipê-rosa, depois o ipê-amarelo e por último o ipê-branco. As flores caem no decorrer de uma semana, cobrindo o chão com a sua cor.\n(www.ibflorestas.org.br. Adaptado.)\n\nMuitas cidades brasileiras incluem as diferentes espécies de ipês em seus projetos de arborização urbana. Nessas cidades, é comum que uma mesma rua ou avenida se enfeite de rosa com a floração dessa espécie de ipê, algumas semanas depois se enfeite de amarelo com a floração dessa outra espécie, e logo depois de branco. O mesmo acontece nas matas onde essas espécies ocorrem.\n\nNa perspectiva da biologia evolutiva, o breve período de floração dos ipês e a floração das espécies em períodos não coincidentes",
+    "statementComplete": true
+  },
+  {
+    "number": 45,
+    "topicId": "bio_evolucao",
+    "subject": "Biologia",
+    "chapter": "Mecanismos da Evolução Biológica",
+    "title": "A mariposa que parece beija-flor",
+    "concept": "Mimetismo: uma espécie se parece com outra e ganha com isso. Análogos: mesma função, origem diferente. Convergência: ambientes parecidos selecionam formas parecidas.",
+    "steps": [
+      "A mariposa lembra um beija-flor e engana aves insetívoras. Probóscide e bico têm a mesma função.",
+      "Classificar cada semelhança.",
+      "Parecer outro animal = mimetismo. Probóscide de inseto e bico de ave têm origens distintas = análogos. Semelhança por seleção parecida = convergência.",
+      "Mimetismo, órgãos análogos e convergência adaptativa.",
+      "Alternativa A."
+    ],
+    "trap": "Camuflagem é confundir-se com o ambiente. A mariposa é bem visível; ela se passa por outro animal.",
+    "retrieval": [
+      "Que diferença há entre homólogo e análogo?",
+      "O que é irradiação adaptativa?"
+    ],
+    "transfer": "Exercício autoral: Asa de morcego e asa de borboleta são análogas ou homólogas?",
+    "criteria": [
+      "Análogas.",
+      "Mesma função, origens diferentes."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "mimetismo, órgãos análogos e convergência adaptativa."
+      },
+      {
+        "id": "b",
+        "text": "camuflagem, órgãos análogos e irradiação adaptativa."
+      },
+      {
+        "id": "c",
+        "text": "camuflagem, órgãos homólogos e convergência adaptativa."
+      },
+      {
+        "id": "d",
+        "text": "camuflagem, órgãos homólogos e irradiação adaptativa."
+      },
+      {
+        "id": "e",
+        "text": "mimetismo, órgãos homólogos e irradiação adaptativa."
+      }
+    ],
+    "pages": [
+      18
+    ],
+    "statement": "Disfarçada de beija-flor, mariposa pode evitar virar almoço\n\nMariposa Aellopos fadus bebendo néctar das flores de Palicourea rigida na chapada dos Veadeiros, em Goiás.\n\n“Essas mariposas se parecem com animais que não fazem parte da dieta de seus predadores, que são aves insetívoras”, explica o biólogo Felipe Amorim, do Instituto de Biociências do câmpus de Botucatu da Unesp. São do gênero Aellopos, ocorrem no Cerrado, e possuem semelhanças com o beija-flor que vão além do comportamento peculiar. Quando sugam néctar, as línguas (ou probóscides) desses insetos lembram os bicos das aves com as quais se assemelham. Elas também têm uma cauda semelhante às dos colibris, que lhes permite fazer manobras acrobáticas durante o voo, e uma listra branca no dorso como os beija-flores do gênero Lophornis.\n(https://revistapesquisa.fapesp.br. 24.08.2020. Adaptado.)\n\nO texto remete a conceitos ecológicos e evolutivos bem estabelecidos. São eles:",
+    "statementComplete": true
+  },
+  {
+    "number": 46,
+    "topicId": "qui_estequiometria",
+    "subject": "Química",
+    "chapter": "Cálculos Estequiométricos",
+    "title": "Hidrogênio para obter tungstênio",
+    "concept": "A equação balanceada dá a proporção em mols; o volume molar converte mol de gás em litros.",
+    "steps": [
+      "WO₃ + H₂ → W + H₂O, ainda sem balancear. Volume molar: 25 L/mol.",
+      "Balancear pelos oxigênios.",
+      "WO₃ + 3 H₂ → W + 3 H₂O. Para 1 mol de W, 3 mol de H₂.",
+      "3 × 25 = 75 L.",
+      "Alternativa E."
+    ],
+    "trap": "Sem balancear, a conta dá 25 L, que está nas alternativas.",
+    "retrieval": [
+      "Por que são 3 mols de H₂?",
+      "Que elemento é reduzido?"
+    ],
+    "transfer": "Exercício autoral: Que volume de H₂ é preciso para 0,5 mol de W?",
+    "criteria": [
+      "1,5 mol.",
+      "37,5 L."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "50 L."
+      },
+      {
+        "id": "b",
+        "text": "60 L."
+      },
+      {
+        "id": "c",
+        "text": "25 L."
+      },
+      {
+        "id": "d",
+        "text": "35 L."
+      },
+      {
+        "id": "e",
+        "text": "75 L."
+      }
+    ],
+    "pages": [
+      18
+    ],
+    "statement": "O metal tungstênio, W (s), é produzido a partir do óxido de tungstênio(VI), WO₃ (s), pela reação, em alta temperatura, desse óxido com hidrogênio, H₂ (g). O outro produto dessa reação é a água no estado gasoso.\n\nSabendo que o volume molar de gás nas Condições Ambiente de Temperatura e Pressão (CATP) é igual a 25 L/mol, para cada mol de tungstênio que se forma nessa reação, o volume de hidrogênio que reage, medido nas CATP, é próximo de",
+    "statementComplete": true
+  },
+  {
+    "number": 47,
+    "topicId": "qui_cinetica",
+    "subject": "Química",
+    "chapter": "Cinética Química",
+    "title": "Feijão na panela de pressão",
+    "concept": "Pela regra de van’t Hoff, a cada 10 °C a velocidade dobra; o tempo cai pela metade.",
+    "steps": [
+      "Panela comum: 100 °C e 3 horas. Panela de pressão: 120 °C.",
+      "Contar os aumentos de 10 °C.",
+      "De 100 a 120 °C são dois aumentos: a velocidade fica 2² = 4 vezes maior.",
+      "180 min ÷ 4 = 45 min.",
+      "Alternativa C."
+    ],
+    "trap": "Dois aumentos multiplicam por 4, não por 2 + 2 nem por 2. Dividir por 3 daria 60 min.",
+    "retrieval": [
+      "Por que a água ferve a 100 °C ao nível do mar?",
+      "E se a panela chegasse a 130 °C?"
+    ],
+    "transfer": "Exercício autoral: Uma reação leva 80 min a 20 °C. Quanto leva a 50 °C?",
+    "criteria": [
+      "2³ = 8 vezes mais rápida.",
+      "10 min."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "15 min."
+      },
+      {
+        "id": "b",
+        "text": "39 min."
+      },
+      {
+        "id": "c",
+        "text": "45 min."
+      },
+      {
+        "id": "d",
+        "text": "60 min."
+      },
+      {
+        "id": "e",
+        "text": "75 min."
+      }
+    ],
+    "pages": [
+      18
+    ],
+    "statement": "O primeiro cientista que estudou a influência da temperatura sobre a velocidade das reações foi Jacobus van’t Hoff, no final do século XIX. Ele chegou por meio de seus estudos à seguinte regra empírica:\n\nRegra de van’t Hoff: Um aumento de 10 ºC na temperatura em que uma reação química ocorre faz com que a velocidade da reação dobre.\n(https://mundoeducacao.uol.com.br. Adaptado.)\n\nUma pessoa cozinhou 0,5 kg de feijão-preto em uma panela comum ao nível do mar. Esse cozimento levou 3 horas, a partir da ebulição da água.\n\nConsiderando a regra de van’t Hoff e que em uma panela de pressão a temperatura de ebulição da água pode chegar a 120 ºC, caso essa pessoa tivesse utilizado uma panela de pressão para cozinhar o feijão, o tempo de cozimento seria cerca de",
+    "statementComplete": true
+  },
+  {
+    "number": 48,
+    "topicId": "qui_polaridade_geometria",
+    "subject": "Química",
+    "chapter": "Ligações Químicas e Alotropia",
+    "title": "Molécula, rede covalente e rede iônica",
+    "concept": "Substância simples tem um só elemento. Molécula tem número definido de átomos; rede se repete sem fim.",
+    "steps": [
+      "1: fulereno, C₆₀. 2: diamante, C. 3: quartzo, SiO₂. 4: ácido fólico. 5: fluorita, CaF₂.",
+      "Procurar um modelo para cada descrição.",
+      "Molécula isolada de substância simples: C₆₀. Rede covalente de substância composta: SiO₂. Rede iônica: CaF₂.",
+      "Modelos 1, 3 e 5.",
+      "Alternativa D."
+    ],
+    "trap": "Diamante é rede covalente, mas de substância simples. O comando pede composta.",
+    "retrieval": [
+      "Por que o ácido fólico não serve como primeiro modelo?",
+      "O que são alótropos?"
+    ],
+    "transfer": "Exercício autoral: Em que grupo entra o grafite?",
+    "criteria": [
+      "Rede covalente de substância simples.",
+      "É alótropo do diamante e do fulereno."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "4, 3 e 5."
+      },
+      {
+        "id": "b",
+        "text": "4, 5 e 3."
+      },
+      {
+        "id": "c",
+        "text": "1, 2 e 5."
+      },
+      {
+        "id": "d",
+        "text": "1, 3 e 5."
+      },
+      {
+        "id": "e",
+        "text": "1, 2 e 3."
+      }
+    ],
+    "pages": [
+      19
+    ],
+    "statement": "Observe os cinco modelos de estruturas.\n\n[Modelo 1: fulereno, C₆₀. Modelo 2: diamante, C. Modelo 3: quartzo, SiO₂. Modelo 4: ácido fólico, C₁₉H₁₉N₇O₆. Modelo 5: fluorita, CaF₂, com íons Ca²⁺ e F⁻.]\n\nRepresentam uma molécula isolada de substância simples, uma rede covalente de substância composta e uma rede cristalina de composto iônico, respectivamente, os modelos",
+    "statementComplete": true
+  },
+  {
+    "number": 49,
+    "topicId": "qui_termoquimica",
+    "subject": "Química",
+    "chapter": "Termoquímica II",
+    "title": "Da cal viva à cal hidratada",
+    "concept": "ΔH da reação = soma das entalpias de formação dos produtos menos a dos reagentes.",
+    "steps": [
+      "Ca(OH)₂: −985 kJ/mol. CaO: −635. H₂O líquida: −285.",
+      "Montar CaO + H₂O → Ca(OH)₂.",
+      "Reagentes: −635 − 285 = −920 kJ.",
+      "ΔH = −985 − (−920) = −65 kJ/mol: reação exotérmica.",
+      "Alternativa B."
+    ],
+    "trap": "Somar os três valores dá −1 905, que está nas alternativas. Reagente entra subtraindo.",
+    "retrieval": [
+      "Por que o ΔH é negativo?",
+      "O que se sente ao misturar cal viva com água?"
+    ],
+    "transfer": "Exercício autoral: Que calor libera a hidratação de 2 mol de CaO?",
+    "criteria": [
+      "2 × 65.",
+      "130 kJ."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "– 1 905 kJ/mol."
+      },
+      {
+        "id": "b",
+        "text": "– 65 kJ/mol."
+      },
+      {
+        "id": "c",
+        "text": "+ 95 kJ/mol."
+      },
+      {
+        "id": "d",
+        "text": "– 1 620 kJ/mol."
+      },
+      {
+        "id": "e",
+        "text": "+ 2 890 kJ/mol."
+      }
+    ],
+    "pages": [
+      19
+    ],
+    "statement": "Analise os diagramas de entalpias de reações parciais, associadas com a reação de cal viva sólida, CaO (s), com água líquida, para a produção de cal hidratada sólida, Ca(OH)₂ (s).\n\n[Diagramas, com os elementos na entalpia zero:\nCa (s) + H₂ (g) + O₂ (g) → Ca(OH)₂ (s): −985 kJ\nCa (s) + ½ O₂ (g) → CaO (s): −635 kJ\nH₂ (g) + ½ O₂ (g) → H₂O (ℓ): −285 kJ]\n\nA variação de entalpia dessa reação de cal viva com água líquida, para produzir cal hidratada, é igual a",
+    "statementComplete": true
+  },
+  {
+    "number": 50,
+    "topicId": "qui_organica_reacoes",
+    "subject": "Química",
+    "chapter": "Ácidos Graxos e Esterificação",
+    "title": "A síntese do salicilato de metila",
+    "concept": "Esterificação: ácido carboxílico + álcool → éster + água. O álcool fornece o grupo ligado ao oxigênio.",
+    "steps": [
+      "O ácido tem –COOH; o produto tem –COOCH₃.",
+      "Comparar as estruturas e ver o que mudou.",
+      "O grupo –OH da carboxila deu lugar a –OCH₃. O “metila” vem do metanol.",
+      "O ácido salicílico reage com CH₃OH.",
+      "Alternativa E."
+    ],
+    "trap": "Etanol formaria salicilato de etila. O nome do éster entrega o álcool.",
+    "retrieval": [
+      "Que grupo funcional o produto ganha?",
+      "Que outra substância se forma?"
+    ],
+    "transfer": "Exercício autoral: Que éster se forma de ácido etanoico e etanol?",
+    "criteria": [
+      "Etanoato de etila.",
+      "E água."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "C₂H₅OH"
+      },
+      {
+        "id": "b",
+        "text": "H₂O"
+      },
+      {
+        "id": "c",
+        "text": "HCHO"
+      },
+      {
+        "id": "d",
+        "text": "O₂"
+      },
+      {
+        "id": "e",
+        "text": "CH₃OH"
+      }
+    ],
+    "pages": [
+      19
+    ],
+    "statement": "Salicilato de metila é um dos princípios ativos de sprays utilizados topicamente para o alívio de dores musculares e articulares, como as causadas por contusões e torcicolos. Essa substância é um produto natural presente em várias espécies de plantas, mas pode ser obtida sinteticamente a partir do ácido salicílico.\n\n[Estruturas: ácido salicílico, um anel benzênico com –COOH e –OH vizinhos; salicilato de metila, o mesmo anel com –COOCH₃ e –OH vizinhos.]\n\nPara se obter o salicilato de metila por meio dessa reação, o ácido salicílico deve reagir com",
+    "statementComplete": true
+  },
+  {
+    "number": 51,
+    "topicId": "fis_energia",
+    "subject": "Física",
+    "chapter": "Trabalho e Energia: Trabalho de uma Força",
+    "title": "Andar, correr e gastar energia",
+    "concept": "Energia = potência × tempo. Em gráfico com duas curvas, use a do movimento realizado.",
+    "steps": [
+      "Andando a 1,5 m/s por 20 s: 480 W. Correndo a 2,5 m/s por 10 s: 880 W.",
+      "Ler cada potência na curva certa.",
+      "Caminhada: 480 × 20 = 9 600 J. Corrida: 880 × 10 = 8 800 J.",
+      "Total: 18 400 J.",
+      "Alternativa A."
+    ],
+    "trap": "Trocar os tempos daria 480 × 10 + 880 × 20 = 22 400 J. Cada potência vai com o seu intervalo.",
+    "retrieval": [
+      "Por que as curvas se cruzam em 2 m/s?",
+      "Qual foi a potência média nos 30 s?"
+    ],
+    "transfer": "Exercício autoral: Quanto gastaria caminhando a 1,5 m/s pelos 30 s?",
+    "criteria": [
+      "480 × 30.",
+      "14 400 J."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "18 400 J."
+      },
+      {
+        "id": "b",
+        "text": "16 200 J."
+      },
+      {
+        "id": "c",
+        "text": "17 800 J."
+      },
+      {
+        "id": "d",
+        "text": "15 600 J."
+      },
+      {
+        "id": "e",
+        "text": "16 500 J."
+      }
+    ],
+    "pages": [
+      20
+    ],
+    "statement": "A diferença entre andar e correr é que, quando andamos, mantemos pelo menos um dos pés em contato com o solo, enquanto que, ao correr, ficamos parte do tempo com os dois pés fora do solo. Para um adulto, quando sua velocidade, ao caminhar, ultrapassa o valor de 2 m/s, passa a ser mais confortável e energeticamente vantajoso começar a correr. O gráfico mostra, aproximadamente, como varia a potência total produzida pelo corpo desse adulto em função da velocidade, durante uma caminhada e durante uma corrida.\n\n[Gráfico de potência P (em W) por velocidade v (em m/s), com uma curva para andar e outra para correr, que se cruzam em v = 2,0 m/s. Valores marcados: 480 W ao andar a 1,5 m/s e 880 W ao correr a 2,5 m/s.]\n(Otaviano Helene. Física e esportes, 2019. Adaptado.)\n\nUma pessoa adulta dirigia-se para um ponto de ônibus caminhando rapidamente com velocidade constante de 1,5 m/s, mantendo essa velocidade por 20 s. Ao perceber que o ônibus em que iria embarcar se aproximava, essa pessoa inicia uma corrida com velocidade também constante de 2,5 m/s, mantendo essa velocidade por 10 s. Durante os 30 s descritos, a energia total transformada por essa pessoa foi de",
+    "statementComplete": true
+  },
+  {
+    "number": 52,
+    "topicId": "fis_calorimetria",
+    "subject": "Física",
+    "chapter": "Calor Sensível e Calor Latente",
+    "title": "Em que cidade a água ferveu",
+    "concept": "Quanto maior a altitude, menor a pressão e menor a temperatura de ebulição. O calor sensível dá a temperatura: Q = m·c·ΔT.",
+    "steps": [
+      "m = 1 000 g; Q = 65 000 cal; c = 1; início a 15 ºC.",
+      "Achar a temperatura de ebulição e passar pelos dois gráficos.",
+      "ΔT = 65 000/1 000 = 65 ºC, logo ferveu a 80 ºC. Gráfico 1: 80 ºC ↔ 355 mmHg.",
+      "Gráfico 2: 355 mmHg ↔ 5 km = 5 000 m. É Wenquan.",
+      "Alternativa C."
+    ],
+    "trap": "65 ºC é a variação, não a temperatura final. Falta somar os 15 ºC iniciais.",
+    "retrieval": [
+      "Por que a água ferve antes na montanha?",
+      "A que temperatura ela ferve em Mek’ele?"
+    ],
+    "transfer": "Exercício autoral: Em Mek’ele (90 ºC), quanto calor a mesma água exigiria?",
+    "criteria": [
+      "ΔT = 75 ºC.",
+      "75 000 cal."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "Mek’ele."
+      },
+      {
+        "id": "b",
+        "text": "Huaraz."
+      },
+      {
+        "id": "c",
+        "text": "Wenquan."
+      },
+      {
+        "id": "d",
+        "text": "Franca."
+      },
+      {
+        "id": "e",
+        "text": "Potosí."
+      }
+    ],
+    "pages": [
+      20
+    ],
+    "statement": "Os gráficos 1 e 2 mostram, respectivamente, a variação da temperatura de ebulição da água pura em função da pressão atmosférica e a variação da pressão atmosférica em função da altitude em relação ao nível do mar.\n\n[Pontos marcados no gráfico 1 (pressão → temperatura de ebulição): 150 mmHg → 60 ºC; 234 → 70 ºC; 355 → 80 ºC; 526 → 90 ºC; 760 → 100 ºC. Pontos marcados no gráfico 2 (altitude → pressão): nível do mar → 760 mmHg; 2 km → 526; 5 km → 355; 9 km → 234.]\n\nA tabela apresenta cinco cidades e suas respectivas altitudes aproximadas.\n\n| Cidade | Altitude (m) |\n| Franca (Brasil) | 1 000 |\n| Mek’ele (Etiópia) | 2 000 |\n| Huaraz (Peru) | 3 000 |\n| Potosí (Bolívia) | 4 000 |\n| Wenquan (China) | 5 000 |\n\nConsidere que 1 000 g de água pura no estado líquido estavam, inicialmente, a 15 ºC em uma das cidades indicadas na tabela. Sabendo que, para iniciar a ebulição dessa massa de água em uma panela aberta, foi necessário fornecer à água 65 000 cal e que o calor específico da água líquida é 1 cal/(g · ºC), essa massa de água se encontrava na cidade de",
+    "statementComplete": true
+  },
+  {
+    "number": 53,
+    "topicId": "fis_optica_instrumental",
+    "subject": "Física",
+    "chapter": "Óptica da Visão",
+    "title": "Que lente o míope usa",
+    "concept": "No míope, a imagem de objetos distantes se forma antes da retina. A lente divergente abre os raios e leva a imagem para trás, até a retina.",
+    "steps": [
+      "Na figura, os raios chegam paralelos, passam por L e se afastam antes do olho.",
+      "Responder duas coisas: tipo de imagem e tipo de lente.",
+      "Imagem projetada numa tela, como a retina, é sempre real. Raios que se afastam indicam lente divergente.",
+      "Sempre reais, com L divergente.",
+      "Alternativa D."
+    ],
+    "trap": "A lente divergente, sozinha, forma imagem virtual. Mas a que cai na retina é a do conjunto lente + olho, e é real.",
+    "retrieval": [
+      "Por que imagem na retina não pode ser virtual?",
+      "Que lente corrige a hipermetropia?"
+    ],
+    "transfer": "Exercício autoral: A receita traz −2,0 di. Que defeito e que lente são esses?",
+    "criteria": [
+      "Miopia.",
+      "Lente divergente."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "são sempre reais, e L deve ser convergente para corrigir o problema."
+      },
+      {
+        "id": "b",
+        "text": "podem ser reais ou virtuais, dependendo de L ser convergente ou divergente."
+      },
+      {
+        "id": "c",
+        "text": "são sempre virtuais, e L deve ser convergente para corrigir o problema."
+      },
+      {
+        "id": "d",
+        "text": "são sempre reais, e L deve ser divergente para corrigir o problema."
+      },
+      {
+        "id": "e",
+        "text": "são sempre virtuais, e L deve ser divergente para corrigir o problema."
+      }
+    ],
+    "pages": [
+      21
+    ],
+    "statement": "Uma pessoa apresenta miopia. Para corrigir essa ametropia, ela utiliza óculos com lentes esféricas, como a representada por L na figura, que atuam em conjunto com as demais estruturas de seu globo ocular formando imagens nítidas na retina do olho.\n\n[Figura: raios paralelos atravessam a lente L, afastam-se um do outro, entram no olho míope e se encontram na retina.]\n\nSabendo que a miopia é a única ametropia que afeta o olho dessa pessoa, as imagens projetadas em sua retina",
+    "statementComplete": true
+  },
+  {
+    "number": 54,
+    "topicId": "fis_gravitacao_circular",
+    "subject": "Física",
+    "chapter": "Movimento Harmônico Simples (MHS)",
+    "title": "O pêndulo que encurta",
+    "concept": "T = 2π√(L/g) e f = 1/T: a frequência varia com o inverso da raiz do comprimento.",
+    "steps": [
+      "L inicial: 80 cm. A mão puxa o fio a 20 cm/s por 3 s.",
+      "Achar o novo comprimento suspenso.",
+      "O fio puxado é 20 × 3 = 60 cm; restam 80 − 60 = 20 cm, 1/4 do inicial.",
+      "T cai para √(1/4) = 1/2, logo f = 2f₀.",
+      "Alternativa B."
+    ],
+    "trap": "O comprimento cai a 1/4, mas a frequência não quadruplica: a raiz reduz o fator a 2.",
+    "retrieval": [
+      "A massa da esfera interfere?",
+      "E se restassem 5 cm de fio?"
+    ],
+    "transfer": "Exercício autoral: Para a frequência cair à metade, quanto deve medir o fio?",
+    "criteria": [
+      "4 vezes 80 cm.",
+      "3,2 m."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "4f₀"
+      },
+      {
+        "id": "b",
+        "text": "2f₀"
+      },
+      {
+        "id": "c",
+        "text": "f₀/2"
+      },
+      {
+        "id": "d",
+        "text": "f₀/4"
+      },
+      {
+        "id": "e",
+        "text": "8f₀"
+      }
+    ],
+    "pages": [
+      21
+    ],
+    "statement": "Um professor faz um experimento para demonstrar a relação entre a frequência de oscilação de um pêndulo simples e o comprimento desse pêndulo. Para isso, segura uma extremidade de um fio de massa desprezível que está apoiado em um pino horizontal fixo em uma parede, de modo que o comprimento suspenso desse fio meça 80 cm. Nessa situação, uma pequena esfera, presa à outra extremidade desse fio, oscila em um plano vertical, entre os pontos P e Q, com uma frequência de oscilação f₀.\n\n[Figura: o fio passa pelo pino e a mão do professor, à direita, o puxa na horizontal. A esfera oscila entre P e Q.]\n\nEm determinado instante do movimento oscilatório, o professor puxa o fio movimentando sua mão horizontalmente para a direita com velocidade constante de 20 cm/s, durante 3 s, e o fio desliza sobre o pino. Considerando que o período de oscilação desse pêndulo possa ser calculado com a expressão T = 2π√(L/g), em que L é o comprimento do pêndulo e g é a aceleração da gravidade local, ao final do intervalo de 3 s a nova frequência de oscilação desse pêndulo será:",
+    "statementComplete": true
+  },
+  {
+    "number": 55,
+    "topicId": "fis_circuitos",
+    "subject": "Física",
+    "chapter": "Circuitos de Malha Única",
+    "title": "O regulador de brilho",
+    "concept": "Em série, as resistências se somam e U = R_total·i. Fio do mesmo material e mesma espessura tem resistência proporcional ao comprimento.",
+    "steps": [
+      "R₁ = R e R₂ = 4R. Em I, a corrente (0,3 A) passa por todo o R₂; em II (0,5 A), não passa por ele.",
+      "Escrever a resistência total nos dois casos.",
+      "Em I: R + 4R + r = 120/0,3 = 400. Em II: R + r = 120/0,5 = 240.",
+      "Subtraindo: 4R = 160 e R = 40. Lâmpada: r = 240 − 40 = 200 Ω.",
+      "Alternativa A."
+    ],
+    "trap": "240 Ω é lâmpada mais R₁, não só a lâmpada. Falta descontar os 40 Ω.",
+    "retrieval": [
+      "Por que o brilho é mínimo no ponto I?",
+      "Quanto vale R₂?"
+    ],
+    "transfer": "Exercício autoral: Qual a corrente com o ponteiro no meio de R₂?",
+    "criteria": [
+      "40 + 80 + 200 = 320 Ω.",
+      "0,375 A."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "200 Ω."
+      },
+      {
+        "id": "b",
+        "text": "300 Ω."
+      },
+      {
+        "id": "c",
+        "text": "100 Ω."
+      },
+      {
+        "id": "d",
+        "text": "400 Ω."
+      },
+      {
+        "id": "e",
+        "text": "500 Ω."
+      }
+    ],
+    "pages": [
+      22
+    ],
+    "statement": "A figura representa, de forma esquemática, um dispositivo capaz de regular a intensidade do brilho de uma lâmpada. Esse dispositivo é constituído de dois resistores em forma de fio, R₁ e R₂, ambos feitos de um mesmo material e com mesma área de secção transversal. O resistor R₁ tem comprimento L e o resistor R₂ tem formato semicircular e comprimento 4L. Nesse dispositivo, o que controla o brilho da lâmpada é o ponteiro P, que pode fazer contato com o resistor R₂ em qualquer ponto localizado entre seus extremos I e II.\n\n[Figura: fonte de 120 V, resistor R₁, resistor R₂, ponteiro P e lâmpada em série. O circuito chega a R₂ pelo extremo II.]\n\nQuando o ponteiro faz contato com o ponto I, a lâmpada é percorrida por uma corrente i_I = 0,3 A e apresenta seu brilho mínimo. Quando o ponteiro faz contato com o ponto II, a lâmpada é percorrida por uma corrente i_II = 0,5 A e apresenta seu brilho máximo. Desconsiderando a resistência dos fios de ligação e sabendo que o sistema está ligado a uma diferença de potencial constante de 120 V, a resistência elétrica dessa lâmpada é de",
+    "statementComplete": true
+  },
+  {
+    "number": 56,
+    "topicId": "mat_dados_probabilidade",
+    "subject": "Matemática",
+    "chapter": "Estatística Descritiva",
+    "title": "A energia da turbina",
+    "concept": "Média ponderada: cada valor pesa pela fração do tempo em que ocorre. No quadriculado, o módulo de vetor inclinado sai por Pitágoras.",
+    "steps": [
+      "A: 4 por 3 quadrados, 50%. B: 4 quadrados, 30%. C: 3 quadrados, 20%. Cada cm vale 5 km/h.",
+      "Achar as três velocidades.",
+      "A: √(4² + 3²) = 5 cm = 25 km/h. B: 20 km/h. C: 15 km/h.",
+      "Média: 0,5·25 + 0,3·20 + 0,2·15 = 21,5. Em 24 h: 516 unidades.",
+      "Alternativa C."
+    ],
+    "trap": "Contar 4 cm para o vetor A, sem Pitágoras, daria 456, que está nas alternativas.",
+    "retrieval": [
+      "Por que o vetor A mede 5 cm?",
+      "Quantas horas o vento de C soprou?"
+    ],
+    "transfer": "Exercício autoral: Se só o vento A soprasse o dia todo, quanto seria gerado?",
+    "criteria": [
+      "25 × 24.",
+      "600 unidades."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "456."
+      },
+      {
+        "id": "b",
+        "text": "432."
+      },
+      {
+        "id": "c",
+        "text": "516."
+      },
+      {
+        "id": "d",
+        "text": "448."
+      },
+      {
+        "id": "e",
+        "text": "416."
+      }
+    ],
+    "pages": [
+      22
+    ],
+    "statement": "O mapa, feito em malha quadriculada, indica três vetores com direções, sentidos e módulos das velocidades médias dos ventos que incidiram sobre uma turbina eólica giratória, indicada pelo ponto T, durante 24 horas de determinado dia do ano. Nesse dia, a turbina recebeu ventos apenas de A, B e C, sendo que as porcentagens associadas a cada vetor indicam a fração do dia em que tais ventos incidiram em T.\n\n[Figura: malha com quadrados de 1 cm. O vetor que sai de A chega a T após 4 cm na horizontal e 3 cm na vertical (50%). O de B tem 4 cm, na vertical (30%). O de C tem 3 cm, na horizontal (20%).]\n\nConsiderando que cada centímetro do mapa corresponde à velocidade média do vento de 5 km/h e que a turbina localizada em T gera uma unidade de energia por hora para cada 1 km/h de velocidade média do vento, o total de unidades de energia gerada por essa turbina nesse dia foi de",
+    "statementComplete": true
+  },
+  {
+    "number": 57,
+    "topicId": "mat_log_exponenciais",
+    "subject": "Matemática",
+    "chapter": "Introdução aos Logaritmos",
+    "title": "O visor da calculadora",
+    "concept": "log₁₀(10ⁿ) = n. Expoente 1/2 é raiz quadrada.",
+    "steps": [
+      "1ª sequência: 2, xʸ, 3, = mostra 8. 2ª: 100 log₁₀ mostra 2.",
+      "Traduzir a nova sequência em conta.",
+      "1000 elevado a (1 ÷ 2) é 1000^(1/2) = (10³)^(1/2) = 10^(3/2).",
+      "log₁₀ de 10^(3/2) = 3/2 = 1,5.",
+      "Alternativa A."
+    ],
+    "trap": "3 é o log de 1000. O expoente 1/2, digitado antes, divide esse valor por 2.",
+    "retrieval": [
+      "O que faz a tecla xʸ?",
+      "Quanto é log₁₀ √10?"
+    ],
+    "transfer": "Exercício autoral: O que aparece com 100 xʸ (3 ÷ 2) = log₁₀?",
+    "criteria": [
+      "100^(3/2) = 10³.",
+      "3."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "1,5."
+      },
+      {
+        "id": "b",
+        "text": "3."
+      },
+      {
+        "id": "c",
+        "text": "2."
+      },
+      {
+        "id": "d",
+        "text": "0,75."
+      },
+      {
+        "id": "e",
+        "text": "2,5."
+      }
+    ],
+    "pages": [
+      23
+    ],
+    "statement": "Analise duas sequências de teclas digitadas por Tales em uma calculadora científica e os respectivos resultados apresentados em seu visor.\n\n| Sequência de teclas | Resultado no visor |\n| 2, xʸ, 3, = | 8 |\n| 1, 0, 0, log₁₀ | 2 |\n\nTales digitou nessa mesma calculadora, que também possui teclas de parênteses para a separação das operações, a seguinte sequência de teclas:\n\n1, 0, 0, 0, xʸ, (, 1, ÷, 2, ), =, log₁₀\n\nO resultado obtido por Tales no visor da calculadora foi",
+    "statementComplete": true
+  },
+  {
+    "number": 58,
+    "topicId": "mat_trigonometria",
+    "subject": "Matemática",
+    "chapter": "Relações Trigonométricas em Polígonos",
+    "title": "A extensão do braço mecânico",
+    "concept": "Lei dos cossenos: AC² = AB² + BC² − 2·AB·BC·cos α. A extensão máxima ocorre com as peças alinhadas.",
+    "steps": [
+      "BC = 8; AB = CD + 11; α = 60°; AC = 8√3.",
+      "Aplicar a lei no triângulo ABC.",
+      "192 = AB² + 64 − 8·AB → AB² − 8·AB − 128 = 0 → AB = 16.",
+      "CD = 16 − 11 = 5. Esticado: 16 + 8 + 5 = 29 cm.",
+      "Alternativa E."
+    ],
+    "trap": "A outra raiz, −8, não serve para comprimento. E o braço inclui o punho CD: 16 + 8 = 24 está incompleto.",
+    "retrieval": [
+      "Por que 2·cos 60° simplifica a conta?",
+      "Que tipo de triângulo é ABC?"
+    ],
+    "transfer": "Exercício autoral: Com α = 90° e as mesmas peças, quanto mede AC?",
+    "criteria": [
+      "√(16² + 8²).",
+      "8√5 cm."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "31."
+      },
+      {
+        "id": "b",
+        "text": "28."
+      },
+      {
+        "id": "c",
+        "text": "30."
+      },
+      {
+        "id": "d",
+        "text": "27."
+      },
+      {
+        "id": "e",
+        "text": "29."
+      }
+    ],
+    "pages": [
+      23
+    ],
+    "statement": "A figura indica o projeto de um braço mecânico em que o segmento AB assume função próxima de um bíceps humano, BC de um antebraço e CD de um punho. Sabe-se que a medida de AB supera a de CD em 11 cm e que a medida de BC é 8 cm.\n\n[Figura: hastes AB, BC e CD articuladas em B e C; α é o ângulo entre AB e BC.]\n\nSe, para α = 60º, a distância entre os pontos A e C do mecanismo é igual a 8√3 cm, a extensão máxima horizontal do braço mecânico, em cm, é igual a",
+    "statementComplete": true
+  },
+  {
+    "number": 59,
+    "topicId": "mat_dados_probabilidade",
+    "subject": "Matemática",
+    "chapter": "Introdução às Probabilidades",
+    "title": "Quantos valores de k",
+    "concept": "Com 100 bolas igualmente prováveis, comparar probabilidades é comparar quantidades de casos.",
+    "steps": [
+      "E₁: dois algarismos. E₂: algarismos que somam 3. E₃: maior que k.",
+      "Contar cada evento.",
+      "E₁: de 10 a 99, 90 bolas. E₂: 3, 12, 21 e 30, 4 bolas. E₃: 100 − k bolas.",
+      "4 < 100 − k ≤ 90 → 10 ≤ k < 96, ou seja, k de 10 a 95: 86 valores.",
+      "Alternativa B."
+    ],
+    "trap": "O 3 sozinho também soma 3. E k = 96 deixa 4 bolas, igual a E₂: a desigualdade estrita o exclui.",
+    "retrieval": [
+      "Por que k = 10 vale?",
+      "Como contar inteiros de 10 a 95?"
+    ],
+    "transfer": "Exercício autoral: Quantos números de 1 a 100 têm algarismos que somam 2?",
+    "criteria": [
+      "2, 11 e 20.",
+      "3 números."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "87."
+      },
+      {
+        "id": "b",
+        "text": "86."
+      },
+      {
+        "id": "c",
+        "text": "88."
+      },
+      {
+        "id": "d",
+        "text": "90."
+      },
+      {
+        "id": "e",
+        "text": "89."
+      }
+    ],
+    "pages": [
+      23
+    ],
+    "statement": "Uma urna contém bolas numeradas de 1 até 100. Considere os seguintes eventos associados à retirada aleatória de uma bola dessa urna:\n\nE₁: \u0007sair um número de 2 algarismos;\n\nE₂: \u0007sair um número cuja soma de seus algarismos seja igual a 3;\n\nE₃: \u0007sair um número estritamente maior que k (sendo k um inteiro de 1 até 100).\n\nSendo P(E₂) < P(E₃) ≤ P(E₁) a ordenação das probabilidades associadas a cada um dos três eventos, a quantidade de possibilidades distintas para k é igual a",
+    "statementComplete": true
+  },
+  {
+    "number": 60,
+    "topicId": "mat_geometria_espacial",
+    "subject": "Matemática",
+    "chapter": "Prismas",
+    "title": "O sólido VUNESP",
+    "concept": "Prisma triangular reto cortado por um plano: volume = área da base × média das três arestas laterais.",
+    "steps": [
+      "Base de lados 3, 4 e 5 cm; arestas laterais de 10, 8 e 12 cm.",
+      "Reconhecer o triângulo e aplicar a fórmula.",
+      "3² + 4² = 5²: triângulo retângulo, área 3 × 4/2 = 6 cm².",
+      "Média das alturas: (10 + 8 + 12)/3 = 10. Volume: 6 × 10 = 60 cm³.",
+      "Alternativa C."
+    ],
+    "trap": "Usar a altura do prisma original (12) dá 72, que está nas alternativas. Parte do sólido foi retirada.",
+    "retrieval": [
+      "Que volume foi retirado do prisma?",
+      "Por que a base é triângulo retângulo?"
+    ],
+    "transfer": "Exercício autoral: Com arestas de 6, 6 e 9 cm na mesma base, qual o volume?",
+    "criteria": [
+      "Média 7.",
+      "42 cm³."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "112."
+      },
+      {
+        "id": "b",
+        "text": "72."
+      },
+      {
+        "id": "c",
+        "text": "60."
+      },
+      {
+        "id": "d",
+        "text": "48."
+      },
+      {
+        "id": "e",
+        "text": "80."
+      }
+    ],
+    "pages": [
+      23
+    ],
+    "statement": "Um prisma triangular reto, com 12 cm de altura, foi seccionado de modo a resultar no sólido VUNESP, com arestas laterais perpendiculares ao plano que contém sua base triangular UNE, como ilustrado a seguir.\n\n[Figura: base triangular UNE e arestas laterais SE, PN e VU, de alturas diferentes; a face superior é o triângulo SPV.]\n\nNesse sólido, NE = 3 cm, NU = 4 cm, UE = 5 cm, e suas arestas laterais medem SE = 10 cm, PN = 8 cm e VU = 12 cm.\n\nO volume desse sólido, em cm³, é igual a",
+    "statementComplete": true
+  }
+]

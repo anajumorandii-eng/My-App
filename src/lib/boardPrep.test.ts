@@ -35,6 +35,19 @@ describe('provas do banco', () => {
     assert.equal(examEditions(bank, 'Unifesp').length, 0, 'as 25 questões da Unifesp não são prova completa');
   });
 
+  it('a 2ª fase objetiva da Unesp é um caderno à parte e não entra na trilha', () => {
+    for (const year of [2021, 2022, 2023]) {
+      const editions = examEditions(bank, 'Unesp').filter((e) => e.year === year);
+      assert.equal(editions.length, 2);
+      const second = buildExam(bank, 'Unesp', year, '2ª fase');
+      assert.deepEqual(second.map((x) => x.examSource!.questionNumber), Array.from({ length: 60 }, (_, i) => i + 1));
+      assert.ok(second.every((x) => x.examSource!.phase!.startsWith('2ª fase')));
+      assert.ok(buildExam(bank, 'Unesp', year, 'V1').every((x) => !x.examSource!.phase!.startsWith('2ª fase')));
+    }
+    const semSegunda = bank.filter((x) => !x.examSource?.phase?.startsWith('2ª fase'));
+    assert.deepEqual(boardPriorities(bank, 'Unesp'), boardPriorities(semSegunda, 'Unesp'));
+  });
+
   it('abre as objetivas identificadas da Unifesp como bloco, sem simular as demais etapas', () => {
     assert.deepEqual(examPracticeEditions(bank, 'Unifesp'), [{ year: 2026, version: 'V1', count: 25, isComplete: false }, { year: 2025, version: 'V1', count: 25, isComplete: false }, { year: 2024, version: 'V1', count: 25, isComplete: false }, { year: 2023, version: 'V1', count: 25, isComplete: false }, { year: 2022, version: 'V1', count: 25, isComplete: false }, { year: 2021, version: 'V1', count: 25, isComplete: false }, { year: 2020, version: 'V1', count: 25, isComplete: false }, { year: 2019, version: 'V1', count: 45, isComplete: false }]);
     const items = buildExam(bank, 'Unifesp', 2025, 'V1');
