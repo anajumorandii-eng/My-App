@@ -38,8 +38,15 @@ dele.
 7. Reconstruir o cliente apontando para ele e publicar no Firebase Hosting:
 
    ```bash
+   VITE_FIREBASE_AUTH_DOMAIN=gen-lang-client-0346381323.firebaseapp.com \
    VITE_API_BASE_URL=https://ENDERECO.onrender.com VITE_MEDIA_BASE_URL= npm run build
    ```
+
+   **Sem `VITE_FIREBASE_AUTH_DOMAIN` ninguém consegue entrar.** O padrão do
+   login é `mycrivo.com`, que é justamente o que está fora do ar. O endereço
+   precisa ser o `firebaseapp.com`: em 28/12/2026 o Google o aceitou e recusou o
+   `web.app` com `redirect_uri_mismatch`. Isso vale para toda publicação no
+   Firebase Hosting enquanto o domínio não voltar, com ou sem servidor reserva.
 
    `VITE_MEDIA_BASE_URL` vazio mantém as imagens das questões no Firebase. Sem
    ele, elas sairiam do Render e gastariam a cota de tráfego.
