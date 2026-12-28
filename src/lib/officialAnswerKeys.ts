@@ -70,7 +70,8 @@ export function readOfficialAnswerKey(text: string, source: OfficialBatchSource)
       // A Unifesp tinha 45 objetivas no 1º dia até 2019 (Português, Inglês e
       // Literatura); desde 2020 são 25. Aceitar qualquer total deixaria passar
       // um gabarito truncado.
-      const totals: Record<string,number[]> = { UNESP: [90], FAMERP: [80], UNIFESP: [25, 45] };
+      // A Unesp aplicou 60 objetivas na 2ª fase de 2021 a 2023; a 1ª tem 90.
+      const totals: Record<string,number[]> = { UNESP: [source.phase.startsWith('2ª fase') ? 60 : 90], FAMERP: [80], UNIFESP: [25, 45] };
       if (source.version !== 'V1' || source.firstNumber !== 1 || !totals[source.board]?.includes(source.totalQuestions) ||
           !/VERSÃO\s+1\b/i.test(text)) throw new Error('Versão Vunesp incompatível.');
       for (const pair of text.matchAll(/\b(\d{1,2})\s*-\s*([A-E*])\b/g)) add(pair[1], pair[2]);

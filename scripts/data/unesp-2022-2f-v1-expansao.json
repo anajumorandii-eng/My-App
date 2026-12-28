@@ -1,0 +1,3182 @@
+[
+  {
+    "number": 1,
+    "topicId": "por_texto",
+    "subject": "Português",
+    "chapter": "Os Dois Níveis da Leitura",
+    "title": "O alcance da palavra “só”",
+    "concept": "“Só” restringe. Em “aberrações que só a guerra produz”, a oração delimita um grupo de aberrações e afirma que nenhuma outra coisa as produz.",
+    "steps": [
+      "A fala é “Aberrações que só a guerra produz.”",
+      "Separar duas ideias: quais aberrações (algumas) e quem as produz (só a guerra).",
+      "A oração “que só a guerra produz” restringe o nome: fala-se de certas aberrações. “Só” recai sobre “a guerra”: apenas ela as produz.",
+      "A frase não diz que a guerra gera todas as aberrações nem que aberrações geram guerras. Resta: certas aberrações são produzidas apenas pela guerra.",
+      "Alternativa E."
+    ],
+    "trap": "Trocar a ordem muda tudo: “a guerra só produz aberrações” diria outra coisa. Observe a palavra que vem logo depois de “só”.",
+    "retrieval": [
+      "Sobre que termo recai o “só” da fala?",
+      "Por que “todas as aberrações” extrapola a frase?"
+    ],
+    "transfer": "Exercício autoral: Compare “livros que só a biblioteca tem” e “a biblioteca só tem livros”.",
+    "criteria": [
+      "Na primeira, a exclusividade é da biblioteca.",
+      "Na segunda, a restrição é do acervo."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "certas guerras são produzidas apenas por aberrações."
+      },
+      {
+        "id": "b",
+        "text": "todas as aberrações são produzidas pela guerra."
+      },
+      {
+        "id": "c",
+        "text": "certas aberrações acabam por produzir guerras."
+      },
+      {
+        "id": "d",
+        "text": "todas as guerras são produzidas por aberrações."
+      },
+      {
+        "id": "e",
+        "text": "certas aberrações são produzidas apenas pela guerra."
+      }
+    ],
+    "pages": [
+      3
+    ],
+    "statement": "Examine a tirinha de André Dahmer para responder às questões 01 e 02.\n\n[Tirinha em três quadros, com o título “ziniguistão sitiado”. No 1º, um soldado de capacete, meio escondido na vegetação, diz: “Aberrações que só a guerra produz.” No 2º, a Morte, de capa preta e foice, aparece sentada diante de uma paisagem. No 3º, o soldado completa: “A Morte pensando na vida!”]\n(Malvados, 2019.)\n\nDepreende-se da fala do personagem no primeiro quadrinho que",
+    "statementComplete": true
+  },
+  {
+    "number": 2,
+    "topicId": "por_texto",
+    "subject": "Português",
+    "chapter": "Figuras de Linguagem",
+    "title": "A Morte pensando na vida",
+    "concept": "Personificação atribui ação ou sentimento humano ao que não é humano. Antítese aproxima palavras de sentidos opostos.",
+    "steps": [
+      "A Morte aparece sentada, em reflexão, e o soldado diz: “A Morte pensando na vida!”",
+      "Buscar uma figura na imagem e outra na frase.",
+      "A morte vira personagem que pensa: personificação. “Morte” e “vida” aparecem lado a lado: antítese.",
+      "“Pensar na vida” é expressão comum para refletir. Dita sobre a Morte, vira piada e crítica: a guerra é tão absurda que faz até a Morte parar para pensar.",
+      "Alternativa D."
+    ],
+    "trap": "Hipérbole exige exagero de quantidade ou intensidade. Aqui o absurdo nasce do contraste, não do exagero.",
+    "retrieval": [
+      "Que ação humana a Morte realiza?",
+      "Qual o duplo sentido de “pensar na vida”?"
+    ],
+    "transfer": "Exercício autoral: “O silêncio gritava na sala.” Que figuras aparecem?",
+    "criteria": [
+      "Aponta a ação humana dada ao silêncio.",
+      "Aponta a oposição entre silêncio e grito."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "eufemismo e pleonasmo."
+      },
+      {
+        "id": "b",
+        "text": "personificação e hipérbole."
+      },
+      {
+        "id": "c",
+        "text": "hipérbole e eufemismo."
+      },
+      {
+        "id": "d",
+        "text": "personificação e antítese."
+      },
+      {
+        "id": "e",
+        "text": "hipérbole e antítese."
+      }
+    ],
+    "pages": [
+      3
+    ],
+    "statement": "Examine a tirinha de André Dahmer para responder às questões 01 e 02.\n\n[Tirinha em três quadros, com o título “ziniguistão sitiado”. No 1º, um soldado de capacete, meio escondido na vegetação, diz: “Aberrações que só a guerra produz.” No 2º, a Morte, de capa preta e foice, aparece sentada diante de uma paisagem. No 3º, o soldado completa: “A Morte pensando na vida!”]\n(Malvados, 2019.)\n\nPara produzir o efeito cômico e também crítico da tirinha, o cartunista mobiliza os seguintes recursos expressivos:",
+    "statementComplete": true
+  },
+  {
+    "number": 3,
+    "topicId": "por_texto",
+    "subject": "Português",
+    "chapter": "Os Dois Níveis da Leitura",
+    "title": "A lição de Diógenes",
+    "concept": "Num ensaio, o caso narrado serve a uma tese. Encontrada a tese, a crítica é o comportamento contrário a ela.",
+    "steps": [
+      "Tese: mais próximo dos deuses é “aquele que de menor número de coisas carece”.",
+      "Perguntar que conduta o texto desaprova.",
+      "Diógenes vale por sua autossuficiência e pelo “controle das paixões”; Vieira aconselha: “Querei só o que podeis”.",
+      "O elogio da moderação critica a falta dela, o desejo sem freio. Isso é intemperança.",
+      "Alternativa B."
+    ],
+    "trap": "“Intemperança” não tem a ver com clima nem com intolerância. É o contrário de temperança, a virtude da moderação.",
+    "retrieval": [
+      "Qual frase resume a tese do ensaio?",
+      "O que significa temperança?"
+    ],
+    "transfer": "Exercício autoral: “Rico é quem precisa de pouco.” Que atitude essa frase critica?",
+    "criteria": [
+      "Identifica o desejo excessivo.",
+      "Relaciona a frase à defesa da moderação."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "à insensibilidade."
+      },
+      {
+        "id": "b",
+        "text": "à intemperança."
+      },
+      {
+        "id": "c",
+        "text": "à passividade."
+      },
+      {
+        "id": "d",
+        "text": "à volubilidade."
+      },
+      {
+        "id": "e",
+        "text": "à intolerância."
+      }
+    ],
+    "pages": [
+      3
+    ],
+    "statement": "Leia o ensaio “Império reverso”, de Eduardo Giannetti, para responder às questões de 03 a 05.\n\nImpério reverso — O filósofo grego Diógenes fez da autossuficiência e do controle das paixões os valores centrais de sua vida: um casaco, uma mochila e uma cisterna de argila no interior da qual pernoitava eram suas únicas posses. Intrigado com relatos sobre essa estranha figura, o imperador Alexandre Magno resolveu conferir de perto. Foi até ele e propôs: “Sou o homem mais poderoso do mundo, peça-me o que desejar e lhe atenderei.” Diógenes [...] não titubeou: “O senhor teria a delicadeza de afastar-se um pouco? Sua sombra está bloqueando o meu banho de sol.” O filósofo e o imperador são casos extremos, mas ambos ilustram a tese socrática de que, entre os mortais, o mais próximo dos deuses em felicidade é aquele que de menor número de coisas carece. Alexandre, ex-pupilo e depois mecenas de Aristóteles, aprendeu a lição. Quando um cortesão zombou do morador da cisterna por ter “desperdiçado” a oferta que lhe caíra do céu, o imperador rebateu: “Pois saiba então você que, se eu não fosse Alexandre, eu teria desejado ser Diógenes.” Os extremos se tocam. — “Querei só o que podeis”, pondera o padre Antônio Vieira, “e sereis omnipotentes.”\n(Eduardo Giannetti. Trópicos utópicos, 2016.)\n\nDepreende-se do ensaio uma crítica, sobretudo,",
+    "statementComplete": true
+  },
+  {
+    "number": 4,
+    "topicId": "por_texto",
+    "subject": "Português",
+    "chapter": "Gêneros Narrativos e Níveis de Compreensão",
+    "title": "Diante do imperador",
+    "concept": "Uma fala se avalia pela situação: quem fala, a quem e com que risco.",
+    "steps": [
+      "Alexandre, “o homem mais poderoso do mundo”, oferece qualquer coisa. Diógenes pede que ele saia da frente do sol.",
+      "Medir a resposta pela distância de poder entre os dois.",
+      "Um homem sem posses recusa o favor e ainda manda o imperador se afastar, sem titubear.",
+      "É atitude ousada, corajosa: audaciosa.",
+      "Alternativa A."
+    ],
+    "trap": "A forma polida (“teria a delicadeza”) não torna a fala submissa. O pedido, em si, dispensa o imperador.",
+    "retrieval": [
+      "Por que a resposta surpreende?",
+      "Que expressão mostra que ele não hesitou?"
+    ],
+    "transfer": "Exercício autoral: Um estagiário corrige o presidente da empresa numa reunião. O que faria essa atitude ser audaciosa?",
+    "criteria": [
+      "Relaciona a ousadia à diferença de poder.",
+      "Distingue ousadia de grosseria."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "audaciosa."
+      },
+      {
+        "id": "b",
+        "text": "subserviente."
+      },
+      {
+        "id": "c",
+        "text": "hipócrita."
+      },
+      {
+        "id": "d",
+        "text": "compassiva."
+      },
+      {
+        "id": "e",
+        "text": "incoerente."
+      }
+    ],
+    "pages": [
+      3
+    ],
+    "statement": "Leia o ensaio “Império reverso”, de Eduardo Giannetti, para responder às questões de 03 a 05.\n\nImpério reverso — O filósofo grego Diógenes fez da autossuficiência e do controle das paixões os valores centrais de sua vida: um casaco, uma mochila e uma cisterna de argila no interior da qual pernoitava eram suas únicas posses. Intrigado com relatos sobre essa estranha figura, o imperador Alexandre Magno resolveu conferir de perto. Foi até ele e propôs: “Sou o homem mais poderoso do mundo, peça-me o que desejar e lhe atenderei.” Diógenes [...] não titubeou: “O senhor teria a delicadeza de afastar-se um pouco? Sua sombra está bloqueando o meu banho de sol.” O filósofo e o imperador são casos extremos, mas ambos ilustram a tese socrática de que, entre os mortais, o mais próximo dos deuses em felicidade é aquele que de menor número de coisas carece. Alexandre, ex-pupilo e depois mecenas de Aristóteles, aprendeu a lição. Quando um cortesão zombou do morador da cisterna por ter “desperdiçado” a oferta que lhe caíra do céu, o imperador rebateu: “Pois saiba então você que, se eu não fosse Alexandre, eu teria desejado ser Diógenes.” Os extremos se tocam. — “Querei só o que podeis”, pondera o padre Antônio Vieira, “e sereis omnipotentes.”\n(Eduardo Giannetti. Trópicos utópicos, 2016.)\n\nA resposta de Diógenes a Alexandre Magno pode ser caracterizada como",
+    "statementComplete": true
+  },
+  {
+    "number": 5,
+    "topicId": "por_norma_culta",
+    "subject": "Português",
+    "chapter": "Tipos de Discurso",
+    "title": "Do discurso direto ao indireto",
+    "concept": "Na passagem ao discurso indireto com verbo no passado, o imperativo vai para o imperfeito do subjuntivo e o futuro do presente vai para o futuro do pretérito.",
+    "steps": [
+      "“Peça-me” está no imperativo; “atenderei”, no futuro do presente. O verbo que introduz a fala é “propôs”, no passado.",
+      "Montar a frase indireta: propôs que…",
+      "Peça → pedisse. Atenderei → atenderia.",
+      "“Foi até ele e propôs que lhe pedisse o que desejasse, e ele o atenderia.” As formas são pedisse e atenderia.",
+      "Alternativa A."
+    ],
+    "trap": "“Atendesse” parece combinar com “pedisse”, mas o futuro do presente corresponde ao futuro do pretérito (-ria).",
+    "retrieval": [
+      "O que acontece com o imperativo no discurso indireto?",
+      "E com o futuro do presente?"
+    ],
+    "transfer": "Exercício autoral: Passe para o indireto: Ela disse: “Volte cedo, que eu esperarei.”",
+    "criteria": [
+      "Usa “voltasse”.",
+      "Usa “esperaria”."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "pedisse e atenderia."
+      },
+      {
+        "id": "b",
+        "text": "pedia e atendia."
+      },
+      {
+        "id": "c",
+        "text": "pediria e atenderia."
+      },
+      {
+        "id": "d",
+        "text": "pedisse e atendesse."
+      },
+      {
+        "id": "e",
+        "text": "pediria e atendesse."
+      }
+    ],
+    "pages": [
+      3
+    ],
+    "statement": "Leia o ensaio “Império reverso”, de Eduardo Giannetti, para responder às questões de 03 a 05.\n\nImpério reverso — O filósofo grego Diógenes fez da autossuficiência e do controle das paixões os valores centrais de sua vida: um casaco, uma mochila e uma cisterna de argila no interior da qual pernoitava eram suas únicas posses. Intrigado com relatos sobre essa estranha figura, o imperador Alexandre Magno resolveu conferir de perto. Foi até ele e propôs: “Sou o homem mais poderoso do mundo, peça-me o que desejar e lhe atenderei.” Diógenes [...] não titubeou: “O senhor teria a delicadeza de afastar-se um pouco? Sua sombra está bloqueando o meu banho de sol.” O filósofo e o imperador são casos extremos, mas ambos ilustram a tese socrática de que, entre os mortais, o mais próximo dos deuses em felicidade é aquele que de menor número de coisas carece. Alexandre, ex-pupilo e depois mecenas de Aristóteles, aprendeu a lição. Quando um cortesão zombou do morador da cisterna por ter “desperdiçado” a oferta que lhe caíra do céu, o imperador rebateu: “Pois saiba então você que, se eu não fosse Alexandre, eu teria desejado ser Diógenes.” Os extremos se tocam. — “Querei só o que podeis”, pondera o padre Antônio Vieira, “e sereis omnipotentes.”\n(Eduardo Giannetti. Trópicos utópicos, 2016.)\n\nAo se transpor o trecho “Foi até ele e propôs: ‘Sou o homem mais poderoso do mundo, [peça]-me o que desejar e lhe [atenderei].’” para o discurso indireto, os termos sublinhados assumem as formas:\n\n(No original, os termos entre colchetes estão sublinhados.)",
+    "statementComplete": true
+  },
+  {
+    "number": 6,
+    "topicId": "por_lit_classica_barroca",
+    "subject": "Português",
+    "chapter": "Renascimento e Camões",
+    "title": "O temor do Amor",
+    "concept": "A ordem inversa é marca da poesia clássica. Repor a ordem direta costuma resolver a leitura.",
+    "steps": [
+      "Segunda estrofe: “temendo Amor que aviso desse / Minha escritura a algum juízo isento”.",
+      "Pôr em ordem direta: Amor, temendo que minha escritura desse aviso a algum juízo isento…",
+      "Amor escureceu o engenho do poeta “para que seus enganos não dissesse”.",
+      "O receio é que os versos alertem os inocentes. Portanto, Amor teme que o eu lírico divulgue seus enganos.",
+      "Alternativa E."
+    ],
+    "trap": "A perda da inspiração é a arma usada por Amor, não o que ele teme.",
+    "retrieval": [
+      "Quem é o sujeito de “escureceu-me”?",
+      "Para quem os versos serviriam de aviso?"
+    ],
+    "transfer": "Exercício autoral: Ponha em ordem direta: “Do poeta temia a fama os segredos”.",
+    "criteria": [
+      "Identifica o sujeito da frase.",
+      "Reorganiza sem mudar o sentido."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "o eu lírico perca sua inspiração."
+      },
+      {
+        "id": "b",
+        "text": "a poesia do eu lírico não seja sincera."
+      },
+      {
+        "id": "c",
+        "text": "a poesia do eu lírico não seja compreendida."
+      },
+      {
+        "id": "d",
+        "text": "o eu lírico esqueça sua amante."
+      },
+      {
+        "id": "e",
+        "text": "o eu lírico divulgue seus enganos."
+      }
+    ],
+    "pages": [
+      4
+    ],
+    "statement": "Para responder às questões de 06 a 08, leia o soneto de Luís de Camões.\n\nEnquanto quis Fortuna¹ que tivesse\nEsperança de algum contentamento,\nO gosto de um suave pensamento²\nMe fez que seus efeitos escrevesse.\n\nPorém, temendo Amor³ que aviso desse\nMinha escritura a algum juízo isento⁴,\nEscureceu-me o engenho⁵ com tormento,\nPara que seus enganos não dissesse.\n\nÓ vós que Amor obriga a ser sujeitos\nA diversas vontades, quando lerdes\nNum breve livro casos tão diversos,\n\nVerdades puras são, e não defeitos⁶,\nE sabei que, segundo o amor tiverdes,\nTereis o entendimento de meus versos.\n(Luís de Camões. 20 sonetos, 2018.)\n\n¹ Fortuna: entidade mítica que presidia a sorte dos homens.\n² suave pensamento: sentimento amoroso.\n³ Amor: entidade mítica que personifica o amor.\n⁴ juízo isento: os inocentes do amor, aqueles que nunca se apaixonaram.\n⁵ engenho: talento poético, inspiração.\n⁶ defeitos: inverdades, fantasia.\n\nNo soneto, Amor teme que",
+    "statementComplete": true
+  },
+  {
+    "number": 7,
+    "topicId": "por_lit_classica_barroca",
+    "subject": "Português",
+    "chapter": "Renascimento e Camões",
+    "title": "Sujeitos à vontade do Amor",
+    "concept": "No soneto, “sujeitos” é adjetivo: significa submetidos, dominados.",
+    "steps": [
+      "Verso-chave: “Ó vós que Amor obriga a ser sujeitos / A diversas vontades”.",
+      "Ler o verbo e o adjetivo juntos.",
+      "Obrigar tira a escolha; ser sujeito a vontades é obedecer a elas.",
+      "Os amantes ficam submetidos ao Amor: submissos.",
+      "Alternativa C."
+    ],
+    "trap": "“Melancólicos” parece caber em qualquer poema de amor, mas precisa de apoio no texto. O verso fala de obediência.",
+    "retrieval": [
+      "O que “sujeitos” significa no verso?",
+      "Que verbo mostra a força do Amor?"
+    ],
+    "transfer": "Exercício autoral: Em “sujeito a multa”, que sentido tem “sujeito”?",
+    "criteria": [
+      "Reconhece o sentido de submetido.",
+      "Diferencia do sujeito gramatical."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "mesquinhos."
+      },
+      {
+        "id": "b",
+        "text": "melancólicos."
+      },
+      {
+        "id": "c",
+        "text": "submissos."
+      },
+      {
+        "id": "d",
+        "text": "imprudentes."
+      },
+      {
+        "id": "e",
+        "text": "insensatos."
+      }
+    ],
+    "pages": [
+      4
+    ],
+    "statement": "Para responder às questões de 06 a 08, leia o soneto de Luís de Camões.\n\nEnquanto quis Fortuna¹ que tivesse\nEsperança de algum contentamento,\nO gosto de um suave pensamento²\nMe fez que seus efeitos escrevesse.\n\nPorém, temendo Amor³ que aviso desse\nMinha escritura a algum juízo isento⁴,\nEscureceu-me o engenho⁵ com tormento,\nPara que seus enganos não dissesse.\n\nÓ vós que Amor obriga a ser sujeitos\nA diversas vontades, quando lerdes\nNum breve livro casos tão diversos,\n\nVerdades puras são, e não defeitos⁶,\nE sabei que, segundo o amor tiverdes,\nTereis o entendimento de meus versos.\n(Luís de Camões. 20 sonetos, 2018.)\n\n¹ Fortuna: entidade mítica que presidia a sorte dos homens.\n² suave pensamento: sentimento amoroso.\n³ Amor: entidade mítica que personifica o amor.\n⁴ juízo isento: os inocentes do amor, aqueles que nunca se apaixonaram.\n⁵ engenho: talento poético, inspiração.\n⁶ defeitos: inverdades, fantasia.\n\nSegundo o eu lírico, Amor torna os amantes",
+    "statementComplete": true
+  },
+  {
+    "number": 8,
+    "topicId": "por_lit_classica_barroca",
+    "subject": "Português",
+    "chapter": "Renascimento e Camões",
+    "title": "Quem é o “vós” do soneto",
+    "concept": "Vocativo é o termo usado para chamar o interlocutor. Na poesia, costuma vir depois de “Ó”.",
+    "steps": [
+      "O chamado é: “Ó vós que Amor obriga a ser sujeitos / A diversas vontades”.",
+      "Achar o vocativo e ler a oração que o identifica.",
+      "“Vós” é definido por “que Amor obriga”: pessoas dominadas pelo Amor, ou seja, quem ama.",
+      "O eu lírico fala aos amantes e diz que entenderão os versos conforme o amor que tiverem.",
+      "Alternativa D."
+    ],
+    "trap": "Os que nunca se apaixonaram aparecem como “juízo isento”, em terceira pessoa. São citados, não chamados.",
+    "retrieval": [
+      "Que sinal marca o vocativo no poema?",
+      "Por que o Amor não é o interlocutor?"
+    ],
+    "transfer": "Exercício autoral: Em “Ó mar salgado, quanto do teu sal são lágrimas de Portugal!”, quem é chamado?",
+    "criteria": [
+      "Indica “mar salgado” como vocativo.",
+      "Justifica pelo pronome “teu”."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "àqueles que não entendem seus versos."
+      },
+      {
+        "id": "b",
+        "text": "a Amor."
+      },
+      {
+        "id": "c",
+        "text": "àqueles que nunca se apaixonaram."
+      },
+      {
+        "id": "d",
+        "text": "aos amantes."
+      },
+      {
+        "id": "e",
+        "text": "a Fortuna."
+      }
+    ],
+    "pages": [
+      4
+    ],
+    "statement": "Para responder às questões de 06 a 08, leia o soneto de Luís de Camões.\n\nEnquanto quis Fortuna¹ que tivesse\nEsperança de algum contentamento,\nO gosto de um suave pensamento²\nMe fez que seus efeitos escrevesse.\n\nPorém, temendo Amor³ que aviso desse\nMinha escritura a algum juízo isento⁴,\nEscureceu-me o engenho⁵ com tormento,\nPara que seus enganos não dissesse.\n\nÓ vós que Amor obriga a ser sujeitos\nA diversas vontades, quando lerdes\nNum breve livro casos tão diversos,\n\nVerdades puras são, e não defeitos⁶,\nE sabei que, segundo o amor tiverdes,\nTereis o entendimento de meus versos.\n(Luís de Camões. 20 sonetos, 2018.)\n\n¹ Fortuna: entidade mítica que presidia a sorte dos homens.\n² suave pensamento: sentimento amoroso.\n³ Amor: entidade mítica que personifica o amor.\n⁴ juízo isento: os inocentes do amor, aqueles que nunca se apaixonaram.\n⁵ engenho: talento poético, inspiração.\n⁶ defeitos: inverdades, fantasia.\n\nNo soneto, o eu lírico dirige-se, mediante vocativo,",
+    "statementComplete": true
+  },
+  {
+    "number": 9,
+    "topicId": "por_lit_modernismo",
+    "subject": "Português",
+    "chapter": "Carlos Drummond de Andrade",
+    "title": "O tom de “Elegia do Guandu”",
+    "concept": "O teor de um texto é o que ele faz com o assunto: brinca, denuncia, fantasia, explica a própria escrita.",
+    "steps": [
+      "A crônica fala de corpos amarrados que descem o rio e de testemunhas que se calam por medo.",
+      "Perguntar o que o cronista quer do leitor no Dia de Finados.",
+      "Ele lembra mortos que “não são amados de ninguém” e mostra o medo dos interrogatórios, em 1974, sob a ditadura.",
+      "É denúncia da violência e da indiferença: teor crítico.",
+      "Alternativa C."
+    ],
+    "trap": "Sátira também critica, mas pelo riso e pela zombaria. O tom aqui é de luto.",
+    "retrieval": [
+      "Que elementos do texto denunciam a violência?",
+      "Que diferença há entre crítico e satírico?"
+    ],
+    "transfer": "Exercício autoral: Uma crônica descreve, sem humor, uma fila de hospital que dura dias. Que teor ela tem?",
+    "criteria": [
+      "Identifica a denúncia.",
+      "Descarta a sátira pela ausência de zombaria."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "metalinguístico."
+      },
+      {
+        "id": "b",
+        "text": "paródico."
+      },
+      {
+        "id": "c",
+        "text": "crítico."
+      },
+      {
+        "id": "d",
+        "text": "satírico."
+      },
+      {
+        "id": "e",
+        "text": "fantástico."
+      }
+    ],
+    "pages": [
+      5
+    ],
+    "statement": "Leia a crônica “Elegia do Guandu”, de Carlos Drummond de Andrade, publicada originalmente em 2 de novembro de 1974, para responder às questões de 09 a 11.\n\n[Crônica resumida aqui porque a obra é protegida. No Dia de Finados, o cronista propõe reverenciar os mortos do rio Guandu, corpos que descem a correnteza e que ninguém reclama, “de medo ou seja lá pelo que for”. Conta que os pescadores que os recolhem se arriscam a interrogatórios e até a perder a liberdade. Pergunta se são marginais, suicidas ou acidentados e cita os que trazem mãos amarradas e pesos nos pés, chamados de “garrafinhas” pelos ribeirinhos, que veem e não contam. Descreve o rio: “Não distingue, carrega. Não comenta, não julga, não reclama se lhe corrompem as águas; transporta.” Encerra dedicando a elegia não ao rio, mas aos “mortos sem sepultura e sem lembrança”.]\n(Carlos Drummond de Andrade. Os dias lindos, 2013.)\n\nPode-se apontar na crônica um teor, sobretudo,",
+    "statementComplete": true
+  },
+  {
+    "number": 10,
+    "topicId": "por_lit_modernismo",
+    "subject": "Português",
+    "chapter": "Carlos Drummond de Andrade",
+    "title": "A fala dirigida ao leitor",
+    "concept": "Falar explicitamente com o leitor deixa marca: vocativo, pronome de tratamento ou verbo na segunda pessoa ou no imperativo.",
+    "steps": [
+      "Procura-se, entre os trechos, um verbo dirigido ao leitor.",
+      "Examinar a pessoa e o modo de cada verbo.",
+      "“Perdoai” é imperativo afirmativo, segunda pessoa do plural (vós). O cronista pede perdão a quem lê.",
+      "Os outros trechos descrevem, perguntam em aberto ou reproduzem a fala de um morador.",
+      "Alternativa B."
+    ],
+    "trap": "O travessão da alternativa C introduz fala de personagem para outra personagem, não do cronista para o leitor.",
+    "retrieval": [
+      "Que pessoa gramatical é “perdoai”?",
+      "Uma pergunta retórica basta para se dirigir explicitamente ao leitor?"
+    ],
+    "transfer": "Exercício autoral: Reescreva “Perdoai se me alongo” para tratar o leitor por “você”.",
+    "criteria": [
+      "Usa “Perdoe”.",
+      "Mantém o modo imperativo."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "“São marginais caçados pela polícia ou por outros marginais, são suicidas, são acidentados?” (4º parágrafo)"
+      },
+      {
+        "id": "b",
+        "text": "“Perdoai se apresento matéria tão feia, em dia de flores consagradas aos mortos queridos.” (2º parágrafo)"
+      },
+      {
+        "id": "c",
+        "text": "“— Ontem, na tintura da madrugada, passaram três garrafinhas. Eu vi, chamei a Teresa pra espiar também...” (6º parágrafo)"
+      },
+      {
+        "id": "d",
+        "text": "“Não comenta, não julga, não reclama se lhe corrompem as águas; transporta.” (8º parágrafo)"
+      },
+      {
+        "id": "e",
+        "text": "“Mas não é ao Guandu que cabe dedicar uma elegia, é aos mortos do Guandu, nos quais ninguém pensa no dia de pensar os e nos mortos.” (9º parágrafo)"
+      }
+    ],
+    "pages": [
+      5
+    ],
+    "statement": "Leia a crônica “Elegia do Guandu”, de Carlos Drummond de Andrade, publicada originalmente em 2 de novembro de 1974, para responder às questões de 09 a 11.\n\n[Crônica resumida aqui porque a obra é protegida. No Dia de Finados, o cronista propõe reverenciar os mortos do rio Guandu, corpos que descem a correnteza e que ninguém reclama, “de medo ou seja lá pelo que for”. Conta que os pescadores que os recolhem se arriscam a interrogatórios e até a perder a liberdade. Pergunta se são marginais, suicidas ou acidentados e cita os que trazem mãos amarradas e pesos nos pés, chamados de “garrafinhas” pelos ribeirinhos, que veem e não contam. Descreve o rio: “Não distingue, carrega. Não comenta, não julga, não reclama se lhe corrompem as águas; transporta.” Encerra dedicando a elegia não ao rio, mas aos “mortos sem sepultura e sem lembrança”.]\n(Carlos Drummond de Andrade. Os dias lindos, 2013.)\n\nO cronista dirige-se explicitamente a seu leitor no trecho:",
+    "statementComplete": true
+  },
+  {
+    "number": 11,
+    "topicId": "por_norma_culta",
+    "subject": "Português",
+    "chapter": "Pronomes",
+    "title": "A classe do “se” e do “o”",
+    "concept": "A mesma palavra muda de classe conforme a função. “Se” pode ser pronome ou conjunção; “o” pode ser artigo ou pronome.",
+    "steps": [
+      "Em “só se lhes vejam as cabeças”, “se” é pronome apassivador: as cabeças são vistas.",
+      "Classificar cada termo destacado nas alternativas.",
+      "“Mas” é conjunção; “o” em “o rio” é artigo; “se” em “se não trazem” é conjunção condicional; “para” é preposição.",
+      "Em “ou o são de mínima gente”, “o” retoma “amados”: é pronome demonstrativo, com valor de “isso”. É a mesma classe, pronome.",
+      "Alternativa E."
+    ],
+    "trap": "A alternativa C repete a palavra “se”, mas ali ela equivale a “caso”. Palavra igual não garante classe igual.",
+    "retrieval": [
+      "Como provar que “se” é apassivador?",
+      "O que “o” retoma em “ou o são de mínima gente”?"
+    ],
+    "transfer": "Exercício autoral: Classifique o “o” em “Ela é médica; a irmã também o é”.",
+    "criteria": [
+      "Reconhece pronome demonstrativo.",
+      "Indica que ele retoma “médica”."
+    ],
+    "difficulty": "hard",
+    "options": [
+      {
+        "id": "a",
+        "text": "“[Mas] não é prudente pescar mortos do Guandu” (3º parágrafo)"
+      },
+      {
+        "id": "b",
+        "text": "“Eis desce [o] rio um lote de seis, uns aos outros ligados pela corda fraternizante” (5º parágrafo)"
+      },
+      {
+        "id": "c",
+        "text": "“Difícil classificá-los, [se] não trazem a marca registrada dos trucidadores” (4º parágrafo)"
+      },
+      {
+        "id": "d",
+        "text": "“É espetáculo [para] se ver da janela de moradores de Itaguaí” (5º parágrafo)"
+      },
+      {
+        "id": "e",
+        "text": "“Estes não são amados de ninguém, ou [o] são de mínima gente” (2º parágrafo)"
+      }
+    ],
+    "pages": [
+      5
+    ],
+    "statement": "Leia a crônica “Elegia do Guandu”, de Carlos Drummond de Andrade, publicada originalmente em 2 de novembro de 1974, para responder às questões de 09 a 11.\n\n[Crônica resumida aqui porque a obra é protegida. No Dia de Finados, o cronista propõe reverenciar os mortos do rio Guandu, corpos que descem a correnteza e que ninguém reclama, “de medo ou seja lá pelo que for”. Conta que os pescadores que os recolhem se arriscam a interrogatórios e até a perder a liberdade. Pergunta se são marginais, suicidas ou acidentados e cita os que trazem mãos amarradas e pesos nos pés, chamados de “garrafinhas” pelos ribeirinhos, que veem e não contam. Descreve o rio: “Não distingue, carrega. Não comenta, não julga, não reclama se lhe corrompem as águas; transporta.” Encerra dedicando a elegia não ao rio, mas aos “mortos sem sepultura e sem lembrança”.]\n(Carlos Drummond de Andrade. Os dias lindos, 2013.)\n\nO termo sublinhado em “Estes últimos são mortos fáceis de catalogar, embora só [se] lhes vejam as cabeças em rodopio à flor d’água” (4º parágrafo) pertence à mesma classe gramatical do termo sublinhado em:\n\n(No original, os termos entre colchetes estão sublinhados.)",
+    "statementComplete": true
+  },
+  {
+    "number": 12,
+    "topicId": "por_lit_modernismo",
+    "subject": "Português",
+    "chapter": "Graciliano Ramos",
+    "title": "O ciclo da seca",
+    "concept": "Crítica literária se associa à obra pelos traços descritos: espaço, personagens, forma de narrar e estrutura.",
+    "steps": [
+      "Bosi fala de matéria “sertaneja”, do “cotidiano do pobre” e de um ritmo “da chuva à seca, da folga à carência”.",
+      "Procurar a obra cuja estrutura volta ao ponto de partida.",
+      "Vidas secas abre com “Mudança” e fecha com “Fuga”: a família de Fabiano recomeça a andar. O narrador é objetivo e a fala das personagens, escassa.",
+      "A forma cíclica e a “modéstia da vida simbólica” descrevem a obra de Graciliano Ramos.",
+      "Alternativa A."
+    ],
+    "trap": "Os sertões e Grande sertão: veredas também se passam no sertão, mas um trata da guerra de Canudos e o outro é narrado por Riobaldo, jagunço de fala exuberante.",
+    "retrieval": [
+      "Que capítulos marcam o ciclo de Vidas secas?",
+      "O que seria a “modéstia da vida simbólica”?"
+    ],
+    "transfer": "Exercício autoral: Por que a estrutura circular combina com o tema da seca?",
+    "criteria": [
+      "Relaciona a volta ao início com a falta de saída.",
+      "Cita a repetição da retirada."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "Vidas secas, de Graciliano Ramos."
+      },
+      {
+        "id": "b",
+        "text": "Macunaíma, de Mário de Andrade."
+      },
+      {
+        "id": "c",
+        "text": "Os sertões, de Euclides da Cunha."
+      },
+      {
+        "id": "d",
+        "text": "Grande sertão: veredas, de Guimarães Rosa."
+      },
+      {
+        "id": "e",
+        "text": "A hora da estrela, de Clarice Lispector."
+      }
+    ],
+    "pages": [
+      5
+    ],
+    "statement": "Sem dúvida, o capital não tem pátria, e é esta uma das suas vantagens universais que o fazem tão ativo e irradiante. Mas o trabalho que ele explora tem mãe, tem pai, tem mulher e filhos, tem língua e costumes, tem música e religião. Tem uma fisionomia humana que dura enquanto pode. E como pode, já que a sua situação de raiz é sempre a de falta e dependência.\n\nNarrar a necessidade é perfazer a forma do ciclo. Entre a consciência narradora, que sustém a história, e a matéria narrável, sertaneja, opera um pensamento desencantado, que figura o cotidiano do pobre em um ritmo pendular: da chuva à seca, da folga à carência, do bem-estar à depressão, voltando sempre do último estado ao primeiro. É a narração, que se quer objetiva, da modéstia dos meios de vida registrada na modéstia da vida simbólica.\n(Alfredo Bosi. Céu, inferno: ensaios de crítica literária e ideológica, 2003. Adaptado.)\n\nO comentário aplica-se com precisão à obra",
+    "statementComplete": true
+  },
+  {
+    "number": 13,
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Novels/Short Stories",
+    "title": "O assunto principal do texto",
+    "concept": "O tema central é o que atravessa todos os parágrafos. Um dado que aparece uma vez é detalhe.",
+    "steps": [
+      "Título: An invigorating reading. O 1º parágrafo apresenta o autor; do 2º ao 4º, fala-se do romance.",
+      "Contar em quantos parágrafos cada assunto aparece.",
+      "Estilo, enredo, narrador e capítulos de Brás Cubas ocupam a maior parte do texto.",
+      "O texto trata, sobretudo, do romance The Posthumous Memoirs of Brás Cubas.",
+      "Alternativa B."
+    ],
+    "trap": "A Academia Brasileira de Letras é citada uma vez, como dado biográfico. Estar no texto não faz dela o assunto.",
+    "retrieval": [
+      "Que parágrafos tratam do romance?",
+      "Que pista o título oferece?"
+    ],
+    "transfer": "Exercício autoral: Um texto conta a infância de uma cientista e dedica três parágrafos à descoberta dela. Qual é o tema?",
+    "criteria": [
+      "Escolhe a descoberta.",
+      "Justifica pela proporção do texto."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "racial conflicts in Rio de Janeiro in 1880s."
+      },
+      {
+        "id": "b",
+        "text": "The Posthumous Memoirs of Brás Cubas novel."
+      },
+      {
+        "id": "c",
+        "text": "urban life in Rio de Janeiro at the end of 19th century."
+      },
+      {
+        "id": "d",
+        "text": "the family background of Machado de Assis and his friends."
+      },
+      {
+        "id": "e",
+        "text": "the importance of Machado de Assis as founder of the Brazilian Academy of Letters."
+      }
+    ],
+    "pages": [
+      6
+    ],
+    "statement": "Leia o texto para responder às questões de 13 a 18.\n\nAn invigorating reading\n\nHis grandparents were slaves. His father painted houses. His immigrant mother washed laundry. For a poor, mixed-race boy born in Brazil in 1839, their son had done well to become an apprentice typesetter in Rio de Janeiro. But a priest taught him Latin, and a literary agent spotted the gifted lad at the Imprensa Nacional, the government press, and soon he was contributing to newspapers, writing plays and poems and starting a literary circle.\n\nBut it was as a novelist that Joaquim Maria Machado de Assis would truly shine. Machado worked as a civil servant and co-founded the Brazilian Academy of Letters; he married happily (although his Portuguese in-laws initially objected to the colour of his skin). Beneath all this outward respectability, his prose was radically ingenious. Ever since “The Posthumous Memoirs of Brás Cubas”, Machado’s fifth novel, appeared in 1881 it has astonished readers with its lordly ironies and scorn for convention. The book’s invigorating style, as much as its backdrop of racial and social injustice, makes it ideal reading for this morbid, insurgent summer.\n\nBrás Cubas, the fictional memoirist, has just died from pneumonia. As a thwarted corpse who failed in almost everything he tried, he wants to set the record straight about his drifting life as an idle, pleasure-seeking dandy in Rio. Beneath his jaunty veneer, Cubas harbours a melancholy pessimism. He sees a freedman lash a slave he has bought — to relieve his own sufferings “by passing them on to someone else”. Yet the novel floats free of the ambient oppression on currents of mischief and urbanity.\n\nSprinkled with epigrams, dreams, gags and asides, the story teases, dances and delights. Across 160 short chapters (“Long chapters suit long-winded readers”), Machado mocks every rule of the 19th-century novel. A chapter of dialogue is written entirely in punctuation (“!…?…!”). In another, the narrator acknowledges (in a new translation by Margaret Jull Costa and Robin Patterson), “I have just written an utterly pointless chapter”. Dave Eggers, an American author, recently called this “one of the wittiest, most playful, and therefore most alive and ageless books ever written”.\n(www.economist.com, 15.08.2020. Adaptado.)\n\nThe text is mainly about",
+    "statementComplete": true
+  },
+  {
+    "number": 14,
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Novels/Short Stories",
+    "title": "O começo da carreira",
+    "concept": "“Soon he was contributing… writing… and starting” mostra ações em série: é ali que a carreira literária começa.",
+    "steps": [
+      "O parágrafo menciona aprendizado de tipógrafo, aulas de latim e emprego na Imprensa Nacional.",
+      "Separar o que é ofício do que é escrita.",
+      "“Soon he was contributing to newspapers, writing plays and poems and starting a literary circle.”",
+      "A carreira literária começou com colaborações em jornais, poemas e peças.",
+      "Alternativa D."
+    ],
+    "trap": "Typesetter é tipógrafo: quem compõe a página, não quem escreve o texto. O latim ajudou, mas não é a carreira.",
+    "retrieval": [
+      "O que é um apprentice typesetter?",
+      "Que palavra indica que tudo ocorreu em pouco tempo?"
+    ],
+    "transfer": "Exercício autoral: Traduza: “Soon she was writing reviews and editing a magazine.”",
+    "criteria": [
+      "Usa “logo”.",
+      "Mantém as duas ações em andamento."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "working at the government press."
+      },
+      {
+        "id": "b",
+        "text": "because a priest taught him Latin."
+      },
+      {
+        "id": "c",
+        "text": "working as an apprentice typesetter."
+      },
+      {
+        "id": "d",
+        "text": "contributing to newspapers, writing poems and plays."
+      },
+      {
+        "id": "e",
+        "text": "with the help of his parents."
+      }
+    ],
+    "pages": [
+      6
+    ],
+    "statement": "Leia o texto para responder às questões de 13 a 18.\n\nAn invigorating reading\n\nHis grandparents were slaves. His father painted houses. His immigrant mother washed laundry. For a poor, mixed-race boy born in Brazil in 1839, their son had done well to become an apprentice typesetter in Rio de Janeiro. But a priest taught him Latin, and a literary agent spotted the gifted lad at the Imprensa Nacional, the government press, and soon he was contributing to newspapers, writing plays and poems and starting a literary circle.\n\nBut it was as a novelist that Joaquim Maria Machado de Assis would truly shine. Machado worked as a civil servant and co-founded the Brazilian Academy of Letters; he married happily (although his Portuguese in-laws initially objected to the colour of his skin). Beneath all this outward respectability, his prose was radically ingenious. Ever since “The Posthumous Memoirs of Brás Cubas”, Machado’s fifth novel, appeared in 1881 it has astonished readers with its lordly ironies and scorn for convention. The book’s invigorating style, as much as its backdrop of racial and social injustice, makes it ideal reading for this morbid, insurgent summer.\n\nBrás Cubas, the fictional memoirist, has just died from pneumonia. As a thwarted corpse who failed in almost everything he tried, he wants to set the record straight about his drifting life as an idle, pleasure-seeking dandy in Rio. Beneath his jaunty veneer, Cubas harbours a melancholy pessimism. He sees a freedman lash a slave he has bought — to relieve his own sufferings “by passing them on to someone else”. Yet the novel floats free of the ambient oppression on currents of mischief and urbanity.\n\nSprinkled with epigrams, dreams, gags and asides, the story teases, dances and delights. Across 160 short chapters (“Long chapters suit long-winded readers”), Machado mocks every rule of the 19th-century novel. A chapter of dialogue is written entirely in punctuation (“!…?…!”). In another, the narrator acknowledges (in a new translation by Margaret Jull Costa and Robin Patterson), “I have just written an utterly pointless chapter”. Dave Eggers, an American author, recently called this “one of the wittiest, most playful, and therefore most alive and ageless books ever written”.\n(www.economist.com, 15.08.2020. Adaptado.)\n\nAccording to the first paragraph, Machado de Assis started his literary career",
+    "statementComplete": true
+  },
+  {
+    "number": 15,
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Novels/Short Stories",
+    "title": "Um estilo revigorante",
+    "concept": "“Makes it ideal reading” é uma recomendação; o sujeito da frase diz o motivo.",
+    "steps": [
+      "“The book’s invigorating style, as much as its backdrop of racial and social injustice, makes it ideal reading.”",
+      "Ligar o motivo (style) à avaliação (ideal reading).",
+      "Invigorating = estimulante, que dá ânimo. Ideal reading = leitura indicada.",
+      "Leitura recomendada por seu estilo estimulante.",
+      "Alternativa A."
+    ],
+    "trap": "A injustiça social é o pano de fundo (backdrop), não a tese de um manifesto. E “scorn for convention” desmente “conventional novel”.",
+    "retrieval": [
+      "O que “scorn for convention” quer dizer?",
+      "Que sinônimo de invigorating aparece na alternativa?"
+    ],
+    "transfer": "Exercício autoral: Em “Its gentle humour makes it a perfect gift”, qual é o motivo da recomendação?",
+    "criteria": [
+      "Indica o humor delicado.",
+      "Reconhece a relação de causa."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "recommended reading due to its stimulating style."
+      },
+      {
+        "id": "b",
+        "text": "respectable and conventional novel, although it has surprised readers."
+      },
+      {
+        "id": "c",
+        "text": "manifesto against racism and social injustice."
+      },
+      {
+        "id": "d",
+        "text": "lordly novel no matter how unconventional it may seem."
+      },
+      {
+        "id": "e",
+        "text": "difficult book to understand because it is too radical."
+      }
+    ],
+    "pages": [
+      6
+    ],
+    "statement": "Leia o texto para responder às questões de 13 a 18.\n\nAn invigorating reading\n\nHis grandparents were slaves. His father painted houses. His immigrant mother washed laundry. For a poor, mixed-race boy born in Brazil in 1839, their son had done well to become an apprentice typesetter in Rio de Janeiro. But a priest taught him Latin, and a literary agent spotted the gifted lad at the Imprensa Nacional, the government press, and soon he was contributing to newspapers, writing plays and poems and starting a literary circle.\n\nBut it was as a novelist that Joaquim Maria Machado de Assis would truly shine. Machado worked as a civil servant and co-founded the Brazilian Academy of Letters; he married happily (although his Portuguese in-laws initially objected to the colour of his skin). Beneath all this outward respectability, his prose was radically ingenious. Ever since “The Posthumous Memoirs of Brás Cubas”, Machado’s fifth novel, appeared in 1881 it has astonished readers with its lordly ironies and scorn for convention. The book’s invigorating style, as much as its backdrop of racial and social injustice, makes it ideal reading for this morbid, insurgent summer.\n\nBrás Cubas, the fictional memoirist, has just died from pneumonia. As a thwarted corpse who failed in almost everything he tried, he wants to set the record straight about his drifting life as an idle, pleasure-seeking dandy in Rio. Beneath his jaunty veneer, Cubas harbours a melancholy pessimism. He sees a freedman lash a slave he has bought — to relieve his own sufferings “by passing them on to someone else”. Yet the novel floats free of the ambient oppression on currents of mischief and urbanity.\n\nSprinkled with epigrams, dreams, gags and asides, the story teases, dances and delights. Across 160 short chapters (“Long chapters suit long-winded readers”), Machado mocks every rule of the 19th-century novel. A chapter of dialogue is written entirely in punctuation (“!…?…!”). In another, the narrator acknowledges (in a new translation by Margaret Jull Costa and Robin Patterson), “I have just written an utterly pointless chapter”. Dave Eggers, an American author, recently called this “one of the wittiest, most playful, and therefore most alive and ageless books ever written”.\n(www.economist.com, 15.08.2020. Adaptado.)\n\nThe second paragraph states that “The Posthumous Memoirs of Brás Cubas” is a",
+    "statementComplete": true
+  },
+  {
+    "number": 16,
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Taxonomy and Terminology",
+    "title": "O conector “yet”",
+    "concept": "“Yet” no início da frase liga ideias opostas: equivale a “no entanto”.",
+    "steps": [
+      "Antes: um liberto açoita o escravizado que comprou. Depois: o romance “floats free of the ambient oppression”.",
+      "Comparar o tom das duas frases.",
+      "A primeira é sombria; a segunda fala de leveza e travessura (mischief).",
+      "“Yet” marca a oposição entre a opressão narrada e a leveza da narrativa: contraste.",
+      "Alternativa C."
+    ],
+    "trap": "“Yet” também pode significar “ainda” (not yet). No começo da frase, seguido de sujeito e verbo, é adversativo.",
+    "retrieval": [
+      "Que palavra poderia substituir “yet” no trecho?",
+      "Que ideias se opõem?"
+    ],
+    "transfer": "Exercício autoral: Complete: “The task was hard, ___ she finished it early.”",
+    "criteria": [
+      "Usa yet ou but.",
+      "Explica a oposição."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "decorrência."
+      },
+      {
+        "id": "b",
+        "text": "acréscimo."
+      },
+      {
+        "id": "c",
+        "text": "contraste."
+      },
+      {
+        "id": "d",
+        "text": "alternância."
+      },
+      {
+        "id": "e",
+        "text": "exemplificação."
+      }
+    ],
+    "pages": [
+      6
+    ],
+    "statement": "Leia o texto para responder às questões de 13 a 18.\n\nAn invigorating reading\n\nHis grandparents were slaves. His father painted houses. His immigrant mother washed laundry. For a poor, mixed-race boy born in Brazil in 1839, their son had done well to become an apprentice typesetter in Rio de Janeiro. But a priest taught him Latin, and a literary agent spotted the gifted lad at the Imprensa Nacional, the government press, and soon he was contributing to newspapers, writing plays and poems and starting a literary circle.\n\nBut it was as a novelist that Joaquim Maria Machado de Assis would truly shine. Machado worked as a civil servant and co-founded the Brazilian Academy of Letters; he married happily (although his Portuguese in-laws initially objected to the colour of his skin). Beneath all this outward respectability, his prose was radically ingenious. Ever since “The Posthumous Memoirs of Brás Cubas”, Machado’s fifth novel, appeared in 1881 it has astonished readers with its lordly ironies and scorn for convention. The book’s invigorating style, as much as its backdrop of racial and social injustice, makes it ideal reading for this morbid, insurgent summer.\n\nBrás Cubas, the fictional memoirist, has just died from pneumonia. As a thwarted corpse who failed in almost everything he tried, he wants to set the record straight about his drifting life as an idle, pleasure-seeking dandy in Rio. Beneath his jaunty veneer, Cubas harbours a melancholy pessimism. He sees a freedman lash a slave he has bought — to relieve his own sufferings “by passing them on to someone else”. Yet the novel floats free of the ambient oppression on currents of mischief and urbanity.\n\nSprinkled with epigrams, dreams, gags and asides, the story teases, dances and delights. Across 160 short chapters (“Long chapters suit long-winded readers”), Machado mocks every rule of the 19th-century novel. A chapter of dialogue is written entirely in punctuation (“!…?…!”). In another, the narrator acknowledges (in a new translation by Margaret Jull Costa and Robin Patterson), “I have just written an utterly pointless chapter”. Dave Eggers, an American author, recently called this “one of the wittiest, most playful, and therefore most alive and ageless books ever written”.\n(www.economist.com, 15.08.2020. Adaptado.)\n\nNo trecho do terceiro parágrafo “[Yet] the novel floats free of the ambient oppression on currents of mischief and urbanity”, o termo sublinhado expressa\n\n(No original, o termo entre colchetes está sublinhado.)",
+    "statementComplete": true
+  },
+  {
+    "number": 17,
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Novels/Short Stories",
+    "title": "Zombar das regras do romance",
+    "concept": "To mock é zombar. O exemplo precisa mostrar uma regra sendo quebrada.",
+    "steps": [
+      "A frase diz que Machado zomba de todas as regras do romance do século XIX.",
+      "Procurar algo que um romance da época não faria.",
+      "Um diálogo escrito só com sinais de pontuação deixa a conversa sem palavras.",
+      "“A chapter of dialogue is written entirely in punctuation” é o exemplo concreto da zombaria.",
+      "Alternativa E."
+    ],
+    "trap": "Capítulos curtos são incomuns, mas o texto os apresenta como dado de estrutura. A quebra evidente é o diálogo sem fala.",
+    "retrieval": [
+      "O que significa mocks?",
+      "Que outro exemplo de zombaria aparece no parágrafo?"
+    ],
+    "transfer": "Exercício autoral: Cite outra quebra de regra que caberia em “mocks every rule”.",
+    "criteria": [
+      "Propõe uma ruptura formal.",
+      "Explica que regra foi quebrada."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "“Across 160 short chapters”."
+      },
+      {
+        "id": "b",
+        "text": "“in a new translation by Margaret Jull Costa and Robin Patterson”."
+      },
+      {
+        "id": "c",
+        "text": "“the story teases, dances and delights”."
+      },
+      {
+        "id": "d",
+        "text": "“one of the wittiest, most playful, and therefore most alive and ageless books ever written”."
+      },
+      {
+        "id": "e",
+        "text": "“A chapter of dialogue is written entirely in punctuation”."
+      }
+    ],
+    "pages": [
+      7
+    ],
+    "statement": "Leia o texto para responder às questões de 13 a 18.\n\nAn invigorating reading\n\nHis grandparents were slaves. His father painted houses. His immigrant mother washed laundry. For a poor, mixed-race boy born in Brazil in 1839, their son had done well to become an apprentice typesetter in Rio de Janeiro. But a priest taught him Latin, and a literary agent spotted the gifted lad at the Imprensa Nacional, the government press, and soon he was contributing to newspapers, writing plays and poems and starting a literary circle.\n\nBut it was as a novelist that Joaquim Maria Machado de Assis would truly shine. Machado worked as a civil servant and co-founded the Brazilian Academy of Letters; he married happily (although his Portuguese in-laws initially objected to the colour of his skin). Beneath all this outward respectability, his prose was radically ingenious. Ever since “The Posthumous Memoirs of Brás Cubas”, Machado’s fifth novel, appeared in 1881 it has astonished readers with its lordly ironies and scorn for convention. The book’s invigorating style, as much as its backdrop of racial and social injustice, makes it ideal reading for this morbid, insurgent summer.\n\nBrás Cubas, the fictional memoirist, has just died from pneumonia. As a thwarted corpse who failed in almost everything he tried, he wants to set the record straight about his drifting life as an idle, pleasure-seeking dandy in Rio. Beneath his jaunty veneer, Cubas harbours a melancholy pessimism. He sees a freedman lash a slave he has bought — to relieve his own sufferings “by passing them on to someone else”. Yet the novel floats free of the ambient oppression on currents of mischief and urbanity.\n\nSprinkled with epigrams, dreams, gags and asides, the story teases, dances and delights. Across 160 short chapters (“Long chapters suit long-winded readers”), Machado mocks every rule of the 19th-century novel. A chapter of dialogue is written entirely in punctuation (“!…?…!”). In another, the narrator acknowledges (in a new translation by Margaret Jull Costa and Robin Patterson), “I have just written an utterly pointless chapter”. Dave Eggers, an American author, recently called this “one of the wittiest, most playful, and therefore most alive and ageless books ever written”.\n(www.economist.com, 15.08.2020. Adaptado.)\n\nO trecho do quarto parágrafo que exemplifica a frase “Machado mocks every rule of the 19th-century novel” é",
+    "statementComplete": true
+  },
+  {
+    "number": 18,
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Novels/Short Stories",
+    "title": "Quem é o narrador",
+    "concept": "Autor é quem escreve o livro; narrador é a voz que conta a história dentro dele.",
+    "steps": [
+      "“In another, the narrator acknowledges: I have just written an utterly pointless chapter.”",
+      "Buscar no texto quem conta a história.",
+      "O 3º parágrafo apresenta “Brás Cubas, the fictional memoirist”: ele escreve as memórias.",
+      "“The narrator” refere-se a Brás Cubas.",
+      "Alternativa B."
+    ],
+    "trap": "Machado é o autor. Confundir os dois faz atribuir a ele a futilidade do defunto autor.",
+    "retrieval": [
+      "Que expressão do 3º parágrafo identifica o narrador?",
+      "Quem são Margaret Jull Costa e Robin Patterson?"
+    ],
+    "transfer": "Exercício autoral: Em Dom Casmurro, quem é o autor e quem é o narrador?",
+    "criteria": [
+      "Autor: Machado de Assis.",
+      "Narrador: Bento Santiago."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "Machado de Assis."
+      },
+      {
+        "id": "b",
+        "text": "Brás Cubas."
+      },
+      {
+        "id": "c",
+        "text": "the author of the text published by The Economist."
+      },
+      {
+        "id": "d",
+        "text": "Margaret Jull Costa."
+      },
+      {
+        "id": "e",
+        "text": "Dave Eggers."
+      }
+    ],
+    "pages": [
+      7
+    ],
+    "statement": "Leia o texto para responder às questões de 13 a 18.\n\nAn invigorating reading\n\nHis grandparents were slaves. His father painted houses. His immigrant mother washed laundry. For a poor, mixed-race boy born in Brazil in 1839, their son had done well to become an apprentice typesetter in Rio de Janeiro. But a priest taught him Latin, and a literary agent spotted the gifted lad at the Imprensa Nacional, the government press, and soon he was contributing to newspapers, writing plays and poems and starting a literary circle.\n\nBut it was as a novelist that Joaquim Maria Machado de Assis would truly shine. Machado worked as a civil servant and co-founded the Brazilian Academy of Letters; he married happily (although his Portuguese in-laws initially objected to the colour of his skin). Beneath all this outward respectability, his prose was radically ingenious. Ever since “The Posthumous Memoirs of Brás Cubas”, Machado’s fifth novel, appeared in 1881 it has astonished readers with its lordly ironies and scorn for convention. The book’s invigorating style, as much as its backdrop of racial and social injustice, makes it ideal reading for this morbid, insurgent summer.\n\nBrás Cubas, the fictional memoirist, has just died from pneumonia. As a thwarted corpse who failed in almost everything he tried, he wants to set the record straight about his drifting life as an idle, pleasure-seeking dandy in Rio. Beneath his jaunty veneer, Cubas harbours a melancholy pessimism. He sees a freedman lash a slave he has bought — to relieve his own sufferings “by passing them on to someone else”. Yet the novel floats free of the ambient oppression on currents of mischief and urbanity.\n\nSprinkled with epigrams, dreams, gags and asides, the story teases, dances and delights. Across 160 short chapters (“Long chapters suit long-winded readers”), Machado mocks every rule of the 19th-century novel. A chapter of dialogue is written entirely in punctuation (“!…?…!”). In another, the narrator acknowledges (in a new translation by Margaret Jull Costa and Robin Patterson), “I have just written an utterly pointless chapter”. Dave Eggers, an American author, recently called this “one of the wittiest, most playful, and therefore most alive and ageless books ever written”.\n(www.economist.com, 15.08.2020. Adaptado.)\n\nNo trecho do quarto parágrafo “In another, [the narrator] acknowledges”, o termo sublinhado refere-se a\n\n(No original, o termo entre colchetes está sublinhado.)",
+    "statementComplete": true
+  },
+  {
+    "number": 19,
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Taxonomy and Terminology",
+    "title": "As máquinas mandam em quem?",
+    "concept": "O humor de tira costuma vir da contradição entre o que a personagem diz e o que ela faz em seguida.",
+    "steps": [
+      "O menino acha assustadora a ideia de máquinas controlarem humanos. No último quadro, corre porque a TV vai começar.",
+      "Comparar a crítica dele com a própria atitude.",
+      "Ele ri da história e, no mesmo instante, larga tudo para obedecer ao horário do programa.",
+      "A graça está em ele já ser controlado por uma máquina, a televisão, sem notar.",
+      "Alternativa B."
+    ],
+    "trap": "Ele pergunta as horas, mas nada indica relógio parado. O “What time is it??” mostra a pressa pela TV.",
+    "retrieval": [
+      "O que o menino diz sobre as máquinas?",
+      "O que o desmente?"
+    ],
+    "transfer": "Exercício autoral: Alguém publica no celular, às 3h, um texto contra o vício em celular. Que semelhança há com a tira?",
+    "criteria": [
+      "Aponta a contradição entre fala e ato.",
+      "Reconhece a ironia."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "o menino estar com o relógio parado."
+      },
+      {
+        "id": "b",
+        "text": "o menino ser controlado por uma máquina."
+      },
+      {
+        "id": "c",
+        "text": "as máquinas ajudarem humanos no trabalho e no lazer."
+      },
+      {
+        "id": "d",
+        "text": "o tigre considerar inverossímil a história de ficção científica."
+      },
+      {
+        "id": "e",
+        "text": "o tigre ter ficado com medo das máquinas."
+      }
+    ],
+    "pages": [
+      7
+    ],
+    "statement": "Leia a tira.\n\n[Tira em quatro quadros com um menino e seu tigre. 1º: o menino, lendo, diz: “I just read this great science fiction story.” 2º: “It’s about how machines take control of humans and turn them into zombie slaves!” 3º: o tigre comenta: “So instead of us controlling machines, they control us? Pretty scary idea.” 4º: o menino sai correndo: “I’ll say. Hey! What time is it?? My TV show is on!”]\n(http://calvinandhobbesagain.files.wordpress.com. Adaptado.)\n\nO humor da tira decorre do fato de",
+    "statementComplete": true
+  },
+  {
+    "number": 20,
+    "topicId": "ing_01",
+    "subject": "Inglês",
+    "chapter": "Text Comprehension: Taxonomy and Terminology",
+    "title": "O falso cognato “actually”",
+    "concept": "“Actually” significa “de fato, na verdade”. Atualmente, em inglês, é currently ou nowadays.",
+    "steps": [
+      "O menino quer saber quanto foi para despesas e quanto “actually went to the poor”.",
+      "Testar as opções no lugar da palavra.",
+      "“How much really went to the poor”: quanto realmente chegou aos pobres.",
+      "“Really” mantém o sentido.",
+      "Alternativa A."
+    ],
+    "trap": "“Lately” (ultimamente) atrai quem traduz actually por atualmente.",
+    "retrieval": [
+      "Como se diz “atualmente” em inglês?",
+      "Por que a pergunta do menino é engraçada?"
+    ],
+    "transfer": "Exercício autoral: Traduza: “I thought it was free; actually, it costs ten dollars.”",
+    "criteria": [
+      "Usa “na verdade”.",
+      "Evita “atualmente”."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "really."
+      },
+      {
+        "id": "b",
+        "text": "rapidly."
+      },
+      {
+        "id": "c",
+        "text": "lately."
+      },
+      {
+        "id": "d",
+        "text": "usually."
+      },
+      {
+        "id": "e",
+        "text": "incredibly."
+      }
+    ],
+    "pages": [
+      7
+    ],
+    "statement": "Leia o quadrinho.\n\n[Um pai lê o livro “Robin Hood” para o filho, que está na cama. O menino pergunta: “How much of Robin Hood’s money went to operating expenses and overhead and how much actually went to the poor?”]\n(www.glasbergen.com)\n\nAccording to the context, the word “actually” can be replaced, without meaning change, by",
+    "statementComplete": true
+  },
+  {
+    "number": 21,
+    "topicId": "his_idade_antiga",
+    "subject": "História",
+    "chapter": "Introdução à História e Primeiras Civilizações",
+    "title": "Neandertais, genes e cavernas",
+    "concept": "O estudo da evolução humana cruza fontes: DNA antigo, fósseis e vestígios arqueológicos. Uma área confirma ou corrige a outra.",
+    "steps": [
+      "O 1º parágrafo traz dados genéticos (genoma de 2010); o 2º, evidências arqueológicas em cavernas e fósseis.",
+      "Ver o que une os dois parágrafos.",
+      "Genética e arqueologia apontam para a mesma conclusão: as espécies conviveram e se reproduziram.",
+      "O texto destaca a articulação de áreas científicas na explicação da origem e da movimentação dos grupos humanos.",
+      "Alternativa A."
+    ],
+    "trap": "O texto cita traços vantajosos e desvantajosos; “apenas problemas” contraria isso. E a reprodução entre espécies nega o “isolamento rigoroso”.",
+    "retrieval": [
+      "Que evidências são genéticas e quais são arqueológicas?",
+      "Por que africanos sem outra ascendência não têm DNA neandertal?"
+    ],
+    "transfer": "Exercício autoral: Um documento e uma escavação apontam a mesma data para uma cidade. Por que isso fortalece a conclusão?",
+    "criteria": [
+      "Cita o cruzamento de fontes independentes.",
+      "Relaciona à confiabilidade."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "articulação de conhecimentos obtidos por meio de pesquisas científicas de áreas diferentes, na busca de explicações sobre as origens, a movimentação e a evolução dos ancestrais dos humanos."
+      },
+      {
+        "id": "b",
+        "text": "combinação de exemplares de diferentes espécies como a origem apenas de problemas e desajustes genéticos, posteriormente transmitidos às novas gerações."
+      },
+      {
+        "id": "c",
+        "text": "percepção da complexidade dos contatos entre os antepassados dos seres humanos e do isolamento rigoroso que havia entre os representantes das diferentes espécies."
+      },
+      {
+        "id": "d",
+        "text": "hipótese mais provável de origem dos ancestrais humanos na África e a posterior circulação e transferência das várias espécies para os demais continentes."
+      },
+      {
+        "id": "e",
+        "text": "limitação do conhecimento acerca das origens dos seres humanos, que continuam a ser objeto de especulação filosófica destituída de bases documentais."
+      }
+    ],
+    "pages": [
+      8
+    ],
+    "statement": "De 400 mil a 40 mil anos atrás, pequenos grupos de neandertais se distribuíram por uma região que hoje abrange a Europa, o oeste da Ásia e o Oriente Médio. Desde o sequenciamento do genoma neandertal em 2010, os dados genéticos sugerem com frequência que, em algumas das ocasiões em que se encontraram, H. sapiens e neandertais se reproduziram e deixaram descendentes férteis. Por essa razão, populações humanas atuais sem ancestralidade exclusivamente africana abrigam em seu genoma trechos de DNA neandertal — não há evidências de que neandertais tenham vivido na África. Os especialistas defendem que essa pequena contribuição [dos neandertais] tenha influenciado certas características dos seres humanos modernos. Vários estudos já associaram genes neandertais a traços mais vantajosos, como um sistema imune mais robusto [...], ou desvantajosos, como maior risco de desenvolver doenças como diabetes ou depressão. [...]\n\nA ideia de que H. sapiens tenham convivido com neandertais não é nova. Antes dos estudos de DNA antigo, já existiam evidências arqueológicas dessa coexistência no Oriente Médio e na Europa. Cavernas em Israel e na Jordânia guardam resquícios de ocupação em sequência das duas espécies. Além disso, alguns fosseis [...] apresentavam traços mistos de H. sapiens e neandertal.\n(Ricardo Zorzetto. “Laços de família”. In: Pesquisa Fapesp, maio de 2021.)\n\nO texto apresenta resultados recentes de pesquisas sobre a evolução humana e destaca, entre outros aspectos, a",
+    "statementComplete": true
+  },
+  {
+    "number": 22,
+    "topicId": "his_brasil_colonia",
+    "subject": "História",
+    "chapter": "A Mineração no Brasil Colonial",
+    "title": "Livres e inúteis",
+    "concept": "Entre senhores e escravizados havia homens livres pobres. A sociedade colonial usava seu trabalho e, ao mesmo tempo, os chamava de vadios.",
+    "steps": [
+      "O indivíduo era “homem livre numa sociedade escravista”, usado “de modo intermitente mas regular” e tido por inútil.",
+      "Reunir as contradições do trecho.",
+      "Tinha utilidade real, mas levava o rótulo de vadio; era livre, mas esmagado; existia, mas “era como se não existisse”.",
+      "Posição ambígua que mostra os mecanismos de exclusão: a pecha de inutilidade justificava a escravidão.",
+      "Alternativa A."
+    ],
+    "trap": "“Setor improdutivo” repete o preconceito que a autora desmonta: ela afirma que a utilidade era “real e empiricamente detectável”.",
+    "retrieval": [
+      "Em que sentido o homem livre pobre era ambíguo?",
+      "Como o rótulo de vadio ajudava o sistema escravista?"
+    ],
+    "transfer": "Exercício autoral: Que rótulos atuais fazem papel parecido com “vadio”?",
+    "criteria": [
+      "Dá um exemplo coerente.",
+      "Explica como o rótulo exclui."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "uma camada marcada pela ambiguidade e que revelava os mecanismos de exclusão sociopolíticos do período."
+      },
+      {
+        "id": "b",
+        "text": "uma classe potencialmente rebelde, que recorria a ações clandestinas e ilegais para subverter a ordem social."
+      },
+      {
+        "id": "c",
+        "text": "um setor improdutivo da economia local, que gerava gastos para os governantes, mas sem produzir ganhos e rendimentos."
+      },
+      {
+        "id": "d",
+        "text": "um grupo à margem da sociedade, que conseguia escapar dos tributos e dos rigores do trabalho."
+      },
+      {
+        "id": "e",
+        "text": "um segmento de técnicos e profissionais liberais, que era socialmente desprezado, mas fundamental na exploração de ouro."
+      }
+    ],
+    "pages": [
+      8
+    ],
+    "statement": "A liberdade pouco valia para o indivíduo pobre que o mundo da produção e os aparelhos de poder esmagavam sem trégua, e no entanto ele era homem livre numa sociedade escravista. Aproveitado de modo intermitente mas regular pelo Estado e pelos homens bons, a sua utilidade real e empiricamente detectável era revestida por um ônus que o deixava sem razão de ser. A formulação dessa inutilidade justificava o sistema escravista, e o atributo da vadiagem passava a englobar toda uma camada social, desclassificando-a: no meio fluido dos homens livres pobres, todos passavam a ser vadios para a óptica dominante. Vadios e inúteis, era como se não existissem, como se o país não tivesse povo — pois, cativo, o escravo não era cidadão. E assim, inexistindo ou sendo identificado à animalidade, o homem livre pobre permaneceu esquecido através do século.\n(Laura de Mello e Souza. Desclassificados do ouro: a pobreza mineira no século XVIII, 2015. Adaptado.)\n\nAo tratar dos “desclassificados” na sociedade das Minas Gerais do século XVIII, o texto caracteriza-os como",
+    "statementComplete": true
+  },
+  {
+    "number": 23,
+    "topicId": "his_brasil_colonia",
+    "subject": "História",
+    "chapter": "A Interiorização da Colonização",
+    "title": "Monumentos em disputa",
+    "concept": "Monumento não é o passado: é uma escolha posterior sobre o que lembrar. Ressignificar é discutir essa escolha.",
+    "steps": [
+      "Manifestantes puseram caveiras diante de estátuas de bandeirantes, que escravizaram e mataram indígenas e negros.",
+      "Perguntar o que o gesto quer mudar na leitura das estátuas.",
+      "A caveira lembra as vítimas ausentes da homenagem e contesta a imagem de herói.",
+      "É análise crítica e revisão da memória histórica.",
+      "Alternativa C."
+    ],
+    "trap": "Celebrar mitos e heróis é o que as estátuas fazem; o protesto faz o oposto.",
+    "retrieval": [
+      "Que memória as estátuas constroem?",
+      "O que a caveira acrescenta a essa memória?"
+    ],
+    "transfer": "Exercício autoral: Uma prefeitura põe, ao lado de uma estátua, uma placa sobre as vítimas do homenageado. O que ela faz com a memória?",
+    "criteria": [
+      "Identifica a revisão crítica.",
+      "Distingue revisar de apagar."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "é uma transferência para a história e a historiografia da prática de cancelamento de pessoas nas redes sociais."
+      },
+      {
+        "id": "b",
+        "text": "entende a função da história como celebração dos mitos e heróis do passado."
+      },
+      {
+        "id": "c",
+        "text": "representa uma análise crítica e um esforço de revisão da memória histórica."
+      },
+      {
+        "id": "d",
+        "text": "demonstra uma percepção otimista e ufanista da identidade e do passado brasileiros."
+      },
+      {
+        "id": "e",
+        "text": "mostra clara descrença na história e a valorização do trabalho de artistas consagrados."
+      }
+    ],
+    "pages": [
+      9
+    ],
+    "statement": "Estátuas famosas da cidade de São Paulo como a do bandeirante Borba Gato, em Santo Amaro, na Zona Sul, e a de Bartolomeu Bueno da Silva, no Parque Trianon, na Avenida Paulista, ganharam um “adereço macabro” nas últimas semanas.\n\nCom o objetivo de ressignificar a história das figuras que elas representam, um grupo de manifestantes colocou caveiras em frente a essas estátuas e as fotografou. As fotos viralizaram nas redes sociais.\n\nBandeirantes como Borba Gato desbravaram territórios no interior do país e capturaram e escravizaram indígenas e negros. Isso quando não os matavam em confrontos que acabaram por dizimar etnias, segundo historiadores.\n(Bárbara Muniz Vieira. “Crânios são colocados ao lado de monumentos de bandeirantes para ressignificar história de SP”. g1.globo.com, 27.10.2020. Adaptado.)\n\nDo ponto de vista histórico, a proposta de “ressignificar monumentos”, realizada pelo grupo,",
+    "statementComplete": true
+  },
+  {
+    "number": 24,
+    "topicId": "his_brasil_imperio",
+    "subject": "História",
+    "chapter": "Brasil Império: Segundo Reinado (1840-1889)",
+    "title": "A imprensa no Segundo Reinado",
+    "concept": "No reinado de D. Pedro II houve ampla liberdade de imprensa. Os jornais eram controlados por elites brancas, mas existiu também uma imprensa negra.",
+    "steps": [
+      "Pede-se a característica dos periódicos entre 1840 e 1889.",
+      "Testar cada alternativa com o que se sabe da época.",
+      "Havia jornais de oposição e republicanos, publicados em várias províncias. Desde 1833 (O Homem de Cor) circulavam folhas escritas por negros e voltadas aos negros.",
+      "Predomínio dos setores brancos, com alguns jornais negros.",
+      "Alternativa E."
+    ],
+    "trap": "Associar Império a censura rígida é engano: caricaturas do próprio imperador circulavam livremente.",
+    "retrieval": [
+      "Cite um jornal da imprensa negra do século XIX.",
+      "Por que não vale dizer que a Coroa controlava estritamente os jornais?"
+    ],
+    "transfer": "Exercício autoral: Por que a existência de uma imprensa negra importa para a história da abolição?",
+    "criteria": [
+      "Mostra os negros como autores do debate público.",
+      "Contesta a ideia de abolição como dádiva."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "voltados à cobertura de questões e debates religiosos, uma vez que a maior parte da imprensa mantinha vínculo direto com a Igreja."
+      },
+      {
+        "id": "b",
+        "text": "editados no Rio de Janeiro e distribuídos, por meio fluvial ou marítimo, apenas para as capitais provinciais do país."
+      },
+      {
+        "id": "c",
+        "text": "provenientes de Portugal e se valiam da identidade linguística e de um público que já se habituara a eles desde os tempos da colônia."
+      },
+      {
+        "id": "d",
+        "text": "controlados estritamente pela Coroa, que censurava as publicações e impedia a divulgação de notícias contrárias ao regime ou ao imperador."
+      },
+      {
+        "id": "e",
+        "text": "publicados sobretudo pelos setores brancos hegemônicos, com a presença de alguns jornais escritos por negros e dedicados aos negros."
+      }
+    ],
+    "pages": [
+      9
+    ],
+    "statement": "Os periódicos que circulavam no Brasil durante o Segundo Reinado (1840-1889) eram",
+    "statementComplete": true
+  },
+  {
+    "number": 25,
+    "topicId": "his_imperialismo_guerras",
+    "subject": "História",
+    "chapter": "Segunda Guerra Mundial (1939-1945)",
+    "title": "1812, 1939, 1941",
+    "concept": "O pacto germano-soviético de 1939 durou até junho de 1941, quando a Alemanha invadiu a URSS. A propaganda soviética lembrou a derrota de Napoleão na Rússia.",
+    "steps": [
+      "O cartaz traz a silhueta de Napoleão espetada por um forcado marcado “1812” e, à frente, Hitler sendo atingido. A charge mostra Hitler e Stalin trocando flores em 1939 e, depois, com punhais.",
+      "Identificar a comparação de cada imagem no tempo.",
+      "Cartaz: Napoleão em 1812, Hitler em 1941. Charge: o pacto de 1939 e a guerra posterior.",
+      "Ambas comparam épocas; a segunda ironiza a passagem do pacto à guerra.",
+      "Alternativa D."
+    ],
+    "trap": "O cartaz é de 1941: a derrota alemã era promessa, não fato. E a charge mostra o fim da amizade, não um pedido de apoio.",
+    "retrieval": [
+      "O que aconteceu em 1812?",
+      "O que previa o pacto de 1939?"
+    ],
+    "transfer": "Exercício autoral: Por que um governo em guerra recorre a uma vitória antiga em sua propaganda?",
+    "criteria": [
+      "Cita a confiança que a lembrança gera.",
+      "Relaciona os dois invasores."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "assumem percepções críticas do nazismo, sendo que a primeira mostra a derrota das tropas alemãs que invadiram a União Soviética e a segunda destaca o esforço de Hitler para convencer Stalin a apoiar a Alemanha na Segunda Guerra Mundial."
+      },
+      {
+        "id": "b",
+        "text": "associam o nazismo ao comunismo, sendo que a primeira compara o avanço russo contra as tropas napoleônicas ao avanço alemão na Segunda Guerra Mundial e a segunda destaca a amizade pessoal entre os líderes políticos da Alemanha e da União Soviética."
+      },
+      {
+        "id": "c",
+        "text": "expõem a semelhança entre as guerras mundiais, sendo que a primeira demonstra o pacto germano-soviético na Primeira Guerra Mundial e a segunda destaca a retomada da aliança estratégica entre os países na Segunda Guerra Mundial."
+      },
+      {
+        "id": "d",
+        "text": "estabelecem diálogos entre temporalidades, sendo que a primeira compara o avanço militar alemão sobre a União Soviética com a tentativa napoleônica de ocupar a Rússia e a segunda ironiza a passagem do pacto germano-soviético para a condição de guerra."
+      },
+      {
+        "id": "e",
+        "text": "exploram o conceito de totalitarismo, sendo que a primeira destaca os aspectos bélicos do poder absoluto de Alemanha e União Soviética e a segunda ressalta as ações diplomáticas e o controle do aparato repressivo pelos regimes nazista e comunista."
+      }
+    ],
+    "pages": [
+      9
+    ],
+    "statement": "Observe as imagens. A primeira é de um cartaz soviético, de autoria desconhecida, divulgado em 1941. A segunda é uma charge do cartunista brasileiro Belmonte, publicada em 7 de outubro de 1943.\n[Imagem 1 — Cartaz: a silhueta de Napoleão é atravessada por um forcado com a data “1812”. À frente, um Hitler pequeno, de capacete com a suástica, é atacado por uma coronha vermelha. O texto em russo diz que Napoleão foi derrotado e que o mesmo acontecerá com Hitler.]\n(In: Eudes Bezerra. “15 charges da Segunda Guerra Mundial”. https://incrivelhistoria.com.br, 24.03.2016.)\n\n[Imagem 2 — Charge em dois quadros: “Em 1939 era assim!”, Hitler e Stalin trocam flores e cada um esconde um punhal atrás do corpo; “E agora? – Será assim!”, os dois erguem os punhais e escondem as flores.]\n(In: Caricatura dos tempos, 1982.)\n\nAs duas imagens",
+    "statementComplete": true
+  },
+  {
+    "number": 26,
+    "topicId": "geo_geopolitica_regional",
+    "subject": "Geografia",
+    "chapter": "Conflitos no Mundo Árabe",
+    "title": "Petróleo e dependência mútua",
+    "concept": "Interdependência existe quando os dois lados precisam um do outro: quem vende depende da receita, quem compra depende do produto.",
+    "steps": [
+      "As receitas cresceram muito entre 1973 e 1978 e os Estados assumiram a produção; transporte e venda seguiam com as multinacionais.",
+      "Ver o que cada lado precisava do outro.",
+      "Exportadores: economia concentrada no petróleo. Importadores: indústria movida a petróleo.",
+      "A expansão acentuou a dependência mútua entre fornecedores e compradores.",
+      "Alternativa B."
+    ],
+    "trap": "O texto diz que as multinacionais “ainda” tinham posição forte: elas não foram eliminadas. E a Opep não se dissolveu.",
+    "retrieval": [
+      "Que etapa do negócio continuou com as multinacionais?",
+      "O que ocorreu com o preço do petróleo em 1973?"
+    ],
+    "transfer": "Exercício autoral: Um país vende quase só cobre a outro que depende dele para fabricar fios. Que relação é essa?",
+    "criteria": [
+      "Reconhece a interdependência.",
+      "Aponta o risco de cada lado."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "reforçou o nacionalismo, estimulado pelo orgulho das populações com a riqueza súbita e o protagonismo de alguns Estados da região no cenário político e econômico mundial."
+      },
+      {
+        "id": "b",
+        "text": "acentuou a dependência mútua entre fornecedores e compradores, pois os primeiros concentraram os esforços na exportação e os segundos dependiam do acesso ao petróleo para o funcionamento de suas indústrias."
+      },
+      {
+        "id": "c",
+        "text": "gerou uma reorientação diplomática e ideológica na região, pois os vínculos comerciais com a União Soviética reforçavam a posição política dos grupos de esquerda no Oriente Médio."
+      },
+      {
+        "id": "d",
+        "text": "levou à dissolução da Organização dos Países Exportadores de Petróleo, gerando uma guerra de preços entre os Estados produtores e o aprofundamento das políticas de controle dos níveis de produção."
+      },
+      {
+        "id": "e",
+        "text": "eliminou a interferência das Sete Irmãs, grupo de empresas ocidentais que controlavam o mercado internacional petrolífero, que passou a ser regido em função dos interesses dos produtores."
+      }
+    ],
+    "pages": [
+      10
+    ],
+    "statement": "Entre 1973 e 1978, as receitas anuais do petróleo nos principais produtores árabes cresceram enormemente: na Arábia Saudita, de 4,35 bilhões para 36 bilhões de dólares; no Kuwait, de 1,7 bilhão para 9,2 bilhões; no Iraque, de 1,8 bilhão para 23,6 bilhões; na Líbia, de 2,2 bilhões para 8,8 bilhões. Alguns outros produtores também aumentaram muito sua produção, em particular Qatar, Abu Dhabi e Dubai. O controle dos produtores sobre seus recursos também se expandiu. Em 1980, todos os principais Estados produtores tinham ou nacionalizado a produção de petróleo ou adquirido uma maior participação nas empresas operadoras, embora as grandes empresas multinacionais ainda tivessem uma posição forte no transporte e na venda.\n(Albert H. Hourani. Uma história dos povos árabes, 1994. Adaptado.)\n\nA expansão da produção petrolífera no mundo árabe",
+    "statementComplete": true
+  },
+  {
+    "number": 27,
+    "topicId": "his_guerra_fria_contemporaneo",
+    "subject": "História",
+    "chapter": "Descolonização Afro-Asiática",
+    "title": "Salazarismo e Revolução dos Cravos",
+    "concept": "O Estado Novo português (1933-1974) foi uma ditadura ligada a Salazar. Caiu em 25 de abril de 1974, na Revolução dos Cravos, e em seguida as colônias africanas ficaram independentes.",
+    "steps": [
+      "Mário Soares opõe “o regime que oprimiu Portugal durante quase meio século” ao Portugal “democrático”, depois “de 25 de Abril”.",
+      "Nomear os dois lados da oposição.",
+      "Lado 1: ditadura salazarista, de perfil fascista, com guerras coloniais. Lado 2: Revolução dos Cravos e democracia.",
+      "O novo regime encerrou as guerras: Guiné-Bissau, Moçambique, Cabo Verde, São Tomé e Angola tiveram a independência reconhecida em 1974-1975.",
+      "Alternativa E."
+    ],
+    "trap": "O Estado Novo português era a ditadura, não a redemocratização. E Portugal entrou na ONU em 1955, ainda sob Salazar.",
+    "retrieval": [
+      "O que foi o 25 de Abril?",
+      "Que relação há entre as guerras coloniais e a queda do regime?"
+    ],
+    "transfer": "Exercício autoral: Por que militares cansados da guerra na África apoiaram a revolução?",
+    "criteria": [
+      "Cita o desgaste das guerras sem saída.",
+      "Relaciona fim da ditadura e descolonização."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "a dificuldade de Portugal participar de organismos internacionais durante o salazarismo ao ingresso, nos anos 1980, na Organização das Nações Unidas."
+      },
+      {
+        "id": "b",
+        "text": "a experiência comunista que paralisou a economia portuguesa por meio século ao esforço de redemocratização e industrialização do chamado Estado Novo."
+      },
+      {
+        "id": "c",
+        "text": "o passado de conquistas e possessões no além-mar às lutas de independência nas colônias da África e Ásia, entre as décadas de 1930 e 1980."
+      },
+      {
+        "id": "d",
+        "text": "a autonomia política e econômica durante a fase ditatorial à submissão portuguesa, no período democrático, aos interesses britânicos e franceses."
+      },
+      {
+        "id": "e",
+        "text": "o período de regime fascista ao projeto da chamada Revolução dos Cravos que, entre outras ações, contribuiu para o fim do domínio colonial português."
+      }
+    ],
+    "pages": [
+      10
+    ],
+    "statement": "Ainda não é possível a um português falar, sem estremecer de indignação, do regime que oprimiu Portugal durante quase meio século e que é responsável pelo seu imobilismo e pelo seu atraso em relação à Europa, assim como das guerras coloniais sem saída que tão fortemente marcaram o último decênio, conduzindo-o ao mais completo isolamento. [...] O Portugal democrático, progressista, aberto à Europa, que estamos em vias de construir, coletivamente, depois da revolução libertadora de 25 de Abril, no seio de inúmeras contradições e de grandes dificuldades, tem necessidade de possuir uma visão clara do seu passado recente que tanto o marcou e continua a marcar. É o único meio de exorcizar os demônios desses anos [...].\n(Mário Soares. “Prefácio”. In: Jacques Georgel. O salazarismo, 1985.)\n\nO texto contrapõe",
+    "statementComplete": true
+  },
+  {
+    "number": 28,
+    "topicId": "his_republica_liberal_atual",
+    "subject": "História",
+    "chapter": "O Brasil Atual",
+    "title": "Junho de 2013",
+    "concept": "Os protestos começaram contra o aumento da tarifa e passaram a discutir o orçamento, as prioridades e a própria representação política.",
+    "steps": [
+      "O autor liga a tarifa à pergunta sobre “como são elaborados os orçamentos públicos”. “Não me representa” quer mudar o modo de entender a representação.",
+      "Subir do caso particular ao alcance geral.",
+      "Reivindicação pontual (tarifa) → questão estrutural (orçamento, prioridades) → debate sobre representação.",
+      "É o dinamismo descrito na alternativa D.",
+      "Alternativa D."
+    ],
+    "trap": "O autor não chama os manifestantes de ingênuos nem de manipulados. O texto diz o contrário: eles põem “o possível” em questão.",
+    "retrieval": [
+      "Que ligação o autor faz entre tarifa e orçamento?",
+      "O que “Não me representa” quer mudar?"
+    ],
+    "transfer": "Exercício autoral: Um protesto por uma creche passa a questionar como a cidade gasta. Que movimento do texto se repete?",
+    "criteria": [
+      "Vai do pontual ao estrutural.",
+      "Cita a participação nas decisões."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "a prática de corrupção e desvio de dinheiro público, que sempre prevaleceu nos espaços decisórios da política brasileira, independentemente do grupo ou setor social hegemônico."
+      },
+      {
+        "id": "b",
+        "text": "a manipulação dos manifestantes por partidos políticos, que desejavam derrubar a presidente e criar condições para uma mudança ideológica radical no comando político do país."
+      },
+      {
+        "id": "c",
+        "text": "o esforço coletivo de segmentos políticos variados, que defendiam a redemocratização brasileira e a superação da herança autoritária oriunda do regime civil-militar."
+      },
+      {
+        "id": "d",
+        "text": "o dinamismo das mobilizações, que combinavam reivindicações pontuais com processos econômicos estruturais e colocavam em debate a mecânica de representação e as formas possíveis de participação política."
+      },
+      {
+        "id": "e",
+        "text": "a ingenuidade dos manifestantes, que restringiam seus questionamentos a temas superficiais, sem perceber que o funcionamento geral da política depende das decisões políticas institucionais."
+      }
+    ],
+    "pages": [
+      11
+    ],
+    "statement": "Em uma democracia viva, as fronteiras do que é “o possível” estão constantemente em questão, deixam de ser óbvias e naturais. Questionar um aumento de tarifa de transporte significa também questionar como são elaborados os orçamentos públicos, como são executados, como são estabelecidas as prioridades. O mesmo vale para os protestos contra gastos com megaeventos como a Copa do Mundo e a Olimpíada. [...]\n\nAo gritar e escrever “Não me representa”, quem se manifesta não quer apenas que o sistema político mude seu modo de funcionar: pretende mudar o jeito como a representação política é entendida.\n(Marcos Nobre. Imobilismo em movimento: da abertura democrática ao governo Dilma, 2013.)\n\nO texto analisa sentidos dos protestos de junho de 2013 no Brasil e atesta",
+    "statementComplete": true
+  },
+  {
+    "number": 29,
+    "topicId": "his_guerra_fria_contemporaneo",
+    "subject": "História",
+    "chapter": "Guerra Fria",
+    "title": "A origem do embargo a Cuba",
+    "concept": "Depois da Revolução de 1959, Cuba nacionalizou empresas estrangeiras. Os EUA reagiram com restrições comerciais em 1960 e com o embargo amplo em 1962.",
+    "steps": [
+      "O trecho fala de medida dos EUA que limita negócios com a ilha: o embargo a Cuba.",
+      "Situar a causa no tempo.",
+      "A estatização de refinarias, usinas e outros bens de empresas americanas ocorreu em 1960.",
+      "O embargo foi motivado, na década de 1960, por essa estatização.",
+      "Alternativa C."
+    ],
+    "trap": "A aproximação com a URSS também pesou, mas é dos anos 1960, não de 1980.",
+    "retrieval": [
+      "O que Cuba estatizou em 1960?",
+      "Por que países europeus criticam o embargo?"
+    ],
+    "transfer": "Exercício autoral: Por que o embargo é chamado de medida unilateral?",
+    "criteria": [
+      "É decisão de um só país.",
+      "Cita as votações da ONU contrárias a ele."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "na década de 1920, pela imposição de taxas extras aos produtos exportados dos EUA à ilha de Cuba."
+      },
+      {
+        "id": "b",
+        "text": "na década de 1980, pelo estabelecimento de acordos comerciais entre Cuba e União Soviética."
+      },
+      {
+        "id": "c",
+        "text": "na década de 1960, pela estatização de bens de empresas americanas em Cuba."
+      },
+      {
+        "id": "d",
+        "text": "na década de 1910, pela participação cubana no conflito bélico mundial ao lado da Tríplice Entente."
+      },
+      {
+        "id": "e",
+        "text": "na década de 1940, pela ausência cubana na participação dos projetos dos EUA para a reconstrução do continente americano."
+      }
+    ],
+    "pages": [
+      11
+    ],
+    "statement": "As razões para condenar a medida variam bastante, e em muitos casos não representam um gesto de apoio ao governo cubano, mas sim, no caso de muitos países europeus, indicam uma contestação ao fato de que os EUA limitam a possibilidade de empresas de outros países a fazer negócios com a ilha ou de que esse embargo serve como um perigoso precedente de medidas unilaterais coercitivas.\n(https://economia.uol.com.br, 16.07.2021.)\n\nA política estadunidense tratada no excerto foi motivada,",
+    "statementComplete": true
+  },
+  {
+    "number": 30,
+    "topicId": "geo_globalizacao_economica",
+    "subject": "Geografia",
+    "chapter": "Globalização e Processos Econômicos Atuais",
+    "title": "Um índice de 1 a 7",
+    "concept": "Identificar um índice exige conferir a escala e a posição dos países. O IDH vai de 0 a 1; o Gini, de 0 a 1 (ou 0 a 100).",
+    "steps": [
+      "Escala de 1 (pior) a 7 (melhor). Notas altas: EUA, Canadá, Europa Ocidental, Japão, Austrália. China: 4,58 a 5,17. Brasil: 3,94 a 4,27.",
+      "Eliminar os índices de outra escala.",
+      "IDH e Gini não vão de 1 a 7. Quem consome mais recursos não receberia a nota “melhor”.",
+      "O índice de competitividade global, do Fórum Econômico Mundial, usava essa escala e media, entre outros fatores, a produtividade.",
+      "Alternativa A."
+    ],
+    "trap": "O mapa parece o do IDH porque os países ricos se destacam. A escala desfaz a confusão.",
+    "retrieval": [
+      "Qual a escala do IDH?",
+      "Que fatores tornam um país competitivo?"
+    ],
+    "transfer": "Exercício autoral: Um mapa mostra valores de 0 a 1 e destaca Noruega e Suíça como os maiores. Que índice é provável?",
+    "criteria": [
+      "Reconhece o IDH.",
+      "Justifica pela escala e pela posição."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "competitividade global e produtividade."
+      },
+      {
+        "id": "b",
+        "text": "desenvolvimento humano e distribuição de renda."
+      },
+      {
+        "id": "c",
+        "text": "desenvolvimento sustentável e biodiversidade."
+      },
+      {
+        "id": "d",
+        "text": "Gini e concentração de renda."
+      },
+      {
+        "id": "e",
+        "text": "consumo de recursos naturais e padrões de consumo."
+      }
+    ],
+    "pages": [
+      11
+    ],
+    "statement": "Analise o mapa que se refere a um índice medido no ano de 2017.\n[Mapa-múndi com legenda de 1 (pior) a 7 (melhor). De 5,18 a 5,86: Estados Unidos, Canadá, Austrália e boa parte da Europa Ocidental. De 4,58 a 5,17: Rússia, China, Índia e Chile, entre outros. De 3,94 a 4,27: Brasil e Argentina, entre outros. As faixas mais baixas se concentram na África.]\n(https://knoema.fr. Adaptado.)\n\nConsiderando a espacialização dos dados e conhecimentos sobre a globalização, o índice medido em 2017 e um dos fatores mensurados por ele em cada país são, respectivamente:",
+    "statementComplete": true
+  },
+  {
+    "number": 31,
+    "topicId": "geo_economica_brasil",
+    "subject": "Geografia",
+    "chapter": "O Espaço Agrário Brasileiro",
+    "title": "Exportar sem transformar",
+    "concept": "Reprimarização é o aumento do peso de produtos primários (soja, minério, petróleo bruto, carne) na economia e nas exportações, com perda de espaço da indústria.",
+    "steps": [
+      "“Exportador de produtos de baixo valor agregado e que podem ser estocados”.",
+      "Reconhecer o tipo de produto descrito.",
+      "Baixo valor agregado, padronizado, estocável, negociado por grandes corporações: commodity.",
+      "O texto descreve uma economia voltada à exportação de commodities: reprimarização.",
+      "Alternativa B."
+    ],
+    "trap": "O texto cita corporações e mercados, mas não fala de venda de estatais nem de especulação financeira.",
+    "retrieval": [
+      "O que é uma commodity?",
+      "Por que baixo valor agregado deixa o país vulnerável?"
+    ],
+    "transfer": "Exercício autoral: Um país passa a exportar mais minério e menos máquinas. Que processo é esse?",
+    "criteria": [
+      "Nomeia a reprimarização.",
+      "Cita a dependência do preço internacional."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "transnacionalização da economia, baseada em incentivos fiscais."
+      },
+      {
+        "id": "b",
+        "text": "reprimarização da economia, pautada na exportação de commodities."
+      },
+      {
+        "id": "c",
+        "text": "financeirização da economia, regulada por capitais especulativos."
+      },
+      {
+        "id": "d",
+        "text": "recuperação da economia, pautada no investimento estatal."
+      },
+      {
+        "id": "e",
+        "text": "privatização da economia, regulada pela entrada de capital estrangeiro."
+      }
+    ],
+    "pages": [
+      12
+    ],
+    "statement": "O Brasil se consolidou na Divisão Internacional do Trabalho enquanto exportador de produtos de baixo valor agregado e que podem ser estocados por certo período de tempo sem perder a qualidade. As grandes corporações dominam o comércio e a produção tecnológica, bem como a oferta generalizada dos insumos; mais recentemente, os grandes negociantes no mundo tornaram o produtor brasileiro um mero apêndice na máquina de concentração da renda, riqueza e poder para poucos. Resumidamente, a miséria de grande parte da população nacional convive com o nanismo provocado pela desnutrição, em meio à riqueza expressa pela vastidão da produção para o atendimento dos negócios nos mercados estrangeiros.\n(https://outraspalavras.net, 17.05.2021. Adaptado.)\n\nO excerto aborda, no Brasil, o processo de",
+    "statementComplete": true
+  },
+  {
+    "number": 32,
+    "topicId": "geo_populacao_urbana_brasil",
+    "subject": "Geografia",
+    "chapter": "Estrutura Ativa da População",
+    "title": "O avanço do trabalho informal",
+    "concept": "Num gráfico com dois eixos, cada série se lê no seu eixo: barras no direito, linhas no esquerdo.",
+    "steps": [
+      "Barras: população ocupada. Linha verde: ocupados com vínculo. Linha laranja: sem carteira e por conta própria.",
+      "Seguir cada linha a partir de 2015.",
+      "Com vínculo: de cerca de 46,7 milhões para 44,8 milhões em 2019. Sem carteira e conta própria: de 39 para 43,5 milhões.",
+      "Cresceu a ocupação informal e caiu a formal.",
+      "Alternativa A."
+    ],
+    "trap": "A informalidade cresceu, mas não ultrapassou o vínculo formal até 2019: “prevalência” seria exagero.",
+    "retrieval": [
+      "Que linha caiu entre 2014 e 2018?",
+      "Por que crises aumentam o trabalho por conta própria?"
+    ],
+    "transfer": "Exercício autoral: Se as barras sobem e a linha com vínculo cai, de onde vêm as novas ocupações?",
+    "criteria": [
+      "Da informalidade ou da conta própria.",
+      "Lê cada série no eixo certo."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "o aumento das ocupações no setor informal."
+      },
+      {
+        "id": "b",
+        "text": "a prevalência dos subempregos."
+      },
+      {
+        "id": "c",
+        "text": "a estabilização das ocupações no setor formal."
+      },
+      {
+        "id": "d",
+        "text": "o decréscimo da população ativa."
+      },
+      {
+        "id": "e",
+        "text": "a diminuição das terceirizações."
+      }
+    ],
+    "pages": [
+      12
+    ],
+    "statement": "Analise o gráfico.\n\n[Gráfico “Brasil”, 2012 a 2019, valores aproximados em mil pessoas. Ocupados com vínculo: 45 000 em 2012, 47 300 em 2014, 46 700 em 2015, 43 900 em 2018 e 44 800 em 2019. Trabalhadores sem carteira e por conta própria: 38 200 em 2012, 39 100 em 2015, 41 900 em 2018 e 43 500 em 2019. População ocupada, no eixo da direita: 89 000 em 2012, 92 000 em 2015 e 94 500 em 2019.]\n(http://observatoriodesigualdades.fjp.mg.gov.br. Adaptado.)\n\nA análise do gráfico, associada a conhecimentos sobre o trabalho na economia brasileira, demonstra que, a partir de 2015, houve",
+    "statementComplete": true
+  },
+  {
+    "number": 33,
+    "topicId": "geo_fisica_brasil",
+    "subject": "Geografia",
+    "chapter": "Geologia e Geomorfologia",
+    "title": "Camadas à vista",
+    "concept": "Rochas sedimentares se formam pela deposição de grãos em camadas, os estratos. As linhas paralelas contam a ordem da deposição.",
+    "steps": [
+      "A foto mostra um morro avermelhado com faixas horizontais.",
+      "Ligar o aspecto visível à origem.",
+      "Faixas paralelas de cores diferentes são camadas depositadas em épocas diferentes.",
+      "A rocha é sedimentar e tem estratificação.",
+      "Alternativa E."
+    ],
+    "trap": "Magma dá rocha ígnea; alta pressão dá rocha metamórfica, cujas faixas (foliação) costumam ser dobradas e com minerais alinhados.",
+    "retrieval": [
+      "O que são estratos?",
+      "Em que tipo de rocha se formam fósseis?"
+    ],
+    "transfer": "Exercício autoral: Num corte de estrada, a camada de baixo é, em geral, mais antiga ou mais nova que a de cima?",
+    "criteria": [
+      "Mais antiga.",
+      "Justifica pela ordem de deposição."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "intrusão ígnea."
+      },
+      {
+        "id": "b",
+        "text": "solidificação do magma."
+      },
+      {
+        "id": "c",
+        "text": "recristalização do magma."
+      },
+      {
+        "id": "d",
+        "text": "formação em alta pressão."
+      },
+      {
+        "id": "e",
+        "text": "presença de estratificação."
+      }
+    ],
+    "pages": [
+      12
+    ],
+    "statement": "Analise a imagem.\n\n[Fotografia de um morro rochoso avermelhado, em região seca, com faixas horizontais paralelas de tons diferentes.]\n(www.sobregeologia.com.br)\n\nA rocha analisada tem como característica a",
+    "statementComplete": true
+  },
+  {
+    "number": 34,
+    "topicId": "geo_fisica_brasil",
+    "subject": "Geografia",
+    "chapter": "Pedologia",
+    "title": "Solos zonais e clima",
+    "concept": "Solo zonal é maduro e reflete o clima. Intrazonal depende de fator local (água, sal, calcário). Azonal é jovem e raso.",
+    "steps": [
+      "Características: horizontes A, B e C bem diferenciados, boa drenagem, muito tempo de intemperismo.",
+      "Classificar cada solo das alternativas.",
+      "Hidromórfico, salino e calcimorfo são intrazonais; litossolo é azonal. O latossolo é profundo e muito intemperizado.",
+      "Calor e umidade aceleram o intemperismo: latossolo, em clima quente e úmido.",
+      "Alternativa D."
+    ],
+    "trap": "Clima quente e úmido faz o solo ser profundo, não fértil: o latossolo costuma ser ácido e lixiviado.",
+    "retrieval": [
+      "Que fator forma o solo hidromórfico?",
+      "Por que o litossolo não serve?"
+    ],
+    "transfer": "Exercício autoral: Um solo raso, sem horizonte B, numa encosta íngreme é zonal?",
+    "criteria": [
+      "Não, é azonal.",
+      "Cita pouco tempo ou perda por erosão."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "o hidromórfico, localizado em áreas alagadas."
+      },
+      {
+        "id": "b",
+        "text": "o salino, localizado em locais áridos e semiáridos."
+      },
+      {
+        "id": "c",
+        "text": "o litossolo, localizado em áreas de clima frio e seco."
+      },
+      {
+        "id": "d",
+        "text": "o latossolo, localizado em locais de clima quente e úmido."
+      },
+      {
+        "id": "e",
+        "text": "o calcimorfo, localizado em locais ricos em calcário."
+      }
+    ],
+    "pages": [
+      12
+    ],
+    "statement": "Solos zonais são aqueles bem desenvolvidos, com horizontes A, B e C bem diferenciados. Eles se desenvolvem mais frequentemente em declives suaves, com boa drenagem e sobre material de origem exposto por tempo suficientemente longo para a ação do intemperismo.\n(Igo F. Lepsch. Formação e conservação dos solos, 2002. Adaptado.)\n\nUm exemplo de solo com as características apresentadas no excerto é",
+    "statementComplete": true
+  },
+  {
+    "number": 35,
+    "topicId": "geo_climatologia_socioambiental",
+    "subject": "Geografia",
+    "chapter": "Desafios Ambientais do Século XXI",
+    "title": "Agrotóxicos na água",
+    "concept": "Limite máximo de resíduo é a concentração tolerada por lei. Limite alto permite mais contaminação sem que isso seja infração.",
+    "steps": [
+      "Glifosato: 0,1 µg/L na União Europeia e 500 µg/L no Brasil, 5 000 vezes mais.",
+      "Perguntar o efeito de uma norma mais permissiva.",
+      "A água pode ser considerada própria no Brasil com teores que a Europa rejeitaria.",
+      "Isso gera insegurança sobre a contaminação e a qualidade da água.",
+      "Alternativa D."
+    ],
+    "trap": "“Controle” e “proteção” invertem o sentido dos dados: quanto maior o limite, menor a proteção.",
+    "retrieval": [
+      "Quantas vezes o limite do Diuron é maior no Brasil?",
+      "Por que o limite legal não prova que a água é segura?"
+    ],
+    "transfer": "Exercício autoral: Se a UE permite 0,1 e um país permite 20 µg/L, quantas vezes o limite é maior?",
+    "criteria": [
+      "20 / 0,1.",
+      "200 vezes."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "dificuldade para a compra e a venda de sementes transgênicas."
+      },
+      {
+        "id": "b",
+        "text": "controle sobre a manutenção e a conservação da biodiversidade."
+      },
+      {
+        "id": "c",
+        "text": "segurança para a variedade e a rotatividade das espécies animais nativas."
+      },
+      {
+        "id": "d",
+        "text": "insegurança sobre a contaminação e a qualidade dos recursos hídricos."
+      },
+      {
+        "id": "e",
+        "text": "proteção contra a entrada e a reprodução de espécies animais invasoras."
+      }
+    ],
+    "pages": [
+      13
+    ],
+    "statement": "Analise a tabela.\n\nResíduos em água potável (µg/L)\n\n| Agrotóxico | Limite na União Europeia | Limite no Brasil | Quantas vezes o limite do Brasil é maior |\n| 2,4D (herbicida) | 0,1 | 30 | 300 |\n| Clorpirifós (inseticida/acaricida) | 0,1 | 30 | 300 |\n| Diuron (herbicida) | 0,1 | 90 | 900 |\n| Mancozebe (fungicida/acaricida) | 0,1 | 180 | 1 800 |\n| Tebuconazol (fungicida) | 0,1 | 180 | 1 800 |\n| Glifosato (herbicida) | 0,1 | 500 | 5 000 |\n(https://reporterbrasil.org.br, 27.11.2017. Adaptado.)\n\nAs diferenças observadas nos limites máximos de resíduos proporcionam ao Brasil, por exemplo,",
+    "statementComplete": true
+  },
+  {
+    "number": 36,
+    "topicId": "geo_climatologia_socioambiental",
+    "subject": "Geografia",
+    "chapter": "Geopolítica Ambiental",
+    "title": "O nascimento do IPCC",
+    "concept": "O IPCC foi criado em 1988 pela Organização Meteorológica Mundial e pelo Pnuma. Ele não faz pesquisa própria: avalia e resume a produção científica mundial.",
+    "steps": [
+      "Pistas: ONU, fim da década de 1980, avaliação dos impactos humanos no clima.",
+      "Juntar data e função.",
+      "O Pnuma é de 1972. O IPCC, de 1988, publica relatórios periódicos a partir de estudos já publicados.",
+      "Painel Intergovernamental de Mudanças Climáticas.",
+      "Alternativa B."
+    ],
+    "trap": "O Pnuma trata de meio ambiente e participou da criação do IPCC, mas é anterior e não tem a função descrita na alternativa A.",
+    "retrieval": [
+      "Em que ano o IPCC foi criado?",
+      "Qual a base dos relatórios?"
+    ],
+    "transfer": "Exercício autoral: Por que um relatório que reúne milhares de estudos pesa mais que um estudo isolado?",
+    "criteria": [
+      "Cita a comparação de resultados.",
+      "Cita o consenso científico."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "o Programa das Nações Unidas para o Meio Ambiente, responsável pela implantação de medidas de exploração do espaço não prejudiciais ao clima mundial."
+      },
+      {
+        "id": "b",
+        "text": "o Painel Intergovernamental de Mudanças Climáticas, responsável pela produção e divulgação de relatórios pautados na produção científica mundial."
+      },
+      {
+        "id": "c",
+        "text": "o Escritório das Nações Unidas para a Coordenação de Assuntos Humanitários, responsável pelo acolhimento de pessoas afetadas pelas mudanças climáticas globais."
+      },
+      {
+        "id": "d",
+        "text": "o Fórum das Nações Unidas sobre as Florestas, responsável pelo gerenciamento do mercado de créditos de carbono para minimização do aquecimento global."
+      },
+      {
+        "id": "e",
+        "text": "o Conselho Econômico e Social, responsável pela redistribuição dos recursos entre países poluidores e países poupadores do clima mundial."
+      }
+    ],
+    "pages": [
+      13
+    ],
+    "statement": "Atenta às questões ambientais do planeta, a Organização das Nações Unidas (ONU) propôs no final da década de 1980 uma avaliação dos impactos antrópicos no clima. Com esse objetivo, foi criado",
+    "statementComplete": true
+  },
+  {
+    "number": 37,
+    "topicId": "fil_moderna_racionalismo_empirismo",
+    "subject": "Filosofia",
+    "chapter": "Descartes e o Método: a Dúvida Hiperbólica",
+    "title": "A revolução do século XVII",
+    "concept": "A ciência moderna troca a autoridade da tradição pela razão, pela matemática e pela experiência. O mundo fechado e hierárquico dá lugar a um universo infinito.",
+    "steps": [
+      "Koyré fala em “secularização da consciência” e em substituir “o próprio quadro de referência” do pensamento.",
+      "Perguntar o que ocupa o lugar da explicação religiosa.",
+      "Secularizar é separar da religião. Galileu, Descartes e Newton fundam o saber na razão humana.",
+      "Revalorização do potencial da razão humana.",
+      "Alternativa C."
+    ],
+    "trap": "Patrística, transcendência e verdade preestabelecida são justamente o que essa revolução abandona.",
+    "retrieval": [
+      "O que é secularização?",
+      "Que mundo o homem “perdeu”?"
+    ],
+    "transfer": "Exercício autoral: Por que o telescópio de Galileu ameaçava mais que uma teoria astronômica?",
+    "criteria": [
+      "Mostra a observação contra a autoridade.",
+      "Relaciona ao lugar da razão."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "retomada do ideal da filosofia patrística."
+      },
+      {
+        "id": "b",
+        "text": "influência do paradigma de base transcendental."
+      },
+      {
+        "id": "c",
+        "text": "revalorização do potencial da razão humana."
+      },
+      {
+        "id": "d",
+        "text": "ênfase do papel da crença popular."
+      },
+      {
+        "id": "e",
+        "text": "legitimação da autoridade da verdade pré-estabelecida."
+      }
+    ],
+    "pages": [
+      13
+    ],
+    "statement": "Admite-se de maneira geral que o século XVII sofreu, e realizou, uma radicalíssima revolução de que a ciência moderna é, ao mesmo tempo, a raiz e o fruto. Alguns historiadores viram seu aspecto mais específico na secularização da consciência. O homem perdeu seu lugar no mundo; perdeu o próprio mundo em que vivia e sobre o qual pensava, e teve de transformar e substituir não só seus conceitos e atributos fundamentais, mas até mesmo o quadro de referência de seu pensamento.\n(Alexandre Koyré. Do mundo fechado ao universo infinito, 2006. Adaptado.)\n\nNo texto, Alexandre Koyré ressalta uma mudança radical no processo do conhecimento que ocorreu no século XVII, que consiste na",
+    "statementComplete": true
+  },
+  {
+    "number": 38,
+    "topicId": "fil_origem_pre_socraticos",
+    "subject": "Filosofia",
+    "chapter": "O Nascimento da Filosofia: do Mito ao Logos",
+    "title": "A irmã mais nova do mito",
+    "concept": "Os primeiros filósofos mantêm as perguntas do mito (de onde vem tudo?), mas buscam a resposta na própria natureza, a physis, com argumentos.",
+    "steps": [
+      "O texto chama a filosofia de “irmã mais nova do mito”, em “amizade e confronto”.",
+      "Definir o que mudou na explicação do mundo.",
+      "O mito narra feitos divinos. Tales, Anaximandro e Heráclito procuram um princípio natural e o justificam.",
+      "É a racionalização da natureza.",
+      "Alternativa E."
+    ],
+    "trap": "A reflexão ética ganha centro com Sócrates, depois. A passagem do mito ao logos começa pela natureza.",
+    "retrieval": [
+      "O que é physis?",
+      "Que semelhança mito e filosofia guardam?"
+    ],
+    "transfer": "Exercício autoral: “Zeus lança o raio” e “o raio nasce do choque das nuvens”. Que diferença há entre as explicações?",
+    "criteria": [
+      "Opõe causa divina e causa natural.",
+      "Cita a necessidade de argumento."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "organização da pólis."
+      },
+      {
+        "id": "b",
+        "text": "reflexão sobre a ética."
+      },
+      {
+        "id": "c",
+        "text": "expansão do território grego."
+      },
+      {
+        "id": "d",
+        "text": "valorização das figuras divinas."
+      },
+      {
+        "id": "e",
+        "text": "racionalização da natureza."
+      }
+    ],
+    "pages": [
+      13
+    ],
+    "statement": "A filosofia, além do privilégio histórico de ter sido a primeira tentativa de compreensão do mito, tem consciência, desde a sua origem, do seu parentesco com ele. A filosofia, se não é filha, é, pelo menos, irmã mais nova do mito e estabeleceu desde o seu berço uma fascinante relação de amizade e confronto com esse irmão mais velho. O alvorecer da filosofia na tradição ocidental mistura as suas luzes e sombras com as do mito que a precedeu na odisseia da humanidade.\n(Marcelo Perine. “Mito e filosofia”. In: Philosophos, 2002. Adaptado.)\n\nA relação apresentada no texto expressa uma passagem transformadora na filosofia referente à",
+    "statementComplete": true
+  },
+  {
+    "number": 39,
+    "topicId": "fil_etica_politica_contemporanea",
+    "subject": "Filosofia",
+    "chapter": "Ética Aplicada e Bioética",
+    "title": "Ecologia rasa e ecologia profunda",
+    "concept": "Para a ecologia profunda, a natureza tem valor em si, não apenas pela utilidade que oferece ao ser humano. É crítica ao antropocentrismo.",
+    "steps": [
+      "Movimentos rasos minimizam problemas; a Ecologia Profunda “vai na raiz” e defende “toda a comunidade biótica”.",
+      "Perguntar qual é a raiz do problema.",
+      "A raiz é a ideia de que a natureza existe para servir ao homem. Mudar isso é mudar o modelo de relação.",
+      "Criação de um novo paradigma entre ser humano e natureza.",
+      "Alternativa A."
+    ],
+    "trap": "Economia verde e revisão de tecnologias são remendos do mesmo modelo: o texto os chamaria de rasos.",
+    "retrieval": [
+      "O que é antropocentrismo?",
+      "Por que o texto chama algumas correntes de rasas?"
+    ],
+    "transfer": "Exercício autoral: Preservar uma mata “porque pode render remédios” é argumento raso ou profundo?",
+    "criteria": [
+      "Raso: visa à utilidade humana.",
+      "O profundo falaria do valor da própria mata."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "criação de um novo paradigma na relação entre ser humano e natureza."
+      },
+      {
+        "id": "b",
+        "text": "mobilização social em torno de campanhas por economia verde."
+      },
+      {
+        "id": "c",
+        "text": "revisão da dependência das tecnologias de produção."
+      },
+      {
+        "id": "d",
+        "text": "transformação dos acordos multilaterais entre diferentes nações."
+      },
+      {
+        "id": "e",
+        "text": "manutenção dos impactos da crise ambiental."
+      }
+    ],
+    "pages": [
+      14
+    ],
+    "statement": "A Ecologia Profunda é um conceito filosófico que considera que todos os elementos vivos da natureza devem ser respeitados, assim como deve ser garantido o equilíbrio da biosfera. O termo surgiu em 1972, com o filósofo e ambientalista norueguês Arne Naess (1912-2009). Ele distinguiu as correntes ambientais entre movimentos rasos e movimentos profundos. Os movimentos rasos limitam-se a tentar minimizar os problemas ambientais e garantir o enriquecimento das sucessivas gerações humanas, enquanto a Ecologia Profunda vai na raiz dos problemas ambientais e defende os direitos de toda a comunidade biótica.\n(José E. D. Alves. “Os oito princípios da ecologia profunda”. www.ecodebate.com.br, 05.06.2017. Adaptado.)\n\nA partir do texto, o aspecto filosófico de “Ecologia Profunda” implica uma mudança de conduta, pois requer a",
+    "statementComplete": true
+  },
+  {
+    "number": 40,
+    "topicId": "fil_kant_idealismo",
+    "subject": "Filosofia",
+    "chapter": "A Crítica da Razão Pura",
+    "title": "O sentido de “crítica” em Kant",
+    "concept": "Em Kant, crítica não é ataque: é exame. A razão investiga o que pode e o que não pode conhecer.",
+    "steps": [
+      "Dogmatismo é usar a razão “sem uma crítica prévia da sua própria capacidade”.",
+      "Inverter a definição para achar o que é crítica.",
+      "Crítica é avaliar antes a capacidade da razão: até onde vai o conhecimento.",
+      "Corresponde ao exame dos limites da compreensão.",
+      "Alternativa C."
+    ],
+    "trap": "Dúvida metódica é de Descartes. E Kant usa elementos transcendentais (espaço, tempo, categorias), não os recusa.",
+    "retrieval": [
+      "O que Kant chama de dogmatismo?",
+      "Que papel teve Hume?"
+    ],
+    "transfer": "Exercício autoral: Por que, para Kant, não há conhecimento teórico de Deus?",
+    "criteria": [
+      "Falta a experiência possível.",
+      "Relaciona aos limites da razão."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "à defesa da dúvida metódica."
+      },
+      {
+        "id": "b",
+        "text": "à impossibilidade do conhecimento científico."
+      },
+      {
+        "id": "c",
+        "text": "ao exame dos limites da compreensão."
+      },
+      {
+        "id": "d",
+        "text": "à recusa de elementos transcendentais."
+      },
+      {
+        "id": "e",
+        "text": "ao estabelecimento das bases da experimentação."
+      }
+    ],
+    "pages": [
+      14
+    ],
+    "statement": "Texto 1\n\nA crítica não se opõe ao procedimento dogmático da razão no seu conhecimento puro […], mas sim ao dogmatismo […], apoiado em princípios, como os que a razão desde há muito aplica, sem se informar como e com que direito os alcançou. O dogmatismo é, pois, o procedimento dogmático da razão sem uma crítica prévia da sua própria capacidade.\n(Immanuel Kant. Crítica da razão pura, 2018.)\n\nTexto 2\n\nOs questionamentos céticos de Hume abalaram profundamente Kant, que visava empreender uma defesa do racionalismo contra o empirismo cético e acabou por elaborar uma filosofia que caracterizou como racionalismo crítico, pretendendo precisamente superar a dicotomia entre racionalismo e empirismo.\n(Danilo Marcondes. Iniciação à história da filosofia, 2010. Adaptado.)\n\nOs textos explicitam a noção de “crítica”, que corresponde, na filosofia kantiana,",
+    "statementComplete": true
+  },
+  {
+    "number": 41,
+    "topicId": "bio_botanica",
+    "subject": "Biologia",
+    "chapter": "Fungos",
+    "title": "Um remédio que ataca a parede celular",
+    "concept": "Fungos têm parede celular de glicanas e quitina. As equinocandinas, como a caspofungina, impedem a síntese da glicana, e a célula se rompe por osmose.",
+    "steps": [
+      "A bula cita parede com “glicanas e quitinas”.",
+      "Descobrir que ser vivo tem essa parede.",
+      "Vírus não tem célula; bactéria tem parede de peptidoglicano; ameba e verme (animal) não têm parede.",
+      "Resta o fungo: Candida albicans, causadora da candidíase.",
+      "Alternativa A."
+    ],
+    "trap": "Bactérias também têm parede, mas de peptidoglicano. O detalhe químico decide a questão.",
+    "retrieval": [
+      "De que é feita a parede dos fungos?",
+      "Por que o remédio pouco afeta as células humanas?"
+    ],
+    "transfer": "Exercício autoral: A penicilina, que age no peptidoglicano, trataria candidíase?",
+    "criteria": [
+      "Não.",
+      "O fungo não tem peptidoglicano."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "à Candida albicans, em um tratamento de infecção no trato genital em uma mulher imunodeprimida."
+      },
+      {
+        "id": "b",
+        "text": "ao Rhabdovirus, a um paciente suspeito de ter contraído raiva por meio de mordida animal."
+      },
+      {
+        "id": "c",
+        "text": "à Rickettsia rickettsii, em um caso suspeito de febre maculosa por contato com o carrapato-estrela."
+      },
+      {
+        "id": "d",
+        "text": "à Entamoeba histolytica, em um caso de diarreia sanguinolenta por infecção intestinal."
+      },
+      {
+        "id": "e",
+        "text": "ao Oxyurus vermicularis, em um caso de uma criança que se queixava de dores abdominais e intenso prurido anal."
+      }
+    ],
+    "pages": [
+      14
+    ],
+    "statement": "Considere o trecho extraído da bula de determinado medicamento indicado pelo médico a seu paciente.\n\nCOMO ESTE MEDICAMENTO FUNCIONA?\n\nInibe de forma não competitiva a síntese do 1,3-β-D glucano, um componente essencial da parede celular do patógeno, que é constituída basicamente de polissacarídeos (glicanas e quitinas) e proteínas. Ao inibir a síntese de glicanas, leva à perda da integridade da parede celular, fragilidade osmótica, ruptura celular e morte do agente.\n\nO medicamento em questão foi indicado para o combate",
+    "statementComplete": true
+  },
+  {
+    "number": 42,
+    "topicId": "bio_metabolismo_energetico",
+    "subject": "Biologia",
+    "chapter": "Bioenergética: Fotossíntese e Quimiossíntese",
+    "title": "Planta de sol e planta de sombra",
+    "concept": "Heliófilas precisam de muita luz para saturar a fotossíntese; umbrófilas saturam com pouca. A respiração depende da temperatura, não da luz.",
+    "steps": [
+      "Às 12h: barras 1 < 2 < 3. Às 18h, na sombra e na mesma temperatura: 1 e 2 iguais às das 12h; a 3 cai muito.",
+      "Achar que barra depende da luz forte.",
+      "A 3 despenca na sombra: fotossíntese da heliófila. A 2 não muda: a umbrófila já estava saturada. A 1 não muda porque a temperatura é a mesma: respiração.",
+      "Entre 1 e 2, a fotossíntese da umbrófila é a maior, pois ela está acima do ponto de compensação. Ordem: 3, 2 e 1.",
+      "Alternativa B."
+    ],
+    "trap": "As barras 1 e 2 ficam constantes. Trocá-las faria a umbrófila gastar mais do que produz, mesmo a pleno sol.",
+    "retrieval": [
+      "O que é ponto de compensação fótico?",
+      "Por que a respiração não mudou às 18h?"
+    ],
+    "transfer": "Exercício autoral: Na sombra das 18h, a heliófila ganha ou perde matéria orgânica?",
+    "criteria": [
+      "Perde.",
+      "A fotossíntese (3) está abaixo da respiração (1)."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "2, 1 e 3."
+      },
+      {
+        "id": "b",
+        "text": "3, 2 e 1."
+      },
+      {
+        "id": "c",
+        "text": "1, 3 e 2."
+      },
+      {
+        "id": "d",
+        "text": "1, 2 e 3."
+      },
+      {
+        "id": "e",
+        "text": "2, 3 e 1."
+      }
+    ],
+    "pages": [
+      15
+    ],
+    "statement": "Dois vasos, um deles com uma planta heliófila e outro com uma planta umbrófila, ambas de mesmo porte e com suprimento hídrico adequado, foram expostos durante todo o período da manhã à luz do Sol. Às 12h os vasos foram deslocados para um ambiente coberto, sombreado, com intensidade luminosa reduzida quando comparada àquela do ambiente externo, e com temperatura constante e igual àquela medida às 12h. Os dois vasos permaneceram nesse ambiente até as 18h.\n\nAs intensidades da fotossíntese e da respiração dessas plantas foram quantificadas às 12h e às 18h. Verificou-se que as plantas não diferiram na quantidade de oxigênio consumido. Os dados obtidos foram registrados no gráfico.\n\n[Gráfico de barras: intensidade do processo fisiológico. Às 12h, à luz do Sol: a barra 1 é a menor, a 2 é intermediária e a 3 é a maior. Às 18h, em ambiente sombreado: as barras 1 e 2 têm a mesma altura das 12h e a 3 fica abaixo de ambas.]\n\nNo gráfico, nos dois horários de medição, as barras que mostram a intensidade da fotossíntese na planta heliófila, a intensidade da fotossíntese na planta umbrófila e a intensidade da respiração comum às plantas são, respectivamente, as de números",
+    "statementComplete": true
+  },
+  {
+    "number": 43,
+    "topicId": "bio_zoologia",
+    "subject": "Biologia",
+    "chapter": "Classificação Biológica, Nomenclatura Científica e Noções de Sistemática Filogenética",
+    "title": "O lanche dos cinco reinos",
+    "concept": "Cinco reinos: Monera (bactérias), Protoctista, Fungi, Plantae e Animalia. Fermentados trazem o reino do microrganismo que os produz.",
+    "steps": [
+      "Paulo: omelete, queijo fresco, presunto, cebola. Ricardo: pão de fermentação natural, coalhada, ervas. Thiago: frango, cogumelos, azeite.",
+      "Listar os reinos de cada lanche.",
+      "Paulo: Animalia, Plantae e Monera (bactérias do queijo) = 3. Ricardo: Plantae, Fungi (leveduras), Monera e Animalia (leite) = 4. Thiago: Animalia, Fungi e Plantae = 3.",
+      "Paulo e Thiago empatam com o menor número e dividem a conta.",
+      "Alternativa D."
+    ],
+    "trap": "Sem contar as bactérias do queijo, Paulo teria 2 reinos e pagaria sozinho, opção que nem aparece. O gabarito conta o microrganismo.",
+    "retrieval": [
+      "A que reino pertencem as leveduras?",
+      "Que reino não aparece em nenhum lanche?"
+    ],
+    "transfer": "Exercício autoral: Quantos reinos há em um sushi com arroz, peixe e alga vermelha?",
+    "criteria": [
+      "Plantae, Animalia e Protoctista.",
+      "3 reinos."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "Thiago pagou integralmente a conta."
+      },
+      {
+        "id": "b",
+        "text": "Ricardo pagou integralmente a conta."
+      },
+      {
+        "id": "c",
+        "text": "empate e cada um pagou seu lanche."
+      },
+      {
+        "id": "d",
+        "text": "Paulo e Thiago dividiram a conta."
+      },
+      {
+        "id": "e",
+        "text": "Ricardo e Thiago dividiram a conta."
+      }
+    ],
+    "pages": [
+      15
+    ],
+    "statement": "No intervalo dos estudos para a prova de biologia, três amigos, Paulo, Ricardo e Thiago, conversavam à mesa de uma lanchonete enquanto esperavam o lanche que haviam pedido. Para passar o tempo, um deles propôs o seguinte desafio: considerando o sistema de classificação taxonômica de 5 reinos, cada um deveria listar os reinos aos quais pertenciam os organismos que deram origem aos ingredientes de seus respectivos lanches. Pagaria a conta aquele cujo lanche contasse com o menor número de reinos representados.\n\nPaulo havia pedido omelete com queijo fresco, presunto e cebola; Ricardo pediu pão de fermentação natural recheado com coalhada seca e ervas; Thiago pediu filé de frango com cogumelos frescos grelhados em azeite de oliva.\n\nO resultado do desafio foi:",
+    "statementComplete": true
+  },
+  {
+    "number": 44,
+    "topicId": "bio_genetica",
+    "subject": "Biologia",
+    "chapter": "Alelos Múltiplos e Herança dos Grupos Sanguíneos",
+    "title": "O fenótipo Bombaim",
+    "concept": "Sem o alelo H, não se forma o antígeno H, base dos antígenos A e B. O indivíduo hh parece O, mas produz anticorpos anti-A, anti-B e anti-H.",
+    "steps": [
+      "Bombaim é hh: não tem H, A nem B nas hemácias. O tipo O comum tem antígeno H.",
+      "Perguntar o que o organismo hh reconhece como estranho.",
+      "O antígeno H do sangue O comum é estranho para ele. Seus anticorpos anti-H atacam essas hemácias.",
+      "Por isso ele só recebe de outro Bombaim, como diz a notícia: alternativa D.",
+      "Alternativa D."
+    ],
+    "trap": "Pais AB têm H, logo são HH ou Hh; o filho “O” seria hh, com pais heterozigotos, não homozigotos recessivos. Dois pais O podem ser Hh × Hh e ter filho Bombaim.",
+    "retrieval": [
+      "Por que o Bombaim é chamado de falso O?",
+      "Que antígeno existe no O comum e falta no Bombaim?"
+    ],
+    "transfer": "Exercício autoral: Qual a chance de um casal Hh × Hh ter filho hh?",
+    "criteria": [
+      "1/4.",
+      "Ele será Bombaim, qualquer que seja o genótipo ABO."
+    ],
+    "difficulty": "hard",
+    "options": [
+      {
+        "id": "a",
+        "text": "um indivíduo de tipo sanguíneo O, filho de um casal em que ambos são de tipo sanguíneo AB, necessariamente terá um de seus pais homozigoto recessivo no loco H."
+      },
+      {
+        "id": "b",
+        "text": "uma amostra de sangue de fenótipo Bombaim aglutina-se na presença de anticorpo anti-H, mas não se aglutina na presença de anticorpos anti-A ou anti-B."
+      },
+      {
+        "id": "c",
+        "text": "indivíduos com fenótipo Bombaim não podem doar sangue para outros indivíduos com fenótipo tipo A, tipo B ou tipo AB, mas podem ser doadores para quaisquer pessoas de tipo O."
+      },
+      {
+        "id": "d",
+        "text": "indivíduos com fenótipo Bombaim produzem anticorpos contra o antígeno H do sangue de doadores tipo O que não tenham o fenótipo Bombaim."
+      },
+      {
+        "id": "e",
+        "text": "um casal em que ambos são de tipo sanguíneo O não Bombaim pode gerar crianças de tipo sanguíneo O, mas não pode gerar crianças com fenótipo Bombaim."
+      }
+    ],
+    "pages": [
+      15
+    ],
+    "statement": "Sangue raro presente em apenas 11 famílias brasileiras salva bebê na Colômbia\n\nUm bebê de Medellin, na Colômbia, foi salvo graças a uma transfusão realizada com o sangue de um doador cearense. O sangue doado é de um tipo raro chamado fenótipo Bombaim, ou falso O.\n\nPessoas com esse tipo de sangue só podem receber doação de outras que tenham o mesmo tipo sanguíneo.\n(https://g1.globo.com. Adaptado.)\n\nOs indivíduos com fenótipo Bombaim não apresentam o alelo dominante H, o qual codifica uma enzima que transforma uma substância precursora no antígeno H. Esse antígeno H, por sua vez, é transformado em antígeno A ou antígeno B por enzimas codificadas pelos alelos Iᴬ ou Iᴮ, respectivamente.\n\nConsiderando as informações da notícia e a explicação sobre o fenótipo Bombaim, afirma-se que",
+    "statementComplete": true
+  },
+  {
+    "number": 45,
+    "topicId": "bio_evolucao",
+    "subject": "Biologia",
+    "chapter": "Mecanismos da Evolução Biológica",
+    "title": "Um mundo sem ilhas",
+    "concept": "Especiação alopátrica exige isolamento geográfico, que interrompe o fluxo gênico. A seleção natural age mesmo sem isolamento.",
+    "steps": [
+      "Continente único, sem barreiras: os animais circulam livremente.",
+      "Ver que processo depende da barreira.",
+      "Sem barreira, o fluxo gênico mantém a população unida: não há especiação alopátrica. Mas ainda há diferenças de sobrevivência e reprodução.",
+      "Pode ocorrer seleção natural, mas não especiação alopátrica.",
+      "Alternativa E."
+    ],
+    "trap": "“Alopátrica” quer dizer em pátrias diferentes. É a que precisa de separação; a simpátrica ocorre no mesmo lugar.",
+    "retrieval": [
+      "O que é fluxo gênico?",
+      "Por que ilhas favorecem espécies novas?"
+    ],
+    "transfer": "Exercício autoral: Um rio divide uma população de roedores por milênios. O que pode ocorrer?",
+    "criteria": [
+      "Especiação alopátrica.",
+      "Cita a interrupção do fluxo gênico."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "especiação alopátrica, mas não divergência adaptativa."
+      },
+      {
+        "id": "b",
+        "text": "divergência adaptativa, mas não migração."
+      },
+      {
+        "id": "c",
+        "text": "deriva genética, mas não seleção natural."
+      },
+      {
+        "id": "d",
+        "text": "especiação simpátrica, mas não seleção natural."
+      },
+      {
+        "id": "e",
+        "text": "seleção natural, mas não especiação alopátrica."
+      }
+    ],
+    "pages": [
+      16
+    ],
+    "statement": "Leia o trecho extraído do livro O maior espetáculo da Terra, do biólogo evolutivo e escritor britânico Richard Dawkins.\n\n“… imaginemos que toda a terra firme fosse reunida em um imenso continente no meio de um mar sem outros acidentes geográficos. Não há ilhas perto da costa, nem lagos ou cordilheiras em terra: nada para quebrar a monótona, uniforme vastidão. Em um mundo assim, um animal pode ir facilmente de uma parte a qualquer outra, limitado apenas pela distância, jamais tolhido por barreiras inóspitas. Esse não é um mundo favorável à evolução. A vida na Terra seria uma tremenda chatice se não houvesse ilhas.”\n(O maior espetáculo da Terra. 2009.)\n\nA afirmação de que “esse não é um mundo favorável à evolução” baseia-se na premissa de que, em um mundo assim, onde animais de reprodução sexuada podem ir facilmente de uma parte a qualquer outra, pode ocorrer",
+    "statementComplete": true
+  },
+  {
+    "number": 46,
+    "topicId": "qui_estequiometria",
+    "subject": "Química",
+    "chapter": "Separação de Misturas",
+    "title": "Óleo de amendoim com etanol",
+    "concept": "Extração com solvente dissolve só o componente desejado. Depois, o líquido mais volátil (maior pressão de vapor) evapora e deixa o outro.",
+    "steps": [
+      "Triturar, adicionar etanol, coar, evaporar o etanol e recolher o óleo.",
+      "Preencher uma lacuna por vez.",
+      "Triturar aumenta a superfície de contato. Retirar o óleo com etanol é extração com solvente. O etanol evapora antes porque tem maior pressão de vapor.",
+      "Aumenta – extração com solvente – pressão de vapor.",
+      "Alternativa C."
+    ],
+    "trap": "Maior pressão de vapor significa menor temperatura de ebulição. A alternativa B erra só nesse ponto.",
+    "retrieval": [
+      "Por que triturar acelera a extração?",
+      "Que relação há entre pressão de vapor e ebulição?"
+    ],
+    "transfer": "Exercício autoral: Coar café é filtração ou extração?",
+    "criteria": [
+      "Extração, quando a água dissolve o café.",
+      "Filtração, quando o papel retém o pó."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "diminui – extração com solvente – pressão de vapor."
+      },
+      {
+        "id": "b",
+        "text": "aumenta – extração com solvente – temperatura de ebulição."
+      },
+      {
+        "id": "c",
+        "text": "aumenta – extração com solvente – pressão de vapor."
+      },
+      {
+        "id": "d",
+        "text": "aumenta – filtração – temperatura de ebulição."
+      },
+      {
+        "id": "e",
+        "text": "diminui – filtração – pressão de vapor."
+      }
+    ],
+    "pages": [
+      16
+    ],
+    "statement": "Considere o seguinte procedimento, realizado para a obtenção de óleo de amendoim em pequena escala.\n\n1. \u0007Remover as cascas e as peles dos grãos de amendoim.\n\n2. \u0007Transferir os grãos para um almofariz, acrescentar etanol e triturar bem com um pistilo.\n\n3. \u0007Coar a mistura do almofariz, recolhendo o líquido coado em um prato.\n\n4. \u0007Deixar o prato exposto ao ambiente até que o etanol evapore completamente.\n\n5. \u0007Recolher, com uma seringa, o óleo de amendoim que restou no prato.\n\nA trituração dos grãos favorece a dissolução do óleo no etanol, pois ______ a superfície de contato, tornando o processo de separação de misturas, chamado ______, mais rápido. A separação da mistura do óleo com o álcool é possível porque o etanol possui maior ______ do que o óleo.\n\nAs lacunas do texto são preenchidas, respectivamente, por:",
+    "statementComplete": true
+  },
+  {
+    "number": 47,
+    "topicId": "qui_estequiometria",
+    "subject": "Química",
+    "chapter": "Determinação de Fórmulas Químicas",
+    "title": "Quantas águas no lactato de cálcio",
+    "concept": "No sal hidratado, x é a razão entre mols de água e mols de sal anidro.",
+    "steps": [
+      "Hidratado: 30,8 g. Anidro: 21,8 g. Água perdida: 9,0 g.",
+      "Converter as duas massas em mols.",
+      "Lactato de cálcio, Ca(C₃H₅O₃)₂: 40 + 2 × 89 = 218 g/mol, logo 21,8 g = 0,1 mol. Água: 9,0/18 = 0,5 mol.",
+      "x = 0,5/0,1 = 5.",
+      "Alternativa B."
+    ],
+    "trap": "O colchete tem índice 2: são dois íons lactato. Esquecer isso leva a massa molar errada.",
+    "retrieval": [
+      "Qual a massa molar do íon lactato?",
+      "Por que a massa que some é água?"
+    ],
+    "transfer": "Exercício autoral: 25,0 g de CuSO₄·xH₂O deixam 16,0 g de CuSO₄ (160 g/mol). Quanto vale x?",
+    "criteria": [
+      "0,1 mol de sal e 0,5 mol de água.",
+      "x = 5."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "3."
+      },
+      {
+        "id": "b",
+        "text": "5."
+      },
+      {
+        "id": "c",
+        "text": "1."
+      },
+      {
+        "id": "d",
+        "text": "2."
+      },
+      {
+        "id": "e",
+        "text": "4."
+      }
+    ],
+    "pages": [
+      16
+    ],
+    "statement": "Considere a fórmula do sal lactato de cálcio hidratado, empregado como repositor de cálcio.\n\n[H₃C–CH(OH)–COO⁻]₂ Ca²⁺ · xH₂O (lactato de cálcio hidratado)\n\nQuando aquecido a 120 ºC, o sal hidratado transforma-se no sal anidro. Em um experimento, 30,8 g de lactato de cálcio hidratado foram aquecidos, originando 21,8 g de sal anidro. Logo, o valor de x na fórmula apresentada é igual a",
+    "statementComplete": true
+  },
+  {
+    "number": 48,
+    "topicId": "qui_radioatividade",
+    "subject": "Química",
+    "chapter": "Radioatividade: o Estudo das Radiações",
+    "title": "Emissão beta e o cobalto-60",
+    "concept": "Na emissão β⁻, um nêutron vira próton: o número de massa não muda e o número atômico aumenta 1.",
+    "steps": [
+      "Procura-se um par com mesma massa e número atômico maior em 1.",
+      "Comparar primeiro as massas.",
+      "Só fósforo-30/silício-30 e cobalto-60/níquel-60 mantêm a massa. P (15) → Si (14) diminui; Co (27) → Ni (28) aumenta.",
+      "A transformação com emissão β⁻ é cobalto-60 em níquel-60.",
+      "Alternativa E."
+    ],
+    "trap": "Fósforo-30 em silício-30 mantém a massa, mas o número atômico cai: é emissão de pósitron (β⁺).",
+    "retrieval": [
+      "O que muda no núcleo com a emissão β⁻?",
+      "Que emissão leva rádio-226 a radônio-222?"
+    ],
+    "transfer": "Exercício autoral: Em que se transforma o carbono-14 ao emitir β⁻?",
+    "criteria": [
+      "Massa 14, número atômico 7.",
+      "Nitrogênio-14."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "hidrogênio-3 em hidrogênio-2."
+      },
+      {
+        "id": "b",
+        "text": "rádio-226 em radônio-222."
+      },
+      {
+        "id": "c",
+        "text": "carbono-13 em carbono-14."
+      },
+      {
+        "id": "d",
+        "text": "fósforo-30 em silício-30."
+      },
+      {
+        "id": "e",
+        "text": "cobalto-60 em níquel-60."
+      }
+    ],
+    "pages": [
+      16
+    ],
+    "statement": "Uma explicação para a emissão de partículas β⁻ (elétrons) por núcleos instáveis é a conversão de um nêutron do núcleo atômico em um próton e um elétron, segundo o processo representado, em que o próton fica no núcleo e o elétron é emitido.\n\n¹₀n → ¹₁p + ⁰₋₁e\n\nOcorre, com emissão de partículas β⁻, a transformação de",
+    "statementComplete": true
+  },
+  {
+    "number": 49,
+    "topicId": "qui_polaridade_geometria",
+    "subject": "Química",
+    "chapter": "Ligações Químicas e Alotropia",
+    "title": "Iônica, covalente ou as duas",
+    "concept": "Metal com ametal costuma dar ligação iônica; ametal com ametal, covalente. Sais de amônio têm as duas: covalente dentro do NH₄⁺ e iônica entre os íons.",
+    "steps": [
+      "Substâncias: HCCℓ₃, CaCℓ₂ e NH₄Cℓ.",
+      "Classificar cada uma.",
+      "HCCℓ₃: só ametais, covalente (tipo 1). CaCℓ₂: Ca²⁺ e Cℓ⁻, iônica (tipo 2). NH₄Cℓ: íon amônio e cloreto (tipo 3).",
+      "Ordem: HCCℓ₃, CaCℓ₂ e NH₄Cℓ.",
+      "Alternativa A."
+    ],
+    "trap": "NH₄Cℓ não tem metal e, mesmo assim, é iônico. Quem procura só metal o classifica como tipo 1.",
+    "retrieval": [
+      "Que ligações há no íon amônio?",
+      "Por que CaCℓ₂ não tem ligação covalente?"
+    ],
+    "transfer": "Exercício autoral: Classifique NaOH.",
+    "criteria": [
+      "Iônica entre Na⁺ e OH⁻.",
+      "Covalente entre O e H: tipo 3."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "HCCℓ₃, CaCℓ₂ e NH₄Cℓ"
+      },
+      {
+        "id": "b",
+        "text": "NH₄Cℓ, CaCℓ₂ e HCCℓ₃"
+      },
+      {
+        "id": "c",
+        "text": "CaCℓ₂, NH₄Cℓ e HCCℓ₃"
+      },
+      {
+        "id": "d",
+        "text": "HCCℓ₃, NH₄Cℓ e CaCℓ₂"
+      },
+      {
+        "id": "e",
+        "text": "NH₄Cℓ, HCCℓ₃ e CaCℓ₂"
+      }
+    ],
+    "pages": [
+      17
+    ],
+    "statement": "Substâncias compostas podem ser de três tipos:\n\nTipo 1: \u0007substância composta que apresenta apenas ligações covalentes.\n\nTipo 2: \u0007substância composta que apresenta apenas ligações iônicas.\n\nTipo 3: \u0007substância composta que apresenta ligações iônicas e covalentes.\n\nSão exemplos de substâncias compostas dos tipos 1, 2 e 3, respectivamente,",
+    "statementComplete": true
+  },
+  {
+    "number": 50,
+    "topicId": "qui_organica_reacoes",
+    "subject": "Química",
+    "chapter": "Reações de Oxidação em Hidrocarbonetos",
+    "title": "Do alcino à acetona",
+    "concept": "A hidratação de um alcino forma um enol, que se rearranja em cetona (tautomeria). O carbono da carbonila é o que recebeu a hidroxila.",
+    "steps": [
+      "Produto geral: R–(C=O)–CH₂–R’. Acetona: CH₃–(C=O)–CH₃.",
+      "Comparar as duas fórmulas, pedaço por pedaço.",
+      "R = CH₃. O lado CH₂–R’ precisa ser CH₃, logo R’ = H.",
+      "R e R’ são CH₃ e H: o alcino é o propino.",
+      "Alternativa D."
+    ],
+    "trap": "Com R’ = CH₃, o produto teria 4 carbonos: butanona. O CH₂ já conta como carbono.",
+    "retrieval": [
+      "Que alcino dá acetona?",
+      "O que é um enol?"
+    ],
+    "transfer": "Exercício autoral: Que produto se forma se R = CH₃ e R’ = CH₃?",
+    "criteria": [
+      "CH₃–CO–CH₂–CH₃.",
+      "Butanona."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "H e H"
+      },
+      {
+        "id": "b",
+        "text": "C₂H₅ e C₃H₇"
+      },
+      {
+        "id": "c",
+        "text": "CH₃ e C₂H₅"
+      },
+      {
+        "id": "d",
+        "text": "CH₃ e H"
+      },
+      {
+        "id": "e",
+        "text": "CH₃ e CH₃"
+      }
+    ],
+    "pages": [
+      17
+    ],
+    "statement": "Um dos métodos de obtenção de cetonas em laboratório consiste na hidratação catalítica de alcinos, representada genericamente por:\n\nR–C≡C–R’ + HOH → R–C(OH)=CH–R’ → R–(C=O)–CH₂–R’\n\nPara que a cetona formada nessa reação seja a acetona, R e R’ devem ser, respectivamente,",
+    "statementComplete": true
+  },
+  {
+    "number": 51,
+    "topicId": "fis_cinematica",
+    "subject": "Física",
+    "chapter": "Movimento Uniformemente Variado",
+    "title": "A saída da trave",
+    "concept": "No lançamento horizontal, a queda é acelerada (h = gt²/2) e o avanço é uniforme (d = v₀t). O tempo liga os dois.",
+    "steps": [
+      "Centro de massa: de 1,8 m para 1,0 m de altura; avanço de 2,0 m.",
+      "Achar o tempo pela queda.",
+      "Queda: 1,8 − 1,0 = 0,8 m. 0,8 = 5t², t = 0,4 s.",
+      "v₀ = 2,0/0,4 = 5,0 m/s.",
+      "Alternativa C."
+    ],
+    "trap": "A altura de queda não é 1,8 m: ao tocar o solo, o centro de massa ainda está a 1,0 m.",
+    "retrieval": [
+      "Por que a velocidade horizontal não muda?",
+      "Que distância vertical o centro de massa cai?"
+    ],
+    "transfer": "Exercício autoral: Com a mesma v₀, qual o avanço se a queda fosse de 1,8 m?",
+    "criteria": [
+      "t = 0,6 s.",
+      "3,0 m."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "6,0 m/s."
+      },
+      {
+        "id": "b",
+        "text": "3,0 m/s."
+      },
+      {
+        "id": "c",
+        "text": "5,0 m/s."
+      },
+      {
+        "id": "d",
+        "text": "2,0 m/s."
+      },
+      {
+        "id": "e",
+        "text": "4,0 m/s."
+      }
+    ],
+    "pages": [
+      17
+    ],
+    "statement": "Em treinamento para uma prova de trave olímpica, uma atleta faz uma saída do aparelho, representada em quatro imagens numeradas de I a IV, em que o ponto vermelho representa o centro de massa do corpo da atleta. A imagem I representa o instante em que a atleta perde contato com a trave, quando seu centro de massa apresenta velocidade horizontal v₀. A imagem IV representa o instante em que ela toca o solo.\n\n[Figura: na imagem I, o centro de massa está a 1,8 m do solo; na IV, a 1,0 m. A distância horizontal entre as duas posições é 2,0 m. Fora de escala.]\n(https://docplayer.com.br. Adaptado.)\n\nConsiderando que nesse movimento somente a força peso atua sobre a atleta e adotando g = 10 m/s², o valor de v₀ é",
+    "statementComplete": true
+  },
+  {
+    "number": 52,
+    "topicId": "fis_termodinamica_gases",
+    "subject": "Física",
+    "chapter": "Primeira Lei da Termodinâmica",
+    "title": "Aquecer um gás sem expandir",
+    "concept": "A volume constante não há trabalho: todo o calor vira energia interna, Q = n·c_V·ΔT. A variação de temperatura sai de ΔP·V = n·R·ΔT.",
+    "steps": [
+      "n = 4 mol; V = 20 × 10⁻³ m³; P vai de 2 a 6 × 10⁵ Pa; R = 8; c_V = 12 J/(mol·K).",
+      "Achar n·ΔT pela equação dos gases.",
+      "ΔP·V = 4 × 10⁵ × 20 × 10⁻³ = 8 000 J. n·ΔT = 8 000/8 = 1 000 mol·K.",
+      "Q = 12 × 1 000 = 12 000 J.",
+      "Alternativa D."
+    ],
+    "trap": "O segmento vertical no diagrama P × V tem área zero: não há trabalho a somar.",
+    "retrieval": [
+      "Quanto vale ΔT?",
+      "Por que o trabalho é nulo?"
+    ],
+    "transfer": "Exercício autoral: E se a pressão final fosse 4 × 10⁵ Pa?",
+    "criteria": [
+      "ΔP·V = 4 000 J.",
+      "Q = 6 000 J."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "16 000 J."
+      },
+      {
+        "id": "b",
+        "text": "14 000 J."
+      },
+      {
+        "id": "c",
+        "text": "18 000 J."
+      },
+      {
+        "id": "d",
+        "text": "12 000 J."
+      },
+      {
+        "id": "e",
+        "text": "10 000 J."
+      }
+    ],
+    "pages": [
+      18
+    ],
+    "statement": "Em um recipiente de paredes rígidas, estão confinados 4 mols de um gás monoatômico ideal que, ao absorver determinada quantidade de calor, sofreu uma transformação isovolumétrica entre dois estados, I e II, representada no diagrama P × V.\n\n[Diagrama: volume constante de 20 × 10⁻³ m³; a pressão passa de 2 × 10⁵ Pa (estado I) para 6 × 10⁵ Pa (estado II).]\n\nAdotando os valores R = 8 J/(mol·K) para a constante universal dos gases e c_V = 12 J/(mol·K) para o calor específico molar desse gás a volume constante, a quantidade de calor absorvida pelo gás para que sofresse tal transformação foi de",
+    "statementComplete": true
+  },
+  {
+    "number": 53,
+    "topicId": "fis_optica_geometrica",
+    "subject": "Física",
+    "chapter": "Refração: Fundamentos, Leis e Aplicações",
+    "title": "Do ângulo limite ao ângulo de refração",
+    "concept": "Ângulo limite: sen L = n_menor/n_maior. Lei de Snell: n₁·sen i = n₂·sen r.",
+    "steps": [
+      "Ângulo limite do bloco para o ar: 30°. Incidência no ar: 60°.",
+      "Usar o ângulo limite para achar o índice do bloco.",
+      "sen 30° = 1/n, logo n = 2.",
+      "1 × √3/2 = 2 × sen r → sen r = √3/4. Pela tabela, r = 25,6°.",
+      "Alternativa A."
+    ],
+    "trap": "30° é o ângulo limite, medido dentro do bloco. Marcar 30° para r confunde as duas situações.",
+    "retrieval": [
+      "Por que n do bloco é 2?",
+      "r pode chegar a 30°? Em que caso?"
+    ],
+    "transfer": "Exercício autoral: Com esse bloco, qual sen r se a incidência for de 45°?",
+    "criteria": [
+      "sen r = (√2/2)/2.",
+      "√2/4."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "25,6º"
+      },
+      {
+        "id": "b",
+        "text": "29,3º"
+      },
+      {
+        "id": "c",
+        "text": "30,0º"
+      },
+      {
+        "id": "d",
+        "text": "35,3º"
+      },
+      {
+        "id": "e",
+        "text": "45,0º"
+      }
+    ],
+    "pages": [
+      18
+    ],
+    "statement": "A figura representa um raio de luz monocromática propagando-se pelo ar (n = 1), incidindo na superfície de um bloco feito de material homogêneo e transparente com um ângulo de incidência de 60º e refratando-se com um ângulo de refração r.\n\n| r | 25,6º | 29,3º | 30,0º | 35,3º | 45,0º | 60,0º |\n| sen (r) | √3/4 | √6/5 | 1/2 | √3/3 | √2/2 | √3/2 |\n\nSabendo que o ângulo limite de incidência para refração da luz desse bloco para o ar é de 30º e considerando os valores indicados na tabela, o valor de r, quando o ângulo de incidência no ar for 60º, é",
+    "statementComplete": true
+  },
+  {
+    "number": 54,
+    "topicId": "fis_ondas_fundamentos",
+    "subject": "Física",
+    "chapter": "Equação Fundamental da Ondulatória",
+    "title": "Duas cordas, o mesmo tempo",
+    "concept": "A velocidade de propagação é distância dividida por tempo. Frequência e comprimento de onda podem ser diferentes com velocidade igual.",
+    "steps": [
+      "As duas ondas percorreram a mesma distância L no mesmo intervalo de tempo.",
+      "Aplicar v = L/Δt a cada corda.",
+      "v₁ = L/Δt e v₂ = L/Δt.",
+      "v₂ = 1,0 · v₁.",
+      "Alternativa A."
+    ],
+    "trap": "A figura 1 tem 2,5 ondas e a figura 2 tem 4: a razão 1,6 é entre as frequências, não entre as velocidades.",
+    "retrieval": [
+      "O que muda entre as duas cordas?",
+      "Qual a razão entre os comprimentos de onda?"
+    ],
+    "transfer": "Exercício autoral: Se λ₁ = L/2,5 e λ₂ = L/4, quanto é f₂/f₁?",
+    "criteria": [
+      "v igual: f₂/f₁ = λ₁/λ₂.",
+      "1,6."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "v₂ = 1,0 · v₁"
+      },
+      {
+        "id": "b",
+        "text": "v₂ = 0,6 · v₁"
+      },
+      {
+        "id": "c",
+        "text": "v₂ = 0,8 · v₁"
+      },
+      {
+        "id": "d",
+        "text": "v₂ = 1,2 · v₁"
+      },
+      {
+        "id": "e",
+        "text": "v₂ = 1,6 · v₁"
+      }
+    ],
+    "pages": [
+      19
+    ],
+    "statement": "Duas pessoas estão paradas de frente e à mesma distância de uma parede vertical, segurando, cada uma, a extremidade de uma corda elástica, que tem a outra extremidade fixa nessa parede, na posição horizontal e em repouso. Simultaneamente, essas pessoas começam a fazer essas cordas oscilarem e, em um mesmo intervalo de tempo, as duas cordas assumem as configurações mostradas nas figuras 1 e 2.\n\n[Figura 1: a corda, de comprimento L, exibe 2,5 comprimentos de onda. Figura 2: no mesmo comprimento L, a corda exibe 4 comprimentos de onda.]\n\nSendo v₁ e v₂ as velocidades de propagação das ondas nas cordas nas figuras 1 e 2, respectivamente, temos que:",
+    "statementComplete": true
+  },
+  {
+    "number": 55,
+    "topicId": "fis_eletromagnetismo",
+    "subject": "Física",
+    "chapter": "Ímãs, Campo de Indução Magnético devido a Ímãs e Campo Magnético Terrestre",
+    "title": "Como o microfone gera corrente",
+    "concept": "Indução eletromagnética (Faraday): variação do fluxo magnético numa bobina gera tensão; em circuito fechado, corrente.",
+    "steps": [
+      "O som move a membrana, que move a bobina dentro do campo do ímã.",
+      "Perguntar o que muda na bobina ao oscilar.",
+      "A posição dela em relação ao ímã varia, e com isso varia o fluxo magnético que a atravessa.",
+      "Fluxo variável → tensão induzida → corrente induzida.",
+      "Alternativa B."
+    ],
+    "trap": "Bobina parada, mesmo com ímã forte, não gera corrente: o que conta é a variação do fluxo.",
+    "retrieval": [
+      "O que diz a lei de Faraday?",
+      "Que transformação de energia ocorre?"
+    ],
+    "transfer": "Exercício autoral: No alto-falante, a corrente entra e a membrana vibra. Que caminho inverso é esse?",
+    "criteria": [
+      "Energia elétrica vira mecânica.",
+      "Cita a força magnética na bobina."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "provocar a separação dos polos norte e sul do ímã do microfone, gerando uma corrente elétrica induzida entre esses dois polos."
+      },
+      {
+        "id": "b",
+        "text": "provocar uma variação do fluxo magnético através dela, gerando uma tensão elétrica e, consequentemente, uma corrente elétrica induzida."
+      },
+      {
+        "id": "c",
+        "text": "eliminar a tensão elétrica provocada pelo ímã do microfone, criando uma corrente elétrica constante e transformando energia mecânica em elétrica."
+      },
+      {
+        "id": "d",
+        "text": "causar uma variação na constante elástica da membrana oscilante, transformando ondas sonoras em sinais elétricos."
+      },
+      {
+        "id": "e",
+        "text": "gerar uma variação do comprimento do fio a ser percorrido pela corrente, modificando sua resistência elétrica e possibilitando o movimento dos elétrons desse fio."
+      }
+    ],
+    "pages": [
+      19
+    ],
+    "statement": "O microfone é um dispositivo capaz de converter ondas sonoras em sinais elétricos, transmitindo informações para um alto-falante ou um gravador. Ele é constituído por uma membrana oscilante, uma bobina e um ímã. Quando ondas sonoras atingem a membrana oscilante, ela passa a vibrar, fazendo a bobina oscilar com a mesma frequência das ondas na região onde atua o campo magnético criado pelo ímã do microfone, gerando uma corrente elétrica induzida.\n(https://ossia.com.br)\n\nEssa corrente é produzida devido ao fato de a vibração da bobina",
+    "statementComplete": true
+  },
+  {
+    "number": 56,
+    "topicId": "mat_funcoes",
+    "subject": "Matemática",
+    "chapter": "Função Constante e Função Afim",
+    "title": "Prédios ultrapassam casas",
+    "concept": "Crescimento linear tem variação constante por ano. A diferença entre duas retas também cresce de modo linear.",
+    "steps": [
+      "Horizontais: 1,3 milhão em 2010 e 1,38 em 2020. Verticais: 1 milhão em 2010 e 1,38 em 2020.",
+      "Calcular o aumento anual de cada uma.",
+      "Horizontais: 80 mil/10 = 8 mil por ano. Verticais: 380 mil/10 = 38 mil por ano. Diferença: 30 mil por ano.",
+      "Iguais em 2020; dois anos depois, 2 × 30 = 60 mil.",
+      "Alternativa E."
+    ],
+    "trap": "De 2020 a 2022 são dois anos. Parar em 30 mil é esquecer um deles.",
+    "retrieval": [
+      "Em que ano os totais se igualam?",
+      "Qual a taxa anual das verticais?"
+    ],
+    "transfer": "Exercício autoral: Pelo modelo, qual a diferença em 2025?",
+    "criteria": [
+      "5 × 30 mil.",
+      "150 mil."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "16 mil."
+      },
+      {
+        "id": "b",
+        "text": "40 mil."
+      },
+      {
+        "id": "c",
+        "text": "160 mil."
+      },
+      {
+        "id": "d",
+        "text": "6 mil."
+      },
+      {
+        "id": "e",
+        "text": "60 mil."
+      }
+    ],
+    "pages": [
+      20
+    ],
+    "statement": "De acordo com modelos de projeções lineares de crescimento, estima-se que, em 2021, o número de unidades residenciais verticais já supere o de unidades residenciais horizontais na cidade de São Paulo, como mostra o gráfico.\n\n[Dados em destaque no gráfico: em 2010, 1,3 milhão de unidades horizontais e 1 milhão de verticais; em 2020, 1,38 milhão de cada tipo.]\n\nQuantidade de unidades residenciais na cidade de São Paulo\n(www.nexojornal.com.br. Adaptado.)\n\nUsando esses mesmos modelos e os dados em destaque no gráfico, a estimativa para 2022 é de que o total de unidades residenciais verticais supere o de unidades residenciais horizontais na cidade de São Paulo em",
+    "statementComplete": true
+  },
+  {
+    "number": 57,
+    "topicId": "mat_geometria_analitica",
+    "subject": "Matemática",
+    "chapter": "Introdução à Geometria Analítica",
+    "title": "O inversor de Peaucellier",
+    "concept": "A equação (x − a)² + (y − b)² = r² representa a circunferência de centro (a, b) e raio r.",
+    "steps": [
+      "PA = 10; BD = 12, logo DM = 6; PD = x; AM = y. As diagonais do losango são perpendiculares.",
+      "Montar o triângulo retângulo PMA.",
+      "PM = PD + DM = x + 6. Pitágoras: (x + 6)² + y² = 10².",
+      "Centro (–6, 0) e raio 10 cm.",
+      "Alternativa A."
+    ],
+    "trap": "x + 6 = x − (−6): o centro tem abscissa negativa. O 100 é o quadrado do raio.",
+    "retrieval": [
+      "Por que o ângulo em M é reto?",
+      "Quanto vale PM em função de x?"
+    ],
+    "transfer": "Exercício autoral: Qual o centro e o raio de (x − 2)² + (y + 3)² = 49?",
+    "criteria": [
+      "Centro (2, −3).",
+      "Raio 7."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "circunferência de centro (– 6, 0) e raio igual a 10 cm."
+      },
+      {
+        "id": "b",
+        "text": "elipse de centro (– 6, 4) e eixo maior igual a 10 cm."
+      },
+      {
+        "id": "c",
+        "text": "circunferência de centro (0, 6) e raio igual a 10 cm."
+      },
+      {
+        "id": "d",
+        "text": "elipse de centro (0, – 6) e eixo menor igual a 4 cm."
+      },
+      {
+        "id": "e",
+        "text": "circunferência de centro (0, – 6) e raio igual a 10 cm."
+      }
+    ],
+    "pages": [
+      20
+    ],
+    "statement": "O inversor de Peaucellier é um mecanismo articulado, inventado no século XIX, que permite transformar movimento retilíneo em movimento circular. O mecanismo é composto por seis barras articuladas e um ponto fixo.\n(https://pt.wikipedia.org)\n\nNa figura 1, P é o ponto fixo do mecanismo, A, B, C e D são as quatro articulações, que são pontos móveis, ABCD é um losango e PA = PC. A figura 2 mostra um inversor de Peaucellier em que os segmentos PB e AC são diagonais do quadrilátero PABC, PA = PC = 10 cm, BD = 12 cm e M é ponto médio dos segmentos AC e BD.\n\nSendo PD = x e AM = y, ambos em centímetros, no sistema cartesiano de eixos ortogonais Oxy, origem O(0, 0) e semieixo positivo Ox contendo a diagonal BD, o gráfico da equação que relaciona x e y é uma",
+    "statementComplete": true
+  },
+  {
+    "number": 58,
+    "topicId": "mat_dados_probabilidade",
+    "subject": "Matemática",
+    "chapter": "Introdução às Probabilidades",
+    "title": "A chance de sortear uma aluna canhota",
+    "concept": "Probabilidade é a parte sobre o todo. Escrever tudo em função de uma única quantidade evita sistemas longos.",
+    "steps": [
+      "1/4 dos meninos são canhotos; as canhotas são 1/4 dos canhotos; meninos destros são 3/10 do total T.",
+      "Achar os meninos em função de T.",
+      "Destros = 3/4 dos meninos = 3T/10, logo meninos = 4T/10. Meninos canhotos = T/10.",
+      "Esses são 3/4 dos canhotos; as meninas são o outro 1/4, um terço de T/10: T/30. Probabilidade 1/30.",
+      "Alternativa B."
+    ],
+    "trap": "As canhotas são 1/4 do total de canhotos, não 1/4 das meninas nem dos meninos canhotos. Com esse erro, daria 1/40.",
+    "retrieval": [
+      "Que fração da sala são meninos?",
+      "Quantos canhotos há em 30 alunos?"
+    ],
+    "transfer": "Exercício autoral: Numa sala de 30 alunos, quantas meninas destras há nesse modelo?",
+    "criteria": [
+      "Meninas: 18; canhotas: 1.",
+      "17."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "3/5"
+      },
+      {
+        "id": "b",
+        "text": "1/30"
+      },
+      {
+        "id": "c",
+        "text": "1/15"
+      },
+      {
+        "id": "d",
+        "text": "1/10"
+      },
+      {
+        "id": "e",
+        "text": "2/15"
+      }
+    ],
+    "pages": [
+      21
+    ],
+    "statement": "Em uma sala de aula com meninos e meninas, ninguém ambidestro, um quarto dos meninos são canhotos e as meninas canhotas são um quarto do total de estudantes canhotos da sala. O número de meninos destros na sala é igual a três décimos do total de estudantes da sala. Sorteando-se ao acaso um estudante dessa sala, a probabilidade de que seja uma aluna canhota é igual a:",
+    "statementComplete": true
+  },
+  {
+    "number": 59,
+    "topicId": "mat_trigonometria",
+    "subject": "Matemática",
+    "chapter": "Trigonometria no Triângulo Retângulo",
+    "title": "As fases da Lua e o cosseno",
+    "concept": "Testar casos extremos ajuda a escolher a função: cos 0° = 1, cos 90° = 0, cos 180° = −1.",
+    "steps": [
+      "x é a largura da parte iluminada vista da Terra; y, a da parte escura. Juntas, x + y = 2r.",
+      "Projetar o raio que limita a parte iluminada na direção perpendicular à visão.",
+      "Esse raio forma ângulo θ com o disco visível; a projeção mede r·cos θ. A parte clara vai de uma borda ao centro (r) e mais r·cos θ.",
+      "x = r + r cos θ e y = r − r cos θ. Conferindo: θ = 0 dá x = 2r (lua cheia); θ = 90° dá x = r (quarto).",
+      "Alternativa C."
+    ],
+    "trap": "Com seno, θ = 0 daria metade da Lua iluminada, embora Sol e Terra estejam do mesmo lado. O caso extremo elimina as alternativas A, D e E.",
+    "retrieval": [
+      "Quanto dá x + y em qualquer fase?",
+      "Que fase ocorre com θ = 180°?"
+    ],
+    "transfer": "Exercício autoral: Que fração do diâmetro aparece iluminada com θ = 60°?",
+    "criteria": [
+      "x = r + r/2.",
+      "3/4 do diâmetro."
+    ],
+    "difficulty": "medium",
+    "options": [
+      {
+        "id": "a",
+        "text": "x = r – r sen θ e y = r + r sen θ."
+      },
+      {
+        "id": "b",
+        "text": "x = r – r cos θ e y = r + r cos θ."
+      },
+      {
+        "id": "c",
+        "text": "x = r + r cos θ e y = r – r cos θ."
+      },
+      {
+        "id": "d",
+        "text": "x = r + r sen θ e y = r – r sen θ."
+      },
+      {
+        "id": "e",
+        "text": "x = r + sen 2θ e y = r – r sen 2θ."
+      }
+    ],
+    "pages": [
+      21
+    ],
+    "statement": "A órbita da Lua em torno da Terra é elíptica, porém, podemos considerá-la aproximadamente circular, com ciclo completo de aproximadamente 27,3 dias. As imagens a seguir mostram como visualizamos, da Terra, as fases da Lua em função do ângulo θ, com x e y dados em quilômetros.\n\n[Figura: os raios do Sol iluminam metade da Lua, de centro C. O ângulo θ fica entre a direção dos raios do Sol e a direção em que a luz é refletida para a Terra. Vista da Terra, a Lua mostra uma parte iluminada de largura x e uma parte escura de largura y.]\n\nSendo r a medida, em quilômetros, do raio da Lua, os valores de x e y, ambos em função de θ, nesse modelo são",
+    "statementComplete": true
+  },
+  {
+    "number": 60,
+    "topicId": "mat_log_exponenciais",
+    "subject": "Matemática",
+    "chapter": "Introdução ao Modelo Exponencial",
+    "title": "Cliques que dobram distâncias",
+    "concept": "Se o comprimento é multiplicado por k, a área é multiplicada por k².",
+    "steps": [
+      "Cada clique dobra as distâncias. Área inicial: 8 km²; final: 32 768 km².",
+      "Achar o fator de área por clique.",
+      "Distância × 2, área × 4. Após n cliques: 8 × 4ⁿ = 32 768.",
+      "4ⁿ = 4 096 = 2¹² = 4⁶, logo n = 6.",
+      "Alternativa B."
+    ],
+    "trap": "Usar fator 2 para a área daria 12, que está nas alternativas.",
+    "retrieval": [
+      "Por que a área quadruplica?",
+      "Quanto a distância cresceu após 6 cliques?"
+    ],
+    "transfer": "Exercício autoral: Se a área passou de 3 para 192 km², quantos cliques houve?",
+    "criteria": [
+      "4ⁿ = 64.",
+      "3 cliques."
+    ],
+    "difficulty": "easy",
+    "options": [
+      {
+        "id": "a",
+        "text": "12."
+      },
+      {
+        "id": "b",
+        "text": "6."
+      },
+      {
+        "id": "c",
+        "text": "15."
+      },
+      {
+        "id": "d",
+        "text": "13."
+      },
+      {
+        "id": "e",
+        "text": "7."
+      }
+    ],
+    "pages": [
+      21
+    ],
+    "statement": "Cada vez que clicamos com o mouse em um mapa mostrado na tela de um computador, a representação das distâncias no mapa dobram, como ilustra a figura.\n(Google Maps, 2021.)\n\nApós clicar certo número de vezes no mouse desse computador, um quadrado, que no primeiro mapa correspondia na realidade a um quadrado de área igual a 8 km², passa a ser um quadrado com área real correspondente a 32 768 km². Nessa situação, o número de cliques feitos no mouse do computador foi igual a",
+    "statementComplete": true
+  }
+]

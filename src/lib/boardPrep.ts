@@ -27,12 +27,23 @@ export interface ExamPracticeEdition extends ExamEdition {
   isComplete: boolean;
 }
 
+/**
+ * O caderno da edição. A Unesp aplicou 60 objetivas também na 2ª fase de 2021
+ * a 2023, com o mesmo ano, a mesma "V1" e números de 1 a 60: agrupar só pela
+ * versão juntaria as duas provas, e a questão repetida no número sumiria.
+ */
+export function editionVersion(question: Question): string {
+  return isSecondPhase(question) ? '2ª fase' : question.examSource?.version ?? '';
+}
+
+const isSecondPhase = (question: Question) => Boolean(question.examSource?.phase?.startsWith('2ª fase'));
+
 /** Agrupa pelo caderno e mede a cobertura por número oficial, sem contar duplicatas. */
 function groupedEditions(questions: Question[], board: string) {
   const groups = new Map<string, { year: number; version: string; numbers: Set<number> }>();
   for (const q of questions) {
     if (!isOfficialExamQuestion(q, board)) continue;
-    const version = q.examSource!.version ?? '';
+    const version = editionVersion(q);
     const year = q.examSource!.year!;
     const key = `${year}::${version}`;
     const group = groups.get(key) ?? { year, version, numbers: new Set<number>() };
@@ -76,7 +87,7 @@ export function examPracticeEditions(questions: Question[], board: string): Exam
 export function buildExam(questions: Question[], board: string, year: number, version = ''): Question[] {
   const byNumber = new Map<number, Question>();
   for (const q of questions) {
-    if (!isOfficialExamQuestion(q, board) || q.examSource!.year !== year || (q.examSource!.version ?? '') !== version) continue;
+    if (!isOfficialExamQuestion(q, board) || q.examSource!.year !== year || editionVersion(q) !== version) continue;
     const number = q.examSource!.questionNumber!;
     if (!byNumber.has(number)) byNumber.set(number, q);
   }
@@ -171,7 +182,10 @@ export function boardChapterOccurrences(questions: Question[], board: string): {
     .filter(({ numbers }) => completeObjectiveExam(canonical, numbers, 40))
     .map(({ year }) => year));
   for (const question of questions) {
-    if (!isOfficialExamQuestion(question, board)) continue;
+    // A 2ª fase objetiva só existiu em três anos. Somada à 1ª, daria a esses
+    // anos 150 questões contra 90 dos outros, e um capítulo pareceria mais
+    // frequente só por ter tido mais chances de cair.
+    if (!isOfficialExamQuestion(question, board) || isSecondPhase(question)) continue;
     if (completeYears.size > 0 && !completeYears.has(question.examSource!.year!)) continue;
     allYears.add(question.examSource!.year!);
     if (!question.chapter) continue;

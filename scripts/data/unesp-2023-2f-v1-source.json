@@ -1,0 +1,190 @@
+{
+  "board": "UNESP",
+  "year": 2023,
+  "phase": "2ª fase · Conhecimentos Específicos",
+  "version": "V1",
+  "examUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unesp/2023/2fase/UNESP2023_2fase_prova.pdf",
+  "answerKeyUrl": "https://www.curso-objetivo.br/vestibular/resolucao-comentada/unesp/2023/2fase/UNESP2023_2fase_gabarito.pdf",
+  "excludedNumbers": [],
+  "media": [
+    {
+      "page": 3,
+      "url": "/question-media/oficiais/unesp-2023-2f-v1/p03.webp",
+      "sha256": "bc17025d6f2a7e4fe7c1e64f3e58ef189efd41df1e4718567c618665501eddaf"
+    },
+    {
+      "page": 4,
+      "url": "/question-media/oficiais/unesp-2023-2f-v1/p04.webp",
+      "sha256": "7c362298277384ba2b5594e2eb1814d473ce041e0bada18bf387ef294e1820a7"
+    },
+    {
+      "page": 5,
+      "url": "/question-media/oficiais/unesp-2023-2f-v1/p05.webp",
+      "sha256": "5bba1b94195d7fc5916285c822226ed15f830c47b66075aba927b608e8618370"
+    },
+    {
+      "page": 6,
+      "url": "/question-media/oficiais/unesp-2023-2f-v1/p06.webp",
+      "sha256": "d34140a983a90c01e3da1fdf89ceab589a1f1080e984c7566e1b90f727bdab3d"
+    },
+    {
+      "page": 7,
+      "url": "/question-media/oficiais/unesp-2023-2f-v1/p07.webp",
+      "sha256": "4ae462e56d0108f9756066af1d16eb081b8a4127b62f2934ce238f8aff17dcd4"
+    },
+    {
+      "page": 8,
+      "url": "/question-media/oficiais/unesp-2023-2f-v1/p08.webp",
+      "sha256": "853e226f2a4bd7698cf76dbc5de812b816a384023bfc9f0457c69accfac303fd"
+    },
+    {
+      "page": 9,
+      "url": "/question-media/oficiais/unesp-2023-2f-v1/p09.webp",
+      "sha256": "61ba3f91a78c0aaa89b230afd13981380e59771783b8f7f500c8a88adb5c14f5"
+    },
+    {
+      "page": 10,
+      "url": "/question-media/oficiais/unesp-2023-2f-v1/p10.webp",
+      "sha256": "19fd866818c8749e478add13fe6a0444b348f0975428cee4cf55a04787127371"
+    },
+    {
+      "page": 11,
+      "url": "/question-media/oficiais/unesp-2023-2f-v1/p11.webp",
+      "sha256": "d329dd34c2c37e12cf94463c9c6fbcbf2cf3931f3bf880e138e1dc574fa4032e"
+    },
+    {
+      "page": 12,
+      "url": "/question-media/oficiais/unesp-2023-2f-v1/p12.webp",
+      "sha256": "58398d09bcbc30134420bb4ff86b62e1255f618a2e15c3ccf26670bb3ed84360"
+    },
+    {
+      "page": 13,
+      "url": "/question-media/oficiais/unesp-2023-2f-v1/p13.webp",
+      "sha256": "28a3f51f03fe71469e826d00f86c41fca226bcd7fd0ae5fb73cb87f3e8b661e9"
+    },
+    {
+      "page": 14,
+      "url": "/question-media/oficiais/unesp-2023-2f-v1/p14.webp",
+      "sha256": "b369c6d83d7e46f7928c5b9fb11d799bfed30386eed93a2774568e3d1952f30c"
+    },
+    {
+      "page": 15,
+      "url": "/question-media/oficiais/unesp-2023-2f-v1/p15.webp",
+      "sha256": "739e7a0c04533c631ca4b2dc2454d75d220cab20293682c925fe8693967fc9eb"
+    },
+    {
+      "page": 16,
+      "url": "/question-media/oficiais/unesp-2023-2f-v1/p16.webp",
+      "sha256": "37e50310a0cd16da2c22030e1050192ea31573424d0958e47698a70017e2dfbd"
+    },
+    {
+      "page": 17,
+      "url": "/question-media/oficiais/unesp-2023-2f-v1/p17.webp",
+      "sha256": "92f3902cfb9d75adfa833548ef84c43e286089bf280733d06f03fa026d515492"
+    },
+    {
+      "page": 18,
+      "url": "/question-media/oficiais/unesp-2023-2f-v1/p18.webp",
+      "sha256": "7bdb1873dbd43a4cbc12e35010c48a8cec3b549cefa2713a76e77bbab04bfedf"
+    },
+    {
+      "page": 19,
+      "url": "/question-media/oficiais/unesp-2023-2f-v1/p19.webp",
+      "sha256": "717be2f5fa8ea124c2a23f3dff832a97f84392cc7db720cff79a6f52aa413204"
+    },
+    {
+      "page": 20,
+      "url": "/question-media/oficiais/unesp-2023-2f-v1/p20.webp",
+      "sha256": "4e93c925270f7c7c8fb528a78276edd99f6f2cf4a6ff24c8f4cfc08d9241fbfb"
+    },
+    {
+      "page": 21,
+      "url": "/question-media/oficiais/unesp-2023-2f-v1/p21.webp",
+      "sha256": "c3cfb5769a39dcf75702028a3d1291bdcb4fc466d84ebe485698bb1b052068aa"
+    },
+    {
+      "page": 22,
+      "url": "/question-media/oficiais/unesp-2023-2f-v1/p22.webp",
+      "sha256": "49d2da3cf691f6ef29bd4de055d48ffe9c55245e5d01d36696f5b712516e40d5"
+    },
+    {
+      "page": 23,
+      "url": "/question-media/oficiais/unesp-2023-2f-v1/p23.webp",
+      "sha256": "8a8c1d4df97c73848756236f1a3f8fde9b9712c7c8448868e880f6c4cd8d36d5"
+    }
+  ],
+  "idPrefix": "unesp_2023_f2_v1",
+  "sourceFile": "UNESP_2023_2a_fase_V1.pdf",
+  "totalQuestions": 60,
+  "firstNumber": 1,
+  "optionIds": "abcde",
+  "selectedNumbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60
+  ],
+  "answerKeyFormat": "vunesp",
+  "keyMarker": "VNSP2206",
+  "examSha256": "9fcd45bc64beddf584f6db27a90339c5e09e22e2920b4dc4104c1128aaa9641d",
+  "answerKeySha256": "105e36f3377914b5f1dda6b6d8abb0f43c454e5db1c4ae44d7ab468dbf619063",
+  "answerKeyTextFile": "gabaritos/UNESP/unesp-2023-2f-v1.txt",
+  "answerKeyTextSha256": "c0896e31164a20fc9da1c9cff1b61fe65452b7bc55ae29b05def8a14de488d7c",
+  "itemsFile": "scripts/data/unesp-2023-2f-v1-expansao.json"
+}
