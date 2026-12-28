@@ -1,38 +1,10 @@
 import { fireEvent, render, screen, within } from '@testing-library/react';
 import { describe, expect, it } from 'vitest';
-import { AnatomyImmersion } from './AnatomyImmersion';
-import {
-  brazilianBiomesBiology,
-  arachnidsBiology,
-  echinodermsBiology,
-  chordatesFishBiology,
-  tetrapodsBiology,
-  fungiBiology,
-  algaeBiology,
-  lifeCyclesBiology,
-  bryophytesPteridophytesBiology,
-  seedPlantsBiology,
-  plantHormonesBiology,
-  phylogeneticSystematicsBiology,
-  poriferaCnidariaBiology,
-  molluscaBiology,
-  annelidaBiology,
-  arthropodsBiology,
-  historicalEvolutionBiology,
-  evolutionaryMechanismsBiology,
-  airPollutionBiology,
-  climateBioremediationBiology,
-  ecologyLevelsBiology,
-  invasiveControlBiology,
-  populationDynamicsBiology,
-  biomagnificationBiology,
-  carbonCycleBiology,
-  ecologicalSuccessionBiology,
-  eutrophicationBiology,
-  nitrogenCycleBiology,
-  photosynthesisBiology,
-  waterCyclePollutionBiology,
-} from './biologyAtlasChapters';
+import { AnatomyImmersion, type AnatomyChapter } from './AnatomyImmersion';
+import { annelidaBiology, arachnidsBiology, arthropodsBiology, echinodermsBiology, molluscaBiology, poriferaCnidariaBiology } from './animalAtlasChapters';
+import { airPollutionBiology, biomagnificationBiology, brazilianBiomesBiology, carbonCycleBiology, climateBioremediationBiology, ecologicalSuccessionBiology, ecologyLevelsBiology, eutrophicationBiology, evolutionaryMechanismsBiology, historicalEvolutionBiology, invasiveControlBiology, nitrogenCycleBiology, photosynthesisBiology, phylogeneticSystematicsBiology, populationDynamicsBiology, waterCyclePollutionBiology } from './ecoAtlasChapters';
+import { algaeBiology, bryophytesPteridophytesBiology, fungiBiology, lifeCyclesBiology, plantHormonesBiology, seedPlantsBiology } from './greenAtlasChapters';
+import { chordatesFishBiology, tetrapodsBiology } from './vertebrateAtlasChapters';
 import { aboBloodGroupsBiology, epistasisBiology, geneMutationBiology, geneticLinkageBiology, mendelFirstLawBiology, mendelSecondLawBiology, nondisjunctionBiology, nucleicAcidsBiology, sexLinkedBiology } from './heredityAtlasChapters';
 import { embryologyBiology, protozoaDiseasesBiology, virusBiology } from './microAtlasChapters';
 import { phloemBiology, plantHistologyBiology } from './tissueAtlasChapters';
@@ -175,28 +147,6 @@ describe('visuais de anatomia humana', () => {
     expect(screen.getByRole('button', { name: /Inspecionar fenótipo recessivo/i })).toBeInTheDocument();
   });
 
-  it('percorre fixação, nitrificação e desnitrificação no Ciclo do Nitrogênio', () => {
-    expect(immersiveSceneFor('bio-ecologia-ciclo-nitrogenio')).not.toBeNull();
-    render(<AnatomyImmersion chapter={nitrogenCycleBiology} />);
-    expect(screen.getByText('N₂ → NH₃')).toBeInTheDocument();
-    expect(screen.getByRole('button', { name: /Inspecionar nódulos de rhizobium/i })).toBeInTheDocument();
-    fireEvent.click(screen.getByRole('button', { name: 'Ver nitrificação' }));
-    expect(screen.getByText('NH₄⁺ → NO₃⁻')).toBeInTheDocument();
-    expect(screen.getByRole('button', { name: /Inspecionar rizosfera nitrificante/i })).toBeInTheDocument();
-    fireEvent.click(screen.getByRole('button', { name: 'Ver desnitrificação' }));
-    expect(screen.getByText('NO₃⁻ → N₂')).toBeInTheDocument();
-  });
-
-  it('separa fase clara nos tilacoides e Ciclo de Calvin no estroma em Fotossíntese', () => {
-    expect(immersiveSceneFor('summary-biologia-bioenergetica-fotossintese-e-quimiossintese')).not.toBeNull();
-    render(<AnatomyImmersion chapter={photosynthesisBiology} />);
-    expect(screen.getByText('H₂O → O₂')).toBeInTheDocument();
-    expect(screen.getByRole('button', { name: /Inspecionar tilacoides/i })).toBeInTheDocument();
-    fireEvent.click(screen.getByRole('button', { name: 'Ver Ciclo de Calvin' }));
-    expect(screen.getByText('CO₂ → Glicose')).toBeInTheDocument();
-    expect(screen.getByRole('button', { name: /Inspecionar estroma/i })).toBeInTheDocument();
-  });
-
   it('mostra codominância na membrana e aglutinação no Sistema ABO', () => {
     expect(immersiveSceneFor('summary-biologia-alelos-multiplos-e-heranca-dos-grupos-sanguineos')).not.toBeNull();
     render(<AnatomyImmersion chapter={aboBloodGroupsBiology} />);
@@ -204,26 +154,6 @@ describe('visuais de anatomia humana', () => {
     expect(screen.getByRole('button', { name: /Inspecionar hemácia ab/i })).toBeInTheDocument();
     fireEvent.click(screen.getByRole('button', { name: 'Ver aglutinação' }));
     expect(screen.getByText('Antígeno + Ig')).toBeInTheDocument();
-  });
-
-  it('percorre captura, respiração e reservatórios no Ciclo do Carbono', () => {
-    expect(immersiveSceneFor('bio-ecologia-ciclo-carbono')).not.toBeNull();
-    render(<AnatomyImmersion chapter={carbonCycleBiology} />);
-    expect(screen.getByText('CO₂ → Orgânico')).toBeInTheDocument();
-    fireEvent.click(screen.getByRole('button', { name: 'Ver respiração' }));
-    expect(screen.getByText('Orgânico → CO₂')).toBeInTheDocument();
-    fireEvent.click(screen.getByRole('button', { name: 'Ver reservatórios' }));
-    expect(screen.getByText('Fósseis → CO₂')).toBeInTheDocument();
-  });
-
-  it('compara lago equilibrado e floração com hipóxia em Eutrofização', () => {
-    expect(immersiveSceneFor('bio-ecologia-eutrofizacao')).not.toBeNull();
-    render(<AnatomyImmersion chapter={eutrophicationBiology} />);
-    expect(screen.getByText('O₂ alto')).toBeInTheDocument();
-    expect(screen.getByRole('button', { name: /Inspecionar macrófitas/i })).toBeInTheDocument();
-    fireEvent.click(screen.getByRole('button', { name: 'Ver eutrofização' }));
-    expect(screen.getByText('DBO ↑ · O₂ ↓')).toBeInTheDocument();
-    expect(screen.getByRole('button', { name: /Inspecionar floração de algas/i })).toBeInTheDocument();
   });
 
   it('mostra segregação independente e proporção 9:3:3:1 na Segunda Lei de Mendel', () => {
@@ -256,36 +186,6 @@ describe('visuais de anatomia humana', () => {
     expect(screen.getByRole('button', { name: /Inspecionar cromátides recombinantes/i })).toBeInTheDocument();
   });
 
-  it('distingue bioacumulação no tecido e salto trófico em Biomagnificação', () => {
-    expect(immersiveSceneFor('bio-ecologia-biomagnificacao')).not.toBeNull();
-    render(<AnatomyImmersion chapter={biomagnificationBiology} />);
-    expect(screen.getByText('Absorção > saída')).toBeInTheDocument();
-    expect(screen.getByRole('button', { name: /Inspecionar tecido adiposo/i })).toBeInTheDocument();
-    fireEvent.click(screen.getByRole('button', { name: 'Ver cadeia trófica' }));
-    expect(screen.getByText('×10 por nível')).toBeInTheDocument();
-    expect(screen.getByRole('button', { name: /Inspecionar predador de topo/i })).toBeInTheDocument();
-  });
-
-  it('compara pioneiras na rocha e floresta clímax em Sucessão Ecológica', () => {
-    expect(immersiveSceneFor('bio-ecologia-sucessao')).not.toBeNull();
-    render(<AnatomyImmersion chapter={ecologicalSuccessionBiology} />);
-    expect(screen.getByText('Rocha → solo')).toBeInTheDocument();
-    expect(screen.getByRole('button', { name: /Inspecionar liquens pioneiros/i })).toBeInTheDocument();
-    fireEvent.click(screen.getByRole('button', { name: 'Ver comunidade clímax' }));
-    expect(screen.getByText('PPB ≈ R')).toBeInTheDocument();
-    expect(screen.getByRole('button', { name: /Inspecionar dossel e húmus/i })).toBeInTheDocument();
-  });
-
-  it('contrasta infiltração florestal e escoamento com esgoto no Ciclo Hidrológico', () => {
-    expect(immersiveSceneFor('bio-ecologia-ciclo-hidrologico-poluicao-agua')).not.toBeNull();
-    render(<AnatomyImmersion chapter={waterCyclePollutionBiology} />);
-    expect(screen.getByText('Solo permeável')).toBeInTheDocument();
-    expect(screen.getByRole('button', { name: /Inspecionar lençol freático/i })).toBeInTheDocument();
-    fireEvent.click(screen.getByRole('button', { name: 'Ver solo urbano' }));
-    expect(screen.getByText('Escoamento ↑')).toBeInTheDocument();
-    expect(screen.getByRole('button', { name: /Inspecionar efluente e dbo/i })).toBeInTheDocument();
-  });
-
   it('distingue malária nas hemácias e Trypanosoma cruzi em Protozoários e Protozooses', () => {
     expect(immersiveSceneFor('summary-biologia-protozoarios-e-protozooses')).not.toBeNull();
     render(<AnatomyImmersion chapter={protozoaDiseasesBiology} />);
@@ -307,98 +207,50 @@ describe('visuais de anatomia humana', () => {
   });
 });
 
-
-describe('atlas de Ecologia do lote 8', () => {
+describe('capítulos do atlas de Biologia', () => {
+  // Rótulo de cada etapa intercalado com o botão que leva à seguinte.
   it.each([
-    ['bio-ecologia-introducao', ecologyLevelsBiology, 'População de gafanhotos', 'Seguir a energia', 'Gramínea, gafanhoto e rã'],
-    ['bio-ecologia-dinamica-populacoes', populationDynamicsBiology, 'Lebres na área', 'Ver a predação', 'Raposa e lebres'],
-    ['bio-ecologia-invasoras-controle-biologico', invasiveControlBiology, 'Mancha de cactos', 'Ver o controle', 'Colônia de cochonilhas'],
-    ['bio-ecologia-poluicao-ar', airPollutionBiology, 'Poluentes no vale', 'Ver a chuva ácida', 'Precipitação sobre a mata'],
-    ['bio-ecologia-aquecimento-global-pops-biorremediacao', climateBioremediationBiology, 'Camada atmosférica', 'Ver a biorremediação', 'Micro-organismos e solo'],
-  ] as const)('registra e abre as duas etapas de %s', (id, chapter, first, action, second) => {
+    ['summary-biologia-mutacoes-cromossomicas-e-gametogenese', nondisjunctionBiology, ['Par que ficou junto', 'Comparar os gametas', 'Gameta feminino']],
+    ['summary-biologia-segunda-lei-de-mendel-e-interacao-genica', epistasisBiology, ['Grãos de pigmento', 'Ver a soma de genes', 'Melanina nas células']],
+    ['summary-biologia-mutacoes-genicas', geneMutationBiology, ['Par novo', 'Ver o efeito na hemácia', 'Fibras de hemoglobina S']],
+    ['summary-biologia-histologia-e-morfologia-vegetal', plantHistologyBiology, ['Meristema apical', 'Ver o tronco em corte', 'Câmbio vascular']],
+    ['summary-biologia-fisiologia-vegetal-transporte-no-floema', phloemBiology, ['Tubo crivado', 'Ver o anel de Malpighi', 'Inchaço acima do anel']],
+    ['summary-biologia-poriferos-e-cnidarios', poriferaCnidariaBiology, ['Coanócitos', 'Ver pólipo e medusa', 'Cavidade gastrovascular']],
+    ['summary-biologia-moluscos', molluscaBiology, ['Manto', 'Ver o mexilhão', 'Brânquias', 'Ver a lula', 'Sifão']],
+    ['summary-biologia-anelideos', annelidaBiology, ['Segmentos separados', 'Ver o corte transversal', 'Celoma']],
+    ['summary-biologia-artropodes-insetos-crustaceos-e-miriapodes', arthropodsBiology, ['Tórax', 'Ver crustáceo e lacraia', 'Cefalotórax', 'Ver a metamorfose', 'Pupa']],
+    ['summary-biologia-artropodes-aracnideos', arachnidsBiology, ['Quelíceras', 'Ver a respiração', 'Lâminas']],
+    ['summary-biologia-equinodermos', echinodermsBiology, ['Canal circular', 'Ver o pé por dentro', 'Ventosa presa', 'Ver a larva', 'Larva bilateral']],
+    ['summary-biologia-introducao-aos-cordados-e-os-peixes', chordatesFishBiology, ['Notocorda', 'Ver o peixe', 'Coração']],
+    ['summary-biologia-cordados-tetrapodes', tetrapodsBiology, ['Âmnio', 'Ver os corações', 'Ventrículo com mistura']],
+    ['summary-biologia-fungos', fungiBiology, ['Micélio', 'Ver os esporos', 'Basídio', 'Ver a micorriza', 'Hifas na raiz']],
+    ['summary-biologia-algas', algaeBiology, ['Diatomácea', 'Ver a alga parda', 'Flutuadores']],
+    ['summary-biologia-ciclos-de-vida', lifeCyclesBiology, ['Esporângio', 'Ver o protalo', 'Arquegônios']],
+    ['summary-biologia-plantas-terrestres-i-briofitas-e-pteridofitas', bryophytesPteridophytesBiology, ['Cápsula aberta', 'Ver a samambaia', 'Vasos']],
+    ['summary-biologia-plantas-terrestres-ii-gimnospermas-e-angiospermas', seedPlantsBiology, ['Semente', 'Ver a flor', 'Óvulo', 'Ver o fruto', 'Semente']],
+    ['summary-biologia-fisiologia-vegetal-hormonios-vegetais', plantHormonesBiology, ['Lado sombreado', 'Ver o etileno', 'Etileno', 'Ver o ácido abscísico', 'Estômato fechado']],
+    ['summary-biologia-bioenergetica-fotossintese-e-quimiossintese', photosynthesisBiology, ['Granum', 'Ver a fase clara', 'Fotossistema II', 'Ver o ciclo de Calvin', 'Estroma']],
+    ['bio-ecologia-ciclo-nitrogenio', nitrogenCycleBiology, ['Nódulos', 'Abrir um nódulo', 'Célula com bactérias', 'Ver o solo', 'Desnitrificantes']],
+    ['bio-ecologia-ciclo-carbono', carbonCycleBiology, ['Copa', 'Ver a volta', 'Decompositores', 'Ver os fósseis', 'Petróleo']],
+    ['bio-ecologia-eutrofizacao', eutrophicationBiology, ['Plantas submersas', 'Ver o lago com esgoto', 'Tapete de algas']],
+    ['bio-ecologia-biomagnificacao', biomagnificationBiology, ['Gordura', 'Ver a cadeia', 'Predador de topo']],
+    ['bio-ecologia-sucessao', ecologicalSuccessionBiology, ['Liquens', 'Ver a floresta', 'Dossel']],
+    ['bio-ecologia-ciclo-hidrologico-poluicao-agua', waterCyclePollutionBiology, ['Lençol freático', 'Ver a encosta com asfalto', 'Enxurrada']],
+    ['bio-ecologia-introducao', ecologyLevelsBiology, ['População', 'Ver quem come quem', 'Decompositores']],
+    ['bio-ecologia-dinamica-populacoes', populationDynamicsBiology, ['População', 'Ver a raposa', 'Predador']],
+    ['bio-ecologia-invasoras-controle-biologico', invasiveControlBiology, ['Cacto invasor', 'Ver o controle', 'Cochonilha']],
+    ['bio-ecologia-poluicao-ar', airPollutionBiology, ['Ar quente', 'Ver a chuva ácida', 'Mata atingida']],
+    ['bio-ecologia-aquecimento-global-pops-biorremediacao', climateBioremediationBiology, ['Gases de efeito estufa', 'Ver a limpeza do solo', 'Bactérias']],
+    ['summary-biologia-evolucao-biologica-construcao-historica', historicalEvolutionBiology, ['Mariposa escura', 'Ver o tronco escuro', 'Mariposa clara']],
+    ['summary-biologia-mecanismos-da-evolucao-biologica', evolutionaryMechanismsBiology, ['Sobreviventes', 'Ver a barreira', 'Barreira']],
+    ['summary-biologia-biomas-brasileiros', brazilianBiomesBiology, ['Amazônia', 'Ver os biomas secos', 'Raiz profunda', 'Ver os campos', 'Pantanal']],
+    ['summary-biologia-classificacao-biologica-nomenclatura-cientifica-e-nocoes-de-sistematica-filogenetica', phylogeneticSystematicsBiology, ['Nó: ancestral comum', 'Ver quem é parente', 'Nó do lagarto e da ave']],
+  ] as [string, AnatomyChapter, string[]][])('percorre as etapas de %s', (id, chapter, path) => {
     expect(immersiveSceneFor(id)).not.toBeNull();
     render(<AnatomyImmersion chapter={chapter} />);
-    expect(screen.getByRole('button', { name: new RegExp(`Inspecionar ${first}`, 'i') })).toBeInTheDocument();
-    fireEvent.click(screen.getByRole('button', { name: action }));
-    expect(screen.getByRole('button', { name: new RegExp(`Inspecionar ${second}`, 'i') })).toBeInTheDocument();
-  });
-});
-
-
-describe('atlas de Genética e Evolução do lote 9', () => {
-  it.each([
-    ['summary-biologia-mutacoes-cromossomicas-e-gametogenese', nondisjunctionBiology, 'Par que ficou junto', 'Comparar os gametas', 'Gameta feminino'],
-    ['summary-biologia-segunda-lei-de-mendel-e-interacao-genica', epistasisBiology, 'Grãos de pigmento', 'Ver a soma de genes', 'Melanina nas células'],
-    ['summary-biologia-mutacoes-genicas', geneMutationBiology, 'Par novo', 'Ver o efeito na hemácia', 'Fibras de hemoglobina S'],
-    ['summary-biologia-evolucao-biologica-construcao-historica', historicalEvolutionBiology, 'Mariposas claras e escuras', 'Ver a seleção', 'Contraste com a casca'],
-    ['summary-biologia-mecanismos-da-evolucao-biologica', evolutionaryMechanismsBiology, 'Grupos de peixes', 'Ver o isolamento', 'Trechos de água separados'],
-  ] as const)('registra e abre as duas etapas de %s', (id, chapter, first, action, second) => {
-    expect(immersiveSceneFor(id)).not.toBeNull();
-    render(<AnatomyImmersion chapter={chapter} />);
-    expect(screen.getByRole('button', { name: new RegExp(`Inspecionar ${first}`, 'i') })).toBeInTheDocument();
-    fireEvent.click(screen.getByRole('button', { name: action }));
-    expect(screen.getByRole('button', { name: new RegExp(`Inspecionar ${second}`, 'i') })).toBeInTheDocument();
-  });
-});
-
-describe('atlas de Biomas, Sistemática e Invertebrados I do lote 10', () => {
-  it.each([
-    ['summary-biologia-biomas-brasileiros', brazilianBiomesBiology, 'Florestas e semiárido', 'Ver fogo, cheia e campo', 'Cerrado, Pantanal e Pampa'],
-    ['summary-biologia-classificacao-biologica-nomenclatura-cientifica-e-nocoes-de-sistematica-filogenetica', phylogeneticSystematicsBiology, 'Lagarto e ave', 'Ver os tetrápodes', 'Os três tetrápodes'],
-    ['summary-biologia-poriferos-e-cnidarios', poriferaCnidariaBiology, 'Esponja em corte', 'Ver pólipo e medusa', 'Pólipo e medusa'],
-    ['summary-biologia-moluscos', molluscaBiology, 'Caramujo e mexilhão', 'Ver a propulsão a jato', 'Lula em corte'],
-    ['summary-biologia-anelideos', annelidaBiology, 'Corte longitudinal', 'Ver o celoma', 'Corte transversal'],
-    ['summary-biologia-artropodes-insetos-crustaceos-e-miriapodes', arthropodsBiology, 'Gafanhoto, lagostim e lacraia', 'Ver a metamorfose', 'Lagarta, pupa e borboleta'],
-  ] as const)('registra e abre as duas etapas de %s', (id, chapter, first, action, second) => {
-    expect(immersiveSceneFor(id)).not.toBeNull();
-    render(<AnatomyImmersion chapter={chapter} />);
-    expect(screen.getByRole('button', { name: new RegExp(`Inspecionar ${first}`, 'i') })).toBeInTheDocument();
-    fireEvent.click(screen.getByRole('button', { name: action }));
-    expect(screen.getByRole('button', { name: new RegExp(`Inspecionar ${second}`, 'i') })).toBeInTheDocument();
-  });
-});
-
-describe('atlas de Aracnídeos, Equinodermos, Peixes e Tetrápodes do lote 11', () => {
-  it.each([
-    ['summary-biologia-artropodes-aracnideos', arachnidsBiology, 'Aranha vista de cima', 'Ver a respiração', 'Filotraqueia e fiandeiras'],
-    ['summary-biologia-equinodermos', echinodermsBiology, 'Canais radiais', 'Ver a simetria', 'Estrela e larva'],
-    ['summary-biologia-introducao-aos-cordados-e-os-peixes', chordatesFishBiology, 'Anfioxo em corte', 'Ver as brânquias', 'Brânquias e coração'],
-    ['summary-biologia-cordados-tetrapodes', tetrapodsBiology, 'Ovo em corte', 'Ver os corações', 'Corações comparados'],
-  ] as const)('registra e abre as duas etapas de %s', (id, chapter, first, action, second) => {
-    expect(immersiveSceneFor(id)).not.toBeNull();
-    render(<AnatomyImmersion chapter={chapter} />);
-    expect(screen.getByRole('button', { name: new RegExp(`Inspecionar ${first}`, 'i') })).toBeInTheDocument();
-    fireEvent.click(screen.getByRole('button', { name: action }));
-    expect(screen.getByRole('button', { name: new RegExp(`Inspecionar ${second}`, 'i') })).toBeInTheDocument();
-  });
-});
-
-describe('atlas de Fungos, Algas e Ciclos de vida do lote 12', () => {
-  it.each([
-    ['summary-biologia-fungos', fungiBiology, 'Cogumelo e esporos', 'Ver o micélio', 'Micélio e raiz'],
-    ['summary-biologia-algas', algaeBiology, 'Diatomáceas e dinoflagelados', 'Ver a alga parda', 'Alga parda'],
-    ['summary-biologia-ciclos-de-vida', lifeCyclesBiology, 'Fronde com soros', 'Ver o protalo', 'Protalo e jovem esporófito'],
-  ] as const)('registra e abre as duas etapas de %s', (id, chapter, first, action, second) => {
-    expect(immersiveSceneFor(id)).not.toBeNull();
-    render(<AnatomyImmersion chapter={chapter} />);
-    expect(screen.getByRole('button', { name: new RegExp(`Inspecionar ${first}`, 'i') })).toBeInTheDocument();
-    fireEvent.click(screen.getByRole('button', { name: action }));
-    expect(screen.getByRole('button', { name: new RegExp(`Inspecionar ${second}`, 'i') })).toBeInTheDocument();
-  });
-});
-
-describe('atlas de Botânica do lote 13', () => {
-  it.each([
-    ['summary-biologia-plantas-terrestres-i-briofitas-e-pteridofitas', bryophytesPteridophytesBiology, 'Musgo e cápsula', 'Ver a samambaia', 'Samambaia e protalo'],
-    ['summary-biologia-plantas-terrestres-ii-gimnospermas-e-angiospermas', seedPlantsBiology, 'Pinha e sementes', 'Ver a flor', 'Flor e fruto'],
-    ['summary-biologia-histologia-e-morfologia-vegetal', plantHistologyBiology, 'Meristema apical', 'Ver o tronco em corte', 'Câmbio vascular'],
-    ['summary-biologia-fisiologia-vegetal-transporte-no-floema', phloemBiology, 'Tubo crivado', 'Ver o anel de Malpighi', 'Inchaço acima do anel'],
-    ['summary-biologia-fisiologia-vegetal-hormonios-vegetais', plantHormonesBiology, 'Plântula curvada', 'Ver o amadurecimento', 'Frutos e estômato'],
-  ] as const)('registra e abre as duas etapas de %s', (id, chapter, first, action, second) => {
-    expect(immersiveSceneFor(id)).not.toBeNull();
-    render(<AnatomyImmersion chapter={chapter} />);
-    expect(screen.getByRole('button', { name: new RegExp(`Inspecionar ${first}`, 'i') })).toBeInTheDocument();
-    fireEvent.click(screen.getByRole('button', { name: action }));
-    expect(screen.getByRole('button', { name: new RegExp(`Inspecionar ${second}`, 'i') })).toBeInTheDocument();
+    path.forEach((name, step) => {
+      if (step % 2) fireEvent.click(screen.getByRole('button', { name }));
+      else expect(screen.getByRole('button', { name: new RegExp(`Inspecionar ${name}`, 'i') })).toBeInTheDocument();
+    });
   });
 });

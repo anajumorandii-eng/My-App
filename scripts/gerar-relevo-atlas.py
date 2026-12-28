@@ -14,7 +14,7 @@ Segue o formato descrito em `public/visual-assets/RELEVO.md`:
 - Uma cúpula leve pela distância à borda arredonda a silhueta.
 
 Uso:
-    python3 scripts/gerar-relevo-atlas.py --modelo model.onnx public/visual-assets/biology-atlas/x.webp [...]
+    python3 scripts/gerar-relevo-atlas.py --modelo model.onnx public/visual-assets/anatomy-atlas/x.webp [...]
 """
 
 import argparse

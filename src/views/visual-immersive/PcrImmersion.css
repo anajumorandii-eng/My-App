@@ -486,6 +486,10 @@
     max-width: calc(100% - 90px);
     margin: 10px 0 0 18px;
     flex-direction: row;
+    /* Número comprido espremia a legenda numa coluna de uma palavra por linha,
+       por baixo dos botões; sem espaço ao lado, ela desce para a linha de baixo. */
+    flex-wrap: wrap;
+    row-gap: 2px;
     align-items: baseline;
   }
 
