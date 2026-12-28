@@ -1,0 +1,37 @@
+# Servidor reserva do Crivo, para quando o Cloud Run está fora do ar.
+# Passo a passo e limites: docs/publicacao-2026-12-28/SERVIDOR-RESERVA.md
+# Nenhuma chave entra aqui: o repositório é público. `sync: false` faz o painel
+# do Render pedir o valor.
+services:
+  - type: web
+    name: crivo-reserva
+    runtime: docker
+    # O padrão do Render é uma instância paga; `free` precisa ser explícito.
+    plan: free
+    branch: main
+    # Cada build consome a cota mensal, e a main recebe merges todo dia.
+    autoDeployTrigger: 'off'
+    healthCheckPath: /api/health
+    envVars:
+      - key: PORT
+        value: 8080
+      - key: AI_PROVIDER
+        value: gemini
+      # O modelo padrão do código não tem nível gratuito.
+      - key: GEMINI_MODEL
+        value: gemini-3.8-flash
+      - key: GEMINI_API_KEY
+        sync: false
+      # O Text-to-Speech do Google Cloud exige faturamento ativo.
+      - key: PODCAST_TTS_PROVIDER
+        value: gemini
+      - key: FIREBASE_PROJECT_ID
+        value: gen-lang-client-0346381323
+      - key: GOOGLE_APPLICATION_CREDENTIALS
+        value: /etc/secrets/firebase.json
+      - key: CORS_ALLOWED_ORIGINS
+        value: https://gen-lang-client-0346381323.web.app,https://mycrivo.com
+      - key: APP_URL
+        sync: false
+      - key: ADMIN_EMAILS
+        sync: false
