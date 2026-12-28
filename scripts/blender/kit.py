@@ -186,3 +186,17 @@ def caixa(w,d,h,loc=(0,0,0),m=None,quina=.45,ondula=.05,semente=0,sub=4):
     for v in o.data.vertices:
         n=v.co.normalized(); s=(abs(n.x)**(2/quina)+abs(n.y)**(2/quina)+abs(n.z)**(2/quina))**(quina/2); k=(1+ondula*noise.noise(n*1.7+q))/s; v.co=(n.x*k*w/2,n.y*k*d/2,n.z*k*h/2)
     o.location=loc; _liga(o,m); return liso(o)
+def cone(X,Y,Z,a,b,ra,rb):
+    """Campo de um osso ou membro: segmento de `a` a `b` com raio que muda (positivo por dentro)."""
+    import numpy as np; d=[b[i]-a[i] for i in range(3)]; q=sum(c*c for c in d) or 1; t=np.clip(((X-a[0])*d[0]+(Y-a[1])*d[1]+(Z-a[2])*d[2])/q,0,1)
+    return ra+(rb-ra)*t-np.sqrt((X-a[0]-t*d[0])**2+(Y-a[1]-t*d[1])**2+(Z-a[2]-t*d[2])**2)
+def elip(X,Y,Z,c,r):
+    import numpy as np; return (1-np.sqrt(((X-c[0])/r[0])**2+((Y-c[1])/r[1])**2+((Z-c[2])/r[2])**2))*min(r)
+def funde(a,b,k=.2):
+    """Une dois campos com a junta macia, como carne e não como peças encostadas."""
+    import numpy as np; h=np.clip(.5+.5*(a-b)/k,0,1); return b*(1-h)+a*h+k*h*(1-h)
+def junta(L):
+    """Une objetos num só, estacionado fora da cena, para ser copiado."""
+    bpy.ops.object.select_all(action='DESELECT'); L=[malha(o) if o.type=='CURVE' else o for o in L]
+    for o in L: o.select_set(True)
+    bpy.context.view_layer.objects.active=L[0]; bpy.ops.object.join(); bpy.ops.object.transform_apply(location=True); o=bpy.context.object; o.location=(0,0,-50); return o
