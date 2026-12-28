@@ -26,7 +26,7 @@ test('a lista e a pasta de aquarelas são a mesma, e cada uma tem capítulo', ()
 test('cada escultura da lista abre um capítulo de Biologia que existe', () => {
   // Um id digitado errado não quebra nada: o capítulo só volta à capa da matéria, calado.
   const ids = new Set(interactiveSummaries.map(summary => summary.id));
-  assert.deepEqual(Object.keys(SCULPTED).filter(id => !ids.has(`summary-biologia-${id}`)), []);
+  assert.deepEqual(Object.keys(SCULPTED).filter(id => !ids.has(id.startsWith('bio-') ? id : `summary-biologia-${id}`)), []);
 });
 
 test('capítulo sem arte própria não recebe a de outro', () => {

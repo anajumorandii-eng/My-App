@@ -7,341 +7,6 @@
       "cell3": [0.67624, 0.78788, 0.14753, 0.11404]
     }
   },
-  "/visual-assets/biology-atlas/biology-life-cycles.webp": {
-    "plate": null,
-    "pieces": {
-      "frond": [0.045, 0.01, 0.64417, 0.46833],
-      "spore0": [0.7325, 0.21167, 0.05167, 0.09333],
-      "spore1": [0.75917, 0.29667, 0.04917, 0.08833],
-      "spore2": [0.765, 0.10833, 0.0525, 0.095],
-      "spore3": [0.80667, 0.24667, 0.05333, 0.09333],
-      "spore4": [0.82417, 0.13833, 0.05083, 0.10167],
-      "spore5": [0.85333, 0.315, 0.0475, 0.08833],
-      "spore6": [0.88667, 0.20333, 0.05083, 0.10667],
-      "prothallus": [0.16, 0.49833, 0.2925, 0.49333],
-      "young": [0.585, 0.44833, 0.24333, 0.53333]
-    }
-  },
-  "/visual-assets/biology-atlas/biomagnification-chain.webp": {
-    "plate": "/visual-assets/biology-atlas/pieces/biomagnification-chain/plate.webp",
-    "pieces": {
-      "bird": [0.00468, 0.00333, 0.99064, 0.33167],
-      "bigFish": [0.10877, 0.3575, 0.77076, 0.215],
-      "smallFish": [0.15205, 0.60583, 0.67135, 0.15167]
-    }
-  },
-  "/visual-assets/biology-atlas/biomagnification-tissue.webp": {
-    "plate": "/visual-assets/biology-atlas/biomagnification-tissue.webp",
-    "pieces": {
-      "drop0": [0.38583, 0.59138, 0.01667, 0.04517],
-      "drop1": [0.40083, 0.53593, 0.01667, 0.03901],
-      "drop2": [0.41, 0.7577, 0.01833, 0.04723],
-      "drop3": [0.41917, 0.51335, 0.02083, 0.04928],
-      "drop4": [0.44083, 0.58932, 0.01833, 0.04723],
-      "drop5": [0.4375, 0.72895, 0.02583, 0.0616],
-      "drop6": [0.44667, 0.61807, 0.02917, 0.06982],
-      "drop7": [0.455, 0.76386, 0.0175, 0.04312],
-      "drop8": [0.47833, 0.67556, 0.03917, 0.09856],
-      "drop9": [0.5, 0.66119, 0.01667, 0.03901],
-      "drop10": [0.5025, 0.54209, 0.02083, 0.05133],
-      "drop11": [0.51083, 0.5729, 0.025, 0.0616],
-      "drop12": [0.535, 0.6961, 0.02583, 0.05749],
-      "drop13": [0.5625, 0.62423, 0.02167, 0.04928],
-      "drop14": [0.57333, 0.65092, 0.02, 0.04928],
-      "drop15": [0.61333, 0.6694, 0.02167, 0.05339],
-      "drop16": [0.62917, 0.69199, 0.0175, 0.04312]
-    }
-  },
-  "/visual-assets/biology-atlas/botany-bryo-pterido.webp": {
-    "plate": "/visual-assets/biology-atlas/pieces/botany-bryo-pterido/plate.webp",
-    "pieces": {
-      "moss": [0.01167, 0.07, 0.205, 0.85875],
-      "fern": [0.19167, 0.0125, 0.3325, 0.96],
-      "pinna": [0.54917, 0.0925, 0.22, 0.3725],
-      "prothallus": [0.51833, 0.48875, 0.28667, 0.465],
-      "capsule": [0.8025, 0.15125, 0.18417, 0.73375]
-    }
-  },
-  "/visual-assets/biology-atlas/botany-gymno-angio.webp": {
-    "plate": null,
-    "pieces": {
-      "cone": [0.00917, 0.0275, 0.24083, 0.9275],
-      "seedA": [0.2225, 0.71, 0.065, 0.1725],
-      "seedB": [0.2375, 0.8075, 0.0725, 0.13],
-      "flower": [0.32083, 0.0175, 0.33417, 0.9575],
-      "apple": [0.695, 0.0275, 0.29, 0.9125]
-    }
-  },
-  "/visual-assets/biology-atlas/botany-plant-hormones.webp": {
-    "plate": "/visual-assets/biology-atlas/pieces/botany-plant-hormones/plate.webp",
-    "pieces": {
-      "upright": [0.01, 0.045, 0.165, 0.9225],
-      "bent": [0.18, 0.1525, 0.18417, 0.805],
-      "green": [0.3875, 0.19, 0.15167, 0.61],
-      "ripe": [0.57667, 0.1875, 0.15917, 0.61],
-      "stoma": [0.75583, 0.17, 0.23667, 0.6625]
-    }
-  },
-  "/visual-assets/biology-atlas/ecology-air-pollution.webp": {
-    "plate": "/visual-assets/biology-atlas/pieces/ecology-air-pollution/plate.webp",
-    "pieces": {
-      "smog": [0.01, 0.1475, 0.69, 0.3175],
-      "rain": [0.76167, 0.3025, 0.23667, 0.2675]
-    }
-  },
-  "/visual-assets/biology-atlas/ecology-brazilian-biomes.webp": {
-    "plate": null,
-    "pieces": {
-      "cerrado": [0.00167, 0.02, 0.33167, 0.44625],
-      "caatinga": [0.32917, 0.045, 0.32917, 0.42],
-      "amazon": [0.6525, 0.02375, 0.3475, 0.4525],
-      "atlantic": [0.0, 0.51125, 0.33333, 0.4725],
-      "pantanal": [0.32917, 0.56, 0.32917, 0.415],
-      "pampa": [0.65333, 0.60375, 0.345, 0.36375]
-    }
-  },
-  "/visual-assets/biology-atlas/ecology-climate-bioremediation.webp": {
-    "plate": "/visual-assets/biology-atlas/pieces/ecology-climate-bioremediation/plate.webp",
-    "pieces": {
-      "microbes": [0.68667, 0.52125, 0.305, 0.4225]
-    }
-  },
-  "/visual-assets/biology-atlas/ecology-invasive-control.webp": {
-    "plate": null,
-    "pieces": {
-      "infestation": [0.00167, 0.00167, 0.71167, 0.58333],
-      "meadow": [0.0125, 0.6, 0.70083, 0.38833],
-      "cochineal": [0.7075, 0.02833, 0.29167, 0.91667]
-    }
-  },
-  "/visual-assets/biology-atlas/ecology-levels-web.webp": {
-    "plate": "/visual-assets/biology-atlas/pieces/ecology-levels-web/plate.webp",
-    "pieces": {
-      "grasshopperTop": [0.48667, 0.005, 0.32583, 0.2525],
-      "grasshopperRight": [0.7075, 0.15625, 0.27583, 0.26125],
-      "grasshopperNear": [0.43, 0.27, 0.2825, 0.275],
-      "frog": [0.5725, 0.58375, 0.40417, 0.39875],
-      "litter": [0.01667, 0.62125, 0.47333, 0.3675]
-    }
-  },
-  "/visual-assets/biology-atlas/ecology-population-k.webp": {
-    "plate": "/visual-assets/biology-atlas/pieces/ecology-population-k/plate.webp",
-    "pieces": {
-      "hares": [0.4675, 0.00625, 0.51083, 0.46625],
-      "fox": [0.48417, 0.5425, 0.505, 0.3925]
-    }
-  },
-  "/visual-assets/biology-atlas/evolution-cladogram-nodes.webp": {
-    "plate": null,
-    "pieces": {
-      "salamander": [0.02083, 0.1975, 0.3125, 0.3425],
-      "lizard": [0.33, 0.14, 0.36167, 0.3975],
-      "bird": [0.72, 0.0525, 0.26, 0.49]
-    }
-  },
-  "/visual-assets/biology-atlas/evolution-darwin-selection.webp": {
-    "plate": "/visual-assets/biology-atlas/pieces/evolution-darwin-selection/plate.webp",
-    "pieces": {
-      "paleMoth": [0.00417, 0.02, 0.3025, 0.32],
-      "darkMoth": [0.31333, 0.01333, 0.31333, 0.32833]
-    }
-  },
-  "/visual-assets/biology-atlas/evolution-speciation-drift.webp": {
-    "plate": "/visual-assets/biology-atlas/pieces/evolution-speciation-drift/plate.webp",
-    "pieces": {
-      "firstFish": [0.02583, 0.0, 0.26667, 0.405],
-      "secondFish": [0.68583, 0.0075, 0.2675, 0.4025]
-    }
-  },
-  "/visual-assets/biology-atlas/micro-algae-diversity.webp": {
-    "plate": "/visual-assets/biology-atlas/pieces/micro-algae-diversity/plate.webp",
-    "pieces": {
-      "diatom0": [0.00833, 0.38167, 0.15667, 0.29333],
-      "diatom1": [0.03333, 0.66833, 0.115, 0.29667],
-      "diatom2": [0.03083, 0.06667, 0.15417, 0.31],
-      "diatom3": [0.16167, 0.66833, 0.13833, 0.27833],
-      "diatom4": [0.15417, 0.33833, 0.15583, 0.32833],
-      "diatom5": [0.18833, 0.055, 0.14083, 0.31333],
-      "kelp": [0.33083, 0.01167, 0.35167, 0.96833],
-      "dino0": [0.6725, 0.58333, 0.09583, 0.4],
-      "dino1": [0.69667, 0.02667, 0.14, 0.455],
-      "dino2": [0.7425, 0.38, 0.11833, 0.305],
-      "dino3": [0.79083, 0.63, 0.16417, 0.29833],
-      "dino4": [0.84, 0.03333, 0.15167, 0.35333],
-      "dino5": [0.88667, 0.35833, 0.1, 0.33167]
-    }
-  },
-  "/visual-assets/biology-atlas/micro-fungi-mycelium.webp": {
-    "plate": "/visual-assets/biology-atlas/pieces/micro-fungi-mycelium/plate.webp",
-    "pieces": {
-      "mushroom": [0.0025, 0.03167, 0.36833, 0.95833],
-      "spore0": [0.42667, 0.105, 0.04917, 0.105],
-      "spore1": [0.445, 0.22333, 0.04333, 0.06833],
-      "spore2": [0.49417, 0.15167, 0.04583, 0.10333],
-      "spore3": [0.49417, 0.045, 0.0575, 0.08833],
-      "spore4": [0.52167, 0.23, 0.05667, 0.09667],
-      "spore5": [0.54167, 0.10333, 0.05583, 0.07667],
-      "mycelium": [0.29333, 0.35, 0.38917, 0.625],
-      "root": [0.66833, 0.0, 0.32667, 0.98833]
-    }
-  },
-  "/visual-assets/biology-atlas/nitrogen-nodule.webp": {
-    "plate": "/visual-assets/biology-atlas/nitrogen-nodule.webp",
-    "pieces": {
-      "nitroso0": [0.71167, 0.93582, 0.02583, 0.01656],
-      "nitroso1": [0.8275, 0.84576, 0.02333, 0.02588],
-      "nitroso2": [0.855, 0.77226, 0.03, 0.03313],
-      "nitroso3": [0.88417, 0.73913, 0.025, 0.03002],
-      "nitroso4": [0.89833, 0.79814, 0.02583, 0.03416],
-      "nitroso5": [0.90667, 0.60455, 0.02167, 0.02899],
-      "nitroso6": [0.91417, 0.38716, 0.01833, 0.02899],
-      "nitroso7": [0.91667, 0.56004, 0.01583, 0.02484],
-      "nitroso8": [0.92, 0.47412, 0.02, 0.02692],
-      "nitroso9": [0.92167, 0.61698, 0.0175, 0.03727],
-      "nitroso10": [0.925, 0.53209, 0.01583, 0.03106],
-      "nitroso11": [0.93167, 0.73706, 0.01833, 0.02381],
-      "nitroso12": [0.94083, 0.61801, 0.01417, 0.03209],
-      "nitroso13": [0.9425, 0.50828, 0.01917, 0.03416],
-      "nitroso14": [0.945, 0.59006, 0.01667, 0.02277],
-      "nitroso15": [0.95, 0.67909, 0.015, 0.02692],
-      "nitroso16": [0.96167, 0.64079, 0.01417, 0.02795],
-      "nitrato0": [0.69167, 0.91718, 0.01917, 0.03313],
-      "nitrato1": [0.72167, 0.90166, 0.02917, 0.0207],
-      "nitrato2": [0.76583, 0.91304, 0.0225, 0.03106],
-      "nitrato3": [0.77417, 0.8913, 0.02833, 0.03002],
-      "nitrato4": [0.80333, 0.84576, 0.03083, 0.02692],
-      "nitrato5": [0.81417, 0.87888, 0.02167, 0.03727],
-      "nitrato6": [0.8225, 0.81263, 0.0175, 0.02484],
-      "nitrato7": [0.89833, 0.63043, 0.0225, 0.02899],
-      "nitrato8": [0.90583, 0.57557, 0.0175, 0.03313],
-      "nitrato9": [0.90333, 0.54141, 0.02583, 0.0207],
-      "nitrato10": [0.92833, 0.44099, 0.01667, 0.0352],
-      "nitrato11": [0.92833, 0.57557, 0.02333, 0.03727],
-      "nitrato12": [0.93167, 0.65217, 0.02417, 0.02588],
-      "nitrato13": [0.935, 0.54658, 0.0225, 0.03106],
-      "nitrato14": [0.95083, 0.48965, 0.01667, 0.04141],
-      "nitrato15": [0.94833, 0.46273, 0.02667, 0.02692],
-      "nitrato16": [0.95, 0.61594, 0.025, 0.02588],
-      "nitrato17": [0.95833, 0.58385, 0.0225, 0.03416],
-      "nitrato18": [0.96167, 0.54348, 0.02333, 0.02899]
-    }
-  },
-  "/visual-assets/biology-atlas/succession-climax.webp": {
-    "plate": "/visual-assets/biology-atlas/pieces/succession-climax/plate.webp",
-    "pieces": {
-      "log": [0.39321, 0.5075, 0.3503, 0.19833]
-    }
-  },
-  "/visual-assets/biology-atlas/succession-pioneer.webp": {
-    "plate": "/visual-assets/biology-atlas/pieces/succession-pioneer/plate.webp",
-    "pieces": {
-      "lichen0": [0.07333, 0.20325, 0.165, 0.18293],
-      "lichen1": [0.21583, 0.4248, 0.09583, 0.04878],
-      "lichen2": [0.27833, 0.19411, 0.145, 0.14837],
-      "lichen3": [0.33083, 0.05285, 0.1625, 0.08232],
-      "lichen4": [0.3975, 0.52744, 0.08417, 0.04776],
-      "lichen5": [0.50833, 0.4685, 0.175, 0.13008],
-      "lichen6": [0.58417, 0.09553, 0.1075, 0.0752],
-      "pale0": [0.20667, 0.13008, 0.135, 0.09045],
-      "pale1": [0.285, 0.48577, 0.07417, 0.03963],
-      "pale2": [0.3725, 0.44207, 0.05, 0.0376],
-      "pale3": [0.445, 0.15041, 0.0575, 0.03557],
-      "pale4": [0.52417, 0.10671, 0.06083, 0.0437],
-      "pale5": [0.52083, 0.04268, 0.0975, 0.0437],
-      "pale6": [0.64917, 0.31606, 0.19833, 0.125],
-      "pale7": [0.77917, 0.2185, 0.15667, 0.1372],
-      "pale8": [0.86333, 0.35772, 0.03917, 0.04776],
-      "moss0": [0.36333, 0.1626, 0.09833, 0.10163],
-      "moss1": [0.45583, 0.38923, 0.17417, 0.0874],
-      "moss2": [0.46417, 0.22967, 0.2, 0.1311],
-      "moss3": [0.79333, 0.33537, 0.055, 0.05183]
-    }
-  },
-  "/visual-assets/biology-atlas/water-cycle-forest.webp": {
-    "plate": "/visual-assets/biology-atlas/pieces/water-cycle-forest/plate.webp",
-    "pieces": {
-      "cloud": [0.46583, 0.0049, 0.53, 0.24804],
-      "rain": [0.4775, 0.24706, 0.47667, 0.06275]
-    }
-  },
-  "/visual-assets/biology-atlas/water-cycle-urban.webp": {
-    "plate": "/visual-assets/biology-atlas/pieces/water-cycle-urban/plate.webp",
-    "pieces": {
-      "plume": [0.01583, 0.50794, 0.33333, 0.19048]
-    }
-  },
-  "/visual-assets/biology-atlas/zoology-amniote-egg-heart.webp": {
-    "plate": null,
-    "pieces": {
-      "egg": [0.00667, 0.0375, 0.4225, 0.945],
-      "threeChambers": [0.46417, 0.0375, 0.22667, 0.9125],
-      "fourChambers": [0.7375, 0.01, 0.25167, 0.9775]
-    }
-  },
-  "/visual-assets/biology-atlas/zoology-annelida-cutaway.webp": {
-    "plate": null,
-    "pieces": {
-      "worm": [0.00667, 0.02, 0.9875, 0.44667],
-      "segment0": [0.01583, 0.56, 0.11, 0.35167],
-      "segment1": [0.12, 0.55, 0.11083, 0.365],
-      "segment2": [0.225, 0.54333, 0.11, 0.37667],
-      "segment3": [0.32917, 0.54833, 0.11417, 0.36333],
-      "segment4": [0.4375, 0.55667, 0.09667, 0.34833],
-      "segment5": [0.52833, 0.56, 0.07667, 0.32667],
-      "section": [0.63917, 0.43167, 0.32833, 0.545]
-    }
-  },
-  "/visual-assets/biology-atlas/zoology-arachnid-cutaway.webp": {
-    "plate": null,
-    "pieces": {
-      "spider": [0.00167, 0.01333, 0.42167, 0.97333],
-      "bookLung": [0.41833, 0.185, 0.27, 0.61667],
-      "spinnerets": [0.725, 0.26667, 0.2675, 0.505]
-    }
-  },
-  "/visual-assets/biology-atlas/zoology-arthropods-insect.webp": {
-    "plate": null,
-    "pieces": {
-      "grasshopper": [0.00667, 0.04833, 0.33167, 0.395],
-      "crayfish": [0.3325, 0.06667, 0.32583, 0.36833],
-      "centipede": [0.6425, 0.07333, 0.35417, 0.38667],
-      "caterpillar": [0.0375, 0.66667, 0.29167, 0.20167],
-      "pupa": [0.40083, 0.51667, 0.0925, 0.45667],
-      "butterfly": [0.585, 0.51, 0.38, 0.46333]
-    }
-  },
-  "/visual-assets/biology-atlas/zoology-chordates-fish.webp": {
-    "plate": null,
-    "pieces": {
-      "amphioxus": [0.00833, 0.14667, 0.49, 0.25333],
-      "perch": [0.495, 0.01667, 0.50167, 0.45833],
-      "fishHeart": [0.04833, 0.50167, 0.355, 0.44667],
-      "gills": [0.50583, 0.49667, 0.43, 0.49]
-    }
-  },
-  "/visual-assets/biology-atlas/zoology-echinoderm-cutaway.webp": {
-    "plate": "/visual-assets/biology-atlas/pieces/zoology-echinoderm-cutaway/plate.webp",
-    "pieces": {
-      "star": [0.01833, 0.01375, 0.645, 0.92375],
-      "larva": [0.63917, 0.01375, 0.32917, 0.48]
-    }
-  },
-  "/visual-assets/biology-atlas/zoology-mollusca-cutaway.webp": {
-    "plate": null,
-    "pieces": {
-      "snail": [0.005, 0.225, 0.32833, 0.5375],
-      "mussel": [0.3275, 0.185, 0.265, 0.61],
-      "squid": [0.60083, 0.2575, 0.395, 0.545]
-    }
-  },
-  "/visual-assets/biology-atlas/zoology-porifera-cnidaria.webp": {
-    "plate": null,
-    "pieces": {
-      "sponge": [0.01833, 0.00733, 0.18917, 0.98533],
-      "polyp": [0.27583, 0.022, 0.3875, 0.95355],
-      "medusa": [0.6575, 0.00489, 0.3425, 0.98289]
-    }
-  },
   "/visual-assets/cell-atlas/abo-aglutinacao.webp": {
     "plate": "/visual-assets/cell-atlas/pieces/abo-aglutinacao/plate.webp",
     "pieces": {
@@ -364,11 +29,172 @@
       "o": [0.52984, 0.57692, 0.4121, 0.35962]
     }
   },
+  "/visual-assets/cell-atlas/alga-parda.webp": {
+    "plate": "/visual-assets/cell-atlas/pieces/alga-parda/plate.webp",
+    "pieces": {
+      "flutuador": [0.13, 0.59516, 0.34, 0.14274],
+      "laminas": [0.106, 0.02903, 0.789, 0.72419]
+    }
+  },
+  "/visual-assets/cell-atlas/anfioxo.webp": {
+    "plate": "/visual-assets/cell-atlas/pieces/anfioxo/plate.webp",
+    "pieces": {
+      "faringe": [0.11824, 0.48958, 0.59054, 0.2375],
+      "notocorda": [0.05541, 0.375, 0.825, 0.14375],
+      "tubo": [0.08919, 0.33125, 0.79257, 0.14792]
+    }
+  },
+  "/visual-assets/cell-atlas/aranha.webp": {
+    "plate": "/visual-assets/cell-atlas/pieces/aranha/plate.webp",
+    "pieces": {
+      "abdome": [0.35577, 0.56154, 0.28077, 0.36827],
+      "patas": [0.03077, 0.02885, 0.93654, 0.94327],
+      "pedipalpos": [0.37596, 0.17981, 0.23846, 0.18846],
+      "queliceras": [0.44519, 0.23942, 0.10192, 0.11154]
+    }
+  },
+  "/visual-assets/cell-atlas/bacia-asfalto.webp": {
+    "plate": "/visual-assets/cell-atlas/pieces/bacia-asfalto/plate.webp",
+    "pieces": {
+      "casas": [0.11048, 0.22909, 0.54032, 0.32545],
+      "chuva": [0.14355, 0.19091, 0.39677, 0.23818],
+      "enxurrada": [0.09274, 0.45273, 0.56694, 0.13364],
+      "esgoto": [0.63871, 0.63182, 0.22177, 0.06818],
+      "nuvem": [0.14677, 0.03091, 0.41694, 0.15273]
+    }
+  },
+  "/visual-assets/cell-atlas/bacia-mata.webp": {
+    "plate": "/visual-assets/cell-atlas/pieces/bacia-mata/plate.webp",
+    "pieces": {
+      "chuva": [0.14355, 0.19091, 0.39677, 0.23818],
+      "infiltra": [0.09839, 0.52364, 0.52661, 0.20364],
+      "nuvem": [0.14677, 0.03091, 0.41694, 0.15273]
+    }
+  },
+  "/visual-assets/cell-atlas/basidio.webp": {
+    "plate": "/visual-assets/cell-atlas/pieces/basidio/plate.webp",
+    "pieces": {
+      "basidios": [0.12823, 0.23, 0.65887, 0.54889],
+      "soltos": [0.22581, 0.09, 0.60081, 0.18778]
+    }
+  },
+  "/visual-assets/cell-atlas/biomas-abertos.webp": {
+    "plate": "/visual-assets/cell-atlas/pieces/biomas-abertos/plate.webp",
+    "pieces": {
+      "pampa": [0.52297, 0.21053, 0.44797, 0.70658],
+      "pantanal": [0.02838, 0.08421, 0.5027, 0.80395]
+    }
+  },
+  "/visual-assets/cell-atlas/biomas-secos.webp": {
+    "plate": "/visual-assets/cell-atlas/pieces/biomas-secos/plate.webp",
+    "pieces": {
+      "caatinga": [0.03108, 0.12979, 0.46622, 0.60319],
+      "cerrado": [0.47703, 0.06809, 0.49257, 0.86277]
+    }
+  },
+  "/visual-assets/cell-atlas/biomas-umidos.webp": {
+    "plate": "/visual-assets/cell-atlas/pieces/biomas-umidos/plate.webp",
+    "pieces": {
+      "atlantica": [0.47095, 0.10333, 0.48649, 0.86667],
+      "amazonia": [0.04392, 0.03222, 0.49122, 0.93333]
+    }
+  },
+  "/visual-assets/cell-atlas/cactos-invasores.webp": {
+    "plate": "/visual-assets/cell-atlas/pieces/cactos-invasores/plate.webp",
+    "pieces": {
+      "cactos": [0.07, 0.14535, 0.57077, 0.3907],
+      "nativa": [0.61769, 0.23488, 0.35231, 0.32442]
+    }
+  },
+  "/visual-assets/cell-atlas/cadeia-toxica.webp": {
+    "plate": "/visual-assets/cell-atlas/pieces/cadeia-toxica/plate.webp",
+    "pieces": {
+      "ave": [0.547, 0.13103, 0.305, 0.34224],
+      "grande": [0.291, 0.49655, 0.357, 0.125],
+      "pequenos": [0.121, 0.65259, 0.716, 0.07328],
+      "plancton": [0.083, 0.74914, 0.851, 0.11121]
+    }
+  },
+  "/visual-assets/cell-atlas/campo-niveis.webp": {
+    "plate": "/visual-assets/cell-atlas/pieces/campo-niveis/plate.webp",
+    "pieces": {
+      "capim": [0.12846, 0.11744, 0.80077, 0.37209],
+      "fungos": [0.56077, 0.40814, 0.38154, 0.30116],
+      "gafanhotos": [0.24154, 0.17791, 0.36615, 0.33256],
+      "ra": [0.58538, 0.33605, 0.20462, 0.19767]
+    }
+  },
+  "/visual-assets/cell-atlas/caracol-partes.webp": {
+    "plate": "/visual-assets/cell-atlas/pieces/caracol-partes/plate.webp",
+    "pieces": {
+      "concha": [0.27288, 0.0287, 0.36695, 0.46759]
+    }
+  },
   "/visual-assets/cell-atlas/chagas-coracao.webp": {
     "plate": "/visual-assets/cell-atlas/pieces/chagas-coracao/plate.webp",
     "pieces": {
       "ninho": [0.29462, 0.41279, 0.29538, 0.23256],
       "soltos": [0.06, 0.0593, 0.91231, 0.88372]
+    }
+  },
+  "/visual-assets/cell-atlas/chuva-acida.webp": {
+    "plate": "/visual-assets/cell-atlas/pieces/chuva-acida/plate.webp",
+    "pieces": {
+      "chuva": [0.71615, 0.17647, 0.20538, 0.17059],
+      "cidade": [0.34538, 0.44902, 0.29077, 0.22059],
+      "fumaca": [0.51308, 0.20784, 0.23615, 0.30392],
+      "mata": [0.72, 0.26667, 0.22077, 0.29118],
+      "nuvem": [0.66846, 0.03824, 0.26538, 0.13235]
+    }
+  },
+  "/visual-assets/cell-atlas/cladograma-tetrapodes.webp": {
+    "plate": "/visual-assets/cell-atlas/pieces/cladograma-tetrapodes/plate.webp",
+    "pieces": {
+      "amniota": [0.35846, 0.28444, 0.51077, 0.48556],
+      "ave": [0.78615, 0.08556, 0.18385, 0.19889],
+      "lagarto": [0.50154, 0.18111, 0.22769, 0.11],
+      "raiz": [0.11154, 0.28556, 0.35846, 0.62778],
+      "nos": [0.43077, 0.40556, 0.32846, 0.38444],
+      "ra": [0.03, 0.15333, 0.16846, 0.13889],
+      "rato": [0.26692, 0.14889, 0.21, 0.13778]
+    }
+  },
+  "/visual-assets/cell-atlas/cloroplasto-corte.webp": {
+    "plate": "/visual-assets/cell-atlas/pieces/cloroplasto-corte/plate.webp",
+    "pieces": {
+      "estroma": [0.12109, 0.22317, 0.77891, 0.57927],
+      "grana": [0.12266, 0.28902, 0.76484, 0.48293]
+    }
+  },
+  "/visual-assets/cell-atlas/cochonilhas-cacto.webp": {
+    "plate": "/visual-assets/cell-atlas/pieces/cochonilhas-cacto/plate.webp",
+    "pieces": {
+      "colonia": [0.13226, 0.13646, 0.72984, 0.62917],
+      "estilete": [0.31855, 0.47604, 0.04032, 0.30833]
+    }
+  },
+  "/visual-assets/cell-atlas/cogumelo-corte.webp": {
+    "plate": "/visual-assets/cell-atlas/pieces/cogumelo-corte/plate.webp",
+    "pieces": {
+      "esporos": [0.56574, 0.32358, 0.27037, 0.28585],
+      "micelio": [0.275, 0.65849, 0.68056, 0.21509]
+    }
+  },
+  "/visual-assets/cell-atlas/coracoes.webp": {
+    "plate": "/visual-assets/cell-atlas/pieces/coracoes/plate.webp",
+    "pieces": {
+      "anfibio": [0.34257, 0.14032, 0.24932, 0.71452],
+      "mamifero": [0.68649, 0.07903, 0.28378, 0.83871],
+      "peixe": [0.03041, 0.24194, 0.23649, 0.58548]
+    }
+  },
+  "/visual-assets/cell-atlas/costa-fossil.webp": {
+    "plate": "/visual-assets/cell-atlas/pieces/costa-fossil/plate.webp",
+    "pieces": {
+      "fumaca": [0.65538, 0.03333, 0.23154, 0.23947],
+      "mar": [0.04846, 0.40965, 0.35692, 0.39825],
+      "poco": [0.58, 0.41579, 0.05923, 0.35789],
+      "usina": [0.63615, 0.23772, 0.30538, 0.28772]
     }
   },
   "/visual-assets/cell-atlas/dna-replica.webp": {
@@ -425,12 +251,87 @@
       "vr": [0.7069, 0.75185, 0.13879, 0.14167]
     }
   },
+  "/visual-assets/cell-atlas/estrela-canais.webp": {
+    "plate": "/visual-assets/cell-atlas/pieces/estrela-canais/plate.webp",
+    "pieces": {
+      "canais": [0.16818, 0.20094, 0.65909, 0.46981],
+      "orgaos": [0.27636, 0.2066, 0.43818, 0.43396]
+    }
+  },
+  "/visual-assets/cell-atlas/etileno-frutos.webp": {
+    "plate": "/visual-assets/cell-atlas/pieces/etileno-frutos/plate.webp",
+    "pieces": {
+      "f0": [0.05608, 0.22143, 0.20676, 0.55714],
+      "f1": [0.28176, 0.22321, 0.20541, 0.55714],
+      "f2": [0.50811, 0.22321, 0.20676, 0.56071],
+      "f3": [0.73514, 0.225, 0.20743, 0.55357],
+      "gas": [0.23176, 0.03393, 0.53378, 0.9375]
+    }
+  },
+  "/visual-assets/cell-atlas/fitoplancton.webp": {
+    "plate": "/visual-assets/cell-atlas/pieces/fitoplancton/plate.webp",
+    "pieces": {
+      "caixa": [0.05323, 0.47075, 0.37016, 0.20755],
+      "dentro": [0.05968, 0.37075, 0.35887, 0.16132],
+      "dino": [0.59758, 0.07358, 0.29194, 0.87264],
+      "tampa": [0.02823, 0.25094, 0.40645, 0.18302]
+    }
+  },
+  "/visual-assets/cell-atlas/flor-corte.webp": {
+    "plate": "/visual-assets/cell-atlas/pieces/flor-corte/plate.webp",
+    "pieces": {
+      "petalas": [0.06638, 0.02963, 0.86466, 0.78611],
+      "estames": [0.225, 0.09167, 0.54914, 0.475],
+      "tubo": [0.48621, 0.16481, 0.02586, 0.41296]
+    }
+  },
+  "/visual-assets/cell-atlas/floresta-carbono.webp": {
+    "plate": "/visual-assets/cell-atlas/pieces/floresta-carbono/plate.webp",
+    "pieces": {
+      "arvore": [0.0925, 0.06111, 0.49417, 0.53333],
+      "cervo": [0.52917, 0.26574, 0.25333, 0.33611],
+      "fungos": [0.6225, 0.50833, 0.31417, 0.25741],
+      "gas": [0.03, 0.03148, 0.94167, 0.41759]
+    }
+  },
+  "/visual-assets/cell-atlas/fototropismo.webp": {
+    "plate": "/visual-assets/cell-atlas/pieces/fototropismo/plate.webp",
+    "pieces": {
+      "curva": [0.50462, 0.08585, 0.37154, 0.81321],
+      "reta": [0.11, 0.06038, 0.26538, 0.83774]
+    }
+  },
+  "/visual-assets/cell-atlas/fruto-corte.webp": {
+    "plate": "/visual-assets/cell-atlas/pieces/fruto-corte/plate.webp",
+    "pieces": {
+      "caroco": [0.26759, 0.39138, 0.33889, 0.40259],
+      "folha": [0.39167, 0.06293, 0.57778, 0.21207],
+      "semente": [0.34907, 0.46034, 0.17963, 0.26034]
+    }
+  },
+  "/visual-assets/cell-atlas/gafanhoto.webp": {
+    "plate": "/visual-assets/cell-atlas/pieces/gafanhoto/plate.webp",
+    "pieces": {
+      "abdome": [0.51972, 0.29844, 0.38592, 0.28125],
+      "asas": [0.45845, 0.2125, 0.51056, 0.225],
+      "cabeca": [0.02887, 0.09219, 0.27676, 0.58281],
+      "torax": [0.21972, 0.07031, 0.67042, 0.85781]
+    }
+  },
   "/visual-assets/cell-atlas/gametas.webp": {
     "plate": "/visual-assets/cell-atlas/pieces/gametas/plate.webp",
     "pieces": {
       "ovum": [0.02857, 0.1, 0.495, 0.79767],
       "polares": [0.11929, 0.26744, 0.09286, 0.17093],
       "sperm": [0.52143, 0.12093, 0.44929, 0.7314]
+    }
+  },
+  "/visual-assets/cell-atlas/gargalo-besouros.webp": {
+    "plate": "/visual-assets/cell-atlas/pieces/gargalo-besouros/plate.webp",
+    "pieces": {
+      "antes": [0.14605, 0.03387, 0.71974, 0.37984],
+      "depois": [0.15395, 0.6, 0.74211, 0.37097],
+      "passam": [0.40789, 0.42823, 0.17763, 0.16694]
     }
   },
   "/visual-assets/cell-atlas/gastrula-corte.webp": {
@@ -472,6 +373,65 @@
       "f3": [0.74929, 0.57927, 0.22286, 0.36951]
     }
   },
+  "/visual-assets/cell-atlas/lago-eutrofizado.webp": {
+    "plate": "/visual-assets/cell-atlas/pieces/lago-eutrofizado/plate.webp",
+    "pieces": {
+      "algas": [0.09692, 0.21163, 0.81, 0.1814],
+      "bacterias": [0.18615, 0.5407, 0.63154, 0.13023],
+      "peixes": [0.34154, 0.30698, 0.41538, 0.36047]
+    }
+  },
+  "/visual-assets/cell-atlas/lago-limpo.webp": {
+    "plate": "/visual-assets/cell-atlas/pieces/lago-limpo/plate.webp",
+    "pieces": {
+      "plantas": [0.14462, 0.35233, 0.67, 0.30465],
+      "bolhas": [0.19846, 0.32558, 0.54615, 0.21977],
+      "peixes": [0.30769, 0.34651, 0.52538, 0.23023]
+    }
+  },
+  "/visual-assets/cell-atlas/lagos-separados.webp": {
+    "plate": "/visual-assets/cell-atlas/pieces/lagos-separados/plate.webp",
+    "pieces": {
+      "direita": [0.61154, 0.51628, 0.29769, 0.22558],
+      "esquerda": [0.10462, 0.52558, 0.28, 0.19419]
+    }
+  },
+  "/visual-assets/cell-atlas/lagostim-lacraia.webp": {
+    "plate": "/visual-assets/cell-atlas/pieces/lagostim-lacraia/plate.webp",
+    "pieces": {
+      "lacraia": [0.51574, 0.041, 0.45648, 0.917],
+      "lagostim": [0.03056, 0.076, 0.40185, 0.836]
+    }
+  },
+  "/visual-assets/cell-atlas/larva-estrela.webp": {
+    "plate": "/visual-assets/cell-atlas/pieces/larva-estrela/plate.webp",
+    "pieces": {
+      "adulto": [0.44242, 0.10952, 0.52727, 0.78214],
+      "larva": [0.02955, 0.24762, 0.41894, 0.62381]
+    }
+  },
+  "/visual-assets/cell-atlas/lebres-campo.webp": {
+    "plate": "/visual-assets/cell-atlas/pieces/lebres-campo/plate.webp",
+    "pieces": {
+      "c": [0.20462, 0.17237, 0.75538, 0.31579],
+      "a": [0.12462, 0.20395, 0.26923, 0.31184],
+      "b": [0.41077, 0.2, 0.27385, 0.29474]
+    }
+  },
+  "/visual-assets/cell-atlas/leguminosa-nodulos.webp": {
+    "plate": "/visual-assets/cell-atlas/pieces/leguminosa-nodulos/plate.webp",
+    "pieces": {
+      "gas": [0.1, 0.15172, 0.79167, 0.29741],
+      "nodulos": [0.21574, 0.5319, 0.57407, 0.34397]
+    }
+  },
+  "/visual-assets/cell-atlas/lula-corte.webp": {
+    "plate": "/visual-assets/cell-atlas/pieces/lula-corte/plate.webp",
+    "pieces": {
+      "branquias": [0.19527, 0.31071, 0.24797, 0.3625],
+      "sifao": [0.42095, 0.5625, 0.16486, 0.2375]
+    }
+  },
   "/visual-assets/cell-atlas/malaria-hemacias.webp": {
     "plate": "/visual-assets/cell-atlas/pieces/malaria-hemacias/plate.webp",
     "pieces": {
@@ -479,6 +439,20 @@
       "cheia": [0.355, 0.23, 0.25071, 0.57833],
       "rompe": [0.64857, 0.23667, 0.21857, 0.575],
       "soltos": [0.73286, 0.18, 0.23714, 0.45667]
+    }
+  },
+  "/visual-assets/cell-atlas/mariposas-claro.webp": {
+    "plate": "/visual-assets/cell-atlas/pieces/mariposas-claro/plate.webp",
+    "pieces": {
+      "claras": [0.11444, 0.08644, 0.75778, 0.73475],
+      "escuras": [0.24, 0.70169, 0.37111, 0.17542]
+    }
+  },
+  "/visual-assets/cell-atlas/mariposas-escuro.webp": {
+    "plate": "/visual-assets/cell-atlas/pieces/mariposas-escuro/plate.webp",
+    "pieces": {
+      "claras": [0.23667, 0.69831, 0.37556, 0.17712],
+      "escuras": [0.10889, 0.07542, 0.76889, 0.74407]
     }
   },
   "/visual-assets/cell-atlas/meiose-pares.webp": {
@@ -495,11 +469,53 @@
       "esq": [0.28769, 0.17708, 0.09923, 0.62604]
     }
   },
+  "/visual-assets/cell-atlas/metamorfose.webp": {
+    "plate": "/visual-assets/cell-atlas/pieces/metamorfose/plate.webp",
+    "pieces": {
+      "adulto": [0.58108, 0.23438, 0.38041, 0.66875],
+      "lagarta": [0.04662, 0.15781, 0.23851, 0.40156],
+      "pupa": [0.36622, 0.17813, 0.09797, 0.52812]
+    }
+  },
+  "/visual-assets/cell-atlas/mexilhao-aberto.webp": {
+    "plate": "/visual-assets/cell-atlas/pieces/mexilhao-aberto/plate.webp",
+    "pieces": {
+      "cima": [0.05192, 0.03065, 0.89423, 0.42823]
+    }
+  },
+  "/visual-assets/cell-atlas/micorriza.webp": {
+    "plate": "/visual-assets/cell-atlas/pieces/micorriza/plate.webp",
+    "pieces": {
+      "hifas": [0.06048, 0.043, 0.87903, 0.923]
+    }
+  },
+  "/visual-assets/cell-atlas/minhoca-corte.webp": {
+    "plate": "/visual-assets/cell-atlas/pieces/minhoca-corte/plate.webp",
+    "pieces": {
+      "vasos": [0.4463, 0.25294, 0.13519, 0.5402],
+      "intestino": [0.33333, 0.29314, 0.36389, 0.37647],
+      "nefridios": [0.17593, 0.37451, 0.62685, 0.45686]
+    }
+  },
+  "/visual-assets/cell-atlas/minhoca-metameros.webp": {
+    "plate": "/visual-assets/cell-atlas/pieces/minhoca-metameros/plate.webp",
+    "pieces": {
+      "intestino": [0.4, 0.37308, 0.53082, 0.225],
+      "vasos": [0.40548, 0.30962, 0.51438, 0.33462]
+    }
+  },
   "/visual-assets/cell-atlas/mitose-anafase.webp": {
     "plate": "/visual-assets/cell-atlas/pieces/mitose-anafase/plate.webp",
     "pieces": {
       "dir": [0.52615, 0.22708, 0.12, 0.51458],
       "esq": [0.32154, 0.22604, 0.11615, 0.50521]
+    }
+  },
+  "/visual-assets/cell-atlas/musgo.webp": {
+    "plate": "/visual-assets/cell-atlas/pieces/musgo/plate.webp",
+    "pieces": {
+      "esporofito": [0.29352, 0.02778, 0.42037, 0.47407],
+      "esporos": [0.625, 0.04167, 0.18611, 0.11944]
     }
   },
   "/visual-assets/cell-atlas/nao-disjuncao.webp": {
@@ -518,6 +534,21 @@
       "tubo": [0.37182, 0.12451, 0.25091, 0.27647]
     }
   },
+  "/visual-assets/cell-atlas/nodulo-corte.webp": {
+    "plate": "/visual-assets/cell-atlas/pieces/nodulo-corte/plate.webp",
+    "pieces": {
+      "gas": [0.11356, 0.08824, 0.76949, 0.34608],
+      "vasos": [0.02881, 0.29412, 0.94237, 0.61667]
+    }
+  },
+  "/visual-assets/cell-atlas/ovo-amniotico.webp": {
+    "plate": "/visual-assets/cell-atlas/pieces/ovo-amniotico/plate.webp",
+    "pieces": {
+      "alantoide": [0.42302, 0.13571, 0.39444, 0.25],
+      "embriao": [0.20317, 0.2102, 0.39841, 0.40714],
+      "vitelo": [0.44683, 0.34388, 0.44683, 0.52245]
+    }
+  },
   "/visual-assets/cell-atlas/par-xy.webp": {
     "plate": "/visual-assets/cell-atlas/pieces/par-xy/plate.webp",
     "pieces": {
@@ -530,6 +561,23 @@
     "pieces": {
       "dir": [0.275, 0.25263, 0.56929, 0.46053],
       "esq": [0.14929, 0.25395, 0.56429, 0.45789]
+    }
+  },
+  "/visual-assets/cell-atlas/pe-ambulacrario.webp": {
+    "plate": "/visual-assets/cell-atlas/pieces/pe-ambulacrario/plate.webp",
+    "pieces": {
+      "curto": [0.09397, 0.06509, 0.18448, 0.46981],
+      "longo": [0.75086, 0.15189, 0.10776, 0.6434],
+      "medio": [0.42414, 0.11509, 0.13879, 0.55755]
+    }
+  },
+  "/visual-assets/cell-atlas/peixe-corte.webp": {
+    "plate": "/visual-assets/cell-atlas/pieces/peixe-corte/plate.webp",
+    "pieces": {
+      "bexiga": [0.29225, 0.39062, 0.28521, 0.12187],
+      "branquias": [0.15915, 0.40469, 0.12254, 0.25625],
+      "coracao": [0.17958, 0.63594, 0.17535, 0.10312],
+      "visceras": [0.25915, 0.47187, 0.37606, 0.24531]
     }
   },
   "/visual-assets/cell-atlas/pele-melanina.webp": {
@@ -550,11 +598,46 @@
       "preto": [0.14032, 0.03173, 0.12903, 0.86731]
     }
   },
+  "/visual-assets/cell-atlas/pinha-corte.webp": {
+    "plate": "/visual-assets/cell-atlas/pieces/pinha-corte/plate.webp",
+    "pieces": {
+      "polen": [0.02984, 0.11091, 0.15726, 0.33455],
+      "semente": [0.82581, 0.15909, 0.14435, 0.53364]
+    }
+  },
+  "/visual-assets/cell-atlas/polipo-medusa.webp": {
+    "plate": "/visual-assets/cell-atlas/pieces/polipo-medusa/plate.webp",
+    "pieces": {
+      "medusa": [0.525, 0.18778, 0.42727, 0.70556],
+      "polipo": [0.0447, 0.03222, 0.37348, 0.93778]
+    }
+  },
+  "/visual-assets/cell-atlas/protalo.webp": {
+    "plate": "/visual-assets/cell-atlas/pieces/protalo/plate.webp",
+    "pieces": {
+      "anteridios": [0.337, 0.57759, 0.307, 0.15948],
+      "arquegonios": [0.427, 0.44569, 0.136, 0.10517],
+      "esporofito": [0.372, 0.03103, 0.329, 0.46552]
+    }
+  },
+  "/visual-assets/cell-atlas/pulmao-foliaceo.webp": {
+    "plate": "/visual-assets/cell-atlas/pieces/pulmao-foliaceo/plate.webp",
+    "pieces": {
+      "laminas": [0.14394, 0.22979, 0.5697, 0.44255]
+    }
+  },
   "/visual-assets/cell-atlas/quadro-leitura.webp": {
     "plate": "/visual-assets/cell-atlas/pieces/quadro-leitura/plate.webp",
     "pieces": {
       "inserida": [0.32537, 0.55111, 0.04851, 0.16889],
       "resto": [0.38433, 0.55111, 0.58657, 0.16889]
+    }
+  },
+  "/visual-assets/cell-atlas/raposa-lebres.webp": {
+    "plate": "/visual-assets/cell-atlas/pieces/raposa-lebres/plate.webp",
+    "pieces": {
+      "lebres": [0.09846, 0.23684, 0.36308, 0.26184],
+      "raposa": [0.52308, 0.16447, 0.44462, 0.31579]
     }
   },
   "/visual-assets/cell-atlas/rna-transcreve.webp": {
@@ -563,11 +646,79 @@
       "rna": [0.03134, 0.37, 0.62015, 0.47222]
     }
   },
+  "/visual-assets/cell-atlas/rocha-liquens.webp": {
+    "plate": "/visual-assets/cell-atlas/pieces/rocha-liquens/plate.webp",
+    "pieces": {
+      "solo": [0.5925, 0.34222, 0.36583, 0.15556],
+      "liquens": [0.05833, 0.27556, 0.6375, 0.49444],
+      "frag": [0.38333, 0.49556, 0.315, 0.11556],
+      "musgo": [0.5025, 0.16111, 0.43917, 0.44444]
+    }
+  },
+  "/visual-assets/cell-atlas/samambaia.webp": {
+    "plate": "/visual-assets/cell-atlas/pieces/samambaia/plate.webp",
+    "pieces": {
+      "frondes": [0.05645, 0.02845, 0.8879, 0.67328],
+      "baculo": [0.37823, 0.47155, 0.22984, 0.27414]
+    }
+  },
+  "/visual-assets/cell-atlas/solo-bacterias.webp": {
+    "plate": "/visual-assets/cell-atlas/pieces/solo-bacterias/plate.webp",
+    "pieces": {
+      "desni": [0.54531, 0.21279, 0.35156, 0.75698],
+      "gas": [0.57031, 0.0314, 0.28906, 0.51279],
+      "nitra": [0.12578, 0.2, 0.35391, 0.70349],
+      "nitro": [0.05937, 0.19535, 0.41563, 0.6593]
+    }
+  },
+  "/visual-assets/cell-atlas/solo-petroleo.webp": {
+    "plate": "/visual-assets/cell-atlas/pieces/solo-petroleo/plate.webp",
+    "pieces": {
+      "gas": [0.17903, 0.06, 0.62742, 0.118],
+      "oleo": [0.12742, 0.211, 0.68952, 0.619],
+      "bacterias": [0.05081, 0.165, 0.70645, 0.643]
+    }
+  },
+  "/visual-assets/cell-atlas/soro-corte.webp": {
+    "plate": "/visual-assets/cell-atlas/pieces/soro-corte/plate.webp",
+    "pieces": {
+      "esporos": [0.72742, 0.67778, 0.20323, 0.22556],
+      "indusio": [0.13871, 0.52667, 0.70968, 0.19222],
+      "esporangios": [0.21774, 0.39556, 0.54194, 0.33889]
+    }
+  },
+  "/visual-assets/cell-atlas/terra-estufa.webp": {
+    "plate": "/visual-assets/cell-atlas/pieces/terra-estufa/plate.webp",
+    "pieces": {
+      "atmosfera": [0.0287, 0.03241, 0.94259, 0.93704],
+      "gases": [0.08889, 0.09815, 0.81852, 0.81944],
+      "nuvens": [0.15, 0.16389, 0.70185, 0.68889]
+    }
+  },
+  "/visual-assets/cell-atlas/tilacoide-membrana.webp": {
+    "plate": "/visual-assets/cell-atlas/pieces/tilacoide-membrana/plate.webp",
+    "pieces": {
+      "agua": [0.06642, 0.68088, 0.26045, 0.16618],
+      "foto": [0.09776, 0.325, 0.57537, 0.325],
+      "eletrons": [0.24701, 0.28824, 0.44104, 0.43676],
+      "protons": [0.34403, 0.67353, 0.51493, 0.21618],
+      "sintase": [0.73284, 0.10588, 0.13284, 0.47941]
+    }
+  },
   "/visual-assets/cell-atlas/transcriptase.webp": {
     "plate": "/visual-assets/cell-atlas/pieces/transcriptase/plate.webp",
     "pieces": {
       "enzima": [0.19773, 0.14028, 0.38106, 0.72083],
       "dna": [0.34091, 0.5, 0.62273, 0.24306]
+    }
+  },
+  "/visual-assets/cell-atlas/vale-inversao.webp": {
+    "plate": "/visual-assets/cell-atlas/pieces/vale-inversao/plate.webp",
+    "pieces": {
+      "cidade": [0.34538, 0.36771, 0.29077, 0.23333],
+      "frio": [0.12923, 0.08542, 0.75, 0.08542],
+      "fumaca": [0.31846, 0.27187, 0.38231, 0.16354],
+      "quente": [0.09538, 0.19167, 0.8, 0.10312]
     }
   }
 }
