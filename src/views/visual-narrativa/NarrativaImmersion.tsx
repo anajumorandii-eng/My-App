@@ -117,6 +117,9 @@ export function NarrativaImmersion({ narrativa, palcoDe = criarPalco as FabricaD
 
   const entrar = () => { setDentro(true); setTocou(true); if (lugar) window.scrollTo({ top: 0 }); void (lugar ? document.documentElement : secao.current)?.requestFullscreen?.().catch(() => undefined); };
   const sair = useCallback(() => { setDentro(false); if (document.fullscreenElement) void document.exitFullscreen().catch(() => undefined); botaoDaCena.current?.focus({ preventScroll: true }); }, []);
+  // A tela cheia é da página, e sobrevive à troca de tela: quem sai pela busca ficava preso nela, sem este botão.
+  const aberta = useRef(false); useEffect(() => { aberta.current = dentro; }, [dentro]);
+  useEffect(() => () => { if (aberta.current && document.fullscreenElement) void document.exitFullscreen().catch(() => undefined); }, []);
   // Na página inteira, entrar é tirar o app da frente: a cena já está em todo o fundo.
   useEffect(() => { if (comLugar) document.documentElement.toggleAttribute('data-lugar-dentro', dentro); }, [comLugar, dentro]);
   useEffect(() => {
