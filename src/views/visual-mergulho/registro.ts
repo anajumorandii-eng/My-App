@@ -74,6 +74,7 @@ export const MERGULHOS: Record<string, Cena> = {
   'summary-biologia-algas': cena(() => import('./roteiros/algas').then(m => m.algas)),
   'summary-biologia-plantas-terrestres-i-briofitas-e-pteridofitas': cena(() => import('./roteiros/briofitasEPteridofitas').then(m => m.briofitasEPteridofitas)),
   'summary-biologia-plantas-terrestres-ii-gimnospermas-e-angiospermas': cena(() => import('./roteiros/gimnospermasEAngiospermas').then(m => m.gimnospermasEAngiospermas)),
+  'summary-biologia-ciclos-de-vida': cena(() => import('./roteiros/ciclosDeVida').then(m => m.ciclosDeVida)),
   'summary-biologia-virus': cena(() => import('./roteiros/virus').then(m => m.virusEm3D)),
   'summary-biologia-origem-da-vida-e-as-primeiras-celulas': cena(() => import('./roteiros/origemDaVida').then(m => m.origemDaVida)),
 };
