@@ -49,7 +49,7 @@ const lamina: Lugar = v => {
 };
 
 const nucleo: Lugar = v => {
-  const po = poeira(v, 170, '#ffe8c0', .016), N = [[6.2, -.9], [8.9, .75], [8.7, -2.75], [3.4, .8], [3.6, -2.9]] as const; N.forEach(([x, y], i) => { nucleoAtomico(v, 24, 34, i ? .045 : .06, { em: [x, y, -.2] }); nuvem(v, 1.55, '#ffb84a', { em: [x, y, -.2] }, i ? .12 : .2); });
+  const po = poeira(v, 170, '#ffe8c0', .016), N = [[6.2, -.9], [8.9, .75], [8.7, -2.75], [3.4, .8], [3.6, -2.9]] as const; N.forEach(([x, y], i) => { nucleoAtomico(v, 24, 34, i ? .045 : .06, { em: [x, y, -.2] }, i ? 9 : 16); nuvem(v, 1.55, '#ffb84a', { em: [x, y, -.2] }, i ? .12 : .2); });
   const el = v.muitas(bola(.035, 12), ELETRON, N.length * 14, () => {}), o = new THREE.Object3D(), ei = Array.from({ length: N.length * 14 }, () => ({ a: v.naEsfera(1).normalize(), b: v.naEsfera(1).normalize(), r: v.entre(.8, 1.5), w: v.entre(.5, 1) }));
   // Cada partícula alfa é empurrada pelos cinco núcleos: o desvio sai da conta, não do desenho.
   const M = 40, PAS = 130, C = Array.from({ length: M }, (_, i) => { const b = i < 34 ? -3.1 + i * .125 : -.9 + [.02, -.05, .09, -.13, .2, -.3][i - 34], p = v3(1.6, b, -.2), q = v3(1, 0, 0), l = [p.clone()]; for (let k = 0; k < PAS * 12; k++) { for (const [x, y] of N) { const dx = p.x - x, dy = p.y - y, d2 = dx * dx + dy * dy + .0004, f = .034 / (d2 * Math.sqrt(d2)); q.x += dx * f * .0056; q.y += dy * f * .0056; } p.x += q.x * .0056; p.y += q.y * .0056; if (k % 12 === 11) l.push(p.clone()); } return l; });

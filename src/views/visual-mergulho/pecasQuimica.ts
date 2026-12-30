@@ -48,12 +48,12 @@ export function parLivre(v: Vivo, L: number, p: Peca, cor = '#ffe08a') {
 /** Pontos onde o elétron pode ser achado; `densa` diz a chance (0 a 1) em cada lugar. */
 export function pontosDoOrbital(v: Vivo, n: number, R: number, densa: (p: THREE.Vector3) => number, tam: number, o: OpcoesDoTecido, p?: Peca, cor?: (q: THREE.Vector3, c: THREE.Color) => void) {
   const l: THREE.Vector3[] = []; for (let k = 0; k < n * 60 && l.length < n; k++) { const q = v3(v.entre(-R, R), v.entre(-R, R), v.entre(-R, R)); if (v.sorte() < densa(q)) l.push(q); }
-  return v.muitas(bola(tam, 6), o, l.length, (i, q, c) => { q.position.copy(l[i]); q.scale.setScalar(v.entre(.6, 1.25)); cor?.(l[i], c); }, p);
+  return v.muitas(bola(tam, 3), o, l.length, (i, q, c) => { q.position.copy(l[i]); q.scale.setScalar(v.entre(.6, 1.25)); cor?.(l[i], c); }, p);
 }
 /** Núcleo com prótons e nêutrons empacotados. */
-export function nucleoAtomico(v: Vivo, z: number, n: number, r: number, p?: Peca) {
+export function nucleoAtomico(v: Vivo, z: number, n: number, r: number, p?: Peca, det = 24) {
   const G = v.grupoVazio(p), t = z + n, R = r * Math.cbrt(t) * .92, l = Array.from({ length: t }, (_, i) => { const y = 1 - 2 * (i + .5) / t, a = i * 2.39996, s = sqrt(1 - y * y), k = Math.cbrt((((i * .7548) % 1) * .75 + .25)); return v3(cos(a) * s, y, sin(a) * s).multiplyScalar(t < 5 ? r * 1.1 : R * k); }), ehP = (i: number) => (i * z) % t < z;
-  for (const [quer, m] of [[true, PROTON], [false, NEUTRON]] as const) { const q = l.filter((_, i) => ehP(i) === quer); if (q.length) v.muitas(bola(r, 24), m, q.length, (i, o) => o.position.copy(q[i]), { pai: G }); } return G;
+  for (const [quer, m] of [[true, PROTON], [false, NEUTRON]] as const) { const q = l.filter((_, i) => ehP(i) === quer); if (q.length) v.muitas(bola(r, det), m, q.length, (i, o) => o.position.copy(q[i]), { pai: G }); } return G;
 }
 export const VIDRO: OpcoesDoTecido = { cor: '#d8ecff', opaco: .08, contorno: 1.2, borda: '#eef8ff', lustro: 1.7, relevo: 0, lado: THREE.DoubleSide };
 /** Vidro de laboratório torneado a partir do perfil [raio, altura]. */
@@ -68,3 +68,38 @@ export function sinal(v: Vivo, mais: boolean, r: number, cor: string, p?: Peca) 
 export function arco(v: Vivo, c: THREE.Vector3, a: THREE.Vector3, b: THREE.Vector3, r: number, cor: string, p?: Peca) { const A = a.clone().normalize(), w = A.angleTo(b), n = Math.abs(w - PI) < .01 ? v3(0, 0, 1) : A.clone().cross(b).normalize(), l = Array.from({ length: 33 }, (_, i) => A.clone().applyAxisAngle(n, w * i / 32).multiplyScalar(r).add(c)); return v.malha(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(l), 60, .022, 10), { cor, luz: .9, contorno: .3, relevo: 0 }, p); }
 /** As quatro direções do tetraedro, a primeira para cima. */
 export const TETRA = [v3(0, 1, 0), v3(sqrt(8 / 9), -1 / 3, 0), v3(-sqrt(2 / 9), -1 / 3, sqrt(2 / 3)), v3(-sqrt(2 / 9), -1 / 3, -sqrt(2 / 3))] as const;
+/**
+ * Superfície da nuvem de uma molécula, pintada pela carga: vermelho onde sobra
+ * elétron, azul onde falta. Sai da soma das nuvens dos átomos, então a forma
+ * acompanha a molécula. Só serve para molécula pequena, que se vê inteira do centro.
+ */
+export function formaDaCarga(atomos: readonly Atomo[], cargas: readonly number[], folga = 1.75, det = 42) {
+  const P = atomos.map(a => v3(a[1], a[2], a[3])), R = atomos.map(a => ELEMENTO[a[0]][1] * folga), c = P.reduce((s, p) => s.add(p), v3()).divideScalar(P.length), g = bola(1, det), q = g.attributes.position, C = new Float32Array(q.count * 3), d = v3(), x = v3(), cor = new THREE.Color(), VER = new THREE.Color('#ff3a2a'), AZ = new THREE.Color('#2a6aff'), MEIO = new THREE.Color('#a8f0c8');
+  const soma = (p: THREE.Vector3) => P.reduce((s, a, i) => s + Math.exp(-2.2 * (p.distanceToSquared(a) / (R[i] * R[i]) - 1)), 0);
+  for (let i = 0; i < q.count; i++) { d.fromBufferAttribute(q, i).normalize(); let a = 0, b = 6; for (let k = 0; k < 90; k++) { const r = 6 - k * 6 / 90; if (soma(x.copy(c).addScaledVector(d, r)) >= 1) { a = r; b = r + 6 / 90; break; } } for (let k = 0; k < 12; k++) { const m = (a + b) / 2; if (soma(x.copy(c).addScaledVector(d, m)) >= 1) a = m; else b = m; } x.copy(c).addScaledVector(d, a); q.setXYZ(i, x.x, x.y, x.z); let w = 0, s = 0; P.forEach((p, j) => { const e = Math.exp(-2.6 * p.distanceToSquared(x) / (R[j] * R[j])); w += e; s += e * cargas[j]; }); const k = Math.max(-1, Math.min(1, s / (w + 1e-9))); cor.copy(MEIO).lerp(k < 0 ? VER : AZ, Math.abs(k) ** .8); C.set([cor.r, cor.g, cor.b], i * 3); }
+  g.setAttribute('color', new THREE.BufferAttribute(C, 3)); g.computeVertexNormals(); return g;
+}
+export const CARGA: OpcoesDoTecido = { cor: '#ffffff', pintado: true, opaco: .62, contorno: .9, borda: '#ffffff', lustro: .9, relevo: 0, luz: .12, pinta: 'alfa *= .3 + .95 * pow(1. - nv, .9);' };
+/** Átomo no centro com os vizinhos nas direções dadas: devolve átomos e ligações. */
+export const emVolta = (centro: Simbolo, vizinhos: readonly Simbolo[], dirs: readonly THREE.Vector3[], d: number, n = 1): { a: Atomo[]; l: Elo[] } => ({ a: [[centro, 0, 0, 0], ...vizinhos.map((s, i) => { const q = dirs[i].clone().normalize().multiplyScalar(d); return [s, q.x, q.y, q.z] as Atomo; })], l: vizinhos.map((_, i) => [0, i + 1, n] as Elo) });
+/** Termômetro de vidro: a coluna sobe com `marca(0 a 1)`; `y(k)` dá a altura da marca. */
+export function termometro(v: Vivo, H: number, p: Peca, cor = '#ff4a3a', r = .085) {
+  const G = v.grupoVazio(p), liq: OpcoesDoTecido = { cor, luz: .45, contorno: .6, borda: '#ffd8d0', lustro: 1, relevo: 0 }, k = r * 2.1; vidro(v, [[.001, -k * 1.9], [k * .75, -k * 1.6], [k, -k * .9], [k * .75, -k * .2], [r, r], [r, H], [r * .7, H + r * .7], [.001, H + r]], { pai: G }, { opaco: .1 });
+  v.malha(bola(k * .82, 36), liq, { em: [0, -k * .9, 0], pai: G }); const c = v.malha(new THREE.CylinderGeometry(r * .42, r * .42, 1, 18).translate(0, .5, 0), liq, { em: [0, -k * .4, 0], pai: G }), n = 21; v.muitas(new THREE.BoxGeometry(1, .012, .012), { cor: '#ffffff', luz: .5, contorno: 0, relevo: 0 }, n, (i, o) => { const g = i % 5 ? .07 : .13; o.scale.x = g; o.position.set(r + .04 + g / 2, H * (.04 + .92 * i / (n - 1)), 0); }, { pai: G });
+  const y = (f: number) => H * (.04 + .92 * f); return { G, y, marca: (f: number) => c.scale.set(1, y(f) + k * .4, 1) };
+}
+/** Pontinhos entre pares de pontos: a atração que não é ligação. Chame com os pares do quadro; força 0 apaga. */
+export function pontilhado(v: Vivo, pares: number, por = 5, r = .032, o: Partial<OpcoesDoTecido> = {}, p?: Peca) {
+  const m = v.muitas(bola(r, 10), { cor: '#d8f8ff', luz: 1.3, contorno: 0, relevo: 0, ...o }, pares * por, () => {}, p), x = new THREE.Object3D(); m.instanceMatrix.setUsage(THREE.DynamicDrawUsage);
+  return (i: number, a: THREE.Vector3, b: THREE.Vector3, forca = 1) => { for (let k = 0; k < por; k++) { x.position.copy(a).lerp(b, (k + 1) / (por + 1)); x.scale.setScalar(Math.max(.001, forca)); x.updateMatrix(); m.setMatrixAt(i * por + k, x.matrix); } m.instanceMatrix.needsUpdate = true; };
+}
+/** Chama de bico de gás: azul por fora, clara no miolo. */
+export function chama(v: Vivo, r: number, h: number, p: Peca, cor = '#4a8aff') {
+  const G = v.grupoVazio(p), perfil = (a: number, b: number) => new THREE.LatheGeometry(Array.from({ length: 25 }, (_, i) => { const u = i / 24; return new THREE.Vector2(a * sin(PI * Math.pow(u, .6)) * (1 - u * .3) + 1e-4, u * b); }), 36), treme = 'vec3 forma(vec3 p) { return p + vec3(sin(tempo * 9. + p.y * 7.), 0., cos(tempo * 7. + p.y * 6.)) * .05 * p.y; }';
+  v.malha(perfil(r, h), { cor, luz: .8, opaco: .5, contorno: .8, borda: '#a8d0ff', relevo: 0, soma: true, forma: treme }, { pai: G, ordem: 7 }); v.malha(perfil(r * .5, h * .6), { cor: '#d8f0ff', luz: 1.2, opaco: .7, contorno: 0, relevo: 0, soma: true, forma: treme }, { pai: G, ordem: 8 }); return G;
+}
+/** Cadeia reta de n carbonos com os hidrogênios no lugar; centro na origem, ao longo de x. */
+export function cadeia(n: number, d = .62): { a: Atomo[]; l: Elo[] } {
+  const a: Atomo[] = [], l: Elo[] = [], px = d * .816, py = d * .289, h = d * .72; for (let i = 0; i < n; i++) { a.push(['C', (i - (n - 1) / 2) * px, i % 2 ? py : -py, 0]); if (i) l.push([i - 1, i]); }
+  for (let i = 0; i < n; i++) { const [, x, y] = a[i], s = i % 2 ? 1 : -1; for (const z of [1, -1]) { a.push(['H', x, y + s * h * .577, z * h * .816]); l.push([i, a.length - 1]); } if (i === 0 || i === n - 1) { a.push(['H', x + (i ? 1 : -1) * h * .816, y - s * h * .577, 0]); l.push([i, a.length - 1]); } } return { a, l };
+}
