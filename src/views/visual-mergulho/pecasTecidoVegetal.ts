@@ -62,12 +62,12 @@ export function celulaDeParede(furo: number, alto: number) {
 export const colmeia = (n: number, passo: number) => { const l: [number, number][] = []; for (let a = -n; a <= n; a++) for (let b = -n; b <= n; b++) if (abs(a + b) <= n) l.push([passo * (a * sqrt(3) + b * sqrt(3) / 2), passo * b * 1.5]); return l; };
 
 type Botao = { value: number };
-/** Tomateiro de verdade, com o pé na origem. `curva` dobra o caule para -x (em radianos) e `murcha` deixa as folhas caírem. */
-export function tomateiro(v: Vivo, D: number, p: Peca, o: { curva?: Botao; murcha?: Botao } = {}) {
-  const G = v.grupoVazio(p), H = D * .53, curva = o.curva ?? { value: 0 }, murcha = o.murcha ?? { value: 0 }, x0 = -.034 * D, y0 = -.267 * D, z0 = .04 * D;
-  G.add(criatura(v, 'tomateiro', D, { em: [-x0, -y0, -z0] }, { contorno: .35, borda: '#f4ffd8', lustro: .4, relevo: .05, uniforms: { curva, murcha }, cabeca: 'uniform float curva, murcha;',
+/** Tomateiro de verdade, com o pé na origem. `curva` dobra o caule para -x (em radianos) e `murcha` deixa as folhas caírem. `poda` tira o que passa da metade da altura; com `ponta`, sobra só esse pedaço. */
+export function tomateiro(v: Vivo, D: number, p: Peca, o: { curva?: Botao; murcha?: Botao; poda?: Botao; ponta?: boolean } = {}) {
+  const G = v.grupoVazio(p), H = D * .53, curva = o.curva ?? { value: 0 }, murcha = o.murcha ?? { value: 0 }, poda = o.poda ?? { value: 0 }, x0 = -.034 * D, y0 = -.267 * D, z0 = .04 * D;
+  G.add(criatura(v, 'tomateiro', D, { em: [-x0, -y0, -z0] }, { contorno: .35, borda: '#f4ffd8', lustro: .4, relevo: .05, uniforms: { curva, murcha, poda }, cabeca: 'uniform float curva, murcha, poda;',
     forma: `vec3 forma(vec3 p) { vec3 q = p - vec3(${f(x0)}, ${f(y0)}, ${f(z0)}); float r = length(q.xz), cai = murcha * smoothstep(0., ${f(D * .2)}, r); q.xz *= 1. - .3 * cai; q.y -= r * 1.05 * cai; float t = max(.001, abs(curva)) * (curva < 0. ? -1. : 1.), R = ${f(H)} / t, a = t * max(0., q.y) / ${f(H)}; vec3 n = vec3(-R + (R + q.x) * cos(a), q.y < 0. ? q.y : (R + q.x) * sin(a), q.z); return n + vec3(${f(x0)}, ${f(y0)}, ${f(z0)}); }`,
-    pinta: 'cor = pow(cor, vec3(.82)) * 1.18; cor = mix(cor, vec3(.42, .46, .14) * (.4 + dot(cor, vec3(.5))), murcha * .5);' }));
+    pinta: `bool alto1 = vG.y - ${f(y0)} > ${f(H * .47)}; if (poda > .5 && ${o.ponta ? '!' : ''}alto1) discard; cor = pow(cor, vec3(.82)) * 1.18; cor = mix(cor, vec3(.42, .46, .14) * (.4 + dot(cor, vec3(.5))), murcha * .5);` }));
   const eixo = (u: number, dx = 0, dz = 0) => { const t = Math.abs(curva.value) < .001 ? .001 : curva.value, R = H / t, a = t * u; return G.localToWorld(v3(-R + (R + dx) * cos(a), (R + dx) * sin(a), dz)); };
   return Object.assign(G, { H, eixo, curva, murcha });
 }
@@ -75,7 +75,7 @@ export function tomateiro(v: Vivo, D: number, p: Peca, o: { curva?: Botao; murch
 export const folhinha = (larga = .3) => { const g = superficie(26, 12, (u, w) => { const k = (w - .5) * 2, L = larga * sin(PI * Math.pow(u, .75)) * (1 - u * .15); return v3(u, .12 * sin(u * 2.6) + abs(k) * L * .35 - u * u * .12, k * L); }, false); return g; };
 export const FOLHA: OpcoesDoTecido = { cor: '#5aaa38', mancha: '#2e7a26', manchas: .4, relevo: .12, grao: 7, contorno: .45, borda: '#f4ffd8', lustro: .55, lado: THREE.DoubleSide, pinta: 'float m = abs(vUv.y - .5), s = abs(fract(vUv.x * 9. - m * 5.) - .5); cor = mix(cor, vec3(.72, .92, .45), (1. - smoothstep(.012, .03, m)) * .8 + (1. - smoothstep(.03, .09, s)) * .3);' };
 /** Broto que sai de uma gema: haste torta e folhinhas novas. */
-export const broto = (v: Vivo, pai: THREE.Object3D, em: THREE.Vector3, L: number, a: number) => { const G = v.grupoVazio({ pai, em: [em.x, em.y, em.z], gira: [0, 0, a] }); v.tubo([v3(0, -L * .15, 0), v3(L * .05, L * .3, .02), v3(-L * .03, L * .65, .04), v3(0, L, .03)], L * .08, { cor: '#c8d88a', mancha: '#a85a9a', manchas: .5, contorno: .5, lustro: .4, relevo: .1 }, { pai: G }, 40, 14); v.muitas(folhinha(.34), FOLHA, 7, (i, o) => { o.position.set(0, L * (.62 + i * .06), .03); o.rotation.set(0, i * 2.4, .7 + i * .08); o.scale.setScalar(L * (.5 - i * .035)); }, { pai: G }); return G; };
+export const broto = (v: Vivo, pai: THREE.Object3D, em: THREE.Vector3, L: number, a: number, cor = '#c8d88a') => { const G = v.grupoVazio({ pai, em: [em.x, em.y, em.z], gira: [0, 0, a] }); v.tubo([v3(0, -L * .15, 0), v3(L * .05, L * .3, .02), v3(-L * .03, L * .65, .04), v3(0, L, .03)], L * .08, { cor, mancha: '#a85a9a', manchas: .5, contorno: .5, lustro: .4, relevo: .1 }, { pai: G }, 40, 14); v.muitas(folhinha(.34), FOLHA, 7, (i, o) => { o.position.set(0, L * (.62 + i * .06), .03); o.rotation.set(0, i * 2.4, .7 + i * .08); o.scale.setScalar(L * (.5 - i * .035)); }, { pai: G }); return G; };
 /** Tronco real com um anel de casca retirado; `e` é a escala. Devolve o caminho em volta dele. */
 export function troncoAnelado(v: Vivo, e: number, p: Peca) {
   const G = v.grupoVazio(p), k = e / .52, u = (x: number) => f(x * k);

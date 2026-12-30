@@ -379,3 +379,7 @@ reduzidas (`scripts/reduzir-malha-visual.mjs`).
   (https://sketchfab.com/3d-models/mangrove-tree-roots-c32d977c14e04e5ebc1fbef9b6111957).
 - `tomateiro.glb`: "Baby Tomato Plant Scan (Low Poly)", de Marcos Silva
   (https://sketchfab.com/3d-models/baby-tomato-plant-scan-low-poly-3febc177a4d44144a83d8ed6a971cef4).
+- `maca.glb`: "Apple", de linfredriksson
+  (https://sketchfab.com/3d-models/apple-50ffb91434ea4d978eaefe03220d36fe).
+- `manga.glb`: "Mango", de Lassi Kaukonen
+  (https://sketchfab.com/3d-models/mango-f26a98cfcc9e4941b4215053a6fc855b).

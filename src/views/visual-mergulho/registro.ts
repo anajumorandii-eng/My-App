@@ -79,6 +79,8 @@ export const MERGULHOS: Record<string, Cena> = {
   'summary-biologia-histologia-e-morfologia-vegetal': cena(() => import('./roteiros/histologiaVegetal').then(m => m.histologiaVegetal)),
   'summary-biologia-morfofisiologia-vegetal-caules-e-folhas': cena(() => import('./roteiros/caulesEFolhas').then(m => m.caulesEFolhas)),
   'summary-biologia-traqueofitas-transpiracao-e-reposicao-rapida-de-agua': cena(() => import('./roteiros/transpiracao').then(m => m.transpiracao)),
+  'summary-biologia-fisiologia-vegetal-transporte-no-floema': cena(() => import('./roteiros/transporteNoFloema').then(m => m.transporteNoFloema)),
+  'summary-biologia-fisiologia-vegetal-hormonios-vegetais': cena(() => import('./roteiros/hormoniosVegetais').then(m => m.hormoniosVegetais)),
   'summary-biologia-virus': cena(() => import('./roteiros/virus').then(m => m.virusEm3D)),
   'summary-biologia-origem-da-vida-e-as-primeiras-celulas': cena(() => import('./roteiros/origemDaVida').then(m => m.origemDaVida)),
 };
