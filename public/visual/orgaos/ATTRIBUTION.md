@@ -74,3 +74,7 @@ reduzidas (`scripts/reduzir-malha-visual.mjs`).
   do segundo. A cor da textura foi gravada nos vértices.
 - `joelho.glb`: "Knee Anatomy", de arloopa
   (https://sketchfab.com/3d-models/knee-anatomy-bd50aacad58b488ea80ed973b4874a08).
+- `embriao.glb` *: "Human Embryo 4 Week", de aellis43
+  (https://sketchfab.com/3d-models/human-embryo-4-week-ab17a7cde30047c9897753a0440ef770).
+- `figado.glb`: "Human Liver", de hdyuan
+  (https://sketchfab.com/3d-models/human-liver-e1a051624fa54d72a50c8186b44a0d31).
