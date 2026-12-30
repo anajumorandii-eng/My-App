@@ -42,7 +42,9 @@ describe('Esquema de Biotecnologia', () => {
     view.rerender(<VisualArtifact {...props} activeIndex={2} />);
     expect(within(screen.getByRole('navigation', { name: 'Assuntos do capítulo' })).getAllByRole('button')[2]).toHaveAttribute('aria-current', 'step');
     fireEvent.click(screen.getByRole('button', { name: 'Cena 3D' }));
-    expect(await screen.findByRole('region', { name: 'Cena imersiva: reação em cadeia da polimerase' })).toBeInTheDocument();
+    const cena = await screen.findByRole('region', { name: 'História em cena: Cortar, colar, copiar' }, { timeout: 15_000 });
+    // Aqui o modelo 3D não tem de onde baixar: a tela precisa seguir em texto, e não sumir.
+    expect(await within(cena).findByRole('status')).toHaveTextContent('A história continua completa no texto');
     expect(screen.queryByRole('navigation', { name: 'Assuntos do capítulo' })).not.toBeInTheDocument();
-  });
+  }, 20_000);
 });

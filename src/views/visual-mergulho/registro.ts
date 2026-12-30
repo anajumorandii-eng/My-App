@@ -4,8 +4,12 @@ import { trazerOrgaos } from './orgaos';
 
 type Cena = LazyExoticComponent<ComponentType>;
 const cena = (carregar: () => Promise<Mergulho>): Cena => lazy(async () => {
-  const [{ NarrativaImmersion }, { criarPalcoVivo }, narrativa] = await Promise.all([import('../visual-narrativa/NarrativaImmersion'), import('./palcoVivo'), carregar().then(async m => { await trazerOrgaos(m.orgaos); return m; })]);
-  return { default: () => React.createElement(NarrativaImmersion, { narrativa, palcoDe: criarPalcoVivo as never }) };
+  // Sem o modelo (rede caiu no meio), o erro subia pelo lazy e apagava a tela inteira.
+  // Guardado aqui, ele só volta na montagem do palco, onde a história segue em texto.
+  let semModelo: unknown;
+  const [{ NarrativaImmersion }, { criarPalcoVivo }, narrativa] = await Promise.all([import('../visual-narrativa/NarrativaImmersion'), import('./palcoVivo'), carregar().then(async m => { await trazerOrgaos(m.orgaos).catch(e => { semModelo = e ?? new Error('modelo 3D não carregou'); }); return m; })]);
+  const palcoDe = semModelo ? () => { throw semModelo; } : criarPalcoVivo;
+  return { default: () => React.createElement(NarrativaImmersion, { narrativa, palcoDe: palcoDe as never }) };
 });
 
 /** Capítulos que abrem como mergulho: a câmera dentro do lugar, e o processo em volta dela. */
