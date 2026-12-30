@@ -5,8 +5,8 @@ const configurar = vi.fn(), criado = vi.fn();
 vi.mock('./palco', () => ({ criarPalco: (...a: unknown[]) => { criado(...a); return { irPara: vi.fn(), destruir: vi.fn(), configurar, girar: vi.fn(), focar: vi.fn(), aproximar: vi.fn() }; } }));
 import { NarrativaImmersion } from './NarrativaImmersion';
 import { guerraFria } from './narrativas/mundoContemporaneo';
-import { LugarContext, useVestirLugar, type Lugar } from './lugar';
-import { CEU, VEU } from './tinta';
+import { letraDaLuz, LugarContext, useVestirLugar, type Lugar } from './lugar';
+import { ACENTO, CEU, VEU } from './tinta';
 import { TONS } from '../visual-mergulho/tom';
 import { temLugar } from '../visual-immersive/registry';
 
@@ -73,4 +73,9 @@ it('o texto de leitura passa de 4,5:1 sobre o ponto mais claro que a cena pode t
   for (const v of Object.values(VEU)) expect(contraste(v, .85, [255, 255, 255])).toBeGreaterThanOrEqual(4.5);
   for (const t of Object.values(TONS)) expect(contraste(t.veu, .76, canais(t.borda))).toBeGreaterThanOrEqual(4.5);
   expect(Object.keys(CEU.caderno)).toEqual(Object.keys(VEU));
+  // A cor da matéria em texto pequeno, sobre os mesmos véus com um céu claro atrás.
+  for (const v of Object.values(VEU)) for (const a of Object.values(ACENTO)) {
+    const f = mistura(mistura(canais(v), [8, 7, 6], .62), [190, 180, 160], .85);
+    expect((claro(canais(letraDaLuz(a.noite))) + .05) / (claro(f) + .05)).toBeGreaterThanOrEqual(4.5);
+  }
 });

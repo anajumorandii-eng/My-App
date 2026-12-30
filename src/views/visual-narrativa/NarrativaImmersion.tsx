@@ -4,7 +4,7 @@ import { ArrowDown, ArrowLeft, ArrowRight, ChevronDown, ChevronsUp, Ellipsis, Ma
 import { useLiveReducedMotion } from '../../hooks/useLiveReducedMotion';
 import { criarPalco, type Palco } from './palco';
 import { criarAmbiente, sonsDoAto, type Ambiente } from './som';
-import { LugarContext, pintarLugar } from './lugar';
+import { letraDaLuz, LugarContext, pintarLugar } from './lugar';
 import { ACENTO, VEU, variaveis, type TemaDaNarrativa } from './tinta';
 import type { Ato, Narrativa, SomDoAto } from './tipos';
 import type { AtoVivo, Mergulho } from '../visual-mergulho/tipos';
@@ -91,8 +91,8 @@ export function NarrativaImmersion({ narrativa, palcoDe = criarPalco as FabricaD
   const congelada = !!lugar && fundo && !contando;
   useEffect(() => { palco.current?.configurar({ tema, parado, pausado: pausado || congelada, passeio: contando }); }, [tema, parado, pausado, congelada, contando]);
 
-  const cor = veuDo(ato), luz = vivo(ato) ? TONS[ato.tom].borda : ACENTO[narrativa.materia].noite, comLugar = !!lugar;
-  useEffect(() => { if (comLugar) pintarLugar({ veu: cor, luz }); }, [comLugar, cor, luz]);
+  const cor = veuDo(ato), luz = vivo(ato) ? TONS[ato.tom].borda : ACENTO[narrativa.materia].noite, letra = vivo(ato) ? luz : letraDaLuz(luz), comLugar = !!lugar;
+  useEffect(() => { if (comLugar) pintarLugar({ veu: cor, luz, letra }); }, [comLugar, cor, luz, letra]);
   useEffect(() => {
     if (!comLugar) return;
     let pedido = 0;
@@ -157,7 +157,7 @@ export function NarrativaImmersion({ narrativa, palcoDe = criarPalco as FabricaD
     setPausado(false); setTocou(true); if (ultimo) ir(0); else if (detalhe !== null) olhar(null); setContando(true);
   };
 
-  const estilo = { ...variaveis(narrativa.materia, lugar ? 'noite' : tema), '--nv-veu': cor, ...(lugar && { '--nv-acento': luz, '--nv-sobre': `color-mix(in srgb, ${cor} 45%, #050403)` }) } as React.CSSProperties;
+  const estilo = { ...variaveis(narrativa.materia, lugar ? 'noite' : tema), '--nv-veu': cor, ...(lugar && { '--nv-acento': luz, '--nv-letra': letra, '--nv-sobre': `color-mix(in srgb, ${cor} 45%, #050403)` }) } as React.CSSProperties;
   return <section ref={secao} className="nv" data-lugar={comLugar || undefined} hidden={!aFrente} data-mergulho={vivo(ato) || undefined} data-dentro={dentro || undefined} data-trilha={trilha || undefined} data-tema={tema} data-narrativa={narrativa.id} aria-label={`História em cena: ${narrativa.nome}`} style={estilo}>
     {lugar && createPortal(<div className="nv-camada" ref={camada} aria-hidden="true" data-mergulho={vivo(ato) || undefined} data-congelada={congelada || undefined} data-limpa={!aberto || undefined} style={estilo}><div className="nv-tela" ref={raiz} /><div className="nv-bruma" /><div className="nv-leito" /></div>, document.querySelector('.ni-production-app') ?? document.body)}
     <div className="nv-palco" ref={lugar ? area : raiz} role="group" aria-label={`Cenário: ${ato.onde}, ${ato.quando}`} data-sem-cena={semCena || undefined}>

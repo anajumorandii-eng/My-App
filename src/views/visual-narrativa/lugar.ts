@@ -19,9 +19,12 @@ export const LugarContext = createContext<Lugar | null>(null);
 /** Cor de partida, enquanto a cena carrega: a tela não pode abrir creme e escurecer depois. */
 const PARTIDA = { veu: '#14110f', luz: '#efe2c9' };
 
-export function pintarLugar({ veu, luz }: { veu: string; luz: string }) {
+/** A cor da matéria para texto. Sobre céu claro o tom cheio dava 2,6:1; o do mergulho já nasce claro o bastante. */
+export const letraDaLuz = (luz: string) => '#' + [[1, 255], [3, 250], [5, 240]].map(([n, branco]) => Math.round(parseInt(luz.slice(n, n + 2), 16) * .34 + branco * .66).toString(16).padStart(2, '0')).join('');
+
+export function pintarLugar({ veu, luz, letra = luz }: { veu: string; luz: string; letra?: string }) {
   const estilo = document.documentElement.style;
-  estilo.setProperty('--lugar-veu', veu); estilo.setProperty('--lugar-luz', luz);
+  estilo.setProperty('--lugar-veu', veu); estilo.setProperty('--lugar-luz', luz); estilo.setProperty('--lugar-letra', letra);
   document.getElementById('theme-color-meta')?.setAttribute('content', veu);
 }
 
@@ -34,7 +37,7 @@ export function useVestirLugar(id: string | null) {
     raiz.dataset.lugar = ''; pintarLugar(PARTIDA);
     return () => {
       delete raiz.dataset.lugar; delete raiz.dataset.lugarFundo; delete raiz.dataset.lugarDentro;
-      raiz.style.removeProperty('--lugar-veu'); raiz.style.removeProperty('--lugar-luz');
+      raiz.style.removeProperty('--lugar-veu'); raiz.style.removeProperty('--lugar-luz'); raiz.style.removeProperty('--lugar-letra');
       if (antes) meta?.setAttribute('content', antes);
     };
   }, [id]);

@@ -20,19 +20,19 @@
 /* Tokens do app e do Visual, refeitos a partir do lugar. */
 :root[data-lugar][data-ambiente][data-ambiente][data-ambiente],
 :root[data-lugar] .crivo-visual.vs-lugar.vs-lugar {
-  --amb-a: var(--lugar-luz); --amb-b: var(--lugar-luz); --amb-c: var(--lugar-luz);
+  --amb-a: var(--lugar-letra); --amb-b: var(--lugar-letra); --amb-c: var(--lugar-letra);
   --amb-fundo: var(--lugar-breu); --amb-texto: var(--lugar-tinta); --amb-dim: var(--lugar-suave); --amb-linha: var(--lugar-traco);
   --amb-vidro: var(--lugar-filme); --amb-vidro-forte: color-mix(in srgb, var(--lugar-breu) 95%, transparent);
   --amb-aurora: none; --papel-fibras: none;
-  --folha: var(--lugar-breu); --tinta: var(--lugar-tinta); --tinta-materia: var(--lugar-luz);
+  --folha: var(--lugar-breu); --tinta: var(--lugar-tinta); --tinta-materia: var(--lugar-letra);
   --surface-default: var(--lugar-filme); --surface-secondary: var(--lugar-filme); --surface-elevated: var(--lugar-breu); --surface-strong: var(--lugar-filme);
   --navigation-background: transparent;
   --action-primary: var(--lugar-luz); --action-primary-hover: var(--lugar-luz); --action-primary-pressed: var(--lugar-luz); --text-inverse: var(--lugar-breu);
 }
 :root[data-lugar] .crivo-visual.vs-lugar.vs-lugar {
   --vs-paper: var(--lugar-filme); --vs-paper-strong: var(--lugar-breu); --vs-ink: var(--lugar-tinta); --vs-dim: var(--lugar-suave);
-  --vs-line: var(--lugar-traco); --vs-burgundy: var(--lugar-luz); --vs-blue: var(--lugar-luz); --vs-amber: #f0c987; --vs-green: #b5dcb8;
-  --chapter-accent: var(--lugar-luz);
+  --vs-line: var(--lugar-traco); --vs-burgundy: var(--lugar-letra); --vs-blue: var(--lugar-letra); --vs-amber: #f0c987; --vs-green: #b5dcb8;
+  --chapter-accent: var(--lugar-letra);
   --text: var(--lugar-tinta); --dim: var(--lugar-suave); --line: var(--lugar-traco); --surface: transparent; --surface2: var(--lugar-filme);
   color: var(--lugar-tinta); color-scheme: dark;
 }
@@ -71,16 +71,18 @@
 :root[data-lugar] .ni-production-app.ni-production-app.ni-production-app .ni-rail :is(a, a b, p, .ni-icon-depth, button) { color: var(--lugar-tinta); }
 :root[data-lugar] .ni-production-app.ni-production-app.ni-production-app .ni-rail .ni-icon-depth { border-color: transparent; background: none; box-shadow: none; }
 :root[data-lugar] .ni-production-app.ni-production-app.ni-production-app .ni-rail a.active { background: color-mix(in srgb, var(--lugar-luz) 16%, transparent); box-shadow: none; }
-:root[data-lugar] .ni-production-app.ni-production-app.ni-production-app .ni-rail a.active :is(b, .ni-icon-depth) { color: var(--lugar-luz); filter: none; }
+:root[data-lugar] .ni-production-app.ni-production-app.ni-production-app .ni-rail a.active :is(b, .ni-icon-depth) { color: var(--lugar-letra); filter: none; }
 /* A barra de baixo também perde a caixa: assenta na sombra do chão da cena. */
 :root[data-lugar] .ni-production-app .crivo-mobile-toolbar { background: linear-gradient(0deg, color-mix(in srgb, var(--lugar-breu) 96%, transparent) 62%, transparent); }
 :root[data-lugar] .ni-production-app .crivo-mobile-toolbar .crivo-mobile-toolbar__surface { border-color: transparent !important; background: none !important; box-shadow: none !important; backdrop-filter: none !important; -webkit-backdrop-filter: none !important; }
 :root[data-lugar] .ni-production-app .crivo-mobile-toolbar .crivo-mobile-toolbar__glyph i { border-color: transparent; background: color-mix(in srgb, var(--lugar-luz) 14%, transparent); }
 :root[data-lugar] .ni-production-app .crivo-mobile-toolbar .crivo-mobile-toolbar__item { color: var(--lugar-suave) !important; }
-:root[data-lugar] .ni-production-app .crivo-mobile-toolbar .crivo-mobile-toolbar__item.is-active { color: var(--lugar-luz) !important; }
+:root[data-lugar] .ni-production-app .crivo-mobile-toolbar .crivo-mobile-toolbar__item.is-active { color: var(--lugar-letra) !important; }
 
 /* ---- A primeira tela ----------------------------------------------------- */
-.crivo-visual.vs-lugar.vs-lugar { --lugar-borda: 24px; padding-top: 0 !important; padding-inline: var(--lugar-borda) !important; gap: 0; }
+.crivo-visual.vs-lugar.vs-lugar { --lugar-borda: 24px; padding-top: 0 !important; padding-inline: var(--lugar-borda) !important; gap: 0;
+  /* Ao girar o aparelho, os rótulos levam um quadro para achar o novo lugar; sem o corte, a página ganhava largura. */
+  overflow-x: clip; }
 .vs-lugar-tela { display: grid; grid-template-rows: auto auto minmax(0, 1fr); min-width: 0; }
 .vs-lugar-tela[data-frente] { min-height: calc(100dvh - var(--lugar-topo, 76px)); }
 .crivo-visual.vs-lugar.vs-lugar .vs-topic-bar { grid-template-columns: 44px minmax(0, 1fr) auto auto; padding: 6px 0 0; border: 0; background: none; box-shadow: none; }
@@ -95,7 +97,7 @@
 .crivo-visual.vs-lugar.vs-lugar .vs-mode-row .vs-modes { flex: 0 1 auto; width: auto; display: flex; gap: 4px !important; padding: 0; border: 0; background: none; }
 .crivo-visual.vs-lugar.vs-lugar :is(.vs-modes > button, .vs-vista-toggle button) { position: relative; min-height: 44px; padding: 8px 12px !important; border: 0 !important; background: none !important; box-shadow: none !important; color: var(--lugar-tinta) !important; font: 500 14.5px/1.2 Inter, system-ui, sans-serif; }
 .crivo-visual.vs-lugar.vs-lugar .vs-vista-toggle { padding: 0; background: none; }
-.crivo-visual.vs-lugar.vs-lugar :is(.vs-modes > button[aria-selected=true], .vs-vista-toggle button[aria-pressed=true]) { color: var(--lugar-luz) !important; }
+.crivo-visual.vs-lugar.vs-lugar :is(.vs-modes > button[aria-selected=true], .vs-vista-toggle button[aria-pressed=true]) { color: var(--lugar-letra) !important; }
 .crivo-visual.vs-lugar.vs-lugar :is(.vs-modes > button, .vs-vista-toggle button)::after { content: ""; position: absolute; left: 12px; right: 12px; bottom: 5px; height: 2px; border-radius: 2px; background: var(--lugar-luz); transform: scaleX(0); transform-origin: left; transition: transform .3s; }
 .crivo-visual.vs-lugar.vs-lugar :is(.vs-modes > button[aria-selected=true], .vs-vista-toggle button[aria-pressed=true])::after { transform: none; }
 .crivo-visual.vs-lugar.vs-lugar :is(button, summary, a):focus-visible { outline: 2px solid var(--lugar-luz); outline-offset: 3px; }
@@ -112,6 +114,7 @@
 .nv.nv[data-lugar]:not([data-dentro]) :is(.nv-linha, .nv-previsao button) { border-color: var(--lugar-traco); }
 .nv.nv[data-lugar]:not([data-dentro]) .nv-linha { padding: 0 16px; border: 0; }
 .nv.nv[data-lugar] .nv-linha i { background: var(--nv-veu); }
+.nv.nv[data-lugar] :is(.nv-linha [aria-current=step], .nv-gancho, .nv-previsao button:hover, .nv-previu strong) { color: var(--nv-letra) !important; }
 .nv.nv[data-lugar] .nv-linha button { color: var(--lugar-suave); }
 .nv.nv[data-lugar] .nv-linha [aria-current=step] { color: var(--lugar-tinta); }
 .nv.nv[data-lugar]:not([data-dentro]) .nv-conto { padding: 0 28px 20px; }
