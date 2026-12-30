@@ -9,7 +9,7 @@ import { bosque, corrente, corte, feixes, lamina, O2, RAIZ, relva, TERRA } from 
 import { feixeDeTubos } from '../pecasFungos';
 import { CLOROPLASTO } from '../pecasBotanica';
 import { NUCLEO } from '../pecasMicrobios';
-import { guardas } from '../pecasTecidoVegetal';
+import { broto, guardas } from '../pecasTecidoVegetal';
 
 const { sin, cos, PI } = Math;
 
@@ -17,8 +17,6 @@ const PELE: Partial<OpcoesDoTecido> = { contorno: .3, lustro: .3, relevo: .06, b
 const CLARA_NINFEIA = 'cor = pow(cor, vec3(.55)) * 1.3; cor = mix(cor, vec3(.3, .6, .16), .35);';
 const CO2 = { cor: '#ffffff', luz: .4, contorno: 1, borda: '#ffd8c8', relevo: 0 };
 const poe = (v: Vivo, nome: Parameters<typeof criatura>[1], D: number, em: [number, number, number], gira: [number, number, number], o: Partial<OpcoesDoTecido> = PELE) => { const G = v.grupoVazio({ em, gira }); G.add(criatura(v, nome, D, {}, o)); return G; };
-/** Broto que sai de uma gema: haste torta e duas folhinhas. */
-const broto = (v: Vivo, pai: THREE.Object3D, em: THREE.Vector3, L: number, a: number) => { const G = v.grupoVazio({ pai, em: [em.x, em.y, em.z], gira: [0, 0, a] }); v.tubo([v3(0, -L * .15, 0), v3(L * .05, L * .3, .02), v3(-L * .03, L * .65, .04), v3(0, L, .03)], L * .08, { cor: '#c8d88a', mancha: '#a85a9a', manchas: .5, contorno: .5, lustro: .4, relevo: .1 }, { pai: G }, 40, 14); const f = bola(1, 18); v.muitas(f, { cor: '#7ac84a', mancha: '#4a9a34', manchas: .5, contorno: .6, borda: '#f4ffd8', relevo: .2 }, 5, (i, o) => { const s = i % 2 ? 1 : -1; o.position.set(s * L * .14 * (i < 4 ? 1 : 0), L * (.62 + i * .1), .04); o.rotation.z = -s * .9; o.scale.set(L * .07, L * .2, L * .03); }, { pai: G }); return G; };
 
 const olhos: Lugar = v => {
   const Y = -2.9; chao(v, Y, '#4a3018', '#241408'); const po = poeira(v, 140, '#ffe8c0', .024), A = poe(v, 'batata', 3.5, [4.6, -1.65, .5], [.1, .5, -.2]), B = poe(v, 'batata-doce', 5, [7.35, -1.7, .1], [.12, .25, 0]);

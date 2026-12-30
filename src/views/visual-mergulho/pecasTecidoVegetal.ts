@@ -6,6 +6,8 @@ import { feixeDeTubos } from './pecasFungos';
 import { caixa } from './pecasPlanta';
 import { CLOROPLASTO } from './pecasBotanica';
 import { NUCLEO } from './pecasMicrobios';
+import { criatura } from './pecasGenetica';
+import { superficie } from './pecasOrganela';
 
 const { sin, cos, PI, sqrt, abs, hypot } = Math;
 const f = (x: number) => x.toFixed(3);
@@ -58,3 +60,26 @@ export function celulaDeParede(furo: number, alto: number) {
   const g = new THREE.ExtrudeGeometry(s, { depth: alto, bevelEnabled: true, bevelSize: .03, bevelThickness: .05, bevelSegments: 2, curveSegments: 22 }); g.rotateX(-PI / 2); return g;
 }
 export const colmeia = (n: number, passo: number) => { const l: [number, number][] = []; for (let a = -n; a <= n; a++) for (let b = -n; b <= n; b++) if (abs(a + b) <= n) l.push([passo * (a * sqrt(3) + b * sqrt(3) / 2), passo * b * 1.5]); return l; };
+
+type Botao = { value: number };
+/** Tomateiro de verdade, com o pé na origem. `curva` dobra o caule para -x (em radianos) e `murcha` deixa as folhas caírem. */
+export function tomateiro(v: Vivo, D: number, p: Peca, o: { curva?: Botao; murcha?: Botao } = {}) {
+  const G = v.grupoVazio(p), H = D * .53, curva = o.curva ?? { value: 0 }, murcha = o.murcha ?? { value: 0 }, x0 = -.034 * D, y0 = -.267 * D, z0 = .04 * D;
+  G.add(criatura(v, 'tomateiro', D, { em: [-x0, -y0, -z0] }, { contorno: .35, borda: '#f4ffd8', lustro: .4, relevo: .05, uniforms: { curva, murcha }, cabeca: 'uniform float curva, murcha;',
+    forma: `vec3 forma(vec3 p) { vec3 q = p - vec3(${f(x0)}, ${f(y0)}, ${f(z0)}); float r = length(q.xz), cai = murcha * smoothstep(0., ${f(D * .2)}, r); q.xz *= 1. - .3 * cai; q.y -= r * 1.05 * cai; float t = max(.001, abs(curva)) * (curva < 0. ? -1. : 1.), R = ${f(H)} / t, a = t * max(0., q.y) / ${f(H)}; vec3 n = vec3(-R + (R + q.x) * cos(a), q.y < 0. ? q.y : (R + q.x) * sin(a), q.z); return n + vec3(${f(x0)}, ${f(y0)}, ${f(z0)}); }`,
+    pinta: 'cor = pow(cor, vec3(.82)) * 1.18; cor = mix(cor, vec3(.42, .46, .14) * (.4 + dot(cor, vec3(.5))), murcha * .5);' }));
+  const eixo = (u: number, dx = 0, dz = 0) => { const t = Math.abs(curva.value) < .001 ? .001 : curva.value, R = H / t, a = t * u; return G.localToWorld(v3(-R + (R + dx) * cos(a), (R + dx) * sin(a), dz)); };
+  return Object.assign(G, { H, eixo, curva, murcha });
+}
+/** Folha de contorno liso, dobrada na nervura do meio, com a base na origem e a ponta em +x. */
+export const folhinha = (larga = .3) => { const g = superficie(26, 12, (u, w) => { const k = (w - .5) * 2, L = larga * sin(PI * Math.pow(u, .75)) * (1 - u * .15); return v3(u, .12 * sin(u * 2.6) + abs(k) * L * .35 - u * u * .12, k * L); }, false); return g; };
+export const FOLHA: OpcoesDoTecido = { cor: '#5aaa38', mancha: '#2e7a26', manchas: .4, relevo: .12, grao: 7, contorno: .45, borda: '#f4ffd8', lustro: .55, lado: THREE.DoubleSide, pinta: 'float m = abs(vUv.y - .5), s = abs(fract(vUv.x * 9. - m * 5.) - .5); cor = mix(cor, vec3(.72, .92, .45), (1. - smoothstep(.012, .03, m)) * .8 + (1. - smoothstep(.03, .09, s)) * .3);' };
+/** Broto que sai de uma gema: haste torta e folhinhas novas. */
+export const broto = (v: Vivo, pai: THREE.Object3D, em: THREE.Vector3, L: number, a: number) => { const G = v.grupoVazio({ pai, em: [em.x, em.y, em.z], gira: [0, 0, a] }); v.tubo([v3(0, -L * .15, 0), v3(L * .05, L * .3, .02), v3(-L * .03, L * .65, .04), v3(0, L, .03)], L * .08, { cor: '#c8d88a', mancha: '#a85a9a', manchas: .5, contorno: .5, lustro: .4, relevo: .1 }, { pai: G }, 40, 14); v.muitas(folhinha(.34), FOLHA, 7, (i, o) => { o.position.set(0, L * (.62 + i * .06), .03); o.rotation.set(0, i * 2.4, .7 + i * .08); o.scale.setScalar(L * (.5 - i * .035)); }, { pai: G }); return G; };
+/** Tronco real com um anel de casca retirado; `e` é a escala. Devolve o caminho em volta dele. */
+export function troncoAnelado(v: Vivo, e: number, p: Peca) {
+  const G = v.grupoVazio(p), k = e / .52, u = (x: number) => f(x * k);
+  G.add(criatura(v, 'tronco-serrado', 15.3 * e, {}, { contorno: .2, relevo: .2, lustro: .15, forma: `vec3 forma(vec3 p) { float y = p.y + ${u(.06)} * sin(atan(p.z, p.x) * 5.), k = smoothstep(${u(-.52)}, ${u(-.46)}, y) * (1. - smoothstep(${u(.36)}, ${u(.42)}, y)), i = exp(-pow((y - ${u(.72)}) / ${u(.22)}, 2.)); return vec3(p.x * (1. - .13 * k + .07 * i), p.y, p.z * (1. - .13 * k + .07 * i)); }`,
+    pinta: `float y = (vG.y + ${u(.06)} * sin(atan(vG.z, vG.x) * 5.)) / ${f(k)}, k = smoothstep(-.5, -.47, y) * (1. - smoothstep(.37, .4, y)); vec3 lenho = mix(vec3(.98, .8, .5), vec3(.8, .52, .27), smoothstep(.35, .65, texture(ruido, vec3(vG.x * 1.6, vG.y * .12, vG.z * 1.6)).r)); cor = mix(cor * 1.25, lenho, k); cor = mix(cor, vec3(.95, .62, .3), .6 * exp(-pow((y - .5) / .1, 2.)));` }));
+  return Object.assign(G, { em: (a: number, y: number, r = 1.05) => G.localToWorld(v3((-.21 + sin(a) * 1.87 * r) * k, y * k, (.28 + cos(a) * 1.7 * r) * k)) });
+}

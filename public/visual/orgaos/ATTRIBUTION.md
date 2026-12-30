@@ -377,3 +377,5 @@ reduzidas (`scripts/reduzir-malha-visual.mjs`).
   (https://sketchfab.com/3d-models/red-onion-2e546b2c6a4c4e698fa203c7302ea3a6).
 - `raiz-mangue.glb`: "mangrove tree roots", de lucq22
   (https://sketchfab.com/3d-models/mangrove-tree-roots-c32d977c14e04e5ebc1fbef9b6111957).
+- `tomateiro.glb`: "Baby Tomato Plant Scan (Low Poly)", de Marcos Silva
+  (https://sketchfab.com/3d-models/baby-tomato-plant-scan-low-poly-3febc177a4d44144a83d8ed6a971cef4).

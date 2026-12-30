@@ -8,7 +8,7 @@ import { bosque, corrente, feixes, GOTA } from '../pecasEcologia';
 import { ACUCAR } from '../pecasFungos';
 import { CLOROPLASTO, feixeVascular, parenquima } from '../pecasBotanica';
 import { NUCLEO } from '../pecasMicrobios';
-import { ANEIS, apice, celulaDeParede, colmeia, epiderme, guardas, K } from '../pecasTecidoVegetal';
+import { ANEIS, apice, celulaDeParede, colmeia, epiderme, K, troncoAnelado } from '../pecasTecidoVegetal';
 
 const { sin, cos, PI } = Math;
 const VERDES = ['#8ac85a', '#6aa84a', '#c8e08a'];
@@ -52,9 +52,8 @@ const vasos: Lugar = v => {
 };
 
 const cintura: Lugar = v => {
-  const Y = -3.1; gramado(v, Y); const po = poeira(v, 120, '#fff4c8', .024); feixes(v, 6, 4, 7, '#fff4c8'); bosque(v, 'arvore', 9, [[1, -10], [5.6, -13], [11.4, -11]], Y); const E = .52, G = v.grupoVazio({ em: [6.2, -.95, -.3], gira: [.06, 0, 0] });
-  G.add(criatura(v, 'tronco-serrado', 15.3 * E, {}, { contorno: .2, relevo: .2, lustro: .15, forma: `vec3 forma(vec3 p) { float y = p.y + .06 * sin(atan(p.z, p.x) * 5.), k = smoothstep(-.52, -.46, y) * (1. - smoothstep(.36, .42, y)), i = exp(-pow((y - .72) / .22, 2.)); return vec3(p.x * (1. - .13 * k + .07 * i), p.y, p.z * (1. - .13 * k + .07 * i)); }`, pinta: 'float y = vG.y + .06 * sin(atan(vG.z, vG.x) * 5.), k = smoothstep(-.5, -.47, y) * (1. - smoothstep(.37, .4, y)); vec3 lenho = mix(vec3(.98, .8, .5), vec3(.8, .52, .27), smoothstep(.35, .65, texture(ruido, vec3(vG.x * 1.6, vG.y * .12, vG.z * 1.6)).r)); cor = mix(cor * 1.25, lenho, k); cor = mix(cor, vec3(.95, .62, .3), .6 * exp(-pow((y - .5) / .1, 2.)));' }));
-  const anda = (a: number, y: number, r = 1.05) => G.localToWorld(v3(-.21 + sin(a) * 1.87 * r, y, .28 + cos(a) * 1.7 * r)), ag = corrente(v, GOTA.g, { ...AGUA, luz: .45 }, 60, .075, (i, u) => { const y = mistura(-2.4, 2.4, u); return anda(-1.1 + 2.2 * ((i * .618) % 1), y, Math.abs(y) < .45 ? .96 : 1.08); }, .07), ac = corrente(v, ACUCAR.g, ACUCAR.o, 80, .55, (i, u) => { const a = -1.1 + 2.2 * ((i * .377) % 1); return anda(a + .06 * sin(u * 20 + i), mistura(2.5, .52 + .5 * ((i * .618) % 1), Math.min(1, u * 1.6)), 1.12); }, .045);
+  const Y = -3.1; gramado(v, Y); const po = poeira(v, 120, '#fff4c8', .024); feixes(v, 6, 4, 7, '#fff4c8'); bosque(v, 'arvore', 9, [[1, -10], [5.6, -13], [11.4, -11]], Y); const G = troncoAnelado(v, .52, { em: [6.2, -.95, -.3], gira: [.06, 0, 0] });
+  const anda = G.em, ag = corrente(v, GOTA.g, { ...AGUA, luz: .45 }, 60, .075, (i, u) => { const y = mistura(-2.4, 2.4, u); return anda(-1.1 + 2.2 * ((i * .618) % 1), y, Math.abs(y) < .45 ? .96 : 1.08); }, .07), ac = corrente(v, ACUCAR.g, ACUCAR.o, 80, .55, (i, u) => { const a = -1.1 + 2.2 * ((i * .377) % 1); return anda(a + .06 * sin(u * 20 + i), mistura(2.5, .52 + .5 * ((i * .618) % 1), Math.min(1, u * 1.6)), 1.12); }, .045);
   v.ponto('sobe', () => anda(-.75, -.9)); v.ponto('para', () => anda(.35, .85, 1.1)); v.ponto('anel', () => anda(-.3, 0, .95)); v.ponto('raiz', () => anda(.5, -1.9)); return t => { po(t); ag(t); ac(t); };
 };
 
