@@ -393,3 +393,23 @@ reduzidas (`scripts/reduzir-malha-visual.mjs`).
   (https://sketchfab.com/3d-models/volvo-s60-steering-wheel-f987c309dbb64e3da1090f1e197e26cf).
 - `destilador.glb` *: "Distillation Apparatus", de Wambua
   (https://sketchfab.com/3d-models/distillation-apparatus-b39ca40fde794da6821fe148b48d0bc5).
+- `vidraria.glb` *: "Chemistry Glassware", de maxdragonn
+  (https://sketchfab.com/3d-models/chemistry-glassware-b8594f7dc7e8442dbaaae7a11da4a962).
+- `panelas.glb` *: "3DDecember 2021 - Copper Pots and Pans", de Jack Kelly
+  (https://sketchfab.com/3d-models/3ddecember-2021-copper-pots-and-pans-851f78fc9a994cd5a1c392ce28c9e414).
+- `funil.glb` *: "CC0 - Funnel 3", de plaggy
+  (https://sketchfab.com/3d-models/cc0-funnel-3-9c71ecea8e0941af9f0e7b59895f7fd4).
+- `fracionada.glb` *: "Distillation - montage", de gilles.schaeck
+  (https://sketchfab.com/3d-models/distillation-montage-ae700bdeaf034da980b4fac31fab7043).
+- `ima.glb` *: "Horseshoe Magnet", de ArchieCGD
+  (https://sketchfab.com/3d-models/horseshoe-magnet-9daa7e197807443cab2f1953372f92f2).
+- `seringa.glb` *: "Syringe", de stfuaahil
+  (https://sketchfab.com/3d-models/syringe-324b3ed0026940808db353c8c6d7450e).
+- `balao.glb` *: "Viva Balloon", de KevinAz61
+  (https://sketchfab.com/3d-models/viva-balloon-ab7a88ee339a4a1b9c36ddbae44ae4a2).
+- `cilindro-mergulho.glb` *: "Oxygen scuba diving tank", de krytanmedia
+  (https://sketchfab.com/3d-models/oxygen-scuba-diving-tank-f4dcffb4e6924679a282c7abaccb2929).
+- `geiger.glb` *: "Civil Defense Geiger-Counter", de Steven Janes
+  (https://sketchfab.com/3d-models/civil-defense-geiger-counter-0abaa2af0d17487382a35942dde68f9a).
+- `caixao.glb` *: "Coffin of Pa-di-mut", de Harvard Museum of the Ancient Near East
+  (https://sketchfab.com/3d-models/coffin-of-pa-di-mut-91e51367a3cf422c816a12462abf8f60).
