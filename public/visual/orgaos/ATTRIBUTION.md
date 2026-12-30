@@ -453,3 +453,31 @@ reduzidas (`scripts/reduzir-malha-visual.mjs`).
   (https://sketchfab.com/3d-models/ramune-bottle-6422866cbdb3492ca50be35108f625f9).
 - `estalactites.glb` *: "Stalactite", de JonhGillessen
   (https://sketchfab.com/3d-models/stalactite-b290c1fb108342378f55a75d270e14df).
+- `phmetro.glb` *: "pH meter with accessories", de subsiguiente
+  (https://sketchfab.com/3d-models/ph-meter-with-accessories-9c2133ce7b4442009fc44033220264b3).
+- `repolho.glb` *: "Red pointed cabbage", de Lassi Kaukonen
+  (https://sketchfab.com/3d-models/red-pointed-cabbage-6d1220762ec5453987d4538bbe1cf201).
+- `calculo-renal.glb` *: "Kidney Stone", de Mjiang
+  (https://sketchfab.com/3d-models/kidney-stone-195bb048739c4ecd8688c9b0b4bda86d).
+- `grao-cafe.glb` *: "Coffee Beans- Autodesk Memento", de John Fino
+  (https://sketchfab.com/3d-models/coffee-beans-autodesk-memento-031fd22dc6b943c09906b0a9f65fd199).
+- `luva.glb` *: "Rubber Med Gloves (free to download)", de KOMODOZ
+  (https://sketchfab.com/3d-models/rubber-med-gloves-free-to-download-ef128b0efbb1461c8c0f37b83b5f17af).
+- `galao.glb` *: "Rusty Petrol can", de matousekfoto
+  (https://sketchfab.com/3d-models/rusty-petrol-can-675aa59ec1d945b784812ab6277d7903).
+- `esmalte.glb` *: "Bottle of red nail polish", de Rylae Shylna
+  (https://sketchfab.com/3d-models/bottle-of-red-nail-polish-90ec83cc76324f8fa70f4a996eac64e3).
+- `banana.glb` *: "Game Ready Fruit Asset Pack", de Meerschaum Digital
+  (https://sketchfab.com/3d-models/game-ready-fruit-asset-pack-105da0b01b414fceb2feac631b0f64e8).
+- `comprimido.glb` *: "White Round Tablet Pill (Free GLB)", de pill.gallery
+  (https://sketchfab.com/3d-models/white-round-tablet-pill-free-glb-d3442b4a564e43c7a7d0131127e984bd).
+- `sabonete.glb` *: "Blue Soap Bar", de kai9987kai
+  (https://sketchfab.com/3d-models/blue-soap-bar-c955657af9de4c63ba7e71340e6bb42d).
+- `trator.glb` *: "David Brown 25D tractor", de Lassi Kaukonen
+  (https://sketchfab.com/3d-models/david-brown-25d-tractor-85720bad20b341ec8508ddbc84f11795).
+- `pet.glb` *: "Plastic Water Bottle", de RoutineStudio
+  (https://sketchfab.com/3d-models/plastic-water-bottle-731efe2635c9472c9c1e4fdb1f8fbd13).
+- `cavalo.glb` *: "Oil Pump Jack", de Machine Meza
+  (https://sketchfab.com/3d-models/oil-pump-jack-73e9e419df5748ceb1bbbd333c5ce8d1).
+- `girassol.glb` *: "Sunflower", de Polygonal Miniatures
+  (https://sketchfab.com/3d-models/sunflower-569a71ccf4d94c1585c9573521fb998f).

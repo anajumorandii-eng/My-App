@@ -49,27 +49,32 @@ export const FORMULA = {
   H2O2: [[['O', -.3, 0, 0], ['O', .3, 0, 0], ['H', -.44, -.38, .3], ['H', .44, .38, .3]], [[0, 1], [0, 2], [1, 3]]], C: [[['C', 0, 0, 0]], []],
   H2SO4: [[['S', 0, 0, 0], ['O', .46, .46, .42], ['O', -.46, .46, -.42], ['O', .5, -.48, -.42], ['O', -.5, -.48, .42], ['H', .92, -.4, -.62], ['H', -.92, -.4, .62]], [[0, 1, 2], [0, 2, 2], [0, 3], [0, 4], [3, 5], [4, 6]]],
   CH2O: [[['C', 0, 0, 0], ['O', 0, .6, 0], ['H', -.46, -.3, 0], ['H', .46, -.3, 0]], [[0, 1, 2], [0, 2], [0, 3]]], C2H4O2: [[['C', -.38, 0, 0], ['C', .38, 0, 0], ['O', .7, .54, 0], ['O', .74, -.5, 0], ['H', 1.18, -.42, 0], ['H', -.62, .5, .1], ['H', -.66, -.28, .44], ['H', -.66, -.3, -.42]], [[0, 1], [1, 2, 2], [1, 3], [3, 4], [0, 5], [0, 6], [0, 7]]],
-  HCl: [[['H', -.42, 0, 0], ['Cl', .22, 0, 0]], [[0, 1]]], NaOH: [[['Na', -.62, 0, 0], ['O', .3, 0, 0], ['H', .74, .2, 0]], [[1, 2]]], NaCl: [[['Na', -.5, 0, 0], ['Cl', .5, 0, 0]], []],
+  HF: [[['H', -.34, 0, 0], ['F', .16, 0, 0]], [[0, 1]]], HCl: [[['H', -.42, 0, 0], ['Cl', .22, 0, 0]], [[0, 1]]], NaOH: [[['Na', -.62, 0, 0], ['O', .3, 0, 0], ['H', .74, .2, 0]], [[1, 2]]], NaCl: [[['Na', -.5, 0, 0], ['Cl', .5, 0, 0]], []],
   SO2: [[['S', 0, .12, 0], ['O', .58, -.2, 0], ['O', -.58, -.2, 0]], [[0, 1, 2], [0, 2, 2]]], SO3: [[['S', 0, 0, 0], ['O', 0, .64, 0], ['O', .55, -.32, 0], ['O', -.55, -.32, 0]], [[0, 1, 2], [0, 2, 2], [0, 3, 2]]],
   NO: [[['N', -.28, 0, 0], ['O', .28, 0, 0]], [[0, 1, 2]]], NO2: [[['N', 0, .14, 0], ['O', .52, -.16, 0], ['O', -.52, -.16, 0]], [[0, 1, 2], [0, 2]]], N2O4: [[['N', -.42, 0, 0], ['N', .42, 0, 0], ['O', -.78, .48, 0], ['O', -.78, -.48, 0], ['O', .78, .48, 0], ['O', .78, -.48, 0]], [[0, 1], [0, 2, 2], [0, 3], [1, 4, 2], [1, 5]]],
   GLICOSE: (() => { const g = glicose(); return [g.a, g.l] as const; })(),
 } as const satisfies Record<string, Molde>;
 export type Formula = keyof typeof FORMULA;
+export type Conjunto = { a: Montagem; l: Elo[] };
 export type Posta = readonly [Formula, number, number, number?, number?];
 /** Junta moléculas numa lista só de átomos e ligações: [fórmula, x, y, z, giro]. */
-export function junta(L: readonly Posta[]): { a: Montagem; l: Elo[] } {
+export function junta(L: readonly Posta[]): Conjunto {
   const a: Montagem = [], l: Elo[] = [], E = v3(.25, .3, 1).normalize(); for (const [n, x, y, z = 0, g = 0] of L) { const [at, el] = FORMULA[n] as Molde, b = a.length; for (const [s, ...q] of at) a.push({ s, p: v3(...q).applyAxisAngle(E, g).add(v3(x, y, z)) }); for (const [i, j, k] of el) l.push([b + i, b + j, k ?? 1]); } return { a, l };
 }
 /**
  * Reação com os MESMOS átomos antes e depois: cada um viaja do reagente para o produto,
  * então nada aparece nem some. Se a conta não fechar, os que sobram ficam onde estão.
  */
-export function reacao(v: Vivo, antes: readonly Posta[], depois: readonly Posta[], p?: Peca, k = .92) {
-  const A = junta(antes), B = junta(depois), G = v.grupoVazio(p), livre = B.a.map((_, i) => i), par = A.a.map(q => { const i = livre.findIndex(j => B.a[j].s === q.s); return i < 0 ? -1 : livre.splice(i, 1)[0]; }), onde = A.a.map(q => q.p.clone()), volta = new Map<number, number>(); par.forEach((b, i) => { if (b >= 0) volta.set(b, i); });
+export const reacao = (v: Vivo, antes: readonly Posta[], depois: readonly Posta[], p?: Peca, k = .92) => {
+  const A = junta(antes), B = junta(depois), livre = B.a.map((_, i) => i); return viagem(v, A, B, A.a.map(q => { const i = livre.findIndex(j => B.a[j].s === q.s); return i < 0 ? -1 : livre.splice(i, 1)[0]; }), p, k);
+};
+/** A mesma reação com o par de cada átomo já escolhido: `par[i]` é o lugar do átomo i no produto. */
+export function viagem(v: Vivo, A: Conjunto, B: Conjunto, par: readonly number[], p?: Peca, k = .92, solto = .5) {
+  const G = v.grupoVazio(p), onde = A.a.map(q => q.p.clone()), volta = new Map<number, number>(); par.forEach((b, i) => { if (b >= 0) volta.set(b, i); });
   const tipos = [...new Set(A.a.map(q => q.s))].map(s => { const id = A.a.flatMap((q, i) => q.s === s ? [i] : []); return { id, m: v.muitas(bola(ELEMENTO[s][1] * k, 28), atomo(s), id.length, () => {}, { pai: G }) }; }), haste = (l: readonly Elo[], de: (i: number) => number) => { const L = l.flatMap(([i, j, n = 1]) => Array.from({ length: n }, (_, q) => [de(i), de(j), (q - (n - 1) / 2) * .17 * k, n > 1 ? .05 : .075] as const)).filter(([i, j]) => i >= 0 && j >= 0); return { L, m: v.muitas(new THREE.CylinderGeometry(1, 1, 1, 12, 1, true), { ...ATOMO, cor: '#c4ccd8' }, Math.max(1, L.length), () => {}, { pai: G }) }; }, hA = haste(A.l, i => i), hB = haste(B.l, i => volta.get(i) ?? -1), x = new THREE.Object3D(), d = v3(), lado = v3(), Y = v3(0, 1, 0), jit = A.a.map(() => v.naEsfera(1));
   const prende = ({ L, m }: typeof hA, forca: number) => { L.forEach(([i, j, off, r], n) => { d.copy(onde[j]).sub(onde[i]); const c = d.length(); d.normalize(); lado.set(0, 0, 1).cross(d); if (lado.lengthSq() < .01) lado.set(1, 0, 0); lado.normalize(); x.position.copy(onde[i]).add(onde[j]).multiplyScalar(.5).addScaledVector(lado, off); x.quaternion.setFromUnitVectors(Y, d); const s = Math.max(.0005, r * k * forca); x.scale.set(s, c, s); x.updateMatrix(); m.setMatrixAt(n, x.matrix); }); if (!L.length) { x.scale.setScalar(.0001); x.updateMatrix(); m.setMatrixAt(0, x.matrix); } m.instanceMatrix.needsUpdate = true; };
   /** u: 0 são os reagentes, 1 são os produtos. */
-  return { G, onde, move: (u: number, t: number) => { const e = u * u * (3 - 2 * u); A.a.forEach((q, i) => { const o = onde[i].copy(q.p); if (par[i] >= 0) o.lerp(B.a[par[i]].p, e); o.addScaledVector(jit[i], sin(e * PI) * .5 * (par[i] >= 0 ? 1 : 0)); o.y += .025 * sin(t * 1.3 + q.p.x * 3); }); tipos.forEach(({ id, m }) => { id.forEach((i, n) => { x.position.copy(onde[i]); x.quaternion.identity(); x.scale.setScalar(1); x.updateMatrix(); m.setMatrixAt(n, x.matrix); }); m.instanceMatrix.needsUpdate = true; }); prende(hA, Math.max(0, 1 - e * 4)); prende(hB, Math.max(0, e * 4 - 3)); } };
+  return { G, onde, move: (u: number, t: number) => { const e = u * u * (3 - 2 * u); A.a.forEach((q, i) => { const o = onde[i].copy(q.p); if (par[i] >= 0) o.lerp(B.a[par[i]].p, e); o.addScaledVector(jit[i], sin(e * PI) * solto * (par[i] >= 0 ? 1 : 0)); o.y += .025 * sin(t * 1.3 + q.p.x * 3); }); tipos.forEach(({ id, m }) => { id.forEach((i, n) => { x.position.copy(onde[i]); x.quaternion.identity(); x.scale.setScalar(1); x.updateMatrix(); m.setMatrixAt(n, x.matrix); }); m.instanceMatrix.needsUpdate = true; }); prende(hA, Math.max(0, 1 - e * 4)); prende(hB, Math.max(0, e * 4 - 3)); } };
 }
 /** Montinho de grãos com o volume pedido (em unidades de cena³), pousado em y = 0. */
 export function monte(v: Vivo, vol: number, grao: THREE.BufferGeometry, tam: number, n: number, o: OpcoesDoTecido, p: Peca) {
