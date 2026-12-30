@@ -8,7 +8,7 @@ import { clone } from 'three/examples/jsm/utils/SkeletonUtils.js';
  * bolas e canos. O roteiro diz em `orgaos` quais precisa, e a cena só abre com
  * eles prontos.
  */
-export type NomeDoOrgao = 'coracao' | 'coracao-aberto' | 'pulmoes' | 'torax' | 'diafragma' | 'alveolos' | 'cerebro' | 'abdome' | 'estomago' | 'rim-aberto' | 'rins' | 'corpusculo' | 'peixe' | 'capivara' | 'galinha' | 'nervos' | 'vertebra' | 'mao' | 'olho' | 'olho-corte' | 'orelha' | 'ouvido' | 'hipofise' | 'tireoide' | 'pancreas' | 'adrenal-corte' | 'utero' | 'caranguejo' | 'corpo' | 'braco' | 'joelho' | 'embriao' | 'figado' | 'vagem' | 'drosofila' | 'drosofila-leve' | 'gata' | 'coelho' | 'ovelha' | 'labrador' | 'ervilha-de-cheiro' | 'girafa' | 'acacia' | 'trilobita' | 'amonite' | 'tentilhao' | 'braco-humano' | 'asa-morcego' | 'nadadeira-baleia' | 'pata-cavalo' | 'mariposa' | 'mariposa-escura' | 'tronco' | 'montanha' | 'arvore' | 'muda' | 'arbusto' | 'samambaia' | 'butia' | 'arvore-seca' | 'cacto' | 'palma' | 'folhas-secas' | 'toco' | 'vaca' | 'garca' | 'aguia' | 'pedra-musgo' | 'capim-seco' | 'chamines' | 'coral' | 'galpao' | 'milho' | 'tremoco' | 'carro' | 'ninfeia' | 'cidade' | 'copepode' | 'atum' | 'ovo' | 'geleira' | 'terra' | 'barris' | 'jacare' | 'tatu' | 'arara' | 'tucano';
+export type NomeDoOrgao = 'coracao' | 'coracao-aberto' | 'pulmoes' | 'torax' | 'diafragma' | 'alveolos' | 'cerebro' | 'abdome' | 'estomago' | 'rim-aberto' | 'rins' | 'corpusculo' | 'peixe' | 'capivara' | 'galinha' | 'nervos' | 'vertebra' | 'mao' | 'olho' | 'olho-corte' | 'orelha' | 'ouvido' | 'hipofise' | 'tireoide' | 'pancreas' | 'adrenal-corte' | 'utero' | 'caranguejo' | 'corpo' | 'braco' | 'joelho' | 'embriao' | 'figado' | 'vagem' | 'drosofila' | 'drosofila-leve' | 'gata' | 'coelho' | 'ovelha' | 'labrador' | 'ervilha-de-cheiro' | 'girafa' | 'acacia' | 'trilobita' | 'amonite' | 'tentilhao' | 'braco-humano' | 'asa-morcego' | 'nadadeira-baleia' | 'pata-cavalo' | 'mariposa' | 'mariposa-escura' | 'tronco' | 'montanha' | 'arvore' | 'muda' | 'arbusto' | 'samambaia' | 'butia' | 'arvore-seca' | 'cacto' | 'palma' | 'folhas-secas' | 'toco' | 'vaca' | 'garca' | 'aguia' | 'pedra-musgo' | 'capim-seco' | 'chamines' | 'coral' | 'galpao' | 'milho' | 'tremoco' | 'carro' | 'ninfeia' | 'cidade' | 'copepode' | 'atum' | 'ovo' | 'geleira' | 'terra' | 'barris' | 'jacare' | 'tatu' | 'arara' | 'tucano' | 'lagarto' | 'cagado' | 'perereca' | 'cacao' | 'libelula' | 'morcego' | 'esqueleto-morcego';
 /** Título, autoria e endereço no Sketchfab. A licença exige o crédito visível onde o modelo aparece. */
 export const CREDITO_DO_ORGAO: Record<NomeDoOrgao, readonly [string, string, string]> = {
   coracao: ['Realistic Human Heart', 'neshallads', '3f8072336ce94d18b3d0d055a1ece089'],
@@ -30,6 +30,13 @@ export const CREDITO_DO_ORGAO: Record<NomeDoOrgao, readonly [string, string, str
   vertebra: ['Fourth Cervical Vertebra', 'UNCG Imaging Lab', '7c5e902085294a6fa9fda5cc775e0e17'],
   mao: ['Women\'s Hand (Right)', 'Sept', '99d8b27459614a2b96b1f1dcd34d92a2'],
   olho: ['Eyeball - Photorealistic', 'TrentPierce', '5c4565daf20e488fad8e0e4335c5c60a'],
+  'esqueleto-morcego': ['Flying Fox Skeleton', 'westerly', '41657ab5cc78442889de5a72cfd6814d'],
+  morcego: ['Bat | Kelelawar', 'denys4624', '01a0487f34fd4c6598159d2c55259dca'],
+  libelula: ['CC0 オニヤンマ ♀ Golden-ringed Dragonfly', 'ffish.asia / floraZia.com', 'a2b49d2142c1498cb91566bd0841200b'],
+  cacao: ['CC0 ネコザメ 🦈 Japanese Bullhead Shark', 'ffish.asia / floraZia.com', '022bd5232edd43329ea9267b74dfb4ac'],
+  perereca: ['CC0 ヒガシニホンアマガエル 🐸 Japanese Eastern Tree Frog', 'ffish.asia / floraZia.com', 'f0e348fa1b694fc5b49f990d8f1e3324'],
+  cagado: ['CC0 ニホンイシガメ 🐢 ♀ Japanese Pond Turtle', 'ffish.asia / floraZia.com', 'f9dbea5a423543a9a38dc0ec0c30a7a9'],
+  lagarto: ['CC0 ニホンカナヘビ 🦎 Japanese Grass Lizard', 'ffish.asia / floraZia.com', '8ec4811184f34fc5b6699eca34008f68'],
   tucano: ['"Jungle" (Day 22 of SculptJanuary2019)', 'Artifizzual', 'a313530e34bc4b5ab152df14775e58aa'],
   arara: ['Blue and Yellow Macaw (Ara ararauna)', 'The Watt Institution', '027e6f37b2124bcab6a41635f6b5c699'],
   tatu: ['Armadillo', 'RISD Nature Lab', '1d86c64b646048d38e8a74fc18fa7e4d'],

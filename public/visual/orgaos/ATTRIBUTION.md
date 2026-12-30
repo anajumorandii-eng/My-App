@@ -186,3 +186,17 @@ reduzidas (`scripts/reduzir-malha-visual.mjs`).
   (https://sketchfab.com/3d-models/blue-and-yellow-macaw-ara-ararauna-027e6f37b2124bcab6a41635f6b5c699).
 - `tucano.glb` *: ""Jungle" (Day 22 of SculptJanuary2019)", de Artifizzual
   (https://sketchfab.com/3d-models/jungle-day-22-of-sculptjanuary2019-a313530e34bc4b5ab152df14775e58aa).
+- `lagarto.glb` *: "CC0 ニホンカナヘビ 🦎 Japanese Grass Lizard", de ffish.asia / floraZia.com
+  (https://sketchfab.com/3d-models/cc0-japanese-grass-lizard-8ec4811184f34fc5b6699eca34008f68).
+- `cagado.glb` *: "CC0 ニホンイシガメ 🐢 ♀ Japanese Pond Turtle", de ffish.asia / floraZia.com
+  (https://sketchfab.com/3d-models/cc0-japanese-pond-turtle-f9dbea5a423543a9a38dc0ec0c30a7a9).
+- `perereca.glb` *: "CC0 ヒガシニホンアマガエル 🐸 Japanese Eastern Tree Frog", de ffish.asia / floraZia.com
+  (https://sketchfab.com/3d-models/cc0-japanese-eastern-tree-frog-f0e348fa1b694fc5b49f990d8f1e3324).
+- `cacao.glb` *: "CC0 ネコザメ 🦈 Japanese Bullhead Shark", de ffish.asia / floraZia.com
+  (https://sketchfab.com/3d-models/cc0-japanese-bullhead-shark-022bd5232edd43329ea9267b74dfb4ac).
+- `libelula.glb` *: "CC0 オニヤンマ ♀ Golden-ringed Dragonfly", de ffish.asia / floraZia.com
+  (https://sketchfab.com/3d-models/cc0-golden-ringed-dragonfly-a2b49d2142c1498cb91566bd0841200b).
+- `morcego.glb` *: "Bat | Kelelawar", de denys4624
+  (https://sketchfab.com/3d-models/bat-kelelawar-01a0487f34fd4c6598159d2c55259dca).
+- `esqueleto-morcego.glb` *: "Flying Fox Skeleton", de westerly
+  (https://sketchfab.com/3d-models/flying-fox-skeleton-41657ab5cc78442889de5a72cfd6814d).
