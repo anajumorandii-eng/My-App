@@ -192,3 +192,117 @@ reduzidas (`scripts/reduzir-malha-visual.mjs`).
   (https://sketchfab.com/3d-models/shelf-mushroom-99d4e8471c9e48b189e1dc69f8251d6e).
 - `ovo-pintado.glb` *: "Razorbill Egg", de Scarborough Museums Trust
   (https://sketchfab.com/3d-models/razorbill-egg-da21d5007d2149f6b558ed53ca430783).
+- `lagarto.glb` *: "CC0 ニホンカナヘビ 🦎 Japanese Grass Lizard", de ffish.asia / floraZia.com
+  (https://sketchfab.com/3d-models/cc0-japanese-grass-lizard-8ec4811184f34fc5b6699eca34008f68).
+- `cagado.glb` *: "CC0 ニホンイシガメ 🐢 ♀ Japanese Pond Turtle", de ffish.asia / floraZia.com
+  (https://sketchfab.com/3d-models/cc0-japanese-pond-turtle-f9dbea5a423543a9a38dc0ec0c30a7a9).
+- `perereca.glb` *: "CC0 ヒガシニホンアマガエル 🐸 Japanese Eastern Tree Frog", de ffish.asia / floraZia.com
+  (https://sketchfab.com/3d-models/cc0-japanese-eastern-tree-frog-f0e348fa1b694fc5b49f990d8f1e3324).
+- `cacao.glb` *: "CC0 ネコザメ 🦈 Japanese Bullhead Shark", de ffish.asia / floraZia.com
+  (https://sketchfab.com/3d-models/cc0-japanese-bullhead-shark-022bd5232edd43329ea9267b74dfb4ac).
+- `libelula.glb` *: "CC0 オニヤンマ ♀ Golden-ringed Dragonfly", de ffish.asia / floraZia.com
+  (https://sketchfab.com/3d-models/cc0-golden-ringed-dragonfly-a2b49d2142c1498cb91566bd0841200b).
+- `morcego.glb` *: "Bat | Kelelawar", de denys4624
+  (https://sketchfab.com/3d-models/bat-kelelawar-01a0487f34fd4c6598159d2c55259dca).
+- `esqueleto-morcego.glb` *: "Flying Fox Skeleton", de westerly
+  (https://sketchfab.com/3d-models/flying-fox-skeleton-41657ab5cc78442889de5a72cfd6814d).
+- `beija-flor.glb` *: "Swallow-tailed Hummingbird", de gelmi.com.br
+  (https://sketchfab.com/3d-models/swallow-tailed-hummingbird-db761226ef2b41b5b6dbdae5a80e715b).
+- `gaivota.glb` *: "seagull v1", de Julian Johnson-Mortimer
+  (https://sketchfab.com/3d-models/seagull-v1-f3fa166ff6bd4ffe8133f6f6eed74d64).
+- `barbeiro.glb` *: "CC0 ヨコヅナサシガメ Yokozuna Assassin Bug, A. dohrni", de ffish.asia / floraZia.com
+  (https://sketchfab.com/3d-models/cc0-yokozuna-assassin-bug-a-dohrni-7e3d97733da045ae8633906d99aae99c).
+- `mosquito.glb` *: "Aedes aegypti - Adult female - CT Scan", de etainproject
+  (https://sketchfab.com/3d-models/aedes-aegypti-adult-female-ct-scan-23e2e8fc30ea43599dd1711f541394bf).
+- `esponja.glb` *: "#9: Aplysina fistularis", de Lauren Olinger
+  (https://sketchfab.com/3d-models/9-aplysina-fistularis-e927c82f433b42f08d12f7e72d1c8e85).
+- `agua-viva-juba.glb` *: "Jellyfish_001", de n-
+  (https://sketchfab.com/3d-models/jellyfish-001-d89af687535340609df38ef3325b285a).
+- `agua-viva-lua.glb` *: "Moon jellyfish", de wiwei
+  (https://sketchfab.com/3d-models/moon-jellyfish-5d16a811845e451ea6fc19a4e84a1159).
+- `coral-galho.glb` *: "Staghorn coral", de RISD Nature Lab
+  (https://sketchfab.com/3d-models/staghorn-coral-8c14ba2dddcb48cb9650e84fb60260e5).
+- `coral-cerebro.glb` *: "Photorealistic Brain Coral", de Patric Lengacher
+  (https://sketchfab.com/3d-models/photorealistic-brain-coral-b474815522af41cdb609899d6e520fac).
+- `perna.glb` *: "Leg foot", de thunk3d.scanner
+  (https://sketchfab.com/3d-models/leg-foot-c045c1887ebe4521a8e51a967cb9818f).
+- `carne.glb`: "Meat raw Rib  game ready model", de KIMMEN_AWIP
+  (https://sketchfab.com/3d-models/meat-raw-rib-game-ready-model-7239ceff0bbf4510afe08656553978e0).
+- `porco.glb`: "lowpoly pig", de fabiotambone
+  (https://sketchfab.com/3d-models/lowpoly-pig-26ae14bd0d2b4650b4bf878ca85ad06a).
+- `caracol.glb` *: "Snail", de Jungle Jim
+  (https://sketchfab.com/3d-models/snail-dbf11eaef4574ad8ad8b1b3e57d33bf9).
+- `nautilo.glb` *: "Nautilus Shell", de RISD Nature Lab
+  (https://sketchfab.com/3d-models/nautilus-shell-9b4acc4a177c41e984a0199c6fdcf90e).
+- `nautilo-corte.glb` *: "Chambered Nautilus", de RISD Nature Lab
+  (https://sketchfab.com/3d-models/chambered-nautilus-ad379c7c5ca345ac801bd249d864c94f).
+- `polvo.glb` *: "CC0 マダコ 🐙 Common Octopus, Octopus vulgaris", de ffish.asia / floraZia.com
+  (https://sketchfab.com/3d-models/cc0-common-octopus-octopus-vulgaris-eb98c72af58447fdb72d480e6e741555).
+- `lula.glb` *: "CC0 アオリイカ Bigfin Reef Squid, S. lessoniana", de ffish.asia / floraZia.com
+  (https://sketchfab.com/3d-models/cc0-bigfin-reef-squid-s-lessoniana-8457fc5fb9bc4db8a00fdec43a3f4456).
+- `mexilhoes.glb` *: "Mussels at Wilder Ranch", de Abby Crawford
+  (https://sketchfab.com/3d-models/mussels-at-wilder-ranch-6b1c5b9378e44cde8dca4a89eebdfdbb).
+- `gafanhoto.glb`: "CC0 クルマバッタ 🦗 ♂ Band-winged Grasshopper", de ffish.asia / floraZia.com
+  (https://sketchfab.com/3d-models/cc0-band-winged-grasshopper-5b03047578e44f879e2ea6db393b19bf).
+- `borboleta.glb`: "CC0 アゲハ 🦋 Swallowtail Butterfly, Papilio xuthus", de ffish.asia / floraZia.com
+  (https://sketchfab.com/3d-models/cc0-swallowtail-butterfly-papilio-xuthus-4e7170d4d13d4eeebd53fadfcec1cee6).
+- `besouro-larva.glb`: "CC0 カブトムシ幼虫 Japanese Rhinoceros Beetle, Larvae", de ffish.asia / floraZia.com
+  (https://sketchfab.com/3d-models/cc0-japanese-rhinoceros-beetle-larvae-53e2710bc9bd4c369549c4d9318d5178).
+- `besouro-pupa.glb`: "CC0 カブトムシ ♂ 蛹 Japanese Rhinoceros Beetle, Pupa", de ffish.asia / floraZia.com
+  (https://sketchfab.com/3d-models/cc0-japanese-rhinoceros-beetle-pupa-b06a2975b0d14444b18533afead49bb5).
+- `besouro.glb`: "CC0 カブトムシ ♂ Japanese Rhinoceros Beetle", de ffish.asia / floraZia.com
+  (https://sketchfab.com/3d-models/cc0-japanese-rhinoceros-beetle-6395f798f7d243e19975a55b76608a8b).
+- `exuvia.glb`: "CC0 ヒグラシ 抜け殻 Evening Cicada, Tanna japonensis", de ffish.asia / floraZia.com
+  (https://sketchfab.com/3d-models/cc0-evening-cicada-tanna-japonensis-bf6acfd6a581451a8678321c6665e1f6).
+- `cigarra.glb`: "CC0 クマゼミ ♀ Black Giant Cicada, C. facialis", de ffish.asia / floraZia.com
+  (https://sketchfab.com/3d-models/cc0-black-giant-cicada-c-facialis-b86213db973145ba95badd70131c0611).
+- `caranguejo-de-rio.glb`: "CC0 サワガニ 🦀 ♂ Japanese Freshwater Crab", de ffish.asia / floraZia.com
+  (https://sketchfab.com/3d-models/cc0-japanese-freshwater-crab-48dc404d5d444769955148c893dbb9ad).
+- `lacraia.glb`: "CC0 トビズムカデ Chinese Red-headed Centipede", de ffish.asia / floraZia.com
+  (https://sketchfab.com/3d-models/cc0-chinese-red-headed-centipede-8f8d1c0305d04637b7abaf4cb54d25a8).
+- `piolho-de-cobra.glb`: "CC0 ヤットコアマビコヤスデ Yattoko Amabiko Millipede", de ffish.asia / floraZia.com
+  (https://sketchfab.com/3d-models/cc0-yattoko-amabiko-millipede-3144a284a13b41b196d64d0dd72f345b).
+- `camarao.glb`: "CC0 ホッコクアカエビ 🦐 Alaskan Pink Shrimp, P. eous", de ffish.asia / floraZia.com
+  (https://sketchfab.com/3d-models/cc0-alaskan-pink-shrimp-p-eous-7bf09478c7f94b419f1b90261c538e65).
+- `tatuzinho.glb`: "Woodlouse", de .hapto GmbH
+  (https://sketchfab.com/3d-models/woodlouse-fae04aa296f844c18675f6ae50aefe77).
+- `caranguejeira.glb` *: "Tarantula", de victorberdugo1
+  (https://sketchfab.com/3d-models/tarantula-85703cf5fb2f43b2924724a96fbe076c).
+- `vinagreiro.glb` *: "CC0 タイワンサソリモドキ Taiwan Whip Scorpion", de ffish.asia / floraZia.com
+  (https://sketchfab.com/3d-models/cc0-taiwan-whip-scorpion-f3032885d2cb47e58f8a55496d305faf).
+- `escorpiao.glb` *: "Scorpion", de gozdemrl
+  (https://sketchfab.com/3d-models/scorpion-32836c44c370455da53d489d55a508ea).
+- `aranha.glb` *: "CC0 スジボソハシリグモ 🕷️ Fishing Spider", de ffish.asia / floraZia.com
+  (https://sketchfab.com/3d-models/cc0-fishing-spider-3d62e79f7f4a46bfa6383a9c9311b598).
+- `aranha-teia.glb` *: "CC0 ナガコガネグモ 🕷️ Orb-weaver Spider, A. bruennichi", de ffish.asia / floraZia.com
+  (https://sketchfab.com/3d-models/cc0-orb-weaver-spider-a-bruennichi-66bdf27a9f3e4cb49844472b51c96f90).
+- `mosca.glb` *: "Musca domestica", de Digital Archive of Natural History
+  (https://sketchfab.com/3d-models/musca-domestica-157900941156422fbd9dcdfc38a3be19).
+- `entulho.glb` *: "Dirt brick pile", de axonite
+  (https://sketchfab.com/3d-models/dirt-brick-pile-5a35d7918bb04a1bb21043b1915c0413).
+- `barata.glb` *: "Cockroach", de CK
+  (https://sketchfab.com/3d-models/cockroach-cead55b8aa8643d48d67240bad028592).
+- `estrela-do-mar.glb` *: "CC0 イトマキヒトデ Blue Bat Star, Patiria pectinifera", de ffish.asia / floraZia.com
+  (https://sketchfab.com/3d-models/cc0-blue-bat-star-patiria-pectinifera-14319712a5f445fe8a1eb461eadf6527).
+- `testa-ourico.glb` *: "Echinoid: Strongylocentrotus (PRI 78783)", de Digital Atlas of Ancient Life
+  (https://sketchfab.com/3d-models/echinoid-strongylocentrotus-pri-78783-ff7eca213f1b4afcb22ec5457f244c1b).
+- `estrela-linckia.glb` *: "Linckia Laevigata", de The Smithsonian Institution
+  (https://sketchfab.com/3d-models/linckia-laevigata-bb908c03334d47f493955f579fb4313c).
+- `estrela-areia.glb` *: "CC0 モミジガイ Sand Sea Star, Astropecten scoparius", de ffish.asia / floraZia.com
+  (https://sketchfab.com/3d-models/cc0-sand-sea-star-astropecten-scoparius-0a9e1faf6a024323991cdcd3f04ed1c6).
+- `pepino-do-mar.glb` *: "CC0 アカナマコ Japanese Spiky Sea Cucumber", de ffish.asia / floraZia.com
+  (https://sketchfab.com/3d-models/cc0-japanese-spiky-sea-cucumber-6f011a5c78cf4a1296d537156bd2769b).
+- `bolacha-do-mar.glb` *: "Keyhole Arrowhead Sand Dollar", de RISD Nature Lab
+  (https://sketchfab.com/3d-models/keyhole-arrowhead-sand-dollar-45f6acb2ce0d477d8547dd20353b4fe7).
+- `tubarao-azul.glb` *: "CC0 ヨシキリザメ 🦈 ♀ Blue Shark, Prionace glauca", de ffish.asia / floraZia.com
+  (https://sketchfab.com/3d-models/cc0-blue-shark-prionace-glauca-f2af470413744d109c5e1d6fad8fe992).
+- `raia.glb` *: "CC0 シビレエイ 🦈 ♂ Japanese Sleeper Ray, N. japonica", de ffish.asia / floraZia.com
+  (https://sketchfab.com/3d-models/cc0-japanese-sleeper-ray-n-japonica-31f1dfb42d7840afb2d896219ea4a593).
+- `pargo.glb` *: "CC0 マダイ 🐟 Red Seabream, Pagrus major", de ffish.asia / floraZia.com
+  (https://sketchfab.com/3d-models/cc0-red-seabream-pagrus-major-7b27c8bfd19449eb83d35b497f02bf2d).
+- `carpa.glb` *: "CC0 コイ 🐟 Carp, Cyprinus carpio", de ffish.asia / floraZia.com
+  (https://sketchfab.com/3d-models/cc0-carp-cyprinus-carpio-6b404d20bab34fa99fba848060c42ca7).
+- `esqueleto-peixe.glb` *: "Sea Bass Skeleton", de Chenchanchong
+  (https://sketchfab.com/3d-models/sea-bass-skeleton-46184dc2ccc244138948a69d8c73a2a2).
+- `planorbideo.glb` *: "Biomphalaria alexandrina (Ehrenberg, 1831)", de NHM_Imaging
+  (https://sketchfab.com/3d-models/biomphalaria-alexandrina-ehrenberg-1831-cd5c60b1ea114b629d58cefd64cf43f1).
