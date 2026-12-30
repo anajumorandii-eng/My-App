@@ -393,3 +393,5 @@ reduzidas (`scripts/reduzir-malha-visual.mjs`).
   (https://sketchfab.com/3d-models/volvo-s60-steering-wheel-f987c309dbb64e3da1090f1e197e26cf).
 - `destilador.glb` *: "Distillation Apparatus", de Wambua
   (https://sketchfab.com/3d-models/distillation-apparatus-b39ca40fde794da6821fe148b48d0bc5).
+- `termometro.glb`: "Termómetro de inmersión", de AnderLoan
+  (https://sketchfab.com/3d-models/termometro-de-inmersion-08395eb426b645819e30ca00fc9e15e0).
