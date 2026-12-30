@@ -75,10 +75,13 @@ export interface OpcoesDoTecido {
   /** Morfologia: o atributo `posB`/`norB` recebe `vira` de 0 a 1. */
   morfa?: boolean;
   soma?: boolean;
+  /** Escultura pintada nos vértices, sem textura: a cor vem do atributo `color` do modelo. */
+  pintado?: boolean;
   /** Pintura e relevo de um modelo pronto (`orgaos.ts`): a pele vem dele, a luz e a névoa continuam sendo do lugar. */
   mapa?: THREE.Texture | null; mapaRelevo?: THREE.Texture | null;
 }
 
+const RESERVADOS = new Set('cor0 cor1 manchas propria usaPropria contorno relevo grao pele mole onda opaco luz lustro afina some vira mapa mapaRelevo V N g i1 i2 h liso gx gy hx hy dx dy r1 r2 det longe forca grad nb nv fino cor beira aceso alfa L H dif cav passa l c f dir p n q w e m semente'.split(' '));
 export function tecido(ar: Ar, o: OpcoesDoTecido): THREE.ShaderMaterial {
   const vidro = (o.opaco ?? 1) < 1, pele = o.pele ?? [.35, .55, .25, 0];
   const uniforms: Record<string, THREE.IUniform> = {
@@ -88,9 +91,11 @@ export function tecido(ar: Ar, o: OpcoesDoTecido): THREE.ShaderMaterial {
     relevo: { value: o.relevo ?? .35 }, grao: { value: o.grao ?? .5 }, pele: { value: new THREE.Vector4(...pele) }, mole: { value: o.mole ?? 0 }, onda: { value: o.onda ?? .12 },
     opaco: { value: o.opaco ?? 1 }, luz: { value: o.luz ?? 0 }, lustro: { value: o.lustro ?? .35 }, afina: { value: o.afina ?? (vidro ? 3.4 : 2.6) }, some: { value: 0 }, vira: { value: 0 }, ...(o.mapa ? { mapa: { value: o.mapa } } : {}), ...(o.mapaRelevo ? { mapaRelevo: { value: o.mapaRelevo } } : {}), ...o.uniforms,
   };
+  // Nome já usado dentro do material compila sem erro e lê o valor errado: `onda` parou o estômago, `forca` apagou o impulso do nervo.
+  const choque = Object.keys(o.uniforms ?? {}).find(n => RESERVADOS.has(n)); if (choque) throw new Error(`O nome "${choque}" já é do material; use outro no uniform.`);
   const deforma = Boolean(o.forma) || (o.mole ?? 0) > 0;
   const m = new THREE.ShaderMaterial({
-    uniforms, transparent: vidro || Boolean(o.soma), depthWrite: o.denso ?? (!vidro && !o.soma), side: o.lado ?? THREE.FrontSide, blending: o.soma ? THREE.AdditiveBlending : THREE.NormalBlending,
+    uniforms, vertexColors: o.pintado ?? false, transparent: vidro || Boolean(o.soma), depthWrite: o.denso ?? (!vidro && !o.soma), side: o.lado ?? THREE.FrontSide, blending: o.soma ? THREE.AdditiveBlending : THREE.NormalBlending,
     vertexShader: /* glsl */`
       ${GLSL_DO_AR}
       uniform float mole, onda, vira; varying vec3 vN, vM, vP, vG, vCor; varying vec2 vUv;
@@ -100,7 +105,7 @@ export function tecido(ar: Ar, o: OpcoesDoTecido): THREE.ShaderMaterial {
       vec3 vivo(vec3 p, vec3 n, vec3 semente) { ${(o.mole ?? 0) > 0 ? 'float w = textureLod(ruido, p * onda + semente + tempo * .021, 0.).r - .5; p += n * w * mole;' : ''} return forma(p); }
       #include <skinning_pars_vertex>
       void main() {
-        vec3 p = position, n = normal; vUv = uv; vCor = vec3(1.);
+        vec3 p = position, n = normal; vUv = uv; vCor = ${o.pintado ? 'color' : 'vec3(1.)'};
         #ifdef USE_SKINNING
           mat4 junta = bindMatrixInverse * (skinWeight.x * getBoneMatrix(skinIndex.x) + skinWeight.y * getBoneMatrix(skinIndex.y) + skinWeight.z * getBoneMatrix(skinIndex.z) + skinWeight.w * getBoneMatrix(skinIndex.w)) * bindMatrix;
           p = (junta * vec4(p, 1.)).xyz; n = normalize(mat3(junta) * n);

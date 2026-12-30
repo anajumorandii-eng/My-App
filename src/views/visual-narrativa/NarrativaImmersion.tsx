@@ -8,7 +8,7 @@ import { letraDaLuz, LugarContext, pintarLugar } from './lugar';
 import { ACENTO, VEU, variaveis, type TemaDaNarrativa } from './tinta';
 import type { Ato, Narrativa, SomDoAto } from './tipos';
 import type { AtoVivo, Mergulho } from '../visual-mergulho/tipos';
-import { CREDITO_DO_ORGAO } from '../visual-mergulho/orgaos';
+import { creditosDe } from '../visual-mergulho/orgaos';
 import { TONS } from '../visual-mergulho/tom';
 import './Narrativa.css';
 
@@ -48,7 +48,7 @@ const ATE_O_FUNDO = .55;
 const sons = (a: Ato | AtoVivo): readonly SomDoAto[] => vivo(a) ? a.tom === 'sangue' ? ['dentro', 'pulso'] : ['dentro'] : sonsDoAto(a);
 
 export function NarrativaImmersion({ narrativa, palcoDe = criarPalco as FabricaDePalco }: { narrativa: Historia; /** Quem monta o mundo em volta da câmera. */ palcoDe?: FabricaDePalco }) {
-  const { atos } = narrativa, creditos: readonly (readonly [string, string, string])[] = vivo(atos[0]) ? ((narrativa as Mergulho).orgaos ?? []).map(o => CREDITO_DO_ORGAO[o]) : CREDITOS;
+  const { atos } = narrativa, creditos: readonly (readonly [string, string, string])[] = vivo(atos[0]) ? creditosDe((narrativa as Mergulho).orgaos ?? []) : CREDITOS;
   const [i, setI] = useState(0);
   const [contando, setContando] = useState(false);
   const [pausado, setPausado] = useState(false);

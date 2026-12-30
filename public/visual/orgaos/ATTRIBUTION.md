@@ -38,3 +38,43 @@ reduzidas (`scripts/reduzir-malha-visual.mjs`).
   (https://sketchfab.com/3d-models/capybara-56845a31b9ec41f6b4124b9a7ecb64b8).
 - `galinha.glb` *: "Black Australorp Hen", de Evan Beasley-Muller
   (https://sketchfab.com/3d-models/black-australorp-hen-f1e9d1004440424383b3fe86843fc284).
+- `nervos.glb` *: "Nervous System", de brianj.seely
+  (https://sketchfab.com/3d-models/nervous-system-b4c0239fe0a34bbb92606f8a5248d0fa).
+- `vertebra.glb` *: "Fourth Cervical Vertebra", de UNCG Imaging Lab
+  (https://sketchfab.com/3d-models/fourth-cervical-vertebra-7c5e902085294a6fa9fda5cc775e0e17).
+- `mao.glb`: "Women's Hand (Right)", de Sept
+  (https://sketchfab.com/3d-models/womens-hand-right-99d8b27459614a2b96b1f1dcd34d92a2).
+- `olho.glb`: "Eyeball - Photorealistic", de TrentPierce
+  (https://sketchfab.com/3d-models/eyeball-photorealistic-5c4565daf20e488fad8e0e4335c5c60a).
+- `olho-corte.glb` *: "Cross Section of Eye - Anatomy", de Erik Ao
+  (https://sketchfab.com/3d-models/cross-section-of-eye-anatomy-4bf3236c8fe2407ea3f494a93b8f5aa2).
+- `orelha.glb`: "Human Ear Model", de ssavish274
+  (https://sketchfab.com/3d-models/human-ear-model-e1f0f4b6fae54d59bdc3c6b2534eb411).
+- `ouvido.glb`: "Ear", de osuecampus
+  (https://sketchfab.com/3d-models/ear-92d3fe7b76214170a59875a5d656d595).
+- `hipofise.glb` *: "Limbic System - AP Psychology", de shojig
+  (https://sketchfab.com/3d-models/limbic-system-ap-psychology-042b7c37263f4309bc8b4e18dc989102).
+- `tireoide.glb` *: "Thyroid", de ShapeShiftingBlob
+  (https://sketchfab.com/3d-models/thyroid-b7e522c4f5dc4cea97d04a3d6773e96f).
+- `pancreas.glb` *: "Pancreas", de CAPTAAINRO
+  (https://sketchfab.com/3d-models/pancreas-393c64c5d3644a5ea9a598354ce6e749).
+- `adrenal-corte.glb` *: "Kidney Cross-section", de Medulla
+  (https://sketchfab.com/3d-models/kidney-cross-section-b59cc02d4e964af7a2c1fcb0001919d8).
+- `utero.glb` *: "Female Reproductive Organs-X Section", de CVallance
+  (https://sketchfab.com/3d-models/female-reproductive-organs-x-section-6c89dc45574c40b3981e8de6310d28d4).
+- `caranguejo.glb` *: "Asian Paddle Crab, C. japonica", de ffish.asia / floraZia.com, em
+  domínio público (CC0), com a cor da textura gravada nos vértices
+  (https://sketchfab.com/3d-models/cc0-asian-paddle-crab-c-japonica-4915ee5a2d9f46af9a24d3b8da505d00).
+- `corpo.glb` * e `braco.glb`: montados no Crivo com "Male Full Body Ecorche", de
+  Diego Luján García
+  (https://sketchfab.com/3d-models/male-full-body-ecorche-ab11ebff89224f03bd75efede1164cf6),
+  e "Male Human Skeleton - ZBrush - Anatomy Study", de Ruslan Gadzhiev
+  (https://sketchfab.com/3d-models/male-human-skeleton-zbrush-anatomy-study-665890c542be433fb18ef235cf987cef).
+  No corpo, metade do primeiro ao lado de metade do segundo; no braço, o úmero é
+  do segundo. A cor da textura foi gravada nos vértices.
+- `joelho.glb`: "Knee Anatomy", de arloopa
+  (https://sketchfab.com/3d-models/knee-anatomy-bd50aacad58b488ea80ed973b4874a08).
+- `embriao.glb` *: "Human Embryo 4 Week", de aellis43
+  (https://sketchfab.com/3d-models/human-embryo-4-week-ab17a7cde30047c9897753a0440ef770).
+- `figado.glb`: "Human Liver", de hdyuan
+  (https://sketchfab.com/3d-models/human-liver-e1a051624fa54d72a50c8186b44a0d31).

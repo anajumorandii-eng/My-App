@@ -20,6 +20,13 @@ export const MERGULHOS: Record<string, Cena> = {
   'summary-biologia-fisiologia-da-respiracao': cena(() => import('./roteiros/respiracao').then(m => m.respiracao)),
   'summary-biologia-fisiologia-da-digestao': cena(() => import('./roteiros/digestao').then(m => m.digestao)),
   'summary-biologia-fisiologia-da-excrecao': cena(() => import('./roteiros/excrecao').then(m => m.excrecao)),
+  'summary-biologia-coordenacao-nervosa-ii': cena(() => import('./roteiros/nervosoDois').then(m => m.nervosoDois)),
+  'summary-biologia-sistemas-sensoriais-visao-e-audicao': cena(() => import('./roteiros/sentidos').then(m => m.sentidos)),
+  'summary-biologia-coordenacao-endocrina-i': cena(() => import('./roteiros/endocrinaUm').then(m => m.endocrinaUm)),
+  'summary-biologia-coordenacao-endocrina-ii': cena(() => import('./roteiros/endocrinaDois').then(m => m.endocrinaDois)),
+  'summary-biologia-reproducao-humana-e-metodos-contraceptivos': cena(() => import('./roteiros/reproducao').then(m => m.reproducao)),
+  'summary-biologia-fisiologia-da-sustentacao-e-da-locomocao': cena(() => import('./roteiros/locomocao').then(m => m.locomocao)),
+  'summary-biologia-embriologia-animal': cena(() => import('./roteiros/embriologia').then(m => m.embriologia)),
   'summary-biologia-virus': cena(() => import('./roteiros/virus').then(m => m.virusEm3D)),
   'summary-biologia-origem-da-vida-e-as-primeiras-celulas': cena(() => import('./roteiros/origemDaVida').then(m => m.origemDaVida)),
 };
