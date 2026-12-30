@@ -178,7 +178,7 @@ export class KitBase {
   protected pai: THREE.Object3D = this.raiz;
   protected pilha: THREE.Matrix4[] = [new THREE.Matrix4()];
   private semente = 7;
-  private tri = 0;
+  protected tri = 0;
   /** Ponto de luz quente do ato (fogueira, explosão, lampião). O palco lê daqui. */
   foco: { em: Ponto; forca: number; cor: string } | null = null;
 

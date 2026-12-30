@@ -1,6 +1,7 @@
 import { CAPINS, SECOS, SOMBRA } from './mata';
 import type { Paisagem } from './materia';
 import { gente } from './turma';
+import { bando, type Bicho, type Lugar } from './fauna';
 import * as THREE from 'three';
 import { FEITO, KitBase, TINTA, grau, suave, type MateriaisDoKit, type Pessoa, type Trio } from './kit';
 import { KitGeo } from './geografia';
@@ -39,6 +40,10 @@ export class Kit extends KitGeo {
   /** Trechos do horizonte. O palco esconde o que ficar entre a câmera e a cena. */
   readonly setores: { grupo: THREE.Object3D; angulo: number }[] = [];
   constructor(mat: MateriaisDoKit, semente = 7) { super(mat, semente); }
+  /** Animais com pelo e passo próprios. Um sozinho fica na origem, para andar dentro de `percurso`. */
+  fauna(b: Bicho, lugares: readonly Lugar[] = [{ em: [0, 0, 0], jeito: 'anda' }]) {
+    const { malha, mover, triangulos } = bando(b, lugares, this.mat.tempo, () => this.sorte()); malha.applyMatrix4(this.topo); this.pai.add(malha); this.tri += triangulos; if (mover) this.atualizacoes.push(mover); return this;
+  }
   // Pedra aparelhada vale para qualquer cor de muralha.
   override torre(...a: Parameters<KitBase['torre']>) { return this.com('pedra', () => super.torre(...a)); }
   override muralha(...a: Parameters<KitBase['muralha']>) { return this.com('pedra', () => super.muralha(...a)); }
