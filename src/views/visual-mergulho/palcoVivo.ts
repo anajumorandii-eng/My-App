@@ -65,7 +65,7 @@ export function criarPalcoVivo(raiz: HTMLElement, m: Mergulho, rotulos: HTMLElem
     braco.theta += giro + Math.sin(tempo * .13) * .05 * vaga; braco.phi = THREE.MathUtils.clamp(braco.phi - inclina + Math.sin(tempo * .17 + 1) * .025 * vaga, .12, Math.PI - .12);
     // Em pé, a cena caberia só pelo meio: a câmera recua pela proporção.
     braco.radius *= THREE.MathUtils.clamp(1.32 / camera.aspect, .92, 1.6) / zoom;
-    camera.position.setFromSpherical(braco).add(para); camera.lookAt(para);
+    camera.position.setFromSpherical(braco).add(para); camera.lookAt(para); ar.foco.value = braco.radius;
   }
 
   function posicionarRotulos(opaco: number, l: LugarMontado) {

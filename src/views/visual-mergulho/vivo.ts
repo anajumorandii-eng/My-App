@@ -58,7 +58,8 @@ export class Vivo {
   /** O lugar em volta: moléculas soltas em várias distâncias, para a vista nunca encontrar vazio. */
   multidao(cores: readonly string[], n = 90, perto = 7, longe = 24, tam = .32) {
     const malhas = [1, 2, 3].map(k => this.muitas(this.proteina(1, 40 + k, 2), { cor: '#ffffff', relevo: .5, grao: .55, contorno: .8, lustro: .2,
-      forma: 'vec3 forma(vec3 p) { return p; }' }, Math.ceil(n / 3), (_, o, c) => {
+      // Em retrato a câmera recua para dentro da multidão: quem fica no caminho até o assunto encolhe, senão uma molécula tapa a cena inteira.
+      mundo: `vec3 mundo(vec3 w, vec3 c) { vec3 o = (viewMatrix * vec4(c, 1.)).xyz; float fundo = -o.z, livre = max(smoothstep(.8, 1.05, fundo / foco), smoothstep(.5, .85, length(o.xy) / max(fundo, .01))) * smoothstep(2.5, 6., length(o)); return c + (w - c) * max(livre, .001); }` }, Math.ceil(n / 3), (_, o, c) => {
       const p = this.naEsfera(this.entre(perto, longe)); o.position.copy(p); o.position.y *= .75; o.rotation.set(this.entre(0, 6), this.entre(0, 6), 0); o.scale.setScalar(tam * this.entre(.35, 1.5)); c.set(cores[Math.floor(this.sorte() * cores.length)]);
     }));
     const eixo = malhas.map(() => this.naEsfera()); return (t: number) => malhas.forEach((m, i) => { m.quaternion.setFromAxisAngle(eixo[i], t * .006 * (i + 1)); });

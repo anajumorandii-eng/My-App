@@ -15,16 +15,18 @@ export interface Ar {
   chave: THREE.IUniform<THREE.Color>; borda: THREE.IUniform<THREE.Color>; vista: THREE.IUniform<number>;
   /** 0 aberto, 1 fechado: a passagem de um lugar a outro acontece dentro da névoa. */
   fecha: THREE.IUniform<number>;
+  /** Distância da câmera ao assunto do ato. */
+  foco: THREE.IUniform<number>;
   /** Direção do clarão no mundo. */
   norte: THREE.IUniform<THREE.Vector3>;
 }
 export const criarAr = (): Ar => ({
   tempo: { value: 0 }, ruido: { value: texturaDeRuido().ruido }, declive: { value: texturaDeRuido().declive }, alto: { value: new THREE.Color('#17414c') }, baixo: { value: new THREE.Color('#07161f') }, clarao: { value: new THREE.Color('#3f8c93') },
-  chave: { value: new THREE.Color('#ffe6c4') }, borda: { value: new THREE.Color('#9fe4e0') }, vista: { value: 17 }, fecha: { value: 0 }, norte: { value: new THREE.Vector3(.35, .3, -.9).normalize() },
+  chave: { value: new THREE.Color('#ffe6c4') }, borda: { value: new THREE.Color('#9fe4e0') }, vista: { value: 17 }, fecha: { value: 0 }, foco: { value: 8 }, norte: { value: new THREE.Vector3(.35, .3, -.9).normalize() },
 });
 
 export const GLSL_DO_AR = /* glsl */`
-  uniform float tempo, vista, fecha; uniform vec3 alto, baixo, clarao, chave, borda, norte; uniform highp sampler3D ruido;
+  uniform float tempo, vista, fecha, foco; uniform vec3 alto, baixo, clarao, chave, borda, norte; uniform highp sampler3D ruido;
   uniform highp sampler3D declive;
   vec4 inclina(vec3 p) { vec4 t = texture(declive, p); return vec4((t.xyz - .5019608) * ${(DECLIVE * 2).toFixed(1)}, t.w); }
   // Leitura cúbica: a textura muito ampliada mostrava os cubinhos dela no fundo.

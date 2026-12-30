@@ -69,3 +69,9 @@ describe.each(todos.map(n => [n.id, n] as const))('%s', (_id, n) => {
     if (process.env.MOSTRA_FORA) process.stderr.write(fora.map(f => `FORA ${n.nome} · ${f}\n`).join(''));
   });
 });
+
+// O neutrófilo é translúcido: uma hemácia dentro dele ensinaria que ele a engoliu.
+it('nenhuma hemácia atravessa o neutrófilo', () => {
+  const l = montarLugar(todos.find(n => n.id === 'summary-biologia-sangue-e-imunologia')!, 0), hem = l.vivo.grupo.getObjectByName('hemacias') as THREE.InstancedMesh, m = new THREE.Matrix4(), p = new THREE.Vector3(), leuco = l.vivo.pontos.get('leucocito') as THREE.Object3D;
+  for (let t = 0; t < 60; t += 1.7) for (const f of [.1, .6, 1, 1.5, 2]) { l.atualizar(t, f, .016); for (let i = 0; i < hem.count; i++) { hem.getMatrixAt(i, m); expect(p.setFromMatrixPosition(m).distanceTo(leuco.position)).toBeGreaterThan(2.7); } }
+});
