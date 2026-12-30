@@ -282,3 +282,15 @@ reduzidas (`scripts/reduzir-malha-visual.mjs`).
   (https://sketchfab.com/3d-models/dirt-brick-pile-5a35d7918bb04a1bb21043b1915c0413).
 - `barata.glb` *: "Cockroach", de CK
   (https://sketchfab.com/3d-models/cockroach-cead55b8aa8643d48d67240bad028592).
+- `estrela-do-mar.glb` *: "CC0 イトマキヒトデ Blue Bat Star, Patiria pectinifera", de ffish.asia / floraZia.com
+  (https://sketchfab.com/3d-models/cc0-blue-bat-star-patiria-pectinifera-14319712a5f445fe8a1eb461eadf6527).
+- `testa-ourico.glb` *: "Echinoid: Strongylocentrotus (PRI 78783)", de Digital Atlas of Ancient Life
+  (https://sketchfab.com/3d-models/echinoid-strongylocentrotus-pri-78783-ff7eca213f1b4afcb22ec5457f244c1b).
+- `estrela-linckia.glb` *: "Linckia Laevigata", de The Smithsonian Institution
+  (https://sketchfab.com/3d-models/linckia-laevigata-bb908c03334d47f493955f579fb4313c).
+- `estrela-areia.glb` *: "CC0 モミジガイ Sand Sea Star, Astropecten scoparius", de ffish.asia / floraZia.com
+  (https://sketchfab.com/3d-models/cc0-sand-sea-star-astropecten-scoparius-0a9e1faf6a024323991cdcd3f04ed1c6).
+- `pepino-do-mar.glb` *: "CC0 アカナマコ Japanese Spiky Sea Cucumber", de ffish.asia / floraZia.com
+  (https://sketchfab.com/3d-models/cc0-japanese-spiky-sea-cucumber-6f011a5c78cf4a1296d537156bd2769b).
+- `bolacha-do-mar.glb` *: "Keyhole Arrowhead Sand Dollar", de RISD Nature Lab
+  (https://sketchfab.com/3d-models/keyhole-arrowhead-sand-dollar-45f6acb2ce0d477d8547dd20353b4fe7).
