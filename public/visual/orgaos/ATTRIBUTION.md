@@ -365,3 +365,15 @@ reduzidas (`scripts/reduzir-malha-visual.mjs`).
   (https://sketchfab.com/3d-models/cc0-sakura-cherry-blossom-f5e6f5a985ea4fc2a14ee0b4b37572b5).
 - `abacate.glb` *: "Half avocado", de svnfbgr
   (https://sketchfab.com/3d-models/half-avocado-36443c0fd59a4b98b3312401c6b9d50c).
+- `tronco-serrado.glb` *: "Wood chopping trunk base", de matousekfoto
+  (https://sketchfab.com/3d-models/wood-chopping-trunk-base-a8196d4889464ab7b5dfdbae60cfd708).
+- `batata.glb` *: "Potato", de Moshe Caine
+  (https://sketchfab.com/3d-models/potato-0f4be86441694633b42c764a4574fd41).
+- `batata-doce.glb` *: "sweet potato", de pieseven
+  (https://sketchfab.com/3d-models/sweet-potato-86f3279833e54a4c8d4033ff28e84d93).
+- `gengibre.glb` *: "[3D-Scan] Ginger Root", de insomnia333
+  (https://sketchfab.com/3d-models/3d-scan-ginger-root-a5923998c60547c7a7887f11f2f2088d).
+- `cebola.glb` *: "Red onion", de Lassi Kaukonen
+  (https://sketchfab.com/3d-models/red-onion-2e546b2c6a4c4e698fa203c7302ea3a6).
+- `raiz-mangue.glb`: "mangrove tree roots", de lucq22
+  (https://sketchfab.com/3d-models/mangrove-tree-roots-c32d977c14e04e5ebc1fbef9b6111957).
