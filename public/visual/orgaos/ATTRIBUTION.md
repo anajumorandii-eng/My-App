@@ -230,3 +230,15 @@ reduzidas (`scripts/reduzir-malha-visual.mjs`).
   (https://sketchfab.com/3d-models/meat-raw-rib-game-ready-model-7239ceff0bbf4510afe08656553978e0).
 - `porco.glb`: "lowpoly pig", de fabiotambone
   (https://sketchfab.com/3d-models/lowpoly-pig-26ae14bd0d2b4650b4bf878ca85ad06a).
+- `caracol.glb` *: "Snail", de Jungle Jim
+  (https://sketchfab.com/3d-models/snail-dbf11eaef4574ad8ad8b1b3e57d33bf9).
+- `nautilo.glb` *: "Nautilus Shell", de RISD Nature Lab
+  (https://sketchfab.com/3d-models/nautilus-shell-9b4acc4a177c41e984a0199c6fdcf90e).
+- `nautilo-corte.glb` *: "Chambered Nautilus", de RISD Nature Lab
+  (https://sketchfab.com/3d-models/chambered-nautilus-ad379c7c5ca345ac801bd249d864c94f).
+- `polvo.glb` *: "CC0 マダコ 🐙 Common Octopus, Octopus vulgaris", de ffish.asia / floraZia.com
+  (https://sketchfab.com/3d-models/cc0-common-octopus-octopus-vulgaris-eb98c72af58447fdb72d480e6e741555).
+- `lula.glb` *: "CC0 アオリイカ Bigfin Reef Squid, S. lessoniana", de ffish.asia / floraZia.com
+  (https://sketchfab.com/3d-models/cc0-bigfin-reef-squid-s-lessoniana-8457fc5fb9bc4db8a00fdec43a3f4456).
+- `mexilhoes.glb` *: "Mussels at Wilder Ranch", de Abby Crawford
+  (https://sketchfab.com/3d-models/mussels-at-wilder-ranch-6b1c5b9378e44cde8dca4a89eebdfdbb).
