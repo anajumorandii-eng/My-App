@@ -109,3 +109,18 @@
 }
 /* No iPad em pé a coluna do texto e os botões dividem a base: o texto sobe para não ficar por baixo deles. */
 @media (min-width:760px) and (max-width:1180px){.nv[data-dentro] .nv-fala{padding-bottom:calc(88px + env(safe-area-inset-bottom))}}
+
+/* Mergulho: o nome é pequeno e fica preso à peça por um fio, para a cena continuar sendo o assunto. */
+.nv[data-mergulho] .nv-palco button.nv-rotulo{padding:5px 11px;font-size:13px;font-style:normal;background:color-mix(in srgb,var(--nv-veu) 72%,#0000);backdrop-filter:blur(6px)}
+.nv[data-mergulho] .nv-rotulo svg{display:none}
+.nv[data-mergulho] .nv-rotulo::after{content:"";position:absolute;left:50%;top:100%;width:1px;height:var(--fio,0);background:linear-gradient(#fffaf0c0,#fffaf030);transform-origin:top;transform:rotate(var(--giro,0rad))}
+.nv[data-mergulho] .nv-palco button.nv-rotulo[aria-pressed=true]{background:#fffaf0;color:#17120e}
+.nv[data-mergulho] :is(.nv-detalhe,.nv-menu){background:color-mix(in srgb,var(--nv-veu) 88%,#0000);backdrop-filter:blur(14px)}
+.nv-previsao{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;padding:14px 0 2px}
+.nv-previsao p{margin:0;font-size:15px;line-height:1.4;text-wrap:pretty}
+.nv-previsao div{display:flex;flex-wrap:wrap;gap:8px}
+.nv-previsao button{min-height:44px;padding:8px 16px;border:1px solid var(--nv-linha);border-radius:22px;background:none;font-size:14.5px;font-weight:600;text-align:left}
+.nv-previsao button:hover{border-color:var(--nv-acento);color:var(--nv-acento)}
+.nv-previu{margin:14px 0 0;font-size:15px;line-height:1.45;text-wrap:pretty}
+.nv-previu strong{color:var(--nv-acento)}
+.nv[data-dentro] :is(.nv-previsao,.nv-previu){display:none}

@@ -13,7 +13,7 @@ const LONGE = 'uniform float perto, longe; float z(float d) { return perto * lon
 
 const passada = (uniforms: Record<string, THREE.IUniform>, fragmentShader: string) => new FullScreenQuad(new THREE.ShaderMaterial({ uniforms, vertexShader: vertice, fragmentShader, depthTest: false, depthWrite: false, toneMapped: false }));
 
-export interface Imagem { medir(l: number, a: number): void; desenhar(cena: THREE.Scene, camera: THREE.PerspectiveCamera, o: { foco: number; dentro: boolean; tempo: number; ar: THREE.Color; une: number }): void; leve: boolean; destruir(): void }
+export interface Imagem { medir(l: number, a: number): void; desenhar(cena: THREE.Scene, camera: THREE.PerspectiveCamera, o: { foco: number; dentro: boolean; tempo: number; ar: THREE.Color; une: number; /** Peças que flutuam não encostam em nada: sem a sombra de contato. */ semContato?: boolean; abre?: number }): void; leve: boolean; destruir(): void }
 
 export function criarImagem(renderer: THREE.WebGLRenderer): Imagem {
   const meio = { type: THREE.HalfFloatType, depthBuffer: false } as const;
@@ -39,10 +39,10 @@ export function criarImagem(renderer: THREE.WebGLRenderer): Imagem {
     void main() { float c = z(texture2D(prof, q).r), s = 0., k = 0.; for (int x = -2; x < 2; x++) for (int y = -2; y < 2; y++) { vec2 u = q + (vec2(x, y) + .5) * px; float w = 1. / (.02 + abs(z(texture2D(prof, u).r) - c)); s += texture2D(t, u).r * w; k += w; } gl_FragColor = vec4(vec3(s / k), 1.); }`);
   const borrar = passada({ t: { value: cor.texture }, passo: { value: new THREE.Vector2() }, corte: { value: 0 } }, `varying vec2 q; uniform sampler2D t; uniform vec2 passo; uniform float corte;
     void main() { vec3 s = vec3(0.); float k = 0.; for (int i = -4; i <= 4; i++) { float w = exp(-float(i * i) / 9.); vec3 c = min(texture2D(t, q + passo * float(i)).rgb, vec3(6.)); s += (corte > 0. ? c * smoothstep(corte, corte * 2.2, max(c.r, max(c.g, c.b))) : c) * w; k += w; } gl_FragColor = vec4(s / k, 1.); }`);
-  const revelar = passada({ ...lentes, t: { value: cor.texture }, prof: { value: cor.depthTexture }, oc: { value: sombraB.texture }, brilho: { value: brilhoA.texture }, foco: { value: 9 }, abre: { value: 1 }, tempo: { value: 0 }, simples: { value: 0 }, ar: { value: new THREE.Color() }, une: { value: 0 } }, `varying vec2 q; uniform sampler2D t, prof, oc, brilho; uniform vec2 px; uniform vec3 ar; uniform float foco, abre, tempo, simples, une; ${LONGE}
+  const revelar = passada({ ...lentes, t: { value: cor.texture }, prof: { value: cor.depthTexture }, oc: { value: sombraB.texture }, brilho: { value: brilhoA.texture }, foco: { value: 9 }, abre: { value: 1 }, tempo: { value: 0 }, simples: { value: 0 }, solto: { value: 0 }, ar: { value: new THREE.Color() }, une: { value: 0 } }, `varying vec2 q; uniform sampler2D t, prof, oc, brilho; uniform vec2 px; uniform vec3 ar; uniform float foco, abre, tempo, simples, solto, une; ${LONGE}
     float borra(float d) { return clamp((abs(d - foco) - foco * .34) / d, 0., 1.) * abre; }
     vec3 filme(vec3 x) { return clamp((x * (2.51 * x + .03)) / (x * (2.43 * x + .59) + .14), 0., 1.); }
-    vec3 le(vec2 u) { vec3 c = texture2D(t, u).rgb; if (!(c.r + c.g + c.b >= 0.)) return vec3(0.); return min(texture2D(t, u).rgb, vec3(12.)) * mix(1., texture2D(oc, u).r, 1. - simples); }
+    vec3 le(vec2 u) { vec3 c = texture2D(t, u).rgb; if (!(c.r + c.g + c.b >= 0.)) return vec3(0.); return min(texture2D(t, u).rgb, vec3(12.)) * mix(1., texture2D(oc, u).r, (1. - simples) * (1. - solto)); }
     void main() {
       float d = z(texture2D(prof, q).r), c = borra(d); vec3 s = le(q); float k = 1.;
       if (simples < .5) for (int i = 1; i < 18; i++) {
@@ -70,9 +70,9 @@ export function criarImagem(renderer: THREE.WebGLRenderer): Imagem {
       lentes.perto.value = camera.near; lentes.longe.value = camera.far; const tg = Math.tan(camera.fov * Math.PI / 360); lentes.tan.value.set(tg * camera.aspect, tg);
       renderer.setRenderTarget(cor); renderer.clear(); renderer.render(cena, camera);
       const passa = (p: FullScreenQuad, alvo: THREE.WebGLRenderTarget | null) => { renderer.setRenderTarget(alvo); p.render(renderer); };
-      if (!eu.leve) { lentes.px.value.multiplyScalar(2); passa(oclusao, sombraA); passa(alisar, sombraB); lentes.px.value.multiplyScalar(.5); }
+      if (!eu.leve && !o.semContato) { lentes.px.value.multiplyScalar(2); passa(oclusao, sombraA); passa(alisar, sombraB); lentes.px.value.multiplyScalar(.5); }
       const b = u(borrar), q = lentes.px.value; b.t.value = cor.texture; b.corte.value = 1.5; b.passo.value.set(q.x * 4, 0); passa(borrar, brilhoB); b.t.value = brilhoB.texture; b.corte.value = 0; b.passo.value.set(0, q.y * 7); passa(borrar, brilhoA); b.t.value = brilhoA.texture; b.passo.value.set(q.x * 9, 0); passa(borrar, brilhoB); b.t.value = brilhoB.texture; b.passo.value.set(0, q.y * 13); passa(borrar, brilhoA);
-      const r = u(revelar); r.foco.value = o.foco; r.abre.value = o.dentro ? .55 : 1; r.tempo.value = o.tempo; r.simples.value = eu.leve ? 1 : 0; r.ar.value.copy(o.ar); r.une.value = o.une; passa(revelar, null);
+      const r = u(revelar); r.foco.value = o.foco; r.abre.value = o.abre ?? (o.dentro ? .55 : 1); r.solto.value = o.semContato ? 1 : 0; r.tempo.value = o.tempo; r.simples.value = eu.leve ? 1 : 0; r.ar.value.copy(o.ar); r.une.value = o.une; passa(revelar, null);
     },
     destruir() { for (const x of [cor, sombraA, sombraB, brilhoA, brilhoB]) x.dispose(); cor.depthTexture?.dispose(); for (const p of [oclusao, alisar, borrar, revelar]) p.dispose(); },
   };

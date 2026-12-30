@@ -4,7 +4,9 @@ import { useLiveReducedMotion } from '../../hooks/useLiveReducedMotion';
 import { criarPalco, type Palco } from './palco';
 import { criarAmbiente, sonsDoAto, type Ambiente } from './som';
 import { VEU, variaveis, type TemaDaNarrativa } from './tinta';
-import type { Narrativa } from './tipos';
+import type { Ato, Narrativa, SomDoAto } from './tipos';
+import type { AtoVivo, Mergulho } from '../visual-mergulho/tipos';
+import { TONS } from '../visual-mergulho/tom';
 import './Narrativa.css';
 
 const temaDoApp = (): TemaDaNarrativa => document.documentElement.classList.contains('dark') ? 'noite' : 'caderno';
@@ -30,7 +32,14 @@ const CREDITOS = [
   ['Sheep', 'Odin Branigan', '6d103dd6847b4b0baf0807294b186054'], ['Caravel Ship', 'Ginny Sutton', 'c9819a0e8a57429f888b74978219fb7a'],
 ] as const;
 
-export function NarrativaImmersion({ narrativa }: { narrativa: Narrativa }) {
+type Historia = Narrativa | Mergulho;
+type FabricaDePalco = (raiz: HTMLElement, historia: never, rotulos: HTMLElement, inicial: { tema: TemaDaNarrativa; parado: boolean; pausado: boolean; ato: number }) => Palco;
+/** O mergulho tem líquido em volta, e não céu e chão: a cor do véu e o som saem do tom do lugar. */
+const vivo = (a: Ato | AtoVivo): a is AtoVivo => 'tom' in a;
+const veuDo = (a: Ato | AtoVivo) => vivo(a) ? TONS[a.tom].veu : VEU[a.luz];
+const sons = (a: Ato | AtoVivo): readonly SomDoAto[] => vivo(a) ? a.tom === 'sangue' ? ['dentro', 'pulso'] : ['dentro'] : sonsDoAto(a);
+
+export function NarrativaImmersion({ narrativa, palcoDe = criarPalco as FabricaDePalco }: { narrativa: Historia; /** Quem monta o mundo em volta da câmera. */ palcoDe?: FabricaDePalco }) {
   const { atos } = narrativa;
   const [i, setI] = useState(0);
   const [contando, setContando] = useState(false);
@@ -50,8 +59,10 @@ export function NarrativaImmersion({ narrativa }: { narrativa: Narrativa }) {
   const [trilha, setTrilha] = useState(false);
   const [escolhido, setEscolhido] = useState<TemaDaNarrativa | null>(null);
   const [doApp, setDoApp] = useState(temaDoApp);
+  /** O que a estudante previu ao sair do ato anterior. Vale só nesta visita: a cena não é avaliação. */
+  const [previu, setPreviu] = useState<{ certo: boolean; porque: string } | null>(null);
   const parado = useLiveReducedMotion();
-  const tema = escolhido ?? doApp, ato = atos[i], ultimo = i === atos.length - 1;
+  const tema = escolhido ?? doApp, ato = atos[i], ultimo = i === atos.length - 1, previsao = vivo(ato) && !ultimo ? ato.previsao : undefined;
   const secao = useRef<HTMLElement>(null), botaoDaCena = useRef<HTMLButtonElement>(null), raiz = useRef<HTMLDivElement>(null), rotulos = useRef<HTMLDivElement>(null), palco = useRef<Palco | null>(null);
   const audio = useRef<{ ctx: AudioContext; ambiente: Ambiente } | null>(null);
 
@@ -59,7 +70,7 @@ export function NarrativaImmersion({ narrativa }: { narrativa: Narrativa }) {
   useEffect(() => {
     if (!raiz.current || !rotulos.current) return;
     // Sem WebGL a história continua inteira no texto e na linha do tempo.
-    try { palco.current = criarPalco(raiz.current, narrativa, rotulos.current, { tema: temaDoApp(), parado, pausado: false, ato: 0 }); }
+    try { palco.current = palcoDe(raiz.current, narrativa as never, rotulos.current, { tema: temaDoApp(), parado, pausado: false, ato: 0 }); }
     catch (erro) { console.warn('Cena 3D indisponível', erro); setSemCena(true); }
     return () => { palco.current?.destruir(); palco.current = null; };
     // O palco nasce uma vez por capítulo; tema, pausa e ato chegam pelos efeitos abaixo.
@@ -70,7 +81,7 @@ export function NarrativaImmersion({ narrativa }: { narrativa: Narrativa }) {
   useEffect(() => {
     if (!tocou || !som || pausado || !temSom()) { audio.current?.ambiente.parar(); return; }
     if (!audio.current) { const ctx = new AudioContext(); audio.current = { ctx, ambiente: criarAmbiente(ctx) }; }
-    void audio.current.ctx.resume(); audio.current.ambiente.tocar(sonsDoAto(ato));
+    void audio.current.ctx.resume(); audio.current.ambiente.tocar(sons(ato));
   }, [tocou, som, pausado, ato]);
   useEffect(() => { audio.current?.ambiente.baixar(contando && voz); }, [contando, voz, ato, som, pausado]);
   useEffect(() => () => { audio.current?.ambiente.parar(); void audio.current?.ctx.close(); audio.current = null; }, []);
@@ -85,7 +96,7 @@ export function NarrativaImmersion({ narrativa }: { narrativa: Narrativa }) {
     return () => { document.documentElement.style.overflow = antes; window.removeEventListener('keydown', tecla); document.removeEventListener('fullscreenchange', mudou); };
   }, [dentro, sair, menu]);
 
-  const ir = useCallback((n: number) => { setI(n); setPerto(false); setDetalhe(null); palco.current?.irPara(n); }, []);
+  const ir = useCallback((n: number) => { setI(n); setPerto(false); setDetalhe(null); setPreviu(null); palco.current?.irPara(n); }, []);
   const parar = useCallback(() => { setContando(false); if (temVoz()) window.speechSynthesis.cancel(); }, []);
   const escolher = (n: number) => { setPausado(false); setTocou(true); ir(n); };
   const olhar = (n: number | null) => { if (contando) parar(); setTocou(true); setDetalhe(n); setPerto(false); palco.current?.focar(n); };
@@ -114,7 +125,7 @@ export function NarrativaImmersion({ narrativa }: { narrativa: Narrativa }) {
     setPausado(false); setTocou(true); if (ultimo) ir(0); else if (detalhe !== null) olhar(null); setContando(true);
   };
 
-  return <section ref={secao} className="nv" data-dentro={dentro || undefined} data-trilha={trilha || undefined} data-tema={tema} data-narrativa={narrativa.id} aria-label={`História em cena: ${narrativa.nome}`} style={{ ...variaveis(narrativa.materia, tema), '--nv-veu': VEU[ato.luz] } as React.CSSProperties}>
+  return <section ref={secao} className="nv" data-mergulho={vivo(ato) || undefined} data-dentro={dentro || undefined} data-trilha={trilha || undefined} data-tema={tema} data-narrativa={narrativa.id} aria-label={`História em cena: ${narrativa.nome}`} style={{ ...variaveis(narrativa.materia, tema), '--nv-veu': veuDo(ato) } as React.CSSProperties}>
     <div className="nv-palco" ref={raiz} role="group" aria-label={`Cenário: ${ato.onde}, ${ato.quando}`} data-sem-cena={semCena || undefined}>
       <div className="nv-rotulos" ref={rotulos} role="group" aria-label="Detalhes da cena">
         {!semCena && (ato.rotulos ?? []).map((r, n) => <button type="button" className="nv-rotulo" key={`${i}-${n}`} aria-pressed={detalhe === n} onClick={() => olhar(detalhe === n ? null : n)}><ChevronsUp aria-hidden="true" />{r.t}</button>)}
@@ -128,7 +139,7 @@ export function NarrativaImmersion({ narrativa }: { narrativa: Narrativa }) {
         {aberto && <div className="nv-texto" aria-live={contando && voz ? 'off' : 'polite'}>
           <p key={i} data-contando={(contando && !parado) || undefined}>{frases(ato.texto).map((f, n) => <span key={n} style={{ animationDelay: `${n * 1.5}s` }}>{f}</span>)}</p>
           {ultimo && <p className="nv-fecho"><strong>O que fica</strong>{narrativa.fecho}</p>}
-          {ato.chao === 'mapa' && !semCena && <p className="nv-nota">Fronteiras de hoje, para situar</p>}
+          {!vivo(ato) && ato.chao === 'mapa' && !semCena && <p className="nv-nota">Fronteiras de hoje, para situar</p>}
         </div>}
       </div>
       {detalhe !== null && ato.rotulos?.[detalhe] && <aside className="nv-detalhe" data-nv-obstaculo="" aria-live="polite">
@@ -157,6 +168,9 @@ export function NarrativaImmersion({ narrativa }: { narrativa: Narrativa }) {
       {atos.map((a, n) => <li key={a.trilho}><button type="button" aria-current={n === i ? 'step' : undefined} data-passado={n < i || undefined} onClick={() => escolher(n)}><i aria-hidden="true" /><small>{a.quando}</small><span>{a.trilho}</span></button></li>)}
     </ol></nav>
     <div className="nv-conto">
+      {previu && <p className="nv-previu" role="status" data-certo={previu.certo || undefined}><strong>{previu.certo ? 'Você previu certo.' : 'Não foi isso.'}</strong> {previu.porque}</p>}
+      {previsao && !contando && <div className="nv-previsao" role="group" aria-label="Antes de avançar, preveja"><p>{previsao.pergunta}</p>
+        <div>{previsao.opcoes.map((o, n) => <button type="button" key={o} onClick={() => { escolher(i + 1); setPreviu({ certo: n === previsao.certa, porque: previsao.porque }); }}>{o}</button>)}</div></div>}
       <div className="nv-acoes">
         <button type="button" className="nv-contar" onClick={alternar}>{contando ? <Pause aria-hidden="true" /> : <Play aria-hidden="true" />}{contando ? 'Pausar a história' : ultimo ? 'Contar de novo' : i ? 'Contar daqui' : 'Contar a história'}</button>
         <span className="nv-passos">
@@ -164,9 +178,9 @@ export function NarrativaImmersion({ narrativa }: { narrativa: Narrativa }) {
           {!ultimo && <button type="button" className="nv-gancho" onClick={() => escolher(i + 1)}><span>{ato.gancho}</span><ArrowRight aria-hidden="true" /></button>}
         </span>
       </div>
-      <details className="nv-creditos"><summary>Créditos dos modelos 3D</summary>
+      {!vivo(ato) && <details className="nv-creditos"><summary>Créditos dos modelos 3D</summary>
         <p>{CREDITOS.map(([nome, autoria, id], n) => <span key={id}>{n ? '; ' : ''}<a href={`https://sketchfab.com/3d-models/${id}`} target="_blank" rel="noreferrer">{nome}</a>, de {autoria}</span>)}. Licença <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noreferrer">CC BY 4.0</a>; todos foram adaptados e simplificados. Fotos de céu, materiais e folhagem: Poly Haven (CC0).</p>
-      </details>
+      </details>}
     </div>
   </section>;
 }
