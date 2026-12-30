@@ -340,3 +340,13 @@ reduzidas (`scripts/reduzir-malha-visual.mjs`).
   (https://sketchfab.com/3d-models/photogrammetry-rock-01-42bb00287d5b488291380e2e37a224d7).
 - `alga-calcaria.glb` *: "Algue rouge actuelle", de yannhautevelle
   (https://sketchfab.com/3d-models/algue-rouge-actuelle-0297d4e5727d45bd990dbdd884627f54).
+- `musgo-capsula.glb` *: "CC0 タマゴケ Apple Moss, Bartramia pomiformis", de ffish.asia / floraZia.com
+  (https://sketchfab.com/3d-models/cc0-apple-moss-bartramia-pomiformis-ef418bf372554dc29a8b5c3f50ae3506).
+- `musgo-tapete.glb` *: "CC0 コスギゴケ？ Hair-cap Moss, Pogonatum inflexum", de ffish.asia / floraZia.com
+  (https://sketchfab.com/3d-models/cc0-hair-cap-moss-pogonatum-inflexum-4e35b3111e4e402caae283da1df47eb2).
+- `musgo-rosa.glb` *: "CC0 オオカサゴケ Rose Moss, Rhodobryum giganteum", de ffish.asia / floraZia.com
+  (https://sketchfab.com/3d-models/cc0-rose-moss-rhodobryum-giganteum-635a992a4e6a4d38a28d62b34f01a81e).
+- `hepatica.glb` *: "CC0 ゼニゴケ Common Liverwort, M. polymorpha", de ffish.asia / floraZia.com
+  (https://sketchfab.com/3d-models/cc0-common-liverwort-m-polymorpha-1308c400e39b4303886c164abd65cf21).
+- `fronde.glb` *: "CC0 ベニシダ？ Autumn Fern, Dryopteris erythrosora", de ffish.asia / floraZia.com
+  (https://sketchfab.com/3d-models/cc0-autumn-fern-dryopteris-erythrosora-26eb5b81f4934cba9fd6011e3203ec57).

@@ -4,13 +4,11 @@ import { mistura, v3 } from '../vivo';
 import type { OpcoesDoTecido } from '../tecido';
 import { bola } from '../pecasCelula';
 import { chao, criatura, encosta, poeira, vista } from '../pecasGenetica';
-import { bosque, corrente, corte, feixes, GOTA, HUMO, molecula, PO4, raiz, relva } from '../pecasEcologia';
+import { bosque, corrente, corte, feixes, GOTA, molecula, PO4, raiz, relva, TERRA } from '../pecasEcologia';
 import { ACUCAR, feixeDeTubos, FIO, levedura, micelio } from '../pecasFungos';
 
 const { sin, cos, pow, max } = Math;
 const VIVO: Partial<OpcoesDoTecido> = { contorno: .4, borda: '#fff0d8', lustro: .4 };
-/** A luz esverdeada da mata clareia o húmus até virar areia; aqui ele precisa ficar escuro para o branco das hifas aparecer. */
-const TERRA = `${HUMO} cor = pow(cor, vec3(1.35)) * .62;`;
 const CO2 = molecula('#4a4a58', .1, '#ff4a34', .09, [[.16, 0, 0], [-.16, 0, 0]]);
 
 const cogumelo: Lugar = v => {

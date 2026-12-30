@@ -17,7 +17,7 @@ export function bosque(v: Vivo, nome: NomeDoOrgao, D: number, pes: readonly Pe[]
   const M = malhasDoOrgao(nome, D), b = new THREE.Box3(); for (const { g } of M) { g.computeBoundingBox(); b.union(g.boundingBox!); }
   const alto = b.max.y - b.min.y, q = new THREE.Object3D(), g0 = v.grupoVazio();
   const I = M.map(({ g, m }) => { g.translate(0, -b.min.y - raiz * alto, 0); const folha = m.map && (m.transparent || m.alphaTest > 0);
-    return v.muitas(g, { cor: '#' + m.color.getHexString(), relevo: .05, grao: 2, contorno: .18, borda: '#fff4d8', lustro: .12, luz: .04, mapa: m.map, mapaRelevo: m.normalMap, lado: THREE.DoubleSide, ...o, ...(folha ? { opaco: .99, denso: true, pinta: `float recorte = texture2D(mapa, vUv).a; if (recorte < .35) discard; alfa = 1.; ${o.pinta ?? ''}` } : {}) }, pes.length, (i, _, c) => { if (tinta) c.set(tinta(i)); }, { pai: g0 }); });
+    return v.muitas(g, { cor: '#' + m.color.getHexString(), relevo: .05, grao: 2, contorno: .18, borda: '#fff4d8', lustro: .12, luz: .04, pintado: Boolean(g.attributes.color), mapa: m.map, mapaRelevo: m.normalMap, lado: THREE.DoubleSide, ...o, ...(folha ? { opaco: .99, denso: true, pinta: `float recorte = texture2D(mapa, vUv).a; if (recorte < .35) discard; alfa = 1.; ${o.pinta ?? ''}` } : {}) }, pes.length, (i, _, c) => { if (tinta) c.set(tinta(i)); }, { pai: g0 }); });
   const passo = (t: number, cresce: number | ((i: number) => number) = 1) => { pes.forEach(([x, z, k = 1, giro = 0], i) => {
     const u = typeof cresce === 'number' ? cresce : cresce(i), e = Math.max(.0001, k * u); q.position.set(x, y, z); q.rotation.set(sin(t * .7 + i * 1.9) * .012, giro, sin(t * .55 + i * 2.7) * .016); q.scale.setScalar(e); q.updateMatrix(); for (const m of I) m.setMatrixAt(i, q.matrix);
   }); for (const m of I) m.instanceMatrix.needsUpdate = true; };
@@ -115,6 +115,8 @@ export function bruma(v: Vivo, y0: number, teto: number, cor: string, denso = .5
 
 /** Solo em corte: húmus escuro em cima, subsolo claro embaixo; relva na beira e raízes na face. */
 export const HUMO = `float n = texture(ruido, vP * .35).r, m = texture(ruido, vP * 1.3).r; vec3 humo = mix(vec3(.13, .08, .05), vec3(.27, .17, .1), n); vec3 sub = mix(vec3(.45, .27, .15), vec3(.62, .4, .22), n); cor = mix(humo, sub, smoothstep(1.3, 2.7, fundo)); cor *= .7 + .6 * m;`;
+/** A luz esverdeada da mata clareia o húmus até virar areia; aqui ele precisa ficar escuro para o branco das hifas aparecer. */
+export const TERRA = `${HUMO} cor = pow(cor, vec3(1.35)) * .62;`;
 export const relva = (v: Vivo, y: number, zf: number, n = 420) => { const g = new THREE.ConeGeometry(.03, .5, 4); g.translate(0, .25, 0); v.muitas(g, { cor: '#ffffff', relevo: .1, contorno: .3 }, n, (_, o, c) => { o.position.set(v.entre(-5, 14), y - .03, zf - .1 - pow(v.sorte(), 1.6) * 9); o.rotation.set(v.entre(-.4, .4), v.entre(0, 6), v.entre(-.4, .4)); o.scale.setScalar(v.entre(.5, 1.25)); c.set(['#7c9a42', '#5a7a30', '#94a84e'][floor(v.sorte() * 3)]); }); };
 export const RAIZ: OpcoesDoTecido = { cor: '#e0c8a0', mancha: '#a8845a', manchas: .5, relevo: .3, grao: 5, contorno: .4, borda: '#fff0d8' };
 export const raizes = (v: Vivo, x: number, y: number, zf: number, n: number, fundo: number) => { for (let i = 0; i < n; i++) { const d = (i - (n - 1) / 2) * .3, L = fundo * (.6 + .4 * ((i * .37) % 1)); raiz(v, [v3(x, y, zf + .02), v3(x + d * .5, y - L * .35, zf + .1), v3(x + d + .1 * sin(i * 3), y - L * .7, zf + .06), v3(x + d * 1.5, y - L, zf + .08)], .05, .008, RAIZ, 60, 8); } };
