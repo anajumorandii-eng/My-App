@@ -8,7 +8,7 @@ import { clone } from 'three/examples/jsm/utils/SkeletonUtils.js';
  * bolas e canos. O roteiro diz em `orgaos` quais precisa, e a cena só abre com
  * eles prontos.
  */
-export type NomeDoOrgao = 'coracao' | 'coracao-aberto' | 'pulmoes' | 'torax' | 'diafragma' | 'alveolos' | 'cerebro' | 'abdome' | 'estomago' | 'rim-aberto' | 'rins';
+export type NomeDoOrgao = 'coracao' | 'coracao-aberto' | 'pulmoes' | 'torax' | 'diafragma' | 'alveolos' | 'cerebro' | 'abdome' | 'estomago' | 'rim-aberto' | 'rins' | 'corpusculo' | 'peixe' | 'capivara' | 'galinha';
 /** Título, autoria e endereço no Sketchfab. A licença exige o crédito visível onde o modelo aparece. */
 export const CREDITO_DO_ORGAO: Record<NomeDoOrgao, readonly [string, string, string]> = {
   coracao: ['Realistic Human Heart', 'neshallads', '3f8072336ce94d18b3d0d055a1ece089'],
@@ -22,6 +22,10 @@ export const CREDITO_DO_ORGAO: Record<NomeDoOrgao, readonly [string, string, str
   estomago: ['Stomach', 'SAIKIRAN PANDHINA', '29b78b9373c943a8bb6c5c2cf4592967'],
   'rim-aberto': ['Kidney', 'cgmac', '686992c2a7fb456eaa8997b0366f4062'],
   rins: ['Human Kidney', 'neshallads', 'e1476ceb1e3b4412af5418eee9c5ed08'],
+  corpusculo: ['The Nephron: Renal Corpuscle and PCT', 'iqcenter', 'da6df55ddab040ff993742de56f6892f'],
+  peixe: ['Goldfish/ crucian carp', 'Usagijin', 'd68d50e2a5e54ec8ac8634ada064417d'],
+  capivara: ['Capybara', 'artoire', '56845a31b9ec41f6b4124b9a7ecb64b8'],
+  galinha: ['Black Australorp Hen', 'Evan Beasley-Muller', 'f1e9d1004440424383b3fe86843fc284'],
 };
 export interface Orgao { cena: THREE.Object3D; poses: readonly THREE.AnimationClip[] }
 const prontos = new Map<string, Orgao>();

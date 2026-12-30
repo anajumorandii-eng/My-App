@@ -30,3 +30,11 @@ reduzidas (`scripts/reduzir-malha-visual.mjs`).
   (https://sketchfab.com/3d-models/kidney-686992c2a7fb456eaa8997b0366f4062).
 - `rins.glb`: "Human Kidney", de neshallads
   (https://sketchfab.com/3d-models/human-kidney-e1476ceb1e3b4412af5418eee9c5ed08).
+- `corpusculo.glb` *: "The Nephron: Renal Corpuscle and PCT", de iqcenter
+  (https://sketchfab.com/3d-models/the-nephron-renal-corpuscle-and-pct-da6df55ddab040ff993742de56f6892f).
+- `peixe.glb`: "Goldfish/ crucian carp", de Usagijin
+  (https://sketchfab.com/3d-models/goldfish-crucian-carp-d68d50e2a5e54ec8ac8634ada064417d).
+- `capivara.glb` *: "Capybara", de artoire
+  (https://sketchfab.com/3d-models/capybara-56845a31b9ec41f6b4124b9a7ecb64b8).
+- `galinha.glb` *: "Black Australorp Hen", de Evan Beasley-Muller
+  (https://sketchfab.com/3d-models/black-australorp-hen-f1e9d1004440424383b3fe86843fc284).

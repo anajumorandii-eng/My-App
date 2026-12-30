@@ -45,9 +45,9 @@ def atributo(a, tipo, comp, alvo=34962, **mais):
     acc.append({'bufferView': poe(a.tobytes(), alvo), 'componentType': comp, 'count': len(a), 'type': tipo, **mais}); return len(acc) - 1
 
 
-def imagem(tex, tamanho, q):
+def imagem(tex, tamanho, q, modo='RGB'):
     v = j['bufferViews'][j['images'][j['textures'][tex]['source']]['bufferView']]; o = v.get('byteOffset', 0)
-    im = Image.open(io.BytesIO(dados[o:o + v['byteLength']])).convert('RGB'); im.thumbnail((tamanho, tamanho), Image.LANCZOS)
+    im = Image.open(io.BytesIO(dados[o:o + v['byteLength']])).convert(modo); im.thumbnail((tamanho, tamanho), Image.LANCZOS)
     s = io.BytesIO(); im.save(s, 'WEBP', quality=q, method=6); imagens.append({'mimeType': 'image/webp', 'bufferView': poe(s.getvalue())})
     texturas.append({'extensions': {'EXT_texture_webp': {'source': len(imagens) - 1}}, 'sampler': 0}); return {'index': len(texturas) - 1}
 
@@ -55,7 +55,8 @@ def imagem(tex, tamanho, q):
 imagens, texturas, malhas, materiais, vertices, faces = [], [], [], [], 0, 0
 for m in j.get('materials', []):
     esp = m.get('extensions', {}).get('KHR_materials_pbrSpecularGlossiness', {}); cor = m.get('pbrMetallicRoughness', {}).get('baseColorTexture') or esp.get('diffuseTexture'); novo = {'name': m.get('name', ''), 'pbrMetallicRoughness': {'metallicFactor': 0, 'roughnessFactor': .5}}
-    if cor: novo['pbrMetallicRoughness']['baseColorTexture'] = imagem(cor['index'], lado, 86)
+    # Pelo e nadadeira são folhas recortadas pela transparência: sem ela viram retalhos opacos.
+    if cor: novo['pbrMetallicRoughness']['baseColorTexture'] = imagem(cor['index'], lado, 86, 'RGB' if m.get('alphaMode', 'OPAQUE') == 'OPAQUE' else 'RGBA')
     if m.get('normalTexture'): novo['normalTexture'] = imagem(m['normalTexture']['index'], lado, 90)
     materiais.append(novo)
 for m in j['meshes']:
