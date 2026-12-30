@@ -294,3 +294,15 @@ reduzidas (`scripts/reduzir-malha-visual.mjs`).
   (https://sketchfab.com/3d-models/cc0-japanese-spiky-sea-cucumber-6f011a5c78cf4a1296d537156bd2769b).
 - `bolacha-do-mar.glb` *: "Keyhole Arrowhead Sand Dollar", de RISD Nature Lab
   (https://sketchfab.com/3d-models/keyhole-arrowhead-sand-dollar-45f6acb2ce0d477d8547dd20353b4fe7).
+- `tubarao-azul.glb` *: "CC0 ヨシキリザメ 🦈 ♀ Blue Shark, Prionace glauca", de ffish.asia / floraZia.com
+  (https://sketchfab.com/3d-models/cc0-blue-shark-prionace-glauca-f2af470413744d109c5e1d6fad8fe992).
+- `raia.glb` *: "CC0 シビレエイ 🦈 ♂ Japanese Sleeper Ray, N. japonica", de ffish.asia / floraZia.com
+  (https://sketchfab.com/3d-models/cc0-japanese-sleeper-ray-n-japonica-31f1dfb42d7840afb2d896219ea4a593).
+- `pargo.glb` *: "CC0 マダイ 🐟 Red Seabream, Pagrus major", de ffish.asia / floraZia.com
+  (https://sketchfab.com/3d-models/cc0-red-seabream-pagrus-major-7b27c8bfd19449eb83d35b497f02bf2d).
+- `carpa.glb` *: "CC0 コイ 🐟 Carp, Cyprinus carpio", de ffish.asia / floraZia.com
+  (https://sketchfab.com/3d-models/cc0-carp-cyprinus-carpio-6b404d20bab34fa99fba848060c42ca7).
+- `esqueleto-peixe.glb` *: "Sea Bass Skeleton", de Chenchanchong
+  (https://sketchfab.com/3d-models/sea-bass-skeleton-46184dc2ccc244138948a69d8c73a2a2).
+- `planorbideo.glb` *: "Biomphalaria alexandrina (Ehrenberg, 1831)", de NHM_Imaging
+  (https://sketchfab.com/3d-models/biomphalaria-alexandrina-ehrenberg-1831-cd5c60b1ea114b629d58cefd64cf43f1).

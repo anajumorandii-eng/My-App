@@ -2,6 +2,7 @@ import * as THREE from 'three';
 import { mergeGeometries } from 'three/examples/jsm/utils/BufferGeometryUtils.js';
 import { v3, type Peca, type Vivo } from './vivo';
 import { bola } from './pecasCelula';
+import { criatura } from './pecasGenetica';
 import type { OpcoesDoTecido } from './tecido';
 
 const { sin, cos, PI, max } = Math, CIMA = v3(0, 1, 0);
@@ -61,10 +62,9 @@ export function escolex(v: Vivo, r: number, p: Peca) {
   return g;
 }
 
-/** Concha de planorbídeo: espiral num plano só, e o corpo do caramujo por baixo. */
+/** Caramujo da esquistossomose: concha escaneada de Biomphalaria e o corpo por baixo. */
 export function planorbideo(v: Vivo, r: number, p: Peca) {
-  const g = v.grupoVazio(p), voltas = 4.2, pontos = Array.from({ length: 120 }, (_, i) => { const u = i / 119, a = u * voltas * PI * 2, R = r * .66 * Math.exp((u - 1) * 2.3); return v3(cos(a) * R, sin(a) * R, .02 * r * sin(a)); }), raioT = (u: number) => r * .32 * Math.exp((u - 1) * 2.3) + .002;
-  v.malha(corpoMole(pontos, raioT, raioT, 520, 28), { cor: '#a8703a', mancha: '#5a3418', manchas: .6, relevo: .2, grao: 5, contorno: .8, borda: '#ffe0b0', lustro: 1, pinta: 'cor *= .78 + .3 * smoothstep(-.4, .6, sin(vUv.x * 420.));' }, { em: [0, r * .62, 0], pai: g });
+  const g = v.grupoVazio(p); g.add(criatura(v, 'planorbideo', r * 2.5, { em: [0, r * .5, 0] }, { cor: '#a8703a', mancha: '#5a3418', manchas: .6, relevo: .2, grao: 5, contorno: .6, borda: '#ffe0b0', lustro: .9 }));
   const PE: OpcoesDoTecido = { cor: '#4a3a34', mancha: '#8a6a58', manchas: .5, relevo: .3, grao: 6, contorno: .7, borda: '#e8d0c0', lustro: .8 }; v.malha(bola(1, 40), { ...PE, forma: `vec3 forma(vec3 p) { return p * vec3(${(r * .85).toFixed(3)}, ${(r * .14).toFixed(3)} * (1.2 + p.x), ${(r * .26).toFixed(3)}); }` }, { em: [r * .3, -r * .34, 0], pai: g }); v.malha(bola(r * .22, 26), PE, { em: [r * .98, -r * .14, 0], escala: [1.2, .9, .9], pai: g });
   for (const s of [-1, 1]) v.malha(corpoMole([v3(r * 1.05, -r * .05, s * r * .1), v3(r * 1.25, r * .2, s * r * .2), v3(r * 1.5, r * .34, s * r * .32)], u => r * .035 * (1 - u * .8), u => r * .035 * (1 - u * .8), 40, 10), PE, { pai: g });
   return g;

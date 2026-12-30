@@ -75,7 +75,7 @@ const descalco: Lugar = v => {
 };
 
 export const vermesParasitas: Mergulho = {
-  id: 'summary-biologia-arquitetura-corporal-dos-animais-e-o-filo-dos-platelmintos-e-dos-nematodeos', materia: 'biologia', nome: 'Por dentro dos vermes', orgaos: ['perna', 'pedra-musgo', 'porco', 'carne', 'toco'],
+  id: 'summary-biologia-arquitetura-corporal-dos-animais-e-o-filo-dos-platelmintos-e-dos-nematodeos', materia: 'biologia', nome: 'Por dentro dos vermes', orgaos: ['planorbideo', 'perna', 'pedra-musgo', 'porco', 'carne', 'toco'],
   atos: [
     { trilho: 'Planos de corpo', quando: 'No embrião', onde: 'Três animais em corte', titulo: ['Tem ou não tem', 'espaço por dentro?'], tom: 'nucleo', lugar: planos, dura: 14,
       texto: 'Azul é o que veio da ectoderme; vermelho, da mesoderme; amarelo, da endoderme. No platelminto, o vermelho preenche tudo: acelomado. No nematódeo há cavidade, mas a mesoderme só forra o lado de fora: pseudocelomado. No celomado, ela forra os dois lados e segura o intestino.',
