@@ -214,3 +214,13 @@ reduzidas (`scripts/reduzir-malha-visual.mjs`).
   (https://sketchfab.com/3d-models/cc0-yokozuna-assassin-bug-a-dohrni-7e3d97733da045ae8633906d99aae99c).
 - `mosquito.glb` *: "Aedes aegypti - Adult female - CT Scan", de etainproject
   (https://sketchfab.com/3d-models/aedes-aegypti-adult-female-ct-scan-23e2e8fc30ea43599dd1711f541394bf).
+- `esponja.glb` *: "#9: Aplysina fistularis", de Lauren Olinger
+  (https://sketchfab.com/3d-models/9-aplysina-fistularis-e927c82f433b42f08d12f7e72d1c8e85).
+- `agua-viva-juba.glb` *: "Jellyfish_001", de n-
+  (https://sketchfab.com/3d-models/jellyfish-001-d89af687535340609df38ef3325b285a).
+- `agua-viva-lua.glb` *: "Moon jellyfish", de wiwei
+  (https://sketchfab.com/3d-models/moon-jellyfish-5d16a811845e451ea6fc19a4e84a1159).
+- `coral-galho.glb` *: "Staghorn coral", de RISD Nature Lab
+  (https://sketchfab.com/3d-models/staghorn-coral-8c14ba2dddcb48cb9650e84fb60260e5).
+- `coral-cerebro.glb` *: "Photorealistic Brain Coral", de Patric Lengacher
+  (https://sketchfab.com/3d-models/photorealistic-brain-coral-b474815522af41cdb609899d6e520fac).

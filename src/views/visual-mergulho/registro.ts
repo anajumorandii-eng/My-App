@@ -61,6 +61,7 @@ export const MERGULHOS: Record<string, Cena> = {
   'summary-biologia-biomas-brasileiros': cena(() => import('./roteiros/biomasBrasileiros').then(m => m.biomasBrasileiros)),
   'summary-biologia-classificacao-biologica-nomenclatura-cientifica-e-nocoes-de-sistematica-filogenetica': cena(() => import('./roteiros/classificacaoBiologica').then(m => m.classificacaoBiologica)),
   'summary-biologia-protozoarios-e-protozooses': cena(() => import('./roteiros/protozoarios').then(m => m.protozoarios)),
+  'summary-biologia-poriferos-e-cnidarios': cena(() => import('./roteiros/poriferosECnidarios').then(m => m.poriferosECnidarios)),
   'summary-biologia-virus': cena(() => import('./roteiros/virus').then(m => m.virusEm3D)),
   'summary-biologia-origem-da-vida-e-as-primeiras-celulas': cena(() => import('./roteiros/origemDaVida').then(m => m.origemDaVida)),
 };
