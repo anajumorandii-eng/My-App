@@ -70,6 +70,7 @@ export const MERGULHOS: Record<string, Cena> = {
   'summary-biologia-equinodermos': cena(() => import('./roteiros/equinodermos').then(m => m.equinodermos)),
   'summary-biologia-introducao-aos-cordados-e-os-peixes': cena(() => import('./roteiros/peixes').then(m => m.peixes)),
   'summary-biologia-cordados-tetrapodes': cena(() => import('./roteiros/tetrapodes').then(m => m.tetrapodes)),
+  'summary-biologia-fungos': cena(() => import('./roteiros/fungos').then(m => m.fungos)),
   'summary-biologia-virus': cena(() => import('./roteiros/virus').then(m => m.virusEm3D)),
   'summary-biologia-origem-da-vida-e-as-primeiras-celulas': cena(() => import('./roteiros/origemDaVida').then(m => m.origemDaVida)),
 };

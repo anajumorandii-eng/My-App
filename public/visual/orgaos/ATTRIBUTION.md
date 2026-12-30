@@ -320,3 +320,15 @@ reduzidas (`scripts/reduzir-malha-visual.mjs`).
   (https://sketchfab.com/3d-models/kangaroo-580f30f0910948d8bd757109379f52d6).
 - `tiranossauro.glb` *: "Tyrannosaurus Rex skeleton", de Rigsters
   (https://sketchfab.com/3d-models/tyrannosaurus-rex-skeleton-77e21c4e5d65468bbe11780ae0557b95).
+- `amanita.glb` *: "Musmirė  - Amanita muscaria", de Mantas Talmantas
+  (https://sketchfab.com/3d-models/musmire-amanita-muscaria-8b804eac1165473fbf80a57caf82b8cb).
+- `cantarelos.glb` *: "Xixahori familia Aralaren", de yelizegi - PUNTTULANBRO
+  (https://sketchfab.com/3d-models/xixahori-familia-aralaren-073647d84dac4b46a328a77567c24dcd).
+- `liquen.glb` *: "CC0 クロミキゴケ 🍄 Foam Lichen, Stereocaulon nigrum", de ffish.asia / floraZia.com
+  (https://sketchfab.com/3d-models/cc0-foam-lichen-stereocaulon-nigrum-c63978d64a0c49adb7a90a80cc14bd7a).
+- `tronco-shiitake.glb` *: "CC0 シイタケ 🍄 クヌギ原木栽培, Shiitake Mushroom", de ffish.asia / floraZia.com
+  (https://sketchfab.com/3d-models/cc0-shiitake-mushroom-6731c369f1f34f39bc399a46cd01420d).
+- `tronco-podre.glb` *: "Rotten tree trunk with moss, fungi and ground", de ZiemniaQ
+  (https://sketchfab.com/3d-models/rotten-tree-trunk-with-moss-fungi-and-ground-d4f11fc30fb54f5bbadc8bf6cd7b8740).
+- `pao-fatiado.glb` *: "Sourdough bread- sliced", de vmastilovic
+  (https://sketchfab.com/3d-models/sourdough-bread-sliced-0d2d4b879e8d40fa9aadb483f2abef1b).
