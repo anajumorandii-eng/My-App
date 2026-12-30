@@ -71,7 +71,7 @@ export const formulas: Mergulho = {
       gancho: 'E se só derem a queima?', planos: plano, retrato: .7,
       rotulos: [{ t: 'Carbonos', em: 'c', d: 4, nota: '1 × 6 = 6 carbonos na molécula inteira de glicose.' }, { t: 'Oxigênios', em: 'o', d: 4, nota: '1 × 6 = 6 oxigênios. Os hidrogênios são 12.' }] },
     { trilho: 'Combustão', quando: 'Ao queimar 3,0 g', onde: 'Do tubo aos frascos', titulo: ['A queima', 'entrega a fórmula.'], tom: 'citosol', lugar: combustao, dura: 13,
-      texto: 'Um frasco retém a água, 1,8 g, e o outro o CO₂, 4,4 g. São 0,2 mol de H e 0,1 de C, ou 1,4 g. O oxigênio sai por diferença: 1,6 g, 0,1 mol. A proporção se repete: CH₂O.',
+      texto: 'Um frasco retém a água, 1,8 g, e o outro retém o CO₂, 4,4 g. São 0,2 mol de H e 0,1 de C, ou 1,4 g. O oxigênio sai por diferença: 1,6 g, 0,1 mol. A proporção se repete: CH₂O.',
       gancho: '', planos: plano, retrato: .7,
       rotulos: [{ t: 'Amostra', em: 'am', d: 4, nota: 'Só com C, H e O, queimada em excesso de O₂.' }, { t: 'Retém a água', em: 'agua', d: 4, nota: 'Cada H₂O traz dois H: não esqueça de dobrar.' }, { t: 'Retém o CO₂', em: 'co2', d: 4, nota: 'Cada CO₂ traz um carbono da amostra. Um para um.' }] },
   ],
