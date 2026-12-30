@@ -93,6 +93,12 @@ export const MERGULHOS: Record<string, Cena> = {
   'summary-quimica-calculos-estequiometricos': cena(() => import('./roteiros/estequiometria').then(m => m.estequiometria)),
   'summary-quimica-determinacao-de-formulas-quimicas': cena(() => import('./roteiros/formulas').then(m => m.formulas)),
   'summary-quimica-transformacoes-fisicas-e-quimicas-e-balanceamento-de-equacoes': cena(() => import('./roteiros/transformacoes').then(m => m.transformacoes)),
+  'summary-quimica-dispersoes': cena(() => import('./roteiros/dispersoes').then(m => m.dispersoes)),
+  'summary-quimica-efeitos-coligativos': cena(() => import('./roteiros/efeitosColigativos').then(m => m.efeitosColigativos)),
+  'summary-quimica-separacao-de-misturas': cena(() => import('./roteiros/separacao').then(m => m.separacao)),
+  'summary-quimica-o-estado-gasoso': cena(() => import('./roteiros/estadoGasoso').then(m => m.estadoGasoso)),
+  'summary-quimica-estudo-dos-gases-ii': cena(() => import('./roteiros/gasesII').then(m => m.gasesII)),
+  'summary-quimica-radioatividade-o-estudo-das-radiacoes': cena(() => import('./roteiros/radioatividade').then(m => m.radioatividade)),
   'summary-biologia-virus': cena(() => import('./roteiros/virus').then(m => m.virusEm3D)),
   'summary-biologia-origem-da-vida-e-as-primeiras-celulas': cena(() => import('./roteiros/origemDaVida').then(m => m.origemDaVida)),
 };
