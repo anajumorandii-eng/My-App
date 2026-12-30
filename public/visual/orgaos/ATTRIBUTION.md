@@ -58,3 +58,7 @@ reduzidas (`scripts/reduzir-malha-visual.mjs`).
   (https://sketchfab.com/3d-models/thyroid-b7e522c4f5dc4cea97d04a3d6773e96f).
 - `pancreas.glb` *: "Pancreas", de CAPTAAINRO
   (https://sketchfab.com/3d-models/pancreas-393c64c5d3644a5ea9a598354ce6e749).
+- `adrenal-corte.glb` *: "Kidney Cross-section", de Medulla
+  (https://sketchfab.com/3d-models/kidney-cross-section-b59cc02d4e964af7a2c1fcb0001919d8).
+- `utero.glb` *: "Female Reproductive Organs-X Section", de CVallance
+  (https://sketchfab.com/3d-models/female-reproductive-organs-x-section-6c89dc45574c40b3981e8de6310d28d4).

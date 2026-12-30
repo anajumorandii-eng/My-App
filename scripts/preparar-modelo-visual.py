@@ -66,9 +66,13 @@ for m in j['meshes']:
     for p in m['primitives']:
         A = p['attributes']; pos, nor, uv, ix = le(A['POSITION']), le(A['NORMAL']), le(A['TEXCOORD_0']).astype('f4'), le(p['indices']).ravel()
         uv = uv - np.floor(uv.min(0)) if uv.min() < 0 or uv.max() > 1 else uv; ni = np.zeros((len(nor), 4), 'i1'); ni[:, :3] = np.round(nor * 127); vertices += len(pos); faces += len(ix) // 3
-        at = {'POSITION': atributo(pos.astype('<f4'), 'VEC3', 5126, min=pos.min(0).tolist(), max=pos.max(0).tolist()), 'NORMAL': 0, 'TEXCOORD_0': 0}
+        at = {'POSITION': atributo(pos.astype('<f4'), 'VEC3', 5126, min=pos.min(0).tolist(), max=pos.max(0).tolist()), 'NORMAL': 0}
         v = atributo(ni, 'VEC3', 5120, normalized=True); views[acc[v]['bufferView']]['byteStride'] = 4; at['NORMAL'] = v
-        at['TEXCOORD_0'] = atributo(np.round(uv * 65535).astype('<u2'), 'VEC2', 5123, normalized=True) if uv.max() <= 1 else atributo(uv.astype('<f4'), 'VEC2', 5126)
+        # Quem vem pintado nos vértices não tem textura: a coordenada zerada só pesaria no arquivo.
+        if uv.any() or 'COLOR_0' not in A: at['TEXCOORD_0'] = atributo(np.round(uv * 65535).astype('<u2'), 'VEC2', 5123, normalized=True) if uv.max() <= 1 else atributo(uv.astype('<f4'), 'VEC2', 5126)
+        if 'COLOR_0' in A:
+            c = le(A['COLOR_0'])[:, :3]; c = c if c.dtype.kind == 'f' else c / np.iinfo(c.dtype).max; q = np.full((len(c), 4), 255, 'u1'); q[:, :3] = np.round(np.clip(c, 0, 1) * 255)
+            v = atributo(q, 'VEC3', 5121, normalized=True); views[acc[v]['bufferView']]['byteStride'] = 4; at['COLOR_0'] = v
         if 'JOINTS_0' in A:
             w = le(A['WEIGHTS_0']); w = np.round(w / np.maximum(w.sum(1, keepdims=True), 1e-6) * 255).astype('u1')
             at['JOINTS_0'] = atributo(le(A['JOINTS_0']).astype('u1'), 'VEC4', 5121); at['WEIGHTS_0'] = atributo(w, 'VEC4', 5121, normalized=True)

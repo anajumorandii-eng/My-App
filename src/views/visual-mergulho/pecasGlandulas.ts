@@ -3,7 +3,7 @@ import { bola } from './pecasCelula';
 import { nuvem, passeio, soltos } from './pecasMembrana';
 import { discoBiconcavo, espalhar, HEMACIA, apontar } from './pecasSangue';
 import { malhasDoOrgao } from './orgaos';
-import { suave, trecho, unis, v3, type Peca, type Vivo } from './vivo';
+import { mistura, suave, trecho, unis, v3, type Peca, type Vivo } from './vivo';
 
 /** Fica só com os triângulos cujo primeiro vértice passa na conta: separa uma glândula da outra. */
 export function separar(g: THREE.BufferGeometry, fica: (p: THREE.Vector3) => boolean) {
@@ -66,4 +66,35 @@ export function viagem(v: Vivo, g: THREE.BufferGeometry, cor: string, n: number,
     if (u < .22) p.copy(x.de).lerp(a, suave(u / .22)); else { o.curva.getPoint(o.entra + (o.sai - o.entra) * Math.min(1, (u - .22) / .5), p).add(x.j); if (u > .72) { b.copy(o.para(i)); p.lerp(b, trecho(u, .72, .88)); if (u > .86) chega?.(i); } }
     p.add(passeio(i, t, u > .88 ? .01 : .07)); return i / n < forca ? suave(u * 14) * suave((1 - u) * 16) : 0;
   });
+}
+
+/** Rim em corte com a adrenal aberta em cima. O corte da glândula já mostra as duas partes: o miolo é a medula, a faixa em volta é o córtex. O centro dela vai para `centro`. */
+export function adrenais(v: Vivo, D: number, centro: THREE.Vector3, gira: [number, number, number] = [.05, .18, .42]) {
+  const encolhe = { value: 0 }, cortex = { value: 0 }, medula = { value: 0 }, partes = malhasDoOrgao('adrenal-corte', D), cx = new THREE.Box3(); partes.forEach(({ g }) => { g.computeBoundingBox(); cx.union(g.boundingBox!); });
+  // Medidas tomadas no próprio modelo, com a altura toda valendo 2.
+  const k = cx.getSize(v3()).y / 2, no = (x: number, y: number) => v3(x * k, y * k, 0), A = no(.3, .915), B = no(.425, .72), meio = no(.38, .83), base = no(.27, .78), R = .068 * k, vec = (p: THREE.Vector3) => `vec3(${p.toArray().map(x => x.toFixed(3)).join(', ')})`;
+  const giro = new THREE.Euler(...gira), g0 = v.grupoVazio({ em: centro.clone().sub(meio.clone().applyEuler(giro)).toArray(), gira }), uniforms = { encolhe, cortex, medula };
+  const forma = `uniform float encolhe; vec3 forma(vec3 p) { return ${vec(base)} + (p - ${vec(base)}) * (1. - encolhe * .45); }`, tintas = { rim: ['#ffd9cc', .5], vasos: ['#ffe0dc', .6] } as Record<string, [string, number]>;
+  for (const { g, m } of partes) {
+    if (m.name !== 'adrenal') { v.malha(g, { cor: tintas[m.name][0], luz: .24, relevo: .05, grao: .9, contorno: tintas[m.name][1], borda: '#ffb8a0', lustro: .6, pintado: true, lado: THREE.DoubleSide }, { pai: g0 }); continue; }
+    v.malha(g, { cor: '#ffe6bc', luz: .1, relevo: .08, grao: .9, contorno: .7, borda: '#ffeec0', lustro: .6, pintado: true, lado: THREE.DoubleSide, uniforms, forma, cabeca: 'uniform float cortex, medula;', pinta: `vec2 ab = ${vec(B)}.xy - ${vec(A)}.xy, ap = vP.xy - ${vec(A)}.xy; float ds = length(ap - ab * clamp(dot(ap, ab) / dot(ab, ab), 0., 1.)) / ${R.toFixed(3)}, dentro = 1. - smoothstep(.75, 1.15, ds);
+      cor = mix(cor, cor * vec3(.86, .15, .34), dentro * .9); cor = mix(cor, cor * vec3(1.12, .86, .5), (1. - dentro) * .6); aceso += dentro * medula * .5 + (1. - dentro) * cortex * (.12 + .3 * pow(.5 + .5 * sin(ds * 3. - tempo * 1.8), 4.));` }, { pai: g0 });
+  }
+  /** Ponto de partida de uma molécula: no miolo ou na faixa de fora. */
+  const tira = (dentro: boolean) => { const u = v.sorte(), a = v.sorte() * Math.PI * 2, r = R * (dentro ? v.sorte() * .7 : v.entre(1.2, 1.75)); return A.clone().lerp(B, u).add(v3(Math.cos(a) * r, Math.sin(a) * r, .06 * k)).applyEuler(giro).add(g0.position); };
+  return Object.assign(g0, { encolhe, cortex, medula, tira });
+}
+
+export const UTERO = 26, noUtero = (x: number, y: number, z = 0) => v3(x, y, z).multiplyScalar(UTERO);
+/** Útero em corte, com o endométrio que engrossa e descama. A beirada da cavidade foi medida no modelo: o corte é inclinado, e a parte de cima fica mais perto de quem olha. */
+export function utero(v: Vivo, p: Peca) {
+  const g0 = v.grupoVazio(p), grosso = { value: .3 }; for (const { g, m } of malhasDoOrgao('utero', UTERO)) v.malha(g, { cor: '#fff0ea', relevo: .04, grao: 1.6, contorno: .45, borda: '#ffd8cc', lustro: .5, mapa: m.map, mapaRelevo: m.normalMap, lado: THREE.DoubleSide }, { pai: g0 });
+  const lados = [-1, 1].flatMap(s => [
+    new THREE.CatmullRomCurve3([noUtero(s * .115, .184, .098), noUtero(s * .08, .18, .098), noUtero(s * .054, .17, .085), noUtero(s * .043, .155, .055), noUtero(s * .034, .135, .01), noUtero(s * .024, .112, -.03)]),
+    new THREE.CatmullRomCurve3([noUtero(s * .13, .208, .12), noUtero(s * .1, .194, .13), noUtero(s * .05, .186, .135), noUtero(0, .184, .135)])]), n = 620, q = v3();
+  const vilo = new THREE.SphereGeometry(1, 12, 10); vilo.scale(.62, 1, .62);
+  v.muitas(vilo, { cor: '#c93a44', mancha: '#8a1626', manchas: .5, relevo: .16, grao: 1.8, contorno: .8, borda: '#ffb0a8', lustro: .65, uniforms: { grosso }, mundo: 'uniform float grosso; vec3 mundo(vec3 w, vec3 c) { return c + (w - c) * grosso; }' }, n, (i, o) => {
+    const k = i % 5, u = v.sorte(), j = .16; if (k === 4) { const y = v.entre(.115, .182); q.copy(noUtero(v.entre(-1, 1) * (.004 + (y - .11) * .5), y, -.05)); } else lados[k].getPoint(u, q);
+    o.position.copy(q).add(v3(v.entre(-j, j), v.entre(-j, j), k === 4 ? v.entre(-.3, .3) : v.entre(-1.1, .15))); o.rotation.set(v.entre(-.5, .5), 0, k === 4 ? v.entre(-1, 1) : k % 2 ? v.entre(-.3, .3) : (k ? 1 : -1) * mistura(.2, 1.2, u) + v.entre(-.3, .3)); o.scale.setScalar(v.entre(.2, .38)); }, { pai: g0 });
+  return Object.assign(g0, { grosso });
 }

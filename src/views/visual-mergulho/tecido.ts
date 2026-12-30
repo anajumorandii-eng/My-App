@@ -75,6 +75,8 @@ export interface OpcoesDoTecido {
   /** Morfologia: o atributo `posB`/`norB` recebe `vira` de 0 a 1. */
   morfa?: boolean;
   soma?: boolean;
+  /** Escultura pintada nos vértices, sem textura: a cor vem do atributo `color` do modelo. */
+  pintado?: boolean;
   /** Pintura e relevo de um modelo pronto (`orgaos.ts`): a pele vem dele, a luz e a névoa continuam sendo do lugar. */
   mapa?: THREE.Texture | null; mapaRelevo?: THREE.Texture | null;
 }
@@ -93,7 +95,7 @@ export function tecido(ar: Ar, o: OpcoesDoTecido): THREE.ShaderMaterial {
   const choque = Object.keys(o.uniforms ?? {}).find(n => RESERVADOS.has(n)); if (choque) throw new Error(`O nome "${choque}" já é do material; use outro no uniform.`);
   const deforma = Boolean(o.forma) || (o.mole ?? 0) > 0;
   const m = new THREE.ShaderMaterial({
-    uniforms, transparent: vidro || Boolean(o.soma), depthWrite: o.denso ?? (!vidro && !o.soma), side: o.lado ?? THREE.FrontSide, blending: o.soma ? THREE.AdditiveBlending : THREE.NormalBlending,
+    uniforms, vertexColors: o.pintado ?? false, transparent: vidro || Boolean(o.soma), depthWrite: o.denso ?? (!vidro && !o.soma), side: o.lado ?? THREE.FrontSide, blending: o.soma ? THREE.AdditiveBlending : THREE.NormalBlending,
     vertexShader: /* glsl */`
       ${GLSL_DO_AR}
       uniform float mole, onda, vira; varying vec3 vN, vM, vP, vG, vCor; varying vec2 vUv;
@@ -103,7 +105,7 @@ export function tecido(ar: Ar, o: OpcoesDoTecido): THREE.ShaderMaterial {
       vec3 vivo(vec3 p, vec3 n, vec3 semente) { ${(o.mole ?? 0) > 0 ? 'float w = textureLod(ruido, p * onda + semente + tempo * .021, 0.).r - .5; p += n * w * mole;' : ''} return forma(p); }
       #include <skinning_pars_vertex>
       void main() {
-        vec3 p = position, n = normal; vUv = uv; vCor = vec3(1.);
+        vec3 p = position, n = normal; vUv = uv; vCor = ${o.pintado ? 'color' : 'vec3(1.)'};
         #ifdef USE_SKINNING
           mat4 junta = bindMatrixInverse * (skinWeight.x * getBoneMatrix(skinIndex.x) + skinWeight.y * getBoneMatrix(skinIndex.y) + skinWeight.z * getBoneMatrix(skinIndex.z) + skinWeight.w * getBoneMatrix(skinIndex.w)) * bindMatrix;
           p = (junta * vec4(p, 1.)).xyz; n = normalize(mat3(junta) * n);
