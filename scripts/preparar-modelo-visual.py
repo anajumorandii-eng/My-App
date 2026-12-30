@@ -53,7 +53,10 @@ def imagem(tex, tamanho, q, modo='RGB'):
 
 
 imagens, texturas, malhas, materiais, vertices, faces = [], [], [], [], 0, 0
-for m in j.get('materials', []):
+usados = {p.get('material', 0) for m in j['meshes'] for p in m['primitives']}
+for i, m in enumerate(j.get('materials', [])):
+    # Peça deixada de fora na redução continua na lista, para não mudar o número das outras, mas sem a textura.
+    if i not in usados: materiais.append({'name': m.get('name', '')}); continue
     esp = m.get('extensions', {}).get('KHR_materials_pbrSpecularGlossiness', {}); cor = m.get('pbrMetallicRoughness', {}).get('baseColorTexture') or esp.get('diffuseTexture'); novo = {'name': m.get('name', ''), 'pbrMetallicRoughness': {'metallicFactor': 0, 'roughnessFactor': .5}}
     # Pelo e nadadeira são folhas recortadas pela transparência: sem ela viram retalhos opacos.
     if cor: novo['pbrMetallicRoughness']['baseColorTexture'] = imagem(cor['index'], lado, 86, 'RGB' if m.get('alphaMode', 'OPAQUE') == 'OPAQUE' else 'RGBA')

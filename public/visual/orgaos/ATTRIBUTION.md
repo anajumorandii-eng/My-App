@@ -120,3 +120,75 @@ reduzidas (`scripts/reduzir-malha-visual.mjs`).
   (https://sketchfab.com/3d-models/flavoparmelia-caperata-lichen-scan-67d27b7f85eb4d42817175d1a9dd7e9c).
 - `montanha.glb` *: "Snowy Mountain V1", de JayT3D
   (https://sketchfab.com/3d-models/snowy-mountain-v1-cf9d16b2889a4efcae4960ba3ba9ec9c).
+- `arvore.glb` *: "Realistic HD Northern red oak (1/138)", de PlantCatalog
+  (https://sketchfab.com/3d-models/realistic-hd-northern-red-oak-1138-27273f13d90a45e5b88365d12aa8934f).
+- `muda.glb` *: "Realistic HD Northern red oak seedlings (7/12)", de PlantCatalog
+  (https://sketchfab.com/3d-models/realistic-hd-northern-red-oak-seedlings-712-ed3a12b9bdfd44e8a498801f5beb9704).
+- `arbusto.glb` *: "Realistic HD Common fig tree (27/30)", de PlantCatalog
+  (https://sketchfab.com/3d-models/realistic-hd-common-fig-tree-2730-a7f5dbc225bf46859cfb20adb052ae7f).
+- `samambaia.glb` *: "Realistic HD Male fern (10/50)", de PlantCatalog
+  (https://sketchfab.com/3d-models/realistic-hd-male-fern-1050-5b2ca5a034be4a0cac63fa4e213e9589).
+- `butia.glb` *: "Realistic HD Jelly palm (10/15)", de PlantCatalog
+  (https://sketchfab.com/3d-models/realistic-hd-jelly-palm-1015-20d1ff43f17647f1885c26964d171d0a).
+- `arvore-seca.glb` *: "Realistic HD Northern red oak (126/138)", de PlantCatalog
+  (https://sketchfab.com/3d-models/realistic-hd-northern-red-oak-126138-43f238c3c4c74a23a172920c8adaba94).
+- `cacto.glb` *: "Realistic HD Candelabra tree (1/40)", de PlantCatalog
+  (https://sketchfab.com/3d-models/realistic-hd-candelabra-tree-140-0ecb4a905ebb438fa989edae8de9c5dc).
+- `palma.glb` *: "Realistic HD Barbary fig (8/54)", de PlantCatalog
+  (https://sketchfab.com/3d-models/realistic-hd-barbary-fig-854-e50ee2d6280a4e738a69a62dc4f262f4).
+- `folhas-secas.glb` *: "Realistic HD Red oak leaf litter (13/36)", de PlantCatalog
+  (https://sketchfab.com/3d-models/realistic-hd-red-oak-leaf-litter-1336-09adf72b55df4a3ca32de73d456e6091).
+- `toco.glb` *: "Realistic HD Colorado Blue spruce (43/43)", de PlantCatalog
+  (https://sketchfab.com/3d-models/realistic-hd-colorado-blue-spruce-4343-5a875389428a43d38a051c5acba156c0).
+- `vaca.glb` *: "Cow frame test", de Nyilonelycompany
+  (https://sketchfab.com/3d-models/cow-frame-test-c5782e43dcf442718a25b49bed00f582).
+- `garca.glb` *: "Grey Heron – Standing Rigged Bird", de Pigcraft
+  (https://sketchfab.com/3d-models/grey-heron-standing-rigged-bird-0b1f566f0caf4522ad3c87fa5bbb275e).
+- `aguia.glb` *: "African Fish-eagle", de The Watt Institution
+  (https://sketchfab.com/3d-models/african-fish-eagle-1042f70899c043df86cccb19b6260e04).
+- `pedra-musgo.glb` *: "Mossy wet stone 1", de 3dhdscan
+  (https://sketchfab.com/3d-models/mossy-wet-stone-1-2a8274b2560c4c679891ff6db496877e).
+- `capim-seco.glb`: "Dry grass", de Pixel-bit
+  (https://sketchfab.com/3d-models/dry-grass-d1484537470441b999d37077aeb9b47a).
+- `chamines.glb` *: "Industrial Smoke Stacks", de FrodoUndead
+  (https://sketchfab.com/3d-models/industrial-smoke-stacks-ffaf6bfbd8b84eb985dee2a35ba79440).
+- `coral.glb` *: "Rainbow Haven Reef - coral", de Brian Trepanier
+  (https://sketchfab.com/3d-models/rainbow-haven-reef-coral-5b55156920cf4a5dbb8af86a18279d22).
+- `galpao.glb` *: "Old Industrial Storage Building", de Оrрндп ЯТG
+  (https://sketchfab.com/3d-models/old-industrial-storage-building-e1eb47d707ef4b559533b0c3df64bfd3).
+- `milho.glb` *: "corn_plant", de boyceojinta
+  (https://sketchfab.com/3d-models/corn-plant-773c4a1bd7fc44049b59c177aa162566).
+- `tremoco.glb`: "Realistic HD Large-leaved lupine (13/18)", de PlantCatalog
+  (https://sketchfab.com/3d-models/realistic-hd-large-leaved-lupine-1318-7db21dd207144f73889c5baa6f0e388f).
+- `carro.glb`: "Old Car - VAZ 2107", de Arkady Gribachev
+  (https://sketchfab.com/3d-models/old-car-vaz-2107-91270dab9d1a47c7ba7ffaaf8c8b0beb).
+- `ninfeia.glb` *: "Water Lily (Nymphaea Odorata)", de Valery.Li
+  (https://sketchfab.com/3d-models/water-lily-nymphaea-odorata-4c793ce129424a1aa8e05aef5838e269).
+- `cidade.glb` *: "City", de Mateusz Woliński
+  (https://sketchfab.com/3d-models/city-1f50f0d6ec5a493d8e91d7db1106b324).
+- `copepode.glb` *: "Plankton #3DSM4", de JuanG3D
+  (https://sketchfab.com/3d-models/plankton-3dsm4-ff5c552cf5d94454b76894b07b3f2698).
+- `atum.glb` *: "CC0 キハダ 🐟 Yellowfin Tuna, Thunnus albacares", de ffish.asia / floraZia.com
+  (https://sketchfab.com/3d-models/cc0-yellowfin-tuna-thunnus-albacares-d4eeea976932414d91fc786ce6cec547).
+- `ovo.glb` *: "S**t happens", de Loïc Norgeot
+  (https://sketchfab.com/3d-models/st-happens-9df0cb94b17a4221bd48ba9d8f225b11).
+- `geleira.glb` *: "Svalbard Ausfonna Glacier Wall", de Sircher
+  (https://sketchfab.com/3d-models/svalbard-ausfonna-glacier-wall-5e85cea18e0d453d878ce089da4b0a92).
+- `terra.glb`: "Earth | Terra - Downloadable model", de murilo.kleine
+  (https://sketchfab.com/3d-models/earth-terra-downloadable-model-30fd7e9c4e6946ddb6fcae7a97b2b0d4).
+- `barris.glb`: "Oil Drums", de Oliver Triplett
+  (https://sketchfab.com/3d-models/oil-drums-f98003d19cd247f8aa4daad50c28512a).
+- `jacare.glb` *: "Черный кайман | Black caiman", de darwinmuseum.ru
+  (https://sketchfab.com/3d-models/black-caiman-fe345a7b30a7452b976fd1f43262dbea).
+- `tatu.glb` *: "Armadillo", de RISD Nature Lab
+  (https://sketchfab.com/3d-models/armadillo-1d86c64b646048d38e8a74fc18fa7e4d).
+- `arara.glb` *: "Blue and Yellow Macaw (Ara ararauna)", de The Watt Institution
+  (https://sketchfab.com/3d-models/blue-and-yellow-macaw-ara-ararauna-027e6f37b2124bcab6a41635f6b5c699).
+- `tucano.glb` *: ""Jungle" (Day 22 of SculptJanuary2019)", de Artifizzual
+  (https://sketchfab.com/3d-models/jungle-day-22-of-sculptjanuary2019-a313530e34bc4b5ab152df14775e58aa).
+- `arvore-torta.glb` *: "Old Tree", de gelmi.com.br
+  (https://sketchfab.com/3d-models/old-tree-5793911821d04f73926ac4ab1d46727a).
+- `orelha-de-pau.glb` *: "Shelf Mushroom", de RISD Nature Lab
+  (https://sketchfab.com/3d-models/shelf-mushroom-99d4e8471c9e48b189e1dc69f8251d6e).
+- `ovo-pintado.glb` *: "Razorbill Egg", de Scarborough Museums Trust
+  (https://sketchfab.com/3d-models/razorbill-egg-da21d5007d2149f6b558ed53ca430783).
