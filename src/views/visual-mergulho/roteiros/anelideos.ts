@@ -4,7 +4,7 @@ import { mistura, v3, type Peca, type Vivo } from '../vivo';
 import type { OpcoesDoTecido } from '../tecido';
 import { bola } from '../pecasCelula';
 import { chao, criatura, encosta, poeira, vista } from '../pecasGenetica';
-import { corrente, corte, feixes, raiz } from '../pecasEcologia';
+import { corrente, corte, feixes, HUMO, raiz, raizes, relva } from '../pecasEcologia';
 import { NUCLEO } from '../pecasMicrobios';
 import { discoBiconcavo, HEMACIA } from '../pecasSangue';
 import { cilindroVivo, corpoMole } from '../pecasVermes';
@@ -15,10 +15,6 @@ const ANEIS = 118, CLITELO = (u: number) => suaviza(.24, .26, u) * (1 - suaviza(
 const PELE = (extra = ''): OpcoesDoTecido => ({ cor: '#c8705e', mancha: '#8a4038', manchas: .35, relevo: .1, grao: 5, contorno: .7, borda: '#ffd8d0', lustro: .95, pinta: `float an = fract(vUv.x * ${ANEIS}.), sulco = smoothstep(0., .16, an) * smoothstep(1., .84, an); float cl = smoothstep(.24, .26, vUv.x) * smoothstep(.36, .34, vUv.x); cor = mix(cor, vec3(.93, .6, .46), cl * .8); cor *= mix(.62 + .38 * sulco, .92, cl); cor = mix(cor, cor * vec3(.62, .5, .66), smoothstep(.2, .02, vUv.x) * .6); ${extra}` });
 /** Minhoca: anéis marcados na própria malha, ponta fina na cabeça e o clitelo mais grosso. */
 const minhoca = (v: Vivo, pontos: THREE.Vector3[], r: number, o: Partial<OpcoesDoTecido> = {}, p?: Peca) => { const R = (u: number) => { const a = (u * ANEIS) % 1, s = .9 + .1 * pow(sin(a * PI), .5); return r * s * pow(min(1, u / .09 + .02), .6) * pow(min(1, (1 - u) / .06 + .02), .6) * (1 + .16 * CLITELO(u)); }; return v.malha(corpoMole(pontos, R, R, 1500, 30), { ...PELE(), ...o }, p); };
-const HUMO = `float n = texture(ruido, vP * .35).r, m = texture(ruido, vP * 1.3).r; vec3 humo = mix(vec3(.13, .08, .05), vec3(.27, .17, .1), n); vec3 sub = mix(vec3(.45, .27, .15), vec3(.62, .4, .22), n); cor = mix(humo, sub, smoothstep(1.3, 2.7, fundo)); cor *= .7 + .6 * m;`;
-const relva = (v: Vivo, y: number, zf: number, n = 420) => { const g = new THREE.ConeGeometry(.03, .5, 4); g.translate(0, .25, 0); v.muitas(g, { cor: '#ffffff', relevo: .1, contorno: .3 }, n, (_, o, c) => { o.position.set(v.entre(-5, 14), y - .03, zf - .1 - pow(v.sorte(), 1.6) * 9); o.rotation.set(v.entre(-.4, .4), v.entre(0, 6), v.entre(-.4, .4)); o.scale.setScalar(v.entre(.5, 1.25)); c.set(['#7c9a42', '#5a7a30', '#94a84e'][floor(v.sorte() * 3)]); }); };
-const RAIZ: OpcoesDoTecido = { cor: '#e0c8a0', mancha: '#a8845a', manchas: .5, relevo: .3, grao: 5, contorno: .4, borda: '#fff0d8' };
-const raizes = (v: Vivo, x: number, y: number, zf: number, n: number, fundo: number) => { for (let i = 0; i < n; i++) { const d = (i - (n - 1) / 2) * .3, L = fundo * (.6 + .4 * ((i * .37) % 1)); raiz(v, [v3(x, y, zf + .02), v3(x + d * .5, y - L * .35, zf + .1), v3(x + d + .1 * sin(i * 3), y - L * .7, zf + .06), v3(x + d * 1.5, y - L, zf + .08)], .05, .008, RAIZ, 60, 8); } };
 
 /** Galeria: a altura do túnel em cada x, a mesma conta no desenho da terra e no corpo que passa por ele. */
 const altura = (x: number) => -1.95 + .3 * sin(x * 1.25) + 2.05 * suaviza(5.8, 7.4, x);

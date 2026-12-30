@@ -306,3 +306,62 @@ reduzidas (`scripts/reduzir-malha-visual.mjs`).
   (https://sketchfab.com/3d-models/sea-bass-skeleton-46184dc2ccc244138948a69d8c73a2a2).
 - `planorbideo.glb` *: "Biomphalaria alexandrina (Ehrenberg, 1831)", de NHM_Imaging
   (https://sketchfab.com/3d-models/biomphalaria-alexandrina-ehrenberg-1831-cd5c60b1ea114b629d58cefd64cf43f1).
+- `ra.glb` *: "CC0 トノサマガエル 🐸 ♂ Black-spotted Pond Frog", de ffish.asia / floraZia.com
+  (https://sketchfab.com/3d-models/cc0-black-spotted-pond-frog-ef8d05d060a9442297fa7b4542e6d86e).
+- `girino.glb` *: "CC0 トノサマガエル 🐸 Black-spotted Pond Frog", de ffish.asia / floraZia.com
+  (https://sketchfab.com/3d-models/cc0-black-spotted-pond-frog-fa980b0e38b643849ae396ec6e30a815).
+- `serpente.glb` *: "CC0 シマヘビ 🐍 Striped Snake, Elaphe quadrivirgata", de ffish.asia / floraZia.com
+  (https://sketchfab.com/3d-models/cc0-striped-snake-elaphe-quadrivirgata-c7794ef4124e450dbfbfb1206fe6b9b2).
+- `lagartixa.glb` *: "CC0 ニホンヤモリ 🦎 Japanese Gecko Lizard", de ffish.asia / floraZia.com
+  (https://sketchfab.com/3d-models/cc0-japanese-gecko-lizard-af459d1d6a1640038ceb9bf70af93b70).
+- `esqueleto-ave.glb` *: "Mounted Loon Skeleton", de RISD Nature Lab
+  (https://sketchfab.com/3d-models/mounted-loon-skeleton-a784da638bf4450e8703819a1d14f2cb).
+- `canguru.glb` *: "Kangaroo", de Devilmaryart
+  (https://sketchfab.com/3d-models/kangaroo-580f30f0910948d8bd757109379f52d6).
+- `tiranossauro.glb` *: "Tyrannosaurus Rex skeleton", de Rigsters
+  (https://sketchfab.com/3d-models/tyrannosaurus-rex-skeleton-77e21c4e5d65468bbe11780ae0557b95).
+- `amanita.glb` *: "Musmirė  - Amanita muscaria", de Mantas Talmantas
+  (https://sketchfab.com/3d-models/musmire-amanita-muscaria-8b804eac1165473fbf80a57caf82b8cb).
+- `cantarelos.glb` *: "Xixahori familia Aralaren", de yelizegi - PUNTTULANBRO
+  (https://sketchfab.com/3d-models/xixahori-familia-aralaren-073647d84dac4b46a328a77567c24dcd).
+- `liquen.glb` *: "CC0 クロミキゴケ 🍄 Foam Lichen, Stereocaulon nigrum", de ffish.asia / floraZia.com
+  (https://sketchfab.com/3d-models/cc0-foam-lichen-stereocaulon-nigrum-c63978d64a0c49adb7a90a80cc14bd7a).
+- `tronco-shiitake.glb` *: "CC0 シイタケ 🍄 クヌギ原木栽培, Shiitake Mushroom", de ffish.asia / floraZia.com
+  (https://sketchfab.com/3d-models/cc0-shiitake-mushroom-6731c369f1f34f39bc399a46cd01420d).
+- `tronco-podre.glb` *: "Rotten tree trunk with moss, fungi and ground", de ZiemniaQ
+  (https://sketchfab.com/3d-models/rotten-tree-trunk-with-moss-fungi-and-ground-d4f11fc30fb54f5bbadc8bf6cd7b8740).
+- `pao-fatiado.glb` *: "Sourdough bread- sliced", de vmastilovic
+  (https://sketchfab.com/3d-models/sourdough-bread-sliced-0d2d4b879e8d40fa9aadb483f2abef1b).
+- `alga-parda.glb`: "Claret Tall Seaweed", de Ben Laret
+  (https://sketchfab.com/3d-models/claret-tall-seaweed-6a07131b52b34d8992861d3c3ba82a29).
+- `alga-parda-baixa.glb`: "Claret Asset Base Seaweed", de Ben Laret
+  (https://sketchfab.com/3d-models/claret-asset-base-seaweed-11a9d94b143346c899487ab34976cc9c).
+- `pedra-alga.glb` *: "Photogrammetry - Rock 01", de Antoine Bassin
+  (https://sketchfab.com/3d-models/photogrammetry-rock-01-42bb00287d5b488291380e2e37a224d7).
+- `alga-calcaria.glb` *: "Algue rouge actuelle", de yannhautevelle
+  (https://sketchfab.com/3d-models/algue-rouge-actuelle-0297d4e5727d45bd990dbdd884627f54).
+- `musgo-capsula.glb` *: "CC0 タマゴケ Apple Moss, Bartramia pomiformis", de ffish.asia / floraZia.com
+  (https://sketchfab.com/3d-models/cc0-apple-moss-bartramia-pomiformis-ef418bf372554dc29a8b5c3f50ae3506).
+- `musgo-tapete.glb` *: "CC0 コスギゴケ？ Hair-cap Moss, Pogonatum inflexum", de ffish.asia / floraZia.com
+  (https://sketchfab.com/3d-models/cc0-hair-cap-moss-pogonatum-inflexum-4e35b3111e4e402caae283da1df47eb2).
+- `musgo-rosa.glb` *: "CC0 オオカサゴケ Rose Moss, Rhodobryum giganteum", de ffish.asia / floraZia.com
+  (https://sketchfab.com/3d-models/cc0-rose-moss-rhodobryum-giganteum-635a992a4e6a4d38a28d62b34f01a81e).
+- `hepatica.glb` *: "CC0 ゼニゴケ Common Liverwort, M. polymorpha", de ffish.asia / floraZia.com
+  (https://sketchfab.com/3d-models/cc0-common-liverwort-m-polymorpha-1308c400e39b4303886c164abd65cf21).
+- `fronde.glb` *: "CC0 ベニシダ？ Autumn Fern, Dryopteris erythrosora", de ffish.asia / floraZia.com
+  (https://sketchfab.com/3d-models/cc0-autumn-fern-dryopteris-erythrosora-26eb5b81f4934cba9fd6011e3203ec57).
+- `pinheiro.glb` *: "Pine Tree", de evolveduk
+  (https://sketchfab.com/3d-models/pine-tree-d45218a3fab349e5b1de040f29e7b6f9).
+  (https://sketchfab.com/3d-models/pine-tree-fbd656918d5e4126b82c7b41432aff5f).
+- `pinha.glb` *: "CC0 クロマツ 果実 松ぼっくり大 🌲 Japanese Black Pine", de ffish.asia / floraZia.com
+  (https://sketchfab.com/3d-models/cc0-japanese-black-pine-9703ee257bc640cab9147547f0dacb17).
+- `galho-pinheiro.glb` *: "CC0 アカマツ 🌲 Japanese Red Pine, Pinus densiflora", de ffish.asia / floraZia.com
+  (https://sketchfab.com/3d-models/cc0-japanese-red-pine-pinus-densiflora-1a1634261d494e85903aa24117c15e95).
+- `galho-pinheiro2.glb` *: "CC0 クロマツ 🌲 Japanese Black Pine, P. thunbergii", de ffish.asia / floraZia.com
+  (https://sketchfab.com/3d-models/cc0-japanese-black-pine-p-thunbergii-c834dd713c384e60b1b943b82cd8d8a7).
+- `hibisco.glb` *: "CC0 ハイビスカス🌺 赤 Hibiscus cv. Red", de ffish.asia / floraZia.com
+  (https://sketchfab.com/3d-models/cc0-hibiscus-cv-red-8992b6b94b094a069930104a32d5e9f5).
+- `cerejeira.glb` *: "CC0 桜🌸 ソメイヨシノ Sakura Cherry Blossom", de ffish.asia / floraZia.com
+  (https://sketchfab.com/3d-models/cc0-sakura-cherry-blossom-f5e6f5a985ea4fc2a14ee0b4b37572b5).
+- `abacate.glb` *: "Half avocado", de svnfbgr
+  (https://sketchfab.com/3d-models/half-avocado-36443c0fd59a4b98b3312401c6b9d50c).

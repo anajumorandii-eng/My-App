@@ -116,7 +116,7 @@ export function tecido(ar: Ar, o: OpcoesDoTecido): THREE.ShaderMaterial {
           q = modelMatrix * instanceMatrix; semente = fract(instanceMatrix[3].xyz * .37);
         #endif
         #ifdef USE_INSTANCING_COLOR
-          vCor = instanceColor;
+          vCor *= instanceColor;
         #endif
         vG = p;
         ${deforma ? `vec3 t1 = normalize(abs(n.y) < .9 ? cross(n, vec3(0., 1., 0.)) : cross(n, vec3(1., 0., 0.))), t2 = cross(n, t1); float e = .02;

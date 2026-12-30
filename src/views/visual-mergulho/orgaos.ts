@@ -8,7 +8,7 @@ import { clone } from 'three/examples/jsm/utils/SkeletonUtils.js';
  * bolas e canos. O roteiro diz em `orgaos` quais precisa, e a cena só abre com
  * eles prontos.
  */
-export type NomeDoOrgao = 'coracao' | 'coracao-aberto' | 'pulmoes' | 'torax' | 'diafragma' | 'alveolos' | 'cerebro' | 'abdome' | 'estomago' | 'rim-aberto' | 'rins' | 'corpusculo' | 'peixe' | 'capivara' | 'galinha' | 'nervos' | 'vertebra' | 'mao' | 'olho' | 'olho-corte' | 'orelha' | 'ouvido' | 'hipofise' | 'tireoide' | 'pancreas' | 'adrenal-corte' | 'utero' | 'caranguejo' | 'corpo' | 'braco' | 'joelho' | 'embriao' | 'figado' | 'vagem' | 'drosofila' | 'drosofila-leve' | 'gata' | 'coelho' | 'ovelha' | 'labrador' | 'ervilha-de-cheiro' | 'girafa' | 'acacia' | 'trilobita' | 'amonite' | 'tentilhao' | 'braco-humano' | 'asa-morcego' | 'nadadeira-baleia' | 'pata-cavalo' | 'mariposa' | 'mariposa-escura' | 'tronco' | 'montanha' | 'arvore' | 'muda' | 'arbusto' | 'samambaia' | 'butia' | 'arvore-seca' | 'cacto' | 'palma' | 'folhas-secas' | 'toco' | 'vaca' | 'garca' | 'aguia' | 'pedra-musgo' | 'capim-seco' | 'chamines' | 'coral' | 'galpao' | 'milho' | 'tremoco' | 'carro' | 'ninfeia' | 'cidade' | 'copepode' | 'atum' | 'ovo' | 'geleira' | 'terra' | 'barris' | 'jacare' | 'tatu' | 'arara' | 'tucano' | 'arvore-torta' | 'orelha-de-pau' | 'ovo-pintado' | 'lagarto' | 'cagado' | 'perereca' | 'cacao' | 'libelula' | 'morcego' | 'esqueleto-morcego' | 'beija-flor' | 'gaivota' | 'barbeiro' | 'mosquito' | 'esponja' | 'agua-viva-juba' | 'agua-viva-lua' | 'coral-galho' | 'coral-cerebro' | 'perna' | 'carne' | 'porco' | 'caracol' | 'nautilo' | 'nautilo-corte' | 'polvo' | 'lula' | 'mexilhoes' | 'gafanhoto' | 'borboleta' | 'besouro-larva' | 'besouro-pupa' | 'besouro' | 'exuvia' | 'cigarra' | 'caranguejo-de-rio' | 'lacraia' | 'piolho-de-cobra' | 'camarao' | 'tatuzinho' | 'caranguejeira' | 'vinagreiro' | 'escorpiao' | 'aranha' | 'aranha-teia' | 'mosca' | 'entulho' | 'barata' | 'estrela-do-mar' | 'testa-ourico' | 'estrela-linckia' | 'estrela-areia' | 'pepino-do-mar' | 'bolacha-do-mar' | 'tubarao-azul' | 'raia' | 'pargo' | 'carpa' | 'esqueleto-peixe' | 'planorbideo';
+export type NomeDoOrgao = 'coracao' | 'coracao-aberto' | 'pulmoes' | 'torax' | 'diafragma' | 'alveolos' | 'cerebro' | 'abdome' | 'estomago' | 'rim-aberto' | 'rins' | 'corpusculo' | 'peixe' | 'capivara' | 'galinha' | 'nervos' | 'vertebra' | 'mao' | 'olho' | 'olho-corte' | 'orelha' | 'ouvido' | 'hipofise' | 'tireoide' | 'pancreas' | 'adrenal-corte' | 'utero' | 'caranguejo' | 'corpo' | 'braco' | 'joelho' | 'embriao' | 'figado' | 'vagem' | 'drosofila' | 'drosofila-leve' | 'gata' | 'coelho' | 'ovelha' | 'labrador' | 'ervilha-de-cheiro' | 'girafa' | 'acacia' | 'trilobita' | 'amonite' | 'tentilhao' | 'braco-humano' | 'asa-morcego' | 'nadadeira-baleia' | 'pata-cavalo' | 'mariposa' | 'mariposa-escura' | 'tronco' | 'montanha' | 'arvore' | 'muda' | 'arbusto' | 'samambaia' | 'butia' | 'arvore-seca' | 'cacto' | 'palma' | 'folhas-secas' | 'toco' | 'vaca' | 'garca' | 'aguia' | 'pedra-musgo' | 'capim-seco' | 'chamines' | 'coral' | 'galpao' | 'milho' | 'tremoco' | 'carro' | 'ninfeia' | 'cidade' | 'copepode' | 'atum' | 'ovo' | 'geleira' | 'terra' | 'barris' | 'jacare' | 'tatu' | 'arara' | 'tucano' | 'arvore-torta' | 'orelha-de-pau' | 'ovo-pintado' | 'lagarto' | 'cagado' | 'perereca' | 'cacao' | 'libelula' | 'morcego' | 'esqueleto-morcego' | 'beija-flor' | 'gaivota' | 'barbeiro' | 'mosquito' | 'esponja' | 'agua-viva-juba' | 'agua-viva-lua' | 'coral-galho' | 'coral-cerebro' | 'perna' | 'carne' | 'porco' | 'caracol' | 'nautilo' | 'nautilo-corte' | 'polvo' | 'lula' | 'mexilhoes' | 'gafanhoto' | 'borboleta' | 'besouro-larva' | 'besouro-pupa' | 'besouro' | 'exuvia' | 'cigarra' | 'caranguejo-de-rio' | 'lacraia' | 'piolho-de-cobra' | 'camarao' | 'tatuzinho' | 'caranguejeira' | 'vinagreiro' | 'escorpiao' | 'aranha' | 'aranha-teia' | 'mosca' | 'entulho' | 'barata' | 'estrela-do-mar' | 'testa-ourico' | 'estrela-linckia' | 'estrela-areia' | 'pepino-do-mar' | 'bolacha-do-mar' | 'tubarao-azul' | 'raia' | 'pargo' | 'carpa' | 'esqueleto-peixe' | 'planorbideo' | 'ra' | 'girino' | 'serpente' | 'lagartixa' | 'esqueleto-ave' | 'canguru' | 'tiranossauro' | 'amanita' | 'cantarelos' | 'liquen' | 'tronco-shiitake' | 'tronco-podre' | 'pao-fatiado' | 'alga-parda' | 'alga-parda-baixa' | 'pedra-alga' | 'alga-calcaria' | 'musgo-capsula' | 'musgo-tapete' | 'musgo-rosa' | 'hepatica' | 'fronde' | 'pinheiro' | 'pinha' | 'galho-pinheiro' | 'galho-pinheiro2' | 'hibisco' | 'cerejeira' | 'abacate';
 /** Título, autoria e endereço no Sketchfab. A licença exige o crédito visível onde o modelo aparece. */
 export const CREDITO_DO_ORGAO: Record<NomeDoOrgao, readonly [string, string, string]> = {
   coracao: ['Realistic Human Heart', 'neshallads', '3f8072336ce94d18b3d0d055a1ece089'],
@@ -30,6 +30,35 @@ export const CREDITO_DO_ORGAO: Record<NomeDoOrgao, readonly [string, string, str
   vertebra: ['Fourth Cervical Vertebra', 'UNCG Imaging Lab', '7c5e902085294a6fa9fda5cc775e0e17'],
   mao: ['Women\'s Hand (Right)', 'Sept', '99d8b27459614a2b96b1f1dcd34d92a2'],
   olho: ['Eyeball - Photorealistic', 'TrentPierce', '5c4565daf20e488fad8e0e4335c5c60a'],
+  abacate: ['Half avocado', 'svnfbgr', '36443c0fd59a4b98b3312401c6b9d50c'],
+  cerejeira: ['CC0 桜🌸 ソメイヨシノ Sakura Cherry Blossom', 'ffish.asia / floraZia.com', 'f5e6f5a985ea4fc2a14ee0b4b37572b5'],
+  hibisco: ['CC0 ハイビスカス🌺 赤 Hibiscus cv. Red', 'ffish.asia / floraZia.com', '8992b6b94b094a069930104a32d5e9f5'],
+  'galho-pinheiro2': ['CC0 クロマツ 🌲 Japanese Black Pine, P. thunbergii', 'ffish.asia / floraZia.com', 'c834dd713c384e60b1b943b82cd8d8a7'],
+  'galho-pinheiro': ['CC0 アカマツ 🌲 Japanese Red Pine, Pinus densiflora', 'ffish.asia / floraZia.com', '1a1634261d494e85903aa24117c15e95'],
+  pinha: ['CC0 クロマツ 果実 松ぼっくり大 🌲 Japanese Black Pine', 'ffish.asia / floraZia.com', '9703ee257bc640cab9147547f0dacb17'],
+  pinheiro: ['Pine Tree', 'evolveduk', 'd45218a3fab349e5b1de040f29e7b6f9'],
+  fronde: ['CC0 ベニシダ？ Autumn Fern, Dryopteris erythrosora', 'ffish.asia / floraZia.com', '26eb5b81f4934cba9fd6011e3203ec57'],
+  hepatica: ['CC0 ゼニゴケ Common Liverwort, M. polymorpha', 'ffish.asia / floraZia.com', '1308c400e39b4303886c164abd65cf21'],
+  'musgo-rosa': ['CC0 オオカサゴケ Rose Moss, Rhodobryum giganteum', 'ffish.asia / floraZia.com', '635a992a4e6a4d38a28d62b34f01a81e'],
+  'musgo-tapete': ['CC0 コスギゴケ？ Hair-cap Moss, Pogonatum inflexum', 'ffish.asia / floraZia.com', '4e35b3111e4e402caae283da1df47eb2'],
+  'musgo-capsula': ['CC0 タマゴケ Apple Moss, Bartramia pomiformis', 'ffish.asia / floraZia.com', 'ef418bf372554dc29a8b5c3f50ae3506'],
+  'alga-calcaria': ['Algue rouge actuelle', 'yannhautevelle', '0297d4e5727d45bd990dbdd884627f54'],
+  'pedra-alga': ['Photogrammetry - Rock 01', 'Antoine Bassin', '42bb00287d5b488291380e2e37a224d7'],
+  'alga-parda-baixa': ['Claret Asset Base Seaweed', 'Ben Laret', '11a9d94b143346c899487ab34976cc9c'],
+  'alga-parda': ['Claret Tall Seaweed', 'Ben Laret', '6a07131b52b34d8992861d3c3ba82a29'],
+  'pao-fatiado': ['Sourdough bread- sliced', 'vmastilovic', '0d2d4b879e8d40fa9aadb483f2abef1b'],
+  'tronco-podre': ['Rotten tree trunk with moss, fungi and ground', 'ZiemniaQ', 'd4f11fc30fb54f5bbadc8bf6cd7b8740'],
+  'tronco-shiitake': ['CC0 シイタケ 🍄 クヌギ原木栽培, Shiitake Mushroom', 'ffish.asia / floraZia.com', '6731c369f1f34f39bc399a46cd01420d'],
+  liquen: ['CC0 クロミキゴケ 🍄 Foam Lichen, Stereocaulon nigrum', 'ffish.asia / floraZia.com', 'c63978d64a0c49adb7a90a80cc14bd7a'],
+  cantarelos: ['Xixahori familia Aralaren', 'yelizegi - PUNTTULANBRO', '073647d84dac4b46a328a77567c24dcd'],
+  amanita: ['Musmirė  - Amanita muscaria', 'Mantas Talmantas', '8b804eac1165473fbf80a57caf82b8cb'],
+  tiranossauro: ['Tyrannosaurus Rex skeleton', 'Rigsters', '77e21c4e5d65468bbe11780ae0557b95'],
+  canguru: ['Kangaroo', 'Devilmaryart', '580f30f0910948d8bd757109379f52d6'],
+  'esqueleto-ave': ['Mounted Loon Skeleton', 'RISD Nature Lab', 'a784da638bf4450e8703819a1d14f2cb'],
+  lagartixa: ['CC0 ニホンヤモリ 🦎 Japanese Gecko Lizard', 'ffish.asia / floraZia.com', 'af459d1d6a1640038ceb9bf70af93b70'],
+  serpente: ['CC0 シマヘビ 🐍 Striped Snake, Elaphe quadrivirgata', 'ffish.asia / floraZia.com', 'c7794ef4124e450dbfbfb1206fe6b9b2'],
+  girino: ['CC0 トノサマガエル 🐸 Black-spotted Pond Frog', 'ffish.asia / floraZia.com', 'fa980b0e38b643849ae396ec6e30a815'],
+  ra: ['CC0 トノサマガエル 🐸 ♂ Black-spotted Pond Frog', 'ffish.asia / floraZia.com', 'ef8d05d060a9442297fa7b4542e6d86e'],
   planorbideo: ['Biomphalaria alexandrina (Ehrenberg, 1831)', 'NHM_Imaging', 'cd5c60b1ea114b629d58cefd64cf43f1'],
   'esqueleto-peixe': ['Sea Bass Skeleton', 'Chenchanchong', '46184dc2ccc244138948a69d8c73a2a2'],
   carpa: ['CC0 コイ 🐟 Carp, Cyprinus carpio', 'ffish.asia / floraZia.com', '6b404d20bab34fa99fba848060c42ca7'],
