@@ -6,7 +6,7 @@ import { bola } from '../pecasCelula';
 import { chao, criatura, gramado, poeira, vista } from '../pecasGenetica';
 import { chama, molecula, MOLECULA, pontilhado, seta, termometro, vidro } from '../pecasQuimica';
 import { escritos, FORMULA, letreiros } from '../pecasMedida';
-import { gas, seringa } from '../pecasLaboratorio';
+import { gas, manometro, seringa } from '../pecasLaboratorio';
 
 const { sin, PI } = Math, ciclo = (t: number, s: number, f = .5) => (((t - 21) / s + f) % 1 + 1) % 1, N2 = () => molecula(FORMULA.N2[0], FORMULA.N2[1], .9, 14), GAS: OpcoesDoTecido = { ...MOLECULA, luz: .12 };
 const jarro = (v: Parameters<Lugar>[0], x: number, Y: number, R: number, T: number, o: Partial<OpcoesDoTecido> = {}) => vidro(v, [[.01, .03], [R, .03], [R + .04, .1], [R + .04, T], [R, T + .05], [.01, T + .05]], { em: [x, Y, 0] }, { opaco: .08, ...o });
@@ -30,8 +30,8 @@ const balao: Lugar = v => {
 };
 
 const rigido: Lugar = v => {
-  const Y = -2.85, X = [4.75, 7.2], R = .82, T = 2.45; chao(v, Y, '#4a2a20', '#220e0a'); const po = poeira(v, 120, '#ffe0c0', .018), J = X.map((x, i) => { jarro(v, x, Y, R, T, { opaco: .12, borda: i ? '#ffd0a8' : '#c8e8ff' }); for (const y of [.06, T + .02]) v.malha(new THREE.CylinderGeometry(R + .08, R + .08, .1, 70), { cor: '#8a93a4', mancha: '#5a6274', manchas: .4, relevo: .03, contorno: .5, borda: '#ffffff', lustro: 1.6 }, { em: [x, Y + y, 0] }); const g = gas(v, N2(), GAS, 24, R * .88, .25, { em: [x, Y, 0], ordem: 7 }), n = v.grupoVazio({ em: [x, Y + T + .42, 0] }); v.malha(new THREE.CylinderGeometry(.36, .36, .12, 60).rotateX(PI / 2), { cor: '#f4f6fa', contorno: .4, lustro: .6, relevo: 0 }, { pai: n }); v.malha(new THREE.TorusGeometry(.37, .045, 14, 70), { cor: '#c8a050', contorno: .6, borda: '#fff0c0', lustro: 1.8, relevo: .01 }, { pai: n }); v.malha(new THREE.CylinderGeometry(.05, .05, .2, 20), { cor: '#c8a050', contorno: .6, lustro: 1.6, relevo: 0 }, { em: [0, -.42, 0], pai: n }); v.muitas(new THREE.BoxGeometry(.016, .07, .01), { cor: '#1a2030', contorno: 0, relevo: 0 }, 9, (k, o) => { const a = -2.2 + k * .55; o.position.set(sin(a) * .28, Math.cos(a) * .28, .065); o.rotation.z = -a; }, { pai: n }); const A = v.grupoVazio({ em: [0, 0, .075], pai: n }); v.malha(new THREE.BoxGeometry(.022, .26, .01).translate(0, .1, 0), { cor: '#d82a2a', contorno: 0, relevo: 0, luz: .2 }, { pai: A }); return { g, A }; });
-  for (let i = 0; i < 6; i++) chama(v, .08, .34, { em: [X[1] + .5 * sin(i * PI / 3), Y - .02, .95 + .12 * Math.cos(i * PI / 3)] }); letreiros(v, [['1 atm', X[0] + .82, Y + T + .42, 0], ['2 atm', X[1] + .82, Y + T + .42, 0]], .28, '#ffe08a', {}, 3); v.ponto('a', () => v3(X[0], Y + 1.5, .7)); v.ponto('b', () => v3(X[1], Y + 1.5, .7)); v.ponto('man', () => v3(X[1], Y + T + .5, .15)); return t => { po(t); J.forEach(({ g, A }, i) => { g(t * (i ? 1.9 : 1.1), .2, T - .12); A.rotation.z = (i ? -.6 : 1) + .03 * sin(t * (i ? 11 : 5)); }); };
+  const Y = -2.85, X = [4.75, 7.2], R = .82, T = 2.45; chao(v, Y, '#4a2a20', '#220e0a'); const po = poeira(v, 120, '#ffe0c0', .018), J = X.map((x, i) => { jarro(v, x, Y, R, T, { opaco: .12, borda: i ? '#ffd0a8' : '#c8e8ff' }); for (const y of [.06, T + .02]) v.malha(new THREE.CylinderGeometry(R + .08, R + .08, .1, 70), { cor: '#8a93a4', mancha: '#5a6274', manchas: .4, relevo: .03, contorno: .5, borda: '#ffffff', lustro: 1.6 }, { em: [x, Y + y, 0] }); const g = gas(v, N2(), GAS, 24, R * .88, .25, { em: [x, Y, 0], ordem: 7 }), M = manometro(v, .42, { em: [x, Y + T + .5, 0] }); return { g, M }; });
+  for (let i = 0; i < 6; i++) chama(v, .08, .34, { em: [X[1] + .5 * sin(i * PI / 3), Y - .02, .95 + .12 * Math.cos(i * PI / 3)] }); letreiros(v, [['1 atm', X[0] + .88, Y + T + .5, 0], ['2 atm', X[1] + .88, Y + T + .5, 0]], .28, '#ffe08a', {}, 3); v.ponto('a', () => v3(X[0], Y + 1.5, .7)); v.ponto('b', () => v3(X[1], Y + 1.5, .7)); v.ponto('man', () => v3(X[1] - .1, Y + T + .85, .3)); return t => { po(t); J.forEach(({ g, M }, i) => { g(t * (i ? 1.9 : 1.1), .2, T - .12); M.marca(1 + i + .015 * sin(t * (i ? 11 : 5))); }); };
 };
 
 const kelvin: Lugar = v => {
@@ -49,7 +49,7 @@ const limite: Lugar = v => {
 
 const plano = vista(15, 12, 10.2, [5.5, -1.1, 0]);
 export const estadoGasoso: Mergulho = {
-  id: 'summary-quimica-o-estado-gasoso', materia: 'quimica', orgaos: ['seringa', 'balao', 'termometro'], nome: 'O empurrão de quem não para',
+  id: 'summary-quimica-o-estado-gasoso', materia: 'quimica', orgaos: ['seringa', 'balao', 'termometro', 'manometro'], nome: 'O empurrão de quem não para',
   atos: [
     { trilho: 'O gás', quando: 'A 1700 km/h', onde: 'Num frasco de ar', titulo: ['Quase tudo', 'é espaço vazio.'], tom: 'nucleo', lugar: vazio, dura: 12,
       texto: 'Num gás, as moléculas ficam longe umas das outras e voam em linha reta até bater. No ar da sala o nitrogênio anda a cerca de 470 metros por segundo. Cada batida na parede é um empurrão minúsculo. Bilhões de bilhões de batidas por segundo são a pressão.',

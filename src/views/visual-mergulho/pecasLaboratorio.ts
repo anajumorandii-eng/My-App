@@ -92,3 +92,12 @@ export function lente(v: Vivo, C: THREE.Vector3, R: number, de: THREE.Vector3, a
   v.malha(new THREE.SphereGeometry(R, 70, 50), { cor: '#8adcff', opaco: .09, contorno: 1.3, borda: '#ffffff', lustro: 2, relevo: 0 }, { em: [C.x, C.y, C.z], ordem: 12 }); v.malha(new THREE.TorusGeometry(R * 1.01, .045, 14, 140), { cor: aro, contorno: .6, borda: '#fff0c0', lustro: 1.5, relevo: .01 }, { em: [C.x, C.y, C.z] });
   const d = C.clone().sub(de).setZ(0).normalize(), n = v3(-d.y, d.x, 0); for (const s of [1, -1]) v.tubo([de.clone().addScaledVector(n, s * .06), de.clone().lerp(C, .5).addScaledVector(n, s * R * .55), C.clone().addScaledVector(n, s * R * .98)], .008, { cor: '#ffffff', luz: .6, opaco: .5, contorno: 0, relevo: 0 }, {}, 30, 6);
 }
+
+/** Manômetro de latão com escala de 0 a 2 atm. O ponteiro é uma peça do próprio arquivo e gira no eixo dele. */
+export function manometro(v: Vivo, R: number, p: Peca) {
+  const G = v.grupoVazio({ ...p, escala: R / .993 }), [vidroG, corpo] = malhasDoOrgao('manometro', 3.4473).sort((a, b) => a.g.attributes.position.count - b.g.attributes.position.count), EIXO = -.455, pino = (x: number, y: number) => x < -.38 && x > -.52 && y > -.05 && y < .09, ponteiro: Vale = (x, y, z) => z > .55 && z < .613 && Math.hypot(x, y) < .85 && !pino(x, y);
+  const o: OpcoesDoTecido = { cor: '#ffffff', mapa: corpo.m.map, contorno: .35, borda: '#ffe8c0', lustro: .9, relevo: .01, luz: .06 };
+  v.malha(fatia(corpo.g, (x, y, z, c) => !ponteiro(x, y, z, c)), o, { pai: G }); const A = v.grupoVazio({ em: [0, EIXO, 0], pai: G }); v.malha(fatia(corpo.g, ponteiro).translate(0, -EIXO, 0), { ...o, luz: .3 }, { pai: A }); v.malha(vidroG.g, { ...VIDRO, opaco: .04, contorno: .5 }, { pai: G, ordem: 13 });
+  // No arquivo o ponteiro está a 32,3° do zero à esquerda; 1 atm fica no alto e cada atm vale 43°.
+  return { G, marca: (atm: number) => { A.rotation.z = -(32.3 + (atm - 1) * 43) * Math.PI / 180; } };
+}
