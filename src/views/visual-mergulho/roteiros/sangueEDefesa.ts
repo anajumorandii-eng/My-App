@@ -15,12 +15,15 @@ const corrente: Lugar = v => {
   const leuco = v.grupoVazio(), pele = v.casca(bola(1.55, 26), { cor: '#dcd2ea', opaco: .22, relevo: .28, grao: .9, pele: [.2, .7, .2, 0], contorno: 1.1, borda: '#fff2f4', mole: .34, onda: .3, afina: 2 }, { pai: leuco });
   for (const [x, y, z, s] of [[-.45, .3, 0, .55], [.3, .42, .15, .5], [.2, -.4, -.1, .56]] as const) v.malha(bola(s, 9), { cor: '#7d4fa0', mancha: '#4a2a72', relevo: .5, grao: 1.4, contorno: .5 }, { pai: leuco, em: [x, y, z] });
   v.ponto('leucocito', leuco); const pega = v3(); v.ponto('hemacia', () => pega); const pegaP = v3(); v.ponto('plaqueta', () => pegaP); v.ponto('parede', () => v3(-2.9, 2.6, -4)); void pele;
+  hem.name = 'hemacias';
+  // A célula é translúcida: hemácia que a atravessasse pareceria engolida. O fluxo contorna, pelo lado do meio do vaso.
+  const lado = v3(), desvia = (p: THREE.Vector3, c: { x: number; y: number }) => { const R = 2.75, dz = p.z - leuco.position.z; if (Math.abs(dz) >= R) return; const falta = Math.sqrt(R * R - dz * dz), dx = p.x - leuco.position.x, dy = p.y - leuco.position.y, longe = Math.hypot(dx, dy); if (longe >= falta) return; lado.set(dx, dy, 0).add(v3(c.x - leuco.position.x, c.y - leuco.position.y, 0).setLength(1.4)).setLength(falta); p.x = leuco.position.x + lado.x; p.y = leuco.position.y + lado.y; };
   return (t, f) => {
     const vel = 2.6, em = (z0: number, k: number) => ((z0 - t * vel * k + 42) % 84 + 84) % 84 - 42; let menor = 1e9;
-    dados.forEach((d, i) => { const z = em(d.z, d.k * (1.12 - d.r * .07)), c = CURVA_DO_VASO(z); let r = d.r; if (z > 2.5) r = Math.max(r, 1.9); o.position.set(c.x + Math.cos(d.a + t * .05) * r, c.y + Math.sin(d.a + t * .05) * r, z); o.quaternion.setFromAxisAngle(d.e, t * d.w + d.z); o.scale.setScalar(d.s); o.updateMatrix(); hem.setMatrixAt(i, o.matrix); const l = o.position.distanceToSquared(v3(1.2, .4, 1)); if (l < menor) { menor = l; pega.copy(o.position); } });
+    const w = trecho(f, 1, 1.9), zl = mistura(-13 + f * 7, -4.6, trecho(f, .8, 1.3)), c = CURVA_DO_VASO(zl); leuco.position.set(c.x + mistura(-2.3, -2.75, w), c.y - 1.7, zl); leuco.rotation.set(-t * .35 * (1 - w), 0, t * .05); leuco.scale.set(1 + w * .1, 1 - w * .18, 1 + w * .22);
+    dados.forEach((d, i) => { const z = em(d.z, d.k * (1.12 - d.r * .07)), c = CURVA_DO_VASO(z); let r = d.r; if (z > 2.5) r = Math.max(r, 1.9); o.position.set(c.x + Math.cos(d.a + t * .05) * r, c.y + Math.sin(d.a + t * .05) * r, z); desvia(o.position, c); o.quaternion.setFromAxisAngle(d.e, t * d.w + d.z); o.scale.setScalar(d.s); o.updateMatrix(); hem.setMatrixAt(i, o.matrix); const l = o.position.distanceToSquared(v3(1.2, .4, 1)); if (l < menor) { menor = l; pega.copy(o.position); } });
     hem.instanceMatrix.needsUpdate = true; menor = 1e9;
     pd.forEach((d, i) => { const z = em(d.z, d.k * .8), c = CURVA_DO_VASO(z); o.position.set(c.x + Math.cos(d.a) * d.r, c.y + Math.sin(d.a) * d.r, z); o.rotation.set(t * .4 + i, t * .3, 0); o.scale.set(d.s, d.s * .5, d.s); o.updateMatrix(); plaq.setMatrixAt(i, o.matrix); const l = o.position.distanceToSquared(v3(-1.2, -1, 1)); if (l < menor) { menor = l; pegaP.copy(o.position); } }); plaq.instanceMatrix.needsUpdate = true;
-    const w = trecho(f, 1, 1.9), zl = mistura(-13 + f * 7, -4.6, trecho(f, .8, 1.3)), c = CURVA_DO_VASO(zl); leuco.position.set(c.x + mistura(-2.3, -2.75, w), c.y - 1.7, zl); leuco.rotation.set(-t * .35 * (1 - w), 0, t * .05); leuco.scale.set(1 + w * .1, 1 - w * .18, 1 + w * .22);
   };
 };
 
