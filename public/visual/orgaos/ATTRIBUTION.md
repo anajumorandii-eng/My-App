@@ -94,3 +94,29 @@ reduzidas (`scripts/reduzir-malha-visual.mjs`).
   (https://sketchfab.com/3d-models/labrador-dog-1f56cfbab07e4fe49b5d9e521c82073a).
 - `ervilha-de-cheiro.glb`: "swpea1-230120", de ncssdus
   (https://sketchfab.com/3d-models/swpea1-230120-adf6ce7bbb3b4cb7975707744cc4d86d).
+- `girafa.glb` *: "Giraffe camelopardalis", de Stephengury
+  (https://sketchfab.com/3d-models/giraffe-camelopardalis-4b78a5ed77b84305a588194e1f6e2ef5).
+- `acacia.glb`: "Acacia tree", de evolveduk
+  (https://sketchfab.com/3d-models/acacia-tree-bb14c2bb679b4d0bb1c578a27e2ddabf).
+- `trilobita.glb` *: "Trilobite Fossil Model - Grand Canyon Arizona", de Nate Loper  🗺️ ⛏🏺
+  (https://sketchfab.com/3d-models/trilobite-fossil-model-grand-canyon-arizona-efb7fc9afd98424ba000ac23357276b6).
+- `amonite.glb` *: "Ammonite, Science Zone UK", de Thomas Flynn
+  (https://sketchfab.com/3d-models/ammonite-science-zone-uk-d0c620986bf142bd9ccdae83bc83a59e).
+- `tentilhao.glb` *: "Medium Ground-Finch - Geospiza fortis", de MooreLab
+  (https://sketchfab.com/3d-models/medium-ground-finch-geospiza-fortis-c91530c706254db88224dcd16c3e3822).
+- `braco-humano.glb` *: "Arm's Bones", de yudipoxd
+  (https://sketchfab.com/3d-models/arms-bones-4909fa2459d84d9a88baa3a05f236af7).
+- `asa-morcego.glb` *: "Flying Fox Skeleton", de westerly
+  (https://sketchfab.com/3d-models/flying-fox-skeleton-41657ab5cc78442889de5a72cfd6814d).
+- `nadadeira-baleia.glb` *: "ザトウクジラ　Humpback whale", de 大阪市立自然史博物館　Osaka Museum of Natural History
+  (https://sketchfab.com/3d-models/humpback-whale-9a35c91babc947909a633d83222e8031).
+- `pata-cavalo.glb` *: "Horse Skeleton", de Diego Luján García
+  (https://sketchfab.com/3d-models/horse-skeleton-eaca504567604e879b8ab2cf2763025e).
+- `mariposa.glb` *: "Peppered Moth - Biston Betularia", de The Watt Institution
+  (https://sketchfab.com/3d-models/peppered-moth-biston-betularia-67fb9bcd3bc94bd89089430e0590a3d4).
+- `mariposa-escura.glb` *: "Peppered moth var. carbonaria", de The Watt Institution
+  (https://sketchfab.com/3d-models/peppered-moth-var-carbonaria-1137e106b18047218e869d39b712d560).
+- `tronco.glb` *: "Flavoparmelia caperata Lichen Scan", de James
+  (https://sketchfab.com/3d-models/flavoparmelia-caperata-lichen-scan-67d27b7f85eb4d42817175d1a9dd7e9c).
+- `montanha.glb` *: "Snowy Mountain V1", de JayT3D
+  (https://sketchfab.com/3d-models/snowy-mountain-v1-cf9d16b2889a4efcae4960ba3ba9ec9c).
