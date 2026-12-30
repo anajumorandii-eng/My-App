@@ -306,3 +306,17 @@ reduzidas (`scripts/reduzir-malha-visual.mjs`).
   (https://sketchfab.com/3d-models/sea-bass-skeleton-46184dc2ccc244138948a69d8c73a2a2).
 - `planorbideo.glb` *: "Biomphalaria alexandrina (Ehrenberg, 1831)", de NHM_Imaging
   (https://sketchfab.com/3d-models/biomphalaria-alexandrina-ehrenberg-1831-cd5c60b1ea114b629d58cefd64cf43f1).
+- `ra.glb` *: "CC0 トノサマガエル 🐸 ♂ Black-spotted Pond Frog", de ffish.asia / floraZia.com
+  (https://sketchfab.com/3d-models/cc0-black-spotted-pond-frog-ef8d05d060a9442297fa7b4542e6d86e).
+- `girino.glb` *: "CC0 トノサマガエル 🐸 Black-spotted Pond Frog", de ffish.asia / floraZia.com
+  (https://sketchfab.com/3d-models/cc0-black-spotted-pond-frog-fa980b0e38b643849ae396ec6e30a815).
+- `serpente.glb` *: "CC0 シマヘビ 🐍 Striped Snake, Elaphe quadrivirgata", de ffish.asia / floraZia.com
+  (https://sketchfab.com/3d-models/cc0-striped-snake-elaphe-quadrivirgata-c7794ef4124e450dbfbfb1206fe6b9b2).
+- `lagartixa.glb` *: "CC0 ニホンヤモリ 🦎 Japanese Gecko Lizard", de ffish.asia / floraZia.com
+  (https://sketchfab.com/3d-models/cc0-japanese-gecko-lizard-af459d1d6a1640038ceb9bf70af93b70).
+- `esqueleto-ave.glb` *: "Mounted Loon Skeleton", de RISD Nature Lab
+  (https://sketchfab.com/3d-models/mounted-loon-skeleton-a784da638bf4450e8703819a1d14f2cb).
+- `canguru.glb` *: "Kangaroo", de Devilmaryart
+  (https://sketchfab.com/3d-models/kangaroo-580f30f0910948d8bd757109379f52d6).
+- `tiranossauro.glb` *: "Tyrannosaurus Rex skeleton", de Rigsters
+  (https://sketchfab.com/3d-models/tyrannosaurus-rex-skeleton-77e21c4e5d65468bbe11780ae0557b95).
