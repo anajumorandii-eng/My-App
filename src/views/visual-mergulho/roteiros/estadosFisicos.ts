@@ -3,10 +3,11 @@ import type { Lugar, Mergulho } from '../tipos';
 import { mistura, suave, trecho, v3 } from '../vivo';
 import type { OpcoesDoTecido } from '../tecido';
 import { bola } from '../pecasCelula';
-import {chao, criatura, poeira, vista} from '../pecasGenetica';
+import { chao, criatura, poeira, vista } from '../pecasGenetica';
 import { caixa } from '../pecasPlanta';
 import { AGUINHA } from '../pecasMembrana';
 import { chama, termometro, vidro } from '../pecasQuimica';
+import { bico } from '../pecasMedida';
 
 const { sin, cos, PI, sqrt } = Math;
 const ciclo = (t: number, s: number, f = .5) => (((t - 21) / s + f) % 1 + 1) % 1, vai = (x: number) => { const m = ((x % 2) + 2) % 2; return m > 1 ? 2 - m : m; };
@@ -22,7 +23,7 @@ const tres: Lugar = v => {
 };
 
 const patamar: Lugar = v => {
-  const Y = -2.95, X = 5.75, R = 1.3, H = 2.1, B = Y + .95; chao(v, Y, '#4a3428', '#241812'); const po = poeira(v, 120, '#ffe8c0', .018); v.malha(new THREE.CylinderGeometry(.16, .2, .4, 34), METAL, { em: [X, Y + .2, 0] }); v.malha(new THREE.CylinderGeometry(.42, .46, .1, 44), METAL, { em: [X, Y + .05, 0] }); chama(v, .2, .52, { em: [X, Y + .38, 0] }); v.malha(new THREE.TorusGeometry(R * .9, .035, 12, 90).rotateX(PI / 2), METAL, { em: [X, B - .02, 0] }); for (let i = 0; i < 3; i++) { const a = i * PI * 2 / 3 + .5; v.tubo([v3(X + cos(a) * R * .9, B, sin(a) * R * .9), v3(X + cos(a) * R * 1.02, (B + Y) / 2, sin(a) * R * 1.02), v3(X + cos(a) * R * 1.12, Y, sin(a) * R * 1.12)], .03, METAL, {}, 20, 10); }
+  const Y = -2.95, X = 5.75, R = 1.3, H = 2.1, B = Y + .95; chao(v, Y, '#4a3428', '#241812'); const po = poeira(v, 120, '#ffe8c0', .018); bico(v, .62, { em: [X, Y, 0] }, .42); v.malha(new THREE.TorusGeometry(R * .9, .035, 12, 90).rotateX(PI / 2), METAL, { em: [X, B - .02, 0] }); for (let i = 0; i < 3; i++) { const a = i * PI * 2 / 3 + .5; v.tubo([v3(X + cos(a) * R * .9, B, sin(a) * R * .9), v3(X + cos(a) * R * 1.02, (B + Y) / 2, sin(a) * R * 1.02), v3(X + cos(a) * R * 1.12, Y, sin(a) * R * 1.12)], .03, METAL, {}, 20, 10); }
   vidro(v, copo(R, H), { em: [X, B, 0] }); const agua = v.malha(new THREE.CylinderGeometry(R * .97, R * .95, 1, 80).translate(0, .5, 0), AGUA, { em: [X, B + .08, 0], ordem: 5 }), n = 9, cubo = caixa(.52, .52, .52, .3, 14), C = Array.from({ length: n }, (_, i) => { const a = i * 2.4, r = i < 6 ? .72 : .3; return { m: v.malha(cubo, GELO, { em: [X, B, 0], ordem: 6 }), x: cos(a) * r, z: sin(a) * r * .85, y: i < 6 ? .02 : .38, g: v.entre(0, 3) }; });
   const T = termometro(v, 2.7, { em: [X + 1.95, Y + .6, .5] }, '#ff4a3a', .11); v.tubo([v3(X + 1.95, Y + .5, .5), v3(X + 1.8, Y + .4, .4), v3(X + 1.35, B + .5, .25)], .02, METAL, {}, 30, 8); v.ponto('zero', () => v3(X + 2.1, Y + .6 + T.y(.42), .6)); v.ponto('gelo', () => C[0].m.position); v.ponto('fogo', () => v3(X + .15, Y + .65, .3));
   return t => { po(t); const u = ciclo(t, 15, .45), k = suave(trecho(u, .12, .86)), nivel = mistura(.85, 1.25, k); agua.scale.y = nivel; C.forEach((c, i) => { const s = Math.max(.001, 1 - k * (1 + .12 * sin(i * 3)) * 1.02) ** .6, b = .03 * sin(t * 1.2 + c.g); c.m.position.set(X + c.x, B + nivel - .02 + c.y * s + b, c.z); c.m.scale.setScalar(Math.max(.001, s)); c.m.rotation.set(.2 * sin(t * .5 + c.g), c.g + t * .05, .2 * cos(t * .4 + c.g)); }); T.marca(u < .12 ? mistura(.3, .42, u / .12) : .42 + .12 * trecho(u, .88, 1)); };
@@ -68,7 +69,7 @@ const fases: Lugar = v => {
 
 const plano = vista(15, 12, 10.2, [5.5, -1.1, 0]);
 export const estadosFisicos: Mergulho = {
-  id: 'summary-quimica-composicao-da-materia-estados-fisicos', materia: 'quimica', orgaos: ['destilador'], nome: 'O que o termômetro conta sobre a matéria',
+  id: 'summary-quimica-composicao-da-materia-estados-fisicos', materia: 'quimica', orgaos: ['bunsen', 'destilador', 'termometro'], nome: 'O que o termômetro conta sobre a matéria',
   atos: [
     { trilho: 'Três estados', quando: 'A mesma molécula', onde: 'Em três frascos', titulo: ['Presa, solta', 'ou à vontade.'], tom: 'profundo', lugar: tres, dura: 12,
       texto: 'Nos três frascos só há água. No sólido, cada molécula vibra no seu lugar: forma e volume fixos. No líquido, elas escorregam umas pelas outras: o volume é fixo, a forma é a do frasco. No gás, a atração quase não conta, e elas ocupam todo o espaço.',

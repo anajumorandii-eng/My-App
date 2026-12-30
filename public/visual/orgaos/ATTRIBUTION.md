@@ -383,5 +383,15 @@ reduzidas (`scripts/reduzir-malha-visual.mjs`).
   (https://sketchfab.com/3d-models/apple-50ffb91434ea4d978eaefe03220d36fe).
 - `manga.glb`: "Mango", de Lassi Kaukonen
   (https://sketchfab.com/3d-models/mango-f26a98cfcc9e4941b4215053a6fc855b).
+- `balanca.glb` *: "Vintage Scales of Justice - Game Prop", de mana5677
+  (https://sketchfab.com/3d-models/vintage-scales-of-justice-game-prop-35e04cc167534d7a876112ec1bc87679).
+- `bunsen.glb` *: "Bunsen Burner – Game Ready 3D Model", de J.Galvez
+  (https://sketchfab.com/3d-models/bunsen-burner-game-ready-3d-model-2b35ca4ef8c74664af7a38155ea5af24).
+- `basquete.glb` *: "Standart Basketball-Ball", de Umut Calim
+  (https://sketchfab.com/3d-models/standart-basketball-ball-e3b4e0d9e3864fb584adbacb7a8adeb2).
+- `volante.glb` *: "Volvo S60 Steering Wheel", de bad_decision_works
+  (https://sketchfab.com/3d-models/volvo-s60-steering-wheel-f987c309dbb64e3da1090f1e197e26cf).
 - `destilador.glb` *: "Distillation Apparatus", de Wambua
   (https://sketchfab.com/3d-models/distillation-apparatus-b39ca40fde794da6821fe148b48d0bc5).
+- `termometro.glb`: "Termómetro de inmersión", de AnderLoan
+  (https://sketchfab.com/3d-models/termometro-de-inmersion-08395eb426b645819e30ca00fc9e15e0).

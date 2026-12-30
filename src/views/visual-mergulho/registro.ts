@@ -87,6 +87,12 @@ export const MERGULHOS: Record<string, Cena> = {
   'summary-quimica-polaridade-das-ligacoes-e-das-moleculas': cena(() => import('./roteiros/polaridade').then(m => m.polaridade)),
   'summary-quimica-interacoes-intermoleculares': cena(() => import('./roteiros/interacoesIntermoleculares').then(m => m.interacoesIntermoleculares)),
   'summary-quimica-composicao-da-materia-estados-fisicos': cena(() => import('./roteiros/estadosFisicos').then(m => m.estadosFisicos)),
+  'summary-quimica-organizacao-da-tabela-periodica-dos-elementos': cena(() => import('./roteiros/tabelaPeriodica').then(m => m.tabelaPeriodica)),
+  'summary-quimica-massa-atomica-mol-e-massa-molar': cena(() => import('./roteiros/massaEMol').then(m => m.massaEMol)),
+  'summary-quimica-estequiometria-leis-ponderais': cena(() => import('./roteiros/leisPonderais').then(m => m.leisPonderais)),
+  'summary-quimica-calculos-estequiometricos': cena(() => import('./roteiros/estequiometria').then(m => m.estequiometria)),
+  'summary-quimica-determinacao-de-formulas-quimicas': cena(() => import('./roteiros/formulas').then(m => m.formulas)),
+  'summary-quimica-transformacoes-fisicas-e-quimicas-e-balanceamento-de-equacoes': cena(() => import('./roteiros/transformacoes').then(m => m.transformacoes)),
   'summary-biologia-virus': cena(() => import('./roteiros/virus').then(m => m.virusEm3D)),
   'summary-biologia-origem-da-vida-e-as-primeiras-celulas': cena(() => import('./roteiros/origemDaVida').then(m => m.origemDaVida)),
 };
