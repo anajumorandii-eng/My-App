@@ -186,6 +186,12 @@ reduzidas (`scripts/reduzir-malha-visual.mjs`).
   (https://sketchfab.com/3d-models/blue-and-yellow-macaw-ara-ararauna-027e6f37b2124bcab6a41635f6b5c699).
 - `tucano.glb` *: ""Jungle" (Day 22 of SculptJanuary2019)", de Artifizzual
   (https://sketchfab.com/3d-models/jungle-day-22-of-sculptjanuary2019-a313530e34bc4b5ab152df14775e58aa).
+- `arvore-torta.glb` *: "Old Tree", de gelmi.com.br
+  (https://sketchfab.com/3d-models/old-tree-5793911821d04f73926ac4ab1d46727a).
+- `orelha-de-pau.glb` *: "Shelf Mushroom", de RISD Nature Lab
+  (https://sketchfab.com/3d-models/shelf-mushroom-99d4e8471c9e48b189e1dc69f8251d6e).
+- `ovo-pintado.glb` *: "Razorbill Egg", de Scarborough Museums Trust
+  (https://sketchfab.com/3d-models/razorbill-egg-da21d5007d2149f6b558ed53ca430783).
 - `lagarto.glb` *: "CC0 ニホンカナヘビ 🦎 Japanese Grass Lizard", de ffish.asia / floraZia.com
   (https://sketchfab.com/3d-models/cc0-japanese-grass-lizard-8ec4811184f34fc5b6699eca34008f68).
 - `cagado.glb` *: "CC0 ニホンイシガメ 🐢 ♀ Japanese Pond Turtle", de ffish.asia / floraZia.com
@@ -200,3 +206,7 @@ reduzidas (`scripts/reduzir-malha-visual.mjs`).
   (https://sketchfab.com/3d-models/bat-kelelawar-01a0487f34fd4c6598159d2c55259dca).
 - `esqueleto-morcego.glb` *: "Flying Fox Skeleton", de westerly
   (https://sketchfab.com/3d-models/flying-fox-skeleton-41657ab5cc78442889de5a72cfd6814d).
+- `beija-flor.glb` *: "Swallow-tailed Hummingbird", de gelmi.com.br
+  (https://sketchfab.com/3d-models/swallow-tailed-hummingbird-db761226ef2b41b5b6dbdae5a80e715b).
+- `gaivota.glb` *: "seagull v1", de Julian Johnson-Mortimer
+  (https://sketchfab.com/3d-models/seagull-v1-f3fa166ff6bd4ffe8133f6f6eed74d64).

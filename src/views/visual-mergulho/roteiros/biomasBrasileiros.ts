@@ -26,18 +26,13 @@ const serapilheira: Lugar = v => {
   v.ponto('folhas', () => v3(6, Y + .12, zf - .2)); v.ponto('raiz', () => v3(4.9, Y - .28, zf + .2)); v.ponto('solo', () => v3(6.4, -2.6, zf + .1)); return t => { po(t); F.passo(t * .2); T.passo(t); S.passo(t); sobe(t); lava(t); cai(t); };
 };
 
-/** Árvore torta do Cerrado: casca grossa, galho que muda de rumo e folha só na ponta. */
-function torta(v: Vivo, x: number, y: number, z: number, k: number, s: number) {
-  const p = (a: number, b: number, c = 0) => v3(x + s * a * k, y + b * k, z + c * k), T = [p(0, -.1), p(.12, .5), p(-.2, 1), p(.1, 1.5), p(-.05, 1.95)]; raiz(v, T, .23 * k, .12 * k, CASCA, 60, 22);
-  const G = [[p(-.2, 1), p(-.55, 1.25, .1), p(-.7, 1.7, .15), p(-1.15, 1.95, .1)], [p(.1, 1.5), p(.55, 1.6, -.1), p(.7, 2.05, -.1), p(1.15, 2.25, 0)], [p(-.05, 1.95), p(-.2, 2.3, .1), p(.1, 2.7, 0), p(0, 3, 0)], [p(.12, .5), p(.5, .85, .2), p(.55, 1.2, .3), p(.85, 1.35, .3)]]; for (const g of G) raiz(v, g, .11 * k, .045 * k, CASCA, 40, 14); return G.map(g => g[3]);
-}
 const cerrado: Lugar = v => {
   const Y = -1.15, zf = .5; corte(v, Y, zf, 'cor = mix(vec3(.42, .16, .07), vec3(.72, .27, .11), smoothstep(.1, .7, fundo)); float agua = smoothstep(2.35, 2.75, fundo); cor = mix(cor, vec3(.12, .42, .62) * (.7 + .5 * g.r), agua); aceso += .05 * agua;', { cor: '#8a5a34', mancha: '#4e2e1a' });
-  const pontas = [torta(v, 4.6, Y, -.6, 1.02, 1), torta(v, 9, Y, -2, .95, -1), torta(v, .6, Y, -3.4, .9, 1)].flat(), copas = pontas.map((p, i) => bosque(v, 'arbusto', 1.75, [[p.x, p.z, i % 4 === 3 ? .7 : 1, i * 1.7], [p.x + .35, p.z + .2, .75, i + 3], [p.x - .35, p.z - .15, .8, i * 2.3 + 1]], p.y - .45, { cor: '#b4d468', borda: '#f0ffc0', contorno: .25 }));
+  const A = bosque(v, 'arvore-torta', 5.4, [[4.6, -.7, 1, .5], [9.1, -2, 1.02, 3.4], [.4, -3.6, 1.1, 5]], Y, { cor: '#ffffff', contorno: .3, borda: '#fff0c8', pinta: 'cor = pow(cor, vec3(.8)) * 1.25;' }, .2);
   const fogo = [[7, -.9], [7.7, -1.4], [8.5, -.8], [9.4, -1.1], [10.2, -.7]].map(([x, z], i) => [x, Y - .02, z, .5 + .2 * (i % 3)] as const); labaredas(v, fogo.flatMap(([x, y, z, h]) => [[x, y, z, h], [x + .3, y, z + .12, h * .7]] as const)); const fumo = novelo(v, [[8, Y + .4, -1.2], [9.4, Y + .4, -1.2]], 14, '#8a827a', { sobe: 2.6, incha: .6, vento: 1.4, denso: .2 }), C = capinzal(v, espalha(v, 130, [-2, 12], [-7, .3], .4, [.6, 1.1]), Y, 1.15, ['#d8b860', '#c8a450', '#e0c878']);
   const t0 = criatura(v, 'tatu', 1.35, { em: [6.5, 0, -.1], gira: [0, .25, 0] }, { contorno: .4 }); encosta(t0, Y - .02); for (const [x, s] of [[4.6, 1], [4.6, -1], [4.75, .3], [9, -.8]] as const) raiz(v, [v3(x, Y + .05, zf - .5), v3(x + .1 * s, Y - .6, zf + .06), v3(x + .45 * s, Y - 1.4, zf + .15), v3(x + .4 * s, Y - 2.1, zf + .12), v3(x + .75 * s, Y - 2.95, zf + .1)], .15, .025, RAIZ, 60, 12);
   const agua = corrente(v, GOTA.g, GOTA.o, 26, .05, (i, u) => { const s = [1, -1, .3][i % 3], x = i % 3 === 2 ? 4.75 : 4.6, k = 1 - u; return v3(x + s * .75 * k * (.6 + .4 * k) + .04 * sin(i), Y - 2.95 * k + .1, zf + .3); }, .09), po = poeira(v, 50, '#ffe0a8', .02);
-  v.ponto('casca', () => v3(4.65, Y + .75, -.3)); v.ponto('raiz', () => v3(5, Y - 1.35, zf + .2)); v.ponto('fogo', () => v3(8.6, Y + .65, -.8)); v.ponto('agua', () => v3(7.4, Y - 2.85, zf + .1)); return t => { po(t); copas.forEach(c => c.passo(t)); C.passo(t); fumo.passo(t); agua(t); };
+  v.ponto('casca', () => v3(4.6, Y + .75, -.4)); v.ponto('raiz', () => v3(5, Y - 1.35, zf + .2)); v.ponto('fogo', () => v3(8.6, Y + .65, -.8)); v.ponto('agua', () => v3(7.4, Y - 2.85, zf + .1)); return t => { po(t); A.passo(t); C.passo(t); fumo.passo(t); agua(t); };
 };
 
 const atlantica: Lugar = v => {
@@ -69,7 +64,7 @@ const pantanal: Lugar = v => {
 };
 
 export const biomasBrasileiros: Mergulho = {
-  id: 'summary-biologia-biomas-brasileiros', materia: 'biologia', nome: 'Seis jeitos de lidar com a água', orgaos: ['arvore', 'arara', 'arbusto', 'folhas-secas', 'samambaia', 'capim-seco', 'tatu', 'pedra-musgo', 'tucano', 'arvore-seca', 'cacto', 'vaca', 'butia', 'ninfeia', 'jacare', 'garca', 'capivara'],
+  id: 'summary-biologia-biomas-brasileiros', materia: 'biologia', nome: 'Seis jeitos de lidar com a água', orgaos: ['arvore', 'arara', 'arbusto', 'folhas-secas', 'samambaia', 'capim-seco', 'arvore-torta', 'tatu', 'pedra-musgo', 'tucano', 'arvore-seca', 'cacto', 'vaca', 'butia', 'ninfeia', 'jacare', 'garca', 'capivara'],
   atos: [
     { trilho: 'Amazônia', quando: 'Todo dia, o ano todo', onde: 'Na altura das copas', titulo: ['A floresta', 'faz a própria chuva.'], tom: 'mata', lugar: amazonia, dura: 14,
       texto: 'É o maior bioma, com cerca de 49% do país. Quente e úmida, a mata fica verde o ano inteiro. As raízes puxam água e as folhas a devolvem ao ar: é a evapotranspiração. Esse vapor viaja nos rios voadores, é desviado pelos Andes e vira chuva no Centro-Sul.',

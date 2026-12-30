@@ -62,7 +62,8 @@ const degraus: Lugar = v => {
 const ninho: Lugar = v => {
   const Y = -2.25, pau: OpcoesDoTecido = { cor: '#8a6a48', mancha: '#4a3626', manchas: .7, relevo: .8, grao: 3, contorno: .3, borda: '#e8cca0', lustro: .1 }; chao(v, -5, '#5a6a3a', '#34421f'); for (let i = 0; i < 150; i++) { const a = v.entre(0, 6.28), r = v.entre(1.2, 2.55), c = v3(5.6 + cos(a) * r * 1.25, Y + (r - 1.2) * .42 + v.entre(-.5, .12), sin(a) * r * .85), d = v3(-sin(a) + v.entre(-.5, .5), v.entre(-.25, .3), cos(a) + v.entre(-.5, .5)).normalize().multiplyScalar(v.entre(.5, 1.1)); raiz(v, [c.clone().sub(d), c.clone().add(v3(0, v.entre(-.1, .12), 0)), c.clone().add(d)], v.entre(.03, .065), .015, i % 3 ? pau : { ...pau, cor: '#a88a62' }, 10, 7); }
   const palha = bosque(v, 'capim-seco', 1.2, espalha(v, 70, [3.9, 7.3], [-1.1, 1.1], .2, [.5, .8]), Y - .28); const E = criatura(v, 'ovo', 2.15, { em: [5.9, 0, .55], gira: [0, -.35, 0] }, { lustro: .25, contorno: .5, pinta: 'float l = dot(cor, vec3(.4)); cor = mix(vec3(.95, .9, .82) * (.35 + 1.1 * l), vec3(.42, .26, .14), smoothstep(.52, .62, texture(ruido, vP * 1.3).r) * .55);' }); encosta(E, Y - .05);
-  const inteiro = bola(.5, 40); inteiro.scale(1, 1.25, 1); v.malha(inteiro, { cor: '#efe4d2', mancha: '#6a4628', manchas: .55, relevo: .12, grao: 1.8, contorno: .5, lustro: .3 }, { em: [4.4, Y + .42, .1], gira: [.4, 0, 1.1] }); const ag = criatura(v, 'aguia', 5.2, { em: [8.2, 0, -2.4], gira: [0, PI - .5, 0] }, { contorno: .45 }); encosta(ag, Y - 1.1); raiz(v, [v3(-3, -3.4, -1), v3(3, -3, -.4), v3(7, -3.1, -1), v3(13, -2.4, -2)], .55, .4, pau, 60, 20);
+  // O modelo é de um ovo de torda, que é pintado; o da águia é branco liso, então a cor das manchas sai.
+  criatura(v, 'ovo-pintado', 1.5, { em: [4.4, Y + .42, .1], gira: [.4, 0, 1.1] }, { contorno: .4, lustro: .3, relevo: .06, pinta: 'cor = vec3(.93, .88, .79) * (.94 + .06 * smoothstep(.1, .7, dot(cor, vec3(.34))));' }); const ag = criatura(v, 'aguia', 5.2, { em: [8.2, 0, -2.4], gira: [0, PI - .5, 0] }, { contorno: .45 }); encosta(ag, Y - 1.1); raiz(v, [v3(-3, -3.4, -1), v3(3, -3, -.4), v3(7, -3.1, -1), v3(13, -2.4, -2)], .55, .4, pau, 60, 20);
   const M = bosque(v, 'arvore', 7, [[-1, -11, 1, 0], [4, -13, 1.1, 2], [9.6, -11, 1, 4], [13, -14, 1.1, 1]], -5, {}, .08), N = nuvem3(v, [[2.4, 2.2, -12, 1.4], [8.6, 2.7, -13, 1.6]], 16), po = poeira(v, 40, '#fff2d0', .02); palha.passo(0);
   v.ponto('casca', () => v3(6.4, Y + .85, .7)); v.ponto('ovo', () => v3(4.4, Y + .85, .3)); v.ponto('aguia', () => v3(7.6, .65, -1.6)); return t => { po(t); M.passo(t); N.passo(t); };
 };
@@ -77,7 +78,7 @@ const mercurio: Lugar = v => {
 };
 
 export const biomagnificacao: Mergulho = {
-  id: 'bio-ecologia-biomagnificacao', materia: 'biologia', nome: 'O que sobe na cadeia', orgaos: ['copepode', 'peixe', 'atum', 'aguia', 'ovo', 'capim-seco', 'arvore'],
+  id: 'bio-ecologia-biomagnificacao', materia: 'biologia', nome: 'O que sobe na cadeia', orgaos: ['copepode', 'peixe', 'atum', 'aguia', 'ovo', 'ovo-pintado', 'capim-seco', 'arvore'],
   atos: [
     { trilho: 'A molécula', quando: 'Anos depois do uso', onde: 'Numa molécula de DDT', titulo: ['Ninguém consegue', 'desmontar isto.'], tom: 'nucleo', lugar: molecula, dura: 13,
       texto: 'O DDT foi usado como inseticida em lavouras e casas. Suas ligações com cloro são difíceis de quebrar, por isso ele dura décadas no ambiente: é persistente. Ele quase não se mistura com água, mas se dissolve em gordura. Guarde essas duas propriedades, porque tudo começa nelas.',
