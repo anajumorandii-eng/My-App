@@ -210,3 +210,7 @@ reduzidas (`scripts/reduzir-malha-visual.mjs`).
   (https://sketchfab.com/3d-models/swallow-tailed-hummingbird-db761226ef2b41b5b6dbdae5a80e715b).
 - `gaivota.glb` *: "seagull v1", de Julian Johnson-Mortimer
   (https://sketchfab.com/3d-models/seagull-v1-f3fa166ff6bd4ffe8133f6f6eed74d64).
+- `barbeiro.glb` *: "CC0 ヨコヅナサシガメ Yokozuna Assassin Bug, A. dohrni", de ffish.asia / floraZia.com
+  (https://sketchfab.com/3d-models/cc0-yokozuna-assassin-bug-a-dohrni-7e3d97733da045ae8633906d99aae99c).
+- `mosquito.glb` *: "Aedes aegypti - Adult female - CT Scan", de etainproject
+  (https://sketchfab.com/3d-models/aedes-aegypti-adult-female-ct-scan-23e2e8fc30ea43599dd1711f541394bf).
