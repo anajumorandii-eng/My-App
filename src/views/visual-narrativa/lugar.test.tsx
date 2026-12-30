@@ -68,7 +68,7 @@ it('sair da cena por outro caminho desfaz a tela cheia', () => {
 
 it('só narrativa e mergulho viram a página inteira', () => {
   expect(temLugar('summary-biologia-acidos-nucleicos')).toBe(true); expect(temLugar('bio-ecologia-introducao')).toBe(true);
-  expect(temLugar('summary-quimica-geometria-molecular')).toBe(false);
+  expect(temLugar('summary-fisica-velocidade-vetorial')).toBe(false);
 });
 
 const canais = (h: string) => [1, 3, 5].map(n => parseInt(h.slice(n, n + 2), 16));
