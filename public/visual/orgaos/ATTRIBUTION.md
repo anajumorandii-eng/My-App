@@ -120,3 +120,35 @@ reduzidas (`scripts/reduzir-malha-visual.mjs`).
   (https://sketchfab.com/3d-models/flavoparmelia-caperata-lichen-scan-67d27b7f85eb4d42817175d1a9dd7e9c).
 - `montanha.glb` *: "Snowy Mountain V1", de JayT3D
   (https://sketchfab.com/3d-models/snowy-mountain-v1-cf9d16b2889a4efcae4960ba3ba9ec9c).
+- `arvore.glb` *: "Realistic HD Northern red oak (1/138)", de PlantCatalog
+  (https://sketchfab.com/3d-models/realistic-hd-northern-red-oak-1138-27273f13d90a45e5b88365d12aa8934f).
+- `muda.glb` *: "Realistic HD Northern red oak seedlings (7/12)", de PlantCatalog
+  (https://sketchfab.com/3d-models/realistic-hd-northern-red-oak-seedlings-712-ed3a12b9bdfd44e8a498801f5beb9704).
+- `arbusto.glb` *: "Realistic HD Common fig tree (27/30)", de PlantCatalog
+  (https://sketchfab.com/3d-models/realistic-hd-common-fig-tree-2730-a7f5dbc225bf46859cfb20adb052ae7f).
+- `samambaia.glb` *: "Realistic HD Male fern (10/50)", de PlantCatalog
+  (https://sketchfab.com/3d-models/realistic-hd-male-fern-1050-5b2ca5a034be4a0cac63fa4e213e9589).
+- `butia.glb` *: "Realistic HD Jelly palm (10/15)", de PlantCatalog
+  (https://sketchfab.com/3d-models/realistic-hd-jelly-palm-1015-20d1ff43f17647f1885c26964d171d0a).
+- `arvore-seca.glb` *: "Realistic HD Northern red oak (126/138)", de PlantCatalog
+  (https://sketchfab.com/3d-models/realistic-hd-northern-red-oak-126138-43f238c3c4c74a23a172920c8adaba94).
+- `cacto.glb` *: "Realistic HD Candelabra tree (1/40)", de PlantCatalog
+  (https://sketchfab.com/3d-models/realistic-hd-candelabra-tree-140-0ecb4a905ebb438fa989edae8de9c5dc).
+- `palma.glb` *: "Realistic HD Barbary fig (8/54)", de PlantCatalog
+  (https://sketchfab.com/3d-models/realistic-hd-barbary-fig-854-e50ee2d6280a4e738a69a62dc4f262f4).
+- `folhas-secas.glb` *: "Realistic HD Red oak leaf litter (13/36)", de PlantCatalog
+  (https://sketchfab.com/3d-models/realistic-hd-red-oak-leaf-litter-1336-09adf72b55df4a3ca32de73d456e6091).
+- `toco.glb` *: "Realistic HD Colorado Blue spruce (43/43)", de PlantCatalog
+  (https://sketchfab.com/3d-models/realistic-hd-colorado-blue-spruce-4343-5a875389428a43d38a051c5acba156c0).
+- `vaca.glb` *: "Cow frame test", de Nyilonelycompany
+  (https://sketchfab.com/3d-models/cow-frame-test-c5782e43dcf442718a25b49bed00f582).
+- `garca.glb` *: "Grey Heron – Standing Rigged Bird", de Pigcraft
+  (https://sketchfab.com/3d-models/grey-heron-standing-rigged-bird-0b1f566f0caf4522ad3c87fa5bbb275e).
+- `aguia.glb` *: "African Fish-eagle", de The Watt Institution
+  (https://sketchfab.com/3d-models/african-fish-eagle-1042f70899c043df86cccb19b6260e04).
+- `pedra-musgo.glb` *: "Mossy wet stone 1", de 3dhdscan
+  (https://sketchfab.com/3d-models/mossy-wet-stone-1-2a8274b2560c4c679891ff6db496877e).
+- `capim-seco.glb`: "Dry grass", de Pixel-bit
+  (https://sketchfab.com/3d-models/dry-grass-d1484537470441b999d37077aeb9b47a).
+- `chamines.glb` *: "Industrial Smoke Stacks", de FrodoUndead
+  (https://sketchfab.com/3d-models/industrial-smoke-stacks-ffaf6bfbd8b84eb985dee2a35ba79440).

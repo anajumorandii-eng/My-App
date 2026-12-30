@@ -8,7 +8,7 @@ import { clone } from 'three/examples/jsm/utils/SkeletonUtils.js';
  * bolas e canos. O roteiro diz em `orgaos` quais precisa, e a cena só abre com
  * eles prontos.
  */
-export type NomeDoOrgao = 'coracao' | 'coracao-aberto' | 'pulmoes' | 'torax' | 'diafragma' | 'alveolos' | 'cerebro' | 'abdome' | 'estomago' | 'rim-aberto' | 'rins' | 'corpusculo' | 'peixe' | 'capivara' | 'galinha' | 'nervos' | 'vertebra' | 'mao' | 'olho' | 'olho-corte' | 'orelha' | 'ouvido' | 'hipofise' | 'tireoide' | 'pancreas' | 'adrenal-corte' | 'utero' | 'caranguejo' | 'corpo' | 'braco' | 'joelho' | 'embriao' | 'figado' | 'vagem' | 'drosofila' | 'drosofila-leve' | 'gata' | 'coelho' | 'ovelha' | 'labrador' | 'ervilha-de-cheiro' | 'girafa' | 'acacia' | 'trilobita' | 'amonite' | 'tentilhao' | 'braco-humano' | 'asa-morcego' | 'nadadeira-baleia' | 'pata-cavalo' | 'mariposa' | 'mariposa-escura' | 'tronco' | 'montanha';
+export type NomeDoOrgao = 'coracao' | 'coracao-aberto' | 'pulmoes' | 'torax' | 'diafragma' | 'alveolos' | 'cerebro' | 'abdome' | 'estomago' | 'rim-aberto' | 'rins' | 'corpusculo' | 'peixe' | 'capivara' | 'galinha' | 'nervos' | 'vertebra' | 'mao' | 'olho' | 'olho-corte' | 'orelha' | 'ouvido' | 'hipofise' | 'tireoide' | 'pancreas' | 'adrenal-corte' | 'utero' | 'caranguejo' | 'corpo' | 'braco' | 'joelho' | 'embriao' | 'figado' | 'vagem' | 'drosofila' | 'drosofila-leve' | 'gata' | 'coelho' | 'ovelha' | 'labrador' | 'ervilha-de-cheiro' | 'girafa' | 'acacia' | 'trilobita' | 'amonite' | 'tentilhao' | 'braco-humano' | 'asa-morcego' | 'nadadeira-baleia' | 'pata-cavalo' | 'mariposa' | 'mariposa-escura' | 'tronco' | 'montanha' | 'arvore' | 'muda' | 'arbusto' | 'samambaia' | 'butia' | 'arvore-seca' | 'cacto' | 'palma' | 'folhas-secas' | 'toco' | 'vaca' | 'garca' | 'aguia' | 'pedra-musgo' | 'capim-seco' | 'chamines';
 /** Título, autoria e endereço no Sketchfab. A licença exige o crédito visível onde o modelo aparece. */
 export const CREDITO_DO_ORGAO: Record<NomeDoOrgao, readonly [string, string, string]> = {
   coracao: ['Realistic Human Heart', 'neshallads', '3f8072336ce94d18b3d0d055a1ece089'],
@@ -30,6 +30,22 @@ export const CREDITO_DO_ORGAO: Record<NomeDoOrgao, readonly [string, string, str
   vertebra: ['Fourth Cervical Vertebra', 'UNCG Imaging Lab', '7c5e902085294a6fa9fda5cc775e0e17'],
   mao: ['Women\'s Hand (Right)', 'Sept', '99d8b27459614a2b96b1f1dcd34d92a2'],
   olho: ['Eyeball - Photorealistic', 'TrentPierce', '5c4565daf20e488fad8e0e4335c5c60a'],
+  chamines: ['Industrial Smoke Stacks', 'FrodoUndead', 'ffaf6bfbd8b84eb985dee2a35ba79440'],
+  'capim-seco': ['Dry grass', 'Pixel-bit', 'd1484537470441b999d37077aeb9b47a'],
+  'pedra-musgo': ['Mossy wet stone 1', '3dhdscan', '2a8274b2560c4c679891ff6db496877e'],
+  aguia: ['African Fish-eagle', 'The Watt Institution', '1042f70899c043df86cccb19b6260e04'],
+  garca: ['Grey Heron – Standing Rigged Bird', 'Pigcraft', '0b1f566f0caf4522ad3c87fa5bbb275e'],
+  vaca: ['Cow frame test', 'Nyilonelycompany', 'c5782e43dcf442718a25b49bed00f582'],
+  toco: ['Realistic HD Colorado Blue spruce (43/43)', 'PlantCatalog', '5a875389428a43d38a051c5acba156c0'],
+  'folhas-secas': ['Realistic HD Red oak leaf litter (13/36)', 'PlantCatalog', '09adf72b55df4a3ca32de73d456e6091'],
+  palma: ['Realistic HD Barbary fig (8/54)', 'PlantCatalog', 'e50ee2d6280a4e738a69a62dc4f262f4'],
+  cacto: ['Realistic HD Candelabra tree (1/40)', 'PlantCatalog', '0ecb4a905ebb438fa989edae8de9c5dc'],
+  'arvore-seca': ['Realistic HD Northern red oak (126/138)', 'PlantCatalog', '43f238c3c4c74a23a172920c8adaba94'],
+  butia: ['Realistic HD Jelly palm (10/15)', 'PlantCatalog', '20d1ff43f17647f1885c26964d171d0a'],
+  samambaia: ['Realistic HD Male fern (10/50)', 'PlantCatalog', '5b2ca5a034be4a0cac63fa4e213e9589'],
+  arbusto: ['Realistic HD Common fig tree (27/30)', 'PlantCatalog', 'a7f5dbc225bf46859cfb20adb052ae7f'],
+  muda: ['Realistic HD Northern red oak seedlings (7/12)', 'PlantCatalog', 'ed3a12b9bdfd44e8a498801f5beb9704'],
+  arvore: ['Realistic HD Northern red oak (1/138)', 'PlantCatalog', '27273f13d90a45e5b88365d12aa8934f'],
   montanha: ['Snowy Mountain V1', 'JayT3D', 'cf9d16b2889a4efcae4960ba3ba9ec9c'],
   tronco: ['Flavoparmelia caperata Lichen Scan', 'James', '67d27b7f85eb4d42817175d1a9dd7e9c'],
   'mariposa-escura': ['Peppered moth var. carbonaria', 'The Watt Institution', '1137e106b18047218e869d39b712d560'],
