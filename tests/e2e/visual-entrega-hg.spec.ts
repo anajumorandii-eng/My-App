@@ -51,8 +51,10 @@ for (const width of [390,834,1366]) for (const theme of ['light','dark']) for (c
       // O palco 3D abre primeiro em Explorar; esta suíte confere a cena autoral,
       // que fica na vista Esquema, a um toque dele.
       // A moldura do capítulo entra depois do título (AnimatePresence troca a cena
-      // em seguida); sem esperar por ela, o botão ainda não existe.
-      await expect(page.locator(`[data-chapter-scene="${chapter.id}"]`)).toBeAttached();
+      // em seguida); sem esperar por ela, o botão ainda não existe. Ela depende do
+      // mesmo quadro lento que segura o título: medida em 3 s fora do CI, passou dos
+      // 5 s padrão em Movimentos da Terra.
+      await expect(page.locator(`[data-chapter-scene="${chapter.id}"]`)).toBeAttached({timeout:30_000});
       const esquema = page.getByRole('button', {name:'Esquema'});
       if(await esquema.count() && await esquema.getAttribute('aria-pressed') !== 'true') await esquema.click();
       const board = page.locator('[data-testid="visual-study-board"], .tc-scene, .topic-studio').first();
