@@ -1,7 +1,8 @@
 import type { LuzDoAto, Narrativa } from './tipos';
+import type { Mergulho } from '../visual-mergulho/tipos';
 
 export type TemaDaNarrativa = 'noite' | 'caderno';
-type Materia = Narrativa['materia'];
+type Materia = Narrativa['materia'] | Mergulho['materia'];
 
 /** Acento por matéria nos dois temas; o teste mede contraste contra o painel. */
 export const ACENTO: Record<Materia, Record<TemaDaNarrativa, string>> = {
@@ -12,6 +13,7 @@ export const ACENTO: Record<Materia, Record<TemaDaNarrativa, string>> = {
   atualidades: { noite: '#f5868a', caderno: '#a3321c' },
   literatura: { noite: '#eba4c4', caderno: '#8a2d58' },
   entendimento: { noite: '#9fd8cf', caderno: '#1f6a64' }, gramatica: { noite: '#e8b98a', caderno: '#8a4a1e' }, redacao: { noite: '#f2a8b0', caderno: '#98303e' }, ingles: { noite: '#a8c4f0', caderno: '#2a4a8a' },
+  biologia: { noite: '#c5e58c', caderno: '#2c6847' }, quimica: { noite: '#eda57a', caderno: '#8c4519' }, fisica: { noite: '#93b9ff', caderno: '#2a55a5' },
 };
 export const CASCA = {
   noite: { bg: '#14110f', painel: '#1e1a17', tinta: '#f6eee2', suave: '#c3b6a6', sobre: '#1d120d', linha: '#f6eee226' },

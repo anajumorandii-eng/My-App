@@ -51,6 +51,8 @@ export function criarAmbiente(ctx: BaseAudioContext): Ambiente {
       case 'sino': cada(4.5, 7, t => { for (const [m, g] of [[1, .1], [2.01, .055], [2.76, .04], [5.4, .015]] as const) nota(t, 262 * m, 261 * m, 3.4 / Math.sqrt(m), g); }); break;
       case 'maquinas': cama('lowpass', 240, .8, .55, 2.1, .7); cada(.95, .96, t => { sopro(t, 1400, .1, .2); sopro(t + .47, 800, .13, .16); }); break;
       case 'trem': cama('lowpass', 210, .5, .45); cada(.78, .8, t => { sopro(t, 1700, .06, .2); sopro(t + .17, 1500, .06, .15); }); cada(11, 19, t => { nota(t, 620, 600, 1.1, .05, 'triangle'); nota(t, 740, 720, 1.1, .04, 'triangle'); }); break;
+      case 'dentro': cama('lowpass', 150, .7, .75, .09, .45); cama('bandpass', 330, 2.2, .12, .17, .7); cada(3, 9, t => nota(t, 190 + sorte() * 80, 320 + sorte() * 160, .22, .03)); break;
+      case 'pulso': cada(1.02, 1.04, t => { nota(t, 62, 40, .22, .34); nota(t + .3, 54, 36, .18, .2); }); break;
       case 'tambor': cada(1.18, 1.2, t => { nota(t, 120, 55, .34, .3); nota(t + .3, 130, 60, .2, .17); nota(t + .6, 120, 55, .3, .24); }); break;
     }
     // Os golpes são agendados pouco antes da hora: fila longa soaria depois do ato trocar.
