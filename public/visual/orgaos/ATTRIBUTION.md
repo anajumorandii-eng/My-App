@@ -166,3 +166,9 @@ reduzidas (`scripts/reduzir-malha-visual.mjs`).
   (https://sketchfab.com/3d-models/water-lily-nymphaea-odorata-4c793ce129424a1aa8e05aef5838e269).
 - `cidade.glb` *: "City", de Mateusz Woliński
   (https://sketchfab.com/3d-models/city-1f50f0d6ec5a493d8e91d7db1106b324).
+- `copepode.glb` *: "Plankton #3DSM4", de JuanG3D
+  (https://sketchfab.com/3d-models/plankton-3dsm4-ff5c552cf5d94454b76894b07b3f2698).
+- `atum.glb` *: "CC0 キハダ 🐟 Yellowfin Tuna, Thunnus albacares", de ffish.asia / floraZia.com
+  (https://sketchfab.com/3d-models/cc0-yellowfin-tuna-thunnus-albacares-d4eeea976932414d91fc786ce6cec547).
+- `ovo.glb` *: "S**t happens", de Loïc Norgeot
+  (https://sketchfab.com/3d-models/st-happens-9df0cb94b17a4221bd48ba9d8f225b11).
