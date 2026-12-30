@@ -224,3 +224,9 @@ reduzidas (`scripts/reduzir-malha-visual.mjs`).
   (https://sketchfab.com/3d-models/staghorn-coral-8c14ba2dddcb48cb9650e84fb60260e5).
 - `coral-cerebro.glb` *: "Photorealistic Brain Coral", de Patric Lengacher
   (https://sketchfab.com/3d-models/photorealistic-brain-coral-b474815522af41cdb609899d6e520fac).
+- `perna.glb` *: "Leg foot", de thunk3d.scanner
+  (https://sketchfab.com/3d-models/leg-foot-c045c1887ebe4521a8e51a967cb9818f).
+- `carne.glb`: "Meat raw Rib  game ready model", de KIMMEN_AWIP
+  (https://sketchfab.com/3d-models/meat-raw-rib-game-ready-model-7239ceff0bbf4510afe08656553978e0).
+- `porco.glb`: "lowpoly pig", de fabiotambone
+  (https://sketchfab.com/3d-models/lowpoly-pig-26ae14bd0d2b4650b4bf878ca85ad06a).
