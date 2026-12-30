@@ -164,3 +164,5 @@ reduzidas (`scripts/reduzir-malha-visual.mjs`).
   (https://sketchfab.com/3d-models/old-car-vaz-2107-91270dab9d1a47c7ba7ffaaf8c8b0beb).
 - `ninfeia.glb` *: "Water Lily (Nymphaea Odorata)", de Valery.Li
   (https://sketchfab.com/3d-models/water-lily-nymphaea-odorata-4c793ce129424a1aa8e05aef5838e269).
+- `cidade.glb` *: "City", de Mateusz Woliński
+  (https://sketchfab.com/3d-models/city-1f50f0d6ec5a493d8e91d7db1106b324).
