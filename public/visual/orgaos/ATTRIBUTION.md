@@ -350,3 +350,18 @@ reduzidas (`scripts/reduzir-malha-visual.mjs`).
   (https://sketchfab.com/3d-models/cc0-common-liverwort-m-polymorpha-1308c400e39b4303886c164abd65cf21).
 - `fronde.glb` *: "CC0 ベニシダ？ Autumn Fern, Dryopteris erythrosora", de ffish.asia / floraZia.com
   (https://sketchfab.com/3d-models/cc0-autumn-fern-dryopteris-erythrosora-26eb5b81f4934cba9fd6011e3203ec57).
+- `pinheiro.glb` *: "Pine Tree", de evolveduk
+  (https://sketchfab.com/3d-models/pine-tree-d45218a3fab349e5b1de040f29e7b6f9).
+  (https://sketchfab.com/3d-models/pine-tree-fbd656918d5e4126b82c7b41432aff5f).
+- `pinha.glb` *: "CC0 クロマツ 果実 松ぼっくり大 🌲 Japanese Black Pine", de ffish.asia / floraZia.com
+  (https://sketchfab.com/3d-models/cc0-japanese-black-pine-9703ee257bc640cab9147547f0dacb17).
+- `galho-pinheiro.glb` *: "CC0 アカマツ 🌲 Japanese Red Pine, Pinus densiflora", de ffish.asia / floraZia.com
+  (https://sketchfab.com/3d-models/cc0-japanese-red-pine-pinus-densiflora-1a1634261d494e85903aa24117c15e95).
+- `galho-pinheiro2.glb` *: "CC0 クロマツ 🌲 Japanese Black Pine, P. thunbergii", de ffish.asia / floraZia.com
+  (https://sketchfab.com/3d-models/cc0-japanese-black-pine-p-thunbergii-c834dd713c384e60b1b943b82cd8d8a7).
+- `hibisco.glb` *: "CC0 ハイビスカス🌺 赤 Hibiscus cv. Red", de ffish.asia / floraZia.com
+  (https://sketchfab.com/3d-models/cc0-hibiscus-cv-red-8992b6b94b094a069930104a32d5e9f5).
+- `cerejeira.glb` *: "CC0 桜🌸 ソメイヨシノ Sakura Cherry Blossom", de ffish.asia / floraZia.com
+  (https://sketchfab.com/3d-models/cc0-sakura-cherry-blossom-f5e6f5a985ea4fc2a14ee0b4b37572b5).
+- `abacate.glb` *: "Half avocado", de svnfbgr
+  (https://sketchfab.com/3d-models/half-avocado-36443c0fd59a4b98b3312401c6b9d50c).
