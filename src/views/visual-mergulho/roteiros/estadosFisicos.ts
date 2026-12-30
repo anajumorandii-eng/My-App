@@ -69,7 +69,7 @@ const fases: Lugar = v => {
 
 const plano = vista(15, 12, 10.2, [5.5, -1.1, 0]);
 export const estadosFisicos: Mergulho = {
-  id: 'summary-quimica-composicao-da-materia-estados-fisicos', materia: 'quimica', orgaos: ['bunsen', 'destilador'], nome: 'O que o termômetro conta sobre a matéria',
+  id: 'summary-quimica-composicao-da-materia-estados-fisicos', materia: 'quimica', orgaos: ['bunsen', 'destilador', 'termometro'], nome: 'O que o termômetro conta sobre a matéria',
   atos: [
     { trilho: 'Três estados', quando: 'A mesma molécula', onde: 'Em três frascos', titulo: ['Presa, solta', 'ou à vontade.'], tom: 'profundo', lugar: tres, dura: 12,
       texto: 'Nos três frascos só há água. No sólido, cada molécula vibra no seu lugar: forma e volume fixos. No líquido, elas escorregam umas pelas outras: o volume é fixo, a forma é a do frasco. No gás, a atração quase não conta, e elas ocupam todo o espaço.',

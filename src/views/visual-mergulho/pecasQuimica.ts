@@ -1,6 +1,7 @@
 import * as THREE from 'three';
 import type { OpcoesDoTecido } from './tecido';
 import { v3, type Peca, type Vivo } from './vivo';
+import { malhasDoOrgao } from './orgaos';
 import { bola } from './pecasCelula';
 import { molde } from './pecasBotanica';
 
@@ -84,9 +85,12 @@ export const CARGA: OpcoesDoTecido = { cor: '#ffffff', pintado: true, opaco: .62
 export const emVolta = (centro: Simbolo, vizinhos: readonly Simbolo[], dirs: readonly THREE.Vector3[], d: number, n = 1): { a: Atomo[]; l: Elo[] } => ({ a: [[centro, 0, 0, 0], ...vizinhos.map((s, i) => { const q = dirs[i].clone().normalize().multiplyScalar(d); return [s, q.x, q.y, q.z] as Atomo; })], l: vizinhos.map((_, i) => [0, i + 1, n] as Elo) });
 /** Termômetro de vidro: a coluna sobe com `marca(0 a 1)`; `y(k)` dá a altura da marca. */
 export function termometro(v: Vivo, H: number, p: Peca, cor = '#ff4a3a', r = .085) {
-  const G = v.grupoVazio(p), liq: OpcoesDoTecido = { cor, luz: .45, contorno: .6, borda: '#ffd8d0', lustro: 1, relevo: 0 }, k = r * 2.1; vidro(v, [[.001, -k * 1.9], [k * .75, -k * 1.6], [k, -k * .9], [k * .75, -k * .2], [r, r], [r, H], [r * .7, H + r * .7], [.001, H + r]], { pai: G }, { opaco: .1 });
-  v.malha(bola(k * .82, 36), liq, { em: [0, -k * .9, 0], pai: G }); const c = v.malha(new THREE.CylinderGeometry(r * .42, r * .42, 1, 18).translate(0, .5, 0), liq, { em: [0, -k * .4, 0], pai: G }), n = 21; v.muitas(new THREE.BoxGeometry(1, .012, .012), { cor: '#ffffff', luz: .5, contorno: 0, relevo: 0 }, n, (i, o) => { const g = i % 5 ? .07 : .13; o.scale.x = g; o.position.set(r + .04 + g / 2, H * (.04 + .92 * i / (n - 1)), 0); }, { pai: G });
-  const y = (f: number) => H * (.04 + .92 * f); return { G, y, marca: (f: number) => c.scale.set(1, y(f) + k * .4, 1) };
+  // Termômetro de imersão real: vidro e líquido vêm no mesmo arquivo e se separam pela cor. A coluna estica por cima do bulbo.
+  const G = v.grupoVazio(p), pe = H * .16, u = (H * 1.06 + pe) / 10, gordo = r / (.1 * u), [{ g }] = malhasDoOrgao('termometro', 10.0068), C = g.attributes.color, nivel = { value: H * .5 }, I = g.index!, B = -pe + .52 * u, T = -pe + 6.17 * u;
+  const parte = (liquido: boolean) => { const q = g.clone(), fica: number[] = []; for (let i = 0; i < I.count; i += 3) { const a = I.getX(i), cor = [C.getX(a), C.getY(a), C.getZ(a)]; if (liquido ? cor[2] - cor[0] > .4 : cor[0] > .5) fica.push(a, I.getX(i + 1), I.getX(i + 2)); } q.setIndex(fica); q.translate(0, 5, 0); q.scale(u * gordo, u, u * gordo); q.translate(0, -pe, 0); return q; };
+  v.malha(parte(false), { ...VIDRO, opaco: .1 }, { ordem: 14, pai: G }); v.malha(parte(true), { cor, luz: .45, contorno: .6, borda: '#ffd8d0', lustro: 1, relevo: 0, uniforms: { nivel }, cabeca: 'uniform float nivel;', forma: `vec3 forma(vec3 p) { if (p.y > ${B.toFixed(4)}) p.y = mix(${B.toFixed(4)}, nivel, (p.y - ${B.toFixed(4)}) / ${(T - B).toFixed(4)}); return p; }` }, { pai: G, ordem: 6 });
+  const n = 21; v.muitas(new THREE.BoxGeometry(1, .012, .012), { cor: '#ffffff', luz: .5, contorno: 0, relevo: 0 }, n, (i, o) => { const g = i % 5 ? .07 : .13; o.scale.x = g; o.position.set(r + .04 + g / 2, H * (.04 + .92 * i / (n - 1)), 0); }, { pai: G });
+  const y = (f: number) => H * (.04 + .92 * f); return { G, y, marca: (f: number) => { nivel.value = y(f); } };
 }
 /** Pontinhos entre pares de pontos: a atração que não é ligação. Chame com os pares do quadro; força 0 apaga. */
 export function pontilhado(v: Vivo, pares: number, por = 5, r = .032, o: Partial<OpcoesDoTecido> = {}, p?: Peca) {

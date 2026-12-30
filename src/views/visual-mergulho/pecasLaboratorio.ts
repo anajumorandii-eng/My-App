@@ -83,7 +83,7 @@ export function fracionada(v: Vivo, H: number, p: Peca) {
 
 /** Caçarola de cobre do conjunto de panelas, cortada na frente para mostrar a água. */
 export function cacarola(v: Vivo, H: number, p: Peca) {
-  const k = H / 1.6, G = v.grupoVazio(p), [g] = cruas('panelas'), c = fatia(g, (x, y, z) => x > 1.55 && ((z < -.42 && x < 4.9) || (y > .79 && z < 1.8 && x < 3.6))); c.translate(-3.3, 0, 2.01); c.scale(k, k, k); c.rotateY(-.6);
+  const k = H / 1.6, G = v.grupoVazio(p), [g] = cruas('panelas'), c = fatia(g, (x, y, z) => x > 1.55 && ((z < -.42 && x < 4.9) || (y > (z > -.4 && x < 3 ? .84 : .79) && z < 1.8 && x < 3.6))); c.translate(-3.3, 0, 2.01); c.scale(k, k, k); c.rotateY(-.6);
   v.malha(c, { cor: '#ffffff', pintado: true, contorno: .5, borda: '#ffe0c0', lustro: 1.6, relevo: .01, lado: THREE.DoubleSide, pinta: `cor = pow(cor, vec3(1.3, 1.5, 1.7)); if (vG.z > ${(.35 * k).toFixed(3)} && vG.y > ${(.12 * k).toFixed(3)} && length(vG.xz) < ${(1.75 * k).toFixed(3)}) discard;` }, { pai: G }); return { G, R: 1.46 * k };
 }
 

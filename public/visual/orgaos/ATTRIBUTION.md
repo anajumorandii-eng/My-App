@@ -413,3 +413,5 @@ reduzidas (`scripts/reduzir-malha-visual.mjs`).
   (https://sketchfab.com/3d-models/civil-defense-geiger-counter-0abaa2af0d17487382a35942dde68f9a).
 - `caixao.glb` *: "Coffin of Pa-di-mut", de Harvard Museum of the Ancient Near East
   (https://sketchfab.com/3d-models/coffin-of-pa-di-mut-91e51367a3cf422c816a12462abf8f60).
+- `termometro.glb`: "Termómetro de inmersión", de AnderLoan
+  (https://sketchfab.com/3d-models/termometro-de-inmersion-08395eb426b645819e30ca00fc9e15e0).

@@ -49,7 +49,7 @@ const limite: Lugar = v => {
 
 const plano = vista(15, 12, 10.2, [5.5, -1.1, 0]);
 export const estadoGasoso: Mergulho = {
-  id: 'summary-quimica-o-estado-gasoso', materia: 'quimica', orgaos: ['seringa', 'balao'], nome: 'O empurrão de quem não para',
+  id: 'summary-quimica-o-estado-gasoso', materia: 'quimica', orgaos: ['seringa', 'balao', 'termometro'], nome: 'O empurrão de quem não para',
   atos: [
     { trilho: 'O gás', quando: 'A 1700 km/h', onde: 'Num frasco de ar', titulo: ['Quase tudo', 'é espaço vazio.'], tom: 'nucleo', lugar: vazio, dura: 12,
       texto: 'Num gás, as moléculas ficam longe umas das outras e voam em linha reta até bater. No ar da sala o nitrogênio anda a cerca de 470 metros por segundo. Cada batida na parede é um empurrão minúsculo. Bilhões de bilhões de batidas por segundo são a pressão.',

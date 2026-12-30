@@ -51,7 +51,7 @@ const contato: Lugar = v => {
 
 const plano = vista(15, 12, 10.2, [5.5, -1.1, 0]);
 export const interacoesIntermoleculares: Mergulho = {
-  id: 'summary-quimica-interacoes-intermoleculares', materia: 'quimica', nome: 'O que segura uma molécula na outra',
+  id: 'summary-quimica-interacoes-intermoleculares', materia: 'quimica', orgaos: ['termometro'], nome: 'O que segura uma molécula na outra',
   atos: [
     { trilho: 'Dentro e entre', quando: 'Quando a água ferve', onde: 'Num grupo de seis moléculas', titulo: ['Solta a vizinha,', 'não se parte.'], tom: 'profundo', lugar: dentro, dura: 14,
       texto: 'Dentro da molécula, ligações covalentes prendem o hidrogênio ao oxigênio. Entre uma molécula e outra, a atração é bem mais fraca: são os pontinhos. Ao ferver, é só ela que se rompe. O vapor continua sendo H₂O, e não hidrogênio e oxigênio soltos.',
