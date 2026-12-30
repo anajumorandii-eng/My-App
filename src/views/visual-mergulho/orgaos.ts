@@ -8,7 +8,7 @@ import { clone } from 'three/examples/jsm/utils/SkeletonUtils.js';
  * bolas e canos. O roteiro diz em `orgaos` quais precisa, e a cena só abre com
  * eles prontos.
  */
-export type NomeDoOrgao = 'coracao' | 'coracao-aberto' | 'pulmoes' | 'torax' | 'diafragma' | 'alveolos' | 'cerebro' | 'abdome' | 'estomago' | 'rim-aberto' | 'rins' | 'corpusculo' | 'peixe' | 'capivara' | 'galinha' | 'nervos' | 'vertebra' | 'mao' | 'olho' | 'olho-corte' | 'orelha' | 'ouvido' | 'hipofise' | 'tireoide' | 'pancreas' | 'adrenal-corte' | 'utero' | 'caranguejo' | 'corpo' | 'braco' | 'joelho' | 'embriao' | 'figado' | 'vagem' | 'drosofila' | 'drosofila-leve' | 'gata' | 'coelho' | 'ovelha' | 'labrador' | 'ervilha-de-cheiro';
+export type NomeDoOrgao = 'coracao' | 'coracao-aberto' | 'pulmoes' | 'torax' | 'diafragma' | 'alveolos' | 'cerebro' | 'abdome' | 'estomago' | 'rim-aberto' | 'rins' | 'corpusculo' | 'peixe' | 'capivara' | 'galinha' | 'nervos' | 'vertebra' | 'mao' | 'olho' | 'olho-corte' | 'orelha' | 'ouvido' | 'hipofise' | 'tireoide' | 'pancreas' | 'adrenal-corte' | 'utero' | 'caranguejo' | 'corpo' | 'braco' | 'joelho' | 'embriao' | 'figado' | 'vagem' | 'drosofila' | 'drosofila-leve' | 'gata' | 'coelho' | 'ovelha' | 'labrador' | 'ervilha-de-cheiro' | 'girafa' | 'acacia' | 'trilobita' | 'amonite' | 'tentilhao' | 'braco-humano' | 'asa-morcego' | 'nadadeira-baleia' | 'pata-cavalo' | 'mariposa' | 'mariposa-escura' | 'tronco' | 'montanha';
 /** Título, autoria e endereço no Sketchfab. A licença exige o crédito visível onde o modelo aparece. */
 export const CREDITO_DO_ORGAO: Record<NomeDoOrgao, readonly [string, string, string]> = {
   coracao: ['Realistic Human Heart', 'neshallads', '3f8072336ce94d18b3d0d055a1ece089'],
@@ -30,6 +30,19 @@ export const CREDITO_DO_ORGAO: Record<NomeDoOrgao, readonly [string, string, str
   vertebra: ['Fourth Cervical Vertebra', 'UNCG Imaging Lab', '7c5e902085294a6fa9fda5cc775e0e17'],
   mao: ['Women\'s Hand (Right)', 'Sept', '99d8b27459614a2b96b1f1dcd34d92a2'],
   olho: ['Eyeball - Photorealistic', 'TrentPierce', '5c4565daf20e488fad8e0e4335c5c60a'],
+  montanha: ['Snowy Mountain V1', 'JayT3D', 'cf9d16b2889a4efcae4960ba3ba9ec9c'],
+  tronco: ['Flavoparmelia caperata Lichen Scan', 'James', '67d27b7f85eb4d42817175d1a9dd7e9c'],
+  'mariposa-escura': ['Peppered moth var. carbonaria', 'The Watt Institution', '1137e106b18047218e869d39b712d560'],
+  mariposa: ['Peppered Moth - Biston Betularia', 'The Watt Institution', '67fb9bcd3bc94bd89089430e0590a3d4'],
+  'pata-cavalo': ['Horse Skeleton', 'Diego Luján García', 'eaca504567604e879b8ab2cf2763025e'],
+  'nadadeira-baleia': ['ザトウクジラ　Humpback whale', '大阪市立自然史博物館　Osaka Museum of Natural History', '9a35c91babc947909a633d83222e8031'],
+  'asa-morcego': ['Flying Fox Skeleton', 'westerly', '41657ab5cc78442889de5a72cfd6814d'],
+  'braco-humano': ['Arm\'s Bones', 'yudipoxd', '4909fa2459d84d9a88baa3a05f236af7'],
+  tentilhao: ['Medium Ground-Finch - Geospiza fortis', 'MooreLab', 'c91530c706254db88224dcd16c3e3822'],
+  amonite: ['Ammonite, Science Zone UK', 'Thomas Flynn', 'd0c620986bf142bd9ccdae83bc83a59e'],
+  trilobita: ['Trilobite Fossil Model - Grand Canyon Arizona', 'Nate Loper  🗺️ ⛏🏺', 'efb7fc9afd98424ba000ac23357276b6'],
+  acacia: ['Acacia tree', 'evolveduk', 'bb14c2bb679b4d0bb1c578a27e2ddabf'],
+  girafa: ['Giraffe camelopardalis', 'Stephengury', '4b78a5ed77b84305a588194e1f6e2ef5'],
   'ervilha-de-cheiro': ['swpea1-230120', 'ncssdus', 'adf6ce7bbb3b4cb7975707744cc4d86d'],
   labrador: ['Labrador Dog', 'kenchoo', '1f56cfbab07e4fe49b5d9e521c82073a'],
   ovelha: ['Realistic Woolly Sheep - Thick Curled Fleece', 'Pigcraft', '7e3af9a88cb14eb3851c9f4871bb063b'],
