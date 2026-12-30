@@ -156,3 +156,7 @@ reduzidas (`scripts/reduzir-malha-visual.mjs`).
   (https://sketchfab.com/3d-models/rainbow-haven-reef-coral-5b55156920cf4a5dbb8af86a18279d22).
 - `galpao.glb` *: "Old Industrial Storage Building", de Оrрндп ЯТG
   (https://sketchfab.com/3d-models/old-industrial-storage-building-e1eb47d707ef4b559533b0c3df64bfd3).
+- `milho.glb` *: "corn_plant", de boyceojinta
+  (https://sketchfab.com/3d-models/corn-plant-773c4a1bd7fc44049b59c177aa162566).
+- `tremoco.glb`: "Realistic HD Large-leaved lupine (13/18)", de PlantCatalog
+  (https://sketchfab.com/3d-models/realistic-hd-large-leaved-lupine-1318-7db21dd207144f73889c5baa6f0e388f).

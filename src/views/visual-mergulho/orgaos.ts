@@ -8,7 +8,7 @@ import { clone } from 'three/examples/jsm/utils/SkeletonUtils.js';
  * bolas e canos. O roteiro diz em `orgaos` quais precisa, e a cena só abre com
  * eles prontos.
  */
-export type NomeDoOrgao = 'coracao' | 'coracao-aberto' | 'pulmoes' | 'torax' | 'diafragma' | 'alveolos' | 'cerebro' | 'abdome' | 'estomago' | 'rim-aberto' | 'rins' | 'corpusculo' | 'peixe' | 'capivara' | 'galinha' | 'nervos' | 'vertebra' | 'mao' | 'olho' | 'olho-corte' | 'orelha' | 'ouvido' | 'hipofise' | 'tireoide' | 'pancreas' | 'adrenal-corte' | 'utero' | 'caranguejo' | 'corpo' | 'braco' | 'joelho' | 'embriao' | 'figado' | 'vagem' | 'drosofila' | 'drosofila-leve' | 'gata' | 'coelho' | 'ovelha' | 'labrador' | 'ervilha-de-cheiro' | 'girafa' | 'acacia' | 'trilobita' | 'amonite' | 'tentilhao' | 'braco-humano' | 'asa-morcego' | 'nadadeira-baleia' | 'pata-cavalo' | 'mariposa' | 'mariposa-escura' | 'tronco' | 'montanha' | 'arvore' | 'muda' | 'arbusto' | 'samambaia' | 'butia' | 'arvore-seca' | 'cacto' | 'palma' | 'folhas-secas' | 'toco' | 'vaca' | 'garca' | 'aguia' | 'pedra-musgo' | 'capim-seco' | 'chamines' | 'coral' | 'galpao';
+export type NomeDoOrgao = 'coracao' | 'coracao-aberto' | 'pulmoes' | 'torax' | 'diafragma' | 'alveolos' | 'cerebro' | 'abdome' | 'estomago' | 'rim-aberto' | 'rins' | 'corpusculo' | 'peixe' | 'capivara' | 'galinha' | 'nervos' | 'vertebra' | 'mao' | 'olho' | 'olho-corte' | 'orelha' | 'ouvido' | 'hipofise' | 'tireoide' | 'pancreas' | 'adrenal-corte' | 'utero' | 'caranguejo' | 'corpo' | 'braco' | 'joelho' | 'embriao' | 'figado' | 'vagem' | 'drosofila' | 'drosofila-leve' | 'gata' | 'coelho' | 'ovelha' | 'labrador' | 'ervilha-de-cheiro' | 'girafa' | 'acacia' | 'trilobita' | 'amonite' | 'tentilhao' | 'braco-humano' | 'asa-morcego' | 'nadadeira-baleia' | 'pata-cavalo' | 'mariposa' | 'mariposa-escura' | 'tronco' | 'montanha' | 'arvore' | 'muda' | 'arbusto' | 'samambaia' | 'butia' | 'arvore-seca' | 'cacto' | 'palma' | 'folhas-secas' | 'toco' | 'vaca' | 'garca' | 'aguia' | 'pedra-musgo' | 'capim-seco' | 'chamines' | 'coral' | 'galpao' | 'milho' | 'tremoco';
 /** Título, autoria e endereço no Sketchfab. A licença exige o crédito visível onde o modelo aparece. */
 export const CREDITO_DO_ORGAO: Record<NomeDoOrgao, readonly [string, string, string]> = {
   coracao: ['Realistic Human Heart', 'neshallads', '3f8072336ce94d18b3d0d055a1ece089'],
@@ -30,6 +30,8 @@ export const CREDITO_DO_ORGAO: Record<NomeDoOrgao, readonly [string, string, str
   vertebra: ['Fourth Cervical Vertebra', 'UNCG Imaging Lab', '7c5e902085294a6fa9fda5cc775e0e17'],
   mao: ['Women\'s Hand (Right)', 'Sept', '99d8b27459614a2b96b1f1dcd34d92a2'],
   olho: ['Eyeball - Photorealistic', 'TrentPierce', '5c4565daf20e488fad8e0e4335c5c60a'],
+  tremoco: ['Realistic HD Large-leaved lupine (13/18)', 'PlantCatalog', '7db21dd207144f73889c5baa6f0e388f'],
+  milho: ['corn_plant', 'boyceojinta', '773c4a1bd7fc44049b59c177aa162566'],
   galpao: ['Old Industrial Storage Building', 'Оrрндп ЯТG', 'e1eb47d707ef4b559533b0c3df64bfd3'],
   coral: ['Rainbow Haven Reef - coral', 'Brian Trepanier', '5b55156920cf4a5dbb8af86a18279d22'],
   chamines: ['Industrial Smoke Stacks', 'FrodoUndead', 'ffaf6bfbd8b84eb985dee2a35ba79440'],

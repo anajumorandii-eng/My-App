@@ -1,6 +1,8 @@
 import * as THREE from 'three';
 import { v3, type Vivo } from './vivo';
 import type { OpcoesDoTecido } from './tecido';
+import { bolinhas } from './pecasMembrana';
+import { indices, tuboCru } from './pecasCelula';
 import { malhasDoOrgao, type NomeDoOrgao } from './orgaos';
 
 const { sin, cos } = Math;
@@ -57,4 +59,29 @@ export function novelo(v: Vivo, bocas: readonly (readonly [number, number, numbe
 export function labaredas(v: Vivo, pes: readonly (readonly [x: number, y: number, z: number, alto: number])[]) {
   const vai = { value: 1 }, g = new THREE.PlaneGeometry(1, 1); g.translate(0, .5, 0); const m = v.muitas(g, { cor: '#ffffff', relevo: 0, contorno: 0, lustro: 0, opaco: .5, soma: true, lado: THREE.DoubleSide, mundo: DE_FRENTE, uniforms: { vai }, cabeca: 'uniform float vai;',
     pinta: 'float y = vUv.y, x = vUv.x * 2. - 1.; vec3 b = vec3(vCor.r * 5., 0., vCor.g * 4.); float n1 = texture(ruido, b + vec3(x * .16, y * .2 - tempo * .3, tempo * .03)).r, n2 = texture(ruido, b * 1.7 + vec3(x * .42, y * .42 - tempo * .62, tempo * .05)).r, n3 = texture(ruido, b * 2.3 + vec3(x * 1.1, y * .9 - tempo, 0.)).r; float corpo = 1.02 - abs(x + (n1 - .5) * .9 * y) * 1.25 - y * 1.05 + ((n1 - .5) * 1.5 + (n2 - .5) * 1.5 + (n3 - .5) * .7) * (.35 + y); float calor = smoothstep(.12, .85, corpo) * smoothstep(1., .75, abs(x)) * smoothstep(1., .8, y) * smoothstep(0., .1, y); cor = mix(vec3(.7, .05, .0), vec3(1., .3, .03), smoothstep(.05, .45, calor)); cor = mix(cor, vec3(1., .72, .25), smoothstep(.5, 1., calor)); aceso = .35; alfa = calor * vai * .85;' }, pes.length, (i, o, c) => { const [x, y, z, h] = pes[i]; o.position.set(x, y, z); o.scale.set(h * .95, h * 1.35, 1); c.setRGB(v.sorte(), v.sorte(), 1); }); m.renderOrder = 7; return { vai };
+}
+
+const cor3 = (h: string) => { const c = new THREE.Color(h); return `vec3(${[c.r, c.g, c.b].map(x => x.toFixed(3)).join(', ')})`; };
+/** Molécula com um átomo no meio e os outros em volta; a cor troca onde acaba o do meio. */
+export function molecula(meio: string, r: number, fora: string, rf: number, ligados: readonly (readonly [number, number, number])[]): { g: THREE.BufferGeometry; o: OpcoesDoTecido } {
+  return { g: bolinhas([[0, 0, 0, r], ...ligados.map(([x, y, z]) => [x, y, z, rf] as const)]), o: { cor: meio, relevo: .05, contorno: .8, borda: '#ffffff', lustro: .7, luz: .22, pinta: `cor = mix(cor, ${cor3(fora)}, step(${(r * 1.03).toFixed(4)}, length(vP)));` } };
+}
+export const AZUL_N = '#3f6bff', VERMELHO_O = '#ff4a34';
+export const N2 = { g: bolinhas([[-.075, 0, 0, .11], [.075, 0, 0, .11]]), o: { cor: AZUL_N, relevo: .05, contorno: .9, borda: '#c6d6ff', lustro: .8, luz: .25 } as OpcoesDoTecido };
+export const NH4 = molecula(AZUL_N, .115, '#ffffff', .07, [[.085, .085, .085], [-.085, -.085, .085], [-.085, .085, -.085], [.085, -.085, -.085]]);
+export const NO2 = molecula(AZUL_N, .105, VERMELHO_O, .1, [[.13, .06, 0], [-.13, .06, 0]]);
+export const NO3 = molecula(AZUL_N, .1, VERMELHO_O, .1, [[0, .15, 0], [.13, -.075, 0], [-.13, -.075, 0]]);
+export const O2 = { g: bolinhas([[-.07, 0, 0, .1], [.07, 0, 0, .1]]), o: { cor: VERMELHO_O, relevo: .05, contorno: .9, borda: '#ffd0c4', lustro: .8, luz: .22 } as OpcoesDoTecido };
+
+/** Bactérias em bastonete espalhadas; `onde` devolve lugar, giro e tamanho. */
+export function bastonetes(v: Vivo, n: number, cor: string, mancha: string, onde: (i: number, o: THREE.Object3D) => void, o: Partial<OpcoesDoTecido> = {}) {
+  return v.muitas(new THREE.CapsuleGeometry(.12, .34, 8, 18), { cor, mancha, manchas: .5, relevo: .3, grao: 5, contorno: .9, borda: '#fff4d8', lustro: .5, luz: .1, ...o }, n, onde);
+}
+/** Superfície da água, com onda miúda e o céu no reflexo. */
+export function lamina(v: Vivo, y: number, cor: string, { em = [4, -14] as readonly [number, number], tam = [60, 30] as readonly [number, number], opaco = .55, onda = .05, o = {} as Partial<OpcoesDoTecido> } = {}) {
+  const g = new THREE.PlaneGeometry(tam[0], tam[1], 200, 110); g.rotateX(-Math.PI / 2); const m = v.malha(g, { cor, relevo: .12, grao: .5, contorno: .55, afina: 3, lustro: 1.1, opaco, denso: false, lado: THREE.DoubleSide, forma: `vec3 forma(vec3 p) { return p + vec3(0., ${onda.toFixed(3)} * (sin(p.x * 1.7 + tempo * .9) + sin(p.z * 2.3 - tempo * .7 + p.x * .6) + .5 * sin(p.x * 4.1 + p.z * 3.3 + tempo * 1.4)), 0.); }`, ...o }, { em: [em[0], y, em[1]] }); m.renderOrder = 4; return m;
+}
+/** Raiz ou galho: tubo que afina de `r0` até `r1`. */
+export function raiz(v: Vivo, pontos: readonly THREE.Vector3[], r0: number, r1: number, o: OpcoesDoTecido, passos = 60, lados = 12) {
+  const { P, N } = tuboCru(new THREE.CatmullRomCurve3([...pontos]).getPoints(passos), u => r0 + (r1 - r0) * u, lados), g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.BufferAttribute(P, 3)); g.setAttribute('normal', new THREE.BufferAttribute(N, 3)); g.setAttribute('uv', new THREE.BufferAttribute(new Float32Array(P.length / 3 * 2), 2)); g.setIndex(indices(passos + 1, lados)); return v.malha(g, { lado: THREE.DoubleSide, ...o });
 }
