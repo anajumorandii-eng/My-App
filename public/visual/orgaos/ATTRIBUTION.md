@@ -1,0 +1,40 @@
+# Órgãos das cenas em mergulho
+
+Modelos 3D de terceiros, sob licença Creative Commons Attribution 4.0
+(https://creativecommons.org/licenses/by/4.0/). Alterações: texturas reduzidas
+e regravadas em WebP, canais sem uso retirados e luz própria da cena
+(`scripts/preparar-modelo-visual.py`). Os marcados com * também tiveram as faces
+reduzidas (`scripts/reduzir-malha-visual.mjs`).
+
+- `coracao.glb`: "Realistic Human Heart", de neshallads
+  (https://sketchfab.com/3d-models/realistic-human-heart-3f8072336ce94d18b3d0d055a1ece089).
+- `pulmoes.glb`: "Realistic Human Lungs", de neshallads
+  (https://sketchfab.com/3d-models/realistic-human-lungs-ce09f4099a68467880f46e61eb9a3531).
+- `coracao-aberto.glb`: "Beating Heart", de Dreamwasabducted, republicado por
+  jalmer (https://sketchfab.com/3d-models/beating-heart-d9845afb1ee64ad094adc96320c67d98),
+  repintado no Crivo. A história das alterações está em
+  `public/visual-assets/heart-anatomy/ATTRIBUTION.md`.
+- `torax.glb` *: "Human Thorax", de lissiecowley
+  (https://sketchfab.com/3d-models/human-thorax-4aba9b2ced344bdf8f09656c6a298b50).
+- `diafragma.glb`: "Human Diaphragm", de Devden
+  (https://sketchfab.com/3d-models/human-diaphragm-b62b76467c6948fbb735c78c0c428d65).
+- `alveolos.glb` *: "Alveoli Model", de odesypt
+  (https://sketchfab.com/3d-models/alveoli-model-bb1526fdcd204973ba5128b948eefc26).
+- `cerebro.glb` *: "Human Brain", de agher08
+  (https://sketchfab.com/3d-models/human-brain-c9c9d4d671b94345952d012cc2ea7a24).
+- `abdome.glb` *: "Digestive and Respiratory Systems Model", de jumishat
+  (https://sketchfab.com/3d-models/digestive-and-respiratory-systems-model-57baee09c451429888117c4cc43edb02).
+- `estomago.glb`: "Stomach", de SAIKIRAN PANDHINA
+  (https://sketchfab.com/3d-models/stomach-29b78b9373c943a8bb6c5c2cf4592967).
+- `rim-aberto.glb` *: "Kidney", de cgmac
+  (https://sketchfab.com/3d-models/kidney-686992c2a7fb456eaa8997b0366f4062).
+- `rins.glb`: "Human Kidney", de neshallads
+  (https://sketchfab.com/3d-models/human-kidney-e1476ceb1e3b4412af5418eee9c5ed08).
+- `corpusculo.glb` *: "The Nephron: Renal Corpuscle and PCT", de iqcenter
+  (https://sketchfab.com/3d-models/the-nephron-renal-corpuscle-and-pct-da6df55ddab040ff993742de56f6892f).
+- `peixe.glb`: "Goldfish/ crucian carp", de Usagijin
+  (https://sketchfab.com/3d-models/goldfish-crucian-carp-d68d50e2a5e54ec8ac8634ada064417d).
+- `capivara.glb` *: "Capybara", de artoire
+  (https://sketchfab.com/3d-models/capybara-56845a31b9ec41f6b4124b9a7ecb64b8).
+- `galinha.glb` *: "Black Australorp Hen", de Evan Beasley-Muller
+  (https://sketchfab.com/3d-models/black-australorp-hen-f1e9d1004440424383b3fe86843fc284).

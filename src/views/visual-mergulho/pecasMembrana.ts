@@ -92,3 +92,9 @@ export function soltos(v: Vivo, n: number, o: OpcoesDoTecido & { raio: number; f
 export function bolinhas(partes: readonly (readonly [number, number, number, number])[]) { return mergeGeometries(partes.map(([x, y, z, r]) => { const g = new THREE.IcosahedronGeometry(r, 3); g.translate(x, y, z); return semUv(g); })); }
 /** Vaivém sem repetir: cada solto passeia em volta do seu canto. */
 export const passeio = (i: number, t: number, k = .25) => v3(Math.sin(t * .5 + i * 1.7) + .5 * Math.sin(t * 1.1 + i), Math.sin(t * .43 + i * 2.3) + .5 * Math.sin(t * .9 + i * .7), Math.cos(t * .47 + i * 1.3)).multiplyScalar(k);
+
+/** Moléculas que mudam de lugar a cada quadro: `onde` posiciona e devolve o tamanho. */
+export function nuvem(v: Vivo, g: THREE.BufferGeometry, cor: string, n: number, luz = .7, pai?: THREE.Object3D) {
+  const m = v.muitas(g, { cor, luz, contorno: .5, relevo: 0 }, n, () => {}, { pai }), o = new THREE.Object3D(), eixo = Array.from({ length: n }, () => v.naEsfera()); m.instanceMatrix.setUsage(THREE.DynamicDrawUsage);
+  return (t: number, onde: (i: number, p: THREE.Vector3) => number) => { for (let i = 0; i < n; i++) { const k = onde(i, o.position); o.quaternion.setFromAxisAngle(eixo[i], t * .9 + i); o.scale.setScalar(Math.max(k, 1e-4)); o.updateMatrix(); m.setMatrixAt(i, o.matrix); } m.instanceMatrix.needsUpdate = true; };
+}

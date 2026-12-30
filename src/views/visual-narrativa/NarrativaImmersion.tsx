@@ -8,6 +8,7 @@ import { letraDaLuz, LugarContext, pintarLugar } from './lugar';
 import { ACENTO, VEU, variaveis, type TemaDaNarrativa } from './tinta';
 import type { Ato, Narrativa, SomDoAto } from './tipos';
 import type { AtoVivo, Mergulho } from '../visual-mergulho/tipos';
+import { CREDITO_DO_ORGAO } from '../visual-mergulho/orgaos';
 import { TONS } from '../visual-mergulho/tom';
 import './Narrativa.css';
 
@@ -47,7 +48,7 @@ const ATE_O_FUNDO = .55;
 const sons = (a: Ato | AtoVivo): readonly SomDoAto[] => vivo(a) ? a.tom === 'sangue' ? ['dentro', 'pulso'] : ['dentro'] : sonsDoAto(a);
 
 export function NarrativaImmersion({ narrativa, palcoDe = criarPalco as FabricaDePalco }: { narrativa: Historia; /** Quem monta o mundo em volta da câmera. */ palcoDe?: FabricaDePalco }) {
-  const { atos } = narrativa;
+  const { atos } = narrativa, creditos: readonly (readonly [string, string, string])[] = vivo(atos[0]) ? ((narrativa as Mergulho).orgaos ?? []).map(o => CREDITO_DO_ORGAO[o]) : CREDITOS;
   const [i, setI] = useState(0);
   const [contando, setContando] = useState(false);
   const [pausado, setPausado] = useState(false);
@@ -216,8 +217,8 @@ export function NarrativaImmersion({ narrativa, palcoDe = criarPalco as FabricaD
           {!ultimo && <button type="button" className="nv-gancho" onClick={() => escolher(i + 1)}><span>{ato.gancho}</span><ArrowRight aria-hidden="true" /></button>}
         </span>
       </div>
-      {!vivo(ato) && <details className="nv-creditos"><summary>Créditos dos modelos 3D</summary>
-        <p>{CREDITOS.map(([nome, autoria, id], n) => <span key={id}>{n ? '; ' : ''}<a href={`https://sketchfab.com/3d-models/${id}`} target="_blank" rel="noreferrer">{nome}</a>, de {autoria}</span>)}. Licença <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noreferrer">CC BY 4.0</a>; todos foram adaptados e simplificados. Fotos de céu, materiais e folhagem: Poly Haven (CC0).</p>
+      {creditos.length > 0 && <details className="nv-creditos"><summary>Créditos dos modelos 3D</summary>
+        <p>{creditos.map(([nome, autoria, id], n) => <span key={id}>{n ? '; ' : ''}<a href={`https://sketchfab.com/3d-models/${id}`} target="_blank" rel="noreferrer">{nome}</a>, de {autoria}</span>)}. Licença <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noreferrer">CC BY 4.0</a>; {vivo(ato) ? 'texturas, cores e luz foram adaptadas.' : 'todos foram adaptados e simplificados. Fotos de céu, materiais e folhagem: Poly Haven (CC0).'}</p>
       </details>}
     </div>
   </section>;
