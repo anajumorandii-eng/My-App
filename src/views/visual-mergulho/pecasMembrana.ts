@@ -94,7 +94,9 @@ export function bolinhas(partes: readonly (readonly [number, number, number, num
 export const passeio = (i: number, t: number, k = .25) => v3(Math.sin(t * .5 + i * 1.7) + .5 * Math.sin(t * 1.1 + i), Math.sin(t * .43 + i * 2.3) + .5 * Math.sin(t * .9 + i * .7), Math.cos(t * .47 + i * 1.3)).multiplyScalar(k);
 
 /** Moléculas que mudam de lugar a cada quadro: `onde` posiciona e devolve o tamanho. */
-export function nuvem(v: Vivo, g: THREE.BufferGeometry, cor: string, n: number, luz = .7, pai?: THREE.Object3D) {
-  const m = v.muitas(g, { cor, luz, contorno: .5, relevo: 0 }, n, () => {}, { pai }), o = new THREE.Object3D(), eixo = Array.from({ length: n }, () => v.naEsfera()); m.instanceMatrix.setUsage(THREE.DynamicDrawUsage);
+/** Água em miniatura: oxigênio vermelho e dois hidrogênios claros. */
+export const AGUINHA = { g: () => bolinhas([[0, 0, 0, .1], [.09, .07, 0, .06], [-.09, .07, 0, .06]]), cor: { cor: '#ffffff', pinta: 'cor = mix(vec3(.9, .96, 1.), vec3(.92, .26, .22), step(length(vP), .104));' } as OpcoesDoTecido };
+export function nuvem(v: Vivo, g: THREE.BufferGeometry, cor: string | OpcoesDoTecido, n: number, luz = .7, pai?: THREE.Object3D) {
+  const m = v.muitas(g, { luz, contorno: .5, relevo: 0, ...(typeof cor === 'string' ? { cor } : cor) }, n, () => {}, { pai }), o = new THREE.Object3D(), eixo = Array.from({ length: n }, () => v.naEsfera()); m.instanceMatrix.setUsage(THREE.DynamicDrawUsage);
   return (t: number, onde: (i: number, p: THREE.Vector3) => number) => { for (let i = 0; i < n; i++) { const k = onde(i, o.position); o.quaternion.setFromAxisAngle(eixo[i], t * .9 + i); o.scale.setScalar(Math.max(k, 1e-4)); o.updateMatrix(); m.setMatrixAt(i, o.matrix); } m.instanceMatrix.needsUpdate = true; };
 }

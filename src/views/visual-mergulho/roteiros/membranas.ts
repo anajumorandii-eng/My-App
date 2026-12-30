@@ -2,7 +2,7 @@ import * as THREE from 'three';
 import type { Lugar, Mergulho } from '../tipos';
 import { mistura, suave, trecho, v3 } from '../vivo';
 import { bola, vesiculas } from '../pecasCelula';
-import { discoBiconcavo, HEMACIA } from '../pecasSangue';
+import { hemaciaNoBanho } from '../pecasSangue';
 import { bicamada, bolinhas, canal, Folha, glicocalix, passeio, soltos } from '../pecasMembrana';
 
 const NA = { cor: '#ffb340', raio: .14, luz: .5 }, K = { cor: '#9b7bff', raio: .17, luz: .5 }, FORA = '#e58a5a', DENTRO = '#d9734f';
@@ -55,8 +55,8 @@ const engolir: Lugar = v => {
 
 /** Ato 6: três hemácias em três banhos. */
 const banho: Lugar = v => {
-  const g = discoBiconcavo(1.25), xs = [-3.3, 0, 3.3]; const cels = xs.map((x, i) => {
-    const u = { incha: { value: 0 }, murcha: { value: 0 } }; const m = v.malha(g, { ...HEMACIA, uniforms: u, forma: `uniform float incha, murcha; vec3 forma(vec3 p) { vec3 d = normalize(p + vec3(0., 1e-3, 0.)); p = mix(p, d * 1.02, incha); vec3 k = d * 7.; float e = smoothstep(-.15, 1., (sin(k.x) * cos(k.y) + sin(k.y) * cos(k.z) + sin(k.z) * cos(k.x)) * .8); p = mix(p, d * .74, murcha * .55); return p + d * (e * .34 - .08) * murcha; }` }, { em: [x, 0, 0], gira: [.95, 0, .25 - i * .2] }); m.frustumCulled = false; return { m, u };
+  const xs = [-3.3, 0, 3.3]; const cels = xs.map((x, i) => {
+    return hemaciaNoBanho(v, 1.25, { em: [x, 0, 0], gira: [.95, 0, .25 - i * .2] });
   });
   const N = 150, gota = soltos(v, N, { cor: '#bfeaff', raio: .07, luz: .3 }), sal = soltos(v, 130, { cor: '#ffd98a', raio: .085, luz: .35 }), d = Array.from({ length: N }, () => v.naEsfera()), onde = Array.from({ length: 130 }, (_, i) => { const c = i < 12 ? 0 : i < 46 ? 1 : 2; return v3(xs[c] + v.entre(-1.75, 1.75), v.entre(-2.9, 2.9), v.entre(-2.6, 1.4)); }), gente = v.multidao(['#d9b27a', '#5f9aa0'], 36, 11, 22, .2);
   v.ponto('hipo', () => v3(-3.3, 1.25, .5)); v.ponto('iso', () => v3(0, 1.05, .5)); v.ponto('hiper', () => v3(3.3, 1.05, .5)); v.ponto('soluto', () => onde[100]);
