@@ -63,7 +63,7 @@ export interface OpcoesDoTecido {
   lado?: THREE.Side;
   /** Função GLSL `vec3 forma(vec3 p)` que deforma a peça; as normais são refeitas. */
   forma?: string;
-  /** Função GLSL `vec3 mundo(vec3 w)` aplicada já no espaço da cena: curva juntas muitas peças soltas, como os lipídios de uma membrana. */
+  /** Função GLSL `vec3 mundo(vec3 w, vec3 centro)` aplicada já no espaço da cena: curva juntas muitas peças soltas, como os lipídios de uma membrana. */
   mundo?: string;
   uniforms?: Record<string, THREE.IUniform>;
   /** Trecho GLSL que ajusta `cor`, `aceso` e `alfa` no fim; recebe `vP` (objeto) e `vUv`. */
@@ -108,7 +108,7 @@ export function tecido(ar: Ar, o: OpcoesDoTecido): THREE.ShaderMaterial {
         ${deforma ? `vec3 t1 = normalize(abs(n.y) < .9 ? cross(n, vec3(0., 1., 0.)) : cross(n, vec3(1., 0., 0.))), t2 = cross(n, t1); float e = .02;
         vec3 a = vivo(p, n, semente), b = vivo(p + t1 * e, n, semente), c = vivo(p + t2 * e, n, semente); vec3 nn = cross(b - a, c - a); n = length(nn) > 1e-9 ? normalize(nn) * sign(dot(cross(t1, t2), n)) : n; p = a;` : ''}
         vP = p; vec4 w = q * vec4(p, 1.); vN = normalize(mat3(q) * n);
-        ${o.mundo ? 'vec3 w0 = mundo(w.xyz); vN = normalize(mundo(w.xyz + vN * .03) - w0); w.xyz = w0;' : ''} vM = w.xyz; vG += semente * 9.;
+        ${o.mundo ? 'vec3 w0 = mundo(w.xyz, q[3].xyz); vN = normalize(mundo(w.xyz + vN * .03, q[3].xyz) - w0); w.xyz = w0;' : ''} vM = w.xyz; vG += semente * 9.;
         gl_Position = projectionMatrix * viewMatrix * w;
       }`,
     fragmentShader: /* glsl */`

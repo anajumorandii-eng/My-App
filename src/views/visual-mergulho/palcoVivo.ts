@@ -122,7 +122,7 @@ export function criarPalcoVivo(raiz: HTMLElement, m: Mergulho, rotulos: HTMLElem
     largura = raiz.clientWidth; altura = raiz.clientHeight; if (!largura || !altura) return;
     renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2, 1600 / largura) * folga); renderer.setSize(largura, altura, false); tela.style.width = tela.style.height = '100%';
     const p = renderer.getPixelRatio(); imagem.medir(largura * p, altura * p); (poeira.material as THREE.ShaderMaterial).uniforms.tela.value = altura * p;
-    camera.aspect = largura / altura; const estreita = largura < 760;
+    camera.aspect = largura / altura; const estreita = largura < 980;
     camera.setViewOffset(largura, altura, estreita ? 0 : -largura * .12, altura * (estreita ? .19 : .02), largura, altura); camera.updateProjectionMatrix(); pedir();
   }
   const tamanho = new ResizeObserver(medir); tamanho.observe(raiz);
