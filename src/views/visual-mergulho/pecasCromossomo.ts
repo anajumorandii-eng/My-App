@@ -17,7 +17,7 @@ export function formaDeCromossomo(cima: number, baixo: number, copias: 1 | 2 = 2
   }); return partes.length > 1 ? mergeGeometries(partes) : partes[0];
 }
 export const PELE_CROMO: OpcoesDoTecido = { cor: '#ffffff', relevo: .3, grao: 2.6, contorno: .9, borda: '#ffffff', lustro: .5 };
-const glsl = (c: string) => { const k = new THREE.Color(c); return `vec3(${k.r.toFixed(3)}, ${k.g.toFixed(3)}, ${k.b.toFixed(3)})`; };
+export const glsl = (c: string) => { const k = new THREE.Color(c); return `vec3(${k.r.toFixed(3)}, ${k.g.toFixed(3)}, ${k.b.toFixed(3)})`; };
 /** Cromossomo com trechos coloridos, para se ver o que saiu, repetiu, virou ou trocou de lugar. */
 export function cromossomoDeFaixas(v: Vivo, cima: number, baixo: number, faixas: readonly (readonly [number, string])[], p?: Peca) {
   let ini = 0; const pinta = faixas.map(([ate, cor], i) => { const t = `${i ? 'cor = mix(cor, ' : 'cor = ('}${glsl(cor)} * (.85 + .3 * g.r)${i ? `, step(${ini.toFixed(3)}, vUv.x))` : ')'};`; ini = ate; return t; }).join(' ');

@@ -5,7 +5,7 @@ import { bola } from '../pecasCelula';
 import { AGUINHA, bolinhas, nuvem, passeio } from '../pecasMembrana';
 import { superficie } from '../pecasOrganela';
 import { cadeia } from '../pecasProteina';
-import { HEMACIA } from '../pecasSangue';
+import { HEMACIA, foice } from '../pecasSangue';
 
 const { sin, cos, PI } = Math, ciclo = (t: number, passo: number, meio = .5) => (((t - 21) * passo + meio) % 1 + 1) % 1, R20 = ['#f0a040', '#58b87c', '#e0689c', '#5c98f0', '#a878e0', '#5cc8c8', '#e8604c', '#d8c04c'];
 
@@ -43,7 +43,7 @@ const hemoglobina = (falcem: boolean): Lugar => v => {
     return t => { g.rotation.set(sin(t * .17) * .1, -.1 + sin(t * .22) * .28, 0); const c = ciclo(t, .05, .6); ox(t, (i, p) => { if (i < 4) { const k = trecho(c, .05 + i * .1, .25 + i * .1) - trecho(c, .8, .96); p.copy(o0[i]).lerp(g.localToWorld(lug[i].clone().add(v3(0, .12, .42))), k); if (i === 3) pg.copy(p); } else p.copy(o0[i]).add(passeio(i, t, .3)); return 1; }); };
   }
   // Uma troca de aminoácido deixa um ponto grudento, e as moléculas se empilham em varas.
-  const foice = (r: number) => { const f = bola(1, 40), P = f.attributes.position; for (let i = 0; i < P.count; i++) { const x = P.getX(i), y = P.getY(i), z = P.getZ(i), fino = Math.pow(Math.max(0, 1 - x * x), .22); P.setXYZ(i, x * 1.75 * r, (y * .4 * fino + .62 * (1 - x * x) - .3) * r, z * .3 * fino * r); } f.computeVertexNormals(); return f; }; const pele = { ...HEMACIA, opaco: .34, denso: true, contorno: 1.2, mole: .02 }, S = v.casca(foice(2.7), pele, { em: [4.4, -.2, 0], gira: [.1, -.1, .22], ordem: 5 }); const nf = 7, por = 26; v.muitas(v.proteina(.17, 31, 3), { cor: '#ffffff', relevo: .3, grao: 3, contorno: .9, lustro: .5, luz: .1 }, nf * por, (i, o, c) => { const l = Math.floor(i / por), k = i % por, x = (k / (por - 1) * 2 - 1) * .86, fino = Math.pow(1 - x * x, .3); o.position.set(x * 1.75 * 2.7, (((l % 4) - 1.5) * .15 * fino + .62 * (1 - x * x) - .3) * 2.7, ((l % 3) - 1) * .1 * 2.7 * fino); c.set(k % 2 ? '#ffb04c' : '#ff7c4c'); }, { pai: S });
+  const pele = { ...HEMACIA, opaco: .34, denso: true, contorno: 1.2, mole: .02 }, S = v.casca(foice(2.7), pele, { em: [4.4, -.2, 0], gira: [.1, -.1, .22], ordem: 5 }); const nf = 7, por = 26; v.muitas(v.proteina(.17, 31, 3), { cor: '#ffffff', relevo: .3, grao: 3, contorno: .9, lustro: .5, luz: .1 }, nf * por, (i, o, c) => { const l = Math.floor(i / por), k = i % por, x = (k / (por - 1) * 2 - 1) * .86, fino = Math.pow(1 - x * x, .3); o.position.set(x * 1.75 * 2.7, (((l % 4) - 1.5) * .15 * fino + .62 * (1 - x * x) - .3) * 2.7, ((l % 3) - 1) * .1 * 2.7 * fino); c.set(k % 2 ? '#ffb04c' : '#ff7c4c'); }, { pai: S });
   const soltas = v.muitas(foice(.95), { ...HEMACIA, mole: .02 }, 12, (i, o) => { o.position.set(-5 + i * 1.7, (i % 3 - 1) * 3.4 + v.entre(-.8, .8), -5 - (i % 4) * 1.6); o.rotation.set(i, i * .7, i * 1.3); }); void soltas; v.multidao(['#d9603f', '#8c1c24'], 40, 12, 24, .3); v.ponto('foice', () => S.localToWorld(v3(-2.6, 1.25, .5))); v.ponto('vara', () => S.localToWorld(v3(.8, .9, .6))); return t => { S.rotation.set(.1 + sin(t * .3) * .12, -.1 + sin(t * .2) * .2, .22 + sin(t * .25) * .06); };
 };
 

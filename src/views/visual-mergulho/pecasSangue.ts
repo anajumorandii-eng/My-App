@@ -15,6 +15,8 @@ export function discoBiconcavo(raio = 1) {
   for (let i = 0; i <= N; i++) { const r = Math.sin(i / N * Math.PI / 2); p.push(new THREE.Vector2(r * raio, -y(r) * raio)); } for (let i = N - 1; i >= 0; i--) { const r = Math.sin(i / N * Math.PI / 2); p.push(new THREE.Vector2(r * raio, y(r) * raio)); }
   const g = new THREE.LatheGeometry(p, 40); g.computeVertexNormals(); return g;
 }
+/** Hemácia deformada pela hemoglobina S: meia-lua achatada. */
+export function foice(r: number) { const f = bola(1, 40), P = f.attributes.position; for (let i = 0; i < P.count; i++) { const x = P.getX(i), y = P.getY(i), z = P.getZ(i), fino = Math.pow(Math.max(0, 1 - x * x), .22); P.setXYZ(i, x * 1.75 * r, (y * .4 * fino + .62 * (1 - x * x) - .3) * r, z * .3 * fino * r); } f.computeVertexNormals(); return f; }
 export const HEMACIA: OpcoesDoTecido = { cor: '#c4211f', mancha: '#8d1016', manchas: .35, relevo: .1, grao: .6, contorno: .75, borda: '#ff8f6b', lustro: .45, mole: .1, onda: .25 };
 /** Hemácia que incha ou murcha conforme a água entra ou sai. */
 export function hemaciaNoBanho(v: Vivo, r: number, p: Peca) {
