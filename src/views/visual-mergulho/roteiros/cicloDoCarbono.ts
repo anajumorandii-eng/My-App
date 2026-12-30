@@ -2,6 +2,7 @@ import * as THREE from 'three';
 import type { Lugar, Mergulho } from '../tipos';
 import { mistura, trecho, unis, v3 } from '../vivo';
 import { bola } from '../pecasCelula';
+import { malhasDoOrgao } from '../orgaos';
 import { chao, criatura, encosta, poeira, vista } from '../pecasGenetica';
 import { CO2, FORMA_CO2 } from '../pecasEnergia';
 import { bosque, capinzal, corrente, corte, espalha, labaredas, novelo, type Pe } from '../pecasEcologia';
@@ -24,7 +25,7 @@ const decompoe: Lugar = v => {
   chao(v, Y, '#4a3a26', '#241a10'); const toco = criatura(v, 'toco', 4.4, { em: [6.7, 0, -1], gira: [0, .4, 0] }, { relevo: .2, grao: 3, contorno: .2, lustro: .1 }), alto = encosta(toco, Y - .1) - .1; const F = bosque(v, 'folhas-secas', 4.2, [[3.4, .6, 1, 0], [5.6, 1.3, 1, 2], [7.9, 1, 1.05, 4], [9.6, -.6, 1, 1], [2, -1.4, 1.1, 3], [4.6, -2, 1.2, 5], [8.6, -3, 1.3, .6]], Y + .05, { relevo: .1 });
   toco.updateMatrixWorld(true); const raio = new THREE.Raycaster();
   // Orelhas-de-pau em leque na casca e fios brancos do fungo pelo chão.
-  const leque = new THREE.SphereGeometry(1, 30, 14, 0, PI, 0, PI / 2); leque.rotateX(PI); leque.scale(1, .42, .8); v.muitas(leque, { cor: '#d98a3c', mancha: '#f6dca8', manchas: .3, relevo: .25, grao: 4, contorno: .6, borda: '#fff0cc', lustro: .3, luz: .08, lado: THREE.DoubleSide, pinta: 'cor = mix(cor, vec3(1., .9, .7), smoothstep(.72, .98, length(vP.xz * vec2(1., 1.25)))); cor *= .7 + .3 * sin(length(vP.xz) * 22.);' }, 11, (i, o) => { const a = -.75 + (i % 4) * .5 + (i % 3) * .1, y = Y + .5 + (i % 5) * .27, d = v3(-sin(a), 0, -cos(a)); raio.set(v3(6.7, y, -1).addScaledVector(d, -4), d); const h = raio.intersectObject(toco, true).find(x => (x.object as THREE.Mesh).isMesh); o.position.copy(h ? h.point : v3(6.7, y, -1)).addScaledVector(d, .03); o.rotation.y = a + PI; o.scale.setScalar(.2 + (i % 3) * .08); });
+  const { g: leque, m: casco } = malhasDoOrgao('orelha-de-pau', 1)[0]; leque.rotateX(-PI / 2); leque.computeBoundingBox(); leque.translate(0, 0, -leque.boundingBox!.min.z - .06); v.muitas(leque, { cor: '#' + casco.color.getHexString(), pintado: true, relevo: .08, grao: 4, contorno: .5, borda: '#fff0cc', lustro: .2, luz: .08, lado: THREE.DoubleSide, pinta: 'cor = cor * vec3(1.5, 1.15, .8) + .04;' }, 11, (i, o) => { const a = -.75 + (i % 4) * .5 + (i % 3) * .1, y = Y + .5 + (i % 5) * .27, d = v3(-sin(a), 0, -cos(a)); raio.set(v3(6.7, y, -1).addScaledVector(d, -4), d); const h = raio.intersectObject(toco, true).find(x => (x.object as THREE.Mesh).isMesh); o.position.copy(h ? h.point : v3(6.7, y, -1)).addScaledVector(d, .03); o.rotation.y = a; o.scale.setScalar(.55 + (i % 3) * .16); });
   const fio = v.fibras(70, { cor: '#f0e4c8', luz: .05, relevo: 0, contorno: .3 }, .005, 5); for (let i = 0; i < 70; i++) { const a = i * 2.4, r = 1 + (i % 9) * .16, p = v3(6.2 + cos(a) * r, Y + .1, .2 + sin(a) * r * .6); fio.por(i, p, p.clone().add(v3(cos(a + 1) * .5, .01, sin(a + .7) * .4)), v.entre(-.3, .3)); } fio.pronto();
   const sobe = corrente(v, FORMA_CO2(.72), CO2(.72), 20, 1, (i, u) => { const a = i * 2.4, r = .5 + (i % 5) * .5; return v3(5.8 + cos(a) * r + .3 * sin(u * 6 + i), Y + .3 + 3.9 * u, .3 + sin(a) * r * .5); }, .07), po = poeira(v, 60, '#ffe6b0', .03);
   v.ponto('folha', () => v3(4.2, Y + .15, 1.4)); v.ponto('fungo', () => v3(6.7, Y + alto * .75, .15)); v.ponto('gas', () => v3(5.2, .3, .3)); return t => { po(t); F.passo(t); sobe(t); };
@@ -77,7 +78,7 @@ const oceano: Lugar = v => {
 };
 
 export const cicloDoCarbono: Mergulho = {
-  id: 'bio-ecologia-ciclo-carbono', materia: 'biologia', nome: 'Por onde anda o carbono', orgaos: ['arvore', 'capivara', 'capim-seco', 'toco', 'folhas-secas', 'chamines', 'galpao', 'arvore-seca', 'coral', 'peixe'],
+  id: 'bio-ecologia-ciclo-carbono', materia: 'biologia', nome: 'Por onde anda o carbono', orgaos: ['arvore', 'capivara', 'capim-seco', 'toco', 'folhas-secas', 'orelha-de-pau', 'chamines', 'galpao', 'arvore-seca', 'coral', 'peixe'],
   atos: [
     { trilho: 'Ida e volta', quando: 'A cada dia de sol', onde: 'No ar em volta de uma árvore', titulo: ['O gás vira', 'comida.'], tom: 'campo', lugar: troca, dura: 14,
       texto: 'O gás carbônico do ar entra na folha. A fotossíntese pega esse carbono e monta açúcar, que vira tronco, folha e raiz. A capivara come a planta e fica com o carbono. Quando ela, a árvore e qualquer ser vivo respiram, parte dele volta ao ar como CO₂.',

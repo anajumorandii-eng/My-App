@@ -186,3 +186,9 @@ reduzidas (`scripts/reduzir-malha-visual.mjs`).
   (https://sketchfab.com/3d-models/blue-and-yellow-macaw-ara-ararauna-027e6f37b2124bcab6a41635f6b5c699).
 - `tucano.glb` *: ""Jungle" (Day 22 of SculptJanuary2019)", de Artifizzual
   (https://sketchfab.com/3d-models/jungle-day-22-of-sculptjanuary2019-a313530e34bc4b5ab152df14775e58aa).
+- `arvore-torta.glb` *: "Old Tree", de gelmi.com.br
+  (https://sketchfab.com/3d-models/old-tree-5793911821d04f73926ac4ab1d46727a).
+- `orelha-de-pau.glb` *: "Shelf Mushroom", de RISD Nature Lab
+  (https://sketchfab.com/3d-models/shelf-mushroom-99d4e8471c9e48b189e1dc69f8251d6e).
+- `ovo-pintado.glb` *: "Razorbill Egg", de Scarborough Museums Trust
+  (https://sketchfab.com/3d-models/razorbill-egg-da21d5007d2149f6b558ed53ca430783).
