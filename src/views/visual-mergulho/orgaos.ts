@@ -8,7 +8,7 @@ import { clone } from 'three/examples/jsm/utils/SkeletonUtils.js';
  * bolas e canos. O roteiro diz em `orgaos` quais precisa, e a cena só abre com
  * eles prontos.
  */
-export type NomeDoOrgao = 'coracao' | 'coracao-aberto' | 'pulmoes' | 'torax' | 'diafragma' | 'alveolos' | 'cerebro' | 'abdome' | 'estomago' | 'rim-aberto' | 'rins' | 'corpusculo' | 'peixe' | 'capivara' | 'galinha' | 'nervos' | 'vertebra' | 'mao' | 'olho' | 'olho-corte' | 'orelha' | 'ouvido' | 'hipofise' | 'tireoide' | 'pancreas' | 'adrenal-corte' | 'utero' | 'caranguejo' | 'corpo' | 'braco' | 'joelho' | 'embriao' | 'figado' | 'vagem' | 'drosofila' | 'drosofila-leve' | 'gata' | 'coelho' | 'ovelha' | 'labrador' | 'ervilha-de-cheiro' | 'girafa' | 'acacia' | 'trilobita' | 'amonite' | 'tentilhao' | 'braco-humano' | 'asa-morcego' | 'nadadeira-baleia' | 'pata-cavalo' | 'mariposa' | 'mariposa-escura' | 'tronco' | 'montanha' | 'arvore' | 'muda' | 'arbusto' | 'samambaia' | 'butia' | 'arvore-seca' | 'cacto' | 'palma' | 'folhas-secas' | 'toco' | 'vaca' | 'garca' | 'aguia' | 'pedra-musgo' | 'capim-seco' | 'chamines' | 'coral' | 'galpao' | 'milho' | 'tremoco' | 'carro' | 'ninfeia' | 'cidade' | 'copepode' | 'atum' | 'ovo' | 'geleira' | 'terra' | 'barris' | 'jacare' | 'tatu' | 'arara' | 'tucano' | 'arvore-torta' | 'orelha-de-pau' | 'ovo-pintado' | 'lagarto' | 'cagado' | 'perereca' | 'cacao' | 'libelula' | 'morcego' | 'esqueleto-morcego' | 'beija-flor' | 'gaivota' | 'barbeiro' | 'mosquito' | 'esponja' | 'agua-viva-juba' | 'agua-viva-lua' | 'coral-galho' | 'coral-cerebro' | 'perna' | 'carne' | 'porco' | 'caracol' | 'nautilo' | 'nautilo-corte' | 'polvo' | 'lula' | 'mexilhoes';
+export type NomeDoOrgao = 'coracao' | 'coracao-aberto' | 'pulmoes' | 'torax' | 'diafragma' | 'alveolos' | 'cerebro' | 'abdome' | 'estomago' | 'rim-aberto' | 'rins' | 'corpusculo' | 'peixe' | 'capivara' | 'galinha' | 'nervos' | 'vertebra' | 'mao' | 'olho' | 'olho-corte' | 'orelha' | 'ouvido' | 'hipofise' | 'tireoide' | 'pancreas' | 'adrenal-corte' | 'utero' | 'caranguejo' | 'corpo' | 'braco' | 'joelho' | 'embriao' | 'figado' | 'vagem' | 'drosofila' | 'drosofila-leve' | 'gata' | 'coelho' | 'ovelha' | 'labrador' | 'ervilha-de-cheiro' | 'girafa' | 'acacia' | 'trilobita' | 'amonite' | 'tentilhao' | 'braco-humano' | 'asa-morcego' | 'nadadeira-baleia' | 'pata-cavalo' | 'mariposa' | 'mariposa-escura' | 'tronco' | 'montanha' | 'arvore' | 'muda' | 'arbusto' | 'samambaia' | 'butia' | 'arvore-seca' | 'cacto' | 'palma' | 'folhas-secas' | 'toco' | 'vaca' | 'garca' | 'aguia' | 'pedra-musgo' | 'capim-seco' | 'chamines' | 'coral' | 'galpao' | 'milho' | 'tremoco' | 'carro' | 'ninfeia' | 'cidade' | 'copepode' | 'atum' | 'ovo' | 'geleira' | 'terra' | 'barris' | 'jacare' | 'tatu' | 'arara' | 'tucano' | 'arvore-torta' | 'orelha-de-pau' | 'ovo-pintado' | 'lagarto' | 'cagado' | 'perereca' | 'cacao' | 'libelula' | 'morcego' | 'esqueleto-morcego' | 'beija-flor' | 'gaivota' | 'barbeiro' | 'mosquito' | 'esponja' | 'agua-viva-juba' | 'agua-viva-lua' | 'coral-galho' | 'coral-cerebro' | 'perna' | 'carne' | 'porco' | 'caracol' | 'nautilo' | 'nautilo-corte' | 'polvo' | 'lula' | 'mexilhoes' | 'gafanhoto' | 'borboleta' | 'besouro-larva' | 'besouro-pupa' | 'besouro' | 'exuvia' | 'cigarra' | 'caranguejo-de-rio' | 'lacraia' | 'piolho-de-cobra' | 'camarao' | 'tatuzinho' | 'caranguejeira' | 'vinagreiro' | 'escorpiao' | 'aranha' | 'aranha-teia' | 'mosca' | 'entulho' | 'barata';
 /** Título, autoria e endereço no Sketchfab. A licença exige o crédito visível onde o modelo aparece. */
 export const CREDITO_DO_ORGAO: Record<NomeDoOrgao, readonly [string, string, string]> = {
   coracao: ['Realistic Human Heart', 'neshallads', '3f8072336ce94d18b3d0d055a1ece089'],
@@ -30,6 +30,26 @@ export const CREDITO_DO_ORGAO: Record<NomeDoOrgao, readonly [string, string, str
   vertebra: ['Fourth Cervical Vertebra', 'UNCG Imaging Lab', '7c5e902085294a6fa9fda5cc775e0e17'],
   mao: ['Women\'s Hand (Right)', 'Sept', '99d8b27459614a2b96b1f1dcd34d92a2'],
   olho: ['Eyeball - Photorealistic', 'TrentPierce', '5c4565daf20e488fad8e0e4335c5c60a'],
+  barata: ['Cockroach', 'CK', 'cead55b8aa8643d48d67240bad028592'],
+  entulho: ['Dirt brick pile', 'axonite', '5a35d7918bb04a1bb21043b1915c0413'],
+  mosca: ['Musca domestica', 'Digital Archive of Natural History', '157900941156422fbd9dcdfc38a3be19'],
+  'aranha-teia': ['CC0 ナガコガネグモ 🕷️ Orb-weaver Spider, A. bruennichi', 'ffish.asia / floraZia.com', '66bdf27a9f3e4cb49844472b51c96f90'],
+  aranha: ['CC0 スジボソハシリグモ 🕷️ Fishing Spider', 'ffish.asia / floraZia.com', '3d62e79f7f4a46bfa6383a9c9311b598'],
+  escorpiao: ['Scorpion', 'gozdemrl', '32836c44c370455da53d489d55a508ea'],
+  vinagreiro: ['CC0 タイワンサソリモドキ Taiwan Whip Scorpion', 'ffish.asia / floraZia.com', 'f3032885d2cb47e58f8a55496d305faf'],
+  caranguejeira: ['Tarantula', 'victorberdugo1', '85703cf5fb2f43b2924724a96fbe076c'],
+  tatuzinho: ['Woodlouse', '.hapto GmbH', 'fae04aa296f844c18675f6ae50aefe77'],
+  camarao: ['CC0 ホッコクアカエビ 🦐 Alaskan Pink Shrimp, P. eous', 'ffish.asia / floraZia.com', '7bf09478c7f94b419f1b90261c538e65'],
+  'piolho-de-cobra': ['CC0 ヤットコアマビコヤスデ Yattoko Amabiko Millipede', 'ffish.asia / floraZia.com', '3144a284a13b41b196d64d0dd72f345b'],
+  lacraia: ['CC0 トビズムカデ Chinese Red-headed Centipede', 'ffish.asia / floraZia.com', '8f8d1c0305d04637b7abaf4cb54d25a8'],
+  'caranguejo-de-rio': ['CC0 サワガニ 🦀 ♂ Japanese Freshwater Crab', 'ffish.asia / floraZia.com', '48dc404d5d444769955148c893dbb9ad'],
+  cigarra: ['CC0 クマゼミ ♀ Black Giant Cicada, C. facialis', 'ffish.asia / floraZia.com', 'b86213db973145ba95badd70131c0611'],
+  exuvia: ['CC0 ヒグラシ 抜け殻 Evening Cicada, Tanna japonensis', 'ffish.asia / floraZia.com', 'bf6acfd6a581451a8678321c6665e1f6'],
+  besouro: ['CC0 カブトムシ ♂ Japanese Rhinoceros Beetle', 'ffish.asia / floraZia.com', '6395f798f7d243e19975a55b76608a8b'],
+  'besouro-pupa': ['CC0 カブトムシ ♂ 蛹 Japanese Rhinoceros Beetle, Pupa', 'ffish.asia / floraZia.com', 'b06a2975b0d14444b18533afead49bb5'],
+  'besouro-larva': ['CC0 カブトムシ幼虫 Japanese Rhinoceros Beetle, Larvae', 'ffish.asia / floraZia.com', '53e2710bc9bd4c369549c4d9318d5178'],
+  borboleta: ['CC0 アゲハ 🦋 Swallowtail Butterfly, Papilio xuthus', 'ffish.asia / floraZia.com', '4e7170d4d13d4eeebd53fadfcec1cee6'],
+  gafanhoto: ['CC0 クルマバッタ 🦗 ♂ Band-winged Grasshopper', 'ffish.asia / floraZia.com', '5b03047578e44f879e2ea6db393b19bf'],
   mexilhoes: ['Mussels at Wilder Ranch', 'Abby Crawford', '6b1c5b9378e44cde8dca4a89eebdfdbb'],
   lula: ['CC0 アオリイカ Bigfin Reef Squid, S. lessoniana', 'ffish.asia / floraZia.com', '8457fc5fb9bc4db8a00fdec43a3f4456'],
   polvo: ['CC0 マダコ 🐙 Common Octopus, Octopus vulgaris', 'ffish.asia / floraZia.com', 'eb98c72af58447fdb72d480e6e741555'],
