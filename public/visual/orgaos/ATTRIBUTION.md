@@ -383,3 +383,5 @@ reduzidas (`scripts/reduzir-malha-visual.mjs`).
   (https://sketchfab.com/3d-models/apple-50ffb91434ea4d978eaefe03220d36fe).
 - `manga.glb`: "Mango", de Lassi Kaukonen
   (https://sketchfab.com/3d-models/mango-f26a98cfcc9e4941b4215053a6fc855b).
+- `destilador.glb` *: "Distillation Apparatus", de Wambua
+  (https://sketchfab.com/3d-models/distillation-apparatus-b39ca40fde794da6821fe148b48d0bc5).
