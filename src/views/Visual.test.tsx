@@ -8,6 +8,7 @@ import { buildVisualMap } from '../lib/visualStudy';
 import type { RetrievalAttempt, SummaryProgress, SummaryProgressMap } from '../types/summary';
 import Visual from './Visual';
 import { findBoard } from './visual-boards/registry';
+import { temLugar } from './visual-immersive/registry';
 
 // O palco 3D abre primeiro em Explorar; o esquema plano, que estes testes
 // cobrem, fica a um toque dele. Abrir aqui mantém cada teste falando do que
@@ -83,7 +84,9 @@ it.each([
   'summary-historia-introducao-a-historia-e-primeiras-civilizacoes',
 ])('organiza o estudo de %s com exercício primeiro e referência sob demanda', async (id) => {
   renderBase(<MemoryRouter initialEntries={['/visual?summary=' + id]}><Visual /></MemoryRouter>);
-  expect(screen.getByRole('region', { name: 'Continuar o estudo' }).querySelectorAll('button')).toHaveLength(1);
+  // Com lugar, a passagem para a leitura está na própria cena; nos demais, na faixa abaixo dela.
+  if (temLugar(id)) expect(await screen.findAllByRole('button', { name: 'Continuar na leitura' }, { timeout: 15_000 })).toHaveLength(1);
+  else expect(screen.getByRole('region', { name: 'Continuar o estudo' }).querySelectorAll('button')).toHaveLength(1);
   fireEvent.click(screen.getByRole('tab', { name: 'Testar' }));
   expect(screen.getByRole('heading', { name: 'Teste sua compreensão' })).toBeInTheDocument();
   fireEvent.click(screen.getByRole('tab', { name: 'Reconstruir' }));

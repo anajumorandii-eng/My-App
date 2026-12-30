@@ -1,9 +1,11 @@
-import React, { useCallback, useEffect, useRef, useState } from 'react';
-import { ArrowLeft, ArrowRight, ChevronDown, ChevronsUp, Ellipsis, Maximize2, Moon, Pause, Play, RotateCcw, RotateCw, Sun, Volume2, VolumeX, Waypoints, Waves, X, ZoomIn, ZoomOut } from 'lucide-react';
+import React, { useCallback, useContext, useEffect, useRef, useState } from 'react';
+import { createPortal } from 'react-dom';
+import { ArrowDown, ArrowLeft, ArrowRight, ChevronDown, ChevronsUp, Ellipsis, Maximize2, Moon, Pause, Play, RotateCcw, RotateCw, Sun, Volume2, VolumeX, Waypoints, Waves, X, ZoomIn, ZoomOut } from 'lucide-react';
 import { useLiveReducedMotion } from '../../hooks/useLiveReducedMotion';
 import { criarPalco, type Palco } from './palco';
 import { criarAmbiente, sonsDoAto, type Ambiente } from './som';
-import { VEU, variaveis, type TemaDaNarrativa } from './tinta';
+import { letraDaLuz, LugarContext, pintarLugar } from './lugar';
+import { ACENTO, VEU, variaveis, type TemaDaNarrativa } from './tinta';
 import type { Ato, Narrativa, SomDoAto } from './tipos';
 import type { AtoVivo, Mergulho } from '../visual-mergulho/tipos';
 import { TONS } from '../visual-mergulho/tom';
@@ -36,10 +38,12 @@ const CREDITOS = [
 ] as const;
 
 type Historia = Narrativa | Mergulho;
-type FabricaDePalco = (raiz: HTMLElement, historia: never, rotulos: HTMLElement, inicial: { tema: TemaDaNarrativa; parado: boolean; pausado: boolean; ato: number }) => Palco;
+type FabricaDePalco = (raiz: HTMLElement, historia: never, rotulos: HTMLElement, inicial: { tema: TemaDaNarrativa; parado: boolean; pausado: boolean; ato: number; area?: HTMLElement }) => Palco;
 /** O mergulho tem líquido em volta, e não céu e chão: a cor do véu e o som saem do tom do lugar. */
 const vivo = (a: Ato | AtoVivo): a is AtoVivo => 'tom' in a;
 const veuDo = (a: Ato | AtoVivo) => vivo(a) ? TONS[a.tom].veu : VEU[a.luz];
+/** Quanto da primeira tela precisa rolar até a cena virar fundo de leitura. */
+const ATE_O_FUNDO = .55;
 const sons = (a: Ato | AtoVivo): readonly SomDoAto[] => vivo(a) ? a.tom === 'sangue' ? ['dentro', 'pulso'] : ['dentro'] : sonsDoAto(a);
 
 export function NarrativaImmersion({ narrativa, palcoDe = criarPalco as FabricaDePalco }: { narrativa: Historia; /** Quem monta o mundo em volta da câmera. */ palcoDe?: FabricaDePalco }) {
@@ -65,32 +69,58 @@ export function NarrativaImmersion({ narrativa, palcoDe = criarPalco as FabricaD
   /** O que a estudante previu ao sair do ato anterior. Vale só nesta visita: a cena não é avaliação. */
   const [previu, setPreviu] = useState<{ certo: boolean; porque: string } | null>(null);
   const parado = useLiveReducedMotion();
+  /** Com o lugar, a cena sai do quadro e vira o fundo da janela; ver `lugar.ts`. */
+  const lugar = useContext(LugarContext), aFrente = !lugar || lugar.ativo;
+  /** A estudante desceu para a leitura ou está respondendo: a cena para, desfoca e fica atrás do texto. */
+  const [fundo, setFundo] = useState(false);
   const tema = escolhido ?? doApp, ato = atos[i], ultimo = i === atos.length - 1, previsao = vivo(ato) && !ultimo ? ato.previsao : undefined;
-  const secao = useRef<HTMLElement>(null), botaoDaCena = useRef<HTMLButtonElement>(null), raiz = useRef<HTMLDivElement>(null), rotulos = useRef<HTMLDivElement>(null), palco = useRef<Palco | null>(null);
+  const secao = useRef<HTMLElement>(null), botaoDaCena = useRef<HTMLButtonElement>(null), raiz = useRef<HTMLDivElement>(null), area = useRef<HTMLDivElement>(null), camada = useRef<HTMLDivElement>(null), rotulos = useRef<HTMLDivElement>(null), palco = useRef<Palco | null>(null);
   const audio = useRef<{ ctx: AudioContext; ambiente: Ambiente } | null>(null);
 
   useEffect(() => { const o = new MutationObserver(() => setDoApp(temaDoApp())); o.observe(document.documentElement, { attributes: true, attributeFilter: ['class'] }); return () => o.disconnect(); }, []);
   useEffect(() => {
     if (!raiz.current || !rotulos.current) return;
     // Sem WebGL a história continua inteira no texto e na linha do tempo.
-    try { palco.current = palcoDe(raiz.current, narrativa as never, rotulos.current, { tema: temaDoApp(), parado, pausado: false, ato: 0 }); }
+    try { palco.current = palcoDe(raiz.current, narrativa as never, rotulos.current, { tema: temaDoApp(), parado, pausado: false, ato: 0, area: lugar ? area.current ?? undefined : undefined }); }
     catch (erro) { console.warn('Cena 3D indisponível', erro); setSemCena(true); }
     return () => { palco.current?.destruir(); palco.current = null; };
     // O palco nasce uma vez por capítulo; tema, pausa e ato chegam pelos efeitos abaixo.
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [narrativa]);
-  useEffect(() => { palco.current?.configurar({ tema, parado, pausado, passeio: contando }); }, [tema, parado, pausado, contando]);
+  // Atrás do texto, cena em movimento distrai e gasta bateria; contando a história, ela continua.
+  const congelada = !!lugar && fundo && !contando;
+  useEffect(() => { palco.current?.configurar({ tema, parado, pausado: pausado || congelada, passeio: contando }); }, [tema, parado, pausado, congelada, contando]);
+
+  const cor = veuDo(ato), luz = vivo(ato) ? TONS[ato.tom].borda : ACENTO[narrativa.materia].noite, letra = vivo(ato) ? luz : letraDaLuz(luz), comLugar = !!lugar;
+  useEffect(() => { if (comLugar) pintarLugar({ veu: cor, luz, letra }); }, [comLugar, cor, luz, letra]);
+  useEffect(() => {
+    if (!comLugar) return;
+    let pedido = 0;
+    const medir = () => {
+      pedido = 0; const v = aFrente ? Math.min(1, window.scrollY / Math.max(1, window.innerHeight * ATE_O_FUNDO)) : 1;
+      camada.current?.style.setProperty('--fundura', v.toFixed(3)); secao.current?.style.setProperty('--fundura', v.toFixed(3));
+      setFundo(v > .92); document.documentElement.toggleAttribute('data-lugar-fundo', window.scrollY > 12);
+    };
+    const rolou = () => { if (!pedido) pedido = requestAnimationFrame(medir); };
+    medir(); window.addEventListener('scroll', rolou, { passive: true }); window.addEventListener('resize', rolou);
+    return () => { cancelAnimationFrame(pedido); window.removeEventListener('scroll', rolou); window.removeEventListener('resize', rolou); };
+  }, [comLugar, aFrente]);
 
   useEffect(() => {
-    if (!tocou || !som || pausado || !temSom()) { audio.current?.ambiente.parar(); return; }
+    if (!tocou || !som || pausado || !aFrente || !temSom()) { audio.current?.ambiente.parar(); return; }
     if (!audio.current) { const ctx = new AudioContext(); audio.current = { ctx, ambiente: criarAmbiente(ctx) }; }
     void audio.current.ctx.resume(); audio.current.ambiente.tocar(sons(ato));
-  }, [tocou, som, pausado, ato]);
+  }, [tocou, som, pausado, aFrente, ato]);
   useEffect(() => { audio.current?.ambiente.baixar(contando && voz); }, [contando, voz, ato, som, pausado]);
   useEffect(() => () => { audio.current?.ambiente.parar(); void audio.current?.ctx.close(); audio.current = null; }, []);
 
-  const entrar = () => { setDentro(true); setTocou(true); void secao.current?.requestFullscreen?.().catch(() => undefined); };
+  const entrar = () => { setDentro(true); setTocou(true); if (lugar) window.scrollTo({ top: 0 }); void (lugar ? document.documentElement : secao.current)?.requestFullscreen?.().catch(() => undefined); };
   const sair = useCallback(() => { setDentro(false); if (document.fullscreenElement) void document.exitFullscreen().catch(() => undefined); botaoDaCena.current?.focus({ preventScroll: true }); }, []);
+  // A tela cheia é da página, e sobrevive à troca de tela: quem sai pela busca ficava preso nela, sem este botão.
+  const aberta = useRef(false); useEffect(() => { aberta.current = dentro; }, [dentro]);
+  useEffect(() => () => { if (aberta.current && document.fullscreenElement) void document.exitFullscreen().catch(() => undefined); }, []);
+  // Na página inteira, entrar é tirar o app da frente: a cena já está em todo o fundo.
+  useEffect(() => { if (comLugar) document.documentElement.toggleAttribute('data-lugar-dentro', dentro); }, [comLugar, dentro]);
   useEffect(() => {
     if (!dentro) return;
     // O iPhone não abre tela cheia para uma página: ali a cena cobre a janela, e Esc e a rolagem precisam ser tratados aqui.
@@ -103,6 +133,8 @@ export function NarrativaImmersion({ narrativa, palcoDe = criarPalco as FabricaD
   const parar = useCallback(() => { setContando(false); if (temVoz()) window.speechSynthesis.cancel(); }, []);
   const escolher = (n: number) => { setPausado(false); setTocou(true); ir(n); };
   const olhar = (n: number | null) => { if (contando) parar(); setTocou(true); setDetalhe(n); setPerto(false); palco.current?.focar(n); };
+
+  useEffect(() => { if (!aFrente) { parar(); sair(); } }, [aFrente, parar, sair]);
 
   useEffect(() => {
     if (!contando) return;
@@ -128,8 +160,10 @@ export function NarrativaImmersion({ narrativa, palcoDe = criarPalco as FabricaD
     setPausado(false); setTocou(true); if (ultimo) ir(0); else if (detalhe !== null) olhar(null); setContando(true);
   };
 
-  return <section ref={secao} className="nv" data-mergulho={vivo(ato) || undefined} data-dentro={dentro || undefined} data-trilha={trilha || undefined} data-tema={tema} data-narrativa={narrativa.id} aria-label={`História em cena: ${narrativa.nome}`} style={{ ...variaveis(narrativa.materia, tema), '--nv-veu': veuDo(ato) } as React.CSSProperties}>
-    <div className="nv-palco" ref={raiz} role="group" aria-label={`Cenário: ${ato.onde}, ${ato.quando}`} data-sem-cena={semCena || undefined}>
+  const estilo = { ...variaveis(narrativa.materia, lugar ? 'noite' : tema), '--nv-veu': cor, ...(lugar && { '--nv-acento': luz, '--nv-letra': letra, '--nv-sobre': `color-mix(in srgb, ${cor} 45%, #050403)` }) } as React.CSSProperties;
+  return <section ref={secao} className="nv" data-lugar={comLugar || undefined} hidden={!aFrente} data-mergulho={vivo(ato) || undefined} data-dentro={dentro || undefined} data-trilha={trilha || undefined} data-tema={tema} data-narrativa={narrativa.id} aria-label={`História em cena: ${narrativa.nome}`} style={estilo}>
+    {lugar && createPortal(<div className="nv-camada" ref={camada} aria-hidden="true" data-mergulho={vivo(ato) || undefined} data-congelada={congelada || undefined} data-limpa={!aberto || undefined} style={estilo}><div className="nv-tela" ref={raiz} /><div className="nv-bruma" /><div className="nv-leito" /></div>, document.querySelector('.ni-production-app') ?? document.body)}
+    <div className="nv-palco" ref={lugar ? area : raiz} role="group" aria-label={`Cenário: ${ato.onde}, ${ato.quando}`} data-sem-cena={semCena || undefined}>
       <div className="nv-rotulos" ref={rotulos} role="group" aria-label="Detalhes da cena">
         {!semCena && (ato.rotulos ?? []).map((r, n) => <button type="button" className="nv-rotulo" key={`${i}-${n}`} aria-pressed={detalhe === n} onClick={() => olhar(detalhe === n ? null : n)}><ChevronsUp aria-hidden="true" />{r.t}</button>)}
       </div>
@@ -176,6 +210,7 @@ export function NarrativaImmersion({ narrativa, palcoDe = criarPalco as FabricaD
         <div>{previsao.opcoes.map((o, n) => <button type="button" key={o} onClick={() => { escolher(i + 1); setPreviu({ certo: n === previsao.certa, porque: previsao.porque }); }}>{o}</button>)}</div></div>}
       <div className="nv-acoes">
         <button type="button" className="nv-contar" onClick={alternar}>{contando ? <Pause aria-hidden="true" /> : <Play aria-hidden="true" />}{contando ? 'Pausar a história' : ultimo ? 'Contar de novo' : i ? 'Contar daqui' : 'Contar a história'}</button>
+        {lugar && <button type="button" className="nv-ler" aria-label="Continuar na leitura" onClick={lugar.aoLer}><span>Continuar na leitura</span><ArrowDown aria-hidden="true" /></button>}
         <span className="nv-passos">
           <button type="button" className="nv-voltar" disabled={!i} aria-label="Ato anterior" onClick={() => escolher(i - 1)}><ArrowLeft aria-hidden="true" /></button>
           {!ultimo && <button type="button" className="nv-gancho" onClick={() => escolher(i + 1)}><span>{ato.gancho}</span><ArrowRight aria-hidden="true" /></button>}

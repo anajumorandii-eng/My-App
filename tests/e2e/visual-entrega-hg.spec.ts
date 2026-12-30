@@ -43,7 +43,9 @@ for (const width of [390,834,1366]) for (const theme of ['light','dark']) for (c
         history.pushState(history.state,'',`/visual?summary=${id}`);
         dispatchEvent(new PopStateEvent('popstate',{state:history.state}));
       },chapter.id);
-      await expect(page.locator('.vs-topic-identity strong')).toHaveText(chapter.id==='geo-bonus-demografico'?'Estrutura Ativa da População':chapter.title);
+      // A cena agora ocupa a página, com mais que o dobro de pontos. Sem placa de vídeo, no
+      // CI, o quadro do capítulo anterior segura a troca por mais que os 5 s padrão.
+      await expect(page.locator('.vs-topic-identity strong')).toHaveText(chapter.id==='geo-bonus-demografico'?'Estrutura Ativa da População':chapter.title,{timeout:30_000});
       // AnimatePresence termina a saída e entrada de cada capítulo (0,38 s por fase).
       if(reducedMotion==='no-preference') await page.waitForTimeout(850);
       // O palco 3D abre primeiro em Explorar; esta suíte confere a cena autoral,
