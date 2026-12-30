@@ -99,6 +99,12 @@ export const MERGULHOS: Record<string, Cena> = {
   'summary-quimica-o-estado-gasoso': cena(() => import('./roteiros/estadoGasoso').then(m => m.estadoGasoso)),
   'summary-quimica-estudo-dos-gases-ii': cena(() => import('./roteiros/gasesII').then(m => m.gasesII)),
   'summary-quimica-radioatividade-o-estudo-das-radiacoes': cena(() => import('./roteiros/radioatividade').then(m => m.radioatividade)),
+  'summary-quimica-processos-de-oxirreducao': cena(() => import('./roteiros/processosDeOxirreducao').then(m => m.processosDeOxirreducao)),
+  'summary-quimica-introducao-ao-estudo-das-pilhas-e-baterias': cena(() => import('./roteiros/introducaoAsPilhas').then(m => m.introducaoAsPilhas)),
+  'summary-quimica-eletroquimica-de-processos-espontaneos': cena(() => import('./roteiros/processosEspontaneos').then(m => m.processosEspontaneos)),
+  'summary-quimica-eletroquimica-de-processos-nao-espontaneos': cena(() => import('./roteiros/processosNaoEspontaneos').then(m => m.processosNaoEspontaneos)),
+  'summary-quimica-aspectos-quantitativos-da-eletroquimica-e-metalurgia': cena(() => import('./roteiros/metalurgia').then(m => m.metalurgia)),
+  'summary-quimica-quimica-inorganica': cena(() => import('./roteiros/quimicaInorganica').then(m => m.quimicaInorganica)),
   'summary-biologia-virus': cena(() => import('./roteiros/virus').then(m => m.virusEm3D)),
   'summary-biologia-origem-da-vida-e-as-primeiras-celulas': cena(() => import('./roteiros/origemDaVida').then(m => m.origemDaVida)),
 };
