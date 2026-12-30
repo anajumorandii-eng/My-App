@@ -152,3 +152,7 @@ reduzidas (`scripts/reduzir-malha-visual.mjs`).
   (https://sketchfab.com/3d-models/dry-grass-d1484537470441b999d37077aeb9b47a).
 - `chamines.glb` *: "Industrial Smoke Stacks", de FrodoUndead
   (https://sketchfab.com/3d-models/industrial-smoke-stacks-ffaf6bfbd8b84eb985dee2a35ba79440).
+- `coral.glb` *: "Rainbow Haven Reef - coral", de Brian Trepanier
+  (https://sketchfab.com/3d-models/rainbow-haven-reef-coral-5b55156920cf4a5dbb8af86a18279d22).
+- `galpao.glb` *: "Old Industrial Storage Building", de Оrрндп ЯТG
+  (https://sketchfab.com/3d-models/old-industrial-storage-building-e1eb47d707ef4b559533b0c3df64bfd3).

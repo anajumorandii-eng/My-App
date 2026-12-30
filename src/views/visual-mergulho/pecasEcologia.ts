@@ -37,3 +37,24 @@ export function corrente(v: Vivo, g: THREE.BufferGeometry, o: OpcoesDoTecido, n:
 }
 /** Ponto num círculo do chão, para montes e rodas. */
 export const roda = (cx: number, cz: number, r: number, a: number, y: number) => v3(cx + cos(a) * r, y, cz + sin(a) * r);
+
+/** Barranco aberto para se ver o que há embaixo do chão: `camadas` pinta `cor` conforme `fundo`, a distância até a superfície. */
+export function corte(v: Vivo, y: number, zf: number, camadas: string, topo: { cor: string; mancha: string }, o: Partial<OpcoesDoTecido> = {}) {
+  const t = new THREE.PlaneGeometry(60, 40, 60, 40); t.rotateX(-Math.PI / 2); v.malha(t, { ...topo, manchas: .8, relevo: .7, grao: .9, contorno: .05, lustro: .05 }, { em: [4, y, zf - 20] });
+  const f = new THREE.PlaneGeometry(60, 9, 220, 60); return v.malha(f, { cor: '#ffffff', relevo: .85, grao: 1.1, contorno: .1, lustro: .08, ...o, forma: 'vec3 forma(vec3 p) { return vec3(p.xy, p.z + .16 * sin(p.x * 1.7 + p.y * 2.) * sin(p.y * 1.3 + p.x * .4) * smoothstep(4.5, 4., p.y)); }', pinta: `float fundo = 4.5 - vP.y + .16 * sin(vP.x * .8) + .5 * (texture(ruido, vP * .16).r - .5); ${camadas}` }, { em: [4, y - 4.5, zf] });
+}
+/** Plano virado para a câmera, ainda preso ao lugar dele: é onde a fumaça e o fogo são desenhados. */
+const DE_FRENTE = 'vec3 mundo(vec3 w, vec3 c) { vec3 o = w - c; return c + vec3(viewMatrix[0][0], viewMatrix[1][0], viewMatrix[2][0]) * o.x + vec3(0., 1., 0.) * o.y + vec3(viewMatrix[0][2], viewMatrix[1][2], viewMatrix[2][2]) * o.z; }';
+/** Fumaça: novelos que saem da boca, incham, vão com o vento e se desmancham. Esfera translúcida parecia bolha de sabão. */
+export function novelo(v: Vivo, bocas: readonly (readonly [number, number, number])[], porBoca: number, cor: string, { sobe = 3.4, incha = .75, vento = .8, denso = .3, ritmo = .09 } = {}) {
+  const n = bocas.length * porBoca, q = new THREE.Object3D(), vai = { value: 1 }, idade = new THREE.InstancedBufferAttribute(new Float32Array(n * 2), 2), g = new THREE.PlaneGeometry(2, 2); idade.setUsage(THREE.DynamicDrawUsage); g.setAttribute('idade', idade);
+  const m = v.muitas(g, { cor, relevo: 0, contorno: 0, lustro: 0, luz: .1, opaco: .5, lado: THREE.DoubleSide, mundo: DE_FRENTE, uniforms: { vai }, cabeca: 'uniform float vai; varying vec2 vIdade;', forma: 'attribute vec2 idade; vec3 forma(vec3 p) { vIdade = idade; return p; }',
+    pinta: `vec2 k = vUv * 2. - 1.; float d = length(k); vec3 s = vec3(k * .16, vIdade.y * 3.1 + vIdade.x * .5); float n1 = texture(ruido, s).r, n2 = texture(ruido, s * 2.6 + .3).r; float corpo = smoothstep(1., .15, d + (n1 - .55) * 1.5 + (n2 - .5) * .6); alfa = vai * ${denso.toFixed(3)} * corpo * smoothstep(0., .1, vIdade.x) * smoothstep(1., .45, vIdade.x); if (alfa < .004) discard; cor *= .55 + .9 * n1 + .35 * k.y;` }, n, () => {}); m.renderOrder = 6;
+  const s = Array.from({ length: n }, (_, i) => ({ u: (Math.floor(i / bocas.length) + v.sorte() * .5) / porBoca, a: v.entre(0, 6.28), r: v.sorte() }));
+  return { vai, passo(t: number) { for (let i = 0; i < n; i++) { const b = bocas[i % bocas.length], { u: u0, a, r } = s[i], u = (u0 + t * ritmo) % 1; q.position.set(b[0] + vento * u * u + cos(a) * u * incha * .5, b[1] + sobe * u, b[2] + sin(a) * u * incha * .5); q.scale.setScalar(.16 + incha * Math.sqrt(u) * (.8 + r * .6)); q.updateMatrix(); m.setMatrixAt(i, q.matrix); idade.setXY(i, u, r); } m.instanceMatrix.needsUpdate = idade.needsUpdate = true; } };
+}
+/** Fogo: cada labareda é um plano com o ruído correndo para cima, claro no pé e vermelho na ponta. */
+export function labaredas(v: Vivo, pes: readonly (readonly [x: number, y: number, z: number, alto: number])[]) {
+  const vai = { value: 1 }, g = new THREE.PlaneGeometry(1, 1); g.translate(0, .5, 0); const m = v.muitas(g, { cor: '#ffffff', relevo: 0, contorno: 0, lustro: 0, opaco: .5, soma: true, lado: THREE.DoubleSide, mundo: DE_FRENTE, uniforms: { vai }, cabeca: 'uniform float vai;',
+    pinta: 'float y = vUv.y, x = vUv.x * 2. - 1.; vec3 b = vec3(vCor.r * 5., 0., vCor.g * 4.); float n1 = texture(ruido, b + vec3(x * .16, y * .2 - tempo * .3, tempo * .03)).r, n2 = texture(ruido, b * 1.7 + vec3(x * .42, y * .42 - tempo * .62, tempo * .05)).r, n3 = texture(ruido, b * 2.3 + vec3(x * 1.1, y * .9 - tempo, 0.)).r; float corpo = 1.02 - abs(x + (n1 - .5) * .9 * y) * 1.25 - y * 1.05 + ((n1 - .5) * 1.5 + (n2 - .5) * 1.5 + (n3 - .5) * .7) * (.35 + y); float calor = smoothstep(.12, .85, corpo) * smoothstep(1., .75, abs(x)) * smoothstep(1., .8, y) * smoothstep(0., .1, y); cor = mix(vec3(.7, .05, .0), vec3(1., .3, .03), smoothstep(.05, .45, calor)); cor = mix(cor, vec3(1., .72, .25), smoothstep(.5, 1., calor)); aceso = .35; alfa = calor * vai * .85;' }, pes.length, (i, o, c) => { const [x, y, z, h] = pes[i]; o.position.set(x, y, z); o.scale.set(h * .95, h * 1.35, 1); c.setRGB(v.sorte(), v.sorte(), 1); }); m.renderOrder = 7; return { vai };
+}
