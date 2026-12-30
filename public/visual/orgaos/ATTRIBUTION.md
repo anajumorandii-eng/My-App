@@ -391,3 +391,5 @@ reduzidas (`scripts/reduzir-malha-visual.mjs`).
   (https://sketchfab.com/3d-models/standart-basketball-ball-e3b4e0d9e3864fb584adbacb7a8adeb2).
 - `volante.glb` *: "Volvo S60 Steering Wheel", de bad_decision_works
   (https://sketchfab.com/3d-models/volvo-s60-steering-wheel-f987c309dbb64e3da1090f1e197e26cf).
+- `destilador.glb` *: "Distillation Apparatus", de Wambua
+  (https://sketchfab.com/3d-models/distillation-apparatus-b39ca40fde794da6821fe148b48d0bc5).
