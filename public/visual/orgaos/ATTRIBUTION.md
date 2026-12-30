@@ -22,3 +22,11 @@ reduzidas (`scripts/reduzir-malha-visual.mjs`).
   (https://sketchfab.com/3d-models/alveoli-model-bb1526fdcd204973ba5128b948eefc26).
 - `cerebro.glb` *: "Human Brain", de agher08
   (https://sketchfab.com/3d-models/human-brain-c9c9d4d671b94345952d012cc2ea7a24).
+- `abdome.glb` *: "Digestive and Respiratory Systems Model", de jumishat
+  (https://sketchfab.com/3d-models/digestive-and-respiratory-systems-model-57baee09c451429888117c4cc43edb02).
+- `estomago.glb`: "Stomach", de SAIKIRAN PANDHINA
+  (https://sketchfab.com/3d-models/stomach-29b78b9373c943a8bb6c5c2cf4592967).
+- `rim-aberto.glb` *: "Kidney", de cgmac
+  (https://sketchfab.com/3d-models/kidney-686992c2a7fb456eaa8997b0366f4062).
+- `rins.glb`: "Human Kidney", de neshallads
+  (https://sketchfab.com/3d-models/human-kidney-e1476ceb1e3b4412af5418eee9c5ed08).

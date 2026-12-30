@@ -8,7 +8,7 @@ import { clone } from 'three/examples/jsm/utils/SkeletonUtils.js';
  * bolas e canos. O roteiro diz em `orgaos` quais precisa, e a cena só abre com
  * eles prontos.
  */
-export type NomeDoOrgao = 'coracao' | 'coracao-aberto' | 'pulmoes' | 'torax' | 'diafragma' | 'alveolos' | 'cerebro';
+export type NomeDoOrgao = 'coracao' | 'coracao-aberto' | 'pulmoes' | 'torax' | 'diafragma' | 'alveolos' | 'cerebro' | 'abdome' | 'estomago' | 'rim-aberto' | 'rins';
 /** Título, autoria e endereço no Sketchfab. A licença exige o crédito visível onde o modelo aparece. */
 export const CREDITO_DO_ORGAO: Record<NomeDoOrgao, readonly [string, string, string]> = {
   coracao: ['Realistic Human Heart', 'neshallads', '3f8072336ce94d18b3d0d055a1ece089'],
@@ -18,6 +18,10 @@ export const CREDITO_DO_ORGAO: Record<NomeDoOrgao, readonly [string, string, str
   diafragma: ['Human Diaphragm', 'Devden', 'b62b76467c6948fbb735c78c0c428d65'],
   alveolos: ['Alveoli Model', 'odesypt', 'bb1526fdcd204973ba5128b948eefc26'],
   cerebro: ['Human Brain', 'agher08', 'c9c9d4d671b94345952d012cc2ea7a24'],
+  abdome: ['Digestive and Respiratory Systems Model', 'jumishat', '57baee09c451429888117c4cc43edb02'],
+  estomago: ['Stomach', 'SAIKIRAN PANDHINA', '29b78b9373c943a8bb6c5c2cf4592967'],
+  'rim-aberto': ['Kidney', 'cgmac', '686992c2a7fb456eaa8997b0366f4062'],
+  rins: ['Human Kidney', 'neshallads', 'e1476ceb1e3b4412af5418eee9c5ed08'],
 };
 export interface Orgao { cena: THREE.Object3D; poses: readonly THREE.AnimationClip[] }
 const prontos = new Map<string, Orgao>();

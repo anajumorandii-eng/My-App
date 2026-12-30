@@ -1,16 +1,10 @@
 import * as THREE from 'three';
 import type { Lugar, Mergulho } from '../tipos';
-import { mistura, suave, trecho, v3, type Vivo } from '../vivo';
+import { mistura, suave, trecho, v3 } from '../vivo';
 import { bola } from '../pecasCelula';
 import { discoBiconcavo, HEMACIA } from '../pecasSangue';
-import { passeio } from '../pecasMembrana';
+import { nuvem, passeio } from '../pecasMembrana';
 import { BICARBONATO, cachos, cerebro, CO2, folego, formaDoBicarbonato, formaDoCo2, formaDoO2, noCacho, noCerebro, O2, peito, sopro } from '../pecasRespiracao';
-
-/** Moléculas que mudam de lugar a cada quadro: `onde` posiciona e devolve o tamanho. */
-function nuvem(v: Vivo, g: THREE.BufferGeometry, cor: string, n: number, luz = .7) {
-  const m = v.muitas(g, { cor, luz, contorno: .5, relevo: 0 }, n, () => {}), o = new THREE.Object3D(), eixo = Array.from({ length: n }, () => v.naEsfera()); m.instanceMatrix.setUsage(THREE.DynamicDrawUsage);
-  return (t: number, onde: (i: number, p: THREE.Vector3) => number) => { for (let i = 0; i < n; i++) { const k = onde(i, o.position); o.quaternion.setFromAxisAngle(eixo[i], t * .9 + i); o.scale.setScalar(Math.max(k, 1e-4)); o.updateMatrix(); m.setMatrixAt(i, o.matrix); } m.instanceMatrix.needsUpdate = true; };
-}
 
 /** Fase 0–1: o peito abre e o ar entra. 1–2: a pleura, e o que acontece quando ela se solta. */
 const caixa: Lugar = v => {
