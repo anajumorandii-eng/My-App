@@ -332,3 +332,11 @@ reduzidas (`scripts/reduzir-malha-visual.mjs`).
   (https://sketchfab.com/3d-models/rotten-tree-trunk-with-moss-fungi-and-ground-d4f11fc30fb54f5bbadc8bf6cd7b8740).
 - `pao-fatiado.glb` *: "Sourdough bread- sliced", de vmastilovic
   (https://sketchfab.com/3d-models/sourdough-bread-sliced-0d2d4b879e8d40fa9aadb483f2abef1b).
+- `alga-parda.glb`: "Claret Tall Seaweed", de Ben Laret
+  (https://sketchfab.com/3d-models/claret-tall-seaweed-6a07131b52b34d8992861d3c3ba82a29).
+- `alga-parda-baixa.glb`: "Claret Asset Base Seaweed", de Ben Laret
+  (https://sketchfab.com/3d-models/claret-asset-base-seaweed-11a9d94b143346c899487ab34976cc9c).
+- `pedra-alga.glb` *: "Photogrammetry - Rock 01", de Antoine Bassin
+  (https://sketchfab.com/3d-models/photogrammetry-rock-01-42bb00287d5b488291380e2e37a224d7).
+- `alga-calcaria.glb` *: "Algue rouge actuelle", de yannhautevelle
+  (https://sketchfab.com/3d-models/algue-rouge-actuelle-0297d4e5727d45bd990dbdd884627f54).
