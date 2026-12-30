@@ -8,7 +8,7 @@ import { clone } from 'three/examples/jsm/utils/SkeletonUtils.js';
  * bolas e canos. O roteiro diz em `orgaos` quais precisa, e a cena só abre com
  * eles prontos.
  */
-export type NomeDoOrgao = 'coracao' | 'coracao-aberto' | 'pulmoes' | 'torax' | 'diafragma' | 'alveolos' | 'cerebro' | 'abdome' | 'estomago' | 'rim-aberto' | 'rins' | 'corpusculo' | 'peixe' | 'capivara' | 'galinha' | 'nervos' | 'vertebra' | 'mao' | 'olho';
+export type NomeDoOrgao = 'coracao' | 'coracao-aberto' | 'pulmoes' | 'torax' | 'diafragma' | 'alveolos' | 'cerebro' | 'abdome' | 'estomago' | 'rim-aberto' | 'rins' | 'corpusculo' | 'peixe' | 'capivara' | 'galinha' | 'nervos' | 'vertebra' | 'mao' | 'olho' | 'olho-corte' | 'orelha' | 'ouvido';
 /** Título, autoria e endereço no Sketchfab. A licença exige o crédito visível onde o modelo aparece. */
 export const CREDITO_DO_ORGAO: Record<NomeDoOrgao, readonly [string, string, string]> = {
   coracao: ['Realistic Human Heart', 'neshallads', '3f8072336ce94d18b3d0d055a1ece089'],
@@ -30,6 +30,9 @@ export const CREDITO_DO_ORGAO: Record<NomeDoOrgao, readonly [string, string, str
   vertebra: ['Fourth Cervical Vertebra', 'UNCG Imaging Lab', '7c5e902085294a6fa9fda5cc775e0e17'],
   mao: ['Women\'s Hand (Right)', 'Sept', '99d8b27459614a2b96b1f1dcd34d92a2'],
   olho: ['Eyeball - Photorealistic', 'TrentPierce', '5c4565daf20e488fad8e0e4335c5c60a'],
+  'olho-corte': ['Cross Section of Eye - Anatomy', 'Erik Ao', '4bf3236c8fe2407ea3f494a93b8f5aa2'],
+  orelha: ['Human Ear Model', 'ssavish274', 'e1f0f4b6fae54d59bdc3c6b2534eb411'],
+  ouvido: ['Ear', 'osuecampus', '92d3fe7b76214170a59875a5d656d595'],
 };
 export interface Orgao { cena: THREE.Object3D; poses: readonly THREE.AnimationClip[] }
 const prontos = new Map<string, Orgao>();

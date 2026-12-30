@@ -46,3 +46,9 @@ reduzidas (`scripts/reduzir-malha-visual.mjs`).
   (https://sketchfab.com/3d-models/womens-hand-right-99d8b27459614a2b96b1f1dcd34d92a2).
 - `olho.glb`: "Eyeball - Photorealistic", de TrentPierce
   (https://sketchfab.com/3d-models/eyeball-photorealistic-5c4565daf20e488fad8e0e4335c5c60a).
+- `olho-corte.glb` *: "Cross Section of Eye - Anatomy", de Erik Ao
+  (https://sketchfab.com/3d-models/cross-section-of-eye-anatomy-4bf3236c8fe2407ea3f494a93b8f5aa2).
+- `orelha.glb`: "Human Ear Model", de ssavish274
+  (https://sketchfab.com/3d-models/human-ear-model-e1f0f4b6fae54d59bdc3c6b2534eb411).
+- `ouvido.glb`: "Ear", de osuecampus
+  (https://sketchfab.com/3d-models/ear-92d3fe7b76214170a59875a5d656d595).
