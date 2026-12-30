@@ -417,3 +417,25 @@ reduzidas (`scripts/reduzir-malha-visual.mjs`).
   (https://sketchfab.com/3d-models/termometro-de-inmersion-08395eb426b645819e30ca00fc9e15e0).
 - `manometro.glb`: "Pressure gauge", de takeboncog
   (https://sketchfab.com/3d-models/pressure-gauge-95cf5b63b15549a2a173bb480577b6a9).
+- `pregos.glb`: "CC0 - Nail", de plaggy
+  (https://sketchfab.com/3d-models/cc0-nail-d995fda6a49b4772ad093f74801c37c2).
+- `pilha.glb` *: "AA Battery", de AspectStudios
+  (https://sketchfab.com/3d-models/aa-battery-2a3d0e9dc5714963af14ce11fdcb7fbc).
+- `lampada.glb` *: "Edison Light Bulb", de Fishboe
+  (https://sketchfab.com/3d-models/edison-light-bulb-aeb0e4832f04463280510e550e2cdbd5).
+- `ancora.glb` *: "Heavy Rusty Anchor", de Incg5764
+  (https://sketchfab.com/3d-models/heavy-rusty-anchor-3f95a9814ab14cf78e4999e990ac82ff).
+- `multimetro.glb` *: "MultiMeter - FREE", de Mathieu Godard
+  (https://sketchfab.com/3d-models/multimeter-free-79ac684e66b34554ba869bd2fc3c2653).
+- `busto.glb` *: "Jupiter bust", de andrea.notarstefano
+  (https://sketchfab.com/3d-models/jupiter-bust-2c7b7179fbdc401aa1aa34ade7365f3c).
+- `limao.glb` *: "Lemon", de Yu
+  (https://sketchfab.com/3d-models/lemon-ac3b7ab28bae4782841457e6ea6f957c).
+- `lingote.glb` *: "Metal Ingot", de Kigha
+  (https://sketchfab.com/3d-models/metal-ingot-499a74a828dc42af9c2ceaa23069f6e0).
+- `saleiro.glb` *: "Salt And Pepper Shakers", de Anthony Yanez
+  (https://sketchfab.com/3d-models/salt-and-pepper-shakers-5f2adebdda754e40915d1330a61fa70c).
+- `colher.glb` *: "Silver shell spoon", de Lassi Kaukonen
+  (https://sketchfab.com/3d-models/silver-shell-spoon-5352341ae2194363bf3a3778c1f0cc0f).
+- `siderurgica.glb` *: "Steelworks, factory, blast furnace", de Metazeon
+  (https://sketchfab.com/3d-models/steelworks-factory-blast-furnace-c2c1673b1e054becb0e0253001fc59ed).
