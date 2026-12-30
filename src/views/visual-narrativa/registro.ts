@@ -8,6 +8,7 @@ const cena = (carregar: () => Promise<Narrativa>): Cena => lazy(async () => {
   return { default: () => React.createElement(NarrativaImmersion, { narrativa }) };
 });
 
+const bioEcologia = () => import('./narrativas/bioEcologia');
 const antiguidade = () => import('./narrativas/antiguidade');
 const colonia = () => import('./narrativas/brasilColonia');
 const imperios = () => import('./narrativas/coloniaEImperios');
@@ -399,6 +400,9 @@ export const NARRATIVAS: Record<string, Cena> = {
   'summary-lingua-inglesa-text-comprehension-earthquakes': cena(() => ingTerra().then(m => m.terremotos)),
   'summary-lingua-inglesa-text-comprehension-hurricanes': cena(() => ingTerra().then(m => m.furacoes)),
   'summary-lingua-inglesa-text-comprehension-ecology-greenhouse-gases': cena(() => ingTerra().then(m => m.estufa)),
+  'bio-ecologia-introducao': cena(() => bioEcologia().then(m => m.introducaoEcologia)),
+  'bio-ecologia-dinamica-populacoes': cena(() => bioEcologia().then(m => m.dinamicaPopulacoes)),
+  'bio-ecologia-invasoras-controle-biologico': cena(() => bioEcologia().then(m => m.invasorasControle)),
   'summary-lingua-inglesa-text-comprehension-pollution': cena(() => ingTerra().then(m => m.poluicao)),
   'summary-lingua-inglesa-text-comprehension-global-warming': cena(() => ingTerra().then(m => m.aquecimento)),
   'summary-lingua-inglesa-text-comprehension-the-human-brain': cena(() => ingVida().then(m => m.cerebroHumano)),

@@ -94,6 +94,13 @@ ser alinhada ao texel, senão risca faixas no mapa.
 | Camel | local.yany | 4431e22e592c4cf1a126c11c3771a811 |
 | Sheep | Odin Branigan | 6d103dd6847b4b0baf0807294b186054 |
 | Caravel Ship | Ginny Sutton | c9819a0e8a57429f888b74978219fb7a |
+| jaguar (onça) | Ear.Rodriguez | 91c61c329d2a4668816f81f08dfcd492 |
+| capybara (capivara) | Ear.Rodriguez | 95f171f43a9149438988de80c30eaf35 |
+| Fox (raposa) | Alexei Ostapenko | 4e37c303f8a241aaa2511bd9f3019273 |
+| Rabbit Rigged (coelho) | FourthGreen | e7213589744d436b9d96e2dbb31198a5 |
+| heron volando gaviota (garça) | Anginio.Torres.Rodriguez | a00a11504d694db59202fe7f981e2d61 |
+| Cane Toad (sapo-cururu) | RISD Nature Lab | 12fa30dcf033449e9ded127ab03903f6 |
+| Green Peach Aphid (pulgão) | CMoth | 7965851eaaab44af9db80d1713859d54 |
 
 Fotos de materiais, céu, paisagens e plantas: Poly Haven (CC0). Geradores em
 `scripts/gerar-*-narrativas*`.

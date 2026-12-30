@@ -7,6 +7,7 @@ import { apontarCeu, carregarCeu, carregarFolhas, carregarTramas, criarAbobada, 
 import { criarImagem } from './imagem';
 import { ehSala, paisagemDo } from './cenario';
 import { carregarGente } from './gente';
+import { aoChegarBicho } from './fauna';
 import { CEU, type Ceu, type TemaDaNarrativa } from './tinta';
 import type { Ato, Narrativa } from './tipos';
 
@@ -198,6 +199,7 @@ export function criarPalco(raiz: HTMLElement, narrativa: Narrativa, rotulos: HTM
   const adiantar = () => { window.clearTimeout(ocio); if (atual + 1 < narrativa.atos.length && !montados.has(atual + 1)) ocio = window.setTimeout(() => { if (vivo) montar(atual + 1); }, 900); };
   // O céu aparece na hora; o ato entra quando gente e folhagem chegam, para ninguém surgir pela metade.
   let pronto = false; pedirCeu(atual); pedirCeu(atual + 1); medir();
+  const largarBichos = aoChegarBicho(() => { if (vivo) pedir(); });
   void Promise.all([carregarGente(), carregarFolhas(), carregarMata()]).then(() => { if (!vivo) return; pronto = true; montar(atual); desde = 0; adiantar(); pedir(); });
 
   return {
@@ -216,7 +218,7 @@ export function criarPalco(raiz: HTMLElement, narrativa: Narrativa, rotulos: HTM
       // Material não é descartado: o renderizador é compartilhado, e apagar o
       // programa o recompilaria na próxima visita (ver `descartar` em estudio3d).
       cena.traverse(o => { const m = o as THREE.Mesh; m.geometry?.dispose(); const mt = m.material as THREE.MeshBasicMaterial | undefined; if (mt && !Array.isArray(mt)) { mt.map?.dispose(); (mt as unknown as THREE.ShaderMaterial).uniforms?.mapa?.value?.dispose?.(); } });
-      imagem.destruir(); sol.dispose(); renderer.renderLists.dispose(); renderer.setClearColor(0x000000, 0); if (tela.parentElement === raiz) tela.remove();
+      largarBichos(); imagem.destruir(); sol.dispose(); renderer.renderLists.dispose(); renderer.setClearColor(0x000000, 0); if (tela.parentElement === raiz) tela.remove();
     },
   };
 }

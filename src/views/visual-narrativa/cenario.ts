@@ -1,6 +1,9 @@
 import { CAPINS, SECOS, SOMBRA } from './mata';
 import type { Paisagem } from './materia';
 import { gente } from './turma';
+import { bando, type Bicho, type Lugar } from './fauna';
+import { asa } from './miudos';
+import { centelhas, feixesDeSol, fio, type Fluxo } from './luzes';
 import * as THREE from 'three';
 import { FEITO, KitBase, TINTA, grau, suave, type MateriaisDoKit, type Pessoa, type Trio } from './kit';
 import { KitGeo } from './geografia';
@@ -39,6 +42,16 @@ export class Kit extends KitGeo {
   /** Trechos do horizonte. O palco esconde o que ficar entre a câmera e a cena. */
   readonly setores: { grupo: THREE.Object3D; angulo: number }[] = [];
   constructor(mat: MateriaisDoKit, semente = 7) { super(mat, semente); }
+  /** Animais com pelo e passo próprios. Um sozinho fica na origem, para andar dentro de `percurso`. */
+  fauna(b: Bicho, lugares: readonly Lugar[] = [{ em: [0, 0, 0], jeito: 'anda' }]) {
+    const { malha, mover, triangulos } = bando(b, lugares, this.mat.tempo, () => this.sorte()); malha.applyMatrix4(this.topo); this.pai.add(malha); this.tri += triangulos; if (mover) this.atualizacoes.push(mover); return this;
+  }
+  /** Luz que anda de um ponto a outro, sem parar: energia, calor, nutriente. */
+  centelhas(f: Fluxo) { const m = centelhas(f, this.mat.tempo, () => this.sorte()); m.applyMatrix4(this.topo); this.pai.add(m); this.tri += (f.n ?? 14) * 2; return this; }
+  /** Linha de luz traçada entre `de` e `ate` do ato. */
+  traco(pontos: readonly (readonly [number, number, number])[], cor: string, o: { de?: number; ate?: number; r?: number } = {}) { const { grupo, ir, triangulos } = fio(pontos, cor, o.r ?? .022), de = o.de ?? 0, ate = o.ate ?? .85; grupo.applyMatrix4(this.topo); this.pai.add(grupo); this.tri += triangulos; ir(0); this.atualizacoes.push((_t, p) => ir((p - de) / (ate - de))); return this; }
+  /** Sol descendo entre as árvores. */
+  feixes(lugares: Parameters<typeof feixesDeSol>[0], cor = '#ffe9b8', forca = .16, inclina = .28) { const m = feixesDeSol(lugares, cor, forca, inclina, this.mat.tempo); this.pai.add(m); this.tri += lugares.length * 2; return this; }
   // Pedra aparelhada vale para qualquer cor de muralha.
   override torre(...a: Parameters<KitBase['torre']>) { return this.com('pedra', () => super.torre(...a)); }
   override muralha(...a: Parameters<KitBase['muralha']>) { return this.com('pedra', () => super.muralha(...a)); }
@@ -158,7 +171,7 @@ export class Kit extends KitGeo {
       case 'devastado': this.gomos(4, 8.2, 11.4, (_x, _z, i) => { if (i % 2) { this.pedras(6, [0, 0], .5, '#5d5347'); this.viga('#3b312a', [-.3, .05, 0], [.5, .3, .1], .05, 5); } else { this.cilindro('#4a4034', [0, 0, 0], .7, .05, .55, 12); this.cilindro('#2f3a3e', [0, .045, 0], .42, .01, .42, 12); } }); break;
       case 'metropole': case 'fabricas': this.gomos(1, 8.6, 9.6, () => { this.arvore([0, 0, 0], 1.2); this.com('pedra', () => this.bloco('#a79a84', [0, 0, 0], [.7, .12, .7])); }); break;
     }
-    if (['colinas', 'campos', 'serra', 'floresta', 'costa'].includes(f) && ato.luz !== 'noite' && ato.luz !== 'inverno') for (let i = 0; i < 5; i++) this.vivo(() => { for (const s of [-1, 1]) this.vivo(() => this.bloco(['#f1c24e', '#e9e2f0', '#e08a5a'][i % 3], [0, 0, s * .035], [.05, .006, .07]), (w, t) => { w.rotation.x = s * (.3 + Math.abs(Math.sin(t * 11 + i)) * 1.1); }); }, (g, t) => { const a = t * .35 + i * 2.1; g.position.set(Math.sin(a) * (3.5 + i * .7) + Math.sin(a * 3) * .4, .55 + Math.sin(a * 5 + i) * .25, 2.2 + Math.cos(a * .8) * 3); g.rotation.y = a; });
+    if (['colinas', 'campos', 'serra', 'floresta', 'costa'].includes(f) && ato.luz !== 'noite' && ato.luz !== 'inverno') for (let i = 0; i < 5; i++) this.vivo(() => { for (const s of [-1, 1]) this.vivo(() => asa(this, ['#f1c24e', '#e9e2f0', '#e08a5a'][i % 3], s), (w, t) => { w.rotation.x = s * (.3 + Math.abs(Math.sin(t * 11 + i)) * 1.1); }); }, (g, t) => { const a = t * .35 + i * 2.1; g.position.set(Math.sin(a) * (3.5 + i * .7) + Math.sin(a * 3) * .4, .55 + Math.sin(a * 5 + i) * .25, 2.2 + Math.cos(a * .8) * 3); g.rotation.y = a; });
   }
 
   /** Pássaro, poeira, brasa, vaga-lume: o que se move sem ninguém mandar. */
