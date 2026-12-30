@@ -37,6 +37,8 @@ export function criarPalcoVivo(raiz: HTMLElement, m: Mergulho, rotulos: HTMLElem
   const { renderer } = rendererCompartilhado(), tela = renderer.domElement;
   // Na página inteira a cena fica atrás de tudo: quem recebe o dedo é o trecho livre dela.
   const area = inicial.area, toque = area ?? tela;
+  // Com a cena atrás de um teste, a área some: vale a última medida, para a peça não pular de lugar.
+  let livre = { x: 0, y: 0, largura: 0, altura: 0 };
   toque.style.touchAction = 'pan-y'; toque.style.cursor = 'grab'; tela.setAttribute('aria-hidden', 'true'); raiz.prepend(tela);
   const cena = new THREE.Scene(), camera = new THREE.PerspectiveCamera(42, 1, .12, 150), ar = criarAr(), imagem = criarImagem(renderer), meio = criarMeio(ar), poeira = criarPoeira(ar);
   cena.add(meio, poeira);
@@ -125,7 +127,7 @@ export function criarPalcoVivo(raiz: HTMLElement, m: Mergulho, rotulos: HTMLElem
     largura = raiz.clientWidth; altura = raiz.clientHeight; if (!largura || !altura) return;
     renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2, 1600 / largura) * folga); renderer.setSize(largura, altura, false); tela.style.width = tela.style.height = '100%';
     const p = renderer.getPixelRatio(); imagem.medir(largura * p, altura * p); (poeira.material as THREE.ShaderMaterial).uniforms.tela.value = altura * p;
-    const livre = desvioDoQuadro(raiz, area); camera.aspect = largura / altura; const estreita = livre.largura < 980;
+    if (!area || area.clientWidth || !livre.largura) livre = desvioDoQuadro(raiz, area); camera.aspect = largura / altura; const estreita = livre.largura < 980;
     camera.setViewOffset(largura, altura, livre.x - (estreita ? 0 : livre.largura * .12), livre.y + livre.altura * (estreita ? .19 : .02), largura, altura); camera.updateProjectionMatrix(); pedir();
   }
   const tamanho = new ResizeObserver(medir); tamanho.observe(raiz); if (area) tamanho.observe(area);

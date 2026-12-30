@@ -100,6 +100,7 @@
 .crivo-visual.vs-lugar.vs-lugar :is(.vs-modes > button[aria-selected=true], .vs-vista-toggle button[aria-pressed=true])::after { transform: none; }
 .crivo-visual.vs-lugar.vs-lugar :is(button, summary, a):focus-visible { outline: 2px solid var(--lugar-luz); outline-offset: 3px; }
 .vs-lugar-cena { display: flex; min-width: 0; margin-inline: calc(var(--lugar-borda) * -1); }
+.vs-lugar-cena[hidden] { display: none; }
 .vs-lugar-cena > p { margin: auto; color: var(--lugar-suave); }
 
 .nv.nv[data-lugar] { display: flex; flex-direction: column; overflow: visible; border-radius: 0; background: none; box-shadow: none; color-scheme: dark; }

@@ -573,7 +573,7 @@ export default function Visual() {
 
       </div>
       </div>
-      {Lugar && <div className="vs-lugar-cena" data-chapter-scene={contextoDoLugar.ativo ? summary.id : undefined} data-chapter-subject={summary.subject}><LugarContext.Provider value={contextoDoLugar}>
+      {Lugar && <div className="vs-lugar-cena" hidden={!contextoDoLugar.ativo} data-chapter-scene={contextoDoLugar.ativo ? summary.id : undefined} data-chapter-subject={summary.subject}><LugarContext.Provider value={contextoDoLugar}>
         <Suspense fallback={<p role="status">Preparando a cena…</p>}><Lugar key={`lugar-${summary.id}`} /></Suspense>
       </LugarContext.Provider></div>}
       </div>

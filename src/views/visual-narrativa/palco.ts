@@ -58,6 +58,8 @@ export function criarPalco(raiz: HTMLElement, narrativa: Narrativa, rotulos: HTM
   const tela = renderer.domElement;
   // Na página inteira a cena fica atrás de tudo: quem recebe o dedo é o trecho livre dela.
   const area = inicial.area, toque = area ?? tela;
+  // Com a cena atrás de um teste, a área some: vale a última medida, para a peça não pular de lugar.
+  let livre = { x: 0, y: 0, largura: 0, altura: 0 };
   toque.style.touchAction = 'pan-y'; toque.style.cursor = 'grab'; tela.setAttribute('aria-hidden', 'true');
   raiz.prepend(tela);
   const cena = new THREE.Scene(), camera = new THREE.PerspectiveCamera(40, 1, .3, 150);
@@ -187,7 +189,7 @@ export function criarPalco(raiz: HTMLElement, narrativa: Narrativa, rotulos: HTM
     renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2, 1700 / largura) * folga); renderer.setSize(largura, altura, false); tela.style.width = '100%'; tela.style.height = '100%'; { const p = renderer.getPixelRatio(); imagem.medir(largura * p, altura * p); }
     camera.aspect = largura / altura;
     // O texto mora no canto de baixo, à esquerda: a cena vai para a direita e, em tela estreita, para cima.
-    const livre = desvioDoQuadro(raiz, area), estreita = livre.largura < 760; camera.setViewOffset(largura, altura, livre.x - (estreita ? 0 : livre.largura * .13), livre.y + livre.altura * (estreita ? .19 : .02), largura, altura); camera.updateProjectionMatrix(); pedir();
+    if (!area || area.clientWidth || !livre.largura) livre = desvioDoQuadro(raiz, area); const estreita = livre.largura < 760; camera.setViewOffset(largura, altura, livre.x - (estreita ? 0 : livre.largura * .13), livre.y + livre.altura * (estreita ? .19 : .02), largura, altura); camera.updateProjectionMatrix(); pedir();
   }
   const tamanho = new ResizeObserver(medir); tamanho.observe(raiz); if (area) tamanho.observe(area);
   const janela = typeof IntersectionObserver === 'undefined' ? null : new IntersectionObserver(([e]) => { visivel = e.isIntersecting; ultimo = 0; pedir(); }); janela?.observe(raiz);
