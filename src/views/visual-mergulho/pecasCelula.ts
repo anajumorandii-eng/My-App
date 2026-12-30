@@ -7,7 +7,7 @@ import { sorteio } from './ruido';
 export const bola = (r = 1, det = 24) => arredondar(new THREE.IcosahedronGeometry(r, det));
 
 /** Tubo ao longo de uma linha já amostrada, com raio por ponto. Devolve posição e normal, para servir de forma A ou B. */
-function tuboCru(linha: readonly THREE.Vector3[], raio: (u: number) => number, lados: number) {
+export function tuboCru(linha: readonly THREE.Vector3[], raio: (u: number) => number, lados: number) {
   const n = linha.length, P = new Float32Array(n * (lados + 1) * 3), N = new Float32Array(P.length), t = v3(), a = v3(0, 1, 0), b = v3(), nn = v3();
   for (let i = 0; i < n; i++) {
     t.copy(linha[Math.min(n - 1, i + 1)]).sub(linha[Math.max(0, i - 1)]).normalize();
@@ -18,7 +18,7 @@ function tuboCru(linha: readonly THREE.Vector3[], raio: (u: number) => number, l
   }
   return { P, N };
 }
-function indices(n: number, lados: number) { const x: number[] = []; for (let i = 0; i < n - 1; i++) for (let k = 0; k < lados; k++) { const a = i * (lados + 1) + k, b = a + lados + 1; x.push(a, a + 1, b, b, a + 1, b + 1); } return x; }
+export function indices(n: number, lados: number) { const x: number[] = []; for (let i = 0; i < n - 1; i++) for (let k = 0; k < lados; k++) { const a = i * (lados + 1) + k, b = a + lados + 1; x.push(a, a + 1, b, b, a + 1, b + 1); } return x; }
 
 /** Dobra de verdade: cada braço segue um arco, e a grossura acompanha. Só deslocar os pontos afinava a ponta como um espinho. */
 const DOBRA = /* glsl */`uniform float dobra, braco; vec3 forma(vec3 p) { float k = dobra * clamp(vira, 0., 1.); if (abs(k) < .01) return p; float a = k * abs(p.y) / braco, s = sign(p.y); return vec3(braco / k * (1. - cos(a)) + p.x * cos(a), s * (braco / k * sin(a) - p.x * sin(a)), p.z); }`;

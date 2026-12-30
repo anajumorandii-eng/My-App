@@ -62,7 +62,9 @@ export function NarrativaImmersion({ narrativa, palcoDe = criarPalco as FabricaD
   /** Tela inteira: só a cena, com a narração como legenda. */
   const [dentro, setDentro] = useState(false);
   /** Texto recolhido deixa a cena livre. */
-  const [aberto, setAberto] = useState(true);
+  // No celular o texto inteiro cobria a cena: ele começa em três linhas, e a seta abre o resto.
+  const [celular] = useState(() => typeof window !== 'undefined' && !!window.matchMedia?.('(max-width: 620px)').matches);
+  const [aberto, setAberto] = useState(!celular);
   const [menu, setMenu] = useState(false);
   const [trilha, setTrilha] = useState(false);
   const [escolhido, setEscolhido] = useState<TemaDaNarrativa | null>(null);
@@ -162,19 +164,20 @@ export function NarrativaImmersion({ narrativa, palcoDe = criarPalco as FabricaD
   };
 
   const estilo = { ...variaveis(narrativa.materia, lugar ? 'noite' : tema), '--nv-veu': cor, ...(lugar && { '--nv-acento': luz, '--nv-letra': letra, '--nv-sobre': `color-mix(in srgb, ${cor} 45%, #050403)` }) } as React.CSSProperties;
+  const curta = celular && !aberto && !contando && !semCena;
   return <section ref={secao} className="nv" data-lugar={comLugar || undefined} hidden={!aFrente} data-mergulho={vivo(ato) || undefined} data-dentro={dentro || undefined} data-trilha={trilha || undefined} data-tema={tema} data-narrativa={narrativa.id} aria-label={`História em cena: ${narrativa.nome}`} style={estilo}>
-    {lugar && createPortal(<div className="nv-camada" ref={camada} aria-hidden="true" data-mergulho={vivo(ato) || undefined} data-congelada={congelada || undefined} data-limpa={!aberto || undefined} style={estilo}><div className="nv-tela" ref={raiz} /><div className="nv-bruma" /><div className="nv-leito" /></div>, document.querySelector('.ni-production-app') ?? document.body)}
+    {lugar && createPortal(<div className="nv-camada" ref={camada} aria-hidden="true" data-mergulho={vivo(ato) || undefined} data-congelada={congelada || undefined} data-limpa={(!aberto && !celular) || undefined} style={estilo}><div className="nv-tela" ref={raiz} /><div className="nv-bruma" /><div className="nv-leito" /></div>, document.querySelector('.ni-production-app') ?? document.body)}
     <div className="nv-palco" ref={lugar ? area : raiz} role="group" aria-label={`Cenário: ${ato.onde}, ${ato.quando}`} data-sem-cena={semCena || undefined}>
       <div className="nv-rotulos" ref={rotulos} role="group" aria-label="Detalhes da cena">
         {!semCena && (ato.rotulos ?? []).map((r, n) => <button type="button" className="nv-rotulo" key={`${i}-${n}`} aria-pressed={detalhe === n} onClick={() => olhar(detalhe === n ? null : n)}><ChevronsUp aria-hidden="true" />{r.t}</button>)}
       </div>
-      <div className="nv-fala" data-nv-obstaculo="" data-fechada={!aberto || undefined}>
+      <div className="nv-fala" data-nv-obstaculo="" data-fechada={(!aberto && !celular) || undefined} data-curta={curta || undefined}>
         <div className="nv-cabeca">
           <p className="nv-lugar"><strong>{ato.quando}</strong><span>{ato.onde}</span></p>
           <h2>{ato.titulo[0]} <em>{ato.titulo[1]}</em></h2>
           <button type="button" className="nv-recolher" aria-label={aberto ? 'Recolher o texto' : 'Abrir o texto'} aria-expanded={aberto} onClick={() => setAberto(!aberto)}><ChevronDown aria-hidden="true" /></button>
         </div>
-        {aberto && <div className="nv-texto" aria-live={contando && voz ? 'off' : 'polite'}>
+        {(aberto || celular) && <div className="nv-texto" aria-live={contando && voz ? 'off' : 'polite'}>
           <p key={i} data-contando={(contando && !parado) || undefined}>{frases(ato.texto).map((f, n) => <span key={n} style={{ animationDelay: `${n * 1.5}s` }}>{f}</span>)}</p>
           {ultimo && <p className="nv-fecho"><strong>O que fica</strong>{narrativa.fecho}</p>}
           {!vivo(ato) && ato.chao === 'mapa' && !semCena && <p className="nv-nota">Fronteiras de hoje, para situar</p>}

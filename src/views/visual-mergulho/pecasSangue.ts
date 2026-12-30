@@ -16,6 +16,11 @@ export function discoBiconcavo(raio = 1) {
   const g = new THREE.LatheGeometry(p, 40); g.computeVertexNormals(); return g;
 }
 export const HEMACIA: OpcoesDoTecido = { cor: '#c4211f', mancha: '#8d1016', manchas: .35, relevo: .1, grao: .6, contorno: .75, borda: '#ff8f6b', lustro: .45, mole: .1, onda: .25 };
+/** Hemácia que incha ou murcha conforme a água entra ou sai. */
+export function hemaciaNoBanho(v: Vivo, r: number, p: Peca) {
+  const u = { incha: { value: 0 }, murcha: { value: 0 } }, m = v.malha(discoBiconcavo(r), { ...HEMACIA, uniforms: u, forma: `uniform float incha, murcha; vec3 forma(vec3 p) { p /= ${(r / 1.25).toFixed(3)}; vec3 d = normalize(p + vec3(0., 1e-3, 0.)); p = mix(p, d * 1.02, incha); vec3 k = d * 7.; float e = smoothstep(-.15, 1., (sin(k.x) * cos(k.y) + sin(k.y) * cos(k.z) + sin(k.z) * cos(k.x)) * .8); p = mix(p, d * .74, murcha * .55); return (p + d * (e * .34 - .08) * murcha) * ${(r / 1.25).toFixed(3)}; }` }, p);
+  m.frustumCulled = false; return { m, u };
+}
 
 /** Vírus: miolo calombudo e espículas presas à superfície. */
 export function virus(v: Vivo, r = 1, o: { cor?: string; espicula?: string; n?: number } = {}, p: Peca = {}) {

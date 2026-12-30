@@ -44,8 +44,8 @@ export const TONS = {
   bancada: { alto: '#2b2a2c', baixo: '#0d0b0c', clarao: '#a9713a', chave: '#ffe2b8', forca: 1.3, borda: '#ffe9c4', vista: 26, veu: '#17120f' },
   /** Terra antes da vida: céu de tempestade sobre mar morno. */
   tempestade: { alto: '#2a2638', baixo: '#15131c', clarao: '#a8583a', chave: '#ffdcc0', forca: 1.1, borda: '#e8b08a', vista: 34, veu: '#1c1720' },
-  /** Fonte hidrotermal: quase breu, com calor embaixo. */
-  abismo: { alto: '#0f2230', baixo: '#1c0f0d', clarao: '#c4602c', chave: '#ffd2a0', forca: 1.15, borda: '#ffb27a', vista: 16, veu: '#160f12' },
+  /** Fundo do mar sem sol: azul-noite, para o fumo preto e a pluma vermelha se destacarem. */
+  profundo: { alto: '#0c2c46', baixo: '#030a16', clarao: '#2a7090', chave: '#dcecff', forca: 1.2, borda: '#8cc8ea', vista: 17, veu: '#081622' },
 } as const satisfies Record<string, Tom>;
 export type NomeDoTom = keyof typeof TONS;
 
