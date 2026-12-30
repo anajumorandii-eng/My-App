@@ -176,7 +176,14 @@
   .crivo-visual.vs-lugar.vs-lugar .vs-modes > button > svg { display: none; }
   .crivo-visual.vs-lugar.vs-lugar .vs-vista-toggle button { width: 44px; font-size: 0; gap: 0; justify-content: center; }
   .crivo-visual.vs-lugar.vs-lugar .vs-mode-row { flex-wrap: nowrap; gap: 0; }
-  .nv.nv[data-lugar]:not([data-dentro]) .nv-palco { min-height: 350px; }
+  .nv.nv[data-lugar]:not([data-dentro]) .nv-palco { min-height: 310px; }
+  .nv.nv[data-lugar] .nv-fala[data-curta] .nv-texto > p:first-child { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; }
+  .nv.nv[data-lugar]:not([data-dentro]) .nv-palco:has([data-curta] .nv-fecho) { min-height: 350px; }
+  /* No último ato quem precisa caber inteiro é o fecho. */
+  .nv.nv[data-lugar] .nv-fala[data-curta]:has(.nv-fecho) { max-height: none; }
+  .nv.nv[data-lugar] .nv-fala[data-curta] .nv-texto { max-height: none; }
+  .nv.nv[data-lugar] .nv-fala[data-curta] .nv-texto:has(.nv-fecho) > p:first-child { -webkit-line-clamp: 2; }
+  .nv.nv[data-lugar] .nv-fala[data-curta] .nv-recolher svg { transform: rotate(180deg); }
   .nv.nv[data-lugar]:not([data-dentro]) .nv-passos { order: -1; }
   .nv.nv[data-lugar] .nv-ler { flex: 1; justify-content: flex-end; }
   .crivo-visual.vs-lugar.vs-lugar :is(.vs-modes > button, .vs-vista-toggle button)::after { left: 8px; right: 8px; }

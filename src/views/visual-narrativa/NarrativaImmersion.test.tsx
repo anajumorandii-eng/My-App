@@ -56,3 +56,15 @@ it('Esc fecha o menu antes de sair da tela inteira', () => {
   fireEvent.keyDown(document, { key: 'Escape' });
   expect(screen.getByRole('button', { name: 'Entrar na cena em tela inteira' })).toBeTruthy();
 });
+
+it('no celular o texto começa curto, a seta abre inteiro e a narração não corta', () => {
+  vi.stubGlobal('matchMedia', (q: string) => ({ matches: q.includes('620px'), addEventListener: vi.fn(), removeEventListener: vi.fn() }));
+  try {
+    render(<NarrativaImmersion narrativa={guerraFria} />);
+    const curta = () => document.querySelector('.nv-fala')?.hasAttribute('data-curta');
+    expect(curta()).toBe(true); expect(document.querySelector('.nv-texto')).toBeTruthy();
+    fireEvent.click(screen.getByRole('button', { name: 'Abrir o texto' })); expect(curta()).toBe(false);
+    fireEvent.click(screen.getByRole('button', { name: 'Recolher o texto' })); expect(curta()).toBe(true);
+    fireEvent.click(screen.getByRole('button', { name: 'Contar a história' })); expect(curta()).toBe(false);
+  } finally { vi.unstubAllGlobals(); }
+});
