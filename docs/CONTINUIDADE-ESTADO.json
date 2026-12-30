@@ -2,14 +2,22 @@
   "schema_version": 1,
   "repository": "anajumorandii-eng/My-App",
   "branch": "main",
-  "source_commit": "0b6e0d74db11a23246f7590d39cf96772dc56a30",
-  "generated_at_utc": "2026-12-30T02:17:51Z",
+  "source_commit": "abbbd2eae05f0da6de6d3c10457db518a91577b6",
+  "generated_at_utc": "2026-12-30T04:39:05Z",
   "changed_files": [
-    "src/views/visual-mergulho/mergulhos.test.ts",
+    "CLAUDE.md",
+    "src/views/Visual.test.tsx",
+    "src/views/Visual.tsx",
+    "src/views/VisualArtifact.tsx",
+    "src/views/visual-immersive/registry.ts",
     "src/views/visual-mergulho/palcoVivo.ts",
-    "src/views/visual-mergulho/roteiros/sangueEDefesa.ts",
-    "src/views/visual-mergulho/tecido.ts",
-    "src/views/visual-mergulho/vivo.ts"
+    "src/views/visual-narrativa/Lugar.css",
+    "src/views/visual-narrativa/NarrativaImmersion.tsx",
+    "src/views/visual-narrativa/lugar.test.tsx",
+    "src/views/visual-narrativa/lugar.ts",
+    "src/views/visual-narrativa/palco.ts",
+    "tests/e2e/visual-entrega-hg.spec.ts",
+    "tests/e2e/visual-recovery.spec.ts"
   ],
   "next_session": {
     "mode": "delta-only",
