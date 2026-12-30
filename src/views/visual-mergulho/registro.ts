@@ -105,6 +105,11 @@ export const MERGULHOS: Record<string, Cena> = {
   'summary-quimica-eletroquimica-de-processos-nao-espontaneos': cena(() => import('./roteiros/processosNaoEspontaneos').then(m => m.processosNaoEspontaneos)),
   'summary-quimica-aspectos-quantitativos-da-eletroquimica-e-metalurgia': cena(() => import('./roteiros/metalurgia').then(m => m.metalurgia)),
   'summary-quimica-quimica-inorganica': cena(() => import('./roteiros/quimicaInorganica').then(m => m.quimicaInorganica)),
+  'summary-quimica-termoquimica-i': cena(() => import('./roteiros/termoquimicaI').then(m => m.termoquimicaI)),
+  'summary-quimica-termoquimica-ii': cena(() => import('./roteiros/termoquimicaII').then(m => m.termoquimicaII)),
+  'summary-quimica-cinetica-quimica': cena(() => import('./roteiros/cineticaQuimica').then(m => m.cineticaQuimica)),
+  'qui-equilibrio-acidificacao': cena(() => import('./roteiros/equilibriosQuimicosI').then(m => m.equilibriosQuimicosI)),
+  'summary-quimica-deslocamento-de-equilibrio': cena(() => import('./roteiros/deslocamentoDeEquilibrio').then(m => m.deslocamentoDeEquilibrio)),
   'summary-biologia-virus': cena(() => import('./roteiros/virus').then(m => m.virusEm3D)),
   'summary-biologia-origem-da-vida-e-as-primeiras-celulas': cena(() => import('./roteiros/origemDaVida').then(m => m.origemDaVida)),
 };

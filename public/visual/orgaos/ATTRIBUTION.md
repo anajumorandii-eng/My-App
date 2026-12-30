@@ -439,3 +439,17 @@ reduzidas (`scripts/reduzir-malha-visual.mjs`).
   (https://sketchfab.com/3d-models/silver-shell-spoon-5352341ae2194363bf3a3778c1f0cc0f).
 - `siderurgica.glb` *: "Steelworks, factory, blast furnace", de Metazeon
   (https://sketchfab.com/3d-models/steelworks-factory-blast-furnace-c2c1673b1e054becb0e0253001fc59ed).
+- `brasas.glb` *: "Natural campfire in grass", de matousekfoto
+  (https://sketchfab.com/3d-models/natural-campfire-in-grass-43744e5495e345b1be0277e2ea78fb46).
+- `fosforo.glb`: "CC0 - Match", de plaggy
+  (https://sketchfab.com/3d-models/cc0-match-e9be98b755a64119b768c7e72fc7a67f).
+- `gelos.glb` *: "Ice Cubes", de Piano_miles
+  (https://sketchfab.com/3d-models/ice-cubes-b93e0a52aa9148908ebcdfbea6141f82).
+- `pastilha.glb`: "Pill/Tablet", de KaiTheWuff
+  (https://sketchfab.com/3d-models/pilltablet-6b8eefa77b83465494bca7f99b1ab1db).
+- `escapamento.glb` *: "Car muffler exhaust", de Silver10211
+  (https://sketchfab.com/3d-models/car-muffler-exhaust-2c859b615d024e968e3196f5c631f91c).
+- `garrafa-ramune.glb`: "Ramune Bottle", de Modelrom
+  (https://sketchfab.com/3d-models/ramune-bottle-6422866cbdb3492ca50be35108f625f9).
+- `estalactites.glb` *: "Stalactite", de JonhGillessen
+  (https://sketchfab.com/3d-models/stalactite-b290c1fb108342378f55a75d270e14df).
