@@ -4,7 +4,7 @@ import { mistura, suave, trecho, v3 } from '../vivo';
 import { bola } from '../pecasCelula';
 import { via } from '../pecasEncefalo';
 import { bolinhas, nuvem, passeio } from '../pecasMembrana';
-import { adrenais, comando, noUtero, sumir, utero, veia } from '../pecasGlandulas';
+import { adrenais, caminhoDaTuba, comando, noUtero, OVARIO, sumir, utero, veia } from '../pecasGlandulas';
 
 const molecula = (k = 1) => bolinhas([[0, 0, 0, .16], [.2, .06, 0, .13], [-.18, .08, 0, .12]]).scale(k, k, k);
 /** Quatro anéis colados: o esqueleto que cortisol, estrógeno e progesterona herdam do colesterol. */
@@ -46,11 +46,11 @@ const circuito: Lugar = v => {
 /** Fase 0–1: do primeiro dia à ovulação. 1–2: corpo lúteo, queda dos hormônios e menstruação. */
 const EM = v3(1, -4.4, -2), em = (x: number, y: number, z = .1) => noUtero(x, y, z).add(EM);
 const ciclo: Lugar = v => {
-  const U = utero(v, { em: EM.toArray() }), O = em(.254, .25, .06), fol = v.grupoVazio({ em: O.toArray() });
+  const U = utero(v, { em: EM.toArray() }), O = em(...OVARIO), fol = v.grupoVazio({ em: O.toArray() });
   v.casca(bola(1, 26), { cor: '#ffc4b4', mancha: '#e88a90', manchas: .4, relevo: .08, grao: 1.6, opaco: .26, contorno: 1.1, borda: '#fff4ec', lustro: .8, mole: .04, onda: .6 }, { pai: fol }); v.muitas(bola(.1, 8), { cor: '#e87a8c', relevo: .1, contorno: .8, borda: '#ffe0e4', lustro: .5 }, 150, (i, o) => { o.position.copy(v.naEsfera(.93)); o.scale.setScalar(v.entre(.7, 1.2)); }, { pai: fol });
   const ovo = v.grupoVazio(); v.casca(bola(.27, 16), { cor: '#ffe6b0', opaco: .35, contorno: 1.2, borda: '#ffffff', lustro: .7, relevo: .04 }, { pai: ovo }); v.malha(bola(.1, 10), { cor: '#e8874a', luz: .3, contorno: .6, borda: '#ffe0c0', relevo: 0 }, { pai: ovo });
   const luteo = v.malha(v.proteina(1, 7, 5), { cor: '#f0b428', mancha: '#d8842a', manchas: .6, relevo: .3, grao: 1.6, contorno: .8, borda: '#fff2b4', lustro: .5, luz: .12 }, { em: O.toArray() });
-  const tuba = new THREE.CatmullRomCurve3([O.clone(), em(.264, .3, .06), em(.262, .345, .075), em(.236, .362, .11), em(.216, .33, .14), em(.186, .275, .14), em(.158, .235, .13), em(.125, .202, .125), em(.07, .186, .14), em(.01, .172, .11)]), cav = () => em(v.entre(-.05, .05), v.entre(.14, .19), .1);
+  const tuba = caminhoDaTuba(em), cav = () => em(v.entre(-.05, .05), v.entre(.14, .19), .1);
   const envia = (g: THREE.BufferGeometry, cor: string, n: number, de: () => THREE.Vector3, para: () => THREE.Vector3) => { const m = nuvem(v, g, cor, n, .8), d = Array.from({ length: n }, () => ({ u: v.sorte(), a: de(), b: para(), h: v.entre(1, 2.6), j: v.naEsfera(.5) })); return (t: number, k: number) => m(t, (i, p) => { const x = d[i], u = (x.u + t * .1) % 1; p.copy(x.a).lerp(x.b, suave(u)); p.z += Math.sin(u * Math.PI) * x.h; p.y -= Math.sin(u * Math.PI) * x.h * .5; p.addScaledVector(x.j, Math.sin(u * Math.PI)); return i / n < k ? suave(u * 8) * suave((1 - u) * 8) : 0; }); };
   const daGlandula = () => O.clone().add(v.naEsfera(.6)), est = envia(esteroide(.62), '#ff8ab8', 80, daGlandula, cav), pro = envia(esteroide(.62), '#ffd23e', 90, daGlandula, cav), lh = envia(molecula(.72), '#6fe08a', 70, () => v3(v.entre(8, 14), v.entre(6, 10), v.entre(0, 3)), daGlandula);
   const G = 150, sangue = nuvem(v, new THREE.SphereGeometry(.13, 12, 10), '#c21626', G, .2), g0 = Array.from({ length: G }, () => ({ u: v.sorte(), x: v.entre(-.045, .045), y: v.entre(.12, .18), w: v.entre(.8, 1.3), s: v.entre(.7, 1.5) }));

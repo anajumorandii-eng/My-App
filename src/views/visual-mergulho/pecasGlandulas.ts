@@ -86,6 +86,9 @@ export function adrenais(v: Vivo, D: number, centro: THREE.Vector3, gira: [numbe
 }
 
 export const UTERO = 26, noUtero = (x: number, y: number, z = 0) => v3(x, y, z).multiplyScalar(UTERO);
+/** Centro do ovário direito e o caminho do óvulo até a cavidade, medidos no mesmo modelo. */
+export const OVARIO = [.254, .25, .06] as const;
+export const caminhoDaTuba = (em: (x: number, y: number, z?: number) => THREE.Vector3) => new THREE.CatmullRomCurve3([em(...OVARIO), em(.264, .3, .06), em(.262, .345, .075), em(.236, .362, .11), em(.216, .33, .14), em(.186, .275, .14), em(.158, .235, .13), em(.125, .202, .125), em(.07, .186, .14), em(.01, .172, .11)]);
 /** Útero em corte, com o endométrio que engrossa e descama. A beirada da cavidade foi medida no modelo: o corte é inclinado, e a parte de cima fica mais perto de quem olha. */
 export function utero(v: Vivo, p: Peca) {
   const g0 = v.grupoVazio(p), grosso = { value: .3 }; for (const { g, m } of malhasDoOrgao('utero', UTERO)) v.malha(g, { cor: '#fff0ea', relevo: .04, grao: 1.6, contorno: .45, borda: '#ffd8cc', lustro: .5, mapa: m.map, mapaRelevo: m.normalMap, lado: THREE.DoubleSide }, { pai: g0 });
