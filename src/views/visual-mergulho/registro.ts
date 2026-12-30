@@ -17,6 +17,7 @@ export const MERGULHOS: Record<string, Cena> = {
   'summary-biologia-composicao-quimica-celular-compostos-inorganicos': cena(() => import('./roteiros/agua').then(m => m.agua)),
   'summary-biologia-acidos-nucleicos': cena(() => import('./roteiros/dna').then(m => m.dna)),
   'summary-biologia-coracao-e-vasos-sanguineos': cena(() => import('./roteiros/coracao').then(m => m.coracaoEVasos)),
+  'summary-biologia-fisiologia-da-respiracao': cena(() => import('./roteiros/respiracao').then(m => m.respiracao)),
   'summary-biologia-virus': cena(() => import('./roteiros/virus').then(m => m.virusEm3D)),
   'summary-biologia-origem-da-vida-e-as-primeiras-celulas': cena(() => import('./roteiros/origemDaVida').then(m => m.origemDaVida)),
 };
