@@ -162,3 +162,5 @@ reduzidas (`scripts/reduzir-malha-visual.mjs`).
   (https://sketchfab.com/3d-models/realistic-hd-large-leaved-lupine-1318-7db21dd207144f73889c5baa6f0e388f).
 - `carro.glb`: "Old Car - VAZ 2107", de Arkady Gribachev
   (https://sketchfab.com/3d-models/old-car-vaz-2107-91270dab9d1a47c7ba7ffaaf8c8b0beb).
+- `ninfeia.glb` *: "Water Lily (Nymphaea Odorata)", de Valery.Li
+  (https://sketchfab.com/3d-models/water-lily-nymphaea-odorata-4c793ce129424a1aa8e05aef5838e269).
