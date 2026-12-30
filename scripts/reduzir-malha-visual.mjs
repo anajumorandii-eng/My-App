@@ -6,21 +6,25 @@
  * faces, e o iPad trava ao abrir. Junta as malhas de cada material, solda os
  * vértices repetidos e simplifica guardando a borda da textura e a silhueta.
  *
- *     node scripts/reduzir-malha-visual.mjs entrada.glb saida.glb 90000
+ *     node scripts/reduzir-malha-visual.mjs entrada.glb saida.glb 90000 [materiais,a,deixar,de,fora]
+ *
+ * Escaneamento com a textura picada em retalhos não solda nem simplifica: com
+ * SEM_TEXTURA=1 a pele do modelo sai, e a cena pinta por cima da forma.
  */
 import { readFileSync, writeFileSync } from 'node:fs';
 import { MeshoptSimplifier as M } from 'meshoptimizer';
 import * as THREE from 'three';
 
-const [, , entrada, saida, alvo = '90000'] = process.argv; await M.ready;
+const [, , entrada, saida, alvo = '90000', fora = ''] = process.argv; await M.ready; const nua = Boolean(process.env.SEM_TEXTURA);
 const b = readFileSync(entrada), n = b.readUInt32LE(12), j = JSON.parse(b.subarray(20, 20 + n)), bin = b.subarray(28 + n);
 const TIPO = { 5121: Uint8Array, 5123: Uint16Array, 5125: Uint32Array, 5126: Float32Array }, K = { SCALAR: 1, VEC2: 2, VEC3: 3, VEC4: 4 };
 const ler = i => { const a = j.accessors[i], v = j.bufferViews[a.bufferView], T = TIPO[a.componentType], k = K[a.type], passo = v.byteStride ?? T.BYTES_PER_ELEMENT * k, r = new T(a.count * k), d = new DataView(bin.buffer, bin.byteOffset + (v.byteOffset ?? 0) + (a.byteOffset ?? 0)); const le = { 1: 'getUint8', 2: 'getUint16', 4: T === Float32Array ? 'getFloat32' : 'getUint32' }[T.BYTES_PER_ELEMENT];
   for (let q = 0; q < a.count; q++) for (let c = 0; c < k; c++) r[q * k + c] = d[le](q * passo + c * T.BYTES_PER_ELEMENT, true); return r; };
 
+if (nua) { for (const m of j.materials ?? []) { delete m.normalTexture; delete m.pbrMetallicRoughness?.baseColorTexture; } delete j.images; delete j.textures; }
 const lotes = new Map(), visita = (i, pai) => {
   const o = j.nodes[i], m = new THREE.Matrix4(); if (o.matrix) m.fromArray(o.matrix); else m.compose(new THREE.Vector3(...(o.translation ?? [0, 0, 0])), new THREE.Quaternion(...(o.rotation ?? [0, 0, 0, 1])), new THREE.Vector3(...(o.scale ?? [1, 1, 1]))); m.premultiply(pai);
-  if (o.mesh !== undefined) for (const p of j.meshes[o.mesh].primitives) { const A = p.attributes, P = ler(A.POSITION), N = A.NORMAL === undefined ? null : ler(A.NORMAL), U = A.TEXCOORD_0 === undefined ? new Float32Array(P.length / 3 * 2) : ler(A.TEXCOORD_0), I = ler(p.indices), nm = new THREE.Matrix3().getNormalMatrix(m), v = new THREE.Vector3(), k = p.material ?? 0, L = lotes.get(k) ?? { p: [], n: [], u: [], i: [], base: 0 }; lotes.set(k, L);
+  if (o.mesh !== undefined) for (const p of j.meshes[o.mesh].primitives) { if (fora.split(',').includes(j.materials?.[p.material]?.name)) continue; const A = p.attributes, P = ler(A.POSITION), N = A.NORMAL === undefined ? null : ler(A.NORMAL), U = nua || A.TEXCOORD_0 === undefined ? new Float32Array(P.length / 3 * 2) : ler(A.TEXCOORD_0), I = ler(p.indices), nm = new THREE.Matrix3().getNormalMatrix(m), v = new THREE.Vector3(), k = p.material ?? 0, L = lotes.get(k) ?? { p: [], n: [], u: [], i: [], base: 0 }; lotes.set(k, L);
     for (let q = 0; q < P.length / 3; q++) { v.fromArray(P, q * 3).applyMatrix4(m); L.p.push(v.x, v.y, v.z); if (N) v.fromArray(N, q * 3).applyMatrix3(nm).normalize(); else v.set(0, 0, 0); L.n.push(v.x, v.y, v.z); L.u.push(U[q * 2], U[q * 2 + 1]); } for (const x of I) L.i.push(x + L.base); L.base += P.length / 3; }
   for (const f of o.children ?? []) visita(f, m);
 }; for (const r of j.scenes[j.scene ?? 0].nodes) visita(r, new THREE.Matrix4());

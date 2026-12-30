@@ -79,6 +79,7 @@ export interface OpcoesDoTecido {
   mapa?: THREE.Texture | null; mapaRelevo?: THREE.Texture | null;
 }
 
+const RESERVADOS = new Set('cor0 cor1 manchas propria usaPropria contorno relevo grao pele mole onda opaco luz lustro afina some vira mapa mapaRelevo V N g i1 i2 h liso gx gy hx hy dx dy r1 r2 det longe forca grad nb nv fino cor beira aceso alfa L H dif cav passa l c f dir p n q w e m semente'.split(' '));
 export function tecido(ar: Ar, o: OpcoesDoTecido): THREE.ShaderMaterial {
   const vidro = (o.opaco ?? 1) < 1, pele = o.pele ?? [.35, .55, .25, 0];
   const uniforms: Record<string, THREE.IUniform> = {
@@ -88,6 +89,8 @@ export function tecido(ar: Ar, o: OpcoesDoTecido): THREE.ShaderMaterial {
     relevo: { value: o.relevo ?? .35 }, grao: { value: o.grao ?? .5 }, pele: { value: new THREE.Vector4(...pele) }, mole: { value: o.mole ?? 0 }, onda: { value: o.onda ?? .12 },
     opaco: { value: o.opaco ?? 1 }, luz: { value: o.luz ?? 0 }, lustro: { value: o.lustro ?? .35 }, afina: { value: o.afina ?? (vidro ? 3.4 : 2.6) }, some: { value: 0 }, vira: { value: 0 }, ...(o.mapa ? { mapa: { value: o.mapa } } : {}), ...(o.mapaRelevo ? { mapaRelevo: { value: o.mapaRelevo } } : {}), ...o.uniforms,
   };
+  // Nome já usado dentro do material compila sem erro e lê o valor errado: `onda` parou o estômago, `forca` apagou o impulso do nervo.
+  const choque = Object.keys(o.uniforms ?? {}).find(n => RESERVADOS.has(n)); if (choque) throw new Error(`O nome "${choque}" já é do material; use outro no uniform.`);
   const deforma = Boolean(o.forma) || (o.mole ?? 0) > 0;
   const m = new THREE.ShaderMaterial({
     uniforms, transparent: vidro || Boolean(o.soma), depthWrite: o.denso ?? (!vidro && !o.soma), side: o.lado ?? THREE.FrontSide, blending: o.soma ? THREE.AdditiveBlending : THREE.NormalBlending,

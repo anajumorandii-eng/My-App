@@ -38,3 +38,11 @@ reduzidas (`scripts/reduzir-malha-visual.mjs`).
   (https://sketchfab.com/3d-models/capybara-56845a31b9ec41f6b4124b9a7ecb64b8).
 - `galinha.glb` *: "Black Australorp Hen", de Evan Beasley-Muller
   (https://sketchfab.com/3d-models/black-australorp-hen-f1e9d1004440424383b3fe86843fc284).
+- `nervos.glb` *: "Nervous System", de brianj.seely
+  (https://sketchfab.com/3d-models/nervous-system-b4c0239fe0a34bbb92606f8a5248d0fa).
+- `vertebra.glb` *: "Fourth Cervical Vertebra", de UNCG Imaging Lab
+  (https://sketchfab.com/3d-models/fourth-cervical-vertebra-7c5e902085294a6fa9fda5cc775e0e17).
+- `mao.glb`: "Women's Hand (Right)", de Sept
+  (https://sketchfab.com/3d-models/womens-hand-right-99d8b27459614a2b96b1f1dcd34d92a2).
+- `olho.glb`: "Eyeball - Photorealistic", de TrentPierce
+  (https://sketchfab.com/3d-models/eyeball-photorealistic-5c4565daf20e488fad8e0e4335c5c60a).
