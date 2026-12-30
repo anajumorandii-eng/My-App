@@ -504,3 +504,6 @@ export const IMMERSIVE_SCENES: Record<string, LazyExoticComponent<ComponentType<
 export const hasOpticsLab = (chapterId: string) => Object.values(OPTICS_LAB_CHAPTERS).some(c => c.id === chapterId);
 
 export const immersiveSceneFor = (chapterId: string) => IMMERSIVE_SCENES[chapterId] ?? null;
+
+/** Capítulos cuja cena ocupa a página inteira: narrativas e mergulhos têm um lugar em volta da câmera; os demais ainda são modelos num quadro. */
+export const temLugar = (chapterId: string) => chapterId in NARRATIVAS || chapterId in MERGULHOS;

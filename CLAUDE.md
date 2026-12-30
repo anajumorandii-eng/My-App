@@ -289,6 +289,22 @@ por `resolveVisualRepresentation` e renderiza o resto sempre. O resolvedor
 vigente prioriza experimento exato, prancha, instrumento e cena; cenas autorais
 dos IDs de História/Geografia em `HG_AUTHORED_IDS` têm precedência explícita.
 
+### A tela inteira como lugar
+
+Pedido da Ana Júlia em 29/12/2026: "não quero que seja um bloco na tela, quero
+que tudo faça parte". Capítulo com narrativa ou mergulho (`temLugar`) não tem
+cartão de cena: o canvas é o fundo da janela (`.nv-camada`, em portal), e o
+topo, o menu, a barra, a leitura, Testar e Reconstruir leem a cor do ato em
+`--lugar-veu` e `--lugar-luz` (`src/views/visual-narrativa/lugar.ts` e
+`Lugar.css`). Regras que decorrem disso:
+
+- A cena mora fora do painel do modo. Trocar de modo não remonta nada; em
+  Testar, Reconstruir e Esquema ela fica atrás, desfocada, parada e sem rótulo.
+- Texto novo nessas telas se apoia na sombra da cena, sem caixa própria. Use os
+  tokens `--vs-*`/`--amb-*`, já refeitos a partir do lugar, e não cor fixa.
+- Cena nova em cartão é regressão: ao refazer um capítulo antigo, leve-o para
+  este formato.
+
 ### Pranchas manipuláveis
 
 `src/views/visual-instruments/` é o irmão do registro de cenas autorais, e é

@@ -1,8 +1,8 @@
 import { StudyJourneyLinks, curriculumTopicForSummary } from '../components/StudyJourneyLinks';
-import React, { useEffect, useMemo, useRef, useState } from 'react';
+import React, { Suspense, useEffect, useMemo, useRef, useState } from 'react';
 import { AnimatePresence, motion, useReducedMotion } from 'motion/react';
 import { useNavigate, useSearchParams } from 'react-router-dom';
-import { ArrowLeft, ChartNoAxesColumn, ChevronLeft, ChevronRight, Compass, HelpCircle, RotateCcw, Search, Undo2, Waypoints, X } from 'lucide-react';
+import { ArrowLeft, Box, ChartNoAxesColumn, ChevronLeft, ChevronRight, Compass, HelpCircle, LayoutPanelTop, RotateCcw, Search, Undo2, Waypoints, X } from 'lucide-react';
 import { interactiveSummaries } from '../data/interactiveSummaries';
 import { useMateriaLembrada } from '../hooks/useMateriaLembrada';
 
@@ -20,6 +20,8 @@ import {
 import type { InteractiveSummary, RetrievalAttempt } from '../types/summary';
 import { resolveVisualRepresentation } from './visualRepresentation';
 import { VisualArtifact } from './VisualArtifact';
+import { immersiveSceneFor, temLugar } from './visual-immersive/registry';
+import { LugarContext, useVestirLugar } from './visual-narrativa/lugar';
 import { ConceptChain } from './ConceptChain';
 import { VisualJourney } from './VisualJourney';
 import { MOTION_DURATION } from '../design-system/motion/tokens';
@@ -33,6 +35,7 @@ import './Visual.css';
 import './VisualAtlas.css';
 import './VisualNavigation.css';
 import './VisualStudyFlow.css';
+import './visual-narrativa/Lugar.css';
 
 type Mode = 'explorar' | 'testar' | 'reconstruir';
 
@@ -288,6 +291,7 @@ export default function Visual() {
   const [history, setHistory] = useState<Record<string, string>[]>([]);
   const [grades, setGrades] = useState<Record<string, { grade: ReconstructionGrade; feedback: string }>>({});
   const [showWhyHidden, setShowWhyHidden] = useState(false);
+  const [esquemaDe, setEsquemaDe] = useState<string | null>(null);
   const selectionTriggerRef = useRef<HTMLElement | null>(null);
 
   // Preferências do Personalizar, que agora mora no topo do app (layout).
@@ -317,6 +321,13 @@ export default function Visual() {
   const tecnologico = summary ? usaMolduraTecnologica(summary.id) : false;
   const ambiente = useMemo(() => (summary && tecnologico ? ambienteDoCapitulo(summary) : null), [summary, tecnologico]);
   useAmbienteDaTela(ambiente, preferencias);
+  // Narrativas e mergulhos têm um lugar em volta da câmera: ele vira o fundo da
+  // página e veste o app. A cena mora fora do painel do modo, para não ser
+  // remontada (nem recarregada) a cada troca entre Explorar, Testar e Reconstruir.
+  const Lugar = summary && temLugar(summary.id) ? immersiveSceneFor(summary.id) : null;
+  useVestirLugar(Lugar && summary ? summary.id : null);
+  const vista = esquemaDe !== null && esquemaDe === summary?.id ? 'esquema' : 'cena';
+  const contextoDoLugar = useMemo(() => ({ ativo: mode === 'explorar' && vista === 'cena', aoLer: () => setFocusReading(true) }), [mode, vista]);
   useEffect(() => { if (summary) registrarRecente(summary.id); }, [summary]);
 
   const suggestedHidden = useMemo(() => (map ? chooseHiddenRelations(map, answers) : []), [map, answers]);
@@ -470,7 +481,8 @@ export default function Visual() {
     <MolduraTecnologicaContext.Provider value={false}>
     {/* ni-main dá as margens que toda tela tem: sem ele o Visual encostava na
         barra lateral e na borda direita do iPad. */}
-    <div className={`ni-main crivo-visual crivo-visual--atlas${tecnologico ? ' crivo-visual--tech' : ''} crivo-visual--focused-study`}>
+    <div className={`ni-main crivo-visual crivo-visual--atlas${tecnologico ? ' crivo-visual--tech' : ''} crivo-visual--focused-study${Lugar ? ' vs-lugar dark' : ''}`}>
+      <div className={Lugar ? 'vs-lugar-tela' : 'contents'} data-frente={contextoDoLugar.ativo || undefined}>
       <header className="vs-topic-bar">
         <button onClick={() => setSearchParams({})} className="vs-back-button" aria-label="Voltar à biblioteca visual">
           <ArrowLeft aria-hidden="true" />
@@ -554,8 +566,16 @@ export default function Visual() {
           </button>
         ))}
       </div>
+      {Lugar && mode === 'explorar' && <div className="vs-vista-toggle" role="group" aria-label="Vista do capítulo">
+        <button type="button" aria-pressed={vista === 'cena'} onClick={() => setEsquemaDe(null)}><Box aria-hidden="true" />Cena 3D</button>
+        <button type="button" aria-pressed={vista === 'esquema'} onClick={() => setEsquemaDe(summary.id)}><LayoutPanelTop aria-hidden="true" />Esquema</button>
+      </div>}
 
       </div>
+      </div>
+      {Lugar && <div className="vs-lugar-cena" data-chapter-scene={contextoDoLugar.ativo ? summary.id : undefined} data-chapter-subject={summary.subject}><LugarContext.Provider value={contextoDoLugar}>
+        <Suspense fallback={<p role="status">Preparando a cena…</p>}><Lugar key={`lugar-${summary.id}`} /></Suspense>
+      </LugarContext.Provider></div>}
       </div>
 
       {mostrarDominio && (
@@ -590,7 +610,7 @@ export default function Visual() {
 
       <div data-study-mode={mode} className={`vs-workspace${!selectedNode && !intervention ? ' vs-workspace--solo' : ''}`}>
         <motion.section key={mode} id={`visual-mode-panel-${mode}`} role="tabpanel" aria-labelledby={`visual-mode-${mode}`} className="vs-main" initial={reducedMotion ? false : { opacity: 0 }} animate={{ opacity: 1 }} transition={{ duration: reducedMotion ? 0 : MOTION_DURATION.component }}>
-          {mode === 'explorar' && (
+          {mode === 'explorar' && (!Lugar || vista === 'esquema') && (
             <AnimatePresence mode="wait">
               <motion.div
                 key={summary.id}
@@ -611,6 +631,7 @@ export default function Visual() {
                   activeIndex={journeyStep}
                   onSelectStep={setJourneyStep}
                   onReadStep={() => setFocusReading(true)}
+                  semPalco={!!Lugar}
                 />
               </motion.div>
             </AnimatePresence>

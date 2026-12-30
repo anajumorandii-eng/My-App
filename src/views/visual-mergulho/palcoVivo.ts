@@ -1,6 +1,7 @@
 import * as THREE from 'three';
 import { rendererCompartilhado } from '../../features/daily-plan/cenas/estudio3d';
 import type { Palco } from '../visual-narrativa/palco';
+import { desvioDoQuadro, quadroLivre } from '../visual-narrativa/lugar';
 import type { TemaDaNarrativa } from '../visual-narrativa/tinta';
 import { criarImagem } from '../visual-narrativa/imagem';
 import { criarAr, criarMeio, criarPoeira, type Ar } from './tecido';
@@ -32,9 +33,11 @@ export function planoEm(ato: AtoVivo, u: number, de: THREE.Vector3, para: THREE.
  * controles, a voz, a tela inteira e a linha do tempo são os que a Ana Júlia
  * já aprovou em Humanas; o que muda é o mundo.
  */
-export function criarPalcoVivo(raiz: HTMLElement, m: Mergulho, rotulos: HTMLElement, inicial: { tema: TemaDaNarrativa; parado: boolean; pausado: boolean; ato: number }): Palco {
+export function criarPalcoVivo(raiz: HTMLElement, m: Mergulho, rotulos: HTMLElement, inicial: { tema: TemaDaNarrativa; parado: boolean; pausado: boolean; ato: number; area?: HTMLElement }): Palco {
   const { renderer } = rendererCompartilhado(), tela = renderer.domElement;
-  tela.style.touchAction = 'pan-y'; tela.style.cursor = 'grab'; tela.setAttribute('aria-hidden', 'true'); raiz.prepend(tela);
+  // Na página inteira a cena fica atrás de tudo: quem recebe o dedo é o trecho livre dela.
+  const area = inicial.area, toque = area ?? tela;
+  toque.style.touchAction = 'pan-y'; toque.style.cursor = 'grab'; tela.setAttribute('aria-hidden', 'true'); raiz.prepend(tela);
   const cena = new THREE.Scene(), camera = new THREE.PerspectiveCamera(42, 1, .12, 150), ar = criarAr(), imagem = criarImagem(renderer), meio = criarMeio(ar), poeira = criarPoeira(ar);
   cena.add(meio, poeira);
   let { tema, parado, pausado } = inicial, atual = inicial.ato, passeio = false, focado: number | null = null;
@@ -70,15 +73,15 @@ export function criarPalcoVivo(raiz: HTMLElement, m: Mergulho, rotulos: HTMLElem
 
   function posicionarRotulos(opaco: number, l: LugarMontado) {
     rotulos.style.opacity = String(opaco); if (opaco <= 0) return;
-    const cx = raiz.getBoundingClientRect(), postas: { a: number; b: number; c: number; d: number }[] = [];
-    for (const el of raiz.querySelectorAll<HTMLElement>('[data-nv-obstaculo]')) { const r = el.getBoundingClientRect(); if (r.width) postas.push({ a: r.left - cx.left - 6, b: r.right - cx.left + 6, c: r.top - cx.top - 4, d: r.bottom - cx.top + 4 }); }
+    const cx = quadroLivre(raiz, area), postas: { a: number; b: number; c: number; d: number }[] = [];
+    for (const el of (area ?? raiz).querySelectorAll<HTMLElement>('[data-nv-obstaculo]')) { const r = el.getBoundingClientRect(); if (r.width) postas.push({ a: r.left - cx.telaEsq - 6, b: r.right - cx.telaEsq + 6, c: r.top - cx.telaTopo - 4, d: r.bottom - cx.telaTopo + 4 }); }
     (m.atos[atual].rotulos ?? []).forEach((r, i) => {
       const el = rotulos.children[i] as HTMLElement | undefined; if (!el) return;
       pontoDe(l, r.em).project(camera); const w = el.offsetWidth, h = el.offsetHeight, px = (aux.x + 1) / 2 * largura, py = (1 - aux.y) / 2 * altura, fora = aux.z >= 1 || px < -30 || px > largura + 30 || py < -30 || py > altura + 30;
-      const x = THREE.MathUtils.clamp(px, w / 2 + 8, Math.max(w / 2 + 8, largura - w / 2 - 8)); let y = THREE.MathUtils.clamp(py - 26, h + 6, altura - 6);
+      const x = THREE.MathUtils.clamp(px, cx.esq + w / 2 + 8, Math.max(cx.esq + w / 2 + 8, cx.dir - w / 2 - 8)); let y = THREE.MathUtils.clamp(py - 26, cx.topo + h + 6, Math.max(cx.topo + h + 6, cx.base - 6));
       for (let n = 0; n < 8; n++) { const q = postas.find(z => x - w / 2 < z.b && x + w / 2 > z.a && y - h < z.d && y > z.c); if (!q) break; y = q.d + h + 3; }
-      const some = fora || y > altura - 2; if (!some) postas.push({ a: x - w / 2, b: x + w / 2, c: y - h, d: y });
-      el.style.transform = `translate(${x - w / 2}px,${y - h}px)`; el.style.visibility = some ? 'hidden' : 'visible';
+      const some = fora || y > cx.base - 2; if (!some) postas.push({ a: x - w / 2, b: x + w / 2, c: y - h, d: y });
+      el.style.transform = `translate(${x - w / 2 - cx.esq}px,${y - h - cx.topo}px)`; el.style.visibility = some ? 'hidden' : 'visible';
       // O fio liga o nome à peça mesmo quando o nome precisou desviar do texto.
       const dx = px - x, dy = py - y; el.style.setProperty('--fio', `${dy > 6 ? Math.min(190, Math.hypot(dx, dy)) : 0}px`); el.style.setProperty('--giro', `${Math.atan2(-dx, dy)}rad`);
     });
@@ -122,17 +125,17 @@ export function criarPalcoVivo(raiz: HTMLElement, m: Mergulho, rotulos: HTMLElem
     largura = raiz.clientWidth; altura = raiz.clientHeight; if (!largura || !altura) return;
     renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2, 1600 / largura) * folga); renderer.setSize(largura, altura, false); tela.style.width = tela.style.height = '100%';
     const p = renderer.getPixelRatio(); imagem.medir(largura * p, altura * p); (poeira.material as THREE.ShaderMaterial).uniforms.tela.value = altura * p;
-    camera.aspect = largura / altura; const estreita = largura < 980;
-    camera.setViewOffset(largura, altura, estreita ? 0 : -largura * .12, altura * (estreita ? .19 : .02), largura, altura); camera.updateProjectionMatrix(); pedir();
+    const livre = desvioDoQuadro(raiz, area); camera.aspect = largura / altura; const estreita = livre.largura < 980;
+    camera.setViewOffset(largura, altura, livre.x - (estreita ? 0 : livre.largura * .12), livre.y + livre.altura * (estreita ? .19 : .02), largura, altura); camera.updateProjectionMatrix(); pedir();
   }
-  const tamanho = new ResizeObserver(medir); tamanho.observe(raiz);
+  const tamanho = new ResizeObserver(medir); tamanho.observe(raiz); if (area) tamanho.observe(area);
   const janela = typeof IntersectionObserver === 'undefined' ? null : new IntersectionObserver(([e]) => { visivel = e.isIntersecting; ultimo = 0; pedir(); }); janela?.observe(raiz);
   const aba = () => { ultimo = 0; pedir(); }; document.addEventListener('visibilitychange', aba);
   let arrasto: { x: number; y: number } | null = null;
-  const desce = (e: PointerEvent) => { arrasto = { x: e.clientX, y: e.clientY }; tela.setPointerCapture?.(e.pointerId); tela.style.cursor = 'grabbing'; };
+  const desce = (e: PointerEvent) => { if (e.target !== toque) return; arrasto = { x: e.clientX, y: e.clientY }; toque.setPointerCapture?.(e.pointerId); toque.style.cursor = 'grabbing'; };
   const move = (e: PointerEvent) => { if (!arrasto) return; giroAlvo -= (e.clientX - arrasto.x) * .006; if (e.pointerType === 'mouse') inclinaAlvo = THREE.MathUtils.clamp(inclinaAlvo + (e.clientY - arrasto.y) * .004, -.9, .9); arrasto = { x: e.clientX, y: e.clientY }; pedir(); };
-  const sobe = () => { arrasto = null; tela.style.cursor = 'grab'; };
-  tela.addEventListener('pointerdown', desce); tela.addEventListener('pointermove', move); tela.addEventListener('pointerup', sobe); tela.addEventListener('pointercancel', sobe);
+  const sobe = () => { arrasto = null; toque.style.cursor = 'grab'; };
+  toque.addEventListener('pointerdown', desce); toque.addEventListener('pointermove', move); toque.addEventListener('pointerup', sobe); toque.addEventListener('pointercancel', sobe);
 
   let ocio = 0;
   const adiantar = () => { window.clearTimeout(ocio); if (atual + 1 < m.atos.length) ocio = window.setTimeout(() => { if (vivo) lugarDe(atual + 1); }, 1200); };
@@ -150,7 +153,7 @@ export function criarPalcoVivo(raiz: HTMLElement, m: Mergulho, rotulos: HTMLElem
     aproximar(perto) { zoomAlvo = perto ? 1.55 : 1; pedir(); },
     destruir() {
       vivo = false; cancelAnimationFrame(quadro); window.clearTimeout(ocio); tamanho.disconnect(); janela?.disconnect(); document.removeEventListener('visibilitychange', aba);
-      tela.removeEventListener('pointerdown', desce); tela.removeEventListener('pointermove', move); tela.removeEventListener('pointerup', sobe); tela.removeEventListener('pointercancel', sobe);
+      toque.removeEventListener('pointerdown', desce); toque.removeEventListener('pointermove', move); toque.removeEventListener('pointerup', sobe); toque.removeEventListener('pointercancel', sobe);
       tela.removeAttribute('aria-hidden');
       cena.traverse(o => { const x = o as THREE.Mesh; x.geometry?.dispose(); (x as unknown as THREE.InstancedMesh).isInstancedMesh && (x as unknown as THREE.InstancedMesh).dispose(); const mt = x.material as THREE.Material | undefined; if (mt && !Array.isArray(mt)) mt.dispose(); });
       imagem.destruir(); renderer.renderLists.dispose(); renderer.setClearColor(0x000000, 0); if (tela.parentElement === raiz) tela.remove();

@@ -1,4 +1,5 @@
 import { carregarMata } from './mata';
+import { desvioDoQuadro, quadroLivre } from './lugar';
 import * as THREE from 'three';
 import { rendererCompartilhado } from '../../features/daily-plan/cenas/estudio3d';
 import { Kit } from './cenario';
@@ -52,9 +53,12 @@ const lerpHex = (a: string, b: string, u: number) => new THREE.Color(a).lerp(new
  * viaja de um ao outro, em vez de a tela trocar de figura. É a viagem que
  * liga causa e consequência na leitura.
  */
-export function criarPalco(raiz: HTMLElement, narrativa: Narrativa, rotulos: HTMLElement, inicial: { tema: TemaDaNarrativa; parado: boolean; pausado: boolean; ato: number }): Palco {
+export function criarPalco(raiz: HTMLElement, narrativa: Narrativa, rotulos: HTMLElement, inicial: { tema: TemaDaNarrativa; parado: boolean; pausado: boolean; ato: number; area?: HTMLElement }): Palco {
   const { renderer, ambiente } = rendererCompartilhado();
-  const tela = renderer.domElement; tela.style.touchAction = 'pan-y'; tela.style.cursor = 'grab'; tela.setAttribute('aria-hidden', 'true');
+  const tela = renderer.domElement;
+  // Na página inteira a cena fica atrás de tudo: quem recebe o dedo é o trecho livre dela.
+  const area = inicial.area, toque = area ?? tela;
+  toque.style.touchAction = 'pan-y'; toque.style.cursor = 'grab'; tela.setAttribute('aria-hidden', 'true');
   raiz.prepend(tela);
   const cena = new THREE.Scene(), camera = new THREE.PerspectiveCamera(40, 1, .3, 150);
   cena.environment = ambiente; cena.environmentIntensity = .22;
@@ -124,16 +128,16 @@ export function criarPalco(raiz: HTMLElement, narrativa: Narrativa, rotulos: HTM
 
   function posicionarRotulos(opaco: number) {
     rotulos.style.opacity = String(opaco); if (opaco <= 0) return;
-    const cx = raiz.getBoundingClientRect(), postas: { a: number; b: number; c: number; d: number }[] = [];
+    const cx = quadroLivre(raiz, area), postas: { a: number; b: number; c: number; d: number }[] = [];
     // O título e os botões ficam por cima da cena; o rótulo desvia deles.
-    for (const el of raiz.querySelectorAll<HTMLElement>('[data-nv-obstaculo]')) { const r = el.getBoundingClientRect(); if (r.width) postas.push({ a: r.left - cx.left - 6, b: r.right - cx.left + 6, c: r.top - cx.top - 4, d: r.bottom - cx.top + 4 }); }
+    for (const el of (area ?? raiz).querySelectorAll<HTMLElement>('[data-nv-obstaculo]')) { const r = el.getBoundingClientRect(); if (r.width) postas.push({ a: r.left - cx.telaEsq - 6, b: r.right - cx.telaEsq + 6, c: r.top - cx.telaTopo - 4, d: r.bottom - cx.telaTopo + 4 }); }
     const o = origem(atual);
     (narrativa.atos[atual].rotulos ?? []).forEach((r, i) => {
       const el = rotulos.children[i] as HTMLElement | undefined; if (!el) return;
       aux.set(...r.em).add(o).project(camera); const w = el.offsetWidth, h = el.offsetHeight;
-      const x = THREE.MathUtils.clamp((aux.x + 1) / 2 * largura, w / 2 + 8, Math.max(w / 2 + 8, largura - w / 2 - 8)); let y = THREE.MathUtils.clamp((1 - aux.y) / 2 * altura, h + 6, altura - 6);
+      const x = THREE.MathUtils.clamp((aux.x + 1) / 2 * largura, cx.esq + w / 2 + 8, Math.max(cx.esq + w / 2 + 8, cx.dir - w / 2 - 8)); let y = THREE.MathUtils.clamp((1 - aux.y) / 2 * altura, cx.topo + h + 6, Math.max(cx.topo + h + 6, cx.base - 6));
       for (let n = 0; n < 8; n++) { const q = postas.find(z => x - w / 2 < z.b && x + w / 2 > z.a && y - h < z.d && y > z.c); if (!q) break; y = q.d + h + 3; }
-      postas.push({ a: x - w / 2, b: x + w / 2, c: y - h, d: y }); el.style.transform = `translate(${x - w / 2}px,${y - h}px)`; el.style.visibility = aux.z < 1 && y <= altura - 2 ? 'visible' : 'hidden';
+      postas.push({ a: x - w / 2, b: x + w / 2, c: y - h, d: y }); el.style.transform = `translate(${x - w / 2 - cx.esq}px,${y - h - cx.topo}px)`; el.style.visibility = aux.z < 1 && y <= cx.base - 2 ? 'visible' : 'hidden';
     });
   }
 
@@ -183,17 +187,17 @@ export function criarPalco(raiz: HTMLElement, narrativa: Narrativa, rotulos: HTM
     renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2, 1700 / largura) * folga); renderer.setSize(largura, altura, false); tela.style.width = '100%'; tela.style.height = '100%'; { const p = renderer.getPixelRatio(); imagem.medir(largura * p, altura * p); }
     camera.aspect = largura / altura;
     // O texto mora no canto de baixo, à esquerda: a cena vai para a direita e, em tela estreita, para cima.
-    const estreita = largura < 760; camera.setViewOffset(largura, altura, estreita ? 0 : -largura * .13, altura * (estreita ? .19 : .02), largura, altura); camera.updateProjectionMatrix(); pedir();
+    const livre = desvioDoQuadro(raiz, area), estreita = livre.largura < 760; camera.setViewOffset(largura, altura, livre.x - (estreita ? 0 : livre.largura * .13), livre.y + livre.altura * (estreita ? .19 : .02), largura, altura); camera.updateProjectionMatrix(); pedir();
   }
-  const tamanho = new ResizeObserver(medir); tamanho.observe(raiz);
+  const tamanho = new ResizeObserver(medir); tamanho.observe(raiz); if (area) tamanho.observe(area);
   const janela = typeof IntersectionObserver === 'undefined' ? null : new IntersectionObserver(([e]) => { visivel = e.isIntersecting; ultimo = 0; pedir(); }); janela?.observe(raiz);
   const aba = () => { ultimo = 0; pedir(); }; document.addEventListener('visibilitychange', aba);
 
   let arrasto: { x: number; y: number } | null = null;
-  const desce = (e: PointerEvent) => { arrasto = { x: e.clientX, y: e.clientY }; tela.setPointerCapture?.(e.pointerId); tela.style.cursor = 'grabbing'; };
+  const desce = (e: PointerEvent) => { if (e.target !== toque) return; arrasto = { x: e.clientX, y: e.clientY }; toque.setPointerCapture?.(e.pointerId); toque.style.cursor = 'grabbing'; };
   const move = (e: PointerEvent) => { if (!arrasto) return; giroAlvo -= (e.clientX - arrasto.x) * .006; if (e.pointerType === 'mouse') inclinaAlvo = THREE.MathUtils.clamp(inclinaAlvo + (e.clientY - arrasto.y) * .004, -.35, .75); arrasto = { x: e.clientX, y: e.clientY }; pedir(); };
-  const sobe = () => { arrasto = null; tela.style.cursor = 'grab'; };
-  tela.addEventListener('pointerdown', desce); tela.addEventListener('pointermove', move); tela.addEventListener('pointerup', sobe); tela.addEventListener('pointercancel', sobe);
+  const sobe = () => { arrasto = null; toque.style.cursor = 'grab'; };
+  toque.addEventListener('pointerdown', desce); toque.addEventListener('pointermove', move); toque.addEventListener('pointerup', sobe); toque.addEventListener('pointercancel', sobe);
 
   let ocio = 0;
   const adiantar = () => { window.clearTimeout(ocio); if (atual + 1 < narrativa.atos.length && !montados.has(atual + 1)) ocio = window.setTimeout(() => { if (vivo) montar(atual + 1); }, 900); };
@@ -213,7 +217,7 @@ export function criarPalco(raiz: HTMLElement, narrativa: Narrativa, rotulos: HTM
     aproximar(perto) { zoomAlvo = perto ? 1.55 : 1; pedir(); },
     destruir() {
       vivo = false; cancelAnimationFrame(quadro); window.clearTimeout(ocio); tamanho.disconnect(); janela?.disconnect(); document.removeEventListener('visibilitychange', aba);
-      tela.removeEventListener('pointerdown', desce); tela.removeEventListener('pointermove', move); tela.removeEventListener('pointerup', sobe); tela.removeEventListener('pointercancel', sobe);
+      toque.removeEventListener('pointerdown', desce); toque.removeEventListener('pointermove', move); toque.removeEventListener('pointerup', sobe); toque.removeEventListener('pointercancel', sobe);
       tela.removeAttribute('aria-hidden');
       // Material não é descartado: o renderizador é compartilhado, e apagar o
       // programa o recompilaria na próxima visita (ver `descartar` em estudio3d).

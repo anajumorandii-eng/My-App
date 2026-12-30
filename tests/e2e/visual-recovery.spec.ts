@@ -39,6 +39,14 @@ for (const id of ['summary-gramatica-concordancia', 'summary-filosofia-o-metodo-
       expect(clippedReading).toEqual([]);
     }
     const activate = info.project.name === 'ipad-webkit' ? 'tap' : 'click';
+    if (temNarrativa(id)) {
+      // A cena já ocupa a página: entrar tira o app da frente, e Esc o devolve.
+      await scene.getByRole('button', { name: 'Entrar na cena em tela inteira' })[activate]();
+      await expect(page.getByRole('navigation', { name: 'Áreas principais' })).toBeHidden();
+      await page.keyboard.press('Escape');
+      await expect(scene.getByRole('button', { name: 'Entrar na cena em tela inteira' })).toBeVisible();
+      return;
+    }
     await scene.getByRole('button', { name: 'Explorar em foco' })[activate]();
     await expect(page.getByRole('dialog')).toBeVisible();
     await page.keyboard.press('Escape');

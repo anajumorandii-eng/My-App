@@ -28,6 +28,8 @@ interface VisualArtifactProps {
   activeIndex: number;
   onSelectStep: (index: number) => void;
   onReadStep?: () => void;
+  /** A cena 3D já é o fundo da página: aqui entra só o esquema. */
+  semPalco?: boolean;
 }
 
 /**
@@ -40,7 +42,7 @@ interface VisualArtifactProps {
  */
 export function VisualArtifact({
   summary, representation, map, states, selectedId, onSelect, hiddenEdgeIds,
-  mode, activeIndex, onSelectStep, onReadStep,
+  mode, activeIndex, onSelectStep, onReadStep, semPalco,
 }: VisualArtifactProps) {
   const Board = representation === 'board'
     ? findBoard(summary)?.Component ?? null
@@ -57,7 +59,7 @@ export function VisualArtifact({
   // gráfico manipulável). Em Reconstruir a consulta preserva o esquema,
   // porque é ele que sabe esconder os vínculos frágeis.
   const Imersiva = immersiveSceneFor(summary.id);
-  const temPalco = mode === 'explorar' && (!!Imersiva || hasSpatialSupplement(summary.id));
+  const temPalco = !semPalco && mode === 'explorar' && (!!Imersiva || hasSpatialSupplement(summary.id));
   // A escolha vale para o capítulo em que foi feita. Guardada junto do id, ela
   // volta a "cena" já no primeiro quadro do capítulo seguinte; com um efeito
   // para zerá-la, esse quadro ainda saía com o esquema do capítulo anterior.
