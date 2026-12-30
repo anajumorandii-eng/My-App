@@ -56,6 +56,16 @@ it('entrar tira o app da frente e leva à leitura por um toque só', () => {
   fireEvent.click(screen.getByRole('button', { name: 'Continuar na leitura' })); expect(aoLer).toHaveBeenCalledOnce();
 });
 
+// A tela cheia é da página inteira: trocar de tela pela busca deixava o app preso nela, sem o botão de sair.
+it('sair da cena por outro caminho desfaz a tela cheia', () => {
+  const sair = vi.fn(async () => undefined); window.scrollTo = vi.fn() as never; Object.defineProperty(document, 'exitFullscreen', { value: sair, configurable: true }); Object.defineProperty(document, 'fullscreenElement', { value: raiz, configurable: true });
+  try {
+    render(<Tela lugar={{ ativo: true, aoLer: vi.fn() }} />).unmount(); expect(sair).not.toHaveBeenCalled();
+    const { unmount } = render(<Tela lugar={{ ativo: true, aoLer: vi.fn() }} />); fireEvent.click(screen.getByRole('button', { name: 'Entrar na cena em tela inteira' })); expect(sair).not.toHaveBeenCalled();
+    unmount(); expect(sair).toHaveBeenCalledOnce();
+  } finally { Reflect.deleteProperty(document, 'exitFullscreen'); Reflect.deleteProperty(document, 'fullscreenElement'); }
+});
+
 it('só narrativa e mergulho viram a página inteira', () => {
   expect(temLugar('summary-biologia-acidos-nucleicos')).toBe(true); expect(temLugar('bio-ecologia-introducao')).toBe(true);
   expect(temLugar('summary-quimica-geometria-molecular')).toBe(false);
