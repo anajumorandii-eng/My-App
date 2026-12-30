@@ -25,6 +25,7 @@ export const MERGULHOS: Record<string, Cena> = {
   'summary-biologia-coordenacao-endocrina-i': cena(() => import('./roteiros/endocrinaUm').then(m => m.endocrinaUm)),
   'summary-biologia-coordenacao-endocrina-ii': cena(() => import('./roteiros/endocrinaDois').then(m => m.endocrinaDois)),
   'summary-biologia-reproducao-humana-e-metodos-contraceptivos': cena(() => import('./roteiros/reproducao').then(m => m.reproducao)),
+  'summary-biologia-fisiologia-da-sustentacao-e-da-locomocao': cena(() => import('./roteiros/locomocao').then(m => m.locomocao)),
   'summary-biologia-virus': cena(() => import('./roteiros/virus').then(m => m.virusEm3D)),
   'summary-biologia-origem-da-vida-e-as-primeiras-celulas': cena(() => import('./roteiros/origemDaVida').then(m => m.origemDaVida)),
 };

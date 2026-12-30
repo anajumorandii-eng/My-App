@@ -62,3 +62,15 @@ reduzidas (`scripts/reduzir-malha-visual.mjs`).
   (https://sketchfab.com/3d-models/kidney-cross-section-b59cc02d4e964af7a2c1fcb0001919d8).
 - `utero.glb` *: "Female Reproductive Organs-X Section", de CVallance
   (https://sketchfab.com/3d-models/female-reproductive-organs-x-section-6c89dc45574c40b3981e8de6310d28d4).
+- `caranguejo.glb` *: "Asian Paddle Crab, C. japonica", de ffish.asia / floraZia.com, em
+  domínio público (CC0), com a cor da textura gravada nos vértices
+  (https://sketchfab.com/3d-models/cc0-asian-paddle-crab-c-japonica-4915ee5a2d9f46af9a24d3b8da505d00).
+- `corpo.glb` * e `braco.glb`: montados no Crivo com "Male Full Body Ecorche", de
+  Diego Luján García
+  (https://sketchfab.com/3d-models/male-full-body-ecorche-ab11ebff89224f03bd75efede1164cf6),
+  e "Male Human Skeleton - ZBrush - Anatomy Study", de Ruslan Gadzhiev
+  (https://sketchfab.com/3d-models/male-human-skeleton-zbrush-anatomy-study-665890c542be433fb18ef235cf987cef).
+  No corpo, metade do primeiro ao lado de metade do segundo; no braço, o úmero é
+  do segundo. A cor da textura foi gravada nos vértices.
+- `joelho.glb`: "Knee Anatomy", de arloopa
+  (https://sketchfab.com/3d-models/knee-anatomy-bd50aacad58b488ea80ed973b4874a08).

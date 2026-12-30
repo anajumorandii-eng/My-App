@@ -8,7 +8,7 @@ import { clone } from 'three/examples/jsm/utils/SkeletonUtils.js';
  * bolas e canos. O roteiro diz em `orgaos` quais precisa, e a cena só abre com
  * eles prontos.
  */
-export type NomeDoOrgao = 'coracao' | 'coracao-aberto' | 'pulmoes' | 'torax' | 'diafragma' | 'alveolos' | 'cerebro' | 'abdome' | 'estomago' | 'rim-aberto' | 'rins' | 'corpusculo' | 'peixe' | 'capivara' | 'galinha' | 'nervos' | 'vertebra' | 'mao' | 'olho' | 'olho-corte' | 'orelha' | 'ouvido' | 'hipofise' | 'tireoide' | 'pancreas' | 'adrenal-corte' | 'utero';
+export type NomeDoOrgao = 'coracao' | 'coracao-aberto' | 'pulmoes' | 'torax' | 'diafragma' | 'alveolos' | 'cerebro' | 'abdome' | 'estomago' | 'rim-aberto' | 'rins' | 'corpusculo' | 'peixe' | 'capivara' | 'galinha' | 'nervos' | 'vertebra' | 'mao' | 'olho' | 'olho-corte' | 'orelha' | 'ouvido' | 'hipofise' | 'tireoide' | 'pancreas' | 'adrenal-corte' | 'utero' | 'caranguejo' | 'corpo' | 'braco' | 'joelho';
 /** Título, autoria e endereço no Sketchfab. A licença exige o crédito visível onde o modelo aparece. */
 export const CREDITO_DO_ORGAO: Record<NomeDoOrgao, readonly [string, string, string]> = {
   coracao: ['Realistic Human Heart', 'neshallads', '3f8072336ce94d18b3d0d055a1ece089'],
@@ -30,6 +30,10 @@ export const CREDITO_DO_ORGAO: Record<NomeDoOrgao, readonly [string, string, str
   vertebra: ['Fourth Cervical Vertebra', 'UNCG Imaging Lab', '7c5e902085294a6fa9fda5cc775e0e17'],
   mao: ['Women\'s Hand (Right)', 'Sept', '99d8b27459614a2b96b1f1dcd34d92a2'],
   olho: ['Eyeball - Photorealistic', 'TrentPierce', '5c4565daf20e488fad8e0e4335c5c60a'],
+  joelho: ['Knee Anatomy', 'arloopa', 'bd50aacad58b488ea80ed973b4874a08'],
+  braco: ['Male Full Body Ecorche', 'Diego Luján García', 'ab11ebff89224f03bd75efede1164cf6'],
+  corpo: ['Male Full Body Ecorche', 'Diego Luján García', 'ab11ebff89224f03bd75efede1164cf6'],
+  caranguejo: ['Asian Paddle Crab, C. japonica', 'ffish.asia / floraZia.com', '4915ee5a2d9f46af9a24d3b8da505d00'],
   utero: ['Female Reproductive Organs-X Section', 'CVallance', '6c89dc45574c40b3981e8de6310d28d4'],
   'adrenal-corte': ['Kidney Cross-section', 'Medulla', 'b59cc02d4e964af7a2c1fcb0001919d8'],
   pancreas: ['Pancreas', 'CAPTAAINRO', '393c64c5d3644a5ea9a598354ce6e749'],
@@ -39,6 +43,9 @@ export const CREDITO_DO_ORGAO: Record<NomeDoOrgao, readonly [string, string, str
   orelha: ['Human Ear Model', 'ssavish274', 'e1f0f4b6fae54d59bdc3c6b2534eb411'],
   ouvido: ['Ear', 'osuecampus', '92d3fe7b76214170a59875a5d656d595'],
 };
+/** Modelos montados com duas fontes: os ossos do corpo ao meio e o úmero do braço vêm de outro autor, que também pede crédito. */
+const OSSOS = ['Male Human Skeleton', 'Ruslan Gadzhiev', '665890c542be433fb18ef235cf987cef'] as const;
+export const creditosDe = (nomes: readonly NomeDoOrgao[]) => [...new Map(nomes.flatMap(n => [CREDITO_DO_ORGAO[n], ...(n === 'corpo' || n === 'braco' ? [OSSOS] : [])]).map(c => [c[2], c])).values()];
 export interface Orgao { cena: THREE.Object3D; poses: readonly THREE.AnimationClip[] }
 const prontos = new Map<string, Orgao>();
 export const receberOrgao = (nome: string, o: Orgao) => { prontos.set(nome, o); };
