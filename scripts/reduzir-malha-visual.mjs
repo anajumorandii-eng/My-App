@@ -10,12 +10,15 @@
  *
  * Escaneamento com a textura picada em retalhos não solda nem simplifica: com
  * SEM_TEXTURA=1 a pele do modelo sai, e a cena pinta por cima da forma.
+ *
+ * A conta reparte as faces pelo tamanho de cada material. Peça pequena ao lado de
+ * outra enorme (a hipófise junto do cérebro) sumiria: MINIMO=2500 garante um piso.
  */
 import { readFileSync, writeFileSync } from 'node:fs';
 import { MeshoptSimplifier as M } from 'meshoptimizer';
 import * as THREE from 'three';
 
-const [, , entrada, saida, alvo = '90000', fora = ''] = process.argv; await M.ready; const nua = Boolean(process.env.SEM_TEXTURA);
+const [, , entrada, saida, alvo = '90000', fora = ''] = process.argv; await M.ready; const nua = Boolean(process.env.SEM_TEXTURA), minimo = Number(process.env.MINIMO ?? 0);
 const b = readFileSync(entrada), n = b.readUInt32LE(12), j = JSON.parse(b.subarray(20, 20 + n)), bin = b.subarray(28 + n);
 const TIPO = { 5121: Uint8Array, 5123: Uint16Array, 5125: Uint32Array, 5126: Float32Array }, K = { SCALAR: 1, VEC2: 2, VEC3: 3, VEC4: 4 };
 const ler = i => { const a = j.accessors[i], v = j.bufferViews[a.bufferView], T = TIPO[a.componentType], k = K[a.type], passo = v.byteStride ?? T.BYTES_PER_ELEMENT * k, r = new T(a.count * k), d = new DataView(bin.buffer, bin.byteOffset + (v.byteOffset ?? 0) + (a.byteOffset ?? 0)); const le = { 1: 'getUint8', 2: 'getUint16', 4: T === Float32Array ? 'getFloat32' : 'getUint32' }[T.BYTES_PER_ELEMENT];
@@ -37,7 +40,7 @@ for (const [mat, L] of lotes) {
   for (let q = 0; q < novo.length; q++) { const h = `${Math.round(L.p[q * 3] / d * 1e5)},${Math.round(L.p[q * 3 + 1] / d * 1e5)},${Math.round(L.p[q * 3 + 2] / d * 1e5)},${Math.round(L.u[q * 2] * 8192)},${Math.round(L.u[q * 2 + 1] * 8192)}`; let i = vistos.get(h); if (i === undefined) { i = P.length / 3; vistos.set(h, i); P.push(L.p[q * 3], L.p[q * 3 + 1], L.p[q * 3 + 2]); N.push(0, 0, 0); U.push(L.u[q * 2], L.u[q * 2 + 1]); } novo[q] = i; for (let c = 0; c < 3; c++) N[i * 3 + c] += L.n[q * 3 + c]; }
   for (let i = 0; i < N.length; i += 3) { const h = Math.hypot(N[i], N[i + 1], N[i + 2]) || 1; N[i] /= h; N[i + 1] /= h; N[i + 2] /= h; }
   const I = Uint32Array.from(L.i, x => novo[x]), fp = Float32Array.from(P), at = new Float32Array(P.length / 3 * 5); for (let i = 0; i < P.length / 3; i++) at.set([N[i * 3], N[i * 3 + 1], N[i * 3 + 2], U[i * 2], U[i * 2 + 1]], i * 5);
-  const quer = Math.floor(Number(alvo) * (L.i.length / 3 / total)) * 3, [S, erro] = M.simplifyWithAttributes(I, fp, 3, at, 5, [.4, .4, .4, 1, 1], null, Math.min(quer, I.length), .02, ['Prune']), [remapa, qtd] = M.compactMesh(S);
+  const quer = Math.floor(Math.max(minimo, Number(alvo) * (L.i.length / 3 / total))) * 3, [S, erro] = M.simplifyWithAttributes(I, fp, 3, at, 5, [.4, .4, .4, 1, 1], null, Math.min(quer, I.length), .02, ['Prune']), [remapa, qtd] = M.compactMesh(S);
   const p = new Float32Array(qtd * 3), nn = new Float32Array(qtd * 3), uu = new Float32Array(qtd * 2); remapa.forEach((para, de) => { if (para === 0xffffffff) return; p.set(P.slice(de * 3, de * 3 + 3), para * 3); nn.set(N.slice(de * 3, de * 3 + 3), para * 3); uu.set(U.slice(de * 2, de * 2 + 2), para * 2); });
   const min = [1e9, 1e9, 1e9], max = [-1e9, -1e9, -1e9]; p.forEach((x, i) => { min[i % 3] = Math.min(min[i % 3], x); max[i % 3] = Math.max(max[i % 3], x); });
   acc.push({ bufferView: poe(p), componentType: 5126, count: qtd, type: 'VEC3', min, max }, { bufferView: poe(nn), componentType: 5126, count: qtd, type: 'VEC3' }, { bufferView: poe(uu), componentType: 5126, count: qtd, type: 'VEC2' }, { bufferView: poe(S), componentType: 5125, count: S.length, type: 'SCALAR' });

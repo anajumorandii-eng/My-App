@@ -52,3 +52,9 @@ reduzidas (`scripts/reduzir-malha-visual.mjs`).
   (https://sketchfab.com/3d-models/human-ear-model-e1f0f4b6fae54d59bdc3c6b2534eb411).
 - `ouvido.glb`: "Ear", de osuecampus
   (https://sketchfab.com/3d-models/ear-92d3fe7b76214170a59875a5d656d595).
+- `hipofise.glb` *: "Limbic System - AP Psychology", de shojig
+  (https://sketchfab.com/3d-models/limbic-system-ap-psychology-042b7c37263f4309bc8b4e18dc989102).
+- `tireoide.glb` *: "Thyroid", de ShapeShiftingBlob
+  (https://sketchfab.com/3d-models/thyroid-b7e522c4f5dc4cea97d04a3d6773e96f).
+- `pancreas.glb` *: "Pancreas", de CAPTAAINRO
+  (https://sketchfab.com/3d-models/pancreas-393c64c5d3644a5ea9a598354ce6e749).
