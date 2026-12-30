@@ -70,7 +70,7 @@ export function gas(v: Vivo, g: THREE.BufferGeometry, o: OpcoesDoTecido, n: numb
 export function seringa(v: Vivo, H: number, p: Peca, largo = 2.1) {
   const G = v.grupoVazio(p), [bruta] = cruas('seringa'), u = H / 5.42, eixo = (g: THREE.BufferGeometry, topo: number) => { g.translate(.88, -topo, -2.876); g.rotateX(PI); g.scale(u * largo, u, u * largo); return g; };
   const corpo = eixo(fatia(bruta, (x, y, z, c) => c > .9 && y > 2.98 && y < 8.45), 8.41), embolo = eixo(fatia(bruta, (x, y, z, c) => c < .4 && y < 6.7), 6.67);
-  v.malha(corpo, { ...VIDRO_REAL, opaco: .13 }, { pai: G, ordem: 14 }); const E = v.malha(embolo, { cor: '#e8edf4', opaco: .5, contorno: .9, borda: '#ffffff', lustro: 1.2, relevo: 0 }, { pai: G, ordem: 8 }), R = .272 * u * largo, piso = .62 * u; v.malha(new THREE.CylinderGeometry(R, R * .96, .2 * u, 50).translate(0, .1 * u, 0), { cor: '#2a2e38', contorno: .6, borda: '#8a94a8', lustro: 1, relevo: 0 }, { pai: E });
+  v.malha(corpo, { ...VIDRO_REAL, opaco: .13 }, { pai: G, ordem: 14 }); const E = v.malha(embolo, { cor: '#eef3fa', opaco: .8, contorno: .9, borda: '#ffffff', lustro: 1.2, relevo: 0 }, { pai: G, ordem: 8 }), R = .272 * u * largo, piso = .62 * u; v.malha(new THREE.CylinderGeometry(R, R * .96, .2 * u, 50).translate(0, .1 * u, 0), { cor: '#2a2e38', contorno: .6, borda: '#8a94a8', lustro: 1, relevo: 0 }, { pai: E });
   /** `y` é a altura da borracha, contada do bico. */
   return { G, R, piso, teto: 4.6 * u, poe: (y: number) => { E.position.y = y; } };
 }
