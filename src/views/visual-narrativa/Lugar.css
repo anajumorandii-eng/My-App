@@ -178,8 +178,8 @@
   .crivo-visual.vs-lugar.vs-lugar .vs-mode-row { flex-wrap: nowrap; gap: 0; }
   .nv.nv[data-lugar]:not([data-dentro]) .nv-palco { min-height: 310px; }
   .nv.nv[data-lugar] .nv-fala[data-curta] .nv-texto > p:first-child { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; }
-  .nv.nv[data-lugar]:not([data-dentro]) .nv-palco:has([data-curta] .nv-fecho) { min-height: 350px; }
-  /* No último ato quem precisa caber inteiro é o fecho. */
+  .nv.nv[data-lugar]:not([data-dentro]) .nv-palco:has([data-curta] .nv-fecho) { min-height: 520px; }
+  /* No último ato o fecho precisa caber inteiro, e com 350px ele cobria a cena toda. */
   .nv.nv[data-lugar] .nv-fala[data-curta]:has(.nv-fecho) { max-height: none; }
   .nv.nv[data-lugar] .nv-fala[data-curta] .nv-texto { max-height: none; }
   .nv.nv[data-lugar] .nv-fala[data-curta] .nv-texto:has(.nv-fecho) > p:first-child { -webkit-line-clamp: 2; }

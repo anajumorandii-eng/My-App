@@ -119,7 +119,9 @@ describe('palco em Física e Matemática', () => {
       const Component = (representation === 'board' ? findBoard(summary) : findInstrument(summary))!.Component;
       const props = propsOf(summary.id, { activeStep: 0, onStepChange: () => {} });
       const view = render(<Component {...props} />);
-      await screen.findByRole('region', { name: 'Etapa 1 na cena' }).catch(() => null);
+      // O primeiro instrumento vem por import dinâmico, e com a máquina ocupada
+      // ele passava do 1 s padrão: o teste acusava um capítulo que tem faixa.
+      await screen.findByRole('region', { name: 'Etapa 1 na cena' }, { timeout: 15_000 }).catch(() => null);
       const desenhos = new Set([cena()]);
       for (const step of [1, 2, 3]) {
         view.rerender(<Component {...props} activeStep={step} />);

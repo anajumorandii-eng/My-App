@@ -41,10 +41,10 @@ const cerrado: Lugar = v => {
 };
 
 const atlantica: Lugar = v => {
-  const Y = -3.1, alt = (x: number, z: number) => Y + max(0, -z - 2) * .34 + .25 * sin(x * .7 + z * .5); const g = new THREE.PlaneGeometry(40, 26, 90, 60); g.rotateX(-PI / 2); const p = g.attributes.position; for (let i = 0; i < p.count; i++) p.setY(i, alt(p.getX(i) + 5, p.getZ(i) - 9)); g.computeVertexNormals(); v.malha(g, { cor: '#3f5a2a', mancha: '#20321a', manchas: .8, relevo: .8, grao: .9, contorno: .08 }, { em: [5, 0, -9] });
+  const Y = -3.1, alt = (x: number, z: number) => Y + max(0, -z - 2) * .34 + .25 * sin(x * .7 + z * .5); const g = new THREE.PlaneGeometry(50, 42, 100, 84); g.rotateX(-PI / 2); const p = g.attributes.position; for (let i = 0; i < p.count; i++) p.setY(i, alt(p.getX(i) + 5, p.getZ(i) - 5)); g.computeVertexNormals(); v.malha(g, { cor: '#3f5a2a', mancha: '#20321a', manchas: .8, relevo: .8, grao: .9, contorno: .08 }, { em: [5, 0, -5] });
   const L = Array.from({ length: 7 }, (_, j) => { const z = -2.5 - j * 1.9, pes: Pe[] = Array.from({ length: 8 }, (_, i) => [-2 + i * 2 + (j % 2) + v.entre(-.4, .4), z, v.entre(.85, 1.2), v.entre(0, 6)] as const); return bosque(v, 'arvore', 4.4, pes, alt(5, z) - .1, { cor: ['#a4c87a', '#8ab86a', '#b4cc80'][j % 3] }, .09); }), P = [[1.6, -1.6], [8.9, -1.4], [6, -3.4], [11, -5]].map(([x, z], i) => bosque(v, 'butia', 4.6, [[x, z, 1 - .05 * i, i]], alt(x, z), {}, .03)), S = bosque(v, 'samambaia', 1.6, espalha(v, 34, [-1, 12], [-2, 1.2], .7, [.7, 1.2]), Y + .02, { contorno: .3 }), R = bosque(v, 'pedra-musgo', 2, [[3.2, .4, .8, 0], [9.6, .3, 1, 2]], Y - .12);
-  criatura(v, 'tucano', 3.9, { em: [5.9, .1, .9], gira: [0, .75, 0] }, { contorno: .35, lustro: .4 }); bruma(v, Y + .4, 1.2, '#e4f0ec', .3, [-13, -9.5, -6]); const po = poeira(v, 60, '#f0fff0', .022), f = feixes(v, 7, 3, 6, '#fff4c8'); f.value = .45;
-  v.ponto('bicho', () => v3(5.4, .75, 1.2)); v.ponto('serra', () => v3(3.6, .35, -7)); v.ponto('baixo', () => v3(7.6, Y + .75, .4)); return t => { po(t); L.forEach(x => x.passo(t)); P.forEach(x => x.passo(t)); S.passo(t); R.passo(0); };
+  criatura(v, 'tucano', 3.9, { em: [5.6, -.75, .9], gira: [0, .75, 0] }, { contorno: .35, lustro: .4 }); bruma(v, Y + .4, 1.2, '#e4f0ec', .3, [-13, -9.5, -6]); const po = poeira(v, 60, '#f0fff0', .022), f = feixes(v, 7, 3, 6, '#fff4c8'); f.value = .45;
+  v.ponto('bicho', () => v3(5.1, -.05, 1.2)); v.ponto('serra', () => v3(3.6, .35, -7)); v.ponto('baixo', () => v3(7.6, Y + .75, .4)); return t => { po(t); L.forEach(x => x.passo(t)); P.forEach(x => x.passo(t)); S.passo(t); R.passo(0); };
 };
 
 /** Seca e chuva no mesmo lugar: a planta larga a folha e espera. */
