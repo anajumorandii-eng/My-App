@@ -122,5 +122,5 @@ export const coracaoEVasos: Mergulho = {
       planos: [{ u: 0, de: [2, 1, 13], para: [-.7, 0, 0] }, { u: .5, de: [1, 3.2, 6.4], para: [-.4, 1.4, 0] }, { u: 1, de: [-1.8, 1.2, 11.6], para: [-1, 0, 0] }],
       rotulos: [{ t: 'Válvula venosa', em: 'valvula', d: 3.4, nota: 'Dois bolsos na parede da veia. Não confunda com as valvas do coração: esta só impede que o sangue desça.' }, { t: 'Panturrilha', em: 'musculo', d: 4.6, nota: 'Chamada de coração periférico. Se as válvulas falham, o sangue se acumula e a veia dilata: são as varizes.' }] },
   ],
-  fecho: 'Artéria sai, veia chega, capilar troca. O coração bate por conta própria, a parede de cada vaso acompanha a pressão que ele recebe, e a volta depende das válvulas e do seu movimento.',
+  fecho: 'Artéria sai, veia chega, capilar troca. O coração bate por conta própria, e a volta depende das válvulas e do seu movimento.',
 };

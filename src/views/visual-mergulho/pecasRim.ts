@@ -29,7 +29,7 @@ export function corpusculo(v: Vivo, diagonal: number) {
 }
 /** Bicho de modelo pronto, com pelo e nadadeira recortados pela transparência da textura. */
 export function bicho(v: Vivo, nome: NomeDoOrgao, diagonal: number, p: Peca, forma?: string) {
-  const g0 = v.grupoVazio(p); for (const { g, m } of malhasDoOrgao(nome, diagonal)) { if (!m.map) continue; const folha = m.transparent || m.alphaTest > 0 || nome === 'peixe'; v.malha(g, { cor: '#ffffff', relevo: .03, grao: 2, contorno: nome === 'capivara' ? .04 : .35, borda: '#ffe9cf', lustro: nome === 'capivara' ? .06 : .3, luz: nome === 'capivara' ? .3 : .08, mapa: m.map, mapaRelevo: m.normalMap, lado: THREE.DoubleSide, forma, ...(folha ? { opaco: .99, denso: true, pinta: 'float a = texture2D(mapa, vUv).a; if (a < .3) discard; alfa = a;' } : {}) }, { pai: g0 }); }
+  const g0 = v.grupoVazio(p); for (const { g, m } of malhasDoOrgao(nome, diagonal)) { if (!m.map) continue; const folha = m.transparent || m.alphaTest > 0; v.malha(g, { cor: '#ffffff', relevo: .03, grao: 2, contorno: nome === 'capivara' ? .04 : .35, borda: '#ffe9cf', lustro: nome === 'capivara' ? .06 : .3, luz: nome === 'capivara' ? .3 : .08, mapa: m.map, mapaRelevo: m.normalMap, lado: THREE.DoubleSide, forma, ...(folha ? { opaco: .99, denso: true, pinta: 'float a = texture2D(mapa, vUv).a; if (a < .3) discard; alfa = a;' } : {}) }, { pai: g0 }); }
   return g0;
 }
 

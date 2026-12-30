@@ -123,5 +123,5 @@ export const excrecao: Mergulho = {
       planos: [{ u: 0, de: [-1.6, 1.8, 12.5], para: [-3, .2, 0] }, { u: .45, de: [3.4, .8, 13.5], para: [1.2, -1.3, 0] }, { u: 1, de: [3.2, 1.6, 21.5], para: [1.3, -1.6, 0] }], retrato: 1,
       rotulos: [{ t: 'Amônia', em: 'amonia', d: 5, nota: 'Muito solúvel e muito tóxica. Sai principalmente pelas brânquias e exige muita água em volta.' }, { t: 'Ureia', em: 'ureia', d: 6, nota: 'Feita no fígado a partir de amônia e gás carbônico. Bem menos tóxica, pode esperar na bexiga.' }, { t: 'Ovo com casca', em: 'urico', d: 4.6, nota: 'O embrião não tem para onde mandar o resíduo. O ácido úrico, insolúvel, fica guardado no alantoide sem intoxicá-lo.' }, { t: 'Ave', em: 'galinha', d: 6, nota: 'Insetos e muitos répteis também usam ácido úrico. É caro de fabricar, mas economiza água.' }] },
   ],
-  fecho: 'Filtrar é pressão e tamanho; reabsorver é escolher. A alça salga a medula, e o ADH abre a porta para a água sair. Amônia pede muita água, ureia pede menos, e ácido úrico quase nenhuma, por isso cabe num ovo.',
+  fecho: 'Filtrar é pressão; reabsorver é escolher. A alça salga a medula e o ADH deixa a água sair. Ácido úrico quase não pede água: cabe num ovo.',
 };

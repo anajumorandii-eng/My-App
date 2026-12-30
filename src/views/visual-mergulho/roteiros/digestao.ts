@@ -121,5 +121,5 @@ export const digestao: Mergulho = {
       planos: [{ u: 0, de: [-4, -1, 26], para: [-3, -3.4, 0] }, { u: .5, de: [-3.6, -3.4, 15], para: [-4.6, -5.6, 1] }, { u: 1, de: [1, -3, 19], para: [-3.4, -5, 0] }], retrato: .5,
       rotulos: [{ t: 'Água', em: 'agua', d: 5, nota: 'Sai do conteúdo e volta para o sangue. Se o trânsito é rápido demais, não dá tempo: é a diarreia.' }, { t: 'Microbiota', em: 'biota', d: 4, nota: 'Compete com micróbios perigosos e alimenta as células do colo com o que produz ao fermentar as fibras.' }, { t: 'Colo', em: 'colo', d: 5.6, nota: 'A parede avança em ondas lentas. A maior parte da absorção de nutrientes já aconteceu antes, no delgado.' }] },
   ],
-  fecho: 'A amilase corta o amido e para no ácido. A pepsina precisa desse ácido; a tripsina, do contrário. A bile reparte a gordura e a lipase digere. No delgado, açúcar e aminoácido vão ao sangue, e a gordura, à linfa.',
+  fecho: 'A amilase para no ácido, e a pepsina precisa dele. A bile reparte a gordura; quem digere é a lipase. Açúcar e aminoácido vão ao sangue; gordura, à linfa.',
 };
