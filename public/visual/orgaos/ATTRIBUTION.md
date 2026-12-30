@@ -78,3 +78,19 @@ reduzidas (`scripts/reduzir-malha-visual.mjs`).
   (https://sketchfab.com/3d-models/human-embryo-4-week-ab17a7cde30047c9897753a0440ef770).
 - `figado.glb`: "Human Liver", de hdyuan
   (https://sketchfab.com/3d-models/human-liver-e1a051624fa54d72a50c8186b44a0d31).
+- `vagem.glb` *: "CC0 エンドウ Green Peas, Pisum sativum", de ffish.asia / floraZia.com
+  (https://sketchfab.com/3d-models/cc0-green-peas-pisum-sativum-05908c8d65fa47eda081f96bdb35e07a).
+- `drosofila.glb` *: "Drosophila - Adult Fruit Fly - CT Scan", de etainproject
+  (https://sketchfab.com/3d-models/drosophila-adult-fruit-fly-ct-scan-ad29b897bd2b4e27bb04ab9d31baa117).
+- `drosofila-leve.glb` *: "Drosophila - Adult Fruit Fly - CT Scan", de etainproject
+  (https://sketchfab.com/3d-models/drosophila-adult-fruit-fly-ct-scan-ad29b897bd2b4e27bb04ab9d31baa117).
+- `gata.glb`: "Sleeping Cat On The Bed 1 - 3D scan", de Alben Tan
+  (https://sketchfab.com/3d-models/sleeping-cat-on-the-bed-1-3d-scan-ae07a741be6944e8ba5e2657069d3aaf).
+- `coelho.glb`: "Rabbit", de KJ
+  (https://sketchfab.com/3d-models/rabbit-8ae76fb72f0e45d0bbe970f9c372f866).
+- `ovelha.glb` *: "Realistic Woolly Sheep - Thick Curled Fleece", de Pigcraft
+  (https://sketchfab.com/3d-models/realistic-woolly-sheep-thick-curled-fleece-7e3af9a88cb14eb3851c9f4871bb063b).
+- `labrador.glb`: "Labrador Dog", de kenchoo
+  (https://sketchfab.com/3d-models/labrador-dog-1f56cfbab07e4fe49b5d9e521c82073a).
+- `ervilha-de-cheiro.glb`: "swpea1-230120", de ncssdus
+  (https://sketchfab.com/3d-models/swpea1-230120-adf6ce7bbb3b4cb7975707744cc4d86d).

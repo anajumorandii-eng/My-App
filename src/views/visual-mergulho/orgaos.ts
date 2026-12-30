@@ -8,7 +8,7 @@ import { clone } from 'three/examples/jsm/utils/SkeletonUtils.js';
  * bolas e canos. O roteiro diz em `orgaos` quais precisa, e a cena só abre com
  * eles prontos.
  */
-export type NomeDoOrgao = 'coracao' | 'coracao-aberto' | 'pulmoes' | 'torax' | 'diafragma' | 'alveolos' | 'cerebro' | 'abdome' | 'estomago' | 'rim-aberto' | 'rins' | 'corpusculo' | 'peixe' | 'capivara' | 'galinha' | 'nervos' | 'vertebra' | 'mao' | 'olho' | 'olho-corte' | 'orelha' | 'ouvido' | 'hipofise' | 'tireoide' | 'pancreas' | 'adrenal-corte' | 'utero' | 'caranguejo' | 'corpo' | 'braco' | 'joelho' | 'embriao' | 'figado';
+export type NomeDoOrgao = 'coracao' | 'coracao-aberto' | 'pulmoes' | 'torax' | 'diafragma' | 'alveolos' | 'cerebro' | 'abdome' | 'estomago' | 'rim-aberto' | 'rins' | 'corpusculo' | 'peixe' | 'capivara' | 'galinha' | 'nervos' | 'vertebra' | 'mao' | 'olho' | 'olho-corte' | 'orelha' | 'ouvido' | 'hipofise' | 'tireoide' | 'pancreas' | 'adrenal-corte' | 'utero' | 'caranguejo' | 'corpo' | 'braco' | 'joelho' | 'embriao' | 'figado' | 'vagem' | 'drosofila' | 'drosofila-leve' | 'gata' | 'coelho' | 'ovelha' | 'labrador' | 'ervilha-de-cheiro';
 /** Título, autoria e endereço no Sketchfab. A licença exige o crédito visível onde o modelo aparece. */
 export const CREDITO_DO_ORGAO: Record<NomeDoOrgao, readonly [string, string, string]> = {
   coracao: ['Realistic Human Heart', 'neshallads', '3f8072336ce94d18b3d0d055a1ece089'],
@@ -30,6 +30,14 @@ export const CREDITO_DO_ORGAO: Record<NomeDoOrgao, readonly [string, string, str
   vertebra: ['Fourth Cervical Vertebra', 'UNCG Imaging Lab', '7c5e902085294a6fa9fda5cc775e0e17'],
   mao: ['Women\'s Hand (Right)', 'Sept', '99d8b27459614a2b96b1f1dcd34d92a2'],
   olho: ['Eyeball - Photorealistic', 'TrentPierce', '5c4565daf20e488fad8e0e4335c5c60a'],
+  'ervilha-de-cheiro': ['swpea1-230120', 'ncssdus', 'adf6ce7bbb3b4cb7975707744cc4d86d'],
+  labrador: ['Labrador Dog', 'kenchoo', '1f56cfbab07e4fe49b5d9e521c82073a'],
+  ovelha: ['Realistic Woolly Sheep - Thick Curled Fleece', 'Pigcraft', '7e3af9a88cb14eb3851c9f4871bb063b'],
+  coelho: ['Rabbit', 'KJ', '8ae76fb72f0e45d0bbe970f9c372f866'],
+  gata: ['Sleeping Cat On The Bed 1 - 3D scan', 'Alben Tan', 'ae07a741be6944e8ba5e2657069d3aaf'],
+  'drosofila-leve': ['Drosophila - Adult Fruit Fly - CT Scan', 'etainproject', 'ad29b897bd2b4e27bb04ab9d31baa117'],
+  drosofila: ['Drosophila - Adult Fruit Fly - CT Scan', 'etainproject', 'ad29b897bd2b4e27bb04ab9d31baa117'],
+  vagem: ['CC0 エンドウ Green Peas, Pisum sativum', 'ffish.asia / floraZia.com', '05908c8d65fa47eda081f96bdb35e07a'],
   figado: ['Human Liver', 'hdyuan', 'e1a051624fa54d72a50c8186b44a0d31'],
   embriao: ['Human Embryo 4 Week', 'aellis43', 'ab17a7cde30047c9897753a0440ef770'],
   joelho: ['Knee Anatomy', 'arloopa', 'bd50aacad58b488ea80ed973b4874a08'],

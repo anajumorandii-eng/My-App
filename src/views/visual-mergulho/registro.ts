@@ -4,8 +4,12 @@ import { trazerOrgaos } from './orgaos';
 
 type Cena = LazyExoticComponent<ComponentType>;
 const cena = (carregar: () => Promise<Mergulho>): Cena => lazy(async () => {
-  const [{ NarrativaImmersion }, { criarPalcoVivo }, narrativa] = await Promise.all([import('../visual-narrativa/NarrativaImmersion'), import('./palcoVivo'), carregar().then(async m => { await trazerOrgaos(m.orgaos); return m; })]);
-  return { default: () => React.createElement(NarrativaImmersion, { narrativa, palcoDe: criarPalcoVivo as never }) };
+  // Sem o modelo (rede caiu no meio), o erro subia pelo lazy e apagava a tela inteira.
+  // Guardado aqui, ele só volta na montagem do palco, onde a história segue em texto.
+  let semModelo: unknown;
+  const [{ NarrativaImmersion }, { criarPalcoVivo }, narrativa] = await Promise.all([import('../visual-narrativa/NarrativaImmersion'), import('./palcoVivo'), carregar().then(async m => { await trazerOrgaos(m.orgaos).catch(e => { semModelo = e ?? new Error('modelo 3D não carregou'); }); return m; })]);
+  const palcoDe = semModelo ? () => { throw semModelo; } : criarPalcoVivo;
+  return { default: () => React.createElement(NarrativaImmersion, { narrativa, palcoDe: palcoDe as never }) };
 });
 
 /** Capítulos que abrem como mergulho: a câmera dentro do lugar, e o processo em volta dela. */
@@ -36,6 +40,14 @@ export const MERGULHOS: Record<string, Cena> = {
   'summary-biologia-composicao-quimica-celular-carboidratos-e-lipidios': cena(() => import('./roteiros/carboidratosELipidios').then(m => m.carboidratosELipidios)),
   'summary-biologia-composicao-quimica-celular-proteinas-e-sua-funcao-estrutural': cena(() => import('./roteiros/proteinas').then(m => m.proteinas)),
   'summary-biologia-mutacoes-cromossomicas-e-gametogenese': cena(() => import('./roteiros/mutacoesCromossomicas').then(m => m.mutacoesCromossomicas)),
+  'summary-biologia-introducao-a-genetica': cena(() => import('./roteiros/introducaoAGenetica').then(m => m.introducaoAGenetica)),
+  'summary-biologia-alelos-multiplos-e-heranca-dos-grupos-sanguineos': cena(() => import('./roteiros/gruposSanguineos').then(m => m.gruposSanguineos)),
+  'summary-biologia-heranca-sexual': cena(() => import('./roteiros/herancaSexual').then(m => m.herancaSexual)),
+  'summary-biologia-segunda-lei-de-mendel': cena(() => import('./roteiros/segundaLeiDeMendel').then(m => m.segundaLeiDeMendel)),
+  'summary-biologia-segunda-lei-de-mendel-e-interacao-genica': cena(() => import('./roteiros/interacaoGenica').then(m => m.interacaoGenica)),
+  'summary-biologia-ligacao-genica': cena(() => import('./roteiros/ligacaoGenica').then(m => m.ligacaoGenica)),
+  'summary-biologia-mutacoes-genicas': cena(() => import('./roteiros/mutacoesGenicas').then(m => m.mutacoesGenicas)),
+  'summary-biologia-biotecnologia': cena(() => import('./roteiros/biotecnologia').then(m => m.biotecnologia)),
   'summary-biologia-virus': cena(() => import('./roteiros/virus').then(m => m.virusEm3D)),
   'summary-biologia-origem-da-vida-e-as-primeiras-celulas': cena(() => import('./roteiros/origemDaVida').then(m => m.origemDaVida)),
 };
