@@ -172,3 +172,9 @@ reduzidas (`scripts/reduzir-malha-visual.mjs`).
   (https://sketchfab.com/3d-models/cc0-yellowfin-tuna-thunnus-albacares-d4eeea976932414d91fc786ce6cec547).
 - `ovo.glb` *: "S**t happens", de Loïc Norgeot
   (https://sketchfab.com/3d-models/st-happens-9df0cb94b17a4221bd48ba9d8f225b11).
+- `geleira.glb` *: "Svalbard Ausfonna Glacier Wall", de Sircher
+  (https://sketchfab.com/3d-models/svalbard-ausfonna-glacier-wall-5e85cea18e0d453d878ce089da4b0a92).
+- `terra.glb`: "Earth | Terra - Downloadable model", de murilo.kleine
+  (https://sketchfab.com/3d-models/earth-terra-downloadable-model-30fd7e9c4e6946ddb6fcae7a97b2b0d4).
+- `barris.glb`: "Oil Drums", de Oliver Triplett
+  (https://sketchfab.com/3d-models/oil-drums-f98003d19cd247f8aa4daad50c28512a).
