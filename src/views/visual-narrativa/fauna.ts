@@ -73,7 +73,7 @@ function tinta(b: Bicho, nivel: number, e: Especie, tempo: { value: number }): T
     // No material de sombra a normal só existe com relevo deslocado; ali a pose é lida junto da posição.
     if (!sombra) s.vertexShader = s.vertexShader.replace('#include <beginnormal_vertex>', `${POSE} vec3 objectNormal = normalize(mix(nvLe(uNor, nvA).xyz, nvLe(uNor, nvB).xyz, nvU) + vec3(0., 1e-4, 0.));`);
   };
-  const cor = new THREE.MeshStandardMaterial({ map: e.mapa, roughness: b === 'joaninha' ? .22 : b === 'sapo' || b === 'pulgao' ? .42 : .86, metalness: 0, side: THREE.DoubleSide, envMapIntensity: 1.1 }), pelo = b === 'joaninha' || b === 'sapo' || b === 'pulgao' ? 0 : 1;
+  const cor = new THREE.MeshStandardMaterial({ map: e.mapa, roughness: b === 'joaninha' ? .22 : b === 'sapo' ? .62 : b === 'pulgao' ? .42 : .86, metalness: 0, side: THREE.DoubleSide, envMapIntensity: 1.1 }), pelo = b === 'joaninha' || b === 'sapo' || b === 'pulgao' ? 0 : 1;
   cor.onBeforeCompile = s => {
     Object.assign(s.uniforms, horizonte); insere(s);
     s.fragmentShader = s.fragmentShader.replace('#include <common>', `#include <common>\nvarying vec3 vLugar; ${ENCONTRO_COM_A_FOTO.uso}`)
@@ -87,6 +87,8 @@ function tinta(b: Bicho, nivel: number, e: Especie, tempo: { value: number }): T
 }
 
 export interface Lugar { em: readonly [number, number, number]; /** Comprimento do corpo, em unidades da cena. */ e?: number; /** Para onde olha; 0 é a direita da cena. */ rot?: number; jeito?: Jeito; tom?: string; /** Momento do ato em que aparece. */ nasce?: number; /** Momento em que some. */ some?: number; /** Dá voltas: raio e segundos por volta. */ ronda?: readonly [number, number] }
+/** O pelo escaneado veio avermelhado de estúdio; ao sol da cena, capivara e coelho pareciam de barro; o sapo, de piche. */
+const PELAGEM: Partial<Record<Bicho, readonly [number, number, number]>> = { capivara: [.74, .88, .8], coelho: [.58, .86, 1.2], sapo: [1.5, 1.8, 1.2] };
 const VAZIA = new THREE.BufferGeometry(); VAZIA.setAttribute('position', new THREE.BufferAttribute(new Float32Array(9), 3));
 const NADA = new THREE.MeshBasicMaterial({ visible: false });
 
@@ -103,7 +105,7 @@ export function bando(b: Bicho, lugares: readonly Lugar[], tempo: { value: numbe
     });
     malha.instanceMatrix.needsUpdate = true;
   };
-  arrumar(0, 1); lugares.forEach((l, i) => malha.setColorAt(i, cor.set(l.tom ?? '#ffffff').multiplyScalar(l.tom ? 1 : .92 + fase[i] * .16)));
+  arrumar(0, 1); lugares.forEach((l, i) => { const [r, g, a] = PELAGEM[b] ?? [1, 1, 1], q = l.tom ? 1 : .9 + fase[i] * .2; cor.set(l.tom ?? '#ffffff'); malha.setColorAt(i, cor.setRGB(cor.r * r * q, cor.g * g * q, cor.b * a * q)); });
   const vestir = () => {
     const e = prontas.get(b); if (!e) return; const n = Math.min(longe, e.corpos.length - 1), t = tinta(b, n, e, tempo);
     lugares.forEach((l, i) => { const quer = l.jeito ?? (l.ronda ? 'anda' : 'para'), j = e.clipes[quer] ? quer : 'para', [de, q] = e.clipes[j] ?? e.clipes.anda ?? [0, 1]; jeitos.setXYZW(i, de, q, (j === 'anda' ? CICLO[b] ?? 1 : RITMO[j]) * (.92 + fase[i] * .16), fase[i]); });

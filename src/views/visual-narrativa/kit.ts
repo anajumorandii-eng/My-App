@@ -483,10 +483,10 @@ export class KitBase {
 
   // ---- Natureza
   /** Uma planta fotografada. `c` puxa o verde da foto para a cor pedida. */
-  planta(tipos: readonly Planta[], [x, y, z]: Trio, altura: number, c?: string, neve = 0) {
+  planta(tipos: readonly Planta[], [x, y, z]: Trio, altura: number, c?: string, neve = 0, claro = 1) {
     const m = this.topo, p = new THREE.Vector3(x, y, z).applyMatrix4(m), e = Math.hypot(m.elements[0], m.elements[1], m.elements[2]), h = altura * e, q = Math.abs(Math.sin(p.x * 12.9 + p.z * 78.2)), t = new THREE.Color('#fff');
     if (c) { const k = new THREE.Color(c), l = Math.max(.02, k.r * .3 + k.g * .55 + k.b * .15); t.setRGB(k.r / l / .78, k.g / l / 1.28, k.b / l / .42).lerp(new THREE.Color('#fff'), .72); t.multiplyScalar(THREE.MathUtils.clamp(Math.sqrt(l / .16), .7, 1.5)); }
-    if (h < .32) t.multiply(CAPIM); (h > .9 ? this.mata : this.relva).add(tipos[Math.floor(q * 97.3) % tipos.length], p, h, t.multiplyScalar(.86 + .28 * (q * 31 % 1)), q * 6.28, neve); return this;
+    if (h < .32) t.multiply(CAPIM); (h > .9 ? this.mata : this.relva).add(tipos[Math.floor(q * 97.3) % tipos.length], p, h, t.multiplyScalar((.86 + .28 * (q * 31 % 1)) * claro), q * 6.28, neve); return this;
   }
   arvore(p: Trio, e = 1, c?: string) { return this.planta(ARVORES, p, this.sorte(1.7, 2.15) * e, c); }
   /** Moita baixa, com flor às vezes. */
