@@ -75,6 +75,8 @@ export interface OpcoesDoTecido {
   /** Morfologia: o atributo `posB`/`norB` recebe `vira` de 0 a 1. */
   morfa?: boolean;
   soma?: boolean;
+  /** Pintura e relevo de um modelo pronto (`orgaos.ts`): a pele vem dele, a luz e a névoa continuam sendo do lugar. */
+  mapa?: THREE.Texture | null; mapaRelevo?: THREE.Texture | null;
 }
 
 export function tecido(ar: Ar, o: OpcoesDoTecido): THREE.ShaderMaterial {
@@ -84,7 +86,7 @@ export function tecido(ar: Ar, o: OpcoesDoTecido): THREE.ShaderMaterial {
     cor0: { value: new THREE.Color(o.cor) }, cor1: { value: new THREE.Color(o.mancha ?? o.cor) }, manchas: { value: o.mancha ? o.manchas ?? .6 : 0 },
     propria: { value: new THREE.Color(o.borda ?? '#ffffff') }, usaPropria: { value: o.borda ? 1 : 0 }, contorno: { value: o.contorno ?? .7 },
     relevo: { value: o.relevo ?? .35 }, grao: { value: o.grao ?? .5 }, pele: { value: new THREE.Vector4(...pele) }, mole: { value: o.mole ?? 0 }, onda: { value: o.onda ?? .12 },
-    opaco: { value: o.opaco ?? 1 }, luz: { value: o.luz ?? 0 }, lustro: { value: o.lustro ?? .35 }, afina: { value: o.afina ?? (vidro ? 3.4 : 2.6) }, some: { value: 0 }, vira: { value: 0 }, ...o.uniforms,
+    opaco: { value: o.opaco ?? 1 }, luz: { value: o.luz ?? 0 }, lustro: { value: o.lustro ?? .35 }, afina: { value: o.afina ?? (vidro ? 3.4 : 2.6) }, some: { value: 0 }, vira: { value: 0 }, ...(o.mapa ? { mapa: { value: o.mapa } } : {}), ...(o.mapaRelevo ? { mapaRelevo: { value: o.mapaRelevo } } : {}), ...o.uniforms,
   };
   const deforma = Boolean(o.forma) || (o.mole ?? 0) > 0;
   const m = new THREE.ShaderMaterial({
@@ -96,8 +98,13 @@ export function tecido(ar: Ar, o: OpcoesDoTecido): THREE.ShaderMaterial {
       ${o.forma ?? 'vec3 forma(vec3 p) { return p; }'}
       ${o.mundo ?? ''}
       vec3 vivo(vec3 p, vec3 n, vec3 semente) { ${(o.mole ?? 0) > 0 ? 'float w = textureLod(ruido, p * onda + semente + tempo * .021, 0.).r - .5; p += n * w * mole;' : ''} return forma(p); }
+      #include <skinning_pars_vertex>
       void main() {
         vec3 p = position, n = normal; vUv = uv; vCor = vec3(1.);
+        #ifdef USE_SKINNING
+          mat4 junta = bindMatrixInverse * (skinWeight.x * getBoneMatrix(skinIndex.x) + skinWeight.y * getBoneMatrix(skinIndex.y) + skinWeight.z * getBoneMatrix(skinIndex.z) + skinWeight.w * getBoneMatrix(skinIndex.w)) * bindMatrix;
+          p = (junta * vec4(p, 1.)).xyz; n = normalize(mat3(junta) * n);
+        #endif
         ${o.morfa ? 'p = mix(position, posB, vira); n = normalize(mix(normal, norB, vira) + 1e-4);' : ''}
         mat4 q = modelMatrix; vec3 semente = vec3(0.);
         #ifdef USE_INSTANCING
@@ -116,7 +123,7 @@ export function tecido(ar: Ar, o: OpcoesDoTecido): THREE.ShaderMaterial {
     fragmentShader: /* glsl */`
       ${GLSL_DO_AR}
       uniform vec3 cor0, cor1, propria; uniform vec4 pele; uniform float afina, manchas, usaPropria, contorno, relevo, grao, opaco, luz, lustro, some, vira;
-      varying vec3 vN, vM, vP, vG, vCor; varying vec2 vUv; ${(o.cabeca ?? '').replace(/attribute[^;]+;/g, '')}
+      varying vec3 vN, vM, vP, vG, vCor; varying vec2 vUv; ${o.mapa ? 'uniform sampler2D mapa;' : ''} ${o.mapaRelevo ? 'uniform sampler2D mapaRelevo;' : ''} ${(o.cabeca ?? '').replace(/attribute[^;]+;/g, '')}
       void main() {
         vec3 V = normalize(cameraPosition - vM), N = normalize(vN);
         // Com BackSide o three.js inverte a face, e gl_FrontFacing diz o contrário do que se vê.
@@ -125,6 +132,10 @@ export function tecido(ar: Ar, o: OpcoesDoTecido): THREE.ShaderMaterial {
         #else
           if (!gl_FrontFacing) N = -N;
         #endif
+        ${o.mapaRelevo ? `{
+          vec3 px = dFdx(vM), py = dFdy(vM), a = cross(py, N), b = cross(N, px); vec2 ux = dFdx(vUv), uy = dFdy(vUv); vec3 T = a * ux.x + b * uy.x, B = a * ux.y + b * uy.y; float m = max(dot(T, T), dot(B, B));
+          vec3 q = texture2D(mapaRelevo, vUv).xyz * 2. - 1.; if (m > 0.) N = normalize(T * q.x / sqrt(m) + B * q.y / sqrt(m) + N * q.z);
+        }` : ''}
         vec4 g = texture(ruido, vG * grao), i1 = inclina(vG * grao), i2 = inclina(vG * grao * 2.7 + .31);
         float h = dot(g, pele) + .35 * i2.w;
         vec3 liso = N, gx = dFdx(vG) * grao, gy = dFdy(vG) * grao; float hx = dot(i1.xyz, gx) + .5 * dot(i2.xyz, gx), hy = dot(i1.xyz, gy) + .5 * dot(i2.xyz, gy);
@@ -133,7 +144,7 @@ export function tecido(ar: Ar, o: OpcoesDoTecido): THREE.ShaderMaterial {
         vec3 grad = sign(det) * (hx * r1 + hy * r2); vec3 nb = abs(det) * N - forca * grad / max(grao, .001) * .5; N = length(nb) > 1e-12 ? normalize(nb) : N;
         // O contorno acompanha a forma, e só de leve o relevo: com a normal crua cada calombo ganhava risco branco.
         float nv = max(0., dot(N, V)), fino = pow(1. - max(0., dot(normalize(mix(liso, N, .3)), V)), afina);
-        vec3 cor = mix(cor0, cor1, smoothstep(.36, .68, texture(ruido, vG * grao * .33 + .7).r) * manchas) * vCor; vec3 beira = mix(borda, propria, usaPropria);
+        vec3 cor = mix(cor0, cor1, smoothstep(.36, .68, texture(ruido, vG * grao * .33 + .7).r) * manchas) * vCor${o.mapa ? ' * texture2D(mapa, vUv).rgb' : ''}; vec3 beira = mix(borda, propria, usaPropria);
         float aceso = luz, alfa = mix(opaco, 1., fino);
         { ${o.pinta ?? ''} }
         if (some > 0.) { float f = texture(ruido, vG * .22 + .13).r * .8 + g.g * .2, q = f - some * 1.15 + .02; if (q < 0.) discard; aceso += .9 * smoothstep(.05, 0., q); }

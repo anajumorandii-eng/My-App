@@ -26,6 +26,8 @@ export const TONS = {
   citosol: { alto: '#123540', baixo: '#050f17', clarao: '#2f7a86', chave: '#ffe6c4', forca: 1.25, borda: '#9fe4e0', vista: 17, veu: '#0a1c26' },
   /** Dentro do vaso: vermelho denso, luz quente ao fundo do túnel. */
   sangue: { alto: '#5a1218', baixo: '#1d0508', clarao: '#d9603f', chave: '#ffdcc2', forca: 1.35, borda: '#ff9a7d', vista: 19, veu: '#2a090d' },
+  /** Dentro do peito: vinho escuro, com o calor vindo de trás. */
+  torax: { alto: '#3b1f33', baixo: '#0f0710', clarao: '#b9574a', chave: '#ffe3cc', forca: 1.4, borda: '#ffb59c', vista: 30, veu: '#220f1c' },
   /** Tecido nervoso: índigo, para o impulso dourado ser a única luz quente. */
   nervo: { alto: '#131a40', baixo: '#05071a', clarao: '#33489a', chave: '#dbe4ff', forca: 1.1, borda: '#8fb0ff', vista: 18, veu: '#0c102a' },
   /** Núcleo e DNA: ameixa com luz de ouro velho. */

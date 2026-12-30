@@ -302,6 +302,14 @@ topo, o menu, a barra, a leitura, Testar e Reconstruir leem a cor do ato em
   Testar, Reconstruir e Esquema ela fica atrás, desfocada, parada e sem rótulo.
 - Texto novo nessas telas se apoia na sombra da cena, sem caixa própria. Use os
   tokens `--vs-*`/`--amb-*`, já refeitos a partir do lugar, e não cor fixa.
+- **Órgão ou objeto que ela conhece de foto usa modelo 3D anatômico, nunca
+  forma feita por fórmula.** O coração modelado com bolas e canos foi recusado
+  em 30/12/2026 ("ficou horrível"). Os modelos ficam em `public/visual/orgaos/`,
+  só com licença CC BY ou CC0 (as NC ficam de fora), passam por
+  `scripts/preparar-modelo-visual.py` e recebem a luz do lugar em `tecido`
+  (`mapa`, `mapaRelevo`). O crédito vai em ATTRIBUTION.md e em
+  `CREDITO_DO_ORGAO`, que aparece na tela. Fórmula segue valendo para o
+  microscópico: célula, membrana, molécula.
 - Cena nova em cartão é regressão: ao refazer um capítulo antigo, leve-o para
   este formato.
 

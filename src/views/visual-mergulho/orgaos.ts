@@ -1,0 +1,40 @@
+import * as THREE from 'three';
+import { clone } from 'three/examples/jsm/utils/SkeletonUtils.js';
+
+/**
+ * Órgãos de modelos anatômicos prontos, em `public/visual/orgaos`, com o
+ * crédito em ATTRIBUTION.md. O coração chegou a ser modelado por fórmula aqui
+ * mesmo, e a Ana Júlia recusou: órgão que ela conhece de foto não aceita
+ * bolas e canos. O roteiro diz em `orgaos` quais precisa, e a cena só abre com
+ * eles prontos.
+ */
+export type NomeDoOrgao = 'coracao' | 'coracao-aberto' | 'pulmoes';
+/** Título, autoria e endereço no Sketchfab. A licença exige o crédito visível onde o modelo aparece. */
+export const CREDITO_DO_ORGAO: Record<NomeDoOrgao, readonly [string, string, string]> = {
+  coracao: ['Realistic Human Heart', 'neshallads', '3f8072336ce94d18b3d0d055a1ece089'],
+  'coracao-aberto': ['Beating Heart', 'Dreamwasabducted', 'd9845afb1ee64ad094adc96320c67d98'],
+  pulmoes: ['Realistic Human Lungs', 'neshallads', 'ce09f4099a68467880f46e61eb9a3531'],
+};
+export interface Orgao { cena: THREE.Object3D; poses: readonly THREE.AnimationClip[] }
+const prontos = new Map<string, Orgao>();
+export const receberOrgao = (nome: string, o: Orgao) => { prontos.set(nome, o); };
+export async function trazerOrgaos(nomes: readonly NomeDoOrgao[] = []) {
+  const faltam = nomes.filter(n => !prontos.has(n)); if (!faltam.length) return;
+  const { GLTFLoader } = await import('three/examples/jsm/loaders/GLTFLoader.js'), l = new GLTFLoader();
+  await Promise.all(faltam.map(async n => { const g = await l.loadAsync(`/visual/orgaos/${n}.glb`); receberOrgao(n, { cena: g.scene, poses: g.animations }); }));
+}
+/** Uma cópia do órgão centrada na origem, com a diagonal da caixa no tamanho pedido. */
+export function orgao(nome: NomeDoOrgao, diagonal: number): Orgao {
+  const o = prontos.get(nome); if (!o) throw new Error(`Órgão ${nome} pedido antes de chegar: declare-o em orgaos no roteiro`);
+  const cena = clone(o.cena); cena.updateMatrixWorld(true); const b = new THREE.Box3().setFromObject(cena), k = diagonal / b.getSize(new THREE.Vector3()).length(), g = new THREE.Group(), meio = b.getCenter(new THREE.Vector3());
+  g.add(cena); cena.position.sub(meio); g.scale.setScalar(k); g.updateMatrixWorld(true); return { cena: g, poses: o.poses };
+}
+/** As malhas de um órgão parado, já no espaço da cena: assim a `forma` de cada peça fala na mesma medida do roteiro. */
+export function malhasDoOrgao(nome: NomeDoOrgao, diagonal: number) {
+  const r: { g: THREE.BufferGeometry; m: THREE.MeshStandardMaterial }[] = [];
+  orgao(nome, diagonal).cena.traverse(o => {
+    const x = o as THREE.Mesh; if (!x.isMesh) return; const g = x.geometry.clone(), n = g.attributes.normal, q = new Float32Array(n.count * 3); for (let i = 0; i < n.count; i++) q.set([n.getX(i), n.getY(i), n.getZ(i)], i * 3);
+    g.setAttribute('normal', new THREE.BufferAttribute(q, 3)); g.applyMatrix4(x.matrixWorld); r.push({ g, m: x.material as THREE.MeshStandardMaterial });
+  });
+  return r;
+}

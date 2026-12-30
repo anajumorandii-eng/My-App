@@ -1,9 +1,10 @@
 import React, { lazy, type ComponentType, type LazyExoticComponent } from 'react';
 import type { Mergulho } from './tipos';
+import { trazerOrgaos } from './orgaos';
 
 type Cena = LazyExoticComponent<ComponentType>;
 const cena = (carregar: () => Promise<Mergulho>): Cena => lazy(async () => {
-  const [{ NarrativaImmersion }, { criarPalcoVivo }, narrativa] = await Promise.all([import('../visual-narrativa/NarrativaImmersion'), import('./palcoVivo'), carregar()]);
+  const [{ NarrativaImmersion }, { criarPalcoVivo }, narrativa] = await Promise.all([import('../visual-narrativa/NarrativaImmersion'), import('./palcoVivo'), carregar().then(async m => { await trazerOrgaos(m.orgaos); return m; })]);
   return { default: () => React.createElement(NarrativaImmersion, { narrativa, palcoDe: criarPalcoVivo as never }) };
 });
 
@@ -15,6 +16,7 @@ export const MERGULHOS: Record<string, Cena> = {
   'summary-biologia-fisiologia-da-coordenacao-nervosa-i': cena(() => import('./roteiros/neuronio').then(m => m.neuronioEm3D)),
   'summary-biologia-composicao-quimica-celular-compostos-inorganicos': cena(() => import('./roteiros/agua').then(m => m.agua)),
   'summary-biologia-acidos-nucleicos': cena(() => import('./roteiros/dna').then(m => m.dna)),
+  'summary-biologia-coracao-e-vasos-sanguineos': cena(() => import('./roteiros/coracao').then(m => m.coracaoEVasos)),
   'summary-biologia-virus': cena(() => import('./roteiros/virus').then(m => m.virusEm3D)),
   'summary-biologia-origem-da-vida-e-as-primeiras-celulas': cena(() => import('./roteiros/origemDaVida').then(m => m.origemDaVida)),
 };

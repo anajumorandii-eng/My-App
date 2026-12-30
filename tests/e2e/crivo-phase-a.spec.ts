@@ -142,11 +142,12 @@ test('Visual theme keeps the anatomy scene and its controls together on mobile',
   await expect(scene.getByRole('img', { name: /Alvéolo e capilar/ })).toBeInViewport();
 
   await page.goto('/visual?summary=summary-biologia-coracao-e-vasos-sanguineos', { waitUntil: 'domcontentloaded' });
-  const heart = page.getByRole('region', { name: /Cena imersiva.*coração/i });
-  const heartTheme = heart.getByRole('button', { name: 'Ver em noite' });
-  await expect(heartTheme).toBeInViewport({ ratio: 1 });
-  await heartTheme.click();
-  await expect(heart).toHaveCSS('background-color', 'rgb(38, 23, 30)');
+  // O coração já é a página inteira: a cena fica atrás de tudo, e não num cartão com fundo próprio.
+  const heart = page.locator('section.nv[data-mergulho]');
+  await expect(heart.getByRole('heading', { name: /Um músculo/ })).toBeVisible({ timeout: 30_000 });
+  await expect(page.locator('.nv-camada canvas')).toBeInViewport();
+  await expect(heart).toHaveCSS('background-color', 'rgba(0, 0, 0, 0)');
+  await expect(heart.getByRole('button', { name: 'Entrar na cena em tela inteira' })).toBeInViewport({ ratio: 1 });
 });
 
 test('"Discordo" is immediately accessible without opening the explanation panel', async ({ page }) => {

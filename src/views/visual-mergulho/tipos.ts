@@ -1,5 +1,6 @@
 import type { Vivo } from './vivo';
 import type { NomeDoTom } from './tom';
+import type { NomeDoOrgao } from './orgaos';
 
 export type Ponto = readonly [number, number, number];
 
@@ -40,6 +41,8 @@ export interface Mergulho {
   id: string;
   materia: 'biologia' | 'quimica' | 'fisica';
   nome: string;
+  /** Malhas de `public/visual/orgaos` que os lugares usam. */
+  orgaos?: readonly NomeDoOrgao[];
   atos: readonly AtoVivo[];
   fecho: string;
 }
