@@ -178,3 +178,11 @@ reduzidas (`scripts/reduzir-malha-visual.mjs`).
   (https://sketchfab.com/3d-models/earth-terra-downloadable-model-30fd7e9c4e6946ddb6fcae7a97b2b0d4).
 - `barris.glb`: "Oil Drums", de Oliver Triplett
   (https://sketchfab.com/3d-models/oil-drums-f98003d19cd247f8aa4daad50c28512a).
+- `jacare.glb` *: "Черный кайман | Black caiman", de darwinmuseum.ru
+  (https://sketchfab.com/3d-models/black-caiman-fe345a7b30a7452b976fd1f43262dbea).
+- `tatu.glb` *: "Armadillo", de RISD Nature Lab
+  (https://sketchfab.com/3d-models/armadillo-1d86c64b646048d38e8a74fc18fa7e4d).
+- `arara.glb` *: "Blue and Yellow Macaw (Ara ararauna)", de The Watt Institution
+  (https://sketchfab.com/3d-models/blue-and-yellow-macaw-ara-ararauna-027e6f37b2124bcab6a41635f6b5c699).
+- `tucano.glb` *: ""Jungle" (Day 22 of SculptJanuary2019)", de Artifizzual
+  (https://sketchfab.com/3d-models/jungle-day-22-of-sculptjanuary2019-a313530e34bc4b5ab152df14775e58aa).

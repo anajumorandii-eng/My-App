@@ -8,7 +8,7 @@ import { clone } from 'three/examples/jsm/utils/SkeletonUtils.js';
  * bolas e canos. O roteiro diz em `orgaos` quais precisa, e a cena só abre com
  * eles prontos.
  */
-export type NomeDoOrgao = 'coracao' | 'coracao-aberto' | 'pulmoes' | 'torax' | 'diafragma' | 'alveolos' | 'cerebro' | 'abdome' | 'estomago' | 'rim-aberto' | 'rins' | 'corpusculo' | 'peixe' | 'capivara' | 'galinha' | 'nervos' | 'vertebra' | 'mao' | 'olho' | 'olho-corte' | 'orelha' | 'ouvido' | 'hipofise' | 'tireoide' | 'pancreas' | 'adrenal-corte' | 'utero' | 'caranguejo' | 'corpo' | 'braco' | 'joelho' | 'embriao' | 'figado' | 'vagem' | 'drosofila' | 'drosofila-leve' | 'gata' | 'coelho' | 'ovelha' | 'labrador' | 'ervilha-de-cheiro' | 'girafa' | 'acacia' | 'trilobita' | 'amonite' | 'tentilhao' | 'braco-humano' | 'asa-morcego' | 'nadadeira-baleia' | 'pata-cavalo' | 'mariposa' | 'mariposa-escura' | 'tronco' | 'montanha' | 'arvore' | 'muda' | 'arbusto' | 'samambaia' | 'butia' | 'arvore-seca' | 'cacto' | 'palma' | 'folhas-secas' | 'toco' | 'vaca' | 'garca' | 'aguia' | 'pedra-musgo' | 'capim-seco' | 'chamines' | 'coral' | 'galpao' | 'milho' | 'tremoco' | 'carro' | 'ninfeia' | 'cidade' | 'copepode' | 'atum' | 'ovo' | 'geleira' | 'terra' | 'barris';
+export type NomeDoOrgao = 'coracao' | 'coracao-aberto' | 'pulmoes' | 'torax' | 'diafragma' | 'alveolos' | 'cerebro' | 'abdome' | 'estomago' | 'rim-aberto' | 'rins' | 'corpusculo' | 'peixe' | 'capivara' | 'galinha' | 'nervos' | 'vertebra' | 'mao' | 'olho' | 'olho-corte' | 'orelha' | 'ouvido' | 'hipofise' | 'tireoide' | 'pancreas' | 'adrenal-corte' | 'utero' | 'caranguejo' | 'corpo' | 'braco' | 'joelho' | 'embriao' | 'figado' | 'vagem' | 'drosofila' | 'drosofila-leve' | 'gata' | 'coelho' | 'ovelha' | 'labrador' | 'ervilha-de-cheiro' | 'girafa' | 'acacia' | 'trilobita' | 'amonite' | 'tentilhao' | 'braco-humano' | 'asa-morcego' | 'nadadeira-baleia' | 'pata-cavalo' | 'mariposa' | 'mariposa-escura' | 'tronco' | 'montanha' | 'arvore' | 'muda' | 'arbusto' | 'samambaia' | 'butia' | 'arvore-seca' | 'cacto' | 'palma' | 'folhas-secas' | 'toco' | 'vaca' | 'garca' | 'aguia' | 'pedra-musgo' | 'capim-seco' | 'chamines' | 'coral' | 'galpao' | 'milho' | 'tremoco' | 'carro' | 'ninfeia' | 'cidade' | 'copepode' | 'atum' | 'ovo' | 'geleira' | 'terra' | 'barris' | 'jacare' | 'tatu' | 'arara' | 'tucano';
 /** Título, autoria e endereço no Sketchfab. A licença exige o crédito visível onde o modelo aparece. */
 export const CREDITO_DO_ORGAO: Record<NomeDoOrgao, readonly [string, string, string]> = {
   coracao: ['Realistic Human Heart', 'neshallads', '3f8072336ce94d18b3d0d055a1ece089'],
@@ -30,6 +30,10 @@ export const CREDITO_DO_ORGAO: Record<NomeDoOrgao, readonly [string, string, str
   vertebra: ['Fourth Cervical Vertebra', 'UNCG Imaging Lab', '7c5e902085294a6fa9fda5cc775e0e17'],
   mao: ['Women\'s Hand (Right)', 'Sept', '99d8b27459614a2b96b1f1dcd34d92a2'],
   olho: ['Eyeball - Photorealistic', 'TrentPierce', '5c4565daf20e488fad8e0e4335c5c60a'],
+  tucano: ['"Jungle" (Day 22 of SculptJanuary2019)', 'Artifizzual', 'a313530e34bc4b5ab152df14775e58aa'],
+  arara: ['Blue and Yellow Macaw (Ara ararauna)', 'The Watt Institution', '027e6f37b2124bcab6a41635f6b5c699'],
+  tatu: ['Armadillo', 'RISD Nature Lab', '1d86c64b646048d38e8a74fc18fa7e4d'],
+  jacare: ['Черный кайман | Black caiman', 'darwinmuseum.ru', 'fe345a7b30a7452b976fd1f43262dbea'],
   barris: ['Oil Drums', 'Oliver Triplett', 'f98003d19cd247f8aa4daad50c28512a'],
   terra: ['Earth | Terra - Downloadable model', 'murilo.kleine', '30fd7e9c4e6946ddb6fcae7a97b2b0d4'],
   geleira: ['Svalbard Ausfonna Glacier Wall', 'Sircher', '5e85cea18e0d453d878ce089da4b0a92'],

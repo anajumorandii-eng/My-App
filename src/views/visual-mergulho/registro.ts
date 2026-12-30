@@ -58,6 +58,7 @@ export const MERGULHOS: Record<string, Cena> = {
   'bio-ecologia-poluicao-ar': cena(() => import('./roteiros/poluicaoDoAr').then(m => m.poluicaoDoAr)),
   'bio-ecologia-biomagnificacao': cena(() => import('./roteiros/biomagnificacao').then(m => m.biomagnificacao)),
   'bio-ecologia-aquecimento-global-pops-biorremediacao': cena(() => import('./roteiros/aquecimentoEBiorremediacao').then(m => m.aquecimentoEBiorremediacao)),
+  'summary-biologia-biomas-brasileiros': cena(() => import('./roteiros/biomasBrasileiros').then(m => m.biomasBrasileiros)),
   'summary-biologia-virus': cena(() => import('./roteiros/virus').then(m => m.virusEm3D)),
   'summary-biologia-origem-da-vida-e-as-primeiras-celulas': cena(() => import('./roteiros/origemDaVida').then(m => m.origemDaVida)),
 };
