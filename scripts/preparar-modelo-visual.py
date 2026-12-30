@@ -58,6 +58,8 @@ for m in j.get('materials', []):
     # Pelo e nadadeira são folhas recortadas pela transparência: sem ela viram retalhos opacos.
     if cor: novo['pbrMetallicRoughness']['baseColorTexture'] = imagem(cor['index'], lado, 86, 'RGB' if m.get('alphaMode', 'OPAQUE') == 'OPAQUE' else 'RGBA')
     if m.get('normalTexture'): novo['normalTexture'] = imagem(m['normalTexture']['index'], lado, 90)
+    # A cena só recorta o material que se declara transparente: sem o modo, o canal alfa vai no arquivo e ninguém o lê.
+    if m.get('alphaMode', 'OPAQUE') != 'OPAQUE': novo.update({k: m[k] for k in ('alphaMode', 'alphaCutoff') if k in m})
     materiais.append(novo)
 for m in j['meshes']:
     ps = []

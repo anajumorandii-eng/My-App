@@ -131,5 +131,5 @@ export const respiracao: Mergulho = {
       planos: [{ u: 0, de: [-20, 1.2, 6], para: [0, -1.2, -2.6] }, { u: .3, de: [-12.5, -.6, 4.4], para: [0, -2, -1.2] }, { u: 1, de: [-20.5, .8, 2], para: [0, -1.2, -2.6] }], retrato: .13,
       rotulos: [{ t: 'Bulbo', em: 'bulbo', d: 4, nota: 'Comanda o ritmo sem você pensar, com ajuda da ponte. É por isso que você respira até dormindo.' }, { t: 'Líquido em volta', em: 'liquor', d: 3.6, nota: 'O CO₂ passa do sangue para o líquido cefalorraquidiano e baixa o pH dele. É essa acidez que os sensores leem.' }, { t: 'Córtex', em: 'cortex', d: 6, nota: 'Sem oxigênio, a consciência é a primeira a falhar. Dentro da água, esse desmaio costuma ser fatal.' }] },
   ],
-  fecho: 'O músculo abre o peito e o ar entra. No alvéolo, cada gás segue a própria pressão parcial. A hemoglobina leva o oxigênio, o bicarbonato traz o gás carbônico, e é ele que avisa o bulbo da hora de respirar.',
+  fecho: 'O músculo abre o peito e o ar entra. No alvéolo, cada gás segue a própria pressão parcial. É o gás carbônico que avisa o bulbo da hora de respirar.',
 };
