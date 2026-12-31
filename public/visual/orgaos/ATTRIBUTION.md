@@ -545,3 +545,13 @@ reduzidas (`scripts/reduzir-malha-visual.mjs`).
   (https://sketchfab.com/3d-models/model-53a-flatback-sea-turtle-442372b7f02b4730882d41d959726156).
 - `ovo-inteiro.glb` *: "Egg", de joe_carrot
   (https://sketchfab.com/3d-models/egg-c46d64155bae47d4a0888cdfcf8c27dc).
+- `trilho.glb` *: "Railway track train route Railway parts rail", de ahmagh2e
+  (https://sketchfab.com/3d-models/railway-track-train-route-railway-parts-rail-ff61d3a223af4ee3b1e67bbc9c52dbe9).
+- `bomba-de-ar.glb` *: "Bicycle Floor Pump - Free CC0 3D Model", de Horrd
+  (https://sketchfab.com/3d-models/bicycle-floor-pump-free-cc0-3d-model-951678bb4e4145cc94aafddf867c16be).
+- `panela-pressao.glb`: "Pressure Cooker", de GiyoP
+  (https://sketchfab.com/3d-models/pressure-cooker-b19091a1e1f040e08c8ae3641385bc40).
+- `locomotiva.glb` *: "BR 01 german steam locomotive", de Tom Zimmermann
+  (https://sketchfab.com/3d-models/br-01-german-steam-locomotive-cdf7e415aa75441897c0b5dfb384302f).
+- `geladeira.glb`: "Soviet Fridge "ZIL Moskva"", de seenoise
+  (https://sketchfab.com/3d-models/soviet-fridge-zil-moskva-ea1ea4d5847b4550bc58ef4107df6f94).
