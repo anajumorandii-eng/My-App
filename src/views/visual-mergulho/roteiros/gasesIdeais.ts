@@ -29,7 +29,7 @@ const isocorica: Lugar = v => {
 };
 /** De 27 °C para 54 °C não é o dobro: a conta é em kelvin. */
 const kelvin: Lugar = v => {
-  chao(v, Y - .3, '#5a4433', '#3a2a1e'); const po = poeira(v, 120, '#ffe4c0', .018), H = 2.3, T = [4.4, 5.7, 7.35], k = [300 / 600, 327 / 600, 600 / 600], b = colunas(v, ['#ffb070', '#ff9a5a', '#ff6a3a'], [T[0], Y + .1, 0], H, 1.42, .5, { nomes: ['27 °C', '54 °C', '327 °C'], letra: .26 }), P = placar(v, ['300 K', '327 K', '600 K'], .3, '#ffffff', 4), P2 = placar(v, ['327 K'], .3, '#ffffff', 4), P3 = placar(v, ['600 K'], .3, '#ffffff', 4); v.ponto('a', () => b.topo(0, .42)); v.ponto('b', () => b.topo(1, .42)); v.ponto('c', () => b.topo(2, .42)); return t => { po(t); const u = trecho(((t + 7) % 8) / 8, 0, .22); k.forEach((q, i) => b.poe(i, q * u * .9)); P(0, b.topo(0, .16)); P2(0, b.topo(1, .16)); P3(0, b.topo(2, .16)); };
+  chao(v, Y - .3, '#5a4433', '#3a2a1e'); const po = poeira(v, 120, '#ffe4c0', .018), H = 2.3, T = [4.4, 5.7, 7.35], k = [300 / 600, 327 / 600, 600 / 600], b = colunas(v, ['#ffb070', '#ff9a5a', '#ff6a3a'], [T[0], Y + .1, 0], H, 1.42, .5, { nomes: ['27 °C', '54 °C', '327 °C'], letra: .26 }), P = placar(v, ['300 K', '327 K', '600 K'], .3, '#ffffff', 4), P2 = placar(v, ['327 K'], .3, '#ffffff', 4), P3 = placar(v, ['600 K'], .3, '#ffffff', 4); v.ponto('a', () => b.topo(0, .52)); v.ponto('b', () => b.topo(1, .52)); v.ponto('c', () => b.topo(2, .52)); return t => { po(t); const u = trecho(((t + 7) % 8) / 8, 0, .22); k.forEach((q, i) => b.poe(i, q * u * .9)); P(0, b.topo(0, .3)); P2(0, b.topo(1, .3)); P3(0, b.topo(2, .3)); };
 };
 /** Balão de sonda: a pressão cai mais que a temperatura, e ele incha. */
 const geral: Lugar = v => {
