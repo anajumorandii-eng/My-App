@@ -559,3 +559,23 @@ reduzidas (`scripts/reduzir-malha-visual.mjs`).
   (https://sketchfab.com/3d-models/bandgenerator-f8d3f30804a34f00b73160ff332a86c7).
 - `televisao.glb`: "Old 1980s retro TV with 2k texture", de CGI Tutorials
   (https://sketchfab.com/3d-models/old-1980s-retro-tv-with-2k-texture-6c7d823eaaca40af9ac9be3be116fb99).
+- `eletronica.glb` *: "[CC0] Set of Electronic Components", de Lara Sophie Schütt
+  (https://sketchfab.com/3d-models/cc0-set-of-electronic-components-f4cb777b4ea3490587008e24b61bcf75).
+- `ventilador.glb` *: "Retro Desk Fan - Free CC0 Game Asset", de Stuffin3D.com
+  (https://sketchfab.com/3d-models/retro-desk-fan-free-cc0-game-asset-49d798488d464651ab2299a2897c7d10).
+- `chuveiro.glb` *: "Instant Electric Shower Head", de KABURA KURIA
+  (https://sketchfab.com/3d-models/instant-electric-shower-head-f2f3395216784c21a1723cc1aa0a0c46).
+- `secador.glb` *: "Hair Dryer - Free CC0 3D Model", de Horrd
+  (https://sketchfab.com/3d-models/hair-dryer-free-cc0-3d-model-30bd598491134718ad04e8ad4a18532a).
+- `disjuntor.glb`: "Circuit Breaker", de Serkan ÇINAR
+  (https://sketchfab.com/3d-models/circuit-breaker-3377685fddce4461ac6de1e7cdfa8fb7).
+- `camera.glb`: "Vintage Film Camera, Olympus", de NikaGabruashvili
+  (https://sketchfab.com/3d-models/vintage-film-camera-olympus-50acd326acd349188912ec02e4afe6fa).
+- `desfibrilador.glb`: "Defibrillator- low poly", de yellowbeebee
+  (https://sketchfab.com/3d-models/defibrillator-low-poly-54d46d07faab45778b10304fbc9debc3).
+- `celular.glb`: "Low Poly Mobile Phone", de k.
+  (https://sketchfab.com/3d-models/low-poly-mobile-phone-4ff99cf17b164e7b9790638c5d2ef4ce).
+- `medidor-luz.glb`: "SIEMENS - 西门子单相机械计能表", de MrdT
+  (https://sketchfab.com/3d-models/siemens-5feee0e4598c40e2b5d157a82c1cc267).
+- `regua-tomadas.glb`: "4-Outlet Power Strip With USB-A Charging", de Val
+  (https://sketchfab.com/3d-models/4-outlet-power-strip-with-usb-a-charging-666958643f79488c85b3e8f34cffe1f3).

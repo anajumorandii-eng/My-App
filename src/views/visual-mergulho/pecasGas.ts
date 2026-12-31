@@ -56,8 +56,8 @@ export const liso = (u: number) => { const x = min(1, max(0, u)); return x * x *
 export const trecho = (u: number, a: number, b: number) => liso((u - a) / (b - a));
 
 /** Rede de átomos presa às posições. `T(u)` dá a agitação de cada coluna, com `u` de 0 (esquerda) a 1. */
-export function rede(v: Vivo, [nx, ny, nz]: Trio, r: number, em: Trio) {
-  const n = nx * ny * nz, frio = new THREE.Color(FRIO), quente = new THREE.Color(QUENTE), c = new THREE.Color(), q = new THREE.Object3D(), M = v.muitas(bola(r, 22), { cor: '#ffffff', luz: .16, contorno: .7, borda: '#ffffff', lustro: .9, relevo: 0 }, n, (_, o, cor) => { o.position.set(0, 0, 0); cor.set('#ffffff'); }, { em: [...em] }), F = Array.from({ length: n }, () => [v.entre(0, 6), v.entre(0, 6), v.entre(0, 6)]);
+export function rede(v: Vivo, [nx, ny, nz]: Trio, r: number, em: Trio, cores: readonly [string, string] = [FRIO, QUENTE]) {
+  const n = nx * ny * nz, frio = new THREE.Color(cores[0]), quente = new THREE.Color(cores[1]), c = new THREE.Color(), q = new THREE.Object3D(), M = v.muitas(bola(r, 22), { cor: '#ffffff', luz: .16, contorno: .7, borda: '#ffffff', lustro: .9, relevo: 0 }, n, (_, o, cor) => { o.position.set(0, 0, 0); cor.set('#ffffff'); }, { em: [...em] }), F = Array.from({ length: n }, () => [v.entre(0, 6), v.entre(0, 6), v.entre(0, 6)]);
   return (t: number, d: number, T: (u: number) => number) => { for (let i = 0; i < n; i++) { const x = i % nx, y = Math.floor(i / nx) % ny, z = Math.floor(i / nx / ny), k = min(1, max(0, T(nx > 1 ? x / (nx - 1) : 0))), a = d * (.03 + .16 * k), [f, g, h] = F[i]; q.position.set((x - (nx - 1) / 2) * d + a * sin(t * 11 + f), y * d + a * sin(t * 10 + g), (z - (nz - 1) / 2) * d + a * sin(t * 9 + h)); q.updateMatrix(); M.setMatrixAt(i, q.matrix); M.setColorAt(i, c.copy(frio).lerp(quente, k)); } M.instanceMatrix.needsUpdate = true; if (M.instanceColor) M.instanceColor.needsUpdate = true; };
 }
 
