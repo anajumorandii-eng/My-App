@@ -1,7 +1,7 @@
 import type { Lugar, Mergulho } from '../tipos';
 import { v3 } from '../vivo';
 import { chao, poeira, vista } from '../pecasGenetica';
-import { placar, vetor } from '../pecasMecanica';
+import { deCima, placar, vetor } from '../pecasMecanica';
 import { trecho } from '../pecasGas';
 import { CAMPO, carga, casca, contorno, EQUI, fase, FORCA, NEG, POS, relevo } from '../pecasCarga';
 import * as THREE from 'three';
@@ -21,7 +21,7 @@ const numero: Lugar = v => {
 /** Dois caminhos entre as mesmas curvas: o trabalho só acontece ao mudar de raio. */
 const caminhos: Lugar = v => {
   chao(v, Y - .5, '#5a4433', '#3a2a1e'); const po = poeira(v, 120, '#ffe4c0', .018), Q = v3(4.55, -1.4, 0), g = PI / 180, em = (r: number, a: number) => v3(Q.x + r * cos(a * g), Q.y + r * sin(a * g), 0), arco = (r: number, a: number, b: number) => new THREE.CatmullRomCurve3(Array.from({ length: 40 }, (_, i) => em(r, a + (b - a) * i / 39))); carga(v, 1, .34, [Q.x, Q.y, 0]); [[.8, -75, 100], [2, -32, 50]].forEach(([r, a, b]) => contorno(v, arco(r, a, b), .02, false)); const A = 42, B = -18, um = (u: number) => u < .5 ? em(.8, A + (B - A) * u * 2) : em(.8 + 1.2 * (u * 2 - 1), B), dois = (u: number) => u < .5 ? em(.8 + 1.2 * u * 2, A) : em(2, A + (B - A) * (u * 2 - 1)); [um, dois].forEach((f, i) => v.malha(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(Array.from({ length: 80 }, (_, k) => f(k / 79))), 160, .014, 7), { cor: i ? '#ffb35a' : '#ff8ad0', luz: .8, contorno: .2, relevo: 0 }, { em: [0, 0, .05] })); const c = [carga(v, 1, .13), carga(v, 1, .13)], T = [placar(v, ['0', '30 µJ', '60 µJ', '90 µJ', '120 µJ'], .28, '#ff8ad0', 5), placar(v, ['0', '30 µJ', '60 µJ', '90 µJ', '120 µJ'], .28, '#ffb35a', 5)]; v.ponto('a', () => em(.8, A)); v.ponto('b', () => em(2, B)); v.ponto('q', () => Q.clone().add(v3(-.12, .3, .2)));
-  return t => { po(t); const u = trecho(fase(t, 9, .22), .08, .7); [um, dois].forEach((f, i) => { const p = f(u), r = p.distanceTo(Q); c[i].position.set(p.x, p.y, .12); T[i](Math.round(2 * (100 - 80 / r) / 30), v3(7.45, i ? -.75 : -2.15, .2)); }); };
+  return t => { po(t); const u = trecho(fase(t, 9, .45), .08, .7); [um, dois].forEach((f, i) => { const p = f(u), r = p.distanceTo(Q); c[i].position.set(p.x, p.y, .12); T[i](Math.round(2 * (100 - 80 / r) / 30), v3(7.45, i ? -.75 : -2.15, .2)); }); };
 };
 /** A positiva desce o potencial; a negativa sobe. As duas perdem energia. */
 const paraOnde: Lugar = v => {
@@ -32,7 +32,7 @@ const mesma: Lugar = v => {
   chao(v, Y - .5, '#2f4a3a', '#1c3024'); const po = poeira(v, 120, '#dcffe8', .018), C = v3(5.85, -1.35, 0), R = 1.25; carga(v, 1, .3, [C.x, C.y, 0]); casca(v, R, [C.x, C.y, 0], EQUI, .16); contorno(v, new THREE.CatmullRomCurve3(Array.from({ length: 60 }, (_, i) => v3(C.x + R * cos(i * PI / 30), C.y + R * sin(i * PI / 30), 0)), true), .014); const q = carga(v, 1, .15), F = vetor(v, FORCA, .045), M = vetor(v, EQUI, .045), d = v3(); v.ponto('f', () => C.clone().addScaledVector(d, R + .72)); v.ponto('m', () => q.position.clone().add(v3(-d.y * .7, d.x * .7, .05))); v.ponto('e', () => v3(C.x - R * .8, C.y - R * .6, .1)); return t => { po(t); const a = .5 + .45 * sin((t - 21) * .5); d.set(cos(a), sin(a), 0); q.position.copy(C).addScaledVector(d, R); F(q.position.clone().addScaledVector(d, .17), d.clone().multiplyScalar(.6)); const s = cos((t - 21) * .5) >= 0 ? 1 : -1; M(q.position.clone().add(v3(-d.y * .17, d.x * .17, 0).multiplyScalar(s)), v3(-d.y * .55 * s, d.x * .55 * s, 0)); };
 };
 
-const plano = vista(15, 12, 10.2, [5.5, -1.1, 0]), alto = vista(15, 27, 10.2, [5.5, -1.1, 0]);
+const plano = vista(15, 12, 10.2, [5.5, -1.1, 0]), alto = deCima(36, 9.6);
 export const potencialEletrico: Mergulho = {
   id: 'summary-fisica-energia-potencial-e-potencial-eletrico', materia: 'fisica', nome: 'O relevo invisível',
   atos: [
