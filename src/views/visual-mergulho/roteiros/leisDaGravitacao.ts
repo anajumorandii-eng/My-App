@@ -13,7 +13,7 @@ const { sin, cos, PI, min, floor } = Math, Y = -2.75;
 
 /** A maçã cai porque a Terra a puxa. A Terra é puxada de volta com a mesma força. */
 const maca: Lugar = v => {
-  const C = campo(v, Y, 11), T = v.grupoVazio({ em: [4.9, 0, -.7] }); encosta(criatura(v, 'arvore', 4.4, { pai: T }, { contorno: .2, relevo: .03 }), Y); const M = corpo(v, 'maca', .62), P = vetor(v, PESO, .055), R = vetor(v, PESO, .055); let y = -1; v.ponto('m', () => v3(6.55, y + .1, .3)); v.ponto('t', () => v3(7.35, Y + .25, .5)); return t => { C.passo(t); const s = (t + 1.0) % 4, u = min(1, max0(s - .6) / 1.1); y = -.75 - (Y * -1 - .75) * u * u; M.position.set(6.4, y, .3); P(v3(6.4, y + .02, .62), v3(0, u < 1 ? -.62 : 0, 0)); R(v3(7.35, Y + .06, .5), v3(0, u < 1 ? .62 : 0, 0)); };
+  const C = campo(v, Y, 11), T = v.grupoVazio({ em: [4.9, 0, -.7] }); encosta(criatura(v, 'arvore', 4.4, { pai: T }, { contorno: .2, relevo: .03 }), Y); const M = corpo(v, 'maca', .62), P = vetor(v, PESO, .055), R = vetor(v, PESO, .055); let y = -1; v.ponto('m', () => v3(6.55, y + .1, .3)); v.ponto('t', () => v3(7.35, Y + .25, .5)); return t => { C.passo(t); const s = (t + 0.1) % 4, u = min(1, max0(s - .6) / 1.1); y = -.75 - (Y * -1 - .75) * u * u; M.position.set(6.4, y, .3); P(v3(6.4, y + .02, .62), v3(0, u < 1 ? -.62 : 0, 0)); R(v3(7.35, Y + .06, .5), v3(0, u < 1 ? .62 : 0, 0)); };
 };
 const max0 = (x: number) => Math.max(0, x);
 /** A Lua também cai: sem a força, iria pela reta. */
@@ -24,7 +24,7 @@ const lua: Lugar = v => {
 /** Do chão para longe: 1, 2, 3 e 4 raios da Terra. */
 const inverso: Lugar = v => {
   const po = estrelas(v), O = v3(4.35, -1.45, 0), R = .92, T = astro(v, 'terra', R * 2, [O.x, O.y, 0], {}, .3), A = v.grupoVazio(); criatura(v, 'astronauta', .95, { pai: A, gira: [0, .3, 0] }, { contorno: .6, borda: '#ffffff', lustro: .7 }); const F = vetor(v, PESO, .055), N = [800, 200, 89, 50], P = placar(v, N.map(n => `${n} N`), .32, '#ffffff', 4); v.muitas(bola(.045, 14), { cor: RES, luz: .8, contorno: .3, relevo: 0 }, 4, (i, o) => o.position.set(O.x + R * (i + 1), Y + .15, 0)); letreiros(v, [['r', O.x + R, Y - .1, 0], ['2r', O.x + 2 * R, Y - .1, 0], ['3r', O.x + 3 * R, Y - .1, 0], ['4r', O.x + 4 * R, Y - .1, 0]], .24, RES, {}, 2); let x = O.x + R;
-  v.ponto('a', () => v3(x, O.y - .62, .3)); v.ponto('centro', () => v3(O.x, O.y + R + .02, .1)); return t => { po(t); T.rotation.y = t * .1; const s = (t + 1.2) / 2.6, i = floor(s % 4), e = min(1, (s % 1) * 4), de = (i + 3) % 4; x = O.x + R * (1 + de + (i - de) * e * e * (3 - 2 * e)) + .1; A.position.set(x + .1, O.y, .35); F(v3(x - .1, O.y + .05, .75), v3(-1.15 * N[i] / 800 - .04, 0, 0)); P(i, v3(x + .05, O.y + .78, .3)); };
+  v.ponto('a', () => v3(x, O.y - .62, .3)); v.ponto('centro', () => v3(O.x, O.y + R + .02, .1)); return t => { po(t); T.rotation.y = t * .1; const s = (t + 3.5) / 2.6, i = floor(s % 4), e = min(1, (s % 1) * 4), de = (i + 3) % 4; x = O.x + R * (1 + de + (i - de) * e * e * (3 - 2 * e)) + .1; A.position.set(x + .1, O.y, .35); F(v3(x - .1, O.y + .05, .75), v3(-1.15 * N[i] / 800 - .04, 0, 0)); P(i, v3(x + .05, O.y + .78, .3)); };
 };
 /** A mesma "tinta" espalhada em 1, 4 e 9 ladrilhos. */
 const espalha: Lugar = v => {

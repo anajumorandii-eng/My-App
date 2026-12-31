@@ -543,3 +543,5 @@ reduzidas (`scripts/reduzir-malha-visual.mjs`).
   (https://sketchfab.com/3d-models/cargo-ship-b7c97df584824ca682d26daabf401f87).
 - `tartaruga.glb` *: "Model 53A - Flatback Sea Turtle", de DigitalLife3D
   (https://sketchfab.com/3d-models/model-53a-flatback-sea-turtle-442372b7f02b4730882d41d959726156).
+- `ovo-inteiro.glb` *: "Egg", de joe_carrot
+  (https://sketchfab.com/3d-models/egg-c46d64155bae47d4a0888cdfcf8c27dc).
