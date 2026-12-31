@@ -50,6 +50,14 @@ export const TONS = {
   campo: { alto: '#3a6d8c', baixo: '#1c2b22', clarao: '#eec48a', chave: '#fff0d2', forca: 1.55, borda: '#ffe9c0', vista: 36, veu: '#12242b' },
   /** Dentro da mata: verde fundo com o sol furando a copa. */
   mata: { alto: '#2a5a4a', baixo: '#0b1b14', clarao: '#cdbb6e', chave: '#fff2cc', forca: 1.5, borda: '#e6f2b4', vista: 26, veu: '#0c2019' },
+  /** Estrada ao meio-dia: ar limpo, para se ver o fim da reta. Na Mecânica a névoa curta apagava o carro. */
+  ceu: { alto: '#3f86b8', baixo: '#20384a', clarao: '#b8dcee', chave: '#fff6e2', forca: 1.6, borda: '#e2f4ff', vista: 44, veu: '#0e2738' },
+  /** Fim de tarde: sol baixo atrás das coisas em movimento. */
+  tarde: { alto: '#7a4660', baixo: '#2a1a24', clarao: '#ffae62', chave: '#ffe4c0', forca: 1.55, borda: '#ffd2a0', vista: 42, veu: '#2a1520' },
+  /** Noite clara: céu azul-marinho, com os vetores como a luz mais forte. */
+  noite: { alto: '#1c2f5c', baixo: '#0a1020', clarao: '#4a6fae', chave: '#e4ecff', forca: 1.35, borda: '#b4ccff', vista: 40, veu: '#0c1630' },
+  /** Amanhecer: lilás em cima, rosa no horizonte. */
+  aurora: { alto: '#54568e', baixo: '#1e1c34', clarao: '#f0a8a0', chave: '#fff0e4', forca: 1.5, borda: '#ffd8d0', vista: 42, veu: '#1c1a34' },
 } as const satisfies Record<string, Tom>;
 export type NomeDoTom = keyof typeof TONS;
 

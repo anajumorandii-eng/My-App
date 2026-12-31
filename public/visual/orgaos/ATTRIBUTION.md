@@ -481,3 +481,17 @@ reduzidas (`scripts/reduzir-malha-visual.mjs`).
   (https://sketchfab.com/3d-models/oil-pump-jack-73e9e419df5748ceb1bbbd333c5ce8d1).
 - `girassol.glb` *: "Sunflower", de Polygonal Miniatures
   (https://sketchfab.com/3d-models/sunflower-569a71ccf4d94c1585c9573521fb998f).
+- `metro.glb` *: "Bombardier S Train Carriage - London Underground", de timblewee
+  (https://sketchfab.com/3d-models/bombardier-s-train-carriage-london-underground-09c298622ed74c46bd85d6969396943f).
+- `bicicleta.glb` *: "Racing Bicycle", de Francesco Coldesina
+  (https://sketchfab.com/3d-models/racing-bicycle-223901fe94de4d55b6324e7d7e273469).
+- `aviao.glb` *: "Boeing787", de manilov.ap
+  (https://sketchfab.com/3d-models/boeing787-b6984cf34f894d3d9ca3b696dca1c77a).
+- `lancha.glb` *: "bateau RIVA boat", de Configcars / maxipub
+  (https://sketchfab.com/3d-models/bateau-riva-boat-91f0f11ba42b4000abf788d54d73b9b1).
+- `moto.glb` *: "Yamaha RX-KING", de drcrazzie
+  (https://sketchfab.com/3d-models/yamaha-rx-king-1a03937080774b629aa8f0a4fcd0be9e).
+- `relogio.glb` *: "CC0 - Wall Clock 3", de plaggy
+  (https://sketchfab.com/3d-models/cc0-wall-clock-3-8c95c5e879f24f8294d9c8c25804ab95).
+- `roda-gigante.glb` *: "Carnival Ferris Wheel 🎡", de Glowbox 3D
+  (https://sketchfab.com/3d-models/carnival-ferris-wheel-8126807d282947d496a7090bcef5dd55).
