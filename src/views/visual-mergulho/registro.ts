@@ -185,6 +185,12 @@ export const MERGULHOS: Record<string, Cena> = {
   'summary-fisica-circuitos-de-malha-unica': cena(() => import('./roteiros/malhaUnica').then(m => m.malhaUnica)),
   'summary-fisica-eletrodinamica-as-leis-de-kirchhoff': cena(() => import('./roteiros/kirchhoff').then(m => m.kirchhoff)),
   'summary-fisica-capacitores': cena(() => import('./roteiros/capacitores').then(m => m.capacitores)),
+  'summary-fisica-imas-campo-de-inducao-magnetico-devido-a-imas-e-campo-magnetico-terrestre': cena(() => import('./roteiros/imas').then(m => m.imas)),
+  'summary-fisica-campo-magnetico-devido-a-corrente-em-fio-reto-e-espira-descricao-vetorial-e-aplicacoes': cena(() => import('./roteiros/fioEspira').then(m => m.fioEspira)),
+  'summary-fisica-forca-magnetica-e-analise-de-lancamentos-de-cargas-em-um-campo-magnetico-uniforme': cena(() => import('./roteiros/forcaCargas').then(m => m.forcaCargas)),
+  'summary-fisica-analise-de-forca-magnetica-em-fios-percorridos-por-correntes-continuas': cena(() => import('./roteiros/forcaFios').then(m => m.forcaFios)),
+  'summary-fisica-inducao-eletromagnetica-lei-de-lenz': cena(() => import('./roteiros/lenz').then(m => m.lenz)),
+  'summary-fisica-inducao-eletromagnetica-analise-da-corrente-induzida-em-geradores': cena(() => import('./roteiros/geradoresCA').then(m => m.geradoresCA)),
   'summary-biologia-virus': cena(() => import('./roteiros/virus').then(m => m.virusEm3D)),
   'summary-biologia-origem-da-vida-e-as-primeiras-celulas': cena(() => import('./roteiros/origemDaVida').then(m => m.origemDaVida)),
 };

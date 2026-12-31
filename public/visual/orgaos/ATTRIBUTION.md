@@ -579,3 +579,11 @@ reduzidas (`scripts/reduzir-malha-visual.mjs`).
   (https://sketchfab.com/3d-models/siemens-5feee0e4598c40e2b5d157a82c1cc267).
 - `regua-tomadas.glb`: "4-Outlet Power Strip With USB-A Charging", de Val
   (https://sketchfab.com/3d-models/4-outlet-power-strip-with-usb-a-charging-666958643f79488c85b3e8f34cffe1f3).
+- `bussola.glb` *: "compass", de Gnossiennes
+  (https://sketchfab.com/3d-models/compass-380bd555fe364b03a828d3f5fbf41bfa).
+- `ressonancia.glb`: "MRI", de wazerh36
+  (https://sketchfab.com/3d-models/mri-b53f7180871f4dd8a1a3c2246445db48).
+- `dinamo.glb` *: "bicycle dynamo", de Wieslaw Kruczala
+  (https://sketchfab.com/3d-models/bicycle-dynamo-9ac5e2f90cd147668588006debc10a38).
+- `transformador-rua.glb`: "Electric Transformer", de farooq.smurf
+  (https://sketchfab.com/3d-models/electric-transformer-b70521547a5e4156afa72d49a162ce08).
