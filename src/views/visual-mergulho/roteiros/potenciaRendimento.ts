@@ -11,7 +11,7 @@ const { sin, PI, min } = Math, Y = -2.6;
 /** O mesmo trabalho em metade do tempo é o dobro da potência. */
 const tempo: Lugar = v => {
   const C = campo(v, Y, 9), w = .85, X = [4.45, 6.35], H = 1.55, K = X.map(() => caixote(v, w)), G = X.map(x => { const g = v.grupoVazio({ em: [x, 0, 0] }); criatura(v, 'gancho', .8, { pai: g }, { contorno: .4, borda: '#ffffff' }); return g; }), c = v.fibras(6, CORDA, .02, 8), q = cota(v, RES), B = colunas(v, [TRACAO, TRACAO], [7.75, Y + .1, .1], 1.9, .56, .38), y = [0, 0], P = [placar(v, [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map(n => `${n} s`), .28, '#ffffff', 3), placar(v, [0, 1, 2, 3, 4, 5].map(n => `${n} s`), .28, '#ffffff', 3)]; v.ponto('a', () => v3(X[0] + .2, Y + y[0] + .5, .45)); v.ponto('b', () => v3(X[1] + .2, Y + y[1] + .5, .45)); v.ponto('p', () => B.topo(1));
-  return t => { C.passo(t); const s = min(10, ((t + 3.4) % 6.4) * 2); X.forEach((x, i) => { const u = min(1, s / (i ? 5 : 10)); y[i] = H * u; K[i].position.set(x, Y + y[i], 0); const topo = Y + y[i] + ALTO * w, g = topo + .9; G[i].position.y = g; c.por(i * 3, v3(x - w * .42, topo - .04, 0), v3(x, g - .26, 0), 0); c.por(i * 3 + 1, v3(x + w * .42, topo - .04, 0), v3(x, g - .26, 0), 0); c.por(i * 3 + 2, v3(x, g + .25, 0), v3(x, 4, 0), 0); P[i](Math.floor(min(s, i ? 5 : 10) + .001), v3(x, Y - .02, .8)); }); c.pronto(); q(v3(5.42, Y + .02, 0), v3(5.42, Y + H, 0), v3(1, 0, 0)); B.poe(0, .475); B.poe(1, .95); };
+  return t => { C.passo(t); const s = min(10, ((t + 3.4) % 6.4) * 2); X.forEach((x, i) => { const u = min(1, s / (i ? 5 : 10)); y[i] = H * u; K[i].position.set(x, Y + y[i], 0); const topo = Y + y[i] + ALTO * w, g = topo + .9; G[i].position.y = g; c.por(i * 3, v3(x - w * .42, topo - .04, 0), v3(x, g - .26, 0), 0); c.por(i * 3 + 1, v3(x + w * .42, topo - .04, 0), v3(x, g - .26, 0), 0); c.por(i * 3 + 2, v3(x, g + .25, 0), v3(x, 4, 0), 0); P[i](Math.floor(min(s, i ? 5 : 10) + .001), v3(x, Y + .2, .95)); }); c.pronto(); q(v3(5.42, Y + .02, 0), v3(5.42, Y + H, 0), v3(1, 0, 0)); B.poe(0, .475); B.poe(1, .95); };
 };
 /** Em velocidade constante, o motor paga a resistência metro por metro. */
 const velocidade: Lugar = v => {
@@ -23,7 +23,7 @@ const rendimento: Lugar = v => {
 };
 /** Um watt, um cavalo e um quilowatt, lado a lado. */
 const unidades: Lugar = v => {
-  chao(v, Y - .5, '#5a4433', '#3a2a1e'); const po = poeira(v, 120, '#ffe4c0', .018), H = 2.25, C = colunas(v, ['#ffd24a', '#ff9a6a', '#8ab4ff'], [4.7, Y, 0], H, 1.15, .62, { nomes: ['1 cv', '1 hp', '1 kW'], letra: .28 }), k = [.7355, .7457, 1]; v.ponto('cv', () => C.topo(0)); v.ponto('hp', () => C.topo(1)); v.ponto('kw', () => C.topo(2)); return t => { po(t); const u = min(1, ((t + 3) % 6) / 1.4), e = 1 - (1 - u) ** 3; k.forEach((q, i) => C.poe(i, q * e * .97)); };
+  chao(v, Y - .5, '#5a4433', '#3a2a1e'); const po = poeira(v, 120, '#ffe4c0', .018), H = 2.25, C = colunas(v, ['#ffd24a', '#ff9a6a', '#8ab4ff'], [4.7, Y, 0], H, 1.15, .62, { nomes: ['1 cv', '1 hp', '1 kW'], letra: .28 }), k = [.7355, .7457, 1]; v.ponto('cv', () => C.topo(0)); v.ponto('hp', () => C.topo(1)); v.ponto('kw', () => C.topo(2)); return t => { po(t); const u = min(1, ((t + 4.6) % 6) / 1.4), e = 1 - (1 - u) ** 3; k.forEach((q, i) => C.poe(i, q * e * .97)); };
 };
 /** Duas máquinas em fila: a segunda só recebe o que a primeira entregou. */
 const fila: Lugar = v => {
