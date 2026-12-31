@@ -587,3 +587,17 @@ reduzidas (`scripts/reduzir-malha-visual.mjs`).
   (https://sketchfab.com/3d-models/bicycle-dynamo-9ac5e2f90cd147668588006debc10a38).
 - `transformador-rua.glb`: "Electric Transformer", de farooq.smurf
   (https://sketchfab.com/3d-models/electric-transformer-b70521547a5e4156afa72d49a162ce08).
+- `vela.glb` *: "Candles", de thegraphicsgeek
+  (https://sketchfab.com/3d-models/candles-92bb9f59fd9046b1beb9dca6b21489e2).
+- `transito.glb`: "Blind spot traffic mirror", de guru2fifa
+  (https://sketchfab.com/3d-models/blind-spot-traffic-mirror-6b7baf381f6c45ef8d92411e0467492b).
+- `lupa.glb`: "11th - Mystery // Lupa Antigua", de Ringo Gunther
+  (https://sketchfab.com/3d-models/11th-mystery-lupa-antigua-a4e4732471094091a83da1722e326dbe).
+- `oculos.glb`: "Glasses", de Anthony Yanez
+  (https://sketchfab.com/3d-models/glasses-6167fb73abe94fbda810020123d0dbdc).
+- `microscopio.glb`: "Microscope", de Eugen Vahrushin
+  (https://sketchfab.com/3d-models/microscope-9562226299a045bab13c3d66f8593208).
+- `telescopio.glb`: "Brass refracting telescope on a wooden mounting", de Azura_SQ
+  (https://sketchfab.com/3d-models/brass-refracting-telescope-on-a-wooden-mounting-c7ae07b0e315429b9a3a29af6354cc48).
+- `binoculo.glb`: "Binoculars "Б-8"  USSR 1935г", de Gonya
+  (https://sketchfab.com/3d-models/binoculars-8-ussr-1935-063c8a88876040959c7d99bdf1ece98d).
