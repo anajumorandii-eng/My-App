@@ -146,6 +146,13 @@ export const MERGULHOS: Record<string, Cena> = {
   'summary-fisica-dinamica-do-movimento-circular': cena(() => import('./roteiros/dinamicaCircular').then(m => m.dinamicaCircular)),
   'summary-fisica-analisando-movimentos-contidos-em-um-plano-vertical': cena(() => import('./roteiros/planoVertical').then(m => m.planoVertical)),
   'summary-fisica-estatica': cena(() => import('./roteiros/estatica').then(m => m.estatica)),
+  'summary-fisica-leis-da-gravitacao': cena(() => import('./roteiros/leisDaGravitacao').then(m => m.leisDaGravitacao)),
+  'summary-fisica-orbitas': cena(() => import('./roteiros/orbitas').then(m => m.orbitas)),
+  'summary-fisica-balistica': cena(() => import('./roteiros/balistica').then(m => m.balistica)),
+  'summary-fisica-movimento-harmonico-simples-mhs': cena(() => import('./roteiros/harmonicoSimples').then(m => m.harmonicoSimples)),
+  'summary-fisica-impulso-e-quantidade-de-movimento': cena(() => import('./roteiros/impulso').then(m => m.impulso)),
+  'summary-fisica-sistemas-isolados-e-a-conservacao-da-quantidade-de-movimento': cena(() => import('./roteiros/sistemasIsolados').then(m => m.sistemasIsolados)),
+  'summary-fisica-colisoes': cena(() => import('./roteiros/colisoes').then(m => m.colisoes)),
   'summary-biologia-virus': cena(() => import('./roteiros/virus').then(m => m.virusEm3D)),
   'summary-biologia-origem-da-vida-e-as-primeiras-celulas': cena(() => import('./roteiros/origemDaVida').then(m => m.origemDaVida)),
 };

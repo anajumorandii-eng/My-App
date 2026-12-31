@@ -509,3 +509,21 @@ reduzidas (`scripts/reduzir-malha-visual.mjs`).
   (https://sketchfab.com/3d-models/falcon-9-spacex-394f7cf52d124bbd9db69f24d1ff2f08).
 - `astronauta.glb` *: "Astronaut", de Milos Baskic
   (https://sketchfab.com/3d-models/astronaut-90d40d6f856348b889166ad70998cfd5).
+- `lua.glb` *: "moon", de RenderX
+  (https://sketchfab.com/3d-models/moon-26cc0b7878bb4d919b68e2be399db466).
+- `sol.glb` *: "Sun with 2K Textures", de ayushcodemate
+  (https://sketchfab.com/3d-models/sun-with-2k-textures-bac9e8f95040484bb86f1deb9bd6fe95).
+- `futebol.glb` *: "Soccer Ball", de typhomnt
+  (https://sketchfab.com/3d-models/soccer-ball-46c91864ef384158b0078e20bdbfe3e9).
+- `canhao.glb` *: "18th Century Cannon", de LACooper
+  (https://sketchfab.com/3d-models/18th-century-cannon-8131bac3eb5e444584f9868833b209dd).
+- `estacao.glb` *: "ISS", de uperesito
+  (https://sketchfab.com/3d-models/iss-813f5b296e584c26bf386ca39de6c3d4).
+- `satelite.glb` *: "SATRIA-1 Satellite – Indonesia (3D Model)", de Astroregal
+  (https://sketchfab.com/3d-models/satria-1-satellite-indonesia-3d-model-db633e227294400cbc5a837c015cd989).
+- `bilhar-branca.glb` *: "Billiard Balls", de Anthony Yanez
+  (https://sketchfab.com/3d-models/billiard-balls-523ac862d2154a7e8c96b964fb7cb11f).
+- `bilhar-um.glb` *: "Billiard Balls", de Anthony Yanez
+  (https://sketchfab.com/3d-models/billiard-balls-523ac862d2154a7e8c96b964fb7cb11f).
+- `bilhar-dois.glb` *: "Billiard Balls", de Anthony Yanez
+  (https://sketchfab.com/3d-models/billiard-balls-523ac862d2154a7e8c96b964fb7cb11f).
