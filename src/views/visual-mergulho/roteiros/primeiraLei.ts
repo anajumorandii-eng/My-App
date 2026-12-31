@@ -15,8 +15,8 @@ const gira = (t: number, T: number, f = 0) => (((t / T + f) % 1) + 1) % 1;
 
 /** 500 J entram; 200 J saem empurrando o êmbolo; 300 J ficam na agitação. */
 const contas: Lugar = v => {
-  chao(v, Y - .4, '#4c4038', '#30261f'); const po = poeira(v, 110, '#ffe8c8', .018), X = 4.4, y0 = Y + .1, C = cilindro(v, .72, 1.9, [X, y0, 0], { n: 54, haste: .45 }), f = fogareiro(v, .72, [X, Y - .35, 0], .38), K = colunas(v, [CALOR, TRABALHO, INTERNA], [6.05, Y - .1, .1], 2.1, .82, .5), P = [CALOR, TRABALHO, INTERNA].map((c, i) => placar(v, [['0', '250', '500'], ['0', '100', '200'], ['0', '150', '300']][i], .27, c, 2)); v.ponto('q', () => K.topo(0).add(v3(0, .25, 0))); v.ponto('t', () => K.topo(1).add(v3(0, .25, 0))); v.ponto('u', () => K.topo(2).add(v3(0, .25, 0)));
-  return t => { po(t); const s = gira(t, 10, .6), u = trecho(s, .05, .6) - trecho(s, .9, 1); C.poe(t, .75 + .75 * u, .2 + .6 * u); f(s > .03 && s < .62 ? 1 : 0); [.96, .384, .576].forEach((h, i) => { K.poe(i, h * u); P[i](Math.round(u * 2), v3(6.05 + i * .82, Y - .42, .35)); }); };
+  chao(v, Y - .4, '#4c4038', '#30261f'); const po = poeira(v, 110, '#ffe8c8', .018), X = 4.4, y0 = Y + .1, C = cilindro(v, .72, 1.9, [X, y0, 0], { n: 54, haste: .45 }), f = fogareiro(v, .72, [X, Y - .35, 0], .38), K = colunas(v, [CALOR, TRABALHO, INTERNA], [6.05, Y + .22, .1], 1.95, .82, .5), P = [CALOR, TRABALHO, INTERNA].map((c, i) => placar(v, [['0', '250', '500'], ['0', '100', '200'], ['0', '150', '300']][i], .27, c, 2)); v.ponto('q', () => K.topo(0).add(v3(0, .25, 0))); v.ponto('t', () => K.topo(1).add(v3(0, .25, 0))); v.ponto('u', () => K.topo(2).add(v3(0, .25, 0)));
+  return t => { po(t); const s = gira(t, 10, .6), u = trecho(s, .05, .6) - trecho(s, .9, 1); C.poe(t, .75 + .75 * u, .2 + .6 * u); f(s > .03 && s < .62 ? 1 : 0); [.96, .384, .576].forEach((h, i) => { K.poe(i, h * u); P[i](Math.round(u * 2), v3(6.05 + i * .82, Y - .02, .35)); }); };
 };
 /** O sinal conta para que lado a energia atravessa a fronteira. */
 const sinais: Lugar = v => {
