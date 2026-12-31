@@ -527,3 +527,5 @@ reduzidas (`scripts/reduzir-malha-visual.mjs`).
   (https://sketchfab.com/3d-models/billiard-balls-523ac862d2154a7e8c96b964fb7cb11f).
 - `bilhar-dois.glb` *: "Billiard Balls", de Anthony Yanez
   (https://sketchfab.com/3d-models/billiard-balls-523ac862d2154a7e8c96b964fb7cb11f).
+- `ovo-inteiro.glb` *: "Egg", de joe_carrot
+  (https://sketchfab.com/3d-models/egg-c46d64155bae47d4a0888cdfcf8c27dc).
