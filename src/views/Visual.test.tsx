@@ -7,6 +7,7 @@ import { interactiveSummaries } from '../data/interactiveSummaries';
 import { buildVisualMap } from '../lib/visualStudy';
 import type { RetrievalAttempt, SummaryProgress, SummaryProgressMap } from '../types/summary';
 import Visual from './Visual';
+import { resolveVisualRepresentation } from './visualRepresentation';
 import { findBoard } from './visual-boards/registry';
 import { temLugar } from './visual-immersive/registry';
 
@@ -476,13 +477,15 @@ describe('palco único', () => {
   // A página empilhava esquema plano, modelo 3D, conceitos e mapa. Em Explorar
   // a cena 3D abre sozinha; o esquema ocupa o mesmo lugar quando pedido.
   it('abre a cena 3D primeiro e troca pelo esquema no mesmo lugar', async () => {
-    const { container } = renderBase(<MemoryRouter initialEntries={[rota]}><Visual /></MemoryRouter>);
+    // Capítulo em tela inteira não tem palco: a cena continua atrás do esquema.
+    const comPalco = interactiveSummaries.find((item) => resolveVisualRepresentation(item) === 'board' && !temLugar(item.id))!;
+    const { container } = renderBase(<MemoryRouter initialEntries={['/visual?summary=' + comPalco.id]}><Visual /></MemoryRouter>);
     await waitFor(() => expect(container.querySelector('.vs-palco, .crivo-immersion')).toBeInTheDocument());
     expect(screen.getByRole('button', { name: 'Cena 3D' })).toHaveAttribute('aria-pressed', 'true');
     expect(screen.queryByTestId('visual-study-board')).not.toBeInTheDocument();
     expect(container.querySelector('.vs-mapa-recolhido')).not.toHaveAttribute('open');
     fireEvent.click(screen.getByRole('button', { name: 'Esquema' }));
-    expect(screen.getByTestId('visual-study-board')).toBeInTheDocument();
+    expect(await screen.findByTestId('visual-study-board')).toBeInTheDocument();
     expect(container.querySelector('.vs-palco, .crivo-immersion')).not.toBeInTheDocument();
   });
 
@@ -525,7 +528,8 @@ describe('navegação entre capítulos no topo do Visual', () => {
 
     await user.click(proximo);
     await waitFor(() => expect(container.querySelector('.vs-topic-identity strong')).toHaveTextContent(fisica[1].title));
-    expect(screen.getByRole('tab', { name: 'Explorar' })).toHaveAttribute('aria-selected', 'true');
+    // O título troca antes de o efeito que limpa a mesa rodar.
+    await waitFor(() => expect(screen.getByRole('tab', { name: 'Explorar' })).toHaveAttribute('aria-selected', 'true'));
     expect(within(nav).getByText(`2 / ${fisica.length}`)).toBeInTheDocument();
     expect(within(nav).getByRole('button', { name: /^Anterior/ })).toBeEnabled();
     expect(within(nav).getByRole('button', { name: /^Anterior/ })).toHaveAccessibleName(`Anterior: ${fisica[0].title}`);
