@@ -169,6 +169,13 @@ export const MERGULHOS: Record<string, Cena> = {
   'summary-fisica-primeira-lei-da-termodinamica': cena(() => import('./roteiros/primeiraLei').then(m => m.primeiraLei)),
   'summary-fisica-primeira-lei-da-termodinamica-aplicada-a-algumas-transformacoes-particulares': cena(() => import('./roteiros/primeiraLeiAplicada').then(m => m.primeiraLeiAplicada)),
   'summary-fisica-maquinas-termicas-e-ciclo-de-carnot': cena(() => import('./roteiros/maquinasTermicas').then(m => m.maquinasTermicas)),
+  'summary-fisica-eletrostatica-processos-de-eletrizacao-e-aplicacoes': cena(() => import('./roteiros/eletrizacao').then(m => m.eletrizacao)),
+  'summary-fisica-forca-eletrica-lei-de-coulomb': cena(() => import('./roteiros/coulomb').then(m => m.coulomb)),
+  'summary-fisica-campo-eletrico': cena(() => import('./roteiros/campoEletrico').then(m => m.campoEletrico)),
+  'summary-fisica-energia-potencial-e-potencial-eletrico': cena(() => import('./roteiros/potencialEletrico').then(m => m.potencialEletrico)),
+  'summary-fisica-mapeamento-do-campo-eletrico-linhas-de-forca-e-superficies-equipotenciais': cena(() => import('./roteiros/linhasDeForca').then(m => m.linhasDeForca)),
+  'summary-fisica-campo-eletrico-uniforme-abordagem-escalar-e-abordagem-vetorial': cena(() => import('./roteiros/campoUniforme').then(m => m.campoUniforme)),
+  'summary-fisica-dinamica-das-cargas-eletricas': cena(() => import('./roteiros/dinamicaCargas').then(m => m.dinamicaCargas)),
   'summary-biologia-virus': cena(() => import('./roteiros/virus').then(m => m.virusEm3D)),
   'summary-biologia-origem-da-vida-e-as-primeiras-celulas': cena(() => import('./roteiros/origemDaVida').then(m => m.origemDaVida)),
 };

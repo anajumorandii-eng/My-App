@@ -555,3 +555,7 @@ reduzidas (`scripts/reduzir-malha-visual.mjs`).
   (https://sketchfab.com/3d-models/br-01-german-steam-locomotive-cdf7e415aa75441897c0b5dfb384302f).
 - `geladeira.glb`: "Soviet Fridge "ZIL Moskva"", de seenoise
   (https://sketchfab.com/3d-models/soviet-fridge-zil-moskva-ea1ea4d5847b4550bc58ef4107df6f94).
+- `van-de-graaff.glb`: "Bandgenerator", de Malte
+  (https://sketchfab.com/3d-models/bandgenerator-f8d3f30804a34f00b73160ff332a86c7).
+- `televisao.glb`: "Old 1980s retro TV with 2k texture", de CGI Tutorials
+  (https://sketchfab.com/3d-models/old-1980s-retro-tv-with-2k-texture-6c7d823eaaca40af9ac9be3be116fb99).
