@@ -495,3 +495,17 @@ reduzidas (`scripts/reduzir-malha-visual.mjs`).
   (https://sketchfab.com/3d-models/cc0-wall-clock-3-8c95c5e879f24f8294d9c8c25804ab95).
 - `roda-gigante.glb` *: "Carnival Ferris Wheel 🎡", de Glowbox 3D
   (https://sketchfab.com/3d-models/carnival-ferris-wheel-8126807d282947d496a7090bcef5dd55).
+- `caixa.glb` *: "Wooden Crate", de Erroratten
+  (https://sketchfab.com/3d-models/wooden-crate-e12fde1101b84b6da40056336a7b309d).
+- `martelo.glb` *: "Hammer Game Ready", de re1monsen
+  (https://sketchfab.com/3d-models/hammer-game-ready-eb371236ff14403dabb065506ac124eb).
+- `carrinho.glb` *: "Wheelbarrow", de Alex
+  (https://sketchfab.com/3d-models/wheelbarrow-c0dcebcb0d4b47bd98df534334f4caf6).
+- `gancho.glb` *: "Crane Hook", de Robert Voy
+  (https://sketchfab.com/3d-models/crane-hook-c23de791ddab490e86c0a27cc2ef79a9).
+- `grua.glb` *: "Liebherr tower crane", de Cem Alagozlu
+  (https://sketchfab.com/3d-models/liebherr-tower-crane-0f8befc223734608a5d54aad4904951f).
+- `foguete.glb` *: "Falcon 9 - SpaceX", de Stanley Creative
+  (https://sketchfab.com/3d-models/falcon-9-spacex-394f7cf52d124bbd9db69f24d1ff2f08).
+- `astronauta.glb` *: "Astronaut", de Milos Baskic
+  (https://sketchfab.com/3d-models/astronaut-90d40d6f856348b889166ad70998cfd5).
