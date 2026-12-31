@@ -527,3 +527,19 @@ reduzidas (`scripts/reduzir-malha-visual.mjs`).
   (https://sketchfab.com/3d-models/billiard-balls-523ac862d2154a7e8c96b964fb7cb11f).
 - `bilhar-dois.glb` *: "Billiard Balls", de Anthony Yanez
   (https://sketchfab.com/3d-models/billiard-balls-523ac862d2154a7e8c96b964fb7cb11f).
+- `motor.glb` *: "Electric Motor", de Scarecrow_original
+  (https://sketchfab.com/3d-models/electric-motor-66b2ea9eb6e5468d91d814395036a537).
+- `gerador.glb` *: "elwha dame", de Mark.Kent
+  (https://sketchfab.com/3d-models/elwha-dame-5870b082959f425492688032f07992b8).
+- `torre-usina.glb` *: "Nuclear Power Prop Pack", de thomass3278
+  (https://sketchfab.com/3d-models/nuclear-power-prop-pack-f231a3f2040a4ce1b6f426628550ddbc).
+- `eolica.glb` *: "Animated Wind Turbine", de Glowbox 3D
+  (https://sketchfab.com/3d-models/animated-wind-turbine-e0678e6615a74ed29c1376a591262159).
+- `combustivel-nuclear.glb` *: "Nuclear Power Prop Pack", de thomass3278
+  (https://sketchfab.com/3d-models/nuclear-power-prop-pack-f231a3f2040a4ce1b6f426628550ddbc).
+- `painel.glb` *: "Solar Panel", de Harri Snellman
+  (https://sketchfab.com/3d-models/solar-panel-83483a66f8974d7e8f2e7bbde518d606).
+- `navio.glb` *: "Cargo ship", de hungry_drifter
+  (https://sketchfab.com/3d-models/cargo-ship-b7c97df584824ca682d26daabf401f87).
+- `tartaruga.glb` *: "Model 53A - Flatback Sea Turtle", de DigitalLife3D
+  (https://sketchfab.com/3d-models/model-53a-flatback-sea-turtle-442372b7f02b4730882d41d959726156).
