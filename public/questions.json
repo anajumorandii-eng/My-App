@@ -419918,5 +419918,2126 @@
       "questionNumber": 20
     },
     "explanation": "Gabarito oficial: D · UFJF 2022 · Dia 2 · questão 20.\n\nConceito e pré-requisitos\nA Operação Condor, a partir de 1975, foi a aliança das ditaduras do Cone Sul para perseguir opositores em qualquer um dos países, com apoio dos Estados Unidos.\n\nResolução por etapas\n1. Identificar dados: Na charge, uma ave de rapina tem o nome dos países nas asas e na cabeça, e a sigla CIA no pescoço. Nas garras, leva uma pessoa torturada.\n2. Escolher a estratégia: A ave que voa sobre todos mostra que a perseguição cruzava fronteiras.\n3. Aplicar o conceito: A base era a doutrina de segurança nacional, que tratava o opositor como inimigo interno. É o que diz D.\n4. Justificar: A: as ditaduras não defendiam a redemocratização. B e C: não se tratava de comércio nem de Mercosul. E: a violência aumentou.\n5. Conferir: Alternativa D.\n\nPadrão de cobrança e pegadinha\nVer “flexibilizou as fronteiras” como algo positivo. Aqui, quem cruzava livremente eram os agentes da repressão.\n\nRevisão ativa — responda sem consultar\n1. Que países participaram da operação?\n2. O que era a Escola das Américas?\n\nTransferência — Exercício autoral: por que fugir para o país vizinho não protegia um exilado político nos anos 1970?\nCritérios de resposta:\n• As polícias trocavam informações.\n• Agentes podiam sequestrar e matar fora do próprio país."
+  },
+  {
+    "id": "ufjf_2021_d1_q01",
+    "topicId": "por_texto",
+    "subject": "Português",
+    "chapter": "Intertextualidade e Interdiscursividade",
+    "prompt": "Texto I (trechos)\nO \"Tribunal da Internet\" e os efeitos da cultura do cancelamento\nThays Bertoncini da Silva e Erica Marie Viterito Honda\n\nDe acordo com o dicionário australiano Macquarie, a \"cultura do cancelamento\" foi eleita o termo do ano de 2019, e não é para menos. Mesmo não tendo um marco exato de origem, a cultura do cancelamento aparentemente teve início a partir da mobilização de vítimas de assédio e abuso sexual (Movimento #MeToo), que ganhou maior visibilidade em 2017 por força das denúncias realizadas em Hollywood. [...]\n\nOcorre que, especificamente com relação à cultura do cancelamento, e ao contrário do Direito em que há um devido processo legal para justificar uma punição ou não, o \"Tribunal da Internet\" não costuma oportunizar sequer o exercício do contraditório. Na maioria das vezes, aliás, a cultura do cancelamento costuma ter efeitos imediatos, de modo que a onda de boicote tem início tão logo o erro ou conduta tidos como reprováveis são notados e expostos. Tal imediatismo, porém, traz à tona certa intolerância e muita polarização, demonstrando assim que a sanção antecede a defesa. Dessa forma, o ambiente virtual torna-se hostil, seletivo e, por vezes, injusto. [...]\n\nNesse contexto, observa-se que o \"Tribunal da Internet\" não realiza seus julgamentos com igualdade ou proporcionalidade. Primeiro, porque deixa-se de discutir ideias e passa-se a discutir pessoas ou empresas. Segundo, porque poucos preferem ouvir, entender e formar uma opinião antes de atacar. [...]\n(Migalhas, julho de 2020)\n\nUma das estratégias argumentativas mais utilizadas é a citação de autoridade. É o que as autoras fazem no trecho:",
+    "options": [
+      {
+        "id": "a",
+        "text": "De acordo com o dicionário australiano Macquarie, a \"cultura do cancelamento\" foi eleita o termo do ano de 2019, e não é para menos."
+      },
+      {
+        "id": "b",
+        "text": "(...) a cultura do cancelamento aparentemente teve início a partir da mobilização de vítimas de assédio e abuso sexual (Movimento #MeToo)."
+      },
+      {
+        "id": "c",
+        "text": "Um dos exemplos recentes da cultura do cancelamento nas redes sociais ocorreu com uma digital influencer do mundo fitness que, (...), reuniu alguns amigos (...)."
+      },
+      {
+        "id": "d",
+        "text": "Numa breve analogia, comparar o Direito com o \"Tribunal da Internet\" seria como se, (...) o recurso do \"cancelado\" fosse provido para afastar a condenação."
+      },
+      {
+        "id": "e",
+        "text": "Nas palavras do atual Ministro Alexandre de Moraes: a liberdade de expressão constitui um dos fundamentos essenciais de uma sociedade democrática (...)."
+      }
+    ],
+    "correctOptionId": "e",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 3,
+        "url": "/question-media/oficiais/ufjf-2021-d1/p03.webp"
+      },
+      {
+        "page": 4,
+        "url": "/question-media/oficiais/ufjf-2021-d1/p04.webp"
+      },
+      {
+        "page": 5,
+        "url": "/question-media/oficiais/ufjf-2021-d1/p05.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2021_modulo3_dia_1.pdf",
+      "page": 3,
+      "questionNumber": 1
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2021,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2021/02/PROVA-PISM-2021-DIA_1-M%C3%93DULO_III-SA%C3%9ADE.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2021/03/GABARITO-PISM-2021-OBJETIVA-PISM-III-Dia-1_Retificado.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 1
+    },
+    "explanation": "Gabarito oficial: E · UFJF 2021 · Dia 1 · questão 1.\n\nConceito e pré-requisitos\nCitar uma autoridade é trazer a fala de alguém reconhecido na área para dar peso ao argumento.\n\nResolução por etapas\n1. Identificar dados: O texto discute liberdade de expressão, que é assunto do Direito.\n2. Escolher a estratégia: E cita, palavra por palavra, um ministro do Supremo e autor de livro sobre direitos humanos. É a autoridade certa no assunto certo.\n3. Aplicar o conceito: A usa um dicionário, mas para contar a fama e a data do termo. Não há um especialista defendendo a ideia.\n4. Justificar: B narra a origem do fenômeno. C dá um exemplo. D faz uma comparação.\n5. Conferir: Alternativa E.\n\nPadrão de cobrança e pegadinha\nMarcar A porque o trecho começa com “De acordo com”. Essa expressão mostra a fonte de uma informação. O argumento de autoridade pede a opinião de um especialista reconhecido.\n\nRevisão ativa — responda sem consultar\n1. Que palavras de E mostram que há uma fala alheia?\n2. Que tipo de argumento aparece em C?\n\nTransferência — Exercício autoral: escreva uma frase que use um médico como autoridade para defender a vacinação.\nCritérios de resposta:\n• Nome ou cargo que mostre por que a pessoa entende do tema.\n• A fala dela precisa sustentar a sua tese."
+  },
+  {
+    "id": "ufjf_2021_d1_q02",
+    "topicId": "por_texto",
+    "subject": "Português",
+    "chapter": "Figuras de Linguagem",
+    "prompt": "Texto I (trechos)\nO \"Tribunal da Internet\" e os efeitos da cultura do cancelamento\nThays Bertoncini da Silva e Erica Marie Viterito Honda\n\nDe acordo com o dicionário australiano Macquarie, a \"cultura do cancelamento\" foi eleita o termo do ano de 2019, e não é para menos. Mesmo não tendo um marco exato de origem, a cultura do cancelamento aparentemente teve início a partir da mobilização de vítimas de assédio e abuso sexual (Movimento #MeToo), que ganhou maior visibilidade em 2017 por força das denúncias realizadas em Hollywood. [...]\n\nOcorre que, especificamente com relação à cultura do cancelamento, e ao contrário do Direito em que há um devido processo legal para justificar uma punição ou não, o \"Tribunal da Internet\" não costuma oportunizar sequer o exercício do contraditório. Na maioria das vezes, aliás, a cultura do cancelamento costuma ter efeitos imediatos, de modo que a onda de boicote tem início tão logo o erro ou conduta tidos como reprováveis são notados e expostos. Tal imediatismo, porém, traz à tona certa intolerância e muita polarização, demonstrando assim que a sanção antecede a defesa. Dessa forma, o ambiente virtual torna-se hostil, seletivo e, por vezes, injusto. [...]\n\nNesse contexto, observa-se que o \"Tribunal da Internet\" não realiza seus julgamentos com igualdade ou proporcionalidade. Primeiro, porque deixa-se de discutir ideias e passa-se a discutir pessoas ou empresas. Segundo, porque poucos preferem ouvir, entender e formar uma opinião antes de atacar. [...]\n(Migalhas, julho de 2020)\n\nA construção metafórica “Tribunal da Internet” é autorizada devido",
+    "options": [
+      {
+        "id": "a",
+        "text": "à busca por status da maioria dos usuários das redes sociais."
+      },
+      {
+        "id": "b",
+        "text": "à conduta de usuários de redes de julgar comportamentos alheios."
+      },
+      {
+        "id": "c",
+        "text": "à ilegalidade dos comportamentos dos usuários das redes sociais."
+      },
+      {
+        "id": "d",
+        "text": "ao caráter imparcial dos julgamentos de usuários de redes sociais."
+      },
+      {
+        "id": "e",
+        "text": "ao caráter justo e fundamentado das interações em redes sociais."
+      }
+    ],
+    "correctOptionId": "b",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 3,
+        "url": "/question-media/oficiais/ufjf-2021-d1/p03.webp"
+      },
+      {
+        "page": 4,
+        "url": "/question-media/oficiais/ufjf-2021-d1/p04.webp"
+      },
+      {
+        "page": 5,
+        "url": "/question-media/oficiais/ufjf-2021-d1/p05.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2021_modulo3_dia_1.pdf",
+      "page": 3,
+      "questionNumber": 2
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2021,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2021/02/PROVA-PISM-2021-DIA_1-M%C3%93DULO_III-SA%C3%9ADE.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2021/03/GABARITO-PISM-2021-OBJETIVA-PISM-III-Dia-1_Retificado.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 2
+    },
+    "explanation": "Gabarito oficial: B · UFJF 2021 · Dia 1 · questão 2.\n\nConceito e pré-requisitos\nA metáfora aproxima duas coisas por um traço em comum. Aqui, o traço é o ato de julgar.\n\nResolução por etapas\n1. Identificar dados: O que se faz em um tribunal: alguém é julgado e recebe uma pena.\n2. Escolher a estratégia: O que se faz nas redes, segundo o texto: usuários julgam a conduta dos outros e aplicam o boicote.\n3. Aplicar o conceito: O ponto em comum é julgar o comportamento alheio. B responde.\n4. Justificar: A fala de status e C de ilegalidade, que não explicam a imagem. D e E dizem o contrário do texto, que chama esses julgamentos de desiguais e injustos.\n5. Conferir: Alternativa B.\n\nPadrão de cobrança e pegadinha\nEscolher D ou E por lembrar que um tribunal de verdade deve ser imparcial e fundamentado. As autoras usam a imagem como crítica: nas redes há julgamento sem direito de defesa.\n\nRevisão ativa — responda sem consultar\n1. Que etapa do processo legal falta ao “Tribunal da Internet”?\n2. Por que o título usa aspas?\n\nTransferência — Exercício autoral: explique a metáfora “a memória é um arquivo”. Qual é o traço comum e onde a comparação falha?\nCritérios de resposta:\n• Traço comum: guardar e buscar informações.\n• Falha: a memória muda o que guarda, e o arquivo não."
+  },
+  {
+    "id": "ufjf_2021_d1_q03",
+    "topicId": "por_norma_culta",
+    "subject": "Português",
+    "chapter": "Advérbio e Locuções Adverbiais: Circunstanciadores",
+    "prompt": "Releia o seguinte trecho do texto 1: \"Mesmo não tendo um marco exato de origem, a cultura do cancelamento aparentemente teve início a partir da mobilização de vítimas de assédio e abuso sexual (Movimento #MeToo), que ganhou maior visibilidade em 2017 por força das denúncias realizadas em Hollywood.\" Considerando o termo “aparentemente”, no contexto do trecho destacado acima, é correto afirmar que esse advérbio expressa o posicionamento das autoras do texto, indicando",
+    "options": [
+      {
+        "id": "a",
+        "text": "a desvalorização do início da mobilização à cultura do cancelamento."
+      },
+      {
+        "id": "b",
+        "text": "a discordância quanto à origem do fenômeno da cultura do cancelamento."
+      },
+      {
+        "id": "c",
+        "text": "a dúvida quanto ao movimento que deu origem à cultura do cancelamento."
+      },
+      {
+        "id": "d",
+        "text": "a restrição à origem da cultura do cancelamento, iniciada em 2017."
+      },
+      {
+        "id": "e",
+        "text": "a sinceridade quanto à origem do fenômeno da cultura do cancelamento."
+      }
+    ],
+    "correctOptionId": "c",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 3,
+        "url": "/question-media/oficiais/ufjf-2021-d1/p03.webp"
+      },
+      {
+        "page": 5,
+        "url": "/question-media/oficiais/ufjf-2021-d1/p05.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2021_modulo3_dia_1.pdf",
+      "page": 3,
+      "questionNumber": 3
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2021,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2021/02/PROVA-PISM-2021-DIA_1-M%C3%93DULO_III-SA%C3%9ADE.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2021/03/GABARITO-PISM-2021-OBJETIVA-PISM-III-Dia-1_Retificado.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 3
+    },
+    "explanation": "Gabarito oficial: C · UFJF 2021 · Dia 1 · questão 3.\n\nConceito e pré-requisitos\nAlguns advérbios não dizem como a ação aconteceu. Eles mostram o quanto quem escreve tem certeza do que diz.\n\nResolução por etapas\n1. Identificar dados: Troque a palavra: “parece que teve início”. O sentido é de algo provável, não confirmado.\n2. Escolher a estratégia: A frase anterior confirma: não há “um marco exato de origem”.\n3. Aplicar o conceito: As autoras têm dúvida sobre qual movimento deu origem à cultura do cancelamento. É o que diz C.\n4. Justificar: A: não há desvalorização. B: discordar seria negar a origem, e elas apenas não têm certeza. D: 2017 é o ano de maior visibilidade, e não do início. E: o advérbio marca incerteza, e não sinceridade.\n5. Conferir: Alternativa C.\n\nPadrão de cobrança e pegadinha\nConfundir dúvida com discordância. Quem discorda apresenta outra versão. Quem usa “aparentemente” aceita a versão, com reserva.\n\nRevisão ativa — responda sem consultar\n1. Que outros advérbios mostram dúvida?\n2. Como ficaria a frase com “certamente”?\n\nTransferência — Exercício autoral: reescreva “O réu aparentemente saiu às dez” de modo que o autor tenha certeza, e diga o que mudou.\nCritérios de resposta:\n• “O réu saiu comprovadamente às dez.”\n• O fato é o mesmo; muda o compromisso de quem afirma."
+  },
+  {
+    "id": "ufjf_2021_d1_q04",
+    "topicId": "por_texto",
+    "subject": "Português",
+    "chapter": "Gêneros Textuais",
+    "prompt": "Texto II (trechos)\nUma carta sobre justiça e debate aberto\n7 de julho de 2020\n\nNossas instituições culturais enfrentam um momento de julgamento. Protestos poderosos por justiça racial e social estão levando a reivindicações há muito tempo esperadas por reforma da polícia, ao lado de chamados mais amplos por igualdade e inclusão maiores em toda a nossa sociedade, especialmente no ensino superior, no jornalismo, na filantropia e nas artes. Porém, essa necessária prestação de contas também intensificou um novo conjunto de atitudes morais e engajamentos políticos que tendem a enfraquecer nossas normas de debate aberto e tolerância de diferenças, em favor da conformidade ideológica. Aplaudimos o primeiro acontecimento, mas levantamos nossas vozes contra o segundo. As forças do iliberalismo vêm ganhando espaço em todo o mundo e contam com um aliado poderoso em Donald Trump, que representa uma ameaça real à democracia. Contudo, não se deve permitir que a resistência endureça, tornando-se um tipo próprio de dogma ou coerção – algo que demagogos de direita já vêm explorando. A inclusão democrática que buscamos só pode ser alcançada se nos manifestarmos contra o clima de intolerância que se instalou por todos os lados. [...]\n\nO melhor modo de derrotar más ideias é pela exposição das ideias, a discussão e a persuasão, não por tentativas de silenciá-las ou simplesmente desejar que não existissem. [...]\n\n[A carta é assinada por mais de cem escritores, professores, jornalistas e artistas, entre eles Margaret Atwood, Noam Chomsky, J.K. Rowling e Salman Rushdie.]\n(Folha de S.Paulo, julho de 2020)\n\nCom base na leitura do texto 2, podemos afirmar que:",
+    "options": [
+      {
+        "id": "a",
+        "text": "trata-se de uma carta aberta, endereçada ao poder público, com o objetivo de prestar contas à sociedade democrática e pôr fim à intolerância."
+      },
+      {
+        "id": "b",
+        "text": "trata-se de uma carta aberta, endereçada às instituições culturais que defendem os mesmos valores do presidente norte-americano."
+      },
+      {
+        "id": "c",
+        "text": "trata-se de uma carta assinada coletivamente com o objetivo de reivindicar engajamento político em favor do enfraquecimento das normas de debate aberto."
+      },
+      {
+        "id": "d",
+        "text": "trata-se de uma carta coletiva, endereçada aos leitores em geral, com o objetivo de argumentar contra a intolerância e buscar a inclusão democrática."
+      },
+      {
+        "id": "e",
+        "text": "trata-se de uma carta com vários signatários que têm como objetivo argumentar contrariamente aos protestos atuais por justiça racial e social."
+      }
+    ],
+    "correctOptionId": "d",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 6,
+        "url": "/question-media/oficiais/ufjf-2021-d1/p06.webp"
+      },
+      {
+        "page": 7,
+        "url": "/question-media/oficiais/ufjf-2021-d1/p07.webp"
+      },
+      {
+        "page": 8,
+        "url": "/question-media/oficiais/ufjf-2021-d1/p08.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2021_modulo3_dia_1.pdf",
+      "page": 6,
+      "questionNumber": 4
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2021,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2021/02/PROVA-PISM-2021-DIA_1-M%C3%93DULO_III-SA%C3%9ADE.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2021/03/GABARITO-PISM-2021-OBJETIVA-PISM-III-Dia-1_Retificado.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 4
+    },
+    "explanation": "Gabarito oficial: D · UFJF 2021 · Dia 1 · questão 4.\n\nConceito e pré-requisitos\nA carta aberta tem forma de carta, mas é publicada. Ela busca convencer o público sobre um problema coletivo.\n\nResolução por etapas\n1. Identificar dados: Quem escreve: dezenas de pessoas assinam juntas. É uma carta coletiva.\n2. Escolher a estratégia: Para quem: não há um destinatário com nome. Ela fala aos leitores em geral.\n3. Aplicar o conceito: Para quê: “A inclusão democrática que buscamos só pode ser alcançada se nos manifestarmos contra o clima de intolerância”. É o que diz D.\n4. Justificar: A: não se dirige ao poder público. B: critica Trump, e não o apoia. C: defende o debate aberto, em vez de querer enfraquecê-lo. E: aplaude os protestos por justiça racial.\n5. Conferir: Alternativa D.\n\nPadrão de cobrança e pegadinha\nMarcar E porque a carta critica parte dos movimentos atuais. Ela separa as duas coisas: “Aplaudimos o primeiro acontecimento, mas levantamos nossas vozes contra o segundo”.\n\nRevisão ativa — responda sem consultar\n1. O que é o “primeiro acontecimento”? E o segundo?\n2. Que diferença há entre carta aberta e carta pessoal?\n\nTransferência — Exercício autoral: escreva a primeira frase de uma carta aberta contra o fechamento de uma biblioteca do bairro.\nCritérios de resposta:\n• Diz quem assina e a quem se dirige.\n• Apresenta o problema já com uma posição."
+  },
+  {
+    "id": "ufjf_2021_d1_q05",
+    "topicId": "por_texto",
+    "subject": "Português",
+    "chapter": "Os Dois Níveis da Leitura",
+    "prompt": "Texto II (trechos)\nUma carta sobre justiça e debate aberto\n7 de julho de 2020\n\nNossas instituições culturais enfrentam um momento de julgamento. Protestos poderosos por justiça racial e social estão levando a reivindicações há muito tempo esperadas por reforma da polícia, ao lado de chamados mais amplos por igualdade e inclusão maiores em toda a nossa sociedade, especialmente no ensino superior, no jornalismo, na filantropia e nas artes. Porém, essa necessária prestação de contas também intensificou um novo conjunto de atitudes morais e engajamentos políticos que tendem a enfraquecer nossas normas de debate aberto e tolerância de diferenças, em favor da conformidade ideológica. Aplaudimos o primeiro acontecimento, mas levantamos nossas vozes contra o segundo. As forças do iliberalismo vêm ganhando espaço em todo o mundo e contam com um aliado poderoso em Donald Trump, que representa uma ameaça real à democracia. Contudo, não se deve permitir que a resistência endureça, tornando-se um tipo próprio de dogma ou coerção – algo que demagogos de direita já vêm explorando. A inclusão democrática que buscamos só pode ser alcançada se nos manifestarmos contra o clima de intolerância que se instalou por todos os lados. [...]\n\nO melhor modo de derrotar más ideias é pela exposição das ideias, a discussão e a persuasão, não por tentativas de silenciá-las ou simplesmente desejar que não existissem. [...]\n\n[A carta é assinada por mais de cem escritores, professores, jornalistas e artistas, entre eles Margaret Atwood, Noam Chomsky, J.K. Rowling e Salman Rushdie.]\n(Folha de S.Paulo, julho de 2020)\n\nO primeiro parágrafo do texto 2 traça um quadro do \"momento de julgamento\" enfrentado pelas instituições culturais. Para descrever esse cenário, utilizou-se como estratégia:",
+    "options": [
+      {
+        "id": "a",
+        "text": "a confrontação de tendências contemporâneas, em que a primeira se traduz por protestos pela justiça racial; e a segunda, pelo chamado por igualdade e inclusão."
+      },
+      {
+        "id": "b",
+        "text": "a comparação de visões de mundo opostas, em que a primeira diz respeito a reformas na polícia; e a segunda, no ensino superior, no jornalismo, na filantropia e nas artes."
+      },
+      {
+        "id": "c",
+        "text": "a alusão a tendências contemporâneas, em que a primeira se apoia no direito à igualdade e à inclusão; e a segunda, em atitudes morais e na intolerância às diferenças."
+      },
+      {
+        "id": "d",
+        "text": "a contraposição de perspectivas distintas, em que a primeira se expressa nas normas de debate aberto; e a segunda, em favor da conformidade ideológica."
+      },
+      {
+        "id": "e",
+        "text": "a referência a concepções atuais diferenciadas, em que a primeira se manifesta pelo apoio às instituições sociais; e a segunda, pela resistência aos dogmas ou à coerção."
+      }
+    ],
+    "correctOptionId": "c",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 6,
+        "url": "/question-media/oficiais/ufjf-2021-d1/p06.webp"
+      },
+      {
+        "page": 8,
+        "url": "/question-media/oficiais/ufjf-2021-d1/p08.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2021_modulo3_dia_1.pdf",
+      "page": 6,
+      "questionNumber": 5
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2021,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2021/02/PROVA-PISM-2021-DIA_1-M%C3%93DULO_III-SA%C3%9ADE.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2021/03/GABARITO-PISM-2021-OBJETIVA-PISM-III-Dia-1_Retificado.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 5
+    },
+    "explanation": "Gabarito oficial: C · UFJF 2021 · Dia 1 · questão 5.\n\nConceito e pré-requisitos\nPara resumir um parágrafo argumentativo, ache os dois lados e a palavra que os separa. Aqui é “Porém”.\n\nResolução por etapas\n1. Identificar dados: Primeira tendência: protestos por justiça racial e pedidos de igualdade e inclusão.\n2. Escolher a estratégia: “Porém” abre a segunda: “atitudes morais e engajamentos políticos” que enfraquecem a tolerância às diferenças.\n3. Aplicar o conceito: C junta os dois lados corretamente: de um lado, igualdade e inclusão; do outro, atitudes morais e intolerância.\n4. Justificar: A divide em dois o que é um lado só: justiça racial, igualdade e inclusão estão juntas. B faz o mesmo com polícia e ensino. D toma o debate aberto como primeira tendência, mas ele é o que está ameaçado. E inventa o apoio às instituições.\n5. Conferir: Alternativa C.\n\nPadrão de cobrança e pegadinha\nFicar com A porque todas as palavras dela estão no texto. Palavras certas em posição errada também fazem uma alternativa falsa.\n\nRevisão ativa — responda sem consultar\n1. Que palavra marca a virada do parágrafo?\n2. Qual das duas tendências os autores apoiam?\n\nTransferência — Exercício autoral: escreva um parágrafo curto com uma tendência que você aprova e outra que critica, separadas por “porém”.\nCritérios de resposta:\n• As duas tendências ficam claras e opostas.\n• O leitor percebe qual delas você defende."
+  },
+  {
+    "id": "ufjf_2021_d1_q06",
+    "topicId": "por_lit_classica_barroca",
+    "subject": "Português",
+    "chapter": "Renascimento e Camões",
+    "prompt": "Texto III\nEndechas a Bárbara escrava\nLuís de Camões\n\nAquela cativa\nQue me tem cativo,\nPorque nela vivo\nJá não quer que viva.\nEu nunca vi rosa\nEm suaves molhos,\nQue pera meus olhos\nFosse mais fermosa.\nNem no campo flores,\nNem no céu estrelas\nMe parecem belas\nComo os meus amores.\nRosto singular,\nOlhos sossegados,\nPretos e cansados,\nMas não de matar.\nUma graça viva,\nQue neles lhe mora,\nPara ser senhora\nDe quem é cativa.\nPretos os cabelos,\nOnde o povo vão\nPerde opinião\nQue os louros são belos.\nPretidão de Amor,\nTão doce a figura,\nQue a neve lhe jura\nQue trocara a cor.\nLeda mansidão,\nQue o siso acompanha;\nBem parece estranha,\nMas bárbara não.\nPresença serena\nQue a tormenta amansa;\nNela, enfim, descansa\nToda a minha pena.\nEsta é a cativa\nQue me tem cativo;\nE. pois nela vivo,\nÉ força que viva.\n\nGlossário. Endechas: poema geralmente melancólico. Cativo(a): quem perdeu a liberdade. Fermosa: formosa. Leda: alegre. Siso: juízo.\n\nNeste poema, Camões tece elogios a uma mulher preta escravizada, por quem o eu-lírico se enamora. Ao falar sobre ela, produz um retrato psicológico que pode ser exemplificado nos seguintes versos:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Aquela cativa / Que me tem cativo, / Porque nela vivo"
+      },
+      {
+        "id": "b",
+        "text": "Nem no campo flores, / Nem no céu estrelas / Me parecem belas / Como os meus amores."
+      },
+      {
+        "id": "c",
+        "text": "Rosto singular, / Olhos sossegados, / Pretos e cansados"
+      },
+      {
+        "id": "d",
+        "text": "Pretos os cabelos, / Onde o povo vão / Perde opinião / Que os louros são belos."
+      },
+      {
+        "id": "e",
+        "text": "Nela, enfim, descansa / Toda a minha pena. / Esta é a cativa"
+      }
+    ],
+    "correctOptionId": "c",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 9,
+        "url": "/question-media/oficiais/ufjf-2021-d1/p09.webp"
+      },
+      {
+        "page": 10,
+        "url": "/question-media/oficiais/ufjf-2021-d1/p10.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2021_modulo3_dia_1.pdf",
+      "page": 9,
+      "questionNumber": 6
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2021,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2021/02/PROVA-PISM-2021-DIA_1-M%C3%93DULO_III-SA%C3%9ADE.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2021/03/GABARITO-PISM-2021-OBJETIVA-PISM-III-Dia-1_Retificado.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 6
+    },
+    "explanation": "Gabarito oficial: C · UFJF 2021 · Dia 1 · questão 6.\n\nConceito e pré-requisitos\nO retrato físico descreve o corpo: cor, cabelo, traços. O psicológico descreve o temperamento: calma, doçura, tristeza.\n\nResolução por etapas\n1. Identificar dados: Separe as alternativas que falam dela das que falam do poeta ou da paisagem.\n2. Escolher a estratégia: C diz que os olhos são “sossegados” e “cansados”, mas sem ferir. O olhar mostra calma e mansidão.\n3. Aplicar o conceito: O poema confirma esse temperamento adiante: “Leda mansidão”, “Presença serena”.\n4. Justificar: A e E falam do efeito dela sobre o poeta. B compara com flores e estrelas. D fica no cabelo, que é traço físico.\n5. Conferir: Alternativa C.\n\nPadrão de cobrança e pegadinha\nRejeitar C porque cita olhos e a cor preta. Os versos misturam os dois retratos, mas só neles aparece o modo de ser da mulher.\n\nRevisão ativa — responda sem consultar\n1. Que estrofe do poema fala só do temperamento dela?\n2. Em “me tem cativo”, quem é o prisioneiro?\n\nTransferência — Exercício autoral: descreva uma pessoa em duas frases, a primeira só física e a segunda só psicológica.\nCritérios de resposta:\n• A primeira usa o que se vê.\n• A segunda usa o modo de agir ou de sentir."
+  },
+  {
+    "id": "ufjf_2021_d1_q07",
+    "topicId": "por_texto",
+    "subject": "Português",
+    "chapter": "Figuras de Linguagem",
+    "prompt": "Texto III\nEndechas a Bárbara escrava\nLuís de Camões\n\nAquela cativa\nQue me tem cativo,\nPorque nela vivo\nJá não quer que viva.\nEu nunca vi rosa\nEm suaves molhos,\nQue pera meus olhos\nFosse mais fermosa.\nNem no campo flores,\nNem no céu estrelas\nMe parecem belas\nComo os meus amores.\nRosto singular,\nOlhos sossegados,\nPretos e cansados,\nMas não de matar.\nUma graça viva,\nQue neles lhe mora,\nPara ser senhora\nDe quem é cativa.\nPretos os cabelos,\nOnde o povo vão\nPerde opinião\nQue os louros são belos.\nPretidão de Amor,\nTão doce a figura,\nQue a neve lhe jura\nQue trocara a cor.\nLeda mansidão,\nQue o siso acompanha;\nBem parece estranha,\nMas bárbara não.\nPresença serena\nQue a tormenta amansa;\nNela, enfim, descansa\nToda a minha pena.\nEsta é a cativa\nQue me tem cativo;\nE. pois nela vivo,\nÉ força que viva.\n\nGlossário. Endechas: poema geralmente melancólico. Cativo(a): quem perdeu a liberdade. Fermosa: formosa. Leda: alegre. Siso: juízo.\n\nAinda ao produzir um retrato acerca da cativa, Camões mobiliza recursos expressivos típicos na lírica portuguesa, tais como:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Comparações: Eu nunca vi rosa / Em suaves molhos"
+      },
+      {
+        "id": "b",
+        "text": "Antítese: Nem no campo flores / Nem no céu estrelas"
+      },
+      {
+        "id": "c",
+        "text": "Metáfora: Onde o povo vão / Perde opinião"
+      },
+      {
+        "id": "d",
+        "text": "Metonímia: Uma graça viva / Que neles lhe mora"
+      },
+      {
+        "id": "e",
+        "text": "Hipérbole: Presença serena / Que a tormenta amansa"
+      }
+    ],
+    "correctOptionId": "e",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 9,
+        "url": "/question-media/oficiais/ufjf-2021-d1/p09.webp"
+      },
+      {
+        "page": 10,
+        "url": "/question-media/oficiais/ufjf-2021-d1/p10.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2021_modulo3_dia_1.pdf",
+      "page": 9,
+      "questionNumber": 7
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2021,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2021/02/PROVA-PISM-2021-DIA_1-M%C3%93DULO_III-SA%C3%9ADE.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2021/03/GABARITO-PISM-2021-OBJETIVA-PISM-III-Dia-1_Retificado.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 7
+    },
+    "explanation": "Gabarito oficial: E · UFJF 2021 · Dia 1 · questão 7.\n\nConceito e pré-requisitos\nHipérbole é o exagero que dá força à expressão. Ninguém acalma uma tempestade só por estar presente.\n\nResolução por etapas\n1. Identificar dados: Teste cada par: o nome da figura combina com os versos citados?\n2. Escolher a estratégia: E: dizer que a presença dela “a tormenta amansa” exagera o efeito de sua calma. É hipérbole.\n3. Aplicar o conceito: A: os dois versos citados não chegam a comparar. O segundo termo, os olhos dele, só aparece depois.\n4. Justificar: B: flores e estrelas se somam, não se opõem. C: “perde opinião” tem sentido direto, mudar de ideia. D: não há troca de um termo por outro próximo; há uma graça que mora nos olhos.\n5. Conferir: Alternativa E.\n\nPadrão de cobrança e pegadinha\nMarcar A porque a estrofe inteira compara a mulher com a rosa. A alternativa recorta só o começo da frase, sem o outro lado da comparação.\n\nRevisão ativa — responda sem consultar\n1. Onde há antítese de verdade neste poema?\n2. Que palavra costuma marcar a comparação?\n\nTransferência — Exercício autoral: escreva uma hipérbole e uma antítese sobre uma noite de estudo.\nCritérios de resposta:\n• A hipérbole exagera um fato.\n• A antítese põe lado a lado ideias contrárias."
+  },
+  {
+    "id": "ufjf_2021_d1_q08",
+    "topicId": "por_lit_classica_barroca",
+    "subject": "Português",
+    "chapter": "Renascimento e Camões",
+    "prompt": "Texto III\nEndechas a Bárbara escrava\nLuís de Camões\n\nAquela cativa\nQue me tem cativo,\nPorque nela vivo\nJá não quer que viva.\nEu nunca vi rosa\nEm suaves molhos,\nQue pera meus olhos\nFosse mais fermosa.\nNem no campo flores,\nNem no céu estrelas\nMe parecem belas\nComo os meus amores.\nRosto singular,\nOlhos sossegados,\nPretos e cansados,\nMas não de matar.\nUma graça viva,\nQue neles lhe mora,\nPara ser senhora\nDe quem é cativa.\nPretos os cabelos,\nOnde o povo vão\nPerde opinião\nQue os louros são belos.\nPretidão de Amor,\nTão doce a figura,\nQue a neve lhe jura\nQue trocara a cor.\nLeda mansidão,\nQue o siso acompanha;\nBem parece estranha,\nMas bárbara não.\nPresença serena\nQue a tormenta amansa;\nNela, enfim, descansa\nToda a minha pena.\nEsta é a cativa\nQue me tem cativo;\nE. pois nela vivo,\nÉ força que viva.\n\nGlossário. Endechas: poema geralmente melancólico. Cativo(a): quem perdeu a liberdade. Fermosa: formosa. Leda: alegre. Siso: juízo.\n\nTexto IV\n[Trecho de “Somos todos iguais!”, de Wellington Sabino, poeta mineiro de slam. O verso “Somos todos iguais” se repete, e a cada vez vem um “mas” que o desmente: o sangue do povo negro escorre primeiro depois das batidas policiais; perante o cassetete, a pele preta apanha mais; só os negros foram escravizados no Brasil e expostos em zoológicos humanos na Europa. No fim, o poema pergunta até quando a igreja ensinará que anjo é loiro e branco e que preta é a cor do satanás.]\n\nNo Texto 4, do escritor mineiro contemporâneo Wellington Sabino, produzem-se reiteradamente denúncias acerca do racismo, que passou a ocupar o Brasil sobretudo com a colonização europeia e a escravidão. Dentre as denúncias acerca da condição racista, assinale aquela que está presente também no Texto 3 de Camões:",
+    "options": [
+      {
+        "id": "a",
+        "text": "A falsa diferenciação biológica marcada pelo tipo sanguíneo."
+      },
+      {
+        "id": "b",
+        "text": "A violência física praticada por agentes de segurança."
+      },
+      {
+        "id": "c",
+        "text": "A distinção estética com supervalorização da cor dos cabelos."
+      },
+      {
+        "id": "d",
+        "text": "A acentuação da diferença dos tons de pele de forma exótica."
+      },
+      {
+        "id": "e",
+        "text": "O tratamento social dependente da origem étnica."
+      }
+    ],
+    "correctOptionId": "c",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 9,
+        "url": "/question-media/oficiais/ufjf-2021-d1/p09.webp"
+      },
+      {
+        "page": 10,
+        "url": "/question-media/oficiais/ufjf-2021-d1/p10.webp"
+      },
+      {
+        "page": 11,
+        "url": "/question-media/oficiais/ufjf-2021-d1/p11.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2021_modulo3_dia_1.pdf",
+      "page": 9,
+      "questionNumber": 8
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2021,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2021/02/PROVA-PISM-2021-DIA_1-M%C3%93DULO_III-SA%C3%9ADE.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2021/03/GABARITO-PISM-2021-OBJETIVA-PISM-III-Dia-1_Retificado.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 8
+    },
+    "explanation": "Gabarito oficial: C · UFJF 2021 · Dia 1 · questão 8.\n\nConceito e pré-requisitos\nUm padrão de beleza é uma escolha social. Dois textos de épocas distantes podem apontar o mesmo padrão.\n\nResolução por etapas\n1. Identificar dados: A questão pede uma denúncia que esteja nos dois poemas.\n2. Escolher a estratégia: Em Camões: o “povo vão” pensa “que os louros são belos”, e os cabelos pretos dela desfazem essa opinião.\n3. Aplicar o conceito: Em Sabino: a igreja ensina que anjo é “loiro e branco”. O cabelo loiro aparece de novo como ideal.\n4. Justificar: A, B e E são denúncias só do poema atual. D: Camões elogia a cor da pele; não há denúncia disso nos dois textos.\n5. Conferir: Alternativa C.\n\nPadrão de cobrança e pegadinha\nEscolher D porque os dois textos falam da cor da pele. O ponto comum que a prova pede é o valor dado ao cabelo loiro.\n\nRevisão ativa — responda sem consultar\n1. Que adjetivo Camões usa para o povo que só acha belo o loiro?\n2. Por que Sabino repete “Somos todos iguais”?\n\nTransferência — Exercício autoral: cite uma propaganda ou personagem que repita esse padrão e explique como ela o ensina.\nCritérios de resposta:\n• Descreve o elemento concreto: cabelo, pele ou papel do personagem.\n• Explica a mensagem que fica para quem vê."
+  },
+  {
+    "id": "ufjf_2021_d1_q09",
+    "topicId": "por_lit_classica_barroca",
+    "subject": "Português",
+    "chapter": "A Estética Neoclássica",
+    "prompt": "Texto V\nSoneto XLVI\nCláudio Manuel da Costa (1729-1789)\n\nNão vês, Lise, brincar esse menino\nCom aquela avezinha? Estende o braço,\nDeixa-a fugir, mas apertando o laço,\nA condena outra vez ao seu destino.\nNessa mesma figura, eu imagino,\nTens minha liberdade, pois ao passo\nQue cuido que estou livre do embaraço,\nEntão me prende mais meu desatino.\nEm um contínuo giro o pensamento\nTanto a precipitar-me se encaminha,\nQue não vejo onde pare o meu tormento.\nMas fora menos mal esta ânsia minha,\nSe me faltasse a mim o entendimento,\nComo falta a razão a esta avezinha.\n\nO poema de Claudio Manuel da Costa, expoente do Arcadismo brasileiro, tem como efeito de sentido um tom de:",
+    "options": [
+      {
+        "id": "a",
+        "text": "resignação."
+      },
+      {
+        "id": "b",
+        "text": "ressentimento."
+      },
+      {
+        "id": "c",
+        "text": "consternação."
+      },
+      {
+        "id": "d",
+        "text": "letargia."
+      },
+      {
+        "id": "e",
+        "text": "lamento."
+      }
+    ],
+    "correctOptionId": "e",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 12,
+        "url": "/question-media/oficiais/ufjf-2021-d1/p12.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2021_modulo3_dia_1.pdf",
+      "page": 12,
+      "questionNumber": 9
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2021,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2021/02/PROVA-PISM-2021-DIA_1-M%C3%93DULO_III-SA%C3%9ADE.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2021/03/GABARITO-PISM-2021-OBJETIVA-PISM-III-Dia-1_Retificado.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 9
+    },
+    "explanation": "Gabarito oficial: E · UFJF 2021 · Dia 1 · questão 9.\n\nConceito e pré-requisitos\nO tom de um poema é o sentimento que passa por ele. Procure as palavras de sentimento e o que o eu lírico diz desejar.\n\nResolução por etapas\n1. Identificar dados: O passarinho preso por um laço é a imagem do eu lírico: quando acha que está livre, fica mais preso.\n2. Escolher a estratégia: Veja o vocabulário: “desatino”, “tormento”, “ânsia minha”.\n3. Aplicar o conceito: No fim ele se queixa: sofreria menos se não tivesse razão, como a avezinha. É um lamento.\n4. Justificar: A: quem se resigna aceita, e ele ainda sofre. B: não há raiva de Lise. C: consternação é abalo por uma notícia ou desgraça. D: letargia é falta de ação, e o pensamento dele não para.\n5. Conferir: Alternativa E.\n\nPadrão de cobrança e pegadinha\nMarcar resignação porque ele não consegue se soltar. Não conseguir fugir é diferente de aceitar.\n\nRevisão ativa — responda sem consultar\n1. O que o menino e o laço representam?\n2. Por que a ave sofre menos que o eu lírico?\n\nTransferência — Exercício autoral: reescreva o último terceto em prosa, com tom de resignação.\nCritérios de resposta:\n• O eu lírico aceita a prisão.\n• As palavras de dor dão lugar a palavras de calma."
+  },
+  {
+    "id": "ufjf_2021_d1_q10",
+    "topicId": "por_texto",
+    "subject": "Português",
+    "chapter": "Intertextualidade e Interdiscursividade",
+    "prompt": "Texto III\nEndechas a Bárbara escrava\nLuís de Camões\n\nAquela cativa\nQue me tem cativo,\nPorque nela vivo\nJá não quer que viva.\nEu nunca vi rosa\nEm suaves molhos,\nQue pera meus olhos\nFosse mais fermosa.\nNem no campo flores,\nNem no céu estrelas\nMe parecem belas\nComo os meus amores.\nRosto singular,\nOlhos sossegados,\nPretos e cansados,\nMas não de matar.\nUma graça viva,\nQue neles lhe mora,\nPara ser senhora\nDe quem é cativa.\nPretos os cabelos,\nOnde o povo vão\nPerde opinião\nQue os louros são belos.\nPretidão de Amor,\nTão doce a figura,\nQue a neve lhe jura\nQue trocara a cor.\nLeda mansidão,\nQue o siso acompanha;\nBem parece estranha,\nMas bárbara não.\nPresença serena\nQue a tormenta amansa;\nNela, enfim, descansa\nToda a minha pena.\nEsta é a cativa\nQue me tem cativo;\nE. pois nela vivo,\nÉ força que viva.\n\nGlossário. Endechas: poema geralmente melancólico. Cativo(a): quem perdeu a liberdade. Fermosa: formosa. Leda: alegre. Siso: juízo.\n\nTexto IV\n[Trecho de “Somos todos iguais!”, de Wellington Sabino, poeta mineiro de slam. O verso “Somos todos iguais” se repete, e a cada vez vem um “mas” que o desmente: o sangue do povo negro escorre primeiro depois das batidas policiais; perante o cassetete, a pele preta apanha mais; só os negros foram escravizados no Brasil e expostos em zoológicos humanos na Europa. No fim, o poema pergunta até quando a igreja ensinará que anjo é loiro e branco e que preta é a cor do satanás.]\n\nTexto V\nSoneto XLVI\nCláudio Manuel da Costa (1729-1789)\n\nNão vês, Lise, brincar esse menino\nCom aquela avezinha? Estende o braço,\nDeixa-a fugir, mas apertando o laço,\nA condena outra vez ao seu destino.\nNessa mesma figura, eu imagino,\nTens minha liberdade, pois ao passo\nQue cuido que estou livre do embaraço,\nEntão me prende mais meu desatino.\nEm um contínuo giro o pensamento\nTanto a precipitar-me se encaminha,\nQue não vejo onde pare o meu tormento.\nMas fora menos mal esta ânsia minha,\nSe me faltasse a mim o entendimento,\nComo falta a razão a esta avezinha.\n\nOs poemas 3, 4 e 5 foram produzidos por diferentes autores em diferentes espaços e tempos históricos. Contudo, compartilham em suas pautas temáticas a ideia de:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Equidade."
+      },
+      {
+        "id": "b",
+        "text": "Igualdade."
+      },
+      {
+        "id": "c",
+        "text": "Justiça."
+      },
+      {
+        "id": "d",
+        "text": "Liberdade."
+      },
+      {
+        "id": "e",
+        "text": "Humanização."
+      }
+    ],
+    "correctOptionId": "d",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 9,
+        "url": "/question-media/oficiais/ufjf-2021-d1/p09.webp"
+      },
+      {
+        "page": 10,
+        "url": "/question-media/oficiais/ufjf-2021-d1/p10.webp"
+      },
+      {
+        "page": 11,
+        "url": "/question-media/oficiais/ufjf-2021-d1/p11.webp"
+      },
+      {
+        "page": 12,
+        "url": "/question-media/oficiais/ufjf-2021-d1/p12.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2021_modulo3_dia_1.pdf",
+      "page": 9,
+      "questionNumber": 10
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2021,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2021/02/PROVA-PISM-2021-DIA_1-M%C3%93DULO_III-SA%C3%9ADE.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2021/03/GABARITO-PISM-2021-OBJETIVA-PISM-III-Dia-1_Retificado.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 10
+    },
+    "explanation": "Gabarito oficial: D · UFJF 2021 · Dia 1 · questão 10.\n\nConceito e pré-requisitos\nPara achar o tema comum, diga em uma frase o problema de cada texto e veja o que se repete.\n\nResolução por etapas\n1. Identificar dados: Texto III: a mulher é escravizada, e o poeta se diz preso a ela. Falta liberdade aos dois, em sentidos diferentes.\n2. Escolher a estratégia: Texto IV: fala da escravidão e da violência que continua a atingir o povo negro.\n3. Aplicar o conceito: Texto V: “cuido que estou livre”, mas o amor prende o eu lírico como o laço prende a ave.\n4. Justificar: Equidade, igualdade e justiça servem ao Texto IV, mas não ao soneto de amor. Humanização também não aparece no soneto. Só a liberdade cabe nos três.\n5. Conferir: Alternativa D.\n\nPadrão de cobrança e pegadinha\nEscolher “Igualdade” por causa do título do Texto IV. A pergunta é sobre os três poemas juntos.\n\nRevisão ativa — responda sem consultar\n1. Em qual texto a falta de liberdade é só figurada?\n2. Que palavra de Camões tem os dois sentidos, o real e o figurado?\n\nTransferência — Exercício autoral: cite uma canção ou um livro sobre liberdade e diga se ela é real, figurada ou as duas.\nCritérios de resposta:\n• Indica o trecho ou a situação.\n• Explica o sentido de liberdade naquele caso."
+  },
+  {
+    "id": "ufjf_2021_d1_q11",
+    "topicId": "bio_biotecnologia",
+    "subject": "Biologia",
+    "chapter": "Biotecnologia",
+    "prompt": "A modificação genética da bactéria Escherichia coli foi um marco do início da Engenharia Genética há mais de 40 anos. Desde essa data até agora houve um extraordinário avanço das técnicas de manipulação genética. O primeiro transplante de genes bem sucedido entre animais de duas espécies diferentes foi feito em 1981, quando fragmentos de DNA de um coelho, contendo o gene para hemoglobina, foram injetados em células-ovo de camundongo, resultando em um organismo que, por ação humana, tinha sequência de DNA de outra espécie inserida em seu genoma. O ser vivo que resulta desse tipo de técnica recebe o nome de:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Clone."
+      },
+      {
+        "id": "b",
+        "text": "Triploide."
+      },
+      {
+        "id": "c",
+        "text": "Híbrido."
+      },
+      {
+        "id": "d",
+        "text": "Transgênico."
+      },
+      {
+        "id": "e",
+        "text": "Aneuploide."
+      }
+    ],
+    "correctOptionId": "d",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 13,
+        "url": "/question-media/oficiais/ufjf-2021-d1/p13.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2021_modulo3_dia_1.pdf",
+      "page": 13,
+      "questionNumber": 11
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2021,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2021/02/PROVA-PISM-2021-DIA_1-M%C3%93DULO_III-SA%C3%9ADE.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2021/03/GABARITO-PISM-2021-OBJETIVA-PISM-III-Dia-1_Retificado.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 11
+    },
+    "explanation": "Gabarito oficial: D · UFJF 2021 · Dia 1 · questão 11.\n\nConceito e pré-requisitos\nTransgênico é o organismo que recebeu, por técnica humana, um gene de outra espécie.\n\nResolução por etapas\n1. Identificar dados: O que foi feito: um gene de coelho entrou em células-ovo de camundongo.\n2. Escolher a estratégia: O resultado: o animal tem no genoma DNA de outra espécie. Essa é a definição de transgênico.\n3. Aplicar o conceito: A: clone é uma cópia genética. B: triploide tem três conjuntos de cromossomos.\n4. Justificar: C: híbrido nasce do cruzamento entre espécies, com metade do genoma de cada uma. E: aneuploide tem cromossomo a mais ou a menos.\n5. Conferir: Alternativa D.\n\nPadrão de cobrança e pegadinha\nMarcar “Híbrido” porque há DNA de duas espécies. No híbrido, a mistura vem da fecundação. No transgênico, um trecho escolhido de DNA é inserido em laboratório.\n\nRevisão ativa — responda sem consultar\n1. Por que o gene foi injetado na célula-ovo, e não em um adulto?\n2. Todo organismo geneticamente modificado é transgênico?\n\nTransferência — Exercício autoral: uma bactéria recebe o gene humano da insulina. Ela é clone, híbrida ou transgênica? Justifique.\nCritérios de resposta:\n• Transgênica.\n• Recebeu gene de outra espécie por técnica de laboratório."
+  },
+  {
+    "id": "ufjf_2021_d1_q13",
+    "topicId": "bio_genetica",
+    "subject": "Biologia",
+    "chapter": "Segunda Lei de Mendel e Interação Gênica",
+    "prompt": "Há vários tipos de interação gênica, e dentre os exemplos mais conhecidos está o da forma da crista em algumas raças de galinha, dos experimentos de Bateson e Punnett. Eles observaram quatro tipos básicos de crista (noz, ervilha, rosa e simples), e verificaram que o cruzamento entre galos e galinhas com crista rosa e com crista ervilha produziam outro tipo de crista, que eles chamaram de “noz”. Perceberam assim que não havia dominância entre a crista rosa e a crista ervilha. Neste exemplo, a interação entre os genes ocorre, mas em nenhum momento um gene impede a expressão de outro. Com base nessas informações, assinale a alternativa CORRETA que se refere a este tipo de interação gênica.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Interação não epistática."
+      },
+      {
+        "id": "b",
+        "text": "Epistasia dominante."
+      },
+      {
+        "id": "c",
+        "text": "Epistasia recessiva."
+      },
+      {
+        "id": "d",
+        "text": "Herança poligênica."
+      },
+      {
+        "id": "e",
+        "text": "Pleiotropia."
+      }
+    ],
+    "correctOptionId": "a",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 14,
+        "url": "/question-media/oficiais/ufjf-2021-d1/p14.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2021_modulo3_dia_1.pdf",
+      "page": 14,
+      "questionNumber": 13
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2021,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2021/02/PROVA-PISM-2021-DIA_1-M%C3%93DULO_III-SA%C3%9ADE.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2021/03/GABARITO-PISM-2021-OBJETIVA-PISM-III-Dia-1_Retificado.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 13
+    },
+    "explanation": "Gabarito oficial: A · UFJF 2021 · Dia 1 · questão 13.\n\nConceito e pré-requisitos\nNa interação gênica, dois ou mais genes definem juntos uma característica. Quando um esconde o outro, há epistasia. Quando nenhum esconde, a interação é não epistática.\n\nResolução por etapas\n1. Identificar dados: O enunciado dá a pista: “em nenhum momento um gene impede a expressão de outro”.\n2. Escolher a estratégia: Esconder o outro gene é justamente o que a epistasia faz. Então B e C caem.\n3. Aplicar o conceito: O caso se resolve com os dois genes: R_E_ dá noz, R_ee dá rosa, rrE_ dá ervilha e rree dá simples.\n4. Justificar: D: a herança poligênica soma efeitos pequenos e gera variação contínua, como a altura. E: na pleiotropia, um gene só afeta várias características.\n5. Conferir: Alternativa A.\n\nPadrão de cobrança e pegadinha\nLigar o nome “interação gênica” direto a epistasia. A epistasia é só um dos tipos.\n\nRevisão ativa — responda sem consultar\n1. Qual é a proporção do cruzamento RrEe × RrEe?\n2. Qual é a diferença entre pleiotropia e interação gênica?\n\nTransferência — Exercício autoral: cruze uma ave de crista rosa RRee com uma de crista ervilha rrEE. Como serão os filhotes?\nCritérios de resposta:\n• Todos RrEe.\n• Todos com crista noz."
+  },
+  {
+    "id": "ufjf_2021_d1_q14",
+    "topicId": "bio_ecologia",
+    "subject": "Biologia",
+    "chapter": "Introdução à Ecologia",
+    "prompt": "As imagens a seguir representam pirâmides ecológicas, um modelo gráfico que expressa as relações entre os diferentes níveis tróficos nos ecossistemas. Analise-as e, em seguida, responda o que se pede.\n\nQual das opções abaixo expressa CORRETAMENTE as relações que elas representam entre os diferentes níveis tróficos de um ecossistema?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A pirâmide I pode ser uma pirâmide de biomassa de um ecossistema terrestre, cujos produtores são árvores de grande porte."
+      },
+      {
+        "id": "b",
+        "text": "A pirâmide II pode ser uma pirâmide de energia de um ecossistema terrestre, cujos produtores são gramíneas."
+      },
+      {
+        "id": "c",
+        "text": "A pirâmide II pode ser uma pirâmide de biomassa de um ecossistema aquático, cujos consumidores primários são algas e cianobactérias."
+      },
+      {
+        "id": "d",
+        "text": "A pirâmide III pode ser uma pirâmide de número de indivíduos, cujos consumidores primários são parasitas de ciclo de vida curto."
+      },
+      {
+        "id": "e",
+        "text": "A pirâmide III pode ser uma pirâmide de biomassa de um ecossistema aquático, cujos produtores são o zooplâncton."
+      }
+    ],
+    "correctOptionId": "b",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 14,
+        "url": "/question-media/oficiais/ufjf-2021-d1/p14.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2021_modulo3_dia_1.pdf",
+      "page": 14,
+      "questionNumber": 14
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2021,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2021/02/PROVA-PISM-2021-DIA_1-M%C3%93DULO_III-SA%C3%9ADE.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2021/03/GABARITO-PISM-2021-OBJETIVA-PISM-III-Dia-1_Retificado.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 14
+    },
+    "explanation": "Gabarito oficial: B · UFJF 2021 · Dia 1 · questão 14.\n\nConceito e pré-requisitos\nA pirâmide de energia nunca se inverte, porque parte da energia se perde a cada nível. As de biomassa e de número podem ter a base menor.\n\nResolução por etapas\n1. Identificar dados: Leia os desenhos: em I, o segundo nível é maior que a base. Em II, a base é bem maior e cada nível diminui. Em III, os dois primeiros níveis são quase iguais.\n2. Escolher a estratégia: II tem a forma da pirâmide de energia, e as gramíneas são produtoras em ambiente terrestre. B está correta.\n3. Aplicar o conceito: A: em terra, árvores grandes têm muita biomassa, e a base seria larga. I lembra a biomassa de um ambiente aquático.\n4. Justificar: C: algas e cianobactérias são produtoras, e não consumidoras. D: muitos parasitas deixariam o segundo nível bem maior que a base. E: zooplâncton é consumidor.\n5. Conferir: Alternativa B.\n\nPadrão de cobrança e pegadinha\nLer só a forma e esquecer os seres citados. C e E caem por isso: trocam o papel do fitoplâncton e do zooplâncton.\n\nRevisão ativa — responda sem consultar\n1. Por que a biomassa do fitoplâncton pode ser menor que a do zooplâncton?\n2. Para onde vai a energia que não passa de nível?\n\nTransferência — Exercício autoral: uma árvore alimenta 500 lagartas, e as lagartas alimentam 10 aves. Desenhe a pirâmide de números e diga se ela é invertida.\nCritérios de resposta:\n• Base de 1, depois 500, depois 10.\n• A base é menor que o segundo nível; a de energia continuaria normal.",
+    "figures": [
+      {
+        "url": "/question-media/figuras/ufjf_2021_d1_q14-1.webp"
+      }
+    ]
+  },
+  {
+    "id": "ufjf_2021_d1_q16",
+    "topicId": "mat_geometria_analitica",
+    "subject": "Matemática",
+    "chapter": "Posições Relativas entre uma Reta e uma Circunferência",
+    "prompt": "Considere a circunferência de equação cartesiana\n\nC: x² + y² = 4\n\nDetermine equações cartesianas para as retas que passam pelo ponto P(4, 0) e são tangentes à circunferência C, acima.",
+    "options": [
+      {
+        "id": "a",
+        "text": "y = −(1/√3)(x − 4) e y = (1/√3)(x − 4)"
+      },
+      {
+        "id": "b",
+        "text": "y = −(1/√2)(x − 1) e y = (1/√2)(x − 1)"
+      },
+      {
+        "id": "c",
+        "text": "y = −(1/√5)(x − 5) e y = (1/√5)(x − 5)"
+      },
+      {
+        "id": "d",
+        "text": "y = −x + 4 e y = x − 4"
+      },
+      {
+        "id": "e",
+        "text": "y = −x e y = x"
+      }
+    ],
+    "correctOptionId": "a",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 15,
+        "url": "/question-media/oficiais/ufjf-2021-d1/p15.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2021_modulo3_dia_1.pdf",
+      "page": 15,
+      "questionNumber": 16
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2021,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2021/02/PROVA-PISM-2021-DIA_1-M%C3%93DULO_III-SA%C3%9ADE.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2021/03/GABARITO-PISM-2021-OBJETIVA-PISM-III-Dia-1_Retificado.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 16
+    },
+    "explanation": "Gabarito oficial: A · UFJF 2021 · Dia 1 · questão 16.\n\nConceito e pré-requisitos\nUma reta é tangente à circunferência quando a distância do centro até ela é igual ao raio.\n\nResolução por etapas\n1. Identificar dados: Centro (0, 0) e raio 2. Retas por P(4, 0): y = m(x − 4), ou mx − y − 4m = 0.\n2. Escolher a estratégia: Distância do centro à reta: |4m|/√(m² + 1) = 2.\n3. Aplicar o conceito: Eleve ao quadrado: 16m² = 4(m² + 1). Então 12m² = 4 e m² = 1/3.\n4. Justificar: m = ±1/√3. As retas são y = −(1/√3)(x − 4) e y = (1/√3)(x − 4).\n5. Conferir: Alternativa A.\n\nPadrão de cobrança e pegadinha\nPerder tempo testando tudo. Só A e D passam por (4, 0): em B a reta passa por (1, 0), em C por (5, 0) e em E pela origem. Em D, a distância ao centro é 4/√2, maior que 2.\n\nRevisão ativa — responda sem consultar\n1. Por que as duas inclinações são opostas?\n2. Que ângulo essas retas formam com o eixo x?\n\nTransferência — Exercício autoral: ache as retas tangentes a x² + y² = 9 que passam por (0, 6).\nCritérios de resposta:\n• Distância: 6/√(m² + 1) = 3, logo m² = 3.\n• y = √3x + 6 e y = −√3x + 6."
+  },
+  {
+    "id": "ufjf_2021_d1_q17",
+    "topicId": "mat_geometria_analitica",
+    "subject": "Matemática",
+    "chapter": "Distância entre um Ponto e uma Reta",
+    "prompt": "De um avião, observam-se dois pares de postes. Tirou-se uma fotografia durante o voo. Cada par de postes pertence a uma mesma linha de transmissão de energia elétrica. Representados em um papel milimetrado, o primeiro par é A₁(1, 2) e A₂(3, 6) e o segundo par é B₁(1, 3) e B₂(3, 7). Supondo que as linhas de transmissão são retas, qual é a distância entre elas?",
+    "options": [
+      {
+        "id": "a",
+        "text": "1"
+      },
+      {
+        "id": "b",
+        "text": "1/√2"
+      },
+      {
+        "id": "c",
+        "text": "1/√3"
+      },
+      {
+        "id": "d",
+        "text": "1/√4"
+      },
+      {
+        "id": "e",
+        "text": "1/√5"
+      }
+    ],
+    "correctOptionId": "e",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 16,
+        "url": "/question-media/oficiais/ufjf-2021-d1/p16.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2021_modulo3_dia_1.pdf",
+      "page": 16,
+      "questionNumber": 17
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2021,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2021/02/PROVA-PISM-2021-DIA_1-M%C3%93DULO_III-SA%C3%9ADE.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2021/03/GABARITO-PISM-2021-OBJETIVA-PISM-III-Dia-1_Retificado.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 17
+    },
+    "explanation": "Gabarito oficial: E · UFJF 2021 · Dia 1 · questão 17.\n\nConceito e pré-requisitos\nA distância entre retas paralelas é a distância de um ponto de uma delas até a outra, medida na perpendicular.\n\nResolução por etapas\n1. Identificar dados: Inclinação da primeira linha: (6 − 2)/(3 − 1) = 2. Da segunda: (7 − 3)/(3 − 1) = 2. São paralelas.\n2. Escolher a estratégia: Primeira: passa por (1, 2), então y = 2x, ou 2x − y = 0.\n3. Aplicar o conceito: Segunda: passa por (1, 3). Distância desse ponto à primeira: |2·1 − 3|/√(2² + 1²).\n4. Justificar: O resultado é 1/√5.\n5. Conferir: Alternativa E.\n\nPadrão de cobrança e pegadinha\nResponder 1, que é a diferença entre os pontos (1, 2) e (1, 3). Essa é a distância na vertical, e as linhas são inclinadas. O caminho mais curto é o perpendicular.\n\nRevisão ativa — responda sem consultar\n1. Como mostrar que duas retas são paralelas?\n2. A distância mudaria se você usasse o ponto (3, 7)?\n\nTransferência — Exercício autoral: calcule a distância entre y = x e y = x + 4.\nCritérios de resposta:\n• Ponto (0, 4) e reta x − y = 0.\n• 4/√2 = 2√2."
+  },
+  {
+    "id": "ufjf_2021_d1_q18",
+    "topicId": "mat_geometria_analitica",
+    "subject": "Matemática",
+    "chapter": "Lugar Geométrico e Equação da Circunferência",
+    "prompt": "Considere duas circunferências concêntricas, C e D, centradas na origem de um sistema de coordenadas cartesianas. Além disso, o raio de C é r_C e o raio de D é r_D, satisfazendo r_C > r_D. As áreas de C e D estão relacionadas da seguinte forma: para qualquer alteração percentual comum de r_C e r_D, a área da circunferência maior se mantém 70% maior que a área da menor. Se a equação da circunferência menor é x² + y² = (100/98)², qual é a equação que representa C depois de uma redução de 2% em r_D?",
+    "options": [
+      {
+        "id": "a",
+        "text": "(1/2)x² + (1/2)y² = 0,7"
+      },
+      {
+        "id": "b",
+        "text": "x² + y² = 1,7"
+      },
+      {
+        "id": "c",
+        "text": "3x² + 3y² = 2,7"
+      },
+      {
+        "id": "d",
+        "text": "0,7x² + 0,7y² = 3,7"
+      },
+      {
+        "id": "e",
+        "text": "0,3x² + 0,3y² = 4,7"
+      }
+    ],
+    "correctOptionId": "b",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 16,
+        "url": "/question-media/oficiais/ufjf-2021-d1/p16.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2021_modulo3_dia_1.pdf",
+      "page": 16,
+      "questionNumber": 18
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2021,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2021/02/PROVA-PISM-2021-DIA_1-M%C3%93DULO_III-SA%C3%9ADE.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2021/03/GABARITO-PISM-2021-OBJETIVA-PISM-III-Dia-1_Retificado.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 18
+    },
+    "explanation": "Gabarito oficial: B · UFJF 2021 · Dia 1 · questão 18.\n\nConceito e pré-requisitos\nEm x² + y² = r², o lado direito é o raio ao quadrado. A área é πr², então a razão entre as áreas é a razão entre os r².\n\nResolução por etapas\n1. Identificar dados: Raio de D: 100/98. Com redução de 2%, multiplica-se por 0,98 = 98/100. O raio novo é 1.\n2. Escolher a estratégia: A variação é comum aos dois raios, e a área maior continua 70% maior que a menor.\n3. Aplicar o conceito: Então r_C² = 1,7 · r_D² = 1,7 · 1 = 1,7.\n4. Justificar: A equação de C é x² + y² = 1,7.\n5. Conferir: Alternativa B.\n\nPadrão de cobrança e pegadinha\nAplicar os 70% ao raio e escrever r_C = 1,7. O enunciado fala em área, e a área depende do raio ao quadrado. Confira também os coeficientes: em A, multiplicar por 2 dá x² + y² = 1,4.\n\nRevisão ativa — responda sem consultar\n1. Por que a razão entre as áreas não muda quando os dois raios encolhem 2%?\n2. Quanto a área diminui quando o raio cai 2%?\n\nTransferência — Exercício autoral: um círculo tem área 44% maior que outro de raio 5. Qual é o raio dele?\nCritérios de resposta:\n• r² = 1,44 · 25 = 36.\n• Raio 6."
+  },
+  {
+    "id": "ufjf_2021_d1_q19",
+    "topicId": "mat_funcoes",
+    "subject": "Matemática",
+    "chapter": "Função Quadrática",
+    "prompt": "Determine a, b, c ∈ ℝ (a ≠ 0) de modo que os pontos P(1, 1), Q(2, 2) e R(4, 2) pertençam ao gráfico da função quadrática y = ax² + bx + c (x ∈ ℝ).",
+    "options": [
+      {
+        "id": "a",
+        "text": "a = −1/3, b = 2 e c = −2/3"
+      },
+      {
+        "id": "b",
+        "text": "a = −1/4, b = 3 e c = −5/3"
+      },
+      {
+        "id": "c",
+        "text": "a = −1, b = 2 e c = −2"
+      },
+      {
+        "id": "d",
+        "text": "a = −4/3, b = 7 e c = −3"
+      },
+      {
+        "id": "e",
+        "text": "a = −3, b = 2 e c = −2/3"
+      }
+    ],
+    "correctOptionId": "a",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 16,
+        "url": "/question-media/oficiais/ufjf-2021-d1/p16.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2021_modulo3_dia_1.pdf",
+      "page": 16,
+      "questionNumber": 19
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2021,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2021/02/PROVA-PISM-2021-DIA_1-M%C3%93DULO_III-SA%C3%9ADE.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2021/03/GABARITO-PISM-2021-OBJETIVA-PISM-III-Dia-1_Retificado.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 19
+    },
+    "explanation": "Gabarito oficial: A · UFJF 2021 · Dia 1 · questão 19.\n\nConceito e pré-requisitos\nSe um ponto está no gráfico, suas coordenadas cumprem a equação. Três pontos dão três equações.\n\nResolução por etapas\n1. Identificar dados: P(1, 1): a + b + c = 1. Q(2, 2): 4a + 2b + c = 2. R(4, 2): 16a + 4b + c = 2.\n2. Escolher a estratégia: Segunda menos primeira: 3a + b = 1. Terceira menos segunda: 12a + 2b = 0, então b = −6a.\n3. Aplicar o conceito: Troque: 3a − 6a = 1, logo a = −1/3 e b = 2.\n4. Justificar: c = 1 − a − b = 1 + 1/3 − 2 = −2/3.\n5. Conferir: Alternativa A.\n\nPadrão de cobrança e pegadinha\nErrar o sinal ao isolar b: de 12a + 2b = 0 vem b = −6a, e não 6a. Para conferir, troque os três pontos na resposta. Aqui, só a letra A já cumpre a + b + c = 1.\n\nRevisão ativa — responda sem consultar\n1. Q e R têm o mesmo y. Onde fica o vértice?\n2. Por que a tem de ser negativo aqui?\n\nTransferência — Exercício autoral: ache a parábola que passa por (0, 3), (1, 2) e (3, 0), se ela existir.\nCritérios de resposta:\n• O sistema dá a = 0.\n• Os três pontos estão em uma reta, y = 3 − x; não há parábola."
+  },
+  {
+    "id": "ufjf_2021_d1_q20",
+    "topicId": "mat_complexos_polinomios",
+    "subject": "Matemática",
+    "chapter": "Equações Polinomiais",
+    "prompt": "Suponha que existem um único x > 8 e uma fatoração do polinômio\n\np(x) = x³ − 18x² + 104x − 192\n\nem fatores lineares distintos para expressar o produto de três inteiros positivos. Seja r um desses inteiros. Sabemos que r + 8 é raiz do polinômio D(x) = p(x) − 48 e que D(x) é divisível por x − 10, encontre o menor entre esses três números.",
+    "options": [
+      {
+        "id": "a",
+        "text": "24"
+      },
+      {
+        "id": "b",
+        "text": "12"
+      },
+      {
+        "id": "c",
+        "text": "8"
+      },
+      {
+        "id": "d",
+        "text": "2"
+      },
+      {
+        "id": "e",
+        "text": "1"
+      }
+    ],
+    "correctOptionId": "d",
+    "difficulty": "hard",
+    "originalPages": [
+      {
+        "page": 17,
+        "url": "/question-media/oficiais/ufjf-2021-d1/p17.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2021_modulo3_dia_1.pdf",
+      "page": 17,
+      "questionNumber": 20
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2021,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2021/02/PROVA-PISM-2021-DIA_1-M%C3%93DULO_III-SA%C3%9ADE.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2021/03/GABARITO-PISM-2021-OBJETIVA-PISM-III-Dia-1_Retificado.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 20
+    },
+    "explanation": "Gabarito oficial: D · UFJF 2021 · Dia 1 · questão 20.\n\nConceito e pré-requisitos\nSe um polinômio é divisível por x − a, então a é raiz. E um polinômio do 3º grau com três raízes pode ser escrito como produto de três fatores.\n\nResolução por etapas\n1. Identificar dados: D(x) é divisível por x − 10, então D(10) = 0 e p(10) = 48.\n2. Escolher a estratégia: Dividindo D(x) por x − 10, sobra x² − 8x + 24, que não tem raiz real (Δ = −32). O único x possível é 10.\n3. Aplicar o conceito: Como r + 8 também é raiz de D, r + 8 = 10 e r = 2. Um dos três inteiros é 2.\n4. Justificar: Fatore p(x) = (x − 4)(x − 6)(x − 8). Em x = 10, os fatores valem 6, 4 e 2, com produto 48. O menor é 2.\n5. Conferir: Alternativa D.\n\nPadrão de cobrança e pegadinha\nResponder com uma raiz de p(x), como 8. Os três inteiros são os valores dos fatores em x = 10, e não as raízes 4, 6 e 8.\n\nRevisão ativa — responda sem consultar\n1. Como achar as raízes inteiras de p(x) a partir do termo 192?\n2. O que o teorema do resto diz sobre D(10)?\n\nTransferência — Exercício autoral: q(x) = (x − 1)(x − 3)(x − 5). Para que x os três fatores valem 7, 5 e 3?\nCritérios de resposta:\n• x = 8.\n• q(8) = 105."
+  },
+  {
+    "id": "ufjf_2021_d2_q01",
+    "topicId": "fis_circuitos",
+    "subject": "Física",
+    "chapter": "Resistores",
+    "prompt": "Considere dois resistores cilíndricos de comprimento L₀. O primeiro possui área da seção reta A₁ e resistividade uniforme ρ₁. O segundo, uma área da seção reta A₂ = 2A₁ e resistividade uniforme ρ₂. Para que a potência dissipada nesse segundo resistor dobre de valor, quando submetida a mesma corrente que o primeiro, qual será o valor de ρ₂ quando comparado com ρ₁?",
+    "options": [
+      {
+        "id": "a",
+        "text": "2ρ₁."
+      },
+      {
+        "id": "b",
+        "text": "(1/2)ρ₁."
+      },
+      {
+        "id": "c",
+        "text": "4ρ₁."
+      },
+      {
+        "id": "d",
+        "text": "(1/4)ρ₁."
+      },
+      {
+        "id": "e",
+        "text": "ρ₁."
+      }
+    ],
+    "correctOptionId": "c",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 3,
+        "url": "/question-media/oficiais/ufjf-2021-d2/p03.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2021_modulo3_dia_2.pdf",
+      "page": 3,
+      "questionNumber": 1
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2021,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2021/02/PROVA-PISM-2021-DIA_2-M%C3%93DULO_III-SA%C3%9ADE.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2021/03/GABARITO-PISM-2021-OBJETIVA-PISM-III-Dia-2_Retificado.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 1
+    },
+    "explanation": "Gabarito oficial: C · UFJF 2021 · Dia 2 · questão 1.\n\nConceito e pré-requisitos\nCom a mesma corrente, a potência depende só da resistência: P = R · i². A resistência de um fio é R = ρ · L/A.\n\nResolução por etapas\n1. Identificar dados: Mesma corrente e potência dobrada: R₂ = 2R₁.\n2. Escolher a estratégia: R₁ = ρ₁L₀/A₁ e R₂ = ρ₂L₀/(2A₁).\n3. Aplicar o conceito: Iguale: ρ₂/(2A₁) = 2ρ₁/A₁.\n4. Justificar: ρ₂ = 4ρ₁. Um fator 2 compensa a área maior, e o outro dobra a potência.\n5. Conferir: Alternativa C.\n\nPadrão de cobrança e pegadinha\nParar em 2ρ₁. Esse valor só manteria a potência igual, porque o segundo fio tem o dobro da área.\n\nRevisão ativa — responda sem consultar\n1. E se os dois resistores recebessem a mesma tensão, em vez da mesma corrente?\n2. Como muda a resistência se o comprimento dobra?\n\nTransferência — Exercício autoral: um fio tem o triplo da área e a mesma resistividade e comprimento de outro. Com a mesma corrente, quanto dissipa em relação a ele?\nCritérios de resposta:\n• R cai para um terço.\n• Um terço da potência."
+  },
+  {
+    "id": "ufjf_2021_d2_q02",
+    "topicId": "fis_ondas_fundamentos",
+    "subject": "Física",
+    "chapter": "Conceitos Básicos",
+    "prompt": "Um pêndulo simples descreve um comportamento oscilatório que pode ser exibido por uma função senoidal do tipo: A(t) = A₀ sen(wt + θ) como no gráfico abaixo, onde cada subdivisão ao longo do eixo dos tempos (eixo horizontal) equivale a π/2 segundos. Qual das alternativas abaixo descreve as seguintes propriedades da função senoidal e do pêndulo: amplitude do movimento oscilatório, período de oscilação, o comprimento do pêndulo e os dois instantes iniciais e consecutivos onde a velocidade do pêndulo é máxima? Suponha que a aceleração da gravidade onde foi feito o experimento tenha o valor g = 10 m/s² e considere π = 3,14.",
+    "options": [
+      {
+        "id": "a",
+        "text": "0,2 m; 4π s; 40 m; 0 s e π s."
+      },
+      {
+        "id": "b",
+        "text": "0,1 m; 2π s; 10 m; 0 s e π/2 s."
+      },
+      {
+        "id": "c",
+        "text": "0,1 m; 2π s; 10 m; π/2 s e 3π/2 s."
+      },
+      {
+        "id": "d",
+        "text": "0,2 m; 2π s; 10 m; π/2 s e π s."
+      },
+      {
+        "id": "e",
+        "text": "0,1 m; 8π s; 160 m; 0 s e 2π s."
+      }
+    ],
+    "correctOptionId": "c",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 3,
+        "url": "/question-media/oficiais/ufjf-2021-d2/p03.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2021_modulo3_dia_2.pdf",
+      "page": 3,
+      "questionNumber": 2
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2021,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2021/02/PROVA-PISM-2021-DIA_2-M%C3%93DULO_III-SA%C3%9ADE.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2021/03/GABARITO-PISM-2021-OBJETIVA-PISM-III-Dia-2_Retificado.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 2
+    },
+    "explanation": "Gabarito oficial: C · UFJF 2021 · Dia 2 · questão 2.\n\nConceito e pré-requisitos\nA amplitude vai do centro até o pico. O período é o tempo de um ciclo completo. O pêndulo é mais rápido quando passa pelo centro.\n\nResolução por etapas\n1. Identificar dados: Amplitude: o gráfico vai de −0,1 m a 0,1 m, e o centro é zero. A₀ = 0,1 m.\n2. Escolher a estratégia: Período: de um pico (0 s) ao seguinte (6,28 s). T = 2π s.\n3. Aplicar o conceito: Comprimento: T = 2π√(L/g). Com T = 2π, √(L/10) = 1 e L = 10 m.\n4. Justificar: Velocidade máxima no centro: a curva cruza o zero em 1,57 s e 4,71 s, ou seja, π/2 s e 3π/2 s.\n5. Conferir: Alternativa C.\n\nPadrão de cobrança e pegadinha\nTomar 0,2 m como amplitude, que é a distância entre os dois extremos. Outro erro é achar que a velocidade é máxima no pico: ali o pêndulo para por um instante e volta.\n\nRevisão ativa — responda sem consultar\n1. Onde a aceleração é máxima?\n2. O que muda no período se a amplitude cair pela metade?\n\nTransferência — Exercício autoral: que comprimento tem um pêndulo de período 2 s, com g = 10 m/s² e π² = 10?\nCritérios de resposta:\n• L = gT²/(4π²).\n• 1 m.",
+    "figures": [
+      {
+        "url": "/question-media/figuras/ufjf_2021_d2_q02-1.webp"
+      }
+    ]
+  },
+  {
+    "id": "ufjf_2021_d2_q03",
+    "topicId": "fis_eletromagnetismo",
+    "subject": "Física",
+    "chapter": "Indução Eletromagnética: Lei de Lenz",
+    "prompt": "Um circuito retangular feito de material condutor ideal está posicionado com sua área perpendicularmente ao eixo de um imã estático, como mostra a figura (a). Mantendo o circuito parado, afasta-se o imã, perpendicularmente à área do circuito com uma velocidade v₀ (figura (b)), a diferença de potencial V_ab entre os finais do circuito é medida.\n\nCom base no descrito acima, algumas afirmações são feitas:\n\nI. V_ab é nula, independentemente da velocidade com que o imã é afastado do circuito, já que o circuito e o imã não estão conectados.\nII. V_ab aumenta, porque como há uma diminuição do fluxo do campo magnético, isto gerará uma corrente induzida e esta corrente induzida gera uma força eletromotriz, V_ab.\nIII. V_ab diminui, porque como há uma diminuição do fluxo do campo magnético, isto gerará uma corrente induzida e esta corrente induzida gera uma força eletromotriz, V_ab.\nIV. O valor de V_ab dependente da velocidade v₀ com que o imã se move.\n\nPodemos afirmar que:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Somente a primeira afirmação está correta."
+      },
+      {
+        "id": "b",
+        "text": "Há duas afirmações corretas."
+      },
+      {
+        "id": "c",
+        "text": "Há somente uma afirmação incorreta."
+      },
+      {
+        "id": "d",
+        "text": "Todas as afirmações estão incorretas."
+      },
+      {
+        "id": "e",
+        "text": "Somente a última afirmação está correta."
+      }
+    ],
+    "correctOptionId": "b",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 4,
+        "url": "/question-media/oficiais/ufjf-2021-d2/p04.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2021_modulo3_dia_2.pdf",
+      "page": 4,
+      "questionNumber": 3
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2021,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2021/02/PROVA-PISM-2021-DIA_2-M%C3%93DULO_III-SA%C3%9ADE.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2021/03/GABARITO-PISM-2021-OBJETIVA-PISM-III-Dia-2_Retificado.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 3
+    },
+    "explanation": "Gabarito oficial: B · UFJF 2021 · Dia 2 · questão 3.\n\nConceito e pré-requisitos\nQuando o fluxo magnético em um circuito muda, aparece uma força eletromotriz induzida. Quanto mais rápida a mudança, maior ela é.\n\nResolução por etapas\n1. Identificar dados: Parado, o ímã não muda o fluxo, e V_ab é zero. Ao se afastar, o fluxo diminui e surge V_ab.\n2. Escolher a estratégia: I é falsa: a indução não precisa de contato. II é verdadeira: V_ab sai de zero e aumenta. III é falsa pelo mesmo motivo.\n3. Aplicar o conceito: IV é verdadeira: afastar mais rápido muda o fluxo mais depressa e aumenta V_ab.\n4. Justificar: Há duas afirmações corretas, II e IV. Repare que, a rigor, a mudança do fluxo cria a força eletromotriz, e ela é que move a corrente; a prova inverteu a ordem dessas duas, mas manteve II como certa.\n5. Conferir: Alternativa B.\n\nPadrão de cobrança e pegadinha\nAchar que o fluxo diminui e, por isso, V_ab também diminui. V_ab depende da variação do fluxo, e não do valor dele.\n\nRevisão ativa — responda sem consultar\n1. O que acontece com V_ab se o ímã parar longe do circuito?\n2. Aproximar o ímã muda o quê na tensão induzida?\n\nTransferência — Exercício autoral: o fluxo em uma espira cai de 0,6 Wb para 0,2 Wb em 0,1 s. Qual é a força eletromotriz média?\nCritérios de resposta:\n• Variação de 0,4 Wb.\n• 0,4/0,1 = 4 V.",
+    "figures": [
+      {
+        "url": "/question-media/figuras/ufjf_2021_d2_q03-1.webp"
+      }
+    ]
+  },
+  {
+    "id": "ufjf_2021_d2_q04",
+    "topicId": "fis_ondulatoria",
+    "subject": "Física",
+    "chapter": "Reflexão, Eco, Reverberação e Refração de Ondas",
+    "prompt": "O som é uma onda mecânica longitudinal, portanto necessita de um meio material para se propagar. Assim, dependendo do tipo de meio material (gás, líquido ou sólido), a velocidade de propagação da onda sonora é diferente. Exemplos são: velocidade do som no ar 340m/s e a velocidade do som na água 1450m/s. Além disso, quando dois sons incidem sobre o ouvido do observador com uma diferença de tempo pequena, é impossível distinguir as fontes sonoras. Assim, o menor intervalo de tempo entre chegada de duas ondas (persistência da audição) é considerado da ordem de 0,1s para que possam ser percebidas por humanos. A Figura abaixo ilustra uma onda sonora que é emitida ao mesmo instante no ar e água por uma fonte (A) e chega a um observador (O) por dois caminhos distintos. Qual deve ser a faixa de valores para distância d a ser evitada de tal forma que o observador possa distinguir os dois sons? Observação: não leve em consideração qualquer outro efeito que a onda sonora possa ter nas interfaces entre ar/água e água/vidro, ou mesmo variação de pressão e/ou temperatura.",
+    "options": [
+      {
+        "id": "a",
+        "text": "entre 1377,5m e 1522,5m"
+      },
+      {
+        "id": "b",
+        "text": "entre 1250,0m e 1650m"
+      },
+      {
+        "id": "c",
+        "text": "entre 340m e 1360m"
+      },
+      {
+        "id": "d",
+        "text": "entre 323m e 357m"
+      },
+      {
+        "id": "e",
+        "text": "entre 646m e 714m"
+      }
+    ],
+    "correctOptionId": "a",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 5,
+        "url": "/question-media/oficiais/ufjf-2021-d2/p05.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2021_modulo3_dia_2.pdf",
+      "page": 5,
+      "questionNumber": 4
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2021,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2021/02/PROVA-PISM-2021-DIA_2-M%C3%93DULO_III-SA%C3%9ADE.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2021/03/GABARITO-PISM-2021-OBJETIVA-PISM-III-Dia-2_Retificado.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 4
+    },
+    "explanation": "Gabarito oficial: A · UFJF 2021 · Dia 2 · questão 4.\n\nConceito e pré-requisitos\nPara ouvir dois sons separados, a diferença entre os tempos de chegada precisa ser de pelo menos 0,1 s.\n\nResolução por etapas\n1. Identificar dados: Pelo ar: 680/340 = 2 s.\n2. Escolher a estratégia: Pela água, o som desce d e sobe d: t = 2d/1450.\n3. Aplicar o conceito: Os sons se confundem se a água levar entre 1,9 s e 2,1 s.\n4. Justificar: d = 725 · 1,9 = 1377,5 m até d = 725 · 2,1 = 1522,5 m. Essa é a faixa a evitar.\n5. Conferir: Alternativa A.\n\nPadrão de cobrança e pegadinha\nEsquecer que o caminho na água é 2d. Outro erro é pensar só em 1,9 s: o som da água pode chegar antes ou depois do som do ar, e por isso há uma faixa.\n\nRevisão ativa — responda sem consultar\n1. Para que valor de d os dois sons chegam juntos?\n2. Se d = 1000 m, qual som chega primeiro?\n\nTransferência — Exercício autoral: a que distância mínima de um paredão você ouve o eco da sua voz separado? Use 340 m/s e 0,1 s.\nCritérios de resposta:\n• Ida e volta: 2d = 340 · 0,1.\n• 17 m.",
+    "figures": [
+      {
+        "url": "/question-media/figuras/ufjf_2021_d2_q04-1.webp"
+      }
+    ]
+  },
+  {
+    "id": "ufjf_2021_d2_q05",
+    "topicId": "fis_fisica_moderna",
+    "subject": "Física",
+    "chapter": "Noções Básicas de Física Quântica",
+    "prompt": "Um modelo atômico aceito é o de Niels Bohr (1885-1982), que propõe que as órbitas dos elétrons são específicas e estacionárias, ocupando somente níveis quantizados de energia. Além disso, ele afirma que é possível que o elétron mude de órbita tal que a diferença de energia entre as órbitas seja fornecida (ou emitida) por um fóton com energia igual a esta diferença. No caso do átomo de hidrogênio os níveis de energia associados às órbitas estacionárias são obtidos pela relação:\n\nE = −13,6 eV/n²\n\nO nível mais interno (n = 1) possui energia −13,6 eV, o próximo nível (n = 2) é −3,4 eV, o terceiro (n = 3) é −1,51 eV e assim por diante.\n\nCaso o elétron do átomo de hidrogênio passe do primeiro para o terceiro nível de energia qual alternativa é a correta? (Considere que a constante de Planck seja igual a h = 4,135 × 10⁻¹⁵ eV·s.)",
+    "options": [
+      {
+        "id": "a",
+        "text": "absorver um fóton com frequência aproximada de 2,92 × 10¹⁵ Hertz."
+      },
+      {
+        "id": "b",
+        "text": "absorver um fóton com frequência aproximada de 5,84 × 10¹⁵ Hertz."
+      },
+      {
+        "id": "c",
+        "text": "absorver um fóton com frequência aproximada de 1,46 × 10¹⁵ Hertz."
+      },
+      {
+        "id": "d",
+        "text": "emitir um fóton com frequência aproximada de 5,84 × 10¹⁵ Hertz."
+      },
+      {
+        "id": "e",
+        "text": "emitir um fóton com frequência aproximada de 2,92 × 10¹⁵ Hertz."
+      }
+    ],
+    "correctOptionId": "a",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 5,
+        "url": "/question-media/oficiais/ufjf-2021-d2/p05.webp"
+      },
+      {
+        "page": 6,
+        "url": "/question-media/oficiais/ufjf-2021-d2/p06.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2021_modulo3_dia_2.pdf",
+      "page": 5,
+      "questionNumber": 5
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2021,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2021/02/PROVA-PISM-2021-DIA_2-M%C3%93DULO_III-SA%C3%9ADE.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2021/03/GABARITO-PISM-2021-OBJETIVA-PISM-III-Dia-2_Retificado.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 5
+    },
+    "explanation": "Gabarito oficial: A · UFJF 2021 · Dia 2 · questão 5.\n\nConceito e pré-requisitos\nPara subir de nível, o elétron absorve um fóton. Para descer, emite. A energia do fóton é a diferença entre os níveis: E = h · f.\n\nResolução por etapas\n1. Identificar dados: Do primeiro para o terceiro nível, o elétron sobe. Ele absorve um fóton, e D e E caem.\n2. Escolher a estratégia: Energia: −1,51 − (−13,6) = 12,09 eV.\n3. Aplicar o conceito: Frequência: f = E/h = 12,09/(4,135 × 10⁻¹⁵).\n4. Justificar: f ≈ 2,92 × 10¹⁵ Hz.\n5. Conferir: Alternativa A.\n\nPadrão de cobrança e pegadinha\nErrar o sinal e concluir que a energia diminui. −1,51 é maior que −13,6: o elétron fica mais longe do núcleo e com mais energia.\n\nRevisão ativa — responda sem consultar\n1. Qual é a energia para arrancar o elétron do primeiro nível?\n2. O que acontece na volta do terceiro para o primeiro nível?\n\nTransferência — Exercício autoral: calcule a energia do fóton emitido quando o elétron cai do nível 2 para o 1.\nCritérios de resposta:\n• −3,4 − (−13,6).\n• 10,2 eV."
+  },
+  {
+    "id": "ufjf_2021_d2_q06",
+    "topicId": "qui_equilibrio",
+    "subject": "Química",
+    "chapter": "Deslocamento de Equilíbrio",
+    "prompt": "O ácido clorídrico e o hidróxido de sódio, ambos os compostos comercializados com os nomes de ácido muriático e soda cáustica, respectivamente, podem reagir entre si quando em solução aquosa, formando um sal e água, numa reação de neutralização, como descrito abaixo:\n\nHCl(aq) + NaOH(aq) → NaCl(aq) + H₂O(l)   ΔH < 0\n\nA partir da reação de neutralização, assinale a alternativa CORRETA.",
+    "options": [
+      {
+        "id": "a",
+        "text": "A reação direta é endotérmica, com liberação de energia."
+      },
+      {
+        "id": "b",
+        "text": "A diminuição da temperatura favorece a reação direta."
+      },
+      {
+        "id": "c",
+        "text": "O aumento da concentração de NaCl(aq) favorecerá a reação direta."
+      },
+      {
+        "id": "d",
+        "text": "A diminuição da concentração de HCl(aq) favorece a reação direta."
+      },
+      {
+        "id": "e",
+        "text": "O aumento da temperatura aumentará também o valor da constante de equilíbrio."
+      }
+    ],
+    "correctOptionId": "b",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 7,
+        "url": "/question-media/oficiais/ufjf-2021-d2/p07.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2021_modulo3_dia_2.pdf",
+      "page": 7,
+      "questionNumber": 6
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2021,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2021/02/PROVA-PISM-2021-DIA_2-M%C3%93DULO_III-SA%C3%9ADE.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2021/03/GABARITO-PISM-2021-OBJETIVA-PISM-III-Dia-2_Retificado.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 6
+    },
+    "explanation": "Gabarito oficial: B · UFJF 2021 · Dia 2 · questão 6.\n\nConceito e pré-requisitos\nPelo princípio de Le Chatelier, o sistema reage contra a mudança. Se você retira calor, ele favorece o lado que libera calor.\n\nResolução por etapas\n1. Identificar dados: ΔH < 0: a reação direta é exotérmica. O calor age como um produto.\n2. Escolher a estratégia: Baixar a temperatura retira calor, e o equilíbrio vai para a direita. B está correta.\n3. Aplicar o conceito: A: endotérmica absorve energia, e aqui ela é liberada.\n4. Justificar: C e D: pôr mais produto ou retirar reagente desloca para a esquerda. E: aquecer uma reação exotérmica diminui a constante.\n5. Conferir: Alternativa B.\n\nPadrão de cobrança e pegadinha\nConfundir velocidade com equilíbrio. Aquecer acelera a reação, mas em reação exotérmica diminui o rendimento no equilíbrio.\n\nRevisão ativa — responda sem consultar\n1. Qual é o único fator que muda a constante de equilíbrio?\n2. Que efeito tem um catalisador sobre o equilíbrio?\n\nTransferência — Exercício autoral: na síntese da amônia, N₂ + 3 H₂ ⇌ 2 NH₃ com ΔH < 0, o que aumentar a pressão e a temperatura fazem com o rendimento?\nCritérios de resposta:\n• Mais pressão favorece a amônia, que tem menos mols de gás.\n• Mais temperatura diminui o rendimento."
+  },
+  {
+    "id": "ufjf_2021_d2_q07",
+    "topicId": "qui_oxirreducao",
+    "subject": "Química",
+    "chapter": "Processos de Oxirredução",
+    "prompt": "A hematita (Fe₂O₃) é um mineral da classe dos óxidos de ferro. Esse óxido pode ser encontrado nos solos, rochas e em depósitos ferríferos do Brasil. A partir da hematita podemos obter o ferro metálico, como é indicado pela equação a seguir:\n\nFe₂O₃(s) + CO(g) → Fe(s) + CO₂(g)\n\nA equação química acima NÃO está balanceada.\n\nIndique a alternativa que apresenta CORRETAMENTE os coeficientes de acerto da equação para cada substância, respectivamente, assim como o agente redutor da reação.",
+    "options": [
+      {
+        "id": "a",
+        "text": "3, 2, 6, 2, CO(g)."
+      },
+      {
+        "id": "b",
+        "text": "1, 3, 2, 3, CO(g)."
+      },
+      {
+        "id": "c",
+        "text": "1, 3, 1, 3, CO₂(g)."
+      },
+      {
+        "id": "d",
+        "text": "1, 3, 3, 1, Fe₂O₃(s)."
+      },
+      {
+        "id": "e",
+        "text": "3, 2, 6, 2, Fe₂O₃(s)."
+      }
+    ],
+    "correctOptionId": "b",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 7,
+        "url": "/question-media/oficiais/ufjf-2021-d2/p07.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2021_modulo3_dia_2.pdf",
+      "page": 7,
+      "questionNumber": 7
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2021,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2021/02/PROVA-PISM-2021-DIA_2-M%C3%93DULO_III-SA%C3%9ADE.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2021/03/GABARITO-PISM-2021-OBJETIVA-PISM-III-Dia-2_Retificado.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 7
+    },
+    "explanation": "Gabarito oficial: B · UFJF 2021 · Dia 2 · questão 7.\n\nConceito e pré-requisitos\nAgente redutor é quem doa elétrons e sai oxidado. Ele aparece entre os reagentes.\n\nResolução por etapas\n1. Identificar dados: Ferro: 2 átomos em Fe₂O₃ pedem 2 Fe.\n2. Escolher a estratégia: Cada CO leva um oxigênio e vira CO₂. São 3 oxigênios, então 3 CO e 3 CO₂.\n3. Aplicar o conceito: Equação: 1 Fe₂O₃ + 3 CO → 2 Fe + 3 CO₂. Coeficientes 1, 3, 2, 3.\n4. Justificar: O carbono vai de +2 para +4: o CO se oxida e é o agente redutor. O ferro vai de +3 para 0.\n5. Conferir: Alternativa B.\n\nPadrão de cobrança e pegadinha\nApontar o Fe₂O₃ como redutor porque ele sofre redução. É o contrário: quem sofre redução é o agente oxidante.\n\nRevisão ativa — responda sem consultar\n1. Por que C não pode estar certa, mesmo sem balancear?\n2. Quantos elétrons cada átomo de ferro recebe?\n\nTransferência — Exercício autoral: balanceie Al + Fe₂O₃ → Al₂O₃ + Fe e indique o agente redutor.\nCritérios de resposta:\n• 2, 1, 1, 2.\n• O alumínio, que vai de 0 para +3."
+  },
+  {
+    "id": "ufjf_2021_d2_q08",
+    "topicId": "qui_cinetica",
+    "subject": "Química",
+    "chapter": "Cinética Química",
+    "prompt": "Quando o ferro metálico entra em contato com ácido clorídrico (HCl), à temperatura constante, reage rapidamente formando o gás hidrogênio (H₂), como é indicado pela equação:\n\n2 Fe(s) + 6 HCl(aq) → 2 FeCl₃(aq) + 3 H₂(g)\n\nSabendo-se que em 30 segundos de reação foram consumidos 12 mol de HCl, qual o número de mols do gás hidrogênio (H₂) produzidos em 5 minutos?",
+    "options": [
+      {
+        "id": "a",
+        "text": "60 mol"
+      },
+      {
+        "id": "b",
+        "text": "30 mol"
+      },
+      {
+        "id": "c",
+        "text": "6 mol"
+      },
+      {
+        "id": "d",
+        "text": "18 mol"
+      },
+      {
+        "id": "e",
+        "text": "11 mol"
+      }
+    ],
+    "correctOptionId": "a",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 7,
+        "url": "/question-media/oficiais/ufjf-2021-d2/p07.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2021_modulo3_dia_2.pdf",
+      "page": 7,
+      "questionNumber": 8
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2021,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2021/02/PROVA-PISM-2021-DIA_2-M%C3%93DULO_III-SA%C3%9ADE.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2021/03/GABARITO-PISM-2021-OBJETIVA-PISM-III-Dia-2_Retificado.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 8
+    },
+    "explanation": "Gabarito oficial: A · UFJF 2021 · Dia 2 · questão 8.\n\nConceito e pré-requisitos\nAs quantidades que reagem seguem os coeficientes da equação. Com velocidade constante, o dobro do tempo dá o dobro do produto.\n\nResolução por etapas\n1. Identificar dados: Coeficientes: 6 HCl formam 3 H₂, ou seja, 2 para 1.\n2. Escolher a estratégia: Em 30 s: 12 mol de HCl formam 6 mol de H₂.\n3. Aplicar o conceito: 5 minutos são 300 s, ou 10 intervalos de 30 s.\n4. Justificar: 6 · 10 = 60 mol de H₂, se a velocidade se mantiver, como a questão supõe.\n5. Conferir: Alternativa A.\n\nPadrão de cobrança e pegadinha\nParar em 6 mol, que é a produção de 30 s. Ou multiplicar só por 5, esquecendo que cada minuto tem dois intervalos de 30 s, e chegar a 30 mol.\n\nRevisão ativa — responda sem consultar\n1. Qual é a velocidade de formação do H₂ em mol/min?\n2. Na prática, por que a reação fica mais lenta com o tempo?\n\nTransferência — Exercício autoral: em N₂ + 3 H₂ → 2 NH₃, o H₂ é gasto a 9 mol/min. A que velocidade se forma o NH₃?\nCritérios de resposta:\n• Proporção 3 para 2.\n• 6 mol/min."
+  },
+  {
+    "id": "ufjf_2021_d2_q09",
+    "topicId": "qui_organica_fundamentos",
+    "subject": "Química",
+    "chapter": "Isomeria",
+    "prompt": "A seguir estão apresentadas quatro estruturas químicas de compostos orgânicos. Sobre elas são feitas as seguintes afirmações:\n\nI - O composto B pode ser formado a partir da reação de redução do composto A.\nII - Os compostos B e C apresentam isomeria de posição.\nIII - Os compostos A e C apresentam isomeria de função.\nIV - Reação de oxidação do composto A com KMnO₄ levará a formação do composto D.\n\nAssinale a alternativa que apresenta todas as afirmações CORRETAS.",
+    "options": [
+      {
+        "id": "a",
+        "text": "I, II e III"
+      },
+      {
+        "id": "b",
+        "text": "II e III"
+      },
+      {
+        "id": "c",
+        "text": "I e IV"
+      },
+      {
+        "id": "d",
+        "text": "III e IV"
+      },
+      {
+        "id": "e",
+        "text": "II e IV"
+      }
+    ],
+    "correctOptionId": "d",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 8,
+        "url": "/question-media/oficiais/ufjf-2021-d2/p08.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2021_modulo3_dia_2.pdf",
+      "page": 8,
+      "questionNumber": 9
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2021,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2021/02/PROVA-PISM-2021-DIA_2-M%C3%93DULO_III-SA%C3%9ADE.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2021/03/GABARITO-PISM-2021-OBJETIVA-PISM-III-Dia-2_Retificado.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 9
+    },
+    "explanation": "Gabarito oficial: D · UFJF 2021 · Dia 2 · questão 9.\n\nConceito e pré-requisitos\nIsômeros têm a mesma fórmula molecular. Se muda a função, a isomeria é de função. Se muda só o lugar do grupo, é de posição.\n\nResolução por etapas\n1. Identificar dados: Nomeie: A é butan-2-ol, B é butan-1-ol, C é um éter de quatro carbonos e D é butanona. A, B e C têm fórmula C₄H₁₀O.\n2. Escolher a estratégia: I é falsa: A e B já são álcoois; trocar o lugar do OH não é redução. II é falsa: B é álcool e C é éter, então a isomeria é de função.\n3. Aplicar o conceito: III é verdadeira: A é álcool e C é éter, com a mesma fórmula.\n4. Justificar: IV é verdadeira: A é álcool secundário, e sua oxidação com KMnO₄ dá uma cetona, a butanona, que é D.\n5. Conferir: Alternativa D.\n\nPadrão de cobrança e pegadinha\nAceitar II porque o oxigênio muda de lugar. Quando ele sai da ponta e fica entre dois carbonos, a função passa a ser outra.\n\nRevisão ativa — responda sem consultar\n1. Que par da figura é de isômeros de posição?\n2. O que se forma na oxidação de B?\n\nTransferência — Exercício autoral: escreva um isômero de função da butanona e diga a função dele.\nCritérios de resposta:\n• Fórmula C₄H₈O.\n• Butanal, um aldeído.",
+    "figures": [
+      {
+        "url": "/question-media/figuras/ufjf_2021_d2_q09-1.webp"
+      }
+    ]
+  },
+  {
+    "id": "ufjf_2021_d2_q10",
+    "topicId": "qui_organica_reacoes",
+    "subject": "Química",
+    "chapter": "Reações de Adição",
+    "prompt": "Observe o esquema reacional abaixo:\n\nSobre essas reações, é CORRETO afirmar:",
+    "options": [
+      {
+        "id": "a",
+        "text": "O produto A é o 1-butanol."
+      },
+      {
+        "id": "b",
+        "text": "Todas as reações são de substituição."
+      },
+      {
+        "id": "c",
+        "text": "O produto B é o 1-cloro-butano."
+      },
+      {
+        "id": "d",
+        "text": "A reação que leva ao produto C é uma reação de hidratação."
+      },
+      {
+        "id": "e",
+        "text": "O produto D é o 1,2-dibromo-butano."
+      }
+    ],
+    "correctOptionId": "e",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 8,
+        "url": "/question-media/oficiais/ufjf-2021-d2/p08.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2021_modulo3_dia_2.pdf",
+      "page": 8,
+      "questionNumber": 10
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2021,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2021/02/PROVA-PISM-2021-DIA_2-M%C3%93DULO_III-SA%C3%9ADE.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2021/03/GABARITO-PISM-2021-OBJETIVA-PISM-III-Dia-2_Retificado.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 10
+    },
+    "explanation": "Gabarito oficial: E · UFJF 2021 · Dia 2 · questão 10.\n\nConceito e pré-requisitos\nNa adição, a ligação dupla se abre e cada carbono dela recebe um átomo ou grupo. Pela regra de Markovnikov, o H vai para o carbono que já tem mais hidrogênios.\n\nResolução por etapas\n1. Identificar dados: O composto do centro é o but-1-eno: CH₂=CH–CH₂–CH₃. As quatro reações são de adição, e B cai.\n2. Escolher a estratégia: Com Br₂, um bromo entra no carbono 1 e outro no 2: 1,2-dibromobutano. E está correta.\n3. Aplicar o conceito: Com H₂O, o OH vai para o carbono 2: butan-2-ol, e não 1-butanol. Com HCl, o Cl vai para o carbono 2: 2-clorobutano.\n4. Justificar: Com H₂ e platina, ocorre hidrogenação, e o produto é o butano. Hidratação é a reação com água, que forma A.\n5. Conferir: Alternativa E.\n\nPadrão de cobrança e pegadinha\nPôr o OH e o Cl na ponta da cadeia. É o H que vai para o carbono 1, que já tem mais hidrogênios.\n\nRevisão ativa — responda sem consultar\n1. Por que a regra de Markovnikov não faz diferença com o Br₂?\n2. Que produtos teria o but-2-eno com HCl?\n\nTransferência — Exercício autoral: dê o produto principal do propeno com HBr.\nCritérios de resposta:\n• O H vai para o CH₂.\n• 2-bromopropano.",
+    "figures": [
+      {
+        "url": "/question-media/figuras/ufjf_2021_d2_q10-1.webp"
+      }
+    ]
+  },
+  {
+    "id": "ufjf_2021_d2_q11",
+    "topicId": "geo_globalizacao_economica",
+    "subject": "Geografia",
+    "chapter": "Desigualdades Globais",
+    "prompt": "Analise a figura abaixo. Ela foi retirada de um cartaz utilizado em um recente protesto nos EUA.\n\n[Cartaz com as palavras “Black Lives Matter” em letras pretas grandes. Abaixo delas, um punho fechado e erguido.]\n(www.blacklivesmatter.com)\n\nO movimento intitulado “Black Lives Matter” (tradução: Vidas Negras Importam) surgiu nos Estados Unidos da América em função do aumento de mortes de pessoas negras por policiais brancos e a luta pelos direitos humanos da comunidade negra. Sobre o racismo nos EUA, é CORRETO afirmar que:",
+    "options": [
+      {
+        "id": "a",
+        "text": "O movimento civil Black Lives Matter, recentemente criado nos EUA, trouxe a público o problema do racismo nos EUA, que até então era desconhecido para a maior parte da comunidade internacional."
+      },
+      {
+        "id": "b",
+        "text": "É um problema histórico dos Estados Unidos. Durante parte do século 20, negros e brancos viveram em uma sociedade completamente segregada. A situação era mais grave nos estados do sul."
+      },
+      {
+        "id": "c",
+        "text": "Trata-se de um problema recente, que surgiu na esteira da eleição de Donald Trump, em 2016, para o cargo de presidente dos EUA, o que desencadeou atos racistas em diversos estados americanos."
+      },
+      {
+        "id": "d",
+        "text": "O racismo teve fim, somente, com término do modelo econômico escravocrata no Sul dos EUA e que foi propiciado pela Guerra Civil (Guerra da Secessão) que se deu nos anos de 1861 e 1865."
+      },
+      {
+        "id": "e",
+        "text": "Com o término da segregação racial nos EUA deu-se origem a outros formatos de racismo, como o racismo reverso, que desencadearam os recentes conflitos entre policiais e pessoas negras."
+      }
+    ],
+    "correctOptionId": "b",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 9,
+        "url": "/question-media/oficiais/ufjf-2021-d2/p09.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2021_modulo3_dia_2.pdf",
+      "page": 9,
+      "questionNumber": 11
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2021,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2021/02/PROVA-PISM-2021-DIA_2-M%C3%93DULO_III-SA%C3%9ADE.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2021/03/GABARITO-PISM-2021-OBJETIVA-PISM-III-Dia-2_Retificado.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 11
+    },
+    "explanation": "Gabarito oficial: B · UFJF 2021 · Dia 2 · questão 11.\n\nConceito e pré-requisitos\nNos Estados Unidos, leis estaduais do Sul separaram negros e brancos em escolas, ônibus e outros lugares até os anos 1960. Eram as leis Jim Crow.\n\nResolução por etapas\n1. Identificar dados: Procure a alternativa que combina com essa história.\n2. Escolher a estratégia: B diz que o problema é histórico, que houve segregação em parte do século 20 e que o Sul era pior. Está correta.\n3. Aplicar o conceito: A: o racismo nos EUA já era conhecido no mundo, por exemplo pela luta de Martin Luther King. C: o problema é muito anterior a 2016.\n4. Justificar: D: o fim da escravidão, em 1865, não acabou com o racismo; as leis de segregação vieram depois. E: “racismo reverso” não explica a violência policial contra pessoas negras.\n5. Conferir: Alternativa B.\n\nPadrão de cobrança e pegadinha\nLigar o começo do movimento ao começo do problema. O Black Lives Matter surgiu em 2013, mas denuncia algo que vem da escravidão.\n\nRevisão ativa — responda sem consultar\n1. O que fez a Lei dos Direitos Civis, de 1964?\n2. Que morte levou milhões de pessoas às ruas em 2020?\n\nTransferência — Exercício autoral: compare, em duas frases, a segregação por lei nos EUA com o racismo no Brasil depois de 1888.\nCritérios de resposta:\n• Nos EUA, a separação estava escrita em leis.\n• No Brasil não houve lei igual, mas faltaram terra, escola e trabalho."
+  },
+  {
+    "id": "ufjf_2021_d2_q12",
+    "topicId": "geo_geopolitica_regional",
+    "subject": "Geografia",
+    "chapter": "Tensões Geopolíticas na Europa",
+    "prompt": "O conflito de Nagorno-Karabakh “liga simbolicamente um cadáver insepulto da dissolução da União Soviética a uma das relações geopolíticas mais complexas do mundo, entre a Rússia de Vladimir Putin e a Turquia de Recep Tayyip Erdogan. (...) Nagorno-Karabakh era um pedaço de maioria armênia no Azerbaijão, assim como Naktchivan era uma região azeri encravada na Armênia. (...) Em julho deste ano, as tensões voltaram a ficar altas, com mortes na região e ameaças bizarras: os azeris disseram que poderiam bombardear a central nuclear de Mestamor, que fornece um terço da energia do país vizinho, enquanto relatos davam conta de que Yerevan poderia destruir a represa de Mingatchvir e inundar parte do Azerbaijão”.\n(Adaptado de Folha de S.Paulo, set. 2020)\n\nSobre o atual conflito em torno do controle sobre Nagorno-Karabakh é CORRETO afirmar que:",
+    "options": [
+      {
+        "id": "a",
+        "text": "O conflito entre Armênia e Azerbaijão pelo controle de Nagorno-Karabakh envolve interesses geopolíticos da Rússia e da Turquia, divergências étnico-religiosas e movimentos separatistas"
+      },
+      {
+        "id": "b",
+        "text": "O conflito armado entre Rússia e Turquia pelo controle de Nagorno-Karabakh é uma herança da Guerra Fria e envolve interesses geopolíticos dos EUA pelas jazidas de petróleo no mar Cáspio."
+      },
+      {
+        "id": "c",
+        "text": "O conflito pelo controle de Nagorno-Karabakh é consequente de divergências geopolíticas e étnico-religiosas entre a ortodoxia cristã azeris e o fundamentalismo mulçumano xiita armênio."
+      },
+      {
+        "id": "d",
+        "text": "O conflito entre a capital armênia Yerevan e a República Autônoma de Naktchivan pelo controle de Nagorno-Karabakh deriva da disputa pelo controle de navegação no mar Cáspio."
+      },
+      {
+        "id": "e",
+        "text": "O conflito pelo controle de Nagorno-Karabakh conta com a aliança do governo russo de Vladimir Putin ao Azerbaijão e com a aliança do governo turco de Recep T. Erdogan à Armênia."
+      }
+    ],
+    "correctOptionId": "a",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 9,
+        "url": "/question-media/oficiais/ufjf-2021-d2/p09.webp"
+      },
+      {
+        "page": 10,
+        "url": "/question-media/oficiais/ufjf-2021-d2/p10.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2021_modulo3_dia_2.pdf",
+      "page": 9,
+      "questionNumber": 12
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2021,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2021/02/PROVA-PISM-2021-DIA_2-M%C3%93DULO_III-SA%C3%9ADE.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2021/03/GABARITO-PISM-2021-OBJETIVA-PISM-III-Dia-2_Retificado.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 12
+    },
+    "explanation": "Gabarito oficial: A · UFJF 2021 · Dia 2 · questão 12.\n\nConceito e pré-requisitos\nNagorno-Karabakh fica no Azerbaijão, mas tinha maioria armênia e queria se separar. A Turquia apoia o Azerbaijão. A Rússia era aliada da Armênia.\n\nResolução por etapas\n1. Identificar dados: O texto traz os elementos: disputa entre Armênia e Azerbaijão, com Rússia e Turquia por trás.\n2. Escolher a estratégia: Há religião e etnia: armênios são cristãos, e azeris são, na maioria, muçulmanos xiitas. Há também separatismo.\n3. Aplicar o conceito: A reúne tudo isso. Está correta.\n4. Justificar: B põe Rússia e Turquia como lados da guerra. C troca as religiões. D inventa um conflito com Naktchivan, que é azeri. E troca as alianças.\n5. Conferir: Alternativa A.\n\nPadrão de cobrança e pegadinha\nCair na troca de nomes de C e E. Anote ao lado do texto quem está com quem: Turquia com Azerbaijão, Rússia com Armênia.\n\nRevisão ativa — responda sem consultar\n1. Por que o Cáucaso interessa a Rússia e Turquia?\n2. O que aconteceu com a população armênia da região em 2023?\n\nTransferência — Exercício autoral: cite outro conflito que começou com o fim da União Soviética e diga o que o aproxima deste.\nCritérios de resposta:\n• Exemplos: Chechênia, Ossétia do Sul, Transnístria.\n• Fronteiras herdadas da URSS e grupos que querem se separar.",
+    "figures": [
+      {
+        "url": "/question-media/figuras/ufjf_2021_d2_q12-1.webp"
+      }
+    ]
+  },
+  {
+    "id": "ufjf_2021_d2_q13",
+    "topicId": "geo_globalizacao_economica",
+    "subject": "Geografia",
+    "chapter": "Mobilidade Populacional",
+    "prompt": "“O Brasil oficializou a sua saída do Pacto Global para a Migração, adotado por mais de 160 países membros da ONU. A decisão de abandonar o acordo, cujo objetivo é tornar os fluxos migratórios mundiais mais seguros e ordenados, pode impactar negativamente a reputação internacional brasileira. (...) O Brasil está longe de ser destino prioritário para imigrantes. Pelo contrário, para cada migrante internacional no Brasil há pelo menos dois brasileiros no exterior, muitos dos quais em situação de vulnerabilidade. Uma maior troca de informação com países de destino, que está entre as propostas do pacto, seria fundamental para garantir um tratamento digno a esses imigrantes. (...)”\n(Adaptado de El País Brasil, jan. 2019)\n\nSobre a saída do Brasil do Pacto Global para a Migração é CORRETO afirmar que:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Essa decisão não implica impactos negativos para os brasileiros no exterior, os quais compõem um contingente comparativamente menor em relação aos estrangeiros no Brasil."
+      },
+      {
+        "id": "b",
+        "text": "A saída do Brasil do Pacto Global para a Migração é resultante de uma tradicional adesão da diplomacia brasileira por pautas marcadas pelo acolhimento humanitário."
+      },
+      {
+        "id": "c",
+        "text": "A saída do Brasil do Pacto Global para a Migração pode incentivar restrições ainda maiores aos brasileiros no exterior, notadamente em nações que integram a União Europeia."
+      },
+      {
+        "id": "d",
+        "text": "A atual política migratória brasileira afasta o Brasil de nações comandadas por líderes populistas e de extrema direita, como a Itália de Matteo Salvini e a Hungria de Viktor Orbán."
+      },
+      {
+        "id": "e",
+        "text": "A atual política migratória da diplomacia brasileira aproxima o Brasil de nações comandadas por líderes liberais, como a Alemanha de Angela Merkel e da França de Emmanuel Macron."
+      }
+    ],
+    "correctOptionId": "c",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 10,
+        "url": "/question-media/oficiais/ufjf-2021-d2/p10.webp"
+      },
+      {
+        "page": 11,
+        "url": "/question-media/oficiais/ufjf-2021-d2/p11.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2021_modulo3_dia_2.pdf",
+      "page": 10,
+      "questionNumber": 13
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2021,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2021/02/PROVA-PISM-2021-DIA_2-M%C3%93DULO_III-SA%C3%9ADE.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2021/03/GABARITO-PISM-2021-OBJETIVA-PISM-III-Dia-2_Retificado.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 13
+    },
+    "explanation": "Gabarito oficial: C · UFJF 2021 · Dia 2 · questão 13.\n\nConceito e pré-requisitos\nUm acordo multilateral vale nos dois sentidos. Quem sai dele perde também a proteção para os seus cidadãos no exterior.\n\nResolução por etapas\n1. Identificar dados: O texto informa: há pelo menos dois brasileiros no exterior para cada migrante internacional no Brasil.\n2. Escolher a estratégia: O pacto ajudaria a garantir “um tratamento digno a esses imigrantes”. Sem ele, esses brasileiros ficam mais expostos.\n3. Aplicar o conceito: C tira essa consequência: a saída pode incentivar mais restrições aos brasileiros lá fora.\n4. Justificar: A inverte os números. B chama de acolhimento o que é rejeição. D e E erram os aliados: na época, o governo brasileiro se aproximava de Salvini e Orbán, e se afastava de Merkel e Macron.\n5. Conferir: Alternativa C.\n\nPadrão de cobrança e pegadinha\nVer o pacto apenas como porta de entrada para estrangeiros. O texto mostra que o Brasil tem mais gente fora do que recebe.\n\nRevisão ativa — responda sem consultar\n1. O que é multilateralismo?\n2. O Brasil voltou ao pacto depois?\n\nTransferência — Exercício autoral: escreva um argumento a favor do pacto usando só o número de brasileiros no exterior.\nCritérios de resposta:\n• Usa a proporção de dois para um.\n• Mostra que a regra protege também quem saiu do Brasil."
+  },
+  {
+    "id": "ufjf_2021_d2_q14",
+    "topicId": "geo_globalizacao_economica",
+    "subject": "Geografia",
+    "chapter": "Blocos Econômicos",
+    "prompt": "“Líderes de 15 países da Ásia-Pacífico selaram no domingo (15/11/2020) um dos maiores acordos comerciais da história, que pretende reduzir as barreiras em uma área que cobre um terço da população e da produção econômica mundiais. A Parceria Econômica Regional Abrangente (RCEP, na sigla em inglês) representa um grande passo para a integração econômica na região e nasce após quase uma década de negociações. [...]” (Folha de S.Paulo, nov. 2020)\n\nO recém firmado tratado de livre comércio mencionado no texto acima estabelece o RCEP como o maior bloco econômico do mundo, com 30% do PIB mundial, tendo a China como principal signatário, o que pode representar um novo capítulo na sua disputa comercial contra os Estados Unidos.\n\n[Segundo a notícia, o acordo reúne os dez países da Asean, entre eles Indonésia, Tailândia e Vietnã, mais Austrália, China, Japão, Nova Zelândia e Coreia do Sul.]\n\nAssinale a opção CORRETA sobre o significado e consequências do Tratado de Parceria Econômica Abrangente (RCEP, na sigla em inglês) que reúne países da Ásia e Oceania.",
+    "options": [
+      {
+        "id": "a",
+        "text": "O Tratado não inclui os EUA, a maior potência do mundo, resultando em pouca expressividade econômica e política no panorama geopolítico global."
+      },
+      {
+        "id": "b",
+        "text": "Com exceção da China, esse Tratado reúne países de pouca importância econômica não representando uma ameaça à hegemonia dos EUA no mundo."
+      },
+      {
+        "id": "c",
+        "text": "Os EUA não têm interesse nesses países da Ásia e Oceania, já que representam economias atrasadas e predominantemente agrárias e extrativas."
+      },
+      {
+        "id": "d",
+        "text": "O Tratado inclui tradicionais aliados dos EUA como o Japão, Coréia do Sul, Austrália e Nova Zelândia, o que representa um triunfo da diplomacia chinesa."
+      },
+      {
+        "id": "e",
+        "text": "A China tem inimigos históricos e com pouca relação comercial nesse Tratado, como o Japão e a Coréia do Sul, que podem inviabilizar o mesmo em longo prazo."
+      }
+    ],
+    "correctOptionId": "d",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 11,
+        "url": "/question-media/oficiais/ufjf-2021-d2/p11.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2021_modulo3_dia_2.pdf",
+      "page": 11,
+      "questionNumber": 14
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2021,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2021/02/PROVA-PISM-2021-DIA_2-M%C3%93DULO_III-SA%C3%9ADE.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2021/03/GABARITO-PISM-2021-OBJETIVA-PISM-III-Dia-2_Retificado.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 14
+    },
+    "explanation": "Gabarito oficial: D · UFJF 2021 · Dia 2 · questão 14.\n\nConceito e pré-requisitos\nA RCEP é um acordo de livre comércio de 15 países da Ásia e da Oceania. A China faz parte; os Estados Unidos, não.\n\nResolução por etapas\n1. Identificar dados: O enunciado dá o peso do bloco: 30% do PIB mundial, com a China à frente.\n2. Escolher a estratégia: Olhe a lista de membros: Japão, Coreia do Sul, Austrália e Nova Zelândia são aliados antigos dos EUA.\n3. Aplicar o conceito: Trazer esses países para um acordo que os EUA não integram é uma vitória da diplomacia chinesa. D está correta.\n4. Justificar: A nega o peso do bloco, contra o enunciado. B e C chamam de pouco importantes países como Japão e Coreia do Sul. E: China, Japão e Coreia do Sul comerciam muito entre si, apesar da rivalidade.\n5. Conferir: Alternativa D.\n\nPadrão de cobrança e pegadinha\nEscolher E porque China e Japão têm conflitos históricos. Rivalidade política e comércio intenso existem ao mesmo tempo.\n\nRevisão ativa — responda sem consultar\n1. Que diferença há entre zona de livre comércio e mercado comum?\n2. De que acordo do Pacífico os EUA saíram em 2017?\n\nTransferência — Exercício autoral: diga uma vantagem e um risco da RCEP para um país exportador como o Brasil.\nCritérios de resposta:\n• Vantagem: cresce a procura por matérias-primas na Ásia.\n• Risco: membros do bloco, como a Austrália, vendem com tarifa menor."
+  },
+  {
+    "id": "ufjf_2021_d2_q15",
+    "topicId": "geo_globalizacao_economica",
+    "subject": "Geografia",
+    "chapter": "Unilateralismo e Multilateralismo",
+    "prompt": "[Mapa do jornal O Globo com os 15 maiores orçamentos militares do mundo em 2018, em bilhões de dólares, segundo o Instituto Internacional de Pesquisas da Paz de Estocolmo (Sipri). EUA: 648,8. China: 250. Arábia Saudita: 67,6. Índia: 66,5. França: 63,8. Rússia: 61,4. Reino Unido: 50. Alemanha: 49,5. Japão: 46,6. Coreia do Sul: 43,1. Itália: 27,8. Brasil: 27,8. Austrália: 26,7. Canadá: 21,6. Turquia: 19. Os países europeus e a Turquia aparecem em um quadro em destaque.]\n\nEntre os quinze maiores orçamentos militares do mundo se destaca os EUA, que tem um orçamento militar maior do que os gastos de todos os países da Ásia, Oceania e América somados, conforme os dados acima. Assinale a opção CORRETA que explique um orçamento militar tão elevado dos EUA:",
+    "options": [
+      {
+        "id": "a",
+        "text": "A Europa Ocidental e Turquia no quadro em destaque integram países oponentes dos EUA com grande orçamento militar."
+      },
+      {
+        "id": "b",
+        "text": "Os EUA têm inimigos próximos de suas fronteiras terrestres e marítimas, o que justifica um orçamento militar muito elevado."
+      },
+      {
+        "id": "c",
+        "text": "O Complexo Industrial Militar dos EUA impõe elevado orçamento para sustentar suas bases militares e ações de intervenção imperialista."
+      },
+      {
+        "id": "d",
+        "text": "A China tem uma política externa agressiva com intervenções militares em todos os continentes exigindo elevado orçamento dos EUA."
+      },
+      {
+        "id": "e",
+        "text": "A Arábia Saudita é um país inimigo dos EUA que desestabiliza a importante região produtora de petróleo no Oriente Médio."
+      }
+    ],
+    "correctOptionId": "c",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 12,
+        "url": "/question-media/oficiais/ufjf-2021-d2/p12.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2021_modulo3_dia_2.pdf",
+      "page": 12,
+      "questionNumber": 15
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2021,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2021/02/PROVA-PISM-2021-DIA_2-M%C3%93DULO_III-SA%C3%9ADE.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2021/03/GABARITO-PISM-2021-OBJETIVA-PISM-III-Dia-2_Retificado.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 15
+    },
+    "explanation": "Gabarito oficial: C · UFJF 2021 · Dia 2 · questão 15.\n\nConceito e pré-requisitos\nComplexo industrial-militar é a aliança entre Forças Armadas, fábricas de armas e governo. Ela ganha com gastos altos e pressiona para mantê-los.\n\nResolução por etapas\n1. Identificar dados: Dado do mapa: os EUA gastam US$ 648,8 bilhões, mais que o dobro da China, a segunda colocada.\n2. Escolher a estratégia: A pergunta é o motivo. Os EUA têm centenas de bases em outros países e fazem intervenções longe de casa.\n3. Aplicar o conceito: C liga o gasto a essas bases e à indústria de armas. Está correta.\n4. Justificar: A: a Europa Ocidental e a Turquia são aliadas, na Otan. B: os vizinhos são Canadá e México. D: a China não intervém em todos os continentes. E: a Arábia Saudita é aliada dos EUA.\n5. Conferir: Alternativa C.\n\nPadrão de cobrança e pegadinha\nProcurar o inimigo que justifique o gasto. Quatro alternativas apontam um inimigo falso; só uma explica o gasto por dentro do próprio país.\n\nRevisão ativa — responda sem consultar\n1. O que é a Otan?\n2. Que presidente dos EUA alertou para o complexo industrial-militar, em 1961?\n\nTransferência — Exercício autoral: com os dados do mapa, calcule quantas vezes o gasto dos EUA é maior que o do Brasil.\nCritérios de resposta:\n• 648,8 dividido por 27,8.\n• Cerca de 23 vezes."
+  },
+  {
+    "id": "ufjf_2021_d2_q16",
+    "topicId": "his_primeira_republica_vargas",
+    "subject": "História",
+    "chapter": "Ascensão e Domínio das Oligarquias",
+    "prompt": "O trecho abaixo é parte de um discurso proferido na Câmara dos Deputados do Brasil durante a discussão sobre projeto de lei que estabelecia a imigração de negros norte-americanos para o país no ano de 1923.\n\n...estes [negros], que nos ameaçam vir da América, se acham modelados por uma civilização superior, falando uma língua própria e tendo um sentimento de altivez e agressividade, natural no meio em que vivem e que não possuíam os africanos que para cá vieram, em outros tempos da costa da África. Esses, pela inferioridade de sua civilização, fundiram-se com os brancos superiores; quem nos dirá que farão o mesmo os negros americanos? Mas se se conservarem 'infusíveis', neste caso teremos mais um perigo político a nos ensombrar os destinos. Se se fundirem, neste caso teremos aumentado a massa informe de mestiçagem inferior que tanto retarda o nosso progresso.\n(Extraído de: RAMOS, Jair de Souza. In: Raça, ciência e sociedade. Rio de Janeiro: Fiocruz, 1996)\n\nA partir da leitura deste discurso e dos seus conhecimentos sobre as condições de vida da população negra no período do pós-abolição da escravidão no Brasil, marque a alternativa CORRETA:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Com a abolição da escravidão, a grande maioria da população negra foi integrada racialmente e no mundo do trabalho, tendo condições igualitárias às dos imigrantes europeus e asiáticos."
+      },
+      {
+        "id": "b",
+        "text": "Após a abolição da escravidão no Brasil, grande parte da população negra migrou para as cidades, um movimento que foi coordenado por um plano de governo antirracista, o qual há décadas debatia como inserir os menos favorecidos no mercado de trabalho."
+      },
+      {
+        "id": "c",
+        "text": "O texto acima deixa explícito que a mestiçagem era pauta prioritária nos projetos de governo da Primeira República, pois a maioria dos políticos havia sido proprietária de escravos e tinha afeição pelo povo africano."
+      },
+      {
+        "id": "d",
+        "text": "Desejosos por incorporar as diferenças raciais e sanar as desigualdades, os governantes da Primeira República implementaram uma sociedade da ordem pautada no progresso, tendo como princípios a promoção do bem comum, a justiça social e a igualdade perante a lei."
+      },
+      {
+        "id": "e",
+        "text": "Ideais de progresso e civilização depreciavam a imagem da população negra e mestiça na Primeira República. Naquele contexto, as políticas de imigração estrangeira, mais do que promover o mercado de trabalho e o desenvolvimento econômico, ensejaram ideologias racistas."
+      }
+    ],
+    "correctOptionId": "e",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 13,
+        "url": "/question-media/oficiais/ufjf-2021-d2/p13.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2021_modulo3_dia_2.pdf",
+      "page": 13,
+      "questionNumber": 16
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2021,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2021/02/PROVA-PISM-2021-DIA_2-M%C3%93DULO_III-SA%C3%9ADE.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2021/03/GABARITO-PISM-2021-OBJETIVA-PISM-III-Dia-2_Retificado.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 16
+    },
+    "explanation": "Gabarito oficial: E · UFJF 2021 · Dia 2 · questão 16.\n\nConceito e pré-requisitos\nNa Primeira República, muitos políticos acreditavam na ideia falsa de raças superiores. O governo incentivou a vinda de europeus com o objetivo de “branquear” a população.\n\nResolução por etapas\n1. Identificar dados: Leia o discurso como documento de época. O deputado chama a mestiçagem de “inferior” e diz que ela “retarda o nosso progresso”.\n2. Escolher a estratégia: Ele teme a vinda de negros norte-americanos. A raça pesa mais que a falta de trabalhadores.\n3. Aplicar o conceito: E liga as duas coisas: ideia de progresso e política de imigração com ideologia racista. Está correta.\n4. Justificar: A e D descrevem uma igualdade que não existiu. B inventa um plano antirracista. C diz que os políticos tinham afeição pelos africanos, e o discurso mostra desprezo.\n5. Conferir: Alternativa E.\n\nPadrão de cobrança e pegadinha\nConfundir a fala do deputado com a posição da prova. O trecho está ali para ser criticado.\n\nRevisão ativa — responda sem consultar\n1. O que o deputado chama de “perigo político”?\n2. Que apoio o Estado deu a quem saiu da escravidão em 1888?\n\nTransferência — Exercício autoral: explique, em três linhas, como a imigração europeia prejudicou trabalhadores negros em São Paulo.\nCritérios de resposta:\n• O Estado pagou a passagem de europeus para o café.\n• Os ex-escravizados ficaram sem terra, sem indenização e com os piores trabalhos."
+  },
+  {
+    "id": "ufjf_2021_d2_q17",
+    "topicId": "his_imperialismo_guerras",
+    "subject": "História",
+    "chapter": "Grandes Revoluções do Século XX",
+    "prompt": "Na capital de Belarus, Minsk, os laços estreitos com seu vizinho mais poderoso, a Rússia, podem ser observados na arquitetura e nos edifícios stalinistas. Mas esse não é o único vestígio da época em que o país estava sob a esfera de influência da hoje extinta União Soviética (URSS): sua economia permanece planificada, a última na Europa.\n(BBC Brasil, 2020)\n\nSobre a aplicação da planificação econômica, iniciada sob a direção de Stálin e existente na Belarus até os dias atuais, marque a alternativa CORRETA:",
+    "options": [
+      {
+        "id": "a",
+        "text": "A planificação era elaborada por um sistema de metas com duração estipulada em cinco anos, os chamados planos quinquenais, dando ênfase ao setor energético e de indústrias pesadas, de bens de capital."
+      },
+      {
+        "id": "b",
+        "text": "A economia planificada, convergente com a economia de mercado, estabelece a formação de um Estado mínimo que elabora um plano que define o que e quanto cobrar para quem produzir."
+      },
+      {
+        "id": "c",
+        "text": "Economia planificada é um sistema econômico, cuja produção é estabelecida pela parceria público-privada um contrato de prestação de serviços de médio e longo prazo firmado pela administração pública."
+      },
+      {
+        "id": "d",
+        "text": "O modelo stalinista era marcado pela descentralização das decisões econômicas e dos recursos produtivos com o propósito de superar o subdesenvolvimento em busca de um fortalecimento energético."
+      },
+      {
+        "id": "e",
+        "text": "Na economia planificada, a maioria das empresas que atuam na economia é privada e, ao contrário, do que acontece na economia socialista, a lei da oferta e da procura dita as leis do comércio."
+      }
+    ],
+    "correctOptionId": "a",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 14,
+        "url": "/question-media/oficiais/ufjf-2021-d2/p14.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2021_modulo3_dia_2.pdf",
+      "page": 14,
+      "questionNumber": 17
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2021,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2021/02/PROVA-PISM-2021-DIA_2-M%C3%93DULO_III-SA%C3%9ADE.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2021/03/GABARITO-PISM-2021-OBJETIVA-PISM-III-Dia-2_Retificado.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 17
+    },
+    "explanation": "Gabarito oficial: A · UFJF 2021 · Dia 2 · questão 17.\n\nConceito e pré-requisitos\nNa economia planificada, o Estado decide o que produzir, quanto e a que preço. Na União Soviética, isso vinha nos planos quinquenais, a partir de 1928.\n\nResolução por etapas\n1. Identificar dados: “Quinquenal” quer dizer de cinco em cinco anos. Cada plano fixava metas de produção.\n2. Escolher a estratégia: Stálin deu prioridade à energia e à indústria pesada: aço, máquinas, tratores. São bens de capital.\n3. Aplicar o conceito: A descreve exatamente isso. Está correta.\n4. Justificar: B junta plano com Estado mínimo, que são opostos. C fala de parceria com empresas privadas. D: o modelo era centralizado. E descreve a economia de mercado.\n5. Conferir: Alternativa A.\n\nPadrão de cobrança e pegadinha\nEscolher D por causa de “superar o subdesenvolvimento” e “fortalecimento energético”. A palavra que a derruba é “descentralização”.\n\nRevisão ativa — responda sem consultar\n1. O que foi a coletivização forçada do campo?\n2. Por que faltavam bens de consumo na União Soviética?\n\nTransferência — Exercício autoral: compare um plano quinquenal com o Plano de Metas de Juscelino. O que têm em comum e no que diferem?\nCritérios de resposta:\n• Em comum: metas e prioridade para energia e indústria de base.\n• Diferença: no Brasil havia empresas privadas e capital estrangeiro."
+  },
+  {
+    "id": "ufjf_2021_d2_q18",
+    "topicId": "his_republica_liberal_atual",
+    "subject": "História",
+    "chapter": "República Liberal (1945-1964): Desenvolvimentismo e Populismo",
+    "prompt": "Em 21 de abril de 2020, Brasília comemorou 60 anos de sua fundação. A imagem e o texto abaixo são dois registros da inauguração da cidade, em 1960.\n\nIMAGEM\n[Fotografia de René Burri, de 1960, com o título “Operário leva a família para conhecer Brasília no dia de sua inauguração”. Um homem de terno claro e chapéu está de pé com uma mulher, que protege uma criança do sol, e outras crianças. Atrás deles erguem-se as duas torres do Congresso Nacional e as curvas brancas de um palácio.]\n\nTEXTO\n“Dirigindo-me a todos os meus concidadãos, de todas as condições sociais, de todos os graus de cultura, que, dos mais longínquos rincões da Pátria, voltais os olhos para a mais nova das cidades que o Governo vos entrega (...). Não nos voltemos para o passado, que se ofusca ante esta profusa radiação de luz que outra aurora derrama sobre a nossa Pátria. (...) Viramos no dia de hoje uma página da História do Brasil. (...) Olhai agora para a Capital da Esperança do Brasil. (...) Esta cidade, recém-nascida, já se enraizou na alma dos brasileiros (...), já vem sendo apontada como demonstração pujante da nossa vontade de progresso, como índice do alto grau de nossa civilização (...)”.\n(Discurso do presidente Juscelino Kubitschek na solenidade de inauguração de Brasília)\n\nA partir da imagem e do texto, marque a alternativa CORRETA:",
+    "options": [
+      {
+        "id": "a",
+        "text": "a fotografia distingue-se do discurso por ser reveladora de que o projeto de interiorização do governo de Juscelino Kubitschek ampliou as possibilidades para que as classes populares pudessem participar mais diretamente da vida política do país."
+      },
+      {
+        "id": "b",
+        "text": "a fotografia e o discurso se assemelham pela linguagem de exaltação ao projeto nacional-desenvolvimentista do governo Juscelino Kubitschek, que foi acompanhado por uma política de inclusão social e de enfrentamento das desigualdades sociais do país."
+      },
+      {
+        "id": "c",
+        "text": "apesar de se tratar de linguagens distintas, a fotografia e o discurso se aproximam por demonstrarem que a inauguração de Brasília foi o cumprimento de uma promessa de atender aos anseios das classes populares de transferir a capital para o interior do país."
+      },
+      {
+        "id": "d",
+        "text": "a fotografia distingue-se do discurso por expressar as contradições entre um projeto de Brasil moderno, simbolizado pela arquitetura ao fundo, e as disparidades sociais e regionais que persistiam no país, representadas pela imagem do operário e de sua família."
+      },
+      {
+        "id": "e",
+        "text": "a fotografia e o discurso do presidente se aproximam, pois ambos simbolizam a defesa de um projeto de interiorização do país ancorado em um passado arcaico, que se contrapunha aos discursos de desenvolvimento e de modernização em voga no período."
+      }
+    ],
+    "correctOptionId": "d",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 15,
+        "url": "/question-media/oficiais/ufjf-2021-d2/p15.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2021_modulo3_dia_2.pdf",
+      "page": 15,
+      "questionNumber": 18
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2021,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2021/02/PROVA-PISM-2021-DIA_2-M%C3%93DULO_III-SA%C3%9ADE.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2021/03/GABARITO-PISM-2021-OBJETIVA-PISM-III-Dia-2_Retificado.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 18
+    },
+    "explanation": "Gabarito oficial: D · UFJF 2021 · Dia 2 · questão 18.\n\nConceito e pré-requisitos\nComparar uma foto e um discurso é ver o que cada um mostra e o que esconde.\n\nResolução por etapas\n1. Identificar dados: O discurso de JK só exalta: “Capital da Esperança”, “vontade de progresso”, “alto grau de nossa civilização”.\n2. Escolher a estratégia: A foto põe no mesmo quadro os prédios modernos e, à frente, um operário com a mulher e os filhos, como visitantes.\n3. Aplicar o conceito: A imagem mostra um contraste que o discurso não diz: o país moderno e a desigualdade. É o que afirma D.\n4. Justificar: A: a obra não aumentou a participação política dos mais pobres. B: não houve política de inclusão para enfrentar a desigualdade. C: a mudança da capital não nasceu de um pedido popular. E: o projeto olhava para o futuro; JK diz “não nos voltemos para o passado”.\n5. Conferir: Alternativa D.\n\nPadrão de cobrança e pegadinha\nAchar que toda imagem oficial combina com o discurso. Fotos da mesma festa podem contar outra história.\n\nRevisão ativa — responda sem consultar\n1. Quem eram os candangos?\n2. O que dizia o lema “50 anos em 5”?\n\nTransferência — Exercício autoral: escreva uma legenda para essa foto que mostre o contraste sem citar a palavra “desigualdade”.\nCritérios de resposta:\n• Cita os dois elementos: prédio e família.\n• O contraste aparece nos detalhes escolhidos."
+  },
+  {
+    "id": "ufjf_2021_d2_q19",
+    "topicId": "his_republica_liberal_atual",
+    "subject": "História",
+    "chapter": "Regime Militar (1964-1985) I",
+    "prompt": "Em 23 de setembro de 2020, um portal de notícias online brasileiro publicou a matéria reproduzida abaixo.\n\nVolkswagen faz acordo com MPF [Ministério Público Federal] para reparar violações dos direitos humanos durante a ditadura\n\nMontadora fará doações para ex-funcionários que foram alvo de perseguições e para iniciativas que preservam a memória histórica. Relatório de 2017 apontou que 6 trabalhadores foram presos e ao menos 1 foi torturado na fábrica no ABC paulista. No Termo de Ajustamento de Conduta (TAC), a montadora se compromete a doar R$ 36 milhões para iniciativas ligadas à defesa de direitos humanos, investigação de crimes da época e à memória histórica. [...]\n(G1, set. 2020. A empresa afirmou ser “a primeira empresa estrangeira a enfrentar seu passado de forma transparente”.)\n\nA partir da leitura da notícia, é CORRETO afirmar que:",
+    "options": [
+      {
+        "id": "a",
+        "text": "as empresas envolvidas com a repressão durante a ditadura assumiram seus erros durante a transição democrática, adotando, desde então, uma posição crítica e transparente em relação à repressão ocorrida naquele período."
+      },
+      {
+        "id": "b",
+        "text": "as prisões e torturas que fizeram parte do aparato repressivo do estado autoritário brasileiro atingiram tanto segmentos da classe média, quanto do mundo operário, evidenciando os apoios que a ditadura possuía entre setores da sociedade civil."
+      },
+      {
+        "id": "c",
+        "text": "as práticas de repressão cometidas no âmbito da Volkswagen foram exceções, na medida em que as políticas de valorização da agenda dos direitos humanos eram aquelas defendidas pelos governos militares."
+      },
+      {
+        "id": "d",
+        "text": "as políticas de memória relacionadas ao passado ditatorial foram resolvidas pela Lei da Anistia de 1979, que puniu os torturadores e possibilitou o pagamento de indenizações às vítimas do regime autoritário."
+      },
+      {
+        "id": "e",
+        "text": "o acordo estabelecido entre a montadora e o MPF indica a existência de tensões entre o regime militar e o setor empresarial durante a vigência da ditadura, pelo fato deste ter sido um período de baixo crescimento econômico."
+      }
+    ],
+    "correctOptionId": "b",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 16,
+        "url": "/question-media/oficiais/ufjf-2021-d2/p16.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2021_modulo3_dia_2.pdf",
+      "page": 16,
+      "questionNumber": 19
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2021,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2021/02/PROVA-PISM-2021-DIA_2-M%C3%93DULO_III-SA%C3%9ADE.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2021/03/GABARITO-PISM-2021-OBJETIVA-PISM-III-Dia-2_Retificado.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 19
+    },
+    "explanation": "Gabarito oficial: B · UFJF 2021 · Dia 2 · questão 19.\n\nConceito e pré-requisitos\nA ditadura teve apoio de parte da sociedade civil, inclusive de empresas. Algumas entregaram à polícia listas de trabalhadores.\n\nResolução por etapas\n1. Identificar dados: O texto informa: 6 trabalhadores presos e ao menos 1 torturado dentro da fábrica.\n2. Escolher a estratégia: Duas conclusões: a repressão atingiu operários, e uma empresa privada colaborou com ela.\n3. Aplicar o conceito: B reúne as duas. Está correta.\n4. Justificar: A: a própria Volkswagen diz ser a primeira estrangeira a fazer isso, só em 2020. C: o governo militar não defendia direitos humanos. D: a Lei da Anistia, de 1979, não puniu torturadores. E: o acordo mostra colaboração, e não conflito, e o período teve anos de forte crescimento, o “milagre econômico”.\n5. Conferir: Alternativa B.\n\nPadrão de cobrança e pegadinha\nEscolher A porque a empresa fala em transparência. O acordo veio 35 anos depois do fim da ditadura.\n\nRevisão ativa — responda sem consultar\n1. O que fez a Comissão Nacional da Verdade?\n2. Por que a Lei da Anistia ainda é discutida?\n\nTransferência — Exercício autoral: explique por que se usa a expressão “ditadura civil-militar”.\nCritérios de resposta:\n• Os militares governavam.\n• Empresários, parte da imprensa e políticos apoiaram ou colaboraram."
+  },
+  {
+    "id": "ufjf_2021_d2_q20",
+    "topicId": "his_guerra_fria_contemporaneo",
+    "subject": "História",
+    "chapter": "O Fim da Guerra Fria",
+    "prompt": "Analise a charge e em seguida, responda ao que se pede:\n\n[Charge de Carlos Latuff, de 2020, em dois quadros. No primeiro, a China, em forma de mapa vermelho com rosto abatido, está em uma cama de hospital com um termômetro na boca. Um médico diz que são duas as doenças que a atingem: o coronavírus e... No segundo quadro, ele completa: “...a xenofobia!”. Da porta, uma multidão furiosa grita contra os chineses e ergue um cartaz que culpa a China.]\n\nA partir das reflexões e dos seus conhecimentos, assinale a opção CORRETA:",
+    "options": [
+      {
+        "id": "a",
+        "text": "O menosprezo ao novo coronavírus e a xenofobia são estimulados pelos defensores da política e economia global chinesa, que levantam a bandeira do multilateralismo no combate à pandemia."
+      },
+      {
+        "id": "b",
+        "text": "O coronavírus é um problema de saúde pública mundial dissociado de conflitos políticos e de posicionamentos ideológicos, como a xenofobia e o negacionismo."
+      },
+      {
+        "id": "c",
+        "text": "A ascensão chinesa à condição de potência econômica e política em nível global gerou uma série de teorias conspiratórias, associando o novo coronavírus a um plano de dominação mundial."
+      },
+      {
+        "id": "d",
+        "text": "Para os negacionistas e xenofóbicos, o isolamento social é uma estratégia necessária para combater o novo coronavírus, bem como o domínio comunista chinês e sua política imperialista."
+      },
+      {
+        "id": "e",
+        "text": "A existência de movimentos nacionalistas radicais impede qualquer tipo de ação conspiracionista e contribui para que as diretrizes da Organização Mundial da Saúde sejam tratadas como prioridade humanitária."
+      }
+    ],
+    "correctOptionId": "c",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 17,
+        "url": "/question-media/oficiais/ufjf-2021-d2/p17.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2021_modulo3_dia_2.pdf",
+      "page": 17,
+      "questionNumber": 20
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2021,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2021/02/PROVA-PISM-2021-DIA_2-M%C3%93DULO_III-SA%C3%9ADE.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2021/03/GABARITO-PISM-2021-OBJETIVA-PISM-III-Dia-2_Retificado.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 20
+    },
+    "explanation": "Gabarito oficial: C · UFJF 2021 · Dia 2 · questão 20.\n\nConceito e pré-requisitos\nXenofobia é a hostilidade contra estrangeiros. Em crises, ela costuma vir com uma teoria da conspiração que aponta um culpado.\n\nResolução por etapas\n1. Identificar dados: A charge mostra duas doenças da China: o coronavírus e a xenofobia que vem de fora.\n2. Escolher a estratégia: As falas da multidão culpam os chineses pela pandemia.\n3. Aplicar o conceito: C explica o contexto: o crescimento da China como potência alimentou teorias que ligam o vírus a um plano de domínio do mundo.\n4. Justificar: A culpa os defensores da China pela xenofobia. B separa a pandemia da política, e a charge faz o oposto. D: negacionistas eram contra o isolamento. E: o nacionalismo radical espalha conspirações, em vez de impedi-las.\n5. Conferir: Alternativa C.\n\nPadrão de cobrança e pegadinha\nMarcar D por ligar “negacionistas e xenofóbicos” ao domínio chinês. A parte do isolamento social inverte o que eles defendiam.\n\nRevisão ativa — responda sem consultar\n1. Por que a OMS evita dar nome de lugar a uma doença?\n2. Que outro povo já foi culpado por uma epidemia na história?\n\nTransferência — Exercício autoral: a gripe de 1918 ficou conhecida como “espanhola”. Pesquise e explique por que o nome é injusto.\nCritérios de resposta:\n• A Espanha, neutra na guerra, noticiava os casos sem censura.\n• A doença não começou lá."
   }
 ]

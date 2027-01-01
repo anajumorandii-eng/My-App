@@ -1,0 +1,121 @@
+{
+ "board": "UFJF",
+ "year": 2021,
+ "phase": "PISM Módulo III · 1º dia",
+ "version": "Dia 1",
+ "examUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2021/02/PROVA-PISM-2021-DIA_1-M%C3%93DULO_III-SA%C3%9ADE.pdf",
+ "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2021/03/GABARITO-PISM-2021-OBJETIVA-PISM-III-Dia-1_Retificado.pdf",
+ "excludedNumbers": [
+  12,
+  15
+ ],
+ "idPrefix": "ufjf_2021_d1",
+ "sourceFile": "UFJF_PISM_2021_modulo3_dia_1.pdf",
+ "totalQuestions": 20,
+ "firstNumber": 1,
+ "optionIds": "abcde",
+ "selectedNumbers": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  13,
+  14,
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "answerKeyFormat": "ufjf",
+ "keyMarker": "MÓDULO 3 – DIA 1",
+ "examSha256": "0c0b674ac4a888acb2cdbd700309e797c4346a13c401b94a41c78706078de64a",
+ "answerKeySha256": "8e7603702cb18bc757ad243d3a3de81b17bff130e5beed43fd9a6aa9981eca27",
+ "answerKeyTextSha256": "f81450ecc89fc19d534bb27df197e4cf1099a1bb88dcec219e94220acb989b2f",
+ "answerKeyTextFile": "gabaritos/UFJF/ufjf-2021-d1.txt",
+ "itemsFile": "scripts/data/ufjf-2021-d1-expansao.json",
+ "media": [
+  {
+   "page": 3,
+   "url": "/question-media/oficiais/ufjf-2021-d1/p03.webp",
+   "sha256": "a740ffc498a312434316b0a6f272562e7b7087bb09e9eef49873ed39b2333c88"
+  },
+  {
+   "page": 4,
+   "url": "/question-media/oficiais/ufjf-2021-d1/p04.webp",
+   "sha256": "27c19f41cd269748bc74e82a13de40e832d9d52a99877637855b578e37995412"
+  },
+  {
+   "page": 5,
+   "url": "/question-media/oficiais/ufjf-2021-d1/p05.webp",
+   "sha256": "6cf6bd1d4d2ee768080174d96c8f376fe06d78968a65892257e20fd419c88da6"
+  },
+  {
+   "page": 6,
+   "url": "/question-media/oficiais/ufjf-2021-d1/p06.webp",
+   "sha256": "5bd1261a23a92ee53a72edbabf3680447d91cb859c81dd6b2c3269e91fbef940"
+  },
+  {
+   "page": 7,
+   "url": "/question-media/oficiais/ufjf-2021-d1/p07.webp",
+   "sha256": "324b2d15c51de83c0477e7ff46a3aa3c1413ef296e8e6a63eded36aab359f09c"
+  },
+  {
+   "page": 8,
+   "url": "/question-media/oficiais/ufjf-2021-d1/p08.webp",
+   "sha256": "09872ccd6de2ede92eb70cab4048bdbd5de953ae3e78275f470dabfbf344919a"
+  },
+  {
+   "page": 9,
+   "url": "/question-media/oficiais/ufjf-2021-d1/p09.webp",
+   "sha256": "5e67f5d5f0b283dd28119e02e2860c1d49a38acab0209df328a7ac13a844d3be"
+  },
+  {
+   "page": 10,
+   "url": "/question-media/oficiais/ufjf-2021-d1/p10.webp",
+   "sha256": "8d1896cf6b75b78e6d8aa833de49860a9e913a83bb56ddd3db0f1ee0d757b959"
+  },
+  {
+   "page": 11,
+   "url": "/question-media/oficiais/ufjf-2021-d1/p11.webp",
+   "sha256": "508ff002d3b2c34d87f74fdceab942bcd8b49cd7f65fae60c415f6e6bd528878"
+  },
+  {
+   "page": 12,
+   "url": "/question-media/oficiais/ufjf-2021-d1/p12.webp",
+   "sha256": "e2f15745abb052d1a9eeea6b81ae793395f6248b9a2a66f51aacd9f06e108c45"
+  },
+  {
+   "page": 13,
+   "url": "/question-media/oficiais/ufjf-2021-d1/p13.webp",
+   "sha256": "a236e38670a2df1a857a9852731480d6f3958a362f3a9286d36ae8db34882e83"
+  },
+  {
+   "page": 14,
+   "url": "/question-media/oficiais/ufjf-2021-d1/p14.webp",
+   "sha256": "481cd6f6dd13da3051a47f86a50d6832773b6b601cb5948330a5fc308303f469"
+  },
+  {
+   "page": 15,
+   "url": "/question-media/oficiais/ufjf-2021-d1/p15.webp",
+   "sha256": "b857ad833fd1fdd1f4fbe2c65a20cbe7d0363966adedad3adb6cd849b837b787"
+  },
+  {
+   "page": 16,
+   "url": "/question-media/oficiais/ufjf-2021-d1/p16.webp",
+   "sha256": "79a747d65f4a29040490c8f0fc745c417f865c3537f88006a955d639a1096c64"
+  },
+  {
+   "page": 17,
+   "url": "/question-media/oficiais/ufjf-2021-d1/p17.webp",
+   "sha256": "0f676be3cfd6383f9f83bee996140eed88210aaf56e0f390367cc910bfff25d6"
+  }
+ ]
+}
