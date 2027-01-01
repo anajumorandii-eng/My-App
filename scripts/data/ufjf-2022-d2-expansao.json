@@ -1,0 +1,956 @@
+[
+ {
+  "number": 1,
+  "topicId": "fis_fisica_moderna",
+  "subject": "Física",
+  "chapter": "Noções Básicas de Física Quântica",
+  "title": "O relógio que anda mais devagar",
+  "concept": "Na relatividade, o intervalo entre dois acontecimentos no mesmo lugar é menor para quem está junto deles. Quem os vê em movimento mede mais: Δt = γ · Δt₀, com γ = 1/√(1 − v²/c²).",
+  "steps": [
+   "Identifique quem viaja com a esfera: é S’, dentro do vagão. Para ele, a esfera solta e a esfera no chão estão na mesma posição horizontal.",
+   "Com v muito menor que c, γ vale quase 1. Os dois medem praticamente o mesmo tempo, como na Física de Newton.",
+   "Com v próximo de c, γ fica bem maior que 1, e S mede um tempo maior.",
+   "A nega o efeito da velocidade. B culpa a parábola, mas em baixa velocidade ela também existe e os tempos são iguais. C e E falam em tempo menor.",
+   "Alternativa D."
+  ],
+  "trap": "Marcar A, que é a resposta da Física clássica. A frase “comparando v com a velocidade c” avisa que o assunto é relatividade. Repare também que o tempo de queda certo é √(2H/g); a prova imprimiu (2gH)^(1/2), que é uma velocidade.",
+  "retrieval": [
+   "Quanto vale γ quando v = 0,6c?",
+   "Por que não notamos esse efeito em um trem comum?"
+  ],
+  "transfer": "Exercício autoral: um evento dura 2 s dentro de uma nave a 0,8c. Quanto dura para quem está na Terra?",
+  "criteria": [
+   "γ = 1/√(1 − 0,64) = 1/0,6.",
+   "Cerca de 3,3 s."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "igual ao tempo de queda medido por S’ e esse fato independe da magnitude da velocidade v do vagão."
+   },
+   {
+    "id": "b",
+    "text": "maior que o tempo de queda medido por S’ porque a trajetória vista pelo observador S é uma parábola."
+   },
+   {
+    "id": "c",
+    "text": "menor que o tempo de queda medido por S’ se a razão v/c é muito menor que 1."
+   },
+   {
+    "id": "d",
+    "text": "maior que o tempo de queda medido por S’ se a razão v/c é muito próxima de 1."
+   },
+   {
+    "id": "e",
+    "text": "menor que o tempo de queda medido por S’ se a razão v/c é muito próxima de 1."
+   }
+  ],
+  "pages": [
+   3
+  ],
+  "statement": "Um observador S’ dentro de um vagão, que está se deslocando com velocidade v constante para a direita em relação a um observador S que se encontra fora do trem e em repouso em relação à Terra, observa a queda livre de uma esfera que estava inicialmente presa no teto do vagão a uma altura H do piso do vagão (ver desenho). Como é de se esperar, a trajetória vista pelo observador S’ que está em repouso em relação ao vagão, é uma linha vertical que vai desde o teto até o piso do vagão e o tempo de queda é igual a (2gH)^(1/2) [assim está impresso na prova].\n\nConsiderando a Terra como sendo um referencial inercial, e comparando v com a velocidade c da luz no vácuo, podemos afirmar que o tempo de queda medido pelo observador em S será:",
+  "statementComplete": true
+ },
+ {
+  "number": 3,
+  "topicId": "fis_circuitos",
+  "subject": "Física",
+  "chapter": "Circuitos de Malha Única",
+  "title": "Um resistor para gastar o que sobra",
+  "concept": "Em série, a corrente é a mesma e a tensão se divide. O resistor precisa ficar com a tensão que a lâmpada não pode receber.",
+  "steps": [
+   "Corrente da lâmpada em uso normal: i = P/U = 24/6 = 4 A.",
+   "Tensão que sobra para o resistor: 12 − 6 = 6 V.",
+   "Mesma corrente no resistor: R = 6/4 = 1,5 Ω.",
+   "Confira: a lâmpada tem 6/4 = 1,5 Ω. Duas resistências iguais dividem os 12 V ao meio.",
+   "Alternativa D."
+  ],
+  "trap": "Dividir 12 V por 4 A e responder 3,0 Ω. Essa é a resistência do circuito inteiro, com a lâmpada junto.",
+  "retrieval": [
+   "Que potência o resistor desperdiça?",
+   "O que aconteceria com a lâmpada ligada direto na fonte?"
+  ],
+  "transfer": "Exercício autoral: um LED usa 3 V e 0,02 A. Que resistor em série usar com uma fonte de 9 V?",
+  "criteria": [
+   "Sobram 6 V.",
+   "6/0,02 = 300 Ω."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "3,0 Ω"
+   },
+   {
+    "id": "b",
+    "text": "6,0 Ω"
+   },
+   {
+    "id": "c",
+    "text": "2,5 Ω"
+   },
+   {
+    "id": "d",
+    "text": "1,5 Ω"
+   },
+   {
+    "id": "e",
+    "text": "9,0 Ω"
+   }
+  ],
+  "pages": [
+   5
+  ],
+  "statement": "Um estudante quer iluminar um ambiente com uma lâmpada com especificações de fábrica de 24 W e 6 V. No entanto, ele só tem uma fonte de 12 V e alguns resistores que pode usar com a fonte para montar um circuito elétrico e acender a lâmpada. Qual o valor do resistor que ele deve usar em série com a fonte e lâmpada para atender às especificações de fábrica da lâmpada?",
+  "statementComplete": true
+ },
+ {
+  "number": 4,
+  "topicId": "fis_ondulatoria",
+  "subject": "Física",
+  "chapter": "Ondulatória: Ondas Eletromagnéticas",
+  "title": "Por que o arco-íris separa as cores",
+  "concept": "A frequência é definida pela fonte e não muda quando a luz troca de meio. Mudam a velocidade e o comprimento de onda. Na água, cada cor tem uma velocidade um pouco diferente e desvia um ângulo diferente.",
+  "steps": [
+   "E descreve a dispersão: velocidades diferentes para frequências diferentes no mesmo meio. Correta.",
+   "A: a onda transporta energia, e não carga elétrica.",
+   "B: o comprimento de onda muda com o meio, porque λ = v/f e v muda.",
+   "C: v = f · λ vale em qualquer meio. D: a frequência não depende do meio.",
+   "Alternativa E."
+  ],
+  "trap": "Trocar o que muda com o que fica. Ao entrar na água, a luz mantém a frequência, e por isso mantém a cor.",
+  "retrieval": [
+   "Que cor desvia mais na gota de chuva?",
+   "Qual é a única dessas grandezas que a fonte determina?"
+  ],
+  "transfer": "Exercício autoral: uma luz de 600 nm no vácuo entra em um vidro de índice 1,5. Qual é o novo comprimento de onda?",
+  "criteria": [
+   "λ = 600/1,5.",
+   "400 nm, com a mesma frequência."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "Ondas eletromagnéticas são capazes de transportar cargas eletromagnéticas."
+   },
+   {
+    "id": "b",
+    "text": "O comprimento de uma onda eletromagnética não depende do meio."
+   },
+   {
+    "id": "c",
+    "text": "Somente no vácuo podemos usar a relação v = f λ, onde v é a velocidade da onda, f é a frequência e λ é o comprimento de onda."
+   },
+   {
+    "id": "d",
+    "text": "A frequência das ondas eletromagnéticas depende do meio no qual se propagam."
+   },
+   {
+    "id": "e",
+    "text": "O arco-íris é a dispersão da luz branca que é causada pela diferença de velocidade de ondas de frequências diferentes no mesmo meio."
+   }
+  ],
+  "pages": [
+   5
+  ],
+  "statement": "No nosso cotidiano as ondas eletromagnéticas estão por toda parte: ondas devido às transmissões de rádio, TV e também pelo sistema de telefonia celular. Esses são apenas alguns exemplos das diversas aplicações usando ondas eletromagnéticas. Temos também as radiações visíveis como a luz proveniente do Sol, de lâmpadas e telas LCD.\n\nQual das seguintes alternativas é a CORRETA?",
+  "statementComplete": true
+ },
+ {
+  "number": 5,
+  "topicId": "fis_ondulatoria",
+  "subject": "Física",
+  "chapter": "Efeito Doppler: Descrição e Estudo Quantitativo",
+  "title": "A abelha é mais rápida que a pessoa",
+  "concept": "No efeito Doppler, conta a aproximação ou o afastamento entre fonte e ouvinte. Aproximando, o som fica mais agudo; afastando, mais grave.",
+  "steps": [
+   "A pessoa corre da abelha a 5 m/s, e a abelha vai atrás a 10 m/s.",
+   "A distância entre elas diminui 5 metros a cada segundo: a abelha se aproxima.",
+   "Aproximação significa frequência maior, som mais agudo. É o que diz B.",
+   "A acerta o som e erra o motivo. C e E trocam agudo por grave. D ignora o efeito.",
+   "Alternativa B."
+  ],
+  "trap": "Ler “corre dela” e concluir que há afastamento. Compare as velocidades antes de decidir.",
+  "retrieval": [
+   "O que a pessoa ouviria se corresse a 10 m/s?",
+   "A abelha ouve alguma mudança no próprio zumbido?"
+  ],
+  "transfer": "Exercício autoral: calcule a frequência ouvida, com som a 340 m/s. Use f = 450 · (340 − 5)/(340 − 10).",
+  "criteria": [
+   "450 · 335/330.",
+   "Cerca de 457 Hz."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "ela ouve o zumbido da abelha mais agudo, pois ela se afasta da abelha."
+   },
+   {
+    "id": "b",
+    "text": "ela ouve o zumbido da abelha mais agudo, pois a abelha se aproxima."
+   },
+   {
+    "id": "c",
+    "text": "ela ouve o zumbido da abelha mais grave, pois a abelha se aproxima."
+   },
+   {
+    "id": "d",
+    "text": "ela ouve o zumbido da abelha na mesma frequência característica, pois a frequência não depende da velocidade."
+   },
+   {
+    "id": "e",
+    "text": "ela ouve o zumbido da abelha mais grave, pois a pessoa está se movendo."
+   }
+  ],
+  "pages": [
+   5
+  ],
+  "statement": "Uma abelha emite um zumbido característico, batendo suas asas 450 vezes por segundo. Durante um voo retilíneo, ela mantém a velocidade uniforme de 10 m/s em relação ao solo. Se uma pessoa corre dela com uma velocidade de 5 m/s, também em relação ao solo, assinale a alternativa CORRETA:",
+  "statementComplete": true
+ },
+ {
+  "number": 7,
+  "topicId": "qui_organica_reacoes",
+  "subject": "Química",
+  "chapter": "Reações de Substituição",
+  "title": "Só dois lugares diferentes",
+  "concept": "No naftaleno, os hidrogênios parecem oito, mas por simetria só há dois tipos: os vizinhos da junção dos anéis (posição 1, ou alfa) e os outros (posição 2, ou beta).",
+  "steps": [
+   "Monossubstituído: um só H é trocado, aqui por SO₃H.",
+   "Dobre a molécula ao meio, na vertical e na horizontal. As posições 1, 4, 5 e 8 se equivalem.",
+   "As posições 2, 3, 6 e 7 também se equivalem.",
+   "São dois produtos: ácido 1-naftalenossulfônico e ácido 2-naftalenossulfônico.",
+   "Alternativa B."
+  ],
+  "trap": "Contar os oito hidrogênios, ou os quatro de um anel. Girar ou virar a molécula não cria outra substância.",
+  "retrieval": [
+   "Por que os carbonos da junção não recebem o grupo?",
+   "Quantos monossubstituídos tem o benzeno?"
+  ],
+  "transfer": "Exercício autoral: quantos isômeros dissubstituídos, com dois cloros, tem o benzeno?",
+  "criteria": [
+   "Orto, meta e para.",
+   "3."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "1"
+   },
+   {
+    "id": "b",
+    "text": "2"
+   },
+   {
+    "id": "c",
+    "text": "4"
+   },
+   {
+    "id": "d",
+    "text": "7"
+   },
+   {
+    "id": "e",
+    "text": "10"
+   }
+  ],
+  "pages": [
+   7
+  ],
+  "statement": "O naftaleno (C₁₀H₈), da figura, frequentemente colocado em guarda-roupas para evitar infestações de traças e baratas, quando tratado com ácido sulfúrico concentrado, resulta na formação de vários isômeros. Quantos isômeros monossubstituídos podem ser formados nessa reação?",
+  "statementComplete": true
+ },
+ {
+  "number": 8,
+  "topicId": "qui_organica_reacoes",
+  "subject": "Química",
+  "chapter": "Acidez e Basicidade (pKa)",
+  "title": "Ka maior, ácido mais forte",
+  "concept": "Ka mede o quanto o ácido cede H⁺. Com potências negativas, o expoente mais próximo de zero indica o número maior.",
+  "steps": [
+   "Escreva os expoentes: composto 5 (−1), 1 (−5), 2 (−10), 4 (−15), 3 (−16).",
+   "Ordem decrescente de Ka: 5, 1, 2, 4, 3.",
+   "Faz sentido: no tricloroacético, os cloros puxam elétrons e ajudam o H⁺ a sair.",
+   "O fenol é mais ácido que um álcool, porque o anel estabiliza o íon formado.",
+   "Alternativa D."
+  ],
+  "trap": "Ler 10⁻¹⁶ como maior que 10⁻¹. Ou montar a ordem crescente.",
+  "retrieval": [
+   "Qual dos cinco tem o maior pKa?",
+   "Por que o 2-cloroetanol é mais ácido que a água nessa tabela?"
+  ],
+  "transfer": "Exercício autoral: ordene do mais ácido ao menos ácido: pKa 9, pKa 3 e pKa 5.",
+  "criteria": [
+   "Menor pKa significa mais ácido.",
+   "3, 5, 9."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "3, 4, 2, 1, 5"
+   },
+   {
+    "id": "b",
+    "text": "4, 3, 2, 1, 5"
+   },
+   {
+    "id": "c",
+    "text": "5, 1, 4, 3, 2"
+   },
+   {
+    "id": "d",
+    "text": "5, 1, 2, 4, 3"
+   },
+   {
+    "id": "e",
+    "text": "5, 2, 4, 3, 1"
+   }
+  ],
+  "pages": [
+   7
+  ],
+  "statement": "No contexto de ácidos e bases de acordo com a teoria de Brönsted-Lowry, organize os seguintes compostos em ordem decrescente de acidez baseada na sua constante de dissociação.\n\nComposto | Constante de dissociação\n1: ácido acético | Ka = 1,6 × 10⁻⁵\n2: fenol | Ka = 1,0 × 10⁻¹⁰\n3: água | Ka = 1,8 × 10⁻¹⁶\n4: 2-cloroetanol | Ka = 5,0 × 10⁻¹⁵\n5: ácido tricloroacético | Ka = 2,2 × 10⁻¹",
+  "statementComplete": true
+ },
+ {
+  "number": 9,
+  "topicId": "qui_organica_reacoes",
+  "subject": "Química",
+  "chapter": "Reações de Adição",
+  "title": "A água entra na dupla",
+  "concept": "Alceno mais água, com catalisador ácido, dá álcool. Pela regra de Markovnikov, o H vai para o carbono que já tem mais H, e o OH vai para o outro.",
+  "steps": [
+   "Propeno: CH₂=CH–CH₃.",
+   "O H entra na ponta, que tem dois H. O OH entra no carbono do meio.",
+   "Produto: CH₃–CH(OH)–CH₃, o propan-2-ol.",
+   "A: combustão dá CO₂ e água. B: esterificação dá éster. D: oxidação do éter não dá álcool de três carbonos. E: reduzir propanal dá 1-propanol, com OH na ponta.",
+   "Alternativa C."
+  ],
+  "trap": "Marcar E, porque também forma um álcool de três carbonos. O aldeído tem o oxigênio na ponta, e o OH fica lá.",
+  "retrieval": [
+   "Que composto, ao ser reduzido, daria propan-2-ol?",
+   "Qual seria o produto da hidratação do eteno?"
+  ],
+  "transfer": "Exercício autoral: qual é o produto principal da hidratação do but-1-eno?",
+  "criteria": [
+   "O OH vai para o carbono 2.",
+   "Butan-2-ol."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "combustão completa de etano."
+   },
+   {
+    "id": "b",
+    "text": "esterificação do ácido propanóico."
+   },
+   {
+    "id": "c",
+    "text": "hidratação de propeno."
+   },
+   {
+    "id": "d",
+    "text": "oxidação de éter etílico."
+   },
+   {
+    "id": "e",
+    "text": "redução de propanal."
+   }
+  ],
+  "pages": [
+   8
+  ],
+  "statement": "Existem muitas rotas sintéticas para a obtenção do iso-propanol (propan-2-ol). Qual dessas reações abaixo pode ser empregada para produzir o iso-propanol?",
+  "statementComplete": true
+ },
+ {
+  "number": 10,
+  "topicId": "qui_cinetica",
+  "subject": "Química",
+  "chapter": "Cinética Química",
+  "title": "Mude um por vez e compare",
+  "concept": "Para achar a lei de velocidade, compare dois experimentos em que só uma concentração muda. Se ela dobra e v dobra, a ordem é 1. Se v não muda, a ordem é zero.",
+  "steps": [
+   "Experimentos 1 e 2: [H₂O₂] dobra e v dobra. Ordem 1.",
+   "Experimentos 1 e 3: [I⁻] dobra e v dobra. Ordem 1.",
+   "Experimentos 1 e 4: [H⁺] dobra e v fica igual. Ordem 0, e ele não aparece na equação.",
+   "Resultado: v = k · [H₂O₂] · [I⁻].",
+   "Alternativa D."
+  ],
+  "trap": "Copiar os coeficientes da equação química como expoentes. Isso só vale para reação de uma etapa; aqui, quem decide é a tabela.",
+  "retrieval": [
+   "Qual é o valor de k, com unidades?",
+   "O que a ordem zero do H⁺ sugere sobre a etapa lenta?"
+  ],
+  "transfer": "Exercício autoral: se [H₂O₂] e [I⁻] triplicarem, por quanto v é multiplicada?",
+  "criteria": [
+   "3 · 3.",
+   "9."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "v = k [H₂O₂]·[I⁻]·[H⁺]"
+   },
+   {
+    "id": "b",
+    "text": "v = k [H₂O₂]·[I⁻]·[H⁺]²"
+   },
+   {
+    "id": "c",
+    "text": "v = k [H₂O₂]·[H⁺]"
+   },
+   {
+    "id": "d",
+    "text": "v = k [H₂O₂]·[I⁻]"
+   },
+   {
+    "id": "e",
+    "text": "v = k [I⁻]·[H⁺]"
+   }
+  ],
+  "pages": [
+   8
+  ],
+  "statement": "O peróxido de hidrogênio (ou água oxigenada), H₂O₂, pode se decompor em meio ácido na presença de iodeto, segundo a equação:\n\nH₂O₂(l) + 3I⁻(aq) + 2H⁺(aq) ↔ 2H₂O(l) + I₃⁻(aq)\n\nQuatro experimentos foram realizados para se determinar a velocidade da reação entre a H₂O₂ e I⁻ em meio ácido. Os dados obtidos são descritos na tabela a seguir (concentrações em mol·L⁻¹ e velocidade em mol·L⁻¹·s⁻¹):\n\nExperimento | [H₂O₂] | [I⁻] | [H⁺] | Velocidade inicial\n1 | 0,010 | 0,010 | 0,005 | 1,15 × 10⁻⁶\n2 | 0,020 | 0,010 | 0,005 | 2,30 × 10⁻⁶\n3 | 0,010 | 0,020 | 0,005 | 2,30 × 10⁻⁶\n4 | 0,010 | 0,010 | 0,010 | 1,15 × 10⁻⁶\n\nA equação de velocidade para a decomposição da água oxigenada (H₂O₂) em meio ácido (H⁺) na presença de iodeto (I⁻) é:",
+  "statementComplete": true
+ },
+ {
+  "number": 11,
+  "topicId": "geo_globalizacao_economica",
+  "subject": "Geografia",
+  "chapter": "União Europeia",
+  "title": "Sem motorista, sem entrega",
+  "concept": "A União Europeia garante livre circulação de pessoas entre os países-membros. Ao sair, o Reino Unido passou a exigir visto de trabalhadores que antes entravam livremente.",
+  "steps": [
+   "O texto traz dois números: 100 mil motoristas a menos e 400 mil vagas abertas no setor de alimentos.",
+   "Falta gente, e não produto. Alimentos e combustível existem, mas não chegam.",
+   "Motoristas e trabalhadores rurais vinham em boa parte do Leste Europeu. O Brexit dificultou a entrada deles: é o que diz D.",
+   "A, B e E culpam a queda da produção ou do investimento, que o texto não cita. C inventa a saída de trabalhadores ingleses.",
+   "Alternativa D."
+  ],
+  "trap": "Pôr toda a culpa na pandemia, que aparece em três alternativas. A pergunta é sobre a relação com o Brexit.",
+  "retrieval": [
+   "Quais são as quatro liberdades do mercado comum europeu?",
+   "Que parte do Reino Unido tem fronteira terrestre com a União Europeia?"
+  ],
+  "transfer": "Exercício autoral: cite um argumento usado a favor do Brexit e uma consequência que o contraria.",
+  "criteria": [
+   "Argumento: controlar a imigração.",
+   "Consequência: falta de mão de obra."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "A pandemia fez com que a produção de alimentos e combustíveis diminuísse no Reino Unido e a União Europeia não pode mais socorrê-lo."
+   },
+   {
+    "id": "b",
+    "text": "A pandemia fez com que os investimentos na economia inglesa diminuíssem, fato que se agravou após a saída definitiva do Reino Unido da UE."
+   },
+   {
+    "id": "c",
+    "text": "Com a proximidade do fim do Brexit, trabalhadores ingleses migraram para outros países da UE e deixaram desfalcado o mercado de trabalho do Reino Unido."
+   },
+   {
+    "id": "d",
+    "text": "O Brexit dificultou a entrada de imigrantes, fato que tem causado a falta de trabalhadores para o setor de transportes e agroindústria."
+   },
+   {
+    "id": "e",
+    "text": "A pandemia afetou a produção de alimentos e combustíveis na UE que abastecia o Reino Unido; após a saída definitiva, houve falta de suprimentos à economia britânica."
+   }
+  ],
+  "pages": [
+   9
+  ],
+  "statement": "Como o Brexit mergulhou o Reino Unido em uma crise de abastecimento (trechos)\n\nEm setembro de 2021, a escassez de alimentos e a falta de combustíveis se intensificaram nos supermercados, postos e estabelecimentos de todo o Reino Unido desde a saída definitiva da União Europeia, em janeiro. [...]\n\nDados da RHA (Associação Rodoviária de Transporte) mostram que há 100 mil motoristas a menos do que os 600 mil atuantes antes da pandemia. [...] Um relatório lançado no começo de agosto pela União Nacional dos Agricultores estimou que mais de 400 mil vagas não foram preenchidas no setor alimentício [...].\n(Adaptado de www.poder360.com.br)\n\nA partir da leitura do texto acima, marque a opção que explica CORRETAMENTE a relação entre o Brexit e a recente crise de abastecimento no Reino Unido:",
+  "statementComplete": true
+ },
+ {
+  "number": 12,
+  "topicId": "geo_geopolitica_regional",
+  "subject": "Geografia",
+  "chapter": "Geopolítica e Geoeconomia da América Latina",
+  "title": "A “onda rosa” latino-americana",
+  "concept": "Desde o fim dos anos 1990, vários países da América Latina elegeram presidentes de esquerda ligados a movimentos populares. O fenômeno ficou conhecido como onda rosa.",
+  "steps": [
+   "Procure a lista em que todos são de esquerda.",
+   "A: Evo Morales, líder aimará e cocaleiro; Rafael Correa; José Mujica; Lula, operário; Pedro Castillo, professor rural. Todos cabem na descrição.",
+   "B, C e D incluem Mauricio Macri, empresário e liberal. B ainda traz Duque, Bolsonaro e Piñera, de direita.",
+   "E diz que isso nunca aconteceu, o que os próprios exemplos desmentem.",
+   "Alternativa A."
+  ],
+  "trap": "Aceitar a lista pelo primeiro nome conhecido. Um nome fora do perfil elimina a alternativa. A prova trazia algumas datas com erro de impressão; aqui elas estão corrigidas.",
+  "retrieval": [
+   "O que quer dizer “decolonialidade do poder”?",
+   "Que programas de transferência de renda surgiram nesse período?"
+  ],
+  "transfer": "Exercício autoral: um partido de esquerda no governo garante, sozinho, democracia? Responda com um exemplo.",
+  "criteria": [
+   "Não: a democracia depende de eleições livres e instituições independentes.",
+   "Exemplo: as denúncias contra o governo da Venezuela."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "O Presidente da Bolívia, Evo Morales (2006-2019); o Presidente do Equador, Rafael Correa (2007-2017); o presidente do Uruguai, José Mujica (2010-2015); o presidente do Brasil, Luiz Inácio Lula da Silva (2003-2010); e o atual presidente do Peru, Pedro Castillo (2021-atual)."
+   },
+   {
+    "id": "b",
+    "text": "O presidente da Argentina Mauricio Macri (2015-2019); o presidente da Venezuela, Nicolás Maduro (2013-atual); o Presidente da Colômbia, Iván Duque Márquez (2018-atual); o presidente do Brasil, Jair Bolsonaro (2019-atual); e o presidente do Chile, Sebastián Piñera (2010-2014; 2018-atual)."
+   },
+   {
+    "id": "c",
+    "text": "O presidente da Venezuela, Nicolás Maduro (2013-atual); o presidente do México, Andrés Manuel López Obrador (2018-atual); o presidente da Argentina Mauricio Macri (2015-2019); o presidente do Brasil Luiz Inácio Lula da Silva (2003-2010); e a presidenta do Chile, Michelle Bachelet (2014-2018)."
+   },
+   {
+    "id": "d",
+    "text": "O presidente do Brasil Luiz Inácio Lula da Silva (2003-2010); o presidente da Argentina Mauricio Macri (2015-2019); o presidente do Uruguai, Tabaré Ramón Vázquez Rosas (2005-2010; 2015-2019); e o presidente da Guatemala, Alejandro Eduardo Giammattei (2020-atual)."
+   },
+   {
+    "id": "e",
+    "text": "Nenhuma das opções está correta, pois na América Latina, a presidência dos países sempre esteve sob o comando dos partidos conservadores e representantes de suas elites brancas etnocêntricas."
+   }
+  ],
+  "pages": [
+   10
+  ],
+  "statement": "Parece haver na América Latina um movimento político de fortalecimento de candidatos à presidência que têm ganhado eleições em diferentes momentos e em diferentes países e que provêm de classes populares, camponesas ou de trabalhadoras e trabalhadores urbanos, ou de povos originários da América Latina (povos indígenas). Alguns observadores avaliam esse movimento como sendo parte da decolonialidade do poder político na América Latina.\n\nEsse grupo político provém de partidos de esquerda e teve (ou tem) na defesa da democracia, no combate da pobreza e da fome (inclusive através de políticas de transferência de renda) e no reconhecimento das diversidades étnico-raciais e culturais em seus territórios, uma das fortes ações de suas governanças.\n\nFazem parte desse movimento político:",
+  "statementComplete": true
+ },
+ {
+  "number": 13,
+  "topicId": "geo_geopolitica_regional",
+  "subject": "Geografia",
+  "chapter": "Geopolítica e Geoeconomia da Ásia",
+  "title": "Estradas que também são poder",
+  "concept": "A Nova Rota da Seda é um plano chinês de portos, ferrovias e estradas em dezenas de países. Serve para vender mais e para ganhar influência.",
+  "steps": [
+   "O texto fala em “integração econômica e de infraestrutura” com 65 países e trilhões em investimentos.",
+   "Quem financia porto e ferrovia ganha mercado e peso político. C reúne as duas coisas.",
+   "A: o foco é a produção industrial atual, e não seda e porcelana. B: a rota também é marítima, como o mapa mostra.",
+   "D: o texto cita a América Latina, e o mapa passa por Nairóbi, na África. E: o centro é econômico, e não cultural.",
+   "Alternativa C."
+  ],
+  "trap": "Marcar B, que fala em ferrovias e rodovias. Falta a parte do mar, traçada no mapa do sul da Ásia até a África e a Europa.",
+  "retrieval": [
+   "Que risco corre um país pobre que se endivida com essas obras?",
+   "Que interesse a China tem em portos da América do Sul?"
+  ],
+  "transfer": "Exercício autoral: compare a Nova Rota da Seda com o Plano Marshall.",
+  "criteria": [
+   "Os dois usam investimento para ganhar influência.",
+   "O Marshall reconstruiu a Europa na Guerra Fria; o chinês faz obras em muitos continentes."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "A Nova Rota da Seda pretende restabelecer o comércio de produtos tradicionais da economia e da cultura chinesa, tais como a própria seda, a cerâmica, a porcelana e os artefatos feitos em jade, em ouro e em prata."
+   },
+   {
+    "id": "b",
+    "text": "A Nova Rota da Seda pretende reconstruir uma histórica rota de transportes de produtos chineses por via terrestre através da construção de ferrovias e rodovias conectando um vasto território à China, terceiro maior país do mundo."
+   },
+   {
+    "id": "c",
+    "text": "A Nova Rota da Seda é uma estratégia do governo chinês para aumentar a sua área de influência geopolítica e o crescimento do comércio de sua produção industrial com outros países de vários continentes."
+   },
+   {
+    "id": "d",
+    "text": "A Nova Rota da Seda não inclui a África e nem a América Latina em seu traçado, pois ambos, além de ambos não fazerem parte da rota da seda “tradicional” ou “histórica”, não possuem forte poder de consumo."
+   },
+   {
+    "id": "e",
+    "text": "A Nova Rota da Seda é uma estratégia do governo comunista, ao promover os valores e tradições culturais chineses, buscando um olhar diferenciado do mundo à China, que tem sido alvo de críticas por diversos países."
+   }
+  ],
+  "pages": [
+   11
+  ],
+  "statement": "A nova Rota da Seda\n\n[Mapa com duas linhas. Por terra, o caminho liga Xian a cidades da Ásia Central, Teerã, Istambul, Moscou, Duisburgo, Roterdã e Veneza. Por mar, liga Fuzhou, Hanói, Jacarta, Kuala Lumpur, Calcutá, Colombo, Nairóbi, Atenas e Veneza.]\n\n“A BRI consiste em um vasto plano de integração econômica e de infraestrutura que engloba em torno de 65 países, compreendendo aproximadamente 62% da população global e 30% do PIB mundial.\n\n(...) A América Latina foi incluída nos planos recentemente. As projeções apontam para US$ 1,3 trilhão em investimentos.”\n(www.brasildefatorj.com.br)\n\nApós observar a imagem e ler o texto acima, assinale a afirmativa CORRETA sobre a Nova Rota da Seda:",
+  "statementComplete": true
+ },
+ {
+  "number": 14,
+  "topicId": "geo_geopolitica_regional",
+  "subject": "Geografia",
+  "chapter": "Tensões Geopolíticas na Europa",
+  "title": "A Ucrânia puxada pelos dois lados",
+  "concept": "Depois do fim da União Soviética, a OTAN e a União Europeia avançaram para o Leste. A Ucrânia ficou entre esse bloco e a Rússia, que quer manter influência na região.",
+  "steps": [
+   "Na charge, Estados Unidos e União Europeia puxam o mapa da Ucrânia de um lado, e um urso, a Rússia, segura do outro.",
+   "O desenho mostra uma disputa por posição estratégica. É o que diz A.",
+   "B: a Ucrânia é um país independente desde 1991, e história comum não justifica anexação. C: nenhum país do bloco reivindica território ucraniano.",
+   "D: quem anexou a Crimeia em 2014 foi a Rússia. E: a Ucrânia entregou suas armas nucleares nos anos 1990, tem litoral no mar Negro, e o gás vai da Rússia para a Alemanha.",
+   "Alternativa A."
+  ],
+  "trap": "Não notar a troca em D. A frase parece certa até o sujeito: União Europeia no lugar de Rússia. A prova é de 2021; em fevereiro de 2022, a Rússia invadiu a Ucrânia.",
+  "retrieval": [
+   "Por que a Crimeia interessa tanto à Rússia?",
+   "O que prevê o artigo 5º do tratado da OTAN?"
+  ],
+  "transfer": "Exercício autoral: explique por que a guerra na Ucrânia encareceu o pão em países da África.",
+  "criteria": [
+   "Rússia e Ucrânia exportam muito trigo.",
+   "Menos oferta e transporte difícil elevam o preço."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "A Ucrânia é alvo da disputa entre os EUA e União Europeia unidos militarmente na Organização do Tratado do Atlântico Norte (OTAN) por um lado e pela Federação Russa por outro devido a sua posição geográfica estratégica entre esses dois oponentes."
+   },
+   {
+    "id": "b",
+    "text": "A Ucrânia historicamente pertence à Rússia mesmo antes da URSS. Por este fato se justificam as pretensões desse país em anexar este território na Federação Russa criando assim uma grande federação eslava."
+   },
+   {
+    "id": "c",
+    "text": "O avanço do Imperialismo dos EUA e União Europeia sobre a Ucrânia diz respeito a uma histórica reivindicação desses países sobre os territórios da Europa Oriental por terem em suas populações um grande contingente de imigrantes daquela região."
+   },
+   {
+    "id": "d",
+    "text": "O conflito se agravou em 2014 quando a União Europeia anexou o território da Criméia a esta comunidade de nações provocando o descontentamento da Rússia que reagiu invadindo parte do território ucraniano."
+   },
+   {
+    "id": "e",
+    "text": "A importância da Ucrânia está no fato de possuir um poderoso arsenal de armas nucleares herdado da URSS e por seu litoral abranger áreas do mar Báltico, pelo qual passa o gasoduto que leva o gás alemão para a Rússia."
+   }
+  ],
+  "pages": [
+   12
+  ],
+  "statement": "Do Mundo Bipolar ao Mundo Multipolar\n\n[Charge de Latuff, de 2014. Um tecido com a forma do mapa da Ucrânia, azul e amarelo, é puxado de um lado por Tio Sam e por um homem com as estrelas da União Europeia na roupa. Do outro lado, um enorme urso com gorro russo segura o tecido e ruge.]\n\nAssinale a opção CORRETA que explique esse conflito.",
+  "statementComplete": true
+ },
+ {
+  "number": 15,
+  "topicId": "geo_geopolitica_regional",
+  "subject": "Geografia",
+  "chapter": "Geopolítica e Geoeconomia da Ásia",
+  "title": "Uma ilha, dois governos chineses",
+  "concept": "Em 1949, com a vitória comunista, os nacionalistas fugiram para Taiwan e criaram ali seu governo. Pequim considera a ilha parte da China.",
+  "steps": [
+   "Poucos países mantêm relações diplomáticas oficiais com Taiwan. A ONU reconhece a República Popular desde 1971.",
+   "Pequim reivindica a ilha como seu território. B junta os dois fatos.",
+   "A: o reconhecimento não é amplo. C: Washington apoia e vende armas, mas não reconhece oficialmente a independência.",
+   "D e E: as duas têm história, língua e cultura em comum.",
+   "Alternativa B."
+  ],
+  "trap": "Achar que apoio militar é reconhecimento. Os Estados Unidos mantêm uma posição ambígua de propósito.",
+  "retrieval": [
+   "Por que os chips de Taiwan pesam nessa disputa?",
+   "Que nome oficial usa o governo de Taiwan?"
+  ],
+  "transfer": "Exercício autoral: que efeito um bloqueio a Taiwan teria na fabricação de celulares e carros?",
+  "criteria": [
+   "A ilha produz grande parte dos chips avançados.",
+   "Fábricas do mundo todo parariam ou atrasariam."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "A Ilha de Taiwan é um país independente amplamente reconhecido pela Comunidade Internacional e protegido pelos EUA devido às pretensões expansionistas territoriais da China."
+   },
+   {
+    "id": "b",
+    "text": "A República Popular da China não reconhece a independência de Taiwan assim como a maior parte da Comunidade Internacional e reivindica seu território como parte integrante da China Continental."
+   },
+   {
+    "id": "c",
+    "text": "O governo de Washington reconhece oficialmente a total independência de Taiwan e por isso fornece ajuda militar para a Ilha se defender das pretensões territoriais da China Continental."
+   },
+   {
+    "id": "d",
+    "text": "As pretensões da China Continental sobre Taiwan são inexplicáveis pois estes dois países não têm passado nem cultura em comum que justifique uma união territorial e política entre os dois."
+   },
+   {
+    "id": "e",
+    "text": "Os EUA não podem ser acusados de uma Ação Imperialista na Ásia na defesa de Taiwan pois esse país tem grandes laços históricos e culturais com o Ocidente e pouca relação com a China Continental."
+   }
+  ],
+  "pages": [
+   13
+  ],
+  "statement": "Ilha de Taiwan sendo patrulhada por navios de guerra dos EUA e China.\n\n[Ilustração: a ilha de Taiwan vista de cima, cercada pelo mar. De um lado navega um porta-aviões com a bandeira da China; do outro, um com a bandeira dos Estados Unidos.]\n\nAssinale a opção CORRETA que explique as causas e repercussões desse conflito.",
+  "statementComplete": true
+ },
+ {
+  "number": 16,
+  "topicId": "his_guerra_fria_contemporaneo",
+  "subject": "História",
+  "chapter": "América Latina no Século XX",
+  "title": "O outro 11 de setembro",
+  "concept": "Em 11 de setembro de 1973, militares chilenos bombardearam o palácio La Moneda e derrubaram Salvador Allende. Pinochet governou como ditador até 1990.",
+  "steps": [
+   "Veja o que o desenho junta: duas torres em chamas, como em Nova York, sobre um palácio com a bandeira do Chile.",
+   "No avião está um militar com a farda de Pinochet.",
+   "A charge aproxima duas datas iguais, 1973 e 2001, para lembrar o golpe que o mundo costuma esquecer. É o que diz C.",
+   "A e D ficam só nos Estados Unidos. B chama de redemocratização o período da ditadura. E inventa uma guerra chilena ao terror.",
+   "Alternativa C."
+  ],
+  "trap": "Ver as torres e pensar apenas em 2001. A bandeira e o militar levam ao Chile.",
+  "retrieval": [
+   "Que papel os Estados Unidos tiveram no golpe chileno?",
+   "Por que o cartunista chama atenção para uma data pouco lembrada?"
+  ],
+  "transfer": "Exercício autoral: que outro fato brasileiro poderia ser representado por um desenho que mistura duas datas?",
+  "criteria": [
+   "Cita dois fatos com algo em comum.",
+   "Explica o que a mistura ajuda a lembrar."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "Expõe a memória do ataque às Torres Gêmeas em 2001 e a guerra ao terror no Afeganistão, a qual durou 20 anos."
+   },
+   {
+    "id": "b",
+    "text": "Salienta o processo de redemocratização no Chile sob o governo de Augusto Pinochet entre os anos 1970 e 1980."
+   },
+   {
+    "id": "c",
+    "text": "Evoca os usos da memória construída sobre o 11 de setembro, data em que ocorreu tanto o golpe civil-militar no Chile quanto o ataque às Torres Gêmeas."
+   },
+   {
+    "id": "d",
+    "text": "Aponta consequências do 11 de setembro nos Estados Unidos da América e a ação de Osama Bin Laden contra as Torres Gêmeas."
+   },
+   {
+    "id": "e",
+    "text": "Apresenta o potencial bélico do governo chileno contra organizações terroristas ao redor do mundo como consequência direta do ataque às Torres Gêmeas."
+   }
+  ],
+  "pages": [
+   14
+  ],
+  "statement": "Observe a imagem.\n\n[Charge de Carlos Latuff, de 2012. Duas torres altas saem do alto de um palácio antigo com a bandeira do Chile. De uma delas sai fumaça preta. Ao lado voa um avião militar, com um general de farda e óculos escuros, de braços cruzados.]\n\nA charge evoca, simultaneamente, dois eventos da história recente do continente americano. A partir da charge, podemos afirmar que:",
+  "statementComplete": true
+ },
+ {
+  "number": 17,
+  "topicId": "his_primeira_republica_vargas",
+  "subject": "História",
+  "chapter": "A Era Vargas",
+  "title": "Que Vargas cada texto lembra?",
+  "concept": "Memória histórica escolhe o que mostrar. O mesmo governante pode aparecer como ditador em um texto e como conciliador em outro.",
+  "steps": [
+   "O Texto I chama Vargas de “ditador” e fala em “governo de exceção”, mesmo apontando as leis sociais.",
+   "O Texto II diz que ele foi “o homem da conciliação, não de enfrentamentos”.",
+   "Quem só lê o II não encontra a censura, a prisão de opositores e o fim dos partidos no Estado Novo. É o apagamento que A descreve.",
+   "B: Vargas não fez reforma agrária. C: ele saiu em 1945, voltou eleito, e o Brasil lutou contra o fascismo. D: o Texto II diz que a estrutura foi mantida. E: os camponeses ficaram de fora das leis trabalhistas.",
+   "Alternativa A."
+  ],
+  "trap": "Marcar E, que parece corrigir o Texto II. Foram os trabalhadores urbanos que ganharam direitos; o campo só teve leis próprias em 1963.",
+  "retrieval": [
+   "Que leis justificam o apelido “pai dos pobres”?",
+   "O que o governo fez para ser chamado de “mãe dos ricos”?"
+  ],
+  "transfer": "Exercício autoral: por que Vargas pôde ser ditador em 1937 e presidente eleito em 1950?",
+  "criteria": [
+   "A propaganda e as leis trabalhistas criaram apoio popular.",
+   "Ele voltou pelo voto, com partido e alianças."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "O Texto II, ao enfatizar o caráter conciliatório da figura de Vargas, contribui para uma memória do varguismo que apaga o papel de ditador, destacado no Texto I, exercido por Getúlio Vargas durante o Estado Novo (1937-1945)."
+   },
+   {
+    "id": "b",
+    "text": "A alcunha de “pai dos pobres e mãe dos ricos”, expressa no Texto I, corresponde, respectivamente, aos processos de reforma agrária e reforma tributária executados por Vargas imediatamente após a Revolução de 1930."
+   },
+   {
+    "id": "c",
+    "text": "A esperteza política de Vargas, relatada no Texto I, foi capaz de mantê-lo no poder de 1930 até 1951, pois ele se manteve como presidente do Brasil mesmo lutando ao lado do fascismo na Segunda Guerra Mundial."
+   },
+   {
+    "id": "d",
+    "text": "O golpe de 1964, 10 anos após a tentativa de derrubada de Getúlio do poder, finalmente pôs fim ao legado varguista ao romper com o fisiologismo político e com o desenvolvimentismo econômico sob a tutela do Estado."
+   },
+   {
+    "id": "e",
+    "text": "Diferente do que diz o Texto II, os camponeses faziam parte do arco de alianças de Vargas, afinal, foram eles os maiores beneficiados pela legislação social mais avançada da época, como dito no Texto I."
+   }
+  ],
+  "pages": [
+   15
+  ],
+  "statement": "Leia os textos.\n\nI. “A volta de Vargas em 1951 foi um caso raro de ditador que retoma legalmente o poder, de certa forma legitimando retroativamente o seu governo de exceção. [...] Foi um produto da oligarquia rural responsável pela legislação social mais avançada da sua época e líder de um estado filofascista na origem que se aliou rapidamente à guerra ao fascismo. Nada representa suas contradições, ou a sua esperteza política, melhor do que o que se dizia dele durante seu apogeu, que era o pai dos pobres e a mãe dos ricos”.\n(Luis Fernando Verissimo, O Globo, 28 ago. 2014)\n\nII. “Houve quem dissesse que o varguismo morrera com o golpe de 1964, mas o nacional-desenvolvimentismo, e a estrutura corporativa foram mantidos. [...] Getúlio sempre foi o homem da conciliação, não de enfrentamentos. Suas alianças compreendiam os trabalhadores industriais, a burguesia industrial, a classe média e a agrária. Só os camponeses ficavam excluídos”.\n(Daniel Aarão Reis, Revista de História da Biblioteca Nacional, out. 2014)\n\nA partir da leitura dos dois textos e dos conhecimentos históricos sobre o tema é CORRETO afirmar que:",
+  "statementComplete": true
+ },
+ {
+  "number": 18,
+  "topicId": "his_imperialismo_guerras",
+  "subject": "História",
+  "chapter": "Grandes Revoluções do Século XX",
+  "title": "Partido único, mercado aberto",
+  "concept": "Desde 1978, com Deng Xiaoping, a China abriu a economia ao capital privado e estrangeiro, mas o Partido Comunista manteve o controle político.",
+  "steps": [
+   "O Texto I fala em “capitalismo de Estado”: empresas privadas crescem, mas não podem enfrentar o governo.",
+   "O Texto II mostra o resultado econômico depois de 1978 e os cem anos do partido.",
+   "Partido único na política e mercado na economia: é a combinação que B descreve.",
+   "A: o modelo se afastou do soviético. C: em 1949 a revolução foi socialista; a abertura veio em 1978. D: a China não copiou a política ocidental. E: a industrialização mudou a fundo a vida no campo.",
+   "Alternativa B."
+  ],
+  "trap": "Datar a abertura em 1949. Entre as duas datas houve o Grande Salto Adiante e a Revolução Cultural.",
+  "retrieval": [
+   "O que são as Zonas Econômicas Especiais?",
+   "O que aconteceu na Praça da Paz Celestial em 1989?"
+  ],
+  "transfer": "Exercício autoral: aponte uma contradição da China atual entre o nome do partido e a economia do país.",
+  "criteria": [
+   "Partido comunista e muitos bilionários.",
+   "Ou desigualdade entre o litoral rico e o interior."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "Representa a vitória do modelo revolucionário comunista criado pela Rússia em 1917."
+   },
+   {
+    "id": "b",
+    "text": "Consegue conciliar o totalitarismo político comunista com a economia de mercado capitalista."
+   },
+   {
+    "id": "c",
+    "text": "Reproduz as bases para o sucesso atual ao apostar no capitalismo desde a Revolução de 1949."
+   },
+   {
+    "id": "d",
+    "text": "Promove a modernização econômica, social e cultural pela imitação dos valores ocidentais."
+   },
+   {
+    "id": "e",
+    "text": "Alcança os países desenvolvidos sem afetar as bases da vida camponesa e a sabedoria milenar."
+   }
+  ],
+  "pages": [
+   16
+  ],
+  "statement": "Leia os textos.\n\nI. “O governo chinês promove uma forma de capitalismo de Estado, que permite e encoraja a existência do setor privado e de interesses capitalistas. No entanto, esses interesses privados, mesmo se muito significativos, não podem ousar afrontar o poder do Estado chinês nem questionar a autoridade do regime existente. [...] A China não só se tornou a fábrica do mundo como lidera a economia mundial em muitos sectores.”\n(Ricardo Cabral, jornal Público, Portugal, 9 nov. 2020)\n\nII. “100 anos de Partido Comunista Chinês (PCC) em 2021. Um ano que o PCC marca com o anúncio de que erradicou a pobreza extrema no país e estabeleceu uma ‘sociedade moderadamente próspera’. [...] E assim, num curto espaço de algumas décadas desde a sua reabertura ao mundo em 1978, a China volta a reocupar um lugar como uma das maiores potências econômicas mundiais que tinha perdido em meados do século XIX.”\n(Luís Mah, jornal Público, Portugal, 19 set. 2021)\n\nOs trechos do jornal citados destacam a grandeza da economia e as contradições que marcam a sociedade chinesa. A respeito da história recente, até os dias atuais, é CORRETO afirmar que a China:",
+  "statementComplete": true
+ },
+ {
+  "number": 19,
+  "topicId": "his_republica_liberal_atual",
+  "subject": "História",
+  "chapter": "Regime Militar (1964-1985) I",
+  "title": "O pedido de desculpas e o que ele mantém",
+  "concept": "Boa parte da grande imprensa apoiou o golpe de 1964. Em 2013, O Globo reconheceu que o apoio foi um erro. Ler o segundo editorial com atenção mostra o que mudou e o que ficou.",
+  "steps": [
+   "Em 1964, o jornal comemora a queda de um “Governo irresponsável”.",
+   "Em 2013, diz que o apoio “foi um erro” e que a democracia “quando em risco, ela só pode ser salva por si mesma”.",
+   "A ressalva “quando em risco” ainda supõe que havia perigo no governo Goulart. O erro admitido foi o remédio, e não o diagnóstico: é o que diz A.",
+   "B: hierarquia e disciplina estão no texto de 1964. C: o desacerto foi o apoio ao golpe. D: em 2013 não há agradecimento. E: o jornal apoiou o golpe, e não a democracia.",
+   "Alternativa A."
+  ],
+  "trap": "Entender o pedido de desculpas como mudança completa de visão. A questão pede o que o texto deixa implícito.",
+  "retrieval": [
+   "Que reformas João Goulart propunha?",
+   "Por que “democracia é um valor absoluto” contradiz o editorial de 1964?"
+  ],
+  "transfer": "Exercício autoral: escreva uma frase de desculpas que mantenha, nas entrelinhas, a posição antiga.",
+  "criteria": [
+   "Admite o erro no modo.",
+   "Conserva a avaliação que levou a ele."
+  ],
+  "difficulty": "hard",
+  "options": [
+   {
+    "id": "a",
+    "text": "Embora se desculpe por seu apoio ao Golpe de 1964, o jornal O Globo mantém, no Editorial de 2013, o entendimento de que o governo de João Goulart colocava a democracia brasileira em risco."
+   },
+   {
+    "id": "b",
+    "text": "Ao apontar, no Editorial de 2013, que a democracia é um valor absoluto, o jornal O Globo reafirma que a base dessa forma de governo são a hierarquia e a disciplina, tal qual ocorre nas Forças Armadas."
+   },
+   {
+    "id": "c",
+    "text": "O “desacerto original” ao qual se refere o Editorial do jornal O Globo de 2013 foi a chegada de João Goulart ao poder, que, por ser comunista, colocava em risco a democracia, os valores e as tradições brasileiras."
+   },
+   {
+    "id": "d",
+    "text": "No Editorial de 2013, o Jornal O Globo continua agradecendo aos militares a deposição do presidente João Goulart, desculpando-se apenas por ter omitido as denúncias relacionadas à violação dos direitos humanos praticada pelo regime que se sucedeu ao Golpe."
+   },
+   {
+    "id": "e",
+    "text": "Os dois editoriais do jornal O Globo mostram que o Golpe de 1964 se deu apesar do esforço da imprensa em preservar a democracia denunciando os arroubos autoritários de líderes civis que incitavam as Forças Armadas a derrubarem o governo de João Goulart."
+   }
+  ],
+  "pages": [
+   17
+  ],
+  "statement": "Leia os textos.\n\nI. “Vive a Nação dias gloriosos. [...]. Graças à decisão e ao heroísmo das Forças Armadas, que obedientes a seus chefes demonstraram a falta de visão dos que tentavam destruir a hierarquia e a disciplina, o Brasil livrou-se do Governo irresponsável, que insistia em arrastá-lo para rumos contrários à sua vocação e tradições”.\n(Adaptado do editorial de O Globo, 2 abr. 1964)\n\nII. “À luz da História, contudo, não há por que não reconhecer, hoje, explicitamente, que o apoio foi um erro, assim como equivocadas foram outras decisões editoriais do período que decorreram desse desacerto original. A democracia é um valor absoluto. E, quando em risco, ela só pode ser salva por si mesma”.\n(Editorial de O Globo, 31 ago. 2013)\n\nA análise dos dois editoriais do jornal O Globo à luz do contexto brasileiro de derrubada do governo de João Goulart e de início da ditadura em 1964 e no período pós-ditadura mostra que:",
+  "statementComplete": true
+ },
+ {
+  "number": 20,
+  "topicId": "his_guerra_fria_contemporaneo",
+  "subject": "História",
+  "chapter": "América Latina no Século XX",
+  "title": "Um condor sem fronteiras",
+  "concept": "A Operação Condor, a partir de 1975, foi a aliança das ditaduras do Cone Sul para perseguir opositores em qualquer um dos países, com apoio dos Estados Unidos.",
+  "steps": [
+   "Na charge, uma ave de rapina tem o nome dos países nas asas e na cabeça, e a sigla CIA no pescoço. Nas garras, leva uma pessoa torturada.",
+   "A ave que voa sobre todos mostra que a perseguição cruzava fronteiras.",
+   "A base era a doutrina de segurança nacional, que tratava o opositor como inimigo interno. É o que diz D.",
+   "A: as ditaduras não defendiam a redemocratização. B e C: não se tratava de comércio nem de Mercosul. E: a violência aumentou.",
+   "Alternativa D."
+  ],
+  "trap": "Ver “flexibilizou as fronteiras” como algo positivo. Aqui, quem cruzava livremente eram os agentes da repressão.",
+  "retrieval": [
+   "Que países participaram da operação?",
+   "O que era a Escola das Américas?"
+  ],
+  "transfer": "Exercício autoral: por que fugir para o país vizinho não protegia um exilado político nos anos 1970?",
+  "criteria": [
+   "As polícias trocavam informações.",
+   "Agentes podiam sequestrar e matar fora do próprio país."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "Promoveu uma maior integração regional através de alianças políticas em defesa da redemocratização no Cone Sul."
+   },
+   {
+    "id": "b",
+    "text": "Contribuiu para a formação de alianças em torno da legalização do comércio de tecnologia militar no contexto das ditaduras no Cone Sul."
+   },
+   {
+    "id": "c",
+    "text": "Fortaleceu os laços diplomáticos entre as repúblicas do Cone Sul para a futura instalação do Mercosul, nos anos 1990, com foco em transferência de tecnologia militar."
+   },
+   {
+    "id": "d",
+    "text": "Flexibilizou as fronteiras dos Estados nacionais envolvidos com base na doutrina de segurança nacional contra atividades consideradas subversivas pelos regimes militares em vigor."
+   },
+   {
+    "id": "e",
+    "text": "Reduziu os atos de violência cometidos pelos órgãos repressores ao longo dos anos 1970 nos países do Cone Sul."
+   }
+  ],
+  "pages": [
+   18
+  ],
+  "statement": "Observe a imagem.\n\n[Charge de Carlos Latuff, de 2008. Um condor enorme voa em céu escuro. Nas asas se lê “Argentina” e “Brasil”; no corpo, “Chile”; na cabeça, “Paraguai” e “Uruguai”; no colar de penas, “CIA”. Nas garras, ele carrega uma pessoa ferida, amarrada a uma vara.]\n\nA respeito da Operação Condor, podemos afirmar que:",
+  "statementComplete": true
+ }
+]
