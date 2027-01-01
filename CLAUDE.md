@@ -286,7 +286,7 @@ escopo, precisam de outra resposta que não seja cena autoral.
 com a ilustração — em 576 dos 613 capítulos a aba inteira virava um parágrafo
 explicando que não havia nada. Hoje a tela resolve a prancha
 por `resolveVisualRepresentation` e renderiza o resto sempre. O resolvedor
-vigente prioriza experimento exato, prancha, instrumento e cena; cenas autorais
+vigente, que hoje escolhe só o **Esquema**, prioriza experimento exato, prancha, instrumento e cena; cenas autorais
 dos IDs de História/Geografia em `HG_AUTHORED_IDS` têm precedência explícita.
 
 ### A tela inteira como lugar
@@ -310,8 +310,9 @@ topo, o menu, a barra, a leitura, Testar e Reconstruir leem a cor do ato em
   (`mapa`, `mapaRelevo`). O crédito vai em ATTRIBUTION.md e em
   `CREDITO_DO_ORGAO`, que aparece na tela. Fórmula segue valendo para o
   microscópico: célula, membrana, molécula.
-- Cena nova em cartão é regressão: ao refazer um capítulo antigo, leve-o para
-  este formato.
+- Os 613 capítulos têm tela inteira (`visual-narrativa/lugares.ts`), e
+  `Visual.test.tsx` exige isso. Cena nova em cartão é regressão: as antigas
+  (`visual-immersive/`, `visual-optics/` e os modelos espaciais) foram apagadas.
 
 ### Pranchas manipuláveis
 
