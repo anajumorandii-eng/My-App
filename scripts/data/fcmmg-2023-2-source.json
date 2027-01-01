@@ -1,0 +1,245 @@
+{
+ "board": "FCM-MG",
+ "year": 2023,
+ "phase": "Vestibular de Medicina · 2º semestre",
+ "version": "Prova objetiva",
+ "examUrl": "https://vestibular.cmmg.edu.br/wp-content/uploads/2023/08/125.111-Prova-Medicina-2.2023.pdf",
+ "answerKeyUrl": "https://vestibular.cmmg.edu.br/wp-content/uploads/2023/08/125.111-Gabarito-Definitivo-Medicina-2.2023.pdf",
+ "excludedNumbers": [
+  17,
+  40
+ ],
+ "idPrefix": "fcmmg_2023_2",
+ "sourceFile": "FCMMG_2023_2_semestre_medicina.pdf",
+ "totalQuestions": 60,
+ "firstNumber": 1,
+ "optionIds": "abcd",
+ "selectedNumbers": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56,
+  58,
+  59,
+  60
+ ],
+ "answerKeyFormat": "fcmmg",
+ "keyMarker": "2023 / 2º SEMESTRE",
+ "examSha256": "3f82af659e47d9f7b36a6e834b5c703ff527916cbf7ae9dc3a5ec73657802c4b",
+ "answerKeySha256": "6e8d5e01f6849aaf616a0a2957a8e78a60d763e209e048b6c023b82f95de569b",
+ "answerKeyTextSha256": "64e13c7c842e776541019b1c6dc41aa00b8c955a4defb4ca95f62a4156beba1e",
+ "answerKeyTextFile": "gabaritos/FCMMG/fcmmg-2023-2.txt",
+ "itemsFile": "scripts/data/fcmmg-2023-2-expansao.json",
+ "media": [
+  {
+   "page": 3,
+   "url": "/question-media/oficiais/fcmmg-2023-2/p03.webp",
+   "sha256": "f548e7711816b63db14ea8d961b001507bbb89912f3d38d9bd16df188b750d3c"
+  },
+  {
+   "page": 4,
+   "url": "/question-media/oficiais/fcmmg-2023-2/p04.webp",
+   "sha256": "fda9f70dcd0469167b998630a82f0094325b69e7807079723f8aa90077f234bb"
+  },
+  {
+   "page": 5,
+   "url": "/question-media/oficiais/fcmmg-2023-2/p05.webp",
+   "sha256": "bc395c1b0dd1153e24e8ec9e910a3f97cfc9d848dfb31bf178ce0d25f8616b06"
+  },
+  {
+   "page": 6,
+   "url": "/question-media/oficiais/fcmmg-2023-2/p06.webp",
+   "sha256": "74eed9df978b523a4444ae5e075577f642df7cf31dddd66dd09de37d33e7c444"
+  },
+  {
+   "page": 7,
+   "url": "/question-media/oficiais/fcmmg-2023-2/p07.webp",
+   "sha256": "f737e035c92ef0232aa1354d93f69835235219432b24bcf475ad9b0004c322f8"
+  },
+  {
+   "page": 8,
+   "url": "/question-media/oficiais/fcmmg-2023-2/p08.webp",
+   "sha256": "006abb19c960082fbe610eb45dabb9942afa1f51f2d82410b5da821c8c1a8ccd"
+  },
+  {
+   "page": 9,
+   "url": "/question-media/oficiais/fcmmg-2023-2/p09.webp",
+   "sha256": "28ba5a9b1adf376566502dd63d16c5f0356a5fee71e9b952e48fcfd07bdbafc4"
+  },
+  {
+   "page": 10,
+   "url": "/question-media/oficiais/fcmmg-2023-2/p10.webp",
+   "sha256": "5a0f5613261ae13ac9a0469accd66fbf02d579eec7b8f18244289944d2715b08"
+  },
+  {
+   "page": 11,
+   "url": "/question-media/oficiais/fcmmg-2023-2/p11.webp",
+   "sha256": "83f474d3f2d11a55603455117388cae8d438e7ac4a9abc5eefe90bbe97f97be3"
+  },
+  {
+   "page": 12,
+   "url": "/question-media/oficiais/fcmmg-2023-2/p12.webp",
+   "sha256": "8f698740c4c9db278863fde3199581d83201c37983ffc01089a2abe9fad1e24e"
+  },
+  {
+   "page": 13,
+   "url": "/question-media/oficiais/fcmmg-2023-2/p13.webp",
+   "sha256": "e574bd27d6989510124600d664c1e3280bf0abd058e740aacd38e072bc822d91"
+  },
+  {
+   "page": 14,
+   "url": "/question-media/oficiais/fcmmg-2023-2/p14.webp",
+   "sha256": "d320e6b958fb9f946c313c7e89b95d9b852af563d59e58b29f3629d40971c88c"
+  },
+  {
+   "page": 15,
+   "url": "/question-media/oficiais/fcmmg-2023-2/p15.webp",
+   "sha256": "4ebaf30c583cf803da8d86561d39d5c3c7493751428c843cd82f68cb4f40fcfd"
+  },
+  {
+   "page": 16,
+   "url": "/question-media/oficiais/fcmmg-2023-2/p16.webp",
+   "sha256": "756dc913cc45d95ac13b33908cf711944027fddfc0bb47f12ac3b5e2dbc943b0"
+  },
+  {
+   "page": 17,
+   "url": "/question-media/oficiais/fcmmg-2023-2/p17.webp",
+   "sha256": "83529808dfd89d3c9893dbf16de5f576c2184273b0c42f0409d25851c013dc17"
+  },
+  {
+   "page": 18,
+   "url": "/question-media/oficiais/fcmmg-2023-2/p18.webp",
+   "sha256": "5108c40a8bbc16dc322779a1e96ce45ec81ff128bafc33bd9542e0c9a15a34ce"
+  },
+  {
+   "page": 19,
+   "url": "/question-media/oficiais/fcmmg-2023-2/p19.webp",
+   "sha256": "c052a83b81b825e719a95b2be6ec4a081cd933fb724e4e78fb41fb90ee0323ba"
+  },
+  {
+   "page": 20,
+   "url": "/question-media/oficiais/fcmmg-2023-2/p20.webp",
+   "sha256": "deb07c8b9deb84b0d75b6dbe49c384286fd2cbb7c179fdd91aa7404c4378cb2b"
+  },
+  {
+   "page": 21,
+   "url": "/question-media/oficiais/fcmmg-2023-2/p21.webp",
+   "sha256": "8ae3343867509f8c263dff1b353102ea0bea05a75c932f5fd7a71875e692c9fd"
+  },
+  {
+   "page": 22,
+   "url": "/question-media/oficiais/fcmmg-2023-2/p22.webp",
+   "sha256": "0541c2ac6110673e53ad440c8a807ef4f33ed9a5a0506cdb9b45230b470eed96"
+  },
+  {
+   "page": 23,
+   "url": "/question-media/oficiais/fcmmg-2023-2/p23.webp",
+   "sha256": "bb3aff008c4da3e14eeac2f88728e3b7cdd903457c3a0c502025c8796f273467"
+  },
+  {
+   "page": 24,
+   "url": "/question-media/oficiais/fcmmg-2023-2/p24.webp",
+   "sha256": "988904ef744c21557c414d70eff30a8ab5f64e9e5ed93da4c4d3d7f2c4dded30"
+  },
+  {
+   "page": 25,
+   "url": "/question-media/oficiais/fcmmg-2023-2/p25.webp",
+   "sha256": "53038c12db77c7b5bbf26ca125b2451f849f1c389cf8f704e820a3797f69e9a8"
+  },
+  {
+   "page": 26,
+   "url": "/question-media/oficiais/fcmmg-2023-2/p26.webp",
+   "sha256": "a154c4a889dbcbd8f165c6f3328eb2ed06180f0f45b0db63b139fa80d3a2fdbe"
+  },
+  {
+   "page": 27,
+   "url": "/question-media/oficiais/fcmmg-2023-2/p27.webp",
+   "sha256": "f4752707bc884c0622efb7b6c1b1b8f1034dc9ffd71d18d1cdf93488021b8ada"
+  },
+  {
+   "page": 28,
+   "url": "/question-media/oficiais/fcmmg-2023-2/p28.webp",
+   "sha256": "0575ba7ebc9cf0965e60d054134a780eb06412e4fd342b0202942a51295f3d30"
+  },
+  {
+   "page": 29,
+   "url": "/question-media/oficiais/fcmmg-2023-2/p29.webp",
+   "sha256": "282321f68a70e8f2e54548044d8ca6f6c183250465664b7f5965d21f90503bcd"
+  },
+  {
+   "page": 30,
+   "url": "/question-media/oficiais/fcmmg-2023-2/p30.webp",
+   "sha256": "a92d85ee989d57f4fb019a228d8824bc457b08f4774e752743f9b9923cfa1fe1"
+  },
+  {
+   "page": 31,
+   "url": "/question-media/oficiais/fcmmg-2023-2/p31.webp",
+   "sha256": "683a206dddcb8c986700d7cfcb226c2cb70c0d13fbb008c820f9465924660bc5"
+  },
+  {
+   "page": 32,
+   "url": "/question-media/oficiais/fcmmg-2023-2/p32.webp",
+   "sha256": "cc51a399cfd298447d73a856c3b67096610146351a9d8287229d2abd927436f0"
+  },
+  {
+   "page": 33,
+   "url": "/question-media/oficiais/fcmmg-2023-2/p33.webp",
+   "sha256": "fe4d52fa884b73698915e678b657f1c34dd0f762164296402135e419dac1add0"
+  },
+  {
+   "page": 34,
+   "url": "/question-media/oficiais/fcmmg-2023-2/p34.webp",
+   "sha256": "caeae759e9293281f7e40db40c0de12f64f3ca94ec02e1e1e361c887fe1b74fb"
+  }
+ ]
+}

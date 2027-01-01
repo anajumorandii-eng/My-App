@@ -12,7 +12,7 @@ const batches = [
   ['ufms-2026',59], ['ufms-2025',59], ['ufms-2024',55], ['ufms-2023',55], ['ufms-2022',57], ['ufms-2021',58], ['ufms-2020',55], ['ufms-2019',55], ['unicamp-2025-qz',71], ['fuvest-2026-v1',49], ['unesp-2025-v1',89],
   ['famerp-2025-v1',80], ['unifesp-2025-v1',25], ['famerp-2026-v1',80], ['enem-2022-d2-cd5',12], ['unesp-2026-v1',89], ['famerp-2024-v1',80], ['unesp-2023-v1',90], ['unesp-2024-v1',90], ['famerp-2023-v1',80], ['famerp-2022-v1',80], ['unesp-2019-v1',83], ['unesp-2020-v1',88], ['unifesp-2022-v1',25], ['unifesp-2023-v1',25], ['unifesp-2024-v1',25], ['unifesp-2026-v1',25], ['fuvest-2024-v',90], ['fuvest-2023-v',89], ['fuvest-2022-v',87], ['fuvest-2021-v',90], ['fuvest-2020-v',90], ['fuvest-2019-v',90], ['famerp-2021-v1',80], ['famerp-2020-v1',80], ['famerp-2019-v1',80], ['unifesp-2021-v1',25], ['unifesp-2020-v1',25], ['unifesp-2019-v1',45], ['ufjf-2027-d1',20], ['ufjf-2027-d2',20], ['ufjf-2026-d1',20], ['ufjf-2026-d2',19], ['ufjf-2025-d1',18], ['ufjf-2025-d2',20], ['ufjf-2024-d1',20], ['ufjf-2024-d2',20], ['ufjf-2023-d1',20], ['ufjf-2023-d2',17], ['ufjf-2022-d1',20], ['ufjf-2022-d2',18], ['ufjf-2021-d1',18], ['ufjf-2021-d2',20],
   ['unesp-2021-2f-v1',60], ['unesp-2022-2f-v1',60], ['unesp-2023-2f-v1',60],
-  ['fcmmg-2027-1',59], ['fcmmg-2026-2',60], ['fcmmg-2026-1',58], ['fcmmg-2025-2',58], ['fcmmg-2025-1',57], ['fcmmg-2024-2',58], ['fcmmg-2024-1',58],
+  ['fcmmg-2027-1',59], ['fcmmg-2026-2',60], ['fcmmg-2026-1',58], ['fcmmg-2025-2',58], ['fcmmg-2025-1',57], ['fcmmg-2024-2',58], ['fcmmg-2024-1',58], ['fcmmg-2023-2',57],
 ] as const;
 const hash = (bytes: Uint8Array | string) => createHash('sha256').update(bytes).digest('hex');
 
@@ -93,7 +93,7 @@ test('preserva os registros anteriores fora da correção conferida de G6PD, sem
   assert.equal(hash(JSON.stringify(preserved.map(beforeRelink).map(({ statementComplete: _complete, ...q }) =>
     q.id === 'ap_hisbra_unesp_003' ? { ...q, prompt: q.prompt.replace(/\s+/g, ' ') } : q))), '7dca5c26bac9342c1b33fb72ad47c375d67ad813e96ebb84cb457e010fc75d1e');
   // Questões autorais (crivo_*) têm teste próprio; aqui só conta o que veio de prova.
-  assert.equal(bank.filter(q=>!q.id.startsWith('crivo_')).length,8469);
+  assert.equal(bank.filter(q=>!q.id.startsWith('crivo_')).length,8526);
   const additions = batches.flatMap(([slug])=>{
     const {source,items,answers}=load(slug);
     return buildReviewedOfficialQuestions(items,answers,source,mockTopics);
