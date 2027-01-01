@@ -109,11 +109,12 @@ export function readOfficialAnswerKey(text: string, source: OfficialBatchSource)
     }
     case 'fcmmg': {
       // A Ciências Médicas de MG aplica o vestibular de Medicina duas vezes por
-      // ano, com provas diferentes: a "versão" é o semestre. As colunas mudam
+      // ano, com provas diferentes. O semestre fica na etapa, e não na versão,
+      // porque a guarda de duplicadas compara ano, etapa e número. As colunas mudam
       // de ordem entre as edições, mas cada letra traz o número da questão ao
       // lado, então a leitura é por par e não por coluna.
-      const term = source.version.match(/^([12])º semestre$/)?.[1];
-      if (source.board !== 'FCM-MG' || !term || source.firstNumber !== 1 || source.totalQuestions !== 60 ||
+      const term = source.phase.match(/· ([12])º semestre$/)?.[1];
+      if (source.board !== 'FCM-MG' || !term || source.version !== 'Prova objetiva' || source.firstNumber !== 1 || source.totalQuestions !== 60 ||
           !text.startsWith(`FCM-MG ${source.year} / ${term}º SEMESTRE`)) throw new Error('Semestre da FCM-MG incompatível.');
       for (const pair of text.matchAll(/(?:^|\s)(\d{1,2})\.\s+(ANULADA|[A-D])(?=\s|$)/gim)) add(pair[1], pair[2]);
       break;

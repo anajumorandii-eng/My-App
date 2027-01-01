@@ -1,0 +1,2870 @@
+[
+ {
+  "number": 1,
+  "topicId": "por_texto",
+  "subject": "Português",
+  "chapter": "Gêneros Textuais",
+  "title": "O elogio que o começo explica",
+  "concept": "Título de artigo de opinião adianta a tese. O texto precisa dar as razões dela.",
+  "steps": [
+   "O título elogia os congressistas por aprovarem o imposto. A pergunta que fica é: por que isso merece elogio?",
+   "Os primeiros parágrafos respondem: crianças que não bebem água, cafeína que vicia, gasto dos mais pobres com produto sem valor nutritivo.",
+   "Ou seja, mostram o tamanho do problema que o imposto enfrenta. É a justificativa do título.",
+   "B cai porque o texto é assinado e usa “eu”: é artigo de opinião, e não editorial. C troca o assunto do título, que é o elogio. D cai porque o fim trata da lei e das doenças, e não do consultório.",
+   "Alternativa A."
+  ],
+  "trap": "Marcar B porque o texto saiu no jornal. Editorial é a voz do jornal, sem assinatura. Aqui há autor e experiência pessoal.",
+  "retrieval": [
+   "Que palavra do título mostra opinião?",
+   "Que trecho traz a experiência pessoal do autor?"
+  ],
+  "transfer": "Exercício autoral: um texto assinado por uma médica, na página de opinião, é editorial ou artigo?",
+  "criteria": [
+   "É artigo de opinião.",
+   "A assinatura mostra que a voz é dela, e não do jornal."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "Os parágrafos iniciais justificam a razão do título."
+   },
+   {
+    "id": "b",
+    "text": "O caráter impessoal explicita que o texto é um editorial."
+   },
+   {
+    "id": "c",
+    "text": "O título expressa a atração exercida pelos refrigerantes."
+   },
+   {
+    "id": "d",
+    "text": "Os parágrafos finais referem-se à ação médica do autor."
+   }
+  ],
+  "pages": [
+   3,
+   4
+  ],
+  "statement": "Congressistas merecem elogio por aprovar imposto sobre refrigerantes (trechos)\nDrauzio Varella\n\nPela primeira vez na história da humanidade criamos uma geração de crianças que se negam a beber água. Matam a sede com refrigerantes e sucos cheios de açúcar.\n\nO caso dos refrigerantes é mais grave, porque muitos contêm cafeína e outras substâncias capazes de provocar crises de abstinência. Acha exagero da minha parte, prezada leitora? Pergunte para um adolescente que toma diariamente o refrigerante mais popular se é fácil ficar livre dele. Pergunte para uma pessoa adulta acostumada a tomar uma latinha nas refeições se consegue substituí-la por um copo de água.\n\nOs refrigerantes tomaram conta das mesas e das geladeiras das famílias. Embora sejam consumidos em todas as classes sociais, nas populações pobres o estrago é mais perverso, já que muitos deixam de comprar alimentos essenciais para gastar com produtos de valor nutritivo zero.\n\nA natureza do trabalho que faço tem me levado a cidadezinhas distantes, em que vivem comunidades desassistidas e nas quais você não consegue encontrar cenoura, tomate ou um pé de alface, mas os refrigerantes estão disponíveis em qualquer vendinha ou botequim de beira de estrada. [...]\n\nO sucesso se deve às quantidades absurdas de açúcar presentes na maior parte deles: sete colheres de chá em cada latinha. Mas esse não é o único problema. A indústria acrescenta flavorizantes e inúmeros aditivos que lhes conferem gosto particular e estabilidade para durar meses nas prateleiras. Os que recebem o rótulo de diet, zero ou light talvez sejam ainda mais perniciosos.\n\nA literatura médica tem mostrado que esse consumo não é inócuo. Ele está associado a cáries e outras afecções dentárias, excesso de peso, aumento do risco de incapacitação e morte por doenças cardiovasculares, hipertensão arterial, diabetes, vários tipos de câncer e, principalmente, obesidade, condição que se dissemina feito epidemia em países ricos e pobres.\n\nEstudos realizados no Brasil mostram que eles e outras bebidas açucaradas são responsáveis por 13 mil óbitos anuais e mais de 20% dos casos de sobrepeso e obesidade infantil, condições que afetam 2,9 milhões das nossas crianças. Na minha infância eram raras as crianças com obesidade, hoje estão em toda parte. [...]\n\nO Parlamento brasileiro acaba de aprovar o projeto de lei que propõe o aumento de impostos sobre refrigerantes, o que, ao lado de outros produtos nocivos à saúde, como cigarro e bebidas alcoólicas, ficou conhecido como “imposto do pecado”. Uma pesquisa do Datafolha realizada em 2023 havia revelado que 94% dos brasileiros eram favoráveis a ele. [...]\n\nA questão dos alimentos ultraprocessados precisa ser considerada prioridade. As doenças causadas pelo consumo desses produtos que nossas avós não consideravam comida aumentam o risco de condições crônicas que constituem as principais causas de morte entre nós: obesidade, doenças cardiovasculares e câncer.\n\n(Folha de S.Paulo, dez. 2024. Trechos.)\n\nAssinale a alternativa CORRETA em relação à estrutura do texto.",
+  "statementComplete": true
+ },
+ {
+  "number": 2,
+  "topicId": "por_texto",
+  "subject": "Português",
+  "chapter": "Gêneros Textuais",
+  "title": "O que faz dele um texto de jornal",
+  "concept": "O texto jornalístico informa de modo claro, curto e apoiado em dados.",
+  "steps": [
+   "O artigo traz números e fontes: 13 mil mortes por ano, 2,9 milhões de crianças, pesquisa do Datafolha.",
+   "As frases são curtas e vão direto ao ponto. É o que D descreve: objetividade e concisão.",
+   "A aponta algo que existe (“prezada leitora”), mas isso aproxima do leitor e não é marca do gênero jornalístico.",
+   "B não acontece: não há suspense. C diz o contrário do texto, que usa a experiência pessoal.",
+   "Alternativa D."
+  ],
+  "trap": "Marcar A por causa da “prezada leitora”. O recurso está no texto, mas não é ele que define o gênero.",
+  "retrieval": [
+   "Cite dois dados numéricos do texto.",
+   "Por que C contradiz o artigo?"
+  ],
+  "transfer": "Exercício autoral: qual frase é mais jornalística: “A cidade chorou a noite toda” ou “Choveu 80 mm em seis horas”?",
+  "criteria": [
+   "“Choveu 80 mm em seis horas”.",
+   "É objetiva e traz dado que se pode conferir."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "incluir um interlocutor com o fito de exibir empatia."
+   },
+   {
+    "id": "b",
+    "text": "aplicar a técnica do suspense para impactar o leitor."
+   },
+   {
+    "id": "c",
+    "text": "evitar a experiência pessoal em detrimento das informações."
+   },
+   {
+    "id": "d",
+    "text": "buscar objetividade e concisão na apresentação de ideias e fatos."
+   }
+  ],
+  "pages": [
+   3,
+   4
+  ],
+  "statement": "Congressistas merecem elogio por aprovar imposto sobre refrigerantes (trechos)\nDrauzio Varella\n\nPela primeira vez na história da humanidade criamos uma geração de crianças que se negam a beber água. Matam a sede com refrigerantes e sucos cheios de açúcar.\n\nO caso dos refrigerantes é mais grave, porque muitos contêm cafeína e outras substâncias capazes de provocar crises de abstinência. Acha exagero da minha parte, prezada leitora? Pergunte para um adolescente que toma diariamente o refrigerante mais popular se é fácil ficar livre dele. Pergunte para uma pessoa adulta acostumada a tomar uma latinha nas refeições se consegue substituí-la por um copo de água.\n\nOs refrigerantes tomaram conta das mesas e das geladeiras das famílias. Embora sejam consumidos em todas as classes sociais, nas populações pobres o estrago é mais perverso, já que muitos deixam de comprar alimentos essenciais para gastar com produtos de valor nutritivo zero.\n\nA natureza do trabalho que faço tem me levado a cidadezinhas distantes, em que vivem comunidades desassistidas e nas quais você não consegue encontrar cenoura, tomate ou um pé de alface, mas os refrigerantes estão disponíveis em qualquer vendinha ou botequim de beira de estrada. [...]\n\nO sucesso se deve às quantidades absurdas de açúcar presentes na maior parte deles: sete colheres de chá em cada latinha. Mas esse não é o único problema. A indústria acrescenta flavorizantes e inúmeros aditivos que lhes conferem gosto particular e estabilidade para durar meses nas prateleiras. Os que recebem o rótulo de diet, zero ou light talvez sejam ainda mais perniciosos.\n\nA literatura médica tem mostrado que esse consumo não é inócuo. Ele está associado a cáries e outras afecções dentárias, excesso de peso, aumento do risco de incapacitação e morte por doenças cardiovasculares, hipertensão arterial, diabetes, vários tipos de câncer e, principalmente, obesidade, condição que se dissemina feito epidemia em países ricos e pobres.\n\nEstudos realizados no Brasil mostram que eles e outras bebidas açucaradas são responsáveis por 13 mil óbitos anuais e mais de 20% dos casos de sobrepeso e obesidade infantil, condições que afetam 2,9 milhões das nossas crianças. Na minha infância eram raras as crianças com obesidade, hoje estão em toda parte. [...]\n\nO Parlamento brasileiro acaba de aprovar o projeto de lei que propõe o aumento de impostos sobre refrigerantes, o que, ao lado de outros produtos nocivos à saúde, como cigarro e bebidas alcoólicas, ficou conhecido como “imposto do pecado”. Uma pesquisa do Datafolha realizada em 2023 havia revelado que 94% dos brasileiros eram favoráveis a ele. [...]\n\nA questão dos alimentos ultraprocessados precisa ser considerada prioridade. As doenças causadas pelo consumo desses produtos que nossas avós não consideravam comida aumentam o risco de condições crônicas que constituem as principais causas de morte entre nós: obesidade, doenças cardiovasculares e câncer.\n\n(Folha de S.Paulo, dez. 2024. Trechos.)\n\nA inserção do texto no gênero jornalístico é justificada por",
+  "statementComplete": true
+ },
+ {
+  "number": 3,
+  "topicId": "por_texto",
+  "subject": "Português",
+  "chapter": "Fatores de Textualidade",
+  "title": "Retomar ou fazer andar",
+  "concept": "Coesão referencial retoma algo já dito. Coesão sequencial liga ideias e faz o texto avançar.",
+  "steps": [
+   "Teste simples: a palavra aponta para um termo anterior? Então é referencial.",
+   "“Os” = os refrigerantes. “Que” = o projeto de lei. “Nas quais” = comunidades. Os três retomam.",
+   "“Porque” não retoma nada. Ele liga duas orações e mostra a causa: é mais grave porque contém cafeína.",
+   "Conjunção que marca causa, tempo ou oposição é coesão sequencial.",
+   "Alternativa C."
+  ],
+  "trap": "Achar que todo “que” é conjunção. Em B ele pode ser trocado por “o qual”, então é pronome e retoma “projeto de lei”.",
+  "retrieval": [
+   "Que termo “nas quais” retoma?",
+   "Que outra conjunção de causa caberia no lugar de “porque”?"
+  ],
+  "transfer": "Exercício autoral: em “Li o livro que você indicou, mas não gostei”, qual palavra é referencial e qual é sequencial?",
+  "criteria": [
+   "“Que” é referencial: retoma o livro.",
+   "“Mas” é sequencial: opõe as ideias."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "“OS que recebem o rótulo de diet, zero ou light talvez sejam ainda mais perniciosos.”"
+   },
+   {
+    "id": "b",
+    "text": "“O Parlamento brasileiro acaba de aprovar o projeto de lei QUE propõe o aumento de impostos sobre refrigerantes[...].”"
+   },
+   {
+    "id": "c",
+    "text": "“O caso dos refrigerantes é mais grave, PORQUE muitos contêm cafeína e outras substâncias capazes de provocar crises de abstinência.”"
+   },
+   {
+    "id": "d",
+    "text": "A natureza do trabalho que faço tem me levado a cidadezinhas distantes, em que vivem comunidades desassistidas e NAS QUAIS você não consegue encontrar cenoura, tomate ou um pé de alface [...]."
+   }
+  ],
+  "pages": [
+   3,
+   4,
+   5
+  ],
+  "statement": "Congressistas merecem elogio por aprovar imposto sobre refrigerantes (trechos)\nDrauzio Varella\n\nPela primeira vez na história da humanidade criamos uma geração de crianças que se negam a beber água. Matam a sede com refrigerantes e sucos cheios de açúcar.\n\nO caso dos refrigerantes é mais grave, porque muitos contêm cafeína e outras substâncias capazes de provocar crises de abstinência. Acha exagero da minha parte, prezada leitora? Pergunte para um adolescente que toma diariamente o refrigerante mais popular se é fácil ficar livre dele. Pergunte para uma pessoa adulta acostumada a tomar uma latinha nas refeições se consegue substituí-la por um copo de água.\n\nOs refrigerantes tomaram conta das mesas e das geladeiras das famílias. Embora sejam consumidos em todas as classes sociais, nas populações pobres o estrago é mais perverso, já que muitos deixam de comprar alimentos essenciais para gastar com produtos de valor nutritivo zero.\n\nA natureza do trabalho que faço tem me levado a cidadezinhas distantes, em que vivem comunidades desassistidas e nas quais você não consegue encontrar cenoura, tomate ou um pé de alface, mas os refrigerantes estão disponíveis em qualquer vendinha ou botequim de beira de estrada. [...]\n\nO sucesso se deve às quantidades absurdas de açúcar presentes na maior parte deles: sete colheres de chá em cada latinha. Mas esse não é o único problema. A indústria acrescenta flavorizantes e inúmeros aditivos que lhes conferem gosto particular e estabilidade para durar meses nas prateleiras. Os que recebem o rótulo de diet, zero ou light talvez sejam ainda mais perniciosos.\n\nA literatura médica tem mostrado que esse consumo não é inócuo. Ele está associado a cáries e outras afecções dentárias, excesso de peso, aumento do risco de incapacitação e morte por doenças cardiovasculares, hipertensão arterial, diabetes, vários tipos de câncer e, principalmente, obesidade, condição que se dissemina feito epidemia em países ricos e pobres.\n\nEstudos realizados no Brasil mostram que eles e outras bebidas açucaradas são responsáveis por 13 mil óbitos anuais e mais de 20% dos casos de sobrepeso e obesidade infantil, condições que afetam 2,9 milhões das nossas crianças. Na minha infância eram raras as crianças com obesidade, hoje estão em toda parte. [...]\n\nO Parlamento brasileiro acaba de aprovar o projeto de lei que propõe o aumento de impostos sobre refrigerantes, o que, ao lado de outros produtos nocivos à saúde, como cigarro e bebidas alcoólicas, ficou conhecido como “imposto do pecado”. Uma pesquisa do Datafolha realizada em 2023 havia revelado que 94% dos brasileiros eram favoráveis a ele. [...]\n\nA questão dos alimentos ultraprocessados precisa ser considerada prioridade. As doenças causadas pelo consumo desses produtos que nossas avós não consideravam comida aumentam o risco de condições crônicas que constituem as principais causas de morte entre nós: obesidade, doenças cardiovasculares e câncer.\n\n(Folha de S.Paulo, dez. 2024. Trechos.)\n\nPor coesão textual entende-se o “modo como os elementos linguísticos presentes na superfície textual se encontram interligados, por meio de recursos também linguísticos, formando sequências veiculadoras de sentido”. (KOCH, 1989.)\n\n“A coesão referencial é a que se estabelece entre dois ou mais componentes da superfície textual que remetem (ou permitem recuperar) um mesmo referente [...].” A coesão sequencial refere-se à maneira como as ideias ou eventos dentro de um texto estão organizados de forma a garantir uma sequência lógica e fluida. (KOCH; TRAVAGLIA, 1991.)\n\nAssinale a alternativa CORRETA cuja palavra sublinhada (aqui, em maiúsculas) estabelece uma coesão sequencial.",
+  "statementComplete": true
+ },
+ {
+  "number": 4,
+  "topicId": "por_norma_culta",
+  "subject": "Português",
+  "chapter": "O Léxico em Contexto: Variadas Possibilidades Semânticas",
+  "title": "Inócuo não faz mal",
+  "concept": "Inócuo é o que não causa dano.",
+  "steps": [
+   "“Esse consumo não é inócuo” quer dizer que ele faz mal. Inócuo = inofensivo. Certo.",
+   "“Disseminar” é espalhar, o contrário de esconder.",
+   "“Literatura médica” é o conjunto de estudos da área. Beletrística é a literatura artística.",
+   "“Afecção” é qualquer doença ou alteração. Infecção é só a causada por microrganismos.",
+   "Alternativa A."
+  ],
+  "trap": "Confundir “afecção” com “infecção”. Parecem iguais, mas toda infecção é afecção, e nem toda afecção é infecção.",
+  "retrieval": [
+   "O que acontece com a frase de A se tirarmos o “não”?",
+   "Dê um exemplo de afecção que não é infecção."
+  ],
+  "transfer": "Exercício autoral: “O remédio é inócuo” é elogio ou aviso de perigo?",
+  "criteria": [
+   "Diz que ele não faz mal.",
+   "Conforme o contexto, pode dizer também que não faz efeito."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "“esse consumo não é INÓCUO” = inofensivo."
+   },
+   {
+    "id": "b",
+    "text": "“que se DISSEMINA feito epidemia” = esconde."
+   },
+   {
+    "id": "c",
+    "text": "“A LITERATURA MÉDICA tem mostrado...” = beletrística."
+   },
+   {
+    "id": "d",
+    "text": "“associado a cáries e outras AFECÇÕES dentárias” = infecções."
+   }
+  ],
+  "pages": [
+   3,
+   4,
+   5
+  ],
+  "statement": "Congressistas merecem elogio por aprovar imposto sobre refrigerantes (trechos)\nDrauzio Varella\n\nPela primeira vez na história da humanidade criamos uma geração de crianças que se negam a beber água. Matam a sede com refrigerantes e sucos cheios de açúcar.\n\nO caso dos refrigerantes é mais grave, porque muitos contêm cafeína e outras substâncias capazes de provocar crises de abstinência. Acha exagero da minha parte, prezada leitora? Pergunte para um adolescente que toma diariamente o refrigerante mais popular se é fácil ficar livre dele. Pergunte para uma pessoa adulta acostumada a tomar uma latinha nas refeições se consegue substituí-la por um copo de água.\n\nOs refrigerantes tomaram conta das mesas e das geladeiras das famílias. Embora sejam consumidos em todas as classes sociais, nas populações pobres o estrago é mais perverso, já que muitos deixam de comprar alimentos essenciais para gastar com produtos de valor nutritivo zero.\n\nA natureza do trabalho que faço tem me levado a cidadezinhas distantes, em que vivem comunidades desassistidas e nas quais você não consegue encontrar cenoura, tomate ou um pé de alface, mas os refrigerantes estão disponíveis em qualquer vendinha ou botequim de beira de estrada. [...]\n\nO sucesso se deve às quantidades absurdas de açúcar presentes na maior parte deles: sete colheres de chá em cada latinha. Mas esse não é o único problema. A indústria acrescenta flavorizantes e inúmeros aditivos que lhes conferem gosto particular e estabilidade para durar meses nas prateleiras. Os que recebem o rótulo de diet, zero ou light talvez sejam ainda mais perniciosos.\n\nA literatura médica tem mostrado que esse consumo não é inócuo. Ele está associado a cáries e outras afecções dentárias, excesso de peso, aumento do risco de incapacitação e morte por doenças cardiovasculares, hipertensão arterial, diabetes, vários tipos de câncer e, principalmente, obesidade, condição que se dissemina feito epidemia em países ricos e pobres.\n\nEstudos realizados no Brasil mostram que eles e outras bebidas açucaradas são responsáveis por 13 mil óbitos anuais e mais de 20% dos casos de sobrepeso e obesidade infantil, condições que afetam 2,9 milhões das nossas crianças. Na minha infância eram raras as crianças com obesidade, hoje estão em toda parte. [...]\n\nO Parlamento brasileiro acaba de aprovar o projeto de lei que propõe o aumento de impostos sobre refrigerantes, o que, ao lado de outros produtos nocivos à saúde, como cigarro e bebidas alcoólicas, ficou conhecido como “imposto do pecado”. Uma pesquisa do Datafolha realizada em 2023 havia revelado que 94% dos brasileiros eram favoráveis a ele. [...]\n\nA questão dos alimentos ultraprocessados precisa ser considerada prioridade. As doenças causadas pelo consumo desses produtos que nossas avós não consideravam comida aumentam o risco de condições crônicas que constituem as principais causas de morte entre nós: obesidade, doenças cardiovasculares e câncer.\n\n(Folha de S.Paulo, dez. 2024. Trechos.)\n\nAssinale a alternativa em que o(s) vocábulo(s) sublinhado(s) (aqui, em maiúsculas) foi(foram) CORRETAMENTE explicado(s) consoante seu sentido no texto.",
+  "statementComplete": true
+ },
+ {
+  "number": 5,
+  "topicId": "por_norma_culta",
+  "subject": "Português",
+  "chapter": "Pontuação II: Vírgula entre Orações e Outros Sinais de Pontuação",
+  "title": "A vírgula que sobra depois do “mas”",
+  "concept": "A vírgula vem antes do “mas”, e não depois, salvo quando há algo intercalado.",
+  "steps": [
+   "O comando pede o desvio, ou seja, a pontuação errada.",
+   "Em A, “Mas, esse não é” separa a conjunção da oração que ela abre, sem nada no meio. É o desvio.",
+   "Em B, o ponto e vírgula separa duas orações com oposição de tempo. Correto.",
+   "Em C, a vírgula separa o adjunto longo no começo. Em D, separa o adjunto intercalado. Corretos.",
+   "Alternativa A."
+  ],
+  "trap": "Pôr vírgula onde a fala faz pausa. Na fala paramos depois do “mas”, e na escrita não há vírgula ali.",
+  "retrieval": [
+   "Quando seria correto escrever “Mas,”?",
+   "Por que a vírgula de C é aceita?"
+  ],
+  "transfer": "Exercício autoral: pontue: “Mas apesar do frio saímos”.",
+  "criteria": [
+   "“Mas, apesar do frio, saímos.”",
+   "Aqui as vírgulas cercam o trecho intercalado."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "“Mas, esse não é o único problema.”"
+   },
+   {
+    "id": "b",
+    "text": "“Na minha infância eram raras as crianças com obesidade; hoje estão em toda parte.”"
+   },
+   {
+    "id": "c",
+    "text": "“Pela primeira vez na história da humanidade, criamos uma geração de crianças que se negam a beber água.”"
+   },
+   {
+    "id": "d",
+    "text": "“Embora sejam consumidos em todas as classes sociais, nas populações pobres, o estrago é mais perverso [...].”"
+   }
+  ],
+  "pages": [
+   3,
+   4,
+   5
+  ],
+  "statement": "Congressistas merecem elogio por aprovar imposto sobre refrigerantes (trechos)\nDrauzio Varella\n\nPela primeira vez na história da humanidade criamos uma geração de crianças que se negam a beber água. Matam a sede com refrigerantes e sucos cheios de açúcar.\n\nO caso dos refrigerantes é mais grave, porque muitos contêm cafeína e outras substâncias capazes de provocar crises de abstinência. Acha exagero da minha parte, prezada leitora? Pergunte para um adolescente que toma diariamente o refrigerante mais popular se é fácil ficar livre dele. Pergunte para uma pessoa adulta acostumada a tomar uma latinha nas refeições se consegue substituí-la por um copo de água.\n\nOs refrigerantes tomaram conta das mesas e das geladeiras das famílias. Embora sejam consumidos em todas as classes sociais, nas populações pobres o estrago é mais perverso, já que muitos deixam de comprar alimentos essenciais para gastar com produtos de valor nutritivo zero.\n\nA natureza do trabalho que faço tem me levado a cidadezinhas distantes, em que vivem comunidades desassistidas e nas quais você não consegue encontrar cenoura, tomate ou um pé de alface, mas os refrigerantes estão disponíveis em qualquer vendinha ou botequim de beira de estrada. [...]\n\nO sucesso se deve às quantidades absurdas de açúcar presentes na maior parte deles: sete colheres de chá em cada latinha. Mas esse não é o único problema. A indústria acrescenta flavorizantes e inúmeros aditivos que lhes conferem gosto particular e estabilidade para durar meses nas prateleiras. Os que recebem o rótulo de diet, zero ou light talvez sejam ainda mais perniciosos.\n\nA literatura médica tem mostrado que esse consumo não é inócuo. Ele está associado a cáries e outras afecções dentárias, excesso de peso, aumento do risco de incapacitação e morte por doenças cardiovasculares, hipertensão arterial, diabetes, vários tipos de câncer e, principalmente, obesidade, condição que se dissemina feito epidemia em países ricos e pobres.\n\nEstudos realizados no Brasil mostram que eles e outras bebidas açucaradas são responsáveis por 13 mil óbitos anuais e mais de 20% dos casos de sobrepeso e obesidade infantil, condições que afetam 2,9 milhões das nossas crianças. Na minha infância eram raras as crianças com obesidade, hoje estão em toda parte. [...]\n\nO Parlamento brasileiro acaba de aprovar o projeto de lei que propõe o aumento de impostos sobre refrigerantes, o que, ao lado de outros produtos nocivos à saúde, como cigarro e bebidas alcoólicas, ficou conhecido como “imposto do pecado”. Uma pesquisa do Datafolha realizada em 2023 havia revelado que 94% dos brasileiros eram favoráveis a ele. [...]\n\nA questão dos alimentos ultraprocessados precisa ser considerada prioridade. As doenças causadas pelo consumo desses produtos que nossas avós não consideravam comida aumentam o risco de condições crônicas que constituem as principais causas de morte entre nós: obesidade, doenças cardiovasculares e câncer.\n\n(Folha de S.Paulo, dez. 2024. Trechos.)\n\nAssinale a alternativa CORRETA em que a nova pontuação, destacada em negrito e sublinhada, apresenta um desvio à norma-padrão.",
+  "statementComplete": true
+ },
+ {
+  "number": 6,
+  "topicId": "por_sintaxe",
+  "subject": "Português",
+  "chapter": "Funções Sintáticas Nominais e Vocativo",
+  "title": "O que há",
+  "concept": "“Haver” no sentido de existir não tem sujeito: o que vem depois é objeto direto.",
+  "steps": [
+   "Complemento verbal é objeto direto ou indireto.",
+   "Em A, “há várias afinidades”: o verbo é impessoal e “várias afinidades” é objeto direto. É o complemento.",
+   "Em B, “na condição de médico” é adjunto adverbial. Em D, “professor da Faculdade...” explica quem é Joseph Bell: aposto.",
+   "Em C está a armadilha: “exigem-se alguns atributos” = alguns atributos são exigidos. O verbo no plural mostra que “alguns atributos” é sujeito.",
+   "Alternativa A."
+  ],
+  "trap": "Marcar C porque o termo vem depois do verbo. A posição engana. O “se” com verbo no plural indica voz passiva, e o termo é sujeito.",
+  "retrieval": [
+   "Por que “há” fica no singular?",
+   "Como fica C na passiva com “ser”?"
+  ],
+  "transfer": "Exercício autoral: em “Vendem-se casas” e “Há casas”, qual é a função de “casas”?",
+  "criteria": [
+   "Em “vendem-se”, é sujeito.",
+   "Em “há”, é objeto direto."
+  ],
+  "difficulty": "hard",
+  "options": [
+   {
+    "id": "a",
+    "text": "“Isso porque há VÁRIAS AFINIDADES entre a investigação criminal e a prática médica.”"
+   },
+   {
+    "id": "b",
+    "text": "“Devo reconhecer que, NA CONDIÇÃO DE MÉDICO há mais de 50 anos, tenho convivido diuturnamente com o sentimento de exercer uma atividade detetivesca.”"
+   },
+   {
+    "id": "c",
+    "text": "“Com efeito, em ambas as atividades – marcadas, quase sempre, por algum grau de incerteza –, exigem-se do profissional ALGUNS ATRIBUTOS [...].”"
+   },
+   {
+    "id": "d",
+    "text": "“Tais considerações remetem ao Dr. Arthur Ignatius Conan Doyle (1859-1930) que, ao criar a figura do detetive Sherlock Holmes, se inspirou justamente em um médico, ou seja, em seu mestre e mentor Joseph Bell (1832-1911), PROFESSOR DA FACULDADE DE MEDICINA DA UNIVERSIDADE DE EDIMBURGO [...].”"
+   }
+  ],
+  "pages": [
+   6
+  ],
+  "statement": "Devo reconhecer que, na condição de médico há mais de 50 anos, tenho convivido diuturnamente com o sentimento de exercer uma atividade detetivesca. Isso porque há várias afinidades entre a investigação criminal e a prática médica. Com efeito, em ambas as atividades – marcadas, quase sempre, por algum grau de incerteza –, exigem-se do profissional alguns atributos, com destaque para o indispensável conhecimento, a capacidade de observação e, sobretudo, a capacidade de dedução. Tais considerações remetem ao Dr. Arthur Ignatius Conan Doyle (1859-1930) que, ao criar a figura do detetive Sherlock Holmes, se inspirou justamente em um médico, ou seja, em seu mestre e mentor Joseph Bell (1832-1911), professor da Faculdade de Medicina da Universidade de Edimburgo, que a todos orientava com sua invulgar capacidade de dedução a partir de dados e pistas que em geral passavam despercebidas aos seus pares.\n\n(ROCHA, Luiz Otávio Savassi. Da Itália (I Savazzi) para o Brasil (Os Savassi): a saga de uma família. Belo Horizonte: COOPMED, 2023, p. 17-18.)\n\nAssinale a alternativa CORRETA cujo termo sublinhado (aqui, em maiúsculas) é um complemento verbal.",
+  "statementComplete": true
+ },
+ {
+  "number": 7,
+  "topicId": "por_texto",
+  "subject": "Português",
+  "chapter": "Leitura de Textos Cômicos",
+  "title": "Aguda ou crônica?",
+  "concept": "O trocadilho usa uma palavra com dois sentidos ao mesmo tempo.",
+  "steps": [
+   "Na medicina, doença aguda é a que começa rápido e dura pouco. A crônica dura muito.",
+   "Na literatura, crônica é um gênero de texto curto sobre o dia a dia.",
+   "A pergunta era sobre o gênero. Rubem Braga responde como se fosse sobre doença. O riso nasce desse cruzamento entre literatura e medicina.",
+   "D parece possível, mas os dois sentidos de “crônica” são próprios de cada área, e não um literal e outro figurado.",
+   "Alternativa A."
+  ],
+  "trap": "Marcar D por ver dois sentidos. Duplo sentido não é sempre denotação contra conotação.",
+  "retrieval": [
+   "O que é uma dor aguda?",
+   "Que palavra da citação tem dois sentidos?"
+  ],
+  "transfer": "Exercício autoral: explique o humor de “O paciente tem uma crônica. Vai publicar?”.",
+  "criteria": [
+   "“Crônica” vale como doença e como texto.",
+   "O verbo “publicar” puxa o sentido literário."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "literatura e medicina."
+   },
+   {
+    "id": "b",
+    "text": "originalidade e cópia."
+   },
+   {
+    "id": "c",
+    "text": "hesitação e convicção."
+   },
+   {
+    "id": "d",
+    "text": "denotação e conotação."
+   }
+  ],
+  "pages": [
+   6
+  ],
+  "statement": "O jornalista Álvaro Costa e Silva, em um artigo sobre a crônica literária, escreve: “É impossível chegar a um acordo, contudo, na hora de definir a crônica. Cansado de ouvir a pergunta, Rubem Braga saía pela tangente: ‘Se não é aguda, é crônica’”.\n\n(Folha de S.Paulo, jul. 2025.)\n\nO humor decorrente da citação expõe uma relação entre:",
+  "statementComplete": true
+ },
+ {
+  "number": 8,
+  "topicId": "por_norma_culta",
+  "subject": "Português",
+  "chapter": "Significados Implícitos",
+  "title": "O “se” da resposta",
+  "concept": "“Se” no começo da oração costuma indicar condição.",
+  "steps": [
+   "A frase tem duas partes: “Se não é aguda” e “é crônica”.",
+   "A segunda só vale caso a primeira aconteça. É a relação de condição.",
+   "Para conferir, troque o “se” por “caso não seja”. O sentido fica igual.",
+   "Tempo pediria “quando”. Proporção pediria “à medida que”. Concessão pediria “embora”.",
+   "Alternativa B."
+  ],
+  "trap": "Olhar para “Cansado de ouvir a pergunta” e procurar causa. Causa não está entre as opções, e a citação traz o “se”.",
+  "retrieval": [
+   "Que palavra pode substituir o “se”?",
+   "Que relação há em “Cansado de ouvir a pergunta”?"
+  ],
+  "transfer": "Exercício autoral: que relação há em “Embora chova, irei”?",
+  "criteria": [
+   "Concessão.",
+   "A chuva seria um obstáculo, mas não impede."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "Tempo."
+   },
+   {
+    "id": "b",
+    "text": "Condição."
+   },
+   {
+    "id": "c",
+    "text": "Proporção."
+   },
+   {
+    "id": "d",
+    "text": "Concessão."
+   }
+  ],
+  "pages": [
+   6,
+   7
+  ],
+  "statement": "O jornalista Álvaro Costa e Silva, em um artigo sobre a crônica literária, escreve: “É impossível chegar a um acordo, contudo, na hora de definir a crônica. Cansado de ouvir a pergunta, Rubem Braga saía pela tangente: ‘Se não é aguda, é crônica’”.\n\n(Folha de S.Paulo, jul. 2025.)\n\nAssinale a alternativa CORRETA que destaca uma relação de ideia presente no trecho: “Cansado de ouvir a pergunta, Rubem Braga saía pela tangente: ‘Se não é aguda, é crônica’”.",
+  "statementComplete": true
+ },
+ {
+  "number": 9,
+  "topicId": "por_lit_contemporanea",
+  "subject": "Português",
+  "chapter": "Prosa Brasileira Contemporânea",
+  "title": "De quem é esse “eu”?",
+  "concept": "Narrador em primeira pessoa conta de dentro. É preciso descobrir qual personagem diz “eu”.",
+  "steps": [
+   "O romance alterna duas vozes: Biá, psicanalista idosa, e Olívia, a moça que ela encontra escrevendo.",
+   "Em A, quem fala tem um médico que a acompanha e trata a própria saúde com ironia. É Biá.",
+   "Em C, “aquela senhora que se prostrou diante de mim” é Biá vista por outra pessoa. Quem fala é Olívia.",
+   "Em D, a narradora conta a infância e as maldades de Violeta: Olívia de novo. B traz a angústia de não saber o que houve, também de Olívia.",
+   "Alternativa A."
+  ],
+  "trap": "Ver Biá citada em C e marcar. Ali ela é a pessoa vista, e não quem narra.",
+  "retrieval": [
+   "Quem é “aquela senhora”, em C?",
+   "Que pista de A aponta para Biá?"
+  ],
+  "transfer": "Exercício autoral: em “Minha avó me olhou e riu”, quem narra: a avó ou o neto?",
+  "criteria": [
+   "O neto ou a neta.",
+   "A avó é vista de fora."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "“Tenho uma recomendação expressa de meu médico de me sentir melhor sempre que possível.”"
+   },
+   {
+    "id": "b",
+    "text": "“Eu, despreparada, repetia como um mantra, já sem conferir sentido às palavras: nada pode ser pior do que não saber.”"
+   },
+   {
+    "id": "c",
+    "text": "“Parei de escrever, assaltada pela presença daquela senhora que se prostrou diante de mim, decidida a se sentar onde eu estava.”"
+   },
+   {
+    "id": "d",
+    "text": "“Contei sobre Violeta e suas maldades comigo, seu pai asqueroso, sr. Dantas, e a pobre coitada da sua mãe, dona Esmeralda.”"
+   }
+  ],
+  "pages": [
+   7
+  ],
+  "statement": "As questões de 09 a 12 referem-se à obra A natureza da mordida, de Carla Madeira.\n\n“O narrador, personagem central, não tem acesso ao estado mental das demais personagens. Narra de um centro fixo, limitado quase que exclusivamente às suas percepções, pensamentos e sentimentos.”\n\n(LEITE, Ligia Chiappini Moraes. O foco narrativo. São Paulo: Ática, 1985, p. 43.)\n\nAssinale a alternativa CORRETA em que o foco narrativo na primeira pessoa está sob o prisma da personagem Biá.",
+  "statementComplete": true
+ },
+ {
+  "number": 10,
+  "topicId": "por_lit_contemporanea",
+  "subject": "Português",
+  "chapter": "Prosa Brasileira Contemporânea",
+  "title": "A mordida sem dentes",
+  "concept": "Paradoxo junta ideias que se contradizem. Metáfora compara sem usar “como”.",
+  "steps": [
+   "O comando pede as duas figuras juntas e a ideia de mordida.",
+   "Em D, a vida é uma “senhora banguela”: metáfora.",
+   "E essa senhora sem dentes vai nos morder. Quem não tem dente não morde: é o paradoxo. A mordida vem do deboche e da ironia.",
+   "A traz comparação, com “como”. B fala de engolir a chave, sem mordida. C relata um luto em linguagem direta.",
+   "Alternativa D."
+  ],
+  "trap": "Marcar B pela imagem forte da chave engolida. Há metáfora, mas falta a contradição ligada ao título.",
+  "retrieval": [
+   "Por que “banguela” e “mordida” se contradizem?",
+   "Que palavra de A mostra que há comparação?"
+  ],
+  "transfer": "Exercício autoral: “O silêncio gritava na sala” tem paradoxo?",
+  "criteria": [
+   "Sim: silêncio e grito se opõem.",
+   "Também é personificação."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "“Nosso destino é incerto, Olívia. Nosso corpo perecível, como a comida fora da geladeira. Desculpe-me, tenho pensado muito na morte...inevitável diante do tempo corrido.”"
+   },
+   {
+    "id": "b",
+    "text": "“Ninguém nunca nos ensina a rir de nossa falta de saída. E o que mais podemos fazer? Chorar pouco resolve e muito deforma. Ainda assim, engolimos a chave e choramos entalados.”"
+   },
+   {
+    "id": "c",
+    "text": "“Estudei a vida inteira, literatura e psicanálise, duas coisas, se é que são duas mesmo. Depois... vivi uma tristeza sem culpados. Não pude culpar ninguém. Quando há um culpado, pelo menos existe um motivo para se levantar da cama. No meu caso, não havia.”"
+   },
+   {
+    "id": "d",
+    "text": "“A vida, essa senhora banguela, não teme a feiura, e faz coisas medonhas com sua boca murcha que não lhe inibe as gargalhadas. Ao contrário, gosta de nos exibir a extensão da mordida que nos dará com deboches e ironias, ao invés de dentes.”"
+   }
+  ],
+  "pages": [
+   7,
+   8
+  ],
+  "statement": "“Lacan é, depois de Freud, a mais importante figura jamais surgida no campo da psicanálise. Sua função, que ele assumiu com todas as letras, foi a de encarnar, com plena originalidade, um retorno a Freud e à mordência revolucionária de sua descoberta.”\n\n(PELLEGRINO, Hélio. Lucidez embriagada. São Paulo: Planeta do Brasil, 2004, p. 87.)\n\nO escritor e psicanalista recorre ao termo “mordência”, expressão metafórica sugerindo a ação de “morder” o real, de confrontar o sujeito com a falta constitutiva do desejo, na terapia lacaniana.\n\nCarla Madeira, a partir do título de seu romance, explora tal metáfora ao longo da narrativa, inclusive recorrendo ao uso do paradoxo conjuntamente à metáfora, como ocorre na alternativa:",
+  "statementComplete": true
+ },
+ {
+  "number": 11,
+  "topicId": "por_lit_contemporanea",
+  "subject": "Português",
+  "chapter": "Prosa Brasileira Contemporânea",
+  "title": "O livro entre as duas",
+  "concept": "Intertextualidade é quando uma obra traz outra para dentro de si.",
+  "steps": [
+   "A questão cobra a leitura do romance: qual livro cria a tensão entre Emma e Teresa.",
+   "É Cem anos de solidão, de Gabriel García Márquez.",
+   "O livro não entra como enfeite. Ele faz parte do conflito entre as personagens.",
+   "Os outros três são obras conhecidas, mas não têm esse papel na cena das duas.",
+   "Alternativa C."
+  ],
+  "trap": "Tentar adivinhar pelo tema. A pergunta é de enredo: só a leitura, ou um bom resumo por cena, resolve.",
+  "retrieval": [
+   "Que outras artes o romance cita, segundo o enunciado?",
+   "O que é intertextualidade?"
+  ],
+  "transfer": "Exercício autoral: um filme em que a personagem lê Dom Casmurro antes de acusar o marido usa que recurso?",
+  "criteria": [
+   "Intertextualidade.",
+   "O livro citado antecipa o tema do ciúme."
+  ],
+  "difficulty": "hard",
+  "options": [
+   {
+    "id": "a",
+    "text": "Crime e Castigo, de Fiódor Dostoiévski."
+   },
+   {
+    "id": "b",
+    "text": "A escrava Isaura, de Bernardo Guimarães."
+   },
+   {
+    "id": "c",
+    "text": "Cem anos de solidão, de Gabriel García Márquez."
+   },
+   {
+    "id": "d",
+    "text": "Grande Sertão: Veredas, de João Guimarães Rosa."
+   }
+  ],
+  "pages": [
+   8
+  ],
+  "statement": "Ao longo de seu romance, Carla Madeira utiliza-se de trechos de outras obras, envolvendo poesia, música, narrativas e telenovelas.\n\nAssinale a alternativa CORRETA cujo título da obra serve de tensão dramática entre as personagens Emma e Teresa.",
+  "statementComplete": true
+ },
+ {
+  "number": 12,
+  "topicId": "por_lit_contemporanea",
+  "subject": "Português",
+  "chapter": "Prosa Brasileira Contemporânea",
+  "title": "O corredor sem nome",
+  "concept": "Ler o trecho junto com a obra: quem fala, de quem se fala e como a fala aparece.",
+  "steps": [
+   "O rapaz passa correndo, serve de exemplo e some. Não tem nome nem história. B está certa.",
+   "A cai: o trecho não imita nem ironiza o provérbio. Ele fala da separação entre a pessoa e o corpo.",
+   "C erra a personagem. Quem reclama do próprio corpo aqui é Biá, e não Rita.",
+   "D cai: a conversa vem com travessões, palavra por palavra. É discurso direto.",
+   "Alternativa B."
+  ],
+  "trap": "Marcar C por reconhecer a velhice e o sofrimento. A descrição combina com a cena, mas o nome está trocado.",
+  "retrieval": [
+   "Que sinal mostra o discurso direto?",
+   "Para que serve o corredor na fala da personagem?"
+  ],
+  "transfer": "Exercício autoral: como ficaria “— Está vendo aquele moço?” em discurso indireto?",
+  "criteria": [
+   "Ela perguntou se eu estava vendo aquele moço.",
+   "Some o travessão e entra o “se”."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "O texto parodia o provérbio mente sã em corpo são."
+   },
+   {
+    "id": "b",
+    "text": "2 atleta que corre é uma figura anônima na narrativa."
+   },
+   {
+    "id": "c",
+    "text": "Rita, idosa e atormentada, vê negativamente seu próprio corpo."
+   },
+   {
+    "id": "d",
+    "text": "O discurso indireto é um dos ingredientes da estrutura da narrativa."
+   }
+  ],
+  "pages": [
+   8
+  ],
+  "statement": "Leia o trecho extraído do romance de Carla Madeira.\n\n“– Está vendo aquele moço que vem lá correndo sem camisa?\n— Opa, bonitão! — falei, exagerando no assanhamento.\n— Ele e o corpo são uma coisa só. Cúmplices. Aonde ele vai, o corpo vai. Se ele come, o corpo digere. Se quer dançar, o corpo fica leve. Se está em silêncio, o corpo se cala. Se quer amar, o corpo se entrega. Se quer correr, o corpo acelera. O corpo dele é um aliado, está do lado dele para o que der e vier. O meu tornou-se meu inimigo mortal. Estamos em pleno litígio, nos separando a passos largos, e morrer nada mais será do que consumar essa separação. [...]”\n\n(MADEIRA, Carla. A natureza da mordida. Rio de Janeiro: Record, 2022, p. 37-38.)\n\nCom base nessa passagem e no romance, assinale a alternativa CORRETA.",
+  "statementComplete": true
+ },
+ {
+  "number": 13,
+  "topicId": "ing_01",
+  "subject": "Inglês",
+  "chapter": "Text Comprehension: Calories and Energy",
+  "title": "Adverse",
+  "concept": "Adverse significa prejudicial, desfavorável.",
+  "steps": [
+   "O trecho diz que os ultraprocessados podem estar ligados a “adverse health outcomes”.",
+   "Outcomes são resultados. O título fala em “health risks”, riscos à saúde.",
+   "Então os resultados são ruins: harmful, prejudiciais.",
+   "Beneficial é o oposto. Temporary é passageiro. Unpredictable é imprevisível.",
+   "Alternativa A."
+  ],
+  "trap": "Achar que “adverse” lembra “diverse”. Uma quer dizer prejudicial, e a outra, variado.",
+  "retrieval": [
+   "Que palavra do título ajuda a deduzir o sentido?",
+   "O que é “outcome”?"
+  ],
+  "transfer": "Exercício autoral: o que são “adverse effects” na bula de um remédio?",
+  "criteria": [
+   "Efeitos adversos, indesejados.",
+   "É o mesmo sentido do texto."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "harmful."
+   },
+   {
+    "id": "b",
+    "text": "beneficial."
+   },
+   {
+    "id": "c",
+    "text": "temporary."
+   },
+   {
+    "id": "d",
+    "text": "unpredictable."
+   }
+  ],
+  "pages": [
+   8,
+   9
+  ],
+  "statement": "Eating more ultra-processed food linked to higher health risks\n\nConsumption of ultra-processed foods (UPFs) — including sugar-sweetened beverages, potato chips, and packaged cookies — may be associated with adverse health outcomes, according to research presented at ACC Asia 2025 in conjunction with the SCS 36th Annual Scientific Meeting, held May 9–11 in Singapore.\n\n“Ultra-processed foods are characterized by high levels of sugar, salt, and other non-nutritive components. They exhibit low nutritional density and high caloric content, potentially contributing to adverse health outcomes such as dysregulation of blood lipid profiles, gut microbiota alterations, promotion of obesity, systemic inflammation, oxidative stress, and impaired insulin sensitivity,” said Xiao Liu, MD, from the Department of Cardiology at Sun Yat-sen Memorial Hospital, Sun Yat-sen University, Guangzhou, China.\n\nA systematic review of 41 prospective cohort studies spanning the Americas, Europe, Asia, and Oceania examined associations between UPF consumption and health outcomes prior to April 2024. The pooled analysis included data from 8,286,940 adults 18 years , 30.8% male and 69.2% female, drawn from the general population. All studies applied the Nova classification system, defining UPFs as industrially manufactured products derived from natural foods or other organic constituents.\n\nFindings indicated a consistent association between UPF intake and multiple adverse health outcomes. Each additional 100 g/day of UPFs was linked to increased risks of hypertension (14.5%), cardiovascular events (5.9%), cancer (1.2%), digestive diseases (19.5%), and all-cause mortality (2.6%). Further associations were observed with obesity, metabolic syndromes/diabetes, and depression/anxiety. Evidence was evaluated using the Grading of Recommendations Assessment, Development, and Evaluation (GRADE) system, showing high to moderate certainty across most outcomes, with low certainty for metabolic syndrome/diabetes.\n\nAlthough variability in UPF definitions limits generalizability, the findings underscore the importance of dietary patterns. Emerging research highlights the health benefits of whole foods, minimally processed ingredients, and culturally tailored eating approaches such as the Mediterranean or DASH diets. Continued high-quality studies are essential to further elucidate these relationships.\n\n(BOYLAND, Julie. Neuroscience News, May 2025. Adapted text.)\n\nAccording to the first paragraph, the synonym for the word “adverse” is:",
+  "statementComplete": true
+ },
+ {
+  "number": 14,
+  "topicId": "ing_01",
+  "subject": "Inglês",
+  "chapter": "Text Comprehension: Calories and Energy",
+  "title": "O que há de errado neles",
+  "concept": "Resumir um parágrafo é juntar a causa e o efeito que ele traz.",
+  "steps": [
+   "O segundo parágrafo lista o que eles têm: muito açúcar, sal e “non-nutritive components”.",
+   "Depois lista o que causam: gordura no sangue alterada, obesidade, inflamação, pior resposta à insulina.",
+   "C junta as duas partes: ingredientes sem valor nutritivo e efeitos ruins para a saúde.",
+   "A diz low in calories, e o texto diz “high caloric content”. B chama de nutriente essencial. D diz que podem ajudar o intestino, e o texto fala em alteração da microbiota.",
+   "Alternativa C."
+  ],
+  "trap": "Confundir “low nutritional density” com “low in calories”. É pouco nutriente com muita caloria.",
+  "retrieval": [
+   "O que quer dizer “high caloric content”?",
+   "Cite dois efeitos ruins do parágrafo."
+  ],
+  "transfer": "Exercício autoral: um alimento “nutrient-dense” é bom ou ruim?",
+  "criteria": [
+   "É bom: tem muitos nutrientes por caloria.",
+   "É o oposto do descrito no texto."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "they are low in calories and help regulate blood sugar levels."
+   },
+   {
+    "id": "b",
+    "text": "they are essential nutrients but cause temporary digestive discomfort."
+   },
+   {
+    "id": "c",
+    "text": "they are high in non-nutritive ingredients and linked to negative health effects."
+   },
+   {
+    "id": "d",
+    "text": "they are unpredictable in their effects and may sometimes improve gut health."
+   }
+  ],
+  "pages": [
+   8,
+   9,
+   10
+  ],
+  "statement": "Eating more ultra-processed food linked to higher health risks\n\nConsumption of ultra-processed foods (UPFs) — including sugar-sweetened beverages, potato chips, and packaged cookies — may be associated with adverse health outcomes, according to research presented at ACC Asia 2025 in conjunction with the SCS 36th Annual Scientific Meeting, held May 9–11 in Singapore.\n\n“Ultra-processed foods are characterized by high levels of sugar, salt, and other non-nutritive components. They exhibit low nutritional density and high caloric content, potentially contributing to adverse health outcomes such as dysregulation of blood lipid profiles, gut microbiota alterations, promotion of obesity, systemic inflammation, oxidative stress, and impaired insulin sensitivity,” said Xiao Liu, MD, from the Department of Cardiology at Sun Yat-sen Memorial Hospital, Sun Yat-sen University, Guangzhou, China.\n\nA systematic review of 41 prospective cohort studies spanning the Americas, Europe, Asia, and Oceania examined associations between UPF consumption and health outcomes prior to April 2024. The pooled analysis included data from 8,286,940 adults 18 years , 30.8% male and 69.2% female, drawn from the general population. All studies applied the Nova classification system, defining UPFs as industrially manufactured products derived from natural foods or other organic constituents.\n\nFindings indicated a consistent association between UPF intake and multiple adverse health outcomes. Each additional 100 g/day of UPFs was linked to increased risks of hypertension (14.5%), cardiovascular events (5.9%), cancer (1.2%), digestive diseases (19.5%), and all-cause mortality (2.6%). Further associations were observed with obesity, metabolic syndromes/diabetes, and depression/anxiety. Evidence was evaluated using the Grading of Recommendations Assessment, Development, and Evaluation (GRADE) system, showing high to moderate certainty across most outcomes, with low certainty for metabolic syndrome/diabetes.\n\nAlthough variability in UPF definitions limits generalizability, the findings underscore the importance of dietary patterns. Emerging research highlights the health benefits of whole foods, minimally processed ingredients, and culturally tailored eating approaches such as the Mediterranean or DASH diets. Continued high-quality studies are essential to further elucidate these relationships.\n\n(BOYLAND, Julie. Neuroscience News, May 2025. Adapted text.)\n\nIdentify the option that most accurately summarizes the health concerns associated with ultra-processed foods as described in the second paragraph:",
+  "statementComplete": true
+ },
+ {
+  "number": 15,
+  "topicId": "ing_01",
+  "subject": "Inglês",
+  "chapter": "Text Comprehension: Calories and Energy",
+  "title": "Ciência contada para o público",
+  "concept": "Divulgação científica explica uma pesquisa para quem não é da área.",
+  "steps": [
+   "O texto saiu num site de notícias de ciência e conta o que uma pesquisa encontrou.",
+   "Ele traz dados e cita quem pesquisou, mas não descreve o experimento passo a passo.",
+   "O objetivo é informar os riscos dos ultraprocessados. É o que A diz.",
+   "B fala em divertir com histórias. C é o relatório dos próprios cientistas, e ainda sobre produção de comida. D fala em convencer com crença pessoal.",
+   "Alternativa A."
+  ],
+  "trap": "Marcar C por causa dos números. Número não faz relatório científico: importa quem escreve e para quem.",
+  "retrieval": [
+   "Onde o texto foi publicado?",
+   "Que verbo de A resume o objetivo?"
+  ],
+  "transfer": "Exercício autoral: que gênero é “Estudo mostra que dormir ajuda a memória”, num jornal?",
+  "criteria": [
+   "Divulgação científica.",
+   "Informa o público sobre um achado."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "scientific dissemination article; to inform about findings on health risks linked to UPFs."
+   },
+   {
+    "id": "b",
+    "text": "news article; to entertain readers with anecdotes about food consumption linked to UPFs."
+   },
+   {
+    "id": "c",
+    "text": "scientific report; to present experimental data on food production techniques linked to UPFs."
+   },
+   {
+    "id": "d",
+    "text": "opinion piece; to persuade readers to adopt a specific diet based on personal beliefs linked to UPFs."
+   }
+  ],
+  "pages": [
+   8,
+   9,
+   10
+  ],
+  "statement": "Eating more ultra-processed food linked to higher health risks\n\nConsumption of ultra-processed foods (UPFs) — including sugar-sweetened beverages, potato chips, and packaged cookies — may be associated with adverse health outcomes, according to research presented at ACC Asia 2025 in conjunction with the SCS 36th Annual Scientific Meeting, held May 9–11 in Singapore.\n\n“Ultra-processed foods are characterized by high levels of sugar, salt, and other non-nutritive components. They exhibit low nutritional density and high caloric content, potentially contributing to adverse health outcomes such as dysregulation of blood lipid profiles, gut microbiota alterations, promotion of obesity, systemic inflammation, oxidative stress, and impaired insulin sensitivity,” said Xiao Liu, MD, from the Department of Cardiology at Sun Yat-sen Memorial Hospital, Sun Yat-sen University, Guangzhou, China.\n\nA systematic review of 41 prospective cohort studies spanning the Americas, Europe, Asia, and Oceania examined associations between UPF consumption and health outcomes prior to April 2024. The pooled analysis included data from 8,286,940 adults 18 years , 30.8% male and 69.2% female, drawn from the general population. All studies applied the Nova classification system, defining UPFs as industrially manufactured products derived from natural foods or other organic constituents.\n\nFindings indicated a consistent association between UPF intake and multiple adverse health outcomes. Each additional 100 g/day of UPFs was linked to increased risks of hypertension (14.5%), cardiovascular events (5.9%), cancer (1.2%), digestive diseases (19.5%), and all-cause mortality (2.6%). Further associations were observed with obesity, metabolic syndromes/diabetes, and depression/anxiety. Evidence was evaluated using the Grading of Recommendations Assessment, Development, and Evaluation (GRADE) system, showing high to moderate certainty across most outcomes, with low certainty for metabolic syndrome/diabetes.\n\nAlthough variability in UPF definitions limits generalizability, the findings underscore the importance of dietary patterns. Emerging research highlights the health benefits of whole foods, minimally processed ingredients, and culturally tailored eating approaches such as the Mediterranean or DASH diets. Continued high-quality studies are essential to further elucidate these relationships.\n\n(BOYLAND, Julie. Neuroscience News, May 2025. Adapted text.)\n\nThe best alternative that describes the textual genre of the article, and its core communicative proposal highlights:",
+  "statementComplete": true
+ },
+ {
+  "number": 16,
+  "topicId": "ing_01",
+  "subject": "Inglês",
+  "chapter": "Text Comprehension: Calories and Energy",
+  "title": "Although",
+  "concept": "Although significa embora: une uma limitação a uma conclusão que continua valendo.",
+  "steps": [
+   "A frase admite um limite: as definições de ultraprocessado variam.",
+   "Depois afirma que, mesmo assim, os achados mostram a importância da alimentação.",
+   "Isso é contraste, e só D fala em contrast.",
+   "Fique atenta: a redação de D é ruim. O fator limita, sim, e a conclusão é importante. Mesmo assim, A (ideias sem relação), B (causa e efeito) e C (certeza) erram a função de although.",
+   "Alternativa D."
+  ],
+  "trap": "Descartar D pelas palavras “unlimiting” e “insignificant” e marcar outra. Quando todas têm defeito, vale a função da palavra pedida.",
+  "retrieval": [
+   "Qual é a tradução de “although”?",
+   "Que outra palavra inglesa marca contraste?"
+  ],
+  "transfer": "Exercício autoral: complete: “___ it was raining, we went out.”",
+  "criteria": [
+   "Although.",
+   "A chuva não impediu a saída."
+  ],
+  "difficulty": "hard",
+  "options": [
+   {
+    "id": "a",
+    "text": "present two unrelated ideas in a compound sentence."
+   },
+   {
+    "id": "b",
+    "text": "introduce a cause-effect between two variables linked to UPF."
+   },
+   {
+    "id": "c",
+    "text": "emphasize the certainty of the findings despite the lack of variability."
+   },
+   {
+    "id": "d",
+    "text": "show a contrast between an unlimiting factor and an insignificant conclusion."
+   }
+  ],
+  "pages": [
+   8,
+   9,
+   10
+  ],
+  "statement": "Eating more ultra-processed food linked to higher health risks\n\nConsumption of ultra-processed foods (UPFs) — including sugar-sweetened beverages, potato chips, and packaged cookies — may be associated with adverse health outcomes, according to research presented at ACC Asia 2025 in conjunction with the SCS 36th Annual Scientific Meeting, held May 9–11 in Singapore.\n\n“Ultra-processed foods are characterized by high levels of sugar, salt, and other non-nutritive components. They exhibit low nutritional density and high caloric content, potentially contributing to adverse health outcomes such as dysregulation of blood lipid profiles, gut microbiota alterations, promotion of obesity, systemic inflammation, oxidative stress, and impaired insulin sensitivity,” said Xiao Liu, MD, from the Department of Cardiology at Sun Yat-sen Memorial Hospital, Sun Yat-sen University, Guangzhou, China.\n\nA systematic review of 41 prospective cohort studies spanning the Americas, Europe, Asia, and Oceania examined associations between UPF consumption and health outcomes prior to April 2024. The pooled analysis included data from 8,286,940 adults 18 years , 30.8% male and 69.2% female, drawn from the general population. All studies applied the Nova classification system, defining UPFs as industrially manufactured products derived from natural foods or other organic constituents.\n\nFindings indicated a consistent association between UPF intake and multiple adverse health outcomes. Each additional 100 g/day of UPFs was linked to increased risks of hypertension (14.5%), cardiovascular events (5.9%), cancer (1.2%), digestive diseases (19.5%), and all-cause mortality (2.6%). Further associations were observed with obesity, metabolic syndromes/diabetes, and depression/anxiety. Evidence was evaluated using the Grading of Recommendations Assessment, Development, and Evaluation (GRADE) system, showing high to moderate certainty across most outcomes, with low certainty for metabolic syndrome/diabetes.\n\nAlthough variability in UPF definitions limits generalizability, the findings underscore the importance of dietary patterns. Emerging research highlights the health benefits of whole foods, minimally processed ingredients, and culturally tailored eating approaches such as the Mediterranean or DASH diets. Continued high-quality studies are essential to further elucidate these relationships.\n\n(BOYLAND, Julie. Neuroscience News, May 2025. Adapted text.)\n\nIn the sentence “Although variability in UPF definitions limits generalizability, the findings underscore the importance of dietary patterns.” The word “Although” serves to:",
+  "statementComplete": true
+ },
+ {
+  "number": 17,
+  "topicId": "ing_01",
+  "subject": "Inglês",
+  "chapter": "Text Comprehension: Calories and Energy",
+  "title": "Um passo por vez",
+  "concept": "Ideia principal cobre o texto todo, e não só um detalhe.",
+  "steps": [
+   "“Baby steps” são passos de bebê: mudanças pequenas.",
+   "O texto dá exemplos de trocas e manda se informar e conversar com profissional.",
+   "A junta os dois pontos: mudanças graduais e escolhas bem informadas.",
+   "B, C e D exageram: “most harmful”, “only way”, “only achievable”. O texto não diz nada tão absoluto.",
+   "Alternativa A."
+  ],
+  "trap": "Marcar C porque o texto fala em procurar profissional. Ele recomenda isso, mas não diz que é o único caminho.",
+  "retrieval": [
+   "O que são “healthy swaps”?",
+   "Que palavra derruba C e D?"
+  ],
+  "transfer": "Exercício autoral: traduza “Take it one step at a time”.",
+  "criteria": [
+   "Vá um passo de cada vez.",
+   "É a mesma ideia de “baby steps”."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "making gradual changes and informed choices is key to improving your diet."
+   },
+   {
+    "id": "b",
+    "text": "eating white bread and sugary cereals are the most harmful foods in a diet."
+   },
+   {
+    "id": "c",
+    "text": "consulting a healthcare professional is the only way to make dietary changes."
+   },
+   {
+    "id": "d",
+    "text": "eating healthily is only achievable by avoiding all processed foods completely."
+   }
+  ],
+  "pages": [
+   10
+  ],
+  "statement": "Taking baby steps toward healthier eating\n\nTake baby steps by making one dietary change at a time. Consider healthy swaps, such as whole-grain cereal with no added sugar instead of highly processed sugary cereals. Choose whole-grain, high-fiber breads over white bread products. When looking for a healthy snack, reach for fresh fruit or vegetables instead of crackers, potato chips or processed cookies.\n\nThe key to eating healthily starts with you. Educate yourself on what to look for and talk with your healthcare professional or nutrition expert to discuss a food plan that works best for you. They can assist with your dietary change.\n\n(HARGUTH, Anne. Mayo Clinic Health System, Jul. 25, 2024. Adapted text.)\n\nThe main idea of the excerpt represents a way of:",
+  "statementComplete": true
+ },
+ {
+  "number": 18,
+  "topicId": "ing_01",
+  "subject": "Inglês",
+  "chapter": "Text Comprehension: Calories and Energy",
+  "title": "Quem são “they”",
+  "concept": "O pronome retoma um nome que já apareceu. Procure na frase anterior.",
+  "steps": [
+   "A frase anterior manda conversar com “your healthcare professional or nutrition expert”.",
+   "Logo depois vem: “They can assist”, eles podem ajudar.",
+   "Quem ajuda são os profissionais. É D.",
+   "A não faz sentido: a mudança não ajuda na mudança. C fala do plano, que é singular no texto. B inverte os papéis.",
+   "Alternativa D."
+  ],
+  "trap": "Ligar “they” à palavra mais perto, que é “you” ou “plan”. Veja quem pode praticar a ação do verbo.",
+  "retrieval": [
+   "Que verbo vem depois de “they”?",
+   "Por que “plan” não serve?"
+  ],
+  "transfer": "Exercício autoral: em “Ask the nurses. They know”, quem é “they”?",
+  "criteria": [
+   "The nurses.",
+   "São elas ou eles que sabem."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "dietary changes, in and of themselves."
+   },
+   {
+    "id": "b",
+    "text": "people being educated by professionals."
+   },
+   {
+    "id": "c",
+    "text": "expert-designed food plans made for you."
+   },
+   {
+    "id": "d",
+    "text": "healthcare professional or nutrition expert."
+   }
+  ],
+  "pages": [
+   10,
+   11
+  ],
+  "statement": "Taking baby steps toward healthier eating\n\nTake baby steps by making one dietary change at a time. Consider healthy swaps, such as whole-grain cereal with no added sugar instead of highly processed sugary cereals. Choose whole-grain, high-fiber breads over white bread products. When looking for a healthy snack, reach for fresh fruit or vegetables instead of crackers, potato chips or processed cookies.\n\nThe key to eating healthily starts with you. Educate yourself on what to look for and talk with your healthcare professional or nutrition expert to discuss a food plan that works best for you. They can assist with your dietary change.\n\n(HARGUTH, Anne. Mayo Clinic Health System, Jul. 25, 2024. Adapted text.)\n\nIn the last sentence of the excerpt above: “They can assist with your dietary change”, the pronoun “they” refers to:",
+  "statementComplete": true
+ },
+ {
+  "number": 19,
+  "topicId": "ing_01",
+  "subject": "Inglês",
+  "chapter": "Text Comprehension: Discrimination Against Women",
+  "title": "Uma história curta e real",
+  "concept": "Anecdote é um relato curto de algo vivido. Não é piada, como “anedota” costuma ser em português.",
+  "steps": [
+   "O texto mostra uma conversa de uma moça com os pais, no dia em que ela conta que passou em Medicina.",
+   "É curta, pessoal e serve de exemplo do que outras mulheres vivem.",
+   "É o que B descreve: short, personal story.",
+   "A e D falam de texto formal e científico. C fala em ficção, e o relato é apresentado como real.",
+   "Alternativa B."
+  ],
+  "trap": "Traduzir “anecdote” por piada. É um falso amigo.",
+  "retrieval": [
+   "Quem participa da conversa?",
+   "O que a mãe responde à notícia?"
+  ],
+  "transfer": "Exercício autoral: o que é “anecdotal evidence” na ciência?",
+  "criteria": [
+   "Evidência baseada em relatos soltos.",
+   "É mais fraca que a de um estudo controlado."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "a formal report on the lives of female physicians."
+   },
+   {
+    "id": "b",
+    "text": "a short, personal story or account that illustrates an experience."
+   },
+   {
+    "id": "c",
+    "text": "a fictional narrative about the challenges faced by medical students."
+   },
+   {
+    "id": "d",
+    "text": "a detailed scientific study about female medical students and physicians."
+   }
+  ],
+  "pages": [
+   11
+  ],
+  "statement": "Here is one of the twenty anecdotes that provides a glimpse into the experience of female medical students and physicians.\n\n“A conversation with my parents”:\n\n[Cartoon made by artificial intelligence (Copilot). A smiling young woman holds a letter in front of her parents, who sit on a sofa with worried faces. She says: “I have exciting news!” One of them asks: “You’re pregnant?!?!” She answers: “No, I got into medical school.” The mother replies: “Oh.”]\n\nSo, she begins one of the most competitive and strenuous educational paths already questioning if she did the right thing because her womanhood implies motherhood, and everyone wants to demand that upon her. “I’d love to know if any man has been encouraged to become a father rather than pursue competitive career goals.”\n\n(KATUNA, Jamie. KevinMD, Jan. 13, 2018. Adapted text.)\n\nThe meaning of the term “anecdote” in the context of the passage read portrays:",
+  "statementComplete": true
+ },
+ {
+  "number": 20,
+  "topicId": "ing_01",
+  "subject": "Inglês",
+  "chapter": "Text Comprehension: Discrimination Against Women",
+  "title": "O “so” da consequência",
+  "concept": "So, no começo da frase, pode indicar resultado: então, por isso.",
+  "steps": [
+   "Antes vem o anúncio: ela passou em Medicina, e os pais reagem com um “Oh” sem ânimo.",
+   "Depois vem: “So, she begins...”. Ela começa o curso já em dúvida.",
+   "A dúvida é o resultado daquela conversa. É consequência: A.",
+   "B fala em apoio, e não houve. C fala em contraste, que pediria but. D inverte o texto: a maternidade é cobrança dos outros, e não desejo dela.",
+   "Alternativa A."
+  ],
+  "trap": "Marcar D por ver “motherhood” no texto. Leia quem quer a maternidade: “everyone wants to demand that upon her”.",
+  "retrieval": [
+   "Que palavra em português traduz este “so”?",
+   "Como os pais reagem?"
+  ],
+  "transfer": "Exercício autoral: em “It was late, so we left”, o que “so” indica?",
+  "criteria": [
+   "Consequência.",
+   "Saímos porque era tarde."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "It implies a consequence resulting from the girl’s announcement."
+   },
+   {
+    "id": "b",
+    "text": "It emphasizes her emotions after receiving support from her parents."
+   },
+   {
+    "id": "c",
+    "text": "It introduces a contrast between the father’s reaction and the girl’s decision."
+   },
+   {
+    "id": "d",
+    "text": "It connects her decision to begin medical school with her desire for motherhood."
+   }
+  ],
+  "pages": [
+   11,
+   12
+  ],
+  "statement": "Here is one of the twenty anecdotes that provides a glimpse into the experience of female medical students and physicians.\n\n“A conversation with my parents”:\n\n[Cartoon made by artificial intelligence (Copilot). A smiling young woman holds a letter in front of her parents, who sit on a sofa with worried faces. She says: “I have exciting news!” One of them asks: “You’re pregnant?!?!” She answers: “No, I got into medical school.” The mother replies: “Oh.”]\n\nSo, she begins one of the most competitive and strenuous educational paths already questioning if she did the right thing because her womanhood implies motherhood, and everyone wants to demand that upon her. “I’d love to know if any man has been encouraged to become a father rather than pursue competitive career goals.”\n\n(KATUNA, Jamie. KevinMD, Jan. 13, 2018. Adapted text.)\n\nIn the sentence: “So, she begins one of the most competitive and strenuous educational paths already questioning if she did the right thing...” the function of “so” in this background is:",
+  "statementComplete": true
+ },
+ {
+  "number": 21,
+  "topicId": "ing_01",
+  "subject": "Inglês",
+  "chapter": "Text Comprehension: Calories and Energy",
+  "title": "Para que serve o infográfico",
+  "concept": "Infográfico junta dados e desenho para informar rápido.",
+  "steps": [
+   "O título fala em affordability: se dá para pagar.",
+   "Os dados mostram quem não consegue: meio milhão de pessoas, 1 em cada 10 casas, 44% da renda de quem vive de auxílio.",
+   "O objetivo é informar sobre a dificuldade financeira de comer bem. É C.",
+   "A fala em criticar o governo, e o texto não faz isso. B fala em feiras de produtores. D fala em dieta vegetariana. Nada disso aparece.",
+   "Alternativa C."
+  ],
+  "trap": "Marcar A por sentir que os dados são uma crítica. O texto mostra o problema, mas não acusa o governo.",
+  "retrieval": [
+   "O que quer dizer “can’t afford”?",
+   "Que parte da renda gasta quem ganha salário mínimo?"
+  ],
+  "transfer": "Exercício autoral: “affordable housing” é moradia de que tipo?",
+  "criteria": [
+   "Moradia que cabe no bolso.",
+   "“Afford” é ter como pagar."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "to criticize government policies related to food pricing and distribution in British Columbia."
+   },
+   {
+    "id": "b",
+    "text": "to promote local farmers’ markets as the best source of affordable food in British Columbia."
+   },
+   {
+    "id": "c",
+    "text": "to inform the public about the financial challenges of maintaining a healthy diet in British Columbia."
+   },
+   {
+    "id": "d",
+    "text": "to encourage people to adopt vegetarian diets as a cost-saving strategy in British Columbia."
+   }
+  ],
+  "pages": [
+   12,
+   13
+  ],
+  "statement": "[Infographic] The Affordability of Healthy Eating in BC\n\n• 1/2 million British Columbians can’t afford a basic healthy diet.\n• 1 in 10 households in BC experience food insecurity.* (*A term for the inadequate or insecure access to food due to financial constraints.)\n\nHousehold food insecurity takes a MAJOR TOLL on our health and health care system.\n\n• 1 in 6 BC children live in homes that struggle to feed them what they need to grow and thrive.\n• Food insecure adults are more vulnerable to depression, heart disease and other chronic conditions.\n• Health care costs are 2x higher for food insecure households compared to those who are food secure.\n\nIn 2017, the average monthly cost of a healthy diet for a family of four in BC increased to $1,019. But the ROOT CAUSE of household food insecurity isn’t the price of food – it’s LACK OF INCOME.\n\nWhat percentage of household income does it take for BC families (family of four, two incomes) to eat a basic healthy diet? On social assistance: 44%. Earning minimum wage: 24%. Earning median wage: 14%.\n\n(https://cortescurrents.ca. Accessed on: Jul. 23, 2025.)\n\nThe key communicative proposal of the infographic “The Affordability of Healthy Eating in BC” addresses:",
+  "statementComplete": true
+ },
+ {
+  "number": 22,
+  "topicId": "ing_01",
+  "subject": "Inglês",
+  "chapter": "Text Comprehension: Calories and Energy",
+  "title": "Major toll",
+  "concept": "Toll é o preço pago em dano. “Take a toll” é causar prejuízo.",
+  "steps": [
+   "A frase diz que a insegurança alimentar “takes a major toll” na saúde.",
+   "Os dados seguintes mostram o dano: depressão, doença do coração, custo dobrado.",
+   "Major é grande. Então é um impacto negativo importante: D.",
+   "B diz pequeno. A diz atraso passageiro. C diz contribuição em dinheiro.",
+   "Alternativa D."
+  ],
+  "trap": "Traduzir “toll” só como pedágio e marcar C. Aqui o sentido é figurado: o preço que a saúde paga.",
+  "retrieval": [
+   "Que doenças o infográfico cita?",
+   "O que quer dizer “major”?"
+  ],
+  "transfer": "Exercício autoral: traduza “Stress takes its toll on the heart”.",
+  "criteria": [
+   "O estresse cobra seu preço do coração.",
+   "Ou seja, faz mal a ele."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "a temporary delay."
+   },
+   {
+    "id": "b",
+    "text": "a small inconvenience."
+   },
+   {
+    "id": "c",
+    "text": "a financial contribution."
+   },
+   {
+    "id": "d",
+    "text": "a significant negative impact."
+   }
+  ],
+  "pages": [
+   12,
+   13
+  ],
+  "statement": "[Infographic] The Affordability of Healthy Eating in BC\n\n• 1/2 million British Columbians can’t afford a basic healthy diet.\n• 1 in 10 households in BC experience food insecurity.* (*A term for the inadequate or insecure access to food due to financial constraints.)\n\nHousehold food insecurity takes a MAJOR TOLL on our health and health care system.\n\n• 1 in 6 BC children live in homes that struggle to feed them what they need to grow and thrive.\n• Food insecure adults are more vulnerable to depression, heart disease and other chronic conditions.\n• Health care costs are 2x higher for food insecure households compared to those who are food secure.\n\nIn 2017, the average monthly cost of a healthy diet for a family of four in BC increased to $1,019. But the ROOT CAUSE of household food insecurity isn’t the price of food – it’s LACK OF INCOME.\n\nWhat percentage of household income does it take for BC families (family of four, two incomes) to eat a basic healthy diet? On social assistance: 44%. Earning minimum wage: 24%. Earning median wage: 14%.\n\n(https://cortescurrents.ca. Accessed on: Jul. 23, 2025.)\n\nThe infographic displays that: “Household food insecurity takes a major toll on our health and health care system”. The noun phrase “major toll” in the setting is:",
+  "statementComplete": true
+ },
+ {
+  "number": 23,
+  "topicId": "ing_01",
+  "subject": "Inglês",
+  "chapter": "Text Comprehension: Calories and Energy",
+  "title": "O tema em uma frase",
+  "concept": "O tema central aparece no título e se repete nos dados.",
+  "steps": [
+   "Título: dá para pagar uma alimentação saudável em BC?",
+   "Resposta dos dados: para muita gente, não. Quem ganha pouco gasta até 44% da renda.",
+   "B diz isso: os obstáculos de quem tenta comer bem com pouco dinheiro.",
+   "A diz que é fácil para todos. C fala em normas nacionais de dieta. D diz que os preços caíram, e o texto diz que o custo subiu para $1,019.",
+   "Alternativa B."
+  ],
+  "trap": "Marcar C por causa de “British Columbia” e “healthy eating”. As palavras são do texto, mas a ideia é inventada.",
+  "retrieval": [
+   "O custo mensal subiu ou caiu?",
+   "Que palavra de B significa obstáculos?"
+  ],
+  "transfer": "Exercício autoral: o que é “a limited budget”?",
+  "criteria": [
+   "Um orçamento apertado.",
+   "Ou seja, pouco dinheiro para gastar."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "healthy eating is easily achievable for all residents in British Columbia, even for limited-budget ones."
+   },
+   {
+    "id": "b",
+    "text": "the infographic focusses on the obstacles residents face when trying to eat healthily on a limited budget."
+   },
+   {
+    "id": "c",
+    "text": "the British Columbia promotes national standards for healthy eating through diet plans for limited-budget people."
+   },
+   {
+    "id": "d",
+    "text": "the prices for healthy food have decreased dramatically across British Columbia, so everyone gets access to healthy food."
+   }
+  ],
+  "pages": [
+   12,
+   13
+  ],
+  "statement": "[Infographic] The Affordability of Healthy Eating in BC\n\n• 1/2 million British Columbians can’t afford a basic healthy diet.\n• 1 in 10 households in BC experience food insecurity.* (*A term for the inadequate or insecure access to food due to financial constraints.)\n\nHousehold food insecurity takes a MAJOR TOLL on our health and health care system.\n\n• 1 in 6 BC children live in homes that struggle to feed them what they need to grow and thrive.\n• Food insecure adults are more vulnerable to depression, heart disease and other chronic conditions.\n• Health care costs are 2x higher for food insecure households compared to those who are food secure.\n\nIn 2017, the average monthly cost of a healthy diet for a family of four in BC increased to $1,019. But the ROOT CAUSE of household food insecurity isn’t the price of food – it’s LACK OF INCOME.\n\nWhat percentage of household income does it take for BC families (family of four, two incomes) to eat a basic healthy diet? On social assistance: 44%. Earning minimum wage: 24%. Earning median wage: 14%.\n\n(https://cortescurrents.ca. Accessed on: Jul. 23, 2025.)\n\nThe central theme conveyed in the text “Affordability of Healthy Eating in BC” approaches:",
+  "statementComplete": true
+ },
+ {
+  "number": 24,
+  "topicId": "ing_01",
+  "subject": "Inglês",
+  "chapter": "Text Comprehension: Calories and Energy",
+  "title": "O “but” que muda o foco",
+  "concept": "But pode virar a conversa: mostra que o ponto é outro.",
+  "steps": [
+   "Antes, o texto fala do preço da comida, que subiu para $1,019.",
+   "Quem lê pensa: o problema é o preço. Aí vem “But the root cause isn’t the price of food – it’s lack of income”.",
+   "O but avisa a mudança de foco: do preço para a falta de renda. É D.",
+   "C tenta confundir: o texto não opõe duas causas. Ele nega uma e afirma a outra. A e B não têm oposição nenhuma.",
+   "Alternativa D."
+  ],
+  "trap": "Marcar C por ver a palavra contrast. O texto diz que o preço não é a causa de fundo, então não há duas causas em disputa.",
+  "retrieval": [
+   "O que é “root cause”?",
+   "Qual é a causa de fundo, segundo o texto?"
+  ],
+  "transfer": "Exercício autoral: em “The food is good. But the real star is the view”, o que “but” faz?",
+  "criteria": [
+   "Muda o foco da comida para a vista.",
+   "Não nega que a comida seja boa."
+  ],
+  "difficulty": "hard",
+  "options": [
+   {
+    "id": "a",
+    "text": "to connect two equal ideas with emphasis."
+   },
+   {
+    "id": "b",
+    "text": "to introduce a list of reasons for food insecurity."
+   },
+   {
+    "id": "c",
+    "text": "to contrast two opposing causes of food insecurity."
+   },
+   {
+    "id": "d",
+    "text": "to signal a shift in perspective from a previous statement."
+   }
+  ],
+  "pages": [
+   12,
+   13
+  ],
+  "statement": "[Infographic] The Affordability of Healthy Eating in BC\n\n• 1/2 million British Columbians can’t afford a basic healthy diet.\n• 1 in 10 households in BC experience food insecurity.* (*A term for the inadequate or insecure access to food due to financial constraints.)\n\nHousehold food insecurity takes a MAJOR TOLL on our health and health care system.\n\n• 1 in 6 BC children live in homes that struggle to feed them what they need to grow and thrive.\n• Food insecure adults are more vulnerable to depression, heart disease and other chronic conditions.\n• Health care costs are 2x higher for food insecure households compared to those who are food secure.\n\nIn 2017, the average monthly cost of a healthy diet for a family of four in BC increased to $1,019. But the ROOT CAUSE of household food insecurity isn’t the price of food – it’s LACK OF INCOME.\n\nWhat percentage of household income does it take for BC families (family of four, two incomes) to eat a basic healthy diet? On social assistance: 44%. Earning minimum wage: 24%. Earning median wage: 14%.\n\n(https://cortescurrents.ca. Accessed on: Jul. 23, 2025.)\n\nAnalyze the infographic and the function of the word “but” in the following sentence: “But the root cause of household food insecurity isn’t the price of food, it is lack of income.” The use of “but” refers:",
+  "statementComplete": true
+ },
+ {
+  "number": 25,
+  "topicId": "bio_estrutura_fisio_celular",
+  "subject": "Biologia",
+  "chapter": "Membranas Celulares",
+  "title": "Duas cores que se misturam",
+  "concept": "A membrana é fluida: seus lipídios andam de lado o tempo todo.",
+  "steps": [
+   "Logo após a fusão, cada metade tem uma cor. Os lipídios ainda não se espalharam.",
+   "O calor agita as moléculas. Elas passam a andar mais depressa na própria camada: é a difusão lateral.",
+   "O resultado é a mistura das duas cores pela célula toda. Isso prova a fluidez.",
+   "B erra porque as sondas não se fundem. C erra duas vezes: flip-flop é trocar de camada, e não andar na mesma. D fala em fixar, e o calor solta. Detalhe: o texto marca a célula 1 de verde e depois a chama de amarela. Isso não muda a resposta.",
+   "Alternativa A."
+  ],
+  "trap": "Marcar C por lembrar do nome flip-flop. Ele é raro e leva o lipídio de uma face para a outra.",
+  "retrieval": [
+   "O que é difusão lateral?",
+   "O que o frio faria com a mistura?"
+  ],
+  "transfer": "Exercício autoral: o mesmo teste a 4 °C daria mistura rápida ou lenta?",
+  "criteria": [
+   "Lenta.",
+   "No frio, os lipídios quase não se movem."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "Fluidez. Os fosfolipídeos marcados com as sondas verde e vermelha foram agitados, o que levou à difusão lateral dos fosfolipídeos, resultando na mistura das sondas fluorescentes nessa célula."
+   },
+   {
+    "id": "b",
+    "text": "Fluidez. Os fosfolipídeos marcados com as sondas verde e vermelha também sofreram fusão junto com a célula, resultando na fusão das duas sondas, gerando uma superfície celular de coloração amarela."
+   },
+   {
+    "id": "c",
+    "text": "Assimetria. Os fosfolipídeos marcados com as sondas verde e vermelha trocaram de posição na mesma monocamada (flip-flop), resultando na redução da marcação da superfície celular, uma vez que a face intracelular não foi marcada."
+   },
+   {
+    "id": "d",
+    "text": "Assimetria. Os fosfolipídeos marcados com as sondas verde e vermelha foram fixados em determinada área da membrana por intermédio de proteínas transmembranas que reduziram a movimentação lateral dos fosfolipídeos, resultando em regiões agrupadas com diferentes cores."
+   }
+  ],
+  "pages": [
+   14
+  ],
+  "statement": "A membrana plasmática é uma estrutura lipoproteica, que isola o conteúdo intracelular do meio extracelular. É altamente dinâmica e pode ser moldada às necessidades do organismo garantindo a homeostase celular. Para isso, a membrana apresenta algumas propriedades importantes, sendo que algumas delas podem ser exploradas a partir de experimentação científica. Assim, imagine que duas células, com as suas membranas, são marcadas com uma sonda fluorescente capaz de se ligar à porção polar dos fosfolipídios. A célula 1 foi marcada com uma sonda verde, e a célula 2 foi marcada com uma sonda vermelha. Em determinado momento, essas células foram fusionadas de modo que a célula resultante dessa fusão ganhou volume e metade da célula apresentou coloração amarela e metade vermelha. Na sequência, os pesquisadores expuseram essa nova célula à temperatura elevada, o que provocou uma modificação importante e visível do padrão de distribuição de cor dessa célula.\n\nCom base no experimento realizado, assinale a alternativa CORRETA em que há a propriedade de membrana avaliada com esse procedimento e o resultado atingido após o aumento da temperatura.",
+  "statementComplete": true
+ },
+ {
+  "number": 26,
+  "topicId": "bio_fisio_animal",
+  "subject": "Biologia",
+  "chapter": "Reprodução Humana e Métodos Contraceptivos",
+  "title": "23 mais 23",
+  "concept": "A meiose corta o número de cromossomos pela metade. A fecundação soma as metades.",
+  "steps": [
+   "O espermatozoide tem 23 cromossomos. O ovócito II também é haploide, com 23.",
+   "Ao se unirem, formam o zigoto com 46, o mesmo número dos pais. É D.",
+   "A erra a etapa: antes da ovulação termina a meiose I. Depois da fecundação termina a meiose II.",
+   "B erra a conta: cada ovogônia dá um só óvulo, mais os corpúsculos polares. C erra a ploidia: espermatozoide é haploide.",
+   "Alternativa D."
+  ],
+  "trap": "Trocar meiose I por meiose II em A. O ovócito que sai do ovário já é o II.",
+  "retrieval": [
+   "Em que fase o ovócito II fica parado?",
+   "Quantos espermatozoides vêm de um espermatócito I?"
+  ],
+  "transfer": "Exercício autoral: um animal tem 2n = 40. Quantos cromossomos há no gameta e no zigoto?",
+  "criteria": [
+   "Gameta: 20.",
+   "Zigoto: 40."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "O ovócito primário conclui sua primeira meiose após a fecundação."
+   },
+   {
+    "id": "b",
+    "text": "A ovogênese resulta na formação de quatro ovócitos funcionais por célula-mãe."
+   },
+   {
+    "id": "c",
+    "text": "A gametogênese masculina origina quatro espermatozoides diploides e móveis."
+   },
+   {
+    "id": "d",
+    "text": "A fecundação ocorre com a fusão do ovócito II e do espermatozoide, ambos haploides."
+   }
+  ],
+  "pages": [
+   14
+  ],
+  "statement": "Durante uma aula de biologia, a professora apresentou uma imagem esquemática do ciclo de vida humano, destacando os momentos de meiose e fecundação. Um dos alunos questionou como é possível que a união de dois gametas forme um novo indivíduo com o mesmo número de cromossomos das células somáticas dos pais.\n\nAssinale a alternativa CORRETA que descreve o processo de formação e fertilização dos gametas humanos.",
+  "statementComplete": true
+ },
+ {
+  "number": 28,
+  "topicId": "bio_fisio_animal",
+  "subject": "Biologia",
+  "chapter": "Embriologia Animal",
+  "title": "Três folhetos, nenhum tubo",
+  "concept": "A gástrula forma os três folhetos. A nêurula forma o tubo neural.",
+  "steps": [
+   "O embrião tem três camadas: ectoderma, mesoderma e endoderma. Isso só existe a partir da gástrula.",
+   "Mas não há tubo neural nem somitos. Então ele ainda não é nêurula.",
+   "Está na gástrula, depois da migração das células e antes do tubo. É D.",
+   "A é cedo demais: a mórula não tem camadas. B também, porque a blástula não tem mesoderma. C é tarde demais.",
+   "Alternativa D."
+  ],
+  "trap": "Marcar C porque os três folhetos já existem. Eles continuam lá na nêurula, mas o que dá nome à fase é o tubo neural.",
+  "retrieval": [
+   "De qual folheto vem o tubo neural?",
+   "O que são somitos?"
+  ],
+  "transfer": "Exercício autoral: um embrião com somitos e tubo neural está em que fase?",
+  "criteria": [
+   "Nêurula, ou já depois dela.",
+   "O tubo e os somitos marcam a fase."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "na fase de mórula, composta por células totipotentes e sem cavidade interna definida."
+   },
+   {
+    "id": "b",
+    "text": "no estágio de blástula, caracterizado pela presença do hipoblasto e do epiblasto, mas sem definição do mesoderma."
+   },
+   {
+    "id": "c",
+    "text": "na fase de nêurula, dado que os três folhetos germinativos já estão estabelecidos e a cavidade amniótica já está formada."
+   },
+   {
+    "id": "d",
+    "text": "no estágio de gástrula, após a migração celular que origina os folhetos germinativos, mas antes da formação de estruturas do tubo neural."
+   }
+  ],
+  "pages": [
+   15
+  ],
+  "statement": "Durante uma aula prática, estudantes analisaram embriões de galinha em diferentes fases do desenvolvimento embrionário. Em um dos espécimes, foi possível observar um embrião discoidal, com três camadas germinativas distintas, mas sem evidências de estruturas neurais ou somitos em formação. O professor comentou que o embrião estava em transição entre dois importantes processos embrionários.\n\nCom base nessas informações, é CORRETO afirmar que o embrião observado está:",
+  "statementComplete": true
+ },
+ {
+  "number": 29,
+  "topicId": "bio_fisio_animal",
+  "subject": "Biologia",
+  "chapter": "Fisiologia da Sustentação e da Locomoção",
+  "title": "O tendão do corredor",
+  "concept": "Tendão é tecido conjuntivo denso modelado: fibras de colágeno em fila.",
+  "steps": [
+   "O tendão do calcâneo liga o músculo da panturrilha ao osso do pé.",
+   "Ele é puxado sempre na mesma direção. Por isso as fibras de colágeno ficam paralelas.",
+   "Fibras juntas e alinhadas: conjuntivo denso modelado. É B.",
+   "O não modelado tem fibras em várias direções, como na derme. O frouxo preenche espaços. O músculo contrai, mas a lesão foi no tendão.",
+   "Alternativa B."
+  ],
+  "trap": "Marcar músculo porque a lesão foi na corrida. Leia o local: tendão.",
+  "retrieval": [
+   "Que proteína forma as fibras do tendão?",
+   "Onde há conjuntivo denso não modelado?"
+  ],
+  "transfer": "Exercício autoral: e o ligamento, que une osso a osso, é de que tecido?",
+  "criteria": [
+   "Conjuntivo denso modelado.",
+   "Também recebe força numa direção só."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "conjuntivo frouxo."
+   },
+   {
+    "id": "b",
+    "text": "conjuntivo denso modelado."
+   },
+   {
+    "id": "c",
+    "text": "muscular estriado esquelético."
+   },
+   {
+    "id": "d",
+    "text": "conjuntivo denso não-modelado."
+   }
+  ],
+  "pages": [
+   16
+  ],
+  "statement": "Um indivíduo de 20 anos de idade, atleta, praticante de corrida de alta velocidade, se queixou para o seu médico acerca de uma forte dor na região posterior da perna, mais especificamente no tendão do tornozelo. O paciente relatou que a dor iniciou minutos após um treino preparatório para uma competição. Ao avaliar a região, o médico verificou a presença de edema e dor à palpação. A partir de exames de imagem, verificou-se o rompimento parcial do tendão, justificando os sinais e os sintomas apresentados.\n\nO tecido lesionado, no caso do paciente, é classificado como:",
+  "statementComplete": true
+ },
+ {
+  "number": 30,
+  "topicId": "bio_fisio_animal",
+  "subject": "Biologia",
+  "chapter": "Coordenação Endócrina II",
+  "title": "O gel que avisa a hipófise",
+  "concept": "Testosterona e progesterona altas freiam o hipotálamo e a hipófise. Caem FSH e LH.",
+  "steps": [
+   "O gel traz hormônios de fora. O corpo entende que já há bastante e reduz FSH e LH: retroalimentação negativa.",
+   "O FSH age nas células de Sertoli, que nutrem os espermatozoides em formação.",
+   "Sem FSH, a produção cai. É C.",
+   "A troca a célula: quem faz testosterona é Leydig. D também troca: FSH age em Sertoli, e LH em Leydig. B erra o fim: menos testosterona no testículo reduz a espermatogênese.",
+   "Alternativa C."
+  ],
+  "trap": "Trocar Leydig e Sertoli. Ajuda lembrar: LH com Leydig, os dois com L.",
+  "retrieval": [
+   "Qual hormônio age em Leydig?",
+   "Por que o gel precisa conter testosterona?"
+  ],
+  "transfer": "Exercício autoral: quem usa anabolizante por conta própria pode ficar infértil. Por quê?",
+  "criteria": [
+   "O hormônio de fora freia FSH e LH.",
+   "Sem eles, o testículo produz menos espermatozoides."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "A testosterona é produzida nas células de Sertoli e atua negativamente sobre a hipófise anterior."
+   },
+   {
+    "id": "b",
+    "text": "A supressão do FSH e do LH no homem reduz a produção de testosterona, o que estimula a espermatogênese."
+   },
+   {
+    "id": "c",
+    "text": "A inibição do eixo hipotálamo-hipófise reduz a espermatogênese por impedir a ação do FSH sobre as células de Sertoli."
+   },
+   {
+    "id": "d",
+    "text": "O FSH atua nas células de Leydig para promover a secreção de testosterona necessária para a maturação dos espermatozoides."
+   }
+  ],
+  "pages": [
+   16
+  ],
+  "statement": "Gel contraceptivo masculino avança em testes e se aproxima do mercado\n\nCombinando progesterona e testosterona, produto pode se tornar a primeira opção hormonal de controle de natalidade para homens\n\n(MORAES, Ligia. Veja, jun. 2024. Adaptado.)\n\nDurante os testes clínicos com um gel contraceptivo masculino, pesquisadores observaram uma queda significativa na produção de espermatozoides após a aplicação diária de uma combinação de progesterona e testosterona. O objetivo é inibir a produção espermática sem afetar a libido ou causar efeitos colaterais importantes.\n\nCom base na situação descrita e nos conhecimentos sobre a regulação hormonal da espermatogênese, assinale a alternativa CORRETA.",
+  "statementComplete": true
+ },
+ {
+  "number": 31,
+  "topicId": "bio_fisio_animal",
+  "subject": "Biologia",
+  "chapter": "Reprodução Humana e Métodos Contraceptivos",
+  "title": "O cobre contra o espermatozoide",
+  "concept": "O DIU de cobre não tem hormônio. Ele age no útero e mantém a ovulação.",
+  "steps": [
+   "O corpo reage ao DIU com uma inflamação sem micróbio: asséptica.",
+   "Os íons de cobre e essa reação são tóxicos para o espermatozoide. Ele se move mal e não chega ao óvulo. É D.",
+   "A erra ao dizer que ele não interfere no endométrio.",
+   "B descreve método hormonal: o de cobre não bloqueia a ovulação. C inventa ação hormonal. Como o ciclo continua, ele atende ao pedido da paciente.",
+   "Alternativa D."
+  ],
+  "trap": "Confundir o DIU de cobre com o hormonal. Só o hormonal libera progestágeno e afina o endométrio.",
+  "retrieval": [
+   "O que quer dizer “asséptica”?",
+   "Por que ele serve para quem tem risco de trombose?"
+  ],
+  "transfer": "Exercício autoral: qual dos dois DIUs costuma reduzir a menstruação?",
+  "criteria": [
+   "O hormonal.",
+   "Ele deixa o endométrio mais fino."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "Por não conter hormônios, o DIU de cobre não interfere no endométrio, atuando exclusivamente como barreira mecânica à implantação."
+   },
+   {
+    "id": "b",
+    "text": "Diferentemente dos métodos hormonais, o DIU de cobre suprime a ovulação e bloqueia a liberação de gonadotrofinas, mantendo o ciclo anovulatório."
+   },
+   {
+    "id": "c",
+    "text": "O DIU de cobre atua por liberação contínua de íons que alteram o pH uterino, inibem a implantação e promovem atrofia do endométrio por ação hormonal local."
+   },
+   {
+    "id": "d",
+    "text": "A presença do DIU de cobre no endométrio desencadeia uma reação inflamatória asséptica tóxica para espermatozoides e interfere na migração espermática e na fecundação."
+   }
+  ],
+  "pages": [
+   17
+  ],
+  "statement": "Uma paciente de 32 anos de idade, sem filhos, procura aconselhamento médico, buscando um método contraceptivo de longa duração. Ela relata intolerância aos métodos hormonais orais, histórico familiar de trombose e interesse em manter o ciclo menstrual regular. O médico sugere o uso de um dispositivo intrauterino (DIU) de cobre, explicando seu modo de ação e possíveis efeitos colaterais.\n\nCom base na situação descrita e nos mecanismos fisiológicos envolvidos na contracepção, assinale a alternativa CORRETA.",
+  "statementComplete": true
+ },
+ {
+  "number": 32,
+  "topicId": "bio_genetica",
+  "subject": "Biologia",
+  "chapter": "Mutações Gênicas",
+  "title": "O ponto final fora de hora",
+  "concept": "Mutação sem sentido (nonsense) troca um códon comum por um códon de parada.",
+  "steps": [
+   "UUA virou UAA: uma base trocada. UAA é códon de parada.",
+   "O ribossomo para ali. A proteína sai curta e não funciona.",
+   "Esse é o tipo nonsense. É C.",
+   "A fala em deleção, e foi troca. D fala em trocar um aminoácido por outro, e aqui não entrou nenhum. B troca o processo: o códon de parada encerra a tradução, e não a transcrição.",
+   "Alternativa C."
+  ],
+  "trap": "Marcar B pela palavra “término”. Transcrição é DNA para RNA. Quem lê códon é a tradução.",
+  "retrieval": [
+   "Quais são os três códons de parada?",
+   "O que seria uma mutação silenciosa?"
+  ],
+  "transfer": "Exercício autoral: se UUA virasse UUG, que também é leucina, qual seria o efeito?",
+  "criteria": [
+   "Nenhum na proteína.",
+   "É mutação silenciosa."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "A mutação está relacionada à deleção de uma base nitrogenada, o que explica a alteração no tamanho da proteína."
+   },
+   {
+    "id": "b",
+    "text": "O novo códon atua como um sinal de término da transcrição, interrompendo precocemente a síntese da cadeia polipeptídica."
+   },
+   {
+    "id": "c",
+    "text": "Trata-se de uma mutação do tipo nonsense, devido à geração de um códon de parada precoce, o que resultou na perda da função da proteína."
+   },
+   {
+    "id": "d",
+    "text": "A mutação provocou a substituição de um aminoácido por outro, alterando a estrutura primária da proteína devido à alteração no comprimento do RNA mensageiro."
+   }
+  ],
+  "pages": [
+   17
+  ],
+  "statement": "Durante a análise de uma cepa bacteriana resistente a antibióticos, um pesquisador observou que a sequência do DNA, responsável por codificar uma proteína de transporte, sofreu uma mutação pontual. No RNA mensageiro, identificou-se que o códon UUA, que originalmente codificava o aminoácido leucina, foi alterado para UAA, sem modificação no restante da sequência. A proteína resultante encontrava-se truncada, com comprimento menor que o da proteína funcional normal, sendo incapaz de desempenhar sua função biológica.\n\nCom base nas informações apresentadas, assinale a alternativa CORRETA.",
+  "statementComplete": true
+ },
+ {
+  "number": 33,
+  "topicId": "bio_metabolismo_energetico",
+  "subject": "Biologia",
+  "chapter": "Bioenergética: Fermentação e Respiração",
+  "title": "A porta do ciclo de Krebs",
+  "concept": "A citrato sintase faz a primeira reação do ciclo: acetil-CoA mais oxaloacetato dá citrato.",
+  "steps": [
+   "Açúcar e gordura viram acetil-CoA. Ele entra no ciclo por essa enzima.",
+   "Com a enzima fraca, a entrada fica lenta. O ciclo roda menos.",
+   "Saem menos NADH e FADH₂, que alimentam a cadeia respiratória. Falta ATP, e o animal cansa. É D.",
+   "A e C dizem que tudo acelera, o contrário. B diz que a glicólise compensa tudo, mas ela rende só 2 ATP por glicose.",
+   "Alternativa D."
+  ],
+  "trap": "Achar que comer mais resolve. A comida vira acetil-CoA, mas a porta do ciclo é que está estreita.",
+  "retrieval": [
+   "Com quem o acetil-CoA se junta?",
+   "Para onde vão o NADH e o FADH₂?"
+  ],
+  "transfer": "Exercício autoral: que substância tende a se acumular se a citrato sintase falha?",
+  "criteria": [
+   "Acetil-CoA.",
+   "Parte dele pode virar corpos cetônicos."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "Elevação da produção de NADH e FADH₂, pois a menor atividade da citrato sintase estimula a aceleração das reações subsequentes do ciclo de Krebs."
+   },
+   {
+    "id": "b",
+    "text": "Aumento da produção de ATP exclusivamente pela via glicolítica, compensando integralmente a deficiência mitocondrial e mantendo a mesma eficiência energética."
+   },
+   {
+    "id": "c",
+    "text": "Aumento da velocidade do transporte de elétrons na cadeia respiratória, compensando a menor formação de citrato e garantindo uma adaptação metabólica para aumentar a taxa de fosforilação oxidativa."
+   },
+   {
+    "id": "d",
+    "text": "Redução da oxidação completa de carboidrato e de ácidos graxos, devido à dificuldade de entrada do acetil-CoA no ciclo de Krebs, limitando a geração de NADH e FADH₂ para a cadeia respiratória."
+   }
+  ],
+  "pages": [
+   18
+  ],
+  "statement": "Em 2020, uma equipe de pesquisadores investigou camundongos geneticamente modificados para apresentar atividade reduzida da enzima citrato sintase. Esses animais foram submetidos a testes de resistência física e análise metabólica. Observou-se que, mesmo recebendo dieta rica em glicose e lipídios, apresentavam fadiga precoce e menor produção de energia celular.\n\nCom base na investigação científica citada acima, assinale a alternativa CORRETA referente à alteração metabólica direta esperada nesses animais.",
+  "statementComplete": true
+ },
+ {
+  "number": 34,
+  "topicId": "bio_evolucao",
+  "subject": "Biologia",
+  "chapter": "Mecanismos da Evolução Biológica",
+  "title": "O alelo escondido",
+  "concept": "Alelo recessivo raro fica quase todo em heterozigotos, onde a seleção não o vê.",
+  "steps": [
+   "A mutação só muda o corpo em homozigose. E o homozigoto raro tem só uma pequena desvantagem.",
+   "No heterozigoto ela fica escondida. A seleção natural age sobre o fenótipo, então quase não a atinge.",
+   "Resultado: nem some nem cresce. Fica em baixa frequência. É C.",
+   "A fala em letal, e não é. B fala em vantagem do heterozigoto, e o texto diz que não há. D diz que aparece no heterozigoto, e ela é recessiva.",
+   "Alternativa C."
+  ],
+  "trap": "Achar que alelo ruim some depressa. Se for recessivo, ele se esconde por muitas gerações.",
+  "retrieval": [
+   "Sobre o que a seleção natural age: genótipo ou fenótipo?",
+   "Se q = 0,01, quantos homozigotos recessivos há?"
+  ],
+  "transfer": "Exercício autoral: se a mutação fosse dominante e ruim, sumiria mais rápido?",
+  "criteria": [
+   "Sim.",
+   "Todo portador mostraria o efeito e seria atingido pela seleção."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "A ausência de aumento na frequência do alelo mutante indica que a mutação é letal, sendo rapidamente eliminada da população."
+   },
+   {
+    "id": "b",
+    "text": "A mutação recessiva que surgiu na população conferiu vantagem adaptativa quando em heterozigose, sendo favorecida pela seleção estabilizadora."
+   },
+   {
+    "id": "c",
+    "text": "Por expressar-se em homozigose, o alelo recessivo fica pouco exposto à seleção natural, o que provavelmente o mantém em baixa frequência na população."
+   },
+   {
+    "id": "d",
+    "text": "O alelo mutante encontrado nos roedores heterozigotos é expresso no fenótipo, afeta a frequência alélica e contribui para a seleção negativa já na primeira geração."
+   }
+  ],
+  "pages": [
+   18
+  ],
+  "statement": "Durante o estudo de uma população de roedores, pesquisadores observaram que uma mutação recessiva surgiu espontaneamente em um dos indivíduos sem provocar alteração significativa na frequência do alelo mutante ao longo das gerações. A mutação estava relacionada a uma característica morfológica que não interferia na sobrevivência nem na reprodução dos heterozigotos, com discreta redução de aptidão em homozigose.\n\nConsiderando a situação descrita e os conceitos de genética de populações, assinale a alternativa CORRETA.",
+  "statementComplete": true
+ },
+ {
+  "number": 36,
+  "topicId": "bio_biotecnologia",
+  "subject": "Biologia",
+  "chapter": "Biotecnologia",
+  "title": "A correção feita no próprio corpo",
+  "concept": "CRISPR/Cas9 acha um trecho do DNA e permite corrigi-lo no lugar.",
+  "steps": [
+   "O texto diz: a equipe corrigiu a mutação “diretamente nas células hepáticas do bebê”.",
+   "Isso é edição de gene em células do corpo, chamadas somáticas. É C.",
+   "A fala em epigenética, que não muda a sequência. Aqui ela mudou.",
+   "B e D falam em herança. Células do fígado não formam gametas, então os filhos não recebem a correção. D ainda fala em trocar o gene inteiro.",
+   "Alternativa C."
+  ],
+  "trap": "Achar que toda terapia gênica passa aos filhos. Só passaria se mexesse nas células que formam gametas.",
+  "retrieval": [
+   "Qual é a diferença entre célula somática e germinativa?",
+   "Por que o fígado foi o alvo?"
+  ],
+  "transfer": "Exercício autoral: corrigir o gene em células da medula óssea muda o sangue dos filhos da pessoa?",
+  "criteria": [
+   "Não.",
+   "A medula é somática e não forma gametas."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "a técnica realizou uma modificação epigenética temporária que reativa um gene silenciado, sem alterar a sequência de DNA."
+   },
+   {
+    "id": "b",
+    "text": "a técnica levou à criação de um organismo transgênico que expressa o gene humano saudável em tecidos alvo, herdável pelas gerações futuras."
+   },
+   {
+    "id": "c",
+    "text": "a técnica utilizada envolveu a edição de um gene defeituoso diretamente nas células do paciente, corrigindo a sequência genética responsável pela doença."
+   },
+   {
+    "id": "d",
+    "text": "a técnica envolveu a substituição completa do gene defeituoso por um gene sintético inserido em células germinativas, garantindo a herança da modificação."
+   }
+  ],
+  "pages": [
+   19
+  ],
+  "statement": "Em 2025, um bebê norte-americano com deficiência severa da enzima carbamoil fosfato sintetase 1 (CPS1), uma doença metabólica rara e letal, se tornou o primeiro paciente a receber uma terapia genética personalizada, baseada na tecnologia CRISPR/Cas9. A equipe médica do Children’s Hospital of Philadelphia, em parceria com a University of Pennsylvania, desenvolveu uma estratégia exclusiva em cerca de seis meses, corrigindo a mutação diretamente nas células hepáticas do bebê e evitando a necessidade de transplante de fígado.\n\nConsiderando a situação descrita, é CORRETO afirmar que:",
+  "statementComplete": true
+ },
+ {
+  "number": 37,
+  "topicId": "bio_evolucao",
+  "subject": "Biologia",
+  "chapter": "Evolução Biológica: Construção Histórica",
+  "title": "De pé na savana",
+  "concept": "Uma característica é vantajosa ou não conforme o ambiente.",
+  "steps": [
+   "Na savana, a vegetação é baixa. De pé, dá para ver mais longe.",
+   "Andar em duas pernas também gasta menos energia em longas distâncias. É B.",
+   "A erra: cuidar dos filhos aumenta a chance de eles chegarem à vida adulta.",
+   "C erra: o encéfalo maior veio junto com mais cultura. D erra: polegar oposto ajuda a segurar galhos.",
+   "Alternativa B."
+  ],
+  "trap": "Pensar que só existe uma ordem fixa de mudanças. O texto insiste: o processo não foi em linha reta.",
+  "retrieval": [
+   "Que frase do texto fala da importância do ambiente?",
+   "O que o polegar oposto permite fazer?"
+  ],
+  "transfer": "Exercício autoral: a postura bípede seria tão útil para um animal que vive só nas copas das árvores?",
+  "criteria": [
+   "Menos.",
+   "Ali contam mais os braços e as mãos que agarram."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "O cuidado parental gera uma desvantagem para aquele grupo, já que os adultos gastam tempo que poderiam estar caçando ou coletando alimentos."
+   },
+   {
+    "id": "b",
+    "text": "A postura bípede em vegetações rasteiras, por exemplo, de savanas, era vantajosa, pois gasta menos energia e possibilita uma visão mais ampla do ambiente."
+   },
+   {
+    "id": "c",
+    "text": "O aumento do tamanho e a complexidade do encéfalo geraram uma redução na produção cultural, pois os indivíduos estavam voltados para a produção de técnicas de caça."
+   },
+   {
+    "id": "d",
+    "text": "A presença do dedo polegar se opondo aos demais traz desvantagens para se deslocar em ambientes florestais, dificultando a passagem entre galhos e copas de árvores."
+   }
+  ],
+  "pages": [
+   20
+  ],
+  "statement": "O processo evolutivo do ser humano é um processo não linear, muitas vezes ilustrado em um diagrama com aspecto de uma árvore, com várias ramificações. Além disso, várias espécies de hominídeos habitaram o planeta ao mesmo tempo, inclusive nos mesmos lugares. Há cerca de 2 milhões de anos, conviveram na África cinco diferentes espécies, três das quais na África Oriental, possivelmente competindo em um mesmo ambiente. Assim como a evolução humana, a fixação das principais características evolutivas (por exemplo: postura ereta e locomoção com duas pernas, as características das mãos, com o polegar se opondo aos demais dedos, os cuidados com os filhos, o aumento do tamanho do encéfalo, o aumento da complexidade cognitiva e simbólica) também não ocorreu de maneira linear. Além disso, é importante ter em mente que muitas características citadas só se configuraram como um traço vantajoso para a sobrevivência de uma dada população hominídea à luz de um conjunto de características dentro de um contexto ambiental específico.\n\n(SILVA JÚNIOR, César da; SASSON, Sezar; CALDINI JÚNIOR, Nelson. Biologia 3: ensino médio. 11. ed. São Paulo: Saraiva, 2016. Adaptado.)\n\nDe acordo com o texto acima, assinale a alternativa CORRETA sobre as características humanas ao longo de sua evolução.",
+  "statementComplete": true
+ },
+ {
+  "number": 38,
+  "topicId": "bio_evolucao",
+  "subject": "Biologia",
+  "chapter": "Evolução Biológica: Construção Histórica",
+  "title": "A pelve da baleia",
+  "concept": "Estrutura vestigial é a que sobrou pequena e perdeu a função antiga.",
+  "steps": [
+   "As baleias descendem de mamíferos de quatro patas. Os ossos da pelve ainda existem nelas, mas pequenos e soltos.",
+   "Não servem mais para andar. É a estrutura vestigial: C.",
+   "Em A, a asa é um braço modificado que funciona muito bem. Em B, o molar mastiga. Em D, os pelos aquecem.",
+   "Os três têm função clara. Vestigial é o que a perdeu.",
+   "Alternativa C."
+  ],
+  "trap": "Marcar A por lembrar da evolução das asas. Elas são exemplo de homologia, e não de vestígio.",
+  "retrieval": [
+   "Dê um exemplo de estrutura vestigial humana.",
+   "Que parentesco a pelve da baleia revela?"
+  ],
+  "transfer": "Exercício autoral: olhos reduzidos em peixes de caverna são o quê?",
+  "criteria": [
+   "Estruturas vestigiais.",
+   "Mostram que os ancestrais enxergavam."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "Membros anteriores das aves, modificados em asas para o voo ativo."
+   },
+   {
+    "id": "b",
+    "text": "Molares adaptados à mastigação de celulose em herbívoros ruminantes."
+   },
+   {
+    "id": "c",
+    "text": "Ossos da pelve reduzidos e sem função locomotora em cetáceos modernos."
+   },
+   {
+    "id": "d",
+    "text": "Pelos corporais em mamíferos terrestres que regulam a temperatura corporal."
+   }
+  ],
+  "pages": [
+   20
+  ],
+  "statement": "Na biologia evolutiva, estruturas vestigiais são interpretadas como evidência de ancestralidade comum, pois indicam a presença, em espécies atuais, de órgãos que foram funcionais em seus ancestrais. Embora não desempenhem mais sua função original, esses órgãos ainda podem ser identificados na morfologia ou embriologia de certos organismos.\n\nAssinale a alternativa CORRETA que apresenta um exemplo de estrutura vestigial em animais.",
+  "statementComplete": true
+ },
+ {
+  "number": 39,
+  "topicId": "fis_leis_newton",
+  "subject": "Física",
+  "chapter": "A Força de Contato",
+  "title": "A criança que flutua",
+  "concept": "O encosto empurra para a frente. O atrito com ele segura para cima.",
+  "steps": [
+   "O carro acelera para a frente. O encosto empurra as costas da criança: a normal N aponta para a frente.",
+   "O peso P aponta para baixo, sempre.",
+   "O que impede a criança de escorregar é o atrito com o encosto. Ele se opõe ao escorregamento, então aponta para cima.",
+   "N para a frente, Fat para cima, P para baixo. Quanto maior a aceleração, maior N, e maior pode ser o atrito. Os outros desenhos põem o peso na horizontal ou para cima, ou trocam N e Fat.",
+   "Alternativa A."
+  ],
+  "trap": "Desenhar a normal para cima por hábito. Ela é perpendicular à superfície de apoio, e aqui o apoio é o encosto.",
+  "retrieval": [
+   "Que aceleração mínima segura a criança se μ = 0,5 e g = 10 m/s²?",
+   "Por que o atrito aponta para cima?"
+  ],
+  "transfer": "Exercício autoral: um ímã de geladeira não cai. Quais forças verticais agem nele?",
+  "criteria": [
+   "Peso para baixo e atrito para cima.",
+   "A força do ímã e a normal são horizontais."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "Normal para a frente, atrito para cima e peso para baixo."
+   },
+   {
+    "id": "b",
+    "text": "Peso para a frente, normal para cima e atrito para baixo."
+   },
+   {
+    "id": "c",
+    "text": "Atrito para a frente, normal para cima e peso para baixo."
+   },
+   {
+    "id": "d",
+    "text": "Normal para a frente, peso para cima e atrito para baixo."
+   }
+  ],
+  "pages": [
+   21,
+   22
+  ],
+  "statement": "Uma reportagem de jun. 2025 (O Tempo) conta que um vídeo de um carro esportivo acelerando forte viralizou nas redes sociais. Nele, uma criança no banco do passageiro, sem cinto de segurança, parece literalmente “flutuar” durante a arrancada.\n\nA reportagem aborda uma situação em que a criança foi submetida a uma intensa aceleração dentro do carro esportivo. Considerando, nesse contexto, P a força peso, N a força normal (de reação do banco) e Fat a força de atrito, assinale a alternativa CORRETA que melhor representa as forças que atuam sobre a criança nesse instante de grande aceleração.\n\n(Na prova, cada alternativa é um desenho da criança sentada, de lado, com as três forças. Aqui os desenhos aparecem na figura e cada alternativa descreve o seu.)",
+  "statementComplete": true
+ },
+ {
+  "number": 40,
+  "topicId": "fis_optica_instrumental",
+  "subject": "Física",
+  "chapter": "Óptica da Visão",
+  "title": "O olho mais comprido",
+  "concept": "Na miopia, a imagem se forma antes da retina. Lente divergente corrige.",
+  "steps": [
+   "Não ver bem de longe, com o olho alongado, é miopia. A lente é divergente. Sobram A e B.",
+   "Agora compare os olhos na tomografia, usando as linhas A e B. O olho 2 é mais comprido: toca as duas linhas.",
+   "Mais comprido, mais míope. Precisa de lente mais forte.",
+   "Então o módulo de d₂ é maior que o de d₁. É B.",
+   "Alternativa B."
+  ],
+  "trap": "Achar que o olho maior precisa de menos correção. Quanto mais longe a retina, maior o erro.",
+  "retrieval": [
+   "Que sinal tem a dioptria da lente divergente?",
+   "Que lente corrige a hipermetropia?"
+  ],
+  "transfer": "Exercício autoral: uma pessoa só vê nítido até 50 cm. Qual é a lente, em dioptrias?",
+  "criteria": [
+   "V = −1/0,50 = −2 di.",
+   "O sinal negativo indica lente divergente."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "divergentes com |d1| > |d2|"
+   },
+   {
+    "id": "b",
+    "text": "divergentes com |d1| < |d2|"
+   },
+   {
+    "id": "c",
+    "text": "convergentes com |d1| < |d2|"
+   },
+   {
+    "id": "d",
+    "text": "convergentes com |d1| > |d2|"
+   }
+  ],
+  "pages": [
+   22,
+   23
+  ],
+  "statement": "Um corte tomográfico mostra os olhos de um paciente. Ele apresenta um distúrbio visual caracterizado pela dificuldade de enxergar, com nitidez, objetos distantes. Essa condição está geralmente associada ao alongamento do bulbo do olho na direção anteroposterior, o que faz com que os raios de luz provenientes de objetos distantes convirjam antes de alcançarem a retina, formando imagens borradas.\n\nNa figura, as linhas pontilhadas A e B mostram que os dois globos oculares não apresentam o mesmo tamanho e que, por isso, os olhos manifestam o mesmo distúrbio visual com intensidades distintas.\n\nO uso de lentes corretivas nesse paciente tem como objetivo garantir a formação da imagem exatamente sobre a retina. A capacidade de uma lente em desviar os raios de luz, seja por convergência ou divergência, é medida em uma unidade chamada dioptria. Quanto maior o módulo da dioptria, maior é o poder refrativo da lente — isto é, maior sua capacidade de corrigir o erro de focalização.\n\nAtribua o distúrbio visual exclusivamente ao alongamento dos bulbos dos dois olhos e considere d1 e d2 como as dioptrias das lentes corretivas utilizadas, respectivamente, nos olhos 1 e 2 desse paciente.\n\nÉ CORRETO afirmar que o paciente deve utilizar lentes:",
+  "statementComplete": true
+ },
+ {
+  "number": 41,
+  "topicId": "fis_calorimetria",
+  "subject": "Física",
+  "chapter": "Dilatação ou Contração Térmica dos Sólidos e Líquidos",
+  "title": "Retas paralelas, barras diferentes",
+  "concept": "A inclinação do gráfico L × T é L₀ · α.",
+  "steps": [
+   "A dilatação é ΔL = L₀ · α · ΔT. A inclinação da reta é ΔL/ΔT = L₀ · α.",
+   "Retas paralelas têm a mesma inclinação: L₀A · αA = L₀B · αB.",
+   "Então αA/αB = L₀B/L₀A.",
+   "Como a barra B começa maior, essa razão passa de 1. A barra curta precisa de um coeficiente maior para crescer o mesmo tanto.",
+   "Alternativa A."
+  ],
+  "trap": "Ver retas paralelas e marcar “igual a 1”. O que é igual é o crescimento, e não o coeficiente.",
+  "retrieval": [
+   "O que seria igual a 1 no gráfico?",
+   "Se L₀B = 2 L₀A, quanto vale a razão?"
+  ],
+  "transfer": "Exercício autoral: barras de 1 m e 3 m têm retas paralelas. Qual é a razão entre os coeficientes, da menor para a maior?",
+  "criteria": [
+   "3.",
+   "É o inverso da razão dos comprimentos."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "α(A)/α(B) é maior que 1"
+   },
+   {
+    "id": "b",
+    "text": "α(A)/α(B) é igual a 1"
+   },
+   {
+    "id": "c",
+    "text": "α(A)/α(B) é menor que 1"
+   },
+   {
+    "id": "d",
+    "text": "α(A)/α(B) é nulo"
+   }
+  ],
+  "pages": [
+   24
+  ],
+  "statement": "Durante uma aula prática de Física, um estudante representou, em um mesmo gráfico de comprimento “L” em função da temperatura “T”, o comportamento de duas barras A e B, constituídas de materiais diferentes, após serem aquecidas a partir de uma mesma temperatura inicial. Nesse gráfico, foi observado que as retas que representam as dilatações das barras são inclinadas e paralelas, como mostrado a seguir.\n\nConsidere:\n• α(A): coeficiente de dilatação da barra A\n• α(B): coeficiente de dilatação da barra B\n\nSendo o comprimento inicial da barra A (L₀A) menor do que o da barra B (L₀B), assinale a alternativa CORRETA que se pode afirmar sobre a razão α(A)/α(B) dos coeficientes de dilatação das barras A e B.",
+  "statementComplete": true
+ },
+ {
+  "number": 42,
+  "topicId": "fis_calorimetria",
+  "subject": "Física",
+  "chapter": "Calor Sensível e Calor Latente",
+  "title": "Quanto custa ferver um litro",
+  "concept": "Calor sensível: Q = m · c · Δθ. E 1 kWh = 3,6 milhões de joules.",
+  "steps": [
+   "1 litro de água tem 1000 g. A temperatura sobe 90 °C.",
+   "Q = 1000 · 1 · 90 = 90 000 cal.",
+   "Em joules: 90 000 · 4 = 360 000 J.",
+   "Em kWh: 360 000 ÷ 3 600 000 = 0,10 kWh.",
+   "Alternativa B."
+  ],
+  "trap": "Calcular a potência (120 · 5 = 600 W) e marcar 0,60 kWh. Isso seria ligado por uma hora inteira. Aqui ele fica 10 minutos.",
+  "retrieval": [
+   "Quanto tempo o ebulidor fica ligado?",
+   "Quantos joules há em 1 kWh?"
+  ],
+  "transfer": "Exercício autoral: e para aquecer 2 litros de 20 °C a 70 °C?",
+  "criteria": [
+   "Q = 2000 · 50 = 100 000 cal = 400 000 J.",
+   "Dá cerca de 0,11 kWh."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "0,05 kWh"
+   },
+   {
+    "id": "b",
+    "text": "0,10 kWh"
+   },
+   {
+    "id": "c",
+    "text": "0,60 kWh"
+   },
+   {
+    "id": "d",
+    "text": "0,90 kWh"
+   }
+  ],
+  "pages": [
+   25
+  ],
+  "statement": "Para preparar uma receita, uma cozinheira resolveu esquentar 1 litro de água que estava na geladeira, a cerca de 10 °C, até atingir a fervura, a 100 °C. Para isso, ela usou um ebulidor elétrico ligado a uma tomada de 120 V. Durante o funcionamento, o aparelho foi percorrido por uma corrente elétrica de 5 A.\n\nConsidere o calor específico da água igual a 1,0 cal/g.C, e suponha que toda a energia elétrica fornecida seja convertida em calor. Dados: d(água) = 1,0 g/cm³; 1 cal = 4,0 J.\n\nAssinale a alternativa CORRETA, em que há, nessas condições, o valor do consumo de energia elétrica do ebulidor.",
+  "statementComplete": true
+ },
+ {
+  "number": 43,
+  "topicId": "qui_modelos_atomicos",
+  "subject": "Química",
+  "chapter": "Evolução dos Modelos Atômicos",
+  "title": "O raio que se curva",
+  "concept": "Thomson viu que os raios catódicos são partículas negativas, menores que o átomo.",
+  "steps": [
+   "No tubo, um raio sai do cátodo. Placas carregadas e ímãs o desviam.",
+   "Se ele desvia para o lado positivo, tem carga negativa. E isso acontece com qualquer gás ou metal.",
+   "Logo, existe uma partícula comum a todos os átomos e menor que eles: o elétron. O átomo não é indivisível. É D.",
+   "A e B falam de reações nucleares, que não ocorrem ali. C descreve a ideia de Dalton, que o experimento derrubou.",
+   "Alternativa D."
+  ],
+  "trap": "Ligar o experimento ao núcleo. O núcleo veio depois, com a folha de ouro de Rutherford.",
+  "retrieval": [
+   "Para qual placa o raio desvia?",
+   "Que modelo Thomson propôs?"
+  ],
+  "transfer": "Exercício autoral: por que trocar o gás do tubo e ver o mesmo raio foi importante?",
+  "criteria": [
+   "Mostrou que o elétron existe em todos os átomos.",
+   "Não era coisa de um só elemento."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "a possibilidade de execução de reações de fusão nuclear no contexto experimental."
+   },
+   {
+    "id": "b",
+    "text": "a possibilidade de os átomos sofrerem as reações e os processos de fissão nuclear espontaneamente."
+   },
+   {
+    "id": "c",
+    "text": "o contexto de indivisibilidade do átomo em núcleos densos e maciços com somente um tipo de partícula."
+   },
+   {
+    "id": "d",
+    "text": "a existência de partículas menores que o átomo, contradizendo a sua indivisibilidade até então postulada."
+   }
+  ],
+  "pages": [
+   26
+  ],
+  "statement": "A representação abaixo contextualiza um dos experimentos já desenvolvidos na área de teorias atômicas e a natureza elétrica da matéria.\n\n[Figura: tubo de raios catódicos, com cátodo (−), ânodo (+), alta voltagem, ímãs e placas carregadas ligadas a uma bateria. O raio se desvia ao passar entre as placas.]\n\nA partir do entendimento de tal experimento, estruturado em um Tubo de Raios Catódicos, é CORRETO afirmar que o experimento demonstrou:",
+  "statementComplete": true
+ },
+ {
+  "number": 44,
+  "topicId": "qui_organica_fundamentos",
+  "subject": "Química",
+  "chapter": "Isomeria",
+  "title": "Dois carbonos quirais, quatro formas",
+  "concept": "Com n carbonos quirais diferentes, há até 2ⁿ estereoisômeros ativos.",
+  "steps": [
+   "O composto C é um anel de seis carbonos com cetona, metila e isopropila. Os carbonos da metila e da isopropila são quirais.",
+   "São dois centros diferentes: 2² = 4 estereoisômeros, todos opticamente ativos. Eles formam dois pares de enantiômeros. É A.",
+   "B erra: há hidrogênio no carbono vizinho à carbonila. A base o retira e o ânion fica estável por ressonância.",
+   "C erra: A é um fenol, que perde H⁺ em meio básico. D erra: em D, a hidroxila fica ao lado da carbonila e faz ligação de hidrogênio dentro da própria molécula.",
+   "Alternativa A."
+  ],
+  "trap": "Achar que só existe enantiômero aos pares e que quatro é demais. São dois pares: quatro formas.",
+  "retrieval": [
+   "Por que o carbono da carbonila não é quiral?",
+   "Que função tem o composto A?"
+  ],
+  "transfer": "Exercício autoral: quantos estereoisômeros ativos tem uma molécula com três carbonos quirais diferentes?",
+  "criteria": [
+   "2³ = 8.",
+   "São quatro pares de enantiômeros."
+  ],
+  "difficulty": "hard",
+  "options": [
+   {
+    "id": "a",
+    "text": "o composto C possui quatro estereoisômeros oticamente ativos ou enantiômeros."
+   },
+   {
+    "id": "b",
+    "text": "o composto B é incapaz de gerar base conjugada estável em meio básico após ionização."
+   },
+   {
+    "id": "c",
+    "text": "o composto A não possui hidrogênio ácido passível de ionização em meio básico forte (pH = 14)."
+   },
+   {
+    "id": "d",
+    "text": "o composto D não apresenta interação intramolecular de nenhuma espécie em sua forma não ionizada."
+   }
+  ],
+  "pages": [
+   27
+  ],
+  "statement": "A figura abaixo especifica a representação de quatro compostos estruturados e identificados como A, B, C e D.\n\n[Figura: A é um anel benzênico com OH, metila e isopropila; B é um anel benzênico ligado a CH=CH–CO–CH₃; C é uma ciclo-hexanona com metila e isopropila; D é um anel benzênico com OH ao lado de CO–CH₃, metila e OCH₃.]\n\nDisponível em: http://dx.doi.org/10.21577/0104-8899.20160432. Acesso em: 22 ago. 2025. Adaptado.\n\nCom relação às estruturas dos compostos relacionados, é CORRETO afirmar que:",
+  "statementComplete": true
+ },
+ {
+  "number": 45,
+  "topicId": "qui_estequiometria",
+  "subject": "Química",
+  "chapter": "Transformações Físicas e Químicas e Balanceamento de Equações",
+  "title": "O zinco e o nitrato",
+  "concept": "No balanço por oxirredução, elétrons perdidos = elétrons ganhos.",
+  "steps": [
+   "Zn vai de 0 a +2: perde 2 elétrons. N vai de +5 (nitrato) a −3 (amônia): ganha 8.",
+   "Para igualar: 4 Zn para 1 NaNO₃.",
+   "Saem 4 Na₂ZnO₂, com 8 Na. Um vem do nitrato, então são 7 NaOH. Sobram H para 1 NH₃ e 2 H₂O.",
+   "4 Zn + 1 NaNO₃ + 7 NaOH → 4 Na₂ZnO₂ + 1 NH₃ + 2 H₂O. Confira o O: 3 + 7 = 8 + 2. Soma: 4 + 1 + 7 + 4 + 1 + 2 = 19.",
+   "Alternativa B."
+  ],
+  "trap": "Esquecer os coeficientes 1 na soma. Eles não aparecem escritos, mas contam.",
+  "retrieval": [
+   "Qual é o agente oxidante?",
+   "Confira os hidrogênios dos dois lados."
+  ],
+  "transfer": "Exercício autoral: some os coeficientes de Al + O₂ → Al₂O₃, balanceada.",
+  "criteria": [
+   "4 Al + 3 O₂ → 2 Al₂O₃.",
+   "Soma: 9."
+  ],
+  "difficulty": "hard",
+  "options": [
+   {
+    "id": "a",
+    "text": "18."
+   },
+   {
+    "id": "b",
+    "text": "19."
+   },
+   {
+    "id": "c",
+    "text": "20."
+   },
+   {
+    "id": "d",
+    "text": "21."
+   }
+  ],
+  "pages": [
+   27
+  ],
+  "statement": "A Lei de Conservação da Massa, enunciada por Antoine Lavoisier (1790), estabelece que, nas reações químicas, a massa não é criada nem destruída. Em outras palavras, em um sistema fechado, a soma das massas dos reagentes é igual à soma das massas dos produtos. Considere a equação NÃO BALANCEADA representada abaixo:\n\nZn + NaNO₃ + NaOH → Na₂ZnO₂ + NH₃ + H₂O\n\nAssinale a alternativa CORRETA em que o SOMATÓRIO DOS COEFICIENTES MÍNIMOS E INTEIROS para a equação balanceada será igual a:",
+  "statementComplete": true
+ },
+ {
+  "number": 46,
+  "topicId": "qui_polaridade_geometria",
+  "subject": "Química",
+  "chapter": "Polaridade das Ligações e das Moléculas",
+  "title": "Um cloro que desequilibra",
+  "concept": "Molécula simétrica com ligantes iguais é apolar. Um ligante diferente quebra o equilíbrio.",
+  "steps": [
+   "SH₅Cl teria seis ligantes em volta do enxofre: bipirâmide de base quadrada, ou seja, octaedro.",
+   "Com seis iguais, tudo se cancela. Mas um deles é cloro, e em frente a ele há um hidrogênio. Não cancela: é polar. É C.",
+   "A erra: em PH₃F₂, só é apolar o isômero com os dois flúor em pontas opostas. Os outros são polares.",
+   "B erra: quatro átomos é o caso de NH₃ (pirâmide) e BF₃ (plana). D erra: os elétrons da camada de valência seguem regras, não ficam ao acaso.",
+   "Alternativa C."
+  ],
+  "trap": "Ler “quatro átomos” como “quatro ligantes”. Tetraédrica pede um centro e quatro ligantes: cinco átomos.",
+  "retrieval": [
+   "Por que SF₆ é apolar?",
+   "Que geometria tem NH₃?"
+  ],
+  "transfer": "Exercício autoral: CCl₄ e CHCl₃: qual é polar?",
+  "criteria": [
+   "CHCl₃.",
+   "O hidrogênio quebra a simetria."
+  ],
+  "difficulty": "hard",
+  "options": [
+   {
+    "id": "a",
+    "text": "uma molécula constituída por um átomo de fósforo, três átomos de hidrogênio e dois átomos de flúor apresenta dois isômeros apolares."
+   },
+   {
+    "id": "b",
+    "text": "a geometria molecular de uma molécula constituída por ligações covalentes entre quatro átomos será tetraédrica, independentemente do elemento do átomo central."
+   },
+   {
+    "id": "c",
+    "text": "uma molécula constituída por um átomo de enxofre, cinco átomos de hidrogênio e um átomo de cloro, de geometria bipiramidal tetragonal, será uma molécula polar."
+   },
+   {
+    "id": "d",
+    "text": "os elétrons a serem compartilhados em ligações covalentes poderão estar dispostos aleatoriamente na configuração eletrônica de um possível átomo do elemento central na molécula em questão."
+   }
+  ],
+  "pages": [
+   28
+  ],
+  "statement": "A representação a seguir elucida alguns parâmetros estruturais de possíveis ligações covalentes na constituição de algumas moléculas, como as moléculas de hidrogênio e água.\n\n[Figura: dois átomos de hidrogênio com os orbitais sobrepostos, formando H₂ com 2 elétrons no meio; e a molécula de água, com o átomo de oxigênio ligado a dois átomos de hidrogênio.]\n\nCom base nesses parâmetros e também no conhecimento de polaridade e geometria molecular, é CORRETO afirmar que:",
+  "statementComplete": true
+ },
+ {
+  "number": 47,
+  "topicId": "qui_organica_fundamentos",
+  "subject": "Química",
+  "chapter": "Reconhecimento de Funções Orgânicas e Algumas de suas Propriedades",
+  "title": "A cauda de cinco carbonos",
+  "concept": "Carbono tetraédrico é o que faz só ligações simples.",
+  "steps": [
+   "THC e CBD têm, presa ao anel com OH, uma cadeia aberta em zigue-zague.",
+   "Conte as pontas e as dobras: cinco carbonos, todos com ligação simples. É a pentila. B está certa.",
+   "A erra: o THC tem só quatro ligações π (três do anel e uma do outro anel). Os demais têm cinco.",
+   "C erra: nos fitocanabinoides o OH está no anel aromático. É fenol, e não álcool. D erra: todos têm OH, então fazem ligação de hidrogênio.",
+   "Alternativa B."
+  ],
+  "trap": "Chamar todo OH de álcool. Preso ao anel benzênico, é fenol.",
+  "retrieval": [
+   "Quantas ligações π há num anel benzênico?",
+   "Que função tem o grupo C(=O)NH da anandamida?"
+  ],
+  "transfer": "Exercício autoral: o etanol e o fenol têm OH. Qual é o mais ácido?",
+  "criteria": [
+   "O fenol.",
+   "O ânion dele se estabiliza no anel."
+  ],
+  "difficulty": "hard",
+  "options": [
+   {
+    "id": "a",
+    "text": "Os quatro compostos orgânicos representados têm, individualmente, cinco pares de orbitais moleculares do tipo π (pi)."
+   },
+   {
+    "id": "b",
+    "text": "Os fitocanabinoides apresentam substituinte alifático contendo cinco carbonos tetraédricos ligados à cadeia fenólica."
+   },
+   {
+    "id": "c",
+    "text": "Uma similaridade notória entre os fito e os endocanabinoides é a presença do grupo funcional álcool em todas as estruturas."
+   },
+   {
+    "id": "d",
+    "text": "Não há a possibilidade de interações intermoleculares do tipo ligação de hidrogênio entre os canabinoides da mesma origem."
+   }
+  ],
+  "pages": [
+   29
+  ],
+  "statement": "No Brasil, ainda há controvérsias quanto ao uso de substâncias encontradas na planta Cannabis Sativa, da qual seu derivado mais popular é a maconha. Fisiologicamente, muitos mamíferos, entre eles o homem, apresentam o denominado Sistema Endocanabinoide, formado por receptores celulares e seus neurotransmissores naturais, chamados de neurotransmissores endocanabinoides, mais precisamente a anandamida e o 2-araquidonilglicerol (2-AG). Essas substâncias se ligam aos receptores localizados nas superfícies celulares, os receptores CB1 e CB2. Dessa interação, resultam fenômenos que regulam a fome, o humor, o sono, a memória e o aprendizado. Ao fazer uso de derivados da Cannabis, o usuário tem esses receptores celulares propícios à ligação de canabinoides vindos da planta, daí denominados fitocanabinoides, dos quais os mais expressivos são o d9-tetraidrocanabinol (Δ⁹THC) e o canabidiol (CBD). Esses fitocanabinoides ligados aos receptores celulares levam a eventos fisiológicos desequilibrados, como a fome excessiva, a redução da cognição e memória, a hilaridade, entre outros. Apesar de tanto os endocanabinoides quanto os fitocanabinoides se ligarem aos receptores celulares, a ciência ainda não sabe explicar a alta afinidade das interações por parte dos fitocanabinoides, uma vez que, quimicamente, são compostos orgânicos muito diferentes dos endocanabinoides, como se pode perceber nas suas fórmulas estruturais a seguir.\n\n[Figura: fórmulas estruturais. Fitocanabinoides: Δ⁹THC e CBD. Endocanabinoides: anandamida e 2-AG.]\n\nSobre os compostos orgânicos apresentados e suas propriedades químicas, assinale a alternativa CORRETA.",
+  "statementComplete": true
+ },
+ {
+  "number": 48,
+  "topicId": "qui_estequiometria",
+  "subject": "Química",
+  "chapter": "Cálculos Estequiométricos",
+  "title": "O pouco que vira serotonina",
+  "concept": "Um mol de triptofano dá um mol de serotonina. Depois aplique a porcentagem.",
+  "steps": [
+   "Massas molares: triptofano C₁₁H₁₂N₂O₂ = 204 g/mol. Serotonina C₁₀H₁₂N₂O = 176 g/mol.",
+   "2,04 g ÷ 204 = 0,010 mol de triptofano.",
+   "Se tudo virasse serotonina: 0,010 · 176 = 1,76 g = 1760 mg.",
+   "Mas só de 1% a 3% segue esse caminho: de 17,6 mg a 52,8 mg. A única opção dentro da faixa é 52,8 mg, com 3%.",
+   "Alternativa A."
+  ],
+  "trap": "Procurar um valor com 2% (35,2 mg) e travar. O enunciado dá uma faixa, e só uma alternativa cabe nela.",
+  "retrieval": [
+   "Que átomos saem da molécula na descarboxilase?",
+   "Que massa sai com 1%?"
+  ],
+  "transfer": "Exercício autoral: e com 4,08 g de triptofano, qual seria o máximo?",
+  "criteria": [
+   "0,020 mol · 176 · 3% = 105,6 mg.",
+   "Dobrou a massa, dobrou o resultado."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "52,8 mg."
+   },
+   {
+    "id": "b",
+    "text": "67,6 mg."
+   },
+   {
+    "id": "c",
+    "text": "85,2 mg."
+   },
+   {
+    "id": "d",
+    "text": "70,4 mg."
+   }
+  ],
+  "pages": [
+   30
+  ],
+  "statement": "Os neurotransmissores são moléculas essenciais para a comunicação entre os neurônios no sistema nervoso, permitindo a transmissão dos impulsos nervosos que regulam funções vitais, como aprendizado, controle das emoções, movimentos e processos cognitivos. Dos mais de 40 tipos de neurotransmissores encontrados nos humanos, destaca-se a serotonina, cuja importância está relacionada diretamente à modulação de sentimentos, como alegria e bem-estar, sendo conhecida popularmente como o “neurotransmissor da felicidade”.\n\nO esquema a seguir mostra a biossíntese de serotonina (C₁₀H₁₂N₂O) a partir do aminoácido triptofano (C₁₁H₁₂N₂O₂), que não é produzido pelo corpo humano e deve ser incorporado pela dieta, com queijo, ovos, carnes de frango e de peixes, castanhas e chocolate amargo. Contudo, cerca de 1 a 3% do aminoácido ingerido é metabolizado pelo neurotransmissor.\n\nTriptofano —(triptofano hidroxilase)→ 5-HTP —(descarboxilase)→ Serotonina\n\nConsiderando o exposto anteriormente e essa como a única via de síntese da serotonina, assinale a alternativa CORRETA que apresenta a massa de serotonina obtida organicamente a partir da ingestão de uma dieta contendo 2,04 g de triptofano.",
+  "statementComplete": true
+ },
+ {
+  "number": 49,
+  "topicId": "qui_eletroquimica",
+  "subject": "Química",
+  "chapter": "Aspectos Quantitativos da Eletroquímica e Metalurgia",
+  "title": "O ácido que sobra na cuba",
+  "concept": "Na eletrólise, os elétrons que chegam ao cátodo são os mesmos que saem do ânodo.",
+  "steps": [
+   "Cátodo: Fe³⁺ + 3 e⁻ → Fe. Ânodo: 2 OH⁻ → H₂O + ½ O₂ + 2 e⁻.",
+   "Dois mols de Fe(NO₃)₃ têm 2 Fe³⁺: pedem 6 elétrons. No ânodo somem 6 OH⁻ da água.",
+   "Ficam 6 H⁺ com os 6 NO₃⁻: são 6 mols de ácido nítrico. Para neutralizar, 6 mols de NaOH. É D.",
+   "A: 0,04 + 0,40 = 0,44 V, e não 0,88. B: 3 mols de água dão 6 elétrons, que formam 2 mols de ferro. C: 1 mol de sal dá 0,75 mol de O₂, ou 16,8 L.",
+   "Alternativa D."
+  ],
+  "trap": "Achar que o nitrato reage no ânodo. Ele já está no máximo de oxidação. Quem se oxida é a água.",
+  "retrieval": [
+   "Por que o pH cai durante a eletrólise?",
+   "Quantos mols de O₂ saem de 4 mols de elétrons?"
+  ],
+  "transfer": "Exercício autoral: na eletrólise de 1 mol de CuSO₄ em água, quantos mols de NaOH neutralizam o ácido formado?",
+  "criteria": [
+   "2 mols.",
+   "Forma-se 1 mol de H₂SO₄, que tem 2 H⁺."
+  ],
+  "difficulty": "hard",
+  "options": [
+   {
+    "id": "a",
+    "text": "As decomposições químicas envolvidas demandam a diferença de potencial total igual a 0,88 V."
+   },
+   {
+    "id": "b",
+    "text": "Da decomposição de três mols de água, se obtêm três mols de ferro sólido adsorvido à superfície do cátodo."
+   },
+   {
+    "id": "c",
+    "text": "Em condições normais de temperatura e pressão, são obtidos 33,6 L de gás oxigênio a partir da decomposição de um mol de nitrato férrico."
+   },
+   {
+    "id": "d",
+    "text": "São necessários 6 mols de hidróxido de sódio para a neutralização total do produto obtido da decomposição eletroquímica de 2 mols de nitrato férrico."
+   }
+  ],
+  "pages": [
+   31
+  ],
+  "statement": "A eletrólise é uma técnica eletroquímica fundamental para a indústria moderna, essencial para a produção e a purificação de diversos materiais e compostos químicos. Por meio da eletrólise, é possível realizar reações químicas não espontâneas ao converter energia elétrica em energia química. Isso permite a obtenção de metais valiosos, bem como a produção de gases importantes que são amplamente usados na indústria química, energética e farmacêutica.\n\nConsidere que, em uma solução saturada de nitrato férrico, foram colocados dois eletrodos inertes fornecendo energia elétrica suficiente para a decomposição de substâncias químicas. A seguir, são informadas as semirreações de algumas espécies químicas e seus potenciais de redução a 298 K.\n\nFe²⁺(aq) + 2 e⁻ → Fe(s)   −0,44 V\nFe³⁺(aq) + 3 e⁻ → Fe(s)   −0,04 V\n2 H⁺(aq) + 2 e⁻ → H₂(g)   0,00 V\nNO₃⁻(aq) + H⁺(aq) + e⁻ → NO₂(g) + H₂O(l)   −0,80 V\n2 OH⁻(aq) → H₂O(l) + ½ O₂(g) + 2 e⁻   −0,40 V\n\nAssinale a alternativa CORRETA sobre esse processo, seus produtos e as características físico-químicas envolvidas.",
+  "statementComplete": true
+ },
+ {
+  "number": 50,
+  "topicId": "qui_equilibrio",
+  "subject": "Química",
+  "chapter": "Equilíbrios Iônicos II",
+  "title": "Quando o pH é o pKa",
+  "concept": "Na solução-tampão: pH = pKa + log([base]/[ácido]).",
+  "steps": [
+   "Se ácido e base conjugada têm a mesma concentração, a divisão dá 1.",
+   "O log de 1 é zero. Sobra pH = pKa. É C.",
+   "A erra: NaOH é base. O pH sobe um pouco, e não desce. D erra: o H⁺ do HCl se junta ao cianeto e forma HCN. O cianeto diminui.",
+   "B erra: o par precisa ser conjugado. A base do HF é F⁻, e não CN⁻.",
+   "Alternativa C."
+  ],
+  "trap": "Achar que tampão não muda nada de pH. Ele muda pouco, e no sentido esperado.",
+  "retrieval": [
+   "Qual é a base conjugada do HCN?",
+   "Com dez vezes mais base que ácido, quanto vale o pH?"
+  ],
+  "transfer": "Exercício autoral: um tampão tem pKa 4,8 e concentrações iguais. Qual é o pH?",
+  "criteria": [
+   "4,8.",
+   "O log de 1 é zero."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "A adição de pequenas quantidades de solução de NaOH à solução-tampão irá diminuir o pH do meio tamponado."
+   },
+   {
+    "id": "b",
+    "text": "Pode-se substituir o sistema-tampão HCN/NaCN por HF/NaCN uma vez que o HF também é ácido fraco e monoprótico."
+   },
+   {
+    "id": "c",
+    "text": "Quando as concentrações molares do ácido fraco e de sua base conjugada são iguais, o pH da solução-tampão é igual ao pKa do ácido em questão."
+   },
+   {
+    "id": "d",
+    "text": "A adição de pequenas quantidades de solução de HCl à solução-tampão irá aumentar a concentração do ânion cianeto no equilíbrio HCN/NaCN."
+   }
+  ],
+  "pages": [
+   32
+  ],
+  "statement": "Soluções-tampão são muito aplicáveis no âmbito industrial para a conservação e estabilidade de produtos manufaturados, como alimentos e fármacos. Tais propriedades asseguram minimizar o gradiente do pH do meio submetido às possíveis intervenções de ácido ou bases fortes. Para se obter uma solução-tampão ácida, deve-se misturar uma solução de um ácido fraco com outra de sua respectiva base conjugada. Um exemplo prático de solução-tampão ácida é a mistura do ácido cianídrico com cianeto de sódio (HCN/NaCN) que, quando dissolvidos em água, têm a seguinte representação:\n\nHCN(l) + H₂O(l) ⇌ H₃O⁺(aq) + CN⁻(aq)\nNaCN(s) → Na⁺(aq) + CN⁻(aq)\n\nDe acordo com a teoria envolvida na química das soluções-tampão, assinale a alternativa CORRETA.",
+  "statementComplete": true
+ },
+ {
+  "number": 51,
+  "topicId": "mat_aritmetica_proporcionalidade",
+  "subject": "Matemática",
+  "chapter": "Porcentagem",
+  "title": "Leitos em porcentagem",
+  "concept": "Porcentagem = parte ÷ total do mesmo hospital.",
+  "steps": [
+   "A: Hospital C, pediatria: 10 ÷ 120 = 8,3%. Não passa de 9%.",
+   "B: Hospital A, clínica médica: 25 ÷ 80 = 31,25%. Passa de 31%. Certa.",
+   "C: Hospital B, cirurgia: 25 ÷ 100 = 25%. Não é menos de 24%.",
+   "D: Hospital D, ginecologia: 25 ÷ 200 = 12,5%. Não é menos de 12%.",
+   "Alternativa B."
+  ],
+  "trap": "Dividir pelo total geral de 500 leitos. Cada frase fala de um hospital só.",
+  "retrieval": [
+   "Qual hospital tem a maior parte de leitos em cirurgia?",
+   "Quanto é 31% de 80?"
+  ],
+  "transfer": "Exercício autoral: que porcentagem dos 500 leitos fica no Hospital D?",
+  "criteria": [
+   "200 ÷ 500 = 40%.",
+   "Aqui o total é o geral."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "O Hospital C oferece mais de 9% dos seus leitos para Pediatria."
+   },
+   {
+    "id": "b",
+    "text": "O Hospital A oferece mais de 31% dos seus leitos para Clínica Médica."
+   },
+   {
+    "id": "c",
+    "text": "O Hospital B oferece menos de 24% dos seus leitos para Cirurgia Geral."
+   },
+   {
+    "id": "d",
+    "text": "O Hospital D oferece menos de 12% dos seus leitos para Ginecologia e Obstetrícia."
+   }
+  ],
+  "pages": [
+   33
+  ],
+  "statement": "A tabela a seguir representa a quantidade de leitos por especialidade médica em quatro hospitais hipotéticos:\n\nNº de leitos: Clínica Médica | Cirurgia Geral | Ginecologia e Obstetrícia | Pediatria | UTIs | Outras | Total\nHospital A: 25 | 15 | 5 | 5 | 5 | 25 | 80\nHospital B: 35 | 25 | 5 | 5 | 5 | 25 | 100\nHospital C: 40 | 20 | 10 | 10 | 10 | 30 | 120\nHospital D: 50 | 35 | 25 | 25 | 25 | 40 | 200\nTOTAL: 150 | 95 | 45 | 45 | 45 | 120 | 500\n\nDe acordo com a interpretação dos dados dessa tabela, assinale a alternativa CORRETA.",
+  "statementComplete": true
+ },
+ {
+  "number": 52,
+  "topicId": "mat_dados_probabilidade",
+  "subject": "Matemática",
+  "chapter": "Operações com Probabilidades",
+  "title": "Dois nomes, sem devolver",
+  "concept": "Sem reposição, o segundo sorteio tem um nome a menos.",
+  "steps": [
+   "Com menos de 50 anos: 4 + 15 = 19 de 25.",
+   "1º sorteio: 19/25.",
+   "2º sorteio: saiu um desses, sobram 18 de 24. Ou seja, 3/4.",
+   "19/25 · 3/4 = 57/100 = 57%.",
+   "Alternativa C."
+  ],
+  "trap": "Fazer 19/25 · 19/25 = 57,76%. É a conta com reposição, e a alternativa D está ali para isso.",
+  "retrieval": [
+   "Por que o segundo denominador é 24?",
+   "Qual é a chance de os dois terem 50 anos ou mais?"
+  ],
+  "transfer": "Exercício autoral: numa caixa há 3 bolas azuis e 2 verdes. Tiro duas sem devolver. Qual é a chance de as duas serem azuis?",
+  "criteria": [
+   "3/5 · 2/4 = 3/10.",
+   "Dá 30%."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "51,84%."
+   },
+   {
+    "id": "b",
+    "text": "54,72%."
+   },
+   {
+    "id": "c",
+    "text": "57,00%."
+   },
+   {
+    "id": "d",
+    "text": "57,76%."
+   }
+  ],
+  "pages": [
+   33
+  ],
+  "statement": "Em uma clínica, as idades de vinte e cinco médicos colaboradores estão distribuídas da seguinte forma:\n• quatro médicos têm idade igual ou inferior a 30 anos;\n• quinze médicos têm idades variadas entre 30 e 50 anos; e\n• seis médicos possuem idade igual ou superior a 50 anos.\n\nA instituição decidiu sortear dois pacotes de viagem all inclusive, de uma semana, para dois desses médicos, quando forem tirar suas férias (um pacote para cada um). O sorteio irá contar com todos os vinte e cinco nomes e será feito sem reposição – ou seja, o nome do profissional que ganhar o primeiro pacote será retirado do sorteio do segundo pacote, garantindo, assim, nomes distintos. Nessas condições, a probabilidade de ambos os sorteados terem menos de cinquenta anos é:",
+  "statementComplete": true
+ },
+ {
+  "number": 53,
+  "topicId": "mat_geometria_plana",
+  "subject": "Matemática",
+  "chapter": "Áreas de Polígonos",
+  "title": "O dobro, por pouco",
+  "concept": "Área do trapézio = (base maior + base menor) · altura ÷ 2.",
+  "steps": [
+   "Original: sobra de cada lado (40 − 16)/2 = 12. Altura: √(20² − 12²) = 16. Área: 56 · 16 ÷ 2 = 448 cm².",
+   "Novo: bases 20 e 50, lados 30. Sobra de cada lado: 15. Altura: √(900 − 225) = 15√3 ≈ 26.",
+   "Área nova: 70 · 26 ÷ 2 = 910 cm².",
+   "O dobro do original é 896. A nova passou 14 cm², menos que 15.",
+   "Alternativa A."
+  ],
+  "trap": "Multiplicar a área por 1,25 · 1,5 = 1,875. A altura não cresce 50% só porque o lado cresceu.",
+  "retrieval": [
+   "Quanto cresceu a altura, de 16 para 26?",
+   "Por que os trapézios não são semelhantes?"
+  ],
+  "transfer": "Exercício autoral: trapézio isósceles com bases 10 e 22 e lados 10. Qual é a área?",
+  "criteria": [
+   "Altura: √(100 − 36) = 8.",
+   "Área: 32 · 8 ÷ 2 = 128."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "a nova área superou o dobro da área original, por uma diferença inferior a 15 cm²."
+   },
+   {
+    "id": "b",
+    "text": "a nova área superou o dobro da área original, por uma diferença superior a 15 cm²."
+   },
+   {
+    "id": "c",
+    "text": "a nova área não conseguiu atingir o dobro da área original, por uma diferença inferior a 15 cm²."
+   },
+   {
+    "id": "d",
+    "text": "a nova área não conseguiu atingir o dobro da área original, por uma diferença superior a 15 cm²."
+   }
+  ],
+  "pages": [
+   34,
+   35
+  ],
+  "statement": "Um grupo de cientistas desenvolveu um protótipo de aparelho portátil de raios-X. A área útil coberta pelo protótipo consiste em um trapézio isósceles ABCD de medidas AB = 16 cm (base menor), CD = 40 cm (base maior) e BC = DA = 20 cm (outros dois lados), conforme mostra a figura (1).\n\nUma indústria analisou o aparelho e decidiu produzi-lo, com a única condição de que a área útil passe a ser pelo menos o dobro da área coberta pelo protótipo. Com esse propósito, os cientistas remodelaram o formato da área coberta para um novo trapézio isósceles A’B’C’D’, mostrado na figura (2). Em relação ao trapézio original:\n• As dimensões horizontais AB e CD tiveram suas medidas aumentadas em 25% para A’B’ e C’D’, respectivamente.\n• As dimensões oblíquas BC e DA tiveram suas medidas aumentadas em 50% para B’C’ e D’A’, respectivamente.\n\nNote-se que o trapézio original ABCD não é semelhante ao novo trapézio A’B’C’D’. Considere: 15√3 ≈ 26.\n\nCom isso, é CORRETO afirmar que:",
+  "statementComplete": true
+ },
+ {
+  "number": 54,
+  "topicId": "mat_trigonometria",
+  "subject": "Matemática",
+  "chapter": "Relações Trigonométricas em Polígonos",
+  "title": "O ângulo no crânio",
+  "concept": "Lei dos cossenos: a² = b² + c² − 2 · b · c · cos α.",
+  "steps": [
+   "O ângulo α fica entre os lados de 10 cm e 7,5 cm. O lado oposto mede 5 cm.",
+   "5² = 10² + 7,5² − 2 · 10 · 7,5 · cos α.",
+   "25 = 100 + 56,25 − 150 · cos α. Então cos α = 131,25 ÷ 150 = 0,875.",
+   "Na tabela, 0,875 corresponde a 29°.",
+   "Alternativa C."
+  ],
+  "trap": "Pôr o lado errado como oposto. O de 5 cm é o único que não toca o ângulo.",
+  "retrieval": [
+   "Quais lados formam o ângulo α?",
+   "O triângulo é retângulo? Confira."
+  ],
+  "transfer": "Exercício autoral: um triângulo tem lados 7, 5 e 8. Qual é o cosseno do ângulo oposto ao lado 7?",
+  "criteria": [
+   "49 = 25 + 64 − 80 · cos.",
+   "cos = 40/80 = 0,5, ou seja, 60°."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "25°"
+   },
+   {
+    "id": "b",
+    "text": "27°"
+   },
+   {
+    "id": "c",
+    "text": "29°"
+   },
+   {
+    "id": "d",
+    "text": "31°"
+   }
+  ],
+  "pages": [
+   35
+  ],
+  "statement": "A imagem a seguir representa um corte sagital do crânio humano, no qual aparecem algumas linhas e ângulos. A figura (1) é um excerto da imagem, apresentando um triângulo com suas medidas (lados de 5 cm, 7,5 cm e 10 cm) e um ângulo interno (alfa), entre os lados de 7,5 cm e 10 cm, em destaque. A tabela (2) é para uso na resolução dessa questão, com alguns ângulos (em graus) e os valores aproximados dos respectivos cossenos.\n\n25°: 0,906 | 26°: 0,899 | 27°: 0,891 | 28°: 0,883 | 29°: 0,875 | 30°: 0,866 | 31°: 0,857\n\n(PIERI, L. V. et al. Rev. Dent. Press Ortodon. Ortop. Facial, v. 12, n. 1, fev. 2007. Adaptado.)\n\nAssinale a alternativa CORRETA que representa a medida do ângulo (alfa) destacado na figura (1), em graus.",
+  "statementComplete": true
+ },
+ {
+  "number": 55,
+  "topicId": "mat_equacoes",
+  "subject": "Matemática",
+  "chapter": "Modelagem Algébrica de Problemas I",
+  "title": "A corrida das impressoras",
+  "concept": "Velocidade constante: a razão entre o que duas máquinas fazem é sempre a mesma.",
+  "steps": [
+   "Cada uma deve imprimir n. Quando A termina, B fez n − 12 e C fez n − 25.",
+   "Quando B termina, fez n, e C fez n − 16.",
+   "A razão entre B e C é constante: (n − 12)/(n − 25) = n/(n − 16).",
+   "Cruzando: n² − 28n + 192 = n² − 25n. Então 3n = 192 e n = 64. Total: X = 3 · 64 = 192, maior que 180.",
+   "Alternativa B."
+  ],
+  "trap": "Achar 64 e comparar com as alternativas. X é o total das três máquinas.",
+  "retrieval": [
+   "Confira: 52/39 é igual a 64/48?",
+   "Por que a razão entre B e C não muda?"
+  ],
+  "transfer": "Exercício autoral: numa corrida de 100 m, A chega 10 m à frente de B. Quando B chega, C está a 10 m. A quantos metros C estava quando A chegou?",
+  "criteria": [
+   "C corre 90% do que B corre: 0,9 · 90 = 81 m.",
+   "Faltavam 19 m."
+  ],
+  "difficulty": "hard",
+  "options": [
+   {
+    "id": "a",
+    "text": "X < 140"
+   },
+   {
+    "id": "b",
+    "text": "X > 180"
+   },
+   {
+    "id": "c",
+    "text": "140 < X < 160"
+   },
+   {
+    "id": "d",
+    "text": "160 < X < 180"
+   }
+  ],
+  "pages": [
+   36
+  ],
+  "statement": "Em um laboratório, existem três impressoras – A, B e C – destinadas a imprimir resultados de exames. Todas as três foram ligadas, simultaneamente, com o objetivo de que cada uma delas realizasse a mesma quantidade de impressões. Considere que:\n• Cada máquina operou com velocidade constante.\n• Quando a máquina A terminou a sua tarefa, ainda faltavam, respectivamente, 12 e 25 impressões para que as máquinas B e C completassem suas partes.\n• Quando a máquina B terminou a sua tarefa, ainda faltavam 16 impressões para a máquina C completar a sua parte.\n\nNessas condições, se X é o total de impressões das três máquinas, assinale a alternativa CORRETA.",
+  "statementComplete": true
+ },
+ {
+  "number": 56,
+  "topicId": "mat_combinatoria",
+  "subject": "Matemática",
+  "chapter": "O Problema do Grupo",
+  "title": "Oito cartas na mão",
+  "concept": "Na mão de cartas, a ordem não importa: é combinação.",
+  "steps": [
+   "São 32 cartas, e o jogador recebe 8.",
+   "Receber as mesmas 8 em outra ordem dá a mesma mão. Então é C(32, 8).",
+   "C(32, 8) = 32 · 31 · 30 · 29 · 28 · 27 · 26 · 25 ÷ 8!.",
+   "O resultado é 10 518 300. A informação sobre trunfos não entra na conta. C(14, 8) = 3003 é a alternativa A, para quem contou só os trunfos.",
+   "Alternativa C."
+  ],
+  "trap": "Usar o 14 dos trunfos e marcar 3003. O comando pergunta de quantas formas ele recebe as cartas, quaisquer que sejam.",
+  "retrieval": [
+   "O que 8! = 40 320 representa?",
+   "Por que dividir por 8!?"
+  ],
+  "transfer": "Exercício autoral: de um grupo de 10 pessoas, quantos trios dá para formar?",
+  "criteria": [
+   "C(10, 3) = 120.",
+   "A ordem dentro do trio não importa."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "3003."
+   },
+   {
+    "id": "b",
+    "text": "40320."
+   },
+   {
+    "id": "c",
+    "text": "10518300."
+   },
+   {
+    "id": "d",
+    "text": "25945920."
+   }
+  ],
+  "pages": [
+   36
+  ],
+  "statement": "Rufspiel é um tradicional jogo de cartas de origem alemã, disputado por 4 participantes. Nele, utiliza-se um baralho reduzido, conhecido como baralho alemão curto, composto por 32 cartas. Em comparação com o baralho comum usado no Brasil, esse formato exclui as cartas de 2 a 6 e também os curingas.\n\nNo início de cada partida, cada jogador recebe 8 cartas, totalizando a distribuição completa do baralho entre os participantes. No Rufspiel, 14 cartas assumem o papel de trunfos: as 4 damas, os 4 valetes e todas as cartas do naipe de copas. As cartas restantes mantêm o seu valor habitual, sendo jogadas como cartas normais. Em uma rodada, considerando-se as características desse jogo, o número de formas diferentes que um jogador pode receber as cartas é de:",
+  "statementComplete": true
+ },
+ {
+  "number": 57,
+  "topicId": "mat_dados_probabilidade",
+  "subject": "Matemática",
+  "chapter": "Estatística Descritiva",
+  "title": "A linha no meio da caixa",
+  "concept": "No boxplot, o traço dentro da caixa é a mediana.",
+  "steps": [
+   "Leia o traço de cada método. I: cerca de 2,1; 2,0; 2,1; 0,4; 0,3. II: 2,1; 1,8; 2,1; 2,0; 2,1. III: 0,6; 1,2; 1,5; 1,8; 2,0. IV: 1,4; 1,1; 0,8; 1,1; 2,1.",
+   "Ponha em ordem e pegue o do meio. I: 2,0. II: 2,1. III: 1,5. IV: 1,1.",
+   "A menor mediana é a da amostra IV. É B.",
+   "A erra: a amostra II tem a maior média. C cai na IV (mediana 1,1, média 1,3). D cai na I (mediana 2,0, média perto de 1,4).",
+   "Alternativa B."
+  ],
+  "trap": "Confundir média com mediana. Na amostra I, dois valores baixos puxam a média, mas não a mediana.",
+  "retrieval": [
+   "O que as pontas dos traços verticais mostram?",
+   "Por que na amostra I a média é bem menor que a mediana?"
+  ],
+  "transfer": "Exercício autoral: qual é a mediana de 3, 9, 1, 7, 5?",
+  "criteria": [
+   "Em ordem: 1, 3, 5, 7, 9.",
+   "A mediana é 5."
+  ],
+  "difficulty": "hard",
+  "options": [
+   {
+    "id": "a",
+    "text": "a menor média dos erros medianos dos métodos foi verificada na amostra II."
+   },
+   {
+    "id": "b",
+    "text": "a menor mediana dos erros medianos dos métodos foi verificada na amostra IV."
+   },
+   {
+    "id": "c",
+    "text": "em todas as amostras, a mediana dos erros medianos dos métodos foi maior que a média."
+   },
+   {
+    "id": "d",
+    "text": "em todas as amostras, a mediana dos erros medianos dos métodos foi menor que a média."
+   }
+  ],
+  "pages": [
+   37
+  ],
+  "statement": "Em estatística, medidas de posição indicam valores relacionados à concentração dos dados amostrais e são utilizadas para caracterizar a população em estudo.\n\nPara apresentar resultados de seu estudo, um pesquisador utilizou gráficos boxplots. O modelo é frequentemente utilizado em pesquisas e permite visualizar a distribuição dos dados e identificar, em ordem crescente e sequencialmente, as cinco medidas de posição indicadas:\n• Máximo – maior valor do conjunto de dados\n• 3º quartil – 25% dos dados estão acima desse valor\n• 2º quartil – valor central do conjunto de dados\n• 1º quartil – 25% dos dados estão abaixo desse valor\n• Mínimo – menor valor do conjunto de dados\n\nQuatro amostras de seu experimento (I, II, III e IV), coletadas aleatoriamente, foram submetidas a cinco métodos diferentes (A, B, C, D e E) para a obtenção do erro percentual. Os resultados foram registrados na figura a seguir.\n\nA análise dos dados apresentados nos boxplots permite verificar que:",
+  "statementComplete": true
+ },
+ {
+  "number": 58,
+  "topicId": "mat_sequencias_matrizes",
+  "subject": "Matemática",
+  "chapter": "Sistemas de Equações",
+  "title": "O paciente dentro do sistema",
+  "concept": "Somar equações pode eliminar duas incógnitas de uma vez.",
+  "steps": [
+   "Some a 1ª e a 3ª: B e P somem. 5S = 323/2 + 677/2 = 500. Então S = 100.",
+   "Na 1ª: B + P = 161,5 − 100 = 61,5. Na 2ª: 2B + 3P = 24,5 + 100 = 124,5.",
+   "Dobro da primeira: 2B + 2P = 123. Subtraindo: P = 1,5. E B = 60.",
+   "B = 60 está no limite, que vale. S = 100% vale. P = 1,5 = 120/80. Tudo normal.",
+   "Alternativa A."
+  ],
+  "trap": "Achar que P = 1,5 é erro. O enunciado avisa: a pressão é uma fração, e 120/80 = 1,5. Outra: não responda pelo monitor da figura, que só ilustra.",
+  "retrieval": [
+   "Por que 60 bpm ainda é normal?",
+   "Que valor de P teria uma pressão de 150/100?"
+  ],
+  "transfer": "Exercício autoral: resolva x + y = 10 e x − y = 4.",
+  "criteria": [
+   "Somando: 2x = 14, x = 7.",
+   "Então y = 3."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "saudável."
+   },
+   {
+    "id": "b",
+    "text": "com a pressão arterial alterada."
+   },
+   {
+    "id": "c",
+    "text": "com a saturação de oxigênio alterada."
+   },
+   {
+    "id": "d",
+    "text": "com os batimentos cardíacos alterados."
+   }
+  ],
+  "pages": [
+   38
+  ],
+  "statement": "Um estagiário da área médica acompanhou, durante um dia, os sinais vitais de um paciente, registrados em um monitor multiparamétrico. Na figura, ilustra-se o equipamento conectado ao paciente, capaz de monitorar simultaneamente três parâmetros principais: a frequência cardíaca (batimentos por minuto – bpm), a saturação periférica de oxigênio (SpO₂) e a pressão arterial (PA).\n\nDurante apresentação de seu relatório de estágio, o estudante foi questionado sobre o estado de saúde do paciente. Ele explicou que, em adultos saudáveis, a frequência cardíaca geralmente varia de 60 a 100 bpm (inclusive), a saturação de oxigênio situa-se de 95% a 100% (inclusive), e a pressão arterial mantém-se próxima de 120/80 mmHg. Para tornar a discussão mais interativa, o estudante propôs que os colegas estimassem a condição do paciente por meio da resolução de um sistema de equações cuja solução corresponderia, respectivamente, à frequência cardíaca (B), à saturação de oxigênio (S) e à pressão arterial (P).\n\nB + S + P = 323/2\n2B − S + 3P = 49/2\n−B + 4S − P = 677/2\n\nEle também informou que, na solução do sistema, a pressão arterial deveria ser interpretada como uma fração em que o numerador é a pressão sistólica e o denominador a pressão diastólica.\n\nConsiderando que seus colegas conseguiram, satisfatoriamente, resolver a proposta apresentada, pode-se concluir que o paciente se encontrava:",
+  "statementComplete": true
+ },
+ {
+  "number": 59,
+  "topicId": "mat_log_exponenciais",
+  "subject": "Matemática",
+  "chapter": "Modelagem Exponencial de Problemas",
+  "title": "De 4 a 9 gramas",
+  "concept": "Para achar o tempo numa exponencial, isole a potência.",
+  "steps": [
+   "Queremos m(t) = 9: 4 · (3/2)ᵗ = 9.",
+   "Divida por 4: (3/2)ᵗ = 9/4.",
+   "Mas 9/4 = (3/2)². Então t = 2 meses.",
+   "Com logaritmo dá o mesmo: t = (2 · 0,47 − 2 · 0,30)/(0,47 − 0,30) = 0,34/0,17 = 2.",
+   "Alternativa B."
+  ],
+  "trap": "Partir direto para os logaritmos e errar conta. Veja antes se os dois lados têm a mesma base.",
+  "retrieval": [
+   "Qual é a massa com 1 mês?",
+   "Quanto o tumor cresce por mês, em porcentagem?"
+  ],
+  "transfer": "Exercício autoral: resolva 5 · 2ᵗ = 40.",
+  "criteria": [
+   "2ᵗ = 8.",
+   "t = 3."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "1 mês."
+   },
+   {
+    "id": "b",
+    "text": "2 meses."
+   },
+   {
+    "id": "c",
+    "text": "3 meses."
+   },
+   {
+    "id": "d",
+    "text": "4 meses."
+   }
+  ],
+  "pages": [
+   39
+  ],
+  "statement": "Durante exames de rotina, foi identificado um tumor em um paciente. Inicialmente, sua massa era de 4 gramas. Após análise da situação, os médicos estimaram que, sem intervenção, o tumor aumentaria seguindo o crescimento exponencial descrito pela função:\n\nm(t) = 4 · (3/2)ᵗ\n\nem que:\n• m(t) representa a massa do tumor, em gramas;\n• t representa o tempo, em meses.\n\nConsiderando-se que log 3 = 0,47 e log 2 = 0,30, a massa do tumor atingirá 9 gramas após:",
+  "statementComplete": true
+ },
+ {
+  "number": 60,
+  "topicId": "mat_funcoes",
+  "subject": "Matemática",
+  "chapter": "Função Constante e Função Afim",
+  "title": "O relógio dos dois graus",
+  "concept": "Celsius e Fahrenheit se ligam por uma função afim: F = 1,8 · C + 32.",
+  "steps": [
+   "De 10 °C a 50 °C, a escala de fora vai de 50 °F a 122 °F. São 72 °F em 40 °C: 1,8 por grau. A função é F = 1,8C + 32.",
+   "X está na escala de dentro (°C), entre −40 e 10: negativo. Y, também de dentro, está entre 10 e 50: positivo.",
+   "Z está na de fora (°F), entre −40 e 50. W, entre 50 e 120.",
+   "Só A respeita os sinais e as faixas: X = −20 °C, Y = 40 °C, Z = 10 °F, W = 90 °F. B erra com Y = 104, que passa de 50.",
+   "Alternativa A."
+  ],
+  "trap": "Misturar as duas escalas. Veja de que lado do círculo está a letra: dentro é Celsius, fora é Fahrenheit.",
+  "retrieval": [
+   "Quanto é −40 °C em Fahrenheit, pela fórmula?",
+   "Quantos °F valem 25 °C?"
+  ],
+  "transfer": "Exercício autoral: a que temperatura em Celsius correspondem 90 °F?",
+  "criteria": [
+   "(90 − 32)/1,8 ≈ 32 °C.",
+   "W fica mesmo perto de 32 °C no mostrador."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "−20, 40, 10, 90."
+   },
+   {
+    "id": "b",
+    "text": "−2, 104, −12, 32."
+   },
+   {
+    "id": "c",
+    "text": "2, −104, 12, 32."
+   },
+   {
+    "id": "d",
+    "text": "20, −40, −10, −90."
+   }
+  ],
+  "pages": [
+   40
+  ],
+  "statement": "Para facilitar suas aulas práticas de Química, um estudante elaborou o mostrador circular abaixo para a conversão entre temperaturas em graus Celsius (°C), na escala de dentro, e Fahrenheit (°F), na escala de fora. Nele, a posição de −40 °C coincide com −40 °F, a posição de 10 °C coincide com 50 °F e a posição de 50 °C coincide com 122 °F.\n\nConsiderando-se o modelo elaborado, os valores registrados nas posições X, Y, Z e W são, respectivamente:",
+  "statementComplete": true
+ }
+]

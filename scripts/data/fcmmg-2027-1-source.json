@@ -1,8 +1,8 @@
 {
  "board": "FCM-MG",
  "year": 2027,
- "phase": "Vestibular de Medicina · prova objetiva",
- "version": "1º semestre",
+ "phase": "Vestibular de Medicina · 1º semestre",
+ "version": "Prova objetiva",
  "examUrl": "https://vestibular.cmmg.edu.br/wp-content/uploads/2026/10/CADERNO.pdf",
  "answerKeyUrl": "https://vestibular.cmmg.edu.br/wp-content/uploads/2026/11/GABARITO-DEFINITIVO-VESTIBULAR-MEDICINA-2027-1o-SEMESTRE.pdf",
  "excludedNumbers": [
