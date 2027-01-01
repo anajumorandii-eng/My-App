@@ -1,0 +1,2797 @@
+[
+ {
+  "number": 1,
+  "topicId": "por_texto",
+  "subject": "Português",
+  "chapter": "Figuras de Linguagem",
+  "title": "A cobra de vidro",
+  "concept": "A metáfora troca o nome comum por uma imagem.",
+  "steps": [
+   "“Cobra de vidro” é metáfora: o rio é curvo como a cobra e claro como o vidro.",
+   "“Enseada” é o nome técnico. Ele informa, mas não faz ver.",
+   "Por isso “o nome empobreceu a imagem”. É C.",
+   "A descreve a metonímia, e D, a hipérbole. B fala de agressividade, que não está no poema.",
+   "Alternativa C."
+  ],
+  "trap": "Marcar D por causa do vidro. Comparar o rio com vidro não é exagero: é semelhança.",
+  "retrieval": [
+   "O que a cobra e o rio têm em comum?",
+   "Qual a diferença entre metáfora e metonímia?"
+  ],
+  "transfer": "Exercício autoral: “A lua era uma unha no céu.” Que figura é essa?",
+  "criteria": [
+   "Metáfora.",
+   "A forma da lua lembra a da unha."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "conceito substituído por outro termo considera a parte para se referir ao todo."
+   },
+   {
+    "id": "b",
+    "text": "termo geográfico para a curva do rio torna menos agressiva sua denominação."
+   },
+   {
+    "id": "c",
+    "text": "nome técnico da paisagem não seria tão expressivo como a imagem metafórica."
+   },
+   {
+    "id": "d",
+    "text": "designação que associava o rio ao vidro gerava efeito expressivo de exagero."
+   }
+  ],
+  "pages": [
+   3
+  ],
+  "statement": "Para responder a esta questão, pense no poema de Manoel de Barros sobre o rio atrás da casa. O poema tem direitos autorais e por isso não aparece inteiro aqui. Resumo:\n\nO eu lírico vê o rio que faz uma volta atrás de casa como um vidro mole, uma “cobra de vidro”. Um homem passa e diz que aquela volta se chama enseada. A imagem some e fica só o nome. O poema termina assim: “Acho que o nome empobreceu a imagem.”\n\n(BARROS, Manoel de. O livro das ignorãças. Rio de Janeiro: Record, 2001.)\n\nPara o eu lírico, a substituição da expressão “cobra de vidro” pelo termo “enseada”, para descrever o rio sinuoso, teria empobrecido a imagem porque o(a)",
+  "statementComplete": true
+ },
+ {
+  "number": 2,
+  "topicId": "por_texto",
+  "subject": "Português",
+  "chapter": "Leitura de Textos Cômicos",
+  "title": "Falar como velho",
+  "concept": "O humor nasce quando a resposta não combina com a situação.",
+  "steps": [
+   "O pai quis dizer: você é velho demais para a minha filha.",
+   "O rapaz entende que precisa provar a idade e passa a falar como gente antiga: “vosmecê”, “parvoíce”.",
+   "Essa fala não serve para aquela conversa. Ele não soube adequar o discurso. É A.",
+   "B: ele até conhece palavras diferentes. C: quem se engana é o rapaz, e não o pai. D: a fala dele é antiga, e não só formal.",
+   "Alternativa A."
+  ],
+  "trap": "Marcar D. O problema não é falta de seriedade: é a escolha errada de linguagem para a situação.",
+  "retrieval": [
+   "O que “parvoíce” quer dizer?",
+   "Que fala do rapaz seria adequada ali?"
+  ],
+  "transfer": "Exercício autoral: um aluno escreve “Prezado senhor” em um bilhete para o irmão. Por que isso faz rir?",
+  "criteria": [
+   "A linguagem não combina com a situação.",
+   "É formal demais para o irmão."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "inabilidade da personagem de adequar seu discurso à situação de comunicação."
+   },
+   {
+    "id": "b",
+    "text": "ignorância quanto ao uso de diferentes palavras para expressar os mesmos conceitos."
+   },
+   {
+    "id": "c",
+    "text": "incapacidade do pai de entender as diferenças de linguagem entre grupos sociais."
+   },
+   {
+    "id": "d",
+    "text": "ineficiência do uso de linguagem formal para transmitir seriedade naquele contexto."
+   }
+  ],
+  "pages": [
+   3
+  ],
+  "statement": "Para responder a esta questão, pense na tirinha de Adão Iturrusgarai. O desenho tem direitos autorais e por isso não aparece aqui. Descrição:\n\nDois homens conversam em um sofá. Um é um senhor de óculos. O outro tem cabelo espetado. O senhor diz que a filha dele só tem 18 anos. Depois, irritado, diz que o outro deve ser muito mais velho que ela. No último quadro, o homem de cabelo espetado responde: “Vosmecê está emitindo uma parvoíce!”\n\n(ITURRUSGARAI, Adão. Folha de S.Paulo.)\n\nO efeito de humor na tirinha é gerado por um mal-entendido linguístico, devido a uma",
+  "statementComplete": true
+ },
+ {
+  "number": 3,
+  "topicId": "por_texto",
+  "subject": "Português",
+  "chapter": "Os Dois Níveis da Leitura",
+  "title": "O rótulo que dá e tira",
+  "concept": "O contraste põe um lado bom e um lado ruim do mesmo fato.",
+  "steps": [
+   "Lado bom: o termo pode “criar espaço para produções culturais com pouca visibilidade”.",
+   "Lado ruim: ele pode “acarretar em depreciação” e reforçar que há textos “menores”.",
+   "Junte os dois: visibilidade que também deprecia. É B.",
+   "A, C e D ficam só com um lado ou trazem ideias fora do texto.",
+   "Alternativa B."
+  ],
+  "trap": "Marcar D por causa de “prêmios e homenagens”. Eles só aparecem como exemplo de uso do termo.",
+  "retrieval": [
+   "Que expressão marca a virada do texto?",
+   "O que são textos “maiores” e “menores” aqui?"
+  ],
+  "transfer": "Exercício autoral: “O apelido dá fama, mas diminui.” Quais são os dois lados?",
+  "criteria": [
+   "Dá fama.",
+   "Diminui a pessoa."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "divulgação estereotipada das obras para fins comerciais."
+   },
+   {
+    "id": "b",
+    "text": "visibilidade depreciativa das produções culturais femininas."
+   },
+   {
+    "id": "c",
+    "text": "relevância social progressiva das obras escritas por mulheres."
+   },
+   {
+    "id": "d",
+    "text": "destaque alcançado pelas escritoras em premiações literárias."
+   }
+  ],
+  "pages": [
+   4
+  ],
+  "statement": "O termo “literatura feminina”, mesmo quando usado em prêmios e homenagens, de alguma forma ressalta uma singularidade que facilmente pode acarretar em depreciação. [...] Enfatizar especificidades pode, sim, ser uma estratégia de criar espaço para produções culturais com pouca visibilidade. No entanto, isso também contribui para reforçar o estereótipo de que existem textos maiores, que tratam de questões condizentes com os interesses da maioria, e outros menores, que dizem respeito apenas a uma parcela dos leitores. [...]\n\n(Colégio Equipe. O Estado de S. Paulo. Fragmento.)\n\nConsiderando a estratégia argumentativa de contraste, utilizada no texto por meio da oposição entre dois pontos de vista sobre um mesmo fato, infere-se que a tese da autora consiste na associação entre o termo específico “literatura feminina” e o(a)",
+  "statementComplete": true
+ },
+ {
+  "number": 4,
+  "topicId": "por_lit_romantismo_realismo",
+  "subject": "Português",
+  "chapter": "Machado de Assis",
+  "title": "Conselho ao contrário",
+  "concept": "Na ironia, o autor diz uma coisa para mostrar outra.",
+  "steps": [
+   "O pai aconselha o filho a não ter ideias. Nenhum bom conselho é assim.",
+   "Ele ensina a viver de aparência para subir na vida.",
+   "Machado faz o leitor ver como essa sociedade é vazia. É a crítica à frivolidade, em A.",
+   "B: o pai teme a solidão porque ela faz pensar. C: leria o conselho a sério. D: o alvo não é uma carreira.",
+   "Alternativa A."
+  ],
+  "trap": "Ler o pai como porta-voz do autor e marcar C. O narrador irônico não concorda com o personagem.",
+  "retrieval": [
+   "O que é ser um “medalhão”?",
+   "Por que a solidão é perigosa para o pai?"
+  ],
+  "transfer": "Exercício autoral: alguém diz, na chuva: “Que belo dia de praia!” Que recurso é esse?",
+  "criteria": [
+   "Ironia.",
+   "O sentido é o contrário do que se diz."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "criticar a frivolidade dos valores socioculturais de sua época."
+   },
+   {
+    "id": "b",
+    "text": "explicar as desvantagens de uma vida solitária e individualista."
+   },
+   {
+    "id": "c",
+    "text": "convencer o leitor da importância de se ajustar aos costumes sociais."
+   },
+   {
+    "id": "d",
+    "text": "dissimular sua hostilidade pela carreira escolhida pela personagem."
+   }
+  ],
+  "pages": [
+   4
+  ],
+  "statement": "Venhamos ao principal. Uma vez entrado na carreira, deves pôr todo o cuidado nas ideias que houveres de nutrir para uso alheio e próprio. O melhor será não as ter absolutamente; coisa que entenderás bem, imaginando, por exemplo, um ator defraudado do uso de um braço. Ele pode, por um milagre de artifício, dissimular o defeito aos olhos da plateia; mas era muito melhor dispor dos dois. O mesmo se dá com as ideias; pode-se, com violência, abafá-las, escondê-las até à morte; mas nem essa habilidade é comum, nem tão constante esforço conviria ao exercício da vida. [...]\n\nO passeio nas ruas, mormente nas de recreio e parada, é utilíssimo, com a condição de não andares desacompanhado, porque a solidão é oficina de ideias, e o espírito deixado a si mesmo, embora no meio da multidão, pode adquirir uma tal ou qual atividade.\n\n(ASSIS, Machado de. Teoria do medalhão. In: Papéis avulsos. São Paulo: Penguin Companhia, 2011.)\n\nNo conto de Machado de Assis, os conselhos do pai para seu filho propõem uma anulação pessoal com o fim de ajudá-lo a se integrar à sociedade, o que consiste em um recurso irônico utilizado pelo autor principalmente para",
+  "statementComplete": true
+ },
+ {
+  "number": 5,
+  "topicId": "por_red_direitos_modelo",
+  "subject": "Português",
+  "chapter": "Os Direitos Humanos de 2ª e 3ª Geração: Direitos Sociais, Coletivos e Difusos",
+  "title": "Direito a Dostoiévski",
+  "concept": "A tese é a ideia própria do autor. As outras ideias servem de apoio.",
+  "steps": [
+   "Candido lembra que quase todos aceitam o direito a casa, comida e saúde.",
+   "A pergunta dele é outra: o pobre também tem direito a ler Dostoiévski e ouvir Beethoven?",
+   "No fim, ele põe a arte e a literatura entre os bens que não se podem negar. Essa é a tese: C.",
+   "A e B são o ponto de partida, que todos já aceitam. D troca direito por privilégio.",
+   "Alternativa C."
+  ],
+  "trap": "Marcar A, que está no texto. Ela define “bens incompressíveis”, mas a novidade é incluir a arte entre eles.",
+  "retrieval": [
+   "O que são “bens compressíveis”?",
+   "Por que o texto chama o ponto cego das pessoas de “obnubilação”?"
+  ],
+  "transfer": "Exercício autoral: “Todos aceitam merenda na escola. Eu defendo também uma biblioteca.” Qual é a tese?",
+  "criteria": [
+   "A escola deve ter biblioteca.",
+   "A merenda é o ponto aceito."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "bens essenciais que não lhes podem ser negados."
+   },
+   {
+    "id": "b",
+    "text": "sobrevivência física assegurada em níveis decentes."
+   },
+   {
+    "id": "c",
+    "text": "direitos fundamentais à arte e à literatura garantidos."
+   },
+   {
+    "id": "d",
+    "text": "inclusão reivindicada nos bens vistos como privilégios."
+   }
+  ],
+  "pages": [
+   5
+  ],
+  "statement": "Pensar em direitos humanos tem um pressuposto: reconhecer que aquilo que consideramos indispensável para nós é também indispensável para o próximo. [...] Na verdade, a tendência mais funda é achar que os nossos direitos são mais urgentes que os do próximo. Nesse ponto, as pessoas são frequentemente vítimas de uma curiosa obnubilação. Elas afirmam que o próximo tem direito, sem dúvida, a certos bens fundamentais, como casa, comida, instrução, saúde –, coisas que ninguém bem formado admite hoje em dia que sejam privilégio de minorias, como são no Brasil. Mas será que pensam que seu semelhante pobre teria direito a ler Dostoievski ou ouvir os quartetos de Beethoven? Apesar das boas intenções no outro setor, talvez isto não lhes passe pela cabeça. E não por mal, mas somente porque quando arrolam os seus direitos não estendem todos eles ao semelhante.\n\nOra, o esforço para incluir o semelhante no mesmo elenco de bens que reivindicamos está na base da reflexão sobre os direitos humanos. A este respeito é fundamental o ponto de vista de um grande sociólogo francês, o dominicano Padre Louis-Joseph Lebret, fundador do movimento Economia e Humanismo, com quem tive a sorte de conviver e que atuou muito no Brasil entre os anos de 1940 e 1960. Penso na sua distinção entre “bens compressíveis” e “ bens incompressíveis”, que está ligada a meu ver com o problema dos direitos humanos, pois a maneira de conceber a estes depende daquilo que classificamos como bens incompressíveis, isto é, os que não podem ser negados a ninguém. [...]\n\nPor isso, a luta pelos direitos humanos pressupõe a consideração de tais problemas, e chegando mais perto do tema eu lembraria que são bens incompressíveis não apenas os que assegurem sobrevivência física em níveis decentes, mas os que garantem a integridade espiritual. São incompressíveis certamente a alimentação, a moradia, o vestuário, a instrução, a saúde, a liberdade individual, o amparo da justiça pública, a resistência à opressão etc.; e também o Direito à crença, à opinião, ao lazer e, por que não, à arte e à literatura.\n\n(CANDIDO, Antonio. Direito à literatura. In: Vários escritos. Rio de Janeiro: Ouro sobre Azul, 2001.)\n\nConsiderando a argumentação desenvolvida no texto, infere-se que a tese do autor sobre os direitos humanos consiste na ideia de que todas as pessoas deveriam ter",
+  "statementComplete": true
+ },
+ {
+  "number": 6,
+  "topicId": "por_red_estrutura_coesao",
+  "subject": "Português",
+  "chapter": "Recursos de Coesão Sequencial no Texto Dissertativo",
+  "title": "Costurar canções",
+  "concept": "A conjunção liga partes e diz que relação há entre elas.",
+  "steps": [
+   "A crônica junta pedaços de muitas canções.",
+   "O que costura esses pedaços são palavras como “e”, “mas” e “porque”.",
+   "Elas encadeiam os trechos e criam uma ligação lógica. É C.",
+   "A: quem marca o tempo são as datas e os advérbios. B e D falam do texto como um todo, e não da função das conjunções.",
+   "Alternativa C."
+  ],
+  "trap": "Marcar A porque a crônica conta uma história do passado. A pergunta é o que as conjunções fazem.",
+  "retrieval": [
+   "Que relação “porque” cria?",
+   "O que é uma bricolagem?"
+  ],
+  "transfer": "Exercício autoral: una com uma conjunção: “O barquinho vai. A tarde cai.”",
+  "criteria": [
+   "O barquinho vai, e a tarde cai.",
+   "“Enquanto” também serve."
+  ],
+  "difficulty": "hard",
+  "options": [
+   {
+    "id": "a",
+    "text": "progressão temporal das experiências vividas pelo narrador no passado."
+   },
+   {
+    "id": "b",
+    "text": "alternância entre canções e texto-base para produzir relações de sentido."
+   },
+   {
+    "id": "c",
+    "text": "encadeamento dos trechos das canções para criar uma conexão lógica."
+   },
+   {
+    "id": "d",
+    "text": "contraste entre a produção musical e a vivência da geração artística de 1950."
+   }
+  ],
+  "pages": [
+   6
+  ],
+  "statement": "Para responder a esta questão, pense na crônica “O apagar da velha chama”, de Luis Fernando Verissimo. O texto tem direitos autorais e cita muitas canções; por isso não aparece inteiro aqui. Resumo:\n\nO narrador lembra a chegada da bossa nova, em 1958, quando era jovem em Porto Alegre. Ele monta as frases com pedaços de letras conhecidas, ligados por palavras como “e”, “mas” e “porque”. Um trecho: “[...] porque no peito dos desafinados também batia um coração, lembra?”. Depois ele conta que foi preciso trabalhar e envelhecer, e que aquele tempo acabou. A última frase é: “E dê-lhe rock.”\n\n(VERISSIMO, Luis Fernando. O apagar da velha chama. In: Peças íntimas. Porto Alegre: L&PM Editores, 1990.)\n\nA crônica é construída por uma bricolagem de canções da música popular brasileira unidas, na maioria das vezes, por conjunções que atuam principalmente para construir um(a)",
+  "statementComplete": true
+ },
+ {
+  "number": 7,
+  "topicId": "por_texto",
+  "subject": "Português",
+  "chapter": "Fatores de Textualidade",
+  "title": "O texto que avança",
+  "concept": "Um texto progride quando cada parte traz algo novo sobre o mesmo tema.",
+  "steps": [
+   "1º parágrafo: quem é o jovem. 2º: qual problema ele resolveu.",
+   "3º: para que servem os números primos, na segurança de dados.",
+   "O tema é o mesmo, e a informação é nova. É B.",
+   "Não há repetição (A), nem quebra de tema (C e D).",
+   "Alternativa B."
+  ],
+  "trap": "Achar que “segurança de dados” foge do tema. Ela explica por que os primos importam.",
+  "retrieval": [
+   "O que aconteceria se o 3º parágrafo repetisse o 2º?",
+   "O que é um número primo?"
+  ],
+  "transfer": "Exercício autoral: escreva uma segunda frase com informação nova: “O rio Tietê passa por São Paulo.”",
+  "criteria": [
+   "Ele nasce em Salesópolis.",
+   "Mesmo tema, dado novo."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "ideias redundantes sobre o assunto."
+   },
+   {
+    "id": "b",
+    "text": "informações novas sobre o tema."
+   },
+   {
+    "id": "c",
+    "text": "ausência de unidade temática."
+   },
+   {
+    "id": "d",
+    "text": "ideias distantes ao tema."
+   }
+  ],
+  "pages": [
+   7
+  ],
+  "statement": "O adolescente que resolveu um histórico problema matemático\n\nQuando estava prestes a completar 18 anos, o americano Daniel Larsen propôs uma teoria matemática que pode deixar seu nome registrado na história da disciplina.\n\nIsso porque, no final de 2022, ele publicou um artigo científico apresentando um teorema para resolver um problema que ronda os estudos matemáticos desde o século 18: como diferenciar números primos – aqueles divisíveis apenas por 1 e por eles mesmos – dos números compostos (os outros), evitando os chamados Números de Carmichael, aqueles que à primeira vista parecem ser primos, mas não são.\n\nO entendimento e a manipulação dos números primos são essenciais para a segurança de dados pessoais e/ou sigilosos em todo o mundo. [...]\n\n(GAGLIONI, Cesar. Nexo Jornal, 2023.)\n\nConsiderando a progressão temática do texto, pode-se afirmar que o terceiro parágrafo apresenta",
+  "statementComplete": true
+ },
+ {
+  "number": 8,
+  "topicId": "por_texto",
+  "subject": "Português",
+  "chapter": "Os Dois Níveis da Leitura",
+  "title": "Dança para todos",
+  "concept": "A tese costuma vir depois de “a meu ver”.",
+  "steps": [
+   "O texto mostra dois lados da falta de um ensino único de dança.",
+   "Depois diz: “a meu ver, esta questão postula a necessidade de liberdade, justiça e igualdade social”.",
+   "E conclui: “para que todos os cidadãos possam ter acesso à educação/dança”. É C.",
+   "A e D ficam com um dos lados. B só usa a palavra “criativa” do texto.",
+   "Alternativa C."
+  ],
+  "trap": "Marcar D por causa de “permite que trabalhemos com a diversidade”. Esse é só o começo do raciocínio.",
+  "retrieval": [
+   "Que expressões mostram os dois lados?",
+   "O que “postula” quer dizer?"
+  ],
+  "transfer": "Exercício autoral: “Há quem ame o frio. A meu ver, todos merecem um casaco.” Qual é a tese?",
+  "criteria": [
+   "Todos merecem um casaco.",
+   "Vem depois de “a meu ver”."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "educação corporal só será eficiente quando for sistematizada."
+   },
+   {
+    "id": "b",
+    "text": "ensino da dança deve focar no aspecto lúdico e na criatividade."
+   },
+   {
+    "id": "c",
+    "text": "acesso à dança deveria ser incluído como direito humano básico."
+   },
+   {
+    "id": "d",
+    "text": "ausência de metodologia no ensino da dança a torna mais inclusiva."
+   }
+  ],
+  "pages": [
+   7
+  ],
+  "statement": "Se por um lado a ausência de alicerces fundadores unificadores para o ensino da dança permite que trabalhemos com a diversidade e a multiplicidade de corpos em movimento de/em nossas sociedades, por outro, também poderia estar colocando em xeque uma ação social emancipadora e a crença nas possibilidades transformadoras da educação; pois não garante, por exemplo, uma das premissas básicas da “dança criativa”, também contida no trabalho de Laban, de que “toda criança/adolescente tem direito de dança”. A meu ver esta questão postula a necessidade de liberdade, justiça e igualdade social para que todos os cidadãos possam ter acesso à educação/dança.\n\n(MARQUES, I. A. Ensino da dança hoje: textos e contextos. São Paulo: Cortez, 1999, p. 89.)\n\nConsiderando a argumentação desenvolvida no texto, infere-se que a tese do autor consiste na ideia de que o(a)",
+  "statementComplete": true
+ },
+ {
+  "number": 9,
+  "topicId": "por_norma_culta",
+  "subject": "Português",
+  "chapter": "Mecanismo de Regência",
+  "title": "Onde ou aonde?",
+  "concept": "“Aonde” só serve com verbo que pede “a”. Nos outros casos, use “onde”.",
+  "steps": [
+   "“Aonde” = a + onde. Serve para movimento: “aonde você vai?”.",
+   "Quem assiste ao jogo assiste EM algum lugar. Não há movimento.",
+   "O certo é “Saiba onde assistir”. É A.",
+   "C está certo na norma: assistir, no sentido de ver, pede “a”. “Saiba” e o artigo também estão certos.",
+   "Alternativa A."
+  ],
+  "trap": "Achar que “aos jogos” está errado porque, na fala, dizemos “assistir os jogos”. Na norma-padrão, o “a” fica.",
+  "retrieval": [
+   "Por que “aonde você foi?” está certo?",
+   "Como ficaria “assistir” no sentido de ajudar?"
+  ],
+  "transfer": "Exercício autoral: complete com “onde” ou “aonde”: “___ você mora?” e “___ você quer chegar?”",
+  "criteria": [
+   "Onde você mora?",
+   "Aonde você quer chegar?"
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "o uso da expressão “aonde” em vez de “onde”."
+   },
+   {
+    "id": "b",
+    "text": "a conjugação verbal do verbo “saber”."
+   },
+   {
+    "id": "c",
+    "text": "a regência do verbo assistir em “assistir aos jogos”."
+   },
+   {
+    "id": "d",
+    "text": "a utilização do artigo “a” antes de “Liga das Nações de Vôlei masculino”."
+   }
+  ],
+  "pages": [
+   8
+  ],
+  "statement": "Saiba aonde assistir aos jogos da primeira semana da Liga das Nações de Vôlei masculino\n\nA Federação Internacional de Vôlei (FIVB) e o SporTV transmitirão os jogos da primeira semana da Liga das Nações de Vôlei masculino, que terá início nesta terça-feira (06). A França é a atual campeã da Liga, após derrotar os Estados Unidos na final por 3-2. [...]\n\n(Surto Olímpico, 2023.)\n\nHá uma inadequação gramatical apresentada no título da notícia, que é:",
+  "statementComplete": true
+ },
+ {
+  "number": 10,
+  "topicId": "por_sintaxe",
+  "subject": "Português",
+  "chapter": "Tipos de Sujeito",
+  "title": "Quem nevou?",
+  "concept": "Verbo de fenômeno da natureza não tem sujeito.",
+  "steps": [
+   "Faça a pergunta ao verbo: quem nevou? Ninguém. Não há sujeito. É C.",
+   "A: “alguns meninos” é sujeito simples.",
+   "B: “deixei” tem sujeito oculto, “eu”.",
+   "D: “ótimas lojas comerciais” é o sujeito. A frase está na voz passiva: lojas são alugadas.",
+   "Alternativa C."
+  ],
+  "trap": "Marcar D por causa do “se”. O verbo está no plural porque concorda com “lojas”, que é o sujeito.",
+  "retrieval": [
+   "Que outros verbos não têm sujeito?",
+   "Por que “há livros” também não tem?"
+  ],
+  "transfer": "Exercício autoral: qual é o sujeito de “Faz dois anos que moro aqui”, no verbo “faz”?",
+  "criteria": [
+   "Não há sujeito.",
+   "“Fazer” indica tempo."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "Alguns meninos compraram os últimos chocolates."
+   },
+   {
+    "id": "b",
+    "text": "Deixei as anotações em um dos cômodos da casa."
+   },
+   {
+    "id": "c",
+    "text": "Nevou durante todo o dia no interior da cidade."
+   },
+   {
+    "id": "d",
+    "text": "Alugam-se ótimas lojas comerciais no centro da cidade."
+   }
+  ],
+  "pages": [
+   8
+  ],
+  "statement": "Para responder a esta questão, pense no poema “O assassino era o escriba”, de Paulo Leminski. O poema tem direitos autorais e por isso não aparece inteiro aqui. Os dois primeiros versos são:\n\n“Meu professor de análise sintática era o tipo do sujeito / inexistente.”\n\nNos versos seguintes, o eu lírico descreve o professor com outros termos da gramática, como predicado, oração subordinada e aposto.\n\n(LEMINSKI, Paulo. Caprichos e relaxos. São Paulo: Brasiliense, 1983.)\n\nDe forma criativa, o eu lírico cita nos dois primeiros versos um dos tipos de sujeito que as orações podem apresentar. Assinale a alternativa que apresenta CORRETAMENTE um exemplo de sujeito inexistente.",
+  "statementComplete": true
+ },
+ {
+  "number": 11,
+  "topicId": "por_lit_contemporanea",
+  "subject": "Português",
+  "chapter": "Prosa Brasileira: 1960-1980",
+  "title": "A angústia de Eduardo",
+  "concept": "Romance existencial mostra alguém em crise com o sentido da própria vida.",
+  "steps": [
+   "O personagem sente que vai morrer. O médico não acha nada no coração.",
+   "O diagnóstico é “angústia”: a doença é da existência, e não do corpo.",
+   "O livro inteiro segue essa crise do protagonista, Eduardo. É C.",
+   "A: o foco fica em Eduardo. B: o trecho não fala da saúde do autor. D: a linguagem é simples, de conversa.",
+   "Alternativa C."
+  ],
+  "trap": "Marcar B por saber que o livro tem muito da vida de Sabino. Ele tem, mas não por causa de doença.",
+  "retrieval": [
+   "Que palavras do trecho mostram angústia?",
+   "Por que o médico fala em psiquiatra?"
+  ],
+  "transfer": "Exercício autoral: um conto mostra alguém que tem tudo e não sabe para que vive. Que tema é esse?",
+  "criteria": [
+   "Crise existencial.",
+   "A busca de sentido."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "apresenta pluralidade do foco narrativo, como no trecho em que Hugo vai ao médico."
+   },
+   {
+    "id": "b",
+    "text": "inspira-se na vida real do autor, cujo estado de saúde exigia cuidados especiais."
+   },
+   {
+    "id": "c",
+    "text": "manifesta-se como uma obra que problematiza situações existenciais do protagonista."
+   },
+   {
+    "id": "d",
+    "text": "recorre a uma linguagem alicerçada nos princípios científicos e filosóficos do início do século XX."
+   }
+  ],
+  "pages": [
+   9
+  ],
+  "statement": "As questões de 11 a 15 relacionam-se com os livros indicados para este concurso: O encontro marcado, de Fernando Sabino; As meninas, de Lygia Fagundes Telles.\n\nLeia o seguinte trecho extraído do livro O encontro marcado, de Fernando Sabino.\n\n“Resolveu procurar um médico: – Estou com taquicardia, doutor. Alguma lesão, talvez. Um estado permanente de expectativa, como à espera de um desastre, como se fosse morrer a qualquer momento. – Você não tem nada no coração. Isso é angústia, e da boa. Deve procurar um psiquiatra.”\n\n(SABINO, Fernando. O encontro marcado. 67. ed. Rio de Janeiro: Record, 1998, p. 178.)\n\nCom base no texto, é CORRETA a afirmação de que o romance de Fernando Sabino",
+  "statementComplete": true
+ },
+ {
+  "number": 12,
+  "topicId": "por_lit_contemporanea",
+  "subject": "Português",
+  "chapter": "Prosa Brasileira: 1960-1980",
+  "title": "Os gaúchos no poder",
+  "concept": "O contexto histórico aparece quando o texto cita a política da época.",
+  "steps": [
+   "“Já se foi o tempo em que Minas dava as cartas”: fim da política do café com leite.",
+   "“Agora o Brasil é um feudo dos gaúchos”: é Getúlio Vargas no poder, depois de 1930.",
+   "Só A fala da política do país.",
+   "B e D trazem lugares e cenas da cidade. C cita uma estátua.",
+   "Alternativa A."
+  ],
+  "trap": "Marcar C por causa de Anita Garibaldi. Ela é do século XIX, e a cena só fala da estátua.",
+  "retrieval": [
+   "O que foi a política do café com leite?",
+   "Por que “gaúchos” aponta para Vargas?"
+  ],
+  "transfer": "Exercício autoral: “Naquele ano, a capital saiu do Rio.” Que época o trecho mostra?",
+  "criteria": [
+   "O fim do governo JK.",
+   "Brasília virou capital em 1960."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "“– E Minas com tudo isso? Já se foi o tempo em que Minas dava as cartas. Agora o Brasil é um feudo dos gaúchos.”"
+   },
+   {
+    "id": "b",
+    "text": "“Ele, Eduardo Marciano, morador de Belo Horizonte, telefonara para a filha de um ministro, no Rio, depois de meia-noite.”"
+   },
+   {
+    "id": "c",
+    "text": "“– Eu estava justamente pensando na estátua da Anita Garibaldi, a solidão da estátua naquela ilha... Senti uma coisa... De repente olho para trás...”"
+   },
+   {
+    "id": "d",
+    "text": "“Leticia mudara-se para o bairro de Santo Antônio. Era de tarde no bairro de Santo Antônio, passeavam de mãos dadas. Ao longe o sol se escondia no horizonte de Belo Horizonte, céu arroxeado.”"
+   }
+  ],
+  "pages": [
+   9
+  ],
+  "statement": "As questões de 11 a 15 relacionam-se com os livros indicados para este concurso: O encontro marcado, de Fernando Sabino; As meninas, de Lygia Fagundes Telles.\n\nAssinale a alternativa em que se entrevê o contexto histórico do romance O encontro marcado, de Fernando Sabino.",
+  "statementComplete": true
+ },
+ {
+  "number": 13,
+  "topicId": "por_lit_contemporanea",
+  "subject": "Português",
+  "chapter": "Prosa Brasileira: 1960-1980",
+  "title": "Uma vida e poucos dias",
+  "concept": "O tempo da história pode durar anos ou só alguns dias.",
+  "steps": [
+   "O encontro marcado segue Eduardo da infância à vida adulta: muitos anos.",
+   "As meninas se passa em poucos dias, em um pensionato de freiras.",
+   "Essa é a diferença: tempo curto no livro de Lygia. É D.",
+   "A, B e C aparecem nos dois romances: sexualidade, morte e diálogo direto.",
+   "Alternativa D."
+  ],
+  "trap": "Escolher um traço forte de um só livro sem conferir o outro. A questão pede o que separa os dois.",
+  "retrieval": [
+   "Como As meninas conta o passado das personagens?",
+   "Que morte marca cada romance?"
+  ],
+  "transfer": "Exercício autoral: um romance de 300 páginas se passa em uma tarde. O tempo é curto ou longo?",
+  "criteria": [
+   "Curto.",
+   "A história dura uma tarde."
+  ],
+  "difficulty": "hard",
+  "options": [
+   {
+    "id": "a",
+    "text": "a narrativa perpassada por aspectos ligados à sexualidade."
+   },
+   {
+    "id": "b",
+    "text": "a presença da morte, promovendo conflitos psicológicos nas personagens."
+   },
+   {
+    "id": "c",
+    "text": "um grupo de personagens que são apresentados por meio do uso do discurso direto."
+   },
+   {
+    "id": "d",
+    "text": "um procedimento temporal capaz de concentrar a narrativa em curto tempo cronológico."
+   }
+  ],
+  "pages": [
+   9
+  ],
+  "statement": "As questões de 11 a 15 relacionam-se com os livros indicados para este concurso: O encontro marcado, de Fernando Sabino; As meninas, de Lygia Fagundes Telles.\n\nOs romances de Fernando Sabino e Lygia Fagundes Telles apresentam um ponto crucial que os diferencia, que é",
+  "statementComplete": true
+ },
+ {
+  "number": 14,
+  "topicId": "por_lit_contemporanea",
+  "subject": "Português",
+  "chapter": "Prosa Brasileira: 1960-1980",
+  "title": "Magnólia Desmaiada",
+  "concept": "Lia e Lorena usam apelidos ao longo do livro.",
+  "steps": [
+   "B fala de quem arruma um corpo com cuidado: “prepara a freguesa como se não tivesse feito outra coisa na vida”.",
+   "É Lorena, no fim do livro, cuidando do corpo de Ana Clara.",
+   "“Magnólia Desmaiada” é o apelido dela na faculdade: pálida e delicada.",
+   "A e C são falas da mãe de Lorena. D fala de Miguel, o namorado de Lia.",
+   "Alternativa B."
+  ],
+  "trap": "Marcar A ou C por achar que o tom fino é de Lorena. Quem fala de Mieux e do marido Roberto é a mãe dela.",
+  "retrieval": [
+   "Quem são as três meninas?",
+   "O que o apelido diz sobre Lorena?"
+  ],
+  "transfer": "Exercício autoral: qual das três é ligada à luta contra a ditadura?",
+  "criteria": [
+   "Lia.",
+   "O namorado dela, Miguel, está preso."
+  ],
+  "difficulty": "hard",
+  "options": [
+   {
+    "id": "a",
+    "text": "“Estou diferente, Doutor Francis, diferente! Nenhum ressentimento por Mieux, que fique com suas traições, suas mesquinharias, não era melhor nos despedirmos simplesmente, como duas pessoas educadas cuja convivência se tornou impossível?”"
+   },
+   {
+    "id": "b",
+    "text": "“Foi médico, foi padre e agora está sendo a mais perfeita funcionária da agência funerária inspirada em moldes norte-americanos. Sem cansaço, sem desfalecimento prepara a freguesa como se não tivesse feito outra coisa na vida. O apelido na Faculdade é Magnólia Desmaiada.”"
+   },
+   {
+    "id": "c",
+    "text": "“Roberto, meu marido, gostava ele mesmo de escolher a cana, entrava tão verdinha, tão viçosa, entrava viva e saía do outro lado aquele bagaço seco, esfarelado. Nem uma gota de suco, só bagaço.” A vida faz assim com a gente, minha querida, igualzinho.”"
+   },
+   {
+    "id": "d",
+    "text": "“Sabem que você foi preso e torturado, menino corajoso esse Miguel, é preciso ter coragem, bravo, bravo. Sabem que a Silvinha da Flauta foi estuprada com uma espiga de milho, o tira soube do episódio do romance do Faulkner, alguém contou e ele achou genial.”"
+   }
+  ],
+  "pages": [
+   9,
+   10
+  ],
+  "statement": "As questões de 11 a 15 relacionam-se com os livros indicados para este concurso: O encontro marcado, de Fernando Sabino; As meninas, de Lygia Fagundes Telles.\n\nAs meninas protagonistas do romance de Lygia Fagundes Telles são designadas ao longo da narrativa por apelidos.\n\nAssinale a alternativa cujo trecho se refere à personagem Lorena.",
+  "statementComplete": true
+ },
+ {
+  "number": 15,
+  "topicId": "por_lit_contemporanea",
+  "subject": "Português",
+  "chapter": "Prosa Brasileira: 1960-1980",
+  "title": "O narrador de fora",
+  "concept": "O narrador clássico fala em terceira pessoa e sabe o que todos sentem.",
+  "steps": [
+   "Procure o trecho sem “eu” e sem “nós”.",
+   "A: “nossa sala” traz uma personagem que fala. B: “aproveitei”. D: “me levantei”.",
+   "C diz “Lorena adora” e “ali estava a mãe”: alguém de fora conta. É o modelo clássico.",
+   "Repare que ele mostra até o gosto de Lorena.",
+   "Alternativa C."
+  ],
+  "trap": "Marcar A porque começa com “ela”. O “nossa” mostra que quem fala está dentro da história.",
+  "retrieval": [
+   "Quantas vozes narram As meninas?",
+   "Que palavra entrega a narradora em B?"
+  ],
+  "transfer": "Exercício autoral: passe para a terceira pessoa: “Levantei e fui embora.”",
+  "criteria": [
+   "Ela levantou e foi embora.",
+   "Saiu o “eu”."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "“Ela não ouviu. Tem olhos membranosos. Os olhos dos peixes daquela natureza-morta da nossa sala da fazenda.”"
+   },
+   {
+    "id": "b",
+    "text": "“Ela agora falava nos vícios. Aproveitei para encaixar o verso, Oh, Tupã! Que mal te fiz, que assim me colha do furor a seta envenenada?”"
+   },
+   {
+    "id": "c",
+    "text": "“Lorena adora fitas de vampiro, pois ali estava a mãe num esgazeante vestido-camisola, a cara branquíssima, os olhos-sepulcros.”"
+   },
+   {
+    "id": "d",
+    "text": "“Quando levantou o braço (usava uma camiseta sem mangas) me levantei e fui correndo buscar a gilete, pelo amor de Deus, Lião, passa a gilete nessa axila!”"
+   }
+  ],
+  "pages": [
+   9,
+   10
+  ],
+  "statement": "As questões de 11 a 15 relacionam-se com os livros indicados para este concurso: O encontro marcado, de Fernando Sabino; As meninas, de Lygia Fagundes Telles.\n\nLeia o texto do ensaísta Cristóvão Tezza, extraído do posfácio do romance de Lygia Fagundes Telles.\n\n“O narrador de As Meninas não é um organizador à maneira clássica, um olhar soberano que, de fora, estabelece em seus próprios termos a extensão, os limites e o sentido daquilo que cria e descreve. Ao contrário, desde o primeiro momento a narração abdica de seu poder totalizante, que em geral abarca o espaço e o tempo, cria o cenário, a atmosfera e o seu jogo de referências, e nesse mundo mimetizado faz viver suas criaturas.[...] Tudo que se escreve se confina ao olhar íntimo e intransferível de cada uma das personagens principais, mesmo quando terceirizadas pelo narrador.”\n\n(TEZZA, Cristóvão. Posfácio. In: TELLES, Lygia Fagundes. As meninas. São Paulo: Companhia das Letras, 2009, p. 289.)\n\nO trecho do romance em que o narrador se aproxima do modelo clássico e impessoal é:",
+  "statementComplete": true
+ },
+ {
+  "number": 16,
+  "topicId": "ing_01",
+  "subject": "Inglês",
+  "chapter": "Text Comprehension: Global Warming",
+  "title": "A warning system",
+  "concept": "To warn é avisar. O objetivo de um alerta é informar.",
+  "steps": [
+   "O texto diz: “A new alert system will warn the public when high temperatures could damage their health”.",
+   "O governo quer avisar as pessoas em situações de risco. É D.",
+   "A: o sistema não baixa a temperatura. B: fala de mortes e doenças, e não de qualidade de vida em geral.",
+   "C: nada sobre observar o clima do campo.",
+   "Alternativa D."
+  ],
+  "trap": "Marcar B porque “raise awareness” soa certo. O texto fala de um alerta para dias perigosos.",
+  "retrieval": [
+   "Who runs the system?",
+   "What happened on 19 July?"
+  ],
+  "transfer": "Exercício autoral: “The app warns drivers about ice.” O que o app faz?",
+  "criteria": [
+   "Avisa os motoristas.",
+   "Sobre gelo na pista."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "They crave to bring the temperatures down."
+   },
+   {
+    "id": "b",
+    "text": "They wish to raise awareness about life quality."
+   },
+   {
+    "id": "c",
+    "text": "They intend to observe the countryside’s climate."
+   },
+   {
+    "id": "d",
+    "text": "They want to inform the public about emergencies."
+   }
+  ],
+  "pages": [
+   11
+  ],
+  "statement": "Read the following text.\n\nHealth alert system aims to cut heatwave deaths\n\nA new alert system will warn the public when high temperatures could damage their health this summer in England. Run by the UK Health Security Agency and the Met Office, it is aimed at reducing illness and deaths among the most vulnerable.\n\nClimate change is likely to make heatwaves more frequent. UK temperatures rose above 40C for the first time last summer, the country’s fourth warmest, with Coningsby, Lincs, reaching a record 40.3C on 19 July.\n\nLast year was the UK’s warmest - and this century has had 15 of the top 20, with all of the hottest 10 in the past two decades.\n\n(BBC News, 2023.)\n\nMark the correct answer in relation to the British government’s new policy.",
+  "statementComplete": true
+ },
+ {
+  "number": 18,
+  "topicId": "ing_01",
+  "subject": "Inglês",
+  "chapter": "Text Comprehension: Taxonomy and Terminology",
+  "title": "Para que serve uma entrevista",
+  "concept": "Na entrevista, alguém responde o que pensa sobre um assunto.",
+  "steps": [
+   "Há um nome antes de cada fala: DW Akademie pergunta e Gavin Rees responde. É entrevista.",
+   "A função é mostrar a visão dessa pessoa sobre o tema. É A.",
+   "B: o entrevistado dá opinião, e por isso não é neutro. C: só há um convidado. D: descreve um relato.",
+   "O tema é a saúde mental de jornalistas.",
+   "Alternativa A."
+  ],
+  "trap": "Marcar B por ser um site de notícias. O gênero é entrevista: vale a opinião do convidado.",
+  "retrieval": [
+   "Which words show his opinion?",
+   "How is an interview different from a news report?"
+  ],
+  "transfer": "Exercício autoral: que gênero traz “Ingredients” e “Instructions”?",
+  "criteria": [
+   "Receita.",
+   "Serve para ensinar a fazer."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "show one’s vision on a specific matter."
+   },
+   {
+    "id": "b",
+    "text": "provide neutral information on a given topic."
+   },
+   {
+    "id": "c",
+    "text": "promote discussions among experts on a subject."
+   },
+   {
+    "id": "d",
+    "text": "describe facts that happened on an ordinary occasion."
+   }
+  ],
+  "pages": [
+   12
+  ],
+  "statement": "Read the following text in order to answer the questions 18, 19 and 20.\n\nDW Akademie: When we talk about safety for journalists, we often talk about physical protection and frontline situations. Do you think psychological dangers are often ignored?\n\nGavin Rees: When we talk about physical safety, we often talk about making good decisions in very stressful environments. The more we understand about our own psychology, when we are exposed to trauma and violence, the better we can make informed judgements. When journalists get into longer term psychological difficulties, it is very often due to the involvement with trauma-affected populations and feeling overwhelmed by the content. It’s quite easy for journalists to become burned out or jaded or to have all kinds of vulnerabilities that come from working with traumatic content. So, the more we understand about trauma, the more resilient we are likely to be. This isn’t about being self-indulgent and prioritizing our personal feelings over the populations that we are reporting on. It’s actually about understanding the connection between our own psychological state and how effective we are with our job.\n\n(DW Akademie, 2023.)\n\nOne of the main goals of this text genre is to",
+  "statementComplete": true
+ },
+ {
+  "number": 19,
+  "topicId": "ing_01",
+  "subject": "Inglês",
+  "chapter": "Text Comprehension: The Human Brain",
+  "title": "The danger nobody sees",
+  "concept": "O assunto central é o que aparece em todas as respostas.",
+  "steps": [
+   "A pergunta é se os perigos psicológicos “are often ignored”.",
+   "Rees fala de trauma, esgotamento (“burned out”) e conteúdo que pesa.",
+   "Ele quer chamar a atenção para efeitos psicológicos pouco levados a sério. É C.",
+   "A fala só de zonas de guerra. B fala de condições de trabalho. D fala de violência contra jornalistas.",
+   "Alternativa C."
+  ],
+  "trap": "Marcar A por causa de “frontline situations”. Isso está na pergunta, e Rees vai além.",
+  "retrieval": [
+   "What does “burned out” mean?",
+   "Why is it not “self-indulgent” to care about it?"
+  ],
+  "transfer": "Exercício autoral: “This risk is underestimated.” O risco recebe muita ou pouca atenção?",
+  "criteria": [
+   "Pouca.",
+   "Under = abaixo."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "journalist’s current health issues in war zones."
+   },
+   {
+    "id": "b",
+    "text": "journalism poor work conditions in conflict areas."
+   },
+   {
+    "id": "c",
+    "text": "underestimated psychological effects on journalists."
+   },
+   {
+    "id": "d",
+    "text": "symbolic violence acts committed against journalists."
+   }
+  ],
+  "pages": [
+   12
+  ],
+  "statement": "Read the following text in order to answer the questions 18, 19 and 20.\n\nDW Akademie: When we talk about safety for journalists, we often talk about physical protection and frontline situations. Do you think psychological dangers are often ignored?\n\nGavin Rees: When we talk about physical safety, we often talk about making good decisions in very stressful environments. The more we understand about our own psychology, when we are exposed to trauma and violence, the better we can make informed judgements. When journalists get into longer term psychological difficulties, it is very often due to the involvement with trauma-affected populations and feeling overwhelmed by the content. It’s quite easy for journalists to become burned out or jaded or to have all kinds of vulnerabilities that come from working with traumatic content. So, the more we understand about trauma, the more resilient we are likely to be. This isn’t about being self-indulgent and prioritizing our personal feelings over the populations that we are reporting on. It’s actually about understanding the connection between our own psychological state and how effective we are with our job.\n\n(DW Akademie, 2023.)\n\nAccording to the text, Gavin Rees wants to raise awareness to",
+  "statementComplete": true
+ },
+ {
+  "number": 20,
+  "topicId": "ing_01",
+  "subject": "Inglês",
+  "chapter": "Text Comprehension: Taxonomy and Terminology",
+  "title": "So = então",
+  "concept": "“So”, no começo da frase, traz uma conclusão.",
+  "steps": [
+   "Antes, ele explicou que o trauma deixa o jornalista vulnerável.",
+   "“So, the more we understand...”: então, quanto mais entendemos, mais resistimos.",
+   "É uma conclusão parcial, porque o texto segue depois. É B.",
+   "Não há opinião nova (A), comparação (C) nem correção (D).",
+   "Alternativa B."
+  ],
+  "trap": "Marcar C por causa de “the more... the more”. Essa forma mostra que as duas coisas crescem juntas.",
+  "retrieval": [
+   "Translate the sentence.",
+   "Which word could replace “so”?"
+  ],
+  "transfer": "Exercício autoral: complete: “It was late, ___ we went home.”",
+  "criteria": [
+   "so",
+   "Traz o resultado."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "introducing a different opinion."
+   },
+   {
+    "id": "b",
+    "text": "stating a preliminary conclusion."
+   },
+   {
+    "id": "c",
+    "text": "comparing arguments with concepts."
+   },
+   {
+    "id": "d",
+    "text": "updating previously mentioned ideas."
+   }
+  ],
+  "pages": [
+   12
+  ],
+  "statement": "Read the following text in order to answer the questions 18, 19 and 20.\n\nDW Akademie: When we talk about safety for journalists, we often talk about physical protection and frontline situations. Do you think psychological dangers are often ignored?\n\nGavin Rees: When we talk about physical safety, we often talk about making good decisions in very stressful environments. The more we understand about our own psychology, when we are exposed to trauma and violence, the better we can make informed judgements. When journalists get into longer term psychological difficulties, it is very often due to the involvement with trauma-affected populations and feeling overwhelmed by the content. It’s quite easy for journalists to become burned out or jaded or to have all kinds of vulnerabilities that come from working with traumatic content. So, the more we understand about trauma, the more resilient we are likely to be. This isn’t about being self-indulgent and prioritizing our personal feelings over the populations that we are reporting on. It’s actually about understanding the connection between our own psychological state and how effective we are with our job.\n\n(DW Akademie, 2023.)\n\nThe sentence: “So, the more we understand about trauma, the more resilient we are likely to be.” plays a relevant role in the text by",
+  "statementComplete": true
+ },
+ {
+  "number": 21,
+  "topicId": "bio_ecologia",
+  "subject": "Biologia",
+  "chapter": "Introdução à Ecologia",
+  "title": "Vai e volta",
+  "concept": "Interação é troca: um muda o outro.",
+  "steps": [
+   "O texto diz que o homem e o meio “estão em constante interação”.",
+   "O homem muda o ambiente, e o ambiente muda a saúde do homem. É A.",
+   "B: o efeito do clima pode ser ruim, e não só positivo.",
+   "C: a saúde ambiental inclui fatores físicos, químicos e sociais, e não só biológicos. D não está no texto.",
+   "Alternativa A."
+  ],
+  "trap": "Marcar C, que parece definição. A palavra “biológicos”, sozinha, deixa a frase incompleta.",
+  "retrieval": [
+   "Dê um exemplo em que o homem muda o ambiente e adoece.",
+   "O que é “indissociável”?"
+  ],
+  "transfer": "Exercício autoral: o desmatamento aproxima pessoas de mosquitos da mata. Que doença pode surgir?",
+  "criteria": [
+   "Malária ou febre amarela.",
+   "O ambiente mudado volta para a saúde."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "a espécie humana influencia e sofre influência do ambiente de forma tal que a saúde do ecossistema se reflete nas condições de saúde humana."
+   },
+   {
+    "id": "b",
+    "text": "a saúde humana é afetada pelas condições climáticas do ecossistema, as quais se refletem positivamente nas condições de saúde das populações."
+   },
+   {
+    "id": "c",
+    "text": "a saúde ambiental refere-se ao estudo dos fatores biológicos que podem afetar a saúde humana em determinado ecossistema."
+   },
+   {
+    "id": "d",
+    "text": "a percepção racional do homem limita o entendimento das consequências biológicas da exploração do ambiente em prol da saúde humana."
+   }
+  ],
+  "pages": [
+   13
+  ],
+  "statement": "“Saúde ambiental são todos aqueles aspectos da saúde humana, incluindo a qualidade de vida, que estão determinados por fatores físicos, químicos, biológicos, sociais e psicológicos no meio ambiente. Também se refere à teoria e prática de valorar, corrigir, controlar e evitar aqueles fatores do meio ambiente que, potencialmente, possam prejudicar a saúde de gerações atuais e futuras” (OMS, 1993). Podemos dizer que a relação saúde e meio ambiente é indissociável, ou seja, as questões ambientais são parte integrante da saúde. Para compreendermos esta relação homem-meio é importante dizer que eles estão em constante interação.\n\n(Secretaria Municipal de Saúde de Manaus.)\n\nCom base no texto, é CORRETO afirmar que a relação homem-meio se dá porque",
+  "statementComplete": true
+ },
+ {
+  "number": 22,
+  "topicId": "bio_codigo_genetico_sintese",
+  "subject": "Biologia",
+  "chapter": "Divisão Celular",
+  "title": "DNA dobrado e parado",
+  "concept": "O DNA dobra na fase S e fica dobrado em G2.",
+  "steps": [
+   "No gráfico, o DNA sobe de 2X para 4X no trecho 2: é a fase S.",
+   "No trecho 3 ele fica em 4X: já dobrou e a célula se prepara para dividir. É G2.",
+   "No círculo, siga as setas: depois da mitose (I) vem III (G1), depois IV (S) e depois II (G2).",
+   "Então a fase 3 é a II.",
+   "Alternativa B."
+  ],
+  "trap": "Ler o círculo na ordem dos números romanos. Eles não seguem a ordem do ciclo.",
+  "retrieval": [
+   "O que acontece no trecho 4?",
+   "Por que o gráfico chega a X no fim?"
+  ],
+  "transfer": "Exercício autoral: uma célula humana em G1 tem 46 moléculas de DNA. Quantas tem em G2?",
+  "criteria": [
+   "92.",
+   "Cada cromossomo tem duas cromátides."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "à fase I do ciclo celular."
+   },
+   {
+    "id": "b",
+    "text": "à fase II do ciclo celular."
+   },
+   {
+    "id": "c",
+    "text": "à fase III do ciclo celular."
+   },
+   {
+    "id": "d",
+    "text": "à fase IV do ciclo celular."
+   }
+  ],
+  "pages": [
+   13
+  ],
+  "statement": "Os gráficos a seguir representam a quantidade de DNA em uma célula humana e o ciclo de vida de uma célula, respectivamente. (Veja na figura.)\n\nÉ CORRETO afirmar que a fase 3 do gráfico corresponde",
+  "statementComplete": true
+ },
+ {
+  "number": 23,
+  "topicId": "bio_microbiologia",
+  "subject": "Biologia",
+  "chapter": "Procariotos",
+  "title": "Roxa ou rosa?",
+  "concept": "A coloração de Gram separa as bactérias pela parede celular.",
+  "steps": [
+   "O teste é rápido: colore, descolore e olha.",
+   "Ele diz se a parede é Gram-positiva ou Gram-negativa. Isso ajuda a escolher o antibiótico.",
+   "É o que C diz: informação rápida para tratar.",
+   "A: ele não identifica a espécie. B: não mostra metabolismo. D: quem mede a resistência é o antibiograma.",
+   "Alternativa C."
+  ],
+  "trap": "Marcar A. O Gram separa só dois grandes grupos, e não espécies.",
+  "retrieval": [
+   "Qual das duas tem parede mais grossa?",
+   "Por que a penicilina age melhor nas positivas?"
+  ],
+  "transfer": "Exercício autoral: a lâmina ficou rosa. A bactéria é de que tipo?",
+  "criteria": [
+   "Gram-negativa.",
+   "Perdeu o roxo na descoloração."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "proporciona a identificação de espécies bacterianas, permitindo sua classificação em diferentes grupos taxonômicos."
+   },
+   {
+    "id": "b",
+    "text": "possibilita a análise da atividade metabólica das bactérias, permitindo a identificação de seus principais mecanismos de sobrevivência."
+   },
+   {
+    "id": "c",
+    "text": "proporciona informações rápidas sobre o tipo de bactéria em uma infecção, permitindo a adoção de uma estratégia médica eficaz de tratamento."
+   },
+   {
+    "id": "d",
+    "text": "possibilita a análise da resistência bacteriana, permitindo a identificação dos antibióticos aos quais a infecção bacteriana é resistente."
+   }
+  ],
+  "pages": [
+   14
+  ],
+  "statement": "Quando coloridas por um corante adequado e levadas ao microscópio, pode-se diferenciar dois tipos distintos de bactérias: as chamadas Gram-positivas e as Gram-negativas. Elas são assim chamadas porque foi o médico dinamarquês Hans Christian Joachim Gram, em 1884, quem elaborou o processo de colorir e descolorir as bactérias. Bactérias Gram-positivas são aquelas cujas paredes celulares não perdem a cor azul-arroxeada quando submetidas a um processo de descoloração depois de terem sido coloridas pela violeta de genciana. As que assumem um tom róseo-avermelhado quando submetidas ao mesmo processo são ditas Gram-negativas.\n\n(AbcMed.)\n\nÉ CORRETO afirmar que a técnica de identificação bacteriana é importante porque",
+  "statementComplete": true
+ },
+ {
+  "number": 24,
+  "topicId": "bio_microbiologia",
+  "subject": "Biologia",
+  "chapter": "Vírus",
+  "title": "O medo que passou",
+  "concept": "Tratamento controla o HIV, mas não cura.",
+  "steps": [
+   "Com remédios, a aids deixou de matar tanto. Muitos jovens perderam o medo.",
+   "Alguns deixam a camisinha de lado e acham que tratar é simples. É D.",
+   "A diz que há cura, e isso é falso como fato. A frase de D descreve o descuido.",
+   "B e C são falsas: o corpo do jovem não é mais fraco contra o HIV, e o vírus não escolhe idade.",
+   "Alternativa D."
+  ],
+  "trap": "Marcar A. Hoje a maioria sabe que não há cura. O problema é achar que viver com o vírus não muda nada.",
+  "retrieval": [
+   "O que são PrEP e PEP?",
+   "Qual a diferença entre ter HIV e ter aids?"
+  ],
+  "transfer": "Exercício autoral: quem tem HIV e carga viral indetectável transmite o vírus por sexo?",
+  "criteria": [
+   "Não transmite.",
+   "Mas precisa manter o tratamento."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "A ideia de que a qualidade dos tratamentos atuais resulta na cura do indivíduo com a síndrome da imunodeficiência adquirida."
+   },
+   {
+    "id": "b",
+    "text": "Menor resistência do sistema imunológico dos jovens, tornando-os mais suscetíveis à infecção pelo HIV, uma vez que ainda não há maturação dos linfócitos produtores de anticorpos."
+   },
+   {
+    "id": "c",
+    "text": "Recombinação genética viral que confere ao vírus a capacidade de evadir os métodos de prevenção e torna o HIV mais infeccioso para a população da faixa etária de 15 a 24 anos."
+   },
+   {
+    "id": "d",
+    "text": "Negligência com as campanhas de prevenção e a ideia errônea de que o controle da doença não afeta a qualidade de vida do paciente."
+   }
+  ],
+  "pages": [
+   14
+  ],
+  "statement": "Aids avança entre os jovens\n\nDe acordo com o último boletim epidemiológico do Ministério da Saúde, atualmente a epidemia no Brasil está estabilizada, com taxa de detecção em torno de 19,1 casos a cada 100 mil habitantes, com cerca de 41,1 mil novos casos ao ano. No entanto, o levantamento chama a atenção para o aumento em jovens de 15 a 24 anos.\n\nEntre 2006 e 2015, a taxa de incidência nessa faixa etária mais que triplicou, passando de 2,4 para 6,9 casos a cada 100 mil habitantes. Entre os jovens de 20 a 24 anos, a taxa dobrou, passando de 15,9 para 33,1 casos a cada 100 mil habitantes.\n\n(Jornal Nova Metrópole.)\n\nEntre as razões para o aumento da infecção na população mais jovem, pode-se destacar:",
+  "statementComplete": true
+ },
+ {
+  "number": 25,
+  "topicId": "bio_biotecnologia",
+  "subject": "Biologia",
+  "chapter": "Biotecnologia",
+  "title": "Insulina na planta",
+  "concept": "Transgênico recebe um gene de outra espécie no próprio DNA.",
+  "steps": [
+   "Para a planta fazer insulina sempre, o gene humano entra no DNA dela.",
+   "A célula transcreve esse gene em RNA mensageiro, e o ribossomo traduz em insulina. É B.",
+   "A: o RNA mensageiro dura pouco e não passa para as células-filhas.",
+   "C: o ribossomo da planta já serve. D: não precisa haver gene parecido na planta.",
+   "Alternativa B."
+  ],
+  "trap": "Marcar A por saber que o mRNA leva à proteína. Transgênico muda o DNA.",
+  "retrieval": [
+   "Por que uma planta consegue ler um gene humano?",
+   "Que bactéria já faz insulina humana?"
+  ],
+  "transfer": "Exercício autoral: ponha em ordem: proteína, gene, mRNA.",
+  "criteria": [
+   "Gene, mRNA, proteína.",
+   "Transcrição e tradução."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "a sequência de RNA mensageiro transcrito a partir do gene de síntese da insulina humana é inserida nas células do organismo para a síntese proteica nos ribossomos."
+   },
+   {
+    "id": "b",
+    "text": "a sequência de DNA humano contendo o gene para insulina é adicionado ao DNA do organismo, que o expressará na forma de um RNA mensageiro para a síntese da substância."
+   },
+   {
+    "id": "c",
+    "text": "o RNA ribossômico da célula humana deve ser inserido na célula do organismo para conservar a capacidade de síntese da substância de interesse, da mesma forma como ocorre nas células humanas."
+   },
+   {
+    "id": "d",
+    "text": "deve possuir sequência natural de DNA semelhante à sequência humana para diminuir a possibilidade de reações adversas no uso da insulina recombinante pelas pessoas em tratamento de diabetes."
+   }
+  ],
+  "pages": [
+   15
+  ],
+  "statement": "A insulina é um hormônio produzido pelo pâncreas que tem como principal função regular o nível de glicose no sangue. Ela é vital, principalmente, para pessoas com diabetes tipo 1 e algumas com diabetes tipo 2, afinal, pacientes com essas condições não produzem o hormônio em níveis suficientes para o bom funcionamento do organismo. Nesse sentido, a insulina é uma droga crucial para a saúde da população em todo o mundo, mas o custo pode ser um grande obstáculo para algumas pessoas. Entretanto, esse fator pode ser alterado ao longo dos anos com um método que vem, cada vez mais, ganhando força no mercado: o uso de plantas transgênicas.\n\n(CropLife Brasil.)\n\nCom base no texto, para que a planta transgênica produza insulina",
+  "statementComplete": true
+ },
+ {
+  "number": 26,
+  "topicId": "bio_genetica",
+  "subject": "Biologia",
+  "chapter": "Ligação Gênica",
+  "title": "Genes que viajam juntos",
+  "concept": "A 2ª Lei vale para genes em cromossomos diferentes.",
+  "steps": [
+   "Mendel viu que um par de genes não mexe na separação do outro.",
+   "Isso vale quando os genes estão em cromossomos diferentes.",
+   "Se estão no mesmo cromossomo, tendem a ir juntos para o gameta. É C.",
+   "A diz “em todos os casos”, e é falso. B diz “sempre”. D: o cálculo do mono serve de base para o di.",
+   "Alternativa C."
+  ],
+  "trap": "Esquecer a troca de partes (crossing-over). Ela separa alguns genes ligados, mas a proporção 9:3:3:1 some.",
+  "retrieval": [
+   "Que proporção Mendel esperava no di-hibridismo?",
+   "Quantos pares de cromossomos a ervilha tem?"
+  ],
+  "transfer": "Exercício autoral: AB está em um cromossomo e ab no outro, sem crossing-over. Que gametas saem?",
+  "criteria": [
+   "AB e ab.",
+   "Não saem Ab nem aB."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "a segregação dos genes será, em todos os casos, independente e aleatória, dificultando a previsibilidade estatística dos cruzamentos."
+   },
+   {
+    "id": "b",
+    "text": "a segregação dos genes é sempre afetada por fatores ambientais, o que dificultaria a observação das proporções identificadas por Mendel."
+   },
+   {
+    "id": "c",
+    "text": "hoje se sabe que, se dois genes distintos estiverem ligados a um mesmo cromossomo, a segregação de um gene será dependente da segregação do outro."
+   },
+   {
+    "id": "d",
+    "text": "o cálculo utilizado para casos de mono-hibridismo não pode ser aplicado para di-hibridismo."
+   }
+  ],
+  "pages": [
+   15
+  ],
+  "statement": "Na época de Mendel, pouco se sabia sobre a transmissão das características hereditárias, e é impressionante a forma como seu trabalho com ervilhas revolucionou a Biologia e impactou todas as áreas de estudo da saúde. Mendel conseguiu purificar linhagens, estabelecer a relação de dominância e recessividade no que ele chamou de pares de fatores que se segregam na formação dos gametas e, assim, ainda possibilitar um modelo matemático que permite predizer a proporção esperada de determinadas características, conhecendo o genótipo dos pais. E foi além. Ainda trabalhando com ervilhas, Mendel foi capaz de reconhecer que, em um mesmo organismo, a segregação de um par de genes não interfere na segregação de outro par de genes desse mesmo organismo, o que também pôde ser estimado estatisticamente no modelo de cruzamento com di-hibridismo.\n\nNo entanto, sabe-se hoje que, a depender dos caracteres analisados por Mendel, a constatação do que ficou conhecido como 2ª Lei de Mendel poderia ter sido dificultada, porque",
+  "statementComplete": true
+ },
+ {
+  "number": 27,
+  "topicId": "bio_codigo_genetico_sintese",
+  "subject": "Biologia",
+  "chapter": "Ácidos Nucleicos",
+  "title": "O interruptor do gene",
+  "concept": "A epigenética liga e desliga genes sem mudar a sequência.",
+  "steps": [
+   "O texto compara: a molécula se liga perto do gene “como um dedo no interruptor”.",
+   "Ligar o gene é começar a transcrição: fazer o RNA.",
+   "Então o controle é da expressão gênica, na transcrição. É C.",
+   "A e D falam de mudança no DNA, e o texto diz que a sequência não muda. B fala da etapa seguinte, a tradução.",
+   "Alternativa C."
+  ],
+  "trap": "Achar que epigenética é mutação. Na mutação a sequência muda.",
+  "retrieval": [
+   "O que é a metilação do DNA?",
+   "Por que neurônio e pele têm o mesmo DNA e são diferentes?"
+  ],
+  "transfer": "Exercício autoral: um gene muito metilado costuma estar ligado ou desligado?",
+  "criteria": [
+   "Desligado.",
+   "Ele é pouco transcrito."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "mutação sem sentido de alguns genes."
+   },
+   {
+    "id": "b",
+    "text": "tradução de proteínas mais eficientes."
+   },
+   {
+    "id": "c",
+    "text": "expressão gênica a nível transcricional."
+   },
+   {
+    "id": "d",
+    "text": "alteração de alelos entre cromossomos."
+   }
+  ],
+  "pages": [
+   16
+  ],
+  "statement": "Em geral, os genes estão acoplados a pedaços de DNA que não contêm receita para a produção de nada, mas é neles em que determinadas moléculas se conectam e iniciam a ativação daqueles genes, como um dedo no interruptor.\n\nMas como o maquinário da célula sabe onde o interruptor deve ser ligado ou desligado? Com a ajuda de marcações moleculares epigenéticas é possível regular a maneira como o DNA é usado pela célula sem alterar a sequência presente no genoma.\n\n(Superinteressante. Adaptação.)\n\nO fenômeno descrito atua na regulação da",
+  "statementComplete": true
+ },
+ {
+  "number": 28,
+  "topicId": "bio_evolucao",
+  "subject": "Biologia",
+  "chapter": "Mecanismos da Evolução Biológica",
+  "title": "O remédio escolhe",
+  "concept": "O antibiótico não cria a resistência: ele deixa viver quem já a tem.",
+  "steps": [
+   "Em uma população de bactérias, algumas já são resistentes por mutação.",
+   "O antibiótico mata as outras. As resistentes sobram e se multiplicam.",
+   "É seleção, e D diz isso: resistência “já existente em algumas linhagens”.",
+   "A é a ideia de Lamarck: a bactéria não cria resistência porque precisa. B e C também põem o remédio como causa.",
+   "Alternativa D."
+  ],
+  "trap": "Dizer que “a bactéria se acostuma”. Quem muda é a população, e não cada bactéria.",
+  "retrieval": [
+   "Por que parar o remédio antes da hora é perigoso?",
+   "Como uma bactéria passa resistência a outra?"
+  ],
+  "transfer": "Exercício autoral: um inseticida parou de funcionar na lavoura. Explique.",
+  "criteria": [
+   "Já havia insetos resistentes.",
+   "Eles sobraram e tiveram filhotes."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "As bactérias, ao tentarem sobreviver, desenvolvem mecanismos de resistência bacteriana. Essa característica adquirida é então herdada pelas bactérias filhas na geração seguinte."
+   },
+   {
+    "id": "b",
+    "text": "As bactérias da infecção desenvolvem enzimas digestivas que degradam as moléculas do medicamento, utilizando-as como fonte de energia para o crescimento da colônia."
+   },
+   {
+    "id": "c",
+    "text": "O antibiótico induz um aumento de virulência e resistência que leva a perda do efeito após um período prolongado de tratamento, obrigando à substituição do composto."
+   },
+   {
+    "id": "d",
+    "text": "O uso incorreto de antibióticos cria um ambiente de seleção artificial que favorece características adaptativas, como a resistência ao antibiótico já existente em algumas linhagens."
+   }
+  ],
+  "pages": [
+   16
+  ],
+  "statement": "Bactérias que se tornam mais fortes por causa do uso de antibióticos de forma errada. O que pode parecer uma profecia alarmista é, na verdade, uma realidade nos sistemas de saúde de todo o mundo. A resistência aos antimicrobianos, especialmente a resistência aos antibióticos, é um tema que preocupa tanto os países desenvolvidos como os países em desenvolvimento. O problema é mais sério em locais onde o consumo de antibióticos não é bem controlado nem orientado.\n\n(Conselho Regional de Farmácia de Minas Gerais.)\n\nQual é a explicação para o surgimento de bactérias mais resistentes?",
+  "statementComplete": true
+ },
+ {
+  "number": 29,
+  "topicId": "bio_microbiologia",
+  "subject": "Biologia",
+  "chapter": "Vírus",
+  "title": "A chave do coronavírus",
+  "concept": "A proteína S (spike) se encaixa na célula e é o alvo das vacinas.",
+  "steps": [
+   "Na figura, a proteína S fica do lado de fora: é ela que toca a célula.",
+   "As vacinas ensinam o corpo a reconhecer essa proteína. Para isso, ela precisa ter forma estável. É C.",
+   "A: transcriptase reversa é do HIV. O RNA do coronavírus já serve de mensageiro.",
+   "B: quem dá a entrada é a proteína S. D: há a covid longa.",
+   "Alternativa C."
+  ],
+  "trap": "Marcar A por saber que é vírus de RNA. Nem todo vírus de RNA faz DNA.",
+  "retrieval": [
+   "O que +ssRNA quer dizer?",
+   "Por que as variantes escapam em parte da vacina?"
+  ],
+  "transfer": "Exercício autoral: qual destes faz DNA a partir de RNA: gripe, HIV ou covid-19?",
+  "criteria": [
+   "HIV.",
+   "Ele é retrovírus."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "é capaz de transformar a fita simples de RNA em DNA por ação da enzima transcriptase reversa e, então, inseri-lo no DNA do hospedeiro para a síntese das proteínas virais."
+   },
+   {
+    "id": "b",
+    "text": "a estrutura do envelope viral é a principal responsável pela capacidade infectante do vírus."
+   },
+   {
+    "id": "c",
+    "text": "a estabilidade molecular da proteína S é a base para o desenvolvimento de vacinas para combate ao antígeno."
+   },
+   {
+    "id": "d",
+    "text": "após a fase aguda da infecção pode-se afirmar que não há mais riscos à saúde do indivíduo infectado."
+   }
+  ],
+  "pages": [
+   17
+  ],
+  "statement": "Observe a representação a seguir do SARS-CoV-2. (Veja na figura.)\n\nA respeito desse vírus, é CORRETO afirmar que",
+  "statementComplete": true
+ },
+ {
+  "number": 30,
+  "topicId": "bio_genetica",
+  "subject": "Biologia",
+  "chapter": "Alelos Múltiplos e Herança dos Grupos Sanguíneos",
+  "title": "Pai B, filho O",
+  "concept": "Filho O recebe um alelo O de cada um dos pais.",
+  "steps": [
+   "O filho é O: recebeu um Iᴼ da mãe e um do pai.",
+   "O homem é B. Se for IᴮIᴼ, pode dar o Iᴼ.",
+   "A mãe, com IᴬIᴼ, também pode. Então ele pode ser o pai. É C.",
+   "A nega isso. B e D: mãe AB não tem Iᴼ e não pode ter filho O.",
+   "Alternativa C."
+  ],
+  "trap": "Achar que pai B só tem filho B. O alelo O pode estar escondido.",
+  "retrieval": [
+   "Qual é a chance de filho O entre IᴬIᴼ e IᴮIᴼ?",
+   "Por que o exame ABO exclui, mas não prova a paternidade?"
+  ],
+  "transfer": "Exercício autoral: pai AB e filho O. É possível?",
+  "criteria": [
+   "Não.",
+   "O pai AB não tem Iᴼ."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "o homem não poderá ser pai da criança se a mãe tiver genótipo IᴬIᴼ e ele, IᴮIᴼ."
+   },
+   {
+    "id": "b",
+    "text": "o homem poderá ser pai da criança se a mãe for tipo AB."
+   },
+   {
+    "id": "c",
+    "text": "o homem poderá ser pai se a mãe tiver genótipo IᴬIᴼ e ele, IᴮIᴼ."
+   },
+   {
+    "id": "d",
+    "text": "não haverá possibilidade de afirmar que ele não é o pai se a mãe for tipo AB."
+   }
+  ],
+  "pages": [
+   17
+  ],
+  "statement": "Em um caso de contestação de paternidade, um homem argumentou que, com base em um exame de tipagem sanguínea, não poderia ser o pai de uma determinada criança porque, de acordo com a análise laboratorial, a criança possuía sangue tipo O e o pai, B.\n\nDe acordo com a determinação do tipo sanguíneo no sistema ABO,",
+  "statementComplete": true
+ },
+ {
+  "number": 31,
+  "topicId": "bio_fisio_animal",
+  "subject": "Biologia",
+  "chapter": "Embriologia Animal",
+  "title": "Tecido sem vasos",
+  "concept": "O epitélio cobre e protege, mas não tem vasos.",
+  "steps": [
+   "Defesa, secreção, absorção e transporte: é o tecido epitelial.",
+   "Ele não tem vasos sanguíneos. O alimento chega do tecido conjuntivo, por difusão. É B.",
+   "A: a mucosa da boca é interna, e não parte externa do corpo.",
+   "C: o intestino tem uma só camada de células. D: quem prende as células é sobretudo a queratina, nos desmossomos.",
+   "Alternativa B."
+  ],
+  "trap": "Marcar A porque a pele é epitélio. A frase fica errada ao chamar a mucosa oral de revestimento externo.",
+  "retrieval": [
+   "Por que um corte raso na pele não sangra?",
+   "Que folhetos do embrião formam epitélios?"
+  ],
+  "transfer": "Exercício autoral: qual tecido tem células afastadas e muita matriz entre elas?",
+  "criteria": [
+   "O conjuntivo.",
+   "O epitélio é o contrário."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "encontrado no revestimento externo do corpo, como a pele e a mucosa oral."
+   },
+   {
+    "id": "b",
+    "text": "avascular, sendo nutrido por difusão a partir de vasos presentes no tecido conjuntivo."
+   },
+   {
+    "id": "c",
+    "text": "organizado em mais de uma camada, como o intestino, e sustentado por uma lâmina basal contínua."
+   },
+   {
+    "id": "d",
+    "text": "formado por células justapostas, conectadas por junções intercelulares e ligadas principalmente por filamentos de actina."
+   }
+  ],
+  "pages": [
+   18
+  ],
+  "statement": "O organismo humano é basicamente formado por quatro principais tecidos, a saber, epitelial, conjuntivo, muscular e nervoso. Um deles, é fundamental para a defesa do corpo, secreção, absorção, e transporte de substâncias. Acerca das características básicas deste tecido, podemos afirmar que ele é",
+  "statementComplete": true
+ },
+ {
+  "number": 32,
+  "topicId": "bio_zoologia",
+  "subject": "Biologia",
+  "chapter": "Artrópodes: Aracnídeos",
+  "title": "Escorpiã sem macho",
+  "concept": "Na partenogênese, a fêmea tem filhotes sem macho.",
+  "steps": [
+   "Escorpião tem oito patas: é aracnídeo, e não inseto. A sai.",
+   "O escorpião-amarelo tem veneno forte e se reproduz por partenogênese.",
+   "Uma só fêmea pode povoar um bairro. É a preocupação em C.",
+   "B: ele é predador de baratas. D: ele não se alimenta de sangue.",
+   "Alternativa C."
+  ],
+  "trap": "Marcar A. “Peçonhento” está certo, mas “insetos” está errado.",
+  "retrieval": [
+   "Por que o lixo atrai escorpiões?",
+   "O que fazer depois de uma picada?"
+  ],
+  "transfer": "Exercício autoral: dê outro aracnídeo peçonhento do Brasil.",
+  "criteria": [
+   "Aranha-marrom ou armadeira.",
+   "As duas têm oito patas."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "insetos peçonhentos ametábolos que possuem rápido crescimento."
+   },
+   {
+    "id": "b",
+    "text": "presas causadoras de desequilíbrio nas teias alimentares das quais fazem parte."
+   },
+   {
+    "id": "c",
+    "text": "aracnídeos peçonhentos com capacidade de reprodução por partenogênese."
+   },
+   {
+    "id": "d",
+    "text": "animais hematófagos que se escondem em entulhos e frestas e saem à noite para se alimentar."
+   }
+  ],
+  "pages": [
+   18
+  ],
+  "statement": "Durante a época de calor, é comum o aparecimento de escorpiões amarelos (Tityus serrulatus) e o pequeno animal tem se reproduzido em uma proporção fora do que é considerado normal. Segundo Randy Baldresca, biólogo e pesquisador, “Se o acúmulo de lixo permanecer nas ruas, a população continuar mal-informada em como lidar com o animal e o número de edificações for ampliado, a situação vai se agravar”. Segundo o biólogo, o número de escorpiões andando pelas ruas deve aumentar até 70% nos próximos dois anos. O Ministério da Saúde estimou que 74,5 mil pessoas foram picadas por escorpiões em todo o ano de 2015 no Brasil, isso representa um aumento superior a 24% no período de quatro anos.\n\n(Antinsect. Adaptação.)\n\nA preocupação do Ministério da Saúde em relação ao pequeno animal reside no fato de eles serem",
+  "statementComplete": true
+ },
+ {
+  "number": 33,
+  "topicId": "bio_fisio_animal",
+  "subject": "Biologia",
+  "chapter": "Coordenação Endócrina I",
+  "title": "A hipófise pede mais",
+  "concept": "Pouco hormônio da tireoide faz o TSH subir.",
+  "steps": [
+   "Em Hashimoto, anticorpos atacam a tireoide. Ela faz menos T3 e T4.",
+   "A hipófise percebe a falta e manda mais TSH, para estimular a glândula. É B.",
+   "A: falta de iodo é causa de bócio, e não resultado desta doença.",
+   "C: o TRH também sobe, e não cai. D: os anticorpos contra a tireoide aumentam.",
+   "Alternativa B."
+  ],
+  "trap": "Pensar que tudo cai no hipotireoidismo. Caem T3 e T4, mas o TSH sobe.",
+  "retrieval": [
+   "O que é retroalimentação negativa?",
+   "Que sintomas o hipotireoidismo dá?"
+  ],
+  "transfer": "Exercício autoral: no hipertireoidismo, com T4 alto, o que acontece com o TSH?",
+  "criteria": [
+   "Cai.",
+   "A hipófise para de pedir."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "Redução nos níveis de iodo circulante."
+   },
+   {
+    "id": "b",
+    "text": "Aumento dos níveis séricos do hormônio TSH."
+   },
+   {
+    "id": "c",
+    "text": "Redução do hormônio estimulador de tireotrofina."
+   },
+   {
+    "id": "d",
+    "text": "Redução dos níveis de anticorpos antiproteínas específicas da glândula."
+   }
+  ],
+  "pages": [
+   19
+  ],
+  "statement": "A modelo norte-americana Gigi Hadid revelou no início de fevereiro que sofre de uma doença autoimune rara chamada de tireoidite de Hashimoto, popularmente conhecida como síndrome de Hashimoto. [...]\n\nA médica Elaine Stabenow, da clínica Soulleve, explica que a tireoidite de Hashimoto é uma doença autoimune caracterizada pela inflamação crônica da glândula tireoide. “O próprio corpo do paciente passa a não reconhecer como dele as proteínas que constituem a tireoide, então o organismo começa a produzir anticorpos que agem contra as proteínas da glândula e essa ação gera a inflamação crônica”, diz Elaine. [...]\n\n“Essa inflamação crônica, ao longo dos anos, começa a alterar o tecido saudável da tireoide em tecido fibroso, o que efetivamente interrompe a produção destes hormônios pela glândula e uma das consequências dessa alteração acaba sendo o hipotireoidismo”, alerta a médica, que também explica que a tireoidite é diagnosticada através de exames de sangue. [...]\n\n(O Estado de S. Paulo. Adaptação.)\n\nQuais alterações serão observadas nos exames de um paciente com essa doença?",
+  "statementComplete": true
+ },
+ {
+  "number": 34,
+  "topicId": "bio_ecologia",
+  "subject": "Biologia",
+  "chapter": "Biomagnificação",
+  "title": "O mercúrio do peixe",
+  "concept": "O metal passa de um ser para outro e aumenta a cada nível.",
+  "steps": [
+   "A questão pede a forma indireta: pela comida, e não pela água.",
+   "O mercúrio entra no plâncton, passa para o peixe pequeno e depois para o grande.",
+   "A cada nível a concentração sobe. Quem come o peixe grande recebe mais. É C.",
+   "A e B são contato direto. D: essas plantas tiram metal da água, e não o passam pela pele.",
+   "Alternativa C."
+  ],
+  "trap": "Marcar A. Beber água contaminada é contato direto com o ambiente.",
+  "retrieval": [
+   "Por que os ribeirinhos têm mais mercúrio?",
+   "Por que o metal não some do corpo?"
+  ],
+  "transfer": "Exercício autoral: quem tem mais mercúrio: o lambari ou o tucunaré, que come lambaris?",
+  "criteria": [
+   "O tucunaré.",
+   "Ele está mais acima na cadeia."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "ingestão de água contaminada, que aumenta a concentração de metais pesados no corpo."
+   },
+   {
+    "id": "b",
+    "text": "exposição dos indivíduos às águas contaminadas, permitindo que o metal pesado em suspensão penetre ativamente na pele dos banhistas."
+   },
+   {
+    "id": "c",
+    "text": "magnificação trófica, em que a maior concentração contaminante é observada nos topos das cadeias e atingem os seres humanos que se alimentam dos peixes."
+   },
+   {
+    "id": "d",
+    "text": "manipulação de organismos biorremediadores, como aguapés, que retiram metais pesados da água, interrompendo o ciclo bioquímico natural desses elementos."
+   }
+  ],
+  "pages": [
+   19
+  ],
+  "statement": "Estudo realizado pelo LEpiMol (Laboratório de Epidemiologia Molecular) da Ufopa (Universidade Federal do Oeste do Pará), em parceria com a Fiocruz (Fundação Oswaldo Cruz) e o WWF-Brasil, mostrou uma alta taxa de concentração de mercúrio (Hg) no sangue de residentes de áreas urbanas e ribeirinhas da bacia do Baixo Tapajós, no Estado do Pará. O metal, que é utilizado em zonas de garimpo para separar e extrair o ouro, foi encontrado em todos os 462 participantes da pesquisa. Desse total, 75,6% evidenciaram exposição acima do limite de segurança de 10 µg/L estabelecido pela OMS (Organização Mundial da Saúde). […]\n\nDe acordo com o estudo, a prevalência da exposição de mercúrio foi maior na população ribeirinha (90%) do que naquelas que vivem em áreas urbanas (57,1%). Na área urbana, o nível médio de mercúrio era 33,6 ± 36,7 µg/L, enquanto um nível de 55,5 ± 65,7 µg/L foi registrado na área ribeirinha.\n\n(WWF-Brasil.)\n\nAlém da contaminação direta pela interação com o ambiente, a bioacumulação identificada no estudo pode ocorrer de forma indireta devido à",
+  "statementComplete": true
+ },
+ {
+  "number": 35,
+  "topicId": "bio_fisio_animal",
+  "subject": "Biologia",
+  "chapter": "Fisiologia da Sustentação e da Locomoção",
+  "title": "O músculo que engrossa",
+  "concept": "Hipertrofia é a célula ficar maior. Hiperplasia é ter mais células.",
+  "steps": [
+   "O treino de força faz pequenas lesões na fibra muscular.",
+   "No reparo, ela recebe mais actina e miosina e fica mais grossa. É hipertrofia: C.",
+   "A mistura hipertrofia com atrofia, que é o contrário.",
+   "B: o músculo do adulto cresce por fibras maiores, e não por mais fibras. D: “hipotrofia” é diminuir.",
+   "Alternativa C."
+  ],
+  "trap": "Marcar B porque o músculo cresce. O número de fibras quase não muda.",
+  "retrieval": [
+   "Que proteínas aumentam na fibra?",
+   "Por que o músculo diminui quando o braço fica engessado?"
+  ],
+  "transfer": "Exercício autoral: a pele engrossa no calo porque faz mais células. Que nome isso tem?",
+  "criteria": [
+   "Hiperplasia.",
+   "Aumento do número de células."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "hipertrofia muscular, que é causada pela atrofia das fibras musculares estriadas esqueléticas devido ao excesso de atividade física aeróbica."
+   },
+   {
+    "id": "b",
+    "text": "hiperplasia muscular, que ocorre devido ao aumento de células musculares, levando ao aumento da massa muscular."
+   },
+   {
+    "id": "c",
+    "text": "hipertrofia muscular, que resulta de um aumento do tamanho das fibras musculares estriadas esqueléticas em resposta ao treinamento de resistência."
+   },
+   {
+    "id": "d",
+    "text": "hipotrofia muscular, que é caracterizada pelo crescimento do tecido conjuntivo entre as fibras musculares, tornando os músculos mais fortes e mais eficientes."
+   }
+  ],
+  "pages": [
+   20
+  ],
+  "statement": "O fisiculturismo é um dos esportes que mais cresce, atualmente, no Brasil. Diversos atletas de diferentes categorias representarão o país no Olympia (campeonato mais importante de todo o esporte, equivalente à ‘Copa do Mundo’ dos fisiculturistas) deste ano, que acontecerá em Las Vegas no mês de dezembro. [...]\n\nApesar de o volume muscular ser um dos principais fatores para se tornar um campeão, há outros dois critérios de julgamento: o condicionamento, que se dá após os atletas “secarem”, e a chamada “linha”, que inclui a proporcionalidade entre membros do atleta, a simetria do físico apresentado e a estética do conjunto como um todo.\n\n(TV Cultura. Adaptação.)\n\nO volume muscular mencionado pode ser atingido por meio da",
+  "statementComplete": true
+ },
+ {
+  "number": 36,
+  "topicId": "bio_fisio_animal",
+  "subject": "Biologia",
+  "chapter": "Coração e Vasos Sanguíneos",
+  "title": "O coração da perna",
+  "concept": "O músculo aperta a veia, e as válvulas não deixam o sangue voltar.",
+  "steps": [
+   "Na figura, o músculo contraído aperta o vaso, e o sangue sobe.",
+   "O músculo da perna é estriado esquelético. É B.",
+   "A troca o músculo: o liso fica na parede do vaso. C: vaso com válvula é veia, e não arteríola.",
+   "D: as válvulas ajudam a subida. As varizes surgem quando elas falham.",
+   "Alternativa B."
+  ],
+  "trap": "Marcar D. A válvula só fecha contra a descida do sangue.",
+  "retrieval": [
+   "Por que as pernas incham em viagens longas?",
+   "Que vaso leva sangue do coração para a perna?"
+  ],
+  "transfer": "Exercício autoral: por que andar ajuda quem tem má circulação nas pernas?",
+  "criteria": [
+   "A panturrilha contrai.",
+   "Ela empurra o sangue para cima."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "o relaxamento do músculo liso vascular induz o fluxo sanguíneo ascendente em direção ao coração."
+   },
+   {
+    "id": "b",
+    "text": "a contração do músculo estriado esquelético auxilia no retorno do sangue ao coração, movimentando-o contra a gravidade através das veias."
+   },
+   {
+    "id": "c",
+    "text": "o vaso sanguíneo representado é uma arteríola, devido à presença de válvulas semelhantes às cardíacas."
+   },
+   {
+    "id": "d",
+    "text": "a presença das válvulas fornece resistência a passagem do sangue no fluxo ascendente, resultando na formação de varizes."
+   }
+  ],
+  "pages": [
+   20
+  ],
+  "statement": "Observe a imagem a seguir, que apresenta a relação entre a musculatura da perna e os vasos sanguíneos. (Veja na figura.)\n\nCom base na análise da imagem, é CORRETO afirmar que",
+  "statementComplete": true
+ },
+ {
+  "number": 37,
+  "topicId": "bio_fisio_animal",
+  "subject": "Biologia",
+  "chapter": "Fisiologia da Digestão",
+  "title": "Viver sem vesícula",
+  "concept": "O fígado faz a bile. A vesícula só guarda.",
+  "steps": [
+   "Sem a vesícula, o fígado continua a fazer bile. Ela pinga aos poucos no intestino.",
+   "Falta o jato de bile para uma refeição muito gordurosa.",
+   "Por isso a pessoa volta a comer gordura aos poucos, em porções pequenas. É C.",
+   "A: a bile não para. B e D: os lipídios ainda são absorvidos.",
+   "Alternativa C."
+  ],
+  "trap": "Marcar A por achar que a vesícula faz a bile. Ela só guarda e concentra.",
+  "retrieval": [
+   "O que a bile faz com a gordura?",
+   "A bile tem enzimas?"
+  ],
+  "transfer": "Exercício autoral: qual órgão faz a lipase que quebra a gordura?",
+  "criteria": [
+   "O pâncreas.",
+   "A bile só separa a gordura em gotas."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "a interrupção da produção da bile, fluido digestivo necessário para a emulsificação de gorduras, levando a uma restrição de alimentos gordurosos, já que não ocorrerá mais absorção de gorduras no intestino."
+   },
+   {
+    "id": "b",
+    "text": "um tratamento de reposição hormonal de testosterona e estrogênio, uma vez que, sem a vesícula biliar, não haverá absorção dos lipídios necessários para a síntese desses hormônios."
+   },
+   {
+    "id": "c",
+    "text": "uma readaptação alimentar, que pressupõe o corte de alimentos gordurosos e sua reinserção em pequenas porções para que a bile, produzida no fígado, atue sobre uma menor quantidade de lipídios."
+   },
+   {
+    "id": "d",
+    "text": "que o paciente desenvolva uma rotina menos ativa, uma vez que a cirurgia reduz consideravelmente a absorção dos lipídios, nutrientes energéticos de maior importância para o organismo."
+   }
+  ],
+  "pages": [
+   21
+  ],
+  "statement": "Popularmente conhecida como pedras na vesícula, a colelitíase se dá quando há formação de cálculos formados por componentes do suco biliar na vesícula. Segundo uma pesquisa publicada em 2016 pelo World Journal of Emergency Surgery, entre 10% e 15% dos habitantes de países desenvolvidos terão pedras na vesícula, mas somente 20% desses pacientes apresentarão algum sintoma. Cólicas afetam entre 1% e 4% das pessoas com cálculos, ainda segundo o artigo.\n\n(Revista Eu Sem Fronteiras.)\n\nA retirada da vesícula biliar pode ocorrer em situações em que o cálculo gera uma inflamação. Como consequência dessa intervenção, espera-se",
+  "statementComplete": true
+ },
+ {
+  "number": 38,
+  "topicId": "bio_fisio_animal",
+  "subject": "Biologia",
+  "chapter": "Fisiologia da Digestão",
+  "title": "Fibra que protege",
+  "concept": "Fator de comportamento é o que a pessoa pode mudar, como a comida.",
+  "steps": [
+   "O texto diz que 30% dos casos vêm de “fatores comportamentais”.",
+   "Comer mais fibras é comportamento: o intestino funciona melhor e os resíduos ficam menos tempo lá. É A.",
+   "B fala de colágeno, que não é a causa do câncer.",
+   "C: não existe essa vacina de comportamento. D: o exame acha o risco, mas não muda o comportamento.",
+   "Alternativa A."
+  ],
+  "trap": "Marcar D. Exame é importante, mas a pergunta é sobre os 30% ligados aos hábitos.",
+  "retrieval": [
+   "Que outros hábitos aumentam o risco?",
+   "Nós digerimos a celulose?"
+  ],
+  "transfer": "Exercício autoral: cite dois alimentos ricos em fibras.",
+  "criteria": [
+   "Feijão e aveia.",
+   "Frutas com casca também."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "pela escolha de alimentos ricos em fibras alimentares, que ajudam a reduzir a absorção de gorduras, colesterol e açúcares, além de contribuir para a remoção de resíduos digestivos, prevenindo constipação e doença diverticular."
+   },
+   {
+    "id": "b",
+    "text": "pela adoção de uma dieta rica em antioxidantes, que deve proteger o trato gastrointestinal da degradação de colágeno provocada por radicais livres, inibindo o surgimento de células tumorais."
+   },
+   {
+    "id": "c",
+    "text": "pela sensibilização autoimune contra fatores oncológicos do próprio corpo, induzida por estratégias ativas de contato com antígenos para a produção de células de memória responsáveis pela produção de anticorpos."
+   },
+   {
+    "id": "d",
+    "text": "pela realização periódica de exames de detecção do risco genético de um indivíduo desenvolver a doença, ainda que com boa alimentação, bem como pesquisa familiar pela procura de casos nas gerações anteriores."
+   }
+  ],
+  "pages": [
+   21
+  ],
+  "statement": "[...] em 2030, a despesa do Sistema Único de Saúde (SUS) com pacientes diagnosticados com câncer de intestino que desenvolveram a doença devido à exposição a fatores de risco evitáveis, vai ser 88% maior do que o valor gasto em 2018. Há três anos (2018), o SUS desembolsou aproximadamente R$545 milhões com procedimentos hospitalares e ambulatoriais para atender pacientes com câncer colorretal, com 30 anos ou mais. Para 2030, o INCA projeta que esse gasto poderá chegar a R$1 bilhão.\n\nNo Brasil, o câncer colorretal é o terceiro mais incidente na população. São, aproximadamente, 40 mil novos casos diagnosticados por ano, entre homens e mulheres. Desse total, cerca de 30% ocorrem devido a fatores comportamentais [...].\n\n(Instituto Nacional de Câncer.)\n\nDe acordo com a estimativa, é CORRETO afirmar que 30% dos casos esperados poderão ser evitados",
+  "statementComplete": true
+ },
+ {
+  "number": 39,
+  "topicId": "bio_codigo_genetico_sintese",
+  "subject": "Biologia",
+  "chapter": "Divisão Celular",
+  "title": "Copiar com pressa",
+  "concept": "Na fase S o DNA é copiado. Erro ali vira mutação.",
+  "steps": [
+   "O DNA dobra na fase S. A sai, porque põe a cópia em G1.",
+   "Se a cópia é rápida demais, os erros não são corrigidos.",
+   "As mutações podem soltar o freio da divisão. É C.",
+   "B e D descrevem falhas na divisão, mas a causa citada no texto são as mutações no DNA.",
+   "Alternativa C."
+  ],
+  "trap": "Marcar D. Separar mal os cromossomos é comum em tumores, mas o texto fala de alteração no DNA.",
+  "retrieval": [
+   "O que faz a proteína p53?",
+   "O que é metástase?"
+  ],
+  "transfer": "Exercício autoral: em que fase um remédio que impede a cópia do DNA age?",
+  "criteria": [
+   "Na fase S.",
+   "Muitos quimioterápicos fazem isso."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "fase G1, a duplicação do DNA ocorre lentamente atrasando o ciclo celular."
+   },
+   {
+    "id": "b",
+    "text": "telófase, a citocinese ocorre de maneira irregular alterando a função da célula."
+   },
+   {
+    "id": "c",
+    "text": "fase S, a síntese do DNA é realizada de maneira acelerada impedindo correções."
+   },
+   {
+    "id": "d",
+    "text": "anáfase, as cromátides não são separadas gerando células com mais cromossomos."
+   }
+  ],
+  "pages": [
+   22
+  ],
+  "statement": "O câncer é causado por alterações da estrutura genética (DNA) das células, as chamadas mutações. Cada célula sadia possui instruções de como devem proceder, ou seja como crescer e se dividir, o período de funcionamento e de sua morte. Na presença de qualquer erro nestas instruções pode surgir uma célula alterada que se torna cancerígena. Sendo assim, essas células cancerosas apresentam quatro características que as distinguem das células normais: proliferação descontrolada, diferenciação e perda de função, poder de invasão e capacidade de sofrer metástases.\n\n(Instituto Nacional de Câncer. Adaptação.)\n\nEssa proliferação descontrolada pode ser provocada por erros no ciclo celular na",
+  "statementComplete": true
+ },
+ {
+  "number": 41,
+  "topicId": "fis_fisica_moderna",
+  "subject": "Física",
+  "chapter": "Noções Básicas de Física Quântica",
+  "title": "As cores do hidrogênio",
+  "concept": "O salto maior dá mais energia e onda mais curta.",
+  "steps": [
+   "Salto de n = 4 para 2: 3,40 − 0,85 = 2,55 eV. De 3 para 2: 3,40 − 1,51 = 1,89 eV.",
+   "λ = h · c ÷ ΔE. Em cima: 6,6·10⁻³⁴ · 3,0·10⁸ = 1,98·10⁻²⁵.",
+   "2,55 eV = 4,08·10⁻¹⁹ J: λ ≈ 485 nm, azul.",
+   "1,89 eV ≈ 3,02·10⁻¹⁹ J: λ ≈ 655 nm, vermelha.",
+   "Alternativa D."
+  ],
+  "trap": "Esquecer de passar eV para joule. Sem isso, λ sai com um valor absurdo.",
+  "retrieval": [
+   "Qual salto tem mais energia?",
+   "O salto até n = 1 dá luz visível?"
+  ],
+  "transfer": "Exercício autoral: um fóton tem λ = 600 nm. Que cor ele tem na tabela?",
+  "criteria": [
+   "Laranja.",
+   "Está entre 590 e 620 nm."
+  ],
+  "difficulty": "hard",
+  "options": [
+   {
+    "id": "a",
+    "text": "azul e violeta."
+   },
+   {
+    "id": "b",
+    "text": "laranja e azul."
+   },
+   {
+    "id": "c",
+    "text": "verde e laranja."
+   },
+   {
+    "id": "d",
+    "text": "azul e vermelha."
+   }
+  ],
+  "pages": [
+   23
+  ],
+  "statement": "A espectroscopia é uma técnica muito útil em diversos segmentos científicos, em especial na astronomia, pois é capaz de identificar a constituição de astros com base na radiação eletromagnética emitida por eles. Por exemplo, a figura a seguir mostra os primeiros níveis de energia de um átomo de hidrogênio e os comprimentos de onda associados às radiações visíveis. (Veja os níveis na figura.)\n\nCor e comprimento de onda:\n• violeta: 380-450 nm\n• azul: 450-495 nm\n• verde: 495-570 nm\n• amarelo: 570-590 nm\n• laranja: 590-620 nm\n• vermelho: 620-750 nm\n\nSempre que um elétron saltar de um nível para um de menor energia, ele irá emitir um fóton com frequência característica, relacionada à diferença de energia entre esses dois níveis, dada pela equação ΔE = h · f, sendo h a constante de Planck (6,6·10⁻³⁴ m² · kg/s). Dentre os diversos possíveis saltos eletrônicos do átomo de hidrogênio, os dois destacados pelas setas irão produzir radiação no espectro visível.\n\nSabendo-se que 1 eV equivale a 1,6·10⁻¹⁹ J e que a velocidade da luz é c = 3,0·10⁸ m/s, ao observar um astro rico em hidrogênio, espera-se observar as cores",
+  "statementComplete": true
+ },
+ {
+  "number": 42,
+  "topicId": "fis_calorimetria",
+  "subject": "Física",
+  "chapter": "Temperatura, Calor e seus Mecanismos de Transferência",
+  "title": "Levar o calor embora",
+  "concept": "Bom condutor deixa o calor passar depressa.",
+  "steps": [
+   "O dissipador tira calor do processador e leva até as aletas.",
+   "Dentro do metal, o calor anda por condução. Quanto maior a condutividade, mais rápido ele sai. É D.",
+   "A e B: guardar muito calor não ajuda a levá-lo embora.",
+   "C: o processador não chega perto da fusão de metais.",
+   "Alternativa D."
+  ],
+  "trap": "Marcar B. Capacidade térmica diz quanto calor o corpo guarda, e não a pressa com que ele passa.",
+  "retrieval": [
+   "Por que o dissipador tem muitas aletas?",
+   "Como o calor sai das aletas para o ar?"
+  ],
+  "transfer": "Exercício autoral: a colher de metal parece mais fria que a de pau, na mesma sala. Por quê?",
+  "criteria": [
+   "O metal conduz melhor.",
+   "Ele tira calor da mão mais depressa."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "calor específico."
+   },
+   {
+    "id": "b",
+    "text": "capacidade térmica."
+   },
+   {
+    "id": "c",
+    "text": "temperatura de fusão."
+   },
+   {
+    "id": "d",
+    "text": "condutividade térmica."
+   }
+  ],
+  "pages": [
+   24
+  ],
+  "statement": "A foto a seguir mostra um dissipador de calor, um componente que tem como função receber o calor do processador de um computador e dissipá-lo para região ao redor. Note que ele é composto por várias estruturas, que tem como objetivo aumentar a superfície de contato e interação com o ar.\n\nÉ CORRETO afirmar que a característica fundamental para um dissipador eficiente é ser feito com um material de grande",
+  "statementComplete": true
+ },
+ {
+  "number": 43,
+  "topicId": "fis_circuitos",
+  "subject": "Física",
+  "chapter": "Geradores",
+  "title": "A bateria envelhecida",
+  "concept": "Em série, as resistências se somam: U = ε − (r + r_inc) · i.",
+  "steps": [
+   "Do gráfico, r = 0,4 Ω, e no começo r_inc = 0. Então ε = 15 + 0,4 · 5 = 17 V.",
+   "O circuito externo vale R = 15 ÷ 5 = 3 Ω.",
+   "60% de 15 V = 9 V. A corrente passa a ser 9 ÷ 3 = 3 A.",
+   "17 = 9 + (0,4 + r_inc) · 3. Então r_inc ≈ 2,3 Ω. No gráfico, isso fica junto da marca 12 do eixo.",
+   "Alternativa B."
+  ],
+  "trap": "Manter a corrente em 5 A. Ela cai quando a resistência sobe. Repare também que o eixo dos meses pula do 4 para o 8.",
+  "retrieval": [
+   "Por que o resistor externo não muda?",
+   "Que tensão a bateria daria com r_inc = 4,8 Ω?"
+  ],
+  "transfer": "Exercício autoral: ε = 12 V, r = 1 Ω e R = 5 Ω. Qual é a tensão nos polos?",
+  "criteria": [
+   "i = 12 ÷ 6 = 2 A.",
+   "U = 10 V."
+  ],
+  "difficulty": "hard",
+  "options": [
+   {
+    "id": "a",
+    "text": "11."
+   },
+   {
+    "id": "b",
+    "text": "12."
+   },
+   {
+    "id": "c",
+    "text": "13."
+   },
+   {
+    "id": "d",
+    "text": "16."
+   }
+  ],
+  "pages": [
+   24
+  ],
+  "statement": "É muito comum que ao longo da vida útil de baterias ocorram incrustações em suas estruturas internas que acabam por comprometer o uso delas. A figura a seguir mostra a evolução da resistência devido às incrustações da bateria utilizada em uma embarcação de pesca e, dessa forma, exposta à maresia ao longo dos meses de uso, o que acelerou muito o processo. (Veja o gráfico na figura. Nele, r é a resistência interna da bateria e r_inc é a resistência das incrustações.)\n\nInicialmente, ao ser conectada ao circuito externo, a bateria era capaz de fornecer 15 V entre seus polos e uma corrente elétrica de 5 A.\n\nConsiderando-se que não haverá alterações no sistema além do aumento da resistência devido às incrustações na bateria, o tempo aproximado, em meses, para que a bateria forneça uma tensão equivalente a 60% da inicial é",
+  "statementComplete": true
+ },
+ {
+  "number": 44,
+  "topicId": "fis_gravitacao_circular",
+  "subject": "Física",
+  "chapter": "Balística",
+  "title": "O lançamento do recorde",
+  "concept": "O alcance é maior a 45°: A = v² ÷ g.",
+  "steps": [
+   "Velocidade mínima pede o ângulo que mais ajuda: 45°.",
+   "Com ele, A = v² ÷ g.",
+   "v² = 12,63 · 9,807 ≈ 124.",
+   "v ≈ 11,1 m/s: cerca de 11.",
+   "Alternativa C."
+  ],
+  "trap": "Usar v² = 2 · g · A, da queda livre. Dá 15,7, perto de D.",
+  "retrieval": [
+   "Por que 45° dá o maior alcance?",
+   "A altura da mão mudaria o resultado para mais ou para menos?"
+  ],
+  "transfer": "Exercício autoral: com g = 10 m/s² e v = 20 m/s a 45°, qual é o alcance?",
+  "criteria": [
+   "400 ÷ 10.",
+   "40 m."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "5."
+   },
+   {
+    "id": "b",
+    "text": "8."
+   },
+   {
+    "id": "c",
+    "text": "11."
+   },
+   {
+    "id": "d",
+    "text": "16."
+   }
+  ],
+  "pages": [
+   25
+  ],
+  "statement": "É o nível de competitividade que tornou-se comum na carreira de Wallace, paratleta de arremesso de peso, que foi o número 1 do ranking mundial em 2021 e em 2022 apareceu em segundo lugar. Outro dado no seu currículo é o recorde na Paralimpíada de Tóquio 2020, quando atingiu a marca de 12,63 metros.\n\n(FABER, G.; BRUM, M. Yahoo Esportes, 2023.)\n\nDesconsiderando-se a altura inicial do lançamento e sendo g = 9,807 m/s² a aceleração da gravidade, a velocidade mínima, em m/s, com a qual Wallace lançou o peso para garantir a quebra do recorde foi aproximadamente igual a",
+  "statementComplete": true
+ },
+ {
+  "number": 45,
+  "topicId": "fis_estatica",
+  "subject": "Física",
+  "chapter": "Hidrostática: Densidade e Pressão",
+  "title": "Saturno no lago",
+  "concept": "Boia quem tem densidade menor que a da água.",
+  "steps": [
+   "No limite, a densidade de Saturno é igual à da água: 1 kg/L = 1.000 kg/m³.",
+   "Raio: 58 mil km = 5,8 · 10⁷ m.",
+   "Volume: 4/3 · 3,14 · (5,8 · 10⁷)³ ≈ 8,2 · 10²³ m³.",
+   "Massa: 8,2 · 10²³ · 10³ ≈ 8,2 · 10²⁶ kg. A mais próxima é B.",
+   "Alternativa B."
+  ],
+  "trap": "Esquecer o 4/3 da esfera ou usar o raio em quilômetros. Passe tudo para metros.",
+  "retrieval": [
+   "Por que Júpiter afundaria?",
+   "Quantos litros há em 1 m³?"
+  ],
+  "transfer": "Exercício autoral: um corpo de 2 m³ tem 1.500 kg. Ele boia na água?",
+  "criteria": [
+   "750 kg/m³.",
+   "Boia."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "4,0 · 10²⁶."
+   },
+   {
+    "id": "b",
+    "text": "8,1 · 10²⁶."
+   },
+   {
+    "id": "c",
+    "text": "2,4 · 10²⁷."
+   },
+   {
+    "id": "d",
+    "text": "6,4 · 10²⁷."
+   }
+  ],
+  "pages": [
+   25
+  ],
+  "statement": "Um fato bastante interessante a respeito de Saturno é que, mesmo sendo o segundo maior planeta do sistema solar, caso fosse possível colocá-lo sobre as águas de um lago, ele boiaria. Já Júpiter, o maior planeta do sistema solar, afundaria.\n\nConsiderando-se π = 3,14, sabendo-se que a densidade da água do lago é 1 kg/L e o raio de Saturno é de aproximadamente 58 mil km, sua massa, em kg, deve ser no máximo igual a",
+  "statementComplete": true
+ },
+ {
+  "number": 46,
+  "topicId": "qui_termoquimica",
+  "subject": "Química",
+  "chapter": "Termoquímica I",
+  "title": "Descer libera, subir absorve",
+  "concept": "No diagrama, seta para cima absorve energia: ΔH positivo.",
+  "steps": [
+   "Vaporizar é ir do líquido para o gás: a seta sobe, +44 kJ.",
+   "Absorve calor: é endotérmico. É B.",
+   "A: a fusão é +7 kJ, endotérmica. C: sublimar dá 7 + 44 = 51 kJ, mas também é endotérmica.",
+   "D: formar água líquida libera 286 kJ. Isso é exotérmico.",
+   "Alternativa B."
+  ],
+  "trap": "Conferir só o número. Em A, C e D os valores estão certos, mas o nome do processo está trocado.",
+  "retrieval": [
+   "Por que suar refresca o corpo?",
+   "Qual é o ΔH da solidificação?"
+  ],
+  "transfer": "Exercício autoral: qual é o ΔH quando 1 mol de vapor vira gelo?",
+  "criteria": [
+   "−44 − 7.",
+   "−51 kJ."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "a entalpia de fusão da água é um processo do tipo exotérmico, porque libera energia na forma de calor de valor igual a 7 kJ."
+   },
+   {
+    "id": "b",
+    "text": "o calor absorvido no processo de vaporização da água é igual a 44 kJ e é classificado como um processo do tipo endotérmico."
+   },
+   {
+    "id": "c",
+    "text": "o valor da variação da entalpia para o processo de sublimação da água é igual a 51 kJ e é classificado como um processo do tipo exotérmico."
+   },
+   {
+    "id": "d",
+    "text": "a produção de 1 mol de água líquida a partir de H₂ e O₂ libera 286 kJ de calor e, portanto, pode ser classificada como uma reação do tipo endotérmica."
+   }
+  ],
+  "pages": [
+   26
+  ],
+  "statement": "O diagrama de entalpia a seguir apresenta as transformações de vapor de água H₂O(g), da água líquida H₂O(ℓ), da água sólida H₂O(s) e das substâncias simples que originam a substância água. (Veja o diagrama na figura.)\n\n(USP. Adaptação.)\n\nCom base nesse diagrama, é CORRETO afirmar que",
+  "statementComplete": true
+ },
+ {
+  "number": 47,
+  "topicId": "qui_inorganica",
+  "subject": "Química",
+  "chapter": "Química Inorgânica",
+  "title": "A névoa branca",
+  "concept": "Base mais ácido dá sal.",
+  "steps": [
+   "Os dois gases entram pelas pontas do tubo: NH₃ e HCℓ. São os reagentes.",
+   "Onde eles se encontram, surge o sólido branco NH₄Cℓ. É o produto.",
+   "NH₃(g) + HCℓ(g) → NH₄Cℓ(s). É C.",
+   "A, B e D põem o sal como reagente ou um gás como produto.",
+   "Alternativa C."
+  ],
+  "trap": "Inverter a equação. O que se forma, a névoa, fica depois da seta.",
+  "retrieval": [
+   "Por que não se forma água?",
+   "Qual gás anda mais depressa no tubo?"
+  ],
+  "transfer": "Exercício autoral: escreva a reação de NH₃ com HBr.",
+  "criteria": [
+   "NH₃ + HBr → NH₄Br.",
+   "Brometo de amônio."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "NH₄Cℓ(s) + NH₃(g) → HCℓ(g)"
+   },
+   {
+    "id": "b",
+    "text": "NH₄Cℓ(s) + HCℓ(g) → NH₃(g)"
+   },
+   {
+    "id": "c",
+    "text": "NH₃(g) + HCℓ(g) → NH₄Cℓ(s)"
+   },
+   {
+    "id": "d",
+    "text": "NH₃(g) → NH₄Cℓ(s) + HCℓ(g)"
+   }
+  ],
+  "pages": [
+   26
+  ],
+  "statement": "A reação de neutralização da amônia com cloreto de hidrogênio em fase gasosa resulta em finas partículas de cloreto de amônio dispersas no ar, formando uma névoa conforme ilustrado na figura a seguir:\n\n(Química Nova.)\n\nA equação que representa CORRETAMENTE a reação química que leva à formação da névoa é:",
+  "statementComplete": true
+ },
+ {
+  "number": 48,
+  "topicId": "qui_organica_fundamentos",
+  "subject": "Química",
+  "chapter": "Isomeria",
+  "title": "Mesmo lado ou lados opostos",
+  "concept": "Isomeria geométrica: os grupos ficam do mesmo lado ou em lados opostos da dupla.",
+  "steps": [
+   "As duas figuras têm os mesmos átomos e as mesmas ligações.",
+   "Muda só a posição no espaço, em volta da dupla: uma é cis, e a outra, trans.",
+   "Isso é isomeria geométrica. É C.",
+   "Não há carbono quiral (A), nem troca de função (B), nem dupla em outro lugar (D).",
+   "Alternativa C."
+  ],
+  "trap": "Marcar D por ver o grupo em outro lugar. Posição é mudar o número do carbono.",
+  "retrieval": [
+   "Por que a dupla não deixa girar?",
+   "Qual das duas é a borracha natural?"
+  ],
+  "transfer": "Exercício autoral: o but-2-eno tem isomeria geométrica? E o but-1-eno?",
+  "criteria": [
+   "O but-2-eno tem.",
+   "O but-1-eno não: um carbono tem dois H."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "Isomeria óptica."
+   },
+   {
+    "id": "b",
+    "text": "Isomeria de função."
+   },
+   {
+    "id": "c",
+    "text": "Isomeria geométrica."
+   },
+   {
+    "id": "d",
+    "text": "Isomeria de posição."
+   }
+  ],
+  "pages": [
+   27
+  ],
+  "statement": "O látex, ou borracha natural, pode ser aplicada em diversos materiais, como preservativos e luvas cirúrgicas. Trata-se de um polímero constituído por monômeros de poli-isopreno. Essa molécula pode ser encontrada na natureza nas duas formas especificadas a seguir: (Veja na figura.)\n\nAnalise a estrutura desses isômeros e assinale a opção que representa o tipo de isomeria observado para essas moléculas.",
+  "statementComplete": true
+ },
+ {
+  "number": 49,
+  "topicId": "qui_oxirreducao",
+  "subject": "Química",
+  "chapter": "Processos de Oxirredução",
+  "title": "Quem reduz o ferro",
+  "concept": "O agente redutor dá elétrons e se oxida.",
+  "steps": [
+   "O ferro vai de +3 a 0: ganha elétrons, é reduzido.",
+   "O carbono do CO vai de +2 a +4: perde elétrons, é oxidado.",
+   "Quem se oxida causa a redução do outro: o CO é o agente redutor. É A.",
+   "B: o CO é oxidado. C: o Fe₂O₃ é o oxidante. D: o óxido é reduzido, e não oxidado.",
+   "Alternativa A."
+  ],
+  "trap": "Achar que o agente redutor é quem é reduzido. É o contrário: ele reduz o outro.",
+  "retrieval": [
+   "Quantos elétrons cada ferro ganha?",
+   "De onde vem o CO no alto-forno?"
+  ],
+  "transfer": "Exercício autoral: em Zn + Cu²⁺ → Zn²⁺ + Cu, quem é o redutor?",
+  "criteria": [
+   "O zinco.",
+   "Ele perde elétrons."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "monóxido de carbono é o agente que causa redução do minério de ferro a ferro metálico."
+   },
+   {
+    "id": "b",
+    "text": "oxigênio é removido do minério de ferro e adicionado ao monóxido de carbono, que é “reduzido”."
+   },
+   {
+    "id": "c",
+    "text": "óxido de ferro (III) é o agente redutor porque doou um átomo de oxigênio para o monóxido de carbono."
+   },
+   {
+    "id": "d",
+    "text": "óxido de ferro (III) é oxidado pelo monóxido de carbono, alterando o seu número de oxidação para zero."
+   }
+  ],
+  "pages": [
+   27
+  ],
+  "statement": "É sabido que, historicamente, as civilizações aprenderam a transformar sulfetos e óxidos metálicos em metais, isto é, “reduzir” o minério ao metal. Um exemplo que se pratica na atualidade é a redução do óxido de ferro (III) com o monóxido de carbono para formar o ferro metálico, conforme descrito na reação a seguir:\n\nFe₂O₃(s) + 3 CO(g) → 2 Fe(s) + 3 CO₂(g)\n\nEssa é uma reação de oxirredução, na qual o",
+  "statementComplete": true
+ },
+ {
+  "number": 50,
+  "topicId": "qui_eletroquimica",
+  "subject": "Química",
+  "chapter": "Introdução ao Estudo das Pilhas e Baterias",
+  "title": "O carro que solta água",
+  "concept": "Em toda pilha: oxidação no ânodo, redução no cátodo.",
+  "steps": [
+   "O hidrogênio é o combustível. Ele perde elétrons no ânodo.",
+   "O oxigênio ganha elétrons no cátodo e forma água. É C.",
+   "A: eletrólise é o caminho inverso, e gasta energia. B: não há carbono, então não sai CO₂.",
+   "D: o combustível é o H₂, e não o O₂.",
+   "Alternativa C."
+  ],
+  "trap": "Marcar A por ver água e eletricidade juntas. Na célula, a água se forma; na eletrólise, ela se quebra.",
+  "retrieval": [
+   "Por onde passam os elétrons?",
+   "E por onde passam os íons H⁺?"
+  ],
+  "transfer": "Exercício autoral: escreva a reação global da célula.",
+  "criteria": [
+   "2 H₂ + O₂ → 2 H₂O.",
+   "Só sai água."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "a eletrólise da água ocorre durante o funcionamento da célula a combustível."
+   },
+   {
+    "id": "b",
+    "text": "H₂O e CO₂ são produzidos durante a transformação da energia química em elétrica."
+   },
+   {
+    "id": "c",
+    "text": "o combustível é oxidado no ânodo, enquanto o gás oxigênio é reduzido no cátodo."
+   },
+   {
+    "id": "d",
+    "text": "o combustível é o gás oxigênio, e a reação global é a combustão do hidrogênio."
+   }
+  ],
+  "pages": [
+   28
+  ],
+  "statement": "Uma alternativa viável para a redução da emissão de gases poluentes é o investimento em veículos elétricos. Existem diversos modelos de carros elétricos, sendo que alguns deles utilizam baterias recarregáveis como fonte de energia, e outros são movidos a células a combustíveis. Um tipo de célula a combustível aproveita a reação entre gás hidrogênio (H₂(g)) e gás oxigênio (O₂(g)), formando água líquida (H₂O(ℓ)), conforme segue o esquema. (Veja o esquema na figura.)\n\nSobre essa célula a combustível, é CORRETO afirmar que",
+  "statementComplete": true
+ },
+ {
+  "number": 51,
+  "topicId": "qui_organica_fundamentos",
+  "subject": "Química",
+  "chapter": "Isomeria",
+  "title": "Os centros do captopril",
+  "concept": "Carbono quiral tem quatro ligantes diferentes. Com n deles, há até 2ⁿ isômeros.",
+  "steps": [
+   "Procure carbonos com quatro grupos diferentes.",
+   "Um é o que tem o CH₃, ao lado da carbonila: H, CH₃, CH₂SH e CO.",
+   "O outro é o do anel que segura o CO₂H: H, N, CO₂H e CH₂ do anel.",
+   "São dois. Isômeros: 2² = 4.",
+   "Alternativa B."
+  ],
+  "trap": "Contar o carbono da carbonila. Ele tem dupla ligação: só três ligantes.",
+  "retrieval": [
+   "Por que só um dos isômeros serve de remédio?",
+   "O que é uma mistura racêmica?"
+  ],
+  "transfer": "Exercício autoral: uma molécula tem três carbonos quirais diferentes. Quantos isômeros ópticos pode ter?",
+  "criteria": [
+   "2³.",
+   "8."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "Dois carbonos quirais e três isômeros possíveis."
+   },
+   {
+    "id": "b",
+    "text": "Dois carbonos quirais e quatro isômeros possíveis."
+   },
+   {
+    "id": "c",
+    "text": "Três carbonos quirais e três isômeros possíveis."
+   },
+   {
+    "id": "d",
+    "text": "Quatro carbonos quirais e quatro isômeros possíveis."
+   }
+  ],
+  "pages": [
+   29
+  ],
+  "statement": "O Captopril (Capoten®), um fármaco muito empregado no tratamento da hipertensão, é uma molécula quiral. Fármacos quirais necessitam de cuidados especiais por parte das autoridades farmacêuticas, no sentido de garantir que somente aquele isômero, responsável pela atividade, seja vendido nas farmácias. (Veja a estrutura na figura.)\n\nCom base na estrutura do Captopril, indique a opção que contenha o número de carbonos quirais presentes na molécula e o número de isômeros possíveis para essa substância, respectivamente.",
+  "statementComplete": true
+ },
+ {
+  "number": 52,
+  "topicId": "qui_organica_reacoes",
+  "subject": "Química",
+  "chapter": "Reações de Adição",
+  "title": "Sumir com as duplas",
+  "concept": "Hidrogenar com excesso de H₂ tira todas as duplas.",
+  "steps": [
+   "2-metilexa-1,3-dieno: seis carbonos na cadeia, CH₃ no carbono 2 e duplas em 1 e 3.",
+   "O H₂ entra nas duas duplas. A cadeia não muda.",
+   "Sobra o alcano com CH₃ no carbono 2: 2-metilexano. É A.",
+   "B e C mudam o lugar do CH₃. D tira o ramo.",
+   "Alternativa A."
+  ],
+  "trap": "Numerar do outro lado e achar “5-metilexano”. Conte sempre pela ponta mais perto do ramo.",
+  "retrieval": [
+   "Quantos mols de H₂ cada mol gasta?",
+   "Para que serve o níquel?"
+  ],
+  "transfer": "Exercício autoral: qual é o produto da hidrogenação do but-2-eno?",
+  "criteria": [
+   "Butano.",
+   "O H₂ entra na dupla."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "2-metilexano."
+   },
+   {
+    "id": "b",
+    "text": "3-metilexano."
+   },
+   {
+    "id": "c",
+    "text": "4-metilexano."
+   },
+   {
+    "id": "d",
+    "text": "n-hexano."
+   }
+  ],
+  "pages": [
+   29
+  ],
+  "statement": "A indústria de combustíveis utiliza a reação de hidrogenação catalítica como forma de estabilizar as diferentes misturas de hidrocarbonetos derivadas do petróleo. Essa reação é utilizada para eliminar olefinas de um composto conhecido como 2-metilexa-1,3-dieno, na presença de excesso de gás hidrogênio e quantidades catalíticas de níquel metálico. É CORRETO afirmar que o nome do produto formado nessa reação é",
+  "statementComplete": true
+ },
+ {
+  "number": 53,
+  "topicId": "qui_estequiometria",
+  "subject": "Química",
+  "chapter": "Separação de Misturas",
+  "title": "Filtrar duas vezes",
+  "concept": "Filtração separa o sólido que não se dissolveu. Evaporação tira a água.",
+  "steps": [
+   "Água fria: A e C se dissolvem. B fica sólida. Processo 1: filtração.",
+   "Água quente: A deixa de se dissolver e vira sólido. Processo 2: filtração.",
+   "Sobra C dissolvida na água. Processo 3: evaporar a água.",
+   "Filtração, filtração e evaporação. É D.",
+   "Alternativa D."
+  ],
+  "trap": "Ler só os nomes do fluxograma. Compare cada etapa com a tabela de solubilidade.",
+  "retrieval": [
+   "Por que A é um caso raro?",
+   "Como guardar também a água do final?"
+  ],
+  "transfer": "Exercício autoral: como separar sal e areia?",
+  "criteria": [
+   "Juntar água e filtrar.",
+   "Depois evaporar a água."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "Evaporação, filtração e decantação."
+   },
+   {
+    "id": "b",
+    "text": "Decantação, flotação e filtração."
+   },
+   {
+    "id": "c",
+    "text": "Destilação, evaporação e filtração."
+   },
+   {
+    "id": "d",
+    "text": "Filtração, filtração e evaporação."
+   }
+  ],
+  "pages": [
+   30
+  ],
+  "statement": "Muitos dos recursos naturais que usamos hoje em dia são encontrados na natureza na forma de misturas. Uma amostra de mistura de substâncias foi enviada para um laboratório a fim de que fossem separadas. Para isso, depois de identificar que a mistura continha três substâncias sólidas diferentes, o analista fez um levantamento das propriedades dessas substâncias e anotou as solubilidades em água na tabela a seguir. Para a separação das substâncias, usou técnicas que aprendeu enquanto era estudante.\n\nSolubilidade das substâncias da mistura:\n• A: solúvel em água fria; insolúvel em água quente\n• B: insolúvel em água fria; solúvel em água quente\n• C: solúvel em água fria; solúvel em água quente\n\nO fluxograma a seguir mostra as etapas e os processos usados pelo analista. (Veja na figura.)\n\nIndique a alternativa que contém os processos de separação usados (1, 2 e 3), de acordo com a ordem mostrada na tabela e no fluxograma para as substâncias A, B e C, respectivamente.",
+  "statementComplete": true
+ },
+ {
+  "number": 54,
+  "topicId": "qui_modelos_atomicos",
+  "subject": "Química",
+  "chapter": "Organização da Tabela Periódica dos Elementos",
+  "title": "Irmãos de coluna",
+  "concept": "Elementos da mesma família se parecem.",
+  "steps": [
+   "O texto diz: os íons têm “tamanho semelhante”, e um troca de lugar com o outro.",
+   "Mo e W estão na mesma coluna, o grupo 6. Fazem compostos parecidos. É B.",
+   "A: “idênticos” é demais; o texto fala em semelhante.",
+   "C: o Mo tem 5 camadas e o W tem 6. D: se os prótons fossem iguais, seriam o mesmo elemento.",
+   "Alternativa B."
+  ],
+  "trap": "Marcar A. Semelhante não é idêntico.",
+  "retrieval": [
+   "O que é um retículo cristalino?",
+   "Que outro metal está no grupo 6?"
+  ],
+  "transfer": "Exercício autoral: no osso, que elemento da família do cálcio pode ocupar o lugar dele?",
+  "criteria": [
+   "O estrôncio.",
+   "Está na mesma coluna."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "têm raios iônicos idênticos."
+   },
+   {
+    "id": "b",
+    "text": "estão localizados na mesma família."
+   },
+   {
+    "id": "c",
+    "text": "possuem o mesmo número de níveis eletrônicos."
+   },
+   {
+    "id": "d",
+    "text": "apresentam o mesmo número de prótons no núcleo."
+   }
+  ],
+  "pages": [
+   31
+  ],
+  "statement": "Foi olhando os minerais no Geological Museum e estudando as suas fórmulas químicas que aprendi sobre a sua composição. Alguns tinham composição simples e invariável, como o cinabre, um sulfeto de mercúrio que sempre continha as mesmas proporções de mercúrio e enxofre, onde quer que o espécime fosse encontrado. Mas não se aplicava a muitos outros minerais, como a xilita. Embora idealmente a xilita fosse tungstanato de cálcio puro, alguns espécimes continham também uma certa quantidade de molibdato de cálcio. [...]\n\nIsso porque o tungstênio (W) e o molibdênio (Mo) tinham íons de tamanho semelhante, e assim um íon de um elemento podia substituir o outro no retículo cristalino do mineral.\n\n(SACKS, O. Tio Tungstênio: memórias de uma infância química. São Paulo: Companhia das Letras, 2002, p. 69.)\n\nÉ CORRETO afirmar que os elementos tungstênio e molibdênio apresentam tal comportamento porque",
+  "statementComplete": true
+ },
+ {
+  "number": 55,
+  "topicId": "qui_equilibrio",
+  "subject": "Química",
+  "chapter": "Deslocamento de Equilíbrio",
+  "title": "Como nasce a cárie",
+  "concept": "Tirar um produto puxa a reação para o lado dele.",
+  "steps": [
+   "As bactérias comem o açúcar e soltam ácido. Há mais H⁺ na boca.",
+   "O H⁺ reage com o OH⁻ e forma água. O OH⁻ some.",
+   "A reação vai para a direita, e o esmalte se dissolve. É D.",
+   "C começa certa, mas erra o sentido: o deslocamento é no sentido direto. A: o mineral é básico e não tem flúor. B: mais cálcio protege o dente.",
+   "Alternativa D."
+  ],
+  "trap": "Marcar C sem ler o fim. Com menos OH⁻, a reação anda no sentido direto, e não no inverso.",
+  "retrieval": [
+   "Por que o flúor protege o dente?",
+   "O que a saliva faz pelo esmalte?"
+  ],
+  "transfer": "Exercício autoral: um refrigerante ácido ajuda ou atrapalha o esmalte?",
+  "criteria": [
+   "Atrapalha.",
+   "O H⁺ consome o OH⁻."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "envolve a degradação do mineral hidroxiapatita, composto químico de caráter ácido, rico em íons cálcio, fosfato e flúor."
+   },
+   {
+    "id": "b",
+    "text": "ocorre na ingestão de alimentos ricos em íons cálcio que reagem com as hidroxilas, deslocando o equilíbrio para a esquerda."
+   },
+   {
+    "id": "c",
+    "text": "resulta da presença de íons H⁺ que irão reagir com as hidroxilas (OH⁻), provocando um deslocamento do equilíbrio da reação no sentido inverso."
+   },
+   {
+    "id": "d",
+    "text": "acontece naturalmente a partir da ingestão de alimentos contendo carboidratos fermentáveis que permitem produção de ácidos pelas bactérias."
+   }
+  ],
+  "pages": [
+   31
+  ],
+  "statement": "Um elevado consumo de doces juntamente com a falta de limpeza dos dentes pode causar algumas doenças, dentre as quais destaca-se a cárie. Sabe-se que as cáries começam no esmalte dentário, o qual é basicamente formado pelo minério hidroxiapatita, composto iônico pouco solúvel de fórmula Ca₁₀(PO₄)₆(OH)₂. A cárie corresponde ao favorecimento do processo de desmineralização da hidroxiapatita – reação direta –, conforme reação a seguir:\n\nCa₁₀(PO₄)₆(OH)₂ ⇋ 10 Ca²⁺ + 6 PO₄³⁻ + 2 OH⁻\n\nConsiderando que o pH da boca é igual a 6,8, é CORRETO afirmar que o processo de desmineralização",
+  "statementComplete": true
+ },
+ {
+  "number": 56,
+  "topicId": "mat_aritmetica_proporcionalidade",
+  "subject": "Matemática",
+  "chapter": "Porcentagem",
+  "title": "Trocar a carne pelo peixe",
+  "concept": "Redução percentual = o que caiu dividido pelo que havia.",
+  "steps": [
+   "Carne: 150 g têm 1,5 · 70 = 105 g de gordura.",
+   "Peixe: 250 g têm 2,5 · 6 = 15 g.",
+   "Caiu 105 − 15 = 90 g.",
+   "90 ÷ 105 ≈ 0,857: cerca de 86%.",
+   "Alternativa B."
+  ],
+  "trap": "Marcar 90%, que é a queda em gramas. Falta dividir pelos 105 g do começo.",
+  "retrieval": [
+   "E se ele comesse só 150 g de peixe?",
+   "Por que não se divide por 15?"
+  ],
+  "transfer": "Exercício autoral: um preço caiu de R$ 80 para R$ 60. Quanto por cento?",
+  "criteria": [
+   "20 ÷ 80.",
+   "25%."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "90%."
+   },
+   {
+    "id": "b",
+    "text": "86%."
+   },
+   {
+    "id": "c",
+    "text": "67%."
+   },
+   {
+    "id": "d",
+    "text": "64%."
+   }
+  ],
+  "pages": [
+   32
+  ],
+  "statement": "A vesícula biliar é um órgão que atua na digestão de gorduras. Alguns casos de pedra na vesícula podem não ter sintomas, mas outros provocam dor intensa do lado direito superior do abdômen, normalmente após as refeições. [...] O tratamento, tanto para quem apresenta sintomas quanto para quem não apresenta, é a remoção cirúrgica da vesícula biliar (colecistectomia).\n\n(Biblioteca Virtual em Saúde. Adaptação.)\n\nEnquanto aguarda a data da cirurgia, a fim de reduzir as dores que tem sentido após as refeições, um paciente diagnosticado com pedra na vesícula procurou a ajuda de um nutricionista, que o orientou a trocar carne de boi por peixe branco no almoço. Segundo o profissional, enquanto 100 g de carne de boi cozida têm, aproximadamente, 70 g de gordura, 100 g de peito de peixe branco apresentam, aproximadamente, 6 g de gordura. Considerando as orientações do nutricionista, o paciente trocou 150 g de carne de boi cozida por 250 g de peixe branco em seu almoço.\n\nÉ CORRETO afirmar que a redução percentual de gordura consumida pelo paciente foi, aproximadamente, de",
+  "statementComplete": true
+ },
+ {
+  "number": 58,
+  "topicId": "mat_geometria_plana",
+  "subject": "Matemática",
+  "chapter": "Áreas de Polígonos",
+  "title": "O lado do posto",
+  "concept": "No quadrado, o lado é a raiz da área.",
+  "steps": [
+   "Terreno: √961 = 31 m de lado.",
+   "Entrada: √169 = 13 m de lado.",
+   "O posto fica na outra ponta da diagonal: lado 31 − 13 = 18 m.",
+   "Perímetro: 4 · 18 = 72 m.",
+   "Alternativa B."
+  ],
+  "trap": "Marcar 324, que é a área do posto (18²), ou 124, que é o perímetro do terreno.",
+  "retrieval": [
+   "Qual é a área de cada estacionamento?",
+   "Por que não basta fazer 961 − 169?"
+  ],
+  "transfer": "Exercício autoral: um quadrado tem 400 m² e, no canto, outro de 64 m². Quanto mede o lado que sobra?",
+  "criteria": [
+   "20 − 8.",
+   "12 m."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "44 m"
+   },
+   {
+    "id": "b",
+    "text": "72 m"
+   },
+   {
+    "id": "c",
+    "text": "124 m"
+   },
+   {
+    "id": "d",
+    "text": "324 m"
+   }
+  ],
+  "pages": [
+   33
+  ],
+  "statement": "A prefeitura de uma cidade irá construir um novo posto de saúde e, para isso, irá utilizar um terreno quadrado de área 961 m². Esse terreno será dividido em 4 partes, sendo um estacionamento para os funcionários, um estacionamento para os pacientes, uma entrada de área igual a 169 m² e a parte reservada exclusivamente para o posto, como é exposto na figura a seguir:\n\nPara futuro cálculo de gasto de materiais, considerando que a entrada e o posto de saúde possuem uma área quadrangular, é CORRETO afirmar que o perímetro do que será construído o posto de saúde é dado por:",
+  "statementComplete": true
+ },
+ {
+  "number": 59,
+  "topicId": "mat_sequencias_matrizes",
+  "subject": "Matemática",
+  "chapter": "Sistemas de Equações",
+  "title": "Bicicleta e esteira",
+  "concept": "Duas condições, duas incógnitas: monte um sistema.",
+  "steps": [
+   "Chame de b e e os minutos por dia: b + e = 45.",
+   "Por minuto: bicicleta 200/30 e esteira 350/30. Então (200b + 350e) ÷ 30 = 400.",
+   "200b + 350 · (45 − b) = 12.000. Daí 150b = 3.750 e b = 25 min por dia.",
+   "Em 6 dias: 6 · 25 = 150 min.",
+   "Alternativa D."
+  ],
+  "trap": "Parar nos 20 minutos da esteira (120 em 6 dias), a alternativa B. A pergunta é sobre a bicicleta.",
+  "retrieval": [
+   "Quantas calorias ela gasta só na esteira?",
+   "Por que ela não consegue 400 só com a bicicleta?"
+  ],
+  "transfer": "Exercício autoral: resolva b + e = 30 e 2b + 3e = 80.",
+  "criteria": [
+   "e = 20.",
+   "b = 10."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "66."
+   },
+   {
+    "id": "b",
+    "text": "120."
+   },
+   {
+    "id": "c",
+    "text": "135."
+   },
+   {
+    "id": "d",
+    "text": "150."
+   }
+  ],
+  "pages": [
+   33
+  ],
+  "statement": "Uma pessoa que não possui o hábito de praticar exercícios físicos entrou recentemente na academia e, por instrução do médico, fará 45 minutos de aeróbico por dia, evitando o uso do aparelho elíptico, uma vez que demanda mais condicionamento físico. Porém, sua meta diária é conseguir queimar 400 calorias, tendo a bicicleta ergométrica e a esteira como opções de aparelho, sendo que não consegue realizar todo o seu treino em apenas um aparelho. Na academia, eles disponibilizam a seguinte tabela com as calorias gastas em cada aparelho, a cada 30 minutos de exercício.\n\nAparelho e calorias (em 30 min de exercício):\n• Esteira: 350 cal\n• Elíptico: 270 cal\n• Bicicleta ergométrica: 200 cal\n\nÉ CORRETO afirmar que o tempo, em minutos, que essa pessoa deve fazer de bicicleta ergométrica durante 6 dias, é, aproximadamente, de",
+  "statementComplete": true
+ },
+ {
+  "number": 60,
+  "topicId": "mat_geometria_espacial",
+  "subject": "Matemática",
+  "chapter": "Cubos e Paralelepípedos",
+  "title": "Dez centímetros de água",
+  "concept": "1 m³ tem 1.000 litros.",
+  "steps": [
+   "Passe 10 cm para metro: 0,10 m.",
+   "Volume: 6 · 12 · 0,10 = 7,2 m³.",
+   "7,2 · 1.000 = 7.200 litros.",
+   "O valor está em C.",
+   "Alternativa C."
+  ],
+  "trap": "Esquecer de passar centímetro para metro: 6 · 12 · 10 = 720, a alternativa B.",
+  "retrieval": [
+   "Quanto subiria o nível com 3.600 litros?",
+   "Por que não importa a altura do reservatório?"
+  ],
+  "transfer": "Exercício autoral: uma piscina de 5 m por 4 m recebe 2.000 litros. Quanto o nível sobe?",
+  "criteria": [
+   "2 m³ ÷ 20 m² = 0,10 m.",
+   "10 cm."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "72 litros."
+   },
+   {
+    "id": "b",
+    "text": "720 litros."
+   },
+   {
+    "id": "c",
+    "text": "7 200 litros."
+   },
+   {
+    "id": "d",
+    "text": "72 000 litros."
+   }
+  ],
+  "pages": [
+   34
+  ],
+  "statement": "Um hospital conta com um reservatório de água retangular com 6 metros de comprimento e 12 metros de largura. Nesse momento, o reservatório não se encontra completamente cheio, sendo possível armazenar mais água.\n\nPara que o nível de água nesse reservatório aumente em 10 cm, são necessários quantos litros de água?",
+  "statementComplete": true
+ }
+]

@@ -1,0 +1,2961 @@
+[
+ {
+  "number": 1,
+  "topicId": "por_texto",
+  "subject": "Português",
+  "chapter": "Funções da Linguagem",
+  "title": "O autor conversa com quem lê",
+  "concept": "Metalinguagem é o texto que fala do próprio texto ou do próprio dizer.",
+  "steps": [
+   "O comando pede duas coisas: o texto olhando para si e uma referência clara a quem lê.",
+   "Em C, o narrador para a frase no meio, entre travessões, e comenta: “não sei se já estavam desconfiados”.",
+   "Quem pode estar desconfiado é o leitor. E a desconfiança nasce do que o próprio texto vem dizendo.",
+   "A e B dão ordens, mas são os palpites que o narrador ouviu dos outros, e não um recado ao leitor. D só conta o que o fisioterapeuta disse.",
+   "Alternativa C."
+  ],
+  "trap": "Marcar A ou B por causa do imperativo. O “você” dali é o próprio narrador, que recebe os conselhos.",
+  "retrieval": [
+   "Quem são os “desconfiados”?",
+   "Por que o imperativo de A não fala com o leitor?"
+  ],
+  "transfer": "Exercício autoral: em “O rei morreu — já contei isso, leitor? — numa terça”, onde está a metalinguagem?",
+  "criteria": [
+   "No trecho entre travessões.",
+   "Ele comenta o próprio ato de contar e chama o leitor."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "“Pendure-se durante um minuto. Ponha um emplastro durante uma hora.”"
+   },
+   {
+    "id": "b",
+    "text": "“Compre uma cadeira de gaming e sente-se. Ponha umas palmilhas nos sapatos.”"
+   },
+   {
+    "id": "c",
+    "text": "“Eu — não sei se já estavam desconfiados — tenho uma dor no fundo das costas.”"
+   },
+   {
+    "id": "d",
+    "text": "“Outro fisioterapeuta disse para me deitar de barriga para cima, única maneira de atingir o ilíaco.”"
+   }
+  ],
+  "pages": [
+   3,
+   4
+  ],
+  "statement": "Homem pisou na lua, mas ainda não existe cura para a velha dor nas costas (trechos numerados por parágrafo)\nRicardo Araújo Pereira\n\n1. Serei o único a pensar que a ciência desistiu das costas? Temos assistido a avanços científicos extraordinários — mas e as costas?\n\n2. Já há carros que andam sozinhos; no entanto, eu tenho dificuldade em entrar neles, por causa das costas. Os médicos não tratam assim mais nenhuma parte do corpo. Partimos um braço? Eles consertam. Temos um tumor? Eles removem. O coração falha? Eles transplantam. Mas a dor no fundo das costas não tem solução.\n\n3. Eu — não sei se já estavam desconfiados — tenho uma dor no fundo das costas. [...]\n\n4. Foi diligente. “Vamos fazer uma ressonância magnética. Para ver se é uma hérnia.” Chegou o resultado do exame. O neurocirurgião disse: “Boas notícias. Não é uma hérnia. Trata-se de uma pequena retificação da coluna. E estes discos estão com ligeira sobrecarga.” O que devo fazer então, doutor? “Nada.” [...]\n\n6. Como calculam, não fiquei muito satisfeito. Resolvi pedir uma segunda opinião. Recebi 250 novas opiniões. Ninguém sabe o que fazer à dor de costas, mas toda a gente tem uma ideia.\n\n7. Você tem de fazer exercício. Você tem de parar de fazer exercício. Não passe tempo sentado, levante-se. Compre uma cadeira de gaming e sente-se. Ponha umas palmilhas nos sapatos. Ande descalço. Pendure-se durante um minuto. Ponha um emplastro durante uma hora.\n\n8. Um fisioterapeuta pediu que me deitasse de barriga para baixo, para trabalhar no quadrado lombar. Outro fisioterapeuta disse para me deitar de barriga para cima, única maneira de atingir o ilíaco. Entretanto, eu estou farto de todas estas pessoas.\n\n10. Em ambas as situações, penso que talvez tenha sido precipitado irmos à Lua sem primeiro conseguir obter um tratamento satisfatório para a minha região lombar.\n\n11. A ciência avançou e pôs as costas para trás das costas. Sobre a minha dor de costas, encolhe os ombros. [...]\n\n(Folha de S.Paulo, 1 fev. 2026. Trechos.)\n\nConsiderando o texto anterior, leia o trecho a seguir e responda à questão.\n\nSegundo Samira Chalhub, professora-doutora em Comunicação e Semiótica da PUC de São Paulo: “a função metalinguística pode ser percebida quando, numa mensagem, é o fator código que se faz referente, que é apontado. [...] Quando o emissor e o receptor precisam verificar se o código que utilizam é o mesmo, o discurso está desempenhando a função de se autorreferencializar.” CHALHUB, Samira. A metalinguagem. São Paulo: Editora Ática, 1986, p.27.\n\nAssinale a alternativa que exemplifica CORRETAMENTE um trecho metalinguístico da crônica em que o autor faz explícita referência ao receptor de seu texto.",
+  "statementComplete": true
+ },
+ {
+  "number": 2,
+  "topicId": "por_texto",
+  "subject": "Português",
+  "chapter": "Figuras de Linguagem",
+  "title": "Duzentas e cinquenta opiniões",
+  "concept": "Hipérbole é o exagero proposital.",
+  "steps": [
+   "O narrador queria uma segunda opinião médica.",
+   "Diz que recebeu 250. Ninguém consulta 250 pessoas: o número é exagerado para mostrar que todo mundo dá palpite.",
+   "Em A o humor vem do jogo com “para trás das costas”, e não da quantidade.",
+   "C mostra uma dúvida. D traz perguntas e respostas curtas, com fatos possíveis.",
+   "Alternativa B."
+  ],
+  "trap": "Marcar A por ser a frase mais engraçada. O comando quer exagero, e ali há trocadilho.",
+  "retrieval": [
+   "Que número dá a pista do exagero?",
+   "Que recurso faz graça na alternativa A?"
+  ],
+  "transfer": "Exercício autoral: qual é hipérbole: “chorei rios” ou “a lua sorria”?",
+  "criteria": [
+   "“Chorei rios” exagera a quantidade.",
+   "“A lua sorria” é personificação."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "“A ciência avançou e pôs as costas para trás das costas.”"
+   },
+   {
+    "id": "b",
+    "text": "“Resolvi pedir uma segunda opinião. Recebi 250 novas opiniões.”"
+   },
+   {
+    "id": "c",
+    "text": "“Quando estou sentado, verifico que talvez devesse estar em pé.”"
+   },
+   {
+    "id": "d",
+    "text": "“Partimos um braço? Eles consertam. Temos um tumor? Eles removem.”"
+   }
+  ],
+  "pages": [
+   3,
+   4
+  ],
+  "statement": "Homem pisou na lua, mas ainda não existe cura para a velha dor nas costas (trechos numerados por parágrafo)\nRicardo Araújo Pereira\n\n1. Serei o único a pensar que a ciência desistiu das costas? Temos assistido a avanços científicos extraordinários — mas e as costas?\n\n2. Já há carros que andam sozinhos; no entanto, eu tenho dificuldade em entrar neles, por causa das costas. Os médicos não tratam assim mais nenhuma parte do corpo. Partimos um braço? Eles consertam. Temos um tumor? Eles removem. O coração falha? Eles transplantam. Mas a dor no fundo das costas não tem solução.\n\n3. Eu — não sei se já estavam desconfiados — tenho uma dor no fundo das costas. [...]\n\n4. Foi diligente. “Vamos fazer uma ressonância magnética. Para ver se é uma hérnia.” Chegou o resultado do exame. O neurocirurgião disse: “Boas notícias. Não é uma hérnia. Trata-se de uma pequena retificação da coluna. E estes discos estão com ligeira sobrecarga.” O que devo fazer então, doutor? “Nada.” [...]\n\n6. Como calculam, não fiquei muito satisfeito. Resolvi pedir uma segunda opinião. Recebi 250 novas opiniões. Ninguém sabe o que fazer à dor de costas, mas toda a gente tem uma ideia.\n\n7. Você tem de fazer exercício. Você tem de parar de fazer exercício. Não passe tempo sentado, levante-se. Compre uma cadeira de gaming e sente-se. Ponha umas palmilhas nos sapatos. Ande descalço. Pendure-se durante um minuto. Ponha um emplastro durante uma hora.\n\n8. Um fisioterapeuta pediu que me deitasse de barriga para baixo, para trabalhar no quadrado lombar. Outro fisioterapeuta disse para me deitar de barriga para cima, única maneira de atingir o ilíaco. Entretanto, eu estou farto de todas estas pessoas.\n\n10. Em ambas as situações, penso que talvez tenha sido precipitado irmos à Lua sem primeiro conseguir obter um tratamento satisfatório para a minha região lombar.\n\n11. A ciência avançou e pôs as costas para trás das costas. Sobre a minha dor de costas, encolhe os ombros. [...]\n\n(Folha de S.Paulo, 1 fev. 2026. Trechos.)\n\nO humor é uma das características dos textos de Ricardo Araújo Pereira, e uma das modalidades de se obter o efeito humorístico é pela ênfase resultante do uso da hipérbole.\n\nAssinale a alternativa CORRETA em que se verifica esse procedimento.",
+  "statementComplete": true
+ },
+ {
+  "number": 3,
+  "topicId": "por_norma_culta",
+  "subject": "Português",
+  "chapter": "Tipos de Discurso",
+  "title": "A frase curta que faz a piada",
+  "concept": "Período simples tem uma só oração, ou seja, um só verbo ou locução verbal.",
+  "steps": [
+   "No 2º parágrafo há uma fila de frases de um verbo só: “Partimos um braço?”, “Eles consertam.”, “O coração falha?”, “Eles transplantam.”",
+   "Há períodos compostos ali, mas são minoria. D está certa.",
+   "B erra o lugar: os imperativos estão no 7º parágrafo.",
+   "C erra o tipo: no 4º, a fala do médico vem entre aspas, o que é discurso direto. Em A, o 10º parágrafo não opõe ideias contrárias.",
+   "Alternativa D."
+  ],
+  "trap": "Ver a fala do médico e marcar C. Com aspas e as palavras exatas, o discurso é direto.",
+  "retrieval": [
+   "Quantos verbos tem “Eles removem”?",
+   "Como ficaria a fala do médico em discurso indireto?"
+  ],
+  "transfer": "Exercício autoral: passe para o discurso indireto: O médico disse: “Beba água”.",
+  "criteria": [
+   "O médico disse que ele bebesse água.",
+   "As aspas saem e o verbo muda de forma."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "o texto apresenta antíteses no décimo parágrafo."
+   },
+   {
+    "id": "b",
+    "text": "o autor emprega frases imperativas no oitavo parágrafo."
+   },
+   {
+    "id": "c",
+    "text": "há a presença do discurso indireto no quarto parágrafo do texto."
+   },
+   {
+    "id": "d",
+    "text": "há a predominância de períodos simples no segundo parágrafo do texto."
+   }
+  ],
+  "pages": [
+   3,
+   4
+  ],
+  "statement": "Homem pisou na lua, mas ainda não existe cura para a velha dor nas costas (trechos numerados por parágrafo)\nRicardo Araújo Pereira\n\n1. Serei o único a pensar que a ciência desistiu das costas? Temos assistido a avanços científicos extraordinários — mas e as costas?\n\n2. Já há carros que andam sozinhos; no entanto, eu tenho dificuldade em entrar neles, por causa das costas. Os médicos não tratam assim mais nenhuma parte do corpo. Partimos um braço? Eles consertam. Temos um tumor? Eles removem. O coração falha? Eles transplantam. Mas a dor no fundo das costas não tem solução.\n\n3. Eu — não sei se já estavam desconfiados — tenho uma dor no fundo das costas. [...]\n\n4. Foi diligente. “Vamos fazer uma ressonância magnética. Para ver se é uma hérnia.” Chegou o resultado do exame. O neurocirurgião disse: “Boas notícias. Não é uma hérnia. Trata-se de uma pequena retificação da coluna. E estes discos estão com ligeira sobrecarga.” O que devo fazer então, doutor? “Nada.” [...]\n\n6. Como calculam, não fiquei muito satisfeito. Resolvi pedir uma segunda opinião. Recebi 250 novas opiniões. Ninguém sabe o que fazer à dor de costas, mas toda a gente tem uma ideia.\n\n7. Você tem de fazer exercício. Você tem de parar de fazer exercício. Não passe tempo sentado, levante-se. Compre uma cadeira de gaming e sente-se. Ponha umas palmilhas nos sapatos. Ande descalço. Pendure-se durante um minuto. Ponha um emplastro durante uma hora.\n\n8. Um fisioterapeuta pediu que me deitasse de barriga para baixo, para trabalhar no quadrado lombar. Outro fisioterapeuta disse para me deitar de barriga para cima, única maneira de atingir o ilíaco. Entretanto, eu estou farto de todas estas pessoas.\n\n10. Em ambas as situações, penso que talvez tenha sido precipitado irmos à Lua sem primeiro conseguir obter um tratamento satisfatório para a minha região lombar.\n\n11. A ciência avançou e pôs as costas para trás das costas. Sobre a minha dor de costas, encolhe os ombros. [...]\n\n(Folha de S.Paulo, 1 fev. 2026. Trechos.)\n\nSobre a estrutura sintática do texto, é CORRETO afirmar que",
+  "statementComplete": true
+ },
+ {
+  "number": 4,
+  "topicId": "por_norma_culta",
+  "subject": "Português",
+  "chapter": "Mecanismo de Regência",
+  "title": "O verbo que não pede objeto",
+  "concept": "Verbo de movimento é intransitivo: o lugar é circunstância, e não objeto.",
+  "steps": [
+   "“Ir ao médico”: o verbo indica movimento, e “ao médico” diz para onde. É adjunto adverbial de lugar. O verbo é intransitivo.",
+   "“Trata-se de uma retificação”: pede “de”. Transitivo indireto.",
+   "“Assistir a avanços”, no sentido de ver: pede “a”. Transitivo indireto.",
+   "“Desistir das costas”: pede “de”. Transitivo indireto.",
+   "Alternativa A."
+  ],
+  "trap": "Ver a preposição em “ao médico” e achar que há objeto indireto. A pergunta é “aonde?”, e isso é lugar.",
+  "retrieval": [
+   "Que pergunta se faz ao verbo “ir”?",
+   "Por que “desistir” precisa de complemento?"
+  ],
+  "transfer": "Exercício autoral: classifique o verbo em “Cheguei a Belo Horizonte” e em “Gosto de café”.",
+  "criteria": [
+   "“Cheguei” é intransitivo, com lugar.",
+   "“Gosto” é transitivo indireto."
+  ],
+  "difficulty": "hard",
+  "options": [
+   {
+    "id": "a",
+    "text": "Decidi que o melhor era IR ao médico."
+   },
+   {
+    "id": "b",
+    "text": "TRATA-SE de uma pequena retificação da coluna."
+   },
+   {
+    "id": "c",
+    "text": "Temos ASSISTIDO a avanços científicos extraordinários."
+   },
+   {
+    "id": "d",
+    "text": "Serei o único a pensar que a ciência DESISTIU das costas?"
+   }
+  ],
+  "pages": [
+   3,
+   4
+  ],
+  "statement": "Homem pisou na lua, mas ainda não existe cura para a velha dor nas costas (trechos numerados por parágrafo)\nRicardo Araújo Pereira\n\n1. Serei o único a pensar que a ciência desistiu das costas? Temos assistido a avanços científicos extraordinários — mas e as costas?\n\n2. Já há carros que andam sozinhos; no entanto, eu tenho dificuldade em entrar neles, por causa das costas. Os médicos não tratam assim mais nenhuma parte do corpo. Partimos um braço? Eles consertam. Temos um tumor? Eles removem. O coração falha? Eles transplantam. Mas a dor no fundo das costas não tem solução.\n\n3. Eu — não sei se já estavam desconfiados — tenho uma dor no fundo das costas. [...]\n\n4. Foi diligente. “Vamos fazer uma ressonância magnética. Para ver se é uma hérnia.” Chegou o resultado do exame. O neurocirurgião disse: “Boas notícias. Não é uma hérnia. Trata-se de uma pequena retificação da coluna. E estes discos estão com ligeira sobrecarga.” O que devo fazer então, doutor? “Nada.” [...]\n\n6. Como calculam, não fiquei muito satisfeito. Resolvi pedir uma segunda opinião. Recebi 250 novas opiniões. Ninguém sabe o que fazer à dor de costas, mas toda a gente tem uma ideia.\n\n7. Você tem de fazer exercício. Você tem de parar de fazer exercício. Não passe tempo sentado, levante-se. Compre uma cadeira de gaming e sente-se. Ponha umas palmilhas nos sapatos. Ande descalço. Pendure-se durante um minuto. Ponha um emplastro durante uma hora.\n\n8. Um fisioterapeuta pediu que me deitasse de barriga para baixo, para trabalhar no quadrado lombar. Outro fisioterapeuta disse para me deitar de barriga para cima, única maneira de atingir o ilíaco. Entretanto, eu estou farto de todas estas pessoas.\n\n10. Em ambas as situações, penso que talvez tenha sido precipitado irmos à Lua sem primeiro conseguir obter um tratamento satisfatório para a minha região lombar.\n\n11. A ciência avançou e pôs as costas para trás das costas. Sobre a minha dor de costas, encolhe os ombros. [...]\n\n(Folha de S.Paulo, 1 fev. 2026. Trechos.)\n\nAssinale a alternativa CORRETA em que o verbo destacado (em maiúsculas) apresenta uma predicação verbal diferente dos demais verbos.",
+  "statementComplete": true
+ },
+ {
+  "number": 5,
+  "topicId": "por_texto",
+  "subject": "Português",
+  "chapter": "Figuras de Linguagem",
+  "title": "Você tem de, você tem de",
+  "concept": "Anáfora é a repetição de palavras no começo de frases seguidas.",
+  "steps": [
+   "As duas frases começam igual: “Você tem de”.",
+   "A repetição marca o ritmo e liga uma frase à outra. Também mostra o absurdo: os conselhos são opostos.",
+   "A cai porque não há conjunção entre as frases.",
+   "B e D caem porque nada foi omitido nem trocado. O “você” aparece duas vezes, de propósito.",
+   "Alternativa C."
+  ],
+  "trap": "Achar que toda repetição é defeito. Aqui ela é o recurso.",
+  "retrieval": [
+   "O que muda entre a primeira e a segunda frase?",
+   "Que efeito teria trocar o segundo “você” por “e”?"
+  ],
+  "transfer": "Exercício autoral: escreva dois versos com anáfora.",
+  "criteria": [
+   "Os dois precisam começar com as mesmas palavras.",
+   "Exemplo: “Quando chove, / Quando venta”."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "o uso de conjunções coordenativas para ligar as ideias."
+   },
+   {
+    "id": "b",
+    "text": "a relação de coesão por elipse verbal, omitindo o verbo principal."
+   },
+   {
+    "id": "c",
+    "text": "o uso de anáfora, repetindo o sujeito “Você”, dando ritmo e coesão."
+   },
+   {
+    "id": "d",
+    "text": "a substituição de sujeitos substantivos por pronomes para evitar repetição."
+   }
+  ],
+  "pages": [
+   3,
+   5
+  ],
+  "statement": "Homem pisou na lua, mas ainda não existe cura para a velha dor nas costas (trechos numerados por parágrafo)\nRicardo Araújo Pereira\n\n1. Serei o único a pensar que a ciência desistiu das costas? Temos assistido a avanços científicos extraordinários — mas e as costas?\n\n2. Já há carros que andam sozinhos; no entanto, eu tenho dificuldade em entrar neles, por causa das costas. Os médicos não tratam assim mais nenhuma parte do corpo. Partimos um braço? Eles consertam. Temos um tumor? Eles removem. O coração falha? Eles transplantam. Mas a dor no fundo das costas não tem solução.\n\n3. Eu — não sei se já estavam desconfiados — tenho uma dor no fundo das costas. [...]\n\n4. Foi diligente. “Vamos fazer uma ressonância magnética. Para ver se é uma hérnia.” Chegou o resultado do exame. O neurocirurgião disse: “Boas notícias. Não é uma hérnia. Trata-se de uma pequena retificação da coluna. E estes discos estão com ligeira sobrecarga.” O que devo fazer então, doutor? “Nada.” [...]\n\n6. Como calculam, não fiquei muito satisfeito. Resolvi pedir uma segunda opinião. Recebi 250 novas opiniões. Ninguém sabe o que fazer à dor de costas, mas toda a gente tem uma ideia.\n\n7. Você tem de fazer exercício. Você tem de parar de fazer exercício. Não passe tempo sentado, levante-se. Compre uma cadeira de gaming e sente-se. Ponha umas palmilhas nos sapatos. Ande descalço. Pendure-se durante um minuto. Ponha um emplastro durante uma hora.\n\n8. Um fisioterapeuta pediu que me deitasse de barriga para baixo, para trabalhar no quadrado lombar. Outro fisioterapeuta disse para me deitar de barriga para cima, única maneira de atingir o ilíaco. Entretanto, eu estou farto de todas estas pessoas.\n\n10. Em ambas as situações, penso que talvez tenha sido precipitado irmos à Lua sem primeiro conseguir obter um tratamento satisfatório para a minha região lombar.\n\n11. A ciência avançou e pôs as costas para trás das costas. Sobre a minha dor de costas, encolhe os ombros. [...]\n\n(Folha de S.Paulo, 1 fev. 2026. Trechos.)\n\nConsiderando o 7º parágrafo do texto, é CORRETO afirmar que a frase: “Você tem de fazer exercício. Você tem de parar de fazer exercício.” demonstra",
+  "statementComplete": true
+ },
+ {
+  "number": 6,
+  "topicId": "por_norma_culta",
+  "subject": "Português",
+  "chapter": "O Léxico em Contexto: Variadas Possibilidades Semânticas",
+  "title": "O “até” que inclui",
+  "concept": "“Até” e “inclusive” acrescentam um item à lista e dão destaque a ele.",
+  "steps": [
+   "“Eu disse que era médico, estava até de branco.” A roupa entra como mais uma prova. É inclusão.",
+   "Em B, “então” marca o passo seguinte da história. É sequência no tempo, e não explicação.",
+   "Em C, “inclusive” também é inclusão, e não conclusão.",
+   "Em D, “já” indica tempo: ele morreu antes do momento em que se conta.",
+   "Alternativa A."
+  ],
+  "trap": "Ler “então” como explicação. Ele aqui equivale a “nesse momento”.",
+  "retrieval": [
+   "Que palavra poderia substituir “até”?",
+   "Que sentido tem “já” em D?"
+  ],
+  "transfer": "Exercício autoral: qual é o sentido de “até” em “Fique até as dez”?",
+  "criteria": [
+   "Limite de tempo.",
+   "Não é inclusão."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "“Eu disse que era médico, estava ATÉ de branco [...]” – ideia de inclusão."
+   },
+   {
+    "id": "b",
+    "text": "“O policial, ENTÃO, me pergunta o nome da cliente.” – ideia de explicação."
+   },
+   {
+    "id": "c",
+    "text": "“[...] ia às cidades vizinhas, INCLUSIVE Belo Horizonte [...]” – ideia de conclusão."
+   },
+   {
+    "id": "d",
+    "text": "“[...] dr. Márcio Carvalho, grande médico curvelano, JÁ falecido.” – ideia de explicitação."
+   }
+  ],
+  "pages": [
+   5
+  ],
+  "statement": "A multa\n\nNos anos 70, morava em Sete Lagoas e ia às cidades vizinhas, inclusive Belo Horizonte, para fazer consultas de clientes em hospitais, chamado pelos colegas médicos. Numa ocasião, ia a Curvelo, atender uma cliente internada a pedido do dr. Márcio Carvalho, grande médico curvelano, já falecido. Saí de Sete Lagoas, estava a 120 quilômetros por hora e a Polícia Rodoviária me parou. Eu disse que era médico, estava até de branco, mostrei o aparelho de eletrocardiograma no banco de trás e que estava indo atender uma senhora em Curvelo, que estava muito grave. O policial, então, me pergunta o nome da cliente. Eu disse sra. Fulana de Tal. Ele me olhou espantado, sem acreditar, e disse: “– Doutor, é a minha mãe, vai depressa.”\n\n(MACIEL, Ivan Coelho. Receitando casos: histórias de um médico. Belo Horizonte: Ramalhete, 2018, p. 134.)\n\nAssinale a alternativa cuja interpretação do vocábulo destacado (em maiúsculas) está CORRETA.",
+  "statementComplete": true
+ },
+ {
+  "number": 7,
+  "topicId": "por_norma_culta",
+  "subject": "Português",
+  "chapter": "Advérbio e Locuções Adverbiais: Circunstanciadores",
+  "title": "Vai depressa",
+  "concept": "O advérbio de modo diz como a ação acontece.",
+  "steps": [
+   "“Depressa” acompanha o verbo “vai”.",
+   "Pergunte: vai como? Depressa. É modo.",
+   "Não há contraste (A) nem ordem de fatos (C).",
+   "A frase tem emoção, mas ela vem da situação. O advérbio está ligado à ação, o contrário do que diz B.",
+   "Alternativa D."
+  ],
+  "trap": "Marcar B porque a cena emociona. A pergunta é sobre a função da palavra.",
+  "retrieval": [
+   "Que pergunta revela um advérbio de modo?",
+   "Por que o policial muda de atitude?"
+  ],
+  "transfer": "Exercício autoral: diga a circunstância de “hoje”, “aqui” e “devagar”.",
+  "criteria": [
+   "Tempo e lugar.",
+   "Modo."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "Introduzir o contraste entre duas situações narradas."
+   },
+   {
+    "id": "b",
+    "text": "Intensificar a emoção do policial, sem se relacionar à ação."
+   },
+   {
+    "id": "c",
+    "text": "Expressar a sequência temporal em relação ao evento anterior."
+   },
+   {
+    "id": "d",
+    "text": "Indicar o modo da ação, explicando como o policial deseja que a ação seja realizada."
+   }
+  ],
+  "pages": [
+   5
+  ],
+  "statement": "A multa\n\nNos anos 70, morava em Sete Lagoas e ia às cidades vizinhas, inclusive Belo Horizonte, para fazer consultas de clientes em hospitais, chamado pelos colegas médicos. Numa ocasião, ia a Curvelo, atender uma cliente internada a pedido do dr. Márcio Carvalho, grande médico curvelano, já falecido. Saí de Sete Lagoas, estava a 120 quilômetros por hora e a Polícia Rodoviária me parou. Eu disse que era médico, estava até de branco, mostrei o aparelho de eletrocardiograma no banco de trás e que estava indo atender uma senhora em Curvelo, que estava muito grave. O policial, então, me pergunta o nome da cliente. Eu disse sra. Fulana de Tal. Ele me olhou espantado, sem acreditar, e disse: “– Doutor, é a minha mãe, vai depressa.”\n\n(MACIEL, Ivan Coelho. Receitando casos: histórias de um médico. Belo Horizonte: Ramalhete, 2018, p. 134.)\n\nNo trecho a seguir, observe o uso do advérbio destacado.\n\n“Ele me olhou espantado, sem acreditar, e disse: ‘– Doutor, é a minha mãe, vai depressa.’”\n\nConsiderando o contexto, analise a função semântica do advérbio “depressa” e assinale a alternativa CORRETA.",
+  "statementComplete": true
+ },
+ {
+  "number": 8,
+  "topicId": "por_texto",
+  "subject": "Português",
+  "chapter": "Leitura de Textos Cômicos",
+  "title": "A dor que virou fake news",
+  "concept": "O humor pode nascer de uma expressão da moda usada num lugar estranho.",
+  "steps": [
+   "“Fake news” é expressão atual, ligada a notícias falsas da internet.",
+   "O médico a usa para dizer que o exame não mostrou a causa da dor.",
+   "A graça está nesse encontro: uma dor real tratada como boato, dentro da consulta.",
+   "A cai: o exame funcionou. B cai: “fake news” não é termo científico. D cai: a paciente nem fala.",
+   "Alternativa C."
+  ],
+  "trap": "Procurar crítica aos aparelhos. O alvo é o modo de falar do médico e o descaso com a queixa.",
+  "retrieval": [
+   "O que a paciente sente ao ouvir isso?",
+   "De que área vem a expressão “fake news”?"
+  ],
+  "transfer": "Exercício autoral: um professor diz: “Sua prova foi cancelada pela internet”. De onde vem a graça?",
+  "criteria": [
+   "Da gíria “cancelar”, das redes.",
+   "Ela foi levada para a sala de aula."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "Questiona-se, por meio do humor, a precariedade dos recursos modernos da medicina."
+   },
+   {
+    "id": "b",
+    "text": "Explicita-se um exemplo do uso de termos científicos que atrapalham o relacionamento entre médico/paciente."
+   },
+   {
+    "id": "c",
+    "text": "Trata-se de um tipo de humor que absorve expressão que ocorre na atualidade, inserido em uma consulta médica."
+   },
+   {
+    "id": "d",
+    "text": "Efetiva-se um contraponto entre médico e paciente, verificado através das diferenças linguísticas entre registro culto e informal."
+   }
+  ],
+  "pages": [
+   6
+  ],
+  "statement": "Leia a descrição do cartoon.\n\n[Num consultório, um médico com um exame na mão diz à paciente, que o olha desanimada: “Olha! A ressonância deu nada. O pessoal aqui está achando que a sua dor é fake news.”]\n\n(Disponível em: https://www.dorcronica.blog.br/entenda-porque-com-humor-doi-menos/. Acesso em: 30 mar. 2026.)\n\nAssinale a alternativa CORRETA sobre o cartoon.",
+  "statementComplete": true
+ },
+ {
+  "number": 9,
+  "topicId": "por_lit_contemporanea",
+  "subject": "Português",
+  "chapter": "Prosa Brasileira Contemporânea",
+  "title": "De que morreu o poeta",
+  "concept": "Causa mortis é a doença ou o fato que provocou a morte.",
+  "steps": [
+   "Procure o trecho que dá nome à doença e conta o fracasso do tratamento.",
+   "B diz: “degenerou em pneumonia”, os recursos “foram baldados” (inúteis), e o exame achou o bacilo.",
+   "Isso combina com a história: Augusto dos Anjos morreu de pneumonia em 1914, em Leopoldina, Minas Gerais.",
+   "A fala de uma epidemia de gripe na cidade. C descreve alguém que perde a memória. D é uma conversa imaginada sobre o corpo depois da morte.",
+   "Alternativa B."
+  ],
+  "trap": "Marcar D porque fala em morte. Ela descreve os vermes, e não a causa.",
+  "retrieval": [
+   "O que quer dizer “baldados”?",
+   "Que palavra de B dá o diagnóstico?"
+  ],
+  "transfer": "Exercício autoral: por que a fala sobre vermes lembra a poesia de Augusto dos Anjos?",
+  "criteria": [
+   "Ele escreveu sobre a decomposição do corpo.",
+   "O romance imita o vocabulário do livro Eu."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "“Em seguida houve uma epidemia de influenza, só se falava nos espirros e nas tosses, enquanto se espirrava e se tossia; o doutor Maximiano também caiu doente. [...] A anormalidade parecia ser a norma geral.”"
+   },
+   {
+    "id": "b",
+    "text": "“‘Sim, degenerou em pneumonia. Todos os recursos da medicina acompanhados dos meus cuidados foram baldados diante da moléstia atroz.’ [...] Passados dois dias, não cedendo a congestão, o médico fez o exame de escarro e encontrou o bacilo da pneumonia.”"
+   },
+   {
+    "id": "c",
+    "text": "“Passou a eventualmente não reconhecer as pessoas, a fazer perguntas absurdas, a pensar que estava em Paris, ou a esperar o pai vir da Guerra do Paraguai. Repetia lições das aulas de medicina, a tabuada ou o bê-á-bá da escola de quando era criança.”"
+   },
+   {
+    "id": "d",
+    "text": "“‘O que está achando da minha morte?’ [...] ‘Ela é horrenda como o mais horrendo dos monstros. Sabe o que vai acontecer agora com o meu corpo frio? Os vermes vão me comer, vão fazer incharem minhas mãos, já estão espreitando meus olhos para roê-los e vão deixar-me apenas os cabelos.’”"
+   }
+  ],
+  "pages": [
+   6
+  ],
+  "statement": "Assinale a alternativa CORRETA a respeito da passagem do romance de Ana Miranda em que apresenta a causa mortis de Augusto dos Anjos.",
+  "statementComplete": true
+ },
+ {
+  "number": 10,
+  "topicId": "por_lit_contemporanea",
+  "subject": "Português",
+  "chapter": "Prosa Brasileira Contemporânea",
+  "title": "O narrador visita o amigo",
+  "concept": "Contracenar é estar na mesma cena, e não só falar de alguém.",
+  "steps": [
+   "O autor de “Versos íntimos” é Augusto dos Anjos.",
+   "Em D, o narrador diz “Eu temia encontrá-lo” e descreve a falta de ar e a obsessão pela morte. Os dois estão no mesmo lugar.",
+   "Em A, o narrador recita os versos sozinho, para outra pessoa. O poeta não está ali.",
+   "B fala de uma mulher doente, que lê na cama. C mostra a briga de Olavo Bilac e Raul Pompeia.",
+   "Alternativa D."
+  ],
+  "trap": "Marcar A porque cita o título do poema. Citar não é contracenar.",
+  "retrieval": [
+   "Que pronome de D mostra o encontro?",
+   "Que traço de D combina com a obra do poeta?"
+  ],
+  "transfer": "Exercício autoral: em “Li todas as cartas dela”, há contracena?",
+  "criteria": [
+   "Não: só há leitura.",
+   "Contracena pede a presença dos dois."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "“Sei de cor todos os versos de Augusto dos Anjos, posso recitar qualquer um deles de frente para trás e de trás para a frente. [...] Tiro o chapéu, aperto-o contra o peito e, com uma voz trêmula, anuncio o título do poema: 'Versos Íntimos'.\""
+   },
+   {
+    "id": "b",
+    "text": "“Mal se move sobre a cama, onde passa a maior parte do dia, feito uma lesma, lendo as gazetas e comovendo-se com os romances de Zola, uma triste dama das camélias, sem regeneração porque não houve pecado; deixa-se ficar nas estações intermediárias entre o sono e o despertar, entre o sonho e a realidade, entre a vida e a morte.”"
+   },
+   {
+    "id": "c",
+    "text": "“Mas, uma tarde, na Cailteau, estava a uma mesa bebendo com Pardal Mallet, Paula Ney, Coelho Neto, Azevedo, Patrocínio e outros amigos quando entrou Raul Pompéia. Houve discussões, safanões, murros. [...] Acertou o rosto de Raul que, sangrando, humilhado até o mais fundo de seu ser, desafiou o adversário para um duelo.”"
+   },
+   {
+    "id": "d",
+    "text": "“Eu temia encontrá-lo sentado numa poltrona, abatido por um de seus acessos de dispneias, com os pés numa bacia de água quente e aplicando sinapismos nas pernas. Mas não. Continuava cioso de sua dignidade, altivo e obcecado pelo enigma da morte – que parecia pairar sobre sua cabeça, com asas negras abertas mantendo-o numa região de sombra.”"
+   }
+  ],
+  "pages": [
+   7
+  ],
+  "statement": "Assinale a alternativa CORRETA em que o narrador da obra A última quimera contracena com o personagem que escreveu “Versos Íntimos”.",
+  "statementComplete": true
+ },
+ {
+  "number": 11,
+  "topicId": "por_lit_contemporanea",
+  "subject": "Português",
+  "chapter": "Prosa Brasileira Contemporânea",
+  "title": "O poeta famoso e o poeta esquecido",
+  "concept": "A última quimera põe lado a lado dois destinos literários da mesma época.",
+  "steps": [
+   "Olavo Bilac era célebre, recebido em festas e homenageado.",
+   "Augusto dos Anjos publicou o Eu em 1912, com pouca acolhida, e viveu com dificuldade.",
+   "O romance usa esse contraste para falar de prestígio e de exclusão. É o que diz A.",
+   "B troca os dois: o de vida agitada era o parnasiano. C inventa versos livres: Augusto escrevia sonetos com métrica. D inverte as tramas: as lembranças são do amigo paraibano.",
+   "Alternativa A."
+  ],
+  "trap": "Achar que Augusto dos Anjos era modernista na forma. O vocabulário era novo, mas o verso era medido.",
+  "retrieval": [
+   "Quem era o “príncipe dos poetas”?",
+   "Que traço formal une os dois poetas?"
+  ],
+  "transfer": "Exercício autoral: dê um traço que separa e um que une Bilac e Augusto dos Anjos.",
+  "criteria": [
+   "Separa: o prestígio em vida, ou o tema.",
+   "Une: o soneto metrificado."
+  ],
+  "difficulty": "hard",
+  "options": [
+   {
+    "id": "a",
+    "text": "Possibilita um olhar atento para as subjetividades do registro histórico e para as relações de poder, prestígio, ascensão social, nítidas em um, assim como de exclusão, tristeza e desprezo, observáveis em outro."
+   },
+   {
+    "id": "b",
+    "text": "Faz detalhadas descrições sobre a trepidante vida do poeta da escatologia e suas teorias cientificistas, em contraste com a escassa repercussão do poeta parnasiano junto à sociedade carioca da Belle Époque."
+   },
+   {
+    "id": "c",
+    "text": "Descreve elementos antitéticos entre as composições dos dois poetas, uma vez que, em um, há a profusão de versos livres, antecipando o modernismo, e, em outro, o culto da forma parnasiana, com versos metrificados."
+   },
+   {
+    "id": "d",
+    "text": "Expõe as duas tramas paralelas: uma de ordem cronológica, sobre o gradual reconhecimento do poeta paraibano; outra, em ordem inversa, assinalando as lembranças que o narrador guarda sobre a vida do poeta carioca, desde sua infância."
+   }
+  ],
+  "pages": [
+   7
+  ],
+  "statement": "Em A última quimera, verifica-se o contraste entre as personagens de Olavo Bilac e Augusto dos Anjos.\n\nAssinale a alternativa que aborda CORRETAMENTE a maneira como se desenvolve tal aspecto.",
+  "statementComplete": true
+ },
+ {
+  "number": 12,
+  "topicId": "por_lit_contemporanea",
+  "subject": "Português",
+  "chapter": "Prosa Brasileira Contemporânea",
+  "title": "Cinquenta mil exemplares",
+  "concept": "Reconhecimento pleno é o alcance do leitor comum, e não só o de críticos.",
+  "steps": [
+   "Houaiss diz que o poeta só chegou ao leitor comum a partir da terceira edição, em 1928.",
+   "Procure o trecho com muitos leitores. D fala em cinquenta mil exemplares e “gente de diversas classes”.",
+   "A mostra escândalo e debate entre intelectuais: repercussão, mas não aceitação geral.",
+   "B fala de outro poeta, homenageado pelo Exército: Bilac. C é o elogio do próprio narrador.",
+   "Alternativa D."
+  ],
+  "trap": "Parar em A por causa dos jornais e da Academia. O verbo é “escandalizou”.",
+  "retrieval": [
+   "Que palavras de D mostram variedade de leitores?",
+   "Por que o escândalo ainda não é reconhecimento?"
+  ],
+  "transfer": "Exercício autoral: qual indica sucesso popular: “a crítica elogiou” ou “esgotou em todas as bancas”?",
+  "criteria": [
+   "“Esgotou em todas as bancas”.",
+   "A venda ampla mostra o leitor comum."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "“‘O livro de Augusto escandalizou o superficialíssimo meio intelectual desta cidade’, eu disse, espirrando. ‘Apreciações surgiram em quase todos os jornais. Discutiram-no na Câmara dos Deputados. A própria Academia Nacional de Medicina o incluiu em sua biblioteca.’”"
+   },
+   {
+    "id": "b",
+    "text": "“Creio que agora está indo para alguma palestra literária. Desde que começou a guerra europeia, ele se empenhou na campanha de propaganda de serviço militar compulsório e tem sido homenageado pelo Exército, militares de alta patente o festejam em suas casas com banquetes, o clube Naval o recebe com cerimônias.”"
+   },
+   {
+    "id": "c",
+    "text": "“A poesia de Augusto não é simbolista, nem cientificista, nem parnasianista; é feita de carne, de sangue, de ossos, de sopros da morte; é ele, integralmente, na nudez de sua sinceridade existencial, no clamor de suas vibrações nervosas, na apoteose de seu sentir, nos alentos e desalentos de seu espírito. Seus poemas são lâminas de aço polido que refletem seu rosto descarnado.”"
+   },
+   {
+    "id": "d",
+    "text": "“Em pouco tempo o Eu chega a vender cinquenta mil exemplares. Torna-se o mais espantoso sucesso de livraria dos últimos tempos! Impossível não admirar certas composições! Um talento superior! A obra de um ourives louco! Médicos, advogados, tilbureiros, cantantes, coveiros, alunas dos cursos de declamação, [...] poetas, gente de diversas classes corre aos balcões para tentar compreender a poesia insondável de Augusto.”"
+   }
+  ],
+  "pages": [
+   8
+  ],
+  "statement": "Leia o comentário do crítico Antônio Houaiss sobre Augusto dos Anjos.\n\n“Entretanto, foi só a partir da terceira edição, em 1928, que começou a penetrar os meios do leitor comum. Daí em diante vem mantendo-se o interesse que desperta, interesse eivado, entretanto, de certos pendores ou equívocos, que se nutrem de caracteres reais parciais da poesia de Augusto dos Anjos: o aparente preciosismo vocabular; certas imagens fantásticas, fantasmagóricas ou quase surrealistas; certas tiradas pessimistas e afrontosas; certa aparente imaturidade inconformista”. HOUAISS, Antônio. Seis poetas e um problema. Rio de Janeiro: Edições de Ouro, 1967, p. 54.\n\nAssinale a alternativa que apresenta CORRETAMENTE a passagem do romance que comprova o pleno reconhecimento da poesia de Augusto dos Anjos.",
+  "statementComplete": true
+ },
+ {
+  "number": 13,
+  "topicId": "ing_01",
+  "subject": "Inglês",
+  "chapter": "Text Comprehension: Digital Technology",
+  "title": "Detrimental",
+  "concept": "Detrimental quer dizer prejudicial.",
+  "steps": [
+   "O texto diz que bloquear a internet do celular melhorou a atenção e o bem-estar.",
+   "Logo, manter a conexão o tempo todo “may be detrimental to” essas mesmas coisas.",
+   "Se tirar faz bem, manter faz mal. Harmful é o sentido.",
+   "Beneficial (D) é o oposto. Neutral (B) e temporary (A) não combinam com a conclusão.",
+   "Alternativa C."
+  ],
+  "trap": "Não conhecer a palavra e desistir. A lógica do texto entrega o sentido.",
+  "retrieval": [
+   "Qual é o antônimo de detrimental?",
+   "Que resultado do estudo ajuda a deduzir a palavra?"
+  ],
+  "transfer": "Exercício autoral: complete: “Smoking is ___ to your health” (detrimental / beneficial).",
+  "criteria": [
+   "Detrimental.",
+   "Fumar prejudica."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "Temporary and easily reversible."
+   },
+   {
+    "id": "b",
+    "text": "Neutral and without measurable impact."
+   },
+   {
+    "id": "c",
+    "text": "Harmful or damaging to functioning and well-being."
+   },
+   {
+    "id": "d",
+    "text": "Beneficial and supportive of psychological health."
+   }
+  ],
+  "pages": [
+   8,
+   9
+  ],
+  "statement": "Blocking mobile internet on smartphones improves sustained attention, mental health, and subjective well-being Smartphones enable people to access the online world from anywhere at any time. Despite the benefits of this technology, there is growing concern that smartphone use could adversely impact cognitive functioning and mental health. Correlational and anecdotal evidence suggests that these concerns may be well-founded, but causal evidence remains scarce. A month-long randomized controlled trial was conducted to investigate how removing constant access to the internet through smartphones might impact psychological functioning. A mobile phone application was used to block all mobile internet access from participants’ smartphones for 2 weeks and objectively track compliance. This intervention specifically targeted the feature that makes smartphones “smart” (mobile internet) while allowing participants to maintain mobile connection (through texts and calls) and nonmobile access to the internet (e.g. through desktop computers). The intervention improved mental health, subjective well-being, and objectively measured ability to sustain attention; 91% of participants improved on at least one of these outcomes. Mediation analyses suggest that these improvements can be partially explained by the intervention’s impact on how people spent their time; when people did not have access to mobile internet, they spent more time socializing in person, exercising, and being in nature. These results provide causal evidence that blocking mobile internet can improve important psychological outcomes and suggest that maintaining the status quo of constant connection to the internet may be detrimental to time use, cognitive functioning, and well-being.\n\n(CASTELO, Noah et al. PNAS Nexus, v. 4, n. 2, Feb. 2025. Adapted text.)\n\nBased on the text, which alternative conveys the meaning of the word “detrimental” as used in the passage.",
+  "statementComplete": true
+ },
+ {
+  "number": 14,
+  "topicId": "ing_01",
+  "subject": "Inglês",
+  "chapter": "Text Comprehension: Digital Technology",
+  "title": "A que se refere “This”",
+  "concept": "This no começo da frase retoma o que acabou de ser dito.",
+  "steps": [
+   "“This intervention” significa esta intervenção.",
+   "A frase anterior conta qual foi: um aplicativo bloqueou a internet móvel por duas semanas.",
+   "D repete isso com outras palavras: cancellation of mobile access for two weeks.",
+   "A é um possível efeito. B é um resultado. C é o uso comum, que o estudo interrompeu.",
+   "Alternativa D."
+  ],
+  "trap": "Marcar C porque também cita os participantes. O uso diário é o que foi bloqueado.",
+  "retrieval": [
+   "Que substantivo vem depois de This?",
+   "Quanto tempo durou a intervenção?"
+  ],
+  "transfer": "Exercício autoral: “She stopped drinking coffee. This helped her sleep.” A que se refere This?",
+  "criteria": [
+   "Ao fato de ela ter parado de tomar café.",
+   "É a ideia da frase anterior."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "the negative impact of smartphones on mental health."
+   },
+   {
+    "id": "b",
+    "text": "the increase in time spent on face-to-face social activities."
+   },
+   {
+    "id": "c",
+    "text": "the participants’ everyday use of smartphones throughout the study."
+   },
+   {
+    "id": "d",
+    "text": "the cancellation of mobile access on participants’ smartphones for two weeks."
+   }
+  ],
+  "pages": [
+   8,
+   9,
+   10
+  ],
+  "statement": "Blocking mobile internet on smartphones improves sustained attention, mental health, and subjective well-being Smartphones enable people to access the online world from anywhere at any time. Despite the benefits of this technology, there is growing concern that smartphone use could adversely impact cognitive functioning and mental health. Correlational and anecdotal evidence suggests that these concerns may be well-founded, but causal evidence remains scarce. A month-long randomized controlled trial was conducted to investigate how removing constant access to the internet through smartphones might impact psychological functioning. A mobile phone application was used to block all mobile internet access from participants’ smartphones for 2 weeks and objectively track compliance. This intervention specifically targeted the feature that makes smartphones “smart” (mobile internet) while allowing participants to maintain mobile connection (through texts and calls) and nonmobile access to the internet (e.g. through desktop computers). The intervention improved mental health, subjective well-being, and objectively measured ability to sustain attention; 91% of participants improved on at least one of these outcomes. Mediation analyses suggest that these improvements can be partially explained by the intervention’s impact on how people spent their time; when people did not have access to mobile internet, they spent more time socializing in person, exercising, and being in nature. These results provide causal evidence that blocking mobile internet can improve important psychological outcomes and suggest that maintaining the status quo of constant connection to the internet may be detrimental to time use, cognitive functioning, and well-being.\n\n(CASTELO, Noah et al. PNAS Nexus, v. 4, n. 2, Feb. 2025. Adapted text.)\n\nA medical student analyzes the following excerpt from a study on smartphone use: “A mobile phone application was used to block all mobile internet access from participants’ smartphones for 2 weeks and objectively track compliance. This intervention specifically targeted the feature that makes smartphones ‘smart’ (mobile internet) …”\n\nThe pronoun “This” refers to",
+  "statementComplete": true
+ },
+ {
+  "number": 15,
+  "topicId": "ing_01",
+  "subject": "Inglês",
+  "chapter": "Text Comprehension: Digital Technology",
+  "title": "Despite marca contraste",
+  "concept": "Despite quer dizer apesar de.",
+  "steps": [
+   "Primeira parte: os benefícios da tecnologia.",
+   "Segunda parte: a preocupação com os efeitos ruins.",
+   "Despite une as duas e mostra que uma não impede a outra. É contraste.",
+   "A e B dizem que um lado vence, e a palavra não mede isso. D fala em causa, que seria because of.",
+   "Alternativa C."
+  ],
+  "trap": "Marcar B. A frase opõe os lados, mas não diz qual é maior.",
+  "retrieval": [
+   "Que outra expressão tem o mesmo sentido?",
+   "O que vem depois de despite: nome ou frase com verbo?"
+  ],
+  "transfer": "Exercício autoral: junte com despite: “It was raining. We went out.”",
+  "criteria": [
+   "Despite the rain, we went out.",
+   "Depois de despite vem um nome."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "to emphasize the importance of smartphone benefits over their drawbacks."
+   },
+   {
+    "id": "b",
+    "text": "to indicate that the concerns about smartphones are more significant than the benefits."
+   },
+   {
+    "id": "c",
+    "text": "to signal a contrast between positive aspects of smartphones and potential negative effects."
+   },
+   {
+    "id": "d",
+    "text": "to introduce a cause-and-effect relationship between smartphone benefits and concerns."
+   }
+  ],
+  "pages": [
+   8,
+   9,
+   10
+  ],
+  "statement": "Blocking mobile internet on smartphones improves sustained attention, mental health, and subjective well-being Smartphones enable people to access the online world from anywhere at any time. Despite the benefits of this technology, there is growing concern that smartphone use could adversely impact cognitive functioning and mental health. Correlational and anecdotal evidence suggests that these concerns may be well-founded, but causal evidence remains scarce. A month-long randomized controlled trial was conducted to investigate how removing constant access to the internet through smartphones might impact psychological functioning. A mobile phone application was used to block all mobile internet access from participants’ smartphones for 2 weeks and objectively track compliance. This intervention specifically targeted the feature that makes smartphones “smart” (mobile internet) while allowing participants to maintain mobile connection (through texts and calls) and nonmobile access to the internet (e.g. through desktop computers). The intervention improved mental health, subjective well-being, and objectively measured ability to sustain attention; 91% of participants improved on at least one of these outcomes. Mediation analyses suggest that these improvements can be partially explained by the intervention’s impact on how people spent their time; when people did not have access to mobile internet, they spent more time socializing in person, exercising, and being in nature. These results provide causal evidence that blocking mobile internet can improve important psychological outcomes and suggest that maintaining the status quo of constant connection to the internet may be detrimental to time use, cognitive functioning, and well-being.\n\n(CASTELO, Noah et al. PNAS Nexus, v. 4, n. 2, Feb. 2025. Adapted text.)\n\nIn the sentence “Despite the benefits of this technology, there is growing concern that smartphone use could adversely impact cognitive functioning and mental health,” the function of the word “despite” is",
+  "statementComplete": true
+ },
+ {
+  "number": 16,
+  "topicId": "ing_01",
+  "subject": "Inglês",
+  "chapter": "Text Comprehension: Digital Technology",
+  "title": "Para que serve o artigo",
+  "concept": "O propósito de um artigo científico é mostrar evidências.",
+  "steps": [
+   "O texto apresenta a dúvida, o experimento, os resultados e a conclusão.",
+   "A conclusão diz que bloquear a internet móvel pode melhorar atenção e bem-estar.",
+   "D resume isso: presenting evidence.",
+   "A erra ao dizer “without drawing conclusions”. B exagera: ninguém pede para largar o celular. C fala em divertir.",
+   "Alternativa D."
+  ],
+  "trap": "Marcar A por causa do método. O texto descreve o método e também conclui.",
+  "retrieval": [
+   "Que expressão do texto fala em prova de causa?",
+   "Que palavra de B denuncia o exagero?"
+  ],
+  "transfer": "Exercício autoral: qual é o propósito de uma receita médica?",
+  "criteria": [
+   "Instruir o paciente.",
+   "Ela diz o que tomar e quando."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "Describing the methodology of a study without drawing conclusions about its impact."
+   },
+   {
+    "id": "b",
+    "text": "Persuading the public, in general, to stop using smartphones altogether in a brief time."
+   },
+   {
+    "id": "c",
+    "text": "Entertaining readers with anecdotes about using smartphones, and their benevolence."
+   },
+   {
+    "id": "d",
+    "text": "Presenting evidence that restricting mobile internet use can enhance attention and well-being."
+   }
+  ],
+  "pages": [
+   8,
+   9,
+   10
+  ],
+  "statement": "Blocking mobile internet on smartphones improves sustained attention, mental health, and subjective well-being Smartphones enable people to access the online world from anywhere at any time. Despite the benefits of this technology, there is growing concern that smartphone use could adversely impact cognitive functioning and mental health. Correlational and anecdotal evidence suggests that these concerns may be well-founded, but causal evidence remains scarce. A month-long randomized controlled trial was conducted to investigate how removing constant access to the internet through smartphones might impact psychological functioning. A mobile phone application was used to block all mobile internet access from participants’ smartphones for 2 weeks and objectively track compliance. This intervention specifically targeted the feature that makes smartphones “smart” (mobile internet) while allowing participants to maintain mobile connection (through texts and calls) and nonmobile access to the internet (e.g. through desktop computers). The intervention improved mental health, subjective well-being, and objectively measured ability to sustain attention; 91% of participants improved on at least one of these outcomes. Mediation analyses suggest that these improvements can be partially explained by the intervention’s impact on how people spent their time; when people did not have access to mobile internet, they spent more time socializing in person, exercising, and being in nature. These results provide causal evidence that blocking mobile internet can improve important psychological outcomes and suggest that maintaining the status quo of constant connection to the internet may be detrimental to time use, cognitive functioning, and well-being.\n\n(CASTELO, Noah et al. PNAS Nexus, v. 4, n. 2, Feb. 2025. Adapted text.)\n\nIdentify the alternative that shows the communicative purpose of the scientific article.",
+  "statementComplete": true
+ },
+ {
+  "number": 17,
+  "topicId": "ing_01",
+  "subject": "Inglês",
+  "chapter": "Text Comprehension: Digital Technology",
+  "title": "Meanwhile equilibra",
+  "concept": "Meanwhile pode ligar duas situações que acontecem juntas e se opõem.",
+  "steps": [
+   "O texto começa com a promessa da IA no ensino.",
+   "Logo depois: “Meanwhile, challenges remain”. Entram as dificuldades.",
+   "A palavra segura os dois lados ao mesmo tempo: promessa e desafio.",
+   "Ultimately fecha um resultado. Also e furthermore só acrescentam mais itens.",
+   "Alternativa C."
+  ],
+  "trap": "Marcar D porque fala de limitações. O marcador dali soma; não faz o contraste com a promessa.",
+  "retrieval": [
+   "Que frase vem antes de Meanwhile?",
+   "Qual é a função de furthermore?"
+  ],
+  "transfer": "Exercício autoral: escolha: “The city grew. ___, its rivers got dirty.” (Meanwhile / For example)",
+  "criteria": [
+   "Meanwhile.",
+   "As duas coisas aconteceram juntas."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "And ultimately supports the adoption and integration of AI into clinical medicine…"
+   },
+   {
+    "id": "b",
+    "text": "It also highlighted ethical concerns particularly the unclear boundaries of appropriate use of AI…"
+   },
+   {
+    "id": "c",
+    "text": "Meanwhile, challenges remain in the effective and equitable integration of AI technology..."
+   },
+   {
+    "id": "d",
+    "text": "Furthermore, this Viewpoint discusses practical constraints, including human, financial, and resource constraints…"
+   }
+  ],
+  "pages": [
+   10,
+   11
+  ],
+  "statement": "How can artificial intelligence transform the training of medical students and physicians?\n\nAdvances in artificial intelligence (AI), particularly generative AI, hold promise for transforming medical education and physician training in response to increasing healthcare demands and shortages in the global health-care workforce. Meanwhile, challenges remain in the effective and equitable integration of AI technology into medical education and physician training worldwide. This Viewpoint explores the opportunities and challenges of such an integration. The evolving role of AI was studied in medical education, its potential to enhance high-fidelity clinical training, and its contribution to research training using real-world examples. It also highlighted ethical concerns, particularly the unclear boundaries of appropriate use of AI and call for clear guidelines to govern the integration of AI into medical education and physician training.\n\nFurthermore, this Viewpoint discusses practical constraints, including human, financial, and resource constraints, in AI integration, and emphasizes the need for comprehensive cost evaluations and collaborative funding models to support the sustainable implementation of AI integration. A tight collaborative network between health-care institutions and systems, medical schools and universities, industry partners, and education and health-care regulatory agencies could lead to an AI-transformed medical education and physician training scheme that ultimately supports the adoption and integration of AI into clinical medicine and potentially brings about tangible improvements in global health-care delivery.\n\n(NING, Yilin et al. Lancet Digital Health, v. 7, n. 10, Oct. 2025. Adapted text.)\n\nDetermine the discourse marker in the text “How can artificial intelligence transform the training of medical students and physicians?” that establishes the balance between the promise of AI transformation and the difficulties of its implementation.",
+  "statementComplete": true
+ },
+ {
+  "number": 18,
+  "topicId": "ing_01",
+  "subject": "Inglês",
+  "chapter": "Text Comprehension: Digital Technology",
+  "title": "A ideia que cobre o texto todo",
+  "concept": "A boa síntese inclui os dois lados do texto, sem exagero.",
+  "steps": [
+   "O texto traz oportunidades: treino clínico e pesquisa.",
+   "Traz também limites: ética, dinheiro, pessoas.",
+   "D junta os dois: support medical education e challenges.",
+   "A fica com um detalhe. B inventa uma proibição. C diz que a IA já substituiu o ensino, o que o texto não afirma.",
+   "Alternativa D."
+  ],
+  "trap": "Escolher A por citar generative AI, que aparece no texto. Uma palavra igual não faz um resumo.",
+  "retrieval": [
+   "Que palavras extremas derrubam C?",
+   "Que lados do texto D reúne?"
+  ],
+  "transfer": "Exercício autoral: um texto fala dos ganhos e dos riscos do café. O que o resumo precisa ter?",
+  "criteria": [
+   "Os ganhos.",
+   "E os riscos."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "the text focuses mainly on the technical design of generative AI systems used in clinical simulations."
+   },
+   {
+    "id": "b",
+    "text": "the text argues that AI should not be used in medical education because of the risks associated with automation."
+   },
+   {
+    "id": "c",
+    "text": "the text says AI has already replaced traditional medical education methods and is widely implemented worldwide."
+   },
+   {
+    "id": "d",
+    "text": "the text discusses how AI can support medical education and training while also addressing ethical, financial, and practical challenges to its integration."
+   }
+  ],
+  "pages": [
+   10,
+   11
+  ],
+  "statement": "How can artificial intelligence transform the training of medical students and physicians?\n\nAdvances in artificial intelligence (AI), particularly generative AI, hold promise for transforming medical education and physician training in response to increasing healthcare demands and shortages in the global health-care workforce. Meanwhile, challenges remain in the effective and equitable integration of AI technology into medical education and physician training worldwide. This Viewpoint explores the opportunities and challenges of such an integration. The evolving role of AI was studied in medical education, its potential to enhance high-fidelity clinical training, and its contribution to research training using real-world examples. It also highlighted ethical concerns, particularly the unclear boundaries of appropriate use of AI and call for clear guidelines to govern the integration of AI into medical education and physician training.\n\nFurthermore, this Viewpoint discusses practical constraints, including human, financial, and resource constraints, in AI integration, and emphasizes the need for comprehensive cost evaluations and collaborative funding models to support the sustainable implementation of AI integration. A tight collaborative network between health-care institutions and systems, medical schools and universities, industry partners, and education and health-care regulatory agencies could lead to an AI-transformed medical education and physician training scheme that ultimately supports the adoption and integration of AI into clinical medicine and potentially brings about tangible improvements in global health-care delivery.\n\n(NING, Yilin et al. Lancet Digital Health, v. 7, n. 10, Oct. 2025. Adapted text.)\n\nA medical student is summarizing an article on the role of artificial intelligence (AI) in medical education. The scholar wants to include the main overall focus of the text in one sentence but is unsure which summary best reflects the article’s content. The statement that summarizes the main focus is:",
+  "statementComplete": true
+ },
+ {
+  "number": 19,
+  "topicId": "ing_01",
+  "subject": "Inglês",
+  "chapter": "Text Comprehension: The Human Brain",
+  "title": "Disease é doença",
+  "concept": "Disease: doença, um mal que atinge o corpo ou a mente.",
+  "steps": [
+   "“Early disease detection” é a detecção precoce de doenças.",
+   "O que se detecta cedo é a doença. C: a sickness that affects the body or mind.",
+   "A fala de tratamento e B fala de remédio, que vêm depois do diagnóstico.",
+   "D confunde a doença com o exame.",
+   "Alternativa C."
+  ],
+  "trap": "Ligar a palavra ao robô e marcar A, por causa de precision. Essa palavra está em outro quadro.",
+  "retrieval": [
+   "O que quer dizer early?",
+   "Que outra palavra inglesa tem sentido parecido?"
+  ],
+  "transfer": "Exercício autoral: o que quer dizer heart disease?",
+  "criteria": [
+   "Doença do coração.",
+   "Disease é o problema de saúde."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "a treatment through precision."
+   },
+   {
+    "id": "b",
+    "text": "a medicine that improves healthcare."
+   },
+   {
+    "id": "c",
+    "text": "a sickness that affects the body or mind."
+   },
+   {
+    "id": "d",
+    "text": "a medical test surgery used to find problems."
+   }
+  ],
+  "pages": [
+   12
+  ],
+  "statement": "[Infographic “The Benefits of A.I. in Medicine” (designed by AI, March 2026). A smiling robot holds a brain scan. Around it, small scenes with labels: Early Disease Detection, Personalized Treatment, Precision Surgery, New Medical Discoveries. At the bottom: “Saving lives, improving care, advancing research...” — Anonymous.]\n\nIn the phrase shown on the infographic: “early disease detection,” the word “disease” means:",
+  "statementComplete": true
+ },
+ {
+  "number": 20,
+  "topicId": "ing_01",
+  "subject": "Inglês",
+  "chapter": "Text Comprehension: Digital Technology",
+  "title": "O infográfico quer animar",
+  "concept": "Infográfico junta imagem e texto curto para explicar algo a muita gente.",
+  "steps": [
+   "Há desenhos, rótulos curtos e uma frase elogiosa no fim.",
+   "Não há dados, método ou regra. É material para o público em geral.",
+   "O tom é positivo: saving lives, improving care. D reúne tudo isso.",
+   "A fala em convencer autoridades. B, em treinar profissionais. C, em artigo científico.",
+   "Alternativa D."
+  ],
+  "trap": "Escolher C porque o tema é ciência. O gênero se vê pela forma e pelo público.",
+  "retrieval": [
+   "O que quer dizer multimodal?",
+   "Que frase mostra a opinião do infográfico?"
+  ],
+  "transfer": "Exercício autoral: um cartaz diz “Vacina salva”. Quem é o público e qual é o tom?",
+  "criteria": [
+   "O público geral.",
+   "Tom positivo, de incentivo."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "a policy advocacy designed to persuade regulatory authorities to implement ethical governance frameworks for artificial intelligence in healthcare systems."
+   },
+   {
+    "id": "b",
+    "text": "a professional training intended to standardize clinical decision-making and instruct healthcare providers in operational protocols for AI-assisted treatment."
+   },
+   {
+    "id": "c",
+    "text": "a peer-reviewed scientific designed to summarize empirical findings and methodological procedures related to clinical trials involving artificial intelligence."
+   },
+   {
+    "id": "d",
+    "text": "a multimodal health promotion that simplifies complex medical practices to inform a broad audience while reinforcing a positive evaluative stance toward technological innovation."
+   }
+  ],
+  "pages": [
+   12
+  ],
+  "statement": "[Infographic “The Benefits of A.I. in Medicine” (designed by AI, March 2026). A smiling robot holds a brain scan. Around it, small scenes with labels: Early Disease Detection, Personalized Treatment, Precision Surgery, New Medical Discoveries. At the bottom: “Saving lives, improving care, advancing research...” — Anonymous.]\n\nThe image combines illustrations, short labels (e.g., “Early Disease Detection,” “Precision Surgery”), and a quotation emphasizing the positive impact of artificial intelligence in healthcare The communicative aim of the infographic is:",
+  "statementComplete": true
+ },
+ {
+  "number": 21,
+  "topicId": "ing_01",
+  "subject": "Inglês",
+  "chapter": "Text Comprehension: Taxonomy and Terminology",
+  "title": "O quadro de pontos principais",
+  "concept": "Key takeaways são os pontos que o leitor deve levar do texto.",
+  "steps": [
+   "Take away é levar. Key é principal.",
+   "O quadro traz três frases curtas, tiradas do artigo.",
+   "Serve para destacar o mais importante. É B.",
+   "Não conta a história do lazer (A), não narra experiências (C) nem ensina a fazer pão (D).",
+   "Alternativa B."
+  ],
+  "trap": "Marcar D porque baking e gardening aparecem. São exemplos, e não instruções.",
+  "retrieval": [
+   "Em que lugar do artigo esse quadro costuma ficar?",
+   "Como traduzir key takeaways?"
+  ],
+  "transfer": "Exercício autoral: escreva um takeaway para um texto sobre sono.",
+  "criteria": [
+   "Deve ser curto.",
+   "Exemplo: “Sleep helps memory.”"
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "analyze the historical evolution of leisure activities from the text."
+   },
+   {
+    "id": "b",
+    "text": "highlight the most relevant aspects and information from the text."
+   },
+   {
+    "id": "c",
+    "text": "narrate personal narrative experiences with hobbies from the text."
+   },
+   {
+    "id": "d",
+    "text": "provide instructions on how to craft, bake, and garden from the text."
+   }
+  ],
+  "pages": [
+   12,
+   13
+  ],
+  "statement": "Key takeaways\n\n• Cozy, nostalgic hobbies are resurging as a counterbalance to stress, digital burnout, and hustle culture.\n• Hands-on hobbies like crafting, baking, and gardening support mental health by encouraging mindfulness, regulating the nervous system, and boosting confidence.\n• You don’t need to be artistic or productive — just curious. Start small, go slow, and enjoy the process.\n\nTaken from an article entitled 10 Comforting ‘Grandma Hobbies’ That Help Reduce Anxiety and Increase Calm - By Sian Ferguson, engaging in “grandma hobbies” fosters mindfulness, soothes the nervous system, and boosts creativity.\n\n(https://www.verywellmind.com. Accessed on: 18 Feb. 2026.)\n\nThe purpose of the Key Takeaways genre is to",
+  "statementComplete": true
+ },
+ {
+  "number": 22,
+  "topicId": "ing_01",
+  "subject": "Inglês",
+  "chapter": "Text Comprehension: The Human Brain",
+  "title": "O que acalma e por quê",
+  "concept": "O comando pede duas partes: a ideia central e o mecanismo.",
+  "steps": [
+   "Ideia central: hobbies antigos estão voltando como resposta ao estresse.",
+   "Mecanismo: encouraging mindfulness e regulating the nervous system.",
+   "D tem os dois.",
+   "A exige talento artístico, e o texto diz que não precisa. B fala em produtividade. C fala em competição.",
+   "Alternativa D."
+  ],
+  "trap": "Parar na primeira metade de C, que está certa. O fim fala em social competition, que não existe no texto.",
+  "retrieval": [
+   "Que frase do texto derruba A?",
+   "O que quer dizer counterbalance?"
+  ],
+  "transfer": "Exercício autoral: qual é o mecanismo em “Walking helps because it lowers stress hormones”?",
+  "criteria": [
+   "A queda dos hormônios do estresse.",
+   "É a parte que vem depois de because."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "slow leisure activities mainly serve as entertainment and focus on artistic talent as the central requirement for emotional balance."
+   },
+   {
+    "id": "b",
+    "text": "creative hobbies primarily function as professional skill training and increase productivity through structured artistic development."
+   },
+   {
+    "id": "c",
+    "text": "traditional cozy hobbies are becoming popular again and mainly improve mental health through social competition and performance outcomes."
+   },
+   {
+    "id": "d",
+    "text": "hands-on nostalgic hobbies are reemerging to cope with modern stress, supporting mental health through mindfulness and nervous system regulation."
+   }
+  ],
+  "pages": [
+   12,
+   13
+  ],
+  "statement": "Key takeaways\n\n• Cozy, nostalgic hobbies are resurging as a counterbalance to stress, digital burnout, and hustle culture.\n• Hands-on hobbies like crafting, baking, and gardening support mental health by encouraging mindfulness, regulating the nervous system, and boosting confidence.\n• You don’t need to be artistic or productive — just curious. Start small, go slow, and enjoy the process.\n\nTaken from an article entitled 10 Comforting ‘Grandma Hobbies’ That Help Reduce Anxiety and Increase Calm - By Sian Ferguson, engaging in “grandma hobbies” fosters mindfulness, soothes the nervous system, and boosts creativity.\n\n(https://www.verywellmind.com. Accessed on: 18 Feb. 2026.)\n\nThe statement that integrates the central message of the text with a specific mechanism related to mental well-being implies that",
+  "statementComplete": true
+ },
+ {
+  "number": 23,
+  "topicId": "ing_01",
+  "subject": "Inglês",
+  "chapter": "Text Comprehension: Taxonomy and Terminology",
+  "title": "We heal ourselves",
+  "concept": "Pronome reflexivo: quem faz a ação também a recebe.",
+  "steps": [
+   "We é o sujeito, e ourselves é o objeto. Os dois são o mesmo grupo.",
+   "Nós curamos a nós mesmos: ação do grupo que volta para o grupo.",
+   "C traduz isso: act collectively and reflect inwardly.",
+   "B diz que dependemos só de médicos de fora. D diz que estamos sozinhos. A é vaga e acrescenta “some people”.",
+   "Alternativa C."
+  ],
+  "trap": "Ler ourselves como “uns aos outros”. Isso seria each other.",
+  "retrieval": [
+   "Qual é o reflexivo de she?",
+   "Qual é a diferença entre ourselves e each other?"
+  ],
+  "transfer": "Exercício autoral: complete: “He hurt ___ while cooking.”",
+  "criteria": [
+   "Himself.",
+   "Ele fez e sofreu a ação."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "It suggests that we take care of us and some people."
+   },
+   {
+    "id": "b",
+    "text": "It shows that we rely only on external doctors and factors."
+   },
+   {
+    "id": "c",
+    "text": "It emphasizes that we act collectively and reflect inwardly."
+   },
+   {
+    "id": "d",
+    "text": "It means that we are far from nature’s influence and alone."
+   }
+  ],
+  "pages": [
+   14
+  ],
+  "statement": "Nature and Healthcare Comic\n\n[Four panels (designed by AI, March 2026). 1: two health workers look at the mountains: “Heal the Earth, Heal Ourselves. The Journey Begins Here.” 2: a doctor examines a man near a waterfall: “Nature Nurtures, We Care.” 3: hands hold a seedling, with a hospital behind: “Grow Health, Cultivate Hope. Together We Thrive.” 4: a doctor holds the Earth: “Your Well-Being, Our Mission. In Harmony with Nature.”]\n\nIn “We heal ourselves,” the use of ‘ourselves’ reveals the reflexive nature of ‘we’ in healthcare. Match the option that accurately explains this relationship.",
+  "statementComplete": true
+ },
+ {
+  "number": 24,
+  "topicId": "ing_01",
+  "subject": "Inglês",
+  "chapter": "Text Comprehension: Taxonomy and Terminology",
+  "title": "O médico atrás dos papéis",
+  "concept": "Administrative burden é o peso das tarefas burocráticas.",
+  "steps": [
+   "O desenho traz pilhas de papel, um médico cansado e um paciente esperando.",
+   "O título fala em weight of paperwork: o peso da papelada.",
+   "O tempo gasto com papéis é tirado do paciente. É o administrative burden.",
+   "Nada no desenho lembra antibiótico, alimentação ou vacina.",
+   "Alternativa B."
+  ],
+  "trap": "Procurar uma doença. O problema mostrado é de organização do serviço.",
+  "retrieval": [
+   "O que quer dizer burden?",
+   "Que detalhe mostra o efeito sobre o paciente?"
+  ],
+  "transfer": "Exercício autoral: dê em inglês um exemplo de administrative task.",
+  "criteria": [
+   "Filling in forms.",
+   "Ou signing reports."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "The antibiotic resistance in healthcare."
+   },
+   {
+    "id": "b",
+    "text": "The administrative burden in healthcare."
+   },
+   {
+    "id": "c",
+    "text": "The nutritional deficiencies in healthcare."
+   },
+   {
+    "id": "d",
+    "text": "The lack of vaccination coverage in healthcare."
+   }
+  ],
+  "pages": [
+   14,
+   15
+  ],
+  "statement": "The Weight of Paperwork in Healthcare\n\n[Cartoon (designed by AI, February 2026): a tired doctor sits at a desk, almost hidden by tall stacks of paper. Behind him, a man sits with his arms crossed under a “Waiting room” sign.]\n\nThe cartoon above shows a doctor surrounded by stacks of patient files, while a patient waits impatiently in the corner.\n\nPoint out the public health issue illustrated by this cartoon.",
+  "statementComplete": true
+ },
+ {
+  "number": 25,
+  "topicId": "bio_biotecnologia",
+  "subject": "Biologia",
+  "chapter": "Biotecnologia",
+  "title": "O vírus que entrega um gene",
+  "concept": "Na terapia gênica, o vetor viral carrega uma cópia funcional do gene até a célula.",
+  "steps": [
+   "O gene da distrofina do paciente não funciona.",
+   "O vírus AAV foi modificado: não se multiplica. Só leva o material genético para dentro da célula.",
+   "A célula usa essa cópia para fabricar uma versão da distrofina. O DNA original continua lá.",
+   "A fala em ligar genes silenciados. B fala em trocar o genoma inteiro. C contraria o enunciado, que diz “não replicante”.",
+   "Alternativa D."
+  ],
+  "trap": "Achar que a terapia conserta a mutação. Ela acrescenta uma cópia.",
+  "retrieval": [
+   "Por que o vírus não pode se multiplicar?",
+   "O que acontece com o gene defeituoso?"
+  ],
+  "transfer": "Exercício autoral: qual é a diferença entre acrescentar um gene e editar um gene?",
+  "criteria": [
+   "Acrescentar: entra uma cópia nova e o original fica.",
+   "Editar: a sequência original é alterada, como com CRISPR."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "O tratamento baseia-se na ativação de genes silenciosos por mecanismos epigenéticos, restaurando a produção da proteína ausente."
+   },
+   {
+    "id": "b",
+    "text": "A terapia promove a substituição integral do genoma das células musculares, corrigindo definitivamente todas as mutações associadas à doença."
+   },
+   {
+    "id": "c",
+    "text": "O vetor viral multiplica-se no interior das células musculares, aumentando progressivamente a quantidade de DNA terapêutico ao longo do tempo."
+   },
+   {
+    "id": "d",
+    "text": "O vetor viral atua como um sistema de entrega de material genético, permitindo a expressão de uma cópia funcional de um gene, sem substituir o DNA da célula."
+   }
+  ],
+  "pages": [
+   16
+  ],
+  "statement": "Em 2024, a ANVISA aprovou o Elevidys, uma terapia gênica para o tratamento da distrofia muscular de Duchenne, baseada no uso de vetor viral adenoassociado (AAV) não replicante. Em 2025, o uso do medicamento foi temporariamente suspenso no Brasil por questões de segurança, embora alguns pacientes tenham recebido a terapia em situações específicas previamente autorizadas. O tratamento consiste na introdução de um gene funcional nas células musculares, permitindo a produção de uma versão da proteína distrofina.\n\nCom relação ao mecanismo de ação dessa terapia e aos princípios da expressão gênica, assinale a alternativa CORRETA.",
+  "statementComplete": true
+ },
+ {
+  "number": 26,
+  "topicId": "bio_codigo_genetico_sintese",
+  "subject": "Biologia",
+  "chapter": "Ácidos Nucleicos",
+  "title": "O que o exame não lê",
+  "concept": "O exoma lê os éxons; os íntrons ficam de fora.",
+  "steps": [
+   "O RNA recém-feito tem éxons e íntrons. No splicing, os íntrons saem.",
+   "Uma mutação no íntron pode estragar esse corte, e a proteína sai diferente.",
+   "O exoma olha só as partes codificantes. Essa mutação passa despercebida. É B.",
+   "A cai: o exoma lê o gene ativo e o inativo. C cai: ele não lê todo o DNA. D cai: mutação em promotor muda a quantidade da proteína, e não a sequência dela.",
+   "Alternativa B."
+  ],
+  "trap": "Achar que só o éxon importa. O íntron sai do RNA, mas guarda os sinais do corte.",
+  "retrieval": [
+   "O que acontece se um íntron não for retirado?",
+   "Que exame acharia essa mutação?"
+  ],
+  "transfer": "Exercício autoral: um gene tem 3 éxons e 2 íntrons. Quantos pedaços tem o RNA maduro?",
+  "criteria": [
+   "Os 3 éxons, unidos.",
+   "Os 2 íntrons foram retirados."
+  ],
+  "difficulty": "hard",
+  "options": [
+   {
+    "id": "a",
+    "text": "O exame identifica alterações apenas em genes ativos, não sendo capaz de detectar variantes em genes silenciosos."
+   },
+   {
+    "id": "b",
+    "text": "O exame não detecta alterações em íntrons, que podem interferir no splicing e modificar a estrutura da proteína produzida."
+   },
+   {
+    "id": "c",
+    "text": "O exame analisa todo o DNA nuclear, mas não detecta alterações que afetam o processamento do RNA mensageiro."
+   },
+   {
+    "id": "d",
+    "text": "O exame exclui regiões promotoras e, por isso, não identifica mutações que alteram diretamente a sequência de aminoácidos da proteína."
+   }
+  ],
+  "pages": [
+   16
+  ],
+  "statement": "O Ministério da Saúde anunciou em fevereiro de 2026 a oferta do sequenciamento do exoma no SUS para o diagnóstico de doenças raras. Enquanto o sequenciamento genômico total analisa todo o DNA do indivíduo, o exoma foca nas regiões codificantes, que representam cerca de 1% a 2% do genoma humano, mas concentram a maioria das variantes patogênicas conhecidas. Entretanto, em alguns pacientes com sintomas clínicos claros, o exoma não revela alterações, e estudos indicam que, em parte desses casos, a doença é causada por mutações em regiões não codificantes que comprometem a maturação do transcrito primário.\n\nCom relação aos princípios da expressão gênica e ao escopo do exame citado, anunciado pelo SUS, assinale a alternativa CORRETA.",
+  "statementComplete": true
+ },
+ {
+  "number": 27,
+  "topicId": "bio_metabolismo_energetico",
+  "subject": "Biologia",
+  "chapter": "Bioenergética: Fermentação e Respiração",
+  "title": "O coração sem oxigênio",
+  "concept": "Sem oxigênio, a célula fermenta para refazer o NAD⁺ e manter a glicólise.",
+  "steps": [
+   "A glicólise precisa de NAD⁺. Com oxigênio, a mitocôndria o refaz.",
+   "Sem oxigênio, a cadeia respiratória para e sobra NADH.",
+   "A célula passa os elétrons do NADH para o piruvato. Forma-se lactato, e o NAD⁺ volta. A glicólise continua.",
+   "O pH cai e o ATP é pouco, só 2 por glicose. Por isso a contração enfraquece.",
+   "Alternativa C."
+  ],
+  "trap": "Marcar B por citar o lactato. A piruvato desidrogenase faz acetil-CoA; quem faz lactato é a lactato desidrogenase.",
+  "retrieval": [
+   "Por que a glicólise pararia sem NAD⁺?",
+   "Quantos ATP a glicólise rende por glicose?"
+  ],
+  "transfer": "Exercício autoral: por que o músculo de quem corre 100 metros também produz lactato?",
+  "criteria": [
+   "Falta oxigênio para a demanda.",
+   "A fermentação refaz o NAD⁺ rapidamente."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "Inibição da via glicolítica pelo acúmulo de prótons H⁺, provenientes do ciclo de Krebs em condições de hipóxia."
+   },
+   {
+    "id": "b",
+    "text": "Aumento da atividade da enzima piruvato desidrogenase, que converte o excesso de glicose em lactato no citoplasma."
+   },
+   {
+    "id": "c",
+    "text": "Redirecionamento do fluxo metabólico para a fermentação lática, visando à regeneração do NAD⁺ para manter a glicólise."
+   },
+   {
+    "id": "d",
+    "text": "Incapacidade da ATP sintase de girar no sentido inverso para bombear prótons para fora da matriz mitocondrial, criando um gradiente de H⁺."
+   }
+  ],
+  "pages": [
+   17
+  ],
+  "statement": "Durante um Infarto Agudo do Miocárdio (IAM), o fluxo sanguíneo coronariano é interrompido, levando à hipóxia do tecido muscular cardíaco, devido à baixa oferta de oxigênio. Em poucos minutos, a análise bioquímica das células da área isquêmica revela uma queda drástica no pH intracelular, gerando acidose, e uma redução severa na força de contração dos cardiomiócitos.\n\nAssinale a alternativa que explica CORRETAMENTE a alteração relatada.",
+  "statementComplete": true
+ },
+ {
+  "number": 28,
+  "topicId": "bio_genetica",
+  "subject": "Biologia",
+  "chapter": "Mutações Gênicas",
+  "title": "Um aminoácido muda a hemácia",
+  "concept": "Trocar um aminoácido muda como a proteína se encaixa com as vizinhas.",
+  "steps": [
+   "O glutamato tem carga e gosta de água. A valina é apolar e foge da água.",
+   "Na superfície da hemoglobina, a valina se encaixa numa região apolar de outra molécula.",
+   "Com pouco oxigênio, as hemoglobinas grudam em fibras e deformam a hemácia. É o que D descreve.",
+   "A cai: ela continua com quatro cadeias. B cai: quem prende o oxigênio é o ferro do heme. C cai: valina não tem carga para ligação iônica.",
+   "Alternativa D."
+  ],
+  "trap": "Achar que a mutação impede o transporte de oxigênio. O defeito aparece depois que o oxigênio é solto.",
+  "retrieval": [
+   "Por que a crise piora com pouco oxigênio?",
+   "Que tipo de mutação troca um aminoácido por outro?"
+  ],
+  "transfer": "Exercício autoral: a troca do glutamato por aspartato, também com carga negativa, teria o mesmo efeito?",
+  "criteria": [
+   "Provavelmente não.",
+   "A carga continua, e não surge região apolar."
+  ],
+  "difficulty": "hard",
+  "options": [
+   {
+    "id": "a",
+    "text": "A hemoglobina falciforme perde sua estrutura quaternária, passando a atuar como monômeros isolados no citoplasma do eritrócito."
+   },
+   {
+    "id": "b",
+    "text": "O glutamato é o aminoácido responsável pela ligação ao oxigênio na hemoglobina, sendo assim, sua substituição impede a ligação eficiente do oxigênio."
+   },
+   {
+    "id": "c",
+    "text": "A inserção da valina permite que ela estabeleça interação iônica com o ferro do grupo heme, atuando como agente competidor com a molécula de oxigênio."
+   },
+   {
+    "id": "d",
+    "text": "A substituição do glutamato (aminoácido polar) pela valina cria uma região de interação intermolecular que favorece a mudança conformacional nos tetrâmeros de hemoglobina."
+   }
+  ],
+  "pages": [
+   17
+  ],
+  "statement": "Em 2023, agências reguladoras aprovaram a primeira terapia gênica baseada em CRISPR-Cas9 para a Anemia Falciforme (AF). A doença é causada por uma mutação pontual no gene da beta-globina, que substitui o aminoácido ácido glutâmico por valina na sexta posição da cadeia. Essa alteração faz com que, sob baixas concentrações de oxigênio, as moléculas de hemoglobina (HbS) polimerizem-se, deformando as hemácias em formato de foice.\n\nAssinale a alternativa CORRETA que explica o impacto da mutação na patologia citada.",
+  "statementComplete": true
+ },
+ {
+  "number": 29,
+  "topicId": "bio_genetica",
+  "subject": "Biologia",
+  "chapter": "Segunda Lei de Mendel",
+  "title": "Saudável e portador dos dois genes",
+  "concept": "Genes em cromossomos diferentes: multiplique as probabilidades.",
+  "steps": [
+   "O casal é AaBb × AaBb. Os genes estão nos cromossomos 3 e 11, então são independentes.",
+   "A criança deve ser Aa: 2 em 4, ou 1/2.",
+   "E deve ser Bb: também 1/2.",
+   "Juntos: 1/2 · 1/2 = 1/4. Quem é AaBb já é saudável, pois as doenças são recessivas.",
+   "Alternativa A."
+  ],
+  "trap": "Marcar 9/16. Essa é a chance de ser saudável para as duas, com qualquer genótipo.",
+  "retrieval": [
+   "Quanto vale a chance de ser AABB?",
+   "Por que não é preciso descontar os doentes?"
+  ],
+  "transfer": "Exercício autoral: no mesmo casal, qual é a chance de um filho com as duas doenças?",
+  "criteria": [
+   "aa: 1/4. bb: 1/4.",
+   "1/16."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "1/4."
+   },
+   {
+    "id": "b",
+    "text": "1/8."
+   },
+   {
+    "id": "c",
+    "text": "1/16."
+   },
+   {
+    "id": "d",
+    "text": "9/16."
+   }
+  ],
+  "pages": [
+   17
+  ],
+  "statement": "Durante uma consulta de aconselhamento genético, um casal planeja ter filhos. Ambos são clinicamente saudáveis, mas testes genéticos mostraram que os dois são heterozigotos para mutações recessivas associadas à deficiência de biotinidase, cujo gene está localizado no cromossomo 3, e à anemia falciforme, cujo gene está localizado no cromossomo 11. Considerando que o casal deseja ter uma criança, assinale a alternativa CORRETA que apresenta a probabilidade de ela ser fenotipicamente normal para ambas as condições e, ao mesmo tempo, heterozigota para as duas mutações.",
+  "statementComplete": true
+ },
+ {
+  "number": 30,
+  "topicId": "bio_codigo_genetico_sintese",
+  "subject": "Biologia",
+  "chapter": "Ácidos Nucleicos",
+  "title": "O gene que foi calado",
+  "concept": "Metilar o promotor costuma desligar o gene, sem mudar a sequência.",
+  "steps": [
+   "O promotor é o lugar onde a RNA polimerase começa a leitura.",
+   "Com muitos grupos metila nas regiões CG, a cromatina fica compacta. A maquinaria não entra.",
+   "O gene supressor de tumor fica calado e deixa de frear a divisão celular. É C.",
+   "B erra o sentido e a enzima. A fala de reparo. D fala de splicing, outra etapa.",
+   "Alternativa C."
+  ],
+  "trap": "Chamar isso de mutação. A ordem das bases é a mesma; muda a marca química.",
+  "retrieval": [
+   "O que faz um gene supressor de tumor?",
+   "Por que a alteração é chamada de epigenética?"
+  ],
+  "transfer": "Exercício autoral: um remédio que retira metilas do DNA faria o que com esse gene?",
+  "criteria": [
+   "Poderia religá-lo.",
+   "A cromatina afrouxa e a transcrição volta."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "Ativação de mecanismos de reparo, responsáveis pela correção de danos estruturais nas regiões regulatórias do DNA."
+   },
+   {
+    "id": "b",
+    "text": "Aumento da transcrição gênica, relacionado à maior afinidade da DNA polimerase por regiões promotoras metiladas."
+   },
+   {
+    "id": "c",
+    "text": "Silenciamento gênico, associado à compactação da cromatina e à redução do acesso da maquinaria de transcrição ao DNA."
+   },
+   {
+    "id": "d",
+    "text": "Alteração do processamento do RNA, resultando na produção de diferentes isoformas proteicas a partir de um mesmo gene."
+   }
+  ],
+  "pages": [
+   18
+  ],
+  "statement": "Durante a análise molecular de células tumorais hepáticas, pesquisadores identificaram que determinados genes supressores tumorais apresentavam alterações epigenéticas em alguns pacientes. Investigações adicionais revelaram elevados níveis de metilação em regiões promotoras ricas em citosina e guanina desses genes.\n\nCom relação ao mecanismo descrito acima, assinale a alternativa que explica CORRETAMENTE o fenômeno observado.",
+  "statementComplete": true
+ },
+ {
+  "number": 31,
+  "topicId": "bio_codigo_genetico_sintese",
+  "subject": "Biologia",
+  "chapter": "Ácidos Nucleicos",
+  "title": "A enzima que cola os pedaços",
+  "concept": "A DNA ligase une os fragmentos de Okazaki.",
+  "steps": [
+   "A DNA polimerase só anda num sentido, de 5′ para 3′.",
+   "Por isso uma das fitas é feita aos pedaços: os fragmentos de Okazaki.",
+   "A ligase cola um no outro. Sem ela, sobram pedaços soltos, como no experimento.",
+   "Primers são feitos pela primase (A). Nucleotídeos, pela polimerase (B). A helicase abre a fita (C).",
+   "Alternativa D."
+  ],
+  "trap": "Marcar B. Os pedaços existem, logo a polimerase trabalhou.",
+  "retrieval": [
+   "Por que só uma fita é feita aos pedaços?",
+   "Que enzima abre a dupla hélice?"
+  ],
+  "transfer": "Exercício autoral: sem helicase, o que se veria?",
+  "criteria": [
+   "As fitas não se separariam.",
+   "A duplicação nem começaria."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "a formação de primers de RNA, dificultando o início da replicação do DNA."
+   },
+   {
+    "id": "b",
+    "text": "a adição de nucleotídeos pela DNA polimerase, interrompendo a síntese da nova fita."
+   },
+   {
+    "id": "c",
+    "text": "a separação das fitas de DNA, bloqueando a atuação da helicase durante a replicação."
+   },
+   {
+    "id": "d",
+    "text": "a união dos fragmentos de Okazaki, comprometendo a continuidade da fita descontínua recém-sintetizada."
+   }
+  ],
+  "pages": [
+   18
+  ],
+  "statement": "Durante a replicação do DNA em células eucarióticas, um pesquisador utilizou um inibidor específico da enzima DNA ligase. Após o tratamento, observou que a duplicação do DNA foi iniciada normalmente, mas a fita recém-sintetizada apresentava segmentos curtos e descontínuos que não se uniam adequadamente.\n\nCom relação ao processo de duplicação do DNA, de acordo com o fenômeno observado, é CORRETO afirmar que a inibição da DNA ligase impede",
+  "statementComplete": true
+ },
+ {
+  "number": 32,
+  "topicId": "bio_fisio_animal",
+  "subject": "Biologia",
+  "chapter": "Fisiologia da Respiração",
+  "title": "A porta de entrada do ar",
+  "concept": "A mucosa do nariz limpa, aquece e umedece o ar.",
+  "steps": [
+   "O epitélio tem cílios e células que fazem muco. A poeira gruda no muco, e os cílios a levam embora.",
+   "Por baixo há muitos vasos sanguíneos, que aquecem o ar.",
+   "O ar chega limpo e quente aos alvéolos, o que protege a hematose. É C.",
+   "A erra: o muco é levado para a garganta, e não absorvido. B não é papel da mucosa. D acontece nos alvéolos.",
+   "Alternativa C."
+  ],
+  "trap": "Ver “hematose” no texto e marcar D. O nariz prepara o ar; a troca é no pulmão.",
+  "retrieval": [
+   "Onde ocorre a hematose?",
+   "O que o cigarro faz com os cílios?"
+  ],
+  "transfer": "Exercício autoral: por que respirar pela boca no frio irrita a garganta?",
+  "criteria": [
+   "O ar não passa pelo nariz.",
+   "Chega mais frio, seco e sujo."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "a absorção de muco rico em partículas aprisionadas."
+   },
+   {
+    "id": "b",
+    "text": "o controle do volume de ar que entra no trato respiratório."
+   },
+   {
+    "id": "c",
+    "text": "o aquecimento e a filtragem das partículas do ar inspirado."
+   },
+   {
+    "id": "d",
+    "text": "a realização das trocas gasosas entre o sangue e o meio."
+   }
+  ],
+  "pages": [
+   18
+  ],
+  "statement": "Durante um exame físico de rotina no ambulatório da FCMMG, um estudante de medicina, juntamente com seu professor, atende a um paciente apresentando uma inflamação na mucosa da cavidade nasal. Imediatamente, o estudante se recorda das aulas práticas de histologia nas quais observava lâminas dessa região que, por hora, estava inflamada, e se lembrou da explicação do professor de histologia de que essa região é a “porta de entrada” do sistema respiratório e possui adaptações histológicas específicas fundamentais para a ocorrência da hematose.\n\nCom relação à situação descrita acima, é CORRETO afirmar que a principal função das especializações histológicas presentes nessa mucosa é permitir",
+  "statementComplete": true
+ },
+ {
+  "number": 33,
+  "topicId": "bio_fisio_animal",
+  "subject": "Biologia",
+  "chapter": "Embriologia Animal",
+  "title": "As duas metades da hipófise",
+  "concept": "Sistema nervoso e revestimento da boca vêm do ectoderma.",
+  "steps": [
+   "A neurohipófise desce do assoalho do diencéfalo, que é tecido nervoso.",
+   "Tecido nervoso vem do ectoderma.",
+   "A adenohipófise sobe do teto da boca primitiva. Esse revestimento também é ectoderma.",
+   "As duas origens são diferentes no lugar, mas do mesmo folheto.",
+   "Alternativa A."
+  ],
+  "trap": "Achar que “origem dupla” quer dizer dois folhetos. São dois pontos do ectoderma.",
+  "retrieval": [
+   "De que folheto vem o revestimento do intestino?",
+   "Que hormônios a neurohipófise libera?"
+  ],
+  "transfer": "Exercício autoral: diga o folheto de origem do músculo e do pulmão.",
+  "criteria": [
+   "Músculo: mesoderma.",
+   "Revestimento do pulmão: endoderma."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "do ectoderma."
+   },
+   {
+    "id": "b",
+    "text": "do endoderma."
+   },
+   {
+    "id": "c",
+    "text": "do mesoderma."
+   },
+   {
+    "id": "d",
+    "text": "da crista neural."
+   }
+  ],
+  "pages": [
+   19
+  ],
+  "statement": "A hipófise é uma glândula de origem embrionária dupla: uma projeção superior, advinda do assoalho do diencéfalo, forma a neurohipófise; e outra projeção inferior, oriunda da cavidade oral, resulta na adenohipófise, conforme mostra a ilustração a seguir.\n\n[Ilustração em três passos: o assoalho do diencéfalo desce enquanto o teto da cavidade oral sobe e forma a bolsa de Rathke; a bolsa se solta da boca e se une à parte nervosa. Da bolsa saem a pars distalis, a pars tuberalis e a pars intermedia; do diencéfalo, a pars nervosa.]\n\nJUNQUEIRA, L. C.; CARNEIRO, J.; ABRAHAMSOHN, P. Histologia básica: texto e atlas. 13. ed. Rio de Janeiro: Guanabara Koogan, 2017.\n\nApesar do complexo processo de formação, é CORRETO afirmar que as células epiteliais glandulares e nervosas componentes da hipófise derivam inicialmente",
+  "statementComplete": true
+ },
+ {
+  "number": 34,
+  "topicId": "bio_fisio_animal",
+  "subject": "Biologia",
+  "chapter": "Embriologia Animal",
+  "title": "A capa que impede o embrião de grudar cedo",
+  "concept": "A zona pelúcida envolve o embrião e evita a implantação na tuba.",
+  "steps": [
+   "Durante a viagem pela tuba, o embrião está dentro da zona pelúcida.",
+   "Essa capa de glicoproteínas não deixa que ele grude na parede.",
+   "No útero, por volta do quinto ou sexto dia, o blastocisto sai da capa e se implanta.",
+   "Corpo lúteo (A) e corpo albicans (D) ficam no ovário. A corona radiata (B) se solta na época da fecundação.",
+   "Alternativa C."
+  ],
+  "trap": "Marcar A porque o corpo lúteo mantém a gravidez. Ele faz progesterona, mas não toca no embrião.",
+  "retrieval": [
+   "O que aconteceria se a capa se rompesse na tuba?",
+   "Que outra função tem a zona pelúcida na fecundação?"
+  ],
+  "transfer": "Exercício autoral: para que serve o corpo lúteo no começo da gravidez?",
+  "criteria": [
+   "Produz progesterona.",
+   "Ela mantém o endométrio."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "o corpo lúteo."
+   },
+   {
+    "id": "b",
+    "text": "a corona radiata."
+   },
+   {
+    "id": "c",
+    "text": "a zona pelúcida."
+   },
+   {
+    "id": "d",
+    "text": "o corpo albicans."
+   }
+  ],
+  "pages": [
+   19
+  ],
+  "statement": "Leia o trecho abaixo e responda à questão.\n\n“A gestação ectópica ocorre fora do útero, não tem chances de desenvolvimento e acaba sendo interrompida. Gravidezes ectópicas ocorrem em cerca de 2% de todas as gestações e podem se tornar fatais, especialmente se a tuba uterina se romper”. PEREIRA, S. B. Gravidez ectópica: principais sinais e cuidados após o diagnóstico. Disponível em: https://www.einstein.br/n/vida-saudavel/o-que-e-gravidez-ectopica. Acesso em: 07 abr. 2026. Adaptado.\n\nCom relação ao exposto, é CORRETO afirmar que a estrutura responsável pelo impedimento de uma gravidez ectópica durante o trajeto embrionário pelas tubas uterinas até a implantação no útero é",
+  "statementComplete": true
+ },
+ {
+  "number": 35,
+  "topicId": "bio_fisio_animal",
+  "subject": "Biologia",
+  "chapter": "Reprodução Humana e Métodos Contraceptivos",
+  "title": "O anticoncepcional que bloqueia um receptor",
+  "concept": "Antagonista ocupa o receptor e não o ativa.",
+  "steps": [
+   "O ácido retinoico se liga a um receptor no núcleo e liga genes da espermatogênese.",
+   "A YCT-529 é antagonista desse receptor: ocupa o lugar e impede o sinal.",
+   "Sem o sinal, esses genes não são expressos, e a formação dos espermatozoides para no meio. É D.",
+   "A fala em destruir células. B e C falam de hormônios, e a droga é descrita como não hormonal.",
+   "Alternativa D."
+  ],
+  "trap": "Supor que todo anticoncepcional mexe com hormônio. O título do estudo diz non-hormonal.",
+  "retrieval": [
+   "O que faz um antagonista?",
+   "Por que o efeito pode ser reversível?"
+  ],
+  "transfer": "Exercício autoral: um agonista do mesmo receptor faria o quê?",
+  "criteria": [
+   "Ativaria o receptor.",
+   "Os genes da espermatogênese seriam expressos."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "à destruição direta das células germinativas nos túbulos seminíferos, impedindo a formação de gametas."
+   },
+   {
+    "id": "b",
+    "text": "ao aumento da produção de hormônio folículo-estimulante (FSH), levando à redução da atividade testicular."
+   },
+   {
+    "id": "c",
+    "text": "à inibição da síntese de testosterona pelas células de Leydig, comprometendo a diferenciação dos espermatozoides."
+   },
+   {
+    "id": "d",
+    "text": "ao bloqueio da expressão gênica regulada pelo ácido retinoico, interferindo na progressão da espermatogênese."
+   }
+  ],
+  "pages": [
+   20
+  ],
+  "statement": "Leia o trecho abaixo e responda à questão.\n\n“Após um hiato de cerca de meio século, surge a nova entidade química YCT-529, uma antagonista do receptor alfa do ácido retinóico, que está sendo desenvolvida como um contraceptivo oral masculino capaz de diminuir a contagem de espermatozoides ao inibir a sinalização do ácido retinóico nos testículos. No primeiro ensaio clínico, 16 homens receberam doses únicas crescentes de YCT-529, que foi bem tolerado e nenhum efeito adverso foi observado”. MANNOWETZ, N., MCCALLUM, S.W., SIDHU, S. et al. Safety and pharmacokinetics of the non-hormonal male contraceptive YCT-529. Commun Med 5, 279 (2025). Disponível em: https://doi.org/10.1038/s43856-025-01004-4. Acesso em: 07 abr. 2026. Adaptado.\n\nO ácido retinóico desempenha papel fundamental na regulação da espermatogênese, atuando por meio de receptores nucleares específicos nos testículos.\n\nCom base nessas informações, é CORRETO afirmar que o mecanismo de ação da YCT-529 está diretamente relacionado",
+  "statementComplete": true
+ },
+ {
+  "number": 36,
+  "topicId": "bio_estrutura_fisio_celular",
+  "subject": "Biologia",
+  "chapter": "Membranas Celulares",
+  "title": "Colesterol demais endurece a membrana",
+  "concept": "Na temperatura do corpo, mais colesterol deixa a membrana menos fluida.",
+  "steps": [
+   "O colesterol fica entre os fosfolipídios e trava as caudas vizinhas.",
+   "Em excesso, a membrana fica rígida. Para ficar fluida, precisaria de mais calor. A banca descreve isso como subida da temperatura de transição de fase.",
+   "A hemácia rígida não se dobra para passar no baço. Fica presa e é destruída.",
+   "B e D descrevem uma membrana mais solta, o contrário. C cai: as caudas ficam mais unidas.",
+   "Alternativa A."
+  ],
+  "trap": "Decorar que o colesterol sempre fluidifica. No frio ele evita o endurecimento; a 37 °C, em excesso, enrijece.",
+  "retrieval": [
+   "Por que a hemácia precisa ser flexível?",
+   "O que faz o colesterol numa membrana fria?"
+  ],
+  "transfer": "Exercício autoral: uma membrana com mais caudas insaturadas é mais ou menos fluida?",
+  "criteria": [
+   "Mais fluida.",
+   "As dobras das caudas impedem que elas se juntem."
+  ],
+  "difficulty": "hard",
+  "options": [
+   {
+    "id": "a",
+    "text": "A elevação da temperatura de transição de fase da bicamada."
+   },
+   {
+    "id": "b",
+    "text": "O aumento da permeabilidade a pequenas moléculas apolares."
+   },
+   {
+    "id": "c",
+    "text": "A redução das interações hidrofóbicas entre as caudas lipídicas."
+   },
+   {
+    "id": "d",
+    "text": "O incremento da mobilidade lateral das proteínas de membrana."
+   }
+  ],
+  "pages": [
+   20
+  ],
+  "statement": "Paciente, 14 anos de idade, apresenta um quadro de anemia hemolítica crônica associado a outros sintomas. A análise do esfregaço de sangue periférico revelou a presença de acantócitos – hemácias com projeções citoplasmáticas irregulares. Estudos bioquímicos demonstram que a membrana dessas células apresenta maior concentração de colesterol em relação aos fosfolipídios. Essa alteração bioquímica está associada à retenção celular no baço e à sua destruição precoce.\n\nCom relação ao quadro clínico descrito acima e considerando os efeitos dessa alteração sobre as propriedades físico-químicas da bicamada lipídica, assinale a alternativa que descreve CORRETAMENTE uma consequência direta dessa modificação.",
+  "statementComplete": true
+ },
+ {
+  "number": 37,
+  "topicId": "bio_fisio_animal",
+  "subject": "Biologia",
+  "chapter": "Embriologia Animal",
+  "title": "Duas artérias e uma veia",
+  "concept": "No cordão, as artérias levam sangue pobre em oxigênio, e a veia traz sangue rico.",
+  "steps": [
+   "O divertículo que entra no pedículo do embrião é o alantoide. Os vasos do cordão se formam junto dele.",
+   "Artéria é o vaso que sai do coração do feto. Ela leva o sangue usado até a placenta: pobre em oxigênio. São duas.",
+   "A veia volta da placenta para o feto, com sangue rico em oxigênio. É uma.",
+   "O córion forma a parte fetal da placenta, e não esse divertículo.",
+   "Alternativa D."
+  ],
+  "trap": "Decorar “artéria = sangue rico”. O nome depende do sentido em relação ao coração.",
+  "retrieval": [
+   "Em que outro lugar do corpo a artéria leva sangue pobre em oxigênio?",
+   "Onde o sangue do feto recebe oxigênio?"
+  ],
+  "transfer": "Exercício autoral: que tipo de sangue há nas veias pulmonares?",
+  "criteria": [
+   "Rico em oxigênio.",
+   "Elas voltam do pulmão para o coração."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "córion, uma artéria rica em oxigênio e duas veias pobres em oxigênio."
+   },
+   {
+    "id": "b",
+    "text": "córion, duas artérias pobres em oxigênio e uma veia rica em oxigênio."
+   },
+   {
+    "id": "c",
+    "text": "alantoide, uma artéria rica em oxigênio e duas veias pobres em oxigênio."
+   },
+   {
+    "id": "d",
+    "text": "alantoide, duas artérias pobres em oxigênio e uma veia rica em oxigênio."
+   }
+  ],
+  "pages": [
+   21
+  ],
+  "statement": "Entre o 14° e o 16° dia de desenvolvimento embrionário, o hipoblasto que reveste o saco vitelino primário é totalmente substituído por células do endoderma que migram pelo sulco e fosseta primitivos durante a gastrulação.\n\nEntretanto, as poucas células remanescentes do hipoblasto se projetam como um divertículo no pedículo vitelino e originam o anexo embrionário precursor dos vasos sanguíneos do cordão umbilical de mamíferos, incluindo humanos. Neste contexto, é CORRETO afirmar que o anexo embrionário oriundo do hipoblasto, a quantidade e o tipo de sangue que circulam por esses vasos umbilicais são",
+  "statementComplete": true
+ },
+ {
+  "number": 38,
+  "topicId": "bio_fisio_animal",
+  "subject": "Biologia",
+  "chapter": "Fisiologia da Coordenação Nervosa I",
+  "title": "O neurônio não se divide",
+  "concept": "O neurônio maduro está em G0: saiu do ciclo celular.",
+  "steps": [
+   "A pergunta quer algo próprio do neurônio que dificulte a cura.",
+   "Neurônio maduro não se divide. O que morreu não é reposto pelos vizinhos, e a regeneração é pequena. É A.",
+   "B fala de uma função, a de liberar neurotransmissor, que não explica a falta de cura.",
+   "C e D falam do que está em volta: glia e barreira. O comando pede característica da própria célula.",
+   "Alternativa A."
+  ],
+  "trap": "Marcar C. A cicatriz da glia atrapalha mesmo, mas é do tecido vizinho, e não intrínseca.",
+  "retrieval": [
+   "O que é a fase G0?",
+   "Por que a pele cicatriza e a medula não?"
+  ],
+  "transfer": "Exercício autoral: cite uma célula do corpo que se divide sempre.",
+  "criteria": [
+   "Célula da base da epiderme.",
+   "Ou da medula óssea."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "estarem em estado quiescente (G0), fora do ciclo celular, o que limita sua capacidade proliferativa e regenerativa."
+   },
+   {
+    "id": "b",
+    "text": "serem responsáveis pela síntese de neurotransmissores como acetilcolina, o que resulta na abolição da contração muscular após a lesão."
+   },
+   {
+    "id": "c",
+    "text": "serem dependentes das células da glia para a sua proteção, sobrevivência e defesa, sendo que, após a lesão, ocorre a chamada gliose medular."
+   },
+   {
+    "id": "d",
+    "text": "serem mantidas à distância da circulação sanguínea a partir de uma barreira hematomedular, sendo danificadas após a ocorrência da lesão."
+   }
+  ],
+  "pages": [
+   21
+  ],
+  "statement": "Leia os textos a seguir e responda à questão.\n\n“Anvisa autoriza pesquisa clínica para avaliar a segurança do uso da polilaminina em humanos. Esta será a primeira fase para avaliação de segurança do uso do medicamento experimental em pacientes que sofreram trauma raquimedular agudo.”\n\nFonte: https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-autoriza-pesquisa-clinica-para-avaliar-a-seguranca-do-uso-de-polilaminina-em-humanos. Acesso em: 13 abr. 2026.\n\nRecentemente, uma pesquisadora da UFRJ ganhou notoriedade nacional pelo trabalho do seu laboratório, que investigou o papel da polilaminina, uma molécula sintética inspirada em proteínas da matriz extracelular, como uma estratégia para o tratamento de lesões agudas da medula espinhal. Em modelos experimentais de lesão medular, essa substância demonstrou potencial para facilitar a extensão dos prolongamentos neuronais em locais de injúria, o que promoveu melhoras significativas da função motora dos animais. Agora, resta avaliar a segurança e eficácia em seres humanos, após a aprovação do estudo clínico de fase 1 pela ANVISA. O desafio para o tratamento curativo desses pacientes reside principalmente em uma característica intrínseca dessas células nervosas",
+  "statementComplete": true
+ },
+ {
+  "number": 39,
+  "topicId": "fis_eletrostatica",
+  "subject": "Física",
+  "chapter": "Campo Elétrico",
+  "title": "O verme que voa até o inseto",
+  "concept": "O campo de uma carga puntiforme muda com a distância.",
+  "steps": [
+   "O campo do inseto vale kQ/d². Perto é forte, longe é fraco.",
+   "O verme se aproxima, e a força elétrica cresce. A aceleração muda de valor: não é movimento uniformemente variado.",
+   "O peso puxa para baixo e a força elétrica puxa para o inseto, que está ao lado e acima. As direções são diferentes, e a trajetória pode ser curva.",
+   "B diz isso. A cai: a força elétrica realiza trabalho. C e D tratam o campo como uniforme.",
+   "Alternativa B."
+  ],
+  "trap": "Usar as fórmulas de aceleração constante. Elas só valem em campo uniforme, como entre placas.",
+  "retrieval": [
+   "O que acontece com o campo se a distância cai à metade?",
+   "Em que caso a trajetória seria reta?"
+  ],
+  "transfer": "Exercício autoral: a distância passa de 4 cm para 2 cm. Por quanto se multiplica a força elétrica?",
+  "criteria": [
+   "A força varia com 1/d².",
+   "Fica 4 vezes maior."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "O nematódeo atingirá o inseto com velocidade nula, pois o campo elétrico realiza trabalho nulo ao longo do deslocamento até o inseto."
+   },
+   {
+    "id": "b",
+    "text": "O nematódeo sofrerá aceleração de módulo variável e poderá descrever trajetória curvilínea, pois o campo elétrico varia com a posição no espaço ao redor do inseto."
+   },
+   {
+    "id": "c",
+    "text": "O nematódeo descreverá trajetória retilínea, pois o campo elétrico gerado pelo inseto possui direção constante em todos os pontos do espaço ao seu redor."
+   },
+   {
+    "id": "d",
+    "text": "O nematódeo descreverá movimento uniformemente acelerado, pois o campo elétrico gerado pelo inseto possui módulo constante em todos os pontos do espaço ao seu redor."
+   }
+  ],
+  "pages": [
+   22
+  ],
+  "statement": "Em estudos recentes, pesquisadores demonstraram que alguns nematódeos parasitas são capazes de saltar em direção a insetos em voo para se fixarem neles. Esse fenômeno está associado à eletricidade estática acumulada no corpo dos insetos, que gera um campo elétrico ao seu redor. SCIENTIFIC AMERICAN. Static electricity helps parasitic nematodes leap onto insects. Disponível em: https://www.scientificamerican.com/issue/sa/2026/01-01/. Acesso em: 23 mar. 2026. Adaptado.\n\nConsidere um modelo simplificado em que um inseto puntiforme eletrizado gera um campo elétrico no espaço ao seu redor. Um nematódeo, de massa m e carga elétrica positiva q, é liberado do repouso em uma posição lateral e abaixo do inseto. Despreze a resistência do ar e quaisquer influências magnéticas, considerando ainda o campo gravitacional uniforme.\n\nCom relação ao movimento do nematódeo sob a ação do campo elétrico gerado pelo inseto, assinale a alternativa CORRETA.",
+  "statementComplete": true
+ },
+ {
+  "number": 40,
+  "topicId": "fis_calorimetria",
+  "subject": "Física",
+  "chapter": "Calor Sensível e Calor Latente",
+  "title": "O suor que leva calor embora",
+  "concept": "Evaporar exige calor, e esse calor sai da pele.",
+  "steps": [
+   "Para virar vapor, a água precisa receber energia: o calor latente.",
+   "Ela tira essa energia da pele. A pele esfria.",
+   "O vapor leva a energia para o ambiente. Por isso a temperatura do corpo fica quase constante. É C.",
+   "B erra ao dizer que a mudança libera energia: vaporizar absorve. A fala do líquido, e não da pele. D ignora o calor produzido.",
+   "Alternativa C."
+  ],
+  "trap": "Trocar vaporização por condensação. A condensação é que libera calor.",
+  "retrieval": [
+   "Por que o suor refresca menos em dia úmido?",
+   "O que aconteceria sem evaporação?"
+  ],
+  "transfer": "Exercício autoral: 10 g de suor evaporam. Com L = 580 cal/g, quanto calor sai da pele?",
+  "criteria": [
+   "Q = m · L = 10 · 580.",
+   "5.800 cal."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "A evaporação do suor implica redução da temperatura do líquido, pois ocorre perda de energia interna associada à mudança de estado físico."
+   },
+   {
+    "id": "b",
+    "text": "A evaporação do suor promove resfriamento ao transferir calor da pele para o ambiente, liberando energia térmica durante a mudança do estado físico."
+   },
+   {
+    "id": "c",
+    "text": "A evaporação do suor envolve absorção de calor da pele durante a mudança de estado físico, permitindo a dissipação de energia para o ambiente."
+   },
+   {
+    "id": "d",
+    "text": "A constância da temperatura corporal indica que a energia liberada pelo metabolismo é totalmente convertida em trabalho mecânico ao longo do exercício."
+   }
+  ],
+  "pages": [
+   22
+  ],
+  "statement": "Durante uma prova de resistência realizada em ambiente de temperatura elevada, um atleta é submetido a esforço físico prolongado. Ao longo da atividade, observa-se aumento significativo da sudorese, mesmo quando a temperatura corporal do atleta se mantém aproximadamente constante.\n\nDo ponto de vista físico, as reações metabólicas intensificadas durante o exercício liberam continuamente energia, parte da qual é convertida em trabalho mecânico pelos músculos, enquanto o restante tende a elevar a temperatura do corpo. No entanto, mecanismos fisiológicos atuam de modo a promover trocas de energia com o ambiente, evitando o superaquecimento.\n\nConsiderando os processos de transferência de calor, as mudanças de fase e os princípios da termodinâmica, assinale a alternativa CORRETA.",
+  "statementComplete": true
+ },
+ {
+  "number": 41,
+  "topicId": "fis_ondulatoria",
+  "subject": "Física",
+  "chapter": "Um Caso Particular de Interferência: Onda Estacionária",
+  "title": "A bolinha presa no som",
+  "concept": "Em equilíbrio, a força do som é igual ao peso.",
+  "steps": [
+   "Peso: m·g = 2,0·10⁻⁵ · 10 = 2,0·10⁻⁴ N.",
+   "k·r² = 2,0·10⁻⁴. Então r² = 2,0·10⁻⁴ ÷ 5,0·10³ = 4,0·10⁻⁸, e r = 2,0·10⁻⁴ m.",
+   "λ = 10·r = 2,0·10⁻³ m.",
+   "f = v ÷ λ = 340 ÷ 2,0·10⁻³ = 1,7·10⁵ Hz. É ultrassom, acima de 20.000 Hz.",
+   "Alternativa B."
+  ],
+  "trap": "Errar a raiz da potência. A raiz de 10⁻⁸ é 10⁻⁴.",
+  "retrieval": [
+   "Por que a frequência é de ultrassom?",
+   "O que mudaria com uma partícula mais pesada?"
+  ],
+  "transfer": "Exercício autoral: com r = 4,0·10⁻⁴ m e a mesma condição, qual é a frequência?",
+  "criteria": [
+   "λ = 4,0·10⁻³ m.",
+   "f = 340 ÷ 4,0·10⁻³ = 8,5·10⁴ Hz."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "1,7 × 10³ Hz."
+   },
+   {
+    "id": "b",
+    "text": "1,7 × 10⁵ Hz."
+   },
+   {
+    "id": "c",
+    "text": "3,4 × 10³ Hz."
+   },
+   {
+    "id": "d",
+    "text": "3,4 × 10⁵ Hz."
+   }
+  ],
+  "pages": [
+   23,
+   24
+  ],
+  "statement": "A levitação acústica é uma técnica que permite manter pequenas partículas suspensas no ar por meio da formação de ondas sonoras estacionárias. Em um arranjo típico, um transdutor ultrassônico emite ondas sonoras em direção a um refletor colocado à sua frente. A reflexão dessas ondas faz com que a onda emitida e a onda refletida se superponham, formando uma onda estacionária no ar entre o emissor e o refletor.\n\nNessa onda estacionária, surgem regiões chamadas nós, onde a variação de pressão acústica produz uma força média, que pode equilibrar o peso de pequenas partículas. Quando isso ocorre, a partícula permanece suspensa, em equilíbrio, próxima a esses nós, caracterizando o fenômeno da levitação acústica.\n\n[Figura: um transdutor em cima e um refletor embaixo. Entre eles, a onda estacionária com nós e antinós; a partícula de massa m está junto de um nó.]\n\n(Fonte: Andrade, M. A. B.; Pérez, N.; Adamowski, J. C. Levitação acústica. Revista Brasileira de Ensino de Física, 37(2), 2015. Adaptada.)\n\nPara que a levitação seja possível, a partícula deve ser pequena em comparação ao comprimento de onda do som, de modo que o raio da partícula (r) satisfaça a condição r = λ/10, onde λ é o comprimento de onda do som no ar.\n\nEm um modelo físico simplificado, a força acústica média (F) exercida sobre uma partícula esférica de raio r pode ser representada por:\n\nF = k · r²\n\nem que k é uma constante que depende do sistema experimental, incorporando fatores como intensidade do som, propriedades do meio e geometria do arranjo.\n\nEm um experimento com levitação acústica, uma partícula de massa m = 2,0 × 10⁻⁵ kg permanece em repouso, levitando em um nó da onda estacionária.\n\nConsiderando a aceleração da gravidade g = 10 m/s², a velocidade do som no ar v = 340 m/s e k = 5,0 × 10³ N/m², calcule a frequência da onda sonora utilizada no experimento e assinale a alternativa CORRETA.",
+  "statementComplete": true
+ },
+ {
+  "number": 42,
+  "topicId": "fis_leis_newton",
+  "subject": "Física",
+  "chapter": "A Força de Contato",
+  "title": "A vassoura do curling",
+  "concept": "Menos atrito, menos freio: a pedra vai mais longe.",
+  "steps": [
+   "Esfregar aquece o gelo e forma uma película de água.",
+   "A água reduz o atrito entre a pedra e o gelo.",
+   "O atrito é contra o movimento. Com ele menor, a pedra perde velocidade mais devagar e anda mais. É C.",
+   "B exagera: nada empurra a pedra para a frente, então a velocidade não aumenta. A e D falam em aumento do atrito.",
+   "Alternativa C."
+  ],
+  "trap": "Achar que a pedra acelera. Ela continua freando, só que menos.",
+  "retrieval": [
+   "Que força empurra a pedra depois do lançamento?",
+   "Por que o atrito não pode acelerar essa pedra?"
+  ],
+  "transfer": "Exercício autoral: a 3 m/s, com desaceleração de 0,1 m/s², quanto a pedra anda até parar? E com 0,09 m/s²?",
+  "criteria": [
+   "d = v²/(2a) = 9 ÷ 0,2 = 45 m.",
+   "Com 0,09: 9 ÷ 0,18 = 50 m."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "o aumento da força de atrito, que passa a atuar como uma força motora ao transformar energia térmica em energia cinética, acelerando o granito."
+   },
+   {
+    "id": "b",
+    "text": "a redução da força de atrito, o que permite um aumento da velocidade escalar da pedra à medida que ela desliza sobre a película de água formada."
+   },
+   {
+    "id": "c",
+    "text": "a redução da força de atrito, resultando em menor desaceleração do granito, melhor direcionamento na trajetória e maior alcance do lançamento."
+   },
+   {
+    "id": "d",
+    "text": "o aumento na intensidade da força de atrito para que haja equilíbrio com a força residual do lançamento, mantendo a pedra em movimento retilíneo uniforme."
+   }
+  ],
+  "pages": [
+   24,
+   25
+  ],
+  "statement": "No curling, um dos esportes de inverno mais peculiares, uma pedra de granito é lançada sobre uma pista de gelo com o objetivo de atingir um alvo.\n\nDisponível em: https://www.cnnbrasil.com.br/ciencia/pedras-de-curling-das-olimpiadas-de-inverno-com-sao-feitas-e-de-onde-vem/. Acesso em: 09 abr. 2026.\n\n24\n\nA pista de curling não se propõe a ser perfeitamente lisa. Antes das partidas, a superfície recebe uma névoa de gotas de água que congelam instantaneamente, criando pequenas protuberâncias chamadas de pebbles (gelo granulado). Após o lançamento da pedra, os outros jogadores deslocam-se em frente da pedra, utilizando “vassouras” especiais para esfregar o gelo vigorosamente.\n\nDisponível em: https://www.correiobraziliense.com.br/mundo/2026/02/7356212-a-inexplicavel-fisica-do-curling-o-esporte-da-vassoura-no-gelo.html. Acesso em: 09 abr. 2026.\n\nO processo mecânico de esfregar vigorosamente a superfície resulta em uma fusão superficial do gelo e na formação de uma fina camada de água. É CORRETO afirmar que o processo mecânico descrito acima promove",
+  "statementComplete": true
+ },
+ {
+  "number": 43,
+  "topicId": "qui_polaridade_geometria",
+  "subject": "Química",
+  "chapter": "Ligações Químicas e Alotropia",
+  "title": "A ponte de enxofre",
+  "concept": "A ponte dissulfeto é uma ligação covalente entre dois átomos de enxofre.",
+  "steps": [
+   "Na ponte R–S–S–R, os dois enxofres dividem um par de elétrons: ligação covalente.",
+   "Os átomos são iguais, com a mesma eletronegatividade. A ligação S–S é apolar.",
+   "Ela une cadeias de polipeptídios diferentes, como diz B.",
+   "A cai: as pontas de uma cadeia têm amina e ácido carboxílico. C e D falam em ligações de hidrogênio, mas o texto dá o papel às pontes de enxofre. As fitas do DNA se juntam por ligações de hidrogênio.",
+   "Alternativa B."
+  ],
+  "trap": "Seguir a palavra “intermoleculares” do comando e fugir da covalente. O termo foi mal usado: a ponte dissulfeto é ligação química.",
+  "retrieval": [
+   "Que aminoácido tem o enxofre dessas pontes?",
+   "Por que a ligação S–S é apolar?"
+  ],
+  "transfer": "Exercício autoral: diga se são apolares as ligações H–Cl, O=O e N≡N.",
+  "criteria": [
+   "H–Cl é polar.",
+   "O=O e N≡N são apolares."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "As extremidades das cadeias curtas α, β e γ apresentam a função orgânica amida primária em comum."
+   },
+   {
+    "id": "b",
+    "text": "A ponte dissulfeto ocorre pela ligação covalente apolar originada pela interação entre átomos de enxofre de polipeptídeos diferentes."
+   },
+   {
+    "id": "c",
+    "text": "As pontes de hidrogênio originadas pelo grupo da amina nas extremidades das cadeias α, β e γ permitem a estabilidade interna da laminina."
+   },
+   {
+    "id": "d",
+    "text": "O enovelamento das três cadeias polipeptídicas ocorre pelo mesmo tipo de interação intermolecular que resulta no enovelamento do DNA."
+   }
+  ],
+  "pages": [
+   26
+  ],
+  "statement": "A polilaminina, polímero ou uma sequência repetitiva de uma estrutura química mais simples, que é a laminina, representa uma esperança para a paraplegia e tetraplegia, otimizando a regeneração de conexões nervosas em lesões medulares agudas.\n\nA laminina é uma glicoproteína heterotrímera composta por três cadeias polipeptídicas diferentes – α (alfa), β (beta) e γ (gama) – que se entrelaçam em forma de cruz com três braços curtos e um longo (domínio da super-hélice). Nessa porção mais extensa, as cadeias são unidas por pontes dissulfeto (R – S – S – R) que acarretam no seu enovelamento. Cada cadeia polipeptídica possui mais de 1.500 aminoácidos.\n\nFonte: ALBERTS, Bruce et al. Biologia Molecular da Célula. 6ª ed. Porto Alegre: Artmed, 2017.\n\nCom relação às interações intermoleculares responsáveis pelo enovelamento do braço longo dos três polipeptídios, assinale a alternativa CORRETA.",
+  "statementComplete": true
+ },
+ {
+  "number": 44,
+  "topicId": "qui_organica_reacoes",
+  "subject": "Química",
+  "chapter": "Acidez e Basicidade (pKa)",
+  "title": "pKa maior, ácido mais fraco",
+  "concept": "Quanto menor o Ka, mais fraco é o ácido; o pKa anda ao contrário.",
+  "steps": [
+   "Ka grande: muito íon H⁺ solto, ácido mais forte.",
+   "pKa = −log Ka. Se o Ka é pequeno, o pKa é grande.",
+   "O maior pKa da tabela é 4,84, do ácido valérico. O Ka dele, 1,44·10⁻⁵, é o menor.",
+   "Maleico (pKa 1,89) é o mais forte do grupo.",
+   "Alternativa D."
+  ],
+  "trap": "Ler 7,45 como o maior número e esquecer o expoente. Compare primeiro a potência de 10.",
+  "retrieval": [
+   "Qual é o ácido mais forte da tabela?",
+   "O que acontece com o pKa se o Ka cresce 10 vezes?"
+  ],
+  "transfer": "Exercício autoral: um ácido tem Ka = 1,0·10⁻³. Qual é o pKa? Ele é mais forte que o lático?",
+  "criteria": [
+   "pKa = 3.",
+   "Sim: 3 é menor que 3,86."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "Ácido lático."
+   },
+   {
+    "id": "b",
+    "text": "Ácido cítrico."
+   },
+   {
+    "id": "c",
+    "text": "Ácido maleico."
+   },
+   {
+    "id": "d",
+    "text": "Ácido valérico."
+   }
+  ],
+  "pages": [
+   27
+  ],
+  "statement": "Como os ácidos orgânicos têm baixíssima ionização quando dissolvidos em água destilada, expressa-se sua acidez pela constante de dissociação (Ka) e/ou seu pKa. Para um ácido orgânico genérico (HA), sua constante de acidez é representada por:\n\nKa = [H⁺] · [A⁻] / [HA]\n\nA relação entre estas grandezas possui a seguinte formulação: pKa = −log Ka\n\nA tabela a seguir apresenta alguns desses ácidos e seus valores de constante de acidez (Ka) e o respectivo pKa.\n\n• Cítrico: Ka = 7,45 · 10⁻⁴; pKa = 3,13\n• Valérico: Ka = 1,44 · 10⁻⁵; pKa = 4,84\n• Lático: Ka = 1,38 · 10⁻⁴; pKa = 3,86\n• Maleico: Ka = 1,30 · 10⁻²; pKa = 1,89\n\nAssinale a alternativa CORRETA que apresenta o ácido orgânico menos ácido entre os tabelados acima.",
+  "statementComplete": true
+ },
+ {
+  "number": 45,
+  "topicId": "qui_eletroquimica",
+  "subject": "Química",
+  "chapter": "Introdução ao Estudo das Pilhas e Baterias",
+  "title": "A pilha do marca-passo",
+  "concept": "Na pilha, quem tem o maior potencial de redução se reduz.",
+  "steps": [
+   "Iodo: +0,54 V, reduz-se no cátodo. Lítio: −3,05 V, oxida-se no ânodo.",
+   "Soma: 2 Li + I₂ → 2 LiI.",
+   "Massa molar do LiI: 6,9 + 126,9 = 133,8 g/mol. Dois mols: 267,6 g. A está certa.",
+   "B: a tensão é 0,54 − (−3,05) = 3,59 V, e não 2,51 V. C e D trocam os papéis do lítio e do iodo.",
+   "Alternativa A."
+  ],
+  "trap": "Somar os potenciais com o sinal errado: 3,05 − 0,54 = 2,51. É a alternativa B.",
+  "retrieval": [
+   "Quem é o polo negativo?",
+   "Por que não se multiplica o potencial do lítio por 2?"
+  ],
+  "transfer": "Exercício autoral: com Zn²⁺/Zn = −0,76 V e Cu²⁺/Cu = +0,34 V, qual é a tensão da pilha?",
+  "criteria": [
+   "0,34 − (−0,76).",
+   "1,10 V."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "A cada mol de I₂ consumido, são produzidos cerca de 267,6 gramas de iodeto de lítio."
+   },
+   {
+    "id": "b",
+    "text": "A força eletromotriz produzida pela bateria do marca-passo em questão corresponde a 2,51 V."
+   },
+   {
+    "id": "c",
+    "text": "O lítio sofre redução no cátodo, consumindo 2 mols de elétrons, logo, trata-se do polo positivo."
+   },
+   {
+    "id": "d",
+    "text": "O iodo passa por oxidação no ânodo, produzindo 2 mols de elétrons, logo, trata-se do polo negativo."
+   }
+  ],
+  "pages": [
+   27
+  ],
+  "statement": "As baterias de marca-passo são componentes essenciais para o funcionamento adequado desses dispositivos médicos implantáveis, responsáveis por manter o ritmo cardíaco em pacientes com distúrbios de condução elétrica do coração. Os marca-passos modernos utilizam, predominantemente, baterias de lítio, especialmente de lítio-iodo (Li/I₂). Esse tipo de bateria apresenta diversas vantagens: longa duração, baixa taxa de autodescarga, estabilidade química e segurança (baixo risco de vazamento ou explosão).\n\nA seguir, são dadas as semirreações de redução do lítio e do iodo com seus potenciais-padrão a 298 K:\n\nI₂ + 2 e⁻ → 2 I⁻     E⁰ = +0,54 V\nLi⁺ + e⁻ → Li     E⁰ = −3,05 V\n\nCom relação à descarga da bateria Li/I₂ e às implicações químicas envolvidas no processo, assinale a alternativa CORRETA.",
+  "statementComplete": true
+ },
+ {
+  "number": 46,
+  "topicId": "qui_gases",
+  "subject": "Química",
+  "chapter": "Composição da Matéria: Estados Físicos",
+  "title": "Dez gramas de cada adoçante",
+  "concept": "Com a mesma massa, o menos denso ocupa mais espaço.",
+  "steps": [
+   "V = m ÷ d. Com m = 10 g para todos, o maior volume é o da menor densidade.",
+   "A menor densidade é a do ribitol: 1,088 g/cm³. V ≈ 9,2 cm³.",
+   "Ele funde a 104 °C, então está sólido na temperatura ambiente. C está certa.",
+   "B: o eritritol tem 2 carbonos assimétricos, os do meio, e não 4. D: OH de álcool não se solta como íon OH⁻; não é base de Arrhenius. A põe os sinais ao contrário do que anuncia, e o número de OH não basta para ordenar a acidez.",
+   "Alternativa C."
+  ],
+  "trap": "Marcar D por ver muitos OH. Base de Arrhenius libera OH⁻ na água, e o álcool não libera.",
+  "retrieval": [
+   "Qual adoçante ocuparia o menor volume?",
+   "Quais carbonos do eritritol são assimétricos?"
+  ],
+  "transfer": "Exercício autoral: que volume ocupam 10 g de sorbitol, com densidade 1,489 g/cm³?",
+  "criteria": [
+   "10 ÷ 1,489.",
+   "Cerca de 6,7 cm³."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "A ordem decrescente de dissociação dos grupos hidroxila dos adoçantes é: eritritol < xilitol < ribitol < sorbitol."
+   },
+   {
+    "id": "b",
+    "text": "O eritritol apresenta quatro átomos de carbono assimétricos que originam dezesseis enantiômeros ativos e dois inativos."
+   },
+   {
+    "id": "c",
+    "text": "Tendo dez gramas de cada substância adoçante pura isoladamente, o ribitol terá o maior volume de cristais a temperatura ambiente."
+   },
+   {
+    "id": "d",
+    "text": "Segundo a teoria de Arrhenius, por apresentar a maior quantidade de OH, o sorbitol possui a maior basicidade dentre os adoçantes relacionados."
+   }
+  ],
+  "pages": [
+   28
+  ],
+  "statement": "Os adoçantes naturais eritritol, ribitol, sorbitol e xilitol pertencem à classe dos polióis (álcoois de açúcar) e são alternativas ao açúcar comum (sacarose) com baixo impacto glicêmico. O xilitol vem principalmente do milho, enquanto o eritritol é obtido de amido fermentado; o sorbitol e o ribitol são presentes em frutas e algas. Todos têm calorias reduzidas (cerca de 40% menos que o açúcar para xilitol e sorbitol; 6-10% para eritritol) e não elevam a glicose no sangue, ideais para diabéticos. O xilitol previne cáries e tem doçura similar ao açúcar (60-70%), com efeito refrescante; o eritritol oferece 70% da doçura, é pouco metabolizado e eliminado pela urina; o sorbitol tem 60% da doçura, mas pode causar laxação em excesso; o ribitol é menos comum, usado em blends por seu perfil sensorial suave. Aprovados por agências, como a Agência Nacional de Vigilância Sanitária (ANVISA) e a Food and Drugs Administration (FDA), esses adoçantes são seguros para a maioria das pessoas, inclusive gestantes.\n\nA seguir, apresentam-se as fórmulas estruturais dos quatro adoçantes, bem como alguns valores físico-químicos: temperatura de fusão (TF), de ebulição (TE) e densidade (d).\n\n• Eritritol, butano-1,2,3,4-tetrol: TF 121,5 °C; TE 329 °C; d = 1,300 g/cm³\n• Xilitol, pentano-1,2,3,4,5-pentol: TF 93,5 °C; TE 345 °C; d = 1,374 g/cm³\n• Sorbitol, hexano-1,2,3,4,5,6-hexol: TF 111 °C; TE 295 °C; d = 1,489 g/cm³\n• Ribitol, pentano-1,2,3,4,5-pentol: TF 104 °C; TE 165 °C; d = 1,088 g/cm³\n\nAnalise as fórmulas estruturais das substâncias adoçantes supracitadas e assinale a alternativa CORRETA em relação às suas propriedades físico-químicas.",
+  "statementComplete": true
+ },
+ {
+  "number": 47,
+  "topicId": "qui_organica_reacoes",
+  "subject": "Química",
+  "chapter": "Reações de Substituição",
+  "title": "Do fenol ao paracetamol",
+  "concept": "No anel aromático, o grupo novo entra no lugar de um hidrogênio.",
+  "steps": [
+   "O composto C tem o anel do fenol com um grupo de nitrogênio no lugar de um H.",
+   "A troca começa pelo ataque de um eletrófilo ao anel: substituição eletrofílica aromática. Na prática, entra NO₂, que depois vira NH₂. A está certa.",
+   "B cai: o OH orienta para orto e para. No desenho, o NH₂ está em para.",
+   "C cai: o grupo N–C=O é amida, e não amina. D cai: formar ácido etanoico abaixa o pH.",
+   "Alternativa A."
+  ],
+  "trap": "Marcar C por ver o N ligado a H. Ao lado dele há um C=O: é amida.",
+  "retrieval": [
+   "Que duas funções há no paracetamol?",
+   "Por que o OH ativa o anel?"
+  ],
+  "transfer": "Exercício autoral: no tolueno, o CH₃ orienta a nitração para quais posições?",
+  "criteria": [
+   "Orto e para.",
+   "O CH₃ doa elétrons ao anel."
+  ],
+  "difficulty": "hard",
+  "options": [
+   {
+    "id": "a",
+    "text": "A obtenção do composto C ocorre pela reação de substituição eletrofílica aromática no fenol."
+   },
+   {
+    "id": "b",
+    "text": "O grupo hidroxila presente no fenol (composto B) é orientador meta na segunda substituição no anel aromático."
+   },
+   {
+    "id": "c",
+    "text": "O paracetamol é um composto de funções orgânicas mistas possuindo as funções fenol e amina secundária."
+   },
+   {
+    "id": "d",
+    "text": "A elevação do pH do meio reacional, constatada pela formação do ácido etanólico, é observada após a produção do paracetamol."
+   }
+  ],
+  "pages": [
+   29
+  ],
+  "statement": "O paracetamol (acetaminofeno) é um dos analgésicos e antipiréticos mais amplamente utilizados no mundo, sendo a primeira escolha para o tratamento de dor leve a moderada e febre devido à sua baixa toxicidade gástrica. Apesar de sua eficácia e venda livre, o uso desordenado ou em doses elevadas (geralmente acima de 4.000 mg/dia) pode levar a uma hepatotoxicidade grave.\n\nA síntese do paracetamol, resumida e teoricamente, é representada pelas etapas equacionadas a seguir.\n\n[Esquema: benzeno (composto A) → fenol (composto B) → 4-aminofenol (composto C). O composto C reage com o anidrido acético e forma paracetamol e ácido etanoico.]\n\nCom relação aos compostos e etapas reacionais apresentados, assinale a alternativa CORRETA.",
+  "statementComplete": true
+ },
+ {
+  "number": 48,
+  "topicId": "qui_termoquimica",
+  "subject": "Química",
+  "chapter": "Termoquímica II",
+  "title": "Quando a reação acontece sozinha",
+  "concept": "ΔG = ΔH − T·ΔS. Se ΔG é negativo, o processo é espontâneo.",
+  "steps": [
+   "Libera calor: ΔH < 0. Aumenta a desordem: ΔS > 0.",
+   "Então −T·ΔS também é negativo. A soma de dois negativos é sempre negativa, em qualquer temperatura. É C.",
+   "A e D juntam ΔH > 0 com ΔS < 0: os dois termos ficam positivos, e ΔG nunca é negativo.",
+   "B erra o valor: no equilíbrio, ΔG = 0.",
+   "Alternativa C."
+  ],
+  "trap": "Achar que calor liberado basta. Se a ordem aumentar muito, a temperatura alta pode impedir o processo.",
+  "retrieval": [
+   "Em que caso só a temperatura alta torna a reação espontânea?",
+   "Por que T nunca é negativa nessa conta?"
+  ],
+  "transfer": "Exercício autoral: ΔH = +30 kJ/mol e ΔS = +0,1 kJ/(mol·K). Acima de que temperatura é espontânea?",
+  "criteria": [
+   "ΔG = 0 quando T = 30 ÷ 0,1.",
+   "Acima de 300 K."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "O aumento da organização e a absorção do calor sempre existirão em sistemas reacionais espontâneos."
+   },
+   {
+    "id": "b",
+    "text": "A variação de energia livre de Gibbs é sempre igual a 1 em sistemas reacionais em equilíbrio termodinâmico."
+   },
+   {
+    "id": "c",
+    "text": "As reações químicas sempre serão espontâneas quando a variação de entalpia for negativa e houver desordem do sistema."
+   },
+   {
+    "id": "d",
+    "text": "A espontaneidade sempre é observada quando alcança a temperatura de – 73 ºC, com absorção de calor e aumento da ordem."
+   }
+  ],
+  "pages": [
+   30
+  ],
+  "statement": "A energia livre de Gibbs (G = H - TS), desenvolvida por Josiah Willard Gibbs, entre 1873 e 1878, revolucionou a termodinâmica ao determinar a espontaneidade de reações químicas. Ela define a energia útil máxima disponível para o trabalho da pressão e da temperatura constantes, em que uma variação negativa (∆G < 0) indica um processo espontâneo. Antes de Gibbs, acreditava-se que apenas a entalpia (∆H) determinava a espontaneidade. Gibbs unificou a entalpia e a entropia (∆S) em uma única equação:\n\n∆G = ∆H − T∆S\n\nO valor de ∆G é fundamental para prever se reações químicas, processos biológicos (fotossíntese/metabolismo) e máquinas térmicas ocorrerão naturalmente sob condições de pressão e temperatura constantes.\n\nAssinale a alternativa CORRETA sobre as implicações da espontaneidade das reações químicas, sob temperatura constante, considerando as variações de entalpia e entropia.",
+  "statementComplete": true
+ },
+ {
+  "number": 49,
+  "topicId": "qui_organica_reacoes",
+  "subject": "Química",
+  "chapter": "Acidez e Basicidade (pKa)",
+  "title": "Por que o vinagre é mais ácido que o álcool",
+  "concept": "Base conjugada estável quer dizer ácido mais forte.",
+  "steps": [
+   "O ácido carboxílico perde H⁺ e vira carboxilato. A carga negativa se divide entre dois oxigênios, por ressonância.",
+   "No álcool, a carga fica num oxigênio só. É menos estável, e o álcool é ácido mais fraco.",
+   "Nas aminas, a força depende dos grupos ligados ao N e do solvente. D junta tudo isso.",
+   "A erra: mais eletronegatividade aumenta a acidez. B erra no “sempre”: em água, a terciária pode ser mais fraca. C inverte: o C sp é o mais ácido.",
+   "Alternativa D."
+  ],
+  "trap": "Aceitar “sempre” em B. O solvente muda a ordem das aminas.",
+  "retrieval": [
+   "Quantos oxigênios dividem a carga no carboxilato?",
+   "Por que o C sp segura melhor os elétrons?"
+  ],
+  "transfer": "Exercício autoral: qual é o ácido mais forte: etano, eteno ou etino?",
+  "criteria": [
+   "Etino, com C sp.",
+   "Mais caráter s, mais perto do núcleo ficam os elétrons."
+  ],
+  "difficulty": "hard",
+  "options": [
+   {
+    "id": "a",
+    "text": "A diminuição da eletronegatividade do átomo ligado ao hidrogênio ácido tende a aumentar a acidez, como observado em ácidos halogenados."
+   },
+   {
+    "id": "b",
+    "text": "As aminas terciárias são sempre mais básicas que aminas primárias, independentemente do solvente, devido ao maior número de grupos alquila eletrodoadores."
+   },
+   {
+    "id": "c",
+    "text": "Os compostos com hibridização sp³ no átomo que porta o hidrogênio ácido são mais ácidos que compostos com hibridização sp, devido à menor porcentagem de caráter s."
+   },
+   {
+    "id": "d",
+    "text": "Os ácidos carboxílicos são mais fortes que os álcoois devido à estabilização da base conjugada por ressonância, enquanto as aminas apresentam basicidade variável conforme o tipo de substituintes no nitrogênio e o tipo de solvente."
+   }
+  ],
+  "pages": [
+   30
+  ],
+  "statement": "Entender os princípios de acidez e basicidade de compostos orgânicos é fundamental para diversas áreas do conhecimento, como o desenvolvimento e a produção de medicamentos; processos metabólicos, bioquímicos e ambientais; e sínteses químicas.\n\nA acidez pode ser definida, pela teoria Brønsted-Lowry, como a capacidade de doar prótons, enquanto a basicidade depende de pares de elétrons disponíveis, receptores de prótons. Entretanto, não é apenas a capacidade de doar e receber prótons que justifica a acidez e a basicidade de compostos orgânicos. Fatores estruturais, como eletronegatividade, efeitos indutivos, efeito de hibridização e estabilidade da base conjugada, são também utilizados para compreender a força de ácidos e bases orgânicas.\n\nConsiderando os fatores estruturais que influenciam a acidez e a basicidade dos compostos orgânicos, assinale a alternativa CORRETA.",
+  "statementComplete": true
+ },
+ {
+  "number": 50,
+  "topicId": "qui_polaridade_geometria",
+  "subject": "Química",
+  "chapter": "Interações Intermoleculares",
+  "title": "Por que o sal custa a derreter",
+  "concept": "No sólido iônico, cargas opostas se atraem com muita força.",
+  "steps": [
+   "No sal, cada íon é puxado pelos vizinhos de carga oposta, em toda a rede.",
+   "Para fundir, é preciso vencer essas atrações. O ponto de fusão é alto. É B.",
+   "A confunde: entre as moléculas não há ligação covalente, e sim interação intermolecular.",
+   "C: o CO₂ é gás e apolar, sem ligação de hidrogênio. D: o que une as moléculas da água são as ligações de hidrogênio.",
+   "Alternativa B."
+  ],
+  "trap": "Achar que ferver quebra a ligação covalente. Na fervura da água, o H₂O continua inteiro.",
+  "retrieval": [
+   "Por que o MgO funde mais alto que o NaCl?",
+   "Que interação existe entre moléculas de CO₂?"
+  ],
+  "transfer": "Exercício autoral: ponha em ordem de ponto de ebulição: CH₄, H₂O, NaCl.",
+  "criteria": [
+   "CH₄, H₂O, NaCl.",
+   "Dispersão, ligação de hidrogênio, ligação iônica."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "As substâncias moleculares polares apresentam altos pontos de ebulição, porque a ligação covalente entre as moléculas é muito intensa."
+   },
+   {
+    "id": "b",
+    "text": "Os compostos iônicos possuem altos pontos de fusão devido às fortes interações eletrostáticas entre ânion e cátion na rede cristalina."
+   },
+   {
+    "id": "c",
+    "text": "O dióxido de carbono é líquido à temperatura ambiente, porque suas ligações de hidrogênio são suficientemente fortes para manter as moléculas próximas."
+   },
+   {
+    "id": "d",
+    "text": "A elevada viscosidade da água é explicada pelas forças de dispersão de London, que mantêm as moléculas fortemente unidas, causando uma alta resistência interna ao deslizamento de umas sobre as outras."
+   }
+  ],
+  "pages": [
+   31
+  ],
+  "statement": "A matéria pode ser caracterizada por propriedades físicas e químicas, sendo que as propriedades físicas são macroscópicas, enquanto as químicas, na sua maioria, são microscópicas. São exemplos de propriedades físicas: o ponto de fusão e de ebulição, a solubilidade, a densidade e a viscosidade, entre várias outras.\n\nAs propriedades físicas podem ser compreendidas a partir dos modelos de ligações químicas e das interações intermoleculares. Por exemplo, os pontos de fusão de compostos que fazem ligações iônicas, covalentes e metálicas são considerados altos, enquanto aqueles que fazem interações intermoleculares são considerados baixos. Essa correlação entre propriedades observáveis e modelos teóricos de ligações químicas é amplamente discutida em obras clássicas de Química, como “Princípios de química: questionando a vida moderna e o meio ambiente”, que destacam como a compreensão das ligações químicas e forças intermoleculares são essenciais para explicar fenômenos cotidianos e aplicações tecnológicas.\n\nATKINS, Peter; JONES, Loretta; LAVERMAN, Leroy. Princípios de química: questionando a vida moderna e o meio ambiente. 7. ed. Porto Alegre: Bookman, 2018.\n\nCom relação aos modelos de ligações químicas interatômicas e às interações intermoleculares, assinale a alternativa CORRETA.",
+  "statementComplete": true
+ },
+ {
+  "number": 51,
+  "topicId": "mat_sequencias_matrizes",
+  "subject": "Matemática",
+  "chapter": "Progressão Aritmética",
+  "title": "A tabela de passos",
+  "concept": "Com dois termos de uma PA, você acha a razão e os outros termos.",
+  "steps": [
+   "Primeira linha: 2º termo 15 e 4º termo 45. Razão (45 − 15) ÷ 2 = 15. A linha é 0, 15, 30, 45, 60.",
+   "Última linha: 1º termo 56 e 5º termo 20. Razão (20 − 56) ÷ 4 = −9. A linha é 56, 47, 38, 29, 20.",
+   "Coluna do meio: começa em 30 e termina em 38.",
+   "N é o termo central da coluna: (30 + 38) ÷ 2 = 34.",
+   "Alternativa C."
+  ],
+  "trap": "Dividir 30 por 3 na primeira linha. Do 2º ao 4º termo são dois passos.",
+  "retrieval": [
+   "Qual é o termo do canto superior direito?",
+   "Por que N é a média dos extremos da coluna?"
+  ],
+  "transfer": "Exercício autoral: numa PA, o 2º termo é 7 e o 5º é 19. Qual é o 3º?",
+  "criteria": [
+   "Razão: 12 ÷ 3 = 4.",
+   "3º termo: 11."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "30"
+   },
+   {
+    "id": "b",
+    "text": "32"
+   },
+   {
+    "id": "c",
+    "text": "34"
+   },
+   {
+    "id": "d",
+    "text": "36"
+   }
+  ],
+  "pages": [
+   32
+  ],
+  "statement": "Uma clínica de Psicologia aplica testes de Q.I. (Quociente de Inteligência). Um dos testes envolve tabelas com cinco linhas e cinco colunas, contendo números naturais não negativos. Em cada tabela, os elementos de cada linha e de cada coluna formam progressões aritméticas – o que é explicado para a pessoa à qual é aplicado o teste, sem usar termos técnicos de Matemática. A explicação inclui o exemplo a seguir, no qual o “passo” – isto é, a razão da progressão aritmética – está evidenciado para cada linha (da esquerda para a direita) e cada coluna (de cima para baixo):\n\n[Exemplo: as linhas são 2, 5, 8, 11, 14 (passo 3); 12, 13, 14, 15, 16 (passo 1); 22, 21, 20, 19, 18 (passo −1); 32, 29, 26, 23, 20 (passo −3); 42, 37, 32, 27, 22 (passo −5). Nas colunas, os passos são 10, 8, 6, 4 e 2.]\n\nO teste em si consiste em utilizar a lógica exemplificada acima para encontrar o valor do número natural N, indicado na tabela a seguir:\n\n[Tabela 5 × 5. Primeira linha: 15 na 2ª coluna e 45 na 4ª. Terceira linha: N na 3ª coluna, no centro da tabela. Última linha: 56 na 1ª coluna e 20 na 5ª. As demais casas estão vazias.]\n\nNessas condições, o valor do número natural N é",
+  "statementComplete": true
+ },
+ {
+  "number": 52,
+  "topicId": "mat_aritmetica_proporcionalidade",
+  "subject": "Matemática",
+  "chapter": "Porcentagem",
+  "title": "Diluir de 7% para 5%",
+  "concept": "Se só entra B, o volume de A não muda.",
+  "steps": [
+   "Volume de A: 300 ÷ 0,85 ≈ 353 mL. Volume de B: 700 ÷ 0,15 ≈ 4.667 mL.",
+   "Total: cerca de 5.020 mL. A é 353 ÷ 5.020 ≈ 7%. Para cair a 5%, entra B.",
+   "353 mL devem ser 5% do novo total: 353 ÷ 0,05 ≈ 7.059 mL. Faltam 7.059 − 5.020 ≈ 2.039 mL de B.",
+   "Em massa: 2.039 · 0,15 ≈ 306 g.",
+   "Alternativa D."
+  ],
+  "trap": "Trabalhar com a massa: 300 g em 1.000 g são 30%. A definição usa volume.",
+  "retrieval": [
+   "Por que A e C podem ser descartadas logo?",
+   "Quantos litros de B foram acrescentados?"
+  ],
+  "transfer": "Exercício autoral: há 40 mL de A em 400 mL de mistura. Quanto de B leva A para 5%?",
+  "criteria": [
+   "40 ÷ 0,05 = 800 mL.",
+   "Faltam 400 mL."
+  ],
+  "difficulty": "hard",
+  "options": [
+   {
+    "id": "a",
+    "text": "0,05 litro do líquido A."
+   },
+   {
+    "id": "b",
+    "text": "3,04 litros do líquido B."
+   },
+   {
+    "id": "c",
+    "text": "38,6 gramas do líquido A."
+   },
+   {
+    "id": "d",
+    "text": "306 gramas do líquido B."
+   }
+  ],
+  "pages": [
+   33
+  ],
+  "statement": "Em um laboratório de Química de uma faculdade de Medicina, faz-se o experimento descrito a seguir. Uma mistura é feita com 300 g do líquido A e 700 g do líquido B, totalizando uma massa de um quilograma. O líquido A possui densidade de 850 mg/mL, enquanto o líquido B possui densidade de 150 mg/mL. Para essa mistura, define-se a concentração em volume do líquido A (notação: C_A), em porcentagem, como sendo:\n\nC_A = (volume do líquido A ÷ volume total da mistura) · 100%\n\nPara que essa mistura possua concentração em volume do líquido A igual a 5%, faz-se necessário acrescentar, aproximadamente, à mistura",
+  "statementComplete": true
+ },
+ {
+  "number": 53,
+  "topicId": "mat_geometria_espacial",
+  "subject": "Matemática",
+  "chapter": "Sólidos de Revolução",
+  "title": "Os três mais baratos",
+  "concept": "Preço proporcional ao volume: calcule os cinco e ordene.",
+  "steps": [
+   "Cubo: 30³ = 27.000 cm³. Esfera: 4/3 · 3 · 19³ = 4 · 6.859 = 27.436 cm³.",
+   "Cone: 3 · 28² · 35 ÷ 3 = 784 · 35 = 27.440 cm³.",
+   "Cilindro: 3 · 20² · 23 = 27.600 cm³. Prisma: 31² · 29 = 27.869 cm³.",
+   "Os três menores: cubo, esfera e cone.",
+   "Alternativa A."
+  ],
+  "trap": "Estimar pelo desenho. Os volumes são muito próximos: esfera e cone diferem em 4 cm³.",
+  "retrieval": [
+   "Qual é o sólido mais caro?",
+   "Por que o π = 3 simplifica a esfera e o cone?"
+  ],
+  "transfer": "Exercício autoral: com π = 3, qual é maior: uma esfera de raio 2 ou um cubo de aresta 3?",
+  "criteria": [
+   "Esfera: 4 · 8 = 32.",
+   "Cubo: 27. A esfera é maior."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "cone, cubo e esfera."
+   },
+   {
+    "id": "b",
+    "text": "cilindro, cone e cubo."
+   },
+   {
+    "id": "c",
+    "text": "cubo, esfera e prisma."
+   },
+   {
+    "id": "d",
+    "text": "cilindro, cubo e prisma."
+   }
+  ],
+  "pages": [
+   33
+  ],
+  "statement": "Uma academia precisa adquirir alguns artefatos para hidroginástica e, para tanto, escolheu um fornecedor de objetos em EVA (Etil Vinil Acetato). O catálogo contém diversas opções, sendo todas elas sólidos geométricos maciços, conforme mostrado a seguir.\n\n• Cilindro circular reto: raio da base 20 cm e altura 23 cm\n• Cone circular reto: raio da base 28 cm e altura 35 cm\n• Cubo: aresta 30 cm\n• Esfera: raio 19 cm\n• Prisma reto de base quadrada: lado da base 31 cm e altura 29 cm\n\nFonte: do(a) autor(a).\n\nO preço de cada peça é diretamente proporcional ao seu tamanho (volume). A academia decidiu comprar diversas peças, porém todas dos três modelos mais baratos – ou seja, correspondentes aos três sólidos de menor volume. Nessas condições, adotando π = 3, os três modelos escolhidos serão",
+  "statementComplete": true
+ },
+ {
+  "number": 54,
+  "topicId": "mat_aritmetica_proporcionalidade",
+  "subject": "Matemática",
+  "chapter": "Porcentagem",
+  "title": "Do desconto ao financiamento",
+  "concept": "Aumento percentual se mede sobre o valor de partida.",
+  "steps": [
+   "À vista: V = 0,92·T. Financiado: F = 1,26·T.",
+   "Razão: F ÷ V = 1,26 ÷ 0,92 ≈ 1,3696.",
+   "Aumento de 36,96%, perto de 37%.",
+   "O preço de tabela não entra na conta: ele se cancela.",
+   "Alternativa D."
+  ],
+  "trap": "Somar 8% e 26% e marcar 34%. Essas porcentagens são sobre T, e a pergunta é sobre V.",
+  "retrieval": [
+   "Por que T se cancela?",
+   "De F para V, qual é o desconto percentual?"
+  ],
+  "transfer": "Exercício autoral: um preço cai 20% e outro sobe 20%, partindo de 100. Do menor para o maior, qual é o aumento?",
+  "criteria": [
+   "120 ÷ 80 = 1,5.",
+   "50%."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "34%."
+   },
+   {
+    "id": "b",
+    "text": "35%."
+   },
+   {
+    "id": "c",
+    "text": "36%."
+   },
+   {
+    "id": "d",
+    "text": "37%."
+   }
+  ],
+  "pages": [
+   34
+  ],
+  "statement": "Determinado hospital decidiu adquirir um tomógrafo computadorizado, semelhante ao modelo mostrado na imagem a seguir.\n\n[Foto ilustrativa de um tomógrafo.]\n\nO fabricante tem o valor (T) = R$ 2.809.900,00 (dois milhões, oitocentos e nove mil e novecentos reais) como preço de tabela. Entretanto, esse mesmo fabricante oferece duas opções de pagamento.\n• Caso o hospital decida pagar à vista, é oferecido um desconto de 8% (oito por cento) sobre o valor (T), resultando no valor (V).\n• Se o hospital decidir fazer um financiamento, o prazo é fixo e igual a 20 (vinte) meses. Neste caso, incidirá um aumento de 26% (vinte e seis por cento) sobre o valor (T), resultando no valor final (F).\n\nDo valor (V) (valor à vista com desconto) para o valor (F) (valor financiado com incidência de juros), o aumento porcentual é, aproximadamente, de",
+  "statementComplete": true
+ },
+ {
+  "number": 55,
+  "topicId": "mat_log_exponenciais",
+  "subject": "Matemática",
+  "chapter": "Modelagem Exponencial de Problemas",
+  "title": "O produto depois de 20 minutos",
+  "concept": "Se t dobra, a exponencial é elevada ao quadrado.",
+  "steps": [
+   "Chame x = e^(−250k), o valor em t = 10. Q(10) = 50(1 − x) ÷ (2 − x) = 10.",
+   "50 − 50x = 20 − 10x. Então 40x = 30 e x = 3/4.",
+   "Em t = 20, a exponencial é x² = 9/16 = 0,5625, que confere com 0,562.",
+   "Q(20) = 50 · 0,4375 ÷ 1,4375 ≈ 15,2.",
+   "Alternativa A."
+  ],
+  "trap": "Dobrar a quantidade: 10 em 10 minutos daria 20 em 20. O crescimento perde força, como mostra o gráfico.",
+  "retrieval": [
+   "Por que não é preciso achar k?",
+   "Para que valor Q tende com o tempo?"
+  ],
+  "transfer": "Exercício autoral: no mesmo modelo, quanto vale a exponencial em t = 30?",
+  "criteria": [
+   "x³ = (3/4)³.",
+   "27/64 ≈ 0,42."
+  ],
+  "difficulty": "hard",
+  "options": [
+   {
+    "id": "a",
+    "text": "15,2"
+   },
+   {
+    "id": "b",
+    "text": "16,8"
+   },
+   {
+    "id": "c",
+    "text": "18,4"
+   },
+   {
+    "id": "d",
+    "text": "20,0"
+   }
+  ],
+  "pages": [
+   35
+  ],
+  "statement": "Uma médica está estudando uma reação química com dois reagentes (A) e (B) e um produto (C). A reação ocorre de forma que, para cada dois gramas de (A), três gramas de (B) são usados. Inicialmente, têm-se 10 gramas do reagente (A) e 30 gramas do reagente (B). Como os reagentes foram colocados em quantidades não estequiométricas, haverá sobra de um deles.\n\nConsidere que, no instante t, em minutos, exista uma quantidade Q(t), em gramas, do produto (C). Além disso, sabe-se que:\n\n• Q(0) = 0 (no instante inicial não existe produto formado).\n• Q(10) = 10 (valor obtido experimentalmente).\n\nPode-se mostrar que um modelo matemático para essa reação química é o seguinte:\n\nQ(t) = 50 · (1 − e^(−25kt)) ÷ (2 − e^(−25kt)), sendo t ≥ 0 o tempo (min), Q(t) a quantidade do produto (g), e = 2,71828... a constante de Euler e k > 0 uma constante real (valor a determinar).\n\n(Fonte: SANTOS, R. J. Introdução às Equações Diferenciais Ordinárias. Belo Horizonte: Imprensa Universitária da UFMG, 2011.)\n\n[Gráfico de Q(t): parte da origem, cresce cada vez mais devagar e se aproxima de 25 g.]\n\nSe necessário, utilize as aproximações: ln(3/4) = −0,288 e e^(−0,576) = 0,562.\n\nCom base nas informações fornecidas, nessa reação química, para o instante t = 20 minutos, a quantidade esperada (em gramas) do produto (C) é, aproximadamente, de",
+  "statementComplete": true
+ },
+ {
+  "number": 56,
+  "topicId": "mat_dados_probabilidade",
+  "subject": "Matemática",
+  "chapter": "Operações com Probabilidades",
+  "title": "Deu positivo: está doente?",
+  "concept": "Compare os positivos verdadeiros com todos os positivos.",
+  "steps": [
+   "Imagine 10.000 pessoas. Doentes: 500. Saudáveis: 9.500.",
+   "Positivos entre os doentes: 90% de 500 = 450.",
+   "Positivos entre os saudáveis: 1% de 9.500 = 95.",
+   "Chance de estar doente: 450 ÷ 545 ≈ 0,826. A opção mais próxima é 80%.",
+   "Alternativa B."
+  ],
+  "trap": "Responder 90%. Essa é a chance de dar positivo em quem está doente, e a pergunta é a inversa.",
+  "retrieval": [
+   "Por que os falsos positivos pesam tanto?",
+   "O que mudaria se a doença fosse mais rara?"
+  ],
+  "transfer": "Exercício autoral: com 1% de doentes e o mesmo teste, qual é a chance?",
+  "criteria": [
+   "Em 10.000: 90 verdadeiros e 99 falsos.",
+   "90 ÷ 189 ≈ 48%."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "75%."
+   },
+   {
+    "id": "b",
+    "text": "80%."
+   },
+   {
+    "id": "c",
+    "text": "90%."
+   },
+   {
+    "id": "d",
+    "text": "95%."
+   }
+  ],
+  "pages": [
+   36
+  ],
+  "statement": "Na condução de sua pesquisa, um biomédico analisa resultados de exames de sangue realizados por um laboratório de análises clínicas. Os exames laboratoriais realizados pela empresa têm eficiência de 90% na detecção de determinada doença quando ela está de fato presente. Entretanto, também podem levar a um resultado “falso positivo” em 1% das pessoas saudáveis testadas (isto é, se uma pessoa testada for saudável, então, com probabilidade 0,01, o teste indicará que ela tem a doença).\n\nSabendo-se que 5% da população realmente tem a doença, a probabilidade de que uma pessoa tenha a doença, dado que o resultado de seu teste foi positivo, é, aproximadamente, de",
+  "statementComplete": true
+ },
+ {
+  "number": 57,
+  "topicId": "mat_log_exponenciais",
+  "subject": "Matemática",
+  "chapter": "Modelagem Exponencial de Problemas",
+  "title": "De 200 mg até 30 mg",
+  "concept": "Meia-vida: q = q₀ · (1/2)^(t/6).",
+  "steps": [
+   "30 = 200 · (1/2)^(t/6). Então (1/2)^(t/6) = 3/20.",
+   "Aplique log: −(t/6) · 0,301 = log 3 − log 20 = 0,477 − 1,301 = −0,824.",
+   "t/6 = 0,824 ÷ 0,301 ≈ 2,74.",
+   "t ≈ 16,4 horas. A mais próxima é 16.",
+   "Alternativa A."
+  ],
+  "trap": "Arredondar para três meias-vidas, 18 horas. Depois de 18 h restam 25 mg, menos que 30.",
+  "retrieval": [
+   "Quanto resta depois de 12 horas?",
+   "Como achar log 20 a partir de log 2?"
+  ],
+  "transfer": "Exercício autoral: com a mesma meia-vida, em quanto tempo 200 mg viram 50 mg?",
+  "criteria": [
+   "São duas metades.",
+   "12 horas."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "16 horas."
+   },
+   {
+    "id": "b",
+    "text": "18 horas."
+   },
+   {
+    "id": "c",
+    "text": "20 horas."
+   },
+   {
+    "id": "d",
+    "text": "22 horas."
+   }
+  ],
+  "pages": [
+   36
+  ],
+  "statement": "Quando determinado medicamento é administrado a um paciente, sua quantidade no organismo decresce ao longo do tempo, segundo uma função exponencial. Sabe-se que a meia-vida desse medicamento é de 6 horas, ou seja, a quantidade presente no organismo se reduz à metade a cada 6 horas.\n\nSe, inicialmente, um paciente recebeu a dose de 200 mg, assinale a alternativa CORRETA que indica após quanto tempo, aproximadamente, a quantidade do medicamento no organismo será reduzida a 30 mg. Dados: log 2 ≈ 0,301 e log 3 ≈ 0,477",
+  "statementComplete": true
+ },
+ {
+  "number": 58,
+  "topicId": "mat_funcoes",
+  "subject": "Matemática",
+  "chapter": "Função Constante e Função Afim",
+  "title": "O rim e a máquina no mesmo gráfico",
+  "concept": "Onde dois gráficos se cruzam, as duas funções têm o mesmo valor no mesmo instante.",
+  "steps": [
+   "Reta que sobe: volume já eliminado pelos rins, 300 cm³ por hora.",
+   "Reta que desce: volume que ainda está no paciente, a partir de 1.300 cm³.",
+   "No cruzamento, perto de 2,4 h, os dois valores são iguais, cerca de 710 cm³. É D.",
+   "A: a reta da diálise desce. B: uma inclinação é positiva e a outra é negativa. C troca o volume ainda presente pelo volume inicial.",
+   "Alternativa D."
+  ],
+  "trap": "Marcar C. No cruzamento o paciente já não tem os 1.300 cm³ do começo.",
+  "retrieval": [
+   "Qual é o coeficiente angular da reta dos rins?",
+   "O que significa a reta da diálise tocar o eixo do tempo?"
+  ],
+  "transfer": "Exercício autoral: se a diálise remove 250 cm³ por hora, quando se cruzam 300t e 1.300 − 250t?",
+  "criteria": [
+   "550t = 1.300.",
+   "t ≈ 2,4 h."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "A função da diálise é crescente, pois o volume eliminado aumenta com o tempo."
+   },
+   {
+    "id": "b",
+    "text": "As duas funções possuem o mesmo coeficiente angular, pois representam o mesmo fenômeno físico."
+   },
+   {
+    "id": "c",
+    "text": "O ponto de interseção indica o instante em que o volume eliminado pelos rins é igual ao volume inicial acumulado no corpo."
+   },
+   {
+    "id": "d",
+    "text": "O ponto de interseção indica o instante em que o volume eliminado pelos rins saudáveis é igual ao volume de fluído ainda presente no corpo do paciente em diálise."
+   }
+  ],
+  "pages": [
+   37
+  ],
+  "statement": "Uma pessoa saudável ingere 2.000 cm³ de fluído. Em condições normais, seus rins eliminam esse fluído de forma aproximadamente constante, totalizando 1.500 cm³ ao longo de 5 horas. Um paciente com insuficiência renal apresenta um acúmulo inicial de 1.300 cm³ de fluído no corpo. Durante o tratamento, uma máquina de diálise remove esse fluído a uma taxa constante ao longo do tempo.\n\nO gráfico seguinte representa, no mesmo plano cartesiano, duas funções. Uma delas indica o volume de fluido eliminado por rins saudáveis e a outra, o volume ainda presente no corpo de um paciente com insuficiência renal, durante a diálise.\n\n[Gráfico do volume (cm³) pelo tempo (horas). Rim saudável: reta crescente de (0, 0) a (5, 1.500). Diálise: reta decrescente que parte de (0, 1.300). As retas se cruzam entre 2 e 3 horas.]\n\nFonte: do(a) autor(a).\n\nCom base nos dados apresentados, analisando as funções do gráfico, assinale a alternativa CORRETA.",
+  "statementComplete": true
+ },
+ {
+  "number": 59,
+  "topicId": "mat_funcoes",
+  "subject": "Matemática",
+  "chapter": "Introdução às Funções",
+  "title": "O sopro começa forte",
+  "concept": "No gráfico, a altura mostra o fluxo; o eixo horizontal, o volume que já saiu.",
+  "steps": [
+   "Em volume 0, o fluxo é 5 L/s: o valor mais alto.",
+   "Conforme o volume expirado aumenta, a curva desce até zero, em 2,5 L.",
+   "Fluxo é velocidade de saída do ar. Ele começa alto e diminui. É C.",
+   "A confunde altura com extensão: o volume é máximo no fim, com fluxo zero. B fala de tempo, que não está no gráfico. D inverte.",
+   "Alternativa C."
+  ],
+  "trap": "Ler o eixo horizontal como tempo. Ali está o volume.",
+  "retrieval": [
+   "Qual é o volume total expirado?",
+   "Qual é o fluxo quando o volume chega ao fim?"
+  ],
+  "transfer": "Exercício autoral: num gráfico de velocidade por distância que só desce, o carro acelera ou freia?",
+  "criteria": [
+   "Freia.",
+   "A altura, que é a velocidade, diminui."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "o volume expirado é máximo no ponto em que o fluxo é mais elevado."
+   },
+   {
+    "id": "b",
+    "text": "o volume de ar expirado depende exclusivamente do tempo de expiração, não sendo influenciado pelo fluxo."
+   },
+   {
+    "id": "c",
+    "text": "a maior velocidade de saída do ar ocorre no início da expiração, diminuindo à medida que o volume pulmonar reduz."
+   },
+   {
+    "id": "d",
+    "text": "o ar é eliminado de forma mais lenta no início da expiração, aumentando sua velocidade ao longo do processo."
+   }
+  ],
+  "pages": [
+   38
+  ],
+  "statement": "Um estudante de medicina analisou o resultado da avaliação da função pulmonar de um paciente, representada pela curva fluxo-volume da figura seguinte. Nesse tipo de gráfico, o fluxo de ar expirado (em L/s) é apresentado em função do volume de ar expirado (em L).\n\n[Gráfico “Espirometria: curva fluxo-volume”: o fluxo começa em 5 L/s no volume 0, cai depressa, passa por cerca de 2 L/s em 0,5 L e chega a zero em 2,5 L.]\n\nFonte: do(a) autor(a).\n\nNo gráfico analisado, o volume total expirado corresponde à extensão da curva no eixo horizontal. Observa-se que o fluxo atinge um valor máximo logo no início da expiração e, em seguida, diminui progressivamente.\n\nCom base nessas informações, a característica observada no exame do paciente indica que",
+  "statementComplete": true
+ },
+ {
+  "number": 60,
+  "topicId": "mat_log_exponenciais",
+  "subject": "Matemática",
+  "chapter": "Modelagem Exponencial de Problemas",
+  "title": "A validade do remédio",
+  "concept": "No limite, a concentração é 70% da inicial.",
+  "steps": [
+   "0,7·C₀ = C₀ · e^(−0,2t). Cancele C₀.",
+   "Aplique ln: ln 0,7 = −0,2t.",
+   "−0,36 = −0,2t.",
+   "t = 0,36 ÷ 0,2 = 1,8 mês.",
+   "Alternativa B."
+  ],
+  "trap": "Usar 0,3 no lugar de 0,7. O remédio perde 30%, mas a equação pede o que resta.",
+  "retrieval": [
+   "Por que C₀ se cancela?",
+   "O que acontece com o prazo se k for maior?"
+  ],
+  "transfer": "Exercício autoral: com k = 0,1 e o mesmo limite, qual é a validade?",
+  "criteria": [
+   "0,36 ÷ 0,1.",
+   "3,6 meses."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "1,2 mês."
+   },
+   {
+    "id": "b",
+    "text": "1,8 mês."
+   },
+   {
+    "id": "c",
+    "text": "2,0 meses."
+   },
+   {
+    "id": "d",
+    "text": "2,5 meses."
+   }
+  ],
+  "pages": [
+   39
+  ],
+  "statement": "Em um laboratório farmacêutico, estuda-se a estabilidade de medicamentos armazenados em condições ideais. Observa-se que a concentração do princípio ativo diminui ao longo do tempo devido a reações químicas naturais. Em algumas situações, o comportamento dessa degradação pode ser modelado por uma função exponencial do tipo:\n\nC(t) = C₀ · e^(−kt)\n\nem que C(t) é a concentração no tempo t (em meses), C₀ é a concentração inicial e k é uma constante positiva.\n\nSe o tempo máximo de validade de determinado medicamento foi estabelecido a partir desse modelo, considerando que a concentração do princípio ativo não pode ser inferior a 70% da concentração inicial, k = 0,2 e ln(0,7) ≈ −0,36, então o tempo máximo de validade desse medicamento é, aproximadamente, de",
+  "statementComplete": true
+ }
+]

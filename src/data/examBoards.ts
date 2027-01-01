@@ -23,8 +23,8 @@ export interface ExamBoardEntry {
   /**
    * Cursos-alvo que a instituição oferece por esta prova. Ausente quando não
    * foi conferido: a banca aparece para qualquer curso em vez de sumir por
-   * suposição. Famerp, Santa Casa, Einstein e Sírio-Libanês são faculdades de
-   * saúde sem Direito; a Unicamp não tem curso de Direito.
+   * suposição. Famerp, Ciências Médicas de MG, Santa Casa, Einstein e
+   * Sírio-Libanês são faculdades de saúde sem Direito; a Unicamp não tem curso de Direito.
    */
   courses?: CourseId[];
 }
@@ -38,6 +38,7 @@ export const examBoards: ExamBoardEntry[] = [
   { slug: 'enem', name: 'ENEM', questionBoard: 'ENEM', calendarBoard: 'ENEM', profileBoard: 'ENEM', courses: ['medicina', 'direito'] },
   { slug: 'ufms', name: 'UFMS', questionBoard: 'UFMS', calendarBoard: 'UFMS', profileBoard: 'UFMS', courses: ['medicina', 'direito'] },
   { slug: 'ufjf', name: 'UFJF', questionBoard: 'UFJF', discursiveBoard: 'UFJF / PISM', courses: ['medicina', 'direito'] },
+  { slug: 'fcm-mg', name: 'Ciências Médicas de MG', questionBoard: 'FCM-MG', courses: ['medicina'] },
   { slug: 'santa-casa', name: 'Santa Casa', calendarBoard: 'Santa Casa', courses: ['medicina'] },
   { slug: 'einstein', name: 'Einstein', calendarBoard: 'Einstein', courses: ['medicina'] },
   { slug: 'sirio-libanes', name: 'Sírio-Libanês', calendarBoard: 'Sírio-Libanês', courses: ['medicina'] },

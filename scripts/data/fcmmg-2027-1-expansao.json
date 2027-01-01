@@ -1,0 +1,2919 @@
+[
+ {
+  "number": 1,
+  "topicId": "por_texto",
+  "subject": "Português",
+  "chapter": "Figuras de Linguagem",
+  "title": "Duas ideias opostas na mesma frase",
+  "concept": "Oxímoro junta, no mesmo enunciado, dois sentidos que normalmente se excluem.",
+  "steps": [
+   "O modelo dado é “mais simples e mais difícil”: dois opostos ditos da mesma coisa.",
+   "Procure outro par de opostos. Em “dar razão de coração” estão juntas a razão e a emoção, que a tradição separa.",
+   "B é uma metáfora: o trabalho é a viga e a pessoa é a casa que cai.",
+   "C usa “bipe” no lugar da rotina de plantão, uma metonímia. D é ironia: chama de pecado algo bom, para criticar a escola que pensava assim.",
+   "Alternativa A."
+  ],
+  "trap": "Marcar D porque “pecado” e “cuidar” parecem chocar. Ali o autor repete, com ironia, a ideia dos mestres. Não há dois termos opostos unidos, como razão e coração.",
+  "retrieval": [
+   "Que dois sentidos se opõem em “razão de coração”?",
+   "Qual é a diferença entre oxímoro e ironia?"
+  ],
+  "transfer": "Exercício autoral: diga se “silêncio ensurdecedor” e “que belo atraso, o seu” são oxímoro ou ironia.",
+  "criteria": [
+   "“Silêncio ensurdecedor” é oxímoro: une opostos.",
+   "“Belo atraso” é ironia: diz o contrário do que pensa."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "“Vou lhe dar razão de coração.”"
+   },
+   {
+    "id": "b",
+    "text": "“Tira a viga e desaba o sujeito.”"
+   },
+   {
+    "id": "c",
+    "text": "“Ter o que fazer quando o bipe calar.”"
+   },
+   {
+    "id": "d",
+    "text": "“O pecado capital de cuidar de si mesmo.”"
+   }
+  ],
+  "pages": [
+   3,
+   4,
+   5
+  ],
+  "statement": "O plantão infinito (trechos)\nCarlos Starling\n\nHá poucos dias um paciente me mandou, num sábado, algumas dezenas de mensagens. Não exagero: dezenas, com a pontualidade de quem dispara metralhadora. Como tive a ousadia de não responder a todas antes do almoço de domingo – eu, criatura de hábitos antigos, ainda almoço aos domingos –, recebi a sentença: “Já não se fazem médicos como antigamente”. Ri sozinho, daquele riso mineiro que é meio tosse, meio confissão. Porque o homem tinha toda a razão. Não fazem mesmo. E, cá entre nós, ainda bem. [...]\n\nA gente não escolhe a medicina: herda, como se herda o relógio do avô, a teimosia da mãe e a mania de chegar cedo a lugar nenhum. [...]\n\nHavia uma narrativa, e fui personagem dela com gosto: a do herói incansável. O médico que não dorme, não adoece, não chora – apenas atende. Competíamos, numa esgrima silenciosa de olheiras, para ver quem aguentava mais, e o troféu era a própria exaustão. Que ironia: passei anos provando dedicação justamente pelo caminho mais curto para o adoecimento. A culpa, essa companheira fiel, me visitava sempre que eu ousava descansar. Culpa de parar, culpa de não dar conta, culpa de querer menos. Fui formado, percebo agora, numa escola emocionalmente violenta que ensinava sutura, farmacologia e o pecado capital de cuidar de si mesmo. [...]\n\nA aposentadoria, esse fantasma que ronda os corredores, não me assusta por ser o fim. Assusta por ser o espelho – escancara tudo o que a medicina não me ensinou. Vira prisão, a aposentadoria, justamente para quem construiu a casa inteira sobre uma só viga: o trabalho. Tira a viga e desaba o sujeito. Mas sou mineiro, e mineiro tem essa virtude teimosa de achar saída onde parece só haver parede. [...]\n\nO novo indicador de sucesso, esse que minha geração custou a soletrar, é mais simples e mais difícil: chegar inteiro. Inteiro de cabeça, inteiro de corpo. Ter o que fazer quando o bipe calar. [...]\n\nMas chega uma idade em que a gente entende, à mineira, sem alarde: ela não pode continuar adoecendo, lá no fundo, justamente quem mais a amou. Então, quando aquele paciente reclamar que já não se fazem médicos como antigamente, vou lhe dar razão de coração. Não fazemos. Os de antigamente – e eu amei um deles, meu pai – morriam de pé, no plantão, com o telefone na mão. Os de agora estão aprendendo, com culpa, uma arte que nenhuma faculdade ensinou: a de, num sábado desses, ouvir o aparelho tocar e deixar tocar. Viver é preciso!\n\n(Estado de Minas, 16 jun. 2026. Texto adaptado.)\n\nLeia o trecho a seguir e responda à questão.\n\nCarlos Starling, além de médico infectologista e epidemiologista, é escritor e poeta. Seus textos, portanto, têm caráter literário. Segundo o Dicionário de Termos Literários, de Massaud Moisés, “o oxímoro é uma figura de linguagem que consiste na fusão, num só enunciado, de dois pensamentos que se excluem mutuamente”. A utilização desse expediente pode ser identificada na passagem em que o autor escreve \"minha geração custou a soletrar, é mais simples e mais difícil\".\n\nAssinale a alternativa que exemplifica CORRETAMENTE outro caso de oxímoro no texto.",
+  "statementComplete": true
+ },
+ {
+  "number": 2,
+  "topicId": "por_norma_culta",
+  "subject": "Português",
+  "chapter": "O Léxico em Contexto: Variadas Possibilidades Semânticas",
+  "title": "Pontual como uma metralhadora",
+  "concept": "O sentido de uma palavra depende do que está ao lado dela.",
+  "steps": [
+   "Sozinha, “pontualidade” é chegar na hora.",
+   "No texto, ela aparece ao lado de “quem dispara metralhadora” e de “dezenas” de mensagens.",
+   "A metralhadora solta um tiro atrás do outro, rápido e em ritmo certo. A palavra passa a falar de precisão e rapidez de máquina.",
+   "A confunde com pontuação. B fala de linha pontilhada. D traz o sentido comum, que não combina com a imagem.",
+   "Alternativa C."
+  ],
+  "trap": "Ficar com D, que é o sentido do dicionário. A questão quer o sentido no trecho, e o paciente não tinha hora marcada.",
+  "retrieval": [
+   "Que palavras do trecho mudam o sentido de “pontualidade”?",
+   "Que efeito a imagem da metralhadora cria?"
+  ],
+  "transfer": "Exercício autoral: em “ele responde e-mails com a calma de quem rega plantas”, que sentido ganha “calma”?",
+  "criteria": [
+   "Calma vira cuidado e ritmo lento.",
+   "Quem dá esse sentido é a comparação com regar plantas."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "empregar, de maneira formal, o uso da pontuação."
+   },
+   {
+    "id": "b",
+    "text": "traçar uma linha pontilhada para atingir um objetivo."
+   },
+   {
+    "id": "c",
+    "text": "indicar uma exatidão e rapidez mecânica implacável."
+   },
+   {
+    "id": "d",
+    "text": "atentar para uma hora certa para chegar a um compromisso."
+   }
+  ],
+  "pages": [
+   3,
+   4,
+   5
+  ],
+  "statement": "O plantão infinito (trechos)\nCarlos Starling\n\nHá poucos dias um paciente me mandou, num sábado, algumas dezenas de mensagens. Não exagero: dezenas, com a pontualidade de quem dispara metralhadora. Como tive a ousadia de não responder a todas antes do almoço de domingo – eu, criatura de hábitos antigos, ainda almoço aos domingos –, recebi a sentença: “Já não se fazem médicos como antigamente”. Ri sozinho, daquele riso mineiro que é meio tosse, meio confissão. Porque o homem tinha toda a razão. Não fazem mesmo. E, cá entre nós, ainda bem. [...]\n\nA gente não escolhe a medicina: herda, como se herda o relógio do avô, a teimosia da mãe e a mania de chegar cedo a lugar nenhum. [...]\n\nHavia uma narrativa, e fui personagem dela com gosto: a do herói incansável. O médico que não dorme, não adoece, não chora – apenas atende. Competíamos, numa esgrima silenciosa de olheiras, para ver quem aguentava mais, e o troféu era a própria exaustão. Que ironia: passei anos provando dedicação justamente pelo caminho mais curto para o adoecimento. A culpa, essa companheira fiel, me visitava sempre que eu ousava descansar. Culpa de parar, culpa de não dar conta, culpa de querer menos. Fui formado, percebo agora, numa escola emocionalmente violenta que ensinava sutura, farmacologia e o pecado capital de cuidar de si mesmo. [...]\n\nA aposentadoria, esse fantasma que ronda os corredores, não me assusta por ser o fim. Assusta por ser o espelho – escancara tudo o que a medicina não me ensinou. Vira prisão, a aposentadoria, justamente para quem construiu a casa inteira sobre uma só viga: o trabalho. Tira a viga e desaba o sujeito. Mas sou mineiro, e mineiro tem essa virtude teimosa de achar saída onde parece só haver parede. [...]\n\nO novo indicador de sucesso, esse que minha geração custou a soletrar, é mais simples e mais difícil: chegar inteiro. Inteiro de cabeça, inteiro de corpo. Ter o que fazer quando o bipe calar. [...]\n\nMas chega uma idade em que a gente entende, à mineira, sem alarde: ela não pode continuar adoecendo, lá no fundo, justamente quem mais a amou. Então, quando aquele paciente reclamar que já não se fazem médicos como antigamente, vou lhe dar razão de coração. Não fazemos. Os de antigamente – e eu amei um deles, meu pai – morriam de pé, no plantão, com o telefone na mão. Os de agora estão aprendendo, com culpa, uma arte que nenhuma faculdade ensinou: a de, num sábado desses, ouvir o aparelho tocar e deixar tocar. Viver é preciso!\n\n(Estado de Minas, 16 jun. 2026. Texto adaptado.)\n\nReleia o trecho: “com a pontualidade de quem dispara metralhadora”. O termo destacado foi usado CORRETAMENTE no sentido de\n\n[O termo destacado é “pontualidade”.]",
+  "statementComplete": true
+ },
+ {
+  "number": 3,
+  "topicId": "por_norma_culta",
+  "subject": "Português",
+  "chapter": "Advérbio e Locuções Adverbiais: Circunstanciadores",
+  "title": "“Justamente” e a ironia",
+  "concept": "Um advérbio pode mostrar a atitude de quem escreve diante do que conta.",
+  "steps": [
+   "1º trecho: ele provou dedicação pelo caminho que levava à doença. O esperado era cuidar da saúde, pois ele é médico.",
+   "2º trecho: a medicina adoece quem mais a amou. O esperado era o contrário.",
+   "Nos dois casos, “justamente” aponta o ponto em que o resultado contraria o que se esperava. O efeito é de ironia.",
+   "A: não há indicação de tempo. B: não há causa nem quantidade. C: no 1º trecho ele não escolheu adoecer, e no 2º o foco não é restringir.",
+   "Alternativa D."
+  ],
+  "trap": "Ler “justamente” como “exatamente na hora”. Troque por “logo” ou “por ironia, foi”: o sentido é de contraste.",
+  "retrieval": [
+   "Que palavra do 1º trecho já anuncia a ironia?",
+   "Que expectativa é quebrada no 2º trecho?"
+  ],
+  "transfer": "Exercício autoral: escreva uma frase em que “justamente” mostre ironia e outra em que signifique “com justiça”.",
+  "criteria": [
+   "Ironia: “faltou justamente no dia da própria festa”.",
+   "Justiça: “foi justamente punido pelo crime”."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "Em ambos os casos, o advérbio expressa exclusivamente precisão temporal, indicando o momento exato em que ocorreu a ação verbal."
+   },
+   {
+    "id": "b",
+    "text": "No primeiro caso, o advérbio introduz uma relação de causa e consequência; no segundo, exerce função de intensificação quantitativa."
+   },
+   {
+    "id": "c",
+    "text": "No primeiro caso, o advérbio reforça a ideia de escolha deliberada do sujeito; no segundo, indica exclusividade, restringindo o referente do pronome relativo."
+   },
+   {
+    "id": "d",
+    "text": "Em ambos os casos, o advérbio produz um efeito de ironia, ao destacar uma contradição entre a expectativa social associada à medicina e seus efeitos concretos sobre quem a exerce."
+   }
+  ],
+  "pages": [
+   3,
+   4,
+   5
+  ],
+  "statement": "O plantão infinito (trechos)\nCarlos Starling\n\nHá poucos dias um paciente me mandou, num sábado, algumas dezenas de mensagens. Não exagero: dezenas, com a pontualidade de quem dispara metralhadora. Como tive a ousadia de não responder a todas antes do almoço de domingo – eu, criatura de hábitos antigos, ainda almoço aos domingos –, recebi a sentença: “Já não se fazem médicos como antigamente”. Ri sozinho, daquele riso mineiro que é meio tosse, meio confissão. Porque o homem tinha toda a razão. Não fazem mesmo. E, cá entre nós, ainda bem. [...]\n\nA gente não escolhe a medicina: herda, como se herda o relógio do avô, a teimosia da mãe e a mania de chegar cedo a lugar nenhum. [...]\n\nHavia uma narrativa, e fui personagem dela com gosto: a do herói incansável. O médico que não dorme, não adoece, não chora – apenas atende. Competíamos, numa esgrima silenciosa de olheiras, para ver quem aguentava mais, e o troféu era a própria exaustão. Que ironia: passei anos provando dedicação justamente pelo caminho mais curto para o adoecimento. A culpa, essa companheira fiel, me visitava sempre que eu ousava descansar. Culpa de parar, culpa de não dar conta, culpa de querer menos. Fui formado, percebo agora, numa escola emocionalmente violenta que ensinava sutura, farmacologia e o pecado capital de cuidar de si mesmo. [...]\n\nA aposentadoria, esse fantasma que ronda os corredores, não me assusta por ser o fim. Assusta por ser o espelho – escancara tudo o que a medicina não me ensinou. Vira prisão, a aposentadoria, justamente para quem construiu a casa inteira sobre uma só viga: o trabalho. Tira a viga e desaba o sujeito. Mas sou mineiro, e mineiro tem essa virtude teimosa de achar saída onde parece só haver parede. [...]\n\nO novo indicador de sucesso, esse que minha geração custou a soletrar, é mais simples e mais difícil: chegar inteiro. Inteiro de cabeça, inteiro de corpo. Ter o que fazer quando o bipe calar. [...]\n\nMas chega uma idade em que a gente entende, à mineira, sem alarde: ela não pode continuar adoecendo, lá no fundo, justamente quem mais a amou. Então, quando aquele paciente reclamar que já não se fazem médicos como antigamente, vou lhe dar razão de coração. Não fazemos. Os de antigamente – e eu amei um deles, meu pai – morriam de pé, no plantão, com o telefone na mão. Os de agora estão aprendendo, com culpa, uma arte que nenhuma faculdade ensinou: a de, num sábado desses, ouvir o aparelho tocar e deixar tocar. Viver é preciso!\n\n(Estado de Minas, 16 jun. 2026. Texto adaptado.)\n\nNos trechos a seguir, o advérbio \"justamente\" é empregado duas vezes em contextos distintos: \"Que ironia: passei anos provando dedicação justamente pelo caminho mais curto para o adoecimento.\" \"Mas chega uma idade em que a gente entende, à mineira, sem alarde: ela não pode continuar adoecendo, lá no fundo, justamente quem mais a amou.\"\n\nCom relação à repetição do advérbio \"justamente\", assinale a alternativa CORRETA.",
+  "statementComplete": true
+ },
+ {
+  "number": 4,
+  "topicId": "por_texto",
+  "subject": "Português",
+  "chapter": "Os Dois Níveis da Leitura",
+  "title": "O jeito mineiro na crônica",
+  "concept": "Em questão de associar trecho e ideia, a prova está nas palavras do próprio trecho.",
+  "steps": [
+   "A: “sem alarde” significa sem barulho, com reserva. Isso é discrição. Combina.",
+   "B: “dedicação” fala do excesso de trabalho, e não de religião.",
+   "C: o riso “meio tosse, meio confissão” é contido, para dentro. Não fala de receber bem alguém.",
+   "D: achar saída onde parece só haver parede é persistência, e não afeto.",
+   "Alternativa A."
+  ],
+  "trap": "Escolher pela fama do mineiro (religioso, acolhedor, carinhoso). A questão pede o que o trecho mostra.",
+  "retrieval": [
+   "Que expressão de A prova a discrição?",
+   "Que palavra descreveria melhor o trecho D?"
+  ],
+  "transfer": "Exercício autoral: que traço aparece em “Ele disse que ia pensar, e a gente soube que era não”?",
+  "criteria": [
+   "O traço é a recusa indireta, para não magoar.",
+   "A prova é a distância entre o que foi dito e o que foi entendido."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "“A gente entende, à mineira, sem alarde.” – DISCRIÇÃO."
+   },
+   {
+    "id": "b",
+    "text": "“Em Minas, a gente chama isso de dedicação.” – RELIGIOSIDADE."
+   },
+   {
+    "id": "c",
+    "text": "“Daquele riso mineiro que é meio tosse, meio confissão.” – ACOLHIMENTO."
+   },
+   {
+    "id": "d",
+    "text": "“Mineiro tem essa virtude teimosa de achar saída onde parece só haver parede.” – AFETIVIDADE."
+   }
+  ],
+  "pages": [
+   3,
+   4,
+   6
+  ],
+  "statement": "O plantão infinito (trechos)\nCarlos Starling\n\nHá poucos dias um paciente me mandou, num sábado, algumas dezenas de mensagens. Não exagero: dezenas, com a pontualidade de quem dispara metralhadora. Como tive a ousadia de não responder a todas antes do almoço de domingo – eu, criatura de hábitos antigos, ainda almoço aos domingos –, recebi a sentença: “Já não se fazem médicos como antigamente”. Ri sozinho, daquele riso mineiro que é meio tosse, meio confissão. Porque o homem tinha toda a razão. Não fazem mesmo. E, cá entre nós, ainda bem. [...]\n\nA gente não escolhe a medicina: herda, como se herda o relógio do avô, a teimosia da mãe e a mania de chegar cedo a lugar nenhum. [...]\n\nHavia uma narrativa, e fui personagem dela com gosto: a do herói incansável. O médico que não dorme, não adoece, não chora – apenas atende. Competíamos, numa esgrima silenciosa de olheiras, para ver quem aguentava mais, e o troféu era a própria exaustão. Que ironia: passei anos provando dedicação justamente pelo caminho mais curto para o adoecimento. A culpa, essa companheira fiel, me visitava sempre que eu ousava descansar. Culpa de parar, culpa de não dar conta, culpa de querer menos. Fui formado, percebo agora, numa escola emocionalmente violenta que ensinava sutura, farmacologia e o pecado capital de cuidar de si mesmo. [...]\n\nA aposentadoria, esse fantasma que ronda os corredores, não me assusta por ser o fim. Assusta por ser o espelho – escancara tudo o que a medicina não me ensinou. Vira prisão, a aposentadoria, justamente para quem construiu a casa inteira sobre uma só viga: o trabalho. Tira a viga e desaba o sujeito. Mas sou mineiro, e mineiro tem essa virtude teimosa de achar saída onde parece só haver parede. [...]\n\nO novo indicador de sucesso, esse que minha geração custou a soletrar, é mais simples e mais difícil: chegar inteiro. Inteiro de cabeça, inteiro de corpo. Ter o que fazer quando o bipe calar. [...]\n\nMas chega uma idade em que a gente entende, à mineira, sem alarde: ela não pode continuar adoecendo, lá no fundo, justamente quem mais a amou. Então, quando aquele paciente reclamar que já não se fazem médicos como antigamente, vou lhe dar razão de coração. Não fazemos. Os de antigamente – e eu amei um deles, meu pai – morriam de pé, no plantão, com o telefone na mão. Os de agora estão aprendendo, com culpa, uma arte que nenhuma faculdade ensinou: a de, num sábado desses, ouvir o aparelho tocar e deixar tocar. Viver é preciso!\n\n(Estado de Minas, 16 jun. 2026. Texto adaptado.)\n\nConsidera-se a mineiridade como um conjunto de valores, hábitos, crenças e expressões que formam a identidade cultural e o modo de vida do povo mineiro.\n\nAssinale a alternativa em que há uma CORRETA explicação para os exemplos de “mineiridade” presentes na crônica.",
+  "statementComplete": true
+ },
+ {
+  "number": 5,
+  "topicId": "por_norma_culta",
+  "subject": "Português",
+  "chapter": "Pontuação II: Vírgula entre Orações e Outros Sinais de Pontuação",
+  "title": "O que cada travessão faz",
+  "concept": "Dois travessões isolam um comentário no meio da frase. Um travessão só costuma abrir uma explicação.",
+  "steps": [
+   "Fragmento I: tire o que está entre os travessões. Sobra “Os de antigamente morriam de pé”. A frase continua inteira, e o trecho é um comentário intercalado.",
+   "Fragmento II: depois de “espelho” vem um travessão só. Ele abre a explicação de por que a aposentadoria é um espelho.",
+   "D descreve os dois usos.",
+   "A: “e eu amei um deles” tem verbo próprio e é comentário, e não aposto; no II a ideia é explicar, e não concluir. B: nada é corrigido. C: trocar por vírgulas apagaria a pausa e o destaque.",
+   "Alternativa D."
+  ],
+  "trap": "Chamar de aposto tudo o que vem entre travessões. Aposto é um nome que explica outro. Aqui há uma oração inteira, com sujeito e verbo.",
+  "retrieval": [
+   "O que sobra do fragmento I sem o trecho intercalado?",
+   "Que outro sinal poderia substituir o travessão do fragmento II?"
+  ],
+  "transfer": "Exercício autoral: pontue com travessões: “A médica e ela nunca se atrasava chegou às sete”.",
+  "criteria": [
+   "“A médica – e ela nunca se atrasava – chegou às sete.”",
+   "Teste: “A médica chegou às sete” continua completa."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "No fragmento I, o travessão isola um aposto explicativo; no fragmento II, introduz uma oração coordenada assindética de valor conclusivo."
+   },
+   {
+    "id": "b",
+    "text": "Em ambos os fragmentos, o travessão tem função de retificação, corrigindo uma informação anteriormente apresentada pelo narrador."
+   },
+   {
+    "id": "c",
+    "text": "Em ambos os casos, o travessão exerce função estritamente sintática, podendo ser substituído por vírgulas sem alteração significativa dos efeitos de sentido."
+   },
+   {
+    "id": "d",
+    "text": "No fragmento I, o travessão delimita uma informação intercalada que poderia ser suprimida sem prejuízo da estrutura sintática principal; no fragmento II, introduz um desdobramento explicativo que integra a progressão argumentativa do período."
+   }
+  ],
+  "pages": [
+   3,
+   4,
+   6
+  ],
+  "statement": "O plantão infinito (trechos)\nCarlos Starling\n\nHá poucos dias um paciente me mandou, num sábado, algumas dezenas de mensagens. Não exagero: dezenas, com a pontualidade de quem dispara metralhadora. Como tive a ousadia de não responder a todas antes do almoço de domingo – eu, criatura de hábitos antigos, ainda almoço aos domingos –, recebi a sentença: “Já não se fazem médicos como antigamente”. Ri sozinho, daquele riso mineiro que é meio tosse, meio confissão. Porque o homem tinha toda a razão. Não fazem mesmo. E, cá entre nós, ainda bem. [...]\n\nA gente não escolhe a medicina: herda, como se herda o relógio do avô, a teimosia da mãe e a mania de chegar cedo a lugar nenhum. [...]\n\nHavia uma narrativa, e fui personagem dela com gosto: a do herói incansável. O médico que não dorme, não adoece, não chora – apenas atende. Competíamos, numa esgrima silenciosa de olheiras, para ver quem aguentava mais, e o troféu era a própria exaustão. Que ironia: passei anos provando dedicação justamente pelo caminho mais curto para o adoecimento. A culpa, essa companheira fiel, me visitava sempre que eu ousava descansar. Culpa de parar, culpa de não dar conta, culpa de querer menos. Fui formado, percebo agora, numa escola emocionalmente violenta que ensinava sutura, farmacologia e o pecado capital de cuidar de si mesmo. [...]\n\nA aposentadoria, esse fantasma que ronda os corredores, não me assusta por ser o fim. Assusta por ser o espelho – escancara tudo o que a medicina não me ensinou. Vira prisão, a aposentadoria, justamente para quem construiu a casa inteira sobre uma só viga: o trabalho. Tira a viga e desaba o sujeito. Mas sou mineiro, e mineiro tem essa virtude teimosa de achar saída onde parece só haver parede. [...]\n\nO novo indicador de sucesso, esse que minha geração custou a soletrar, é mais simples e mais difícil: chegar inteiro. Inteiro de cabeça, inteiro de corpo. Ter o que fazer quando o bipe calar. [...]\n\nMas chega uma idade em que a gente entende, à mineira, sem alarde: ela não pode continuar adoecendo, lá no fundo, justamente quem mais a amou. Então, quando aquele paciente reclamar que já não se fazem médicos como antigamente, vou lhe dar razão de coração. Não fazemos. Os de antigamente – e eu amei um deles, meu pai – morriam de pé, no plantão, com o telefone na mão. Os de agora estão aprendendo, com culpa, uma arte que nenhuma faculdade ensinou: a de, num sábado desses, ouvir o aparelho tocar e deixar tocar. Viver é preciso!\n\n(Estado de Minas, 16 jun. 2026. Texto adaptado.)\n\nLeia os fragmentos a seguir, extraídos da crônica \"O plantão infinito\".\nI. \"Os de antigamente – e eu amei um deles, meu pai – morriam de pé, no plantão, com o telefone na mão.\"\nII. \"A aposentadoria, esse fantasma que ronda os corredores, não me assusta por ser o fim. Assusta por ser o espelho – escancara tudo o que a medicina não me ensinou.\"\n\nCom relação ao emprego dos travessões nos fragmentos I e II, assinale a alternativa CORRETA.",
+  "statementComplete": true
+ },
+ {
+  "number": 6,
+  "topicId": "por_texto",
+  "subject": "Português",
+  "chapter": "Intertextualidade e Interdiscursividade",
+  "title": "O grito, agora no trabalho",
+  "concept": "Uma obra nova pode retomar outra conhecida e dar a ela um assunto atual.",
+  "steps": [
+   "A figura é a de “O grito”: mãos no rosto, boca aberta, céu ondulado.",
+   "O que mudou: ela veste roupa de trabalho e está cercada de balões como “metas abusivas” e “assédio moral”.",
+   "A expressão de desespero do quadro passa a mostrar o trabalhador esgotado. É atualizar.",
+   "A: a imagem é o centro, e os balões dependem dela. C: o quadro não está ali para ser elogiado. D: a charge denuncia a dor, e não a alivia.",
+   "Alternativa B."
+  ],
+  "trap": "Marcar C por reconhecer o quadro famoso. Retomar uma obra não é o mesmo que homenageá-la: olhe o assunto novo que entrou.",
+  "retrieval": [
+   "Que elementos da charge vêm do quadro?",
+   "Que elementos são de hoje?"
+  ],
+  "transfer": "Exercício autoral: imagine a Mona Lisa com um celular na mão. Que crítica essa imagem poderia fazer?",
+  "criteria": [
+   "A obra conhecida dá o reconhecimento imediato.",
+   "O objeto novo traz o tema: a selfie, a atenção presa à tela."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "realçar a importância da palavra em detrimento da imagem."
+   },
+   {
+    "id": "b",
+    "text": "atualizar a expressão de desespero de um indivíduo estressado."
+   },
+   {
+    "id": "c",
+    "text": "reverenciar uma pintura antiga como forma de exaltar o passado."
+   },
+   {
+    "id": "d",
+    "text": "ressignificar o poder da arte como forma de atenuar dores humanas."
+   }
+  ],
+  "pages": [
+   7
+  ],
+  "statement": "[Charge de Cláudio de Oliveira e Max Francioli, publicada em 2020. A figura central imita “O grito”, de Edvard Munch: rosto assustado, mãos nas bochechas, boca aberta, fundo ondulado. Ela veste paletó e está cercada de balões: “metas abusivas”, “assédio moral”, “demissão”, “excesso de tarefas”, “ritmo de trabalho” e “assalto e violência”.]\n\nInspirada na obra “O grito” (1893), de Edvard Munch, é CORRETO afirmar que a charge acima tem como objetivo",
+  "statementComplete": true
+ },
+ {
+  "number": 7,
+  "topicId": "por_lit_contemporanea",
+  "subject": "Português",
+  "chapter": "Guimarães Rosa",
+  "title": "“Usozinho”: uma palavra inventada",
+  "concept": "Neologismo é palavra nova, feita com peças que a língua já tem.",
+  "steps": [
+   "O enunciado pede palavra criada mexendo na forma. Veja se a palavra grifada existe no uso comum.",
+   "Frutinhas e mandioquinha são diminutivos de todo dia. Não há invenção.",
+   "“Ôssinho” é o diminutivo de osso com um acento que imita a fala.",
+   "“Usozinho” põe diminutivo em “uso”, que não costuma recebê-lo. A palavra nova sugere a rotina miúda e quieta de cada um.",
+   "Alternativa C."
+  ],
+  "trap": "Achar que todo diminutivo em Guimarães Rosa é neologismo. Pergunte se a palavra já circula na fala comum.",
+  "retrieval": [
+   "De que palavra vem “usozinho”?",
+   "Que sentido o diminutivo acrescenta à cena?"
+  ],
+  "transfer": "Exercício autoral: em Campo Geral também aparece “alegriazinha”. Que efeito ela tem no olhar de Miguilim?",
+  "criteria": [
+   "Mostra uma alegria pequena e delicada.",
+   "Aproxima a narração do modo de sentir de uma criança."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "“Mas o mais lindo era o das frutinhas vermelhas escondidas por entre as folhas — cheiro pingado, respingado, risonho, cheiro de alegriazinha.”"
+   },
+   {
+    "id": "b",
+    "text": "“A Chica vinha passando, com a boneca — nem era boneca, era uma mandioquinha enrolada nos trapos, dizia que era filhinha dela, punha até nome, abraçava, beijava, dava de mamar.”"
+   },
+   {
+    "id": "c",
+    "text": "“Queria que tudo fosse igual ao igual, sem esparrame nenhum, nunca, sem espanto novo de assunto, mas o pessoal da família cada um lidando em suas miúdas obrigações, no usozinho.”"
+   },
+   {
+    "id": "d",
+    "text": "“[...] Era o pai batendo em suas costas, a mãe dando água para beber, e ele se abraçava com eles todos, chorando livre, do ôssinho na goela estava todo salvo. — ‘Que fé!’ — Vovó Izidra colava nele o peixe daqueles olhos bravos dela, que a gente não gostava de encarar – ‘Que fé que este menino tem!...’”"
+   }
+  ],
+  "pages": [
+   7
+  ],
+  "statement": "Os neologismos de Guimarães Rosa são criações que renovam a língua mediante, por exemplo, aglutinações, arcaísmos e sonoridades. O escritor brinca com a morfologia para expressar a realidade e a magia do sertão.\n\nAssinale a alternativa CORRETA em que o vocábulo grifado exemplifica esse emprego.\n\n[Estão grifados: A) frutinhas; B) mandioquinha; C) usozinho; D) ôssinho.]",
+  "statementComplete": true
+ },
+ {
+  "number": 8,
+  "topicId": "por_lit_contemporanea",
+  "subject": "Português",
+  "chapter": "Guimarães Rosa",
+  "title": "Prazer e realidade em Campo Geral",
+  "concept": "Para usar um conceito em um personagem, procure as ações dele na história.",
+  "steps": [
+   "Princípio do prazer: desejo, imaginação, vontade de viver. Princípio da realidade: regra, trabalho, controle.",
+   "Miguilim inventa histórias, sente muito e quer brincar. Fica do lado do prazer.",
+   "Nhô Berno, o pai, cobra serviço, castiga e impõe a ordem da casa. Fica do lado da realidade.",
+   "A: Dito é ajuizado, mas não controla Nhanina. C: Seo Aristeu é alegre e traz vida, o contrário de controle. D: Mãitina vive fora das normas da casa.",
+   "Alternativa B."
+  ],
+  "trap": "Inverter a ordem. A palavra “respectivamente” pede primeiro o prazer e depois a realidade.",
+  "retrieval": [
+   "Que cena mostra Nhô Berno como força da realidade?",
+   "Por que Seo Aristeu não representa a realidade?"
+  ],
+  "transfer": "Exercício autoral: em que ponto da novela o pai deixa de ser só regra e mostra sofrimento?",
+  "criteria": [
+   "Depois da morte do Dito, e no fim trágico do próprio pai.",
+   "Isso mostra que o personagem não se reduz ao conceito."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "Nhanina x Dito."
+   },
+   {
+    "id": "b",
+    "text": "Miguilim x Nhô Berno."
+   },
+   {
+    "id": "c",
+    "text": "Tio Terêz x Seo Aristeu."
+   },
+   {
+    "id": "d",
+    "text": "Seo Deográcias x Mãitina."
+   }
+  ],
+  "pages": [
+   8
+  ],
+  "statement": "Para responder a questão, leia o trecho abaixo.\n\n“Freud mostrou que o ser humano vive sob dois princípios básicos: o princípio do prazer e o princípio da realidade. Regidos pelo princípio do prazer, estariam os desejos do homem, seus instintos, sua sexualidade, sua ânsia de vida plena, e sob o domínio do princípio da realidade estariam justamente as formas de controle de tais instintos através das instituições sociais da civilização, do trabalho.” WALTY, Ivete Lara Camargos. O que é ficção. 4ª edição. São Paulo: Brasiliense, 1999. p. 34.\n\nTendo em vista os princípios do prazer e da realidade, na narrativa de Guimarães, as personagens que se identificam com essa oposição, respectivamente, são",
+  "statementComplete": true
+ },
+ {
+  "number": 9,
+  "topicId": "por_lit_contemporanea",
+  "subject": "Português",
+  "chapter": "Guimarães Rosa",
+  "title": "A lágrima disfarçada do doutor",
+  "concept": "Às vezes o personagem dá uma desculpa, e a cena mostra o motivo verdadeiro.",
+  "steps": [
+   "A questão quer duas coisas: uma lágrima disfarçada e que ela não venha de sofrimento.",
+   "Em D, o doutor diz que os olhos se enchem d’água porque tirou os óculos fortes.",
+   "A cena conta outra coisa: o menino acaba de enxergar a beleza do Mutum pela primeira vez, e o doutor se comove. A desculpa esconde a emoção.",
+   "A é só a pergunta sobre a vista. Em B as lágrimas vêm da fumaça, sem disfarce. C fala do olhar bravo da avó.",
+   "Alternativa D."
+  ],
+  "trap": "Marcar B porque ali aparece a palavra “lágrimas”. Nela o motivo é dito às claras: a fumaça. Falta o disfarce.",
+  "retrieval": [
+   "Que desculpa o doutor dá?",
+   "O que Miguilim acaba de ver nessa cena?"
+  ],
+  "transfer": "Exercício autoral: por que os óculos são importantes no fim de Campo Geral?",
+  "criteria": [
+   "Miguilim é míope e só então vê o lugar onde vive.",
+   "Ver melhor coincide com partir e crescer."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "“— Por que você aperta os olhos assim? Você não é limpo de vista?”"
+   },
+   {
+    "id": "b",
+    "text": "“A fumaça estipava nos olhos de Miguilim, ele tossia e apertava lágrimas de rir azedo.”"
+   },
+   {
+    "id": "c",
+    "text": "“Vovó Izidra colava nele o peixe daqueles olhos bravos dela, que a gente não gostava de encarar.”"
+   },
+   {
+    "id": "d",
+    "text": "“O doutor limpou a goela, disse: — ‘Não sei, quando eu tiro esses óculos, tão fortes, até meus olhos se enchem d’água...’”"
+   }
+  ],
+  "pages": [
+   8
+  ],
+  "statement": "[A prova traz o poema “Aparelho lacrimal”, de Adriane Garcia (Atlas de anatomia, 2026). Em poucos versos, ele apresenta as lágrimas como um escoadouro de represas e diz que a tristeza já era previsível no projeto do corpo.]\n\nA tristeza, expressa em lágrimas, pontua várias passagens da novela Campo Geral. Entretanto, há um trecho em que a lágrima é mascarada por uma dissimulação, e não é índice de sofrimento. Assinale a alternativa que apresenta uma passagem da novela de Guimarães Rosa e que contém uma explicação CORRETA acerca de seu conteúdo.",
+  "statementComplete": true
+ },
+ {
+  "number": 10,
+  "topicId": "por_lit_contemporanea",
+  "subject": "Português",
+  "chapter": "Guimarães Rosa",
+  "title": "A doença do Dito",
+  "concept": "Uma frase da obra só se entende com o que acontece antes e depois dela.",
+  "steps": [
+   "A fatalidade é a morte do Dito. Ele corta o pé em um caco, a ferida infecciona e ele tem tétano.",
+   "O tétano contrai os músculos, e o rosto fica duro, repuxado. É “a cara da doença na carinha dele”.",
+   "A traz Miguilim passando mal. B mostra só um resfriado, sem gravidade.",
+   "D é Seo Deográcias falando da magreza de Miguilim, que teme estar doente do pulmão.",
+   "Alternativa C."
+  ],
+  "trap": "Marcar D porque soa grave. Quem está sendo examinado ali é Miguilim, e ele não morre.",
+  "retrieval": [
+   "Como o Dito se machuca?",
+   "Que sintoma do tétano muda o rosto do doente?"
+  ],
+  "transfer": "Exercício autoral: por que a vacina antitetânica é reforçada mesmo em adultos?",
+  "criteria": [
+   "A bactéria vive no solo e produz toxina que afeta os nervos.",
+   "A quantidade de anticorpos cai com os anos."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "“– Mãe! Acode ligeiro, o Miguilim está dando excesso!”"
+   },
+   {
+    "id": "b",
+    "text": "“Dito escorria no nariz, com um defluxo, ele repensava, muito sério.”"
+   },
+   {
+    "id": "c",
+    "text": "“Miguilim chamava Vovó Izidra. Não era nada. Era só a cara da doença na carinha dele.”"
+   },
+   {
+    "id": "d",
+    "text": "“– Está se vendo, o estado deste menino não é p’ra nada-não-senhor, a gente pode se guiar quantas costelinhas Deus deu a ele…”"
+   }
+  ],
+  "pages": [
+   9
+  ],
+  "statement": "Assinale a alternativa que apresenta CORRETAMENTE uma passagem referente à moléstia responsável pela fatalidade que se abaterá sobre a família Cassim.",
+  "statementComplete": true
+ },
+ {
+  "number": 11,
+  "topicId": "por_lit_contemporanea",
+  "subject": "Português",
+  "chapter": "Guimarães Rosa",
+  "title": "A árvore que pegava asas",
+  "concept": "Metáfora atribui a uma coisa algo que é de outra. Superstição liga dois fatos sem causa real.",
+  "steps": [
+   "B: árvore não tem asas. “Pegava asas” diz que ela crescia depressa, e é metáfora.",
+   "Na novela, acreditava-se que, se a árvore passasse da altura do telhado, alguém da casa morreria. É a superstição.",
+   "A: “Cena, Corinta!” é repreensão, como “que cena!”, e não lembra uma peça de teatro.",
+   "C: brinca com couve, repolho e alface, palavras comuns. D: o “sussú de consolo” é alívio, e não doença.",
+   "Alternativa B."
+  ],
+  "trap": "Julgar só a primeira parte de cada item. A explicação depois do hífen também precisa estar certa.",
+  "retrieval": [
+   "Que crença cerca a árvore perto da casa?",
+   "O que “pegava asas” quer dizer?"
+  ],
+  "transfer": "Exercício autoral: crie uma metáfora para uma criança que cresceu rápido e diga qual é a semelhança.",
+  "criteria": [
+   "“O menino espichou como bambu.” (com “como”, é comparação)",
+   "“O menino é um bambu.” (sem “como”, é metáfora)"
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "“— Cena, Corinta!…” - Fala de Nhanina à sua filha, evocando uma peça teatral."
+   },
+   {
+    "id": "b",
+    "text": "“Não cortavam, e a arvorezinha pegava asas.” - Presença da metáfora, relacionada a uma superstição."
+   },
+   {
+    "id": "c",
+    "text": "“—Tempo bom é este, Miguilim: a gente planta couve e colhe repolho; então come alface.” - Presença de neologismos."
+   },
+   {
+    "id": "d",
+    "text": "“Miguilim pegava um sussú de consolo, fechou os olhos para não facear com os dela.” - Presença de uma enfermidade típica do sertão."
+   }
+  ],
+  "pages": [
+   9
+  ],
+  "statement": "Assinale a alternativa que apresenta uma passagem da novela de Guimarães Rosa e que contém uma explicação CORRETA acerca de seu conteúdo.",
+  "statementComplete": true
+ },
+ {
+  "number": 12,
+  "topicId": "por_lit_contemporanea",
+  "subject": "Português",
+  "chapter": "Guimarães Rosa",
+  "title": "Escandescência, um nome popular",
+  "concept": "Variação regional aparece quando a mesma coisa tem outro nome em outro lugar ou grupo.",
+  "steps": [
+   "Procure um nome de doença que o povo do sertão usa no lugar do nome médico.",
+   "C: “escandescência” é nome popular para hemorroida. A frase confirma: o pai não consegue montar a cavalo.",
+   "A: “héctico” é termo antigo da medicina para quem definhava de tuberculose.",
+   "B: “calundú” é mau humor, e não doença. D: “momo” é dengo, manha.",
+   "Alternativa C."
+  ],
+  "trap": "Escolher qualquer palavra estranha. Primeiro veja se ela nomeia doença, depois se é nome popular.",
+  "retrieval": [
+   "Que pista da frase C ajuda a entender a palavra?",
+   "Por que “calundú” não serve?"
+  ],
+  "transfer": "Exercício autoral: um paciente diz que está com “espinhela caída”. Por que o médico precisa conhecer esse nome?",
+  "criteria": [
+   "O nome popular traz a queixa real, como dor no peito ou nas costas.",
+   "Entender a fala do paciente ajuda a fazer a pergunta certa."
+  ],
+  "difficulty": "hard",
+  "options": [
+   {
+    "id": "a",
+    "text": "“Já estava héctico. Então, ia morrer, mesmo, o remédio de seo Deográcias não adiantava.”"
+   },
+   {
+    "id": "b",
+    "text": "“[...] E pelo modo contrário de sua mãe — agravada de calundú e espalhando suspiros, lastimosa.”"
+   },
+   {
+    "id": "c",
+    "text": "“— Mais, mesmo, também, Pai não consegue de muito montar, ele não aguenta campeio. Pai padece de escandescência.”"
+   },
+   {
+    "id": "d",
+    "text": "“‘— Meu filhinho, Miguilim…’ — a mãe desnorteava, puxando-o para si. — ‘De remédio é que ele carece, momo não cura ninguém!’ — o pai desdenhava grosso.”"
+   }
+  ],
+  "pages": [
+   9
+  ],
+  "statement": "João Guimarães Rosa, além de escritor e diplomata, foi médico. Em seus textos, o autor costuma referir-se às doenças recorrendo a nomes regionais, populares.\n\nAssinale a alternativa CORRETA que apresenta uma passagem de Campo Geral em que isso ocorre.",
+  "statementComplete": true
+ },
+ {
+  "number": 13,
+  "topicId": "ing_01",
+  "subject": "Inglês",
+  "chapter": "Text Comprehension: The Human Brain",
+  "title": "Um caso só não prova um tratamento",
+  "concept": "Relato de caso descreve um paciente. Ele levanta uma hipótese, mas não a confirma.",
+  "steps": [
+   "O texto diz que o caso “does not constitute evidence of an Alzheimer’s treatment”.",
+   "Também o chama de “uncontrolled, anecdotal observation”, e pede estudos controlados.",
+   "D junta as duas partes: melhora em uma paciente e necessidade de pesquisa.",
+   "A diz “validated treatment”, e o texto nega. B diz que os riscos são insignificantes, e o texto lista quedas e problemas do coração. C generaliza para todos os pacientes.",
+   "Alternativa D."
+  ],
+  "trap": "Empolgar-se com a melhora contada no começo. A conclusão do texto está na cautela dos cientistas.",
+  "retrieval": [
+   "O que significa “anecdotal” em um texto científico?",
+   "Que riscos o texto cita para idosos?"
+  ],
+  "transfer": "Exercício autoral: “My grandfather smoked and lived to 95.” Why is this not evidence?",
+  "criteria": [
+   "It is a single case, with no comparison group.",
+   "Other people who smoked died earlier."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "The patient's recovery demonstrates that psilocybin is an effective and validated treatment for Alzheimer's disease."
+   },
+   {
+    "id": "b",
+    "text": "The clinical improvement following psilocybin supports the view that the potential risks for older adults are clinically insignificant."
+   },
+   {
+    "id": "c",
+    "text": "The comparison with Oliver Sacks's L-dopa trials confirms that psilocybin produces the same neurological effects in all dementia patients."
+   },
+   {
+    "id": "d",
+    "text": "The report describes temporary clinical improvements in one patient, but the findings remain anecdotal and require controlled clinical studies."
+   }
+  ],
+  "pages": [
+   10
+  ],
+  "statement": "Psilocybin unlocks lost memories in an Alzheimer’s patient An extraordinary clinical case report describing an octogenarian with advanced Alzheimer’s disease has prompted neuroscientists to reconsider the limits of latent cognitive function in the aging brain. The report focuses on a Japanese American woman in her 80s who had lived with severe, progressively worsening dementia for a decade and typically communicated only in single words. After the supervised ingestion of 5 grams of psilocybin-containing mushrooms, she passed through a period of heavy sweating and a sleep-like state before entering an unexpected, prolonged phase of spontaneous speech and coherent memory recall. In the following weeks, she showed heightened alertness, recognized family members, walked with greater independence, and regained urinary continence. Although this event invites comparisons to the rapid neuro-awakenings documented in Oliver Sacks’s 1973 L-dopa trials, researchers emphasize that a single case does not constitute evidence of an Alzheimer’s treatment. Instead, it serves as a compelling prompt for rigorous, controlled clinical investigation. Senior biologists underscore that this remains an uncontrolled, anecdotal observation rather than a validated clinical trial. Psychedelic experiences can be profoundly disorienting for dementia patients, and older adults face significant risks including falls, cardiovascular strain, and hazardous drug interactions.\n\n(Neuroscience News, 14 jun. 2026. Adapted text.)\n\nBased on the text, identify the statement that best summarizes the evidence and supports the research team's decision.",
+  "statementComplete": true
+ },
+ {
+  "number": 14,
+  "topicId": "ing_01",
+  "subject": "Inglês",
+  "chapter": "Text Comprehension: Taxonomy and Terminology",
+  "title": "A função de “although”",
+  "concept": "“Although” significa “embora”. Ele une duas ideias em contraste.",
+  "steps": [
+   "1ª ideia: o caso convida à comparação com os despertares de Oliver Sacks.",
+   "2ª ideia: os pesquisadores dizem que um caso só não é prova.",
+   "A palavra admite a semelhança e prepara a ressalva. É contraste.",
+   "A: sem ela, a lógica mudaria. B: não há ordem no tempo. D: a comparação não é o motivo da recusa; o motivo é ser um caso único.",
+   "Alternativa C."
+  ],
+  "trap": "Ler “although” como “because”. D troca contraste por causa.",
+  "retrieval": [
+   "Como você traduziria “although” aqui?",
+   "Que outra palavra inglesa teria a mesma função?"
+  ],
+  "transfer": "Exercício autoral: join with “although”: “The drug is cheap. It has serious side effects.”",
+  "criteria": [
+   "“Although the drug is cheap, it has serious side effects.”",
+   "A ideia principal é a que vem depois da vírgula."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "It adds a secondary detail without affecting the logical structure of the argument."
+   },
+   {
+    "id": "b",
+    "text": "It establishes that the comparisons occurred before the researchers’ interpretation."
+   },
+   {
+    "id": "c",
+    "text": "It introduces a contrast between an apparent similarity and the scientific caution that follows."
+   },
+   {
+    "id": "d",
+    "text": "It signals that the comparisons to L-dopa trials are the reason researchers reject the case as evidence."
+   }
+  ],
+  "pages": [
+   10,
+   11
+  ],
+  "statement": "Psilocybin unlocks lost memories in an Alzheimer’s patient An extraordinary clinical case report describing an octogenarian with advanced Alzheimer’s disease has prompted neuroscientists to reconsider the limits of latent cognitive function in the aging brain. The report focuses on a Japanese American woman in her 80s who had lived with severe, progressively worsening dementia for a decade and typically communicated only in single words. After the supervised ingestion of 5 grams of psilocybin-containing mushrooms, she passed through a period of heavy sweating and a sleep-like state before entering an unexpected, prolonged phase of spontaneous speech and coherent memory recall. In the following weeks, she showed heightened alertness, recognized family members, walked with greater independence, and regained urinary continence. Although this event invites comparisons to the rapid neuro-awakenings documented in Oliver Sacks’s 1973 L-dopa trials, researchers emphasize that a single case does not constitute evidence of an Alzheimer’s treatment. Instead, it serves as a compelling prompt for rigorous, controlled clinical investigation. Senior biologists underscore that this remains an uncontrolled, anecdotal observation rather than a validated clinical trial. Psychedelic experiences can be profoundly disorienting for dementia patients, and older adults face significant risks including falls, cardiovascular strain, and hazardous drug interactions.\n\n(Neuroscience News, 14 jun. 2026. Adapted text.)\n\nAnalyze the function of the connector “Although” in the sentence beginning “Although this event invites comparisons…” and choose the option that explains its role in the passage.",
+  "statementComplete": true
+ },
+ {
+  "number": 15,
+  "topicId": "ing_01",
+  "subject": "Inglês",
+  "chapter": "Text Comprehension: Taxonomy and Terminology",
+  "title": "Para que o texto foi escrito",
+  "concept": "O propósito é o que o autor quer que o leitor faça ou entenda ao terminar.",
+  "steps": [
+   "O texto conta um caso raro e termina pedindo pesquisa rigorosa.",
+   "B reúne as duas partes: “report an unusual clinical case” e “need for further scientific investigation”.",
+   "A: há uma história marcante, mas a ênfase é científica. C: o texto recusa a palavra cura.",
+   "D: os riscos aparecem, mas o texto não quer impedir a pesquisa, e sim que ela seja controlada.",
+   "Alternativa B."
+  ],
+  "trap": "Escolher uma alternativa que só vale para um parágrafo. O propósito precisa cobrir o texto inteiro.",
+  "retrieval": [
+   "Que frase do texto pede novos estudos?",
+   "Por que D é parcial?"
+  ],
+  "transfer": "Exercício autoral: a text lists symptoms and ends with “see a doctor if they persist”. What is its purpose?",
+  "criteria": [
+   "To guide readers about when to seek help.",
+   "O pedido final mostra a intenção."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "to share a striking recovery story mainly for public interest and emotional engagement."
+   },
+   {
+    "id": "b",
+    "text": "to report an unusual clinical case and highlight the need for further scientific investigation."
+   },
+   {
+    "id": "c",
+    "text": "to present psilocybin as a reliable cure for Alzheimer’s disease and encourage its medical use."
+   },
+   {
+    "id": "d",
+    "text": "to emphasize the risks of psychedelic substances in elderly patients and discourage experimentation."
+   }
+  ],
+  "pages": [
+   10,
+   11
+  ],
+  "statement": "Psilocybin unlocks lost memories in an Alzheimer’s patient An extraordinary clinical case report describing an octogenarian with advanced Alzheimer’s disease has prompted neuroscientists to reconsider the limits of latent cognitive function in the aging brain. The report focuses on a Japanese American woman in her 80s who had lived with severe, progressively worsening dementia for a decade and typically communicated only in single words. After the supervised ingestion of 5 grams of psilocybin-containing mushrooms, she passed through a period of heavy sweating and a sleep-like state before entering an unexpected, prolonged phase of spontaneous speech and coherent memory recall. In the following weeks, she showed heightened alertness, recognized family members, walked with greater independence, and regained urinary continence. Although this event invites comparisons to the rapid neuro-awakenings documented in Oliver Sacks’s 1973 L-dopa trials, researchers emphasize that a single case does not constitute evidence of an Alzheimer’s treatment. Instead, it serves as a compelling prompt for rigorous, controlled clinical investigation. Senior biologists underscore that this remains an uncontrolled, anecdotal observation rather than a validated clinical trial. Psychedelic experiences can be profoundly disorienting for dementia patients, and older adults face significant risks including falls, cardiovascular strain, and hazardous drug interactions.\n\n(Neuroscience News, 14 jun. 2026. Adapted text.)\n\nThe communicative purpose of the article is",
+  "statementComplete": true
+ },
+ {
+  "number": 16,
+  "topicId": "ing_01",
+  "subject": "Inglês",
+  "chapter": "Text Comprehension: Viruses",
+  "title": "Quem são “they”",
+  "concept": "O pronome retoma um nome já citado. Teste o nome no lugar do pronome.",
+  "steps": [
+   "“They were able to target...”: quem consegue mirar algo é quem faz a pesquisa.",
+   "A frase anterior diz “scientists used AI to analyze...”. O sujeito são os cientistas.",
+   "Troque: “the scientists were able to target the common features”. Faz sentido.",
+   "Os vírus são o alvo. O antígeno é a ferramenta e está no singular. As mutações aparecem depois do pronome.",
+   "Alternativa C."
+  ],
+  "trap": "Ligar “they” ao plural mais próximo, “viruses”. Vírus não miram características de vírus.",
+  "retrieval": [
+   "Qual é o verbo ligado a “they”?",
+   "Por que “antigens” não serve?"
+  ],
+  "transfer": "Exercício autoral: “The nurses called the patients because they were late for their shift.” Who was late?",
+  "criteria": [
+   "The nurses: “shift” é turno de trabalho.",
+   "O sentido decide, e não a distância."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "the viruses."
+   },
+   {
+    "id": "b",
+    "text": "the antigens."
+   },
+   {
+    "id": "c",
+    "text": "the scientists."
+   },
+   {
+    "id": "d",
+    "text": "the mutations."
+   }
+  ],
+  "pages": [
+   11,
+   12
+  ],
+  "statement": "World-first vaccine designed by AI tested on humans: will it live up to the hype?\n\nThe world’s first human vaccine designed by artificial intelligence (AI) and developed by scientists at the University of Cambridge has passed its initial testing successfully and is currently undergoing further testing. What makes this vaccine different from traditional vaccines is that, instead of being developed in response to current strains, it uses a predictive design; and to achieve that, scientists used AI to analyze multiple coronaviruses to create a “super antigen“. With this super antigen, they were able to target the common features of viruses in the coronavirus family and, in a sense, future-proof the vaccine against current and future coronavirus mutations. The vaccine also has a needle-free design, using a specialized jet injector via the Pharma Jet Tropis system. Rather than piercing the skin with a traditional metal syringe, it uses fluid dynamics to deliver the vaccine ingredients exactly where they need to go. However, the technology remains highly experimental, and the first human trial included only 39 people. The results of the trial were published in the Journal of Infection.\n\n(Medical News Today, 16 jun. 2026. Adapted text.)\n\nRead the excerpt below.\n\n“With this super antigen, they were able to target the common features of viruses in the coronavirus family and, in a sense, future-proof the vaccine…”\n\nIn the excerpt above, the pronoun they refers to",
+  "statementComplete": true
+ },
+ {
+  "number": 17,
+  "topicId": "ing_01",
+  "subject": "Inglês",
+  "chapter": "Text Comprehension: Viruses",
+  "title": "Uma vacina à prova de futuro",
+  "concept": "“-proof” no fim de uma palavra quer dizer “resistente a”, como em “waterproof”.",
+  "steps": [
+   "“Future-proof” é preparar algo para continuar servindo no futuro.",
+   "O texto completa: “against current and future coronavirus mutations”.",
+   "B diz isso: eficaz contra mutações que já existem e contra as que podem surgir.",
+   "A: a vacina não impede o vírus de sofrer mutação. C: a ausência de agulha é outro assunto. D: o teste teve só 39 pessoas.",
+   "Alternativa B."
+  ],
+  "trap": "Confundir resistir à mutação com impedir a mutação. As mutações acontecem ao acaso, com ou sem vacina.",
+  "retrieval": [
+   "O que “waterproof” significa?",
+   "Quantas pessoas participaram do primeiro teste?"
+  ],
+  "transfer": "Exercício autoral: what does “a soundproof room” mean?",
+  "criteria": [
+   "A room that sound does not cross.",
+   "A parte “-proof” indica resistência."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "the vaccine permanently prevents all coronavirus mutations from occurring in the future."
+   },
+   {
+    "id": "b",
+    "text": "the vaccine was designed to remain effective against both existing and potential future coronavirus mutations."
+   },
+   {
+    "id": "c",
+    "text": "the vaccine was created exclusively to replace needle-based vaccination methods in future immunization programs."
+   },
+   {
+    "id": "d",
+    "text": "the vaccine has already demonstrated complete protection against every coronavirus variant through large-scale clinical trials."
+   }
+  ],
+  "pages": [
+   11,
+   12
+  ],
+  "statement": "World-first vaccine designed by AI tested on humans: will it live up to the hype?\n\nThe world’s first human vaccine designed by artificial intelligence (AI) and developed by scientists at the University of Cambridge has passed its initial testing successfully and is currently undergoing further testing. What makes this vaccine different from traditional vaccines is that, instead of being developed in response to current strains, it uses a predictive design; and to achieve that, scientists used AI to analyze multiple coronaviruses to create a “super antigen“. With this super antigen, they were able to target the common features of viruses in the coronavirus family and, in a sense, future-proof the vaccine against current and future coronavirus mutations. The vaccine also has a needle-free design, using a specialized jet injector via the Pharma Jet Tropis system. Rather than piercing the skin with a traditional metal syringe, it uses fluid dynamics to deliver the vaccine ingredients exactly where they need to go. However, the technology remains highly experimental, and the first human trial included only 39 people. The results of the trial were published in the Journal of Infection.\n\n(Medical News Today, 16 jun. 2026. Adapted text.)\n\nThe meaning of the expression \"future-proof the vaccine\" according to its relationship with the surrounding information in the text refers to",
+  "statementComplete": true
+ },
+ {
+  "number": 18,
+  "topicId": "ing_01",
+  "subject": "Inglês",
+  "chapter": "Text Comprehension: Viruses",
+  "title": "Informar, e não convencer",
+  "concept": "O tom e os dados mostram a intenção do autor.",
+  "steps": [
+   "O texto explica como a vacina foi feita, como é aplicada e em que fase está.",
+   "Também mostra limites: “highly experimental”, apenas 39 pessoas. Quem faz propaganda esconde os limites.",
+   "A intenção é informar sobre uma inovação científica.",
+   "A e D pediriam linguagem de venda ou de convencimento. B pediria tom leve, de curiosidade.",
+   "Alternativa C."
+  ],
+  "trap": "Achar que falar bem de uma tecnologia é fazer propaganda. A ressalva do último parágrafo mostra equilíbrio.",
+  "retrieval": [
+   "Que frase mostra cautela?",
+   "Que palavras apareceriam em um anúncio?"
+  ],
+  "transfer": "Exercício autoral: “Protect your family today! Ask for it at your pharmacy.” What is the intention?",
+  "criteria": [
+   "To advertise a product.",
+   "O imperativo “ask” mostra o apelo ao leitor."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "advertising medical technology."
+   },
+   {
+    "id": "b",
+    "text": "entertaining with scientific curiosity."
+   },
+   {
+    "id": "c",
+    "text": "informing about scientific innovation."
+   },
+   {
+    "id": "d",
+    "text": "persuading readers to trust the vaccine."
+   }
+  ],
+  "pages": [
+   11,
+   12
+  ],
+  "statement": "World-first vaccine designed by AI tested on humans: will it live up to the hype?\n\nThe world’s first human vaccine designed by artificial intelligence (AI) and developed by scientists at the University of Cambridge has passed its initial testing successfully and is currently undergoing further testing. What makes this vaccine different from traditional vaccines is that, instead of being developed in response to current strains, it uses a predictive design; and to achieve that, scientists used AI to analyze multiple coronaviruses to create a “super antigen“. With this super antigen, they were able to target the common features of viruses in the coronavirus family and, in a sense, future-proof the vaccine against current and future coronavirus mutations. The vaccine also has a needle-free design, using a specialized jet injector via the Pharma Jet Tropis system. Rather than piercing the skin with a traditional metal syringe, it uses fluid dynamics to deliver the vaccine ingredients exactly where they need to go. However, the technology remains highly experimental, and the first human trial included only 39 people. The results of the trial were published in the Journal of Infection.\n\n(Medical News Today, 16 jun. 2026. Adapted text.)\n\nThe author’s communicative intention revolves around",
+  "statementComplete": true
+ },
+ {
+  "number": 19,
+  "topicId": "ing_01",
+  "subject": "Inglês",
+  "chapter": "Text Comprehension: Viruses",
+  "title": "O que é um “outbreak”",
+  "concept": "Uma palavra desconhecida se explica pelos dados em volta dela.",
+  "steps": [
+   "O texto fala em “72 new confirmed cases” e em “one of the highest daily increases”.",
+   "O “outbreak” começou em maio e é medido em casos. É um surto: aumento repentino de doentes.",
+   "C é a alternativa próxima: a doença se espalhar por regiões é “spread”, uma consequência possível do surto.",
+   "A fala de descoberta e D de campanha. Nada disso aparece.",
+   "Alternativa B."
+  ],
+  "trap": "Trocar surto por espalhamento. Um surto pode acontecer em um lugar só.",
+  "retrieval": [
+   "Que números do texto ajudam a entender “outbreak”?",
+   "Qual é a diferença entre “outbreak” e “spread”?"
+  ],
+  "transfer": "Exercício autoral: “There was an outbreak of food poisoning at the school.” Explain it.",
+  "criteria": [
+   "Many people got sick there at about the same time.",
+   "Não precisou chegar a outras cidades."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "scientific discovery about the origin of a virus."
+   },
+   {
+    "id": "b",
+    "text": "sudden increase in the number of cases of an illness."
+   },
+   {
+    "id": "c",
+    "text": "geographical spread of a disease to different regions."
+   },
+   {
+    "id": "d",
+    "text": "official prevention campaign organized by the government."
+   }
+  ],
+  "pages": [
+   12,
+   13
+  ],
+  "statement": "Epidemiologist answers 3 frequently asked questions about the Ebola outbreak According to Congolese officials, a report from June 13, 2026, highlights 72 new confirmed cases of Ebola, including 29 deaths, marking one of the highest daily increases since the outbreak was declared in May. An updated report from June 16, 2026 now brings the total confirmed cases in the Democratic Republic of the Congo (DRC) up to 837, including 196 confirmed related deaths, and 376 individuals hospitalized in isolation. The outbreak is centered primarily in the Ituri province of the DRC, with 767 confirmed cases from 20 health zones. There are also 67 confirmed cases from 10 health zones, and three cases from one health zone in North Kivu and South Kivu, respectively. However, the number of cases in the DRC is likely higher, as the outbreak was officially confirmed on May 15, 2026, in both the DRC and Uganda, weeks after it was suspected to have begun, and the Congolese Ministry of Health added that the contact tracing coverage rate has dropped to 64.4% across the 3 provinces. Unlike many previous Ebola outbreaks in the DRC, the current epidemic is caused by the Bundibugyo strain of the virus. This strain is particularly challenging because there is currently no approved vaccine or specific treatment available. The Centers for Disease Control and Prevention (CDC) maintains that the risk of the ongoing outbreak remains low to the United States. The American medical missionary who reportedly contracted Ebola while in the DRC has returned to the U.S. and remained Ebola-free since May 30, 2026.\n\n(Medical News Today, 17 jun. 2026. Adapted text.)\n\nIn the passage “Unlike many previous Ebola outbreaks in the DRC…”, the term “outbreak” can be inferred from the context as",
+  "statementComplete": true
+ },
+ {
+  "number": 20,
+  "topicId": "ing_01",
+  "subject": "Inglês",
+  "chapter": "Text Comprehension: Viruses",
+  "title": "O gênero e a intenção do texto",
+  "concept": "Gênero é o tipo de texto. Ele se reconhece pelo conteúdo e pelo público.",
+  "steps": [
+   "O texto traz casos confirmados, mortes, províncias e datas. São dados de epidemiologia.",
+   "Informa a situação do surto para o público em geral. É D.",
+   "A exigiria condutas de diagnóstico e tratamento. B exigiria cuidados em casa.",
+   "C exigiria método e resultados de um experimento. O texto cita relatórios oficiais.",
+   "Alternativa D."
+  ],
+  "trap": "Chamar de artigo científico todo texto com números. Falta a parte de método e de experimento próprio.",
+  "retrieval": [
+   "Que dados são típicos de um boletim de saúde pública?",
+   "O que faltaria para ser uma diretriz clínica?"
+  ],
+  "transfer": "Exercício autoral: “Wash your hands. Keep the patient in a separate room.” What genre is it?",
+  "criteria": [
+   "A patient or family education leaflet.",
+   "Os verbos no imperativo dão instruções."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "a clinical practice guideline whose primary purpose is to provide standardized recommendations for diagnosing and treating Ebola patients."
+   },
+   {
+    "id": "b",
+    "text": "a patient education leaflet whose primary purpose is to explain preventive measures and home care instructions for individuals with Ebola."
+   },
+   {
+    "id": "c",
+    "text": "a scientific research article whose primary purpose is to present original experimental findings and statistical analyses of an Ebola clinical trial."
+   },
+   {
+    "id": "d",
+    "text": "a public health report whose primary purpose is to inform readers about the status of an Ebola outbreak using updated epidemiological information."
+   }
+  ],
+  "pages": [
+   12,
+   13
+  ],
+  "statement": "Epidemiologist answers 3 frequently asked questions about the Ebola outbreak According to Congolese officials, a report from June 13, 2026, highlights 72 new confirmed cases of Ebola, including 29 deaths, marking one of the highest daily increases since the outbreak was declared in May. An updated report from June 16, 2026 now brings the total confirmed cases in the Democratic Republic of the Congo (DRC) up to 837, including 196 confirmed related deaths, and 376 individuals hospitalized in isolation. The outbreak is centered primarily in the Ituri province of the DRC, with 767 confirmed cases from 20 health zones. There are also 67 confirmed cases from 10 health zones, and three cases from one health zone in North Kivu and South Kivu, respectively. However, the number of cases in the DRC is likely higher, as the outbreak was officially confirmed on May 15, 2026, in both the DRC and Uganda, weeks after it was suspected to have begun, and the Congolese Ministry of Health added that the contact tracing coverage rate has dropped to 64.4% across the 3 provinces. Unlike many previous Ebola outbreaks in the DRC, the current epidemic is caused by the Bundibugyo strain of the virus. This strain is particularly challenging because there is currently no approved vaccine or specific treatment available. The Centers for Disease Control and Prevention (CDC) maintains that the risk of the ongoing outbreak remains low to the United States. The American medical missionary who reportedly contracted Ebola while in the DRC has returned to the U.S. and remained Ebola-free since May 30, 2026.\n\n(Medical News Today, 17 jun. 2026. Adapted text.)\n\nThe statement that integrates the central message of the text with the text genre and its primary communicative purpose is",
+  "statementComplete": true
+ },
+ {
+  "number": 21,
+  "topicId": "ing_01",
+  "subject": "Inglês",
+  "chapter": "Text Comprehension: Viruses",
+  "title": "Conferir cada dado no texto",
+  "concept": "Questão de detalhe se resolve voltando ao trecho exato.",
+  "steps": [
+   "B: “centered primarily in the Ituri province”, com 767 dos 837 casos. Está certo.",
+   "A: a confirmação foi “in both the DRC and Uganda”, e não só no Congo.",
+   "C: para a cepa Bundibugyo “there is currently no approved vaccine”.",
+   "D: o CDC diz que o risco para os Estados Unidos “remains low”.",
+   "Alternativa B."
+  ],
+  "trap": "Cair em alternativas que trocam uma palavra só: “only”, “exists”, “high”. Sublinhe essas palavras antes de conferir.",
+  "retrieval": [
+   "Que palavra torna A errada?",
+   "Quantos casos havia em Ituri?"
+  ],
+  "transfer": "Exercício autoral: calcule a parte dos casos confirmados que estava em Ituri.",
+  "criteria": [
+   "767 dividido por 837 dá cerca de 0,92.",
+   "Aproximadamente 92% dos casos."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "The outbreak was officially confirmed in May 2026 only in the DRC."
+   },
+   {
+    "id": "b",
+    "text": "The most confirmed Ebola cases are concentrated in Ituri province."
+   },
+   {
+    "id": "c",
+    "text": "The outbreak in the DRC is caused by a strain for which a vaccine exists."
+   },
+   {
+    "id": "d",
+    "text": "The CDC has declared a high risk of Ebola spreading to the United States."
+   }
+  ],
+  "pages": [
+   12,
+   13
+  ],
+  "statement": "Epidemiologist answers 3 frequently asked questions about the Ebola outbreak According to Congolese officials, a report from June 13, 2026, highlights 72 new confirmed cases of Ebola, including 29 deaths, marking one of the highest daily increases since the outbreak was declared in May. An updated report from June 16, 2026 now brings the total confirmed cases in the Democratic Republic of the Congo (DRC) up to 837, including 196 confirmed related deaths, and 376 individuals hospitalized in isolation. The outbreak is centered primarily in the Ituri province of the DRC, with 767 confirmed cases from 20 health zones. There are also 67 confirmed cases from 10 health zones, and three cases from one health zone in North Kivu and South Kivu, respectively. However, the number of cases in the DRC is likely higher, as the outbreak was officially confirmed on May 15, 2026, in both the DRC and Uganda, weeks after it was suspected to have begun, and the Congolese Ministry of Health added that the contact tracing coverage rate has dropped to 64.4% across the 3 provinces. Unlike many previous Ebola outbreaks in the DRC, the current epidemic is caused by the Bundibugyo strain of the virus. This strain is particularly challenging because there is currently no approved vaccine or specific treatment available. The Centers for Disease Control and Prevention (CDC) maintains that the risk of the ongoing outbreak remains low to the United States. The American medical missionary who reportedly contracted Ebola while in the DRC has returned to the U.S. and remained Ebola-free since May 30, 2026.\n\n(Medical News Today, 17 jun. 2026. Adapted text.)\n\nPoint out the statement that summarizes a key piece of specific information according to the text.",
+  "statementComplete": true
+ },
+ {
+  "number": 22,
+  "topicId": "ing_01",
+  "subject": "Inglês",
+  "chapter": "Text Comprehension: Viruses",
+  "title": "Quem é o “nós” do cartaz",
+  "concept": "“We” inclui quem fala e quem é chamado a agir. Procure os grupos citados.",
+  "steps": [
+   "Os tópicos falam de dois grupos que agem: “healthcare teams” e “communities”.",
+   "Um usa equipamento de proteção. O outro avisa cedo sobre os sintomas.",
+   "“We must act together” une os dois grupos.",
+   "A põe o vírus entre os que agem. B e D citam governo e pesquisadores, que não aparecem na lista.",
+   "Alternativa C."
+  ],
+  "trap": "Imaginar quem deveria agir, como o governo. A resposta precisa sair do texto dado.",
+  "retrieval": [
+   "Que palavra da frase mostra que há mais de um grupo?",
+   "A que se refere “its” em “its spread”?"
+  ],
+  "transfer": "Exercício autoral: in “If you feel sick, call us. We can help.”, who is “we”?",
+  "criteria": [
+   "The health service that wrote the message.",
+   "“You” é o leitor."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "the ebola virus and the community."
+   },
+   {
+    "id": "b",
+    "text": "the government and the health supports."
+   },
+   {
+    "id": "c",
+    "text": "the healthcare teams and the community."
+   },
+   {
+    "id": "d",
+    "text": "the medical researchers and the health supports."
+   }
+  ],
+  "pages": [
+   14
+  ],
+  "statement": "[Infográfico da Organização Mundial da Saúde: o morcego-das-frutas é a provável origem do vírus; gorila, chimpanzé, musaranho e antílope podem se infectar; a pessoa se contamina ao caçar e manusear esses animais. Incubação de 2 a 21 dias.]\n\nUnderstanding Ebola Transmission\n• Ebola spreads through direct contact with bodily fluids.\n• Healthcare teams use protective equipment to reduce exposure.\n• Communities play a key role in prevention by reporting symptoms early.\n• When everyone follows safety guidelines, the risk of transmission decreases.\n• “We must act together to stop its spread,” states the infographic.\n\n(World Health Organization, 2024.)\n\nIn the sentence “We must act together to stop its spread”, the pronoun we refers to",
+  "statementComplete": true
+ },
+ {
+  "number": 23,
+  "topicId": "ing_01",
+  "subject": "Inglês",
+  "chapter": "Text Comprehension: Taxonomy and Terminology",
+  "title": "O contraste de “however”",
+  "concept": "“However” significa “no entanto”. O que vem depois contraria a expectativa.",
+  "steps": [
+   "Antes: as agências mandam suprimentos. A expectativa é que eles cheguem.",
+   "Depois: a logística limitada pode atrasar a entrega.",
+   "É contraste entre o apoio esperado e o limite real.",
+   "A pediria palavras de tempo, como “then”. C pediria “moreover”. D pediria “therefore”.",
+   "Alternativa B."
+  ],
+  "trap": "Ver causa onde há contraste. O envio não causa o atraso; quem atrasa é a logística.",
+  "retrieval": [
+   "Que palavra do mesmo texto indica adição?",
+   "Que palavra indica consequência?"
+  ],
+  "transfer": "Exercício autoral: complete with “however”, “moreover” or “therefore”: “The vaccine is safe; ___, it is free.”",
+  "criteria": [
+   "“Moreover”, pois soma outra vantagem.",
+   "Com “however”, a segunda ideia teria de ser um problema."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "chronological sequence of actions and real facts."
+   },
+   {
+    "id": "b",
+    "text": "contrast between expected support and real limitations."
+   },
+   {
+    "id": "c",
+    "text": "addition of similar information and complement of facts."
+   },
+   {
+    "id": "d",
+    "text": "cause-and-effect relation between agencies and communities."
+   }
+  ],
+  "pages": [
+   15,
+   16
+  ],
+  "statement": "[Infográfico “Stopping Ebola Outbreaks”, em três faixas. Find: achar e diagnosticar pacientes (febre, exame de sangue, laboratório). Respond: isolar pacientes e acompanhar os contatos por 21 dias. Prevent: controle de infecção, enterros seguros e evitar carne de caça.]\n\nEbola Response Flow\n• Ebola spreads through direct contact with contaminated bodily fluids.\n• Healthcare teams implement strict isolation protocols; therefore, early identification of symptoms is essential.\n• Communities receive training on safe burial practices; moreover, local leaders help reinforce compliance.\n• International agencies provide medical supplies; however, limited logistics may delay distribution.\n• Coordinated action reduces transmission significantly.\n\n(World Health Organization, 2024.)\n\nIn the phrase “International agencies provide medical supplies; however, limited logistics may delay distribution”, the marker however establishes",
+  "statementComplete": true
+ },
+ {
+  "number": 24,
+  "topicId": "ing_01",
+  "subject": "Inglês",
+  "chapter": "Text Comprehension: Viruses",
+  "title": "“Reinforce compliance” no contexto",
+  "concept": "“Compliance” é seguir uma regra ou orientação. “Reinforce” é fortalecer.",
+  "steps": [
+   "A frase: as comunidades recebem treino sobre enterros seguros; além disso, líderes locais ajudam a reforçar a adesão.",
+   "“Moreover” soma: os líderes completam a ação anterior.",
+   "C diz isso, e liga o gesto ao controle da doença.",
+   "A troca os líderes por agências internacionais. B fala em substituir equipes de saúde. D fala em questionar as recomendações.",
+   "Alternativa C."
+  ],
+  "trap": "Ler “compliance” como “complicação”. A palavra vem de “comply”, cumprir.",
+  "retrieval": [
+   "Quem reforça a adesão, segundo o texto?",
+   "Que relação “moreover” cria?"
+  ],
+  "transfer": "Exercício autoral: what does “treatment compliance” mean for a patient with tuberculosis?",
+  "criteria": [
+   "Taking the medicine correctly until the end.",
+   "Parar antes favorece bactérias resistentes."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "The expression means that international agencies supervise burial practices, introducing a contrast with the training provided to communities."
+   },
+   {
+    "id": "b",
+    "text": "The expression means that local leaders replace healthcare teams in enforcing isolation protocols, establishing a cause-and-effect relationship with the previous sentence."
+   },
+   {
+    "id": "c",
+    "text": "The expression means that local leaders strengthen community adherence to safe burial practices, extending the previous action and contributing to coordinated disease control."
+   },
+   {
+    "id": "d",
+    "text": "The expression means that community members question public health recommendations, illustrating that safe burial practices reduce the need for coordinated action."
+   }
+  ],
+  "pages": [
+   15,
+   16
+  ],
+  "statement": "[Infográfico “Stopping Ebola Outbreaks”, em três faixas. Find: achar e diagnosticar pacientes (febre, exame de sangue, laboratório). Respond: isolar pacientes e acompanhar os contatos por 21 dias. Prevent: controle de infecção, enterros seguros e evitar carne de caça.]\n\nEbola Response Flow\n• Ebola spreads through direct contact with contaminated bodily fluids.\n• Healthcare teams implement strict isolation protocols; therefore, early identification of symptoms is essential.\n• Communities receive training on safe burial practices; moreover, local leaders help reinforce compliance.\n• International agencies provide medical supplies; however, limited logistics may delay distribution.\n• Coordinated action reduces transmission significantly.\n\n(World Health Organization, 2024.)\n\nIn the text “Ebola response flow”, the contextual meaning of the expression reinforce compliance and its relationship with the surrounding information in the response flow expresses.",
+  "statementComplete": true
+ },
+ {
+  "number": 25,
+  "topicId": "bio_codigo_genetico_sintese",
+  "subject": "Biologia",
+  "chapter": "Ácidos Nucleicos",
+  "title": "DNA que vira RNA e para por aí",
+  "concept": "Nem todo gene produz proteína. Alguns produzem RNA que trabalha como RNA.",
+  "steps": [
+   "O enunciado diz que a região é transcrita. Então o DNA é copiado em RNA.",
+   "Diz também que ela não é traduzida. Então não se forma proteína.",
+   "A molécula que sobra é um RNA não codificante, que regula outros genes. Os microRNAs são um exemplo.",
+   "A, C e D citam proteínas: estrutural, enzima e reguladora. Todas exigiriam tradução.",
+   "Alternativa B."
+  ],
+  "trap": "Marcar D por causa da palavra “regular”. Há proteínas que regulam genes, mas esta região não é traduzida.",
+  "retrieval": [
+   "Qual é a diferença entre transcrição e tradução?",
+   "Cite dois RNAs que não são traduzidos."
+  ],
+  "transfer": "Exercício autoral: um gene de RNA ribossômico sofre mutação. Por que isso pode afetar todas as proteínas da célula?",
+  "criteria": [
+   "O RNA ribossômico forma o ribossomo.",
+   "Sem ribossomo normal, a tradução de todos os genes fica prejudicada."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "uma proteína estrutural."
+   },
+   {
+    "id": "b",
+    "text": "um RNA não codificante."
+   },
+   {
+    "id": "c",
+    "text": "uma enzima envolvida na transcrição."
+   },
+   {
+    "id": "d",
+    "text": "uma proteína reguladora da expressão gênica."
+   }
+  ],
+  "pages": [
+   17
+  ],
+  "statement": "Pesquisadores identificaram um paciente com uma doença neurológica hereditária associada a uma mutação localizada em uma região do DNA que é transcrita, mas não traduzida, em proteína. Estudos demonstraram que dessa região origina uma molécula responsável por regular a expressão de diversos genes envolvidos no desenvolvimento do sistema nervoso.\n\nCom relação ao exposto acima, é CORRETO afirmar que a alteração descrita compromete diretamente a produção de",
+  "statementComplete": true
+ },
+ {
+  "number": 26,
+  "topicId": "bio_genetica",
+  "subject": "Biologia",
+  "chapter": "Herança Sexual",
+  "title": "Pai afetado, gene dominante no X",
+  "concept": "O pai passa o X para as filhas e o Y para os filhos.",
+  "steps": [
+   "Pai com a doença: XᴬY. Mãe saudável: XᵃXᵃ.",
+   "Filhas recebem o Xᴬ do pai e um Xᵃ da mãe: XᴬXᵃ. Como o alelo é dominante, todas são afetadas.",
+   "Filhos recebem o Y do pai e Xᵃ da mãe: XᵃY. Nenhum é afetado.",
+   "B erra: o homem transmite o X, sim, às filhas. C erra: o pai dá o Y aos filhos. D valeria para um gene fora dos cromossomos sexuais.",
+   "Alternativa A."
+  ],
+  "trap": "Decorar que “ligada ao X afeta mais homens”. Isso vale para herança recessiva. Aqui o alelo é dominante.",
+  "retrieval": [
+   "Que cromossomo o filho homem recebe do pai?",
+   "Como seria a prole se a mãe fosse afetada e heterozigota?"
+  ],
+  "transfer": "Exercício autoral: a mãe é XᴬXᵃ e o pai é XᵃY. Qual é a chance de um filho ou filha ser afetado?",
+  "criteria": [
+   "Metade dos filhos e metade das filhas recebem Xᴬ.",
+   "A chance é de 1/2 em qualquer sexo."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "Todas as filhas mulheres serão afetadas pela doença, enquanto nenhum dos filhos homens manifestará a condição."
+   },
+   {
+    "id": "b",
+    "text": "Nenhum descendente manifestará a doença, pois o alelo mutado não pode ser transmitido por indivíduos do sexo masculino."
+   },
+   {
+    "id": "c",
+    "text": "Todos os filhos homens serão afetados pela doença, uma vez que herdam do pai o cromossomo responsável pela doença."
+   },
+   {
+    "id": "d",
+    "text": "Metade dos filhos homens e metade das filhas mulheres manifestarão a doença, pois cada descendente recebe apenas um alelo de cada genitor."
+   }
+  ],
+  "pages": [
+   17
+  ],
+  "statement": "O raquitismo hipofosfatêmico ligado ao cromossomo X é uma doença genética caracterizada pela perda renal de fosfato, levando ao amolecimento e ao enfraquecimento dos ossos. Essa condição é causada por uma mutação de caráter dominante em um gene situado no cromossomo X. Um médico geneticista, durante o atendimento, faz o aconselhamento de um casal em que o homem apresenta a doença e a mulher é saudável e homozigota para o alelo normal.\n\nCom base no padrão de herança da doença apresentada, assinale a alternativa CORRETA que apresenta a provável manifestação fenotípica na prole desse casal.",
+  "statementComplete": true
+ },
+ {
+  "number": 27,
+  "topicId": "bio_codigo_genetico_sintese",
+  "subject": "Biologia",
+  "chapter": "Divisão Celular",
+  "title": "Telômeros: o relógio da divisão",
+  "concept": "Telômeros são pontas repetidas do cromossomo. Eles encurtam a cada cópia do DNA.",
+  "steps": [
+   "A enzima que copia o DNA não consegue terminar a ponta da fita. Um pedaço se perde a cada divisão.",
+   "Quando o telômero fica curto demais, a célula para de se dividir. É a senescência.",
+   "Células de idosos já se dividiram mais vezes e chegam antes ao limite.",
+   "A: telômeros protegem as pontas, e não impedem a meiose. C: a telomerase alonga, e fica quase desligada nas células somáticas. D: as pontas perdidas não codificam proteínas.",
+   "Alternativa B."
+  ],
+  "trap": "Trocar a função da telomerase. Ela repõe telômero; não destrói.",
+  "retrieval": [
+   "Por que a célula tumoral costuma ter telomerase ativa?",
+   "O que se perde primeiro: telômero ou gene?"
+  ],
+  "transfer": "Exercício autoral: um telômero tem 10.000 pares de bases e perde 100 por divisão. Em quantas divisões cai à metade?",
+  "criteria": [
+   "É preciso perder 5.000 pares de bases.",
+   "5.000 ÷ 100 = 50 divisões."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "As sequências repetitivas dos telômeros impedem o pareamento dos cromossomos homólogos durante a meiose."
+   },
+   {
+    "id": "b",
+    "text": "Os telômeros sofrem encurtamento progressivo a cada divisão celular, limitando a capacidade proliferativa das células."
+   },
+   {
+    "id": "c",
+    "text": "A telomerase é progressivamente ativada nas células somáticas saudáveis, promovendo a degradação das extremidades cromossômicas."
+   },
+   {
+    "id": "d",
+    "text": "As extremidades cromossômicas sofrem degradação progressiva do DNA codificante, comprometendo a síntese de proteínas essenciais ao funcionamento celular."
+   }
+  ],
+  "pages": [
+   18
+  ],
+  "statement": "Em um estudo translacional sobre biologia do envelhecimento, pesquisadores coletaram fibroblastos dérmicos de doadores humanos saudáveis com idades entre 10 e 85 anos de idade. Após cultivarem essas células in vitro, observaram que as linhagens provenientes de indivíduos idosos atingiam a senescência replicativa mais rapidamente. A análise molecular revelou que esse bloqueio estava associado ao encurtamento das sequências repetitivas de DNA, presentes nas extremidades dos cromossomos.\n\nCom relação ao exposto acima, assinale a alternativa CORRETA que explica o fenômeno descrito no estudo.",
+  "statementComplete": true
+ },
+ {
+  "number": 28,
+  "topicId": "bio_biotecnologia",
+  "subject": "Biologia",
+  "chapter": "Biotecnologia",
+  "title": "Por que usar DNA complementar",
+  "concept": "A bactéria não retira íntrons. O gene humano precisa chegar a ela já sem eles.",
+  "steps": [
+   "O gene humano tem éxons e íntrons. A célula humana corta os íntrons do RNA; a bactéria não sabe fazer isso.",
+   "O mRNA maduro já está sem íntrons. A transcriptase reversa copia esse RNA em DNA: é o cDNA.",
+   "O cDNA é DNA, entra no plasmídeo e a bactéria o lê corretamente.",
+   "A: RNA não se insere no plasmídeo, que é DNA. B: só a região reguladora não traz a receita da proteína. C: o DNA genômico traria os íntrons.",
+   "Alternativa D."
+  ],
+  "trap": "Escolher C por ter “o gene original”. Com íntrons, a bactéria faria uma proteína errada.",
+  "retrieval": [
+   "Que enzima faz cDNA a partir de RNA?",
+   "Que enzima cola o cDNA no plasmídeo?"
+  ],
+  "transfer": "Exercício autoral: por que a insulina feita por bactéria tem a mesma sequência de aminoácidos da humana?",
+  "criteria": [
+   "O código genético é praticamente universal.",
+   "O mesmo códon indica o mesmo aminoácido nos dois seres."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "Uma fita de RNA mensageiro maduro purificada do citoplasma para ser traduzida diretamente pelos ribossomos bacterianos."
+   },
+   {
+    "id": "b",
+    "text": "Um segmento de DNA sintético contendo apenas regiões regulatórias humanas para controlar a expressão da pró-insulina em bactérias."
+   },
+   {
+    "id": "c",
+    "text": "Uma sequência de DNA genômico total obtido diretamente do núcleo de células beta pancreáticas, contendo promotores e íntrons originais."
+   },
+   {
+    "id": "d",
+    "text": "Uma sequência de DNA complementar sintetizada em laboratório a partir do mRNA maduro, permitindo a expressão da proteína em bactérias."
+   }
+  ],
+  "pages": [
+   18
+  ],
+  "statement": "Na produção industrial de insulina humana por meio da tecnologia do DNA recombinante, pesquisadores utilizam plasmídeos bacterianos como vetores de clonagem. A sequência do gene humano que codifica a pró-insulina é isolada e inserida no plasmídeo, que é introduzido em bactérias Escherichia coli.\n\nCom relação ao exposto acima, assinale a alternativa CORRETA que contém o material genético humano mais adequado a ser introduzido no plasmídeo da tecnologia descrita.",
+  "statementComplete": true
+ },
+ {
+  "number": 29,
+  "topicId": "bio_codigo_genetico_sintese",
+  "subject": "Biologia",
+  "chapter": "Ácidos Nucleicos",
+  "title": "Rejuvenescer sem mudar o DNA",
+  "concept": "Epigenética muda quais genes estão ligados, sem trocar as letras do DNA.",
+  "steps": [
+   "O texto fala em restaurar padrões de metilação. Metila é uma marca presa ao DNA, e não uma troca de base.",
+   "Mudando a marca, muda a expressão do gene. A sequência continua igual.",
+   "É o que diz B.",
+   "A: haveria correção de mutação, e o texto não fala disso. C: retirada de íntrons não aparece. D: telômeros não são citados, e a célula não precisa se multiplicar.",
+   "Alternativa B."
+  ],
+  "trap": "Achar que usar vetor viral é sempre consertar mutação. Aqui o vírus leva genes de fatores que reprogramam a expressão.",
+  "retrieval": [
+   "O que a metilação costuma fazer com um gene?",
+   "Por que a célula continua sendo neurônio da retina?"
+  ],
+  "transfer": "Exercício autoral: gêmeos idênticos ficam diferentes com a idade. Explique com epigenética.",
+  "criteria": [
+   "O DNA é praticamente o mesmo.",
+   "O ambiente muda as marcas, e com elas os genes ativos."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "A substituição permanente de nucleotídeos do DNA, corrigindo mutações responsáveis pelo envelhecimento celular."
+   },
+   {
+    "id": "b",
+    "text": "A modificação dos padrões de expressão gênica por alterações epigenéticas, sem alterar a sequência de nucleotídeos do DNA."
+   },
+   {
+    "id": "c",
+    "text": "A remoção acelerada de íntrons do RNA mensageiro, aumentando a produção de proteínas relacionadas ao rejuvenescimento celular."
+   },
+   {
+    "id": "d",
+    "text": "O restabelecimento do comprimento dos telômeros, aumentando a capacidade proliferativa das células por sucessivas divisões celulares."
+   }
+  ],
+  "pages": [
+   19
+  ],
+  "statement": "Em fevereiro de 2026, uma reportagem publicada pela revista Nature Biotechnology destacou a aprovação, nos Estados Unidos, para o início dos primeiros testes clínicos em pacientes com perda de visão causada por duas doenças frequentemente associadas ao envelhecimento: o glaucoma de ângulo aberto e a neuropatia óptica isquêmica anterior não arterítica. A estratégia terapêutica utiliza um vetor viral modificado para introduzir genes que codificam fatores de transcrição específicos (OCT-4, SOX-2 e KLF-4) em células ganglionares da retina. Segundo os pesquisadores, o objetivo do tratamento é promover uma reprogramação epigenética parcial capaz de restaurar padrões de metilação do DNA e recuperar a função das células, sem alterar sua identidade.\n\nFDA GO-AHEAD TO TEST CELLULAR REJUVENATION THERAPY IN HUMANS. Nature Biotechnology, v. 44, n. 2, p. 164. 2026. Disponível em: https://doi.org/10.1038/s41587-026-03037-z. Acesso em: 21 jul. 2026. Texto adaptado.\n\nCom relação ao exposto acima, assinale a alternativa CORRETA que apresenta o princípio biológico que fundamenta a estratégia terapêutica descrita.",
+  "statementComplete": true
+ },
+ {
+  "number": 30,
+  "topicId": "bio_metabolismo_energetico",
+  "subject": "Biologia",
+  "chapter": "Bioenergética: Fermentação e Respiração",
+  "title": "Corpos cetônicos entram no ciclo de Krebs",
+  "concept": "O acetil-CoA pode vir de açúcar, de gordura ou de corpos cetônicos. O destino é o mesmo.",
+  "steps": [
+   "O enunciado dá o caminho: corpo cetônico vira acetil-CoA dentro da mitocôndria.",
+   "O acetil-CoA se une ao oxaloacetato e forma citrato. Começa o ciclo de Krebs.",
+   "Assim o neurônio produz ATP mesmo com pouca glicose. É D.",
+   "A: a cadeia respiratória não para. B: desacoplar é papel de outras proteínas. C: o corpo cetônico não vira piruvato, e a conversão ocorre na mitocôndria.",
+   "Alternativa D."
+  ],
+  "trap": "Pensar que sem glicose o cérebro fica sem energia. Em jejum longo ele usa corpos cetônicos.",
+  "retrieval": [
+   "De onde vem o acetil-CoA em uma alimentação normal?",
+   "Por que a glicólise diminui nessa dieta?"
+  ],
+  "transfer": "Exercício autoral: por que uma pessoa com diabetes tipo 1 sem insulina acumula corpos cetônicos?",
+  "criteria": [
+   "A glicose não entra bem nas células, e o fígado quebra gordura.",
+   "O excesso de corpos cetônicos deixa o sangue ácido."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "A ausência de glicose celular gerada por essa dieta impede a formação de água e energia no complexo IV, cessando as funções metabólicas basais da mitocôndria."
+   },
+   {
+    "id": "b",
+    "text": "O metabolismo de corpos cetônicos desacopla a cadeia de transporte de elétrons, fazendo com que a energia dos gradientes de prótons seja liberada na forma de calor."
+   },
+   {
+    "id": "c",
+    "text": "Os corpos cetônicos são convertidos diretamente em piruvato no citosol, permitindo que o tecido nervoso aumente a taxa de fosforilação ao nível do substrato realizada na glicólise."
+   },
+   {
+    "id": "d",
+    "text": "O acetil-CoA gerado a partir dos corpos cetônicos entra no ciclo de Krebs ao condensar-se com o oxaloacetato, garantindo a produção de energia mesmo com a via glicolítica reduzida."
+   }
+  ],
+  "pages": [
+   19
+  ],
+  "statement": "A dieta cetogênica, rica em lipídeos e com restrição severa de carboidratos, tem sido amplamente utilizada na prática médica como uma terapia não farmacológica eficaz para crianças com epilepsia refratária. Recentemente, estudos de neurobioquímica demonstraram que corpos cetônicos, como o beta-hidroxibutirato, ultrapassam a barreira hematoencefálica e são convertidos em acetoacetil-CoA e, posteriormente, em acetil-CoA no interior das mitocôndrias neuronais. Esse processo altera o limiar de excitabilidade celular.\n\nCom relação ao exposto acima, assinale a alternativa CORRETA.",
+  "statementComplete": true
+ },
+ {
+  "number": 31,
+  "topicId": "bio_codigo_genetico_sintese",
+  "subject": "Biologia",
+  "chapter": "Ácidos Nucleicos",
+  "title": "Ácido fólico e a cópia do DNA",
+  "concept": "Para se dividir, a célula precisa copiar o DNA. Para copiar, precisa de nucleotídeos.",
+  "steps": [
+   "O ácido fólico participa da fabricação das bases nitrogenadas.",
+   "Sem bases faltam nucleotídeos, e a duplicação do DNA atrasa.",
+   "Sofrem mais os tecidos que se dividem muito: o tubo neural do embrião e a medula óssea. Por isso a má-formação e a anemia.",
+   "A: fala de membrana, sem relação. B: a vitamina não faz parte da RNA polimerase. D: ela não fornece calor, e o pareamento de bases é sempre necessário.",
+   "Alternativa C."
+  ],
+  "trap": "Procurar na anemia a falta de ferro. A anemia megaloblástica vem da falta de folato ou de vitamina B12: a célula cresce, mas não se divide.",
+  "retrieval": [
+   "Por que as hemácias ficam grandes nessa anemia?",
+   "Em que semanas o tubo neural se fecha?"
+  ],
+  "transfer": "Exercício autoral: por que a suplementação deve começar antes da gravidez?",
+  "criteria": [
+   "O tubo neural fecha por volta da 4ª semana.",
+   "Muitas vezes a gestante ainda não sabe da gravidez."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "O ácido fólico liga-se aos fosfolipídios da membrana plasmática, permitindo a fusão direta de vesículas de secreção de hormônios lipofílicos no citoplasma."
+   },
+   {
+    "id": "b",
+    "text": "A falta de ácido fólico impede a transcrição do RNA mensageiro, porque a vitamina é a subunidade catalítica principal da enzima RNA polimerase II humana."
+   },
+   {
+    "id": "c",
+    "text": "A vitamina B9 é importante para a síntese de bases nitrogenadas purinas e pirimidinas, que são blocos de construção obrigatórios para a replicação do DNA."
+   },
+   {
+    "id": "d",
+    "text": "A vitamina B9 atua hidrolisando os fosfatos dos nucleotídeos livres no citosol, fornecendo calor para que a polimerização do DNA ocorra sem necessidade de pareamento de bases."
+   }
+  ],
+  "pages": [
+   20
+  ],
+  "statement": "O uso de suplementação de ácido fólico (vitamina B9) no período periconcepcional é uma recomendação médica universal para prevenir defeitos do fechamento do tubo neural no feto, como anencefalia e espinha bífida. Uma gestante que não realizou o acompanhamento pré-natal adequado apresenta um quadro de anemia megaloblástica decorrente da baixa ingestão dessa vitamina.\n\nCom relação ao exposto acima, assinale a alternativa CORRETA.",
+  "statementComplete": true
+ },
+ {
+  "number": 32,
+  "topicId": "bio_fisio_animal",
+  "subject": "Biologia",
+  "chapter": "Embriologia Animal",
+  "title": "O líquido que molda a digital",
+  "concept": "Cada anexo embrionário tem uma função. Pense em qual deles está em contato com a pele do feto.",
+  "steps": [
+   "A chave é o contato dos dedos com o ambiente do útero.",
+   "O âmnio é a bolsa cheia de líquido que envolve o feto. É nele que os dedos se movem e encostam.",
+   "Pressão e movimento dentro dessa bolsa mudam o desenho das papilas. Por isso gêmeos idênticos têm digitais diferentes.",
+   "B: o córion fica por fora e forma parte da placenta. C: a placenta faz trocas. D: o alantoide participa dos vasos do cordão.",
+   "Alternativa A."
+  ],
+  "trap": "Escolher placenta, o anexo mais famoso. A placenta não encosta nos dedos do feto.",
+  "retrieval": [
+   "O que o líquido amniótico protege?",
+   "Por que o DNA igual não garante digital igual?"
+  ],
+  "transfer": "Exercício autoral: por que o âmnio foi importante para répteis, aves e mamíferos viverem longe da água?",
+  "criteria": [
+   "Ele mantém o embrião em meio líquido.",
+   "O desenvolvimento deixa de depender de rio ou lago."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "Âmnio."
+   },
+   {
+    "id": "b",
+    "text": "Córion."
+   },
+   {
+    "id": "c",
+    "text": "Placenta."
+   },
+   {
+    "id": "d",
+    "text": "Alantoide."
+   }
+  ],
+  "pages": [
+   20
+  ],
+  "statement": "“Mesmo assim, a papiloscopia – ciência que estuda as linhas das mãos e dos pés – diz que as impressões digitais dos univitelinos podem até seguir a mesma fórmula, mas nunca serão iguais. [...] A chave está no contato dos dedos dos fetos com o ambiente intrauterino. [...] A diversidade das digitais está nas papilas, aqueles minúsculos sulcos e relevos que formam desenhinhos na camada mais externa da pele, a epiderme. São, em média, 36 papilas por milímetro quadrado. Elas se dividem em inúmeras ramificações, bifurcações, desvios, interrupções e orifícios.”\n\nREDAÇÃO MUNDO ESTRANHO. Gêmeos idênticos têm a mesma impressão digital? São Paulo: Abril, 2011. Disponível em: https://super.abril.com.br/mundo-estranho/gemeos-identicos-tem-a-mesma-impressao-digital/. Acesso em: 13 jul. 2026. Texto adaptado.\n\nCom relação ao ambiente intrauterino referido no trecho, assinale a alternativa CORRETA que apresenta o nome do anexo embrionário que esculpe as estruturas citadas.",
+  "statementComplete": true
+ },
+ {
+  "number": 33,
+  "topicId": "bio_fisio_animal",
+  "subject": "Biologia",
+  "chapter": "Embriologia Animal",
+  "title": "Gêmeos idênticos: depende do dia",
+  "concept": "Em gêmeos de um só zigoto, quanto mais tarde a divisão, mais anexos eles dividem.",
+  "steps": [
+   "Até o 3º dia o trofoblasto não se formou: cada um faz seu córion e seu âmnio.",
+   "Do 4º ao 8º dia o trofoblasto já existe, e o âmnio ainda não: um córion e dois âmnios.",
+   "Do 9º ao 13º dia o âmnio também já existe: um córion e um âmnio.",
+   "O exame mostra uma placenta e duas cavidades amnióticas. É o segundo caso. Depois do 13º dia há risco de gêmeos unidos.",
+   "Alternativa B."
+  ],
+  "trap": "Achar que placenta única significa bolsa única. São anexos diferentes, formados em dias diferentes.",
+  "retrieval": [
+   "Que camada dá origem ao córion?",
+   "O que indica a presença de dois córions?"
+  ],
+  "transfer": "Exercício autoral: gêmeos de óvulos diferentes podem dividir o mesmo córion?",
+  "criteria": [
+   "Em geral não: são dois zigotos, cada um com seu trofoblasto.",
+   "Por isso são dicoriônicos e diamnióticos."
+  ],
+  "difficulty": "hard",
+  "options": [
+   {
+    "id": "a",
+    "text": "Entre 0 e 3 dias após a fecundação."
+   },
+   {
+    "id": "b",
+    "text": "Entre 4 e 8 dias após a fecundação."
+   },
+   {
+    "id": "c",
+    "text": "Entre 9 e 13 dias após a fecundação."
+   },
+   {
+    "id": "d",
+    "text": "Entre 14 e 17 dias após a fecundação."
+   }
+  ],
+  "pages": [
+   21
+  ],
+  "statement": "Uma gestante realizou uma ultrassonografia obstétrica na 10ª semana, que confirma gestação gemelar monozigótica (univitelina): placenta única (um só disco corial), porém duas cavidades amnióticas independentes, separadas por uma fina membrana; quadro este compatível com gestação monocoriônica-diamniótica.\n\nMERRIWEATHER, Maya; MAINES, Jaimie; SHANKS, Anthony L. Twin-to-Twin Transfusion Syndrome. StatPearls Publishing, 2026. Disponível em: NCBI Bookshelf. Acesso em: 14 jul. 2026.\n\nEm gêmeos univitelinos, a corionicidade e a amnionicidade resultantes dependem do momento em que ocorre a divisão do embrião em relação à diferenciação do trofoblasto e à formação da cavidade amniótica.\n\nAssinale a alternativa CORRETA que apresenta o intervalo provável, após a fecundação, em que ocorreu a divisão das estruturas percusoras dos anexos embrionários observados na ultrassonografia.",
+  "statementComplete": true
+ },
+ {
+  "number": 34,
+  "topicId": "bio_fisio_animal",
+  "subject": "Biologia",
+  "chapter": "Coração e Vasos Sanguíneos",
+  "title": "A veia que vira artéria",
+  "concept": "Artéria tem parede grossa e elástica, porque recebe o sangue sob alta pressão. Veia tem parede fina.",
+  "steps": [
+   "O enxerto é uma veia, feita para baixa pressão.",
+   "Ela tem pouco músculo liso e poucas fibras elásticas. Por isso aguenta menos as variações de pressão.",
+   "C descreve isso.",
+   "A e D falam do vaso obstruído, que é artéria, mas citam o colágeno como centro; o que se destaca é músculo liso e fibra elástica. B: as válvulas impedem o refluxo, e não a variação de pressão.",
+   "Alternativa C."
+  ],
+  "trap": "Dar às válvulas uma função que elas não têm. Por isso o cirurgião coloca a veia em posição invertida: assim as válvulas não barram o fluxo.",
+  "retrieval": [
+   "O que faz o sangue subir pelas veias da perna?",
+   "Que camada do vaso é mais grossa nas artérias?"
+  ],
+  "transfer": "Exercício autoral: com os anos, a parede da veia enxertada engrossa. Por quê?",
+  "criteria": [
+   "Ela recebe pressão alta o tempo todo.",
+   "O tecido responde com mais músculo liso e fibras."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "O vaso obstruído originalmente é resistente às variações de pressão por conter em sua parede grande quantidade de músculo liso e fibras de colágeno."
+   },
+   {
+    "id": "b",
+    "text": "O vaso enxertado possui válvulas internas que impedem o refluxo de sangue e também as variações de pressão, apesar da baixa quantidade de músculo liso."
+   },
+   {
+    "id": "c",
+    "text": "O vaso enxertado é menos resistente a grandes variações de pressão em função da reduzida quantidade de músculo liso e fibras elásticas em sua parede."
+   },
+   {
+    "id": "d",
+    "text": "O vaso que foi obstruído originalmente apresenta maior quantidade de fibras colágenas do que fibras musculares, sendo o colágeno o principal responsável por sua resistência às elevadas pressões."
+   }
+  ],
+  "pages": [
+   21
+  ],
+  "statement": "Durante uma cirurgia cardíaca de revascularização do miocárdio, comumente chamada de ponte de safena, o cirurgião retira um segmento da veia safena da perna do paciente para desviar o fluxo de sangue da artéria coronária obstruída. Ao realizar esse procedimento, a equipe médica deve estar ciente de que o vaso enxertado passará a suportar um regime hemodinâmico muito diferente do seu local de origem, uma vez que a pressão do sangue bombeado pelo ventrículo esquerdo exige características histológicas específicas para suportar adequadamente as elevadas pressões do sistema arterial.\n\nCom relação ao exposto acima, assinale a alternativa CORRETA que apresenta a principal característica histológica que se relaciona à diferença entre esses vasos.",
+  "statementComplete": true
+ },
+ {
+  "number": 35,
+  "topicId": "bio_metabolismo_energetico",
+  "subject": "Biologia",
+  "chapter": "Bioenergética: Fermentação e Respiração",
+  "title": "Onde o cianeto age",
+  "concept": "A cadeia respiratória fica na membrana interna da mitocôndria.",
+  "steps": [
+   "O enunciado fala da “transferência final de elétrons para o oxigênio”. É a última etapa da cadeia respiratória.",
+   "A enzima é a citocromo c oxidase, o complexo IV. Ela está presa à membrana interna.",
+   "As dobras dessa membrana são as cristas, que aumentam a área. É D.",
+   "A: na matriz ocorre o ciclo de Krebs. B: no espaço intermembranas só se acumulam prótons. C: a membrana externa não tem a cadeia.",
+   "Alternativa D."
+  ],
+  "trap": "Ligar mitocôndria direto a ciclo de Krebs e marcar A. A questão pede o lugar da etapa bloqueada.",
+  "retrieval": [
+   "Por que surge ácido lático nessa intoxicação?",
+   "O que acontece com o oxigênio do sangue, se a célula não o usa?"
+  ],
+  "transfer": "Exercício autoral: por que o sangue venoso do paciente intoxicado por cianeto fica vermelho vivo?",
+  "criteria": [
+   "As células não consomem o oxigênio.",
+   "A hemoglobina volta ainda carregada."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "na matriz mitocondrial, compartimento que delimita o genoma e é o local do ciclo de Krebs."
+   },
+   {
+    "id": "b",
+    "text": "no espaço intermembranas, região que acumula temporariamente íons prótons provenientes da matriz."
+   },
+   {
+    "id": "c",
+    "text": "na membrana mitocondrial externa, barreira lipídica lisa que isola o conteúdo interno do citoplasma da célula."
+   },
+   {
+    "id": "d",
+    "text": "na membrana mitocondrial interna, estrutura cujas invaginações aumentam a área de superfície para a síntese de ATP."
+   }
+  ],
+  "pages": [
+   22
+  ],
+  "statement": "Durante um atendimento emergencial, um médico recebe um paciente com quadro grave de intoxicação por cianeto após exposição à fumaça de um incêndio industrial. O paciente apresenta taquipneia extrema, confusão mental e acidose lática severa. Nesse sentido, o cianeto atua bloqueando diretamente um complexo proteico, que impede a transferência final de elétrons para o oxigênio molecular.\n\nConsiderando a anatomia microscópica da organela afetada, é CORRETO afirmar que a atividade da enzima bloqueada pelo gás ocorre especificamente",
+  "statementComplete": true
+ },
+ {
+  "number": 36,
+  "topicId": "bio_estrutura_fisio_celular",
+  "subject": "Biologia",
+  "chapter": "Membranas Celulares",
+  "title": "Duas formas de entrar na célula",
+  "concept": "Um inibidor mostra de que o transporte depende: se a curva cai, aquilo era necessário.",
+  "steps": [
+   "Glicose: no controle (I) ela entra. Com ouabaína (III) ou sem ATP (IV), quase para.",
+   "A ouabaína bloqueia a bomba que cria o gradiente de sódio. Então a glicose entra de carona com o sódio: é transporte ativo secundário.",
+   "Proteína: no controle (II) ela entra e com ouabaína (V) também. Só para sem ATP (VI). É grande (80 kDa) e se liga a um receptor: endocitose mediada por receptor.",
+   "A chama a entrada da glicose de difusão facilitada, que não pararia. B diz que a proteína depende do sódio, mas a curva V não cai. D chama a proteína de difusão facilitada.",
+   "Alternativa C."
+  ],
+  "trap": "Aceitar B porque a primeira metade está certa. Compare as curvas II e V: sem o gradiente de sódio a proteína continua entrando.",
+  "retrieval": [
+   "O que a ouabaína bloqueia?",
+   "Por que uma proteína de 80 kDa não passa por um canal?"
+  ],
+  "transfer": "Exercício autoral: uma substância entra na célula igual com e sem ATP e satura em alta concentração. Que transporte é esse?",
+  "criteria": [
+   "Não gasta energia, e a saturação indica proteína transportadora.",
+   "É difusão facilitada."
+  ],
+  "difficulty": "hard",
+  "options": [
+   {
+    "id": "a",
+    "text": "A curva I demonstra que a glicose entra na célula por difusão facilitada usando uma proteína saturável e independente de ATP; a curva II demonstra que a proteína recombinante entra por endocitose mediada por receptor e é indiretamente dependente de ATP."
+   },
+   {
+    "id": "b",
+    "text": "As curvas I e III demonstram que a entrada da glicose ocorre por uma variação do transporte ativo e depende da atividade da Na+/K+ -ATPase; a curva II demonstra que a proteína recombinante é internalizada por endocitose mediada por receptor dependente do gradiente eletroquímico de sódio."
+   },
+   {
+    "id": "c",
+    "text": "As curvas I e III demonstram que a entrada da glicose depende do gradiente eletroquímico de sódio (uma variação do transporte ativo); as curvas II e VI demonstram que a proteína recombinante deixa de ser internalizada quando há redução da disponibilidade de ATP, compatível com endocitose mediada por receptor."
+   },
+   {
+    "id": "d",
+    "text": "A curva II demonstra que a proteína recombinante entra na célula por difusão facilitada, utilizando uma proteína que só funciona com o influxo da glicose; a glicose entra contra o gradiente de concentração (curva I), que depende tanto de ATP quanto da ação da Na+/K+ ATPase, um tipo de transporte ativo."
+   }
+  ],
+  "pages": [
+   22,
+   23
+  ],
+  "statement": "Em um estudo sobre fisiologia renal e terapias direcionadas, pesquisadores investigaram a capacidade de reabsorção das células epiteliais do túbulo contorcido proximal. O objetivo foi mapear o influxo (reabsorção) da glicose filtrada e, simultaneamente, avaliar a captação de uma proteína recombinante terapêutica desenvolvida para o tratamento de alterações inflamatórias do néfron. Para isso, os cientistas analisaram a velocidade de entrada de ambas as substâncias em função de suas concentrações no lúmen renal, sob condições de controle, após a adição de ouabaína (um inibidor específico da Na+/K+ ATPase) e após o tratamento com ácido bongcréquico (impede a exportação do ATP sintetizado na mitocôndria para o citosol – bloqueio de ATP). A proteína recombinante possui massa molecular aproximada de 80 kDa e liga-se especificamente a uma proteína presente na membrana apical das células do túbulo proximal. Os resultados estão representados no gráfico a seguir.\n\nFonte: gerado por CHATGPT, Open AI, 2026.\n\nConsidere que não há diferenças entre as curvas II e V e que as curvas IV e VI estão praticamente sobrepostas.\n\nCom base na análise cinética das curvas e no efeito fisiológico das drogas utilizadas, assinale a alternativa CORRETA que identifica o tipo de transporte realizado pelas moléculas apresentadas.",
+  "statementComplete": true
+ },
+ {
+  "number": 37,
+  "topicId": "bio_fisio_animal",
+  "subject": "Biologia",
+  "chapter": "Embriologia Animal",
+  "title": "A linha que organiza o embrião",
+  "concept": "Na gastrulação surge uma linha no meio do embrião. Por ela as células migram e formam os três folhetos.",
+  "steps": [
+   "O enunciado dá duas pistas: gastrulação e linha média do corpo.",
+   "A estrutura que surge nesse momento, na linha média, é a linha primitiva.",
+   "Ela deveria desaparecer. Restos na região do sacro podem originar o teratoma.",
+   "A: a notocorda se forma depois, a partir de células que entraram pela linha. B e C: tubo e crista neural surgem na neurulação, a etapa seguinte.",
+   "Alternativa D."
+  ],
+  "trap": "Escolher notocorda por também ficar no meio. Ela é resultado da gastrulação, e não a porta de entrada das células.",
+  "retrieval": [
+   "Quais são os três folhetos embrionários?",
+   "O que a notocorda induz a formar?"
+  ],
+  "transfer": "Exercício autoral: por que um teratoma pode ter cabelo, dente e cartilagem juntos?",
+  "criteria": [
+   "Ele vem de células capazes de formar vários tecidos.",
+   "Há derivados dos três folhetos."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "notocorda."
+   },
+   {
+    "id": "b",
+    "text": "tubo neural."
+   },
+   {
+    "id": "c",
+    "text": "crista neural."
+   },
+   {
+    "id": "d",
+    "text": "linha primitiva."
+   }
+  ],
+  "pages": [
+   23
+  ],
+  "statement": "“O Teratoma Sacrococcígeo (TSC) é uma neoplasia rara da primeira infância. Trata-se de um tumor congênito, geralmente diagnosticado in utero ou durante o período neonatal. [...] Acredita-se que todos os TSC sejam derivados de células germinativas primitivas (hipótese das células germinativas). Essa hipótese explica a distribuição anatômica peculiar dos TSC extragonadais ao longo da linha média do corpo”. PHI, Ji Hoon. Sacrococcygeal Teratoma: A Tumor at the Center of Embryogenesis. Korean Neurosurg Soc. Maio, 2021. Disponível em: 10.3340/jkns.2021.0015. Acesso em: 16 jul. 2026. Texto adaptado.\n\nCom relação ao exposto acima, durante a gastrulação, a referida “linha média do corpo”, pela qual as células germinativas distribuem-se e cuja alteração pode levar ao TSC, é interpretada como",
+  "statementComplete": true
+ },
+ {
+  "number": 38,
+  "topicId": "bio_fisio_animal",
+  "subject": "Biologia",
+  "chapter": "Reprodução Humana e Métodos Contraceptivos",
+  "title": "Sertoli e granulosa: quem nutre o gameta",
+  "concept": "As gônadas têm dois tipos de ajudante: um nutre o gameta, o outro produz hormônio inicial.",
+  "steps": [
+   "No testículo: Sertoli nutre e protege os espermatozoides em formação. Leydig produz testosterona.",
+   "No ovário: a granulosa envolve e nutre o ovócito. A teca interna produz andrógenos.",
+   "Quem nutre com quem nutre: Sertoli equivale à granulosa. As duas respondem ao FSH.",
+   "Leydig equivale à teca interna, e as duas respondem ao LH. O corpo albicans é cicatriz.",
+   "Alternativa A."
+  ],
+  "trap": "Trocar os pares e marcar C. Use o hormônio: FSH age em Sertoli e granulosa; LH age em Leydig e teca.",
+  "retrieval": [
+   "Que célula produz testosterona?",
+   "Que hormônio estimula a célula de Sertoli?"
+  ],
+  "transfer": "Exercício autoral: um homem usa testosterona sintética. Por que a produção de espermatozoides cai?",
+  "criteria": [
+   "O excesso inibe a hipófise, e caem LH e FSH.",
+   "Falta estímulo a Sertoli e testosterona dentro do testículo."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "Sertoli equivalem-se às células da granulosa."
+   },
+   {
+    "id": "b",
+    "text": "Leydig equivalem-se às células da granulosa."
+   },
+   {
+    "id": "c",
+    "text": "Sertoli equivalem-se às células da teca interna."
+   },
+   {
+    "id": "d",
+    "text": "Leydig equivalem-se às células do corpo albicans."
+   }
+  ],
+  "pages": [
+   24
+  ],
+  "statement": "Está representado, a seguir, um esquema simplificado do eixo hipotalâmico-hipofisário-gonadal que apresenta as vias de sinalização envolvidas com o ciclo gametogênico:\n\nResumo do eixo hipotalâmico-hipofisário-gonadal\n\nFonte: ZULU, NAKAO & SAWAMUKAI, 2022. Disponível em: 10.22256/pubvet.v8n15.1753. Acesso em: 01 set. 2026. Imagem adaptada.\n\nNo estroma das gônadas existem células de suporte que garantem a nutrição, a proteção e a sustentação dos gametas. Resguardadas as diferenças entre espermatogênese e ovogênese, é possível estabelecer equivalências que culminam na produção de um gameta viável e que garante a perpetuação da espécie humana.\n\nCom relação à perspectiva da equivalência fisiológica e do papel dessas células de suporte para o desenvolvimento dos gametas, é CORRETO afirmar que as células de",
+  "statementComplete": true
+ },
+ {
+  "number": 39,
+  "topicId": "fis_estatica",
+  "subject": "Física",
+  "chapter": "Hidrostática: Densidade e Pressão",
+  "title": "Um metro de água aperta o pulmão",
+  "concept": "A cada metro de profundidade na água, a pressão sobe 0,1 atm.",
+  "steps": [
+   "Pressão da água: d·g·h = 1.000 · 10 · 1 = 10⁴ Pa = 0,1 atm.",
+   "Pressão total: 1,0 + 0,1 = 1,1 atm.",
+   "Temperatura constante: p₁V₁ = p₂V₂. Então 1,0 · 4,4 = 1,1 · V.",
+   "V = 4,4 ÷ 1,1 = 4,0 L. O ar foi comprimido.",
+   "Alternativa C."
+  ],
+  "trap": "Usar só a pressão da água, 0,1 atm, e esquecer a atmosfera. O volume daria 44 L, o que não tem sentido.",
+  "retrieval": [
+   "Por que se soma a pressão atmosférica?",
+   "A que profundidade o volume cairia à metade?"
+  ],
+  "transfer": "Exercício autoral: qual seria o volume do mesmo ar a 10 m de profundidade?",
+  "criteria": [
+   "Pressão total: 1 + 1 = 2 atm.",
+   "V = 4,4 ÷ 2 = 2,2 L."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "3,5 L."
+   },
+   {
+    "id": "b",
+    "text": "3,8 L."
+   },
+   {
+    "id": "c",
+    "text": "4,0 L."
+   },
+   {
+    "id": "d",
+    "text": "4,4 L."
+   }
+  ],
+  "pages": [
+   25
+  ],
+  "statement": "Durante uma prova de travessia em águas abertas, um atleta foi resgatado após apresentar sinais compatíveis com edema pulmonar por imersão. No instante do resgate, seu tórax permanecia a aproximadamente 1,0 m abaixo da superfície da água. Antes da prova, exames de rotina estimaram que seus pulmões continham cerca de 4,4 L de ar, em equilíbrio com a pressão atmosférica de 1,0 atm. Em indivíduos suscetíveis, a pressão externa total sobre a caixa torácica pode dificultar a expansão pulmonar e favorecer o desenvolvimento do chamado edema pulmonar por imersão, condição rara descrita em praticantes de mergulho e de natação em águas abertas.\n\nPara fins de modelagem física, despreze os efeitos da elasticidade dos tecidos, da rigidez da caixa torácica e da ação dos músculos respiratórios, admitindo que a temperatura do ar contido nos pulmões permaneça constante durante todo o processo. Considere a densidade da água igual a 1,0 × 10³ kg/m³, a aceleração da gravidade igual a 10 m/s² e adote 1,0 atm = 1,0 × 10⁵ Pa.\n\nCom relação às condições descritas acima, assinale a alternativa CORRETA que apresenta o volume de ar nos pulmões do atleta, no instante do resgate.",
+  "statementComplete": true
+ },
+ {
+  "number": 40,
+  "topicId": "fis_ondas_fundamentos",
+  "subject": "Física",
+  "chapter": "Conceitos Básicos",
+  "title": "Frequência cardíaca no papel quadriculado",
+  "concept": "Frequência é o inverso do tempo entre duas batidas.",
+  "steps": [
+   "Meça a distância entre dois picos: 3,75 quadrados grandes.",
+   "Cada quadrado grande vale 0,2 s. Período: 3,75 · 0,2 = 0,75 s.",
+   "Em um minuto: 60 ÷ 0,75 = 80 batimentos.",
+   "Na coluna de 36 a 45 anos, 80 está entre 76 e 82. É “menos boa”.",
+   "Alternativa D."
+  ],
+  "trap": "Ler a coluna errada. Para 26 a 35 anos o resultado seria o mesmo aqui, mas os limites mudam, e um valor como 82 trocaria de faixa.",
+  "retrieval": [
+   "Como conferir a conta usando quatro intervalos seguidos?",
+   "Que frequência dá um intervalo de 5 quadrados grandes?"
+  ],
+  "transfer": "Exercício autoral: entre dois picos há 3 quadrados grandes. Qual é a frequência?",
+  "criteria": [
+   "Período: 3 · 0,2 = 0,6 s.",
+   "60 ÷ 0,6 = 100 batimentos por minuto."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "boa."
+   },
+   {
+    "id": "b",
+    "text": "ruim."
+   },
+   {
+    "id": "c",
+    "text": "normal."
+   },
+   {
+    "id": "d",
+    "text": "menos boa."
+   }
+  ],
+  "pages": [
+   25,
+   26
+  ],
+  "statement": "A Frequência Cardíaca (FC) indica o número de contrações do coração por minuto, refletindo a atividade cardíaca e circulatória, sendo influenciada por fatores como idade, sexo e estresse. O Eletrocardiograma (ECG) mede a atividade elétrica do coração através de eletrodos na pele, permitindo avaliar o ritmo e frequência cardíaca, além de identificar anomalias como arritmias e infartos. O resultado é impresso em uma folha quadriculada, onde cada conjunto de cinco quadrados pequenos representa 0,2 segundos.\n\nFonte: do(a) autor(a).\n\nA tabela a seguir apresenta valores de referência da frequência cardíaca, em batimentos por minuto (BPM), para homens acima de 18 anos de idade.\n\nIdade (anos): 18-25 | 26-35 | 36-45 | 46-55 | 56-65 | +65\nExcelente: 56-61 | 55-61 | 57-62 | 58-63 | 57-61 | 56-61\nBoa: 62-65 | 62-65 | 63-66 | 64-67 | 62-67 | 62-65\nNormal: 70-73 | 71-74 | 71-75 | 72-76 | 72-75 | 70-73\nMenos boa: 74-81 | 75-81 | 76-82 | 77-83 | 76-81 | 74-79\nRuim: +82 | +82 | +83 | +84 | +82 | +80\n\nMEDPREV. Frequência Cardíaca: como medir os batimentos. Medprev, 2026. Disponível em: https://medprev.online/blog/frequencia-cardiaca/. Acesso em: 20 de jul. 2026. Texto adaptado.\n\nNa imagem a seguir, tem-se o eletrocardiograma de um paciente do sexo masculino com 40 anos de idade.\n\nFonte: do(a) autor(a).\n\nCom relação às informações apresentadas no texto, na tabela e no eletrocardiograma, é CORRETO afirmar que esse paciente apresenta FC",
+  "statementComplete": true
+ },
+ {
+  "number": 41,
+  "topicId": "fis_fisica_moderna",
+  "subject": "Física",
+  "chapter": "Noções Básicas de Física Quântica",
+  "title": "A luz que denuncia o hidrogênio",
+  "concept": "No átomo de Bohr, o elétron que desce de nível solta um fóton.",
+  "steps": [
+   "O telescópio registrou uma linha de emissão. Emissão é luz saindo do átomo.",
+   "Para soltar energia, o elétron precisa ir de um nível maior para um menor.",
+   "O fóton leva exatamente a diferença entre os dois níveis. Por isso cada elemento tem suas linhas.",
+   "A descreve absorção. B é a ideia clássica, em que o elétron cairia no núcleo. D fala de outro processo.",
+   "Alternativa C."
+  ],
+  "trap": "Trocar absorção por emissão. Absorver leva o elétron para cima; emitir acontece na descida.",
+  "retrieval": [
+   "Por que as linhas têm cores bem definidas?",
+   "O que se vê quando o gás absorve luz?"
+  ],
+  "transfer": "Exercício autoral: um elétron desce de −1,5 eV para −3,4 eV. Qual é a energia do fóton?",
+  "criteria": [
+   "3,4 − 1,5 = 1,9 eV.",
+   "É a linha vermelha do hidrogênio."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "A absorção de um fóton, promovendo um elétron para um nível de energia mais elevado."
+   },
+   {
+    "id": "b",
+    "text": "A emissão contínua de radiação durante o deslocamento do elétron em direção ao núcleo."
+   },
+   {
+    "id": "c",
+    "text": "A emissão de um fóton durante a transição de um elétron para um nível de energia menos elevado."
+   },
+   {
+    "id": "d",
+    "text": "A interação de um fóton incidente com a eletrosfera do átomo, produzindo uma nova radiação eletromagnética."
+   }
+  ],
+  "pages": [
+   27
+  ],
+  "statement": "Analisar a luz proveniente de galáxias formadas há mais de 13 bilhões de anos é como observar o Universo em seus primeiros instantes. Em 2025, o Telescópio Espacial James Webb (JWST) detectou a presença de hidrogênio gasoso nessas galáxias por meio da análise de seus espectros de luz. Essa identificação é possível, porque as transições eletrônicas previstas pelo modelo atômico de Bohr produzem fótons com energias bem definidas, caracterizando linhas espectrais próprias de cada elemento químico.\n\nNASA. James Webb Space Telescope. Nasa. Disponível em: https://science.nasa.gov/mission/webb/. Acesso em: 29 jun. 2026.\n\nAo analisar os dados enviados pelo telescópio, a equipe de astrônomos identificou um pico de intensidade correspondente a uma linha de emissão característica do hidrogênio.\n\nDe acordo com o modelo atômico de Bohr, assinale a alternativa CORRETA que explica como ocorreu a detecção desse sinal nos átomos de hidrogênio dessa galáxia.",
+  "statementComplete": true
+ },
+ {
+  "number": 42,
+  "topicId": "fis_energia",
+  "subject": "Física",
+  "chapter": "Potência, Máquina e Rendimento",
+  "title": "Energia é a área do gráfico",
+  "concept": "Em um gráfico de potência por tempo, a área é a energia.",
+  "steps": [
+   "A geração passa do consumo das 8 h às 16 h. Forma um triângulo de base 8 h e altura 5 − 2 = 3 MW.",
+   "Área: 8 · 3 ÷ 2 = 12 MWh. Aproveitam-se 75%: 9 MWh.",
+   "Em joules: 9 · 3,6 · 10⁹ = 3,24 · 10¹⁰ J.",
+   "Um bloco: m·g·h = 20.000 · 10 · 81 = 1,62 · 10⁷ J. Número: 3,24 · 10¹⁰ ÷ 1,62 · 10⁷ = 2.000.",
+   "Alternativa D."
+  ],
+  "trap": "Usar a área toda sob a curva da geração. Só o que sobra do consumo carrega a bateria.",
+  "retrieval": [
+   "Por que a altura do triângulo é 3 e não 5?",
+   "O que mudaria se o rendimento fosse de 100%?"
+  ],
+  "transfer": "Exercício autoral: quantos desses blocos um excedente de 6 MWh ergueria, com o mesmo rendimento?",
+  "criteria": [
+   "É metade dos 12 MWh.",
+   "Metade dos blocos: 1.000."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "1.500 blocos."
+   },
+   {
+    "id": "b",
+    "text": "1.600 blocos."
+   },
+   {
+    "id": "c",
+    "text": "1.800 blocos."
+   },
+   {
+    "id": "d",
+    "text": "2.000 blocos."
+   }
+  ],
+  "pages": [
+   28,
+   29
+  ],
+  "statement": "À medida que aumenta a participação de fontes renováveis na matriz energética, surge um desafio importante: a produção de energia nem sempre coincide com os horários de maior consumo. Para minimizar esse problema, vêm sendo desenvolvidos sistemas de armazenamento de energia, entre eles, as chamadas baterias gravitacionais.\n\nO funcionamento dessas baterias é baseado em um princípio simples: em momentos de excesso de geração, a energia elétrica disponível é utilizada para elevar grandes massas a determinadas alturas, armazenando energia na forma de energia potencial gravitacional. Quando a produção diminui ou a demanda aumenta, essas massas são liberadas e descem sob ação da gravidade, movimentando geradores que convertem a energia mecânica em energia elétrica, devolvendo-a à rede.\n\nSAAR, Mariana. Baterias Gravitacionais: O Futuro da Energia Armazenada. Universidade Federal de Juiz de Fora. 01 mai. 2026. Disponível em: https://energiainteligenteufjf.com.br/como-funciona/baterias-gravitacionais-o-futuro-da-energia-armazenada/. Acesso em: 21 jul. 2026. Texto adaptado.\n\nO gráfico a seguir mostra a potência gerada por uma usina solar e a potência consumida por uma comunidade ao longo de um dia. Admita que toda a energia correspondente à região do gráfico em que a potência gerada supera a potência consumida seja integralmente destinada ao carregamento do sistema de baterias gravitacionais. Considere, ainda, que os trechos inclinados do gráfico sejam lineares.\n\nPotência gerada por uma usina solar e potência consumida ao longo do dia por uma comunidade\n\nFonte: do(a) autor(a).\n\nNessa comunidade, o sistema de baterias gravitacionais utiliza blocos de concreto de massa igual a 20 toneladas. Considere que o centro de massa de cada bloco seja elevado até a altura de 81 m em relação ao solo. Inicialmente, a plataforma encontra-se vazia. Durante o processo de elevação, apenas 75% da energia elétrica excedente é efetivamente convertida em energia potencial gravitacional dos blocos, sendo o restante dissipado em perdas mecânicas e elétricas. Considere: g = 10 m/s²; 1 MWh = 3,6 × 10⁹ J\n\nCom relação ao exposto acima, ao final do período de excedente energético representado no gráfico, é CORRETO afirmar que o número máximo de blocos que poderá ser armazenado na plataforma é",
+  "statementComplete": true
+ },
+ {
+  "number": 43,
+  "topicId": "qui_solucoes",
+  "subject": "Química",
+  "chapter": "Dispersões",
+  "title": "Quanto sal há em 5 litros de soro",
+  "concept": "“0,9% m/v” quer dizer 0,9 g de sal em cada 100 mL.",
+  "steps": [
+   "5 L são 5.000 mL, ou 50 porções de 100 mL.",
+   "Cada porção leva 0,9 g.",
+   "50 · 0,9 = 45 g.",
+   "A usa 500 mL. C é a massa de 1 mol de NaCl, dado que não entra. D usa 10 L.",
+   "Alternativa B."
+  ],
+  "trap": "Errar a vírgula ao passar de litro para mililitro. Guarde: 0,9% é 9 g por litro.",
+  "retrieval": [
+   "Quantos gramas há em 1 L de soro?",
+   "Por que o soro precisa ser isotônico?"
+  ],
+  "transfer": "Exercício autoral: quanto sal há em um frasco de 250 mL de soro fisiológico?",
+  "criteria": [
+   "São 9 g por litro; um quarto de litro.",
+   "9 ÷ 4 = 2,25 g."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "4,5 g."
+   },
+   {
+    "id": "b",
+    "text": "45 g."
+   },
+   {
+    "id": "c",
+    "text": "58,5 g."
+   },
+   {
+    "id": "d",
+    "text": "90 g."
+   }
+  ],
+  "pages": [
+   30
+  ],
+  "statement": "O soro fisiológico (solução de cloreto de sódio a 0,9% m/v) é uma solução isotônica em relação aos líquidos corporais, indispensável para a saúde e cuidados pessoais. Suas utilizações incluem hidratação intravenosa, lavagem nasal, limpeza de feridas, nebulização e diluição de medicamentos.\n\nUm laboratório farmacêutico preparou 5 litros de soro fisiológico pela pesagem do cloreto de sódio (grau farmacêutico) e dissolução em água destilada, obtendo uma solução de concentração 0,9% (m/v).\n\nCom relação ao exposto acima, assinale a alternativa CORRETA que apresenta a massa de cloreto de sódio pesada para preparar a solução de soro fisiológico citada.",
+  "statementComplete": true
+ },
+ {
+  "number": 44,
+  "topicId": "qui_termoquimica",
+  "subject": "Química",
+  "chapter": "Termoquímica I",
+  "title": "Bolsa quente e bolsa fria no gráfico",
+  "concept": "Se os produtos têm menos energia que os reagentes, a diferença saiu como calor.",
+  "steps": [
+   "Bolsa A: reagentes em 40 e produtos em −60. ∆H = −60 − 40 = −100 kJ/mol. Liberou calor: exotérmica.",
+   "Bolsa B: reagentes em 0 e produtos em 50. ∆H = +50 kJ/mol. Absorveu calor: endotérmica.",
+   "D diz exatamente o que ocorre em A.",
+   "A da prova acerta “endotérmica”, mas diz que há liberação de calor. B chama a bolsa fria de exotérmica. C chama A de endotérmica.",
+   "Alternativa D."
+  ],
+  "trap": "Parar na primeira palavra certa. A alternativa A começa bem e erra na justificativa.",
+  "retrieval": [
+   "Qual é a energia de ativação da bolsa A?",
+   "Por que a bolsa fria esfria a pele?"
+  ],
+  "transfer": "Exercício autoral: reagentes em 20 e produtos em 80 kJ/mol. Calcule ∆H e diga o tipo de reação.",
+  "criteria": [
+   "∆H = 80 − 20 = +60 kJ/mol.",
+   "Endotérmica."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "O diagrama da bolsa B representa uma reação endotérmica, pois há liberação de calor do ambiente, com ∆H positivo."
+   },
+   {
+    "id": "b",
+    "text": "O diagrama da bolsa B representa uma reação exotérmica, pois há liberação de calor para o ambiente, com ∆H negativo."
+   },
+   {
+    "id": "c",
+    "text": "O diagrama da bolsa A representa uma reação endotérmica, pois os produtos apresentam menor entalpia que os reagentes, com ∆H positivo."
+   },
+   {
+    "id": "d",
+    "text": "O diagrama da bolsa A representa uma reação exotérmica, pois os produtos apresentam menor entalpia que os reagentes, com ∆H negativo."
+   }
+  ],
+  "pages": [
+   30,
+   31
+  ],
+  "statement": "Bolsas térmicas instantâneas são dispositivos que geram calor ou frio rapidamente, através de uma reação química ou física, sem a necessidade de micro-ondas, fogão ou geladeira.\n\nAs bolsas de calor contêm uma solução líquida, geralmente acetato de sódio, e uma pequena placa ou disco de metal. Ao flexionar o disco, o líquido inicia um processo de cristalização, liberando calor imediato. São muito usadas para aliviar cólicas, dores musculares, tensões e rigidez articular. Também são ótimas para aquecer as mãos em dias muito frios ou durante viagens.\n\nJá as bolsas de frio contêm dois sachês internos separados, um com água e outro com nitrato de amônio ou ureia. Ao apertar a bolsa, a barreira se rompe e os componentes se misturam, causando uma reação que absorve calor e gela a bolsa na hora. São ideais para primeiros socorros em caso de entorses, pancadas, inchaços ou inflamações, pois o frio imediato ajuda a reduzir o fluxo sanguíneo na área afetada.\n\nA imagem a seguir mostra dois diagramas de energia (entalpia) em função do progresso das reações que acontecem nas bolsas de calor (bolsa A) e bolsas de frio (bolsa B).\n\nFonte: do(a) autor(a).\n\nCom relação aos diagramas de energia (entalpia x progresso da reação), assinale a alternativa CORRETA.",
+  "statementComplete": true
+ },
+ {
+  "number": 45,
+  "topicId": "qui_polaridade_geometria",
+  "subject": "Química",
+  "chapter": "Interações Intermoleculares",
+  "title": "Álcool pequeno se mistura melhor",
+  "concept": "Semelhante dissolve semelhante: água é polar e prefere moléculas polares.",
+  "steps": [
+   "O grupo OH do álcool é polar e faz ligação de hidrogênio com a água.",
+   "A cadeia de carbonos é apolar. Quanto maior, mais ela atrapalha.",
+   "Metanol tem 1 carbono; butanol tem 4. O metanol é mais solúvel. É B.",
+   "A: o hexano não tem OH e quase não se dissolve. C: a água não dissolve tudo. D: inverte o efeito da cadeia.",
+   "Alternativa B."
+  ],
+  "trap": "Levar ao pé da letra a expressão “solvente universal”. Óleo e gasolina são a prova do contrário.",
+  "retrieval": [
+   "Por que o hexano não se mistura com a água?",
+   "Coloque em ordem: etanol, butanol, metanol."
+  ],
+  "transfer": "Exercício autoral: por que a glicose, com 6 carbonos, é muito solúvel em água?",
+  "criteria": [
+   "Ela tem cinco grupos OH.",
+   "Há muitos pontos de ligação de hidrogênio."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "O hexano apresenta maior solubilidade em água que o etanol, pois sua cadeia carbônica é a maior e, consequentemente, maior será a área de contato com água."
+   },
+   {
+    "id": "b",
+    "text": "O metanol apresenta maior solubilidade em água que o butanol, pois possui menor cadeia carbônica e maior predominância do efeito polar da hidroxila."
+   },
+   {
+    "id": "c",
+    "text": "Os quatro componentes apresentados possuem solubilidade semelhante em água, uma vez que a molécula de água é um solvente universal."
+   },
+   {
+    "id": "d",
+    "text": "O butanol é mais solúvel em água que o metanol, pois o aumento da cadeia carbônica favorece a formação de ligações de hidrogênio com as moléculas de água."
+   }
+  ],
+  "pages": [
+   32
+  ],
+  "statement": "A limpeza de pisos incrustados exige o uso de produtos desincrustantes, que podem ser químicos comerciais ou misturas caseiras, dependendo do tipo de piso e da sujeira. Uma indústria química desenvolveu uma nova formulação líquida de desincrustante para a limpeza de pisos com incrustações severas. Durante os testes de desenvolvimento da formulação, observou-se que alguns compostos apresentavam elevada solubilidade em água, enquanto outros eram praticamente insolúveis. A equipe de desenvolvimento verificou que fatores como o tamanho da cadeia carbônica, a geometria molecular, o momento de dipolo e a polaridade das moléculas influenciam diretamente na interação entre o soluto e o solvente.\n\nCom relação aos compostos orgânicos metanol, etanol, butanol e hexano, considerando seus parâmetros de solubilidade em água, assinale a alternativa CORRETA.",
+  "statementComplete": true
+ },
+ {
+  "number": 46,
+  "topicId": "qui_inorganica",
+  "subject": "Química",
+  "chapter": "Equações Iônicas e outras Teorias para Ácidos e Bases",
+  "title": "Vinagre contra a amônia",
+  "concept": "Amônia é base. Um ácido fraco a neutraliza.",
+  "steps": [
+   "Balanceie: CO(NH₂)₂ + H₂O → 2 NH₃ + CO₂. Um mol de ureia dá 3 mols de gás.",
+   "Nas CNTP, 3 · 22,4 = 67,2 L. A erra ao dizer 44,8 L. B erra ao dizer 2 mols.",
+   "O vinagre tem ácido acético, que reage com a amônia e forma um sal (íon amônio). C está certa.",
+   "D: carbonato é básico e não ajudaria a neutralizar outra base.",
+   "Alternativa C."
+  ],
+  "trap": "Contar só a amônia e esquecer o CO₂. Os dois são gases.",
+  "retrieval": [
+   "Quantos mols de gás saem de 2 mols de ureia?",
+   "Por que o íon amônio atravessa menos a parede do rúmen?"
+  ],
+  "transfer": "Exercício autoral: que volume de gás, nas CNTP, 30 g de ureia produzem? (M = 60 g/mol)",
+  "criteria": [
+   "30 g são 0,5 mol, que dão 1,5 mol de gás.",
+   "1,5 · 22,4 = 33,6 L."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "O volume de gases obtidos da ação enzimática sobre cada mol de ureia digerida pelo ruminante corresponde a 44,8 litros nas Condições Normais de Temperatura e Pressão (CNTP)."
+   },
+   {
+    "id": "b",
+    "text": "O consumo de um mol de ureia resulta na produção de dois mols de gás nas Condições Normais de Temperatura e Pressão (CNTP)."
+   },
+   {
+    "id": "c",
+    "text": "A administração de vinagre por via oral é o procedimento adequado para se neutralizar o excesso de amônia produzido na digestão da ureia."
+   },
+   {
+    "id": "d",
+    "text": "A medida profilática adequada à intoxicação pelo excesso de ureia é adicionar à ração animal uma substância alcalina, como carbonato de cálcio CaCO₃."
+   }
+  ],
+  "pages": [
+   32,
+   33
+  ],
+  "statement": "A inclusão de ureia CO(NH₂)₂ na dieta de ruminantes baseia-se em um aspecto fascinante e exclusivo da anatomia desses animais: a presença do rúmen e a sua população de microrganismos (bactérias, fungos e protozoários). Diferente de nós, humanos, os ruminantes conseguem transformar compostos químicos simples em proteína de alta qualidade.\n\nO rúmen é uma \"fábrica\" de proteína. A ureia é uma fonte de nitrogênio não-proteico. Ela não contém aminoácidos e, portanto, não é uma proteína em si. No entanto, o processo ocorre da seguinte forma: quando o animal consome a ureia, as enzimas (ureases) dos microrganismos do rúmen a quebram rapidamente, liberando amônia e gás carbônico, de acordo com a equação da reação química enzimática não balanceada a seguir.\n\nCO(NH₂)₂(s) + H₂O(l) → NH₃(g) + CO₂(g)\n\nUma vez no sangue, se o fígado não conseguir metabolizar a amônia a tempo, seus níveis sobem drasticamente (hiperamonemia), causando tremores, salivação excessiva, dificuldades respiratórias, coordenação motora prejudicada e, frequentemente, a morte rápida do animal.\n\nCom relação ao exposto acima, assinale a alternativa CORRETA que apresenta os conhecimentos químicos adequados envolvidos nessa situação.",
+  "statementComplete": true
+ },
+ {
+  "number": 47,
+  "topicId": "qui_estequiometria",
+  "subject": "Química",
+  "chapter": "Cálculos Estequiométricos",
+  "title": "Ácido fosfórico e cal",
+  "concept": "Primeiro balanceie. Depois use a proporção em mols.",
+  "steps": [
+   "Equação balanceada: 2 H₃PO₄ + 3 Ca(OH)₂ → Ca₃(PO₄)₂ + 6 H₂O.",
+   "Proporção: 3 mols de base para 2 mols de ácido. Com 0,60 mol de base, são 0,40 mol de ácido.",
+   "Massa molar do H₃PO₄: 3 + 31 + 64 = 98 g/mol.",
+   "0,40 · 98 = 39,2 g.",
+   "Alternativa B."
+  ],
+  "trap": "Usar a equação sem balancear. A proporção 1 para 1 daria 58,8 g, que é a alternativa D.",
+  "retrieval": [
+   "Como conferir o balanceamento pelos H⁺ e OH⁻?",
+   "Quanta base neutraliza 1 mol do ácido?"
+  ],
+  "transfer": "Exercício autoral: que massa de Ca(OH)₂ neutraliza 9,8 g de H₃PO₄? (M da base = 74 g/mol)",
+  "criteria": [
+   "9,8 g são 0,10 mol de ácido, que pedem 0,15 mol de base.",
+   "0,15 · 74 = 11,1 g."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "29,6 g."
+   },
+   {
+    "id": "b",
+    "text": "39,2 g."
+   },
+   {
+    "id": "c",
+    "text": "44,4 g."
+   },
+   {
+    "id": "d",
+    "text": "58,8 g."
+   }
+  ],
+  "pages": [
+   33
+  ],
+  "statement": "Para corrigir o solo para o plantio, o primeiro passo é realizar uma análise química do solo em laboratório especializado. A partir disso, é feita a correção da acidez (calagem) e a reposição de nutrientes (adubação), aplicando corretivos como calcário, gesso ou cinzas, e incorporando bastante matéria orgânica para melhorar a qualidade da terra.\n\nSolos brasileiros tendem a ser ácidos e ricos em alumínio tóxico, o que \"prende\" os nutrientes e impede o crescimento das raízes. Para resolver esse problema, aplica-se o calcário, que eleva o pH da terra, neutraliza o alumínio e fornece cálcio e magnésio ao solo. Essa correção da acidez do solo é uma prática comum na agricultura para melhorar a disponibilidade de nutrientes e favorecer o desenvolvimento das culturas.\n\nDeste modo, em uma tentativa de correção do solo, agrônomos sugeriram, em um experimento, a neutralização da solução contendo ácido fosfórico utilizando hidróxido de cálcio, uma base frequentemente utilizada para correção da acidez. A reação química não balanceada é representada por: H₃PO₄(aq) + Ca(OH)₂(aq) → Ca₃(PO₄)₂(s) + H₂O(l)\n\nNa reação de neutralização apresentada, foram utilizados 0,60 mol de hidróxido de cálcio.\n\nCom relação ao exposto acima e considerando que a reação ocorre de forma completa, sem excesso de reagentes, assinale a alternativa CORRETA que apresenta a massa de ácido fosfórico necessária para neutralizar completamente essa quantidade de base.",
+  "statementComplete": true
+ },
+ {
+  "number": 48,
+  "topicId": "qui_organica_fundamentos",
+  "subject": "Química",
+  "chapter": "Isomeria",
+  "title": "Dois remédios, dois carbonos quirais em cada",
+  "concept": "Carbono quiral tem quatro ligantes diferentes. Com n deles há até 2ⁿ isômeros ópticos.",
+  "steps": [
+   "Venvanse: são quirais o carbono ligado ao CH₃ e ao NH, e o carbono ligado ao NH₂ e à carbonila. São 2.",
+   "Ritalina: são quirais o carbono ligado ao anel benzênico e ao éster, e o carbono do anel ligado ao NH. São 2.",
+   "Cada um tem 2² = 4 isômeros ópticos. Somando os dois, 8. C está certa.",
+   "A: há nitrogênio dentro da cadeia, então ela é heterogênea. B: não há cetona em nenhum; a Ritalina tem éster e amina. D: o Venvanse tem mais grupos NH e faz mais ligações de hidrogênio.",
+   "Alternativa C."
+  ],
+  "trap": "Chamar toda C=O de cetona. Veja o vizinho: com N é amida; com O é éster; com dois carbonos é cetona.",
+  "retrieval": [
+   "Por que o CH₂ nunca é quiral?",
+   "Que função tem a C=O do Venvanse?"
+  ],
+  "transfer": "Exercício autoral: o ácido lático é CH₃–CH(OH)–COOH. Quantos isômeros ópticos ele tem?",
+  "criteria": [
+   "Um carbono quiral: o do meio.",
+   "2¹ = 2 isômeros."
+  ],
+  "difficulty": "hard",
+  "options": [
+   {
+    "id": "a",
+    "text": "Os dois compostos apresentam cadeia carbônica homogênea, saturada e aromática."
+   },
+   {
+    "id": "b",
+    "text": "As funções orgânicas amina, amida e cetona podem ser observadas nos dois psicoestimulantes."
+   },
+   {
+    "id": "c",
+    "text": "O Venvanse e a Ritalina apresentam dois átomos de carbono quiral, totalizando oito enantiômeros distintos."
+   },
+   {
+    "id": "d",
+    "text": "A Ritalina tem maior potencial em realizar interações intermoleculares do tipo ligação de hidrogênio do que o Venvanse."
+   }
+  ],
+  "pages": [
+   34
+  ],
+  "statement": "O Venvanse (dimesilato de lisdexanfetamina) e a Ritalina (metilfenidato) são psicoestimulantes para o tratamento do Transtorno do Déficit de Atenção com Hiperatividade (TDAH), mas são quimicamente distintos.\n\nO Venvanse é um pró-fármaco. Isso significa que ele é inativo até ser metabolizado no organismo pelas hemácias, onde é quebrado em L-lisina (um aminoácido) e d-anfetamina (o componente ativo).\n\n[Figura 1: fórmula estrutural do Venvanse.]\n\nFonte: do(a) autor(a).\n\nJá o metilfenidato é o composto ativo desde o momento da ingestão. Ele age inibindo a recaptação de dopamina e noradrenalina no cérebro. [Figura 2: fórmula estrutural da Ritalina.]\n\nCom relação às propriedades físico-químicas desses psicoestimulantes, assinale a alternativa CORRETA.",
+  "statementComplete": true
+ },
+ {
+  "number": 49,
+  "topicId": "qui_oxirreducao",
+  "subject": "Química",
+  "chapter": "Processos de Oxirredução",
+  "title": "A vitamina C perde elétrons",
+  "concept": "Quem se oxida aumenta o número de oxidação e é o agente redutor.",
+  "steps": [
+   "O I₂ vai de 0 a −1 no iodeto: ganha elétrons. Ele é o oxidante. O ácido ascórbico é o redutor. A inverte.",
+   "Nos dois carbonos da ligação dupla, cada C–OH dá número de oxidação +1.",
+   "No produto, cada um virou C=O: +2. Os dois carbonos passam de +1 para +2. É B.",
+   "C: 1 mol de I₂ dá 2 mols de HI, ou 12,04 · 10²³ moléculas. D: só duas carbonilas são cetona; a terceira é de éster, no anel.",
+   "Alternativa B."
+  ],
+  "trap": "Contar as três C=O como cetonas. A que está ao lado do oxigênio do anel é éster.",
+  "retrieval": [
+   "Por que a vitamina C protege a maçã cortada?",
+   "Que cor tem o iodo antes e depois da reação?"
+  ],
+  "transfer": "Exercício autoral: no etanal (CH₃CHO) e no ácido acético (CH₃COOH), qual é o número de oxidação do carbono da C=O?",
+  "criteria": [
+   "No etanal é +1; no ácido é +3.",
+   "Passar de um ao outro é oxidação."
+  ],
+  "difficulty": "hard",
+  "options": [
+   {
+    "id": "a",
+    "text": "A molécula de iodo é o agente redutor, enquanto a molécula de ácido ascórbico é o agente oxidante."
+   },
+   {
+    "id": "b",
+    "text": "Dois átomos de carbono, na cadeia cíclica do ácido ascórbico, têm seus números de oxidação aumentados de 1+ para 2+."
+   },
+   {
+    "id": "c",
+    "text": "Estequiometricamente, para cada mol de moléculas de iodo consumidas, são obtidas 6,02 × 10²³ moléculas de ácido iodídrico."
+   },
+   {
+    "id": "d",
+    "text": "O ácido deidroascórbico, produto da oxidação do ácido ascórbico pelo iodo, tem três grupos carbonila pertencentes à função cetona."
+   }
+  ],
+  "pages": [
+   35
+  ],
+  "statement": "O ácido ascórbico, ou vitamina C, é um composto orgânico cuja principal função é a hidroxilação do colágeno, a proteína fibrilar que dá resistência aos ossos, dentes, tendões e paredes dos vasos sanguíneos. Além disso, o ácido ascórbico é um poderoso antioxidante, sendo usado para transformar os radicais livres de oxigênio em formas inertes. Sua dosagem em medicamentos ocorre através de uma técnica analítica denominada Volumetria de Oxirredução, representada pela equação da reação química, não balanceada, do ácido com iodo, mostrada a seguir.\n\n[Figura: ácido ascórbico + I₂ → ácido deidroascórbico + H⁺ + I⁻, com as fórmulas estruturais.]\n\nCom relação aos conhecimentos químicos envolvidos nessa reação e em suas substâncias, assinale a alternativa CORRETA.",
+  "statementComplete": true
+ },
+ {
+  "number": 50,
+  "topicId": "qui_modelos_atomicos",
+  "subject": "Química",
+  "chapter": "Organização da Tabela Periódica dos Elementos",
+  "title": "Contando nêutrons do califórnio",
+  "concept": "Número de massa menos número atômico dá o número de nêutrons.",
+  "steps": [
+   "Califórnio-249 tem 98 prótons. Nêutrons: 249 − 98 = 151. A está certa.",
+   "B: dois núcleos se juntaram. Isso é fusão, e não fissão.",
+   "C: o cálcio tem 20 elétrons. O 48 é a massa.",
+   "D: a massa dos reagentes é 48 + 249 = 297, e o oganessônio tem 294. Saíram 3 nêutrons.",
+   "Alternativa A."
+  ],
+  "trap": "Ler o número de cima como carga. Em cima fica a massa; embaixo, os prótons.",
+  "retrieval": [
+   "Quantos nêutrons tem o oganessônio-294?",
+   "Por que a soma dos números de baixo se conserva?"
+  ],
+  "transfer": "Exercício autoral: complete: ²⁴⁹Cf + ¹⁵N → ²⁶⁰Db + x nêutrons.",
+  "criteria": [
+   "Massa: 249 + 15 = 264. Falta 264 − 260 = 4.",
+   "São 4 nêutrons; os prótons conferem: 98 + 7 = 105."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "O elemento químico califórnio apresenta um total de 151 nêutrons."
+   },
+   {
+    "id": "b",
+    "text": "O processo consiste na reação de fissão nuclear com produção de energia."
+   },
+   {
+    "id": "c",
+    "text": "O átomo de cálcio é constituído por 48 partículas de carga elétrica negativa."
+   },
+   {
+    "id": "d",
+    "text": "O oganessônio originado resulta da soma integral de todas as partículas subatômicas."
+   }
+  ],
+  "pages": [
+   36
+  ],
+  "statement": "A tabela periódica tem sua versão oficial mais recente datada de 4 de maio de 2022, quando a União Internacional de Química Pura e Aplicada (IUPAC) publicou atualizações com nomes, símbolos e massas atômicas aprovados.\n\nOs quatro novos elementos químicos, gerados artificialmente, foram oficialmente adicionados e nomeados na tabela periódica: o Nihônio (Nh), Moscóvio (Mc), Tenessino (Ts) e Oganessônio (Og). Eles completaram o sétimo período da tabela.\n\nPara sintetizar o oganessônio, os cientistas do Joint Institute for Nuclear Research (JINR), na Rússia, fundiram dois átomos específicos: o Cálcio-48 e o Califórnio-249 de acordo com a equação:\n\n⁴⁸₂₀Ca + ²⁴⁹₉₈Cf → ²⁹⁴₁₁₈Og + 3 ¹₀n\n\nO resultado de todo esse esforço tecnológico foi a produção de apenas três ou quatro átomos de oganessônio em toda a história, demonstrando a extrema complexidade dessa técnica.\n\nCom relação ao exposto acima, assinale a alternativa que apresenta a abordagem CORRETA quanto aos elementos químicos apresentados na equação e suas características atômicas envolvidas.",
+  "statementComplete": true
+ },
+ {
+  "number": 51,
+  "topicId": "mat_geometria_plana",
+  "subject": "Matemática",
+  "chapter": "Área do Círculo e de suas Partes",
+  "title": "A área da imagem de ultrassom",
+  "concept": "A área de um setor é ½ · α · r², com α em radianos.",
+  "steps": [
+   "A região é o setor grande menos o pequeno, com o mesmo ângulo.",
+   "Área = ½ · (π/4) · (R² − r²).",
+   "R² − r² = 400 − 36 = 364.",
+   "Com π = 3: (3/8) · 364 = 136,5 cm².",
+   "Alternativa B."
+  ],
+  "trap": "Fazer (20 − 6)² no lugar de 20² − 6². São contas diferentes: 196 e 364.",
+  "retrieval": [
+   "Que fração do círculo é um ângulo de π/4?",
+   "Por que dá para colocar o ângulo em evidência?"
+  ],
+  "transfer": "Exercício autoral: repita com R = 10 cm, r = 2 cm e α = π/3, usando π = 3.",
+  "criteria": [
+   "½ · 1 · (100 − 4) = 48.",
+   "48 cm²."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "134,5 cm²."
+   },
+   {
+    "id": "b",
+    "text": "136,5 cm²."
+   },
+   {
+    "id": "c",
+    "text": "138,5 cm²."
+   },
+   {
+    "id": "d",
+    "text": "140,5 cm²."
+   }
+  ],
+  "pages": [
+   37
+  ],
+  "statement": "A imagem a seguir ilustra um equipamento de ultrassom portátil.\n\nDisponível em: https://www.hospcom.net/aparelhos-de-ultrasson. Acesso em: 07 ago. 2026. Imagem adaptada.\n\nA área útil da imagem de ultrassom corresponde à diferença entre dois setores circulares, sendo:\n• R = 20 cm o raio do setor circular maior;\n• r = 6 cm o raio do setor circular menor;\n• α (alfa) = π/4 radiano o ângulo central em comum. Adote: π = 3.\n\nAssinale a alternativa CORRETA que representa a área útil compreendida pela imagem desse aparelho (em centímetros quadrados).",
+  "statementComplete": true
+ },
+ {
+  "number": 52,
+  "topicId": "mat_dados_probabilidade",
+  "subject": "Matemática",
+  "chapter": "Estatística Descritiva",
+  "title": "Médias e medianas do painel solar",
+  "concept": "Mediana é o valor do meio, depois de pôr os dados em ordem.",
+  "steps": [
+   "Injeção: 115, 100, 120, 90, 155, 105, 115. Soma 800; média 114,3. Em ordem, o 4º valor é 115.",
+   "Consumo: 90, 125, 165, 110, 130, 85, 100. Soma 805; média 115,0. Em ordem, o 4º valor é 110.",
+   "Diferença das medianas: 115 − 110 = 5. Diferença das médias: 115,0 − 114,3 = 0,7.",
+   "F = 5 · 0,7 = 3,5.",
+   "Alternativa D."
+  ],
+  "trap": "Pegar o valor da quarta-feira como mediana. É preciso ordenar antes.",
+  "retrieval": [
+   "Por que a mediana é o 4º valor?",
+   "O que mudaria sem arredondar a média?"
+  ],
+  "transfer": "Exercício autoral: calcule média e mediana de 2, 9, 4, 4, 6.",
+  "criteria": [
+   "Soma 25: média 5.",
+   "Em ordem 2, 4, 4, 6, 9: mediana 4."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "2,0"
+   },
+   {
+    "id": "b",
+    "text": "2,5"
+   },
+   {
+    "id": "c",
+    "text": "3,0"
+   },
+   {
+    "id": "d",
+    "text": "3,5"
+   }
+  ],
+  "pages": [
+   38,
+   39
+  ],
+  "statement": "A Coordenação de Infraestrutura de um hospital realizou um levantamento semanal para monitorar o desempenho do sistema de energia solar fotovoltaica instalado na cobertura da unidade. A tecnologia fotovoltaica converte a luz solar diretamente em eletricidade por meio de células semicondutoras, sem ruído e sem emissões durante o funcionamento. Os dados foram registrados ao longo dos sete dias da semana e apresentados no gráfico a seguir. Injeção e consumo de energia fotovoltaica\n\nFonte: do(a) autor(a).\n\nNo gráfico, injeção representa a energia gerada pelos painéis que excedeu o consumo local e foi devolvida à rede elétrica da concessionária, enquanto consumo representa a energia elétrica total utilizada pelas instalações do hospital em cada dia. Ambos os valores são expressos em kWh (quilowatt-hora), unidade equivalente à energia utilizada por um aparelho de 1.000 watts funcionando durante uma hora. Para elaborar o relatório semanal de eficiência energética desse hospital, o gerente de infraestrutura calculou a média aritmética e a mediana da injeção e do consumo registrados durante a semana. Considerando apenas uma casa decimal nos valores de média, o protocolo interno da coordenação exige ainda o cálculo de um fator de correlação energética semanal (F), definido como o produto entre a diferença absoluta das medianas e a diferença absoluta das médias:\n\nF = |mediana injeção − mediana consumo| · |média injeção − média consumo|\n\nEsse fator é utilizado pela equipe para identificar as semanas em que a geração solar está desalinhada do perfil de consumo hospitalar, sinalizando a necessidade de ajustes no escalonamento de equipamentos de alto consumo — como tomógrafos, sistemas de climatização e centros cirúrgicos.\n\nCom relação aos dados apresentados no gráfico, é CORRETO afirmar que o valor de F para a semana analisada é de",
+  "statementComplete": true
+ },
+ {
+  "number": 53,
+  "topicId": "mat_geometria_espacial",
+  "subject": "Matemática",
+  "chapter": "Sólidos de Revolução",
+  "title": "Quantas pílulas dão 1 grama",
+  "concept": "As duas semiesferas juntas formam uma esfera inteira.",
+  "steps": [
+   "Cilindro: π·R²·H = 3 · 25 · 10 = 750 mm³.",
+   "Esfera: (4/3)·π·R³ = 4 · 125 = 500 mm³. Total: 1.250 mm³.",
+   "1.000 mm³ são 1 mL. Então cada pílula tem 1,25 mL.",
+   "Massa: 1,25 · 400 = 500 mg. Para 1 g são 2 pílulas.",
+   "Alternativa B."
+  ],
+  "trap": "Esquecer uma das semiesferas ou errar a passagem de mm³ para mL. Um mL é 1 cm³, ou 1.000 mm³.",
+  "retrieval": [
+   "Qual é o volume de uma semiesfera?",
+   "Que massa teria uma pílula só com o cilindro?"
+  ],
+  "transfer": "Exercício autoral: dobrando R e H, quantas vezes o volume aumenta?",
+  "criteria": [
+   "Todas as medidas dobram, e o volume cresce 2³.",
+   "8 vezes."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "1 pílula."
+   },
+   {
+    "id": "b",
+    "text": "2 pílulas."
+   },
+   {
+    "id": "c",
+    "text": "4 pílulas."
+   },
+   {
+    "id": "d",
+    "text": "5 pílulas."
+   }
+  ],
+  "pages": [
+   39
+  ],
+  "statement": "Uma indústria farmacêutica produz medicamentos em pílulas, cada uma na forma de um cilindro circular reto com uma semiesfera com o mesmo raio do cilindro em cada uma de suas extremidades, conforme a imagem a seguir.\n\nFonte: do(a) autor(a). Considere que o raio é R = 5 mm e a altura do cilindro é H = 10 mm.\n\nNessa indústria, no caso de dipirona, a concentração do conteúdo da pílula é de 400 mg/mL. Despreze a espessura do envoltório e adote π = 3.\n\nCom relação ao exposto acima, é CORRETO afirmar que um paciente que necessita de uma dose de 1 g de dipirona deve tomar",
+  "statementComplete": true
+ },
+ {
+  "number": 54,
+  "topicId": "mat_log_exponenciais",
+  "subject": "Matemática",
+  "chapter": "Introdução aos Logaritmos",
+  "title": "120 dB contra 90 dB",
+  "concept": "Na escala em decibéis, cada 10 dB a mais multiplica a intensidade por 10.",
+  "steps": [
+   "120 = 10 · log(I/I₀). Então I/I₀ = 10¹².",
+   "90 = 10 · log(I/I₀). Então I/I₀ = 10⁹.",
+   "Divida: 10¹² ÷ 10⁹ = 10³.",
+   "O ruído de 120 dB é 1.000 vezes mais intenso.",
+   "Alternativa D."
+  ],
+  "trap": "Dividir 120 por 90 e achar 1,33. A escala não é proporcional: diferença em dB vira fator de multiplicação.",
+  "retrieval": [
+   "Quantas vezes aumenta a intensidade a cada 20 dB?",
+   "Que diferença em dB corresponde a dobrar a intensidade? (log 2 = 0,3)"
+  ],
+  "transfer": "Exercício autoral: 60 dB é quantas vezes menos intenso que 110 dB?",
+  "criteria": [
+   "Diferença de 50 dB.",
+   "10⁵ = 100.000 vezes."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "1,3333..."
+   },
+   {
+    "id": "b",
+    "text": "30"
+   },
+   {
+    "id": "c",
+    "text": "75"
+   },
+   {
+    "id": "d",
+    "text": "1.000"
+   }
+  ],
+  "pages": [
+   40
+  ],
+  "statement": "O decibel é uma unidade de medida adimensional em uma escala logarítmica, que pode ser usada para avaliar a intensidade sonora. O quadro a seguir mostra algumas situações comuns e eventuais danos à saúde causados por exposição intensa a ruídos.\n\n[Quadro, em resumo: sirene de ambulância, 120 dB; motosserra, 108 dB; secador de cabelo, 90 dB; conversa normal, 60 dB. Exposição regular e prolongada a 85 dB ou mais pode causar danos.]\n\nDisponível em: https://pt.wikipedia.org/wiki/Decibel#/media/Ficheiro:Decibel_NIOSH.jpg. Acesso em: 07 ago. 2026.\n\nA conexão entre decibel (dB) e intensidade do som (I), relativa a uma intensidade de referência (I₀), é dada pela relação a seguir:\n\ndB = 10 · log(I/I₀), sendo I₀ = 10⁻¹² W/m²\n\nPor exemplo, para uma intensidade sonora I = 10⁻² W/m², tem-se: 10 · log(10⁻²/10⁻¹²) = 10 · log(10¹⁰) = 10 · 10 = 100 dB\n\nUm ruído de 120 dB possui intensidade sonora maior do que um ruído de 90 dB por um fator multiplicativo de",
+  "statementComplete": true
+ },
+ {
+  "number": 55,
+  "topicId": "mat_geometria_analitica",
+  "subject": "Matemática",
+  "chapter": "Posições Relativas entre Duas Retas",
+  "title": "O feixe que chega em ângulo reto",
+  "concept": "Retas perpendiculares têm coeficientes angulares cujo produto é −1.",
+  "steps": [
+   "A reta dada tem coeficiente −2. A perpendicular tem ½.",
+   "Ela sai da origem: y = x/2.",
+   "Encontro: x/2 = −2x + 10. Multiplique por 2: x = −4x + 20, e x = 4.",
+   "y = 4/2 = 2. O ponto é (4, 2).",
+   "Alternativa B."
+  ],
+  "trap": "Usar na segunda reta o mesmo coeficiente, −2. Ela ficaria paralela à primeira e nunca a cortaria. Atalho: das quatro alternativas, só (4, 2) está na reta dada.",
+  "retrieval": [
+   "Qual é a distância da origem à reta?",
+   "Por que o coeficiente troca de sinal?"
+  ],
+  "transfer": "Exercício autoral: ache o pé da perpendicular da origem à reta y = −3x + 10.",
+  "criteria": [
+   "Perpendicular: y = x/3. Então x/3 = −3x + 10, e x = 3.",
+   "Ponto (3, 1)."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "(3, 1)"
+   },
+   {
+    "id": "b",
+    "text": "(4, 2)"
+   },
+   {
+    "id": "c",
+    "text": "(5, 3)"
+   },
+   {
+    "id": "d",
+    "text": "(6, 4)"
+   }
+  ],
+  "pages": [
+   41
+  ],
+  "statement": "Durante uma avaliação biomecânica, o eixo de movimento de um segmento corporal é representado pela reta y = −2x + 10. Um equipamento de análise, localizado na origem do sistema de coordenadas cartesianas, emite um feixe de referência que viaja em linha reta a partir da origem. Para garantir a precisão da medição, o algoritmo de rastreamento exige que o feixe emitido pelo equipamento intercepte o eixo de movimento, formando um ângulo de 90°, como indicado na ilustração.\n\n[Figura: a reta e o feixe tracejado que sai da origem e a corta em ângulo reto.]\n\nConsiderando a descrição apresentada, é CORRETO afirmar que o segmento corporal será interceptado pelo feixe emitido na coordenada",
+  "statementComplete": true
+ },
+ {
+  "number": 57,
+  "topicId": "mat_combinatoria",
+  "subject": "Matemática",
+  "chapter": "O Problema do Grupo",
+  "title": "A equipe precisa da chave",
+  "concept": "“Pelo menos um” costuma ser mais rápido pelo total menos “nenhum”.",
+  "steps": [
+   "Médico: 4 opções. Técnicos: C(6,3) = 20.",
+   "Enfermeiros sem restrição: C(5,2) = 10. Sem ninguém com chave: C(3,2) = 3.",
+   "Com pelo menos uma chave: 10 − 3 = 7.",
+   "Total: 4 · 7 · 20 = 560.",
+   "Alternativa B."
+  ],
+  "trap": "Ignorar a chave e fazer 4 · 10 · 20 = 800, que é a alternativa D.",
+  "retrieval": [
+   "Como contar os 7 casos diretamente?",
+   "O que mudaria se fossem exigidas as duas chaves?"
+  ],
+  "transfer": "Exercício autoral: de 6 alunos, 2 falam inglês. Quantas duplas têm pelo menos um deles?",
+  "criteria": [
+   "Total: C(6,2) = 15. Sem inglês: C(4,2) = 6.",
+   "15 − 6 = 9."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "280"
+   },
+   {
+    "id": "b",
+    "text": "560"
+   },
+   {
+    "id": "c",
+    "text": "720"
+   },
+   {
+    "id": "d",
+    "text": "800"
+   }
+  ],
+  "pages": [
+   42
+  ],
+  "statement": "Um hospital está implementando um Protocolo de Resposta Rápida (PRR) para atendimento de traumas graves. A diretoria médica precisa formar, para cada turno, uma equipe multidisciplinar de prontidão composta exatamente por 1 médico intensivista, 2 enfermeiros emergencistas e 3 técnicos de enfermagem, conforme indicado na imagem a seguir.\n\nFonte: do(a) autor(a).\n\nNo turno da noite, o banco de plantonistas conta com 4 médicos intensivistas, 5 enfermeiros emergencistas e 6 técnicos de enfermagem disponíveis para escala. Entre os cinco enfermeiros, apenas dois possuem a chave de acesso ao estoque de narcóticos restritos. Por protocolo de segurança do hospital, toda equipe do PRR deve ter acesso garantido a esse estoque — portanto, pelo menos um entre os enfermeiros emergencistas que possuem a chave deve obrigatoriamente ser escalado na equipe.\n\nCom relação ao exposto acima, atendendo a todas as exigências e à restrição imposta, é CORRETO afirmar que a quantidade de maneiras distintas para se formar uma equipe PRR do plantão noturno é de",
+  "statementComplete": true
+ },
+ {
+  "number": 58,
+  "topicId": "mat_trigonometria",
+  "subject": "Matemática",
+  "chapter": "Relações Trigonométricas em Polígonos",
+  "title": "O ângulo no exame de imagem",
+  "concept": "Com três lados conhecidos, a lei dos cossenos dá o ângulo.",
+  "steps": [
+   "D² = d₁² + d₂² − 2·d₁·d₂·cos α.",
+   "242² = 58.564; 150² = 22.500; 153² = 23.409.",
+   "cos α = (22.500 + 23.409 − 58.564) ÷ (2 · 150 · 153) = −12.655 ÷ 45.900 ≈ −0,2757.",
+   "Na tabela, −0,2756 corresponde a 106°. O valor passa de 100° e sugere atrofia.",
+   "Alternativa D."
+  ],
+  "trap": "Perder o sinal. Cosseno negativo indica ângulo maior que 90°.",
+  "retrieval": [
+   "Por que o ângulo é obtuso?",
+   "Que lado fica oposto ao ângulo α?"
+  ],
+  "transfer": "Exercício autoral: um triângulo tem lados 5, 5 e 5√3. Qual é o ângulo oposto ao maior?",
+  "criteria": [
+   "cos α = (25 + 25 − 75) ÷ 50 = −0,5.",
+   "120°."
+  ],
+  "difficulty": "hard",
+  "options": [
+   {
+    "id": "a",
+    "text": "100°"
+   },
+   {
+    "id": "b",
+    "text": "102°"
+   },
+   {
+    "id": "c",
+    "text": "104°"
+   },
+   {
+    "id": "d",
+    "text": "106°"
+   }
+  ],
+  "pages": [
+   43
+  ],
+  "statement": "Em neurorradiologia, o chamado ângulo calosal é uma ferramenta valiosa na diferenciação entre hidrocefalia e atrofia cerebral. Uma possível classificação é a seguinte:\n\n• Abaixo de 90 graus: favorece hidrocefalia\n• De 90 até 100 graus (inclusive): faixa de normalidade\n• Acima de 100 graus: sugere atrofia\n\nFonte: do(a) autor(a).\n\nA imagem a seguir ilustra a aferição do ângulo calosal; à direita da imagem, encontram-se as medidas correspondentes.\n\nFonte: https://www.instagram.com/reels/DAq8smtpQ4L. Acesso em: 3 de jul. 2026.\n\n[Medidas da figura: d₁ = 150 pixels e d₂ = 153 pixels são os lados do ângulo calosal α; D = 242 pixels é o lado oposto.]\n\nA seguir, é fornecida uma tabela trigonométrica (ângulo: cosseno aproximado).\n90°: 0,0000 | 92°: −0,0349 | 94°: −0,0698 | 96°: −0,1045\n98°: −0,1392 | 100°: −0,1736 | 102°: −0,2079 | 104°: −0,2419\n106°: −0,2756 | 108°: −0,3090 | 110°: −0,3420 | 112°: −0,3746\n114°: −0,4067 | 116°: −0,4384 | 118°: −0,4695 | 120°: −0,5000\n\nFonte: do(a) autor(a).\n\nCom relação aos dados da imagem e da tabela, assinale a alternativa CORRETA que representa o valor aproximado do ângulo calosal envolvido (em graus).",
+  "statementComplete": true
+ },
+ {
+  "number": 59,
+  "topicId": "mat_log_exponenciais",
+  "subject": "Matemática",
+  "chapter": "Modelagem Exponencial de Problemas",
+  "title": "Quando o paciente acorda",
+  "concept": "Para tirar o tempo do expoente, use logaritmo.",
+  "steps": [
+   "2 = 8 · e^(−0,05t). Divida por 8: e^(−0,05t) = 1/4.",
+   "Aplique ln: −0,05t = −ln 4.",
+   "ln 4 = 2 · ln 2 = 1,40.",
+   "t = 1,40 ÷ 0,05 = 28 minutos.",
+   "Alternativa C."
+  ],
+  "trap": "Parar em ln 2 e achar 14 minutos. Esse é o tempo de cair à metade; de 8 para 2 são duas metades.",
+  "retrieval": [
+   "Qual é a meia-vida do anestésico nesse modelo?",
+   "Em quanto tempo a concentração chega a 1?"
+  ],
+  "transfer": "Exercício autoral: no mesmo modelo, em quanto tempo a concentração cai de 8 para 1?",
+  "criteria": [
+   "São três metades: 8, 4, 2, 1.",
+   "3 · 14 = 42 minutos."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "14 minutos."
+   },
+   {
+    "id": "b",
+    "text": "21 minutos."
+   },
+   {
+    "id": "c",
+    "text": "28 minutos."
+   },
+   {
+    "id": "d",
+    "text": "35 minutos."
+   }
+  ],
+  "pages": [
+   44
+  ],
+  "statement": "O propofol é um agente anestésico intravenoso de ação rápida, amplamente utilizado para indução e manutenção de anestesia geral. Após a interrupção de sua infusão contínua, a concentração do fármaco no plasma sanguíneo do paciente decai exponencialmente.\n\nPara um determinado paciente, a concentração C(t) do anestésico no sangue, medida em microgramas por mililitro (mcg/mL), em função do tempo t, em minutos, é modelada pela seguinte função matemática: C(t) = C₀ · e^(−0,05t), onde C₀ é a concentração exata no instante em que a bomba de infusão é desligada.\n\nDurante uma cirurgia com a utilização do fármaco, a infusão foi interrompida quando o monitor indicava uma concentração plasmática de 8 mcg/mL. Sabe-se, por protocolos médicos, que esse paciente começará a recobrar a consciência (despertar) assim que a concentração do fármaco atingir o limiar de 2 mcg/mL.\n\nCom relação ao exposto acima, utilizando a aproximação ln(2) ≅ 0,70, assinale a alternativa CORRETA que indica quanto tempo, após o desligamento da infusão, o paciente levará para começar a despertar.",
+  "statementComplete": true
+ },
+ {
+  "number": 60,
+  "topicId": "mat_combinatoria",
+  "subject": "Matemática",
+  "chapter": "Técnicas de Contagem",
+  "title": "Doze aparelhos em nove hospitais",
+  "concept": "Objetos iguais em lugares diferentes: use a contagem com barras.",
+  "steps": [
+   "Dê 1 respirador a cada hospital. Sobram 12 − 9 = 3.",
+   "Agora distribua 3 aparelhos iguais entre 9 hospitais, sem mínimo.",
+   "São 3 bolinhas e 8 barras: C(11,3).",
+   "C(11,3) = 11 · 10 · 9 ÷ 6 = 165.",
+   "Alternativa B."
+  ],
+  "trap": "Fazer 9³, como se os aparelhos fossem diferentes. Eles são iguais, e a ordem de entrega não conta.",
+  "retrieval": [
+   "Por que são 8 barras para 9 hospitais?",
+   "Quantas formas haveria com 10 aparelhos?"
+  ],
+  "transfer": "Exercício autoral: de quantas formas se repartem 5 canetas iguais entre 3 alunos, com pelo menos uma para cada?",
+  "criteria": [
+   "Sobram 2 para 3 alunos: C(4,2).",
+   "6 formas."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "150"
+   },
+   {
+    "id": "b",
+    "text": "165"
+   },
+   {
+    "id": "c",
+    "text": "180"
+   },
+   {
+    "id": "d",
+    "text": "195"
+   }
+  ],
+  "pages": [
+   44
+  ],
+  "statement": "Uma rede hospitalar de Belo Horizonte possui exatamente uma unidade de atendimento (hospital) em cada uma das nove regionais da cidade: Barreiro, Centro-Sul, Leste, Nordeste, Noroeste, Norte, Oeste, Pampulha e Venda Nova.\n\nEssa rede hospitalar deseja distribuir doze novos respiradores de alta tecnologia entre suas nove unidades regionais de atendimento. Por questões de logística e de necessidade mínima de estoque para suporte básico, a diretoria determinou que cada unidade deve receber, obrigatoriamente, pelo menos um respirador.\n\nCom relação ao exposto acima, sabendo que os respiradores são idênticos entre si, assinale a alternativa CORRETA que apresenta a quantidade de maneiras diferentes que a diretoria pode realizar a distribuição desses aparelhos entre as unidades regionais.",
+  "statementComplete": true
+ }
+]
