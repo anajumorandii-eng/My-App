@@ -58,7 +58,7 @@ export const energiaCinetica: Mergulho = {
       gancho: 'Existe força que nunca muda o embalo?', planos: plano, retrato: .6,
       rotulos: [{ t: 'Tração', em: 't', d: 4, nota: 'Trabalho positivo: energia que entra no caixote.' }, { t: 'Saldo de 250 J', em: 'k', d: 4, nota: '400 − 150. É isto que vira energia cinética.' }, { t: 'Atrito', em: 'at', d: 4, nota: 'Contra o movimento: tira 150 J no caminho.' }],
       previsao: { pergunta: 'A gravidade faz trabalho num satélite em órbita circular?', opcoes: ['sim, o tempo todo', 'não'], certa: 1, porque: 'A força é sempre perpendicular à velocidade.' } },
-    { trilho: 'De lado', quando: 'A volta inteira', onde: 'Numa órbita circular', titulo: ['Ela só vira.', 'Nunca acelera.'], tom: 'noite', lugar: lado, dura: 12,
+    { trilho: 'De lado', quando: 'A volta inteira', onde: 'Numa órbita circular', titulo: ['Ela só vira.', 'A rapidez não muda.'], tom: 'noite', lugar: lado, dura: 12,
       texto: 'A gravidade puxa o satélite para o centro e a velocidade é tangente: 90° o tempo todo. Trabalho zero, energia cinética constante, mesma rapidez a volta inteira. A força existe e é grande, mas só muda o rumo. O mesmo vale para a normal num trilho e para a força magnética.',
       gancho: '', planos: plano, retrato: .5,
       rotulos: [{ t: 'Gravidade', em: 'f', d: 4, nota: 'É a resultante centrípeta: para o centro, sempre.' }, { t: 'Velocidade', em: 'v', d: 4, nota: 'Muda de direção o tempo todo, sem mudar de tamanho.' }] },
