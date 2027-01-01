@@ -1,0 +1,1071 @@
+[
+ {
+  "number": 1,
+  "topicId": "por_texto",
+  "subject": "Português",
+  "chapter": "Gêneros Textuais",
+  "title": "O editorial dá opinião em nome do jornal",
+  "concept": "O editorial defende uma posição, em geral no fim. Para achar a opinião, procure o que o jornal quer do leitor, e não os dados que usa como apoio.",
+  "steps": [
+   "O texto traz dados sobre guerras, drones e violência no Brasil. Isso é base, não opinião.",
+   "A posição vem no fechamento: a edição quer oferecer elementos “para reflexão sobre como viver e reagir a tanta violência”.",
+   "Junta-se a isso a fala sobre a ciência fornecer “informações claras”. C reúne as duas ideias.",
+   "A cria uma causa que o texto não afirma. B fala em ação partidária. D troca reflexão por luta em defesa da ciência. E amarra desenvolvimento e pacificação de um jeito que o texto não faz.",
+   "Alternativa C."
+  ],
+  "trap": "Marcar D porque o jornal é de uma sociedade científica. O texto defende o que a ciência pode oferecer à paz, sem convocar uma luta pela ciência.",
+  "retrieval": [
+   "Que verbo do último parágrafo mostra a intenção do jornal?",
+   "Que trecho traz um dado, e não uma opinião?"
+  ],
+  "transfer": "Exercício autoral: escreva a frase final de um editorial sobre a falta de água na sua cidade.",
+  "criteria": [
+   "Assume uma posição em nome do jornal.",
+   "Diz o que espera do leitor ou das autoridades."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "a violência está diretamente relacionada à ausência da ciência."
+   },
+   {
+    "id": "b",
+    "text": "a paz não tem hora para acontecer e podemos construí-la a partir de ações de cunho político partidário."
+   },
+   {
+    "id": "c",
+    "text": "é hora de refletirmos sobre a violência, a partir de informações científicas e claras a respeito das tantas desavenças que nos cercam."
+   },
+   {
+    "id": "d",
+    "text": "é urgente a luta em defesa da ciência para que com ela possamos construir um caminho de paz e harmonia em todo o mundo."
+   },
+   {
+    "id": "e",
+    "text": "a promoção do desenvolvimento humano está atrelada à pacificação dos cidadãos e dos responsáveis pelas políticas públicas nacionais."
+   }
+  ],
+  "pages": [
+   3,
+   4
+  ],
+  "statement": "Texto 1 (trechos)\nHora de paz\nEditorial do Jornal da Ciência, junho/julho de 2022\n\nAs primeiras décadas do Segundo Milênio têm sido de acirramento de conflitos no Brasil e no mundo. Esta edição do Jornal da Ciência está dedicada a entender as desavenças, como surgem, como se desenrolam, quais as consequências e como a ciência pode contribuir.\n\nPrimeiro, há um novo perfil de guerras no qual o embate Rússia-Ucrânia, em que um estado ataca outro, é ponto fora da curva. Segundo estatísticas apuradas por pesquisadores da Universidade de Uppsala, na Suécia, desde os anos 1980, as grandes guerras entre estados foram sendo substituídas por ataques de grupos civis organizados dentro dos países ou entre países.\n\nNem por isso provocam menos mortes, ao contrário. Foram mais de 119.100 mortes por violência organizada em 2021, um aumento de 46% em relação a 2020, ano da pandemia. [...]\n\nApresentado à opinião pública como instrumentos de “ataques cirúrgicos”, capazes de atingir apenas os alvos, reduzindo os danos colaterais e as mortes de inocentes civis, os drones têm trazido resultados bem diferentes, na prática. É uma tecnologia que subverte o conceito do que é guerra, ao invadir estados sem pessoas e substituir o trabalho dos exércitos humanos, evitando as cenas de caixões desembarcando de aviões com soldados mortos nos campos de batalha, o que sempre provocou reviravoltas na opinião pública sobre as guerras.\n\nNo Brasil, os conflitos se acirraram nos últimos seis anos, tanto nos cenários urbanos quanto nos rurais. Embora o número geral de homicídios tenha diminuído, a violência cresceu na região Norte e as grandes vítimas têm sido os indígenas. [...]\n\nComo a ciência pode contribuir para a paz? Para a professora Elisa Reis, a ciência pode fornecer informações claras e chamar a atenção para as consequências coletivas das ações, fornecer evidências claras para pessoas, os formuladores de políticas públicas que promovam o entendimento e o desenvolvimento humano.\n\nEsperamos que essa edição traga elementos, não para pessimismo, mas para reflexão sobre como viver e reagir a tanta violência, no momento em que nos preparamos para as eleições gerais de outubro.\n(www.jornaldaciencia.org.br)\n\nO editorial é um texto argumentativo que expressa a opinião dos responsáveis pelo jornal ou do editor chefe, em casos de programas de televisão, por exemplo. No editorial acima, uma opinião emitida é a de que:",
+  "statementComplete": true
+ },
+ {
+  "number": 2,
+  "topicId": "por_texto",
+  "subject": "Português",
+  "chapter": "Fatores de Textualidade",
+  "title": "Para que serve o primeiro parágrafo",
+  "concept": "Cada parágrafo tem uma função. O de abertura costuma dizer do que o texto vai tratar.",
+  "steps": [
+   "Veja a frase central: “Esta edição [...] está dedicada a entender as desavenças”.",
+   "Ela anuncia o assunto do número inteiro: os conflitos e o papel da ciência.",
+   "O verbo que descreve essa função é “apresentar”.",
+   "A: não há provocação, e sim anúncio. B: o aumento dos conflitos é só o ponto de partida. C: não há lista de fatos. D: a defesa de uma posição vem depois.",
+   "Alternativa E."
+  ],
+  "trap": "Marcar B, que repete a primeira frase do parágrafo. O objetivo aparece na segunda.",
+  "retrieval": [
+   "Que expressão mostra que o parágrafo fala da edição inteira?",
+   "O que mudaria se o parágrafo fosse retirado?"
+  ],
+  "transfer": "Exercício autoral: escreva em uma frase a abertura de uma edição de jornal sobre sono e estudo.",
+  "criteria": [
+   "Nomeia o tema.",
+   "Diz o que o leitor vai encontrar."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "Provocar o leitor quanto à temática principal desta edição do Jornal da Ciência."
+   },
+   {
+    "id": "b",
+    "text": "Expor a informação de que na década atual os conflitos se acirraram."
+   },
+   {
+    "id": "c",
+    "text": "Enumerar fatos a partir dos quais esta edição do Jornal da Ciência dedicar-se-á com maior precisão."
+   },
+   {
+    "id": "d",
+    "text": "Defender um posicionamento em torno da temática principal desta edição do Jornal da Ciência."
+   },
+   {
+    "id": "e",
+    "text": "Apresentar a temática central desta edição do Jornal da Ciência."
+   }
+  ],
+  "pages": [
+   3,
+   4
+  ],
+  "statement": "Releia o parágrafo abaixo:\n\nAs primeiras décadas do Segundo Milênio têm sido de acirramento de conflitos no Brasil e no mundo. Esta edição do Jornal da Ciência está dedicada a entender as desavenças, como surgem, como se desenrolam, quais as consequências e como a ciência pode contribuir. (1º parágrafo)\n\nQual é o objetivo desse parágrafo?",
+  "statementComplete": true
+ },
+ {
+  "number": 3,
+  "topicId": "por_sintaxe",
+  "subject": "Português",
+  "chapter": "Orações Adverbiais",
+  "title": "O gerúndio que explica a razão",
+  "concept": "Oração reduzida não tem conjunção. Para saber o sentido, desenvolva-a: troque o gerúndio por uma conjunção e veja qual mantém a ideia.",
+  "steps": [
+   "A tecnologia “subverte o conceito do que é guerra [...] evitando as cenas de caixões”.",
+   "Pergunte: por que ela muda a ideia de guerra? Porque evita as cenas que mexiam com a opinião pública.",
+   "É relação de causa. “Visto que” equivale a “porque”.",
+   "“Embora” e “apesar de” indicam concessão, uma ideia contrária. “Desde que” e “caso” indicam condição.",
+   "Alternativa A."
+  ],
+  "trap": "Achar que gerúndio é sempre de modo. Ele pode indicar causa, tempo, condição ou concessão; quem decide é o contexto.",
+  "retrieval": [
+   "Que conjunção também caberia no lugar de “visto que”?",
+   "O que mudaria com “embora”?"
+  ],
+  "transfer": "Exercício autoral: desenvolva “Estudando todo dia, você lembra mais”.",
+  "criteria": [
+   "Se estudar todo dia, você lembra mais.",
+   "A relação é de condição."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "visto que evita as cenas de caixões desembarcando de aviões com soldados mortos nos campos de batalha."
+   },
+   {
+    "id": "b",
+    "text": "embora evite as cenas de caixões desembarcando de aviões com soldados mortos nos campos de batalha."
+   },
+   {
+    "id": "c",
+    "text": "desde que evite as cenas de caixões desembarcando de aviões com soldados mortos nos campos de batalha."
+   },
+   {
+    "id": "d",
+    "text": "caso evite as cenas de caixões desembarcando de aviões com soldados mortos nos campos de batalha."
+   },
+   {
+    "id": "e",
+    "text": "apesar de evitar as cenas de caixões desembarcando de aviões com soldados mortos nos campos de batalha."
+   }
+  ],
+  "pages": [
+   4
+  ],
+  "statement": "Releia o 4º parágrafo:\n\nApresentado à opinião pública como instrumentos de “ataques cirúrgicos”, capazes de atingir apenas os alvos, reduzindo os danos colaterais e as mortes de inocentes civis, o uso de drone tem trazido resultados bem diferentes, na prática. É uma tecnologia que subverte o conceito do que é guerra, ao invadir estados sem pessoas e substituir o trabalho dos exércitos humanos, evitando as cenas de caixões desembarcando de aviões com soldados mortos nos campos de batalha, o que sempre provocou reviravoltas na opinião pública sobre as guerras.\n\nNele, a oração reduzida adverbial de gerúndio “evitando as cenas de caixões desembarcando de aviões com soldados mortos nos campos de batalha”, pode ser reescrita, sem alteração de sentido, por:",
+  "statementComplete": true
+ },
+ {
+  "number": 4,
+  "topicId": "por_texto",
+  "subject": "Português",
+  "chapter": "Gêneros Textuais",
+  "title": "Uma declaração também argumenta",
+  "concept": "Texto argumentativo defende uma ideia. Uma declaração de direitos defende que algo é um direito e que alguém tem o dever de garanti-lo.",
+  "steps": [
+   "Primeiro vêm as razões: “Reafirmando...”, “Convencida de que...”, “Reconhecendo que...”.",
+   "Depois vem a tese: os povos têm direito à paz, e promovê-la é obrigação do Estado.",
+   "Razões mais tese formam argumentação em favor do direito e do dever.",
+   "A: não há passo a passo de como agir. B e C tratam o texto como simples exposição de conhecimento. E fala em práticas culturais e artísticas, que não aparecem.",
+   "Alternativa D."
+  ],
+  "trap": "Marcar A por causa dos itens numerados. A numeração organiza as decisões; não forma instruções de uso.",
+  "retrieval": [
+   "Que palavra do item 2 indica dever?",
+   "Para que servem as frases iniciadas por gerúndio?"
+  ],
+  "transfer": "Exercício autoral: escreva uma razão e uma tese para uma “Declaração do direito ao silêncio na biblioteca”.",
+  "criteria": [
+   "Razão: “Reconhecendo que a leitura pede concentração”.",
+   "Tese: “Declara que todos têm direito ao silêncio”."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "instrucional, pois orienta as condutas das nações quanto à promoção da paz mundial."
+   },
+   {
+    "id": "b",
+    "text": "expositivo, pois documenta como forma de registro histórico as práticas institucionalizadas de promoção da paz."
+   },
+   {
+    "id": "c",
+    "text": "expositivo, pois veicula um conhecimento socialmente construído e validado pelas Nações Unidas."
+   },
+   {
+    "id": "d",
+    "text": "argumentativo, pois defende o direito à paz e o dever do Estado como promotor desse direito."
+   },
+   {
+    "id": "e",
+    "text": "argumentativo, pois incentiva práticas culturais e artísticas de promoção da paz e do respeito entre os povos."
+   }
+  ],
+  "pages": [
+   5,
+   6
+  ],
+  "statement": "Texto II (trechos)\nDeclaração sobre o Direito dos Povos à Paz\nAdotada pela Assembleia Geral em sua Resolução 39/11, de 12 de novembro de 1984.\n\n[...]\nReconhecendo que garantir que os povos vivam em paz é o sagrado dever de todos os Estados,\n\n1. Proclama solenemente que os povos de nosso planeta têm o direito sagrado à paz;\n\n2. Declara solenemente que proteger o direito dos povos à paz e promover sua realização é uma obrigação fundamental de todo Estado;\n\n3. Reitera que para assegurar o exercício do direito dos povos à paz é necessário que a política dos Estados esteja orientada à eliminação da ameaça de guerra, especialmente da guerra nuclear, [...]\n\n4. Apela para que todos os Estados e todas as organizações internacionais contribuam com todos os meios para assegurar o exercício do direito dos povos à paz mediante a adoção de medidas pertinentes nos planos nacional e internacional.\n(www.unicef.org/brazil)\n\nPode-se afirmar que a Declaração sobre o Direito dos Povos à paz é um texto:",
+  "statementComplete": true
+ },
+ {
+  "number": 5,
+  "topicId": "por_norma_culta",
+  "subject": "Português",
+  "chapter": "O Léxico em Contexto: Variadas Possibilidades Semânticas",
+  "title": "Verbos que sobem de tom",
+  "concept": "Gradação é uma sequência em que cada termo intensifica ou enfraquece o anterior. Ascendente sobe; descendente desce.",
+  "steps": [
+   "Siga os verbos: proclama (anuncia), declara (afirma com autoridade), reitera (insiste), apela (pede ação).",
+   "O texto parte do anúncio de um direito e chega ao chamado para agir. A pressão sobre o leitor cresce.",
+   "Essa força serve para convencer, e não para contar uma história: o valor é argumentativo.",
+   "B e D falam em narrativa. C diz que a força cai. A diz que é neutra.",
+   "Alternativa E."
+  ],
+  "trap": "Achar que “apela” é mais fraco por ser pedido. No conjunto, é o momento de maior cobrança: todos os Estados e organizações são chamados a agir.",
+  "retrieval": [
+   "Que diferença há entre “declarar” e “reiterar”?",
+   "A quem se dirige o verbo “apela”?"
+  ],
+  "transfer": "Exercício autoral: ordene em gradação ascendente: exigir, pedir, sugerir.",
+  "criteria": [
+   "Sugerir, pedir, exigir.",
+   "A força do verbo aumenta a cada passo."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "gradação neutra quanto à acepção argumentativa: proclama, declara, reitera e apela."
+   },
+   {
+    "id": "b",
+    "text": "gradação descendente quanto à acepção narrativa: proclama, declara, reitera e apela."
+   },
+   {
+    "id": "c",
+    "text": "gradação decrescente quanto à acepção argumentativa: proclama, declara, reitera e apela."
+   },
+   {
+    "id": "d",
+    "text": "gradação crescente quanto à acepção narrativa: proclama, declara, reitera e apela."
+   },
+   {
+    "id": "e",
+    "text": "gradação ascendente quanto à acepção argumentativa: proclama, declara, reitera e apela."
+   }
+  ],
+  "pages": [
+   5,
+   6
+  ],
+  "statement": "Texto II (trechos)\nDeclaração sobre o Direito dos Povos à Paz\nAdotada pela Assembleia Geral em sua Resolução 39/11, de 12 de novembro de 1984.\n\n[...]\nReconhecendo que garantir que os povos vivam em paz é o sagrado dever de todos os Estados,\n\n1. Proclama solenemente que os povos de nosso planeta têm o direito sagrado à paz;\n\n2. Declara solenemente que proteger o direito dos povos à paz e promover sua realização é uma obrigação fundamental de todo Estado;\n\n3. Reitera que para assegurar o exercício do direito dos povos à paz é necessário que a política dos Estados esteja orientada à eliminação da ameaça de guerra, especialmente da guerra nuclear, [...]\n\n4. Apela para que todos os Estados e todas as organizações internacionais contribuam com todos os meios para assegurar o exercício do direito dos povos à paz mediante a adoção de medidas pertinentes nos planos nacional e internacional.\n(www.unicef.org/brazil)\n\nNa Declaração sobre o Direito dos Povos à paz, foi feita uma escolha por diferentes verbos, revelando uma:",
+  "statementComplete": true
+ },
+ {
+  "number": 6,
+  "topicId": "por_lit_classica_barroca",
+  "subject": "Português",
+  "chapter": "A Estética Neoclássica",
+  "title": "De quem é a voz em cada verso",
+  "concept": "No Caramuru, Santa Rita Durão põe frente a frente o europeu cristão e o indígena. Para responder, descubra quem fala e que crença aparece.",
+  "steps": [
+   "A pergunta busca valores cristãos do personagem branco.",
+   "Em C, o herói diz que o corpo é “morada do Espírito” e que “sepulta-se na terra, qual semente”.",
+   "Alma que mora no corpo, enterro e ressurreição são ideias cristãs.",
+   "A só descreve Gupeva. B e D são falas dele: a hospitalidade e Tupã. E é fala de Diogo, mas só para mostrar que as armas não machucam.",
+   "Alternativa C."
+  ],
+  "trap": "Ler “valores civilizados” como elogio sem exame. A expressão repete o olhar do colonizador do poema, que trata o indígena como inferior. Dá para acertar a questão e discordar da ideia.",
+  "retrieval": [
+   "Quem fala em “mulheres, caça, peixe, e carne humana”?",
+   "Que imagem da estrofe 20 sugere a ressurreição?"
+  ],
+  "transfer": "Exercício autoral: reescreva em duas frases o encontro entre Diogo e Gupeva do ponto de vista de Gupeva.",
+  "criteria": [
+   "A voz e os valores passam a ser os dele.",
+   "O estranho agora é o europeu, com suas armas e costumes."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "“Gupeva, que no traje mais distinto parecia na turba do seu Povo”."
+   },
+   {
+    "id": "b",
+    "text": "“Acharás, se gostares, na cabana/Mulheres,caça, peixe e carne humana”."
+   },
+   {
+    "id": "c",
+    "text": "“O corpo humano (disse o herói prudente)/É morada do espírito eminente/Sepulta-se na terra, qual semente”."
+   },
+   {
+    "id": "d",
+    "text": "“Se dalém das montanhas cá te envia/O grão-Tupã (lhe diz), que em nuvem negra/Escurece com sombra o claro dia”."
+   },
+   {
+    "id": "e",
+    "text": "“Toma nas mãos (lhe diz), verás que nada te hão de fazer de mal”."
+   }
+  ],
+  "pages": [
+   7,
+   8
+  ],
+  "statement": "Texto 3\nCaramuru – Canto II (estrofes escolhidas)\nFrei José de Santa Rita Durão\n\n15 Gupeva, que no traje mais distinto\nparecia na turba do seu Povo,\no Principal no mando, meio extinto,\npelo horror de espetáculo tão novo\ntremendo em pé ficou, sem voz, e instinto,\ne caíra sem dúvida de novo,\nse nos braços Diogo o não tomara,\ne d'água ali corrente o borrifara.\n\n17 Toma nas mãos (lhe diz) verás que nada\nte hão de fazer de mal; e assim falando,\npõe-lhe na mão a partasana, e espada,\ne vai-lhe à fronte o morrião lançando.\nDiminui-se o horror na alma assombrada,\ne vai-se pouco a pouco recobrando,\naté que a si tornando reconhece\ndonde está, com quem fala, e o que lhe oferece.\n\n18 Se d'além das montanhas cá t'envia\no grão-Tupá (lhe diz) que em nuvem negra\nescurece com sombra o claro dia,\ne manda o claro Sol, que o Mundo alegra;\nse vens donde o Sol dorme, e se à Bahia\nde alguma nova Lei trazes a regra;\nacharás, se gostares, na cabana,\nmulheres, caça, peixe, e carne humana.\n\n20 O corpo humano (disse o Herói prudente)\ncomo o brutal não é: desde que nasce,\né morada do Espírito eminente,\nem quem do grão-Tupá se imita a face.\nSepulta-se na terra, qual semente,\nque se não apodrece, não renasce;\ntempo virá, que aos corpos reunida,\ntorne a noss'alma a respirar com vida.\n\nO poema épico Caramuru narra as aventuras do colonizador português Diego Álvares Correia, o Caramuru, e do seu parceiro, o índio Gupeva, no período do “Descobrimento” do Brasil. Marque a alternativa que contém valores civilizados do homem branco e cristão:",
+  "statementComplete": true
+ },
+ {
+  "number": 7,
+  "topicId": "por_lit_classica_barroca",
+  "subject": "Português",
+  "chapter": "A Estética Neoclássica",
+  "title": "Antes de Iracema, Caramuru",
+  "concept": "Indianismo é a tendência de dar ao indígena lugar de personagem central. Começa a se formar no Arcadismo, com O Uraguai e Caramuru, e vira símbolo nacional no Romantismo.",
+  "steps": [
+   "O enunciado dá o intervalo: entre o Arcadismo e a primeira geração romântica.",
+   "Nessa geração estão Gonçalves Dias e José de Alencar, com o indígena como herói.",
+   "O nome dessa tendência é Indianismo.",
+   "Realismo e Naturalismo vêm depois do Romantismo. Maneirismo é anterior. Modernismo é do século XX.",
+   "Alternativa B."
+  ],
+  "trap": "Confundir o indígena de Caramuru com o de Iracema. Em Durão, ele é alguém a converter; no Romantismo, é herói idealizado.",
+  "retrieval": [
+   "Que outro poema árcade tem indígenas como personagens?",
+   "Por que o Romantismo brasileiro escolheu o indígena como herói?"
+  ],
+  "transfer": "Exercício autoral: diga uma diferença entre o indígena romântico e o de um livro escrito hoje por um autor indígena.",
+  "criteria": [
+   "No Romantismo, é imagem ideal criada por quem está de fora.",
+   "Hoje, a voz é própria e fala do presente."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "Realismo."
+   },
+   {
+    "id": "b",
+    "text": "Indianismo."
+   },
+   {
+    "id": "c",
+    "text": "Maneirismo."
+   },
+   {
+    "id": "d",
+    "text": "Naturalismo."
+   },
+   {
+    "id": "e",
+    "text": "Modernismo."
+   }
+  ],
+  "pages": [
+   7,
+   8,
+   9
+  ],
+  "statement": "O poema épico Caramuru, de Frei José de Santa Rita Durão, inaugura um estilo que será muito popular na literatura brasileira entre o Arcadismo e a primeira geração romântica. Que estilo é este:",
+  "statementComplete": true
+ },
+ {
+  "number": 8,
+  "topicId": "por_lit_classica_barroca",
+  "subject": "Português",
+  "chapter": "A Estética Neoclássica",
+  "title": "Onde o amor vira sofrimento",
+  "concept": "No soneto, o Amor é um inimigo que vence. O sofrimento aparece com clareza quando o eu lírico confessa que não conseguiu escapar.",
+  "steps": [
+   "Procure o verso que fala da experiência de amar como algo ruim.",
+   "“Nunca pude fugir ao cego engano”: amar é um engano, e ele ficou preso nele.",
+   "Isso é a visão sofrida do amor.",
+   "A descreve a alma. B fala da paisagem. C conta o início do ataque do Amor. D cita a própria brandura, que abriu caminho.",
+   "Alternativa E."
+  ],
+  "trap": "Marcar C, por “render-me”. Ali há luta; a dor de quem reconhece que não teve saída está em E. Na prova, o verso saiu como “Não pude fugir”, e no poema é “Nunca pude fugir”.",
+  "retrieval": [
+   "Por que o engano é chamado de “cego”?",
+   "Que comparação o poema faz entre o amor e uma guerra?"
+  ],
+  "transfer": "Exercício autoral: escreva um verso em que o amor apareça como alegria, mantendo a imagem da pedra.",
+  "criteria": [
+   "Usa a pedra ou o penhasco.",
+   "O sentimento fica positivo."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "“Uma alma terna, um peito sem dureza!”"
+   },
+   {
+    "id": "b",
+    "text": "“Destes penhascos fez a natureza”"
+   },
+   {
+    "id": "c",
+    "text": "“Tomou logo render-me, ele declara”"
+   },
+   {
+    "id": "d",
+    "text": "“A que dava ocasião minha brandura”"
+   },
+   {
+    "id": "e",
+    "text": "“Não pude fugir ao cego engano”"
+   }
+  ],
+  "pages": [
+   9
+  ],
+  "statement": "Texto 4\nSoneto\nCláudio Manuel da Costa\n\nDestes penhascos fez a natureza\nO berço em que nasci: oh! quem cuidara\nQue entre penhas tão duras se criara\nUma alma terna, um peito sem dureza.\nAmor, que vence os tigres, por empresa\nTomou logo render-me; ele declara\nContra o meu coração guerra tão rara,\nQue não me foi bastante a fortaleza.\nPor mais que eu mesmo conhecesse o dano,\nA que dava ocasião minha brandura,\nNunca pude fugir ao cego engano:\nVós, que ostentais a condição mais dura,\nTemei, penhas, temei, que Amor tirano,\nOnde há mais resistência, mais se apura.\n\nNo soneto de Claudio Manuel da Costa, o eu-lírico tem uma visão sofrida sobre o sentimento amoroso, em quais versos essa visão se manifesta:",
+  "statementComplete": true
+ },
+ {
+  "number": 9,
+  "topicId": "por_lit_classica_barroca",
+  "subject": "Português",
+  "chapter": "A Estética Neoclássica",
+  "title": "Pedra por fora, ternura por dentro",
+  "concept": "Contraste é pôr lado a lado coisas opostas. Cláudio Manuel usa as pedras de Minas como cenário e opõe a dureza delas à sua sensibilidade.",
+  "steps": [
+   "“Penhas tão duras” é a paisagem: a natureza.",
+   "“Alma terna” e “peito sem dureza” são o próprio eu lírico.",
+   "O contraste está entre ele e o lugar onde nasceu.",
+   "Classicismo e Barroco são estilos, e não elementos do verso. Cultura e política não aparecem no trecho.",
+   "Alternativa B."
+  ],
+  "trap": "Marcar E porque a antítese lembra o Barroco. A figura lembra, mas a pergunta é sobre os dois termos comparados.",
+  "retrieval": [
+   "O que são “penhas”?",
+   "Que palavra do segundo verso se opõe a “duras”?"
+  ],
+  "transfer": "Exercício autoral: crie uma antítese entre o lugar onde você estuda e como você se sente.",
+  "criteria": [
+   "Uma característica do lugar.",
+   "O sentimento oposto a ela."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "o eu-lírico e o classicismo."
+   },
+   {
+    "id": "b",
+    "text": "o eu-lírico e a natureza."
+   },
+   {
+    "id": "c",
+    "text": "o eu-lírico e a cultura."
+   },
+   {
+    "id": "d",
+    "text": "o eu-lírico e a política."
+   },
+   {
+    "id": "e",
+    "text": "o eu-lírico e o Barroco."
+   }
+  ],
+  "pages": [
+   9,
+   10
+  ],
+  "statement": "Texto 4\nSoneto\nCláudio Manuel da Costa\n\nDestes penhascos fez a natureza\nO berço em que nasci: oh! quem cuidara\nQue entre penhas tão duras se criara\nUma alma terna, um peito sem dureza.\nAmor, que vence os tigres, por empresa\nTomou logo render-me; ele declara\nContra o meu coração guerra tão rara,\nQue não me foi bastante a fortaleza.\nPor mais que eu mesmo conhecesse o dano,\nA que dava ocasião minha brandura,\nNunca pude fugir ao cego engano:\nVós, que ostentais a condição mais dura,\nTemei, penhas, temei, que Amor tirano,\nOnde há mais resistência, mais se apura.\n\nNos versos “Que entre penhas tão duras se criara/Uma alma terna, um peito sem dureza!”, é possível notar uma relação de contraste entre:",
+  "statementComplete": true
+ },
+ {
+  "number": 10,
+  "topicId": "por_lit_classica_barroca",
+  "subject": "Português",
+  "chapter": "A Estética Neoclássica",
+  "title": "Um clássico de novo",
+  "concept": "O Arcadismo, no século XVIII, retoma o equilíbrio e os temas da Grécia e de Roma. “Neo” quer dizer novo: um novo classicismo.",
+  "steps": [
+   "Classicismo é o estilo que imita gregos e romanos.",
+   "O Arcadismo volta a imitá-los dois séculos depois do Renascimento.",
+   "Daí o nome Neoclassicismo.",
+   "Romantismo, Parnasianismo e Modernismo são posteriores ao Arcadismo. O Barroco é o estilo que ele recusa.",
+   "Alternativa C."
+  ],
+  "trap": "Marcar Neo-Parnasianismo, porque os parnasianos também gostavam da Grécia. Eles vêm depois, no fim do século XIX.",
+  "retrieval": [
+   "Que lema em latim resume o gosto árcade pela vida simples?",
+   "Por que os poetas árcades usavam nomes de pastores?"
+  ],
+  "transfer": "Exercício autoral: o que um quadro neoclássico e um poema árcade têm em comum?",
+  "criteria": [
+   "Inspiração greco-romana.",
+   "Equilíbrio e clareza."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "Neo-Modernismo."
+   },
+   {
+    "id": "b",
+    "text": "Neo-Romantismo."
+   },
+   {
+    "id": "c",
+    "text": "Neo-Classicismo."
+   },
+   {
+    "id": "d",
+    "text": "Neo-Parnasianismo."
+   },
+   {
+    "id": "e",
+    "text": "Neo-Barroco."
+   }
+  ],
+  "pages": [
+   9,
+   10
+  ],
+  "statement": "Tanto o Caramuru, de Santa Rita Durão, quanto o soneto de Cláudio Manuel da Costa são pertencentes à estética literária do Arcadismo. Uma das características marcantes da escola arcádica é a imitação da tradição greco-romana. Por isso, esse estilo também é conhecido como?",
+  "statementComplete": true
+ },
+ {
+  "number": 11,
+  "topicId": "bio_ecologia",
+  "subject": "Biologia",
+  "chapter": "Poluição: Aquecimento Global, POPs e Biorremediação",
+  "title": "O que a notícia diz e o que a Biologia explica",
+  "concept": "O CO₂ retém na atmosfera parte do calor que a Terra emite. Queimar carvão, petróleo e gás devolve ao ar um carbono que estava guardado havia milhões de anos.",
+  "steps": [
+   "A notícia traz a chance de o aquecimento passar de 1,5 °C em um dos próximos cinco anos.",
+   "O conhecimento que completa: a causa principal é o CO₂ da queima de combustíveis fósseis. C junta as duas partes.",
+   "A: a Revolução Industrial aumentou o CO₂. B: a queima libera CO₂, não retira.",
+   "D: o oxigênio não é o gás do efeito estufa em questão. E: a fotossíntese consome CO₂, e a respiração natural está em equilíbrio com ela.",
+   "Alternativa C."
+  ],
+  "trap": "Aceitar E por citar o gás carbônico e o efeito estufa. O erro está em pôr a culpa na fotossíntese e na respiração.",
+  "retrieval": [
+   "O efeito estufa natural é ruim? Por quê?",
+   "Por que queimar lenha replantada pesa menos que queimar carvão mineral?"
+  ],
+  "transfer": "Exercício autoral: a concentração passou de 412,4 ppm para 414,7 ppm em um ano. Mantido o ritmo, quantos anos para subir mais 23 ppm?",
+  "criteria": [
+   "Aumento de 2,3 ppm por ano.",
+   "10 anos."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "A Revolução Industrial teve como consequência ambiental a diminuição da concentração de gás carbônico na atmosfera, por causa da substituição do trabalho artesanal pelo trabalho com o uso de máquinas."
+   },
+   {
+    "id": "b",
+    "text": "As mudanças climáticas às quais o texto se refere poderiam ser desaceleradas pela queima de combustíveis fósseis, o que promoveria a retirada do gás carbônico da atmosfera, minimizando o efeito estufa."
+   },
+   {
+    "id": "c",
+    "text": "De acordo com o texto, a temperatura mundial pode aumentar 1,5 º C em relação ao que era antes da era industrial nos próximos 5 anos e uma das razões para isso é o excesso de gás carbônico liberado na atmosfera pela queima de combustíveis fósseis."
+   },
+   {
+    "id": "d",
+    "text": "O gás oxigênio liberado na fotossíntese, de acordo com o texto, é o principal gás para o efeito estufa, sendo responsável pelo aumento da temperatura em 1,5º C nos próximos cinco anos."
+   },
+   {
+    "id": "e",
+    "text": "O texto afirma que o gás carbônico é um dos gases que provoca o efeito estufa e sua liberação pela fotossíntese e pela respiração de forma natural acarreta o aumento da temperatura mundial, o chamado efeito estufa."
+   }
+  ],
+  "pages": [
+   11
+  ],
+  "statement": "Leia o texto a seguir (trechos).\n\nDe acordo com relatório divulgado nesta quarta-feira (31/08) pela Administração Oceânica e Atmosférica Nacional (Noaa, na sigla em inglês) dos Estados Unidos, a concentração atmosférica de gases causadores do efeito estufa e o nível dos oceanos bateram recorde em 2021, resultados que colocam o mundo na contramão dos objetivos do Acordo de Paris sobre o clima. O estudo ainda relatou que a concentração de dióxido de carbono (CO2), principal catalisador do aquecimento global, atingiu uma média de 414,7 partes por milhão (ppm) no ano passado, 2,3 ppm a mais que em 2020. [...]\n\nRecentemente, a Organização Meteorológica Mundial (OMM), agência climática subordinada às Nações Unidas (ONU), alertou que a probabilidade de a temperatura média global subir 1,5°C acima dos níveis pré-industriais em algum dos próximos cinco anos é de 50%.\n(Opera Mundi, 31/08/2022)\n\nA partir da interpretação da notícia e de seus conhecimentos sobre o tema assinale a alternativa CORRETA:",
+  "statementComplete": true
+ },
+ {
+  "number": 12,
+  "topicId": "bio_ecologia",
+  "subject": "Biologia",
+  "chapter": "Ciclo Hidrológico e Poluição da Água",
+  "title": "O Sol move a água",
+  "concept": "O ciclo da água funciona com energia do Sol, que evapora a água de mares, rios e solo. O vapor sobe, esfria, vira nuvem e volta como chuva.",
+  "steps": [
+   "Procure a frase que descreve o ciclo sem exagero.",
+   "C: a energia solar fornece o calor para a evaporação.",
+   "A: só cerca de 1% da água é doce e líquida, então é recurso limitado. B: aquíferos potáveis são abastecidos pela chuva.",
+   "D: a dessalinização existe e é usada em países secos. E: consumo e poluição agravam a escassez.",
+   "Alternativa C."
+  ],
+  "trap": "Desconfiar de C porque a frase saiu mal escrita na prova. A ideia está correta, e as outras têm erro de conteúdo.",
+  "retrieval": [
+   "Que outro processo lança vapor de água no ar, além da evaporação?",
+   "Por que o sal fica no mar quando a água evapora?"
+  ],
+  "transfer": "Exercício autoral: se a Terra tem 1,4 bilhão de km³ de água e 1% é doce e líquida, quanto é isso?",
+  "criteria": [
+   "1% de 1,4 bilhão.",
+   "14 milhões de km³."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "A água é um recurso ilimitado e de baixíssimo valor econômico."
+   },
+   {
+    "id": "b",
+    "text": "A água salgada é importante porque ela forma aquíferos de água potável."
+   },
+   {
+    "id": "c",
+    "text": "A energia solar é importante no ciclo da água, uma vez que fornece a energia para que causa evaporação para a atmosfera na forma de vapor."
+   },
+   {
+    "id": "d",
+    "text": "Não existem processos para se retirar a salinidade da água para consumo."
+   },
+   {
+    "id": "e",
+    "text": "O consumo excessivo e a poluição não interferem na escassez de água limpa."
+   }
+  ],
+  "pages": [
+   12
+  ],
+  "statement": "Cerca de 71% da superfície da Terra é coberta por água em estado líquido, mas aproximadamente 97% desse elemento está nos oceanos e cerca de 2% está no estado sólido, nas grandes massas de gelo nas regiões próximas aos pólos e no topo de montanhas muito elevadas. A água doce em estado líquido, com concentração de sais inferior a 0,5 g/L, está nos rios, nos lagos, nas represas e infiltrada no solo e nas rochas, e corresponde a cerca de 1% do total de água do planeta. Sobre o ciclo da água, assinale a alternativa correta:",
+  "statementComplete": true
+ },
+ {
+  "number": 13,
+  "topicId": "bio_ecologia",
+  "subject": "Biologia",
+  "chapter": "Ciclo Hidrológico e Poluição da Água",
+  "title": "Biológica é a que tem ser vivo",
+  "concept": "A poluição da água recebe o nome do agente. Biológica: organismos que causam doença. Química: substâncias. Radioativa: materiais que emitem radiação.",
+  "steps": [
+   "A palavra-chave é “biológica”: procure seres vivos ou vírus.",
+   "B cita vírus, bactérias, fungos, protozoários e animais parasitas.",
+   "A e E são poluição química. C também trata de substâncias. D é radioativa.",
+   "A origem mais comum da biológica é o esgoto sem tratamento, que leva cólera, hepatite A e giardíase.",
+   "Alternativa B."
+  ],
+  "trap": "Marcar C por causa de “produtos orgânicos”. Orgânico, aí, é substância com carbono, e não ser vivo.",
+  "retrieval": [
+   "Como o esgoto espalha a hepatite A?",
+   "Ferver a água resolve a poluição química? E a biológica?"
+  ],
+  "transfer": "Exercício autoral: classifique a contaminação por mercúrio, por ovos de lombriga e por césio-137.",
+  "criteria": [
+   "Mercúrio: química. Ovos de lombriga: biológica.",
+   "Césio-137: radioativa."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "detergentes e demais produtos de limpeza."
+   },
+   {
+    "id": "b",
+    "text": "organismos com ação patogênica em humanos, tais como vírus, bactérias, fungos, protozoários e animais parasitos."
+   },
+   {
+    "id": "c",
+    "text": "produtos orgânicos ou inorgânicos e substâncias insolúveis."
+   },
+   {
+    "id": "d",
+    "text": "resíduos radioativos gerados em hospitais, usinas e experiências nucleares."
+   },
+   {
+    "id": "e",
+    "text": "tintas, herbicidas, plásticos, medicamentos, solventes, detergentes e aditivos alimentares."
+   }
+  ],
+  "pages": [
+   12
+  ],
+  "statement": "Leia o texto a seguir.\n\n“O consumo de água doce aumentou seis vezes no último século e continua a avançar a uma taxa de 1% ao ano, fruto do crescimento populacional, do desenvolvimento econômico e das alterações nos padrões de consumo. A qualidade do bem diminuiu exponencialmente e o estresse hídrico, mensurado essencialmente pela disponibilidade em função do suprimento, já afeta mais de 2 bilhões de pessoas.”\n(Nações Unidas Brasil)\n\nA qualidade da água afeta diretamente a saúde humana. A água poluída não pode ser consumida ou utilizada para o preparo de alimentos e mesmo para a higienização de roupas e ambientes. A poluição da água pode ser enquadrada em diferentes categorias, de acordo com a natureza dos agentes poluidores. A poluição biológica da água é caracterizada pela contaminação por:",
+  "statementComplete": true
+ },
+ {
+  "number": 14,
+  "topicId": "bio_genetica",
+  "subject": "Biologia",
+  "chapter": "Segunda Lei de Mendel e Interação Gênica",
+  "title": "Dois genes e uma chance em dezesseis",
+  "concept": "Quando dois genes determinam a cor e só o duplo recessivo dá olho claro, pais de olhos escuros podem ter filho de olhos claros, se os dois carregarem os alelos recessivos.",
+  "steps": [
+   "Dois genes com dois alelos: A/a e B/b. Olhos claros: aabb.",
+   "Para nascer aabb, pai e mãe de olhos escuros precisam ter a e b. O caso é AaBb × AaBb.",
+   "Chance de aa: 1/4. Chance de bb: 1/4.",
+   "Juntas: 1/4 · 1/4 = 1/16 = 6,25%. O argumento do candidato está errado.",
+   "Alternativa C."
+  ],
+  "trap": "Responder 25%, pensando em um gene só. O enunciado diz dois genes. E atenção: 6,25% supõe que os dois sejam AaBb, o que os olhos escuros sozinhos não garantem.",
+  "retrieval": [
+   "Por que os três filhos de olhos pretos não provam nada?",
+   "Que exame resolveria a dúvida sobre a paternidade?"
+  ],
+  "transfer": "Exercício autoral: e se a mãe fosse aabb e o pai AaBb, qual seria a chance de um filho aabb?",
+  "criteria": [
+   "1/2 para aa e 1/2 para bb.",
+   "1/4, ou 25%."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "O candidato está certo. Não existe chance de uma criança de olhos azuis ser gerada por um casal cujos olhos são pretos."
+   },
+   {
+    "id": "b",
+    "text": "O candidato está certo. A chance de uma criança ter olhos azuis nesse caso é menor que 1%."
+   },
+   {
+    "id": "c",
+    "text": "O candidato está errado. A chance de uma criança ter olhos azuis nesse caso é de 6,25%."
+   },
+   {
+    "id": "d",
+    "text": "O candidato está errado. A chance de uma criança ter olhos azuis nesse caso é 13%."
+   },
+   {
+    "id": "e",
+    "text": "O candidato está errado. A chance de uma criança ter olhos azuis nesse caso é 50%."
+   }
+  ],
+  "pages": [
+   13
+  ],
+  "statement": "A pacata cidade de Dores da Prata viveu dias turbulentos antes da eleição para prefeito. O candidato do partido X, casado com uma mulher de olhos pretos e pai de 3 filhos de olhos pretos, foi acusado de traição e teve sua vida devastada devido à acusação. Em sua defesa, o candidato argumentou que o boato que causou o fim do seu casamento não passava de uma “fake News” e que iria provar na justiça a sua inocência. Um dos argumentos utilizado pelo candidato na sua defesa foi o fato de a criança fruto da suposta traição ter olhos claros. Segundo a defesa do candidato, uma menina de olhos claros jamais poderia ser fruto do relacionamento de duas pessoas de olhos escuros. Sabendo que a mãe da menina também possui olhos escuros, e considerando que a cor do olho é determinada por dois genes, sendo dois alelos, marque a alternativa CORRETA:",
+  "statementComplete": true
+ },
+ {
+  "number": 15,
+  "topicId": "bio_ecologia",
+  "subject": "Biologia",
+  "chapter": "Biomagnificação",
+  "title": "Quanto mais alto na cadeia, mais mercúrio",
+  "concept": "O mercúrio se acumula no corpo e quase não é eliminado. Cada predador recebe o que estava em todas as suas presas, e a concentração cresce a cada nível.",
+  "steps": [
+   "Ordene os valores: poliquetas 90, cangoá 550, toninhas 770 ng/g.",
+   "I: aumento de um nível a outro é biomagnificação. Verdadeira.",
+   "II: o maior valor é o das toninhas, e não o dos peixes. Falsa. III: poliqueta, cangoá e toninha seguem os valores e os hábitos desses animais. Verdadeira.",
+   "IV: o cangoá tem 550, acima do limite de 500. Há preocupação. Falsa.",
+   "Alternativa E."
+  ],
+  "trap": "Passar direto pelo número do limite. O texto dá 500 ng/g justamente para derrubar a afirmação IV.",
+  "retrieval": [
+   "Por que o mercúrio não sai na urina como um sal comum?",
+   "Que animal do exemplo ocupa o topo?"
+  ],
+  "transfer": "Exercício autoral: se um atum comesse esses cangoás, sua concentração tenderia a ser maior ou menor que 550 ng/g?",
+  "criteria": [
+   "Ele estaria um nível acima.",
+   "Maior."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "I e II"
+   },
+   {
+    "id": "b",
+    "text": "I, II e III"
+   },
+   {
+    "id": "c",
+    "text": "I, III e IV"
+   },
+   {
+    "id": "d",
+    "text": "III e IV"
+   },
+   {
+    "id": "e",
+    "text": "I e III"
+   }
+  ],
+  "pages": [
+   13
+  ],
+  "statement": "Existem diversas pesquisas atuais investigando a concentração de alguns metais em animais marinhos em ecossistemas estuarinos no Brasil. Boa parte dos dados para o litoral sudeste apontam alta concentração de alguns metais nesses ecossistemas. Imaginemos que tenham sido encontradas as seguintes concentrações de mercúrio (Hg) nos seguintes animais em um ecossistema costeiro do litoral de São Paulo: 90 ng/g em poliquetas, 550 ng/g em moluscos cefalópodes pelágicos, 550 ng/g em peixes da espécie cangoá (peixe bentônico) e 770 ng/g em toninhas (mamíferos marinhos). Dados apontam ainda que a concentração de Hg maior que 500 ng/g em peixes é inadequada para consumo humano.\n\nMarque a opção que contém as informações CORRETAS:\n\nI. O exemplo em questão aborda a biomagnificação, ou seja, o acúmulo progressivo de substância de um nível trófico para outro ao longo da cadeia alimentar.\nII. No exemplo apresentado os peixes possuem a maior acumulação de mercúrio por estarem no topo da cadeia alimentar.\nIII. Uma provável cadeia alimentar neste ecossistema estuarino seria: poliquetas, cangoá e toninhas.\nIV. Os dados apresentados no exemplo não representam uma preocupação quanto ao consumo de peixes na região.",
+  "statementComplete": true
+ },
+ {
+  "number": 16,
+  "topicId": "mat_sequencias_matrizes",
+  "subject": "Matemática",
+  "chapter": "Tabelas e Matrizes",
+  "title": "A diagonal já é a resposta",
+  "concept": "Num quadrado mágico, toda linha, coluna e diagonal tem a mesma soma. Aqui, x, y e z formam uma diagonal, então x + y + z é o próprio número mágico S.",
+  "steps": [
+   "Linha 1: x + 66 + 25 = S, então x = S − 91.",
+   "Coluna 2: 66 + y + 4 = S, então y = S − 70. Coluna 3: 25 + 24 + z = S, então z = S − 49.",
+   "Diagonal: x + y + z = S. Substituindo: 3S − 210 = S.",
+   "2S = 210 e S = 105. Confira: x = 14, y = 35 e z = 56 somam 105.",
+   "Alternativa C."
+  ],
+  "trap": "Completar a tabela por tentativa. Com uma incógnita só, S, tudo se resolve em uma equação.",
+  "retrieval": [
+   "Por que basta achar S?",
+   "Que número fica no canto inferior esquerdo?"
+  ],
+  "transfer": "Exercício autoral: em um quadrado mágico 3 × 3, o número do centro é 10. Qual é o número mágico?",
+  "criteria": [
+   "No 3 × 3, o centro é um terço da soma.",
+   "30."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "70"
+   },
+   {
+    "id": "b",
+    "text": "94"
+   },
+   {
+    "id": "c",
+    "text": "105"
+   },
+   {
+    "id": "d",
+    "text": "135"
+   },
+   {
+    "id": "e",
+    "text": "198"
+   }
+  ],
+  "pages": [
+   14
+  ],
+  "statement": "Um quadrado mágico de tamanho 3x3 é uma tabela com nove números organizados em 3 linhas e 3 colunas de forma que obtemos sempre o mesmo resultado quando somamos os números que ocupam uma mesma linha, uma mesma coluna ou uma mesma diagonal do quadrado. O número obtido nessas somas é chamado de número mágico do quadrado. A tabela (I) é um exemplo de quadrado mágico 3x3 com número mágico 15 e a tabela (II) é um quadrado mágico incompleto:\n\n(I)\n2 | 7 | 6\n9 | 5 | 1\n4 | 3 | 8\n\n(II)\nx | 66 | 25\n□ | y | 24\n□ | 4 | z\n\nConsiderando o quadrado mágico (II), o valor de x + y + z é:",
+  "statementComplete": true
+ },
+ {
+  "number": 17,
+  "topicId": "mat_combinatoria",
+  "subject": "Matemática",
+  "chapter": "O Problema da Fila",
+  "title": "Vinte e cinco pessoas, quarenta lugares",
+  "concept": "Quando a ordem ou o lugar importa e não há repetição, conte as opções de cada pessoa e multiplique. É um arranjo: n!/(n − p)!.",
+  "steps": [
+   "O 1º turista tem 40 lugares; o 2º, 39; o 3º, 38.",
+   "O 25º encontra 40 − 24 = 16 lugares.",
+   "Total: 40 · 39 · 38 · ... · 16.",
+   "Esse produto é 40! sem a parte de 15 para baixo: 40!/15!.",
+   "Alternativa A."
+  ],
+  "trap": "Usar combinação, 40!/(25! · 15!). Ela conta só quais lugares ficam ocupados, e não quem senta em cada um.",
+  "retrieval": [
+   "Por que o denominador é 15!, e não 25!?",
+   "O que a combinação contaria nesse ônibus?"
+  ],
+  "transfer": "Exercício autoral: de quantos modos 3 pessoas podem sentar em 5 cadeiras numeradas?",
+  "criteria": [
+   "5 · 4 · 3.",
+   "60."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "40!/15!"
+   },
+   {
+    "id": "b",
+    "text": "25!/15!"
+   },
+   {
+    "id": "c",
+    "text": "40"
+   },
+   {
+    "id": "d",
+    "text": "15!"
+   },
+   {
+    "id": "e",
+    "text": "40! − 15!"
+   }
+  ],
+  "pages": [
+   14
+  ],
+  "statement": "Um ônibus com 40 assentos numerados de 01 a 40 foi alugado para uma excursão que fará uma viagem com 25 turistas. De quantos modos distintos os turistas poderão ser acomodados para a viagem considerando que não há preferência por lugares?",
+  "statementComplete": true
+ },
+ {
+  "number": 18,
+  "topicId": "mat_geometria_analitica",
+  "subject": "Matemática",
+  "chapter": "Lugar Geométrico e Equação da Circunferência",
+  "title": "O raio fica entre duas distâncias",
+  "concept": "Ponto interior está a uma distância do centro menor que o raio; ponto exterior, maior. Basta calcular as duas distâncias.",
+  "steps": [
+   "PQ: de (3, 4) a (1, 2), diferenças 2 e 2. Distância √(4 + 4) = √8 = 2√2.",
+   "PR: de (3, 4) a (0, 7), diferenças 3 e 3. Distância √(9 + 9) = √18 = 3√2.",
+   "Q é interior: r > 2√2. R é exterior: r < 3√2.",
+   "Junte as duas condições: 2√2 < r < 3√2.",
+   "Alternativa A."
+  ],
+  "trap": "Marcar C, que usa 8 e 18, os quadrados das distâncias. Faltou a raiz.",
+  "retrieval": [
+   "Que condição teria r se Q estivesse sobre a circunferência?",
+   "Que valor inteiro de r serve?"
+  ],
+  "transfer": "Exercício autoral: a circunferência de centro (0, 0) e raio 5 contém, no interior, o ponto (3, 3)?",
+  "criteria": [
+   "Distância √18, cerca de 4,2.",
+   "Sim, porque é menor que 5."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "2√2 < r < 3√2"
+   },
+   {
+    "id": "b",
+    "text": "√2 < r < √3"
+   },
+   {
+    "id": "c",
+    "text": "8 < r < 18"
+   },
+   {
+    "id": "d",
+    "text": "r ≥ 3√3"
+   },
+   {
+    "id": "e",
+    "text": "r < 2√2"
+   }
+  ],
+  "pages": [
+   15
+  ],
+  "statement": "Uma circunferência C possui centro P(3, 4) e raio r. Os pontos Q(1, 2) e R(0, 7) são, respectivamente, interior e exterior à circunferência C. Que condição a medida do raio r dessa circunferência deve satisfazer?",
+  "statementComplete": true
+ },
+ {
+  "number": 19,
+  "topicId": "mat_complexos_polinomios",
+  "subject": "Matemática",
+  "chapter": "Equações Polinomiais",
+  "title": "Duas raízes dadas abrem o polinômio",
+  "concept": "Duas raízes com soma S e produto P formam o fator x² − Sx + P. O resto do polinômio de grau 4 é outro fator de grau 2.",
+  "steps": [
+   "Soma 0 e produto −4: fator x² − 4, com raízes 2 e −2.",
+   "p(x) = (x² − 4)(x² + bx + c), porque o coeficiente de x⁴ é 1.",
+   "p(0) = −4c = 8, então c = −2. p(1) = −3 · (1 + b − 2) = 9, então b = −2.",
+   "Outro fator: x² − 2x − 2, com Δ = 4 + 8 = 12 > 0. São mais duas raízes reais, 1 ± √3. Total: quatro.",
+   "Alternativa C."
+  ],
+  "trap": "Parar nas duas raízes do enunciado e marcar A. Falta examinar o segundo fator.",
+  "retrieval": [
+   "Quais das quatro raízes são racionais?",
+   "Que valor de Δ daria só duas raízes reais?"
+  ],
+  "transfer": "Exercício autoral: escreva o fator de grau 2 cujas raízes têm soma 5 e produto 6.",
+  "criteria": [
+   "x² − 5x + 6.",
+   "Raízes 2 e 3."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "p(x) tem exatamente 2 (duas) raízes reais."
+   },
+   {
+    "id": "b",
+    "text": "p(x) tem exatamente 3 (três) raízes reais."
+   },
+   {
+    "id": "c",
+    "text": "p(x) tem exatamente 4 (quatro) raízes reais."
+   },
+   {
+    "id": "d",
+    "text": "p(x) não tem raízes racionais."
+   },
+   {
+    "id": "e",
+    "text": "p(x) não tem raiz real negativa."
+   }
+  ],
+  "pages": [
+   15
+  ],
+  "statement": "Considere p(x) um polinômio de grau 4, com coeficientes reais. A soma e o produto de duas de suas raízes reais são 0 e −4, respectivamente. O coeficiente de grau 4 de p(x) tem valor 1, p(1) = 9 e p(0) = 8.\n\nSobre as raízes de p(x) é CORRETO afirmar que:",
+  "statementComplete": true
+ },
+ {
+  "number": 20,
+  "topicId": "mat_geometria_analitica",
+  "subject": "Matemática",
+  "chapter": "Estudo Analítico da Reta",
+  "title": "Três pontos e uma área",
+  "concept": "Ache os três vértices e depois calcule a área pelo determinante, ou pela metade do produto cruzado de dois lados.",
+  "steps": [
+   "Encontro de r e s: 4x − 4 = 14 − 2x, então x = 3 e y = 8. Ponto (3, 8).",
+   "r no eixo y: x = 0, y = −4. Ponto (0, −4). s no eixo x: y = 0, x = 7. Ponto (7, 0).",
+   "Lados a partir de (3, 8): (−3, −12) e (4, −8).",
+   "Área = |(−3)(−8) − (−12)(4)| / 2 = |24 + 48| / 2 = 36.",
+   "Alternativa E."
+  ],
+  "trap": "Trocar os eixos e usar r no eixo x ou s no eixo y. Releia: r com o eixo y, s com o eixo x.",
+  "retrieval": [
+   "Como conferir que (3, 8) está nas duas retas?",
+   "Por que se usa o módulo no cálculo da área?"
+  ],
+  "transfer": "Exercício autoral: qual é a área do triângulo de vértices (0, 0), (4, 0) e (4, 5)?",
+  "criteria": [
+   "Base 4 e altura 5.",
+   "10."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "8"
+   },
+   {
+    "id": "b",
+    "text": "8,5"
+   },
+   {
+    "id": "c",
+    "text": "18"
+   },
+   {
+    "id": "d",
+    "text": "19,5"
+   },
+   {
+    "id": "e",
+    "text": "36"
+   }
+  ],
+  "pages": [
+   15
+  ],
+  "statement": "Considere as retas r: y = 4x − 4 e s: y + 2x = 14. A área do triângulo formado pelo ponto de interseção das retas r e s, o ponto de interseção de r com o eixo-y (ordenadas) e o ponto de interseção de s com o eixo-x (abscissas) é:",
+  "statementComplete": true
+ }
+]

@@ -1,0 +1,105 @@
+{
+ "board": "UFJF",
+ "year": 2024,
+ "phase": "PISM Módulo III · 2º dia",
+ "version": "Dia 2",
+ "examUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2023/12/PROVA-PISM-2024-DIA_2-M%C3%93DULO_III-Saude.pdf",
+ "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2023/12/GABARITO-PISM-2024-OBJETIVA-D2-P3.pdf",
+ "excludedNumbers": [],
+ "idPrefix": "ufjf_2024_d2",
+ "sourceFile": "UFJF_PISM_2024_modulo3_dia_2.pdf",
+ "totalQuestions": 20,
+ "firstNumber": 1,
+ "optionIds": "abcde",
+ "selectedNumbers": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "answerKeyFormat": "ufjf",
+ "keyMarker": "MÓDULO 3 – DIA 2",
+ "examSha256": "a6a7e97e0dcb2e8fbf04416d6d2aa7aa8ec61cc94d60c7cfc5963afa799a9bf4",
+ "answerKeySha256": "9db49605396e542296955482c5dfed4cb668fad4be2494b83e2b5b74b7a89911",
+ "answerKeyTextSha256": "9a6053928cb357c0a336f8e5cc22f43703c3df4cba6dba29b33cbf54138983ca",
+ "answerKeyTextFile": "gabaritos/UFJF/ufjf-2024-d2.txt",
+ "itemsFile": "scripts/data/ufjf-2024-d2-expansao.json",
+ "media": [
+  {
+   "page": 3,
+   "url": "/question-media/oficiais/ufjf-2024-d2/p03.webp",
+   "sha256": "3b4c945208ce8f675f2311270d000444df9eae4128036bb51763548539764754"
+  },
+  {
+   "page": 4,
+   "url": "/question-media/oficiais/ufjf-2024-d2/p04.webp",
+   "sha256": "847b6367500803182c9e5ea22d492f0fa732701204866fbcb90396914fdf44cf"
+  },
+  {
+   "page": 5,
+   "url": "/question-media/oficiais/ufjf-2024-d2/p05.webp",
+   "sha256": "f5a2c2ca120a6dd09e19911be310ac01bcddf93b3102b0f7a9e60cfebfcdeec7"
+  },
+  {
+   "page": 6,
+   "url": "/question-media/oficiais/ufjf-2024-d2/p06.webp",
+   "sha256": "08fa1585938721532fc5010a5f9a578694d5d86be9556d17d779bf82c6ae7481"
+  },
+  {
+   "page": 7,
+   "url": "/question-media/oficiais/ufjf-2024-d2/p07.webp",
+   "sha256": "e3e92e4ae1fb792940fcbce195a86737d89ccaea71e207689c018194da4a23e8"
+  },
+  {
+   "page": 8,
+   "url": "/question-media/oficiais/ufjf-2024-d2/p08.webp",
+   "sha256": "2c72ddeb298e8a5887bbcd4c1f679c438b079ebfbac505f96ce7c7d9fee9bc0f"
+  },
+  {
+   "page": 9,
+   "url": "/question-media/oficiais/ufjf-2024-d2/p09.webp",
+   "sha256": "632f0ee9b106640bca356361ef12b195715e65fc94f7d3ef070628dc0fdf14c5"
+  },
+  {
+   "page": 10,
+   "url": "/question-media/oficiais/ufjf-2024-d2/p10.webp",
+   "sha256": "457c2bed98533c1396e33e4d16546b119b81eac1279dacae8c4c899bc90aaf8d"
+  },
+  {
+   "page": 11,
+   "url": "/question-media/oficiais/ufjf-2024-d2/p11.webp",
+   "sha256": "d070eabb1d8a725cb075932e037548892acb68dd6a439926a1f1039e8901223e"
+  },
+  {
+   "page": 12,
+   "url": "/question-media/oficiais/ufjf-2024-d2/p12.webp",
+   "sha256": "7a81a9f158b38a5dd6a99108bdce30b11bf15f8da26c0329faf8c79be19a9544"
+  },
+  {
+   "page": 13,
+   "url": "/question-media/oficiais/ufjf-2024-d2/p13.webp",
+   "sha256": "6bc1bc9289f3e7d5d1d6899368d588e1f8d62ce5c4313f71e76ee10e9a837ff2"
+  },
+  {
+   "page": 14,
+   "url": "/question-media/oficiais/ufjf-2024-d2/p14.webp",
+   "sha256": "116d4e00ac9052d5d829e0136bf987faafec42991354e14cbb41a230d19fb0b0"
+  }
+ ]
+}
