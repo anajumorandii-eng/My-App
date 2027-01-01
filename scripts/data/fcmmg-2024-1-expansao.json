@@ -1,0 +1,2849 @@
+[
+ {
+  "number": 1,
+  "topicId": "por_texto",
+  "subject": "Português",
+  "chapter": "Os Dois Níveis da Leitura",
+  "title": "O que é comorbidade",
+  "concept": "Comorbidade é ter duas ou mais condições de saúde ao mesmo tempo.",
+  "steps": [
+   "A autora dá duas hipóteses: a deficiência intelectual faz parte do autismo extremo, ou é uma comorbidade.",
+   "Ela suspeita da segunda: seria outra condição, que aparece junto com o autismo.",
+   "Ela compara com problemas de pele e de coração, que também podem aparecer juntos. É A.",
+   "B é verdade no texto (“eu sou uma”), mas não sai deste trecho. C e D não estão nele.",
+   "Alternativa A."
+  ],
+  "trap": "Marcar B porque a autora é autista. A pergunta começa por “depreende-se do trecho”: só vale o que está nele.",
+  "retrieval": [
+   "O que “a segunda” retoma?",
+   "Por que autismo não é sinônimo de déficit intelectual?"
+  ],
+  "transfer": "Exercício autoral: “Ela tem asma e diabetes.” Como se chama essa situação?",
+  "criteria": [
+   "Comorbidade.",
+   "São duas condições juntas."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "sugere a existência de mais de uma patologia."
+   },
+   {
+    "id": "b",
+    "text": "inclui-se entre as pessoas consideradas autistas."
+   },
+   {
+    "id": "c",
+    "text": "admite que a doença tem uma possibilidade clara de diagnóstico."
+   },
+   {
+    "id": "d",
+    "text": "desmistifica a ideia de que o autismo é uma enfermidade incurável."
+   }
+  ],
+  "pages": [
+   3
+  ],
+  "statement": "Para responder às questões 01 e 02, leia o texto.\n\nNão, todo mundo não é um pouquinho Autista\n\nAutistas, por definição, são pessoas que habitam uma \"constelação particular\" de extremos de várias dessas distribuições. Grosso modo, são pessoas que convivem com hipersensibilidade sensorial, pouca sensibilidade ao próprio estado emocional, aversão a interações sociais, devido ao estresse que elas causam, pouca inferência automática da intenção alheia e ansiedade crônica. O fato de essa constelação particular de características surgir com uma certa frequência na população é um forte indício de que há fatores genéticos envolvidos; e, de fato, o autismo frequentemente passa de pais para filhos. Mesmo assim, cada autista tem a sua combinação particular de extremos, em intensidades diferentes. Uns são especialmente sensíveis a imagens; outros, a sons ou a cheiros ou a texturas. Ou tudo junto. Ou a uma cor particular, que é insuportável a ponto de dar náuseas (autistas gostam de comparar suas hipersensibilidades, é divertido e informativo!). Uns são tão avessos a interações sociais que a mera ideia já lhes dá um ataque de ansiedade, enquanto outros gostam da oportunidade de \"estudar pessoas normais\", desde que não precisem participar (eu sou uma, tem sempre algo que eu posso aprender sobre como os outros funcionam). Como a ansiedade crônica se manifesta (dor? enjoo? pensamentos catastróficos? checagem constante?) e o que dispara ataques de ansiedade é uma questão pessoal, mas a ansiedade crônica está sempre lá. O mais importante, talvez, é que autismo não é sinônimo de déficit intelectual (nem de genialidade!). Ainda não há evidências suficientes para definir se deficiências intelectuais são uma expressão de autismo extremo ou uma comorbidade (eu suspeito da segunda), assim como existem pessoas com problemas de pele e de coração. O que é, então, o \"problema\" do autismo? O mesmo de ser canhoto, eu diria. O mundo é feito para os normais e destros. Dá um certo trabalho a gente funcionar no mundo dos outros, mas a gente aprende.\n\n(HERCULANO-HOUZEL, Suzana. 2023. Adaptado.)\n\nDepreende-se do trecho “Ainda não há evidências suficientes para definir se deficiências intelectuais são uma expressão de autismo extremo ou uma comorbidade (eu suspeito da segunda), assim como existem pessoas com problemas de pele e de coração.”, que a autora do texto:",
+  "statementComplete": true
+ },
+ {
+  "number": 2,
+  "topicId": "por_red_estrutura_coesao",
+  "subject": "Português",
+  "chapter": "Recursos de Coesão Referencial no Texto Dissertativo",
+  "title": "Lhes: a quem?",
+  "concept": "O pronome retoma alguém que já foi citado.",
+  "steps": [
+   "“A mera ideia já lhes dá um ataque”: dá a quem?",
+   "A “uns”, que abre a frase.",
+   "“Uns” são alguns dos autistas, de quem o texto fala. Os dois termos estão em B.",
+   "Interações e ideias não têm ataque de ansiedade.",
+   "Alternativa B."
+  ],
+  "trap": "Escolher o plural mais perto, “interações sociais”. O pronome aponta para quem sofre o ataque.",
+  "retrieval": [
+   "Como ficaria a frase sem o pronome?",
+   "Que função tem “lhes” na oração?"
+  ],
+  "transfer": "Exercício autoral: “Chamei os alunos e lhes dei o livro.” Quem recebeu?",
+  "criteria": [
+   "Os alunos.",
+   "“Lhes” = a eles."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "“...interações sociais...”."
+   },
+   {
+    "id": "b",
+    "text": "“Uns...” e “...Autistas...\"."
+   },
+   {
+    "id": "c",
+    "text": "“...ideias...” e “...características...”."
+   },
+   {
+    "id": "d",
+    "text": "“Avessos...” e “..fatores genéticos...” e “...pessoas...”."
+   }
+  ],
+  "pages": [
+   3,
+   4
+  ],
+  "statement": "Para responder às questões 01 e 02, leia o texto.\n\nNão, todo mundo não é um pouquinho Autista\n\nAutistas, por definição, são pessoas que habitam uma \"constelação particular\" de extremos de várias dessas distribuições. Grosso modo, são pessoas que convivem com hipersensibilidade sensorial, pouca sensibilidade ao próprio estado emocional, aversão a interações sociais, devido ao estresse que elas causam, pouca inferência automática da intenção alheia e ansiedade crônica. O fato de essa constelação particular de características surgir com uma certa frequência na população é um forte indício de que há fatores genéticos envolvidos; e, de fato, o autismo frequentemente passa de pais para filhos. Mesmo assim, cada autista tem a sua combinação particular de extremos, em intensidades diferentes. Uns são especialmente sensíveis a imagens; outros, a sons ou a cheiros ou a texturas. Ou tudo junto. Ou a uma cor particular, que é insuportável a ponto de dar náuseas (autistas gostam de comparar suas hipersensibilidades, é divertido e informativo!). Uns são tão avessos a interações sociais que a mera ideia já lhes dá um ataque de ansiedade, enquanto outros gostam da oportunidade de \"estudar pessoas normais\", desde que não precisem participar (eu sou uma, tem sempre algo que eu posso aprender sobre como os outros funcionam). Como a ansiedade crônica se manifesta (dor? enjoo? pensamentos catastróficos? checagem constante?) e o que dispara ataques de ansiedade é uma questão pessoal, mas a ansiedade crônica está sempre lá. O mais importante, talvez, é que autismo não é sinônimo de déficit intelectual (nem de genialidade!). Ainda não há evidências suficientes para definir se deficiências intelectuais são uma expressão de autismo extremo ou uma comorbidade (eu suspeito da segunda), assim como existem pessoas com problemas de pele e de coração. O que é, então, o \"problema\" do autismo? O mesmo de ser canhoto, eu diria. O mundo é feito para os normais e destros. Dá um certo trabalho a gente funcionar no mundo dos outros, mas a gente aprende.\n\n(HERCULANO-HOUZEL, Suzana. 2023. Adaptado.)\n\nNo trecho “Uns são tão avessos a interações sociais que a mera ideia já lhes dá um ataque de ansiedade...”, o pronome “lhes” remete aos termos",
+  "statementComplete": true
+ },
+ {
+  "number": 3,
+  "topicId": "por_norma_culta",
+  "subject": "Português",
+  "chapter": "Verbo",
+  "title": "O presente que vale sempre",
+  "concept": "O presente do indicativo serve para dizer algo que vale em qualquer tempo.",
+  "steps": [
+   "Veja os verbos: cuida, lava, dá, cai, causam, acaba. Quase tudo no presente do indicativo.",
+   "Há também infinitivos: fazer, sentir, mandar, cegar.",
+   "O presente dá valor geral ao que é dito. E “a gente” e “não é mesmo?” deixam o tom de conversa.",
+   "C diz as duas coisas. Não há imperativo, pretérito perfeito ou futuro do pretérito em maioria.",
+   "Alternativa C."
+  ],
+  "trap": "Achar que conselho sempre vem no imperativo. Aqui o conselho vem no presente: “a gente não pode deixar”.",
+  "retrieval": [
+   "Que palavras mostram a conversa íntima?",
+   "Como ficaria “lava” no imperativo?"
+  ],
+  "transfer": "Exercício autoral: “A água ferve a 100 °C ao nível do mar.” Que valor tem o presente?",
+  "criteria": [
+   "De verdade geral.",
+   "Não é só agora."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "a variação dos verbos entre o modo subjuntivo e o infinitivo é um recurso usado para caracterizar a certeza diante de alguém que sabe e tem recursos para cuidar de seus próprios machucados."
+   },
+   {
+    "id": "b",
+    "text": "a maioria dos verbos no imperativo e no futuro do pretérito marca a assertividade do que está sendo dito, de modo a não admitir réplicas sobre o que é aconselhado como tratamento para os machucados."
+   },
+   {
+    "id": "c",
+    "text": "a maioria dos verbos no presente do indicativo e no infinitivo caracteriza, a um só tempo, a coloquialidade de um conselho íntimo e a universalidade do que é dito para ser válido a todo tempo e para tudo o que nos machuca."
+   },
+   {
+    "id": "d",
+    "text": "a maior parte dos verbos no pretérito perfeito, alternando-se com o modo imperativo, é uma estratégia para ressaltar a gravidade da falta de recursos e de conhecimentos a ponto de não ter o que fazer diante daquilo que nos machuca de verdade."
+   }
+  ],
+  "pages": [
+   4
+  ],
+  "statement": "Tudo é rio (trecho)\n\nAlguns machucados a gente cuida, lava, desinfeta, se for preciso costura. O machucado dá casca, a casca cai e, com o tempo, a marca desaparece. Mas outros machucados a gente não tem muito o que fazer, não é mesmo? Ou porque causam um estrago de todo tamanho no corpo ou porque ferem a alma de um jeito irreversível demais. Um machucado desses destrói não só quem apanha, mas quem bate. Pior do que isso, acaba com o amor. A gente não escolhe sentir ciúme, ele sobe como um vapor, vem à tona, mas a gente não pode deixar ele mandar, dar ordens, cegar para o que é certo e para o que é errado.\n\n(MADEIRA, Carla. Tudo é rio. Rio de Janeiro: Record, 2021, p. 148.)\n\nQuanto ao(s) tempo(s) e ao(s) modo(s) dos verbos mobilizados pela autora nesse texto, é possível afirmar que:",
+  "statementComplete": true
+ },
+ {
+  "number": 4,
+  "topicId": "por_red_estrutura_coesao",
+  "subject": "Português",
+  "chapter": "Recursos de Coesão Referencial no Texto Dissertativo",
+  "title": "Ele, o vírus",
+  "concept": "O pronome evita repetir o nome.",
+  "steps": [
+   "“O período de incubação do vírus é de 4 a 7 dias, e ele [...] gera uma doença”.",
+   "“Ele” é o vírus.",
+   "A palavra não precisou ser repetida: coesão por retomada. É C.",
+   "O pronome não compara mosquitos nem acrescenta dado.",
+   "Alternativa C."
+  ],
+  "trap": "Ligar “ele” a “período”, que também é masculino. Quem gera a doença é o vírus.",
+  "retrieval": [
+   "Por que “ele” poderia deixar dúvida?",
+   "Que outra palavra evitaria a repetição?"
+  ],
+  "transfer": "Exercício autoral: troque a repetição: “Li o livro. O livro era curto.”",
+  "criteria": [
+   "Li o livro. Ele era curto.",
+   "O pronome retoma “livro”."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "distinguir os tipos de mosquito."
+   },
+   {
+    "id": "b",
+    "text": "reforçar a proximidade do vírus."
+   },
+   {
+    "id": "c",
+    "text": "retomar um termo sem repeti-lo."
+   },
+   {
+    "id": "d",
+    "text": "adicionar uma informação à doença."
+   }
+  ],
+  "pages": [
+   5
+  ],
+  "statement": "Chikungunya: sintomas, transmissão e prevenção\n\nA transmissão da chikungunya (CHIKV) é feita através da picada de insetos-vetores do gênero Aedes, que em cidades é principalmente pelo Aedes aegypti e em ambientes rurais ou selvagens pode ser por Aedes albopictus. Embora a transmissão direta entre humanos não esteja demonstrada, há de se considerar a possibilidade da transmissão in utero da mãe para o feto. O período de incubação do vírus é de 4 a 7 dias, e ELE, na maioria dos casos, gera uma doença autolimitante. A mortalidade em menores de um ano é de 0,4%, podendo ser mais elevada em indivíduos com patologias associadas.\n\n(FIOCRUZ. Fragmento adaptado.)\n\nConsiderando as estratégias empregadas para a progressão textual, o uso do pronome pessoal de caso reto “ele” (em maiúsculas), no fragmento, é justificado por:",
+  "statementComplete": true
+ },
+ {
+  "number": 5,
+  "topicId": "por_red_estrutura_coesao",
+  "subject": "Português",
+  "chapter": "Recursos de Coesão Sequencial no Texto Dissertativo",
+  "title": "Mas e pois",
+  "concept": "Cada conectivo marca uma relação de sentido.",
+  "steps": [
+   "“MAS que poderia não fazer”: opõe duas ideias. É adversidade.",
+   "“POIS a doença não é uma necessidade”: explica o que foi dito antes.",
+   "Na ordem: adversidade e explicação. É D.",
+   "Não há condição (“se”) nem concessão (“embora”) no trecho.",
+   "Alternativa D."
+  ],
+  "trap": "Marcar A por achar que “mas” é concessão. Concessão usa “embora”, “ainda que”.",
+  "retrieval": [
+   "Troque “mas” por outro conectivo de oposição.",
+   "Quando “pois” dá conclusão?"
+  ],
+  "transfer": "Exercício autoral: “Corri, mas perdi o ônibus, pois saí tarde.” Que relações há?",
+  "criteria": [
+   "Adversidade e explicação.",
+   "“Mas” opõe; “pois” explica."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "concessão e causa."
+   },
+   {
+    "id": "b",
+    "text": "alternância e adição."
+   },
+   {
+    "id": "c",
+    "text": "condição e conclusão."
+   },
+   {
+    "id": "d",
+    "text": "adversidade e explicação."
+   }
+  ],
+  "pages": [
+   5
+  ],
+  "statement": "Por “doença”, devemos entender um distúrbio das funções originais de um corpo. Estamos falando de um mal. UM MAL QUE FAZ PARTE DA VIDA, MAS QUE PODERIA NÃO FAZER, POIS A DOENÇA NÃO É UMA NECESSIDADE, ELA É UMA CONTINGÊNCIA, UM FADO, UM DESTINO, UMA CAUSA OU UM EFEITO. Nesse sentido, esta reflexão poderia fazer surgir um tratado de patologia política, ou de psicopatologia política. Uma anamnese básica poderia nos levar ao diagnóstico de paranoia universal, se tratar algo como universal não acabasse sempre em piada. O quadro nosológico do poder nos obrigaria a fazer prognósticos e a pensar no melhor tratamento, tendo em vista os tempos da reforma psiquiátrica, em que os manicômios não fazem mais sentido.\n\n(TIBURI, Márcia. Delírio do poder. Rio de Janeiro: Record, 2019.)\n\nNo trecho destacado no texto (aqui, em maiúsculas), as relações das ideias presentes são de:",
+  "statementComplete": true
+ },
+ {
+  "number": 6,
+  "topicId": "por_red_estrutura_coesao",
+  "subject": "Português",
+  "chapter": "Recursos de Coesão Referencial no Texto Dissertativo",
+  "title": "Para onde o “tal” aponta",
+  "concept": "Palavras como “tal”, “isso” e “onde” retomam o que veio antes.",
+  "steps": [
+   "Em A, “tal (des)caminho” retoma “caminho do mal”, da frase anterior. Certo.",
+   "Em B, “onde” retoma “lugar fictício”.",
+   "Em C, “isso” retoma a ideia toda da frase anterior.",
+   "Em D, “tais distorções e abusos” retoma o que fazem os picaretas, e não os Conselhos.",
+   "Alternativa A."
+  ],
+  "trap": "Marcar B, já que “(des)caminho” está na mesma frase. “Onde” pede um lugar: “lugar fictício”.",
+  "retrieval": [
+   "O que o prefixo entre parênteses faz em “(des)caminho”?",
+   "O que “isso” retoma exatamente?"
+  ],
+  "transfer": "Exercício autoral: “Mentiu e fugiu. Tal atitude chocou a todos.” O que “tal atitude” retoma?",
+  "criteria": [
+   "Mentir e fugir.",
+   "Retoma a frase inteira."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "“Tal (des)caminho leva a um lugar fictício [...]” — “caminho do mal”."
+   },
+   {
+    "id": "b",
+    "text": "“[...] onde envelhecer, adoecer e morrer não existem [...]” — tal (des)caminho."
+   },
+   {
+    "id": "c",
+    "text": "“Isso pode fazer com que os profissionais do futuro estejam cada vez menos preparados [...]” — natureza humana."
+   },
+   {
+    "id": "d",
+    "text": "“[...] os nossos Conselhos de Medicina não parecem se importar muito com tais distorções e abusos [...]” — nossos Conselhos de Medicina."
+   }
+  ],
+  "pages": [
+   6
+  ],
+  "statement": "Fazer medicina de maneira séria e honesta está cada vez mais difícil. As tentações estão por todo lado, as redes sociais vivem mostrando picaretas bem-sucedidos e a própria academia médica e os nossos Conselhos de Medicina não parecem se importar muito com tais distorções e abusos, o que pode levar muitos jovens profissionais a enveredar pelo “caminho do mal”. Tal (des)caminho leva a um lugar fictício onde envelhecer, adoecer e morrer não existem, como se não fizessem parte da própria natureza humana. Isso pode fazer com que os profissionais do futuro estejam cada vez menos preparados para amparar e cuidar de quem adoece e sofre de verdade, como a medicina tem feito desde o início dos tempos. Como podemos ver, nem todo selênio do mundo nos livrará da estupidez, da ganância e da finitude.\n\n(ISLABÃO, André. A arte de espantar dinossauros. 2023.)\n\nO termo destacado, que retoma a palavra ou a expressão, é visto em:",
+  "statementComplete": true
+ },
+ {
+  "number": 7,
+  "topicId": "por_texto",
+  "subject": "Português",
+  "chapter": "Função Poética e Linguagem Literária",
+  "title": "Os dois, nós",
+  "concept": "Concordar com a ideia, e não com a palavra, chama-se silepse.",
+  "steps": [
+   "“Os dois” pediria “sentem”. O poeta diz “sentimos”: ele se põe entre os dois.",
+   "A estrofe traz “Os dois apenas, entre céu e terra”: duas pessoas pequenas diante do mundo inteiro.",
+   "O efeito é de solidão a dois num mundo vasto. É B.",
+   "A diz o contrário: o “nós” une. C erra: quem sente são eles, e não a paisagem.",
+   "Alternativa B."
+  ],
+  "trap": "Marcar A porque “os dois” parece distância. O verbo em “nós” junta.",
+  "retrieval": [
+   "Que palavra da estrofe reforça a solidão?",
+   "Como ficaria a concordância comum?"
+  ],
+  "transfer": "Exercício autoral: “Os brasileiros somos teimosos.” Quem fala está incluído?",
+  "criteria": [
+   "Sim.",
+   "É silepse de pessoa."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "ideia de separação entre os dois observadores."
+   },
+   {
+    "id": "b",
+    "text": "imagem solitária de ambos em um mundo vasto."
+   },
+   {
+    "id": "c",
+    "text": "impressão de incluir a paisagem no ato de sentir."
+   },
+   {
+    "id": "d",
+    "text": "perspectiva de influenciar a percepção do outro."
+   }
+  ],
+  "pages": [
+   7
+  ],
+  "statement": "Para responder a esta questão, pense no soneto “Fraga e sombra”, de Carlos Drummond de Andrade. O poema tem direitos autorais e por isso não aparece inteiro aqui. Resumo:\n\nCai a tarde, com luz baixa e severa. Um sino toca, e não se sabe quem o toca. A noite que vem é longa, e as nuvens parecem esquecidas de passar. Na terceira estrofe, o poema diz: “Os dois apenas, entre céu e terra, / sentimos o espetáculo do mundo”. O mar está ausente, e a serra é abstrata. No fim, os dois pisam sobre o instinto de existir e sentem a vontade de anular a criatura.\n\n(ANDRADE, Carlos Drummond de. Antologia poética. São Paulo: Companhia das Letras, 2012, p. 206.)\n\nNa terceira estrofe, há a transgressão sintática na concordância entre o sujeito \"Os dois\" e a forma verbal \"sentimos\". O uso da 1ª pessoa do plural na conjugação verbal insere o eu lírico nesse \"sentir\", mas, no contexto do poema, também reforça a:",
+  "statementComplete": true
+ },
+ {
+  "number": 8,
+  "topicId": "por_red_estrutura_coesao",
+  "subject": "Português",
+  "chapter": "Recursos de Coesão Referencial no Texto Dissertativo",
+  "title": "O sujeito que some",
+  "concept": "Elipse é deixar de repetir uma palavra que se entende.",
+  "steps": [
+   "Precisamos de duas coisas: retomada e sujeito elíptico.",
+   "Em A, “Estes” retoma os povos indígenas.",
+   "Depois, “virariam”, “mudariam”, “contrairiam” e “poderiam” vêm sem sujeito escrito: são eles. É elipse.",
+   "Em C, “essas notícias” retoma, mas não há elipse de sujeito. B e D também não têm as duas.",
+   "Alternativa A."
+  ],
+  "trap": "Parar em C, que tem retomada com “essas”. Falta a outra condição.",
+  "retrieval": [
+   "Qual é o sujeito de “mudariam de sexo”?",
+   "Por que repetir o sujeito quatro vezes ficaria ruim?"
+  ],
+  "transfer": "Exercício autoral: “Lia acordou, comeu e saiu.” Onde há elipse?",
+  "criteria": [
+   "Em “comeu” e “saiu”.",
+   "O sujeito é Lia."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "“Estes, influenciados por notícias falsas, acreditavam que, se fossem imunizados, virariam jacaré, mudariam de sexo, contrairiam o vírus HIV e poderiam até morrer.”"
+   },
+   {
+    "id": "b",
+    "text": "“Outro grupo social também bastante afetado foi o de pastores evangélicos, proporcionalmente os profissionais que mais morreram de covid-19 em 2020”."
+   },
+   {
+    "id": "c",
+    "text": "“Essas notícias tiveram a veracidade do conteúdo analisada pela plataforma latino-americana Latam Chequea-Coronavirus, que reúne 35 agências de checagem de informações.”"
+   },
+   {
+    "id": "d",
+    "text": "“Os conteúdos falsos impactaram negativamente mais alguns grupos sociais do que outros, como foi o caso dos povos indígenas do Norte do Brasil que sofreram atraso na vacinação pela recusa do imunizante.”"
+   }
+  ],
+  "pages": [
+   8
+  ],
+  "statement": "Notícias falsas sobre covid exploraram aspectos culturais para manipular população\n\nOs produtores das fake news sobre covid-19 exploraram estrategicamente aspectos culturais como saberes populares, tradições, crenças religiosas e hábitos alimentares para manipular a população durante a pandemia. O objetivo foi dar sentido de proximidade e verossimilhança às informações falaciosas propagadas pelas redes sociais. A conclusão é do estudo realizado pela relações públicas Ana Paula Dias, a partir da análise de notícias falsas disseminadas no Brasil e no México, entre janeiro de 2020 a novembro de 2021, em plataformas digitais como o YouTube, WhatsApp, Facebook, Twitter e Instagram. Essas notícias tiveram a veracidade do conteúdo analisada pela plataforma latino-americana Latam Chequea-Coronavirus, que reúne 35 agências de checagem de informações.\n\n“Os conteúdos falsos impactaram negativamente mais alguns grupos sociais do que outros, como foi o caso dos povos indígenas do norte do Brasil que sofreram atraso na vacinação pela recusa do imunizante. Estes, influenciados por notícias falsas, acreditavam que, se fossem imunizados, virariam jacaré, mudariam de sexo, contrairiam o vírus HIV e poderiam até morrer. Outro grupo social também bastante afetado foi o de pastores evangélicos, proporcionalmente os profissionais que mais morreram de covid-19 em 2020”, relata, ao Jornal da USP, a autora da pesquisa apresentada ao Programa de Pós-Graduação em Integração da América Latina (Prolam).\n\n(FERREIRA, Ivanir. Jornal da USP, 2023. Fragmento.)\n\nA compreensão do trecho como uma unidade de sentido exige que o leitor reconheça a ligação entre seus elementos. Nesse sentido, a coesão é também construída pela retomada de um termo por outro e pelo uso da elipse do sujeito, como na passagem:",
+  "statementComplete": true
+ },
+ {
+  "number": 9,
+  "topicId": "por_texto",
+  "subject": "Português",
+  "chapter": "Funções da Linguagem",
+  "title": "Eu estou doente",
+  "concept": "A função emotiva põe o foco em quem fala: sentimentos e primeira pessoa.",
+  "steps": [
+   "A letra inteira está em primeira pessoa: “fui internado”, “eu tô doente”.",
+   "Ela conta o que esse “eu” sente e vive.",
+   "Foco em quem fala é função emotiva, ligada à subjetividade. É D.",
+   "Não há canal sendo testado (fática), nem pedido ao ouvinte (conativa), nem fala sobre a própria língua.",
+   "Alternativa D."
+  ],
+  "trap": "Marcar C por achar que toda canção quer convencer. Aqui ninguém pede nada a quem ouve.",
+  "retrieval": [
+   "Que verbos mostram a primeira pessoa?",
+   "Como seria esse relato na função referencial?"
+  ],
+  "transfer": "Exercício autoral: “Alô? Você está me ouvindo?” Que função é essa?",
+  "criteria": [
+   "Fática.",
+   "Testa o canal."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "interatividade, que caracteriza a função fática da linguagem."
+   },
+   {
+    "id": "b",
+    "text": "metalinguagem, que caracteriza a função metalinguística."
+   },
+   {
+    "id": "c",
+    "text": "persuasão, que caracteriza a função conativa da linguagem."
+   },
+   {
+    "id": "d",
+    "text": "subjetividade, que caracteriza a função emotiva da linguagem."
+   }
+  ],
+  "pages": [
+   9
+  ],
+  "statement": "Para responder a esta questão, pense na canção “Que loucura”, de Sérgio Sampaio (1976). A letra tem direitos autorais e por isso não aparece inteira aqui. Resumo:\n\nEm doze versos curtos, uma voz em primeira pessoa conta que foi internada no hospital do Engenho de Dentro, numa cabine com dez pessoas. Ela se diz doente do peito e do coração. Diz que a cama virou leito e que os outros afirmam que ela perdeu a razão. No fim, sai do palco para a plateia e da sala para o porão.\n\nA letra da canção aborda o processo de institucionalização no tratamento de um paciente da saúde mental, especialmente, por meio do recurso da:",
+  "statementComplete": true
+ },
+ {
+  "number": 10,
+  "topicId": "por_norma_culta",
+  "subject": "Português",
+  "chapter": "Variação Linguística",
+  "title": "A língua do médico",
+  "concept": "O modo de falar muda conforme o grupo e a profissão.",
+  "steps": [
+   "No poema, o médico fala com termos técnicos: escavação no pulmão esquerdo, pulmão direito infiltrado.",
+   "Essa língua é de um grupo profissional. É variação social.",
+   "D diz isso.",
+   "Não há palavras antigas (B), nem de uma região (C), nem escolha de termos belos (A).",
+   "Alternativa D."
+  ],
+  "trap": "Marcar B porque “hemoptise” parece palavra antiga. Ela é usada até hoje na medicina: é tossir sangue.",
+  "retrieval": [
+   "O que quer dizer “dispneia”?",
+   "Por que a última fala do médico surpreende?"
+  ],
+  "transfer": "Exercício autoral: um advogado diz “data venia” no tribunal. Que variação é essa?",
+  "criteria": [
+   "Social, da profissão.",
+   "É jargão."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "estilísticos, segundo o uso de termos belos para emocionar."
+   },
+   {
+    "id": "b",
+    "text": "históricos, conforme as alterações lexicais ocorridas ao longo do tempo."
+   },
+   {
+    "id": "c",
+    "text": "regionais, de modo a sugerir a origem geográfica do eu lírico."
+   },
+   {
+    "id": "d",
+    "text": "sociais, pelo uso de linguagem técnica por um dos interlocutores."
+   }
+  ],
+  "pages": [
+   10
+  ],
+  "statement": "Para responder a esta questão, pense no poema “Pneumotórax”, de Manuel Bandeira. O poema tem direitos autorais e por isso não aparece inteiro aqui. Resumo:\n\nO poema começa com uma lista de sintomas: “Febre, hemoptise, dispneia e suores noturnos”. Lamenta a vida que podia ter sido e não foi. Depois vira diálogo. O médico manda o doente repetir “trinta e três” e respirar. Ele informa que há uma escavação no pulmão esquerdo e que o direito está infiltrado. O doente pergunta se dá para tentar o pneumotórax. O médico responde que não: só resta tocar um tango argentino.\n\n(BANDEIRA, Manuel. Libertinagem. São Paulo: Global, 2013.)\n\nA variação linguística, utilizada no poema modernista, baseia-se principalmente em fatores:",
+  "statementComplete": true
+ },
+ {
+  "number": 11,
+  "topicId": "por_lit_romantismo_realismo",
+  "subject": "Português",
+  "chapter": "A Estética Romântica: Poesia",
+  "title": "A palavra que veio do tupi",
+  "concept": "O indianismo romântico usa palavras indígenas para dar cor local.",
+  "steps": [
+   "A pergunta quer vocábulo indígena na fala de personagem indígena.",
+   "Em B, a índia fala com Jatir e diz “arasoia”: é um saiote de penas.",
+   "Jatir também é nome indígena. É B.",
+   "A, C e D usam só palavras portuguesas. Em C, aliás, quem fala é o narrador.",
+   "Alternativa B."
+  ],
+  "trap": "Marcar C porque descreve um ritual indígena. O tema é indígena, mas as palavras não são.",
+  "retrieval": [
+   "O que é a coma, em A e C?",
+   "Que outras palavras do tupi usamos todo dia?"
+  ],
+  "transfer": "Exercício autoral: qual destas vem do tupi: janela, pipoca ou livro?",
+  "criteria": [
+   "Pipoca.",
+   "Vem de “pele” e “estourar”."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "“Tu não viste dos bosques a coma / sem aragem – vergar-se e gemer, / nem a lua de fogo entre nuvens, / qual em vestes de sangue nascer?”."
+   },
+   {
+    "id": "b",
+    "text": "\"Meus olhos outros olhos nunca viram, / Não sentiram meus lábios outros lábios, / nem outras mãos, Jatir, que não as tuas / a arasoia na cinta me apertaram.”."
+   },
+   {
+    "id": "c",
+    "text": "“Em tanto as mulheres com leda trigança, / afeitas ao rito da bárbara usança, / o índio já querem cativo acabar: / a coma lhe cortam, os membros lhe cingem.”."
+   },
+   {
+    "id": "d",
+    "text": "“— É alvo meu rosto da alvura dos lírios. / — da cor das areias batidas do mar; / — as aves mais brancas, as conchas mais puras / — não têm mais alvura, não têm mais brilhar.”."
+   }
+  ],
+  "pages": [
+   11
+  ],
+  "statement": "As questões de 11 a 15 referem-se às obras literárias indicadas para este concurso: os poemas indianistas de Gonçalves Dias e o romance Torto arado, de Itamar Vieira Junior.\n\nLeia o trecho de Silveira Bueno, na introdução de seu livro sobre o vocabulário tupi-guarani português.\n\n“A contribuição das línguas indígenas ao português supera, e de muito, as influências do árabe, das línguas germânicas, rivalizando-se com as do latim vulgar e cristão, ao menos nesta parte americana do vasto império do idioma que Portugal nos legou.”\n\n(BUENO, Francisco da Silveira. Vocabulário Tupi-Guarani Português. São Paulo: Nagy, 1983, p. 16.)\n\nAssinale os versos de Gonçalves Dias em que há apropriação de vocábulos indígenas expressos por personagens desse povo originário.",
+  "statementComplete": true
+ },
+ {
+  "number": 12,
+  "topicId": "por_lit_contemporanea",
+  "subject": "Português",
+  "chapter": "Prosa Brasileira Contemporânea",
+  "title": "Rio de sangue",
+  "concept": "Torto arado tem três partes: Fio de corte, Torto arado e Rio de sangue.",
+  "steps": [
+   "A terceira parte se chama “Rio de sangue”.",
+   "Procure a expressão: C termina com “corria um rio de sangue”.",
+   "O trecho é o do assassinato de Severo, líder da luta pela terra.",
+   "A e D falam do arado, que dá nome ao livro e à segunda parte.",
+   "Alternativa C."
+  ],
+  "trap": "Marcar A, que traz o título do romance. A pergunta é sobre o título da terceira parte.",
+  "retrieval": [
+   "Quem narra a terceira parte?",
+   "Por que Severo foi morto?"
+  ],
+  "transfer": "Exercício autoral: a que se refere “Fio de corte”, nome da primeira parte?",
+  "criteria": [
+   "À faca de Donana.",
+   "É com ela que acontece o acidente das irmãs."
+  ],
+  "difficulty": "hard",
+  "options": [
+   {
+    "id": "a",
+    "text": "\"Era um arado torto, deformado, que penetrava a terra de tal forma a deixá-la infértil, destruída, dilacerada.”."
+   },
+   {
+    "id": "b",
+    "text": "“Meu pai não sabia nem mesmo assinar o nome, e fez o que estava ao seu alcance para trazer uma escola para a fazenda, para que aprendêssemos letra e matemática.\"."
+   },
+   {
+    "id": "c",
+    "text": "“Severo estava caído. A terra seca aos seus pés havia se tornado uma fenda aberta e nela corria um rio de sangue.”."
+   },
+   {
+    "id": "d",
+    "text": "“Vou trabalhar no arado.” “Vou arar a terra.” “Seria bom ter um arado novo, esse arado está troncho e velho.”."
+   }
+  ],
+  "pages": [
+   11
+  ],
+  "statement": "As questões de 11 a 15 referem-se às obras literárias indicadas para este concurso: os poemas indianistas de Gonçalves Dias e o romance Torto arado, de Itamar Vieira Junior.\n\nAssinale a passagem do romance de Itamar Vieira Junior em que aparece a expressão que dá título à sua terceira parte.",
+  "statementComplete": true
+ },
+ {
+  "number": 13,
+  "topicId": "por_lit_contemporanea",
+  "subject": "Português",
+  "chapter": "Prosa Brasileira Contemporânea",
+  "title": "A faca na mala",
+  "concept": "A curiosidade das irmãs abre o romance.",
+  "steps": [
+   "Bibiana e Belonísia querem ver o que a avó Donana guarda na mala.",
+   "Elas acham uma faca e a põem na boca. Uma delas perde a língua.",
+   "A mostra o momento em que as duas resolvem abrir a mala.",
+   "Os outros trechos falam de fome, de plantio e da vida das mulheres.",
+   "Alternativa A."
+  ],
+  "trap": "Marcar B por ser um acontecimento trágico. Ele não tem ligação com as irmãs.",
+  "retrieval": [
+   "Qual das irmãs fica sem falar?",
+   "Como o mutismo muda a relação entre elas?"
+  ],
+  "transfer": "Exercício autoral: no romance, uma irmã passa a falar pela outra. O que isso simboliza?",
+  "criteria": [
+   "União e falta de voz.",
+   "Quem foi calado depende de outro para ser ouvido."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "“Ao percebermos nossa avó se afastar da casa pela lateral do terreiro, nos olhamos em sinal de que era hora de descobrir o que Donana escondia na mala de couro, em meio às roupas surradas com cheiro de gordura rançosa.”."
+   },
+   {
+    "id": "b",
+    "text": "“Houve até o caso de uma família em Pau-de-Colher, contou tia Hermelina, que morreu depois de comer uma sariema no desespero da fome; a ave tinha comido uma cascavel e sua carne estava impregnada do veneno peçonhento.”."
+   },
+   {
+    "id": "c",
+    "text": "\"Meu pai não tinha letra, nem matemática, mas conhecia as fases da lua. Sabia que na lua cheia se planta quase tudo; que mandioca, banana e frutas gostam de plantio na lua nova; que na lua minguante não se planta nada, só se faz capina e coivara.\"."
+   },
+   {
+    "id": "d",
+    "text": "“Todas nós, mulheres do campo, éramos um tanto maltratadas pelo sol e pela seca. Pelo trabalho árduo, pelas necessidades que passávamos, pelas crianças que paríamos muito cedo, uma atrás das outras, que murchavam nossos peitos e alargavam nossas ancas.”."
+   }
+  ],
+  "pages": [
+   11,
+   12
+  ],
+  "statement": "As questões de 11 a 15 referem-se às obras literárias indicadas para este concurso: os poemas indianistas de Gonçalves Dias e o romance Torto arado, de Itamar Vieira Junior.\n\nUm acontecimento trágico terá como consequência o mutismo de uma das irmãs protagonistas do romance Torto arado.\n\nAssinale a alternativa que se relaciona CORRETAMENTE com esse incidente.",
+  "statementComplete": true
+ },
+ {
+  "number": 14,
+  "topicId": "por_lit_romantismo_realismo",
+  "subject": "Português",
+  "chapter": "A Estética Romântica: Poesia",
+  "title": "Contar cinco sílabas",
+  "concept": "Redondilha menor é o verso de cinco sílabas poéticas.",
+  "steps": [
+   "Conte até a última sílaba forte: Meu / can / to / de / mor (te). São cinco.",
+   "“Guer / rei / ros, / ou / vi”: cinco também. É A.",
+   "D tem sete sílabas: redondilha maior.",
+   "B tem dez, e C mistura dez com quatro.",
+   "Alternativa A."
+  ],
+  "trap": "Contar a sílaba depois da última forte. Em “morte”, o “te” não conta.",
+  "retrieval": [
+   "Quantas sílabas tem “Por amor de um triste velho”?",
+   "Que efeito tem o verso curto no canto de morte?"
+  ],
+  "transfer": "Exercício autoral: conte as sílabas poéticas de “Sou bravo, sou forte”.",
+  "criteria": [
+   "Sou / bra / vo, / sou / for (te).",
+   "Cinco."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "“Meu canto de morte, / Guerreiros, ouvi: / Sou filho das selvas, / Nas selvas cresci; / Guerreiros, descendo / Da tribo Tupi.”."
+   },
+   {
+    "id": "b",
+    "text": "“Eis-me aqui, diz ao índio prisioneiro; / Pois que fraco, e sem tribo, e sem família, / As nossas matas devassaste ousado, / Morrerás morte vil da mão de um forte.”."
+   },
+   {
+    "id": "c",
+    "text": "“Que foi? Tupã mandou que ele caísse, / Como viveu; / E o caçador que o avistou prostrado / Esmoreceu!”."
+   },
+   {
+    "id": "d",
+    "text": "“Por amor de um triste velho, / Que ao termo fatal já chega, / Vós, guerreiros, concedestes / A vida a um prisioneiro.”."
+   }
+  ],
+  "pages": [
+   11,
+   12
+  ],
+  "statement": "As questões de 11 a 15 referem-se às obras literárias indicadas para este concurso: os poemas indianistas de Gonçalves Dias e o romance Torto arado, de Itamar Vieira Junior.\n\nSegundo o crítico literário José Carlos Garbuglio, o poema dramático “I-Juca Pirama” exibe “feliz aproveitamento de recursos rítmicos” e “essa mobilidade rítmica dos versos acentuam as fases do drama vivido”.\n\n(GARBUGLIO, José Carlos. Melhores poemas de Gonçalves Dias. São Paulo: Global, 1997, p. 9.)\n\nAssinale a passagem do poema em que a fala dramática é expressa em versos em redondilha menor.",
+  "statementComplete": true
+ },
+ {
+  "number": 15,
+  "topicId": "por_lit_contemporanea",
+  "subject": "Português",
+  "chapter": "Prosa Brasileira Contemporânea",
+  "title": "Dar voz a quem foi calado",
+  "concept": "A questão pede o que os dois livros têm em comum.",
+  "steps": [
+   "Gonçalves Dias dá a palavra a indígenas.",
+   "Torto arado dá a palavra a descendentes de escravizados no sertão da Bahia.",
+   "Nos dois, falam grupos que a história oficial calou. É D.",
+   "B vale só para o Romantismo. A e C não servem para os dois.",
+   "Alternativa D."
+  ],
+  "trap": "Marcar B, que é verdade para Gonçalves Dias. O comando pede semelhança.",
+  "retrieval": [
+   "Que diferença há entre o índio romântico e as irmãs de Torto arado?",
+   "Quem narra cada obra?"
+  ],
+  "transfer": "Exercício autoral: que grupo ganha voz em Quarto de Despejo?",
+  "criteria": [
+   "Mulheres negras da favela.",
+   "Carolina escreve o próprio diário."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "A exploração do garimpo como forma de destruição da natureza."
+   },
+   {
+    "id": "b",
+    "text": "A inserção dos textos em um momento de afirmação de nacionalidade."
+   },
+   {
+    "id": "c",
+    "text": "A manifestação de uma lírica amorosa ligada ao bucolismo."
+   },
+   {
+    "id": "d",
+    "text": "A presença de vozes e memórias historicamente silenciadas."
+   }
+  ],
+  "pages": [
+   11,
+   12
+  ],
+  "statement": "As questões de 11 a 15 referem-se às obras literárias indicadas para este concurso: os poemas indianistas de Gonçalves Dias e o romance Torto arado, de Itamar Vieira Junior.\n\nOs poemas indianistas de Gonçalves Dias e o romance Torto arado, de Itamar Vieira Junior, ainda que pertençam a gêneros e épocas distintas, têm em comum algumas características. Assinale o aspecto de evidente similaridade entre essas obras.",
+  "statementComplete": true
+ },
+ {
+  "number": 16,
+  "topicId": "ing_01",
+  "subject": "Inglês",
+  "chapter": "Text Comprehension: Taxonomy and Terminology",
+  "title": "A taste for what?",
+  "concept": "O pronome retoma o nome que faz sentido na frase.",
+  "steps": [
+   "“Because peppers [...] have natural antimicrobial properties [...], humans developed a taste for them”.",
+   "Gosto por quê? Pela pimenta.",
+   "“Them” retoma “peppers”. É C.",
+   "Ninguém tem gosto por propriedades; e “perishable foods” é o que a pimenta conserva.",
+   "Alternativa C."
+  ],
+  "trap": "Escolher “perishable foods” por estar mais perto. A frase começa em “because peppers”.",
+  "retrieval": [
+   "O que quer dizer “perishable”?",
+   "O que é “propensity”?"
+  ],
+  "transfer": "Exercício autoral: “Cats hunt mice because they are hungry.” Who is hungry?",
+  "criteria": [
+   "The cats.",
+   "São o sujeito, e a fome explica a caça."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "antimicrobial properties."
+   },
+   {
+    "id": "b",
+    "text": "perishable foods."
+   },
+   {
+    "id": "c",
+    "text": "peppers."
+   },
+   {
+    "id": "d",
+    "text": "humans."
+   }
+  ],
+  "pages": [
+   13
+  ],
+  "statement": "Read the following text in order to answer the questions 16 and 17.\n\nSome evolutionary biologists have proposed that the human propensity for spiciness is borne of necessity. They posit that because peppers (and other spicy foods, including wasabi) have natural antimicrobial properties that can help preserve perishable foods, humans developed a taste for them, particularly in tropical climates where food spoils easily.\n\nThe word ‘them’ in the following excerpt refers to:\n\n“humans developed a taste for THEM, particularly in tropical climates where food spoils easily.”",
+  "statementComplete": true
+ },
+ {
+  "number": 17,
+  "topicId": "ing_01",
+  "subject": "Inglês",
+  "chapter": "Text Comprehension: Taxonomy and Terminology",
+  "title": "Why do we like spicy food?",
+  "concept": "A causa vem depois de “because”.",
+  "steps": [
+   "O texto diz que as pimentas têm propriedades contra micróbios.",
+   "Elas “help preserve perishable foods”: ajudam a conservar alimentos.",
+   "Por isso o gosto nasceu da necessidade. É B.",
+   "Forma, emoção e ardor não aparecem no texto.",
+   "Alternativa B."
+  ],
+  "trap": "Marcar D porque pimenta arde. É verdade, mas o texto não dá isso como causa.",
+  "retrieval": [
+   "What does “borne of necessity” mean?",
+   "Por que isso vale mais em clima quente?"
+  ],
+  "transfer": "Exercício autoral: “Salt was precious because it kept meat from spoiling.” Por que o sal valia tanto?",
+  "criteria": [
+   "Conservava a carne.",
+   "“Spoil” é estragar."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "its distinct shapes, sizes and colors."
+   },
+   {
+    "id": "b",
+    "text": "its natural ability to preserve food."
+   },
+   {
+    "id": "c",
+    "text": "its tendency to provoke thrills."
+   },
+   {
+    "id": "d",
+    "text": "its varying degrees of burning."
+   }
+  ],
+  "pages": [
+   13
+  ],
+  "statement": "Read the following text in order to answer the questions 16 and 17.\n\nSome evolutionary biologists have proposed that the human propensity for spiciness is borne of necessity. They posit that because peppers (and other spicy foods, including wasabi) have natural antimicrobial properties that can help preserve perishable foods, humans developed a taste for them, particularly in tropical climates where food spoils easily.\n\nBiologists argued that humans’ taste for spicy food is probably the result of",
+  "statementComplete": true
+ },
+ {
+  "number": 18,
+  "topicId": "ing_01",
+  "subject": "Inglês",
+  "chapter": "Text Comprehension: Bacteria",
+  "title": "Sequencing bacteria",
+  "concept": "Separe o objetivo da pesquisa dos efeitos que ela trouxe.",
+  "steps": [
+   "O objetivo está em “to sequence the genome of Rhizobium etli” e “to sequence [...] Xylella fastidiosa”.",
+   "As duas são bactérias ligadas a plantas. É B.",
+   "Mais mestres e doutores (A) e mais ferramentas (C) foram efeitos, e não o objetivo.",
+   "D não aparece no texto.",
+   "Alternativa B."
+  ],
+  "trap": "Marcar A ou C, que estão no texto. Eles são o legado, e a pergunta usa “in order to”.",
+  "retrieval": [
+   "O que Rhizobium faz pelo feijão?",
+   "What does “cutting-edge” mean?"
+  ],
+  "transfer": "Exercício autoral: “She ran to catch the bus and got fit.” Qual era o objetivo?",
+  "criteria": [
+   "Pegar o ônibus.",
+   "Ficar em forma foi efeito."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "increase the number of master and PhD students."
+   },
+   {
+    "id": "b",
+    "text": "discover the genome of certain plant bacterium."
+   },
+   {
+    "id": "c",
+    "text": "develop tools for molecular biology scientists."
+   },
+   {
+    "id": "d",
+    "text": "create specialized cells for citrus trees growth."
+   }
+  ],
+  "pages": [
+   14,
+   15
+  ],
+  "statement": "How Latin America’s genomics revolution began — and why the field is under threat (excerpts)\n\nThe year was 2005. Scientists in Cuernavaca, nestled in the highlands 50 kilometres southwest of Mexico City, led a government-funded project to sequence the genome of Rhizobium etli, a bacterium that lives on the roots of some bean plants, helping them to fix nitrogen. Mirroring a Brazilian effort at the University of São Paulo to sequence the bacterial plant pathogen Xylella fastidiosa five years earlier, the project was an ambitious attempt to build up the country’s biotechnology infrastructure. [...]\n\nBy funding Mexican and Brazilian scientists to sequence agriculturally important bacteria, which were significant to their own economies, the projects have helped to spark the region’s biotech revolution.\n\nThe X. fastidiosa work “created a network and a buzz within the São Paulo community. That was really important”, says Lygia da Veiga Pereira, director of the National Laboratory for Embryonic Stem Cell Research at the University of São Paulo. “The greatest impact was in making these tools more available — not just sequencing but also molecular biology.”\n\nBoth Mexico and Brazil’s initial, time-limited sequencing projects also helped to train a new generation of genomics researchers. [...] And, in Brazil, the number of students earning master’s- and doctoral-level degrees in science doubled between 2000 and 2008.\n\n(Nature, 2023. Excerpts.)\n\nThe text reports on research that was conducted in order to:",
+  "statementComplete": true
+ },
+ {
+  "number": 19,
+  "topicId": "ing_01",
+  "subject": "Inglês",
+  "chapter": "Text Comprehension: Taxonomy and Terminology",
+  "title": "While: contrast",
+  "concept": "“While” pode ser “enquanto” ou “embora”.",
+  "steps": [
+   "A frase: as relações sociais são muito valorizadas, mas a natureza ficou em primeiro lugar.",
+   "As duas partes se opõem.",
+   "Aqui “while” equivale a “although”. É contraste: A.",
+   "Não há causa, resultado nem condição.",
+   "Alternativa A."
+  ],
+  "trap": "Ler “while” só como tempo. No começo da frase, ele muitas vezes opõe ideias.",
+  "retrieval": [
+   "Troque “while” por outra palavra de contraste.",
+   "O que é o “Greenland Paradox”?"
+  ],
+  "transfer": "Exercício autoral: “While I like tea, I prefer coffee.” Que ideia há em “while”?",
+  "criteria": [
+   "Contraste.",
+   "Embora eu goste de chá..."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "contrast."
+   },
+   {
+    "id": "b",
+    "text": "result."
+   },
+   {
+    "id": "c",
+    "text": "cause."
+   },
+   {
+    "id": "d",
+    "text": "condition."
+   }
+  ],
+  "pages": [
+   15
+  ],
+  "statement": "Greenland's natural 'medicine for the soul'\n\nDr Naja Carina Steenholdt, a researcher at Syddansk University in Copenhagen, investigated the relationship between Greenlanders and wellbeing for her PhD, focusing particularly on what she calls the \"Greenland Paradox\". Greenland has regularly recorded the highest suicide rate per capita of any country in the world, and suffers from well-documented social issues, many relating to its post-colonial legacy. Yet in this remote island, with a population of just 56,000, the majority of those surveyed by Steenholdt reported high or very high levels of satisfaction with their lives.\n\nShe wanted to find out how, given these circumstances, people could feel so happy. While social connections in the country's tiny towns and fjord-side villages are highly valued, Steenholdt's research found that of all the critical factors for quality of life in Greenland, nature came out on top.\n\nSteenholdt added: \"It really struck me how many people rated nature higher than family. It is not just seen as a source of food; it is so fundamental that it overrules family and work. It is the precondition for a good life.\"\n\n(BBC Travel, 2023. Excerpt.)\n\nThe word “while” in the second paragraph of the text expresses an idea of:",
+  "statementComplete": true
+ },
+ {
+  "number": 20,
+  "topicId": "ing_01",
+  "subject": "Inglês",
+  "chapter": "Text Comprehension: Taxonomy and Terminology",
+  "title": "Which ones are not safe?",
+  "concept": "Volte à frase anterior para achar o nome que o pronome retoma.",
+  "steps": [
+   "A frase começa: “But approved sunscreen ingredients also made headlines”.",
+   "Depois: “many of them cannot be considered safe”. Muitos desses ingredientes.",
+   "“Approved” é o mesmo que “authorized”. É B.",
+   "Produtos pós-sol e aerossóis estão no parágrafo anterior.",
+   "Alternativa B."
+  ],
+  "trap": "Marcar D, porque os aerossóis foram recolhidos. Isso foi pelo benzeno, em outro parágrafo.",
+  "retrieval": [
+   "What does “recall” mean here?",
+   "O que é um “carcinogen”?"
+  ],
+  "transfer": "Exercício autoral: “Some apps are free. Many of them show ads.” Many of what?",
+  "criteria": [
+   "Free apps.",
+   "“Them” retoma “some apps”."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "defenses against the sun’s rays."
+   },
+   {
+    "id": "b",
+    "text": "authorized sunscreen ingredients."
+   },
+   {
+    "id": "c",
+    "text": "after-sun care products."
+   },
+   {
+    "id": "d",
+    "text": "aerosol sunscreens."
+   }
+  ],
+  "pages": [
+   16
+  ],
+  "statement": "Sunscreen is one of our best defenses against the sun’s harmful ultraviolet rays, but over the past few years it has been in the news for potential health concerns.\n\nIn May 2021, Valisure – an independent company focused on pharmaceutical transparency – detected benzene contamination in 78 sunscreen and after-sun care products from a number of brands. Benzene is a known carcinogen, meaning it can cause cancer, and is linked to a number of other short- and long-term health problems. Many product recalls followed, particularly of aerosol sunscreens.\n\nBut approved sunscreen ingredients also made headlines that year, following a statement from the Food and Drug Administration that said many of them cannot be considered safe, based on either poor safety data or a lack of data altogether.\n\n(Scientific American, 2023. Excerpt.)\n\nIn \"many of them cannot be considered safe\" in the last paragraph, the pronoun “them” refers to:",
+  "statementComplete": true
+ },
+ {
+  "number": 21,
+  "topicId": "bio_codigo_genetico_sintese",
+  "subject": "Biologia",
+  "chapter": "Ácidos Nucleicos",
+  "title": "Antes de copiar, ligar",
+  "concept": "Um gene precisa ser ativado antes de ser transcrito.",
+  "steps": [
+   "A célula percebe o estresse e manda um sinal ao núcleo.",
+   "Lá, proteínas ligam o gene que interessa: é a regulação gênica.",
+   "Só então vem a transcrição, e depois a tradução.",
+   "O primeiro passo, entre as opções, é D.",
+   "Alternativa D."
+  ],
+  "trap": "Marcar A, que é a primeira etapa da síntese. A pergunta começa antes: o que acontece quando o estresse chega.",
+  "retrieval": [
+   "O que é um fator de transcrição?",
+   "Que tipo de proteína protege do calor?"
+  ],
+  "transfer": "Exercício autoral: todas as células têm o gene da insulina. Por que só as do pâncreas a produzem?",
+  "criteria": [
+   "Só nelas o gene está ligado.",
+   "Isso é regulação gênica."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "Transcrição, na qual o DNA é transcrito em RNA mensageiro (mRNA)."
+   },
+   {
+    "id": "b",
+    "text": "Tradução, na qual o mRNA é traduzido diretamente em proteínas."
+   },
+   {
+    "id": "c",
+    "text": "Síntese proteica, na qual a proteína-alvo é produzida imediatamente."
+   },
+   {
+    "id": "d",
+    "text": "Regulação genética, na qual o gene responsável pela proteína de proteção é ativado."
+   }
+  ],
+  "pages": [
+   16
+  ],
+  "statement": "As adaptações celulares são mecanismos utilizados pelas células para se adaptarem diante de situações de estresse fisiológico ou estímulos nocivos. Podendo alterar as suas estruturas, agir na produção de proteínas específicas em resposta ao estresse, por exemplo, de modo que a função celular pode ser estimulada, reduzida ou não alterada, segundo as circunstâncias que lhe foram impostas. Qual o primeiro processo desencadeado quando uma célula é exposta a um ambiente estressante e que exige a produção de uma proteína específica de proteção?",
+  "statementComplete": true
+ },
+ {
+  "number": 22,
+  "topicId": "bio_genetica",
+  "subject": "Biologia",
+  "chapter": "Introdução à Genética",
+  "title": "Dois pais sem albinismo",
+  "concept": "Pais sem a característica com filho afetado: a herança é recessiva.",
+  "steps": [
+   "No topo, um casal sem albinismo tem um filho albino. O gene estava escondido: é recessivo.",
+   "Falta saber se é ligado ao X.",
+   "À esquerda, um homem sem albinismo tem uma filha albina. Se o gene fosse no X, ele seria albino também.",
+   "Logo, autossômica recessiva. É B.",
+   "Alternativa B."
+  ],
+  "trap": "Parar em “recessiva” e marcar D. Sempre procure um pai sadio com filha afetada.",
+  "retrieval": [
+   "Qual é o genótipo do casal do topo?",
+   "Por que não pode ser dominante?"
+  ],
+  "transfer": "Exercício autoral: um casal Aa × Aa tem que chance de filho albino?",
+  "criteria": [
+   "1/4.",
+   "Só aa é albino."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "autossômica dominante."
+   },
+   {
+    "id": "b",
+    "text": "autossômica recessiva."
+   },
+   {
+    "id": "c",
+    "text": "dominante ligada ao cromossomo X."
+   },
+   {
+    "id": "d",
+    "text": "recessiva ligada ao cromossomo X."
+   }
+  ],
+  "pages": [
+   17
+  ],
+  "statement": "O albinismo é um distúrbio genético cuja manifestação consiste na ausência total ou parcial da melanina, o pigmento que garante a coloração da pele, dos pelos e dos olhos no indivíduo.\n\nO heredograma abaixo apresenta o histórico genético de determinada família que apresenta indivíduos afetados pelo albinismo. Com base nas informações e no heredograma apresentado, pode-se afirmar que o distúrbio genético mencionado apresenta padrão de herança:",
+  "statementComplete": true
+ },
+ {
+  "number": 24,
+  "topicId": "bio_estrutura_fisio_celular",
+  "subject": "Biologia",
+  "chapter": "Núcleo Celular",
+  "title": "Com núcleo, sem núcleo",
+  "concept": "A célula eucariota tem núcleo com membrana. A procariota, não.",
+  "steps": [
+   "D diz isso: mais complexa e com o material genético envolto por membrana.",
+   "A erra: as células das plantas são eucariotas.",
+   "B erra: bactérias são procariotas, e vírus não têm célula.",
+   "C erra: a procariota não tem membrana em volta do DNA.",
+   "Alternativa D."
+  ],
+  "trap": "Marcar A, que começa certa. O exemplo dos vegetais estraga a frase.",
+  "retrieval": [
+   "Que organelas só a eucariota tem?",
+   "Por que se diz que vírus é acelular?"
+  ],
+  "transfer": "Exercício autoral: um fungo tem célula procariota ou eucariota?",
+  "criteria": [
+   "Eucariota.",
+   "Fungos têm núcleo."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "procariontes são aquelas simples em que o material genético está espalhado no citoplasma, como as dos vegetais."
+   },
+   {
+    "id": "b",
+    "text": "eucariontes são aquelas mais complexas, presentes em bactérias e vírus, ou seja, aqueles de fácil replicação."
+   },
+   {
+    "id": "c",
+    "text": "procariontes são aquelas com nível de complexidade baixo, pois apresentam o seu material genético envolvido por membrana."
+   },
+   {
+    "id": "d",
+    "text": "eucariontes são aquelas que possuem maior nível de complexidade e material genético envolto por membrana."
+   }
+  ],
+  "pages": [
+   18
+  ],
+  "statement": "A classificação biológica organiza os seres vivos com base em semelhanças biológicas e outros fatores essenciais, a fim de melhor compreender a vasta biodiversidade existente nos ecossistemas. Sobre as células presentes nos seres vivos, é possível inferir que as",
+  "statementComplete": true
+ },
+ {
+  "number": 25,
+  "topicId": "bio_zoologia",
+  "subject": "Biologia",
+  "chapter": "Classificação Biológica, Nomenclatura Científica e Noções de Sistemática Filogenética",
+  "title": "Contar gêneros e espécies",
+  "concept": "O nome científico tem gênero, depois espécie. Um terceiro nome indica a subespécie.",
+  "steps": [
+   "Gêneros: Crotalus, Bothrops, Micrurus e Lachesis. São quatro.",
+   "Espécies: durissus, atrox, neuwiedi, alternatus, frontalis e muta. São seis.",
+   "As duas Lachesis são da mesma espécie, muta. Só a subespécie muda.",
+   "Quatro gêneros e seis espécies: C.",
+   "Alternativa C."
+  ],
+  "trap": "Contar sete, uma por nome da lista. Lachesis muta muta e Lachesis muta rhombeata são uma espécie só.",
+  "retrieval": [
+   "Qual delas é a cascavel?",
+   "Como se escreve à mão um nome científico?"
+  ],
+  "transfer": "Exercício autoral: quantas espécies há em: Canis lupus lupus, Canis lupus familiaris e Canis latrans?",
+  "criteria": [
+   "Duas: lupus e latrans.",
+   "O cão é subespécie do lobo."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "5 espécies e 4 gêneros diferentes."
+   },
+   {
+    "id": "b",
+    "text": "5 espécies e 3 gêneros diferentes."
+   },
+   {
+    "id": "c",
+    "text": "6 espécies e 4 gêneros diferentes."
+   },
+   {
+    "id": "d",
+    "text": "6 espécies e 3 gêneros diferentes."
+   }
+  ],
+  "pages": [
+   18
+  ],
+  "statement": "A Organização Mundial de Saúde (OMS) classificou os acidentes ofídicos como doenças tropicais negligenciadas que atingem, principalmente, indivíduos de regiões com baixos índices de desenvolvimento humano. No Brasil, foi registrado, pelo Boletim Informativo de Toxicologia de 2022, que existem 64 espécies de serpentes peçonhentas, sendo os principais casos de acidentes crotálicos e botrópicos, mas também ocorrendo casos de acidentes laquéticos e elápicos.\n\nCrotalus durissus, Bothrops atrox, Bothrops neuwiedi, Bothrops alternatus, Micrurus frontalis, Lachesis muta muta e Lachesis muta rhombeata podem ser associadas a nível taxonômico em:",
+  "statementComplete": true
+ },
+ {
+  "number": 26,
+  "topicId": "bio_microbiologia",
+  "subject": "Biologia",
+  "chapter": "Procariotos",
+  "title": "As bactérias que ajudam",
+  "concept": "A microbiota vive no intestino e ajuda o corpo.",
+  "steps": [
+   "Ela ocupa o espaço e disputa alimento com bactérias nocivas: protege contra patógenos.",
+   "Também quebra fibras e produz vitaminas, como a K. Isso ajuda na nutrição. É B.",
+   "Células de defesa são feitas pelo corpo, e não por bactérias.",
+   "C e D erram: o metabolismo delas é ativo, e elas consomem glicose.",
+   "Alternativa B."
+  ],
+  "trap": "Marcar A porque a microbiota estimula a defesa. Estimular não é produzir as células.",
+  "retrieval": [
+   "O que um antibiótico faz com a microbiota?",
+   "Como o transplante de fezes funciona?"
+  ],
+  "transfer": "Exercício autoral: por que pode haver diarreia depois de tomar antibiótico?",
+  "criteria": [
+   "Ele mata bactérias boas.",
+   "As nocivas ganham espaço."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "produzem células imunológicas."
+   },
+   {
+    "id": "b",
+    "text": "auxiliam na proteção contra patógenos e na absorção de nutrientes."
+   },
+   {
+    "id": "c",
+    "text": "apresentam baixa capacidade metabólica com ação patogênica."
+   },
+   {
+    "id": "d",
+    "text": "produzem glicose, fornecendo energia necessária para o metabolismo."
+   }
+  ],
+  "pages": [
+   19
+  ],
+  "statement": "O transplante da microbiota intestinal (TMI), mais conhecido como transplante de microbiota fecal (TMF), vem sendo aplicado como método eficaz em todo o mundo para tratar problemas causados por bactérias multirresistentes a antibióticos e muitas outras condições.\n\nA microbiota intestinal humana é composta por microrganismos, em especial bactérias, que desempenham importantes funções na saúde humana. Sobre as funções desempenhadas pelas bactérias da microbiota, é correto afirmar que estes seres:",
+  "statementComplete": true
+ },
+ {
+  "number": 27,
+  "topicId": "bio_microbiologia",
+  "subject": "Biologia",
+  "chapter": "Procariotos",
+  "title": "O que o antibiótico faz",
+  "concept": "Antibiótico mata a bactéria ou impede que ela se multiplique.",
+  "steps": [
+   "O próprio texto diz: “eliminar ou impedir a multiplicação de bactérias”.",
+   "D repete essa ideia.",
+   "A e C falam em mudar o DNA ou pôr plasmídeo: isso é engenharia genética.",
+   "B fala só em deixar mais lento, o que não basta.",
+   "Alternativa D."
+  ],
+  "trap": "Marcar B, que é parecida. “Tornar lento” não é “impedir”. (Nem todo antibiótico age na divisão: alguns atacam a parede ou o ribossomo.)",
+  "retrieval": [
+   "Por que a penicilina não machuca nossas células?",
+   "Por que antibiótico não cura gripe?"
+  ],
+  "transfer": "Exercício autoral: a penicilina impede a formação da parede celular. O que acontece com a bactéria?",
+  "criteria": [
+   "Ela incha e estoura.",
+   "A água entra por osmose."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "modificar o DNA da bactéria para que ela não seja nociva."
+   },
+   {
+    "id": "b",
+    "text": "alterar o ciclo reprodutivo da bactéria, tornando-o mais lento."
+   },
+   {
+    "id": "c",
+    "text": "inserir um plasmídeo para que a bactéria não consiga infectar."
+   },
+   {
+    "id": "d",
+    "text": "impedir a multiplicação da bactéria, interferindo na divisão celular."
+   }
+  ],
+  "pages": [
+   19
+  ],
+  "statement": "Antibióticos são substâncias capazes de eliminar ou impedir a multiplicação de bactérias; por isso, são usados no tratamento de infecções bacterianas. Sua descoberta revolucionou a história da medicina, pois anteriormente muitas pessoas morriam em decorrência de diversos tipos de infecções.\n\nAntibióticos são fármacos desenvolvidos com o propósito de combater bactérias capazes de invadir um organismo e desencadear diversas doenças. O principal modo de ação desses fármacos é:",
+  "statementComplete": true
+ },
+ {
+  "number": 28,
+  "topicId": "bio_microbiologia",
+  "subject": "Biologia",
+  "chapter": "Vírus",
+  "title": "Como o HIV passa",
+  "concept": "O HIV passa por sangue, sexo sem camisinha e de mãe para filho.",
+  "steps": [
+   "D traz uma das três vias: no parto ou na amamentação.",
+   "Uma só relação já pode transmitir: A erra.",
+   "A carga viral conta, sim: quanto mais vírus, maior o risco. B erra.",
+   "Talher e copo não transmitem. C é mito.",
+   "Alternativa D."
+  ],
+  "trap": "Marcar B achando que transfusão sempre transmite igual. O risco cresce com a carga viral.",
+  "retrieval": [
+   "O que quer dizer “indetectável = intransmissível”?",
+   "Como se evita a passagem da mãe para o bebê?"
+  ],
+  "transfer": "Exercício autoral: um abraço transmite HIV?",
+  "criteria": [
+   "Não.",
+   "O vírus não passa pela pele inteira."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "requer mais de uma relação sexual para que aconteça."
+   },
+   {
+    "id": "b",
+    "text": "independe da carga viral durante as transfusões sanguíneas."
+   },
+   {
+    "id": "c",
+    "text": "pode ocorrer pelo compartilhamento de utensílios domésticos, como talheres e copos."
+   },
+   {
+    "id": "d",
+    "text": "pode ser transmitido de mãe para filho durante o parto ou amamentação."
+   }
+  ],
+  "pages": [
+   20
+  ],
+  "statement": "O uso de camisinha é o método mais conhecido e acessível para a prevenção da infecção pelo HIV e outras infecções sexualmente transmissíveis (IST), como sífilis, gonorreia e até alguns tipos de hepatites.\n\nA AIDS (Síndrome da Imunodeficiência Adquirida) é uma doença séria causada pelo vírus da imunodeficiência humana (HIV). Sendo assim, a transmissão desse vírus:",
+  "statementComplete": true
+ },
+ {
+  "number": 29,
+  "topicId": "bio_fisio_animal",
+  "subject": "Biologia",
+  "chapter": "Coordenação Endócrina II",
+  "title": "Sangue concentrado, mais ADH",
+  "concept": "Cada hormônio é liberado por um estímulo e tenta corrigi-lo.",
+  "steps": [
+   "Osmolaridade alta é sangue concentrado, com pouca água.",
+   "A hipófise solta ADH, e o rim devolve mais água ao sangue. É C.",
+   "A: a insulina sai quando a glicemia sobe. B: o GnRH é liberado em pulsos, e quem dispara a ovulação é o LH.",
+   "D: o paratormônio sai quando falta cálcio (hipocalcemia).",
+   "Alternativa C."
+  ],
+  "trap": "Ler só o efeito, que está certo em A e D. O estímulo é que vem trocado.",
+  "retrieval": [
+   "O que o álcool faz com o ADH?",
+   "Por que a urina fica escura quando bebemos pouca água?"
+  ],
+  "transfer": "Exercício autoral: depois de beber muita água, o ADH sobe ou cai?",
+  "criteria": [
+   "Cai.",
+   "A urina fica clara e farta."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "Insulina: diminuição da glicemia, entrada de glicose na célula."
+   },
+   {
+    "id": "b",
+    "text": "FSH: estímulo hipotalâmico pela liberação contínua de GnRH, ovulação."
+   },
+   {
+    "id": "c",
+    "text": "ADH: aumento da osmolaridade, aumento da reabsorção renal de água."
+   },
+   {
+    "id": "d",
+    "text": "PTH: hipercalcemia, aumento da reabsorção óssea de cálcio."
+   }
+  ],
+  "pages": [
+   20
+  ],
+  "statement": "O padrão de secreção de diversos hormônios respeita o ciclo circadiano e/ou a necessidade de atuação desses hormônios, geralmente desencadeada por estímulos específicos. A regulação, por sua vez, ocorre por algum tipo de resposta que garante a manutenção do equilíbrio interno.\n\nCom relação às informações acima, assinale a alternativa que apresenta, de forma CORRETA, o estímulo para a liberação do hormônio apontado e o seu efeito nos órgãos-alvos, respectivamente.",
+  "statementComplete": true
+ },
+ {
+  "number": 30,
+  "topicId": "bio_zoologia",
+  "subject": "Biologia",
+  "chapter": "Arquitetura Corporal dos Animais e o Filo dos Platelmintos e dos Nematódeos",
+  "title": "Água, caramujo e verme",
+  "concept": "Ligue o ambiente, a doença e o agente.",
+  "steps": [
+   "A: a larva do Schistosoma fica em água onde há caramujos. Tudo certo.",
+   "B: Leptospira é bactéria, e não vírus.",
+   "C: a ancilostomíase (amarelão) entra pela pele em solo contaminado, e não por inundação.",
+   "D: a ascaridíase vem de água e alimentos com ovos, e não do ar.",
+   "Alternativa A."
+  ],
+  "trap": "Marcar B porque enchente e leptospirose combinam. O erro está na palavra “vírus”.",
+  "retrieval": [
+   "Qual é o papel do caramujo?",
+   "Como se previne o amarelão?"
+  ],
+  "transfer": "Exercício autoral: por que andar calçado evita o amarelão?",
+  "criteria": [
+   "A larva entra pela pele do pé.",
+   "O sapato é barreira."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "águas contaminadas, esquistossomose, vermes do gênero Schistosoma."
+   },
+   {
+    "id": "b",
+    "text": "enchentes, leptospirose, vírus do gênero Leptospira."
+   },
+   {
+    "id": "c",
+    "text": "inundações, ancilostomíase, vermes do gênero Ancylostoma."
+   },
+   {
+    "id": "d",
+    "text": "poluição do ar, ascaridíase, verme Ascaris lumbricoides."
+   }
+  ],
+  "pages": [
+   20
+  ],
+  "statement": "O processo saúde-doença é uma expressão que diz respeito ao conjunto de todas as variáveis que envolvem a saúde e a doença de um indivíduo ou população. Logo, acredita-se que a determinação do estado de saúde envolve diversos fatores intrinsecamente ligados e, dentre eles, está a condição do meio ambiente. Nesse contexto, as circunstâncias ambientais estão diretamente associadas com a ocorrência e transmissão de doenças.\n\nÉ exemplo CORRETO de associação entre um fator ambiental, doença e seu agente causador:",
+  "statementComplete": true
+ },
+ {
+  "number": 31,
+  "topicId": "bio_fisio_animal",
+  "subject": "Biologia",
+  "chapter": "Embriologia Animal",
+  "title": "O saco vitelino humano",
+  "concept": "Nos humanos, o saco vitelino quase não tem reserva de alimento.",
+  "steps": [
+   "Em aves e répteis, ele guarda vitelo. No embrião humano, a placenta assume a nutrição.",
+   "Aqui, na parede dele surgem os primeiros vasos e as primeiras células do sangue. É B.",
+   "A vale para aves e répteis.",
+   "Ele só ajuda a compor o cordão, e quem protege de choques é o âmnio.",
+   "Alternativa B."
+  ],
+  "trap": "Marcar A pela lembrança do ovo de galinha. O enunciado diz “embriológico humano”.",
+  "retrieval": [
+   "O que o âmnio faz?",
+   "Onde o sangue passa a ser feito depois?"
+  ],
+  "transfer": "Exercício autoral: por que o ovo da galinha tem tanta gema?",
+  "criteria": [
+   "O embrião cresce fora da mãe.",
+   "A gema é a reserva de alimento."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "armazenar substâncias nutritivas."
+   },
+   {
+    "id": "b",
+    "text": "formar vasos sanguíneos iniciais."
+   },
+   {
+    "id": "c",
+    "text": "formar o cordão umbilical, fornecendo nutrientes."
+   },
+   {
+    "id": "d",
+    "text": "formar a placenta, protegendo contra choques mecânicos."
+   }
+  ],
+  "pages": [
+   21
+  ],
+  "statement": "Nas primeiras semanas de embriogênese, é formado um importante anexo embrionário que desempenha papel essencial no desenvolvimento embriológico humano. O saco vitelino ou vitelínico é funcional por pouco tempo até começar a participar da formação de outras estruturas. O saco vitelínico, durante o desenvolvimento embrionário, é responsável por",
+  "statementComplete": true
+ },
+ {
+  "number": 32,
+  "topicId": "bio_genetica",
+  "subject": "Biologia",
+  "chapter": "Introdução à Genética",
+  "title": "O mesmo gene, sinais diferentes",
+  "concept": "Expressividade é o quanto e como um gene aparece em cada pessoa.",
+  "steps": [
+   "Todos têm o alelo dominante, mas cada um mostra sinais diferentes.",
+   "Isso é expressividade variável. É C.",
+   "Pleiotropia (D) é um gene com vários efeitos na mesma pessoa. Ela também existe no Marfan, mas não explica a diferença entre pessoas.",
+   "A e B falam em outro gene e em alelo recessivo que interfere.",
+   "Alternativa C."
+  ],
+  "trap": "Marcar D, já que o Marfan atinge olhos, ossos e coração. A pergunta compara portadores diferentes.",
+  "retrieval": [
+   "Que proteína falta no Marfan?",
+   "O que é penetrância?"
+  ],
+  "transfer": "Exercício autoral: dois irmãos têm o mesmo alelo; um tem seis dedos numa mão e o outro, nas duas. Como se chama isso?",
+  "criteria": [
+   "Expressividade variável.",
+   "O alelo é igual, o grau é outro."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "Por meio da epistasia, quando o alelo de outro gene modula a expressão do alelo dominante."
+   },
+   {
+    "id": "b",
+    "text": "Por meio da dominância incompleta, em que o alelo recessivo diminui a expressão do alelo dominante."
+   },
+   {
+    "id": "c",
+    "text": "Por meio da expressividade variável, quando o alelo se expressa de maneira diferente entre seus portadores."
+   },
+   {
+    "id": "d",
+    "text": "Por meio da pleiotropia, em que um alelo tem expressão diferente em órgãos diferentes em um mesmo indivíduo."
+   }
+  ],
+  "pages": [
+   21
+  ],
+  "statement": "A Síndrome de Marfan é uma doença hereditária do tecido conjuntivo, com padrão de transmissão autossômica dominante. Os diferentes sintomas e sua frequência podem ser vistos no gráfico acima. Apesar da herança dominante, nem todos os portadores apresentam todas as características da síndrome, tornando importante a análise do histórico familiar e do heredograma. (O gráfico está na figura.)\n\nComo pode-se explicar o fenômeno de um gene dominante não expressar todas as características em todos os portadores da síndrome de Marfan?",
+  "statementComplete": true
+ },
+ {
+  "number": 33,
+  "topicId": "bio_fisio_animal",
+  "subject": "Biologia",
+  "chapter": "Embriologia Animal",
+  "title": "O folheto de fora",
+  "concept": "Da ectoderme vêm a pele, os pelos e o sistema nervoso.",
+  "steps": [
+   "O folheto mais externo é a ectoderme.",
+   "Ela forma a epiderme e os pelos: C.",
+   "Músculos, rins e baço (A) vêm da mesoderme.",
+   "Fígado, pulmões, bexiga, tireoide e pâncreas (B e D) vêm da endoderme.",
+   "Alternativa C."
+  ],
+  "trap": "Esquecer que o sistema nervoso também vem da ectoderme. Ele começa do lado de fora e depois se dobra para dentro.",
+  "retrieval": [
+   "De onde vem o coração?",
+   "O que é o tubo neural?"
+  ],
+  "transfer": "Exercício autoral: o esmalte do dente vem de que folheto?",
+  "criteria": [
+   "Da ectoderme.",
+   "Ele vem do revestimento da boca."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "Músculos, rins e baço."
+   },
+   {
+    "id": "b",
+    "text": "Bexiga urinária, fígado e pulmões."
+   },
+   {
+    "id": "c",
+    "text": "Epitélio de revestimento, epiderme da pele e pelos."
+   },
+   {
+    "id": "d",
+    "text": "Glândulas tireoide e paratireoide, sistema respiratório e pâncreas."
+   }
+  ],
+  "pages": [
+   22
+  ],
+  "statement": "A gastrulação é o processo do desenvolvimento embrionário que forma os três folhetos germinativos: a ectoderme, a mesoderme e a endoderme. A partir desses folhetos embrionários, surgem as estruturas que formam o indivíduo. Identifique quais estruturas derivam do folheto germinativo mais externo.",
+  "statementComplete": true
+ },
+ {
+  "number": 34,
+  "topicId": "bio_genetica",
+  "subject": "Biologia",
+  "chapter": "Mutações Gênicas",
+  "title": "A parada que sumiu",
+  "concept": "Um códon de parada encerra a proteína.",
+  "steps": [
+   "UAG manda parar. Com a mutação, ele vira um códon de leucina.",
+   "O ribossomo põe leucina ali e segue lendo.",
+   "Sai uma proteína diferente da normal, com leucina e mais longa. Entre as opções, B é a que serve.",
+   "A é o contrário: seria se surgisse uma parada. C erra, e D garante que a proteína funciona, o que não se pode dizer.",
+   "Alternativa B."
+  ],
+  "trap": "Marcar D por “mais longa”, que está certo. O erro está em “funcionais”: o pedaço extra costuma atrapalhar.",
+  "retrieval": [
+   "Quais são os três códons de parada?",
+   "O que é uma mutação sem sentido?"
+  ],
+  "transfer": "Exercício autoral: UAC (tirosina) vira UAA. O que acontece?",
+  "criteria": [
+   "Surge uma parada.",
+   "A proteína sai mais curta."
+  ],
+  "difficulty": "hard",
+  "options": [
+   {
+    "id": "a",
+    "text": "A mutação causará a interrupção prematura da síntese de proteínas, resultando em proteínas defeituosas ou não funcionais."
+   },
+   {
+    "id": "b",
+    "text": "A mutação fará com que a bactéria produza proteínas com leucina em vez de proteínas normais."
+   },
+   {
+    "id": "c",
+    "text": "A mutação não afetará a síntese de proteínas, devido à alta redundância do código genético."
+   },
+   {
+    "id": "d",
+    "text": "A mutação resultará na produção de proteínas mais longas e funcionais, já que a leucina é um aminoácido essencial."
+   }
+  ],
+  "pages": [
+   22
+  ],
+  "statement": "Em um experimento de laboratório, cientistas estudaram uma espécie de bactéria adaptada a ambientes extremamente ácidos. Eles identificaram uma mutação em uma das cópias de um gene crucial para a sobrevivência desta bactéria. A mutação substituiu uma base nitrogenada específica na sequência de DNA desse gene, transformando o códon UAG, que normalmente sinaliza o término da síntese de proteínas, em um códon que codifica o aminoácido leucina. Qual é o efeito mais provável dessa mutação na síntese de proteínas da bactéria?",
+  "statementComplete": true
+ },
+ {
+  "number": 35,
+  "topicId": "bio_ecologia",
+  "subject": "Biologia",
+  "chapter": "Introdução à Ecologia",
+  "title": "Capivaras e jacarés",
+  "concept": "População é de uma espécie só. Comunidade junta várias.",
+  "steps": [
+   "O conjunto tem capivaras e jacarés.",
+   "São espécies diferentes no mesmo lugar: comunidade. É A.",
+   "População seria só as capivaras.",
+   "Biosfera é a Terra toda; organismo é um ser só.",
+   "Alternativa A."
+  ],
+  "trap": "Ler depressa e pensar só nas capivaras. A frase diz “e seus predadores”.",
+  "retrieval": [
+   "O que falta para ser um ecossistema?",
+   "Quem transmite a febre maculosa?"
+  ],
+  "transfer": "Exercício autoral: todos os ipês-amarelos de um parque formam o quê?",
+  "criteria": [
+   "Uma população.",
+   "É uma espécie só."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "comunidade."
+   },
+   {
+    "id": "b",
+    "text": "biosfera."
+   },
+   {
+    "id": "c",
+    "text": "organismo."
+   },
+   {
+    "id": "d",
+    "text": "população."
+   }
+  ],
+  "pages": [
+   22
+  ],
+  "statement": "Após registro de caso de febre maculosa no Parque Ecológico da Pampulha, a Prefeitura de Belo Horizonte passou a castrar as capivaras que ali vivem, pois são consideradas hospedeiras para o carrapato vetor da doença. Desde então, o número de capivaras caiu, tanto pelas castrações quanto por disputas intraespecíficas por território e predação por jacarés, também encontrados na lagoa.\n\nQuanto à organização de sistemas biológicos, o conjunto dos animais hospedeiros para o vetor da febre maculosa e seus predadores podem ser classificados como:",
+  "statementComplete": true
+ },
+ {
+  "number": 36,
+  "topicId": "bio_evolucao",
+  "subject": "Biologia",
+  "chapter": "Evolução Biológica: Construção Histórica",
+  "title": "O apêndice que sobrou",
+  "concept": "Órgão vestigial é pequeno hoje e foi útil em um ancestral.",
+  "steps": [
+   "Nos herbívoros, ele ajuda a digerir celulose. Em nós, é reduzido.",
+   "Isso sugere que um ancestral remoto o usava. É B.",
+   "A usa Lamarck: a falta de uso não é herdada.",
+   "D diz que o órgão mudou “por causa” da dieta, como se ela causasse a mudança. Quem age é a seleção.",
+   "Alternativa B."
+  ],
+  "trap": "Marcar D por citar a evolução. O jeito de dizer é lamarckista.",
+  "retrieval": [
+   "Cite outro órgão vestigial humano.",
+   "O apêndice é mesmo sem função?"
+  ],
+  "transfer": "Exercício autoral: algumas cobras têm restos de ossos da bacia. O que isso mostra?",
+  "criteria": [
+   "Ancestrais com patas.",
+   "O osso é vestigial."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "é um exemplo da teoria de Lamarck sobre “uso e desuso”."
+   },
+   {
+    "id": "b",
+    "text": "é um órgão vestigial provavelmente tendo sido funcional em nossos ancestrais remotos."
+   },
+   {
+    "id": "c",
+    "text": "sendo um órgão homólogo entre herbívoros e onívoros, é um exemplo de divergência evolutiva."
+   },
+   {
+    "id": "d",
+    "text": "de acordo com o evolucionismo, o órgão sofreu uma adaptação evolutiva por causa da modificação da dieta."
+   }
+  ],
+  "pages": [
+   23
+  ],
+  "statement": "Em herbívoros, o apêndice cecal é um órgão do sistema digestivo no qual acontece a digestão da celulose. Em seres humanos, que são onívoros, o mesmo órgão é atrofiado e sem função específica. Pensando em teorias evolutivas, é CORRETO afirmar sobre o órgão que",
+  "statementComplete": true
+ },
+ {
+  "number": 37,
+  "topicId": "bio_genetica",
+  "subject": "Biologia",
+  "chapter": "Mutações Gênicas",
+  "title": "Uma letra muda a hemácia",
+  "concept": "Mutação pontual é a troca de uma única base.",
+  "steps": [
+   "Compare na figura: GAG virou GTG. O A foi trocado por T.",
+   "Nada saiu nem entrou: não é deleção nem inserção.",
+   "O aminoácido muda de ácido glutâmico para valina: a troca tem efeito. É D.",
+   "Por isso a hemoglobina S se junta em fibras e deforma a hemácia.",
+   "Alternativa D."
+  ],
+  "trap": "Marcar C, que também diz que o aminoácido muda. Inserção aumentaria o número de bases, e há três antes e três depois.",
+  "retrieval": [
+   "Por que há trocas que não mudam o aminoácido?",
+   "Por que quem é AS resiste à malária?"
+  ],
+  "transfer": "Exercício autoral: ATG virou ATCG. Que mutação é essa?",
+  "criteria": [
+   "Inserção.",
+   "Entrou uma base."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "mutação de deleção silenciosa. Os nucleotídeos são deletados da sequência gênica, mas sem alterar o aminoácido formado."
+   },
+   {
+    "id": "b",
+    "text": "mutação de deleção. Os nucleotídeos são retirados da sequência de bases."
+   },
+   {
+    "id": "c",
+    "text": "mutação de inserção com sentido, em que pares de bases são adicionados na sequência gênica, alterando o aminoácido formado."
+   },
+   {
+    "id": "d",
+    "text": "mutação pontual com sentido, em que ocorre alteração no aminoácido formado."
+   }
+  ],
+  "pages": [
+   23
+  ],
+  "statement": "A anemia falciforme é provocada por mutação genética caracterizada pela alteração do formato das hemácias do sangue. O indivíduo com a doença produz um tipo alterado de hemoglobina (Hb S) no lugar da hemoglobina normal (Hb A).\n\nConsiderando o exposto e a representação visual da alteração no gene, é possível classificar a mutação que provoca a doença como uma:",
+  "statementComplete": true
+ },
+ {
+  "number": 38,
+  "topicId": "bio_fisio_animal",
+  "subject": "Biologia",
+  "chapter": "Fisiologia da Sustentação e da Locomoção",
+  "title": "Músculo que obedece",
+  "concept": "O músculo esquelético é comandado por neurônios motores e pela vontade.",
+  "steps": [
+   "O texto fala em sinapse neuromuscular de músculo esquelético.",
+   "Os músculos que movem o olho são esqueléticos. É A.",
+   "O intestino tem músculo liso. O coração tem músculo cardíaco.",
+   "A saliva sai de glândulas.",
+   "Alternativa A."
+  ],
+  "trap": "Marcar C porque o coração também tem actina e miosina. Ele bate sozinho, sem ordem do neurônio motor.",
+  "retrieval": [
+   "Que substância passa na sinapse neuromuscular?",
+   "Que íon libera a contração?"
+  ],
+  "transfer": "Exercício autoral: o bíceps é músculo de que tipo?",
+  "criteria": [
+   "Esquelético.",
+   "Você o move quando quer."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "o movimento do globo ocular."
+   },
+   {
+    "id": "b",
+    "text": "o trânsito do alimento no intestino."
+   },
+   {
+    "id": "c",
+    "text": "o bombeamento do sangue pelo coração."
+   },
+   {
+    "id": "d",
+    "text": "a secreção de saliva pelas glândulas salivares."
+   }
+  ],
+  "pages": [
+   24
+  ],
+  "statement": "A Esclerose Lateral Amiotrófica (ELA), uma doença que resulta na paralisação da função muscular esquelética como seu principal sinal clínico, pode ser diagnosticada por meio de exames, como a eletroneuromiografia, que avalia a propagação do impulso nervoso motor para os músculos.\n\nCom relação à estimulação elétrica das fibras musculares na sinapse neuromuscular, a contração muscular é desencadeada pelo deslizamento das miofibrilas de actina e miosina nos sarcômeros. Uma das consequências notáveis desse estímulo no organismo é",
+  "statementComplete": true
+ },
+ {
+  "number": 39,
+  "topicId": "bio_fisio_animal",
+  "subject": "Biologia",
+  "chapter": "Embriologia Animal",
+  "title": "Onde a troca é mais rápida",
+  "concept": "A pele se renova o tempo todo.",
+  "steps": [
+   "A pergunta é onde se vê mais rápido o trabalho das células-tronco.",
+   "A epiderme se renova em cerca de um mês, sem parar. É A.",
+   "Osso quebrado leva de semanas a meses. Nervo cresce muito devagar.",
+   "Músculo se refaz aos poucos e só quando há lesão.",
+   "Alternativa A."
+  ],
+  "trap": "Querer corrigir o texto e se perder. Ele chama de pluripotentes as células do adulto; o nome mais usado é multipotentes. Isso não muda a resposta.",
+  "retrieval": [
+   "Que outro tecido se renova muito rápido?",
+   "Qual é a diferença entre totipotente e multipotente?"
+  ],
+  "transfer": "Exercício autoral: por que a quimioterapia faz o cabelo cair?",
+  "criteria": [
+   "Ela ataca células que se dividem rápido.",
+   "A raiz do cabelo é assim."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "Renovação das células epiteliais da pele."
+   },
+   {
+    "id": "b",
+    "text": "Formação de calo ósseo nas fraturas."
+   },
+   {
+    "id": "c",
+    "text": "Regeneração de nervos após uma cirurgia."
+   },
+   {
+    "id": "d",
+    "text": "Recuperação muscular após uma contusão."
+   }
+  ],
+  "pages": [
+   24
+  ],
+  "statement": "Diferente das células-tronco embrionárias que são totipotentes, as células-tronco pluripotentes existem em cada um dos tecidos de um organismo adulto e sua identificação permitiu avanços extraordinários na medicina. Essas células dividem-se formando novas células-tronco ou células diferenciadas que mantêm assim a homeostasia do tecido/órgão. Em qual condição seria mais rápido perceber a eficiência das células-tronco pluripotentes no organismo?",
+  "statementComplete": true
+ },
+ {
+  "number": 40,
+  "topicId": "bio_fisio_animal",
+  "subject": "Biologia",
+  "chapter": "Sangue e Imunologia",
+  "title": "O linfócito treinado",
+  "concept": "Na terapia CAR-T, o linfócito do próprio paciente ganha um receptor novo.",
+  "steps": [
+   "Siga a figura: paciente, retirada de linfócitos, receptor novo, multiplicação e devolução.",
+   "As células são dele mesmo: é personalizada.",
+   "O receptor reconhece um alvo do tumor: é específica. É C.",
+   "A fala em anticorpos, B diz “inespecífica”, e D confunde as células normais com as do tumor.",
+   "Alternativa C."
+  ],
+  "trap": "Marcar A porque o receptor tem pedaços de anticorpo. O que volta ao corpo são células vivas.",
+  "retrieval": [
+   "O que o linfócito T faz com a célula que reconhece?",
+   "Por que usar células do próprio paciente?"
+  ],
+  "transfer": "Exercício autoral: que risco haveria com linfócitos de outra pessoa?",
+  "criteria": [
+   "Rejeição.",
+   "O corpo ataca o que é estranho."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "é uma terapia que leva à formação de anticorpos in vitro, que serão então inoculados no paciente."
+   },
+   {
+    "id": "b",
+    "text": "é uma terapia capaz de destruir, de forma inespecífica, antígenos de células neoplásicas que ficam circulantes no plasma do paciente."
+   },
+   {
+    "id": "c",
+    "text": "é uma terapia personalizada, pois necessita das células do próprio paciente que passarão a expressar receptores específicos contra o câncer do paciente."
+   },
+   {
+    "id": "d",
+    "text": "trata-se de uma ferramenta experimental utilizada, visto que as células normais do paciente também apresentarão o antígeno de origem neoplásica."
+   }
+  ],
+  "pages": [
+   25
+  ],
+  "statement": "“CAR” é um acrônimo em inglês para chimeric antigen receptor (em português, receptor quimérico de antígeno). O “T” refere-se ao linfócito T, um tipo de célula do sistema imunológico que consegue reconhecer antígenos existentes na superfície celular de agentes infecciosos ou de tumores. Então, uma célula CAR-T é um linfócito T que passou por uma modificação genética.\n\n(A. C. CAMARGO CANCER CENTER. 2023. A figura é adaptada de Oncology Letters, 2022.)\n\nLegenda = VL: região variável da cadeia leve do receptor de antígenos. VH: região variável da cadeia pesada do receptor de antígenos. Com relação às informações fornecidas sobre a nova terapia contra o câncer, conhecida como CAR-T, e sobre a interpretação da figura acima, é CORRETO afirmar que:",
+  "statementComplete": true
+ },
+ {
+  "number": 41,
+  "topicId": "qui_radioatividade",
+  "subject": "Química",
+  "chapter": "Radioatividade: o Estudo das Radiações",
+  "title": "O núcleo de hélio",
+  "concept": "Partícula alfa: 2 prótons e 2 nêutrons.",
+  "steps": [
+   "O texto diz: semelhante ao núcleo de hélio, com dois prótons e dois nêutrons.",
+   "Essa é a definição de partícula alfa. É A.",
+   "Beta é elétron. Gama é onda.",
+   "O múon é uma partícula parecida com o elétron, só que mais pesada.",
+   "Alternativa A."
+  ],
+  "trap": "Marcar gama por ser a mais usada contra tumores. O texto descreve a partícula, e não o uso mais comum.",
+  "retrieval": [
+   "Por que a alfa precisa ser criada dentro do corpo?",
+   "O que acontece com o núcleo que emite uma alfa?"
+  ],
+  "transfer": "Exercício autoral: o urânio (Z = 92) emite uma alfa. Qual é o novo Z?",
+  "criteria": [
+   "90.",
+   "Saem dois prótons."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "alfa."
+   },
+   {
+    "id": "b",
+    "text": "beta."
+   },
+   {
+    "id": "c",
+    "text": "gama."
+   },
+   {
+    "id": "d",
+    "text": "múon."
+   }
+  ],
+  "pages": [
+   26
+  ],
+  "statement": "Essas radiações apresentam uma constituição semelhante à dos núcleos de hélio, isto é, são formadas por dois prótons e dois nêutrons, que possuem grande velocidade, ou seja, são expulsos com grande energia do seu núcleo de origem. Essas partículas têm aplicação na medicina, nas áreas do diagnóstico e da terapia, para a destruição de tumores. Esta técnica é recente e caracteriza-se pela produção dessas partículas no interior do organismo, que provocam reações nucleares diretamente com os átomos do tecido afetado.\n\nAs partículas envolvidas na técnica descrita no texto são, hoje, conhecidas como partículas:",
+  "statementComplete": true
+ },
+ {
+  "number": 42,
+  "topicId": "fis_optica_instrumental",
+  "subject": "Física",
+  "chapter": "Óptica da Visão",
+  "title": "A lente do olho",
+  "concept": "O cristalino é uma lente convergente que muda de forma.",
+  "steps": [
+   "Na figura, a lente junta os raios num ponto.",
+   "No olho, quem faz isso, com foco ajustável, é o cristalino. É A.",
+   "A íris é a parte colorida. A pupila é o furo por onde a luz entra.",
+   "A retina é onde a imagem se forma.",
+   "Alternativa A."
+  ],
+  "trap": "Marcar retina porque a luz termina nela. Ela recebe a imagem, mas não desvia os raios.",
+  "retrieval": [
+   "Que outra parte do olho desvia a luz?",
+   "O que muda no cristalino com a idade?"
+  ],
+  "transfer": "Exercício autoral: na câmera do celular, o que faz o papel da retina?",
+  "criteria": [
+   "O sensor.",
+   "É onde a imagem se forma."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "o cristalino."
+   },
+   {
+    "id": "b",
+    "text": "a íris."
+   },
+   {
+    "id": "c",
+    "text": "a pupila."
+   },
+   {
+    "id": "d",
+    "text": "a retina."
+   }
+  ],
+  "pages": [
+   26
+  ],
+  "statement": "A imagem a seguir retrata um fenômeno óptico que pode ser utilizado como analogia para explicar parte do funcionamento dos olhos humanos.\n\nNo corpo humano, a estrutura do olho que faz o papel da lente mostrada na figura é:",
+  "statementComplete": true
+ },
+ {
+  "number": 43,
+  "topicId": "fis_ondas_fundamentos",
+  "subject": "Física",
+  "chapter": "Equação Fundamental da Ondulatória",
+  "title": "Período e comprimento de onda",
+  "concept": "A onda anda um λ em um período: λ = v · T.",
+  "steps": [
+   "O período é T = 10⁻¹⁵ s.",
+   "λ = v · T = 3·10⁸ · 10⁻¹⁵.",
+   "Some os expoentes: 8 − 15 = −7.",
+   "λ = 3·10⁻⁷ m, ou 300 nm: ultravioleta.",
+   "Alternativa B."
+  ],
+  "trap": "Dividir em vez de multiplicar. Dividir é quando se tem a frequência: λ = v ÷ f.",
+  "retrieval": [
+   "Qual é a frequência desse laser?",
+   "Por que essa luz não é visível?"
+  ],
+  "transfer": "Exercício autoral: qual é o λ de uma onda com T = 2·10⁻¹⁵ s?",
+  "criteria": [
+   "3·10⁸ · 2·10⁻¹⁵.",
+   "6·10⁻⁷ m."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "1 × 10⁻¹⁵ m"
+   },
+   {
+    "id": "b",
+    "text": "3 × 10⁻⁷ m"
+   },
+   {
+    "id": "c",
+    "text": "3 × 10⁷ m"
+   },
+   {
+    "id": "d",
+    "text": "1 × 10¹⁵ m"
+   }
+  ],
+  "pages": [
+   26
+  ],
+  "statement": "A cirurgia de miopia a laser é um procedimento oftalmológico avançado que tem revolucionado a correção de problemas de visão. Por meio da aplicação controlada de lasers, a córnea é remodelada, corrigindo a focalização da luz no olho e, consequentemente, a visão. Além da eficácia, esse procedimento apresenta vantagens como rápida recuperação e redução significativa da dependência de óculos ou lentes de contato.\n\nO Excimer Laser é um dos tipos de laser utilizados nesse tipo de cirurgia e possui um período de oscilação da ordem de 10⁻¹⁵ s.\n\nConsiderando a velocidade da luz como 3 × 10⁸ m/s, qual é o comprimento de onda desse laser?",
+  "statementComplete": true
+ },
+ {
+  "number": 44,
+  "topicId": "qui_radioatividade",
+  "subject": "Química",
+  "chapter": "Radioatividade: o Estudo das Radiações",
+  "title": "O que cada radiação atravessa",
+  "concept": "Alfa para na pele. Beta entra um pouco. Gama atravessa o corpo.",
+  "steps": [
+   "Alfa é grande e pesada: fica do lado de fora.",
+   "Beta é pequena: entra alguns milímetros e para.",
+   "Gama é onda de muita energia: sai do outro lado.",
+   "Só A mostra assim: as quatro bolinhas fora, a bolinha única dentro e a onda passando.",
+   "Alternativa A."
+  ],
+  "trap": "Inverter alfa e beta pelo tamanho, pensando que a maior fura mais. A maior bate logo nos átomos e perde energia.",
+  "retrieval": [
+   "Por que engolir um emissor alfa é tão perigoso?",
+   "Que material barra a gama?"
+  ],
+  "transfer": "Exercício autoral: uma folha de papel barra qual radiação?",
+  "criteria": [
+   "A alfa.",
+   "A beta precisa de alumínio."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "Alfa fora da cabeça, beta dentro e gama atravessando."
+   },
+   {
+    "id": "b",
+    "text": "Beta fora da cabeça, alfa dentro e gama atravessando."
+   },
+   {
+    "id": "c",
+    "text": "Alfa e beta dentro da cabeça e gama atravessando."
+   },
+   {
+    "id": "d",
+    "text": "Beta fora da cabeça, alfa dentro e gama parando na superfície."
+   }
+  ],
+  "pages": [
+   27
+  ],
+  "statement": "As radiações alfa, beta e gama têm diversas aplicações em várias áreas do conhecimento e tecnologia. A radiação alfa, composta por um núcleo semelhante ao núcleo de hélio, é utilizada em medicina em alguns tratamentos de radioterapia, pois sua interação com os tecidos biológicos é limitada, permitindo um controle preciso da dose administrada. Já a radiação beta, formada por elétrons ou pósitrons, é comumente empregada em diagnósticos médicos, como a tomografia por emissão de pósitrons (PET), para a visualização de processos metabólicos e para a investigação de doenças. Por fim, a radiação gama, que é um tipo de radiação eletromagnética de alta energia, é amplamente empregada em procedimentos de radiografia e radioterapia, na esterilização de alimentos e de equipamentos médicos.\n\nPode-se simbolizar estas radiações conforme a representação abaixo. (Veja na figura os símbolos e as alternativas.)\n\nAssinale a alternativa com a figura CORRETA que representa o comportamento esperado para a incidência externa, o poder de penetração e/ou transfixação das radiações supracitadas nos tecidos humanos.",
+  "statementComplete": true
+ },
+ {
+  "number": 45,
+  "topicId": "fis_cinematica_vetorial",
+  "subject": "Física",
+  "chapter": "Composição de Movimentos",
+  "title": "A bola até a parede",
+  "concept": "No lançamento oblíquo, separe a horizontal da vertical.",
+  "steps": [
+   "72 km/h = 20 m/s. Com 45°, cada componente vale 20 · √2/2 = 10√2 m/s.",
+   "Tempo até a parede: 10 ÷ 10√2 = √2/2 s.",
+   "Vertical: v = 10√2 − 10 · √2/2 = 5√2 m/s. A horizontal não muda.",
+   "Junte por Pitágoras: √(200 + 50) = √250 = 5√10 m/s.",
+   "Alternativa A."
+  ],
+  "trap": "Parar na vertical e marcar 5√2 (C), ou na horizontal e marcar 10√2 (B). A velocidade junta as duas.",
+  "retrieval": [
+   "A que altura a bola bate, contada do saque?",
+   "A bola ainda está subindo?"
+  ],
+  "transfer": "Exercício autoral: componentes de 6 m/s e 8 m/s dão que velocidade?",
+  "criteria": [
+   "√(36 + 64).",
+   "10 m/s."
+  ],
+  "difficulty": "hard",
+  "options": [
+   {
+    "id": "a",
+    "text": "5√10."
+   },
+   {
+    "id": "b",
+    "text": "10√2."
+   },
+   {
+    "id": "c",
+    "text": "5√2."
+   },
+   {
+    "id": "d",
+    "text": "√2."
+   }
+  ],
+  "pages": [
+   28
+  ],
+  "statement": "O squash é um esporte praticado em quadra fechada, o nome refere-se à bola apertável (do inglês squashable), utilizada no jogo. É um exercício aeróbico que aumenta a sensação de bem-estar, diminui a ansiedade, auxilia no controle de peso, ajuda a relaxar, reduz o risco de doenças vasculares como hipertensão e diabetes.\n\nUm atleta, ao realizar o saque em um jogo de squash, lança a bola para o alto, com uma velocidade de 72 km/h, em um ângulo de 45° com a horizontal. A bola atinge a parede que está a uma distância de 10 metros. Considerando a aceleração da gravidade local constante e igual a 10 m/s², a velocidade da bola ao atingir a parede, desconsiderando as demais forças que não a da gravidade, em m/s, é de:",
+  "statementComplete": true
+ },
+ {
+  "number": 47,
+  "topicId": "qui_solucoes",
+  "subject": "Química",
+  "chapter": "Dispersões",
+  "title": "Quente dissolve, frio sobra",
+  "concept": "Se o calor ajuda a dissolver, a dissolução é endotérmica.",
+  "steps": [
+   "Tubo A (sulfato de cobre): quente, tudo dissolvido; frio, sobra sólido no fundo.",
+   "O calor ajuda: a dissolução absorve calor. É endotérmica: D.",
+   "Tubo B (acetato de cálcio): sobra sólido no quente. É exotérmica, e A erra.",
+   "C: sólido no fundo indica solução saturada, e não supersaturada.",
+   "Alternativa D."
+  ],
+  "trap": "Chamar de supersaturada toda solução com sólido no fundo. Na supersaturada, tudo está dissolvido, além do limite.",
+  "retrieval": [
+   "O que acontece com o gás do refrigerante quente?",
+   "Que sal comum quase não muda com o calor?"
+  ],
+  "transfer": "Exercício autoral: um sal esfria a água quando se dissolve. Ele é mais solúvel no quente ou no frio?",
+  "criteria": [
+   "No quente.",
+   "Ele absorve calor: é endotérmico."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "O acetato de cálcio apresenta uma dissolução endotérmica."
+   },
+   {
+    "id": "b",
+    "text": "O sulfato de cobre diminui sua solubilidade em temperaturas próximas à de ebulição da água."
+   },
+   {
+    "id": "c",
+    "text": "A presença de corpo de fundo indica a formação de soluções supersaturadas."
+   },
+   {
+    "id": "d",
+    "text": "O sulfato de cobre apresenta uma dissolução endotérmica."
+   }
+  ],
+  "pages": [
+   30
+  ],
+  "statement": "Em uma aula prática de química, um aluno executou um procedimento em que identificou dois tubos de ensaio como as letras A e B. Em seguida, ele adicionou ao tubo A uma pequena quantidade de sulfato de cobre (CuSO₄) e água destilada. No tubo B, o aluno colocou uma solução de acetato de cálcio (Ca(C₂H₃O₂)₂) previamente preparada pelo professor. O professor sugeriu ao aluno que observasse a existência ou não de soluto não dissolvido nos tubos de ensaio, o que lhe permitiu completar a tabela mostrada abaixo, inicialmente na coluna “temperatura ambiente”. Após as primeiras observações, o aluno levou os tubos (A e B) ao aquecimento até o primeiro sinal de ebulição, quando o professor sugeriu que o aluno interrompesse o aquecimento, observasse a ocorrência de alguma modificação e anotasse os resultados observados na coluna “quente”. O professor recomendou ao aluno, ainda, que resfriasse os tubos em banho de água e gelo, por aproximadamente 10 minutos, e, em seguida, observasse as modificações ocorridas, anotando-as na coluna “frio”.\n\nResultados encontrados pelo aluno:\n• Tubo A: temperatura ambiente, não há corpo de fundo; quente, não há corpo de fundo; frio, presença de corpo de fundo.\n• Tubo B: temperatura ambiente, não há corpo de fundo; quente, presença de corpo de fundo; frio, não há corpo de fundo.\n\nO que se pode concluir sobre a dissolução dos sais sulfato de cobre (CuSO₄) e acetato de cálcio (Ca(C₂H₃O₂)₂) em água a diferentes temperaturas?",
+  "statementComplete": true
+ },
+ {
+  "number": 48,
+  "topicId": "qui_organica_fundamentos",
+  "subject": "Química",
+  "chapter": "Reconhecimento de Funções Orgânicas e Algumas de suas Propriedades",
+  "title": "A ligação das proteínas",
+  "concept": "A ligação peptídica é uma amida: –CO–NH–.",
+  "steps": [
+   "Um aminoácido perde OH do ácido. O outro perde H do grupo amina.",
+   "Forma-se água, e os dois se ligam por C–N.",
+   "O grupo –CO–NH– é da função amida. É B.",
+   "Não é combustão (A). Hidrólise (C) é o contrário: quebra a ligação com água. E a ligação C–N formada é sigma (D).",
+   "Alternativa B."
+  ],
+  "trap": "Marcar C por aparecer água na equação. A água sai: é condensação.",
+  "retrieval": [
+   "Quantas moléculas de água saem na união de 5 aminoácidos?",
+   "Que enzimas quebram essa ligação na digestão?"
+  ],
+  "transfer": "Exercício autoral: um peptídeo tem 10 aminoácidos em cadeia aberta. Quantas ligações peptídicas há?",
+  "criteria": [
+   "10 − 1.",
+   "9."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "uma ligação química oriunda do processo de combustão entre o grupo carboxila de um aminoácido com o grupo de amina de outro aminoácido."
+   },
+   {
+    "id": "b",
+    "text": "uma ligação covalente formada entre dois aminoácidos, produzindo a função orgânica amida."
+   },
+   {
+    "id": "c",
+    "text": "uma ligação de hidrólise estabelecida entre a função ácido carboxílico de um aminoácido e a função amina de outro."
+   },
+   {
+    "id": "d",
+    "text": "uma ligação Pi (π) formada entre a função ácido carboxílico de um aminoácido e a função amina de outro."
+   }
+  ],
+  "pages": [
+   31
+  ],
+  "statement": "Os aminoácidos presentes nas moléculas de proteínas são ligados covalentemente uns aos outros por uma ligação denominada de ligação peptídica. Essa ligação é formada por uma reação de condensação entre o grupo carboxílico de um aminoácido e um grupo amina de outro aminoácido, conforme mostrado na figura abaixo, em que está ilustrada a reação de condensação entre duas moléculas do aminoácido glicina, demonstrando a formação da ligação peptídica: (Veja a reação na figura.)\n\n(JUNIOR, W. E. F.; FRANCISCO, W. Química Nova na Escola, n. 24, 2006.)\n\nA ligação peptídica é:",
+  "statementComplete": true
+ },
+ {
+  "number": 49,
+  "topicId": "qui_organica_fundamentos",
+  "subject": "Química",
+  "chapter": "Introdução à Química Orgânica",
+  "title": "Plano e tetraédrico",
+  "concept": "Carbono com dupla é trigonal plano. Carbono só com simples é tetraédrico.",
+  "steps": [
+   "O anel tem três ligações duplas: três insaturações. Os carbonos dele são planos.",
+   "Os carbonos da cadeia só têm ligações simples: tetraédricos. É D.",
+   "A: conte os H e dá C₁₀H₁₅N. B: o N está ligado a dois carbonos: amina secundária.",
+   "C: um CH₃ está no nitrogênio, e o outro, num carbono secundário.",
+   "Alternativa D."
+  ],
+  "trap": "Marcar A por conta rápida. Com um N, o número de H é ímpar: 15.",
+  "retrieval": [
+   "Onde está o carbono quiral?",
+   "Por que o N é chamado de amina secundária?"
+  ],
+  "transfer": "Exercício autoral: quantos carbonos trigonais planos tem a metanfetamina?",
+  "criteria": [
+   "Os seis do anel.",
+   "6."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "apresenta fórmula molecular C₁₀H₁₄N."
+   },
+   {
+    "id": "b",
+    "text": "contém um anel aromático e a função amina primária."
+   },
+   {
+    "id": "c",
+    "text": "tem dois radicais metila ligados a átomos de carbono primário e saturado."
+   },
+   {
+    "id": "d",
+    "text": "possui três insaturações e átomos de carbono trigonais planos e tetraédricos."
+   }
+  ],
+  "pages": [
+   31
+  ],
+  "statement": "Alguns estudantes recorriam ao Pervitin para ter concentração e não cair no sono nas noites de estudo antes do vestibular. Essa droga tinha em sua composição química metanfetamina, que aumentava a atenção e a concentração dos alunos.\n\nAnalisando a fórmula estrutural da metanfetamina (Pervitin), é CORRETO afirmar que ela",
+  "statementComplete": true
+ },
+ {
+  "number": 50,
+  "topicId": "qui_organica_reacoes",
+  "subject": "Química",
+  "chapter": "Ácidos Graxos e Esterificação",
+  "title": "O que sai da gordura",
+  "concept": "A hidrólise de um éster dá álcool e ácido carboxílico.",
+  "steps": [
+   "No triacilglicerol da figura, cada braço é O–CO–CH₃.",
+   "A água quebra dois braços. Cada um solta CH₃–COOH.",
+   "X é o ácido etanoico, ou ácido acético, um ácido fraco. É B.",
+   "A: é hidrólise, e não esterificação. C: NaOH consome o ácido e empurra para os produtos. D: no meio ácido, a fenolftaleína fica incolor.",
+   "Alternativa B."
+  ],
+  "trap": "Marcar D pensando em rosa como cor do indicador. Ele só fica rosa em meio básico.",
+  "retrieval": [
+   "O que sobra no 2-monoglicerídeo?",
+   "Como se chama a hidrólise feita com NaOH?"
+  ],
+  "transfer": "Exercício autoral: a hidrólise do etanoato de etila dá quais produtos?",
+  "criteria": [
+   "Ácido etanoico e etanol.",
+   "Éster + água → ácido + álcool."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "A lipase é uma enzima que atua sobre os triglicerídeos e esta reação química é denominada esterificação, em que vê-se como produto o derivado éster glicerol."
+   },
+   {
+    "id": "b",
+    "text": "O composto X, que é um dos produtos da hidrólise proporcionada pela LPS, é um ácido fraco oficialmente nomeado como ácido etanoico e, não oficialmente, ácido acético."
+   },
+   {
+    "id": "c",
+    "text": "A adição de uma solução de NaOH a este equilíbrio inibe a reação da LPS, fazendo com que a concentração do triglicerídeo aumente."
+   },
+   {
+    "id": "d",
+    "text": "A adição de gotas de solução alcoólica de fenolftaleína a 1% v/v, que é um indicador ácido-base, tornaria a solução resultante com uma coloração rosa."
+   }
+  ],
+  "pages": [
+   32
+  ],
+  "statement": "A lipase (LPS) é uma enzima essencial para a digestão e metabolismo das gorduras no corpo humano. A lipase é produzida principalmente pelo pâncreas e secretada no intestino delgado, onde atua na emulsificação e digestão dos lipídios. Ela desempenha um papel fundamental na quebra dos triglicerídeos, que são os principais componentes das gorduras, em ácidos graxos e no 2-monoglicerídeo, conforme a equação exemplar a seguir. (Veja a equação na figura.)\n\n(BISHOP, M. L. Química Clínica. Barueri, SP: Manole, 2010.)\n\nAssinale a afirmação correta sobre o contexto supracitado da lipase e os compostos envolvidos neste equilíbrio químico.",
+  "statementComplete": true
+ },
+ {
+  "number": 51,
+  "topicId": "qui_equilibrio",
+  "subject": "Química",
+  "chapter": "Equilíbrios Iônicos",
+  "title": "Quantas vezes menos ácido",
+  "concept": "Cada unidade de pH muda a acidez dez vezes.",
+  "steps": [
+   "Quanto maior o pH, menos ácido é o alimento. O maior da tabela é o do leite: 6,3.",
+   "Diferença para o estômago: 6,3 − 2 = 4,3 unidades.",
+   "10⁴ = 10.000 vezes (com o 0,3, perto de 20.000). É a ordem de C.",
+   "A e B dizem que os alimentos são mais ácidos que o estômago. D: o tomate é cerca de 160 vezes menos ácido.",
+   "Alternativa C."
+  ],
+  "trap": "Ler pH maior como acidez maior. É o contrário.",
+  "retrieval": [
+   "Quantas vezes o refrigerante é mais ácido que o feijão?",
+   "O leite é mesmo neutro?"
+  ],
+  "transfer": "Exercício autoral: pH 3 é quantas vezes mais ácido que pH 5?",
+  "criteria": [
+   "10².",
+   "100 vezes."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "a salsa, pois apresenta acidez 40 vezes maior que o próprio estômago."
+   },
+   {
+    "id": "b",
+    "text": "o feijão, pois apresenta acidez 30 vezes maior que o próprio estômago."
+   },
+   {
+    "id": "c",
+    "text": "o leite, pois apresenta acidez aproximadamente 10 000 vezes menor do que o próprio estômago."
+   },
+   {
+    "id": "d",
+    "text": "o tomate, pois apresenta acidez aproximadamente 10 vezes menor que o próprio estômago."
+   }
+  ],
+  "pages": [
+   33
+  ],
+  "statement": "O ácido estomacal é, há muito tempo, apontado como causador de males como refluxo e azia. Mas, agora, alguns especialistas começam a afirmar que o problema não está só no ácido estomacal que sobe, e sim no tipo de comida que desce. [...] Alimentos de baixa acidez equilibram a dieta: menos alimentos de alta acidez e mais alimentos de alta alcalinidade. A escala de pH vai de 0 a 14; a água destilada tem um pH de 7 e é considerada neutra, e a acidez aumenta 10 vezes a cada unidade de pH que diminui.\n\n(POPE, T. P. 2011.)\n\nA tabela a seguir dispõe de alguns alimentos com seus respectivos valores de pH:\n• Refrigerante: 2,9\n• Molho barbecue: 3,7\n• Feijão: 5,0\n• Leite: 6,3\n• Salsa: 6,0\n• Tomate: 4,2\n\nConsiderando que o pH do estômago é de aproximadamente 2, e baseado nos alimentos listados, aquele que pode causar menos incômodo a uma pessoa com problemas de refluxo e azia é:",
+  "statementComplete": true
+ },
+ {
+  "number": 52,
+  "topicId": "qui_estequiometria",
+  "subject": "Química",
+  "chapter": "Cálculos Estequiométricos",
+  "title": "Tirar o alumínio do rio",
+  "concept": "Primeiro balanceie. Depois use a proporção em mols.",
+  "steps": [
+   "Balanceie: 2 Al³⁺ + 3 Ca(OH)₂ → 2 Al(OH)₃ + 3 Ca²⁺.",
+   "Em 1 litro há 27.000 mg = 27 g de Al: 1 mol.",
+   "Para 2 mols de Al, 3 de base. Para 1 mol, 1,5 mol.",
+   "Ca(OH)₂ = 74 g/mol. 1,5 · 74 = 111 g.",
+   "Alternativa B."
+  ],
+  "trap": "Usar a equação sem balancear: 1 para 1 dá 74 g, a alternativa A.",
+  "retrieval": [
+   "Como conferir as cargas na equação?",
+   "Por que o Al(OH)₃ sai da água?"
+  ],
+  "transfer": "Exercício autoral: quanto de Ca(OH)₂ para 54 g de Al³⁺?",
+  "criteria": [
+   "2 mols de Al pedem 3 de base.",
+   "222 g."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "74 g"
+   },
+   {
+    "id": "b",
+    "text": "111 g"
+   },
+   {
+    "id": "c",
+    "text": "185 g"
+   },
+   {
+    "id": "d",
+    "text": "259 g"
+   }
+  ],
+  "pages": [
+   34
+  ],
+  "statement": "Em 25 de janeiro de 2019, ocorreu o rompimento da barragem da mina do Córrego do Feijão, em Brumadinho, Minas Gerais. A lama de rejeitos de mineração avançou pelo Rio Paraopeba, contaminando, além das águas, o solo, os animais e as populações ribeirinhas. Laudos laboratoriais atuais das águas do Paraopeba revelaram níveis acima dos permitidos de ferro, manganês e alumínio, entre outros metais. Ferro e manganês, em concentrações específicas, são metais essenciais à vida animal, tendo papel fundamental nas reações bioquímicas no nosso organismo. Já o alumínio não participa de nenhuma reação endógena, sendo associado a ele o desenvolvimento de algumas doenças neurológicas, como Alzheimer. Uma intervenção que pode ser realizada em estações de tratamento para se retirar o alumínio da água contaminada é por meio da sua reação com hidróxido de cálcio, de acordo com a equação química não balanceada:\n\nAl³⁺(aq) + Ca(OH)₂(s) → Al(OH)₃(s) + Ca²⁺(aq)\n\nA análise química da água contaminada do Rio Paraopeba indicou a concentração média de 27.000 mg/L de alumínio.\n\nAssinale a alternativa com a massa, em grama, de hidróxido de cálcio necessária para a descontaminação por litro de água do rio.\n\nDados de massa atômica (g/mol): Al = 27, Ca = 40, O = 16 e H = 1.",
+  "statementComplete": true
+ },
+ {
+  "number": 53,
+  "topicId": "qui_termoquimica",
+  "subject": "Química",
+  "chapter": "Termoquímica I",
+  "title": "Energia de 10 g de glicose",
+  "concept": "O ΔH vale para 1 mol. Ajuste para a massa dada.",
+  "steps": [
+   "Glicose: 6 · 12 + 12 + 6 · 16 = 180 g/mol.",
+   "10 g liberam 2.800 · 10 ÷ 180 ≈ 155,6 kJ.",
+   "Só 40% vão para o músculo.",
+   "0,40 · 155,6 ≈ 62,2 kJ.",
+   "Alternativa A."
+  ],
+  "trap": "Parar em 155,5, a alternativa B. Ela é a energia total, sem os 40%.",
+  "retrieval": [
+   "Para onde vão os outros 60%?",
+   "O que o sinal negativo do ΔH mostra?"
+  ],
+  "transfer": "Exercício autoral: e se ele comesse 45 g de glicose?",
+  "criteria": [
+   "¼ de mol: 700 kJ.",
+   "40% = 280 kJ."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "62,2."
+   },
+   {
+    "id": "b",
+    "text": "155,5."
+   },
+   {
+    "id": "c",
+    "text": "622,2."
+   },
+   {
+    "id": "d",
+    "text": "1120,0."
+   }
+  ],
+  "pages": [
+   35
+  ],
+  "statement": "A oxidação da glicose é um processo vital, que fornece a energia necessária para sustentar a vida de todas as células em nosso corpo. Essa reação química complexa está intimamente ligada aos processos digestivos, os quais são responsáveis por quebrar os alimentos em suas unidades constituintes, incluindo a glicose, para que ela possa ser utilizada como fonte de energia. No organismo humano, até 40% da energia resultante da oxidação da glicose pode ser disponibilizada à atividade muscular. A oxidação da glicose produz, além de energia, gás carbônico e água, conforme a equação química a seguir. No sentido de evitar doenças causadas pelo excesso de glicose, a prática de atividade física está entre os métodos de prevenção, incluindo câncer e diabetes mellitus.\n\nC₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O    ΔH = –2.800 kJ\n\nSuponha que um atleta, em seu café da manhã, faça a ingestão, entre frutas e carboidratos, de uma quantidade de 10 gramas de glicose. Considere as massas molares (em g/mol): H = 1; C = 12; O = 16.\n\nNa oxidação da glicose ingerida pelo atleta, a energia aproveitada para atividade muscular, em quilojoules, é mais próxima de:",
+  "statementComplete": true
+ },
+ {
+  "number": 54,
+  "topicId": "qui_polaridade_geometria",
+  "subject": "Química",
+  "chapter": "Interações Intermoleculares",
+  "title": "Uma hidroxila a mais",
+  "concept": "O grupo –OH faz ligação de hidrogênio com a água.",
+  "steps": [
+   "Compare as figuras: a única diferença é um –OH na ponta da hidroxicloroquina.",
+   "Com ele, ela faz mais ligações de hidrogênio com a água.",
+   "Por isso é mais solúvel. É C.",
+   "A: o –OH traz pares de elétrons a mais, e não a menos. B e D: mais ligações entre moléculas deixam a hidroxicloroquina menos volátil e com fusão maior.",
+   "Alternativa C."
+  ],
+  "trap": "Marcar B por achar que oxigênio deixa volátil. O –OH prende as moléculas umas às outras.",
+  "retrieval": [
+   "Por que a cloroquina atravessa membranas com mais facilidade?",
+   "O que a ciência concluiu sobre o uso delas na covid-19?"
+  ],
+  "transfer": "Exercício autoral: qual é mais solúvel em água: butano ou butan-1-ol?",
+  "criteria": [
+   "O butan-1-ol.",
+   "Tem –OH."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "A cloroquina é mais lipossolúvel que a hidroxicloroquina por apresentar, no total, maior número de pares eletrônicos não ligantes."
+   },
+   {
+    "id": "b",
+    "text": "A hidroxicloroquina apresenta maior volatilidade do que a cloroquina por ser uma entidade química oxigenada devido ao grupo hidroxila."
+   },
+   {
+    "id": "c",
+    "text": "A hidroxicloroquina se mostra mais solúvel em água que a cloroquina, devido à possibilidade de formar, com este solvente, um maior número de ligações de hidrogênio."
+   },
+   {
+    "id": "d",
+    "text": "A cloroquina apresenta maior temperatura de fusão, quando comparada à hidroxicloroquina, em razão do maior número de interações dipolo permanente entre suas moléculas."
+   }
+  ],
+  "pages": [
+   36
+  ],
+  "statement": "A cloroquina e a hidroxicloroquina são dois medicamentos que foram inicialmente desenvolvidos para o tratamento da malária, mas também têm sido utilizados para outras condições médicas. Essas substâncias possuem propriedades antimaláricas, imunomoduladoras e anti-inflamatórias. No contexto da pandemia de covid-19, a cloroquina e a hidroxicloroquina ganharam destaque como possíveis tratamentos para a doença. Embora alguns estudos iniciais tenham sugerido um benefício potencial no tratamento da covid-19, evidências mais recentes e revisões sistemáticas não encontraram resultados consistentes ou conclusivos. Além disso, o uso indiscriminado desses medicamentos pode acarretar efeitos colaterais significativos, como arritmias cardíacas e danos à retina. (Veja as estruturas na figura.)\n\n(CORRÊA, M. C. D. V.; VILARINHO, L.; BARROSO, W. B. G. Physis: Revista de Saúde Coletiva, v. 30, n. 2, 2020.)\n\nSobre estas duas substâncias e suas propriedades físico-químicas decorrentes de suas estruturas e interações, assinale a alternativa CORRETA.",
+  "statementComplete": true
+ },
+ {
+  "number": 55,
+  "topicId": "qui_equilibrio",
+  "subject": "Química",
+  "chapter": "Equilíbrios Iônicos II",
+  "title": "O pH do leite de magnésia",
+  "concept": "No equilíbrio, Kps = [Mg²⁺] · [OH⁻]².",
+  "steps": [
+   "Chame de s o que se dissolve: [Mg²⁺] = s e [OH⁻] = 2s.",
+   "4s³ = 4,0·10⁻¹². Então s = 1,0·10⁻⁴ mol/L.",
+   "[OH⁻] = 2,0·10⁻⁴. pOH = 4 − log 2 = 3,7.",
+   "pH = 14 − 3,7 = 10,3: cerca de 10.",
+   "Alternativa C."
+  ],
+  "trap": "Marcar 4, que é o pOH arredondado. O leite de magnésia é básico: pH acima de 7.",
+  "retrieval": [
+   "Por que ele combate a azia?",
+   "O que acontece com o sólido quando o ácido chega?"
+  ],
+  "transfer": "Exercício autoral: [OH⁻] = 1,0·10⁻³ mol/L. Qual é o pH?",
+  "criteria": [
+   "pOH = 3.",
+   "pH = 11."
+  ],
+  "difficulty": "hard",
+  "options": [
+   {
+    "id": "a",
+    "text": "4"
+   },
+   {
+    "id": "b",
+    "text": "8"
+   },
+   {
+    "id": "c",
+    "text": "10"
+   },
+   {
+    "id": "d",
+    "text": "12"
+   }
+  ],
+  "pages": [
+   37
+  ],
+  "statement": "O hidróxido de magnésio, Mg(OH)₂, conhecido popularmente como “leite de magnésia”, é comercializado em farmácias na forma de uma suspensão oral a preços bem acessíveis. Por causa disso, ele é bastante utilizado no combate à prisão de ventre e para diminuir a acidez estomacal. O seu produto de solubilidade, Kps, é 4,0 · 10⁻¹² a 25 °C.\n\nQual é o pH aproximado do leite de magnésia na temperatura indicada?\n\nDado: log 2 = 0,3.",
+  "statementComplete": true
+ },
+ {
+  "number": 56,
+  "topicId": "mat_aritmetica_proporcionalidade",
+  "subject": "Matemática",
+  "chapter": "Razão e Proporção",
+  "title": "Dividir o soro",
+  "concept": "Passe tudo para a mesma unidade antes de dividir.",
+  "steps": [
+   "Adultos: 1,5 L = 1.500 mL. 1.500 ÷ 60 = 25 doses.",
+   "Resto: 2,5 − 1,5 = 1,0 L = 1.000 mL.",
+   "Crianças: 1.000 ÷ 40 = 25 doses.",
+   "Total: 25 + 25 = 50.",
+   "Alternativa B."
+  ],
+  "trap": "Juntar as duas doses e dividir 2.500 por 100: dá 25, só metade. Cada grupo tem a sua conta.",
+  "retrieval": [
+   "E se todo o soro fosse para adultos?",
+   "Quantos mL tem 0,3 L?"
+  ],
+  "transfer": "Exercício autoral: 3 L em doses de 75 mL dão quantas?",
+  "criteria": [
+   "3.000 ÷ 75.",
+   "40."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "45 doses."
+   },
+   {
+    "id": "b",
+    "text": "50 doses."
+   },
+   {
+    "id": "c",
+    "text": "55 doses."
+   },
+   {
+    "id": "d",
+    "text": "60 doses."
+   }
+  ],
+  "pages": [
+   37
+  ],
+  "statement": "Determinado soro vem em uma embalagem de 2,5 litros. Esse soro deve ser fracionado da seguinte maneira: 1,5 litro é para a composição de doses adultas de 60 mililitros cada e o restante é para a composição de doses infantis de 40 mililitros cada. Dessa forma, qual a quantidade total de doses obtidas?",
+  "statementComplete": true
+ },
+ {
+  "number": 57,
+  "topicId": "mat_geometria_espacial",
+  "subject": "Matemática",
+  "chapter": "Sólidos de Revolução",
+  "title": "O que sobra no cilindro",
+  "concept": "Volume do cilindro: V = π · r² · h.",
+  "steps": [
+   "Da figura: r = 12,25 cm e h = 53,8 mm = 5,38 cm.",
+   "V = 3,1 · 12,25² · 5,38 ≈ 2.503 cm³.",
+   "Para os embriões: 100% − 93,5% = 6,5%.",
+   "0,065 · 2.503 ≈ 163 cm³ = 163 mL.",
+   "Alternativa A."
+  ],
+  "trap": "Esquecer que a altura está em milímetros. Com 53,8 cm, o volume fica dez vezes maior.",
+  "retrieval": [
+   "Quantos litros cabem no reservatório?",
+   "Por que 1 cm³ é 1 mL?"
+  ],
+  "transfer": "Exercício autoral: r = 10 cm e h = 20 mm, com π = 3,1. Qual é o volume?",
+  "criteria": [
+   "3,1 · 100 · 2.",
+   "620 cm³."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "163 mL."
+   },
+   {
+    "id": "b",
+    "text": "175 mL."
+   },
+   {
+    "id": "c",
+    "text": "232 mL."
+   },
+   {
+    "id": "d",
+    "text": "250 mL."
+   }
+  ],
+  "pages": [
+   38
+  ],
+  "statement": "Um reservatório cilíndrico de nitrogênio na forma líquida tem 93,5% de sua capacidade destinada à preservação de embriões para fins de inseminação artificial e o restante da sua capacidade é para alocá-los. Considere π = 3,1 e os valores da figura a seguir. (Na figura: 12,25 cm do centro à borda e 53,8 mm de altura.)\n\nO volume separado para a alocação de embriões será de, aproximadamente,",
+  "statementComplete": true
+ },
+ {
+  "number": 58,
+  "topicId": "mat_dados_probabilidade",
+  "subject": "Matemática",
+  "chapter": "Estatística Descritiva",
+  "title": "Média com pesos",
+  "concept": "Multiplique cada tempo pelo número de pacientes.",
+  "steps": [
+   "15·2 = 30; 20·2 = 40; 25·1 = 25; 30·2 = 60; 35·1 = 35; 40·1 = 40; 45·0 = 0; 50·1 = 50.",
+   "Soma: 280 dias.",
+   "Pacientes: 2 + 2 + 1 + 2 + 1 + 1 + 0 + 1 = 10.",
+   "280 ÷ 10 = 28 dias.",
+   "Alternativa C."
+  ],
+  "trap": "Fazer a média dos tempos sem olhar os pacientes: (15 + 20 + ... + 50) ÷ 8 = 32,5.",
+  "retrieval": [
+   "Qual é a mediana?",
+   "Por que o 45 não muda a soma?"
+  ],
+  "transfer": "Exercício autoral: dois alunos tiraram 6 e um tirou 9. Qual é a média?",
+  "criteria": [
+   "(12 + 9) ÷ 3.",
+   "7."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "25 dias."
+   },
+   {
+    "id": "b",
+    "text": "27 dias."
+   },
+   {
+    "id": "c",
+    "text": "28 dias."
+   },
+   {
+    "id": "d",
+    "text": "30 dias."
+   }
+  ],
+  "pages": [
+   38
+  ],
+  "statement": "A assistente social de uma empresa usou a tabela seguinte para registrar o tempo necessário de afastamento das atividades laborais para funcionárias submetidas à histerectomia.\n\nTempo de afastamento (dias) e número de pacientes:\n• 15 dias: 2\n• 20 dias: 2\n• 25 dias: 1\n• 30 dias: 2\n• 35 dias: 1\n• 40 dias: 1\n• 45 dias: 0\n• 50 dias: 1\n\nAo apresentar esses dados em uma reunião, ela pontuou que, em média, uma funcionária submetida ao procedimento necessita ficar afastada por:",
+  "statementComplete": true
+ },
+ {
+  "number": 59,
+  "topicId": "mat_dados_probabilidade",
+  "subject": "Matemática",
+  "chapter": "Introdução às Probabilidades",
+  "title": "Só entre os fumantes",
+  "concept": "Quando se sabe algo antes, o total muda.",
+  "steps": [
+   "Fumantes: 300 − 120 = 180. Esse é o novo total.",
+   "Mulheres são o dobro dos homens: 60 homens e 120 mulheres.",
+   "Homens que não usam o aromatizado: 60 − 15 = 45.",
+   "45 ÷ 180 = 1/4.",
+   "Alternativa B."
+  ],
+  "trap": "Dividir por 300 e achar 3/20, a alternativa A. Já se sabe que a pessoa é fumante.",
+  "retrieval": [
+   "O dado dos 80 homens a menos foi usado?",
+   "Quantos homens há na pesquisa?"
+  ],
+  "transfer": "Exercício autoral: entre os fumantes, qual é a chance de sair uma mulher?",
+  "criteria": [
+   "120 ÷ 180.",
+   "2/3."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "3/20"
+   },
+   {
+    "id": "b",
+    "text": "1/4"
+   },
+   {
+    "id": "c",
+    "text": "1/3"
+   },
+   {
+    "id": "d",
+    "text": "3/5"
+   }
+  ],
+  "pages": [
+   39
+  ],
+  "statement": "Em uma pesquisa sobre hábitos de saúde, foram entrevistados 300 adolescentes, entre homens e mulheres, para verificar o consumo de cigarros aromatizados e dos cigarros industrializados comuns, não tendo interseção entre os consumidores desses dois produtos. Após a pesquisa, os seguintes dados foram levantados:\n\n• Há 80 homens a menos do que mulheres na pesquisa.\n• 120 pessoas não fumam.\n• Dentre os homens fumantes, 15 deles consomem apenas o cigarro aromatizado.\n• O número de mulheres fumantes é o dobro do número de homens fumantes.\n\nUma das pessoas será sorteada para realizar alguns exames. Sabendo-se que essa pessoa é fumante, a probabilidade de que seja um homem que não consome cigarro aromatizado é:",
+  "statementComplete": true
+ },
+ {
+  "number": 60,
+  "topicId": "mat_log_exponenciais",
+  "subject": "Matemática",
+  "chapter": "Modelagem Exponencial de Problemas",
+  "title": "Quando chega a quinhentos",
+  "concept": "Isole a exponencial e aplique o logaritmo natural.",
+  "steps": [
+   "500 = 800 ÷ (200 · e^(−0,24t) + 1). Então 200 · e^(−0,24t) + 1 = 1,6.",
+   "e^(−0,24t) = 0,6 ÷ 200 = 0,003 = 3 · 10⁻³.",
+   "Aplique ln: −0,24t = 1,1 − 3 · 2,3 = −5,8.",
+   "t = 5,8 ÷ 0,24 ≈ 24,2 dias: entre 22 e 26.",
+   "Alternativa D."
+  ],
+  "trap": "Usar regra de três: 40 em 10 dias, 500 em 125. O crescimento não é proporcional.",
+  "retrieval": [
+   "O que acontece com P quando t fica muito grande?",
+   "Por que a curva tem forma de S?"
+  ],
+  "transfer": "Exercício autoral: resolva e^(−0,5t) = 0,01, com ln 10 = 2,3.",
+  "criteria": [
+   "−0,5t = −4,6.",
+   "t = 9,2."
+  ],
+  "difficulty": "hard",
+  "options": [
+   {
+    "id": "a",
+    "text": "13 < T < 16"
+   },
+   {
+    "id": "b",
+    "text": "16 < T < 19"
+   },
+   {
+    "id": "c",
+    "text": "19 < T < 22"
+   },
+   {
+    "id": "d",
+    "text": "22 < T < 26"
+   }
+  ],
+  "pages": [
+   39
+  ],
+  "statement": "Em um estudo de microbiologia, o cultivo de uma população de microrganismos em um béquer está sendo monitorado ao longo do tempo. Nessa cultura, no instante inicial, havia quatro microrganismos e, após dez dias, a quantidade aumentou para quarenta microrganismos, porém, devido a limitações de alimento, espaço etc., o limite teórico dessa população é de oitocentos microrganismos. A figura a seguir mostra a curva de crescimento da cultura, que relaciona população (P), em número de microrganismos, e o tempo (t), em dias, de acordo com a função:\n\nP = 800 ÷ (200 · e^(–0,24t) + 1)\n\n(Gráfico ilustrativo e fora de escala, na figura.)\n\nDados: ln (3) = 1,1; ln (10) = 2,3.\n\nO instante T em que essa população atingirá quinhentos microrganismos está compreendido no intervalo:",
+  "statementComplete": true
+ }
+]
