@@ -587,3 +587,35 @@ reduzidas (`scripts/reduzir-malha-visual.mjs`).
   (https://sketchfab.com/3d-models/bicycle-dynamo-9ac5e2f90cd147668588006debc10a38).
 - `transformador-rua.glb`: "Electric Transformer", de farooq.smurf
   (https://sketchfab.com/3d-models/electric-transformer-b70521547a5e4156afa72d49a162ce08).
+- `vela.glb` *: "Candles", de thegraphicsgeek
+  (https://sketchfab.com/3d-models/candles-92bb9f59fd9046b1beb9dca6b21489e2).
+- `transito.glb`: "Blind spot traffic mirror", de guru2fifa
+  (https://sketchfab.com/3d-models/blind-spot-traffic-mirror-6b7baf381f6c45ef8d92411e0467492b).
+- `lupa.glb`: "11th - Mystery // Lupa Antigua", de Ringo Gunther
+  (https://sketchfab.com/3d-models/11th-mystery-lupa-antigua-a4e4732471094091a83da1722e326dbe).
+- `oculos.glb`: "Glasses", de Anthony Yanez
+  (https://sketchfab.com/3d-models/glasses-6167fb73abe94fbda810020123d0dbdc).
+- `microscopio.glb`: "Microscope", de Eugen Vahrushin
+  (https://sketchfab.com/3d-models/microscope-9562226299a045bab13c3d66f8593208).
+- `telescopio.glb`: "Brass refracting telescope on a wooden mounting", de Azura_SQ
+  (https://sketchfab.com/3d-models/brass-refracting-telescope-on-a-wooden-mounting-c7ae07b0e315429b9a3a29af6354cc48).
+- `binoculo.glb`: "Binoculars "Б-8"  USSR 1935г", de Gonya
+  (https://sketchfab.com/3d-models/binoculars-8-ussr-1935-063c8a88876040959c7d99bdf1ece98d).
+- `caixa-som.glb`: "Classic Wooden Speaker", de Ponam
+  (https://sketchfab.com/3d-models/classic-wooden-speaker-afb232701a04497fa1bb9b5b8ef40f1f).
+- `radio-antigo.glb` *: "VINTAGE RETRO RADIO", de Pavlo_Holubov
+  (https://sketchfab.com/3d-models/vintage-retro-radio-26fb0de1015d4570bac28cd8b1fb0a62).
+- `microondas.glb`: "Microwave Oven", de MustafaYerebasmaz
+  (https://sketchfab.com/3d-models/microwave-oven-3421e492257f40959859104f46128304).
+- `violao.glb`: "Acoustic Guitar", de Charlie Tinley
+  (https://sketchfab.com/3d-models/acoustic-guitar-db3fb7771099477cabbafe2aee3a99f7).
+- `clarinete.glb`: "Clarinete_Asdrubal Piedra", de asdrubalpc14
+  (https://sketchfab.com/3d-models/clarinete-asdrubal-piedra-b4c3e0ff6778499191dea965d71e8c8f).
+- `megafone.glb`: "Megaphone", de TegnoGenial
+  (https://sketchfab.com/3d-models/megaphone-5fe0c5c794d54befb66793bc3d6dc12b).
+- `taca.glb`: "Wine Glass", de Gamedirection
+  (https://sketchfab.com/3d-models/wine-glass-480cfc5b09ce4a1bb6b262e3686077c7).
+- `flauta-doce.glb`: "Human Flute V1", de LillyPilly_Models
+  (https://sketchfab.com/3d-models/human-flute-v1-1c3c9e1e4e9440fa985ae998b7f01e51).
+- `ambulancia.glb`: "Shvan '92 Ambulance - Low Poly model", de Daniel Zhabotinsky
+  (https://sketchfab.com/3d-models/shvan-92-ambulance-low-poly-model-2856dd3c61f940909dced9a5c0379484).

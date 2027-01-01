@@ -1,0 +1,59 @@
+import * as THREE from 'three';
+import type { Lugar, Mergulho } from '../tipos';
+import { v3, type Vivo } from '../vivo';
+import { chao, criatura, poeira, vista } from '../pecasGenetica';
+import { placar } from '../pecasMecanica';
+import { trecho } from '../pecasGas';
+import { fase } from '../pecasCarga';
+import { cota } from '../pecasOtica';
+import { ar, corda, ONDA_A, ONDA_B, ONDA_C, ONDA_D, objeto, pontos } from '../pecasOnda';
+
+const { PI, sin, cos } = Math, plano = vista(15, 12, 10.2, [5.5, -1.1, 0]);
+const VIDRO = { cor: '#cfeaff', opaco: .12, denso: true, contorno: 1.2, borda: '#ffffff', lustro: 1.8, relevo: 0, lado: THREE.DoubleSide } as const;
+/** Tubo de vidro deitado, com o ar e o desenho da vibração dentro. `fechado` tampa a esquerda; `q` conta os quartos de onda. */
+function tubo(v: Vivo, x0: number, L: number, y: number, r: number, q: number, fechado: boolean, cor: string, n = 420) {
+  v.malha(new THREE.CylinderGeometry(r, r, L, 60, 1, true).rotateZ(PI / 2), VIDRO, { em: [x0 + L / 2, y, 0], ordem: 13 }); if (fechado) v.malha(new THREE.CylinderGeometry(r * 1.06, r * 1.06, .09, 60).rotateZ(PI / 2), { cor: '#b0784a', mancha: '#7a4c2c', manchas: .6, relevo: .1, contorno: .5 }, { em: [x0 - .04, y, 0] });
+  const A = ar(v, x0 + .04, x0 + L - .04, y, r * 1.5, r * 1.3, n, '#cfeaff', .02), C = [1, -1].map(() => corda(v, x0, x0 + L, { cor, r: .024, z: .05 })), D = (x: number) => { const s = (x - x0) / L * q * PI / 2; return fechado ? sin(s) : cos(s); }, N: number[] = []; for (let i = 0; i <= q; i++) if (fechado ? i % 2 === 0 : i % 2 === 1) N.push(x0 + L * i / q); const P = pontos(v, N.length, ONDA_C, .075);
+  return Object.assign((fi: number, k = 1) => { const c = cos(fi); A(x => .13 * k * L / (q * 2.2) * D(x) * c); C[0](x => y + r * .8 * D(x) * k); C[1](x => y - r * .8 * D(x) * k); N.forEach((x, i) => P(i, v3(x, y, .12))); }, { N, D });
+}
+const aberto: Lugar = v => {
+  chao(v, -2.95, '#4c4038', '#30261f'); const po = poeira(v, 80, '#ffe8c8', .016), x0 = 4.0, L = 3.9, y = -.95, T = tubo(v, x0, L, y, .42, 2, false, ONDA_A, 620), m = cota(v, ['L = λ/2'], '#ffffff', .26, 6), g = v.grupoVazio({ em: [5.95, -2.35, .2], gira: [0, 0, -PI / 2] }); criatura(v, 'flauta-doce', 3.6, { pai: g }, { relevo: .02, contorno: .4, lustro: 1 }); v.ponto('v', () => v3(x0, y + .36, 0)); v.ponto('n', () => v3(x0 + L / 2, y + .05, .1)); v.ponto('w', () => v3(x0 + L, y + .36, 0)); return t => { po(t); T(2.6 * t); m(x0, x0 + L, y - .72); };
+};
+const fechado: Lugar = v => {
+  chao(v, -3.0, '#3a3a5a', '#24243e'); const po = poeira(v, 80, '#e4e0ff', .016), x0 = 4.1, L = 3.6, Y = [-.6, -2.05], A = tubo(v, x0, L, Y[0], .38, 2, false, ONDA_A), B = tubo(v, x0, L, Y[1], .38, 1, true, ONDA_B), P = [placar(v, ['aberto, 50 cm: 340 Hz'], .24, ONDA_A, 13), placar(v, ['fechado, 50 cm: 170 Hz'], .24, ONDA_B, 13)]; v.ponto('t', () => v3(x0, Y[1] + .4, 0)); v.ponto('b', () => v3(x0 + L, Y[1] + .35, 0)); v.ponto('a', () => v3(x0 + L / 2, Y[0] + .05, .1)); return t => { po(t); A(4 * t); B(2 * t); P.forEach((q, i) => q(0, v3(x0 + L / 2, Y[i] - .6, .3))); };
+};
+const impares: Lugar = v => {
+  chao(v, -3.1, '#2f4a3a', '#1c3024'); const po = poeira(v, 70, '#dcffe8', .016), x0 = 4.3, L = 3.4, Y = [-.4, -1.4, -2.4], K = [ONDA_A, ONDA_B, ONDA_D], A = Y.map((y, i) => tubo(v, x0, L, y, .3, 2 * i + 1, true, K[i], 300)), P = ['f', '3f', '5f'].map((s, i) => placar(v, [s], .3, K[i], 2)); 'abc'.split('').forEach((c, i) => v.ponto(c, () => v3(x0 + L * .5, Y[i] + .28, 0))); return t => { po(t); A.forEach((a, i) => a(1.4 * (2 * i + 1) * t)); P.forEach((q, i) => q(0, v3(x0 + L + .32, Y[i], .2))); };
+};
+const furos: Lugar = v => {
+  chao(v, -2.95, '#4a3448', '#2c1f2c'); const po = poeira(v, 80, '#ffe0f4', .016), x0 = 4.0, L = 4.0, y = -1.2, r = .36; v.malha(new THREE.CylinderGeometry(r, r, L, 60, 1, true).rotateZ(PI / 2), { ...VIDRO, cor: '#ffdca8' }, { em: [x0 + L / 2, y, 0], ordem: 13 }); const H = [.5, .6, .7, .8], T = H.map(h => v.malha(new THREE.CylinderGeometry(.1, .1, .1, 30), { cor: '#c8743a', lustro: 1, contorno: .5, relevo: 0 }, { em: [x0 + L * h, y + r + .03, 0] })); H.forEach(h => v.malha(new THREE.TorusGeometry(.12, .02, 12, 40).rotateX(PI / 2), { cor: '#fff2c4', luz: .5, contorno: 0, relevo: 0 }, { em: [x0 + L * h, y + r, 0] })); const ate = { value: 9 }, C = [1, -1].map(() => corda(v, x0, x0 + L, { contorno: 0, uniforms: { ate }, cabeca: 'uniform float ate;', pinta: 'if (vP.x > ate) discard;', cor: ONDA_A, r: .026, z: .05 })), N = pontos(v, 1, ONDA_C, .09), m = cota(v, ['coluna de ar'], '#ffffff', .24, 9), P = placar(v, ['tampados: 340 Hz', 'um aberto: 425 Hz', 'quatro abertos: 680 Hz'], .28, '#ffffff', 13); let X = x0 + L; v.ponto('f', () => v3(X, y + r + .1, 0)); v.ponto('n', () => v3((x0 + X) / 2, y + .08, .1));
+  return t => { po(t); const u = fase(t, 12, .0), k = [trecho(u, .24, .3), trecho(u, .58, .62), trecho(u, .58, .62), trecho(u, .58, .62)], z = 1 - trecho(u, .95, 1), l = 1 - .2 * k[0] * z - .3 * k[1] * z; X = x0 + L * l; T.forEach((o, i) => { const q = (i === 3 ? k[0] : k[1]) * z; o.position.y = y + r + .03 + .45 * q; }); const D = (x: number) => r * .8 * cos(PI * (x - x0) / (X - x0)) * (.55 + .45 * cos(3 / l * t)); ate.value = X; C[0](x => y + D(x)); C[1](x => y - D(x)); N(0, v3((x0 + X) / 2, y, .12)); m(x0, X, y - .68); P(l > .9 ? 0 : l > .65 ? 1 : 2, v3(5.95, -2.65, .4)); };
+};
+const regua: Lugar = v => {
+  chao(v, -3.05, '#1f3a5a', '#132640'); const po = poeira(v, 80, '#cfe8ff', .016), X = 5.9, topo = -.15, H = 2.75, R = .42; v.malha(new THREE.CylinderGeometry(R, R, H, 70, 1, true), VIDRO, { em: [X, topo - H / 2, 0], ordem: 13 }); const A = v.malha(new THREE.CylinderGeometry(R * .96, R * .96, 1, 60).translate(0, -.5, 0), { cor: '#2f8fd0', opaco: .5, denso: true, contorno: .7, borda: '#d8f4ff', lustro: 1.4, relevo: 0 }, { ordem: 12 }); objeto(v, 'caixa-som', 1.15, [4.75, -.72, 0], PI / 2 - .5); v.malha(new THREE.BoxGeometry(.7, 2.3, .6), { cor: '#9a7450', mancha: '#6a4c32', manchas: .6, relevo: .12, grao: 3, contorno: .4 }, { em: [4.75, -1.9, -.1] }); const ate = { value: 9 }, C = [1, -1].map(() => { const c = corda(v, 0, 2.6, { contorno: 0, uniforms: { ate }, cabeca: 'uniform float ate;', pinta: 'if (vP.x > ate) discard;', cor: ONDA_A, r: .026, z: .05, n: 200 }); c.M.rotation.z = -PI / 2; c.M.position.set(X, topo, 0); return c; }), P = placar(v, ['20 cm: soa forte', 'entre eles: quase mudo', '60 cm: soa forte'], .28, '#ffffff', 13), N = pontos(v, 2, ONDA_C, .08), q = .8, l1 = q; let h = .8; v.ponto('b', () => v3(X + R, topo, 0)); v.ponto('n', () => v3(X + .25, topo - h, .3));
+  return t => { po(t); const u = fase(t, 13, .13), a = trecho(u, .3, .58), z = trecho(u, .93, 1); h = l1 * (1 + 2 * (a - z)); const e = h / l1, perto = Math.max(Math.exp(-(((e - 1) / .22) ** 2)), Math.exp(-(((e - 3) / .22) ** 2))); A.position.set(X, topo - h, 0); A.scale.y = H - h; ate.value = h; const f = (x: number) => x < h ? R * .78 * (.12 + .88 * perto) * sin(PI / 2 * (h - x) / l1) : 0; C[0](f); C[1](x => -f(x)); N(0, v3(X, topo - h, .1)); N(1, v3(X, topo - l1, .1), e > 2.7 ? 1 : 0); P(e < 1.3 ? 0 : e < 2.7 ? 1 : 2, v3(7.35, -1.55, .3), .82); };
+};
+
+export const tubosSonoros: Mergulho = {
+  id: 'summary-fisica-ondas-estacionarias-em-tubos', materia: 'fisica', orgaos: ['flauta-doce', 'caixa-som'], nome: 'A nota dentro do tubo',
+  atos: [
+    { trilho: 'Aberto', quando: 'Ao soprar a flauta', onde: 'Num tubo com duas bocas', titulo: ['Livre nas duas pontas,', 'parado no meio.'], tom: 'bancada', lugar: aberto, dura: 7, planos: plano, retrato: .5,
+      texto: 'Aqui quem vibra é o ar. Na boca aberta ele se move à vontade: ventre. Com duas bocas, há dois ventres e um nó no meio. Entre dois ventres cabe meia onda, então λ = 2L e f = v/2L, igual à corda. Cabem todos os múltiplos: f, 2f, 3f. As linhas amarelas são um gráfico; o ar vibra ao longo do tubo.',
+      gancho: 'E se eu tampar uma ponta?', rotulos: [{ t: 'Ventre', em: 'v', d: 4, nota: 'Boca aberta: o ar entra e sai livremente.' }, { t: 'Nó', em: 'n', d: 4, nota: 'O ar não sai do lugar, mas é onde mais se aperta.' }, { t: 'Ventre', em: 'w', d: 4, nota: 'A outra boca: por aqui o som também escapa.' }] },
+    { trilho: 'Fechado', quando: 'Ao tampar uma boca', onde: 'No mesmo comprimento', titulo: ['O mesmo tubo.', 'Uma oitava abaixo.'], tom: 'noite', lugar: fechado, dura: 8, planos: plano, retrato: .5,
+      texto: 'Na ponta tampada o ar não tem para onde ir: é um nó. Na aberta, um ventre. De um nó ao ventre vizinho cabe só um quarto de onda, então λ = 4L e f = v/4L. Com 50 cm, o aberto dá 340 Hz e o fechado dá 170. Tampar uma ponta derruba a nota à metade. É o truque dos tubos graves do órgão.',
+      gancho: 'E os harmônicos dele?', rotulos: [{ t: 'Nó no meio', em: 'a', d: 4, nota: 'No aberto, cada metade guarda um quarto de onda.' }, { t: 'Ponta tampada', em: 't', d: 4, nota: 'O ar fica preso contra a tampa: nó obrigatório.' }, { t: 'Ponta aberta', em: 'b', d: 4, nota: 'É um ventre: aqui o ar balança ao máximo.' }],
+      previsao: { pergunta: 'Um tubo fechado tem fundamental de 100 Hz. A próxima nota que ele aceita é…', opcoes: ['200 Hz', '300 Hz'], certa: 1, porque: 'Só cabem números ímpares de quartos de onda: 1, 3, 5.' } },
+    { trilho: 'Só ímpares', quando: 'Com um, três e cinco', onde: 'Em tubos fechados iguais', titulo: ['Um quarto, três quartos.', 'Dois, nunca.'], tom: 'campo', lugar: impares, dura: 8, planos: plano, retrato: .5,
+      texto: 'Uma ponta exige nó; a outra, ventre. Dois quartos de onda terminariam em nó dos dois lados, e a boca aberta não aceita. Por isso só cabem 1, 3, 5 quartos: f = n·v/4L, com n ímpar. O clarinete se comporta assim, e dá aquele som mais oco. Flauta é aberta e tem todos os harmônicos.',
+      gancho: 'Como a flauta muda de nota?', rotulos: [{ t: 'Um quarto', em: 'a', d: 4, nota: 'O fundamental: o λ é quatro vezes o tubo.' }, { t: 'Três quartos', em: 'b', d: 4, nota: 'O terceiro harmônico. O segundo não existe aqui.' }, { t: 'Cinco quartos', em: 'c', d: 4, nota: 'O quinto harmônico: cinco vezes a frequência.' }] },
+    { trilho: 'Os furos', quando: 'Ao levantar os dedos', onde: 'Ao longo do tubo', titulo: ['O furo aberto', 'é a nova ponta.'], tom: 'tarde', lugar: furos, dura: 12, planos: plano, retrato: .5,
+      texto: 'Um furo aberto deixa o ar escapar, e ali nasce um ventre. A coluna que vibra acaba nesse ponto, mais curta, e a nota sobe. Com metade da coluna, o dobro da frequência. A temperatura também conta: no ar quente o som corre mais, e f = v/2L cresce. Por isso a orquestra se aquece antes de afinar.',
+      gancho: 'Dá para medir o som com um tubo?', rotulos: [{ t: 'Fim da coluna', em: 'f', d: 4, nota: 'Daqui em diante o tubo não participa da nota.' }, { t: 'Nó', em: 'n', d: 4, nota: 'Ele fica sempre no meio da parte que vibra.' }] },
+    { trilho: 'A régua', quando: 'Baixando a água', onde: 'Num tubo com água', titulo: ['Dois estouros de som', 'e sai a velocidade.'], tom: 'ceu', lugar: regua, dura: 13, planos: plano, retrato: .5,
+      texto: 'A caixa toca 425 Hz. A água faz a tampa, e descê-la alonga o tubo. O som fica forte com 20 cm de ar e de novo com 60 cm. Entre as duas ressonâncias há meia onda: 40 cm. Logo λ = 80 cm, e v = 0,80 × 425 = 340 m/s. Usar a diferença evita erro: o ventre fica um pouco para fora da boca.',
+      gancho: '', rotulos: [{ t: 'Boca aberta', em: 'b', d: 4, nota: 'Ventre nas duas ressonâncias: o som sai por aqui.' }, { t: 'Nível da água', em: 'n', d: 4, nota: 'Age como tampa: é sempre um nó da vibração.' }],
+      previsao: { pergunta: 'Duas ressonâncias seguidas ficam a 25 cm uma da outra. O λ é de…', opcoes: ['50 cm', '100 cm'], certa: 0, porque: 'De uma ressonância à seguinte entra meia onda a mais.' } },
+  ],
+  fecho: 'Tubo aberto: f = n·v/2L, com todos os harmônicos. Tubo fechado: f = n·v/4L, só com n ímpar, e a nota mais grave é metade da do aberto.',
+};
