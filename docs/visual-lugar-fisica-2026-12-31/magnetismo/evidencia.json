@@ -1,0 +1,440 @@
+[
+ {
+  "id": "summary-fisica-analise-de-forca-magnetica-em-fios-percorridos-por-correntes-continuas",
+  "tela": "1366x900",
+  "tema": "caderno",
+  "movimentoReduzido": true,
+  "cenaSeMexe": false,
+  "errosNoConsole": [
+   "WebSocket connection to 'ws://localhost:24678/?token=vZYOKIXTUMZr' failed: Error during WebSocket handshake: Unexpected response code: 400",
+   "[vite] failed to connect to websocket (Error: WebSocket closed without opened.). ",
+   "WebSocket closed without opened."
+  ],
+  "falhasDeRede": [],
+  "atos": 5,
+  "trocaDeAto": true,
+  "testar": true,
+  "reconstruir": true,
+  "explorar": true,
+  "canvasMantido": true,
+  "vazaDeLado": false
+ },
+ {
+  "id": "summary-fisica-analise-de-forca-magnetica-em-fios-percorridos-por-correntes-continuas",
+  "tela": "390x844",
+  "tema": "caderno",
+  "movimentoReduzido": true,
+  "cenaSeMexe": false,
+  "errosNoConsole": [
+   "WebSocket connection to 'ws://localhost:24678/?token=vZYOKIXTUMZr' failed: Error during WebSocket handshake: Unexpected response code: 400",
+   "[vite] failed to connect to websocket (Error: WebSocket closed without opened.). ",
+   "WebSocket closed without opened."
+  ],
+  "falhasDeRede": [],
+  "atos": 5,
+  "trocaDeAto": true,
+  "testar": true,
+  "reconstruir": true,
+  "explorar": true,
+  "canvasMantido": true,
+  "vazaDeLado": false
+ },
+ {
+  "id": "summary-fisica-analise-de-forca-magnetica-em-fios-percorridos-por-correntes-continuas",
+  "tela": "834x1112",
+  "tema": "caderno",
+  "movimentoReduzido": false,
+  "cenaSeMexe": true,
+  "errosNoConsole": [
+   "WebSocket connection to 'ws://localhost:24678/?token=vZYOKIXTUMZr' failed: Error during WebSocket handshake: Unexpected response code: 400",
+   "[vite] failed to connect to websocket (Error: WebSocket closed without opened.). ",
+   "WebSocket closed without opened."
+  ],
+  "falhasDeRede": []
+ },
+ {
+  "id": "summary-fisica-analise-de-forca-magnetica-em-fios-percorridos-por-correntes-continuas",
+  "tela": "834x1112",
+  "tema": "noite",
+  "movimentoReduzido": true,
+  "cenaSeMexe": false,
+  "errosNoConsole": [
+   "WebSocket connection to 'ws://localhost:24678/?token=vZYOKIXTUMZr' failed: Error during WebSocket handshake: Unexpected response code: 400",
+   "[vite] failed to connect to websocket (Error: WebSocket closed without opened.). ",
+   "WebSocket closed without opened."
+  ],
+  "falhasDeRede": [],
+  "atos": 5,
+  "trocaDeAto": true,
+  "testar": true,
+  "reconstruir": true,
+  "explorar": true,
+  "canvasMantido": true,
+  "vazaDeLado": false
+ },
+ {
+  "id": "summary-fisica-campo-magnetico-devido-a-corrente-em-fio-reto-e-espira-descricao-vetorial-e-aplicacoes",
+  "tela": "1366x900",
+  "tema": "caderno",
+  "movimentoReduzido": true,
+  "cenaSeMexe": false,
+  "errosNoConsole": [
+   "WebSocket connection to 'ws://localhost:24678/?token=vZYOKIXTUMZr' failed: Error during WebSocket handshake: Unexpected response code: 400",
+   "[vite] failed to connect to websocket (Error: WebSocket closed without opened.). ",
+   "WebSocket closed without opened."
+  ],
+  "falhasDeRede": [],
+  "atos": 6,
+  "trocaDeAto": true,
+  "testar": true,
+  "reconstruir": true,
+  "explorar": true,
+  "canvasMantido": true,
+  "vazaDeLado": false
+ },
+ {
+  "id": "summary-fisica-campo-magnetico-devido-a-corrente-em-fio-reto-e-espira-descricao-vetorial-e-aplicacoes",
+  "tela": "390x844",
+  "tema": "caderno",
+  "movimentoReduzido": true,
+  "cenaSeMexe": false,
+  "errosNoConsole": [
+   "WebSocket connection to 'ws://localhost:24678/?token=vZYOKIXTUMZr' failed: Error during WebSocket handshake: Unexpected response code: 400",
+   "[vite] failed to connect to websocket (Error: WebSocket closed without opened.). ",
+   "WebSocket closed without opened."
+  ],
+  "falhasDeRede": [],
+  "atos": 6,
+  "trocaDeAto": true,
+  "testar": true,
+  "reconstruir": true,
+  "explorar": true,
+  "canvasMantido": true,
+  "vazaDeLado": false
+ },
+ {
+  "id": "summary-fisica-campo-magnetico-devido-a-corrente-em-fio-reto-e-espira-descricao-vetorial-e-aplicacoes",
+  "tela": "834x1112",
+  "tema": "caderno",
+  "movimentoReduzido": false,
+  "cenaSeMexe": true,
+  "errosNoConsole": [
+   "WebSocket connection to 'ws://localhost:24678/?token=vZYOKIXTUMZr' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED",
+   "[vite] failed to connect to websocket (Error: WebSocket closed without opened.). ",
+   "WebSocket closed without opened."
+  ],
+  "falhasDeRede": []
+ },
+ {
+  "id": "summary-fisica-campo-magnetico-devido-a-corrente-em-fio-reto-e-espira-descricao-vetorial-e-aplicacoes",
+  "tela": "834x1112",
+  "tema": "noite",
+  "movimentoReduzido": true,
+  "cenaSeMexe": false,
+  "errosNoConsole": [
+   "WebSocket connection to 'ws://localhost:24678/?token=vZYOKIXTUMZr' failed: Error during WebSocket handshake: Unexpected response code: 400",
+   "[vite] failed to connect to websocket (Error: WebSocket closed without opened.). ",
+   "WebSocket closed without opened."
+  ],
+  "falhasDeRede": [],
+  "atos": 6,
+  "trocaDeAto": true,
+  "testar": true,
+  "reconstruir": true,
+  "explorar": true,
+  "canvasMantido": true,
+  "vazaDeLado": false
+ },
+ {
+  "id": "summary-fisica-forca-magnetica-e-analise-de-lancamentos-de-cargas-em-um-campo-magnetico-uniforme",
+  "tela": "1366x900",
+  "tema": "caderno",
+  "movimentoReduzido": true,
+  "cenaSeMexe": false,
+  "errosNoConsole": [
+   "WebSocket connection to 'ws://localhost:24678/?token=vZYOKIXTUMZr' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED",
+   "[vite] failed to connect to websocket (Error: WebSocket closed without opened.). ",
+   "WebSocket closed without opened."
+  ],
+  "falhasDeRede": [],
+  "atos": 5,
+  "trocaDeAto": true,
+  "testar": true,
+  "reconstruir": true,
+  "explorar": true,
+  "canvasMantido": true,
+  "vazaDeLado": false
+ },
+ {
+  "id": "summary-fisica-forca-magnetica-e-analise-de-lancamentos-de-cargas-em-um-campo-magnetico-uniforme",
+  "tela": "390x844",
+  "tema": "caderno",
+  "movimentoReduzido": true,
+  "cenaSeMexe": false,
+  "errosNoConsole": [
+   "WebSocket connection to 'ws://localhost:24678/?token=vZYOKIXTUMZr' failed: Error during WebSocket handshake: Unexpected response code: 400",
+   "[vite] failed to connect to websocket (Error: WebSocket closed without opened.). ",
+   "WebSocket closed without opened."
+  ],
+  "falhasDeRede": [],
+  "atos": 5,
+  "trocaDeAto": true,
+  "testar": true,
+  "reconstruir": true,
+  "explorar": true,
+  "canvasMantido": true,
+  "vazaDeLado": false
+ },
+ {
+  "id": "summary-fisica-forca-magnetica-e-analise-de-lancamentos-de-cargas-em-um-campo-magnetico-uniforme",
+  "tela": "834x1112",
+  "tema": "caderno",
+  "movimentoReduzido": false,
+  "cenaSeMexe": true,
+  "errosNoConsole": [
+   "WebSocket connection to 'ws://localhost:24678/?token=vZYOKIXTUMZr' failed: Error during WebSocket handshake: Unexpected response code: 400",
+   "[vite] failed to connect to websocket (Error: WebSocket closed without opened.). ",
+   "WebSocket closed without opened."
+  ],
+  "falhasDeRede": []
+ },
+ {
+  "id": "summary-fisica-forca-magnetica-e-analise-de-lancamentos-de-cargas-em-um-campo-magnetico-uniforme",
+  "tela": "834x1112",
+  "tema": "noite",
+  "movimentoReduzido": true,
+  "cenaSeMexe": false,
+  "errosNoConsole": [
+   "WebSocket connection to 'ws://localhost:24678/?token=vZYOKIXTUMZr' failed: Error during WebSocket handshake: Unexpected response code: 400",
+   "[vite] failed to connect to websocket (Error: WebSocket closed without opened.). ",
+   "WebSocket closed without opened."
+  ],
+  "falhasDeRede": [],
+  "atos": 5,
+  "trocaDeAto": true,
+  "testar": true,
+  "reconstruir": true,
+  "explorar": true,
+  "canvasMantido": true,
+  "vazaDeLado": false
+ },
+ {
+  "id": "summary-fisica-imas-campo-de-inducao-magnetico-devido-a-imas-e-campo-magnetico-terrestre",
+  "tela": "1366x900",
+  "tema": "caderno",
+  "movimentoReduzido": true,
+  "cenaSeMexe": false,
+  "errosNoConsole": [
+   "WebSocket connection to 'ws://localhost:24678/?token=vZYOKIXTUMZr' failed: Error during WebSocket handshake: Unexpected response code: 400",
+   "[vite] failed to connect to websocket (Error: WebSocket closed without opened.). ",
+   "WebSocket closed without opened."
+  ],
+  "falhasDeRede": [],
+  "atos": 5,
+  "trocaDeAto": true,
+  "testar": true,
+  "reconstruir": true,
+  "explorar": true,
+  "canvasMantido": true,
+  "vazaDeLado": false
+ },
+ {
+  "id": "summary-fisica-imas-campo-de-inducao-magnetico-devido-a-imas-e-campo-magnetico-terrestre",
+  "tela": "390x844",
+  "tema": "caderno",
+  "movimentoReduzido": true,
+  "cenaSeMexe": false,
+  "errosNoConsole": [
+   "WebSocket connection to 'ws://localhost:24678/?token=vZYOKIXTUMZr' failed: Error during WebSocket handshake: Unexpected response code: 400",
+   "[vite] failed to connect to websocket (Error: WebSocket closed without opened.). ",
+   "WebSocket closed without opened."
+  ],
+  "falhasDeRede": [],
+  "atos": 5,
+  "trocaDeAto": true,
+  "testar": true,
+  "reconstruir": true,
+  "explorar": true,
+  "canvasMantido": true,
+  "vazaDeLado": false
+ },
+ {
+  "id": "summary-fisica-imas-campo-de-inducao-magnetico-devido-a-imas-e-campo-magnetico-terrestre",
+  "tela": "834x1112",
+  "tema": "caderno",
+  "movimentoReduzido": false,
+  "cenaSeMexe": true,
+  "errosNoConsole": [
+   "WebSocket connection to 'ws://localhost:24678/?token=vZYOKIXTUMZr' failed: Error during WebSocket handshake: Unexpected response code: 400",
+   "[vite] failed to connect to websocket (Error: WebSocket closed without opened.). ",
+   "WebSocket closed without opened."
+  ],
+  "falhasDeRede": []
+ },
+ {
+  "id": "summary-fisica-imas-campo-de-inducao-magnetico-devido-a-imas-e-campo-magnetico-terrestre",
+  "tela": "834x1112",
+  "tema": "noite",
+  "movimentoReduzido": true,
+  "cenaSeMexe": false,
+  "errosNoConsole": [
+   "WebSocket connection to 'ws://localhost:24678/?token=vZYOKIXTUMZr' failed: Error during WebSocket handshake: Unexpected response code: 400",
+   "[vite] failed to connect to websocket (Error: WebSocket closed without opened.). ",
+   "WebSocket closed without opened."
+  ],
+  "falhasDeRede": [],
+  "atos": 5,
+  "trocaDeAto": true,
+  "testar": true,
+  "reconstruir": true,
+  "explorar": true,
+  "canvasMantido": true,
+  "vazaDeLado": false
+ },
+ {
+  "id": "summary-fisica-inducao-eletromagnetica-analise-da-corrente-induzida-em-geradores",
+  "tela": "1366x900",
+  "tema": "caderno",
+  "movimentoReduzido": true,
+  "cenaSeMexe": false,
+  "errosNoConsole": [
+   "WebSocket connection to 'ws://localhost:24678/?token=vZYOKIXTUMZr' failed: Error during WebSocket handshake: Unexpected response code: 400",
+   "[vite] failed to connect to websocket (Error: WebSocket closed without opened.). ",
+   "WebSocket closed without opened."
+  ],
+  "falhasDeRede": [],
+  "atos": 5,
+  "trocaDeAto": true,
+  "testar": true,
+  "reconstruir": true,
+  "explorar": true,
+  "canvasMantido": true,
+  "vazaDeLado": false
+ },
+ {
+  "id": "summary-fisica-inducao-eletromagnetica-analise-da-corrente-induzida-em-geradores",
+  "tela": "390x844",
+  "tema": "caderno",
+  "movimentoReduzido": true,
+  "cenaSeMexe": false,
+  "errosNoConsole": [
+   "WebSocket connection to 'ws://localhost:24678/?token=vZYOKIXTUMZr' failed: Error during WebSocket handshake: Unexpected response code: 400",
+   "[vite] failed to connect to websocket (Error: WebSocket closed without opened.). ",
+   "WebSocket closed without opened."
+  ],
+  "falhasDeRede": [],
+  "atos": 5,
+  "trocaDeAto": true,
+  "testar": true,
+  "reconstruir": true,
+  "explorar": true,
+  "canvasMantido": true,
+  "vazaDeLado": false
+ },
+ {
+  "id": "summary-fisica-inducao-eletromagnetica-analise-da-corrente-induzida-em-geradores",
+  "tela": "834x1112",
+  "tema": "caderno",
+  "movimentoReduzido": false,
+  "cenaSeMexe": true,
+  "errosNoConsole": [
+   "WebSocket connection to 'ws://localhost:24678/?token=vZYOKIXTUMZr' failed: Error during WebSocket handshake: Unexpected response code: 400",
+   "[vite] failed to connect to websocket (Error: WebSocket closed without opened.). ",
+   "WebSocket closed without opened."
+  ],
+  "falhasDeRede": []
+ },
+ {
+  "id": "summary-fisica-inducao-eletromagnetica-analise-da-corrente-induzida-em-geradores",
+  "tela": "834x1112",
+  "tema": "noite",
+  "movimentoReduzido": true,
+  "cenaSeMexe": false,
+  "errosNoConsole": [
+   "WebSocket connection to 'ws://localhost:24678/?token=vZYOKIXTUMZr' failed: Error during WebSocket handshake: Unexpected response code: 400",
+   "[vite] failed to connect to websocket (Error: WebSocket closed without opened.). ",
+   "WebSocket closed without opened."
+  ],
+  "falhasDeRede": [],
+  "atos": 5,
+  "trocaDeAto": true,
+  "testar": true,
+  "reconstruir": true,
+  "explorar": true,
+  "canvasMantido": true,
+  "vazaDeLado": false
+ },
+ {
+  "id": "summary-fisica-inducao-eletromagnetica-lei-de-lenz",
+  "tela": "1366x900",
+  "tema": "caderno",
+  "movimentoReduzido": true,
+  "cenaSeMexe": false,
+  "errosNoConsole": [
+   "WebSocket connection to 'ws://localhost:24678/?token=vZYOKIXTUMZr' failed: Error during WebSocket handshake: Unexpected response code: 400",
+   "[vite] failed to connect to websocket (Error: WebSocket closed without opened.). ",
+   "WebSocket closed without opened."
+  ],
+  "falhasDeRede": [],
+  "atos": 5,
+  "trocaDeAto": true,
+  "testar": true,
+  "reconstruir": true,
+  "explorar": true,
+  "canvasMantido": true,
+  "vazaDeLado": false
+ },
+ {
+  "id": "summary-fisica-inducao-eletromagnetica-lei-de-lenz",
+  "tela": "390x844",
+  "tema": "caderno",
+  "movimentoReduzido": true,
+  "cenaSeMexe": false,
+  "errosNoConsole": [
+   "WebSocket connection to 'ws://localhost:24678/?token=vZYOKIXTUMZr' failed: Error during WebSocket handshake: Unexpected response code: 400",
+   "[vite] failed to connect to websocket (Error: WebSocket closed without opened.). ",
+   "WebSocket closed without opened."
+  ],
+  "falhasDeRede": [],
+  "atos": 5,
+  "trocaDeAto": true,
+  "testar": true,
+  "reconstruir": true,
+  "explorar": true,
+  "canvasMantido": true,
+  "vazaDeLado": false
+ },
+ {
+  "id": "summary-fisica-inducao-eletromagnetica-lei-de-lenz",
+  "tela": "834x1112",
+  "tema": "caderno",
+  "movimentoReduzido": false,
+  "cenaSeMexe": true,
+  "errosNoConsole": [
+   "WebSocket connection to 'ws://localhost:24678/?token=vZYOKIXTUMZr' failed: Error during WebSocket handshake: Unexpected response code: 400",
+   "[vite] failed to connect to websocket (Error: WebSocket closed without opened.). ",
+   "WebSocket closed without opened."
+  ],
+  "falhasDeRede": []
+ },
+ {
+  "id": "summary-fisica-inducao-eletromagnetica-lei-de-lenz",
+  "tela": "834x1112",
+  "tema": "noite",
+  "movimentoReduzido": true,
+  "cenaSeMexe": false,
+  "errosNoConsole": [
+   "WebSocket connection to 'ws://localhost:24678/?token=vZYOKIXTUMZr' failed: Error during WebSocket handshake: Unexpected response code: 400",
+   "[vite] failed to connect to websocket (Error: WebSocket closed without opened.). ",
+   "WebSocket closed without opened."
+  ],
+  "falhasDeRede": [],
+  "atos": 5,
+  "trocaDeAto": true,
+  "testar": true,
+  "reconstruir": true,
+  "explorar": true,
+  "canvasMantido": true,
+  "vazaDeLado": false
+ }
+]
