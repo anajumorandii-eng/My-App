@@ -1,0 +1,2824 @@
+[
+ {
+  "number": 1,
+  "topicId": "por_texto",
+  "subject": "Português",
+  "chapter": "Os Dois Níveis da Leitura",
+  "title": "Duas mulheres na voz de um homem",
+  "concept": "Quem fala na letra escolhe como mostrar cada personagem.",
+  "steps": [
+   "Veja como ele descreve a atual: exige, só pensa em luxo, não tem consciência. Ele se sente cobrado e oprimido por ela.",
+   "Amélia chama o companheiro de “meu filho”: é maternal. Passa fome e acha bonito: é resignada.",
+   "B cai porque não há nada sobre vida sexual. C cai porque gostar de luxo não é ser empoderada.",
+   "D troca as duas: “você” é a exigente.",
+   "Alternativa A."
+  ],
+  "trap": "Marcar C por usar palavras de hoje. A letra só diz que a atual quer luxo.",
+  "retrieval": [
+   "Que expressão mostra o lado maternal de Amélia?",
+   "A opinião do homem é a mesma do autor?"
+  ],
+  "transfer": "Exercício autoral: “Meu chefe antigo nunca pedia nada; este quer relatório toda hora.” Como o narrador vê o chefe atual?",
+  "criteria": [
+   "Como alguém exigente.",
+   "A comparação favorece o antigo."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "A interlocutora do eu-lírico é uma figura opressora, ao passo que Amélia é maternal e resignada."
+   },
+   {
+    "id": "b",
+    "text": "A atual companheira é identificada como libertina e devassa, diferentemente da ex, casta e passiva."
+   },
+   {
+    "id": "c",
+    "text": "A mulher que dá título à canção configura-se como o ideal romântico, enquanto a outra é moderna e empoderada."
+   },
+   {
+    "id": "d",
+    "text": "A personagem feminina indicada no vocativo “você” é a companheira compreensiva, enquanto a outra é intolerante."
+   }
+  ],
+  "pages": [
+   3
+  ],
+  "statement": "Para responder à questão 01, pense na canção “Ai que Saudades da Amélia”, de Mário Lago e Ataulfo Alves. A letra tem direitos autorais e por isso não aparece inteira aqui. Resumo:\n\nUm homem fala com a companheira atual, a quem chama de “você”. Ele reclama que nunca viu tanta exigência, que ela só pensa em luxo e riqueza e quer tudo o que vê. Ele se diz “um pobre rapaz” e sente saudade de Amélia, a mulher anterior. Amélia passava fome ao lado dele e achava bonito não ter o que comer. Quando o via aborrecido, ela o chamava de “meu filho” e aceitava a situação. Amélia não tinha vaidade e, para ele, “era a mulher de verdade”.\n\nEssa letra de Mário Lago para uma popular canção brasileira de Ataulfo Alves confronta dois tipos de mulheres.\n\nAssinale a alternativa em que ocorre uma afirmação CORRETA a respeito desse confronto.",
+  "statementComplete": true
+ },
+ {
+  "number": 2,
+  "topicId": "por_texto",
+  "subject": "Português",
+  "chapter": "Gêneros não Verbais: Fundamentos de Leitura",
+  "title": "A sombra que não combina",
+  "concept": "Estereótipo é a ideia pronta que se repete sobre um grupo.",
+  "steps": [
+   "A mulher está vestida para o trabalho, mas a sombra mostra uma dona de casa com vassoura e panela.",
+   "A sombra representa o que esperam dela: o serviço doméstico.",
+   "Essa ideia fixa sobre a mulher é um estereótipo.",
+   "Protótipo é modelo inicial. Ubiquidade é estar em todo lugar. Equívoco é engano, termo amplo demais.",
+   "Alternativa D."
+  ],
+  "trap": "Marcar “protótipo” pela semelhança das palavras. Protótipo é o primeiro exemplar de um produto.",
+  "retrieval": [
+   "Por que a mulher parece preocupada?",
+   "O que a sombra mostra que o corpo não mostra?"
+  ],
+  "transfer": "Exercício autoral: um cartaz com um menino e a sombra dele de boneca proibida critica que ideia?",
+  "criteria": [
+   "A de que menino não pode brincar de boneca.",
+   "Também é um estereótipo."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "protótipo."
+   },
+   {
+    "id": "b",
+    "text": "equívoco."
+   },
+   {
+    "id": "c",
+    "text": "ubiquidade."
+   },
+   {
+    "id": "d",
+    "text": "estereótipo."
+   }
+  ],
+  "pages": [
+   4
+  ],
+  "statement": "Para responder à questão 02, leia a descrição da charge (Arionauro Cartuns, 2016). O desenho tem direitos autorais e por isso não aparece aqui:\n\nUma mulher de terninho, com uma pasta de trabalho na mão, olha preocupada para trás. Na parede, a sombra dela tem outra forma: uma mulher de lenço na cabeça e avental, com uma vassoura e uma panela nas mãos.\n\nA ideia básica da charge, expressa na imagem de uma sombra, remete para um problema social relacionado a:",
+  "statementComplete": true
+ },
+ {
+  "number": 3,
+  "topicId": "por_norma_culta",
+  "subject": "Português",
+  "chapter": "Pontuação II: Vírgula entre Orações e Outros Sinais de Pontuação",
+  "title": "Aspas com um sorriso de lado",
+  "concept": "As aspas podem mostrar que o autor não concorda com a palavra que usa.",
+  "steps": [
+   "Veja onde estão as aspas: “hora de parar”, “saber beber”, “beberem bem”.",
+   "São expressões que os outros usam e que o cronista põe em dúvida.",
+   "As aspas avisam: “chamam assim, mas não é bem isso”. É ironia.",
+   "Não há fala de alguém (A) nem diálogo (C). As palavras são comuns (D).",
+   "Alternativa B."
+  ],
+  "trap": "Marcar A porque aspas lembram citação. O autor repete expressões correntes, sem citar ninguém.",
+  "retrieval": [
+   "O que o autor pensa de “saber beber”?",
+   "Que outra função as aspas podem ter?"
+  ],
+  "transfer": "Exercício autoral: “O ‘conserto’ durou dois dias.” O que as aspas indicam?",
+  "criteria": [
+   "Que o conserto foi ruim.",
+   "O autor duvida da palavra."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "distinguir uma citação do resto do contexto."
+   },
+   {
+    "id": "b",
+    "text": "realçar ironicamente uma palavra ou expressão."
+   },
+   {
+    "id": "c",
+    "text": "indicar a mudança de um interlocutor em um diálogo."
+   },
+   {
+    "id": "d",
+    "text": "destacar termos ou expressões não peculiares à linguagem normal."
+   }
+  ],
+  "pages": [
+   5
+  ],
+  "statement": "Beber “bem” ou beber “mal” (trechos)\nRuy Castro\n\nLeio nas folhas que, segundo pesquisa, 6 milhões de brasileiros consomem álcool “em excesso” e correm risco de dependência. Leitores afirmaram que o problema está aí, no excesso. Segundo eles, todo bebedor deveria saber a “hora de parar” [...]\n\nIsso significa que, depois de chegar àquele estado de alteração, o bebedor voltará magicamente à lucidez, a qual lhe soprará que está na “hora de parar”. Tal crença supõe que a humanidade se divide entre os que “sabem beber” e os que “bebem mal”, e que todos têm o mesmo grau de tolerância ao álcool. [...] E por que alguns se embriagam com algumas cervejas enquanto, para outros, a cerveja só serve para fins urinários?\n\nA resposta é: porque as pessoas são diferentes. Estima-se que, na maioria dos países, 15% da população tenham alta tolerância ao álcool, enquanto, para os outros 85%, ele é um tóxico e elas só conseguirão bebê-lo no seu limite — ao ultrapassar esse limite, sentir-se-ão tão mal que pensarão duas vezes antes de repetir a experiência. Donde “a hora de parar” não tem a ver com “saber beber”. É orgânico.\n\nIronicamente, os grandes candidatos à dependência são aqueles a quem o álcool parece não fazer mal. O fato de “beberem bem”, de manterem a dignidade e quase nunca terem ressaca não impede que a doença se instale silenciosamente neles.\n\nComo dizia Scott Fitzgerald, primeiro você toma um drinque. Depois, o drinque toma um drinque. E, por fim, o drinque toma você. Mas, para aqueles 15%, esse dia demora a chegar.\n\n(Folha de S.Paulo, 7 set. 2023. Trechos.)\n\nCom base na crônica de Ruy Castro, verifica-se que a recorrência das aspas tem o sentido de:",
+  "statementComplete": true
+ },
+ {
+  "number": 4,
+  "topicId": "por_sintaxe",
+  "subject": "Português",
+  "chapter": "Orações Adjetivas",
+  "title": "Quem soprará?",
+  "concept": "O pronome relativo substitui um termo anterior e tem função na própria oração.",
+  "steps": [
+   "“A qual” retoma “lucidez”.",
+   "Troque: “a lucidez lhe soprará que está na hora de parar”. Quem sopra é a lucidez: sujeito. D está certa.",
+   "Em A, “aí” indica lugar: adjunto adverbial. Em B, “a hora de parar” completa “saber”: objeto direto.",
+   "Em C, “o farão desfrutar” equivale a “farão que ele desfrute”. O “o” é sujeito de “desfrutar”.",
+   "Alternativa D."
+  ],
+  "trap": "Marcar C porque “o” costuma ser objeto direto. Com “fazer” mais infinitivo, ele é o sujeito do infinitivo.",
+  "retrieval": [
+   "Que palavra “a qual” retoma?",
+   "Como a troca pelo nome ajuda a achar a função?"
+  ],
+  "transfer": "Exercício autoral: em “o livro que comprei sumiu”, qual é a função do “que”?",
+  "criteria": [
+   "Objeto direto.",
+   "Comprei o livro."
+  ],
+  "difficulty": "hard",
+  "options": [
+   {
+    "id": "a",
+    "text": "“Leitores afirmaram que o problema está AÍ, no excesso.” – predicativo."
+   },
+   {
+    "id": "b",
+    "text": "“Segundo eles, todo bebedor deveria saber A ‘HORA DE PARAR’ [...]” – adjunto adverbial."
+   },
+   {
+    "id": "c",
+    "text": "“[...] quantos drinques O farão desfrutar apenas os prazeres da bebida [...]” – objeto direto."
+   },
+   {
+    "id": "d",
+    "text": "“[...] o bebedor voltará magicamente à lucidez, A QUAL lhe soprará que está na ‘hora de parar’”. – sujeito."
+   }
+  ],
+  "pages": [
+   5,
+   6
+  ],
+  "statement": "Beber “bem” ou beber “mal” (trechos)\nRuy Castro\n\nLeio nas folhas que, segundo pesquisa, 6 milhões de brasileiros consomem álcool “em excesso” e correm risco de dependência. Leitores afirmaram que o problema está aí, no excesso. Segundo eles, todo bebedor deveria saber a “hora de parar” [...]\n\nIsso significa que, depois de chegar àquele estado de alteração, o bebedor voltará magicamente à lucidez, a qual lhe soprará que está na “hora de parar”. Tal crença supõe que a humanidade se divide entre os que “sabem beber” e os que “bebem mal”, e que todos têm o mesmo grau de tolerância ao álcool. [...] E por que alguns se embriagam com algumas cervejas enquanto, para outros, a cerveja só serve para fins urinários?\n\nA resposta é: porque as pessoas são diferentes. Estima-se que, na maioria dos países, 15% da população tenham alta tolerância ao álcool, enquanto, para os outros 85%, ele é um tóxico e elas só conseguirão bebê-lo no seu limite — ao ultrapassar esse limite, sentir-se-ão tão mal que pensarão duas vezes antes de repetir a experiência. Donde “a hora de parar” não tem a ver com “saber beber”. É orgânico.\n\nIronicamente, os grandes candidatos à dependência são aqueles a quem o álcool parece não fazer mal. O fato de “beberem bem”, de manterem a dignidade e quase nunca terem ressaca não impede que a doença se instale silenciosamente neles.\n\nComo dizia Scott Fitzgerald, primeiro você toma um drinque. Depois, o drinque toma um drinque. E, por fim, o drinque toma você. Mas, para aqueles 15%, esse dia demora a chegar.\n\n(Folha de S.Paulo, 7 set. 2023. Trechos.)\n\nO termo destacado (em maiúsculas) na frase foi analisado CORRETAMENTE em:",
+  "statementComplete": true
+ },
+ {
+  "number": 5,
+  "topicId": "por_texto",
+  "subject": "Português",
+  "chapter": "Figuras de Linguagem",
+  "title": "Magicamente lúcido",
+  "concept": "Ironia é dizer uma coisa para mostrar que se pensa o contrário.",
+  "steps": [
+   "Ninguém volta à lucidez por mágica no meio da bebedeira.",
+   "O advérbio “magicamente” zomba de quem acredita nisso: ironia.",
+   "“É orgânico” tem um sentido só: é do corpo. “Leio nas folhas” usa a folha no lugar do jornal: metonímia.",
+   "“Só serve para fins urinários” é um exagero bem-humorado, sem contradição.",
+   "Alternativa C."
+  ],
+  "trap": "Marcar B como metáfora. Folha e jornal não se parecem: um é parte do outro, e isso é metonímia.",
+  "retrieval": [
+   "Que palavra revela a ironia?",
+   "Qual é a diferença entre metáfora e metonímia?"
+  ],
+  "transfer": "Exercício autoral: “Que pontualidade! Só duas horas de atraso.” Que figura é?",
+  "criteria": [
+   "Ironia.",
+   "O elogio quer dizer o contrário."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "“É orgânico.”: ambiguidade."
+   },
+   {
+    "id": "b",
+    "text": "“Leio nas folhas (...)”: metáfora."
+   },
+   {
+    "id": "c",
+    "text": "“(...) o bebedor voltará magicamente à lucidez”: ironia."
+   },
+   {
+    "id": "d",
+    "text": "“(...) a cerveja só serve para fins urinários?”: paradoxo."
+   }
+  ],
+  "pages": [
+   5,
+   6
+  ],
+  "statement": "Beber “bem” ou beber “mal” (trechos)\nRuy Castro\n\nLeio nas folhas que, segundo pesquisa, 6 milhões de brasileiros consomem álcool “em excesso” e correm risco de dependência. Leitores afirmaram que o problema está aí, no excesso. Segundo eles, todo bebedor deveria saber a “hora de parar” [...]\n\nIsso significa que, depois de chegar àquele estado de alteração, o bebedor voltará magicamente à lucidez, a qual lhe soprará que está na “hora de parar”. Tal crença supõe que a humanidade se divide entre os que “sabem beber” e os que “bebem mal”, e que todos têm o mesmo grau de tolerância ao álcool. [...] E por que alguns se embriagam com algumas cervejas enquanto, para outros, a cerveja só serve para fins urinários?\n\nA resposta é: porque as pessoas são diferentes. Estima-se que, na maioria dos países, 15% da população tenham alta tolerância ao álcool, enquanto, para os outros 85%, ele é um tóxico e elas só conseguirão bebê-lo no seu limite — ao ultrapassar esse limite, sentir-se-ão tão mal que pensarão duas vezes antes de repetir a experiência. Donde “a hora de parar” não tem a ver com “saber beber”. É orgânico.\n\nIronicamente, os grandes candidatos à dependência são aqueles a quem o álcool parece não fazer mal. O fato de “beberem bem”, de manterem a dignidade e quase nunca terem ressaca não impede que a doença se instale silenciosamente neles.\n\nComo dizia Scott Fitzgerald, primeiro você toma um drinque. Depois, o drinque toma um drinque. E, por fim, o drinque toma você. Mas, para aqueles 15%, esse dia demora a chegar.\n\n(Folha de S.Paulo, 7 set. 2023. Trechos.)\n\nAssinale a relação CORRETA entre o trecho e o respectivo procedimento literário.",
+  "statementComplete": true
+ },
+ {
+  "number": 6,
+  "topicId": "por_texto",
+  "subject": "Português",
+  "chapter": "Figuras de Linguagem",
+  "title": "Cada vez mais forte",
+  "concept": "Gradação é a sequência de ideias que vão crescendo ou diminuindo.",
+  "steps": [
+   "No trecho, a bebida ganha poder passo a passo: você toma, o drinque toma, o drinque toma você.",
+   "Procure outra escada de ações.",
+   "Em B, o regato cresceu, afrontou, envolveu, cobriu e transpôs o obstáculo. A força aumenta a cada verbo.",
+   "A narra fatos soltos. C descreve uma visita. D opõe martírio e suicídio: é antítese.",
+   "Alternativa B."
+  ],
+  "trap": "Marcar D pela repetição de estrutura. Ali as ideias se opõem, e não crescem.",
+  "retrieval": [
+   "Como você percebe a subida em B?",
+   "O que o Fitzgerald quis mostrar no fim?"
+  ],
+  "transfer": "Exercício autoral: “Sussurrou, falou, gritou.” Que figura é?",
+  "criteria": [
+   "Gradação.",
+   "O volume cresce."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "“Ouvi um barulho na rua. Uma pessoa vinha meio cantando meio chorando. Parecia uma voz conhecida.” (Érico Veríssimo)."
+   },
+   {
+    "id": "b",
+    "text": "“O regato corria murmuroso e descuidado; encontrou o obstáculo; cresceu, afrontou-o, envolveu-o, cobriu-o, afinal, o transpõe.” (Rui Barbosa)."
+   },
+   {
+    "id": "c",
+    "text": "“Vai chegar dentro de poucos dias. Grande e boticelesca figura, mas passará despercebida. Não terá fotógrafos à espera, no Galeão.” (Carlos Drummond de Andrade)."
+   },
+   {
+    "id": "d",
+    "text": "“Martírio é oblação, oferecimento, dádiva; suicídio é subtração e recusa. O mártir é testemunha de Cristo; o suicida será testemunha de Judas.” (Gustavo Corção)."
+   }
+  ],
+  "pages": [
+   5,
+   6
+  ],
+  "statement": "Beber “bem” ou beber “mal” (trechos)\nRuy Castro\n\nLeio nas folhas que, segundo pesquisa, 6 milhões de brasileiros consomem álcool “em excesso” e correm risco de dependência. Leitores afirmaram que o problema está aí, no excesso. Segundo eles, todo bebedor deveria saber a “hora de parar” [...]\n\nIsso significa que, depois de chegar àquele estado de alteração, o bebedor voltará magicamente à lucidez, a qual lhe soprará que está na “hora de parar”. Tal crença supõe que a humanidade se divide entre os que “sabem beber” e os que “bebem mal”, e que todos têm o mesmo grau de tolerância ao álcool. [...] E por que alguns se embriagam com algumas cervejas enquanto, para outros, a cerveja só serve para fins urinários?\n\nA resposta é: porque as pessoas são diferentes. Estima-se que, na maioria dos países, 15% da população tenham alta tolerância ao álcool, enquanto, para os outros 85%, ele é um tóxico e elas só conseguirão bebê-lo no seu limite — ao ultrapassar esse limite, sentir-se-ão tão mal que pensarão duas vezes antes de repetir a experiência. Donde “a hora de parar” não tem a ver com “saber beber”. É orgânico.\n\nIronicamente, os grandes candidatos à dependência são aqueles a quem o álcool parece não fazer mal. O fato de “beberem bem”, de manterem a dignidade e quase nunca terem ressaca não impede que a doença se instale silenciosamente neles.\n\nComo dizia Scott Fitzgerald, primeiro você toma um drinque. Depois, o drinque toma um drinque. E, por fim, o drinque toma você. Mas, para aqueles 15%, esse dia demora a chegar.\n\n(Folha de S.Paulo, 7 set. 2023. Trechos.)\n\nReleia o trecho da crônica:\n\n“Como dizia Scott Fitzgerald, primeiro você toma um drinque. Depois, o drinque toma um drinque. E, por fim, o drinque toma você.”\n\nRuy Castro, nessa passagem, utilizou um determinado recurso de ênfase que também foi usado por outros autores.\n\nAssinale a alternativa em que há uma exemplificação CORRETA desse procedimento.",
+  "statementComplete": true
+ },
+ {
+  "number": 7,
+  "topicId": "por_sintaxe",
+  "subject": "Português",
+  "chapter": "Orações Coordenadas",
+  "title": "Uma frase que não acaba",
+  "concept": "Um período pode juntar orações coordenadas, subordinadas e intercaladas.",
+  "steps": [
+   "O trecho tem um único período, longo.",
+   "Há coordenadas (“colocou... mas dentro de uma caixa”), subordinadas (“onde já deveria estar”) e intercaladas (“sendo morta por ele”, “mesmo não querendo”).",
+   "A ordem foi invertida: “da qual saiu [...] uma barata gorda”. O sujeito só aparece no fim.",
+   "B e C falham porque há subordinadas e muitos verbos. D falha porque não há fala de personagem.",
+   "Alternativa A."
+  ],
+  "trap": "Marcar D por ver conjunções dos dois tipos. O resto da frase fala de discurso direto, que não existe ali.",
+  "retrieval": [
+   "Quem é o sujeito de “saiu”?",
+   "Que efeito tem deixar a barata para o fim?"
+  ],
+  "transfer": "Exercício autoral: passe para a ordem direta: “Da gaveta saiu, assustada, uma aranha.”",
+  "criteria": [
+   "Uma aranha assustada saiu da gaveta.",
+   "O sujeito vai para o começo."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "O período apresenta orações coordenadas, subordinadas e intercaladas, e a inversão da ordem direta dos termos."
+   },
+   {
+    "id": "b",
+    "text": "As frases se ordenam através de um sistema de orações coordenadas, mantendo paralelismo semântico e sintático."
+   },
+   {
+    "id": "c",
+    "text": "Há a predominância de frases nominais com o objetivo de manter clareza e lógica na sequência das informações."
+   },
+   {
+    "id": "d",
+    "text": "O uso de conjunções coordenativas e subordinativas favorece a fluência do discurso direto, com as múltiplas vozes dos personagens."
+   }
+  ],
+  "pages": [
+   7
+  ],
+  "statement": "Para responder às questões 07 e 08, leia este trecho do romance O último conhaque, de Carlos Herculano Lopes.\n\n“E, como se cumprisse um ritual, após passar e repassar várias vezes a flanela, colocou a carabina não de volta à arca, mas dentro de uma caixa de papelão que tirou de sob a cama onde já deveria estar há muito tempo, e da qual saiu, sendo morta por ele, que a amassou com a ponta do sapato, uma barata gorda e muito vermelha, dessas que as pessoas, mesmo não querendo, acabam sentindo nojo ou repulsa.”\n\n(LOPES, Carlos Herculano. O último conhaque. 5. ed. Rio de Janeiro: Record, p. 51.)\n\nTendo em vista a construção do texto, assinale a alternativa CORRETA.",
+  "statementComplete": true
+ },
+ {
+  "number": 8,
+  "topicId": "por_texto",
+  "subject": "Português",
+  "chapter": "Gêneros Textuais",
+  "title": "Ele passou, colocou, tirou, amassou",
+  "concept": "No texto narrativo, ações acontecem uma depois da outra.",
+  "steps": [
+   "Liste os verbos: passar, colocou, tirou, saiu, amassou.",
+   "Há personagem, ações em sequência e passagem de tempo: é narração.",
+   "A barata é descrita em poucas palavras, mas isso só acompanha a cena.",
+   "Não há ordem ao leitor (injuntivo) nem defesa de ideia (dissertativo).",
+   "Alternativa B."
+  ],
+  "trap": "Marcar “descritivo” por causa da barata “gorda e muito vermelha”. O comando pede o que predomina.",
+  "retrieval": [
+   "Que tempo verbal predomina?",
+   "Qual parte do trecho é descrição?"
+  ],
+  "transfer": "Exercício autoral: “Bata os ovos e junte a farinha.” Que tipo de texto é?",
+  "criteria": [
+   "Injuntivo.",
+   "Dá instruções."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "injuntivo."
+   },
+   {
+    "id": "b",
+    "text": "narrativo."
+   },
+   {
+    "id": "c",
+    "text": "descritivo."
+   },
+   {
+    "id": "d",
+    "text": "dissertativo."
+   }
+  ],
+  "pages": [
+   7
+  ],
+  "statement": "Para responder às questões 07 e 08, leia este trecho do romance O último conhaque, de Carlos Herculano Lopes.\n\n“E, como se cumprisse um ritual, após passar e repassar várias vezes a flanela, colocou a carabina não de volta à arca, mas dentro de uma caixa de papelão que tirou de sob a cama onde já deveria estar há muito tempo, e da qual saiu, sendo morta por ele, que a amassou com a ponta do sapato, uma barata gorda e muito vermelha, dessas que as pessoas, mesmo não querendo, acabam sentindo nojo ou repulsa.”\n\n(LOPES, Carlos Herculano. O último conhaque. 5. ed. Rio de Janeiro: Record, p. 51.)\n\nO texto de Carlos Herculano se caracteriza, predominantemente, como do gênero:",
+  "statementComplete": true
+ },
+ {
+  "number": 9,
+  "topicId": "por_lit_contemporanea",
+  "subject": "Português",
+  "chapter": "Prosa Brasileira Contemporânea",
+  "title": "Lembrar no meio da fala",
+  "concept": "Um mesmo recurso pode servir ao poema e ao romance.",
+  "steps": [
+   "O parêntese do soneto corta a descrição da sala: “se me lembro! e quanto!”. A lembrança invade a fala.",
+   "No romance, o protagonista volta à cidade natal e é tomado a toda hora pelo passado. O recurso combina: D.",
+   "A cai: o romance é narrado em terceira pessoa (“colocou a carabina”).",
+   "C cai porque a linguagem do romance não é erudita. B cai porque não há alegoria de aves no livro.",
+   "Alternativa D."
+  ],
+  "trap": "Marcar A por pensar que toda história de memória é em primeira pessoa. Veja os verbos do trecho da questão 7.",
+  "retrieval": [
+   "Quem volta à casa da família no romance?",
+   "O que provoca as lembranças no soneto?"
+  ],
+  "transfer": "Exercício autoral: “A rua (ah, quantas tardes!) estava vazia.” O que o parêntese traz?",
+  "criteria": [
+   "Uma lembrança com emoção.",
+   "Ela interrompe a cena presente."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "Assim como o soneto, a prosa ficcional é também centrada na primeira pessoa, uma vez que o narrador é o próprio protagonista."
+   },
+   {
+    "id": "b",
+    "text": "A metáfora da ave, no primeiro verso, corresponde, no romance, à recorrência de imagens aladas, configurando uma alegoria."
+   },
+   {
+    "id": "c",
+    "text": "O soneto é caracterizado pela presença de rimas ricas e preciosas, com ressonâncias camonianas, bem como o romance, pleno de erudição."
+   },
+   {
+    "id": "d",
+    "text": "O trecho entre parênteses é uma expressão adequada à narrativa em prosa, pois o protagonista é constantemente marcado por suas lembranças."
+   }
+  ],
+  "pages": [
+   8
+  ],
+  "statement": "As questões de 09 a 12 são sobre a obra O último conhaque, de Carlos Herculano Lopes. Para responder às questões 09 e 10, leia o soneto do poeta Luís Guimarães Júnior (1845-1898).\n\nVisita à Casa Paterna\n\nComo a ave que volta ao ninho antigo,\nDepois de um longo e tenebroso inverno,\nEu quis também rever o lar paterno,\nO meu primeiro e virginal abrigo.\n\nEntrei. Um gênio carinhoso e amigo,\nO fantasma talvez do amor materno,\nTomou-me as mãos, – olhou-me, grave e terno,\nE, passo a passo, caminhou comigo.\n\nEra esta sala... (Oh! se me lembro! e quanto!)\nEm que da luz noturna à claridade,\nMinhas irmãs e minha mãe... O pranto\n\nJorrou-me em ondas... Resistir quem há de?\nUma ilusão gemia em cada canto,\nChorava em cada canto uma saudade.\n\nCom base no soneto e no romance de Carlos Herculano, assinale a alternativa CORRETA.",
+  "statementComplete": true
+ },
+ {
+  "number": 10,
+  "topicId": "por_lit_contemporanea",
+  "subject": "Português",
+  "chapter": "Prosa Brasileira Contemporânea",
+  "title": "Voltar para casa",
+  "concept": "O tema pode ser o mesmo, e o estilo, outro.",
+  "steps": [
+   "O soneto fala da volta à casa dos pais. O romance também.",
+   "É um tema muito antigo: na Odisseia, Ulisses tenta voltar para casa.",
+   "O soneto tem rima e métrica fixa, e o romance é prosa contemporânea. Os estilos são diferentes. C diz isso.",
+   "A erra com “gírias” e B com “naturalista e clássica”. D exagera: o fantasma do soneto é imagem da saudade.",
+   "Alternativa C."
+  ],
+  "trap": "Marcar D por causa da palavra “fantasma”. No poema, ele é comparação com o amor da mãe.",
+  "retrieval": [
+   "O que há em comum entre as duas obras?",
+   "O que separa um soneto de um romance?"
+  ],
+  "transfer": "Exercício autoral: um samba e um romance falam de seca. O que pode mudar?",
+  "criteria": [
+   "A forma e a linguagem.",
+   "O tema continua o mesmo."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "O soneto, com sua forma rígida e apuro formal, distancia-se do romance, assinalado pelo caráter regionalista e valorização das gírias."
+   },
+   {
+    "id": "b",
+    "text": "O soneto, com aspectos de transição entre romantismo e parnasianismo, aproxima-se da linguagem naturalista e clássica do romance."
+   },
+   {
+    "id": "c",
+    "text": "Ambas as obras exploram um tema recorrente na literatura universal, embora adotem diversidade de estilo na abordagem do assunto."
+   },
+   {
+    "id": "d",
+    "text": "Ambas as obras exibem uma concepção fantasmagórica no tema do retorno ao lar, configurando uma dimensão próxima do realismo mágico."
+   }
+  ],
+  "pages": [
+   8,
+   9
+  ],
+  "statement": "As questões de 09 a 12 são sobre a obra O último conhaque, de Carlos Herculano Lopes. Para responder às questões 09 e 10, leia o soneto do poeta Luís Guimarães Júnior (1845-1898).\n\nVisita à Casa Paterna\n\nComo a ave que volta ao ninho antigo,\nDepois de um longo e tenebroso inverno,\nEu quis também rever o lar paterno,\nO meu primeiro e virginal abrigo.\n\nEntrei. Um gênio carinhoso e amigo,\nO fantasma talvez do amor materno,\nTomou-me as mãos, – olhou-me, grave e terno,\nE, passo a passo, caminhou comigo.\n\nEra esta sala... (Oh! se me lembro! e quanto!)\nEm que da luz noturna à claridade,\nMinhas irmãs e minha mãe... O pranto\n\nJorrou-me em ondas... Resistir quem há de?\nUma ilusão gemia em cada canto,\nChorava em cada canto uma saudade.\n\nNo posfácio da 7ª edição do romance O último conhaque, o ensaísta Wander Melo Miranda faz a seguinte observação: “A volta à casa paterna retoma um motivo caro à literatura brasileira, a exemplo da obra de escritores como Raduan Nassar, Lúcio Cardoso e Autran Dourado, que se debruçam sobre o declínio ou ruína da ordem familiar ‘como se tudo não houvesse passado de um pesadelo’”.\n\nCom base na leitura do soneto de Luís Guimarães e do romance O último conhaque, assinale a alternativa CORRETA.",
+  "statementComplete": true
+ },
+ {
+  "number": 11,
+  "topicId": "por_lit_contemporanea",
+  "subject": "Português",
+  "chapter": "Prosa Brasileira Contemporânea",
+  "title": "Santa Marta",
+  "concept": "O espaço principal é aquele para onde a história sempre volta.",
+  "steps": [
+   "No romance, o protagonista volta à cidade natal por causa da morte da mãe.",
+   "Essa cidade é Santa Marta, de onde vem o telefonema em A.",
+   "Vitória, Belo Horizonte, São Paulo e Governador Valadares aparecem como lugares de passagem.",
+   "A questão pede o nome do espaço principal: só A traz esse nome.",
+   "Alternativa A."
+  ],
+  "trap": "Escolher a alternativa com mais lugares ou mais descrição. O principal é onde o conflito acontece.",
+  "retrieval": [
+   "Por que o protagonista volta a Santa Marta?",
+   "O que o espaço pode mudar numa história?"
+  ],
+  "transfer": "Exercício autoral: em Vidas secas, que espaço move a história?",
+  "criteria": [
+   "O sertão na seca.",
+   "É ele que obriga a família a partir."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "“Mas, ao saber da morte de sua mãe, minutos após receber o telefonema de Santa Marta, lá mesmo na agência, e ao sentir que um abismo enorme se abria dentro de si, foi para Socorro que ele ligou, como se não lhe restasse alternativa.”"
+   },
+   {
+    "id": "b",
+    "text": "“Chegando em Vitória, depois de passarem a noite viajando, hospedaram-se com nomes e identidades falsos em um hotel, o Beira-Mar, que ficava de frente para o prédio, um condomínio de luxo, onde a fulana morava, e, de lá, todas as manhãs, saía, já de biquíni, atravessava a rua e, rebolando, ia para a praia.”"
+   },
+   {
+    "id": "c",
+    "text": "“Se, depois de tanta aventura, conseguissem chegar vivos a Belo Horizonte, Leo o colocaria dentro do ônibus, o recomendaria ao motorista e muitas horas depois, nem sabia quantas, estaria chegando a São Paulo, onde Ruth, uma prima da sua mãe, o esperaria na rodoviária, como já havia sido combinado por cartas.”"
+   },
+   {
+    "id": "d",
+    "text": "“Mas o menino não chegou a ouvi-las, pois semanas depois da sua recuperação e da volta de Governador Valadares, onde ficaram hospedados no Grande Hotel, à Avenida Minas Gerais, bem em frente à pedra do Ibituruna, seu pai foi assassinado e ele, que ainda estava tomando remédios, teve medo de também morrer.”"
+   }
+  ],
+  "pages": [
+   9
+  ],
+  "statement": "As questões de 09 a 12 são sobre a obra O último conhaque, de Carlos Herculano Lopes.\n\nLeia o texto do ensaísta Antônio Dimas.\n\n“O espaço pode alcançar estatuto tão importante quanto outros componentes da narrativa, tais como foco narrativo, personagem, tempo, estrutura etc. [...] Ele poderá ser prioritário e fundamental no desenvolvimento da ação, quando não determinante.” DIMAS, Antônio. Espaço e romance. São Paulo: Ática, 1985, p. 5-6.\n\nAssinale a alternativa CORRETA em que é nomeado o espaço principal do romance O último conhaque.",
+  "statementComplete": true
+ },
+ {
+  "number": 12,
+  "topicId": "por_texto",
+  "subject": "Português",
+  "chapter": "Função Poética e Linguagem Literária",
+  "title": "O homem caracol",
+  "concept": "Denotação é o sentido comum da palavra. Conotação é o sentido figurado.",
+  "steps": [
+   "A questão pede o trecho que se afasta do sentido comum.",
+   "Em C, o homem calado é um “desses caracóis que, dia a dia, se fecham ainda mais”. Ele não é caracol: é metáfora.",
+   "A conta o que fazer com o cachorro morto. B conta os cuidados do pai. D conta a viagem.",
+   "Nesses três, as palavras valem pelo sentido do dicionário.",
+   "Alternativa C."
+  ],
+  "trap": "Marcar D por causa dos nomes bonitos das cidades. Eles são nomes reais, em sentido comum.",
+  "retrieval": [
+   "O que o homem e o caracol têm em comum?",
+   "Há alguma expressão figurada em B?"
+  ],
+  "transfer": "Exercício autoral: “Ela é uma muralha” é denotação ou conotação?",
+  "criteria": [
+   "Conotação.",
+   "A pessoa é comparada a algo que não cede."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "“E que teriam de dar um jeito: ou jogá-lo no rio, à noite, o que seria arriscado, pois alguém poderia ver, ou enterrá-lo ali mesmo no terreiro, para não serem vistos e não levantarem suspeita. E acabaram optando por um lugar onde a terra era mais macia, debaixo da pitangueira e um dos poucos espaços ali, ainda não cimentado. Seria melhor assim. O que as pessoas iriam pensar se os vissem pelas ruas, arrastando um cachorro morto?”"
+   },
+   {
+    "id": "b",
+    "text": "“E seu pai, assistindo-o de perto, batia com os dedos nas suas costas, colocava um ouvido no seu peito, manda falar ‘trinta e três’ e não o deixava ficar descoberto, nem exposto ao vento e à claridade excessiva. Sobretudo, seu pai se preocupava com seu catarro: se estava mudando de cor ou ficando mais amarelo. [...] Até parecia ser outra pessoa, chegando, inclusive, a chamá-lo “meu cabra”, expressão que só de vez em quando, nas suas, até então, raras demonstrações de afeto, ele costumava usar.”"
+   },
+   {
+    "id": "c",
+    "text": "“E, fora o seu silêncio, foi um dos motivos da separação, pois ela – que em poucos dias de relacionamento já lhe contara toda a sua história, desde a saída de Barra Mansa, ainda adolescente – não se conformara com que ele também não lhe falasse de sua vida, pois conhecerem-se, para ela, era mais do que indispensável, e não poderia aceitar, dormindo ao seu lado e fazendo amor com ela, um homem calado, desses caracóis que, dia a dia, se fecham ainda mais.”"
+   },
+   {
+    "id": "d",
+    "text": "“Falou-lhe também, assustando-o, das casas na Ilha dos Araújos; estas, às vezes, na época das enchentes, eram tomadas pelas águas, por cobras e sapos venenosos. [...] A enchente invadia tudo. Na sua viagem, aquele menino — que nunca saíra de Santa Marta — encantara-se com tudo o que vira: estradas largas, restaurantes, caminhões imensos e cidades desconhecidas, todas com nomes estranhos, mas que soavam bonitos aos seus ouvidos: Euxenita, Açucena, Malacacheta, São Miguel e Almas de Guanhães, Nanuque e tantos outros."
+   }
+  ],
+  "pages": [
+   10
+  ],
+  "statement": "As questões de 09 a 12 são sobre a obra O último conhaque, de Carlos Herculano Lopes.\n\nLeia o trecho de um ensaio do professor e crítico Massaud Moisés.\n\n“Obviamente, a linguagem da prosa não é pura denotação, pois nesse caso perderia sua feição artística, mas dela se aproxima na medida em que o prosador assume, geralmente, atitudes diretas em face da Natureza e dos homens, à procura de ser tão explícito quanto possível.”\n\nMOISÉS, Massaud. Guia prático de análise literária. São Paulo: Cultrix, 1974, p.83.\n\nCom base no comentário do crítico, assinale a alternativa CORRETA em que o texto de Carlos Herculano Lopes se distancia da denotação.",
+  "statementComplete": true
+ },
+ {
+  "number": 13,
+  "topicId": "ing_01",
+  "subject": "Inglês",
+  "chapter": "Text Comprehension: Digital Technology",
+  "title": "After the pandemic",
+  "concept": "Busque a causa logo no primeiro parágrafo.",
+  "steps": [
+   "O texto diz: “the need for mental health services has risen sharply”.",
+   "O motivo: “In the aftermath of the global COVID-19 crisis”.",
+   "A diz o mesmo com “increasing in the demand”.",
+   "B fala em verba de pesquisa. C fala de diagnóstico, que é consequência. D fala de falta de tecnologia.",
+   "Alternativa A."
+  ],
+  "trap": "Marcar C. O diagnóstico errado aparece depois de “Consequently”: é resultado da demanda alta.",
+  "retrieval": [
+   "What does “risen sharply” mean?",
+   "O que aconteceu com os recursos?"
+  ],
+  "transfer": "Exercício autoral: “Sales rose sharply after the ad.” Did demand grow or fall?",
+  "criteria": [
+   "It grew.",
+   "“Rose” é passado de “rise”."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "Increasing in the demand for mental health services due to the pandemic’s impact."
+   },
+   {
+    "id": "b",
+    "text": "Insufficient funding for mental health research and development of new studies."
+   },
+   {
+    "id": "c",
+    "text": "Difficulty in accurately diagnosing and treating mental health condition in the area."
+   },
+   {
+    "id": "d",
+    "text": "Lacking of technological resources to provide remote mental health interventions."
+   }
+  ],
+  "pages": [
+   11,
+   12
+  ],
+  "statement": "Artificial intelligence is set to transform mental health services (excerpts)\n\n[1] In the aftermath of the global COVID-19 crisis, the need for mental health services has risen sharply throughout the world. This surge has resulted in most jurisdictions having insufficient mental health resources to address the increased demand. Consequently, many mental illnesses go undiagnosed or receive inaccurate diagnoses. When untreated or undertreated, these dysfunctions worsen, causing increasing distress, raising treatment costs, reducing productivity, and, too often, resulting in loss of life.\n\n[2] Thankfully, artificial intelligence (AI), has come to the rescue, using computational tools and algorithms to assist with individual diagnosis and refine psychiatric diagnostic categories. [...] Currently, telephone- and internet-based chatbots assist with access to needed information, support, and guidance, offering non-judgmental, unbiased, and personalized care using algorithms analogous to psychotherapeutic skills such as empathy, patience, humor, and positive feedback. [...]\n\n[3] Dynamic therapeutic resources such as virtual reality (VR) tools and natural language processing (NLP) strategies are AI specialties. These tools may, in the future, yield significant benefits for the delivery of psychiatric services. For example, they could enable individualized personal therapy and a variety of other psychiatric interventions tailored to the needs of individual patients. [...]\n\n[4] AI can enhance many aspects of mental health care. The list of possibilities is long. AI can contribute to the early detection of mental disorders, refine diagnostic categories, improve the accuracy of diagnosis, personalize treatment plans, recognize risks, and predict outcomes. It can also provide remote support and monitoring, expand treatment access and affordability, and facilitate data-driven interventions. AI may substantially improve mental healthcare delivery by analyzing patient health information (PHI) such as laboratory results, interpreting imaging data, and capturing electronic health record (EHR) information to detect real-time data (RTD) trends, patterns, and problems. [...]\n\n[5] AI may prove extremely useful in self-assessment and self-management by equipping patients with tools to automate daily routines and manage distressing features of chronic or recurrent disorders. [...] However, challenges such as ethical quandaries, privacy threats, robotic care, potential bias, inability to adapt to patient context, increasing dependence on technology, and the possibility of error must be acknowledged. [...]\n\n[6] An obvious problem of implementation is that few mental health personnel are trained in AI technology, making it vital that training be mandatory, and providers be incentivized to keep up with technological advances. Psychologists and psychiatrists must stay current in this fast-moving field to ensure individuals receive the best care possible, integrating modern technology into psychiatric training and continuing education. [...]\n\n(PANDI-PERUMAL, S. R. et al. CNS Spectrums, v. 29, n. 3, p. 155-157, 2024. Adapted.)\n\nAccording to the text, which of the following is a key challenge that the COVID-19 crisis has posed for mental health services?",
+  "statementComplete": true
+ },
+ {
+  "number": 14,
+  "topicId": "ing_01",
+  "subject": "Inglês",
+  "chapter": "Text Comprehension: Taxonomy and Terminology",
+  "title": "What kind of text is it?",
+  "concept": "O gênero se reconhece pelo objetivo e pelo tom.",
+  "steps": [
+   "O texto apresenta o que a IA pode fazer e também os riscos.",
+   "Ele informa os dois lados: “potential and challenges”, como diz B.",
+   "A cai porque não há detalhes técnicos. C cai porque nada é ficção.",
+   "D cai em “complete adoption”. O texto pede cuidado e regras.",
+   "Alternativa B."
+  ],
+  "trap": "Marcar D porque o tom é otimista. O parágrafo 5 lista problemas.",
+  "retrieval": [
+   "Which paragraph lists the challenges?",
+   "Que palavra inicia a virada para os problemas?"
+  ],
+  "transfer": "Exercício autoral: a text lists pros and cons of electric cars. Is it informative or fictional?",
+  "criteria": [
+   "Informative.",
+   "Apresenta os dois lados."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "A technical report detailing the specifications of AI algorithms in mental health care."
+   },
+   {
+    "id": "b",
+    "text": "An informative article discussing the potential and challenges of AI in mental health care."
+   },
+   {
+    "id": "c",
+    "text": "A narrative to entertain readers with a fictional story of AI in mental health care and its implications."
+   },
+   {
+    "id": "d",
+    "text": "A persuasive essay advocating for the complete adoption of AI technologies in mental health care."
+   }
+  ],
+  "pages": [
+   11,
+   12
+  ],
+  "statement": "Artificial intelligence is set to transform mental health services (excerpts)\n\n[1] In the aftermath of the global COVID-19 crisis, the need for mental health services has risen sharply throughout the world. This surge has resulted in most jurisdictions having insufficient mental health resources to address the increased demand. Consequently, many mental illnesses go undiagnosed or receive inaccurate diagnoses. When untreated or undertreated, these dysfunctions worsen, causing increasing distress, raising treatment costs, reducing productivity, and, too often, resulting in loss of life.\n\n[2] Thankfully, artificial intelligence (AI), has come to the rescue, using computational tools and algorithms to assist with individual diagnosis and refine psychiatric diagnostic categories. [...] Currently, telephone- and internet-based chatbots assist with access to needed information, support, and guidance, offering non-judgmental, unbiased, and personalized care using algorithms analogous to psychotherapeutic skills such as empathy, patience, humor, and positive feedback. [...]\n\n[3] Dynamic therapeutic resources such as virtual reality (VR) tools and natural language processing (NLP) strategies are AI specialties. These tools may, in the future, yield significant benefits for the delivery of psychiatric services. For example, they could enable individualized personal therapy and a variety of other psychiatric interventions tailored to the needs of individual patients. [...]\n\n[4] AI can enhance many aspects of mental health care. The list of possibilities is long. AI can contribute to the early detection of mental disorders, refine diagnostic categories, improve the accuracy of diagnosis, personalize treatment plans, recognize risks, and predict outcomes. It can also provide remote support and monitoring, expand treatment access and affordability, and facilitate data-driven interventions. AI may substantially improve mental healthcare delivery by analyzing patient health information (PHI) such as laboratory results, interpreting imaging data, and capturing electronic health record (EHR) information to detect real-time data (RTD) trends, patterns, and problems. [...]\n\n[5] AI may prove extremely useful in self-assessment and self-management by equipping patients with tools to automate daily routines and manage distressing features of chronic or recurrent disorders. [...] However, challenges such as ethical quandaries, privacy threats, robotic care, potential bias, inability to adapt to patient context, increasing dependence on technology, and the possibility of error must be acknowledged. [...]\n\n[6] An obvious problem of implementation is that few mental health personnel are trained in AI technology, making it vital that training be mandatory, and providers be incentivized to keep up with technological advances. Psychologists and psychiatrists must stay current in this fast-moving field to ensure individuals receive the best care possible, integrating modern technology into psychiatric training and continuing education. [...]\n\n(PANDI-PERUMAL, S. R. et al. CNS Spectrums, v. 29, n. 3, p. 155-157, 2024. Adapted.)\n\nWhat is the genre of the text?",
+  "statementComplete": true
+ },
+ {
+  "number": 15,
+  "topicId": "ing_01",
+  "subject": "Inglês",
+  "chapter": "Text Comprehension: Digital Technology",
+  "title": "What AI may bring",
+  "concept": "“Access” e “affordability” falam de quem consegue usar o serviço.",
+  "steps": [
+   "O 4º parágrafo diz: “expand treatment access and affordability”.",
+   "Diz também: “improve the accuracy of diagnosis”.",
+   "D junta acesso e eficácia.",
+   "A nega o texto. B exagera com “replace all”. C inverte: o texto fala em ampliar.",
+   "Alternativa D."
+  ],
+  "trap": "Marcar B por medo de a máquina substituir o terapeuta. O texto não diz isso.",
+  "retrieval": [
+   "What does “affordability” mean?",
+   "Como um chatbot aumenta o acesso?"
+  ],
+  "transfer": "Exercício autoral: “The app expands access to books.” Do more or fewer people read?",
+  "criteria": [
+   "More people can read.",
+   "“Expand” é ampliar."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "It will have no significant impact."
+   },
+   {
+    "id": "b",
+    "text": "It will replace all traditional methods of therapy."
+   },
+   {
+    "id": "c",
+    "text": "It will likely decrease the number of available treatments."
+   },
+   {
+    "id": "d",
+    "text": "It will enhance the accessibility and effectiveness of mental health services."
+   }
+  ],
+  "pages": [
+   11,
+   12,
+   13
+  ],
+  "statement": "Artificial intelligence is set to transform mental health services (excerpts)\n\n[1] In the aftermath of the global COVID-19 crisis, the need for mental health services has risen sharply throughout the world. This surge has resulted in most jurisdictions having insufficient mental health resources to address the increased demand. Consequently, many mental illnesses go undiagnosed or receive inaccurate diagnoses. When untreated or undertreated, these dysfunctions worsen, causing increasing distress, raising treatment costs, reducing productivity, and, too often, resulting in loss of life.\n\n[2] Thankfully, artificial intelligence (AI), has come to the rescue, using computational tools and algorithms to assist with individual diagnosis and refine psychiatric diagnostic categories. [...] Currently, telephone- and internet-based chatbots assist with access to needed information, support, and guidance, offering non-judgmental, unbiased, and personalized care using algorithms analogous to psychotherapeutic skills such as empathy, patience, humor, and positive feedback. [...]\n\n[3] Dynamic therapeutic resources such as virtual reality (VR) tools and natural language processing (NLP) strategies are AI specialties. These tools may, in the future, yield significant benefits for the delivery of psychiatric services. For example, they could enable individualized personal therapy and a variety of other psychiatric interventions tailored to the needs of individual patients. [...]\n\n[4] AI can enhance many aspects of mental health care. The list of possibilities is long. AI can contribute to the early detection of mental disorders, refine diagnostic categories, improve the accuracy of diagnosis, personalize treatment plans, recognize risks, and predict outcomes. It can also provide remote support and monitoring, expand treatment access and affordability, and facilitate data-driven interventions. AI may substantially improve mental healthcare delivery by analyzing patient health information (PHI) such as laboratory results, interpreting imaging data, and capturing electronic health record (EHR) information to detect real-time data (RTD) trends, patterns, and problems. [...]\n\n[5] AI may prove extremely useful in self-assessment and self-management by equipping patients with tools to automate daily routines and manage distressing features of chronic or recurrent disorders. [...] However, challenges such as ethical quandaries, privacy threats, robotic care, potential bias, inability to adapt to patient context, increasing dependence on technology, and the possibility of error must be acknowledged. [...]\n\n[6] An obvious problem of implementation is that few mental health personnel are trained in AI technology, making it vital that training be mandatory, and providers be incentivized to keep up with technological advances. Psychologists and psychiatrists must stay current in this fast-moving field to ensure individuals receive the best care possible, integrating modern technology into psychiatric training and continuing education. [...]\n\n(PANDI-PERUMAL, S. R. et al. CNS Spectrums, v. 29, n. 3, p. 155-157, 2024. Adapted.)\n\nAccording to the text, how is AI (Artificial Intelligence) expected to impact the future of mental health care?",
+  "statementComplete": true
+ },
+ {
+  "number": 16,
+  "topicId": "ing_01",
+  "subject": "Inglês",
+  "chapter": "Text Comprehension: Digital Technology",
+  "title": "To enhance",
+  "concept": "“Enhance” é melhorar.",
+  "steps": [
+   "O verbo vem antes de uma lista de coisas boas: detectar cedo, aumentar a precisão, ampliar o acesso.",
+   "Então “enhance” é melhorar: “improve”.",
+   "“Reduce” e “diminish” são diminuir.",
+   "“Replace” é substituir.",
+   "Alternativa B."
+  ],
+  "trap": "Ligar “enhance” a “chance”. O contexto positivo mostra o sentido.",
+  "retrieval": [
+   "Que verbos do parágrafo ajudam a entender “enhance”?",
+   "What is the opposite of “enhance”?"
+  ],
+  "transfer": "Exercício autoral: “Salt enhances the flavor.” O que o sal faz?",
+  "criteria": [
+   "Realça o sabor.",
+   "Melhora o que já existe."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "Reduce."
+   },
+   {
+    "id": "b",
+    "text": "Improve."
+   },
+   {
+    "id": "c",
+    "text": "Replace."
+   },
+   {
+    "id": "d",
+    "text": "Diminish."
+   }
+  ],
+  "pages": [
+   11,
+   12,
+   13
+  ],
+  "statement": "Artificial intelligence is set to transform mental health services (excerpts)\n\n[1] In the aftermath of the global COVID-19 crisis, the need for mental health services has risen sharply throughout the world. This surge has resulted in most jurisdictions having insufficient mental health resources to address the increased demand. Consequently, many mental illnesses go undiagnosed or receive inaccurate diagnoses. When untreated or undertreated, these dysfunctions worsen, causing increasing distress, raising treatment costs, reducing productivity, and, too often, resulting in loss of life.\n\n[2] Thankfully, artificial intelligence (AI), has come to the rescue, using computational tools and algorithms to assist with individual diagnosis and refine psychiatric diagnostic categories. [...] Currently, telephone- and internet-based chatbots assist with access to needed information, support, and guidance, offering non-judgmental, unbiased, and personalized care using algorithms analogous to psychotherapeutic skills such as empathy, patience, humor, and positive feedback. [...]\n\n[3] Dynamic therapeutic resources such as virtual reality (VR) tools and natural language processing (NLP) strategies are AI specialties. These tools may, in the future, yield significant benefits for the delivery of psychiatric services. For example, they could enable individualized personal therapy and a variety of other psychiatric interventions tailored to the needs of individual patients. [...]\n\n[4] AI can enhance many aspects of mental health care. The list of possibilities is long. AI can contribute to the early detection of mental disorders, refine diagnostic categories, improve the accuracy of diagnosis, personalize treatment plans, recognize risks, and predict outcomes. It can also provide remote support and monitoring, expand treatment access and affordability, and facilitate data-driven interventions. AI may substantially improve mental healthcare delivery by analyzing patient health information (PHI) such as laboratory results, interpreting imaging data, and capturing electronic health record (EHR) information to detect real-time data (RTD) trends, patterns, and problems. [...]\n\n[5] AI may prove extremely useful in self-assessment and self-management by equipping patients with tools to automate daily routines and manage distressing features of chronic or recurrent disorders. [...] However, challenges such as ethical quandaries, privacy threats, robotic care, potential bias, inability to adapt to patient context, increasing dependence on technology, and the possibility of error must be acknowledged. [...]\n\n[6] An obvious problem of implementation is that few mental health personnel are trained in AI technology, making it vital that training be mandatory, and providers be incentivized to keep up with technological advances. Psychologists and psychiatrists must stay current in this fast-moving field to ensure individuals receive the best care possible, integrating modern technology into psychiatric training and continuing education. [...]\n\n(PANDI-PERUMAL, S. R. et al. CNS Spectrums, v. 29, n. 3, p. 155-157, 2024. Adapted.)\n\nBased on the article, paragraph 04, line 01, what is the meaning for the word “enhance” in the context of the passage “AI can enhance many aspects of mental health care”?",
+  "statementComplete": true
+ },
+ {
+  "number": 17,
+  "topicId": "ing_01",
+  "subject": "Inglês",
+  "chapter": "Text Comprehension: Taxonomy and Terminology",
+  "title": "Who is “it”?",
+  "concept": "O pronome retoma o assunto da frase anterior.",
+  "steps": [
+   "A frase anterior tem sujeito “AI”.",
+   "A seguinte começa: “It can also provide remote support”. O “also” soma mais uma ação do mesmo sujeito.",
+   "Teste: “AI can also provide remote support”. Faz sentido.",
+   "A detecção precoce e a lista não dão suporte a ninguém.",
+   "Alternativa D."
+  ],
+  "trap": "Escolher o substantivo mais perto. O que vale é quem faz a ação.",
+  "retrieval": [
+   "Que palavra mostra que a lista continua?",
+   "Por que “it” e não “he”?"
+  ],
+  "transfer": "Exercício autoral: “The clinic opened in May. It treats children.” What is “it”?",
+  "criteria": [
+   "The clinic.",
+   "É o sujeito anterior."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "The pronoun “it” refers to mental health care in general."
+   },
+   {
+    "id": "b",
+    "text": "The pronoun “it” refers to the early detection of mental disorders."
+   },
+   {
+    "id": "c",
+    "text": "The pronoun “it” refers to the list of possibilities mentioned earlier."
+   },
+   {
+    "id": "d",
+    "text": "The pronoun “it” refers specifically to AI (Artificial Intelligence)."
+   }
+  ],
+  "pages": [
+   11,
+   12,
+   13
+  ],
+  "statement": "Artificial intelligence is set to transform mental health services (excerpts)\n\n[1] In the aftermath of the global COVID-19 crisis, the need for mental health services has risen sharply throughout the world. This surge has resulted in most jurisdictions having insufficient mental health resources to address the increased demand. Consequently, many mental illnesses go undiagnosed or receive inaccurate diagnoses. When untreated or undertreated, these dysfunctions worsen, causing increasing distress, raising treatment costs, reducing productivity, and, too often, resulting in loss of life.\n\n[2] Thankfully, artificial intelligence (AI), has come to the rescue, using computational tools and algorithms to assist with individual diagnosis and refine psychiatric diagnostic categories. [...] Currently, telephone- and internet-based chatbots assist with access to needed information, support, and guidance, offering non-judgmental, unbiased, and personalized care using algorithms analogous to psychotherapeutic skills such as empathy, patience, humor, and positive feedback. [...]\n\n[3] Dynamic therapeutic resources such as virtual reality (VR) tools and natural language processing (NLP) strategies are AI specialties. These tools may, in the future, yield significant benefits for the delivery of psychiatric services. For example, they could enable individualized personal therapy and a variety of other psychiatric interventions tailored to the needs of individual patients. [...]\n\n[4] AI can enhance many aspects of mental health care. The list of possibilities is long. AI can contribute to the early detection of mental disorders, refine diagnostic categories, improve the accuracy of diagnosis, personalize treatment plans, recognize risks, and predict outcomes. It can also provide remote support and monitoring, expand treatment access and affordability, and facilitate data-driven interventions. AI may substantially improve mental healthcare delivery by analyzing patient health information (PHI) such as laboratory results, interpreting imaging data, and capturing electronic health record (EHR) information to detect real-time data (RTD) trends, patterns, and problems. [...]\n\n[5] AI may prove extremely useful in self-assessment and self-management by equipping patients with tools to automate daily routines and manage distressing features of chronic or recurrent disorders. [...] However, challenges such as ethical quandaries, privacy threats, robotic care, potential bias, inability to adapt to patient context, increasing dependence on technology, and the possibility of error must be acknowledged. [...]\n\n[6] An obvious problem of implementation is that few mental health personnel are trained in AI technology, making it vital that training be mandatory, and providers be incentivized to keep up with technological advances. Psychologists and psychiatrists must stay current in this fast-moving field to ensure individuals receive the best care possible, integrating modern technology into psychiatric training and continuing education. [...]\n\n(PANDI-PERUMAL, S. R. et al. CNS Spectrums, v. 29, n. 3, p. 155-157, 2024. Adapted.)\n\nIn the sentence, 4th paragraph, line 04: “AI can contribute to the early detection of mental disorders, refine diagnostic categories, improve the accuracy of diagnosis, personalize treatment plans, recognize risks, and predict outcomes. It can also provide remote support and monitoring, expand treatment access and affordability, and facilitate data-driven interventions.” The pronoun “it” is referring to:",
+  "statementComplete": true
+ },
+ {
+  "number": 18,
+  "topicId": "ing_01",
+  "subject": "Inglês",
+  "chapter": "Text Comprehension: Digital Technology",
+  "title": "Staying current",
+  "concept": "“To ensure” introduz a finalidade.",
+  "steps": [
+   "Procure “stay current”: está no 6º parágrafo.",
+   "Logo depois vem o motivo: “to ensure individuals receive the best care possible”.",
+   "C copia essa finalidade.",
+   "Custo, limite de uso e número de profissionais não aparecem ligados a essa frase.",
+   "Alternativa C."
+  ],
+  "trap": "Ler “current” como corrente. “Stay current” é manter-se atualizado.",
+  "retrieval": [
+   "What does “fast-moving field” mean?",
+   "Que palavra da pergunta aponta para a finalidade?"
+  ],
+  "transfer": "Exercício autoral: “Wash your hands to ensure safety.” Why should you wash them?",
+  "criteria": [
+   "To ensure safety.",
+   "A finalidade vem depois de “to”."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "To reduce the cost of mental healthcare."
+   },
+   {
+    "id": "b",
+    "text": "To limit the use of AI in mental healthcare."
+   },
+   {
+    "id": "c",
+    "text": "To ensure individuals receive the best care possible."
+   },
+   {
+    "id": "d",
+    "text": "To increase the number of mental health professionals."
+   }
+  ],
+  "pages": [
+   11,
+   12,
+   13
+  ],
+  "statement": "Artificial intelligence is set to transform mental health services (excerpts)\n\n[1] In the aftermath of the global COVID-19 crisis, the need for mental health services has risen sharply throughout the world. This surge has resulted in most jurisdictions having insufficient mental health resources to address the increased demand. Consequently, many mental illnesses go undiagnosed or receive inaccurate diagnoses. When untreated or undertreated, these dysfunctions worsen, causing increasing distress, raising treatment costs, reducing productivity, and, too often, resulting in loss of life.\n\n[2] Thankfully, artificial intelligence (AI), has come to the rescue, using computational tools and algorithms to assist with individual diagnosis and refine psychiatric diagnostic categories. [...] Currently, telephone- and internet-based chatbots assist with access to needed information, support, and guidance, offering non-judgmental, unbiased, and personalized care using algorithms analogous to psychotherapeutic skills such as empathy, patience, humor, and positive feedback. [...]\n\n[3] Dynamic therapeutic resources such as virtual reality (VR) tools and natural language processing (NLP) strategies are AI specialties. These tools may, in the future, yield significant benefits for the delivery of psychiatric services. For example, they could enable individualized personal therapy and a variety of other psychiatric interventions tailored to the needs of individual patients. [...]\n\n[4] AI can enhance many aspects of mental health care. The list of possibilities is long. AI can contribute to the early detection of mental disorders, refine diagnostic categories, improve the accuracy of diagnosis, personalize treatment plans, recognize risks, and predict outcomes. It can also provide remote support and monitoring, expand treatment access and affordability, and facilitate data-driven interventions. AI may substantially improve mental healthcare delivery by analyzing patient health information (PHI) such as laboratory results, interpreting imaging data, and capturing electronic health record (EHR) information to detect real-time data (RTD) trends, patterns, and problems. [...]\n\n[5] AI may prove extremely useful in self-assessment and self-management by equipping patients with tools to automate daily routines and manage distressing features of chronic or recurrent disorders. [...] However, challenges such as ethical quandaries, privacy threats, robotic care, potential bias, inability to adapt to patient context, increasing dependence on technology, and the possibility of error must be acknowledged. [...]\n\n[6] An obvious problem of implementation is that few mental health personnel are trained in AI technology, making it vital that training be mandatory, and providers be incentivized to keep up with technological advances. Psychologists and psychiatrists must stay current in this fast-moving field to ensure individuals receive the best care possible, integrating modern technology into psychiatric training and continuing education. [...]\n\n(PANDI-PERUMAL, S. R. et al. CNS Spectrums, v. 29, n. 3, p. 155-157, 2024. Adapted.)\n\nWhy is it essential for psychologists and psychiatrists to stay current in the field of AI technology?",
+  "statementComplete": true
+ },
+ {
+  "number": 19,
+  "topicId": "ing_01",
+  "subject": "Inglês",
+  "chapter": "Text Comprehension: Digital Technology",
+  "title": "Chatbots with empathy",
+  "concept": "“Such as” introduz exemplos.",
+  "steps": [
+   "O 2º parágrafo fala em “algorithms analogous to psychotherapeutic skills such as empathy, patience, humor, and positive feedback”.",
+   "O chatbot imita habilidades da psicoterapia. Só D fala delas.",
+   "Receitar, operar e examinar o corpo não aparecem.",
+   "A alternativa usa “evolve”, um verbo ruim, mas é a única com a ideia certa.",
+   "Alternativa D."
+  ],
+  "trap": "Marcar A por pensar no que um psiquiatra faz. A pergunta é o que o texto diz que o robô imita.",
+  "retrieval": [
+   "List two skills from the text.",
+   "Por que um robô não pode fazer exame físico?"
+  ],
+  "transfer": "Exercício autoral: “skills such as reading and writing”. How many examples are given?",
+  "criteria": [
+   "Two.",
+   "Vêm depois de “such as”."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "AI chatbots aim to emulate the ability to prescribe medication."
+   },
+   {
+    "id": "b",
+    "text": "AI chatbots aim to emulate the ability to perform surgical procedures."
+   },
+   {
+    "id": "c",
+    "text": "AI chatbots aim to emulate the ability to conduct physical examinations."
+   },
+   {
+    "id": "d",
+    "text": "AI chatbots aim to emulate the ability to evolve psychotherapeutic skills."
+   }
+  ],
+  "pages": [
+   11,
+   12,
+   13
+  ],
+  "statement": "Artificial intelligence is set to transform mental health services (excerpts)\n\n[1] In the aftermath of the global COVID-19 crisis, the need for mental health services has risen sharply throughout the world. This surge has resulted in most jurisdictions having insufficient mental health resources to address the increased demand. Consequently, many mental illnesses go undiagnosed or receive inaccurate diagnoses. When untreated or undertreated, these dysfunctions worsen, causing increasing distress, raising treatment costs, reducing productivity, and, too often, resulting in loss of life.\n\n[2] Thankfully, artificial intelligence (AI), has come to the rescue, using computational tools and algorithms to assist with individual diagnosis and refine psychiatric diagnostic categories. [...] Currently, telephone- and internet-based chatbots assist with access to needed information, support, and guidance, offering non-judgmental, unbiased, and personalized care using algorithms analogous to psychotherapeutic skills such as empathy, patience, humor, and positive feedback. [...]\n\n[3] Dynamic therapeutic resources such as virtual reality (VR) tools and natural language processing (NLP) strategies are AI specialties. These tools may, in the future, yield significant benefits for the delivery of psychiatric services. For example, they could enable individualized personal therapy and a variety of other psychiatric interventions tailored to the needs of individual patients. [...]\n\n[4] AI can enhance many aspects of mental health care. The list of possibilities is long. AI can contribute to the early detection of mental disorders, refine diagnostic categories, improve the accuracy of diagnosis, personalize treatment plans, recognize risks, and predict outcomes. It can also provide remote support and monitoring, expand treatment access and affordability, and facilitate data-driven interventions. AI may substantially improve mental healthcare delivery by analyzing patient health information (PHI) such as laboratory results, interpreting imaging data, and capturing electronic health record (EHR) information to detect real-time data (RTD) trends, patterns, and problems. [...]\n\n[5] AI may prove extremely useful in self-assessment and self-management by equipping patients with tools to automate daily routines and manage distressing features of chronic or recurrent disorders. [...] However, challenges such as ethical quandaries, privacy threats, robotic care, potential bias, inability to adapt to patient context, increasing dependence on technology, and the possibility of error must be acknowledged. [...]\n\n[6] An obvious problem of implementation is that few mental health personnel are trained in AI technology, making it vital that training be mandatory, and providers be incentivized to keep up with technological advances. Psychologists and psychiatrists must stay current in this fast-moving field to ensure individuals receive the best care possible, integrating modern technology into psychiatric training and continuing education. [...]\n\n(PANDI-PERUMAL, S. R. et al. CNS Spectrums, v. 29, n. 3, p. 155-157, 2024. Adapted.)\n\nIdentify a key psychotherapeutic skill below that AI chatbots aim to emulate in providing mental health support mentioned in the text.",
+  "statementComplete": true
+ },
+ {
+  "number": 20,
+  "topicId": "ing_01",
+  "subject": "Inglês",
+  "chapter": "Text Comprehension: Digital Technology",
+  "title": "When no one treats it",
+  "concept": "As consequências aparecem em verbos no -ing.",
+  "steps": [
+   "O 1º parágrafo lista: “causing increasing distress, raising treatment costs, reducing productivity, and [...] loss of life”.",
+   "B traz “reduced productivity”.",
+   "Criatividade não aparece.",
+   "C e D são coisas boas, e o parágrafo só lista perdas.",
+   "Alternativa B."
+  ],
+  "trap": "Marcar A por parecer provável. A resposta precisa estar no texto.",
+  "retrieval": [
+   "What does “undertreated” mean?",
+   "Cite outra consequência da lista."
+  ],
+  "transfer": "Exercício autoral: “Lack of sleep causes errors, reducing safety.” What is reduced?",
+  "criteria": [
+   "Safety.",
+   "É o objeto de “reducing”."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "Diminished creativity"
+   },
+   {
+    "id": "b",
+    "text": "Reduced productivity."
+   },
+   {
+    "id": "c",
+    "text": "Increased physical fitness."
+   },
+   {
+    "id": "d",
+    "text": "Improved social interactions."
+   }
+  ],
+  "pages": [
+   11,
+   12,
+   14
+  ],
+  "statement": "Artificial intelligence is set to transform mental health services (excerpts)\n\n[1] In the aftermath of the global COVID-19 crisis, the need for mental health services has risen sharply throughout the world. This surge has resulted in most jurisdictions having insufficient mental health resources to address the increased demand. Consequently, many mental illnesses go undiagnosed or receive inaccurate diagnoses. When untreated or undertreated, these dysfunctions worsen, causing increasing distress, raising treatment costs, reducing productivity, and, too often, resulting in loss of life.\n\n[2] Thankfully, artificial intelligence (AI), has come to the rescue, using computational tools and algorithms to assist with individual diagnosis and refine psychiatric diagnostic categories. [...] Currently, telephone- and internet-based chatbots assist with access to needed information, support, and guidance, offering non-judgmental, unbiased, and personalized care using algorithms analogous to psychotherapeutic skills such as empathy, patience, humor, and positive feedback. [...]\n\n[3] Dynamic therapeutic resources such as virtual reality (VR) tools and natural language processing (NLP) strategies are AI specialties. These tools may, in the future, yield significant benefits for the delivery of psychiatric services. For example, they could enable individualized personal therapy and a variety of other psychiatric interventions tailored to the needs of individual patients. [...]\n\n[4] AI can enhance many aspects of mental health care. The list of possibilities is long. AI can contribute to the early detection of mental disorders, refine diagnostic categories, improve the accuracy of diagnosis, personalize treatment plans, recognize risks, and predict outcomes. It can also provide remote support and monitoring, expand treatment access and affordability, and facilitate data-driven interventions. AI may substantially improve mental healthcare delivery by analyzing patient health information (PHI) such as laboratory results, interpreting imaging data, and capturing electronic health record (EHR) information to detect real-time data (RTD) trends, patterns, and problems. [...]\n\n[5] AI may prove extremely useful in self-assessment and self-management by equipping patients with tools to automate daily routines and manage distressing features of chronic or recurrent disorders. [...] However, challenges such as ethical quandaries, privacy threats, robotic care, potential bias, inability to adapt to patient context, increasing dependence on technology, and the possibility of error must be acknowledged. [...]\n\n[6] An obvious problem of implementation is that few mental health personnel are trained in AI technology, making it vital that training be mandatory, and providers be incentivized to keep up with technological advances. Psychologists and psychiatrists must stay current in this fast-moving field to ensure individuals receive the best care possible, integrating modern technology into psychiatric training and continuing education. [...]\n\n(PANDI-PERUMAL, S. R. et al. CNS Spectrums, v. 29, n. 3, p. 155-157, 2024. Adapted.)\n\nWhat is one consequence of untreated or undertreated mental illnesses mentioned in the text?",
+  "statementComplete": true
+ },
+ {
+  "number": 21,
+  "topicId": "ing_01",
+  "subject": "Inglês",
+  "chapter": "Text Comprehension: Taxonomy and Terminology",
+  "title": "These tools",
+  "concept": "“These” aponta para algo no plural que acabou de ser dito.",
+  "steps": [
+   "“Dynamic therapeutic resources” está no plural.",
+   "A frase seguinte começa: “These tools may, in the future, yield significant benefits”.",
+   "“These tools” são os recursos citados.",
+   "“It” e “this” são singulares. “They” só aparece na outra frase, retomando “these tools”.",
+   "Alternativa D."
+  ],
+  "trap": "Marcar “they”, que também é plural. A retomada direta, na frase seguinte, é feita por “these”.",
+  "retrieval": [
+   "What noun comes after “these”?",
+   "Qual é o singular de “these”?"
+  ],
+  "transfer": "Exercício autoral: “I bought two lamps. ___ lamps are old.”",
+  "criteria": [
+   "These.",
+   "Plural e perto de quem fala."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "It."
+   },
+   {
+    "id": "b",
+    "text": "This."
+   },
+   {
+    "id": "c",
+    "text": "They."
+   },
+   {
+    "id": "d",
+    "text": "These."
+   }
+  ],
+  "pages": [
+   11,
+   12,
+   14
+  ],
+  "statement": "Artificial intelligence is set to transform mental health services (excerpts)\n\n[1] In the aftermath of the global COVID-19 crisis, the need for mental health services has risen sharply throughout the world. This surge has resulted in most jurisdictions having insufficient mental health resources to address the increased demand. Consequently, many mental illnesses go undiagnosed or receive inaccurate diagnoses. When untreated or undertreated, these dysfunctions worsen, causing increasing distress, raising treatment costs, reducing productivity, and, too often, resulting in loss of life.\n\n[2] Thankfully, artificial intelligence (AI), has come to the rescue, using computational tools and algorithms to assist with individual diagnosis and refine psychiatric diagnostic categories. [...] Currently, telephone- and internet-based chatbots assist with access to needed information, support, and guidance, offering non-judgmental, unbiased, and personalized care using algorithms analogous to psychotherapeutic skills such as empathy, patience, humor, and positive feedback. [...]\n\n[3] Dynamic therapeutic resources such as virtual reality (VR) tools and natural language processing (NLP) strategies are AI specialties. These tools may, in the future, yield significant benefits for the delivery of psychiatric services. For example, they could enable individualized personal therapy and a variety of other psychiatric interventions tailored to the needs of individual patients. [...]\n\n[4] AI can enhance many aspects of mental health care. The list of possibilities is long. AI can contribute to the early detection of mental disorders, refine diagnostic categories, improve the accuracy of diagnosis, personalize treatment plans, recognize risks, and predict outcomes. It can also provide remote support and monitoring, expand treatment access and affordability, and facilitate data-driven interventions. AI may substantially improve mental healthcare delivery by analyzing patient health information (PHI) such as laboratory results, interpreting imaging data, and capturing electronic health record (EHR) information to detect real-time data (RTD) trends, patterns, and problems. [...]\n\n[5] AI may prove extremely useful in self-assessment and self-management by equipping patients with tools to automate daily routines and manage distressing features of chronic or recurrent disorders. [...] However, challenges such as ethical quandaries, privacy threats, robotic care, potential bias, inability to adapt to patient context, increasing dependence on technology, and the possibility of error must be acknowledged. [...]\n\n[6] An obvious problem of implementation is that few mental health personnel are trained in AI technology, making it vital that training be mandatory, and providers be incentivized to keep up with technological advances. Psychologists and psychiatrists must stay current in this fast-moving field to ensure individuals receive the best care possible, integrating modern technology into psychiatric training and continuing education. [...]\n\n(PANDI-PERUMAL, S. R. et al. CNS Spectrums, v. 29, n. 3, p. 155-157, 2024. Adapted.)\n\nIn the passage on paragraph 3, line 01: “Dynamic therapeutic resources such as virtual reality (VR) tools and natural language processing (NLP) strategies are AI specialties.” Which pronoun refers to “Dynamic therapeutic resources”?",
+  "statementComplete": true
+ },
+ {
+  "number": 22,
+  "topicId": "ing_01",
+  "subject": "Inglês",
+  "chapter": "Text Comprehension: Digital Technology",
+  "title": "Patient health information",
+  "concept": "“By” mais -ing mostra o modo de fazer.",
+  "steps": [
+   "O 4º parágrafo diz: “AI may substantially improve mental healthcare delivery by analyzing patient health information (PHI)”.",
+   "C repete essa expressão.",
+   "Sonhos não aparecem. B diz o contrário do texto.",
+   "D troca uma palavra: o texto fala em “electronic health record”, e não “heart record”.",
+   "Alternativa C."
+  ],
+  "trap": "Marcar D por ler depressa. “Heart” e “health” são parecidas.",
+  "retrieval": [
+   "What does PHI include?",
+   "Que troca estraga a letra D?"
+  ],
+  "transfer": "Exercício autoral: “She learned by reading.” How did she learn?",
+  "criteria": [
+   "By reading.",
+   "“By” + -ing indica o modo."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "By interpreting dream data."
+   },
+   {
+    "id": "b",
+    "text": "By leading to less accurate diagnoses."
+   },
+   {
+    "id": "c",
+    "text": "By analyzing patient health information (PHI)."
+   },
+   {
+    "id": "d",
+    "text": "By capturing electronic heart record (EHR) information."
+   }
+  ],
+  "pages": [
+   11,
+   12,
+   14
+  ],
+  "statement": "Artificial intelligence is set to transform mental health services (excerpts)\n\n[1] In the aftermath of the global COVID-19 crisis, the need for mental health services has risen sharply throughout the world. This surge has resulted in most jurisdictions having insufficient mental health resources to address the increased demand. Consequently, many mental illnesses go undiagnosed or receive inaccurate diagnoses. When untreated or undertreated, these dysfunctions worsen, causing increasing distress, raising treatment costs, reducing productivity, and, too often, resulting in loss of life.\n\n[2] Thankfully, artificial intelligence (AI), has come to the rescue, using computational tools and algorithms to assist with individual diagnosis and refine psychiatric diagnostic categories. [...] Currently, telephone- and internet-based chatbots assist with access to needed information, support, and guidance, offering non-judgmental, unbiased, and personalized care using algorithms analogous to psychotherapeutic skills such as empathy, patience, humor, and positive feedback. [...]\n\n[3] Dynamic therapeutic resources such as virtual reality (VR) tools and natural language processing (NLP) strategies are AI specialties. These tools may, in the future, yield significant benefits for the delivery of psychiatric services. For example, they could enable individualized personal therapy and a variety of other psychiatric interventions tailored to the needs of individual patients. [...]\n\n[4] AI can enhance many aspects of mental health care. The list of possibilities is long. AI can contribute to the early detection of mental disorders, refine diagnostic categories, improve the accuracy of diagnosis, personalize treatment plans, recognize risks, and predict outcomes. It can also provide remote support and monitoring, expand treatment access and affordability, and facilitate data-driven interventions. AI may substantially improve mental healthcare delivery by analyzing patient health information (PHI) such as laboratory results, interpreting imaging data, and capturing electronic health record (EHR) information to detect real-time data (RTD) trends, patterns, and problems. [...]\n\n[5] AI may prove extremely useful in self-assessment and self-management by equipping patients with tools to automate daily routines and manage distressing features of chronic or recurrent disorders. [...] However, challenges such as ethical quandaries, privacy threats, robotic care, potential bias, inability to adapt to patient context, increasing dependence on technology, and the possibility of error must be acknowledged. [...]\n\n[6] An obvious problem of implementation is that few mental health personnel are trained in AI technology, making it vital that training be mandatory, and providers be incentivized to keep up with technological advances. Psychologists and psychiatrists must stay current in this fast-moving field to ensure individuals receive the best care possible, integrating modern technology into psychiatric training and continuing education. [...]\n\n(PANDI-PERUMAL, S. R. et al. CNS Spectrums, v. 29, n. 3, p. 155-157, 2024. Adapted.)\n\nThe article indicates that one way AI can contribute to improving the accuracy of mental health diagnoses is:",
+  "statementComplete": true
+ },
+ {
+  "number": 23,
+  "topicId": "ing_01",
+  "subject": "Inglês",
+  "chapter": "Text Comprehension: Digital Technology",
+  "title": "Ethical quandaries",
+  "concept": "“Quandary” é dilema.",
+  "steps": [
+   "O 5º parágrafo lista os desafios: “ethical quandaries, privacy threats, robotic care, potential bias”.",
+   "A fala dos dilemas éticos.",
+   "As outras três trazem vantagens: mais participação, mais precisão, melhor relação.",
+   "Desafio é problema, e só A é um problema.",
+   "Alternativa A."
+  ],
+  "trap": "Pular a palavra por não a conhecer. O “ethical” já ajuda.",
+  "retrieval": [
+   "List two other challenges.",
+   "O que é “potential bias”?"
+  ],
+  "transfer": "Exercício autoral: “The doctor faced an ethical quandary.” Was the decision easy?",
+  "criteria": [
+   "No.",
+   "Era um dilema."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "Expanded ethical quandaries."
+   },
+   {
+    "id": "b",
+    "text": "Increased patient engagement."
+   },
+   {
+    "id": "c",
+    "text": "Enhanced accuracy in diagnoses."
+   },
+   {
+    "id": "d",
+    "text": "Improved patient-therapist relationships."
+   }
+  ],
+  "pages": [
+   11,
+   12,
+   14
+  ],
+  "statement": "Artificial intelligence is set to transform mental health services (excerpts)\n\n[1] In the aftermath of the global COVID-19 crisis, the need for mental health services has risen sharply throughout the world. This surge has resulted in most jurisdictions having insufficient mental health resources to address the increased demand. Consequently, many mental illnesses go undiagnosed or receive inaccurate diagnoses. When untreated or undertreated, these dysfunctions worsen, causing increasing distress, raising treatment costs, reducing productivity, and, too often, resulting in loss of life.\n\n[2] Thankfully, artificial intelligence (AI), has come to the rescue, using computational tools and algorithms to assist with individual diagnosis and refine psychiatric diagnostic categories. [...] Currently, telephone- and internet-based chatbots assist with access to needed information, support, and guidance, offering non-judgmental, unbiased, and personalized care using algorithms analogous to psychotherapeutic skills such as empathy, patience, humor, and positive feedback. [...]\n\n[3] Dynamic therapeutic resources such as virtual reality (VR) tools and natural language processing (NLP) strategies are AI specialties. These tools may, in the future, yield significant benefits for the delivery of psychiatric services. For example, they could enable individualized personal therapy and a variety of other psychiatric interventions tailored to the needs of individual patients. [...]\n\n[4] AI can enhance many aspects of mental health care. The list of possibilities is long. AI can contribute to the early detection of mental disorders, refine diagnostic categories, improve the accuracy of diagnosis, personalize treatment plans, recognize risks, and predict outcomes. It can also provide remote support and monitoring, expand treatment access and affordability, and facilitate data-driven interventions. AI may substantially improve mental healthcare delivery by analyzing patient health information (PHI) such as laboratory results, interpreting imaging data, and capturing electronic health record (EHR) information to detect real-time data (RTD) trends, patterns, and problems. [...]\n\n[5] AI may prove extremely useful in self-assessment and self-management by equipping patients with tools to automate daily routines and manage distressing features of chronic or recurrent disorders. [...] However, challenges such as ethical quandaries, privacy threats, robotic care, potential bias, inability to adapt to patient context, increasing dependence on technology, and the possibility of error must be acknowledged. [...]\n\n[6] An obvious problem of implementation is that few mental health personnel are trained in AI technology, making it vital that training be mandatory, and providers be incentivized to keep up with technological advances. Psychologists and psychiatrists must stay current in this fast-moving field to ensure individuals receive the best care possible, integrating modern technology into psychiatric training and continuing education. [...]\n\n(PANDI-PERUMAL, S. R. et al. CNS Spectrums, v. 29, n. 3, p. 155-157, 2024. Adapted.)\n\nBased on the article, one of the challenges associated with AI in mental health care is:",
+  "statementComplete": true
+ },
+ {
+  "number": 24,
+  "topicId": "ing_01",
+  "subject": "Inglês",
+  "chapter": "Text Comprehension: Digital Technology",
+  "title": "Training the staff",
+  "concept": "“Mandatory” é obrigatório.",
+  "steps": [
+   "O 6º parágrafo diz: poucos profissionais têm formação em IA.",
+   "Por isso, “training be mandatory, and providers be incentivized”.",
+   "D junta as duas medidas.",
+   "Custo, limite e aumento do número de profissionais não aparecem.",
+   "Alternativa D."
+  ],
+  "trap": "Marcar C porque “few personnel” parece falta de gente. Falta gente treinada, e não gente.",
+  "retrieval": [
+   "What is the problem described in paragraph 6?",
+   "O que quer dizer “providers”?"
+  ],
+  "transfer": "Exercício autoral: “Helmets are mandatory.” Can you ride without one?",
+  "criteria": [
+   "No.",
+   "É obrigatório."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "Reducing the cost of AI technology."
+   },
+   {
+    "id": "b",
+    "text": "Limiting the use of AI in mental healthcare."
+   },
+   {
+    "id": "c",
+    "text": "Increasing the number of mental health professionals."
+   },
+   {
+    "id": "d",
+    "text": "Making AI training mandatory and incentivizing providers."
+   }
+  ],
+  "pages": [
+   11,
+   12,
+   14
+  ],
+  "statement": "Artificial intelligence is set to transform mental health services (excerpts)\n\n[1] In the aftermath of the global COVID-19 crisis, the need for mental health services has risen sharply throughout the world. This surge has resulted in most jurisdictions having insufficient mental health resources to address the increased demand. Consequently, many mental illnesses go undiagnosed or receive inaccurate diagnoses. When untreated or undertreated, these dysfunctions worsen, causing increasing distress, raising treatment costs, reducing productivity, and, too often, resulting in loss of life.\n\n[2] Thankfully, artificial intelligence (AI), has come to the rescue, using computational tools and algorithms to assist with individual diagnosis and refine psychiatric diagnostic categories. [...] Currently, telephone- and internet-based chatbots assist with access to needed information, support, and guidance, offering non-judgmental, unbiased, and personalized care using algorithms analogous to psychotherapeutic skills such as empathy, patience, humor, and positive feedback. [...]\n\n[3] Dynamic therapeutic resources such as virtual reality (VR) tools and natural language processing (NLP) strategies are AI specialties. These tools may, in the future, yield significant benefits for the delivery of psychiatric services. For example, they could enable individualized personal therapy and a variety of other psychiatric interventions tailored to the needs of individual patients. [...]\n\n[4] AI can enhance many aspects of mental health care. The list of possibilities is long. AI can contribute to the early detection of mental disorders, refine diagnostic categories, improve the accuracy of diagnosis, personalize treatment plans, recognize risks, and predict outcomes. It can also provide remote support and monitoring, expand treatment access and affordability, and facilitate data-driven interventions. AI may substantially improve mental healthcare delivery by analyzing patient health information (PHI) such as laboratory results, interpreting imaging data, and capturing electronic health record (EHR) information to detect real-time data (RTD) trends, patterns, and problems. [...]\n\n[5] AI may prove extremely useful in self-assessment and self-management by equipping patients with tools to automate daily routines and manage distressing features of chronic or recurrent disorders. [...] However, challenges such as ethical quandaries, privacy threats, robotic care, potential bias, inability to adapt to patient context, increasing dependence on technology, and the possibility of error must be acknowledged. [...]\n\n[6] An obvious problem of implementation is that few mental health personnel are trained in AI technology, making it vital that training be mandatory, and providers be incentivized to keep up with technological advances. Psychologists and psychiatrists must stay current in this fast-moving field to ensure individuals receive the best care possible, integrating modern technology into psychiatric training and continuing education. [...]\n\n(PANDI-PERUMAL, S. R. et al. CNS Spectrums, v. 29, n. 3, p. 155-157, 2024. Adapted.)\n\nAccording to the article, ensuring that mental health personnel are prepared for the integration of AI technology is identified as a crucial step to:",
+  "statementComplete": true
+ },
+ {
+  "number": 25,
+  "topicId": "bio_estrutura_fisio_celular",
+  "subject": "Biologia",
+  "chapter": "Composição Química Celular: Proteínas e sua Função Estrutural",
+  "title": "A ligação entre aminoácidos",
+  "concept": "A ligação peptídica une a carboxila de um aminoácido ao amino do outro.",
+  "steps": [
+   "O polímero de aminoácidos é a proteína.",
+   "Todo aminoácido tem um grupo amino (–NH₂) e uma carboxila (–COOH).",
+   "A carboxila perde OH, o amino perde H, e sai água. Sobra a ligação C–N.",
+   "Aldeído, cetona e éster não fazem parte dessa reação.",
+   "Alternativa D."
+  ],
+  "trap": "Marcar “amida” em B. A amida é o que se forma depois da ligação, e não um dos grupos que reagem.",
+  "retrieval": [
+   "Quantas águas saem ao unir 10 aminoácidos?",
+   "O que são aminoácidos essenciais?"
+  ],
+  "transfer": "Exercício autoral: um peptídeo tem 5 aminoácidos em fila. Quantas ligações peptídicas há?",
+  "criteria": [
+   "Quatro.",
+   "Sempre uma a menos que o número de aminoácidos."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "Aldeído e éster."
+   },
+   {
+    "id": "b",
+    "text": "Cetona e amida."
+   },
+   {
+    "id": "c",
+    "text": "Cetona e aldeído."
+   },
+   {
+    "id": "d",
+    "text": "Carboxila e amino."
+   }
+  ],
+  "pages": [
+   15
+  ],
+  "statement": "Leia atentamente o texto abaixo e responda ao que se pede.\n\nA dieta vegana pode contribuir para uma condição caracterizada pela deficiência de nutrientes essenciais que são encontrados principalmente em alimentos de origem animal. Embora uma alimentação vegana bem planejada com acompanhamento de um profissional habilitado possa suprir a maioria dos nutrientes, a falta de atenção ao balanceamento dietético aumenta o risco de deficiências, especialmente em populações vulneráveis. A deficiência de nutrientes compromete a saúde, levando a problemas como anemia e baixa imunidade. Uma atenção especial deve ser dada à ingestão adequada de aminoácidos, uma vez que eles formam polímeros que desempenham diversas funções no nosso organismo.\n\nOs polímeros citados acima são formados através de ligações covalentes entre quais grupos?",
+  "statementComplete": true
+ },
+ {
+  "number": 26,
+  "topicId": "bio_fisio_animal",
+  "subject": "Biologia",
+  "chapter": "Coração e Vasos Sanguíneos",
+  "title": "A gordura que entope",
+  "concept": "O LDL leva colesterol do fígado aos tecidos. Em excesso, ele se deposita na parede das artérias.",
+  "steps": [
+   "A placa de ateroma junta colesterol, células de defesa e tecido fibroso na parede do vaso.",
+   "Quem leva esse colesterol até lá é o LDL, chamado de “colesterol ruim”.",
+   "O HDL faz o caminho de volta, dos tecidos ao fígado, e protege.",
+   "O VLDL carrega mais triglicerídeos. Triglicerídeo é gordura, e não lipoproteína.",
+   "Alternativa A."
+  ],
+  "trap": "Trocar LDL por HDL. Lembre: o L de “low” é o que se quer baixo.",
+  "retrieval": [
+   "Por que a placa pode causar infarto?",
+   "O que é isquemia?"
+  ],
+  "transfer": "Exercício autoral: um exame mostra LDL alto e HDL baixo. O risco cardíaco é maior ou menor?",
+  "criteria": [
+   "Maior.",
+   "Chega muito colesterol à parede e volta pouco."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "LDL."
+   },
+   {
+    "id": "b",
+    "text": "HDL."
+   },
+   {
+    "id": "c",
+    "text": "VLDL."
+   },
+   {
+    "id": "d",
+    "text": "Triglicerídeo."
+   }
+  ],
+  "pages": [
+   15
+  ],
+  "statement": "Leia atentamente o texto abaixo e responda ao que se pede.\n\nO Infarto Agudo do Miocárdio (IAM) é uma das principais causas de mortalidade no Brasil e no mundo. O Ministério da Saúde estima que, no Brasil, ocorram entre 300 mil e 400 mil casos de infarto anualmente, com um índice de mortalidade que pode variar entre 14% e 20%. A cada 5 a 7 infartos, ocorre um óbito, muitas vezes devido à demora no atendimento médico. Fatores de risco como hipertensão, diabetes, colesterol elevado, tabagismo e sedentarismo são os principais contribuintes para o desenvolvimento da doença. Além disso, o IAM pode ser prevenido através de mudanças no estilo de vida, como uma dieta equilibrada, prática regular de exercícios e controle dos fatores de risco.\n\nUma das principais causas do IAM é a obstrução dos vasos sanguíneos ocasionada pela formação das placas de ateroma, que podem levar à formação de trombos e consequentemente a isquemia do tecido cardíaco. Assinale a alternativa CORRETA que apresenta a lipoproteína que está diretamente relacionada à formação da placa citada acima.",
+  "statementComplete": true
+ },
+ {
+  "number": 27,
+  "topicId": "bio_fisio_animal",
+  "subject": "Biologia",
+  "chapter": "Embriologia Animal",
+  "title": "A casca que vira placenta",
+  "concept": "No blastocisto, o trofoblasto é a camada de fora e o embrioblasto é o grupo de células de dentro.",
+  "steps": [
+   "A figura mostra uma bola oca com células juntas num lado: é o blastocisto.",
+   "1 é o trofoblasto. Ele participa da formação da placenta. C está certa.",
+   "2 é o embrioblasto, que forma o embrião. É pluripotente: já não forma tudo, como a placenta.",
+   "3 é a blastocele, e não a cavidade amniótica. D erra porque a mórula é maciça e vem antes.",
+   "Alternativa C."
+  ],
+  "trap": "Marcar A. Totipotente forma tudo, inclusive a placenta. Isso vale só para o zigoto e as primeiras células.",
+  "retrieval": [
+   "Em que fase o embrião se implanta no útero?",
+   "De onde vêm as células-tronco embrionárias?"
+  ],
+  "transfer": "Exercício autoral: se só a camada 1 for retirada, que parte da gestação fica comprometida?",
+  "criteria": [
+   "A placenta.",
+   "Sem ela não há implantação."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "as células da camada 2 ainda mantêm a capacidade totipotente."
+   },
+   {
+    "id": "b",
+    "text": "a cavidade 3 irá se desenvolver e formar a cavidade amniótica que envolve o embrião."
+   },
+   {
+    "id": "c",
+    "text": "as células da camada 1 têm o potencial de formar a barreira placentária que protege o feto."
+   },
+   {
+    "id": "d",
+    "text": "o embrião, agora na fase de mórula, está preparado para começar a implantação no epitélio uterino."
+   }
+  ],
+  "pages": [
+   16
+  ],
+  "statement": "Analise a imagem a seguir que representa um embrião de mamífero:\n\nDisponível em: https://pt.wikipedia.org/wiki/Bl%C3%A1stula. Acesso em: 12 set. 2024. Adaptada.\n\nCom base nesse estágio embrionário, é CORRETO afirmar que:",
+  "statementComplete": true
+ },
+ {
+  "number": 28,
+  "topicId": "bio_metabolismo_energetico",
+  "subject": "Biologia",
+  "chapter": "Bioenergética: Fermentação e Respiração",
+  "title": "O gás que para a respiração da célula",
+  "concept": "O cianeto trava a última etapa da respiração celular.",
+  "steps": [
+   "O cianeto se liga à citocromo c oxidase, na membrana interna da mitocôndria.",
+   "Essa proteína entrega os elétrons ao oxigênio. Travada, toda a cadeia para.",
+   "Sem a cadeia não há gradiente de prótons, e a fosforilação oxidativa deixa de fazer ATP. É D.",
+   "Glicólise e fermentação ocorrem no citoplasma, e o enunciado fala de processo mitocondrial.",
+   "Alternativa D."
+  ],
+  "trap": "Achar que falta oxigênio no sangue. Ele chega à célula, mas ela não consegue usá-lo.",
+  "retrieval": [
+   "Qual é o aceptor final dos elétrons?",
+   "Por que a glicólise sozinha não sustenta o cérebro?"
+  ],
+  "transfer": "Exercício autoral: com o cianeto, o consumo de O₂ da célula sobe ou cai?",
+  "criteria": [
+   "Cai.",
+   "Os elétrons não chegam ao oxigênio."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "bloquear a glicólise, impedindo a produção de ATP a partir da quebra da glicose."
+   },
+   {
+    "id": "b",
+    "text": "interromper a fermentação lática ao impedir a conversão de piruvato em lactato."
+   },
+   {
+    "id": "c",
+    "text": "impedir a formação de ácido pirúvico, bloqueando a entrada dele no ciclo de Krebs."
+   },
+   {
+    "id": "d",
+    "text": "inibir a cadeia de transporte de elétrons, impedindo a produção de ATP pela fosforilação oxidativa."
+   }
+  ],
+  "pages": [
+   16
+  ],
+  "statement": "Leia atentamente o texto abaixo e responda ao que se pede.\n\nEm janeiro de 2013, na cidade de Santa Maria, no estado do Rio Grande do Sul, o Brasil assistiu ao noticiário informando o incêndio na Boate Kiss. O incêndio ocasionou 242 mortes e deixou 636 sobreviventes. Um dos fatos mais impactantes veio após a perícia confirmar que a espuma utilizada no teto e nas paredes da boate foi responsável pela liberação de um gás tóxico denominado cianeto. Esse gás foi responsável pela morte da grande maioria das vítimas ao interferir em um processo metabólico mitocondrial.\n\nO gás liberado no acidente, identificado pela perícia, é responsável por:",
+  "statementComplete": true
+ },
+ {
+  "number": 29,
+  "topicId": "bio_evolucao",
+  "subject": "Biologia",
+  "chapter": "Evolução Biológica: Construção Histórica",
+  "title": "O resto de uma cauda",
+  "concept": "Órgão vestigial é o que ficou reduzido e perdeu a função que tinha no ancestral.",
+  "steps": [
+   "O cóccix é um osso pequeno no fim da coluna.",
+   "O texto diz que ele é parte da cauda dos ancestrais. Hoje não funciona como cauda.",
+   "Isso define um órgão vestigial.",
+   "Homólogo e análogo servem para comparar órgãos de duas espécies, o que a pergunta não faz.",
+   "Alternativa A."
+  ],
+  "trap": "Marcar “homólogo”. O cóccix é homólogo à cauda de um macaco, mas a questão olha só para a redução no ser humano.",
+  "retrieval": [
+   "Cite outro órgão vestigial humano.",
+   "O que os órgãos vestigiais contam sobre a evolução?"
+  ],
+  "transfer": "Exercício autoral: as asas do avestruz não servem para voar. O que elas indicam?",
+  "criteria": [
+   "Que os ancestrais voavam.",
+   "São vestigiais para o voo."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "vestigial."
+   },
+   {
+    "id": "b",
+    "text": "análogo."
+   },
+   {
+    "id": "c",
+    "text": "homólogo."
+   },
+   {
+    "id": "d",
+    "text": "homólogo e análogo."
+   }
+  ],
+  "pages": [
+   17
+  ],
+  "statement": "Leia atentamente o texto abaixo e responda ao que se pede.\n\nHumanos ainda possuem estrutura semelhante a um rabo durante o desenvolvimento no útero, mas a cauda geralmente desaparece após a oitava semana. De fato, os humanos e os grandes primatas disseram adeus às caudas cerca de 25 milhões de anos atrás, quando o grupo se separou dos macacos do Velho Mundo. Há um debate a respeito das causas dessa perda, com argumentos em favor de mutações em genes específicos, em oposição à ideia de perda devido à transição para o bipedalismo.\n\n(WEISBERGER, Mindy. CNN Brasil, 24 mar. 2024. Adaptado.)\n\nSabendo que o cóccix é um minúsculo osso presente na parte inferior da coluna vertebral do homem e considerado parte da cauda presente em nossos ancestrais distantes, evolutivamente ele é considerado um órgão:",
+  "statementComplete": true
+ },
+ {
+  "number": 30,
+  "topicId": "bio_fisio_animal",
+  "subject": "Biologia",
+  "chapter": "Reprodução Humana e Métodos Contraceptivos",
+  "title": "Hormônio constante, ovulação parada",
+  "concept": "Estrogênio e progesterona constantes freiam a hipófise.",
+  "steps": [
+   "O adesivo libera os dois hormônios pela pele, em nível constante.",
+   "A hipófise percebe e reduz FSH e LH. Sem o pico de LH não há ovulação. É C.",
+   "A cai: o injetável aumenta a progesterona, e não diminui. B cai: o DIU de cobre não tem hormônio.",
+   "D começa bem, mas erra no fim: com a pílula, o endométrio fica fino.",
+   "Alternativa C."
+  ],
+  "trap": "Marcar D sem ler até o fim. O “endométrio espesso” estraga a alternativa.",
+  "retrieval": [
+   "Como age o DIU de cobre?",
+   "Por que o nível constante impede o pico de LH?"
+  ],
+  "transfer": "Exercício autoral: o que acontece com o LH de quem esquece várias pílulas seguidas?",
+  "criteria": [
+   "Ele pode voltar a subir.",
+   "Há risco de ovulação."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "de anticoncepcionais injetáveis resulta na diminuição dos níveis de progesterona no corpo, levando à atrofia do endométrio e prevenindo a gravidez."
+   },
+   {
+    "id": "b",
+    "text": "do DIU de cobre interfere na produção hormonal, causando a elevação dos níveis de progesterona e impedindo a ovulação durante o ciclo menstrual."
+   },
+   {
+    "id": "c",
+    "text": "de adesivos transdérmicos de contraceptivos hormonais mantém os níveis de estrogênio e progesterona constantes, inibindo a liberação de FSH e LH pela hipófise, o que impede a ovulação."
+   },
+   {
+    "id": "d",
+    "text": "de pílulas anticoncepcionais mantém os níveis de estrogênio e progesterona elevados durante todo o ciclo, suprimindo a secreção de FSH e LH, o que impede a ovulação e promove um endométrio espesso."
+   }
+  ],
+  "pages": [
+   17
+  ],
+  "statement": "O ciclo menstrual é composto por variações de hormônios como o FSH (hormônio folículo estimulante), estrogênio, LH (hormônio luteinizante) e progesterona, que atuam em diferentes regiões do organismo, como no hipotálamo e endométrio. Para evitar a gravidez, existem métodos contraceptivos que atuam de formas diferentes no organismo da mulher.\n\nDe acordo com os diversos métodos contraceptivos disponíveis no mercado, é CORRETO afirmar que o uso:",
+  "statementComplete": true
+ },
+ {
+  "number": 31,
+  "topicId": "bio_fisio_animal",
+  "subject": "Biologia",
+  "chapter": "Fisiologia da Coordenação Nervosa I",
+  "title": "A capa do nervo",
+  "concept": "A bainha de mielina é feita por células da glia.",
+  "steps": [
+   "O texto diz qual estrutura se perde: a bainha de mielina.",
+   "Nos nervos, quem a forma são as células de Schwann. No cérebro e na medula, os oligodendrócitos.",
+   "As duas são células da glia, que dão apoio aos neurônios.",
+   "Vaso, músculo e tecido do tumor estão por perto, mas não formam a bainha.",
+   "Alternativa A."
+  ],
+  "trap": "Marcar B ou D porque o texto cita vaso e tumor. Eles comprimem; quem é danificada é a mielina.",
+  "retrieval": [
+   "O que a mielina faz com a velocidade do impulso?",
+   "Onde ficam os nódulos de Ranvier?"
+  ],
+  "transfer": "Exercício autoral: um neurônio perdeu a mielina. O impulso fica mais rápido ou mais lento?",
+  "criteria": [
+   "Mais lento.",
+   "Ele deixa de saltar de nódulo em nódulo."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "da glia associadas aos neurônios."
+   },
+   {
+    "id": "b",
+    "text": "do epitélio de revestimento vascular."
+   },
+   {
+    "id": "c",
+    "text": "do tecido muscular adjacente ao nervo."
+   },
+   {
+    "id": "d",
+    "text": "do tecido conjuntivo adjacente ao tumor."
+   }
+  ],
+  "pages": [
+   18
+  ],
+  "statement": "Leia atentamente o texto abaixo e responda ao que se pede.\n\nEssa reportagem ilustra um grande desafio sofrido por vários pacientes acometidos com a síndrome da neuralgia do trigêmeo, que apresenta uma incidência de 3 a 5 casos para cada 100.000 pessoas. Essa síndrome cursa com dores excruciantes em regiões como lábios, gengivas e bochechas. A fisiopatologia não é bem conhecida, mas cientistas sugerem que seja causada por compressão do nervo trigêmeo por vasos sanguíneos ou tumores, o que leva à perda da bainha de mielina, alterando a despolarização e levando à reverberação, o que resulta em impulsos fora do lugar adequado, os quais se manifestam sob a forma de dor.\n\nA estrutura danificada pela compressão vascular ou tumoral é organizada por células:",
+  "statementComplete": true
+ },
+ {
+  "number": 32,
+  "topicId": "bio_fisio_animal",
+  "subject": "Biologia",
+  "chapter": "Fisiologia da Digestão",
+  "title": "O esôfago que mudou de pele",
+  "concept": "A forma da célula mostra a função dela.",
+  "steps": [
+   "O órgão é o esôfago: epitélio de várias camadas, achatado e sem queratina.",
+   "O novo epitélio tem uma camada de células colunares com projeções curtas: são microvilosidades.",
+   "Microvilosidade aumenta a superfície e serve para absorver. As células que secretam glicoproteínas produzem muco.",
+   "Juntas: absorção e produção de muco, como no intestino.",
+   "Alternativa D."
+  ],
+  "trap": "Marcar A confundindo microvilosidades com cílios. Cílios são maiores, se movem e têm microtúbulos, e não actina.",
+  "retrieval": [
+   "Por que o epitélio original protegia contra atrito?",
+   "Onde há microvilosidades no corpo?"
+  ],
+  "transfer": "Exercício autoral: um epitélio tem cílios que se movem. Qual é a função provável?",
+  "criteria": [
+   "Transportar e limpar, como na traqueia.",
+   "O batimento empurra o muco."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "Limpeza e transporte epitelial."
+   },
+   {
+    "id": "b",
+    "text": "Proteção contra atrito extremo."
+   },
+   {
+    "id": "c",
+    "text": "Adaptação ao volume de água."
+   },
+   {
+    "id": "d",
+    "text": "Absorção e produção de muco."
+   }
+  ],
+  "pages": [
+   19
+  ],
+  "statement": "Leia atentamente o texto abaixo e responda ao que se pede.\n\nA compreensão da estrutura morfológica de células e tecidos é fundamental para o entendimento da fisiologia de órgãos e sistemas. Pode-se dizer que a morfologia é a plástica da função, ou seja, alterando-se a morfologia celular, a sua função pode ser impactada. Assim sendo, imagine um órgão formado por células epiteliais organizadas em várias camadas, sendo que a camada mais superior apresenta células achatadas sem queratina. Agora, imagine que esse mesmo órgão foi agredido cronicamente por ácido derivado do estômago, fazendo com que o paciente desenvolvesse um quadro importante de dor abdominal associado a refluxo. Em função dessa agressão, o epitélio desse órgão foi lesado, e sofreu uma transformação adaptativa conhecida como metaplasia, na qual as células epiteliais agora estão organizadas em única camada de células colunares, sendo que a porção superior dessas células agora apresentam projeções curtas da membrana plasmática que aumentam a superfície celular e são sustentadas por filamentos de actina. Ademais, encontram-se nesse novo epitélio células secretoras de glicoproteínas que o protegem frente à acidez do suco gástrico.\n\nA partir da leitura do texto, relacione a nova morfologia epitelial à sua provável função.",
+  "statementComplete": true
+ },
+ {
+  "number": 33,
+  "topicId": "bio_fisio_animal",
+  "subject": "Biologia",
+  "chapter": "Fisiologia da Digestão",
+  "title": "Onde fica o fígado",
+  "concept": "O fígado produz a bile e controla boa parte do metabolismo.",
+  "steps": [
+   "Ácidos biliares são feitos no fígado.",
+   "Ele também trata gorduras, açúcares, álcool e remédios: por isso adoece com excesso deles.",
+   "Fica no alto do abdômen, do lado direito, sob o diafragma.",
+   "No alto à esquerda ficam o baço e boa parte do estômago. O apêndice fica embaixo, à direita.",
+   "Alternativa B."
+  ],
+  "trap": "Trocar os lados: direita e esquerda são do paciente, e não de quem olha.",
+  "retrieval": [
+   "Onde a bile fica guardada?",
+   "O que a bile faz com as gorduras?"
+  ],
+  "transfer": "Exercício autoral: dor forte embaixo, à direita, faz pensar em que órgão?",
+  "criteria": [
+   "No apêndice.",
+   "Ele fica no quadrante inferior direito."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "inferior direito."
+   },
+   {
+    "id": "b",
+    "text": "superior direito."
+   },
+   {
+    "id": "c",
+    "text": "inferior esquerdo."
+   },
+   {
+    "id": "d",
+    "text": "superior esquerdo."
+   }
+  ],
+  "pages": [
+   19
+  ],
+  "statement": "Um determinado órgão vital do corpo humano consegue exercer funções que vão desde o controle do metabolismo corporal até a síntese de substâncias conhecidas como ácidos biliares. Esse órgão pode ser afetado por diversos fatores, como: aumento da ingestão de lipídeos, infecções virais e bacterianas, abuso de drogas lícitas e ilícitas, bem como utilização demasiada de medicamentos.\n\nO órgão descrito no texto está localizado na região abdominal no quadrante:",
+  "statementComplete": true
+ },
+ {
+  "number": 34,
+  "topicId": "bio_genetica",
+  "subject": "Biologia",
+  "chapter": "Herança Sexual",
+  "title": "Mosaico do cromossomo X",
+  "concept": "Nas mulheres, um dos dois X de cada célula é desligado ao acaso.",
+  "steps": [
+   "O X desligado forma o corpúsculo de Barr.",
+   "Numa mulher heterozigota, algumas células usam o X normal e outras, o X com a mutação. Por isso há manchas na pele.",
+   "O mesmo só acontece com genes do cromossomo X. A visão de cores (daltonismo) é um deles: A.",
+   "Os cromossomos 1, 7 e 11 são autossomos, e os dois exemplares funcionam.",
+   "Alternativa A."
+  ],
+  "trap": "Aceitar qualquer “mulher heterozigota”. O que importa é o gene estar no X.",
+  "retrieval": [
+   "Quantos corpúsculos de Barr tem uma mulher XX?",
+   "Por que homens XY não formam esse mosaico?"
+  ],
+  "transfer": "Exercício autoral: por que gatos de três cores são quase sempre fêmeas?",
+  "criteria": [
+   "O gene da cor preta ou laranja fica no X.",
+   "Cada célula desliga um X diferente."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "Uma mulher heterozigota para uma mutação ligada ao X que afeta a visão de cores, resultando em algumas células da retina que detectam cores normais e outras que não detectam."
+   },
+   {
+    "id": "b",
+    "text": "Uma mulher heterozigota para uma mutação autossômica recessiva no cromossomo 1 que afeta o metabolismo de lipídios, resultando em acúmulo de gordura em certas áreas do corpo."
+   },
+   {
+    "id": "c",
+    "text": "Uma mulher heterozigota para uma mutação ligada ao cromossomo 11 que causa anemia falciforme, resultando em hemácias normais em algumas áreas do corpo e em forma de foice em outras."
+   },
+   {
+    "id": "d",
+    "text": "Uma mulher heterozigota para uma mutação autossômica recessiva no cromossomo 7 que causa fibrose cística, apresentando sintomas respiratórios em alguns órgãos, mas não em outros."
+   }
+  ],
+  "pages": [
+   20
+  ],
+  "statement": "Leia atentamente o texto abaixo e responda ao que se pede.\n\nUma paciente do sexo feminino de 23 anos de idade é heterozigota para uma mutação recessiva que impede o desenvolvimento de glândulas sudoríparas. Como resultado, ela apresenta um padrão de mosaico na pele, com algumas áreas possuindo glândulas sudoríparas funcionais e outras não. Esse padrão é um reflexo de um fenômeno que leva à formação do corpúsculo de Barr, conforme descrito por Murray Barr.\n\nConsiderando o fenômeno descrito no enunciado, assinale a alternativa com a situação clínica CORRETA que poderia fornecer um exemplo adicional da expressão encontrada na paciente.",
+  "statementComplete": true
+ },
+ {
+  "number": 35,
+  "topicId": "bio_fisio_animal",
+  "subject": "Biologia",
+  "chapter": "Sangue e Imunologia",
+  "title": "O glifosato e a doença celíaca",
+  "concept": "Na doença autoimune, as defesas atacam o próprio corpo.",
+  "steps": [
+   "O comando pede uma relação com as doenças citadas no texto.",
+   "O texto cita a doença celíaca. Nela, o glúten provoca uma reação de defesa que agride as vilosidades do intestino delgado. É C.",
+   "A: tirar ferro do corpo levaria a outra anemia, a ferropriva. B: a dura-máter é uma meninge, e não a barreira hematoencefálica.",
+   "D: a osteoporose está ligada à queda de estrógeno, e não ao aumento.",
+   "Alternativa C."
+  ],
+  "trap": "Marcar B ao ler “barreira hematoencefálica”. Essa barreira está na parede dos capilares do cérebro.",
+  "retrieval": [
+   "O que o glúten provoca no celíaco?",
+   "O que significa quelar o ferro?"
+  ],
+  "transfer": "Exercício autoral: um celíaco perde vilosidades. Que problema de nutrição aparece?",
+  "criteria": [
+   "Má absorção de nutrientes.",
+   "A superfície do intestino diminui."
+  ],
+  "difficulty": "hard",
+  "options": [
+   {
+    "id": "a",
+    "text": "influenciar a longo prazo no aparecimento da anemia hemolítica."
+   },
+   {
+    "id": "b",
+    "text": "ultrapassar uma das barreiras hematoencefálicas, a dura-máter."
+   },
+   {
+    "id": "c",
+    "text": "desenvolver um distúrbio autoimune com ação direta nas células do intestino delgado."
+   },
+   {
+    "id": "d",
+    "text": "potencializar o aparecimento de uma das doenças causadas pelo aumento de estrógeno."
+   }
+  ],
+  "pages": [
+   20
+  ],
+  "statement": "Leia atentamente o texto abaixo e responda ao que se pede.\n\nFitossanitários e doenças hepáticas: um desafio à saúde pública no Brasil\n\nEm relação à saúde humana e animal, estudos apontam o potencial deletério do herbicida glifosato. Esse herbicida é capaz de: reduzir a fertilidade de animais, quelar substâncias como ferro, cobalto e cobre, transpassar a barreira hematoencefálica humana, se acumular no cérebro e no líquido cefalorraquidiano. Outros estudos apontam também a correlação entre o herbicida e o aparecimento ou o agravamento de algumas patologias como a doença celíaca e a de Parkinson, a osteoporose, o hipotireoidismo, o glaucoma, entre outras.\n\n(MOLICA, Letícia Ramos. Trabalho de Conclusão de Curso. Unesp, 2022. Adaptado.)\n\nCom base nas patologias informadas no texto, o herbicida glifosato pode:",
+  "statementComplete": true
+ },
+ {
+  "number": 36,
+  "topicId": "bio_microbiologia",
+  "subject": "Biologia",
+  "chapter": "Vírus",
+  "title": "O mosquito que vive muito",
+  "concept": "A febre amarela é causada por um vírus e transmitida por mosquitos.",
+  "steps": [
+   "No ciclo silvestre, os mosquitos Haemagogus e Sabethes levam o vírus entre macacos e, às vezes, para pessoas.",
+   "Quanto mais tempo o mosquito vive, mais gente e mais macacos ele pica depois de infectado. D está certa.",
+   "A cai: os hospedeiros são macacos, e quem transmite é o mosquito. B cai: animal resistente não adoeceria.",
+   "C cai: quem transmite é o mosquito adulto, pela picada, e não a larva.",
+   "Alternativa D."
+  ],
+  "trap": "Achar que o macaco transmite a doença. Ele adoece também e serve de aviso de que o vírus chegou.",
+  "retrieval": [
+   "Que mosquito transmite a febre amarela na cidade?",
+   "Como o desastre ambiental pode favorecer a doença?"
+  ],
+  "transfer": "Exercício autoral: qual é a melhor prevenção contra a febre amarela?",
+  "criteria": [
+   "A vacina.",
+   "Ela protege mesmo onde o mosquito não some."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "da morte dos roedores infectados, principais hospedeiros e transmissores silvestres."
+   },
+   {
+    "id": "b",
+    "text": "do estresse causado nos animais da área, o que os fazem adoecer e ficarem resistentes."
+   },
+   {
+    "id": "c",
+    "text": "do contato acidental do homem com as larvas da espécie Haemagogus sp., no ambiente silvestre."
+   },
+   {
+    "id": "d",
+    "text": "dos vetores possuírem um tempo de vida longo para mosquitos, favorecendo a propagação do vírus."
+   }
+  ],
+  "pages": [
+   21
+  ],
+  "statement": "Leia atentamente o texto abaixo e responda ao que se pede.\n\nA possível relação entre o acidente de Mariana e o aumento do número de casos de febre amarela\n\nEm novembro de 2015, a mineradora Samarco foi responsável por um grande acidente ambiental na cidade de Mariana (MG). O rompimento da barragem de Fundão derramou uma grande quantidade de lama, que atingiu uma extensa área de vegetação, rios, córregos e, até mesmo, o mar. Várias espécies de animais e plantas morreram no incidente que causou a morte de 17 pessoas. Esse acidente teve grande impacto ambiental negativo e provavelmente tem relação com o aumento de casos de febre amarela em 2017.\n\n(SANTOS, Vanessa Sardinha. Brasil Escola. Adaptado.)\n\nCom base nas informações do texto, é CORRETO afirmar que o aumento de casos da febre amarela aconteceu em virtude:",
+  "statementComplete": true
+ },
+ {
+  "number": 37,
+  "topicId": "bio_microbiologia",
+  "subject": "Biologia",
+  "chapter": "Procariotos",
+  "title": "Antibiótico no esgoto",
+  "concept": "O antibiótico seleciona: mata as sensíveis e deixa as resistentes.",
+  "steps": [
+   "A imagem mostra bactérias e resíduos indo de pessoas e animais para o esgoto, a água e o solo.",
+   "Com remédio no esgoto, as bactérias sensíveis morrem e as resistentes se multiplicam. É seleção: B.",
+   "A erra: quem fica resistente é a bactéria, e não a pessoa.",
+   "C promete fim da resistência, que só pode ser reduzida. D erra: a troca de genes é natural e não é dirigida.",
+   "Alternativa B."
+  ],
+  "trap": "Marcar A, a confusão mais comum. O corpo da pessoa não muda.",
+  "retrieval": [
+   "O que é transferência horizontal de genes?",
+   "Por que o plasmídeo ajuda a espalhar resistência?"
+  ],
+  "transfer": "Exercício autoral: por que não se deve jogar antibiótico vencido na pia?",
+  "criteria": [
+   "Ele vai para a água e seleciona resistentes.",
+   "O certo é devolver na farmácia."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "As pessoas que utilizam antibióticos indiscriminadamente se tornam resistentes aos fármacos."
+   },
+   {
+    "id": "b",
+    "text": "O aumento da concentração de medicamentos na rede de esgoto interfere na seleção de bactérias resistentes."
+   },
+   {
+    "id": "c",
+    "text": "A resistência bacteriana vai cessar quando se aplicar efetivamente um conjunto de ações preventivas entre toda a população."
+   },
+   {
+    "id": "d",
+    "text": "A transferência horizontal de genes é um processo denominado transgênico direcionado para resistência a diversos antibióticos."
+   }
+  ],
+  "pages": [
+   22
+  ],
+  "statement": "Observe a imagem abaixo e responda ao que se pede. (MDR: bactérias resistentes a vários antibióticos.)\n\n(Jornal da USP. Adaptada.)\n\nCom base nas informações da imagem, assinale a alternativa CORRETA.",
+  "statementComplete": true
+ },
+ {
+  "number": 38,
+  "topicId": "bio_genetica",
+  "subject": "Biologia",
+  "chapter": "Ligação Gênica",
+  "title": "A conta que não dá 9:3:3:1",
+  "concept": "Genes no mesmo cromossomo tendem a ir juntos para o gameta.",
+  "steps": [
+   "Se os genes fossem independentes, RrSs × RrSs daria 9:3:3:1.",
+   "A proporção observada foi outra: 10:2:2:1, com menos plantas recombinadas.",
+   "Os dois genes estão no cromossomo 5: estão ligados. C explica o resultado.",
+   "A cai porque o padrão de Mendel daria outra conta. B e D trazem causas que o enunciado não sustenta.",
+   "Alternativa C."
+  ],
+  "trap": "Procurar mutação. A informação “localizadas no cromossomo 5” já dá a explicação.",
+  "retrieval": [
+   "O que é crossing-over?",
+   "Que classes diminuem quando há ligação?"
+  ],
+  "transfer": "Exercício autoral: genes muito próximos no cromossomo recombinam mais ou menos?",
+  "criteria": [
+   "Menos.",
+   "Há pouco espaço para a troca entre eles."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "A proporção fenotípica 10:2:2:1 pode ser explicada por qualquer padrão de herança mendeliana."
+   },
+   {
+    "id": "b",
+    "text": "A proporção fenotípica somente poderia ser observada na ocorrência de uma mutação nas plantas."
+   },
+   {
+    "id": "c",
+    "text": "As características são controladas por genes ligados ao mesmo cromossomo e estão em ligação gênica."
+   },
+   {
+    "id": "d",
+    "text": "As características são influenciadas por fatores ambientais, e não por herança genética, o que explica a proporção fenotípica."
+   }
+  ],
+  "pages": [
+   23
+  ],
+  "statement": "Um pesquisador está estudando a herança de duas características em uma planta experimental: a cor das flores (vermelhas ou brancas) e a textura das sementes (lisas ou rugosas). Ele sabe que a cor das flores é controlada por um par de alelos, onde o alelo para cor vermelha (R) é dominante sobre o alelo para cor branca (r). A textura das sementes também é controlada por um par de alelos, onde o alelo para semente lisa (S) é dominante sobre o alelo para semente rugosa (s). Ambas as características estão localizadas no cromossomo 5. O pesquisador cruza duas plantas duplo-heterozigotas para essas características (genótipo RrSs). Ao observar a descendência, a proporção fenotípica encontrada foi de 10:2:2:1.\n\nCom base nesses resultados, assinale a alternativa CORRETA em que há a explicação mais provável para a observação dessa proporção fenotípica.",
+  "statementComplete": true
+ },
+ {
+  "number": 39,
+  "topicId": "fis_cinematica",
+  "subject": "Física",
+  "chapter": "Movimento Uniforme",
+  "title": "Nadar mais devagar que o campeão",
+  "concept": "Com velocidade constante, tempo = distância ÷ velocidade.",
+  "steps": [
+   "A prova tem 50 m. A 2,0 m/s, o tempo seria 50 ÷ 2 = 25 s.",
+   "O tempo real foi 21,25 s.",
+   "25 − 21,25 = 3,75 s.",
+   "25 s é mais que 21,25 s: o tempo seria maior.",
+   "Alternativa C."
+  ],
+  "trap": "Marcar A, com a diferença certa e o sentido trocado. Mais tempo é prova mais lenta.",
+  "retrieval": [
+   "Qual foi a velocidade média real dele?",
+   "Por que a velocidade média passou de 2,0 m/s?"
+  ],
+  "transfer": "Exercício autoral: a 2,5 m/s, em quanto tempo ele nadaria os 50 m?",
+  "criteria": [
+   "50 ÷ 2,5 = 20 s.",
+   "1,25 s a menos que o tempo real."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "menor em 3,75 s."
+   },
+   {
+    "id": "b",
+    "text": "menor em 4,25 s."
+   },
+   {
+    "id": "c",
+    "text": "maior em 3,75 s."
+   },
+   {
+    "id": "d",
+    "text": "maior em 4,25 s."
+   }
+  ],
+  "pages": [
+   24
+  ],
+  "statement": "Leia o texto abaixo, observe a imagem e responda à questão.\n\nNa disputa da final dos 50 metros nado livre masculino dos Jogos Olímpicos de Paris 2024, o australiano Cameron McEvoy, que nadava na raia 5, ficou em primeiro lugar com o tempo de 21,25 segundos. A imagem a seguir apresenta as velocidades instantâneas de alguns competidores durante o certame.\n\nDisponível em: https://www.youtube.com/watch?v=DuotkyUNAhI. Acesso: 16 ago. 2024. Adaptada.\n\nCaso McEvoy tivesse desenvolvido durante toda a prova um valor constante de velocidade igual a 2,0 m/s, seu tempo final de prova seria:",
+  "statementComplete": true
+ },
+ {
+  "number": 40,
+  "topicId": "fis_leis_newton",
+  "subject": "Física",
+  "chapter": "As Leis de Newton",
+  "title": "A balança que engana",
+  "concept": "A balança marca a força normal, que muda quando o elevador acelera.",
+  "steps": [
+   "Ao arrancar para cima, N − P = m · a: N = 60 · (10 + 2) = 720 N.",
+   "Ao frear na subida, a aceleração é para baixo: N = 60 · (10 − 2) = 480 N.",
+   "A maior é 720 N e a menor é 480 N.",
+   "720 − 480 = 240 N.",
+   "Alternativa D."
+  ],
+  "trap": "Parar em 120 N, que é a diferença entre 720 N e o peso normal de 600 N.",
+  "retrieval": [
+   "O que a balança marca com velocidade constante?",
+   "Para onde aponta a aceleração na freada?"
+  ],
+  "transfer": "Exercício autoral: qual é a indicação se o cabo se romper e o elevador cair livre?",
+  "criteria": [
+   "N = 60 · (10 − 10).",
+   "Zero."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "60 N."
+   },
+   {
+    "id": "b",
+    "text": "120 N."
+   },
+   {
+    "id": "c",
+    "text": "180 N."
+   },
+   {
+    "id": "d",
+    "text": "240 N."
+   }
+  ],
+  "pages": [
+   25
+  ],
+  "statement": "Leia o texto abaixo e, em seguida, responda à questão.\n\n“... se o elevador estiver se movimentando com aceleração não nula, a resultante das forças sobre o indivíduo não será nula. Assim, a força normal é diferente do peso, isto é, a balança não marcará o peso do indivíduo. Nesse caso, o valor de N (que é o que a balança assinala) é chamado de peso aparente.”\n\n(Mundo Educação, 2023. Acesso em: 22 ago. 2024.)\n\nUm elevador tem uma aceleração média de arrancada e de freada de módulo igual a 2 m/s². Uma pessoa de 60 kg utiliza uma balança para verificar as variações na indicação de sua massa durante a subida de um elevador, desde a arrancada no primeiro andar até frear e chegar ao andar desejado. Considere g = 10 m/s². Essa pessoa observa que a diferença entre a maior e a menor indicação da balança é de:",
+  "statementComplete": true
+ },
+ {
+  "number": 41,
+  "topicId": "fis_calorimetria",
+  "subject": "Física",
+  "chapter": "Calor Sensível e Calor Latente",
+  "title": "O leite que esfria de repente",
+  "concept": "Sem mudança de estado, Q = m · c · ΔT.",
+  "steps": [
+   "1 litro = 1.000 cm³. Com 1 g/cm³, a massa é 1.000 g.",
+   "A temperatura cai de 150 °C para 30 °C: 120 °C.",
+   "Q = 1.000 · 1 · 120 = 120.000 cal.",
+   "São 120 kcal.",
+   "Alternativa B."
+  ],
+  "trap": "Usar 150 °C em vez da variação. O leite não chega a 0 °C.",
+  "retrieval": [
+   "O sinal do calor liberado é positivo ou negativo?",
+   "Por que o resfriamento precisa ser rápido?"
+  ],
+  "transfer": "Exercício autoral: quanto calor sai de 500 g de água que esfria de 80 °C para 20 °C?",
+  "criteria": [
+   "500 · 1 · 60.",
+   "30 kcal."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "67 kcal."
+   },
+   {
+    "id": "b",
+    "text": "120 kcal."
+   },
+   {
+    "id": "c",
+    "text": "150 kcal."
+   },
+   {
+    "id": "d",
+    "text": "180 kcal."
+   }
+  ],
+  "pages": [
+   25
+  ],
+  "statement": "Leia o texto abaixo e, em seguida, responda à questão.\n\n“O leite UHT (Ultra High Temperature), também conhecido como Longa Vida, é obtido pelo processo de Temperatura Ultra Alta de Pasteurização. O leite é homogeneizado e submetido a uma temperatura de 130 ºC a 150 ºC, entre 2 e 4 segundos, e imediatamente resfriado a uma temperatura inferior a 32 ºC.”\n\n(SOUZA, Líria Alves de. Composição do leite UHT. Brasil Escola. Adaptado.)\n\nConsiderando que a densidade do leite seja de 1 g/cm³ e o seu calor específico 1,0 cal/(g · °C), determine a quantidade de calor liberada ao ambiente quando 1 litro de leite é resfriado de 150 °C para 30 °C durante o processo UHT.",
+  "statementComplete": true
+ },
+ {
+  "number": 42,
+  "topicId": "fis_circuitos",
+  "subject": "Física",
+  "chapter": "Resistores",
+  "title": "O fio que esticou",
+  "concept": "A resistência cresce com o comprimento e cai com a área: R = ρ · L ÷ A.",
+  "steps": [
+   "O comprimento dobra: a resistência dobra. A área cai à metade: dobra de novo. Fica 4 vezes maior.",
+   "R = 4 · 6.000 = 24.000 Ω.",
+   "Pela lei de Ohm, i = U ÷ R = 12 ÷ 24.000 = 0,0005 A = 0,5 mA.",
+   "Na tabela, 0,5 mA está na faixa de 0,9 a 0,5: 7 a 9 pessoas.",
+   "Alternativa C."
+  ],
+  "trap": "Dobrar só uma vez. Daria 1,0 mA, e a resposta seria 4 a 6 pessoas.",
+  "retrieval": [
+   "Por que a corrente é 2,0 mA sem carga?",
+   "O que aconteceria se o fio fosse comprimido?"
+  ],
+  "transfer": "Exercício autoral: se só o comprimento dobrasse, qual seria a corrente?",
+  "criteria": [
+   "R = 12.000 Ω.",
+   "1,0 mA."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "1 a 3 pessoas."
+   },
+   {
+    "id": "b",
+    "text": "4 a 6 pessoas."
+   },
+   {
+    "id": "c",
+    "text": "7 a 9 pessoas."
+   },
+   {
+    "id": "d",
+    "text": "10 a 12 pessoas."
+   }
+  ],
+  "pages": [
+   26,
+   27
+  ],
+  "statement": "Leia o texto abaixo, observe as imagens e, em seguida, responda à questão.\n\nUma célula de carga é um sensor eletromecânico usado para medir força ou peso, funcionando através da relação entre força aplicada, deformação do material e fluxo elétrico. O circuito eletrônico, incluindo extensômetros, é fixado ao corpo da célula e detecta deformações causadas pela força. Esses extensômetros, com fios dispostos em um padrão de zig-zag, são sensíveis ao alongamento e compressão, sendo amplamente utilizados para medir tensão em estruturas, como em elevadores, sistemas de monitoramento de veículos e medição de peso.\n\nA tabela a seguir apresenta a relação entre a quantidade de pessoas presentes no interior de um elevador e o respectivo intervalo da corrente elétrica que percorre o sistema de sensores.\n\nNúmero de pessoas: corrente elétrica (mA)\n• Sem carga: 2,0\n• 1 a 3: 1,9 a 1,5\n• 4 a 6: 1,4 a 1,0\n• 7 a 9: 0,9 a 0,5\n• 10 a 12: 0,4 a 0,1\n\nO sensor de carga de um elevador possui resistência total de 6,0 × 10³ Ω e está submetido a uma diferença de potencial de 12 V. Devido à entrada de um determinado número de pessoas, os extensômetros têm suas dimensões alteradas de maneira que o comprimento é dobrado e a área de seção reta é reduzida à metade.\n\nDe acordo com a deformação provocada no sensor de carga, o número de pessoas que entraram no elevador é de:",
+  "statementComplete": true
+ },
+ {
+  "number": 43,
+  "topicId": "qui_modelos_atomicos",
+  "subject": "Química",
+  "chapter": "Organização da Tabela Periódica dos Elementos",
+  "title": "A receita do Sol",
+  "concept": "Em escala logarítmica, cada unidade a mais é dez vezes mais.",
+  "steps": [
+   "Siga o gráfico da esquerda para a direita: fora os muito leves, os pontos descem. B está certa.",
+   "Li, Be e B são a exceção: leves e raros.",
+   "A cai: o neônio é gás nobre, e não metal. C cai: os de número par (C, O, Fe) ficam nos picos, acima dos ímpares vizinhos.",
+   "D inverte: no ferro há um pico, e depois dele a abundância cai.",
+   "Alternativa B."
+  ],
+  "trap": "Ler D depressa. O nome “pico do ferro” já diz que ali a abundância sobe.",
+  "retrieval": [
+   "Quantas vezes o O (9) é mais abundante que o Fe (7,5)?",
+   "Por que a escala é logarítmica?"
+  ],
+  "transfer": "Exercício autoral: um elemento marca 6 e outro marca 4. Quantas vezes o primeiro é mais abundante?",
+  "criteria": [
+   "10² vezes.",
+   "100 vezes."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "o elemento químico caracteristicamente metálico de maior abundância representada será o neônio."
+   },
+   {
+    "id": "b",
+    "text": "de modo geral, à exceção de uns poucos elementos químicos muito leves, a abundância diminui em função do número atômico."
+   },
+   {
+    "id": "c",
+    "text": "a abundância dos elementos de número atômico par é, em geral, menor do que aqueles de número atômico ímpar com Z semelhante."
+   },
+   {
+    "id": "d",
+    "text": "há uma diminuição significativa das abundâncias químicas em torno do “pico do ferro” (Z = 26) e um notável aumento da abundância de elementos além deste."
+   }
+  ],
+  "pages": [
+   28,
+   29
+  ],
+  "statement": "Leia o texto e, em seguida, responda à questão.\n\nCom exceção dos elementos mais leves, como o hidrogênio, hélio, lítio, berílio e boro, os demais elementos químicos naturais são formados principalmente por meio da nucleossíntese estelar, isto é, reações nucleares que ocorrem nos núcleos das estrelas. O resultado desses processos é a síntese de novos elementos, os quais, posteriormente, podem formar moléculas orgânicas e inorgânicas. A figura a seguir representa a abundância dos elementos químicos no Sol, em uma escala logarítmica, em função do número atômico (Z). Embora ela se refira a uma única estrela, pode-se dizer que ela representa razoavelmente bem a abundância típica dos elementos químicos encontrados no Universo.\n\n(CONCEIÇÃO, Luana R. da; ORTIZ, R. Química Nova na Escola, v. 46, n. 2. Adaptado.)\n\nA abundância do hidrogênio foi arbitrariamente fixada em [H] = 12,0. Estão assinalados os intervalos de Z nos quais a nucleossíntese, via reações-alfa, a captura de nêutrons e a queima de carbono e oxigênio são mais significativas.\n\nCom relação ao contexto da figura representada, é CORRETO afirmar que:",
+  "statementComplete": true
+ },
+ {
+  "number": 44,
+  "topicId": "qui_organica_fundamentos",
+  "subject": "Química",
+  "chapter": "Reconhecimento de Funções Orgânicas e Algumas de suas Propriedades",
+  "title": "Os grupos da vitamina B9",
+  "concept": "Função orgânica se reconhece pelo grupo de átomos.",
+  "steps": [
+   "No alto, dois –COOH: ácido carboxílico. No meio, C=O ligado a N: amida.",
+   "Há –NH– e –NH₂ ligados a anéis: amina. E um –OH no anel aromático de baixo, que a banca trata como fenol. A está certa.",
+   "B cai: com tantos grupos polares, a vitamina B9 se dissolve em água, e não em gordura. C cai: ácido não neutraliza ácido.",
+   "D cai: um carbono quiral dá duas formas espelhadas, e não uma.",
+   "Alternativa A."
+  ],
+  "trap": "Marcar D por ver um único carbono quiral. Um centro quiral gera um par de enantiômeros.",
+  "retrieval": [
+   "Onde está o carbono quiral da molécula?",
+   "Que solução neutralizaria o ácido fólico?"
+  ],
+  "transfer": "Exercício autoral: que função tem o grupo –COO– entre dois carbonos?",
+  "criteria": [
+   "Éster.",
+   "Não há H nem N ligados a ele."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "Entre as funções orgânicas presentes na vitamina B9, percebe-se: ácido carboxílico, amida, amina e fenol."
+   },
+   {
+    "id": "b",
+    "text": "Devido à presença de 19 átomos de carbono na sua constituição, tal composto orgânico apresenta alta lipossolubilidade."
+   },
+   {
+    "id": "c",
+    "text": "Para se extrair o ácido fólico de vegetais, pode-se neutralizá-lo com uma solução ácida diluída, como o vinagre doméstico."
+   },
+   {
+    "id": "d",
+    "text": "A vitamina B9 apresenta apenas uma estrutura enantiomérica, uma vez que possui um único carbono assimétrico ou quiral."
+   }
+  ],
+  "pages": [
+   29
+  ],
+  "statement": "O ácido fólico ou vitamina B9, representado na figura a seguir, é encontrado em alimentos como soja, espinafre, feijão branco, brócolis, gema do ovo e fígado. Essa substância apresenta vários benefícios ao organismo humano e à prevenção de anomalias congênitas quanto ao fechamento do tubo neural, destacando-se na gestação. A insuficiência de ácido fólico na gestante pode conduzir à malformação da coluna, ocorrendo a denominada espinha bífida.\n\nSobre esse composto orgânico e suas propriedades, assinale a alternativa CORRETA.",
+  "statementComplete": true
+ },
+ {
+  "number": 45,
+  "topicId": "qui_solucoes",
+  "subject": "Química",
+  "chapter": "Dispersões",
+  "title": "Três diluições em fila",
+  "concept": "Ao diluir, a quantidade de soluto não muda: C₁ · V₁ = C₂ · V₂.",
+  "steps": [
+   "Massa da amostra: 50 mL · 1,51 g/mL = 75,5 g. De HNO₃: 65% = 49,1 g.",
+   "No balão 1: 49,1 g em 500 mL = 98,2 mg/mL.",
+   "Balão 2: dilui 4 vezes (25 em 100) → 24,5 mg/mL. Balão 3: dilui 5 vezes (50 em 250) → 4,91 mg/mL.",
+   "Ionizado: 92% → 4,5 mg/mL. O nitrato tem quase a mesma massa do ácido (62 contra 63), e o valor continua perto de 4,5.",
+   "Alternativa C."
+  ],
+  "trap": "Esquecer uma das diluições. Sem a última, daria mais de 20 mg/mL.",
+  "retrieval": [
+   "Por que se multiplica pela densidade?",
+   "O que mudaria com 100% de ionização?"
+  ],
+  "transfer": "Exercício autoral: 10 mL de uma solução de 8 mg/mL vão a 40 mL. Qual é a nova concentração?",
+  "criteria": [
+   "8 · 10 ÷ 40.",
+   "2 mg/mL."
+  ],
+  "difficulty": "hard",
+  "options": [
+   {
+    "id": "a",
+    "text": "1,1."
+   },
+   {
+    "id": "b",
+    "text": "2,2."
+   },
+   {
+    "id": "c",
+    "text": "4,5."
+   },
+   {
+    "id": "d",
+    "text": "9,0."
+   }
+  ],
+  "pages": [
+   30
+  ],
+  "statement": "Leia o texto abaixo e, em seguida, responda à questão.\n\n“Esse [licor], obtido mediante destilações artificiais, […] tem uma propriedade aguda e o poder de corroer e transformar em si próprio, a prata ou qualquer outro metal nele colocado, à exceção do ouro. Não se parece com nada além de água pura. De fato trata-se de algo muito engenhoso, motivo pelo qual devemos ser muito gratos ao filósofo, alquimista ou seja lá quem tenha sido seu descobridor”. Tais palavras de admiração diante do material que hoje denominamos ácido nítrico foram escritas pelo mestre artesão metalurgista, nascido em Siena, Vannoccio Biringuccio (1480-c.1539), no seu De la Pirotechnia, publicado em 1540 em vernáculo.\n\n(BELTRAN, Maria Helena Roxo. Química Nova, 1998. Adaptado.)\n\nUma determinação experimental demandou o preparo de uma solução, segundo o seguinte procedimento:\n\nForam transferidos 50 ml de ácido nítrico comercial, massa molar 63,01 gramas por mol, 92% ionizado, densidade igual a 1,51 gramas por cm³, e concentração comercial de 65% peso por peso ou massa por massa, para um balão volumétrico de volume igual a 500 ml denominado BALÃO VOLUMÉTRICO 1, cujo volume foi completado com água destilada. Do BALÃO VOLUMÉTRICO 1, foram retirados 25 ml e transferidos para um novo balão volumétrico de volume igual a 100 ml, denominado BALÃO VOLUMÉTRICO 2, cujo volume foi completado com água destilada. Do BALÃO VOLUMÉTRICO 2, foram retirados 50 ml e transferidos para um novo balão volumétrico de 250 ml, denominado BALÃO VOLUMÉTRICO 3, cujo volume foi completado com água destilada.\n\nApós o preparo da referida solução, é CORRETO afirmar que a concentração de íons nitrato no BALÃO VOLUMÉTRICO 3, expressa em mg/ml, será, aproximadamente, igual a:",
+  "statementComplete": true
+ },
+ {
+  "number": 47,
+  "topicId": "qui_organica_reacoes",
+  "subject": "Química",
+  "chapter": "Ácidos Graxos e Esterificação",
+  "title": "O glicerol que puxa água",
+  "concept": "Na saponificação, um triéster reage com base forte e dá sabão e glicerol.",
+  "steps": [
+   "O propano-1,2,3-triol é o glicerol: três –OH numa molécula pequena.",
+   "Cada –OH faz ligação de hidrogênio com a água. Por isso ele retém umidade: é umectante. C está certa.",
+   "A: a etapa lenta forma o intermediário com quatro ligações. O sal só sai no fim.",
+   "B: a cadeia tem uma dupla na ponta, então não é “decanoato”, nome de cadeia saturada. D: o triéster junta três cadeias e pesa cerca de três vezes o sal.",
+   "Alternativa C."
+  ],
+  "trap": "Marcar B sem olhar a dupla ligação no fim da cadeia.",
+  "retrieval": [
+   "O que dá ao sabão a capacidade de limpar gordura?",
+   "Por que são 3 NaOH?"
+  ],
+  "transfer": "Exercício autoral: 2 mol de triéster precisam de quantos mol de NaOH?",
+  "criteria": [
+   "6 mol.",
+   "Três por molécula."
+  ],
+  "difficulty": "hard",
+  "options": [
+   {
+    "id": "a",
+    "text": "o sal orgânico na sua forma iônica será obtido como produto da etapa lenta do mecanismo genérico da reação de saponificação."
+   },
+   {
+    "id": "b",
+    "text": "um dos produtos obtidos na reação de saponificação é um sal orgânico denominado como decanoato de sódio, composto responsável pela propriedade tensoativa do sabão."
+   },
+   {
+    "id": "c",
+    "text": "o propano-1,2,3-triol, obtido na reação de saponificação, caracteriza um composto umectante por ser capaz de interagir por ligação de hidrogênio com as moléculas de água."
+   },
+   {
+    "id": "d",
+    "text": "um mol do triéster utilizado como reagente na reação de saponificação terá, aproximadamente, a mesma massa molar de um mol do sal orgânico obtido como produto."
+   }
+  ],
+  "pages": [
+   32,
+   33
+  ],
+  "statement": "Nas figuras representadas abaixo, são descritos, respectivamente, a equação geral de uma reação de saponificação, assim como o mecanismo de hidrólise alcalina que possibilita tal reação.\n\n(Figura 1: reação de saponificação. Figura 2: mecanismo genérico da reação. Química Nova na Escola. Adaptadas.)\n\nConsiderando as representações das figuras, é CORRETO afirmar que:",
+  "statementComplete": true
+ },
+ {
+  "number": 48,
+  "topicId": "qui_organica_fundamentos",
+  "subject": "Química",
+  "chapter": "Isomeria",
+  "title": "Alanina e fenilalanina",
+  "concept": "Carbono quiral é o que tem quatro ligantes diferentes.",
+  "steps": [
+   "Alanina: o carbono central tem H, NH₂, COOH e CH₃. Quatro diferentes: quiral.",
+   "Fenilalanina: H, NH₂, COOH e CH₂ com anel. Também quiral. D está certa.",
+   "A: a alanina entra com a carboxila e perde OH. Quem perde o H do amino é a fenilalanina.",
+   "B: a ligação é covalente, do tipo amida. C: a carboxila da fenilalanina continua livre no produto.",
+   "Alternativa D."
+  ],
+  "trap": "Trocar os papéis dos dois aminoácidos. No produto, olhe quem ficou com o NH₂ livre: a alanina.",
+  "retrieval": [
+   "Que aminoácido não tem carbono quiral?",
+   "Quantos carbonos quirais tem o dipeptídeo?"
+  ],
+  "transfer": "Exercício autoral: a glicina tem H, H, NH₂ e COOH no carbono central. Ela tem isômeros ópticos?",
+  "criteria": [
+   "Não.",
+   "Dois ligantes são iguais."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "Na síntese do dipeptídeo representado, a alanina perde um hidrogênio do grupo amino."
+   },
+   {
+    "id": "b",
+    "text": "A ligação formada entre os aminoácidos gerando o dipeptídeo é do tipo ponte de hidrogênio."
+   },
+   {
+    "id": "c",
+    "text": "A fenilalanina, por ser mais ácida que a alanina, tem seu hidrogênio da carboxila removido na reação."
+   },
+   {
+    "id": "d",
+    "text": "Tanto a alanina quanto a fenilalanina apresentam estereoisomeria, com um carbono quiral em cada aminoácido."
+   }
+  ],
+  "pages": [
+   33
+  ],
+  "statement": "As proteínas constituem uma classe de compostos essenciais correspondendo, em média, a 60% do peso seco das células. São polímeros formados pelas interações entre os aminoácidos. Quando dois aminoácidos se ligam, a molécula resultante passa a ser denominada dipeptídeo. A seguir, tem-se a formulação de um dipeptídeo a partir da alanina e da fenilalanina.\n\nFonte: do(a) autor(a).\n\nAnalisando apenas essas três substâncias e o seu contexto reacional supracitado, assinale a alternativa CORRETA.",
+  "statementComplete": true
+ },
+ {
+  "number": 49,
+  "topicId": "qui_estequiometria",
+  "subject": "Química",
+  "chapter": "Massa Atômica, Mol e Massa Molar",
+  "title": "Magnésio demais",
+  "concept": "Para comparar, ponha os valores na mesma unidade.",
+  "steps": [
+   "A referência vai até 2,6 mg/dL = 26 mg/L.",
+   "Atleta 2: 2,0 · 10⁻³ mol/L · 24 g/mol = 48 mg/L = 4,8 mg/dL. Está acima.",
+   "Atleta 1: 24 mg/L = 2,4 mg/dL. Está dentro.",
+   "Atletas 3 e 4: 1,92 e 2,16 mg/dL. Também dentro.",
+   "Alternativa B."
+  ],
+  "trap": "Comparar números sem converter. E lembre: 1 L tem 10 dL, então se divide por 10.",
+  "retrieval": [
+   "Qual seria o limite inferior em mol/L?",
+   "O que é hipomagnesemia?"
+  ],
+  "transfer": "Exercício autoral: 5,0 · 10⁻⁴ mol/L de Mg dá quantos mg/dL?",
+  "criteria": [
+   "12 mg/L = 1,2 mg/dL.",
+   "Abaixo da referência."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "Atleta 1."
+   },
+   {
+    "id": "b",
+    "text": "Atleta 2."
+   },
+   {
+    "id": "c",
+    "text": "Atleta 3."
+   },
+   {
+    "id": "d",
+    "text": "Atleta 4."
+   }
+  ],
+  "pages": [
+   34
+  ],
+  "statement": "O magnésio (Mg, massa atômica 24,0 g · mol⁻¹) é o quarto cátion mais abundante no organismo humano. Esse metal é um cofator essencial de mais de 300 enzimas relacionadas a glicólise, transporte iônico transcelular, transmissão neuromuscular, síntese de carboidratos, proteínas, lipídios, ácidos nucleicos e liberação de certos hormônios. Seu valor de referência plasmático varia de 1,8 a 2,6 mg/dL. Os valores abaixo da referência (hipomagnesemia) estão associados a patologias, como: Alzheimer, diabetes mellitus tipo 2 e enxaqueca. No outro extremo, valores acima da referência (hipermagnesemia) podem conduzir a hipotensão, depressão respiratória e disartria.\n\nA tabela a seguir reporta dados sobre a quantidade de magnésio plasmático de quatro atletas pertencentes à mesma modalidade esportiva.\n\nConcentração molar plasmática de Mg (mol/L)\n• Atleta 1: 1,0 × 10⁻³\n• Atleta 2: 2,0 × 10⁻³\n• Atleta 3: 8,0 × 10⁻⁴\n• Atleta 4: 9,0 × 10⁻⁴\n\nO comitê esportivo requereu desses atletas exames laboratoriais informando a concentração de magnésio plasmático, mas não especificou o tipo de unidade de concentração.\n\nCom base nos valores apresentados pelos atletas e comparando com o intervalo de referência informado no texto, assinale a alternativa CORRETA com o atleta que apresenta hipermagnesemia.",
+  "statementComplete": true
+ },
+ {
+  "number": 50,
+  "topicId": "qui_estequiometria",
+  "subject": "Química",
+  "chapter": "Cálculos Estequiométricos",
+  "title": "A ureia que vira amônio",
+  "concept": "Antes de calcular, confira se a equação está balanceada.",
+  "steps": [
+   "A equação da prova não está balanceada: há 2 N na ureia e só 1 no amônio. O certo é (NH₂)₂CO + 2 H₂O + H⁺ → 2 NH₄⁺ + HCO₃⁻.",
+   "Ureia: 12 + 16 + 2 · 16 = 60 g/mol. Então 60 g são 1 mol.",
+   "Saem 2 mol de NH₄⁺, cada um com 18 g: 36 g. C está certa.",
+   "B cai: são 2 mol de água, 12 · 10²³ moléculas. A cai: a reação gasta H⁺, e meio alcalino tira H⁺. D cai: água é reagente.",
+   "Alternativa C."
+  ],
+  "trap": "Usar a equação como está impressa. Daria 18 g de amônio, e nenhuma alternativa serviria.",
+  "retrieval": [
+   "Por que um meio ácido favorece a reação direta?",
+   "Como conferir o balanço de nitrogênio?"
+  ],
+  "transfer": "Exercício autoral: quantos gramas de NH₄⁺ saem de 15 g de ureia?",
+  "criteria": [
+   "15 ÷ 60 = 0,25 mol, e 0,5 mol de NH₄⁺.",
+   "9 g."
+  ],
+  "difficulty": "hard",
+  "options": [
+   {
+    "id": "a",
+    "text": "A reação direta é favorecida por uma dieta de caráter alcalino."
+   },
+   {
+    "id": "b",
+    "text": "6,0 × 10²³ moléculas de água produzem um mol de bicarbonato."
+   },
+   {
+    "id": "c",
+    "text": "Na hidrólise de 60 g de ureia, são produzidos 36 g de cátion amônio."
+   },
+   {
+    "id": "d",
+    "text": "O consumo diário de água atenua a ação hidrolítica da enzima sobre a ureia."
+   }
+  ],
+  "pages": [
+   35
+  ],
+  "statement": "O composto nitrogenado não-proteico de maior concentração no sangue humano é a ureia. A concentração plasmática muito elevada de ureia, acompanhada de insuficiência renal, é chamada de uremia ou síndrome urêmica. Analiticamente, a determinação da concentração de ureia, (NH₂)₂CO, é realizada através da reação de hidrólise enzimática pela urease, conforme o equilíbrio químico descrito por:\n\n(NH₂)₂CO(aq) + H₂O(l) + H⁺(aq) ⇌ NH₄⁺(aq) + HCO₃⁻(aq) (enzima: urease)\n\nConsidere as massas atômicas dos elementos envolvidos no equilíbrio químico, em g/mol, como: H 1,0; C 12,0; N 14,0 e O 16,0. Analise o equilíbrio químico mostrado e assinale a alternativa CORRETA sobre as propriedades e os acontecimentos físico-químicos envolvidos.",
+  "statementComplete": true
+ },
+ {
+  "number": 51,
+  "topicId": "mat_sequencias_matrizes",
+  "subject": "Matemática",
+  "chapter": "Multiplicação de Matrizes",
+  "title": "O remédio mais barato",
+  "concept": "Multiplique cada preço pela porcentagem do componente e some.",
+  "steps": [
+   "Fármaco B em SP: 0,4 · 9 + 0,2 · 11 + 0,3 · 10 = 3,6 + 2,2 + 3,0 = R$ 8,80.",
+   "Fármaco A no RJ: 4,0 + 2,7 + 2,2 = R$ 8,90. Fármaco B em MG: 4,4 + 2,0 + 2,7 = R$ 9,10.",
+   "Fármaco C no RJ: 3,0 + 3,6 + 3,3 = R$ 9,90.",
+   "As outras combinações também passam de R$ 8,80. O menor é B em SP.",
+   "Alternativa C."
+  ],
+  "trap": "Escolher pelo menor preço de um só componente. É a soma que decide.",
+  "retrieval": [
+   "Quanto custa o fármaco A em SP?",
+   "Como as duas tabelas viram um produto de matrizes?"
+  ],
+  "transfer": "Exercício autoral: quanto custa o fármaco C em MG?",
+  "criteria": [
+   "0,3 · 11 + 0,4 · 10 + 0,3 · 9.",
+   "R$ 10,00."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "O fármaco A, escolhendo o Fornecedor RJ."
+   },
+   {
+    "id": "b",
+    "text": "O fármaco B, escolhendo o Fornecedor MG."
+   },
+   {
+    "id": "c",
+    "text": "O fármaco B, escolhendo o Fornecedor SP."
+   },
+   {
+    "id": "d",
+    "text": "O fármaco C, escolhendo o Fornecedor RJ."
+   }
+  ],
+  "pages": [
+   36
+  ],
+  "statement": "Leia o texto abaixo, analise as tabelas, em seguida, responda à questão.\n\nUma indústria farmacêutica utiliza os componentes farmacológicos Alfa, Beta e Gama, entre muitos outros. Para esses componentes específicos, possui um fornecedor em São Paulo, outro no Rio de Janeiro e um terceiro em Minas Gerais.\n\nA Tabela I a seguir mostra os preços dos componentes (em reais por quilograma) para cada um desses fornecedores:\n\nTabela I: preços dos componentes (por quilograma)\n• Alfa: SP R$ 9,00; RJ R$ 10,00; MG R$ 11,00\n• Beta: SP R$ 11,00; RJ R$ 9,00; MG R$ 10,00\n• Gama: SP R$ 10,00; RJ R$ 11,00; MG R$ 9,00\n\nEssa indústria precisa produzir um dentre os fármacos A, B ou C, todos eles equivalentemente eficazes para combater determinada patologia. Os fármacos utilizam os componentes Alfa, Beta e Gama, citados anteriormente, porém em proporções diferentes, conforme a Tabela II a seguir:\n\nTabela II: composições dos fármacos\n• Fármaco A: 40% Alfa; 30% Beta; 20% Gama\n• Fármaco B: 40% Alfa; 20% Beta; 30% Gama\n• Fármaco C: 30% Alfa; 40% Beta; 30% Gama\n\nO critério de escolha dessa indústria é selecionar o fármaco e o fornecedor que oferecer o menor preço final. Com base nesse critério e nas informações fornecidas, pode-se concluir que a melhor opção para a indústria farmacêutica é produzir:",
+  "statementComplete": true
+ },
+ {
+  "number": 52,
+  "topicId": "mat_geometria_espacial",
+  "subject": "Matemática",
+  "chapter": "Pirâmides",
+  "title": "O tetraedro do metano",
+  "concept": "O volume do tetraedro regular de aresta a é V = a³ · √2 ÷ 12.",
+  "steps": [
+   "Os vértices são os centros dos hidrogênios. Na figura, o comprimento de ligação aparece na aresta, entre dois hidrogênios.",
+   "A aresta soma o raio de um H, o espaço entre eles e o raio do outro: 5 + 4 + 5 = 14, em 10⁻⁸ mm.",
+   "V = (14 · 10⁻⁸)³ · √2 ÷ 12 = 2.744 · 10⁻²⁴ · √2 ÷ 12.",
+   "2.744 ÷ 12 ≈ 228,7. Então V ≈ 2,29 · 10⁻²² · √2 mm³.",
+   "Alternativa B."
+  ],
+  "trap": "Usar o raio do carbono. Ele está no centro e não entra na aresta da figura. (No metano real, a ligação é entre C e H; aqui vale o desenho da prova.)",
+  "retrieval": [
+   "Por que se soma o raio duas vezes?",
+   "Como a fórmula sai de área da base vezes altura ÷ 3?"
+  ],
+  "transfer": "Exercício autoral: qual é o volume do tetraedro regular de aresta 6 cm?",
+  "criteria": [
+   "216 · √2 ÷ 12.",
+   "18√2 cm³."
+  ],
+  "difficulty": "hard",
+  "options": [
+   {
+    "id": "a",
+    "text": "1,14 · 10⁻²⁴ · √2 mm³."
+   },
+   {
+    "id": "b",
+    "text": "2,29 · 10⁻²² · √2 mm³."
+   },
+   {
+    "id": "c",
+    "text": "4,58 · 10⁻¹¹ · √2 mm³."
+   },
+   {
+    "id": "d",
+    "text": "8,14 · 10⁻¹¹ · √2 mm³."
+   }
+  ],
+  "pages": [
+   37
+  ],
+  "statement": "Leia o texto abaixo, observe a imagem e, em seguida, responda à questão.\n\nAs estruturas das moléculas remetem à ideia de diferentes tipos de figuras espaciais, entre elas, a tetraédrica. Uma molécula de metano (CH₄) é um exemplo desse tipo de estrutura, exemplificada na figura a seguir.\n\nSabe-se que, nesse tipo de molécula, o comprimento de ligação – distância entre as extremidades de cada átomo – é de aproximadamente 4 · 10⁻⁸ mm e que os raios atômicos do Carbono e do Hidrogênio, respectivamente, são 7 · 10⁻⁸ mm e 5 · 10⁻⁸ mm.\n\nConsiderando a figura como um tetraedro regular, cujos vértices são os centros dos átomos de Hidrogênio, é CORRETO afirmar que o volume de uma molécula de metano é de, aproximadamente:",
+  "statementComplete": true
+ },
+ {
+  "number": 53,
+  "topicId": "mat_log_exponenciais",
+  "subject": "Matemática",
+  "chapter": "Introdução ao Modelo Exponencial",
+  "title": "Metade a cada hora",
+  "concept": "Se cai à metade a cada hora, volte no tempo dobrando.",
+  "steps": [
+   "A função é M(t) = d · (1/2)ᵗ.",
+   "Com t = 4: 80 = d · (1/2)⁴ = d ÷ 16.",
+   "d = 80 · 16.",
+   "d = 1.280 mg.",
+   "Alternativa A."
+  ],
+  "trap": "Multiplicar 80 por 4 ou por 8. São quatro metades: 2⁴ = 16.",
+  "retrieval": [
+   "Quanto havia depois de 2 horas?",
+   "Quando restarão 10 mg?"
+  ],
+  "transfer": "Exercício autoral: com dose de 800 mg, quanto resta após 3 horas?",
+  "criteria": [
+   "800 ÷ 8.",
+   "100 mg."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "1280 mg."
+   },
+   {
+    "id": "b",
+    "text": "2180 mg."
+   },
+   {
+    "id": "c",
+    "text": "3200 mg."
+   },
+   {
+    "id": "d",
+    "text": "4000 mg."
+   }
+  ],
+  "pages": [
+   37
+  ],
+  "statement": "A amoxicilina é um antibiótico de baixo custo e de boa tolerância. Sabe-se que, depois de administrada, após 1 hora, cerca de 50% é eliminado do organismo humano, que poderia corresponder à função M(t) = d · (1/2)ᵗ, sendo M a quantidade de medicação no organismo ao longo do tempo, d a quantidade de medicação inicial recebida e t o tempo em horas.\n\nUm paciente, após 4 horas em que foi medicado, tem cerca de 80 mg amoxicilina no organismo, qual foi a dosagem, aproximadamente, que ele recebeu desse medicamento?",
+  "statementComplete": true
+ },
+ {
+  "number": 54,
+  "topicId": "mat_log_exponenciais",
+  "subject": "Matemática",
+  "chapter": "Introdução aos Logaritmos",
+  "title": "Uma dimensão quebrada",
+  "concept": "O logaritmo de um produto é a soma dos logaritmos.",
+  "steps": [
+   "D = log N(ε) ÷ log(1/ε), com N(ε) = 400 e ε = 0,01.",
+   "log 400 = log (4 · 100) = 2 · log 2 + 2 = 0,6 + 2 = 2,6.",
+   "log (1 ÷ 0,01) = log 100 = 2.",
+   "D = 2,6 ÷ 2 = 1,3.",
+   "Alternativa C."
+  ],
+  "trap": "Marcar 2,6, que é só o numerador.",
+  "retrieval": [
+   "O que uma dimensão 1,3 diz sobre a figura?",
+   "Por que log 4 = 2 · log 2?"
+  ],
+  "transfer": "Exercício autoral: calcule D para N = 200 e ε = 0,01.",
+  "criteria": [
+   "log 200 = 2,3.",
+   "1,15."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "0,3."
+   },
+   {
+    "id": "b",
+    "text": "0,6."
+   },
+   {
+    "id": "c",
+    "text": "1,3."
+   },
+   {
+    "id": "d",
+    "text": "2,6."
+   }
+  ],
+  "pages": [
+   38
+  ],
+  "statement": "Leia o texto abaixo, observe a imagem e, em seguida, responda à questão.\n\nFractais – figuras de dimensões fracionadas – são entes geométricos que podem ser usados para modelar ou simular determinados padrões da natureza. Em Medicina, a análise fractal pode ser usada como ferramenta complementar no diagnóstico de certos carcinomas. (A prova traz, como exemplo, fotos de núcleos de células vistas ao microscópio.)\n\nObjetos geométricos comuns têm dimensão inteira. Por exemplo, um segmento de reta tem dimensão 1; um quadrado tem dimensão 2; e um cubo tem dimensão 3. Entretanto, fractais geralmente têm dimensões não inteiras (daí seu nome). Para a análise fractal, é necessário calcular a chamada “dimensão fractal” D de objetos, cuja definição simplificada é dada a seguir:\n\nD = log N(ε) ÷ log(1/ε), com 0 < ε ≪ 1 e N(ε) > 0\n\nNo caso da imagem médica, N(ε) é o número mínimo de cubos elementares para cobrir a imagem digitalizada, enquanto ε (épsilon) representa a dimensão linear do cubo elementar.\n\nQual a dimensão fractal D de um objeto que possui N(ε) = 400 e ε = 0,01?\n\nATENÇÃO: utilize a aproximação log 2 = 0,3.",
+  "statementComplete": true
+ },
+ {
+  "number": 55,
+  "topicId": "mat_combinatoria",
+  "subject": "Matemática",
+  "chapter": "O Problema da Fila",
+  "title": "Seringas na gaveta",
+  "concept": "n objetos em fila podem ser arrumados de n! maneiras.",
+  "steps": [
+   "Separe por via. Intradérmica: 1 ml. Intramuscular: 3 e 5 ml. Endovenosa: 10, 20 e 50 ml. Enteral: 60 ml.",
+   "As divisórias são fixas. Só muda a ordem dentro de cada uma.",
+   "1! · 2! · 3! · 1! = 1 · 2 · 6 · 1.",
+   "São 12 maneiras.",
+   "Alternativa D."
+  ],
+  "trap": "Somar em vez de multiplicar: 1 + 2 + 6 + 1 = 10 é a alternativa C. As escolhas acontecem juntas.",
+  "retrieval": [
+   "Por que as divisórias não são permutadas?",
+   "Quantas seriam se elas pudessem trocar de lugar?"
+  ],
+  "transfer": "Exercício autoral: numa prateleira fixa há 2 livros de Química e 4 de Física, separados por matéria. De quantas formas se arruma?",
+  "criteria": [
+   "2! · 4!.",
+   "48."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "6."
+   },
+   {
+    "id": "b",
+    "text": "7."
+   },
+   {
+    "id": "c",
+    "text": "10."
+   },
+   {
+    "id": "d",
+    "text": "12."
+   }
+  ],
+  "pages": [
+   39
+  ],
+  "statement": "O almoxarifado de um hospital está alocando, em um armário, divisórias para colocar as seguintes seringas que chegaram:\n\n• 1 ml: indicada para aplicação de medicação por via intradérmica;\n• 3 ml: indicada para aplicação de soluções intramusculares;\n• 5 ml: usada para aplicação de medicamentos por via intramuscular;\n• 10 ml: indicada para aplicação de soluções endovenosas;\n• 20 ml: indicada para aplicação de medicação por via endovenosa;\n• 50 ml: indicada para aplicação de medicação por via endovenosa;\n• 60 ml: usada para aplicação de soluções de grande volume e dieta enteral.\n\nObservando as especificidades e para que os enfermeiros e auxiliares possam buscá-las de forma prática, as seringas serão alocadas por meio das classificações das vias de aplicação a que se destinam, sendo elas: intradérmica, intramuscular, endovenosa e de dieta enteral, em que cada uma dessas classificações corresponde a uma divisória fixa. O número de maneiras possíveis de colocar essas seringas nas suas divisórias é:",
+  "statementComplete": true
+ },
+ {
+  "number": 58,
+  "topicId": "mat_geometria_espacial",
+  "subject": "Matemática",
+  "chapter": "Sólidos de Revolução",
+  "title": "O cone da batata",
+  "concept": "Ao enrolar o setor, o arco vira a circunferência da base.",
+  "steps": [
+   "O raio do setor, 32 cm, vira a geratriz do cone.",
+   "O arco de 90° é um quarto da volta: 2π · 32 ÷ 4 = 16π.",
+   "Esse arco é a base: 2πr = 16π, e r = 8 cm.",
+   "h² = 32² − 8² = 1.024 − 64 = 960, e h = √960 = 8√15 cm.",
+   "Alternativa B."
+  ],
+  "trap": "Tratar 32 cm como altura. Ele é a lateral inclinada do cone.",
+  "retrieval": [
+   "Por que a geratriz é a hipotenusa?",
+   "Qual seria o raio com um setor de 180°?"
+  ],
+  "transfer": "Exercício autoral: um setor de 180° e raio 10 cm vira um cone. Qual é a altura?",
+  "criteria": [
+   "r = 5, e h² = 100 − 25.",
+   "5√3 cm."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "6√5."
+   },
+   {
+    "id": "b",
+    "text": "8√15."
+   },
+   {
+    "id": "c",
+    "text": "15√3."
+   },
+   {
+    "id": "d",
+    "text": "24√5."
+   }
+  ],
+  "pages": [
+   41
+  ],
+  "statement": "Uma família de São Paulo criou a “batata frita no cone”, dando um aspecto novo para um produto muito conhecido e apreciado por todos. Durante o esboço do projeto da embalagem, os empresários foram orientados a utilizar um setor circular de 90 para montar cones de papelão. De acordo com a proposta, representada nas figuras seguintes, ao manipular o setor circular, levando A ao encontro de B, obtém-se o cone utilizado como recipiente para a porção de batatas.\n\nUma equipe foi contratada e, para planejar o ambiente da loja, o designer precisou estimar a altura (h) do cone utilizado como padrão. O valor encontrado, em cm, foi igual a:",
+  "statementComplete": true
+ },
+ {
+  "number": 59,
+  "topicId": "mat_trigonometria",
+  "subject": "Matemática",
+  "chapter": "Funções Trigonométricas",
+  "title": "Três senos diferentes",
+  "concept": "Em y = a · sen(bx) + d, a muda a altura da onda, b muda o período e d sobe ou desce o gráfico.",
+  "steps": [
+   "y = sen(2x): o período cai à metade. São duas ondas completas de 0 a 2π, entre −1 e 1.",
+   "y = 2 sen(x): uma onda de 0 a 2π, entre −2 e 2.",
+   "y = 2 + sen(x): uma onda que começa em 2 e vai de 1 a 3.",
+   "Só a linha A traz os três nessa ordem.",
+   "Alternativa A."
+  ],
+  "trap": "Confundir sen(2x) com 2 sen(x). O 2 de dentro mexe no período, e o de fora, na altura.",
+  "retrieval": [
+   "Qual é o período de sen(2x)?",
+   "Que gráfico da linha B é o de 2 sen(x)?"
+  ],
+  "transfer": "Exercício autoral: entre que valores varia y = 1 + 3 sen(x)?",
+  "criteria": [
+   "De 1 − 3 a 1 + 3.",
+   "De −2 a 4."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "1º gráfico: duas ondas de 0 a 2π, entre −1 e 1. 2º: uma onda, entre −2 e 2. 3º: uma onda que começa em 2, entre 1 e 3."
+   },
+   {
+    "id": "b",
+    "text": "1º gráfico: uma onda de 0 a 2π, entre −1 e 1. 2º: duas ondas, entre −1 e 1. 3º: uma onda, entre −2 e 2."
+   },
+   {
+    "id": "c",
+    "text": "1º gráfico: meia onda de 0 a 2π, entre 0 e 1. 2º: duas ondas, entre −1 e 1. 3º: uma onda que começa em 2 e desce, entre 1 e 3."
+   },
+   {
+    "id": "d",
+    "text": "1º gráfico: duas ondas de 0 a 2π, entre −1 e 1. 2º: duas ondas que começam em 2 e descem, entre 1 e 3. 3º: uma onda, entre −0,5 e 0,5."
+   }
+  ],
+  "pages": [
+   42
+  ],
+  "statement": "Durante uma prática de laboratório, um estudante concluiu que as variáveis x e y relacionavam-se segundo a lei y = a · sen(bx + c) + d, com a, b, c, d ∈ ℝ. Precisando projetar resultados gráficos de experimentos obtidos a partir da situação inicialmente verificada com as variáveis de estudo, ele sugeriu assertivamente que outros 3 experimentos forneceram como resultados relações respectivamente compatíveis com: y = sen(2x), y = 2 sen(x) e y = 2 + sen(x).\n\nPode-se concluir que a sequência obtida pelo estudante para esses três gráficos foi: (veja na figura as quatro sequências de gráficos)",
+  "statementComplete": true
+ },
+ {
+  "number": 60,
+  "topicId": "mat_geometria_analitica",
+  "subject": "Matemática",
+  "chapter": "Lugar Geométrico e Equação da Circunferência",
+  "title": "Cinco voltas na pista",
+  "concept": "Complete quadrados para achar o centro e o raio.",
+  "steps": [
+   "x² − 10x vira (x − 5)² − 25. E y² − 6y vira (y − 3)² − 9.",
+   "(x − 5)² + (y − 3)² = 66 + 25 + 9 = 100. O raio é 10 m.",
+   "Uma volta: 2π · 10 ≈ 62,8 m.",
+   "Cinco voltas: 314 m.",
+   "Alternativa C."
+  ],
+  "trap": "Usar 100 como raio ou calcular a área. A distância é o comprimento da curva.",
+  "retrieval": [
+   "Onde fica o centro da pista?",
+   "Que raio daria 157 m em cinco voltas?"
+  ],
+  "transfer": "Exercício autoral: qual é o raio de x² + y² − 4x − 21 = 0?",
+  "criteria": [
+   "(x − 2)² + y² = 25.",
+   "5."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "157 m."
+   },
+   {
+    "id": "b",
+    "text": "180 m."
+   },
+   {
+    "id": "c",
+    "text": "314 m."
+   },
+   {
+    "id": "d",
+    "text": "330 m."
+   }
+  ],
+  "pages": [
+   43
+  ],
+  "statement": "O ciclismo de pista é um esporte olímpico disputado em um velódromo (pistas artificiais geralmente em formato elíptico). Nessa modalidade, cada ciclista percorre uma trajetória que depende de sua localização na pista.\n\nConsiderando-se que, durante um treino para essa modalidade, a trajetória seguida por um atleta foi descrita pela equação x² − 10x + y² − 6y − 66 = 0, sobre um plano cartesiano com eixos expressos em metros, então a distância percorrida pelo atleta ao completar 5 voltas será, aproximadamente, de:",
+  "statementComplete": true
+ }
+]
