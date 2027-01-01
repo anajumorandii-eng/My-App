@@ -1,0 +1,2612 @@
+[
+ {
+  "number": 1,
+  "topicId": "por_lit_contemporanea",
+  "subject": "Português",
+  "chapter": "Poesia Brasileira: 1960-1980",
+  "title": "Poesia que conversa",
+  "concept": "A poesia moderna usa a fala do dia a dia e brinca com ela.",
+  "steps": [
+   "Veja as palavras: “pra”, “praquele lugar”, “pessoal”. É conversa.",
+   "Veja os assuntos: tosse, pepino com leite, vento encanado. É o cotidiano.",
+   "O poema brinca com tudo isso. É B.",
+   "A e C valem para poemas de qualquer época. D: o poema fala com o leitor, e não é impessoal.",
+   "Alternativa B."
+  ],
+  "trap": "Marcar C porque o tema é a morte. O tema é universal, mas não é o que faz o poema ser moderno.",
+  "retrieval": [
+   "Que palavras mostram a fala do dia a dia?",
+   "Que duplo sentido há em “a vida é crônica”?"
+  ],
+  "transfer": "Exercício autoral: “Ó mar salgado” e “Oi, mar, tudo bem?” Qual tem jeito coloquial?",
+  "criteria": [
+   "O segundo.",
+   "Usa fala comum."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "Valorização poética do uso da rima."
+   },
+   {
+    "id": "b",
+    "text": "Apropriação lúdica de elementos do cotidiano e da coloquialidade."
+   },
+   {
+    "id": "c",
+    "text": "Abordagem do tema universal da morte."
+   },
+   {
+    "id": "d",
+    "text": "Impessoalismo ao evitar explicitação do eu-lírico."
+   }
+  ],
+  "pages": [
+   3
+  ],
+  "statement": "Para responder às questões de 01 a 09, pense no poema “O que passou, passou?”, de Paulo Leminski. O poema tem direitos autorais e por isso não aparece inteiro aqui. Resumo:\n\nO poema compara a morte de antigamente com a de hoje. Em 1907, morria-se todo dia, de quase tudo: doença, parto, tosse, amor, um susto. Morrer era uma das coisas da vida, e sempre alguém dizia uma frase que consolava. Os versos são curtos e têm jeito de conversa: “Afinal, a vida é um upa. / Não deu pra ir mais além.” Hoje, a morte está difícil: há recursos, asilos e remédios. E a ciência inventou a criônica. O último verso diz: “Hoje, sim, pessoal, a vida é crônica.”\n\n(LEMINSKI, Paulo. Toda poesia. São Paulo: Companhia das Letras, 2013, p. 287-288.)\n\nO poema de Paulo Leminski atém-se às características da modernidade por apresentar:",
+  "statementComplete": true
+ },
+ {
+  "number": 2,
+  "topicId": "por_lit_contemporanea",
+  "subject": "Português",
+  "chapter": "Poesia Brasileira: 1960-1980",
+  "title": "Frases curtas",
+  "concept": "Período é a frase que vai até o ponto.",
+  "steps": [
+   "Veja: “Afinal, a vida é um upa.” / “Não deu pra ir mais além.” São frases curtas, com ponto logo depois. É C.",
+   "A: o antes e o agora são opostos, e não equivalentes.",
+   "B: verso alexandrino tem 12 sílabas. Os versos aqui são curtos e variam.",
+   "D: a pergunta do título não se repete no poema.",
+   "Alternativa C."
+  ],
+  "trap": "Marcar B por achar que todo poema tem métrica fixa. Este é livre.",
+  "retrieval": [
+   "Quantas sílabas tem um alexandrino?",
+   "Que efeito a frase curta dá à leitura?"
+  ],
+  "transfer": "Exercício autoral: quantos períodos há em “Descansou. Partiu. Deus o tenha.”?",
+  "criteria": [
+   "Três.",
+   "Cada um termina em ponto."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "Na contraposição entre o antes e o agora, há equivalência de argumentos."
+   },
+   {
+    "id": "b",
+    "text": "Há rigorosa simetria métrica, com predomínio de versos alexandrinos."
+   },
+   {
+    "id": "c",
+    "text": "Os versos, em sua grande maioria, organizam-se em períodos curtos."
+   },
+   {
+    "id": "d",
+    "text": "A interrogação do título é reproduzida sistematicamente ao longo do texto."
+   }
+  ],
+  "pages": [
+   3
+  ],
+  "statement": "Para responder às questões de 01 a 09, pense no poema “O que passou, passou?”, de Paulo Leminski. O poema tem direitos autorais e por isso não aparece inteiro aqui. Resumo:\n\nO poema compara a morte de antigamente com a de hoje. Em 1907, morria-se todo dia, de quase tudo: doença, parto, tosse, amor, um susto. Morrer era uma das coisas da vida, e sempre alguém dizia uma frase que consolava. Os versos são curtos e têm jeito de conversa: “Afinal, a vida é um upa. / Não deu pra ir mais além.” Hoje, a morte está difícil: há recursos, asilos e remédios. E a ciência inventou a criônica. O último verso diz: “Hoje, sim, pessoal, a vida é crônica.”\n\n(LEMINSKI, Paulo. Toda poesia. São Paulo: Companhia das Letras, 2013, p. 287-288.)\n\nTendo em vista a estrutura do poema, é CORRETO afirmar que:",
+  "statementComplete": true
+ },
+ {
+  "number": 3,
+  "topicId": "por_texto",
+  "subject": "Português",
+  "chapter": "Intertextualidade e Interdiscursividade",
+  "title": "O Juízo afinal viria",
+  "concept": "Alusão é lembrar outro texto sem dar o nome dele.",
+  "steps": [
+   "“Juízo” com maiúscula é o Juízo Final, do livro do Apocalipse.",
+   "“Todo mundo ia renascer” é a ressurreição dos mortos.",
+   "As duas ideias são da Bíblia. É D.",
+   "B cita santos, que são da tradição católica, e não da Bíblia. A e C não têm essa referência.",
+   "Alternativa D."
+  ],
+  "trap": "Marcar B por ver nomes de santos. Santo Inácio viveu no século XVI e não está na Bíblia.",
+  "retrieval": [
+   "Qual a diferença entre citação e alusão?",
+   "Por que o poeta inventa um santo “de Acapulco”?"
+  ],
+  "transfer": "Exercício autoral: “Ele lavou as mãos diante do problema.” Que texto a frase lembra?",
+  "criteria": [
+   "A Bíblia.",
+   "O gesto de Pôncio Pilatos."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "“O escândalo era de praxe./ Mas os danos eram pequenos.”"
+   },
+   {
+    "id": "b",
+    "text": "“Quem mandou não ser devoto/ de Santo Inácio de Acapulco,/ Menino Jesus de Praga?”"
+   },
+   {
+    "id": "c",
+    "text": "“E, em caso de necessidade, a ciência da eternidade/ inventou a criônica.”"
+   },
+   {
+    "id": "d",
+    "text": "“Já que todo mundo sabia/ que o Juízo afinal, viria,/ e todo mundo ia renascer.”"
+   }
+  ],
+  "pages": [
+   3,
+   4
+  ],
+  "statement": "Para responder às questões de 01 a 09, pense no poema “O que passou, passou?”, de Paulo Leminski. O poema tem direitos autorais e por isso não aparece inteiro aqui. Resumo:\n\nO poema compara a morte de antigamente com a de hoje. Em 1907, morria-se todo dia, de quase tudo: doença, parto, tosse, amor, um susto. Morrer era uma das coisas da vida, e sempre alguém dizia uma frase que consolava. Os versos são curtos e têm jeito de conversa: “Afinal, a vida é um upa. / Não deu pra ir mais além.” Hoje, a morte está difícil: há recursos, asilos e remédios. E a ciência inventou a criônica. O último verso diz: “Hoje, sim, pessoal, a vida é crônica.”\n\n(LEMINSKI, Paulo. Toda poesia. São Paulo: Companhia das Letras, 2013, p. 287-288.)\n\nAssinale o trecho em que ocorre alusão bíblica.",
+  "statementComplete": true
+ },
+ {
+  "number": 4,
+  "topicId": "por_lit_contemporanea",
+  "subject": "Português",
+  "chapter": "Poesia Brasileira: 1960-1980",
+  "title": "Congelados para sempre",
+  "concept": "Ironia é fingir levar a sério algo de que se duvida.",
+  "steps": [
+   "A Wikipédia diz que a criônica é vista como pseudociência.",
+   "O poeta a chama de “ciência da eternidade”. É elogio demais para algo sem prova.",
+   "Ele está rindo da promessa de não morrer. É ironia: A.",
+   "B e D seriam levar a sério. C: a palavra rima, mas não está ali só por isso: ela prepara o jogo com “crônica”.",
+   "Alternativa A."
+  ],
+  "trap": "Marcar C por causa da rima “criônica / crônica”. A rima ajuda a ironia e não a apaga.",
+  "retrieval": [
+   "O que quer dizer uma doença crônica?",
+   "Por que “a vida é crônica” faz rir?"
+  ],
+  "transfer": "Exercício autoral: “Inventaram a dieta do bolo: genial!” Que tom é esse?",
+  "criteria": [
+   "Irônico.",
+   "O elogio é falso."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "Intenção irônica."
+   },
+   {
+    "id": "b",
+    "text": "Respaldo científico."
+   },
+   {
+    "id": "c",
+    "text": "Mero recurso rímico."
+   },
+   {
+    "id": "d",
+    "text": "Intuito progressista."
+   }
+  ],
+  "pages": [
+   3,
+   4
+  ],
+  "statement": "Para responder às questões de 01 a 09, pense no poema “O que passou, passou?”, de Paulo Leminski. O poema tem direitos autorais e por isso não aparece inteiro aqui. Resumo:\n\nO poema compara a morte de antigamente com a de hoje. Em 1907, morria-se todo dia, de quase tudo: doença, parto, tosse, amor, um susto. Morrer era uma das coisas da vida, e sempre alguém dizia uma frase que consolava. Os versos são curtos e têm jeito de conversa: “Afinal, a vida é um upa. / Não deu pra ir mais além.” Hoje, a morte está difícil: há recursos, asilos e remédios. E a ciência inventou a criônica. O último verso diz: “Hoje, sim, pessoal, a vida é crônica.”\n\n(LEMINSKI, Paulo. Toda poesia. São Paulo: Companhia das Letras, 2013, p. 287-288.)\n\nLeia a explicação do termo “criônica” extraída da base de dados da Wikipédia.\n\nCriônica (português brasileiro) ou criónica (português europeu) é o processo de preservação em baixas temperaturas de humanos e animais que não podem mais ser mantidos vivos pela medicina contemporânea, na esperança de que a cura e reanimação sejam possíveis no futuro. O termo é uma tradução do inglês cryonics, derivado da palavra grega κρύος (kryos), que significa congelado. É frequentemente enxergado como pseudociência.\n\nCom base nessa explicação, é CORRETO afirmar que o poeta lançou uso desse termo com:",
+  "statementComplete": true
+ },
+ {
+  "number": 5,
+  "topicId": "por_norma_culta",
+  "subject": "Português",
+  "chapter": "O Léxico em Contexto: Variadas Possibilidades Semânticas",
+  "title": "A vida é um upa",
+  "concept": "O contexto mostra o sentido de uma palavra rara.",
+  "steps": [
+   "“Upa” é um salto, algo rápido. “A vida é um upa”: a vida passa num instante.",
+   "Qual trecho diz que a vida acaba depressa? “Pra morrer, bastava um susto.” É C.",
+   "A fala de quantidade de mortes, e não de rapidez.",
+   "B fala do que precisa morrer. D fala de não reclamar.",
+   "Alternativa C."
+  ],
+  "trap": "Marcar A, que também fala de morte. A pergunta é sobre a vida ser curta e frágil.",
+  "retrieval": [
+   "Que outra expressão quer dizer “num instante”?",
+   "O que “não deu pra ir mais além” acrescenta?"
+  ],
+  "transfer": "Exercício autoral: “Terminou a prova num pulo.” O que “num pulo” quer dizer?",
+  "criteria": [
+   "Muito rápido.",
+   "O contexto mostra."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "“Morria gente todo dia.”"
+   },
+   {
+    "id": "b",
+    "text": "“Tinha coisas que têm de morrer.”"
+   },
+   {
+    "id": "c",
+    "text": "“Pra morrer, bastava um susto.”"
+   },
+   {
+    "id": "d",
+    "text": "“Não tem o que reclamar.”"
+   }
+  ],
+  "pages": [
+   3,
+   4
+  ],
+  "statement": "Para responder às questões de 01 a 09, pense no poema “O que passou, passou?”, de Paulo Leminski. O poema tem direitos autorais e por isso não aparece inteiro aqui. Resumo:\n\nO poema compara a morte de antigamente com a de hoje. Em 1907, morria-se todo dia, de quase tudo: doença, parto, tosse, amor, um susto. Morrer era uma das coisas da vida, e sempre alguém dizia uma frase que consolava. Os versos são curtos e têm jeito de conversa: “Afinal, a vida é um upa. / Não deu pra ir mais além.” Hoje, a morte está difícil: há recursos, asilos e remédios. E a ciência inventou a criônica. O último verso diz: “Hoje, sim, pessoal, a vida é crônica.”\n\n(LEMINSKI, Paulo. Toda poesia. São Paulo: Companhia das Letras, 2013, p. 287-288.)\n\nA certa altura do poema, Paulo Leminski escreve: “Afinal, a vida é um upa”. O sentido desse verso foi apresentado anteriormente no trecho:",
+  "statementComplete": true
+ },
+ {
+  "number": 6,
+  "topicId": "por_texto",
+  "subject": "Português",
+  "chapter": "Figuras de Linguagem",
+  "title": "Jeitos leves de dizer morreu",
+  "concept": "Eufemismo troca uma palavra dura por outra mais leve.",
+  "steps": [
+   "“Descansou.” “Partiu.” “Deus o tenha.” As três frases querem dizer: morreu.",
+   "As três são leves. É B.",
+   "A mistura: “defunto” é palavra direta, e “terra dos pés juntos” é brincadeira.",
+   "C só lista causas. D traz um ditado e cenas comuns.",
+   "Alternativa B."
+  ],
+  "trap": "Marcar A por causa de “terra dos pés juntos”. A questão pede só eufemismos, e “defunto” não é.",
+  "retrieval": [
+   "Dê outro eufemismo para a morte.",
+   "Qual é a figura contrária ao eufemismo?"
+  ],
+  "transfer": "Exercício autoral: “Ele faltou com a verdade.” Que figura é essa?",
+  "criteria": [
+   "Eufemismo.",
+   "Quer dizer: mentiu."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "“Lá se ia nosso defunto / para a terra dos pés juntos.”"
+   },
+   {
+    "id": "b",
+    "text": "“Descansou. Partiu. Deus o tenha.”"
+   },
+   {
+    "id": "c",
+    "text": "“De doença, de parto, de tosse.”"
+   },
+   {
+    "id": "d",
+    "text": "“Aqui se faz, aqui se paga. / Almoçou e fez barba.”"
+   }
+  ],
+  "pages": [
+   3,
+   4
+  ],
+  "statement": "Para responder às questões de 01 a 09, pense no poema “O que passou, passou?”, de Paulo Leminski. O poema tem direitos autorais e por isso não aparece inteiro aqui. Resumo:\n\nO poema compara a morte de antigamente com a de hoje. Em 1907, morria-se todo dia, de quase tudo: doença, parto, tosse, amor, um susto. Morrer era uma das coisas da vida, e sempre alguém dizia uma frase que consolava. Os versos são curtos e têm jeito de conversa: “Afinal, a vida é um upa. / Não deu pra ir mais além.” Hoje, a morte está difícil: há recursos, asilos e remédios. E a ciência inventou a criônica. O último verso diz: “Hoje, sim, pessoal, a vida é crônica.”\n\n(LEMINSKI, Paulo. Toda poesia. São Paulo: Companhia das Letras, 2013, p. 287-288.)\n\nAssinale o trecho composto apenas por eufemismos.",
+  "statementComplete": true
+ },
+ {
+  "number": 7,
+  "topicId": "por_texto",
+  "subject": "Português",
+  "chapter": "Os Dois Níveis da Leitura",
+  "title": "Antes comum, hoje rara",
+  "concept": "Para achar a oposição, resuma cada parte em uma palavra.",
+  "steps": [
+   "Antes: “Morria gente todo dia”. Morrer era “uma das coisas da vida”. Era normal.",
+   "Agora: “a morte está difícil” e “tem limites”. Ela ficou rara.",
+   "Normalidade x raridade: A.",
+   "C está invertida. B e D trazem ideias que não estão no poema.",
+   "Alternativa A."
+  ],
+  "trap": "Marcar C sem olhar a ordem. A questão pede antes x agora.",
+  "retrieval": [
+   "Que avanços tornaram a morte “difícil”?",
+   "A morte ficou mesmo rara?"
+  ],
+  "transfer": "Exercício autoral: “Antes, carta; agora, mensagem.” Que oposição há no tempo de resposta?",
+  "criteria": [
+   "Lentidão x rapidez.",
+   "Primeiro o antes."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "Normalidade x raridade."
+   },
+   {
+    "id": "b",
+    "text": "Serenidade x violência."
+   },
+   {
+    "id": "c",
+    "text": "Excepcionalidade x rotina."
+   },
+   {
+    "id": "d",
+    "text": "Romantismo x pieguismo."
+   }
+  ],
+  "pages": [
+   3,
+   4
+  ],
+  "statement": "Para responder às questões de 01 a 09, pense no poema “O que passou, passou?”, de Paulo Leminski. O poema tem direitos autorais e por isso não aparece inteiro aqui. Resumo:\n\nO poema compara a morte de antigamente com a de hoje. Em 1907, morria-se todo dia, de quase tudo: doença, parto, tosse, amor, um susto. Morrer era uma das coisas da vida, e sempre alguém dizia uma frase que consolava. Os versos são curtos e têm jeito de conversa: “Afinal, a vida é um upa. / Não deu pra ir mais além.” Hoje, a morte está difícil: há recursos, asilos e remédios. E a ciência inventou a criônica. O último verso diz: “Hoje, sim, pessoal, a vida é crônica.”\n\n(LEMINSKI, Paulo. Toda poesia. São Paulo: Companhia das Letras, 2013, p. 287-288.)\n\nNa contraposição respectiva entre o antes x agora, em relação à morte, assinale a oposição CORRETA.",
+  "statementComplete": true
+ },
+ {
+  "number": 8,
+  "topicId": "por_sintaxe",
+  "subject": "Português",
+  "chapter": "Tipos de Sujeito",
+  "title": "Quem morria?",
+  "concept": "O “se” pode esconder quem faz a ação.",
+  "steps": [
+   "“Se morria”, “morria-se”: o sujeito é indeterminado. Não se sabe quem.",
+   "Isso acontece em A, B e D.",
+   "Em C, pergunte: quem morria? “Gente”. O sujeito aparece, depois do verbo.",
+   "A ordem mudou, mas o sujeito está lá. É C.",
+   "Alternativa C."
+  ],
+  "trap": "Achar que C não tem sujeito porque o verbo vem antes. Ponha na ordem direta: “Gente morria todo dia”.",
+  "retrieval": [
+   "Por que o verbo fica no singular com o “se” em B?",
+   "Como dizer B com sujeito claro?"
+  ],
+  "transfer": "Exercício autoral: qual é o sujeito de “Chegaram os convidados”?",
+  "criteria": [
+   "Os convidados.",
+   "Vem depois do verbo."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "“Antigamente, se morria.”"
+   },
+   {
+    "id": "b",
+    "text": "“Morria-se praticamente de tudo.”"
+   },
+   {
+    "id": "c",
+    "text": "“Morria gente todo dia.”"
+   },
+   {
+    "id": "d",
+    "text": "“E ainda se morria de amor.”"
+   }
+  ],
+  "pages": [
+   3,
+   5
+  ],
+  "statement": "Para responder às questões de 01 a 09, pense no poema “O que passou, passou?”, de Paulo Leminski. O poema tem direitos autorais e por isso não aparece inteiro aqui. Resumo:\n\nO poema compara a morte de antigamente com a de hoje. Em 1907, morria-se todo dia, de quase tudo: doença, parto, tosse, amor, um susto. Morrer era uma das coisas da vida, e sempre alguém dizia uma frase que consolava. Os versos são curtos e têm jeito de conversa: “Afinal, a vida é um upa. / Não deu pra ir mais além.” Hoje, a morte está difícil: há recursos, asilos e remédios. E a ciência inventou a criônica. O último verso diz: “Hoje, sim, pessoal, a vida é crônica.”\n\n(LEMINSKI, Paulo. Toda poesia. São Paulo: Companhia das Letras, 2013, p. 287-288.)\n\nAssinale o verso que apresenta o agente da ação verbal.",
+  "statementComplete": true
+ },
+ {
+  "number": 9,
+  "topicId": "por_norma_culta",
+  "subject": "Português",
+  "chapter": "Variação Linguística",
+  "title": "Tinha coisas",
+  "concept": "Na fala, usamos “ter” no lugar de “haver”.",
+  "steps": [
+   "“Tinha coisas que matavam”: na norma escrita, seria “havia coisas”.",
+   "“Na certa” também é jeito de falar. É A.",
+   "B: “alguém tinha uma frase” está na norma: alguém possui.",
+   "C e D seguem a norma escrita.",
+   "Alternativa A."
+  ],
+  "trap": "Marcar B porque também tem “tinha”. Ali o verbo quer dizer possuir, e isso é da norma.",
+  "retrieval": [
+   "Por que “havia coisas” não vai para o plural?",
+   "Que outras marcas de fala o poema tem?"
+  ],
+  "transfer": "Exercício autoral: passe para a norma escrita: “Tinha muita gente na fila.”",
+  "criteria": [
+   "Havia muita gente na fila.",
+   "Haver = existir."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "“Tinha coisas que matavam na certa.”"
+   },
+   {
+    "id": "b",
+    "text": "“Sempre alguém tinha uma frase.”"
+   },
+   {
+    "id": "c",
+    "text": "“Mas ninguém tem culpa.”"
+   },
+   {
+    "id": "d",
+    "text": "“Agora, a morte tem limites.”"
+   }
+  ],
+  "pages": [
+   3,
+   5
+  ],
+  "statement": "Para responder às questões de 01 a 09, pense no poema “O que passou, passou?”, de Paulo Leminski. O poema tem direitos autorais e por isso não aparece inteiro aqui. Resumo:\n\nO poema compara a morte de antigamente com a de hoje. Em 1907, morria-se todo dia, de quase tudo: doença, parto, tosse, amor, um susto. Morrer era uma das coisas da vida, e sempre alguém dizia uma frase que consolava. Os versos são curtos e têm jeito de conversa: “Afinal, a vida é um upa. / Não deu pra ir mais além.” Hoje, a morte está difícil: há recursos, asilos e remédios. E a ciência inventou a criônica. O último verso diz: “Hoje, sim, pessoal, a vida é crônica.”\n\n(LEMINSKI, Paulo. Toda poesia. São Paulo: Companhia das Letras, 2013, p. 287-288.)\n\nHá marca de oralidade no verso:",
+  "statementComplete": true
+ },
+ {
+  "number": 10,
+  "topicId": "por_texto",
+  "subject": "Português",
+  "chapter": "Leitura de Textos Cômicos",
+  "title": "Volte em 11 minutos",
+  "concept": "A piada só funciona com uma informação de fora da conversa.",
+  "steps": [
+   "A legenda diz: uma morte violenta a cada 12 minutos.",
+   "O rádio diz que acabou de acontecer uma. A mãe faz a conta: o filho tem 11 minutos sem perigo.",
+   "Sem a legenda, o “11 minutos” não faz sentido. Ela é determinante. É B.",
+   "A: o rádio também é preciso. C: a mãe não fala de distância. D: a charge critica, e não aliena.",
+   "Alternativa B."
+  ],
+  "trap": "Marcar C por causa da palavra “centro”. O rádio diz onde foi a morte, e não onde a família mora.",
+  "retrieval": [
+   "Por que 11, e não 12?",
+   "Que problema social a charge critica?"
+  ],
+  "transfer": "Exercício autoral: em uma charge, a placa diz “Silêncio” e todos gritam. O que faz rir?",
+  "criteria": [
+   "O contraste com a placa.",
+   "Sem ela, não há piada."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "A legenda da voz emitida pelo rádio é prescindível para o entendimento do humor."
+   },
+   {
+    "id": "b",
+    "text": "A legenda fora dos balões é determinante para o desenvolvimento do humor."
+   },
+   {
+    "id": "c",
+    "text": "A fala materna indica que ela e seu filho moram num lugar distante do centro."
+   },
+   {
+    "id": "d",
+    "text": "A intenção humorística evidencia o tom alienante do quadrinho."
+   }
+  ],
+  "pages": [
+   6
+  ],
+  "statement": "Para responder à questão 10, leia a descrição de uma charge de Cazo. O desenho tem direitos autorais e por isso não aparece aqui.\n\nNo alto, fora dos balões, a legenda diz que o Brasil tem uma morte violenta a cada 12 minutos. Um rádio sobre a mesa anuncia que uma morte violenta acaba de ser registrada no centro. A mãe olha o relógio e diz ao filho, que segura uma bola, que ele pode sair para brincar, mas deve voltar dali a 11 minutos.\n\nCom base nas legendas presentes no quadrinho, assinale a consideração CORRETA.",
+  "statementComplete": true
+ },
+ {
+  "number": 11,
+  "topicId": "por_lit_modernismo",
+  "subject": "Português",
+  "chapter": "Modernismo no Brasil: Primeira Geração",
+  "title": "Desenhar com palavras",
+  "concept": "Descrever é mostrar como algo é. Narrar é contar o que aconteceu.",
+  "steps": [
+   "B mostra um jardim: gatos ao sol, canteiros chatos, flores murchas. Nada acontece. É descrição.",
+   "A conta o que o cacto fez ao cair: é ação.",
+   "C é um diálogo com o médico.",
+   "D conta uma lembrança de infância.",
+   "Alternativa B."
+  ],
+  "trap": "Marcar A porque o trecho é forte e cheio de imagens. Os verbos “abateu”, “tombou” e “quebrou” contam uma ação.",
+  "retrieval": [
+   "Que palavras de B dão a cor e a forma do jardim?",
+   "O que são boninas?"
+  ],
+  "transfer": "Exercício autoral: “A sala é azul. Há dois quadros na parede.” É narração ou descrição?",
+  "criteria": [
+   "Descrição.",
+   "Não há ação."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "Um dia um tufão furibundo abateu-o pela raiz. / O cacto tombou atravessado na rua, / Quebrou os beirais do casario fronteiro, / Impediu o trânsito de bondes, automóveis, carroças."
+   },
+   {
+    "id": "b",
+    "text": "Jardim da pensãozinha burguesa. / Gatos espapados ao sol. / A tiririca sitia os canteiros chatos. / O sol acaba de crestar as boninas que murcharam."
+   },
+   {
+    "id": "c",
+    "text": "Mandou chamar o médico: / – Diga trinta e três. / – Trinta e três… trinta e três… trinta e três / – Respire."
+   },
+   {
+    "id": "d",
+    "text": "Quando eu tinha seis anos / Ganhei um porquinho da índia. / Que dor de coração me dava / Por que o bichinho só queria estar debaixo do fogão!"
+   }
+  ],
+  "pages": [
+   7
+  ],
+  "statement": "As questões de 11 a 15 referem-se às obras Libertinagem, de Manuel Bandeira, e Noites do sertão, de João Guimarães Rosa.\n\nO descritivismo é um dos aspectos marcantes da poesia de Manuel Bandeira, como confirmam os versos:",
+  "statementComplete": true
+ },
+ {
+  "number": 12,
+  "topicId": "por_lit_modernismo",
+  "subject": "Português",
+  "chapter": "Modernismo no Brasil: Primeira Geração",
+  "title": "O porquinho volta",
+  "concept": "Intratextualidade é quando o autor cita um texto dele mesmo.",
+  "steps": [
+   "O porquinho-da-índia já é assunto de outro poema de Libertinagem, “Porquinho-da-índia”.",
+   "Aqui ele volta. Bandeira conversa com Bandeira: intratextualidade. É C.",
+   "D descreve intertextualidade, porque Castro Alves é outro autor.",
+   "A e B falam de forma: o colchete e o madrigal.",
+   "Alternativa C."
+  ],
+  "trap": "Marcar D. “Inter” é entre autores diferentes. “Intra” é dentro da obra do mesmo autor.",
+  "retrieval": [
+   "O que é um madrigal?",
+   "Que efeito tem comparar Teresa a um porquinho?"
+  ],
+  "transfer": "Exercício autoral: um cantor cita, em uma música nova, um verso de uma música antiga dele. Que nome isso tem?",
+  "criteria": [
+   "Intratextualidade.",
+   "O autor é o mesmo."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "O poeta fazer uso de apenas um verso, recorrendo a colchetes."
+   },
+   {
+    "id": "b",
+    "text": "O poeta buscar na tradição lírica a estrutura poética do madrigal."
+   },
+   {
+    "id": "c",
+    "text": "O poeta referir-se a um elemento já presente em outro texto seu."
+   },
+   {
+    "id": "d",
+    "text": "O poeta usar o nome de Teresa, que está presente em Castro Alves."
+   }
+  ],
+  "pages": [
+   7
+  ],
+  "statement": "As questões de 11 a 15 referem-se às obras Libertinagem, de Manuel Bandeira, e Noites do sertão, de João Guimarães Rosa.\n\nPara responder a esta questão, pense no poema “Madrigal tão engraçadinho”, de Manuel Bandeira. Ele tem direitos autorais e por isso não aparece aqui. Resumo:\n\nO eu lírico diz a Teresa que ela é a coisa mais bonita que ele já viu na vida, mais até que o porquinho-da-índia que ganhou aos seis anos.\n\n(BANDEIRA, Manuel. Libertinagem. Rio de Janeiro: Nova Fronteira, 1995, p. 57.)\n\nA intratextualidade ocorre no poema em função de:",
+  "statementComplete": true
+ },
+ {
+  "number": 13,
+  "topicId": "por_lit_contemporanea",
+  "subject": "Português",
+  "chapter": "Guimarães Rosa",
+  "title": "Desejo no Buriti Bom",
+  "concept": "Noites do sertão tem duas novelas: “Dão-Lalalão” e “Buriti”.",
+  "steps": [
+   "O trecho fala de prazer sem ter filhos.",
+   "Em “Buriti”, Glória se entrega a Gualberto só pelo desejo, sem plano de casar ou ter filhos. É B.",
+   "A: Zequiel e Maria Behu não têm esse laço. C: Miguel gosta de Glória, e não de Lala.",
+   "D: Doralda é mulher de Soropita. Dalberto é amigo dele.",
+   "Alternativa B."
+  ],
+  "trap": "Marcar D por lembrar o ciúme de Soropita. O encontro entre Doralda e Dalberto fica na cabeça dele.",
+  "retrieval": [
+   "De que novela é Doralda?",
+   "Com quem Lala vive jogos de sedução?"
+  ],
+  "transfer": "Exercício autoral: em que novela está Soropita?",
+  "criteria": [
+   "“Dão-Lalalão”.",
+   "Ele é o marido de Doralda."
+  ],
+  "difficulty": "hard",
+  "options": [
+   {
+    "id": "a",
+    "text": "Zequiel e Maria Behu."
+   },
+   {
+    "id": "b",
+    "text": "Gualberto e Glória."
+   },
+   {
+    "id": "c",
+    "text": "Miguel e Lala."
+   },
+   {
+    "id": "d",
+    "text": "Doralda e Dalberto."
+   }
+  ],
+  "pages": [
+   7,
+   8
+  ],
+  "statement": "As questões de 11 a 15 referem-se às obras Libertinagem, de Manuel Bandeira, e Noites do sertão, de João Guimarães Rosa.\n\nLeia o trecho do poema “Vou-me embora pra Pasárgada”, de Manuel Bandeira.\n\n“Em Pasárgada tem tudo / É outra civilização / Tem um processo seguro / De impedir a concepção.”\n\nEsse trecho evidencia uma liberdade erótica, sem fins reprodutivos, que está presente em Noites do sertão, de João Guimarães Rosa, na relação entre:",
+  "statementComplete": true
+ },
+ {
+  "number": 14,
+  "topicId": "por_lit_contemporanea",
+  "subject": "Português",
+  "chapter": "Guimarães Rosa",
+  "title": "A cabeça de Soropita",
+  "concept": "No monólogo interior, lemos o pensamento do personagem.",
+  "steps": [
+   "O trecho é cheio de perguntas: “Doralda continuava gostando dele?”.",
+   "Quem pergunta é Soropita, na própria cabeça. Ele duvida do amor dela. É A.",
+   "B: o narrador não é frio; ele entra no pensamento do personagem.",
+   "C: as doenças são só imaginadas. D: as cicatrizes dele são de tiros e brigas.",
+   "Alternativa A."
+  ],
+  "trap": "Marcar D por ver “mal-de-lázaro”. O “se ele adoecesse” mostra que a doença é só hipótese.",
+  "retrieval": [
+   "O que é discurso indireto livre?",
+   "Por que Soropita é tão inseguro?"
+  ],
+  "transfer": "Exercício autoral: “Ela iria à festa? E se ninguém viesse?” De quem é esse pensamento?",
+  "criteria": [
+   "Da personagem.",
+   "O narrador fala com a voz dela."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "O protagonista, em sucessivos monólogos interiores, questiona seu relacionamento com a mulher."
+   },
+   {
+    "id": "b",
+    "text": "O narrador, na terceira pessoa, analisa fria e criticamente o comportamento de Soropita."
+   },
+   {
+    "id": "c",
+    "text": "As sucessivas doenças citadas são consequências da vida errante e descuidada do protagonista."
+   },
+   {
+    "id": "d",
+    "text": "A lepra, aludida de forma popular, é a doença que deixa profundas cicatrizes no corpo de Soropita."
+   }
+  ],
+  "pages": [
+   7,
+   8
+  ],
+  "statement": "As questões de 11 a 15 referem-se às obras Libertinagem, de Manuel Bandeira, e Noites do sertão, de João Guimarães Rosa.\n\nLeia o trecho abaixo.\n\nSe ele adoecesse, um dia, Doralda continuava gostando dele? Doença grave, demorada, vinham as visitas, os remédios, muitos sofrimentos, Doralda continuava gostando, com o afeto? Mesmo uma doença nojenta, essas de mal-de-lázaro, tísica, ferida-brava? Havia doentes de feder, um Pedro Matheus, sem nem um pedacinho de pele sã, todo ferida uma só, fogo-selvagem, aquele-um era casado, a mulher tratava dele com branda misericórdia. Sobre se ele, Soropita, purgasse uma maldição dessas, Doralda ainda gostava dele?\n\n(ROSA, João Guimarães. “Dão-Lalalão”. In: Noites do sertão. Rio de Janeiro: José Olympio, 1969, p. 74.)\n\nCom base no trecho e no enredo da narrativa, é CORRETA a afirmativa:",
+  "statementComplete": true
+ },
+ {
+  "number": 15,
+  "topicId": "por_lit_contemporanea",
+  "subject": "Português",
+  "chapter": "Guimarães Rosa",
+  "title": "O jogo das palavras",
+  "concept": "Procure a cena que mostra o que o crítico descreve.",
+  "steps": [
+   "O crítico fala de um casal que prolonga o desejo “com jogos e brinquedos”, sem ir até o fim.",
+   "Em A, ele diz “Linda!” e ela responde “De cara?... Ou de corpo?...”. Os dois brincam só com palavras.",
+   "O texto diz até que o diálogo “podia ser uma boa eternidade”. É A.",
+   "B fala de uma doente. C é entre duas mulheres. D só conta o passar do tempo.",
+   "Alternativa A."
+  ],
+  "trap": "Marcar C por ser a cena mais ousada. O crítico fala de “o homem e a mulher” e de controle.",
+  "retrieval": [
+   "Quem são os dois da cena de A?",
+   "Por que o crítico fala em “sagrado”?"
+  ],
+  "transfer": "Exercício autoral: que palavra do crítico mostra que o casal se segura?",
+  "criteria": [
+   "“Controle”.",
+   "Também “prolongamento da ânsia”."
+  ],
+  "difficulty": "hard",
+  "options": [
+   {
+    "id": "a",
+    "text": "“– ‘Linda!’ – ele continuou. E mudara o tom – oh, soube mudá-lo, hábil: dissera-o assim, como se fosse uma observação comum, sã e sem pique. Quem o inspirara? A fino, que desse modo o diálogo podia ser uma boa eternidade. Não, ela não ia permitir que aquelas palavras fenecessem: – ‘O senhor acha? – Gosta?’ – sorriu, queria ser flor, toda coqueteria sinuasse em sua voz: – ‘De cara?… Ou de corpo?…’ – completou; sorria meiga.”"
+   },
+   {
+    "id": "b",
+    "text": "“Miguel estava entendendo, com surdo susto, como é que as casas às vezes mudam mais depressa do que as pessoas. Dona-Dona? – ‘Ela é. Coitada. Esta desdita de acesso. Hora não dilata, vai ter um repouso. Tomou dormideira com raiz de alface, tomou cordão-de-frade; veio uma preta, rezou, repassou os raminhos verdes… Hoje, faz três dias. Está nisso, não retorna…’”"
+   },
+   {
+    "id": "c",
+    "text": "“[…] – ‘Não aconteceu nada, juro, só ele me sujou… Só…’ […] – ‘Diga, meu bem, Glorinha, diga: ele te sujou… Onde? Onde?!’ – ‘Mas, Lala! Você está beijando… Você…’ Oh, um riso, de ambas, e tontas se agarravam. – ‘Lala, imagine: ele estava de ceroulas…’ … Seus corpos, tão belas, e roçaram refugiadas… Mas – ‘Não!’ – ela disse. Ouvira algum rumor? Não. O afogo de um repente, que num frio tirito se dissipava. Sentiu seu coração, como se num galope se afastasse.”"
+   },
+   {
+    "id": "d",
+    "text": "“Fazia tempo que cessara a cerração das águas. O tempo era claro, balançava-se o vir do frio. A camélia plantada por mão de Lalinha deu flor. Honrou-se o aniversário de Behú, e o de iô Liodoro, festejaram-se tão simples como sempre, tomava-se vinho-do-porto e do de buriti, perfumoso vinho óleo. As primeiras boiadas engordadas se enviaram. Mataram, rio adiante, duas onças-pretas. Passou-se a Semana-Santa.”"
+   }
+  ],
+  "pages": [
+   9
+  ],
+  "statement": "As questões de 11 a 15 referem-se às obras Libertinagem, de Manuel Bandeira, e Noites do sertão, de João Guimarães Rosa.\n\nLeia o comentário crítico sobre a novela “Buriti”, de João Guimarães Rosa.\n\n“É um dos momentos mais altos da novela, tudo ocorre como se fosse num culto da nova religião ou no percurso das etapas de uma iniciação; nele, o homem e a mulher aprendiam a viver no limite de suas condições de macho e fêmea e a tirarem todo o prazer que elas poderiam lhes dar, o que equivalia quase a um encontro com o sagrado. Entretanto, o que se passava era justamente um exercício de alta humanidade, o da superação da condição animal pelo controle que exerciam igualmente sobre si e o outro. […] Na verdade, eles fruíam o prolongamento da ânsia, com jogos e brinquedos, as ‘belas artes’ que, para Lalinha, poderiam ser o amor.”\n\n(RONCARI, Luiz. Buriti do Brasil e da Grécia: patriarcalismo e dionisismo no sertão de Guimarães Rosa. São Paulo: Editora 34, 2013, p. 164.)\n\nAssinale a passagem da novela a que se refere o comentário do ensaísta Luiz Roncari.",
+  "statementComplete": true
+ },
+ {
+  "number": 16,
+  "topicId": "bio_estrutura_fisio_celular",
+  "subject": "Biologia",
+  "chapter": "Composição Química Celular: Carboidratos e Lipídios",
+  "title": "Plástico de amido",
+  "concept": "Ligação glicosídica une açúcares.",
+  "steps": [
+   "O micróbio quebra ligações glicosídicas. Então a resina precisa ter açúcares ligados.",
+   "Resina é polímero: uma cadeia enorme. O amido é assim, e é ramificado. É A.",
+   "B: a lactose tem ligação glicosídica, mas são só dois açúcares. Não faz resina.",
+   "C é de proteínas. D é de gorduras.",
+   "Alternativa A."
+  ],
+  "trap": "Marcar B. Dissacarídeo é pequeno demais para formar um material.",
+  "retrieval": [
+   "Onde o milho guarda o amido?",
+   "Por que não digerimos a celulose, que também é de glicose?"
+  ],
+  "transfer": "Exercício autoral: que ligação une os aminoácidos?",
+  "criteria": [
+   "A peptídica.",
+   "É das proteínas."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "Estrutura ramificada como a do amido de milho."
+   },
+   {
+    "id": "b",
+    "text": "Dissacarídeos como a lactose."
+   },
+   {
+    "id": "c",
+    "text": "Ligações peptídicas complexas."
+   },
+   {
+    "id": "d",
+    "text": "Pontos de insaturação em longas cadeias apolares."
+   }
+  ],
+  "pages": [
+   10
+  ],
+  "statement": "“Com grandes acúmulos de lixo visíveis da superfície ao leito mais profundo dos oceanos, o plástico está por toda parte no ambiente marinho. Estima-se que há acumulado entre 86 milhões e 150 milhões de toneladas do material, em seus inúmeros formatos, composições e tamanhos, que podem demorar séculos para se decompor.”\n\n(Adaptado de: Revista Pesquisa Fapesp, 2022.)\n\nUma alternativa ao material plástico habitual tem sido estudada: um tipo especial de resina polimérica capaz de ser degradada por certos microrganismos. Para que uma resina polimérica seja metabolizada por bactérias ou algas decompositoras capazes de quebrar ligações glicosídicas, a composição da mesma deve apresentar:",
+  "statementComplete": true
+ },
+ {
+  "number": 17,
+  "topicId": "bio_fisio_animal",
+  "subject": "Biologia",
+  "chapter": "Embriologia Animal",
+  "title": "A célula que pode virar outra",
+  "concept": "Célula-tronco se divide muito e pode se especializar.",
+  "steps": [
+   "Duas capacidades definem a célula-tronco: multiplicar-se e virar outro tipo de célula.",
+   "Ela só se especializa quando recebe o sinal certo. C diz as duas coisas.",
+   "A diz “autônoma”: falso, porque ela precisa de estímulo.",
+   "B descreve célula de câncer. D fala de vasos e sustentação, que não são o que a define.",
+   "Alternativa C."
+  ],
+  "trap": "Marcar A. A palavra “autônoma” tira o papel do ambiente.",
+  "retrieval": [
+   "Onde há células-tronco no adulto?",
+   "Por que as embrionárias podem virar mais tipos?"
+  ],
+  "transfer": "Exercício autoral: que células a célula-tronco da medula óssea forma?",
+  "criteria": [
+   "As do sangue.",
+   "Hemácias, leucócitos e plaquetas."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "Diferenciação autônoma em tecidos específicos pela produção autócrina de fatores de crescimento e fatores de diferenciação celular."
+   },
+   {
+    "id": "b",
+    "text": "Escape dos mecanismos de controle do ciclo celular, como os pontos de checagem, e telômeros curtos."
+   },
+   {
+    "id": "c",
+    "text": "Alto poder proliferativo e capacidade de se diferenciarem em outros tipos celulares quando em contato com estímulos específicos."
+   },
+   {
+    "id": "d",
+    "text": "Indução natural do crescimento de vasos e de arcabouços teciduais que formarão os tecidos de sustentação."
+   }
+  ],
+  "pages": [
+   10
+  ],
+  "statement": "A Medicina Regenerativa é uma área que vem se desenvolvendo cada vez mais, baseando-se na utilização de células vivas para a regeneração ou reposição de tecidos e órgãos lesados com o objetivo de restabelecer as funções normais do organismo. Essa abordagem de reconstrução tecidual não é nada simples e exige a convergência de conhecimentos de diversas áreas.\n\n(Adaptado de: Sociedade Brasileira de Genética, 2019.)\n\nAs chamadas células-tronco apresentam papel central nos estudos sobre Medicina Regenerativa. São capacidades intrínsecas das células-tronco:",
+  "statementComplete": true
+ },
+ {
+  "number": 18,
+  "topicId": "bio_fisio_animal",
+  "subject": "Biologia",
+  "chapter": "Sangue e Imunologia",
+  "title": "A vacina quebra a corrente",
+  "concept": "A vacina ensina o corpo a fazer defesa própria.",
+  "steps": [
+   "Quem se vacina forma anticorpos e células de memória.",
+   "Adoece menos e com menos gravidade. Com menos doentes, o vírus passa para menos gente. É B.",
+   "A: a vacina não dispensa os outros cuidados em um surto.",
+   "C: a vacina não traz proteínas que matam o vírus; isso seria soro. D: a defesa é específica.",
+   "Alternativa B."
+  ],
+  "trap": "Marcar C. Vacina é imunização ativa. Soro é passiva: traz o anticorpo pronto.",
+  "retrieval": [
+   "Por que é preciso tomar reforço?",
+   "O que é imunidade coletiva?"
+  ],
+  "transfer": "Exercício autoral: picada de cobra pede vacina ou soro?",
+  "criteria": [
+   "Soro.",
+   "O anticorpo precisa agir na hora."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "Proteção contra a infecção, o que pode deixar a população despreocupada com o uso de barreiras físicas como as máscaras faciais."
+   },
+   {
+    "id": "b",
+    "text": "Formação de imunidade pelos indivíduos vacinados, o que proporciona menor número de casos graves e consequente redução de novas infecções."
+   },
+   {
+    "id": "c",
+    "text": "Inativação dos vírus por proteínas existentes nas vacinas que permanecem na circulação sanguínea dos indivíduos vacinados por um determinado tempo."
+   },
+   {
+    "id": "d",
+    "text": "Respostas imunes inatas inespecíficas que funcionam bem para uma pletora de infecções virais causadas por vírus com estruturas similares."
+   }
+  ],
+  "pages": [
+   11
+  ],
+  "statement": "Desde o início de 2020, o novo coronavírus (Sars-Cov-2) já infectou 620 milhões de pessoas no mundo e matou 6,5 milhões, segundo números da Organização Mundial da Saúde (OMS). Os especialistas acreditam que o vírus veio para ficar e, após a fase inicial, na qual pegou a população desprotegida, deve passar a se comportar agora como o vírus da gripe, causando surtos nos meses frios. Esse padrão deve exigir o uso de doses de reforço dos imunizantes, que ainda precisam ser mais eficazes e geradores de proteção mais duradoura.\n\n(Adaptado de: Revista Pesquisa Fapesp, 2022.)\n\nAs vacinas são estratégias de saúde pública capazes de quebrar a cadeia de transmissão de doenças por gerarem:",
+  "statementComplete": true
+ },
+ {
+  "number": 19,
+  "topicId": "bio_fisio_animal",
+  "subject": "Biologia",
+  "chapter": "Coordenação Endócrina II",
+  "title": "Tipo 1 e tipo 2",
+  "concept": "No tipo 1 falta insulina. No tipo 2 o corpo responde mal a ela.",
+  "steps": [
+   "Tipo 1: o sistema de defesa destrói as células beta do pâncreas. Sem insulina própria, a pessoa precisa das injeções. É D.",
+   "A: no tipo 2, o pâncreas ainda faz insulina, e o começo costuma não ter sintoma.",
+   "B: o tipo 2 é mais comum em adultos, e a causa também muda.",
+   "C: o tipo 2 se previne com comida e exercício. Autoimune é o tipo 1.",
+   "Alternativa D."
+  ],
+  "trap": "Trocar os tipos em C. Autoimune é o 1; ligado ao peso e aos hábitos é o 2.",
+  "retrieval": [
+   "Por que a glicose sai na urina?",
+   "O que é resistência à insulina?"
+  ],
+  "transfer": "Exercício autoral: qual hormônio do pâncreas sobe a glicose do sangue?",
+  "criteria": [
+   "O glucagon.",
+   "Vem das células alfa."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "DM tipo 1 e tipo 2 apresentam início sintomático e são caracterizadas pela incapacidade de produção de insulina."
+   },
+   {
+    "id": "b",
+    "text": "DM tipo 1 e tipo 2 se diferem somente pelo grupo etário acometido, sendo que a DM tipo 2 é mais comum em jovens."
+   },
+   {
+    "id": "c",
+    "text": "Para os indivíduos portadores de DM tipo 2, não são úteis medidas de prevenção da doença, visto que a mesma é uma apresentação autoimune."
+   },
+   {
+    "id": "d",
+    "text": "Os indivíduos portadores de DM tipo 1 necessitam de administração de insulina, pois ocorre uma destruição das ilhotas beta pancreáticas."
+   }
+  ],
+  "pages": [
+   11
+  ],
+  "statement": "O dia 14 de novembro é o Dia Mundial de Diabetes, no qual ocorre uma campanha mundial em prol da conscientização e prevenção da doença e suas complicações. Sobre o diabetes melito (DM), é CORRETO afirmar que:",
+  "statementComplete": true
+ },
+ {
+  "number": 20,
+  "topicId": "bio_metabolismo_energetico",
+  "subject": "Biologia",
+  "chapter": "Proteínas: Enzimas",
+  "title": "Flúor só na placa",
+  "concept": "O efeito de um inibidor depende da dose e do lugar.",
+  "steps": [
+   "O flúor para a enolase, uma enzima da glicólise. Nós também temos enolase.",
+   "Por que não faz mal? A dose na água é baixa, e o flúor se junta na placa dental.",
+   "Então ele age ali, nas bactérias. É C.",
+   "A: dose muito baixa não afeta nossas células. B: bactérias têm parede celular. D: a placa adere muito e deixa pouca coisa entrar.",
+   "Alternativa C."
+  ],
+  "trap": "Marcar A porque a enzima é parecida. O texto diz que a redução ocorre “somente nos microrganismos”.",
+  "retrieval": [
+   "O que é a glicólise?",
+   "Que outro papel o flúor tem no esmalte?"
+  ],
+  "transfer": "Exercício autoral: um inibidor para a glicólise de uma bactéria. O que falta a ela?",
+  "criteria": [
+   "ATP.",
+   "Ela também solta menos ácido."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "Doses muito baixas de flúor já podem inibir a enolase humana, causando efeitos adversos nos seres humanos, logo a fluoretação deve ser evitada."
+   },
+   {
+    "id": "b",
+    "text": "As enzimas bacterianas serão mais sensíveis à ação do flúor, pois as células bacterianas não apresentam parede celular."
+   },
+   {
+    "id": "c",
+    "text": "A fluoretação da água utiliza doses baixas de flúor, e portanto, seus efeitos serão locais e não sistêmicos, concentrados às bactérias da placa dentária."
+   },
+   {
+    "id": "d",
+    "text": "As placas dentárias são biofilmes que apresentam baixa aderência e alta penetração de agentes antissépticos, por isso a fluoretação é desnecessária."
+   }
+  ],
+  "pages": [
+   12
+  ],
+  "statement": "Levando-se em consideração sua efetividade, custo e frequência de consumo, a fluoretação da água de abastecimento tem sido considerada o melhor método de exposição da mucosa oral ao flúor (conjuntamente com outras fontes como dentifrícios, géis, soluções para bochecho). O flúor é capaz de inibir a enolase – uma enzima que atua em um ponto da glicólise no citosol – e estando mais concentrado na placa bacteriana dental, o flúor é capaz de reduzir o metabolismo de carboidratos somente nos microrganismos da placa bacteriana.\n\n(Adaptado de: Assis et al., 1999.)\n\nSendo a via da glicólise comum em vários seres vivos, as enzimas que atuam nessa via podem apresentar alto grau de similaridade. É uma interpretação CORRETA sobre os dados acima:",
+  "statementComplete": true
+ },
+ {
+  "number": 21,
+  "topicId": "bio_fisio_animal",
+  "subject": "Biologia",
+  "chapter": "Sangue e Imunologia",
+  "title": "Sangue grosso",
+  "concept": "A eritropoetina manda a medula fazer mais hemácias.",
+  "steps": [
+   "Mais hemácias levam mais oxigênio ao músculo: melhora a capacidade aeróbica.",
+   "Hemácias demais deixam o sangue grosso. Há risco de trombose e infarto.",
+   "As duas ideias, nessa ordem, estão em A.",
+   "B fala de glicose, C de pulmão e D de músculo. O hormônio não age assim.",
+   "Alternativa A."
+  ],
+  "trap": "Marcar C por ligar fôlego a pulmão. O pulmão não muda: muda o sangue.",
+  "retrieval": [
+   "Que órgão faz a eritropoetina?",
+   "Por que treinar na altitude tem efeito parecido?"
+  ],
+  "transfer": "Exercício autoral: por que quem tem doença grave nos rins costuma ter anemia?",
+  "criteria": [
+   "Falta eritropoetina.",
+   "A medula faz menos hemácias."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "aumento da produção de hemácias pela medula óssea e número excessivo de células, levando à maior viscosidade sanguínea."
+   },
+   {
+    "id": "b",
+    "text": "maior quantidade de glicose circulante no sangue e aumento de chance de efeito diabetogênico."
+   },
+   {
+    "id": "c",
+    "text": "aumento da capacidade pulmonar e possível ruptura de estruturas elásticas pulmonares."
+   },
+   {
+    "id": "d",
+    "text": "melhora da função músculo-esquelética e possível efeito de cãimbras musculares."
+   }
+  ],
+  "pages": [
+   12
+  ],
+  "statement": "A utilização de eritropoetina criou uma grande polêmica na prática de esportes competitivos. Esse tipo de doping representa uma técnica com potencial de melhorar a capacidade aeróbica de um indivíduo, além de poder causar sérios problemas. Atualmente não existe nenhum método capaz de confirmar com total segurança se um atleta realizou esse tipo de doping ou não.\n\n(Adaptado de: Pardos C. L. et al. Arch Med Deporte, 1998.)\n\nA melhora da capacidade aeróbica e os sérios problemas causados pelo uso de eritropoetina podem ser explicados, respectivamente, por:",
+  "statementComplete": true
+ },
+ {
+  "number": 22,
+  "topicId": "bio_ecologia",
+  "subject": "Biologia",
+  "chapter": "Espécies Invasoras e Controle Biológico",
+  "title": "Mosquito contra mosquito",
+  "concept": "Vetor é quem leva a doença. Controlar o mosquito é controle vetorial.",
+  "steps": [
+   "A Wolbachia faz o Aedes ter menos ovos viáveis.",
+   "Menos mosquitos, menos dengue. O alvo é o vetor: B.",
+   "A e C falam de atacar o vírus, e o trecho não diz isso.",
+   "D seria acabar com a água parada.",
+   "Alternativa B."
+  ],
+  "trap": "Marcar A por saber que a Wolbachia também atrapalha o vírus. O texto dado só fala de ovos.",
+  "retrieval": [
+   "Por que o método é seguro para nós?",
+   "Que outras doenças o Aedes transmite?"
+  ],
+  "transfer": "Exercício autoral: usar mosquiteiro contra a malária é controle de quê?",
+  "criteria": [
+   "Do contato com o vetor.",
+   "O vetor é o Anopheles."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "Combate direto do vírus da dengue no mosquito."
+   },
+   {
+    "id": "b",
+    "text": "Controle vetorial."
+   },
+   {
+    "id": "c",
+    "text": "Destruição do vírus da dengue no hospedeiro."
+   },
+   {
+    "id": "d",
+    "text": "Destruição dos criadouros das formas larvais do vetor."
+   }
+  ],
+  "pages": [
+   13
+  ],
+  "statement": "\"Três cidades brasileiras participam da etapa final do método Wolbachia para o combate ao mosquito Aedes aegypti. Esse projeto da Fiocruz em parceria com o Ministério da Saúde consiste na liberação do Aedes com o microrganismo Wolbachia, o que reduz sua capacidade de produzir ovos viáveis. O método é seguro, pois a Wolbachia vive apenas dentro das células dos insetos.”\n\n(Adaptado de: Biblioteca Virtual em Saúde, 2019.)\n\nO método descrito no fragmento textual acima se trata de:",
+  "statementComplete": true
+ },
+ {
+  "number": 23,
+  "topicId": "bio_estrutura_fisio_celular",
+  "subject": "Biologia",
+  "chapter": "Composição Química Celular: Proteínas e sua Função Estrutural",
+  "title": "Creme que não entra",
+  "concept": "Molécula grande não atravessa a epiderme.",
+  "steps": [
+   "Colágeno e elastina ficam na derme, a camada de dentro.",
+   "São proteínas enormes. A epiderme é uma barreira e não deixa passar.",
+   "O creme fica por cima. Pagar mais por isso não vale a pena. É B.",
+   "A e C prometem o que não acontece. D também supõe que elas entram.",
+   "Alternativa B."
+  ],
+  "trap": "Marcar A por confiar no rótulo. Pergunte sempre: a molécula consegue chegar lá?",
+  "retrieval": [
+   "Que células fazem o colágeno?",
+   "E se a pessoa comer colágeno, ele vai direto para a pele?"
+  ],
+  "transfer": "Exercício autoral: por que a insulina é injetada, e não passada na pele?",
+  "criteria": [
+   "É proteína grande.",
+   "Não atravessa a epiderme."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "O uso do produto é vantajoso mesmo com seu preço maior pois ele repõe as fibras proteicas da camada mais profunda da nossa pele."
+   },
+   {
+    "id": "b",
+    "text": "O uso do produto não é vantajoso porque colágeno e elastina são proteínas grandes que não são capazes de atravessar as camadas da epiderme para chegar na derme."
+   },
+   {
+    "id": "c",
+    "text": "O uso contínuo do produto é vantajoso pois mesmo que o colágeno e a elastina não atravessem a epiderme, eles serão responsáveis pelo aumento dessas fibras na epiderme."
+   },
+   {
+    "id": "d",
+    "text": "O uso de colágeno e elastina pode ser prejudicial à nossa pele por aumentar a quantidade destas proteínas na camada mais profunda da pele, a derme."
+   }
+  ],
+  "pages": [
+   13
+  ],
+  "statement": "A empresa de cosméticos BioCiências Avançadas (nome fictício) criou recentemente um protetor solar enriquecido com colágeno e elastina que são fibras presentes na derme da nossa pele, compostas por moléculas proteicas grandes. A empresa teve que colocar esse produto no mercado com um preço mais elevado em relação aos similares, alegando que a adição destas proteínas encarecia a produção do mesmo. Sobre o produto criado pela empresa citada acima, é CORRETO afirmar:",
+  "statementComplete": true
+ },
+ {
+  "number": 24,
+  "topicId": "bio_biotecnologia",
+  "subject": "Biologia",
+  "chapter": "Biotecnologia",
+  "title": "Um vírus entrega o gene",
+  "concept": "Terapia gênica põe no corpo uma cópia boa do gene.",
+  "steps": [
+   "O remédio leva “uma cópia funcional do gene SMN, usando um vírus modificado”.",
+   "Levar gene para tratar doença é terapia gênica. É B.",
+   "A: ele não prepara defesa, e por isso não é vacina. C: não mata bactérias.",
+   "D: o texto diz que é caro, e não que é o melhor.",
+   "Alternativa B."
+  ],
+  "trap": "Marcar A por ver a palavra vírus. Aqui o vírus é só o transporte.",
+  "retrieval": [
+   "Por que se usa um vírus para levar o gene?",
+   "O que a proteína SMN protege?"
+  ],
+  "transfer": "Exercício autoral: na hemofilia, que gene a terapia gênica deveria levar?",
+  "criteria": [
+   "O do fator de coagulação.",
+   "Assim o corpo volta a fazê-lo."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "O onasemnogene abeparvovec é uma vacina contra a atrofia muscular espinhal."
+   },
+   {
+    "id": "b",
+    "text": "O onasemnogene abeparvovec é uma terapia gênica."
+   },
+   {
+    "id": "c",
+    "text": "O onasemnogene abeparvovec é um antibiótico."
+   },
+   {
+    "id": "d",
+    "text": "O onasemnogene abeparvovec é o medicamento mais eficiente dentre os três apresentados."
+   }
+  ],
+  "pages": [
+   13
+  ],
+  "statement": "A atrofia muscular espinhal é uma doença neuromuscular rara, progressiva e incapacitante comumente causada pela deleção ou perda de função homozigótica do gene responsável pela produção da proteína SMN1. Ela é caracterizada pela atrofia e fraqueza dos músculos esqueléticos dos membros e do tronco e dos músculos bulbares e respiratórios. Três tecnologias foram aprovadas nos últimos anos para o tratamento dos indivíduos acometidos: o risdiplam, o nusinersen, e o onasemnogene abeparvovec. Este último é mais conhecido pelo nome de marca, Zolgensma, e é considerada uma das tecnologias mais caras do mundo. O onasemnogene abeparvovec atua fornecendo uma cópia funcional do gene SMN, usando um vírus modificado que não causa doenças em seres humanos. De acordo com o texto acima e seu conhecimento, é possível afirmar que:",
+  "statementComplete": true
+ },
+ {
+  "number": 25,
+  "topicId": "bio_genetica",
+  "subject": "Biologia",
+  "chapter": "Introdução à Genética",
+  "title": "Pais afetados, filho afetado",
+  "concept": "Pais normais com filho afetado: a condição é recessiva.",
+  "steps": [
+   "No alto à esquerda, um casal normal tem uma filha afetada. A condição é recessiva. A sai.",
+   "Se fosse ligada ao X, o pai dessa filha seria afetado. Não é. Então é autossômica. B sai.",
+   "Os pais do indivíduo “?” são os dois afetados: aa e aa.",
+   "Todos os filhos serão aa: 100%. É D.",
+   "Alternativa D."
+  ],
+  "trap": "Marcar 50%. Isso vale para Aa com aa. Aqui os dois são aa.",
+  "retrieval": [
+   "Qual é o genótipo dos avós do alto à esquerda?",
+   "E se um dos pais fosse Aa?"
+  ],
+  "transfer": "Exercício autoral: dois pais Aa têm um filho. Qual é a chance de ele ser aa?",
+  "criteria": [
+   "1/4.",
+   "25%."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "A condição é autossômica dominante."
+   },
+   {
+    "id": "b",
+    "text": "A condição é recessiva e ligada ao gene X."
+   },
+   {
+    "id": "c",
+    "text": "A probabilidade do indivíduo assinalado pela interrogação ter a condição é de 50%."
+   },
+   {
+    "id": "d",
+    "text": "A probabilidade do indivíduo assinalado pela interrogação ter a condição é de 100%."
+   }
+  ],
+  "pages": [
+   14
+  ],
+  "statement": "No heredograma abaixo, os indivíduos assinalados são acometidos por uma condição arbitrária de saúde causada apenas por um determinado gene que segue a herança mendeliana. Assinale a resposta CORRETA. (Veja na figura.)",
+  "statementComplete": true
+ },
+ {
+  "number": 26,
+  "topicId": "bio_zoologia",
+  "subject": "Biologia",
+  "chapter": "Protozoários e Protozooses",
+  "title": "O Plasmodium",
+  "concept": "A malária é causada por um protozoário.",
+  "steps": [
+   "O agente é o Plasmodium, um ser de uma só célula, com núcleo.",
+   "Protozoários ficam no reino Protista. É C.",
+   "O mosquito Anopheles é animal, mas ele só transmite.",
+   "Não é fungo nem bactéria (Monera).",
+   "Alternativa C."
+  ],
+  "trap": "Marcar A por pensar no mosquito. Agente etiológico é quem causa; vetor é quem leva.",
+  "retrieval": [
+   "Em que células do corpo ele se multiplica?",
+   "Por que a febre volta de tempos em tempos?"
+  ],
+  "transfer": "Exercício autoral: qual é o agente e qual é o vetor da doença de Chagas?",
+  "criteria": [
+   "Trypanosoma cruzi.",
+   "O barbeiro."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "Animal."
+   },
+   {
+    "id": "b",
+    "text": "Fungi."
+   },
+   {
+    "id": "c",
+    "text": "Protista."
+   },
+   {
+    "id": "d",
+    "text": "Monera."
+   }
+  ],
+  "pages": [
+   14
+  ],
+  "statement": "Estima-se que a malária tenha causado 241 milhões de casos e 627 mil mortes ao redor do mundo em 2020. Entre os anos de 2000 e 2015, a incidência da doença caiu 27% enquanto a mortalidade pela doença caiu em torno de 60% (Andrade et al., 2022). O agente etiológico da malária é pertencente a qual dos reinos dos seres vivos:",
+  "statementComplete": true
+ },
+ {
+  "number": 27,
+  "topicId": "bio_microbiologia",
+  "subject": "Biologia",
+  "chapter": "Vírus",
+  "title": "Só vírus na lista",
+  "concept": "Uma doença de bactéria já derruba a alternativa.",
+  "steps": [
+   "A: febre tifoide é de bactéria (Salmonella).",
+   "B: clamídia é de bactéria.",
+   "C: gonorreia é de bactéria, e a úlcera costuma ser ligada à Helicobacter pylori.",
+   "D: pólio, hidrofobia (raiva), herpes e mononucleose: todas são de vírus.",
+   "Alternativa D."
+  ],
+  "trap": "Estranhar “hidrofobia” e descartar D. É outro nome da raiva.",
+  "retrieval": [
+   "Que vírus causa a mononucleose?",
+   "Por que antibiótico não trata gripe?"
+  ],
+  "transfer": "Exercício autoral: tétano, sarampo e caxumba. Qual não é de vírus?",
+  "criteria": [
+   "O tétano.",
+   "É de bactéria."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "Gripe, caxumba, rubéola, e febre tifoide."
+   },
+   {
+    "id": "b",
+    "text": "Aids, clamídia, hepatite, e sarampo."
+   },
+   {
+    "id": "c",
+    "text": "COVID-19, varíola, úlcera gástrica, e gonorreia."
+   },
+   {
+    "id": "d",
+    "text": "Poliomielite, hidrofobia, herpes, e mononucleose."
+   }
+  ],
+  "pages": [
+   14
+  ],
+  "statement": "Vírus são parasitas intracelulares obrigatórios. Eles podem ser constituídos de RNA ou DNA e utilizam o maquinário das células invadidas para realizar suas funções. Assinale a opção que só apresenta doenças causadas por vírus:",
+  "statementComplete": true
+ },
+ {
+  "number": 28,
+  "topicId": "bio_fisio_vegetal",
+  "subject": "Biologia",
+  "chapter": "Traqueófitas: Transpiração e Reposição Rápida de Água",
+  "title": "O cacto guarda água",
+  "concept": "No seco, a planta precisa perder pouca água e pegar a chuva depressa.",
+  "steps": [
+   "Perder pouco: cutícula grossa, pelos, poucos estômatos e espinhos no lugar das folhas.",
+   "Pegar depressa: raízes rasas e espalhadas, que bebem a chuva antes de ela secar.",
+   "Só A junta tudo isso.",
+   "Cutícula fina (B e D) ou muitos estômatos (B e C) fariam a planta secar.",
+   "Alternativa A."
+  ],
+  "trap": "Achar que raiz no seco é sempre funda. No cacto ela é larga e rasa.",
+  "retrieval": [
+   "Quando os estômatos do cacto abrem?",
+   "Quem faz a fotossíntese no cacto?"
+  ],
+  "transfer": "Exercício autoral: uma planta de brejo teria cutícula grossa ou fina?",
+  "criteria": [
+   "Fina.",
+   "Água não falta."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "Cutícula espessa, pelos, poucos estômatos, espinhos densos, sistemas radiculares extensos e superficiais."
+   },
+   {
+    "id": "b",
+    "text": "Cutícula delgada, pelos, numerosos estômatos, espinhos densos, sistemas radiculares extensos e superficiais."
+   },
+   {
+    "id": "c",
+    "text": "Cutícula espessa, pelos, numerosos estômatos, espinhos densos, sistemas radiculares curtos e profundos."
+   },
+   {
+    "id": "d",
+    "text": "Cutícula delgada, pelos, poucos estômatos, espinhos densos, sistemas radiculares curtos e profundos."
+   }
+  ],
+  "pages": [
+   15
+  ],
+  "statement": "As Cactaceae são plantas do grupo de suculentas, conhecidas como cactos, que apresentam uma ampla variação anatômica e capacidade fisiológica de reservar água. Essas características fornecem aos cactos uma adaptação na sobrevivência em áreas em que a água é o principal limitante de crescimento de muitas plantas como, por exemplo, nas regiões semiáridas do Brasil. Apesar de serem comumente observadas como plantas ornamentais, algumas possuem potencial alimentício para seres humanos e animais, como por exemplo, o Cereus hildmannianus K. Schum., conhecido popularmente como Mandacaru.\n\n(Na figura: Cereus hildmannianus K. Schum. A) Aspectos gerais da espécie; B) Ramo com inflorescência; C) Fruto em corte transversal.)\n\n(Fernandes, C. F. Potencial de Cactaceae do Brasil como PANC. TCC, IFSP, 2019. Adaptado.)\n\nAssinale a alternativa CORRETA com as principais adaptações que os cactos possuem que os possibilitam viver no ambiente semiárido do Brasil:",
+  "statementComplete": true
+ },
+ {
+  "number": 29,
+  "topicId": "bio_genetica",
+  "subject": "Biologia",
+  "chapter": "Mutações Gênicas",
+  "title": "O teste de Angelina Jolie",
+  "concept": "Câncer vem de mutações. Poucos casos são herdados.",
+  "steps": [
+   "BRCA1 e BRCA2 são genes que consertam o DNA. Com mutação, o risco de câncer de mama, ovário e próstata sobe.",
+   "Os exames procuram essas mutações. É B.",
+   "A: a maioria dos cânceres não é hereditária.",
+   "C: há mutações em genes, e não só no número de cromossomos. D: BRCA1 e BRCA2 não ficam no X.",
+   "Alternativa B."
+  ],
+  "trap": "Marcar A por causa da história da atriz. Doença genética não é sempre hereditária. E repare: o teste mostra o risco; quem confirma o câncer é a biópsia.",
+  "retrieval": [
+   "O que é um gene supressor de tumor?",
+   "Por que Jolie operou sem ter câncer?"
+  ],
+  "transfer": "Exercício autoral: uma mutação na pele causada pelo Sol passa para os filhos?",
+  "criteria": [
+   "Não.",
+   "É em célula somática."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "É uma doença genética, dominante e hereditária."
+   },
+   {
+    "id": "b",
+    "text": "A mutação dos genes brca1 e brca2 é muito utilizada em exames para confirmação dos tipos de câncer de mama, ovário e próstata."
+   },
+   {
+    "id": "c",
+    "text": "É uma doença genética, com mutações do tipo numérica nas células somáticas e germinativas."
+   },
+   {
+    "id": "d",
+    "text": "É uma doença genética associada a mutações no gene do cromossomo X."
+   }
+  ],
+  "pages": [
+   16
+  ],
+  "statement": "O câncer de mama é uma das neoplasias malignas mais frequentes, ocupando o segundo lugar na população mundial. Já o câncer de ovário é o sétimo mais comum e representa 5% das neoplasias nas mulheres. Desde 2013 houve uma repercussão na mídia em relação à decisão da atriz norte-americana Angelina Jolie de realizar mastectomia preventiva, e em 2015 de realizar salpingo-ooforectomia bilateral laparoscópica preventiva (retirada dos ovários e das tubas uterinas).\n\n(MEDEIROS, K. K. P. et al. Rev Med Saude Brasilia, 2016.)\n\nSobre o câncer, é CORRETO afirmar:",
+  "statementComplete": true
+ },
+ {
+  "number": 30,
+  "topicId": "bio_fisio_animal",
+  "subject": "Biologia",
+  "chapter": "Fisiologia da Respiração",
+  "title": "O gás que toma o lugar",
+  "concept": "O CO gruda na hemoglobina com muito mais força que o O₂.",
+  "steps": [
+   "A hemoglobina leva O₂ dos pulmões para o corpo.",
+   "O CO se liga a ela com força cerca de 200 vezes maior. Falta lugar para o O₂.",
+   "As células ficam sem oxigênio. É D.",
+   "A: quem forma ácido carbônico com a água é o CO₂, e esse ácido é fraco. B inverte as afinidades. C: o CO não entope nada.",
+   "Alternativa D."
+  ],
+  "trap": "Trocar CO por CO₂ e marcar A ou B. São gases diferentes.",
+  "retrieval": [
+   "Por que não ligar o carro em garagem fechada?",
+   "Por que se trata a pessoa com oxigênio puro?"
+  ],
+  "transfer": "Exercício autoral: como se chama a hemoglobina ligada ao CO?",
+  "criteria": [
+   "Carboxi-hemoglobina.",
+   "Com CO₂ é carbamino-hemoglobina."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "O monóxido de carbono, um composto instável, reage com água dentro do organismo na proporção de 1:1, transformando-se em ácido carbônico. A formação desse ácido forte leva ao envenenamento do indivíduo."
+   },
+   {
+    "id": "b",
+    "text": "O monóxido de carbono reage com o oxigênio do sangue se transformando em dióxido de carbono, que tem maior afinidade pela hemoglobina do que o monóxido de carbono e o oxigênio. O dióxido de carbono formado leva o indivíduo à asfixia."
+   },
+   {
+    "id": "c",
+    "text": "O monóxido de carbono entope os alvéolos pulmonares de forma a não deixar que haja a troca gasosa do dióxido de carbono do sangue venoso por oxigênio, levando o indivíduo à asfixia."
+   },
+   {
+    "id": "d",
+    "text": "O monóxido de carbono tem uma afinidade muito maior à molécula de hemoglobina do que o próprio oxigênio. Dessa forma, uma quantidade grande de monóxido de carbono pode dificultar o transporte de oxigênio pelo organismo, asfixiando o indivíduo."
+   }
+  ],
+  "pages": [
+   16
+  ],
+  "statement": "O monóxido de carbono é um gás inodoro, incolor e tóxico. A sua produção se dá pela combustão incompleta de compostos a base de carbono. Quantidades elevadas dele podem levar o indivíduo à morte.\n\nAssinale a alternativa que apresenta o mecanismo pelo qual o monóxido de carbono leva à morte de um indivíduo.",
+  "statementComplete": true
+ },
+ {
+  "number": 31,
+  "topicId": "qui_polaridade_geometria",
+  "subject": "Química",
+  "chapter": "Ligações Químicas e Alotropia",
+  "title": "A personalidade do carvão",
+  "concept": "Alótropos são substâncias diferentes do mesmo elemento.",
+  "steps": [
+   "Grafita e diamante são feitos só de carbono. São alótropos. C e D, com “isótopos”, saem.",
+   "O que se conserva nas duas formas é o elemento carbono.",
+   "O calor serve para vencer a energia de ativação: soltar os átomos da grafita.",
+   "A junta tudo isso.",
+   "Alternativa A."
+  ],
+  "trap": "Marcar B. A banca separa os termos: “elemento” é o conjunto dos átomos com o mesmo número de prótons; “átomo” é um só.",
+  "retrieval": [
+   "Que outros alótropos do carbono existem?",
+   "Por que a grafita risca o papel e o diamante não?"
+  ],
+  "transfer": "Exercício autoral: O₂ e O₃ são isótopos ou alótropos?",
+  "criteria": [
+   "Alótropos.",
+   "Mesmo elemento, moléculas diferentes."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "Grafita e diamante são alótropos, sendo que a “personalidade” citada refere-se ao elemento carbono e o calor é para vencer a energia de ativação."
+   },
+   {
+    "id": "b",
+    "text": "Grafita e diamante são alótropos, sendo que a “personalidade” citada refere-se ao átomo de carbono e o calor é para vencer a energia de ativação."
+   },
+   {
+    "id": "c",
+    "text": "Grafita e diamante são isótopos, sendo que a “personalidade” citada refere-se ao átomo de carbono e o calor é responsável pela transformação ser endotérmica."
+   },
+   {
+    "id": "d",
+    "text": "Grafita e diamante são isótopos, sendo que a “personalidade” citada refere-se ao elemento carbono e o calor é responsável pela transformação ser endotérmica."
+   }
+  ],
+  "pages": [
+   17
+  ],
+  "statement": "Na novela “O Coyote no vale” de J. Mallorqui, o personagem arquimilionário Dom Eládio transformava grafita em diamante usando fornos que geravam calor de 15.000 °C, obtido através de descargas elétricas em cortinas de para-raios. Em um trecho lê-se: “colhi grafito puro, vulgar grafito, desse que serve para fazer lápis e em fornos o submeti a altas pressões e um calor terrível; O diamante não é mais do que carvão cristalizado; o carvão existe em diversas formas, mas conservando sempre a sua ... digamos ‘personalidade’”.\n\n(MALLORQUI, J. O Coyote no vale. Cedibra, p. 92 e seguintes.)\n\nAnalisando o texto é CORRETO afirmar que:",
+  "statementComplete": true
+ },
+ {
+  "number": 32,
+  "topicId": "qui_inorganica",
+  "subject": "Química",
+  "chapter": "Química Inorgânica",
+  "title": "A mistura do fogueteiro",
+  "concept": "Nome do sal: clorato é ClO₃⁻; nitrato é NO₃⁻.",
+  "steps": [
+   "Clorato de potássio: K⁺ e ClO₃⁻. Fórmula KClO₃.",
+   "Enxofre: S. Carvão: C.",
+   "Salitre é nitrato: o texto de A traz NaNO₃, o salitre do Chile.",
+   "B e C saíram iguais na prova: as duas trazem clorito (ClO₂⁻). D traz perclorato, SO₂ e nitrito.",
+   "Alternativa A."
+  ],
+  "trap": "Confundir os nomes: hipoclorito ClO⁻, clorito ClO₂⁻, clorato ClO₃⁻, perclorato ClO₄⁻.",
+  "retrieval": [
+   "Por que o clorato com enxofre explode?",
+   "Qual é o outro salitre, o da Índia?"
+  ],
+  "transfer": "Exercício autoral: qual é a fórmula do sulfato de sódio?",
+  "criteria": [
+   "Na₂SO₄.",
+   "O sulfato é SO₄²⁻."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "KClO₃(s) – S(s) – C(s) – NaNO₃(s)."
+   },
+   {
+    "id": "b",
+    "text": "KClO₂(s) – S(s) – C(s) – NaNO₃(s)."
+   },
+   {
+    "id": "c",
+    "text": "KClO₂(s) – S(s) – C(s) – NaNO₃(s)."
+   },
+   {
+    "id": "d",
+    "text": "KClO₄(s) – SO₂(s) – C(s) – NaNO₂(s)."
+   }
+  ],
+  "pages": [
+   17
+  ],
+  "statement": "Nas memórias de Padre Lage, ex-pároco da igreja Nossa Senhora das Dores, da Floresta, Belo Horizonte, ele narra que, quando menino, na fogueteria de seu irmão, “pôs-se a socar, num canudinho de bambu, uma mistura de CLORATO DE POTÁSSIO e ENXOFRE. Foi logo aquela explosão.”\n\n“Meu avô farmacêutico me curou as queimaduras e não ralhou comigo, simplesmente me recomendou que tivesse mais cuidado: CARVÃO e SALITRE você pode socar quanto quiser. Mas cuidado com essa outra mistura.”\n\n(Padre Lage. O padre do diabo. São Paulo: EMW Editores, 1988, p. 17.)\n\nBaseando-se no texto citado, é CORRETO afirmar que as espécies químicas destacadas (aqui, em maiúsculas) são, respectivamente:",
+  "statementComplete": true
+ },
+ {
+  "number": 33,
+  "topicId": "qui_oxirreducao",
+  "subject": "Química",
+  "chapter": "Processos de Oxirredução",
+  "title": "Da acetona ao iodofórmio",
+  "concept": "Leia a equação: dê nome a cada composto e veja quem muda de nox.",
+  "steps": [
+   "CH₃COCH₃ é a propanona. CH₃COONa é o etanoato de sódio. CHI₃ é o triiodometano. Os três são orgânicos. É A.",
+   "Na reação 2, o iodo do I₃⁻ vira I₂: perde elétrons. Quem tira é o H₂O₂, que é o agente oxidante. B sai.",
+   "D: o H₂O₂ não é oxidado; ele é reduzido a água.",
+   "C: na reação 1, o I₂ ganha elétrons e vira I⁻.",
+   "Alternativa A."
+  ],
+  "trap": "Achar que a água oxigenada é oxidada por causa do nome. Ela costuma oxidar os outros.",
+  "retrieval": [
+   "Qual é o nox do oxigênio no H₂O₂?",
+   "Por que o iodeto ajuda o iodo a se dissolver?"
+  ],
+  "transfer": "Exercício autoral: dê o nome oficial de CHCℓ₃.",
+  "criteria": [
+   "Triclorometano.",
+   "É o clorofórmio."
+  ],
+  "difficulty": "hard",
+  "options": [
+   {
+    "id": "a",
+    "text": "A REAÇÃO 1 apresenta os compostos orgânicos propanona, etanoato de sódio e triiodometano."
+   },
+   {
+    "id": "b",
+    "text": "Na REAÇÃO 2 o peróxido de hidrogênio é o agente redutor."
+   },
+   {
+    "id": "c",
+    "text": "O reagente iodo sofre oxidação no processo envolvido na REAÇÃO 1."
+   },
+   {
+    "id": "d",
+    "text": "A oxidação do peróxido de hidrogênio na REAÇÃO 2 promove a geração de iodo."
+   }
+  ],
+  "pages": [
+   18
+  ],
+  "statement": "A tintura de iodo é composta pela mistura de uma solução alcoólica de iodo e uma solução aquosa de iodeto de potássio, e a apresentação do iodo sob a forma de tintura se deve à duas razões básicas, primeiro devido à volatilidade do iodo sólido, e segundo a presença de íons iodeto auxilia a dissolução do iodo em água por meio da geração de íons tri-iodeto conforme esquema reacional representado abaixo. Na experimentação química, a tintura de iodo apresenta grande potencial reagente na área de ensino, podendo estar presente em várias atividades experimentais. Por exemplo podemos produzir o antisséptico iodofórmio por meio da reação entre o iodo presente na tintura e a acetona em meio alcalino, conforme a REAÇÃO 1. Outro exemplo experimental é a produção de iodo por meio da reação química entre os íons tri-iodeto presentes na tintura e a água oxigenada em meio ácido, conforme a REAÇÃO 2.\n\nGeração de íons tri-iodeto: I₂(s) + I⁻(aq) ⇌ I₃⁻(aq)\n\nREAÇÃO 1: CH₃COCH₃(l) + 3 I₂(aq) + 4 NaOH(aq) ⇌ CH₃COONa(aq) + CHI₃(aq) + 3 H₂O(l) + 3 NaI(aq)\n\nREAÇÃO 2: 2 I₃⁻(aq) + H₂O₂(l) + 2 H⁺(aq) ⇌ 3 I₂(s) + 2 H₂O(l)\n\n(Química Nova na Escola, v. 43, n. 4, 2021.)\n\nCom relação às reações descritas e identificadas como REAÇÃO 1 e REAÇÃO 2, é CORRETO afirmar que:",
+  "statementComplete": true
+ },
+ {
+  "number": 34,
+  "topicId": "qui_radioatividade",
+  "subject": "Química",
+  "chapter": "Radioatividade: o Estudo das Radiações",
+  "title": "O radônio de Minas",
+  "concept": "A partícula alfa leva 4 de massa. A cada meia-vida, a amostra cai à metade.",
+  "steps": [
+   "222 − 218 = 4: saiu uma partícula α.",
+   "60,88 mg de Po vieram de 60,88 · 222 ÷ 218 ≈ 62 mg de Rn.",
+   "Sobraram 64 − 62 = 2 mg. De 64 a 2: 64, 32, 16, 8, 4, 2. São 5 meias-vidas.",
+   "19 dias ÷ 5 = 3,8 dias.",
+   "Alternativa D."
+  ],
+  "trap": "Subtrair direto 64 − 60,88 = 3,12. Parte da massa saiu como partícula α.",
+  "retrieval": [
+   "Qual é o número atômico do Po, se o do Rn é 86?",
+   "Por que o radônio faz mal ao pulmão?"
+  ],
+  "transfer": "Exercício autoral: 80 mg de uma amostra viram 10 mg em 15 dias. Qual é a meia-vida?",
+  "criteria": [
+   "Três meias-vidas.",
+   "5 dias."
+  ],
+  "difficulty": "hard",
+  "options": [
+   {
+    "id": "a",
+    "text": "α e 7,6 dias."
+   },
+   {
+    "id": "b",
+    "text": "β e 3,8 dias."
+   },
+   {
+    "id": "c",
+    "text": "β e 7,6 dias."
+   },
+   {
+    "id": "d",
+    "text": "α e 3,8 dias."
+   }
+  ],
+  "pages": [
+   18
+  ],
+  "statement": "O átomo de Rn-222 sofre uma desintegração nuclear formando Po-218, sendo que a inalação do Rn-222 é considerada provável causa de câncer de pulmão. Considerando que 64 mg de Rn-222 forme 60,88 mg de Po-218 em 19 dias, é CORRETO afirmar que a partícula emitida e o período de ½ vida do Rn-222 são, respectivamente:",
+  "statementComplete": true
+ },
+ {
+  "number": 35,
+  "topicId": "qui_modelos_atomicos",
+  "subject": "Química",
+  "chapter": "Organização da Tabela Periódica dos Elementos",
+  "title": "O mapa do químico",
+  "concept": "A tabela segue o número atômico, e cada casa é um elemento.",
+  "steps": [
+   "A ordem é do número atômico, que é o número de prótons. A e B saem.",
+   "Em cada casa há um elemento, e não um átomo só.",
+   "Elementos, em períodos e grupos: D.",
+   "C erra por dizer “átomos”.",
+   "Alternativa D."
+  ],
+  "trap": "Pensar em massa atômica. Era a ordem de Mendeleev. Veja o Ar (40) antes do K (39).",
+  "retrieval": [
+   "Quem propôs a ordem por número atômico?",
+   "O que os elementos do mesmo grupo têm em comum?"
+  ],
+  "transfer": "Exercício autoral: qual vem antes na tabela: Te (massa 128) ou I (massa 127)?",
+  "criteria": [
+   "O Te.",
+   "Ele tem 52 prótons; o I tem 53."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "Massas atômicas; apresentando átomos em seus períodos e grupos."
+   },
+   {
+    "id": "b",
+    "text": "Massas atômicas; apresentando elementos em seus períodos e grupos."
+   },
+   {
+    "id": "c",
+    "text": "Números atômicos; apresentando átomos em seus respectivos períodos e grupos."
+   },
+   {
+    "id": "d",
+    "text": "Números atômicos; apresentando elementos em seus respectivos períodos e grupos."
+   }
+  ],
+  "pages": [
+   19
+  ],
+  "statement": "Importantes recursos que clara e objetivamente fornecem informações são os MAPAS. Um professor de Geografia, enriquecendo suas aulas, leva diversos tipos de MAPAS: políticos, físicos, econômicos, demográficos, históricos, topográficos, etc. Um Químico usa apenas um “MAPA” para informar propriedades, características, tendências, diferenças, etc. de elementos, átomos e substâncias químicas: A TABELA PERIÓDICA. Analisando a tabela periódica, como você dispõe nesta prova, é CORRETO afirmar que ela é ordenada na ordem crescente de:",
+  "statementComplete": true
+ },
+ {
+  "number": 37,
+  "topicId": "qui_polaridade_geometria",
+  "subject": "Química",
+  "chapter": "Interações Intermoleculares",
+  "title": "Da mais forte à mais fraca",
+  "concept": "Quanto maior a carga, mais forte a atração.",
+  "steps": [
+   "Íon tem carga inteira: íon–dipolo permanente é a mais forte.",
+   "Depois, dois dipolos permanentes.",
+   "Depois, um permanente e um induzido. Por último, dois induzidos.",
+   "Essa é a ordem de C.",
+   "Alternativa C."
+  ],
+  "trap": "Ler a ordem ao contrário. A questão pede decrescente: a mais forte primeiro. B traz quase o inverso.",
+  "retrieval": [
+   "Onde entra a ligação de hidrogênio?",
+   "Por que o sal se dissolve em água?"
+  ],
+  "transfer": "Exercício autoral: que interação há entre moléculas de I₂?",
+  "criteria": [
+   "Dipolo induzido – dipolo induzido.",
+   "São apolares."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "Íons – dipolo permanente > dipolo permanente – dipolo induzido > dipolo permanente – dipolo permanente > dipolo induzido – dipolo induzido."
+   },
+   {
+    "id": "b",
+    "text": "Dipolo induzido – dipolo induzido > dipolo permanente – dipolo induzido > dipolo permanente – dipolo permanente > íons – dipolo permanente."
+   },
+   {
+    "id": "c",
+    "text": "Íons – dipolo permanente > dipolo permanente – dipolo permanente > dipolo permanente – dipolo induzido > dipolo induzido – dipolo induzido."
+   },
+   {
+    "id": "d",
+    "text": "Dipolo induzido – dipolo induzido > dipolo permanente – dipolo induzido > íons – dipolo permanente > dipolo permanente – dipolo permanente."
+   }
+  ],
+  "pages": [
+   20
+  ],
+  "statement": "As substâncias químicas podem ser iônicas, metálicas, covalentes e moleculares, conforme suas ligações predominantes forem, respectivamente, iônicas, metálicas e covalentes. As moleculares, além das ligações covalentes entre seus átomos, apresentam interações entre as moléculas de diferentes tipos, dependendo das espécies químicas envolvidas. Em relação às interações entre espécies químicas, de dimensões semelhantes, a ordem decrescente das energias envolvidas em seus rompimentos está CORRETA na alternativa:",
+  "statementComplete": true
+ },
+ {
+  "number": 38,
+  "topicId": "qui_organica_fundamentos",
+  "subject": "Química",
+  "chapter": "Isomeria",
+  "title": "A luz vira a molécula",
+  "concept": "Trans: grupos grandes em lados opostos. Costuma ser a forma mais estável.",
+  "steps": [
+   "Os dois têm a mesma fórmula. Muda o lado dos grupos em volta da dupla: isômeros geométricos.",
+   "Em I, o anel e o CO₂H ficam em lados opostos: trans. Eles não se atrapalham. É a mais estável. C.",
+   "D troca os papéis: o cis é o menos estável.",
+   "A: são seis insaturações: três duplas e o ciclo do anel, a C=C e a C=O. B: não há carbono sp nem tetraédrico.",
+   "Alternativa C."
+  ],
+  "trap": "Esquecer de contar o ciclo e a carbonila nas insaturações e aceitar A.",
+  "retrieval": [
+   "Por que grupos do mesmo lado deixam a molécula menos estável?",
+   "Que função orgânica há no ácido cinâmico?"
+  ],
+  "transfer": "Exercício autoral: nas gorduras naturais, a dupla é quase sempre cis ou trans?",
+  "criteria": [
+   "Cis.",
+   "A trans vem da indústria."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "Ambos os isômeros apresentam cinco insaturações, fórmulas C₉H₈O₂ e átomos de carbono primário, secundário, terciário e quaternário."
+   },
+   {
+    "id": "b",
+    "text": "Ambos os isômeros apresentam átomos de carbono com hibridação sp e sp², bem como geometrias trigonais e tetraédricas."
+   },
+   {
+    "id": "c",
+    "text": "I e II são isômeros geométricos, sendo o isômero I – que é o trans – mais estável, com maior temperatura de ebulição."
+   },
+   {
+    "id": "d",
+    "text": "I e II são isômeros geométricos, sendo o isômero II – que é o cis – mais estável, com maior temperatura de fusão."
+   }
+  ],
+  "pages": [
+   20
+  ],
+  "statement": "A luz pode, muitas vezes, provocar alterações químicas nos fármacos, alterando muitas vezes suas propriedades farmacológicas. Assim, o ácido cinâmico (I), por ação da luz, pode ser transformado em um seu isômero (II), conforme é mostrado pela seguinte equação química. (Veja na figura as estruturas I e II.)\n\nAnalisando o sistema químico apresentado é CORRETO afirmar que:",
+  "statementComplete": true
+ },
+ {
+  "number": 39,
+  "topicId": "qui_eletroquimica",
+  "subject": "Química",
+  "chapter": "Eletroquímica de Processos não Espontâneos",
+  "title": "Banho de ouro",
+  "concept": "Na eletrólise, o ânodo é positivo e oxida. O cátodo é negativo e reduz.",
+  "steps": [
+   "O ouro está ligado ao polo positivo, o ânodo: Au → Au³⁺ + 3 e⁻. Ele se oxida e vai para a solução.",
+   "Na bijuteria, no polo negativo, o Au³⁺ ganha elétrons e vira metal. É B.",
+   "A: a deposição não é no polo positivo. D: o ouro em solução é cátion, e não ânion.",
+   "C: o desengraxante só limpa a peça.",
+   "Alternativa B."
+  ],
+  "trap": "Usar os sinais da pilha. Na pilha o ânodo é negativo; na eletrólise ele é positivo.",
+  "retrieval": [
+   "Por que a peça precisa estar limpa?",
+   "O que acontece com a massa do anel de ouro?"
+  ],
+  "transfer": "Exercício autoral: para pratear uma colher, em que polo ela fica?",
+  "criteria": [
+   "No negativo.",
+   "É o cátodo."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "A semi-equação de redução a partir do ouro gerando cátions ouro +1 promove eletrodeposição metálica no polo positivo da célula eletrolítica."
+   },
+   {
+    "id": "b",
+    "text": "A oxidação do ouro no anodo promove a eletrodeposição de cátions de ouro +3 sobre a bijuteria em contato com o catodo da célula eletrolítica."
+   },
+   {
+    "id": "c",
+    "text": "A função básica do desengraxante contido no recipiente 1 do esquema consiste em potencializar a eletrodeposição que ocorre no polo negativo da célula eletrolítica."
+   },
+   {
+    "id": "d",
+    "text": "O fluxo de elétrons no sentido do polo negativo para o polo positivo favorece a eletrodeposição de ânions de ouro sobre a bijuteria."
+   }
+  ],
+  "pages": [
+   21
+  ],
+  "statement": "A galvanoplastia é um ramo da ciência eletroquímica por meio da qual, utilizando a eletricidade para promover a ocorrência de reações química de oxirredução não espontâneas, pode-se depositar uma fina camada de um determinado metal sobre um objeto. Ou seja, eletrólise ou fenômeno eletrolítico, que ocorre em um sistema denominado célula eletrolítica, constituída por dois eletrodos, chamados anodo (potencial positivo) e catodo (potencial negativo), mergulhados em uma solução eletrolítica, além de uma fonte de tensão que fornecerá energia elétrica ao sistema. Considere uma galvanoplastia representadas pelo esquema abaixo, assim como célula eletrolítica da aplicação da mesma em uma bijuteria utilizando o ouro. (Veja na figura.)\n\n(Química Nova na Escola, v. 44, n. 1, 2022.)\n\nConsiderando os aspectos eletroquímicos abordados podemos afirmar que:",
+  "statementComplete": true
+ },
+ {
+  "number": 40,
+  "topicId": "qui_polaridade_geometria",
+  "subject": "Química",
+  "chapter": "Polaridade das Ligações e das Moléculas",
+  "title": "Onde ficam os dois cloros",
+  "concept": "Na bipirâmide trigonal há dois lugares axiais e três equatoriais.",
+  "steps": [
+   "Distribua os dois Cl nesses cinco lugares.",
+   "Os dois axiais: um puxa para cima e outro para baixo. Os efeitos se anulam: apolar.",
+   "Um axial e um equatorial: não se anulam. Polar.",
+   "Dois equatoriais (120°): não se anulam, e a soma é outra. Polar, com outro valor. Um apolar e dois polares: A.",
+   "Alternativa A."
+  ],
+  "trap": "Contar isômeros a mais. Girar a molécula não cria um isômero novo.",
+  "retrieval": [
+   "Quais são os ângulos na bipirâmide trigonal?",
+   "Por que o PCl₅ é apolar?"
+  ],
+  "transfer": "Exercício autoral: no octaedro, quantos isômeros tem MA₄B₂?",
+  "criteria": [
+   "Dois.",
+   "Cis e trans."
+  ],
+  "difficulty": "hard",
+  "options": [
+   {
+    "id": "a",
+    "text": "Um isômero apolar e dois isômeros polares de polaridades distintas."
+   },
+   {
+    "id": "b",
+    "text": "Dois isômeros polares de polaridades iguais e um isômero apolar."
+   },
+   {
+    "id": "c",
+    "text": "Três isômeros polares de polaridades distintas e um isômero apolar."
+   },
+   {
+    "id": "d",
+    "text": "Dois isômeros apolares e dois isômeros polares de polaridades distintas."
+   }
+  ],
+  "pages": [
+   22
+  ],
+  "statement": "No contexto específico de possibilidades de formação de ligações covalentes, a transição eletrônica configura uma propriedade que possibilita a hibridação, ou em última análise, a “fusão” de regiões orbitalares atômicas resultando na geração de orbitais moleculares. Os orbitais moleculares por sua vez, possibilitam que os elétrons ligantes em ligações covalentes ocupem uma região do espaço com menor repulsão eletrônica entre esses elétrons, o que proporciona uma maior estabilidade molecular. De um modo simplificado, se considerarmos um átomo central em uma determinada molécula, serão os elétrons ligantes desse átomo que irão gerar as possíveis ligações covalentes a serem formadas. Essas ligações poderão definir por meio do momento dipolar individual, a polaridade molecular como um todo. A molécula do pentacloreto de fósforo, ou PCl₅, configura um exemplo característico dessas propriedades. Sendo assim, considere como totalmente estável um derivado do PCl₅ de fórmula molecular (CH₃)₃PCl₂, ou seja, um derivado obtido pela substituição de três átomos de cloro do pentacloreto de fósforo por três grupamentos metila. Este derivado preserva em comum com o composto original, certas características como geometria molecular, hibridação do átomo central e ângulo de ligação. Analisando a polaridade dos isômeros do derivado (CH₃)₃PCl₂, podemos afirmar que existem:",
+  "statementComplete": true
+ },
+ {
+  "number": 41,
+  "topicId": "fis_ondas_fundamentos",
+  "subject": "Física",
+  "chapter": "Conceitos Básicos",
+  "title": "Ler o osciloscópio",
+  "concept": "Conte as divisões e multiplique pela escala.",
+  "steps": [
+   "Na horizontal, uma volta completa ocupa 4 divisões: T = 4 · 0,5 = 2,0 ms.",
+   "F = 1 ÷ T = 1 ÷ 0,002 = 500 Hz.",
+   "Só B traz T = 2,0 ms com F = 500 Hz.",
+   "Na figura, a onda vai do ponto mais baixo ao mais alto em 2 divisões: 2 · 200 mV = 0,4 V. A banca chamou essa distância total de amplitude.",
+   "Alternativa B."
+  ],
+  "trap": "Parar na amplitude. Do centro ao topo há 1 divisão, 0,2 V, e isso leva a D. Mas em D o F não combina com o T: 1 ÷ 0,002 não é 400.",
+  "retrieval": [
+   "O que é tensão de pico a pico?",
+   "Em A, o F combina com o T?"
+  ],
+  "transfer": "Exercício autoral: um sinal tem período de 5 ms. Qual é a frequência?",
+  "criteria": [
+   "1 ÷ 0,005.",
+   "200 Hz."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "A = 0,2 V; T = 4,0 ms; F = 250 Hz"
+   },
+   {
+    "id": "b",
+    "text": "A = 0,4 V; T = 2,0 ms; F = 500 Hz"
+   },
+   {
+    "id": "c",
+    "text": "A = 0,8 V; T = 4,0 ms; F = 500 Hz"
+   },
+   {
+    "id": "d",
+    "text": "A = 0,2 V; T = 2,0 ms; F = 400 Hz"
+   }
+  ],
+  "pages": [
+   23
+  ],
+  "statement": "A figura desta questão representa o padrão de forma de onda proveniente de um sinal eletrônico. (Na figura: cada divisão vertical vale 200 mV e cada divisão horizontal vale 0,5 ms.)\n\nConsiderando os valores para as divisões (quadrados) horizontal (0,5 ms) e vertical (200mV), é CORRETO afirmar quanto à amplitude A, ao período T e à frequência F da forma de onda que:",
+  "statementComplete": true
+ },
+ {
+  "number": 42,
+  "topicId": "fis_ondulatoria",
+  "subject": "Física",
+  "chapter": "Ondulatória: Som e suas Propriedades",
+  "title": "A fila fora do passo",
+  "concept": "O som demora a chegar ao fim da fila.",
+  "steps": [
+   "90 passos por minuto: um passo a cada 60 ÷ 90 = 0,667 s.",
+   "Quem está no fim dá o passo trocado: está um passo atrasado.",
+   "Nesse tempo o som andou toda a fila: 340 · 0,667.",
+   "Isso dá cerca de 227 m.",
+   "Alternativa D."
+  ],
+  "trap": "Usar o tempo de dois passos. Com dois passos de atraso, o pé seria o mesmo.",
+  "retrieval": [
+   "Que outro comprimento daria o pé trocado de novo?",
+   "Por que os da frente não têm atraso?"
+  ],
+  "transfer": "Exercício autoral: você vê o raio e ouve o trovão 3 s depois. A que distância ele caiu?",
+  "criteria": [
+   "340 · 3.",
+   "Cerca de 1 km."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "240 metros."
+   },
+   {
+    "id": "b",
+    "text": "285 metros."
+   },
+   {
+    "id": "c",
+    "text": "312 metros."
+   },
+   {
+    "id": "d",
+    "text": "227 metros."
+   }
+  ],
+  "pages": [
+   23
+  ],
+  "statement": "Em um treinamento militar, soldados foram organizados marchando em uma fila no ritmo de 90 passos por minuto, ritmo esse mantido ao som de uma banda de música situada logo à frente da fila. Observa-se que os homens marchando ao final da fila estão avançando o pé esquerdo enquanto os soldados da frente da fila o fazem com o pé direito. Considerando essas informações, assinale a alternativa que apresenta um valor aproximado factível do comprimento da fila dos soldados. Considere a velocidade do som igual a 340 m/s.",
+  "statementComplete": true
+ },
+ {
+  "number": 43,
+  "topicId": "fis_optica_instrumental",
+  "subject": "Física",
+  "chapter": "Óptica da Visão",
+  "title": "Os óculos de Guilherme",
+  "concept": "Depois dos 40 anos, o cristalino endurece: é a presbiopia.",
+  "steps": [
+   "Ele vê bem de longe, mas não lê de perto. A idade é avançada.",
+   "O texto diz que “o olho se endurecia”. É a presbiopia, a vista cansada.",
+   "Para perto, falta convergência. A lente certa é convergente, de borda fina. É C.",
+   "A: o míope vê mal de longe. B e D: lente cilíndrica é para astigmatismo, e catarata não se corrige com óculos.",
+   "Alternativa C."
+  ],
+  "trap": "Marcar B. A hipermetropia também atrapalha de perto, mas não vem da idade, e a lente de B está errada.",
+  "retrieval": [
+   "O que é acomodação visual?",
+   "Por que a pessoa com presbiopia afasta o livro?"
+  ],
+  "transfer": "Exercício autoral: que lente corrige a miopia?",
+  "criteria": [
+   "Divergente.",
+   "Borda grossa."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "Miopia – lente esférica de borda fina."
+   },
+   {
+    "id": "b",
+    "text": "Hipermetropia – lente cilíndrica de borda grossa."
+   },
+   {
+    "id": "c",
+    "text": "Presbiopia – lente esférica de borda fina."
+   },
+   {
+    "id": "d",
+    "text": "Catarata – lente cilíndrica de borda grossa."
+   }
+  ],
+  "pages": [
+   24
+  ],
+  "statement": "Leia o trecho do romance O nome da rosa, de Umberto Eco.\n\n“Guilherme enfiou as mãos no hábito, onde este se abria no peito formando uma espécie de sacola, e de lá tirou um objeto que já vira em suas mãos e no rosto, no curso da viagem. Era uma forquilha, construída de modo a poder ficar sobre o nariz de um homem (e melhor ainda, sobre o dele, tão proeminente e aquilino), como um cavaleiro na garupa de seu cavalo ou como um pássaro num tripé. E dos dois lados da forquilha, de modo a corresponder aos olhos, expandiam-se dois círculos ovais de metal, que encerravam duas amêndoas de vidro grossas como fundo de garrafa. Com aquilo nos olhos, Guilherme lia, de preferência, e dizia que enxergava melhor do que a natureza o havia dotado, [...] Nem lhe serviam para ver de longe, que para isso tinha os olhos penetrantes, mas para ver de perto. Com aquilo ele podia ler manuscritos inscritos em letras bem finas, que até eu custava a decifrar. Explicara-me que, passando o homem da metade de sua vida, mesmo que sua vista tivesse sido sempre ótima, o olho se endurecia e relutava em adaptar a pupila, de modo que muitos sábios estavam mortos para a leitura e a escritura depois dos cinquenta anos. [...]”\n\n(ECO, Umberto. O nome da rosa. Rio de Janeiro: Nova Fronteira, 1983, p. 94-95.)\n\nConsiderando as informações no texto desta questão, assinale a alternativa que apresenta o provável defeito de visão de Guilherme e o tipo de lente que o corrige:",
+  "statementComplete": true
+ },
+ {
+  "number": 44,
+  "topicId": "fis_calorimetria",
+  "subject": "Física",
+  "chapter": "Temperatura, Calor e seus Mecanismos de Transferência",
+  "title": "Papel molhado na lata",
+  "concept": "A água conduz calor muito melhor que o ar.",
+  "steps": [
+   "A lata esfria quando o calor sai dela para o ar do congelador.",
+   "O ar conduz mal. A água do papel encosta na lata e conduz melhor.",
+   "A troca de calor fica mais rápida. É C.",
+   "A: “potencial térmico” não existe. B: a água não perde calor para o papel. D: frio não se transfere; o que passa é calor.",
+   "Alternativa C."
+  ],
+  "trap": "Marcar D por causa de “alto calor específico”, que é verdade. Mas a frase fala em “transferir o frio”, e isso não existe.",
+  "retrieval": [
+   "Por que sentimos mais frio com a roupa molhada?",
+   "A evaporação da água também ajuda?"
+  ],
+  "transfer": "Exercício autoral: o que esfria mais rápido uma garrafa: ar a 0 °C ou água com gelo a 0 °C?",
+  "criteria": [
+   "Água com gelo.",
+   "Ela conduz melhor."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "A água utilizada no papel toalha possui baixo potencial térmico, gelando a latinha rapidamente por ser naturalmente fria."
+   },
+   {
+    "id": "b",
+    "text": "A água perde energia térmica ao entrar em contato com o papel toalha, reduzindo a sua temperatura de fusão."
+   },
+   {
+    "id": "c",
+    "text": "A água é um bom condutor térmico, favorecendo a troca de calor entre o ar do congelador e a latinha."
+   },
+   {
+    "id": "d",
+    "text": "A água possui um alto calor específico, contribuindo para transferir o frio para a lata de refrigerante."
+   }
+  ],
+  "pages": [
+   24
+  ],
+  "statement": "Navegando na internet, é possível encontrar várias técnicas que prometem reduzir o tempo de resfriar uma lata de refrigerante. Em uma página do portal Terra*, orienta-se revestir a latinha com papel toalha molhado antes de colocá-la no congelador, o que reduziria cerca de um terço do tempo normalmente aguardado para o resfriamento.\n\n(Portal Terra.)\n\nQual é a explicação física que justifica CORRETAMENTE essa redução no tempo de resfriamento?",
+  "statementComplete": true
+ },
+ {
+  "number": 45,
+  "topicId": "fis_circuitos",
+  "subject": "Física",
+  "chapter": "Potência Elétrica",
+  "title": "O chuveiro remendado",
+  "concept": "Com a mesma tensão, menos resistência dá mais potência: P = U² ÷ R.",
+  "steps": [
+   "Fio mais curto tem resistência menor: R depende do comprimento.",
+   "A tensão da tomada não muda.",
+   "P = U² ÷ R: R menor, P maior. A água esquenta mais.",
+   "Maior – menor: A.",
+   "Alternativa A."
+  ],
+  "trap": "Usar P = R · i² e achar que a potência cai. A corrente muda junto; o que fica igual é a tensão.",
+  "retrieval": [
+   "Por que esse conserto é perigoso?",
+   "O que a chave verão/inverno muda?"
+  ],
+  "transfer": "Exercício autoral: em 220 V, R cai de 20 Ω para 10 Ω. O que acontece com a potência?",
+  "criteria": [
+   "Dobra.",
+   "De 2.420 W para 4.840 W."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "maior - menor."
+   },
+   {
+    "id": "b",
+    "text": "maior - maior."
+   },
+   {
+    "id": "c",
+    "text": "menor - maior."
+   },
+   {
+    "id": "d",
+    "text": "menor - menor."
+   }
+  ],
+  "pages": [
+   25
+  ],
+  "statement": "“O chuveiro é um dispositivo que transfere o calor gerado por uma resistência elétrica (resistor) para a água do encanamento, antes de ela cair quentinha na sua cabeça. Primeiro, aplica-se uma corrente elétrica no resistor, que normalmente tem formato espiral para ampliar a área de contato com a água e agilizar o aumento da temperatura do líquido. A corrente elétrica gera calor, que pode variar em função da tensão aplicada. A água, em contato com a resistência, aquece -- o líquido funciona como um dissipador desse calor. Um chuveiro elétrico não fica ligado o tempo inteiro, então \"descobre\" que você quer utilizá-lo por meio de um diafragma de borracha. Quando você abre o registro de água, ele recebe a pressão do líquido e conecta os terminais da resistência à rede elétrica. É isso que faz o chuveiro ligar.”\n\n(UOL Tilt, 2019. Adaptado.)\n\nUm dos defeitos mais comuns nos chuveiros elétricos é o rompimento físico da resistência. Na ausência de uma nova resistência para ser instalada, algumas pessoas contornam esse problema unindo as pontas arrebentadas da resistência com o auxílio de um alicate, o que resulta na redução de seu comprimento total.\n\nEmbora o chuveiro volte a funcionar, o aquecimento da água não ocorre da mesma forma que uma resistência nova o faria: o aquecimento da água será ________, pois o valor de sua resistência ôhmica ficará ________.\n\nAssinale a alternativa que preenche CORRETAMENTE os espaços no texto:",
+  "statementComplete": true
+ },
+ {
+  "number": 46,
+  "topicId": "mat_aritmetica_proporcionalidade",
+  "subject": "Matemática",
+  "chapter": "Razão e Proporção",
+  "title": "Do livro para o osso",
+  "concept": "Escala 1:3,5: cada 1 cm do papel vale 3,5 cm de verdade.",
+  "steps": [
+   "Comprimento real: 12 · 3,5 = 42 cm.",
+   "A espessura é um oitavo: 42 ÷ 8.",
+   "42 ÷ 8 = 5,25 cm.",
+   "A conta 12 ÷ 8 · 3,5 dá o mesmo.",
+   "Alternativa A."
+  ],
+  "trap": "Parar em 12 ÷ 8 = 1,5 cm, que é a espessura na figura.",
+  "retrieval": [
+   "E se a escala fosse 1:2?",
+   "Que escala mostra algo maior que o real?"
+  ],
+  "transfer": "Exercício autoral: em um mapa 1:50.000, 4 cm são quantos km?",
+  "criteria": [
+   "200.000 cm.",
+   "2 km."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "5,25 cm."
+   },
+   {
+    "id": "b",
+    "text": "5,50 cm."
+   },
+   {
+    "id": "c",
+    "text": "5,75 cm."
+   },
+   {
+    "id": "d",
+    "text": "6,00 cm."
+   }
+  ],
+  "pages": [
+   26
+  ],
+  "statement": "Uma estudante de Medicina está estudando uma fotografia de um osso humano em um tratado de Anatomia. A legenda da figura informa que a escala utilizada na fotografia é 1:3,5. O livro também informa que a espessura da parte central desse osso corresponde a um oitavo de seu comprimento. Se na figura o referido osso é ilustrado tendo um comprimento de 12 cm, então a espessura real de sua parte central é de:",
+  "statementComplete": true
+ },
+ {
+  "number": 47,
+  "topicId": "mat_equacoes",
+  "subject": "Matemática",
+  "chapter": "Desigualdades",
+  "title": "O limite do quadril",
+  "concept": "Ponha o valor máximo na fórmula e isole C.",
+  "steps": [
+   "Para mulheres, “normal” vai de 21 a 32. O máximo é 32.",
+   "√1,69 = 1,3. Então A√A = 1,69 · 1,3 = 2,197.",
+   "C ÷ 2,197 − 18 = 32. Logo C = 50 · 2,197.",
+   "C ≈ 109,85 cm: perto de 110.",
+   "Alternativa D."
+  ],
+  "trap": "Usar a linha dos homens: (20 + 18) · 2,197 ≈ 83, perto de 80 cm.",
+  "retrieval": [
+   "Qual é a menor circunferência dessa faixa?",
+   "O que é √1,69?"
+  ],
+  "transfer": "Exercício autoral: com A = 1,44 m e C = 86,4 cm, qual é o IAC?",
+  "criteria": [
+   "86,4 ÷ (1,44 · 1,2) − 18.",
+   "50 − 18 = 32."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "80 cm."
+   },
+   {
+    "id": "b",
+    "text": "90 cm."
+   },
+   {
+    "id": "c",
+    "text": "100 cm."
+   },
+   {
+    "id": "d",
+    "text": "110 cm."
+   }
+  ],
+  "pages": [
+   26
+  ],
+  "statement": "O índice de massa corporal (IMC) é uma medida internacional usada para calcular se uma pessoa está no peso ideal, desenvolvida no fim do século XIX. Mais recentemente, alguns índices supostamente mais precisos têm sido propostos. Um destes novos índices é o índice de adiposidade corporal (IAC), calculado através da seguinte expressão:\n\nIAC = C ÷ (A · √A) − 18\n\nNa expressão anterior, C denota a circunferência do quadril (em centímetro) e A denota a altura da pessoa (em metro). O resultado é comumente arredondado para o número inteiro mais próximo. A tabela a seguir apresenta as interpretações do resultado:\n• Homens: adiposidade normal, 8 a 20; sobrepeso, 21 a 25; obesidade, acima de 25\n• Mulheres: adiposidade normal, 21 a 32; sobrepeso, 33 a 38; obesidade, acima de 38\n\nImagine-se uma pessoa do sexo feminino com altura de 1,69 metro. Para que tal pessoa possua como resultado do cálculo do IAC a classificação “Adiposidade Normal”, é necessário que sua circunferência do quadril seja, no máximo, um valor mais próximo de:",
+  "statementComplete": true
+ },
+ {
+  "number": 48,
+  "topicId": "mat_trigonometria",
+  "subject": "Matemática",
+  "chapter": "Relações Trigonométricas em Polígonos",
+  "title": "A mão artificial",
+  "concept": "Lei dos cossenos: a² = b² + c² − 2 · b · c · cos α.",
+  "steps": [
+   "b = c = 6: b² + c² = 36 + 36 = 72.",
+   "2 · 6 · 6 · 0,31 = 22,32.",
+   "a² = 72 − 22,32 = 49,68.",
+   "a ≈ 7,05: perto de 7 cm.",
+   "Alternativa B."
+  ],
+  "trap": "Usar Pitágoras: √72 ≈ 8,5. Ele só vale com ângulo de 90°.",
+  "retrieval": [
+   "O que acontece com a se o ângulo for 60°?",
+   "Quando a lei dos cossenos vira Pitágoras?"
+  ],
+  "transfer": "Exercício autoral: b = 3, c = 5 e α = 60°. Qual é o valor de a²?",
+  "criteria": [
+   "9 + 25 − 15.",
+   "19."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "6 cm."
+   },
+   {
+    "id": "b",
+    "text": "7 cm."
+   },
+   {
+    "id": "c",
+    "text": "8 cm."
+   },
+   {
+    "id": "d",
+    "text": "9 cm."
+   }
+  ],
+  "pages": [
+   27
+  ],
+  "statement": "Diversas próteses cada vez mais sofisticadas tecnologicamente têm sido testadas, como por exemplo mãos artificiais, como a ilustrada na figura:\n\nUm cientista, conhecendo as distâncias b = c = 6 cm e o ângulo α = 72°, deseja determinar a medida (a), em centímetros. Para isso, pode-se utilizar a lei dos cossenos:\n\na² = b² + c² − 2 · b · c · cos(α)\n\nUtilizando-se a aproximação cos 72° ≈ 0,31, pode-se afirmar que a medida (a) é um valor mais próximo de:",
+  "statementComplete": true
+ },
+ {
+  "number": 49,
+  "topicId": "mat_aritmetica_proporcionalidade",
+  "subject": "Matemática",
+  "chapter": "Razão e Proporção",
+  "title": "O produto que não muda",
+  "concept": "Inversamente proporcionais: o produto é sempre igual.",
+  "steps": [
+   "Então C₁ · t₁ = C₂ · t₂.",
+   "t₂ é a média: (t₁ + t₃) ÷ 2.",
+   "C₂ = C₁ · t₁ ÷ t₂ = C₁ · t₁ · 2 ÷ (t₁ + t₃).",
+   "C₂ = 2t₁C₁ ÷ (t₁ + t₃).",
+   "Alternativa B."
+  ],
+  "trap": "Marcar A. O tempo é a média, mas a concentração não é: a curva não é uma reta.",
+  "retrieval": [
+   "Por que também vale C₂ = 2t₃C₃ ÷ (t₁ + t₃)?",
+   "C₂ fica acima ou abaixo da média de C₁ e C₃?"
+  ],
+  "transfer": "Exercício autoral: com t₁ = 2 h, t₃ = 6 h e C₁ = 12 mg/L, qual é C₂?",
+  "criteria": [
+   "2 · 2 · 12 ÷ 8.",
+   "6 mg/L."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "C₂ = (C₁ + C₃) ÷ 2"
+   },
+   {
+    "id": "b",
+    "text": "C₂ = 2t₁C₁ ÷ (t₁ + t₃)"
+   },
+   {
+    "id": "c",
+    "text": "C₂ = C₁C₃ ÷ (t₁ + t₃)"
+   },
+   {
+    "id": "d",
+    "text": "C₂ = (C₁ + 2C₃) ÷ (t₁ + t₃)"
+   }
+  ],
+  "pages": [
+   27,
+   28
+  ],
+  "statement": "O gráfico a seguir ilustra a relação entre concentração plasmática (C) e tempo (t). Uma de suas utilidades é representar a concentração após uma dose oral única de um medicamento hipotético. (Veja na figura.)\n\nConsidere-se que no trecho sombreado – isto é, para t₁ ≤ t ≤ t₃ – a concentração e o tempo sejam grandezas inversamente proporcionais entre si. Conhecidos os pares de valores (t₁, C₁) e (t₃, C₃), deseja-se obter o par (t₂, C₂), sendo o instante t₂ a média aritmética simples dos instantes t₁ e t₃, ou seja: t₂ = (t₁ + t₃) ÷ 2.\n\nAssinale a alternativa que melhor representa a expressão correspondente à concentração desejada:",
+  "statementComplete": true
+ },
+ {
+  "number": 51,
+  "topicId": "ing_01",
+  "subject": "Inglês",
+  "chapter": "Text Comprehension: Taxonomy and Terminology",
+  "title": "The easiest exam",
+  "concept": "Identical = exactly the same.",
+  "steps": [
+   "In panel 2 she says that the problems are the same as in earlier tests.",
+   "“The same” = “identical”. É A.",
+   "B diz “superficially”, e ela diz “in depth”, a fundo.",
+   "C diz “novel”, que é novo. D diz “once”, e ela diz “repeatedly”.",
+   "Alternativa A."
+  ],
+  "trap": "Confundir “novel” com novela. Como adjetivo, “novel” é novo, inédito.",
+  "retrieval": [
+   "What does “in depth” mean?",
+   "What is the opposite of “once”?"
+  ],
+  "transfer": "Exercício autoral: “a novel idea” é uma ideia antiga ou nova?",
+  "criteria": [
+   "Nova.",
+   "Novel = new."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "The exam consisted of problems identical to problems found in previous tests."
+   },
+   {
+    "id": "b",
+    "text": "The content of the exam had been covered superficially in class."
+   },
+   {
+    "id": "c",
+    "text": "The exam consisted of problems that were novel to the students."
+   },
+   {
+    "id": "d",
+    "text": "The content of the exam had been covered once in class."
+   }
+  ],
+  "pages": [
+   29
+  ],
+  "statement": "Read the description of a comic strip by Jorge Cham (PHD Comics, 2010). The drawing is protected by copyright, so it is not shown here.\n\nPanel 1: a professor hands out the final exam. Panel 2: she says that every problem is exactly the same as in earlier tests, and that everything was covered in class “repeatedly and in depth”. Panel 3: she smiles and says that they are all going to get a perfect score. “Right?” Panel 4: she is surrounded by piles of paper, with a tired face, writing “wrong” on the exams again and again.\n\nRegarding the comic above, how was the final exam prepared by the professor?",
+  "statementComplete": true
+ },
+ {
+  "number": 52,
+  "topicId": "ing_01",
+  "subject": "Inglês",
+  "chapter": "Text Comprehension: Taxonomy and Terminology",
+  "title": "Wrong, wrong, wrong",
+  "concept": "O último quadro mostra o contrário do que ela esperava.",
+  "steps": [
+   "She expected a perfect score.",
+   "No último quadro ela só escreve “wrong”. Os alunos foram mal.",
+   "O rosto cansado mostra desânimo: “discouraged”. É B.",
+   "A, C e D falam de satisfação: “met”, “delighted”, “pleased”.",
+   "Alternativa B."
+  ],
+  "trap": "Marcar A por causa do sorriso no quadro 3. A pergunta é sobre depois de corrigir.",
+  "retrieval": [
+   "Why is the last panel funny?",
+   "What does “to meet expectations” mean?"
+  ],
+  "transfer": "Exercício autoral: “She was delighted.” Ela estava feliz ou triste?",
+  "criteria": [
+   "Feliz.",
+   "Delighted = very pleased."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "Her expectations were fully met."
+   },
+   {
+    "id": "b",
+    "text": "She felt discouraged with the poor performance of her students in the final exam."
+   },
+   {
+    "id": "c",
+    "text": "Delighted that her students were able to correctly answer the problems found in the exam."
+   },
+   {
+    "id": "d",
+    "text": "She found herself pleased with what her students learned in class."
+   }
+  ],
+  "pages": [
+   29
+  ],
+  "statement": "Read the description of a comic strip by Jorge Cham (PHD Comics, 2010). The drawing is protected by copyright, so it is not shown here.\n\nPanel 1: a professor hands out the final exam. Panel 2: she says that every problem is exactly the same as in earlier tests, and that everything was covered in class “repeatedly and in depth”. Panel 3: she smiles and says that they are all going to get a perfect score. “Right?” Panel 4: she is surrounded by piles of paper, with a tired face, writing “wrong” on the exams again and again.\n\nRegarding the comic above, select the alternative that describes how the professor felt after correcting the final exam:",
+  "statementComplete": true
+ },
+ {
+  "number": 53,
+  "topicId": "ing_01",
+  "subject": "Inglês",
+  "chapter": "Text Comprehension: The Human Brain",
+  "title": "Happy tears",
+  "concept": "By mostra quem faz a ação.",
+  "steps": [
+   "O texto diz: “this is the first study documenting happy tears in a non-human animal”.",
+   "C diz isso: lágrimas produzidas “by a non-human animal”, pela primeira vez.",
+   "A diz que só humanos choram, e B diz que já havia estudo.",
+   "D troca “by” por “for”: lágrimas para um animal. Muda o sentido.",
+   "Alternativa C."
+  ],
+  "trap": "Não ver a diferença entre C e D. Só a preposição muda.",
+  "retrieval": [
+   "How many dogs were in the study?",
+   "What is oxytocin called in the text?"
+  ],
+  "transfer": "Exercício autoral: “a song written by her” e “a song written for her”. Em qual ela escreveu?",
+  "criteria": [
+   "By her.",
+   "For her = para ela."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "The researchers affirm that humans are the only species able to become teary-eyed."
+   },
+   {
+    "id": "b",
+    "text": "The study confirmed previous studies identifying happy tears in a non-human animal."
+   },
+   {
+    "id": "c",
+    "text": "The researchers were able to document the capacity to produce happy tears by a non-human animal for the first time."
+   },
+   {
+    "id": "d",
+    "text": "The researchers were able to document the capacity to produce happy tears for a non-human animal for the first time."
+   }
+  ],
+  "pages": [
+   30,
+   31
+  ],
+  "statement": "The hormone oxytocin is probably responsible for the surge of tears to a happy dog’s eyes.\n\nPeople often cry tears of joy in the throes of emotion. A new study shows that dogs do, too: they become teary-eyed when they are reunited with their owners.\n\nWhen a dog and its owner lock eyes, both produce oxytocin, the ‘love hormone’ associated with emotional bonding, according to previous observations. Scientists have speculated that a pup’s tearful eyes might make humans want to care for the creature.\n\nTo examine this, Kaori Murata at Azabu University in Kanagawa, Japan, and her colleagues separated 18 dogs from their owners and, on reuniting the pairs several hours later, measured the volume of the animals’ tears. They also applied oxytocin to the dogs’ eyes to see if the chemical induces waterworks, and asked people how they felt while looking at photographs of wet-eyed dogs.\n\nThe dogs’ eyes moistened when the animals greeted their owners. Adding oxytocin also resulted in tear production, leading the researchers to suggest that this hormone mediates the emotional response. Moreover, people associated more-positive emotions with tearful dogs than with those with dry eyes. The authors say that this is the first study documenting happy tears in a non-human animal.\n\n(Nature, n. 609, 2022.)\n\nRegarding the article above, select the alternative that CORRECTLY summarizes the study performed by Kaori Murata at Azabu and colleagues:",
+  "statementComplete": true
+ },
+ {
+  "number": 54,
+  "topicId": "ing_01",
+  "subject": "Inglês",
+  "chapter": "Text Comprehension: The Human Brain",
+  "title": "When were the tears measured?",
+  "concept": "Procure no texto a ordem dos passos.",
+  "steps": [
+   "“Separated 18 dogs from their owners and, on reuniting the pairs several hours later, measured the volume of the animals’ tears.”",
+   "Primeiro separaram; horas depois juntaram; então mediram. É D.",
+   "B diz que mediram durante a separação.",
+   "A e C põem a oxitocina na hora errada: ela foi outro teste.",
+   "Alternativa D."
+  ],
+  "trap": "Ler “on reuniting” como “antes de juntar”. “On” + -ing é “ao”, “assim que”.",
+  "retrieval": [
+   "Why did they apply oxytocin?",
+   "What did people look at in the last test?"
+  ],
+  "transfer": "Exercício autoral: traduza “On arriving home, he called me.”",
+  "criteria": [
+   "Ao chegar em casa, ele me ligou.",
+   "On + -ing = ao."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "The authors evaluated the volume of the animal’s tears before applying oxytocin."
+   },
+   {
+    "id": "b",
+    "text": "The authors evaluated the volume of the animal’s tears while the dogs were separated from their owners."
+   },
+   {
+    "id": "c",
+    "text": "The authors evaluated the volume of the animal’s tears after applying oxytocin before reuniting the dogs with their owners."
+   },
+   {
+    "id": "d",
+    "text": "The authors evaluated the volume of the animal’s tears after reuniting the dogs with their owners following hours of separation."
+   }
+  ],
+  "pages": [
+   30,
+   31
+  ],
+  "statement": "The hormone oxytocin is probably responsible for the surge of tears to a happy dog’s eyes.\n\nPeople often cry tears of joy in the throes of emotion. A new study shows that dogs do, too: they become teary-eyed when they are reunited with their owners.\n\nWhen a dog and its owner lock eyes, both produce oxytocin, the ‘love hormone’ associated with emotional bonding, according to previous observations. Scientists have speculated that a pup’s tearful eyes might make humans want to care for the creature.\n\nTo examine this, Kaori Murata at Azabu University in Kanagawa, Japan, and her colleagues separated 18 dogs from their owners and, on reuniting the pairs several hours later, measured the volume of the animals’ tears. They also applied oxytocin to the dogs’ eyes to see if the chemical induces waterworks, and asked people how they felt while looking at photographs of wet-eyed dogs.\n\nThe dogs’ eyes moistened when the animals greeted their owners. Adding oxytocin also resulted in tear production, leading the researchers to suggest that this hormone mediates the emotional response. Moreover, people associated more-positive emotions with tearful dogs than with those with dry eyes. The authors say that this is the first study documenting happy tears in a non-human animal.\n\n(Nature, n. 609, 2022.)\n\nRegarding the article above, select the alternative that CORRECTLY explains the methods used to document happy tears in dogs:",
+  "statementComplete": true
+ },
+ {
+  "number": 55,
+  "topicId": "ing_01",
+  "subject": "Inglês",
+  "chapter": "Text Comprehension: The Human Brain",
+  "title": "Wet eyes, warm hearts",
+  "concept": "O benefício é o que o cão ganha com isso.",
+  "steps": [
+   "“People associated more-positive emotions with tearful dogs than with those with dry eyes.”",
+   "Cães com olhos molhados despertam emoções melhores nas pessoas. É A.",
+   "B: a emoção é alegria, e não sofrimento.",
+   "C inverte: é a oxitocina que traz a lágrima. D nega o laço entre o cão e o dono.",
+   "Alternativa A."
+  ],
+  "trap": "Marcar C por ver oxitocina. Repare na ordem de causa e efeito.",
+  "retrieval": [
+   "What might tears make humans want to do?",
+   "What does “dry” mean?"
+  ],
+  "transfer": "Exercício autoral: “Rain causes floods.” O que é a causa?",
+  "criteria": [
+   "A chuva.",
+   "Vem antes de “causes”."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "Teary-eyed dogs are able to promote more-positive emotions in people."
+   },
+   {
+    "id": "b",
+    "text": "The dogs’ eyes moistened due to emotional distress."
+   },
+   {
+    "id": "c",
+    "text": "Dogs become teary-eyed in order to release oxytocin."
+   },
+   {
+    "id": "d",
+    "text": "Dogs become teary-eyed unrelated to the sentimental bond between them and their owners."
+   }
+  ],
+  "pages": [
+   30,
+   31
+  ],
+  "statement": "The hormone oxytocin is probably responsible for the surge of tears to a happy dog’s eyes.\n\nPeople often cry tears of joy in the throes of emotion. A new study shows that dogs do, too: they become teary-eyed when they are reunited with their owners.\n\nWhen a dog and its owner lock eyes, both produce oxytocin, the ‘love hormone’ associated with emotional bonding, according to previous observations. Scientists have speculated that a pup’s tearful eyes might make humans want to care for the creature.\n\nTo examine this, Kaori Murata at Azabu University in Kanagawa, Japan, and her colleagues separated 18 dogs from their owners and, on reuniting the pairs several hours later, measured the volume of the animals’ tears. They also applied oxytocin to the dogs’ eyes to see if the chemical induces waterworks, and asked people how they felt while looking at photographs of wet-eyed dogs.\n\nThe dogs’ eyes moistened when the animals greeted their owners. Adding oxytocin also resulted in tear production, leading the researchers to suggest that this hormone mediates the emotional response. Moreover, people associated more-positive emotions with tearful dogs than with those with dry eyes. The authors say that this is the first study documenting happy tears in a non-human animal.\n\n(Nature, n. 609, 2022.)\n\nRegarding the article above, select the alternative that CORRECTLY explains the benefits related to happy tears in dogs:",
+  "statementComplete": true
+ }
+]

@@ -113,8 +113,10 @@ export function readOfficialAnswerKey(text: string, source: OfficialBatchSource)
       // porque a guarda de duplicadas compara ano, etapa e número. As colunas mudam
       // de ordem entre as edições, mas cada letra traz o número da questão ao
       // lado, então a leitura é por par e não por coluna.
+      // Até o 1º semestre de 2023 a prova tinha 55 questões; depois, 60.
       const term = source.phase.match(/· ([12])º semestre$/)?.[1];
-      if (source.board !== 'FCM-MG' || !term || source.version !== 'Prova objetiva' || source.firstNumber !== 1 || source.totalQuestions !== 60 ||
+      if (source.board !== 'FCM-MG' || !term || source.version !== 'Prova objetiva' || source.firstNumber !== 1 ||
+          source.totalQuestions !== (source.year < 2023 || (source.year === 2023 && term === '1') ? 55 : 60) ||
           !text.startsWith(`FCM-MG ${source.year} / ${term}º SEMESTRE`)) throw new Error('Semestre da FCM-MG incompatível.');
       for (const pair of text.matchAll(/(?:^|\s)(\d{1,2})\.\s+(ANULADA|[A-D])(?=\s|$)/gim)) add(pair[1], pair[2]);
       break;
