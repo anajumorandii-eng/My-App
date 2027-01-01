@@ -19,7 +19,7 @@ const material = duas({ X: 4.9, f: [2.55, 1.72], e: [.15, .15], cores: ['#a8dcff
 /** A água sobe, e o foco foge para quatro vezes mais longe. */
 const agua: Lugar = v => {
   chao(v, -3.0, '#2a4a5a', '#142430'); const po = poeira(v, 110, '#d8f0ff', .018), X = 4.65, y = -1.25, A = tanque(v, 4.6, 2.2, 1.7, [5.95, -2.75, 0], .9, '#4aa0d8'); vidro(v, .2, .025, .72, { em: [X, y, 0] }); const R = raios(v, LUZ_A, 14, .016), F = foco(v, X, y, LUZ_A), T = placar(v, ['no ar: 10 cm', 'na água: 40 cm'], .28, '#ffffff', 9), H = 2.2 * .9, c = cota(v, [''], LUZ_A); let f = .85; v.ponto('l', () => v3(X, y + .72, 0)); v.ponto('f', () => v3(X + f, y, 0)); v.ponto('t', () => v3(7.7, -2.75 + max(.1, A.scale.y), 0)); 
-  return t => { po(t); const u = fase(t, 11, .62), k = trecho(u, .3, .5) - trecho(u, .88, 1); A.scale.y = .02 + H * k; f = .85 / (1 - .75 * k); F.position.x = X + f; R(paralelos(X, y, f, 6, .55, 3.72, min(f * 1.3, 8.2 - X))); c(X, X + f, y - .85); T(k > .5 ? 1 : 0, v3(5.9, -2.95, .95)); };
+  return t => { po(t); const u = fase(t, 11, .62), k = trecho(u, .3, .5) - trecho(u, .88, 1); A.scale.y = .02 + H * k; f = .85 / (1 - .75 * k); F.position.x = X + f; R(paralelos(X, y, f, 6, .55, 3.72, min(f * 1.3, 8.2 - X))); c(X, X + f, y - .85); T(k > .5 ? 1 : 0, v3(5.9, -2.7, 1.25)); };
 };
 /** No óleo de mesmo índice, a lente some e a luz passa reto. */
 const some: Lugar = v => {

@@ -33,7 +33,7 @@ const eclipse: Lugar = v => {
 const cores: Lugar = v => {
   chao(v, Y - .1, '#3a3a40', '#222228'); const po = poeira(v, 90, '#ffffff', .016), filtro = { value: new THREE.Color('#ffffff') }, C = ['#ffffff', '#ff1c10', '#10ff28'].map(c => new THREE.Color(c)), o = { uniforms: { filtro }, cabeca: 'uniform vec3 filtro;', pinta: 'cor *= filtro;', contorno: 0, lustro: 0, luz: .28, relevo: 0 } as const; v.malha(new THREE.CylinderGeometry(2.0, 2.0, .1, 90), { ...o, cor: '#f4f0ea', luz: .12 }, { em: [5.8, Y + .05, 0] }); (['maca', 'banana', 'limao'] as const).forEach((n, i) => { const g = v.grupoVazio({ em: [4.75 + i * 1.08, 0, i === 1 ? .15 : .3], gira: [0, i === 1 ? .5 : .3, 0] }); encosta(criatura(v, n, [1.35, 1.75, 1.05][i], { pai: g }, o), Y + .1); });
   const cone = ['#ffffff', '#ff5a4a', '#4aff5a'].map(c => v.malha(new THREE.ConeGeometry(1.75, 2.75, 70, 1, true), { cor: c, luz: .7, opaco: .1, contorno: 0, relevo: 0, soma: true, lado: THREE.DoubleSide }, { em: [5.8, Y + 1.5, 0], ordem: 8 })), T = placar(v, ['luz branca', 'luz vermelha', 'luz verde'], .28, '#ffffff', 7); v.ponto('m', () => v3(4.75, Y + .82, .35)); v.ponto('b', () => v3(5.8, Y + .62, .3)); v.ponto('l', () => v3(6.95, Y + .72, .35));
-  return t => { po(t); const u = fase(t, 12, .55), k = u < .36 ? 0 : u < .66 ? 2 : 1; filtro.value.lerp(C[k], .12); if (Math.abs(t - 21) < .001) filtro.value.copy(C[k]); cone.forEach((c, i) => { c.visible = i === k; }); T(k, v3(5.8, Y - .05, 1.95)); };
+  return t => { po(t); const u = fase(t, 12, .55), k = u < .36 ? 0 : u < .66 ? 2 : 1; filtro.value.lerp(C[k], .12); if (Math.abs(t - 21) < .001) filtro.value.copy(C[k]); cone.forEach((c, i) => { c.visible = i === k; }); T(k, v3(7.55, Y + 1.75, 0)); };
 };
 
 const plano = vista(15, 12, 10.2, [5.5, -1.1, 0]);
