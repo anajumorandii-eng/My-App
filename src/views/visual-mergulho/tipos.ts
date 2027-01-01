@@ -39,7 +39,7 @@ export interface AtoVivo {
 
 export interface Mergulho {
   id: string;
-  materia: 'biologia' | 'quimica' | 'fisica' | 'matematica';
+  materia: 'biologia' | 'quimica' | 'fisica' | 'matematica' | 'atualidades';
   nome: string;
   /** Malhas de `public/visual/orgaos` que os lugares usam. */
   orgaos?: readonly NomeDoOrgao[];

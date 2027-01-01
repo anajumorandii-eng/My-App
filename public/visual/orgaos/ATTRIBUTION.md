@@ -633,3 +633,13 @@ reduzidas (`scripts/reduzir-malha-visual.mjs`).
   (https://sketchfab.com/3d-models/dices-ac93361d354144fcbc9ea13c6bf9e11b).
 - `moeda.glb`: "CC0 - Gold Coin Blank", de plaggy
   (https://sketchfab.com/3d-models/cc0-gold-coin-blank-79453f714c0e46ce98fdb4f145e06462).
+- `bomba-petroleo.glb`: "Oil Pump Jack", de Machine Meza
+  (https://sketchfab.com/3d-models/oil-pump-jack-73e9e419df5748ceb1bbbd333c5ce8d1).
+- `petroleiro.glb`: "Tanker Ship", de KoreanNavy
+  (https://sketchfab.com/3d-models/tanker-ship-96ebf61af42b4062ae98a6ad848e1a25).
+- `plataforma-petroleo.glb`: "Oil Rig - Low Poly", de Benkos
+  (https://sketchfab.com/3d-models/oil-rig-low-poly-9bbb61d0e1434d9f8dba7a0ecf28a2fe).
+- `casa-simples.glb`: "Favela brasileira", de iagoDev
+  (https://sketchfab.com/3d-models/favela-brasileira-b9797c38e4e645b39f0cda8c05bebd5f).
+- `canoa.glb`: "Wooden Boat", de donnichols
+  (https://sketchfab.com/3d-models/wooden-boat-627ba38e06aa4536b90706a8626c74d4).

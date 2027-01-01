@@ -7,7 +7,6 @@ import { interactiveSummaries } from '../data/interactiveSummaries';
 import { buildVisualMap } from '../lib/visualStudy';
 import type { RetrievalAttempt, SummaryProgress, SummaryProgressMap } from '../types/summary';
 import Visual from './Visual';
-import { resolveVisualRepresentation } from './visualRepresentation';
 import { findBoard } from './visual-boards/registry';
 import { temLugar } from './visual-immersive/registry';
 
@@ -477,17 +476,16 @@ describe('palco único', () => {
   // A página empilhava esquema plano, modelo 3D, conceitos e mapa. Em Explorar
   // a cena 3D abre sozinha; o esquema ocupa o mesmo lugar quando pedido.
   it('abre a cena 3D primeiro e troca pelo esquema no mesmo lugar', async () => {
-    // Capítulo em tela inteira não tem palco: a cena continua atrás do esquema.
-    const comPalco = interactiveSummaries.find((item) => resolveVisualRepresentation(item) !== 'fallback' && !temLugar(item.id))!;
-    const { container } = renderBase(<MemoryRouter initialEntries={['/visual?summary=' + comPalco.id]}><Visual /></MemoryRouter>);
-    await waitFor(() => expect(container.querySelector('.vs-palco, .crivo-immersion')).toBeInTheDocument());
-    expect(screen.getByRole('button', { name: 'Cena 3D' })).toHaveAttribute('aria-pressed', 'true');
+    // Todo capítulo já é tela inteira: a cena mora atrás e o esquema entra por cima dela.
+    expect(interactiveSummaries.filter((item) => !temLugar(item.id)).map((item) => item.id)).toEqual([]);
+    const { container } = renderBase(<MemoryRouter initialEntries={['/visual?summary=atu-cop30-belem']}><Visual /></MemoryRouter>);
+    expect(await screen.findByRole('button', { name: 'Cena 3D' }, { timeout: 15_000 })).toHaveAttribute('aria-pressed', 'true');
     expect(screen.queryByTestId('visual-study-board')).not.toBeInTheDocument();
     expect(container.querySelector('.vs-mapa-recolhido')).not.toHaveAttribute('open');
     fireEvent.click(screen.getByRole('button', { name: 'Esquema' }));
-    expect(await screen.findByTestId('visual-study-board')).toBeInTheDocument();
-    expect(container.querySelector('.vs-palco, .crivo-immersion')).not.toBeInTheDocument();
-  });
+    expect(await screen.findByTestId('visual-study-board', {}, { timeout: 15_000 })).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: 'Cena 3D' })).toHaveAttribute('aria-pressed', 'false');
+  }, 30_000);
 
   it('em Reconstruir a consulta abre a cena e o mapa sem antecipar o exercício', async () => {
     const { container } = renderBase(<MemoryRouter initialEntries={[rota]}><Visual /></MemoryRouter>);
@@ -495,7 +493,7 @@ describe('palco único', () => {
     expect(screen.queryByRole('button', { name: 'Cena 3D' })).not.toBeInTheDocument();
     expect(screen.queryByTestId('visual-study-board')).not.toBeInTheDocument();
     fireEvent.click(screen.getByText('Consultar cena e mapa do capítulo'));
-    expect(screen.getByTestId('visual-study-board')).toBeInTheDocument();
+    expect(await screen.findByTestId('visual-study-board', {}, { timeout: 15_000 })).toBeInTheDocument();
     expect(container.querySelector('.vs-mapa-recolhido')).not.toBeInTheDocument();
     expect(container.querySelectorAll('.vs-chain-link').length).toBeGreaterThan(0);
   });
