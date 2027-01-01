@@ -1,7 +1,7 @@
 import { readComvestAnswerKey, readUfmsAnswerKey, type ReviewedOfficialSource } from './officialExamExpansion';
 
 export interface OfficialBatchSource extends ReviewedOfficialSource {
-  answerKeyFormat: 'comvest' | 'fuvest' | 'vunesp' | 'vunesp-transcrito' | 'enem' | 'ufms' | 'ufjf';
+  answerKeyFormat: 'comvest' | 'fuvest' | 'vunesp' | 'vunesp-transcrito' | 'enem' | 'ufms' | 'ufjf' | 'fcmmg';
   keyMarker: string;
   examSha256: string;
   answerKeySha256: string;
@@ -34,7 +34,7 @@ export function readOfficialAnswerKey(text: string, source: OfficialBatchSource)
     if (answers.has(n)) throw new Error(`Número repetido no gabarito: ${n}.`);
     answers.set(n, /^anulad/i.test(answer) ? '*' : answer.toLowerCase());
   };
-  if (source.optionIds !== 'abcde') throw new Error('Banca exige cinco alternativas.');
+  if (source.optionIds !== (source.answerKeyFormat === 'fcmmg' ? 'abcd' : 'abcde')) throw new Error('Número de alternativas incompatível com a banca.');
   switch (source.answerKeyFormat) {
     case 'fuvest': {
       // As versões e a ordem das colunas saem do cabeçalho do próprio
@@ -105,6 +105,17 @@ export function readOfficialAnswerKey(text: string, source: OfficialBatchSource)
         if (letters.length !== numbers.length) throw new Error('Linha incompleta do gabarito UFJF.');
         numbers.forEach((n, k) => add(n, /^[A-E]$/.test(letters[k]) ? letters[k] : 'anulada'));
       });
+      break;
+    }
+    case 'fcmmg': {
+      // A Ciências Médicas de MG aplica o vestibular de Medicina duas vezes por
+      // ano, com provas diferentes: a "versão" é o semestre. As colunas mudam
+      // de ordem entre as edições, mas cada letra traz o número da questão ao
+      // lado, então a leitura é por par e não por coluna.
+      const term = source.version.match(/^([12])º semestre$/)?.[1];
+      if (source.board !== 'FCM-MG' || !term || source.firstNumber !== 1 || source.totalQuestions !== 60 ||
+          !text.startsWith(`FCM-MG ${source.year} / ${term}º SEMESTRE`)) throw new Error('Semestre da FCM-MG incompatível.');
+      for (const pair of text.matchAll(/(?:^|\s)(\d{1,2})\.\s+(ANULADA|[A-D])(?=\s|$)/gim)) add(pair[1], pair[2]);
       break;
     }
     default: throw new Error('Formato de gabarito desconhecido.');
