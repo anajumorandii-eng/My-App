@@ -1,0 +1,2668 @@
+[
+ {
+  "number": 1,
+  "topicId": "por_texto",
+  "subject": "Português",
+  "chapter": "Os Dois Níveis da Leitura",
+  "title": "O medo antes da prova",
+  "concept": "Dois textos podem ter histórias diferentes e a mesma ideia.",
+  "steps": [
+   "Parte 1: Simone Biles sofre com a pressão e cai no salto.",
+   "Parte 2: Joana sonha que não sai do lugar na largada.",
+   "O que se repete? A cabeça da atleta, com medo de falhar. É B.",
+   "D não serve: Simone desistiu. C: Sísifo só aparece na primeira parte. A: o tema não é empenho de mulheres.",
+   "Alternativa B."
+  ],
+  "trap": "Marcar D por lembrar só de Joana. O traço precisa estar nas duas partes.",
+  "retrieval": [
+   "Que frase mostra o medo de Joana?",
+   "Por que o autor diz que Simone “humanizou” as Olimpíadas?"
+  ],
+  "transfer": "Exercício autoral: um texto fala de um médico cansado e outro de uma professora cansada. Qual é o traço comum?",
+  "criteria": [
+   "O cansaço no trabalho.",
+   "Está nos dois."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "O propósito de mulheres decididas em demonstrar mais empenho em suas competições."
+   },
+   {
+    "id": "b",
+    "text": "O aspecto psicológico envolvendo duas atletas diante da iminência de um fracasso."
+   },
+   {
+    "id": "c",
+    "text": "A recorrência de um exemplo mitológico e literário concretizando-se no esporte."
+   },
+   {
+    "id": "d",
+    "text": "A capacidade de atletas atingirem o ideal vitorioso, superando as dificuldades."
+   }
+  ],
+  "pages": [
+   3,
+   4
+  ],
+  "statement": "Para responder às questões de 01 a 05, leia os textos a seguir.\n\nBUSCA DA PERFEIÇÃO PELOS ATLETAS DE ALTO NÍVEL ME LEMBRA “O MITO DE SÍSIFO”\n\nA excepcional ginasta Simone Biles, ao desistir das competições por equipes e das finais individuais, nas quais era favorita, conseguiu sua grande vitória no esporte. Ela expôs, com sobriedade, clareza e coragem, suas fraquezas, ao dizer que não suportava mais a pressão para ganhar a medalha de ouro e que já estava assim há vários anos. Além do sofrimento emocional, Simone falou que a queda no salto, durante as eliminatórias, foi resultante da falta de simetria entre a mente e o corpo. Simone humanizou as Olimpíadas. A decisão da ginasta abre um importante debate sobre os problemas emocionais dos atletas de alto rendimento. O fato é também importante para enfatizar a necessidade da presença rotineira de profissionais de psicologia no acompanhamento de atletas. Os campeões, com prazer e, às vezes, sofrimento mental, buscam a perfeição, que não existe. Quanto mais o atleta treina, mais brilha, mais evolui e mais ele tenta chegar a um limite técnico inalcançável. Isso me lembra “O Mito de Sísifo”, obra do genial Albert Camus, que conta a absurda tarefa humana, em que uma pessoa tenta carregar uma enorme pedra até o pico de uma montanha, sem conseguir. A pedra volta, e ele tenta, ininterruptamente, o impossível, até a eternidade.\n\nCORRER E SONHAR\n\nEra a véspera da disputa pela medalha de ouro na prova de maratona entre mulheres. Joana era a esperança brasileira. Antes de dormir, lembrou-se de sua infância pobre no interior. Era conhecida como a menina que corria. Na adolescência, Joana foi para a capital, onde começou a treinar. Ganhou várias competições e chegou à Olimpíada de Tóquio. Joana demorou para dormir. Adormeceu e sonhou que, na hora da largada, seus pés estavam colados ao chão. Não saía do lugar. Foi eliminada. Acordou aliviada e percebeu que era um sonho. Pensou que deveria ser o medo de fracassar. Sentiu-se mais forte e mais resistente. Correu como nunca e ganhou, com facilidade, a medalha de ouro. Após a comemoração, junto com outros atletas, Joana foi para o quarto, telefonou para os familiares, chorou abraçada à medalha, dormiu e sonhou com o ouro em Paris, em 2024. Depois disso, poderia parar de correr e fazer outras coisas que sonhava. A vida continuava.\n\n(TOSTÃO. Folha de S.Paulo, 1º ago. 2021.)\n\nO texto de Tostão é constituído por duas partes.\n\nAssinale a alternativa CORRETA que identifica, fundamentalmente, o traço comum entre ambas as partes.",
+  "statementComplete": true
+ },
+ {
+  "number": 2,
+  "topicId": "por_texto",
+  "subject": "Português",
+  "chapter": "Figuras de Linguagem",
+  "title": "Buscar o que não existe",
+  "concept": "Paradoxo junta duas ideias que não podem andar juntas.",
+  "steps": [
+   "Leia C: os campeões “buscam a perfeição, que não existe”.",
+   "Como alguém busca o que não existe? Isso contraria a lógica: é paradoxo.",
+   "A e B só explicam uma ideia.",
+   "D mostra dois grupos diferentes: uns falaram, outros calaram. É contraste, e não paradoxo.",
+   "Alternativa C."
+  ],
+  "trap": "Marcar D por causa de “falaram” e “silêncio”. São pessoas diferentes: não há contradição.",
+  "retrieval": [
+   "Qual é a diferença entre antítese e paradoxo?",
+   "Que mito o autor usa para mostrar essa busca?"
+  ],
+  "transfer": "Exercício autoral: “Dia claro, noite escura” e “uma claridade escura”. Qual é paradoxo?",
+  "criteria": [
+   "A segunda.",
+   "Junta os opostos na mesma coisa."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "“O fato é também importante para enfatizar a necessidade da presença rotineira de profissionais de psicologia no acompanhamento de atletas.”"
+   },
+   {
+    "id": "b",
+    "text": "“A decisão da ginasta abre um importante debate sobre os problemas emocionais dos atletas de alto rendimento.”"
+   },
+   {
+    "id": "c",
+    "text": "“Os campeões, com prazer e, às vezes, sofrimento mental, buscam a perfeição, que não existe.”"
+   },
+   {
+    "id": "d",
+    "text": "“Muitos já falaram das mesmas dificuldades. Outros suportaram em silêncio.”"
+   }
+  ],
+  "pages": [
+   3,
+   4
+  ],
+  "statement": "Para responder às questões de 01 a 05, leia os textos a seguir.\n\nBUSCA DA PERFEIÇÃO PELOS ATLETAS DE ALTO NÍVEL ME LEMBRA “O MITO DE SÍSIFO”\n\nA excepcional ginasta Simone Biles, ao desistir das competições por equipes e das finais individuais, nas quais era favorita, conseguiu sua grande vitória no esporte. Ela expôs, com sobriedade, clareza e coragem, suas fraquezas, ao dizer que não suportava mais a pressão para ganhar a medalha de ouro e que já estava assim há vários anos. Além do sofrimento emocional, Simone falou que a queda no salto, durante as eliminatórias, foi resultante da falta de simetria entre a mente e o corpo. Simone humanizou as Olimpíadas. A decisão da ginasta abre um importante debate sobre os problemas emocionais dos atletas de alto rendimento. O fato é também importante para enfatizar a necessidade da presença rotineira de profissionais de psicologia no acompanhamento de atletas. Os campeões, com prazer e, às vezes, sofrimento mental, buscam a perfeição, que não existe. Quanto mais o atleta treina, mais brilha, mais evolui e mais ele tenta chegar a um limite técnico inalcançável. Isso me lembra “O Mito de Sísifo”, obra do genial Albert Camus, que conta a absurda tarefa humana, em que uma pessoa tenta carregar uma enorme pedra até o pico de uma montanha, sem conseguir. A pedra volta, e ele tenta, ininterruptamente, o impossível, até a eternidade.\n\nCORRER E SONHAR\n\nEra a véspera da disputa pela medalha de ouro na prova de maratona entre mulheres. Joana era a esperança brasileira. Antes de dormir, lembrou-se de sua infância pobre no interior. Era conhecida como a menina que corria. Na adolescência, Joana foi para a capital, onde começou a treinar. Ganhou várias competições e chegou à Olimpíada de Tóquio. Joana demorou para dormir. Adormeceu e sonhou que, na hora da largada, seus pés estavam colados ao chão. Não saía do lugar. Foi eliminada. Acordou aliviada e percebeu que era um sonho. Pensou que deveria ser o medo de fracassar. Sentiu-se mais forte e mais resistente. Correu como nunca e ganhou, com facilidade, a medalha de ouro. Após a comemoração, junto com outros atletas, Joana foi para o quarto, telefonou para os familiares, chorou abraçada à medalha, dormiu e sonhou com o ouro em Paris, em 2024. Depois disso, poderia parar de correr e fazer outras coisas que sonhava. A vida continuava.\n\n(TOSTÃO. Folha de S.Paulo, 1º ago. 2021.)\n\nSegundo o dicionário Michaelis, paradoxo é:\n\n“Opinião ou proposição contrária ao senso comum; contrassenso, disparate; falta de coerência ou de lógica; pensamento ou argumento que contraria os princípios que costumam nortear o pensamento humano ou desafia o conhecimento e a crença da maioria dos seres humanos.”\n\nAssinale o trecho transcrito da primeira parte do texto que apresenta um paradoxo.",
+  "statementComplete": true
+ },
+ {
+  "number": 3,
+  "topicId": "por_norma_culta",
+  "subject": "Português",
+  "chapter": "Verbo",
+  "title": "A menina que corria",
+  "concept": "O imperfeito mostra ação que se repetia no passado.",
+  "steps": [
+   "“Corria” termina em -ia: pretérito imperfeito do indicativo.",
+   "Ele mostra hábito, algo que durava. Correr era o jeito dela.",
+   "D diz isso: continuidade, e ação que caracteriza a menina.",
+   "Perfeito seria “correu” (A). Mais-que-perfeito, “correra” (B). Imperfeito do subjuntivo, “corresse” (C).",
+   "Alternativa D."
+  ],
+  "trap": "Ligar “perfeito” a “perfeição”. Perfeito, na gramática, quer dizer ação acabada.",
+  "retrieval": [
+   "O que mudaria com “a menina que correu”?",
+   "Qual é o imperfeito do verbo “ser”?"
+  ],
+  "transfer": "Exercício autoral: “Ele lia toda noite.” Qual é o tempo do verbo?",
+  "criteria": [
+   "Imperfeito do indicativo.",
+   "Mostra hábito."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "perfeito do indicativo para que a ideia de perfeição e de vitória prevaleça, demonstrando que a capacidade física é uma característica da menina."
+   },
+   {
+    "id": "b",
+    "text": "mais que perfeito do indicativo para que a ideia de um acontecimento incerto no passado prevaleça, sugerindo que a menina já não é como antes."
+   },
+   {
+    "id": "c",
+    "text": "imperfeito do subjuntivo para que a ideia de desejo e de acontecimento prevaleça, indicando que essa ação é o que todos querem para a menina."
+   },
+   {
+    "id": "d",
+    "text": "imperfeito do indicativo para que a ideia de continuidade e de duração no tempo prevaleça, sugerindo que essa é uma ação que caracteriza a menina."
+   }
+  ],
+  "pages": [
+   3,
+   4
+  ],
+  "statement": "Para responder às questões de 01 a 05, leia os textos a seguir.\n\nBUSCA DA PERFEIÇÃO PELOS ATLETAS DE ALTO NÍVEL ME LEMBRA “O MITO DE SÍSIFO”\n\nA excepcional ginasta Simone Biles, ao desistir das competições por equipes e das finais individuais, nas quais era favorita, conseguiu sua grande vitória no esporte. Ela expôs, com sobriedade, clareza e coragem, suas fraquezas, ao dizer que não suportava mais a pressão para ganhar a medalha de ouro e que já estava assim há vários anos. Além do sofrimento emocional, Simone falou que a queda no salto, durante as eliminatórias, foi resultante da falta de simetria entre a mente e o corpo. Simone humanizou as Olimpíadas. A decisão da ginasta abre um importante debate sobre os problemas emocionais dos atletas de alto rendimento. O fato é também importante para enfatizar a necessidade da presença rotineira de profissionais de psicologia no acompanhamento de atletas. Os campeões, com prazer e, às vezes, sofrimento mental, buscam a perfeição, que não existe. Quanto mais o atleta treina, mais brilha, mais evolui e mais ele tenta chegar a um limite técnico inalcançável. Isso me lembra “O Mito de Sísifo”, obra do genial Albert Camus, que conta a absurda tarefa humana, em que uma pessoa tenta carregar uma enorme pedra até o pico de uma montanha, sem conseguir. A pedra volta, e ele tenta, ininterruptamente, o impossível, até a eternidade.\n\nCORRER E SONHAR\n\nEra a véspera da disputa pela medalha de ouro na prova de maratona entre mulheres. Joana era a esperança brasileira. Antes de dormir, lembrou-se de sua infância pobre no interior. Era conhecida como a menina que corria. Na adolescência, Joana foi para a capital, onde começou a treinar. Ganhou várias competições e chegou à Olimpíada de Tóquio. Joana demorou para dormir. Adormeceu e sonhou que, na hora da largada, seus pés estavam colados ao chão. Não saía do lugar. Foi eliminada. Acordou aliviada e percebeu que era um sonho. Pensou que deveria ser o medo de fracassar. Sentiu-se mais forte e mais resistente. Correu como nunca e ganhou, com facilidade, a medalha de ouro. Após a comemoração, junto com outros atletas, Joana foi para o quarto, telefonou para os familiares, chorou abraçada à medalha, dormiu e sonhou com o ouro em Paris, em 2024. Depois disso, poderia parar de correr e fazer outras coisas que sonhava. A vida continuava.\n\n(TOSTÃO. Folha de S.Paulo, 1º ago. 2021.)\n\nLê-se, na segunda parte do texto, a frase: “Era conhecida como a menina que CORRIA.”\n\nSobre o emprego do tempo verbal destacado na frase (aqui, em maiúsculas), é CORRETO afirmar que o verbo está no pretérito:",
+  "statementComplete": true
+ },
+ {
+  "number": 4,
+  "topicId": "por_sintaxe",
+  "subject": "Português",
+  "chapter": "Funções Sintáticas Nominais e Vocativo",
+  "title": "Mudar de lugar muda o sentido",
+  "concept": "Veja a que palavra o termo se liga, antes e depois.",
+  "steps": [
+   "Em C, no começo: “presença de profissionais de psicologia no acompanhamento de atletas”. O termo diz onde os profissionais estão presentes.",
+   "Depois da troca: “enfatizar, no acompanhamento de atletas, a necessidade”. Agora ele se liga a “enfatizar”.",
+   "Mudaram o sentido e a função. É C.",
+   "Em A, B e D o termo é adjunto adverbial e continua ligado ao mesmo verbo ou fato.",
+   "Alternativa C."
+  ],
+  "trap": "Achar que toda troca de lugar muda o sentido. O adjunto adverbial anda livre se a ligação continua igual.",
+  "retrieval": [
+   "A que verbo “com sobriedade” se liga em B?",
+   "Por que o termo deslocado vem entre vírgulas?"
+  ],
+  "transfer": "Exercício autoral: “Vi o menino com o binóculo.” Quais são os dois sentidos?",
+  "criteria": [
+   "Eu usei o binóculo.",
+   "O menino tinha o binóculo."
+  ],
+  "difficulty": "hard",
+  "options": [
+   {
+    "id": "a",
+    "text": "“Além do sofrimento emocional, Simone falou que a queda no salto, DURANTE AS ELIMINATÓRIAS, foi resultante da falta de simetria entre a mente e o corpo.” → Além do sofrimento emocional, Simone falou que, DURANTE AS ELIMINATÓRIAS, a queda no salto foi resultante da falta de simetria entre a mente e o corpo."
+   },
+   {
+    "id": "b",
+    "text": "“Ela expôs, COM SOBRIEDADE, CLAREZA E CORAGEM, suas fraquezas, ao dizer que não suportava mais a pressão para ganhar a medalha de ouro...” → Ela expôs suas fraquezas COM SOBRIEDADE, CLAREZA E CORAGEM, ao dizer que não suportava mais a pressão para ganhar a medalha de ouro..."
+   },
+   {
+    "id": "c",
+    "text": "“O fato é também importante para enfatizar a necessidade da presença rotineira de profissionais de psicologia NO ACOMPANHAMENTO DE ATLETAS.” → O fato é também importante para enfatizar, NO ACOMPANHAMENTO DE ATLETAS, a necessidade da presença rotineira de profissionais de psicologia."
+   },
+   {
+    "id": "d",
+    "text": "“A pedra volta, e ele tenta, ININTERRUPTAMENTE, o impossível, até a eternidade.” → A pedra volta, e ele tenta o impossível, ININTERRUPTAMENTE, até a eternidade."
+   }
+  ],
+  "pages": [
+   3,
+   5
+  ],
+  "statement": "Para responder às questões de 01 a 05, leia os textos a seguir.\n\nBUSCA DA PERFEIÇÃO PELOS ATLETAS DE ALTO NÍVEL ME LEMBRA “O MITO DE SÍSIFO”\n\nA excepcional ginasta Simone Biles, ao desistir das competições por equipes e das finais individuais, nas quais era favorita, conseguiu sua grande vitória no esporte. Ela expôs, com sobriedade, clareza e coragem, suas fraquezas, ao dizer que não suportava mais a pressão para ganhar a medalha de ouro e que já estava assim há vários anos. Além do sofrimento emocional, Simone falou que a queda no salto, durante as eliminatórias, foi resultante da falta de simetria entre a mente e o corpo. Simone humanizou as Olimpíadas. A decisão da ginasta abre um importante debate sobre os problemas emocionais dos atletas de alto rendimento. O fato é também importante para enfatizar a necessidade da presença rotineira de profissionais de psicologia no acompanhamento de atletas. Os campeões, com prazer e, às vezes, sofrimento mental, buscam a perfeição, que não existe. Quanto mais o atleta treina, mais brilha, mais evolui e mais ele tenta chegar a um limite técnico inalcançável. Isso me lembra “O Mito de Sísifo”, obra do genial Albert Camus, que conta a absurda tarefa humana, em que uma pessoa tenta carregar uma enorme pedra até o pico de uma montanha, sem conseguir. A pedra volta, e ele tenta, ininterruptamente, o impossível, até a eternidade.\n\nCORRER E SONHAR\n\nEra a véspera da disputa pela medalha de ouro na prova de maratona entre mulheres. Joana era a esperança brasileira. Antes de dormir, lembrou-se de sua infância pobre no interior. Era conhecida como a menina que corria. Na adolescência, Joana foi para a capital, onde começou a treinar. Ganhou várias competições e chegou à Olimpíada de Tóquio. Joana demorou para dormir. Adormeceu e sonhou que, na hora da largada, seus pés estavam colados ao chão. Não saía do lugar. Foi eliminada. Acordou aliviada e percebeu que era um sonho. Pensou que deveria ser o medo de fracassar. Sentiu-se mais forte e mais resistente. Correu como nunca e ganhou, com facilidade, a medalha de ouro. Após a comemoração, junto com outros atletas, Joana foi para o quarto, telefonou para os familiares, chorou abraçada à medalha, dormiu e sonhou com o ouro em Paris, em 2024. Depois disso, poderia parar de correr e fazer outras coisas que sonhava. A vida continuava.\n\n(TOSTÃO. Folha de S.Paulo, 1º ago. 2021.)\n\nAssinale a alternativa CORRETA que apresenta alteração de sentido e de função sintática ao se deslocar o termo destacado (aqui, em maiúsculas).",
+  "statementComplete": true
+ },
+ {
+  "number": 5,
+  "topicId": "por_texto",
+  "subject": "Português",
+  "chapter": "Os Dois Níveis da Leitura",
+  "title": "Correr e também sonhar",
+  "concept": "O título precisa das duas palavras.",
+  "steps": [
+   "Procure a frase que tem correr e sonhar.",
+   "B: “poderia parar de correr e fazer outras coisas que sonhava”. As duas ideias estão ali.",
+   "A traz um pesadelo sobre a largada, e não o sonho de vida.",
+   "C fala só do treino. D fala só da corrida.",
+   "Alternativa B."
+  ],
+  "trap": "Marcar A por ver “sonhou”. Ali ela sonha dormindo, e com os pés presos.",
+  "retrieval": [
+   "Quais são os dois sentidos de “sonhar” no texto?",
+   "O que Joana quer depois de 2024?"
+  ],
+  "transfer": "Exercício autoral: um texto se chama “Plantar e colher”. Que frase combina: “Regou a terra” ou “Semeou em março e colheu em julho”?",
+  "criteria": [
+   "A segunda.",
+   "Traz as duas ações."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "“Adormeceu e sonhou que, na hora da largada, seus pés estavam colados ao chão.”"
+   },
+   {
+    "id": "b",
+    "text": "“Depois disso, poderia parar de correr e fazer outras coisas que sonhava.”"
+   },
+   {
+    "id": "c",
+    "text": "“Na adolescência, Joana foi para a capital, onde começou a treinar.”"
+   },
+   {
+    "id": "d",
+    "text": "“Correu como nunca e ganhou, com facilidade, a medalha de ouro.”"
+   }
+  ],
+  "pages": [
+   3,
+   5
+  ],
+  "statement": "Para responder às questões de 01 a 05, leia os textos a seguir.\n\nBUSCA DA PERFEIÇÃO PELOS ATLETAS DE ALTO NÍVEL ME LEMBRA “O MITO DE SÍSIFO”\n\nA excepcional ginasta Simone Biles, ao desistir das competições por equipes e das finais individuais, nas quais era favorita, conseguiu sua grande vitória no esporte. Ela expôs, com sobriedade, clareza e coragem, suas fraquezas, ao dizer que não suportava mais a pressão para ganhar a medalha de ouro e que já estava assim há vários anos. Além do sofrimento emocional, Simone falou que a queda no salto, durante as eliminatórias, foi resultante da falta de simetria entre a mente e o corpo. Simone humanizou as Olimpíadas. A decisão da ginasta abre um importante debate sobre os problemas emocionais dos atletas de alto rendimento. O fato é também importante para enfatizar a necessidade da presença rotineira de profissionais de psicologia no acompanhamento de atletas. Os campeões, com prazer e, às vezes, sofrimento mental, buscam a perfeição, que não existe. Quanto mais o atleta treina, mais brilha, mais evolui e mais ele tenta chegar a um limite técnico inalcançável. Isso me lembra “O Mito de Sísifo”, obra do genial Albert Camus, que conta a absurda tarefa humana, em que uma pessoa tenta carregar uma enorme pedra até o pico de uma montanha, sem conseguir. A pedra volta, e ele tenta, ininterruptamente, o impossível, até a eternidade.\n\nCORRER E SONHAR\n\nEra a véspera da disputa pela medalha de ouro na prova de maratona entre mulheres. Joana era a esperança brasileira. Antes de dormir, lembrou-se de sua infância pobre no interior. Era conhecida como a menina que corria. Na adolescência, Joana foi para a capital, onde começou a treinar. Ganhou várias competições e chegou à Olimpíada de Tóquio. Joana demorou para dormir. Adormeceu e sonhou que, na hora da largada, seus pés estavam colados ao chão. Não saía do lugar. Foi eliminada. Acordou aliviada e percebeu que era um sonho. Pensou que deveria ser o medo de fracassar. Sentiu-se mais forte e mais resistente. Correu como nunca e ganhou, com facilidade, a medalha de ouro. Após a comemoração, junto com outros atletas, Joana foi para o quarto, telefonou para os familiares, chorou abraçada à medalha, dormiu e sonhou com o ouro em Paris, em 2024. Depois disso, poderia parar de correr e fazer outras coisas que sonhava. A vida continuava.\n\n(TOSTÃO. Folha de S.Paulo, 1º ago. 2021.)\n\nAssinale a frase transcrita do texto que melhor justifica o título “Correr e Sonhar”.",
+  "statementComplete": true
+ },
+ {
+  "number": 6,
+  "topicId": "por_texto",
+  "subject": "Português",
+  "chapter": "Leitura de Textos Cômicos",
+  "title": "Sísifo na pandemia",
+  "concept": "Na charge, cada pedra é um problema.",
+  "steps": [
+   "Sísifo ainda empurra a primeira pedra: a primeira onda da Covid.",
+   "Lá do alto já desce outra, com o nome “segunda onda”.",
+   "Ele luta com um problema não resolvido, e chega mais um. Trabalho dobrado: C.",
+   "A: não há triunfo. B e D descrevem o desenho e não explicam “dobrada”.",
+   "Alternativa C."
+  ],
+  "trap": "Marcar D por causa de “dobrar”. Lá é a coluna; na pergunta, é a tarefa que dobra.",
+  "retrieval": [
+   "O que aconteceu com Sísifo no mito?",
+   "Por que a pedra tem o formato do vírus?"
+  ],
+  "transfer": "Exercício autoral: uma charge mostra um aluno com um livro nas costas e outro caindo sobre ele. Qual é a ideia?",
+  "criteria": [
+   "Tarefa em cima de tarefa.",
+   "O peso é o estudo."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "a possibilidade de triunfo torna-se tangível como antevisão da segunda onda."
+   },
+   {
+    "id": "b",
+    "text": "devido à encosta ser íngreme, é natural que as pedras sempre rolem para baixo."
+   },
+   {
+    "id": "c",
+    "text": "além de lutar com um problema ainda não resolvido, novo problema se apresenta."
+   },
+   {
+    "id": "d",
+    "text": "o cansaço do personagem é visível pelo fato de ele dobrar sua coluna em seu trabalho."
+   }
+  ],
+  "pages": [
+   6
+  ],
+  "statement": "Para responder à questão 06, leia a descrição de uma charge de Amorim. O desenho tem direitos autorais e por isso não aparece aqui.\n\nO título é “O mito de Sísifo”. Um homem empurra morro acima uma pedra enorme, com a forma do coronavírus. Do alto do morro, outra pedra igual desce na direção dele. Nela está escrito “segunda onda”.\n\nDe acordo com a charge, a tarefa de “Sísifo”, diante da epidemia da Covid-19, caracteriza-se como dobrada, pois(,)",
+  "statementComplete": true
+ },
+ {
+  "number": 7,
+  "topicId": "por_texto",
+  "subject": "Português",
+  "chapter": "Gêneros Textuais",
+  "title": "O mesmo doutor, dois gêneros",
+  "concept": "Conotação é sentido figurado. Denotação é sentido direto.",
+  "steps": [
+   "Os dois textos falam dos livros do dr. Chernoviz.",
+   "O Texto I é poema e brinca com o sentido: o “doutor” é o livro. É conotação.",
+   "O Texto II informa: usa sentido direto. É A.",
+   "B: o poema não conta a vida dele. C: o poema não tem linguagem científica. D: o poema não é obscuro, e a pista final é clara.",
+   "Alternativa A."
+  ],
+  "trap": "Marcar D por achar que todo poema é difícil. O verso final explica tudo.",
+  "retrieval": [
+   "Que verso mostra que o doutor é um livro?",
+   "Por que esses livros eram tão usados no Império?"
+  ],
+  "transfer": "Exercício autoral: “Meu coração é um balde” e “O coração tem quatro câmaras”. Qual é denotativa?",
+  "criteria": [
+   "A segunda.",
+   "Sentido direto."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "Tratam de um mesmo assunto, porém exibem diferentes gêneros textuais, uma vez que o primeiro se configura como poema, empregando uma significação mais conotativa, ao passo que o segundo é de caráter informativo, usando a linguagem denotativa."
+   },
+   {
+    "id": "b",
+    "text": "O personagem é mais explícito biograficamente no Texto I, uma vez que o autor lhe confere mais características humanas e pessoais, enquanto no Texto II fica mais em evidência a obra escrita pelo médico."
+   },
+   {
+    "id": "c",
+    "text": "A diferença básica entre os dois textos reside na dimensão da forma, entre verso e prosa, embora em ambos haja o predomínio de uma linguagem científica e histórica em detrimento da especificidade literária."
+   },
+   {
+    "id": "d",
+    "text": "Por ser uma obra de caráter poético, o Texto I emprega uso intensivo da linguagem metafórica e obscura, não cedendo espaço para a denotação, que é o instrumento do Texto II."
+   }
+  ],
+  "pages": [
+   7,
+   8
+  ],
+  "statement": "Para responder às questões de 07 a 09, leia os dois textos a seguir.\n\nTEXTO I\n“Doutor mágico”, poema de Carlos Drummond de Andrade. Ele tem direitos autorais e por isso não aparece inteiro aqui. Resumo:\n\nO poema fala do Dr. Pedro Luís Napoleão Chernoviz, que tem a maior clientela da cidade, mas não atende em casa “nem tem consultório”. É um “misterioso doutor de capa preta”, “esse que cura todas as moléstias”. Ele socorre de afogado a catapora “e não cobra nada”. O último verso diz: “É só abrir o livro, achar a página.”\n\n(ANDRADE, Carlos Drummond de. Menino antigo. Rio de Janeiro: José Olympio, 1978, p. 21.)\n\nTEXTO II\nCHERNOVIZ E OS MANUAIS DE MEDICINA POPULAR NO IMPÉRIO\n\nOs manuais de medicina popular do dr. Chernoviz foram essenciais na difusão de saberes e práticas aprovados pelas instituições médicas oficiais para regiões rurais do Brasil imperial. Graças à carência de médicos nas áreas por onde se dispersava a maioria da população brasileira, esses livros foram uma presença mais evidente do que o contato com os médicos, que, em sua maioria, viviam nos principais núcleos urbanos. Assim, contribuíram para a instrução acadêmica de inúmeros praticantes leigos da medicina: senhores e senhoras de escravos, curandeiros, boticários e toda sorte de gente que os médicos tratavam por 'charlatães'. Elaborados de modo a facilitar a leitura, os manuais de medicina popular continham a descrição das moléstias, bem como os conselhos e medicamentos que deveriam ser empregados em cada uma delas, de fácil formulação e úteis na economia doméstica.\n\n(SciELO, História, Ciências, Saúde – Manguinhos.)\n\nAssinale a alternativa que apresenta uma informação CORRETA, considerando a relação entre os dois textos.",
+  "statementComplete": true
+ },
+ {
+  "number": 8,
+  "topicId": "por_texto",
+  "subject": "Português",
+  "chapter": "Figuras de Linguagem",
+  "title": "A capa do doutor",
+  "concept": "Palavra ambígua tem dois sentidos que cabem na frase.",
+  "steps": [
+   "Quem é o doutor do poema? É um livro.",
+   "“Capa” pode ser a roupa de um homem misterioso ou a capa de um livro.",
+   "Os dois sentidos cabem. É a pista: C.",
+   "“Cobra”, em A, é só cobrar dinheiro. B e D não têm palavra de dois sentidos que aponte para o livro.",
+   "Alternativa C."
+  ],
+  "trap": "Marcar A pensando em cobra, o animal. Esse sentido não cabe em “não cobra nada”.",
+  "retrieval": [
+   "Por que ninguém “lhe vê a cara”?",
+   "Como o poeta mantém o segredo até o fim?"
+  ],
+  "transfer": "Exercício autoral: em “A folha caiu”, quais são os dois sentidos de “folha”?",
+  "criteria": [
+   "A da árvore e a de papel.",
+   "Os dois cabem."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "“e não cobra nada”."
+   },
+   {
+    "id": "b",
+    "text": "“nem tem consultório”."
+   },
+   {
+    "id": "c",
+    "text": "“Misterioso doutor de capa preta”."
+   },
+   {
+    "id": "d",
+    "text": "“esse que cura todas as moléstias”."
+   }
+  ],
+  "pages": [
+   7,
+   8
+  ],
+  "statement": "Para responder às questões de 07 a 09, leia os dois textos a seguir.\n\nTEXTO I\n“Doutor mágico”, poema de Carlos Drummond de Andrade. Ele tem direitos autorais e por isso não aparece inteiro aqui. Resumo:\n\nO poema fala do Dr. Pedro Luís Napoleão Chernoviz, que tem a maior clientela da cidade, mas não atende em casa “nem tem consultório”. É um “misterioso doutor de capa preta”, “esse que cura todas as moléstias”. Ele socorre de afogado a catapora “e não cobra nada”. O último verso diz: “É só abrir o livro, achar a página.”\n\n(ANDRADE, Carlos Drummond de. Menino antigo. Rio de Janeiro: José Olympio, 1978, p. 21.)\n\nTEXTO II\nCHERNOVIZ E OS MANUAIS DE MEDICINA POPULAR NO IMPÉRIO\n\nOs manuais de medicina popular do dr. Chernoviz foram essenciais na difusão de saberes e práticas aprovados pelas instituições médicas oficiais para regiões rurais do Brasil imperial. Graças à carência de médicos nas áreas por onde se dispersava a maioria da população brasileira, esses livros foram uma presença mais evidente do que o contato com os médicos, que, em sua maioria, viviam nos principais núcleos urbanos. Assim, contribuíram para a instrução acadêmica de inúmeros praticantes leigos da medicina: senhores e senhoras de escravos, curandeiros, boticários e toda sorte de gente que os médicos tratavam por 'charlatães'. Elaborados de modo a facilitar a leitura, os manuais de medicina popular continham a descrição das moléstias, bem como os conselhos e medicamentos que deveriam ser empregados em cada uma delas, de fácil formulação e úteis na economia doméstica.\n\n(SciELO, História, Ciências, Saúde – Manguinhos.)\n\nNo Texto I, o poeta deixa explícita uma pista para revelar o protagonista de seu poema, por meio da ambiguidade de um vocábulo.\n\nAssinale o verso do texto que apresenta essa ambiguidade.",
+  "statementComplete": true
+ },
+ {
+  "number": 9,
+  "topicId": "por_norma_culta",
+  "subject": "Português",
+  "chapter": "Concordância",
+  "title": "Saberes e práticas",
+  "concept": "Com dois nomes antes, o adjetivo pode concordar com o mais próximo.",
+  "steps": [
+   "Em D: “saberes e práticas aprovados”. Um é masculino, e o outro é feminino: o plural vai para o masculino.",
+   "Mas dá para concordar só com o último: “práticas aprovadas”. As duas formas estão certas.",
+   "A: “elaborados” concorda com “manuais”. Só há uma opção.",
+   "B: “inúmeros praticantes” pede plural. C: “úteis” também pede plural.",
+   "Alternativa D."
+  ],
+  "trap": "Achar que a dupla concordância vale sempre. Ela precisa de dois nomes antes do adjetivo.",
+  "retrieval": [
+   "E se o adjetivo viesse antes dos dois nomes?",
+   "Com “aprovadas”, o sentido pode mudar?"
+  ],
+  "transfer": "Exercício autoral: “blusa e casaco novos”. Que outra forma é possível?",
+  "criteria": [
+   "Blusa e casaco novo.",
+   "Concorda com o último."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "“ELABORADOS de modo a facilitar a leitura, os manuais de medicina popular continham a descrição das moléstias [...]” – (ELABORADA)."
+   },
+   {
+    "id": "b",
+    "text": "“[...] contribuíram para a instrução acadêmica de inúmeros praticantes LEIGOS da medicina: senhores e senhoras de escravos [...]” - (LEIGO)."
+   },
+   {
+    "id": "c",
+    "text": "“[...] bem como os conselhos e medicamentos que deveriam ser empregados em cada uma delas, de fácil formulação e ÚTEIS na economia doméstica.” – (ÚTIL)."
+   },
+   {
+    "id": "d",
+    "text": "“Os manuais de medicina popular do dr. Chernoviz foram essenciais na difusão de saberes e práticas APROVADOS pelas instituições médicas oficiais [...]”- (APROVADAS)."
+   }
+  ],
+  "pages": [
+   7,
+   8,
+   9
+  ],
+  "statement": "Para responder às questões de 07 a 09, leia os dois textos a seguir.\n\nTEXTO I\n“Doutor mágico”, poema de Carlos Drummond de Andrade. Ele tem direitos autorais e por isso não aparece inteiro aqui. Resumo:\n\nO poema fala do Dr. Pedro Luís Napoleão Chernoviz, que tem a maior clientela da cidade, mas não atende em casa “nem tem consultório”. É um “misterioso doutor de capa preta”, “esse que cura todas as moléstias”. Ele socorre de afogado a catapora “e não cobra nada”. O último verso diz: “É só abrir o livro, achar a página.”\n\n(ANDRADE, Carlos Drummond de. Menino antigo. Rio de Janeiro: José Olympio, 1978, p. 21.)\n\nTEXTO II\nCHERNOVIZ E OS MANUAIS DE MEDICINA POPULAR NO IMPÉRIO\n\nOs manuais de medicina popular do dr. Chernoviz foram essenciais na difusão de saberes e práticas aprovados pelas instituições médicas oficiais para regiões rurais do Brasil imperial. Graças à carência de médicos nas áreas por onde se dispersava a maioria da população brasileira, esses livros foram uma presença mais evidente do que o contato com os médicos, que, em sua maioria, viviam nos principais núcleos urbanos. Assim, contribuíram para a instrução acadêmica de inúmeros praticantes leigos da medicina: senhores e senhoras de escravos, curandeiros, boticários e toda sorte de gente que os médicos tratavam por 'charlatães'. Elaborados de modo a facilitar a leitura, os manuais de medicina popular continham a descrição das moléstias, bem como os conselhos e medicamentos que deveriam ser empregados em cada uma delas, de fácil formulação e úteis na economia doméstica.\n\n(SciELO, História, Ciências, Saúde – Manguinhos.)\n\nAssinale a alternativa CORRETA em que há a possibilidade de uma outra concordância nominal, destacada nos parênteses. (A palavra do texto está em maiúsculas.)",
+  "statementComplete": true
+ },
+ {
+  "number": 10,
+  "topicId": "por_texto",
+  "subject": "Português",
+  "chapter": "Leitura de Textos Cômicos",
+  "title": "Voltar tem dois sentidos",
+  "concept": "A graça da anedota está na palavra “voltar”.",
+  "steps": [
+   "O cheque voltou: não tinha dinheiro. O reumatismo voltou: a dor continua.",
+   "Jacó usa o mesmo verbo para devolver a cobrança.",
+   "É um texto curto, feito para rir, com um personagem-tipo do humor judaico. É B. O tipo é um estereótipo, e não um retrato real.",
+   "A: o médico cobra porque o cheque voltou. C: o médico não mostra descaso. D: a fala direta faz rir, e não revolta.",
+   "Alternativa B."
+  ],
+  "trap": "Levar a anedota a sério e marcar A. O gênero pede riso.",
+  "retrieval": [
+   "O que é um estereótipo?",
+   "Que palavra faz a ligação entre o cheque e a dor?"
+  ],
+  "transfer": "Exercício autoral: “O banco quebrou.” Quais são os dois sentidos?",
+  "criteria": [
+   "Faliu, ou o assento se partiu.",
+   "A palavra é ambígua."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "A anedota apresenta uma crítica ao profissional da saúde, que se preocupa apenas com questões financeiras, negligenciando sua responsabilidade com a saúde."
+   },
+   {
+    "id": "b",
+    "text": "O texto se caracteriza como uma narrativa sucinta, jocosa, com a intenção de provocar riso, tendo como alvo um personagem estereotipado da cultura judaica."
+   },
+   {
+    "id": "c",
+    "text": "O vocábulo “também” reforça a atitude de descaso do médico, que é imitada pelo paciente, demonstrando a falta de empatia entre os personagens."
+   },
+   {
+    "id": "d",
+    "text": "O discurso direto empregado no texto dá a ele maior verossimilhança com a realidade, provocando no leitor o sentimento de revolta e de injustiça."
+   }
+  ],
+  "pages": [
+   9
+  ],
+  "statement": "Leia a anedota a seguir.\n\nO médico telefona a Jacó, furioso: – Seu cheque acaba de voltar! – Ora, meu reumatismo também.\n\n(ZYLBERSZTAJN, Abram. As melhores piadas do humor judaico. Rio de Janeiro: Garamond, 2001, p. 84.)\n\nSobre a anedota acima, assinale a alternativa CORRETA.",
+  "statementComplete": true
+ },
+ {
+  "number": 11,
+  "topicId": "por_lit_modernismo",
+  "subject": "Português",
+  "chapter": "Modernismo no Brasil: Primeira Geração",
+  "title": "Jogar a palavra na cara",
+  "concept": "Macunaíma trata a palavra como se fosse objeto.",
+  "steps": [
+   "A ensaísta diz que ele ataca o gigante com injúrias, “como se essas fossem pedras”.",
+   "Em D, ele “pegou na primeira palavra-feia da coleção e jogou na cara de Piaimã”. O palavrão “bateu de rijo”.",
+   "A palavra virou pedra. É D.",
+   "A descreve o deserto. B é uma brincadeira com a pinguela. C é a carta às icamiabas, com erros cômicos.",
+   "Alternativa D."
+  ],
+  "trap": "Marcar B, que também brinca com palavras. Ali não há ataque ao gigante.",
+  "retrieval": [
+   "Quem é Venceslau Pietro Pietra?",
+   "O que o herói quer recuperar do gigante?"
+  ],
+  "transfer": "Exercício autoral: “Ele me atirou um não.” Que palavra virou objeto?",
+  "criteria": [
+   "O “não”.",
+   "Foi atirado."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "“Uma feita um homem foi lá. Era madrugadinha e Vei mandara as filhas visar o passe das estrelas. O deserto tamanho matava os peixes e os passarinhos de pavor e a própria natureza desmaiara e caíra num gesto largada por aí.”"
+   },
+   {
+    "id": "b",
+    "text": "“Então Macunaíma pôs reparo numa criadinha com um vestido de linho amarelo pintado com extrato de tatajuba. Ela já ia atravessando o corgo pelo pau. Depois dela passar o herói gritou pra pinguela: – Viu alguma coisa, pau?”"
+   },
+   {
+    "id": "c",
+    "text": "“Outrossim, hemos adquirido muitos livros bilingues, chamados ‘burros’, e o dicionário Pequeno Larousse; e já estamos em condições no original latino muitas frases célebres dos filósofos e os testículos da Bíblia.”"
+   },
+   {
+    "id": "d",
+    "text": "“Então Macunaíma pegou na primeira palavra-feia da coleção e jogou na cara de Piaimã. O palavrão bateu de rijo porém Venceslau Pietro Pietra nem se incomodou, direitinho elefante.”"
+   }
+  ],
+  "pages": [
+   10
+  ],
+  "statement": "As questões de 11 a 15 referem-se às obras literárias indicadas para este processo seletivo: MACUNAÍMA, de Mário de Andrade, e VILA DOS CONFINS, de Mário Palmério.\n\nLeia o seguinte comentário crítico sobre Macunaíma, de Mário de Andrade.\n\n“As palavras representam para Macunaíma verdadeiros brinquedos, instrumentos de troca que são manipulados conforme os interesses, signos vicários que preenchem os vazios e os brancos da linguagem. […] Macunaíma, revelando-se sempre forte em palavras e fraco em ações, ataca o gigante com injúrias, tomando as palavras ao pé da letra, como se essas fossem pedras.”\n\n(SOUZA, Eneida Maria de. A pedra mágica do discurso. Belo Horizonte: UFMG, 1988, p. 21; p. 102.)\n\nAssinale a alternativa em que a passagem exemplifica CORRETAMENTE o texto da ensaísta.",
+  "statementComplete": true
+ },
+ {
+  "number": 12,
+  "topicId": "por_lit_modernismo",
+  "subject": "Português",
+  "chapter": "Modernismo no Brasil: Primeira Geração",
+  "title": "A rapsódia do Brasil",
+  "concept": "Rapsódia é uma obra feita com pedaços de canções e lendas populares.",
+  "steps": [
+   "Pedro Nava lista as fontes: cancioneiro, lendas, gíria, folclore, Camões, Machado.",
+   "Macunaíma junta tudo isso: o oral e o escrito, o popular e o erudito. É A.",
+   "B: o livro valoriza o primitivo, e não o apaga.",
+   "C: o herói é “sem nenhum caráter”, cheio de defeitos. D: a obra usa, sim, recursos de outras épocas.",
+   "Alternativa A."
+  ],
+  "trap": "Marcar D pela palavra “nacionalista”. O livro mistura fontes do mundo todo.",
+  "retrieval": [
+   "O que é “herói sem jaça”?",
+   "De onde vem a palavra rapsódia?"
+  ],
+  "transfer": "Exercício autoral: uma música junta trechos de cantigas de roda. Ela se parece com uma rapsódia?",
+  "criteria": [
+   "Sim.",
+   "Junta cantos populares."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "construída a partir da combinação de uma infinidade de textos preexistentes, elaborados pela tradição oral ou escrita, popular ou erudita, europeia ou brasileira, retomando o processo compositivo da música popular, à maneira de uma rapsódia."
+   },
+   {
+    "id": "b",
+    "text": "organizada segundo elementos experimentalistas da vanguarda europeia, privilegiando a forma em detrimento do conteúdo, assim como privilegiando aspectos futuristas, que se sobrepõem ao caráter primitivo."
+   },
+   {
+    "id": "c",
+    "text": "estabelecida dentro de uma estética canônica dos princípios da tradição regionalista, dando ênfase a um herói sem jaça, símbolo de um ideal de brasilidade, estribado na coerência de comportamento."
+   },
+   {
+    "id": "d",
+    "text": "elaborada com o objetivo de dar início à produção literária modernista, esquivando-se de apropriar de recursos explorados em outras épocas, valorizando um vocabulário tipicamente nacionalista."
+   }
+  ],
+  "pages": [
+   10,
+   11
+  ],
+  "statement": "As questões de 11 a 15 referem-se às obras literárias indicadas para este processo seletivo: MACUNAÍMA, de Mário de Andrade, e VILA DOS CONFINS, de Mário Palmério.\n\nO médico e escritor Pedro Nava fez as seguintes observações sobre Mário de Andrade e sua obra:\n\n“Importante é conceber essa obra rabelaisiana […] incrustada dos cancioneiros portugueses, da poesia popular brasileira, das lendas da península, de gíria porca e neologismos límpidos, do folclore ameríndio brasileiro, de pureza e sacanagem, de Camões e de Machado de Assis, das duas Arcádias e do Bocage erótico e putanheiro. Importante é esse caldo de cultura onde fermentaria aquela anedota imensa e prodigiosa que será sempre rapsódia hino nacional desse Brasil que se congrega e separa, se junta e se despedaça [...].”\n\n(NAVA, Pedro. Beira-mar: memórias 4. Rio de Janeiro: José Olympio, 1979, p. 193.)\n\nEm síntese, com base no texto de Pedro Nava e na obra de Mário de Andrade, depreende-se que Macunaíma caracteriza-se por ser uma narrativa:",
+  "statementComplete": true
+ },
+ {
+  "number": 13,
+  "topicId": "por_lit_modernismo",
+  "subject": "Português",
+  "chapter": "Modernismo no Brasil: Primeira Geração",
+  "title": "A surra da macumba",
+  "concept": "Uma das doenças vem de feitiço, e não de bicho ou micróbio.",
+  "steps": [
+   "Em B, todos correm no palácio da rua Maranhão. É a casa do gigante Piaimã.",
+   "Ele passa mal porque Macunaíma pediu uma surra para ele na macumba. A causa é mágica.",
+   "A: o barbeiro passa a doença de Chagas. C: terçã maligna é malária.",
+   "D: erisipela é infecção de pele. As três têm causa natural.",
+   "Alternativa B."
+  ],
+  "trap": "Marcar D porque os remédios são populares. O tratamento é do povo, mas a doença é natural.",
+  "retrieval": [
+   "Onde fica o terreiro em Macunaíma?",
+   "Qual é o agente da doença de Chagas?"
+  ],
+  "transfer": "Exercício autoral: que parasita causa a terçã maligna?",
+  "criteria": [
+   "O Plasmodium falciparum.",
+   "É um tipo de malária."
+  ],
+  "difficulty": "hard",
+  "options": [
+   {
+    "id": "a",
+    "text": "“O perigo dos barbeiros, o meio pelo qual os malditos agiam e contrabandeavam a doença sem remédio, tudo isso ele havia explicado ao Maximino.” (PALMÉRIO, Mário. Vila dos confins.)"
+   },
+   {
+    "id": "b",
+    "text": "“Lá no palácio da rua Maranhão em São Paulo tinha um corre-corre sem parada. Vinham médicos veio a Assistência todos estavam desesperados.” (ANDRADE, Mário de. Macunaíma.)"
+   },
+   {
+    "id": "c",
+    "text": "“Paulo trabalhara de verdade. Doente, atacado da terçã maligna, não deixara de fazer uma visita ou um convite conveniente, e tudo a tempo e hora. Sebastião de Almeida, Neca Lourenço, Nélson, Raimundão…” (PALMÉRIO, Mário. Vila dos confins.)"
+   },
+   {
+    "id": "d",
+    "text": "“Foram ver e era a erisipa, doença comprida. Os manos trataram dele bem e traziam diariamente pra casa todos esses remédios pra erisipela que os vizinhos e conhecidos, todos esses brasileiros aconselhavam.” (ANDRADE, Mário de. Macunaíma.)"
+   }
+  ],
+  "pages": [
+   12
+  ],
+  "statement": "As questões de 11 a 15 referem-se às obras literárias indicadas para este processo seletivo: MACUNAÍMA, de Mário de Andrade, e VILA DOS CONFINS, de Mário Palmério.\n\nHá uma famosa frase do médico brasileiro Miguel Pereira (1871-1918), extraída de um discurso proferido em outubro de 1916, no qual ele se referiu à zona rural do país como “um imenso hospital”. As obras de Mário de Andrade e Mário Palmério abordam constantemente enfermidades de seus personagens, em função de males presentes no espaço brasileiro.\n\nAssinale a alternativa CORRETA em que a passagem exibe enfermidade cuja fonte independe de causas naturais.",
+  "statementComplete": true
+ },
+ {
+  "number": 14,
+  "topicId": "por_texto",
+  "subject": "Português",
+  "chapter": "Figuras de Linguagem",
+  "title": "O jaburu filósofo",
+  "concept": "Personificar é dar jeito de gente a um bicho.",
+  "steps": [
+   "Em D, João-Grande é um jaburu, uma ave. Ele é “solitário”, “filósofo”, “cheio de manias”.",
+   "Manias e filosofia são de gente. É personificação: D.",
+   "A e C fazem o contrário: comparam pessoas com bichos.",
+   "B só conta o desmaio de um homem.",
+   "Alternativa D."
+  ],
+  "trap": "Marcar A por ver muitos insetos. Ali são moças que parecem bichos.",
+  "retrieval": [
+   "Como se chama dar jeito de bicho a uma pessoa?",
+   "Que palavra mostra que João-Grande é metódico?"
+  ],
+  "transfer": "Exercício autoral: “O rio cantava baixinho.” Que figura é essa?",
+  "criteria": [
+   "Personificação.",
+   "Rio não canta."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "“Na chuva, viveram também bichinhos de tempo de chuva: aquela mocinha magra, alta, de capa verde-clara – tal e qual louva-a-deus; a outra, mais magra ainda, e de óculos – gafanhotinha nervosa, pula-pula; amarela, chumbada de pintinhas vermelhas, a capa da moça gorducha, pequetita, redondinha – joaninha assustada, medrosa dos besourões…”"
+   },
+   {
+    "id": "b",
+    "text": "“Que feio fizera: desmaiar daquele jeito!… Decerto se babara todo, dissera inconveniências. O Carrapato inteiro sabia da novidade: ‘–… o deputado teve um acesso, desacordou… congestão, solitária…’”"
+   },
+   {
+    "id": "c",
+    "text": "“O único a merecer a confiança do fazendeiro parecia ser o Xixi. Também aquele coitadinho, miudeza de fazer dó, a cara espantada de porquinho-da-índia… porqueirinha de homem…”"
+   },
+   {
+    "id": "d",
+    "text": "“João-Grande era um jaburu solitário, cheio de manias, filósofo. E sistemático: gostava só daquela lagoa, habitada de traíras e carás.”"
+   }
+  ],
+  "pages": [
+   10,
+   12
+  ],
+  "statement": "As questões de 11 a 15 referem-se às obras literárias indicadas para este processo seletivo: MACUNAÍMA, de Mário de Andrade, e VILA DOS CONFINS, de Mário Palmério.\n\nO romance de Mário Palmério valoriza o processo da personificação de animais e/ou da natureza.\n\nAssinale a alternativa em que há CORRETA exemplificação desse procedimento.",
+  "statementComplete": true
+ },
+ {
+  "number": 15,
+  "topicId": "por_lit_modernismo",
+  "subject": "Português",
+  "chapter": "Segunda Geração Modernista: Prosa",
+  "title": "O atentado ao deputado",
+  "concept": "O trecho diz qual é o incidente: um atentado.",
+  "steps": [
+   "Leia: “o atentado contra a minha vida”. Alguém tentou matar o deputado.",
+   "B fala da “tocaia ao deputado”. Tocaia é armar uma espera para atacar.",
+   "É o mesmo fato: B.",
+   "A conta a morte de Ritinha na balsa. C fala de título de eleitor. D conta uma caçada à onça.",
+   "Alternativa B."
+  ],
+  "trap": "Marcar A por ser a cena mais violenta. Quem fala no trecho é o deputado, sobre a própria vida.",
+  "retrieval": [
+   "Que crítica política o romance faz?",
+   "Quem é Paulo na história?"
+  ],
+  "transfer": "Exercício autoral: “Armaram-lhe uma emboscada na ponte.” Que palavra do livro tem esse sentido?",
+  "criteria": [
+   "Tocaia.",
+   "É o mesmo que emboscada."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "“E Paulo viu. Viu aquele horror acontecendo na balsa: o garrotão azulego precipitara-se no rio, arrastando no mergulho escachoante o vestido de sangue da Ritinha.”"
+   },
+   {
+    "id": "b",
+    "text": "“A notícia da tocaia ao deputado correra veloz por toda a região. Desnorteara os moradores da Vila. Dera coragem aos unionistas e largara confusão aos liberais.”"
+   },
+   {
+    "id": "c",
+    "text": "“Mas agora é preciso: a eleição vem aí, e o título de eleitor rende a estima do patrão, a gente vira pessoa. Acontece, também, que Pé-de-Meia não quer saber de histórias: é cabo eleitoral alistador de gente, pago por cabeça, e tem de mostrar serviço.”"
+   },
+   {
+    "id": "d",
+    "text": "\"– E vi a onça. A onça, não: os olhos dela, apertando-se, dilatando-se, mexendo. E, antes que eu pudesse calcular a distância em que se encontravam e enxergar o resto do corpo da onça, aqueles dois ovos de fogo se ergueram a um tempo só, que nem dois vaga-lumes gigantes que levantassem voo no mesmo instante e na mesma direção.”"
+   }
+  ],
+  "pages": [
+   10,
+   13
+  ],
+  "statement": "As questões de 11 a 15 referem-se às obras literárias indicadas para este processo seletivo: MACUNAÍMA, de Mário de Andrade, e VILA DOS CONFINS, de Mário Palmério.\n\nLeia o trecho de Vila dos Confins.\n\n“Comuniquei também esses graves incidentes da Vila dos Confins aos líderes do meu partido na Assembleia Legislativa e nas duas Casas do Congresso Nacional. Mas deixo principalmente nas mãos honradas dos senhores autoridades que são de Santa Rita, as efetivas providências para o esclarecimento do atentado contra a minha vida…”\n\n(PALMÉRIO, Mário. Vila dos confins. Rio de Janeiro: José Olympio, 1976, p. 222.)\n\nAssinale a alternativa CORRETA em que fica explicitado o incidente mencionado no texto.",
+  "statementComplete": true
+ },
+ {
+  "number": 16,
+  "topicId": "bio_metabolismo_energetico",
+  "subject": "Biologia",
+  "chapter": "Bioenergética: Fotossíntese e Quimiossíntese",
+  "title": "Hidrogênio tirado da água",
+  "concept": "Com a luz, a planta quebra a água: é a fotólise.",
+  "steps": [
+   "A placa usa o Sol e a água para fazer hidrogênio.",
+   "Na planta, a luz também quebra a água: saem O₂, elétrons e H⁺.",
+   "Isso acontece na fotofosforilação acíclica, na etapa clara. É C.",
+   "A e D são a etapa química, que fixa o CO₂. B: o NADP não é formado ali; ele recebe os hidrogênios e vira NADPH.",
+   "Alternativa C."
+  ],
+  "trap": "Marcar B por ligar hidrogênio a NADP. O nome do processo que quebra a água é outro.",
+  "retrieval": [
+   "Por que a fotofosforilação cíclica não solta O₂?",
+   "Em que parte do cloroplasto isso ocorre?"
+  ],
+  "transfer": "Exercício autoral: de onde vem o O₂ que a planta solta: da água ou do CO₂?",
+  "criteria": [
+   "Da água.",
+   "Sai na fotólise."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "ciclo de Calvin."
+   },
+   {
+    "id": "b",
+    "text": "formação do NADP."
+   },
+   {
+    "id": "c",
+    "text": "fotofosforilação acíclica."
+   },
+   {
+    "id": "d",
+    "text": "etapa de fixação do carbono."
+   }
+  ],
+  "pages": [
+   14
+  ],
+  "statement": "“Imagine um frasco de água onde está mergulhada uma placa de metal revestida com um material sintetizado em laboratório, que produz e armazena energia na forma do gás hidrogênio simplesmente por estar ao sol. “Estamos pensando num mundo em que a água seria o combustível”, diz o químico Jackson Megiatto, da Universidade Estadual de Campinas (Unicamp).”\n\n(GUIMARÃES, Maria. Fotossíntese artificial. Revista Pesquisa Fapesp.)\n\nApós a leitura e a análise do texto, é CORRETO afirmar que a proposta apresentada usou como base um processo da fotossíntese que ocorre no(a):",
+  "statementComplete": true
+ },
+ {
+  "number": 17,
+  "topicId": "bio_ecologia",
+  "subject": "Biologia",
+  "chapter": "Introdução à Ecologia",
+  "title": "A base da teia",
+  "concept": "No esquema, a diversidade genética liga espécies, populações e comunidades.",
+  "steps": [
+   "Siga as setas: a diversidade genética leva às comunidades, e elas se ligam aos ecossistemas.",
+   "Ela pesa nas relações do ecossistema. É D.",
+   "A: dentro de uma população há uma espécie só. Não há “riqueza de espécies” ali.",
+   "B: comunidade tem várias espécies. C: os fatores abióticos agem, sim, sobre os genes, pela seleção.",
+   "Alternativa D."
+  ],
+  "trap": "Marcar A. Riqueza de espécies se mede na comunidade, e não na população.",
+  "retrieval": [
+   "Por que pouca diversidade genética é perigosa?",
+   "Dê um exemplo de fator abiótico."
+  ],
+  "transfer": "Exercício autoral: todas as bananeiras de uma fazenda são clones. O que pode um fungo fazer?",
+  "criteria": [
+   "Matar todas.",
+   "Nenhuma é resistente."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "aumenta a riqueza de espécies dentro da população."
+   },
+   {
+    "id": "b",
+    "text": "favorece os indivíduos da espécie que forma a comunidade."
+   },
+   {
+    "id": "c",
+    "text": "independe da ação dos fatores abióticos que afetam o ecossistema."
+   },
+   {
+    "id": "d",
+    "text": "é um dos fatores preponderantes para inter-relação em um ecossistema."
+   }
+  ],
+  "pages": [
+   14
+  ],
+  "statement": "Analise a imagem. (Veja na figura.)\n\n(Mandala Ciência. Adaptado.)\n\nÉ CORRETO afirmar que a diversidade genética:",
+  "statementComplete": true
+ },
+ {
+  "number": 18,
+  "topicId": "bio_metabolismo_energetico",
+  "subject": "Biologia",
+  "chapter": "Proteínas: Enzimas",
+  "title": "O halo sem amido",
+  "concept": "O lugol fica azul-escuro onde há amido.",
+  "steps": [
+   "Em volta do fungo não ficou azul: ali não há mais amido.",
+   "Alguém quebrou o amido: uma enzima que o fungo soltou.",
+   "A enzima do amido é a amilase. É B.",
+   "Sacarase quebra sacarose. Peptidase quebra proteína. Nenhuma tira o amido.",
+   "Alternativa B."
+  ],
+  "trap": "Achar que o halo claro tem mais amido. É o contrário: o claro é onde ele acabou.",
+  "retrieval": [
+   "Por que o fungo solta a enzima para fora do corpo?",
+   "Onde há amilase em nós?"
+  ],
+  "transfer": "Exercício autoral: pingou lugol em uma batata. Que cor aparece?",
+  "criteria": [
+   "Azul-escura.",
+   "Batata tem amido."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "frutase."
+   },
+   {
+    "id": "b",
+    "text": "amilase."
+   },
+   {
+    "id": "c",
+    "text": "sacarase."
+   },
+   {
+    "id": "d",
+    "text": "peptidase."
+   }
+  ],
+  "pages": [
+   15
+  ],
+  "statement": "Analise a imagem abaixo que mostra o desenvolvimento de colônia de uma espécie de fungo filamentoso em uma placa de cultura.\n\n(SciELO. Adaptada.)\n\nApós o crescimento do fungo, foi adicionado o corante lugol no meio de cultura, em toda a extensão da placa. Observou-se que, após o acréscimo do lugol, o meio de cultura apresentou uma cor azul escura e formou-se um halo claro em torno da colônia de fungo, ou seja, nessa área não houve a coloração pelo lugol. Sabendo-se que o lugol detecta a presença de amido, é CORRETO afirmar que esses fungos produzem:",
+  "statementComplete": true
+ },
+ {
+  "number": 19,
+  "topicId": "bio_fisio_animal",
+  "subject": "Biologia",
+  "chapter": "Fisiologia da Excreção",
+  "title": "O corpo em um esquema",
+  "concept": "Leia o que a figura mostra, sistema por sistema.",
+  "steps": [
+   "O sistema tegumentar, a pele, envolve tudo. É um dos maiores órgãos do corpo. É A.",
+   "B: o sangue passa por todo o corpo, e não só por esses órgãos.",
+   "C: o desenho tem útero, tubas e ovários. É o sistema feminino.",
+   "D: as setas mostram também a entrada de alimento e de O₂, e não só excretas.",
+   "Alternativa A."
+  ],
+  "trap": "Marcar D. Entrar alimento não é excreta.",
+  "retrieval": [
+   "Que papéis a pele tem?",
+   "Por onde o corpo solta a ureia?"
+  ],
+  "transfer": "Exercício autoral: no esquema, que sistema solta CO₂?",
+  "criteria": [
+   "O respiratório.",
+   "Pela expiração."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "o sistema tegumentar é considerado um dos maiores órgãos do organismo."
+   },
+   {
+    "id": "b",
+    "text": "o sangue circula somente pelo coração, pulmão, rins, intestino e esôfago."
+   },
+   {
+    "id": "c",
+    "text": "o sistema genital representado é sistema reprodutor masculino."
+   },
+   {
+    "id": "d",
+    "text": "as setas indicam a entrada e a saída de excretas celulares."
+   }
+  ],
+  "pages": [
+   16
+  ],
+  "statement": "Analise a imagem. (Veja na figura.)\n\nCom base nas informações apresentadas na imagem e em seus conhecimentos, é CORRETO afirmar que:",
+  "statementComplete": true
+ },
+ {
+  "number": 20,
+  "topicId": "bio_ecologia",
+  "subject": "Biologia",
+  "chapter": "Ciclo Hidrológico e Poluição da Água",
+  "title": "Dentro do aterro",
+  "concept": "O aterro sanitário recolhe o gás e o chorume.",
+  "steps": [
+   "O chorume é o líquido do lixo. Ele tem muita matéria orgânica.",
+   "Tratado e sem metais pesados, pode virar adubo. É D.",
+   "A: o gás é metano e pode virar energia.",
+   "B: o cheiro atrai urubus. C: a camada impermeável protege o lençol freático.",
+   "Alternativa D."
+  ],
+  "trap": "Marcar C pensando em lixão. O aterro tem manta que segura o líquido.",
+  "retrieval": [
+   "Qual é a diferença entre lixão e aterro?",
+   "Por que os metais pesados são um perigo na horta?"
+  ],
+  "transfer": "Exercício autoral: que gás do aterro serve de combustível?",
+  "criteria": [
+   "O metano.",
+   "CH₄."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "O gás produzido não pode ser utilizado como fonte de energia."
+   },
+   {
+    "id": "b",
+    "text": "O mau cheiro é de tamanha proporção que afasta urubus e pequenos animais."
+   },
+   {
+    "id": "c",
+    "text": "Ocorre uma aceleração da contaminação dos lençóis freáticos superficial e profundo."
+   },
+   {
+    "id": "d",
+    "text": "O líquido produzido pode ser utilizado como fertilizante se não contiver metais pesados."
+   }
+  ],
+  "pages": [
+   17
+  ],
+  "statement": "Analise a imagem. (Veja na figura.)\n\nCom base nas informações presentes na imagem e em seus conhecimentos, é CORRETO afirmar:",
+  "statementComplete": true
+ },
+ {
+  "number": 21,
+  "topicId": "bio_fisio_animal",
+  "subject": "Biologia",
+  "chapter": "Coordenação Endócrina II",
+  "title": "Queda rápida, queda lenta",
+  "concept": "Na menopausa o hormônio cai depressa. Na andropausa cai devagar.",
+  "steps": [
+   "A curva B despenca perto dos 50 anos: é o estrógeno, na menopausa.",
+   "A curva A desce aos poucos: é a testosterona, na andropausa. É A.",
+   "B: sem estrógeno, os osteoclastos tiram mais osso. Isso é osteoporose, e não melhora.",
+   "C: o homem idoso ainda faz espermatozoides. D: o HCG é hormônio da gravidez.",
+   "Alternativa A."
+  ],
+  "trap": "Marcar C. Na curva A, o hormônio cai, mas não chega a zero.",
+  "retrieval": [
+   "Por que a menopausa traz risco de osteoporose?",
+   "Que órgão faz a testosterona?"
+  ],
+  "transfer": "Exercício autoral: um teste de farmácia deu positivo. Que hormônio ele achou?",
+  "criteria": [
+   "O HCG.",
+   "Vem do embrião."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "a curva A corresponde ao gráfico de acompanhamento na andropausa e a curva B, na menopausa."
+   },
+   {
+    "id": "b",
+    "text": "a evolução mostrada na curva B pode levar a uma melhora da função dos osteoclastos."
+   },
+   {
+    "id": "c",
+    "text": "os dados apresentados na curva A mostram uma evolução para a total esterilidade."
+   },
+   {
+    "id": "d",
+    "text": "o hormônio dosado na curva B é gonadotrofina coriônica (HCG)."
+   }
+  ],
+  "pages": [
+   17
+  ],
+  "statement": "A imagem foi construída com dados obtidos após dosagens dos hormônios sexuais feminino e masculino, em diferentes faixas etárias, até o período de menopausa e andropausa. (Veja na figura. O eixo horizontal mostra a idade, em anos.)\n\nCom base nos dados apresentados e em seus conhecimentos, é CORRETO afirmar que:",
+  "statementComplete": true
+ },
+ {
+  "number": 22,
+  "topicId": "bio_fisio_animal",
+  "subject": "Biologia",
+  "chapter": "Sangue e Imunologia",
+  "title": "Quem chega primeiro",
+  "concept": "O neutrófilo é o primeiro a atacar na infecção aguda.",
+  "steps": [
+   "A célula 4 é o neutrófilo. Ele engole bactérias.",
+   "Na infecção aguda, o número dele no sangue sobe. É D.",
+   "A: a hemácia (1) não tem núcleo no sangue.",
+   "B: o linfócito (6) não tem grânulos como o eosinófilo (3). C: linfócitos estão sempre no sangue.",
+   "Alternativa D."
+  ],
+  "trap": "Marcar C por ligar linfócito a infecção. Eles sobem mais em infecção por vírus e nunca somem.",
+  "retrieval": [
+   "O que o eosinófilo combate?",
+   "O que o monócito vira ao sair do sangue?"
+  ],
+  "transfer": "Exercício autoral: um exame mostra muitos neutrófilos. O que o médico suspeita?",
+  "criteria": [
+   "Infecção aguda.",
+   "Em geral, por bactéria."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "1 é encontrada, na sua maioria, no sangue, na forma nucleada."
+   },
+   {
+    "id": "b",
+    "text": "3 apresenta grânulos citoplasmáticos semelhantes à de número 6."
+   },
+   {
+    "id": "c",
+    "text": "6 somente é detectada no sangue, no caso de infecção bacteriana."
+   },
+   {
+    "id": "d",
+    "text": "4 encontra-se em maior quantidade no sangue, no caso de infecção aguda."
+   }
+  ],
+  "pages": [
+   18
+  ],
+  "statement": "Analise a imagem: ela mostra a origem das células do sangue. (Veja na figura.)\n\n1. Eritrócitos; 2. Basófilo; 3. Eosinófilo; 4. Neutrófilo; 5. Monócito; 6. Linfócito.\n\nCom base nas informações da imagem, é CORRETO afirmar que a célula de número:",
+  "statementComplete": true
+ },
+ {
+  "number": 23,
+  "topicId": "bio_codigo_genetico_sintese",
+  "subject": "Biologia",
+  "chapter": "Divisão Celular",
+  "title": "Metade nos esporos",
+  "concept": "O esporo nasce da meiose: tem metade dos cromossomos.",
+  "steps": [
+   "Coffea arabica tem 44. Metade: 22 no esporo.",
+   "Coffea canephora tem 22. Metade: 11.",
+   "É B.",
+   "A: a canephora é diploide e tem 2 alelos por gene, e não 4. C: o cruzamento daria um triploide, com 33, em geral estéril. D: a canephora dá frutos, só não se fecunda sozinha.",
+   "Alternativa B."
+  ],
+  "trap": "Achar que esporo de planta tem o número inteiro. Nas plantas, a meiose forma esporos.",
+  "retrieval": [
+   "Por que um triploide costuma ser estéril?",
+   "Na autofecundação, os filhos são todos iguais?"
+  ],
+  "transfer": "Exercício autoral: uma planta tem 2n = 20. Quantos cromossomos tem o grão de pólen?",
+  "criteria": [
+   "10.",
+   "É n."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "Coffea arabica e Coffea canephora apresentam para cada característica pela herança mendeliana, pelo menos, 4 pares de genes."
+   },
+   {
+    "id": "b",
+    "text": "Coffea arabica apresenta na célula do esporo 22 cromossomos e Coffea canephora, 11 cromossomos."
+   },
+   {
+    "id": "c",
+    "text": "Coffea arabica ao cruzar com a Coffea canephora pode produzir descendentes férteis sem a interferência humana."
+   },
+   {
+    "id": "d",
+    "text": "Coffea arabica, ao se autocruzar, produz frutos todos geneticamente iguais, e Coffea canephora não produz frutos."
+   }
+  ],
+  "pages": [
+   18
+  ],
+  "statement": "Atualmente o café é cultivado em 54 países e existem cerca de 25 espécies, mas apenas duas têm interesse econômico. São elas: Coffea arabica - tetraploide, possui 44 cromossomos e é autofértil e Coffea canephora - diploide, possui 22 cromossomos e é autoestéril.\n\n(MARCELINA, C.; COUTO, C. Sou barista. São Paulo: Senac, 2018. Adaptado.)\n\nCom base nas informações apresentadas, é CORRETO afirmar que:",
+  "statementComplete": true
+ },
+ {
+  "number": 24,
+  "topicId": "bio_microbiologia",
+  "subject": "Biologia",
+  "chapter": "Vírus",
+  "title": "O fago que se esconde",
+  "concept": "No ciclo lisogênico, o DNA do vírus entra no DNA da bactéria.",
+  "steps": [
+   "O texto diz: “integram seus genomas aos dela”.",
+   "Isso é o ciclo lisogênico. É A.",
+   "B: vírus não é célula.",
+   "C: não servem de alimento. D: fagos só atacam bactérias.",
+   "Alternativa A."
+  ],
+  "trap": "Trocar os ciclos. No lítico, o vírus se copia logo e estoura a célula.",
+  "retrieval": [
+   "O que é um profago?",
+   "Como os fagos podem ajudar contra bactérias resistentes?"
+  ],
+  "transfer": "Exercício autoral: a bactéria se divide com o DNA do fago dentro. O que as filhas recebem?",
+  "criteria": [
+   "O DNA do fago também.",
+   "Ele é copiado junto."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "podem fazer o ciclo denominado lisogênico."
+   },
+   {
+    "id": "b",
+    "text": "são células que infectam outras células."
+   },
+   {
+    "id": "c",
+    "text": "servem de alimento para as bactérias."
+   },
+   {
+    "id": "d",
+    "text": "podem infectar células humanas."
+   }
+  ],
+  "pages": [
+   19
+  ],
+  "statement": "“Quando certos fagos infectam uma bactéria, eles integram seus genomas aos dela”.\n\n(Scientific American, ano 20, n. 26, 2021.)\n\nEm relação aos fagos, é CORRETO afirmar que:",
+  "statementComplete": true
+ },
+ {
+  "number": 25,
+  "topicId": "bio_genetica",
+  "subject": "Biologia",
+  "chapter": "Herança Sexual",
+  "title": "O azul não está no X",
+  "concept": "Gene em autossomo atinge homens e mulheres do mesmo jeito.",
+  "steps": [
+   "O gene do azul está no cromossomo 7, que não é sexual.",
+   "Então a chance é igual para os dois sexos. É C.",
+   "A diz que o azul está nos cromossomos sexuais: errado.",
+   "B: vermelho e verde estão no X, e o problema é mais comum em homens. D: o homem recebe o X da mãe, e não do pai.",
+   "Alternativa C."
+  ],
+  "trap": "Marcar D. O pai dá o Y ao filho homem. O X vem da mãe.",
+  "retrieval": [
+   "Por que as mulheres têm menos daltonismo?",
+   "Que células da retina veem no escuro?"
+  ],
+  "transfer": "Exercício autoral: a mãe é daltônica e o pai não. Como são os filhos homens?",
+  "criteria": [
+   "Todos daltônicos.",
+   "Recebem o X dela."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "os genes que codificam para opsinas azul residem nos cromossomos sexuais, sendo mais comuns mutações desse gene em indivíduos do sexo feminino."
+   },
+   {
+    "id": "b",
+    "text": "mutações nos genes das opsinas vermelha e verde são mais comuns em indivíduos do sexo feminino que em indivíduos do sexo masculino."
+   },
+   {
+    "id": "c",
+    "text": "indivíduos de ambos os sexos apresentam a mesma chance de serem acometidos por uma mutação no gene da opsina sensível ao azul."
+   },
+   {
+    "id": "d",
+    "text": "para um indivíduo do sexo masculino apresentar a mutação nas opsinas vermelha e verde, ele herdou o gene do pai."
+   }
+  ],
+  "pages": [
+   19
+  ],
+  "statement": "Entre os muitos genes do cromossomo X, há dois que especificam a síntese de opsinas, proteínas sensíveis às cores localizadas nos cones. Os cones estão localizados na retina e são células com detectores cromáticos. Há um terceiro gene para opsinas, mas este reside no cromossomo 7. Os genes que codificam a proteína para a percepção das cores vermelho e verde se localizam no cromossomo X, e a proteína para a cor azul localiza-se no cromossomo 7.\n\n(FRANCIS, R. C. Epigenética. Rio de Janeiro: Zahar, 2015. Adaptado.)\n\nEm relação à mutação nos genes das opsinas, é CORRETO afirmar que:",
+  "statementComplete": true
+ },
+ {
+  "number": 26,
+  "topicId": "bio_biotecnologia",
+  "subject": "Biologia",
+  "chapter": "Biotecnologia",
+  "title": "Gêmeos iguais, corpos diferentes",
+  "concept": "A epigenética liga e desliga genes sem mudar o DNA.",
+  "steps": [
+   "Gêmeos monozigóticos têm o mesmo DNA: genótipo igual.",
+   "Al e Bo têm aparências diferentes: fenótipo diferente.",
+   "É B.",
+   "A inverte os termos. C e D contrariam o texto.",
+   "Alternativa B."
+  ],
+  "trap": "Trocar genótipo por fenótipo. Fenótipo é o que aparece.",
+  "retrieval": [
+   "O que é metilação do DNA?",
+   "O ambiente pode mudar o fenótipo?"
+  ],
+  "transfer": "Exercício autoral: duas mudas clones crescem uma no sol e outra na sombra. O que muda?",
+  "criteria": [
+   "O fenótipo.",
+   "O genótipo é o mesmo."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "o fenótipo é igual e o genótipo é diferente."
+   },
+   {
+    "id": "b",
+    "text": "o fenótipo é diferente e o genótipo é igual."
+   },
+   {
+    "id": "c",
+    "text": "o fenótipo e o genótipo são diferentes."
+   },
+   {
+    "id": "d",
+    "text": "o fenótipo e o genótipo são iguais."
+   }
+  ],
+  "pages": [
+   20
+  ],
+  "statement": "Al e Bo são gêmeos monozigóticos. Al era um típico jovem do sexo masculino e Bo parecia mais um pré-adolescente com músculos pouco desenvolvidos, sem um fio de barba e de voz fina.\n\n(FRANCIS, R. C. Epigenética. Rio de Janeiro: Zahar, 2015. Adaptado.)\n\nSabendo-se que as diferenças entre os dois são de natureza epigenética, é CORRETO afirmar que:",
+  "statementComplete": true
+ },
+ {
+  "number": 27,
+  "topicId": "bio_fisio_animal",
+  "subject": "Biologia",
+  "chapter": "Sangue e Imunologia",
+  "title": "Exercício e defesa",
+  "concept": "Exercício regular ajuda a defesa. Exercício demais atrapalha.",
+  "steps": [
+   "Quem se exercita sempre, na medida certa, libera endorfina. Ela traz bem-estar e ajuda a defesa.",
+   "É C.",
+   "A diz o contrário: que causa infecção.",
+   "B: cortisol alto e por muito tempo baixa a defesa. D: voltar sem preparo aumenta as lesões.",
+   "Alternativa C."
+  ],
+  "trap": "Marcar B. O cortisol é usado até como remédio para frear a defesa.",
+  "retrieval": [
+   "Que glândula faz o cortisol?",
+   "O que é o overtraining?"
+  ],
+  "transfer": "Exercício autoral: por que o corticoide pode facilitar infecções?",
+  "criteria": [
+   "Ele baixa a imunidade.",
+   "Age como o cortisol."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "exercícios físicos regulares contribuem muito para o desenvolvimento de infecções respiratórias, no indivíduo."
+   },
+   {
+    "id": "b",
+    "text": "a liberação de adrenalina e cortisol ligados ao estresse físico auxilia o funcionamento das células de defesa."
+   },
+   {
+    "id": "c",
+    "text": "um indivíduo ao realizar exercícios físicos regulares, libera endorfina auxiliando o sistema imune."
+   },
+   {
+    "id": "d",
+    "text": "o retorno forçado dos atletas sem o preparo mínimo leva à diminuição das lesões durante o treino."
+   }
+  ],
+  "pages": [
+   20
+  ],
+  "statement": "O mundo esportivo deixou de ser o mesmo depois que a OMS declarou oficialmente a pandemia do novo coronavírus em março de 2020. Num esforço para se reduzir o contágio da covid-19, grandes eventos, como os Jogos Olímpicos tiveram que ser adiados, e competições foram paralisadas ou canceladas, resultando em prejuízos financeiros e atléticos gigantescos.\n\n(PROTA, L. O peso da covid-19 em atletas de alto rendimento. Ciência Hoje, jul. 2021.)\n\nEstudos desenvolvidos com atletas de alto rendimento e a pandemia do novo coronavírus apontam aspectos já consagrados pelos estudos da fisiologia do corpo humano.\n\nEm relação a esses conhecimentos, é CORRETO afirmar que:",
+  "statementComplete": true
+ },
+ {
+  "number": 28,
+  "topicId": "bio_fisio_animal",
+  "subject": "Biologia",
+  "chapter": "Coordenação Endócrina II",
+  "title": "O iodo da tireoide",
+  "concept": "Os hormônios da tireoide, T3 e T4, têm iodo.",
+  "steps": [
+   "T3 e T4 mandam no ritmo do corpo: o metabolismo geral.",
+   "Pouco hormônio: tudo fica lento. Muito: tudo fica rápido. É A.",
+   "B é papel da insulina.",
+   "C é do sistema nervoso autônomo. D é do fígado e dos rins.",
+   "Alternativa A."
+  ],
+  "trap": "Marcar B por pensar em energia. Quem põe glicose na célula é a insulina.",
+  "retrieval": [
+   "Por que a falta de iodo faz a tireoide crescer?",
+   "Por que o bócio era comum longe do mar?"
+  ],
+  "transfer": "Exercício autoral: a pessoa emagrece, tem calor e o coração acelera. Hipo ou hipertireoidismo?",
+  "criteria": [
+   "Hipertireoidismo.",
+   "O metabolismo está alto."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "no metabolismo geral do corpo."
+   },
+   {
+    "id": "b",
+    "text": "na captação de glicose no sangue."
+   },
+   {
+    "id": "c",
+    "text": "nas funções involuntárias do corpo."
+   },
+   {
+    "id": "d",
+    "text": "no controle das excretas nitrogenadas."
+   }
+  ],
+  "pages": [
+   21
+  ],
+  "statement": "Antigamente era comum visualizarmos, em regiões distantes da área litorânea, pessoas com bócio, denominadas popularmente de papudas. Devido a esse fato, o sal passou obrigatoriamente a ser iodado.\n\nÉ CORRETO afirmar que o indivíduo com deficiência ou aumento do hormônio que possui o iodo em sua composição deve apresentar disfunções principalmente:",
+  "statementComplete": true
+ },
+ {
+  "number": 29,
+  "topicId": "bio_fisio_animal",
+  "subject": "Biologia",
+  "chapter": "Fisiologia da Excreção",
+  "title": "A ureia que segura água",
+  "concept": "A ureia deixa o interior do rim concentrado e puxa a água de volta.",
+  "steps": [
+   "Parte da ureia volta do túbulo para a medula do rim.",
+   "A medula fica mais concentrada. Por osmose, a água volta para o corpo. É D.",
+   "A: o sangue arterial sai do ventrículo esquerdo. C: a aldosterona retém sódio e água, e a pressão sobe.",
+   "B: sem ADH, a pessoa urina mais e perde água.",
+   "Alternativa D."
+  ],
+  "trap": "Ver a ureia só como lixo. O rim a usa antes de jogar fora.",
+  "retrieval": [
+   "O que o álcool faz com o ADH?",
+   "No esquema, o que a água a mais faz com a concentração?"
+  ],
+  "transfer": "Exercício autoral: depois de suar muito, o ADH sobe ou desce?",
+  "criteria": [
+   "Sobe.",
+   "O corpo guarda água."
+  ],
+  "difficulty": "hard",
+  "options": [
+   {
+    "id": "a",
+    "text": "o aumento da pressão ocorre no bombeamento do sangue arterial no ventrículo direito."
+   },
+   {
+    "id": "b",
+    "text": "a inibição do hormônio ADH faz com que ocorra um aumento do volume de água interno."
+   },
+   {
+    "id": "c",
+    "text": "o hormônio aldosterona leva à diminuição da pressão arterial."
+   },
+   {
+    "id": "d",
+    "text": "a ureia auxilia na reabsorção de água no corpo."
+   }
+  ],
+  "pages": [
+   21
+  ],
+  "statement": "Analise o esquema. (Veja na figura.)\n\n(MORIN, E. A religação dos saberes. Rio de Janeiro: Bertrand Brasil, 2013. Adaptado.)\n\nEm relação às informações apresentadas no esquema acima e em seus conhecimentos, é CORRETO afirmar que:",
+  "statementComplete": true
+ },
+ {
+  "number": 30,
+  "topicId": "bio_microbiologia",
+  "subject": "Biologia",
+  "chapter": "Procariotos",
+  "title": "A peste como arma",
+  "concept": "A peste é causada por uma bactéria.",
+  "steps": [
+   "O agente é a Yersinia pestis, passada pela pulga do rato.",
+   "Bactéria tem uma célula só e não tem núcleo: procariota. É B.",
+   "A seria um protozoário.",
+   "C seria um vírus. D seria um verme.",
+   "Alternativa B."
+  ],
+  "trap": "Pensar na pulga e marcar D. A pulga só leva a bactéria.",
+  "retrieval": [
+   "Por que a peste matou tanto na Idade Média?",
+   "Como ela se trata hoje?"
+  ],
+  "transfer": "Exercício autoral: qual é o vetor e qual é o agente da peste?",
+  "criteria": [
+   "Pulga.",
+   "Yersinia pestis."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "unicelular eucariota."
+   },
+   {
+    "id": "b",
+    "text": "unicelular procariota."
+   },
+   {
+    "id": "c",
+    "text": "acelular, endoparasita."
+   },
+   {
+    "id": "d",
+    "text": "pluricelular, heterótrofo."
+   }
+  ],
+  "pages": [
+   22
+  ],
+  "statement": "Quando a humanidade se depara com algo terrivelmente perigoso, uma resposta comum é usar isso contra os outros. A peste não é uma exceção. O primeiro uso documentado da peste como arma foi em Kaffa, em 1346, quando o exército que cercava Tartar catapultou os corpos de vítimas da praga sobre as paredes da cidade, a fim de infectar seus habitantes. Isso foi usado mais recentemente pelo exército japonês na Segunda Guerra Mundial: eles lançaram potes de porcelana cheios de pulgas infectadas pela praga em cidades chinesas, o que causou milhares de casos de praga.\n\n(ROONEY, A. A história da medicina. São Paulo: M. Books, 2013, p. 61.)\n\nEm relação ao agente causador da doença documentada acima, é CORRETO afirmar que é:",
+  "statementComplete": true
+ },
+ {
+  "number": 31,
+  "topicId": "qui_equilibrio",
+  "subject": "Química",
+  "chapter": "Equilíbrios Iônicos",
+  "title": "As fichas do hidrogênio",
+  "concept": "Leia cada alternativa até o fim: um erro já derruba.",
+  "steps": [
+   "A: o que muda no número de nêutrons são isótopos, e não alótropos. Cai.",
+   "B: no modelo de Rutherford entraram partículas alfa e ouro, e não hidrogênio. Cai.",
+   "D: no Sol acontece fusão, e não fissão. Cai.",
+   "C: tudo certo. Quebrar a água em íons absorve calor; por isso, mais calor forma mais H⁺.",
+   "Alternativa C."
+  ],
+  "trap": "Não ver a troca de fissão por fusão em D. Fusão junta núcleos; fissão parte.",
+  "retrieval": [
+   "Quais são os três isótopos do hidrogênio?",
+   "Por que o pH da água pura cai a 60 °C?"
+  ],
+  "transfer": "Exercício autoral: a água a 60 °C tem pH 6,5. Ela é ácida?",
+  "criteria": [
+   "Não.",
+   "[H⁺] = [OH⁻]: é neutra."
+  ],
+  "difficulty": "hard",
+  "options": [
+   {
+    "id": "a",
+    "text": "Apresenta vários alótropos, cuja diferença se encontra no número de partículas neutras presentes; reage explosivamente com flúor, mesmo no escuro e a baixas temperaturas; pode ser encontrado em 3 estados de oxidação e com função redutora em reações como CO₂ + 2 H₂ → CH₃OH."
+   },
+   {
+    "id": "b",
+    "text": "Contém apenas 1 elétron em sua estrutura, localizado no primeiro nível energético; é o único elemento a não possuir nêutrons em um de seus átomos; teve participação na criação do modelo atômico de Rutherford e uso em balões e dirigíveis devido a sua baixíssima densidade."
+   },
+   {
+    "id": "c",
+    "text": "Tem como símbolo H; D como um de seus átomos; H₂ como uma das moléculas; H₂(g) como uma substância pura simples; na ionização da água, um aquecimento aumenta a formação de H⁺(aq) num processo endotérmico de ΔH maior que zero."
+   },
+   {
+    "id": "d",
+    "text": "Possui a característica de iluminar e aquecer o universo através de uma reação de fissão termonuclear que ocorre com seus núcleos atômicos; provavelmente, se encontra presente na maioria das estrelas, sendo um subproduto da eletrólise do NaCl aquoso."
+   }
+  ],
+  "pages": [
+   23
+  ],
+  "statement": "O hidrogênio exerceu um importante papel na história da Química, participando de muitas reações e fazendo parte de diversos conceitos, fatos e experimentos.\n\nEm relação ao hidrogênio, assinale a alternativa CORRETA.",
+  "statementComplete": true
+ },
+ {
+  "number": 32,
+  "topicId": "qui_inorganica",
+  "subject": "Química",
+  "chapter": "Química Inorgânica",
+  "title": "Prata elétrica",
+  "concept": "Metal alcalino com água dá base e gás hidrogênio.",
+  "steps": [
+   "K + H₂O → KOH + ½ H₂. O gás sai e faz o metal andar na água.",
+   "O calor acende o hidrogênio: H₂ + ½ O₂ → H₂O. Daí o fogo.",
+   "É A.",
+   "B forma KH e H₂O₂, o que não ocorre. C traz H⁺ como gás. D forma óxido, e não a base.",
+   "Alternativa A."
+  ],
+  "trap": "Achar que quem queima é a água. Quem queima é o hidrogênio que saiu dela.",
+  "retrieval": [
+   "Por que a chama é violeta?",
+   "Por que o potássio fica guardado em querosene?"
+  ],
+  "transfer": "Exercício autoral: complete: 2 Na + 2 H₂O → 2 NaOH + ?",
+  "criteria": [
+   "H₂.",
+   "Um mol."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "K(s) + H₂O(l) → KOH(aq) + 1/2 H₂(g) e H₂(g) + 1/2 O₂(g) → H₂O(g)."
+   },
+   {
+    "id": "b",
+    "text": "K(s) + H₂O(l) → KH(aq) + OH(aq) e H₂(g) + O₂(g) → H₂O₂(l)."
+   },
+   {
+    "id": "c",
+    "text": "K(s) + H₂O(l) → KOH(aq) + H⁺(g) e 2 H⁺(g) + 1/2 O₂(g) → H₂O(g)."
+   },
+   {
+    "id": "d",
+    "text": "K(s) + H₂O(l) → K₂O(aq) + H₂(g) e H₂(g) + 1/2 O₂(g) → H₂O(g)."
+   }
+  ],
+  "pages": [
+   23
+  ],
+  "statement": "“Por este tempo, eu era estudante de química. Um dia empalmamos no laboratório um pedacinho de potássio, metal brilhante como prata e mole como cera, que se inflama, ao contato da água – e saímos para a rua, em charola, dispostas a fazer milagres... […] encontramos um grupo de velhos, a quem um dos meus colegas desafiou, apostando que seria capaz de fazer fogo dentro d’água.\n\nTrouxeram uma bacia cheia e, no meio da curiosidade geral, o fragmento de potássio ziguezagueou, boiando nela, crepitando e ardendo com a sua bela flama violácea. Os homens estavam pasmos. O mais idoso fez o sinal da cruz.\n\nNisto, o Joaquim Palhaço, o sábio do grupo, que não dera mostra de espanto, […] examinou detidamente o metal que sobrara e exclamou repreensivo, olhando para nós com ar importante de superioridade: – Ora, moços! Vocês querem brincar com a gente… Isto é prata elétrica!”\n\n(COUSIN, Almeida. “Prata elétrica”. In: Cartões a Lálace. Vitória: Fundação Ceciliano Abel de Almeida, 1984, p. 65.)\n\nAs equações correspondentes ao fenômeno descrito podem ser CORRETAMENTE representadas na alternativa:",
+  "statementComplete": true
+ },
+ {
+  "number": 33,
+  "topicId": "qui_inorganica",
+  "subject": "Química",
+  "chapter": "Química Inorgânica",
+  "title": "O arroz no saleiro",
+  "concept": "Algumas substâncias puxam água do ar.",
+  "steps": [
+   "O sal de cozinha tem um pouco de outras substâncias que puxam a umidade, como o cloreto de magnésio.",
+   "Com água, o sal gruda e entope o furo.",
+   "O arroz puxa essa água antes. É D.",
+   "A: não é o tamanho do grão que resolve. B: o arroz não dissolve nada. C: não é para encher.",
+   "Alternativa D."
+  ],
+  "trap": "Marcar B. Dissolver é papel de líquido; o arroz só absorve a água.",
+  "retrieval": [
+   "O que é uma substância higroscópica?",
+   "Para que serve o saquinho que vem na caixa de sapato?"
+  ],
+  "transfer": "Exercício autoral: que substância do saquinho puxa água?",
+  "criteria": [
+   "A sílica-gel.",
+   "Ela absorve a umidade."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "impede o entupimento do saleiro devido ao seu grau de agregação."
+   },
+   {
+    "id": "b",
+    "text": "dissolve substâncias presentes no sal que poderiam entupir o saleiro."
+   },
+   {
+    "id": "c",
+    "text": "aumenta o volume de sal a fim de manter o saleiro constantemente cheio."
+   },
+   {
+    "id": "d",
+    "text": "absorve água, evitando que a substância presente no sal possa entupir o saleiro."
+   }
+  ],
+  "pages": [
+   24
+  ],
+  "statement": "É costume, nos restaurantes, a colocação de grãos de arroz nos saleiros. É CORRETO afirmar que a razão disso é que o arroz:",
+  "statementComplete": true
+ },
+ {
+  "number": 34,
+  "topicId": "qui_oxirreducao",
+  "subject": "Química",
+  "chapter": "Química Ambiental",
+  "title": "Do enxofre ao ácido",
+  "concept": "O enxofre queima, vira SO₂, depois SO₃, e com água vira ácido.",
+  "steps": [
+   "1 é o enxofre: S + O₂ → SO₂. É o 2.",
+   "SO₂ com mais O₂ dá SO₃, o 3.",
+   "SO₃ + H₂O → H₂SO₄, o 4: ácido forte, que baixa o pH a 4. É C.",
+   "D: o ácido carbônico é fraco; só ele deixa a chuva com pH 5,6. B pede raio ou motor quente para juntar N₂ e O₂. A não é poluente comum.",
+   "Alternativa C."
+  ],
+  "trap": "Marcar B, que também é chuva ácida. Nas regiões industriais, a maior fonte é o enxofre do carvão e do óleo.",
+  "retrieval": [
+   "Por que toda chuva já é um pouco ácida?",
+   "Que dano a chuva ácida faz ao mármore?"
+  ],
+  "transfer": "Exercício autoral: que óxido forma o ácido nítrico com a água?",
+  "criteria": [
+   "O NO₂.",
+   "Forma HNO₃ e HNO₂."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "Cl₂(g) – Cl₂O – Cl₂O₃ – HClO₂(l)."
+   },
+   {
+    "id": "b",
+    "text": "N₂(g) – NO(g) – NO₂(g) – HNO₃(l)."
+   },
+   {
+    "id": "c",
+    "text": "S(s) – SO₂(g) – SO₃(g) – H₂SO₄(aq)."
+   },
+   {
+    "id": "d",
+    "text": "C(s) – O₂(g) – CO₂(g) – H₂CO₃(aq)."
+   }
+  ],
+  "pages": [
+   24
+  ],
+  "statement": "Este esquema apresenta diversas reações, omitindo alguns reagentes, para a formação de uma substância (4) responsável pela “chuva ácida” de pH próximo a 4, principalmente em regiões industriais. (Veja na figura.)\n\nÉ CORRETO afirmar que as espécies químicas presentes em 1, 2, 3 e 4 são, respectivamente:",
+  "statementComplete": true
+ },
+ {
+  "number": 35,
+  "topicId": "qui_termoquimica",
+  "subject": "Química",
+  "chapter": "Termoquímica II",
+  "title": "Um número errado em cada uma",
+  "concept": "Confira as contas de cada alternativa.",
+  "steps": [
+   "A: 460 g de etanol são 10 mol. Gastam 30 mol de O₂, 750 L, e não 75 L. Dupla ligação também não vale o dobro.",
+   "C: 1 kg subindo 30 °C pede 30.000 cal nos dois casos. Não muda.",
+   "D: 1.170 ÷ 3 = 390, mas em kJ, e não em J.",
+   "Sobra B: a molécula de água segura mais energia que as do ar. O ar úmido tira mais calor da pele e parece mais frio.",
+   "Alternativa B."
+  ],
+  "trap": "Parar em D, porque o 390 está certo. Olhe a unidade: kJ virou J.",
+  "retrieval": [
+   "Por que a C=C não vale o dobro da C–C?",
+   "Quantos gramas de CO₂ saem de 10 mol de etanol?"
+  ],
+  "transfer": "Exercício autoral: quantas calorias aquecem 200 g de água em 10 °C?",
+  "criteria": [
+   "200 · 1 · 10.",
+   "2.000 cal."
+  ],
+  "difficulty": "hard",
+  "options": [
+   {
+    "id": "a",
+    "text": "em uma ligação carbono – carbono simples (C – C), sendo seu valor de 350,0 kJ/mol, a ligação carbono – carbono dupla (C = C) terá um valor igual a 700,0 kJ/mol, ao passo que, se na queima completa de 460,0 g de etanol ocorrer liberação de 13.670 kJ, haverá consumo de 75 litros de O₂(g) e formação de 88,0 g de gás carbônico."
+   },
+   {
+    "id": "b",
+    "text": "em um porão ou mesmo em uma caverna, o ar úmido parece estar mais frio do que o ar mais seco do lado de fora pelo fato de as moléculas de água gasosa realizarem mais colisões e absorver mais energia do que as moléculas do ar."
+   },
+   {
+    "id": "c",
+    "text": "no aquecimento de 1,0 kg de água, de 30 °C a 60 °C, necessita-se de um fornecimento de 30.000 cal, valor diferente se 1,0 · 10³ g de água fossem aquecidos apenas de 10 °C até 40 °C."
+   },
+   {
+    "id": "d",
+    "text": "na atomização de 6,02 · 10²³ moléculas de amônia absorvendo 1.170 kJ·mol⁻¹, a energia da ligação N – H na amônia será de 390 J·mol⁻¹."
+   }
+  ],
+  "pages": [
+   25
+  ],
+  "statement": "Em reações em recipientes abertos, com a pressão constante e com a variação de calor, o sistema sofre mudanças com a absorção ou a liberação de calor, que pode ser medido em calorias, sendo 1,0 caloria a quantidade de calor necessária para aumentar de 1 °C a temperatura de 1 g de água.\n\nDados: calor específico da água = 1,0 cal/g·°C; ΔH de combustão do etanol = 1.367 kJ/mol; volume molar = 25 L.\n\nBaseando-se nessas informações e em seus conhecimentos de termoquímica, é CORRETO considerar que:",
+  "statementComplete": true
+ },
+ {
+  "number": 36,
+  "topicId": "qui_polaridade_geometria",
+  "subject": "Química",
+  "chapter": "Interações Intermoleculares",
+  "title": "O CO é polar",
+  "concept": "O O₂ é apolar. O CO é polar.",
+  "steps": [
+   "O íon Fe²⁺ atrai o CO, que já tem dipolo: íon – dipolo permanente.",
+   "O O₂ não tem dipolo. O íon cria um: íon – dipolo induzido. A primeira é mais forte. É C.",
+   "A: com CO, a hemoglobina leva menos O₂. B: mais CO desativa mais.",
+   "D: virar CO₂ é oxidar, e não reduzir.",
+   "Alternativa C."
+  ],
+  "trap": "Marcar D. De CO para CO₂, o carbono vai de +2 para +4: ele se oxida.",
+  "retrieval": [
+   "Por que o modelo mais completo fala em ligação coordenada com o ferro?",
+   "Por que o CO é perigoso em lugar fechado?"
+  ],
+  "transfer": "Exercício autoral: que interação há entre Na⁺ e a água?",
+  "criteria": [
+   "Íon – dipolo permanente.",
+   "A água é polar."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "A função de transportadora de átomos de oxigênio pela hemoglobina aumenta bastante com a presença do monóxido de carbono no ar inspirado."
+   },
+   {
+    "id": "b",
+    "text": "À medida que aumenta a concentração do monóxido no ar inspirado, menor quantidade de hemoglobina será efetivamente desativada."
+   },
+   {
+    "id": "c",
+    "text": "As ligações dos cátions ferrosos com o monóxido de carbono são íon – dipolo permanente e com oxigênio íon – dipolo induzido."
+   },
+   {
+    "id": "d",
+    "text": "À medida que o tempo passa, o monóxido de carbono dispersa facilmente na atmosfera ou reduz a CO₂."
+   }
+  ],
+  "pages": [
+   25
+  ],
+  "statement": "A hemoglobina, substância presente nos glóbulos vermelhos do sangue, tem importante papel no processo respiratório dos vertebrados. Ao respirarmos, moléculas de oxigênio se ligam aos íons ferrosos da hemoglobina (Hb), formando a oxihemoglobina que, levada pela corrente sanguínea, entra em contato com as células do corpo. Após o desprendimento do oxigênio que entra nas células, a hemoglobina fica novamente livre, podendo ligar-se a outras moléculas de oxigênio. Existindo monóxido de carbono no ar inspirado, haverá no sangue uma competição entre moléculas de oxigênio e do monóxido de carbono pelas moléculas de hemoglobina, competição essa vencida pelo óxido, desativando a hemoglobina.\n\n(AMBROGI, A. et al. Unidades modulares de Química. São Paulo: Hamburg, 1987, p. 98.)\n\nAnalisando o texto e usando seus conhecimentos, assinale a alternativa CORRETA.",
+  "statementComplete": true
+ },
+ {
+  "number": 37,
+  "topicId": "qui_organica_fundamentos",
+  "subject": "Química",
+  "chapter": "Isomeria",
+  "title": "A vitamina que enxerga",
+  "concept": "“-ol” é álcool, com OH. “-al” é aldeído, com CHO.",
+  "steps": [
+   "Retinol é álcool: I ou II, com CH₂OH. Todo trans: a cadeia é reta, como em II.",
+   "Trans retinal é aldeído com cadeia reta: III.",
+   "Cis retinal é aldeído com a cadeia dobrada: IV.",
+   "A ordem é II, III e IV.",
+   "Alternativa A."
+  ],
+  "trap": "Marcar C. Em I, a última dupla não está na posição trans.",
+  "retrieval": [
+   "O que a luz faz com o cis retinal no olho?",
+   "Que alimentos têm vitamina A?"
+  ],
+  "transfer": "Exercício autoral: “etanol” e “etanal”. Qual tem o grupo CHO?",
+  "criteria": [
+   "Etanal.",
+   "É aldeído."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "II, III e IV."
+   },
+   {
+    "id": "b",
+    "text": "II, IV e III."
+   },
+   {
+    "id": "c",
+    "text": "I, III e IV."
+   },
+   {
+    "id": "d",
+    "text": "I, IV e III."
+   }
+  ],
+  "pages": [
+   26
+  ],
+  "statement": "A vitamina A (Retinol) totalmente trans é um fator nutricional importante na visão. Ela é convertida em trans retinal que, antes de cumprir sua função biológica, é isomerizada em cis retinal.\n\n(VOLLHARDT, K. P. C.; SCHORE, N. E. Química orgânica. Porto Alegre: Bookman, 2004.)\n\nObserve as estruturas I, II, III e IV. (Veja na figura.)\n\nÉ CORRETO afirmar que as estruturas da vitamina A, do trans retinal e do cis retinal são, respectivamente:",
+  "statementComplete": true
+ },
+ {
+  "number": 38,
+  "topicId": "qui_organica_fundamentos",
+  "subject": "Química",
+  "chapter": "Reconhecimento de Funções Orgânicas e Algumas de suas Propriedades",
+  "title": "A maçã que escurece",
+  "concept": "Conte as duplas em cada molécula.",
+  "steps": [
+   "o-hidroquinona (branca): três duplas, no anel. Ela tem OH no anel: é um fenol, de caráter ácido.",
+   "o-benzoquinona (escura): duas C=C e duas C=O, todas conjugadas. São quatro.",
+   "Quatro é mais que três: D.",
+   "A: limão atrasa, mas não impede “completamente”. B: a dicetona tem 5 insaturações: quatro duplas e o ciclo. C: as fórmulas são diferentes, e não há isomeria.",
+   "Alternativa D."
+  ],
+  "trap": "Marcar B sem contar o anel. Cada ciclo também vale uma insaturação.",
+  "retrieval": [
+   "Por que o limão atrasa o escurecimento?",
+   "Por que mais conjugação dá mais cor?"
+  ],
+  "transfer": "Exercício autoral: quantas insaturações tem o benzeno?",
+  "criteria": [
+   "Quatro.",
+   "Três duplas e um ciclo."
+  ],
+  "difficulty": "hard",
+  "options": [
+   {
+    "id": "a",
+    "text": "as gotas de limão pingadas sobre frutas recém-cortadas impedem completamente o escurecimento."
+   },
+   {
+    "id": "b",
+    "text": "a laranja, na preparação de saladas de frutas, impede a formação de uma dicetona com 4 insaturações."
+   },
+   {
+    "id": "c",
+    "text": "as substâncias o-hidroquinona e o-benzoquinona são exemplos de isômeros orgânicos constitucionais de função."
+   },
+   {
+    "id": "d",
+    "text": "a espécie de cor escura apresenta maior número de ligações duplas conjugadas do que a espécie aromática de caráter ácido."
+   }
+  ],
+  "pages": [
+   27
+  ],
+  "statement": "Um exemplo da ação do oxigênio do ar sobre os alimentos é o escurecimento de frutas quando descascadas ou cortadas. A reação que leva ao escurecimento de frutas pode ser representada pela seguinte equação. (Veja na figura.)\n\nA reação é relativamente rápida devido à presença de determinada enzima que não existe em meio ácido, como laranja e tomate.\n\n(AMBROGI, A.; LISBOA, J. C. F.; SPARAPAN, E. R. F. Química para o magistério. São Paulo: Harbra, 1995, p. 94.)\n\nAnalisando o texto acima, é CORRETO afirmar que:",
+  "statementComplete": true
+ },
+ {
+  "number": 39,
+  "topicId": "qui_organica_fundamentos",
+  "subject": "Química",
+  "chapter": "Reconhecimento de Funções Orgânicas e Algumas de suas Propriedades",
+  "title": "A molécula da polêmica",
+  "concept": "Separe a parte do anel da parte aberta da cadeia.",
+  "steps": [
+   "Parte aberta: um N ligado a carbonos, que é amina, e um OH, que é álcool.",
+   "Nos anéis: um Cl, que é haleto orgânico, e um N–H ligado ao anel, que é amina. É A.",
+   "B: com OH e NH, a molécula faz ligação de hidrogênio, e não só dipolo–dipolo.",
+   "C: são 7 insaturações e 1 carbono quiral. D: não há carbono com tripla (digonal).",
+   "Alternativa A."
+  ],
+  "trap": "Marcar C pela fórmula, que está certa. Conte: cinco duplas e dois ciclos dão 7.",
+  "retrieval": [
+   "Onde está o carbono quiral?",
+   "Os estudos mostraram que ela não trata a Covid-19. Para que doença ela serve?"
+  ],
+  "transfer": "Exercício autoral: quantas insaturações tem C₆H₁₂O₆?",
+  "criteria": [
+   "(2 · 6 + 2 − 12) ÷ 2.",
+   "Uma."
+  ],
+  "difficulty": "hard",
+  "options": [
+   {
+    "id": "a",
+    "text": "Apresenta as funções amina e álcool na parte alifática, assim como haleto orgânico e amina nos anéis aromáticos da estrutura."
+   },
+   {
+    "id": "b",
+    "text": "Contém dois anéis aromáticos conjugados na substância que contém grupos polares que favorecem sua solubilidade em água com interações DP-DP."
+   },
+   {
+    "id": "c",
+    "text": "Possui cinco insaturações e dois carbonos quirais na espécie química, cuja fórmula molecular é C₁₈H₂₆ClN₃O, com carbonos saturados e insaturados."
+   },
+   {
+    "id": "d",
+    "text": "Tem, em sua estrutura, grupos que podem sofrer reações de eliminação, oxidação, substituição e polimerização, além de átomos de carbono tetraédricos, trigonais e digonais."
+   }
+  ],
+  "pages": [
+   27
+  ],
+  "statement": "Muita polêmica surgiu devido ao uso da hidroxicloroquina associada à COVID-19 durante o triste período de pandemia.\n\nAnalisando a fórmula da hidroxicloroquina, assinale a alternativa CORRETA. (Veja na figura.)",
+  "statementComplete": true
+ },
+ {
+  "number": 40,
+  "topicId": "qui_organica_reacoes",
+  "subject": "Química",
+  "chapter": "Ácidos Graxos e Esterificação",
+  "title": "Gordura e óleo",
+  "concept": "Gordura e óleo são ésteres de glicerol com ácidos graxos.",
+  "steps": [
+   "Gordura: cadeias saturadas, sólida. Óleo: cadeias insaturadas, líquido. É B.",
+   "A: a maltase quebra a maltose, e não a sacarose ou a lactose.",
+   "C: o ranço vem de oxidação, e não de redução.",
+   "D: proteínas são poliamidas, e não poliaminas.",
+   "Alternativa B."
+  ],
+  "trap": "Ler D depressa. Poliamida tem C=O junto do N; poliamina não tem.",
+  "retrieval": [
+   "Por que a dupla cis deixa o óleo líquido?",
+   "Como se faz margarina a partir de óleo?"
+  ],
+  "transfer": "Exercício autoral: óleo aquecido com NaOH forma o quê?",
+  "criteria": [
+   "Sabão e glicerol.",
+   "É a saponificação."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "Enzimas são moléculas de proteínas agindo como catalisadores, diminuindo a energia de ativação em muitas reações bioquímicas; a maltase, por exemplo, tem grande efeito sobre dissacarídeos, como sacarose e lactose."
+   },
+   {
+    "id": "b",
+    "text": "Gorduras e óleos são ésteres de glicerol com ácidos graxos de cerca de 14 a 18 átomos de carbono, sendo gorduras sólidas saturadas, ao passo que óleos são líquidos insaturados, à temperatura ambiente."
+   },
+   {
+    "id": "c",
+    "text": "Lipídeos, como gorduras e óleos, sofrem redução ao ar, dando origem ao ranço devido à formação de aldeídos e ácidos carboxílicos."
+   },
+   {
+    "id": "d",
+    "text": "Proteínas são poliaminas formadas pela união de unidades de aminoácidos com formação de ligações peptídicas."
+   }
+  ],
+  "pages": [
+   28
+  ],
+  "statement": "Em relação às biomoléculas, assinale a alternativa CORRETA.",
+  "statementComplete": true
+ },
+ {
+  "number": 41,
+  "topicId": "fis_optica_instrumental",
+  "subject": "Física",
+  "chapter": "Estudo Analítico das Lentes Esféricas",
+  "title": "A imagem que anda 5 cm",
+  "concept": "1/f = 1/p + 1/p′.",
+  "steps": [
+   "Com p = 6 m: 1/p′ = 1 − 1/6 = 5/6. Logo p′ = 1,20 m.",
+   "A pessoa chega 1 m mais perto: p = 5 m.",
+   "1/p′ = 1 − 1/5 = 4/5. Logo p′ = 1,25 m.",
+   "1,25 − 1,20 = 0,05 m = 5 cm.",
+   "Alternativa C."
+  ],
+  "trap": "Ler “aproxima-se da lente de 1,0 m” como “chega a 1,0 m”. Ela anda 1,0 m: vai de 6 para 5. A 1,0 m, no foco, não haveria imagem.",
+  "retrieval": [
+   "A imagem é real ou virtual?",
+   "O que acontece com o tamanho da imagem?"
+  ],
+  "transfer": "Exercício autoral: f = 1 m e p = 2 m. Onde está a imagem?",
+  "criteria": [
+   "1/p′ = 1 − 1/2.",
+   "A 2 m."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "2 cm."
+   },
+   {
+    "id": "b",
+    "text": "4 cm."
+   },
+   {
+    "id": "c",
+    "text": "5 cm."
+   },
+   {
+    "id": "d",
+    "text": "6 cm."
+   }
+  ],
+  "pages": [
+   29
+  ],
+  "statement": "Um estudante observa uma pessoa por meio de uma lente convergente de distância focal 1,0 m. Inicialmente, a pessoa encontra-se a 6,0 m da lente. Se a pessoa aproxima-se da lente de 1,0 m, sua imagem se afasta da lente de:",
+  "statementComplete": true
+ },
+ {
+  "number": 42,
+  "topicId": "fis_cinematica",
+  "subject": "Física",
+  "chapter": "Movimento Uniformemente Variado",
+  "title": "O susto na ladeira",
+  "concept": "Primeiro ache o tempo de reflexo com a queda da régua.",
+  "steps": [
+   "Régua: h = g · t² ÷ 2. Então 0,20 = 5 · t², e t = 0,2 s.",
+   "Carro: 18 km/h = 5 m/s. Na ladeira sem atrito, a = 10 · sen 30° = 5 m/s².",
+   "d = 5 · 0,2 + 5 · 0,2² ÷ 2 = 1,0 + 0,1.",
+   "d = 1,10 m.",
+   "Alternativa A."
+  ],
+  "trap": "Esquecer a aceleração da ladeira. Só com velocidade constante daria 1,00 m.",
+  "retrieval": [
+   "Por que se usa sen 30°, e não cos?",
+   "E se a rua fosse plana?"
+  ],
+  "transfer": "Exercício autoral: a régua cai 5 cm. Qual é o tempo de reflexo?",
+  "criteria": [
+   "0,05 = 5 · t².",
+   "0,1 s."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "1,10 m."
+   },
+   {
+    "id": "b",
+    "text": "1,87 m."
+   },
+   {
+    "id": "c",
+    "text": "2,00 m."
+   },
+   {
+    "id": "d",
+    "text": "2,53 m."
+   }
+  ],
+  "pages": [
+   29
+  ],
+  "statement": "Renato quer saber o tempo de reflexo entre ver e agir de sua mãe, pois ela é motorista e ele se preocupa com a segurança dela no trânsito.\n\nPara tanto, realiza um experimento no qual ele mantém uma régua de 30 cm, suspensa verticalmente, segurando-a entre seus dedos pela extremidade superior, de maneira que o zero da régua esteja posicionado na extremidade inferior. Neste momento, pede a sua mãe para apoiar a mão direita sobre a beirada de uma mesa, abrindo levemente os dedos polegar e indicador na altura do zero da régua, sem tocá-la, mas prontos para segurá-la assim que a régua for abandonada, como mostra a foto abaixo (foto do autor). Sem prévio aviso, a régua é abandonada e a mãe de Renato pega a régua depois de cair 20 cm.\n\nCerto dia, o carro dirigido pela mãe desce uma rua inclinada de 30° e quando atinge a velocidade de 18 km/h, ela vê um buraco adiante e pisa no freio.\n\nConsiderando que, durante a freada, o carro desce a rua sem atrito, que g vale 10 m/s², que sen 30° = 0,50, que cos 30° = 0,87 e que o tempo de reflexo da mãe é o mesmo que aconteceu com a queda da régua, a distância que o carro percorre entre a mãe ver o buraco e pisar no freio é de:",
+  "statementComplete": true
+ },
+ {
+  "number": 43,
+  "topicId": "fis_estatica",
+  "subject": "Física",
+  "chapter": "Hidrostática: Densidade e Pressão",
+  "title": "O bloco em quatro posições",
+  "concept": "Pressão é peso dividido pela área de apoio.",
+  "steps": [
+   "O peso é o mesmo nas quatro posições. Só muda a base.",
+   "P e Q, em pé: base 10 · 20 = 200 cm².",
+   "S, deitado de lado: 10 · 40 = 400 cm². R, deitado: 20 · 40 = 800 cm².",
+   "Menor base, maior pressão: P = Q > S > R.",
+   "Alternativa C."
+  ],
+  "trap": "Achar que Q pressiona mais por ter o ferro embaixo. A pressão média só vê o peso total.",
+  "retrieval": [
+   "Qual posição é a mais estável?",
+   "Por que a faca afiada corta melhor?"
+  ],
+  "transfer": "Exercício autoral: um bloco de 20 N se apoia em 0,01 m². Qual é a pressão?",
+  "criteria": [
+   "20 ÷ 0,01.",
+   "2.000 Pa."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "S > R > Q = P."
+   },
+   {
+    "id": "b",
+    "text": "S > Q > P > R."
+   },
+   {
+    "id": "c",
+    "text": "P = Q > S > R."
+   },
+   {
+    "id": "d",
+    "text": "Q > P > S > R."
+   }
+  ],
+  "pages": [
+   30
+  ],
+  "statement": "Um bloco metálico na forma de um paralelepípedo é constituído de duas metades: uma de ferro (cinza escuro) e outra de alumínio (cinza claro), como na figura abaixo. Sabe-se que a densidade do ferro é maior que a do alumínio.\n\nA aresta menor do bloco vale 10 cm; a maior, 40 cm; e a intermediária, 20 cm. Coloca-se esse bloco em quatro posições diferentes, P, Q, R e S, sobre uma superfície plana, como na figura abaixo. (P: em pé, com o ferro em cima. Q: em pé, com o ferro embaixo. R: deitado sobre a face maior. S: apoiado na face de 10 cm por 40 cm.)\n\nA ordem decrescente da pressão média que cada um dos blocos exerce sobre a superfície é:",
+  "statementComplete": true
+ },
+ {
+  "number": 44,
+  "topicId": "fis_eletromagnetismo",
+  "subject": "Física",
+  "chapter": "Campo Magnético devido à Corrente em Fio Reto e Espira: Descrição Vetorial e Aplicações",
+  "title": "Fio contra espira",
+  "concept": "Use a mão direita e veja se os campos se somam ou se opõem.",
+  "steps": [
+   "Espira: pela figura, a corrente gira no sentido anti-horário. O campo no centro aponta para fora da folha.",
+   "Fio: a corrente vai para a esquerda e passa por baixo do centro. O campo ali aponta para dentro.",
+   "São opostos. O do fio é menor: μi ÷ (2πR), contra μi ÷ (2R) da espira.",
+   "X = B − B ÷ π: menor que B, e não é zero.",
+   "Alternativa A."
+  ],
+  "trap": "Achar que se anulam porque a corrente é igual. O campo do fio é π vezes menor.",
+  "retrieval": [
+   "E se a corrente do fio fosse invertida?",
+   "Quanto vale X, em função de B?"
+  ],
+  "transfer": "Exercício autoral: dois campos opostos valem 5 T e 2 T. Qual é o resultante?",
+  "criteria": [
+   "5 − 2.",
+   "3 T."
+  ],
+  "difficulty": "hard",
+  "options": [
+   {
+    "id": "a",
+    "text": "X < B."
+   },
+   {
+    "id": "b",
+    "text": "X = 0."
+   },
+   {
+    "id": "c",
+    "text": "X = 2B."
+   },
+   {
+    "id": "d",
+    "text": "B < X < 2B."
+   }
+  ],
+  "pages": [
+   31
+  ],
+  "statement": "Um fio reto, percorrido por uma corrente i, está posicionado tangente a uma espira que também possui uma mesma corrente i, conforme a figura abaixo. O fio e a espira estão no mesmo plano.\n\nO campo magnético produzido pela corrente da espira tem o valor B no seu centro.\n\nO campo magnético resultante X, devido às correntes do fio reto e da espira, no centro desta, será:",
+  "statementComplete": true
+ },
+ {
+  "number": 45,
+  "topicId": "fis_ondulatoria",
+  "subject": "Física",
+  "chapter": "Interferência de Ondas: Análise Quantitativa, Aplicações e Batimento",
+  "title": "A linha onde a água para",
+  "concept": "Linha nodal: as ondas chegam opostas e se anulam.",
+  "steps": [
+   "A diferença de caminho é 62 − 60 = 2 cm.",
+   "Com fontes em fase, elas se anulam quando a diferença é meia onda: λ ÷ 2.",
+   "λ ÷ 2 = 2 cm. Então λ = 4 cm.",
+   "É a primeira linha nodal, a única que bate com as alternativas.",
+   "Alternativa B."
+  ],
+  "trap": "Usar diferença = λ e marcar 2 cm. Isso seria uma linha de crista, onde as ondas se somam.",
+  "retrieval": [
+   "E se fosse a segunda linha nodal?",
+   "O que muda se as fontes estiverem em oposição?"
+  ],
+  "transfer": "Exercício autoral: λ = 6 cm. Que diferença de caminho dá a primeira linha nodal?",
+  "criteria": [
+   "λ ÷ 2.",
+   "3 cm."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "2 cm."
+   },
+   {
+    "id": "b",
+    "text": "4 cm."
+   },
+   {
+    "id": "c",
+    "text": "6 cm."
+   },
+   {
+    "id": "d",
+    "text": "8 cm."
+   }
+  ],
+  "pages": [
+   31
+  ],
+  "statement": "Ondas são formadas num lago por meio de duas fontes S1 e S2, que produzem pulsos simultâneos, com a mesma frequência e estão em fase, como na figura abaixo. Pelo ponto P passa uma linha nodal. (Veja na figura.)\n\n\n\nA distância entre S1 e P é de 60 cm e de S2 a P, 62 cm. O comprimento de onda das ondas produzidas será de:",
+  "statementComplete": true
+ },
+ {
+  "number": 46,
+  "topicId": "mat_combinatoria",
+  "subject": "Matemática",
+  "chapter": "O Problema da Fila",
+  "title": "Seis ao redor da mesa",
+  "concept": "Em roda, girar todo mundo não cria uma forma nova.",
+  "steps": [
+   "Em fila, seis pessoas: 6! = 720.",
+   "Em roda, cada forma aparece 6 vezes, uma para cada giro.",
+   "720 ÷ 6 = 120. É o mesmo que 5!.",
+   "São 120 formas.",
+   "Alternativa C."
+  ],
+  "trap": "Marcar 720. Isso vale quando os lugares são numerados.",
+  "retrieval": [
+   "O que é permutação circular?",
+   "E se dois amigos precisam ficar juntos?"
+  ],
+  "transfer": "Exercício autoral: de quantas formas quatro pessoas se sentam em roda?",
+  "criteria": [
+   "3!",
+   "6."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "20 formas."
+   },
+   {
+    "id": "b",
+    "text": "30 formas."
+   },
+   {
+    "id": "c",
+    "text": "120 formas."
+   },
+   {
+    "id": "d",
+    "text": "720 formas."
+   }
+  ],
+  "pages": [
+   32
+  ],
+  "statement": "Diferentes protocolos de segurança foram elaborados para o enfrentamento da pandemia de Covid-19. No ambiente escolar, uma das orientações comuns para o retorno às salas de aula relaciona-se com a organização em “bolhas”. O modelo consiste em determinar horários e ocupações de locais específicos para cada turma, evitando ao máximo o contato entre alunos de turmas diferentes.\n\nPensando em também reduzir o contato entre estudantes de uma mesma turma, certa escola optou por criar equipes fixas de seis estudantes. Para isso, mudou a disposição das carteiras das salas, reorganizando-as em formato hexagonal, como o esquema representado na figura abaixo.\n\nConsiderando o modelo adotado pela escola, seis estudantes de determinada equipe podem ser dispostos ao redor do formato hexagonal de:",
+  "statementComplete": true
+ },
+ {
+  "number": 47,
+  "topicId": "mat_trigonometria",
+  "subject": "Matemática",
+  "chapter": "Relações Trigonométricas em Polígonos",
+  "title": "A distância entre os postos",
+  "concept": "Lei dos senos: lado dividido pelo seno do ângulo oposto.",
+  "steps": [
+   "O terceiro ângulo é 180° − 60° − 45° = 75°, em A. Ele é oposto a BC.",
+   "BC ÷ sen 75° = 8 ÷ sen 60°.",
+   "sen 75° = (√6 + √2) ÷ 4. Então BC = 4(√6 + √2) ÷ √3.",
+   "Tirando a raiz de baixo: 4(3√2 + √6) ÷ 3 = 4√2(√3 + 3) ÷ 3.",
+   "Alternativa A."
+  ],
+  "trap": "Usar 45° como se fosse oposto a BC. O ângulo em C é oposto a AB.",
+  "retrieval": [
+   "Como achar sen 75° com a soma de arcos?",
+   "Quanto isso dá, mais ou menos, em km?"
+  ],
+  "transfer": "Exercício autoral: um lado de 6 cm é oposto a 30°. Que lado é oposto a 90°?",
+  "criteria": [
+   "6 ÷ 0,5.",
+   "12 cm."
+  ],
+  "difficulty": "hard",
+  "options": [
+   {
+    "id": "a",
+    "text": "4√2 · (√3 + 3) ÷ 3 km."
+   },
+   {
+    "id": "b",
+    "text": "3√2 · (√2 + 4) ÷ 3 km."
+   },
+   {
+    "id": "c",
+    "text": "(2 + √6) ÷ 3 km."
+   },
+   {
+    "id": "d",
+    "text": "(2 + √6) km."
+   }
+  ],
+  "pages": [
+   33
+  ],
+  "statement": "Para melhorar a logística de repasse de vacinas, foram criados postos de distribuição de agentes imunizadores em três localidades diferentes: A, B, C. Posicionando simbolicamente essas localidades nos vértices de um triângulo, de forma que o ângulo de vértice B (ABC) = 60° e o ângulo de vértice C (ACB) = 45°, sabendo-se que a distância entre as localidades A e C é igual a 8 km, é CORRETO afirmar que a distância entre B e C é de:",
+  "statementComplete": true
+ },
+ {
+  "number": 48,
+  "topicId": "mat_combinatoria",
+  "subject": "Matemática",
+  "chapter": "Técnicas de Contagem",
+  "title": "Quem ficou de fora",
+  "concept": "União: soma tudo, tira os pares e devolve o trio.",
+  "steps": [
+   "Somas: 468 + 367 + 284 = 1.119.",
+   "Tire os pares: 145 + 105 + 137 = 387. Fica 732.",
+   "Devolva o trio: 732 + 68 = 800 pessoas querem alguma.",
+   "900 − 800 = 100. 100 ÷ 900 ≈ 11%.",
+   "Alternativa D."
+  ],
+  "trap": "Dividir por 800. A porcentagem é sobre as 900 pessoas.",
+  "retrieval": [
+   "Por que o trio precisa voltar?",
+   "Quantas querem só a vacina A?"
+  ],
+  "transfer": "Exercício autoral: 30 alunos: 18 leem jornal, 15 revista e 8 os dois. Quantos não leem nada?",
+  "criteria": [
+   "18 + 15 − 8 = 25.",
+   "5."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "26%."
+   },
+   {
+    "id": "b",
+    "text": "22%."
+   },
+   {
+    "id": "c",
+    "text": "13%."
+   },
+   {
+    "id": "d",
+    "text": "11%."
+   }
+  ],
+  "pages": [
+   33
+  ],
+  "statement": "Com a finalidade de conhecer a preferência de seus clientes em relação a três diferentes tipos de vacina, utilizadas na prevenção de doenças causadas por determinado vírus, a equipe de marketing de um laboratório fez uma pesquisa com 900 pessoas, as quais foram questionadas sobre:\n\nQual vacina você gostaria de receber? A, B ou C?\n\nCom as informações coletadas, elaborou-se o seguinte quadro (tipo de vacina: número de pessoas):\n• A: 468\n• B: 367\n• C: 284\n• A e B: 145\n• A e C: 105\n• B e C: 137\n• A, B e C: 68\n\nDe posse dessas informações, é CORRETO inferir que a percentagem de pessoas que não responderam à pergunta ou afirmaram que não receberiam vacina foi, aproximadamente, de:",
+  "statementComplete": true
+ },
+ {
+  "number": 49,
+  "topicId": "mat_aritmetica_proporcionalidade",
+  "subject": "Matemática",
+  "chapter": "Razão e Proporção",
+  "title": "Três vezes mais difícil",
+  "concept": "Conte o trabalho: pessoas · horas · finais de semana.",
+  "steps": [
+   "Plano antigo: 12 · 6 · 16 = 1.152.",
+   "A obra é três vezes mais difícil: 3 · 1.152 = 3.456.",
+   "Agora: 24 pessoas, 8 horas, x finais de semana: 192 · x.",
+   "x = 3.456 ÷ 192 = 18.",
+   "Alternativa A."
+  ],
+  "trap": "Inverter a dificuldade e dividir por 3. Mais difícil pede mais tempo.",
+  "retrieval": [
+   "O que cresce junto com o tempo?",
+   "E se a equipe não dobrasse?"
+  ],
+  "transfer": "Exercício autoral: 4 pintores levam 6 dias. Quantos dias levam 8 pintores?",
+  "criteria": [
+   "4 · 6 ÷ 8.",
+   "3 dias."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "18."
+   },
+   {
+    "id": "b",
+    "text": "16."
+   },
+   {
+    "id": "c",
+    "text": "14."
+   },
+   {
+    "id": "d",
+    "text": "12."
+   }
+  ],
+  "pages": [
+   34
+  ],
+  "statement": "Uma empresa de construção assumiu a proposta de reforma de uma unidade de saúde no decorrer de 16 finais de semana. No levantamento inicial, foi prevista a utilização da mão de obra de 12 operários, trabalhando 6 horas por dia. Após análise mais detalhada, o engenheiro responsável pela obra verificou que o serviço ofereceria o triplo da dificuldade inicialmente esperada e, por isso, sugeriu dobrar a mão de obra empregada e estender a carga horária dos funcionários para 8 horas diárias.\n\nSe for cumprido esse novo planejamento, o número de finais de semana necessários para a conclusão da reforma será igual a:",
+  "statementComplete": true
+ },
+ {
+  "number": 50,
+  "topicId": "mat_funcoes",
+  "subject": "Matemática",
+  "chapter": "Introdução às Funções",
+  "title": "As duas descem",
+  "concept": "Função decrescente: x aumenta e y diminui.",
+  "steps": [
+   "Leia da esquerda para a direita: A e B começam perto de 16 e caem até perto de 0.",
+   "As duas descem o tempo todo. São decrescentes: D.",
+   "A: função par é espelhada no eixo y. Aqui só há x positivo.",
+   "B: inversas seriam espelhadas na reta y = x. C: as curvas não são espelho uma da outra.",
+   "Alternativa D."
+  ],
+  "trap": "Marcar B ou C porque uma curva afunda e a outra estufa. Isso é concavidade, e não simetria.",
+  "retrieval": [
+   "Qual das duas cai mais rápido no começo?",
+   "Como é o gráfico de uma função crescente?"
+  ],
+  "transfer": "Exercício autoral: f(x) = −2x + 1 é crescente ou decrescente?",
+  "criteria": [
+   "Decrescente.",
+   "O coeficiente é negativo."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "pares."
+   },
+   {
+    "id": "b",
+    "text": "inversas."
+   },
+   {
+    "id": "c",
+    "text": "simétricas."
+   },
+   {
+    "id": "d",
+    "text": "decrescentes."
+   }
+  ],
+  "pages": [
+   34
+  ],
+  "statement": "Na figura seguinte, é apresentado o comportamento das funções A e B em um intervalo real. (Veja na figura.)\n\nPela análise gráfica é CORRETO afirmar que, no intervalo apresentado, as funções são:",
+  "statementComplete": true
+ },
+ {
+  "number": 51,
+  "topicId": "ing_01",
+  "subject": "Inglês",
+  "chapter": "Text Comprehension: Taxonomy and Terminology",
+  "title": "Who should get the shot?",
+  "concept": "Procure “children” no texto.",
+  "steps": [
+   "§10: “Children ages 6 months and older should get the flu vaccine.”",
+   "Shot = vaccine, a injeção. É B.",
+   "A: o texto fala em duas doses, e não mais de duas.",
+   "C: o texto manda ficar em casa (“keep them home”). D: crianças com menos de 5 anos podem ficar muito doentes.",
+   "Alternativa B."
+  ],
+  "trap": "Marcar A por ver “two doses”. “More than two” é mais de duas.",
+  "retrieval": [
+   "What does “keep them home” mean?",
+   "When do children need two doses?"
+  ],
+  "transfer": "Exercício autoral: “You should rest.” É conselho ou proibição?",
+  "criteria": [
+   "Conselho.",
+   "Should = deveria."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "they need to get more than two doses against flu this season."
+   },
+   {
+    "id": "b",
+    "text": "children 6 months and older should get a shot against flu."
+   },
+   {
+    "id": "c",
+    "text": "sick children should keep going from home to school."
+   },
+   {
+    "id": "d",
+    "text": "children under 5 years old cannot get the flu virus."
+   }
+  ],
+  "pages": [
+   35,
+   36,
+   37
+  ],
+  "statement": "The flu could come roaring back this fall\n\n§1 The flu is unpredictable. The best way to protect yourself and others in your community is to get vaccinated against influenza, expert panelists emphasized during a recent event. Last flu season, very few people became sick with the flu due to masking and physical distancing. This means fewer people will have immunity to flu strains this flu season. Experts are warning that this flu season could be a bad one.\n\n§2 One reason is there was historically low flu activity reported in the United States throughout the 2020-21 flu season, so there’s likely lower-than-usual population immunity against influenza. Coupled with the fact that many U.S. states have relaxed COVID-19 mitigation measures like mask wearing and physical distancing, health experts suspect to see a significant increase in flu cases this year than last year.\n\n§5 Flu vaccines do work, though effectiveness varies from season to season depending on circulating flu strains. The shot does a good job of keeping people out of the hospital, Schaffner said. “Even in cases where flu vaccination does not prevent infection completely, it can reduce the duration and severity of illness and prevent serious complications, including hospitalization and death,” Schaffner said.\n\n§6 This shot is especially important in high-risk populations, including children under 5, adults 65 and older, people with underlying health conditions, and pregnant people. Everyone ages 6 months and older should get vaccinated against flu.\n\n§10 Children ages 6 months and older should get the flu vaccine. And if your children are sick, keep them home from school and other activities. Encourage adults in your community to get vaccinated as well to build population immunity and better protect young children. If your children are between 6 months and 8 years of age and have never received a flu vaccine, they will need two doses that should be separated by a month. If they only received one flu vaccine dose before, they’ll also need to get two shots this season.\n\n§13 Last year, only 55 percent of pregnant people, who are also at higher risk of flu-related complications, hospitalization, and death, got vaccinated against the flu. “Every year, we see pregnant women who are healthy other than being pregnant and they get the flu, and they have some really severe outcomes,” panelist Dr. Laura E. Riley, an OB-GYN-in-chief at New York-Presbyterian/Weill Cornell Medical Center, said during the conference.\n\n§14 There’s a ton of evidence showing that the flu vaccine is safe during pregnancy and does not increase the risk of miscarriage, preterm birth, or birth defects, Riley said. Furthermore, pregnant people who get the flu shot will also pass immunity to their babies and provide protection for their first 6 months of life before they can be vaccinated. “We know that the risk of death in the newborn is actually quite high if they get the flu, so if mom gets flu vaccine and transfers those antibodies through the placenta, through the cord to the baby, the baby is then protected,” Riley said.\n\n§16 Walensky emphasized three reasons to get the shot: protect your own health, protect high-risk family members’ health, and protect your community. [...] Due to lower population immunity from last year’s historically mild flu season and the relaxing of COVID-19 mitigation measures, health experts expect the flu to make a comeback. The best way to protect yourself and others is to get vaccinated - and now is the time to do it.\n\n(Julia Ries. Healthline, October 7, 2021. Adapted. Paragraphs 3, 4, 7 to 9, 11, 12 and 15 are on the original page.)\n\nAccording to the text what CAN we say about children:",
+  "statementComplete": true
+ },
+ {
+  "number": 52,
+  "topicId": "ing_01",
+  "subject": "Inglês",
+  "chapter": "Text Comprehension: Taxonomy and Terminology",
+  "title": "Safe during pregnancy",
+  "concept": "Procure o nome da médica: Riley.",
+  "steps": [
+   "§14: “the flu vaccine is safe during pregnancy”. É D.",
+   "A: cuidado com o verbo. O texto diz “does not INCREASE the risk”. A alternativa diz “decrease”.",
+   "B: os bebês ficam protegidos nos primeiros 6 meses.",
+   "C: o bebê ganha proteção, e não risco.",
+   "Alternativa D."
+  ],
+  "trap": "Marcar A por ler depressa. Increase é aumentar; decrease é diminuir.",
+  "retrieval": [
+   "How does the baby get the antibodies?",
+   "What does “miscarriage” mean?"
+  ],
+  "transfer": "Exercício autoral: “Prices decreased.” Os preços subiram ou caíram?",
+  "criteria": [
+   "Caíram.",
+   "Decrease = diminuir."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "evidence shows that flu vaccine does not decrease the risk of miscarriage, preterm birth or birth defects."
+   },
+   {
+    "id": "b",
+    "text": "their babies won’t get protected during their first 6 months of life if they get a flu shot."
+   },
+   {
+    "id": "c",
+    "text": "if mom gets flu vaccine babies get more risks than get protected."
+   },
+   {
+    "id": "d",
+    "text": "evidence shows that flu vaccine is safe during pregnancy."
+   }
+  ],
+  "pages": [
+   35,
+   36,
+   37
+  ],
+  "statement": "The flu could come roaring back this fall\n\n§1 The flu is unpredictable. The best way to protect yourself and others in your community is to get vaccinated against influenza, expert panelists emphasized during a recent event. Last flu season, very few people became sick with the flu due to masking and physical distancing. This means fewer people will have immunity to flu strains this flu season. Experts are warning that this flu season could be a bad one.\n\n§2 One reason is there was historically low flu activity reported in the United States throughout the 2020-21 flu season, so there’s likely lower-than-usual population immunity against influenza. Coupled with the fact that many U.S. states have relaxed COVID-19 mitigation measures like mask wearing and physical distancing, health experts suspect to see a significant increase in flu cases this year than last year.\n\n§5 Flu vaccines do work, though effectiveness varies from season to season depending on circulating flu strains. The shot does a good job of keeping people out of the hospital, Schaffner said. “Even in cases where flu vaccination does not prevent infection completely, it can reduce the duration and severity of illness and prevent serious complications, including hospitalization and death,” Schaffner said.\n\n§6 This shot is especially important in high-risk populations, including children under 5, adults 65 and older, people with underlying health conditions, and pregnant people. Everyone ages 6 months and older should get vaccinated against flu.\n\n§10 Children ages 6 months and older should get the flu vaccine. And if your children are sick, keep them home from school and other activities. Encourage adults in your community to get vaccinated as well to build population immunity and better protect young children. If your children are between 6 months and 8 years of age and have never received a flu vaccine, they will need two doses that should be separated by a month. If they only received one flu vaccine dose before, they’ll also need to get two shots this season.\n\n§13 Last year, only 55 percent of pregnant people, who are also at higher risk of flu-related complications, hospitalization, and death, got vaccinated against the flu. “Every year, we see pregnant women who are healthy other than being pregnant and they get the flu, and they have some really severe outcomes,” panelist Dr. Laura E. Riley, an OB-GYN-in-chief at New York-Presbyterian/Weill Cornell Medical Center, said during the conference.\n\n§14 There’s a ton of evidence showing that the flu vaccine is safe during pregnancy and does not increase the risk of miscarriage, preterm birth, or birth defects, Riley said. Furthermore, pregnant people who get the flu shot will also pass immunity to their babies and provide protection for their first 6 months of life before they can be vaccinated. “We know that the risk of death in the newborn is actually quite high if they get the flu, so if mom gets flu vaccine and transfers those antibodies through the placenta, through the cord to the baby, the baby is then protected,” Riley said.\n\n§16 Walensky emphasized three reasons to get the shot: protect your own health, protect high-risk family members’ health, and protect your community. [...] Due to lower population immunity from last year’s historically mild flu season and the relaxing of COVID-19 mitigation measures, health experts expect the flu to make a comeback. The best way to protect yourself and others is to get vaccinated - and now is the time to do it.\n\n(Julia Ries. Healthline, October 7, 2021. Adapted. Paragraphs 3, 4, 7 to 9, 11, 12 and 15 are on the original page.)\n\nAccording to the text and to panelist Dr. Laura E. Riley, which statement below is considered CORRECT when we refer to pregnant women:",
+  "statementComplete": true
+ },
+ {
+  "number": 53,
+  "topicId": "ing_01",
+  "subject": "Inglês",
+  "chapter": "Text Comprehension: Taxonomy and Terminology",
+  "title": "Flu vaccines do work",
+  "concept": "“Do” antes do verbo dá força à frase.",
+  "steps": [
+   "§5: “Flu vaccines do work.” Elas funcionam, sim. É A.",
+   "B: o texto diz que a vacina deixa as pessoas FORA do hospital.",
+   "C: ela previne internação e morte.",
+   "D: basta uma dose por ano para a maioria.",
+   "Alternativa A."
+  ],
+  "trap": "Marcar B por ver “hospital”. No texto é “keeping people out of the hospital”.",
+  "retrieval": [
+   "Why does effectiveness vary?",
+   "What does “do” add to the sentence?"
+  ],
+  "transfer": "Exercício autoral: “I do like math.” O que o “do” faz?",
+  "criteria": [
+   "Dá ênfase.",
+   "Gosto, sim."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "they work."
+   },
+   {
+    "id": "b",
+    "text": "they keep people in hospital."
+   },
+   {
+    "id": "c",
+    "text": "they can cause hospitalization and death."
+   },
+   {
+    "id": "d",
+    "text": "they don’t work properly if you don’t get too many shots a year."
+   }
+  ],
+  "pages": [
+   35,
+   36,
+   37
+  ],
+  "statement": "The flu could come roaring back this fall\n\n§1 The flu is unpredictable. The best way to protect yourself and others in your community is to get vaccinated against influenza, expert panelists emphasized during a recent event. Last flu season, very few people became sick with the flu due to masking and physical distancing. This means fewer people will have immunity to flu strains this flu season. Experts are warning that this flu season could be a bad one.\n\n§2 One reason is there was historically low flu activity reported in the United States throughout the 2020-21 flu season, so there’s likely lower-than-usual population immunity against influenza. Coupled with the fact that many U.S. states have relaxed COVID-19 mitigation measures like mask wearing and physical distancing, health experts suspect to see a significant increase in flu cases this year than last year.\n\n§5 Flu vaccines do work, though effectiveness varies from season to season depending on circulating flu strains. The shot does a good job of keeping people out of the hospital, Schaffner said. “Even in cases where flu vaccination does not prevent infection completely, it can reduce the duration and severity of illness and prevent serious complications, including hospitalization and death,” Schaffner said.\n\n§6 This shot is especially important in high-risk populations, including children under 5, adults 65 and older, people with underlying health conditions, and pregnant people. Everyone ages 6 months and older should get vaccinated against flu.\n\n§10 Children ages 6 months and older should get the flu vaccine. And if your children are sick, keep them home from school and other activities. Encourage adults in your community to get vaccinated as well to build population immunity and better protect young children. If your children are between 6 months and 8 years of age and have never received a flu vaccine, they will need two doses that should be separated by a month. If they only received one flu vaccine dose before, they’ll also need to get two shots this season.\n\n§13 Last year, only 55 percent of pregnant people, who are also at higher risk of flu-related complications, hospitalization, and death, got vaccinated against the flu. “Every year, we see pregnant women who are healthy other than being pregnant and they get the flu, and they have some really severe outcomes,” panelist Dr. Laura E. Riley, an OB-GYN-in-chief at New York-Presbyterian/Weill Cornell Medical Center, said during the conference.\n\n§14 There’s a ton of evidence showing that the flu vaccine is safe during pregnancy and does not increase the risk of miscarriage, preterm birth, or birth defects, Riley said. Furthermore, pregnant people who get the flu shot will also pass immunity to their babies and provide protection for their first 6 months of life before they can be vaccinated. “We know that the risk of death in the newborn is actually quite high if they get the flu, so if mom gets flu vaccine and transfers those antibodies through the placenta, through the cord to the baby, the baby is then protected,” Riley said.\n\n§16 Walensky emphasized three reasons to get the shot: protect your own health, protect high-risk family members’ health, and protect your community. [...] Due to lower population immunity from last year’s historically mild flu season and the relaxing of COVID-19 mitigation measures, health experts expect the flu to make a comeback. The best way to protect yourself and others is to get vaccinated - and now is the time to do it.\n\n(Julia Ries. Healthline, October 7, 2021. Adapted. Paragraphs 3, 4, 7 to 9, 11, 12 and 15 are on the original page.)\n\nWhat is CORRECT to say about influenza vaccines in the U.S.A, according to the text:",
+  "statementComplete": true
+ },
+ {
+  "number": 54,
+  "topicId": "ing_01",
+  "subject": "Inglês",
+  "chapter": "Text Comprehension: Taxonomy and Terminology",
+  "title": "Why is the flu coming back?",
+  "concept": "“Due to” mostra a causa.",
+  "steps": [
+   "§16: “Due to lower population immunity from last year’s historically mild flu season”.",
+   "Pouca gente ficou gripada, e poucos têm defesa. É D.",
+   "A: o texto não culpa os casos de Covid.",
+   "B e C falam de mais vacinação, e isso faria a gripe cair.",
+   "Alternativa D."
+  ],
+  "trap": "Marcar A porque o texto cita Covid. A causa é a falta de imunidade e o fim das máscaras.",
+  "retrieval": [
+   "What does “mild” mean?",
+   "What does “make a comeback” mean?"
+  ],
+  "transfer": "Exercício autoral: “The game was canceled due to rain.” Por que não houve jogo?",
+  "criteria": [
+   "Por causa da chuva.",
+   "Due to = por causa de."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "It’s due to the increase of COVID-19 cases."
+   },
+   {
+    "id": "b",
+    "text": "It’s due to the increase of adult flu vaccination during the past year."
+   },
+   {
+    "id": "c",
+    "text": "It’s due to the 100 percent of children flu vaccination during the past year."
+   },
+   {
+    "id": "d",
+    "text": "It’s due to lower population immunity from last year’s historically mild flu season."
+   }
+  ],
+  "pages": [
+   35,
+   36,
+   37
+  ],
+  "statement": "The flu could come roaring back this fall\n\n§1 The flu is unpredictable. The best way to protect yourself and others in your community is to get vaccinated against influenza, expert panelists emphasized during a recent event. Last flu season, very few people became sick with the flu due to masking and physical distancing. This means fewer people will have immunity to flu strains this flu season. Experts are warning that this flu season could be a bad one.\n\n§2 One reason is there was historically low flu activity reported in the United States throughout the 2020-21 flu season, so there’s likely lower-than-usual population immunity against influenza. Coupled with the fact that many U.S. states have relaxed COVID-19 mitigation measures like mask wearing and physical distancing, health experts suspect to see a significant increase in flu cases this year than last year.\n\n§5 Flu vaccines do work, though effectiveness varies from season to season depending on circulating flu strains. The shot does a good job of keeping people out of the hospital, Schaffner said. “Even in cases where flu vaccination does not prevent infection completely, it can reduce the duration and severity of illness and prevent serious complications, including hospitalization and death,” Schaffner said.\n\n§6 This shot is especially important in high-risk populations, including children under 5, adults 65 and older, people with underlying health conditions, and pregnant people. Everyone ages 6 months and older should get vaccinated against flu.\n\n§10 Children ages 6 months and older should get the flu vaccine. And if your children are sick, keep them home from school and other activities. Encourage adults in your community to get vaccinated as well to build population immunity and better protect young children. If your children are between 6 months and 8 years of age and have never received a flu vaccine, they will need two doses that should be separated by a month. If they only received one flu vaccine dose before, they’ll also need to get two shots this season.\n\n§13 Last year, only 55 percent of pregnant people, who are also at higher risk of flu-related complications, hospitalization, and death, got vaccinated against the flu. “Every year, we see pregnant women who are healthy other than being pregnant and they get the flu, and they have some really severe outcomes,” panelist Dr. Laura E. Riley, an OB-GYN-in-chief at New York-Presbyterian/Weill Cornell Medical Center, said during the conference.\n\n§14 There’s a ton of evidence showing that the flu vaccine is safe during pregnancy and does not increase the risk of miscarriage, preterm birth, or birth defects, Riley said. Furthermore, pregnant people who get the flu shot will also pass immunity to their babies and provide protection for their first 6 months of life before they can be vaccinated. “We know that the risk of death in the newborn is actually quite high if they get the flu, so if mom gets flu vaccine and transfers those antibodies through the placenta, through the cord to the baby, the baby is then protected,” Riley said.\n\n§16 Walensky emphasized three reasons to get the shot: protect your own health, protect high-risk family members’ health, and protect your community. [...] Due to lower population immunity from last year’s historically mild flu season and the relaxing of COVID-19 mitigation measures, health experts expect the flu to make a comeback. The best way to protect yourself and others is to get vaccinated - and now is the time to do it.\n\n(Julia Ries. Healthline, October 7, 2021. Adapted. Paragraphs 3, 4, 7 to 9, 11, 12 and 15 are on the original page.)\n\nAccording to the text, health experts expect the flu to make a comeback in the U.S.A. What is CORRECT to say about that:",
+  "statementComplete": true
+ }
+]
