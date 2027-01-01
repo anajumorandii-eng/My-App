@@ -1,0 +1,1068 @@
+[
+ {
+  "number": 1,
+  "topicId": "por_texto",
+  "subject": "Português",
+  "chapter": "Os Dois Níveis da Leitura",
+  "title": "A tese volta em todo o texto",
+  "concept": "Tese é a ideia que o texto inteiro defende. Os outros trechos são fatos e argumentos que a sustentam.",
+  "steps": [
+   "O título pergunta quem tem medo de Paulo Freire. A tese responde a essa pergunta.",
+   "Procure a frase que responde: “será sempre considerado um perigo por quem pretende calar a voz daqueles que nunca tiveram vez”.",
+   "Ela explica a ditadura, as críticas dos anos 1980 e as tentativas recentes. É o que diz E.",
+   "A é um fato da história contada. B é argumento sobre a dificuldade de aplicar o método. C é lembrança pessoal. D erra: as ideias dele vão inspirar, e não dividir, esses educadores.",
+   "Alternativa E."
+  ],
+  "trap": "Marcar A, que é uma informação verdadeira do texto. Tese é o que o texto quer provar, e não um dado do caminho.",
+  "retrieval": [
+   "Que parágrafo retoma a tese no final?",
+   "Que argumento da autora usa a própria experiência?"
+  ],
+  "transfer": "Exercício autoral: escreva a tese de um artigo chamado “Quem tem medo da biblioteca?”.",
+  "criteria": [
+   "Responde à pergunta do título.",
+   "É uma opinião que pode ser defendida com argumentos."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "a abordagem educacional de Freire, embora valorizada no exterior, sofreu no Brasil críticas de intelectuais defensores da concepção utilitarista da educação."
+   },
+   {
+    "id": "b",
+    "text": "a metodologia freiriana exige formação sólida e tempo para um trabalho docente centrado em profundo conhecimento das condições de vida do educando."
+   },
+   {
+    "id": "c",
+    "text": "é surpreendente que uma figura do status de Paulo Freire possa se relacionar com tanta simplicidade e empatia com qualquer pessoa que dela se acerca."
+   },
+   {
+    "id": "d",
+    "text": "o vigor das ideias freirianas continuará dividindo os educadores que acreditam na força de uma educação humanista, inclusiva e emancipadora."
+   },
+   {
+    "id": "e",
+    "text": "Paulo Freire será sempre considerado um perigo por quem pretende calar a voz daqueles que nunca tiveram vez nas dinâmicas de poder do Estado e da sociedade."
+   }
+  ],
+  "pages": [
+   3,
+   4
+  ],
+  "statement": "Texto 1 (trechos)\nQuem tem medo de Paulo Freire?\nForça de uma educação humanista, inclusiva e emancipadora sempre prevalecerá\nDagmar Zibas, doutora em educação pela USP\n\n[...] A resposta estava dada e, infelizmente, ainda é válida: um educador que ajude o aluno a compreender-se como protagonista de sua própria história, da história de sua comunidade e de seu país será sempre considerado um perigo por quem pretende calar a voz daqueles que nunca tiveram vez nas dinâmicas de poder do Estado e da sociedade.\n\nCom a queda da ditadura, pensou-se que as tentativas de suprimir a concepção freiriana da educação estariam definitivamente enterradas. Mas nova perplexidade nos aguardava.\n\nNo final dos anos 1980 e na década seguinte, a abordagem educacional de Freire, extremamente valorizada no exterior, sofria aqui críticas de intelectuais que abraçaram uma concepção utilitarista da educação, concepção divulgada em documentos do Banco Mundial. [...]\n\nNeste domingo (19), dia de comemoração do centenário do patrono da educação brasileira, é desalentador registrar que, novamente, esferas oficiais estão tentando apagar a extraordinária contribuição de Paulo Freire para projetos de desenvolvimento integral dos educandos. Entretanto, como nas tentativas anteriores, o vigor das ideias freirianas prevalecerá, inspirando, aqui e em todo mundo, educadores que acreditam na força de uma educação humanista, inclusiva, e, portanto, emancipadora.\n(Folha de S.Paulo, setembro de 2021)\n\nA alternativa que resume a tese defendida neste artigo de opinião é:",
+  "statementComplete": true
+ },
+ {
+  "number": 2,
+  "topicId": "por_texto",
+  "subject": "Português",
+  "chapter": "Gêneros Textuais",
+  "title": "O subtítulo adianta a opinião",
+  "concept": "Em artigo de opinião, o subtítulo costuma trazer a posição de quem escreve, antes dos argumentos.",
+  "steps": [
+   "O subtítulo afirma que uma educação “humanista, inclusiva e emancipadora sempre prevalecerá”.",
+   "Isso é julgamento, e não fato. É a opinião da autora.",
+   "As mesmas palavras voltam na última frase do artigo: o subtítulo antecipa o que será desenvolvido. A está certa.",
+   "B: ele não traz prova nem credencial. C: o medo está no título. D: o subtítulo afirma, e não aumenta a dúvida. E: não diz quem tem medo.",
+   "Alternativa A."
+  ],
+  "trap": "Marcar E, porque título e subtítulo estão juntos. A pergunta é “quem tem medo?”, e o subtítulo não responde quem.",
+  "retrieval": [
+   "Que palavra do subtítulo mostra certeza sobre o futuro?",
+   "Por que esse subtítulo não caberia em uma notícia?"
+  ],
+  "transfer": "Exercício autoral: crie um subtítulo opinativo para o artigo “A hora do recreio”.",
+  "criteria": [
+   "Traz um julgamento.",
+   "Indica a posição que será defendida."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "antecipa ao leitor elementos da opinião da autora a ser desenvolvida ao longo do artigo."
+   },
+   {
+    "id": "b",
+    "text": "aumenta a credibilidade do argumento utilizado e reforça a autoridade da autora do texto."
+   },
+   {
+    "id": "c",
+    "text": "induz o leitor à compreensão de que o medo será o tema principal desenvolvido na matéria."
+   },
+   {
+    "id": "d",
+    "text": "reforça a dúvida desencadeada pelo título, de modo a aumentar a curiosidade do leitor."
+   },
+   {
+    "id": "e",
+    "text": "tem o objetivo de responder antecipadamente à pergunta presente no título da reportagem."
+   }
+  ],
+  "pages": [
+   3,
+   4
+  ],
+  "statement": "Texto 1 (trechos)\nQuem tem medo de Paulo Freire?\nForça de uma educação humanista, inclusiva e emancipadora sempre prevalecerá\nDagmar Zibas, doutora em educação pela USP\n\n[...] A resposta estava dada e, infelizmente, ainda é válida: um educador que ajude o aluno a compreender-se como protagonista de sua própria história, da história de sua comunidade e de seu país será sempre considerado um perigo por quem pretende calar a voz daqueles que nunca tiveram vez nas dinâmicas de poder do Estado e da sociedade.\n\nCom a queda da ditadura, pensou-se que as tentativas de suprimir a concepção freiriana da educação estariam definitivamente enterradas. Mas nova perplexidade nos aguardava.\n\nNo final dos anos 1980 e na década seguinte, a abordagem educacional de Freire, extremamente valorizada no exterior, sofria aqui críticas de intelectuais que abraçaram uma concepção utilitarista da educação, concepção divulgada em documentos do Banco Mundial. [...]\n\nNeste domingo (19), dia de comemoração do centenário do patrono da educação brasileira, é desalentador registrar que, novamente, esferas oficiais estão tentando apagar a extraordinária contribuição de Paulo Freire para projetos de desenvolvimento integral dos educandos. Entretanto, como nas tentativas anteriores, o vigor das ideias freirianas prevalecerá, inspirando, aqui e em todo mundo, educadores que acreditam na força de uma educação humanista, inclusiva, e, portanto, emancipadora.\n(Folha de S.Paulo, setembro de 2021)\n\nO subtítulo “Força de uma educação humanista, inclusiva e emancipadora sempre prevalecerá”, no contexto global do texto:",
+  "statementComplete": true
+ },
+ {
+  "number": 3,
+  "topicId": "por_sintaxe",
+  "subject": "Português",
+  "chapter": "Orações Adverbiais",
+  "title": "Elogiado lá, criticado aqui",
+  "concept": "Uma oração reduzida pode criar contraste sem usar “embora”. Aqui, ela opõe o que acontecia fora do país ao que acontecia dentro.",
+  "steps": [
+   "Desenvolva a oração: “embora fosse extremamente valorizada no exterior, a abordagem sofria aqui críticas”.",
+   "A ideia é de concessão: o elogio lá fora torna a crítica daqui mais estranha.",
+   "Essa estranheza já tinha nome na frase anterior: “nova perplexidade nos aguardava”. D junta as duas.",
+   "A: a oração fala da obra de Freire, e não do utilitarismo. B e E: no exterior ele era valorizado. C: a oração mostra valorização, e não o contrário.",
+   "Alternativa D."
+  ],
+  "trap": "Analisar a oração sozinha e esquecer a frase anterior. O efeito depende da palavra “perplexidade”.",
+  "retrieval": [
+   "Que conjunção tornaria a ideia explícita?",
+   "Que palavra da frase marca o lugar oposto a “exterior”?"
+  ],
+  "transfer": "Exercício autoral: escreva uma frase com uma oração reduzida que crie contraste sobre um time de futebol.",
+  "criteria": [
+   "Exemplo: “Aplaudido fora de casa, o time era vaiado aqui”.",
+   "A oração pode ser trocada por uma com “embora”."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "a concepção utilitarista da educação criticada por Paulo Freire no Brasil."
+   },
+   {
+    "id": "b",
+    "text": "a crítica à intelectualidade estrangeira defensora do pensamento freiriano."
+   },
+   {
+    "id": "c",
+    "text": "a desvalorização do pensamento humanista de Paulo Freire com o fim da ditadura."
+   },
+   {
+    "id": "d",
+    "text": "a perplexidade diante das críticas no Brasil à abordagem educacional de Paulo Freire."
+   },
+   {
+    "id": "e",
+    "text": "a tentativa de suprimir em solo estrangeiro as concepções educacionais freirianas."
+   }
+  ],
+  "pages": [
+   5
+  ],
+  "statement": "Leia o seguinte trecho do texto 1:\n\nCom a queda da ditadura, pensou-se que as tentativas de suprimir a concepção freiriana da educação estariam definitivamente enterradas. Mas nova perplexidade nos aguardava. No final dos anos 1980 e na década seguinte, a abordagem educacional de Freire, extremamente valorizada no exterior, sofria aqui críticas de intelectuais que abraçaram uma concepção utilitarista da educação, concepção divulgada em documentos do Banco Mundial.\n\nA oração reduzida “extremamente valorizada no exterior” reforça discursivamente:",
+  "statementComplete": true
+ },
+ {
+  "number": 4,
+  "topicId": "por_texto",
+  "subject": "Português",
+  "chapter": "Figuras de Linguagem",
+  "title": "Quem são as “esferas oficiais”?",
+  "concept": "Metonímia troca um nome por outro com ligação próxima: o lugar pelas pessoas, o todo pela parte. Aqui, a instituição aparece no lugar de quem decide.",
+  "steps": [
+   "“Esferas oficiais” quer dizer governo, órgãos públicos. Os nomes das pessoas não aparecem.",
+   "A instituição no lugar dos responsáveis é metonímia.",
+   "O efeito é criticar sem acusar alguém pelo nome, com menos exposição para a autora. É o que diz E.",
+   "A: o texto segue formal. B: as duas palavras não se contradizem. C: não repetem a mesma ideia. D: não há exagero.",
+   "Alternativa E."
+  ],
+  "trap": "Marcar A, porque a expressão parece mais suave. O erro de A está no fim: a suavidade não diminui a formalidade.",
+  "retrieval": [
+   "Que outra metonímia comum usa um prédio no lugar do governo?",
+   "O que mudaria se a autora desse nomes?"
+  ],
+  "transfer": "Exercício autoral: explique a metonímia em “O Palácio do Planalto negou a informação”.",
+  "criteria": [
+   "O prédio está no lugar do governo ou de seus porta-vozes.",
+   "Há relação de lugar e ocupante."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "a expressão apresenta um eufemismo, na medida em que atribui um tom mais leve à argumentação da articulista, tornando a frase menos direta e depreciativa, o que diminui a formalidade da linguagem do texto."
+   },
+   {
+    "id": "b",
+    "text": "a expressão é paradoxal, na medida em que “esferas” refere-se a contextos não institucionais, o que contraria a semântica de “oficiais”, diminuindo assim a força argumentativa do texto."
+   },
+   {
+    "id": "c",
+    "text": "a expressão é pleonástica, já que são utilizadas duas palavras de mesmo campo semântico para dar maior destaque à argumentação da articulista."
+   },
+   {
+    "id": "d",
+    "text": "a expressão é hiperbólica e contribuiu para exaltar uma ideia, causando maior impacto e destacando o ponto de vista da autora de que o apagamento da contribuição de Paulo Freire é de responsabilidade do governo."
+   },
+   {
+    "id": "e",
+    "text": "a expressão é metonímica e contribuiu para o menor comprometimento da autora na atribuição de responsabilidade ao não se referir aos nomes dos responsáveis pelo apagamento da contribuição de Paulo Freire."
+   }
+  ],
+  "pages": [
+   5
+  ],
+  "statement": "Leia de novo o trecho do texto 1:\n\nNeste domingo (19), dia de comemoração do centenário do patrono da educação brasileira, é desalentador registrar que, novamente, esferas oficiais estão tentando apagar a extraordinária contribuição de Paulo Freire para projetos de desenvolvimento integral dos educandos.\n\nNo trecho em destaque, a respeito do emprego da expressão “esferas oficiais”, é CORRETO afirmar que:",
+  "statementComplete": true
+ },
+ {
+  "number": 5,
+  "topicId": "por_texto",
+  "subject": "Português",
+  "chapter": "Gêneros não Verbais: Fundamentos de Leitura",
+  "title": "Letras despejadas na cabeça do aluno",
+  "concept": "Paulo Freire chamava de “educação bancária” a aula em que o professor deposita conteúdo e o aluno só recebe. Ele defendia o contrário: construir o saber junto.",
+  "steps": [
+   "Na charge, as letras saem da boca do professor e caem dentro das cabeças abertas dos alunos.",
+   "É a imagem de transferir conhecimento.",
+   "B nega exatamente isso: “ensinar não é transferir conhecimento, mas criar as possibilidades”. A charge se contrapõe a ela.",
+   "A fala de coragem, C de libertação, D de troca entre quem ensina e quem aprende, e E de mudança social. Só B responde diretamente à imagem da transferência.",
+   "Alternativa B."
+  ],
+  "trap": "Marcar D, que também critica a mão única. A imagem central, porém, é o conteúdo sendo despejado, e é B que usa a palavra “transferir”.",
+  "retrieval": [
+   "Que detalhe mostra que os alunos não participam?",
+   "O que o pavio aceso em uma das cabeças pode sugerir?"
+  ],
+  "transfer": "Exercício autoral: descreva uma charge que ilustre a frase D.",
+  "criteria": [
+   "Professor e alunos trocam algo nos dois sentidos.",
+   "Ninguém aparece só recebendo."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "“A educação é um ato de amor, por isso um ato de coragem”."
+   },
+   {
+    "id": "b",
+    "text": "“Ensinar não é transferir conhecimento, mas criar as possibilidades para a sua própria produção ou a sua construção”."
+   },
+   {
+    "id": "c",
+    "text": "“Quando a educação não é libertadora, o sonho do oprimido é ser o opressor”."
+   },
+   {
+    "id": "d",
+    "text": "“Quem ensina aprende ao ensinar e quem aprende ensina ao aprender”."
+   },
+   {
+    "id": "e",
+    "text": "“Se a educação sozinha não transforma a sociedade, sem ela tampouco a sociedade muda”."
+   }
+  ],
+  "pages": [
+   6
+  ],
+  "statement": "Texto 2\n[Charge publicada no blog Eduzer, do Complexo do Alemão e da Penha. Um professor com chapéu de formatura, sobre um banquinho alto, solta pela boca uma nuvem de letras embaralhadas. Elas caem dentro das cabeças abertas de alunos sentados em fila. Uma das cabeças parece uma bomba com o pavio aceso. Há uma caveira sobre a mesa.]\n\nEssa charge se contrapõe a qual das frases do educador Paulo Freire?",
+  "statementComplete": true
+ },
+ {
+  "number": 6,
+  "topicId": "por_lit_classica_barroca",
+  "subject": "Português",
+  "chapter": "A Estética Barroca",
+  "title": "O falso nobre e sua árvore genealógica",
+  "concept": "Gregório de Matos satiriza a Bahia do século XVII. “Mapa da nobreza” é o registro da linhagem, o papel que prova o sangue nobre.",
+  "steps": [
+   "A pergunta pede o verso em que o status depende da linhagem da família.",
+   "“Mostra o patife da nobreza o mapa”: o malandro exibe um documento de nobreza para ser aceito.",
+   "É a linhagem usada como passe para o sucesso. C responde.",
+   "A fala de roubo. B, de difamação: a língua do vil derruba o nobre. D, de quem mais explora e finge ser isento. E encerra o poema.",
+   "Alternativa C."
+  ],
+  "trap": "Marcar A por ter a palavra “rico”. Ali, a riqueza vem de “rapar”, e não da família.",
+  "retrieval": [
+   "O que significa “trepa” em “ligeiro trepa”?",
+   "Que efeito tem a série “apa, epa, ipa, opa, upa”?"
+  ],
+  "transfer": "Exercício autoral: qual seria hoje o equivalente do “mapa da nobreza” em uma rede social?",
+  "criteria": [
+   "Algo que se exibe para parecer importante.",
+   "Explica a distância entre aparência e mérito."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "“Neste mundo é mais rico o que mais rapa”"
+   },
+   {
+    "id": "b",
+    "text": "“Com sua língua, ao nobre o vil decepa”"
+   },
+   {
+    "id": "c",
+    "text": "“Mostra o patife da nobreza o mapa”"
+   },
+   {
+    "id": "d",
+    "text": "“Mais isento se mostra o que mais chupa”"
+   },
+   {
+    "id": "e",
+    "text": "“E mais não digo, porque a Musa topa”"
+   }
+  ],
+  "pages": [
+   7
+  ],
+  "statement": "Texto 3\nAs cousas do mundo\nGregório de Matos\n\nNeste mundo é mais rico o que mais rapa:\nQuem mais limpo se faz, tem mais carepa;\nCom sua língua, ao nobre o vil decepa:\nO velhaco maior sempre tem capa.\nMostra o patife da nobreza o mapa:\nQuem tem mão de agarrar, ligeiro trepa;\nQuem menos falar pode, mais increpa:\nQuem dinheiro tiver, pode ser Papa.\nA flor baixa se inculca por tulipa;\nBengala hoje na mão, ontem garlopa,\nMais isento se mostra o que mais chupa.\nPara a tropa do trapo vazo a tripa\nE mais não digo, porque a Musa topa\nEm apa, epa, ipa, opa, upa.\n\nNo poema de Gregório de Matos há uma série de denúncias acerca da sociedade de sua época. Uma delas se caracteriza por um enriquecimento no qual sucesso ou insucesso dependeria do status social ou linhagem familiar. Isso pode ser identificado no seguinte verso:",
+  "statementComplete": true
+ },
+ {
+  "number": 7,
+  "topicId": "por_lit_classica_barroca",
+  "subject": "Português",
+  "chapter": "A Estética Barroca",
+  "title": "Bengala e garlopa no lugar de pessoas",
+  "concept": "Metonímia usa uma coisa ligada a outra para representá-la. O objeto que a pessoa carrega pode representar a sua classe social.",
+  "steps": [
+   "Bengala era acessório de fidalgo. Garlopa é ferramenta de marceneiro.",
+   "O verso não fala das pessoas: fala dos objetos. Cada objeto representa uma condição social.",
+   "Objeto no lugar da condição de quem o usa é metonímia.",
+   "B: não há exagero. C: o paradoxo é comum no Barroco, mas aqui os dois estados acontecem em tempos diferentes, “hoje” e “ontem”. D: há verbos omitidos, mas eles não escondem a passagem. E: não há suavização.",
+   "Alternativa A."
+  ],
+  "trap": "Marcar C, que diz algo verdadeiro sobre o Barroco. A pergunta é sobre este verso.",
+  "retrieval": [
+   "Que palavras marcam a mudança no tempo?",
+   "Que preconceito contra o trabalho manual aparece no verso?"
+  ],
+  "transfer": "Exercício autoral: faça uma frase no mesmo molde, com dois objetos de hoje.",
+  "criteria": [
+   "Exemplo: “Terno hoje no corpo, ontem avental”.",
+   "Cada objeto representa uma condição."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "trata-se de metonímias da condição social."
+   },
+   {
+    "id": "b",
+    "text": "são hipérboles acerca do enriquecimento."
+   },
+   {
+    "id": "c",
+    "text": "paradoxo é uma figura de estilo recorrente do Barroco."
+   },
+   {
+    "id": "d",
+    "text": "houve emprego proposital de uma elipse, que mascara passagem entre dois estados."
+   },
+   {
+    "id": "e",
+    "text": "há um eufemismo ao caracterizar o enriquecimento por uma bengala."
+   }
+  ],
+  "pages": [
+   7,
+   8
+  ],
+  "statement": "Texto 3\nAs cousas do mundo\nGregório de Matos\n\nNeste mundo é mais rico o que mais rapa:\nQuem mais limpo se faz, tem mais carepa;\nCom sua língua, ao nobre o vil decepa:\nO velhaco maior sempre tem capa.\nMostra o patife da nobreza o mapa:\nQuem tem mão de agarrar, ligeiro trepa;\nQuem menos falar pode, mais increpa:\nQuem dinheiro tiver, pode ser Papa.\nA flor baixa se inculca por tulipa;\nBengala hoje na mão, ontem garlopa,\nMais isento se mostra o que mais chupa.\nPara a tropa do trapo vazo a tripa\nE mais não digo, porque a Musa topa\nEm apa, epa, ipa, opa, upa.\n\nNo verso “Bengala hoje na mão, ontem garlopa”, Gregório de Matos repete sua crítica social comparando situações de sujeitos que enriquecem ilicitamente, mobilizando uma sutil ironia na oposição bengala (índice de fidalguia na época) e garlopa (instrumento de marcenaria usado em trabalhos manuais). Assim, pode-se compreender que:",
+  "statementComplete": true
+ },
+ {
+  "number": 8,
+  "topicId": "por_lit_classica_barroca",
+  "subject": "Português",
+  "chapter": "A Estética Neoclássica",
+  "title": "A natureza arrumada do Arcadismo",
+  "concept": "No Arcadismo, a natureza é calma e organizada pela razão. É o locus amoenus, lugar agradável onde tudo está em equilíbrio.",
+  "steps": [
+   "Na primeira estrofe, o gado pasta calmo, há sombra, e o casal se senta para meditar.",
+   "O que eles contemplam é a “regular beleza” e a “sábia natureza”: regra e sabedoria são ideias da razão.",
+   "Casal e paisagem convivem em equilíbrio. É o que diz D.",
+   "A: a lira segue o Arcadismo. B: não há sofrimento nem exagero de emoção, próprios do Romantismo. C: os princípios são iluministas. E: o poema defende a ordem, e não a irracionalidade.",
+   "Alternativa D."
+  ],
+  "trap": "Marcar B porque há amor e natureza. No Romantismo, a natureza reflete a emoção; no Arcadismo, serve de exemplo de equilíbrio.",
+  "retrieval": [
+   "Que verbo mostra que o casal pensa, e não só sente?",
+   "Que palavra da estrofe indica regra?"
+  ],
+  "transfer": "Exercício autoral: reescreva a primeira estrofe em prosa, com a natureza agitada de um poema romântico.",
+  "criteria": [
+   "A paisagem acompanha a emoção.",
+   "Some a ideia de ordem."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "A “Lira XIX” não se relaciona com nenhum dos princípios básicos do Arcadismo."
+   },
+   {
+    "id": "b",
+    "text": "A relação amorosa descrita e narrada na “Lira XIX” apresenta traços tipicamente românticos."
+   },
+   {
+    "id": "c",
+    "text": "A relação entre a dimensão humana e a natureza, construída no poema, está baseada em princípios anti-iluministas."
+   },
+   {
+    "id": "d",
+    "text": "Na primeira estrofe do poema, a relação do narrador com sua amada, bem como com a paisagem, é marcada por equilíbrio e racionalidade."
+   },
+   {
+    "id": "e",
+    "text": "O poema apresenta traços barrocos e defende a irracionalidade como modo para se alcançar a felicidade familiar."
+   }
+  ],
+  "pages": [
+   8,
+   9
+  ],
+  "statement": "Texto 4\nLira XIX (trechos)\nTomás Antônio Gonzaga\n\nEnquanto pasta alegre o manso gado,\nMinha bela Marília, nos sentemos\nÀ sombra deste cedro levantado.\nUm pouco meditemos\nNa regular beleza,\nQue em tudo quanto vive, nos descobre\nA sábia natureza.\n\nAtende, como aquela vaca preta\nO novilhinho seu dos mais separa,\nE o lambe, enquanto chupa a lisa teta.\n[...]\n\nRepara, como cheia de ternura\nEntre as asas ao filho essa ave aquenta,\nComo aquela esgravata a terra dura,\nE os seus assim sustenta:\nComo se encoleriza,\nE salta sem receio a todo o vulto,\nQue junto deles pisa.\n\nQue gosto não terá a esposa amante,\nQuando der ao filhinho o peito brando,\nE refletir então no seu semblante!\nQuando, Marília, quando\nDisser consigo: É esta\nDe teu querido pai a mesma barba,\nA mesma boca, e testa.\n[...]\n\nQue prazer não terão os pais ao verem\nCom as mães um dos filhos abraçados;\nJogar outros a luta, outros correrem\nNos cordeiros montados!\nQue estado de ventura!\nQue até naquilo, que de peso serve,\nInspira Amor, doçura.\n\nA consciência literária que dinamiza a formação do Arcadismo poético brasileiro no século XVIII está profundamente relacionada aos paradigmas do espírito Iluminista francês. De modo muito breve, pode-se dizer que um dos princípios que move o Iluminismo é a crença em uma razão “universal” e “natural” capaz de integrar o homem e a natureza através de um equilíbrio “eterno” e “imutável”. [...] É por seguir o princípio do “iluminismo vitorioso” que a natureza na lírica árcade dominante aparece sempre regulada e filtrada por um equilíbrio racionalizador (vale dizer, humanizador) através do qual a dimensão humana e a paisagem física convivem, sem nenhum tipo de conflito, em um artificial locus amuenos.\n\nTendo em vista as observações acima e suas possíveis relações com a “Lira XIX” de Tomás Antônio Gonzaga, assinale a alternativa CORRETA:",
+  "statementComplete": true
+ },
+ {
+  "number": 9,
+  "topicId": "por_lit_classica_barroca",
+  "subject": "Português",
+  "chapter": "A Estética Neoclássica",
+  "title": "Os bichos dão aula de família",
+  "concept": "O narrador aponta os animais para ensinar. A vaca que lambe o filhote e a ave que o aquece viram modelo para a família que ele quer com Marília.",
+  "steps": [
+   "Repare nos verbos: “Atende” e “Repara”. Ele pede atenção, como um professor.",
+   "Primeiro mostra os animais cuidando dos filhos. Depois imagina Marília com o filho nos braços.",
+   "A passagem de uma cena à outra é comparação com fim de ensino. É o que diz E.",
+   "A: ele aproxima, e não afasta. B: a ave só ataca para proteger os filhotes. C: os animais cuidam, sim, dos filhos. D: eles são exemplo de virtude.",
+   "Alternativa E."
+  ],
+  "trap": "Marcar B por causa de “se encoleriza”. A raiva da ave é prova de zelo pelos filhotes.",
+  "retrieval": [
+   "Que estrofe muda dos animais para a família humana?",
+   "Que papel o poema reserva à mulher?"
+  ],
+  "transfer": "Exercício autoral: discuta em duas frases o uso da natureza para dizer como a mulher deve viver.",
+  "criteria": [
+   "O poema apresenta como natural um costume da época.",
+   "Papéis sociais mudam; instinto animal não serve de regra."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "As atitudes dos animais são muito distantes da vida humana e interessa ao narrador enfatizar essa distância."
+   },
+   {
+    "id": "b",
+    "text": "Os animais se destacam pela agressividade e ausência de ternura e, segundo o narrador do poema, são dominados pela cólera."
+   },
+   {
+    "id": "c",
+    "text": "Os animais, ao contrário dos homens, desconhecem funções maternas e paternas e tal desconhecimento é elogiado pelo narrador do poema."
+   },
+   {
+    "id": "d",
+    "text": "Os animais, embora inocentes, não são criaturas abençoadas por deus e pelos princípios morais da tradição patriarcal."
+   },
+   {
+    "id": "e",
+    "text": "O narrador do poema se vale dos animais para (de maneira comparada, racional e pedagógica) expor seus ideais de felicidade familiar humana."
+   }
+  ],
+  "pages": [
+   8,
+   10
+  ],
+  "statement": "Texto 4\nLira XIX (trechos)\nTomás Antônio Gonzaga\n\nEnquanto pasta alegre o manso gado,\nMinha bela Marília, nos sentemos\nÀ sombra deste cedro levantado.\nUm pouco meditemos\nNa regular beleza,\nQue em tudo quanto vive, nos descobre\nA sábia natureza.\n\nAtende, como aquela vaca preta\nO novilhinho seu dos mais separa,\nE o lambe, enquanto chupa a lisa teta.\n[...]\n\nRepara, como cheia de ternura\nEntre as asas ao filho essa ave aquenta,\nComo aquela esgravata a terra dura,\nE os seus assim sustenta:\nComo se encoleriza,\nE salta sem receio a todo o vulto,\nQue junto deles pisa.\n\nQue gosto não terá a esposa amante,\nQuando der ao filhinho o peito brando,\nE refletir então no seu semblante!\nQuando, Marília, quando\nDisser consigo: É esta\nDe teu querido pai a mesma barba,\nA mesma boca, e testa.\n[...]\n\nQue prazer não terão os pais ao verem\nCom as mães um dos filhos abraçados;\nJogar outros a luta, outros correrem\nNos cordeiros montados!\nQue estado de ventura!\nQue até naquilo, que de peso serve,\nInspira Amor, doçura.\n\nDe que modo as imagens dos animais (leia-se: animais não humanos) são construídas na “Lira XIX”? Assinale a alternativa CORRETA:",
+  "statementComplete": true
+ },
+ {
+  "number": 10,
+  "topicId": "por_lit_classica_barroca",
+  "subject": "Português",
+  "chapter": "A Estética Neoclássica",
+  "title": "Onde ainda não há lição de família",
+  "concept": "O modelo familiar aparece nos versos com filhos, mães e pais, humanos ou animais. Um trecho só de cenário não traz esse modelo.",
+  "steps": [
+   "A pergunta quer o trecho em que o modelo NÃO aparece.",
+   "A e D mostram fêmeas cuidando dos filhotes. B traz pais, mães e filhos. E traz o filho parecido com o pai.",
+   "C mostra só o gado, o casal e a sombra do cedro: é o convite para sentar.",
+   "O conselho sobre família começa depois dessa abertura.",
+   "Alternativa C."
+  ],
+  "trap": "Não notar a negação do enunciado e procurar o trecho mais “familiar”. Sublinhe o “não”.",
+  "retrieval": [
+   "Por que os trechos com animais também mostram o modelo de família?",
+   "Em E, o que a semelhança com o pai reforça?"
+  ],
+  "transfer": "Exercício autoral: que verso da última estrofe resume o ideal de família do poema?",
+  "criteria": [
+   "“Que estado de ventura!” ou “Inspira Amor, doçura”.",
+   "Mostra a família como fonte de felicidade."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "Repara, como cheia de ternura / Entre as asas ao filho essa ave aquenta,"
+   },
+   {
+    "id": "b",
+    "text": "Que prazer não terão os pais ao verem / Com as mães um dos filhos abraçados;"
+   },
+   {
+    "id": "c",
+    "text": "Enquanto pasta alegre o manso gado, / Minha bela Marília, nos sentemos / À sombra deste cedro levantado."
+   },
+   {
+    "id": "d",
+    "text": "Atende, como aquela vaca preta / O novilhinho seu dos mais separa, / E o lambe, enquanto chupa a lisa teta."
+   },
+   {
+    "id": "e",
+    "text": "Disser consigo: É esta / De teu querido pai a mesma barba, / A mesma boca, e testa."
+   }
+  ],
+  "pages": [
+   8,
+   10
+  ],
+  "statement": "Texto 4\nLira XIX (trechos)\nTomás Antônio Gonzaga\n\nEnquanto pasta alegre o manso gado,\nMinha bela Marília, nos sentemos\nÀ sombra deste cedro levantado.\nUm pouco meditemos\nNa regular beleza,\nQue em tudo quanto vive, nos descobre\nA sábia natureza.\n\nAtende, como aquela vaca preta\nO novilhinho seu dos mais separa,\nE o lambe, enquanto chupa a lisa teta.\n[...]\n\nRepara, como cheia de ternura\nEntre as asas ao filho essa ave aquenta,\nComo aquela esgravata a terra dura,\nE os seus assim sustenta:\nComo se encoleriza,\nE salta sem receio a todo o vulto,\nQue junto deles pisa.\n\nQue gosto não terá a esposa amante,\nQuando der ao filhinho o peito brando,\nE refletir então no seu semblante!\nQuando, Marília, quando\nDisser consigo: É esta\nDe teu querido pai a mesma barba,\nA mesma boca, e testa.\n[...]\n\nQue prazer não terão os pais ao verem\nCom as mães um dos filhos abraçados;\nJogar outros a luta, outros correrem\nNos cordeiros montados!\nQue estado de ventura!\nQue até naquilo, que de peso serve,\nInspira Amor, doçura.\n\nNo poema de Tomás Antônio Gonzaga, Marília é apresentada como uma interlocutora a qual o narrador orienta acerca de uma organização e comportamento projetados por um modelo de família patriarcal. Em qual das alternativas abaixo isso não se apresenta?",
+  "statementComplete": true
+ },
+ {
+  "number": 11,
+  "topicId": "bio_genetica",
+  "subject": "Biologia",
+  "chapter": "Alelos Múltiplos e Herança dos Grupos Sanguíneos",
+  "title": "O que há na hemácia e o que há no plasma",
+  "concept": "Tipo A tem aglutinogênio A na hemácia e anti-B no plasma. Tipo O não tem aglutinogênio e tem os dois anticorpos. Segundo a notícia, A tem mais risco e O tem menos.",
+  "steps": [
+   "I: quem tem mais risco é o tipo A. “ii” é o genótipo do tipo O. Falsa.",
+   "II: sem aglutinogênios é o tipo O, com menor risco. Verdadeira.",
+   "III: anti-A aparece nos tipos B e O, e não no A. Falsa.",
+   "IV: os dois anticorpos juntos indicam tipo O, com menor risco. Verdadeira. V: doador universal é o O, e não o A. Falsa.",
+   "Alternativa C."
+  ],
+  "trap": "Confundir aglutinogênio, que fica na hemácia, com aglutinina, que fica no plasma. E lembrar que o estudo mostra associação, e não causa.",
+  "retrieval": [
+   "Que genótipos dão sangue tipo A?",
+   "Por que o tipo AB é receptor universal?"
+  ],
+  "transfer": "Exercício autoral: um casal tem genótipos Iᴬi e Iᴮi. Qual é a chance de um filho tipo O?",
+  "criteria": [
+   "Cada um passa i com chance 1/2.",
+   "1/4, ou 25%."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "I e III."
+   },
+   {
+    "id": "b",
+    "text": "II e III."
+   },
+   {
+    "id": "c",
+    "text": "II e IV."
+   },
+   {
+    "id": "d",
+    "text": "III e V."
+   },
+   {
+    "id": "e",
+    "text": "IV e V."
+   }
+  ],
+  "pages": [
+   11
+  ],
+  "statement": "Tipo sanguíneo e genes estão ligados à covid-19 grave, mostra estudo\n\nAs descobertas, [...] levam a crer que pessoas com sangue tipo A correm risco maior de desenvolver sintomas mais intensos quando infectadas pelo novo coronavírus. O risco de casos graves de covid-19 é 45% maior para pessoas com sangue tipo A do que pessoas com outros tipos sanguíneos, e parece ser 35% menor para pessoas com sangue tipo O.\n(Agência Brasil, junho de 2020)\n\nConsiderando a reportagem e os dados do estudo europeu realizado, leia as seguintes afirmativas e marque a opção que contém apenas as afirmativas CORRETAS:\n\nI – Pessoas com maior risco de desenvolver casos graves de covid-19 teriam fenótipo ii.\nII – Pessoas sem aglutinogênios em suas hemácias correriam menor risco de casos graves de covid-19.\nIII – Pessoas com aglutininas anti-A no plasma sanguíneo estariam mais propensas a casos graves de covid-19.\nIV – Pessoas que possuem o conjunto das aglutininas anti-A e anti-B no seu plasma sanguíneo estariam menos propensas a casos graves de covid-19.\nV – Pessoas que correm mais risco de casos graves de covid-19 de acordo com seu tipo sanguíneo podem ser doadoras universais no caso de transfusões sanguíneas.",
+  "statementComplete": true
+ },
+ {
+  "number": 12,
+  "topicId": "bio_fisio_animal",
+  "subject": "Biologia",
+  "chapter": "Reprodução Humana e Métodos Contraceptivos",
+  "title": "A menstruação vem da queda dos hormônios",
+  "concept": "Estrogênio e progesterona mantêm o endométrio. Se não há gravidez, o corpo-lúteo regride, os dois hormônios caem e o endométrio descama.",
+  "steps": [
+   "A questão pede a INCORRETA.",
+   "E diz que a menstruação vem do aumento dos hormônios. É o contrário: vem da queda.",
+   "B: o folículo produz estrogênio, e o endométrio cresce. C: a menopausa encerra os ciclos. D: o ovócito secundário vai para a tuba, e o útero se prepara. Corretas.",
+   "A: a menstruação vem cerca de 14 dias após a ovulação. A prova a colocou no fim do ciclo; muitos livros contam o primeiro dia dela como dia 1 do ciclo seguinte.",
+   "Alternativa E."
+  ],
+  "trap": "Marcar A por causa da contagem do ciclo. A diferença é de onde se começa a contar; em E, o erro é no mecanismo.",
+  "retrieval": [
+   "O que mantém a progesterona alta quando há gravidez?",
+   "Por que a pílula de uso contínuo evita a menstruação?"
+  ],
+  "transfer": "Exercício autoral: em um ciclo de 32 dias, em que dia deve ocorrer a ovulação?",
+  "criteria": [
+   "Conte 14 dias antes da próxima menstruação.",
+   "Por volta do 18º dia."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "A menstruação acontece na terceira (última) fase do ciclo menstrual, cerca de 14 dias após a ovulação."
+   },
+   {
+    "id": "b",
+    "text": "O folículo ovariano, ao produzir estrogênios na fase inicial do ciclo menstrual, provoca o crescimento do endométrio."
+   },
+   {
+    "id": "c",
+    "text": "A menopausa marca a interrupção definitiva das descamações do endométrio, por volta de 48 a 55 anos de idade."
+   },
+   {
+    "id": "d",
+    "text": "Em cada ciclo menstrual, a partir da puberdade, um ovócito secundário é lançado na tuba uterina e o útero prepara-se para receber um possível embrião."
+   },
+   {
+    "id": "e",
+    "text": "A menstruação se dá a partir do aumento expressivo na produção da progesterona e dos estrogênios, provocando degeneração e eliminação parcial do endométrio."
+   }
+  ],
+  "pages": [
+   12
+  ],
+  "statement": "Pobreza menstrual (trechos)\n\n“Considerada uma violação de direitos de pessoas que menstruam, a pobreza menstrual é um problema que envolve a falta de acesso a itens para a saúde menstrual, à infraestrutura de higiene e à educação necessária para lidar com a menstruação. [...]\n\nA precariedade menstrual traz riscos para a saúde, como infecções urinárias e vaginais. [...]\n(Nexo Jornal, outubro de 2021)\n\nAcerca da menstruação e dos processos relacionados ao ciclo menstrual, assinale a alternativa INCORRETA:",
+  "statementComplete": true
+ },
+ {
+  "number": 13,
+  "topicId": "bio_ecologia",
+  "subject": "Biologia",
+  "chapter": "Poluição: Aquecimento Global, POPs e Biorremediação",
+  "title": "O coral perde a cor e o alimento",
+  "concept": "O coral vive em mutualismo com algas que moram nos seus tecidos e fazem fotossíntese. Água quente demais quebra essa parceria: as algas saem, e sobra o esqueleto branco.",
+  "steps": [
+   "X: o CO₂ dissolvido forma ácido carbônico e aumenta a acidez da água.",
+   "Y: quem vive com os pólipos e dá alimento são as algas, as zooxantelas.",
+   "Z: sem as algas coloridas, o coral fica branco. É o branqueamento.",
+   "Junte: acidez, algas, branqueamento. Turbidez é falta de transparência, e esponjas não fazem fotossíntese.",
+   "Alternativa C."
+  ],
+  "trap": "Achar que o coral branco já morreu. Ele pode se recuperar se a água esfriar a tempo.",
+  "retrieval": [
+   "Que relação ecológica existe entre coral e alga?",
+   "Por que a acidez também atrapalha o esqueleto do coral?"
+  ],
+  "transfer": "Exercício autoral: por que recifes de coral vivem em águas rasas e claras?",
+  "criteria": [
+   "As algas precisam de luz.",
+   "Sem fotossíntese, falta alimento ao coral."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "Acidez, esponjas, escurecimento"
+   },
+   {
+    "id": "b",
+    "text": "Turbidez, esponjas, branqueamento"
+   },
+   {
+    "id": "c",
+    "text": "Acidez, algas, branqueamento"
+   },
+   {
+    "id": "d",
+    "text": "Turbidez, algas, branqueamento"
+   },
+   {
+    "id": "e",
+    "text": "Acidez, algas, escurecimento"
+   }
+  ],
+  "pages": [
+   12
+  ],
+  "statement": "“As alterações provocadas pelo aquecimento global comprometem diversos ecossistemas naturais. Dentre os mais severamente atingidos estão os recifes de corais, pois o aumento da concentração de gás carbônico eleva a (X) e a temperatura da água. Isto ocasiona a morte das (Y) associadas aos pólipos dos corais, que sem essa associação perdem grande parte do seu suprimento nutritivo e tendem à morte. Este fenômeno, denominado (Z) dos corais, afeta negativamente as relações ecológicas e reduz drasticamente a biodiversidade nos recifes de corais em diversas partes do planeta.” Assinale a alternativa CORRETA que se refere às letras X, Y e Z destacadas no texto.",
+  "statementComplete": true
+ },
+ {
+  "number": 14,
+  "topicId": "bio_biotecnologia",
+  "subject": "Biologia",
+  "chapter": "Biotecnologia",
+  "title": "Gene de fora, organismo transgênico",
+  "concept": "Transgênico é o organismo que recebeu, por técnica de laboratório, um gene de outro ser vivo. No mosquito, entram um gene letal e um que o faz brilhar.",
+  "steps": [
+   "O texto diz que o ovo recebe uma molécula de DNA com dois genes novos.",
+   "Inserir genes de fora no DNA de um ser vivo é transgenia.",
+   "Os machos passam o gene letal aos filhos, que morrem antes da fase adulta.",
+   "A: clone é cópia idêntica. B: melhoramento cruza e seleciona. C: terapia trata doenças. D: mutação é mudança no DNA já existente.",
+   "Alternativa E."
+  ],
+  "trap": "Marcar Mutação porque o DNA mudou. Mutação altera o que já existe; aqui, um gene foi acrescentado de propósito.",
+  "retrieval": [
+   "Por que se soltam machos, e não fêmeas?",
+   "Para que serve o gene do brilho?"
+  ],
+  "transfer": "Exercício autoral: uma bactéria com o gene humano da insulina é transgênica? E um gado obtido por cruzamentos?",
+  "criteria": [
+   "A bactéria é: recebeu gene de outra espécie.",
+   "O gado não: houve só seleção."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "Produção de Clones."
+   },
+   {
+    "id": "b",
+    "text": "Melhoramento Genético."
+   },
+   {
+    "id": "c",
+    "text": "Terapia Genômica."
+   },
+   {
+    "id": "d",
+    "text": "Mutação."
+   },
+   {
+    "id": "e",
+    "text": "Produção de Organismos Transgênicos."
+   }
+  ],
+  "pages": [
+   13
+  ],
+  "statement": "Uma estratégia recente no combate ao vetor da dengue é o uso de mosquitos modificados geneticamente. Nessa técnica, os mosquitos machos recebem a injeção de uma molécula de DNA que possui um gene que impede o desenvolvimento de seus descendentes e outro que permite a identificação dos insetos quando submetidos a uma determinada iluminação. Essa molécula de DNA é colocada ainda na fase de ovo do Aedes aegypti. Os machos produzidos são soltos no ambiente para que possam se acasalar com as fêmeas presentes no local e gerar descendentes que morrerão antes de chegar à fase adulta pela presença do gene letal. Como os mosquitos não chegarão à idade reprodutiva, a população do Aedes tenderá a diminuir com o tempo, levando ao controle biológico da dengue. O processo descrito acima corresponde a:",
+  "statementComplete": true
+ },
+ {
+  "number": 15,
+  "topicId": "bio_ecologia",
+  "subject": "Biologia",
+  "chapter": "Introdução à Ecologia",
+  "title": "Cada degrau gasta energia",
+  "concept": "A cada nível trófico, só uma parte da energia, perto de 10%, passa adiante. O resto é gasto na respiração ou sai nas fezes. Quem está mais perto das algas dispõe de mais energia.",
+  "steps": [
+   "Feijão: algas, zooplâncton e planctívoros. O topo é o 3º nível.",
+   "Manacá: há mais um degrau, os carnívoros, no 4º nível.",
+   "Com algas produzindo o mesmo, o 3º nível recebe cerca de 1% da energia delas, e o 4º, cerca de 0,1%. A está certa.",
+   "B inverte. C: nunca se aproveita toda a energia. D: menos energia sustenta menos biomassa. E: a perda entre algas e zooplâncton é parecida nos dois.",
+   "Alternativa A."
+  ],
+  "trap": "Achar que o peixe carnívoro, por ser maior, guarda mais energia. Conta o nível inteiro, e não um peixe só.",
+  "retrieval": [
+   "Por que raramente há mais de cinco níveis em uma cadeia?",
+   "Comer mais vegetais aproveita melhor a energia? Por quê?"
+  ],
+  "transfer": "Exercício autoral: se as algas fixam 20.000 kcal, quanto chega aos planctívoros, com 10% por nível?",
+  "criteria": [
+   "Zooplâncton: 2.000.",
+   "Planctívoros: 200 kcal."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "O lago Feijão tem maior energia contida no nível trófico de peixes planctívoros do que no nível trófico de peixes carnívoros do lago Manacá."
+   },
+   {
+    "id": "b",
+    "text": "O lago Manacá tem maior energia contida no nível trófico de peixes carnívoros do que nível trófico de peixes planctívoros do lago Feijão."
+   },
+   {
+    "id": "c",
+    "text": "Toda a energia fixada pelas algas é aproveitada pelo zooplâncton do lago Manacá."
+   },
+   {
+    "id": "d",
+    "text": "Os lagos Feijão e Manacá apresentam a mesma biomassa de peixes no topo da cadeia, planctívoros e carnívoros respectivamente."
+   },
+   {
+    "id": "e",
+    "text": "A perda de energia entre as algas e o zooplâncton é maior no lago Manacá."
+   }
+  ],
+  "pages": [
+   13
+  ],
+  "statement": "Um município da Zona da Mata de Minas Gerais possui 2 lagos próximos: o lago Feijão com 3 níveis tróficos (algas, zooplâncton e peixes planctívoros) e o lago Manacá com 4 níveis tróficos (algas, zooplâncton, peixes planctívoros e peixes carnívoros). Com base nessas informações, é CORRETO afirmar que:",
+  "statementComplete": true
+ },
+ {
+  "number": 16,
+  "topicId": "mat_geometria_analitica",
+  "subject": "Matemática",
+  "chapter": "Lugar Geométrico e Equação da Circunferência",
+  "title": "Complete o quadrado e veja o centro",
+  "concept": "A equação (x − a)² + (y − b)² = r² mostra o centro (a, b) e o raio r. Compare r com a distância do centro a cada eixo.",
+  "steps": [
+   "x² − 6x + 9 é (x − 3)². A equação vira (x − 3)² + y² = 4.",
+   "Centro (3, 0) e raio 2.",
+   "O centro está sobre o eixo x, então a circunferência o corta em dois pontos: y = 0 dá x = 1 e x = 5. É o que diz E.",
+   "A: ela tem uma parte abaixo do eixo x. B e C: o raio é 2. D: a distância do centro ao eixo y é 3, maior que o raio, então não há contato.",
+   "Alternativa E."
+  ],
+  "trap": "Dizer que o raio é 4. O número à direita é r², e não r.",
+  "retrieval": [
+   "Em que quadrantes a circunferência está?",
+   "Que raio faria a circunferência tocar o eixo y?"
+  ],
+  "transfer": "Exercício autoral: dê o centro e o raio de x² + y² − 8y + 16 = 9.",
+  "criteria": [
+   "x² + (y − 4)² = 9.",
+   "Centro (0, 4) e raio 3."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "está inteiramente localizada na reunião do 1º com o 2º quadrante."
+   },
+   {
+    "id": "b",
+    "text": "possui raio 4."
+   },
+   {
+    "id": "c",
+    "text": "possui raio 9."
+   },
+   {
+    "id": "d",
+    "text": "possui dois pontos em comum com o eixo das ordenadas."
+   },
+   {
+    "id": "e",
+    "text": "possui dois pontos em comum com o eixo das abscissas."
+   }
+  ],
+  "pages": [
+   14
+  ],
+  "statement": "Considere a circunferência C cuja equação, no plano cartesiano, seja dada por:\n\nC: x² − 6x + 9 + y² − 4 = 0\n\nSobre a circunferência C, é correto afirmar que",
+  "statementComplete": true
+ },
+ {
+  "number": 17,
+  "topicId": "mat_geometria_analitica",
+  "subject": "Matemática",
+  "chapter": "Estudo Analítico da Reta",
+  "title": "Inclinação diferente, um só encontro",
+  "concept": "Em y = ax + b, a é a inclinação e b é onde a reta corta o eixo y. Inclinações diferentes: um ponto em comum. Iguais: paralelas ou a mesma reta.",
+  "steps": [
+   "C: b₁ = b₂ e a₁ ≠ a₂. As duas cortam o eixo y no mesmo ponto e têm inclinações diferentes. Só se encontram ali. Correta.",
+   "A: a₁ = a₂ e b₁ ≠ b₂ dá paralelas, sem encontro.",
+   "B: a₁ = 2a₂ dá inclinações diferentes, pois a₂ não é zero. Há um só ponto em comum.",
+   "D e E: perpendiculares pedem a₁ · a₂ = −1, e não 1 nem soma −1.",
+   "Alternativa C."
+  ],
+  "trap": "Ler 2a₂ e 2b₂ como “a mesma reta multiplicada por 2”. Isso só valeria se o y também fosse multiplicado.",
+  "retrieval": [
+   "Qual é o ponto comum das retas em C?",
+   "Que inclinação tem a perpendicular a y = 2x?"
+  ],
+  "transfer": "Exercício autoral: as retas y = 3x + 1 e y = −x/3 + 4 são perpendiculares?",
+  "criteria": [
+   "3 · (−1/3) = −1.",
+   "Sim."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "se b₁ ≠ b₂ e a₁ = a₂ então r₁ e r₂ possuem exatamente um ponto em comum."
+   },
+   {
+    "id": "b",
+    "text": "se a₁ = 2a₂ e b₁ = 2b₂ então r₁ e r₂ possuem mais de um ponto em comum."
+   },
+   {
+    "id": "c",
+    "text": "se b₁ = b₂ e a₁ ≠ a₂ então r₁ e r₂ possuem exatamente um ponto em comum."
+   },
+   {
+    "id": "d",
+    "text": "se a₁ × a₂ = 1 então r₁ e r₂ são perpendiculares."
+   },
+   {
+    "id": "e",
+    "text": "se a₁ + a₂ = −1 então r₁ e r₂ são perpendiculares."
+   }
+  ],
+  "pages": [
+   14
+  ],
+  "statement": "Considere as retas r₁ e r₂ no plano cartesiano cujas equações são:\n\nr₁: y = a₁x + b₁ e r₂: y = a₂x + b₂,\n\ncom a₁, a₂, b₁ e b₂ números reais diferentes de zero.\n\nSobre as retas r₁ e r₂, é correto afirmar que",
+  "statementComplete": true
+ },
+ {
+  "number": 18,
+  "topicId": "mat_combinatoria",
+  "subject": "Matemática",
+  "chapter": "O Problema da Fila",
+  "title": "Letra repetida não conta duas vezes",
+  "concept": "Com letras todas diferentes, são n! anagramas. Trocar duas letras iguais de lugar não muda a palavra, então se divide pelo fatorial de cada repetição.",
+  "steps": [
+   "COMBINATORIA tem 12 letras.",
+   "Repetidas: O duas vezes, I duas vezes, A duas vezes.",
+   "Cada par conta cada palavra em dobro: divida por 2! três vezes.",
+   "Total: 12!/(2! · 2! · 2!).",
+   "Alternativa B."
+  ],
+  "trap": "Somar as repetições e usar 12!/6!. São três grupos separados de duas letras, e não seis letras iguais.",
+  "retrieval": [
+   "Por que se multiplicam os fatoriais no denominador?",
+   "Quantos anagramas tem CASO?"
+  ],
+  "transfer": "Exercício autoral: quantos anagramas tem BANANA?",
+  "criteria": [
+   "6!/(3! · 2!).",
+   "60."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "12!/2!"
+   },
+   {
+    "id": "b",
+    "text": "12!/(2! 2! 2!)"
+   },
+   {
+    "id": "c",
+    "text": "12!"
+   },
+   {
+    "id": "d",
+    "text": "12!/6!"
+   },
+   {
+    "id": "e",
+    "text": "12!/4!"
+   }
+  ],
+  "pages": [
+   14
+  ],
+  "statement": "Um anagrama é uma palavra feita com as letras de outra, como por exemplo: ASCO, CSAO, CAOS, COSA, SACO e OASC são alguns dos possíveis anagramas da palavra CASO.\n\nQuantos anagramas possui a palavra COMBINATORIA?",
+  "statementComplete": true
+ },
+ {
+  "number": 19,
+  "topicId": "mat_geometria_analitica",
+  "subject": "Matemática",
+  "chapter": "Distância entre um Ponto e uma Reta",
+  "title": "O lado está de pé",
+  "concept": "A altura é a distância do terceiro vértice à reta que contém o lado. Se o lado é vertical, essa distância é só a diferença dos valores de x.",
+  "steps": [
+   "A = (3, 4) e B = (3, −5) têm o mesmo x. O lado AB está na reta x = 3.",
+   "A altura sai de C = (4, 1) e chega a essa reta na horizontal.",
+   "Distância: |4 − 3| = 1 cm.",
+   "Confira pela área: base 9 e altura 1 dão 4,5 cm². O determinante dos três pontos dá o mesmo.",
+   "Alternativa D."
+  ],
+  "trap": "Responder 9, que é o comprimento de AB, ou 9/2, que é a área.",
+  "retrieval": [
+   "Em que ponto a altura encontra AB?",
+   "O triângulo ABC é obtusângulo em C?"
+  ],
+  "transfer": "Exercício autoral: qual é a altura relativa a AB se A = (1, 2), B = (7, 2) e C = (3, 8)?",
+  "criteria": [
+   "AB está em y = 2.",
+   "8 − 2 = 6."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "9"
+   },
+   {
+    "id": "b",
+    "text": "9/2"
+   },
+   {
+    "id": "c",
+    "text": "1/2"
+   },
+   {
+    "id": "d",
+    "text": "1"
+   },
+   {
+    "id": "e",
+    "text": "2"
+   }
+  ],
+  "pages": [
+   15
+  ],
+  "statement": "O triângulo ABC possui vértices com coordenadas A = (3, 4), B = (3, −5) e C = (4, 1) no sistema cartesiano no qual os eixos coordenados estão graduados em centímetros.\n\nA altura relativa ao lado AB do triângulo ABC mede, em centímetros,",
+  "statementComplete": true
+ },
+ {
+  "number": 20,
+  "topicId": "mat_equacoes",
+  "subject": "Matemática",
+  "chapter": "Modelagem Algébrica de Problemas I",
+  "title": "Três garçons, duas contas",
+  "concept": "Quando um valor depende da soma de outros dois, trate essa soma como uma incógnita só.",
+  "steps": [
+   "Seja S o que Paulo e João receberam juntos. Antônio recebeu (2/3)S.",
+   "S + (2/3)S = 300, então (5/3)S = 300 e S = 180.",
+   "João + Paulo = 180 e João − Paulo = 40.",
+   "Some as duas: 2 · João = 220, então João recebeu R$ 110,00. Confira: Paulo 70, Antônio 120, total 300.",
+   "Alternativa D."
+  ],
+  "trap": "Dar a Antônio 2/3 de 300, isto é, 200. A fração é da soma dos outros dois, e não do total.",
+  "retrieval": [
+   "Que fração do total Antônio recebeu?",
+   "Por que B traz o valor de Paulo?"
+  ],
+  "transfer": "Exercício autoral: dois irmãos dividem R$ 90. Um recebe metade do que o outro recebe. Quanto cada um leva?",
+  "criteria": [
+   "x + x/2 = 90.",
+   "R$ 60 e R$ 30."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "R$ 60,00"
+   },
+   {
+    "id": "b",
+    "text": "R$ 70,00"
+   },
+   {
+    "id": "c",
+    "text": "R$ 100,00"
+   },
+   {
+    "id": "d",
+    "text": "R$ 110,00"
+   },
+   {
+    "id": "e",
+    "text": "R$ 130,00"
+   }
+  ],
+  "pages": [
+   15
+  ],
+  "statement": "Ao final de um dia de trabalho, os garçons João, Antônio e Paulo dividiram entre si, R$ 300,00 em gorjetas. Antônio trabalhou por um período maior de tempo, e por isso, ele recebeu 2/3 da soma das gorjetas obtidas por Paulo e João. Paulo recebeu R$ 40,00 a menos que João.\n\nO valor que João recebeu no final do dia foi",
+  "statementComplete": true
+ }
+]

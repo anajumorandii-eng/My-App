@@ -1,0 +1,971 @@
+[
+ {
+  "number": 1,
+  "topicId": "por_texto",
+  "subject": "Português",
+  "chapter": "Intertextualidade e Interdiscursividade",
+  "title": "A voz de quem entende do assunto",
+  "concept": "Citar uma autoridade é trazer a fala de alguém reconhecido na área para dar peso ao argumento.",
+  "steps": [
+   "O texto discute liberdade de expressão, que é assunto do Direito.",
+   "E cita, palavra por palavra, um ministro do Supremo e autor de livro sobre direitos humanos. É a autoridade certa no assunto certo.",
+   "A usa um dicionário, mas para contar a fama e a data do termo. Não há um especialista defendendo a ideia.",
+   "B narra a origem do fenômeno. C dá um exemplo. D faz uma comparação.",
+   "Alternativa E."
+  ],
+  "trap": "Marcar A porque o trecho começa com “De acordo com”. Essa expressão mostra a fonte de uma informação. O argumento de autoridade pede a opinião de um especialista reconhecido.",
+  "retrieval": [
+   "Que palavras de E mostram que há uma fala alheia?",
+   "Que tipo de argumento aparece em C?"
+  ],
+  "transfer": "Exercício autoral: escreva uma frase que use um médico como autoridade para defender a vacinação.",
+  "criteria": [
+   "Nome ou cargo que mostre por que a pessoa entende do tema.",
+   "A fala dela precisa sustentar a sua tese."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "De acordo com o dicionário australiano Macquarie, a \"cultura do cancelamento\" foi eleita o termo do ano de 2019, e não é para menos."
+   },
+   {
+    "id": "b",
+    "text": "(...) a cultura do cancelamento aparentemente teve início a partir da mobilização de vítimas de assédio e abuso sexual (Movimento #MeToo)."
+   },
+   {
+    "id": "c",
+    "text": "Um dos exemplos recentes da cultura do cancelamento nas redes sociais ocorreu com uma digital influencer do mundo fitness que, (...), reuniu alguns amigos (...)."
+   },
+   {
+    "id": "d",
+    "text": "Numa breve analogia, comparar o Direito com o \"Tribunal da Internet\" seria como se, (...) o recurso do \"cancelado\" fosse provido para afastar a condenação."
+   },
+   {
+    "id": "e",
+    "text": "Nas palavras do atual Ministro Alexandre de Moraes: a liberdade de expressão constitui um dos fundamentos essenciais de uma sociedade democrática (...)."
+   }
+  ],
+  "pages": [
+   3,
+   4,
+   5
+  ],
+  "statement": "Texto I (trechos)\nO \"Tribunal da Internet\" e os efeitos da cultura do cancelamento\nThays Bertoncini da Silva e Erica Marie Viterito Honda\n\nDe acordo com o dicionário australiano Macquarie, a \"cultura do cancelamento\" foi eleita o termo do ano de 2019, e não é para menos. Mesmo não tendo um marco exato de origem, a cultura do cancelamento aparentemente teve início a partir da mobilização de vítimas de assédio e abuso sexual (Movimento #MeToo), que ganhou maior visibilidade em 2017 por força das denúncias realizadas em Hollywood. [...]\n\nOcorre que, especificamente com relação à cultura do cancelamento, e ao contrário do Direito em que há um devido processo legal para justificar uma punição ou não, o \"Tribunal da Internet\" não costuma oportunizar sequer o exercício do contraditório. Na maioria das vezes, aliás, a cultura do cancelamento costuma ter efeitos imediatos, de modo que a onda de boicote tem início tão logo o erro ou conduta tidos como reprováveis são notados e expostos. Tal imediatismo, porém, traz à tona certa intolerância e muita polarização, demonstrando assim que a sanção antecede a defesa. Dessa forma, o ambiente virtual torna-se hostil, seletivo e, por vezes, injusto. [...]\n\nNesse contexto, observa-se que o \"Tribunal da Internet\" não realiza seus julgamentos com igualdade ou proporcionalidade. Primeiro, porque deixa-se de discutir ideias e passa-se a discutir pessoas ou empresas. Segundo, porque poucos preferem ouvir, entender e formar uma opinião antes de atacar. [...]\n(Migalhas, julho de 2020)\n\nUma das estratégias argumentativas mais utilizadas é a citação de autoridade. É o que as autoras fazem no trecho:",
+  "statementComplete": true
+ },
+ {
+  "number": 2,
+  "topicId": "por_texto",
+  "subject": "Português",
+  "chapter": "Figuras de Linguagem",
+  "title": "Por que chamar a internet de tribunal",
+  "concept": "A metáfora aproxima duas coisas por um traço em comum. Aqui, o traço é o ato de julgar.",
+  "steps": [
+   "O que se faz em um tribunal: alguém é julgado e recebe uma pena.",
+   "O que se faz nas redes, segundo o texto: usuários julgam a conduta dos outros e aplicam o boicote.",
+   "O ponto em comum é julgar o comportamento alheio. B responde.",
+   "A fala de status e C de ilegalidade, que não explicam a imagem. D e E dizem o contrário do texto, que chama esses julgamentos de desiguais e injustos.",
+   "Alternativa B."
+  ],
+  "trap": "Escolher D ou E por lembrar que um tribunal de verdade deve ser imparcial e fundamentado. As autoras usam a imagem como crítica: nas redes há julgamento sem direito de defesa.",
+  "retrieval": [
+   "Que etapa do processo legal falta ao “Tribunal da Internet”?",
+   "Por que o título usa aspas?"
+  ],
+  "transfer": "Exercício autoral: explique a metáfora “a memória é um arquivo”. Qual é o traço comum e onde a comparação falha?",
+  "criteria": [
+   "Traço comum: guardar e buscar informações.",
+   "Falha: a memória muda o que guarda, e o arquivo não."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "à busca por status da maioria dos usuários das redes sociais."
+   },
+   {
+    "id": "b",
+    "text": "à conduta de usuários de redes de julgar comportamentos alheios."
+   },
+   {
+    "id": "c",
+    "text": "à ilegalidade dos comportamentos dos usuários das redes sociais."
+   },
+   {
+    "id": "d",
+    "text": "ao caráter imparcial dos julgamentos de usuários de redes sociais."
+   },
+   {
+    "id": "e",
+    "text": "ao caráter justo e fundamentado das interações em redes sociais."
+   }
+  ],
+  "pages": [
+   3,
+   4,
+   5
+  ],
+  "statement": "Texto I (trechos)\nO \"Tribunal da Internet\" e os efeitos da cultura do cancelamento\nThays Bertoncini da Silva e Erica Marie Viterito Honda\n\nDe acordo com o dicionário australiano Macquarie, a \"cultura do cancelamento\" foi eleita o termo do ano de 2019, e não é para menos. Mesmo não tendo um marco exato de origem, a cultura do cancelamento aparentemente teve início a partir da mobilização de vítimas de assédio e abuso sexual (Movimento #MeToo), que ganhou maior visibilidade em 2017 por força das denúncias realizadas em Hollywood. [...]\n\nOcorre que, especificamente com relação à cultura do cancelamento, e ao contrário do Direito em que há um devido processo legal para justificar uma punição ou não, o \"Tribunal da Internet\" não costuma oportunizar sequer o exercício do contraditório. Na maioria das vezes, aliás, a cultura do cancelamento costuma ter efeitos imediatos, de modo que a onda de boicote tem início tão logo o erro ou conduta tidos como reprováveis são notados e expostos. Tal imediatismo, porém, traz à tona certa intolerância e muita polarização, demonstrando assim que a sanção antecede a defesa. Dessa forma, o ambiente virtual torna-se hostil, seletivo e, por vezes, injusto. [...]\n\nNesse contexto, observa-se que o \"Tribunal da Internet\" não realiza seus julgamentos com igualdade ou proporcionalidade. Primeiro, porque deixa-se de discutir ideias e passa-se a discutir pessoas ou empresas. Segundo, porque poucos preferem ouvir, entender e formar uma opinião antes de atacar. [...]\n(Migalhas, julho de 2020)\n\nA construção metafórica “Tribunal da Internet” é autorizada devido",
+  "statementComplete": true
+ },
+ {
+  "number": 3,
+  "topicId": "por_norma_culta",
+  "subject": "Português",
+  "chapter": "Advérbio e Locuções Adverbiais: Circunstanciadores",
+  "title": "Um advérbio que mostra cautela",
+  "concept": "Alguns advérbios não dizem como a ação aconteceu. Eles mostram o quanto quem escreve tem certeza do que diz.",
+  "steps": [
+   "Troque a palavra: “parece que teve início”. O sentido é de algo provável, não confirmado.",
+   "A frase anterior confirma: não há “um marco exato de origem”.",
+   "As autoras têm dúvida sobre qual movimento deu origem à cultura do cancelamento. É o que diz C.",
+   "A: não há desvalorização. B: discordar seria negar a origem, e elas apenas não têm certeza. D: 2017 é o ano de maior visibilidade, e não do início. E: o advérbio marca incerteza, e não sinceridade.",
+   "Alternativa C."
+  ],
+  "trap": "Confundir dúvida com discordância. Quem discorda apresenta outra versão. Quem usa “aparentemente” aceita a versão, com reserva.",
+  "retrieval": [
+   "Que outros advérbios mostram dúvida?",
+   "Como ficaria a frase com “certamente”?"
+  ],
+  "transfer": "Exercício autoral: reescreva “O réu aparentemente saiu às dez” de modo que o autor tenha certeza, e diga o que mudou.",
+  "criteria": [
+   "“O réu saiu comprovadamente às dez.”",
+   "O fato é o mesmo; muda o compromisso de quem afirma."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "a desvalorização do início da mobilização à cultura do cancelamento."
+   },
+   {
+    "id": "b",
+    "text": "a discordância quanto à origem do fenômeno da cultura do cancelamento."
+   },
+   {
+    "id": "c",
+    "text": "a dúvida quanto ao movimento que deu origem à cultura do cancelamento."
+   },
+   {
+    "id": "d",
+    "text": "a restrição à origem da cultura do cancelamento, iniciada em 2017."
+   },
+   {
+    "id": "e",
+    "text": "a sinceridade quanto à origem do fenômeno da cultura do cancelamento."
+   }
+  ],
+  "pages": [
+   3,
+   5
+  ],
+  "statement": "Releia o seguinte trecho do texto 1: \"Mesmo não tendo um marco exato de origem, a cultura do cancelamento aparentemente teve início a partir da mobilização de vítimas de assédio e abuso sexual (Movimento #MeToo), que ganhou maior visibilidade em 2017 por força das denúncias realizadas em Hollywood.\" Considerando o termo “aparentemente”, no contexto do trecho destacado acima, é correto afirmar que esse advérbio expressa o posicionamento das autoras do texto, indicando",
+  "statementComplete": true
+ },
+ {
+  "number": 4,
+  "topicId": "por_texto",
+  "subject": "Português",
+  "chapter": "Gêneros Textuais",
+  "title": "Uma carta para todo mundo ler",
+  "concept": "A carta aberta tem forma de carta, mas é publicada. Ela busca convencer o público sobre um problema coletivo.",
+  "steps": [
+   "Quem escreve: dezenas de pessoas assinam juntas. É uma carta coletiva.",
+   "Para quem: não há um destinatário com nome. Ela fala aos leitores em geral.",
+   "Para quê: “A inclusão democrática que buscamos só pode ser alcançada se nos manifestarmos contra o clima de intolerância”. É o que diz D.",
+   "A: não se dirige ao poder público. B: critica Trump, e não o apoia. C: defende o debate aberto, em vez de querer enfraquecê-lo. E: aplaude os protestos por justiça racial.",
+   "Alternativa D."
+  ],
+  "trap": "Marcar E porque a carta critica parte dos movimentos atuais. Ela separa as duas coisas: “Aplaudimos o primeiro acontecimento, mas levantamos nossas vozes contra o segundo”.",
+  "retrieval": [
+   "O que é o “primeiro acontecimento”? E o segundo?",
+   "Que diferença há entre carta aberta e carta pessoal?"
+  ],
+  "transfer": "Exercício autoral: escreva a primeira frase de uma carta aberta contra o fechamento de uma biblioteca do bairro.",
+  "criteria": [
+   "Diz quem assina e a quem se dirige.",
+   "Apresenta o problema já com uma posição."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "trata-se de uma carta aberta, endereçada ao poder público, com o objetivo de prestar contas à sociedade democrática e pôr fim à intolerância."
+   },
+   {
+    "id": "b",
+    "text": "trata-se de uma carta aberta, endereçada às instituições culturais que defendem os mesmos valores do presidente norte-americano."
+   },
+   {
+    "id": "c",
+    "text": "trata-se de uma carta assinada coletivamente com o objetivo de reivindicar engajamento político em favor do enfraquecimento das normas de debate aberto."
+   },
+   {
+    "id": "d",
+    "text": "trata-se de uma carta coletiva, endereçada aos leitores em geral, com o objetivo de argumentar contra a intolerância e buscar a inclusão democrática."
+   },
+   {
+    "id": "e",
+    "text": "trata-se de uma carta com vários signatários que têm como objetivo argumentar contrariamente aos protestos atuais por justiça racial e social."
+   }
+  ],
+  "pages": [
+   6,
+   7,
+   8
+  ],
+  "statement": "Texto II (trechos)\nUma carta sobre justiça e debate aberto\n7 de julho de 2020\n\nNossas instituições culturais enfrentam um momento de julgamento. Protestos poderosos por justiça racial e social estão levando a reivindicações há muito tempo esperadas por reforma da polícia, ao lado de chamados mais amplos por igualdade e inclusão maiores em toda a nossa sociedade, especialmente no ensino superior, no jornalismo, na filantropia e nas artes. Porém, essa necessária prestação de contas também intensificou um novo conjunto de atitudes morais e engajamentos políticos que tendem a enfraquecer nossas normas de debate aberto e tolerância de diferenças, em favor da conformidade ideológica. Aplaudimos o primeiro acontecimento, mas levantamos nossas vozes contra o segundo. As forças do iliberalismo vêm ganhando espaço em todo o mundo e contam com um aliado poderoso em Donald Trump, que representa uma ameaça real à democracia. Contudo, não se deve permitir que a resistência endureça, tornando-se um tipo próprio de dogma ou coerção – algo que demagogos de direita já vêm explorando. A inclusão democrática que buscamos só pode ser alcançada se nos manifestarmos contra o clima de intolerância que se instalou por todos os lados. [...]\n\nO melhor modo de derrotar más ideias é pela exposição das ideias, a discussão e a persuasão, não por tentativas de silenciá-las ou simplesmente desejar que não existissem. [...]\n\n[A carta é assinada por mais de cem escritores, professores, jornalistas e artistas, entre eles Margaret Atwood, Noam Chomsky, J.K. Rowling e Salman Rushdie.]\n(Folha de S.Paulo, julho de 2020)\n\nCom base na leitura do texto 2, podemos afirmar que:",
+  "statementComplete": true
+ },
+ {
+  "number": 5,
+  "topicId": "por_texto",
+  "subject": "Português",
+  "chapter": "Os Dois Níveis da Leitura",
+  "title": "Duas tendências no mesmo parágrafo",
+  "concept": "Para resumir um parágrafo argumentativo, ache os dois lados e a palavra que os separa. Aqui é “Porém”.",
+  "steps": [
+   "Primeira tendência: protestos por justiça racial e pedidos de igualdade e inclusão.",
+   "“Porém” abre a segunda: “atitudes morais e engajamentos políticos” que enfraquecem a tolerância às diferenças.",
+   "C junta os dois lados corretamente: de um lado, igualdade e inclusão; do outro, atitudes morais e intolerância.",
+   "A divide em dois o que é um lado só: justiça racial, igualdade e inclusão estão juntas. B faz o mesmo com polícia e ensino. D toma o debate aberto como primeira tendência, mas ele é o que está ameaçado. E inventa o apoio às instituições.",
+   "Alternativa C."
+  ],
+  "trap": "Ficar com A porque todas as palavras dela estão no texto. Palavras certas em posição errada também fazem uma alternativa falsa.",
+  "retrieval": [
+   "Que palavra marca a virada do parágrafo?",
+   "Qual das duas tendências os autores apoiam?"
+  ],
+  "transfer": "Exercício autoral: escreva um parágrafo curto com uma tendência que você aprova e outra que critica, separadas por “porém”.",
+  "criteria": [
+   "As duas tendências ficam claras e opostas.",
+   "O leitor percebe qual delas você defende."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "a confrontação de tendências contemporâneas, em que a primeira se traduz por protestos pela justiça racial; e a segunda, pelo chamado por igualdade e inclusão."
+   },
+   {
+    "id": "b",
+    "text": "a comparação de visões de mundo opostas, em que a primeira diz respeito a reformas na polícia; e a segunda, no ensino superior, no jornalismo, na filantropia e nas artes."
+   },
+   {
+    "id": "c",
+    "text": "a alusão a tendências contemporâneas, em que a primeira se apoia no direito à igualdade e à inclusão; e a segunda, em atitudes morais e na intolerância às diferenças."
+   },
+   {
+    "id": "d",
+    "text": "a contraposição de perspectivas distintas, em que a primeira se expressa nas normas de debate aberto; e a segunda, em favor da conformidade ideológica."
+   },
+   {
+    "id": "e",
+    "text": "a referência a concepções atuais diferenciadas, em que a primeira se manifesta pelo apoio às instituições sociais; e a segunda, pela resistência aos dogmas ou à coerção."
+   }
+  ],
+  "pages": [
+   6,
+   8
+  ],
+  "statement": "Texto II (trechos)\nUma carta sobre justiça e debate aberto\n7 de julho de 2020\n\nNossas instituições culturais enfrentam um momento de julgamento. Protestos poderosos por justiça racial e social estão levando a reivindicações há muito tempo esperadas por reforma da polícia, ao lado de chamados mais amplos por igualdade e inclusão maiores em toda a nossa sociedade, especialmente no ensino superior, no jornalismo, na filantropia e nas artes. Porém, essa necessária prestação de contas também intensificou um novo conjunto de atitudes morais e engajamentos políticos que tendem a enfraquecer nossas normas de debate aberto e tolerância de diferenças, em favor da conformidade ideológica. Aplaudimos o primeiro acontecimento, mas levantamos nossas vozes contra o segundo. As forças do iliberalismo vêm ganhando espaço em todo o mundo e contam com um aliado poderoso em Donald Trump, que representa uma ameaça real à democracia. Contudo, não se deve permitir que a resistência endureça, tornando-se um tipo próprio de dogma ou coerção – algo que demagogos de direita já vêm explorando. A inclusão democrática que buscamos só pode ser alcançada se nos manifestarmos contra o clima de intolerância que se instalou por todos os lados. [...]\n\nO melhor modo de derrotar más ideias é pela exposição das ideias, a discussão e a persuasão, não por tentativas de silenciá-las ou simplesmente desejar que não existissem. [...]\n\n[A carta é assinada por mais de cem escritores, professores, jornalistas e artistas, entre eles Margaret Atwood, Noam Chomsky, J.K. Rowling e Salman Rushdie.]\n(Folha de S.Paulo, julho de 2020)\n\nO primeiro parágrafo do texto 2 traça um quadro do \"momento de julgamento\" enfrentado pelas instituições culturais. Para descrever esse cenário, utilizou-se como estratégia:",
+  "statementComplete": true
+ },
+ {
+  "number": 6,
+  "topicId": "por_lit_classica_barroca",
+  "subject": "Português",
+  "chapter": "Renascimento e Camões",
+  "title": "O retrato do jeito de ser",
+  "concept": "O retrato físico descreve o corpo: cor, cabelo, traços. O psicológico descreve o temperamento: calma, doçura, tristeza.",
+  "steps": [
+   "Separe as alternativas que falam dela das que falam do poeta ou da paisagem.",
+   "C diz que os olhos são “sossegados” e “cansados”, mas sem ferir. O olhar mostra calma e mansidão.",
+   "O poema confirma esse temperamento adiante: “Leda mansidão”, “Presença serena”.",
+   "A e E falam do efeito dela sobre o poeta. B compara com flores e estrelas. D fica no cabelo, que é traço físico.",
+   "Alternativa C."
+  ],
+  "trap": "Rejeitar C porque cita olhos e a cor preta. Os versos misturam os dois retratos, mas só neles aparece o modo de ser da mulher.",
+  "retrieval": [
+   "Que estrofe do poema fala só do temperamento dela?",
+   "Em “me tem cativo”, quem é o prisioneiro?"
+  ],
+  "transfer": "Exercício autoral: descreva uma pessoa em duas frases, a primeira só física e a segunda só psicológica.",
+  "criteria": [
+   "A primeira usa o que se vê.",
+   "A segunda usa o modo de agir ou de sentir."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "Aquela cativa / Que me tem cativo, / Porque nela vivo"
+   },
+   {
+    "id": "b",
+    "text": "Nem no campo flores, / Nem no céu estrelas / Me parecem belas / Como os meus amores."
+   },
+   {
+    "id": "c",
+    "text": "Rosto singular, / Olhos sossegados, / Pretos e cansados"
+   },
+   {
+    "id": "d",
+    "text": "Pretos os cabelos, / Onde o povo vão / Perde opinião / Que os louros são belos."
+   },
+   {
+    "id": "e",
+    "text": "Nela, enfim, descansa / Toda a minha pena. / Esta é a cativa"
+   }
+  ],
+  "pages": [
+   9,
+   10
+  ],
+  "statement": "Texto III\nEndechas a Bárbara escrava\nLuís de Camões\n\nAquela cativa\nQue me tem cativo,\nPorque nela vivo\nJá não quer que viva.\nEu nunca vi rosa\nEm suaves molhos,\nQue pera meus olhos\nFosse mais fermosa.\nNem no campo flores,\nNem no céu estrelas\nMe parecem belas\nComo os meus amores.\nRosto singular,\nOlhos sossegados,\nPretos e cansados,\nMas não de matar.\nUma graça viva,\nQue neles lhe mora,\nPara ser senhora\nDe quem é cativa.\nPretos os cabelos,\nOnde o povo vão\nPerde opinião\nQue os louros são belos.\nPretidão de Amor,\nTão doce a figura,\nQue a neve lhe jura\nQue trocara a cor.\nLeda mansidão,\nQue o siso acompanha;\nBem parece estranha,\nMas bárbara não.\nPresença serena\nQue a tormenta amansa;\nNela, enfim, descansa\nToda a minha pena.\nEsta é a cativa\nQue me tem cativo;\nE. pois nela vivo,\nÉ força que viva.\n\nGlossário. Endechas: poema geralmente melancólico. Cativo(a): quem perdeu a liberdade. Fermosa: formosa. Leda: alegre. Siso: juízo.\n\nNeste poema, Camões tece elogios a uma mulher preta escravizada, por quem o eu-lírico se enamora. Ao falar sobre ela, produz um retrato psicológico que pode ser exemplificado nos seguintes versos:",
+  "statementComplete": true
+ },
+ {
+  "number": 7,
+  "topicId": "por_texto",
+  "subject": "Português",
+  "chapter": "Figuras de Linguagem",
+  "title": "Uma presença que acalma tempestades",
+  "concept": "Hipérbole é o exagero que dá força à expressão. Ninguém acalma uma tempestade só por estar presente.",
+  "steps": [
+   "Teste cada par: o nome da figura combina com os versos citados?",
+   "E: dizer que a presença dela “a tormenta amansa” exagera o efeito de sua calma. É hipérbole.",
+   "A: os dois versos citados não chegam a comparar. O segundo termo, os olhos dele, só aparece depois.",
+   "B: flores e estrelas se somam, não se opõem. C: “perde opinião” tem sentido direto, mudar de ideia. D: não há troca de um termo por outro próximo; há uma graça que mora nos olhos.",
+   "Alternativa E."
+  ],
+  "trap": "Marcar A porque a estrofe inteira compara a mulher com a rosa. A alternativa recorta só o começo da frase, sem o outro lado da comparação.",
+  "retrieval": [
+   "Onde há antítese de verdade neste poema?",
+   "Que palavra costuma marcar a comparação?"
+  ],
+  "transfer": "Exercício autoral: escreva uma hipérbole e uma antítese sobre uma noite de estudo.",
+  "criteria": [
+   "A hipérbole exagera um fato.",
+   "A antítese põe lado a lado ideias contrárias."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "Comparações: Eu nunca vi rosa / Em suaves molhos"
+   },
+   {
+    "id": "b",
+    "text": "Antítese: Nem no campo flores / Nem no céu estrelas"
+   },
+   {
+    "id": "c",
+    "text": "Metáfora: Onde o povo vão / Perde opinião"
+   },
+   {
+    "id": "d",
+    "text": "Metonímia: Uma graça viva / Que neles lhe mora"
+   },
+   {
+    "id": "e",
+    "text": "Hipérbole: Presença serena / Que a tormenta amansa"
+   }
+  ],
+  "pages": [
+   9,
+   10
+  ],
+  "statement": "Texto III\nEndechas a Bárbara escrava\nLuís de Camões\n\nAquela cativa\nQue me tem cativo,\nPorque nela vivo\nJá não quer que viva.\nEu nunca vi rosa\nEm suaves molhos,\nQue pera meus olhos\nFosse mais fermosa.\nNem no campo flores,\nNem no céu estrelas\nMe parecem belas\nComo os meus amores.\nRosto singular,\nOlhos sossegados,\nPretos e cansados,\nMas não de matar.\nUma graça viva,\nQue neles lhe mora,\nPara ser senhora\nDe quem é cativa.\nPretos os cabelos,\nOnde o povo vão\nPerde opinião\nQue os louros são belos.\nPretidão de Amor,\nTão doce a figura,\nQue a neve lhe jura\nQue trocara a cor.\nLeda mansidão,\nQue o siso acompanha;\nBem parece estranha,\nMas bárbara não.\nPresença serena\nQue a tormenta amansa;\nNela, enfim, descansa\nToda a minha pena.\nEsta é a cativa\nQue me tem cativo;\nE. pois nela vivo,\nÉ força que viva.\n\nGlossário. Endechas: poema geralmente melancólico. Cativo(a): quem perdeu a liberdade. Fermosa: formosa. Leda: alegre. Siso: juízo.\n\nAinda ao produzir um retrato acerca da cativa, Camões mobiliza recursos expressivos típicos na lírica portuguesa, tais como:",
+  "statementComplete": true
+ },
+ {
+  "number": 8,
+  "topicId": "por_lit_classica_barroca",
+  "subject": "Português",
+  "chapter": "Renascimento e Camões",
+  "title": "O padrão loiro, no século XVI e hoje",
+  "concept": "Um padrão de beleza é uma escolha social. Dois textos de épocas distantes podem apontar o mesmo padrão.",
+  "steps": [
+   "A questão pede uma denúncia que esteja nos dois poemas.",
+   "Em Camões: o “povo vão” pensa “que os louros são belos”, e os cabelos pretos dela desfazem essa opinião.",
+   "Em Sabino: a igreja ensina que anjo é “loiro e branco”. O cabelo loiro aparece de novo como ideal.",
+   "A, B e E são denúncias só do poema atual. D: Camões elogia a cor da pele; não há denúncia disso nos dois textos.",
+   "Alternativa C."
+  ],
+  "trap": "Escolher D porque os dois textos falam da cor da pele. O ponto comum que a prova pede é o valor dado ao cabelo loiro.",
+  "retrieval": [
+   "Que adjetivo Camões usa para o povo que só acha belo o loiro?",
+   "Por que Sabino repete “Somos todos iguais”?"
+  ],
+  "transfer": "Exercício autoral: cite uma propaganda ou personagem que repita esse padrão e explique como ela o ensina.",
+  "criteria": [
+   "Descreve o elemento concreto: cabelo, pele ou papel do personagem.",
+   "Explica a mensagem que fica para quem vê."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "A falsa diferenciação biológica marcada pelo tipo sanguíneo."
+   },
+   {
+    "id": "b",
+    "text": "A violência física praticada por agentes de segurança."
+   },
+   {
+    "id": "c",
+    "text": "A distinção estética com supervalorização da cor dos cabelos."
+   },
+   {
+    "id": "d",
+    "text": "A acentuação da diferença dos tons de pele de forma exótica."
+   },
+   {
+    "id": "e",
+    "text": "O tratamento social dependente da origem étnica."
+   }
+  ],
+  "pages": [
+   9,
+   10,
+   11
+  ],
+  "statement": "Texto III\nEndechas a Bárbara escrava\nLuís de Camões\n\nAquela cativa\nQue me tem cativo,\nPorque nela vivo\nJá não quer que viva.\nEu nunca vi rosa\nEm suaves molhos,\nQue pera meus olhos\nFosse mais fermosa.\nNem no campo flores,\nNem no céu estrelas\nMe parecem belas\nComo os meus amores.\nRosto singular,\nOlhos sossegados,\nPretos e cansados,\nMas não de matar.\nUma graça viva,\nQue neles lhe mora,\nPara ser senhora\nDe quem é cativa.\nPretos os cabelos,\nOnde o povo vão\nPerde opinião\nQue os louros são belos.\nPretidão de Amor,\nTão doce a figura,\nQue a neve lhe jura\nQue trocara a cor.\nLeda mansidão,\nQue o siso acompanha;\nBem parece estranha,\nMas bárbara não.\nPresença serena\nQue a tormenta amansa;\nNela, enfim, descansa\nToda a minha pena.\nEsta é a cativa\nQue me tem cativo;\nE. pois nela vivo,\nÉ força que viva.\n\nGlossário. Endechas: poema geralmente melancólico. Cativo(a): quem perdeu a liberdade. Fermosa: formosa. Leda: alegre. Siso: juízo.\n\nTexto IV\n[Trecho de “Somos todos iguais!”, de Wellington Sabino, poeta mineiro de slam. O verso “Somos todos iguais” se repete, e a cada vez vem um “mas” que o desmente: o sangue do povo negro escorre primeiro depois das batidas policiais; perante o cassetete, a pele preta apanha mais; só os negros foram escravizados no Brasil e expostos em zoológicos humanos na Europa. No fim, o poema pergunta até quando a igreja ensinará que anjo é loiro e branco e que preta é a cor do satanás.]\n\nNo Texto 4, do escritor mineiro contemporâneo Wellington Sabino, produzem-se reiteradamente denúncias acerca do racismo, que passou a ocupar o Brasil sobretudo com a colonização europeia e a escravidão. Dentre as denúncias acerca da condição racista, assinale aquela que está presente também no Texto 3 de Camões:",
+  "statementComplete": true
+ },
+ {
+  "number": 9,
+  "topicId": "por_lit_classica_barroca",
+  "subject": "Português",
+  "chapter": "A Estética Neoclássica",
+  "title": "A queixa de quem não consegue fugir",
+  "concept": "O tom de um poema é o sentimento que passa por ele. Procure as palavras de sentimento e o que o eu lírico diz desejar.",
+  "steps": [
+   "O passarinho preso por um laço é a imagem do eu lírico: quando acha que está livre, fica mais preso.",
+   "Veja o vocabulário: “desatino”, “tormento”, “ânsia minha”.",
+   "No fim ele se queixa: sofreria menos se não tivesse razão, como a avezinha. É um lamento.",
+   "A: quem se resigna aceita, e ele ainda sofre. B: não há raiva de Lise. C: consternação é abalo por uma notícia ou desgraça. D: letargia é falta de ação, e o pensamento dele não para.",
+   "Alternativa E."
+  ],
+  "trap": "Marcar resignação porque ele não consegue se soltar. Não conseguir fugir é diferente de aceitar.",
+  "retrieval": [
+   "O que o menino e o laço representam?",
+   "Por que a ave sofre menos que o eu lírico?"
+  ],
+  "transfer": "Exercício autoral: reescreva o último terceto em prosa, com tom de resignação.",
+  "criteria": [
+   "O eu lírico aceita a prisão.",
+   "As palavras de dor dão lugar a palavras de calma."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "resignação."
+   },
+   {
+    "id": "b",
+    "text": "ressentimento."
+   },
+   {
+    "id": "c",
+    "text": "consternação."
+   },
+   {
+    "id": "d",
+    "text": "letargia."
+   },
+   {
+    "id": "e",
+    "text": "lamento."
+   }
+  ],
+  "pages": [
+   12
+  ],
+  "statement": "Texto V\nSoneto XLVI\nCláudio Manuel da Costa (1729-1789)\n\nNão vês, Lise, brincar esse menino\nCom aquela avezinha? Estende o braço,\nDeixa-a fugir, mas apertando o laço,\nA condena outra vez ao seu destino.\nNessa mesma figura, eu imagino,\nTens minha liberdade, pois ao passo\nQue cuido que estou livre do embaraço,\nEntão me prende mais meu desatino.\nEm um contínuo giro o pensamento\nTanto a precipitar-me se encaminha,\nQue não vejo onde pare o meu tormento.\nMas fora menos mal esta ânsia minha,\nSe me faltasse a mim o entendimento,\nComo falta a razão a esta avezinha.\n\nO poema de Claudio Manuel da Costa, expoente do Arcadismo brasileiro, tem como efeito de sentido um tom de:",
+  "statementComplete": true
+ },
+ {
+  "number": 10,
+  "topicId": "por_texto",
+  "subject": "Português",
+  "chapter": "Intertextualidade e Interdiscursividade",
+  "title": "Três prisões e um tema",
+  "concept": "Para achar o tema comum, diga em uma frase o problema de cada texto e veja o que se repete.",
+  "steps": [
+   "Texto III: a mulher é escravizada, e o poeta se diz preso a ela. Falta liberdade aos dois, em sentidos diferentes.",
+   "Texto IV: fala da escravidão e da violência que continua a atingir o povo negro.",
+   "Texto V: “cuido que estou livre”, mas o amor prende o eu lírico como o laço prende a ave.",
+   "Equidade, igualdade e justiça servem ao Texto IV, mas não ao soneto de amor. Humanização também não aparece no soneto. Só a liberdade cabe nos três.",
+   "Alternativa D."
+  ],
+  "trap": "Escolher “Igualdade” por causa do título do Texto IV. A pergunta é sobre os três poemas juntos.",
+  "retrieval": [
+   "Em qual texto a falta de liberdade é só figurada?",
+   "Que palavra de Camões tem os dois sentidos, o real e o figurado?"
+  ],
+  "transfer": "Exercício autoral: cite uma canção ou um livro sobre liberdade e diga se ela é real, figurada ou as duas.",
+  "criteria": [
+   "Indica o trecho ou a situação.",
+   "Explica o sentido de liberdade naquele caso."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "Equidade."
+   },
+   {
+    "id": "b",
+    "text": "Igualdade."
+   },
+   {
+    "id": "c",
+    "text": "Justiça."
+   },
+   {
+    "id": "d",
+    "text": "Liberdade."
+   },
+   {
+    "id": "e",
+    "text": "Humanização."
+   }
+  ],
+  "pages": [
+   9,
+   10,
+   11,
+   12
+  ],
+  "statement": "Texto III\nEndechas a Bárbara escrava\nLuís de Camões\n\nAquela cativa\nQue me tem cativo,\nPorque nela vivo\nJá não quer que viva.\nEu nunca vi rosa\nEm suaves molhos,\nQue pera meus olhos\nFosse mais fermosa.\nNem no campo flores,\nNem no céu estrelas\nMe parecem belas\nComo os meus amores.\nRosto singular,\nOlhos sossegados,\nPretos e cansados,\nMas não de matar.\nUma graça viva,\nQue neles lhe mora,\nPara ser senhora\nDe quem é cativa.\nPretos os cabelos,\nOnde o povo vão\nPerde opinião\nQue os louros são belos.\nPretidão de Amor,\nTão doce a figura,\nQue a neve lhe jura\nQue trocara a cor.\nLeda mansidão,\nQue o siso acompanha;\nBem parece estranha,\nMas bárbara não.\nPresença serena\nQue a tormenta amansa;\nNela, enfim, descansa\nToda a minha pena.\nEsta é a cativa\nQue me tem cativo;\nE. pois nela vivo,\nÉ força que viva.\n\nGlossário. Endechas: poema geralmente melancólico. Cativo(a): quem perdeu a liberdade. Fermosa: formosa. Leda: alegre. Siso: juízo.\n\nTexto IV\n[Trecho de “Somos todos iguais!”, de Wellington Sabino, poeta mineiro de slam. O verso “Somos todos iguais” se repete, e a cada vez vem um “mas” que o desmente: o sangue do povo negro escorre primeiro depois das batidas policiais; perante o cassetete, a pele preta apanha mais; só os negros foram escravizados no Brasil e expostos em zoológicos humanos na Europa. No fim, o poema pergunta até quando a igreja ensinará que anjo é loiro e branco e que preta é a cor do satanás.]\n\nTexto V\nSoneto XLVI\nCláudio Manuel da Costa (1729-1789)\n\nNão vês, Lise, brincar esse menino\nCom aquela avezinha? Estende o braço,\nDeixa-a fugir, mas apertando o laço,\nA condena outra vez ao seu destino.\nNessa mesma figura, eu imagino,\nTens minha liberdade, pois ao passo\nQue cuido que estou livre do embaraço,\nEntão me prende mais meu desatino.\nEm um contínuo giro o pensamento\nTanto a precipitar-me se encaminha,\nQue não vejo onde pare o meu tormento.\nMas fora menos mal esta ânsia minha,\nSe me faltasse a mim o entendimento,\nComo falta a razão a esta avezinha.\n\nOs poemas 3, 4 e 5 foram produzidos por diferentes autores em diferentes espaços e tempos históricos. Contudo, compartilham em suas pautas temáticas a ideia de:",
+  "statementComplete": true
+ },
+ {
+  "number": 11,
+  "topicId": "bio_biotecnologia",
+  "subject": "Biologia",
+  "chapter": "Biotecnologia",
+  "title": "O camundongo com gene de coelho",
+  "concept": "Transgênico é o organismo que recebeu, por técnica humana, um gene de outra espécie.",
+  "steps": [
+   "O que foi feito: um gene de coelho entrou em células-ovo de camundongo.",
+   "O resultado: o animal tem no genoma DNA de outra espécie. Essa é a definição de transgênico.",
+   "A: clone é uma cópia genética. B: triploide tem três conjuntos de cromossomos.",
+   "C: híbrido nasce do cruzamento entre espécies, com metade do genoma de cada uma. E: aneuploide tem cromossomo a mais ou a menos.",
+   "Alternativa D."
+  ],
+  "trap": "Marcar “Híbrido” porque há DNA de duas espécies. No híbrido, a mistura vem da fecundação. No transgênico, um trecho escolhido de DNA é inserido em laboratório.",
+  "retrieval": [
+   "Por que o gene foi injetado na célula-ovo, e não em um adulto?",
+   "Todo organismo geneticamente modificado é transgênico?"
+  ],
+  "transfer": "Exercício autoral: uma bactéria recebe o gene humano da insulina. Ela é clone, híbrida ou transgênica? Justifique.",
+  "criteria": [
+   "Transgênica.",
+   "Recebeu gene de outra espécie por técnica de laboratório."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "Clone."
+   },
+   {
+    "id": "b",
+    "text": "Triploide."
+   },
+   {
+    "id": "c",
+    "text": "Híbrido."
+   },
+   {
+    "id": "d",
+    "text": "Transgênico."
+   },
+   {
+    "id": "e",
+    "text": "Aneuploide."
+   }
+  ],
+  "pages": [
+   13
+  ],
+  "statement": "A modificação genética da bactéria Escherichia coli foi um marco do início da Engenharia Genética há mais de 40 anos. Desde essa data até agora houve um extraordinário avanço das técnicas de manipulação genética. O primeiro transplante de genes bem sucedido entre animais de duas espécies diferentes foi feito em 1981, quando fragmentos de DNA de um coelho, contendo o gene para hemoglobina, foram injetados em células-ovo de camundongo, resultando em um organismo que, por ação humana, tinha sequência de DNA de outra espécie inserida em seu genoma. O ser vivo que resulta desse tipo de técnica recebe o nome de:",
+  "statementComplete": true
+ },
+ {
+  "number": 13,
+  "topicId": "bio_genetica",
+  "subject": "Biologia",
+  "chapter": "Segunda Lei de Mendel e Interação Gênica",
+  "title": "Dois genes, uma crista",
+  "concept": "Na interação gênica, dois ou mais genes definem juntos uma característica. Quando um esconde o outro, há epistasia. Quando nenhum esconde, a interação é não epistática.",
+  "steps": [
+   "O enunciado dá a pista: “em nenhum momento um gene impede a expressão de outro”.",
+   "Esconder o outro gene é justamente o que a epistasia faz. Então B e C caem.",
+   "O caso se resolve com os dois genes: R_E_ dá noz, R_ee dá rosa, rrE_ dá ervilha e rree dá simples.",
+   "D: a herança poligênica soma efeitos pequenos e gera variação contínua, como a altura. E: na pleiotropia, um gene só afeta várias características.",
+   "Alternativa A."
+  ],
+  "trap": "Ligar o nome “interação gênica” direto a epistasia. A epistasia é só um dos tipos.",
+  "retrieval": [
+   "Qual é a proporção do cruzamento RrEe × RrEe?",
+   "Qual é a diferença entre pleiotropia e interação gênica?"
+  ],
+  "transfer": "Exercício autoral: cruze uma ave de crista rosa RRee com uma de crista ervilha rrEE. Como serão os filhotes?",
+  "criteria": [
+   "Todos RrEe.",
+   "Todos com crista noz."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "Interação não epistática."
+   },
+   {
+    "id": "b",
+    "text": "Epistasia dominante."
+   },
+   {
+    "id": "c",
+    "text": "Epistasia recessiva."
+   },
+   {
+    "id": "d",
+    "text": "Herança poligênica."
+   },
+   {
+    "id": "e",
+    "text": "Pleiotropia."
+   }
+  ],
+  "pages": [
+   14
+  ],
+  "statement": "Há vários tipos de interação gênica, e dentre os exemplos mais conhecidos está o da forma da crista em algumas raças de galinha, dos experimentos de Bateson e Punnett. Eles observaram quatro tipos básicos de crista (noz, ervilha, rosa e simples), e verificaram que o cruzamento entre galos e galinhas com crista rosa e com crista ervilha produziam outro tipo de crista, que eles chamaram de “noz”. Perceberam assim que não havia dominância entre a crista rosa e a crista ervilha. Neste exemplo, a interação entre os genes ocorre, mas em nenhum momento um gene impede a expressão de outro. Com base nessas informações, assinale a alternativa CORRETA que se refere a este tipo de interação gênica.",
+  "statementComplete": true
+ },
+ {
+  "number": 14,
+  "topicId": "bio_ecologia",
+  "subject": "Biologia",
+  "chapter": "Introdução à Ecologia",
+  "title": "Que pirâmide pode ficar de ponta-cabeça",
+  "concept": "A pirâmide de energia nunca se inverte, porque parte da energia se perde a cada nível. As de biomassa e de número podem ter a base menor.",
+  "steps": [
+   "Leia os desenhos: em I, o segundo nível é maior que a base. Em II, a base é bem maior e cada nível diminui. Em III, os dois primeiros níveis são quase iguais.",
+   "II tem a forma da pirâmide de energia, e as gramíneas são produtoras em ambiente terrestre. B está correta.",
+   "A: em terra, árvores grandes têm muita biomassa, e a base seria larga. I lembra a biomassa de um ambiente aquático.",
+   "C: algas e cianobactérias são produtoras, e não consumidoras. D: muitos parasitas deixariam o segundo nível bem maior que a base. E: zooplâncton é consumidor.",
+   "Alternativa B."
+  ],
+  "trap": "Ler só a forma e esquecer os seres citados. C e E caem por isso: trocam o papel do fitoplâncton e do zooplâncton.",
+  "retrieval": [
+   "Por que a biomassa do fitoplâncton pode ser menor que a do zooplâncton?",
+   "Para onde vai a energia que não passa de nível?"
+  ],
+  "transfer": "Exercício autoral: uma árvore alimenta 500 lagartas, e as lagartas alimentam 10 aves. Desenhe a pirâmide de números e diga se ela é invertida.",
+  "criteria": [
+   "Base de 1, depois 500, depois 10.",
+   "A base é menor que o segundo nível; a de energia continuaria normal."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "A pirâmide I pode ser uma pirâmide de biomassa de um ecossistema terrestre, cujos produtores são árvores de grande porte."
+   },
+   {
+    "id": "b",
+    "text": "A pirâmide II pode ser uma pirâmide de energia de um ecossistema terrestre, cujos produtores são gramíneas."
+   },
+   {
+    "id": "c",
+    "text": "A pirâmide II pode ser uma pirâmide de biomassa de um ecossistema aquático, cujos consumidores primários são algas e cianobactérias."
+   },
+   {
+    "id": "d",
+    "text": "A pirâmide III pode ser uma pirâmide de número de indivíduos, cujos consumidores primários são parasitas de ciclo de vida curto."
+   },
+   {
+    "id": "e",
+    "text": "A pirâmide III pode ser uma pirâmide de biomassa de um ecossistema aquático, cujos produtores são o zooplâncton."
+   }
+  ],
+  "pages": [
+   14
+  ],
+  "statement": "As imagens a seguir representam pirâmides ecológicas, um modelo gráfico que expressa as relações entre os diferentes níveis tróficos nos ecossistemas. Analise-as e, em seguida, responda o que se pede.\n\nQual das opções abaixo expressa CORRETAMENTE as relações que elas representam entre os diferentes níveis tróficos de um ecossistema?",
+  "statementComplete": true
+ },
+ {
+  "number": 16,
+  "topicId": "mat_geometria_analitica",
+  "subject": "Matemática",
+  "chapter": "Posições Relativas entre uma Reta e uma Circunferência",
+  "title": "Duas retas que só encostam",
+  "concept": "Uma reta é tangente à circunferência quando a distância do centro até ela é igual ao raio.",
+  "steps": [
+   "Centro (0, 0) e raio 2. Retas por P(4, 0): y = m(x − 4), ou mx − y − 4m = 0.",
+   "Distância do centro à reta: |4m|/√(m² + 1) = 2.",
+   "Eleve ao quadrado: 16m² = 4(m² + 1). Então 12m² = 4 e m² = 1/3.",
+   "m = ±1/√3. As retas são y = −(1/√3)(x − 4) e y = (1/√3)(x − 4).",
+   "Alternativa A."
+  ],
+  "trap": "Perder tempo testando tudo. Só A e D passam por (4, 0): em B a reta passa por (1, 0), em C por (5, 0) e em E pela origem. Em D, a distância ao centro é 4/√2, maior que 2.",
+  "retrieval": [
+   "Por que as duas inclinações são opostas?",
+   "Que ângulo essas retas formam com o eixo x?"
+  ],
+  "transfer": "Exercício autoral: ache as retas tangentes a x² + y² = 9 que passam por (0, 6).",
+  "criteria": [
+   "Distância: 6/√(m² + 1) = 3, logo m² = 3.",
+   "y = √3x + 6 e y = −√3x + 6."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "y = −(1/√3)(x − 4) e y = (1/√3)(x − 4)"
+   },
+   {
+    "id": "b",
+    "text": "y = −(1/√2)(x − 1) e y = (1/√2)(x − 1)"
+   },
+   {
+    "id": "c",
+    "text": "y = −(1/√5)(x − 5) e y = (1/√5)(x − 5)"
+   },
+   {
+    "id": "d",
+    "text": "y = −x + 4 e y = x − 4"
+   },
+   {
+    "id": "e",
+    "text": "y = −x e y = x"
+   }
+  ],
+  "pages": [
+   15
+  ],
+  "statement": "Considere a circunferência de equação cartesiana\n\nC: x² + y² = 4\n\nDetermine equações cartesianas para as retas que passam pelo ponto P(4, 0) e são tangentes à circunferência C, acima.",
+  "statementComplete": true
+ },
+ {
+  "number": 17,
+  "topicId": "mat_geometria_analitica",
+  "subject": "Matemática",
+  "chapter": "Distância entre um Ponto e uma Reta",
+  "title": "A distância entre dois fios paralelos",
+  "concept": "A distância entre retas paralelas é a distância de um ponto de uma delas até a outra, medida na perpendicular.",
+  "steps": [
+   "Inclinação da primeira linha: (6 − 2)/(3 − 1) = 2. Da segunda: (7 − 3)/(3 − 1) = 2. São paralelas.",
+   "Primeira: passa por (1, 2), então y = 2x, ou 2x − y = 0.",
+   "Segunda: passa por (1, 3). Distância desse ponto à primeira: |2·1 − 3|/√(2² + 1²).",
+   "O resultado é 1/√5.",
+   "Alternativa E."
+  ],
+  "trap": "Responder 1, que é a diferença entre os pontos (1, 2) e (1, 3). Essa é a distância na vertical, e as linhas são inclinadas. O caminho mais curto é o perpendicular.",
+  "retrieval": [
+   "Como mostrar que duas retas são paralelas?",
+   "A distância mudaria se você usasse o ponto (3, 7)?"
+  ],
+  "transfer": "Exercício autoral: calcule a distância entre y = x e y = x + 4.",
+  "criteria": [
+   "Ponto (0, 4) e reta x − y = 0.",
+   "4/√2 = 2√2."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "1"
+   },
+   {
+    "id": "b",
+    "text": "1/√2"
+   },
+   {
+    "id": "c",
+    "text": "1/√3"
+   },
+   {
+    "id": "d",
+    "text": "1/√4"
+   },
+   {
+    "id": "e",
+    "text": "1/√5"
+   }
+  ],
+  "pages": [
+   16
+  ],
+  "statement": "De um avião, observam-se dois pares de postes. Tirou-se uma fotografia durante o voo. Cada par de postes pertence a uma mesma linha de transmissão de energia elétrica. Representados em um papel milimetrado, o primeiro par é A₁(1, 2) e A₂(3, 6) e o segundo par é B₁(1, 3) e B₂(3, 7). Supondo que as linhas de transmissão são retas, qual é a distância entre elas?",
+  "statementComplete": true
+ },
+ {
+  "number": 18,
+  "topicId": "mat_geometria_analitica",
+  "subject": "Matemática",
+  "chapter": "Lugar Geométrico e Equação da Circunferência",
+  "title": "Dois círculos que encolhem juntos",
+  "concept": "Em x² + y² = r², o lado direito é o raio ao quadrado. A área é πr², então a razão entre as áreas é a razão entre os r².",
+  "steps": [
+   "Raio de D: 100/98. Com redução de 2%, multiplica-se por 0,98 = 98/100. O raio novo é 1.",
+   "A variação é comum aos dois raios, e a área maior continua 70% maior que a menor.",
+   "Então r_C² = 1,7 · r_D² = 1,7 · 1 = 1,7.",
+   "A equação de C é x² + y² = 1,7.",
+   "Alternativa B."
+  ],
+  "trap": "Aplicar os 70% ao raio e escrever r_C = 1,7. O enunciado fala em área, e a área depende do raio ao quadrado. Confira também os coeficientes: em A, multiplicar por 2 dá x² + y² = 1,4.",
+  "retrieval": [
+   "Por que a razão entre as áreas não muda quando os dois raios encolhem 2%?",
+   "Quanto a área diminui quando o raio cai 2%?"
+  ],
+  "transfer": "Exercício autoral: um círculo tem área 44% maior que outro de raio 5. Qual é o raio dele?",
+  "criteria": [
+   "r² = 1,44 · 25 = 36.",
+   "Raio 6."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "(1/2)x² + (1/2)y² = 0,7"
+   },
+   {
+    "id": "b",
+    "text": "x² + y² = 1,7"
+   },
+   {
+    "id": "c",
+    "text": "3x² + 3y² = 2,7"
+   },
+   {
+    "id": "d",
+    "text": "0,7x² + 0,7y² = 3,7"
+   },
+   {
+    "id": "e",
+    "text": "0,3x² + 0,3y² = 4,7"
+   }
+  ],
+  "pages": [
+   16
+  ],
+  "statement": "Considere duas circunferências concêntricas, C e D, centradas na origem de um sistema de coordenadas cartesianas. Além disso, o raio de C é r_C e o raio de D é r_D, satisfazendo r_C > r_D. As áreas de C e D estão relacionadas da seguinte forma: para qualquer alteração percentual comum de r_C e r_D, a área da circunferência maior se mantém 70% maior que a área da menor. Se a equação da circunferência menor é x² + y² = (100/98)², qual é a equação que representa C depois de uma redução de 2% em r_D?",
+  "statementComplete": true
+ },
+ {
+  "number": 19,
+  "topicId": "mat_funcoes",
+  "subject": "Matemática",
+  "chapter": "Função Quadrática",
+  "title": "Três pontos, uma parábola",
+  "concept": "Se um ponto está no gráfico, suas coordenadas cumprem a equação. Três pontos dão três equações.",
+  "steps": [
+   "P(1, 1): a + b + c = 1. Q(2, 2): 4a + 2b + c = 2. R(4, 2): 16a + 4b + c = 2.",
+   "Segunda menos primeira: 3a + b = 1. Terceira menos segunda: 12a + 2b = 0, então b = −6a.",
+   "Troque: 3a − 6a = 1, logo a = −1/3 e b = 2.",
+   "c = 1 − a − b = 1 + 1/3 − 2 = −2/3.",
+   "Alternativa A."
+  ],
+  "trap": "Errar o sinal ao isolar b: de 12a + 2b = 0 vem b = −6a, e não 6a. Para conferir, troque os três pontos na resposta. Aqui, só a letra A já cumpre a + b + c = 1.",
+  "retrieval": [
+   "Q e R têm o mesmo y. Onde fica o vértice?",
+   "Por que a tem de ser negativo aqui?"
+  ],
+  "transfer": "Exercício autoral: ache a parábola que passa por (0, 3), (1, 2) e (3, 0), se ela existir.",
+  "criteria": [
+   "O sistema dá a = 0.",
+   "Os três pontos estão em uma reta, y = 3 − x; não há parábola."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "a = −1/3, b = 2 e c = −2/3"
+   },
+   {
+    "id": "b",
+    "text": "a = −1/4, b = 3 e c = −5/3"
+   },
+   {
+    "id": "c",
+    "text": "a = −1, b = 2 e c = −2"
+   },
+   {
+    "id": "d",
+    "text": "a = −4/3, b = 7 e c = −3"
+   },
+   {
+    "id": "e",
+    "text": "a = −3, b = 2 e c = −2/3"
+   }
+  ],
+  "pages": [
+   16
+  ],
+  "statement": "Determine a, b, c ∈ ℝ (a ≠ 0) de modo que os pontos P(1, 1), Q(2, 2) e R(4, 2) pertençam ao gráfico da função quadrática y = ax² + bx + c (x ∈ ℝ).",
+  "statementComplete": true
+ },
+ {
+  "number": 20,
+  "topicId": "mat_complexos_polinomios",
+  "subject": "Matemática",
+  "chapter": "Equações Polinomiais",
+  "title": "Três fatores que são números inteiros",
+  "concept": "Se um polinômio é divisível por x − a, então a é raiz. E um polinômio do 3º grau com três raízes pode ser escrito como produto de três fatores.",
+  "steps": [
+   "D(x) é divisível por x − 10, então D(10) = 0 e p(10) = 48.",
+   "Dividindo D(x) por x − 10, sobra x² − 8x + 24, que não tem raiz real (Δ = −32). O único x possível é 10.",
+   "Como r + 8 também é raiz de D, r + 8 = 10 e r = 2. Um dos três inteiros é 2.",
+   "Fatore p(x) = (x − 4)(x − 6)(x − 8). Em x = 10, os fatores valem 6, 4 e 2, com produto 48. O menor é 2.",
+   "Alternativa D."
+  ],
+  "trap": "Responder com uma raiz de p(x), como 8. Os três inteiros são os valores dos fatores em x = 10, e não as raízes 4, 6 e 8.",
+  "retrieval": [
+   "Como achar as raízes inteiras de p(x) a partir do termo 192?",
+   "O que o teorema do resto diz sobre D(10)?"
+  ],
+  "transfer": "Exercício autoral: q(x) = (x − 1)(x − 3)(x − 5). Para que x os três fatores valem 7, 5 e 3?",
+  "criteria": [
+   "x = 8.",
+   "q(8) = 105."
+  ],
+  "difficulty": "hard",
+  "options": [
+   {
+    "id": "a",
+    "text": "24"
+   },
+   {
+    "id": "b",
+    "text": "12"
+   },
+   {
+    "id": "c",
+    "text": "8"
+   },
+   {
+    "id": "d",
+    "text": "2"
+   },
+   {
+    "id": "e",
+    "text": "1"
+   }
+  ],
+  "pages": [
+   17
+  ],
+  "statement": "Suponha que existem um único x > 8 e uma fatoração do polinômio\n\np(x) = x³ − 18x² + 104x − 192\n\nem fatores lineares distintos para expressar o produto de três inteiros positivos. Seja r um desses inteiros. Sabemos que r + 8 é raiz do polinômio D(x) = p(x) − 48 e que D(x) é divisível por x − 10, encontre o menor entre esses três números.",
+  "statementComplete": true
+ }
+]
