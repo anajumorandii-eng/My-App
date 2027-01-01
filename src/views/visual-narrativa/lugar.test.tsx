@@ -8,7 +8,7 @@ import { guerraFria } from './narrativas/mundoContemporaneo';
 import { letraDaLuz, LugarContext, useVestirLugar, type Lugar } from './lugar';
 import { ACENTO, CEU, VEU } from './tinta';
 import { TONS } from '../visual-mergulho/tom';
-import { temLugar } from '../visual-immersive/registry';
+import { temLugar } from './lugares';
 
 const raiz = document.documentElement;
 function Tela({ lugar, id = 'a' }: { lugar: Lugar; id?: string | null }) {

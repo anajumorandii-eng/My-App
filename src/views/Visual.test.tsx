@@ -8,7 +8,7 @@ import { buildVisualMap } from '../lib/visualStudy';
 import type { RetrievalAttempt, SummaryProgress, SummaryProgressMap } from '../types/summary';
 import Visual from './Visual';
 import { findBoard } from './visual-boards/registry';
-import { temLugar } from './visual-immersive/registry';
+import { temLugar } from './visual-narrativa/lugares';
 
 // O palco 3D abre primeiro em Explorar; o esquema plano, que estes testes
 // cobrem, fica a um toque dele. Abrir aqui mantém cada teste falando do que

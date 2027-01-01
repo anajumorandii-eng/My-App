@@ -182,11 +182,15 @@ interface, ícones e navegação continuam obedecendo ao shell existente do CRIV
 - `src/lib/visualStudy.ts`: tipos e regras do mapa;
 - `src/lib/visualStudy.test.ts`: testes das regras de reconstrução;
 - `src/views/Visual.test.tsx`: testes da interação da tela;
-- `src/views/visual-immersive/`: cenas imersivas. A da PCR está especificada em
-  [`CENA-IMERSIVA-PCR.md`](CENA-IMERSIVA-PCR.md); a da Lei de Lenz, conferida em
-  [`lenz-2026-11-12/`](lenz-2026-11-12/README.md); a de geometria
-  molecular, refeita em Canvas 2D no padrão da PCR, em
-  [`geometria-molecular-2026-11-14/`](geometria-molecular-2026-11-14/README.md).
+- `src/views/visual-narrativa/`: a tela inteira como lugar (`Lugar`), as
+  histórias em atos de Humanas, Linguagens e Ecologia e `lugares.ts`, que diz
+  qual cena cada capítulo abre;
+- `src/views/visual-mergulho/`: os mergulhos de Biologia, Química, Física,
+  Matemática e Atualidades.
+
+As cenas em cartão de `visual-immersive/` e `visual-optics/`, citadas nos
+registros datados desta pasta, foram apagadas quando os 613 capítulos passaram a
+ter tela inteira. O código está no histórico do Git.
 
 ## Referências visuais
 

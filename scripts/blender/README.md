@@ -32,10 +32,8 @@ Alguns arquivos fazem mais de uma peça, escolhida pelo argumento:
 | `enzima.py` | `aberta`, `ajustada`, `produtos` ou `desnaturada` |
 
 - `kit.py`: materiais (tecido com veios e brilho úmido), corte, luz e câmera.
-- `rende()` grava também `<nome>-z.png`, a distância de cada ponto à câmera. É
-  dela que sai o relevo, em vez da estimativa usada nas pinturas.
-- O enquadramento é medido na imagem. Ao mudar uma peça, confira na tela as
-  etiquetas (`marks`) de `cellAtlasChapters.ts`: elas usam a posição na ilustração.
-- Peça que a tela move é criada dentro de `with grupo(G, 'nome'):` e entregue em
-  `rende(..., pecas=G)`. O Blender grava o fundo sem ela e cada peça sozinha, e
-  `publicar.py` anota as caixas em `atlasPieces.data.json`. Nada é recortado nem remendado.
+- `rende()` também grava a distância de cada ponto à câmera (`<nome>-z.png`) e,
+  com `pecas=G`, cada peça solta. Serviam às cenas em cartão, apagadas quando
+  todo capítulo ganhou tela inteira; `publicar.py` leva só a ilustração.
+- As esculturas abrem a Leitura Crivo de Biologia (`src/lib/readingChapterArt.ts`).
+  Só as citadas ali ficam em `cell-atlas/`.

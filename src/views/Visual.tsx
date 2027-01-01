@@ -20,7 +20,7 @@ import {
 import type { InteractiveSummary, RetrievalAttempt } from '../types/summary';
 import { resolveVisualRepresentation } from './visualRepresentation';
 import { VisualArtifact } from './VisualArtifact';
-import { immersiveSceneFor, temLugar } from './visual-immersive/registry';
+import { lugarDoCapitulo } from './visual-narrativa/lugares';
 import { LugarContext, useVestirLugar } from './visual-narrativa/lugar';
 import { ConceptChain } from './ConceptChain';
 import { VisualJourney } from './VisualJourney';
@@ -324,7 +324,7 @@ export default function Visual() {
   // Narrativas e mergulhos têm um lugar em volta da câmera: ele vira o fundo da
   // página e veste o app. A cena mora fora do painel do modo, para não ser
   // remontada (nem recarregada) a cada troca entre Explorar, Testar e Reconstruir.
-  const Lugar = summary && temLugar(summary.id) ? immersiveSceneFor(summary.id) : null;
+  const Lugar = summary ? lugarDoCapitulo(summary.id) : null;
   useVestirLugar(Lugar && summary ? summary.id : null);
   const vista = esquemaDe !== null && esquemaDe === summary?.id ? 'esquema' : 'cena';
   const contextoDoLugar = useMemo(() => ({ ativo: mode === 'explorar' && vista === 'cena', aoLer: () => setFocusReading(true) }), [mode, vista]);
@@ -631,7 +631,6 @@ export default function Visual() {
                   activeIndex={journeyStep}
                   onSelectStep={setJourneyStep}
                   onReadStep={() => setFocusReading(true)}
-                  semPalco={!!Lugar}
                 />
               </motion.div>
             </AnimatePresence>
