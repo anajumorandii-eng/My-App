@@ -13,15 +13,15 @@ const { sin, log2, PI } = Math, plano = vista(15, 12, 10.2, [5.5, -1.1, 0]);
 
 const salarios: Lugar = v => {
   const y = -2.75; chao(v, y, '#1f3a5a', '#132640'); const po = poeira(v, 80, '#cfe8ff', .016), A = colunas(v, 8, TB, .2), B = colunas(v, 8, TC, .2), X = Array.from({ length: 8 }, (_, i) => 3.95 + i * .52), T = placar(v, ['ano 0: 100 e 100', 'ano 7: 170 e 195', 'ano 14: 240 e 380', 'ano 21: 310 e 740'], .33, '#ffffff', 11), e = 2.75 / 740; v.ponto('a', () => v3(X[6] - .11, y + (100 + 180) * e, .1)); v.ponto('b', () => v3(X[7] + .11, y + 740 * e, .1)); v.ponto('z', () => v3(X[0], y + 100 * e, .1));
-  return t => { po(t); const { i } = passos(t, 14, .9, 4); X.forEach((x, n) => { const k = n * 3 <= i * 7 ? 1 : 0; A(n, x - .11, y, k * (100 + 30 * n) * e); B(n, x + .11, y, k * 100 * 1.1 ** (3 * n) * e); }); T(i, v3(5.75, y - .12, 1.1)); };
+  return t => { po(t); const { i } = passos(t, 14, .4, 4); X.forEach((x, n) => { const k = n * 3 <= i * 7 ? 1 : 0; A(n, x - .11, y, k * (100 + 30 * n) * e); B(n, x + .11, y, k * 100 * 1.1 ** (3 * n) * e); }); T(i, v3(5.75, -2.54, 1.6)); };
 };
 const meiaVida: Lugar = v => {
   const y = -2.7; chao(v, y, '#3a3a5a', '#24243e'); const po = poeira(v, 80, '#e4e0ff', .016), n = 160, A = pontos(v, n, TA, .05), C = pontos(v, n, '#5a5a78', .05), T = placar(v, ['0 h: 80 mg', '6 h: 40 mg', '12 h: 20 mg', '18 h: 10 mg', '24 h: 5 mg'], .36, '#ffffff', 8), L = Array.from({ length: n }, (_, i) => v3(4.1 + (i % 16) * .235, y + .5 + Math.floor(i / 16) * .235, 0)), ordem = L.map((_, i) => (i * 97) % n); v.ponto('a', () => L[ordem.indexOf(0)]); v.ponto('b', () => L[ordem.indexOf(n - 1)]);
-  return t => { po(t); const { i, j, k, q } = passos(t, 15, .5, 5, .4), viva = n * (j ? .5 ** (i + (j - i) * k) : mistura(.5 ** 4, 1, k)); L.forEach((s, m) => { const on = ordem[m] < viva ? 1 : 0; A(m, v3(s.x, s.y + on * .012 * sin(t * 3 + m), s.z), on); C(m, s, 1 - on); }); T(q, v3(5.85, y + .08, .9)); };
+  return t => { po(t); const { i, j, k, q } = passos(t, 15, .5, 5, .4), viva = n * (j ? .5 ** (i + (j - i) * k) : mistura(.5 ** 4, 1, k)); L.forEach((s, m) => { const on = ordem[m] < viva ? 1 : 0; A(m, v3(s.x, s.y + on * .012 * sin(t * 3 + m), s.z), on); C(m, s, 1 - on); }); T(q, v3(5.85, -2.48, 1.6)); };
 };
 const carroCai: Lugar = v => {
   const y = -2.75; chao(v, y, '#4c4038', '#30261f'); const po = poeira(v, 70, '#ffe8c8', .016), C = colunas(v, 5, TC, .5), X = [4.1, 4.95, 5.8, 6.65, 7.5], V = [50, 40, 32, 25.6, 20.5], e = 1.95 / 50, g = v.grupoVazio({}), b = criatura(v, 'carro', .9, { pai: g }, { contorno: .4, lustro: 1.1 }); encosta(b, 0); X.forEach((x, i) => C(i, x, y, V[i] * e)); letreiros(v, X.map((x, i) => [`${Math.round(V[i])} mil`, x, y + V[i] * e / 2, .28] as [string, number, number, number]), .17, '#3a1424', {}, 4); const T = placar(v, ['−20% ao ano', '5 anos: 16 mil', 'vezes 0,8 por ano'], .36, '#ffffff', 10); v.ponto('c', () => v3(g.position.x, g.position.y + .45, 0)); v.ponto('z', () => v3(X[4], y + V[4] * e + .05, .2));
-  return t => { po(t); const { i, j, k } = passos(t, 15, .05, 5, .35), h = (n: number) => y + V[n] * e; g.position.set(mistura(X[i], X[j], k), mistura(h(i), h(j), k) + (j ? 0 : .6 * sin(k * PI)), 0); g.rotation.y = .3; T(passos(t, 12, .6, 3).i, v3(5.8, y - .12, 1.1)); };
+  return t => { po(t); const { i, j, k } = passos(t, 15, .05, 5, .35), h = (n: number) => y + V[n] * e; g.position.set(mistura(X[i], X[j], k), mistura(h(i), h(j), k) + (j ? 0 : .6 * sin(k * PI)), 0); g.rotation.y = .3; T(passos(t, 12, .6, 3).i, v3(5.8, -2.53, 1.6)); };
 };
 const quando: Lugar = v => {
   chao(v, -3.3, '#4a3448', '#2c1f2c'); const po = poeira(v, 80, '#ffe0f4', .016), K = { em: [4.3, -2.35] as P2, e: .44, X: [0, 8.4] as const, Y: [0, 5] as const, numeros: false }, p = cartesiano(v, K), F = (h: number) => 4.6 * .5 ** (h / 6), G = grafico(v, 120, TB, p, K.X, K.Y, .038), H = varetas(v, 2, TA, .026), P = pontos(v, 1, TA, .11), T = placar(v, ['80 · (1/2)^(t/6) = 16', '(1/2)^(t/6) = 1/5', 't = 6 · log₂ 5', 't = 13,9 horas'], .37, '#ffffff', 11), h1 = 6 * log2(5); G(x => F(3 * x)); H(0, no3(p(0, F(h1)), .08), no3(p(h1 / 3, F(h1)), .08)); H(1, no3(p(h1 / 3, F(h1)), .08), no3(p(h1 / 3, 0), .08)); P(0, no3(p(h1 / 3, F(h1)), .1)); letreiros(v, [6, 12, 18, 24].map(h => [`${h} h`, p(h / 3, 0)[0], p(h / 3, 0)[1] - .2, .05] as [string, number, number, number]), .18, '#ffffff', {}, 3); v.ponto('a', () => no3(p(0, 4.6), .1)); v.ponto('c', () => no3(p(h1 / 3, F(h1)), .1));
@@ -29,7 +29,7 @@ const quando: Lugar = v => {
 };
 const dobra: Lugar = v => {
   const y = -2.75; chao(v, y, '#2f4a3a', '#1c3024'); const po = poeira(v, 80, '#dcffe8', .016), C = colunas(v, 4, TD, .5), X = [4.3, 5.35, 6.4, 7.45], T = placar(v, ['7% ao ano: 10 anos', '2% ao mês: 35 meses', '1% ao mês: 70 meses'], .35, '#ffffff', 11), N = placar(v, ['70/7 = 10', '70/2 = 35', '70/1 = 70'], .32, TA, 6); X.forEach((x, i) => C(i, x, y, .29 * 2 ** i)); letreiros(v, X.map((x, i) => [`${2 ** i} mil`, x, y + .29 * 2 ** i / 2, .28] as [string, number, number, number]), .18, '#123020', {}, 3); v.ponto('a', () => v3(X[0], y + .3, .2)); v.ponto('b', () => v3(X[1], y + .6, .2)); v.ponto('c', () => v3(X[3], y + 2.35, .2));
-  return t => { po(t); const { i } = passos(t, 12, .9, 3); N(i, v3(4.9, -.7, .1)); T(i, v3(5.85, y - .12, 1.1)); };
+  return t => { po(t); const { i } = passos(t, 12, .9, 3); N(i, v3(4.9, -.7, .1)); T(i, v3(5.85, -2.54, 1.6)); };
 };
 
 export const modelagemExp: Mergulho = {

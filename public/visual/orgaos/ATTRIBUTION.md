@@ -627,3 +627,9 @@ reduzidas (`scripts/reduzir-malha-visual.mjs`).
   (https://sketchfab.com/3d-models/dome-window-stained-glass-6eb06f9ea1bf43e78865ef1a030ed4e3).
 - `piramides.glb`: "The Great Pyramid of Giza Egypt", de Chenzoss
   (https://sketchfab.com/3d-models/the-great-pyramid-of-giza-egypt-99bb947b9a9f4884ba249aec1be779eb).
+- `cadeado.glb`: "Combination padlock", de pavito
+  (https://sketchfab.com/3d-models/combination-padlock-3a99690fc35a47c0b275b1254b921997).
+- `dado.glb`: "Dices", de rogozhko
+  (https://sketchfab.com/3d-models/dices-ac93361d354144fcbc9ea13c6bf9e11b).
+- `moeda.glb`: "CC0 - Gold Coin Blank", de plaggy
+  (https://sketchfab.com/3d-models/cc0-gold-coin-blank-79453f714c0e46ce98fdb4f145e06462).

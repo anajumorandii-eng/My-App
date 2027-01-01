@@ -28,7 +28,7 @@ const sentido: Lugar = v => {
   return t => { po(t); const { i } = passos(t, 11, .3, 2); i0 = i; const s = i ? -1 : 1; A(x => s * log2(x), .12); R(i ? [[1, 0, -4]] : [[-1, 0, 4]]); H(0, no3(p(0, 2 * s), .05), no3(p(8, 2 * s), .05)); D(0, no3(p(4, 0), .07), no3(p(4, 2 * s), .07)); P(0, no3(p(4, 2 * s), .1)); T(i, v3(5.9, -3.12, .55)); };
 };
 const isolar: Lugar = v => {
-  chao(v, -3.3, '#4c4038', '#30261f'); const po = poeira(v, 80, '#ffe8c8', .016), g = v.grupoVazio({ em: [5.9, -1.75, -.3] }); criatura(v, 'balanca', 2.9, { pai: g }, { relevo: .02, contorno: .35, lustro: 1 }); const T = placar(v, ['log₃ (x − 1) = 2', 'x − 1 = 3²', 'x = 10', 'confere: log₃ 9 = 2'], .4, '#ffffff', 10); v.ponto('b', () => v3(5.9, -.55, .2)); v.ponto('x', () => v3(4.7, .05, .5)); v.ponto('n', () => v3(7.0, .05, .5));
+  chao(v, -3.3, '#4c4038', '#30261f'); const po = poeira(v, 80, '#ffe8c8', .016), g = v.grupoVazio({ em: [5.9, -1.75, -.3], gira: [0, Math.PI / 2, 0] }); criatura(v, 'balanca', 2.9, { pai: g }, { relevo: .02, contorno: .35, lustro: 1 }); const T = placar(v, ['log₃ (x − 1) = 2', 'x − 1 = 3²', 'x = 10', 'confere: log₃ 9 = 2'], .4, '#ffffff', 10); v.ponto('b', () => v3(5.9, -.4, .2)); v.ponto('x', () => v3(4.85, -1.9, .4)); v.ponto('n', () => v3(6.95, -1.9, .4));
   return t => { po(t); T(passos(t, 14, .9, 4).i, v3(5.8, -3.05, .9)); };
 };
 

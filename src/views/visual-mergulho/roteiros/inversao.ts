@@ -1,7 +1,8 @@
 import type { Lugar, Mergulho } from '../tipos';
-import { v3 } from '../vivo';
+import { mistura, v3 } from '../vivo';
 import { chao, criatura, poeira, vista } from '../pecasGenetica';
 import { placar } from '../pecasMecanica';
+import { termometro } from '../pecasQuimica';
 import { letreiros } from '../pecasMedida';
 import { fase } from '../pecasCarga';
 import { pontos } from '../pecasOnda';
@@ -18,8 +19,8 @@ const volta: Lugar = v => {
   return t => { po(t); const u = fase(t, 12, .6) * 10.6, A = 4.35, B = 1.3; q = u < A ? [3.75 + u, y1] : u < A + B ? [8.1, y1 - (u - A)] : [8.1 - min(4.35, u - A - B), y2]; const n = q[0] < 5.05 ? 0 : q[0] < 6.85 ? 1 : 2, some = u < A || u > A + B ? [5.05, 6.85].some(c => Math.abs(q[0] - c) < .5) : false; F(n, q, some ? 0 : 1); T(u < A + B / 2 ? 0 : 1, v3(5.9, -2.98, .5)); };
 };
 const termometros: Lugar = v => {
-  chao(v, -3.25, '#1f3a5a', '#132640'); const po = poeira(v, 80, '#cfe8ff', .016), g = v.grupoVazio({ em: [5.9, -1.15, -.1] }); criatura(v, 'termometro', 2.9, { pai: g }, { relevo: .02, contorno: .4, borda: '#ffffff', lustro: .9 }); g.scale.set(2.8, 1, 2.8); const T = placar(v, ['0 °C: 32 °F', '37 °C: 98,6 °F', '100 °C: 212 °F'], .36, '#ffffff', 9), I = placar(v, ['F = 1,8C + 32'], .3, TB, 9), O = placar(v, ['C = (F − 32)/1,8'], .3, TC, 9); I(0, v3(4.7, -.85, .1)); O(0, v3(7.15, -.85, .1)); const S = varetas(v, 6, '#ffffff', .022), fl = (i: number, a: number, b: number, y: number) => { S(i, v3(a, y, .1), v3(b, y, .1)); const d = Math.sign(b - a) * .14; S(i + 1, v3(b, y, .1), v3(b - d, y + .09, .1)); S(i + 2, v3(b, y, .1), v3(b - d, y - .09, .1)); }; fl(0, 4.1, 5.3, -.5); fl(3, 7.7, 6.5, -.5); v.ponto('i', () => v3(4.7, -.5, .1)); v.ponto('v', () => v3(7.1, -.5, .1)); v.ponto('t', () => v3(5.9, -1.3, .3));
-  return t => { po(t); g.rotation.y = .25 * sin(t * .4); T(passos(t, 12, .9, 3).i, v3(5.9, -2.98, .5)); };
+  chao(v, -3.25, '#1f3a5a', '#132640'); const po = poeira(v, 80, '#cfe8ff', .016), g = termometro(v, 2.7, { em: [5.9, -2.35, -.1] }, '#ff4a3a', .13); const T = placar(v, ['0 °C: 32 °F', '37 °C: 98,6 °F', '100 °C: 212 °F'], .36, '#ffffff', 9), I = placar(v, ['F = 1,8C + 32'], .3, TB, 9), O = placar(v, ['C = (F − 32)/1,8'], .3, TC, 9); I(0, v3(4.7, -.85, .1)); O(0, v3(7.15, -.85, .1)); const C = [.15, .42, .88], S = varetas(v, 6, '#ffffff', .022), fl = (i: number, a: number, b: number, y: number) => { S(i, v3(a, y, .1), v3(b, y, .1)); const d = Math.sign(b - a) * .14; S(i + 1, v3(b, y, .1), v3(b - d, y + .09, .1)); S(i + 2, v3(b, y, .1), v3(b - d, y - .09, .1)); }; fl(0, 4.1, 5.3, -.5); fl(3, 7.7, 6.5, -.5); v.ponto('i', () => v3(4.7, -.5, .1)); v.ponto('v', () => v3(7.1, -.5, .1)); v.ponto('t', () => v3(5.9, -1.3, .3));
+  return t => { po(t); const { i, j, k, q } = passos(t, 12, .9, 3, .35); g.marca(mistura(C[i], C[j], k)); T(q, v3(5.9, -3.0, .5)); };
 };
 const espelho: Lugar = v => {
   chao(v, -3.3, '#3a3a5a', '#24243e'); const po = poeira(v, 80, '#e4e0ff', .016), p = cartesiano(v, Q5), D = retas(v, 1, '#ffffff', p, [0, 5], Q5.Y, .016, .02), A = grafico(v, 90, TB, p, Q5.X, Q5.Y), B = grafico(v, 90, TC, p, Q5.X, Q5.Y), P = pontos(v, 2, '#ffffff', .1), L = varetas(v, 1, TA, .02), f = (x: number) => 2 ** x, T = placar(v, ['f passa em (1, 2)', 'a inversa passa em (2, 1)'], .34, '#ffffff', 12); D(0, [1, -1, 0]); A(f, 0, 2.32); B(x => Math.log2(x), 1, 5); let x = 1; v.ponto('a', () => no3(p(x, f(x)), .1)); v.ponto('b', () => no3(p(f(x), x), .1)); v.ponto('d', () => no3(p(4.3, 4.3)));

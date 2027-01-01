@@ -478,7 +478,7 @@ describe('palco único', () => {
   // a cena 3D abre sozinha; o esquema ocupa o mesmo lugar quando pedido.
   it('abre a cena 3D primeiro e troca pelo esquema no mesmo lugar', async () => {
     // Capítulo em tela inteira não tem palco: a cena continua atrás do esquema.
-    const comPalco = interactiveSummaries.find((item) => resolveVisualRepresentation(item) === 'board' && !temLugar(item.id))!;
+    const comPalco = interactiveSummaries.find((item) => resolveVisualRepresentation(item) !== 'fallback' && !temLugar(item.id))!;
     const { container } = renderBase(<MemoryRouter initialEntries={['/visual?summary=' + comPalco.id]}><Visual /></MemoryRouter>);
     await waitFor(() => expect(container.querySelector('.vs-palco, .crivo-immersion')).toBeInTheDocument());
     expect(screen.getByRole('button', { name: 'Cena 3D' })).toHaveAttribute('aria-pressed', 'true');

@@ -36,7 +36,7 @@ const escondido: Lugar = v => {
 };
 const teto: Lugar = v => {
   const y = -2.75; chao(v, y, '#7a5a3a', '#523a24'); const po = poeira(v, 60, '#fff0d8', .014), h = .4, g = Array.from({ length: 5 }, (_, i) => { const q = v.grupoVazio({ em: [5.2, y + .24 + i * h, 0] }), b = criatura(v, 'caixa', .78, { pai: q }, { contorno: .4, lustro: .3 }); encosta(b, 0); return q; }), L = varetas(v, 3, TC, .05), M = varetas(v, 2, TA, .03), B = varetas(v, 3, '#8a6a44', .1), T = placar(v, ['20 + 45n ≤ 260', 'n ≤ 5,33', 'cabem 5 caixas'], .36, '#ffffff', 9); [-.55, 0, .55].forEach((d, i) => B(i, v3(5.2 + d, y + .1, -.45), v3(5.2 + d, y + .1, .45))); L(0, v3(4.0, y + 2.42, 0), v3(7.6, y + 2.42, 0)); M(0, v3(6.9, y, 0), v3(6.9, y + 2.38, 0)); v.ponto('t', () => v3(7.3, y + 2.42, 0)); v.ponto('c', () => v3(5.6, y + 1.2, .3)); v.ponto('b', () => v3(4.5, y + .1, .3));
-  return t => { po(t); const { i, u } = passos(t, 14, .9, 2), n = i ? 5 : Math.min(5, Math.floor(u * 7)); g.forEach((q, m) => { q.visible = m < n; }); T(passos(t, 12, .9, 3).i, v3(5.75, y - .1, 1.2)); };
+  return t => { po(t); const { i, u } = passos(t, 14, .9, 2), n = i ? 5 : Math.min(5, Math.floor(u * 7)); g.forEach((q, m) => { q.visible = m < n; }); T(passos(t, 12, .9, 3).i, v3(5.75, -2.53, 1.6)); };
 };
 
 export const desigualdades: Mergulho = {
