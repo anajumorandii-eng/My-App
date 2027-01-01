@@ -1,0 +1,1070 @@
+[
+ {
+  "number": 1,
+  "topicId": "por_texto",
+  "subject": "Português",
+  "chapter": "Os Dois Níveis da Leitura",
+  "title": "O que o título pede ao leitor",
+  "concept": "O título é uma ordem: “Leia autores negros”. Para entender o pedido, junte a razão que a autora dá e os lugares onde ela quer ver a mudança.",
+  "steps": [
+   "A autora denuncia o epistemicídio, o apagamento dos saberes de grupos oprimidos.",
+   "Ela quer esses autores lidos “na academia, na mídia ou em palanques políticos” e fecha defendendo “pensamentos decoloniais”.",
+   "A alternativa certa precisa trazer as duas coisas: o estudo em várias esferas e a postura decolonial.",
+   "B cita uma relação estatística que o texto não faz. C troca a causa: a ausência vem do racismo, e não do antirracismo. D: ela denuncia o apagamento, não o relativiza. E apaga o que o título afirma, que é a autoria negra.",
+   "Alternativa A."
+  ],
+  "trap": "Marcar E por parecer a opção mais ampla e gentil. O texto recusa ler alguém só por ser negro, mas pede que a autoria negra entre na formação do saber.",
+  "retrieval": [
+   "O que significa “epistemicídio” no texto?",
+   "Por que a autora fala em “história única”?"
+  ],
+  "transfer": "Exercício autoral: um curso de Direito só indica autores de um mesmo país. Use a ideia de “história única” para criticar essa escolha em duas frases.",
+  "criteria": [
+   "Mostra que um só ponto de vista passa a valer como se fosse o todo.",
+   "Propõe ampliar as vozes, sem afirmar que as atuais são inúteis."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "chama a atenção para o estudo de autores negros nas várias esferas da sociedade como uma forma de pensamento decolonial."
+   },
+   {
+    "id": "b",
+    "text": "constata que há uma relação direta entre a porcentagem da população negra e a publicação de livros de autores negros no país."
+   },
+   {
+    "id": "c",
+    "text": "expõe a ausência de autores negros no universo acadêmico, em função de um pensamento antirracista na sociedade."
+   },
+   {
+    "id": "d",
+    "text": "relativiza os sinais de apagamento da produção negra ao afirmar ser irrealista que somente um grupo domine a formulação do saber."
+   },
+   {
+    "id": "e",
+    "text": "sugere o estudo e a leitura de trabalhos de intelectuais diversos, independentemente de suas identidades étnico-raciais."
+   }
+  ],
+  "pages": [
+   3,
+   4
+  ],
+  "statement": "Texto I (trechos)\nLeia autores negros\n\nMesmo vencendo todos os obstáculos que acompanham a pele não branca e ingressando na pós-graduação, o estudante encontrará outro desafio: epistemicídio, isto é, o apagamento sistemático de produções e saberes produzidos por grupos oprimidos. [...]\n\nOs sinais de apagamento da produção negra são evidentes. É raro que as bibliografias dos cursos indiquem mulheres ou pessoas negras; mais raro ainda é que indiquem a produção de mulheres negras, cuja presença no debate universitário e intelectual é extremamente apagada. [...] A gravidade disso está exemplificada por Abdias do Nascimento em O genocídio do negro brasileiro, no qual afirma que o genocídio é toda forma de aniquilação de um povo, seja moral, cultural ou epistemológica. [...]\n\nAs propostas de Lélia para pensar a “amefricanidade”, propondo um feminismo afro-latino-americano, se perpetuam até hoje ao se propor uma luta transnacional.\n\nO apagamento da produção e dos saberes negros e anticoloniais contribui significativamente para a pobreza do debate público, seja na academia, na mídia ou em palanques políticos. Se somos a maioria da população, nossas elaborações devem ser lidas, debatidas e citadas.\n\nA importância de estudar autores negros não se baseia numa visão essencialista, ou seja, na crença de que devem ser lidos apenas por serem negros. A questão é que é irrealista que numa sociedade como a nossa, de maioria negra, somente um grupo domine a formulação do saber. É possível acreditar que pessoas negras não elaborem o mundo? É sobre isso que a escritora Chimamanda Ngozi Adichie alerta ao falar do perigo da história única. [...]\n\nAs construções sobre raça se dão de forma singular e complexa nas diferentes regiões do país. Por isso, precisamos conhecer a produção de mulheres negras de fora das grandes metrópoles – como Nilma Bentes, Zélia Amador e Marcela Bonfim – e ampliar as nossas visões de mundo. [...]\n(Djamila Ribeiro. Pequeno Manual Antirracista.)\n\nNo que se refere ao título do capítulo em consonância aos argumentos trazidos pela autora, é possível afirmar que ela:",
+  "statementComplete": true
+ },
+ {
+  "number": 2,
+  "topicId": "por_red_argumentacao",
+  "subject": "Português",
+  "chapter": "Recursos Argumentativos: Vozes Prestigiadas",
+  "title": "Dar nome certo à estratégia",
+  "concept": "Cada estratégia tem uma marca. Citação apoia a tese na voz de outra pessoa. Causa e efeito aparece com conectivos como “por isso”. Contra-argumento traz a posição contrária para respondê-la.",
+  "steps": [
+   "Em cada alternativa, leia o trecho e só depois o nome da estratégia.",
+   "B: “As construções sobre raça se dão de forma singular [...]. Por isso, precisamos...”. Um fato leva a uma consequência.",
+   "A: citar Abdias é apoio, e não contraposição. C: Lélia é retomada como aliada, sem contra-argumento. D: citar Chimamanda é voz de autoridade, e não relato pessoal.",
+   "E: a pergunta continua retórica justamente porque faz crítica e não espera resposta.",
+   "Alternativa B."
+  ],
+  "trap": "Confundir toda citação com relato pessoal. O relato pessoal do texto é outro: a autora conta que não lhe indicaram autoras na graduação.",
+  "retrieval": [
+   "Que palavra do trecho B liga causa e consequência?",
+   "Qual é o trecho de relato pessoal do texto?"
+  ],
+  "transfer": "Exercício autoral: escreva um argumento de causa e consequência sobre a falta de bibliotecas nos bairros.",
+  "criteria": [
+   "Apresenta um fato e o que decorre dele.",
+   "Usa um conectivo como “por isso” ou “em consequência”."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "a estratégia argumentativa de contraposição é explorada ao se apoiar e citar a obra O genocídio do negro brasileiro, de Abdias do Nascimento, em que o autor defende que “o genocídio é toda forma de aniquilação de um povo, seja moral, cultural ou epistemológico” (2º parágrafo)."
+   },
+   {
+    "id": "b",
+    "text": "Djamila Ribeiro aplica um procedimento argumentativo de causa e efeito no trecho: “As construções sobre raça se dão de forma singular e complexa nas diferentes regiões do país. Por isso, precisamos reconhecer a produção de mulheres negras” (6º parágrafo)."
+   },
+   {
+    "id": "c",
+    "text": "no trecho “as propostas de Lélia para pensar a “amefricanidade”, propondo um feminismo afro-latino-americano, se perpetuam até hoje ao se propor uma luta transnacional” (3º parágrafo), nota-se a estratégia de contra-argumentação, uma vez que Djamila ressignifica o pensamento de Lélia."
+   },
+   {
+    "id": "d",
+    "text": "no trecho “É sobre isso que a escritora Chimamanda Ngozi Adichie alerta ao falar do perigo da história única” (5º parágrafo), nota-se o uso do relato pessoal, já que Djamila defende seu posicionamento citando a história narrada por Chimamanda."
+   },
+   {
+    "id": "e",
+    "text": "o trecho “É possível acreditar que pessoas negras não elaborem o mundo?” (5º parágrafo) deixa de ser uma pergunta retórica na medida em que Djamila Ribeiro expressa uma crítica social, sensibilizando os leitores."
+   }
+  ],
+  "pages": [
+   3,
+   4
+  ],
+  "statement": "Texto I (trechos)\nLeia autores negros\n\nMesmo vencendo todos os obstáculos que acompanham a pele não branca e ingressando na pós-graduação, o estudante encontrará outro desafio: epistemicídio, isto é, o apagamento sistemático de produções e saberes produzidos por grupos oprimidos. [...]\n\nOs sinais de apagamento da produção negra são evidentes. É raro que as bibliografias dos cursos indiquem mulheres ou pessoas negras; mais raro ainda é que indiquem a produção de mulheres negras, cuja presença no debate universitário e intelectual é extremamente apagada. [...] A gravidade disso está exemplificada por Abdias do Nascimento em O genocídio do negro brasileiro, no qual afirma que o genocídio é toda forma de aniquilação de um povo, seja moral, cultural ou epistemológica. [...]\n\nAs propostas de Lélia para pensar a “amefricanidade”, propondo um feminismo afro-latino-americano, se perpetuam até hoje ao se propor uma luta transnacional.\n\nO apagamento da produção e dos saberes negros e anticoloniais contribui significativamente para a pobreza do debate público, seja na academia, na mídia ou em palanques políticos. Se somos a maioria da população, nossas elaborações devem ser lidas, debatidas e citadas.\n\nA importância de estudar autores negros não se baseia numa visão essencialista, ou seja, na crença de que devem ser lidos apenas por serem negros. A questão é que é irrealista que numa sociedade como a nossa, de maioria negra, somente um grupo domine a formulação do saber. É possível acreditar que pessoas negras não elaborem o mundo? É sobre isso que a escritora Chimamanda Ngozi Adichie alerta ao falar do perigo da história única. [...]\n\nAs construções sobre raça se dão de forma singular e complexa nas diferentes regiões do país. Por isso, precisamos conhecer a produção de mulheres negras de fora das grandes metrópoles – como Nilma Bentes, Zélia Amador e Marcela Bonfim – e ampliar as nossas visões de mundo. [...]\n(Djamila Ribeiro. Pequeno Manual Antirracista.)\n\nDjamila Ribeiro empregou no texto “Leia autores negros”, texto I, algumas estratégias argumentativas. Analisando-as, é possível afirmar que:",
+  "statementComplete": true
+ },
+ {
+  "number": 3,
+  "topicId": "por_texto",
+  "subject": "Português",
+  "chapter": "Gêneros Textuais",
+  "title": "Na resenha, separar opinião de informação",
+  "concept": "A resenha mistura dois trabalhos: informar o que o livro traz e avaliar o livro. A opinião aparece em expressões como “é pertinente dizer” e “não deve ser lido como”.",
+  "steps": [
+   "Pergunte, em cada trecho, quem está falando: o estudo, os pesquisadores ou a resenhista?",
+   "A relata a conclusão do estudo. B descreve a base de dados. C atribui a ideia aos pesquisadores. E usa “questiona-se”, sem assumir a voz.",
+   "D diz “é pertinente dizer que Trajetórias não é e não deve ser lido como um estudo definitivo” e ainda apresenta a razão: “porque há sempre nomes que escapam”.",
+   "É o único trecho com tese e justificativa da própria autora.",
+   "Alternativa D."
+  ],
+  "trap": "Ir em E por causa do “mas”. O trecho traz um questionamento que circula, no impessoal, e depois cita a fala de outros.",
+  "retrieval": [
+   "Que palavra de D introduz a justificativa?",
+   "Quem avalia o risco editorial no trecho C?"
+  ],
+  "transfer": "Exercício autoral: transforme “O livro tem 300 páginas e 12 tabelas” em uma frase de opinião com justificativa.",
+  "criteria": [
+   "Assume uma avaliação sobre o livro.",
+   "Dá uma razão que possa ser conferida."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "“[...] o estudo conclui que as editoras gerais ou que não atuam em nicho específico têm poucos autores negros em seus catálogos, enquanto editoras que assumem o discurso afrocentrado concentram um número significativo” (5º parágrafo)."
+   },
+   {
+    "id": "b",
+    "text": "“A base de dados utilizada no estudo é o portal Literafro, com a colaboração de outros grupos e projetos de pesquisa” (2º parágrafo)."
+   },
+   {
+    "id": "c",
+    "text": "“As edições de autor e editoras independentes concentram-se no gênero poesia, talvez, na avaliação dos pesquisadores, porque também demandam menos risco de investimento editorial” (4º parágrafo)."
+   },
+   {
+    "id": "d",
+    "text": "“[...] é pertinente dizer que Trajetórias não é e não deve ser lido como um estudo definitivo, porque há sempre nomes que escapam a todo mapeamento, por mais rigoroso que o estudo seja.” (2º parágrafo)."
+   },
+   {
+    "id": "e",
+    "text": "“Mas, mesmo que por força da lei há a aquisição de obras e o próprio incentivo à produção dessa literatura, por outro lado questiona-se o interesse por essa produção [...]” (4º parágrafo)."
+   }
+  ],
+  "pages": [
+   4,
+   5,
+   6
+  ],
+  "statement": "Texto II (trechos)\nEstudo reúne estatísticas da produção de autoria negra brasileira de 1859 a 2020\nEdma de Góis\n\nDe tudo quanto pode ser dito sobre as mudanças no campo literário brasileiro nas duas últimas décadas, para ficarmos apenas neste século, um dos realces mais evidentes é a maior circulação de livros de autoria negra dos mais diferentes gêneros. [...] Mais estatístico do que analítico, o livro organizado pelos pesquisadores Fabiane Cristine Rodrigues e Luiz Henrique Oliveira, ambos do Cefet-MG, busca mapear a produção negra brasileira em um recorte nada modesto de mais de século (1859-2020). [...]\n\nSe “todo julgamento de valor repousa num atestado de exclusão” como sentencia Antoine Compagnon, nos provocando a pensar que determinar o que é literário fatalmente exclui aquilo que assim não é considerado, é pertinente dizer que Trajetórias não é e não deve ser lido como um estudo definitivo, porque há sempre nomes que escapam a todo mapeamento, por mais rigoroso que o estudo seja. [...]\n\nO sexismo como aliado do racismo também não passa despercebido em muitas tabelas que compõem o estudo, em que predominam homens em número de publicações (apesar de não haver um levantamento em termos percentuais de gênero, autores e autoras são citados nominalmente). [...]\n\nAs edições de autor e editoras independentes concentram-se no gênero poesia, talvez, na avaliação dos pesquisadores, porque também demandam menos risco de investimento editorial. [...]\n\nPor fim, o que também não causa surpresa, o estudo conclui que as editoras gerais ou que não atuam em nicho específico têm poucos autores negros em seus catálogos, enquanto editoras que assumem o discurso afrocentrado concentram um número significativo. [...]\n(www.suplementopernambuco.com.br. Adaptado.)\n\nO texto II é uma resenha escrita por Edma de Góis, que, além de apresentar o livro Trajetórias editoriais da literatura de autoria negra brasileira, também tem uma natureza argumentativa sobre produções literárias de autores negros no Brasil. Nesse sentido, o trecho que indica um discurso de base argumentativa, especificando a opinião da autora é:",
+  "statementComplete": true
+ },
+ {
+  "number": 4,
+  "topicId": "por_norma_culta",
+  "subject": "Português",
+  "chapter": "Advérbio e Locuções Adverbiais: Circunstanciadores",
+  "title": "O advérbio que mostra opinião",
+  "concept": "Modalizador é a palavra que revela como quem escreve enxerga o que diz. Um mesmo advérbio pode só indicar o modo da ação ou pode carregar um julgamento.",
+  "steps": [
+   "Tire o advérbio da frase e veja o que se perde.",
+   "Em “determinar o que é literário fatalmente exclui”, sem o advérbio o fato permanece, mas some a avaliação de que isso é inevitável. Essa avaliação é da resenhista.",
+   "Confira então de quem é a voz em cada alternativa e o que o advérbio faz ali.",
+   "B: “nominalmente” só diz como os autores são citados, pelo nome. C: “nada modesto” é avaliação da resenhista, e não dos organizadores. D: “apenas” delimita o período. E: “talvez” marca dúvida, e não destaque.",
+   "Alternativa A."
+  ],
+  "trap": "Marcar C, que tem mesmo um advérbio avaliativo. O erro está em dizer que a posição é dos organizadores do livro.",
+  "retrieval": [
+   "Que diferença há entre “fatalmente” e “talvez” quanto à certeza?",
+   "Em C, quem chama o recorte de “nada modesto”?"
+  ],
+  "transfer": "Exercício autoral: acrescente à frase “O projeto foi adiado” um advérbio que mostre opinião e outro que só mostre modo ou tempo.",
+  "criteria": [
+   "Opinião: “Felizmente, o projeto foi adiado”.",
+   "Tempo ou modo: “O projeto foi adiado ontem”."
+  ],
+  "difficulty": "hard",
+  "options": [
+   {
+    "id": "a",
+    "text": "Em “Se ‘todo julgamento de valor repousa num atestado de exclusão’ como sentencia Antoine Compagnon, nos provocando a pensar que determinar o que é literário fatalmente exclui aquilo que assim não é considerado” (2º parágrafo), o uso do advérbio “fatalmente” indica o ponto de vista da resenhista acerca de caracterizações literárias."
+   },
+   {
+    "id": "b",
+    "text": "Em “O sexismo como aliado do racismo também não passa despercebido em muitas tabelas que compõem o estudo, [...] (apesar de não haver um levantamento em termos percentuais de gênero, autores e autoras são citados nominalmente)” (3º parágrafo), o uso do advérbio “nominalmente” indica uma ênfase do posicionamento da resenhista sobre o tratamento dado à autoria negra."
+   },
+   {
+    "id": "c",
+    "text": "Em “o livro organizado pelos pesquisadores Fabiane Cristine Rodrigues e Luiz Henrique Oliveira, ambos do Cefet-MG, busca mapear a produção negra brasileira em um recorte nada modesto de mais de século” (1º parágrafo), o uso do advérbio “nada” indica o posicionamento subentendido dos organizadores do livro analisado."
+   },
+   {
+    "id": "d",
+    "text": "Em “De tudo quanto pode ser dito sobre as mudanças no campo literário brasileiro nas duas últimas décadas, para ficarmos apenas neste século, um dos realces mais evidentes é a maior circulação de livros de autoria negra dos mais diferentes gêneros” (1º parágrafo), o uso do advérbio “apenas” indica a diminuição da argumentação sobre as mudanças no campo literário."
+   },
+   {
+    "id": "e",
+    "text": "Em “As edições de autor e editoras independentes concentram-se no gênero poesia, talvez, na avaliação dos pesquisadores, porque também demandam menos risco de investimento editorial” (4º parágrafo), o uso do advérbio “talvez” indica um destaque à tese do porquê há mais produções do gênero poema em editoras independentes."
+   }
+  ],
+  "pages": [
+   4,
+   5,
+   6
+  ],
+  "statement": "Texto II (trechos)\nEstudo reúne estatísticas da produção de autoria negra brasileira de 1859 a 2020\nEdma de Góis\n\nDe tudo quanto pode ser dito sobre as mudanças no campo literário brasileiro nas duas últimas décadas, para ficarmos apenas neste século, um dos realces mais evidentes é a maior circulação de livros de autoria negra dos mais diferentes gêneros. [...] Mais estatístico do que analítico, o livro organizado pelos pesquisadores Fabiane Cristine Rodrigues e Luiz Henrique Oliveira, ambos do Cefet-MG, busca mapear a produção negra brasileira em um recorte nada modesto de mais de século (1859-2020). [...]\n\nSe “todo julgamento de valor repousa num atestado de exclusão” como sentencia Antoine Compagnon, nos provocando a pensar que determinar o que é literário fatalmente exclui aquilo que assim não é considerado, é pertinente dizer que Trajetórias não é e não deve ser lido como um estudo definitivo, porque há sempre nomes que escapam a todo mapeamento, por mais rigoroso que o estudo seja. [...]\n\nO sexismo como aliado do racismo também não passa despercebido em muitas tabelas que compõem o estudo, em que predominam homens em número de publicações (apesar de não haver um levantamento em termos percentuais de gênero, autores e autoras são citados nominalmente). [...]\n\nAs edições de autor e editoras independentes concentram-se no gênero poesia, talvez, na avaliação dos pesquisadores, porque também demandam menos risco de investimento editorial. [...]\n\nPor fim, o que também não causa surpresa, o estudo conclui que as editoras gerais ou que não atuam em nicho específico têm poucos autores negros em seus catálogos, enquanto editoras que assumem o discurso afrocentrado concentram um número significativo. [...]\n(www.suplementopernambuco.com.br. Adaptado.)\n\nModalizadores discursivos são recursos linguísticos utilizados, seja na fala ou na escrita, para indicar o posicionamento do falante/escrevente no texto. Identifique a alternativa que apresenta a análise CORRETA do uso dos advérbios com essa função na resenha lida:",
+  "statementComplete": true
+ },
+ {
+  "number": 5,
+  "topicId": "por_texto",
+  "subject": "Português",
+  "chapter": "Intertextualidade e Interdiscursividade",
+  "title": "Punho cerrado e cabeça erguida",
+  "concept": "Dois textos conversam quando defendem a mesma posição, mesmo em linguagens diferentes. A canção não descreve só o problema: ela chama para reagir.",
+  "steps": [
+   "Nos versos, o gesto é “cerra os punho” e a ordem é “levanta e anda”. É um chamado à luta e à esperança.",
+   "Procure a charge em que as pessoas agem, e não só sofrem.",
+   "Em C, ontem e hoje, um grupo de pessoas negras ergue os punhos e cobra seus direitos. O gesto é o mesmo da canção.",
+   "A mostra denúncia de um tempo que não mudou. B e E mostram o medo de ser alvo. D mostra a violência da polícia escolhida pela cor da pele. Nas três últimas não há reação.",
+   "Alternativa C."
+  ],
+  "trap": "Escolher qualquer charge que denuncie o racismo. Todas denunciam. O que decide é a postura de resistência coletiva.",
+  "retrieval": [
+   "Que gesto aparece na canção e na charge?",
+   "Que diferença há entre denunciar e convocar?"
+  ],
+  "transfer": "Exercício autoral: descreva uma imagem que combine com a ideia de não voltar para casa “de mente vazia”.",
+  "criteria": [
+   "Mostra alguém buscando conhecimento ou trazendo algo de volta ao seu bairro.",
+   "A pessoa aparece agindo."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "[Charge de Junião: um jovem de camiseta com a frase “Jovem negro vivo” pinta um muro. No lugar de “Os dias eram assim”, ele risca o verbo e escreve “continuam”.]"
+   },
+   {
+    "id": "b",
+    "text": "[Charge: uma menina negra levanta a blusa e mostra à mãe uma marca de nascença em forma de alvo, igual à dela. As duas estão assustadas.]"
+   },
+   {
+    "id": "c",
+    "text": "[Charge de Junião, sobre os 130 anos de uma “abolição mentirosa”: em dois quadros, ontem e hoje, pessoas negras de punho erguido exigem o fim da escravidão e, hoje, também do encarceramento em massa e da desigualdade racial e de gênero.]"
+   },
+   {
+    "id": "d",
+    "text": "[Charge: uma mão compara tons de pele numa tabela em que os claros levam a “prender” e os escuros, a “voltar pro século 19”. Ao fundo, um policial açoita alguém preso a um tronco.]"
+   },
+   {
+    "id": "e",
+    "text": "[Charge: um policial mira com um fuzil apoiado em tripé, na postura de um fotógrafo. Diante dele, um menino segura um guarda-chuva.]"
+   }
+  ],
+  "pages": [
+   7
+  ],
+  "statement": "Texto III\nLevanta e anda (Emicida, com participação de Rael da Rima)\n\n[Trecho da canção. O eu lírico manda cerrar o punho e sorrir, pede que ninguém volte para a sua quebrada “de mão e mente vazia”, reconhece que muita gente dali às vezes não tem motivos para seguir e repete a ordem: “levanta e anda”.]\n\nQual das charges a seguir relaciona-se diretamente com o posicionamento de Emicida no trecho da canção “Levanta e anda”, texto III?\n\n(As charges aparecem aqui descritas em palavras.)",
+  "statementComplete": true
+ },
+ {
+  "number": 6,
+  "topicId": "por_lit_classica_barroca",
+  "subject": "Português",
+  "chapter": "A Estética Barroca",
+  "title": "Vieira contra o sermão enfeitado",
+  "concept": "O Barroco tem duas tendências. O cultismo joga com as palavras: antíteses, ornamento, som. O conceptismo joga com as ideias: raciocínio e argumento. Vieira defende a segunda.",
+  "steps": [
+   "Veja do que ele reclama: o “xadrez de palavras”, em que cada termo vem colado ao seu contrário.",
+   "Isso é enfeite de linguagem, a marca do cultismo.",
+   "Veja o que ele elogia: o estilo “muito distinto e muito claro”.",
+   "A e D são do lado dele, o do raciocínio. B define o quevedismo, outro nome do conceptismo. E é o nome do período anterior.",
+   "Alternativa C."
+  ],
+  "trap": "Marcar D porque Vieira é conceptista. A pergunta é o que ele critica, e não o que ele pratica.",
+  "retrieval": [
+   "Que imagem Vieira opõe ao xadrez?",
+   "Por que o próprio trecho também usa antíteses?"
+  ],
+  "transfer": "Exercício autoral: classifique como cultista ou conceptista um texto que prova uma tese em três passos lógicos.",
+  "criteria": [
+   "O centro é o encadeamento das ideias.",
+   "Conceptista."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "Silogismo, que se baseia na dedução e apresenta duas premissas que geram uma terceira proposição lógica."
+   },
+   {
+    "id": "b",
+    "text": "Quevedismo, estilo literário marcado pela presença concisa e ordenada de ideias e conceitos."
+   },
+   {
+    "id": "c",
+    "text": "Cultismo, que se utiliza de uma linguagem rebuscada e ornamental para expressar as ideias."
+   },
+   {
+    "id": "d",
+    "text": "Conceptismo, que se define pelo uso de argumentos racionais, valorizando o conteúdo textual."
+   },
+   {
+    "id": "e",
+    "text": "Quinhentismo, movimento histórico e literário que compreendeu as manifestações culturais escritas no primeiro século da colonização brasileira."
+   }
+  ],
+  "pages": [
+   8
+  ],
+  "statement": "Texto I\nSermão da Sexagésima\nPadre Antônio Vieira\n\nVede como diz o estilo de pregar do céu, com o estilo que Cristo ensinou na terra. Um e outro é semear; a terra semeada de trigo, o céu semeado de estrelas. O pregar há-de ser como quem semeia, e não como quem ladrilha ou azuleja. Ordenado, mas como as estrelas [...] Não fez Deus o céu em xadrez de estrelas, como os pregadores fazem o sermão em xadrez de palavras. Se de uma parte há-de estar branco, da outra há-de estar negro; se de uma parte dizem luz, da outra hão-de dizer sombra; se de uma parte dizem desceu, da outra hão-de dizer subiu. Basta que não havemos de ver num sermão duas palavras em paz? Todas hão-de estar sempre em fronteira com o seu contrário? Aprendamos do céu o estilo da disposição, e também o das palavras. As estrelas são muito distintas e muito claras. Assim há-de ser o estilo da pregação; muito distinto e muito claro.\n\nNo trecho acima, do \"Sermão da sexagésima\", padre Antônio Vieira critica o:",
+  "statementComplete": true
+ },
+ {
+  "number": 7,
+  "topicId": "por_lit_classica_barroca",
+  "subject": "Português",
+  "chapter": "A Estética Barroca",
+  "title": "Pregar é semear",
+  "concept": "A comparação com o semeador fala da disposição: as sementes caem com ordem, mas sem desenho rígido, como as estrelas no céu. O pregador deve buscar ideias claras.",
+  "steps": [
+   "“Há-de ser como quem semeia, e não como quem ladrilha ou azuleja.” Ladrilho é encaixe artificial.",
+   "“As estrelas são muito distintas e muito claras. Assim há-de ser o estilo da pregação.”",
+   "D junta os dois pontos: atenção às ideias e palavras distintas e claras.",
+   "A e B trazem de volta o xadrez e o contraste que ele condena. C elogia o sermão contraditório. E defende o rebuscado.",
+   "Alternativa D."
+  ],
+  "trap": "Marcar A, que começa certo, com o semeador e as sementes, e termina no “xadrez de palavras”, que é o alvo da crítica.",
+  "retrieval": [
+   "O que as estrelas e as sementes têm em comum?",
+   "Que parte da alternativa A a torna errada?"
+  ],
+  "transfer": "Exercício autoral: crie uma comparação para dizer que uma aula deve ter ordem sem parecer decorada.",
+  "criteria": [
+   "Traz uma imagem concreta.",
+   "A imagem mostra ordem e naturalidade ao mesmo tempo."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "O pregador deve lançar palavras, como o semeador lança sementes na terra, formando um xadrez de palavras."
+   },
+   {
+    "id": "b",
+    "text": "O pregador deve ordenar as palavras não como quem ladrilha ou azuleja, mas como quem dispõe palavras em contraste."
+   },
+   {
+    "id": "c",
+    "text": "O pregador deve, através do uso de antíteses e hipérboles, demonstrar o caráter dúbio e contraditório do Sermão."
+   },
+   {
+    "id": "d",
+    "text": "O pregador deve pregar com atenção especial à configuração de um \"jogo de ideias\", apresentando palavras distintas e claras."
+   },
+   {
+    "id": "e",
+    "text": "O pregador deve sempre se utilizar de uma linguagem rebuscada e ornamental para expressar as ideias."
+   }
+  ],
+  "pages": [
+   8
+  ],
+  "statement": "Texto I\nSermão da Sexagésima\nPadre Antônio Vieira\n\nVede como diz o estilo de pregar do céu, com o estilo que Cristo ensinou na terra. Um e outro é semear; a terra semeada de trigo, o céu semeado de estrelas. O pregar há-de ser como quem semeia, e não como quem ladrilha ou azuleja. Ordenado, mas como as estrelas [...] Não fez Deus o céu em xadrez de estrelas, como os pregadores fazem o sermão em xadrez de palavras. Se de uma parte há-de estar branco, da outra há-de estar negro; se de uma parte dizem luz, da outra hão-de dizer sombra; se de uma parte dizem desceu, da outra hão-de dizer subiu. Basta que não havemos de ver num sermão duas palavras em paz? Todas hão-de estar sempre em fronteira com o seu contrário? Aprendamos do céu o estilo da disposição, e também o das palavras. As estrelas são muito distintas e muito claras. Assim há-de ser o estilo da pregação; muito distinto e muito claro.\n\nNa concepção de Antônio Vieira, o ato de pregar deve ser como o de semear, uma vez que:",
+  "statementComplete": true
+ },
+ {
+  "number": 8,
+  "topicId": "por_lit_contemporanea",
+  "subject": "Português",
+  "chapter": "Poesia Concreta",
+  "title": "O som que empurra a frase",
+  "concept": "Aliteração é a repetição de consoantes; assonância, a de vogais. Em Galáxias, uma palavra puxa a outra pelo som, e não pelo sentido. Esse jogo sonoro aproxima o texto do cultismo barroco.",
+  "steps": [
+   "Leia o trecho em voz alta: “nos meus réis nos meus anéis nos meus dez”.",
+   "Repetem-se consoantes (m, n, s) e vogais (o “é” aberto).",
+   "Mais adiante: “penas... antenas... galenas... pequenas”, a mesma terminação em série.",
+   "Metáfora, perífrase e catacrese podem aparecer, mas não comandam o trecho.",
+   "Alternativa E."
+  ],
+  "trap": "Procurar antítese porque a pergunta fala em Barroco. O Barroco também joga com o som. E há um atalho: prosopopeia e personificação são a mesma figura, então C e D dizem a mesma coisa e se anulam.",
+  "retrieval": [
+   "Que som se repete em “penas nas antenas nas galenas”?",
+   "Qual tendência barroca valoriza o jogo de palavras?"
+  ],
+  "transfer": "Exercício autoral: que figura sonora predomina em “O rato roeu a roupa do rei”?",
+  "criteria": [
+   "Repete-se a consoante r.",
+   "Aliteração."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "Metáfora e catacrese."
+   },
+   {
+    "id": "b",
+    "text": "Metáfora e perífrase."
+   },
+   {
+    "id": "c",
+    "text": "Antítese e prosopopeia."
+   },
+   {
+    "id": "d",
+    "text": "Antítese e personificação."
+   },
+   {
+    "id": "e",
+    "text": "Aliteração e assonância."
+   }
+  ],
+  "pages": [
+   9
+  ],
+  "statement": "Texto II\nGaláxias (trecho)\nHaroldo de Campos\n\nnão posso não ouso não pouso não troço não toco não troco senão nos meus miúdos nos meus réis nos meus anéis nos meus dez nos meus menos nos meus nadas nas minhas penas nas antenas nas galenas nessas ninhas mais pequenas chamadas de ninharias [...]\n(Galáxias. São Paulo, Ex-Libris, 1984.)\n\nO trecho acima retirado do livro Galáxias, de Haroldo de Campos, apresenta algumas características que o aproximam da estética barroca. Dentre essas características, pode-se destacar o uso predominante das seguintes figuras de linguagem:",
+  "statementComplete": true
+ },
+ {
+  "number": 9,
+  "topicId": "por_lit_classica_barroca",
+  "subject": "Português",
+  "chapter": "A Estética Barroca",
+  "title": "A nobreza inventada na Bahia",
+  "concept": "Na sátira, Gregório de Matos ataca os que se diziam nobres na Bahia colonial. “Caramuru” era o apelido dado aos descendentes de portugueses com indígenas que se apresentavam como fidalgos.",
+  "steps": [
+   "Os nomes do começo, “paiá de Monai”, “bonzo bramá”, zombam de quem se dá ares de origem ilustre e distante.",
+   "Depois vem a árvore genealógica verdadeira: avós da costa do Cairu, um deles chamado Paraguaçu.",
+   "O alvo quer ser nobre, mas a origem é local e indígena. É o “fidalgo caramuru”.",
+   "A é ampla demais: o poema não fala de egoísmo. B e E leem ao pé da letra as imagens do primeiro verso. D toma como alvo a cultura indígena, quando o ridículo está na pretensão de nobreza.",
+   "Alternativa C."
+  ],
+  "trap": "Ler o poema como ataque a um sacerdote por causa de “bonzo”. O título exótico é ironia. A alternativa C fala só em descendente de colonizador português, e o poema mostra a mistura com indígenas.",
+  "retrieval": [
+   "Que versos revelam a origem verdadeira do personagem?",
+   "Por que usar nomes do Oriente para falar de alguém da Bahia?"
+  ],
+  "transfer": "Exercício autoral: em que o preconceito do poema contra a origem indígena precisa ser lido com crítica hoje?",
+  "criteria": [
+   "O poema usa a ascendência indígena como motivo de riso.",
+   "Entender a sátira da época não obriga a aceitar esse valor."
+  ],
+  "difficulty": "hard",
+  "options": [
+   {
+    "id": "a",
+    "text": "Faz uma crítica à elite brasileira da época, egoísta e mesquinha."
+   },
+   {
+    "id": "b",
+    "text": "Faz uma crítica aos senhores de engenho, representados pela figura do \"bonzo bramá\"."
+   },
+   {
+    "id": "c",
+    "text": "Satiriza a figura do \"fidalgo caramuru\", como era chamado depreciativamente o descendente de colonizador português."
+   },
+   {
+    "id": "d",
+    "text": "Satiriza a cultura do indígena que \"quer ser filho do sol, nascendo cá\"."
+   },
+   {
+    "id": "e",
+    "text": "Satiriza os Padres Jesuítas da época, que seriam um \"paiá de Monai\"."
+   }
+  ],
+  "pages": [
+   9,
+   10
+  ],
+  "statement": "Texto III\nAo mesmo assunto\nGregório de Matos\n\nUm paiá de Monai, bonzo bramá\nPrimaz da cafraria do Pegu,\nQuem sem ser do Pequim, por ser do Acu,\nQuer ser filho do sol, nascendo cá.\n\nTenha embora um avô nascido lá,\nCá tem tres pela costa do Cairu,\nE o principal se diz Paraguaçu,\nDescendente este tal de um Guinamá.\n\nQue é fidalgo nos ossos cremos nós,\nPois nisso consistia o mor brasão\nDaqueles que comiam seus avós.\n\nE como isto lhe vem por geração,\nTem tomado por timbre em seus teirós\nMorder nos que provêm de outra nação.\n\nGlossário:\nAcu: sensação produzida por temperatura elevada; calor.\nBonzo bramá: sacerdote budista, natural do reino de Bramá, ou Birmânia.\nTeirós: teima, má vontade.\n\nNo soneto apresentado logo acima, o poeta barroco Gregório de Matos:",
+  "statementComplete": true
+ },
+ {
+  "number": 10,
+  "topicId": "por_lit_classica_barroca",
+  "subject": "Português",
+  "chapter": "A Estética Barroca",
+  "title": "Fidalgo “nos ossos”",
+  "concept": "Agudeza é um jogo de ideias que surpreende. Aqui, o poeta diz que a fidalguia está “nos ossos” e, dois versos depois, revela de que ossos se trata.",
+  "steps": [
+   "“Fidalgo nos ossos” parece elogio: nobre até a medula.",
+   "O verso seguinte explica o brasão: pertence “daqueles que comiam seus avós”.",
+   "Comer gente é antropofagia. A nobreza do personagem viria de antepassados que comiam pessoas, e o elogio vira zombaria.",
+   "C e D são tendências do Barroco: dizem como o verso foi feito, e não qual é a natureza da fidalguia.",
+   "Alternativa B."
+  ],
+  "trap": "Marcar C porque o enunciado fala em “agudeza conceptual”. Essa é a técnica; a pergunta quer o conteúdo revelado.",
+  "retrieval": [
+   "Que duplo sentido tem “nos ossos”?",
+   "Que verso desmonta o elogio?"
+  ],
+  "transfer": "Exercício autoral: crie uma frase que comece como elogio e termine como ironia.",
+  "criteria": [
+   "A primeira parte parece elogiar.",
+   "A segunda muda o sentido da primeira."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "O Indigenismo."
+   },
+   {
+    "id": "b",
+    "text": "A Antropofagia."
+   },
+   {
+    "id": "c",
+    "text": "O Conceptismo."
+   },
+   {
+    "id": "d",
+    "text": "O Cultismo."
+   },
+   {
+    "id": "e",
+    "text": "O Sacerdotismo."
+   }
+  ],
+  "pages": [
+   9,
+   10
+  ],
+  "statement": "Ao mesmo assunto\nGregório de Matos\n\nUm paiá de Monai, bonzo bramá\nPrimaz da cafraria do Pegu,\nQuem sem ser do Pequim, por ser do Acu,\nQuer ser filho do sol, nascendo cá.\n\nTenha embora um avô nascido lá,\nCá tem tres pela costa do Cairu,\nE o principal se diz Paraguaçu,\nDescendente este tal de um Guinamá.\n\nQue é fidalgo nos ossos cremos nós,\nPois nisso consistia o mor brasão\nDaqueles que comiam seus avós.\n\nE como isto lhe vem por geração,\nTem tomado por timbre em seus teirós\nMorder nos que provêm de outra nação.\n\nGlossário:\nAcu: sensação produzida por temperatura elevada; calor.\nBonzo bramá: sacerdote budista, natural do reino de Bramá, ou Birmânia.\nTeirós: teima, má vontade.\n\nDe acordo com José Miguel Wisnik (Poemas escolhidos de Gregório de Matos. São Paulo: Companhia das Letras, 2011, p. 24), no primeiro terceto do soneto, o poema “desvenda ironicamente, num lance de agudeza conceptual, a ‘verdadeira’ natureza de sua fidalguia”, que seria:",
+  "statementComplete": true
+ },
+ {
+  "number": 11,
+  "topicId": "bio_codigo_genetico_sintese",
+  "subject": "Biologia",
+  "chapter": "Mutações Cromossômicas e Gametogênese",
+  "title": "O que os dois processos têm em comum",
+  "concept": "Gametogênese é a formação dos gametas por meiose, que reduz à metade o número de cromossomos. Por isso óvulo e espermatozoide são haploides.",
+  "steps": [
+   "Semelhança: meiose e produto haploide (n).",
+   "Diferença de número: cada espermatócito forma quatro espermatozoides; cada ovócito I forma um ovócito e corpúsculos polares.",
+   "Diferença de tempo: o homem produz ao longo da vida, da puberdade em diante; na mulher, os ovócitos I se formam antes do nascimento. Na meiose II: só o ovócito a termina na fecundação. O espermatozoide sai com ela completa.",
+   "A testosterona comanda a espermatogênese; na ovulogênese atuam FSH, LH e estrógeno.",
+   "Alternativa C."
+  ],
+  "trap": "Marcar D. Os quatro produtos funcionais são só do lado masculino; no feminino, três viram corpúsculos polares.",
+  "retrieval": [
+   "Em que momento o ovócito conclui a meiose II?",
+   "Por que é vantajoso o ovócito ficar com quase todo o citoplasma?"
+  ],
+  "transfer": "Exercício autoral: de 20 espermatócitos primários e 20 ovócitos primários, quantos gametas se formam de cada lado?",
+  "criteria": [
+   "Masculino: 20 × 4 = 80.",
+   "Feminino: 20."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "a espermatogênese e a ovulogênese são controladas pelo hormônio testosterona."
+   },
+   {
+    "id": "b",
+    "text": "ambos os gametas são liberados antes do término da meiose II, que é concluída com a fecundação."
+   },
+   {
+    "id": "c",
+    "text": "ambos os processos originam ovócitos e espermatozoides haploides."
+   },
+   {
+    "id": "d",
+    "text": "os dois mecanismos produzem quatro gametas funcionais."
+   },
+   {
+    "id": "e",
+    "text": "tanto os ovócitos quantos os espermatozoides são produzidos durante toda a vida."
+   }
+  ],
+  "pages": [
+   11
+  ],
+  "statement": "A gametogênese é o processo pelo qual células germinativas primordiais se desenvolvem em gametas maduros, como os ovócitos e espermatozoides. Esse processo é fundamental para a reprodução humana e a transmissão de características genéticas hereditárias. Considerando a ovulogênese e a espermatogênese, há semelhanças entre esses processos porque",
+  "statementComplete": true
+ },
+ {
+  "number": 12,
+  "topicId": "bio_biotecnologia",
+  "subject": "Biologia",
+  "chapter": "Biotecnologia",
+  "title": "A receita da proteína, e não o vírus",
+  "concept": "A vacina de RNA leva um RNA mensageiro feito em laboratório. Nossas células leem essa mensagem e fabricam uma proteína do vírus, que o sistema imune aprende a reconhecer.",
+  "steps": [
+   "O enunciado diz: a vacina induz a produção de antígenos.",
+   "Quem produz é a própria célula, a partir do RNAm.",
+   "Na vacina da covid-19, a proteína é a Spike, da superfície do vírus. Sozinha, ela não causa a doença.",
+   "A: o RNAm fica no citoplasma e não altera o genoma. B não corresponde à técnica. C descreve terapia celular. D é outro tipo de vacina, a de vírus inativado.",
+   "Alternativa E."
+  ],
+  "trap": "Marcar A, que repete um boato comum. O RNAm não entra no núcleo, não vira DNA na célula e é destruído em pouco tempo.",
+  "retrieval": [
+   "Em que estrutura da célula o RNAm é lido?",
+   "Que diferença há entre vacina de RNA e de vírus inativado?"
+  ],
+  "transfer": "Exercício autoral: por que o RNAm da vacina precisa ir dentro de uma partícula de gordura?",
+  "criteria": [
+   "O RNA é frágil e se degrada rápido.",
+   "A gordura o protege e o ajuda a atravessar a membrana."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "alteração do genoma humano para o aumento da resistência aos vírus."
+   },
+   {
+    "id": "b",
+    "text": "desenvolvimento de vírus expressando enzimas de restrição."
+   },
+   {
+    "id": "c",
+    "text": "geração de células de defesa modificadas geneticamente para o aumento da resposta imune."
+   },
+   {
+    "id": "d",
+    "text": "produção de vírus inativados para estimularem o sistema imunológico."
+   },
+   {
+    "id": "e",
+    "text": "síntese de um RNAm sintético responsável pela produção de uma proteína viral."
+   }
+  ],
+  "pages": [
+   11
+  ],
+  "statement": "As ferramentas da engenharia genética tiveram importância fundamental para o desenvolvimento das vacinas de RNA que auxiliaram no combate à pandemia da COVID-19. As vacinas de RNA induzem a produção de antígenos que estimulam o sistema imunológico humano a produzirem anticorpos e células de defesa que protegem o organismo da infecção. Neste contexto, a engenharia genética contribuiu para o desenvolvimento de vacinas de RNA devido à (ao)",
+  "statementComplete": true
+ },
+ {
+  "number": 13,
+  "topicId": "bio_evolucao",
+  "subject": "Biologia",
+  "chapter": "Mecanismos da Evolução Biológica",
+  "title": "Hardy-Weinberg em duas contas",
+  "concept": "Numa população em equilíbrio, as frequências dos alelos somam 1 (p + q = 1), e as dos genótipos são p² (AA), 2pq (Aa) e q² (aa).",
+  "steps": [
+   "q = 0,3, então p = 1 − 0,3 = 0,7.",
+   "Cada planta recebe um alelo de cada genitor, e o par Aa pode se formar de dois jeitos.",
+   "Heterozigoto: 2pq = 2 · 0,7 · 0,3 = 0,42.",
+   "Confira: AA = 0,49, Aa = 0,42 e aa = 0,09. A soma dá 1.",
+   "Alternativa D."
+  ],
+  "trap": "Parar em p · q = 0,21 e procurar o valor mais próximo. O 2 existe porque o heterozigoto se forma de dois jeitos: A da mãe e a do pai, ou o contrário.",
+  "retrieval": [
+   "Qual é a frequência de flores brancas?",
+   "E a de flores vermelhas?"
+  ],
+  "transfer": "Exercício autoral: em outra população em equilíbrio, 16% têm flores brancas. Qual é a frequência de Aa?",
+  "criteria": [
+   "q² = 0,16; q = 0,4; p = 0,6.",
+   "2 · 0,6 · 0,4 = 0,48."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "0,12"
+   },
+   {
+    "id": "b",
+    "text": "0,22"
+   },
+   {
+    "id": "c",
+    "text": "0,32"
+   },
+   {
+    "id": "d",
+    "text": "0,42"
+   },
+   {
+    "id": "e",
+    "text": "0,52"
+   }
+  ],
+  "pages": [
+   11
+  ],
+  "statement": "Pesquisadores observaram que indivíduos de uma população de plantas, em Equilíbrio de Hardy-Weinberg, produziam flores vermelhas ou brancas. Além disso, foi constatado que a cor vermelha era devido à ação de um alelo A (dominante) e a cor branca devido ao alelo a (recessivo). Sabendo-se que a frequência do alelo a nesta população é 0,3, qual a frequência do genótipo heterozigoto?",
+  "statementComplete": true
+ },
+ {
+  "number": 14,
+  "topicId": "bio_fisio_animal",
+  "subject": "Biologia",
+  "chapter": "Embriologia Animal",
+  "title": "Siameses são gêmeos que não terminaram de se separar",
+  "concept": "Gêmeos idênticos vêm de um só zigoto. Quanto mais tarde o embrião se divide, mais estruturas os irmãos partilham. A divisão muito tardia e incompleta gera os siameses.",
+  "steps": [
+   "Um zigoto só: mesmo patrimônio genético e mesmo sexo. C e D descrevem gêmeos fraternos.",
+   "Nos siameses, a separação ocorre por volta do 13º dia em diante, depois que a cavidade amniótica já existe.",
+   "Por isso eles dividem a placenta e a mesma cavidade amniótica. A diz o contrário.",
+   "B erra ao falar em mistura de sangue da mãe com o do feto: na placenta há troca de substâncias, sem mistura de sangue.",
+   "Alternativa E."
+  ],
+  "trap": "Marcar B, que acerta ao falar em mesma placenta. O erro está no fim da frase, na mistura entre o sangue materno e o fetal.",
+  "retrieval": [
+   "Por que gêmeos siameses têm sempre o mesmo sexo?",
+   "O que atravessa a placenta se o sangue não se mistura?"
+  ],
+  "transfer": "Exercício autoral: dois irmãos gêmeos têm sexos diferentes. Quantos ovócitos foram fecundados?",
+  "criteria": [
+   "Sexos diferentes indicam gêmeos fraternos.",
+   "Dois ovócitos, por dois espermatozoides."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "apresentavam cavidades amnióticas e cordões umbilicais independentes durante o desenvolvimento embrionário."
+   },
+   {
+    "id": "b",
+    "text": "compartilhavam o mesmo cordão umbilical e a mesma placenta durante o desenvolvimento embrionário, havendo mistura entre sangue materno e fetal."
+   },
+   {
+    "id": "c",
+    "text": "não possuem o mesmo patrimônio genético, sendo chamadas de gêmeas fraternas e podendo, inclusive, apresentar sexos diferentes."
+   },
+   {
+    "id": "d",
+    "text": "são resultado da liberação de mais de um ovócito do ovário da mãe, sendo cada um deles fecundado por um espermatozoide."
+   },
+   {
+    "id": "e",
+    "text": "resultaram de uma diferenciação no interior do blastocisto e compartilhavam a mesma placenta e a mesma cavidade amniótica durante o desenvolvimento embrionário."
+   }
+  ],
+  "pages": [
+   12
+  ],
+  "statement": "Leia a notícia (trechos).\n\n“Duas meninas gêmeas que nasceram unidas pela cabeça e foram separadas com sucesso no ano passado por uma equipe do Hospital Great Ormond Street, em Londres, voltaram para casa no Paquistão nesta semana. Safa e Marwa Bibi, de 3 anos e meio, foram submetidas a três grandes operações, passando mais de 50 horas em cirurgia. [...]\n\nGêmeos siameses são raros e casos em que eles são unidos pela cabeça são mais raros ainda. Apenas um a cada 20 casos de gêmeos siameses a união é pela cabeça, com o crânio de ambos fundido - caso conhecido como gêmeos craniópagos. [...] As meninas eram unidas pelo topo de suas cabeças, voltadas para direções opostas. [...] As gêmeas tinham um labirinto de vasos sanguíneos compartilhados que nutriam os cérebros de ambas. [...]\n(www.bbc.com/portuguese)\n\nO caso de Safa e Marwa é tratado como um dentre os tipos de gravidez gemelar (formação de gêmeos), os quais podem inspirar cuidados específicos, a depender de suas características. No caso apresentado na reportagem, dizemos que as gêmeas",
+  "statementComplete": true
+ },
+ {
+  "number": 15,
+  "topicId": "bio_genetica",
+  "subject": "Biologia",
+  "chapter": "Segunda Lei de Mendel",
+  "title": "Três genes, três contas pequenas",
+  "concept": "Genes que se segregam de forma independente podem ser resolvidos um por vez. Depois, multiplicam-se as probabilidades.",
+  "steps": [
+   "O filhote precisa ser AaBbCc, igual aos pais.",
+   "Aa × Aa: a chance de Aa é 2/4 = 1/2.",
+   "O mesmo vale para Bb e para Cc: 1/2 cada.",
+   "Os três juntos: 1/2 · 1/2 · 1/2 = 1/8.",
+   "Alternativa C."
+  ],
+  "trap": "Montar um quadro de 64 casas. Dá o mesmo resultado, 8/64, com muito mais chance de errar.",
+  "retrieval": [
+   "Por que multiplicar, e não somar?",
+   "Qual é a chance de um filhote AABBCC?"
+  ],
+  "transfer": "Exercício autoral: nesse cruzamento, qual é a chance de um filhote com as três características dominantes?",
+  "criteria": [
+   "Para cada gene, 3/4.",
+   "(3/4)³ = 27/64."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "1/2"
+   },
+   {
+    "id": "b",
+    "text": "1/4"
+   },
+   {
+    "id": "c",
+    "text": "1/8"
+   },
+   {
+    "id": "d",
+    "text": "1/16"
+   },
+   {
+    "id": "e",
+    "text": "1/32"
+   }
+  ],
+  "pages": [
+   12
+  ],
+  "statement": "A ovinocultura tem um importante papel econômico, seja na produção de lã, carne ou outros insumos utilizados pelo homem. Na produção animal, a escolha dos melhores animais e o cruzamento entre os mesmos é a base para a obtenção de genótipos específicos que incrementam a média de produção pelos produtores. Um casal de ovinos, em que ambos os genitores possuem genótipo AaBbCc, foi intercruzado. Considerando-se que os genes em questão segregam-se independentemente, qual a probabilidade de o casal gerar um filhote com o mesmo genótipo que os seus?",
+  "statementComplete": true
+ },
+ {
+  "number": 16,
+  "topicId": "mat_complexos_polinomios",
+  "subject": "Matemática",
+  "chapter": "Polinômios",
+  "title": "Soma dos coeficientes sem multiplicar",
+  "concept": "Para somar os coeficientes de um polinômio, troque x por 1. E as raízes de um produto são as raízes de cada fator.",
+  "steps": [
+   "C = r(1) = p(1) · q(1).",
+   "p(1) = 1 + 1 − 6 = −4. q(1) = 1 + 1/2 − 1/2 = 1. Então C = −4.",
+   "Produto das raízes de x² + bx + c é c. Em p dá −6; em q dá −1/2.",
+   "P = (−6) · (−1/2) = 3. Então C + P = −4 + 3 = −1.",
+   "Alternativa C."
+  ],
+  "trap": "Multiplicar os dois polinômios inteiros. Funciona, mas gasta tempo. Outro erro é perder o sinal: dois produtos negativos dão P positivo.",
+  "retrieval": [
+   "Por que x = 1 entrega a soma dos coeficientes?",
+   "Quais são as raízes de p?"
+  ],
+  "transfer": "Exercício autoral: para s(x) = (x² − 5x + 6)(x² + 2), calcule a soma dos coeficientes.",
+  "criteria": [
+   "s(1) = (1 − 5 + 6) · (1 + 2).",
+   "2 · 3 = 6."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "−8."
+   },
+   {
+    "id": "b",
+    "text": "−6."
+   },
+   {
+    "id": "c",
+    "text": "−1."
+   },
+   {
+    "id": "d",
+    "text": "0."
+   },
+   {
+    "id": "e",
+    "text": "7."
+   }
+  ],
+  "pages": [
+   13
+  ],
+  "statement": "Considere os polinômios p(x) = x² + x − 6 e q(x) = x² + x/2 − 1/2. Considere ainda o polinômio r(x) = p(x) · q(x). A soma dos coeficientes de r(x) é igual a C e o produto das raízes de r(x) é igual a P.\n\nO valor de C + P é",
+  "statementComplete": true
+ },
+ {
+  "number": 17,
+  "topicId": "mat_sequencias_matrizes",
+  "subject": "Matemática",
+  "chapter": "Sistemas de Equações",
+  "title": "O quadrante sai do sinal",
+  "concept": "Não é preciso saber o valor de a. Basta escrever x e y em função de a e usar a condição a > 3 para descobrir os sinais.",
+  "steps": [
+   "−x + y = a e −2x + y = 3.",
+   "Subtraia a segunda da primeira: x = a − 3. Como a > 3, x é positivo.",
+   "y = a + x = 2a − 3. Com a > 3, y é maior que 3, também positivo.",
+   "x > 0 e y > 0: primeiro quadrante.",
+   "Alternativa C."
+  ],
+  "trap": "Ver tantos sinais de menos no sistema e concluir que o ponto tem coordenada negativa. O sinal que vale é o da solução.",
+  "retrieval": [
+   "O que aconteceria com P se a fosse igual a 3?",
+   "Para que valores de a o ponto ficaria no segundo quadrante?"
+  ],
+  "transfer": "Exercício autoral: com a = 5, ache P e confira nas duas equações.",
+  "criteria": [
+   "x = 2 e y = 7.",
+   "−2 + 7 = 5 e −4 + 7 = 3."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "ao eixo x."
+   },
+   {
+    "id": "b",
+    "text": "ao eixo y."
+   },
+   {
+    "id": "c",
+    "text": "ao primeiro quadrante, x ≠ 0 e y ≠ 0."
+   },
+   {
+    "id": "d",
+    "text": "ao segundo quadrante, x ≠ 0 e y ≠ 0."
+   },
+   {
+    "id": "e",
+    "text": "ao terceiro quadrante, x ≠ 0 e y ≠ 0."
+   }
+  ],
+  "pages": [
+   13
+  ],
+  "statement": "Seja a > 3 um número real. Considere o sistema linear:\n\n−x + y = a\n−2x + y = 3\n\nSeja P(x, y) o ponto no plano cartesiano cujas coordenadas são a solução do sistema.\n\nO ponto P pertence",
+  "statementComplete": true
+ },
+ {
+  "number": 18,
+  "topicId": "mat_dados_probabilidade",
+  "subject": "Matemática",
+  "chapter": "Operações com Probabilidades",
+  "title": "Cinco dias sem repetir camisa",
+  "concept": "Quando a escolha de um dia muda o que está disponível no outro, multiplique as probabilidades dia a dia, sempre com as camisas daquele dia.",
+  "steps": [
+   "Segunda: 5 camisas disponíveis, qualquer uma serve: 5/5.",
+   "De terça em diante, só 4 estão disponíveis, porque a da véspera está lavando.",
+   "Terça: as 4 são novas, 4/4. Quarta: 3 ainda não usadas, 3/4. Quinta: 2/4. Sexta: 1/4.",
+   "Produto: 1 · 1 · 3/4 · 2/4 · 1/4 = 6/64 = 3/32. Como 32 = 2⁵, fica 3/2⁵.",
+   "Alternativa D."
+  ],
+  "trap": "Usar 5 no denominador todos os dias. A camisa da véspera não está no armário, então o total é 4 a partir da terça.",
+  "retrieval": [
+   "Por que na terça a chance é 1?",
+   "Quantas sequências de camisas são possíveis na semana?"
+  ],
+  "transfer": "Exercício autoral: com as mesmas regras e 4 camisas, qual é a chance de não repetir em 4 dias?",
+  "criteria": [
+   "Denominador 3 a partir do segundo dia: 1 · 3/3 · 2/3 · 1/3.",
+   "2/9."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "1/5⁵"
+   },
+   {
+    "id": "b",
+    "text": "1/(5 · 4⁴)"
+   },
+   {
+    "id": "c",
+    "text": "1/5!"
+   },
+   {
+    "id": "d",
+    "text": "3/2⁵"
+   },
+   {
+    "id": "e",
+    "text": "5/4!"
+   }
+  ],
+  "pages": [
+   14
+  ],
+  "statement": "Bernardo trabalha como vendedor, de segunda a sexta, na loja Passarinhos. Ele recebeu 5 camisas de uniforme com cores distintas para usar no trabalho. Ao longo da semana, quando ele usa uma camisa, não pode usá-la no dia seguinte, pois ela deve ser lavada e seca, mas pode usá-la novamente em outro dia. Em uma semana, começando com todas as camisas lavadas e secas, Bernardo pegará, aleatoriamente, uma camisa dentre as disponíveis para uso. Qual é a probabilidade de que ele trabalhe todos os 5 dias com camisas de cores diferentes?",
+  "statementComplete": true
+ },
+ {
+  "number": 19,
+  "topicId": "mat_geometria_analitica",
+  "subject": "Matemática",
+  "chapter": "Introdução à Geometria Analítica",
+  "title": "Dividir o segmento em três passos iguais",
+  "concept": "Andar de A até B em três passos iguais é dividir por 3 a variação de x e a variação de y.",
+  "steps": [
+   "De A(1, 3) a B(7, 12): x aumenta 6 e y aumenta 9.",
+   "Cada passo: 6/3 = 2 em x e 9/3 = 3 em y.",
+   "C = (1 + 2, 3 + 3) = (3, 6) e D = (3 + 2, 6 + 3) = (5, 9).",
+   "Mais um passo leva a (7, 12), que é B. Confere.",
+   "Alternativa E."
+  ],
+  "trap": "Dividir as coordenadas de B por 3 e esquecer que o caminho começa em A, e não na origem.",
+  "retrieval": [
+   "Que ponto fica no meio de A e B?",
+   "Por que o último passo serve de conferência?"
+  ],
+  "transfer": "Exercício autoral: divida em quatro partes iguais o segmento de (0, 1) a (8, 13) e diga o primeiro ponto.",
+  "criteria": [
+   "Passo: 2 em x e 3 em y.",
+   "(2, 4)."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "(2, 3) e (4, 6)"
+   },
+   {
+    "id": "b",
+    "text": "(4, 6) e (7, 9)"
+   },
+   {
+    "id": "c",
+    "text": "(2, 3) e (5, 6)"
+   },
+   {
+    "id": "d",
+    "text": "(3, 0) e (0, 9)"
+   },
+   {
+    "id": "e",
+    "text": "(3, 6) e (5, 9)"
+   }
+  ],
+  "pages": [
+   14
+  ],
+  "statement": "Considere o segmento de reta de A(1, 3) até B(7, 12). Nesse segmento, são marcados dois pontos C e D, de forma que as distâncias entre A e C, entre C e D e entre D e B são todas iguais.\n\nAs coordenadas desses pontos C e D são, respectivamente,",
+  "statementComplete": true
+ },
+ {
+  "number": 20,
+  "topicId": "mat_combinatoria",
+  "subject": "Matemática",
+  "chapter": "O Problema do Grupo",
+  "title": "Escolha o que já está garantido",
+  "concept": "Quando há exigência de “pelo menos uma de cada”, separe primeiro as obrigatórias e conte só o que sobra.",
+  "steps": [
+   "São 4 formas. Separe uma de cada: 4 peças já escolhidas.",
+   "Faltam 2 peças, e sobrou exatamente 1 de cada forma.",
+   "Escolher 2 formas entre 4, sem ordem: C(4, 2) = 6.",
+   "Peças da mesma forma são idênticas, então não há mais nada a multiplicar.",
+   "Alternativa A."
+  ],
+  "trap": "Calcular C(8, 6) = 28, como se as 8 peças fossem diferentes. Peças idênticas não geram escolhas novas.",
+  "retrieval": [
+   "Por que as duas que faltam não podem ser da mesma forma?",
+   "Ela deixa 2 peças no estojo. Dá para contar por elas?"
+  ],
+  "transfer": "Exercício autoral: com as mesmas 8 peças, de quantas maneiras ela escolhe 5, com pelo menos uma de cada forma?",
+  "criteria": [
+   "Garantidas 4, falta 1 peça.",
+   "4 maneiras."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "6"
+   },
+   {
+    "id": "b",
+    "text": "10"
+   },
+   {
+    "id": "c",
+    "text": "12"
+   },
+   {
+    "id": "d",
+    "text": "24"
+   },
+   {
+    "id": "e",
+    "text": "30"
+   }
+  ],
+  "pages": [
+   14
+  ],
+  "statement": "Maria possui um estojo contendo 8 peças de bijuterias, sendo 2 em forma de quadrado, 2 em forma de triângulo, 2 em forma de disco e 2 em forma de estrela. Peças de mesma forma são idênticas. De quantas maneiras distintas Maria pode escolher 6 dessas peças de modo que tenha pelo menos uma de cada forma?",
+  "statementComplete": true
+ }
+]

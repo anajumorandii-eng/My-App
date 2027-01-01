@@ -413677,5 +413677,2172 @@
         "url": "/question-media/figuras/unesp_2023_f2_v1_q60-1.webp"
       }
     ]
+  },
+  {
+    "id": "ufjf_2024_d1_q01",
+    "topicId": "por_texto",
+    "subject": "Português",
+    "chapter": "Os Dois Níveis da Leitura",
+    "prompt": "Texto I (trechos)\nLeia autores negros\n\nMesmo vencendo todos os obstáculos que acompanham a pele não branca e ingressando na pós-graduação, o estudante encontrará outro desafio: epistemicídio, isto é, o apagamento sistemático de produções e saberes produzidos por grupos oprimidos. [...]\n\nOs sinais de apagamento da produção negra são evidentes. É raro que as bibliografias dos cursos indiquem mulheres ou pessoas negras; mais raro ainda é que indiquem a produção de mulheres negras, cuja presença no debate universitário e intelectual é extremamente apagada. [...] A gravidade disso está exemplificada por Abdias do Nascimento em O genocídio do negro brasileiro, no qual afirma que o genocídio é toda forma de aniquilação de um povo, seja moral, cultural ou epistemológica. [...]\n\nAs propostas de Lélia para pensar a “amefricanidade”, propondo um feminismo afro-latino-americano, se perpetuam até hoje ao se propor uma luta transnacional.\n\nO apagamento da produção e dos saberes negros e anticoloniais contribui significativamente para a pobreza do debate público, seja na academia, na mídia ou em palanques políticos. Se somos a maioria da população, nossas elaborações devem ser lidas, debatidas e citadas.\n\nA importância de estudar autores negros não se baseia numa visão essencialista, ou seja, na crença de que devem ser lidos apenas por serem negros. A questão é que é irrealista que numa sociedade como a nossa, de maioria negra, somente um grupo domine a formulação do saber. É possível acreditar que pessoas negras não elaborem o mundo? É sobre isso que a escritora Chimamanda Ngozi Adichie alerta ao falar do perigo da história única. [...]\n\nAs construções sobre raça se dão de forma singular e complexa nas diferentes regiões do país. Por isso, precisamos conhecer a produção de mulheres negras de fora das grandes metrópoles – como Nilma Bentes, Zélia Amador e Marcela Bonfim – e ampliar as nossas visões de mundo. [...]\n(Djamila Ribeiro. Pequeno Manual Antirracista.)\n\nNo que se refere ao título do capítulo em consonância aos argumentos trazidos pela autora, é possível afirmar que ela:",
+    "options": [
+      {
+        "id": "a",
+        "text": "chama a atenção para o estudo de autores negros nas várias esferas da sociedade como uma forma de pensamento decolonial."
+      },
+      {
+        "id": "b",
+        "text": "constata que há uma relação direta entre a porcentagem da população negra e a publicação de livros de autores negros no país."
+      },
+      {
+        "id": "c",
+        "text": "expõe a ausência de autores negros no universo acadêmico, em função de um pensamento antirracista na sociedade."
+      },
+      {
+        "id": "d",
+        "text": "relativiza os sinais de apagamento da produção negra ao afirmar ser irrealista que somente um grupo domine a formulação do saber."
+      },
+      {
+        "id": "e",
+        "text": "sugere o estudo e a leitura de trabalhos de intelectuais diversos, independentemente de suas identidades étnico-raciais."
+      }
+    ],
+    "correctOptionId": "a",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 3,
+        "url": "/question-media/oficiais/ufjf-2024-d1/p03.webp"
+      },
+      {
+        "page": 4,
+        "url": "/question-media/oficiais/ufjf-2024-d1/p04.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2024_modulo3_dia_1.pdf",
+      "page": 3,
+      "questionNumber": 1
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2024,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2023/12/PROVA-PISM-2024-DIA_1-M%C3%93DULO_III-Sa%C3%BAde.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2023/12/GABARITO-PISM-2024-OBJETIVA-D1-P3.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 1
+    },
+    "explanation": "Gabarito oficial: A · UFJF 2024 · Dia 1 · questão 1.\n\nConceito e pré-requisitos\nO título é uma ordem: “Leia autores negros”. Para entender o pedido, junte a razão que a autora dá e os lugares onde ela quer ver a mudança.\n\nResolução por etapas\n1. Identificar dados: A autora denuncia o epistemicídio, o apagamento dos saberes de grupos oprimidos.\n2. Escolher a estratégia: Ela quer esses autores lidos “na academia, na mídia ou em palanques políticos” e fecha defendendo “pensamentos decoloniais”.\n3. Aplicar o conceito: A alternativa certa precisa trazer as duas coisas: o estudo em várias esferas e a postura decolonial.\n4. Justificar: B cita uma relação estatística que o texto não faz. C troca a causa: a ausência vem do racismo, e não do antirracismo. D: ela denuncia o apagamento, não o relativiza. E apaga o que o título afirma, que é a autoria negra.\n5. Conferir: Alternativa A.\n\nPadrão de cobrança e pegadinha\nMarcar E por parecer a opção mais ampla e gentil. O texto recusa ler alguém só por ser negro, mas pede que a autoria negra entre na formação do saber.\n\nRevisão ativa — responda sem consultar\n1. O que significa “epistemicídio” no texto?\n2. Por que a autora fala em “história única”?\n\nTransferência — Exercício autoral: um curso de Direito só indica autores de um mesmo país. Use a ideia de “história única” para criticar essa escolha em duas frases.\nCritérios de resposta:\n• Mostra que um só ponto de vista passa a valer como se fosse o todo.\n• Propõe ampliar as vozes, sem afirmar que as atuais são inúteis."
+  },
+  {
+    "id": "ufjf_2024_d1_q02",
+    "topicId": "por_red_argumentacao",
+    "subject": "Português",
+    "chapter": "Recursos Argumentativos: Vozes Prestigiadas",
+    "prompt": "Texto I (trechos)\nLeia autores negros\n\nMesmo vencendo todos os obstáculos que acompanham a pele não branca e ingressando na pós-graduação, o estudante encontrará outro desafio: epistemicídio, isto é, o apagamento sistemático de produções e saberes produzidos por grupos oprimidos. [...]\n\nOs sinais de apagamento da produção negra são evidentes. É raro que as bibliografias dos cursos indiquem mulheres ou pessoas negras; mais raro ainda é que indiquem a produção de mulheres negras, cuja presença no debate universitário e intelectual é extremamente apagada. [...] A gravidade disso está exemplificada por Abdias do Nascimento em O genocídio do negro brasileiro, no qual afirma que o genocídio é toda forma de aniquilação de um povo, seja moral, cultural ou epistemológica. [...]\n\nAs propostas de Lélia para pensar a “amefricanidade”, propondo um feminismo afro-latino-americano, se perpetuam até hoje ao se propor uma luta transnacional.\n\nO apagamento da produção e dos saberes negros e anticoloniais contribui significativamente para a pobreza do debate público, seja na academia, na mídia ou em palanques políticos. Se somos a maioria da população, nossas elaborações devem ser lidas, debatidas e citadas.\n\nA importância de estudar autores negros não se baseia numa visão essencialista, ou seja, na crença de que devem ser lidos apenas por serem negros. A questão é que é irrealista que numa sociedade como a nossa, de maioria negra, somente um grupo domine a formulação do saber. É possível acreditar que pessoas negras não elaborem o mundo? É sobre isso que a escritora Chimamanda Ngozi Adichie alerta ao falar do perigo da história única. [...]\n\nAs construções sobre raça se dão de forma singular e complexa nas diferentes regiões do país. Por isso, precisamos conhecer a produção de mulheres negras de fora das grandes metrópoles – como Nilma Bentes, Zélia Amador e Marcela Bonfim – e ampliar as nossas visões de mundo. [...]\n(Djamila Ribeiro. Pequeno Manual Antirracista.)\n\nDjamila Ribeiro empregou no texto “Leia autores negros”, texto I, algumas estratégias argumentativas. Analisando-as, é possível afirmar que:",
+    "options": [
+      {
+        "id": "a",
+        "text": "a estratégia argumentativa de contraposição é explorada ao se apoiar e citar a obra O genocídio do negro brasileiro, de Abdias do Nascimento, em que o autor defende que “o genocídio é toda forma de aniquilação de um povo, seja moral, cultural ou epistemológico” (2º parágrafo)."
+      },
+      {
+        "id": "b",
+        "text": "Djamila Ribeiro aplica um procedimento argumentativo de causa e efeito no trecho: “As construções sobre raça se dão de forma singular e complexa nas diferentes regiões do país. Por isso, precisamos reconhecer a produção de mulheres negras” (6º parágrafo)."
+      },
+      {
+        "id": "c",
+        "text": "no trecho “as propostas de Lélia para pensar a “amefricanidade”, propondo um feminismo afro-latino-americano, se perpetuam até hoje ao se propor uma luta transnacional” (3º parágrafo), nota-se a estratégia de contra-argumentação, uma vez que Djamila ressignifica o pensamento de Lélia."
+      },
+      {
+        "id": "d",
+        "text": "no trecho “É sobre isso que a escritora Chimamanda Ngozi Adichie alerta ao falar do perigo da história única” (5º parágrafo), nota-se o uso do relato pessoal, já que Djamila defende seu posicionamento citando a história narrada por Chimamanda."
+      },
+      {
+        "id": "e",
+        "text": "o trecho “É possível acreditar que pessoas negras não elaborem o mundo?” (5º parágrafo) deixa de ser uma pergunta retórica na medida em que Djamila Ribeiro expressa uma crítica social, sensibilizando os leitores."
+      }
+    ],
+    "correctOptionId": "b",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 3,
+        "url": "/question-media/oficiais/ufjf-2024-d1/p03.webp"
+      },
+      {
+        "page": 4,
+        "url": "/question-media/oficiais/ufjf-2024-d1/p04.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2024_modulo3_dia_1.pdf",
+      "page": 3,
+      "questionNumber": 2
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2024,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2023/12/PROVA-PISM-2024-DIA_1-M%C3%93DULO_III-Sa%C3%BAde.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2023/12/GABARITO-PISM-2024-OBJETIVA-D1-P3.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 2
+    },
+    "explanation": "Gabarito oficial: B · UFJF 2024 · Dia 1 · questão 2.\n\nConceito e pré-requisitos\nCada estratégia tem uma marca. Citação apoia a tese na voz de outra pessoa. Causa e efeito aparece com conectivos como “por isso”. Contra-argumento traz a posição contrária para respondê-la.\n\nResolução por etapas\n1. Identificar dados: Em cada alternativa, leia o trecho e só depois o nome da estratégia.\n2. Escolher a estratégia: B: “As construções sobre raça se dão de forma singular [...]. Por isso, precisamos...”. Um fato leva a uma consequência.\n3. Aplicar o conceito: A: citar Abdias é apoio, e não contraposição. C: Lélia é retomada como aliada, sem contra-argumento. D: citar Chimamanda é voz de autoridade, e não relato pessoal.\n4. Justificar: E: a pergunta continua retórica justamente porque faz crítica e não espera resposta.\n5. Conferir: Alternativa B.\n\nPadrão de cobrança e pegadinha\nConfundir toda citação com relato pessoal. O relato pessoal do texto é outro: a autora conta que não lhe indicaram autoras na graduação.\n\nRevisão ativa — responda sem consultar\n1. Que palavra do trecho B liga causa e consequência?\n2. Qual é o trecho de relato pessoal do texto?\n\nTransferência — Exercício autoral: escreva um argumento de causa e consequência sobre a falta de bibliotecas nos bairros.\nCritérios de resposta:\n• Apresenta um fato e o que decorre dele.\n• Usa um conectivo como “por isso” ou “em consequência”."
+  },
+  {
+    "id": "ufjf_2024_d1_q03",
+    "topicId": "por_texto",
+    "subject": "Português",
+    "chapter": "Gêneros Textuais",
+    "prompt": "Texto II (trechos)\nEstudo reúne estatísticas da produção de autoria negra brasileira de 1859 a 2020\nEdma de Góis\n\nDe tudo quanto pode ser dito sobre as mudanças no campo literário brasileiro nas duas últimas décadas, para ficarmos apenas neste século, um dos realces mais evidentes é a maior circulação de livros de autoria negra dos mais diferentes gêneros. [...] Mais estatístico do que analítico, o livro organizado pelos pesquisadores Fabiane Cristine Rodrigues e Luiz Henrique Oliveira, ambos do Cefet-MG, busca mapear a produção negra brasileira em um recorte nada modesto de mais de século (1859-2020). [...]\n\nSe “todo julgamento de valor repousa num atestado de exclusão” como sentencia Antoine Compagnon, nos provocando a pensar que determinar o que é literário fatalmente exclui aquilo que assim não é considerado, é pertinente dizer que Trajetórias não é e não deve ser lido como um estudo definitivo, porque há sempre nomes que escapam a todo mapeamento, por mais rigoroso que o estudo seja. [...]\n\nO sexismo como aliado do racismo também não passa despercebido em muitas tabelas que compõem o estudo, em que predominam homens em número de publicações (apesar de não haver um levantamento em termos percentuais de gênero, autores e autoras são citados nominalmente). [...]\n\nAs edições de autor e editoras independentes concentram-se no gênero poesia, talvez, na avaliação dos pesquisadores, porque também demandam menos risco de investimento editorial. [...]\n\nPor fim, o que também não causa surpresa, o estudo conclui que as editoras gerais ou que não atuam em nicho específico têm poucos autores negros em seus catálogos, enquanto editoras que assumem o discurso afrocentrado concentram um número significativo. [...]\n(www.suplementopernambuco.com.br. Adaptado.)\n\nO texto II é uma resenha escrita por Edma de Góis, que, além de apresentar o livro Trajetórias editoriais da literatura de autoria negra brasileira, também tem uma natureza argumentativa sobre produções literárias de autores negros no Brasil. Nesse sentido, o trecho que indica um discurso de base argumentativa, especificando a opinião da autora é:",
+    "options": [
+      {
+        "id": "a",
+        "text": "“[...] o estudo conclui que as editoras gerais ou que não atuam em nicho específico têm poucos autores negros em seus catálogos, enquanto editoras que assumem o discurso afrocentrado concentram um número significativo” (5º parágrafo)."
+      },
+      {
+        "id": "b",
+        "text": "“A base de dados utilizada no estudo é o portal Literafro, com a colaboração de outros grupos e projetos de pesquisa” (2º parágrafo)."
+      },
+      {
+        "id": "c",
+        "text": "“As edições de autor e editoras independentes concentram-se no gênero poesia, talvez, na avaliação dos pesquisadores, porque também demandam menos risco de investimento editorial” (4º parágrafo)."
+      },
+      {
+        "id": "d",
+        "text": "“[...] é pertinente dizer que Trajetórias não é e não deve ser lido como um estudo definitivo, porque há sempre nomes que escapam a todo mapeamento, por mais rigoroso que o estudo seja.” (2º parágrafo)."
+      },
+      {
+        "id": "e",
+        "text": "“Mas, mesmo que por força da lei há a aquisição de obras e o próprio incentivo à produção dessa literatura, por outro lado questiona-se o interesse por essa produção [...]” (4º parágrafo)."
+      }
+    ],
+    "correctOptionId": "d",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 4,
+        "url": "/question-media/oficiais/ufjf-2024-d1/p04.webp"
+      },
+      {
+        "page": 5,
+        "url": "/question-media/oficiais/ufjf-2024-d1/p05.webp"
+      },
+      {
+        "page": 6,
+        "url": "/question-media/oficiais/ufjf-2024-d1/p06.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2024_modulo3_dia_1.pdf",
+      "page": 4,
+      "questionNumber": 3
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2024,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2023/12/PROVA-PISM-2024-DIA_1-M%C3%93DULO_III-Sa%C3%BAde.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2023/12/GABARITO-PISM-2024-OBJETIVA-D1-P3.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 3
+    },
+    "explanation": "Gabarito oficial: D · UFJF 2024 · Dia 1 · questão 3.\n\nConceito e pré-requisitos\nA resenha mistura dois trabalhos: informar o que o livro traz e avaliar o livro. A opinião aparece em expressões como “é pertinente dizer” e “não deve ser lido como”.\n\nResolução por etapas\n1. Identificar dados: Pergunte, em cada trecho, quem está falando: o estudo, os pesquisadores ou a resenhista?\n2. Escolher a estratégia: A relata a conclusão do estudo. B descreve a base de dados. C atribui a ideia aos pesquisadores. E usa “questiona-se”, sem assumir a voz.\n3. Aplicar o conceito: D diz “é pertinente dizer que Trajetórias não é e não deve ser lido como um estudo definitivo” e ainda apresenta a razão: “porque há sempre nomes que escapam”.\n4. Justificar: É o único trecho com tese e justificativa da própria autora.\n5. Conferir: Alternativa D.\n\nPadrão de cobrança e pegadinha\nIr em E por causa do “mas”. O trecho traz um questionamento que circula, no impessoal, e depois cita a fala de outros.\n\nRevisão ativa — responda sem consultar\n1. Que palavra de D introduz a justificativa?\n2. Quem avalia o risco editorial no trecho C?\n\nTransferência — Exercício autoral: transforme “O livro tem 300 páginas e 12 tabelas” em uma frase de opinião com justificativa.\nCritérios de resposta:\n• Assume uma avaliação sobre o livro.\n• Dá uma razão que possa ser conferida."
+  },
+  {
+    "id": "ufjf_2024_d1_q04",
+    "topicId": "por_norma_culta",
+    "subject": "Português",
+    "chapter": "Advérbio e Locuções Adverbiais: Circunstanciadores",
+    "prompt": "Texto II (trechos)\nEstudo reúne estatísticas da produção de autoria negra brasileira de 1859 a 2020\nEdma de Góis\n\nDe tudo quanto pode ser dito sobre as mudanças no campo literário brasileiro nas duas últimas décadas, para ficarmos apenas neste século, um dos realces mais evidentes é a maior circulação de livros de autoria negra dos mais diferentes gêneros. [...] Mais estatístico do que analítico, o livro organizado pelos pesquisadores Fabiane Cristine Rodrigues e Luiz Henrique Oliveira, ambos do Cefet-MG, busca mapear a produção negra brasileira em um recorte nada modesto de mais de século (1859-2020). [...]\n\nSe “todo julgamento de valor repousa num atestado de exclusão” como sentencia Antoine Compagnon, nos provocando a pensar que determinar o que é literário fatalmente exclui aquilo que assim não é considerado, é pertinente dizer que Trajetórias não é e não deve ser lido como um estudo definitivo, porque há sempre nomes que escapam a todo mapeamento, por mais rigoroso que o estudo seja. [...]\n\nO sexismo como aliado do racismo também não passa despercebido em muitas tabelas que compõem o estudo, em que predominam homens em número de publicações (apesar de não haver um levantamento em termos percentuais de gênero, autores e autoras são citados nominalmente). [...]\n\nAs edições de autor e editoras independentes concentram-se no gênero poesia, talvez, na avaliação dos pesquisadores, porque também demandam menos risco de investimento editorial. [...]\n\nPor fim, o que também não causa surpresa, o estudo conclui que as editoras gerais ou que não atuam em nicho específico têm poucos autores negros em seus catálogos, enquanto editoras que assumem o discurso afrocentrado concentram um número significativo. [...]\n(www.suplementopernambuco.com.br. Adaptado.)\n\nModalizadores discursivos são recursos linguísticos utilizados, seja na fala ou na escrita, para indicar o posicionamento do falante/escrevente no texto. Identifique a alternativa que apresenta a análise CORRETA do uso dos advérbios com essa função na resenha lida:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Em “Se ‘todo julgamento de valor repousa num atestado de exclusão’ como sentencia Antoine Compagnon, nos provocando a pensar que determinar o que é literário fatalmente exclui aquilo que assim não é considerado” (2º parágrafo), o uso do advérbio “fatalmente” indica o ponto de vista da resenhista acerca de caracterizações literárias."
+      },
+      {
+        "id": "b",
+        "text": "Em “O sexismo como aliado do racismo também não passa despercebido em muitas tabelas que compõem o estudo, [...] (apesar de não haver um levantamento em termos percentuais de gênero, autores e autoras são citados nominalmente)” (3º parágrafo), o uso do advérbio “nominalmente” indica uma ênfase do posicionamento da resenhista sobre o tratamento dado à autoria negra."
+      },
+      {
+        "id": "c",
+        "text": "Em “o livro organizado pelos pesquisadores Fabiane Cristine Rodrigues e Luiz Henrique Oliveira, ambos do Cefet-MG, busca mapear a produção negra brasileira em um recorte nada modesto de mais de século” (1º parágrafo), o uso do advérbio “nada” indica o posicionamento subentendido dos organizadores do livro analisado."
+      },
+      {
+        "id": "d",
+        "text": "Em “De tudo quanto pode ser dito sobre as mudanças no campo literário brasileiro nas duas últimas décadas, para ficarmos apenas neste século, um dos realces mais evidentes é a maior circulação de livros de autoria negra dos mais diferentes gêneros” (1º parágrafo), o uso do advérbio “apenas” indica a diminuição da argumentação sobre as mudanças no campo literário."
+      },
+      {
+        "id": "e",
+        "text": "Em “As edições de autor e editoras independentes concentram-se no gênero poesia, talvez, na avaliação dos pesquisadores, porque também demandam menos risco de investimento editorial” (4º parágrafo), o uso do advérbio “talvez” indica um destaque à tese do porquê há mais produções do gênero poema em editoras independentes."
+      }
+    ],
+    "correctOptionId": "a",
+    "difficulty": "hard",
+    "originalPages": [
+      {
+        "page": 4,
+        "url": "/question-media/oficiais/ufjf-2024-d1/p04.webp"
+      },
+      {
+        "page": 5,
+        "url": "/question-media/oficiais/ufjf-2024-d1/p05.webp"
+      },
+      {
+        "page": 6,
+        "url": "/question-media/oficiais/ufjf-2024-d1/p06.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2024_modulo3_dia_1.pdf",
+      "page": 4,
+      "questionNumber": 4
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2024,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2023/12/PROVA-PISM-2024-DIA_1-M%C3%93DULO_III-Sa%C3%BAde.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2023/12/GABARITO-PISM-2024-OBJETIVA-D1-P3.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 4
+    },
+    "explanation": "Gabarito oficial: A · UFJF 2024 · Dia 1 · questão 4.\n\nConceito e pré-requisitos\nModalizador é a palavra que revela como quem escreve enxerga o que diz. Um mesmo advérbio pode só indicar o modo da ação ou pode carregar um julgamento.\n\nResolução por etapas\n1. Identificar dados: Tire o advérbio da frase e veja o que se perde.\n2. Escolher a estratégia: Em “determinar o que é literário fatalmente exclui”, sem o advérbio o fato permanece, mas some a avaliação de que isso é inevitável. Essa avaliação é da resenhista.\n3. Aplicar o conceito: Confira então de quem é a voz em cada alternativa e o que o advérbio faz ali.\n4. Justificar: B: “nominalmente” só diz como os autores são citados, pelo nome. C: “nada modesto” é avaliação da resenhista, e não dos organizadores. D: “apenas” delimita o período. E: “talvez” marca dúvida, e não destaque.\n5. Conferir: Alternativa A.\n\nPadrão de cobrança e pegadinha\nMarcar C, que tem mesmo um advérbio avaliativo. O erro está em dizer que a posição é dos organizadores do livro.\n\nRevisão ativa — responda sem consultar\n1. Que diferença há entre “fatalmente” e “talvez” quanto à certeza?\n2. Em C, quem chama o recorte de “nada modesto”?\n\nTransferência — Exercício autoral: acrescente à frase “O projeto foi adiado” um advérbio que mostre opinião e outro que só mostre modo ou tempo.\nCritérios de resposta:\n• Opinião: “Felizmente, o projeto foi adiado”.\n• Tempo ou modo: “O projeto foi adiado ontem”."
+  },
+  {
+    "id": "ufjf_2024_d1_q05",
+    "topicId": "por_texto",
+    "subject": "Português",
+    "chapter": "Intertextualidade e Interdiscursividade",
+    "prompt": "Texto III\nLevanta e anda (Emicida, com participação de Rael da Rima)\n\n[Trecho da canção. O eu lírico manda cerrar o punho e sorrir, pede que ninguém volte para a sua quebrada “de mão e mente vazia”, reconhece que muita gente dali às vezes não tem motivos para seguir e repete a ordem: “levanta e anda”.]\n\nQual das charges a seguir relaciona-se diretamente com o posicionamento de Emicida no trecho da canção “Levanta e anda”, texto III?\n\n(As charges aparecem aqui descritas em palavras.)",
+    "options": [
+      {
+        "id": "a",
+        "text": "[Charge de Junião: um jovem de camiseta com a frase “Jovem negro vivo” pinta um muro. No lugar de “Os dias eram assim”, ele risca o verbo e escreve “continuam”.]"
+      },
+      {
+        "id": "b",
+        "text": "[Charge: uma menina negra levanta a blusa e mostra à mãe uma marca de nascença em forma de alvo, igual à dela. As duas estão assustadas.]"
+      },
+      {
+        "id": "c",
+        "text": "[Charge de Junião, sobre os 130 anos de uma “abolição mentirosa”: em dois quadros, ontem e hoje, pessoas negras de punho erguido exigem o fim da escravidão e, hoje, também do encarceramento em massa e da desigualdade racial e de gênero.]"
+      },
+      {
+        "id": "d",
+        "text": "[Charge: uma mão compara tons de pele numa tabela em que os claros levam a “prender” e os escuros, a “voltar pro século 19”. Ao fundo, um policial açoita alguém preso a um tronco.]"
+      },
+      {
+        "id": "e",
+        "text": "[Charge: um policial mira com um fuzil apoiado em tripé, na postura de um fotógrafo. Diante dele, um menino segura um guarda-chuva.]"
+      }
+    ],
+    "correctOptionId": "c",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 7,
+        "url": "/question-media/oficiais/ufjf-2024-d1/p07.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2024_modulo3_dia_1.pdf",
+      "page": 7,
+      "questionNumber": 5
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2024,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2023/12/PROVA-PISM-2024-DIA_1-M%C3%93DULO_III-Sa%C3%BAde.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2023/12/GABARITO-PISM-2024-OBJETIVA-D1-P3.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 5
+    },
+    "explanation": "Gabarito oficial: C · UFJF 2024 · Dia 1 · questão 5.\n\nConceito e pré-requisitos\nDois textos conversam quando defendem a mesma posição, mesmo em linguagens diferentes. A canção não descreve só o problema: ela chama para reagir.\n\nResolução por etapas\n1. Identificar dados: Nos versos, o gesto é “cerra os punho” e a ordem é “levanta e anda”. É um chamado à luta e à esperança.\n2. Escolher a estratégia: Procure a charge em que as pessoas agem, e não só sofrem.\n3. Aplicar o conceito: Em C, ontem e hoje, um grupo de pessoas negras ergue os punhos e cobra seus direitos. O gesto é o mesmo da canção.\n4. Justificar: A mostra denúncia de um tempo que não mudou. B e E mostram o medo de ser alvo. D mostra a violência da polícia escolhida pela cor da pele. Nas três últimas não há reação.\n5. Conferir: Alternativa C.\n\nPadrão de cobrança e pegadinha\nEscolher qualquer charge que denuncie o racismo. Todas denunciam. O que decide é a postura de resistência coletiva.\n\nRevisão ativa — responda sem consultar\n1. Que gesto aparece na canção e na charge?\n2. Que diferença há entre denunciar e convocar?\n\nTransferência — Exercício autoral: descreva uma imagem que combine com a ideia de não voltar para casa “de mente vazia”.\nCritérios de resposta:\n• Mostra alguém buscando conhecimento ou trazendo algo de volta ao seu bairro.\n• A pessoa aparece agindo."
+  },
+  {
+    "id": "ufjf_2024_d1_q06",
+    "topicId": "por_lit_classica_barroca",
+    "subject": "Português",
+    "chapter": "A Estética Barroca",
+    "prompt": "Texto I\nSermão da Sexagésima\nPadre Antônio Vieira\n\nVede como diz o estilo de pregar do céu, com o estilo que Cristo ensinou na terra. Um e outro é semear; a terra semeada de trigo, o céu semeado de estrelas. O pregar há-de ser como quem semeia, e não como quem ladrilha ou azuleja. Ordenado, mas como as estrelas [...] Não fez Deus o céu em xadrez de estrelas, como os pregadores fazem o sermão em xadrez de palavras. Se de uma parte há-de estar branco, da outra há-de estar negro; se de uma parte dizem luz, da outra hão-de dizer sombra; se de uma parte dizem desceu, da outra hão-de dizer subiu. Basta que não havemos de ver num sermão duas palavras em paz? Todas hão-de estar sempre em fronteira com o seu contrário? Aprendamos do céu o estilo da disposição, e também o das palavras. As estrelas são muito distintas e muito claras. Assim há-de ser o estilo da pregação; muito distinto e muito claro.\n\nNo trecho acima, do \"Sermão da sexagésima\", padre Antônio Vieira critica o:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Silogismo, que se baseia na dedução e apresenta duas premissas que geram uma terceira proposição lógica."
+      },
+      {
+        "id": "b",
+        "text": "Quevedismo, estilo literário marcado pela presença concisa e ordenada de ideias e conceitos."
+      },
+      {
+        "id": "c",
+        "text": "Cultismo, que se utiliza de uma linguagem rebuscada e ornamental para expressar as ideias."
+      },
+      {
+        "id": "d",
+        "text": "Conceptismo, que se define pelo uso de argumentos racionais, valorizando o conteúdo textual."
+      },
+      {
+        "id": "e",
+        "text": "Quinhentismo, movimento histórico e literário que compreendeu as manifestações culturais escritas no primeiro século da colonização brasileira."
+      }
+    ],
+    "correctOptionId": "c",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 8,
+        "url": "/question-media/oficiais/ufjf-2024-d1/p08.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2024_modulo3_dia_1.pdf",
+      "page": 8,
+      "questionNumber": 6
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2024,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2023/12/PROVA-PISM-2024-DIA_1-M%C3%93DULO_III-Sa%C3%BAde.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2023/12/GABARITO-PISM-2024-OBJETIVA-D1-P3.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 6
+    },
+    "explanation": "Gabarito oficial: C · UFJF 2024 · Dia 1 · questão 6.\n\nConceito e pré-requisitos\nO Barroco tem duas tendências. O cultismo joga com as palavras: antíteses, ornamento, som. O conceptismo joga com as ideias: raciocínio e argumento. Vieira defende a segunda.\n\nResolução por etapas\n1. Identificar dados: Veja do que ele reclama: o “xadrez de palavras”, em que cada termo vem colado ao seu contrário.\n2. Escolher a estratégia: Isso é enfeite de linguagem, a marca do cultismo.\n3. Aplicar o conceito: Veja o que ele elogia: o estilo “muito distinto e muito claro”.\n4. Justificar: A e D são do lado dele, o do raciocínio. B define o quevedismo, outro nome do conceptismo. E é o nome do período anterior.\n5. Conferir: Alternativa C.\n\nPadrão de cobrança e pegadinha\nMarcar D porque Vieira é conceptista. A pergunta é o que ele critica, e não o que ele pratica.\n\nRevisão ativa — responda sem consultar\n1. Que imagem Vieira opõe ao xadrez?\n2. Por que o próprio trecho também usa antíteses?\n\nTransferência — Exercício autoral: classifique como cultista ou conceptista um texto que prova uma tese em três passos lógicos.\nCritérios de resposta:\n• O centro é o encadeamento das ideias.\n• Conceptista."
+  },
+  {
+    "id": "ufjf_2024_d1_q07",
+    "topicId": "por_lit_classica_barroca",
+    "subject": "Português",
+    "chapter": "A Estética Barroca",
+    "prompt": "Texto I\nSermão da Sexagésima\nPadre Antônio Vieira\n\nVede como diz o estilo de pregar do céu, com o estilo que Cristo ensinou na terra. Um e outro é semear; a terra semeada de trigo, o céu semeado de estrelas. O pregar há-de ser como quem semeia, e não como quem ladrilha ou azuleja. Ordenado, mas como as estrelas [...] Não fez Deus o céu em xadrez de estrelas, como os pregadores fazem o sermão em xadrez de palavras. Se de uma parte há-de estar branco, da outra há-de estar negro; se de uma parte dizem luz, da outra hão-de dizer sombra; se de uma parte dizem desceu, da outra hão-de dizer subiu. Basta que não havemos de ver num sermão duas palavras em paz? Todas hão-de estar sempre em fronteira com o seu contrário? Aprendamos do céu o estilo da disposição, e também o das palavras. As estrelas são muito distintas e muito claras. Assim há-de ser o estilo da pregação; muito distinto e muito claro.\n\nNa concepção de Antônio Vieira, o ato de pregar deve ser como o de semear, uma vez que:",
+    "options": [
+      {
+        "id": "a",
+        "text": "O pregador deve lançar palavras, como o semeador lança sementes na terra, formando um xadrez de palavras."
+      },
+      {
+        "id": "b",
+        "text": "O pregador deve ordenar as palavras não como quem ladrilha ou azuleja, mas como quem dispõe palavras em contraste."
+      },
+      {
+        "id": "c",
+        "text": "O pregador deve, através do uso de antíteses e hipérboles, demonstrar o caráter dúbio e contraditório do Sermão."
+      },
+      {
+        "id": "d",
+        "text": "O pregador deve pregar com atenção especial à configuração de um \"jogo de ideias\", apresentando palavras distintas e claras."
+      },
+      {
+        "id": "e",
+        "text": "O pregador deve sempre se utilizar de uma linguagem rebuscada e ornamental para expressar as ideias."
+      }
+    ],
+    "correctOptionId": "d",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 8,
+        "url": "/question-media/oficiais/ufjf-2024-d1/p08.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2024_modulo3_dia_1.pdf",
+      "page": 8,
+      "questionNumber": 7
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2024,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2023/12/PROVA-PISM-2024-DIA_1-M%C3%93DULO_III-Sa%C3%BAde.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2023/12/GABARITO-PISM-2024-OBJETIVA-D1-P3.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 7
+    },
+    "explanation": "Gabarito oficial: D · UFJF 2024 · Dia 1 · questão 7.\n\nConceito e pré-requisitos\nA comparação com o semeador fala da disposição: as sementes caem com ordem, mas sem desenho rígido, como as estrelas no céu. O pregador deve buscar ideias claras.\n\nResolução por etapas\n1. Identificar dados: “Há-de ser como quem semeia, e não como quem ladrilha ou azuleja.” Ladrilho é encaixe artificial.\n2. Escolher a estratégia: “As estrelas são muito distintas e muito claras. Assim há-de ser o estilo da pregação.”\n3. Aplicar o conceito: D junta os dois pontos: atenção às ideias e palavras distintas e claras.\n4. Justificar: A e B trazem de volta o xadrez e o contraste que ele condena. C elogia o sermão contraditório. E defende o rebuscado.\n5. Conferir: Alternativa D.\n\nPadrão de cobrança e pegadinha\nMarcar A, que começa certo, com o semeador e as sementes, e termina no “xadrez de palavras”, que é o alvo da crítica.\n\nRevisão ativa — responda sem consultar\n1. O que as estrelas e as sementes têm em comum?\n2. Que parte da alternativa A a torna errada?\n\nTransferência — Exercício autoral: crie uma comparação para dizer que uma aula deve ter ordem sem parecer decorada.\nCritérios de resposta:\n• Traz uma imagem concreta.\n• A imagem mostra ordem e naturalidade ao mesmo tempo."
+  },
+  {
+    "id": "ufjf_2024_d1_q08",
+    "topicId": "por_lit_contemporanea",
+    "subject": "Português",
+    "chapter": "Poesia Concreta",
+    "prompt": "Texto II\nGaláxias (trecho)\nHaroldo de Campos\n\nnão posso não ouso não pouso não troço não toco não troco senão nos meus miúdos nos meus réis nos meus anéis nos meus dez nos meus menos nos meus nadas nas minhas penas nas antenas nas galenas nessas ninhas mais pequenas chamadas de ninharias [...]\n(Galáxias. São Paulo, Ex-Libris, 1984.)\n\nO trecho acima retirado do livro Galáxias, de Haroldo de Campos, apresenta algumas características que o aproximam da estética barroca. Dentre essas características, pode-se destacar o uso predominante das seguintes figuras de linguagem:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Metáfora e catacrese."
+      },
+      {
+        "id": "b",
+        "text": "Metáfora e perífrase."
+      },
+      {
+        "id": "c",
+        "text": "Antítese e prosopopeia."
+      },
+      {
+        "id": "d",
+        "text": "Antítese e personificação."
+      },
+      {
+        "id": "e",
+        "text": "Aliteração e assonância."
+      }
+    ],
+    "correctOptionId": "e",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 9,
+        "url": "/question-media/oficiais/ufjf-2024-d1/p09.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2024_modulo3_dia_1.pdf",
+      "page": 9,
+      "questionNumber": 8
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2024,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2023/12/PROVA-PISM-2024-DIA_1-M%C3%93DULO_III-Sa%C3%BAde.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2023/12/GABARITO-PISM-2024-OBJETIVA-D1-P3.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 8
+    },
+    "explanation": "Gabarito oficial: E · UFJF 2024 · Dia 1 · questão 8.\n\nConceito e pré-requisitos\nAliteração é a repetição de consoantes; assonância, a de vogais. Em Galáxias, uma palavra puxa a outra pelo som, e não pelo sentido. Esse jogo sonoro aproxima o texto do cultismo barroco.\n\nResolução por etapas\n1. Identificar dados: Leia o trecho em voz alta: “nos meus réis nos meus anéis nos meus dez”.\n2. Escolher a estratégia: Repetem-se consoantes (m, n, s) e vogais (o “é” aberto).\n3. Aplicar o conceito: Mais adiante: “penas... antenas... galenas... pequenas”, a mesma terminação em série.\n4. Justificar: Metáfora, perífrase e catacrese podem aparecer, mas não comandam o trecho.\n5. Conferir: Alternativa E.\n\nPadrão de cobrança e pegadinha\nProcurar antítese porque a pergunta fala em Barroco. O Barroco também joga com o som. E há um atalho: prosopopeia e personificação são a mesma figura, então C e D dizem a mesma coisa e se anulam.\n\nRevisão ativa — responda sem consultar\n1. Que som se repete em “penas nas antenas nas galenas”?\n2. Qual tendência barroca valoriza o jogo de palavras?\n\nTransferência — Exercício autoral: que figura sonora predomina em “O rato roeu a roupa do rei”?\nCritérios de resposta:\n• Repete-se a consoante r.\n• Aliteração."
+  },
+  {
+    "id": "ufjf_2024_d1_q09",
+    "topicId": "por_lit_classica_barroca",
+    "subject": "Português",
+    "chapter": "A Estética Barroca",
+    "prompt": "Texto III\nAo mesmo assunto\nGregório de Matos\n\nUm paiá de Monai, bonzo bramá\nPrimaz da cafraria do Pegu,\nQuem sem ser do Pequim, por ser do Acu,\nQuer ser filho do sol, nascendo cá.\n\nTenha embora um avô nascido lá,\nCá tem tres pela costa do Cairu,\nE o principal se diz Paraguaçu,\nDescendente este tal de um Guinamá.\n\nQue é fidalgo nos ossos cremos nós,\nPois nisso consistia o mor brasão\nDaqueles que comiam seus avós.\n\nE como isto lhe vem por geração,\nTem tomado por timbre em seus teirós\nMorder nos que provêm de outra nação.\n\nGlossário:\nAcu: sensação produzida por temperatura elevada; calor.\nBonzo bramá: sacerdote budista, natural do reino de Bramá, ou Birmânia.\nTeirós: teima, má vontade.\n\nNo soneto apresentado logo acima, o poeta barroco Gregório de Matos:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Faz uma crítica à elite brasileira da época, egoísta e mesquinha."
+      },
+      {
+        "id": "b",
+        "text": "Faz uma crítica aos senhores de engenho, representados pela figura do \"bonzo bramá\"."
+      },
+      {
+        "id": "c",
+        "text": "Satiriza a figura do \"fidalgo caramuru\", como era chamado depreciativamente o descendente de colonizador português."
+      },
+      {
+        "id": "d",
+        "text": "Satiriza a cultura do indígena que \"quer ser filho do sol, nascendo cá\"."
+      },
+      {
+        "id": "e",
+        "text": "Satiriza os Padres Jesuítas da época, que seriam um \"paiá de Monai\"."
+      }
+    ],
+    "correctOptionId": "c",
+    "difficulty": "hard",
+    "originalPages": [
+      {
+        "page": 9,
+        "url": "/question-media/oficiais/ufjf-2024-d1/p09.webp"
+      },
+      {
+        "page": 10,
+        "url": "/question-media/oficiais/ufjf-2024-d1/p10.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2024_modulo3_dia_1.pdf",
+      "page": 9,
+      "questionNumber": 9
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2024,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2023/12/PROVA-PISM-2024-DIA_1-M%C3%93DULO_III-Sa%C3%BAde.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2023/12/GABARITO-PISM-2024-OBJETIVA-D1-P3.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 9
+    },
+    "explanation": "Gabarito oficial: C · UFJF 2024 · Dia 1 · questão 9.\n\nConceito e pré-requisitos\nNa sátira, Gregório de Matos ataca os que se diziam nobres na Bahia colonial. “Caramuru” era o apelido dado aos descendentes de portugueses com indígenas que se apresentavam como fidalgos.\n\nResolução por etapas\n1. Identificar dados: Os nomes do começo, “paiá de Monai”, “bonzo bramá”, zombam de quem se dá ares de origem ilustre e distante.\n2. Escolher a estratégia: Depois vem a árvore genealógica verdadeira: avós da costa do Cairu, um deles chamado Paraguaçu.\n3. Aplicar o conceito: O alvo quer ser nobre, mas a origem é local e indígena. É o “fidalgo caramuru”.\n4. Justificar: A é ampla demais: o poema não fala de egoísmo. B e E leem ao pé da letra as imagens do primeiro verso. D toma como alvo a cultura indígena, quando o ridículo está na pretensão de nobreza.\n5. Conferir: Alternativa C.\n\nPadrão de cobrança e pegadinha\nLer o poema como ataque a um sacerdote por causa de “bonzo”. O título exótico é ironia. A alternativa C fala só em descendente de colonizador português, e o poema mostra a mistura com indígenas.\n\nRevisão ativa — responda sem consultar\n1. Que versos revelam a origem verdadeira do personagem?\n2. Por que usar nomes do Oriente para falar de alguém da Bahia?\n\nTransferência — Exercício autoral: em que o preconceito do poema contra a origem indígena precisa ser lido com crítica hoje?\nCritérios de resposta:\n• O poema usa a ascendência indígena como motivo de riso.\n• Entender a sátira da época não obriga a aceitar esse valor."
+  },
+  {
+    "id": "ufjf_2024_d1_q10",
+    "topicId": "por_lit_classica_barroca",
+    "subject": "Português",
+    "chapter": "A Estética Barroca",
+    "prompt": "Ao mesmo assunto\nGregório de Matos\n\nUm paiá de Monai, bonzo bramá\nPrimaz da cafraria do Pegu,\nQuem sem ser do Pequim, por ser do Acu,\nQuer ser filho do sol, nascendo cá.\n\nTenha embora um avô nascido lá,\nCá tem tres pela costa do Cairu,\nE o principal se diz Paraguaçu,\nDescendente este tal de um Guinamá.\n\nQue é fidalgo nos ossos cremos nós,\nPois nisso consistia o mor brasão\nDaqueles que comiam seus avós.\n\nE como isto lhe vem por geração,\nTem tomado por timbre em seus teirós\nMorder nos que provêm de outra nação.\n\nGlossário:\nAcu: sensação produzida por temperatura elevada; calor.\nBonzo bramá: sacerdote budista, natural do reino de Bramá, ou Birmânia.\nTeirós: teima, má vontade.\n\nDe acordo com José Miguel Wisnik (Poemas escolhidos de Gregório de Matos. São Paulo: Companhia das Letras, 2011, p. 24), no primeiro terceto do soneto, o poema “desvenda ironicamente, num lance de agudeza conceptual, a ‘verdadeira’ natureza de sua fidalguia”, que seria:",
+    "options": [
+      {
+        "id": "a",
+        "text": "O Indigenismo."
+      },
+      {
+        "id": "b",
+        "text": "A Antropofagia."
+      },
+      {
+        "id": "c",
+        "text": "O Conceptismo."
+      },
+      {
+        "id": "d",
+        "text": "O Cultismo."
+      },
+      {
+        "id": "e",
+        "text": "O Sacerdotismo."
+      }
+    ],
+    "correctOptionId": "b",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 9,
+        "url": "/question-media/oficiais/ufjf-2024-d1/p09.webp"
+      },
+      {
+        "page": 10,
+        "url": "/question-media/oficiais/ufjf-2024-d1/p10.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2024_modulo3_dia_1.pdf",
+      "page": 9,
+      "questionNumber": 10
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2024,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2023/12/PROVA-PISM-2024-DIA_1-M%C3%93DULO_III-Sa%C3%BAde.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2023/12/GABARITO-PISM-2024-OBJETIVA-D1-P3.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 10
+    },
+    "explanation": "Gabarito oficial: B · UFJF 2024 · Dia 1 · questão 10.\n\nConceito e pré-requisitos\nAgudeza é um jogo de ideias que surpreende. Aqui, o poeta diz que a fidalguia está “nos ossos” e, dois versos depois, revela de que ossos se trata.\n\nResolução por etapas\n1. Identificar dados: “Fidalgo nos ossos” parece elogio: nobre até a medula.\n2. Escolher a estratégia: O verso seguinte explica o brasão: pertence “daqueles que comiam seus avós”.\n3. Aplicar o conceito: Comer gente é antropofagia. A nobreza do personagem viria de antepassados que comiam pessoas, e o elogio vira zombaria.\n4. Justificar: C e D são tendências do Barroco: dizem como o verso foi feito, e não qual é a natureza da fidalguia.\n5. Conferir: Alternativa B.\n\nPadrão de cobrança e pegadinha\nMarcar C porque o enunciado fala em “agudeza conceptual”. Essa é a técnica; a pergunta quer o conteúdo revelado.\n\nRevisão ativa — responda sem consultar\n1. Que duplo sentido tem “nos ossos”?\n2. Que verso desmonta o elogio?\n\nTransferência — Exercício autoral: crie uma frase que comece como elogio e termine como ironia.\nCritérios de resposta:\n• A primeira parte parece elogiar.\n• A segunda muda o sentido da primeira."
+  },
+  {
+    "id": "ufjf_2024_d1_q11",
+    "topicId": "bio_codigo_genetico_sintese",
+    "subject": "Biologia",
+    "chapter": "Mutações Cromossômicas e Gametogênese",
+    "prompt": "A gametogênese é o processo pelo qual células germinativas primordiais se desenvolvem em gametas maduros, como os ovócitos e espermatozoides. Esse processo é fundamental para a reprodução humana e a transmissão de características genéticas hereditárias. Considerando a ovulogênese e a espermatogênese, há semelhanças entre esses processos porque",
+    "options": [
+      {
+        "id": "a",
+        "text": "a espermatogênese e a ovulogênese são controladas pelo hormônio testosterona."
+      },
+      {
+        "id": "b",
+        "text": "ambos os gametas são liberados antes do término da meiose II, que é concluída com a fecundação."
+      },
+      {
+        "id": "c",
+        "text": "ambos os processos originam ovócitos e espermatozoides haploides."
+      },
+      {
+        "id": "d",
+        "text": "os dois mecanismos produzem quatro gametas funcionais."
+      },
+      {
+        "id": "e",
+        "text": "tanto os ovócitos quantos os espermatozoides são produzidos durante toda a vida."
+      }
+    ],
+    "correctOptionId": "c",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 11,
+        "url": "/question-media/oficiais/ufjf-2024-d1/p11.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2024_modulo3_dia_1.pdf",
+      "page": 11,
+      "questionNumber": 11
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2024,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2023/12/PROVA-PISM-2024-DIA_1-M%C3%93DULO_III-Sa%C3%BAde.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2023/12/GABARITO-PISM-2024-OBJETIVA-D1-P3.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 11
+    },
+    "explanation": "Gabarito oficial: C · UFJF 2024 · Dia 1 · questão 11.\n\nConceito e pré-requisitos\nGametogênese é a formação dos gametas por meiose, que reduz à metade o número de cromossomos. Por isso óvulo e espermatozoide são haploides.\n\nResolução por etapas\n1. Identificar dados: Semelhança: meiose e produto haploide (n).\n2. Escolher a estratégia: Diferença de número: cada espermatócito forma quatro espermatozoides; cada ovócito I forma um ovócito e corpúsculos polares.\n3. Aplicar o conceito: Diferença de tempo: o homem produz ao longo da vida, da puberdade em diante; na mulher, os ovócitos I se formam antes do nascimento. Na meiose II: só o ovócito a termina na fecundação. O espermatozoide sai com ela completa.\n4. Justificar: A testosterona comanda a espermatogênese; na ovulogênese atuam FSH, LH e estrógeno.\n5. Conferir: Alternativa C.\n\nPadrão de cobrança e pegadinha\nMarcar D. Os quatro produtos funcionais são só do lado masculino; no feminino, três viram corpúsculos polares.\n\nRevisão ativa — responda sem consultar\n1. Em que momento o ovócito conclui a meiose II?\n2. Por que é vantajoso o ovócito ficar com quase todo o citoplasma?\n\nTransferência — Exercício autoral: de 20 espermatócitos primários e 20 ovócitos primários, quantos gametas se formam de cada lado?\nCritérios de resposta:\n• Masculino: 20 × 4 = 80.\n• Feminino: 20."
+  },
+  {
+    "id": "ufjf_2024_d1_q12",
+    "topicId": "bio_biotecnologia",
+    "subject": "Biologia",
+    "chapter": "Biotecnologia",
+    "prompt": "As ferramentas da engenharia genética tiveram importância fundamental para o desenvolvimento das vacinas de RNA que auxiliaram no combate à pandemia da COVID-19. As vacinas de RNA induzem a produção de antígenos que estimulam o sistema imunológico humano a produzirem anticorpos e células de defesa que protegem o organismo da infecção. Neste contexto, a engenharia genética contribuiu para o desenvolvimento de vacinas de RNA devido à (ao)",
+    "options": [
+      {
+        "id": "a",
+        "text": "alteração do genoma humano para o aumento da resistência aos vírus."
+      },
+      {
+        "id": "b",
+        "text": "desenvolvimento de vírus expressando enzimas de restrição."
+      },
+      {
+        "id": "c",
+        "text": "geração de células de defesa modificadas geneticamente para o aumento da resposta imune."
+      },
+      {
+        "id": "d",
+        "text": "produção de vírus inativados para estimularem o sistema imunológico."
+      },
+      {
+        "id": "e",
+        "text": "síntese de um RNAm sintético responsável pela produção de uma proteína viral."
+      }
+    ],
+    "correctOptionId": "e",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 11,
+        "url": "/question-media/oficiais/ufjf-2024-d1/p11.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2024_modulo3_dia_1.pdf",
+      "page": 11,
+      "questionNumber": 12
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2024,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2023/12/PROVA-PISM-2024-DIA_1-M%C3%93DULO_III-Sa%C3%BAde.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2023/12/GABARITO-PISM-2024-OBJETIVA-D1-P3.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 12
+    },
+    "explanation": "Gabarito oficial: E · UFJF 2024 · Dia 1 · questão 12.\n\nConceito e pré-requisitos\nA vacina de RNA leva um RNA mensageiro feito em laboratório. Nossas células leem essa mensagem e fabricam uma proteína do vírus, que o sistema imune aprende a reconhecer.\n\nResolução por etapas\n1. Identificar dados: O enunciado diz: a vacina induz a produção de antígenos.\n2. Escolher a estratégia: Quem produz é a própria célula, a partir do RNAm.\n3. Aplicar o conceito: Na vacina da covid-19, a proteína é a Spike, da superfície do vírus. Sozinha, ela não causa a doença.\n4. Justificar: A: o RNAm fica no citoplasma e não altera o genoma. B não corresponde à técnica. C descreve terapia celular. D é outro tipo de vacina, a de vírus inativado.\n5. Conferir: Alternativa E.\n\nPadrão de cobrança e pegadinha\nMarcar A, que repete um boato comum. O RNAm não entra no núcleo, não vira DNA na célula e é destruído em pouco tempo.\n\nRevisão ativa — responda sem consultar\n1. Em que estrutura da célula o RNAm é lido?\n2. Que diferença há entre vacina de RNA e de vírus inativado?\n\nTransferência — Exercício autoral: por que o RNAm da vacina precisa ir dentro de uma partícula de gordura?\nCritérios de resposta:\n• O RNA é frágil e se degrada rápido.\n• A gordura o protege e o ajuda a atravessar a membrana."
+  },
+  {
+    "id": "ufjf_2024_d1_q13",
+    "topicId": "bio_evolucao",
+    "subject": "Biologia",
+    "chapter": "Mecanismos da Evolução Biológica",
+    "prompt": "Pesquisadores observaram que indivíduos de uma população de plantas, em Equilíbrio de Hardy-Weinberg, produziam flores vermelhas ou brancas. Além disso, foi constatado que a cor vermelha era devido à ação de um alelo A (dominante) e a cor branca devido ao alelo a (recessivo). Sabendo-se que a frequência do alelo a nesta população é 0,3, qual a frequência do genótipo heterozigoto?",
+    "options": [
+      {
+        "id": "a",
+        "text": "0,12"
+      },
+      {
+        "id": "b",
+        "text": "0,22"
+      },
+      {
+        "id": "c",
+        "text": "0,32"
+      },
+      {
+        "id": "d",
+        "text": "0,42"
+      },
+      {
+        "id": "e",
+        "text": "0,52"
+      }
+    ],
+    "correctOptionId": "d",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 11,
+        "url": "/question-media/oficiais/ufjf-2024-d1/p11.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2024_modulo3_dia_1.pdf",
+      "page": 11,
+      "questionNumber": 13
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2024,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2023/12/PROVA-PISM-2024-DIA_1-M%C3%93DULO_III-Sa%C3%BAde.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2023/12/GABARITO-PISM-2024-OBJETIVA-D1-P3.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 13
+    },
+    "explanation": "Gabarito oficial: D · UFJF 2024 · Dia 1 · questão 13.\n\nConceito e pré-requisitos\nNuma população em equilíbrio, as frequências dos alelos somam 1 (p + q = 1), e as dos genótipos são p² (AA), 2pq (Aa) e q² (aa).\n\nResolução por etapas\n1. Identificar dados: q = 0,3, então p = 1 − 0,3 = 0,7.\n2. Escolher a estratégia: Cada planta recebe um alelo de cada genitor, e o par Aa pode se formar de dois jeitos.\n3. Aplicar o conceito: Heterozigoto: 2pq = 2 · 0,7 · 0,3 = 0,42.\n4. Justificar: Confira: AA = 0,49, Aa = 0,42 e aa = 0,09. A soma dá 1.\n5. Conferir: Alternativa D.\n\nPadrão de cobrança e pegadinha\nParar em p · q = 0,21 e procurar o valor mais próximo. O 2 existe porque o heterozigoto se forma de dois jeitos: A da mãe e a do pai, ou o contrário.\n\nRevisão ativa — responda sem consultar\n1. Qual é a frequência de flores brancas?\n2. E a de flores vermelhas?\n\nTransferência — Exercício autoral: em outra população em equilíbrio, 16% têm flores brancas. Qual é a frequência de Aa?\nCritérios de resposta:\n• q² = 0,16; q = 0,4; p = 0,6.\n• 2 · 0,6 · 0,4 = 0,48."
+  },
+  {
+    "id": "ufjf_2024_d1_q14",
+    "topicId": "bio_fisio_animal",
+    "subject": "Biologia",
+    "chapter": "Embriologia Animal",
+    "prompt": "Leia a notícia (trechos).\n\n“Duas meninas gêmeas que nasceram unidas pela cabeça e foram separadas com sucesso no ano passado por uma equipe do Hospital Great Ormond Street, em Londres, voltaram para casa no Paquistão nesta semana. Safa e Marwa Bibi, de 3 anos e meio, foram submetidas a três grandes operações, passando mais de 50 horas em cirurgia. [...]\n\nGêmeos siameses são raros e casos em que eles são unidos pela cabeça são mais raros ainda. Apenas um a cada 20 casos de gêmeos siameses a união é pela cabeça, com o crânio de ambos fundido - caso conhecido como gêmeos craniópagos. [...] As meninas eram unidas pelo topo de suas cabeças, voltadas para direções opostas. [...] As gêmeas tinham um labirinto de vasos sanguíneos compartilhados que nutriam os cérebros de ambas. [...]\n(www.bbc.com/portuguese)\n\nO caso de Safa e Marwa é tratado como um dentre os tipos de gravidez gemelar (formação de gêmeos), os quais podem inspirar cuidados específicos, a depender de suas características. No caso apresentado na reportagem, dizemos que as gêmeas",
+    "options": [
+      {
+        "id": "a",
+        "text": "apresentavam cavidades amnióticas e cordões umbilicais independentes durante o desenvolvimento embrionário."
+      },
+      {
+        "id": "b",
+        "text": "compartilhavam o mesmo cordão umbilical e a mesma placenta durante o desenvolvimento embrionário, havendo mistura entre sangue materno e fetal."
+      },
+      {
+        "id": "c",
+        "text": "não possuem o mesmo patrimônio genético, sendo chamadas de gêmeas fraternas e podendo, inclusive, apresentar sexos diferentes."
+      },
+      {
+        "id": "d",
+        "text": "são resultado da liberação de mais de um ovócito do ovário da mãe, sendo cada um deles fecundado por um espermatozoide."
+      },
+      {
+        "id": "e",
+        "text": "resultaram de uma diferenciação no interior do blastocisto e compartilhavam a mesma placenta e a mesma cavidade amniótica durante o desenvolvimento embrionário."
+      }
+    ],
+    "correctOptionId": "e",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 12,
+        "url": "/question-media/oficiais/ufjf-2024-d1/p12.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2024_modulo3_dia_1.pdf",
+      "page": 12,
+      "questionNumber": 14
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2024,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2023/12/PROVA-PISM-2024-DIA_1-M%C3%93DULO_III-Sa%C3%BAde.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2023/12/GABARITO-PISM-2024-OBJETIVA-D1-P3.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 14
+    },
+    "explanation": "Gabarito oficial: E · UFJF 2024 · Dia 1 · questão 14.\n\nConceito e pré-requisitos\nGêmeos idênticos vêm de um só zigoto. Quanto mais tarde o embrião se divide, mais estruturas os irmãos partilham. A divisão muito tardia e incompleta gera os siameses.\n\nResolução por etapas\n1. Identificar dados: Um zigoto só: mesmo patrimônio genético e mesmo sexo. C e D descrevem gêmeos fraternos.\n2. Escolher a estratégia: Nos siameses, a separação ocorre por volta do 13º dia em diante, depois que a cavidade amniótica já existe.\n3. Aplicar o conceito: Por isso eles dividem a placenta e a mesma cavidade amniótica. A diz o contrário.\n4. Justificar: B erra ao falar em mistura de sangue da mãe com o do feto: na placenta há troca de substâncias, sem mistura de sangue.\n5. Conferir: Alternativa E.\n\nPadrão de cobrança e pegadinha\nMarcar B, que acerta ao falar em mesma placenta. O erro está no fim da frase, na mistura entre o sangue materno e o fetal.\n\nRevisão ativa — responda sem consultar\n1. Por que gêmeos siameses têm sempre o mesmo sexo?\n2. O que atravessa a placenta se o sangue não se mistura?\n\nTransferência — Exercício autoral: dois irmãos gêmeos têm sexos diferentes. Quantos ovócitos foram fecundados?\nCritérios de resposta:\n• Sexos diferentes indicam gêmeos fraternos.\n• Dois ovócitos, por dois espermatozoides."
+  },
+  {
+    "id": "ufjf_2024_d1_q15",
+    "topicId": "bio_genetica",
+    "subject": "Biologia",
+    "chapter": "Segunda Lei de Mendel",
+    "prompt": "A ovinocultura tem um importante papel econômico, seja na produção de lã, carne ou outros insumos utilizados pelo homem. Na produção animal, a escolha dos melhores animais e o cruzamento entre os mesmos é a base para a obtenção de genótipos específicos que incrementam a média de produção pelos produtores. Um casal de ovinos, em que ambos os genitores possuem genótipo AaBbCc, foi intercruzado. Considerando-se que os genes em questão segregam-se independentemente, qual a probabilidade de o casal gerar um filhote com o mesmo genótipo que os seus?",
+    "options": [
+      {
+        "id": "a",
+        "text": "1/2"
+      },
+      {
+        "id": "b",
+        "text": "1/4"
+      },
+      {
+        "id": "c",
+        "text": "1/8"
+      },
+      {
+        "id": "d",
+        "text": "1/16"
+      },
+      {
+        "id": "e",
+        "text": "1/32"
+      }
+    ],
+    "correctOptionId": "c",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 12,
+        "url": "/question-media/oficiais/ufjf-2024-d1/p12.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2024_modulo3_dia_1.pdf",
+      "page": 12,
+      "questionNumber": 15
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2024,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2023/12/PROVA-PISM-2024-DIA_1-M%C3%93DULO_III-Sa%C3%BAde.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2023/12/GABARITO-PISM-2024-OBJETIVA-D1-P3.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 15
+    },
+    "explanation": "Gabarito oficial: C · UFJF 2024 · Dia 1 · questão 15.\n\nConceito e pré-requisitos\nGenes que se segregam de forma independente podem ser resolvidos um por vez. Depois, multiplicam-se as probabilidades.\n\nResolução por etapas\n1. Identificar dados: O filhote precisa ser AaBbCc, igual aos pais.\n2. Escolher a estratégia: Aa × Aa: a chance de Aa é 2/4 = 1/2.\n3. Aplicar o conceito: O mesmo vale para Bb e para Cc: 1/2 cada.\n4. Justificar: Os três juntos: 1/2 · 1/2 · 1/2 = 1/8.\n5. Conferir: Alternativa C.\n\nPadrão de cobrança e pegadinha\nMontar um quadro de 64 casas. Dá o mesmo resultado, 8/64, com muito mais chance de errar.\n\nRevisão ativa — responda sem consultar\n1. Por que multiplicar, e não somar?\n2. Qual é a chance de um filhote AABBCC?\n\nTransferência — Exercício autoral: nesse cruzamento, qual é a chance de um filhote com as três características dominantes?\nCritérios de resposta:\n• Para cada gene, 3/4.\n• (3/4)³ = 27/64."
+  },
+  {
+    "id": "ufjf_2024_d1_q16",
+    "topicId": "mat_complexos_polinomios",
+    "subject": "Matemática",
+    "chapter": "Polinômios",
+    "prompt": "Considere os polinômios p(x) = x² + x − 6 e q(x) = x² + x/2 − 1/2. Considere ainda o polinômio r(x) = p(x) · q(x). A soma dos coeficientes de r(x) é igual a C e o produto das raízes de r(x) é igual a P.\n\nO valor de C + P é",
+    "options": [
+      {
+        "id": "a",
+        "text": "−8."
+      },
+      {
+        "id": "b",
+        "text": "−6."
+      },
+      {
+        "id": "c",
+        "text": "−1."
+      },
+      {
+        "id": "d",
+        "text": "0."
+      },
+      {
+        "id": "e",
+        "text": "7."
+      }
+    ],
+    "correctOptionId": "c",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 13,
+        "url": "/question-media/oficiais/ufjf-2024-d1/p13.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2024_modulo3_dia_1.pdf",
+      "page": 13,
+      "questionNumber": 16
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2024,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2023/12/PROVA-PISM-2024-DIA_1-M%C3%93DULO_III-Sa%C3%BAde.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2023/12/GABARITO-PISM-2024-OBJETIVA-D1-P3.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 16
+    },
+    "explanation": "Gabarito oficial: C · UFJF 2024 · Dia 1 · questão 16.\n\nConceito e pré-requisitos\nPara somar os coeficientes de um polinômio, troque x por 1. E as raízes de um produto são as raízes de cada fator.\n\nResolução por etapas\n1. Identificar dados: C = r(1) = p(1) · q(1).\n2. Escolher a estratégia: p(1) = 1 + 1 − 6 = −4. q(1) = 1 + 1/2 − 1/2 = 1. Então C = −4.\n3. Aplicar o conceito: Produto das raízes de x² + bx + c é c. Em p dá −6; em q dá −1/2.\n4. Justificar: P = (−6) · (−1/2) = 3. Então C + P = −4 + 3 = −1.\n5. Conferir: Alternativa C.\n\nPadrão de cobrança e pegadinha\nMultiplicar os dois polinômios inteiros. Funciona, mas gasta tempo. Outro erro é perder o sinal: dois produtos negativos dão P positivo.\n\nRevisão ativa — responda sem consultar\n1. Por que x = 1 entrega a soma dos coeficientes?\n2. Quais são as raízes de p?\n\nTransferência — Exercício autoral: para s(x) = (x² − 5x + 6)(x² + 2), calcule a soma dos coeficientes.\nCritérios de resposta:\n• s(1) = (1 − 5 + 6) · (1 + 2).\n• 2 · 3 = 6."
+  },
+  {
+    "id": "ufjf_2024_d1_q17",
+    "topicId": "mat_sequencias_matrizes",
+    "subject": "Matemática",
+    "chapter": "Sistemas de Equações",
+    "prompt": "Seja a > 3 um número real. Considere o sistema linear:\n\n−x + y = a\n−2x + y = 3\n\nSeja P(x, y) o ponto no plano cartesiano cujas coordenadas são a solução do sistema.\n\nO ponto P pertence",
+    "options": [
+      {
+        "id": "a",
+        "text": "ao eixo x."
+      },
+      {
+        "id": "b",
+        "text": "ao eixo y."
+      },
+      {
+        "id": "c",
+        "text": "ao primeiro quadrante, x ≠ 0 e y ≠ 0."
+      },
+      {
+        "id": "d",
+        "text": "ao segundo quadrante, x ≠ 0 e y ≠ 0."
+      },
+      {
+        "id": "e",
+        "text": "ao terceiro quadrante, x ≠ 0 e y ≠ 0."
+      }
+    ],
+    "correctOptionId": "c",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 13,
+        "url": "/question-media/oficiais/ufjf-2024-d1/p13.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2024_modulo3_dia_1.pdf",
+      "page": 13,
+      "questionNumber": 17
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2024,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2023/12/PROVA-PISM-2024-DIA_1-M%C3%93DULO_III-Sa%C3%BAde.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2023/12/GABARITO-PISM-2024-OBJETIVA-D1-P3.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 17
+    },
+    "explanation": "Gabarito oficial: C · UFJF 2024 · Dia 1 · questão 17.\n\nConceito e pré-requisitos\nNão é preciso saber o valor de a. Basta escrever x e y em função de a e usar a condição a > 3 para descobrir os sinais.\n\nResolução por etapas\n1. Identificar dados: −x + y = a e −2x + y = 3.\n2. Escolher a estratégia: Subtraia a segunda da primeira: x = a − 3. Como a > 3, x é positivo.\n3. Aplicar o conceito: y = a + x = 2a − 3. Com a > 3, y é maior que 3, também positivo.\n4. Justificar: x > 0 e y > 0: primeiro quadrante.\n5. Conferir: Alternativa C.\n\nPadrão de cobrança e pegadinha\nVer tantos sinais de menos no sistema e concluir que o ponto tem coordenada negativa. O sinal que vale é o da solução.\n\nRevisão ativa — responda sem consultar\n1. O que aconteceria com P se a fosse igual a 3?\n2. Para que valores de a o ponto ficaria no segundo quadrante?\n\nTransferência — Exercício autoral: com a = 5, ache P e confira nas duas equações.\nCritérios de resposta:\n• x = 2 e y = 7.\n• −2 + 7 = 5 e −4 + 7 = 3."
+  },
+  {
+    "id": "ufjf_2024_d1_q18",
+    "topicId": "mat_dados_probabilidade",
+    "subject": "Matemática",
+    "chapter": "Operações com Probabilidades",
+    "prompt": "Bernardo trabalha como vendedor, de segunda a sexta, na loja Passarinhos. Ele recebeu 5 camisas de uniforme com cores distintas para usar no trabalho. Ao longo da semana, quando ele usa uma camisa, não pode usá-la no dia seguinte, pois ela deve ser lavada e seca, mas pode usá-la novamente em outro dia. Em uma semana, começando com todas as camisas lavadas e secas, Bernardo pegará, aleatoriamente, uma camisa dentre as disponíveis para uso. Qual é a probabilidade de que ele trabalhe todos os 5 dias com camisas de cores diferentes?",
+    "options": [
+      {
+        "id": "a",
+        "text": "1/5⁵"
+      },
+      {
+        "id": "b",
+        "text": "1/(5 · 4⁴)"
+      },
+      {
+        "id": "c",
+        "text": "1/5!"
+      },
+      {
+        "id": "d",
+        "text": "3/2⁵"
+      },
+      {
+        "id": "e",
+        "text": "5/4!"
+      }
+    ],
+    "correctOptionId": "d",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 14,
+        "url": "/question-media/oficiais/ufjf-2024-d1/p14.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2024_modulo3_dia_1.pdf",
+      "page": 14,
+      "questionNumber": 18
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2024,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2023/12/PROVA-PISM-2024-DIA_1-M%C3%93DULO_III-Sa%C3%BAde.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2023/12/GABARITO-PISM-2024-OBJETIVA-D1-P3.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 18
+    },
+    "explanation": "Gabarito oficial: D · UFJF 2024 · Dia 1 · questão 18.\n\nConceito e pré-requisitos\nQuando a escolha de um dia muda o que está disponível no outro, multiplique as probabilidades dia a dia, sempre com as camisas daquele dia.\n\nResolução por etapas\n1. Identificar dados: Segunda: 5 camisas disponíveis, qualquer uma serve: 5/5.\n2. Escolher a estratégia: De terça em diante, só 4 estão disponíveis, porque a da véspera está lavando.\n3. Aplicar o conceito: Terça: as 4 são novas, 4/4. Quarta: 3 ainda não usadas, 3/4. Quinta: 2/4. Sexta: 1/4.\n4. Justificar: Produto: 1 · 1 · 3/4 · 2/4 · 1/4 = 6/64 = 3/32. Como 32 = 2⁵, fica 3/2⁵.\n5. Conferir: Alternativa D.\n\nPadrão de cobrança e pegadinha\nUsar 5 no denominador todos os dias. A camisa da véspera não está no armário, então o total é 4 a partir da terça.\n\nRevisão ativa — responda sem consultar\n1. Por que na terça a chance é 1?\n2. Quantas sequências de camisas são possíveis na semana?\n\nTransferência — Exercício autoral: com as mesmas regras e 4 camisas, qual é a chance de não repetir em 4 dias?\nCritérios de resposta:\n• Denominador 3 a partir do segundo dia: 1 · 3/3 · 2/3 · 1/3.\n• 2/9."
+  },
+  {
+    "id": "ufjf_2024_d1_q19",
+    "topicId": "mat_geometria_analitica",
+    "subject": "Matemática",
+    "chapter": "Introdução à Geometria Analítica",
+    "prompt": "Considere o segmento de reta de A(1, 3) até B(7, 12). Nesse segmento, são marcados dois pontos C e D, de forma que as distâncias entre A e C, entre C e D e entre D e B são todas iguais.\n\nAs coordenadas desses pontos C e D são, respectivamente,",
+    "options": [
+      {
+        "id": "a",
+        "text": "(2, 3) e (4, 6)"
+      },
+      {
+        "id": "b",
+        "text": "(4, 6) e (7, 9)"
+      },
+      {
+        "id": "c",
+        "text": "(2, 3) e (5, 6)"
+      },
+      {
+        "id": "d",
+        "text": "(3, 0) e (0, 9)"
+      },
+      {
+        "id": "e",
+        "text": "(3, 6) e (5, 9)"
+      }
+    ],
+    "correctOptionId": "e",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 14,
+        "url": "/question-media/oficiais/ufjf-2024-d1/p14.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2024_modulo3_dia_1.pdf",
+      "page": 14,
+      "questionNumber": 19
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2024,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2023/12/PROVA-PISM-2024-DIA_1-M%C3%93DULO_III-Sa%C3%BAde.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2023/12/GABARITO-PISM-2024-OBJETIVA-D1-P3.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 19
+    },
+    "explanation": "Gabarito oficial: E · UFJF 2024 · Dia 1 · questão 19.\n\nConceito e pré-requisitos\nAndar de A até B em três passos iguais é dividir por 3 a variação de x e a variação de y.\n\nResolução por etapas\n1. Identificar dados: De A(1, 3) a B(7, 12): x aumenta 6 e y aumenta 9.\n2. Escolher a estratégia: Cada passo: 6/3 = 2 em x e 9/3 = 3 em y.\n3. Aplicar o conceito: C = (1 + 2, 3 + 3) = (3, 6) e D = (3 + 2, 6 + 3) = (5, 9).\n4. Justificar: Mais um passo leva a (7, 12), que é B. Confere.\n5. Conferir: Alternativa E.\n\nPadrão de cobrança e pegadinha\nDividir as coordenadas de B por 3 e esquecer que o caminho começa em A, e não na origem.\n\nRevisão ativa — responda sem consultar\n1. Que ponto fica no meio de A e B?\n2. Por que o último passo serve de conferência?\n\nTransferência — Exercício autoral: divida em quatro partes iguais o segmento de (0, 1) a (8, 13) e diga o primeiro ponto.\nCritérios de resposta:\n• Passo: 2 em x e 3 em y.\n• (2, 4)."
+  },
+  {
+    "id": "ufjf_2024_d1_q20",
+    "topicId": "mat_combinatoria",
+    "subject": "Matemática",
+    "chapter": "O Problema do Grupo",
+    "prompt": "Maria possui um estojo contendo 8 peças de bijuterias, sendo 2 em forma de quadrado, 2 em forma de triângulo, 2 em forma de disco e 2 em forma de estrela. Peças de mesma forma são idênticas. De quantas maneiras distintas Maria pode escolher 6 dessas peças de modo que tenha pelo menos uma de cada forma?",
+    "options": [
+      {
+        "id": "a",
+        "text": "6"
+      },
+      {
+        "id": "b",
+        "text": "10"
+      },
+      {
+        "id": "c",
+        "text": "12"
+      },
+      {
+        "id": "d",
+        "text": "24"
+      },
+      {
+        "id": "e",
+        "text": "30"
+      }
+    ],
+    "correctOptionId": "a",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 14,
+        "url": "/question-media/oficiais/ufjf-2024-d1/p14.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2024_modulo3_dia_1.pdf",
+      "page": 14,
+      "questionNumber": 20
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2024,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2023/12/PROVA-PISM-2024-DIA_1-M%C3%93DULO_III-Sa%C3%BAde.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2023/12/GABARITO-PISM-2024-OBJETIVA-D1-P3.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 20
+    },
+    "explanation": "Gabarito oficial: A · UFJF 2024 · Dia 1 · questão 20.\n\nConceito e pré-requisitos\nQuando há exigência de “pelo menos uma de cada”, separe primeiro as obrigatórias e conte só o que sobra.\n\nResolução por etapas\n1. Identificar dados: São 4 formas. Separe uma de cada: 4 peças já escolhidas.\n2. Escolher a estratégia: Faltam 2 peças, e sobrou exatamente 1 de cada forma.\n3. Aplicar o conceito: Escolher 2 formas entre 4, sem ordem: C(4, 2) = 6.\n4. Justificar: Peças da mesma forma são idênticas, então não há mais nada a multiplicar.\n5. Conferir: Alternativa A.\n\nPadrão de cobrança e pegadinha\nCalcular C(8, 6) = 28, como se as 8 peças fossem diferentes. Peças idênticas não geram escolhas novas.\n\nRevisão ativa — responda sem consultar\n1. Por que as duas que faltam não podem ser da mesma forma?\n2. Ela deixa 2 peças no estojo. Dá para contar por elas?\n\nTransferência — Exercício autoral: com as mesmas 8 peças, de quantas maneiras ela escolhe 5, com pelo menos uma de cada forma?\nCritérios de resposta:\n• Garantidas 4, falta 1 peça.\n• 4 maneiras."
+  },
+  {
+    "id": "ufjf_2024_d2_q01",
+    "topicId": "fis_eletromagnetismo",
+    "subject": "Física",
+    "chapter": "Ímãs, Campo de Indução Magnético devido a Ímãs e Campo Magnético Terrestre",
+    "prompt": "O campo magnético da Terra protege nosso planeta dos raios cósmicos, permitindo a existência de vida. Contudo, pesquisas recentes mostram a possibilidade de alteração na sua intensidade e mudança na sua orientação no espaço. Em relação à origem mais provável do campo magnético da Terra, temos que ele é produzido",
+    "options": [
+      {
+        "id": "a",
+        "text": "como resultado do movimento de translação da Terra em torno do Sol."
+      },
+      {
+        "id": "b",
+        "text": "pelo movimento das cargas elétricas resultantes das colisões dos raios cósmicos com a atmosfera terrestre."
+      },
+      {
+        "id": "c",
+        "text": "pelo movimento de cargas elétricas em sua superfície."
+      },
+      {
+        "id": "d",
+        "text": "por um grande ímã permanente de ferro que há no centro da Terra."
+      },
+      {
+        "id": "e",
+        "text": "por cargas elétricas em movimento em seu interior."
+      }
+    ],
+    "correctOptionId": "e",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 3,
+        "url": "/question-media/oficiais/ufjf-2024-d2/p03.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2024_modulo3_dia_2.pdf",
+      "page": 3,
+      "questionNumber": 1
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2024,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2023/12/PROVA-PISM-2024-DIA_2-M%C3%93DULO_III-Saude.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2023/12/GABARITO-PISM-2024-OBJETIVA-D2-P3.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 1
+    },
+    "explanation": "Gabarito oficial: E · UFJF 2024 · Dia 2 · questão 1.\n\nConceito e pré-requisitos\nCarga em movimento cria campo magnético. Dentro da Terra, o núcleo externo é ferro e níquel líquidos em circulação. Essa corrente mantém o campo do planeta.\n\nResolução por etapas\n1. Identificar dados: Campo magnético vem de corrente elétrica ou de material magnetizado.\n2. Escolher a estratégia: Um ímã permanente no centro não serve: a temperatura ali passa de 5 000 °C, e o ferro perde a magnetização acima de 770 °C.\n3. Aplicar o conceito: Sobra o movimento de metal líquido condutor no núcleo externo, o chamado geodínamo.\n4. Justificar: A, B e C procuram a causa fora ou na superfície, e a fonte está no interior.\n5. Conferir: Alternativa E.\n\nPadrão de cobrança e pegadinha\nMarcar D por causa da figura do ímã em barra dentro da Terra. Ela ajuda a desenhar as linhas do campo, mas não explica a origem.\n\nRevisão ativa — responda sem consultar\n1. Por que o ferro quente do núcleo não é um ímã permanente?\n2. O que o campo faz com as partículas que vêm do Sol?\n\nTransferência — Exercício autoral: Marte quase não tem campo magnético global. O que isso sugere sobre o núcleo dele?\nCritérios de resposta:\n• O dínamo interno parou ou é fraco demais.\n• Não há circulação suficiente de metal líquido."
+  },
+  {
+    "id": "ufjf_2024_d2_q02",
+    "topicId": "fis_circuitos",
+    "subject": "Física",
+    "chapter": "Medidores Elétricos",
+    "prompt": "O galvanômetro é um aparelho capaz de medir pequenas correntes elétricas que passam por ele. Entretanto, as correntes elétricas em circuitos cotidianos geralmente são muito maiores do que o galvanômetro suporta diretamente. Modificações podem ser feitas no galvanômetro com a associação de um resistor, de forma apropriada, para permitir fazê-lo funcionar como um voltímetro ou como um amperímetro. Este resistor pode ter resistência grande ou pequena, relativamente à resistência interna do galvanômetro. Assinale a alternativa que representa a associação apropriada do resistor com o galvanômetro, a partir do funcionamento CORRETO do voltímetro e do amperímetro.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Amperímetro é um galvanômetro com uma grande resistência em paralelo."
+      },
+      {
+        "id": "b",
+        "text": "Amperímetro é um galvanômetro com uma grande resistência em série."
+      },
+      {
+        "id": "c",
+        "text": "Amperímetro é um galvanômetro com uma pequena resistência em série."
+      },
+      {
+        "id": "d",
+        "text": "Voltímetro é um galvanômetro com uma grande resistência em série."
+      },
+      {
+        "id": "e",
+        "text": "Voltímetro é um galvanômetro com uma grande resistência em paralelo."
+      }
+    ],
+    "correctOptionId": "d",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 3,
+        "url": "/question-media/oficiais/ufjf-2024-d2/p03.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2024_modulo3_dia_2.pdf",
+      "page": 3,
+      "questionNumber": 2
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2024,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2023/12/PROVA-PISM-2024-DIA_2-M%C3%93DULO_III-Saude.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2023/12/GABARITO-PISM-2024-OBJETIVA-D2-P3.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 2
+    },
+    "explanation": "Gabarito oficial: D · UFJF 2024 · Dia 2 · questão 2.\n\nConceito e pré-requisitos\nO amperímetro entra em série e precisa quase não atrapalhar: resistência total pequena. O voltímetro entra em paralelo e precisa desviar pouca corrente: resistência total grande.\n\nResolução por etapas\n1. Identificar dados: O galvanômetro só suporta correntes pequenas.\n2. Escolher a estratégia: Para medir corrente alta, abre-se um desvio: um resistor pequeno em paralelo leva a maior parte. É o amperímetro.\n3. Aplicar o conceito: Para medir tensão, limita-se a corrente: um resistor grande em série. É o voltímetro.\n4. Justificar: A põe resistência grande em paralelo, e quase nada seria desviado. B e C põem em série no amperímetro. E põe em paralelo no voltímetro.\n5. Conferir: Alternativa D.\n\nPadrão de cobrança e pegadinha\nTrocar a ligação interna pela externa. O voltímetro é ligado em paralelo ao circuito, mas o resistor dentro dele fica em série com o galvanômetro.\n\nRevisão ativa — responda sem consultar\n1. O que ocorreria ao ligar um amperímetro em paralelo com uma pilha?\n2. Qual é a resistência de um voltímetro ideal?\n\nTransferência — Exercício autoral: um galvanômetro de 50 Ω suporta 1 mA. Que resistor em série o faz medir até 10 V?\nCritérios de resposta:\n• Resistência total: 10 V / 0,001 A = 10 000 Ω.\n• 10 000 − 50 = 9 950 Ω."
+  },
+  {
+    "id": "ufjf_2024_d2_q03",
+    "topicId": "fis_eletrostatica",
+    "subject": "Física",
+    "chapter": "Eletrostática: Processos de Eletrização e Aplicações",
+    "prompt": "Na eletrostática, objetos neutros podem ser eletrizados por atrito, por contato e por indução, e podem ser classificados simplificadamente como condutores ou isolantes. Em relação à eletrização de objetos, assinale a afirmativa CORRETA.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ao ser carregado por atrito, um objeto neutro ficará sempre com o mesmo sinal de carga elétrica, devido ao material do qual ele é feito."
+      },
+      {
+        "id": "b",
+        "text": "As cargas que dois objetos neutros adquirem, após o atrito entre ambos, dependem da facilidade de um ceder elétrons ao outro."
+      },
+      {
+        "id": "c",
+        "text": "Quando dois objetos condutores neutros, de materiais diferentes, são atritados entre si, ambos podem ficar com cargas elétricas de mesmo sinal, pois possuem elétrons livres."
+      },
+      {
+        "id": "d",
+        "text": "Somente objetos condutores carregados podem interagir por indução, pois necessitam de cargas livres."
+      },
+      {
+        "id": "e",
+        "text": "Somente objetos isolantes podem ser carregados por contato com outro objeto carregado."
+      }
+    ],
+    "correctOptionId": "b",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 4,
+        "url": "/question-media/oficiais/ufjf-2024-d2/p04.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2024_modulo3_dia_2.pdf",
+      "page": 4,
+      "questionNumber": 3
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2024,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2023/12/PROVA-PISM-2024-DIA_2-M%C3%93DULO_III-Saude.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2023/12/GABARITO-PISM-2024-OBJETIVA-D2-P3.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 3
+    },
+    "explanation": "Gabarito oficial: B · UFJF 2024 · Dia 2 · questão 3.\n\nConceito e pré-requisitos\nNo atrito, elétrons passam de um corpo para o outro. Quem prende menos os elétrons cede e fica positivo; quem prende mais recebe e fica negativo.\n\nResolução por etapas\n1. Identificar dados: A carga total se conserva: o que um perde, o outro ganha.\n2. Escolher a estratégia: Logo, as cargas têm o mesmo módulo e sinais opostos. C cai.\n3. Aplicar o conceito: O sinal depende do par de materiais, e não de um corpo só. A cai.\n4. Justificar: Corpo neutro também sofre indução: o papel é atraído por um pente. D cai. Condutores também se carregam por contato. E cai.\n5. Conferir: Alternativa B.\n\nPadrão de cobrança e pegadinha\nMarcar A, decorando que “vidro fica positivo”. Isso vale com a seda; com um material que ceda elétrons mais fácil, o vidro fica negativo.\n\nRevisão ativa — responda sem consultar\n1. Por que só elétrons passam de um corpo ao outro?\n2. Por que o pente atrai papel neutro?\n\nTransferência — Exercício autoral: depois do atrito, um pano fica com +3 nC. Qual é a carga do bastão?\nCritérios de resposta:\n• A soma continua zero.\n• −3 nC."
+  },
+  {
+    "id": "ufjf_2024_d2_q04",
+    "topicId": "fis_fisica_moderna",
+    "subject": "Física",
+    "chapter": "Noções Básicas de Física Quântica",
+    "prompt": "Um observador fixo na Terra vê duas naves espaciais deslocarem-se muito rapidamente em sua direção, ambas aproximando-se da Terra em linha reta, e decide medir suas velocidades e comprimentos aparentes. A primeira das naves, que tem comprimento próprio (ou seja, medido em repouso) conhecido de 6,0 m, tem velocidade medida de módulo 0,6 c, em que c é a velocidade da luz no vácuo. A segunda nave tem comprimento próprio desconhecido e velocidade medida de módulo 0,8 c, mas aparenta ter o dobro do comprimento aparente da primeira para o observador fixo. Contrações relativísticas ocorrem por um fator de √(1 − v²/c²).\n\nQual é o comprimento próprio da segunda nave?",
+    "options": [
+      {
+        "id": "a",
+        "text": "4,8 m"
+      },
+      {
+        "id": "b",
+        "text": "8,0 m"
+      },
+      {
+        "id": "c",
+        "text": "9,6 m"
+      },
+      {
+        "id": "d",
+        "text": "12,0 m"
+      },
+      {
+        "id": "e",
+        "text": "16,0 m"
+      }
+    ],
+    "correctOptionId": "e",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 4,
+        "url": "/question-media/oficiais/ufjf-2024-d2/p04.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2024_modulo3_dia_2.pdf",
+      "page": 4,
+      "questionNumber": 4
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2024,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2023/12/PROVA-PISM-2024-DIA_2-M%C3%93DULO_III-Saude.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2023/12/GABARITO-PISM-2024-OBJETIVA-D2-P3.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 4
+    },
+    "explanation": "Gabarito oficial: E · UFJF 2024 · Dia 2 · questão 4.\n\nConceito e pré-requisitos\nPela relatividade, um corpo em movimento é medido mais curto na direção em que anda: L = L₀ · √(1 − v²/c²), em que L₀ é o comprimento em repouso.\n\nResolução por etapas\n1. Identificar dados: Primeira nave: √(1 − 0,36) = 0,8. Aparente: 6,0 · 0,8 = 4,8 m.\n2. Escolher a estratégia: Segunda nave: aparenta o dobro, 9,6 m.\n3. Aplicar o conceito: Fator da segunda: √(1 − 0,64) = 0,6.\n4. Justificar: L₀ = 9,6 / 0,6 = 16,0 m.\n5. Conferir: Alternativa E.\n\nPadrão de cobrança e pegadinha\nParar em 9,6 m, que é o comprimento aparente e está na alternativa C. A pergunta quer o próprio, que é sempre o maior.\n\nRevisão ativa — responda sem consultar\n1. Por que se divide por 0,6 no fim, e não se multiplica?\n2. Quem está dentro da segunda nave mede que comprimento?\n\nTransferência — Exercício autoral: uma régua de 1 m passa a 0,8c, no sentido do comprimento. Quanto ela mede para quem está parado?\nCritérios de resposta:\n• Fator 0,6.\n• 0,6 m."
+  },
+  {
+    "id": "ufjf_2024_d2_q05",
+    "topicId": "fis_fisica_moderna",
+    "subject": "Física",
+    "chapter": "Noções Básicas de Física Quântica",
+    "prompt": "Considere as seguintes afirmações relacionadas ao tema da dualidade onda-partícula:\n\nI – Elétrons podem difratar-se.\nII – Fótons não têm massa de repouso, portanto, sua energia é nula.\nIII – Os efeitos Compton e fotoelétrico podem ser compreendidos como manifestações da natureza corpuscular da onda eletromagnética.\n\nAssinale a alternativa CORRETA a respeito dessas afirmações.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Somente I é verdadeira."
+      },
+      {
+        "id": "b",
+        "text": "Somente II é verdadeira."
+      },
+      {
+        "id": "c",
+        "text": "Somente III é verdadeira."
+      },
+      {
+        "id": "d",
+        "text": "Somente I e III são verdadeiras."
+      },
+      {
+        "id": "e",
+        "text": "I, II e III são verdadeiras."
+      }
+    ],
+    "correctOptionId": "d",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 4,
+        "url": "/question-media/oficiais/ufjf-2024-d2/p04.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2024_modulo3_dia_2.pdf",
+      "page": 4,
+      "questionNumber": 5
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2024,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2023/12/PROVA-PISM-2024-DIA_2-M%C3%93DULO_III-Saude.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2023/12/GABARITO-PISM-2024-OBJETIVA-D2-P3.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 5
+    },
+    "explanation": "Gabarito oficial: D · UFJF 2024 · Dia 2 · questão 5.\n\nConceito e pré-requisitos\nMatéria e luz mostram os dois comportamentos. Difração é sinal de onda; trocar energia em pacotes, um a um, é sinal de partícula.\n\nResolução por etapas\n1. Identificar dados: I: feixes de elétrons formam padrões de difração em cristais. Verdadeira.\n2. Escolher a estratégia: II: o fóton não tem massa de repouso, mas tem energia E = h·f. Falsa.\n3. Aplicar o conceito: III: no efeito fotoelétrico e no Compton, cada fóton troca energia com um elétron, como numa colisão. Verdadeira.\n4. Justificar: Só I e III.\n5. Conferir: Alternativa D.\n\nPadrão de cobrança e pegadinha\nUsar E = mc² com m = 0 no fóton. Essa forma vale para corpo em repouso, e o fóton nunca está em repouso.\n\nRevisão ativa — responda sem consultar\n1. Por que aumentar a frequência da luz aumenta a energia do fóton?\n2. Qual experimento mostra o elétron como onda?\n\nTransferência — Exercício autoral: qual fóton tem mais energia, o de luz azul ou o de luz vermelha?\nCritérios de resposta:\n• A frequência do azul é maior.\n• O azul."
+  },
+  {
+    "id": "ufjf_2024_d2_q06",
+    "topicId": "qui_solucoes",
+    "subject": "Química",
+    "chapter": "Dispersões",
+    "prompt": "Uma solução aquosa saturada de cloreto de sódio (NaCl) é mantida em um recipiente fechado e em temperatura constante. Quando o recipiente é aberto, inicia-se a evaporação do solvente e surge o equilíbrio químico representado pela equação abaixo.\n\nNaCl(s) ⇌ Na⁺(aq) + Cl⁻(aq)\n\nEm relação aos fenômenos envolvidos no processo descrito, assinale a alternativa INCORRETA.",
+    "options": [
+      {
+        "id": "a",
+        "text": "A dupla seta indica que a dissolução do cloreto de sódio sólido e a recristalização dos íons solvatados ocorrem durante o equilíbrio químico."
+      },
+      {
+        "id": "b",
+        "text": "A saturação da solução ocorre quando os íons sódio e cloreto atingem concentração máxima, nas condições descritas."
+      },
+      {
+        "id": "c",
+        "text": "A solvatação do cloreto de sódio ocorre quando os íons sódio e cloreto ficam ligados e envoltos por moléculas de água."
+      },
+      {
+        "id": "d",
+        "text": "Na medida em que a água evapora ocorre o deslocamento do equilíbrio, aumentando a massa do cloreto de sódio sólido."
+      },
+      {
+        "id": "e",
+        "text": "O equilíbrio químico é sempre um processo dinâmico, isto é, a reação ocorre nos dois sentidos, mesmo que a temperatura fique constante."
+      }
+    ],
+    "correctOptionId": "c",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 5,
+        "url": "/question-media/oficiais/ufjf-2024-d2/p05.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2024_modulo3_dia_2.pdf",
+      "page": 5,
+      "questionNumber": 6
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2024,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2023/12/PROVA-PISM-2024-DIA_2-M%C3%93DULO_III-Saude.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2023/12/GABARITO-PISM-2024-OBJETIVA-D2-P3.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 6
+    },
+    "explanation": "Gabarito oficial: C · UFJF 2024 · Dia 2 · questão 6.\n\nConceito e pré-requisitos\nDissolver um sal é separar os íons. Cada íon fica rodeado de moléculas de água, longe do íon de sinal contrário. Isso é a solvatação.\n\nResolução por etapas\n1. Identificar dados: A questão pede a INCORRETA.\n2. Escolher a estratégia: A, B e E descrevem bem o equilíbrio: dois sentidos ao mesmo tempo, concentração máxima e processo dinâmico.\n3. Aplicar o conceito: D: com menos água, a solução não comporta todo o sal, e parte volta a ser sólido.\n4. Justificar: C diz que sódio e cloreto “ficam ligados” e envoltos por água. Se continuassem ligados, não haveria dissolução.\n5. Conferir: Alternativa C.\n\nPadrão de cobrança e pegadinha\nLer só “envoltos por moléculas de água” e aceitar a frase. O erro está em uma palavra: “ligados”.\n\nRevisão ativa — responda sem consultar\n1. Que lado da molécula de água se volta para o Na⁺?\n2. A concentração da solução saturada muda enquanto a água evapora?\n\nTransferência — Exercício autoral: a solubilidade do NaCl é de 36 g em 100 g de água. Se restarem 50 g de água, quanto sal fica dissolvido?\nCritérios de resposta:\n• Metade da água comporta metade do sal.\n• 18 g."
+  },
+  {
+    "id": "ufjf_2024_d2_q07",
+    "topicId": "bio_estrutura_fisio_celular",
+    "subject": "Biologia",
+    "chapter": "Composição Química Celular: Carboidratos e Lipídios",
+    "prompt": "Os açúcares são também conhecidos como sacarídeos, glicídios ou carboidratos, tendo fórmula geral (CH₂O)ₙ, e são considerados nossos combustíveis biológicos, por disponibilizarem grandes quantidades de energia para as células vivas.\n\nSobre essa classe de substâncias, suas propriedades e ações biológicas, identifique a resposta INCORRETA.",
+    "options": [
+      {
+        "id": "a",
+        "text": "A celulose é um carboidrato, sendo o principal responsável pela estruturação das células vegetais."
+      },
+      {
+        "id": "b",
+        "text": "A glicose, presente no sangue humano, sofre oxidação para produção de energia necessária ao metabolismo."
+      },
+      {
+        "id": "c",
+        "text": "A respiração celular é a conversão da glicose em gás carbônico e água e ocorre nas células de animais, mas não das plantas."
+      },
+      {
+        "id": "d",
+        "text": "A sacarose é o principal carboidrato obtido da cana-de-açúcar e é formado pela ligação química entre a glicose e a frutose."
+      },
+      {
+        "id": "e",
+        "text": "O amido é um polímero de glicose, que pode ser convertido em energia quando necessário."
+      }
+    ],
+    "correctOptionId": "c",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 6,
+        "url": "/question-media/oficiais/ufjf-2024-d2/p06.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2024_modulo3_dia_2.pdf",
+      "page": 6,
+      "questionNumber": 7
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2024,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2023/12/PROVA-PISM-2024-DIA_2-M%C3%93DULO_III-Saude.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2023/12/GABARITO-PISM-2024-OBJETIVA-D2-P3.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 7
+    },
+    "explanation": "Gabarito oficial: C · UFJF 2024 · Dia 2 · questão 7.\n\nConceito e pré-requisitos\nCarboidratos servem de energia (glicose), de reserva (amido, glicogênio) e de estrutura (celulose). Toda célula eucarionte com mitocôndria respira, inclusive a vegetal.\n\nResolução por etapas\n1. Identificar dados: A questão pede a INCORRETA.\n2. Escolher a estratégia: A: celulose forma a parede celular. B: glicose é oxidada para gerar ATP. Corretas.\n3. Aplicar o conceito: D: sacarose é glicose + frutose. E: amido é cadeia de glicose. Corretas.\n4. Justificar: C exclui as plantas da respiração celular. Elas fazem fotossíntese e respiram, de dia e de noite.\n5. Conferir: Alternativa C.\n\nPadrão de cobrança e pegadinha\nPensar que a fotossíntese substitui a respiração. Ela fabrica a glicose; a respiração usa essa glicose.\n\nRevisão ativa — responda sem consultar\n1. Em que organela ocorre a maior parte da respiração?\n2. Por que a raiz, que não faz fotossíntese, precisa respirar?\n\nTransferência — Exercício autoral: por que um vaso com terra encharcada mata a raiz?\nCritérios de resposta:\n• A água ocupa os espaços do ar no solo.\n• Falta oxigênio para a respiração da raiz."
+  },
+  {
+    "id": "ufjf_2024_d2_q08",
+    "topicId": "qui_cinetica",
+    "subject": "Química",
+    "chapter": "Cinética Química",
+    "prompt": "A panela de pressão é comumente empregada para agilizar o cozimento de alimentos. Quando levada ao fogo faz com que a temperatura de ebulição da água se eleve acima de 100 °C, devido ao aumento da pressão interna.\n\nCom base na teoria das colisões, indique a resposta CORRETA.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Com o aumento da pressão dentro da panela, as colisões entre as moléculas e íons diminuem fazendo com que o processo de cozimento seja mais rápido."
+      },
+      {
+        "id": "b",
+        "text": "A pressão interna da panela diminui a concentração de moléculas e íons aumentando a velocidade das reações químicas envolvidas durante o cozimento."
+      },
+      {
+        "id": "c",
+        "text": "A superfície de contato dos alimentos durante o cozimento diminui devido à elevação da pressão aumentando a velocidade de cozimento dos alimentos."
+      },
+      {
+        "id": "d",
+        "text": "A velocidade de cozimento na panela de pressão é maior, pois a energia cinética média das moléculas e íons é maior."
+      },
+      {
+        "id": "e",
+        "text": "O aumento da temperatura de ebulição não altera a energia cinética média das moléculas, acelerando o processo de cozimento."
+      }
+    ],
+    "correctOptionId": "d",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 6,
+        "url": "/question-media/oficiais/ufjf-2024-d2/p06.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2024_modulo3_dia_2.pdf",
+      "page": 6,
+      "questionNumber": 8
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2024,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2023/12/PROVA-PISM-2024-DIA_2-M%C3%93DULO_III-Saude.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2023/12/GABARITO-PISM-2024-OBJETIVA-D2-P3.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 8
+    },
+    "explanation": "Gabarito oficial: D · UFJF 2024 · Dia 2 · questão 8.\n\nConceito e pré-requisitos\nPela teoria das colisões, a reação depende de choques com energia suficiente. Aumentar a temperatura aumenta a energia cinética média e, com ela, a fração de choques eficazes.\n\nResolução por etapas\n1. Identificar dados: A pressão maior eleva a temperatura de ebulição: a água cozinha acima de 100 °C.\n2. Escolher a estratégia: Temperatura maior significa energia cinética média maior.\n3. Aplicar o conceito: Mais choques têm energia para reagir, e o cozimento acelera.\n4. Justificar: A diz que as colisões diminuem. B fala em concentração menor acelerando a reação. C inverte a superfície de contato. E nega a mudança da energia cinética.\n5. Conferir: Alternativa D.\n\nPadrão de cobrança e pegadinha\nDizer que a pressão cozinha o alimento. A pressão só permite que a água fique líquida e mais quente; quem acelera é a temperatura.\n\nRevisão ativa — responda sem consultar\n1. O que é energia de ativação?\n2. Por que cozinhar no alto de uma montanha demora mais?\n\nTransferência — Exercício autoral: se cada aumento de 10 °C dobra a rapidez de um cozimento, quanto ele acelera de 100 °C para 120 °C?\nCritérios de resposta:\n• Dois aumentos de 10 °C.\n• 2 · 2 = 4 vezes."
+  },
+  {
+    "id": "ufjf_2024_d2_q09",
+    "topicId": "qui_organica_fundamentos",
+    "subject": "Química",
+    "chapter": "Combustíveis Fósseis",
+    "prompt": "O petróleo é classificado como uma mistura de compostos derivados de carbono com propriedades físicas diferentes, segundo o tamanho das cadeias carbônicas. Por exemplo, a gasolina (C₅-C₁₂) possui de cinco a doze átomos de carbono em sua estrutura. Outras frações do petróleo são o GLP (gás liquefeito de petróleo, C₁-C₄), o querosene (C₁₀-C₁₆), o óleo diesel (C₁₄-C₂₀) e o óleo lubrificante (C₂₀-C₅₀). A separação desses compostos se dá por destilação fracionada após a extração do petróleo, sendo esse processo conhecido como refino.\n\nEm relação ao processo de refino é CORRETO afirmar que",
+    "options": [
+      {
+        "id": "a",
+        "text": "a gasolina é destilada depois do óleo diesel."
+      },
+      {
+        "id": "b",
+        "text": "o GLP é a última fração a ser destilada."
+      },
+      {
+        "id": "c",
+        "text": "o óleo diesel é a fração destilada antes do querosene."
+      },
+      {
+        "id": "d",
+        "text": "o óleo lubrificante constitui a fração destilada antes da gasolina."
+      },
+      {
+        "id": "e",
+        "text": "o querosene constitui a fração destilada após a gasolina."
+      }
+    ],
+    "correctOptionId": "e",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 6,
+        "url": "/question-media/oficiais/ufjf-2024-d2/p06.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2024_modulo3_dia_2.pdf",
+      "page": 6,
+      "questionNumber": 9
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2024,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2023/12/PROVA-PISM-2024-DIA_2-M%C3%93DULO_III-Saude.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2023/12/GABARITO-PISM-2024-OBJETIVA-D2-P3.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 9
+    },
+    "explanation": "Gabarito oficial: E · UFJF 2024 · Dia 2 · questão 9.\n\nConceito e pré-requisitos\nNa destilação fracionada, quem tem menor temperatura de ebulição sai antes. Nos hidrocarbonetos, cadeia menor significa interação mais fraca entre moléculas e ebulição mais baixa.\n\nResolução por etapas\n1. Identificar dados: Ordene pelo número de carbonos: GLP (1 a 4), gasolina (5 a 12), querosene (10 a 16), diesel (14 a 20), lubrificante (20 a 50).\n2. Escolher a estratégia: Essa é também a ordem de saída.\n3. Aplicar o conceito: O querosene vem depois da gasolina. Confere com E.\n4. Justificar: A põe a gasolina depois do diesel. B põe o GLP por último, e ele é o primeiro. C põe o diesel antes do querosene. D põe o lubrificante antes da gasolina.\n5. Conferir: Alternativa E.\n\nPadrão de cobrança e pegadinha\nConfundir “destilar antes” com “ser mais pesado”. O pesado fica embaixo na torre e vaporiza só em temperatura alta.\n\nRevisão ativa — responda sem consultar\n1. Que força intermolecular atua entre hidrocarbonetos?\n2. Por que o GLP sai pelo topo da torre?\n\nTransferência — Exercício autoral: qual ferve em temperatura mais baixa, C₃H₈ ou C₈H₁₈?\nCritérios de resposta:\n• A cadeia menor interage menos.\n• C₃H₈."
+  },
+  {
+    "id": "ufjf_2024_d2_q10",
+    "topicId": "qui_eletroquimica",
+    "subject": "Química",
+    "chapter": "Eletroquímica de Processos não Espontâneos",
+    "prompt": "Com a proximidade do verão, o uso recreativo das piscinas em clubes, condomínios e casas aumenta consideravelmente e, com isso, a frequência de limpeza da água também. O método de limpeza mais comum faz uso da adição de hipoclorito de cálcio Ca(ClO)₂ na piscina. Contudo, o método mais moderno utiliza a eletrólise de uma solução aquosa de NaCl. Nesse caso, o sal é adicionado à piscina, e, através de um sistema de bombas e eletrodos, ocorre a eletrólise da solução e a espécie ativa ClO⁻ (íon hipoclorito) é formada. A eletrólise é um processo no qual as espécies químicas são reduzidas e oxidadas, na presença de eletrodos e passagem de corrente elétrica.\n\nAbaixo estão representadas as semi-reações envolvidas no processo de eletrólise da solução de NaCl (i e ii) assim como a reação de formação do íon hipoclorito (iii):\n\ni. 2 Cl⁻(g) → Cl₂(aq) + 2 e⁻\nii. 2 H₂O(l) + 2 e⁻ → H₂(g) + 2 OH⁻(aq)\niii. Cl₂(g) + 2 OH⁻(aq) → Cl⁻(aq) + ClO⁻(aq) + H₂O(l)\n\nAnalise as sentenças a seguir:\n\nI. Durante o processo de limpeza são formadas espécies de cloro oxidadas e reduzidas.\nII. A produção de gás cloro ocorre no catodo.\nIII. Ocorre a formação da espécie ativa (ClO⁻) tanto na presença quanto na ausência de íons OH⁻.\nIV. Para que a eletrólise ocorra é preciso dois eletrodos: um será o catodo e o outro o anodo.\n\nMarque a alternativa que apresenta apenas as sentenças CORRETAS.",
+    "options": [
+      {
+        "id": "a",
+        "text": "(I) e (II)"
+      },
+      {
+        "id": "b",
+        "text": "(II) e (III)"
+      },
+      {
+        "id": "c",
+        "text": "(III) e (IV)"
+      },
+      {
+        "id": "d",
+        "text": "(I) e (IV)"
+      },
+      {
+        "id": "e",
+        "text": "(II) e (IV)"
+      }
+    ],
+    "correctOptionId": "d",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 7,
+        "url": "/question-media/oficiais/ufjf-2024-d2/p07.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2024_modulo3_dia_2.pdf",
+      "page": 7,
+      "questionNumber": 10
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2024,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2023/12/PROVA-PISM-2024-DIA_2-M%C3%93DULO_III-Saude.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2023/12/GABARITO-PISM-2024-OBJETIVA-D2-P3.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 10
+    },
+    "explanation": "Gabarito oficial: D · UFJF 2024 · Dia 2 · questão 10.\n\nConceito e pré-requisitos\nNa eletrólise, a corrente força a reação. No ânodo ocorre oxidação (perda de elétrons); no cátodo, redução (ganho). O cloro formado reage com OH⁻ e gera o hipoclorito, que desinfeta.\n\nResolução por etapas\n1. Identificar dados: i: 2 Cl⁻ perde elétrons e vira Cl₂. É oxidação, então ocorre no ânodo. A sentença II é falsa.\n2. Escolher a estratégia: iii: o Cl₂ (número de oxidação 0) gera Cl⁻ (−1) e ClO⁻ (+1). Parte do cloro se reduz e parte se oxida. A sentença I é verdadeira.\n3. Aplicar o conceito: O OH⁻ é reagente de iii. Sem ele, essa reação não acontece. A sentença III é falsa.\n4. Justificar: A eletrólise precisa de cátodo e ânodo. A sentença IV é verdadeira.\n5. Conferir: Alternativa D.\n\nPadrão de cobrança e pegadinha\nAssociar o cátodo à produção de gás. Os dois eletrodos produzem gás: H₂ no cátodo e Cl₂ no ânodo. A prova também imprimiu o cloreto da equação i como gás; em solução, ele é Cl⁻(aq).\n\nRevisão ativa — responda sem consultar\n1. Que gás se forma no cátodo?\n2. Como se chama a reação em que o mesmo elemento se oxida e se reduz?\n\nTransferência — Exercício autoral: na eletrólise do NaCl fundido, sem água, o que se forma no cátodo?\nCritérios de resposta:\n• O Na⁺ ganha um elétron.\n• Sódio metálico."
+  },
+  {
+    "id": "ufjf_2024_d2_q11",
+    "topicId": "geo_globalizacao_economica",
+    "subject": "Geografia",
+    "chapter": "Geografia das Redes Mundiais",
+    "prompt": "A figura abaixo apresenta os cabos submarinos instalados para permitir a acessibilidade à internet.\n\n[Mapa dos cabos submarinos de internet, centrado no Atlântico. Os traços formam um feixe grosso entre a América do Norte e a Europa. Da costa do Brasil, os cabos sobem quase todos para o norte. Há pouquíssimas ligações diretas entre a América do Sul e a África.]\n\nConsiderando a atual integração dos países por redes materiais e imateriais, assinale a alternativa CORRETA:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Expõe-se uma rede de transporte, posto que a informação e a comunicação são bens que precisam estar em fluxo para serem eficientes."
+      },
+      {
+        "id": "b",
+        "text": "Apresenta-se uma rede material de fluxos imateriais, especificamente de informação e comunicação, que reproduz a lógica da atual ordem mundial."
+      },
+      {
+        "id": "c",
+        "text": "Nota-se na imagem a difusão de redes de comunicação e de transporte, respectivamente material e imaterial, tendendo a equilibrar as relações internacionais."
+      },
+      {
+        "id": "d",
+        "text": "A reduzida conexão entre América Latina e África é pouco significativa quanto à atual ordem mundial, pois os centros de difusão da internet estão localizados apenas em países do Atlântico Norte."
+      },
+      {
+        "id": "e",
+        "text": "Visualizam-se na imagem rotas semelhantes às do período colonial que conectavam as trocas de mercadorias entre América Latina e Estados Unidos, assim como as rotas de tráfico entre este país e os países africanos."
+      }
+    ],
+    "correctOptionId": "b",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 8,
+        "url": "/question-media/oficiais/ufjf-2024-d2/p08.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2024_modulo3_dia_2.pdf",
+      "page": 8,
+      "questionNumber": 11
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2024,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2023/12/PROVA-PISM-2024-DIA_2-M%C3%93DULO_III-Saude.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2023/12/GABARITO-PISM-2024-OBJETIVA-D2-P3.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 11
+    },
+    "explanation": "Gabarito oficial: B · UFJF 2024 · Dia 2 · questão 11.\n\nConceito e pré-requisitos\nRede material é a infraestrutura que se pode tocar. Fluxo imaterial é o que passa por ela: dados, mensagens, dinheiro. O desenho da rede mostra quem está no centro do mundo.\n\nResolução por etapas\n1. Identificar dados: O cabo no fundo do mar é material. A informação que corre nele é imaterial.\n2. Escolher a estratégia: No mapa, os cabos se concentram entre América do Norte e Europa. América do Sul e África quase não se ligam entre si.\n3. Aplicar o conceito: A rede repete a hierarquia do mundo atual: é isso que B afirma.\n4. Justificar: A chama o conjunto de rede de transporte. C inverte material e imaterial e diz que a rede equilibra as relações. D trata como sem importância uma ausência que é justamente desigualdade. E confunde cabos com rotas coloniais de mercadorias.\n5. Conferir: Alternativa B.\n\nPadrão de cobrança e pegadinha\nAchar que internet é toda sem fio e sem lugar. Quase todo o tráfego entre continentes passa por cabos, com dono, rota e ponto de chegada.\n\nRevisão ativa — responda sem consultar\n1. Que partes do mapa têm poucos cabos entre si?\n2. Por que controlar um cabo dá poder a um país?\n\nTransferência — Exercício autoral: dê outro exemplo de rede material que transporta um fluxo imaterial.\nCritérios de resposta:\n• Satélites ou antenas de celular.\n• O fluxo é sinal, dado ou dinheiro.",
+    "figures": [
+      {
+        "url": "/question-media/figuras/ufjf_2024_d2_q11-1.webp"
+      }
+    ]
+  },
+  {
+    "id": "ufjf_2024_d2_q12",
+    "topicId": "geo_geopolitica_regional",
+    "subject": "Geografia",
+    "chapter": "Questão Palestina",
+    "prompt": "Leia a manchete abaixo:\n\nCisjordânia: o que explica pior onda de violência entre Israel e palestinos em 20 anos\nBBC – 04/07/2023\n\nIsrael iniciou na segunda-feira (3/7), no campo de refugiados de Jenin, a maior operação militar na Cisjordânia nos últimos 20 anos, o que resultou na morte de pelo menos 12 palestinos e um soldado israelense.\n\nAssinale a alternativa CORRETA que indica o principal motivo dos conflitos entre Israel e Palestina:",
+    "options": [
+      {
+        "id": "a",
+        "text": "As ações do Estado Islâmico."
+      },
+      {
+        "id": "b",
+        "text": "A instituição da religião judaica."
+      },
+      {
+        "id": "c",
+        "text": "O controle dos poços de petróleo."
+      },
+      {
+        "id": "d",
+        "text": "O assassinato de lideranças israelenses."
+      },
+      {
+        "id": "e",
+        "text": "A ocupação de territórios palestinos por Israel."
+      }
+    ],
+    "correctOptionId": "e",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 8,
+        "url": "/question-media/oficiais/ufjf-2024-d2/p08.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2024_modulo3_dia_2.pdf",
+      "page": 8,
+      "questionNumber": 12
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2024,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2023/12/PROVA-PISM-2024-DIA_2-M%C3%93DULO_III-Saude.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2023/12/GABARITO-PISM-2024-OBJETIVA-D2-P3.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 12
+    },
+    "explanation": "Gabarito oficial: E · UFJF 2024 · Dia 2 · questão 12.\n\nConceito e pré-requisitos\nO centro do conflito entre israelenses e palestinos é a terra. Desde 1967, Israel ocupa a Cisjordânia, onde mantém assentamentos e controla a circulação.\n\nResolução por etapas\n1. Identificar dados: A manchete fala da Cisjordânia, um dos territórios ocupados na Guerra dos Seis Dias, em 1967.\n2. Escolher a estratégia: Jenin é um campo de refugiados, resultado de palestinos que perderam suas terras.\n3. Aplicar o conceito: O motivo que liga os dois fatos é a ocupação do território.\n4. Justificar: A: o Estado Islâmico não é parte desse conflito. B: a religião tem peso simbólico, mas não é a causa principal. C: a região disputada não se destaca por petróleo. D: seria episódio, e não causa.\n5. Conferir: Alternativa E.\n\nPadrão de cobrança e pegadinha\nExplicar tudo por religião. Há cristãos entre os palestinos, e a disputa concreta é por terra, água, fronteiras e Jerusalém.\n\nRevisão ativa — responda sem consultar\n1. O que mudou no mapa em 1967?\n2. O que são assentamentos?\n\nTransferência — Exercício autoral: diga a diferença entre Cisjordânia e Faixa de Gaza quanto à localização.\nCritérios de resposta:\n• Cisjordânia: a oeste do rio Jordão, com fronteira com a Jordânia.\n• Gaza: faixa no litoral do Mediterrâneo, com fronteira com o Egito."
+  },
+  {
+    "id": "ufjf_2024_d2_q13",
+    "topicId": "geo_globalizacao_economica",
+    "subject": "Geografia",
+    "chapter": "Blocos Econômicos",
+    "prompt": "Leia o trecho de reportagem abaixo:\n\nArgentina reforça crítica feita por Lula ao acordo entre Mercosul e UE: ‘algumas assimetrias’\n\nEm cúpula do grupo sul-americano, Alberto Fernandez disse estar de acordo com o presidente brasileiro na questão das compras governamentais. Fernandez defendeu a integração comercial como fator essencial para o desenvolvimento da região. Ele mencionou ainda que ‘ninguém pode nos condenar a ser apenas fornecedores’.\n(oglobo.globo.com. Adaptado.)\n\nAssinale a alternativa CORRETA:",
+    "options": [
+      {
+        "id": "a",
+        "text": "A defesa da integração comercial, por ambos os presidentes, faz referência ao novo passo a ser dado pelo Mercosul com o intuito de reduzir as barreiras entre cidadãos sul-americanos."
+      },
+      {
+        "id": "b",
+        "text": "A possível condenação dos países do Mercosul a serem apenas fornecedores se deve à manutenção de regras protecionistas, por parte de alguns países da UE, que exporiam pequenas e médias empresas sul-americanas."
+      },
+      {
+        "id": "c",
+        "text": "A recente negociação entre Mercosul e UE tende a intensificar as mudanças na ordem mundial ao fortalecer as indústrias sul-americanas por meio da ampliação da exportação de produtos de maior valor agregado."
+      },
+      {
+        "id": "d",
+        "text": "O presidente da Argentina, ao se referir à importância da integração comercial, demonstra sua discordância com o Chile, que tem buscado manter negociações autônomas mesmo sendo um membro do Mercosul."
+      },
+      {
+        "id": "e",
+        "text": "A questão das compras governamentais, sobre a qual há concordância entre os presidentes do Brasil e da Argentina, refere-se à constituição de uma nova moeda para a América do Sul que substituiria às moedas nacionais."
+      }
+    ],
+    "correctOptionId": "b",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 9,
+        "url": "/question-media/oficiais/ufjf-2024-d2/p09.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2024_modulo3_dia_2.pdf",
+      "page": 9,
+      "questionNumber": 13
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2024,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2023/12/PROVA-PISM-2024-DIA_2-M%C3%93DULO_III-Saude.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2023/12/GABARITO-PISM-2024-OBJETIVA-D2-P3.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 13
+    },
+    "explanation": "Gabarito oficial: B · UFJF 2024 · Dia 2 · questão 13.\n\nConceito e pré-requisitos\nNo acordo entre Mercosul e União Europeia, os sul-americanos venderiam sobretudo produtos agrícolas e minerais, enquanto os europeus entrariam com industrializados e serviços.\n\nResolução por etapas\n1. Identificar dados: “Ninguém pode nos condenar a ser apenas fornecedores” é crítica à posição de exportador de matéria-prima.\n2. Escolher a estratégia: O motivo: países europeus protegem o próprio mercado e, com a abertura, empresas menores daqui enfrentariam concorrência pesada.\n3. Aplicar o conceito: Isso vale para as compras governamentais, em que europeus disputariam licitações no Mercosul.\n4. Justificar: A muda o assunto para circulação de pessoas. C diz o contrário da preocupação. D: o Chile é associado, e não membro pleno. E: compras governamentais são licitações, e não moeda comum.\n5. Conferir: Alternativa B.\n\nPadrão de cobrança e pegadinha\nLer “integração comercial” e marcar C, que soa positiva. O texto traz uma crítica às assimetrias, palavra que está na própria manchete.\n\nRevisão ativa — responda sem consultar\n1. O que são assimetrias em um acordo comercial?\n2. Por que licitações públicas ajudam empresas locais?\n\nTransferência — Exercício autoral: dê um exemplo de medida protecionista que não seja imposto de importação.\nCritérios de resposta:\n• Cota, subsídio ou exigência sanitária e ambiental.\n• Dificulta a entrada do produto de fora."
+  },
+  {
+    "id": "ufjf_2024_d2_q14",
+    "topicId": "geo_globalizacao_economica",
+    "subject": "Geografia",
+    "chapter": "Geoeconomia Mundial",
+    "prompt": "Com o avanço da produção de carros elétricos, o lítio vem se tornando um dos minerais de maior interesse do mercado internacional. Usado para fabricação de baterias, seu preço de mercado teve forte variação a partir de meados de 2021, como mostra o gráfico abaixo:\n\n[Gráfico de linha “Variação do preço do lítio no mercado chinês”, de 2020 ao início de 2023, em preço por tonelada. A linha fica baixa até meados de 2021, sobe com força até um pico no fim de 2022 e cai nos primeiros meses de 2023.]\n\nSobre o mercado do lítio, é CORRETO afirmar que:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Mesmo com a crescente demanda pelo mineral para fabricação de baterias de veículos elétricos, o preço do lítio caiu nos primeiros meses de 2023."
+      },
+      {
+        "id": "b",
+        "text": "Apesar da continuidade dos conflitos na Ucrânia e sua reverberação no mercado do petróleo, os preços do lítio continuam em ascensão."
+      },
+      {
+        "id": "c",
+        "text": "O Brasil perde uma importante chance de aumentar exportações e ampliar o superávit da balança comercial ao não se inserir no mercado do lítio."
+      },
+      {
+        "id": "d",
+        "text": "O aumento no preço do lítio no início de 2023 representou uma expansão da produção de carros elétricos devido à insegurança do mercado."
+      },
+      {
+        "id": "e",
+        "text": "A diminuição do preço das baterias impulsionou o mercado de carros elétricos no Brasil, que já detém a maior parcela de vendas desse setor."
+      }
+    ],
+    "correctOptionId": "a",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 9,
+        "url": "/question-media/oficiais/ufjf-2024-d2/p09.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2024_modulo3_dia_2.pdf",
+      "page": 9,
+      "questionNumber": 14
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2024,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2023/12/PROVA-PISM-2024-DIA_2-M%C3%93DULO_III-Saude.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2023/12/GABARITO-PISM-2024-OBJETIVA-D2-P3.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 14
+    },
+    "explanation": "Gabarito oficial: A · UFJF 2024 · Dia 2 · questão 14.\n\nConceito e pré-requisitos\nPreço de matéria-prima oscila com oferta, demanda e expectativa. Ter demanda crescente no longo prazo não impede uma queda em alguns meses.\n\nResolução por etapas\n1. Identificar dados: Siga a linha: preço baixo até meados de 2021, subida forte, pico no fim de 2022.\n2. Escolher a estratégia: No começo de 2023, a linha desce rápido.\n3. Aplicar o conceito: A afirma exatamente isso, sem negar que a procura cresce.\n4. Justificar: B e D falam em alta no período em que o gráfico cai. C: o Brasil produz e exporta lítio, com destaque para o Vale do Jequitinhonha, em Minas. E: carros elétricos ainda eram pequena parte das vendas no Brasil.\n5. Conferir: Alternativa A.\n\nPadrão de cobrança e pegadinha\nResponder pela notícia geral, “o lítio está em alta”, sem olhar o último trecho da curva.\n\nRevisão ativa — responda sem consultar\n1. Em que período a curva sobe mais rápido?\n2. O que pode derrubar o preço mesmo com demanda crescente?\n\nTransferência — Exercício autoral: um produto vai de 100 para 400 e depois cai para 200. Qual foi a queda percentual desde o pico?\nCritérios de resposta:\n• 200 em 400.\n• 50%.",
+    "figures": [
+      {
+        "url": "/question-media/figuras/ufjf_2024_d2_q14-1.webp"
+      }
+    ]
+  },
+  {
+    "id": "ufjf_2024_d2_q15",
+    "topicId": "geo_geopolitica_regional",
+    "subject": "Geografia",
+    "chapter": "África no Mundo Atual",
+    "prompt": "Leia os dois textos abaixo:\n\nTexto I\nÁfrica: Lula destaca potencial de parceria no desenvolvimento agrário\n\nO presidente Luiz Inácio Lula da Silva (PT) se reuniu nesta quarta-feira (9/8) com o presidente do Congo, Denis Sassou N'guesso, após a Cúpula da Amazônia, em Belém. O chefe do Executivo brasileiro reforçou a intenção de fazer com que o Brasil retome o diálogo com os países africanos e citou potencial de parceria na preservação ambiental e no desenvolvimento agrário. Mais cedo, o chefe do Executivo também conversou com o presidente da República Democrática do Congo (RDC), Félix Tshisekedi, e destacou a necessidade de avanços nas áreas de cooperação e intercâmbio cultural e econômico.\n(www.correiobraziliense.com.br, 09/08/2023. Adaptado.)\n\nTexto II\nMigrantes africanos vagam, no limite de suas forças, no deserto entre Tunísia e Líbia\n\nCaminhando até a exaustão, centenas de migrantes africanos entram todos os dias na Líbia, depois de terem sido abandonados na fronteira, no meio do deserto, pelas forças de segurança tunisianas, segundo os seus depoimentos e os da Guarda fronteiriça da Líbia. Cem migrantes foram resgatados por guardas líbios no domingo (30), enquanto vagavam em uma zona árida desabitada perto de Sebjat al Magta, um lago salgado, ao longo da fronteira entre Tunísia e Líbia.\n(istoe.com.br, 31/07/2023. Adaptado.)\n\nConsiderando a regionalização do continente africano pelo critério de localização, que o subdivide em cinco regiões, assinale a alternativa que indica corretamente as regiões nas quais se localizam os países envolvidos nas duas reportagens:",
+    "options": [
+      {
+        "id": "a",
+        "text": "1) Magreb | 2) Sahel"
+      },
+      {
+        "id": "b",
+        "text": "1) Sahel | 2) África Setentrional"
+      },
+      {
+        "id": "c",
+        "text": "1) África Meridional | 2) Magreb"
+      },
+      {
+        "id": "d",
+        "text": "1) África Ocidental | 2) África Oriental"
+      },
+      {
+        "id": "e",
+        "text": "1) África Central | 2) África Setentrional"
+      }
+    ],
+    "correctOptionId": "e",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 10,
+        "url": "/question-media/oficiais/ufjf-2024-d2/p10.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2024_modulo3_dia_2.pdf",
+      "page": 10,
+      "questionNumber": 15
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2024,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2023/12/PROVA-PISM-2024-DIA_2-M%C3%93DULO_III-Saude.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2023/12/GABARITO-PISM-2024-OBJETIVA-D2-P3.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 15
+    },
+    "explanation": "Gabarito oficial: E · UFJF 2024 · Dia 2 · questão 15.\n\nConceito e pré-requisitos\nPela posição no mapa, a África se divide em Setentrional (norte), Ocidental, Central, Oriental e Meridional (sul). Magreb e Sahel são recortes de outro tipo.\n\nResolução por etapas\n1. Identificar dados: Texto I: Congo e República Democrática do Congo ficam no centro do continente, na bacia do rio Congo. África Central.\n2. Escolher a estratégia: Texto II: Tunísia e Líbia ficam no litoral do Mediterrâneo. África Setentrional.\n3. Aplicar o conceito: A ordem é Central e Setentrional.\n4. Justificar: A, B e C usam Magreb ou Sahel, que não fazem parte das cinco regiões. D erra as duas.\n5. Conferir: Alternativa E.\n\nPadrão de cobrança e pegadinha\nMarcar C porque a Tunísia é mesmo do Magreb. O enunciado pede a divisão por localização em cinco regiões, e o primeiro termo de C também está errado.\n\nRevisão ativa — responda sem consultar\n1. Que países formam o Magreb?\n2. O que define o Sahel: a posição ou o clima?\n\nTransferência — Exercício autoral: em que regiões ficam Nigéria, Quênia e África do Sul?\nCritérios de resposta:\n• Nigéria: Ocidental. Quênia: Oriental.\n• África do Sul: Meridional."
+  },
+  {
+    "id": "ufjf_2024_d2_q16",
+    "topicId": "his_imperialismo_guerras",
+    "subject": "História",
+    "chapter": "O Período Entreguerras (1918-1939)",
+    "prompt": "Leia os textos a seguir:\n\nTexto I\nO postulado do racismo biológico poderia representar um obstáculo para alguns observadores, tal como a atitude ateia do regime nazista. Já desde as primeiras glosas do triunfo de Hitler que os fascistas espanhóis salientavam que o antissemitismo biológico-genético era a grande característica que diferenciava o “hitlerismo” dos outros movimentos fascistas, e afastavam-se dessa concepção de raça. No entanto, assinalavam, ao mesmo tempo, que os espanhóis também não gostavam dos judeus e que, portanto, compreendiam a interpretação racial que o nacional-socialismo dava a um problema universal, que noutras latitudes (Espanha e Itália) tinha adquirido apenas características confessionais.\n(Xosé M. N. Seixas. Estudos Ibero-Americanos, 2015.)\n\nTexto II\nQuem são os Yomus, grupo de ultras fascistas que começou os atos racistas contra Vini Jr.\n\nOs torcedores localizados atrás do gol defendido por Mamardashvili, do Valência, durante o segundo tempo, foram os responsáveis por iniciarem os atos racistas contra o atacante Vinicius Junior, no último domingo, no estádio Mestalla. Aquele setor da arena é onde fica o grupo Ultra Yomus, uma torcida organizada considerada ideologicamente fascista e de ideologia nacionalista espanhola. O grupo Yomus surgiu em 1983 num contexto político muito marcado pela agitação e violência. Na década de 1990, diversos jovens com pensamentos neonazistas entraram nos Yomus e ficou cada vez mais comum vermos nos jogos bandeiras identificadas com o nazismo, o orgulho celta e o franquismo.\n(oglobo.globo.com)\n\nA partir dos dois textos, compreende-se que a nefasta adesão ao racismo na Espanha",
+    "options": [
+      {
+        "id": "a",
+        "text": "foi juridicamente estabelecida no contexto de institucionalização do regime fascista espanhol no final do século XIX."
+      },
+      {
+        "id": "b",
+        "text": "foi um fenômeno em ascensão nos anos finais do século XX, sem relação direta com o fascismo espanhol."
+      },
+      {
+        "id": "c",
+        "text": "não possui relação com o fascismo espanhol porque esse regime se diferenciava do nazismo no tocante à questão racial."
+      },
+      {
+        "id": "d",
+        "text": "possui vinculação com o contexto de emergência do fascismo espanhol, com repercussão em práticas sociais atuais."
+      },
+      {
+        "id": "e",
+        "text": "é explicada pela aproximação recente entre torcidas organizadas de times espanhóis e de times alemães que compartilham ideais fascistas."
+      }
+    ],
+    "correctOptionId": "d",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 11,
+        "url": "/question-media/oficiais/ufjf-2024-d2/p11.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2024_modulo3_dia_2.pdf",
+      "page": 11,
+      "questionNumber": 16
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2024,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2023/12/PROVA-PISM-2024-DIA_2-M%C3%93DULO_III-Saude.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2023/12/GABARITO-PISM-2024-OBJETIVA-D2-P3.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 16
+    },
+    "explanation": "Gabarito oficial: D · UFJF 2024 · Dia 2 · questão 16.\n\nConceito e pré-requisitos\nO fascismo espanhol cresceu nos anos 1930 e venceu com Franco em 1939. Símbolos e ideias daquele tempo continuam a circular em grupos atuais.\n\nResolução por etapas\n1. Identificar dados: Texto I: fascistas espanhóis se diziam diferentes do nazismo no racismo biológico, mas “também não gostavam dos judeus” e compreendiam a interpretação nazista.\n2. Escolher a estratégia: Texto II: em 2023, a torcida que atacou Vinicius Junior exibe referências ao nazismo e ao franquismo.\n3. Aplicar o conceito: O primeiro texto traz a origem; o segundo, a repercussão hoje.\n4. Justificar: A erra o século: o fascismo é do século XX. B e C negam a ligação que os textos mostram. E inventa uma aliança com torcidas alemãs.\n5. Conferir: Alternativa D.\n\nPadrão de cobrança e pegadinha\nMarcar C pela primeira frase do texto I. A diferença em relação ao nazismo existia, mas o texto continua com “No entanto”.\n\nRevisão ativa — responda sem consultar\n1. Que função tem “No entanto” no texto I?\n2. O que foi o franquismo?\n\nTransferência — Exercício autoral: explique por que usar um símbolo franquista num jogo é um ato político, e não só torcida.\nCritérios de resposta:\n• O símbolo remete a uma ditadura e às suas ideias.\n• Exibi-lo em público é defender ou normalizar essas ideias."
+  },
+  {
+    "id": "ufjf_2024_d2_q17",
+    "topicId": "his_primeira_republica_vargas",
+    "subject": "História",
+    "chapter": "A Primeira República: o Declínio Oligárquico (1889-1930)",
+    "prompt": "Observe a imagem e leia o texto a seguir:\n\n[Panfleto do Bloco Operário e Camponês, com o retrato de dois candidatos: “Concentrae os 8 votos sobre os unicos candidatos proletarios! Octavio Brandão Rêgo – Minervino de Oliveira. Organizae-vos nos Syndicatos!”]\n\nEm 1928, dois comunistas do Bloco Operário e Camponês foram eleitos para o Conselho Municipal do Distrito Federal.\n\n“[...] só nos devem encher de satisfação as novas diretivas que vêm adotando o movimento proletário entre nós, arregimentando suas forças para futuras batalhas eleitorais, que inaugurarão uma fase na política, fazendo com que o proletariado entre em cena, independente dos chorrilhos políticos da burguesia (...) será um dos muitos meios de alargar sua luta geral contra os exploradores, criando uma nova frente de combate e preparando com ela novas bases para um mais largo movimento de massas capaz de derrubar definitivamente os seus exploradores e levá-los à definitiva vitória contra os seus inimigos seculares”.\n(Jornal A Esquerda, Rio de Janeiro, fevereiro de 1928. Citado por C. Batalha, em O Brasil Republicano, vol. 1.)\n\nA partir do texto e da imagem, observa-se",
+    "options": [
+      {
+        "id": "a",
+        "text": "a rejeição dos Anarquistas em relação a procedimentos e instituições político-parlamentares típicos da democracia liberal."
+      },
+      {
+        "id": "b",
+        "text": "a crítica das oligarquias ao sistema eleitoral vigente, em que só votavam homens alfabetizados e maiores de 21 anos."
+      },
+      {
+        "id": "c",
+        "text": "a visão dos Socialistas no sentido de defender o processo eleitoral como principal meio de conquistar direitos sociais."
+      },
+      {
+        "id": "d",
+        "text": "a defesa de uma reforma imediata do sistema eleitoral da Primeira República, visando permitir a candidatura de membros da classe trabalhadora."
+      },
+      {
+        "id": "e",
+        "text": "a posição dos Comunistas em defesa da participação no processo eleitoral, compreendido como um espaço de luta política dentre outros."
+      }
+    ],
+    "correctOptionId": "e",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 12,
+        "url": "/question-media/oficiais/ufjf-2024-d2/p12.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2024_modulo3_dia_2.pdf",
+      "page": 12,
+      "questionNumber": 17
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2024,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2023/12/PROVA-PISM-2024-DIA_2-M%C3%93DULO_III-Saude.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2023/12/GABARITO-PISM-2024-OBJETIVA-D2-P3.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 17
+    },
+    "explanation": "Gabarito oficial: E · UFJF 2024 · Dia 2 · questão 17.\n\nConceito e pré-requisitos\nNos anos 1920, o Partido Comunista criou o Bloco Operário e Camponês para disputar eleições. A urna era vista como uma frente a mais, ao lado do sindicato e da greve.\n\nResolução por etapas\n1. Identificar dados: O panfleto pede votos para “candidatos proletários” e manda: “Organizai-vos nos syndicatos!”. As duas lutas aparecem juntas.\n2. Escolher a estratégia: O texto chama a eleição de “um dos muitos meios” e fala em derrubar os exploradores.\n3. Aplicar o conceito: Ou seja, participar sem achar que a eleição basta.\n4. Justificar: A: os anarquistas de fato recusavam as eleições, mas não são eles que falam aqui. B dá a crítica às oligarquias, que mandavam nesse sistema. C põe a eleição como meio principal. D fala em reforma eleitoral, ausente das fontes.\n5. Conferir: Alternativa E.\n\nPadrão de cobrança e pegadinha\nMarcar C por ver um panfleto eleitoral. O texto diz “um dos muitos meios”, e não o principal.\n\nRevisão ativa — responda sem consultar\n1. Que frase do panfleto mostra que o voto não era a única forma de luta?\n2. Por que tão pouca gente votava nessa época?\n\nTransferência — Exercício autoral: compare, em duas frases, a posição de anarquistas e de comunistas sobre as eleições nos anos 1920.\nCritérios de resposta:\n• Anarquistas: recusa das eleições e aposta na ação direta.\n• Comunistas: participação como parte de uma luta maior.",
+    "figures": [
+      {
+        "url": "/question-media/figuras/ufjf_2024_d2_q17-1.webp"
+      }
+    ]
+  },
+  {
+    "id": "ufjf_2024_d2_q18",
+    "topicId": "his_imperialismo_guerras",
+    "subject": "História",
+    "chapter": "Segunda Guerra Mundial (1939-1945)",
+    "prompt": "Observe a imagem a seguir:\n\n[Capa da revista em quadrinhos Superman n. 17, de julho e agosto, publicada nos Estados Unidos durante a guerra. De pé, acima das nuvens, o herói sorri e ergue pela roupa, um em cada mão, dois inimigos fardados, que se debatem. Um deles usa a braçadeira nazista.]\n\nSobre a participação dos EUA na Segunda Guerra Mundial e dos usos políticos da indústria cultural, é CORRETO afirmar que:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Os EUA participaram da Segunda Guerra Mundial, principalmente a partir da política cultural, por isso, filmes, desenhos animados e história em quadrinhos foram utilizados à exaustão."
+      },
+      {
+        "id": "b",
+        "text": "A utilização das histórias em quadrinhos tinha como objetivo primordial o alistamento de soldados, assim como justificar a presença de mulheres jovens nos campos de batalha no território europeu."
+      },
+      {
+        "id": "c",
+        "text": "A capa de Superman reforçava o uso da indústria cultural, como forma de representar a participação dos EUA na Segunda Guerra Mundial, e valorizar a presença americana como solucionadora do conflito."
+      },
+      {
+        "id": "d",
+        "text": "A participação dos EUA na Segunda Guerra Mundial não foi consenso entre as forças aliadas, por essa razão, a indústria cultural foi um instrumento para justificar a necessidade da incursão militar."
+      },
+      {
+        "id": "e",
+        "text": "A entrada dos EUA na Segunda Guerra Mundial representou o momento de criação da indústria cultural, sendo que filmes, histórias em quadrinhos e desenhos animados surgiram no contexto da guerra."
+      }
+    ],
+    "correctOptionId": "c",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 13,
+        "url": "/question-media/oficiais/ufjf-2024-d2/p13.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2024_modulo3_dia_2.pdf",
+      "page": 13,
+      "questionNumber": 18
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2024,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2023/12/PROVA-PISM-2024-DIA_2-M%C3%93DULO_III-Saude.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2023/12/GABARITO-PISM-2024-OBJETIVA-D2-P3.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 18
+    },
+    "explanation": "Gabarito oficial: C · UFJF 2024 · Dia 2 · questão 18.\n\nConceito e pré-requisitos\nDurante a guerra, cinema, rádio e quadrinhos ajudaram a formar a opinião pública. O herói na capa representa o próprio país e vende a ideia de que ele resolve o conflito.\n\nResolução por etapas\n1. Identificar dados: Na capa, um só personagem ergue com facilidade os inimigos. O herói já era símbolo dos Estados Unidos.\n2. Escolher a estratégia: A mensagem: a força americana resolve a guerra.\n3. Aplicar o conceito: C reúne os dois pontos: indústria cultural como instrumento e os EUA como solução.\n4. Justificar: A exagera: a participação foi, antes de tudo, militar e econômica. B inventa a presença de mulheres jovens em combate. D: os Aliados queriam a entrada americana. E: a indústria cultural é anterior à guerra.\n5. Conferir: Alternativa C.\n\nPadrão de cobrança e pegadinha\nMarcar A, que também fala em quadrinhos. O erro está em “principalmente a partir da política cultural”.\n\nRevisão ativa — responda sem consultar\n1. Em que ano os EUA entraram na guerra, e por quê?\n2. Que grupo a revista queria alcançar?\n\nTransferência — Exercício autoral: cite outro produto cultural usado como propaganda em uma guerra e diga a mensagem dele.\nCritérios de resposta:\n• Filme, cartaz, programa de rádio ou canção.\n• A mensagem exalta um lado ou ridiculariza o outro."
+  },
+  {
+    "id": "ufjf_2024_d2_q19",
+    "topicId": "his_republica_liberal_atual",
+    "subject": "História",
+    "chapter": "Regime Militar (1964-1985) II",
+    "prompt": "Leia o texto a seguir:\n\nAs grandes redes de TV surgiam com programação em âmbito nacional, estimuladas pela criação da Embratel, do Ministério das Comunicações e de outros investimentos governamentais em telecomunicação, que buscavam a integração e a segurança do território brasileiro. Ganhavam vulto diversas instituições estatais de incremento à cultura, como a Embrafilme, a Funarte e o Conselho Federal de Cultura. À sombra de apoio do Estado, floresceu também a iniciativa privada: criou-se uma indústria cultural, não só televisiva, mas também fonográfica, editorial, de agências de publicidade etc.\n(Marcelo Ridenti. Cultura e Política. Em O Brasil Republicano, vol. 4.)\n\nEntre as alternativas abaixo, assinale aquela que corresponde ao contexto político-cultural a que se refere o autor:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Primeira República, quando artistas e intelectuais ligados ao movimento modernista e antropofágico defenderam a ideia de aglutinação e integração das culturas e a “devoração crítica das influências culturais” estrangeiras."
+      },
+      {
+        "id": "b",
+        "text": "Contrução do Estado Novo, quando intelectuais se inseriram na organização político-ideológica do Estado, participando da construção do projeto político-pedagógico de implementação, popularização e difusão da ideologia do regime."
+      },
+      {
+        "id": "c",
+        "text": "Aos chamados Anos Dourados, quando as políticas do governo de Juscelino Kubitschek, baseadas no nascionalismo e no desenvolvimentismo, deram suporte a projetos culturais de caráter inclusivo e universalista."
+      },
+      {
+        "id": "d",
+        "text": "Ditadura Militar, quando, paralelamente à censura, observa-se um esforço governamental modernizador nas áreas de comunicação e cultura, incentivando o investimento privado e a ação estatal direcionada, inclusive, a integração nacional."
+      },
+      {
+        "id": "e",
+        "text": "Redemocratização, quando, apesar da criação de órgãos de incentivo à cultura, como a ANCINE, verifica-se um declínio da participação estatal na cultura e um incremento da propaganda governamental como meio de assegurar a segurança nacional."
+      }
+    ],
+    "correctOptionId": "d",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 14,
+        "url": "/question-media/oficiais/ufjf-2024-d2/p14.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2024_modulo3_dia_2.pdf",
+      "page": 14,
+      "questionNumber": 19
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2024,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2023/12/PROVA-PISM-2024-DIA_2-M%C3%93DULO_III-Saude.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2023/12/GABARITO-PISM-2024-OBJETIVA-D2-P3.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 19
+    },
+    "explanation": "Gabarito oficial: D · UFJF 2024 · Dia 2 · questão 19.\n\nConceito e pré-requisitos\nA ditadura militar censurou artistas e, ao mesmo tempo, investiu em telecomunicações e em órgãos de cultura. Queria integrar o território e controlar a mensagem.\n\nResolução por etapas\n1. Identificar dados: Procure as datas escondidas nos nomes: Embratel (1965), Ministério das Comunicações (1967), Embrafilme (1969) e Funarte (1975).\n2. Escolher a estratégia: Todas são do regime militar.\n3. Aplicar o conceito: “Integração e segurança do território” é a linguagem da Doutrina de Segurança Nacional.\n4. Justificar: A é dos anos 1920. B, de 1937 a 1945. C, de 1956 a 1961. E: a Ancine é de 2001.\n5. Conferir: Alternativa D.\n\nPadrão de cobrança e pegadinha\nAchar que ditadura só proíbe. O regime também financiou e organizou a cultura, com interesse próprio.\n\nRevisão ativa — responda sem consultar\n1. Por que a TV em rede nacional interessava ao governo?\n2. Que órgão citado no texto cuidava do cinema?\n\nTransferência — Exercício autoral: explique como uma mesma novela podia ser incentivada e censurada pelo mesmo governo.\nCritérios de resposta:\n• O governo queria a rede nacional funcionando e chegando a todos.\n• E cortava as cenas que considerava ameaça política ou moral."
+  },
+  {
+    "id": "ufjf_2024_d2_q20",
+    "topicId": "his_guerra_fria_contemporaneo",
+    "subject": "História",
+    "chapter": "Guerra Fria",
+    "prompt": "Leia o texto a seguir:\n\nTambém conhecida como Aliança Atlântica, a Organização do Tratado do Atlântico Norte (Otan) foi fundada em 1949 com o objetivo, em primeiro lugar, de atuar como um obstáculo à ameaça de expansão soviética na Europa após a Segunda Guerra Mundial. Além disso, os Estados Unidos a viram como uma ferramenta para impedir o ressurgimento de tendências nacionalistas na Europa e promover a integração política no continente. [...] Em maio de 2022, motivados pela invasão da Ucrânia pela Rússia, os governos da Finlândia e da Suécia apoiaram a adesão de ambos os países à Otan, sinalizando uma mudança em suas políticas de décadas de não alinhamento militar. O secretário-geral da Otan, Jens Stoltenberg, afirmou que seria possível permitir que Finlândia e Suécia aderissem à aliança rapidamente.\n(Rob Mudge. Deutsche Welle, 17/05/2022.)\n\nSobre a Otan e as relações internacionais, é CORRETO afirmar que:",
+    "options": [
+      {
+        "id": "a",
+        "text": "A Guerra da Ucrânia teve início após a sinalização de Finlândia e Suécia em aderir à Otan, após pertencerem ao bloco geopolítico russo."
+      },
+      {
+        "id": "b",
+        "text": "A fundação da Otan foi articulada pela Convenção Geral da Organização das Nações Unidas, como a unidade militar da entidade, com objetivos expansionistas."
+      },
+      {
+        "id": "c",
+        "text": "A Otan surge no contexto da Segunda Guerra Mundial, como um produto das articulações do Tratado de Versalhes, buscando solucionar os conflitos bélicos."
+      },
+      {
+        "id": "d",
+        "text": "A Otan foi fundada como uma resposta à institucionalização do Pacto de Varsóvia, que foi articulado no contexto do fim da Segunda Guerra Mundial e início da Guerra Fria."
+      },
+      {
+        "id": "e",
+        "text": "Um dos elementos centrais da tensão entre Rússia e Ucrânia se dá pela disposição da Ucrânia em integrar a Otan e aos interesses geopolíticos do bloco liderado pelos EUA."
+      }
+    ],
+    "correctOptionId": "e",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 14,
+        "url": "/question-media/oficiais/ufjf-2024-d2/p14.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2024_modulo3_dia_2.pdf",
+      "page": 14,
+      "questionNumber": 20
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2024,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2023/12/PROVA-PISM-2024-DIA_2-M%C3%93DULO_III-Saude.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2023/12/GABARITO-PISM-2024-OBJETIVA-D2-P3.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 20
+    },
+    "explanation": "Gabarito oficial: E · UFJF 2024 · Dia 2 · questão 20.\n\nConceito e pré-requisitos\nA Otan nasceu em 1949 para conter a União Soviética. Depois de 1991, continuou e cresceu para o leste. A Rússia vê nisso uma ameaça, e a Ucrânia está no meio da disputa.\n\nResolução por etapas\n1. Identificar dados: O texto dá a data, 1949, e o objetivo: obstáculo à expansão soviética.\n2. Escolher a estratégia: E liga a aliança à guerra atual: a possível entrada da Ucrânia é um dos pontos de tensão com a Rússia.\n3. Aplicar o conceito: Use as datas para testar as outras.\n4. Justificar: A inverte a ordem: Finlândia e Suécia pediram adesão depois da invasão. B: a Otan não é braço da ONU. C: o Tratado de Versalhes é de 1919. D: o Pacto de Varsóvia é de 1955, posterior à Otan.\n5. Conferir: Alternativa E.\n\nPadrão de cobrança e pegadinha\nMarcar D, que troca causa e efeito. Foi o Pacto de Varsóvia que respondeu à Otan, seis anos depois.\n\nRevisão ativa — responda sem consultar\n1. O que mudou para a Otan com o fim da União Soviética?\n2. Por que Finlândia e Suécia abandonaram a neutralidade?\n\nTransferência — Exercício autoral: ponha em ordem: Pacto de Varsóvia, Otan, queda do Muro de Berlim, invasão da Ucrânia.\nCritérios de resposta:\n• Otan (1949), Pacto de Varsóvia (1955).\n• Queda do Muro (1989), invasão da Ucrânia (2022)."
   }
 ]
