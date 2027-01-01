@@ -21,7 +21,7 @@ export function corda(v: Vivo, x0: number, x1: number, o: Partial<OpcoesDoTecido
 /** Bolinhas soltas, postas uma a uma. */
 export function pontos(v: Vivo, n: number, cor: string, r: number, o: Partial<OpcoesDoTecido> = {}) {
   const M = v.muitas(bola(r, 16), { cor, luz: .9, contorno: .5, borda: '#ffffff', relevo: 0, ...o }, n, (_, q) => { q.scale.setScalar(1e-4); }, { ordem: 11 }), q = new THREE.Object3D(); M.frustumCulled = false;
-  return (i: number, p: THREE.Vector3, s = 1) => { q.position.copy(p); q.scale.setScalar(Math.max(1e-4, s)); q.updateMatrix(); M.setMatrixAt(i, q.matrix); M.instanceMatrix.needsUpdate = true; };
+  return Object.assign((i: number, p: THREE.Vector3, s = 1) => { q.position.copy(p); q.scale.setScalar(Math.max(1e-4, s)); q.updateMatrix(); M.setMatrixAt(i, q.matrix); M.instanceMatrix.needsUpdate = true; }, { M });
 }
 /** Superfície de água. `altura` é GLSL: `float altura(vec2 p)`, em coordenadas da própria peça. */
 export function mar(v: Vivo, o: { w: number; d: number; em: readonly [number, number, number]; altura: string; amp: number; uniforms?: Record<string, THREE.IUniform>; cabeca?: string; cor?: string; nx?: number; nz?: number }) {

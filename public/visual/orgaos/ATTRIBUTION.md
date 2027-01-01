@@ -619,3 +619,11 @@ reduzidas (`scripts/reduzir-malha-visual.mjs`).
   (https://sketchfab.com/3d-models/human-flute-v1-1c3c9e1e4e9440fa985ae998b7f01e51).
 - `ambulancia.glb`: "Shvan '92 Ambulance - Low Poly model", de Daniel Zhabotinsky
   (https://sketchfab.com/3d-models/shvan-92-ambulance-low-poly-model-2856dd3c61f940909dced9a5c0379484).
+- `casa-branca.glb`: "Modern Minimalist House", de AVILOV
+  (https://sketchfab.com/3d-models/modern-minimalist-house-57b4a6c1ea5e4f69ad6a82c73d4c6803).
+- `pizza.glb`: "Pizza", de Rigsters
+  (https://sketchfab.com/3d-models/pizza-40d50989fec1460f8838b608d999ccd0).
+- `rosacea.glb`: "Dome window | Stained glass", de lavakongen
+  (https://sketchfab.com/3d-models/dome-window-stained-glass-6eb06f9ea1bf43e78865ef1a030ed4e3).
+- `piramides.glb`: "The Great Pyramid of Giza Egypt", de Chenzoss
+  (https://sketchfab.com/3d-models/the-great-pyramid-of-giza-egypt-99bb947b9a9f4884ba249aec1be779eb).
