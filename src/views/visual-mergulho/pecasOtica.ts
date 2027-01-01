@@ -2,6 +2,7 @@ import * as THREE from 'three';
 import { v3, type Peca, type Vivo } from './vivo';
 import type { OpcoesDoTecido } from './tecido';
 import { criatura } from './pecasGenetica';
+import { olho } from './pecasEncefalo';
 import { placar } from './pecasMecanica';
 
 const { PI, sin, max, min, abs, sqrt, floor } = Math, CIMA = v3(0, 1, 0);
@@ -60,7 +61,7 @@ export function banco(v: Vivo, { tipo, f, em: [X, Y], h, abre = .95, marcas = tr
 /** Feixe paralelo ao eixo que atravessa a lente ou bate no espelho: devolve os caminhos. */
 export const paralelos = (X: number, Y: number, f: number, n: number, abre: number, de: number, ate: number, s = 1) => Array.from({ length: n }, (_, i) => { const y = abre * (i / (n - 1) * 2 - 1), dx = s < 0 ? -Math.sign(f) * (2 * abs(f) - sqrt(max(0, 4 * f * f - y * y))) : 0; return [v3(de, Y + y, 0), v3(X + dx, Y + y, 0), v3(X + s * ate, Y + y - y / f * ate, 0)]; });
 /** Olho visto de lado, olhando para `giro`. */
-export function olhar(v: Vivo, em: [number, number, number], tam: number, giro: number) { return criatura(v, 'olho', tam, { em, gira: [0, giro, 0] }, { relevo: .01, lustro: 1.2 }); }
+export function olhar(v: Vivo, em: [number, number, number], tam: number, giro: number) { return olho(v, tam, { em, gira: [0, giro, 0] }); }
 /** Cota de desenho técnico: barra com pontas e o valor embaixo. */
 export function cota(v: Vivo, textos: readonly string[], cor = '#ffffff', alt = .22, prop = 7) {
   const M = v.muitas(new THREE.BoxGeometry(1, 1, 1), { cor, luz: .9, contorno: 0, relevo: 0 }, 3, () => {}, { ordem: 10 }), T = placar(v, textos, alt, cor, prop), q = new THREE.Object3D();
