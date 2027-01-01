@@ -22,29 +22,14 @@ describe('Esquema de Biotecnologia', () => {
     fireEvent.click(within(bridge).getByRole('button', { name: 'Continuar na leitura' }));
     expect(read).toHaveBeenCalledOnce();
   });
-  it('oferece os assuntos do capítulo sem repetir o laboratório da PCR', () => {
-    render(<VisualArtifact {...props} />);
-    fireEvent.click(screen.getByRole('button', { name: 'Esquema' }));
-    const outline = screen.getByRole('navigation', { name: 'Assuntos do capítulo' });
-    const steps = within(outline).getAllByRole('button');
-    expect(steps).toHaveLength(5);
-    expect(steps[0]).toHaveAttribute('aria-current', 'step');
-    expect(screen.queryByText('Amplificação por PCR')).not.toBeInTheDocument();
-    expect(screen.queryByRole('slider')).not.toBeInTheDocument();
-    expect(screen.queryByText('Resultado do modelo')).not.toBeInTheDocument();
-    fireEvent.click(steps[2]);
-    expect(props.onSelectStep).toHaveBeenCalledWith(2);
-  });
 
-  it('acompanha a etapa da leitura e permite voltar à cena imersiva', async () => {
-    const view = render(<VisualArtifact {...props} />);
-    fireEvent.click(screen.getByRole('button', { name: 'Esquema' }));
-    view.rerender(<VisualArtifact {...props} activeIndex={2} />);
-    expect(within(screen.getByRole('navigation', { name: 'Assuntos do capítulo' })).getAllByRole('button')[2]).toHaveAttribute('aria-current', 'step');
-    fireEvent.click(screen.getByRole('button', { name: 'Cena 3D' }));
-    const cena = await screen.findByRole('region', { name: 'História em cena: Cortar, colar, copiar' }, { timeout: 15_000 });
-    // Aqui o modelo 3D não tem de onde baixar: a tela precisa seguir em texto, e não sumir.
-    expect(await within(cena).findByRole('status')).toHaveTextContent('A história continua completa no texto');
-    expect(screen.queryByRole('navigation', { name: 'Assuntos do capítulo' })).not.toBeInTheDocument();
+  // A cena 3D é o fundo da página, montada por `Visual.tsx`: se voltasse para
+  // dentro do esquema, o capítulo abriria duas vezes na mesma tela.
+  it('mostra só o esquema, sem montar outra cena 3D dentro dele', async () => {
+    const { container } = render(<VisualArtifact {...props} />);
+    expect(await screen.findByRole('slider', {}, { timeout: 15_000 })).toBeInTheDocument();
+    expect(screen.queryByRole('button', { name: 'Cena 3D' })).not.toBeInTheDocument();
+    expect(screen.queryByRole('region', { name: /História em cena/ })).not.toBeInTheDocument();
+    expect(container.querySelector('canvas')).toBeNull();
   }, 20_000);
 });
