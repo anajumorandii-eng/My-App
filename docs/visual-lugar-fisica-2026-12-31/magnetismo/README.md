@@ -31,7 +31,7 @@ com movimento reduzido, e 834×1112 com movimento.
 | Interação | clicar no segundo ponto do trilho | troca de ato em 18 de 18 |
 | Modos | abrir Testar, Reconstruir e voltar a Explorar | funcionam em 18 de 18, sem remontar a cena |
 | Responsividade | largura do documento contra a da janela | 0 vazam de lado, nas 18 medidas |
-| Console | erros e exceções | 24 |
+| Console | erros e exceções | 0 |
 | Rede | respostas locais com status 400 ou maior | 0 |
 
 Navegação por teclado não faz parte dessa medição. TypeScript, testes e build
@@ -41,3 +41,7 @@ rodam no commit final e no CI da PR.
 
 No celular, o texto cobre a parte de baixo da cena. Já era assim nos capítulos
 de Biologia no mesmo formato. O botão Entrar amplia a cena.
+
+`avisosDoServidorDeTeste` guarda avisos do canal de atualização do servidor de
+desenvolvimento: havia outro servidor de captura aberto na mesma porta (24678).
+Não são erros do app, por isso ficam fora de `errosNoConsole`.
