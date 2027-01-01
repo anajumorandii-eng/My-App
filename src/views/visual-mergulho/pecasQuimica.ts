@@ -25,11 +25,15 @@ const EIXO = v3(0, 1, 0), Q = new THREE.Quaternion();
 /** Bastão entre dois pontos. */
 export function bastao(a: THREE.Vector3, b: THREE.Vector3, r: number, lados = 14) { const d = b.clone().sub(a), g = new THREE.CylinderGeometry(r, r, d.length(), lados, 1, true); g.applyQuaternion(Q.setFromUnitVectors(EIXO, d.normalize())); g.translate((a.x + b.x) / 2, (a.y + b.y) / 2, (a.z + b.z) / 2); return g; }
 /** Uma molécula inteira num molde só, com a cor em cada átomo: serve para uma peça ou para mil cópias. `k` aumenta as bolas. */
-export function molecula(atomos: readonly Atomo[], elos: readonly Elo[] = [], k = 1, det = 26) {
+function fazMolecula(atomos: readonly Atomo[], elos: readonly Elo[], k: number, det: number) {
   const P = atomos.map(a => v3(a[1], a[2], a[3])), partes: (readonly [THREE.BufferGeometry, string])[] = atomos.map(([s], i) => { const g = bola(ELEMENTO[s][1] * k, det); g.translate(P[i].x, P[i].y, P[i].z); return [g, ELEMENTO[s][0]] as const; });
   for (const [i, j, n = 1] of elos) { const a = P[i], b = P[j], d = b.clone().sub(a).normalize(), l = (Math.abs(d.z) > .9 ? v3(1, 0, 0) : v3(0, 0, 1)).cross(d).normalize(); for (let m = 0; m < n; m++) { const s = l.clone().multiplyScalar((m - (n - 1) / 2) * .19 * k); partes.push([bastao(a.clone().add(s), b.clone().add(s), (n > 1 ? .055 : .085) * k), '#c4ccd8']); } }
   return molde(partes);
 }
+/** Seis águas numa cena eram seis esculturas iguais: a forma pronta fica guardada, e cada uso leva a sua cópia. */
+const PRONTAS = new Map<string, THREE.BufferGeometry>();
+function guardada(chave: string, faz: () => THREE.BufferGeometry) { let g = PRONTAS.get(chave); if (!g) { if (PRONTAS.size > 40) PRONTAS.delete(PRONTAS.keys().next().value!); PRONTAS.set(chave, g = faz()); } return g.clone(); }
+export const molecula = (atomos: readonly Atomo[], elos: readonly Elo[] = [], k = 1, det = 26) => guardada(JSON.stringify([atomos, elos, k, det]), () => fazMolecula(atomos, elos, k, det));
 export const MOLECULA: OpcoesDoTecido = { ...ATOMO, pintado: true };
 /** Põe uma molécula na cena. */
 export const poeMolecula = (v: Vivo, atomos: readonly Atomo[], elos: readonly Elo[], p: Peca, k = 1, o: Partial<OpcoesDoTecido> = {}) => v.malha(molecula(atomos, elos, k, 40), { ...MOLECULA, ...o }, p);
@@ -76,7 +80,8 @@ export const TETRA = [v3(0, 1, 0), v3(sqrt(8 / 9), -1 / 3, 0), v3(-sqrt(2 / 9), 
  * elétron, azul onde falta. Sai da soma das nuvens dos átomos, então a forma
  * acompanha a molécula. Só serve para molécula pequena, que se vê inteira do centro.
  */
-export function formaDaCarga(atomos: readonly Atomo[], cargas: readonly number[], folga = 1.75, det = 42) {
+export const formaDaCarga = (atomos: readonly Atomo[], cargas: readonly number[], folga = 1.75, det = 42) => guardada(JSON.stringify(['carga', atomos, cargas, folga, det]), () => fazCarga(atomos, cargas, folga, det));
+function fazCarga(atomos: readonly Atomo[], cargas: readonly number[], folga: number, det: number) {
   const P = atomos.map(a => v3(a[1], a[2], a[3])), R = atomos.map(a => ELEMENTO[a[0]][1] * folga), c = P.reduce((s, p) => s.add(p), v3()).divideScalar(P.length), g = bola(1, det), q = g.attributes.position, C = new Float32Array(q.count * 3), d = v3(), x = v3(), cor = new THREE.Color(), VER = new THREE.Color('#ff3a2a'), AZ = new THREE.Color('#2a6aff'), MEIO = new THREE.Color('#a8f0c8');
   const soma = (p: THREE.Vector3) => P.reduce((s, a, i) => s + Math.exp(-2.2 * (p.distanceToSquared(a) / (R[i] * R[i]) - 1)), 0);
   for (let i = 0; i < q.count; i++) { d.fromBufferAttribute(q, i).normalize(); let a = 0, b = 6; for (let k = 0; k < 90; k++) { const r = 6 - k * 6 / 90; if (soma(x.copy(c).addScaledVector(d, r)) >= 1) { a = r; b = r + 6 / 90; break; } } for (let k = 0; k < 12; k++) { const m = (a + b) / 2; if (soma(x.copy(c).addScaledVector(d, m)) >= 1) a = m; else b = m; } x.copy(c).addScaledVector(d, a); q.setXYZ(i, x.x, x.y, x.z); let w = 0, s = 0; P.forEach((p, j) => { const e = Math.exp(-2.6 * p.distanceToSquared(x) / (R[j] * R[j])); w += e; s += e * cargas[j]; }); const k = Math.max(-1, Math.min(1, s / (w + 1e-9))); cor.copy(MEIO).lerp(k < 0 ? VER : AZ, Math.abs(k) ** .8); C.set([cor.r, cor.g, cor.b], i * 3); }
