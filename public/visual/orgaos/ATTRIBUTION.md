@@ -509,3 +509,49 @@ reduzidas (`scripts/reduzir-malha-visual.mjs`).
   (https://sketchfab.com/3d-models/falcon-9-spacex-394f7cf52d124bbd9db69f24d1ff2f08).
 - `astronauta.glb` *: "Astronaut", de Milos Baskic
   (https://sketchfab.com/3d-models/astronaut-90d40d6f856348b889166ad70998cfd5).
+- `lua.glb` *: "moon", de RenderX
+  (https://sketchfab.com/3d-models/moon-26cc0b7878bb4d919b68e2be399db466).
+- `sol.glb` *: "Sun with 2K Textures", de ayushcodemate
+  (https://sketchfab.com/3d-models/sun-with-2k-textures-bac9e8f95040484bb86f1deb9bd6fe95).
+- `futebol.glb` *: "Soccer Ball", de typhomnt
+  (https://sketchfab.com/3d-models/soccer-ball-46c91864ef384158b0078e20bdbfe3e9).
+- `canhao.glb` *: "18th Century Cannon", de LACooper
+  (https://sketchfab.com/3d-models/18th-century-cannon-8131bac3eb5e444584f9868833b209dd).
+- `estacao.glb` *: "ISS", de uperesito
+  (https://sketchfab.com/3d-models/iss-813f5b296e584c26bf386ca39de6c3d4).
+- `satelite.glb` *: "SATRIA-1 Satellite – Indonesia (3D Model)", de Astroregal
+  (https://sketchfab.com/3d-models/satria-1-satellite-indonesia-3d-model-db633e227294400cbc5a837c015cd989).
+- `bilhar-branca.glb` *: "Billiard Balls", de Anthony Yanez
+  (https://sketchfab.com/3d-models/billiard-balls-523ac862d2154a7e8c96b964fb7cb11f).
+- `bilhar-um.glb` *: "Billiard Balls", de Anthony Yanez
+  (https://sketchfab.com/3d-models/billiard-balls-523ac862d2154a7e8c96b964fb7cb11f).
+- `bilhar-dois.glb` *: "Billiard Balls", de Anthony Yanez
+  (https://sketchfab.com/3d-models/billiard-balls-523ac862d2154a7e8c96b964fb7cb11f).
+- `motor.glb` *: "Electric Motor", de Scarecrow_original
+  (https://sketchfab.com/3d-models/electric-motor-66b2ea9eb6e5468d91d814395036a537).
+- `gerador.glb` *: "elwha dame", de Mark.Kent
+  (https://sketchfab.com/3d-models/elwha-dame-5870b082959f425492688032f07992b8).
+- `torre-usina.glb` *: "Nuclear Power Prop Pack", de thomass3278
+  (https://sketchfab.com/3d-models/nuclear-power-prop-pack-f231a3f2040a4ce1b6f426628550ddbc).
+- `eolica.glb` *: "Animated Wind Turbine", de Glowbox 3D
+  (https://sketchfab.com/3d-models/animated-wind-turbine-e0678e6615a74ed29c1376a591262159).
+- `combustivel-nuclear.glb` *: "Nuclear Power Prop Pack", de thomass3278
+  (https://sketchfab.com/3d-models/nuclear-power-prop-pack-f231a3f2040a4ce1b6f426628550ddbc).
+- `painel.glb` *: "Solar Panel", de Harri Snellman
+  (https://sketchfab.com/3d-models/solar-panel-83483a66f8974d7e8f2e7bbde518d606).
+- `navio.glb` *: "Cargo ship", de hungry_drifter
+  (https://sketchfab.com/3d-models/cargo-ship-b7c97df584824ca682d26daabf401f87).
+- `tartaruga.glb` *: "Model 53A - Flatback Sea Turtle", de DigitalLife3D
+  (https://sketchfab.com/3d-models/model-53a-flatback-sea-turtle-442372b7f02b4730882d41d959726156).
+- `ovo-inteiro.glb` *: "Egg", de joe_carrot
+  (https://sketchfab.com/3d-models/egg-c46d64155bae47d4a0888cdfcf8c27dc).
+- `trilho.glb` *: "Railway track train route Railway parts rail", de ahmagh2e
+  (https://sketchfab.com/3d-models/railway-track-train-route-railway-parts-rail-ff61d3a223af4ee3b1e67bbc9c52dbe9).
+- `bomba-de-ar.glb` *: "Bicycle Floor Pump - Free CC0 3D Model", de Horrd
+  (https://sketchfab.com/3d-models/bicycle-floor-pump-free-cc0-3d-model-951678bb4e4145cc94aafddf867c16be).
+- `panela-pressao.glb`: "Pressure Cooker", de GiyoP
+  (https://sketchfab.com/3d-models/pressure-cooker-b19091a1e1f040e08c8ae3641385bc40).
+- `locomotiva.glb` *: "BR 01 german steam locomotive", de Tom Zimmermann
+  (https://sketchfab.com/3d-models/br-01-german-steam-locomotive-cdf7e415aa75441897c0b5dfb384302f).
+- `geladeira.glb`: "Soviet Fridge "ZIL Moskva"", de seenoise
+  (https://sketchfab.com/3d-models/soviet-fridge-zil-moskva-ea1ea4d5847b4550bc58ef4107df6f94).
