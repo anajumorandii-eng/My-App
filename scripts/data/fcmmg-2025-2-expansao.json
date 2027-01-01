@@ -1,0 +1,2859 @@
+[
+ {
+  "number": 1,
+  "topicId": "por_lit_contemporanea",
+  "subject": "Português",
+  "chapter": "Poesia Brasileira Contemporânea",
+  "title": "O corpo sem vergonha",
+  "concept": "Um poema pode dar outro valor a um assunto que a sociedade costuma esconder.",
+  "steps": [
+   "A voz do poema fala da menstruação com naturalidade e chega a chamá-la de bonita.",
+   "Publicidade e meios de comunicação costumam esconder ou disfarçar esse sangue. O poema faz o contrário.",
+   "A cai porque nada no texto fala em idade. B cai porque quem fala é uma mulher, sem ironia masculina.",
+   "C inverte o sentido: o poema celebra o corpo feminino, e não justifica opressão.",
+   "Alternativa D."
+  ],
+  "trap": "Marcar C porque o poema liga a mulher ao corpo. Ligar ao corpo para celebrar não é o mesmo que usar o corpo para diminuir.",
+  "retrieval": [
+   "Que palavra da 1ª estrofe mostra o valor dado à menstruação?",
+   "Quem fala no poema?"
+  ],
+  "transfer": "Exercício autoral: um anúncio mostra um absorvente com líquido azul. O que o poema faria diferente?",
+  "criteria": [
+   "Mostraria o sangue com a cor e o nome dele.",
+   "Trataria o fato como natural."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "A fixação da imagem da mulher madura/idosa estabelece ruptura com o interdito sobre a sexualidade feminina na maturidade."
+   },
+   {
+    "id": "b",
+    "text": "A perspectiva irônica na ótica masculina expõe o erotismo difundido pelas pautas do movimento feminista atual no que diz respeito à fisiologia da mulher."
+   },
+   {
+    "id": "c",
+    "text": "O eu-lírico identifica as mulheres com os seus corpos, aproximando-se dos argumentos do senso comum conservador, justificando a opressão das mulheres através de sua biologia."
+   },
+   {
+    "id": "d",
+    "text": "O tratamento do corpo de maneira natural rompe com os padrões de representação da anatomia feminina comumente presentes na publicidade e nos meios de comunicação de massa."
+   }
+  ],
+  "pages": [
+   3
+  ],
+  "statement": "As questões de 01 a 06 referem-se ao poema “Eu sou uma mulher”, de Marina Colasanti (Rota de Colisão. Rio de Janeiro: Rocco, 1993, p. 24-25). O poema tem direitos autorais e por isso não aparece inteiro aqui. Leia o resumo de cada estrofe, com alguns versos citados:\n\n• 1ª estrofe: a voz do poema se apresenta: “Eu sou uma mulher / que sempre achou bonito / menstruar”.\n• 2ª estrofe: os homens “vertem sangue” por doença, por sangria ou “por punhal cravado”. É uma urgência a estancar, a trancar “no escuro emaranhado / das artérias”.\n• 3ª estrofe: “Em nós / o sangue aflora / como fonte”, “no côncavo do corpo”; é “olho-d’água escarlate” e cetim encharcado.\n• 4ª estrofe: o sangue delas se dá de mão beijada e se entrega ao tempo, como chuva ou vento.\n• 5ª estrofe: o sangue masculino tinge as armas e o mar, “empapa o chão / dos campos de batalha”, respinga nas bandeiras e mancha a história.\n• 6ª estrofe: o delas é colhido em panos brancos, escorre pelas coxas e “benze o leito”. É um sangrar manso, sem grito, “que anuncia / a ciranda da fêmea”.\n• 7ª estrofe: a voz repete a apresentação e conclui: há um sangue “que corre para a Morte” e o delas “se entrega para a Lua”.\n\nAssinale a alternativa com o comentário que se ajusta CORRETAMENTE ao poema de Marina Colasanti.",
+  "statementComplete": true
+ },
+ {
+  "number": 2,
+  "topicId": "por_texto",
+  "subject": "Português",
+  "chapter": "Figuras de Linguagem",
+  "title": "A roda e a Lua",
+  "concept": "Metáfora é usar uma coisa no lugar de outra com a qual ela se parece.",
+  "steps": [
+   "O comando pede dois pares: círculos de mulheres e ciclo menstrual.",
+   "Ciranda é dança de roda, feita em círculo e de mãos dadas. O poema fala na “ciranda da fêmea”.",
+   "A Lua muda em fases que se repetem em cerca de 29 dias, perto da duração do ciclo menstrual.",
+   "Chuva e vento indicam entrega. Bandeiras e punhal pertencem ao sangue dos homens.",
+   "Alternativa A."
+  ],
+  "trap": "Escolher “fonte” ou “olho-d’água” porque lembram o sangue. Eles falam do fluxo, e não do círculo nem do ciclo.",
+  "retrieval": [
+   "Por que a ciranda lembra um círculo de mulheres?",
+   "O que a Lua e a menstruação têm em comum?"
+  ],
+  "transfer": "Exercício autoral: em “a maré do meu corpo sobe todo mês”, que semelhança sustenta a metáfora?",
+  "criteria": [
+   "A repetição regular.",
+   "Maré e ciclo vão e voltam."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "Ciranda e Lua."
+   },
+   {
+    "id": "b",
+    "text": "Chuva e Vento."
+   },
+   {
+    "id": "c",
+    "text": "Fonte e Bandeiras."
+   },
+   {
+    "id": "d",
+    "text": "Punhal e Olho-d’água."
+   }
+  ],
+  "pages": [
+   3,
+   4
+  ],
+  "statement": "As questões de 01 a 06 referem-se ao poema “Eu sou uma mulher”, de Marina Colasanti (Rota de Colisão. Rio de Janeiro: Rocco, 1993, p. 24-25). O poema tem direitos autorais e por isso não aparece inteiro aqui. Leia o resumo de cada estrofe, com alguns versos citados:\n\n• 1ª estrofe: a voz do poema se apresenta: “Eu sou uma mulher / que sempre achou bonito / menstruar”.\n• 2ª estrofe: os homens “vertem sangue” por doença, por sangria ou “por punhal cravado”. É uma urgência a estancar, a trancar “no escuro emaranhado / das artérias”.\n• 3ª estrofe: “Em nós / o sangue aflora / como fonte”, “no côncavo do corpo”; é “olho-d’água escarlate” e cetim encharcado.\n• 4ª estrofe: o sangue delas se dá de mão beijada e se entrega ao tempo, como chuva ou vento.\n• 5ª estrofe: o sangue masculino tinge as armas e o mar, “empapa o chão / dos campos de batalha”, respinga nas bandeiras e mancha a história.\n• 6ª estrofe: o delas é colhido em panos brancos, escorre pelas coxas e “benze o leito”. É um sangrar manso, sem grito, “que anuncia / a ciranda da fêmea”.\n• 7ª estrofe: a voz repete a apresentação e conclui: há um sangue “que corre para a Morte” e o delas “se entrega para a Lua”.\n\nLeia o comentário da professora Tássia Tavares de Oliveira, estudiosa da poesia de Marina Colasanti.\n\n“O conhecimento do Sagrado Feminino é ancestralmente adquirido em círculos de mulheres, através do compartilhamento de suas próprias experiências e observações do corpo, ciclo menstrual, gravidez, etc. em equilíbrio com a natureza.” OLIVEIRA, Tássia Tavares de. Corpo e erotismo na poética colasantiana. Disponível em: https://periodicos. ufpb.br/ojs/index.php/artemis/article/view/37731/19255. Acesso em: 18 mar. 2025.\n\nAs metáforas presentes no poema, associadas aos círculos de mulheres e ciclo menstrual, são, respectivamente:",
+  "statementComplete": true
+ },
+ {
+  "number": 3,
+  "topicId": "por_lit_contemporanea",
+  "subject": "Português",
+  "chapter": "Poesia Brasileira Contemporânea",
+  "title": "Um sangue para a vida, outro para a morte",
+  "concept": "A antítese põe lado a lado duas ideias opostas.",
+  "steps": [
+   "Anote onde cada sangue aparece.",
+   "O dos homens vem da doença, do punhal e da guerra. No fim, ele “corre para a Morte”.",
+   "O das mulheres é fonte, olho-d’água e chuva: imagens de nascimento e de água que dá vida.",
+   "A e D trazem cólica e vergonha, que não aparecem no poema. B erra porque o sangue dos homens é justamente o que precisa ser estancado.",
+   "Alternativa C."
+  ],
+  "trap": "Marcar D por conhecer a ideia de honra na batalha. O poema diz que esse sangue mancha a história.",
+  "retrieval": [
+   "Que imagens ligam o sangue feminino à vida?",
+   "Que verso liga o masculino à morte?"
+  ],
+  "transfer": "Exercício autoral: ache a antítese em “um rio que afoga, um rio que alimenta”.",
+  "criteria": [
+   "Afogar e alimentar.",
+   "A mesma palavra, “rio”, recebe dois sentidos opostos."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "o sangue da mulher é indesejável, causando cólicas, e o do homem é valorizado."
+   },
+   {
+    "id": "b",
+    "text": "o ciclo menstrual carece de cuidados e a sangria masculina prescinde de cuidados."
+   },
+   {
+    "id": "c",
+    "text": "o sangramento feminino possui ligação com a vida, e o masculino associa-se à morte."
+   },
+   {
+    "id": "d",
+    "text": "o fluxo sanguíneo feminino causa vergonha devido aos transtornos e o sangue derramado nas batalhas é motivo de honra."
+   }
+  ],
+  "pages": [
+   3,
+   4
+  ],
+  "statement": "As questões de 01 a 06 referem-se ao poema “Eu sou uma mulher”, de Marina Colasanti (Rota de Colisão. Rio de Janeiro: Rocco, 1993, p. 24-25). O poema tem direitos autorais e por isso não aparece inteiro aqui. Leia o resumo de cada estrofe, com alguns versos citados:\n\n• 1ª estrofe: a voz do poema se apresenta: “Eu sou uma mulher / que sempre achou bonito / menstruar”.\n• 2ª estrofe: os homens “vertem sangue” por doença, por sangria ou “por punhal cravado”. É uma urgência a estancar, a trancar “no escuro emaranhado / das artérias”.\n• 3ª estrofe: “Em nós / o sangue aflora / como fonte”, “no côncavo do corpo”; é “olho-d’água escarlate” e cetim encharcado.\n• 4ª estrofe: o sangue delas se dá de mão beijada e se entrega ao tempo, como chuva ou vento.\n• 5ª estrofe: o sangue masculino tinge as armas e o mar, “empapa o chão / dos campos de batalha”, respinga nas bandeiras e mancha a história.\n• 6ª estrofe: o delas é colhido em panos brancos, escorre pelas coxas e “benze o leito”. É um sangrar manso, sem grito, “que anuncia / a ciranda da fêmea”.\n• 7ª estrofe: a voz repete a apresentação e conclui: há um sangue “que corre para a Morte” e o delas “se entrega para a Lua”.\n\nNo contraponto entre os gêneros feminino x masculino, o poema deixa explícito que:",
+  "statementComplete": true
+ },
+ {
+  "number": 4,
+  "topicId": "por_norma_culta",
+  "subject": "Português",
+  "chapter": "Pronomes",
+  "title": "De “eu” para “nós”",
+  "concept": "O pronome “nós” inclui quem fala e um grupo.",
+  "steps": [
+   "O poema começa em “eu” e passa a “em nós”.",
+   "Com isso, a voz deixa de falar só de si e fala por todas as mulheres.",
+   "O que as reúne ali é a menstruação, um fato do corpo.",
+   "A e C supõem um recado aos homens, e D supõe superioridade. O poema compara, mas não manda recado nem se põe acima.",
+   "Alternativa B."
+  ],
+  "trap": "Achar que o plural é só variação de estilo. Trocar a pessoa muda quem está falando.",
+  "retrieval": [
+   "Quem cabe no “nós” do poema?",
+   "O que se perderia se o poema ficasse todo em “eu”?"
+  ],
+  "transfer": "Exercício autoral: “Eu acordo cedo. Nós, da periferia, acordamos cedo.” O que o “nós” acrescenta?",
+  "criteria": [
+   "Mostra que a experiência é de um grupo.",
+   "Diz qual é o grupo."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "mostrar aos homens o poder das mulheres, exibindo o fluxo sanguíneo que as diferencia."
+   },
+   {
+    "id": "b",
+    "text": "unir as mulheres sob uma mesma categoria, elegendo a menstruação como fator biológico que as agrega."
+   },
+   {
+    "id": "c",
+    "text": "chamar a atenção do leitor masculino, descrevendo a menstruação como fenômeno biológico natural."
+   },
+   {
+    "id": "d",
+    "text": "despertar nas mulheres um sentimento de superioridade, provocando nelas a conscientização da menstruação."
+   }
+  ],
+  "pages": [
+   4
+  ],
+  "statement": "As questões de 01 a 06 referem-se ao poema “Eu sou uma mulher”, de Marina Colasanti (Rota de Colisão. Rio de Janeiro: Rocco, 1993, p. 24-25). O poema tem direitos autorais e por isso não aparece inteiro aqui. Leia o resumo de cada estrofe, com alguns versos citados:\n\n• 1ª estrofe: a voz do poema se apresenta: “Eu sou uma mulher / que sempre achou bonito / menstruar”.\n• 2ª estrofe: os homens “vertem sangue” por doença, por sangria ou “por punhal cravado”. É uma urgência a estancar, a trancar “no escuro emaranhado / das artérias”.\n• 3ª estrofe: “Em nós / o sangue aflora / como fonte”, “no côncavo do corpo”; é “olho-d’água escarlate” e cetim encharcado.\n• 4ª estrofe: o sangue delas se dá de mão beijada e se entrega ao tempo, como chuva ou vento.\n• 5ª estrofe: o sangue masculino tinge as armas e o mar, “empapa o chão / dos campos de batalha”, respinga nas bandeiras e mancha a história.\n• 6ª estrofe: o delas é colhido em panos brancos, escorre pelas coxas e “benze o leito”. É um sangrar manso, sem grito, “que anuncia / a ciranda da fêmea”.\n• 7ª estrofe: a voz repete a apresentação e conclui: há um sangue “que corre para a Morte” e o delas “se entrega para a Lua”.\n\nObserve os versos a seguir.\n\n“Eu sou uma mulher / que sempre achou bonito / menstruar.”\n\n“Em nós / o sangue aflora / como fonte [...]”\n\nA mudança no poema do pronome da primeira pessoa do singular para a primeira pessoa do plural se justifica devido à tentativa de:",
+  "statementComplete": true
+ },
+ {
+  "number": 5,
+  "topicId": "por_norma_culta",
+  "subject": "Português",
+  "chapter": "O Léxico em Contexto: Variadas Possibilidades Semânticas",
+  "title": "Verter e aflorar",
+  "concept": "Dois verbos podem indicar o mesmo fato com valores diferentes.",
+  "steps": [
+   "“Verter sangue” lembra derramar e perder. Vem junto de doença e de punhal.",
+   "“Aflorar” é surgir na superfície e traz a palavra “flor” dentro dele. Vem junto de fonte.",
+   "Então um verbo tem carga negativa e o outro, positiva.",
+   "B falha porque há adjetivos também na parte dos homens (“rubra urgência”, “escuro emaranhado”). C e D falham porque som e ritmo não separam as duas partes desse jeito.",
+   "Alternativa A."
+  ],
+  "trap": "Marcar D ao ouvir a repetição de sons na parte feminina. O enunciado pede um aspecto de sentido, e não de som.",
+  "retrieval": [
+   "Que palavras acompanham cada verbo?",
+   "O que significa “em detrimento de”?"
+  ],
+  "transfer": "Exercício autoral: compare “a casa exala perfume” e “a casa fede”. O que muda?",
+  "criteria": [
+   "O fato é o mesmo: há cheiro.",
+   "O primeiro verbo valoriza e o segundo reprova."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "A diferença entre os verbos verter e aflorar, com a positividade deste em detrimento daquele."
+   },
+   {
+    "id": "b",
+    "text": "A adjetivação intensa empregada nas características femininas e a substantivação nos aspectos masculinos."
+   },
+   {
+    "id": "c",
+    "text": "A sonoridade advinda das rimas nas referências femininas e o despojamento rítmico em relação aos homens."
+   },
+   {
+    "id": "d",
+    "text": "A recorrência do uso das aliterações, presentes no trecho sobre a mulher, e ausentes na parte concernente ao homem."
+   }
+  ],
+  "pages": [
+   3,
+   5
+  ],
+  "statement": "As questões de 01 a 06 referem-se ao poema “Eu sou uma mulher”, de Marina Colasanti (Rota de Colisão. Rio de Janeiro: Rocco, 1993, p. 24-25). O poema tem direitos autorais e por isso não aparece inteiro aqui. Leia o resumo de cada estrofe, com alguns versos citados:\n\n• 1ª estrofe: a voz do poema se apresenta: “Eu sou uma mulher / que sempre achou bonito / menstruar”.\n• 2ª estrofe: os homens “vertem sangue” por doença, por sangria ou “por punhal cravado”. É uma urgência a estancar, a trancar “no escuro emaranhado / das artérias”.\n• 3ª estrofe: “Em nós / o sangue aflora / como fonte”, “no côncavo do corpo”; é “olho-d’água escarlate” e cetim encharcado.\n• 4ª estrofe: o sangue delas se dá de mão beijada e se entrega ao tempo, como chuva ou vento.\n• 5ª estrofe: o sangue masculino tinge as armas e o mar, “empapa o chão / dos campos de batalha”, respinga nas bandeiras e mancha a história.\n• 6ª estrofe: o delas é colhido em panos brancos, escorre pelas coxas e “benze o leito”. É um sangrar manso, sem grito, “que anuncia / a ciranda da fêmea”.\n• 7ª estrofe: a voz repete a apresentação e conclui: há um sangue “que corre para a Morte” e o delas “se entrega para a Lua”.\n\nReleia o seguinte trecho do poema:\n\n“Os homens vertem sangue / por doença / sangria / ou por punhal cravado, / rubra urgência / a estancar [...] / no escuro emaranhado / das artérias.”\n\n“Em nós / o sangue aflora / como fonte [...]”\n\nAssinale a alternativa CORRETA em que se explica um aspecto semântico e significativo dos versos acima.",
+  "statementComplete": true
+ },
+ {
+  "number": 6,
+  "topicId": "por_sintaxe",
+  "subject": "Português",
+  "chapter": "Funções Sintáticas Nominais e Vocativo",
+  "title": "O chão de onde?",
+  "concept": "Adjunto adnominal é o termo que caracteriza um substantivo.",
+  "steps": [
+   "Natureza adjetiva quer dizer: o termo acompanha um substantivo.",
+   "Em D, “dos campos de batalha” diz qual chão: “o chão dos campos de batalha”. Liga-se ao substantivo “chão”.",
+   "Em A, “por punhal cravado” dá a causa de verter. Liga-se ao verbo.",
+   "Em B, “no escuro emaranhado” diz onde trancar; em C, “no côncavo do corpo” diz onde aflora. São adverbiais.",
+   "Alternativa D."
+  ],
+  "trap": "Confundir as preposições: “de” costuma ligar a um nome, mas é preciso conferir a palavra a que o termo se prende.",
+  "retrieval": [
+   "A que palavra se prende “dos campos de batalha”?",
+   "Que pergunta mostra que “no côncavo do corpo” é adverbial?"
+  ],
+  "transfer": "Exercício autoral: em “bebi a água do poço no quintal”, qual termo é adjetivo e qual é adverbial?",
+  "criteria": [
+   "“Do poço” caracteriza a água.",
+   "“No quintal” diz onde bebi."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "ou por punhal cravado (2ª estrofe)."
+   },
+   {
+    "id": "b",
+    "text": "no escuro emaranhado (2ª estrofe)."
+   },
+   {
+    "id": "c",
+    "text": "no côncavo do corpo (3ª estrofe)."
+   },
+   {
+    "id": "d",
+    "text": "dos campos de batalha (5ª estrofe)."
+   }
+  ],
+  "pages": [
+   3,
+   5
+  ],
+  "statement": "As questões de 01 a 06 referem-se ao poema “Eu sou uma mulher”, de Marina Colasanti (Rota de Colisão. Rio de Janeiro: Rocco, 1993, p. 24-25). O poema tem direitos autorais e por isso não aparece inteiro aqui. Leia o resumo de cada estrofe, com alguns versos citados:\n\n• 1ª estrofe: a voz do poema se apresenta: “Eu sou uma mulher / que sempre achou bonito / menstruar”.\n• 2ª estrofe: os homens “vertem sangue” por doença, por sangria ou “por punhal cravado”. É uma urgência a estancar, a trancar “no escuro emaranhado / das artérias”.\n• 3ª estrofe: “Em nós / o sangue aflora / como fonte”, “no côncavo do corpo”; é “olho-d’água escarlate” e cetim encharcado.\n• 4ª estrofe: o sangue delas se dá de mão beijada e se entrega ao tempo, como chuva ou vento.\n• 5ª estrofe: o sangue masculino tinge as armas e o mar, “empapa o chão / dos campos de batalha”, respinga nas bandeiras e mancha a história.\n• 6ª estrofe: o delas é colhido em panos brancos, escorre pelas coxas e “benze o leito”. É um sangrar manso, sem grito, “que anuncia / a ciranda da fêmea”.\n• 7ª estrofe: a voz repete a apresentação e conclui: há um sangue “que corre para a Morte” e o delas “se entrega para a Lua”.\n\nAssinale a alternativa CORRETA que apresenta o verso cuja função é de natureza adjetiva.",
+  "statementComplete": true
+ },
+ {
+  "number": 8,
+  "topicId": "por_red_estrutura_coesao",
+  "subject": "Português",
+  "chapter": "Recursos de Coesão Sequencial no Texto Dissertativo",
+  "title": "Não apenas isto, mas aquilo",
+  "concept": "Os conectivos mostram que relação existe entre duas ideias.",
+  "steps": [
+   "“Não apenas... mas” soma dois argumentos: obrigação moral e estratégia de segurança. Os dois defendem cuidar da saúde mental.",
+   "Por isso D está certa: ligam argumentos para a mesma conclusão.",
+   "“Portanto” conclui, e não exemplifica. “Também” acrescenta, e não conclui.",
+   "“Por isso” apresenta a consequência do que foi dito. C diz que ele introduz a causa.",
+   "Alternativa D."
+  ],
+  "trap": "Ler o “mas” de D como oposição. Depois de “não apenas”, ele soma.",
+  "retrieval": [
+   "Que outro par de conectivos faria o mesmo papel de “não apenas... mas”?",
+   "Qual é a diferença entre “porque” e “por isso”?"
+  ],
+  "transfer": "Exercício autoral: complete com soma: “O projeto é ___ barato, ___ rápido”.",
+  "criteria": [
+   "“Não só... mas também”.",
+   "As duas qualidades apoiam o projeto."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "“PORTANTO, cuidar da saúde mental desses profissionais não é apenas uma questão de bem-estar pessoal [...].” – Especifica ou exemplifica o que foi dito anteriormente."
+   },
+   {
+    "id": "b",
+    "text": "“A pressão para cumprir prazos e a necessidade de manter a concentração durante as viagens TAMBÉM contribuem para o estresse e a ansiedade.” – Marca uma relação de conclusão."
+   },
+   {
+    "id": "c",
+    "text": "“POR ISSO, é fundamental que o setor logístico cuide da saúde mental dos caminhoneiros [...]” – Introduz uma explicação ou justificativa ao que foi dito no enunciado anterior de um texto."
+   },
+   {
+    "id": "d",
+    "text": "“[...] NÃO APENAS como uma obrigação moral, MAS como uma medida estratégica para a segurança e a eficiência das operações.” – Ligam argumentos em favor de uma mesma conclusão."
+   }
+  ],
+  "pages": [
+   6,
+   7
+  ],
+  "statement": "A importância da saúde mental nas estradas\n\nA saúde mental desempenha um papel vital na qualidade de vida de qualquer profissional, e para os caminhoneiros essa questão é ainda mais crítica. A natureza do trabalho, que muitas vezes envolve longas horas na estrada, pode levar ao isolamento e à solidão, afetando o bem-estar emocional. A pressão para cumprir prazos e a necessidade de manter a concentração durante as viagens também contribuem para o estresse e a ansiedade. Portanto, cuidar da saúde mental desses profissionais não é apenas uma questão de bem-estar pessoal; também é um aspecto essencial para garantir a segurança nas estradas. Motoristas que não estão mentalmente saudáveis podem enfrentar dificuldades de concentração, aumentando o risco de acidentes.\n\nPor isso, é fundamental que o setor logístico cuide da saúde mental dos caminhoneiros, não apenas como uma obrigação moral, mas como uma medida estratégica para a segurança e a eficiência das operações.\n\n(Claro Transportes e Logística. Caminhoneiros e Saúde Mental no Trabalho. Acesso em: 13 mar. 2025.)\n\nSegundo Fiorin, “consideramos como elementos de coesão todas as palavras ou expressões que servem para estabelecer elos, para criar relações entre segmentos do discurso”.\n\n(FIORIN, José Luiz; PLATÃO, Francisco. Para entender o texto. São Paulo: Ática, 1999.)\n\nAssinale a alternativa que apresenta a função CORRETA do(s) elemento(s) de coesão destacado(s) (aqui, em maiúsculas).",
+  "statementComplete": true
+ },
+ {
+  "number": 9,
+  "topicId": "por_lit_contemporanea",
+  "subject": "Português",
+  "chapter": "Prosa Brasileira: 1960-1980",
+  "title": "A história que fica no meio",
+  "concept": "Um narrador pode começar um caso, interromper e só terminar bem depois.",
+  "steps": [
+   "Jorge conta a viagem e, no meio dela, lembra outras histórias.",
+   "A da mulher que se senta à frente dele fica suspensa. O leitor só sabe como termina no fim do livro.",
+   "C exagera: o centro da narrativa é o trabalho de trazer os caminhões.",
+   "D cai pela palavra “apenas”, porque o episódio volta e fecha o livro. A cai porque Jorge fala a um ouvinte sem nome, e Mário é o patrão dele.",
+   "Alternativa B."
+  ],
+  "trap": "Marcar D porque o livro tem mesmo várias histórias menores. Esta se liga ao desfecho.",
+  "retrieval": [
+   "A quem Jorge conta a história?",
+   "Que efeito tem deixar um caso sem fim por tantas páginas?"
+  ],
+  "transfer": "Exercício autoral: um narrador diz “mas isso eu conto depois”. O que ele ganha com isso?",
+  "criteria": [
+   "Prende o leitor pela curiosidade.",
+   "Dá peso ao final."
+  ],
+  "difficulty": "hard",
+  "options": [
+   {
+    "id": "a",
+    "text": "Jorge confessa ao amigo Mário que sua vida amorosa era repleta de incidentes."
+   },
+   {
+    "id": "b",
+    "text": "o protagonista refere-se a um episódio cujo desfecho é revelado no fim da narrativa."
+   },
+   {
+    "id": "c",
+    "text": "o caráter sexual tem lugar proeminente ao longo do relato, em função das caronas que o motorista dá."
+   },
+   {
+    "id": "d",
+    "text": "a passagem é apenas uma das narrativas secundárias, à maneira de histórias que se cruzam no livro."
+   }
+  ],
+  "pages": [
+   7
+  ],
+  "statement": "As questões de 09 a 12 referem-se à obra literária indicada para este vestibular: Jorge, um brasileiro, de Oswaldo França Júnior.\n\nLeia o trecho abaixo de Jorge, um brasileiro.\n\n... Você sabe como é. E ela se sentou na minha frente e cruzou as pernas.” JÚNIOR, Oswaldo França. Jorge, um brasileiro. 14 ed. Rio de Janeiro: Nova Fronteira, 2024, p. 25.\n\nCom base nesse fragmento, tendo em vista o enredo do livro, é CORRETO afirmar:",
+  "statementComplete": true
+ },
+ {
+  "number": 10,
+  "topicId": "por_lit_contemporanea",
+  "subject": "Português",
+  "chapter": "Prosa Brasileira: 1960-1980",
+  "title": "Um motorista que conta conversando",
+  "concept": "Oralidade é a marca da fala dentro do texto escrito.",
+  "steps": [
+   "O livro é a fala de Jorge a alguém: “Você sabe como é”.",
+   "Uma lembrança puxa a outra, e a narração segue esse vaivém com ritmo rápido.",
+   "A cai: há estradas, cidades e épocas diferentes. B cai: só Jorge narra, do começo ao fim.",
+   "C cai: o autor foi piloto da Aeronáutica, e o personagem é caminhoneiro.",
+   "Alternativa D."
+  ],
+  "trap": "Achar que narrador em primeira pessoa é sempre o autor contando a própria vida.",
+  "retrieval": [
+   "Que expressão do trecho da questão 9 mostra conversa com um ouvinte?",
+   "O que quer dizer foco narrativo?"
+  ],
+  "transfer": "Exercício autoral: passe “Dirigi-me ao local” para a fala de Jorge.",
+  "criteria": [
+   "“Aí eu fui até lá, sabe?”",
+   "A frase fica curta e chama o ouvinte."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "Unidade de tempo, espaço e ação, à maneira das obras de tradição dramática."
+   },
+   {
+    "id": "b",
+    "text": "Multiplicidade do foco narrativo com permuta do ponto de vista ao longo dos capítulos."
+   },
+   {
+    "id": "c",
+    "text": "Narrativa constituída de matéria claramente autobiográfica, sendo difícil distinguir a ficção da realidade."
+   },
+   {
+    "id": "d",
+    "text": "Agilidade da narrativa, cujo estilo é marcado pela oralidade, acompanhando o fluxo de lembranças do narrador."
+   }
+  ],
+  "pages": [
+   7
+  ],
+  "statement": "As questões de 09 a 12 referem-se à obra literária indicada para este vestibular: Jorge, um brasileiro, de Oswaldo França Júnior.\n\nAssinale a alternativa CORRETA a respeito do romance Jorge, um brasileiro, de Oswaldo França Júnior.",
+  "statementComplete": true
+ },
+ {
+  "number": 11,
+  "topicId": "por_lit_contemporanea",
+  "subject": "Português",
+  "chapter": "Prosa Brasileira: 1960-1980",
+  "title": "Sempre uma doença para contar",
+  "concept": "Para reconhecer um tipo de personagem, procure o hábito, e não um fato isolado.",
+  "steps": [
+   "O texto define o hipocondríaco: alguém que vive preocupado com a saúde e acredita estar doente, mesmo sem sinais.",
+   "Em A, Jorge corta a conversa antes que o outro comece a falar de doença ou a reclamar de dor. Isso mostra que ele faz isso sempre.",
+   "B traz febre e tosse, que são sinais reais. C fala de alguém que parecia doente, sem queixa dele.",
+   "D trata de mordida de cachorro.",
+   "Alternativa A."
+  ],
+  "trap": "Marcar B ou C porque citam doença. A hipocondria é a preocupação sem sinal claro.",
+  "retrieval": [
+   "Que palavra do texto separa hipocondria de doença real?",
+   "Por que Jorge tem pressa em interromper?"
+  ],
+  "transfer": "Exercício autoral: “Espirrou uma vez e já fez o testamento.” Há hipocondria?",
+  "criteria": [
+   "Sim, com exagero cômico.",
+   "A reação é muito maior que o sinal."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "“– Onde está o Luís? – perguntei interrompendo o seu entusiasmo e antes que começasse a falar de alguma doença, ou reclamar de alguma dor.”"
+   },
+   {
+    "id": "b",
+    "text": "“Os outros, os de ‘peito fraco’, não podiam fazer aquele serviço porque ficavam tossindo e tinham febre.”"
+   },
+   {
+    "id": "c",
+    "text": "“Fiquei sem saber se tomava café ou não, porque o homem parecia doente.”"
+   },
+   {
+    "id": "d",
+    "text": "“E me perguntou: – Não morderam você quando entrou?”"
+   }
+  ],
+  "pages": [
+   7,
+   8
+  ],
+  "statement": "As questões de 09 a 12 referem-se à obra literária indicada para este vestibular: Jorge, um brasileiro, de Oswaldo França Júnior.\n\nLeia o texto abaixo e responda ao que se pede.\n\n“Na hipocondria, o paciente tende a sentir muita ansiedade e nervosismo em relação à saúde de seu corpo físico. Um paciente com hipocondria crê que sofre de doenças sérias, mesmo sem apresentar sintomas ou sinais claros que indiquem que aquela condição pode estar afetando seu organismo.” Disponível em: https://www.rededorsaoluiz.com.br/doencas/hipocondria. Acesso em: 31 mar. 2025.\n\nAssinale a passagem de Jorge, um brasileiro, em que se pode detectar referência a um hipocondríaco.",
+  "statementComplete": true
+ },
+ {
+  "number": 12,
+  "topicId": "por_norma_culta",
+  "subject": "Português",
+  "chapter": "Variação Linguística",
+  "title": "Unha de fome",
+  "concept": "Expressão popular tem sentido próprio, que não sai da soma das palavras.",
+  "steps": [
+   "Teste cada explicação dentro da frase.",
+   "“Unha de fome” é quem não solta dinheiro. Combina com “não perdoava nada”: sovina.",
+   "“Aguentar a mão” é ter paciência. “Corpo mole” é falta de vontade de ajudar, e não doença.",
+   "“Pau de arara” ali é o migrante nordestino, levado em caminhão. O nome do instrumento de tortura é outro uso.",
+   "Alternativa B."
+  ],
+  "trap": "Marcar D porque “pau de arara” também é tortura. O contexto fala de quem é “cantador ou ladrão”, ou seja, de pessoas.",
+  "retrieval": [
+   "Como o resto da frase ajuda a entender “unha de fome”?",
+   "Por que o contexto decide o sentido de “pau de arara”?"
+  ],
+  "transfer": "Exercício autoral: explique “ele deu no pé quando a conta chegou”.",
+  "criteria": [
+   "Foi embora depressa.",
+   "O contexto da conta mostra a fuga."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "“E falou para eu ‘aguentar a mão’, que no fim, ‘a coisa sempre melhora’” – confessar o próprio erro."
+   },
+   {
+    "id": "b",
+    "text": "“Além do mais, esse sócio do sr. Mário era um UNHA DE FOME que perdoava nada”. – sovina, mesquinho."
+   },
+   {
+    "id": "c",
+    "text": "“Eu estava sentindo que o ‘seu’ Alcindo estava de CORPO MOLE, e você sabe como é, ele era estabelecido ali.” – debilitado, doentio."
+   },
+   {
+    "id": "d",
+    "text": "“O Celso me disse que eles tinham as mãos finas e que PAU DE ARARA era cantador ou ladrão.” – instrumento de tortura, usado pela repressão."
+   }
+  ],
+  "pages": [
+   7,
+   8
+  ],
+  "statement": "As questões de 09 a 12 referem-se à obra literária indicada para este vestibular: Jorge, um brasileiro, de Oswaldo França Júnior.\n\nUm dos aspectos nitidamente brasileiros presentes no romance de Oswaldo França Júnior está na linguagem, repleta de expressões populares.\n\nAssinale a alternativa em que foi feita CORRETAMENTE a explicação de tais expressões, consoante ao contexto em que aparecem.",
+  "statementComplete": true
+ },
+ {
+  "number": 13,
+  "topicId": "ing_01",
+  "subject": "Inglês",
+  "chapter": "Text Comprehension: Calories and Energy",
+  "title": "What makes life better",
+  "concept": "Scanning é procurar no texto um dado específico.",
+  "steps": [
+   "Procure a frase com “key determinants included”.",
+   "Ela lista: “access to quality healthcare, environmental conditions, educational opportunities, and financial stability”.",
+   "A letra A repete o primeiro item da lista.",
+   "População, lazer e tecnologia não aparecem no texto.",
+   "Alternativa A."
+  ],
+  "trap": "Marcar C por causa da ilustração do parque. A pergunta é sobre o que a pesquisa destacou.",
+  "retrieval": [
+   "What does “well-being” mean?",
+   "Quais são os outros fatores da lista?"
+  ],
+  "transfer": "Exercício autoral: “Key factors included sleep and diet.” Which factor is mentioned: sleep or income?",
+  "criteria": [
+   "Sleep.",
+   "“Income” não está na frase."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "access to quality healthcare."
+   },
+   {
+    "id": "b",
+    "text": "access to population growth."
+   },
+   {
+    "id": "c",
+    "text": "access to recreational activities."
+   },
+   {
+    "id": "d",
+    "text": "access to technological advancements."
+   }
+  ],
+  "pages": [
+   9
+  ],
+  "statement": "Read the text and answer the questions from 13 to 14. (A prova traz também uma ilustração: um parque cheio de famílias, com prédios ao fundo. Ela não é necessária para responder.)\n\nIn the Global Quality of Life Survey 2022, several factors influencing individual and community well-being were analyzed. Key determinants included access to quality healthcare, environmental conditions, educational opportunities, and financial stability. The report emphasized that a balanced combination of these factors leads to higher life satisfaction and societal progress.\n\nIdentify the factor that is highlighted in the Global Quality of Life Survey 2022 as a key component for enhancing life satisfaction:",
+  "statementComplete": true
+ },
+ {
+  "number": 14,
+  "topicId": "ing_01",
+  "subject": "Inglês",
+  "chapter": "Text Comprehension: Taxonomy and Terminology",
+  "title": "Counting “these”",
+  "concept": "“These” retoma algo que já foi dito.",
+  "steps": [
+   "A última frase diz “a balanced combination of these factors”.",
+   "“These factors” volta aos determinantes da frase anterior.",
+   "Conte: saúde de qualidade, condições ambientais, oportunidades de educação e estabilidade financeira.",
+   "São quatro.",
+   "Alternativa C."
+  ],
+  "trap": "Contar “healthcare” e “quality” como dois itens. “Quality healthcare” é um só: saúde de qualidade.",
+  "retrieval": [
+   "Qual frase traz os itens retomados?",
+   "Como a vírgula ajuda na contagem?"
+  ],
+  "transfer": "Exercício autoral: “We sell tea, coffee and juice. These drinks are fresh.” How many drinks?",
+  "criteria": [
+   "Three.",
+   "“These drinks” retoma a lista toda."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "two key determinants."
+   },
+   {
+    "id": "b",
+    "text": "three key determinants."
+   },
+   {
+    "id": "c",
+    "text": "four key determinants."
+   },
+   {
+    "id": "d",
+    "text": "five key determinants."
+   }
+  ],
+  "pages": [
+   9
+  ],
+  "statement": "Read the text and answer the questions from 13 to 14. (A prova traz também uma ilustração: um parque cheio de famílias, com prédios ao fundo. Ela não é necessária para responder.)\n\nIn the Global Quality of Life Survey 2022, several factors influencing individual and community well-being were analyzed. Key determinants included access to quality healthcare, environmental conditions, educational opportunities, and financial stability. The report emphasized that a balanced combination of these factors leads to higher life satisfaction and societal progress.\n\nIn the passage – last sentence (line 4 in the original layout) – the use “of these” refers to:",
+  "statementComplete": true
+ },
+ {
+  "number": 15,
+  "topicId": "ing_01",
+  "subject": "Inglês",
+  "chapter": "Text Comprehension: The Human Brain",
+  "title": "Therefore",
+  "concept": "“Therefore” introduz a consequência do que veio antes.",
+  "steps": [
+   "Antes do conectivo: o exercício desacelera a perda cognitiva.",
+   "Depois dele: por isso, é essencial entender como essa proteção funciona.",
+   "A segunda ideia decorre da primeira: consequência.",
+   "Razão pediria “because”, adição pediria “moreover” e contraste pediria “however”.",
+   "Alternativa D."
+  ],
+  "trap": "Marcar “reason”. A razão está na frase anterior; “therefore” traz o resultado dela.",
+  "retrieval": [
+   "Which word in paragraph 4 shows contrast?",
+   "Que outro conectivo do parágrafo 4 também indica consequência?"
+  ],
+  "transfer": "Exercício autoral: complete: “It rained all night; ___, the match was cancelled.”",
+  "criteria": [
+   "Therefore.",
+   "O cancelamento é resultado da chuva."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "reason."
+   },
+   {
+    "id": "b",
+    "text": "addition."
+   },
+   {
+    "id": "c",
+    "text": "contrast."
+   },
+   {
+    "id": "d",
+    "text": "consequence."
+   }
+  ],
+  "pages": [
+   10
+  ],
+  "statement": "Read the text and answer the questions from 15 to 19.\n\nEditorial: “Physical Exercise and Cognitive Function”\n\n[1] Cognitive skills are relevant predictors of academic achievement, employability, socioeconomic success, health, and longevity. It has been shown that cognitive skills are consolidated during adolescence and achieve maximum efficiency during youth. Although, during the aging process, there is a decrease in cognitive function with the years.\n\n[2] The cognitive function decline can be explained by the deterioration of the central nervous system during aging. Furthermore, brain volume is reduced in regions including the frontal, parietal and temporal lobes and is possibly linked to the observed reductions in brain blood flow. In addition, the decline in the hippocampus volume has been related to cognitive decline during aging. Hippocampus is a cerebral structure that plays a central role in processes associated with declarative and visuospatial memory.\n\n[3] Moreover, some molecular changes can accelerate cognitive decline. These alternations include decreased levels of neurotrophic factors, such as BDNF (Brain-derived Neurotrophic Factor) and IGF-1 (Insulin-like Growth Factor-1), both leading to impaired neuronal survival and synaptic decline. Besides, at a vascular level, reduced production of VEGF (Vascular Endothelial Growth Factor), a potent angiogenic factor, disrupts the creation of new blood vessels.\n\n[4] Cognitive decline affects activities of daily life in older people. However, it is essential to know that the decline rate is different between individuals and is influenced by many factors. Consequently, it is crucial to identify the factors that may explain the slower rate of cognitive decline. For example, both physical activity and exercise have been shown to attenuate it. Therefore, understanding the mechanisms responsible for this cognitive protection with physical exercise is essential.\n\n(Pastor, D. et al. Physical Exercise and Cognitive Function. Int. J. Environ. Res. Public Health 2022, 19, 9564. Adapted.)\n\nIn the phrase: “Therefore, understanding the mechanisms responsible for this cognitive protection with physical exercise is essential.” (Paragraph 4) The connective ‘therefore’ carries the meaning of:",
+  "statementComplete": true
+ },
+ {
+  "number": 16,
+  "topicId": "ing_01",
+  "subject": "Inglês",
+  "chapter": "Text Comprehension: The Human Brain",
+  "title": "Why was it written?",
+  "concept": "O objetivo do texto aparece no que ele mais faz.",
+  "steps": [
+   "Veja o que ocupa os parágrafos: perda cognitiva, regiões do cérebro, moléculas e vasos.",
+   "O texto analisa o declínio e a base biológica dele.",
+   "B cai porque o texto afirma que a idade influi. D cai porque não há relato de ninguém.",
+   "C tenta pelo tema do exercício. Mas não há apelo ao leitor: o exercício aparece como fator a estudar.",
+   "Alternativa A."
+  ],
+  "trap": "Marcar C por causa do título. Persuadir exige pedir ou convencer, e o texto explica.",
+  "retrieval": [
+   "Which paragraph mentions exercise?",
+   "Que marcas um texto persuasivo teria?"
+  ],
+  "transfer": "Exercício autoral: “Join our gym today!” Is the goal to analyze or to persuade?",
+  "criteria": [
+   "To persuade.",
+   "O imperativo chama o leitor."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "analyze cognitive decline and its biological aspects."
+   },
+   {
+    "id": "b",
+    "text": "criticize the idea that cognitive decline is influenced by aging."
+   },
+   {
+    "id": "c",
+    "text": "persuade the reader to participate in physical exercise programs."
+   },
+   {
+    "id": "d",
+    "text": "narrate the personal experiences of individuals facing cognitive decline."
+   }
+  ],
+  "pages": [
+   10,
+   11
+  ],
+  "statement": "Read the text and answer the questions from 15 to 19.\n\nEditorial: “Physical Exercise and Cognitive Function”\n\n[1] Cognitive skills are relevant predictors of academic achievement, employability, socioeconomic success, health, and longevity. It has been shown that cognitive skills are consolidated during adolescence and achieve maximum efficiency during youth. Although, during the aging process, there is a decrease in cognitive function with the years.\n\n[2] The cognitive function decline can be explained by the deterioration of the central nervous system during aging. Furthermore, brain volume is reduced in regions including the frontal, parietal and temporal lobes and is possibly linked to the observed reductions in brain blood flow. In addition, the decline in the hippocampus volume has been related to cognitive decline during aging. Hippocampus is a cerebral structure that plays a central role in processes associated with declarative and visuospatial memory.\n\n[3] Moreover, some molecular changes can accelerate cognitive decline. These alternations include decreased levels of neurotrophic factors, such as BDNF (Brain-derived Neurotrophic Factor) and IGF-1 (Insulin-like Growth Factor-1), both leading to impaired neuronal survival and synaptic decline. Besides, at a vascular level, reduced production of VEGF (Vascular Endothelial Growth Factor), a potent angiogenic factor, disrupts the creation of new blood vessels.\n\n[4] Cognitive decline affects activities of daily life in older people. However, it is essential to know that the decline rate is different between individuals and is influenced by many factors. Consequently, it is crucial to identify the factors that may explain the slower rate of cognitive decline. For example, both physical activity and exercise have been shown to attenuate it. Therefore, understanding the mechanisms responsible for this cognitive protection with physical exercise is essential.\n\n(Pastor, D. et al. Physical Exercise and Cognitive Function. Int. J. Environ. Res. Public Health 2022, 19, 9564. Adapted.)\n\nThe main communicative goal of the text is to:",
+  "statementComplete": true
+ },
+ {
+  "number": 17,
+  "topicId": "ing_01",
+  "subject": "Inglês",
+  "chapter": "Text Comprehension: The Human Brain",
+  "title": "A central role",
+  "concept": "“Play a role” é ter um papel, uma função.",
+  "steps": [
+   "“Plays a central role” quer dizer “tem um papel central”.",
+   "O que é central faz falta quando sai: é indispensável.",
+   "As outras três palavras dizem o contrário: sem importância, insignificante e desnecessário.",
+   "O parágrafo confirma: a redução do hipocampo vem junto com a perda cognitiva.",
+   "Alternativa D."
+  ],
+  "trap": "Ler “play” como brincar. Com “role”, o verbo é desempenhar.",
+  "retrieval": [
+   "What does “memory” have to do with the hippocampus?",
+   "O que as alternativas A, B e C têm em comum?"
+  ],
+  "transfer": "Exercício autoral: “Water plays a key role in digestion.” Rewrite it with “essential”.",
+  "criteria": [
+   "Water is essential for digestion.",
+   "“Key role” e “essential” se equivalem."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "is irrelevant."
+   },
+   {
+    "id": "b",
+    "text": "is insignificant."
+   },
+   {
+    "id": "c",
+    "text": "is unnecessary."
+   },
+   {
+    "id": "d",
+    "text": "is indispensable."
+   }
+  ],
+  "pages": [
+   10,
+   11
+  ],
+  "statement": "Read the text and answer the questions from 15 to 19.\n\nEditorial: “Physical Exercise and Cognitive Function”\n\n[1] Cognitive skills are relevant predictors of academic achievement, employability, socioeconomic success, health, and longevity. It has been shown that cognitive skills are consolidated during adolescence and achieve maximum efficiency during youth. Although, during the aging process, there is a decrease in cognitive function with the years.\n\n[2] The cognitive function decline can be explained by the deterioration of the central nervous system during aging. Furthermore, brain volume is reduced in regions including the frontal, parietal and temporal lobes and is possibly linked to the observed reductions in brain blood flow. In addition, the decline in the hippocampus volume has been related to cognitive decline during aging. Hippocampus is a cerebral structure that plays a central role in processes associated with declarative and visuospatial memory.\n\n[3] Moreover, some molecular changes can accelerate cognitive decline. These alternations include decreased levels of neurotrophic factors, such as BDNF (Brain-derived Neurotrophic Factor) and IGF-1 (Insulin-like Growth Factor-1), both leading to impaired neuronal survival and synaptic decline. Besides, at a vascular level, reduced production of VEGF (Vascular Endothelial Growth Factor), a potent angiogenic factor, disrupts the creation of new blood vessels.\n\n[4] Cognitive decline affects activities of daily life in older people. However, it is essential to know that the decline rate is different between individuals and is influenced by many factors. Consequently, it is crucial to identify the factors that may explain the slower rate of cognitive decline. For example, both physical activity and exercise have been shown to attenuate it. Therefore, understanding the mechanisms responsible for this cognitive protection with physical exercise is essential.\n\n(Pastor, D. et al. Physical Exercise and Cognitive Function. Int. J. Environ. Res. Public Health 2022, 19, 9564. Adapted.)\n\nIn the sentence “Hippocampus is a cerebral structure that plays a central role in processes associated with declarative and visuospatial memory,” (paragraph 2) the expression “plays a central role” means the same as:",
+  "statementComplete": true
+ },
+ {
+  "number": 18,
+  "topicId": "ing_01",
+  "subject": "Inglês",
+  "chapter": "Text Comprehension: The Human Brain",
+  "title": "The best summary",
+  "concept": "O melhor resumo diz só o que o texto sustenta.",
+  "steps": [
+   "Compare cada frase com um parágrafo.",
+   "O 2º diz que a redução do hipocampo foi associada à perda cognitiva. É o que diz C.",
+   "A nega o 4º parágrafo, em que o exercício desacelera a perda. B nega o 2º, que fala em deterioração do sistema nervoso.",
+   "D troca a época: a eficiência máxima vem na juventude (1º parágrafo).",
+   "Alternativa C."
+  ],
+  "trap": "Marcar D por reconhecer “maximum efficiency”. A frase existe no texto, mas fala da juventude.",
+  "retrieval": [
+   "When do cognitive skills achieve maximum efficiency?",
+   "Que palavra de A a torna falsa?"
+  ],
+  "transfer": "Exercício autoral: “Most birds fly.” Is “All birds fly” a good summary?",
+  "criteria": [
+   "No.",
+   "“Most” não é “all”."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "physical activity has no impact on the rate of cognitive decline."
+   },
+   {
+    "id": "b",
+    "text": "the central nervous system improves its functions during aging."
+   },
+   {
+    "id": "c",
+    "text": "reduced hippocampus volume contributes to cognitive decline in aging."
+   },
+   {
+    "id": "d",
+    "text": "cognitive skills achieve maximum efficiency during the aging process."
+   }
+  ],
+  "pages": [
+   10,
+   11
+  ],
+  "statement": "Read the text and answer the questions from 15 to 19.\n\nEditorial: “Physical Exercise and Cognitive Function”\n\n[1] Cognitive skills are relevant predictors of academic achievement, employability, socioeconomic success, health, and longevity. It has been shown that cognitive skills are consolidated during adolescence and achieve maximum efficiency during youth. Although, during the aging process, there is a decrease in cognitive function with the years.\n\n[2] The cognitive function decline can be explained by the deterioration of the central nervous system during aging. Furthermore, brain volume is reduced in regions including the frontal, parietal and temporal lobes and is possibly linked to the observed reductions in brain blood flow. In addition, the decline in the hippocampus volume has been related to cognitive decline during aging. Hippocampus is a cerebral structure that plays a central role in processes associated with declarative and visuospatial memory.\n\n[3] Moreover, some molecular changes can accelerate cognitive decline. These alternations include decreased levels of neurotrophic factors, such as BDNF (Brain-derived Neurotrophic Factor) and IGF-1 (Insulin-like Growth Factor-1), both leading to impaired neuronal survival and synaptic decline. Besides, at a vascular level, reduced production of VEGF (Vascular Endothelial Growth Factor), a potent angiogenic factor, disrupts the creation of new blood vessels.\n\n[4] Cognitive decline affects activities of daily life in older people. However, it is essential to know that the decline rate is different between individuals and is influenced by many factors. Consequently, it is crucial to identify the factors that may explain the slower rate of cognitive decline. For example, both physical activity and exercise have been shown to attenuate it. Therefore, understanding the mechanisms responsible for this cognitive protection with physical exercise is essential.\n\n(Pastor, D. et al. Physical Exercise and Cognitive Function. Int. J. Environ. Res. Public Health 2022, 19, 9564. Adapted.)\n\nConsidering the content of the article, the best summing up is:",
+  "statementComplete": true
+ },
+ {
+  "number": 19,
+  "topicId": "ing_01",
+  "subject": "Inglês",
+  "chapter": "Text Comprehension: The Human Brain",
+  "title": "Less BDNF, less IGF-1",
+  "concept": "Palavras como “decreased” e “increased” mudam o sentido inteiro da frase.",
+  "steps": [
+   "O 3º parágrafo diz: “decreased levels of neurotrophic factors, such as BDNF and IGF-1”.",
+   "O resultado: menos sobrevivência de neurônios e perda de sinapses.",
+   "D diz o mesmo com “reduced levels”.",
+   "A troca queda por aumento. B diz que não há efeito. C diz que o VEGF aumenta, e ele cai.",
+   "Alternativa D."
+  ],
+  "trap": "Marcar C por ver VEGF e vasos novos. O texto fala em produção reduzida de VEGF.",
+  "retrieval": [
+   "What does VEGF do?",
+   "Que palavras de D equivalem a “decreased” e “decline”?"
+  ],
+  "transfer": "Exercício autoral: “Low iron leads to fatigue.” Does high iron cause the fatigue in this sentence?",
+  "criteria": [
+   "No.",
+   "A frase fala de ferro baixo."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "elevated levels of BDNF and IGF-1 promoting synaptic growth and reversing cognitive decline."
+   },
+   {
+    "id": "b",
+    "text": "diminished production of neurotrophic factors has no impact on neuronal survival or synaptic activity."
+   },
+   {
+    "id": "c",
+    "text": "increased production of VEGF disrupts new blood vessel creation and enhances cognitive function."
+   },
+   {
+    "id": "d",
+    "text": "reduced levels of neurotrophic factors such as BDNF and IGF-1, leading to impaired neuronal survival and synaptic decline."
+   }
+  ],
+  "pages": [
+   10,
+   11
+  ],
+  "statement": "Read the text and answer the questions from 15 to 19.\n\nEditorial: “Physical Exercise and Cognitive Function”\n\n[1] Cognitive skills are relevant predictors of academic achievement, employability, socioeconomic success, health, and longevity. It has been shown that cognitive skills are consolidated during adolescence and achieve maximum efficiency during youth. Although, during the aging process, there is a decrease in cognitive function with the years.\n\n[2] The cognitive function decline can be explained by the deterioration of the central nervous system during aging. Furthermore, brain volume is reduced in regions including the frontal, parietal and temporal lobes and is possibly linked to the observed reductions in brain blood flow. In addition, the decline in the hippocampus volume has been related to cognitive decline during aging. Hippocampus is a cerebral structure that plays a central role in processes associated with declarative and visuospatial memory.\n\n[3] Moreover, some molecular changes can accelerate cognitive decline. These alternations include decreased levels of neurotrophic factors, such as BDNF (Brain-derived Neurotrophic Factor) and IGF-1 (Insulin-like Growth Factor-1), both leading to impaired neuronal survival and synaptic decline. Besides, at a vascular level, reduced production of VEGF (Vascular Endothelial Growth Factor), a potent angiogenic factor, disrupts the creation of new blood vessels.\n\n[4] Cognitive decline affects activities of daily life in older people. However, it is essential to know that the decline rate is different between individuals and is influenced by many factors. Consequently, it is crucial to identify the factors that may explain the slower rate of cognitive decline. For example, both physical activity and exercise have been shown to attenuate it. Therefore, understanding the mechanisms responsible for this cognitive protection with physical exercise is essential.\n\n(Pastor, D. et al. Physical Exercise and Cognitive Function. Int. J. Environ. Res. Public Health 2022, 19, 9564. Adapted.)\n\nThe molecular changes described in the text that accelerate cognitive decline involve:",
+  "statementComplete": true
+ },
+ {
+  "number": 20,
+  "topicId": "ing_01",
+  "subject": "Inglês",
+  "chapter": "Text Comprehension: Health – Probiotics",
+  "title": "Who should read it?",
+  "concept": "O público de um texto aparece nos problemas que ele mostra e em quem pode resolvê-los.",
+  "steps": [
+   "O infográfico trata de moradia, pobreza, escola, prisão e cobertura de saúde.",
+   "São problemas que se resolvem com decisões de governo e de gestão.",
+   "Por isso ele serve a quem faz e administra políticas de saúde.",
+   "Policiais, universitários e ambientalistas se interessam por uma parte, e não pelo conjunto.",
+   "Alternativa C."
+  ],
+  "trap": "Marcar D por causa do item “Environment”. Ele é um entre nove.",
+  "retrieval": [
+   "Who publishes the infographic?",
+   "Que dado do quadro um gestor de saúde usaria?"
+  ],
+  "transfer": "Exercício autoral: a chart shows hospital beds per city. Who needs it most?",
+  "criteria": [
+   "Health administrators.",
+   "São eles que decidem onde abrir leitos."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "Police officers and security ones."
+   },
+   {
+    "id": "b",
+    "text": "Undergraduate students and professors."
+   },
+   {
+    "id": "c",
+    "text": "Healthcare policymakers and administrators."
+   },
+   {
+    "id": "d",
+    "text": "Environment activists and national committees."
+   }
+  ],
+  "pages": [
+   12,
+   13
+  ],
+  "statement": "Analyze the infographic below, carefully, and answer the questions from 20 to 23.\n\nInfographic is a visual tool used to convey complex information in a simple, accessible, and impactful way.\n\nSocial determinants: factors that influence your health. The conditions in which you live, learn, work and age affect your health. Social determinants such as these can influence your lifelong health and well-being.\n\n• Housing • Healthy food: 6.5 million children live in low-income neighborhoods that are more than a mile from a supermarket. • Literacy • Incarceration: The incarceration rate in the U.S. grew by more than 220% between 1980 and 2014, though crime rates have fallen. • Environment • Access to care • Poverty • Graduation • Health coverage: More than 89% of U.S. adults had health coverage in 2014. But 33 million Americans still lacked insurance.\n\n(The Nation’s Health, American Public Health Association. Accessed in: 28 apr. 2025.)\n\nThe target audience of an infographic in the health field may vary depending on the theme and the objective of the infographic. After analyzing the infographic above, who is the target audience aimed at?",
+  "statementComplete": true
+ },
+ {
+  "number": 21,
+  "topicId": "ing_01",
+  "subject": "Inglês",
+  "chapter": "Text Comprehension: Health – Probiotics",
+  "title": "To lack",
+  "concept": "“To lack” é não ter algo necessário.",
+  "steps": [
+   "A frase opõe dois grupos: os que tinham cobertura e, com “but”, os que “lacked insurance”.",
+   "Se um grupo tem, o outro não tem.",
+   "“Did not have access to” diz isso.",
+   "A e D dizem que conseguiram o seguro. C diz que recusaram, e o texto não fala em recusa.",
+   "Alternativa B."
+  ],
+  "trap": "Marcar C. Não ter é diferente de não querer.",
+  "retrieval": [
+   "Que palavra indica oposição entre os dois grupos?",
+   "What is the noun form of “to lack”?"
+  ],
+  "transfer": "Exercício autoral: “The village lacks clean water.” What is the problem?",
+  "criteria": [
+   "There is no clean water.",
+   "“Lacks” mostra a falta."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "Were able to get it."
+   },
+   {
+    "id": "b",
+    "text": "Did not have access to."
+   },
+   {
+    "id": "c",
+    "text": "Did not accept to obtain."
+   },
+   {
+    "id": "d",
+    "text": "Were able to benefit from."
+   }
+  ],
+  "pages": [
+   12,
+   13
+  ],
+  "statement": "Analyze the infographic below, carefully, and answer the questions from 20 to 23.\n\nInfographic is a visual tool used to convey complex information in a simple, accessible, and impactful way.\n\nSocial determinants: factors that influence your health. The conditions in which you live, learn, work and age affect your health. Social determinants such as these can influence your lifelong health and well-being.\n\n• Housing • Healthy food: 6.5 million children live in low-income neighborhoods that are more than a mile from a supermarket. • Literacy • Incarceration: The incarceration rate in the U.S. grew by more than 220% between 1980 and 2014, though crime rates have fallen. • Environment • Access to care • Poverty • Graduation • Health coverage: More than 89% of U.S. adults had health coverage in 2014. But 33 million Americans still lacked insurance.\n\n(The Nation’s Health, American Public Health Association. Accessed in: 28 apr. 2025.)\n\nThe Infographic shows that “89% of U.S adults had health coverage in 2014, but 33 million American still lacked insurance”. What is the best option for the meaning of lacked, according to the infographic?",
+  "statementComplete": true
+ },
+ {
+  "number": 22,
+  "topicId": "ing_01",
+  "subject": "Inglês",
+  "chapter": "Text Comprehension: Health – Probiotics",
+  "title": "Conditions that shape a life",
+  "concept": "Determinantes sociais são as condições em que a pessoa vive.",
+  "steps": [
+   "O topo do infográfico responde: “The conditions in which you live, learn, work and age affect your health”.",
+   "C repete os quatro verbos: live, learn, work, age.",
+   "A fala em genes, que não são sociais. B diz que eles acabam com a desigualdade, e eles podem causá-la.",
+   "D fala em solução direta para doenças, que o quadro não promete.",
+   "Alternativa C."
+  ],
+  "trap": "Marcar B porque a palavra “disparities” combina com o tema. O verbo “eliminate” estraga a frase.",
+  "retrieval": [
+   "Give two examples of social determinants.",
+   "Por que morar longe do mercado afeta a saúde?"
+  ],
+  "transfer": "Exercício autoral: “He breathes polluted air at work.” Is it a genetic or a social factor?",
+  "criteria": [
+   "Social.",
+   "Vem do lugar de trabalho."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "They control genetic factors that determine overall health."
+   },
+   {
+    "id": "b",
+    "text": "They eliminate health disparities caused by environmental factors."
+   },
+   {
+    "id": "c",
+    "text": "They shape the conditions in which individuals live, learn, work, and age."
+   },
+   {
+    "id": "d",
+    "text": "They provide direct solutions to medical conditions regardless of social factors."
+   }
+  ],
+  "pages": [
+   12,
+   13
+  ],
+  "statement": "Analyze the infographic below, carefully, and answer the questions from 20 to 23.\n\nInfographic is a visual tool used to convey complex information in a simple, accessible, and impactful way.\n\nSocial determinants: factors that influence your health. The conditions in which you live, learn, work and age affect your health. Social determinants such as these can influence your lifelong health and well-being.\n\n• Housing • Healthy food: 6.5 million children live in low-income neighborhoods that are more than a mile from a supermarket. • Literacy • Incarceration: The incarceration rate in the U.S. grew by more than 220% between 1980 and 2014, though crime rates have fallen. • Environment • Access to care • Poverty • Graduation • Health coverage: More than 89% of U.S. adults had health coverage in 2014. But 33 million Americans still lacked insurance.\n\n(The Nation’s Health, American Public Health Association. Accessed in: 28 apr. 2025.)\n\nAccording to the Infographic, how do social determinants influence an individual’s health and well-being over their lifetime?",
+  "statementComplete": true
+ },
+ {
+  "number": 23,
+  "topicId": "ing_01",
+  "subject": "Inglês",
+  "chapter": "Text Comprehension: Taxonomy and Terminology",
+  "title": "Though",
+  "concept": "“Though” liga duas ideias que não combinam à primeira vista.",
+  "steps": [
+   "Primeira ideia: as prisões cresceram mais de 220%.",
+   "Segunda: os crimes caíram.",
+   "Esperaríamos menos presos com menos crimes. “Though” marca esse contraste.",
+   "Não é causa (A) nem exceção (D). E o foco da frase está nas prisões, ao contrário do que diz C.",
+   "Alternativa B."
+  ],
+  "trap": "Traduzir “though” como “thought” ou “through”. São três palavras diferentes.",
+  "retrieval": [
+   "Which word could replace “though” in this sentence?",
+   "Por que o contraste chama a atenção do leitor?"
+  ],
+  "transfer": "Exercício autoral: join with “though”: “He is rich. He lives simply.”",
+  "criteria": [
+   "He lives simply, though he is rich.",
+   "A riqueza faria esperar o contrário."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "to clarify the causal relationship between the incarceration rate and crime rates respectively."
+   },
+   {
+    "id": "b",
+    "text": "to contrast two related ideas, the increased incarceration compared to the decline in crime rates."
+   },
+   {
+    "id": "c",
+    "text": "to emphasize the significance of the decline in crime rates as the main focus of the statement."
+   },
+   {
+    "id": "d",
+    "text": "to introduce an exception to the observation about the incarceration rate mentioned in the infographic."
+   }
+  ],
+  "pages": [
+   12,
+   13
+  ],
+  "statement": "Analyze the infographic below, carefully, and answer the questions from 20 to 23.\n\nInfographic is a visual tool used to convey complex information in a simple, accessible, and impactful way.\n\nSocial determinants: factors that influence your health. The conditions in which you live, learn, work and age affect your health. Social determinants such as these can influence your lifelong health and well-being.\n\n• Housing • Healthy food: 6.5 million children live in low-income neighborhoods that are more than a mile from a supermarket. • Literacy • Incarceration: The incarceration rate in the U.S. grew by more than 220% between 1980 and 2014, though crime rates have fallen. • Environment • Access to care • Poverty • Graduation • Health coverage: More than 89% of U.S. adults had health coverage in 2014. But 33 million Americans still lacked insurance.\n\n(The Nation’s Health, American Public Health Association. Accessed in: 28 apr. 2025.)\n\nIn the statement: “The incarceration rate in the US grew by more than 220% between 1980 and 2014, though crime rates have fallen”, the function of the discourse marker “though” is:",
+  "statementComplete": true
+ },
+ {
+  "number": 24,
+  "topicId": "ing_01",
+  "subject": "Inglês",
+  "chapter": "Text Comprehension: Health – Probiotics",
+  "title": "When weight blocks the air",
+  "concept": "Identifique as duas causas que o texto dá.",
+  "steps": [
+   "O texto traz dois mecanismos.",
+   "No pescoço, o excesso de peso “can restrict or block the upper airway”.",
+   "No peito e no abdômen, a gordura aperta o diafragma, “restricting lung capacity”.",
+   "C junta os dois. Metabolismo, sinais elétricos e controle do sono pelo cérebro não aparecem no trecho.",
+   "Alternativa C."
+  ],
+  "trap": "Marcar B porque cita o diafragma. O texto fala de pressão sobre ele, e não de sinais elétricos.",
+  "retrieval": [
+   "What happens to breathing during sleep apnea?",
+   "Onde a gordura atrapalha em cada caso?"
+  ],
+  "transfer": "Exercício autoral: “Swelling in the throat can block the airway.” What does the swelling do?",
+  "criteria": [
+   "It blocks the passage of air.",
+   "“Airway” é a via por onde passa o ar."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "Excess weight fat raises the basal metabolic rate, which disrupts breathing rhythm during sleep."
+   },
+   {
+    "id": "b",
+    "text": "Excess weight around the diaphragm leads to irregular electrical signals in the respiratory muscles."
+   },
+   {
+    "id": "c",
+    "text": "Excess weight around the neck blocks the airway, and fat in the chest and abdomen restricts lung function."
+   },
+   {
+    "id": "d",
+    "text": "Excess weight interferes with the brain’s ability to regulate sleep patterns which are stated in other studies."
+   }
+  ],
+  "pages": [
+   14
+  ],
+  "statement": "Read the excerpt below and answer the question 24.\n\nHow can sleep apnea cause weight gain?\n\n“Sleep apnea is a sleep disorder in which a person’s breathing repeatedly stops and starts during sleep, causing them to wake multiple times per night. Overweight and obesity are major risk factors for sleep apnea. Excess weight around the neck can restrict or block the upper airway, while an accumulation of fat in the chest or abdomen can put pressure on the diaphragm, restricting lung capacity.”\n\n(JOHNSON, Thomas. Medical News Today, march 17, 2025.)\n\nAccording to the excerpt above, how excess of weight contributes to the development of sleep apnea?",
+  "statementComplete": true
+ },
+ {
+  "number": 25,
+  "topicId": "bio_metabolismo_energetico",
+  "subject": "Biologia",
+  "chapter": "Bioenergética: Fermentação e Respiração",
+  "title": "Quando falta oxigênio no músculo",
+  "concept": "Sem oxigênio bastante, o músculo completa o ATP com a fermentação lática.",
+  "steps": [
+   "No esforço intenso, o oxigênio não chega na quantidade que as mitocôndrias pedem.",
+   "O citoplasma então faz a glicólise e transforma o piruvato em lactato. Isso refaz o NAD⁺ e mantém a produção de ATP.",
+   "O saldo é de 2 ATP por glicose, bem menor que o da respiração aeróbica. Por isso D erra ao dizer “alto saldo”.",
+   "A descreve uma etapa da mitocôndria, com oxigênio. B erra porque o músculo humano não produz etanol.",
+   "Alternativa C."
+  ],
+  "trap": "Confundir rápido com rendoso. A fermentação é rápida, mas rende pouco por glicose. (A prova chama o processo de “respiração anaeróbica”; no músculo, o nome certo é fermentação lática.)",
+  "retrieval": [
+   "Onde ocorre a fermentação?",
+   "Por que o NAD⁺ precisa ser refeito?"
+  ],
+  "transfer": "Exercício autoral: com 10 glicoses fermentadas, qual é o saldo de ATP?",
+  "criteria": [
+   "10 × 2 = 20 ATP.",
+   "Cada glicose deixa saldo de 2."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "A etapa de maior rendimento energético da respiração anaeróbica ocorre no processo de oxidação do Acetil-CoA, gerando um alto saldo de ATP para atender a demanda da célula muscular durante uma atividade física intensa."
+   },
+   {
+    "id": "b",
+    "text": "A respiração anaeróbica realizada durante as atividades físicas intensas tem como produto final o ácido lático e o etanol; a importância da produção desses produtos é a geração do saldo energético positivo através da síntese de ATP."
+   },
+   {
+    "id": "c",
+    "text": "Em situações de disponibilidade de oxigênio em quantidade insuficiente, as mitocôndrias não conseguem suprir a necessidade energética, e a fermentação no citoplasma assume um papel central para complementar a produção de ATP."
+   },
+   {
+    "id": "d",
+    "text": "Durante a atividade física intensa, o ciclo de Krebs e a cadeia transportadora de elétrons ficam inibidos pela ausência do oxigênio, ativando, dessa forma, a via da fermentação que produz, de maneira rápida e efetiva, um alto saldo energético na forma de ATP."
+   }
+  ],
+  "pages": [
+   15
+  ],
+  "statement": "Durante atividades físicas intensas, tais como corridas e provas de ciclismo, as células musculares realizam a respiração anaeróbica para suprir a maior demanda por energia. Um exemplo disso pode ser observado em eventos de alto rendimento, como a Maratona de São Silvestre, onde atletas de elite enfrentam desafios extremos de resistência e velocidade. Durante essas provas, quando o corpo atinge seu limite aeróbico, as células musculares dos corredores passam a realizar respiração anaeróbica para atender à crescente exigência energética e evitar a fadiga excessiva.\n\nCom base nesse contexto, assinale a alternativa CORRETA.",
+  "statementComplete": true
+ },
+ {
+  "number": 26,
+  "topicId": "bio_estrutura_fisio_celular",
+  "subject": "Biologia",
+  "chapter": "Composição Química Celular: Proteínas e sua Função Estrutural",
+  "title": "Cada molécula, sua peça",
+  "concept": "Cada grupo de moléculas tem uma unidade que se repete.",
+  "steps": [
+   "Lembre os pares: proteína e aminoácido; ácido nucleico e nucleotídeo; carboidrato e monossacarídeo; gordura, ácidos graxos e glicerol.",
+   "D acerta o par e as funções: enzimas participam de reações, e a hemoglobina transporta oxigênio.",
+   "A dá aos carboidratos a composição dos lipídios. C faz a troca contrária.",
+   "B acerta a unidade, mas ácido nucleico guarda informação, e não é reserva de energia.",
+   "Alternativa D."
+  ],
+  "trap": "Parar na primeira metade de B, que está certa.",
+  "retrieval": [
+   "Cite uma proteína que transporta algo.",
+   "Que molécula serve de reserva de energia nos animais?"
+  ],
+  "transfer": "Exercício autoral: a digestão de uma molécula liberou só aminoácidos. Que molécula era?",
+  "criteria": [
+   "Uma proteína.",
+   "O aminoácido é a unidade dela."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "Os carboidratos são compostos por ácidos graxos e glicerol, estando relacionados à reserva energética e à regulação de atividades celulares."
+   },
+   {
+    "id": "b",
+    "text": "Os ácidos nucleicos são polímeros de nucleotídeos que atuam como reservas energéticas da célula, sendo mobilizados em situações de estresse metabólico."
+   },
+   {
+    "id": "c",
+    "text": "Os lipídeos são moléculas formadas por monossacarídeos, que desempenham papéis importantes como fontes de energia e na composição das membranas celulares."
+   },
+   {
+    "id": "d",
+    "text": "As proteínas são formadas por aminoácidos, que podem participar de reações químicas, assim como atuar como transportadoras, exercendo papéis fundamentais para o funcionamento celular."
+   }
+  ],
+  "pages": [
+   15
+  ],
+  "statement": "A célula é composta por diferentes tipos de moléculas orgânicas que participam de vários processos metabólicos, essenciais para a manutenção da vida. Entre essas moléculas, destacam-se carboidratos, lipídios, proteínas e ácidos nucleicos, que apresentam estruturas e funções específicas dentro do ambiente intracelular.\n\nCom base nesse contexto, assinale a alternativa CORRETA.",
+  "statementComplete": true
+ },
+ {
+  "number": 27,
+  "topicId": "bio_codigo_genetico_sintese",
+  "subject": "Biologia",
+  "chapter": "Ácidos Nucleicos",
+  "title": "Do códon ao aminoácido",
+  "concept": "Na tradução, o ribossomo lê o RNA mensageiro de três em três bases.",
+  "steps": [
+   "O DNA é copiado em RNA mensageiro na transcrição.",
+   "Na tradução, o ribossomo lê os códons e o RNA transportador traz o aminoácido de cada um. É o que diz A.",
+   "B troca os nomes: quem faz proteína a partir do RNA é a tradução.",
+   "C põe a replicação no citoplasma, e ela ocorre no núcleo. D põe a RNA polimerase na tradução, e ela atua na transcrição.",
+   "Alternativa A."
+  ],
+  "trap": "Confundir transcrição e tradução. Transcrever é copiar na mesma língua, a dos nucleotídeos. Traduzir é passar para outra, a dos aminoácidos.",
+  "retrieval": [
+   "O que é um códon?",
+   "Qual é o papel do RNA transportador?"
+  ],
+  "transfer": "Exercício autoral: quantos aminoácidos um trecho de 30 bases codifica, sem códon de parada?",
+  "criteria": [
+   "30 ÷ 3 = 10.",
+   "Cada códon tem três bases."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "A sequência de aminoácidos é determinada pela sequência de códons no RNA mensageiro, que, por sua vez, é lida pelos ribossomos, definindo a incorporação dos aminoácidos trazidos pelos RNA transportadores durante a tradução."
+   },
+   {
+    "id": "b",
+    "text": "O processo de transcrição é determinante na sequência de aminoácidos da proteína, uma vez que neste processo a informação do RNA mensageiro é transcrita pelos ribossomos, resultando na formação de proteínas específicas."
+   },
+   {
+    "id": "c",
+    "text": "A sequência de aminoácidos é definida no processo de replicação do DNA, que ocorre no citoplasma da célula, garantindo que os aminoácidos sejam corretamente inseridos na estrutura proteica, determinando a função da proteína."
+   },
+   {
+    "id": "d",
+    "text": "O processo de tradução depende da interação entre o mRNA e a proteína RNA polimerase, que modifica a sequência de códons durante a síntese da proteína, para garantir a correta formação de todas as proteínas celulares."
+   }
+  ],
+  "pages": [
+   16
+  ],
+  "statement": "Recentemente, cientistas têm investigado os processos moleculares envolvidos na síntese de proteínas, com foco nos mecanismos que garantem a correta transmissão da informação genética. A pesquisa revela que a sequência de aminoácidos de uma proteína não é apenas uma cópia direta da sequência de nucleotídeos do DNA, mas sim o resultado de um processo altamente coordenado. A precisão nesse processo é essencial, pois qualquer erro na sequência de aminoácidos pode resultar em proteínas não funcionais ou disfuncionais, com sérias implicações para a célula e para o organismo como um todo.\n\nConsiderando os conceitos fundamentais nesse contexto, assinale a alternativa CORRETA.",
+  "statementComplete": true
+ },
+ {
+  "number": 28,
+  "topicId": "bio_microbiologia",
+  "subject": "Biologia",
+  "chapter": "Vírus",
+  "title": "O vírus que passa da mãe para o bebê",
+  "concept": "Transmissão vertical é a que vai da mãe para o filho na gestação, no parto ou na amamentação.",
+  "steps": [
+   "O HIV circula no sangue materno. Quanto maior a carga viral, maior o risco para o bebê.",
+   "O antirretroviral reduz essa carga, e o risco cai junto. É o que diz D.",
+   "A erra o nome: da mãe para o filho é vertical. B erra porque a bactéria da sífilis atravessa a placenta em qualquer fase da gestação.",
+   "C erra porque o remédio funciona também depois de 20 semanas, e deve começar logo.",
+   "Alternativa D."
+  ],
+  "trap": "Trocar vertical por horizontal. Horizontal é de uma pessoa para outra, sem ser de mãe para filho.",
+  "retrieval": [
+   "Por que baixar a carga viral protege o bebê?",
+   "Qual é o tratamento da sífilis na gestação?"
+  ],
+  "transfer": "Exercício autoral: uma mãe com carga viral indetectável tem risco maior ou menor de transmitir que outra com carga alta?",
+  "criteria": [
+   "Menor.",
+   "Há menos vírus no sangue."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "A coinfecção por HIV e sífilis aumenta o risco de aborto espontâneo, por transmissão horizontal."
+   },
+   {
+    "id": "b",
+    "text": "O Treponema pallidum atravessa a barreira placentária, até a décima semana e afeta o desenvolvimento embrionário."
+   },
+   {
+    "id": "c",
+    "text": "A profilaxia antirretroviral no pré-natal é ineficaz após 20 semanas, sendo indicada sua administração durante o parto e no puerpério."
+   },
+   {
+    "id": "d",
+    "text": "O risco de transmissão vertical do HIV está diretamente relacionado à carga viral materna e pode ser reduzido com tratamento adequado."
+   }
+  ],
+  "pages": [
+   16
+  ],
+  "statement": "Paciente do sexo feminino, 28 anos de idade, com 22 semanas de gestação, comparece à consulta de pré-natal, trazendo exames recentes com resultado positivo para HIV, com carga viral detectável, e VDRL reagente, exame que detecta anticorpos contra o Treponema pallidum, bactéria causadora da sífilis. A equipe multiprofissional orienta o início imediato da terapia antirretroviral e tratamento para sífilis, além de acompanhamento especializado para prevenção da transmissão.\n\nCom relação ao quadro clínico descrito acima, com base nos mecanismos de transmissão vertical e nas medidas de prevenção dessas infecções, assinale a alternativa CORRETA.",
+  "statementComplete": true
+ },
+ {
+  "number": 29,
+  "topicId": "bio_fisio_animal",
+  "subject": "Biologia",
+  "chapter": "Embriologia Animal",
+  "title": "A bolsa que amortece",
+  "concept": "O âmnio é a bolsa com líquido que envolve o embrião.",
+  "steps": [
+   "O líquido amniótico absorve pancadas e mantém a temperatura mais estável. C está certa.",
+   "A notocorda vem do mesoderma e induz a formação do tubo neural, ao contrário do que diz A.",
+   "B erra as camadas: o disco de duas camadas tem epiblasto e hipoblasto.",
+   "D erra porque, em humanos, a vesícula vitelina é pequena e perde a função cedo. Quem nutre é a placenta.",
+   "Alternativa C."
+  ],
+  "trap": "Levar para o ser humano o papel da vesícula vitelina das aves, em que ela guarda muito vitelo.",
+  "retrieval": [
+   "O que a notocorda induz?",
+   "Que anexo faz a troca de nutrientes na gestação humana?"
+  ],
+  "transfer": "Exercício autoral: por que o âmnio foi importante para répteis e aves fora da água?",
+  "criteria": [
+   "Ele dá ao embrião um meio líquido próprio.",
+   "O ovo pode ser posto em terra."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "A notocorda é uma estrutura derivada do endoderma e induz a formação da ectoderme e do âmnio."
+   },
+   {
+    "id": "b",
+    "text": "O blastocisto apresenta um disco embrionário bilaminar formado pelas camadas ectoderme e mesoderme."
+   },
+   {
+    "id": "c",
+    "text": "O âmnio é um anexo que envolve o embrião, atuando na proteção contra choques mecânicos e variações de temperatura."
+   },
+   {
+    "id": "d",
+    "text": "A vesícula vitelina é um anexo embrionário que armazena nutrientes essenciais e permanece funcional durante a gestação."
+   }
+  ],
+  "pages": [
+   17
+  ],
+  "statement": "Ao longo das primeiras semanas do desenvolvimento embrionário humano, ocorrem importantes eventos que envolvem a formação dos folhetos germinativos e o surgimento dos anexos embrionários, fundamentais para a nutrição, proteção e sustentação do embrião.\n\nSobre esses processos, assinale a alternativa CORRETA.",
+  "statementComplete": true
+ },
+ {
+  "number": 30,
+  "topicId": "bio_genetica",
+  "subject": "Biologia",
+  "chapter": "Mutações Gênicas",
+  "title": "Uma letra muda o aminoácido",
+  "concept": "Substituição é a troca de um nucleotídeo por outro.",
+  "steps": [
+   "Alinhe as duas sequências em trincas.",
+   "Normal: GAG CCT TGG CGA TAA. Paciente: GAG CAT TGG CGA TAA.",
+   "Só a segunda trinca mudou: CCT virou CAT. Um C virou A.",
+   "O aminoácido passou de prolina (Pro) a histidina (His). O tamanho é o mesmo, então não houve adição, e a parada continua no lugar.",
+   "Alternativa D."
+  ],
+  "trap": "Marcar A por ver TAA no fim. Essa parada também está no gene normal.",
+  "retrieval": [
+   "Quantos nucleotídeos tem cada sequência?",
+   "Como você veria uma adição?"
+  ],
+  "transfer": "Exercício autoral: GAG virou GAA, e os dois codificam Glu. Que tipo de mutação é?",
+  "criteria": [
+   "Substituição sem troca de aminoácido, chamada silenciosa.",
+   "O código genético tem códons sinônimos."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "substituição de um nucleotídeo com adição de códon de parada."
+   },
+   {
+    "id": "b",
+    "text": "adição de um nucleotídeo com mudança do aminoácido codificado."
+   },
+   {
+    "id": "c",
+    "text": "substituição de um nucleotídeo sem mudança no aminoácido codificado."
+   },
+   {
+    "id": "d",
+    "text": "substituição de um nucleotídeo com mudança do aminoácido codificado."
+   }
+  ],
+  "pages": [
+   17
+  ],
+  "statement": "Durante triagem neonatal ampliada, um recém-nascido foi diagnosticado com suspeita de Atrofia Muscular Espinhal (AME), uma doença genética rara causada por mutações no gene SMN1, responsável pela produção de uma proteína essencial para a sobrevivência dos neurônios motores. Foi realizado o sequenciamento do paciente e o seguinte resultado foi encontrado em um dos trechos desse gene: DNA (5’3’) GAGCATTGGCGATAA e a correspondência com o aminoácido é Glu – His – Trp – Arg – Stop. No entanto, o SMN1 selvagem seria: DNA (5’3’) GAGCCTTGGCGATAA (Glu – Pro – Trp – Arg – Stop).\n\nConsiderando a alteração do gene SMN1 e o impacto na produção da proteína descritos para o paciente, a AME ocorreu devido à",
+  "statementComplete": true
+ },
+ {
+  "number": 31,
+  "topicId": "bio_genetica",
+  "subject": "Biologia",
+  "chapter": "Introdução à Genética",
+  "title": "O caçula sem a doença",
+  "concept": "Quando se sabe que a pessoa não tem a doença, sai da conta o caso doente.",
+  "steps": [
+   "Os pais são saudáveis e têm um filho doente. Então os dois são Bb.",
+   "O cruzamento dá 1/4 BB, 2/4 Bb e 1/4 bb.",
+   "O caçula não tem a doença: bb sai. Sobram três partes, e duas são Bb: 2/3.",
+   "Para a criança futura não há informação. A chance de ser Bb é 2/4.",
+   "Alternativa C."
+  ],
+  "trap": "Usar 2/4 para o caçula também. Dele já se sabe que não é bb.",
+  "retrieval": [
+   "Por que os pais são Bb?",
+   "Por que o denominador do caçula é 3?"
+  ],
+  "transfer": "Exercício autoral: no mesmo casal, qual é a chance de o caçula saudável ser BB?",
+  "criteria": [
+   "1/3.",
+   "De três partes saudáveis, uma é BB."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "1/3, 1/4."
+   },
+   {
+    "id": "b",
+    "text": "1/4, 1/4."
+   },
+   {
+    "id": "c",
+    "text": "2/3, 2/4."
+   },
+   {
+    "id": "d",
+    "text": "2/4, 2/4."
+   }
+  ],
+  "pages": [
+   18
+  ],
+  "statement": "A deficiência de biotinidase é uma doença metabólica hereditária, causada pela incapacidade de reciclar a biotina, uma vitamina essencial para o metabolismo de carboidratos, gorduras e proteínas. O gene da biotinidase (BTD) está localizado no braço curto do cromossomo 3, e a condição é triada no Programa Nacional de Triagem Neonatal, o teste do pezinho.\n\nUm casal procura um médico para aconselhamento genético com a intenção de conhecer sobre essa doença e os riscos associados a futuras gestações. Ambos são assintomáticos para a condição e possuem dois filhos, sendo que o primogênito do casal possui a doença e o caçula não a possui.\n\nAssinale a alternativa CORRETA que apresenta, respectivamente, a probabilidade de o caçula ser portador do gene mutado e de o casal ter uma criança futura que seja assintomática, mas portadora do gene mutado.",
+  "statementComplete": true
+ },
+ {
+  "number": 32,
+  "topicId": "bio_biotecnologia",
+  "subject": "Biologia",
+  "chapter": "Biotecnologia",
+  "title": "Genes antigos no lobo atual",
+  "concept": "Transgênese é pôr no genoma de uma espécie genes vindos de outra.",
+  "steps": [
+   "Os cientistas leram o DNA dos fósseis e reconstruíram alguns genes.",
+   "Depois, puseram esses genes em células do lobo cinzento.",
+   "O genoma segue sendo de lobo cinzento, com características do animal extinto. Isso é B.",
+   "A exigiria o genoma antigo completo. C fala de mutação ao acaso. D fala de cruzamentos por gerações.",
+   "Alternativa B."
+  ],
+  "trap": "Marcar clonagem porque a notícia falou em “trazer de volta” a espécie. O resultado é um lobo cinzento modificado.",
+  "retrieval": [
+   "Por que não se pode falar em clone do lobo terrível?",
+   "O que separa transgênese de seleção artificial?"
+  ],
+  "transfer": "Exercício autoral: uma bactéria recebe o gene humano da insulina. Que técnica é essa?",
+  "criteria": [
+   "Transgênese.",
+   "O gene veio de outra espécie."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "a clonagem reprodutiva, com cópia completa do genoma antigo, para gerar um indivíduo idêntico ao original."
+   },
+   {
+    "id": "b",
+    "text": "a transgênese, que permite a introdução de genes de uma espécie extinta no genoma de outra ainda existente."
+   },
+   {
+    "id": "c",
+    "text": "a mutação induzida, em que agentes químicos alteram aleatoriamente o DNA de animais vivos para obter traços ancestrais."
+   },
+   {
+    "id": "d",
+    "text": "a seleção artificial, em que descendentes com características desejadas são cruzados por várias gerações até atingir um padrão genético semelhante ao ancestral."
+   }
+  ],
+  "pages": [
+   18
+  ],
+  "statement": "No final de 2024, cientistas divulgaram pesquisas genéticas envolvendo o extinto “lobo terrível”, espécie que desapareceu há milhares de anos. O estudo se baseou no sequenciamento de fragmentos de DNA, preservados em fósseis, e na inserção de genes reconstruídos em células de espécies modernas, o lobo cinzento, com o objetivo de reativar características do animal extinto. Essa abordagem despertou interesse e debate na comunidade científica.\n\nA técnica descrita se relaciona CORRETAMENTE com",
+  "statementComplete": true
+ },
+ {
+  "number": 33,
+  "topicId": "bio_estrutura_fisio_celular",
+  "subject": "Biologia",
+  "chapter": "Membranas Celulares",
+  "title": "A célula que murcha",
+  "concept": "Na osmose, a água vai para o lado mais concentrado em soluto.",
+  "steps": [
+   "O sódio no plasma está em 156, acima do normal. O meio fora das células ficou mais concentrado.",
+   "A água sai das células por osmose, e elas encolhem.",
+   "No cérebro, essa retração explica a confusão mental e a fala arrastada.",
+   "B não explica o murchamento. C atribui o efeito à bomba de sódio. D erra porque a aquaporina é um canal e não gasta ATP.",
+   "Alternativa A."
+  ],
+  "trap": "Achar que o transporte de água gasta energia. Osmose é passiva.",
+  "retrieval": [
+   "O que significa meio hipertônico?",
+   "O que aconteceria com a célula num meio com pouco sódio?"
+  ],
+  "transfer": "Exercício autoral: uma hemácia vai para água com muito sal. Ela incha ou murcha?",
+  "criteria": [
+   "Murcha.",
+   "A água sai para o lado mais salgado."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "osmose aumentada para o meio extracelular, promovendo a retração celular."
+   },
+   {
+    "id": "b",
+    "text": "aumento do transporte passivo do sódio, que tende a entrar na célula, em função da sua concentração aumentada nos vasos sanguíneos."
+   },
+   {
+    "id": "c",
+    "text": "transporte ativo do sódio para o meio extracelular, em função do aumento de atividade da bomba de sódio e potássio, levando ao efluxo de água e retração celular."
+   },
+   {
+    "id": "d",
+    "text": "aumento de atividade das proteínas aquaporinas, que, quando ativadas pela hidrólise de ATP, promovem maior efluxo de água para o meio extracelular, resultando em desidratação celular."
+   }
+  ],
+  "pages": [
+   19
+  ],
+  "statement": "Paciente do sexo masculino, 68 anos de idade, é levado ao pronto-socorro após ser encontrado desidratado em sua casa durante uma onda de calor. Ele apresenta confusão mental, fala arrastada e sinais de desidratação, como mucosas secas e diminuição da turgência da pele. A pressão arterial está reduzida e a frequência cardíaca elevada.\n\nExames laboratoriais mostram níveis elevados de sódio no plasma sanguíneo (156 mEq/L; normal: 135-145 mEq/L). Esse caso ilustra uma importante função da membrana plasmática, o transporte através das membranas e o resultado para as células de uma desidratação grave em idosos.\n\nCom relação ao quadro clínico descrito acima e ao estudo da membrana plasmática, os sintomas apresentados pelo paciente resultam do(a)",
+  "statementComplete": true
+ },
+ {
+  "number": 34,
+  "topicId": "bio_fisio_animal",
+  "subject": "Biologia",
+  "chapter": "Fisiologia da Sustentação e da Locomoção",
+  "title": "O músculo que rompeu",
+  "concept": "O músculo que move os ossos é o estriado esquelético.",
+  "steps": [
+   "Flexionar o cotovelo é movimento voluntário, feito pelo bíceps e por outros músculos presos ao osso.",
+   "Esse tecido é estriado esquelético.",
+   "As células são longas e cilíndricas, têm estrias e muitos núcleos na borda. É B.",
+   "C descreve o músculo do coração, e D, o músculo liso. A mistura os dois primeiros.",
+   "Alternativa B."
+  ],
+  "trap": "Ficar em dúvida entre A e B pelas palavras “estriadas” e “múltiplos núcleos”. O lugar do núcleo decide: na borda.",
+  "retrieval": [
+   "Por que a célula esquelética tem muitos núcleos?",
+   "Onde fica o músculo liso?"
+  ],
+  "transfer": "Exercício autoral: uma lâmina mostra células ramificadas, estriadas e com um núcleo no centro. Que tecido é?",
+  "criteria": [
+   "Músculo estriado cardíaco.",
+   "As células se ligam umas às outras."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "longas, interconectadas, estriadas e contendo múltiplos núcleos centrais."
+   },
+   {
+    "id": "b",
+    "text": "longas, cilíndricas, estriadas e multinucleadas, cujos núcleos se encontram periféricos."
+   },
+   {
+    "id": "c",
+    "text": "alongadas, interconectadas, estriadas e normalmente mononucleadas, cujos núcleos se encontram no centro das células."
+   },
+   {
+    "id": "d",
+    "text": "alongadas, ou também conhecidas como fusiformes, ausentes em estriações, mononucleadas e com disposição central do núcleo."
+   }
+  ],
+  "pages": [
+   19
+  ],
+  "statement": "Paciente do sexo masculino, 20 anos de idade, praticante de musculação intensa, procura atendimento após sentir uma dor súbita e forte no braço direito durante a execução de um exercício de levantamento de peso. Ele relata que ouviu um estalo no momento da dor e, em seguida, notou inchaço e dificuldade para movimentar o braço. Ao exame físico, observa-se edema local, hematoma e diminuição da força muscular para a flexão do cotovelo. O médico suspeita de ruptura parcial de fibras musculares.\n\nCom relação ao quadro clínico descrito acima, o tecido lesionado, no caso do paciente, tem como características a presença de células",
+  "statementComplete": true
+ },
+ {
+  "number": 35,
+  "topicId": "bio_ecologia",
+  "subject": "Biologia",
+  "chapter": "Dinâmica de Populações",
+  "title": "Menos filhos por mulher",
+  "concept": "A taxa de fecundidade é o número médio de filhos por mulher.",
+  "steps": [
+   "O texto liga a queda de 5,3 para 2,2 à entrada das mulheres no trabalho e no ensino superior.",
+   "Isso são mudanças sociais, econômicas e de papéis de gênero. A resume essa relação.",
+   "B cai porque a reprodução assistida compensa o adiamento, e não indica mais fertilidade natural.",
+   "C cai em “fator suficiente”. D cai porque o texto destaca a desigualdade na gravidez de adolescentes.",
+   "Alternativa A."
+  ],
+  "trap": "Marcar C. Os métodos contraceptivos ajudaram, mas o texto mostra várias causas.",
+  "retrieval": [
+   "O que mede a taxa de fecundidade?",
+   "Onde a gravidez na adolescência é mais alta, segundo o texto?"
+  ],
+  "transfer": "Exercício autoral: num grupo de 100 mulheres nasceram 160 filhos. Qual é a média por mulher?",
+  "criteria": [
+   "1,6.",
+   "É a taxa do Brasil citada no texto."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "Há relação entre as transformações sociais e econômicas em torno dos papéis do gênero apresentado e a redução da fecundidade nas últimas décadas."
+   },
+   {
+    "id": "b",
+    "text": "O aumento do uso de técnicas de reprodução assistida indica um crescimento significativo da fertilidade natural humana como observado nas últimas décadas."
+   },
+   {
+    "id": "c",
+    "text": "A facilidade de acesso aos métodos de controle da fertilidade humana mostra-se como fator suficiente capaz de controlar a natalidade desde a década de 60."
+   },
+   {
+    "id": "d",
+    "text": "A desigualdade social é fator irrelevante na redução da fecundidade no mundo, como alerta o Banco Mundial e o Fundo de População das Nações Unidas (UNFPA)."
+   }
+  ],
+  "pages": [
+   20
+  ],
+  "statement": "Leia o texto e responda ao que se pede.\n\n“Segundo o Banco Mundial, na década de 1960, a taxa de fecundidade no mundo — ou seja, o número de filhos por mulher — era de 5,3. Atualmente, essa taxa é de 2,2. No Brasil, o número de filhos por mulher, segundo o Fundo de População das Nações Unidas (UNFPA), chegou a 1,6. Hoje, as mulheres têm taxas de participação muito mais elevadas no mercado de trabalho e no ensino superior. Tudo isso também levou muitas mulheres a adiar a maternidade e a beneficiar-se de técnicas de reprodução assistida na América Latina. Neste contexto, é importante mencionar o contraste entre as baixas taxas de fecundidade na América Latina e o elevado índice de gravidez na adolescência que persiste na região. Segundo a Comissão Econômica para a América Latina e o Caribe (Cepal), a América Latina e o Caribe têm um dos maiores números de gravidez de adolescentes entre 15 e 19 anos, abaixo apenas da África. Embora a organização calcule que, na última década, a região conseguiu reduzir a gravidez na adolescência (passando de 73,1 filhos por 1.000 mulheres adolescentes em 2010 para 52,1 em 2022), o valor “continua elevado em comparação a outras regiões do mundo e é 48% superior à média mundial”. Sabrina Juran, especialista no setor de estatísticas da UNFPA, destaca o papel da desigualdade tão marcante na América Latina. ‘É isso que estamos vendo na questão da gravidez na adolescência. As taxas mais altas estão nas populações indígenas, rurais, com alta pobreza.’”\n\nPAÚL, Fernanda. Os países da América Latina com as maiores e as menores taxas de fecundidade (e qual o impacto disso). BBC News mundo, 3 nov. 2024. Disponível em: https://www.bbc.com/portuguese/articles/ cpdq0dly5pvo. Adaptado.\n\nConsiderando o contexto apresentado e a evolução dos processos e das relações humanas, assinale a alternativa CORRETA.",
+  "statementComplete": true
+ },
+ {
+  "number": 36,
+  "topicId": "bio_genetica",
+  "subject": "Biologia",
+  "chapter": "Herança Sexual",
+  "title": "O pai não passa o X ao filho",
+  "concept": "Na herança ligada ao X, o filho homem recebe o X da mãe e o Y do pai.",
+  "steps": [
+   "No heredograma, mulheres normais transmitem a doença e os afetados aparecem por parte de mãe. É herança recessiva ligada ao X.",
+   "Um homem afetado é XᵃY. Ao filho homem ele dá o Y.",
+   "Logo, a chance de passar a doença a um filho homem é zero. C está certa.",
+   "A cai: homens são os mais afetados. B cai: a acondroplasia é autossômica dominante. D cai: homem tem um X só e não pode ser heterozigoto.",
+   "Alternativa C."
+  ],
+  "trap": "Esquecer as filhas: todas recebem o X do pai afetado e são portadoras.",
+  "retrieval": [
+   "Por que o pai de IV.2 é saudável?",
+   "O que significa o círculo com um ponto no centro?"
+  ],
+  "transfer": "Exercício autoral: um homem afetado e uma mulher sem o alelo têm uma filha. Ela será doente?",
+  "criteria": [
+   "Não, será portadora.",
+   "Recebe Xᵃ do pai e Xᴬ da mãe."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "Há maior probabilidade de o indivíduo representado em IV.2 ser do sexo feminino."
+   },
+   {
+    "id": "b",
+    "text": "A Mucopolissacaridose (MPS) tipo II tem o mesmo padrão de herança da acondroplasia."
+   },
+   {
+    "id": "c",
+    "text": "A probabilidade de um homem afetado transmitir a doença para seus filhos homens é zero."
+   },
+   {
+    "id": "d",
+    "text": "O pai do indivíduo afetado é heterozigoto para o gene da Mucopolissacaridose (MPS) tipo II."
+   }
+  ],
+  "pages": [
+   21
+  ],
+  "statement": "“As Doenças de Depósito Lisossômico (DDLs) são um grupo de mais de 50 doenças que fazem parte da categoria de Erros Inatos do Metabolismo, envolvendo mutações que afetam a produção de enzimas lisossomais, causando acúmulo de resíduos metabólicos dentro das células e prejuízos multisistêmicos. [...]\n\nA Mucopolissacaridose (MPS) tipo II, também conhecida como Doença de Hunter, é uma DDL em que pacientes costumam apresentar macrocefalia, características faciais grosseiras, baixa estatura, manifestações cardíacas, respiratórias, esqueléticas e neurológicas.”\n\n(GIULIANI, L. R. Doenças raras com enfoque em depósito lisossômico. UFMS/HUMAP, 2024. Adaptado.)\n\nO heredograma representa uma família com MPS II, em que o indivíduo IV.2 com MPS II é filho(a) de mãe normal heterozigota e neto(a) de avó também heterozigota, a qual teve um irmão mais novo que foi a óbito por manifestação grave de MPS II.\n\nA partir da análise das informações apresentadas e do heredograma, assinale a alternativa CORRETA.",
+  "statementComplete": true
+ },
+ {
+  "number": 37,
+  "topicId": "bio_zoologia",
+  "subject": "Biologia",
+  "chapter": "Arquitetura Corporal dos Animais e o Filo dos Platelmintos e dos Nematódeos",
+  "title": "Tratar todo mundo ao mesmo tempo",
+  "concept": "A filariose linfática é causada por um verme nematódeo e transmitida por mosquito.",
+  "steps": [
+   "O verme é a Wuchereria bancrofti. O pernilongo Culex pica uma pessoa infectada e leva as larvas a outra.",
+   "Se toda a população exposta toma o remédio, somem as larvas do sangue, e o mosquito não tem o que levar.",
+   "Essa é a administração em massa recomendada pela OMS: A.",
+   "B serve para teníase. D serve para esquistossomose. C cai porque não existe vacina contra a filariose.",
+   "Alternativa A."
+  ],
+  "trap": "Misturar as verminoses. Ligue cada uma ao modo de contágio.",
+  "retrieval": [
+   "Por que tratar também quem não tem sintomas?",
+   "Como combater o mosquito Culex?"
+  ],
+  "transfer": "Exercício autoral: que medida evita o contágio por caramujo na lagoa?",
+  "criteria": [
+   "Não entrar na água contaminada e ter saneamento.",
+   "Isso vale para a esquistossomose."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "A administração em massa de medicamentos antiparasitários à população exposta."
+   },
+   {
+    "id": "b",
+    "text": "A recomendação do consumo de carne bem passada para evitar contato com o parasito."
+   },
+   {
+    "id": "c",
+    "text": "A vacinação contra o agente etiológico, seguindo as dosagens recomendadas pela OMS."
+   },
+   {
+    "id": "d",
+    "text": "A obrigatoriedade de uso de botas em lagos potencialmente contaminados com caramujo."
+   }
+  ],
+  "pages": [
+   22
+  ],
+  "statement": "Lançado em fevereiro de 2024, o Brasil Saudável completou um ano. Esse é um esforço do Governo Federal para eliminar, até 2030, problemas de saúde pública que afetam mais pessoas em maior vulnerabilidade social.\n\nEm setembro de 2024, o país obteve a certificação da eliminação da filariose linfática pela Organização Mundial da Saúde (OMS).\n\nAssinale a alternativa CORRETA que corresponde a uma medida de redução da infecção nos casos de filariose linfática, de acordo com as recomendações de saúde pública reconhecidas pela OMS.",
+  "statementComplete": true
+ },
+ {
+  "number": 38,
+  "topicId": "bio_microbiologia",
+  "subject": "Biologia",
+  "chapter": "Procariotos",
+  "title": "A porta que se fecha",
+  "concept": "A bactéria resiste quando impede o antibiótico de chegar ao alvo ou de agir.",
+  "steps": [
+   "Há quatro caminhos conhecidos: destruir o remédio, mudar o alvo, expulsar o remédio e fechar a entrada.",
+   "Diminuir as porinas da membrana externa reduz a entrada. É a mudança de permeabilidade, em B.",
+   "A cai: o alvo é alterado, e não estabilizado. C cai: a enzima destrói o remédio, em vez de torná-lo mais forte.",
+   "D inverte o sentido: a bomba joga o remédio de dentro para fora.",
+   "Alternativa B."
+  ],
+  "trap": "Marcar D por conhecer a bomba de efluxo. Leia o sentido: “efluxo” é para fora.",
+  "retrieval": [
+   "O que faz a betalactamase?",
+   "Por que usar antibiótico sem necessidade favorece as resistentes?"
+  ],
+  "transfer": "Exercício autoral: uma bactéria produz enzima que quebra a penicilina. Que mecanismo é?",
+  "criteria": [
+   "Inativação do remédio por enzima.",
+   "O alvo continua igual."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "Estabilização do sítio de ação do antimicrobiano."
+   },
+   {
+    "id": "b",
+    "text": "Mudança de permeabilidade da membrana bacteriana."
+   },
+   {
+    "id": "c",
+    "text": "Mecanismo enzimático capaz de agir na potencialização do fármaco."
+   },
+   {
+    "id": "d",
+    "text": "Bombeamento dos antimicrobianos do meio extracelular para o intracelular."
+   }
+  ],
+  "pages": [
+   22
+  ],
+  "statement": "(A prova traz um desenho de bactérias com braços fortes e cara de bravas ao lado de uma cápsula de remédio caída no chão.)\n\nAssinale a alternativa CORRETA que apresenta um mecanismo bastante estudado de resistência bacteriana aos antimicrobianos e que pode estar operante em cepas de Escherichia coli multirresistentes.",
+  "statementComplete": true
+ },
+ {
+  "number": 39,
+  "topicId": "fis_estatica",
+  "subject": "Física",
+  "chapter": "Hidrostática: Densidade e Pressão",
+  "title": "O ferro que boia",
+  "concept": "Quem flutua desloca um peso de líquido igual ao próprio peso.",
+  "steps": [
+   "Massa do cubo: 8 g/cm³ × 10³ cm³ = 8.000 g.",
+   "O U tem a mesma massa: 8.000 g.",
+   "Para flutuar, a água deslocada também precisa ter 8.000 g.",
+   "Com 1 g/cm³, isso ocupa 8.000 cm³ = 8 litros.",
+   "Alternativa B."
+  ],
+  "trap": "Responder 1 litro, que é o volume do cubo. O U flutua porque desloca mais água que o volume do ferro.",
+  "retrieval": [
+   "Por que o cubo afunda?",
+   "O empuxo sobre o U é igual a quê?"
+  ],
+  "transfer": "Exercício autoral: um barco de 600 kg flutua em água doce. Que volume de água ele desloca?",
+  "criteria": [
+   "600 litros.",
+   "Cada litro de água tem 1 kg."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "5 litros."
+   },
+   {
+    "id": "b",
+    "text": "8 litros."
+   },
+   {
+    "id": "c",
+    "text": "10 litros."
+   },
+   {
+    "id": "d",
+    "text": "80 litros."
+   }
+  ],
+  "pages": [
+   23
+  ],
+  "statement": "Um navio transporta grandes quantidades de carga e de pessoas flutuando em equilíbrio, apesar de alguns materiais que o compõem terem densidades maiores do que a da água. A explicação não está na massa total desse navio, mas sim no seu volume.\n\nAssim como a explicação descrita acima, considere a situação, como a indicada na figura abaixo, em que dois objetos de ferro de mesma massa são colocados na água. Um tem o formato de cubo, com 10 cm de lado, e o outro tem forma de U.\n\n(HEWITT, Paul G. Física conceitual. 9. ed. Porto Alegre: Bookman, 2002. Adaptado.)\n\nSabendo-se que a densidade do ferro é de 8 g/cm³ e a da água é de 1 g/cm³, determine, em litros, o volume de água deslocado pelo recipiente em forma de U para que ele flutue em equilíbrio.",
+  "statementComplete": true
+ },
+ {
+  "number": 40,
+  "topicId": "fis_eletrostatica",
+  "subject": "Física",
+  "chapter": "Eletrostática: Processos de Eletrização e Aplicações",
+  "title": "A carga que vai para o solo",
+  "concept": "Aterrar é ligar um corpo à Terra por um condutor.",
+  "steps": [
+   "A Terra é tão grande que recebe ou cede elétrons sem mudar de potencial de forma perceptível.",
+   "Se a estrutura fica carregada, elétrons passam pelo fio até o equilíbrio. A carga não se acumula.",
+   "É o que diz D. A e B caem porque o aterramento não serve para polarizar nem para eletrizar.",
+   "C fala em prótons: em metais, eles ficam presos aos núcleos. Quem se move é o elétron.",
+   "Alternativa D."
+  ],
+  "trap": "Marcar A por causa de “não ocorram choques”. A consequência está certa, mas a causa citada, a polarização, está errada.",
+  "retrieval": [
+   "Que partícula se move no metal?",
+   "Para onde vão os elétrons se a estrutura está negativa?"
+  ],
+  "transfer": "Exercício autoral: uma esfera com falta de elétrons é ligada à Terra. Para que lado vão os elétrons?",
+  "criteria": [
+   "Da Terra para a esfera.",
+   "A esfera fica neutra."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "promove a polarização da estrutura metálica, garantindo que não ocorram choques elétricos."
+   },
+   {
+    "id": "b",
+    "text": "causa a eletrização da estrutura metálica, impedindo a movimentação de cargas elétricas ao longo do metal."
+   },
+   {
+    "id": "c",
+    "text": "impede que os prótons da estrutura metálica se desloquem ao longo do condutor, evitando choques elétricos no usuário."
+   },
+   {
+    "id": "d",
+    "text": "evita o acúmulo de cargas elétricas na estrutura metálica, permitindo a troca gradual de elétrons entre a estrutura e o solo."
+   }
+  ],
+  "pages": [
+   24
+  ],
+  "statement": "De acordo com a ABNT NBR 5410 — Instalações elétricas de baixa tensão, é necessário garantir a equipotencialização e o aterramento de partes metálicas acessíveis em determinadas condições, a fim de evitar riscos de choque elétrico. Isso se aplica a corrimãos metálicos, especialmente quando:\n\n• passam próximos a instalações elétricas;\n• estão sujeitos à possibilidade de contato acidental com fios ou dispositivos energizados; e\n• estão instalados em áreas industriais, hospitalares ou ambientes de grande circulação, onde há maior risco elétrico.\n\nO aterramento elétrico consiste na conexão intencional de partes metálicas de um sistema elétrico ou de estruturas metálicas à Terra, por meio de condutores apropriados. (As fotos da prova mostram um corrimão metálico ligado ao chão por um fio.)\n\nCom base nas informações citadas acima, é CORRETO afirmar que o aterramento",
+  "statementComplete": true
+ },
+ {
+  "number": 41,
+  "topicId": "fis_cinematica",
+  "subject": "Física",
+  "chapter": "O Movimento Circular",
+  "title": "O helicóptero parado no ar",
+  "concept": "No movimento circular, v = ω · R.",
+  "steps": [
+   "Parado no ar, a sustentação iguala o peso: FS = m · g = 4.000 × 10 = 40.000 N.",
+   "Use FS = β · v²: 40.000 = 100 · v². Então v² = 400 e v = 20 m/s.",
+   "A velocidade angular é ω = v ÷ R = 20 ÷ 2,5.",
+   "ω = 8 rad/s.",
+   "Alternativa B."
+  ],
+  "trap": "Parar em 20 e marcar C. Esse é o valor da velocidade escalar, em m/s.",
+  "retrieval": [
+   "Por que FS é igual ao peso?",
+   "Que unidade tem a velocidade angular?"
+  ],
+  "transfer": "Exercício autoral: se a massa fosse 1.000 kg, qual seria ω?",
+  "criteria": [
+   "v² = 10.000 ÷ 100 = 100, e v = 10 m/s.",
+   "ω = 10 ÷ 2,5 = 4 rad/s."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "5,0 rad/s."
+   },
+   {
+    "id": "b",
+    "text": "8,0 rad/s."
+   },
+   {
+    "id": "c",
+    "text": "20 rad/s."
+   },
+   {
+    "id": "d",
+    "text": "24 rad/s."
+   }
+  ],
+  "pages": [
+   25
+  ],
+  "statement": "O helicóptero é uma aeronave capaz de decolar verticalmente, pairar e se deslocar em diferentes direções, graças ao movimento rotativo de suas hélices. Sua força de sustentação total (FS) é aplicada em um ponto fixo das hélices, chamado centro de pressão, e pode ser calculada pela expressão\n\nFS = β · v²\n\nem que β é uma constante e v é a velocidade escalar do movimento circular das pás.\n\nConsidere um helicóptero suspenso no ar, em repouso, cuja massa é igual a 4.000 kg e sua hélice possui um raio de centro de pressão igual a 2,5 m. Nas condições de voo, a constante β é igual a 100 kg/m e g = 10 m/s².\n\nAssinale a alternativa CORRETA que determina a velocidade angular da hélice durante esse voo.",
+  "statementComplete": true
+ },
+ {
+  "number": 42,
+  "topicId": "fis_calorimetria",
+  "subject": "Física",
+  "chapter": "Temperatura, Calor e seus Mecanismos de Transferência",
+  "title": "O ar quente que gira o exaustor",
+  "concept": "Na convecção, o ar quente sobe e o frio desce.",
+  "steps": [
+   "O ar aquecido se expande e fica menos denso que o ar frio.",
+   "Ele sobe até o teto: na figura, as camadas de cima são as mais quentes.",
+   "Ao sair pelo exaustor, empurra as pás e faz o globo girar. Com ele saem calor e energia.",
+   "A e B falam em entrada de ar que escapa, o que não faz sentido. D diz que o ar frio é menos denso.",
+   "Alternativa C."
+  ],
+  "trap": "Trocar a densidade: quente é menos denso.",
+  "retrieval": [
+   "Por que o galpão com exaustor fica mais fresco?",
+   "O que move o exaustor sem energia elétrica?"
+  ],
+  "transfer": "Exercício autoral: por que o congelador costuma ficar no alto da geladeira?",
+  "criteria": [
+   "O ar frio desce e resfria o resto.",
+   "O ar mais quente sobe e é resfriado."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "à entrada do ar quente que, por ser mais denso que o ar frio, adquire um movimento ascendente e escapa do interior do galpão, gerando movimento no exaustor."
+   },
+   {
+    "id": "b",
+    "text": "à entrada do ar frio que, por ser mais denso que o ar quente, adquire um movimento descendente e escapa do interior do galpão, gerando movimento no exaustor."
+   },
+   {
+    "id": "c",
+    "text": "à saída do ar quente que, por ser menos denso que o ar frio, adquire um movimento ascendente e escapa do interior do galpão, gerando movimento no exaustor."
+   },
+   {
+    "id": "d",
+    "text": "à saída do ar frio que, por ser menos denso que o ar quente, adquire um movimento descendente e escapa do interior do galpão, gerando movimento no exaustor."
+   }
+  ],
+  "pages": [
+   26
+  ],
+  "statement": "O exaustor eólico é um dispositivo geralmente instalado no teto de galpões, depósitos e outros ambientes fechados, com a finalidade de melhorar a ventilação. Composto por um globo giratório, ele se movimenta com a ação do vento e das correntes de ar, promovendo a renovação do ar interno, sem a necessidade de energia elétrica, funcionando de forma passiva ao aproveitar a circulação natural do ar.\n\nA imagem a seguir apresenta um gradiente de temperaturas em dois galpões submetidos às mesmas condições climáticas externas: um com exaustor eólico instalado e outro sem o equipamento de ventilação.\n\nA explicação adequada para o movimento de rotação do exaustor eólico e a dissipação de energia que ele promove no local está relacionada",
+  "statementComplete": true
+ },
+ {
+  "number": 43,
+  "topicId": "qui_organica_fundamentos",
+  "subject": "Química",
+  "chapter": "Reconhecimento de Funções Orgânicas e Algumas de suas Propriedades",
+  "title": "O hidrogênio ácido do fenol",
+  "concept": "No fenol, o grupo OH está ligado direto ao anel benzênico.",
+  "steps": [
+   "O anel tem três ligações duplas alternadas: seis elétrons pi, num plano. O H mais ácido é o do O–H. D está certa.",
+   "A: no C1 da ligação dupla há dois hidrogênios iguais. Não há cis e trans.",
+   "B: o 2-metil-butanal tem carbono quiral, mas o álcool tem três metilas iguais no mesmo carbono e não tem.",
+   "C: etanoato de metila vem de ácido etanoico e metanol. A alternativa trocou os nomes.",
+   "Alternativa D."
+  ],
+  "trap": "Em C, ler “metila” e pensar em ácido metanoico. O fim “-oato” vem do ácido; “de metila” vem do álcool.",
+  "retrieval": [
+   "Por que o fenol é mais ácido que um álcool comum?",
+   "Que condição permite a isomeria cis-trans?"
+  ],
+  "transfer": "Exercício autoral: que ácido e que álcool formam o metanoato de etila?",
+  "criteria": [
+   "Ácido metanoico e etanol.",
+   "É o par que a letra C citou por engano."
+  ],
+  "difficulty": "hard",
+  "options": [
+   {
+    "id": "a",
+    "text": "A hex-1-en-3-ona apresenta estereoisomeria espacial geométrica caracterizada como CIS, TRANS."
+   },
+   {
+    "id": "b",
+    "text": "As moléculas do 2-metil-butanal e do 2-metil-propan-2-ol apresentam estereoisomeria espacial óptica."
+   },
+   {
+    "id": "c",
+    "text": "A molécula do etanoato de metila pode ser sintetizada por meio da reação entre o ácido metanoico e o etanol."
+   },
+   {
+    "id": "d",
+    "text": "O hidroxibenzeno ou fenol é um composto plano com seis elétrons pi e hidrogênio mais ácido ligado ao átomo de oxigênio."
+   }
+  ],
+  "pages": [
+   27
+  ],
+  "statement": "Com relação às funções orgânicas oxigenadas, alguns exemplos com fórmula geral e nomenclatura são representados na figura abaixo.\n\n(Revista Virtual de Química. Acesso em: 25 abr. 2025. Adaptado.)\n\nConsiderando as características estruturais, bem como as propriedades físico-químicas dessas funções e dos compostos abaixo relacionados, assinale a alternativa CORRETA.",
+  "statementComplete": true
+ },
+ {
+  "number": 44,
+  "topicId": "qui_eletroquimica",
+  "subject": "Química",
+  "chapter": "Aspectos Quantitativos da Eletroquímica e Metalurgia",
+  "title": "Amônia que vira nitrogênio",
+  "concept": "Quem perde elétrons sofre oxidação, e a oxidação acontece no anodo.",
+  "steps": [
+   "O nitrogênio passa de −3 na amônia a 0 no N₂, e os elétrons aparecem nos produtos. É oxidação, no anodo.",
+   "A massa de 6 mol de OH⁻ é 6 × 17 = 102 g.",
+   "A equação dá 1 mol de N₂, que ocupa 22,4 L nas condições normais. C está certa.",
+   "A e B falam em redução. D diz que os elétrons são consumidos e troca reagente por produto.",
+   "Alternativa C."
+  ],
+  "trap": "Marcar B porque 6 × 18 = 108 g está certo. A água se forma, mas por oxidação, no anodo.",
+  "retrieval": [
+   "Como você reconhece a oxidação na equação?",
+   "Qual é a massa de 1 mol de OH⁻?"
+  ],
+  "transfer": "Exercício autoral: quantos litros de N₂ saem de 51 g de OH⁻?",
+  "criteria": [
+   "51 ÷ 17 = 3 mol, metade de 6.",
+   "11,2 L."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "O processo de redução da amônia aquosa envolve o consumo de 28 gramas de gás nitrogênio."
+   },
+   {
+    "id": "b",
+    "text": "O processo envolve a geração de 108 gramas de água no cátodo por meio da redução da amônia aquosa."
+   },
+   {
+    "id": "c",
+    "text": "O consumo de 102 gramas de íon hidróxido como reagente gera 22,4 litros de gás nitrogênio no anodo."
+   },
+   {
+    "id": "d",
+    "text": "O consumo de 6 mols de elétrons no anodo ocorrerá de modo que sejam gerados 102 gramas de íon de hidróxido e consumidos 108 gramas de água."
+   }
+  ],
+  "pages": [
+   28
+  ],
+  "statement": "Os processos eletroquímicos se enquadram entre as denominadas tecnologias para geração de energia limpa, uma vez que reduzem sensivelmente a geração de poluentes, se comparadas, por exemplo, à queima de combustíveis fósseis. Considere a equação do processo eletroquímico representada abaixo, admitindo as condições normais de temperatura e pressão:\n\n2 NH₃(aq) + 6 OH⁻(aq) → N₂(g) + 6 H₂O(l) + 6 e⁻\n\n(Química Nova. Acesso em: 25 abr. 2025. Adaptado.)\n\nConsiderando a equação representada, assinale a alternativa CORRETA.",
+  "statementComplete": true
+ },
+ {
+  "number": 45,
+  "topicId": "qui_oxirreducao",
+  "subject": "Química",
+  "chapter": "Processos de Oxirredução",
+  "title": "A prata da fotografia",
+  "concept": "Quem ganha elétrons se reduz e é o agente oxidante.",
+  "steps": [
+   "Para 2 mol de AgX, a equação dá 1 mol de O₂. Massa: 2 × 16 = 32 g. E O₂ é apolar. A está certa.",
+   "A prata vai de +1 a 0: ganha elétrons. É redução, e não oxidação como diz C.",
+   "O haleto fica com −1 dos dois lados. Não oxida nem reduz, então B cai.",
+   "O₂ vem da oxidação de átomos de oxigênio (de −2 a 0), e não da redução, como diz D.",
+   "Alternativa A."
+  ],
+  "trap": "Chamar a prata metálica de agente oxidante. O agente é o reagente, Ag⁺, e não o produto.",
+  "retrieval": [
+   "Qual é o número de oxidação da prata em AgX?",
+   "Por que o X não participa da troca de elétrons?"
+  ],
+  "transfer": "Exercício autoral: com 4 mol de AgX, qual é a massa de O₂?",
+  "criteria": [
+   "2 mol de O₂.",
+   "64 g."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "A massa de gás oxigênio diatômico apolar gerada será igual a 32 gramas."
+   },
+   {
+    "id": "b",
+    "text": "O haleto monovalente em questão será o principal agente tanto oxidante quanto redutor."
+   },
+   {
+    "id": "c",
+    "text": "A prata metálica será o produto da semi-equação de oxidação, atuando como agente oxidante."
+   },
+   {
+    "id": "d",
+    "text": "O oxigênio será o produto da semi-equação de redução, atuando como agente redutor e oxidante."
+   }
+  ],
+  "pages": [
+   28
+  ],
+  "statement": "Os aspectos químicos do processo de fotografia envolvem a utilização de soluções reveladoras, como, por exemplo, a reação representada pela equação abaixo. Considere as condições normais de temperatura e pressão no processo relatado.\n\n2 AgX(s) + C₉H₈O₄(aq) → 2 Ag(s) + C₉H₆O₂(aq) + 2 HX(aq) + O₂(g)\n\n(Revista Virtual de Química. Acesso em: 25 abr. 2025. Adaptado.)\n\nO processo envolve a participação de compostos tanto orgânicos quanto inorgânicos, nos quais “X” representa um haleto monovalente. Com relação aos aspectos químicos envolvidos na reação representada pela equação acima, partindo-se de dois mols do haleto de prata, assinale a alternativa CORRETA.",
+  "statementComplete": true
+ },
+ {
+  "number": 46,
+  "topicId": "qui_organica_reacoes",
+  "subject": "Química",
+  "chapter": "Acidez e Basicidade (pKa)",
+  "title": "O ácido que se abraça",
+  "concept": "Quanto menor o pKa, mais forte o ácido.",
+  "steps": [
+   "Compare o primeiro pKa: maleico 1,5; fumárico 3,0. O maleico é o mais forte.",
+   "A figura mostra por quê. Depois de perder um H⁺, o maleico forma uma ligação de hidrogênio entre os dois grupos vizinhos, e isso estabiliza a base.",
+   "No fumárico os grupos ficam em lados opostos e não se alcançam.",
+   "A cai: 6,5 é maior que 4,5, então a segunda ionização do maleico é mais fraca. B troca cis e trans. C cai porque os pKa são diferentes.",
+   "Alternativa D."
+  ],
+  "trap": "Ler pKa como acidez direta. A escala é invertida: número maior, ácido mais fraco.",
+  "retrieval": [
+   "Qual dos dois é o isômero cis?",
+   "Por que o segundo pKa do maleico é tão alto?"
+  ],
+  "transfer": "Exercício autoral: um ácido tem pKa 2 e outro, 5. Quantas vezes o Ka do primeiro é maior?",
+  "criteria": [
+   "10⁻² ÷ 10⁻⁵ = 10³.",
+   "Mil vezes."
+  ],
+  "difficulty": "hard",
+  "options": [
+   {
+    "id": "a",
+    "text": "O segundo pKa do ácido maleico caracteriza um composto mais ácido que o segundo pKa do ácido fumárico."
+   },
+   {
+    "id": "b",
+    "text": "O ácido maleico é um diastereoisômero do tipo TRANS e o ácido fumárico é um diastereoisômero do tipo CIS."
+   },
+   {
+    "id": "c",
+    "text": "Os ácidos fumárico e maleico apresentarão os mesmos percentuais de ionização por serem moléculas igualmente ácidas."
+   },
+   {
+    "id": "d",
+    "text": "O ácido maleico é o ácido mais forte por apresentar a primeira base conjugada estabilizada por interação por ligação de hidrogênio intramolecular."
+   }
+  ],
+  "pages": [
+   29
+  ],
+  "statement": "O anidrido maleico é um anidrido orgânico cíclico considerado como membro da família dos furanos que, por aquecimento, pode sofrer reação de hidratação, gerando o ácido maleico e esse, por sua vez, sob aquecimento, pode gerar o ácido fumárico, conforme representado abaixo. (1: anidrido maleico; 2: ácido maleico; 3: ácido fumárico.)\n\nSendo ácidos dicarboxílicos, as equações que representam as respectivas ionizações com valores de pKa são representadas a seguir.\n\n• Ácido maleico: pKa₁ = 1,5; pKa₂ = 6,5.\n• Ácido fumárico: pKa₁ = 3,0; pKa₂ = 4,5.\n\n(Revista Virtual de Química. Acesso em: 25 abr. 2025. Adaptado.)\n\nCom relação às características acima representadas, assinale a alternativa CORRETA.",
+  "statementComplete": true
+ },
+ {
+  "number": 47,
+  "topicId": "qui_solucoes",
+  "subject": "Química",
+  "chapter": "Dispersões",
+  "title": "Mais cafeína por mililitro",
+  "concept": "Concentração é a massa dividida pelo volume.",
+  "steps": [
+   "Divida a massa pelo volume da dose. Café: 30 ÷ 100 = 0,30 mg/mL. Chá: 28 ÷ 100 = 0,28 mg/mL.",
+   "Cola: 35 ÷ 350 = 0,10 mg/mL. Energético: 150 ÷ 450 = 0,33 mg/mL.",
+   "Tomar duas latas dobra a massa e o volume. A concentração não muda.",
+   "O maior valor é o do energético.",
+   "Alternativa A."
+  ],
+  "trap": "Somar a cafeína total. Nove latas de cola têm 315 mg, mais que os 300 mg de duas latas de energético, mas a pergunta é sobre concentração.",
+  "retrieval": [
+   "Por que a quantidade de latas não muda a concentração?",
+   "Qual opção tem a maior massa total de cafeína?"
+  ],
+  "transfer": "Exercício autoral: um preparado tem 90 mg em 300 mL. Qual é a concentração?",
+  "criteria": [
+   "0,30 mg/mL.",
+   "Igual à do café filtrado."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "Duas latas grandes de energético."
+   },
+   {
+    "id": "b",
+    "text": "Nove latas médias de refrigerante tipo cola."
+   },
+   {
+    "id": "c",
+    "text": "Dez xícaras de café comum filtrado."
+   },
+   {
+    "id": "d",
+    "text": "Onze xícaras de chá-preto."
+   }
+  ],
+  "pages": [
+   30
+  ],
+  "statement": "Desde 2004, a cafeína foi retirada da lista de substâncias proibidas pela Agência Mundial Antidoping (WADA), o que significa que seu uso é permitido por atletas. Apesar disso, há o risco de intoxicação aguda por seus usuários. Estima-se que o efeito tóxico agudo letal (dentro de 24h) promovido pela cafeína é atingido com a dose de 150 mg/Kg de massa corpórea. A causa morte está relacionada à fibrilação ventricular no sistema cardiovascular. Encontrada na composição de várias bebidas, como cafés, chás, refrigerantes do tipo cola, energéticos e outros, o alcaloide tem os países nórdicos como maiores consumidores. O Brasil ocupa apenas a 14º posição neste ranking, embora seja um dos principais produtores mundiais.\n\nAnalise a tabela a seguir, onde são reportados a massa de cafeína e o volume da dose para alguns preparos.\n\nPreparado cafeinado: massa de cafeína; volume da dose\n• Café comum filtrado: 30 mg; 100 mL (xícara)\n• Chá preto: 28 mg; 100 mL (xícara)\n• Refrigerante tipo cola: 35 mg; 350 mL (lata média)\n• Energético: 150 mg; 450 mL (lata grande)\n\nDe acordo com as informações supracitadas, assinale a alternativa CORRETA em que o montante do volume do respectivo preparado cafeinado apresenta a maior concentração dessa substância.",
+  "statementComplete": true
+ },
+ {
+  "number": 48,
+  "topicId": "qui_organica_reacoes",
+  "subject": "Química",
+  "chapter": "Reações de Substituição",
+  "title": "O flúor sai do anel",
+  "concept": "Na substituição nucleofílica, uma espécie rica em elétrons toma o lugar de outro grupo.",
+  "steps": [
+   "O composto inicial tem dois OH ligados a anéis: é um difenol, ácido. A cai.",
+   "Na etapa 1, o NaOH tira os H⁺ e forma O⁻. É reação ácido-base: não há oxirredução (B) nem substituição (C).",
+   "Na etapa 2, o O⁻ ataca o carbono do anel que tem flúor. O flúor sai como fluoreto.",
+   "Um nucleófilo trocou de lugar com o flúor num anel aromático: substituição nucleofílica aromática.",
+   "Alternativa D."
+  ],
+  "trap": "Marcar C por ver o O⁻ no intermediário. Ele surgiu pela perda de H⁺, e não por troca de grupo.",
+  "retrieval": [
+   "Por que o fenol reage com NaOH?",
+   "Que grupo do anel ajuda a saída do flúor?"
+  ],
+  "transfer": "Exercício autoral: em C₆H₅OH + NaOH, quais são os produtos?",
+  "criteria": [
+   "C₆H₅ONa e H₂O.",
+   "É uma neutralização."
+  ],
+  "difficulty": "hard",
+  "options": [
+   {
+    "id": "a",
+    "text": "O composto orgânico inicial da síntese apresenta caráter alcalino."
+   },
+   {
+    "id": "b",
+    "text": "A primeira etapa da síntese trata de uma reação de oxirredução."
+   },
+   {
+    "id": "c",
+    "text": "O primeiro intermediário reacional foi obtido por substituição nucleofílica."
+   },
+   {
+    "id": "d",
+    "text": "A segunda etapa da síntese envolve uma substituição nucleofílica aromática."
+   }
+  ],
+  "pages": [
+   31
+  ],
+  "statement": "As próteses dentárias de material sintético têm se destacado cada vez mais na odontologia moderna, devido aos avanços tecnológicos e às suas vantagens em comparação com materiais tradicionais. Feitas de resinas compostas ou acrílico, essas próteses oferecem uma série de benefícios, como durabilidade, leveza e uma estética que se assemelha aos dentes naturais.\n\nA seguir, é apresentada a rota de síntese, em duas etapas, de um polímero muito utilizado nas próteses dentárias atuais, o poli-éter-éter-acetona ou PEEK.\n\nAssinale a alternativa CORRETA em relação às substâncias envolvidas na síntese e suas reações.",
+  "statementComplete": true
+ },
+ {
+  "number": 49,
+  "topicId": "qui_organica_reacoes",
+  "subject": "Química",
+  "chapter": "Álcoois",
+  "title": "O caminho do metanol no corpo",
+  "concept": "Um álcool primário se oxida a aldeído e depois a ácido carboxílico.",
+  "steps": [
+   "Dê os nomes: I metanol, II metanal, III ácido metanoico, IV gás carbônico.",
+   "O ácido metanoico tem C=O e O–H na mesma molécula pequena. É o mais polar deles, como diz A.",
+   "B e D erram: do ácido ao CO₂ há oxidação, e o metanal vem antes do ácido.",
+   "C erra porque o CO₂ é linear. Só II e III são trigonais planos.",
+   "Alternativa A."
+  ],
+  "trap": "Marcar C porque os três têm C=O. O carbono do CO₂ tem só dois vizinhos, em linha reta.",
+  "retrieval": [
+   "Como o número de oxidação do carbono muda de I a IV?",
+   "Por que o metanol é tão perigoso?"
+  ],
+  "transfer": "Exercício autoral: o etanol segue o mesmo caminho. Que aldeído e que ácido ele forma?",
+  "criteria": [
+   "Etanal.",
+   "Ácido etanoico (acético)."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "O composto III é o ácido metanoico que possui a maior polaridade entre os compostos orgânicos envolvidos."
+   },
+   {
+    "id": "b",
+    "text": "O composto IV, conhecido como gás carbônico, resulta da reação de redução do ácido metanoico."
+   },
+   {
+    "id": "c",
+    "text": "Os compostos orgânicos II, III e IV têm a mesma geometria molecular: trigonal plana."
+   },
+   {
+    "id": "d",
+    "text": "A reação de oxidação do ácido metanoico resulta no composto metanal, de função orgânica denominada aldeído."
+   }
+  ],
+  "pages": [
+   32
+  ],
+  "statement": "O uso de solventes orgânicos no meio ocupacional pode representar um alto risco à saúde do trabalhador. Dentro dessa classe funcional de substâncias químicas, destacam-se: metanol, etilenoglicol, hexano, acetona, tolueno e outros. O metanol, especificamente, que é muito versátil quanto ao uso em processos industriais diversos, representa um potente agente tóxico àqueles que lidam com tal composto. O metanol é depressor do sistema nervoso central e pode provocar distúrbios ópticos irreversíveis, como a cegueira. No organismo humano, a sequência reacional a seguir representa a biotransformação enzimática do metanol como uma tentativa do organismo se livrar de tal agente agressor.\n\nCH₃OH (I) → CH₂O (II) → HCOOH (III) → CO₂ (IV) + H₂O\n\nAssinale a alternativa que informa CORRETAMENTE sobre as substâncias envolvidas, suas propriedades físico-químicas e suas transformações químicas.",
+  "statementComplete": true
+ },
+ {
+  "number": 50,
+  "topicId": "qui_organica_reacoes",
+  "subject": "Química",
+  "chapter": "Reações de Adição",
+  "title": "Duas águas no geraniol",
+  "concept": "Pela regra de Markovnikov, o H entra no carbono da dupla com mais hidrogênios, e o OH no outro.",
+  "steps": [
+   "Numere a cadeia a partir do CH₂OH: oito carbonos, OH em C1, duplas em C2=C3 e C6=C7, metilas em C3 e C7.",
+   "Em C2=C3, o C3 não tem H. O OH vai para C3.",
+   "Em C6=C7, o C7 não tem H. O OH vai para C7.",
+   "O produto tem OH em 1, 3 e 7: 3,7-dimetiloctan-1,3,7-triol.",
+   "Alternativa D."
+  ],
+  "trap": "Numerar pelo lado errado, como em A. Os OH devem ter os menores números: 1, 3, 7 em vez de 2, 6, 8.",
+  "retrieval": [
+   "Por que o OH vai para o carbono mais substituído?",
+   "Quantas moléculas de água reagem com uma de geraniol?"
+  ],
+  "transfer": "Exercício autoral: qual é o produto principal da hidratação do 2-metilpropeno?",
+  "criteria": [
+   "2-metilpropan-2-ol.",
+   "O OH vai para o carbono sem hidrogênio."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "2,6-dimetiloctan-2,6,8-triol."
+   },
+   {
+    "id": "b",
+    "text": "2,6-dimetiloctan-3,7,8-triol."
+   },
+   {
+    "id": "c",
+    "text": "3,7-dimetiloctan-1,2,6-triol."
+   },
+   {
+    "id": "d",
+    "text": "3,7-dimetiloctan-1,3,7-triol."
+   }
+  ],
+  "pages": [
+   33
+  ],
+  "statement": "Os óleos essenciais são compostos que vêm ganhando grande importância econômica devido às suas aplicações, que vão da aromaterapia à medicina natural, cosmética e até a indústria alimentícia. Entre esses compostos, destaca-se o geraniol, encontrado em rosas, citronela e limão.\n\nAssinale a alternativa CORRETA que apresenta o nome sistemático (IUPAC) do produto orgânico majoritário da reação do geraniol com a molécula de água (hidratação ácida), obedecendo à regra de Markovnikov.",
+  "statementComplete": true
+ },
+ {
+  "number": 51,
+  "topicId": "mat_dados_probabilidade",
+  "subject": "Matemática",
+  "chapter": "Estatística Descritiva",
+  "title": "Quanto os dados variam",
+  "concept": "O coeficiente de variação é o desvio padrão dividido pela média.",
+  "steps": [
+   "O gráfico traz média 82,2 e desvio padrão 15,7.",
+   "CV = 15,7 ÷ 82,2.",
+   "O resultado é cerca de 0,19.",
+   "Esse valor está entre 0,10 e 0,20: faixa média.",
+   "Alternativa B."
+  ],
+  "trap": "Achar que é alto porque a linha sobe e desce muito. A classificação usa a conta, e não a impressão.",
+  "retrieval": [
+   "Por que dividir o desvio pela média?",
+   "Qual desvio padrão levaria o CV a 0,20?"
+  ],
+  "transfer": "Exercício autoral: média 50 e desvio 15. Qual é a faixa?",
+  "criteria": [
+   "CV = 0,30.",
+   "Muito alto."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "baixo."
+   },
+   {
+    "id": "b",
+    "text": "médio."
+   },
+   {
+    "id": "c",
+    "text": "alto."
+   },
+   {
+    "id": "d",
+    "text": "muito alto."
+   }
+  ],
+  "pages": [
+   34
+  ],
+  "statement": "O gráfico a seguir representa as taxas de ocupação da unidade psiquiátrica (UP) do Hospital Universitário de Santa Maria (HUSM), em Santa Maria – RS, de 2000 a 2005, inclusive, em um período de seis anos, medidas mensalmente.\n\nO eixo horizontal representa as 72 medidas mensais levantadas. O eixo vertical representa a taxa de ocupação, em porcentagem (%). A imagem mostra ainda os valores da média e do desvio padrão populacional dos dados. (Média: 82,2; desvio padrão populacional: σ = 15,7.)\n\nUma maneira de se medir a variabilidade desses dados é calcular o seu coeficiente de variação (CV), que é a razão entre o desvio padrão populacional e a média, nessa ordem. O coeficiente de variação é um número adimensional. O quadro a seguir resume a definição do coeficiente de variação e a sua interpretação.\n\nCV = σ ÷ média\n• 0 ≤ CV < 0,10: baixo\n• 0,10 ≤ CV < 0,20: médio\n• 0,20 ≤ CV < 0,30: alto\n• CV ≥ 0,30: muito alto\n\nCom base nessas informações, é CORRETO afirmar que a taxa de ocupação estudada possui coeficiente de variação (CV) classificado como",
+  "statementComplete": true
+ },
+ {
+  "number": 52,
+  "topicId": "mat_funcoes",
+  "subject": "Matemática",
+  "chapter": "Função Quadrática",
+  "title": "Os meses de zero grau",
+  "concept": "Zero da função é o valor de x em que y = 0.",
+  "steps": [
+   "Faça y = 0: 4(x − 6)² − 25 = 0.",
+   "(x − 6)² = 25/4. Então x − 6 = 2,5 ou x − 6 = −2,5.",
+   "x = 8,5 ou x = 3,5.",
+   "No quadro, 3,5 está entre 3 e 4: abril. E 8,5 está entre 8 e 9: setembro.",
+   "Alternativa A."
+  ],
+  "trap": "Ler x = 3,5 como março, o 3º mês. Janeiro começa em zero, então o intervalo de 3 a 4 é o quarto mês.",
+  "retrieval": [
+   "Em que mês a temperatura é a menor?",
+   "Por que as duas raízes ficam à mesma distância de 6?"
+  ],
+  "transfer": "Exercício autoral: em que valores de x o modelo dá 15 °C?",
+  "criteria": [
+   "4(x − 6)² − 25 = 75, e (x − 6)² = 25.",
+   "x = 1 ou x = 11."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "abril e setembro."
+   },
+   {
+    "id": "b",
+    "text": "maio e outubro."
+   },
+   {
+    "id": "c",
+    "text": "junho e novembro."
+   },
+   {
+    "id": "d",
+    "text": "julho e dezembro."
+   }
+  ],
+  "pages": [
+   35
+  ],
+  "statement": "“Hipotermia” é a temperatura corporal reduzida que acontece quando um corpo dissipa mais calor do que produz internamente durante tempo suficientemente prolongado. Nos seres humanos, é definida como uma temperatura padrão do corpo abaixo de 35,0 °C. Condições prolongadas de hipotermia constituem um risco à saúde humana.\n\nUma médica formada em estudos de hipotermia construiu um modelo matemático para aproximar as temperaturas de determinada cidade ao longo do ano. O modelo adotado pela médica é o seguinte:\n\ny = f(x) = (1/5) · [4(x − 6)² − 25], com 0 ≤ x < 12\n\nNesse modelo, x representa o tempo ao longo do ano (em meses), enquanto y = f(x) representa a respectiva temperatura (em graus Celsius, °C). A relação entre o valor de x e o mês do ano é dada a seguir:\n\n• 0 ≤ x < 1: janeiro\n• 1 ≤ x < 2: fevereiro\n• 2 ≤ x < 3: março\n• 3 ≤ x < 4: abril\n• 4 ≤ x < 5: maio\n• 5 ≤ x < 6: junho\n• 6 ≤ x < 7: julho\n• 7 ≤ x < 8: agosto\n• 8 ≤ x < 9: setembro\n• 9 ≤ x < 10: outubro\n• 10 ≤ x < 11: novembro\n• 11 ≤ x < 12: dezembro\n\nA médica deseja saber em quais meses do ano é atingida exatamente a temperatura de 0 ºC (zero grau Celsius). De acordo com o modelo criado pela médica, esses meses são, respectivamente:",
+  "statementComplete": true
+ },
+ {
+  "number": 53,
+  "topicId": "mat_geometria_plana",
+  "subject": "Matemática",
+  "chapter": "Áreas de Polígonos",
+  "title": "A farmácia que encolheu",
+  "concept": "A redução percentual é a parte perdida dividida pelo total de antes.",
+  "steps": [
+   "Área do trapézio: (7 + 6) × 4 ÷ 2 = 26 m².",
+   "Área da farmácia nova: 4 × 4 = 16 m².",
+   "Perdeu 26 − 16 = 10 m².",
+   "10 ÷ 26 ≈ 0,385, ou seja, 38,5%.",
+   "Alternativa B."
+  ],
+  "trap": "Dividir 10 por 16. A comparação é com a área que existia antes.",
+  "retrieval": [
+   "Como conferir a área do depósito pela figura?",
+   "Que porcentagem a farmácia manteve?"
+  ],
+  "transfer": "Exercício autoral: uma sala de 40 m² perde 10 m². Qual é a redução?",
+  "criteria": [
+   "10 ÷ 40.",
+   "25%."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "36,5%."
+   },
+   {
+    "id": "b",
+    "text": "38,5%."
+   },
+   {
+    "id": "c",
+    "text": "40,5%."
+   },
+   {
+    "id": "d",
+    "text": "42,5%."
+   }
+  ],
+  "pages": [
+   36
+  ],
+  "statement": "A planta baixa da farmácia de um hospital possui o formato de um trapézio retângulo ABCD, cujos lados têm medidas AB = 7 m (base maior), CD = 6 m (base menor) e AD = 4 m (altura).\n\nSerá construída uma parede EF, paralela ao lado AD (veja a imagem a seguir). A ideia é reduzir o tamanho da farmácia e fazer um depósito ao lado. Após a reforma, a planta da farmácia “nova” será o quadrado AEFD com lados de medida AE = EF = FD = DA = 4 m. A área restante caberá ao depósito. Para efeito desta questão, desconsidere as espessuras das paredes.\n\nA redução da área da farmácia será de, aproximadamente:",
+  "statementComplete": true
+ },
+ {
+  "number": 54,
+  "topicId": "mat_sequencias_matrizes",
+  "subject": "Matemática",
+  "chapter": "Sequências",
+  "title": "Células em Fibonacci",
+  "concept": "Cada termo de Fibonacci é a soma dos dois anteriores.",
+  "steps": [
+   "Continue a tabela: F₁₁ = 55 + 89 = 144, F₁₂ = 233 e F₁₃ = 377.",
+   "C(9) = 5 · 144 − 3 · 55 = 555.",
+   "C(10) = 5 · 233 − 3 · 89 = 898, ainda abaixo de 1.000.",
+   "C(11) = 5 · 377 − 3 · 144 = 1.453. É o primeiro dia acima de 1.000.",
+   "Alternativa C."
+  ],
+  "trap": "Trocar o índice: C(10) usa F₁₂ e F₁₀, e não F₁₀ e F₈. Veja também que a sequência começa em F₀.",
+  "retrieval": [
+   "Por que é preciso testar o dia 10?",
+   "Quanto vale C(1)?"
+  ],
+  "transfer": "Exercício autoral: calcule C(2).",
+  "criteria": [
+   "5 · F₄ − 3 · F₂ = 5 · 5 − 3 · 2.",
+   "19."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "9º dia."
+   },
+   {
+    "id": "b",
+    "text": "10º dia."
+   },
+   {
+    "id": "c",
+    "text": "11º dia."
+   },
+   {
+    "id": "d",
+    "text": "12º dia."
+   }
+  ],
+  "pages": [
+   37
+  ],
+  "statement": "A sequência de Fibonacci é uma sequência (Fₙ) de números naturais definida da seguinte maneira:\n\nF₀ = F₁ = 1\nFₙ = Fₙ₋₁ + Fₙ₋₂ (n ∈ ℕ; n ≥ 2)\n\nEm outras palavras, os dois termos iniciais são iguais a 1 e, a partir do termo seguinte, cada termo é a soma dos dois imediatamente anteriores a ele. Os primeiros termos são os seguintes:\n\nF₀ = 1; F₁ = 1; F₂ = 2; F₃ = 3; F₄ = 5; F₅ = 8; F₆ = 13; F₇ = 21; F₈ = 34; F₉ = 55; F₁₀ = 89; ...\n\nA sequência de Fibonacci aparece amplamente como um padrão da natureza, em conexão com processos biológicos, como, por exemplo, o crescimento de populações celulares. Considere que, em um experimento, o número de células em uma cultura segue a relação:\n\nC(n) = 5 · Fₙ₊₂ − 3 · Fₙ (n ∈ ℕ; n ≥ 1), em que C(n) é a quantidade de células no dia n.\n\nSabendo-se que a capacidade máxima do recipiente de cultura é de 1000 células, determine o primeiro dia (n) em que C(n) > 1000.",
+  "statementComplete": true
+ },
+ {
+  "number": 56,
+  "topicId": "mat_aritmetica_proporcionalidade",
+  "subject": "Matemática",
+  "chapter": "Razão e Proporção",
+  "title": "Residentes e plantonistas",
+  "concept": "Se a razão é 3 para 8, as quantidades são 3k e 8k.",
+  "steps": [
+   "Residentes: 3k. Plantonistas: 8k.",
+   "Depois da mudança: 6k ÷ (8k + 40) = 13/24.",
+   "Multiplique em cruz: 144k = 104k + 520. Então 40k = 520 e k = 13.",
+   "A diferença é 8k − 3k = 5k = 65.",
+   "Alternativa C."
+  ],
+  "trap": "Marcar 39, que é o número de residentes (3 × 13), ou 104, o de plantonistas.",
+  "retrieval": [
+   "Quantos plantonistas há depois do aumento?",
+   "Como conferir a razão 13 para 24?"
+  ],
+  "transfer": "Exercício autoral: a razão entre gatos e cães é 2 para 5, e há 12 cães a mais. Quantos gatos há?",
+  "criteria": [
+   "3k = 12, e k = 4.",
+   "8 gatos."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "26."
+   },
+   {
+    "id": "b",
+    "text": "39."
+   },
+   {
+    "id": "c",
+    "text": "65."
+   },
+   {
+    "id": "d",
+    "text": "104."
+   }
+  ],
+  "pages": [
+   38
+  ],
+  "statement": "Em uma determinada rede de hospitais, a razão entre o número de médicos residentes e o de médicos plantonistas é de 3 para 8. Se dobrarmos o número de residentes e aumentarmos em 40 a quantidade de plantonistas, a nova razão será de 13 para 24. Qual será, então, a diferença entre o número de plantonistas e residentes nessa rede?",
+  "statementComplete": true
+ },
+ {
+  "number": 57,
+  "topicId": "mat_geometria_espacial",
+  "subject": "Matemática",
+  "chapter": "Sólidos de Revolução",
+  "title": "O que cabe na cápsula",
+  "concept": "A cápsula é um cilindro com duas metades de esfera.",
+  "steps": [
+   "O diâmetro é 8 mm, então r = 4 mm. Os dois hemisférios somam 8 mm de comprimento, e o cilindro fica com 21 − 8 = 13 mm.",
+   "Cilindro: 3 × 4² × 13 = 624 mm³.",
+   "Esfera: (4/3) × 3 × 4³ = 256 mm³. Total: 880 mm³.",
+   "85% de 880 = 748 mm³, perto de 750 mg.",
+   "Alternativa A."
+  ],
+  "trap": "Usar 21 mm como altura do cilindro. As pontas redondas já estão dentro desses 21 mm.",
+  "retrieval": [
+   "Por que dois hemisférios formam uma esfera?",
+   "Que remédio sairia se você esquecesse os 85%?"
+  ],
+  "transfer": "Exercício autoral: com diâmetro 6 mm, comprimento 16 mm e π = 3, qual é o volume total?",
+  "criteria": [
+   "Cilindro: 3 × 9 × 10 = 270. Esfera: 4 × 27 = 108.",
+   "378 mm³."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "levofloxacino 750 mg."
+   },
+   {
+    "id": "b",
+    "text": "ibuprofeno 800 mg."
+   },
+   {
+    "id": "c",
+    "text": "amoxicilina 875 mg."
+   },
+   {
+    "id": "d",
+    "text": "daflon 1000 mg."
+   }
+  ],
+  "pages": [
+   39
+  ],
+  "statement": "Os remédios em cápsulas consistem em invólucros, geralmente de gelatina ou material vegetal, que contêm o princípio ativo em forma líquida, pastosa ou em pó. Uma das principais vantagens das cápsulas é a facilidade de ingestão e a liberação mais controlada do medicamento no organismo, o que pode melhorar sua absorção e eficácia. Além disso, elas ajudam a mascarar o sabor desagradável de certos compostos, tornando o tratamento mais confortável para o paciente.\n\nUm paciente internado em um determinado hospital recebeu a prescrição de um medicamento em cápsula cujas dimensões estão indicadas na figura a seguir. (Comprimento total: 21 mm; largura: 8 mm.)\n\nA cápsula tem o formato de um cilindro com hemisférios nas extremidades. Sabe-se que, nesse caso, a cápsula não é totalmente preenchida, podendo conter, no máximo, cerca de 85% de sua capacidade de armazenamento.\n\nConsiderando π = 3 e observando que em 1mm³ cabe 1mg de medicação, observa-se que o medicamento prescrito foi:",
+  "statementComplete": true
+ },
+ {
+  "number": 58,
+  "topicId": "mat_sequencias_matrizes",
+  "subject": "Matemática",
+  "chapter": "Sistemas de Equações",
+  "title": "Três remédios, três contas",
+  "concept": "Cada paciente dá uma equação com as mesmas três incógnitas.",
+  "steps": [
+   "Monte: a + 3b + c = 120; 3a + 2b + 4c = 224; 2a + b + 3c = 152.",
+   "Da primeira, c = 120 − a − 3b. Ponha nas outras: a + 10b = 256 e a + 8b = 208.",
+   "Subtraia: 2b = 48, b = 24. Então a = 16 e c = 120 − 16 − 72 = 32.",
+   "16, 24, 32: soma-se sempre 8. É progressão aritmética de razão 8.",
+   "Alternativa C."
+  ],
+  "trap": "Ver 16 e 32 e pensar em dobro. O termo do meio, 24, mostra que a sequência soma.",
+  "retrieval": [
+   "Como conferir os valores no paciente 2?",
+   "O que faria a sequência ser geométrica?"
+  ],
+  "transfer": "Exercício autoral: se a + b = 10 e a − b = 4, quais são os valores?",
+  "criteria": [
+   "2a = 14, e a = 7.",
+   "b = 3."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "aritmética de razão 4."
+   },
+   {
+    "id": "b",
+    "text": "geométrica de razão 4."
+   },
+   {
+    "id": "c",
+    "text": "aritmética de razão 8."
+   },
+   {
+    "id": "d",
+    "text": "geométrica de razão 8."
+   }
+  ],
+  "pages": [
+   40
+  ],
+  "statement": "Em um hospital pediátrico, uma ala específica é dedicada ao tratamento de uma doença infectocontagiosa. Nessa ala, três pacientes receberam diferentes dosagens de três medicações — identificadas como a, b e c — ao longo de três dias consecutivos.\n\nA quantidade de cada medicação aplicada por paciente variou a cada dia, conforme a tabela 1; a dosagem final total (em mg) recebida por cada paciente ao fim dos três dias está descrita na terceira tabela.\n\nTabela 1 (quantidades nos dias 1, 2 e 3)\n• Paciente 1: 1, 3, 1\n• Paciente 2: 3, 2, 4\n• Paciente 3: 2, 1, 3\n\nTabela 2 (medicação de cada dia): dia 1, a; dia 2, b; dia 3, c.\n\nTabela 3 (dosagem final, em mg)\n• Paciente 1: 120\n• Paciente 2: 224\n• Paciente 3: 152\n\nObserva-se, então, que as dosagens das medicações obedecem a uma progressão",
+  "statementComplete": true
+ },
+ {
+  "number": 59,
+  "topicId": "mat_geometria_plana",
+  "subject": "Matemática",
+  "chapter": "Triângulo Retângulo",
+  "title": "A sombra da tirolesa",
+  "concept": "O cabo é a hipotenusa. A altura e o deslocamento horizontal são os catetos.",
+  "steps": [
+   "A diferença de altitude é 1.200 − 750 = 450 m.",
+   "Pitágoras: 3.400² = 450² + d².",
+   "d² = 11.560.000 − 202.500 = 11.357.500.",
+   "d ≈ 3.370 m.",
+   "Alternativa D."
+  ],
+  "trap": "Usar 1.200 m como cateto. A cidade já está a 750 m, e o desnível é só a diferença. Com 1.200, a conta daria outra alternativa, 3.181.",
+  "retrieval": [
+   "Por que o deslocamento horizontal é quase igual ao cabo?",
+   "Que dado do texto sobra?"
+  ],
+  "transfer": "Exercício autoral: um cabo de 50 m desce 30 m. Qual é o deslocamento horizontal?",
+  "criteria": [
+   "50² − 30² = 1.600.",
+   "40 m."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "3070 m."
+   },
+   {
+    "id": "b",
+    "text": "3181 m."
+   },
+   {
+    "id": "c",
+    "text": "3316 m."
+   },
+   {
+    "id": "d",
+    "text": "3370 m."
+   }
+  ],
+  "pages": [
+   41
+  ],
+  "statement": "A tirolesa é uma atividade de ecoturismo que envolve deslizar por um cabo aéreo ancorado entre dois pontos, proporcionando a sensação de sobrevoar a paisagem. Em 2025, a maior tirolesa do mundo será inaugurada em Socorro, município brasileiro do estado de São Paulo, situado a uma altitude de 750 metros.\n\nRepresentada na figura seguinte, a atração turística terá uma das pontas do cabo aéreo ancorada no Pico da Cascavel, a 1200 metros acima do nível do mar. Esse ponto, conhecido por ser um dos locais mais altos da região, oferece uma vista panorâmica, permitindo a interação com cenários deslumbrantes da Serra da Mantiqueira. (A ilustração mostra o cabo descendo em linha reta do pico até o nível da cidade.)\n\nA tirolesa de Socorro terá 3400 m de extensão e será a maior do mundo, superando a atual localizada na montanha Jebel Jais, nos Emirados Árabes, com 2830 m de extensão. A aventura possibilitará uma experiência emocionante e divertida, num deslocamento horizontal de, aproximadamente:",
+  "statementComplete": true
+ },
+ {
+  "number": 60,
+  "topicId": "mat_sequencias_matrizes",
+  "subject": "Matemática",
+  "chapter": "Progressão Geométrica",
+  "title": "Os grãos do tabuleiro",
+  "concept": "A soma 1 + 2 + 4 + ... com n termos é 2ⁿ − 1.",
+  "steps": [
+   "As casas têm 2⁰, 2¹, 2², ..., 2⁶³ grãos. São 64 termos.",
+   "A soma da PG é S = a₁ · (qⁿ − 1) ÷ (q − 1).",
+   "S = 1 · (2⁶⁴ − 1) ÷ (2 − 1).",
+   "S = 2⁶⁴ − 1.",
+   "Alternativa C."
+  ],
+  "trap": "Marcar 2⁶³. Isso é só o que cabe na última casa, e o pedido soma todas.",
+  "retrieval": [
+   "Quanto dá a soma das três primeiras casas?",
+   "Por que a última casa tem expoente 63, e não 64?"
+  ],
+  "transfer": "Exercício autoral: e se o tabuleiro tivesse 10 casas?",
+  "criteria": [
+   "2¹⁰ − 1.",
+   "1.023 grãos."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "2⁶³."
+   },
+   {
+    "id": "b",
+    "text": "2⁶³ + 1."
+   },
+   {
+    "id": "c",
+    "text": "2⁶⁴ − 1."
+   },
+   {
+    "id": "d",
+    "text": "2⁶⁴."
+   }
+  ],
+  "pages": [
+   42
+  ],
+  "statement": "Você já ouviu falar da lenda de Sissa?\n\nDiz a lenda que, há muitos séculos, na Índia, um rei chamou o servo mais inteligente da região, conhecido como Sissa, e pediu que ele criasse um jogo. Passado algum tempo, Sissa apresentou sua invenção: um tabuleiro quadriculado, com oito linhas, oito colunas e peças inspiradas no exército indiano, atualmente conhecido como jogo de xadrez.\n\nO rei, agradecido, permitiu que o servo escolhesse uma recompensa, e Sissa, mostrando-lhe o tabuleiro, pediu que lhe pagasse:\n\n• um grão de trigo para a primeira casa do tabuleiro;\n• para a segunda casa, pediu dois grãos;\n• para a terceira casa, pediu quatro grãos;\n• e assim, sucessivamente, duplicando a quantidade em cada casa, até atingir a sexagésima quarta casa que compunha o tabuleiro.\n\nO rei achou o pedido simples e concordou. Pediu que seus matemáticos calculassem o número de grãos de trigo que deveria ser repassado ao súdito.\n\nEsse número encontra-se CORRETAMENTE indicado em:",
+  "statementComplete": true
+ }
+]
