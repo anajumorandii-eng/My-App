@@ -1,0 +1,110 @@
+{
+ "board": "UFJF",
+ "year": 2023,
+ "phase": "PISM Módulo III · 1º dia",
+ "version": "Dia 1",
+ "examUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2022/12/ERRATA-PROVA-PISM-2023-DIA_1-M%C3%93DULO_III-Sa%C3%BAde.pdf",
+ "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2022/12/RETI-GABARITO-PISM-2023-OBJETIVA-D1-P3-MATEM%C3%81TICA-BIOLOGIA.pdf",
+ "excludedNumbers": [],
+ "idPrefix": "ufjf_2023_d1",
+ "sourceFile": "UFJF_PISM_2023_modulo3_dia_1.pdf",
+ "totalQuestions": 20,
+ "firstNumber": 1,
+ "optionIds": "abcde",
+ "selectedNumbers": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "answerKeyFormat": "ufjf",
+ "keyMarker": "MÓDULO 3 – DIA 1",
+ "examSha256": "26b69e8134dc96b5d2fe7381b4a41329b9dd42d0c13ecfb1d4889637c4a85b29",
+ "answerKeySha256": "03457ec5cd1ade6c731925c3302613b6c96568f5be44e5a1481008cab0f6ba19",
+ "answerKeyTextSha256": "90377a10b18c2277bc5844d062d19c775cedb86ef010734a4865362144f3a25f",
+ "answerKeyTextFile": "gabaritos/UFJF/ufjf-2023-d1.txt",
+ "itemsFile": "scripts/data/ufjf-2023-d1-expansao.json",
+ "media": [
+  {
+   "page": 3,
+   "url": "/question-media/oficiais/ufjf-2023-d1/p03.webp",
+   "sha256": "59fb264cae8d75ff176d2e1ff52f1d4c9184c9c5b06d2b75782dc581c1e82fcd"
+  },
+  {
+   "page": 4,
+   "url": "/question-media/oficiais/ufjf-2023-d1/p04.webp",
+   "sha256": "0ba1d7c0929e6604aa3e4caa59072e506a325c732ff98e157223968d2d155293"
+  },
+  {
+   "page": 5,
+   "url": "/question-media/oficiais/ufjf-2023-d1/p05.webp",
+   "sha256": "7cf07619ca1706f9306f8ce2650b34ec69bd944ade0bf5119fbd7b7f55e76be9"
+  },
+  {
+   "page": 6,
+   "url": "/question-media/oficiais/ufjf-2023-d1/p06.webp",
+   "sha256": "562727ffa46095488b4f2ed2f64e1b399e86b66716a43f315044f7688899b282"
+  },
+  {
+   "page": 7,
+   "url": "/question-media/oficiais/ufjf-2023-d1/p07.webp",
+   "sha256": "9f92005f329886df67dab7d43bc2c275800b25c4b0cf793abd4902a485d553d0"
+  },
+  {
+   "page": 8,
+   "url": "/question-media/oficiais/ufjf-2023-d1/p08.webp",
+   "sha256": "f1aa7e066845f8efb2d2bb17f43fd91a46b9ac5de7e52a7ce9e8ed6e04808e7b"
+  },
+  {
+   "page": 9,
+   "url": "/question-media/oficiais/ufjf-2023-d1/p09.webp",
+   "sha256": "ceb3676e8f45278fa7a8e895d747bb302f87899ee588b4824a34a4948542164c"
+  },
+  {
+   "page": 10,
+   "url": "/question-media/oficiais/ufjf-2023-d1/p10.webp",
+   "sha256": "0359693012c02a84860b7995723b5519df0626a6cb2aefbe025b6cb4d52c3cc0"
+  },
+  {
+   "page": 11,
+   "url": "/question-media/oficiais/ufjf-2023-d1/p11.webp",
+   "sha256": "afd01de324473f0f62cd5802fa147a24a3478121a6639a34a6b634e0f1bb8219"
+  },
+  {
+   "page": 12,
+   "url": "/question-media/oficiais/ufjf-2023-d1/p12.webp",
+   "sha256": "780dd8018c87b1895af5b87a2ad710ff3767231b237af48c017d5b34a7beb34d"
+  },
+  {
+   "page": 13,
+   "url": "/question-media/oficiais/ufjf-2023-d1/p13.webp",
+   "sha256": "10984f53129ca975b73f0b663e4cdad96c6ec779f002f30a72f2e0ad5b1aaa79"
+  },
+  {
+   "page": 14,
+   "url": "/question-media/oficiais/ufjf-2023-d1/p14.webp",
+   "sha256": "51fffe3a1cc7837ef457d24145dc7edfe2a6978ec7e6928752a9208db3f83a82"
+  },
+  {
+   "page": 15,
+   "url": "/question-media/oficiais/ufjf-2023-d1/p15.webp",
+   "sha256": "b918f531b6f782e189a5180ff9dd343870967d069dfb0ad9fc94bcac33f3676c"
+  }
+ ]
+}

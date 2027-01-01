@@ -1,0 +1,904 @@
+[
+ {
+  "number": 1,
+  "topicId": "fis_eletrostatica",
+  "subject": "Física",
+  "chapter": "Campo Elétrico Uniforme: Abordagem Escalar e Abordagem Vetorial",
+  "title": "No sentido do campo, o potencial cai",
+  "concept": "O campo elétrico aponta para onde o potencial diminui. Num campo uniforme, a queda é o campo vezes a distância percorrida no sentido dele.",
+  "steps": [
+   "O campo vai de X₁ para X₂. Andar nesse sentido é “descer” o potencial.",
+   "Então V₂ é menor que V₁, e V₂ − V₁ tem de ser negativo.",
+   "O tamanho da diferença é E · d, com d = X₂ − X₁.",
+   "Junte sinal e tamanho: V₂ − V₁ = −E(X₂ − X₁). A carga Q não entra: o potencial é do ponto, e não da carga.",
+   "Alternativa D."
+  ],
+  "trap": "Marcar A, que tem o valor certo e o sinal trocado. Ou B, que é a variação da energia potencial, e não do potencial.",
+  "retrieval": [
+   "O que mudaria se a carga fosse negativa?",
+   "Qual é a unidade de E · d?"
+  ],
+  "transfer": "Exercício autoral: num campo uniforme de 200 V/m, um ponto está 0,5 m à frente do outro, no sentido do campo. Qual é a diferença de potencial?",
+  "criteria": [
+   "V₂ − V₁ = −200 · 0,5.",
+   "−100 V."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "V₂ – V₁ = E(X₂ − X₁)"
+   },
+   {
+    "id": "b",
+    "text": "V₂ – V₁ = −QE(X₂ − X₁)"
+   },
+   {
+    "id": "c",
+    "text": "V₂ – V₁ = 0"
+   },
+   {
+    "id": "d",
+    "text": "V₂ – V₁ = −E(X₂ − X₁)"
+   },
+   {
+    "id": "e",
+    "text": "V₂ – V₁ = QE"
+   }
+  ],
+  "pages": [
+   3
+  ],
+  "statement": "A Diferença de potencial (d.d.p), também denominada de tensão elétrica (V), é uma grandeza física que está relacionada com o conceito de corrente elétrica. Sem essa tensão não seria possível transportar cargas elétricas, por exemplo, de uma hidrelética até as casas, as fábricas, etc. Considerando um caso simples, de uma carga Q, positiva, se movimentando ao longo do eixo x, do ponto X1 ao ponto X2, em uma região onde é definido um campo elétrico constante E com sentido de X1 a X2, qual expressão representa a diferença de potencial V2 – V1 entre X2 e X1?",
+  "statementComplete": true
+ },
+ {
+  "number": 2,
+  "topicId": "fis_ondulatoria",
+  "subject": "Física",
+  "chapter": "Ondulatória: Ondas Eletromagnéticas",
+  "title": "Luz no vácuo, energia na frequência",
+  "concept": "Ondas eletromagnéticas se propagam até no vácuo. Quanto maior a frequência, maior a energia de cada fóton: infravermelho < visível < ultravioleta.",
+  "steps": [
+   "I: a luz do Sol atravessa o vácuo até nós. Não precisa de meio. Falsa.",
+   "II: infravermelho significa “abaixo do vermelho”, com frequência menor que a da luz visível. Falsa.",
+   "III: o ultravioleta tem frequência maior, logo mais energia. Verdadeira. IV: verdadeira, pelo mesmo motivo que derruba I.",
+   "V: na água e no vidro a luz anda mais devagar que no vácuo. Verdadeira. Corretas: III, IV e V.",
+   "Alternativa C."
+  ],
+  "trap": "Ligar comprimento de onda grande a energia grande. É o contrário: E = h · f, e f diminui quando o comprimento de onda aumenta.",
+  "retrieval": [
+   "Por que I e IV não podem ser as duas verdadeiras?",
+   "Que cor visível tem fótons com mais energia?"
+  ],
+  "transfer": "Exercício autoral: qual é a frequência de uma luz de 600 nm no vácuo? Use c = 3 · 10⁸ m/s.",
+  "criteria": [
+   "f = 3 · 10⁸ / (6 · 10⁻⁷).",
+   "5 · 10¹⁴ Hz."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "I, III e V"
+   },
+   {
+    "id": "b",
+    "text": "III, IV e II"
+   },
+   {
+    "id": "c",
+    "text": "III, IV e V"
+   },
+   {
+    "id": "d",
+    "text": "I, IV e V"
+   },
+   {
+    "id": "e",
+    "text": "I, II e III"
+   }
+  ],
+  "pages": [
+   3
+  ],
+  "statement": "A luz visível compreende apenas uma pequena parte de todo o espectro eletromagnético. O olho humano é sensível aos comprimentos de onda, que variam de 400 nm a 700 nm, chamado de espectro visível. Com relação às ondas eletromagnéticas e ao espectro visível, avalie as seguintes afirmativas.\n\nI) As ondas eletromagnéticas necessitam de um meio para se propagarem.\nII) Radiações na faixa do infravermelho apresentam frequência de oscilação maior quando comparadas à luz visível.\nIII) Radiações na região do ultravioleta apresentam energias maiores que a luz visível.\nIV) A luz visível, sendo uma onda eletromagnética, não necessita de um meio para se propagar.\nV) A velocidade de propagação da luz depende do meio em que ela se propaga.\n\nAssinale a alternativa que corresponde aos itens CORRETOS:",
+  "statementComplete": true
+ },
+ {
+  "number": 3,
+  "topicId": "fis_circuitos",
+  "subject": "Física",
+  "chapter": "Potência Elétrica",
+  "title": "O fusível e a corrente do circuito",
+  "concept": "A lei de Ohm dá a corrente: i = U/R. A potência é P = U · i. O fusível precisa aguentar a corrente normal e queimar acima dela.",
+  "steps": [
+   "Dados: U = 110 V e R = 55 Ω.",
+   "Corrente: i = 110/55 = 2 A.",
+   "Potência: P = 110 · 2 = 220 W.",
+   "Confira por outro caminho: P = U²/R = 12100/55 = 220 W.",
+   "Alternativa C."
+  ],
+  "trap": "Acertar a corrente e não conferir a potência: E também traz 2 A, mas com 165 W.",
+  "retrieval": [
+   "O que acontece com o fusível se a corrente chegar a 5 A?",
+   "Como a potência muda se a resistência cair pela metade?"
+  ],
+  "transfer": "Exercício autoral: um chuveiro de 4400 W funciona em 220 V. Qual é a corrente?",
+  "criteria": [
+   "i = 4400/220.",
+   "20 A."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "1 A e 110 W"
+   },
+   {
+    "id": "b",
+    "text": "1,5 A e 165 W"
+   },
+   {
+    "id": "c",
+    "text": "2 A e 220 W"
+   },
+   {
+    "id": "d",
+    "text": "1 A e 165 W"
+   },
+   {
+    "id": "e",
+    "text": "2 A e 165 W"
+   }
+  ],
+  "pages": [
+   4
+  ],
+  "statement": "Para proteger um sistema elétrico de sobrecargas na rede, foi inserido um fusível na entrada de alimentação. Sabendo que a tensão de operação do sistema é de 110 V e fazendo um circuito equivalente, determina-se que a resistência total é de 55 ohms. Calcule a corrente máxima que o fusível deve suportar e a potência elétrica máxima que o equipamento dissipa.",
+  "statementComplete": true
+ },
+ {
+  "number": 4,
+  "topicId": "fis_fisica_moderna",
+  "subject": "Física",
+  "chapter": "Noções Básicas de Física Quântica",
+  "title": "A cor arranca, o brilho só aumenta a conta",
+  "concept": "No efeito fotoelétrico, cada elétron absorve um fóton. A energia que sobra é E = h · f − W, em que W é o trabalho para sair do metal.",
+  "steps": [
+   "I: o fóton age como partícula, e isso explica o efeito. Verdadeira. II: a visão ondulatória não consegue explicá-lo. Falsa.",
+   "III: mais intensidade significa mais fótons e mais elétrons, e não elétrons mais energéticos. Falsa.",
+   "IV: a energia do elétron cresce com a frequência. Verdadeira.",
+   "V: é a própria equação, com a energia do fóton e a função trabalho. Verdadeira. Corretas: I, IV e V.",
+   "Alternativa D."
+  ],
+  "trap": "Achar que uma luz vermelha bem forte arranca elétrons com mais energia. Se a frequência for baixa, não arranca nenhum.",
+  "retrieval": [
+   "O que muda quando se aumenta só a intensidade?",
+   "Por que existe uma frequência mínima?"
+  ],
+  "transfer": "Exercício autoral: fótons de 5 eV atingem um metal com função trabalho de 2,3 eV. Qual é a energia máxima dos elétrons?",
+  "criteria": [
+   "5 − 2,3.",
+   "2,7 eV."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "II, III e IV"
+   },
+   {
+    "id": "b",
+    "text": "I, III e IV"
+   },
+   {
+    "id": "c",
+    "text": "II, IV e V"
+   },
+   {
+    "id": "d",
+    "text": "I, IV e V"
+   },
+   {
+    "id": "e",
+    "text": "III, IV e V"
+   }
+  ],
+  "pages": [
+   4
+  ],
+  "statement": "A Física moderna surgiu entre o final do século 19 e início do século 20. Novas teorias foram elaboradas para explicar fenômenos que eram observados nos laboratórios de pesquisa da época e que intrigavam os cientistas por não encontrarem na Física Clássica teorias que fossem capazes de explicar fenômenos como, por exemplo, o efeito fotoelétrico. Com relação a esse efeito, avalie as seguintes afirmações:\n\nI) O efeito fotoelétrico pode ser explicado considerando o comportamento corpuscular da luz.\nII) O efeito fotoelétrico pode ser explicado considerando o comportamento ondulatório da luz.\nIII) A energia do elétron arrancado do metal devido ao efeito fotoelétrico depende da intensidade da radiação eletromagnética que incide no metal.\nIV) A energia do elétron arrancado do metal devido ao efeito fotoelétrico depende da frequência da radiação eletromagnética que incide no metal.\nV) A energia do elétron arrancado do metal devido ao efeito fotoelétrico depende da energia do fóton da radiação eletromagnética que incide no metal e da função trabalho para arrancar o elétron do metal.\n\nAssinale a alternativa que corresponde aos itens CORRETOS:",
+  "statementComplete": true
+ },
+ {
+  "number": 5,
+  "topicId": "fis_eletromagnetismo",
+  "subject": "Física",
+  "chapter": "Força Magnética e Análise de Lançamentos de Cargas em um Campo Magnético Uniforme",
+  "title": "A força aponta para o centro",
+  "concept": "Quem curva a trajetória é a força magnética, e ela aponta para o centro do círculo. Para o elétron, a regra da mão dá o sentido oposto, porque a carga é negativa.",
+  "steps": [
+   "Na figura, o elétron está no ponto mais à esquerda do círculo, e o centro fica à sua direita. Logo, a força é +y.",
+   "A velocidade é +z, para cima.",
+   "Para uma carga positiva, a força teria o sentido de v × B. Para o elétron é o oposto, então v × B precisa dar −y.",
+   "Teste B = −x: z × x = +y, então z × (−x) = −y. Serve. O campo é −x, entrando na página.",
+   "Alternativa C."
+  ],
+  "trap": "Aplicar a regra da mão sem inverter o sinal da carga. O campo sairia como +x.",
+  "retrieval": [
+   "Para onde apontaria a força se fosse um próton com a mesma velocidade e o mesmo campo?",
+   "Por que a força magnética não muda o módulo da velocidade?"
+  ],
+  "transfer": "Exercício autoral: no ponto mais alto do círculo, com o mesmo campo, qual é o sentido da força?",
+  "criteria": [
+   "O centro está abaixo.",
+   "−z."
+  ],
+  "difficulty": "hard",
+  "options": [
+   {
+    "id": "a",
+    "text": "+y e −x"
+   },
+   {
+    "id": "b",
+    "text": "−x e +z"
+   },
+   {
+    "id": "c",
+    "text": "−x e +y"
+   },
+   {
+    "id": "d",
+    "text": "−z e +x"
+   },
+   {
+    "id": "e",
+    "text": "+z e +y"
+   }
+  ],
+  "pages": [
+   5
+  ],
+  "statement": "O círculo tracejado da figura representa a trajetória circular de um elétron “e” em uma região onde é definido um campo magnético. Sabendo que o sentido do movimento do elétron é horário (ver figura), qual das alternativas a seguir define corretamente o sentido e direção do campo magnético e a força magnética, respectivamente, no instante em que o elétron ocupa a posição indicada na figura? Use o sistema de coordenadas definido na figura.\n\n(Na figura, o eixo z aponta para cima, o y para a direita e o x para fora da página. O elétron está no ponto mais à esquerda do círculo, com velocidade para cima.)",
+  "statementComplete": true
+ },
+ {
+  "number": 6,
+  "topicId": "qui_cinetica",
+  "subject": "Química",
+  "chapter": "Cinética Química",
+  "title": "O que apressa uma reação",
+  "concept": "Reação acontece quando as moléculas se chocam com energia suficiente. Mais choques, ou choques mais fortes, dão reação mais rápida.",
+  "steps": [
+   "C apenas lista fatores conhecidos: temperatura, superfície de contato e concentração. Correta.",
+   "A: mais superfície significa mais choques, e a reação acelera.",
+   "B: menos concentração significa menos choques, e a reação fica mais lenta.",
+   "D e E: esfriar tira energia dos choques; esquentar aumenta a energia cinética e a velocidade. As duas trocam os efeitos.",
+   "Alternativa C."
+  ],
+  "trap": "Ler depressa e não notar o final de cada frase. A, B, D e E começam bem e erram na consequência.",
+  "retrieval": [
+   "Por que a carne moída estraga antes do bife inteiro?",
+   "O que um catalisador muda?"
+  ],
+  "transfer": "Exercício autoral: um comprimido efervescente se dissolve mais depressa em água quente ou gelada? Inteiro ou triturado?",
+  "criteria": [
+   "Em água quente: mais energia nos choques.",
+   "Triturado: maior superfície de contato."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "O aumento da superfície de contato entre as moléculas dos reagentes em uma reação química diminui a velocidade da reação."
+   },
+   {
+    "id": "b",
+    "text": "A diminuição da concentração dos reagentes diminui a possibilidade de choques entre as moléculas, o que aumenta a velocidade da reação."
+   },
+   {
+    "id": "c",
+    "text": "Entre os fatores que influenciam na velocidade de uma reação encontram-se a temperatura, a superfície de contato e a concentração dos reagentes."
+   },
+   {
+    "id": "d",
+    "text": "Para que uma colisão entre moléculas reagentes seja eficaz e que ocorra a formação de produtos, é necessário que haja energia suficiente, o que é garantido por uma diminuição na temperatura."
+   },
+   {
+    "id": "e",
+    "text": "A elevação da temperatura provoca uma diminuição da energia cinética das moléculas, causando uma diminuição na velocidade da reação."
+   }
+  ],
+  "pages": [
+   6
+  ],
+  "statement": "Segundo a Teoria das colisões moleculares, existem fatores que influenciam na velocidade de uma reação química e que estão diretamente ligados a essas colisões. Sobre a velocidade das reações químicas, assinale a alternativa CORRETA:",
+  "statementComplete": true
+ },
+ {
+  "number": 7,
+  "topicId": "qui_equilibrio",
+  "subject": "Química",
+  "chapter": "Deslocamento de Equilíbrio",
+  "title": "Mais CO₂ no ar, mar mais ácido",
+  "concept": "Pelo princípio de Le Chatelier, aumentar um reagente desloca o equilíbrio para os produtos. Aqui, o produto é H⁺, que torna a água mais ácida.",
+  "steps": [
+   "Mais CO₂ na atmosfera significa mais CO₂ dissolvido no mar.",
+   "O equilíbrio se desloca para a direita e forma mais H⁺ e HCO₃⁻.",
+   "Mais H⁺ quer dizer pH menor: o oceano se acidifica. É o que diz C.",
+   "A inverte a acidez. B nega o deslocamento. D diz que o bicarbonato diminui, mas ele aumenta. E inverte o sentido.",
+   "Alternativa C."
+  ],
+  "trap": "Confundir pH baixo com menos acidez. Quanto menor o pH, mais ácido o meio.",
+  "retrieval": [
+   "Por que corais e conchas sofrem com essa mudança?",
+   "O que aconteceria se o CO₂ do ar diminuísse?"
+  ],
+  "transfer": "Exercício autoral: se o pH passa de 8,2 para 7,9, a concentração de H⁺ aumenta cerca de quantas vezes? Use 10^0,3 ≈ 2.",
+  "criteria": [
+   "A diferença é de 0,3 unidade.",
+   "Cerca de 2 vezes."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "O aumento da concentração de CO2 na atmosfera está causando uma diminuição na acidez dos oceanos"
+   },
+   {
+    "id": "b",
+    "text": "O aumento da concentração de CO2 na atmosfera não está afetando o equilíbrio"
+   },
+   {
+    "id": "c",
+    "text": "O pH médio dos oceanos está diminuindo devido ao aumento da concentração de CO2 na atmosfera"
+   },
+   {
+    "id": "d",
+    "text": "O aumento do CO2 na atmosfera está diminuindo a quantidade de bicarbonato na água do mar"
+   },
+   {
+    "id": "e",
+    "text": "O aumento da concentração de CO2 na atmosfera desloca o equilíbrio para o lado esquerdo da equação química"
+   }
+  ],
+  "pages": [
+   6
+  ],
+  "statement": "A grande quantidade de CO2 produzida por veículos e processos industriais é responsável pelo efeito estufa. Outro efeito atribuído ao aumento da concentração de CO2 se refere à reação do CO2 da atmosfera com a água do mar, que pode ser representado pelo equilíbrio a seguir, e interpretado segundo o princípio de Le Chatelier:\n\nCO₂(g) + H₂O(l) ⇌ H⁺(aq) + HCO₃⁻(aq)\n\nSobre as consequências do aumento da concentração de CO2 na atmosfera, assinale a alternativa CORRETA:",
+  "statementComplete": true
+ },
+ {
+  "number": 8,
+  "topicId": "qui_organica_fundamentos",
+  "subject": "Química",
+  "chapter": "Isomeria",
+  "title": "Mesma fórmula, três diferenças",
+  "concept": "Isômeros têm a mesma fórmula molecular. De posição: muda o lugar do grupo. De cadeia: muda o esqueleto. De função: muda o grupo funcional.",
+  "steps": [
+   "3-pentanol é C₅H₁₂O. Só serve composto com essa fórmula.",
+   "Posição: 2-pentanol, com o OH em outro carbono.",
+   "Cadeia: 3-metil-2-butanol, com 4 + 1 = 5 carbonos e cadeia ramificada.",
+   "Função: etil-propil éter, com 2 + 3 = 5 carbonos. Álcool e éter são isômeros de função. As outras opções trazem cetonas, aldeído, anel ou número errado de carbonos.",
+   "Alternativa D."
+  ],
+  "trap": "Conferir só o número de carbonos. Pentanal e ciclopentanol também têm cinco, mas têm menos hidrogênios: são C₅H₁₀O.",
+  "retrieval": [
+   "Por que ciclopentanol não é isômero do 3-pentanol?",
+   "Que fórmula geral têm os álcoois e éteres saturados de cadeia aberta?"
+  ],
+  "transfer": "Exercício autoral: dê um isômero de posição e um de função do 1-propanol.",
+  "criteria": [
+   "Posição: 2-propanol.",
+   "Função: etil-metil éter."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "1-pentanol, ciclopentanol, 3-propanona"
+   },
+   {
+    "id": "b",
+    "text": "1-pentanol, 2-metil-3-pentanol, pentanal"
+   },
+   {
+    "id": "c",
+    "text": "1-pentanol, 2-metil-3-butanol, ciclopentanona"
+   },
+   {
+    "id": "d",
+    "text": "2-pentanol, 3-metil-2-butanol, etil-propil éter"
+   },
+   {
+    "id": "e",
+    "text": "2-pentanol, 2-etil-2-pentanol, 2-propanona"
+   }
+  ],
+  "pages": [
+   6
+  ],
+  "statement": "A substância 3-pentanol possui isômeros de posição, de cadeia e de função. Esses isômeros podem ser, respectivamente.",
+  "statementComplete": true
+ },
+ {
+  "number": 9,
+  "topicId": "qui_eletroquimica",
+  "subject": "Química",
+  "chapter": "Eletroquímica de Processos Espontâneos",
+  "title": "Quem tem maior potencial recebe",
+  "concept": "Quanto maior o potencial de redução, maior a tendência de receber elétrons. A reação é espontânea quando E(quem reduz) − E(quem oxida) é positivo.",
+  "steps": [
+   "A: Ag⁺ reduz (0,80 V) e Cu oxida (0,34 V). Diferença: +0,46 V. É espontânea.",
+   "B: Cu²⁺ (0,34) tira elétrons do zinco (−0,76). A lâmina se desgasta.",
+   "C: o melhor redutor é quem mais cede elétrons, o de menor potencial: o zinco metálico.",
+   "D: Ce⁴⁺ (1,440) recebe com mais facilidade que Fe³⁺ (0,771). E: 1,440 − 0,771 = +0,669 V, então é espontânea.",
+   "Alternativa A."
+  ],
+  "trap": "Multiplicar o potencial da prata por 2 por causa do coeficiente. O potencial não depende da quantidade.",
+  "retrieval": [
+   "Que espécie da tabela é o melhor oxidante?",
+   "Um fio de cobre em solução de prata muda de aparência? Como?"
+  ],
+  "transfer": "Exercício autoral: qual é a diferença de potencial de uma pilha de zinco e prata?",
+  "criteria": [
+   "0,80 − (−0,76).",
+   "1,56 V."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "a reação 2 Ag⁺ + Cu⁰ ⇌ 2 Ag⁰ + Cu²⁺ é espontânea."
+   },
+   {
+    "id": "b",
+    "text": "uma lâmina de zinco metálico em contato com uma solução de sulfato de cobre não levará ao desgaste da lâmina de zinco."
+   },
+   {
+    "id": "c",
+    "text": "o melhor agente redutor é o Ce."
+   },
+   {
+    "id": "d",
+    "text": "o Fe³⁺ recebe elétrons mais facilmente do que o Ce⁴⁺."
+   },
+   {
+    "id": "e",
+    "text": "a reação Ce⁴⁺ + Fe²⁺ ⇌ Ce³⁺ + Fe³⁺ não é espontânea."
+   }
+  ],
+  "pages": [
+   7
+  ],
+  "statement": "Quando uma reação de oxirredução ocorre podemos perceber a transferência de elétrons entre as espécies químicas envolvidas na reação. Observe os seguintes potenciais padrão de redução.\n\nSemirreação | E⁰ de redução (V)\nFe³⁺ + e⁻ ⇌ Fe²⁺ | 0,771\nCe⁴⁺ + e⁻ ⇌ Ce³⁺ | 1,440\nZn²⁺ + 2e⁻ ⇌ Zn⁰ | −0,76\nCu²⁺ + 2e⁻ ⇌ Cu⁰ | 0,34\nAg⁺ + e⁻ ⇌ Ag⁰ | 0,80\n\nCom base nos potenciais fornecidos acima, é possível verificar que:",
+  "statementComplete": true
+ },
+ {
+  "number": 10,
+  "topicId": "qui_organica_fundamentos",
+  "subject": "Química",
+  "chapter": "Reconhecimento de Funções Orgânicas e Algumas de suas Propriedades",
+  "title": "Ler a estrutura do triptofano",
+  "concept": "Em fórmula de linhas, cada vértice é um carbono, e os hidrogênios completam quatro ligações. Amina primária tem o N ligado a um só carbono.",
+  "steps": [
+   "Conte os carbonos: 8 no par de anéis e 3 na parte aberta (CH₂, CH e COOH). Total: 11.",
+   "Há 2 nitrogênios e 2 oxigênios. Hidrogênios: 6 nos anéis, com o NH; 2 no CH₂; 1 no CH; 2 no NH₂; 1 no OH. Total: 12.",
+   "Fórmula: C₁₁H₁₂N₂O₂, como em B, que só muda a ordem dos elementos.",
+   "A: o N do anel está ligado a dois carbonos, é secundário. C: o assimétrico é o CH ligado ao NH₂, e não o da carboxila. D: o NH₂ está nesse CH, e não no CH₂. E: são três carbonos fora dos anéis.",
+   "Alternativa B."
+  ],
+  "trap": "Procurar a fórmula na ordem habitual e descartar B. A ordem dos elementos não altera a composição.",
+  "retrieval": [
+   "Quais são os quatro ligantes do carbono assimétrico?",
+   "Por que o carbono da carboxila não pode ser assimétrico?"
+  ],
+  "transfer": "Exercício autoral: qual é a massa molar do triptofano? Use C = 12, H = 1, N = 14 e O = 16.",
+  "criteria": [
+   "132 + 12 + 28 + 32.",
+   "204 g/mol."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "A amina aromática é uma amina primária."
+   },
+   {
+    "id": "b",
+    "text": "A fórmula molecular do triptofano é: C₁₁N₂O₂H₁₂"
+   },
+   {
+    "id": "c",
+    "text": "O carbono do ácido carboxílico é assimétrico."
+   },
+   {
+    "id": "d",
+    "text": "O carbono da porção CH₂ está ligado à amina primária."
+   },
+   {
+    "id": "e",
+    "text": "Há quatro carbonos na cadeia alifática."
+   }
+  ],
+  "pages": [
+   7
+  ],
+  "statement": "Proteína é uma classe de moléculas muito grandes. Uma determinada proteína é formada por centenas de aminoácidos, que são moléculas menores que reagem entre si, formando uma cadeia bastante longa. A sequência de aminoácidos define as funções biológicas das proteínas. Um aminoácido muito importante é o triptofano que, além de participar da estrutura das proteínas, é precursor de neurotransmissores como a serotonina. Dada a sua fórmula estrutural, indique a alternativa CORRETA:\n\n(Na estrutura, um anel de benzeno está fundido a um anel de cinco átomos que contém NH. Esse anel se liga a CH₂, depois a CH com NH₂ e, por fim, a COOH.)",
+  "statementComplete": true
+ },
+ {
+  "number": 11,
+  "topicId": "geo_globalizacao_economica",
+  "subject": "Geografia",
+  "chapter": "Globalização e Processos Econômicos Atuais",
+  "title": "Visto em troca de investimento",
+  "concept": "O golden visa é a autorização de residência dada a quem investe no país. Ao atrair dinheiro de fora para imóveis, ele pode encarecer a moradia nas cidades mais procuradas.",
+  "steps": [
+   "O texto fala em “evitar o aquecimento excessivo” do mercado nas zonas mais densas: sinal de especulação.",
+   "C liga as três peças: capital externo, visto e alta de preços em Lisboa e Porto.",
+   "A: o texto não fala em queda da inflação. E: inverte a relação e fala da construção civil, que não é o tema.",
+   "B: a ida para o interior é efeito do limite nas áreas densas, criado para conter preços, e não política de povoamento. D: o objetivo é regular o investimento, e não incentivar a imigração em geral.",
+   "Alternativa C."
+  ],
+  "trap": "Marcar B, que parece repetir o texto. O motivo declarado é o aquecimento do mercado, e não o pouco povoamento. Hoje a regra é outra: desde 2023, comprar imóvel deixou de dar direito a esse visto.",
+  "retrieval": [
+   "Quem perde quando o imóvel vira investimento de estrangeiros?",
+   "Que relação há entre turismo e preço do aluguel em Lisboa?"
+  ],
+  "transfer": "Exercício autoral: cite uma medida que uma cidade pode tomar para conter a alta dos aluguéis.",
+  "criteria": [
+   "Limitar o aluguel de curta temporada.",
+   "Ou ampliar a habitação pública, com o motivo."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "O investimento estrangeiro no mercado imobiliário vem provocando a maior queda da inflação em Portugal em três décadas, o que favorece outros setores."
+   },
+   {
+    "id": "b",
+    "text": "O incentivo à compra de imóveis em regiões do “interior” de Portugal é uma política de estímulo ao adensamento demográfico de áreas pouco povoadas."
+   },
+   {
+    "id": "c",
+    "text": "O incentivo à captação de capital externo em Portugal facilita a obtenção do chamado golden visa e estimula especulação imobiliária em centros como Lisboa e Porto."
+   },
+   {
+    "id": "d",
+    "text": "As novas regras para investimento em imóveis em Portugal são uma forma de incentivar a imigração estrangeira no país, independente do seu país de origem."
+   },
+   {
+    "id": "e",
+    "text": "A aquisição de imóveis em Portugal é um desdobramento do recente aumento do investimento estrangeiro no setor de construção civil no país."
+   }
+  ],
+  "pages": [
+   8
+  ],
+  "statement": "Portugal adota novas regras para compra de imóveis por estrangeiros\nAgência Tecere, 19 de janeiro de 2022\n\n“Nos últimos anos, muitos brasileiros compraram imóveis em Portugal como investimento ou como opção de moradia. Portugal é um país com características únicas, como a segurança, o clima ameno, a qualidade de vida e uma vasta oferta de imobiliário para corresponder à procura vinda dos cidadãos brasileiros. Todavia houve a preocupação em limitar a aquisição de imóveis em zonas de alta densidade demográfica para evitar o aquecimento excessivo desse mercado. No entanto, ainda é possível investir em terrenos para construção de habitação ou imóveis em regiões classificadas como interioranas”.\n\nCom relação à onda de aquisições de imóveis por brasileiros e estrangeiros em Portugal, assinale a alternativa CORRETA:",
+  "statementComplete": true
+ },
+ {
+  "number": 12,
+  "topicId": "geo_globalizacao_economica",
+  "subject": "Geografia",
+  "chapter": "Mobilidade Populacional",
+  "title": "O círculo grande na Colômbia",
+  "concept": "Refugiado é quem deixa o país por perseguição, conflito ou violação grave de direitos. No mapa, o tamanho do círculo mostra quantos saíram de cada país.",
+  "steps": [
+   "Na América Latina, o maior círculo está sobre a Colômbia.",
+   "A causa é o conflito armado de décadas entre Estado, guerrilhas e paramilitares, com apoio militar dos Estados Unidos e violações de direitos. É o que diz A.",
+   "B: quem sai do norte da América Central vai sobretudo para os Estados Unidos. C: o mapa não mostra refugiados do clima no México.",
+   "D: o mapa é de 2014, e a Polônia ofereceu proteção aos ucranianos depois de 2022. E: a ONU reconhece como forçados os deslocamentos por conflito na África.",
+   "Alternativa A."
+  ],
+  "trap": "Usar só a memória das notícias recentes e pensar na Ucrânia ou na Venezuela. O título do mapa dá o ano: 2014.",
+  "retrieval": [
+   "Que diferença há entre refugiado e migrante econômico?",
+   "Que países da África e do Oriente Médio têm círculos grandes no mapa?"
+  ],
+  "transfer": "Exercício autoral: por que a maioria dos refugiados fica em países vizinhos ao seu?",
+  "criteria": [
+   "A distância e o custo da viagem são menores.",
+   "Há esperança de voltar e, às vezes, língua em comum."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "Colômbia contribui com altas taxas de refugiados entre latinoamericanos graças aos conflitos armados, intervenção externa e violação de direitos humanos."
+   },
+   {
+    "id": "b",
+    "text": "O norte da América Central detém um alto número de pedidos de asilo no exterior e o destino da maior parte dos refugiados é o Brasil."
+   },
+   {
+    "id": "c",
+    "text": "Eventos climáticos extremos têm sido os maiores responsáveis pelo aumento do número de refugiados com origem no nordeste do México."
+   },
+   {
+    "id": "d",
+    "text": "Refugiados da guerra na Ucrânia que migraram a Polônia têm seu direito à seguridade social negado no país, o que não acontece com outros imigrantes."
+   },
+   {
+    "id": "e",
+    "text": "Apesar do continente africano contribuir com alto contingente de refugiados no mundo, as migrações que lá têm origem não são consideradas forçadas pela ONU."
+   }
+  ],
+  "pages": [
+   9
+  ],
+  "statement": "Refugiados no mundo por país de origem (2014)\n\n[Mapa-múndi com círculos verdes de tamanhos diferentes sobre os países de origem. Na América Latina, o maior está sobre a Colômbia. Há outros grandes no centro da África e no Oriente Médio.]\n\nFonte: ACNUR, ONU.\n\nO mapa acima ilustra a situação dos refugiados no mundo segundo a Agência da ONU Para Refugiados (ACNUR), com destaque para os seus países de origem. Com relação ao cenário apresentado pela figura, assinale a alternativa CORRETA:",
+  "statementComplete": true
+ },
+ {
+  "number": 13,
+  "topicId": "geo_geopolitica_regional",
+  "subject": "Geografia",
+  "chapter": "Geopolítica e Geoeconomia da Ásia",
+  "title": "Porto é porta de mão dupla",
+  "concept": "Uma fábrica voltada à exportação precisa receber matéria-prima e mandar o produto embora. Bons portos baixam o custo dos dois caminhos.",
+  "steps": [
+   "O gráfico mostra que boa parte dos maiores portos do mundo é chinesa, com Xangai em primeiro lugar.",
+   "Empresas estrangeiras produzem na China para vender ao mundo todo.",
+   "O porto garante a saída dos produtos e a entrada de insumos: a relação é a de B.",
+   "A: porto é de carga, e não de trabalhadores. C e D negam a relação. E: se o foco fosse só o mercado interno, o porto pesaria bem menos.",
+   "Alternativa B."
+  ],
+  "trap": "Marcar D por ser verdade que o Partido Comunista governa desde 1949. Uma informação certa não prova uma conclusão errada.",
+  "retrieval": [
+   "Que papel têm as Zonas Econômicas Especiais nessa história?",
+   "Em que posição aparece o porto de Santos no gráfico?"
+  ],
+  "transfer": "Exercício autoral: por que a soja do Mato Grosso perde competitividade até chegar ao navio?",
+  "criteria": [
+   "A distância do porto e o uso de caminhões encarecem o frete.",
+   "Faltam ferrovias e hidrovias."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "O aumento dos investimentos produtivos estrangeiros na China têm relação com sua infraestrutura portuária porque esta é a porta de entrada de uma força de trabalho imigrante não qualificada oriunda, sobretudo, do Sudeste Asiático."
+   },
+   {
+    "id": "b",
+    "text": "O aumento dos investimentos produtivos estrangeiros na China têm relação com sua infraestrutura portuária porque esta possibilita tanto o acesso a mercados externos para produtos quanto a importação de matérias-primas e insumos."
+   },
+   {
+    "id": "c",
+    "text": "O aumento dos investimentos produtivos estrangeiros na China não têm relação com sua infraestrutura portuária, mas, sim, com a baixa competitividade das empresas estatais chinesas produtoras de bens de consumo."
+   },
+   {
+    "id": "d",
+    "text": "O aumento dos investimentos produtivos estrangeiros na China não têm relação com sua infraestrutura portuária porque esta é controlada de forma centralizada pelo Estado, que está sob domínio do Partido Comunista Chinês desde 1949."
+   },
+   {
+    "id": "e",
+    "text": "O aumento dos investimentos produtivos estrangeiros na China têm relação com sua infraestrutura portuária porque a maior parte dos ativos criados pelas multinacionais têm foco exclusivamente no mercado doméstico chinês."
+   }
+  ],
+  "pages": [
+   10
+  ],
+  "statement": "[Gráfico “20 maiores portos do mundo”, em milhões de contêineres, com dados de 2018. Xangai (China) lidera, com cerca de 42, seguido por Singapura, com cerca de 37. Dez dos vinte são da China continental, de Hong Kong ou de Taiwan. Santos aparece em 37º, com cerca de 4.]\n\nA China possui a maior infraestrutura portuária do mundo e em maio de 2022 seus espaços portuários registraram um aumento da ordem de 3% na movimentação de cargas em relação ao mesmo período no ano anterior, recuperando os níveis anteriores à pandemia da COVID-19. Paralelamente, segundo dados do Ministério do Comércio da China, que também produz as estatísticas sobre portos no país, houve igualmente um aumento do investimento estrangeiro direto em seu setor produtivo: um aumento 20,5% no uso de capital estrangeiro em relação a 2021. Sobre esses dois fatos, a alternativa CORRETA é:",
+  "statementComplete": true
+ },
+ {
+  "number": 17,
+  "topicId": "his_imperialismo_guerras",
+  "subject": "História",
+  "chapter": "Segunda Guerra Mundial (1939-1945)",
+  "title": "Zé Carioca, um diplomata de desenho",
+  "concept": "A Política da Boa Vizinhança, de Roosevelt, trocou a intervenção armada pela influência econômica e cultural. O cinema ajudou a aproximar o Brasil dos Estados Unidos na guerra.",
+  "steps": [
+   "“Saludos amigos” é de 1942, ano em que o Brasil entrou na guerra ao lado dos Aliados.",
+   "Zé Carioca e Carmen Miranda criaram a imagem de um Brasil alegre, musical e tropical. “Rio”, de 2011, retoma parte dela: é o que diz D.",
+   "A: o Brasil se aproximou dos Aliados, e não do Eixo. B: a política buscava reduzir intervenções e é dos anos 1930 e 1940.",
+   "C: houve aproximação, e não afastamento. E: os filmes tinham, sim, fim político.",
+   "Alternativa D."
+  ],
+  "trap": "Achar que desenho animado não tem política. A viagem da equipe da Disney à América do Sul teve apoio do governo dos Estados Unidos.",
+  "retrieval": [
+   "O que era o “Big Stick”, que veio antes?",
+   "Que obra econômica mostra a aproximação entre Brasil e Estados Unidos na guerra?"
+  ],
+  "transfer": "Exercício autoral: cite um estereótipo sobre o Brasil comum em filmes estrangeiros e o que ele esconde.",
+  "criteria": [
+   "Exemplo: só praia, samba e floresta.",
+   "Esconde a diversidade das regiões e das cidades."
+  ],
+  "difficulty": "medium",
+  "options": [
+   {
+    "id": "a",
+    "text": "A aproximação cultural entre Brasil e Estados Unidos no contexto da Segunda Guerra Mundial favoreceu um conjunto de acordos com os países do Eixo em termos de trocas intelectuais e culturais."
+   },
+   {
+    "id": "b",
+    "text": "A Política da Boa Vizinhança se caracterizou pelas diversas intervenções militares, lideradas pelos Estados Unidos nos países sul-americanos, em especial nas décadas de 1950 e 1960."
+   },
+   {
+    "id": "c",
+    "text": "O afastamento entre Brasil e Estados Unidos no contexto da Segunda Guerra Mundial fez com que a produção de filmes sobre a América Latina fosse pautada em estereótipos negativos dos personagens Pato Donald, Zé Carioca e Carmen Miranda."
+   },
+   {
+    "id": "d",
+    "text": "Personagens como Pato Donald, Zé Carioca e Carmen Miranda fizeram parte do imaginário cultural a respeito dos países sul-americanos nos anos 1940 e algumas de suas características são retomadas em produções fílmicas sobre o Brasil hoje."
+   },
+   {
+    "id": "e",
+    "text": "A Política da Boa Vizinhança e as produções cinematográficas não estiveram ligadas a questões políticas do contexto do fim da Segunda Guerra Mundial, sendo expressão do vínculo cultural histórico entre Brasil e Estados Unidos."
+   }
+  ],
+  "pages": [
+   14
+  ],
+  "statement": "Observe as imagens a seguir:\n\nImagem I: [cartaz do filme “Saludos amigos”, de Walt Disney (1942). O título aparece em letras grandes; abaixo, personagens dançam e tocam, entre eles o Pato Donald, e o cartaz apresenta “Joe Carioca”.]\n\nImagem II: [cartaz do filme “Rio” (2011), de Carlos Saldanha. Aves coloridas e um buldogue com um arranjo de frutas na cabeça, como o de Carmen Miranda, diante de uma paisagem tropical.]\n\nSobre a Política da Boa Vizinhança e a produção cultural a respeito da América Latina, é CORRETO afirmar que:",
+  "statementComplete": true
+ },
+ {
+  "number": 18,
+  "topicId": "his_imperialismo_guerras",
+  "subject": "História",
+  "chapter": "O Nazismo na Alemanha",
+  "title": "Negar o Holocausto é falsificar a história",
+  "concept": "O Holocausto foi o assassinato de cerca de seis milhões de judeus pelo nazismo, que também matou ciganos, pessoas com deficiência, eslavos e outros grupos. Há provas em documentos, campos, fotos e testemunhos.",
+  "steps": [
+   "O texto diz que os negacionistas “ignoram as massivas evidências” e chama isso de antissemitismo.",
+   "Quem ignora provas para contar outra versão falsifica a história. C diz isso.",
+   "A: negacionistas e sionistas não dialogaram; os negacionistas atacam o Estado de Israel. B: a União Soviética foi invadida pelo Eixo em 1941.",
+   "D: não poderia surgir em 1920, antes dos fatos, e é antissemita. E: repete a mentira que o texto denuncia.",
+   "Alternativa C."
+  ],
+  "trap": "Confundir negacionismo com debate entre historiadores. Discutir causas e números com base em fontes é pesquisa; negar as fontes é falsificação.",
+  "retrieval": [
+   "Que provas do Holocausto você citaria em uma redação?",
+   "Por que a data de D já elimina a alternativa?"
+  ],
+  "transfer": "Exercício autoral: dê outro exemplo de negacionismo e a evidência que o desmente.",
+  "criteria": [
+   "Exemplo: negar a eficácia das vacinas.",
+   "Evidência: a queda de doenças, como a poliomielite, depois da vacinação."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "A fundação do Estado de Israel está associada ao diálogo entre grupos negacionistas do Holocausto e sionistas, que se articulam sobretudo após o fim da Segunda Guerra Mundial."
+   },
+   {
+    "id": "b",
+    "text": "Ao longo da Segunda Guerra Mundial, os países do Eixo se articularam com a União Soviética em busca da criação de mecanismos políticos para atingir fins específicos, tais como a negação do Holocausto."
+   },
+   {
+    "id": "c",
+    "text": "O negacionismo do Holocausto é um fenômeno de falsificação histórica, baseado na negação das análises históricas da Segunda Guerra Mundial, particularmente sobre o assassinato de milhões de vítimas do nazismo."
+   },
+   {
+    "id": "d",
+    "text": "O negacionismo do Holocausto, surgido na década de 1920, é um fenômeno de distorção sobre a história da Segunda Guerra Mundial, mas não tem características antissemitas."
+   },
+   {
+    "id": "e",
+    "text": "O negacionismo do Holocausto foi produzido a partir de mitos inventados pela União Soviética e Tropas Aliadas, que atribuíram uma identidade antissemita aos nazistas para justificar a Segunda Guerra Mundial."
+   }
+  ],
+  "pages": [
+   15
+  ],
+  "statement": "Leia o trecho abaixo:\n\n“A negação do Holocausto e a minimização ou distorção dos fatos do Holocausto é uma forma de antissemitismo. As pessoas que negam o Holocausto ignoram as massivas evidências daquele evento histórico, e insistem em dizer que o Holocausto é um mito inventado pelas Tropas Aliadas, pela União Soviética, e pelos judeus para atingir seus objetivos específicos [...] Os ideólogos do Negacionismo do Holocausto negam ou minimizam os efeitos do Holocausto, e afirmam que o assassinato sistemático de milhões de judeus, ciganos, eslavos etc. é uma mentira criada e mantida pelos vencedores da Segunda Guerra Mundial em estreita aliança com os judeus sionistas fundadores do Estado de Israel.”\n(Enciclopédia do Holocausto, United States Holocaust Memorial Museum)\n\nA respeito do negacionismo do Holocausto, é CORRETO afirmar que:",
+  "statementComplete": true
+ },
+ {
+  "number": 19,
+  "topicId": "his_republica_liberal_atual",
+  "subject": "História",
+  "chapter": "Regime Militar (1964-1985) II",
+  "title": "A taça na propaganda",
+  "concept": "No governo Médici (1969-1974), a economia crescia e a repressão chegava ao auge. A vitória na Copa de 1970 foi usada para criar orgulho e desviar a atenção da violência.",
+  "steps": [
+   "O Trecho I junta popularidade, “milagre econômico” e vitória no futebol, mas lembra os presos políticos e a tortura.",
+   "O Trecho II mostra os slogans da propaganda oficial.",
+   "A reúne as duas faces: propaganda em meio a crescimento e violência.",
+   "B: o regime investiu muito em propaganda, e a imprensa era censurada. C: opositores criticaram o uso da Copa. D: a Copa não justificou impostos, e o momento era de crescimento. E: a perseguição continuou.",
+   "Alternativa A."
+  ],
+  "trap": "Ver o “milagre” só pelo crescimento. A renda se concentrou, a dívida externa subiu e a violência política aumentou no mesmo período.",
+  "retrieval": [
+   "O que o AI-5 permitia ao governo?",
+   "Que outro governo usou um evento esportivo como propaganda?"
+  ],
+  "transfer": "Exercício autoral: explique o duplo sentido do slogan “Brasil: ame-o ou deixe-o”.",
+  "criteria": [
+   "Parece um convite ao patriotismo.",
+   "Ameaça quem discorda com o exílio."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "A Copa do Mundo de 1970 foi utilizada como um instrumento de propaganda pela ditadura civil-militar, em meio a um período marcado tanto pelo “milagre econômico” quanto pelo aumento da violência política."
+   },
+   {
+    "id": "b",
+    "text": "A ditadura civil-militar se distanciou das propagandas como forma de construção de consenso político, deixando isto para a imprensa livre, que lucrava com esta iniciativa durante a década de 1970."
+   },
+   {
+    "id": "c",
+    "text": "A Copa do Mundo de 1970 não teve relação com a organização de grupos que lutavam pela democracia no Brasil, os quais não se posicionavam sobre a propaganda política associada ao esporte, em especial o futebol."
+   },
+   {
+    "id": "d",
+    "text": "A Copa do Mundo de 1970, vencida pelo Brasil, se transformou na principal justificativa para o aumento de impostos associados ao “milagre econômico”, momento de declínio econômico da ditadura civil-militar."
+   },
+   {
+    "id": "e",
+    "text": "Slogans como “Pra frente Brasil” e “Ninguém segura o Brasil” marcam o fim do clima de euforia após a conquista da Copa do Mundo de 1970 e, com isso, a ditadura civil-militar deixa de praticar a perseguição a opositores políticos."
+   }
+  ],
+  "pages": [
+   15,
+   16
+  ],
+  "statement": "Leia os trechos abaixo:\n\nTrecho I\n“Em 1970, vivia-se no Brasil o período de maior popularidade do regime, sob a presidência de Emílio Garrastazu Médici, durante o “milagre econômico”, e a vitória esportiva foi incorporada e associada a esse momento positivo. Contudo, estavam também no auge a violência política no país, os presos políticos e a tortura, e o evento foi, nesse momento, uma maneira de o regime desviar a atenção desses crimes. Durante o período Médici, especialmente após a edição do Ato Institucional 5 (AI-5), concentra-se o maior número de mortos e desaparecidos políticos da última ditadura civil-militar”.\n(Lívia Gonçalves Magalhães, Com a taça nas mãos)\n\nTrecho II\n“O clima de euforia favoreceu o sucesso da propaganda oficial. Slogans como “Ninguém segura o Brasil”, “Ontem, hoje, sempre: Brasil”, “Você constrói o Brasil”, “O Brasil é feito por nós”, “O Brasil merece o nosso amor” e “Pra frente Brasil” ficaram marcados como símbolo daquele momento histórico que parecia transportar o país para o futuro”.\n(David Antônio de Castro Netto, “Nossos comerciais por favor!”)\n\nEm relação à ditadura civil-militar brasileira e a Copa do Mundo de 1970, é CORRETO afirmar que:",
+  "statementComplete": true
+ },
+ {
+  "number": 20,
+  "topicId": "his_republica_liberal_atual",
+  "subject": "História",
+  "chapter": "Regime Militar (1964-1985) II",
+  "title": "Votar para presidente",
+  "concept": "As Diretas Já, entre 1983 e 1984, pediam eleição direta para presidente, suspensa desde o golpe. Reuniram partidos, sindicatos, artistas e multidões nas ruas.",
+  "steps": [
+   "O próprio nome diz o que se pedia: eleições diretas, já.",
+   "“Suprapartidário” significa acima dos partidos: PMDB, PT, PDT e outros dividiam o palanque. É o que diz D.",
+   "A: a Lei da Anistia é de 1979. B: o bipartidarismo também acabou em 1979.",
+   "C: o AI-5 deixou de valer no fim de 1978. E: a Comissão sobre Mortos e Desaparecidos é de 1995.",
+   "Alternativa D."
+  ],
+  "trap": "Achar que a campanha venceu de imediato. A Emenda Dante de Oliveira foi derrotada em abril de 1984, e o voto direto para presidente só voltou em 1989.",
+  "retrieval": [
+   "Como Tancredo Neves foi escolhido presidente?",
+   "Que documento de 1988 garantiu o voto direto?"
+  ],
+  "transfer": "Exercício autoral: ponha em ordem: Constituição, Diretas Já, Lei da Anistia, eleição de Collor.",
+  "criteria": [
+   "Anistia (1979), Diretas Já (1983-84).",
+   "Constituição (1988), eleição de Collor (1989)."
+  ],
+  "difficulty": "easy",
+  "options": [
+   {
+    "id": "a",
+    "text": "A campanha das “Diretas Já!” ficou marcada pela defesa da promulgação da Lei de Anistia aos militares perseguidos pela ditadura civil-militar."
+   },
+   {
+    "id": "b",
+    "text": "A campanha pelas “Diretas Já!” advogava em defesa da revogação do bipartidarismo e do retorno do pluripartidarismo."
+   },
+   {
+    "id": "c",
+    "text": "A campanha das “Diretas Já!” foi um movimento em defesa da anulação dos Atos Institucionais implementados ao longo da ditadura civil-militar."
+   },
+   {
+    "id": "d",
+    "text": "A campanha das “Diretas Já!” foi um movimento suprapartidário em defesa do retorno das eleições diretas para a presidência da República."
+   },
+   {
+    "id": "e",
+    "text": "A campanha das “Diretas Já!” foi um movimento de reação à instalação da Comissão Especial sobre Mortos e Desaparecidos Políticos."
+   }
+  ],
+  "pages": [
+   16
+  ],
+  "statement": "Observe a imagem.\n\n[Fotografia em preto e branco da Agência Senado: uma multidão ocupa uma praça à noite, em volta de uma fonte. Há faixas e cartazes com “Diretas já” e siglas de partidos.]\n(“30 anos da Campanha Diretas Já”, Agência Senado)\n\nA respeito da campanha pelas “Diretas Já!”, é possível afirmar que:",
+  "statementComplete": true
+ }
+]

@@ -415844,5 +415844,2026 @@
       "questionNumber": 20
     },
     "explanation": "Gabarito oficial: E · UFJF 2024 · Dia 2 · questão 20.\n\nConceito e pré-requisitos\nA Otan nasceu em 1949 para conter a União Soviética. Depois de 1991, continuou e cresceu para o leste. A Rússia vê nisso uma ameaça, e a Ucrânia está no meio da disputa.\n\nResolução por etapas\n1. Identificar dados: O texto dá a data, 1949, e o objetivo: obstáculo à expansão soviética.\n2. Escolher a estratégia: E liga a aliança à guerra atual: a possível entrada da Ucrânia é um dos pontos de tensão com a Rússia.\n3. Aplicar o conceito: Use as datas para testar as outras.\n4. Justificar: A inverte a ordem: Finlândia e Suécia pediram adesão depois da invasão. B: a Otan não é braço da ONU. C: o Tratado de Versalhes é de 1919. D: o Pacto de Varsóvia é de 1955, posterior à Otan.\n5. Conferir: Alternativa E.\n\nPadrão de cobrança e pegadinha\nMarcar D, que troca causa e efeito. Foi o Pacto de Varsóvia que respondeu à Otan, seis anos depois.\n\nRevisão ativa — responda sem consultar\n1. O que mudou para a Otan com o fim da União Soviética?\n2. Por que Finlândia e Suécia abandonaram a neutralidade?\n\nTransferência — Exercício autoral: ponha em ordem: Pacto de Varsóvia, Otan, queda do Muro de Berlim, invasão da Ucrânia.\nCritérios de resposta:\n• Otan (1949), Pacto de Varsóvia (1955).\n• Queda do Muro (1989), invasão da Ucrânia (2022)."
+  },
+  {
+    "id": "ufjf_2023_d1_q01",
+    "topicId": "por_texto",
+    "subject": "Português",
+    "chapter": "Gêneros Textuais",
+    "prompt": "Texto 1 (trechos)\nHora de paz\nEditorial do Jornal da Ciência, junho/julho de 2022\n\nAs primeiras décadas do Segundo Milênio têm sido de acirramento de conflitos no Brasil e no mundo. Esta edição do Jornal da Ciência está dedicada a entender as desavenças, como surgem, como se desenrolam, quais as consequências e como a ciência pode contribuir.\n\nPrimeiro, há um novo perfil de guerras no qual o embate Rússia-Ucrânia, em que um estado ataca outro, é ponto fora da curva. Segundo estatísticas apuradas por pesquisadores da Universidade de Uppsala, na Suécia, desde os anos 1980, as grandes guerras entre estados foram sendo substituídas por ataques de grupos civis organizados dentro dos países ou entre países.\n\nNem por isso provocam menos mortes, ao contrário. Foram mais de 119.100 mortes por violência organizada em 2021, um aumento de 46% em relação a 2020, ano da pandemia. [...]\n\nApresentado à opinião pública como instrumentos de “ataques cirúrgicos”, capazes de atingir apenas os alvos, reduzindo os danos colaterais e as mortes de inocentes civis, os drones têm trazido resultados bem diferentes, na prática. É uma tecnologia que subverte o conceito do que é guerra, ao invadir estados sem pessoas e substituir o trabalho dos exércitos humanos, evitando as cenas de caixões desembarcando de aviões com soldados mortos nos campos de batalha, o que sempre provocou reviravoltas na opinião pública sobre as guerras.\n\nNo Brasil, os conflitos se acirraram nos últimos seis anos, tanto nos cenários urbanos quanto nos rurais. Embora o número geral de homicídios tenha diminuído, a violência cresceu na região Norte e as grandes vítimas têm sido os indígenas. [...]\n\nComo a ciência pode contribuir para a paz? Para a professora Elisa Reis, a ciência pode fornecer informações claras e chamar a atenção para as consequências coletivas das ações, fornecer evidências claras para pessoas, os formuladores de políticas públicas que promovam o entendimento e o desenvolvimento humano.\n\nEsperamos que essa edição traga elementos, não para pessimismo, mas para reflexão sobre como viver e reagir a tanta violência, no momento em que nos preparamos para as eleições gerais de outubro.\n(www.jornaldaciencia.org.br)\n\nO editorial é um texto argumentativo que expressa a opinião dos responsáveis pelo jornal ou do editor chefe, em casos de programas de televisão, por exemplo. No editorial acima, uma opinião emitida é a de que:",
+    "options": [
+      {
+        "id": "a",
+        "text": "a violência está diretamente relacionada à ausência da ciência."
+      },
+      {
+        "id": "b",
+        "text": "a paz não tem hora para acontecer e podemos construí-la a partir de ações de cunho político partidário."
+      },
+      {
+        "id": "c",
+        "text": "é hora de refletirmos sobre a violência, a partir de informações científicas e claras a respeito das tantas desavenças que nos cercam."
+      },
+      {
+        "id": "d",
+        "text": "é urgente a luta em defesa da ciência para que com ela possamos construir um caminho de paz e harmonia em todo o mundo."
+      },
+      {
+        "id": "e",
+        "text": "a promoção do desenvolvimento humano está atrelada à pacificação dos cidadãos e dos responsáveis pelas políticas públicas nacionais."
+      }
+    ],
+    "correctOptionId": "c",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 3,
+        "url": "/question-media/oficiais/ufjf-2023-d1/p03.webp"
+      },
+      {
+        "page": 4,
+        "url": "/question-media/oficiais/ufjf-2023-d1/p04.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2023_modulo3_dia_1.pdf",
+      "page": 3,
+      "questionNumber": 1
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2023,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2022/12/ERRATA-PROVA-PISM-2023-DIA_1-M%C3%93DULO_III-Sa%C3%BAde.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2022/12/RETI-GABARITO-PISM-2023-OBJETIVA-D1-P3-MATEM%C3%81TICA-BIOLOGIA.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 1
+    },
+    "explanation": "Gabarito oficial: C · UFJF 2023 · Dia 1 · questão 1.\n\nConceito e pré-requisitos\nO editorial defende uma posição, em geral no fim. Para achar a opinião, procure o que o jornal quer do leitor, e não os dados que usa como apoio.\n\nResolução por etapas\n1. Identificar dados: O texto traz dados sobre guerras, drones e violência no Brasil. Isso é base, não opinião.\n2. Escolher a estratégia: A posição vem no fechamento: a edição quer oferecer elementos “para reflexão sobre como viver e reagir a tanta violência”.\n3. Aplicar o conceito: Junta-se a isso a fala sobre a ciência fornecer “informações claras”. C reúne as duas ideias.\n4. Justificar: A cria uma causa que o texto não afirma. B fala em ação partidária. D troca reflexão por luta em defesa da ciência. E amarra desenvolvimento e pacificação de um jeito que o texto não faz.\n5. Conferir: Alternativa C.\n\nPadrão de cobrança e pegadinha\nMarcar D porque o jornal é de uma sociedade científica. O texto defende o que a ciência pode oferecer à paz, sem convocar uma luta pela ciência.\n\nRevisão ativa — responda sem consultar\n1. Que verbo do último parágrafo mostra a intenção do jornal?\n2. Que trecho traz um dado, e não uma opinião?\n\nTransferência — Exercício autoral: escreva a frase final de um editorial sobre a falta de água na sua cidade.\nCritérios de resposta:\n• Assume uma posição em nome do jornal.\n• Diz o que espera do leitor ou das autoridades."
+  },
+  {
+    "id": "ufjf_2023_d1_q02",
+    "topicId": "por_texto",
+    "subject": "Português",
+    "chapter": "Fatores de Textualidade",
+    "prompt": "Releia o parágrafo abaixo:\n\nAs primeiras décadas do Segundo Milênio têm sido de acirramento de conflitos no Brasil e no mundo. Esta edição do Jornal da Ciência está dedicada a entender as desavenças, como surgem, como se desenrolam, quais as consequências e como a ciência pode contribuir. (1º parágrafo)\n\nQual é o objetivo desse parágrafo?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Provocar o leitor quanto à temática principal desta edição do Jornal da Ciência."
+      },
+      {
+        "id": "b",
+        "text": "Expor a informação de que na década atual os conflitos se acirraram."
+      },
+      {
+        "id": "c",
+        "text": "Enumerar fatos a partir dos quais esta edição do Jornal da Ciência dedicar-se-á com maior precisão."
+      },
+      {
+        "id": "d",
+        "text": "Defender um posicionamento em torno da temática principal desta edição do Jornal da Ciência."
+      },
+      {
+        "id": "e",
+        "text": "Apresentar a temática central desta edição do Jornal da Ciência."
+      }
+    ],
+    "correctOptionId": "e",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 3,
+        "url": "/question-media/oficiais/ufjf-2023-d1/p03.webp"
+      },
+      {
+        "page": 4,
+        "url": "/question-media/oficiais/ufjf-2023-d1/p04.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2023_modulo3_dia_1.pdf",
+      "page": 3,
+      "questionNumber": 2
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2023,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2022/12/ERRATA-PROVA-PISM-2023-DIA_1-M%C3%93DULO_III-Sa%C3%BAde.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2022/12/RETI-GABARITO-PISM-2023-OBJETIVA-D1-P3-MATEM%C3%81TICA-BIOLOGIA.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 2
+    },
+    "explanation": "Gabarito oficial: E · UFJF 2023 · Dia 1 · questão 2.\n\nConceito e pré-requisitos\nCada parágrafo tem uma função. O de abertura costuma dizer do que o texto vai tratar.\n\nResolução por etapas\n1. Identificar dados: Veja a frase central: “Esta edição [...] está dedicada a entender as desavenças”.\n2. Escolher a estratégia: Ela anuncia o assunto do número inteiro: os conflitos e o papel da ciência.\n3. Aplicar o conceito: O verbo que descreve essa função é “apresentar”.\n4. Justificar: A: não há provocação, e sim anúncio. B: o aumento dos conflitos é só o ponto de partida. C: não há lista de fatos. D: a defesa de uma posição vem depois.\n5. Conferir: Alternativa E.\n\nPadrão de cobrança e pegadinha\nMarcar B, que repete a primeira frase do parágrafo. O objetivo aparece na segunda.\n\nRevisão ativa — responda sem consultar\n1. Que expressão mostra que o parágrafo fala da edição inteira?\n2. O que mudaria se o parágrafo fosse retirado?\n\nTransferência — Exercício autoral: escreva em uma frase a abertura de uma edição de jornal sobre sono e estudo.\nCritérios de resposta:\n• Nomeia o tema.\n• Diz o que o leitor vai encontrar."
+  },
+  {
+    "id": "ufjf_2023_d1_q03",
+    "topicId": "por_sintaxe",
+    "subject": "Português",
+    "chapter": "Orações Adverbiais",
+    "prompt": "Releia o 4º parágrafo:\n\nApresentado à opinião pública como instrumentos de “ataques cirúrgicos”, capazes de atingir apenas os alvos, reduzindo os danos colaterais e as mortes de inocentes civis, o uso de drone tem trazido resultados bem diferentes, na prática. É uma tecnologia que subverte o conceito do que é guerra, ao invadir estados sem pessoas e substituir o trabalho dos exércitos humanos, evitando as cenas de caixões desembarcando de aviões com soldados mortos nos campos de batalha, o que sempre provocou reviravoltas na opinião pública sobre as guerras.\n\nNele, a oração reduzida adverbial de gerúndio “evitando as cenas de caixões desembarcando de aviões com soldados mortos nos campos de batalha”, pode ser reescrita, sem alteração de sentido, por:",
+    "options": [
+      {
+        "id": "a",
+        "text": "visto que evita as cenas de caixões desembarcando de aviões com soldados mortos nos campos de batalha."
+      },
+      {
+        "id": "b",
+        "text": "embora evite as cenas de caixões desembarcando de aviões com soldados mortos nos campos de batalha."
+      },
+      {
+        "id": "c",
+        "text": "desde que evite as cenas de caixões desembarcando de aviões com soldados mortos nos campos de batalha."
+      },
+      {
+        "id": "d",
+        "text": "caso evite as cenas de caixões desembarcando de aviões com soldados mortos nos campos de batalha."
+      },
+      {
+        "id": "e",
+        "text": "apesar de evitar as cenas de caixões desembarcando de aviões com soldados mortos nos campos de batalha."
+      }
+    ],
+    "correctOptionId": "a",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 4,
+        "url": "/question-media/oficiais/ufjf-2023-d1/p04.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2023_modulo3_dia_1.pdf",
+      "page": 4,
+      "questionNumber": 3
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2023,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2022/12/ERRATA-PROVA-PISM-2023-DIA_1-M%C3%93DULO_III-Sa%C3%BAde.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2022/12/RETI-GABARITO-PISM-2023-OBJETIVA-D1-P3-MATEM%C3%81TICA-BIOLOGIA.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 3
+    },
+    "explanation": "Gabarito oficial: A · UFJF 2023 · Dia 1 · questão 3.\n\nConceito e pré-requisitos\nOração reduzida não tem conjunção. Para saber o sentido, desenvolva-a: troque o gerúndio por uma conjunção e veja qual mantém a ideia.\n\nResolução por etapas\n1. Identificar dados: A tecnologia “subverte o conceito do que é guerra [...] evitando as cenas de caixões”.\n2. Escolher a estratégia: Pergunte: por que ela muda a ideia de guerra? Porque evita as cenas que mexiam com a opinião pública.\n3. Aplicar o conceito: É relação de causa. “Visto que” equivale a “porque”.\n4. Justificar: “Embora” e “apesar de” indicam concessão, uma ideia contrária. “Desde que” e “caso” indicam condição.\n5. Conferir: Alternativa A.\n\nPadrão de cobrança e pegadinha\nAchar que gerúndio é sempre de modo. Ele pode indicar causa, tempo, condição ou concessão; quem decide é o contexto.\n\nRevisão ativa — responda sem consultar\n1. Que conjunção também caberia no lugar de “visto que”?\n2. O que mudaria com “embora”?\n\nTransferência — Exercício autoral: desenvolva “Estudando todo dia, você lembra mais”.\nCritérios de resposta:\n• Se estudar todo dia, você lembra mais.\n• A relação é de condição."
+  },
+  {
+    "id": "ufjf_2023_d1_q04",
+    "topicId": "por_texto",
+    "subject": "Português",
+    "chapter": "Gêneros Textuais",
+    "prompt": "Texto II (trechos)\nDeclaração sobre o Direito dos Povos à Paz\nAdotada pela Assembleia Geral em sua Resolução 39/11, de 12 de novembro de 1984.\n\n[...]\nReconhecendo que garantir que os povos vivam em paz é o sagrado dever de todos os Estados,\n\n1. Proclama solenemente que os povos de nosso planeta têm o direito sagrado à paz;\n\n2. Declara solenemente que proteger o direito dos povos à paz e promover sua realização é uma obrigação fundamental de todo Estado;\n\n3. Reitera que para assegurar o exercício do direito dos povos à paz é necessário que a política dos Estados esteja orientada à eliminação da ameaça de guerra, especialmente da guerra nuclear, [...]\n\n4. Apela para que todos os Estados e todas as organizações internacionais contribuam com todos os meios para assegurar o exercício do direito dos povos à paz mediante a adoção de medidas pertinentes nos planos nacional e internacional.\n(www.unicef.org/brazil)\n\nPode-se afirmar que a Declaração sobre o Direito dos Povos à paz é um texto:",
+    "options": [
+      {
+        "id": "a",
+        "text": "instrucional, pois orienta as condutas das nações quanto à promoção da paz mundial."
+      },
+      {
+        "id": "b",
+        "text": "expositivo, pois documenta como forma de registro histórico as práticas institucionalizadas de promoção da paz."
+      },
+      {
+        "id": "c",
+        "text": "expositivo, pois veicula um conhecimento socialmente construído e validado pelas Nações Unidas."
+      },
+      {
+        "id": "d",
+        "text": "argumentativo, pois defende o direito à paz e o dever do Estado como promotor desse direito."
+      },
+      {
+        "id": "e",
+        "text": "argumentativo, pois incentiva práticas culturais e artísticas de promoção da paz e do respeito entre os povos."
+      }
+    ],
+    "correctOptionId": "d",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 5,
+        "url": "/question-media/oficiais/ufjf-2023-d1/p05.webp"
+      },
+      {
+        "page": 6,
+        "url": "/question-media/oficiais/ufjf-2023-d1/p06.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2023_modulo3_dia_1.pdf",
+      "page": 5,
+      "questionNumber": 4
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2023,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2022/12/ERRATA-PROVA-PISM-2023-DIA_1-M%C3%93DULO_III-Sa%C3%BAde.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2022/12/RETI-GABARITO-PISM-2023-OBJETIVA-D1-P3-MATEM%C3%81TICA-BIOLOGIA.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 4
+    },
+    "explanation": "Gabarito oficial: D · UFJF 2023 · Dia 1 · questão 4.\n\nConceito e pré-requisitos\nTexto argumentativo defende uma ideia. Uma declaração de direitos defende que algo é um direito e que alguém tem o dever de garanti-lo.\n\nResolução por etapas\n1. Identificar dados: Primeiro vêm as razões: “Reafirmando...”, “Convencida de que...”, “Reconhecendo que...”.\n2. Escolher a estratégia: Depois vem a tese: os povos têm direito à paz, e promovê-la é obrigação do Estado.\n3. Aplicar o conceito: Razões mais tese formam argumentação em favor do direito e do dever.\n4. Justificar: A: não há passo a passo de como agir. B e C tratam o texto como simples exposição de conhecimento. E fala em práticas culturais e artísticas, que não aparecem.\n5. Conferir: Alternativa D.\n\nPadrão de cobrança e pegadinha\nMarcar A por causa dos itens numerados. A numeração organiza as decisões; não forma instruções de uso.\n\nRevisão ativa — responda sem consultar\n1. Que palavra do item 2 indica dever?\n2. Para que servem as frases iniciadas por gerúndio?\n\nTransferência — Exercício autoral: escreva uma razão e uma tese para uma “Declaração do direito ao silêncio na biblioteca”.\nCritérios de resposta:\n• Razão: “Reconhecendo que a leitura pede concentração”.\n• Tese: “Declara que todos têm direito ao silêncio”."
+  },
+  {
+    "id": "ufjf_2023_d1_q05",
+    "topicId": "por_norma_culta",
+    "subject": "Português",
+    "chapter": "O Léxico em Contexto: Variadas Possibilidades Semânticas",
+    "prompt": "Texto II (trechos)\nDeclaração sobre o Direito dos Povos à Paz\nAdotada pela Assembleia Geral em sua Resolução 39/11, de 12 de novembro de 1984.\n\n[...]\nReconhecendo que garantir que os povos vivam em paz é o sagrado dever de todos os Estados,\n\n1. Proclama solenemente que os povos de nosso planeta têm o direito sagrado à paz;\n\n2. Declara solenemente que proteger o direito dos povos à paz e promover sua realização é uma obrigação fundamental de todo Estado;\n\n3. Reitera que para assegurar o exercício do direito dos povos à paz é necessário que a política dos Estados esteja orientada à eliminação da ameaça de guerra, especialmente da guerra nuclear, [...]\n\n4. Apela para que todos os Estados e todas as organizações internacionais contribuam com todos os meios para assegurar o exercício do direito dos povos à paz mediante a adoção de medidas pertinentes nos planos nacional e internacional.\n(www.unicef.org/brazil)\n\nNa Declaração sobre o Direito dos Povos à paz, foi feita uma escolha por diferentes verbos, revelando uma:",
+    "options": [
+      {
+        "id": "a",
+        "text": "gradação neutra quanto à acepção argumentativa: proclama, declara, reitera e apela."
+      },
+      {
+        "id": "b",
+        "text": "gradação descendente quanto à acepção narrativa: proclama, declara, reitera e apela."
+      },
+      {
+        "id": "c",
+        "text": "gradação decrescente quanto à acepção argumentativa: proclama, declara, reitera e apela."
+      },
+      {
+        "id": "d",
+        "text": "gradação crescente quanto à acepção narrativa: proclama, declara, reitera e apela."
+      },
+      {
+        "id": "e",
+        "text": "gradação ascendente quanto à acepção argumentativa: proclama, declara, reitera e apela."
+      }
+    ],
+    "correctOptionId": "e",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 5,
+        "url": "/question-media/oficiais/ufjf-2023-d1/p05.webp"
+      },
+      {
+        "page": 6,
+        "url": "/question-media/oficiais/ufjf-2023-d1/p06.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2023_modulo3_dia_1.pdf",
+      "page": 5,
+      "questionNumber": 5
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2023,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2022/12/ERRATA-PROVA-PISM-2023-DIA_1-M%C3%93DULO_III-Sa%C3%BAde.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2022/12/RETI-GABARITO-PISM-2023-OBJETIVA-D1-P3-MATEM%C3%81TICA-BIOLOGIA.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 5
+    },
+    "explanation": "Gabarito oficial: E · UFJF 2023 · Dia 1 · questão 5.\n\nConceito e pré-requisitos\nGradação é uma sequência em que cada termo intensifica ou enfraquece o anterior. Ascendente sobe; descendente desce.\n\nResolução por etapas\n1. Identificar dados: Siga os verbos: proclama (anuncia), declara (afirma com autoridade), reitera (insiste), apela (pede ação).\n2. Escolher a estratégia: O texto parte do anúncio de um direito e chega ao chamado para agir. A pressão sobre o leitor cresce.\n3. Aplicar o conceito: Essa força serve para convencer, e não para contar uma história: o valor é argumentativo.\n4. Justificar: B e D falam em narrativa. C diz que a força cai. A diz que é neutra.\n5. Conferir: Alternativa E.\n\nPadrão de cobrança e pegadinha\nAchar que “apela” é mais fraco por ser pedido. No conjunto, é o momento de maior cobrança: todos os Estados e organizações são chamados a agir.\n\nRevisão ativa — responda sem consultar\n1. Que diferença há entre “declarar” e “reiterar”?\n2. A quem se dirige o verbo “apela”?\n\nTransferência — Exercício autoral: ordene em gradação ascendente: exigir, pedir, sugerir.\nCritérios de resposta:\n• Sugerir, pedir, exigir.\n• A força do verbo aumenta a cada passo."
+  },
+  {
+    "id": "ufjf_2023_d1_q06",
+    "topicId": "por_lit_classica_barroca",
+    "subject": "Português",
+    "chapter": "A Estética Neoclássica",
+    "prompt": "Texto 3\nCaramuru – Canto II (estrofes escolhidas)\nFrei José de Santa Rita Durão\n\n15 Gupeva, que no traje mais distinto\nparecia na turba do seu Povo,\no Principal no mando, meio extinto,\npelo horror de espetáculo tão novo\ntremendo em pé ficou, sem voz, e instinto,\ne caíra sem dúvida de novo,\nse nos braços Diogo o não tomara,\ne d'água ali corrente o borrifara.\n\n17 Toma nas mãos (lhe diz) verás que nada\nte hão de fazer de mal; e assim falando,\npõe-lhe na mão a partasana, e espada,\ne vai-lhe à fronte o morrião lançando.\nDiminui-se o horror na alma assombrada,\ne vai-se pouco a pouco recobrando,\naté que a si tornando reconhece\ndonde está, com quem fala, e o que lhe oferece.\n\n18 Se d'além das montanhas cá t'envia\no grão-Tupá (lhe diz) que em nuvem negra\nescurece com sombra o claro dia,\ne manda o claro Sol, que o Mundo alegra;\nse vens donde o Sol dorme, e se à Bahia\nde alguma nova Lei trazes a regra;\nacharás, se gostares, na cabana,\nmulheres, caça, peixe, e carne humana.\n\n20 O corpo humano (disse o Herói prudente)\ncomo o brutal não é: desde que nasce,\né morada do Espírito eminente,\nem quem do grão-Tupá se imita a face.\nSepulta-se na terra, qual semente,\nque se não apodrece, não renasce;\ntempo virá, que aos corpos reunida,\ntorne a noss'alma a respirar com vida.\n\nO poema épico Caramuru narra as aventuras do colonizador português Diego Álvares Correia, o Caramuru, e do seu parceiro, o índio Gupeva, no período do “Descobrimento” do Brasil. Marque a alternativa que contém valores civilizados do homem branco e cristão:",
+    "options": [
+      {
+        "id": "a",
+        "text": "“Gupeva, que no traje mais distinto parecia na turba do seu Povo”."
+      },
+      {
+        "id": "b",
+        "text": "“Acharás, se gostares, na cabana/Mulheres,caça, peixe e carne humana”."
+      },
+      {
+        "id": "c",
+        "text": "“O corpo humano (disse o herói prudente)/É morada do espírito eminente/Sepulta-se na terra, qual semente”."
+      },
+      {
+        "id": "d",
+        "text": "“Se dalém das montanhas cá te envia/O grão-Tupã (lhe diz), que em nuvem negra/Escurece com sombra o claro dia”."
+      },
+      {
+        "id": "e",
+        "text": "“Toma nas mãos (lhe diz), verás que nada te hão de fazer de mal”."
+      }
+    ],
+    "correctOptionId": "c",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 7,
+        "url": "/question-media/oficiais/ufjf-2023-d1/p07.webp"
+      },
+      {
+        "page": 8,
+        "url": "/question-media/oficiais/ufjf-2023-d1/p08.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2023_modulo3_dia_1.pdf",
+      "page": 7,
+      "questionNumber": 6
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2023,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2022/12/ERRATA-PROVA-PISM-2023-DIA_1-M%C3%93DULO_III-Sa%C3%BAde.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2022/12/RETI-GABARITO-PISM-2023-OBJETIVA-D1-P3-MATEM%C3%81TICA-BIOLOGIA.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 6
+    },
+    "explanation": "Gabarito oficial: C · UFJF 2023 · Dia 1 · questão 6.\n\nConceito e pré-requisitos\nNo Caramuru, Santa Rita Durão põe frente a frente o europeu cristão e o indígena. Para responder, descubra quem fala e que crença aparece.\n\nResolução por etapas\n1. Identificar dados: A pergunta busca valores cristãos do personagem branco.\n2. Escolher a estratégia: Em C, o herói diz que o corpo é “morada do Espírito” e que “sepulta-se na terra, qual semente”.\n3. Aplicar o conceito: Alma que mora no corpo, enterro e ressurreição são ideias cristãs.\n4. Justificar: A só descreve Gupeva. B e D são falas dele: a hospitalidade e Tupã. E é fala de Diogo, mas só para mostrar que as armas não machucam.\n5. Conferir: Alternativa C.\n\nPadrão de cobrança e pegadinha\nLer “valores civilizados” como elogio sem exame. A expressão repete o olhar do colonizador do poema, que trata o indígena como inferior. Dá para acertar a questão e discordar da ideia.\n\nRevisão ativa — responda sem consultar\n1. Quem fala em “mulheres, caça, peixe, e carne humana”?\n2. Que imagem da estrofe 20 sugere a ressurreição?\n\nTransferência — Exercício autoral: reescreva em duas frases o encontro entre Diogo e Gupeva do ponto de vista de Gupeva.\nCritérios de resposta:\n• A voz e os valores passam a ser os dele.\n• O estranho agora é o europeu, com suas armas e costumes."
+  },
+  {
+    "id": "ufjf_2023_d1_q07",
+    "topicId": "por_lit_classica_barroca",
+    "subject": "Português",
+    "chapter": "A Estética Neoclássica",
+    "prompt": "O poema épico Caramuru, de Frei José de Santa Rita Durão, inaugura um estilo que será muito popular na literatura brasileira entre o Arcadismo e a primeira geração romântica. Que estilo é este:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Realismo."
+      },
+      {
+        "id": "b",
+        "text": "Indianismo."
+      },
+      {
+        "id": "c",
+        "text": "Maneirismo."
+      },
+      {
+        "id": "d",
+        "text": "Naturalismo."
+      },
+      {
+        "id": "e",
+        "text": "Modernismo."
+      }
+    ],
+    "correctOptionId": "b",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 7,
+        "url": "/question-media/oficiais/ufjf-2023-d1/p07.webp"
+      },
+      {
+        "page": 8,
+        "url": "/question-media/oficiais/ufjf-2023-d1/p08.webp"
+      },
+      {
+        "page": 9,
+        "url": "/question-media/oficiais/ufjf-2023-d1/p09.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2023_modulo3_dia_1.pdf",
+      "page": 7,
+      "questionNumber": 7
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2023,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2022/12/ERRATA-PROVA-PISM-2023-DIA_1-M%C3%93DULO_III-Sa%C3%BAde.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2022/12/RETI-GABARITO-PISM-2023-OBJETIVA-D1-P3-MATEM%C3%81TICA-BIOLOGIA.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 7
+    },
+    "explanation": "Gabarito oficial: B · UFJF 2023 · Dia 1 · questão 7.\n\nConceito e pré-requisitos\nIndianismo é a tendência de dar ao indígena lugar de personagem central. Começa a se formar no Arcadismo, com O Uraguai e Caramuru, e vira símbolo nacional no Romantismo.\n\nResolução por etapas\n1. Identificar dados: O enunciado dá o intervalo: entre o Arcadismo e a primeira geração romântica.\n2. Escolher a estratégia: Nessa geração estão Gonçalves Dias e José de Alencar, com o indígena como herói.\n3. Aplicar o conceito: O nome dessa tendência é Indianismo.\n4. Justificar: Realismo e Naturalismo vêm depois do Romantismo. Maneirismo é anterior. Modernismo é do século XX.\n5. Conferir: Alternativa B.\n\nPadrão de cobrança e pegadinha\nConfundir o indígena de Caramuru com o de Iracema. Em Durão, ele é alguém a converter; no Romantismo, é herói idealizado.\n\nRevisão ativa — responda sem consultar\n1. Que outro poema árcade tem indígenas como personagens?\n2. Por que o Romantismo brasileiro escolheu o indígena como herói?\n\nTransferência — Exercício autoral: diga uma diferença entre o indígena romântico e o de um livro escrito hoje por um autor indígena.\nCritérios de resposta:\n• No Romantismo, é imagem ideal criada por quem está de fora.\n• Hoje, a voz é própria e fala do presente."
+  },
+  {
+    "id": "ufjf_2023_d1_q08",
+    "topicId": "por_lit_classica_barroca",
+    "subject": "Português",
+    "chapter": "A Estética Neoclássica",
+    "prompt": "Texto 4\nSoneto\nCláudio Manuel da Costa\n\nDestes penhascos fez a natureza\nO berço em que nasci: oh! quem cuidara\nQue entre penhas tão duras se criara\nUma alma terna, um peito sem dureza.\nAmor, que vence os tigres, por empresa\nTomou logo render-me; ele declara\nContra o meu coração guerra tão rara,\nQue não me foi bastante a fortaleza.\nPor mais que eu mesmo conhecesse o dano,\nA que dava ocasião minha brandura,\nNunca pude fugir ao cego engano:\nVós, que ostentais a condição mais dura,\nTemei, penhas, temei, que Amor tirano,\nOnde há mais resistência, mais se apura.\n\nNo soneto de Claudio Manuel da Costa, o eu-lírico tem uma visão sofrida sobre o sentimento amoroso, em quais versos essa visão se manifesta:",
+    "options": [
+      {
+        "id": "a",
+        "text": "“Uma alma terna, um peito sem dureza!”"
+      },
+      {
+        "id": "b",
+        "text": "“Destes penhascos fez a natureza”"
+      },
+      {
+        "id": "c",
+        "text": "“Tomou logo render-me, ele declara”"
+      },
+      {
+        "id": "d",
+        "text": "“A que dava ocasião minha brandura”"
+      },
+      {
+        "id": "e",
+        "text": "“Não pude fugir ao cego engano”"
+      }
+    ],
+    "correctOptionId": "e",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 9,
+        "url": "/question-media/oficiais/ufjf-2023-d1/p09.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2023_modulo3_dia_1.pdf",
+      "page": 9,
+      "questionNumber": 8
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2023,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2022/12/ERRATA-PROVA-PISM-2023-DIA_1-M%C3%93DULO_III-Sa%C3%BAde.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2022/12/RETI-GABARITO-PISM-2023-OBJETIVA-D1-P3-MATEM%C3%81TICA-BIOLOGIA.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 8
+    },
+    "explanation": "Gabarito oficial: E · UFJF 2023 · Dia 1 · questão 8.\n\nConceito e pré-requisitos\nNo soneto, o Amor é um inimigo que vence. O sofrimento aparece com clareza quando o eu lírico confessa que não conseguiu escapar.\n\nResolução por etapas\n1. Identificar dados: Procure o verso que fala da experiência de amar como algo ruim.\n2. Escolher a estratégia: “Nunca pude fugir ao cego engano”: amar é um engano, e ele ficou preso nele.\n3. Aplicar o conceito: Isso é a visão sofrida do amor.\n4. Justificar: A descreve a alma. B fala da paisagem. C conta o início do ataque do Amor. D cita a própria brandura, que abriu caminho.\n5. Conferir: Alternativa E.\n\nPadrão de cobrança e pegadinha\nMarcar C, por “render-me”. Ali há luta; a dor de quem reconhece que não teve saída está em E. Na prova, o verso saiu como “Não pude fugir”, e no poema é “Nunca pude fugir”.\n\nRevisão ativa — responda sem consultar\n1. Por que o engano é chamado de “cego”?\n2. Que comparação o poema faz entre o amor e uma guerra?\n\nTransferência — Exercício autoral: escreva um verso em que o amor apareça como alegria, mantendo a imagem da pedra.\nCritérios de resposta:\n• Usa a pedra ou o penhasco.\n• O sentimento fica positivo."
+  },
+  {
+    "id": "ufjf_2023_d1_q09",
+    "topicId": "por_lit_classica_barroca",
+    "subject": "Português",
+    "chapter": "A Estética Neoclássica",
+    "prompt": "Texto 4\nSoneto\nCláudio Manuel da Costa\n\nDestes penhascos fez a natureza\nO berço em que nasci: oh! quem cuidara\nQue entre penhas tão duras se criara\nUma alma terna, um peito sem dureza.\nAmor, que vence os tigres, por empresa\nTomou logo render-me; ele declara\nContra o meu coração guerra tão rara,\nQue não me foi bastante a fortaleza.\nPor mais que eu mesmo conhecesse o dano,\nA que dava ocasião minha brandura,\nNunca pude fugir ao cego engano:\nVós, que ostentais a condição mais dura,\nTemei, penhas, temei, que Amor tirano,\nOnde há mais resistência, mais se apura.\n\nNos versos “Que entre penhas tão duras se criara/Uma alma terna, um peito sem dureza!”, é possível notar uma relação de contraste entre:",
+    "options": [
+      {
+        "id": "a",
+        "text": "o eu-lírico e o classicismo."
+      },
+      {
+        "id": "b",
+        "text": "o eu-lírico e a natureza."
+      },
+      {
+        "id": "c",
+        "text": "o eu-lírico e a cultura."
+      },
+      {
+        "id": "d",
+        "text": "o eu-lírico e a política."
+      },
+      {
+        "id": "e",
+        "text": "o eu-lírico e o Barroco."
+      }
+    ],
+    "correctOptionId": "b",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 9,
+        "url": "/question-media/oficiais/ufjf-2023-d1/p09.webp"
+      },
+      {
+        "page": 10,
+        "url": "/question-media/oficiais/ufjf-2023-d1/p10.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2023_modulo3_dia_1.pdf",
+      "page": 9,
+      "questionNumber": 9
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2023,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2022/12/ERRATA-PROVA-PISM-2023-DIA_1-M%C3%93DULO_III-Sa%C3%BAde.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2022/12/RETI-GABARITO-PISM-2023-OBJETIVA-D1-P3-MATEM%C3%81TICA-BIOLOGIA.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 9
+    },
+    "explanation": "Gabarito oficial: B · UFJF 2023 · Dia 1 · questão 9.\n\nConceito e pré-requisitos\nContraste é pôr lado a lado coisas opostas. Cláudio Manuel usa as pedras de Minas como cenário e opõe a dureza delas à sua sensibilidade.\n\nResolução por etapas\n1. Identificar dados: “Penhas tão duras” é a paisagem: a natureza.\n2. Escolher a estratégia: “Alma terna” e “peito sem dureza” são o próprio eu lírico.\n3. Aplicar o conceito: O contraste está entre ele e o lugar onde nasceu.\n4. Justificar: Classicismo e Barroco são estilos, e não elementos do verso. Cultura e política não aparecem no trecho.\n5. Conferir: Alternativa B.\n\nPadrão de cobrança e pegadinha\nMarcar E porque a antítese lembra o Barroco. A figura lembra, mas a pergunta é sobre os dois termos comparados.\n\nRevisão ativa — responda sem consultar\n1. O que são “penhas”?\n2. Que palavra do segundo verso se opõe a “duras”?\n\nTransferência — Exercício autoral: crie uma antítese entre o lugar onde você estuda e como você se sente.\nCritérios de resposta:\n• Uma característica do lugar.\n• O sentimento oposto a ela."
+  },
+  {
+    "id": "ufjf_2023_d1_q10",
+    "topicId": "por_lit_classica_barroca",
+    "subject": "Português",
+    "chapter": "A Estética Neoclássica",
+    "prompt": "Tanto o Caramuru, de Santa Rita Durão, quanto o soneto de Cláudio Manuel da Costa são pertencentes à estética literária do Arcadismo. Uma das características marcantes da escola arcádica é a imitação da tradição greco-romana. Por isso, esse estilo também é conhecido como?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Neo-Modernismo."
+      },
+      {
+        "id": "b",
+        "text": "Neo-Romantismo."
+      },
+      {
+        "id": "c",
+        "text": "Neo-Classicismo."
+      },
+      {
+        "id": "d",
+        "text": "Neo-Parnasianismo."
+      },
+      {
+        "id": "e",
+        "text": "Neo-Barroco."
+      }
+    ],
+    "correctOptionId": "c",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 9,
+        "url": "/question-media/oficiais/ufjf-2023-d1/p09.webp"
+      },
+      {
+        "page": 10,
+        "url": "/question-media/oficiais/ufjf-2023-d1/p10.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2023_modulo3_dia_1.pdf",
+      "page": 9,
+      "questionNumber": 10
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2023,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2022/12/ERRATA-PROVA-PISM-2023-DIA_1-M%C3%93DULO_III-Sa%C3%BAde.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2022/12/RETI-GABARITO-PISM-2023-OBJETIVA-D1-P3-MATEM%C3%81TICA-BIOLOGIA.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 10
+    },
+    "explanation": "Gabarito oficial: C · UFJF 2023 · Dia 1 · questão 10.\n\nConceito e pré-requisitos\nO Arcadismo, no século XVIII, retoma o equilíbrio e os temas da Grécia e de Roma. “Neo” quer dizer novo: um novo classicismo.\n\nResolução por etapas\n1. Identificar dados: Classicismo é o estilo que imita gregos e romanos.\n2. Escolher a estratégia: O Arcadismo volta a imitá-los dois séculos depois do Renascimento.\n3. Aplicar o conceito: Daí o nome Neoclassicismo.\n4. Justificar: Romantismo, Parnasianismo e Modernismo são posteriores ao Arcadismo. O Barroco é o estilo que ele recusa.\n5. Conferir: Alternativa C.\n\nPadrão de cobrança e pegadinha\nMarcar Neo-Parnasianismo, porque os parnasianos também gostavam da Grécia. Eles vêm depois, no fim do século XIX.\n\nRevisão ativa — responda sem consultar\n1. Que lema em latim resume o gosto árcade pela vida simples?\n2. Por que os poetas árcades usavam nomes de pastores?\n\nTransferência — Exercício autoral: o que um quadro neoclássico e um poema árcade têm em comum?\nCritérios de resposta:\n• Inspiração greco-romana.\n• Equilíbrio e clareza."
+  },
+  {
+    "id": "ufjf_2023_d1_q11",
+    "topicId": "bio_ecologia",
+    "subject": "Biologia",
+    "chapter": "Poluição: Aquecimento Global, POPs e Biorremediação",
+    "prompt": "Leia o texto a seguir (trechos).\n\nDe acordo com relatório divulgado nesta quarta-feira (31/08) pela Administração Oceânica e Atmosférica Nacional (Noaa, na sigla em inglês) dos Estados Unidos, a concentração atmosférica de gases causadores do efeito estufa e o nível dos oceanos bateram recorde em 2021, resultados que colocam o mundo na contramão dos objetivos do Acordo de Paris sobre o clima. O estudo ainda relatou que a concentração de dióxido de carbono (CO2), principal catalisador do aquecimento global, atingiu uma média de 414,7 partes por milhão (ppm) no ano passado, 2,3 ppm a mais que em 2020. [...]\n\nRecentemente, a Organização Meteorológica Mundial (OMM), agência climática subordinada às Nações Unidas (ONU), alertou que a probabilidade de a temperatura média global subir 1,5°C acima dos níveis pré-industriais em algum dos próximos cinco anos é de 50%.\n(Opera Mundi, 31/08/2022)\n\nA partir da interpretação da notícia e de seus conhecimentos sobre o tema assinale a alternativa CORRETA:",
+    "options": [
+      {
+        "id": "a",
+        "text": "A Revolução Industrial teve como consequência ambiental a diminuição da concentração de gás carbônico na atmosfera, por causa da substituição do trabalho artesanal pelo trabalho com o uso de máquinas."
+      },
+      {
+        "id": "b",
+        "text": "As mudanças climáticas às quais o texto se refere poderiam ser desaceleradas pela queima de combustíveis fósseis, o que promoveria a retirada do gás carbônico da atmosfera, minimizando o efeito estufa."
+      },
+      {
+        "id": "c",
+        "text": "De acordo com o texto, a temperatura mundial pode aumentar 1,5 º C em relação ao que era antes da era industrial nos próximos 5 anos e uma das razões para isso é o excesso de gás carbônico liberado na atmosfera pela queima de combustíveis fósseis."
+      },
+      {
+        "id": "d",
+        "text": "O gás oxigênio liberado na fotossíntese, de acordo com o texto, é o principal gás para o efeito estufa, sendo responsável pelo aumento da temperatura em 1,5º C nos próximos cinco anos."
+      },
+      {
+        "id": "e",
+        "text": "O texto afirma que o gás carbônico é um dos gases que provoca o efeito estufa e sua liberação pela fotossíntese e pela respiração de forma natural acarreta o aumento da temperatura mundial, o chamado efeito estufa."
+      }
+    ],
+    "correctOptionId": "c",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 11,
+        "url": "/question-media/oficiais/ufjf-2023-d1/p11.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2023_modulo3_dia_1.pdf",
+      "page": 11,
+      "questionNumber": 11
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2023,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2022/12/ERRATA-PROVA-PISM-2023-DIA_1-M%C3%93DULO_III-Sa%C3%BAde.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2022/12/RETI-GABARITO-PISM-2023-OBJETIVA-D1-P3-MATEM%C3%81TICA-BIOLOGIA.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 11
+    },
+    "explanation": "Gabarito oficial: C · UFJF 2023 · Dia 1 · questão 11.\n\nConceito e pré-requisitos\nO CO₂ retém na atmosfera parte do calor que a Terra emite. Queimar carvão, petróleo e gás devolve ao ar um carbono que estava guardado havia milhões de anos.\n\nResolução por etapas\n1. Identificar dados: A notícia traz a chance de o aquecimento passar de 1,5 °C em um dos próximos cinco anos.\n2. Escolher a estratégia: O conhecimento que completa: a causa principal é o CO₂ da queima de combustíveis fósseis. C junta as duas partes.\n3. Aplicar o conceito: A: a Revolução Industrial aumentou o CO₂. B: a queima libera CO₂, não retira.\n4. Justificar: D: o oxigênio não é o gás do efeito estufa em questão. E: a fotossíntese consome CO₂, e a respiração natural está em equilíbrio com ela.\n5. Conferir: Alternativa C.\n\nPadrão de cobrança e pegadinha\nAceitar E por citar o gás carbônico e o efeito estufa. O erro está em pôr a culpa na fotossíntese e na respiração.\n\nRevisão ativa — responda sem consultar\n1. O efeito estufa natural é ruim? Por quê?\n2. Por que queimar lenha replantada pesa menos que queimar carvão mineral?\n\nTransferência — Exercício autoral: a concentração passou de 412,4 ppm para 414,7 ppm em um ano. Mantido o ritmo, quantos anos para subir mais 23 ppm?\nCritérios de resposta:\n• Aumento de 2,3 ppm por ano.\n• 10 anos."
+  },
+  {
+    "id": "ufjf_2023_d1_q12",
+    "topicId": "bio_ecologia",
+    "subject": "Biologia",
+    "chapter": "Ciclo Hidrológico e Poluição da Água",
+    "prompt": "Cerca de 71% da superfície da Terra é coberta por água em estado líquido, mas aproximadamente 97% desse elemento está nos oceanos e cerca de 2% está no estado sólido, nas grandes massas de gelo nas regiões próximas aos pólos e no topo de montanhas muito elevadas. A água doce em estado líquido, com concentração de sais inferior a 0,5 g/L, está nos rios, nos lagos, nas represas e infiltrada no solo e nas rochas, e corresponde a cerca de 1% do total de água do planeta. Sobre o ciclo da água, assinale a alternativa correta:",
+    "options": [
+      {
+        "id": "a",
+        "text": "A água é um recurso ilimitado e de baixíssimo valor econômico."
+      },
+      {
+        "id": "b",
+        "text": "A água salgada é importante porque ela forma aquíferos de água potável."
+      },
+      {
+        "id": "c",
+        "text": "A energia solar é importante no ciclo da água, uma vez que fornece a energia para que causa evaporação para a atmosfera na forma de vapor."
+      },
+      {
+        "id": "d",
+        "text": "Não existem processos para se retirar a salinidade da água para consumo."
+      },
+      {
+        "id": "e",
+        "text": "O consumo excessivo e a poluição não interferem na escassez de água limpa."
+      }
+    ],
+    "correctOptionId": "c",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 12,
+        "url": "/question-media/oficiais/ufjf-2023-d1/p12.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2023_modulo3_dia_1.pdf",
+      "page": 12,
+      "questionNumber": 12
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2023,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2022/12/ERRATA-PROVA-PISM-2023-DIA_1-M%C3%93DULO_III-Sa%C3%BAde.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2022/12/RETI-GABARITO-PISM-2023-OBJETIVA-D1-P3-MATEM%C3%81TICA-BIOLOGIA.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 12
+    },
+    "explanation": "Gabarito oficial: C · UFJF 2023 · Dia 1 · questão 12.\n\nConceito e pré-requisitos\nO ciclo da água funciona com energia do Sol, que evapora a água de mares, rios e solo. O vapor sobe, esfria, vira nuvem e volta como chuva.\n\nResolução por etapas\n1. Identificar dados: Procure a frase que descreve o ciclo sem exagero.\n2. Escolher a estratégia: C: a energia solar fornece o calor para a evaporação.\n3. Aplicar o conceito: A: só cerca de 1% da água é doce e líquida, então é recurso limitado. B: aquíferos potáveis são abastecidos pela chuva.\n4. Justificar: D: a dessalinização existe e é usada em países secos. E: consumo e poluição agravam a escassez.\n5. Conferir: Alternativa C.\n\nPadrão de cobrança e pegadinha\nDesconfiar de C porque a frase saiu mal escrita na prova. A ideia está correta, e as outras têm erro de conteúdo.\n\nRevisão ativa — responda sem consultar\n1. Que outro processo lança vapor de água no ar, além da evaporação?\n2. Por que o sal fica no mar quando a água evapora?\n\nTransferência — Exercício autoral: se a Terra tem 1,4 bilhão de km³ de água e 1% é doce e líquida, quanto é isso?\nCritérios de resposta:\n• 1% de 1,4 bilhão.\n• 14 milhões de km³."
+  },
+  {
+    "id": "ufjf_2023_d1_q13",
+    "topicId": "bio_ecologia",
+    "subject": "Biologia",
+    "chapter": "Ciclo Hidrológico e Poluição da Água",
+    "prompt": "Leia o texto a seguir.\n\n“O consumo de água doce aumentou seis vezes no último século e continua a avançar a uma taxa de 1% ao ano, fruto do crescimento populacional, do desenvolvimento econômico e das alterações nos padrões de consumo. A qualidade do bem diminuiu exponencialmente e o estresse hídrico, mensurado essencialmente pela disponibilidade em função do suprimento, já afeta mais de 2 bilhões de pessoas.”\n(Nações Unidas Brasil)\n\nA qualidade da água afeta diretamente a saúde humana. A água poluída não pode ser consumida ou utilizada para o preparo de alimentos e mesmo para a higienização de roupas e ambientes. A poluição da água pode ser enquadrada em diferentes categorias, de acordo com a natureza dos agentes poluidores. A poluição biológica da água é caracterizada pela contaminação por:",
+    "options": [
+      {
+        "id": "a",
+        "text": "detergentes e demais produtos de limpeza."
+      },
+      {
+        "id": "b",
+        "text": "organismos com ação patogênica em humanos, tais como vírus, bactérias, fungos, protozoários e animais parasitos."
+      },
+      {
+        "id": "c",
+        "text": "produtos orgânicos ou inorgânicos e substâncias insolúveis."
+      },
+      {
+        "id": "d",
+        "text": "resíduos radioativos gerados em hospitais, usinas e experiências nucleares."
+      },
+      {
+        "id": "e",
+        "text": "tintas, herbicidas, plásticos, medicamentos, solventes, detergentes e aditivos alimentares."
+      }
+    ],
+    "correctOptionId": "b",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 12,
+        "url": "/question-media/oficiais/ufjf-2023-d1/p12.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2023_modulo3_dia_1.pdf",
+      "page": 12,
+      "questionNumber": 13
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2023,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2022/12/ERRATA-PROVA-PISM-2023-DIA_1-M%C3%93DULO_III-Sa%C3%BAde.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2022/12/RETI-GABARITO-PISM-2023-OBJETIVA-D1-P3-MATEM%C3%81TICA-BIOLOGIA.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 13
+    },
+    "explanation": "Gabarito oficial: B · UFJF 2023 · Dia 1 · questão 13.\n\nConceito e pré-requisitos\nA poluição da água recebe o nome do agente. Biológica: organismos que causam doença. Química: substâncias. Radioativa: materiais que emitem radiação.\n\nResolução por etapas\n1. Identificar dados: A palavra-chave é “biológica”: procure seres vivos ou vírus.\n2. Escolher a estratégia: B cita vírus, bactérias, fungos, protozoários e animais parasitas.\n3. Aplicar o conceito: A e E são poluição química. C também trata de substâncias. D é radioativa.\n4. Justificar: A origem mais comum da biológica é o esgoto sem tratamento, que leva cólera, hepatite A e giardíase.\n5. Conferir: Alternativa B.\n\nPadrão de cobrança e pegadinha\nMarcar C por causa de “produtos orgânicos”. Orgânico, aí, é substância com carbono, e não ser vivo.\n\nRevisão ativa — responda sem consultar\n1. Como o esgoto espalha a hepatite A?\n2. Ferver a água resolve a poluição química? E a biológica?\n\nTransferência — Exercício autoral: classifique a contaminação por mercúrio, por ovos de lombriga e por césio-137.\nCritérios de resposta:\n• Mercúrio: química. Ovos de lombriga: biológica.\n• Césio-137: radioativa."
+  },
+  {
+    "id": "ufjf_2023_d1_q14",
+    "topicId": "bio_genetica",
+    "subject": "Biologia",
+    "chapter": "Segunda Lei de Mendel e Interação Gênica",
+    "prompt": "A pacata cidade de Dores da Prata viveu dias turbulentos antes da eleição para prefeito. O candidato do partido X, casado com uma mulher de olhos pretos e pai de 3 filhos de olhos pretos, foi acusado de traição e teve sua vida devastada devido à acusação. Em sua defesa, o candidato argumentou que o boato que causou o fim do seu casamento não passava de uma “fake News” e que iria provar na justiça a sua inocência. Um dos argumentos utilizado pelo candidato na sua defesa foi o fato de a criança fruto da suposta traição ter olhos claros. Segundo a defesa do candidato, uma menina de olhos claros jamais poderia ser fruto do relacionamento de duas pessoas de olhos escuros. Sabendo que a mãe da menina também possui olhos escuros, e considerando que a cor do olho é determinada por dois genes, sendo dois alelos, marque a alternativa CORRETA:",
+    "options": [
+      {
+        "id": "a",
+        "text": "O candidato está certo. Não existe chance de uma criança de olhos azuis ser gerada por um casal cujos olhos são pretos."
+      },
+      {
+        "id": "b",
+        "text": "O candidato está certo. A chance de uma criança ter olhos azuis nesse caso é menor que 1%."
+      },
+      {
+        "id": "c",
+        "text": "O candidato está errado. A chance de uma criança ter olhos azuis nesse caso é de 6,25%."
+      },
+      {
+        "id": "d",
+        "text": "O candidato está errado. A chance de uma criança ter olhos azuis nesse caso é 13%."
+      },
+      {
+        "id": "e",
+        "text": "O candidato está errado. A chance de uma criança ter olhos azuis nesse caso é 50%."
+      }
+    ],
+    "correctOptionId": "c",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 13,
+        "url": "/question-media/oficiais/ufjf-2023-d1/p13.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2023_modulo3_dia_1.pdf",
+      "page": 13,
+      "questionNumber": 14
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2023,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2022/12/ERRATA-PROVA-PISM-2023-DIA_1-M%C3%93DULO_III-Sa%C3%BAde.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2022/12/RETI-GABARITO-PISM-2023-OBJETIVA-D1-P3-MATEM%C3%81TICA-BIOLOGIA.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 14
+    },
+    "explanation": "Gabarito oficial: C · UFJF 2023 · Dia 1 · questão 14.\n\nConceito e pré-requisitos\nQuando dois genes determinam a cor e só o duplo recessivo dá olho claro, pais de olhos escuros podem ter filho de olhos claros, se os dois carregarem os alelos recessivos.\n\nResolução por etapas\n1. Identificar dados: Dois genes com dois alelos: A/a e B/b. Olhos claros: aabb.\n2. Escolher a estratégia: Para nascer aabb, pai e mãe de olhos escuros precisam ter a e b. O caso é AaBb × AaBb.\n3. Aplicar o conceito: Chance de aa: 1/4. Chance de bb: 1/4.\n4. Justificar: Juntas: 1/4 · 1/4 = 1/16 = 6,25%. O argumento do candidato está errado.\n5. Conferir: Alternativa C.\n\nPadrão de cobrança e pegadinha\nResponder 25%, pensando em um gene só. O enunciado diz dois genes. E atenção: 6,25% supõe que os dois sejam AaBb, o que os olhos escuros sozinhos não garantem.\n\nRevisão ativa — responda sem consultar\n1. Por que os três filhos de olhos pretos não provam nada?\n2. Que exame resolveria a dúvida sobre a paternidade?\n\nTransferência — Exercício autoral: e se a mãe fosse aabb e o pai AaBb, qual seria a chance de um filho aabb?\nCritérios de resposta:\n• 1/2 para aa e 1/2 para bb.\n• 1/4, ou 25%."
+  },
+  {
+    "id": "ufjf_2023_d1_q15",
+    "topicId": "bio_ecologia",
+    "subject": "Biologia",
+    "chapter": "Biomagnificação",
+    "prompt": "Existem diversas pesquisas atuais investigando a concentração de alguns metais em animais marinhos em ecossistemas estuarinos no Brasil. Boa parte dos dados para o litoral sudeste apontam alta concentração de alguns metais nesses ecossistemas. Imaginemos que tenham sido encontradas as seguintes concentrações de mercúrio (Hg) nos seguintes animais em um ecossistema costeiro do litoral de São Paulo: 90 ng/g em poliquetas, 550 ng/g em moluscos cefalópodes pelágicos, 550 ng/g em peixes da espécie cangoá (peixe bentônico) e 770 ng/g em toninhas (mamíferos marinhos). Dados apontam ainda que a concentração de Hg maior que 500 ng/g em peixes é inadequada para consumo humano.\n\nMarque a opção que contém as informações CORRETAS:\n\nI. O exemplo em questão aborda a biomagnificação, ou seja, o acúmulo progressivo de substância de um nível trófico para outro ao longo da cadeia alimentar.\nII. No exemplo apresentado os peixes possuem a maior acumulação de mercúrio por estarem no topo da cadeia alimentar.\nIII. Uma provável cadeia alimentar neste ecossistema estuarino seria: poliquetas, cangoá e toninhas.\nIV. Os dados apresentados no exemplo não representam uma preocupação quanto ao consumo de peixes na região.",
+    "options": [
+      {
+        "id": "a",
+        "text": "I e II"
+      },
+      {
+        "id": "b",
+        "text": "I, II e III"
+      },
+      {
+        "id": "c",
+        "text": "I, III e IV"
+      },
+      {
+        "id": "d",
+        "text": "III e IV"
+      },
+      {
+        "id": "e",
+        "text": "I e III"
+      }
+    ],
+    "correctOptionId": "e",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 13,
+        "url": "/question-media/oficiais/ufjf-2023-d1/p13.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2023_modulo3_dia_1.pdf",
+      "page": 13,
+      "questionNumber": 15
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2023,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2022/12/ERRATA-PROVA-PISM-2023-DIA_1-M%C3%93DULO_III-Sa%C3%BAde.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2022/12/RETI-GABARITO-PISM-2023-OBJETIVA-D1-P3-MATEM%C3%81TICA-BIOLOGIA.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 15
+    },
+    "explanation": "Gabarito oficial: E · UFJF 2023 · Dia 1 · questão 15.\n\nConceito e pré-requisitos\nO mercúrio se acumula no corpo e quase não é eliminado. Cada predador recebe o que estava em todas as suas presas, e a concentração cresce a cada nível.\n\nResolução por etapas\n1. Identificar dados: Ordene os valores: poliquetas 90, cangoá 550, toninhas 770 ng/g.\n2. Escolher a estratégia: I: aumento de um nível a outro é biomagnificação. Verdadeira.\n3. Aplicar o conceito: II: o maior valor é o das toninhas, e não o dos peixes. Falsa. III: poliqueta, cangoá e toninha seguem os valores e os hábitos desses animais. Verdadeira.\n4. Justificar: IV: o cangoá tem 550, acima do limite de 500. Há preocupação. Falsa.\n5. Conferir: Alternativa E.\n\nPadrão de cobrança e pegadinha\nPassar direto pelo número do limite. O texto dá 500 ng/g justamente para derrubar a afirmação IV.\n\nRevisão ativa — responda sem consultar\n1. Por que o mercúrio não sai na urina como um sal comum?\n2. Que animal do exemplo ocupa o topo?\n\nTransferência — Exercício autoral: se um atum comesse esses cangoás, sua concentração tenderia a ser maior ou menor que 550 ng/g?\nCritérios de resposta:\n• Ele estaria um nível acima.\n• Maior."
+  },
+  {
+    "id": "ufjf_2023_d1_q16",
+    "topicId": "mat_sequencias_matrizes",
+    "subject": "Matemática",
+    "chapter": "Tabelas e Matrizes",
+    "prompt": "Um quadrado mágico de tamanho 3x3 é uma tabela com nove números organizados em 3 linhas e 3 colunas de forma que obtemos sempre o mesmo resultado quando somamos os números que ocupam uma mesma linha, uma mesma coluna ou uma mesma diagonal do quadrado. O número obtido nessas somas é chamado de número mágico do quadrado. A tabela (I) é um exemplo de quadrado mágico 3x3 com número mágico 15 e a tabela (II) é um quadrado mágico incompleto:\n\n(I)\n2 | 7 | 6\n9 | 5 | 1\n4 | 3 | 8\n\n(II)\nx | 66 | 25\n□ | y | 24\n□ | 4 | z\n\nConsiderando o quadrado mágico (II), o valor de x + y + z é:",
+    "options": [
+      {
+        "id": "a",
+        "text": "70"
+      },
+      {
+        "id": "b",
+        "text": "94"
+      },
+      {
+        "id": "c",
+        "text": "105"
+      },
+      {
+        "id": "d",
+        "text": "135"
+      },
+      {
+        "id": "e",
+        "text": "198"
+      }
+    ],
+    "correctOptionId": "c",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 14,
+        "url": "/question-media/oficiais/ufjf-2023-d1/p14.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2023_modulo3_dia_1.pdf",
+      "page": 14,
+      "questionNumber": 16
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2023,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2022/12/ERRATA-PROVA-PISM-2023-DIA_1-M%C3%93DULO_III-Sa%C3%BAde.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2022/12/RETI-GABARITO-PISM-2023-OBJETIVA-D1-P3-MATEM%C3%81TICA-BIOLOGIA.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 16
+    },
+    "explanation": "Gabarito oficial: C · UFJF 2023 · Dia 1 · questão 16.\n\nConceito e pré-requisitos\nNum quadrado mágico, toda linha, coluna e diagonal tem a mesma soma. Aqui, x, y e z formam uma diagonal, então x + y + z é o próprio número mágico S.\n\nResolução por etapas\n1. Identificar dados: Linha 1: x + 66 + 25 = S, então x = S − 91.\n2. Escolher a estratégia: Coluna 2: 66 + y + 4 = S, então y = S − 70. Coluna 3: 25 + 24 + z = S, então z = S − 49.\n3. Aplicar o conceito: Diagonal: x + y + z = S. Substituindo: 3S − 210 = S.\n4. Justificar: 2S = 210 e S = 105. Confira: x = 14, y = 35 e z = 56 somam 105.\n5. Conferir: Alternativa C.\n\nPadrão de cobrança e pegadinha\nCompletar a tabela por tentativa. Com uma incógnita só, S, tudo se resolve em uma equação.\n\nRevisão ativa — responda sem consultar\n1. Por que basta achar S?\n2. Que número fica no canto inferior esquerdo?\n\nTransferência — Exercício autoral: em um quadrado mágico 3 × 3, o número do centro é 10. Qual é o número mágico?\nCritérios de resposta:\n• No 3 × 3, o centro é um terço da soma.\n• 30."
+  },
+  {
+    "id": "ufjf_2023_d1_q17",
+    "topicId": "mat_combinatoria",
+    "subject": "Matemática",
+    "chapter": "O Problema da Fila",
+    "prompt": "Um ônibus com 40 assentos numerados de 01 a 40 foi alugado para uma excursão que fará uma viagem com 25 turistas. De quantos modos distintos os turistas poderão ser acomodados para a viagem considerando que não há preferência por lugares?",
+    "options": [
+      {
+        "id": "a",
+        "text": "40!/15!"
+      },
+      {
+        "id": "b",
+        "text": "25!/15!"
+      },
+      {
+        "id": "c",
+        "text": "40"
+      },
+      {
+        "id": "d",
+        "text": "15!"
+      },
+      {
+        "id": "e",
+        "text": "40! − 15!"
+      }
+    ],
+    "correctOptionId": "a",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 14,
+        "url": "/question-media/oficiais/ufjf-2023-d1/p14.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2023_modulo3_dia_1.pdf",
+      "page": 14,
+      "questionNumber": 17
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2023,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2022/12/ERRATA-PROVA-PISM-2023-DIA_1-M%C3%93DULO_III-Sa%C3%BAde.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2022/12/RETI-GABARITO-PISM-2023-OBJETIVA-D1-P3-MATEM%C3%81TICA-BIOLOGIA.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 17
+    },
+    "explanation": "Gabarito oficial: A · UFJF 2023 · Dia 1 · questão 17.\n\nConceito e pré-requisitos\nQuando a ordem ou o lugar importa e não há repetição, conte as opções de cada pessoa e multiplique. É um arranjo: n!/(n − p)!.\n\nResolução por etapas\n1. Identificar dados: O 1º turista tem 40 lugares; o 2º, 39; o 3º, 38.\n2. Escolher a estratégia: O 25º encontra 40 − 24 = 16 lugares.\n3. Aplicar o conceito: Total: 40 · 39 · 38 · ... · 16.\n4. Justificar: Esse produto é 40! sem a parte de 15 para baixo: 40!/15!.\n5. Conferir: Alternativa A.\n\nPadrão de cobrança e pegadinha\nUsar combinação, 40!/(25! · 15!). Ela conta só quais lugares ficam ocupados, e não quem senta em cada um.\n\nRevisão ativa — responda sem consultar\n1. Por que o denominador é 15!, e não 25!?\n2. O que a combinação contaria nesse ônibus?\n\nTransferência — Exercício autoral: de quantos modos 3 pessoas podem sentar em 5 cadeiras numeradas?\nCritérios de resposta:\n• 5 · 4 · 3.\n• 60."
+  },
+  {
+    "id": "ufjf_2023_d1_q18",
+    "topicId": "mat_geometria_analitica",
+    "subject": "Matemática",
+    "chapter": "Lugar Geométrico e Equação da Circunferência",
+    "prompt": "Uma circunferência C possui centro P(3, 4) e raio r. Os pontos Q(1, 2) e R(0, 7) são, respectivamente, interior e exterior à circunferência C. Que condição a medida do raio r dessa circunferência deve satisfazer?",
+    "options": [
+      {
+        "id": "a",
+        "text": "2√2 < r < 3√2"
+      },
+      {
+        "id": "b",
+        "text": "√2 < r < √3"
+      },
+      {
+        "id": "c",
+        "text": "8 < r < 18"
+      },
+      {
+        "id": "d",
+        "text": "r ≥ 3√3"
+      },
+      {
+        "id": "e",
+        "text": "r < 2√2"
+      }
+    ],
+    "correctOptionId": "a",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 15,
+        "url": "/question-media/oficiais/ufjf-2023-d1/p15.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2023_modulo3_dia_1.pdf",
+      "page": 15,
+      "questionNumber": 18
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2023,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2022/12/ERRATA-PROVA-PISM-2023-DIA_1-M%C3%93DULO_III-Sa%C3%BAde.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2022/12/RETI-GABARITO-PISM-2023-OBJETIVA-D1-P3-MATEM%C3%81TICA-BIOLOGIA.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 18
+    },
+    "explanation": "Gabarito oficial: A · UFJF 2023 · Dia 1 · questão 18.\n\nConceito e pré-requisitos\nPonto interior está a uma distância do centro menor que o raio; ponto exterior, maior. Basta calcular as duas distâncias.\n\nResolução por etapas\n1. Identificar dados: PQ: de (3, 4) a (1, 2), diferenças 2 e 2. Distância √(4 + 4) = √8 = 2√2.\n2. Escolher a estratégia: PR: de (3, 4) a (0, 7), diferenças 3 e 3. Distância √(9 + 9) = √18 = 3√2.\n3. Aplicar o conceito: Q é interior: r > 2√2. R é exterior: r < 3√2.\n4. Justificar: Junte as duas condições: 2√2 < r < 3√2.\n5. Conferir: Alternativa A.\n\nPadrão de cobrança e pegadinha\nMarcar C, que usa 8 e 18, os quadrados das distâncias. Faltou a raiz.\n\nRevisão ativa — responda sem consultar\n1. Que condição teria r se Q estivesse sobre a circunferência?\n2. Que valor inteiro de r serve?\n\nTransferência — Exercício autoral: a circunferência de centro (0, 0) e raio 5 contém, no interior, o ponto (3, 3)?\nCritérios de resposta:\n• Distância √18, cerca de 4,2.\n• Sim, porque é menor que 5."
+  },
+  {
+    "id": "ufjf_2023_d1_q19",
+    "topicId": "mat_complexos_polinomios",
+    "subject": "Matemática",
+    "chapter": "Equações Polinomiais",
+    "prompt": "Considere p(x) um polinômio de grau 4, com coeficientes reais. A soma e o produto de duas de suas raízes reais são 0 e −4, respectivamente. O coeficiente de grau 4 de p(x) tem valor 1, p(1) = 9 e p(0) = 8.\n\nSobre as raízes de p(x) é CORRETO afirmar que:",
+    "options": [
+      {
+        "id": "a",
+        "text": "p(x) tem exatamente 2 (duas) raízes reais."
+      },
+      {
+        "id": "b",
+        "text": "p(x) tem exatamente 3 (três) raízes reais."
+      },
+      {
+        "id": "c",
+        "text": "p(x) tem exatamente 4 (quatro) raízes reais."
+      },
+      {
+        "id": "d",
+        "text": "p(x) não tem raízes racionais."
+      },
+      {
+        "id": "e",
+        "text": "p(x) não tem raiz real negativa."
+      }
+    ],
+    "correctOptionId": "c",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 15,
+        "url": "/question-media/oficiais/ufjf-2023-d1/p15.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2023_modulo3_dia_1.pdf",
+      "page": 15,
+      "questionNumber": 19
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2023,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2022/12/ERRATA-PROVA-PISM-2023-DIA_1-M%C3%93DULO_III-Sa%C3%BAde.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2022/12/RETI-GABARITO-PISM-2023-OBJETIVA-D1-P3-MATEM%C3%81TICA-BIOLOGIA.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 19
+    },
+    "explanation": "Gabarito oficial: C · UFJF 2023 · Dia 1 · questão 19.\n\nConceito e pré-requisitos\nDuas raízes com soma S e produto P formam o fator x² − Sx + P. O resto do polinômio de grau 4 é outro fator de grau 2.\n\nResolução por etapas\n1. Identificar dados: Soma 0 e produto −4: fator x² − 4, com raízes 2 e −2.\n2. Escolher a estratégia: p(x) = (x² − 4)(x² + bx + c), porque o coeficiente de x⁴ é 1.\n3. Aplicar o conceito: p(0) = −4c = 8, então c = −2. p(1) = −3 · (1 + b − 2) = 9, então b = −2.\n4. Justificar: Outro fator: x² − 2x − 2, com Δ = 4 + 8 = 12 > 0. São mais duas raízes reais, 1 ± √3. Total: quatro.\n5. Conferir: Alternativa C.\n\nPadrão de cobrança e pegadinha\nParar nas duas raízes do enunciado e marcar A. Falta examinar o segundo fator.\n\nRevisão ativa — responda sem consultar\n1. Quais das quatro raízes são racionais?\n2. Que valor de Δ daria só duas raízes reais?\n\nTransferência — Exercício autoral: escreva o fator de grau 2 cujas raízes têm soma 5 e produto 6.\nCritérios de resposta:\n• x² − 5x + 6.\n• Raízes 2 e 3."
+  },
+  {
+    "id": "ufjf_2023_d1_q20",
+    "topicId": "mat_geometria_analitica",
+    "subject": "Matemática",
+    "chapter": "Estudo Analítico da Reta",
+    "prompt": "Considere as retas r: y = 4x − 4 e s: y + 2x = 14. A área do triângulo formado pelo ponto de interseção das retas r e s, o ponto de interseção de r com o eixo-y (ordenadas) e o ponto de interseção de s com o eixo-x (abscissas) é:",
+    "options": [
+      {
+        "id": "a",
+        "text": "8"
+      },
+      {
+        "id": "b",
+        "text": "8,5"
+      },
+      {
+        "id": "c",
+        "text": "18"
+      },
+      {
+        "id": "d",
+        "text": "19,5"
+      },
+      {
+        "id": "e",
+        "text": "36"
+      }
+    ],
+    "correctOptionId": "e",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 15,
+        "url": "/question-media/oficiais/ufjf-2023-d1/p15.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2023_modulo3_dia_1.pdf",
+      "page": 15,
+      "questionNumber": 20
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2023,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2022/12/ERRATA-PROVA-PISM-2023-DIA_1-M%C3%93DULO_III-Sa%C3%BAde.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2022/12/RETI-GABARITO-PISM-2023-OBJETIVA-D1-P3-MATEM%C3%81TICA-BIOLOGIA.pdf",
+      "phase": "PISM Módulo III · 1º dia",
+      "version": "Dia 1",
+      "questionNumber": 20
+    },
+    "explanation": "Gabarito oficial: E · UFJF 2023 · Dia 1 · questão 20.\n\nConceito e pré-requisitos\nAche os três vértices e depois calcule a área pelo determinante, ou pela metade do produto cruzado de dois lados.\n\nResolução por etapas\n1. Identificar dados: Encontro de r e s: 4x − 4 = 14 − 2x, então x = 3 e y = 8. Ponto (3, 8).\n2. Escolher a estratégia: r no eixo y: x = 0, y = −4. Ponto (0, −4). s no eixo x: y = 0, x = 7. Ponto (7, 0).\n3. Aplicar o conceito: Lados a partir de (3, 8): (−3, −12) e (4, −8).\n4. Justificar: Área = |(−3)(−8) − (−12)(4)| / 2 = |24 + 48| / 2 = 36.\n5. Conferir: Alternativa E.\n\nPadrão de cobrança e pegadinha\nTrocar os eixos e usar r no eixo x ou s no eixo y. Releia: r com o eixo y, s com o eixo x.\n\nRevisão ativa — responda sem consultar\n1. Como conferir que (3, 8) está nas duas retas?\n2. Por que se usa o módulo no cálculo da área?\n\nTransferência — Exercício autoral: qual é a área do triângulo de vértices (0, 0), (4, 0) e (4, 5)?\nCritérios de resposta:\n• Base 4 e altura 5.\n• 10."
+  },
+  {
+    "id": "ufjf_2023_d2_q01",
+    "topicId": "fis_eletrostatica",
+    "subject": "Física",
+    "chapter": "Campo Elétrico Uniforme: Abordagem Escalar e Abordagem Vetorial",
+    "prompt": "A Diferença de potencial (d.d.p), também denominada de tensão elétrica (V), é uma grandeza física que está relacionada com o conceito de corrente elétrica. Sem essa tensão não seria possível transportar cargas elétricas, por exemplo, de uma hidrelética até as casas, as fábricas, etc. Considerando um caso simples, de uma carga Q, positiva, se movimentando ao longo do eixo x, do ponto X1 ao ponto X2, em uma região onde é definido um campo elétrico constante E com sentido de X1 a X2, qual expressão representa a diferença de potencial V2 – V1 entre X2 e X1?",
+    "options": [
+      {
+        "id": "a",
+        "text": "V₂ – V₁ = E(X₂ − X₁)"
+      },
+      {
+        "id": "b",
+        "text": "V₂ – V₁ = −QE(X₂ − X₁)"
+      },
+      {
+        "id": "c",
+        "text": "V₂ – V₁ = 0"
+      },
+      {
+        "id": "d",
+        "text": "V₂ – V₁ = −E(X₂ − X₁)"
+      },
+      {
+        "id": "e",
+        "text": "V₂ – V₁ = QE"
+      }
+    ],
+    "correctOptionId": "d",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 3,
+        "url": "/question-media/oficiais/ufjf-2023-d2/p03.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2023_modulo3_dia_2.pdf",
+      "page": 3,
+      "questionNumber": 1
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2023,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2022/12/ERRATA-PROVA-PISM-2023-DIA_2-M%C3%93DULO_III-Saude-1.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2022/12/RETI-GABARITO-PISM-2023-OBJETIVA-D2-P3-GEOGRAFIA.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 1
+    },
+    "explanation": "Gabarito oficial: D · UFJF 2023 · Dia 2 · questão 1.\n\nConceito e pré-requisitos\nO campo elétrico aponta para onde o potencial diminui. Num campo uniforme, a queda é o campo vezes a distância percorrida no sentido dele.\n\nResolução por etapas\n1. Identificar dados: O campo vai de X₁ para X₂. Andar nesse sentido é “descer” o potencial.\n2. Escolher a estratégia: Então V₂ é menor que V₁, e V₂ − V₁ tem de ser negativo.\n3. Aplicar o conceito: O tamanho da diferença é E · d, com d = X₂ − X₁.\n4. Justificar: Junte sinal e tamanho: V₂ − V₁ = −E(X₂ − X₁). A carga Q não entra: o potencial é do ponto, e não da carga.\n5. Conferir: Alternativa D.\n\nPadrão de cobrança e pegadinha\nMarcar A, que tem o valor certo e o sinal trocado. Ou B, que é a variação da energia potencial, e não do potencial.\n\nRevisão ativa — responda sem consultar\n1. O que mudaria se a carga fosse negativa?\n2. Qual é a unidade de E · d?\n\nTransferência — Exercício autoral: num campo uniforme de 200 V/m, um ponto está 0,5 m à frente do outro, no sentido do campo. Qual é a diferença de potencial?\nCritérios de resposta:\n• V₂ − V₁ = −200 · 0,5.\n• −100 V."
+  },
+  {
+    "id": "ufjf_2023_d2_q02",
+    "topicId": "fis_ondulatoria",
+    "subject": "Física",
+    "chapter": "Ondulatória: Ondas Eletromagnéticas",
+    "prompt": "A luz visível compreende apenas uma pequena parte de todo o espectro eletromagnético. O olho humano é sensível aos comprimentos de onda, que variam de 400 nm a 700 nm, chamado de espectro visível. Com relação às ondas eletromagnéticas e ao espectro visível, avalie as seguintes afirmativas.\n\nI) As ondas eletromagnéticas necessitam de um meio para se propagarem.\nII) Radiações na faixa do infravermelho apresentam frequência de oscilação maior quando comparadas à luz visível.\nIII) Radiações na região do ultravioleta apresentam energias maiores que a luz visível.\nIV) A luz visível, sendo uma onda eletromagnética, não necessita de um meio para se propagar.\nV) A velocidade de propagação da luz depende do meio em que ela se propaga.\n\nAssinale a alternativa que corresponde aos itens CORRETOS:",
+    "options": [
+      {
+        "id": "a",
+        "text": "I, III e V"
+      },
+      {
+        "id": "b",
+        "text": "III, IV e II"
+      },
+      {
+        "id": "c",
+        "text": "III, IV e V"
+      },
+      {
+        "id": "d",
+        "text": "I, IV e V"
+      },
+      {
+        "id": "e",
+        "text": "I, II e III"
+      }
+    ],
+    "correctOptionId": "c",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 3,
+        "url": "/question-media/oficiais/ufjf-2023-d2/p03.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2023_modulo3_dia_2.pdf",
+      "page": 3,
+      "questionNumber": 2
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2023,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2022/12/ERRATA-PROVA-PISM-2023-DIA_2-M%C3%93DULO_III-Saude-1.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2022/12/RETI-GABARITO-PISM-2023-OBJETIVA-D2-P3-GEOGRAFIA.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 2
+    },
+    "explanation": "Gabarito oficial: C · UFJF 2023 · Dia 2 · questão 2.\n\nConceito e pré-requisitos\nOndas eletromagnéticas se propagam até no vácuo. Quanto maior a frequência, maior a energia de cada fóton: infravermelho < visível < ultravioleta.\n\nResolução por etapas\n1. Identificar dados: I: a luz do Sol atravessa o vácuo até nós. Não precisa de meio. Falsa.\n2. Escolher a estratégia: II: infravermelho significa “abaixo do vermelho”, com frequência menor que a da luz visível. Falsa.\n3. Aplicar o conceito: III: o ultravioleta tem frequência maior, logo mais energia. Verdadeira. IV: verdadeira, pelo mesmo motivo que derruba I.\n4. Justificar: V: na água e no vidro a luz anda mais devagar que no vácuo. Verdadeira. Corretas: III, IV e V.\n5. Conferir: Alternativa C.\n\nPadrão de cobrança e pegadinha\nLigar comprimento de onda grande a energia grande. É o contrário: E = h · f, e f diminui quando o comprimento de onda aumenta.\n\nRevisão ativa — responda sem consultar\n1. Por que I e IV não podem ser as duas verdadeiras?\n2. Que cor visível tem fótons com mais energia?\n\nTransferência — Exercício autoral: qual é a frequência de uma luz de 600 nm no vácuo? Use c = 3 · 10⁸ m/s.\nCritérios de resposta:\n• f = 3 · 10⁸ / (6 · 10⁻⁷).\n• 5 · 10¹⁴ Hz."
+  },
+  {
+    "id": "ufjf_2023_d2_q03",
+    "topicId": "fis_circuitos",
+    "subject": "Física",
+    "chapter": "Potência Elétrica",
+    "prompt": "Para proteger um sistema elétrico de sobrecargas na rede, foi inserido um fusível na entrada de alimentação. Sabendo que a tensão de operação do sistema é de 110 V e fazendo um circuito equivalente, determina-se que a resistência total é de 55 ohms. Calcule a corrente máxima que o fusível deve suportar e a potência elétrica máxima que o equipamento dissipa.",
+    "options": [
+      {
+        "id": "a",
+        "text": "1 A e 110 W"
+      },
+      {
+        "id": "b",
+        "text": "1,5 A e 165 W"
+      },
+      {
+        "id": "c",
+        "text": "2 A e 220 W"
+      },
+      {
+        "id": "d",
+        "text": "1 A e 165 W"
+      },
+      {
+        "id": "e",
+        "text": "2 A e 165 W"
+      }
+    ],
+    "correctOptionId": "c",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 4,
+        "url": "/question-media/oficiais/ufjf-2023-d2/p04.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2023_modulo3_dia_2.pdf",
+      "page": 4,
+      "questionNumber": 3
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2023,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2022/12/ERRATA-PROVA-PISM-2023-DIA_2-M%C3%93DULO_III-Saude-1.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2022/12/RETI-GABARITO-PISM-2023-OBJETIVA-D2-P3-GEOGRAFIA.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 3
+    },
+    "explanation": "Gabarito oficial: C · UFJF 2023 · Dia 2 · questão 3.\n\nConceito e pré-requisitos\nA lei de Ohm dá a corrente: i = U/R. A potência é P = U · i. O fusível precisa aguentar a corrente normal e queimar acima dela.\n\nResolução por etapas\n1. Identificar dados: Dados: U = 110 V e R = 55 Ω.\n2. Escolher a estratégia: Corrente: i = 110/55 = 2 A.\n3. Aplicar o conceito: Potência: P = 110 · 2 = 220 W.\n4. Justificar: Confira por outro caminho: P = U²/R = 12100/55 = 220 W.\n5. Conferir: Alternativa C.\n\nPadrão de cobrança e pegadinha\nAcertar a corrente e não conferir a potência: E também traz 2 A, mas com 165 W.\n\nRevisão ativa — responda sem consultar\n1. O que acontece com o fusível se a corrente chegar a 5 A?\n2. Como a potência muda se a resistência cair pela metade?\n\nTransferência — Exercício autoral: um chuveiro de 4400 W funciona em 220 V. Qual é a corrente?\nCritérios de resposta:\n• i = 4400/220.\n• 20 A."
+  },
+  {
+    "id": "ufjf_2023_d2_q04",
+    "topicId": "fis_fisica_moderna",
+    "subject": "Física",
+    "chapter": "Noções Básicas de Física Quântica",
+    "prompt": "A Física moderna surgiu entre o final do século 19 e início do século 20. Novas teorias foram elaboradas para explicar fenômenos que eram observados nos laboratórios de pesquisa da época e que intrigavam os cientistas por não encontrarem na Física Clássica teorias que fossem capazes de explicar fenômenos como, por exemplo, o efeito fotoelétrico. Com relação a esse efeito, avalie as seguintes afirmações:\n\nI) O efeito fotoelétrico pode ser explicado considerando o comportamento corpuscular da luz.\nII) O efeito fotoelétrico pode ser explicado considerando o comportamento ondulatório da luz.\nIII) A energia do elétron arrancado do metal devido ao efeito fotoelétrico depende da intensidade da radiação eletromagnética que incide no metal.\nIV) A energia do elétron arrancado do metal devido ao efeito fotoelétrico depende da frequência da radiação eletromagnética que incide no metal.\nV) A energia do elétron arrancado do metal devido ao efeito fotoelétrico depende da energia do fóton da radiação eletromagnética que incide no metal e da função trabalho para arrancar o elétron do metal.\n\nAssinale a alternativa que corresponde aos itens CORRETOS:",
+    "options": [
+      {
+        "id": "a",
+        "text": "II, III e IV"
+      },
+      {
+        "id": "b",
+        "text": "I, III e IV"
+      },
+      {
+        "id": "c",
+        "text": "II, IV e V"
+      },
+      {
+        "id": "d",
+        "text": "I, IV e V"
+      },
+      {
+        "id": "e",
+        "text": "III, IV e V"
+      }
+    ],
+    "correctOptionId": "d",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 4,
+        "url": "/question-media/oficiais/ufjf-2023-d2/p04.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2023_modulo3_dia_2.pdf",
+      "page": 4,
+      "questionNumber": 4
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2023,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2022/12/ERRATA-PROVA-PISM-2023-DIA_2-M%C3%93DULO_III-Saude-1.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2022/12/RETI-GABARITO-PISM-2023-OBJETIVA-D2-P3-GEOGRAFIA.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 4
+    },
+    "explanation": "Gabarito oficial: D · UFJF 2023 · Dia 2 · questão 4.\n\nConceito e pré-requisitos\nNo efeito fotoelétrico, cada elétron absorve um fóton. A energia que sobra é E = h · f − W, em que W é o trabalho para sair do metal.\n\nResolução por etapas\n1. Identificar dados: I: o fóton age como partícula, e isso explica o efeito. Verdadeira. II: a visão ondulatória não consegue explicá-lo. Falsa.\n2. Escolher a estratégia: III: mais intensidade significa mais fótons e mais elétrons, e não elétrons mais energéticos. Falsa.\n3. Aplicar o conceito: IV: a energia do elétron cresce com a frequência. Verdadeira.\n4. Justificar: V: é a própria equação, com a energia do fóton e a função trabalho. Verdadeira. Corretas: I, IV e V.\n5. Conferir: Alternativa D.\n\nPadrão de cobrança e pegadinha\nAchar que uma luz vermelha bem forte arranca elétrons com mais energia. Se a frequência for baixa, não arranca nenhum.\n\nRevisão ativa — responda sem consultar\n1. O que muda quando se aumenta só a intensidade?\n2. Por que existe uma frequência mínima?\n\nTransferência — Exercício autoral: fótons de 5 eV atingem um metal com função trabalho de 2,3 eV. Qual é a energia máxima dos elétrons?\nCritérios de resposta:\n• 5 − 2,3.\n• 2,7 eV."
+  },
+  {
+    "id": "ufjf_2023_d2_q05",
+    "topicId": "fis_eletromagnetismo",
+    "subject": "Física",
+    "chapter": "Força Magnética e Análise de Lançamentos de Cargas em um Campo Magnético Uniforme",
+    "prompt": "O círculo tracejado da figura representa a trajetória circular de um elétron “e” em uma região onde é definido um campo magnético. Sabendo que o sentido do movimento do elétron é horário (ver figura), qual das alternativas a seguir define corretamente o sentido e direção do campo magnético e a força magnética, respectivamente, no instante em que o elétron ocupa a posição indicada na figura? Use o sistema de coordenadas definido na figura.\n\n(Na figura, o eixo z aponta para cima, o y para a direita e o x para fora da página. O elétron está no ponto mais à esquerda do círculo, com velocidade para cima.)",
+    "options": [
+      {
+        "id": "a",
+        "text": "+y e −x"
+      },
+      {
+        "id": "b",
+        "text": "−x e +z"
+      },
+      {
+        "id": "c",
+        "text": "−x e +y"
+      },
+      {
+        "id": "d",
+        "text": "−z e +x"
+      },
+      {
+        "id": "e",
+        "text": "+z e +y"
+      }
+    ],
+    "correctOptionId": "c",
+    "difficulty": "hard",
+    "originalPages": [
+      {
+        "page": 5,
+        "url": "/question-media/oficiais/ufjf-2023-d2/p05.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2023_modulo3_dia_2.pdf",
+      "page": 5,
+      "questionNumber": 5
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2023,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2022/12/ERRATA-PROVA-PISM-2023-DIA_2-M%C3%93DULO_III-Saude-1.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2022/12/RETI-GABARITO-PISM-2023-OBJETIVA-D2-P3-GEOGRAFIA.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 5
+    },
+    "explanation": "Gabarito oficial: C · UFJF 2023 · Dia 2 · questão 5.\n\nConceito e pré-requisitos\nQuem curva a trajetória é a força magnética, e ela aponta para o centro do círculo. Para o elétron, a regra da mão dá o sentido oposto, porque a carga é negativa.\n\nResolução por etapas\n1. Identificar dados: Na figura, o elétron está no ponto mais à esquerda do círculo, e o centro fica à sua direita. Logo, a força é +y.\n2. Escolher a estratégia: A velocidade é +z, para cima.\n3. Aplicar o conceito: Para uma carga positiva, a força teria o sentido de v × B. Para o elétron é o oposto, então v × B precisa dar −y.\n4. Justificar: Teste B = −x: z × x = +y, então z × (−x) = −y. Serve. O campo é −x, entrando na página.\n5. Conferir: Alternativa C.\n\nPadrão de cobrança e pegadinha\nAplicar a regra da mão sem inverter o sinal da carga. O campo sairia como +x.\n\nRevisão ativa — responda sem consultar\n1. Para onde apontaria a força se fosse um próton com a mesma velocidade e o mesmo campo?\n2. Por que a força magnética não muda o módulo da velocidade?\n\nTransferência — Exercício autoral: no ponto mais alto do círculo, com o mesmo campo, qual é o sentido da força?\nCritérios de resposta:\n• O centro está abaixo.\n• −z.",
+    "figures": [
+      {
+        "url": "/question-media/figuras/ufjf_2023_d2_q05-1.webp"
+      }
+    ]
+  },
+  {
+    "id": "ufjf_2023_d2_q06",
+    "topicId": "qui_cinetica",
+    "subject": "Química",
+    "chapter": "Cinética Química",
+    "prompt": "Segundo a Teoria das colisões moleculares, existem fatores que influenciam na velocidade de uma reação química e que estão diretamente ligados a essas colisões. Sobre a velocidade das reações químicas, assinale a alternativa CORRETA:",
+    "options": [
+      {
+        "id": "a",
+        "text": "O aumento da superfície de contato entre as moléculas dos reagentes em uma reação química diminui a velocidade da reação."
+      },
+      {
+        "id": "b",
+        "text": "A diminuição da concentração dos reagentes diminui a possibilidade de choques entre as moléculas, o que aumenta a velocidade da reação."
+      },
+      {
+        "id": "c",
+        "text": "Entre os fatores que influenciam na velocidade de uma reação encontram-se a temperatura, a superfície de contato e a concentração dos reagentes."
+      },
+      {
+        "id": "d",
+        "text": "Para que uma colisão entre moléculas reagentes seja eficaz e que ocorra a formação de produtos, é necessário que haja energia suficiente, o que é garantido por uma diminuição na temperatura."
+      },
+      {
+        "id": "e",
+        "text": "A elevação da temperatura provoca uma diminuição da energia cinética das moléculas, causando uma diminuição na velocidade da reação."
+      }
+    ],
+    "correctOptionId": "c",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 6,
+        "url": "/question-media/oficiais/ufjf-2023-d2/p06.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2023_modulo3_dia_2.pdf",
+      "page": 6,
+      "questionNumber": 6
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2023,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2022/12/ERRATA-PROVA-PISM-2023-DIA_2-M%C3%93DULO_III-Saude-1.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2022/12/RETI-GABARITO-PISM-2023-OBJETIVA-D2-P3-GEOGRAFIA.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 6
+    },
+    "explanation": "Gabarito oficial: C · UFJF 2023 · Dia 2 · questão 6.\n\nConceito e pré-requisitos\nReação acontece quando as moléculas se chocam com energia suficiente. Mais choques, ou choques mais fortes, dão reação mais rápida.\n\nResolução por etapas\n1. Identificar dados: C apenas lista fatores conhecidos: temperatura, superfície de contato e concentração. Correta.\n2. Escolher a estratégia: A: mais superfície significa mais choques, e a reação acelera.\n3. Aplicar o conceito: B: menos concentração significa menos choques, e a reação fica mais lenta.\n4. Justificar: D e E: esfriar tira energia dos choques; esquentar aumenta a energia cinética e a velocidade. As duas trocam os efeitos.\n5. Conferir: Alternativa C.\n\nPadrão de cobrança e pegadinha\nLer depressa e não notar o final de cada frase. A, B, D e E começam bem e erram na consequência.\n\nRevisão ativa — responda sem consultar\n1. Por que a carne moída estraga antes do bife inteiro?\n2. O que um catalisador muda?\n\nTransferência — Exercício autoral: um comprimido efervescente se dissolve mais depressa em água quente ou gelada? Inteiro ou triturado?\nCritérios de resposta:\n• Em água quente: mais energia nos choques.\n• Triturado: maior superfície de contato."
+  },
+  {
+    "id": "ufjf_2023_d2_q07",
+    "topicId": "qui_equilibrio",
+    "subject": "Química",
+    "chapter": "Deslocamento de Equilíbrio",
+    "prompt": "A grande quantidade de CO2 produzida por veículos e processos industriais é responsável pelo efeito estufa. Outro efeito atribuído ao aumento da concentração de CO2 se refere à reação do CO2 da atmosfera com a água do mar, que pode ser representado pelo equilíbrio a seguir, e interpretado segundo o princípio de Le Chatelier:\n\nCO₂(g) + H₂O(l) ⇌ H⁺(aq) + HCO₃⁻(aq)\n\nSobre as consequências do aumento da concentração de CO2 na atmosfera, assinale a alternativa CORRETA:",
+    "options": [
+      {
+        "id": "a",
+        "text": "O aumento da concentração de CO2 na atmosfera está causando uma diminuição na acidez dos oceanos"
+      },
+      {
+        "id": "b",
+        "text": "O aumento da concentração de CO2 na atmosfera não está afetando o equilíbrio"
+      },
+      {
+        "id": "c",
+        "text": "O pH médio dos oceanos está diminuindo devido ao aumento da concentração de CO2 na atmosfera"
+      },
+      {
+        "id": "d",
+        "text": "O aumento do CO2 na atmosfera está diminuindo a quantidade de bicarbonato na água do mar"
+      },
+      {
+        "id": "e",
+        "text": "O aumento da concentração de CO2 na atmosfera desloca o equilíbrio para o lado esquerdo da equação química"
+      }
+    ],
+    "correctOptionId": "c",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 6,
+        "url": "/question-media/oficiais/ufjf-2023-d2/p06.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2023_modulo3_dia_2.pdf",
+      "page": 6,
+      "questionNumber": 7
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2023,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2022/12/ERRATA-PROVA-PISM-2023-DIA_2-M%C3%93DULO_III-Saude-1.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2022/12/RETI-GABARITO-PISM-2023-OBJETIVA-D2-P3-GEOGRAFIA.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 7
+    },
+    "explanation": "Gabarito oficial: C · UFJF 2023 · Dia 2 · questão 7.\n\nConceito e pré-requisitos\nPelo princípio de Le Chatelier, aumentar um reagente desloca o equilíbrio para os produtos. Aqui, o produto é H⁺, que torna a água mais ácida.\n\nResolução por etapas\n1. Identificar dados: Mais CO₂ na atmosfera significa mais CO₂ dissolvido no mar.\n2. Escolher a estratégia: O equilíbrio se desloca para a direita e forma mais H⁺ e HCO₃⁻.\n3. Aplicar o conceito: Mais H⁺ quer dizer pH menor: o oceano se acidifica. É o que diz C.\n4. Justificar: A inverte a acidez. B nega o deslocamento. D diz que o bicarbonato diminui, mas ele aumenta. E inverte o sentido.\n5. Conferir: Alternativa C.\n\nPadrão de cobrança e pegadinha\nConfundir pH baixo com menos acidez. Quanto menor o pH, mais ácido o meio.\n\nRevisão ativa — responda sem consultar\n1. Por que corais e conchas sofrem com essa mudança?\n2. O que aconteceria se o CO₂ do ar diminuísse?\n\nTransferência — Exercício autoral: se o pH passa de 8,2 para 7,9, a concentração de H⁺ aumenta cerca de quantas vezes? Use 10^0,3 ≈ 2.\nCritérios de resposta:\n• A diferença é de 0,3 unidade.\n• Cerca de 2 vezes."
+  },
+  {
+    "id": "ufjf_2023_d2_q08",
+    "topicId": "qui_organica_fundamentos",
+    "subject": "Química",
+    "chapter": "Isomeria",
+    "prompt": "A substância 3-pentanol possui isômeros de posição, de cadeia e de função. Esses isômeros podem ser, respectivamente.",
+    "options": [
+      {
+        "id": "a",
+        "text": "1-pentanol, ciclopentanol, 3-propanona"
+      },
+      {
+        "id": "b",
+        "text": "1-pentanol, 2-metil-3-pentanol, pentanal"
+      },
+      {
+        "id": "c",
+        "text": "1-pentanol, 2-metil-3-butanol, ciclopentanona"
+      },
+      {
+        "id": "d",
+        "text": "2-pentanol, 3-metil-2-butanol, etil-propil éter"
+      },
+      {
+        "id": "e",
+        "text": "2-pentanol, 2-etil-2-pentanol, 2-propanona"
+      }
+    ],
+    "correctOptionId": "d",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 6,
+        "url": "/question-media/oficiais/ufjf-2023-d2/p06.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2023_modulo3_dia_2.pdf",
+      "page": 6,
+      "questionNumber": 8
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2023,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2022/12/ERRATA-PROVA-PISM-2023-DIA_2-M%C3%93DULO_III-Saude-1.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2022/12/RETI-GABARITO-PISM-2023-OBJETIVA-D2-P3-GEOGRAFIA.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 8
+    },
+    "explanation": "Gabarito oficial: D · UFJF 2023 · Dia 2 · questão 8.\n\nConceito e pré-requisitos\nIsômeros têm a mesma fórmula molecular. De posição: muda o lugar do grupo. De cadeia: muda o esqueleto. De função: muda o grupo funcional.\n\nResolução por etapas\n1. Identificar dados: 3-pentanol é C₅H₁₂O. Só serve composto com essa fórmula.\n2. Escolher a estratégia: Posição: 2-pentanol, com o OH em outro carbono.\n3. Aplicar o conceito: Cadeia: 3-metil-2-butanol, com 4 + 1 = 5 carbonos e cadeia ramificada.\n4. Justificar: Função: etil-propil éter, com 2 + 3 = 5 carbonos. Álcool e éter são isômeros de função. As outras opções trazem cetonas, aldeído, anel ou número errado de carbonos.\n5. Conferir: Alternativa D.\n\nPadrão de cobrança e pegadinha\nConferir só o número de carbonos. Pentanal e ciclopentanol também têm cinco, mas têm menos hidrogênios: são C₅H₁₀O.\n\nRevisão ativa — responda sem consultar\n1. Por que ciclopentanol não é isômero do 3-pentanol?\n2. Que fórmula geral têm os álcoois e éteres saturados de cadeia aberta?\n\nTransferência — Exercício autoral: dê um isômero de posição e um de função do 1-propanol.\nCritérios de resposta:\n• Posição: 2-propanol.\n• Função: etil-metil éter."
+  },
+  {
+    "id": "ufjf_2023_d2_q09",
+    "topicId": "qui_eletroquimica",
+    "subject": "Química",
+    "chapter": "Eletroquímica de Processos Espontâneos",
+    "prompt": "Quando uma reação de oxirredução ocorre podemos perceber a transferência de elétrons entre as espécies químicas envolvidas na reação. Observe os seguintes potenciais padrão de redução.\n\nSemirreação | E⁰ de redução (V)\nFe³⁺ + e⁻ ⇌ Fe²⁺ | 0,771\nCe⁴⁺ + e⁻ ⇌ Ce³⁺ | 1,440\nZn²⁺ + 2e⁻ ⇌ Zn⁰ | −0,76\nCu²⁺ + 2e⁻ ⇌ Cu⁰ | 0,34\nAg⁺ + e⁻ ⇌ Ag⁰ | 0,80\n\nCom base nos potenciais fornecidos acima, é possível verificar que:",
+    "options": [
+      {
+        "id": "a",
+        "text": "a reação 2 Ag⁺ + Cu⁰ ⇌ 2 Ag⁰ + Cu²⁺ é espontânea."
+      },
+      {
+        "id": "b",
+        "text": "uma lâmina de zinco metálico em contato com uma solução de sulfato de cobre não levará ao desgaste da lâmina de zinco."
+      },
+      {
+        "id": "c",
+        "text": "o melhor agente redutor é o Ce."
+      },
+      {
+        "id": "d",
+        "text": "o Fe³⁺ recebe elétrons mais facilmente do que o Ce⁴⁺."
+      },
+      {
+        "id": "e",
+        "text": "a reação Ce⁴⁺ + Fe²⁺ ⇌ Ce³⁺ + Fe³⁺ não é espontânea."
+      }
+    ],
+    "correctOptionId": "a",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 7,
+        "url": "/question-media/oficiais/ufjf-2023-d2/p07.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2023_modulo3_dia_2.pdf",
+      "page": 7,
+      "questionNumber": 9
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2023,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2022/12/ERRATA-PROVA-PISM-2023-DIA_2-M%C3%93DULO_III-Saude-1.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2022/12/RETI-GABARITO-PISM-2023-OBJETIVA-D2-P3-GEOGRAFIA.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 9
+    },
+    "explanation": "Gabarito oficial: A · UFJF 2023 · Dia 2 · questão 9.\n\nConceito e pré-requisitos\nQuanto maior o potencial de redução, maior a tendência de receber elétrons. A reação é espontânea quando E(quem reduz) − E(quem oxida) é positivo.\n\nResolução por etapas\n1. Identificar dados: A: Ag⁺ reduz (0,80 V) e Cu oxida (0,34 V). Diferença: +0,46 V. É espontânea.\n2. Escolher a estratégia: B: Cu²⁺ (0,34) tira elétrons do zinco (−0,76). A lâmina se desgasta.\n3. Aplicar o conceito: C: o melhor redutor é quem mais cede elétrons, o de menor potencial: o zinco metálico.\n4. Justificar: D: Ce⁴⁺ (1,440) recebe com mais facilidade que Fe³⁺ (0,771). E: 1,440 − 0,771 = +0,669 V, então é espontânea.\n5. Conferir: Alternativa A.\n\nPadrão de cobrança e pegadinha\nMultiplicar o potencial da prata por 2 por causa do coeficiente. O potencial não depende da quantidade.\n\nRevisão ativa — responda sem consultar\n1. Que espécie da tabela é o melhor oxidante?\n2. Um fio de cobre em solução de prata muda de aparência? Como?\n\nTransferência — Exercício autoral: qual é a diferença de potencial de uma pilha de zinco e prata?\nCritérios de resposta:\n• 0,80 − (−0,76).\n• 1,56 V."
+  },
+  {
+    "id": "ufjf_2023_d2_q10",
+    "topicId": "qui_organica_fundamentos",
+    "subject": "Química",
+    "chapter": "Reconhecimento de Funções Orgânicas e Algumas de suas Propriedades",
+    "prompt": "Proteína é uma classe de moléculas muito grandes. Uma determinada proteína é formada por centenas de aminoácidos, que são moléculas menores que reagem entre si, formando uma cadeia bastante longa. A sequência de aminoácidos define as funções biológicas das proteínas. Um aminoácido muito importante é o triptofano que, além de participar da estrutura das proteínas, é precursor de neurotransmissores como a serotonina. Dada a sua fórmula estrutural, indique a alternativa CORRETA:\n\n(Na estrutura, um anel de benzeno está fundido a um anel de cinco átomos que contém NH. Esse anel se liga a CH₂, depois a CH com NH₂ e, por fim, a COOH.)",
+    "options": [
+      {
+        "id": "a",
+        "text": "A amina aromática é uma amina primária."
+      },
+      {
+        "id": "b",
+        "text": "A fórmula molecular do triptofano é: C₁₁N₂O₂H₁₂"
+      },
+      {
+        "id": "c",
+        "text": "O carbono do ácido carboxílico é assimétrico."
+      },
+      {
+        "id": "d",
+        "text": "O carbono da porção CH₂ está ligado à amina primária."
+      },
+      {
+        "id": "e",
+        "text": "Há quatro carbonos na cadeia alifática."
+      }
+    ],
+    "correctOptionId": "b",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 7,
+        "url": "/question-media/oficiais/ufjf-2023-d2/p07.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2023_modulo3_dia_2.pdf",
+      "page": 7,
+      "questionNumber": 10
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2023,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2022/12/ERRATA-PROVA-PISM-2023-DIA_2-M%C3%93DULO_III-Saude-1.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2022/12/RETI-GABARITO-PISM-2023-OBJETIVA-D2-P3-GEOGRAFIA.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 10
+    },
+    "explanation": "Gabarito oficial: B · UFJF 2023 · Dia 2 · questão 10.\n\nConceito e pré-requisitos\nEm fórmula de linhas, cada vértice é um carbono, e os hidrogênios completam quatro ligações. Amina primária tem o N ligado a um só carbono.\n\nResolução por etapas\n1. Identificar dados: Conte os carbonos: 8 no par de anéis e 3 na parte aberta (CH₂, CH e COOH). Total: 11.\n2. Escolher a estratégia: Há 2 nitrogênios e 2 oxigênios. Hidrogênios: 6 nos anéis, com o NH; 2 no CH₂; 1 no CH; 2 no NH₂; 1 no OH. Total: 12.\n3. Aplicar o conceito: Fórmula: C₁₁H₁₂N₂O₂, como em B, que só muda a ordem dos elementos.\n4. Justificar: A: o N do anel está ligado a dois carbonos, é secundário. C: o assimétrico é o CH ligado ao NH₂, e não o da carboxila. D: o NH₂ está nesse CH, e não no CH₂. E: são três carbonos fora dos anéis.\n5. Conferir: Alternativa B.\n\nPadrão de cobrança e pegadinha\nProcurar a fórmula na ordem habitual e descartar B. A ordem dos elementos não altera a composição.\n\nRevisão ativa — responda sem consultar\n1. Quais são os quatro ligantes do carbono assimétrico?\n2. Por que o carbono da carboxila não pode ser assimétrico?\n\nTransferência — Exercício autoral: qual é a massa molar do triptofano? Use C = 12, H = 1, N = 14 e O = 16.\nCritérios de resposta:\n• 132 + 12 + 28 + 32.\n• 204 g/mol.",
+    "figures": [
+      {
+        "url": "/question-media/figuras/ufjf_2023_d2_q10-1.webp"
+      }
+    ]
+  },
+  {
+    "id": "ufjf_2023_d2_q11",
+    "topicId": "geo_globalizacao_economica",
+    "subject": "Geografia",
+    "chapter": "Globalização e Processos Econômicos Atuais",
+    "prompt": "Portugal adota novas regras para compra de imóveis por estrangeiros\nAgência Tecere, 19 de janeiro de 2022\n\n“Nos últimos anos, muitos brasileiros compraram imóveis em Portugal como investimento ou como opção de moradia. Portugal é um país com características únicas, como a segurança, o clima ameno, a qualidade de vida e uma vasta oferta de imobiliário para corresponder à procura vinda dos cidadãos brasileiros. Todavia houve a preocupação em limitar a aquisição de imóveis em zonas de alta densidade demográfica para evitar o aquecimento excessivo desse mercado. No entanto, ainda é possível investir em terrenos para construção de habitação ou imóveis em regiões classificadas como interioranas”.\n\nCom relação à onda de aquisições de imóveis por brasileiros e estrangeiros em Portugal, assinale a alternativa CORRETA:",
+    "options": [
+      {
+        "id": "a",
+        "text": "O investimento estrangeiro no mercado imobiliário vem provocando a maior queda da inflação em Portugal em três décadas, o que favorece outros setores."
+      },
+      {
+        "id": "b",
+        "text": "O incentivo à compra de imóveis em regiões do “interior” de Portugal é uma política de estímulo ao adensamento demográfico de áreas pouco povoadas."
+      },
+      {
+        "id": "c",
+        "text": "O incentivo à captação de capital externo em Portugal facilita a obtenção do chamado golden visa e estimula especulação imobiliária em centros como Lisboa e Porto."
+      },
+      {
+        "id": "d",
+        "text": "As novas regras para investimento em imóveis em Portugal são uma forma de incentivar a imigração estrangeira no país, independente do seu país de origem."
+      },
+      {
+        "id": "e",
+        "text": "A aquisição de imóveis em Portugal é um desdobramento do recente aumento do investimento estrangeiro no setor de construção civil no país."
+      }
+    ],
+    "correctOptionId": "c",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 8,
+        "url": "/question-media/oficiais/ufjf-2023-d2/p08.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2023_modulo3_dia_2.pdf",
+      "page": 8,
+      "questionNumber": 11
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2023,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2022/12/ERRATA-PROVA-PISM-2023-DIA_2-M%C3%93DULO_III-Saude-1.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2022/12/RETI-GABARITO-PISM-2023-OBJETIVA-D2-P3-GEOGRAFIA.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 11
+    },
+    "explanation": "Gabarito oficial: C · UFJF 2023 · Dia 2 · questão 11.\n\nConceito e pré-requisitos\nO golden visa é a autorização de residência dada a quem investe no país. Ao atrair dinheiro de fora para imóveis, ele pode encarecer a moradia nas cidades mais procuradas.\n\nResolução por etapas\n1. Identificar dados: O texto fala em “evitar o aquecimento excessivo” do mercado nas zonas mais densas: sinal de especulação.\n2. Escolher a estratégia: C liga as três peças: capital externo, visto e alta de preços em Lisboa e Porto.\n3. Aplicar o conceito: A: o texto não fala em queda da inflação. E: inverte a relação e fala da construção civil, que não é o tema.\n4. Justificar: B: a ida para o interior é efeito do limite nas áreas densas, criado para conter preços, e não política de povoamento. D: o objetivo é regular o investimento, e não incentivar a imigração em geral.\n5. Conferir: Alternativa C.\n\nPadrão de cobrança e pegadinha\nMarcar B, que parece repetir o texto. O motivo declarado é o aquecimento do mercado, e não o pouco povoamento. Hoje a regra é outra: desde 2023, comprar imóvel deixou de dar direito a esse visto.\n\nRevisão ativa — responda sem consultar\n1. Quem perde quando o imóvel vira investimento de estrangeiros?\n2. Que relação há entre turismo e preço do aluguel em Lisboa?\n\nTransferência — Exercício autoral: cite uma medida que uma cidade pode tomar para conter a alta dos aluguéis.\nCritérios de resposta:\n• Limitar o aluguel de curta temporada.\n• Ou ampliar a habitação pública, com o motivo."
+  },
+  {
+    "id": "ufjf_2023_d2_q12",
+    "topicId": "geo_globalizacao_economica",
+    "subject": "Geografia",
+    "chapter": "Mobilidade Populacional",
+    "prompt": "Refugiados no mundo por país de origem (2014)\n\n[Mapa-múndi com círculos verdes de tamanhos diferentes sobre os países de origem. Na América Latina, o maior está sobre a Colômbia. Há outros grandes no centro da África e no Oriente Médio.]\n\nFonte: ACNUR, ONU.\n\nO mapa acima ilustra a situação dos refugiados no mundo segundo a Agência da ONU Para Refugiados (ACNUR), com destaque para os seus países de origem. Com relação ao cenário apresentado pela figura, assinale a alternativa CORRETA:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Colômbia contribui com altas taxas de refugiados entre latinoamericanos graças aos conflitos armados, intervenção externa e violação de direitos humanos."
+      },
+      {
+        "id": "b",
+        "text": "O norte da América Central detém um alto número de pedidos de asilo no exterior e o destino da maior parte dos refugiados é o Brasil."
+      },
+      {
+        "id": "c",
+        "text": "Eventos climáticos extremos têm sido os maiores responsáveis pelo aumento do número de refugiados com origem no nordeste do México."
+      },
+      {
+        "id": "d",
+        "text": "Refugiados da guerra na Ucrânia que migraram a Polônia têm seu direito à seguridade social negado no país, o que não acontece com outros imigrantes."
+      },
+      {
+        "id": "e",
+        "text": "Apesar do continente africano contribuir com alto contingente de refugiados no mundo, as migrações que lá têm origem não são consideradas forçadas pela ONU."
+      }
+    ],
+    "correctOptionId": "a",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 9,
+        "url": "/question-media/oficiais/ufjf-2023-d2/p09.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2023_modulo3_dia_2.pdf",
+      "page": 9,
+      "questionNumber": 12
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2023,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2022/12/ERRATA-PROVA-PISM-2023-DIA_2-M%C3%93DULO_III-Saude-1.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2022/12/RETI-GABARITO-PISM-2023-OBJETIVA-D2-P3-GEOGRAFIA.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 12
+    },
+    "explanation": "Gabarito oficial: A · UFJF 2023 · Dia 2 · questão 12.\n\nConceito e pré-requisitos\nRefugiado é quem deixa o país por perseguição, conflito ou violação grave de direitos. No mapa, o tamanho do círculo mostra quantos saíram de cada país.\n\nResolução por etapas\n1. Identificar dados: Na América Latina, o maior círculo está sobre a Colômbia.\n2. Escolher a estratégia: A causa é o conflito armado de décadas entre Estado, guerrilhas e paramilitares, com apoio militar dos Estados Unidos e violações de direitos. É o que diz A.\n3. Aplicar o conceito: B: quem sai do norte da América Central vai sobretudo para os Estados Unidos. C: o mapa não mostra refugiados do clima no México.\n4. Justificar: D: o mapa é de 2014, e a Polônia ofereceu proteção aos ucranianos depois de 2022. E: a ONU reconhece como forçados os deslocamentos por conflito na África.\n5. Conferir: Alternativa A.\n\nPadrão de cobrança e pegadinha\nUsar só a memória das notícias recentes e pensar na Ucrânia ou na Venezuela. O título do mapa dá o ano: 2014.\n\nRevisão ativa — responda sem consultar\n1. Que diferença há entre refugiado e migrante econômico?\n2. Que países da África e do Oriente Médio têm círculos grandes no mapa?\n\nTransferência — Exercício autoral: por que a maioria dos refugiados fica em países vizinhos ao seu?\nCritérios de resposta:\n• A distância e o custo da viagem são menores.\n• Há esperança de voltar e, às vezes, língua em comum.",
+    "figures": [
+      {
+        "url": "/question-media/figuras/ufjf_2023_d2_q12-1.webp"
+      }
+    ]
+  },
+  {
+    "id": "ufjf_2023_d2_q13",
+    "topicId": "geo_geopolitica_regional",
+    "subject": "Geografia",
+    "chapter": "Geopolítica e Geoeconomia da Ásia",
+    "prompt": "[Gráfico “20 maiores portos do mundo”, em milhões de contêineres, com dados de 2018. Xangai (China) lidera, com cerca de 42, seguido por Singapura, com cerca de 37. Dez dos vinte são da China continental, de Hong Kong ou de Taiwan. Santos aparece em 37º, com cerca de 4.]\n\nA China possui a maior infraestrutura portuária do mundo e em maio de 2022 seus espaços portuários registraram um aumento da ordem de 3% na movimentação de cargas em relação ao mesmo período no ano anterior, recuperando os níveis anteriores à pandemia da COVID-19. Paralelamente, segundo dados do Ministério do Comércio da China, que também produz as estatísticas sobre portos no país, houve igualmente um aumento do investimento estrangeiro direto em seu setor produtivo: um aumento 20,5% no uso de capital estrangeiro em relação a 2021. Sobre esses dois fatos, a alternativa CORRETA é:",
+    "options": [
+      {
+        "id": "a",
+        "text": "O aumento dos investimentos produtivos estrangeiros na China têm relação com sua infraestrutura portuária porque esta é a porta de entrada de uma força de trabalho imigrante não qualificada oriunda, sobretudo, do Sudeste Asiático."
+      },
+      {
+        "id": "b",
+        "text": "O aumento dos investimentos produtivos estrangeiros na China têm relação com sua infraestrutura portuária porque esta possibilita tanto o acesso a mercados externos para produtos quanto a importação de matérias-primas e insumos."
+      },
+      {
+        "id": "c",
+        "text": "O aumento dos investimentos produtivos estrangeiros na China não têm relação com sua infraestrutura portuária, mas, sim, com a baixa competitividade das empresas estatais chinesas produtoras de bens de consumo."
+      },
+      {
+        "id": "d",
+        "text": "O aumento dos investimentos produtivos estrangeiros na China não têm relação com sua infraestrutura portuária porque esta é controlada de forma centralizada pelo Estado, que está sob domínio do Partido Comunista Chinês desde 1949."
+      },
+      {
+        "id": "e",
+        "text": "O aumento dos investimentos produtivos estrangeiros na China têm relação com sua infraestrutura portuária porque a maior parte dos ativos criados pelas multinacionais têm foco exclusivamente no mercado doméstico chinês."
+      }
+    ],
+    "correctOptionId": "b",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 10,
+        "url": "/question-media/oficiais/ufjf-2023-d2/p10.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2023_modulo3_dia_2.pdf",
+      "page": 10,
+      "questionNumber": 13
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2023,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2022/12/ERRATA-PROVA-PISM-2023-DIA_2-M%C3%93DULO_III-Saude-1.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2022/12/RETI-GABARITO-PISM-2023-OBJETIVA-D2-P3-GEOGRAFIA.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 13
+    },
+    "explanation": "Gabarito oficial: B · UFJF 2023 · Dia 2 · questão 13.\n\nConceito e pré-requisitos\nUma fábrica voltada à exportação precisa receber matéria-prima e mandar o produto embora. Bons portos baixam o custo dos dois caminhos.\n\nResolução por etapas\n1. Identificar dados: O gráfico mostra que boa parte dos maiores portos do mundo é chinesa, com Xangai em primeiro lugar.\n2. Escolher a estratégia: Empresas estrangeiras produzem na China para vender ao mundo todo.\n3. Aplicar o conceito: O porto garante a saída dos produtos e a entrada de insumos: a relação é a de B.\n4. Justificar: A: porto é de carga, e não de trabalhadores. C e D negam a relação. E: se o foco fosse só o mercado interno, o porto pesaria bem menos.\n5. Conferir: Alternativa B.\n\nPadrão de cobrança e pegadinha\nMarcar D por ser verdade que o Partido Comunista governa desde 1949. Uma informação certa não prova uma conclusão errada.\n\nRevisão ativa — responda sem consultar\n1. Que papel têm as Zonas Econômicas Especiais nessa história?\n2. Em que posição aparece o porto de Santos no gráfico?\n\nTransferência — Exercício autoral: por que a soja do Mato Grosso perde competitividade até chegar ao navio?\nCritérios de resposta:\n• A distância do porto e o uso de caminhões encarecem o frete.\n• Faltam ferrovias e hidrovias.",
+    "figures": [
+      {
+        "url": "/question-media/figuras/ufjf_2023_d2_q13-1.webp"
+      }
+    ]
+  },
+  {
+    "id": "ufjf_2023_d2_q17",
+    "topicId": "his_imperialismo_guerras",
+    "subject": "História",
+    "chapter": "Segunda Guerra Mundial (1939-1945)",
+    "prompt": "Observe as imagens a seguir:\n\nImagem I: [cartaz do filme “Saludos amigos”, de Walt Disney (1942). O título aparece em letras grandes; abaixo, personagens dançam e tocam, entre eles o Pato Donald, e o cartaz apresenta “Joe Carioca”.]\n\nImagem II: [cartaz do filme “Rio” (2011), de Carlos Saldanha. Aves coloridas e um buldogue com um arranjo de frutas na cabeça, como o de Carmen Miranda, diante de uma paisagem tropical.]\n\nSobre a Política da Boa Vizinhança e a produção cultural a respeito da América Latina, é CORRETO afirmar que:",
+    "options": [
+      {
+        "id": "a",
+        "text": "A aproximação cultural entre Brasil e Estados Unidos no contexto da Segunda Guerra Mundial favoreceu um conjunto de acordos com os países do Eixo em termos de trocas intelectuais e culturais."
+      },
+      {
+        "id": "b",
+        "text": "A Política da Boa Vizinhança se caracterizou pelas diversas intervenções militares, lideradas pelos Estados Unidos nos países sul-americanos, em especial nas décadas de 1950 e 1960."
+      },
+      {
+        "id": "c",
+        "text": "O afastamento entre Brasil e Estados Unidos no contexto da Segunda Guerra Mundial fez com que a produção de filmes sobre a América Latina fosse pautada em estereótipos negativos dos personagens Pato Donald, Zé Carioca e Carmen Miranda."
+      },
+      {
+        "id": "d",
+        "text": "Personagens como Pato Donald, Zé Carioca e Carmen Miranda fizeram parte do imaginário cultural a respeito dos países sul-americanos nos anos 1940 e algumas de suas características são retomadas em produções fílmicas sobre o Brasil hoje."
+      },
+      {
+        "id": "e",
+        "text": "A Política da Boa Vizinhança e as produções cinematográficas não estiveram ligadas a questões políticas do contexto do fim da Segunda Guerra Mundial, sendo expressão do vínculo cultural histórico entre Brasil e Estados Unidos."
+      }
+    ],
+    "correctOptionId": "d",
+    "difficulty": "medium",
+    "originalPages": [
+      {
+        "page": 14,
+        "url": "/question-media/oficiais/ufjf-2023-d2/p14.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2023_modulo3_dia_2.pdf",
+      "page": 14,
+      "questionNumber": 17
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2023,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2022/12/ERRATA-PROVA-PISM-2023-DIA_2-M%C3%93DULO_III-Saude-1.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2022/12/RETI-GABARITO-PISM-2023-OBJETIVA-D2-P3-GEOGRAFIA.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 17
+    },
+    "explanation": "Gabarito oficial: D · UFJF 2023 · Dia 2 · questão 17.\n\nConceito e pré-requisitos\nA Política da Boa Vizinhança, de Roosevelt, trocou a intervenção armada pela influência econômica e cultural. O cinema ajudou a aproximar o Brasil dos Estados Unidos na guerra.\n\nResolução por etapas\n1. Identificar dados: “Saludos amigos” é de 1942, ano em que o Brasil entrou na guerra ao lado dos Aliados.\n2. Escolher a estratégia: Zé Carioca e Carmen Miranda criaram a imagem de um Brasil alegre, musical e tropical. “Rio”, de 2011, retoma parte dela: é o que diz D.\n3. Aplicar o conceito: A: o Brasil se aproximou dos Aliados, e não do Eixo. B: a política buscava reduzir intervenções e é dos anos 1930 e 1940.\n4. Justificar: C: houve aproximação, e não afastamento. E: os filmes tinham, sim, fim político.\n5. Conferir: Alternativa D.\n\nPadrão de cobrança e pegadinha\nAchar que desenho animado não tem política. A viagem da equipe da Disney à América do Sul teve apoio do governo dos Estados Unidos.\n\nRevisão ativa — responda sem consultar\n1. O que era o “Big Stick”, que veio antes?\n2. Que obra econômica mostra a aproximação entre Brasil e Estados Unidos na guerra?\n\nTransferência — Exercício autoral: cite um estereótipo sobre o Brasil comum em filmes estrangeiros e o que ele esconde.\nCritérios de resposta:\n• Exemplo: só praia, samba e floresta.\n• Esconde a diversidade das regiões e das cidades."
+  },
+  {
+    "id": "ufjf_2023_d2_q18",
+    "topicId": "his_imperialismo_guerras",
+    "subject": "História",
+    "chapter": "O Nazismo na Alemanha",
+    "prompt": "Leia o trecho abaixo:\n\n“A negação do Holocausto e a minimização ou distorção dos fatos do Holocausto é uma forma de antissemitismo. As pessoas que negam o Holocausto ignoram as massivas evidências daquele evento histórico, e insistem em dizer que o Holocausto é um mito inventado pelas Tropas Aliadas, pela União Soviética, e pelos judeus para atingir seus objetivos específicos [...] Os ideólogos do Negacionismo do Holocausto negam ou minimizam os efeitos do Holocausto, e afirmam que o assassinato sistemático de milhões de judeus, ciganos, eslavos etc. é uma mentira criada e mantida pelos vencedores da Segunda Guerra Mundial em estreita aliança com os judeus sionistas fundadores do Estado de Israel.”\n(Enciclopédia do Holocausto, United States Holocaust Memorial Museum)\n\nA respeito do negacionismo do Holocausto, é CORRETO afirmar que:",
+    "options": [
+      {
+        "id": "a",
+        "text": "A fundação do Estado de Israel está associada ao diálogo entre grupos negacionistas do Holocausto e sionistas, que se articulam sobretudo após o fim da Segunda Guerra Mundial."
+      },
+      {
+        "id": "b",
+        "text": "Ao longo da Segunda Guerra Mundial, os países do Eixo se articularam com a União Soviética em busca da criação de mecanismos políticos para atingir fins específicos, tais como a negação do Holocausto."
+      },
+      {
+        "id": "c",
+        "text": "O negacionismo do Holocausto é um fenômeno de falsificação histórica, baseado na negação das análises históricas da Segunda Guerra Mundial, particularmente sobre o assassinato de milhões de vítimas do nazismo."
+      },
+      {
+        "id": "d",
+        "text": "O negacionismo do Holocausto, surgido na década de 1920, é um fenômeno de distorção sobre a história da Segunda Guerra Mundial, mas não tem características antissemitas."
+      },
+      {
+        "id": "e",
+        "text": "O negacionismo do Holocausto foi produzido a partir de mitos inventados pela União Soviética e Tropas Aliadas, que atribuíram uma identidade antissemita aos nazistas para justificar a Segunda Guerra Mundial."
+      }
+    ],
+    "correctOptionId": "c",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 15,
+        "url": "/question-media/oficiais/ufjf-2023-d2/p15.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2023_modulo3_dia_2.pdf",
+      "page": 15,
+      "questionNumber": 18
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2023,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2022/12/ERRATA-PROVA-PISM-2023-DIA_2-M%C3%93DULO_III-Saude-1.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2022/12/RETI-GABARITO-PISM-2023-OBJETIVA-D2-P3-GEOGRAFIA.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 18
+    },
+    "explanation": "Gabarito oficial: C · UFJF 2023 · Dia 2 · questão 18.\n\nConceito e pré-requisitos\nO Holocausto foi o assassinato de cerca de seis milhões de judeus pelo nazismo, que também matou ciganos, pessoas com deficiência, eslavos e outros grupos. Há provas em documentos, campos, fotos e testemunhos.\n\nResolução por etapas\n1. Identificar dados: O texto diz que os negacionistas “ignoram as massivas evidências” e chama isso de antissemitismo.\n2. Escolher a estratégia: Quem ignora provas para contar outra versão falsifica a história. C diz isso.\n3. Aplicar o conceito: A: negacionistas e sionistas não dialogaram; os negacionistas atacam o Estado de Israel. B: a União Soviética foi invadida pelo Eixo em 1941.\n4. Justificar: D: não poderia surgir em 1920, antes dos fatos, e é antissemita. E: repete a mentira que o texto denuncia.\n5. Conferir: Alternativa C.\n\nPadrão de cobrança e pegadinha\nConfundir negacionismo com debate entre historiadores. Discutir causas e números com base em fontes é pesquisa; negar as fontes é falsificação.\n\nRevisão ativa — responda sem consultar\n1. Que provas do Holocausto você citaria em uma redação?\n2. Por que a data de D já elimina a alternativa?\n\nTransferência — Exercício autoral: dê outro exemplo de negacionismo e a evidência que o desmente.\nCritérios de resposta:\n• Exemplo: negar a eficácia das vacinas.\n• Evidência: a queda de doenças, como a poliomielite, depois da vacinação."
+  },
+  {
+    "id": "ufjf_2023_d2_q19",
+    "topicId": "his_republica_liberal_atual",
+    "subject": "História",
+    "chapter": "Regime Militar (1964-1985) II",
+    "prompt": "Leia os trechos abaixo:\n\nTrecho I\n“Em 1970, vivia-se no Brasil o período de maior popularidade do regime, sob a presidência de Emílio Garrastazu Médici, durante o “milagre econômico”, e a vitória esportiva foi incorporada e associada a esse momento positivo. Contudo, estavam também no auge a violência política no país, os presos políticos e a tortura, e o evento foi, nesse momento, uma maneira de o regime desviar a atenção desses crimes. Durante o período Médici, especialmente após a edição do Ato Institucional 5 (AI-5), concentra-se o maior número de mortos e desaparecidos políticos da última ditadura civil-militar”.\n(Lívia Gonçalves Magalhães, Com a taça nas mãos)\n\nTrecho II\n“O clima de euforia favoreceu o sucesso da propaganda oficial. Slogans como “Ninguém segura o Brasil”, “Ontem, hoje, sempre: Brasil”, “Você constrói o Brasil”, “O Brasil é feito por nós”, “O Brasil merece o nosso amor” e “Pra frente Brasil” ficaram marcados como símbolo daquele momento histórico que parecia transportar o país para o futuro”.\n(David Antônio de Castro Netto, “Nossos comerciais por favor!”)\n\nEm relação à ditadura civil-militar brasileira e a Copa do Mundo de 1970, é CORRETO afirmar que:",
+    "options": [
+      {
+        "id": "a",
+        "text": "A Copa do Mundo de 1970 foi utilizada como um instrumento de propaganda pela ditadura civil-militar, em meio a um período marcado tanto pelo “milagre econômico” quanto pelo aumento da violência política."
+      },
+      {
+        "id": "b",
+        "text": "A ditadura civil-militar se distanciou das propagandas como forma de construção de consenso político, deixando isto para a imprensa livre, que lucrava com esta iniciativa durante a década de 1970."
+      },
+      {
+        "id": "c",
+        "text": "A Copa do Mundo de 1970 não teve relação com a organização de grupos que lutavam pela democracia no Brasil, os quais não se posicionavam sobre a propaganda política associada ao esporte, em especial o futebol."
+      },
+      {
+        "id": "d",
+        "text": "A Copa do Mundo de 1970, vencida pelo Brasil, se transformou na principal justificativa para o aumento de impostos associados ao “milagre econômico”, momento de declínio econômico da ditadura civil-militar."
+      },
+      {
+        "id": "e",
+        "text": "Slogans como “Pra frente Brasil” e “Ninguém segura o Brasil” marcam o fim do clima de euforia após a conquista da Copa do Mundo de 1970 e, com isso, a ditadura civil-militar deixa de praticar a perseguição a opositores políticos."
+      }
+    ],
+    "correctOptionId": "a",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 15,
+        "url": "/question-media/oficiais/ufjf-2023-d2/p15.webp"
+      },
+      {
+        "page": 16,
+        "url": "/question-media/oficiais/ufjf-2023-d2/p16.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2023_modulo3_dia_2.pdf",
+      "page": 15,
+      "questionNumber": 19
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2023,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2022/12/ERRATA-PROVA-PISM-2023-DIA_2-M%C3%93DULO_III-Saude-1.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2022/12/RETI-GABARITO-PISM-2023-OBJETIVA-D2-P3-GEOGRAFIA.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 19
+    },
+    "explanation": "Gabarito oficial: A · UFJF 2023 · Dia 2 · questão 19.\n\nConceito e pré-requisitos\nNo governo Médici (1969-1974), a economia crescia e a repressão chegava ao auge. A vitória na Copa de 1970 foi usada para criar orgulho e desviar a atenção da violência.\n\nResolução por etapas\n1. Identificar dados: O Trecho I junta popularidade, “milagre econômico” e vitória no futebol, mas lembra os presos políticos e a tortura.\n2. Escolher a estratégia: O Trecho II mostra os slogans da propaganda oficial.\n3. Aplicar o conceito: A reúne as duas faces: propaganda em meio a crescimento e violência.\n4. Justificar: B: o regime investiu muito em propaganda, e a imprensa era censurada. C: opositores criticaram o uso da Copa. D: a Copa não justificou impostos, e o momento era de crescimento. E: a perseguição continuou.\n5. Conferir: Alternativa A.\n\nPadrão de cobrança e pegadinha\nVer o “milagre” só pelo crescimento. A renda se concentrou, a dívida externa subiu e a violência política aumentou no mesmo período.\n\nRevisão ativa — responda sem consultar\n1. O que o AI-5 permitia ao governo?\n2. Que outro governo usou um evento esportivo como propaganda?\n\nTransferência — Exercício autoral: explique o duplo sentido do slogan “Brasil: ame-o ou deixe-o”.\nCritérios de resposta:\n• Parece um convite ao patriotismo.\n• Ameaça quem discorda com o exílio."
+  },
+  {
+    "id": "ufjf_2023_d2_q20",
+    "topicId": "his_republica_liberal_atual",
+    "subject": "História",
+    "chapter": "Regime Militar (1964-1985) II",
+    "prompt": "Observe a imagem.\n\n[Fotografia em preto e branco da Agência Senado: uma multidão ocupa uma praça à noite, em volta de uma fonte. Há faixas e cartazes com “Diretas já” e siglas de partidos.]\n(“30 anos da Campanha Diretas Já”, Agência Senado)\n\nA respeito da campanha pelas “Diretas Já!”, é possível afirmar que:",
+    "options": [
+      {
+        "id": "a",
+        "text": "A campanha das “Diretas Já!” ficou marcada pela defesa da promulgação da Lei de Anistia aos militares perseguidos pela ditadura civil-militar."
+      },
+      {
+        "id": "b",
+        "text": "A campanha pelas “Diretas Já!” advogava em defesa da revogação do bipartidarismo e do retorno do pluripartidarismo."
+      },
+      {
+        "id": "c",
+        "text": "A campanha das “Diretas Já!” foi um movimento em defesa da anulação dos Atos Institucionais implementados ao longo da ditadura civil-militar."
+      },
+      {
+        "id": "d",
+        "text": "A campanha das “Diretas Já!” foi um movimento suprapartidário em defesa do retorno das eleições diretas para a presidência da República."
+      },
+      {
+        "id": "e",
+        "text": "A campanha das “Diretas Já!” foi um movimento de reação à instalação da Comissão Especial sobre Mortos e Desaparecidos Políticos."
+      }
+    ],
+    "correctOptionId": "d",
+    "difficulty": "easy",
+    "originalPages": [
+      {
+        "page": 16,
+        "url": "/question-media/oficiais/ufjf-2023-d2/p16.webp"
+      }
+    ],
+    "statementComplete": true,
+    "sourceMaterial": {
+      "file": "UFJF_PISM_2023_modulo3_dia_2.pdf",
+      "page": 16,
+      "questionNumber": 20
+    },
+    "examSource": {
+      "board": "UFJF",
+      "year": 2023,
+      "sourceUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2022/12/ERRATA-PROVA-PISM-2023-DIA_2-M%C3%93DULO_III-Saude-1.pdf",
+      "answerKeyUrl": "https://www2.ufjf.br/copese/wp-content/uploads/sites/42/2022/12/RETI-GABARITO-PISM-2023-OBJETIVA-D2-P3-GEOGRAFIA.pdf",
+      "phase": "PISM Módulo III · 2º dia",
+      "version": "Dia 2",
+      "questionNumber": 20
+    },
+    "explanation": "Gabarito oficial: D · UFJF 2023 · Dia 2 · questão 20.\n\nConceito e pré-requisitos\nAs Diretas Já, entre 1983 e 1984, pediam eleição direta para presidente, suspensa desde o golpe. Reuniram partidos, sindicatos, artistas e multidões nas ruas.\n\nResolução por etapas\n1. Identificar dados: O próprio nome diz o que se pedia: eleições diretas, já.\n2. Escolher a estratégia: “Suprapartidário” significa acima dos partidos: PMDB, PT, PDT e outros dividiam o palanque. É o que diz D.\n3. Aplicar o conceito: A: a Lei da Anistia é de 1979. B: o bipartidarismo também acabou em 1979.\n4. Justificar: C: o AI-5 deixou de valer no fim de 1978. E: a Comissão sobre Mortos e Desaparecidos é de 1995.\n5. Conferir: Alternativa D.\n\nPadrão de cobrança e pegadinha\nAchar que a campanha venceu de imediato. A Emenda Dante de Oliveira foi derrotada em abril de 1984, e o voto direto para presidente só voltou em 1989.\n\nRevisão ativa — responda sem consultar\n1. Como Tancredo Neves foi escolhido presidente?\n2. Que documento de 1988 garantiu o voto direto?\n\nTransferência — Exercício autoral: ponha em ordem: Constituição, Diretas Já, Lei da Anistia, eleição de Collor.\nCritérios de resposta:\n• Anistia (1979), Diretas Já (1983-84).\n• Constituição (1988), eleição de Collor (1989)."
   }
 ]
